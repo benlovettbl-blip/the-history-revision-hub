@@ -67,7 +67,7 @@ const CME_BOOKLETS = {
           leftCue: '1,500 Quota & Rival Claims',
           rightCue: 'Irgun Bomb HQ (91 Killed)',
           teacherLeft:
-            '250,000 Holocaust survivors in DP camps; Truman urged 100,000 visas & Jewish Agency demanded statehood, while the Arab Higher Committee demanded Arab majority rule; Bevin kept the 1939 White Paper 1,500/month cap.',
+            '250,000 Holocaust survivors in DP camps; Truman urged 100,000 visas & Jewish Agency demanded statehood, while the Arab Higher Committee demanded Arab majority rule; Britain kept the 1939 White Paper 1,500/month cap.',
           teacherRight:
             'Haganah, Irgun, and Lehi waged sabotage; on 22 July 1946 Irgun bombed British HQ at the King David Hotel in Jerusalem, killing 91 people and tying down 100,000 British troops.',
           teacherKey: [
@@ -113,17 +113,17 @@ const CME_BOOKLETS = {
         {
           boxNum: 4,
           date: '1948–JULY 1949',
-          title: 'Czech Arms, IDF & Rhodes Armistices',
+          title: 'Czech Arms, IDF & 1949 Armistices',
           kt: 'KT 1.2',
           leftCue: 'First UN Truce & Czech Arms',
           rightCue: 'Green Line (78% of Land)',
           teacherLeft:
             'June 1948 First Truce (Count Bernadotte): Ben-Gurion merged militias into the unified IDF and imported vital rifles, machine guns, and fighter aircraft via the Czech arms deal.',
           teacherRight:
-            'Feb–July 1949 Rhodes Armistices (Ralph Bunche) drew the Green Line: Israel held 78% of Mandate Palestine, Jordan annexed the West Bank & East Jerusalem, and Egypt held Gaza while barring Israel from Suez.',
+            'Feb–July 1949 Armistice Agreements (UN-mediated) drew the Green Line: Israel held 78% of Mandate Palestine, Jordan annexed the West Bank & East Jerusalem, and Egypt held Gaza while barring Israel from Suez.',
           teacherKey: [
             'First UN truce (June 1948) allowed Israel to form a unified IDF and import Czechoslovakian arms and aircraft.',
-            '1949 Rhodes Armistices established the Green Line: Israel controlled 78% of Mandate Palestine.',
+            '1949 Armistice Agreements established the Green Line: Israel controlled 78% of Mandate Palestine.',
             'Jordan annexed the West Bank and East Jerusalem; Egypt held Gaza and barred Israeli shipping from the Suez Canal.',
           ],
         },
@@ -188,11 +188,11 @@ const CME_BOOKLETS = {
           leftCue: 'Suez Seized & Sèvres Plot',
           rightCue: 'US Pressure, UNEF & UAR',
           teacherLeft:
-            'July 1956: US Secretary of State Dulles cancelled Aswan High Dam loans; Nasser nationalised the Suez Canal (26 July). Oct 1956: Secret Sèvres Agreement led Israel to invade Sinai (29 Oct) and UK/France to land at Port Said.',
+            'July 1956: Washington cancelled Aswan High Dam loans; Nasser nationalised the Suez Canal (26 July). Oct 1956: Secret Sèvres Agreement led Israel to invade Sinai (29 Oct) and UK/France to land at Port Said.',
           teacherRight:
             'Eisenhower threatened IMF/sterling sanctions alongside Soviet warnings, forcing Anglo-French and Israeli retreat; UNEF opened the Straits of Tiran, and triumphant Nasser formed the United Arab Republic with Syria (Feb 1958).',
           teacherKey: [
-            'July 1956: Dulles withdrew Aswan Dam loans; Nasser nationalised Suez. Oct 1956: Secret Sèvres plot & invasion.',
+            'July 1956: Washington withdrew Aswan Dam loans; Nasser nationalised Suez. Oct 1956: Secret Sèvres plot & invasion.',
             'Eisenhower’s financial pressure and Soviet warnings forced humiliating Anglo-French retreat and UNEF deployment.',
             'Nasser emerged as hero of the Arab world, uniting Egypt and Syria in the United Arab Republic (Feb 1958).',
           ],
@@ -239,7 +239,7 @@ const CME_BOOKLETS = {
         ],
         vocabBank: [
           'UN Resolution 181',
-          'Ernest Bevin',
+          '1939 White Paper (1,500 cap)',
           '1939 White Paper',
           'Irgun',
           'UNSCOP',
@@ -261,9 +261,9 @@ const CME_BOOKLETS = {
           tariff: 'Question 3: Explain the Importance [8 marks • 12 mins]',
           stem: 'Explain the importance of the conflicting interests and demands of Jews and Arabs within the British Mandate for Britain’s decision to withdraw from Palestine in 1947. [8 marks]',
           modelAnswer:
-            'First, irreconcilable Jewish and Arab demands over immigration and statehood made any peaceful British political settlement impossible after 1945. With 250,000 Holocaust survivors stranded in European DP camps, the Jewish Agency and US President Harry S. Truman urged Britain to admit 100,000 refugees immediately and establish a Jewish state, whereas the Arab Higher Committee demanded an immediate halt to Jewish immigration and Arab majority independence. Caught between American pressure and Foreign Secretary Ernest Bevin’s fear of an Arab uprising threatening British Middle Eastern oil supplies, Britain enforced the 1939 White Paper cap of 1,500 migrants a month and alienated both sides.\n\nSecond, these conflicting nationalist goals escalated into armed Zionist insurgency that exhausted war-weary Britain militarily and morally. Outraged by immigration limits, the Haganah, Irgun, and Lehi sabotaged railways and bridges, bombed the King David Hotel in July 1946 (killing 91 people), and hanged two kidnapped British sergeants in July 1947, while the Royal Navy’s forced return of 4,500 SS Exodus survivors to Germany caused worldwide outrage. Stationing 100,000 soldiers in Palestine while financially exhausted after World War Two proved unsustainable, forcing Britain to hand the Mandate to the United Nations in 1947.',
+            'First, irreconcilable Jewish and Arab demands over immigration and statehood made any peaceful British political settlement impossible after 1945. With 250,000 Holocaust survivors stranded in European DP camps, the Jewish Agency and US President Harry S. Truman urged Britain to admit 100,000 refugees immediately and establish a Jewish state, whereas the Arab Higher Committee demanded an immediate halt to Jewish immigration and Arab majority independence. Caught between American pressure and Britain’s fear of an Arab uprising threatening British Middle Eastern oil supplies, Britain enforced the 1939 White Paper cap of 1,500 migrants a month and alienated both sides.\n\nSecond, these conflicting nationalist goals escalated into armed Zionist insurgency that exhausted war-weary Britain militarily and morally. Outraged by immigration limits, the Haganah, Irgun, and Lehi sabotaged railways and bridges, bombed the King David Hotel in July 1946 (killing 91 people), and hanged two kidnapped British sergeants in July 1947, while the Royal Navy’s forced return of 4,500 SS Exodus survivors to Germany caused worldwide outrage. Stationing 100,000 soldiers in Palestine while financially exhausted after World War Two proved unsustainable, forcing Britain to hand the Mandate to the United Nations in 1947.',
           wagoll:
-            'First, irreconcilable Jewish and Arab demands over immigration and statehood made any peaceful British political settlement impossible after 1945. With 250,000 Holocaust survivors stranded in European DP camps, the Jewish Agency and US President Harry S. Truman urged Britain to admit 100,000 refugees immediately and establish a Jewish state, whereas the Arab Higher Committee demanded an immediate halt to Jewish immigration and Arab majority independence. Caught between American pressure and Foreign Secretary Ernest Bevin’s fear of an Arab uprising threatening British Middle Eastern oil supplies, Britain enforced the 1939 White Paper cap of 1,500 migrants a month and alienated both sides.\n\nSecond, these conflicting nationalist goals escalated into armed Zionist insurgency that exhausted war-weary Britain militarily and morally. Outraged by immigration limits, the Haganah, Irgun, and Lehi sabotaged railways and bridges, bombed the King David Hotel in July 1946 (killing 91 people), and hanged two kidnapped British sergeants in July 1947, while the Royal Navy’s forced return of 4,500 SS Exodus survivors to Germany caused worldwide outrage. Stationing 100,000 soldiers in Palestine while financially exhausted after World War Two proved unsustainable, forcing Britain to hand the Mandate to the United Nations in 1947.',
+            'First, irreconcilable Jewish and Arab demands over immigration and statehood made any peaceful British political settlement impossible after 1945. With 250,000 Holocaust survivors stranded in European DP camps, the Jewish Agency and US President Harry S. Truman urged Britain to admit 100,000 refugees immediately and establish a Jewish state, whereas the Arab Higher Committee demanded an immediate halt to Jewish immigration and Arab majority independence. Caught between American pressure and Britain’s fear of an Arab uprising threatening British Middle Eastern oil supplies, Britain enforced the 1939 White Paper cap of 1,500 migrants a month and alienated both sides.\n\nSecond, these conflicting nationalist goals escalated into armed Zionist insurgency that exhausted war-weary Britain militarily and morally. Outraged by immigration limits, the Haganah, Irgun, and Lehi sabotaged railways and bridges, bombed the King David Hotel in July 1946 (killing 91 people), and hanged two kidnapped British sergeants in July 1947, while the Royal Navy’s forced return of 4,500 SS Exodus survivors to Germany caused worldwide outrage. Stationing 100,000 soldiers in Palestine while financially exhausted after World War Two proved unsustainable, forcing Britain to hand the Mandate to the United Nations in 1947.',
         },
       },
       {
@@ -274,7 +274,7 @@ const CME_BOOKLETS = {
         appLessonId: 'lesson_2',
         lessonSlug: 'kt1.2-1948-war-aftermath',
         shortTitle: '1948–49 War, Refugees & New Israeli State',
-        subTitle: 'Key Topic 1.2: Statehood, 1948–49 War, Al-Nakba, Rhodes Armistices & Consolidation',
+        subTitle: 'Key Topic 1.2: Statehood, 1948–49 War, Al-Nakba, 1949 Armistices & Consolidation',
         inquiryQuestion: 'How did Israel win the 1948–49 war, and how did its aftermath reshape the region?',
         stages: [
           {
@@ -295,7 +295,7 @@ const CME_BOOKLETS = {
           {
             step: 4,
             date: 'Feb–July 1949',
-            questionHeading: 'How did the Rhodes Armistices redraw borders while leaving tension unsolved?',
+            questionHeading: 'How did the 1949 Armistices redraw borders while leaving tension unsolved?',
           },
           {
             step: 5,
@@ -311,7 +311,7 @@ const CME_BOOKLETS = {
           'IDF',
           'Nakba',
           'UNRWA',
-          'Rhodes',
+          '1949 Armistices',
           'Green Line',
           'Law of Return',
         ],
@@ -329,9 +329,9 @@ const CME_BOOKLETS = {
           stem: 'Write a narrative account analysing the key events of the Arab-Israeli war in the years 1948–49. [8 marks]',
           stimulus: ['The creation of Israel (May 1948)', 'Arab invasion and armistice agreements'],
           modelAnswer:
-            'On 14 May 1948, hours before the British Mandate expired, David Ben-Gurion proclaimed the State of Israel in Tel Aviv and won immediate recognition from the USA and USSR. This directly triggered a multi-front invasion at dawn on 15 May by five Arab League armies — Egypt, Transjordan, Syria, Lebanon, and Iraq — forcing outnumbered Israeli defenders lacking heavy artillery and aircraft into a desperate battle for survival.\n\nHowever, the divided Arab armies lacked a single command, allowing Israel to hold out until UN mediator Count Folke Bernadotte brokered the four-week First Truce in June 1948. Israel used this pause decisively: Ben-Gurion merged Zionist militias into a unified Israel Defense Forces (IDF) and imported thousands of rifles, machine guns, and fighter aircraft through a Soviet-approved Czech arms deal, enabling reinforced Israeli divisions to break Arab lines when fighting resumed in July.\n\nAs Israeli offensives expanded control and over 700,000 Palestinian Arabs fled or were expelled in the Nakba, UN mediator Ralph Bunche brokered separate bilateral armistice agreements on Rhodes between February and July 1949. These Rhodes Armistices drew the Green Line leaving Israel with 78% of Mandatory Palestine while Jordan annexed the West Bank and East Jerusalem and Egypt occupied Gaza — ending open combat without formal peace treaties as Egypt continued barring Israeli ships from the Suez Canal.',
+            'On 14 May 1948, hours before the British Mandate expired, David Ben-Gurion proclaimed the State of Israel in Tel Aviv and won immediate recognition from the USA and USSR. This directly triggered a multi-front invasion at dawn on 15 May by five Arab League armies — Egypt, Transjordan, Syria, Lebanon, and Iraq — forcing outnumbered Israeli defenders lacking heavy artillery and aircraft into a desperate battle for survival.\n\nHowever, the divided Arab armies lacked a single command, allowing Israel to hold out until UN mediator Count Folke Bernadotte brokered the four-week First Truce in June 1948. Israel used this pause decisively: Ben-Gurion merged Zionist militias into a unified Israel Defense Forces (IDF) and imported thousands of rifles, machine guns, and fighter aircraft through a Soviet-approved Czech arms deal, enabling reinforced Israeli divisions to break Arab lines when fighting resumed in July.\n\nAs Israeli offensives expanded control and over 700,000 Palestinian Arabs fled or were expelled in the Nakba, UN mediators brokered separate bilateral armistice agreements between February and July 1949. These 1949 Armistices drew the Green Line leaving Israel with 78% of Mandatory Palestine while Jordan annexed the West Bank and East Jerusalem and Egypt occupied Gaza — ending open combat without formal peace treaties as Egypt continued barring Israeli ships from the Suez Canal.',
           wagoll:
-            'On 14 May 1948, hours before the British Mandate expired, David Ben-Gurion proclaimed the State of Israel in Tel Aviv and won immediate recognition from the USA and USSR. This directly triggered a multi-front invasion at dawn on 15 May by five Arab League armies — Egypt, Transjordan, Syria, Lebanon, and Iraq — forcing outnumbered Israeli defenders lacking heavy artillery and aircraft into a desperate battle for survival.\n\nHowever, the divided Arab armies lacked a single command, allowing Israel to hold out until UN mediator Count Folke Bernadotte brokered the four-week First Truce in June 1948. Israel used this pause decisively: Ben-Gurion merged Zionist militias into a unified Israel Defense Forces (IDF) and imported thousands of rifles, machine guns, and fighter aircraft through a Soviet-approved Czech arms deal, enabling reinforced Israeli divisions to break Arab lines when fighting resumed in July.\n\nAs Israeli offensives expanded control and over 700,000 Palestinian Arabs fled or were expelled in the Nakba, UN mediator Ralph Bunche brokered separate bilateral armistice agreements on Rhodes between February and July 1949. These Rhodes Armistices drew the Green Line leaving Israel with 78% of Mandatory Palestine while Jordan annexed the West Bank and East Jerusalem and Egypt occupied Gaza — ending open combat without formal peace treaties as Egypt continued barring Israeli ships from the Suez Canal.',
+            'On 14 May 1948, hours before the British Mandate expired, David Ben-Gurion proclaimed the State of Israel in Tel Aviv and won immediate recognition from the USA and USSR. This directly triggered a multi-front invasion at dawn on 15 May by five Arab League armies — Egypt, Transjordan, Syria, Lebanon, and Iraq — forcing outnumbered Israeli defenders lacking heavy artillery and aircraft into a desperate battle for survival.\n\nHowever, the divided Arab armies lacked a single command, allowing Israel to hold out until UN mediator Count Folke Bernadotte brokered the four-week First Truce in June 1948. Israel used this pause decisively: Ben-Gurion merged Zionist militias into a unified Israel Defense Forces (IDF) and imported thousands of rifles, machine guns, and fighter aircraft through a Soviet-approved Czech arms deal, enabling reinforced Israeli divisions to break Arab lines when fighting resumed in July.\n\nAs Israeli offensives expanded control and over 700,000 Palestinian Arabs fled or were expelled in the Nakba, UN mediators brokered separate bilateral armistice agreements between February and July 1949. These 1949 Armistices drew the Green Line leaving Israel with 78% of Mandatory Palestine while Jordan annexed the West Bank and East Jerusalem and Egypt occupied Gaza — ending open combat without formal peace treaties as Egypt continued barring Israeli ships from the Suez Canal.',
         },
       },
       {
@@ -376,7 +376,7 @@ const CME_BOOKLETS = {
           'Operation Black Arrow',
           'Czech arms deal',
           'Aswan High Dam',
-          'John Foster Dulles',
+          'Aswan High Dam loans',
           'Sèvres Agreement',
           'Dwight D. Eisenhower',
           'UNEF',
@@ -396,9 +396,9 @@ const CME_BOOKLETS = {
           stem: 'Write a narrative account analysing the key events of the Suez Crisis (1956). [8 marks]',
           stimulus: ['Nasser’s nationalisation of the Suez Canal (July 1956)', 'Israeli attack on Sinai (October 1956)'],
           modelAnswer:
-            'After Nasser bought Soviet weapons in the 1955 Czech arms deal and recognised Communist China in May 1956, US Secretary of State John Foster Dulles cancelled promised World Bank loans for Egypt’s Aswan High Dam in July 1956. In retaliation on 26 July 1956, Nasser nationalised the Anglo-French Suez Canal Company to fund the dam from shipping tolls, alarming Britain and France over their strategic oil waterway while Israel sought to stop fedayeen raids and reopen the blockaded Straits of Tiran.\n\nThis shared hostility led British Prime Minister Anthony Eden, French leaders, and David Ben-Gurion to sign the secret Sèvres Agreement outside Paris in late October 1956. Under this pre-arranged plot, Israeli paratroopers invaded Sinai on 29 October toward the canal, giving Britain and France a staged pretext to issue an ultimatum and land paratroopers at Port Said after Nasser refused to pull back.\n\nHowever, US President Dwight D. Eisenhower was furious at not being consulted during the Hungary crisis and threatened to block IMF loans and collapse the British pound alongside Soviet warnings. Financial pressure forced Britain and France into a humiliating ceasefire on 6 November 1956 and Israeli withdrawal in early 1957; UNEF peacekeepers reopened the Straits of Tiran, while Nasser kept the canal as hero of Pan-Arabism and united Egypt with Syria in the United Arab Republic in 1958.',
+            'After Nasser bought Soviet weapons in the 1955 Czech arms deal and recognised Communist China in May 1956, the United States cancelled promised World Bank loans for Egypt’s Aswan High Dam in July 1956. In retaliation on 26 July 1956, Nasser nationalised the Anglo-French Suez Canal Company to fund the dam from shipping tolls, alarming Britain and France over their strategic oil waterway while Israel sought to stop fedayeen raids and reopen the blockaded Straits of Tiran.\n\nThis shared hostility led British Prime Minister Anthony Eden, French leaders, and David Ben-Gurion to sign the secret Sèvres Agreement outside Paris in late October 1956. Under this pre-arranged plot, Israeli paratroopers invaded Sinai on 29 October toward the canal, giving Britain and France a staged pretext to issue an ultimatum and land paratroopers at Port Said after Nasser refused to pull back.\n\nHowever, US President Dwight D. Eisenhower was furious at not being consulted during the Hungary crisis and threatened to block IMF loans and collapse the British pound alongside Soviet warnings. Financial pressure forced Britain and France into a humiliating ceasefire on 6 November 1956 and Israeli withdrawal in early 1957; UNEF peacekeepers reopened the Straits of Tiran, while Nasser kept the canal as hero of Pan-Arabism and united Egypt with Syria in the United Arab Republic in 1958.',
           wagoll:
-            'After Nasser bought Soviet weapons in the 1955 Czech arms deal and recognised Communist China in May 1956, US Secretary of State John Foster Dulles cancelled promised World Bank loans for Egypt’s Aswan High Dam in July 1956. In retaliation on 26 July 1956, Nasser nationalised the Anglo-French Suez Canal Company to fund the dam from shipping tolls, alarming Britain and France over their strategic oil waterway while Israel sought to stop fedayeen raids and reopen the blockaded Straits of Tiran.\n\nThis shared hostility led British Prime Minister Anthony Eden, French leaders, and David Ben-Gurion to sign the secret Sèvres Agreement outside Paris in late October 1956. Under this pre-arranged plot, Israeli paratroopers invaded Sinai on 29 October toward the canal, giving Britain and France a staged pretext to issue an ultimatum and land paratroopers at Port Said after Nasser refused to pull back.\n\nHowever, US President Dwight D. Eisenhower was furious at not being consulted during the Hungary crisis and threatened to block IMF loans and collapse the British pound alongside Soviet warnings. Financial pressure forced Britain and France into a humiliating ceasefire on 6 November 1956 and Israeli withdrawal in early 1957; UNEF peacekeepers reopened the Straits of Tiran, while Nasser kept the canal as hero of Pan-Arabism and united Egypt with Syria in the United Arab Republic in 1958.',
+            'After Nasser bought Soviet weapons in the 1955 Czech arms deal and recognised Communist China in May 1956, the United States cancelled promised World Bank loans for Egypt’s Aswan High Dam in July 1956. In retaliation on 26 July 1956, Nasser nationalised the Anglo-French Suez Canal Company to fund the dam from shipping tolls, alarming Britain and France over their strategic oil waterway while Israel sought to stop fedayeen raids and reopen the blockaded Straits of Tiran.\n\nThis shared hostility led British Prime Minister Anthony Eden, French leaders, and David Ben-Gurion to sign the secret Sèvres Agreement outside Paris in late October 1956. Under this pre-arranged plot, Israeli paratroopers invaded Sinai on 29 October toward the canal, giving Britain and France a staged pretext to issue an ultimatum and land paratroopers at Port Said after Nasser refused to pull back.\n\nHowever, US President Dwight D. Eisenhower was furious at not being consulted during the Hungary crisis and threatened to block IMF loans and collapse the British pound alongside Soviet warnings. Financial pressure forced Britain and France into a humiliating ceasefire on 6 November 1956 and Israeli withdrawal in early 1957; UNEF peacekeepers reopened the Straits of Tiran, while Nasser kept the canal as hero of Pan-Arabism and united Egypt with Syria in the United Arab Republic in 1958.',
         },
       },
     ],

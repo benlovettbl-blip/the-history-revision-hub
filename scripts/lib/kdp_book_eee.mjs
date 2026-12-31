@@ -122,12 +122,12 @@ export const EEE_META = {
     '4-Page Engraved Atlas & Blurts (incl. 90° Virginia Hero Plate), Plots & Laws Matrices, 2024+ 3-Aspect Upgrade Labs, TWO full 32-mark Unseen Paper 2B Mocks + Writing Pages & Feedback QRs.',
   backCoverV2Spec: 'EDEXCEL 1HI0/B4 · PAPER 2 (32 MARKS)',
   backCoverV2Lead:
-    'Everything you need for <b>Edexcel Early Elizabethan England</b> (1558&ndash;88) in one 94-page A4 workbook &mdash; crisp topic notes, blurt sheets, 4 engraved maps, free audio, and two unseen mocks.',
+    'Everything you need for <b>Edexcel Early Elizabethan England</b> (1558&ndash;88) in one 94-page A4 workbook &mdash; crisp topic notes, blurt sheets, 4 engraved maps, companion audio, and two unseen mocks.',
   backCoverPillar3Title: 'Maps, Quizzes &amp; 2 Mocks',
   backCoverPillar3Desc:
     '120 quick-fire quiz questions with answers, 4 engraved maps, Grade 9 models, and two 32-mark mocks.',
   backCoverLead:
-    'Everything you need <b>for Edexcel Paper 2 (Option B4)</b> in one calm 94-page workbook &mdash; fully updated for 2024+/2026+ mark schemes, with 12 blurt spreads, 4 engraved maps, 120 quiz questions, TWO unseen mocks, and free audio.',
+    'Everything you need <b>for Edexcel Paper 2 (Option B4)</b> in one calm 94-page workbook &mdash; fully updated for 2024+/2026+ mark schemes, with 12 blurt spreads, 4 engraved maps, 120 quiz questions, TWO unseen mocks, and companion audio.',
   backCoverDisclaimer:
     'Independent study guide aligned to Pearson Edexcel GCSE (9&ndash;1) History Paper 2 (Option B4, 2026+); not endorsed by or affiliated with Pearson Education Ltd. Cover: Queen Elizabeth I, the Armada Portrait (c. 1588), Public Domain.',
   backCoverKts: [
@@ -145,7 +145,7 @@ export const EEE_META = {
   backCoverQuizBlurb:
     'Quick-fire recall questions across KT 1–KT 3 plus three Mixed-KT Challenges with a complete Answer Key at the back — ideal for solo checking or family quizzes.',
   copyrightProvenanceHtml:
-    '<p><b>Specification Accuracy Notice:</b> Written strictly within Pearson Edexcel&rsquo;s 1558&ndash;1588 examined window (excluding post-1588 late-Elizabethan content such as the 1601 Poor Law, 1601 Essex Rebellion, or 1599 Globe Theatre) and aligned to the June 2024+ mark scheme (3-aspect threshold for 12&ndash;16/16; zero SPaG marks on Paper 2B).</p><p><b>Archival &amp; Cartographic Provenance:</b> All four historical maps on pages 34&ndash;37 (1558 Foreign Threats, 1569 Northern Earls Revolt, 1588 Spanish Armada Campaign, and 1584&ndash;90 Raleigh &amp; Roanoke 90&deg; hero plate) are original HistoryStep Real-DEM engraved cartographic plates rendered from Natural Earth public-domain coastlines and open Terrarium elevation tiles (100% commercial Hub IP; zero AI artwork).</p>',
+    '<p><b>Specification Accuracy Notice:</b> Written strictly within Pearson Edexcel&rsquo;s 1558&ndash;1588 examined window (excluding post-1588 late-Elizabethan content such as the 1601 Poor Law, 1601 Essex Rebellion, or 1599 Globe Theatre) and aligned to the June 2024+ mark scheme (3-aspect threshold for 12&ndash;16/16; zero SPaG marks on Paper 2B).</p><p><b>Archival &amp; Cartographic Provenance:</b> All four historical maps on pages 34&ndash;37 (1558 Foreign Threats, 1569 Northern Earls Revolt, 1588 Spanish Armada Campaign, and 1584&ndash;90 Raleigh &amp; Roanoke 90&deg; hero plate) are original HistoryStep Real-DEM engraved cartographic plates rendered from Natural Earth public-domain coastlines and open Terrarium elevation tiles (100% original HistoryStep cartography).</p>',
   backInsideMockBullet:
     '<b>Mock Review Studio &amp; Self-Marking Feedback</b> &mdash; scan either Unseen Mock QR for instant gap analysis and targeted revision advice.',
   contentsBackmatterHtml: `
@@ -1031,7 +1031,7 @@ export function renderEeeTurningPointsPage({ meta, pageNo, totalPages }) {
 
     <div class="eee-cutoff-box">
       <div class="eee-cutoff-h">STRICT EDEXCEL 1HI0/B4 1588 CUT-OFF &mdash; DO NOT MIX UP WITH AQA!</div>
-      <p>Pearson Edexcel Option B4 ends cleanly after the <b>1588 Spanish Armada</b> (with only the 1590 discovery of &ldquo;CROATOAN&rdquo; completing Raleigh&rsquo;s 1587 colony). Many online websites and AI summaries accidentally mix in AQA&rsquo;s 1568&ndash;1603 syllabus. <b>NEVER waste exam time revising or writing about:</b></p>
+      <p>Pearson Edexcel Option B4 ends cleanly after the <b>1588 Spanish Armada</b> (with only the 1590 discovery of &ldquo;CROATOAN&rdquo; completing Raleigh&rsquo;s 1587 colony). Many online websites and generic revision summaries accidentally mix in AQA&rsquo;s 1568&ndash;1603 syllabus. <b>NEVER waste exam time revising or writing about:</b></p>
       <div class="eee-ban-grid">
         <div><b>&times; 1601 Poor Law</b><span>Use 1563, 1572 &amp; 1576 laws only!</span></div>
         <div><b>&times; 1599 Globe Theatre</b><span>Use The Theatre (1576), Curtain &amp; Rose!</span></div>
@@ -1590,7 +1590,7 @@ export function renderEeeModelsPage6({ meta, pageNo, totalPages }) {
     </div>
 
     <div class="cme-phrase-bank" style="margin-top:auto;">
-      <div class="cme-phrase-h">HIGH-IMPACT LEVEL 4 SIGNPOSTS (ZERO AI SHEEN, ZERO ROBOTIC &ldquo;FROM OWN KNOWLEDGE&rdquo;)</div>
+      <div class="cme-phrase-h">HIGH-IMPACT LEVEL 4 SIGNPOSTS (NATURAL TIMED ENGLISH, ZERO ROBOTIC &ldquo;FROM OWN KNOWLEDGE&rdquo;)</div>
       <div class="cme-phrase-grid">
         <div><b>Opening Thesis:</b> &ldquo;I largely agree/disagree because, judged by [criteria], X was the root cause while Y was only the trigger.&rdquo;</div>
         <div><b>3rd Aspect Bridge:</b> &ldquo;A third and more fundamental factor was&hellip;&rdquo; <i>(Never write &ldquo;Finally, from own knowledge&rdquo;!)</i></div>
@@ -2185,9 +2185,9 @@ export function renderEeePracticeASelfMark({ meta, pm, qrSvg, pageNo, totalPages
     <div class="sm-feedback-qr">
       <div class="sm-qr-box">${qrSvg(meta.mockReviewUrl)}</div>
       <div class="sm-qr-txt">
-        <div class="cp-qr-kicker">FREE DIGITAL TOOL &middot; ZERO LOGINS &middot; 100% PRIVATE IN YOUR BROWSER</div>
+        <div class="cp-qr-kicker">COMPANION DIGITAL TOOL &middot; NO APP NEEDED &middot; 100% PRIVATE IN YOUR BROWSER</div>
         <h3>Get Tailored Mock 1 Feedback &amp; a Revision Plan</h3>
-        <p>Scan this QR code to open HistoryStep&rsquo;s free <b>Mock Review Studio</b> with <b>all Mock 1 questions from page ${pm.practiceASec} pre-loaded</b>. Enter your marks above for targeted question advice and direct revision links &mdash; zero sign-up or data upload.</p>
+        <p>Scan this QR code to open HistoryStep&rsquo;s <b>Mock Review Studio</b> with <b>all Mock 1 questions from page ${pm.practiceASec} pre-loaded</b>. Enter your marks above for targeted question advice and direct revision links &mdash; no app needed and zero data upload.</p>
       </div>
     </div>
 
@@ -2523,9 +2523,9 @@ export function renderEeePracticeBSelfMark({ meta, pm, qrSvg, pageNo, totalPages
     <div class="sm-feedback-qr">
       <div class="sm-qr-box">${qrSvg(meta.mockReviewUrl2)}</div>
       <div class="sm-qr-txt">
-        <div class="cp-qr-kicker">FREE DIGITAL TOOL &middot; ZERO LOGINS &middot; 100% PRIVATE IN YOUR BROWSER</div>
+        <div class="cp-qr-kicker">COMPANION DIGITAL TOOL &middot; NO APP NEEDED &middot; 100% PRIVATE IN YOUR BROWSER</div>
         <h3>Get Tailored Mock 2 Feedback &amp; Final Exam Plan</h3>
-        <p>Scan this QR code to open HistoryStep&rsquo;s free <b>Mock Review Studio</b> with <b>all Mock 2 questions from page ${pm.practiceBSec} pre-loaded</b>. Enter your marks above for instant targeted advice &mdash; zero sign-up or data upload.</p>
+        <p>Scan this QR code to open HistoryStep&rsquo;s <b>Mock Review Studio</b> with <b>all Mock 2 questions from page ${pm.practiceBSec} pre-loaded</b>. Enter your marks above for instant targeted advice &mdash; no app needed and zero data upload.</p>
       </div>
     </div>
 
@@ -2745,10 +2745,10 @@ ${meta.kdpKeywords.map((k, i) => `${i + 1}. \`${k}\``).join('\n')}
   <li><b>4-Page Engraved Elizabethan Historical Atlas</b> (1558 Foreign Threats, 1569 Northern Earls, 1588 Spanish Armada + 2-Minute Blurts, plus a 90° rotated 1584–90 Raleigh &amp; Roanoke hero plate) + <b>2-Page Master Reference Matrices</b> (Government, 1559 Settlement, All 4 Catholic Plots Compared, Poor Laws 1563–76 &amp; Virginia Failure Taxonomy) + <b>Synoptic Turning Points &amp; 16-Mark Essay Planning Lab</b>.</li>
   <li><b>120 Quick-Fire Retrieval Quiz Questions</b> across KT 1–KT 3 plus three Mixed-KT Challenges with a <b>complete 6-page Answer Key</b> at the back.</li>
   <li><b>2024+/2026+ Paper 2B Exam Technique Cheat Sheet</b> (explicitly teaching the 3-Aspect rule, PEEL Bookends &amp; zero SPaG), Top 8 Mark Caps, 10-Term Glossary &amp; <b>6 Pages of Grade 9 Worked Models + Examiner Upgrade Labs</b>.</li>
-  <li><b>TWO Full Unseen 32-Mark Practice Paper 2B Mocks</b> + 6 ruled timed writing pages apiece (12 total) + complete Grade 9 worked answers (covering Q1, Q2, AND BOTH Q3 &amp; Q4) + Self-Marking Guides wired to free <b>1-Click Mock Review Studio QRs</b> + 7-Day Exam Countdown &amp; Night-Before Killer Evidence Sheet.</li>
-  <li><b>Free QR Digital Companion:</b> Scan any spread QR for British Studio 1-Min Audio Recaps and interactive Hide &amp; Blurt mode at historystep.co.uk (zero logins, zero ads — works 100% offline too).</li>
+  <li><b>TWO Full Unseen 32-Mark Practice Paper 2B Mocks</b> + 6 ruled timed writing pages apiece (12 total) + complete Grade 9 worked answers (covering Q1, Q2, AND BOTH Q3 &amp; Q4) + Self-Marking Guides wired to <b>1-Click Mock Review Studio QRs</b> + 7-Day Exam Countdown &amp; Night-Before Killer Evidence Sheet.</li>
+  <li><b>Companion QR Audio &amp; Blurt Hub:</b> Scan any spread QR for British Studio 1-Min Audio Recaps and interactive Hide &amp; Blurt mode at historystep.co.uk (no app needed — works 100% offline too).</li>
 </ul>
-<p><b>100% genuine museum archives &amp; original cartography — zero AI-generated artwork.</b> Independent publication by HistoryStep; not endorsed by or affiliated with Pearson Education Ltd or Edexcel.</p>
+<p><b>100% genuine museum archives &amp; original historical cartography.</b> Independent publication by HistoryStep; not endorsed by or affiliated with Pearson Education Ltd or Edexcel.</p>
 \`\`\`
 
 ---

@@ -2,7 +2,7 @@
  * scripts/lib/colour_rev_config_cme.mjs
  *
  * Per-unit editorial config (~15% data layer) for the HistoryStep 80-page
- * Full-Colour 8.5 × 11 in (Standard Color) Visual Revision Guide & Active Recall Book (v7):
+ * Full-Colour 8.5 × 11 in (Standard Color) Visual Revision Guide & Active Recall Book (v8):
  *
  *   Conflict in the Middle East, 1945–1995 (`cme_new`)
  *   Aligned to Pearson Edexcel GCSE (9–1) History Paper 2P (Option P5, 1HI0/P5), 2026+
@@ -18,8 +18,14 @@
 export const CME_COLOUR_CONFIG = {
   unitId: 'cme_new',
   slug: 'conflict-in-the-middle-east',
-  editionId: 'HS-CRB-CME-COLOUR-80P-V7',
+  editionId: 'HS-CRB-CME-COLOUR-80P-V8',
+  versionLabel: 'v8',
+  uploadSheetFile: 'KDP_UPLOAD_SHEET_CME_COLOUR_80P_V8.md',
   fileBase: 'HistoryStep-CME-Colour-Active-Recall-KDP',
+  titleOverrides: {
+    'images/ks3_cold_war/cw_l2_cameo_truman_portrait_1945.jpg': 'Portrait of President Harry S. Truman (1945)',
+    'images/cme_new/hafez_al_assad_1977_nara.jpg': 'President Hafez al-Assad of Syria (1977)',
+  },
 
   // Combined Title + ": " + Subtitle = 147 chars (strictly <= 148 char desktop-safe target)
   title: 'Conflict in the Middle East: Visual Revision Guide & Active Recall Book',
@@ -138,7 +144,7 @@ export const CME_COLOUR_CONFIG = {
     ['Nov 1947', 'UN Res. 181 partition plan (56% / 43%)'],
     ['Apr 1948', 'Deir Yassin massacre; civil war escalates'],
     ['14 May 1948', 'Israel declared; 5 Arab armies invade next day'],
-    ['Feb–Jul 1949', 'Rhodes armistices; c. 700,000 refugees'],
+    ['Feb–Jul 1949', '1949 armistices (Green Line); c. 700,000 refugees'],
     ['1950', 'Law of Return; Jordan annexes West Bank'],
     ['1952', 'Free Officers’ coup in Egypt'],
     ['Feb 1955', 'Gaza Raid; Czech arms deal (Sept 1955)'],
@@ -176,7 +182,7 @@ export const CME_COLOUR_CONFIG = {
     {
       ktNum: 1,
       items: [
-        { code: '1.1', title: 'End of the Mandate & 1948–49 War', summary: 'Competing Jewish and Arab claims, Bevin’s cap, Irgun & Lehi (Stern Gang), the King David Hotel bombing, SS Exodus, UN Res. 181, IDF creation & the 1948–49 fighting.', revPages: 'pp. 7–9', blurtPages: 'pp. 32–35' },
+        { code: '1.1', title: 'End of the Mandate & 1948–49 War', summary: 'Competing Jewish and Arab claims, Britain’s 1,500 cap, Irgun & Lehi (Stern Gang), the King David Hotel bombing, SS Exodus, UN Res. 181, IDF creation & the 1948–49 fighting.', revPages: 'pp. 7–9', blurtPages: 'pp. 32–35' },
         { code: '1.2', title: 'Aftermath of 1948–49 & Egypt', summary: 'Green Line territorial changes (78%), ~700,000 refugees (al-Nakba & UNRWA), Res. 194, Law of Return, US aid loans, Suez shipping limits & early Israel–Egypt tensions.', revPages: 'pp. 10–11', blurtPages: 'pp. 36–37' },
         { code: '1.3', title: 'Nasser, Suez & Regional Tension (1955–63)', summary: 'Egypt’s leadership of the Arab world, the 1955 Gaza Raid & Czech arms deal, Aswan Dam, 1956 Suez Crisis, secret Sèvres plot, UNEF buffer & 1958–61 UAR union.', revPages: 'pp. 12–13', blurtPages: 'pp. 38–39' },
       ],
@@ -221,7 +227,7 @@ export const CME_COLOUR_CONFIG = {
       src: 'images/cme_gcse_map_1949_green_line.svg',
       backPg: 10,
       backLabel: 'KT 1.2b (p. 10)',
-      takeaway: 'Four Rhodes armistices froze the 1948–49 war into temporary ceasefire lines — Israel held 78%, Jordan annexed the West Bank (1950), Egypt ran Gaza, and roughly 700,000 Palestinians were displaced.',
+      takeaway: 'Four 1949 armistice agreements froze the 1948–49 war into temporary ceasefire lines — Israel held 78%, Jordan annexed the West Bank (1950), Egypt ran Gaza, and roughly 700,000 Palestinians were displaced.',
     },
     {
       num: 3,
@@ -302,7 +308,7 @@ export const CME_COLOUR_CONFIG = {
             { tag: 'STAGE 3 · UN DECISION', prompt: 'UN Resolution 181 (Nov 1947)', cue: 'Split % shares, vote & immediate reaction' },
           ],
           linkPrompt: 'Link → How did UN Resolution 181 lead directly to the 1948–49 war?',
-          wordBank: ['Bevin (1,500 cap)', 'Irgun & Lehi (Stern Gang)', 'King David Hotel bombing (91)', 'UNSCOP', 'Res. 181 (33–13)', 'Arab Higher Committee'],
+          wordBank: ['1939 White Paper (1,500 cap)', 'Irgun & Lehi (Stern Gang)', 'King David Hotel bombing (91)', 'UNSCOP', 'Res. 181 (33–13)', 'Arab Higher Committee'],
         },
         {
           ktNum: 1,
@@ -312,11 +318,11 @@ export const CME_COLOUR_CONFIG = {
           checkPages: 'Check: pp. 9–11',
           stages: [
             { tag: 'STAGE 1 · WAR & TRUCE', prompt: 'May–Jun 1948 Invasion & Shift', cue: 'Declaration, 5 armies, truce & arms' },
-            { tag: 'STAGE 2 · BORDERS', prompt: '1949 Rhodes Armistices', cue: 'Green Line %, West Bank & Gaza control' },
+            { tag: 'STAGE 2 · BORDERS', prompt: '1949 Armistice Agreements', cue: 'Green Line %, West Bank & Gaza control' },
             { tag: 'STAGE 3 · LEGACIES', prompt: 'Refugees, Growth & Blockade', cue: 'Displacement, 1950 law, US loan & Suez' },
           ],
           linkPrompt: 'Link → How did the 1949 armistices keep Israel–Egypt tension alive into 1955?',
-          wordBank: ['Unified IDF', 'Czech arms', 'Ralph Bunche', 'Territorial changes (78%)', 'al-Nakba / UNRWA', 'Law of Return (1950)'],
+          wordBank: ['Unified IDF', 'Czech arms', '1949 Green Line', 'Territorial changes (78%)', 'al-Nakba / UNRWA', 'Law of Return (1950)'],
         },
         {
           ktNum: 1,
@@ -498,7 +504,7 @@ export const CME_COLOUR_CONFIG = {
     ['1939 White Paper', 'May 1939', 'Caps Jewish entry at 75,000 over five years', 'Angered Zionists & still denied Arab statehood', 1],
     ['UN Resolution 181', '29 Nov 1947', 'Partition: 56% Jewish, 43% Arab, int. Jerusalem', 'Accepted by Jewish Agency; Arab rejection & war', 1],
     ['UN Resolution 194', 'Dec 1948', 'Refugees wishing peace may return or be compensated', 'Basis of Palestinian “Right of Return” claims', 1],
-    ['Rhodes Armistices', 'Feb–Jul 1949', 'Ceasefire lines (“Green Line”) across 4 borders', 'Ended fighting; no permanent peace treaties', 1],
+    ['1949 Armistices', 'Feb–Jul 1949', 'Ceasefire lines (“Green Line”) across 4 borders', 'Ended fighting; no permanent peace treaties', 1],
     ['Sèvres Protocol', 'Oct 1956', 'Secret UK–France–Israel plan to retake Suez', 'Triggered US backlash & UK imperial decline', 1],
     ['Khartoum Resolution', 'Sept 1967', 'Arab League “Three Nos”: peace, recognition, talks', 'Blocked diplomacy after June 1967 defeat', 2],
     ['UN Resolution 242', '22 Nov 1967', '“Land for peace”; omitted “the” before “territories”', 'Framework for later talks; rival wording claims', 2],
@@ -514,12 +520,12 @@ export const CME_COLOUR_CONFIG = {
   // Every single portrait verified PASS in auditKdpCommercialRights() with explicit crop framing!
   whosWhoPortraits: [
     // Page 30 (KT 1–2)
-    { name: 'Ernest Bevin', dates: '1945–51', ktNum: 1, role: 'UK Foreign Secretary', img: 'images/cme_new/kt1/cme_l1_iconic_ernest_bevin.jpg', facts: ['Kept 1939 White Paper 1,500/month cap', 'Resisted Truman’s 100,000 visa call', 'Referred Palestine to UN (Feb 1947)'] },
+    { name: 'Harry S. Truman', dates: 'Pres. 1945–53', ktNum: 1, role: 'President of the USA', img: 'images/ks3_cold_war/cw_l2_cameo_truman_portrait_1945.jpg', crop: 'top', facts: ['Urged Britain to admit 100,000 survivors', 'Backed UN Res. 181 partition (1947)', 'First leader to recognise Israel (1948)'] },
     { name: 'David Ben-Gurion', dates: 'PM 1948–63', ktNum: 1, role: 'Israel’s First Prime Minister', img: 'images/cme_bengurion_declaration_1948.jpg', facts: ['Declared Israel independent (14 May 1948)', 'Merged militias into one IDF', 'Passed 1950 Law of Return'] },
     { name: 'King Abdullah I', dates: '1946–51', ktNum: 1, role: 'King of Jordan', img: 'images/cme_king_abdullah_i_beaton_1942.jpg', facts: ['Arab Legion took Old City (1948)', 'Annexed West Bank (April 1950)', 'Assassinated in Jerusalem (July 1951)'] },
     { name: 'Gamal Abdel Nasser', dates: 'Pres. 1954–70', ktNum: 1, role: 'President of Egypt', img: 'images/cme_new/kt1/cme_l3_iconic_nasser_cairo_1956.jpg', cropBox: [0.47, 0.27, 0.30, 0.50], facts: ['Nationalised Suez Canal (July 1956)', 'Led UAR union with Syria (1958–61)', 'Closed Straits of Tiran (May 1967)'] },
     { name: 'Levi Eshkol', dates: 'PM 1963–69', ktNum: 2, role: 'Prime Minister of Israel', img: 'images/cme_plate_levi_eshkol_pm.jpg', facts: ['Opened National Water Carrier (1964)', 'Formed unity cabinet before June 1967', 'Oversaw Six-Day War victory'] },
-    { name: 'Abba Eban', dates: 'FM 1966–74', ktNum: 2, role: 'Israeli Foreign Minister', img: 'images/cme_plate_abba_eban_diplomacy_1967.jpg', facts: ['Sought US backing in May 1967 crisis', 'Defended Israel’s case at the UN', 'Shaped post-1967 Res. 242 diplomacy'] },
+    { name: 'Hafez al-Assad', dates: 'Pres. 1971–00', ktNum: 2, role: 'President of Syria', img: 'images/cme_new/hafez_al_assad_1977_nara.jpg', crop: 'top', facts: ['Seized power in Syria (Nov 1970)', 'Co-launched 1973 Yom Kippur Golan attack', 'Opposed Camp David; key force in Lebanon'] },
     { name: 'Moshe Dayan', dates: '1915–81', ktNum: 2, role: 'IDF Chief & Defence Minister', img: 'units/cme_new/assets/dayan_rabin_lions_gate_1967.jpg', cropBox: [0.38, 0.31, 0.33, 0.27], facts: ['Led Sinai campaign in 1956', 'Defence Minister in June 1967 War', 'Helped negotiate Camp David (1978)'] },
     { name: 'King Hussein', dates: '1952–99', ktNum: 2, role: 'King of Jordan', img: 'images/cme_nixon_hussein_dec1970_nara.jpg', cropBox: [0.00, 0.32, 0.39, 0.32], facts: ['Lost West Bank in June 1967', 'Expelled PLO in Black Sept (1970)', 'Signed 1994 Israel–Jordan treaty'] },
     // Page 31 (KT 2–3)
@@ -643,9 +649,9 @@ export const CME_COLOUR_CONFIG = {
         {
           h: '1 · 1945–1946 — Clashing Demands & Militia Attacks',
           b: [
-            '**Conflicting demands:** Zionists urged immediate statehood for **250,000** Holocaust survivors; Palestinian Arabs rejected further migration while forming the **two-thirds majority**. **Bevin** kept the **1,500/month** cap.',
+            '**Conflicting demands:** Zionists urged immediate statehood for **250,000** Holocaust survivors; Palestinian Arabs rejected further migration while forming the **two-thirds majority**. Britain’s post-war government kept the **1,500/month** cap.',
             '**100,000 British troops:** Haganah, **Irgun** (Begin) & **Lehi (Stern Gang)** formed a **United Resistance Movement** (Oct 1945), sabotaging railways and forts. **Operation Agatha (Jun 1946)** arrested ~2,700 Jews.',
-            '**King David Hotel bombing (22 Jul 1946):** Irgun bombed Britain’s Jerusalem HQ, killing **91 people** (Britons, Arabs & Jews) — drove officials into barbed-wire **“Bevingrads”**.',
+            '**King David Hotel bombing (22 Jul 1946):** Irgun bombed Britain’s Jerusalem HQ, killing **91 people** (Britons, Arabs & Jews) — drove officials into barbed-wire security compounds.',
           ],
         },
         {
@@ -681,7 +687,7 @@ export const CME_COLOUR_CONFIG = {
         'Armed pressure combined with **economic exhaustion** forced Britain out within **30 months** of WW2.',
         'Res. 181 ended British rule in May 1948 but triggered immediate civil war and regional invasion (→ p. 9).',
       ],
-      figures: [['Ernest Bevin', 'UK Foreign Sec.; 1,500 cap'], ['Menachem Begin', 'Irgun leader (King David)'], ['Harry S. Truman', 'US Pres.; urged 100k visas']],
+      figures: [['Harry S. Truman', 'US Pres.; urged 100k visas'], ['Menachem Begin', 'Irgun leader (King David)'], ['David Ben-Gurion', 'Jewish Agency leader']],
       terms: [['Irgun / Stern Gang', 'Radical Zionist militias (Lehi)'], ['UNSCOP', 'UN Palestine committee'], ['Partition', 'Dividing land into 2 states'], ['Jewish Agency', 'Main Zionist governing body']],
       stats: [['91', 'killed, King David Hotel'], ['100,000', 'British troops tied down'], ['56%', 'Jewish share in Res. 181']],
       mapRef: { page: 8, label: 'UN Partition Plan (Res. 181)' },
@@ -702,7 +708,7 @@ export const CME_COLOUR_CONFIG = {
         { k: 'Cause', t: 'Britain withdraws **14 May 1948** amid civil war' },
         { k: 'Event', t: '**Israel declared**; **5 Arab armies** invade next day' },
         { k: 'Turning Pt', t: '**June 1948 truce** + **Czech arms** + unified **IDF**' },
-        { k: 'Consequence', t: '**4 Rhodes armistices (1949)** — ceasefire, not peace' },
+        { k: 'Consequence', t: '**4 armistice deals (1949)** — ceasefire, not peace' },
       ],
       sections: [
         {
@@ -722,10 +728,10 @@ export const CME_COLOUR_CONFIG = {
           ],
         },
         {
-          h: '3 · JULY 1948–1949 — IDF Push & Rhodes Armistices',
+          h: '3 · JULY 1948–1949 — IDF Push & 1949 Armistices',
           b: [
             '**Broke Egyptian lines:** Once fighting resumed, the better-equipped IDF seized the Galilee, reopened the **Burma Road** to West Jerusalem, and pushed Egypt back into Gaza and Sinai.',
-            '**4 Rhodes armistices (Feb–Jul 1949):** Chaired by UN mediator **Ralph Bunche** (Nobel Prize) between Israel and Egypt, Lebanon, Jordan, and Syria.',
+            '**4 armistice agreements (Feb–Jul 1949):** UN-mediated bilateral ceasefires between Israel and Egypt, Lebanon, Jordan, and Syria.',
             '**Armistices, not peace:** Set temporary **Green Line** ceasefire borders — leaving Arab states refusing to formally recognise Israel.',
           ],
         },
@@ -736,7 +742,7 @@ export const CME_COLOUR_CONFIG = {
         ['May 1948', 'IDF formally created'],
         ['11 Jun 1948', 'First UN truce starts'],
         ['Sept 1948', 'Bernadotte killed by Lehi'],
-        ['Feb–Jul 1949', '4 Rhodes armistices'],
+        ['Feb–Jul 1949', '4 armistice agreements'],
       ],
       pov: [
         ['Called the **War of Independence**: miraculous survival against five invading states.', 'Unity under the IDF and determination to avoid another defeat drove victory.'],
@@ -746,9 +752,9 @@ export const CME_COLOUR_CONFIG = {
         'The **June 1948 truce** reversed the weapons gap and let Israel build a unified, trained **IDF**.',
         'Armistices ended fighting but locked in **unresolved borders and refugees** (→ p. 10).',
       ],
-      figures: [['David Ben-Gurion', 'Declared state; unified IDF'], ['Count Bernadotte', 'UN mediator, killed Sep 48'], ['Ralph Bunche', 'Chaired Rhodes armistice talks']],
+      figures: [['David Ben-Gurion', 'Declared state; unified IDF'], ['Count Bernadotte', 'UN mediator, killed Sep 48'], ['King Abdullah I', 'Arab Legion took Old City']],
       terms: [['IDF', 'Unified Israeli army (1948)'], ['Armistice', 'Ceasefire line, not peace'], ['Arab Legion', 'Jordan’s trained army'], ['First Truce', 'June 48 ceasefire & rearm']],
-      stats: [['5', 'invading Arab armies'], ['4 wks', 'June 1948 UN truce'], ['4', 'Rhodes armistice deals']],
+      stats: [['5', 'invading Arab armies'], ['4 wks', 'June 1948 UN truce'], ['4', '1949 armistice deals']],
       imgs: [
         { src: 'images/cme_bengurion_declaration_1948.jpg', cap: 'Declaration of Israel, **14 May 1948**' },
       ],
@@ -1103,7 +1109,7 @@ export const CME_COLOUR_CONFIG = {
         {
           h: '2 · NOV 1967 — UN Resolution 242 Disputes',
           b: [
-            '**“Land for Peace” plan:** Drafted by UK ambassador **Lord Caradon** — called for Israeli withdrawal from occupied land plus every state’s right to **secure, recognised borders**.',
+            '**“Land for Peace” plan:** Drafted by **British UN diplomats** — called for Israeli withdrawal from occupied land plus every state’s right to **secure, recognised borders**.',
             '**Missing word “the”:** English said *“from territories”*; French read *“des territoires”* (**“the”** territories) — letting Israel keep selective buffers while Arabs demanded full withdrawal.',
             '**PLO rejected 242:** It never named Palestinians as a people — referring only to a **“refugee problem”**. The **Jarring Mission (1967–71)** failed completely.',
           ],
@@ -1133,7 +1139,7 @@ export const CME_COLOUR_CONFIG = {
         '**Res. 242** became the foundation of **Camp David (1978)** and **Oslo (1993)** — yet its ambiguity blocked rapid deals.',
         '**Settlements** steadily shrunk the land left for any future Palestinian state (→ pp. 26–27).',
       ],
-      figures: [['Lord Caradon', 'UK drafter of UN Res. 242'], ['Yigal Allon', 'Security settlement plan'], ['Gunnar Jarring', 'UN envoy (talks stalled)']],
+      figures: [['Levi Eshkol', 'Israeli PM; East Jerusalem'], ['Yigal Allon', 'Security settlement plan'], ['Gamal Abdel Nasser', 'Khartoum “Three Nos”']],
       terms: [['Land for peace', 'Core Res. 242 principle'], ['Settlement', 'Civilian town in OT'], ['Bar-Lev Line', 'Suez concrete/sand forts'], ['Khartoum “3 Nos”', 'No peace/recog./talks (67)']],
       stats: [['242', 'Nov 1967 UN Resolution'], ['20 m', 'Bar-Lev sand rampart'], ['1968', 'US Phantom jet sales']],
       imgs: [
@@ -1650,7 +1656,7 @@ export const CME_COLOUR_CONFIG = {
         {
           q: 'Q2 · KT 1',
           stem: 'Write a narrative account analysing the key events of the Arab-Israeli war (1948–49).',
-          bullets: ['the invasion of five Arab armies (May 1948)', 'the Rhodes armistices (1949)'],
+          bullets: ['the invasion of five Arab armies (May 1948)', 'the 1949 armistice agreements (Green Line)'],
           marks: '8m',
         },
         {
@@ -1685,4 +1691,53 @@ export const CME_COLOUR_CONFIG = {
     ['30–52 min', 'Q3 (Two × 8m)', '~11 mins each. Explain WHAT DIFFERENCE X made for Y.'],
     ['52–55 min', 'Check', 'Confirm exact dates, actors & zero post-1995 drift.'],
   ],
+
+  // v8 Clean 80-Question Quiz Patches (100% 1945–95 examined spec, zero pre-1945 background Qs,
+  // zero duplicates, zero removed heavy names, 100% taught in Part 1!)
+  quizPatches: {
+    1: {
+      q: 'What happened to the 4,500 Holocaust survivors aboard the SS Exodus in July 1947?',
+      a: 'Britain turned them back to camps in Germany, sparking global outrage',
+    },
+    2: {
+      q: 'Which United Nations committee investigated Palestine in 1947 and recommended partitioning the land into two states?',
+      a: 'UNSCOP (UN Special Committee on Palestine)',
+    },
+    3: {
+      q: 'What percentage of former Mandatory Palestine did Israel control after the 1949 Armistice Agreements?',
+      a: 'Roughly 78% (behind the Green Line ceasefire border)',
+    },
+    4: {
+      q: 'Roughly how many Palestinian Arabs fled or were expelled during the 1948–49 war (al-Nakba)?',
+      a: 'Around 700,000 refugees',
+    },
+    5: {
+      q: 'Which secret October 1956 agreement between Britain, France, and Israel planned the invasion of Egypt?',
+      a: 'The Sèvres Protocol',
+    },
+    61: {
+      q: 'Which Arab country annexed the West Bank and East Jerusalem in April 1950?',
+      a: 'Jordan (under King Abdullah I)',
+    },
+    62: {
+      q: 'Which United Nations agency was established in 1949 to provide relief and camps for Palestinian refugees?',
+      a: 'UNRWA (UN Relief and Works Agency)',
+    },
+    68: {
+      q: 'Why did President Nasser nationalise the Suez Canal Company on 26 July 1956?',
+      a: 'To use canal tolls to fund the Aswan High Dam after US/UK loans were pulled',
+    },
+    72: {
+      q: 'Which single word omitted from the English text of UN Resolution 242 caused decades of dispute?',
+      a: 'The word "the" before "territories occupied"',
+    },
+    73: {
+      q: 'What did King Hussein’s September 1970 crackdown on PLO militias in Jordan become known as?',
+      a: 'Black September (leading to the PLO’s expulsion to Lebanon)',
+    },
+    77: {
+      q: 'Which Israeli inquiry in February 1983 found Defence Minister Ariel Sharon indirectly responsible for Sabra and Shatila?',
+      a: 'The Kahan Commission',
+    },
+  },
 };

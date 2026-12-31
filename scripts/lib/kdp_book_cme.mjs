@@ -115,12 +115,12 @@ export const CME_META = {
     '4-Map Territorial Atlas, Dual-Perspective Glossary, 4 Annotated Models, TWO full 32-mark Unseen Paper 2P Mocks + Writing Pages & Feedback QRs.',
   backCoverV2Spec: 'EDEXCEL 1HI0/P5 · PAPER 2 (32 MARKS)',
   backCoverV2Lead:
-    'Everything you need for <b>Edexcel Conflict in the Middle East</b> (1945&ndash;95) in one calm, balanced 96-page A4 workbook &mdash; crisp topic notes, blurt sheets, 4-map atlas, free audio, and two unseen mocks.',
+    'Everything you need for <b>Edexcel Conflict in the Middle East</b> (1945&ndash;95) in one calm, balanced 96-page A4 workbook &mdash; crisp topic notes, blurt sheets, 4-map atlas, companion audio, and two unseen mocks.',
   backCoverPillar3Title: 'Quizzes &amp; 2 Unseen Mocks',
   backCoverPillar3Desc:
     '120 quick-fire quiz questions with answers, 4-map atlas, 4 Grade 9 models, and two 32-mark Paper 2P mocks.',
   backCoverLead:
-    'Everything you need <b>for Edexcel Paper 2 (Option P5)</b> in one calm, balanced 96-page workbook &mdash; updated for 2026+ exams, with 16 blurt spreads, 4-page engraved atlas (2 facing spreads), 120 quiz questions, TWO unseen mocks, and free audio.',
+    'Everything you need <b>for Edexcel Paper 2 (Option P5)</b> in one calm, balanced 96-page workbook &mdash; updated for 2026+ exams, with 16 blurt spreads, 4-page engraved atlas (2 facing spreads), 120 quiz questions, TWO unseen mocks, and companion audio.',
   backCoverDisclaimer:
     'Independent study guide aligned to Pearson Edexcel GCSE (9&ndash;1) History Paper 2 (Option P5, 2026+); not endorsed by Pearson Education Ltd. Education Act 1996 ss.406&ndash;407.<br>Cover: Camp David Accords signing, White House (17 Sep 1978), U.S. National Archives NAID 181393 (Public Domain).',
   backCoverKts: [
@@ -138,7 +138,7 @@ export const CME_META = {
   backCoverQuizBlurb:
     'Quick-fire recall questions across KT 1–KT 3 plus three Mixed-KT Challenges with a complete Answer Key at the back — ideal for solo checking or family quizzes.',
   copyrightProvenanceHtml:
-    '<p><b>Specification Update Notice (2025/2026+):</b> Fully aligned to Pearson Edexcel&rsquo;s revised Paper 2 assessment model: <b>1 hour 50 minutes total</b> (55 mins Period Study + 55 mins British Depth Study), split <b>Q1(a) &amp; Q1(b)</b> (4 + 4 marks), <b>Q2</b> 3-aspect Level 3 rule, and zero SPaG marks.</p><p><b>Statutory Impartiality Notice:</b> Written strictly within the 1945&ndash;1995 examined syllabus window (with 1915&ndash;39 Mandate background) in full compliance with Sections 406 and 407 of the Education Act 1996 and DfE <i>Political impartiality in schools</i> guidance (updated March 2025). Israeli, Palestinian, Arab state, British, US, and UN perspectives are presented fairly and accurately without partisan advocacy.</p><p><b>Archival &amp; Cartographic Provenance:</b> All four territorial maps on pages 42&ndash;45 (1947 UN Resolution 181, 1949 Armistice Green Line, June 1967 Six-Day War, and 1993&ndash;95 Oslo II Areas A, B &amp; C) are original HistoryStep Real-DEM engraved cartographic plates rendered from Natural Earth public-domain coastlines and open Terrarium elevation tiles (100% commercial Hub IP; zero AI artwork). No copyrighted external maps, agency press photos, or fictional historian extracts are reproduced.</p>',
+    '<p><b>Specification Update Notice (2025/2026+):</b> Fully aligned to Pearson Edexcel&rsquo;s revised Paper 2 assessment model: <b>1 hour 50 minutes total</b> (55 mins Period Study + 55 mins British Depth Study), split <b>Q1(a) &amp; Q1(b)</b> (4 + 4 marks), <b>Q2</b> 3-aspect Level 3 rule, and zero SPaG marks.</p><p><b>Statutory Impartiality Notice:</b> Written strictly within the 1945&ndash;1995 examined syllabus window (with 1915&ndash;39 Mandate background) in full compliance with Sections 406 and 407 of the Education Act 1996 and DfE <i>Political impartiality in schools</i> guidance (updated March 2025). Israeli, Palestinian, Arab state, British, US, and UN perspectives are presented fairly and accurately without partisan advocacy.</p><p><b>Archival &amp; Cartographic Provenance:</b> All four territorial maps on pages 42&ndash;45 (1947 UN Resolution 181, 1949 Armistice Green Line, June 1967 Six-Day War, and 1993&ndash;95 Oslo II Areas A, B &amp; C) are original HistoryStep Real-DEM engraved cartographic plates rendered from Natural Earth public-domain coastlines and open Terrarium elevation tiles (100% original HistoryStep cartography). No copyrighted external maps, agency press photos, or fictional historian extracts are reproduced.</p>',
   backInsideMockBullet:
     '<b>Full Printable Mock Papers &amp; Mark Schemes</b> &mdash; practise Paper 2 Period Study under authentic 55-minute timing.',
   contentsMidWidgetHtml: `
@@ -1489,7 +1489,7 @@ export function renderCmeModelsPage4({ meta, pageNo, totalPages }) {
         <div><b>1. Exact Edexcel Spec Wording:</b> Uses &ldquo;renunciation of terrorism&rdquo; accurately in its December 1988 UN Geneva context.</div>
         <div><b>2. Balanced Multi-Perspective Analysis:</b> Includes PLO diplomacy, Reagan&rsquo;s Tunis opening, Shamir&rsquo;s scepticism, and Hamas rejection.</div>
         <div><b>3. Tight &ldquo;for Y&rdquo; Anchor:</b> Explains direct change to &ldquo;attempts to resolve the conflict&rdquo; rather than retelling Arafat&rsquo;s biography.</div>
-        <div><b>4. Plain Year 11 Timed Prose:</b> Zero parentheses, zero AI-thesaurus bloat, natural paragraph rhythm.</div>
+        <div><b>4. Plain Year 11 Timed Prose:</b> Zero parentheses, zero unnecessary jargon, natural paragraph rhythm.</div>
       </div>
     </div>
     <div class="md-cap-strip md-cap-standalone">
@@ -2059,9 +2059,9 @@ export function renderCmePracticeASelfMark({ meta, pm, qrSvg, pageNo, totalPages
     <div class="sm-feedback-qr">
       <div class="sm-qr-box">${qrSvg(meta.mockReviewUrl)}</div>
       <div class="sm-qr-txt">
-        <div class="cp-qr-kicker">FREE DIGITAL TOOL &middot; ZERO LOGINS &middot; 100% PRIVATE IN YOUR BROWSER</div>
+        <div class="cp-qr-kicker">COMPANION DIGITAL TOOL &middot; NO APP NEEDED &middot; 100% PRIVATE IN YOUR BROWSER</div>
         <h3>Get Tailored Paper 2A Feedback &amp; a Revision Plan</h3>
-        <p>Scan this QR code to open HistoryStep&rsquo;s free <b>Mock Review Studio</b> with <b>all Paper 2A questions from page ${pm.practiceASec} pre-loaded</b>. Enter your marks above for targeted question advice and next-step revision links &mdash; zero sign-up or data upload.</p>
+        <p>Scan this QR code to open HistoryStep&rsquo;s <b>Mock Review Studio</b> with <b>all Paper 2A questions from page ${pm.practiceASec} pre-loaded</b>. Enter your marks above for targeted question advice and next-step revision links &mdash; no app needed and zero data upload.</p>
       </div>
     </div>
 
@@ -2423,9 +2423,9 @@ export function renderCmePracticeBSelfMark({ meta, pm, qrSvg, pageNo, totalPages
     <div class="sm-feedback-qr">
       <div class="sm-qr-box">${qrSvg(meta.mockReviewUrl2)}</div>
       <div class="sm-qr-txt">
-        <div class="cp-qr-kicker">FREE DIGITAL TOOL &middot; ZERO LOGINS &middot; 100% PRIVATE IN YOUR BROWSER</div>
+        <div class="cp-qr-kicker">COMPANION DIGITAL TOOL &middot; NO APP NEEDED &middot; 100% PRIVATE IN YOUR BROWSER</div>
         <h3>Get Tailored Paper 2B Feedback &amp; Final Exam Plan</h3>
-        <p>Scan this QR code to open HistoryStep&rsquo;s free <b>Mock Review Studio</b> with <b>all Paper 2B questions from page ${pm.practiceBSec} pre-loaded</b>. Enter your marks above for instant targeted advice &mdash; zero sign-up or data upload.</p>
+        <p>Scan this QR code to open HistoryStep&rsquo;s <b>Mock Review Studio</b> with <b>all Paper 2B questions from page ${pm.practiceBSec} pre-loaded</b>. Enter your marks above for instant targeted advice &mdash; no app needed and zero data upload.</p>
       </div>
     </div>
 
@@ -2437,7 +2437,7 @@ export function renderCmePracticeBSelfMark({ meta, pm, qrSvg, pageNo, totalPages
     </div>
 
     <div class="sm-retest-strip">
-      <b>QUIZ ANSWER KEY NEXT:</b> Turn over to <b>pages ${pm.quizAnsStart}&ndash;${pm.quizAnsEnd}</b> for the complete <b>Q1&ndash;Q120 Retrieval Answer Key</b> &mdash; then revisit p. ${pm.backInside} for free British Studio audio!
+      <b>QUIZ ANSWER KEY NEXT:</b> Turn over to <b>pages ${pm.quizAnsStart}&ndash;${pm.quizAnsEnd}</b> for the complete <b>Q1&ndash;Q120 Retrieval Answer Key</b> &mdash; then revisit p. ${pm.backInside} for companion British Studio audio!
     </div>
 
     <footer class="footer">
@@ -2933,10 +2933,10 @@ ${meta.kdpKeywords.map((k, i) => `${i + 1}. \`${k}\``).join('\n')}
   <li><b>Contents &amp; Spaced-Recall Tracker</b> (Blurt / Re-test / Ready mastery ticks), <b>50-Year Roadmap</b>, <b>25-row Re-Test List</b> &amp; <b>Who&rsquo;s Who Dossier (20 balanced figures &amp; institutions) + 15 Anchor Dates</b>.</li>
   <li><b>120 Quick-Fire Retrieval Quiz Questions</b> (KT 1–KT 3 + three Mixed-KT Challenges) with a <b>complete Answer Key at the back</b>.</li>
   <li><b>Paper 2P Exam Technique Cheat Sheet</b> (32 marks, 55 mins — updated 1h 50m Paper 2 timing &amp; 2025/2026+ split Q1(a)/(b) format), Top 8 Mark Caps, 10-Term Glossary &amp; <b>4 Annotated Grade 9 Worked Model Answers</b> (Q1 4+4m, Q2 Narrative 8m, Q3a &amp; Q3b Importance 8m each).</li>
-  <li><b>TWO Full Unseen Exam-Style Practice Papers (Option P5, 32 marks each!)</b>, each with <b>6 ruled timed writing pages</b> (12 total), complete Grade 9 worked answers for <b>all</b> Q3 choices, Self-Marking Guides, a Progress Comparison Tracker &amp; <b>free QR Mock Feedback Generators</b> (zero logins, 100% browser-private).</li>
-  <li><b>Free QR Digital Companion:</b> Scan any spread QR for British Studio 1-Min Audio Recaps, interactive Hide &amp; Blurt mode, and extra mock papers at historystep.co.uk (zero logins).</li>
+  <li><b>TWO Full Unseen Exam-Style Practice Papers (Option P5, 32 marks each!)</b>, each with <b>6 ruled timed writing pages</b> (12 total), complete Grade 9 worked answers for <b>all</b> Q3 choices, Self-Marking Guides, a Progress Comparison Tracker &amp; <b>QR Mock Feedback Generators</b> (no app needed, 100% browser-private).</li>
+  <li><b>Companion QR Audio &amp; Blurt Hub:</b> Scan any spread QR for British Studio 1-Min Audio Recaps, interactive Hide &amp; Blurt mode, and extra mock papers at historystep.co.uk (no app needed).</li>
 </ul>
-<p><b>100% genuine archives &amp; original Natural Earth cartography — zero AI-generated artwork.</b> Independent publication by HistoryStep; not endorsed by or affiliated with Pearson Education Ltd or Edexcel.</p>
+<p><b>100% genuine museum archives &amp; original Natural Earth cartography.</b> Independent publication by HistoryStep; not endorsed by or affiliated with Pearson Education Ltd or Edexcel.</p>
 \`\`\`
 
 ---

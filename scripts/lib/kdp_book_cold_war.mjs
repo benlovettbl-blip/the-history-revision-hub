@@ -115,12 +115,12 @@ export const COLD_WAR_META = {
     '6-Map Cold War Atlas, Summits & Leaders Guide, Trap Buster, 4 Annotated Models, TWO full 32-mark Unseen Paper 2P Mocks + Writing Pages & Feedback QRs.',
   backCoverV2Spec: 'EDEXCEL 1HI0/P4 · PAPER 2 (32 MARKS)',
   backCoverV2Lead:
-    'Everything you need for <b>Edexcel Superpower Relations &amp; the Cold War</b> (1941&ndash;91) in one 96-page A4 workbook &mdash; crisp topic notes, blurt sheets, 6 maps, free audio, and two unseen mocks.',
+    'Everything you need for <b>Edexcel Superpower Relations &amp; the Cold War</b> (1941&ndash;91) in one 96-page A4 workbook &mdash; crisp topic notes, blurt sheets, 6 maps, companion audio, and two unseen mocks.',
   backCoverPillar3Title: 'Maps, Quizzes &amp; 2 Mocks',
   backCoverPillar3Desc:
     '120 quick-fire quiz questions with answers, a 6-map atlas, Grade 9 models, and two 32-mark mocks.',
   backCoverLead:
-    'Everything you need <b>for Edexcel Paper 2 (Option P4)</b> in one calm 96-page workbook &mdash; updated for 2025/2026+ exams (1h 50m timing &amp; Q1a/1b format), with 12 blurt spreads, 6 maps, 120 quiz Qs, TWO unseen mocks, 18-fact night-before sheet, and free audio.',
+    'Everything you need <b>for Edexcel Paper 2 (Option P4)</b> in one calm 96-page workbook &mdash; updated for 2025/2026+ exams (1h 50m timing &amp; Q1a/1b format), with 12 blurt spreads, 6 maps, 120 quiz Qs, TWO unseen mocks, 18-fact night-before sheet, and companion audio.',
   backCoverDisclaimer:
     'Independent study guide aligned to Pearson Edexcel GCSE (9&ndash;1) History Paper 2 (Option P4, 2026+); not endorsed by or affiliated with Pearson Education Ltd. Cover: INF Treaty signing, White House (8 Dec 1987), Public Domain.',
   backCoverKts: [
@@ -138,7 +138,7 @@ export const COLD_WAR_META = {
   backCoverQuizBlurb:
     'Quick-fire recall questions across KT 1–KT 3 plus three Mixed-KT Challenges with a complete Answer Key at the back — ideal for solo checking or family quizzes.',
   copyrightProvenanceHtml:
-    '<p><b>Specification Update Notice (2025/2026+):</b> Fully aligned to Pearson Edexcel&rsquo;s revised Paper 2 assessment model: <b>1 hour 50 minutes</b> total exam time (55 minutes for Option P4 Period Study), split <b>Q1(a) &amp; Q1(b)</b> consequence stems (4 + 4 marks), removal of the Q2 Level 2 stimulus cap while enforcing the 3-aspect requirement for Level 3, and zero SPaG marks.</p><p><b>Archival &amp; Cartographic Provenance:</b> All six maps on pages 34&ndash;39 (1945 Four Zones 90&deg; hero plate, 1955 NATO vs Warsaw Pact, 1961 Berlin Wall, 1962 Cuban Missile Crisis, 1979 Afghanistan &amp; Carter Doctrine, and 1989&ndash;91 Collapse 90&deg; hero plate) plus the Tension Wave on page 41 are original HistoryStep Real-DEM engraved plates rendered from Natural Earth public-domain coastlines and open Terrarium elevation tiles (100% commercial Hub IP; zero AI artwork).</p>',
+    '<p><b>Specification Update Notice (2025/2026+):</b> Fully aligned to Pearson Edexcel&rsquo;s revised Paper 2 assessment model: <b>1 hour 50 minutes</b> total exam time (55 minutes for Option P4 Period Study), split <b>Q1(a) &amp; Q1(b)</b> consequence stems (4 + 4 marks), removal of the Q2 Level 2 stimulus cap while enforcing the 3-aspect requirement for Level 3, and zero SPaG marks.</p><p><b>Archival &amp; Cartographic Provenance:</b> All six maps on pages 34&ndash;39 (1945 Four Zones 90&deg; hero plate, 1955 NATO vs Warsaw Pact, 1961 Berlin Wall, 1962 Cuban Missile Crisis, 1979 Afghanistan &amp; Carter Doctrine, and 1989&ndash;91 Collapse 90&deg; hero plate) plus the Tension Wave on page 41 are original HistoryStep Real-DEM engraved plates rendered from Natural Earth public-domain coastlines and open Terrarium elevation tiles (100% original HistoryStep cartography).</p>',
   backInsideMockBullet:
     '<b>Mock Review Studio &amp; Self-Marking Feedback</b> &mdash; scan either Unseen Mock QR for instant gap analysis and targeted revision advice.',
   contentsMidWidgetHtml: `
@@ -1667,7 +1667,7 @@ export function renderColdWarModelsPage2({ pageNo, totalPages }) {
         <div><b>1. 4+ Aspects Included:</b> Trizonia + Deutschmark, June 1948 blockade, 275,000 Airlift flights, AND own-knowledge NATO (Apr 1949) + FRG/GDR (May &amp; Oct 1949).</div>
         <div><b>2. Clear Causal Glue:</b> &ldquo;In direct retaliation&rdquo;, &ldquo;Instead&rdquo;, &ldquo;Because shooting down&rdquo;, &ldquo;Consequently&rdquo;, &ldquo;prompting Stalin to&rdquo;.</div>
         <div><b>3. Strictly Inside 1948&ndash;49:</b> Moves cleanly from June 1948 through October 1949 without confusing the 1961 Wall.</div>
-        <div><b>4. Plain Timed Year 11 English:</b> Zero parentheses, zero AI-thesaurus bloat, and crisp factual recall.</div>
+        <div><b>4. Plain Timed Year 11 English:</b> Zero parentheses, zero unnecessary jargon, and crisp factual recall.</div>
       </div>
     </div>
     <div class="md-cap-strip md-cap-standalone">
@@ -2354,9 +2354,9 @@ export function renderColdWarPracticeASelfMark({ meta, pm, qrSvg, pageNo, totalP
     <div class="sm-feedback-qr">
       <div class="sm-qr-box">${qrSvg(meta.mockReviewUrl)}</div>
       <div class="sm-qr-txt">
-        <div class="cp-qr-kicker">FREE DIGITAL TOOL &middot; ZERO LOGINS &middot; 100% PRIVATE IN YOUR BROWSER</div>
+        <div class="cp-qr-kicker">COMPANION DIGITAL TOOL &middot; NO APP NEEDED &middot; 100% PRIVATE IN YOUR BROWSER</div>
         <h3>Get Tailored Paper 2A Feedback &amp; a Revision Plan</h3>
-        <p>Scan this QR code to open HistoryStep&rsquo;s free <b>Mock Review Studio</b> with <b>all Paper 2A questions from page ${pm.practiceASec} pre-loaded</b>. Enter your marks above for targeted question advice and next-step revision links &mdash; zero sign-up or data upload.</p>
+        <p>Scan this QR code to open HistoryStep&rsquo;s <b>Mock Review Studio</b> with <b>all Paper 2A questions from page ${pm.practiceASec} pre-loaded</b>. Enter your marks above for targeted question advice and next-step revision links &mdash; no app needed and zero data upload.</p>
       </div>
     </div>
 
@@ -2718,9 +2718,9 @@ export function renderColdWarPracticeBSelfMark({ meta, pm, qrSvg, pageNo, totalP
     <div class="sm-feedback-qr">
       <div class="sm-qr-box">${qrSvg(meta.mockReviewUrl2)}</div>
       <div class="sm-qr-txt">
-        <div class="cp-qr-kicker">FREE DIGITAL TOOL &middot; ZERO LOGINS &middot; 100% PRIVATE IN YOUR BROWSER</div>
+        <div class="cp-qr-kicker">COMPANION DIGITAL TOOL &middot; NO APP NEEDED &middot; 100% PRIVATE IN YOUR BROWSER</div>
         <h3>Get Tailored Paper 2B Feedback &amp; Final Exam Plan</h3>
-        <p>Scan this QR code to open HistoryStep&rsquo;s free <b>Mock Review Studio</b> with <b>all Paper 2B questions from page ${pm.practiceBSec} pre-loaded</b>. Enter your marks above for instant targeted advice &mdash; zero sign-up or data upload.</p>
+        <p>Scan this QR code to open HistoryStep&rsquo;s <b>Mock Review Studio</b> with <b>all Paper 2B questions from page ${pm.practiceBSec} pre-loaded</b>. Enter your marks above for instant targeted advice &mdash; no app needed and zero data upload.</p>
       </div>
     </div>
 
@@ -3352,10 +3352,10 @@ ${meta.kdpKeywords.map((k, i) => `${i + 1}. \`${k}\``).join('\n')}
   <li><b>${data.lessons.length} facing blurt spreads</b> (${data.lessons.length * 9} explained facts + causal links), Spaced-Recall Tracker, <b>Targets &amp; Scoreboard</b>, 50-Year Roadmap, 25-Row Re-Test List &amp; <b>Who&rsquo;s Who Dossier + 15 Anchor Dates</b>.</li>
   <li><b>6-Map Full-Width Cold War Crisis Atlas</b> (1945 Four Zones, 1955 NATO vs Warsaw Pact, 1961 Berlin Wall, 1962 Cuba, 1979 Afghanistan &amp; 1989–91 Collapse), <b>Summits &amp; Doctrines Matrix</b>, <b>US Presidents vs Soviet Leaders Alignment + Tension Wave</b>, <b>5-Trap Examiner Buster</b> (curing Hungary 1956 vs Prague 1968, 5 Leader Pairs &amp; Korea/Vietnam traps), and <b>Q2/Q3 Active Recall Drills</b>.</li>
   <li><b>120 Quick-Fire Retrieval Quiz Questions</b> (KT 1, KT 2, KT 3 + three Mixed-KT Challenges) with a <b>complete 6-page Answer Key</b> at the back.</li>
-  <li><b>2025/2026+ Paper 2P Exam Technique</b> (updated 1h 50m / 55-min timing, split Q1a/1b format &amp; Q2 3-aspect rule), Top 8 Mark Caps, <b>4 Annotated Grade 9 Models</b>, <b>10 Grade 5 &rarr; Grade 9 Examiner Upgrade Labs</b>, and <b>TWO Full Unseen 32-Mark Practice Papers</b> + 12 ruled writing pages, complete Grade 9 answers, Self-Marking Guides &amp; <b>free 1-Click Mock Feedback QRs</b>.</li>
-  <li><b>7-Day Exam Countdown &amp; 18-Fact Night-Before Sheet</b> + <b>Free QR Digital Companion</b> (12 British Studio 1-Min Audio Recaps &amp; Interactive Hide &amp; Blurt at historystep.co.uk — zero logins).</li>
+  <li><b>2025/2026+ Paper 2P Exam Technique</b> (updated 1h 50m / 55-min timing, split Q1a/1b format &amp; Q2 3-aspect rule), Top 8 Mark Caps, <b>4 Annotated Grade 9 Models</b>, <b>10 Grade 5 &rarr; Grade 9 Examiner Upgrade Labs</b>, and <b>TWO Full Unseen 32-Mark Practice Papers</b> + 12 ruled writing pages, complete Grade 9 answers, Self-Marking Guides &amp; <b>1-Click Mock Feedback QRs</b>.</li>
+  <li><b>7-Day Exam Countdown &amp; 18-Fact Night-Before Sheet</b> + <b>Companion QR Audio &amp; Blurt Hub</b> (12 British Studio 1-Min Audio Recaps &amp; Interactive Hide &amp; Blurt at historystep.co.uk — no app needed).</li>
 </ul>
-<p><b>100% genuine archives &amp; cartography — zero AI-generated artwork.</b> Independent publication by HistoryStep; not endorsed by or affiliated with Pearson Education Ltd or Edexcel.</p>
+<p><b>100% genuine museum archives &amp; original cartography.</b> Independent publication by HistoryStep; not endorsed by or affiliated with Pearson Education Ltd or Edexcel.</p>
 \`\`\`
 
 ---

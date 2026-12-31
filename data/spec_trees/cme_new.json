@@ -90,14 +90,14 @@
               "facts": [
                 "Over 250,000 Jewish Holocaust survivors remained in European Displaced Persons camps in 1945, and US President Truman urged Britain to issue 100,000 immediate immigration certificates.",
                 "Palestinian Arabs led by the Arab Higher Committee demanded an immediate halt to Jewish immigration and land sales alongside majority-rule Arab independence.",
-                "British Foreign Secretary Ernest Bevin enforced the 1939 White Paper quota of 1,500 immigrants per month to avoid alienating oil-producing Arab states."
+                "Britain’s post-war government enforced the 1939 White Paper quota of 1,500 immigrants per month to avoid alienating oil-producing Arab states."
               ],
               "examLens": {
                 "lensType": "Paper 2 Period Study",
                 "points": [
                   {
                     "label": "Q1 Consequence (4m)",
-                    "text": "Bevin's 1,500 monthly migration cap alienated the Jewish community and drove underground Zionist militias into armed insurgency against British rule."
+                    "text": "Britain's 1,500 monthly migration cap alienated the Jewish community and drove underground Zionist militias into armed insurgency against British rule."
                   },
                   {
                     "label": "Q2 Narrative Link (8m)",
@@ -109,7 +109,7 @@
                   }
                 ]
               },
-              "questionSearchTerm": "Bevin"
+              "questionSearchTerm": "1939 White Paper"
             },
             {
               "id": "kt1_1_a2",
@@ -131,7 +131,7 @@
                   },
                   {
                     "label": "Q2 Narrative Link (8m)",
-                    "text": "Leads from Bevin's strict immigration blockade → into Britain's February 1947 decision to hand the Palestine question to the United Nations."
+                    "text": "Leads from Britain's strict immigration blockade → into Britain's February 1947 decision to hand the Palestine question to the United Nations."
                   },
                   {
                     "label": "Q3 Importance (8m)",
@@ -191,7 +191,7 @@
                   },
                   {
                     "label": "Q2 Narrative Link (8m)",
-                    "text": "Leads from the expiry of the British Mandate on 14 May 1948 → into the 1949 Rhodes Armistice Agreements and the Palestinian refugee crisis."
+                    "text": "Leads from the expiry of the British Mandate on 14 May 1948 → into the 1949 Armistice Agreements and the Palestinian refugee crisis."
                   },
                   {
                     "label": "Q3 Importance (8m)",
@@ -218,9 +218,9 @@
               "title": "The 1949 Armistice Agreements and Territorial Changes (Green Line)",
               "dateTag": "1949–50",
               "lessonIndex": 2,
-              "recallPrompt": "How did the 1949 Rhodes Armistice Agreements redraw the map of former Mandatory Palestine?",
+              "recallPrompt": "How did the 1949 Armistice Agreements redraw the map of former Mandatory Palestine?",
               "facts": [
-                "Between February and July 1949, UN mediator Ralph Bunche brokered four bilateral armistices on Rhodes between Israel and Egypt, Lebanon, Jordan, and Syria.",
+                "Between February and July 1949, UN mediators brokered four bilateral armistice agreements between Israel and Egypt, Lebanon, Jordan, and Syria.",
                 "The Green Line ceasefire borders left Israel holding 78% of Mandatory Palestine—a major expansion beyond the 56% allocated under UN Resolution 181.",
                 "Jordan formally annexed the West Bank and East Jerusalem in 1950 while Egypt administered the Gaza Strip, leaving Palestinian Arabs without an independent state."
               ],
@@ -229,7 +229,7 @@
                 "points": [
                   {
                     "label": "Q1 Consequence (4m)",
-                    "text": "The Rhodes armistices ended full-scale combat along the Green Line but left Arab states refusing permanent peace treaties or diplomatic recognition of Israel."
+                    "text": "The 1949 armistice agreements ended full-scale combat along the Green Line but left Arab states refusing permanent peace treaties or diplomatic recognition of Israel."
                   },
                   {
                     "label": "Q2 Narrative Link (8m)",
@@ -310,7 +310,7 @@
               "lessonIndex": 2,
               "recallPrompt": "Why did relations between Israel and Egypt remain tense between the 1949 armistice and 1954?",
               "facts": [
-                "Despite signing the February 1949 Rhodes armistice, Egypt refused formal peace or recognition and maintained an active economic and diplomatic boycott of Israel.",
+                "Despite signing the February 1949 armistice, Egypt refused formal peace or recognition and maintained an active economic and diplomatic boycott of Israel.",
                 "Egyptian authorities barred Israeli ships and cargoes from transiting the Suez Canal and restricted Israeli naval access to Eilat through the Straits of Tiran.",
                 "Palestinian fedayeen infiltrations launched from Egyptian-administered Gaza triggered harsh IDF retaliatory raids, steadily escalating frontier bloodshed before 1955."
               ],

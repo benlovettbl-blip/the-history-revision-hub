@@ -295,16 +295,16 @@ const ENQUIRIES = [
     versoSubtitle: 'Part I: Post-War Insurgency, King David Hotel & UN Resolution 181',
     rectoSubtitle: 'Part II: The 1948 Declaration, Arab Invasion & The Green Line',
     rectoAnchor:
-      'The 1948 military victory and the Rhodes armistices established the Green Line, securing Israeli sovereignty while permanently dividing historical Palestine.',
+      'The 1948 military victory and the 1949 armistices established the Green Line, securing Israeli sovereignty while permanently dividing historical Palestine.',
     enquiry:
       'How did the Zionist paramilitary insurgency break British will and secure the State of Israel in the 1948 War?',
     block1: {
       ref: '2.1',
-      question: 'Why did Bevin strictly enforce the 1,500 monthly refugee immigration limit?',
+      question: 'Why did Britain strictly enforce the 1,500 monthly refugee immigration limit?',
       date: '1945–1946',
       title: 'Holocaust Survivors, The White Paper & Zionist Insurgency',
       paras: [
-        'In the summer of 1945, the liberation of Nazi concentration camps confronted the world with the horrifying reality of the Holocaust: six million European Jews had been murdered. Over 250,000 traumatised Jewish survivors remained languishing in squalid Displaced Persons camps across Germany and Austria, desperate to emigrate to Palestine. Newly elected British Prime Minister Clement Attlee and Foreign Secretary Ernest Bevin, terrified of alienating oil-rich Arab nations, strictly enforced the 1939 White Paper quota of 1,500 immigrants per month, intercepting refugee ships and deporting Holocaust survivors to barbed-wire detention camps on Cyprus.',
+        'In the summer of 1945, the liberation of Nazi concentration camps confronted the world with the horrifying reality of the Holocaust: six million European Jews had been murdered. Over 250,000 traumatised Jewish survivors remained languishing in squalid Displaced Persons camps across Germany and Austria, desperate to emigrate to Palestine. Newly elected British Prime Minister Clement Attlee and Britain’s Foreign Office, terrified of alienating oil-rich Arab nations, strictly enforced the 1939 White Paper quota of 1,500 immigrants per month, intercepting refugee ships and deporting Holocaust survivors to barbed-wire detention camps on Cyprus.',
         'In response, the three major Zionist underground paramilitary groups formed the United Resistance Movement. The Haganah (the official defense force of the Jewish Agency, led by David Ben-Gurion) organized the clandestine Aliyah Bet immigration network, sailing rickety vessels through the British naval blockade. Simultaneously, radical right-wing militant groups—the Irgun (commanded by Menachem Begin) and the Lehi (the Stern Gang)—unleashed a ferocious guerrilla war against British infrastructure, ambushing patrols, blowing up rail junctions, and assassinating police officers.',
       ],
     },
@@ -315,7 +315,7 @@ const ENQUIRIES = [
       title: 'The King David Hotel Bombing, Sergeants Affair & UN Handover',
       paras: [
         'On 22 July 1946, the Zionist insurgency reached a devastating climax. Disguised as milkmen delivering dairy churns, Irgun militants smuggled 350 kilograms of explosives into the basement restaurant of the King David Hotel in Jerusalem—the headquarters of the British civil administration and military command. The resulting explosion collapsed the entire six-story south-west wing into rubble, killing 91 people, including British officers, Arab civil servants, and Jewish secretaries. The attack sent shockwaves through Westminster and cemented British public weariness with the mandate. The audacity of the bombing shocked the British establishment to its core.',
-        'Tensions escalated further in July 1947 with the "Sergeants Affair," when the Irgun kidnapped and hanged two British intelligence sergeants in retaliation for the execution of three Irgun members, booby-trapping their corpses in a net of eucalyptus trees. When the British navy boarded the refugee ship SS Exodus in international waters, forcing 4,500 Holocaust survivors back to British-occupied Germany in full glare of global media, British prestige collapsed. Exhausted by wartime debt and imperial overreach, Foreign Secretary Bevin announced in February 1947 that Britain was handing the "insoluble problem" of Palestine to the United Nations.',
+        'Tensions escalated further in July 1947 with the "Sergeants Affair," when the Irgun kidnapped and hanged two British intelligence sergeants in retaliation for the execution of three Irgun members, booby-trapping their corpses in a net of eucalyptus trees. When the British navy boarded the refugee ship SS Exodus in international waters, forcing 4,500 Holocaust survivors back to British-occupied Germany in full glare of global media, British prestige collapsed. Exhausted by wartime debt and imperial overreach, Britain’s government announced in February 1947 that Britain was handing the "insoluble problem" of Palestine to the United Nations.',
       ],
     },
     block3: {
@@ -335,7 +335,7 @@ const ENQUIRIES = [
       title: 'The Proclamation of Israel, The Arab Invasion & The Green Line',
       paras: [
         'On 14 May 1948, eight hours before the final British High Commissioner sailed from Haifa, David Ben-Gurion stood beneath a portrait of Theodor Herzl in the Tel Aviv Museum and read the Declaration of Independence, proclaiming the State of Israel. The following morning, armies from five Arab nations—Egypt, Syria, Transjordan, Iraq, and Lebanon—invaded Palestine to crush the fledgling state. Despite initial Arab advances, the newly unified Israel Defense Forces (IDF) proved superior in discipline, organization, and motivation, having mobilized 60,000 troops under unified command.',
-        'During the crucial four-week UN **First Truce** in June 1948, Israel bypassed the international arms embargo by purchasing fighter aircraft, artillery, and rifles from Czechoslovakia (with Soviet approval). When fighting resumed, the IDF launched sweeping counter-offensives (Operations Yoav and Horev), driving Egyptian forces out of the Negev and capturing Galilee. Between February and July 1949, UN mediator Ralph Bunche brokered bilateral armistice agreements on the island of Rhodes. The resulting ceasefire borders—known as the "Green Line"—left Israel in control of 78% of Mandatory Palestine, while Transjordan annexed the West Bank and East Jerusalem, and Egypt occupied the Gaza Strip. This armistice partition established thirty years of confrontation.',
+        'During the crucial four-week UN **First Truce** in June 1948, Israel bypassed the international arms embargo by purchasing fighter aircraft, artillery, and rifles from Czechoslovakia (with Soviet approval). When fighting resumed, the IDF launched sweeping counter-offensives (Operations Yoav and Horev), driving Egyptian forces out of the Negev and capturing Galilee. Between February and July 1949, UN mediators brokered separate bilateral armistice agreements between Israel and Egypt, Lebanon, Jordan, and Syria. The resulting ceasefire borders—known as the "Green Line"—left Israel in control of 78% of Mandatory Palestine, while Transjordan annexed the West Bank and East Jerusalem, and Egypt occupied the Gaza Strip. This armistice partition established thirty years of confrontation.',
       ],
     },
     ktCode: 'KT 1.1',
@@ -420,7 +420,7 @@ const ENQUIRIES = [
       date: '1956',
       title: 'The Aswan Dam Cancellation & Nationalisation of the Suez Canal',
       paras: [
-        "Nasser’s central ambition was to industrialise Egypt by constructing the massive Aswan High Dam across the River Nile to provide electricity and control annual floods. Furious at Nasser's recognition of Communist China and his flirtation with Moscow, US Secretary of State John Foster Dulles abruptly cancelled a promised $56 million World Bank loan package in July 1956, expecting to humiliate the Egyptian leader and topple his government.",
+        "Nasser’s central ambition was to industrialise Egypt by constructing the massive Aswan High Dam across the River Nile to provide electricity and control annual floods. Furious at Nasser's recognition of Communist China and his flirtation with Moscow, the United States abruptly cancelled a promised $56 million World Bank loan package in July 1956, expecting to humiliate the Egyptian leader and topple his government.",
         'Nasser’s retaliation was audacious and swift. On 26 July 1956, speaking before an ecstatic crowd of 250,000 in Alexandria, Nasser pronounced the codeword "de Lesseps" (the French engineer who built the canal). At that signal, Egyptian troops stormed the headquarters of the Universal Suez Canal Company, seizing control of the vital international waterway. Nasser declared that Egypt would use the canal’s $100 million annual toll revenues to fund the Aswan Dam. British Prime Minister Anthony Eden denounced Nasser as a "Moslem Mussolini" who had "his thumb on Britain\'s windpipe," privately vowing to destroy him. Nasser’s charismatic oratory rallied millions across the Arab world, positioning Cairo as the epicentre of anti-imperial resistance.',
       ],
     },
@@ -591,7 +591,7 @@ const ENQUIRIES = [
       date: 'Nov 1967',
       title: 'UN Resolution 242 & The "Land for Peace" Principle',
       paras: [
-        'On 22 November 1967, after months of tortuous international diplomacy, the United Nations Security Council unanimously adopted Resolution 242. Drafted by British Ambassador Lord Caradon, Resolution 242 established the foundational "Land for Peace" benchmark that would underpin all subsequent Arab-Israeli peace negotiations for the next half-century. The resolution balanced two core principles: the "inadmissibility of the acquisition of territory by war" and the "withdrawal of Israeli armed forces from territories occupied in the recent conflict," paired with the "termination of all claims or states of belligerency and respect for the sovereignty of every state in the area to live in peace within secure and recognized boundaries." The diplomatic compromise balanced territorial withdrawal against recognized regional sovereignty and secure boundaries.',
+        'On 22 November 1967, after months of tortuous international diplomacy, the United Nations Security Council unanimously adopted Resolution 242. Drafted by British UN diplomats, Resolution 242 established the foundational "Land for Peace" benchmark that would underpin all subsequent Arab-Israeli peace negotiations for the next half-century. The resolution balanced two core principles: the "inadmissibility of the acquisition of territory by war" and the "withdrawal of Israeli armed forces from territories occupied in the recent conflict," paired with the "termination of all claims or states of belligerency and respect for the sovereignty of every state in the area to live in peace within secure and recognized boundaries." The diplomatic compromise balanced territorial withdrawal against recognized regional sovereignty and secure boundaries.',
         'Crucially, the English text intentionally omitted the definite article "the," calling for withdrawal from "territories occupied" rather than "the territories occupied"—an ambiguity that allowed Israel to argue it was not required to return all captured land. Crucially, the resolution treated Palestinians purely as a "refugee problem," failing to acknowledge Palestinian national identity or political rights, causing both the PLO and Syria to reject it outright. Resolution 242’s linguistic ambiguity allowed both sides to interpret its withdrawal clauses to suit their conflicting territorial ambitions.',
       ],
     },
@@ -890,7 +890,7 @@ const QUIZ_QUESTIONS = {
     'What UN Resolution passed on 29 November 1947 to partition Palestine into Arab and Jewish states?',
     'On what date did David Ben-Gurion proclaim the establishment of the State of Israel?',
     'Which European nation supplied fighter aircraft and weapons to Israel during the 1948 truce?',
-    'What term describes the 1949 armistice ceasefire boundaries established on the island of Rhodes?',
+    'What term describes the 1949 armistice ceasefire boundaries agreed between Israel and four Arab states?',
   ],
   card2: [
     "What Arabic term, meaning 'The Catastrophe', describes the mass displacement of 700,000 Palestinians?",

@@ -123,12 +123,12 @@ export const CRIME_META = {
     'Whitechapel Map, Q2(b) Archive Matcher, 1,000-Year Matrix, 4 Models, Unseen 52m Paper 1 + 8 Writing Pages & QR.',
   backCoverV2Spec: 'EDEXCEL 1HI0/10 · PAPER 1 (52 MARKS)',
   backCoverV2Lead:
-    'Everything you need for <b>Edexcel Crime &amp; Punishment</b> (c1000&ndash;present &amp; Whitechapel) in one 98-page A4 workbook &mdash; crisp topic notes, blurt sheets, free audio, and a full unseen Paper 1 mock.',
+    'Everything you need for <b>Edexcel Crime &amp; Punishment</b> (c1000&ndash;present &amp; Whitechapel) in one 98-page A4 workbook &mdash; crisp topic notes, blurt sheets, companion audio, and a full unseen Paper 1 mock.',
   backCoverPillar3Title: 'Quizzes &amp; Unseen Mock',
   backCoverPillar3Desc:
     '120 quick-fire quiz questions with answers, Whitechapel map, 4 Grade 9 models, and a full 52-mark Paper 1.',
   backCoverLead:
-    'Everything you need <b>for Edexcel Paper 1 (Option 10)</b> in one calm 98-page workbook &mdash; 21 blurt spreads, Whitechapel map, 120 quiz questions, unseen mock &amp; free audio.',
+    'Everything you need <b>for Edexcel Paper 1 (Option 10)</b> in one calm 98-page workbook &mdash; 21 blurt spreads, Whitechapel map, 120 quiz questions, unseen mock &amp; companion audio.',
   backCoverDisclaimer:
     'Independent study guide aligned to Pearson Edexcel GCSE (9&ndash;1) History Paper 1 (Option 10, 2026+); not endorsed by or affiliated with Pearson Education Ltd.<br>Cover: Bow Street Office, Rowlandson &amp; Pugin (1808), British Library / Wikimedia Commons (Public Domain).',
   backCoverKts: [
@@ -148,7 +148,7 @@ export const CRIME_META = {
   backCoverQuizBlurb:
     '120 quick-fire recall questions across KT 1–KT 5 plus a 20-question Mixed-Era Synoptic Challenge with a keyword-bolded Answer Key at the back — ideal for solo checking or family quizzes.',
   copyrightProvenanceHtml:
-    '<p><b>Specification Accuracy Notice:</b> Written strictly from Pearson Edexcel&rsquo;s <b>c1000</b> starting point (including Anglo-Saxon tithings, hue and cry, Wergild, and the 1066 Norman Conquest &mdash; zero OCR c1250 drift). English witchcraft sentences under the 1542, 1563, and 1604 Acts are accurately stated as <b>hanging</b>, never burning. Aligned to the June 2024+ mark scheme (3-aspect rule for Level 4; 4 SPaG marks on Q5/Q6 only).</p><p><b>Archival &amp; Cartographic Provenance:</b> Cover plate (<i>Bow Street Office</i>, 1808), Worked Models Source A (Gustave Dor&eacute;, <i>Wentworth Street</i>, 1872), Unseen Source A (<i>Punch</i>, 22 Sep 1888), and Unseen Source B (Metropolitan Police Notice, 30 Sep 1888, TNA MEPO 3/140) are 100% genuine Public Domain / expired Crown Copyright archives. The Whitechapel precinct schematic on page 52 is original HistoryStep IP (zero AI artwork).</p>',
+    '<p><b>Specification Accuracy Notice:</b> Written strictly from Pearson Edexcel&rsquo;s <b>c1000</b> starting point (including Anglo-Saxon tithings, hue and cry, Wergild, and the 1066 Norman Conquest &mdash; zero OCR c1250 drift). English witchcraft sentences under the 1542, 1563, and 1604 Acts are accurately stated as <b>hanging</b>, never burning. Aligned to the June 2024+ mark scheme (3-aspect rule for Level 4; 4 SPaG marks on Q5/Q6 only).</p><p><b>Archival &amp; Cartographic Provenance:</b> Cover plate (<i>Bow Street Office</i>, 1808), Worked Models Source A (Gustave Dor&eacute;, <i>Wentworth Street</i>, 1872), Unseen Source A (<i>Punch</i>, 22 Sep 1888), and Unseen Source B (Metropolitan Police Notice, 30 Sep 1888, TNA MEPO 3/140) are 100% genuine Public Domain / expired Crown Copyright archives. The Whitechapel precinct schematic on page 52 is original HistoryStep cartography.</p>',
   backInsideMockBullet:
     '<b>Full Printable Mock Papers &amp; Mark Schemes</b> &mdash; practise Paper 1 Option 10 under authentic 1 hr 20 min timing.',
   contentsBackmatterHtml: `
@@ -1833,9 +1833,9 @@ export function renderCrimePracticeSelfMarkPage({ meta, pm, qrSvg, pageNo, total
     <div class="sm-feedback-qr">
       <div class="sm-qr-box">${qrSvg(meta.mockReviewUrl)}</div>
       <div class="sm-qr-txt">
-        <div class="cp-qr-kicker">FREE DIGITAL TOOL &middot; ZERO LOGINS &middot; 100% PRIVATE IN YOUR BROWSER</div>
+        <div class="cp-qr-kicker">COMPANION DIGITAL TOOL &middot; NO APP NEEDED &middot; 100% PRIVATE IN YOUR BROWSER</div>
         <h3>Get Tailored Question Feedback &amp; a Personalised Revision Plan</h3>
-        <p>Scan this QR code to open HistoryStep&rsquo;s free <b>Mock Review Studio</b> with <b>all 7 questions from pages ${pm.practiceSecA}&ndash;${pm.practiceSecB} pre-loaded</b>. Enter your marks (picking Q5 or Q6) for instant targeted advice &mdash; zero sign-up or data upload.</p>
+        <p>Scan this QR code to open HistoryStep&rsquo;s <b>Mock Review Studio</b> with <b>all 7 questions from pages ${pm.practiceSecA}&ndash;${pm.practiceSecB} pre-loaded</b>. Enter your marks (picking Q5 or Q6) for instant targeted advice &mdash; no app needed and zero data upload.</p>
       </div>
     </div>
 
@@ -2040,11 +2040,11 @@ ${meta.kdpKeywords.map((k, i) => `${i + 1}. \`${k}\``).join('\n')}
   <li><b>Whitechapel Precinct Map &amp; Q2(b) Archive Source Matcher</b> (stops students losing marks to vague &ldquo;police records&rdquo; answers!).</li>
   <li><b>1,000-Year Change vs Continuity Matrix</b> + <b>6 Examiner Confusion Busters</b> (Tolpuddle vs COs, Separate vs Silent, English witches hanged not burned, c1000 vs OCR c1250) + <b>+4 SPaG Spelling Bank</b>.</li>
   <li><b>120 Quick-Fire Retrieval Quiz Questions</b> (KT 1–KT 5 + 20-question Mixed-Era Synoptic Challenge) with a <b>complete 6-page Answer Key</b>.</li>
-  <li><b>Full Unseen 52-Mark Practice Paper 1</b> + <b>8 ruled timed writing pages</b> + complete Grade 9 worked answers (covering Q1–Q4 AND BOTH Q5 &amp; Q6 + SPaG) + <b>free QR Mock Review Studio</b>.</li>
+  <li><b>Full Unseen 52-Mark Practice Paper 1</b> + <b>8 ruled timed writing pages</b> + complete Grade 9 worked answers (covering Q1–Q4 AND BOTH Q5 &amp; Q6 + SPaG) + <b>QR Mock Review Studio</b>.</li>
   <li><b>7-Day Exam Countdown &amp; Night-Before 18 Killer Facts Sheet</b> + Paper 1 1h 20m Exam-Room Clock.</li>
-  <li><b>Free QR Digital Companion:</b> British Studio 1-Min Audio Recaps &amp; Hide &amp; Blurt mode at historystep.co.uk (zero logins, zero ads).</li>
+  <li><b>Companion QR Audio &amp; Blurt Hub:</b> British Studio 1-Min Audio Recaps &amp; Hide &amp; Blurt mode at historystep.co.uk (no app needed).</li>
 </ul>
-<p><b>100% genuine Public Domain museum archives — zero AI-generated artwork.</b> Independent publication by HistoryStep; not endorsed by or affiliated with Pearson Education Ltd or Edexcel.</p>
+<p><b>100% genuine Public Domain museum archives.</b> Independent publication by HistoryStep; not endorsed by or affiliated with Pearson Education Ltd or Edexcel.</p>
 \`\`\`
 
 ---

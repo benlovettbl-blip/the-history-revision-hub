@@ -10,7 +10,7 @@
   ],
   "voiceLabel": "2-Voice Studio British — Zero Music",
   "lessonCount": 16,
-  "totalDurationSec": 1055.8,
+  "totalDurationSec": 1056.4,
   "lessons": [
     {
       "id": "lesson_0",
@@ -220,14 +220,14 @@
           "color": "#38BDF8",
           "judgementLine": "Drove British officials behind barbed wire",
           "boost": [
-            "Ernest Bevin kept quota",
+            "British government kept quota",
             "Irgun, Lehi & Haganah",
             "Operation Agatha (1946)"
           ],
           "boostDetails": [
             {
-              "title": "Bevin Enforces the 1,500 Monthly Cap",
-              "detail": "Despite 250,000 Holocaust survivors stranded in European camps, Foreign Secretary Ernest Bevin kept the 1939 White Paper limit of 1,500 arrivals monthly. He feared an Arab revolt would endanger British oil supplies and Suez bases.",
+              "title": "Britain Enforces the 1,500 Monthly Cap",
+              "detail": "Despite 250,000 Holocaust survivors stranded in European camps, Britain’s Foreign Office kept the 1939 White Paper limit of 1,500 arrivals monthly. British ministers feared an Arab revolt would endanger British oil supplies and Suez bases.",
               "link": "This refusal satisfied neither side and deepened anger toward Britain's unworkable Mandate rule."
             },
             {
@@ -265,7 +265,7 @@
             },
             {
               "title": "SS Exodus Refugees Sent to Hamburg",
-              "detail": "In July 1947, the Royal Navy intercepted the SS Exodus carrying roughly 4,500 Holocaust survivors toward Palestine without visas. Ernest Bevin ordered them returned to British-occupied Germany, where reporters filmed their forced removal at Hamburg.",
+              "detail": "In July 1947, the Royal Navy intercepted the SS Exodus carrying roughly 4,500 Holocaust survivors toward Palestine without visas. Britain’s government ordered them returned to British-occupied Germany, where reporters filmed their forced removal at Hamburg.",
               "link": "It wrecked Britain's global standing and showed Britain could no longer keep control of Palestine."
             },
             {
@@ -391,8 +391,8 @@
       "lensLabel": "3 STEPS + TURNING POINT",
       "hookQuestion": "How Did Israel Win the 1948–49 War?",
       "audioPath": "/audio/rapid_recap/cme_new/rapid_map_lesson_2a.mp3",
-      "totalAudioDuration": 67.27,
-      "avgWpm": 136.5,
+      "totalAudioDuration": 67.88,
+      "avgWpm": 134.4,
       "nodes": [
         {
           "tag": "14–15 MAY 1948",
@@ -462,28 +462,28 @@
         },
         {
           "tag": "JULY 1948–1949",
-          "headline": "IDF Push & Rhodes Armistices",
+          "headline": "IDF Push & 1949 Armistices",
           "chips": [
             "Broke Egyptian lines",
-            "4 Rhodes armistices",
+            "4 armistices (1949)",
             "Armistices, not peace"
           ],
           "color": "#FB7185",
           "judgementLine": "Sealed battlefield win without real peace",
           "boost": [
-            "Dr Ralph Bunche chaired",
+            "UN mediators chaired",
             "Egypt, Jordan, Syria, Leb.",
             "Green Line ceasefire"
           ],
           "boostDetails": [
             {
-              "title": "Ralph Bunche Chairs the Rhodes Talks",
-              "detail": "Between February and July 1949, acting UN mediator Ralph Bunche chaired separate talks on the island of Rhodes. His work ended open fighting, though Arab states still refused to sign peace treaties with Israel.",
+              "title": "UN Mediates the 1949 Armistice Talks",
+              "detail": "Between February and July 1949, United Nations mediators chaired separate bilateral talks. Their mediation ended open fighting, though Arab states still refused to sign peace treaties with Israel.",
               "link": "These talks ended the fighting and locked in Israel's gains through UN-watched ceasefire lines."
             },
             {
               "title": "Four Separate Armistices Signed",
-              "detail": "At Rhodes in 1949, Israel signed four separate armistice agreements with Egypt, Lebanon, Jordan, and Syria, while Iraq withdrew unsigned. Open warfare halted, yet Arab governments refused peace treaties and Egypt barred Israeli Suez shipping.",
+              "detail": "In 1949, Israel signed four separate armistice agreements with Egypt, Lebanon, Jordan, and Syria, while Iraq withdrew unsigned. Open warfare halted, yet Arab governments refused peace treaties and Egypt barred Israeli Suez shipping.",
               "link": "It confirmed Israeli military victory while leaving deep hostility unresolved along every border."
             },
             {
@@ -526,41 +526,41 @@
         {
           "stageIdx": 3,
           "start": 26.73,
-          "dur": 10.43,
-          "voiceEnd": 9.63,
-          "spoken": "Third, reinforced Israeli brigades broke Egyptian lines in July before four Rhodes armistices ended fighting in 1949, bringing armistices, not lasting peace."
+          "dur": 11.04,
+          "voiceEnd": 10.24,
+          "spoken": "Third, reinforced Israeli brigades broke Egyptian lines in July before four 1949 armistice agreements ended fighting, bringing ceasefires, not lasting peace."
         },
         {
           "stageIdx": 4,
-          "start": 37.16,
+          "start": 37.77,
           "dur": 4.929,
           "voiceEnd": 4.559,
           "spoken": "Verdict: the June truce and Czech arms turned the war. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 42.089,
+          "start": 42.699,
           "dur": 6.33,
           "voiceEnd": 5.95,
           "spoken": "On point one, early Arab coordination faltered, though Jordan's Arab Legion took East Jerusalem."
         },
         {
           "stageIdx": 6,
-          "start": 48.419,
+          "start": 49.029,
           "dur": 6.78,
           "voiceEnd": 6.4,
           "spoken": "Most crucially, point two, using that four-week truce to rearm and unite transformed Israel's fighting power."
         },
         {
           "stageIdx": 7,
-          "start": 55.199,
+          "start": 55.809,
           "dur": 6.08,
           "voiceEnd": 5.58,
           "spoken": "On point three, separate truces ended open battle yet left every core dispute unresolved."
         },
         {
           "stageIdx": 8,
-          "start": 61.279,
+          "start": 61.889,
           "dur": 5.99,
           "voiceEnd": 5.24,
           "spoken": "Or argue: Disunity among the five invading Arab states mattered more than Czech rifles."
@@ -646,7 +646,7 @@
           ]
         },
         {
-          "tag": "1949 RHODES",
+          "tag": "1949 ARMISTICES",
           "headline": "Green Line & Suez Blockade",
           "chips": [
             "Israel held 78% of land",
@@ -787,7 +787,7 @@
             },
             {
               "title": "US Cancels the Aswan High Dam Loan",
-              "detail": "Washington and London initially offered a $56 million World Bank loan to help Nasser build the Aswan High Dam. After Egypt bought Soviet arms and recognised Communist China in May 1956, John Foster Dulles cancelled the loan.",
+              "detail": "Washington and London initially offered a $56 million World Bank loan to help Nasser build the Aswan High Dam. After Egypt bought Soviet arms and recognised Communist China in May 1956, the United States cancelled the loan.",
               "link": "It triggered Nasser's dramatic nationalisation of the Suez Canal Company just two months later."
             },
             {
@@ -1548,19 +1548,19 @@
           "color": "#F59E0B",
           "judgementLine": "Vague wording blocked one clear deal",
           "boost": [
-            "Lord Caradon drafted",
+            "British UN diplomats drafted",
             "French: des territoires",
             "Refugee problem only"
           ],
           "boostDetails": [
             {
-              "title": "Lord Caradon Drafted Resolution 242",
-              "detail": "British diplomat Lord Caradon drafted UN Security Council Resolution 242, adopted unanimously on 22 November 1967. It linked Israeli withdrawal from occupied land to every state’s right to live within secure and recognised borders.",
+              "title": "UN Adopts Resolution 242 (\"Land for Peace\")",
+              "detail": "British UN diplomats drafted UN Security Council Resolution 242, adopted unanimously on 22 November 1967. It linked Israeli withdrawal from occupied land to every state’s right to live within secure and recognised borders.",
               "link": "It offered a Land for Peace blueprint, yet vague wording prevented practical agreement after 1967."
             },
             {
               "title": "Translation Dispute Split Resolution 242",
-              "detail": "Caradon omitted the word \"the\" before \"territories occupied\" in English, letting Israel claim room for defensible border adjustments. Arab governments cited the French text, des territoires occupés, as requiring withdrawal from all occupied territories.",
+              "detail": "The British drafters omitted the word \"the\" before \"territories occupied\" in English, letting Israel claim room for defensible border adjustments. Arab governments cited the French text, des territoires occupés, as requiring withdrawal from all occupied territories.",
               "link": "This unclear wording let both sides accept the text while expecting very different outcomes."
             },
             {

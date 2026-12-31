@@ -1101,8 +1101,8 @@ function rewritePrintPhrasesForKindle(rawHtml) {
   s = s.replace(/page\s+\d+\s+Source\s+([A-C])/gi, 'Source $1');
   s = s.replace(/page\s+\d+/gi, 'the previous chapter');
   s = s.replace(/Instant\s+Feedback\s+QR/gi, 'Instant Online Feedback Link');
-  s = s.replace(/free\s+QR\s+Mock\s+Feedback\s+Generator/gi, 'free online Mock Feedback Generator');
-  s = s.replace(/Scan\s+(?:the|this)\s+QR\s+code[^.<]*/gi, 'Tap the free companion link');
+  s = s.replace(/free\s+QR\s+Mock\s+Feedback\s+Generator/gi, 'online Mock Feedback Generator');
+  s = s.replace(/Scan\s+(?:the|this)\s+QR\s+code[^.<]*/gi, 'Tap the companion link');
   s = s.replace(/with\s+8\s+Ruled\s+Timed\s+Exam\s+Writing\s+Pages/gi, 'to write on paper or type alongside your screen');
   s = s.replace(/\+\s*8\s+Ruled\s+Writing\s+Pages/gi, '(write answers on paper under timed conditions)');
   s = s.replace(/Use the 8 ruled writing pages[^.<]*/gi, 'Write your timed answers on lined paper or in a notebook');
@@ -2009,7 +2009,7 @@ async function renderKindleCoverJpeg({ cfg, coverSourceAbs, outPath }) {
     <div class="body">
       <div class="inner-frame">
         <div class="digital-badge">${htmlEsc(cfg.coverBadgeText)}</div>
-        <div class="exam-line">FOR EDEXCEL GCSE (9&ndash;1) HISTORY &middot; 2026+ EDITION</div>
+        <div class="exam-line">FOR EDEXCEL GCSE (9&ndash;1) HISTORY &middot; CURRENT SPEC EDITION</div>
         <h1 class="title">${htmlEsc(cfg.meta.displayTitle)}</h1>
         <p class="sub">${htmlEsc(cfg.shortKindleSub).replace(/\n/g, '<br />')}</p>
 
@@ -2020,7 +2020,7 @@ async function renderKindleCoverJpeg({ cfg, coverSourceAbs, outPath }) {
 
         <figure class="plate">
           <div class="audio-chip">
-            <b>FREE AUDIO</b>
+            <b>AUDIO INCLUDED</b>
             <span>TAP TO LISTEN</span>
           </div>
           <div class="plate-mat">
@@ -2191,13 +2191,13 @@ function buildTitleAndCopyrightBody(cfg, lessonCount, totalFacts) {
 
   <div class="k-box k-box-gold">
     <span class="k-pill">Kindle Digital Guide</span>
-    <p><strong>Designed for phone, tablet &amp; Kindle reading — NOT a write-in workbook.</strong> All blank blurt writing lines have been removed for smooth reflowable reading. Instead, every topic includes a clickable link to its free British Studio 1-Min Audio Recap, quick oral self-test prompts, and a hyperlinked 120-Question tap-to-answer quiz.</p>
+    <p><strong>Designed for phone, tablet &amp; Kindle reading — NOT a write-in workbook.</strong> All blank blurt writing lines have been removed for smooth reflowable reading. Instead, every topic includes a clickable link to its British Studio 1-Min Audio Recap, quick oral self-test prompts, and a hyperlinked 120-Question tap-to-answer quiz.</p>
   </div>
 
   <h2>How to Use This Digital Guide</h2>
   <ol>
     <li><strong>Read a 1-Min Knowledge Card</strong> — learn the 3 pillars, 9 explained specifics, causal links, Verdict, and <em>Or argue</em> counter-point.</li>
-    <li><strong>Tap the Free Audio Link</strong> — open the matched British Studio 1-Min Audio Recap directly on <a href="${xmlEscAttr(hubUrl)}">historystep.co.uk/${xmlEscText(cfg.meta.slug)}</a> (zero logins, zero ads).</li>
+    <li><strong>Tap the Audio Link</strong> — open the matched British Studio 1-Min Audio Recap directly on <a href="${xmlEscAttr(hubUrl)}">historystep.co.uk/${xmlEscText(cfg.meta.slug)}</a> (no app needed).</li>
     <li><strong>Self-Test Aloud or on Paper</strong> — use the quick oral self-test prompt at the bottom of each card, then jump straight into the <strong>120-Question Quick-Fire Quiz</strong> with tap-to-answer links.</li>
     <li><strong>Practise Under Timed Conditions</strong> — work through the Exam Technique sheet, Grade 9 Worked Models, and Unseen Practice Paper using lined paper or a notebook, then self-mark with the full answers.</li>
   </ol>
@@ -2210,9 +2210,9 @@ function buildTitleAndCopyrightBody(cfg, lessonCount, totalFacts) {
   <p>&copy; 2026 HistoryStep. All rights reserved. No part of this publication may be reproduced, distributed, or transmitted without prior written permission, except for brief quotations in reviews or personal study.</p>
 
   <div class="k-box">
-    <p><strong>Independent Study Guide Disclaimer:</strong> Aligned to <strong>Pearson Edexcel GCSE (9&ndash;1) History ${xmlEscText(cfg.meta.examPaper)}</strong> (${xmlEscText(cfg.meta.specCode)}, 2026 onwards). <strong>Independent study guide — not affiliated with or endorsed by Pearson Edexcel</strong> or Pearson Education Ltd.</p>
-    <p><strong>Digital Bonus Note:</strong> Free online 1-Min Audio Recaps and Mock Review tools are provided as a complimentary companion at <a href="${xmlEscAttr(hubUrl)}">historystep.co.uk</a> while maintained. Every topic card, model answer, practice paper, and quiz inside this Kindle edition works 100% offline.</p>
-    <p><strong>Zero AI Artwork:</strong> Every historical cover and source plate is a commercially cleared genuine museum or government archive asset. Full credits appear in the Picture &amp; Source Credits chapter at the back of this book.</p>
+    <p><strong>Independent Study Guide Disclaimer:</strong> Aligned to <strong>Pearson Edexcel GCSE (9&ndash;1) History ${xmlEscText(cfg.meta.examPaper)}</strong> (${xmlEscText(cfg.meta.specCode)}, 2026 onwards). <strong>Independent study guide — not affiliated with or endorsed by Pearson Edexcel</strong> or Pearson Education Ltd. While every care has been taken to align all content and guidance accurately, the official exam-board specification and assessment materials remain the sole authoritative source.</p>
+    <p><strong>Digital Bonus Note:</strong> Online 1-Min Audio Recaps and Mock Review tools are provided as a complimentary companion at <a href="${xmlEscAttr(hubUrl)}">historystep.co.uk</a> while maintained. Every topic card, model answer, practice paper, and quiz inside this Kindle edition works 100% offline.</p>
+    <p><strong>Verified Museum Archives:</strong> Every historical cover and source plate is a genuine, commercially cleared museum or government archive asset. Full credits appear in the Picture &amp; Source Credits chapter at the back of this book.</p>
   </div>`;
 }
 
@@ -2312,7 +2312,7 @@ function buildKtChapterBody(cfg, ktKey, ktSummary, lessons, backMap) {
         <p class="lesson-kicker">${xmlEscText(lesson.kt)} &middot; ${xmlEscText(cfg.meta.shortTitle)}</p>
         <h2 class="lesson-title">${xmlEscText(lesson.hookQuestion)}</h2>
 
-        <p class="audio-cta">&#127911; <a href="${xmlEscAttr(audioUrl)}">Listen to the free British Studio 1-Min Audio Recap (${xmlEscText(lesson.kt)}) &#8594;</a></p>
+        <p class="audio-cta">&#127911; <a href="${xmlEscAttr(audioUrl)}">Listen to the British Studio 1-Min Audio Recap (${xmlEscText(lesson.kt)}) &#8594;</a></p>
 
         ${pillarsHtml}
 
@@ -2454,7 +2454,7 @@ function buildCreditsBody(cfg, auditReport) {
   <div class="k-banner">
     <p class="k-eyebrow">Provenance &amp; Commercial Rights Register</p>
     <h1>Picture &amp; Source Credits</h1>
-    <p>100% genuine museum &amp; archive plates &middot; Zero AI-generated artwork.</p>
+    <p>100% genuine museum &amp; historical archive plates.</p>
   </div>
 
   <p>Every image and primary-source extract in this Kindle Digital Guide has been audited against the HistoryStep Master Source Provenance, Copyright &amp; Rights Register (<strong>historystep.co.uk/master_rights_register.html</strong>). Only Public Domain, CC0, US Federal Government Public Domain, OGL v3.0, CC BY (non-SA, non-NC with attribution), and original HistoryStep IP materials are included.</p>
@@ -2479,20 +2479,20 @@ function buildCompanionBody(cfg, lessonCount) {
 
   return `
   <div class="k-banner">
-    <p class="k-eyebrow">Included Free &middot; Zero Logins &middot; Zero Ads</p>
-    <h1>Your Free Digital Companion</h1>
+    <p class="k-eyebrow">Companion Audio &middot; No App Needed</p>
+    <h1>Your Digital Companion Hub</h1>
     <p>Tap any link below on your phone, tablet, or computer.</p>
   </div>
 
   <div class="k-box k-box-gold">
     <ul>
       <li><a href="${xmlEscAttr(hubUrl)}"><strong>${lessonCount} British Studio 1-Min Audio Recaps &amp; Hide &amp; Blurt App</strong></a><br />historystep.co.uk/${xmlEscText(cfg.meta.slug)}/?recap=1</li>
-      <li><a href="${xmlEscAttr(mockUrl)}"><strong>Free Online Mock Review &amp; Feedback Tool</strong></a><br />Self-mark your Unseen Practice Paper with instant targeted advice (zero logins, browser-private).</li>
+      <li><a href="${xmlEscAttr(mockUrl)}"><strong>Online Mock Review &amp; Feedback Tool</strong></a><br />Self-mark your Unseen Practice Paper with instant targeted advice (no app needed, browser-private).</li>
       <li><a href="https://historystep.co.uk"><strong>Full HistoryStep Revision Hub</strong></a><br />Explore interactive timelines, flashcards, lessons &amp; Mock Review feedback.</li>
     </ul>
   </div>
 
-  <h2>Also in the HistoryStep GCSE Revision Series</h2>
+  <h2>Explore More Edexcel GCSE (9–1) History Units (Print &amp; Digital)</h2>
   <ul>
     ${seriesItems}
   </ul>
@@ -2501,7 +2501,7 @@ function buildCompanionBody(cfg, lessonCount) {
     <p><strong>${xmlEscText(HONEST_REVIEW_NOTE)}</strong></p>
   </div>
 
-  <p class="k-muted"><strong>Spotted a typo or want another exam-board edition?</strong> Email <a href="mailto:contact@historystep.co.uk">contact@historystep.co.uk</a>. Explore free online audio and revision tools at <a href="https://historystep.co.uk">historystep.co.uk</a>.</p>`;
+  <p class="k-muted"><strong>Spotted a typo or want another exam-board edition?</strong> Email <a href="mailto:contact@historystep.co.uk">contact@historystep.co.uk</a>. Explore companion online audio and revision tools at <a href="https://historystep.co.uk">historystep.co.uk</a>.</p>`;
 }
 
 // =========================================================================
@@ -2658,14 +2658,14 @@ function buildEbookListingSheetMd({ cfg, stats, auditReport, epubFile, coverFile
 
   const descHtml = `<p><b>Revise ${htmlEsc(cfg.meta.shortTitle)} anywhere — on your phone, tablet, or Kindle — with zero blank lines and 100% instant tap-to-answer recall.</b></p>
 <p><i>Please note: this is a <b>reflowable Kindle Digital Guide</b> (NOT a write-in blurt workbook). If you prefer spacious 8.5&nbsp;mm lined paper pages to write on, pick up our matching A4 Paperback edition on Amazon.</i></p>
-<p><b>Inside this Digital Guide (${htmlEsc(cfg.boardBadgeLong)} — updated for 2026+ exams):</b></p>
+<p><b>Inside this Digital Guide (${htmlEsc(cfg.boardBadgeLong)} — updated for the current Edexcel spec):</b></p>
 <ul>
   <li><b>All ${lessonCount} 1-Min Knowledge &amp; Verdict Cards</b> — 3 pillars, ${lessonCount * 9} explained specifics with bolded dates and names, causal links, Verdict, <i>Or argue</i> counter-point, and Going Deeper stretch clues.</li>
-  <li><b>Direct Clickable Audio Links</b> — tap straight from any topic card to its free British Studio 1-Min Audio Recap at historystep.co.uk (zero logins, zero ads).</li>
+  <li><b>Direct Clickable Audio Links</b> — tap straight from any topic card to its British Studio 1-Min Audio Recap at historystep.co.uk (no app needed).</li>
   <li><b>Who&rsquo;s Who Dossier + 15 Must-Know Anchor Dates</b> &amp; Big Picture Topic Roadmap.</li>
   <li><b>Interactive 120-Question Quick-Fire Quiz</b> — hyperlinked tap-to-answer jump links (Question &rarr; Answer &rarr; Back to Question) across every Key Topic plus a Mixed Challenge.</li>
-  <li><b>2026+ Exam Technique &amp; Grade 9 Worked Models</b> — paper timings, Top 8 Examiner Cap-Busters, Command-Word Glossary, full annotated models, and ${cfg.practicePaperSummaryBullet || 'a complete <b>Unseen Practice Paper (52 marks)</b> with full Grade 9 answers and Self-Mark Checklist.'}</li>
-  <li><b>100% genuine museum &amp; archive plates — zero AI-generated artwork.</b> Full Picture &amp; Source Credits included.</li>
+  <li><b>Exam Technique &amp; Grade 9 Worked Models</b> — paper timings, Top 8 Examiner Cap-Busters, Command-Word Glossary, full annotated models, and ${cfg.practicePaperSummaryBullet || 'a complete <b>Unseen Practice Paper (52 marks)</b> with full Grade 9 answers and Self-Mark Checklist.'}</li>
+  <li><b>100% genuine museum &amp; historical archive plates.</b> Full Picture &amp; Source Credits included.</li>
 </ul>
 <p>Independent study guide by <b>HistoryStep</b> — not affiliated with or endorsed by Pearson Edexcel.</p>`;
 
@@ -2977,7 +2977,7 @@ async function compileEbook(args) {
   pushChap('quiz_questions', '10_quiz_questions.xhtml', '120-Question Quick-Fire Quiz', buildQuizQuestionsBody(cfg, quizSections));
   pushChap('quiz_answers', '11_quiz_answers.xhtml', '120-Question Answer Key', buildQuizAnswersBody(cfg, quizSections));
   pushChap('credits', '12_credits.xhtml', 'Picture & Source Credits', buildCreditsBody(cfg, auditReport));
-  pushChap('companion', '13_companion.xhtml', 'Free Digital Companion & Series', buildCompanionBody(cfg, lessons.length), {
+  pushChap('companion', '13_companion.xhtml', 'Digital Companion & Series', buildCompanionBody(cfg, lessons.length), {
     epubType: 'backmatter',
   });
 

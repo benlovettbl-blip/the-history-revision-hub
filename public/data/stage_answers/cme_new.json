@@ -246,8 +246,8 @@
             "bullet": "The Arab Higher Committee demanded an immediate halt to immigration and majority-rule Arab independence"
           },
           {
-            "hint": "Bevin’s oil dilemma",
-            "bullet": "Bevin enforced the 1,500 monthly quota to protect Arab oil and bases → alienated both sides"
+            "hint": "Britain’s oil dilemma",
+            "bullet": "the British government enforced the 1,500 monthly quota to protect Arab oil and bases → alienated both sides"
           }
         ],
         "context": [
@@ -270,13 +270,13 @@
             "stem": "By contrast, Palestinian Arabs under the ____________ demanded an immediate end to Jewish immigration and ____________."
           },
           {
-            "badge": "BEVIN’S QUOTA TRAP",
+            "badge": "BRITAIN’S QUOTA TRAP",
             "stem": "Fearing an Arab backlash against British ____________, Foreign Secretary ____________ kept the 1,500 monthly limit, pleasing nobody."
           }
         ],
-        "watch_out": "President Truman demanded 100,000 immediate certificates in 1945, whereas Foreign Secretary Ernest Bevin kept the 1,500 monthly limit.",
-        "prose_hash": "2e2b63de4f",
-        "prose_fp": "aaef39d4",
+        "watch_out": "President Truman demanded 100,000 immediate certificates in 1945, whereas Britain’s Foreign Office kept the 1,500 monthly limit.",
+        "prose_hash": "0992176bec",
+        "prose_fp": "5ff3d7a0",
         "question_hash": "7e1461e234"
       },
       {
@@ -284,7 +284,7 @@
         "passage": [
           {
             "hint": "United underground front",
-            "bullet": "Angered by Bevin’s blockade, the Haganah, Irgun, and Lehi joined the United Resistance Movement in October 1945"
+            "bullet": "Angered by Britain’s blockade, the Haganah, Irgun, and Lehi joined the United Resistance Movement in October 1945"
           },
           {
             "hint": "Targeted sabotage campaign",
@@ -320,8 +320,8 @@
           }
         ],
         "watch_out": "Do not lump all three Jewish militias together—the Haganah mainly targeted military infrastructure, whereas the radical Irgun and Lehi used assassinations and bombings.",
-        "prose_hash": "58c2e75df0",
-        "prose_fp": "27818074",
+        "prose_hash": "443f6a6e86",
+        "prose_fp": "6be16cc9",
         "question_hash": "2503aa29ac"
       },
       {
@@ -423,7 +423,7 @@
           },
           {
             "hint": "Forced return to Germany",
-            "bullet": "Ernest Bevin ordered survivors shipped back to camps in British-occupied Germany → global press footage wrecked Britain’s moral standing"
+            "bullet": "the British government ordered survivors shipped back to camps in British-occupied Germany → global press footage wrecked Britain’s moral standing"
           },
           {
             "hint": "UN Resolution 181",
@@ -455,8 +455,8 @@
           }
         ],
         "watch_out": "UN Resolution 181 did not give Jerusalem to either new state—it proposed placing Jerusalem under international UN control.",
-        "prose_hash": "9210ff438e",
-        "prose_fp": "d630a378",
+        "prose_hash": "c460cda6fc",
+        "prose_fp": "1efa5f12",
         "question_hash": "8624173efd"
       }
     ],
@@ -605,7 +605,7 @@
         "passage": [
           {
             "hint": "Expanded Green Line",
-            "bullet": "Bunche’s Rhodes armistices drew the Green Line → expanded Israel from 56% to 78% of Palestine"
+            "bullet": "The UN-mediated 1949 armistice agreements drew the Green Line → expanded Israel from 56% to 78% of Palestine"
           },
           {
             "hint": "Partitioned Arab remnants",
@@ -629,7 +629,7 @@
         "stems": [
           {
             "badge": "TERRITORIAL EXPANSION",
-            "stem": "Negotiated on Rhodes by ____________, the 1949 Green Line left Israel holding ____________ of Mandatory Palestine."
+            "stem": "Brokered in 1949 by ____________, the Green Line armistice left Israel holding ____________ of Mandatory Palestine."
           },
           {
             "badge": "STATELESS PALESTINIANS",
@@ -640,10 +640,10 @@
             "stem": "Because the agreements were military ceasefires rather than ____________, Suez blockades and ____________ raids persisted."
           }
         ],
-        "watch_out": "The 1949 Rhodes Agreements were temporary military armistices, not peace treaties—Arab states still refused to recognise Israel.",
-        "prose_hash": "7b4fd1d3eb",
-        "prose_fp": "d540d9ce",
-        "question_hash": "eb0ced5c06"
+        "watch_out": "The 1949 Armistice Agreements were temporary military armistices, not peace treaties—Arab states still refused to recognise Israel.",
+        "prose_hash": "86468b3c37",
+        "prose_fp": "f37c4bc4",
+        "question_hash": "2b3655979f"
       },
       {
         "stage": 5,
@@ -790,8 +790,8 @@
             "bullet": "Nasser needed the Aswan High Dam for Nile flood control, hydroelectricity, and feeding Egypt’s growing population"
           },
           {
-            "hint": "Dulles’s loan punishment",
-            "bullet": "After Nasser recognised Communist China, Dulles cancelled the $56 million Western loan to punish neutralism"
+            "hint": "Washington’s loan punishment",
+            "bullet": "After Nasser recognised Communist China, Washington cancelled the $56 million Western loan to punish neutralism"
           },
           {
             "hint": "Tolls and defiance",
@@ -823,8 +823,8 @@
           }
         ],
         "watch_out": "Nasser legally compensated Canal shareholders and kept commercial shipping moving—Israel alone remained barred from Suez transit.",
-        "prose_hash": "fee7fb8496",
-        "prose_fp": "5cdde286",
+        "prose_hash": "5b222f85c5",
+        "prose_fp": "be543251",
         "question_hash": "fa4785454b"
       },
       {
@@ -1476,7 +1476,7 @@
           },
           {
             "hint": "Missing word dispute",
-            "bullet": "Lord Caradon omitted the in English so Israel sought border tweaks → Arab states cited the French text"
+            "bullet": "British UN diplomats omitted the in English so Israel sought border tweaks → Arab states cited the French text"
           },
           {
             "hint": "PLO outright rejection",
@@ -1508,8 +1508,8 @@
           }
         ],
         "watch_out": "Do not confuse 1947 UN Resolution 181 with 1967 Resolution 242 — 181 partitioned Palestine, whereas 242 set the Land for Peace rule.",
-        "prose_hash": "a82b5e6b1f",
-        "prose_fp": "7a5a5253",
+        "prose_hash": "4eabd32380",
+        "prose_fp": "047ad4da",
         "question_hash": "c24033f28a"
       },
       {

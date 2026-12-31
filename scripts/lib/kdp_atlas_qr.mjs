@@ -32,7 +32,7 @@ export function renderAtlasQrBadge(unitKey, mapKey, { sub = 'Scan to zoom in col
   const url = buildAtlasUrl(unitKey, mapKey);
   return `<div class="hs-atlas-qr" data-atlas-url="${url}">
     <div class="hs-atlas-qr-code">${buildAtlasQrSvg(url)}</div>
-    <div class="hs-atlas-qr-txt"><b>FREE COLOUR ATLAS</b><span>${sub}</span><span class="hs-atlas-qr-url">historystep.co.uk/atlas</span></div>
+    <div class="hs-atlas-qr-txt"><b>COLOUR ATLAS</b><span>${sub}</span><span class="hs-atlas-qr-url">historystep.co.uk/atlas</span></div>
   </div>`;
 }
 

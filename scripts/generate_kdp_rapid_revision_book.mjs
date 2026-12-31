@@ -257,7 +257,7 @@ const BOOK_META = {
     archiveStampNote: 'PAPER 1 · 52 MARKS (INC. 4 SPaG)',
     backCoverV2Spec: 'EDEXCEL 1HI0/11 · PAPER 1 (52 MARKS)',
     backCoverV2Lead:
-      'Everything you need for <b>Edexcel Medicine Through Time</b> (c1250&ndash;present &amp; The Western Front) in one 104-page A4 workbook &mdash; crisp topic notes, blurt sheets, free audio, and a full unseen mock.',
+      'Everything you need for <b>Edexcel Medicine Through Time</b> (c1250&ndash;present &amp; The Western Front) in one 104-page A4 workbook &mdash; crisp topic notes, blurt sheets, companion audio, and a full unseen mock.',
     backCoverPillar3Title: 'Quizzes &amp; Unseen Mock',
     backCoverPillar3Desc:
       '120 quick-fire quiz questions with answers, 6 Grade 9 models, and a full 52-mark Paper 1.',
@@ -1036,7 +1036,7 @@ function renderTitlePage({ meta, monoUri, pm, totalPages, lessonCount, totalFact
         <div class="tp-stat"><b>${lessonCount}</b><span>Facing Spreads</span></div>
         <div class="tp-stat"><b>120 Qs</b><span>Quiz + Full Key</span></div>
         <div class="tp-stat"><b>${esc(meta.titleStat3Big || 'Full Mock')}</b><span>${esc(meta.titleStat3Lbl || '+ Writing Pages')}</span></div>
-        <div class="tp-stat"><b>Free QR</b><span>Studio Audio</span></div>
+        <div class="tp-stat"><b>QR Audio</b><span>Included</span></div>
       </div>
     </div>
 
@@ -1050,7 +1050,7 @@ function renderTitlePage({ meta, monoUri, pm, totalPages, lessonCount, totalFact
 
     <div class="tp-foot">
       <span>historystep.co.uk &middot; ${totalPages} Pages &middot; A4 Edition</span>
-      <span>100% Museum Archives &middot; Zero AI Art</span>
+      <span>100% Genuine Museum Archives</span>
     </div>
   </section>`;
 }
@@ -1069,13 +1069,13 @@ function renderCopyrightPage({ meta, pm, totalPages, mobileMonoUri }) {
     return `
   <section class="page verso info-page cp-app-page" data-page="2" data-kind="copyright">
     <header class="mini-bar">
-      <div class="brand">HistoryStep &middot; Free QR Audio &amp; Blurt Companion</div>
+      <div class="brand">HistoryStep &middot; QR Audio &amp; Blurt Companion</div>
       <div class="mini-right">${esc(meta.shortTitle)}</div>
     </header>
 
     <div class="qrg-head">
-      <div class="qrg-pill">FREE WITH THIS BOOK &middot; ZERO LOGINS &middot; ZERO ADS &middot; WORKS ON ANY PHONE</div>
-      <h1>How to Use Your Free QR Audio &amp; Blurt App</h1>
+      <div class="qrg-pill">COMPANION AUDIO INCLUDED &middot; NO APP NEEDED &middot; WORKS ON ANY PHONE</div>
+      <h1>How to Use Your QR Audio &amp; Blurt Companion</h1>
       <p>Point your phone camera at the QR code on any Left Page (or test ${esc(meta.firstSpreadLabel || 'KT 1.1')} below) to open that exact spread instantly at <b>historystep.co.uk</b>:</p>
     </div>
 
@@ -1154,16 +1154,16 @@ function renderCopyrightPage({ meta, pm, totalPages, mobileMonoUri }) {
     <div class="qrg-scan-strip">
       <div class="qrg-qr-box">${qrSvg(hubUrl)}</div>
       <div class="qrg-scan-txt">
-        <div class="qrg-scan-kicker">TRY IT RIGHT NOW &middot; SCAN ${esc(meta.firstSpreadLabel || 'KT 1.1')} &middot; ZERO LOGINS REQUIRED</div>
-        <p>Point your camera at this QR code to test the exact screen shown above. <b>Offline Guarantee:</b> Free online audio recaps &amp; Mock Review tools are provided as a complimentary digital bonus at <b>historystep.co.uk</b> while maintained; every spread, quiz, and practice paper in this book works <b>100% offline with pen and paper</b>.</p>
+        <div class="qrg-scan-kicker">TRY IT RIGHT NOW &middot; SCAN ${esc(meta.firstSpreadLabel || 'KT 1.1')} &middot; NO APP NEEDED</div>
+        <p>Point your camera at this QR code to test the exact screen shown above. <b>Offline Guarantee:</b> Online audio recaps &amp; Mock Review tools are provided as a complimentary digital bonus at <b>historystep.co.uk</b> while maintained; every spread, quiz, and practice paper in this book works <b>100% offline with pen and paper</b>.</p>
       </div>
     </div>
 
     <div class="cp-colophon">
       <div class="cp-col-h">Publication, Specification Independence &amp; Verified Museum Provenance</div>
       <p><b>${esc(meta.displayTitle)}: The 1-Min Knowledge &amp; Blurt Revision Book</b> (${esc(meta.subtitle)}) &middot; First KDP Edition, 2026 &middot; ${totalPages} pages &middot; A4 Paperback &middot; Published by <b>HistoryStep</b> (<b>historystep.co.uk</b> &middot; contact@historystep.co.uk). &copy; 2026 HistoryStep. All rights reserved. No part of this publication may be reproduced or transmitted without prior written permission, except for brief quotations in reviews or classroom study.</p>
-      <p><b>Specification Independence:</b> Independent HistoryStep study guide aligned to <b>Pearson Edexcel GCSE (9&ndash;1) History ${esc(meta.examPaper)}</b> (${esc(meta.specCode)}, 2026 onwards). <b>Not</b> endorsed by, sponsored by, or affiliated with Pearson Education Ltd or Edexcel.</p>
-      <p><b>Verified Museum Archives &amp; Zero AI Art:</b> ${esc(meta.coverCreditFull)}</p>
+      <p><b>Specification Independence:</b> Independent HistoryStep study guide aligned to <b>Pearson Edexcel GCSE (9&ndash;1) History ${esc(meta.examPaper)}</b> (${esc(meta.specCode)}, 2026 onwards). <b>Not</b> endorsed by, sponsored by, or affiliated with Pearson Education Ltd or Edexcel. While every care has been taken to align all content and guidance accurately, the official exam-board specification and assessment materials remain the sole authoritative source.</p>
+      <p><b>Verified Museum Archives:</b> ${esc(meta.coverCreditFull)}</p>
       ${provHtml}
       <p>Full archival accession records &amp; rights ledger published openly at <b>historystep.co.uk/master_rights_register.html</b>.</p>
     </div>
@@ -1195,12 +1195,12 @@ function renderCopyrightPage({ meta, pm, totalPages, mobileMonoUri }) {
 
       <div class="cp-block cp-box">
         <h2>Specification Independence Notice</h2>
-        <p>This is an independent HistoryStep study guide aligned to the <b>Pearson Edexcel GCSE (9–1) History ${esc(meta.examPaper)}</b> specification (${esc(meta.specCode)}, 2026 onwards). It is <b>not</b> endorsed by, sponsored by, or affiliated with Pearson Education Ltd or Edexcel.</p>
+        <p>This is an independent HistoryStep study guide aligned to the <b>Pearson Edexcel GCSE (9–1) History ${esc(meta.examPaper)}</b> specification (${esc(meta.specCode)}, 2026 onwards). It is <b>not</b> endorsed by, sponsored by, or affiliated with Pearson Education Ltd or Edexcel. While every care has been taken to align all content and guidance accurately, the official exam-board specification and assessment materials remain the sole authoritative source.</p>
       </div>
 
       <div class="cp-block">
-        <h2>Verified Museum Provenance &amp; Zero AI Art</h2>
-        <p>HistoryStep uses genuine, commercially cleared historical archives &mdash; <b>zero AI-generated artwork</b>.</p>
+        <h2>Verified Museum Provenance</h2>
+        <p>HistoryStep uses <b>100% genuine, commercially cleared historical archives</b> from public museums and collections.</p>
         <p>${esc(meta.coverCreditFull)}</p>
         ${provHtml}
         <p>Full rights and archival accession records are published openly at <b>historystep.co.uk/master_rights_register.html</b>.</p>
@@ -1209,14 +1209,14 @@ function renderCopyrightPage({ meta, pm, totalPages, mobileMonoUri }) {
       <div class="cp-qr-card">
         <div class="cp-qr-box">${qrSvg(hubUrl)}</div>
         <div class="cp-qr-txt">
-          <div class="cp-qr-kicker">FREE DIGITAL COMPANION &middot; ZERO LOGINS</div>
+          <div class="cp-qr-kicker">COMPANION DIGITAL ACCESS &middot; NO APP NEEDED</div>
           <h3>Scan for British Studio 1-Min Audio &amp; Interactive Blurt</h3>
           <p>Every topic spread in this book has its own direct QR code. Scan any code with a phone or tablet camera to hear the 1-minute narrated recap, use interactive <b>Hide &amp; Blurt</b> mode, and explore extra practice questions and model answers at <b>historystep.co.uk</b>.</p>
         </div>
       </div>
 
       <div class="cp-note">
-        <b>Digital Bonus &amp; Offline Guarantee:</b> Free online audio recaps and Mock Review tools are provided as a complimentary digital bonus at <b>historystep.co.uk</b> while maintained. Every spread, quiz, and practice paper in this book is designed to work <b>100% offline with pen and paper</b>.
+        <b>Digital Bonus &amp; Offline Guarantee:</b> Online audio recaps and Mock Review tools are provided as a complimentary digital bonus at <b>historystep.co.uk</b> while maintained. Every spread, quiz, and practice paper in this book is designed to work <b>100% offline with pen and paper</b>.
       </div>
     </div>
 
@@ -1384,7 +1384,7 @@ function renderContentsPage({ data, meta, pm, totalPages }) {
         <div><b>pp. ${pm.practiceModelsStart}&ndash;${pm.practiceModelsEnd}</b> &mdash; Unseen Paper Grade 9 Answers</div>
         <div><b>p. ${pm.selfMark}</b> &mdash; Self-Marking Guide &amp; Feedback QR</div>
         <div><b>pp. ${pm.quizAnsStart}&ndash;${pm.quizAnsEnd}</b> &mdash; Complete Quiz Answer Key (Q1&ndash;120)</div>
-        <div><b>p. ${pm.backInside}</b> &mdash; Free Audio Hub &amp; Series Guide</div>`
+        <div><b>p. ${pm.backInside}</b> &mdash; Companion Audio Hub &amp; Series Guide</div>`
         }
       </div>
     </div>
@@ -3134,9 +3134,9 @@ function renderPracticeSelfMarkPage({ meta, pm, pageNo, totalPages }) {
     <div class="sm-feedback-qr">
       <div class="sm-qr-box">${qrSvg(meta.mockReviewUrl)}</div>
       <div class="sm-qr-txt">
-        <div class="cp-qr-kicker">FREE DIGITAL TOOL &middot; ZERO LOGINS &middot; 100% PRIVATE IN YOUR BROWSER</div>
+        <div class="cp-qr-kicker">COMPANION DIGITAL TOOL &middot; NO APP NEEDED &middot; 100% PRIVATE IN YOUR BROWSER</div>
         <h3>Get Tailored Question Feedback &amp; a Personalised Revision Plan</h3>
-        <p>Scan this QR code to open HistoryStep&rsquo;s free <b>Mock Review Studio</b> with <b>all 7 questions from pages ${pm.practiceSecA}&ndash;${pm.practiceSecB} pre-loaded</b>. Simply enter your marks from the table above (picking Q5 or Q6) for tailored feedback and a bespoke revision plan &mdash; zero sign-up or data upload.</p>
+        <p>Scan this QR code to open HistoryStep&rsquo;s <b>Mock Review Studio</b> with <b>all 7 questions from pages ${pm.practiceSecA}&ndash;${pm.practiceSecB} pre-loaded</b>. Simply enter your marks from the table above (picking Q5 or Q6) for tailored feedback and a bespoke revision plan &mdash; no app needed and zero data upload.</p>
       </div>
     </div>
 
@@ -3186,15 +3186,15 @@ function renderBackInsidePage({ meta, lessonCount, pageNo, totalPages }) {
   return `
   <section class="page verso info-page back-inside" data-page="${pageNo}" data-kind="back-inside">
     <header class="mini-bar">
-      <div class="brand">HistoryStep &middot; Free Digital Companion &amp; Series</div>
+      <div class="brand">HistoryStep &middot; Digital Companion &amp; Series</div>
       <div class="mini-right">historystep.co.uk</div>
     </header>
 
     <div class="bi-hero">
       <div class="bi-qr-box">${qrSvg(hubUrl)}</div>
       <div class="bi-hero-txt">
-        <div class="cp-qr-kicker">INCLUDED FREE WITH THIS BOOK &middot; ZERO LOGINS</div>
-        <h1>Unlock Your Free Audio &amp; Exam Practice Hub</h1>
+        <div class="cp-qr-kicker">INCLUDED WITH THIS BOOK &middot; NO APP NEEDED</div>
+        <h1>Your Companion Audio &amp; Exam Practice Hub</h1>
         <p>Scan this QR code (or visit <b>historystep.co.uk/${esc(meta.slug)}</b>) for the full digital companion matched 1-to-1 with every page in this book:</p>
         <ul>
           <li><b>${lessonCount} British Studio 1-Min Audio Recaps</b> &mdash; clear British narration for listening on the bus or revising calmly at home.</li>
@@ -3206,13 +3206,13 @@ function renderBackInsidePage({ meta, lessonCount, pageNo, totalPages }) {
     </div>
 
     <div class="bi-series-wrap">
-      <div class="sec-h">Also in the HistoryStep 1-Min Knowledge &amp; Blurt Series <span>Edexcel GCSE (9–1) History</span></div>
+      <div class="sec-h">Explore More Edexcel GCSE (9–1) History Units <span>Print &amp; Digital Range &middot; historystep.co.uk</span></div>
       <div class="bi-series-grid">${seriesHtml}</div>
     </div>
 
     <div class="bi-trust">
-      <h3>Built by HistoryStep &mdash; Real Museum Archives, Zero AI Art</h3>
-      <p>Every HistoryStep book and online lesson pairs calm, accessible typography with commercially cleared historical sources from museums and public archives worldwide. No gimmicks, no distracting ads, no pupil logins.</p>
+      <h3>Built by HistoryStep &mdash; Genuine Historical Archives</h3>
+      <p>Every HistoryStep book and online lesson pairs calm, accessible typography with commercially cleared historical sources from museums and public archives worldwide. No gimmicks, no clutter, no app downloads.</p>
     </div>
 
     <div class="bi-review">
@@ -3220,7 +3220,7 @@ function renderBackInsidePage({ meta, lessonCount, pageNo, totalPages }) {
     </div>
 
     <div class="bi-feedback">
-      <b>Spotted a typo or want another exam-board unit?</b> Email <b>contact@historystep.co.uk</b> &mdash; every suggestion helps us improve future editions. Explore free online audio, interactive quizzes, and revision tools at <b>historystep.co.uk</b>.
+      <b>Spotted a typo or want another exam-board unit?</b> Email <b>contact@historystep.co.uk</b> &mdash; every suggestion helps us improve future editions. Explore companion online audio, interactive quizzes, and revision tools at <b>historystep.co.uk</b>.
     </div>
     <div class="bi-signoff">Wishing you steady nerves, clear links, and every success in your GCSE History exams &mdash; <b>HistoryStep</b>.</div>
 
@@ -5934,17 +5934,12 @@ function buildWrapCoverHtml({ data, meta, colorUri, totalPages, spreadLeftUri = 
     { id: 'weimar_nazi_germany', label: 'Weimar &amp; Nazi Germany (1918–39)' },
     { id: 'gcse_cold_war', label: 'Superpower Relations &amp; the Cold War (1941–91)' },
     { id: 'eee', label: 'Early Elizabethan England (1558–88)' },
-    { id: 'crime_punishment', label: 'Crime &amp; Punishment (c1000–present)' },
-    { id: 'cme_new', label: 'Conflict in the Middle East (1945–95)' },
   ].filter((b) => b.id !== meta.unitId);
   const seriesLine1 = allSeriesBooks
-    .slice(0, 3)
     .map((b) => `<span class="bk-series-item">${b.label}</span>`)
     .join('<span class="bk-dot">&middot;</span>');
-  const seriesLine2 = allSeriesBooks
-    .slice(3)
-    .map((b) => `<span class="bk-series-item">${b.label}</span>`)
-    .join('<span class="bk-dot">&middot;</span>');
+  const seriesLine2 =
+    '<span class="bk-series-item">More Edexcel GCSE (9&ndash;1) History Paperback, Kindle &amp; Digital Units at historystep.co.uk</span>';
 
   const css = `
     ${fontFacesCss()}
@@ -6505,9 +6500,9 @@ function buildWrapCoverHtml({ data, meta, colorUri, totalPages, spreadLeftUri = 
     .fr-top-block { width: 100%; }
     .fr-exam-bar {
       width: 100%;
-      font-size: 14pt;
+      font-size: 12.2pt;
       font-weight: 800;
-      letter-spacing: 0.045em;
+      letter-spacing: 0.03em;
       text-transform: uppercase;
       color: ${meta.accentNavy};
       border-bottom: 1.8pt solid ${meta.accentGold};
@@ -6594,7 +6589,7 @@ function buildWrapCoverHtml({ data, meta, colorUri, totalPages, spreadLeftUri = 
       z-index: 4;
     }
     .fr-ab-ico { width: 8.2mm; height: 8.2mm; margin-bottom: 0.7mm; display: block; }
-    .fr-ab-big { font-size: 12.6pt; font-weight: 800; line-height: 1; color: ${meta.accentNavy}; letter-spacing: 0.02em; white-space: nowrap; }
+    .fr-ab-big { font-size: 10.2pt; font-weight: 800; line-height: 1; color: ${meta.accentNavy}; letter-spacing: 0.015em; white-space: nowrap; }
     .fr-ab-top { font-size: 7.7pt; font-weight: 800; line-height: 1.08; color: ${meta.accentNavy}; letter-spacing: 0.03em; margin-top: 0.5mm; white-space: nowrap; }
     .fr-ab-pill {
       display: inline-block;
@@ -6703,12 +6698,12 @@ function buildWrapCoverHtml({ data, meta, colorUri, totalPages, spreadLeftUri = 
       <section class="bk-hero">
         <div class="bk-eyebrow">Written by an Experienced UK GCSE History Teacher</div>
         <h2 class="bk-headline">Stop highlighting.<br>Start remembering.</h2>
-        <p class="bk-pitch">${meta.backCoverV2Lead || meta.backCoverLead || `Everything you need for <b>Edexcel ${esc(meta.displayTitle)}</b> in one ${totalPages}-page A4 workbook &mdash; crisp topic notes, blurt sheets, free audio, and full unseen exam practice.`}</p>
+        <p class="bk-pitch">${meta.backCoverV2Lead || meta.backCoverLead || `Everything you need for <b>Edexcel ${esc(meta.displayTitle)}</b> in one ${totalPages}-page A4 workbook &mdash; crisp topic notes, blurt sheets, companion audio, and full unseen exam practice.`}</p>
         <hr class="bk-hero-rule">
         <div class="bk-pillars">
           <div class="bk-pillar">
             <div class="bk-pillar-num">01</div>
-            <div class="bk-pillar-title">Notes &amp; Free Audio</div>
+            <div class="bk-pillar-title">Notes &amp; Companion Audio</div>
             <p class="bk-pillar-desc">${data.lessons.length} one-minute topic summaries, each with a QR code for narrated audio recaps.</p>
           </div>
           <div class="bk-pillar">
@@ -6792,8 +6787,8 @@ function buildWrapCoverHtml({ data, meta, colorUri, totalPages, spreadLeftUri = 
           <div class="bk-qr-row">
             <div class="bk-qr">${qrSvg(hubUrl)}</div>
             <div class="bk-qr-copy">
-              <div class="bk-qr-kicker">Free Audio Companion &middot; No Account Needed</div>
-              <div class="bk-qr-head">Scan to hear a free 1-Min Audio Recap</div>
+              <div class="bk-qr-kicker">Companion Audio &middot; No App Needed</div>
+              <div class="bk-qr-head">Scan to hear a 1-Min Audio Recap</div>
               <p class="bk-qr-desc">Point your phone camera here to try narrated audio recaps &amp; interactive blurt at <b>historystep.co.uk</b></p>
             </div>
           </div>
@@ -6821,7 +6816,7 @@ function buildWrapCoverHtml({ data, meta, colorUri, totalPages, spreadLeftUri = 
       <div class="fr-body">
         <div class="fr-inner-frame">
           <div class="fr-top-block">
-            <div class="fr-exam-bar">INDEPENDENT GCSE (9&ndash;1) REVISION GUIDE &middot; 2026+ EDITION</div>
+            <div class="fr-exam-bar">INDEPENDENT GCSE (9&ndash;1) REVISION GUIDE &middot; CURRENT SPEC EDITION</div>
             <h1 class="fr-title">${esc(meta.displayTitle)}</h1>
             <p class="fr-sub">${esc(meta.coverSubline || 'c1250–present & The Western Front, 1914–18')}</p>
             <div class="fr-strap">
@@ -6837,10 +6832,10 @@ function buildWrapCoverHtml({ data, meta, colorUri, totalPages, spreadLeftUri = 
                 <path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3z"/>
                 <path d="M3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/>
               </svg>
-              <span class="fr-ab-big">FREE AUDIO</span>
+              <span class="fr-ab-big">AUDIO INCLUDED</span>
               <span class="fr-ab-top">ON EVERY TOPIC</span>
               <span class="fr-ab-pill">SCAN QR TO LISTEN</span>
-              <span class="fr-ab-sub">ZERO LOGINS</span>
+              <span class="fr-ab-sub">NO APP NEEDED</span>
             </div>
             <div class="fr-img-mat">
               <img src="${colorUri}" alt="${esc(meta.coverCaption)}">
@@ -6928,10 +6923,10 @@ ${meta.kdpKeywords.map((k, i) => `${i + 1}. \`${k}\``).join('\n')}
   <li><b>Contents &amp; Spaced-Recall Tracker</b> (Blurt / Re-test / Ready mastery ticks), <b>800-Year Thematic Roadmap</b>, <b>25-row Re-Test List</b> &amp; <b>Who&rsquo;s Who Dossier + 15 Anchor Dates</b>.</li>
   <li><b>120 Quick-Fire Retrieval Quiz Questions</b> (across all 5 Key Topics + Mixed-Era Challenge) with a <b>complete Answer Key at the back</b> &mdash; ideal for solo testing or quick-fire practice with family or friends.</li>
   <li><b>2026+ Paper 1 Exam Technique Cheat Sheet</b>, Top 8 Examiner Mark Caps, 10-Term Command-Word Glossary &amp; <b>6 Annotated Grade 9 Worked Model Answers</b> (covering Q1a/b, Q2a with authentic Western Front sources, Q2b, Q3, Q4 &amp; Q5/Q6 + 4 SPaG).</li>
-  <li><b>Full Unseen Exam-Style Practice Paper 1 (52 marks) + 8 Ruled Timed Exam Writing Pages</b>, complete Grade 9 worked answers for every question (Q1&ndash;Q4 plus BOTH Q5 &amp; Q6 + 4 SPaG), a Self-Marking Guide &amp; a <b>free QR Mock Feedback Generator</b> (zero logins, 100% browser-private).</li>
-  <li><b>Free QR Digital Companion:</b> Scan any spread QR for British Studio 1-Min Audio Recaps, interactive Hide &amp; Blurt mode, and extra mock papers at historystep.co.uk (zero logins).</li>
+  <li><b>Full Unseen Exam-Style Practice Paper 1 (52 marks) + 8 Ruled Timed Exam Writing Pages</b>, complete Grade 9 worked answers for every question (Q1&ndash;Q4 plus BOTH Q5 &amp; Q6 + 4 SPaG), a Self-Marking Guide &amp; a <b>QR Mock Feedback Generator</b> (no app needed, 100% browser-private).</li>
+  <li><b>Companion QR Audio &amp; Blurt Hub:</b> Scan any spread QR for British Studio 1-Min Audio Recaps, interactive Hide &amp; Blurt mode, and extra mock papers at historystep.co.uk (no app needed).</li>
 </ul>
-<p><b>100% genuine museum archives — zero AI-generated artwork.</b> Independent publication by HistoryStep; not endorsed by or affiliated with Pearson Education Ltd or Edexcel.</p>
+<p><b>100% genuine museum archives &amp; historical plates.</b> Independent publication by HistoryStep; not endorsed by or affiliated with Pearson Education Ltd or Edexcel.</p>
 \`\`\`
 
 ---
@@ -7189,15 +7184,15 @@ function buildPromoQrGraphicHtml({ meta, mobileColorUri, lessonCount }) {
   </header>
 
   <div class="hero">
-    <div class="hero-kicker">INCLUDED FREE WITH EVERY BOOK &middot; ZERO LOGINS &middot; ZERO ADS &middot; WORKS 100% OFFLINE TOO</div>
+    <div class="hero-kicker">INCLUDED WITH EVERY BOOK &middot; NO APP NEEDED &middot; WORKS 100% OFFLINE TOO</div>
     <h1>Scan Any Page for 1-Min Studio Audio &amp; Interactive Blurt</h1>
-    <p>Every single spread pairs pen-and-paper recall with an instant, zero-login British Studio audio companion:</p>
+    <p>Every single spread pairs pen-and-paper recall with an instant British Studio audio companion (no app needed):</p>
   </div>
 
   <div class="stage">
     <div class="card card-l" style="top: 14px;">
       <div class="ch"><span class="num">1</span><b>Jump to Any Topic Instantly</b></div>
-      <p>Pick any spread from the dropdown or filter by <b>${esc(meta.ktSpanLabel || 'KT 1–KT 5')}</b> in one tap — zero menus or logins.</p>
+      <p>Pick any spread from the dropdown or filter by <b>${esc(meta.ktSpanLabel || 'KT 1–KT 5')}</b> in one tap — straight from your browser.</p>
     </div>
     <div class="card card-l" style="top: 244px;">
       <div class="ch"><span class="num">2</span><b>Synced With Every Spread</b></div>
@@ -7264,8 +7259,8 @@ function buildPromoQrGraphicHtml({ meta, mobileColorUri, lessonCount }) {
     <div class="foot-left">
       <div class="foot-qr">${qrSvg(hubUrl)}</div>
       <div class="foot-txt">
-        <b>Scan to Try ${esc(meta.firstSpreadLabel || 'KT 1.1')} Free Right Now &middot; historystep.co.uk</b>
-        <span>No subscriptions, no apps to download, no logins &mdash; and every page works 100% offline with pen &amp; paper.</span>
+        <b>Scan to Try ${esc(meta.firstSpreadLabel || 'KT 1.1')} Right Now &middot; historystep.co.uk</b>
+        <span>No apps to download &mdash; instant browser audio, and every page works 100% offline with pen &amp; paper.</span>
       </div>
     </div>
     <div class="foot-badges">

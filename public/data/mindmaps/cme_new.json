@@ -59,7 +59,7 @@
                     "lessonIndex": 1,
                     "stageIndex": 0,
                     "searchTerm": "Displaced Persons",
-                    "gloss": "Truman urged 100,000 immediate visas; Bevin capped entry; Navy turned ships.",
+                    "gloss": "Truman urged 100,000 immediate visas; Britain capped entry; Navy turned ships.",
                     "children": [
                       {
                         "id": "kt1_1_s1_c1_t1",
@@ -73,11 +73,11 @@
                       {
                         "id": "kt1_1_s1_c1_t2",
                         "tier": 5,
-                        "label": "Bevin capped entry; Navy turned ships",
+                        "label": "Britain capped entry; Navy turned ships",
                         "lessonIndex": 1,
                         "stageIndex": 0,
                         "searchTerm": "Displaced Persons",
-                        "gloss": "Bevin capped entry; Navy turned ships"
+                        "gloss": "Britain capped entry; Navy turned ships"
                       }
                     ]
                   },
@@ -148,7 +148,7 @@
                     "label": "Trapped Britain Between USA & Arabs",
                     "lessonIndex": 1,
                     "stageIndex": 0,
-                    "searchTerm": "Ernest Bevin",
+                    "searchTerm": "1939 White Paper",
                     "gloss": "Arabs demanded immediate majority rule; No compromise pleased US or oil states.",
                     "forTheme": "US-UK Ties",
                     "children": [
@@ -158,7 +158,7 @@
                         "label": "Arabs demanded immediate majority rule",
                         "lessonIndex": 1,
                         "stageIndex": 0,
-                        "searchTerm": "Ernest Bevin",
+                        "searchTerm": "1939 White Paper",
                         "gloss": "Arabs demanded immediate majority rule"
                       },
                       {
@@ -167,7 +167,7 @@
                         "label": "No compromise pleased US or oil states",
                         "lessonIndex": 1,
                         "stageIndex": 0,
-                        "searchTerm": "Ernest Bevin",
+                        "searchTerm": "1939 White Paper",
                         "gloss": "No compromise pleased US or oil states"
                       }
                     ]
@@ -647,10 +647,10 @@
                     "id": "kt1_1_s5_q2",
                     "tier": 4,
                     "tag": "Conseq",
-                    "label": "1949 Rhodes Armistice Agreements",
+                    "label": "1949 Armistice Agreements",
                     "lessonIndex": 2,
                     "stageIndex": 3,
-                    "searchTerm": "Rhodes",
+                    "searchTerm": "Green Line",
                     "gloss": "UN truces signed with 4 neighbours; Arab states still refused formal peace.",
                     "children": [
                       {
@@ -659,7 +659,7 @@
                         "label": "UN truces signed with 4 neighbours",
                         "lessonIndex": 2,
                         "stageIndex": 3,
-                        "searchTerm": "Rhodes",
+                        "searchTerm": "Green Line",
                         "gloss": "UN truces signed with 4 neighbours"
                       },
                       {
@@ -668,7 +668,7 @@
                         "label": "Arab states still refused formal peace",
                         "lessonIndex": 2,
                         "stageIndex": 3,
-                        "searchTerm": "Rhodes",
+                        "searchTerm": "Green Line",
                         "gloss": "Arab states still refused formal peace"
                       }
                     ]
@@ -717,8 +717,8 @@
             "lessonIndex": 2,
             "stageIndex": 2,
             "searchTerm": "Green Line",
-            "q2Chain": "1949 Rhodes Green Line armistice & 700,000 refugees → IDF formation, 1950 Law of Return & US aid → Unresolved border raids & Egyptian hostility",
-            "gloss": "Q2 Narrative Chain: 1949 Rhodes Green Line armistice & 700,000 refugees → IDF formation, 1950 Law of Return & US aid → Unresolved border raids & Egyptian hostility.",
+            "q2Chain": "1949 Green Line armistices & 700,000 refugees → IDF formation, 1950 Law of Return & US aid → Unresolved border raids & Egyptian hostility",
+            "gloss": "Q2 Narrative Chain: 1949 Green Line armistices & 700,000 refugees → IDF formation, 1950 Law of Return & US aid → Unresolved border raids & Egyptian hostility.",
             "children": [
               {
                 "id": "kt1_2_s1",

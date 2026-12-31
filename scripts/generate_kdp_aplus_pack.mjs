@@ -57,7 +57,7 @@ const UNITS = {
     slug: 'weimar-nazi-germany',
     paperPill: 'FOR EDEXCEL GCSE (9–1) · PAPER 3',
     shortTitle: 'Weimar & Nazi Germany',
-    subtitle: '1918–1939 · Option 31 (1HI0/31) · Updated for 2026+ Exams',
+    subtitle: '1918–1939 · Option 31 (1HI0/31) · Updated for the Current Edexcel Spec',
     pages: 96,
     spreads: 23,
     ktSpan: 'KT 1–KT 4',
@@ -81,7 +81,7 @@ const UNITS = {
     slug: 'conflict-in-the-middle-east',
     paperPill: 'FOR EDEXCEL GCSE (9–1) · PAPER 2P',
     shortTitle: 'Conflict in the Middle East',
-    subtitle: '1945–1995 · Option P5 (1HI0/P5) · Updated for 2026+ Exams',
+    subtitle: '1945–1995 · Option P5 (1HI0/P5) · Updated for the Current Edexcel Spec',
     pages: 96,
     spreads: 16,
     ktSpan: 'KT 1–KT 3',
@@ -107,8 +107,8 @@ const UNITS = {
     ],
     mockFeatureRow: 'TWO Full Unseen Practice Papers + 12 ruled exam writing pages',
     modelFeatureRow: 'Annotated Level 3 / Grade 9 models + Grade 5→9 Labs & Feedback QRs',
-    archiveFeatureRow: '100% genuine museum archives & Natural Earth maps (zero AI art)',
-    seriesNote: '<b>Complete Your Edexcel Course:</b> Medicine Through Time (P1), Weimar &amp; Nazi Germany (P3), Cold War (P2P), Early Elizabethan England (P2B) &amp; Conflict in the Middle East (P2P) — Crime &amp; Punishment next.',
+    archiveFeatureRow: '100% genuine museum archives & engraved historical maps',
+    seriesNote: '<b>Explore the HistoryStep Edexcel GCSE Series:</b> Available in Paperback &amp; Kindle across core Edexcel (1HI0) options including Medicine Through Time (P1), Early Elizabethan England (P2B), The Cold War (P2P), Weimar &amp; Nazi Germany (P3), and a growing Edexcel range at historystep.co.uk.',
     altPrefix: 'For Edexcel GCSE Middle East 1945-95 1-Min Blurt Book',
     module3Alt: '4-Map Middle East atlas, 120 quiz questions, 2 unseen Paper 2P mocks and Grade 9 models',
   },
@@ -118,7 +118,7 @@ const UNITS = {
     paperPill: 'FOR EDEXCEL GCSE (9–1) · PAPER 2P',
     pillTitle: 'Cold War (1941–91)',
     shortTitle: 'Superpower Relations & the Cold War',
-    subtitle: '1941–1991 · Option P4 (1HI0/P4) · Updated for 2026+ Exams',
+    subtitle: '1941–1991 · Option P4 (1HI0/P4) · Updated for the Current Edexcel Spec',
     pages: 96,
     spreads: 12,
     ktSpan: 'KT 1–KT 3',
@@ -144,8 +144,8 @@ const UNITS = {
     ],
     mockFeatureRow: 'TWO Full Unseen Practice Papers + 12 ruled exam writing pages',
     modelFeatureRow: 'Annotated Level 3 / Grade 9 models + Grade 5→9 Labs & Feedback QRs',
-    archiveFeatureRow: '100% genuine museum archives & Natural Earth maps (zero AI art)',
-    seriesNote: '<b>Complete Your Edexcel Course:</b> Pair Cold War (P2P) with Early Elizabethan England (P2B), Medicine Through Time (P1), Weimar &amp; Nazi Germany (P3) &amp; Conflict in the Middle East (P2P).',
+    archiveFeatureRow: '100% genuine museum archives & engraved historical maps',
+    seriesNote: '<b>Explore the HistoryStep Edexcel GCSE Series:</b> Available in Paperback &amp; Kindle across core Edexcel (1HI0) options including Medicine Through Time (P1), Early Elizabethan England (P2B), The Cold War (P2P), Weimar &amp; Nazi Germany (P3), and a growing Edexcel range at historystep.co.uk.',
     altPrefix: 'For Edexcel GCSE Cold War 1941-91 1-Min Blurt Book',
     module3Alt: '6-Map Cold War atlas, 120 quiz questions, 2 unseen Paper 2P mocks and Grade 9 models',
   },
@@ -154,7 +154,7 @@ const UNITS = {
     slug: 'early-elizabethan-england',
     paperPill: 'FOR EDEXCEL GCSE (9–1) · PAPER 2B',
     shortTitle: 'Early Elizabethan England',
-    subtitle: '1558–1588 · Option B4 (1HI0/B4) · Updated for 2026+ Exams',
+    subtitle: '1558–1588 · Option B4 (1HI0/B4) · Updated for the Current Edexcel Spec',
     pages: 94,
     spreads: 12,
     ktSpan: 'KT 1–KT 3',
@@ -180,8 +180,8 @@ const UNITS = {
     ],
     mockFeatureRow: 'TWO Full Unseen Practice Papers + 12 ruled exam writing pages',
     modelFeatureRow: 'Annotated Level 4 / Grade 9 models + 3-Aspect Labs & Feedback QRs',
-    archiveFeatureRow: '100% genuine museum archives & Natural Earth maps (zero AI art)',
-    seriesNote: '<b>Complete Your Edexcel Course:</b> Pair Early Elizabethan England (P2B) with Cold War (P2P) or Middle East (P2P), plus Medicine Through Time (P1) &amp; Weimar &amp; Nazi Germany (P3).',
+    archiveFeatureRow: '100% genuine museum archives & engraved historical maps',
+    seriesNote: '<b>Explore the HistoryStep Edexcel GCSE Series:</b> Available in Paperback &amp; Kindle across core Edexcel (1HI0) options including Medicine Through Time (P1), Early Elizabethan England (P2B), The Cold War (P2P), Weimar &amp; Nazi Germany (P3), and a growing Edexcel range at historystep.co.uk.',
     altPrefix: 'For Edexcel GCSE Early Elizabethan England 1-Min Blurt',
     module3Alt: '4-Map Elizabethan atlas, 120 quiz questions, 2 unseen Paper 2B mocks and Grade 9 models',
   },
@@ -216,8 +216,8 @@ const UNITS = {
     ],
     mockFeatureRow: 'Full Unseen 52m Paper 1 + 8 ruled exam writing pages',
     modelFeatureRow: 'Grade 9 Q1–Q6 models, 18 Killer Facts & Feedback QR',
-    archiveFeatureRow: '100% genuine Public Domain archives (zero AI art)',
-    seriesNote: '<b>Complete Your Edexcel Course:</b> Pair Crime &amp; Punishment (P1) with Medicine (P1), Weimar &amp; Nazi Germany (P3), Cold War (P2P), Elizabeth (P2B) &amp; Middle East (P2P).',
+    archiveFeatureRow: '100% genuine Public Domain museum archives',
+    seriesNote: '<b>Explore the HistoryStep Edexcel GCSE Series:</b> Available in Paperback &amp; Kindle across core Edexcel (1HI0) options including Medicine Through Time (P1), Early Elizabethan England (P2B), The Cold War (P2P), Weimar &amp; Nazi Germany (P3), and a growing Edexcel range at historystep.co.uk.',
     altPrefix: 'For Edexcel GCSE Crime and Punishment 1-Min Blurt Book',
     module3Alt: 'Whitechapel map, 120 quiz questions, unseen Paper 1 mock and 18 killer facts sheet',
   },
@@ -259,7 +259,7 @@ const UNITS = {
     module1Sub: '60 focused A4 pages locked exclusively to the 2027 Spanish Armada site — zero 2028/2029 filler.',
     module3Headline: 'PD Plates, Tour-Guide Trap Lab, 60 Quiz Qs & Grade 9 Models',
     module3Cards: [
-      { tag: '7 PD / CC0 PLATES', title: 'Archival Plate Gallery', sub: 'Pine 1739 engravings, Luyken Antwerp blockade, Gravelines & 1587 Cadiz chart (0 AI art).' },
+      { tag: '7 PD / CC0 PLATES', title: 'Archival Plate Gallery', sub: 'Pine 1739 engravings, Luyken Antwerp blockade, Gravelines & 1587 Cadiz chart (all PD/CC0).' },
       { tag: '16 MARKS · 0 SPaG', title: 'Tour-Guide Trap Lab', sub: 'AQA L1–L4 AO1/AO2 matrix, Level 2 vs Level 4 upgrade & command-word discipline.' },
       { tag: '60 QUICK-FIRE Qs + KEY', title: 'Open-Ended Recall Quiz', sub: 'Sets 1–6 across all 7 criteria with bolded mark-bearing Answer Key at the back.' },
       { tag: '6 ESSAYS (350–435w)', title: 'M1–M3 & U1–U3 Models', sub: '3 worked models + 3 unseen Q4 packs with 6 full 8.5 mm ruled writing pages.' },
@@ -307,7 +307,7 @@ const UNITS = {
     module1Sub: '60 focused A4 pages locked exclusively to the 2027 Battle of Hastings site — zero 2028/2029 filler.',
     module3Headline: 'Bayeux Plates, Tour-Guide Trap Lab, 60 Quiz Qs & Grade 9 Models',
     module3Cards: [
-      { tag: '7 PUBLIC DOMAIN PLATES', title: 'Bayeux & 1865 Abbey Plate', sub: 'Five PD Bayeux scenes, Arbo 1870 Stamford Bridge & 1865 Battle Abbey engraving (0 AI art).' },
+      { tag: '7 PUBLIC DOMAIN PLATES', title: 'Bayeux & 1865 Abbey Plate', sub: 'Five PD Bayeux scenes, Arbo 1870 Stamford Bridge & 1865 Battle Abbey engraving (all PD).' },
       { tag: '16 MARKS · 0 SPaG', title: 'Tour-Guide Trap Lab', sub: 'AQA L1–L4 AO1/AO2 matrix, Level 2 vs Level 4 upgrade & Chronicle qualification rule.' },
       { tag: '60 QUICK-FIRE Qs + KEY', title: 'Open-Ended Recall Quiz', sub: 'Sets 1–6 across all 7 criteria with bolded mark-bearing Answer Key at the back.' },
       { tag: '6 ESSAYS (350–435w)', title: 'M1–M3 & U1–U3 Models', sub: '3 worked models + 3 unseen Q4 packs with 6 full 8.5 mm ruled writing pages.' },
@@ -520,7 +520,7 @@ function htmlModule1({ cfg, logoUri, leftUri, rightUri }) {
     <footer class="foot">
       <span><b>${cfg.spreads} Facing Spreads</b> &middot; ${cfg.spreads * 9} Explained Facts</span>
       <span><b>Works 100% Offline</b> With Pen &amp; Paper</span>
-      <span><b>Free Studio Audio QR</b> On Every Spread</span>
+      <span><b>Studio Audio QR Included</b> On Every Spread</span>
     </footer>
   </div>
   </body></html>`;
@@ -585,12 +585,12 @@ function htmlModule2({ cfg, logoUri, mobileColorUri }) {
   <div class="canvas">
     <header class="mast">
       <div class="brand"><img src="${logoUri}"><div class="brand-word">History<span>Step</span></div></div>
-      <div class="pill">FREE STUDIO AUDIO &middot; ZERO LOGINS</div>
+      <div class="pill">AUDIO INCLUDED &middot; NO APP NEEDED</div>
     </header>
     <div class="hero">
       <div class="kicker">WHAT MAKES THIS BOOK DIFFERENT FROM EVERY OTHER REVISION GUIDE</div>
       <h1>Scan Any Page for 1-Min British Studio Audio &amp; Interactive Blurt</h1>
-      <p>Point a phone camera at any Left Page QR code &mdash; zero apps to install, zero accounts, zero subscriptions:</p>
+      <p>Point a phone camera at any Left Page QR code &mdash; instant web audio with no apps to install:</p>
     </div>
     <div class="stage">
       <div class="card cl" style="top: 8px;">
@@ -661,11 +661,11 @@ function htmlModule2({ cfg, logoUri, mobileColorUri }) {
       <div class="fl">
         <div class="fqr">${qrSvg(hubUrl)}</div>
         <div class="ft">
-          <b>Zero Logins &middot; Zero Ads &middot; Works 100% Offline Too</b>
-          <span>Also unlocks 2-Min Stories, extra quizzes &amp; instant Mock Review feedback free at historystep.co.uk.</span>
+          <b>No App Needed &middot; Instant QR Audio &middot; Works 100% Offline Too</b>
+          <span>Also unlocks 2-Min Stories, extra quizzes &amp; instant Mock Review feedback at historystep.co.uk.</span>
         </div>
       </div>
-      <div class="fr">100% MUSEUM ARCHIVES<br>ZERO AI ARTWORK</div>
+      <div class="fr">100% MUSEUM ARCHIVES<br>PUBLIC DOMAIN PLATES</div>
     </footer>
   </div>
   </body></html>`;
@@ -761,12 +761,12 @@ function htmlModule3({ cfg, logoUri, cardUris }) {
 function htmlModule4({ cfg, logoUri, coverUri, otherCoverUri }) {
   const rows = [
     ['Matched 2-page Notes Left / Blank Blurt Right spreads', true, false],
-    ['Free 1-Min British Studio Audio QR on every topic (zero logins)', true, false],
+    ['1-Min British Studio Audio QR included on every topic (no app needed)', true, false],
     ['Interactive mobile Hide & Blurt mode + live captions', true, false],
     ['120 Quick-Fire Quiz questions + complete Answer Key', true, 'Partial'],
     [cfg.mockFeatureRow || 'Full Unseen Practice Paper + 8 ruled exam writing pages', true, 'Sold separately'],
     [cfg.modelFeatureRow || 'Annotated Level 4 / Grade 9 models + instant Mock Feedback QR', true, 'Models only'],
-    [cfg.archiveFeatureRow || '100% genuine museum archives (zero AI-generated artwork)', true, 'Varies'],
+    [cfg.archiveFeatureRow || '100% genuine museum & historical archives', true, 'Varies'],
   ];
   return `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><style>
     ${baseCss()}
@@ -869,7 +869,7 @@ function htmlModule4({ cfg, logoUri, coverUri, otherCoverUri }) {
       </div>
       <div class="col-right">
         <h2>Collect Your Edexcel Papers</h2>
-        <div class="sub">Matched A4 design, Blurt spreads &amp; free audio across your GCSE History course:</div>
+        <div class="sub">Matched A4 design, Blurt spreads &amp; companion audio across your GCSE History course:</div>
         <div class="series-covers">
           <div class="scard">
             <div class="simg"><img src="${coverUri}"></div>
@@ -883,7 +883,7 @@ function htmlModule4({ cfg, logoUri, coverUri, otherCoverUri }) {
           </div>
         </div>
         <div class="series-note">
-          ${cfg.seriesNote || '<b>Expanding Across All Edexcel Units:</b> Conflict in the Middle East, Early Elizabethan England, Superpower Relations &amp; the Cold War, and Crime &amp; Punishment joining the series.'}
+          ${cfg.seriesNote || '<b>Explore the HistoryStep Edexcel GCSE Series:</b> Available in Paperback &amp; Kindle across core Edexcel (1HI0) options including Medicine Through Time (P1), Early Elizabethan England (P2B), The Cold War (P2P), Weimar &amp; Nazi Germany (P3), and a growing Edexcel range at historystep.co.uk.'}
         </div>
       </div>
     </div>
@@ -986,8 +986,8 @@ function htmlAqaModule2({ cfg, logoUri, mapUris }) {
       <div class="mcard"><div class="mshot"><img src="${mapUris[2]}"></div><b>Phase 3 Tactical Map</b><span>Decisive breakthrough, aftermath &amp; political fallout.</span></div>
     </div>
     <footer class="foot">
-      <div class="fl"><div class="fqr">${qrSvg(cfg.studioUrl)}</div><div class="ft"><b>${esc(cfg.voiceLine)}</b><span>Zero logins &middot; zero subscriptions &middot; works 100% offline with pen &amp; paper too.</span></div></div>
-      <div style="font-size:10.5px;font-weight:800;color:${c2};">HUB IP CARTOGRAPHY<br>ZERO AI ARTWORK</div>
+      <div class="fl"><div class="fqr">${qrSvg(cfg.studioUrl)}</div><div class="ft"><b>${esc(cfg.voiceLine)}</b><span>No app needed &middot; instant QR audio &middot; works 100% offline with pen &amp; paper too.</span></div></div>
+      <div style="font-size:10.5px;font-weight:800;color:${c2};">ORIGINAL CARTOGRAPHY<br>MUSEUM ARCHIVE PLATES</div>
     </footer>
   </div></body></html>`;
 }
@@ -1035,10 +1035,10 @@ function htmlAqaModule4({ cfg, logoUri, coverUri, otherCoverUri }) {
     ['Dedicated exclusively to the 2027 AQA site (zero filler)', true, false],
     ['All 7 AQA Criteria as Notes Left / 8.5 mm Blurt Right', true, false],
     ['3 Natural Earth tactical maps + hotspot blurt sheets', true, false],
-    ['Free British Studio Audio Guide QR (zero logins)', true, false],
+    ['Free British Studio Audio Guide QR (no app needed)', true, false],
     ['60 Rapid-Recall Quiz Qs + bolded Answer Key', true, 'Partial'],
     ['6 Grade 9 Q4 essays (350–435w, 0 SPaG) + 6 writing pages', true, false],
-    ['100% PD / CC0 / Hub IP plates (zero CC BY-SA or AI art)', true, 'Varies'],
+    ['100% verified PD / CC0 museum plates & original maps', true, 'Varies'],
   ];
   return `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><style>
     ${fontFacesCss()}
@@ -1210,7 +1210,7 @@ Click **Add Module** → choose **Standard Image Header With Text** (uses \`970 
 | Slot | Upload File | Exact Image Keywords (Alt-Text, max 100 chars) |
 | :---: | :--- | :--- |
 | **Module 1** | \`${modules[0].file}\` | \`${cfg.altPrefix} facing notes and blank blurt spread\` |
-| **Module 2** | \`${modules[1].file}\` | \`${cfg.module2Alt || 'Free QR 1-minute British Studio audio and interactive Hide and Blurt app'}\` |
+| **Module 2** | \`${modules[1].file}\` | \`${cfg.module2Alt || 'QR 1-minute British Studio audio and interactive Hide and Blurt companion'}\` |
 | **Module 3** | \`${modules[2].file}\` | \`${cfg.module3Alt || "120 GCSE History quiz questions, Who's Who, unseen mock paper and Grade 9 models"}\` |
 | **Module 4** | \`${modules[3].file}\` | \`${cfg.module4Alt || 'HistoryStep GCSE Edexcel History revision series comparison chart'}\` |
 

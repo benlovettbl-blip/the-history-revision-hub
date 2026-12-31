@@ -1657,7 +1657,7 @@
       "key_stage": "GCSE (Key Stage 4)",
       "unit_title": "Paper 2: Conflict in the Middle East, 1945-1995",
       "total_lessons": 13,
-      "total_sources": 255,
+      "total_sources": 256,
       "sources": [
         {
           "lesson_num": 1,
@@ -5529,6 +5529,20 @@
           "commercial_use_permitted": true,
           "source_url": "https://commons.wikimedia.org/wiki/File:Palestinian_Intifada_Thobe_(Dress).jpg",
           "asset_path": "/images/cme_new/museum/cme_museum_06_palestinian_intifada_thobe_1980s.jpg"
+        },
+        {
+          "lesson_num": 8,
+          "lesson_title": "Key Individuals: Conflict in the Middle East (1945–95)",
+          "source_id": "Portrait: Hafez al-Assad",
+          "artifact_title": "President Hafez al-Assad of Syria in Geneva, Switzerland, May 1977 (extracted from Jimmy Carter diplomatic summit photograph)",
+          "date": "9 May 1977",
+          "creator": "White House Photo Office / U.S. Federal Government",
+          "repository": "U.S. National Archives and Records Administration (NARA)",
+          "accession_id": "NARA 174644 (Commons: Hafez Al-Assad 1977.jpg)",
+          "rights_status": "Public Domain (Official Work of the U.S. Federal Government — 17 U.S.C. § 105)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Hafez_Al-Assad_1977.jpg",
+          "asset_path": "/images/cme_new/hafez_al_assad_1977_nara.jpg"
         }
       ],
       "exam_board": "Edexcel GCSE (9-1) History Paper 2 (Option P4)",
@@ -141402,11 +141416,11 @@
     }
   },
   "total_units": 91,
-  "total_sources": 9969,
+  "total_sources": 9970,
   "total_lessons": 805,
-  "total_registered_sources": 9969,
+  "total_registered_sources": 9970,
   "last_audit": "2026-12-24",
-  "total_verified_assets": 9725,
-  "total_sources_documented": 9969,
+  "total_verified_assets": 9726,
+  "total_sources_documented": 9970,
   "last_updated": "2026-12-26"
 }

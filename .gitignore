@@ -81,5 +81,6 @@ public/audio/rapid_recap/**/*.mp3
 public/audio/whos_who/**/*.mp3
 audits/mark_scheme_previews/
 audits/overnight_trio_previews/
+audits/pre_jan1_*_previews/
 audits/rights_api_audit/
 audits/weekly_health_reports/

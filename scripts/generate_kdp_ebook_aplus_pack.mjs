@@ -54,7 +54,7 @@ const UNITS = {
     otherCoverFile: 'HistoryStep-GCSE-Weimar-Nazi-Germany-Kindle-Cover-1600x2560.jpg',
     previewDir: path.join(ROOT, 'temp_backups', 'kdp_ebook_previews', 'edexcel_medicine'),
     alt1: 'For Edexcel GCSE Medicine Through Time Kindle digital guide topic card and 120-quiz screen',
-    alt2: 'Free 1-minute British Studio audio recap and interactive Blurt mode on mobile',
+    alt2: 'Companion 1-minute British Studio audio recap and interactive Blurt mode on mobile',
     alt3: 'Inside Medicine Kindle ebook: notes, 120 quizzes, Grade 9 models and museum credits',
     alt4: 'Kindle Digital Guide vs A4 Blurt Paperback comparison chart for Edexcel GCSE History',
     creditsNote: 'Wellcome Scutari, IWM Q 5935 & Q 3995 — all PD / CC BY 4.0 with full credits.',
@@ -78,7 +78,7 @@ const UNITS = {
     otherCoverFile: 'HistoryStep-GCSE-Medicine-Through-Time-Kindle-Cover-1600x2560.jpg',
     previewDir: path.join(ROOT, 'temp_backups', 'kdp_ebook_previews', 'weimar_nazi_germany'),
     alt1: 'For Edexcel GCSE Weimar and Nazi Germany Kindle digital guide topic card and 120-quiz screen',
-    alt2: 'Free 1-minute British Studio audio recap and interactive Blurt mode on mobile',
+    alt2: 'Companion 1-minute British Studio audio recap and interactive Blurt mode on mobile',
     alt3: 'Inside Weimar Kindle ebook: notes, 120 quizzes, Grade 9 models and museum credits',
     alt4: 'Kindle Digital Guide vs A4 Blurt Paperback comparison chart for Edexcel GCSE History',
     creditsNote: 'US NARA 1918, Rijksmuseum CC0 & NAC 1933 — all commercial PD with full credits.',
@@ -102,7 +102,7 @@ const UNITS = {
     otherCoverFile: 'HistoryStep-GCSE-Cold-War-Kindle-Cover-1600x2560.jpg',
     previewDir: path.join(ROOT, 'temp_backups', 'kdp_ebook_previews', 'eee'),
     alt1: 'For Edexcel GCSE Early Elizabethan England Kindle digital guide topic card and 120-quiz screen',
-    alt2: 'For Edexcel Elizabethan England free 1-minute British Studio audio recap links on mobile',
+    alt2: 'For Edexcel Elizabethan England 1-minute British Studio audio recap links on mobile',
     alt3: 'For Edexcel Elizabethan England Kindle guide notes, 120 quizzes, 2 mocks and credits',
     alt4: 'For Edexcel GCSE Kindle Digital Guide vs A4 Blurt Paperback comparison chart',
     creditsNote: 'Woburn Armada Portrait (c. 1588, PD) & 100% original HistoryStep prose and prompts.',
@@ -130,7 +130,7 @@ const UNITS = {
     otherCoverFile: 'HistoryStep-GCSE-Early-Elizabethan-England-Kindle-Cover-1600x2560.jpg',
     previewDir: path.join(ROOT, 'temp_backups', 'kdp_ebook_previews', 'gcse_cold_war'),
     alt1: 'For Edexcel GCSE Cold War 1941-91 Kindle digital guide topic card and 120-quiz screen',
-    alt2: 'For Edexcel Cold War free 1-minute British Studio audio recap links on mobile',
+    alt2: 'For Edexcel Cold War 1-minute British Studio audio recap links on mobile',
     alt3: 'For Edexcel Cold War Kindle guide notes, 120 quizzes, 2 mocks and credits',
     alt4: 'For Edexcel GCSE Kindle Digital Guide vs A4 Blurt Paperback comparison chart',
     creditsNote: 'US NARA 198588 INF Treaty (1987, PD) & 100% original HistoryStep prose and prompts.',
@@ -158,7 +158,7 @@ const UNITS = {
     otherCoverFile: 'HistoryStep-GCSE-Early-Elizabethan-England-Kindle-Cover-1600x2560.jpg',
     previewDir: path.join(ROOT, 'temp_backups', 'kdp_ebook_previews', 'cme_new'),
     alt1: 'For Edexcel GCSE Conflict in the Middle East Kindle digital guide topic card and quiz',
-    alt2: 'For Edexcel Middle East 1945-95 free 1-minute British Studio audio recap links on mobile',
+    alt2: 'For Edexcel Middle East 1945-95 1-minute British Studio audio recap links on mobile',
     alt3: 'For Edexcel Middle East Kindle guide notes, 120 quizzes, 2 mocks and audited credits',
     alt4: 'For Edexcel GCSE Kindle Digital Guide vs A4 Blurt Paperback comparison chart',
     creditsNote: 'US NARA 181393 Camp David Accords (1978, PD) & 100% balanced HistoryStep prose.',
@@ -186,7 +186,7 @@ const UNITS = {
     otherCoverFile: 'HistoryStep-GCSE-Medicine-Through-Time-Kindle-Cover-1600x2560.jpg',
     previewDir: path.join(ROOT, 'temp_backups', 'kdp_ebook_previews', 'crime_punishment'),
     alt1: 'For Edexcel GCSE Crime and Punishment Kindle guide topic card and 120-quiz screen',
-    alt2: 'For Edexcel Crime and Punishment free 1-minute British Studio audio recap links',
+    alt2: 'For Edexcel Crime and Punishment 1-minute British Studio audio recap links',
     alt3: 'For Edexcel Crime and Punishment Kindle notes, 120 quizzes, mock and 18 killer facts',
     alt4: 'For Edexcel GCSE Kindle Digital Guide vs A4 Blurt Paperback comparison chart',
     creditsNote: 'Bow Street 1808, Doré 1872, Punch 1888 & TNA MEPO 3/140 — all Public Domain.',
@@ -405,7 +405,7 @@ function htmlModule1({ cfg, logoUri, loraUri, interUri, ktUri, quizUri }) {
         </div>
         <div class="card">
           <div class="ch"><span class="snum">2</span><b>1-Tap British Studio Audio Links</b></div>
-          <p>Every topic card links directly to its free <b>1-Min Studio Audio Recap</b> at historystep.co.uk &mdash; no QR scanning, no logins, no ads.</p>
+          <p>Every topic card links directly to its <b>1-Min Studio Audio Recap</b> at historystep.co.uk &mdash; no QR scanning, no app downloads.</p>
         </div>
         <div class="card">
           <div class="ch"><span class="snum">3</span><b>Hyperlinked 120-Question Quiz</b></div>
@@ -416,7 +416,7 @@ function htmlModule1({ cfg, logoUri, loraUri, interUri, ktUri, quizUri }) {
     <footer class="foot">
       <span><b>${cfg.topics} Topic Cards</b> &middot; ${cfg.facts} Explained Facts</span>
       <span><b>120 Hyperlinked</b> Quiz Q&harr;A</span>
-      <span><b>Wide Digital Edition &middot; Free Audio</b></span>
+      <span><b>Wide Digital Edition &middot; Audio Included</b></span>
     </footer>
   </div>
   </body></html>`;
@@ -477,12 +477,12 @@ function htmlModule2({ cfg, logoUri, loraUri, interUri, mobileColorUri }) {
   <div class="canvas">
     <header class="mast">
       <div class="brand"><img src="${logoUri}" alt="HistoryStep"><div class="brand-word">History<span>Step</span></div></div>
-      <div class="pill">FREE 1-TAP AUDIO &middot; ZERO LOGINS</div>
+      <div class="pill">1-TAP AUDIO INCLUDED &middot; NO APP NEEDED</div>
     </header>
     <div class="hero">
       <div class="kicker">DIRECT CLICKABLE LINKS INSIDE EVERY TOPIC CARD</div>
       <h1>Tap Any Topic Card for British Studio 1-Min Audio &amp; Interactive Blurt</h1>
-      <p>No camera or QR scanning needed &mdash; tap straight from your Kindle, phone, or tablet into the free companion player:</p>
+      <p>No camera or QR scanning needed &mdash; tap straight from your Kindle, phone, or tablet into the companion audio player:</p>
     </div>
     <div class="stage">
       <div class="card cl" style="top: 8px;">
@@ -545,10 +545,10 @@ function htmlModule2({ cfg, logoUri, loraUri, interUri, mobileColorUri }) {
     </div>
     <footer class="foot">
       <div class="ft">
-        <b>Zero Logins &middot; Zero Ads &middot; Works 100% Offline Too</b>
+        <b>No App Needed &middot; Direct 1-Tap Audio &middot; Works 100% Offline Too</b>
         <span>Every topic card, quiz, model &amp; practice paper works 100% offline &mdash; audio links open historystep.co.uk.</span>
       </div>
-      <div class="fr">100% MUSEUM ARCHIVES &middot; ZERO AI ARTWORK</div>
+      <div class="fr">100% GENUINE MUSEUM &amp; HISTORICAL ARCHIVES</div>
     </footer>
   </div>
   </body></html>`;
@@ -577,7 +577,7 @@ function htmlModule3({ cfg, logoUri, loraUri, interUri, ktUri, quizUri, modelUri
     },
     {
       img: creditsUri,
-      tag: 'ZERO AI ARTWORK',
+      tag: 'MUSEUM ARCHIVES',
       title: 'Audited Museum Credits',
       sub: `${cfg.creditsNote}`,
     },
@@ -664,10 +664,10 @@ function htmlModule3({ cfg, logoUri, loraUri, interUri, ktUri, quizUri, modelUri
 function htmlModule4({ cfg, logoUri, loraUri, interUri, coverUri, otherCoverUri }) {
   const rows = [
     [`All ${cfg.topics} Topic Cards (${cfg.facts} explained specifics)`, '&#x2713;', '&#x2713;'],
-    ['Free British Studio 1-Min Audio Recaps', '1-Tap Link', 'Scan QR'],
+    ['British Studio 1-Min Audio Recaps', '1-Tap Link', 'Scan QR'],
     ['120 Quick-Fire Quiz Qs + Full Answers', 'Tap-to-Answer', 'Printed Key'],
     [cfg.mockTableLabel || 'Grade 9 Models + Full Unseen Paper (52m)', '&#x2713;', '&#x2713;'],
-    ['100% Museum Archives (Zero AI Artwork)', '&#x2713;', '&#x2713;'],
+    ['100% Genuine Museum Archives', '&#x2713;', '&#x2713;'],
     ['Write-in 8.5 mm blank blurt pages (A4)', '<span class="no">&times; Digital</span>', '<span class="yes-txt">&#x2713; 8.5 mm A4</span>'],
     ['Reflowable Phone / Tablet / Kindle + Dark Mode', '<span class="yes-txt">&#x2713; Reflowable</span>', '<span class="no">&times; Print only</span>'],
   ];
@@ -774,7 +774,7 @@ function htmlModule4({ cfg, logoUri, loraUri, interUri, coverUri, otherCoverUri 
     <div class="body">
       <div class="col-left">
         <h2>Kindle Digital Guide vs. A4 Paperback</h2>
-        <div class="sub">Same Grade 9 content &amp; free audio &mdash; pick digital portability or pen-and-paper blurting.</div>
+        <div class="sub">Same Grade 9 content &amp; companion audio &mdash; pick digital portability or pen-and-paper blurting.</div>
         <table>
           <thead>
             <tr>

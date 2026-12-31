@@ -94,12 +94,12 @@ export const WEIMAR_META = {
     'Exam Technique Cheat Sheet, 6 Annotated Models, full 52-mark Unseen Paper + 8 Ruled Writing Pages, Grade 9 Answers & Instant Feedback QR.',
   backCoverV2Spec: 'EDEXCEL 1HI0/31 · PAPER 3 (52 MARKS)',
   backCoverV2Lead:
-    'Everything you need for <b>Edexcel Weimar &amp; Nazi Germany</b> (1918&ndash;39) in one 96-page A4 workbook &mdash; crisp topic notes, blurt sheets, free audio, and a full unseen Paper 3 mock.',
+    'Everything you need for <b>Edexcel Weimar &amp; Nazi Germany</b> (1918&ndash;39) in one 96-page A4 workbook &mdash; crisp topic notes, blurt sheets, companion audio, and a full unseen Paper 3 mock.',
   backCoverPillar3Title: 'Quizzes &amp; Unseen Mock',
   backCoverPillar3Desc:
     '120 quick-fire quiz questions with answers, 6 Grade 9 models, and a full 52-mark Paper 3.',
   backCoverLead:
-    'Everything you need for <b>Edexcel Paper 3 (Option 31)</b> in one calm 96-page workbook &mdash; updated for 2026+ exams, combining clear notes, blurt sheets, quick-fire quizzes, a full unseen mock, and free audio.',
+    'Everything you need for <b>Edexcel Paper 3 (Option 31)</b> in one calm 96-page workbook &mdash; updated for 2026+ exams, combining clear notes, blurt sheets, quick-fire quizzes, a full unseen mock, and companion audio.',
   backCoverDisclaimer:
     'Independent study guide aligned to Pearson Edexcel GCSE (9&ndash;1) History Paper 3 (Option 31, 2026+); not endorsed by or affiliated with Pearson Education Ltd. Cover: Reichstag, Berlin (9 November 1918), Public Domain.',
   backCoverKts: [
@@ -1827,9 +1827,9 @@ export function renderWeimarPracticeSelfMarkPage({ meta, pm, qrSvg, pageNo, tota
     <div class="sm-feedback-qr">
       <div class="sm-qr-box">${qrSvg(meta.mockReviewUrl)}</div>
       <div class="sm-qr-txt">
-        <div class="cp-qr-kicker">FREE DIGITAL TOOL &middot; ZERO LOGINS &middot; 100% PRIVATE IN YOUR BROWSER</div>
+        <div class="cp-qr-kicker">COMPANION DIGITAL TOOL &middot; NO APP NEEDED &middot; 100% PRIVATE IN YOUR BROWSER</div>
         <h3>Get Tailored Question Feedback &amp; a Personalised Revision Plan</h3>
-        <p>Scan this QR code to open HistoryStep&rsquo;s free <b>Mock Review Studio</b> with <b>all 6 questions from pages ${pm.practiceSecA}&ndash;${pm.practiceSecB} pre-loaded</b>. Simply enter your marks from the table above for tailored feedback and a bespoke revision plan &mdash; zero sign-up or data upload.</p>
+        <p>Scan this QR code to open HistoryStep&rsquo;s <b>Mock Review Studio</b> with <b>all 6 questions from pages ${pm.practiceSecA}&ndash;${pm.practiceSecB} pre-loaded</b>. Simply enter your marks from the table above for tailored feedback and a bespoke revision plan &mdash; no app needed and zero data upload.</p>
       </div>
     </div>
 
@@ -1907,10 +1907,10 @@ ${meta.kdpKeywords.map((k, i) => `${i + 1}. \`${k}\``).join('\n')}
   <li><b>Contents &amp; Spaced-Recall Tracker</b> (Blurt / Re-test / Ready mastery ticks), <b>21-Year Big Picture Roadmap</b>, <b>25-row Re-Test List</b> &amp; <b>Who&rsquo;s Who Dossier + 15 Anchor Dates</b>.</li>
   <li><b>120 Quick-Fire Retrieval Quiz Questions</b> (across KT 1–KT 4 + two Mixed-KT Challenges) with a <b>complete Answer Key at the back</b> &mdash; ideal for solo checking or quick-fire practice with family or friends.</li>
   <li><b>2026+ Paper 3 Exam Technique Cheat Sheet</b> (1h 30m, 52 marks), Top 8 Examiner Mark Caps, 10-Term Glossary &amp; <b>6 Annotated Grade 9 Worked Model Answers</b> (covering Q1, Q2, Q3a with real VE 301 radio &amp; decree sources, Q3b, Q3c &amp; Q3d + 4 SPaG).</li>
-  <li><b>Full Unseen Exam-Style Practice Paper 3 (52 marks, 2025/2026+ Q2a/Q2b choice) + 8 Ruled Timed Exam Writing Pages</b>, complete Grade 9 worked answers for every question (including BOTH Q2a &amp; Q2b plus an alternative Q3d verdict!), a Self-Marking Guide &amp; a <b>free QR Mock Feedback Generator</b> (zero logins, 100% browser-private).</li>
-  <li><b>Free QR Digital Companion:</b> Scan any spread QR for British Studio 1-Min Audio Recaps, interactive Hide &amp; Blurt mode, and extra mock papers at historystep.co.uk (zero logins).</li>
+  <li><b>Full Unseen Exam-Style Practice Paper 3 (52 marks, 2025/2026+ Q2a/Q2b choice) + 8 Ruled Timed Exam Writing Pages</b>, complete Grade 9 worked answers for every question (including BOTH Q2a &amp; Q2b plus an alternative Q3d verdict!), a Self-Marking Guide &amp; a <b>QR Mock Feedback Generator</b> (no app needed, 100% browser-private).</li>
+  <li><b>Companion QR Audio &amp; Blurt Hub:</b> Scan any spread QR for British Studio 1-Min Audio Recaps, interactive Hide &amp; Blurt mode, and extra mock papers at historystep.co.uk (no app needed).</li>
 </ul>
-<p><b>100% genuine museum archives — zero AI-generated artwork.</b> Independent publication by HistoryStep; not endorsed by or affiliated with Pearson Education Ltd or Edexcel.</p>
+<p><b>100% genuine museum archives &amp; historical plates.</b> Independent publication by HistoryStep; not endorsed by or affiliated with Pearson Education Ltd or Edexcel.</p>
 \`\`\`
 
 ---
