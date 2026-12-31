@@ -1,10 +1,11 @@
 /**
  * HistoryStep — Teachers & Schools Hub (/schools/ & /international/)
- * Streamlined 3-band free-teacher-toolkit page:
- *   Band 1: Calm split hero (2 actions) + compact "Hear HistoryStep in 10 Seconds" R2 audio card
+ * Research-backed 4-band free-teacher-utility layout:
+ *   Band 1: Calm split hero (Browse All / Copy Link for Colleagues) + "Hear HistoryStep in 10 Seconds" R2 audio card
  *   (Optional IGCSE course strip shown directly when on /international/)
- *   Band 2: Clean 3×3 grid of 9 free tools available right now
- *   Band 3: Collapsed 84-course directory (<details>) + compact colleagues & DPO link strip
+ *   Band 2: 1-row Key Stage / Exam Board Jumper (7 pills) + 3-column "Teach One Lesson Tomorrow" strip
+ *   Band 3: Clean 3×3 grid of free tools & collections beyond the lesson
+ *   Band 4: Collapsed 84-course directory (<details>) + compact colleagues, DPO & share pill strip
  */
 
 import './schools_showcase.css';
@@ -24,6 +25,11 @@ const VERIFIED_STATS = {
   trioUnits: 43,
   trioCards: 621,
 };
+
+const SHARE_FOR_COLLEAGUES_SCHOOLS =
+  'Free UK History lessons, British studio audio & printable single-lesson sheets (KS1–GCSE & IGCSE, zero student logins): https://historystep.co.uk/schools/';
+const SHARE_FOR_COLLEAGUES_INTL =
+  'Free International GCSE History (Cambridge 0470/0977 & Edexcel 4HI1) with British studio audio for EAL learners & zero student logins: https://historystep.co.uk/international/';
 
 function escapeHtml(str = '') {
   return String(str)
@@ -111,7 +117,54 @@ function wireTabGroup(root, { tablistSelector }) {
   return { tabs, activateTab };
 }
 
-function wireShowcaseInteractions(root) {
+async function copyTextToClipboard(text) {
+  let copied = false;
+  try {
+    if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+      await navigator.clipboard.writeText(text);
+      copied = true;
+    }
+  } catch {
+    copied = false;
+  }
+  if (!copied) {
+    try {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      copied = document.execCommand('copy');
+      document.body.removeChild(ta);
+    } catch {
+      copied = false;
+    }
+  }
+  return copied;
+}
+
+function wireCopyButton(btn, { text, copiedLabel, origIconClass, resetMs = 2200 }) {
+  btn.addEventListener('click', async () => {
+    const labelEl = btn.querySelector('span');
+    const iconEl = btn.querySelector('i');
+    const origLabel = btn.dataset.origLabel || labelEl?.textContent || 'Copy';
+    btn.dataset.origLabel = origLabel;
+    const copied = await copyTextToClipboard(text);
+    btn.classList.toggle('is-copied', copied);
+    if (labelEl) labelEl.textContent = copied ? copiedLabel : text;
+    if (iconEl) iconEl.className = copied ? 'fa-solid fa-check' : origIconClass;
+    clearTimeout(btn._hhCopyTimer);
+    btn._hhCopyTimer = setTimeout(() => {
+      btn.classList.remove('is-copied');
+      if (labelEl) labelEl.textContent = origLabel;
+      if (iconEl) iconEl.className = origIconClass;
+    }, resetMs);
+  });
+}
+
+function wireShowcaseInteractions(root, { isIntlActive }) {
   if (!root) return;
 
   // 1. Smooth in-page anchor links
@@ -146,47 +199,40 @@ function wireShowcaseInteractions(root) {
   // 2. Hero "Hear HistoryStep in 10 Seconds" accessible audio tabs
   wireTabGroup(root, { tablistSelector: '#schools-try-tablist' });
 
-  // 3. One-click copy email button (zero server/storage/cookie footprint)
+  // 3. Stage Jumper & "Browse All Courses" live dashboard filter routing
+  root.querySelectorAll('[data-stage-jump]').forEach((link) => {
+    link.addEventListener('click', (e) => {
+      if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+      const stageMode = link.getAttribute('data-stage-jump') || 'all';
+      if (typeof window.switchView !== 'function') return;
+      e.preventDefault();
+      Promise.resolve(window.switchView('dashboard')).then(() => {
+        if (typeof window.__hhApplyDashboardStageFilter === 'function') {
+          window.__hhApplyDashboardStageFilter(stageMode);
+        }
+      });
+    });
+  });
+
+  // 4. One-click copy link for colleagues / Teams (zero server/storage/cookie footprint)
+  const shareText = isIntlActive ? SHARE_FOR_COLLEAGUES_INTL : SHARE_FOR_COLLEAGUES_SCHOOLS;
+  root.querySelectorAll('[data-copy-share]').forEach((btn) => {
+    wireCopyButton(btn, {
+      text: shareText,
+      copiedLabel: 'Copied for Teams / Email!',
+      origIconClass: 'fa-solid fa-share-nodes',
+      resetMs: 2400,
+    });
+  });
+
+  // 5. One-click copy email button (zero server/storage/cookie footprint)
   root.querySelectorAll('[data-copy-email]').forEach((btn) => {
-    btn.addEventListener('click', async () => {
-      const addr = btn.getAttribute('data-copy-email') || 'contact@historystep.co.uk';
-      const labelEl = btn.querySelector('span');
-      const iconEl = btn.querySelector('i');
-      const origLabel = btn.dataset.origLabel || labelEl?.textContent || 'Copy email';
-      btn.dataset.origLabel = origLabel;
-      let copied = false;
-      try {
-        if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
-          await navigator.clipboard.writeText(addr);
-          copied = true;
-        }
-      } catch {
-        copied = false;
-      }
-      if (!copied) {
-        try {
-          const ta = document.createElement('textarea');
-          ta.value = addr;
-          ta.setAttribute('readonly', '');
-          ta.style.position = 'fixed';
-          ta.style.opacity = '0';
-          document.body.appendChild(ta);
-          ta.select();
-          copied = document.execCommand('copy');
-          document.body.removeChild(ta);
-        } catch {
-          copied = false;
-        }
-      }
-      btn.classList.toggle('is-copied', copied);
-      if (labelEl) labelEl.textContent = copied ? 'Copied' : addr;
-      if (iconEl) iconEl.className = copied ? 'fa-solid fa-check' : 'fa-regular fa-copy';
-      clearTimeout(btn._hhCopyTimer);
-      btn._hhCopyTimer = setTimeout(() => {
-        btn.classList.remove('is-copied');
-        if (labelEl) labelEl.textContent = origLabel;
-        if (iconEl) iconEl.className = 'fa-regular fa-copy';
-      }, 2200);
+    const addr = btn.getAttribute('data-copy-email') || 'contact@historystep.co.uk';
+    wireCopyButton(btn, {
+      text: addr,
+      copiedLabel: 'Copied',
+      origIconClass: 'fa-regular fa-copy',
+      resetMs: 2200,
     });
   });
 }
@@ -289,14 +335,51 @@ export function renderSchoolsShowcase(options = {}) {
     },
   ];
 
+  const stagePills = [
+    { label: 'KS1', count: ks1Routes.length, href: '/#ks1-section', jumpMode: 'ks1' },
+    { label: 'KS2', count: ks2Routes.length, href: '/#ks2-section', jumpMode: 'ks2' },
+    { label: 'KS3', count: ks3Routes.length, href: '/#ks3-section', jumpMode: 'ks3' },
+    { label: 'Edexcel 1HI0', count: edexcelRoutes.length, href: '/#gcse-section', jumpMode: 'gcse' },
+    { label: 'AQA 8145', count: aqaRoutes.length, href: '/#aqa-gcse-section', jumpMode: 'aqa-gcse' },
+    { label: 'OCR J198', count: ocrRoutes.length, href: '/#ocr-ancient-section', jumpMode: 'ocr-ancient' },
+    {
+      label: 'IGCSE',
+      count: igcseRoutes.length,
+      href: '/international/',
+      onclick:
+        "if(window.switchView){event.preventDefault();window.switchView('schools', null, false, { internationalRoute: true, role: 'international' });}",
+    },
+  ];
+
+  const workflowSteps = [
+    {
+      icon: 'fa-chalkboard-user',
+      title: '1. Project & Teach',
+      tag: 'No password',
+      desc: 'Toggle Teacher Mode top-right for Projector Mode, Whiteboard Spotlight, non-specialist Subject Primers, common misconceptions & 50-min lesson plans.',
+    },
+    {
+      icon: 'fa-link',
+      title: '2. Share One Link',
+      tag: 'Teams & Classroom',
+      desc: 'Zero student logins and zero ads — pupils open British studio audio, 2-page on-screen Digital Flipbooks, Easy Read & self-marking quizzes on any device.',
+    },
+    {
+      icon: 'fa-print',
+      title: '3. Print Today’s Sheet',
+      tag: 'Free B&W PDF',
+      desc: 'Download crisp black-and-white 2-page single-lesson worksheets and A5 2-up glue-in task slips straight from every lesson menu.',
+    },
+  ];
+
   const freeTools = [
     {
-      title: 'Lessons & Flipbooks',
-      count: `${totalCourses} courses`,
-      icon: 'fa-book-open',
-      desc: `${VERIFIED_STATS.lessons.toLocaleString()} KS1–IGCSE lessons with British narration, 2-page on-screen Digital Flipbooks, free single-lesson printable sheets, and 1-click Teacher Mode.`,
-      href: '/',
-      onclick: "if(window.switchView){event.preventDefault();window.switchView('dashboard');}",
+      title: 'KS3 → GCSE Planner',
+      count: `${ks3Routes.length} KS3 units`,
+      icon: 'fa-route',
+      desc: `Pick your GCSE papers to map all ${ks3Routes.length} KS3 units into a coherent Year 7–9 Spiral Mastery plan.`,
+      href: '/planner/',
+      onclick: "if(window.switchView){event.preventDefault();window.switchView('planner');}",
     },
     {
       id: 'schools-revision-trio',
@@ -307,7 +390,7 @@ export function renderSchoolsShowcase(options = {}) {
       href: '/weimar-nazi-germany/?recap=lesson_1_1',
     },
     {
-      title: 'Praise Postcards Studio',
+      title: 'Praise Postcards',
       count: `${VERIFIED_STATS.postcards} plates`,
       icon: 'fa-award',
       desc: 'Free KS1–GCSE Public Domain museum postcards with your own department header and scannable audio-story QRs.',
@@ -372,8 +455,8 @@ export function renderSchoolsShowcase(options = {}) {
     : 'Free history lessons, studio audio, and classroom tools — KS1 to GCSE &amp; IGCSE';
 
   const heroLead = isIntlActive
-    ? `<strong>${igcseRoutes.length} complete IGCSE courses</strong> (${igcseCieCount} Cambridge 0470/0977 &amp; ${igcseEdexcelCount} Edexcel 4HI1) with British studio narration for EAL cohorts, interactive Digital Flipbooks, free single-lesson sheets, and 1-Min Hide &amp; Blurt audio.`
-    : `<strong>${totalCourses} complete courses</strong> (${VERIFIED_STATS.lessons.toLocaleString()} lessons) with British studio narration, interactive Digital Flipbooks, free single-lesson printable sheets, and curated museum archives — open straight in the browser with no student accounts or ads.`;
+    ? `<strong>${igcseRoutes.length} complete IGCSE courses</strong> (${igcseCieCount} Cambridge 0470/0977 &amp; ${igcseEdexcelCount} Edexcel 4HI1) with British studio narration for EAL cohorts, on-screen Digital Flipbooks, free single-lesson sheets, and 1-Min Hide &amp; Blurt audio.`
+    : `<strong>${totalCourses} complete courses</strong> (${VERIFIED_STATS.lessons.toLocaleString()} lessons) with British studio narration, on-screen Digital Flipbooks, free single-lesson printable sheets, and curated museum archives — open straight in the browser with no student accounts or ads.`;
 
   const heroActionsHtml = isIntlActive
     ? `
@@ -397,19 +480,20 @@ export function renderSchoolsShowcase(options = {}) {
               <a
                 href="/"
                 class="schools-btn schools-btn-primary"
-                onclick="if(window.switchView){event.preventDefault();window.switchView('dashboard');}"
+                data-stage-jump="all"
               >
                 <i class="fa-solid fa-compass" aria-hidden="true"></i>
                 <span>Browse All ${totalCourses} Courses</span>
               </a>
-              <a
-                href="/planner/"
-                class="schools-btn schools-btn-glass"
-                onclick="if(window.switchView){event.preventDefault();window.switchView('planner');}"
+              <button
+                type="button"
+                class="schools-btn schools-btn-glass schools-copy-share-btn"
+                data-copy-share="true"
+                aria-label="Copy link and short summary to share with colleagues"
               >
-                <i class="fa-solid fa-route" aria-hidden="true"></i>
-                <span>KS3 &rarr; GCSE Planner</span>
-              </a>`;
+                <i class="fa-solid fa-share-nodes" aria-hidden="true"></i>
+                <span>Copy Link for Colleagues</span>
+              </button>`;
 
   const intlCourseStripHtml = isIntlActive
     ? `
@@ -429,6 +513,24 @@ export function renderSchoolsShowcase(options = {}) {
         </div>
       </section>`
     : '';
+
+  const stageBarHtml = isIntlActive
+    ? ''
+    : `
+        <nav class="schools-stage-bar" aria-label="Jump to courses by Key Stage or exam board">
+          ${stagePills
+            .map(
+              (pill) => `
+          <a
+            href="${escapeHtml(pill.href)}"
+            class="schools-stage-pill"${pill.jumpMode ? ` data-stage-jump="${escapeHtml(pill.jumpMode)}"` : ''}${pill.onclick ? ` onclick="${pill.onclick}"` : ''}
+          >
+            <span>${escapeHtml(pill.label)}</span>
+            <span class="schools-stage-count">${pill.count}</span>
+          </a>`,
+            )
+            .join('')}
+        </nav>`;
 
   container.innerHTML = `
     <article
@@ -551,24 +653,58 @@ export function renderSchoolsShowcase(options = {}) {
 
       ${intlCourseStripHtml}
 
-      <!-- BAND 2: Everything Free Right Now (Clean 3×3 Grid) -->
-      <section id="schools-demos" class="schools-band-card" aria-labelledby="schools-tools-heading">
+      <!-- BAND 2: Stage Jumper + Teach One Lesson Tomorrow Strip -->
+      <section id="schools-start" class="schools-band-card schools-start-band" aria-labelledby="schools-start-heading">
         <span id="schools-role-lens" class="schools-anchor-alias" aria-hidden="true"></span>
         <span id="schools-try-tomorrow" class="schools-anchor-alias" aria-hidden="true"></span>
         <span id="schools-sample-pack" class="schools-anchor-alias" aria-hidden="true"></span>
 
         <div class="schools-section-header-row">
           <div>
-            <h2 id="schools-tools-heading" class="schools-section-heading">
-              What&rsquo;s free to use right now
+            <h2 id="schools-start-heading" class="schools-section-heading">
+              ${isIntlActive ? 'How to teach one lesson tomorrow (zero prep)' : 'Jump straight to your Key Stage or exam board'}
             </h2>
             <p class="schools-section-lead">
-              No sign-up, no paywalls, and no student accounts &mdash; jump straight into any tool below.
+              ${isIntlActive ? 'Everything needed to run a single lesson with EAL cohorts &mdash; no student accounts, no overseas shipping.' : 'Pick your stage to open its courses immediately, or use any single lesson tomorrow with zero setup.'}
             </p>
           </div>
         </div>
 
-        <div class="schools-tools-grid" aria-label="Free HistoryStep classroom tools">
+        ${stageBarHtml}
+
+        <div class="schools-workflow-grid${isIntlActive ? '' : ' has-stage-bar'}" aria-label="How to use a free HistoryStep lesson tomorrow">
+          ${workflowSteps
+            .map(
+              (step) => `
+          <div class="schools-workflow-item">
+            <div class="schools-workflow-head">
+              <span class="schools-workflow-title">
+                <i class="fa-solid ${escapeHtml(step.icon)}" aria-hidden="true"></i>
+                <span>${escapeHtml(step.title)}</span>
+              </span>
+              <span class="schools-workflow-tag">${escapeHtml(step.tag)}</span>
+            </div>
+            <p>${escapeHtml(step.desc)}</p>
+          </div>`,
+            )
+            .join('')}
+        </div>
+      </section>
+
+      <!-- BAND 3: Free Tools & Collections Beyond the Lesson (3×3 Grid) -->
+      <section id="schools-demos" class="schools-band-card" aria-labelledby="schools-tools-heading">
+        <div class="schools-section-header-row">
+          <div>
+            <h2 id="schools-tools-heading" class="schools-section-heading">
+              Free tools &amp; collections beyond the lesson
+            </h2>
+            <p class="schools-section-lead">
+              Curriculum planning, 60-second revision, museum tours, and praise rewards &mdash; all free with zero student accounts.
+            </p>
+          </div>
+        </div>
+
+        <div class="schools-tools-grid" aria-label="Free HistoryStep tools and collections">
           ${freeTools
             .map(
               (tool) => `
@@ -590,7 +726,7 @@ export function renderSchoolsShowcase(options = {}) {
         </div>
       </section>
 
-      <!-- BAND 3: Collapsed Course Directory + Compact Colleagues & DPO Strip -->
+      <!-- BAND 4: Collapsed Course Directory + Compact Colleagues, DPO & Share Strip -->
       <details id="schools-directory" class="schools-directory-details">
         <summary class="schools-directory-summary">
           <span class="schools-directory-summary-title">
@@ -661,7 +797,16 @@ export function renderSchoolsShowcase(options = {}) {
           </p>
         </div>
 
-        <div class="schools-docs-links" aria-label="Printable overview, privacy documents, and contact links">
+        <div class="schools-docs-links" aria-label="Share link, printable overview, privacy documents, and contact links">
+          <button
+            type="button"
+            class="schools-doc-pill schools-doc-pill-share schools-copy-share-btn"
+            data-copy-share="true"
+            aria-label="Copy shareable link and short summary for Teams or email"
+          >
+            <i class="fa-solid fa-share-nodes" aria-hidden="true"></i>
+            <span>Copy link for Teams / Email</span>
+          </button>
           <a href="${escapeHtml(wholeSchoolOverviewPdf)}" target="_blank" rel="noopener" class="schools-doc-pill">
             <i class="fa-solid fa-file-pdf" aria-hidden="true"></i>
             <span>Course Catalogue (3p PDF)</span>
@@ -708,5 +853,5 @@ export function renderSchoolsShowcase(options = {}) {
     </article>
   `;
 
-  wireShowcaseInteractions(container);
+  wireShowcaseInteractions(container, { isIntlActive });
 }

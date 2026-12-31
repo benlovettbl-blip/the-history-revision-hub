@@ -668,6 +668,11 @@ async function runSuite() {
           const isSelected = await page.evaluate((s) => document.querySelector(s)?.getAttribute('aria-selected') === 'true', sel);
           if (!isSelected) localFail.push(`Audio sample tab ${sel} did not activate`);
         }
+        const stagePills = await page.evaluate(() => document.querySelectorAll('.schools-stage-pill').length);
+        if (stagePills !== 7) localFail.push(`Expected 7 stage jumper pills, got ${stagePills}`);
+        const workflowItems = await page.evaluate(() => document.querySelectorAll('.schools-workflow-item').length);
+        if (workflowItems !== 3) localFail.push(`Expected 3 workflow strip items, got ${workflowItems}`);
+        await safeClick(page, '[data-copy-share]', 'Schools Copy Share Link');
         const toolCount = await page.evaluate(() => document.querySelectorAll('.schools-tool-card').length);
         if (toolCount < 9) localFail.push(`Expected >= 9 free tool cards, got ${toolCount}`);
         const dirToggle = await safeClick(page, '#schools-directory summary', 'Schools Directory Toggle');

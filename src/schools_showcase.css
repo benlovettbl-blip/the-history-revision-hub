@@ -1,4 +1,4 @@
-/* HistoryStep — Streamlined Free Teacher Toolkit Hub (/schools/ & /international/) */
+/* HistoryStep — Research-Backed 4-Band Free Teacher Utility Hub (/schools/ & /international/) */
 
 .schools-showcase-wrap {
   max-width: 1140px;
@@ -6,7 +6,7 @@
   padding: 16px 16px 48px;
   display: flex;
   flex-direction: column;
-  gap: 20px;
+  gap: 18px;
   box-sizing: border-box;
   overflow-x: clip;
 }
@@ -19,6 +19,7 @@
   pointer-events: none;
 }
 
+#schools-start,
 #schools-role-lens,
 #schools-try-tomorrow,
 #schools-sample-pack,
@@ -33,6 +34,7 @@
 .schools-btn:focus-visible,
 .schools-try-tab:focus-visible,
 .schools-try-transcript summary:focus-visible,
+.schools-stage-pill:focus-visible,
 .schools-tool-card:focus-visible,
 .schools-course-pill:focus-visible,
 .schools-inline-link:focus-visible,
@@ -51,13 +53,14 @@
   min-height: 42px;
   padding: 9px 16px;
   border-radius: 10px;
+  font-family: inherit;
   font-weight: 700;
   font-size: 0.87rem;
   line-height: 1.25;
   text-decoration: none;
   cursor: pointer;
   border: 1px solid transparent;
-  transition: transform 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
+  transition: transform 0.15s ease, background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
 }
 
 .schools-btn:hover {
@@ -83,6 +86,12 @@
   background: rgba(255, 255, 255, 0.2);
 }
 
+.schools-btn-glass.is-copied {
+  background: rgba(16, 185, 129, 0.24);
+  border-color: #6ee7b7;
+  color: #ecfdf5;
+}
+
 .schools-inline-link {
   color: #0369a1;
   text-decoration: underline;
@@ -97,7 +106,7 @@
 
 /* ── Shared Section Surface ───────────────────────────────────────────────── */
 .schools-band-card {
-  padding: 20px 22px;
+  padding: 18px 22px;
   border-radius: 16px;
   background: var(--bg-card, #ffffff);
   border: 1.5px solid var(--border-glass, rgba(12, 35, 64, 0.13));
@@ -110,12 +119,12 @@
   align-items: flex-end;
   justify-content: space-between;
   gap: 6px 16px;
-  margin-bottom: 14px;
+  margin-bottom: 12px;
 }
 
 .schools-section-heading {
   font-family: 'Outfit', system-ui, -apple-system, sans-serif;
-  font-size: 1.2rem;
+  font-size: 1.18rem;
   font-weight: 800;
   line-height: 1.22;
   margin: 0 0 3px;
@@ -123,8 +132,8 @@
 }
 
 .schools-section-lead {
-  font-size: 0.88rem;
-  line-height: 1.46;
+  font-size: 0.87rem;
+  line-height: 1.44;
   margin: 0;
   color: var(--text-muted, #475569);
 }
@@ -132,7 +141,7 @@
 /* ── BAND 1: Calm Split Hero + Compact Audio Card ─────────────────────────── */
 .schools-hero {
   border-radius: 18px;
-  padding: 24px 26px;
+  padding: 22px 24px;
   background: linear-gradient(135deg, #0c2340 0%, #172554 55%, #1e293b 100%);
   border: 1px solid rgba(56, 189, 248, 0.28);
   color: #f8fafc;
@@ -149,7 +158,7 @@
 .schools-hero-copy {
   display: flex;
   flex-direction: column;
-  gap: 13px;
+  gap: 12px;
   min-width: 0;
 }
 
@@ -172,7 +181,7 @@
 
 .schools-hero-title {
   font-family: 'Outfit', system-ui, -apple-system, sans-serif;
-  font-size: clamp(1.48rem, 2.5vw, 2.02rem);
+  font-size: clamp(1.48rem, 2.5vw, 2rem);
   font-weight: 800;
   line-height: 1.15;
   margin: 0;
@@ -180,8 +189,8 @@
 }
 
 .schools-hero-lead {
-  font-size: 0.94rem;
-  line-height: 1.54;
+  font-size: 0.93rem;
+  line-height: 1.52;
   color: #cbd5e1;
   margin: 0;
   max-width: 56ch;
@@ -418,18 +427,149 @@
   flex-shrink: 0;
 }
 
-/* ── BAND 2: Clean 3×3 Grid of Free Classroom Tools ───────────────────────── */
+/* ── BAND 2: 1-Row Stage Jumper + 3-Col Zero-Prep Workflow Strip ──────────── */
+.schools-stage-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.schools-stage-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 40px;
+  padding: 7px 11px;
+  border-radius: 999px;
+  background: var(--bg-app, #f8fafc);
+  border: 1.5px solid var(--border-glass, rgba(12, 35, 64, 0.16));
+  color: var(--text-main, #0c2340);
+  font-family: 'Outfit', system-ui, -apple-system, sans-serif;
+  font-size: 0.81rem;
+  font-weight: 800;
+  line-height: 1.2;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: transform 0.15s ease, border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.schools-stage-pill:hover {
+  border-color: #0284c7;
+  background: rgba(2, 132, 199, 0.08);
+  transform: translateY(-1px);
+}
+
+.schools-stage-count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 22px;
+  height: 20px;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: rgba(2, 132, 199, 0.12);
+  color: #0369a1;
+  font-size: 0.72rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+[data-theme='space'] .schools-stage-pill:hover {
+  border-color: #38bdf8;
+  background: rgba(56, 189, 248, 0.16);
+}
+
+[data-theme='space'] .schools-stage-count {
+  background: rgba(56, 189, 248, 0.22);
+  color: #7dd3fc;
+}
+
+.schools-workflow-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 11px;
+}
+
+.schools-workflow-grid.has-stage-bar {
+  padding-top: 14px;
+  border-top: 1px solid var(--border-glass, rgba(12, 35, 64, 0.11));
+}
+
+.schools-workflow-item {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 12px 14px;
+  border-radius: 11px;
+  background: var(--bg-app, #f8fafc);
+  border: 1px solid var(--border-glass, rgba(12, 35, 64, 0.11));
+}
+
+.schools-workflow-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px 8px;
+}
+
+.schools-workflow-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-family: 'Outfit', system-ui, -apple-system, sans-serif;
+  font-size: 0.88rem;
+  font-weight: 800;
+  line-height: 1.25;
+  color: var(--text-main, #0c2340);
+}
+
+.schools-workflow-title i {
+  color: #0369a1;
+  font-size: 0.86rem;
+  flex-shrink: 0;
+}
+
+[data-theme='space'] .schools-workflow-title i {
+  color: #38bdf8;
+}
+
+.schools-workflow-tag {
+  font-size: 0.67rem;
+  font-weight: 800;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: rgba(16, 185, 129, 0.13);
+  color: #047857;
+  white-space: nowrap;
+}
+
+[data-theme='space'] .schools-workflow-tag {
+  background: rgba(52, 211, 153, 0.18);
+  color: #6ee7b7;
+}
+
+.schools-workflow-item p {
+  margin: 0;
+  font-size: 0.8rem;
+  line-height: 1.44;
+  color: var(--text-muted, #475569);
+}
+
+/* ── BAND 3: Clean 3×3 Grid of Free Tools & Collections ───────────────────── */
 .schools-tools-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 12px;
+  gap: 11px;
 }
 
 .schools-tool-card {
   display: flex;
   flex-direction: column;
-  gap: 6px;
-  padding: 14px 15px;
+  gap: 5px;
+  padding: 13px 14px;
   border-radius: 12px;
   background: var(--bg-app, #f8fafc);
   border: 1px solid var(--border-glass, rgba(12, 35, 64, 0.12));
@@ -457,7 +597,7 @@
   align-items: center;
   gap: 7px;
   font-family: 'Outfit', system-ui, -apple-system, sans-serif;
-  font-size: 0.91rem;
+  font-size: 0.9rem;
   font-weight: 800;
   line-height: 1.25;
   color: var(--text-main, #0c2340);
@@ -465,7 +605,7 @@
 
 .schools-tool-card-title i {
   color: #0284c7;
-  font-size: 0.92rem;
+  font-size: 0.9rem;
   flex-shrink: 0;
 }
 
@@ -490,12 +630,12 @@
 
 .schools-tool-card p {
   margin: 0;
-  font-size: 0.81rem;
-  line-height: 1.45;
+  font-size: 0.8rem;
+  line-height: 1.44;
   color: var(--text-muted, #475569);
 }
 
-/* ── BAND 3: Collapsed Course Directory ───────────────────────────────────── */
+/* ── BAND 4: Collapsed Course Directory ───────────────────────────────────── */
 .schools-directory-details {
   border-radius: 16px;
   background: var(--bg-card, #ffffff);
@@ -624,12 +764,12 @@
   color: var(--text-main, #0c2340);
 }
 
-/* ── Compact Colleagues & DPO Link Strip ──────────────────────────────────── */
+/* ── Compact Colleagues, DPO & Share Link Strip ───────────────────────────── */
 .schools-docs-strip {
   display: flex;
   flex-direction: column;
-  gap: 13px;
-  padding: 18px 22px;
+  gap: 12px;
+  padding: 17px 22px;
 }
 
 .schools-docs-head {
@@ -641,7 +781,7 @@
 .schools-docs-title {
   margin: 0;
   font-family: 'Outfit', system-ui, -apple-system, sans-serif;
-  font-size: 1.05rem;
+  font-size: 1.04rem;
   font-weight: 800;
   line-height: 1.25;
   color: var(--text-main, #0c2340);
@@ -649,8 +789,8 @@
 
 .schools-docs-lead {
   margin: 0;
-  font-size: 0.84rem;
-  line-height: 1.48;
+  font-size: 0.83rem;
+  line-height: 1.46;
   color: var(--text-muted, #475569);
 }
 
@@ -694,23 +834,39 @@
   background: rgba(2, 132, 199, 0.08);
 }
 
-.schools-copy-email-btn.is-copied {
+.schools-doc-pill-share {
+  background: rgba(2, 132, 199, 0.1);
+  border-color: rgba(2, 132, 199, 0.34);
+  color: #0369a1;
+}
+
+[data-theme='space'] .schools-doc-pill-share {
+  background: rgba(56, 189, 248, 0.16);
+  border-color: rgba(56, 189, 248, 0.42);
+  color: #7dd3fc;
+}
+
+.schools-copy-email-btn.is-copied,
+.schools-doc-pill-share.is-copied {
   border-color: #059669;
-  background: rgba(5, 150, 105, 0.1);
+  background: rgba(5, 150, 105, 0.11);
   color: #047857;
 }
 
-.schools-copy-email-btn.is-copied i {
+.schools-copy-email-btn.is-copied i,
+.schools-doc-pill-share.is-copied i {
   color: #047857;
 }
 
-[data-theme='space'] .schools-copy-email-btn.is-copied {
+[data-theme='space'] .schools-copy-email-btn.is-copied,
+[data-theme='space'] .schools-doc-pill-share.is-copied {
   border-color: #34d399;
-  background: rgba(16, 185, 129, 0.16);
+  background: rgba(16, 185, 129, 0.18);
   color: #6ee7b7;
 }
 
-[data-theme='space'] .schools-copy-email-btn.is-copied i {
+[data-theme='space'] .schools-copy-email-btn.is-copied i,
+[data-theme='space'] .schools-doc-pill-share.is-copied i {
   color: #6ee7b7;
 }
 
@@ -731,10 +887,16 @@
   }
 }
 
+@media (max-width: 780px) {
+  .schools-workflow-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
 @media (max-width: 640px) {
   .schools-showcase-wrap {
     padding: 12px 12px 36px;
-    gap: 15px;
+    gap: 14px;
   }
 
   .schools-hero {
@@ -755,7 +917,12 @@
 
   .schools-band-card,
   .schools-docs-strip {
-    padding: 16px 14px;
+    padding: 15px 14px;
+  }
+
+  .schools-stage-pill {
+    font-size: 0.78rem;
+    padding: 6px 10px;
   }
 
   .schools-directory-summary {
