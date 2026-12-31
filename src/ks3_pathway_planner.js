@@ -49,7 +49,8 @@ export function renderTeacherHubSubnav(activeKey = 'schools') {
       label: 'International (IGCSE)',
       href: '/international/',
       icon: 'fa-globe',
-      onclick: '',
+      onclick:
+        "if(window.switchView){event.preventDefault();window.switchView('schools', null, false, { internationalRoute: true, role: 'international' });}",
     },
     {
       key: 'home-ed',
@@ -63,7 +64,8 @@ export function renderTeacherHubSubnav(activeKey = 'schools') {
       label: `All ${dirCounts.total} Courses`,
       href: '/',
       icon: 'fa-compass',
-      onclick: "if(window.switchView){event.preventDefault();window.switchView('dashboard');}",
+      onclick:
+        "if(window.switchView){event.preventDefault();Promise.resolve(window.switchView('dashboard')).then(function(){if(window.__hhApplyDashboardStageFilter){window.__hhApplyDashboardStageFilter('all');}});}",
     },
   ];
 

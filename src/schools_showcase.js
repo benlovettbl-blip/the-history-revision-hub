@@ -77,8 +77,20 @@ function wireTabGroup(root, { tablistSelector }) {
       if (panel.id === targetPanelId) {
         panel.removeAttribute('hidden');
         panel.tabIndex = 0;
+        panel.querySelectorAll('audio').forEach((m) => {
+          if (m.preload === 'none') {
+            m.preload = 'metadata';
+            if (m.readyState === 0) {
+              try {
+                m.load();
+              } catch {
+                // ignore
+              }
+            }
+          }
+        });
       } else {
-        panel.setAttribute('hidden', 'until-found');
+        panel.hidden = 'until-found';
         panel.removeAttribute('tabindex');
         panel.querySelectorAll('audio, video').forEach((m) => {
           try {
@@ -622,7 +634,7 @@ export function renderSchoolsShowcase(options = {}) {
                     </div>
                     <audio
                       controls
-                      preload="none"
+                      preload="${selected ? 'metadata' : 'none'}"
                       src="${escapeHtml(s.src)}"
                       class="schools-try-audio"
                       aria-label="${escapeHtml(s.tabTitle)}: ${escapeHtml(s.title)}"
