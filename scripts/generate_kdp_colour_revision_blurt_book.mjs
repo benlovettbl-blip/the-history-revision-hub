@@ -86,19 +86,19 @@ const UNIT_REGISTRY = {
   cme_new: {
     cfg: CME_COLOUR_CONFIG,
     meta: CME_META,
-    defaultOutDir: path.join('G:\\My Drive\\HistoryStep Exports\\kdp', 'cme_colour_80p_v10'),
+    defaultOutDir: path.join('G:\\My Drive\\HistoryStep Exports\\kdp', 'cme_colour_80p_v11'),
     buildQuiz: () => buildCmeQuizSections(ROOT, selectLessonRetrievalQuestions),
   },
   gcse_cold_war: {
     cfg: COLD_WAR_COLOUR_CONFIG,
     meta: COLD_WAR_META,
-    defaultOutDir: path.join('G:\\My Drive\\HistoryStep Exports\\kdp', 'cold_war_colour_80p_v3'),
+    defaultOutDir: path.join('G:\\My Drive\\HistoryStep Exports\\kdp', 'cold_war_colour_80p_v4'),
     buildQuiz: () => buildColdWarQuizSections(ROOT, selectLessonRetrievalQuestions),
   },
   edexcel_medicine: {
     cfg: MEDICINE_COLOUR_CONFIG,
     meta: { unitId: 'edexcel_medicine', specCode: '1HI0/11', examPaper: 'Paper 1' },
-    defaultOutDir: path.join('G:\\My Drive\\HistoryStep Exports\\kdp', 'medicine_colour_118p_v6'),
+    defaultOutDir: path.join('G:\\My Drive\\HistoryStep Exports\\kdp', 'medicine_colour_118p_v7'),
     buildQuiz: () => MEDICINE_COLOUR_CONFIG.buildQuizSections(),
   },
 };
@@ -1049,15 +1049,28 @@ body.theme-c .run-foot .rf-pg { background: var(--navy); color: #FFFFFF; padding
 .tp-kt-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
 .tp-kt-chip { padding: 7px 6px 6px; text-align: center; background: var(--w); border: 1px solid var(--b); border-top: 3px solid var(--c); border-radius: 0 0 6px 6px; font-size: 8.5px; line-height: 1.28; color: #334155; }
 .tp-kt-chip b { display: block; color: var(--c); font-size: 9.2px; font-weight: 800; letter-spacing: 0.06em; margin-bottom: 1.5px; }
+.tp-era-card { background: var(--w); border: 1px solid var(--b); border-top: 3.5px solid var(--c); border-radius: 0 0 6px 6px; padding: 8.5px 10px; text-align: left; }
+.tp-era-card .ec-d { font-size: 8.9px; font-weight: 800; color: var(--c); letter-spacing: 0.045em; }
+.tp-era-card .ec-t { font-family: 'Lora', serif; font-size: 10.1px; font-weight: 700; color: var(--navy); margin: 1.5px 0 4px; line-height: 1.16; }
+.tp-era-card ul { list-style: none; font-size: 7.95px; line-height: 1.36; color: #334155; }
+.tp-era-card li { padding-left: 9px; position: relative; margin-bottom: 1.5px; }
+.tp-era-card li:last-child { margin-bottom: 0; }
+.tp-era-card li::before { content: '▸'; position: absolute; left: 0; color: var(--c); font-size: 7.2px; top: 0.4px; }
+.tp-kt-row.dense-5 .tp-era-card { padding: 7px 7px 6.5px; }
+.tp-kt-row.dense-5 .tp-era-card .ec-d { font-size: 7.15px; letter-spacing: 0.02em; }
+.tp-kt-row.dense-5 .tp-era-card .ec-t { font-size: 8.55px; margin: 1.5px 0 3.5px; }
+.tp-kt-row.dense-5 .tp-era-card ul { font-size: 7.05px; line-height: 1.29; }
+.tp-kt-row.dense-5 .tp-era-card li { padding-left: 7.5px; margin-bottom: 1.5px; }
+.tp-kt-row.dense-5 .tp-era-card li::before { font-size: 6.4px; }
 .tp-plate {
   width: 100%; flex: 1 1 auto; min-height: 0;
   display: flex; flex-direction: column; align-items: center; justify-content: center;
   background: var(--ivory); border: 1px solid #D6CEBE;
   border-top: 3px solid var(--gold-bright); border-bottom: 3px solid var(--gold-bright);
-  border-radius: 6px; padding: 11px 16px 8px;
+  border-radius: 6px; padding: 10px 15px 8px;
 }
 .tp-plate-imgwrap { flex: 1 1 auto; min-height: 0; width: 100%; display: flex; align-items: center; justify-content: center; }
-.tp-plate img { width: auto; max-width: 100%; height: auto; max-height: 415px; display: block; border-radius: 3px; border: 1px solid #CBD5E1; box-shadow: 0 3px 10px rgba(15,23,42,0.14); background: #fff; }
+.tp-plate img { width: auto; max-width: 100%; height: auto; max-height: 365px; display: block; border-radius: 3px; border: 1px solid #CBD5E1; box-shadow: 0 3px 10px rgba(15,23,42,0.14); background: #fff; }
 .tp-plate-cap { flex: 0 0 auto; font-family: 'Lora', serif; font-style: italic; font-size: 8.9px; color: #475569; margin-top: 7px; text-align: center; line-height: 1.25; }
 .tp-pillars { display: grid; grid-template-columns: repeat(3, 1fr); background: #F8FAFC; border: 1px solid #CBD5E1; border-top: 2.5px solid var(--navy); border-radius: 0 0 6px 6px; padding: 9px 4px; }
 .tp-pillars > div { text-align: center; padding: 0 8px; border-right: 1px solid #CBD5E1; }
@@ -1075,11 +1088,12 @@ body.theme-c .run-foot .rf-pg { background: var(--navy); color: #FFFFFF; padding
 .tp-foot strong { color: var(--navy); letter-spacing: 0.08em; }
 
 /* ---- p. 2 HOW TO USE (Theme C cards, natural rhythm) ---- */
-.p2-inner { gap: 14px !important; }
-.step-cards { display: flex; flex-direction: column; gap: 11px; }
+.p2-inner { gap: 13px !important; }
+.step-cards { flex: 1 1 auto; display: flex; flex-direction: column; justify-content: space-between; gap: 11px; }
 .step-card {
-  display: grid; grid-template-columns: 32px 1fr; gap: 13px; align-items: start;
-  padding: 15px 15px; background: var(--w);
+  flex: 1 1 auto;
+  display: grid; grid-template-columns: 32px 1fr; gap: 13px; align-items: center;
+  padding: 14px 15px; background: var(--w);
   border: 1px solid var(--b); border-left: 4px solid var(--c); border-radius: 0 6px 6px 0;
 }
 .step-num {
@@ -1115,7 +1129,7 @@ body.theme-c .run-foot .rf-pg { background: var(--navy); color: #FFFFFF; padding
 }
 .imp-pill b { display: block; color: var(--c); font-size: 8.4px; margin-bottom: 3.5px; text-transform: uppercase; letter-spacing: 0.07em; }
 .imprint-box {
-  margin-top: auto; background: #F8FAFC; border: 1px solid #CBD5E1; border-top: 2.5px solid var(--navy);
+  margin-top: 0; background: #F8FAFC; border: 1px solid #CBD5E1; border-top: 2.5px solid var(--navy);
   border-radius: 0 0 6px 6px; padding: 13px 15px; font-size: 8.85px; line-height: 1.46; color: #334155;
 }
 .imprint-box p { margin-bottom: 4.5px; }
@@ -1123,65 +1137,93 @@ body.theme-c .run-foot .rf-pg { background: var(--navy); color: #FFFFFF; padding
 .imprint-box b { color: var(--navy); }
 .imprint-note-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 6px; padding-top: 6px; border-top: 0.8px solid #CBD5E1; }
 
-/* ---- p. 3 CLEAN 2-COLUMN MAGAZINE CONTENTS (Theme C · zero checkbox clutter) ---- */
-.toc2-inner { gap: 12px !important; }
-.toc2-grid { display: grid; grid-template-columns: 1.24fr 0.94fr; gap: 14px; align-items: start; flex: 1 1 auto; min-height: 0; }
-.toc2-grid.dense { grid-template-columns: 1fr 1fr; gap: 13px; }
-.toc2-col { display: flex; flex-direction: column; gap: 13px; min-width: 0; }
-.toc2-grid.dense .toc2-col { gap: 12px; }
-.toc2-card { border: 1px solid #CBD5E1; border-radius: 6px; overflow: hidden; background: #FFFFFF; }
-.toc2-card.tint { background: #F8FAFC; }
-.toc2-hd {
-  background: var(--w, #F1F5F9); border-left: 4px solid var(--c, var(--navy));
-  border-bottom: 1px solid var(--b, #CBD5E1);
-  padding: 6px 10px; display: flex; justify-content: space-between; align-items: baseline; gap: 6px;
-}
-.toc2-hd.navy { background: var(--navy); border-left-color: var(--gold-bright); border-bottom-color: var(--navy); }
-.toc2-hd b { font-size: 8.4px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: var(--c, var(--navy)); line-height: 1.2; }
-.toc2-hd.navy b { color: #FFFFFF; }
-.toc2-hd span { font-size: 7.5px; font-weight: 700; color: #475569; white-space: nowrap; }
-.toc2-hd.navy span { color: #FDE68A; }
-.toc2-body { padding: 4px 10px 5px; }
-.toc2-row {
-  display: grid; grid-template-columns: auto 1fr auto; gap: 6px; align-items: baseline;
-  padding: 7.6px 0; border-bottom: 0.6px solid #E2E8F0; font-size: 9.6px; line-height: 1.28; color: #1E293B;
-}
-.toc2-row:last-child { border-bottom: none; }
-.toc2-row.compact { padding: 6.0px 0; font-size: 9.15px; line-height: 1.25; }
-.toc2-grid:not(.dense) .toc2-row.compact { padding: 6.4px 0; font-size: 9.1px; }
-.toc2-cd { font-weight: 800; color: var(--c, var(--navy)); font-size: 8.1px; white-space: nowrap; min-width: 31px; }
-.toc2-row.compact .toc2-cd { font-size: 7.8px; min-width: 24px; }
-.toc2-tt { min-width: 0; }
-.toc2-tt .tag { font-size: 7.5px; font-weight: 700; color: var(--c, var(--navy)); white-space: nowrap; margin-left: 3px; }
-.toc2-pgs { display: inline-flex; align-items: center; gap: 4px; white-space: nowrap; justify-self: end; }
-.toc2-pgs strong { font-size: 8.6px; color: var(--navy); font-weight: 800; }
-.toc2-rpill {
-  font-size: 7.0px; font-weight: 800; color: var(--c, #475569); background: var(--w, #F1F5F9);
-  border: 0.75px solid var(--b, #CBD5E1); border-radius: 99px; padding: 1.5px 5px; line-height: 1.1;
-}
-.toc2-subnote {
-  padding: 5px 10px 6px; background: #F8FAFC; border-top: 0.75px solid #E2E8F0;
-  font-size: 7.95px; line-height: 1.32; color: #475569;
-}
-.toc2-subnote b { color: var(--c, var(--navy)); }
-.toc2-tip {
-  background: var(--ivory); border: 1px solid #DFD5C0; border-left: 4px solid var(--kt1);
-  border-radius: 0 6px 6px 0; padding: 10px 12px; font-size: 8.5px; line-height: 1.4; color: #334155;
-}
-.toc2-tip > b:first-child { display: block; color: var(--navy); font-size: 8.1px; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 2.5px; }
+/* ---- p. 3 SINGLE MASTER CONTENTS & SHADED R·A·G SPECIFICATION CHECKLIST ---- */
+.rag-inner { gap: 8px !important; padding: 9px 46px 28px 52px !important; }
+.rag-guide { display: flex; justify-content: space-between; align-items: center; gap: 10px; background: #FAF7F0; border: 1px solid #DFD5C0; border-left: 4px solid var(--gold-bright); border-radius: 0 6px 6px 0; padding: 5.5px 11px; font-size: 7.75px; line-height: 1.28; color: #334155; flex: 0 0 auto; }
+.rag-guide b { color: var(--navy); }
+.rag-legend { display: inline-flex; align-items: center; gap: 7px; white-space: nowrap; font-weight: 700; color: var(--navy); font-size: 7.3px; flex: 0 0 auto; }
+.rag-legend .dot { display: inline-flex; align-items: center; gap: 3px; }
+.rag-card { border: 1.2px solid var(--b); border-radius: 6px; overflow: hidden; background: #FFFFFF; flex: 1 1 auto; display: flex; flex-direction: column; min-height: 0; }
+.rag-hd { background: var(--c); color: #FFFFFF; padding: 4.8px 10px; display: flex; justify-content: space-between; align-items: center; gap: 8px; flex: 0 0 auto; }
+.rag-hd-l { display: flex; align-items: center; gap: 7px; min-width: 0; }
+.rag-hd-l b { font-size: 8.2px; font-weight: 800; letter-spacing: 0.05em; text-transform: uppercase; color: #FFFFFF; }
+.rag-yr { background: rgba(255,255,255,0.18); border: 0.7px solid rgba(253,230,138,0.55); color: #FDE68A; font-size: 6.95px; font-weight: 800; padding: 1px 6px; border-radius: 3px; white-space: nowrap; letter-spacing: 0.025em; }
+.rag-hd-r { font-size: 7.15px; font-weight: 700; color: rgba(255,255,255,0.92); white-space: nowrap; }
+.rag-clusters { flex: 1 1 auto; display: flex; flex-direction: column; min-height: 0; }
+.rag-cluster { display: grid; grid-template-columns: 126px 1fr; flex: 1 1 auto; border-top: 1.1px solid var(--b); min-height: 0; }
+.rag-cluster:first-child { border-top: none; }
+.rag-sub-gutter { background: var(--w); border-left: 3.5px solid var(--c); border-right: 1px solid var(--b); display: flex; flex-direction: column; justify-content: center; gap: 2.5px; padding: 4px 7.5px; }
+.rag-cluster.alt .rag-sub-gutter { background: var(--w2, var(--w)); }
+.rag-code-pill { align-self: flex-start; font-size: 6.55px; font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase; color: #FFFFFF; background: var(--c); border-radius: 3px; padding: 1.4px 5px; line-height: 1.1; }
+.rag-sub-lbl { font-size: 7.35px; font-weight: 800; line-height: 1.16; color: var(--c); }
+.rag-rows { background: #FFFFFF; display: flex; flex-direction: column; justify-content: space-evenly; min-width: 0; }
+.rag-cluster.alt .rag-rows { background: var(--w); }
+.rag-item { display: grid; grid-template-columns: 1fr auto auto; gap: 6.5px; align-items: center; padding: 3.8px 8.5px; border-bottom: 0.65px solid rgba(15,23,42,0.09); font-size: 7.95px; line-height: 1.2; color: #0F172A; flex: 1 1 auto; }
+.rag-item:last-child { border-bottom: none; }
+.rag-pgs { display: inline-flex; align-items: center; gap: 3px; white-space: nowrap; }
+.rag-pgs strong { font-size: 7.25px; color: var(--navy); font-weight: 800; }
+.rag-rpill { font-size: 6.25px; font-weight: 800; color: var(--c); background: #FFFFFF; border: 0.85px solid var(--b); border-radius: 99px; padding: 1px 4.5px; line-height: 1.1; }
+.rag-circles { display: inline-flex; gap: 2.8px; align-items: center; }
+.rag-c { width: 12px; height: 12px; border-radius: 50%; font-size: 6.3px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center; line-height: 1; }
+.rag-c.r { border: 1.2px solid #DC2626; color: #DC2626; background: #FEF2F2; }
+.rag-c.a { border: 1.2px solid #D97706; color: #B45309; background: #FFFBEB; }
+.rag-c.g { border: 1.2px solid #059669; color: #047857; background: #ECFDF5; }
+.book-map-bar { flex: 0 0 auto; background: #14233C; border-left: 4px solid #E5B246; border-radius: 0 6px 6px 0; padding: 6.5px 11px; font-size: 7.55px; line-height: 1.3; color: #E2E8F0; display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.book-map-bar b { color: #FDE68A; }
+/* Medicine 5-era p. 3 density modifier */
+.med-rag .rag-inner { gap: 5.5px !important; padding: 8px 46px 33px 52px !important; }
+.med-rag .rag-guide { padding: 4px 9.5px; font-size: 7.3px; }
+.med-rag .rag-hd { padding: 3.3px 9px; }
+.med-rag .rag-hd-l b { font-size: 7.6px; }
+.med-rag .rag-hd-r { font-size: 6.75px; }
+.med-rag .rag-cluster { grid-template-columns: 104px 1fr; }
+.med-rag .rag-sub-gutter { padding: 2.3px 6px; gap: 1.5px; }
+.med-rag .rag-code-pill { font-size: 5.95px; padding: 1.1px 4px; }
+.med-rag .rag-sub-lbl { font-size: 6.7px; line-height: 1.12; }
+.med-rag .rag-item { padding: 2.15px 7.5px; font-size: 7.35px; line-height: 1.14; gap: 5.5px; }
+.med-rag .rag-pgs strong { font-size: 6.85px; }
+.med-rag .rag-rpill { font-size: 5.85px; padding: 0.7px 3.6px; }
+.med-rag .rag-c { width: 10.8px; height: 10.8px; font-size: 5.75px; }
+.med-rag .book-map-bar { padding: 5.5px 10px; font-size: 7.15px; }
+
+/* ---- p. 5 BIG-PICTURE TURNING POINTS, CONTINUITY & SCOREBOARD ---- */
+.bp-inner { gap: 9px !important; padding: 10px 46px 28px 52px !important; }
+.bp-list { flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; gap: 10px; }
+.bp-list.dense-5 { gap: 6.5px; }
+.bp-card { flex: 1 1 auto; min-height: 0; border: 1.2px solid var(--b); border-radius: 6px; overflow: hidden; background: #FFFFFF; display: flex; flex-direction: column; }
+.bp-hd { background: var(--c); color: #FFFFFF; padding: 6px 12px; display: flex; justify-content: space-between; align-items: center; gap: 8px; flex: 0 0 auto; }
+.bp-hd-l { display: flex; align-items: center; gap: 8px; min-width: 0; }
+.bp-hd-l b { font-size: 8.85px; font-weight: 800; letter-spacing: 0.055em; text-transform: uppercase; color: #FFFFFF; }
+.bp-hd-r { font-size: 7.6px; font-weight: 700; color: #FDE68A; white-space: nowrap; }
+.bp-grid { flex: 1 1 auto; display: grid; grid-template-columns: 1.08fr 1fr; min-height: 0; }
+.bp-col-l { background: var(--w); border-right: 1px solid var(--b); padding: 11px 13px; display: flex; flex-direction: column; justify-content: center; gap: 4px; }
+.bp-col-r { background: #FFFFFF; padding: 11px 13px; display: flex; flex-direction: column; justify-content: center; gap: 4px; }
+.bp-lbl { font-size: 7.7px; font-weight: 800; letter-spacing: 0.09em; text-transform: uppercase; color: var(--c); }
+.bp-txt { font-size: 9.85px; line-height: 1.46; color: #1E293B; }
+.bp-takeaway { flex: 0 0 auto; background: #FAF7F0; border-top: 1px solid var(--b); padding: 6.5px 13px; font-size: 8.65px; line-height: 1.34; color: #334155; }
+.bp-takeaway b { color: var(--c); text-transform: uppercase; font-size: 7.4px; letter-spacing: 0.07em; margin-right: 4px; }
+.bp-list.dense-5 .bp-hd { padding: 4.5px 10px; }
+.bp-list.dense-5 .bp-hd-l b { font-size: 8.15px; }
+.bp-list.dense-5 .bp-hd-r { font-size: 7.2px; }
+.bp-list.dense-5 .bp-col-l, .bp-list.dense-5 .bp-col-r { padding: 7px 11px; gap: 2.5px; }
+.bp-list.dense-5 .bp-lbl { font-size: 7.05px; }
+.bp-list.dense-5 .bp-txt { font-size: 8.65px; line-height: 1.36; }
+.exam-bar { flex: 0 0 auto; background: #14233C; border-left: 4px solid #E5B246; border-radius: 0 6px 6px 0; padding: 7px 12px; display: flex; justify-content: space-between; align-items: center; gap: 10px; font-size: 8.0px; color: #E2E8F0; }
+.exam-bar b.gold { color: #FDE68A; }
+.exam-bar span.right { font-weight: 800; color: #FDE68A; white-space: nowrap; font-size: 7.75px; }
 .toc2-sb {
-  margin-top: auto; background: var(--ivory); border: 1px solid #DFD5C0;
+  margin-top: 0 !important; flex: 0 0 auto; background: var(--ivory); border: 1px solid #DFD5C0;
   border-left: 4px solid var(--gold-bright); border-radius: 0 6px 6px 0;
-  padding: 11px 13px;
+  padding: 9px 12px;
 }
-.toc2-sb-hd { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; }
-.toc2-sb-hd b { font-size: 8.6px; font-weight: 800; letter-spacing: 0.09em; text-transform: uppercase; color: var(--navy); }
-.toc2-sb-hd span { font-size: 8.1px; font-weight: 700; color: var(--muted); }
-.toc2-sb-hd em { font-style: normal; font-weight: 800; color: var(--navy); background: #FFFFFF; border: 1px solid #CBD5E1; border-radius: 4px; padding: 2px 8px; margin-left: 8px; }
-.score-grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 9px; }
-.score-cell { border: 1px solid #CBD5E1; border-top: 2.5px solid var(--c, var(--navy)); border-radius: 0 0 5px 5px; padding: 7px 6px; text-align: center; background: #FFFFFF; }
-.score-cell span { display: block; font-size: 7.6px; font-weight: 800; letter-spacing: 0.05em; text-transform: uppercase; color: var(--muted); margin-bottom: 2px; }
-.score-cell b { font-family: 'Lora', serif; font-size: 12.5px; color: var(--navy); }
+.toc2-sb-hd { display: flex; justify-content: space-between; align-items: center; margin-bottom: 5.5px; }
+.toc2-sb-hd b { font-size: 8.4px; font-weight: 800; letter-spacing: 0.085em; text-transform: uppercase; color: var(--navy); }
+.toc2-sb-hd span { font-size: 7.75px; font-weight: 700; color: var(--muted); }
+.toc2-sb-hd em { font-style: normal; font-weight: 800; color: var(--navy); background: #FFFFFF; border: 1px solid #CBD5E1; border-radius: 4px; padding: 1.8px 7px; margin-left: 7px; }
+.score-grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+.score-cell { border: 1px solid #CBD5E1; border-top: 2.5px solid var(--c, var(--navy)); border-radius: 0 0 5px 5px; padding: 6px 5px; text-align: center; background: #FFFFFF; }
+.score-cell span { display: block; font-size: 6.95px; font-weight: 800; letter-spacing: 0.025em; text-transform: uppercase; color: var(--muted); margin-bottom: 1.5px; }
+.score-cell b { font-family: 'Lora', serif; font-size: 12.0px; color: var(--navy); }
 
 /* Compact Provenance modifier (used only for high-topic-count units like 118p Medicine) */
 .prov2-tbl.compact { font-size: 6.45px; }
@@ -1525,10 +1567,11 @@ ${CFG.extraCss || ''}
 .ak2-row strong { color: var(--navy); }
 
 /* ---- pp. 72–73 EXAM QUICK-MAP & PRACTICE BANK (Theme C cards matching p. 115) ---- */
-.eqm-inner, .epb-inner { gap: 13px !important; }
+.eqm-inner, .epb-inner { gap: 11px !important; }
 .eqm-card {
+  flex: 1 1 auto; display: flex; flex-direction: column; justify-content: center;
   background: #F8FAFC; border: 1px solid #CBD5E1; border-left: 4px solid var(--c);
-  border-radius: 0 7px 7px 0; padding: 14px 15px;
+  border-radius: 0 7px 7px 0; padding: 13px 15px;
 }
 .eqm-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px; gap: 8px; }
 .eqm-top h3 { font-family: 'Lora', serif; font-size: 15.2px; font-weight: 700; color: var(--navy); }
@@ -1550,7 +1593,7 @@ ${CFG.extraCss || ''}
 .cap-item b { display: block; color: #92400e; margin-bottom: 2px; font-size: 9.0px; }
 
 .c-navy-bar {
-  margin-top: auto; background: #14233C; border-left: 4px solid #E5B246;
+  margin-top: 0; background: #14233C; border-left: 4px solid #E5B246;
   border-radius: 0 7px 7px 0; padding: 11px 14px; color: #F1F5F9;
   display: flex; flex-direction: column; gap: 4px;
 }
@@ -1559,16 +1602,17 @@ ${CFG.extraCss || ''}
 .c-navy-bar .cnb-b b, .c-navy-bar .cnb-b strong { color: #FFFFFF; }
 .c-navy-bar .cnb-b i { color: #FDE68A; }
 
-.epb-groups { display: flex; flex-direction: column; gap: 15px; flex: 1 1 auto; }
-.epb-grp { border: 1px solid #CBD5E1; border-radius: 6px; overflow: hidden; background: #FFFFFF; }
+.epb-groups { display: flex; flex-direction: column; gap: 12px; flex: 1 1 auto; min-height: 0; }
+.epb-grp { flex: 1 1 auto; display: flex; flex-direction: column; border: 1px solid #CBD5E1; border-radius: 6px; overflow: hidden; background: #FFFFFF; }
 .epb-gh {
   font-size: 8.4px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em;
   color: #FFFFFF; background: var(--navy); padding: 7.5px 12px;
   display: flex; justify-content: space-between; align-items: center;
 }
 .epb-row {
-  display: grid; grid-template-columns: 76px 1fr 48px; gap: 10px; align-items: start;
-  background: #FFFFFF; border-bottom: 0.75px solid #E2E8F0; padding: 16px 12px;
+  flex: 1 1 auto;
+  display: grid; grid-template-columns: 76px 1fr 48px; gap: 10px; align-items: center;
+  background: #FFFFFF; border-bottom: 0.75px solid #E2E8F0; padding: 12px 12px;
 }
 .epb-row:nth-of-type(even) { background: #F8FAFC; }
 .epb-row:last-of-type { border-bottom: none; }
@@ -1587,7 +1631,7 @@ ${CFG.extraCss || ''}
   display: flex; justify-content: flex-end; gap: 14px; font-size: 8.0px; font-weight: 700;
   color: #475569; background: #F8FAFC; border-top: 0.8px solid #E2E8F0; padding: 5px 12px;
 }
-.epb-callout { margin-top: auto; background: #14233C; border-left: 4px solid #E5B246; border-radius: 0 7px 7px 0; padding: 12px 15px; font-size: 9.4px; line-height: 1.44; color: #E2E8F0; }
+.epb-callout { margin-top: 0; background: #14233C; border-left: 4px solid #E5B246; border-radius: 0 7px 7px 0; padding: 12px 15px; font-size: 9.4px; line-height: 1.44; color: #E2E8F0; }
 .epb-callout b { color: #FDE68A; }
 
 /* ---- pp. 74–77 4-PAGE FILLABLE VISUAL KNOWLEDGE ORGANISER TIMELINE + EXAM CLOCK (v6) ---- */
@@ -1631,13 +1675,13 @@ ${CFG.extraCss || ''}
 .prov2-tbl tr:nth-child(even) td { background: #fafbfd; }
 .prov2-tbl td.pp { white-space: nowrap; font-weight: 800; color: var(--navy); width: 28px; }
 
-/* ---- p. 79 DIGITAL HUB & p. 80 INSIDE BACK COVER (Theme C · zero space-between deserts) ---- */
-.hub-inner { gap: 25px !important; }
-.bk80-inner { gap: 17px !important; }
+/* ---- p. 79 DIGITAL HUB & p. 80 INSIDE BACK COVER (Theme C · zero internal gaps) ---- */
+.hub-inner { gap: 15px !important; }
+.bk80-inner { gap: 12px !important; }
 .hub-qr-card {
   display: grid; grid-template-columns: 108px 1fr; gap: 18px; align-items: center;
   background: var(--ivory); border: 1px solid #DFD5C0; border-left: 4.5px solid var(--gold-bright);
-  border-radius: 0 7px 7px 0; padding: 22px 22px;
+  border-radius: 0 7px 7px 0; padding: 20px 22px;
 }
 .hub-qr { background: #FFFFFF; border: 1px solid #CBD5E1; border-radius: 6px; padding: 5px; width: 102px; height: 102px; box-shadow: 0 1px 4px rgba(15,23,42,0.1); }
 .hub-qr svg { width: 100%; height: 100%; display: block; }
@@ -1649,10 +1693,11 @@ ${CFG.extraCss || ''}
 }
 .hub-ticks { display: flex; flex-wrap: wrap; gap: 5px 14px; margin-top: 9px; font-size: 8.7px; font-weight: 700; color: #334155; }
 .hub-ticks span b { color: var(--kt1); margin-right: 3px; }
-.hub-feat-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 13px; }
+.hub-feat-wrap { flex: 1 1 auto; display: flex; flex-direction: column; min-height: 0; }
+.hub-feat-grid { flex: 1 1 auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 13px; }
 .hub-fcard {
   background: #F8FAFC; border: 1px solid #CBD5E1; border-top: 3px solid var(--c);
-  border-radius: 0 0 6px 6px; padding: 20px 15px 21px; display: flex; flex-direction: column; gap: 6px;
+  border-radius: 0 0 6px 6px; padding: 18px 15px 19px; display: flex; flex-direction: column; justify-content: center; gap: 6px;
 }
 .hub-inner .st-mode-b .st-card { padding: 10px 11px; gap: 4.5px; }
 .hub-inner .st-mode-b .st-grid { padding: 9px 10px 10px; gap: 10px; }
@@ -1663,28 +1708,29 @@ ${CFG.extraCss || ''}
 }
 .hub-fcard h3 { font-family: 'Lora', serif; font-size: 13.0px; font-weight: 700; color: var(--navy); line-height: 1.18; }
 .hub-fcard p { font-size: 9.8px; line-height: 1.46; color: #334155; }
-.hub-bot-grid { display: grid; grid-template-columns: 1.18fr 1fr; gap: 13px; margin-top: auto; }
+.hub-bot-grid { display: grid; grid-template-columns: 1.18fr 1fr; gap: 13px; margin-top: 0; }
 .hub-series-card {
   background: var(--ivory); border: 1px solid #DFD5C0; border-left: 4px solid var(--kt1);
-  border-radius: 0 7px 7px 0; padding: 21px 19px;
+  border-radius: 0 7px 7px 0; padding: 20px 19px;
 }
 .hub-series-card .k { font-size: 8.2px; font-weight: 800; letter-spacing: 0.09em; text-transform: uppercase; color: var(--kt1); margin-bottom: 4px; display: block; }
 .hub-series-card h4 { font-family: 'Lora', serif; font-size: 12.8px; color: var(--navy); margin-bottom: 5px; }
 .hub-series-card p { font-size: 9.65px; line-height: 1.48; color: #334155; }
 .hub-school-card {
   background: #14233C; border-left: 4px solid #E5B246;
-  border-radius: 0 7px 7px 0; padding: 21px 19px; color: #E2E8F0;
+  border-radius: 0 7px 7px 0; padding: 20px 19px; color: #E2E8F0;
 }
 .hub-school-card .k { font-size: 8.2px; font-weight: 800; letter-spacing: 0.09em; text-transform: uppercase; color: #FDE68A; margin-bottom: 4px; display: block; }
 .hub-school-card h4 { font-family: 'Lora', serif; font-size: 12.8px; color: #FFFFFF; margin-bottom: 5px; }
 .hub-school-card p { font-size: 9.65px; line-height: 1.48; color: #E2E8F0; }
 .hub-school-card b { color: #FFFFFF; }
 
-.cw-grid { display: flex; flex-direction: column; gap: 12px; }
+.cw-grid { flex: 1 1 auto; display: flex; flex-direction: column; gap: 10px; min-height: 0; }
 .cw-card {
+  flex: 1 1 auto;
   display: grid; grid-template-columns: 140px 1fr; gap: 15px; align-items: center;
   background: var(--w); border: 1px solid var(--b); border-left: 4.5px solid var(--c);
-  border-radius: 0 7px 7px 0; padding: 19px 17px;
+  border-radius: 0 7px 7px 0; padding: 14px 17px;
 }
 .cw-badge { font-family: 'Lora', serif; font-size: 16.4px; font-weight: 700; color: var(--c); line-height: 1.15; }
 .cw-badge small { display: block; font-family: 'Inter', sans-serif; font-size: 7.9px; font-weight: 800; color: #475569; margin-top: 4px; text-transform: uppercase; letter-spacing: 0.05em; }
@@ -1711,8 +1757,8 @@ ${CFG.extraCss || ''}
 .bk-stat-tile b { display: block; font-family: 'Lora', serif; font-size: 25px; color: var(--c); line-height: 1.05; }
 .bk-stat-tile span { display: block; font-size: 8.6px; font-weight: 600; color: #334155; margin-top: 3px; }
 .bk-pub-card {
-  margin-top: auto; background: #F8FAFC; border: 1px solid #CBD5E1; border-top: 2.5px solid var(--navy);
-  border-radius: 0 0 6px 6px; padding: 16px 17px; font-size: 9.35px; line-height: 1.54; color: #334155;
+  margin-top: 0; background: #F8FAFC; border: 1px solid #CBD5E1; border-top: 2.5px solid var(--navy);
+  border-radius: 0 0 6px 6px; padding: 15px 17px; font-size: 9.35px; line-height: 1.52; color: #334155;
 }
 .bk-pub-card h4 { font-family: 'Lora', serif; font-size: 14px; font-weight: 700; color: var(--navy); margin-bottom: 6px; }
 .bk-pub-card b { color: var(--navy); }
@@ -1743,15 +1789,25 @@ const audioSealHtml = (navyHex = '#112038', goldHex = '#F2C15A', sizeMm = '43mm'
 
 async function renderPage1Title() {
   const { uri } = await loadImageUri(CFG.coverImage, { maxWidth: 2600, maxHeight: 1800, quality: 92, pageNo: 1, role: 'Title Page Plate' });
-  const eraList = CFG.coverEras || [
-    ['1945–1963', 'Post-War Era & 1956'],
-    ['1964–1973', '1967 & 1973 Wars'],
-    ['1974–1995', 'Peace Talks to 1995'],
-  ];
-  const eraChips = eraList.map(([dates, lbl], idx) => {
-    const k = P.kt[idx + 1] || P.kt[1];
-    return `<div class="tp-kt-chip" style="--c:${k.main};--w:${k.wash};--b:${k.border};"><b>${esc(dates)}</b>${esc(lbl)}</div>`;
-  }).join('');
+  const richCards = Array.isArray(CFG.p1EraCards) && CFG.p1EraCards.length ? CFG.p1EraCards : null;
+  const eraCount = richCards ? richCards.length : (CFG.coverEras?.length || 3);
+  const eraChips = richCards
+    ? richCards.map((ec, idx) => {
+        const k = P.kt[ec.ktNum || (idx + 1)] || P.kt[1];
+        return `<div class="tp-era-card" style="--c:${k.main};--w:${k.wash};--b:${k.border};">
+          <div class="ec-d">${esc(ec.dates)}</div>
+          <div class="ec-t">${esc(ec.title)}</div>
+          <ul>${ec.bullets.map((b) => `<li>${esc(b)}</li>`).join('')}</ul>
+        </div>`;
+      }).join('')
+    : (CFG.coverEras || [
+        ['1945–1963', 'Post-War Era & 1956'],
+        ['1964–1973', '1967 & 1973 Wars'],
+        ['1974–1995', 'Peace Talks to 1995'],
+      ]).map(([dates, lbl], idx) => {
+        const k = P.kt[idx + 1] || P.kt[1];
+        return `<div class="tp-kt-chip" style="--c:${k.main};--w:${k.wash};--b:${k.border};"><b>${esc(dates)}</b>${esc(lbl)}</div>`;
+      }).join('');
   return `
   <section class="page recto tp-page" data-page="1" data-kind="title" style="--cover-ac:${COVER_ACCENT};">
     ${edgeStripHtml(COVER_ACCENT)}
@@ -1766,7 +1822,7 @@ async function renderPage1Title() {
       <div class="tp-sub">${esc(CFG.coverStrap)}</div>
       ${ARGS.author ? `<div class="tp-by">By <b>${esc(ARGS.author)}</b></div>` : ''}
     </div>
-    <div class="tp-kt-row" style="grid-template-columns:repeat(${eraList.length}, 1fr);gap:${eraList.length > 3 ? '7px' : '10px'};">${eraChips}</div>
+    <div class="tp-kt-row${eraCount > 3 ? ' dense-5' : ''}" style="grid-template-columns:repeat(${eraCount}, 1fr);gap:${eraCount > 3 ? '6px' : '10px'};">${eraChips}</div>
     <div class="tp-plate">
       <div class="tp-plate-imgwrap"><img src="${uri}" alt="${esc(CFG.frontCoverCaption)}"></div>
       <div class="tp-plate-cap">${esc(CFG.frontCoverCaption)}</div>
@@ -1858,7 +1914,7 @@ function renderPage2CopyrightMethod() {
           <div class="p2-sec-lbl" style="border-bottom-color:var(--kt1);color:var(--kt1);"><span>${esc(CFG.p2RulesHeading || 'Three Golden Rules for Calm, Impartial GCSE Writing')}</span></div>
           <div class="impartial-rules">
             ${(CFG.p2Rules || [
-              ['1. Name Exact Actors', 'Say <i>Irgun</i>, <i>Nasser&rsquo;s govt</i>, <i>Likud</i>, <i>PFLP</i>, or <i>Hamas</i> &mdash; never &ldquo;all Arabs&rdquo; or &ldquo;all Israelis&rdquo;.'],
+              ['1. Name Exact Actors', 'Say <i>Irgun</i>, <i>Nasser&rsquo;s government</i>, <i>Likud</i>, <i>PFLP</i>, or <i>Hamas</i> &mdash; never &ldquo;all Arabs&rdquo; or &ldquo;all Israelis&rdquo;.'],
               ['2. Attribute Both Views', 'Explain <i>why</i> perspectives differed (e.g. <i>War of Independence / al-Nakba</i>) without taking sides.'],
               ['3. Strictly 1945–1995', 'Exam questions start in 1945 and stop at Oslo II / Rabin&rsquo;s death (Nov 1995). Skip current news.'],
             ]).map(([h, txt], i) => `<div class="imp-pill" style="--c:var(--kt${i + 1});"><b>${esc(h)}</b>${txt}</div>`).join('')}
@@ -1881,166 +1937,105 @@ function renderPage2CopyrightMethod() {
 }
 
 function renderPage3Contents() {
-  const c = runningChrome(3, '<b>Contents &amp; Mastery Tracker</b>', 'Complete Book Map');
-  const isDense = EXAMINED_TOPICS.length > 18;
-  const topicIndexMap = new Map(EXAMINED_TOPICS.map((t, idx) => [t.id, idx]));
-
-  const topicRow = (t, compact = false) => {
-    const k = P.kt[t.ktNum];
-    const i = topicIndexMap.get(t.id);
-    const revP = TOPIC_REV_PG.get(t.id);
-    const blL = L.part2Start + i * 2;
-    const blR = blL + 1;
-    const mapPg = t.mapRef ? (MAP_PG_BY_NUM.get(t.mapRef.num) || t.mapRef.page) : null;
-    const shortTag = t.tocNote ? ` <span class="tag" style="--c:${k.main};">${esc(t.tocNote)}</span>` : (mapPg ? ` <span class="tag" style="--c:${k.main};">(Map p.&nbsp;${mapPg})</span>` : '');
-    const codeLabel = isDense ? esc(t.ktCode.replace(/^KT\s*/i, '')) : esc(t.ktCode);
-    return `<div class="toc2-row${compact ? ' compact' : ''}">
-      <span class="toc2-cd" style="--c:${k.main};">${codeLabel}</span>
-      <span class="toc2-tt">${esc(t.title)}${shortTag}</span>
-      <span class="toc2-pgs"><strong>p.&nbsp;${revP}</strong><span class="toc2-rpill" style="--c:${k.main};--w:${k.wash};--b:${k.border};">R&nbsp;${blL}&ndash;${blR}</span></span>
-    </div>`;
-  };
-
-  const renderEraCard = (ktNum, compact = false) => {
-    const k = P.kt[ktNum];
-    const list = EXAMINED_TOPICS.filter((t) => t.ktNum === ktNum);
-    if (!list.length) return '';
-    const firstIdx = topicIndexMap.get(list[0].id);
-    const lastIdx = topicIndexMap.get(list[list.length - 1].id);
-    const blRange = `Recall ${L.part2Start + firstIdx * 2}–${L.part2Start + lastIdx * 2 + 1}`;
-    const customExtras = isDense
-      ? PART1_SLOTS.filter((s) => (s.kind === 'custom' && s.spec?.ktNum === ktNum) || (s.kind === 'map' && s.map?.ktNum === ktNum))
-      : [];
-    const subNote = customExtras.length
-      ? `<div class="toc2-subnote" style="--c:${k.main};"><b>Visual Guides &amp; Maps:</b> ${customExtras.map((s) => {
-          const lbl = s.kind === 'map'
-            ? (s.map.shortLabel || `Atlas Map ${s.map.num}`)
-            : (CFG.customTocLabels?.[s.key] || s.spec?.runLeft || s.key.replace(/_/g, ' '));
-          return `${esc(lbl)} (p.&nbsp;${s.pgNo})`;
-        }).join(' &middot; ')}</div>`
-      : '';
-    return `<div class="toc2-card">
-      <div class="toc2-hd" style="--c:${k.main};--w:${k.wash};--b:${k.border};">
-        <b>${esc(k.title.replace(/^Key Topic \d+\s*·\s*/, `${k.short} · `))}</b>
-        <span>${esc(blRange)}</span>
-      </div>
-      <div class="toc2-body">${list.map((t) => topicRow(t, compact)).join('')}</div>
-      ${subNote}
-    </div>`;
-  };
-
-  const frontCard = `<div class="toc2-card tint">
-    <div class="toc2-hd navy"><b>Start Here &middot; Big Picture</b><span>pp. 4&ndash;${CTX_TOPIC ? 6 : 5}</span></div>
-    <div class="toc2-body">
-      <div class="toc2-row${isDense ? ' compact' : ''}"><span class="toc2-cd">INTRO</span><span class="toc2-tt">${esc(CFG.p4Title || 'Master Timeline')} &amp; Course Roadmap</span><span class="toc2-pgs"><strong>pp.&nbsp;4&ndash;5</strong></span></div>
-      ${CTX_TOPIC ? `<div class="toc2-row${isDense ? ' compact' : ''}"><span class="toc2-cd" style="--c:#475569;">CTX</span><span class="toc2-tt">${esc(CTX_TOPIC.title)} <span class="tag" style="--c:#64748b;">(Setup Only)</span></span><span class="toc2-pgs"><strong>p.&nbsp;6</strong></span></div>` : ''}
-    </div>
-  </div>`;
-
-  let gridHtml = '';
-  if (!isDense) {
-    const customSlots = PART1_SLOTS.filter((s) => s.kind === 'custom');
-    const refRows = REF_SLOTS.map((s) => {
-      if (s.kind === 'treaties') return `<div class="toc2-row"><span class="toc2-cd">REF</span><span class="toc2-tt">${esc(CFG.treatiesHeading || 'Key Treaties & Resolutions')}</span><span class="toc2-pgs"><strong>p.&nbsp;${s.pgNo}</strong></span></div>`;
-      if (s.kind === 'custom') return `<div class="toc2-row"><span class="toc2-cd" style="--c:${P.kt[s.ktNum || 1].main};">FOCUS</span><span class="toc2-tt">${esc(s.runLeft || s.key)}</span><span class="toc2-pgs"><strong>p.&nbsp;${s.pgNo}</strong></span></div>`;
-      if (s.kind === 'whos-who' && s.pIdx === 0) {
-        const lastWw = REF_SLOTS.filter((r) => r.kind === 'whos-who').slice(-1)[0];
-        const pgTxt = lastWw && lastWw.pgNo !== s.pgNo ? `pp.&nbsp;${s.pgNo}&ndash;${lastWw.pgNo}` : `p.&nbsp;${s.pgNo}`;
-        return `<div class="toc2-row"><span class="toc2-cd" style="--c:var(--gold);">BIOS</span><span class="toc2-tt">Colour Who&rsquo;s Who &mdash; 16 Figures (Audio QRs)</span><span class="toc2-pgs"><strong>${pgTxt}</strong></span></div>`;
-      }
-      return '';
-    }).join('');
-
-    const mapsCard = `<div class="toc2-card">
-      <div class="toc2-hd" style="--c:${COVER_ACCENT};--w:#F8FAFC;--b:#CBD5E1;"><b>Atlas Maps${customSlots.length ? ' &amp; Deep Dives' : ''}</b><span>${CFG.atlasMaps.length} Original GIS Maps</span></div>
-      <div class="toc2-body">
-        ${CFG.atlasMaps.map((m) => {
-          const k = P.kt[m.ktNum];
-          const pg = MAP_PG_BY_NUM.get(m.num) || m.pageNo;
-          const shortTitle = m.shortLabel || String(m.title || '').replace(/\s*\([^)]*\)\s*$/, '');
-          return `<div class="toc2-row compact"><span class="toc2-cd" style="--c:${k.main};">MAP ${m.num}</span><span class="toc2-tt">${esc(shortTitle)}</span><span class="toc2-pgs"><strong>p.&nbsp;${pg}</strong></span></div>`;
-        }).join('')}
-        ${customSlots.map((s) => {
-          const k = P.kt[s.spec?.ktNum || 1];
-          const lbl = CFG.customTocLabels?.[s.key] || String(s.spec?.runLeft || '').replace(/^[^·]+·\s*/, '') || s.key;
-          return `<div class="toc2-row compact"><span class="toc2-cd" style="--c:${k.main};">FOCUS</span><span class="toc2-tt">${esc(lbl)}</span><span class="toc2-pgs"><strong>p.&nbsp;${s.pgNo}</strong></span></div>`;
-        }).join('')}
-      </div>
-    </div>`;
-
-    const refCard = `<div class="toc2-card">
-      <div class="toc2-hd" style="--c:var(--navy);--w:#F1F5F9;--b:#CBD5E1;"><b>Reference &amp; Who&rsquo;s Who</b><span>pp. ${REF_SLOTS[0].pgNo}&ndash;${REF_SLOTS[REF_SLOTS.length - 1].pgNo}</span></div>
-      <div class="toc2-body">${refRows}</div>
-    </div>`;
-
-    const part3Card = `<div class="toc2-card tint">
-      <div class="toc2-hd navy"><b>Part 3 &middot; Recall, Quizzes &amp; Exam Prep</b><span>pp. ${L.quizStart}&ndash;${TOTAL_PAGES}</span></div>
-      <div class="toc2-body">
-        <div class="toc2-row"><span class="toc2-cd" style="--c:var(--kt3);">QUIZ</span><span class="toc2-tt">${EXPECTED_QUIZ_QS} Quick-Fire Retrieval Questions</span><span class="toc2-pgs"><strong>pp.&nbsp;${L.quizStart}&ndash;${L.quizEnd}</strong></span></div>
-        <div class="toc2-row"><span class="toc2-cd" style="--c:var(--kt3);">KEY</span><span class="toc2-tt">Compact 2-Page Answer Key (40/page)</span><span class="toc2-pgs"><strong>pp.&nbsp;${L.ansStart}&ndash;${L.ansEnd}</strong></span></div>
-        <div class="toc2-row"><span class="toc2-cd" style="--c:var(--gold);">EXAM</span><span class="toc2-tt">${esc(PAPER_PRESET.label)} Quick-Map &amp; Practice Stems</span><span class="toc2-pgs"><strong>pp.&nbsp;${L.examQuickMapPg}&ndash;${L.examPracticePg}</strong></span></div>
-        <div class="toc2-row"><span class="toc2-cd" style="--c:var(--kt1);">ORG</span><span class="toc2-tt">${L.orgCount}-Page Fillable Visual Timeline + Clock</span><span class="toc2-pgs"><strong>pp.&nbsp;${L.orgStart}&ndash;${L.orgEnd}</strong></span></div>
-        <div class="toc2-row"><span class="toc2-cd" style="--c:#475569;">BACK</span><span class="toc2-tt">Credits, Audio Hub &amp; Cheat Sheet</span><span class="toc2-pgs"><strong>pp.&nbsp;${L.provPg}&ndash;${L.backPg}</strong></span></div>
-      </div>
-    </div>`;
-
-    const tipCard = customSlots.length ? '' : `<div class="toc2-tip"><b>How to Use This Book Fast</b>Read one Part 1 visual page (+ adjacent map), flip to its matching <b>R</b> Recall spread, scan the 1-Min Audio QR, say key facts aloud, write from memory, then green-pen gaps!</div>`;
-
-    const ktNums = [...new Set(EXAMINED_TOPICS.map((t) => t.ktNum))];
-    gridHtml = `<div class="toc2-grid">
-      <div class="toc2-col">${frontCard}${ktNums.map((n) => renderEraCard(n, false)).join('')}</div>
-      <div class="toc2-col">${mapsCard}${refCard}${part3Card}${tipCard}</div>
-    </div>`;
-  } else {
-    const part3Card = `<div class="toc2-card tint">
-      <div class="toc2-hd navy"><b>Reference, Quizzes &amp; Exam Toolkit</b><span>pp. ${REF_SLOTS[0].pgNo}&ndash;${TOTAL_PAGES}</span></div>
-      <div class="toc2-body">
-        <div class="toc2-row compact"><span class="toc2-cd" style="--c:var(--navy);">REF</span><span class="toc2-tt">Key Laws (${REF_SLOTS[0].pgNo}) &amp; 16 Portraits (${REF_SLOTS[1].pgNo}&ndash;${REF_SLOTS[REF_SLOTS.length - 1].pgNo})</span><span class="toc2-pgs"><strong>pp.&nbsp;${REF_SLOTS[0].pgNo}&ndash;${REF_SLOTS[REF_SLOTS.length - 1].pgNo}</strong></span></div>
-        <div class="toc2-row compact"><span class="toc2-cd" style="--c:var(--kt4);">RECALL</span><span class="toc2-tt">Part 2: ${EXAMINED_TOPICS.length} Facing Active Recall Spreads</span><span class="toc2-pgs"><strong>pp.&nbsp;${L.part2Start}&ndash;${L.part2End}</strong></span></div>
-        <div class="toc2-row compact"><span class="toc2-cd" style="--c:var(--kt4);">QUIZ</span><span class="toc2-tt">${EXPECTED_QUIZ_QS} Quick-Fire Qs &amp; Compact Answer Key</span><span class="toc2-pgs"><strong>pp.&nbsp;${L.quizStart}&ndash;${L.ansEnd}</strong></span></div>
-        <div class="toc2-row compact"><span class="toc2-cd" style="--c:var(--gold);">EXAM</span><span class="toc2-tt">${esc(PAPER_PRESET.label)} Quick-Map &amp; 8 Fresh Practice Stems</span><span class="toc2-pgs"><strong>pp.&nbsp;${L.examQuickMapPg}&ndash;${L.examPracticePg}</strong></span></div>
-        <div class="toc2-row compact"><span class="toc2-cd" style="--c:var(--kt3);">ORG</span><span class="toc2-tt">${L.orgCount}-Page Fillable Timeline + 80-Min Clock</span><span class="toc2-pgs"><strong>pp.&nbsp;${L.orgStart}&ndash;${L.orgEnd}</strong></span></div>
-        ${L.postOrgCount ? `<div class="toc2-row compact"><span class="toc2-cd" style="--c:var(--kt5);">ARCH</span><span class="toc2-tt">Q2(b) Archives &amp; 7 Thematic Factors</span><span class="toc2-pgs"><strong>p.&nbsp;${L.postOrgStart}</strong></span></div>` : ''}
-        <div class="toc2-row compact"><span class="toc2-cd" style="--c:#475569;">BACK</span><span class="toc2-tt">Credits (${L.provPg}) &middot; Audio Hub (${L.hubPg}) &middot; Cheat Sheet (${L.backPg})</span><span class="toc2-pgs"><strong>pp.&nbsp;${L.provPg}&ndash;${L.backPg}</strong></span></div>
-      </div>
-    </div>`;
-
-    gridHtml = `<div class="toc2-grid dense">
-      <div class="toc2-col">${frontCard}${renderEraCard(1, true)}${renderEraCard(2, true)}${renderEraCard(3, true)}</div>
-      <div class="toc2-col">${renderEraCard(4, true)}${renderEraCard(5, true)}${part3Card}</div>
-    </div>`;
+  const c = runningChrome(3, '<b>Contents &amp; Specification Checklist</b>', 'Master Book Map');
+  const sc = CFG.specChecklist;
+  if (!sc || !Array.isArray(sc.groups) || !sc.groups.length) {
+    throw new Error(`Missing CFG.specChecklist for unit ${CFG.unitId} — required for Option 1-swap p. 3.`);
   }
+  const topicIndexMap = new Map(EXAMINED_TOPICS.map((t, idx) => [t.id, idx]));
+  const isDense = sc.groups.length > 3;
 
-  const sbHtml = Array.isArray(CFG.quizScoreboard) && CFG.quizScoreboard.length === 4
-    ? CFG.quizScoreboard.map(([lbl, col]) => `<div class="score-cell" style="--c:${col};"><span>${esc(lbl)}</span><b>___ / 20</b></div>`).join('')
-    : `
-        <div class="score-cell" style="--c:var(--kt1);"><span>KT 1 (pp. ${L.quizStart}–${L.quizStart + 1})</span><b>___ / 20</b></div>
-        <div class="score-cell" style="--c:var(--kt2);"><span>KT 2 (pp. ${L.quizStart + 2}–${L.quizStart + 3})</span><b>___ / 20</b></div>
-        <div class="score-cell" style="--c:var(--kt3);"><span>KT 3 (pp. ${L.quizStart + 4}–${L.quizStart + 5})</span><b>___ / 20</b></div>
-        <div class="score-cell" style="--c:var(--navy);"><span>Mixed (pp. ${L.quizStart + 6}–${L.quizEnd})</span><b>___ / 20</b></div>`;
+  const formatPageAndRecall = (topicIds, extraRef) => {
+    if (!Array.isArray(topicIds) || !topicIds.length) {
+      throw new Error(`specChecklist row missing topicIds in unit ${CFG.unitId}`);
+    }
+    const revPgs = [];
+    const blIdxs = [];
+    for (const id of topicIds) {
+      const rp = TOPIC_REV_PG.get(id);
+      const ti = topicIndexMap.get(id);
+      if (rp === undefined || ti === undefined) {
+        throw new Error(`specChecklist unknown topicId "${id}" in unit ${CFG.unitId}`);
+      }
+      revPgs.push(rp);
+      blIdxs.push(ti);
+    }
+    const minRev = Math.min(...revPgs);
+    const maxRev = Math.max(...revPgs);
+    const pgLabel = minRev === maxRev ? `p.&nbsp;${minRev}` : `pp.&nbsp;${minRev}–${maxRev}`;
+    const minBl = L.part2Start + Math.min(...blIdxs) * 2;
+    const maxBl = L.part2Start + Math.max(...blIdxs) * 2 + 1;
+    const rLabel = `R&nbsp;${minBl}–${maxBl}`;
+    return { pgLabel, rLabel, extra: extraRef ? ` (${esc(extraRef)})` : '' };
+  };
+
+  const ragCircles = `<span class="rag-circles"><span class="rag-c r">R</span><span class="rag-c a">A</span><span class="rag-c g">G</span></span>`;
+
+  const groupsHtml = sc.groups.map((grp) => {
+    const k = P.kt[grp.ktNum];
+    const rowTotal = grp.clusters.reduce((sum, cl) => sum + cl.rows.length, 0);
+    const w2 = k.w2 || k.wash;
+    return `
+      <div class="rag-card" style="--c:${k.main};--w:${k.wash};--w2:${w2};--b:${k.border};flex:${rowTotal} 1 auto;">
+        <div class="rag-hd">
+          <div class="rag-hd-l"><b>${esc(grp.heading)}</b><span class="rag-yr">${esc(grp.years)}</span></div>
+          <span class="rag-hd-r">${esc(grp.rightMeta || `${rowTotal} Spec Points · Circle R / A / G`)}</span>
+        </div>
+        <div class="rag-clusters">
+          ${grp.clusters.map((cl) => `
+          <div class="rag-cluster${cl.alt ? ' alt' : ''}" style="flex:${cl.rows.length} 1 auto;">
+            <div class="rag-sub-gutter">
+              <span class="rag-code-pill">${esc(cl.code)}</span>
+              <span class="rag-sub-lbl">${esc(cl.label)}</span>
+            </div>
+            <div class="rag-rows">
+              ${cl.rows.map((r) => {
+                const { pgLabel, rLabel, extra } = formatPageAndRecall(r.topicIds, r.extraRef);
+                return `
+              <div class="rag-item">
+                <span>${esc(r.text)}${extra}</span>
+                <span class="rag-pgs"><strong>${pgLabel}</strong><span class="rag-rpill">${rLabel}</span></span>
+                ${ragCircles}
+              </div>`;
+              }).join('')}
+            </div>
+          </div>`).join('')}
+        </div>
+      </div>`;
+  }).join('');
+
+  const refStart = REF_SLOTS[0]?.pgNo;
+  const refEnd = REF_SLOTS[REF_SLOTS.length - 1]?.pgNo;
+  const mapBarRight = sc.mapBarRight
+    || `Part 2 Recall pp.&nbsp;${L.part2Start}–${L.part2End} &middot; Quizzes pp.&nbsp;${L.quizStart}–${L.ansEnd} &middot; Exam pp.&nbsp;${L.examQuickMapPg}–${L.examPracticePg} &middot; Timeline pp.&nbsp;${L.orgStart}–${L.orgEnd} &middot; Reference pp.&nbsp;${refStart}–${refEnd} &middot; Back pp.&nbsp;${L.provPg}–${L.backPg}`;
 
   return `
-  <section class="page recto cf-page" data-page="3" data-kind="contents" style="--c:${COVER_ACCENT};">
+  <section class="page recto cf-page${isDense ? ' med-rag' : ''}" data-page="3" data-kind="contents" style="--c:${COVER_ACCENT};">
     <header class="vh" style="--c:${COVER_ACCENT};">
       <div class="vh-main">
-        <div class="vh-kt">Contents &middot; Complete Book Map</div>
-        <h1>Inside This Revision Guide (${esc(CFG.coverYears)})</h1>
-        <div class="vh-q">Every Part 1 topic pairs 1-to-1 with a Part 2 Active Recall spread (<b>R</b> pill) and free British Studio Audio.</div>
+        <div class="vh-kt">Master Contents &amp; Specification Checklist &middot; ${esc(sc.boardLine)}</div>
+        <h1>Every Exam Point &amp; Where to Revise It</h1>
+        <div class="vh-q">${esc(sc.subtitle || 'Circle R (re-read), A (practise), or G (exam-ready) — every point jumps directly to Part 1 and its Part 2 Recall spread (R).')}</div>
       </div>
       <div class="vh-hub">
-        <div class="vh-num-pill"><b>${TOTAL_PAGES}p</b><span>3 PARTS</span></div>
+        <div class="vh-num-pill"><b>${esc(String(sc.totalPts))}</b><span>PTS &middot; R&middot;A&middot;G</span></div>
       </div>
     </header>
     <div class="c-body-wrap">
       ${edgeStripHtml(COVER_ACCENT)}
-      <div class="c-inner toc2-inner">
-        ${gridHtml}
-        <div class="toc2-sb">
-          <div class="toc2-sb-hd">
-            <b>My ${EXPECTED_QUIZ_QS}-Question Quiz Scoreboard</b>
-            <span>Log scores from pp. ${L.quizStart}&ndash;${L.quizEnd} (mark on pp. ${L.ansStart}&ndash;${L.ansEnd}) <em>Total: ___ / ${EXPECTED_QUIZ_QS}</em></span>
-          </div>
-          <div class="score-grid-4">${sbHtml}</div>
+      <div class="c-inner rag-inner">
+        <div class="rag-guide">
+          <span>${sc.startHereHtml || `<b>Start Here:</b> Master Timeline (<b>p.&nbsp;4</b>) &middot; Big Picture &amp; Quiz Scoreboard (<b>p.&nbsp;5</b>)${CTX_TOPIC ? ` &middot; Background Context (<b>p.&nbsp;6</b>)` : ''}.`}</span>
+          <span class="rag-legend">
+            <span class="dot"><span class="rag-c r">R</span>Re-read</span>
+            <span class="dot"><span class="rag-c a">A</span>Practise</span>
+            <span class="dot"><span class="rag-c g">G</span>Exam-ready</span>
+          </span>
+        </div>
+        ${groupsHtml}
+        <div class="book-map-bar">
+          <span><b>FULL BOOK MAP:</b></span>
+          <span>${mapBarRight}</span>
         </div>
         ${c.ftr}
       </div>
@@ -2060,7 +2055,7 @@ function renderPage4Timeline() {
     return `<div class="tl-ev" style="--c:${k.main};"><span class="y">${esc(y)}</span><span class="e">${esc(e)}</span></div>`;
   }).join('');
   const legend = CFG.p4Legend || [
-    'KT 1 · 1945–63 (incl. 1915–39 context)',
+    'KT 1 · 1945–63 (including 1915–39 context)',
     'KT 2 · 1964–73',
     'KT 3 · 1974–95',
   ];
@@ -2083,61 +2078,88 @@ function renderPage4Timeline() {
 }
 
 function renderPage5Roadmap() {
-  if (typeof CFG.renderPage5Roadmap === 'function') {
-    return CFG.renderPage5Roadmap({ esc, runningChrome, P, CFG, TOTAL_PAGES, L, edgeStripHtml });
-  }
-  const c = runningChrome(5, '<b>50-Year Big Picture</b>', '3 Key Topics &amp; Coverage Grid');
-  const cards = [1, 2, 3].map((n) => {
+  const ktNums = [...new Set(EXAMINED_TOPICS.map((t) => t.ktNum))].sort((a, b) => a - b);
+  const isDense = ktNums.length > 3;
+  const topicIndexMap = new Map(EXAMINED_TOPICS.map((t, idx) => [t.id, idx]));
+  const c = runningChrome(5, '<b>Big Picture &amp; Quiz Scoreboard</b>', `${ktNums.length} ${isDense ? 'Eras' : 'Key Topics'}`);
+
+  const cardsHtml = ktNums.map((n) => {
     const k = P.kt[n];
+    const list = EXAMINED_TOPICS.filter((t) => t.ktNum === n);
+    const revPgs = list.map((t) => TOPIC_REV_PG.get(t.id));
+    const minRev = Math.min(...revPgs);
+    const maxRev = Math.max(...revPgs);
+    const firstIdx = topicIndexMap.get(list[0].id);
+    const lastIdx = topicIndexMap.get(list[list.length - 1].id);
+    const blL = L.part2Start + firstIdx * 2;
+    const blR = L.part2Start + lastIdx * 2 + 1;
+    const rangeMeta = `Part 1 pp. ${minRev}–${maxRev} · Recall pp. ${blL}–${blR}`;
+    const leftLbl = isDense ? 'Key Turning Points &amp; Breakthroughs' : 'Key Turning Points';
+    const rightLbl = isDense ? 'Continuity &amp; Limits' : 'Persisting Tensions &amp; Continuity';
+    const takeawayHtml = !isDense && k.takeaway
+      ? `<div class="bp-takeaway"><b>Big-Picture Takeaway:</b>${esc(k.takeaway)}</div>`
+      : '';
     return `
-    <div class="rm-card" style="--c:${k.main};--w:${k.wash};--b:${k.border};">
-      <div class="rm-id">KT ${n}<small>${esc(k.dates)}</small></div>
-      <div class="rm-body">
-        <h3>${esc(k.title.replace(/^Key Topic \d+\s*·\s*/, ''))}</h3>
-        <div class="rm-two">
-          <div><span class="lbl">Key Turning Points</span>${esc(k.turningPoint)}</div>
-          <div><span class="lbl">Persisting Tensions</span>${esc(k.continuity)}</div>
+      <div class="bp-card" style="--c:${k.main};--w:${k.wash};--b:${k.border};">
+        <div class="bp-hd">
+          <div class="bp-hd-l"><b>${esc(k.title)}</b></div>
+          <span class="bp-hd-r">${esc(rangeMeta)}</span>
         </div>
-      </div>
-    </div>`;
+        <div class="bp-grid">
+          <div class="bp-col-l">
+            <span class="bp-lbl">${leftLbl}</span>
+            <p class="bp-txt">${esc(k.turningPoint)}</p>
+          </div>
+          <div class="bp-col-r">
+            <span class="bp-lbl">${rightLbl}</span>
+            <p class="bp-txt">${esc(k.continuity)}</p>
+          </div>
+        </div>
+        ${takeawayHtml}
+      </div>`;
   }).join('');
 
-  const specCols = CFG.specCoverage.map((grp) => {
-    const k = P.kt[grp.ktNum];
-    return `
-    <div class="spec-col" style="--c:${k.main};--w:${k.wash};--b:${k.border};">
-      <div class="spec-col-h">KT ${grp.ktNum} &middot; ${esc(k.dates)}</div>
-      ${grp.items.map((it) => `
-        <div class="spec-sub">
-          <b>${esc(it.code)} &middot; ${esc(it.title).replace(/(\(\d{4}[–-]\d{2,4}\))/g, '<span style="white-space:nowrap;">$1</span>')}</b>
-          ${esc(it.summary)}
-          <span class="pg">Revise ${esc(it.revPages)} &middot; Recall ${esc(it.blurtPages)}</span>
-        </div>`).join('')}
-    </div>`;
-  }).join('');
+  const sbHtml = Array.isArray(CFG.quizScoreboard) && CFG.quizScoreboard.length === 4
+    ? CFG.quizScoreboard.map(([lbl, col]) => `<div class="score-cell" style="--c:${col};"><span>${esc(lbl)}</span><b>___ / 20</b></div>`).join('')
+    : `
+        <div class="score-cell" style="--c:var(--kt1);"><span>Key Topic 1 (pp. ${L.quizStart}–${L.quizStart + 1})</span><b>___ / 20</b></div>
+        <div class="score-cell" style="--c:var(--kt2);"><span>Key Topic 2 (pp. ${L.quizStart + 2}–${L.quizStart + 3})</span><b>___ / 20</b></div>
+        <div class="score-cell" style="--c:var(--kt3);"><span>Key Topic 3 (pp. ${L.quizStart + 4}–${L.quizStart + 5})</span><b>___ / 20</b></div>
+        <div class="score-cell" style="--c:var(--navy);"><span>Mixed Round (pp. ${L.quizStart + 6}–${L.quizEnd})</span><b>___ / 20</b></div>`;
+
+  const barLeft = CFG.p5BarLeft || '<b>PAPER 2P AT A GLANCE (2026+):</b> 55 mins &middot; 32 marks &middot; 20% of GCSE &middot; <b style="color:#fff;">Zero Sources &middot; Zero SPaG</b>';
+  const barRight = CFG.p5BarRight || 'Q1a/b (4+4m) &middot; Q2 (8m) &middot; Q3 (2&times;8m)';
 
   return `
-  <section class="page recto" data-page="5" data-kind="roadmap">
-    ${edgeStripHtml(COVER_ACCENT)}
-    ${c.hdr}
-    <div class="page-body">
-      <div class="kicker" style="--c:var(--gold);">Whole-Course Advance Organiser</div>
-      <h1 class="h-serif" style="font-size:21px;margin-bottom:3px;">${esc(CFG.p5Title || '50-Year Big Picture: 3 Key Topics Roadmap')}</h1>
-      <p class="p-sub">${esc(CFG.p5Subtitle || 'Exam questions cover strictly 1945–1995 (use p. 6 as brief Mandate background only). Every topic maps cleanly to all 9 Paper 2P sub-topics.')}</p>
-
-      <div class="rm-wrap">
-        <div class="rm-list">${cards}</div>
-
-        <div class="sec-band" style="--c:var(--navy);margin:2px 0 0;"><span>Complete 9-Subtopic Coverage Grid</span><small>${esc(CFG.p5SpecSub || 'Independent wording aligned to Edexcel 1HI0/P5 (2026+)')}</small></div>
-        <div class="spec-grid-3">${specCols}</div>
-
-        <div class="p2-bar">
-          <div>${CFG.p5BarLeft || '<b>PAPER 2P AT A GLANCE (2026+):</b> 55 mins &middot; 32 marks &middot; 20% of GCSE &middot; <b>Zero Sources</b> &middot; <b>Zero SPaG</b>'}</div>
-          <div>${CFG.p5BarRight || 'Q1a/b (4+4m) &middot; Q2 (8m) &middot; Q3 (2&times;8m)'}</div>
+  <section class="page recto cf-page" data-page="5" data-kind="roadmap" style="--c:${P.navy};">
+    <header class="vh" style="--c:${P.navy};">
+      <div class="vh-main">
+        <div class="vh-kt">Big-Picture Overview &middot; Turning Points, Continuity &amp; Score Tracker</div>
+        <h1>${esc(CFG.p5Title || '50 Years at a Glance: Turning Points & Continuity')}</h1>
+        <div class="vh-q">${esc(CFG.p5Subtitle || 'See the whole story before zooming into individual pages — then log your 80-question quiz scores below.')}</div>
+      </div>
+      <div class="vh-hub">
+        <div class="vh-num-pill"><b>${ktNums.length}</b><span>${isDense ? 'ERAS' : 'KEY TOPICS'}</span></div>
+      </div>
+    </header>
+    <div class="c-body-wrap">
+      ${edgeStripHtml(P.navy)}
+      <div class="c-inner bp-inner">
+        <div class="bp-list${isDense ? ' dense-5' : ''}">${cardsHtml}</div>
+        <div class="exam-bar">
+          <span>${barLeft}</span>
+          <span class="right">${barRight}</span>
         </div>
+        <div class="toc2-sb">
+          <div class="toc2-sb-hd">
+            <b>My ${EXPECTED_QUIZ_QS}-Question Quiz Scoreboard</b>
+            <span>Log scores from pp. ${L.quizStart}&ndash;${L.quizEnd} (mark on pp. ${L.ansStart}&ndash;${L.ansEnd}) <em>Total: ___ / ${EXPECTED_QUIZ_QS}</em></span>
+          </div>
+          <div class="score-grid-4">${sbHtml}</div>
+        </div>
+        ${c.ftr}
       </div>
     </div>
-    ${c.ftr}
   </section>`;
 }
 
@@ -2481,7 +2503,7 @@ function renderTreatiesPage(pgNo) {
         <tbody>${rows}</tbody>
       </table>
       <div class="impartial-bar" style="margin-top:auto;">
-        ${CFG.treatiesHook || '<b>EXAM MEMORY HOOK — DON&rsquo;T MIX THESE UP:</b> <b>UN Res. 181 (1947)</b> = Partition plan (56% / 43%). &nbsp;&middot;&nbsp; <b>UN Res. 194 (1948)</b> = Refugee return / compensation. &nbsp;&middot;&nbsp; <b>UN Res. 242 (1967)</b> = &ldquo;Land for peace&rdquo; (omits &ldquo;the&rdquo;). &nbsp;&middot;&nbsp; <b>UN Res. 338 (1973)</b> = Yom Kippur ceasefire &amp; implement 242.'}
+        ${CFG.treatiesHook || '<b>EXAM MEMORY HOOK — DON&rsquo;T MIX THESE UP:</b> <b>UN Resolution 181 (1947)</b> = Partition plan (56% / 43%). &nbsp;&middot;&nbsp; <b>UN Resolution 194 (1948)</b> = Refugee return / compensation. &nbsp;&middot;&nbsp; <b>UN Resolution 242 (1967)</b> = &ldquo;Land for peace&rdquo; (omits &ldquo;the&rdquo;). &nbsp;&middot;&nbsp; <b>UN Resolution 338 (1973)</b> = Yom Kippur ceasefire &amp; implement 242.'}
       </div>
     </div>
     ${c.ftr}
@@ -2576,10 +2598,15 @@ async function renderPart2FacingSpreads() {
     const jd = recap.judgement || {};
     const winIdx = Number(jd.winningNodeIndex ?? 0);
 
-    const normAreaC = (s) => String(s || '').replace(/60–73%/g, '~60%').replace(/60 to 73%/g, 'about 60%');
+    const expandRecapDisplay = (s) => String(s || '')
+      .replace(/60–73%/g, '~60%')
+      .replace(/60 to 73%/g, 'about 60%')
+      .replace(/\bPop\./g, 'Population')
+      .replace(/\b(\d+)\s+wks\b/g, '$1 weeks')
+      .replace(/\b(\d+)\s+yrs\b/g, '$1 years');
     // --- LEFT PAGE: 1-Min Recall Key (v5 editorial: numbered rows on white, hairline rules, zero stretched boxes) ---
     const rkRows = recap.nodes.map((n, j) => {
-      const boosts = (n.boostDetails || []).slice(1, 3).map((b) => b?.title).filter(Boolean);
+      const boosts = (n.boostDetails || []).slice(1, 3).map((b) => expandRecapDisplay(b?.title)).filter(Boolean);
       return `
       <div class="rk-row">
         <div class="rk-n">${j + 1}</div>
@@ -2588,8 +2615,8 @@ async function renderPart2FacingSpreads() {
           <div class="rk-g">
             <div>
               <div class="rk-lbl">Key Facts</div>
-              <ol class="rk-chips">${(n.chips || []).slice(0, 3).map((ch) => `<li>${esc(normAreaC(ch))}</li>`).join('')}</ol>
-              ${n.spoken ? `<p class="rk-spoken">${esc(normAreaC(n.spoken))}</p>` : ''}
+              <ol class="rk-chips">${(n.chips || []).slice(0, 3).map((ch) => `<li>${esc(expandRecapDisplay(ch))}</li>`).join('')}</ol>
+              ${n.spoken ? `<p class="rk-spoken">${esc(expandRecapDisplay(n.spoken))}</p>` : ''}
             </div>
             <div class="rk-link">
               <div class="rk-lbl">${esc(lp.colR)}</div>
@@ -2639,7 +2666,7 @@ async function renderPart2FacingSpreads() {
 
         <div class="rk-link-box">
           <div>
-            <h4>3 Must-Know Stats / Facts</h4>
+            <h4>3 Must-Know Figures &amp; Facts</h4>
             <div>${quickDates}</div>
           </div>
           <div>
@@ -2728,7 +2755,7 @@ async function renderPart2FacingSpreads() {
 
           <div class="bl-panel gold">
             <div class="bl-ptitle">GOING DEEPER &mdash; 2 STRETCH FACTS</div>
-            <div class="bl-prompt">Extra dates, names, or stats to push past Grade 6:</div>
+            <div class="bl-prompt">Extra dates, names, or figures to push past Grade 6:</div>
             <div class="bl-prompt" style="margin-top:2px;font-weight:700;color:var(--navy);">Clue 1:</div>
             <div class="bline"></div>
             <div class="bl-prompt" style="margin-top:4px;font-weight:700;color:var(--navy);">Clue 2:</div>
@@ -3234,7 +3261,7 @@ function renderPage79DigitalHub(hubQr) {
           </div>
         </div>
 
-        <div>
+        <div class="hub-feat-wrap">
           <div class="p2-sec-lbl"><span>Six Free Digital Tools Included With This Book</span><small>Open directly in your browser</small></div>
           <div class="hub-feat-grid">
             ${features.map(([num, col, h, body]) => `<div class="hub-fcard" style="--c:${col};"><span class="hub-fnum">${num}</span><h3>${esc(h)}</h3><p>${esc(body)}</p></div>`).join('')}
@@ -4037,7 +4064,7 @@ async function main() {
         const ovfX = Math.round(s.scrollWidth - s.clientWidth);
         if (ovfY > 1 || ovfX > 1) overflows.push({ pg, kind, ovfX, ovfY });
 
-        const innerCheck = s.querySelectorAll('.vr-col-l, .vr-col-r, .ak2-grid, .ak2-col, .prov2-grid, .bl-body, .rk-body, .fto-stack, .spec-grid-3');
+        const innerCheck = s.querySelectorAll('.vr-col-l, .vr-col-r, .ak2-grid, .ak2-col, .prov2-grid, .bl-body, .rk-body, .fto-stack, .spec-grid-3, .rag-card, .bp-card');
         for (const ic of innerCheck) {
           if (ic.scrollHeight > ic.clientHeight + 2) overflows.push({ pg, kind: `${kind}:${ic.className}`, ovfY: Math.round(ic.scrollHeight - ic.clientHeight) });
         }
@@ -4093,6 +4120,20 @@ async function main() {
             const gap = Math.round(footer.getBoundingClientRect().top - maxBot);
             const maxAllowed = auditCfg.isThemeC && kind === 'custom-focus' ? 60 : 85;
             if (gap > maxAllowed) largeGaps.push({ pg, kind, gap });
+          }
+        }
+        // Permanent hard-fail inter-child vertical gap lock (prevents hidden margin-top:auto canyons!)
+        if (['copyright', 'contents', 'roadmap', 'exam-quick-map', 'exam-practice-bank', 'digital-hub', 'edition-details', 'custom-focus'].includes(kind)) {
+          const cont = s.querySelector('.c-inner, .page-body');
+          if (cont) {
+            const kids = [...cont.children].filter((ch) => {
+              const r = ch.getBoundingClientRect();
+              return r.height > 0 && ch.tagName !== 'FOOTER';
+            });
+            for (let ki = 1; ki < kids.length; ki++) {
+              const ig = Math.round(kids[ki].getBoundingClientRect().top - kids[ki - 1].getBoundingClientRect().bottom);
+              if (ig > 38) largeGaps.push({ pg, kind, gap: ig, type: 'internalGap' });
+            }
           }
         }
         // Theme C seam-free masthead + zero dangling vertical perspective border checks

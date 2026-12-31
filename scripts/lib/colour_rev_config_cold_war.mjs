@@ -586,7 +586,7 @@ async function renderColdWarCustomPage(slot, pgNo, h) {
     const reaganQr = await makeSourceQrHtml(reaganImg, { topicId: 'lesson_11', idSuffix: 'cw-dom-reagan', label: 'AUDIO', compact: true });
     const rows = [
       ['May 1989', 'Hungary', 'Opened border fence with neutral Austria — thousands of East Germans drove straight west.', 'Peaceful'],
-      ['Jun 1989', 'Poland', 'Lech Wałęsa&rsquo;s <b>Solidarity</b> won 99/100 Senate seats; 1st non-Communist govt in Eastern Europe.', 'Peaceful'],
+      ['Jun 1989', 'Poland', 'Lech Wałęsa&rsquo;s <b>Solidarity</b> won 99/100 Senate seats; 1st non-Communist government in Eastern Europe.', 'Peaceful'],
       ['9 Nov 1989', 'East Germany', '70k Leipzig march; spokesman Schabowski&rsquo;s press slip opened checkpoints — <b>Wall fell</b>.', 'Peaceful'],
       ['Nov–Dec 89', 'Czechoslovakia', '<b>Velvet Revolution</b>: crowds jingled house keys in Prague; playwright <b>Václav Havel</b> president.', 'Peaceful'],
       ['Nov 1989', 'Bulgaria', 'Longtime Communist leader Todor Zhivkov resigned peacefully amid spreading protests.', 'Peaceful'],
@@ -704,12 +704,12 @@ async function renderColdWarCustomPage(slot, pgNo, h) {
 export const COLD_WAR_COLOUR_CONFIG = {
   unitId: 'gcse_cold_war',
   slug: 'gcse-cold-war',
-  editionId: 'HS-CRB-CW-COLOUR-80P-V3',
-  versionLabel: 'v3',
+  editionId: 'HS-CRB-CW-COLOUR-80P-V4',
+  versionLabel: 'v4',
   designTheme: 'C',
   interiorBleed: true,
   fileBase: 'HistoryStep-Cold-War-Colour-Active-Recall-KDP',
-  uploadSheetFile: 'KDP_UPLOAD_SHEET_COLD_WAR_COLOUR_80P_V3.md',
+  uploadSheetFile: 'KDP_UPLOAD_SHEET_COLD_WAR_COLOUR_80P_V4.md',
   pageCount: 80,
   paperType: 'p2p',
   expectedQuizQs: 80,
@@ -742,6 +742,149 @@ export const COLD_WAR_COLOUR_CONFIG = {
     ['1958–1970', 'Wall, Cuba & Prague'],
     ['1970–1991', 'Détente to Collapse'],
   ],
+  p1EraCards: [
+    {
+      ktNum: 1, dates: 'Key Topic 1 · 1941–1958', title: 'Origins of the Cold War',
+      bullets: [
+        'Tehran, Yalta & Potsdam summits',
+        'Truman Doctrine & Marshall Plan',
+        'Berlin Airlift, NATO & Warsaw Pact',
+        'Hungarian Uprising (1956)',
+      ],
+    },
+    {
+      ktNum: 2, dates: 'Key Topic 2 · 1958–1970', title: 'Cold War Crises',
+      bullets: [
+        'Berlin Ultimatum & Wall (1961)',
+        'Cuban Revolution & Bay of Pigs',
+        'Cuban Missile Crisis (Oct 1962)',
+        'Prague Spring & Brezhnev Doctrine',
+      ],
+    },
+    {
+      ktNum: 3, dates: 'Key Topic 3 · 1970–1991', title: 'End of the Cold War',
+      bullets: [
+        'Détente, SALT 1 & Helsinki Accords',
+        'Afghanistan & Second Cold War',
+        'Gorbachev, Reagan & INF Treaty',
+        'Berlin Wall fall & USSR collapse',
+      ],
+    },
+  ],
+  p5Title: '50 Years at a Glance: Turning Points & Continuity',
+  p5Subtitle: 'Trace how wartime allies became rivals, pulled back from nuclear war, and ended the Cold War peacefully — then log your quiz scores below.',
+  p5BarLeft: '<b>PAPER 2P AT A GLANCE (2026+):</b> 55 mins &middot; 32 marks &middot; 20% of GCSE &middot; <b style="color:#fff;">Zero Sources &middot; Zero SPaG</b>',
+  p5BarRight: 'Q1a/b (4+4 marks) &middot; Q2 Narrative (8 marks) &middot; Q3 Importance (2&times;8 marks)',
+  quizScoreboard: [
+    ['Key Topic 1 (pp. 62–63)', 'var(--kt1)'],
+    ['Key Topic 2 (pp. 64–65)', 'var(--kt2)'],
+    ['Key Topic 3 (pp. 66–67)', 'var(--kt3)'],
+    ['Mixed Round (pp. 68–69)', 'var(--navy)'],
+  ],
+  specChecklist: {
+    totalPts: 26,
+    boardLine: 'Aligned Nominatively to Edexcel 1HI0/P4 (2026+)',
+    subtitle: 'Circle R (re-read), A (practise), or G (exam-ready) — every point links directly to Part 1 and its Part 2 Recall spread (R).',
+    startHereHtml: '<b>Start Here:</b> Master Timeline (<b>p.&nbsp;4</b>) &middot; Big Picture &amp; Quiz Scoreboard (<b>p.&nbsp;5</b>) &middot; 1917–41 Ideology &amp; Roots (<b>p.&nbsp;6</b>).',
+    mapBarRight: 'Maps: pp. 8, 10, 12, 17, 19, 23, 27, 31 &middot; Deep Dives: pp. 13, 15, 20, 25, 29 &middot; Reference: pp. 32–37 &middot; Recall: pp. 38–61 &middot; Quiz: pp. 62–71 &middot; Exam: pp. 72–73 &middot; Timeline: pp. 74–77',
+    groups: [
+      {
+        ktNum: 1,
+        heading: 'Key Topic 1 · The Origins of the Cold War',
+        years: '1941–58',
+        rightMeta: '9 Spec Points · Circle R / A / G',
+        clusters: [
+          {
+            code: '1.1', label: 'Early Tension, 1941–46', alt: false,
+            rows: [
+              { text: 'The Grand Alliance; outcomes of the Tehran, Yalta & Potsdam conferences', topicIds: ['lesson_1'] },
+              { text: 'Ideological differences between superpowers & attitudes of Stalin, Truman & Churchill', topicIds: ['lesson_1'] },
+              { text: 'Atomic bomb, Long & Novikov telegrams & Soviet satellite states in Eastern Europe', topicIds: ['lesson_2'] },
+            ],
+          },
+          {
+            code: '1.2', label: 'Development, 1947–49', alt: true,
+            rows: [
+              { text: 'Impact on US–Soviet relations of the Truman Doctrine & Marshall Plan (1947)', topicIds: ['lesson_2'] },
+              { text: 'Significance of Cominform (1947), Comecon (1949) & formation of NATO (1949)', topicIds: ['lesson_3'] },
+              { text: 'Berlin zones, Blockade & Airlift (1948–49) & creation of West and East Germany', topicIds: ['lesson_3'], extraRef: 'Deep Dive p. 13' },
+            ],
+          },
+          {
+            code: '1.3', label: 'Intensification, 1949–58', alt: false,
+            rows: [
+              { text: 'Significance of the arms race & formation of the Warsaw Pact (1955)', topicIds: ['lesson_3'] },
+              { text: 'Events in 1956 leading to the Hungarian Uprising & Khrushchev’s response', topicIds: ['lesson_4'] },
+              { text: 'International reaction to the Soviet invasion of Hungary (1956)', topicIds: ['lesson_4'], extraRef: '1956 vs 1968 p. 15' },
+            ],
+          },
+        ],
+      },
+      {
+        ktNum: 2,
+        heading: 'Key Topic 2 · Cold War Crises',
+        years: '1958–70',
+        rightMeta: '9 Spec Points · Circle R / A / G',
+        clusters: [
+          {
+            code: '2.1', label: 'Increased Tension', alt: false,
+            rows: [
+              { text: 'Berlin refugee problem, Ultimatum (1958) & summit meetings (1959–61)', topicIds: ['lesson_5'] },
+              { text: 'Cuban Revolution, US refusal to recognise Castro, Soviet ties & Bay of Pigs (1961)', topicIds: ['lesson_6'] },
+              { text: 'Opposition in Czechoslovakia to Soviet control: the Prague Spring (1968)', topicIds: ['lesson_7'] },
+            ],
+          },
+          {
+            code: '2.2', label: 'The Three Crises', alt: true,
+            rows: [
+              { text: 'Construction of the Berlin Wall (August 1961)', topicIds: ['lesson_5'], extraRef: 'Map p. 17' },
+              { text: 'Key events of the Cuban Missile Crisis (October 1962)', topicIds: ['lesson_6'], extraRef: '13 Days p. 20' },
+              { text: 'The Brezhnev Doctrine & re-establishment of Soviet control in Czechoslovakia', topicIds: ['lesson_8'] },
+            ],
+          },
+          {
+            code: '2.3', label: 'Reaction to Crisis', alt: false,
+            rows: [
+              { text: 'Impact of the Berlin Wall on US–Soviet relations & Kennedy’s 1963 Berlin visit', topicIds: ['lesson_5'] },
+              { text: 'Cuban Missile Crisis hotline; Limited Test Ban, Outer Space & Non-Proliferation Treaties', topicIds: ['lesson_6'] },
+              { text: 'International reaction to Soviet measures in Czechoslovakia (1968)', topicIds: ['lesson_8'] },
+            ],
+          },
+        ],
+      },
+      {
+        ktNum: 3,
+        heading: 'Key Topic 3 · The End of the Cold War',
+        years: '1970–91',
+        rightMeta: '8 Spec Points · Circle R / A / G',
+        clusters: [
+          {
+            code: '3.1', label: 'Détente in the 1970s', alt: false,
+            rows: [
+              { text: 'Détente & attempts to reduce superpower tensions during the 1970s', topicIds: ['lesson_9'] },
+              { text: 'Significance of SALT 1 (1972), Helsinki Accords (1975) & SALT 2 (1979)', topicIds: ['lesson_9'], extraRef: 'Focus p. 25' },
+            ],
+          },
+          {
+            code: '3.2', label: 'Second Cold War', alt: true,
+            rows: [
+              { text: 'Soviet invasion of Afghanistan (1979), Carter Doctrine & Olympic boycotts', topicIds: ['lesson_10'] },
+              { text: 'Reagan, the ‘Second Cold War’ & Strategic Defence Initiative (SDI)', topicIds: ['lesson_10'], extraRef: 'Arms p. 29' },
+              { text: 'Significance of Reagan & Gorbachev in reducing superpower tensions', topicIds: ['lesson_11'] },
+            ],
+          },
+          {
+            code: '3.3', label: 'Collapse, 1985–91', alt: false,
+            rows: [
+              { text: 'Impact of Gorbachev’s ‘new thinking’ & loosening Soviet grip on Eastern Europe', topicIds: ['lesson_11'] },
+              { text: 'Significance of the fall of the Berlin Wall (November 1989)', topicIds: ['lesson_12'], extraRef: 'Map p. 31' },
+              { text: 'Collapse of the Soviet Union & its significance in ending the Warsaw Pact', topicIds: ['lesson_12'] },
+            ],
+          },
+        ],
+      },
+    ],
+  },
   backCoverSpec: 'FOR EDEXCEL GCSE (9–1) HISTORY · 1941–1991',
   backCoverHook: 'Revise visually. Recall from memory. Lock in every fact.',
   backCoverSub:
@@ -789,13 +932,16 @@ export const COLD_WAR_COLOUR_CONFIG = {
         dates: '1941–58',
         main: '#1E40AF',
         wash: '#EFF6FF',
+        w2: '#DAE8FE',
         border: '#BFDBFE',
         title: 'Key Topic 1 · The Origins of the Cold War, 1941–58',
         shortTitle: 'Origins (1941–58)',
         turningPoint:
-          'Grand Alliance (1941), Tehran (43), Yalta & Potsdam (45), A-bomb, Long & Novikov telegrams (46), satellite states, Truman Doctrine & Marshall Plan (47), Cominform/Comecon, Berlin Blockade & Airlift (48–49), NATO (49), arms race, Warsaw Pact (55) & Hungary (56).',
+          'Grand Alliance (1941), Tehran (1943), Yalta & Potsdam (1945), atomic bomb, Long & Novikov telegrams (1946), satellite states, Truman Doctrine & Marshall Plan (1947), Cominform, Comecon, Berlin Blockade & Airlift (1948–49), NATO (1949), Warsaw Pact (1955) & Hungary (1956).',
         continuity:
           'Clashing capitalist and communist ideologies, mutual distrust over post-war Germany, and Western refusal to risk nuclear war inside the Soviet sphere.',
+        takeaway:
+          'Within four years of winning the Second World War together, wartime fear and ideology hardened Europe into two rival armed alliances divided by the Iron Curtain.',
       },
       2: {
         num: 2,
@@ -803,13 +949,16 @@ export const COLD_WAR_COLOUR_CONFIG = {
         dates: '1958–70',
         main: '#991B1B',
         wash: '#FDF2F2',
+        w2: '#FBDADA',
         border: '#F5C2C2',
         title: 'Key Topic 2 · Cold War Crises, 1958–70',
         shortTitle: 'Cold War Crises (1958–70)',
         turningPoint:
-          'Berlin refugee drain, 1958 Ultimatum, 1959–61 summits & U-2 crisis, Berlin Wall (Aug 61), JFK in Berlin (63), Cuban Revolution (59), Bay of Pigs (61), Cuban Missile Crisis (Oct 62), Hotline & 1963–68 treaties, Prague Spring & Brezhnev Doctrine (68).',
+          'Berlin refugee drain, 1958 Ultimatum, 1959–61 summits, Berlin Wall (August 1961), Kennedy in Berlin (1963), Cuban Revolution (1959), Bay of Pigs (1961), Cuban Missile Crisis (October 1962), Hotline & 1963–68 treaties, Prague Spring & Brezhnev Doctrine (1968).',
         continuity:
           'Superpower brinkmanship repeatedly pulled back from direct war, while Moscow used military force whenever reform threatened one-party Eastern Bloc rule.',
+        takeaway:
+          'Berlin and Cuba pushed the superpowers closest to nuclear disaster — creating the 1963–68 arms-control framework that made 1970s détente possible.',
       },
       3: {
         num: 3,
@@ -817,13 +966,16 @@ export const COLD_WAR_COLOUR_CONFIG = {
         dates: '1970–91',
         main: '#0F766E',
         wash: '#EEF7F6',
+        w2: '#D6EEEA',
         border: '#99D5CE',
         title: 'Key Topic 3 · The End of the Cold War, 1970–91',
         shortTitle: 'End of Cold War (1970–91)',
         turningPoint:
-          '1970s Détente, SALT 1 (72), Helsinki Accords (75), SALT 2 (79), Afghanistan invasion (Dec 79), Carter Doctrine & Olympic boycotts (80/84), Reagan’s Second Cold War & SDI (83), Gorbachev’s new thinking, INF Treaty (87), Berlin Wall fall (89) & USSR collapse (91).',
+          '1970s Détente, SALT 1 (1972), Helsinki Accords (1975), SALT 2 (1979), Afghanistan invasion (December 1979), Carter Doctrine & Olympic boycotts (1980/1984), Reagan’s Second Cold War & SDI (1983), Gorbachev’s new thinking, INF Treaty (1987), Berlin Wall fall (1989) & USSR collapse (1991).',
         continuity:
           'Heavy defence bills and weak consumer economies strained Moscow for two decades until abandoning force triggered peaceful collapse across Eastern Europe.',
+        takeaway:
+          'Once Gorbachev refused to send tanks into Eastern Europe, economic exhaustion and popular protests ended Soviet rule and the Cold War within six years.',
       },
     },
   },
@@ -1057,15 +1209,13 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
   p4RunTitle: 'Master Timeline (1917–1991)',
   p4Kicker: 'Chronological Spine · 1917 Roots to Soviet Collapse',
   p4Title: 'Master Timeline, 1917–1991',
-  p4Legend: ['KT 1 · 1941–58 (incl. 1917–41 roots)', 'KT 2 · 1958–70 (Crises)', 'KT 3 · 1970–91 (Détente to End)'],
+  p4Legend: ['KT 1 · 1941–58 (including 1917–41 roots)', 'KT 2 · 1958–70 (Crises)', 'KT 3 · 1970–91 (Détente to End)'],
   p4KtOfYear: (d) => {
     const s = String(d);
     const m4 = s.match(/\d{4}/);
     const yr = m4 ? parseInt(m4[0], 10) : 1900 + parseInt((s.match(/\b(\d{2})\b/) || [0, '41'])[1], 10);
     return yr <= 1957 ? 1 : yr <= 1969 ? 2 : 3;
   },
-  p5Title: '50-Year Big Picture: 3 Key Topics Roadmap',
-  p5Subtitle: 'Every topic maps cleanly across all 9 official Paper 2P (Option P4) sub-topics, 1941–1991 — zero Korean War or Vietnam War drift.',
   p5SpecSub: 'Independent wording aligned to Edexcel 1HI0/P4 (2026+)',
 
   treatiesRunTitle: 'Summits, Treaties & Doctrines',
@@ -1388,7 +1538,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
           ['28 Oct 62', 'Public non-invasion pledge + **secret Turkey Jupiter swap** ended crisis.'],
         ],
         pinsTitle: 'Key Map Locations',
-        pins: ['**SS-4 inner ring:** Hits Washington, D.C., Miami & Atlanta in ~15 mins.', '**SS-5 outer ring:** Covers nearly all mainland USA (incl. Omaha SAC HQ).'],
+        pins: ['**SS-4 inner ring:** Hits Washington, D.C., Miami & Atlanta in ~15 mins.', '**SS-5 outer ring:** Covers nearly all mainland USA (including Omaha SAC HQ).'],
         quickCheck: ['Spot the Bay of Pigs (Apr 1961) beside San Cristóbal on Cuba’s coast.', 'Always call it a “quarantine” (avoiding formal war declaration), not a siege.'],
       },
     },
@@ -1463,7 +1613,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
       backPg: 30,
       backLabel: 'KT 3.4 (p. 30)',
       htmlLegend: [
-        ['<svg viewBox="0 0 22 18"><rect x="1" y="2" width="20" height="14" rx="2" fill="#fde68a" stroke="#b45309" stroke-width="1.3"/></svg>', '1989 Eastern Bloc Revolutions (6)', 'Poland, Hungary, GDR, Czech., Bulg., Rom.'],
+        ['<svg viewBox="0 0 22 18"><rect x="1" y="2" width="20" height="14" rx="2" fill="#fde68a" stroke="#b45309" stroke-width="1.3"/></svg>', '1989 Eastern Bloc Revolutions (6)', 'Poland, Hungary, GDR, Czechoslovakia, Bulgaria & Romania'],
         ['<svg viewBox="0 0 22 18"><defs><pattern id="leg-gdr-h" width="6" height="6" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="#fde68a"/><line x1="0" y1="0" x2="0" y2="6" stroke="#60a5fa" stroke-width="1.8" stroke-opacity="0.5"/></pattern></defs><rect x="1" y="2" width="20" height="14" rx="2" fill="url(#leg-gdr-h)" stroke="#b45309" stroke-width="1.3"/></svg>', 'German Reunification (3 Oct 1990)', 'GDR joins West Germany inside NATO'],
         ['<svg viewBox="0 0 22 18"><rect x="1" y="2" width="20" height="14" rx="2" fill="#fbbf24" stroke="#92400e" stroke-width="1.3"/></svg>', 'Baltic Independence (1990–91)', 'Lithuania (Mar 90), Latvia & Estonia'],
         ['<svg viewBox="0 0 22 18"><rect x="1" y="2" width="20" height="14" rx="2" fill="#fecdd3" stroke="#9f1239" stroke-width="1.5" stroke-dasharray="4,2"/></svg>', 'Dissolved USSR · 15 States (Dec 91)', 'Belavezha Accords, CIS & Gorbachev resigns'],
@@ -1505,22 +1655,22 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
   // 16 Commercially Cleared Colour Who's Who Portraits (p. 36 = 8 leaders, p. 37 = 8 leaders)
   whosWhoPortraits: [
     // Page 36 (KT 1–2)
-    { name: 'F. D. Roosevelt', dates: 'US Pres. 1933–45', ktNum: 1, role: 'President of the USA', img: 'images/gcse_cold_war/fdr_portrait_1944.jpg', crop: 'top', facts: ['Led USA at Tehran (43) & Yalta (45)', 'Backed UN & wartime Soviet ties', 'Died April 1945 before Potsdam'] },
+    { name: 'F. D. Roosevelt', dates: 'US President 1933–45', ktNum: 1, role: 'President of the USA', img: 'images/gcse_cold_war/fdr_portrait_1944.jpg', crop: 'top', facts: ['Led USA at Tehran (43) & Yalta (45)', 'Backed UN & wartime Soviet ties', 'Died April 1945 before Potsdam'] },
     { name: 'Winston Churchill', dates: 'UK PM 40–45, 51–55', ktNum: 1, role: 'British Prime Minister', img: 'images/warfare_british_society/ki_winston_churchill.jpg', cropBox: [0.43, 0.08, 0.30, 0.62], facts: ['Distrusted Stalin over Poland (45)', 'Replaced by Attlee mid-Potsdam', '1946 Fulton “Iron Curtain” speech'] },
     { name: 'Joseph Stalin', dates: '1924–53', ktNum: 1, role: 'Leader of the Soviet Union', img: 'images/ks3_cold_war/cw_l1_cameo_stalin_portrait_1942.jpg', crop: 'top', facts: ['Built Eastern Bloc satellite buffer', 'Ordered 1948–49 Berlin Blockade', 'Died March 1953 (not 1956/61!)'] },
-    { name: 'Harry S. Truman', dates: 'US Pres. 1945–53', ktNum: 1, role: 'President of the USA', img: 'images/ks3_cold_war/cw_l2_cameo_truman_portrait_1945.jpg', crop: 'top', facts: ['Clashed with Stalin at Potsdam', 'Issued 1947 Truman Doctrine', 'Backed Airlift & NATO (1949)'] },
+    { name: 'Harry S. Truman', dates: 'US President 1945–53', ktNum: 1, role: 'President of the USA', img: 'images/ks3_cold_war/cw_l2_cameo_truman_portrait_1945.jpg', crop: 'top', facts: ['Clashed with Stalin at Potsdam', 'Issued 1947 Truman Doctrine', 'Backed Airlift & NATO (1949)'] },
     { name: 'George Kennan', dates: '1946–47', ktNum: 1, role: 'US Diplomat in Moscow', img: 'images/cold_war/george_kennan_portrait_1947.jpg', crop: 'top', facts: ['Wrote 8,000-word Long Telegram', 'Warned USSR feared West yet retreated', 'Shaped US containment policy'] },
-    { name: 'Dwight Eisenhower', dates: 'US Pres. 1953–61', ktNum: 1, role: 'President of the USA', img: 'images/aqa_cold_war/ki_dwight_eisenhower.jpg', crop: 'top', facts: ['No US troops to Hungary (1956)', 'Met Khrushchev at Camp David (59)', 'U-2 flight wrecked 1960 Paris'] },
+    { name: 'Dwight Eisenhower', dates: 'US President 1953–61', ktNum: 1, role: 'President of the USA', img: 'images/aqa_cold_war/ki_dwight_eisenhower.jpg', crop: 'top', facts: ['No US troops to Hungary (1956)', 'Met Khrushchev at Camp David (59)', 'U-2 flight wrecked 1960 Paris'] },
     { name: 'Nikita Khrushchev', dates: '1953–64', ktNum: 2, role: 'Soviet Premier', img: 'images/gcse_cold_war/kt2/cw_l5_b2_jfk_khrushchev_vienna_1961.jpg', cropBox: [0.06, 0.06, 0.33, 0.56], facts: ['Crushed Hungary (56); built Wall (61)', 'Placed nuclear missiles in Cuba (62)', 'Ousted in October 1964'] },
     { name: 'Imre Nagy', dates: 'Oct–Nov 1956', ktNum: 1, role: 'Hungarian Reformer PM', img: 'images/gcse_cold_war/imre_nagy_portrait.jpg', crop: 'top', facts: ['Promised free multi-party elections', 'Declared Warsaw Pact exit (1 Nov)', 'Seized & executed in June 1958'] },
     // Page 37 (KT 2–3)
-    { name: 'John F. Kennedy', dates: 'US Pres. 1961–63', ktNum: 2, role: 'President of the USA', img: 'images/ks3_cold_war/cw_l4_cameo_jfk_white_house_portrait_1963.jpg', crop: 'top', facts: ['Faced Bay of Pigs & Vienna (61)', 'Quarantine + Turkey swap in Cuba (62)', '1963 Berlin speech & Test Ban'] },
+    { name: 'John F. Kennedy', dates: 'US President 1961–63', ktNum: 2, role: 'President of the USA', img: 'images/ks3_cold_war/cw_l4_cameo_jfk_white_house_portrait_1963.jpg', crop: 'top', facts: ['Faced Bay of Pigs & Vienna (61)', 'Quarantine + Turkey swap in Cuba (62)', '1963 Berlin speech & Test Ban'] },
     { name: 'Fidel Castro', dates: '1959–2008', ktNum: 2, role: 'Revolutionary Leader of Cuba', img: 'images/aqa_cold_war/ki_fidel_castro.jpg', crop: 'top', facts: ['Ousted Batista in January 1959', 'Traded sugar for Soviet oil/arms', 'Hosted Soviet missiles (1962)'] },
     { name: 'Alexander Dubček', dates: 'Jan–Aug 1968', ktNum: 2, role: 'Czechoslovak Leader', img: 'images/aqa_cold_war/ki_alexander_dubcek.jpg', cropBox: [0.15, 0.17, 0.65, 0.72], facts: ['Led 1968 Prague Spring reforms', 'Stayed loyal to Warsaw Pact', 'Urged peaceful resistance (Aug 68)'] },
     { name: 'Leonid Brezhnev', dates: '1964–82', ktNum: 2, role: 'General Secretary of USSR', img: 'images/gcse_cold_war/leonid_brezhnev_portrait.jpg', crop: 'top', facts: ['Issued 1968 Brezhnev Doctrine', 'Signed SALT 1 (72) & Helsinki (75)', 'Ordered Dec 1979 Afghan invasion'] },
-    { name: 'Richard Nixon', dates: 'US Pres. 1969–74', ktNum: 3, role: 'President of the USA', img: 'images/aqa_cold_war/ki_richard_nixon.jpg', crop: 'top', facts: ['Visited Mao’s China (Feb 1972)', 'Signed SALT 1 & ABM Treaty (72)', 'Launched pragmatic 1970s Détente'] },
-    { name: 'Jimmy Carter', dates: 'US Pres. 1977–81', ktNum: 3, role: 'President of the USA', img: 'images/gcse_cold_war/jimmy_carter_portrait_1977.jpg', crop: 'top', facts: ['Signed SALT 2 (Jun 1979)', 'Withdrew treaty after Kabul (Dec 79)', '1980 Carter Doctrine & boycott'] },
-    { name: 'Ronald Reagan', dates: 'US Pres. 1981–89', ktNum: 3, role: 'President of the USA', img: 'images/gcse_cold_war/ronald_reagan_portrait_1981.jpg', crop: 'top', facts: ['$1tn build-up & SDI (Mar 1983)', '“Evil Empire” → Red Square (88)', 'Signed INF Treaty (Dec 1987)'] },
+    { name: 'Richard Nixon', dates: 'US President 1969–74', ktNum: 3, role: 'President of the USA', img: 'images/aqa_cold_war/ki_richard_nixon.jpg', crop: 'top', facts: ['Visited Mao’s China (Feb 1972)', 'Signed SALT 1 & ABM Treaty (72)', 'Launched pragmatic 1970s Détente'] },
+    { name: 'Jimmy Carter', dates: 'US President 1977–81', ktNum: 3, role: 'President of the USA', img: 'images/gcse_cold_war/jimmy_carter_portrait_1977.jpg', crop: 'top', facts: ['Signed SALT 2 (Jun 1979)', 'Withdrew treaty after Kabul (Dec 79)', '1980 Carter Doctrine & boycott'] },
+    { name: 'Ronald Reagan', dates: 'US President 1981–89', ktNum: 3, role: 'President of the USA', img: 'images/gcse_cold_war/ronald_reagan_portrait_1981.jpg', crop: 'top', facts: ['$1tn build-up & SDI (Mar 1983)', '“Evil Empire” → Red Square (88)', 'Signed INF Treaty (Dec 1987)'] },
     { name: 'Mikhail Gorbachev', dates: '1985–91', ktNum: 3, role: 'Last Soviet Leader', img: 'images/ks3_cold_war/cw_l6_s4_gorbachev_white_house_1987.jpg', crop: 'top', facts: ['Perestroika, Glasnost & new thinking', 'Signed INF (87); dropped force (88)', 'Resigned Christmas Day 1991'] },
   ],
 
@@ -1593,7 +1743,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
         'Proves the Cold War started from **deep 1917–41 ideological clash**, not just one 1945 argument.',
         'Explains why **Grand Alliance handshakes** cracked the moment Germany faced defeat (→ p. 7).',
       ],
-      figures: [['Vladimir Lenin', 'Led 1917 Revolution'], ['Joseph Stalin', 'Ruled USSR from 1924'], ['F. D. Roosevelt', 'US Pres. from 1933']],
+      figures: [['Vladimir Lenin', 'Led 1917 Revolution'], ['Joseph Stalin', 'Ruled USSR from 1924'], ['F. D. Roosevelt', 'US President from 1933']],
       terms: [['Capitalism', 'Private business, free votes'], ['Communism', 'One-party state ownership'], ['Grand Alliance', '1941 UK–USA–USSR pact'], ['Ideology', 'Core political beliefs'], ['Bolsheviks', '1917 Soviet revolution party'], ['Nazi–Soviet Pact', 'Aug 1939 Hitler–Stalin deal']],
       stats: [['1917', 'Bolshevik Revolution'], ['1939', 'Nazi–Soviet Pact'], ['3', 'uneasy 1941 allies']],
       studio: [
@@ -2084,7 +2234,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
         'Froze Eastern European politics for **twenty years** until Gorbachev scrapped the doctrine in 1988.',
         'Fractured **global communism** — pushing China closer to Nixon’s USA in 1972 (→ Map p. 23).',
       ],
-      figures: [['Leonid Brezhnev', 'Issued 1968 Doctrine'], ['Gustáv Husák', '20-yr normalisation purge'], ['Jan Palach', 'Student martyr (Jan 69)']],
+      figures: [['Leonid Brezhnev', 'Issued 1968 Doctrine'], ['Gustáv Husák', '20-year normalisation purge'], ['Jan Palach', 'Student martyr (Jan 69)']],
       terms: [['Brezhnev Doctrine', 'Joint force rule (1968)'], ['Passive resistance', 'Non-violent defiance'], ['Normalisation', 'Husák purge era'], ['Eurocommunism', 'Independent West CPs'], ['Operation Danube', 'Aug 1968 Pact invasion'], ['Moscow Protocol', 'Forced end of reforms']],
       stats: [['500,000', 'invading Pact troops'], ['<100', 'killed in Aug 1968'], ['500k', 'purged under Husák']],
       studio: [
@@ -2192,7 +2342,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
           h: '3 · 1983–1985 — Star Wars (SDI) Shock',
           b: [
             '**Strategic Defence Initiative (SDI, 23 Mar 1983):** Proposed orbital space lasers destroying incoming Soviet missiles — bypassing the **1972 ABM Treaty**.',
-            '**Tech & money gap:** Lagging Soviet **microchips**, empty shops & **$8bn/yr Afghan losses** meant Moscow could not match SDI.',
+            '**Tech & money gap:** Lagging Soviet **microchips**, empty shops & **$8bn/year Afghan losses** meant Moscow could not match SDI.',
             '**Three funerals:** Brezhnev (82), Andropov (84) & Chernenko (85) died — handing power to reformer **Mikhail Gorbachev (Mar 85)**.',
           ],
         },

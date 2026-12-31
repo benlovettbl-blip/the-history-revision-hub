@@ -18,11 +18,11 @@
 export const CME_COLOUR_CONFIG = {
   unitId: 'cme_new',
   slug: 'conflict-in-the-middle-east',
-  editionId: 'HS-CRB-CME-COLOUR-80P-V10',
-  versionLabel: 'v10',
+  editionId: 'HS-CRB-CME-COLOUR-80P-V11',
+  versionLabel: 'v11',
   designTheme: 'C',
   interiorBleed: true,
-  uploadSheetFile: 'KDP_UPLOAD_SHEET_CME_COLOUR_80P_V10.md',
+  uploadSheetFile: 'KDP_UPLOAD_SHEET_CME_COLOUR_80P_V11.md',
   fileBase: 'HistoryStep-CME-Colour-Active-Recall-KDP',
   previewShotPages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 60, 61, 62, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80],
   p2Steps: [
@@ -84,6 +84,150 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
     ['1964–1973', '1967 & 1973 Wars'],
     ['1974–1995', 'Peace Talks to 1995'],
   ],
+  p1EraCards: [
+    {
+      ktNum: 1, dates: 'Key Topic 1 · 1945–1963', title: 'Birth of Israel',
+      bullets: [
+        'End of Mandate & UN Resolution 181',
+        '1948–49 War & Green Line armistices',
+        'IDF, Law of Return & refugee crisis',
+        'Nasser, Suez (1956) & Arab unity',
+      ],
+    },
+    {
+      ktNum: 2, dates: 'Key Topic 2 · 1964–1973', title: 'Escalating Conflict',
+      bullets: [
+        'Cairo Conference (1964) & Fatah raids',
+        'Six-Day War (1967) & Resolution 242',
+        'Hijacks, Black September & Munich',
+        'Yom Kippur War (1973) & oil crisis',
+      ],
+    },
+    {
+      ktNum: 3, dates: 'Key Topic 3 · 1974–1995', title: 'Attempts at a Solution',
+      bullets: [
+        'Shuttle diplomacy & Camp David (1978)',
+        'Treaty of Washington (1979)',
+        'Lebanon (1982) & First Intifada',
+        'Oslo I (1993), Jordan & Oslo II (1995)',
+      ],
+    },
+  ],
+  p5Title: '50 Years at a Glance: Turning Points & Continuity',
+  p5Subtitle: 'Trace how key wars, diplomacy, and persisting disputes connect from 1945 to 1995 — then log your 80-question quiz scores below.',
+  p5BarLeft: '<b>PAPER 2P AT A GLANCE (2026+):</b> 55 mins &middot; 32 marks &middot; 20% of GCSE &middot; <b style="color:#fff;">Zero Sources &middot; Zero SPaG</b>',
+  p5BarRight: 'Q1a/b (4+4 marks) &middot; Q2 Narrative (8 marks) &middot; Q3 Importance (2&times;8 marks)',
+  quizScoreboard: [
+    ['Key Topic 1 (pp. 62–63)', 'var(--kt1)'],
+    ['Key Topic 2 (pp. 64–65)', 'var(--kt2)'],
+    ['Key Topic 3 (pp. 66–67)', 'var(--kt3)'],
+    ['Mixed Round (pp. 68–69)', 'var(--navy)'],
+  ],
+  specChecklist: {
+    totalPts: 27,
+    boardLine: 'Aligned Nominatively to Edexcel 1HI0/P5 (2026+)',
+    subtitle: 'Circle R (re-read), A (practise), or G (exam-ready) — every point links directly to Part 1 and its Part 2 Recall spread (R).',
+    startHereHtml: '<b>Start Here:</b> Master Timeline (<b>p.&nbsp;4</b>) &middot; Big Picture &amp; Quiz Scoreboard (<b>p.&nbsp;5</b>) &middot; Mandate Background Setup (<b>p.&nbsp;6</b>).',
+    mapBarRight: 'Maps: pp. 8, 11, 13, 17, 22, 25, 28 &middot; Treaties &amp; Bios: pp. 29–31 &middot; Recall: pp. 32–61 &middot; Quiz: pp. 62–71 &middot; Exam: pp. 72–73 &middot; Timeline: pp. 74–77 &middot; Back: pp. 78–80',
+    groups: [
+      {
+        ktNum: 1,
+        heading: 'Key Topic 1 · The Birth of the State of Israel',
+        years: '1945–63',
+        rightMeta: '9 Spec Points · Circle R / A / G',
+        clusters: [
+          {
+            code: '1.1', label: 'Mandate Exit & 1948–49', alt: false,
+            rows: [
+              { text: 'Conflicting interests & demands of Jews & Arabs within the British Mandate', topicIds: ['lesson_1'] },
+              { text: 'End of Mandate, King David Hotel bombing, UN Resolution 181 & creation of Israel', topicIds: ['lesson_1'] },
+              { text: 'Key events of the Arab–Israeli War (1948–49)', topicIds: ['lesson_2a'], extraRef: 'Map p. 8' },
+            ],
+          },
+          {
+            code: '1.2', label: 'Aftermath of 1948–49', alt: true,
+            rows: [
+              { text: 'Territorial changes & their impact; refugee status of Palestinian Arabs', topicIds: ['lesson_2'], extraRef: 'Map p. 11' },
+              { text: 'Creation of the Israeli Defence Forces, Law of Return & US aid to Israel', topicIds: ['lesson_2'] },
+              { text: 'Israel’s relations with Egypt (post-1949 armistice tensions)', topicIds: ['lesson_2'] },
+            ],
+          },
+          {
+            code: '1.3', label: 'Tension, 1955–63', alt: false,
+            rows: [
+              { text: 'Nasser & Egypt’s leadership of the Arab world', topicIds: ['lesson_3'] },
+              { text: 'Events & significance of Israeli attacks on Gaza (1955) & Sinai (1956)', topicIds: ['lesson_3'] },
+              { text: 'Events & significance of the Suez Crisis (1956) & formation of the UAR (1958)', topicIds: ['lesson_3'], extraRef: 'Map p. 13' },
+            ],
+          },
+        ],
+      },
+      {
+        ktNum: 2,
+        heading: 'Key Topic 2 · The Escalating Conflict',
+        years: '1964–73',
+        rightMeta: '9 Spec Points · Circle R / A / G',
+        clusters: [
+          {
+            code: '2.1', label: 'Six-Day War, 1967', alt: false,
+            rows: [
+              { text: 'Cairo Conference (1964), Fatah raids, Samu raid & events of 7 April 1967', topicIds: ['lesson_4'] },
+              { text: 'Actions of the USSR, Nasser & the USA in the period leading to war', topicIds: ['lesson_5a'] },
+              { text: 'Key events of the Six-Day War (June 1967)', topicIds: ['lesson_5'], extraRef: 'Map p. 17' },
+            ],
+          },
+          {
+            code: '2.2', label: 'Aftermath of 1967', alt: true,
+            rows: [
+              { text: 'UN Resolution 242 & continued dispute over the Suez Canal', topicIds: ['lesson_6'] },
+              { text: 'Refugees & 5 occupied territories: Golan Heights, Gaza, West Bank, Sinai & East Jerusalem', topicIds: ['lesson_6'] },
+              { text: 'PFLP hijacks (1970), Black September, Munich Olympics & PLO exit from Jordan', topicIds: ['lesson_7'] },
+            ],
+          },
+          {
+            code: '2.3', label: 'Israel & Egypt, 1967–73', alt: false,
+            rows: [
+              { text: 'Egyptian relations with Israel, the USA, the USSR & other Arab states', topicIds: ['lesson_8a'] },
+              { text: 'Israel’s consolidation of control of the occupied territories', topicIds: ['lesson_8a'] },
+              { text: 'Key events of the Yom Kippur War (1973) & its aftermath', topicIds: ['lesson_8'], extraRef: 'Map p. 22' },
+            ],
+          },
+        ],
+      },
+      {
+        ktNum: 3,
+        heading: 'Key Topic 3 · Attempts at a Solution',
+        years: '1974–95',
+        rightMeta: '9 Spec Points · Circle R / A / G',
+        clusters: [
+          {
+            code: '3.1', label: 'Diplomacy, 1973–79', alt: false,
+            rows: [
+              { text: 'Significance of the 1973 oil crisis & involvement of the USA & the USSR', topicIds: ['lesson_8'] },
+              { text: 'Kissinger, ‘shuttle diplomacy’ & the reopening of the Suez Canal', topicIds: ['lesson_9'] },
+              { text: 'Sadat & Begin visits (1977), Carter, Camp David (1978) & Treaty of Washington (1979)', topicIds: ['lesson_9'] },
+            ],
+          },
+          {
+            code: '3.2', label: 'Palestinian Issue', alt: true,
+            rows: [
+              { text: 'Arafat’s speech to the UN (1974) & PLO activities in Lebanon', topicIds: ['lesson_10'] },
+              { text: 'Israeli reprisals, the invasion of Lebanon (1982) & the results', topicIds: ['lesson_10'], extraRef: 'Map p. 25' },
+              { text: 'Israeli occupied territories & the First Palestinian Intifada (1987–93)', topicIds: ['lesson_11'] },
+            ],
+          },
+          {
+            code: '3.3', label: 'Solution Attempts', alt: false,
+            rows: [
+              { text: 'Significance of Arafat’s renunciation of terrorism at the UN (1988)', topicIds: ['lesson_11'] },
+              { text: 'Changing superpower policies: Gulf War (1991) & end of the Cold War', topicIds: ['lesson_12'] },
+              { text: 'Oslo Accords (1993), Palestinian National Authority, Jordan treaty (1994) & Oslo II (1995)', topicIds: ['lesson_12'], extraRef: 'Map p. 28' },
+            ],
+          },
+        ],
+      },
+    ],
+  },
   backCoverSpec: 'FOR EDEXCEL GCSE (9–1) HISTORY · 1945–1995',
   backCoverHook: 'Revise visually. Recall from memory. Lock in every fact.',
   backCoverSub:
@@ -121,13 +265,16 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
         dates: '1945–63',
         main: '#0F766E',
         wash: '#EEF7F6',
+        w2: '#D6EEEA',
         border: '#99D5CE',
         title: 'Key Topic 1 · The Birth of the State of Israel, 1945–63',
         shortTitle: 'Birth of Israel (1945–63)',
         turningPoint:
-          'King David Hotel bombing (1946), UN Resolution 181 (1947), 1948–49 Arab-Israeli War, 1949 Green Line, Law of Return (1950), Nasser, 1955 Gaza Raid, 1956 Suez Crisis & UAR (1958).',
+          'King David Hotel bombing (1946), UN Resolution 181 (1947), 1948–49 Arab–Israeli War, 1949 Green Line, Law of Return (1950), Nasser, 1955 Gaza Raid, 1956 Suez Crisis & United Arab Republic (1958).',
         continuity:
           'Unresolved Palestinian refugee displacement, disputed ceasefire borders, Suez shipping restrictions, and Cold War arms rivalry kept tensions high throughout the 1950s.',
+        takeaway:
+          'The 1948–49 war created Israel and displaced roughly 700,000 Palestinians — turning a local mandate dispute into a wider Arab–Israeli and Cold War confrontation.',
       },
       2: {
         num: 2,
@@ -135,13 +282,16 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
         dates: '1964–73',
         main: '#991B1B',
         wash: '#FDF2F2',
+        w2: '#FBDADA',
         border: '#F5C2C2',
         title: 'Key Topic 2 · The Escalating Conflict, 1964–73',
         shortTitle: 'Escalating Conflict (1964–73)',
         turningPoint:
           'Cairo Conference (1964), PLO & Fatah raids, water disputes, Samu (1966), 7 April 1967, Six-Day War (June 1967), UN Resolution 242, Black September (1970), Munich (1972) & Yom Kippur War (1973).',
         continuity:
-          'New occupied territories (Sinai, Gaza, West Bank, East Jerusalem, Golan Heights), early settlements, and competing readings of Resolution 242 blocked peace after June 1967.',
+          'New occupied territories (Sinai, Gaza, West Bank, East Jerusalem, Golan Heights), early settlements, and competing readings of UN Resolution 242 blocked peace after June 1967.',
+        takeaway:
+          'Israel’s rapid 1967 victory redrew the map overnight, yet occupying five new territories hardened Palestinian resistance and forced Egypt into the 1973 shock war.',
       },
       3: {
         num: 3,
@@ -149,6 +299,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
         dates: '1974–95',
         main: '#1D4ED8',
         wash: '#EFF6FF',
+        w2: '#DAE8FE',
         border: '#BFDBFE',
         title: 'Key Topic 3 · Attempts at a Solution, 1974–95',
         shortTitle: 'Attempts at a Solution (1974–95)',
@@ -156,6 +307,8 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
           '1973–74 oil crisis, Kissinger’s shuttle diplomacy, Sadat in Jerusalem (1977), Camp David (1978), Treaty of Washington (1979), 1982 Lebanon invasion, First Intifada (1987–93), 1988 UN speech, Gulf War (1991), Oslo I (1993), Jordan treaty (1994) & Oslo II (1995).',
         continuity:
           'Oslo II Areas A, B, and C left Jerusalem, borders, refugees, and settlements deferred beyond 1995, while extremists on both sides resisted compromise.',
+        takeaway:
+          'State-to-state peace succeeded with Egypt (1979) and Jordan (1994), whereas Palestinian self-rule remained partial and fragile when Rabin was killed in November 1995.',
       },
     },
   },
@@ -178,7 +331,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
     ['May 1939', 'White Paper caps Jewish entry at 75,000'],
     ['Jul 1946', 'King David Hotel bombing — 91 killed'],
     ['Jul 1947', 'SS Exodus turned back; Sergeants Affair'],
-    ['Nov 1947', 'UN Res. 181 partition plan (56% / 43%)'],
+    ['Nov 1947', 'UN Resolution 181 partition plan (56% / 43%)'],
     ['Apr 1948', 'Deir Yassin massacre; civil war escalates'],
     ['14 May 1948', 'Israel declared; 5 Arab armies invade next day'],
     ['Feb–Jul 1949', '1949 armistices (Green Line); c. 700,000 refugees'],
@@ -208,7 +361,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
     ['Oct 1981', 'President Sadat assassinated in Cairo'],
     ['Jun–Sep 1982', 'Lebanon invasion; Sabra & Shatila'],
     ['Dec 1987', 'First Intifada begins; Hamas founded'],
-    ['Dec 1988', 'Arafat accepts Res. 242 at UN Geneva'],
+    ['Dec 1988', 'Arafat accepts Resolution 242 at UN Geneva'],
     ['Oct 1991', 'Gulf War ends; Madrid Peace Conference'],
     ['13 Sep 1993', 'Oslo I Declaration of Principles signed'],
     ['1994–95', 'Jordan treaty, Oslo II & Rabin shot (Nov 95)'],
@@ -219,8 +372,8 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
     {
       ktNum: 1,
       items: [
-        { code: '1.1', title: 'End of the Mandate & 1948–49 War', summary: 'Competing Jewish and Arab claims, Britain’s 1,500 cap, Irgun & Lehi (Stern Gang), the King David Hotel bombing, SS Exodus, UN Res. 181, IDF creation & the 1948–49 fighting.', revPages: 'pp. 7–9', blurtPages: 'pp. 32–35' },
-        { code: '1.2', title: 'Aftermath of 1948–49 & Egypt', summary: 'Green Line territorial changes (78%), ~700,000 refugees (al-Nakba & UNRWA), Res. 194, Law of Return, US aid loans, Suez shipping limits & early Israel–Egypt tensions.', revPages: 'pp. 10–11', blurtPages: 'pp. 36–37' },
+        { code: '1.1', title: 'End of the Mandate & 1948–49 War', summary: 'Competing Jewish and Arab claims, Britain’s 1,500 cap, Irgun & Lehi (Stern Gang), the King David Hotel bombing, SS Exodus, UN Resolution 181, IDF creation & the 1948–49 fighting.', revPages: 'pp. 7–9', blurtPages: 'pp. 32–35' },
+        { code: '1.2', title: 'Aftermath of 1948–49 & Egypt', summary: 'Green Line territorial changes (78%), ~700,000 refugees (al-Nakba & UNRWA), Resolution 194, Law of Return, US aid loans, Suez shipping limits & early Israel–Egypt tensions.', revPages: 'pp. 10–11', blurtPages: 'pp. 36–37' },
         { code: '1.3', title: 'Nasser, Suez & Regional Tension (1955–63)', summary: 'Egypt’s leadership of the Arab world, the 1955 Gaza Raid & Czech arms deal, Aswan Dam, 1956 Suez Crisis, secret Sèvres plot, UNEF buffer & 1958–61 UAR union.', revPages: 'pp. 12–13', blurtPages: 'pp. 38–39' },
       ],
     },
@@ -228,7 +381,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
       ktNum: 2,
       items: [
         { code: '2.1', title: 'Build-up & Six-Day War (1964–67)', summary: '1964 Cairo Summit, National Water Carrier, PLO & Fatah raids, Samu (1966), 7 April 1967, USA/USSR/Nasser brinkmanship, Operation Focus & the June 1967 war.', revPages: 'pp. 14–17', blurtPages: 'pp. 40–45' },
-        { code: '2.2', title: 'Aftermath, Territories & PLO (1967–72)', summary: 'All 5 occupied areas, closed Suez, UN Res. 242 wording, Karameh, airplane hijacks, expulsion of the PLO from Jordan (Black September) & the 1972 Munich attack.', revPages: 'pp. 18–19', blurtPages: 'pp. 46–49' },
+        { code: '2.2', title: 'Aftermath, Territories & PLO (1967–72)', summary: 'All 5 occupied areas, closed Suez, UN Resolution 242 wording, Karameh, airplane hijacks, expulsion of the PLO from Jordan (Black September) & the 1972 Munich attack.', revPages: 'pp. 18–19', blurtPages: 'pp. 46–49' },
         { code: '2.3', title: 'Egypt, Consolidation & 1973 War', summary: 'War of Attrition, Sadat’s Arab/US/USSR ties, West Bank settlements, Bar-Lev Line, Yom Kippur surprise crossing, superpower airlifts, DEFCON 3 & oil shock.', revPages: 'pp. 20–22', blurtPages: 'pp. 50–53' },
       ],
     },
@@ -297,7 +450,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
       src: 'images/cme_gcse_map_1973_yom_kippur_war.svg',
       backPg: 21,
       backLabel: 'KT 2.5b (p. 21)',
-      takeaway: 'Egypt breached the Bar-Lev Line across Suez while 1,400 Syrian tanks hit Golan. After US/USSR airlifts and Israel crossing Suez, UN Res. 338 opened the road to diplomacy and the 1973–74 oil shock.',
+      takeaway: 'Egypt breached the Bar-Lev Line across Suez while 1,400 Syrian tanks hit Golan. After US/USSR airlifts and Israel crossing Suez, UN Resolution 338 opened the road to diplomacy and the 1973–74 oil shock.',
     },
     {
       num: 6,
@@ -345,7 +498,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
             { tag: 'STAGE 3 · UN DECISION', prompt: 'UN Resolution 181 (Nov 1947)', cue: 'Split % shares, vote & immediate reaction' },
           ],
           linkPrompt: 'Link → How did UN Resolution 181 lead directly to the 1948–49 war?',
-          wordBank: ['1939 White Paper (1,500 cap)', 'Irgun & Lehi (Stern Gang)', 'King David Hotel bombing (91)', 'UNSCOP', 'Res. 181 (33–13)', 'Arab Higher Committee'],
+          wordBank: ['1939 White Paper (1,500 cap)', 'Irgun & Lehi (Stern Gang)', 'King David Hotel bombing (91)', 'UNSCOP', 'Resolution 181 (33–13)', 'Arab Higher Committee'],
         },
         {
           ktNum: 1,
@@ -417,7 +570,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
           ktNum: 2,
           code: '2.1–2.2',
           dates: 'Jun–Nov 1967',
-          title: 'Six-Day War, Occupied Areas & Res. 242',
+          title: 'Six-Day War, Occupied Areas & Resolution 242',
           checkPages: 'Check: pp. 16–18',
           stages: [
             { tag: 'STAGE 1 · 5–10 JUN', prompt: 'Air Strike & Three Fronts', cue: 'Day 1 strike & 5 areas captured' },
@@ -425,7 +578,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
             { tag: 'STAGE 3 · NOV 1967', prompt: 'UN Resolution 242', cue: 'Land-for-peace & wording dispute' },
           ],
           linkPrompt: 'Link → Why did winning in six days make a lasting peace harder to reach after 1967?',
-          wordBank: ['Operation Focus', 'Land ×3½', '5 occupied areas', 'Khartoum “Three Nos”', 'UN Res. 242', 'Missing “the”'],
+          wordBank: ['Operation Focus', 'Land ×3½', '5 occupied areas', 'Khartoum “Three Nos”', 'UN Resolution 242', 'Missing “the”'],
         },
       ],
     },
@@ -474,10 +627,10 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
           stages: [
             { tag: 'STAGE 1 · 6 OCT 73', prompt: 'Surprise Dual Crossing', cue: 'Water cannons on Suez & Golan tanks' },
             { tag: 'STAGE 2 · 14–22 OCT', prompt: 'Superpower Flashpoint', cue: 'US airlift, Third Army & nuclear alert' },
-            { tag: 'STAGE 3 · AFTERMATH', prompt: 'Oil Shock & Res. 338', cue: 'Price surge, ceasefire & political fallout' },
+            { tag: 'STAGE 3 · AFTERMATH', prompt: 'Oil Shock & Resolution 338', cue: 'Price surge, ceasefire & political fallout' },
           ],
           linkPrompt: 'Link → How did the 1973 shock finally unlock direct diplomacy in 1974–79?',
-          wordBank: ['80k cross Suez', 'Nickel Grass (22k t)', 'DEFCON 3', 'OAPEC oil ×4', 'UN Res. 338', 'Agranat Commission'],
+          wordBank: ['80k cross Suez', 'Nickel Grass (22k t)', 'DEFCON 3', 'OAPEC oil ×4', 'UN Resolution 338', 'Agranat Commission'],
         },
       ],
     },
@@ -539,13 +692,13 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
   treaties: [
     ['Balfour Declaration', '2 Nov 1917', 'UK backs a Jewish “national home” in Palestine', 'Clashed with McMahon pledges; root of tension', 1],
     ['1939 White Paper', 'May 1939', 'Caps Jewish entry at 75,000 over five years', 'Angered Zionists & still denied Arab statehood', 1],
-    ['UN Resolution 181', '29 Nov 1947', 'Partition: 56% Jewish, 43% Arab, int. Jerusalem', 'Accepted by Jewish Agency; Arab rejection & war', 1],
+    ['UN Resolution 181', '29 Nov 1947', 'Partition: 56% Jewish, 43% Arab, international Jerusalem', 'Accepted by Jewish Agency; Arab rejection & war', 1],
     ['UN Resolution 194', 'Dec 1948', 'Refugees wishing peace may return or be compensated', 'Basis of Palestinian “Right of Return” claims', 1],
     ['1949 Armistices', 'Feb–Jul 1949', 'Ceasefire lines (“Green Line”) across 4 borders', 'Ended fighting; no permanent peace treaties', 1],
     ['Sèvres Protocol', 'Oct 1956', 'Secret UK–France–Israel plan to retake Suez', 'Triggered US backlash & UK imperial decline', 1],
     ['Khartoum Resolution', 'Sept 1967', 'Arab League “Three Nos”: peace, recognition, talks', 'Blocked diplomacy after June 1967 defeat', 2],
     ['UN Resolution 242', '22 Nov 1967', '“Land for peace”; omitted “the” before “territories”', 'Framework for later talks; rival wording claims', 2],
-    ['UN Resolution 338', '22 Oct 1973', 'Yom Kippur War ceasefire; implement Res. 242', 'Opened direct military & shuttle diplomacy', 2],
+    ['UN Resolution 338', '22 Oct 1973', 'Yom Kippur War ceasefire; implement Resolution 242', 'Opened direct military & shuttle diplomacy', 2],
     ['Sinai I & II Deals', '1974–1975', 'Kissinger-brokered pullbacks & UN buffer zones', 'Reopened Suez Canal; drew Egypt to the USA', 3],
     ['Camp David Accords', '17 Sep 1978', 'Two frameworks: Sinai peace & Palestinian autonomy', 'Broke 30-year taboo; autonomy stalled', 3],
     ['Treaty of Washington', '26 Mar 1979', 'Full Egypt–Israel peace; Sinai returned by 1982', '1st Arab–Israel treaty; Egypt suspended by League', 3],
@@ -557,22 +710,22 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
   // Every single portrait verified PASS in auditKdpCommercialRights() with explicit crop framing!
   whosWhoPortraits: [
     // Page 30 (KT 1–2)
-    { name: 'Harry S. Truman', dates: 'Pres. 1945–53', ktNum: 1, role: 'President of the USA', img: 'images/ks3_cold_war/cw_l2_cameo_truman_portrait_1945.jpg', crop: 'top', facts: ['Urged Britain to admit 100,000 survivors', 'Backed UN Res. 181 partition (1947)', 'First leader to recognise Israel (1948)'] },
+    { name: 'Harry S. Truman', dates: 'President 1945–53', ktNum: 1, role: 'President of the USA', img: 'images/ks3_cold_war/cw_l2_cameo_truman_portrait_1945.jpg', crop: 'top', facts: ['Urged Britain to admit 100,000 survivors', 'Backed UN Resolution 181 partition (1947)', 'First leader to recognise Israel (1948)'] },
     { name: 'David Ben-Gurion', dates: 'PM 1948–63', ktNum: 1, role: 'Israel’s First Prime Minister', img: 'images/cme_bengurion_declaration_1948.jpg', facts: ['Declared Israel independent (14 May 1948)', 'Merged militias into one IDF', 'Passed 1950 Law of Return'] },
     { name: 'King Abdullah I', dates: '1946–51', ktNum: 1, role: 'King of Jordan', img: 'images/cme_king_abdullah_i_beaton_1942.jpg', facts: ['Arab Legion took Old City (1948)', 'Annexed West Bank (April 1950)', 'Assassinated in Jerusalem (July 1951)'] },
-    { name: 'Gamal Abdel Nasser', dates: 'Pres. 1954–70', ktNum: 1, role: 'President of Egypt', img: 'images/cme_new/kt1/cme_l3_iconic_nasser_cairo_1956.jpg', cropBox: [0.47, 0.27, 0.30, 0.50], facts: ['Nationalised Suez Canal (July 1956)', 'Led UAR union with Syria (1958–61)', 'Closed Straits of Tiran (May 1967)'] },
+    { name: 'Gamal Abdel Nasser', dates: 'President 1954–70', ktNum: 1, role: 'President of Egypt', img: 'images/cme_new/kt1/cme_l3_iconic_nasser_cairo_1956.jpg', cropBox: [0.47, 0.27, 0.30, 0.50], facts: ['Nationalised Suez Canal (July 1956)', 'Led UAR union with Syria (1958–61)', 'Closed Straits of Tiran (May 1967)'] },
     { name: 'Levi Eshkol', dates: 'PM 1963–69', ktNum: 2, role: 'Prime Minister of Israel', img: 'images/cme_plate_levi_eshkol_pm.jpg', facts: ['Opened National Water Carrier (1964)', 'Formed unity cabinet before June 1967', 'Oversaw Six-Day War victory'] },
-    { name: 'Hafez al-Assad', dates: 'Pres. 1971–00', ktNum: 2, role: 'President of Syria', img: 'images/cme_new/hafez_al_assad_1977_nara.jpg', crop: 'top', facts: ['Seized power in Syria (Nov 1970)', 'Co-launched 1973 Yom Kippur Golan attack', 'Opposed Camp David; key force in Lebanon'] },
+    { name: 'Hafez al-Assad', dates: 'President 1971–00', ktNum: 2, role: 'President of Syria', img: 'images/cme_new/hafez_al_assad_1977_nara.jpg', crop: 'top', facts: ['Seized power in Syria (Nov 1970)', 'Co-launched 1973 Yom Kippur Golan attack', 'Opposed Camp David; key force in Lebanon'] },
     { name: 'Moshe Dayan', dates: '1915–81', ktNum: 2, role: 'IDF Chief & Defence Minister', img: 'units/cme_new/assets/dayan_rabin_lions_gate_1967.jpg', cropBox: [0.38, 0.31, 0.33, 0.27], facts: ['Led Sinai campaign in 1956', 'Defence Minister in June 1967 War', 'Helped negotiate Camp David (1978)'] },
-    { name: 'King Hussein', dates: '1952–99', ktNum: 2, role: 'King of Jordan', img: 'images/cme_nixon_hussein_dec1970_nara.jpg', cropBox: [0.00, 0.32, 0.39, 0.32], facts: ['Lost West Bank in June 1967', 'Expelled PLO in Black Sept (1970)', 'Signed 1994 Israel–Jordan treaty'] },
+    { name: 'King Hussein', dates: '1952–99', ktNum: 2, role: 'King of Jordan', img: 'images/cme_nixon_hussein_dec1970_nara.jpg', cropBox: [0.00, 0.32, 0.39, 0.32], facts: ['Lost West Bank in June 1967', 'Expelled PLO in Black September (1970)', 'Signed 1994 Israel–Jordan treaty'] },
     // Page 31 (KT 2–3)
     { name: 'Golda Meir', dates: 'PM 1969–74', ktNum: 2, role: 'Prime Minister of Israel', img: 'images/cme_golda_meir_knesset_oct_1972.jpg', cropBox: [0.08, 0.02, 0.48, 0.88], facts: ['Rejected Sadat’s 1971 peace feeler', 'Ordered reprisals after Munich (1972)', 'Resigned after 1973 Agranat fallout'] },
     { name: 'Edward Said', dates: '1935–2003', ktNum: 3, role: 'Palestinian Scholar & Critic', img: 'images/cme_edward_said_2002.jpg', cropBox: [0.00, 0.00, 0.86, 0.90], facts: ['Prominent independent Palestinian voice', 'Criticised Oslo I & II interim terms', 'Warned deferred issues blocked peace'] },
-    { name: 'Anwar Sadat', dates: 'Pres. 1970–81', ktNum: 3, role: 'President of Egypt', img: 'units/cme_new/assets/anwar_sadat.jpg', crop: 'top', facts: ['Expelled 15,000 Soviets (July 1972)', 'Launched 1973 war; flew to Jerusalem (77)', 'Signed 1979 treaty; killed Oct 1981'] },
+    { name: 'Anwar Sadat', dates: 'President 1970–81', ktNum: 3, role: 'President of Egypt', img: 'units/cme_new/assets/anwar_sadat.jpg', crop: 'top', facts: ['Expelled 15,000 Soviets (July 1972)', 'Launched 1973 war; flew to Jerusalem (77)', 'Signed 1979 treaty; killed Oct 1981'] },
     { name: 'Henry Kissinger', dates: '1973–77', ktNum: 3, role: 'US Secretary of State', img: 'units/cme_new/assets/henry_kissinger.jpg', facts: ['Ran 1973 US arms airlift to Israel', 'Led Sinai I & II shuttle diplomacy', 'Drew Egypt away from Soviet influence'] },
     { name: 'Menachem Begin', dates: 'PM 1977–83', ktNum: 3, role: 'Irgun Leader & Likud PM', img: 'units/cme_new/assets/menachem_begin.jpeg', facts: ['Irgun commander in 1946 bombing', 'Signed Camp David (78) & returned Sinai', 'Ordered 1982 Lebanon invasion'] },
-    { name: 'Jimmy Carter', dates: 'Pres. 1977–81', ktNum: 3, role: 'President of the USA', img: 'units/cme_new/assets/carter_congress_camp_david_1978.jpg', facts: ['Hosted 13 days at Camp David (1978)', 'Mediated between Sadat & Begin', 'Oversaw 1979 Treaty of Washington'] },
-    { name: 'Yasser Arafat', dates: 'Chair 1969–04', ktNum: 3, role: 'Fatah & PLO Chairman', img: 'images/cme_oslo_handshake_1993.jpg', cropBox: [0.54, 0.18, 0.31, 0.58], facts: ['UN “olive branch” speech (Nov 1974)', 'Accepted Res. 242 & renounced terror (88)', 'Signed Oslo I (93) & led PNA'] },
+    { name: 'Jimmy Carter', dates: 'President 1977–81', ktNum: 3, role: 'President of the USA', img: 'units/cme_new/assets/carter_congress_camp_david_1978.jpg', facts: ['Hosted 13 days at Camp David (1978)', 'Mediated between Sadat & Begin', 'Oversaw 1979 Treaty of Washington'] },
+    { name: 'Yasser Arafat', dates: 'Chair 1969–04', ktNum: 3, role: 'Fatah & PLO Chairman', img: 'images/cme_oslo_handshake_1993.jpg', cropBox: [0.54, 0.18, 0.31, 0.58], facts: ['UN “olive branch” speech (Nov 1974)', 'Accepted Resolution 242 & renounced terror (88)', 'Signed Oslo I (93) & led PNA'] },
     { name: 'Yitzhak Rabin', dates: 'PM 74–77, 92–95', ktNum: 3, role: 'IDF Chief & Prime Minister', img: 'units/cme_new/assets/cme_rabin_oslo2_sep1995_hadani.jpg', facts: ['IDF Chief in Six-Day War (1967)', 'Used “Iron Fist” in First Intifada', 'Signed Oslo I & II; shot 4 Nov 1995'] },
   ],
 
@@ -640,7 +793,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
           b: [
             '**Arab Revolt (1936–39):** **Haj Amin al-Husseini** led strikes & **IPC** attacks; crushed by **20,000** UK troops.',
             '**Peel Commission (1937):** First partition plan — rejected by Arab leaders opposing division.',
-            '**1939 White Paper:** Capped Jewish entry at **75,000** over 5 yrs — alienating **both sides**.',
+            '**1939 White Paper:** Capped Jewish entry at **75,000** over 5 years — alienating **both sides**.',
           ],
         },
       ],
@@ -661,10 +814,10 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
         'Britain lost trust of Arabs and Zionists alike, making its 1945–48 exit chaotic and violent (→ p. 7).',
       ],
       figures: [['Arthur Balfour', 'UK Foreign Sec.; 1917 letter'], ['Sharif Hussein', 'Led 1916 Arab Revolt'], ['Haj Amin al-Husseini', 'Grand Mufti; Revolt leader']],
-      terms: [['Mandate', 'League rule over ex-Ottoman land'], ['Zionism', 'Jewish homeland movement'], ['White Paper', 'Official UK policy limit'], ['Arab Revolt', '1936–39 strike & uprising'], ['Balfour Dec.', '1917 Jewish homeland letter'], ['Sykes–Picot', '1916 UK–France land pact']],
+      terms: [['Mandate', 'League rule over ex-Ottoman land'], ['Zionism', 'Jewish homeland movement'], ['White Paper', 'Official UK policy limit'], ['Arab Revolt', '1936–39 strike & uprising'], ['Balfour Declaration', '1917 Jewish homeland letter'], ['Sykes–Picot', '1916 UK–France land pact']],
       stats: [['3', 'clashing WW1 pledges'], ['~30%', 'Jewish share by 1939'], ['75,000', '1939 immigration cap']],
       studio: [
-        ['1 · Sketch', 'pencil', '3 Clashing Pledges Map', 'Draw a quick triangle linking **McMahon (1915)**, **Sykes–Picot (1916)** & **Balfour (1917)** with one key promise per line.', '**Check:** >90% Arab pop. (1917)'],
+        ['1 · Sketch', 'pencil', '3 Clashing Pledges Map', 'Draw a quick triangle linking **McMahon (1915)**, **Sykes–Picot (1916)** & **Balfour (1917)** with one key promise per line.', '**Check:** >90% Arab population (1917)'],
         ['2 · Speak Aloud', 'speech', 'Why Both Sides Clashed', 'Cover the page and explain aloud in 45 seconds why **1939’s White Paper** left both Zionist and Arab leaders angry.', '**Include:** 75,000 entry cap'],
         ['3 · Judge', 'scale', 'Root of the Conflict', 'Write 2 sentences explaining how competing **wartime promises** made Britain’s post-1945 exit hard to resolve peacefully.', '**Check:** Peel Plan (1937)'],
       ],
@@ -685,7 +838,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
         { k: 'Cause', t: '**250,000** Holocaust survivors; UK bankrupt after WW2' },
         { k: 'Event', t: '**King David Hotel bombing (Jul 1946)** kills **91**' },
         { k: 'Escalation', t: '**SS Exodus** & **Sergeants Affair (Jul 1947)**' },
-        { k: 'Consequence', t: '**UN Res. 181 (Nov 1947)** — Mandate ends, civil war starts' },
+        { k: 'Consequence', t: '**UN Resolution 181 (Nov 1947)** — Mandate ends, civil war starts' },
       ],
       sections: [
         {
@@ -708,7 +861,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
           h: '3 · NOV 1947 — UN Partition Resolution 181',
           b: [
             '**Handed to UN (Feb 1947):** Britain referred Palestine to the UN; **UNSCOP** proposed two-state partition.',
-            '**Res. 181 (29 Nov 1947):** Passed **33–13** — **56%** Jewish state, **43%** Arab state, **international Jerusalem**.',
+            '**Resolution 181 (29 Nov 1947):** Passed **33–13** — **56%** Jewish state, **43%** Arab state, **international Jerusalem**.',
             '**Civil war broke out:** Jewish Agency accepted; **Arab Higher Committee** rejected giving >50% to one-third. Fighting began instantly.',
           ],
         },
@@ -719,25 +872,25 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
         ['22 Jul 1946', 'King David Hotel bombing'],
         ['Feb 1947', 'UK refers to the UN'],
         ['Jul 1947', 'SS Exodus & Sergeants'],
-        ['29 Nov 1947', 'UN Res. 181 passed'],
+        ['29 Nov 1947', 'UN Resolution 181 passed'],
       ],
       pov: [
-        ['After the Holocaust, survivors needed urgent statehood; blocking visas felt inhumane.', 'Acceptance of Res. 181 secured international legitimacy despite tight, split borders.'],
+        ['After the Holocaust, survivors needed urgent statehood; blocking visas felt inhumane.', 'Acceptance of Resolution 181 secured international legitimacy despite tight, split borders.'],
         ['Arab majority had not caused the Holocaust yet faced losing 56% of their homeland.', 'Jews owned ~7% of Mandate land in 1947, so UN partition seemed imposed and unfair.'],
       ],
       sig: [
         'Armed pressure combined with **economic exhaustion** forced Britain out within **30 months** of WW2.',
-        'Res. 181 ended British rule in May 1948 but triggered immediate civil war and regional invasion (→ p. 9).',
+        'Resolution 181 ended British rule in May 1948 but triggered immediate civil war and regional invasion (→ p. 9).',
       ],
-      figures: [['Harry S. Truman', 'US Pres.; urged 100k visas'], ['Menachem Begin', 'Irgun leader (King David)'], ['David Ben-Gurion', 'Jewish Agency leader']],
-      terms: [['Irgun / Stern Gang', 'Radical militias (Lehi)'], ['UNSCOP', 'UN Palestine committee'], ['Partition', 'Dividing land into 2 states'], ['Jewish Agency', 'Zionist governing body'], ['White Paper', '1939 1,500/month cap'], ['Res. 181', '1947 UN partition vote']],
-      stats: [['91', 'killed, King David Hotel'], ['100,000', 'British troops tied down'], ['56%', 'Jewish share in Res. 181']],
+      figures: [['Harry S. Truman', 'US President; urged 100k visas'], ['Menachem Begin', 'Irgun leader (King David)'], ['David Ben-Gurion', 'Jewish Agency leader']],
+      terms: [['Irgun / Stern Gang', 'Radical militias (Lehi)'], ['UNSCOP', 'UN Palestine committee'], ['Partition', 'Dividing land into 2 states'], ['Jewish Agency', 'Zionist governing body'], ['White Paper', '1939 1,500/month cap'], ['Resolution 181', '1947 UN partition vote']],
+      stats: [['91', 'killed, King David Hotel'], ['100,000', 'British troops tied down'], ['56%', 'Jewish share, Resolution 181']],
       studio: [
-        ['1 · Sketch', 'pencil', '1945–47 Exit Chain', 'Draw 4 arrow boxes showing **1,500 cap → King David (91) → SS Exodus & Sergeants → UN Res. 181** with exact dates.', '**Check:** 33–13 UN vote'],
+        ['1 · Sketch', 'pencil', '1945–47 Exit Chain', 'Draw 4 arrow boxes showing **1,500 cap → King David (91) → SS Exodus & Sergeants → UN Resolution 181** with exact dates.', '**Check:** 33–13 UN vote'],
         ['2 · Speak Aloud', 'speech', 'Why Britain Left', 'Cover the page and give **3 separate reasons** aloud why Britain handed Palestine to the UN in February 1947.', '**Include:** UK war debt & troops'],
-        ['3 · Judge', 'scale', 'Weigh Partition Reactions', 'Write 2 balanced sentences comparing why the **Jewish Agency** accepted Res. 181 and the **Arab Higher Committee** rejected it.', '**Check:** 56% / 43% split'],
+        ['3 · Judge', 'scale', 'Weigh Partition Reactions', 'Write 2 balanced sentences comparing why the **Jewish Agency** accepted Resolution 181 and the **Arab Higher Committee** rejected it.', '**Check:** 56% / 43% split'],
       ],
-      mapRef: { page: 8, label: 'UN Partition Plan (Res. 181)' },
+      mapRef: { page: 8, label: 'UN Partition Plan (Resolution 181)' },
       imgs: [
         { src: 'units/cme_new/assets/king_david_ruins.png', cap: 'King David Hotel ruins, **July 1946**' },
       ],
@@ -801,7 +954,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
       ],
       figures: [['David Ben-Gurion', 'Declared state; unified IDF'], ['Count Bernadotte', 'UN mediator, killed Sep 48'], ['King Abdullah I', 'Arab Legion took Old City']],
       terms: [['IDF', 'Unified Israeli army (1948)'], ['Armistice', 'Ceasefire line, not peace'], ['Arab Legion', 'Jordan’s trained army'], ['First Truce', 'June 48 ceasefire & rearm'], ['Haganah', 'Main Zionist defence force'], ['Burma Road', 'Bypass supplying W. Jerusalem']],
-      stats: [['5', 'invading Arab armies'], ['4 wks', 'June 1948 UN truce'], ['4', '1949 armistice deals']],
+      stats: [['5', 'invading Arab armies'], ['4 weeks', 'June 1948 UN truce'], ['4', '1949 armistice deals']],
       studio: [
         ['1 · Sketch', 'pencil', 'Truce Turning-Point Bar', 'Sketch a timeline split at **11 June 1948**. Note **2 Israeli shortages** before the truce and **2 gains** after it.', '**Check:** Czech arms & IDF'],
         ['2 · Speak Aloud', 'speech', 'How the IDF Won', 'Cover the page and explain aloud in 45 seconds why **5 invading Arab armies** failed to defeat the newly declared state.', '**Include:** Unified command'],
@@ -839,14 +992,14 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
           h: '2 · 1948–1949 — Al-Nakba & Refugee Camps',
           b: [
             '**~700,000 displaced:** Fighting, **Plan Dalet**, and attacks such as **Deir Yassin (9 Apr 1948)** prompted mass flight and expulsions — **400+ Arab villages** were emptied.',
-            '**UNRWA camps (1949):** Refugees settled in Gaza, the West Bank, Lebanon, Syria, and Jordan; **UN Res. 194 (Dec 1948)** backed return or compensation, but Israel refused return.',
+            '**UNRWA camps (1949):** Refugees settled in Gaza, the West Bank, Lebanon, Syria, and Jordan; **UN Resolution 194 (Dec 1948)** backed return or compensation, but Israel refused return.',
             '**Arab states’ role:** Only **Jordan** granted full citizenship; other host states kept refugees in camps pending return, keeping the issue politically alive.',
           ],
         },
         {
           h: '3 · 1949–1955 — Green Line & Israel–Egypt Tensions',
           b: [
-            '**Territorial changes (78% held):** Israel expanded sharply beyond Res. 181’s **56%**; **Jordan annexed the West Bank** (1950) and **Egypt ran the Gaza Strip**.',
+            '**Territorial changes (78% held):** Israel expanded sharply beyond Resolution 181’s **56%**; **Jordan annexed the West Bank** (1950) and **Egypt ran the Gaza Strip**.',
             '**Egypt barred Suez Canal:** Closed the canal and Gulf of Aqaba routes to Israeli ships and enforced an Arab economic boycott.',
             '**Hostile borders:** **Egypt’s Free Officers’ coup (1952)** and cross-border **fedayeen** raids kept Israel–Egypt relations volatile (→ p. 12).',
           ],
@@ -854,7 +1007,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
       ],
       chron: [
         ['9 Apr 1948', 'Deir Yassin massacre'],
-        ['Dec 1948', 'UN Res. 194 (refugees)'],
+        ['Dec 1948', 'UN Resolution 194 (refugees)'],
         ['Dec 1949', 'UNRWA established'],
         ['Apr 1950', 'Jordan annexes West Bank'],
         ['Jul 1950', 'Israel Law of Return'],
@@ -862,18 +1015,18 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
       ],
       pov: [
         ['Israel absorbed hundreds of thousands of Jewish refugees; mass Arab return seemed to threaten its survival.', 'Secure borders and US backing were essential while Arab states refused recognition.'],
-        ['**al-Nakba (“Catastrophe”)** stripped families of ancestral homes and land without a state.', 'Israel’s refusal of Res. 194 meant generations grew up stateless in UNRWA camps.'],
+        ['**al-Nakba (“Catastrophe”)** stripped families of ancestral homes and land without a state.', 'Israel’s refusal of Resolution 194 meant generations grew up stateless in UNRWA camps.'],
       ],
       sig: [
         '**700,000 refugees** created recruiting grounds for **fedayeen** raids and later the **PLO** (→ pp. 14, 19).',
         'No peace treaties left Egypt’s **Suez blockade** and border raids pushing directly toward **1956** (→ p. 12).',
       ],
       figures: [['King Abdullah I', 'Annexed West Bank (1950)'], ['David Ben-Gurion', 'Passed Law of Return'], ['Gamal Abdel Nasser', '1952 Free Officers leader']],
-      terms: [['al-Nakba', '“Catastrophe” — 1948 flight'], ['UNRWA', 'UN refugee relief agency'], ['Green Line', '1949 ceasefire boundary'], ['Law of Return', '1950 Jewish immigration law'], ['Res. 194', '1948 refugee return call'], ['Fedayeen', 'Cross-border Arab raiders']],
+      terms: [['al-Nakba', '“Catastrophe” — 1948 flight'], ['UNRWA', 'UN refugee relief agency'], ['Green Line', '1949 ceasefire boundary'], ['Law of Return', '1950 Jewish immigration law'], ['Resolution 194', '1948 refugee return call'], ['Fedayeen', 'Cross-border Arab raiders']],
       stats: [['~700k', 'Palestinian refugees'], ['78%', 'Mandate land held by Israel'], ['$100m', 'early US Export-Import loan']],
       studio: [
         ['1 · Sketch', 'pencil', '1949 Land & People Split', 'Draw 3 columns on scrap paper: **Israel (78%)**, **Jordan (West Bank)** & **Egypt (Gaza)** with one key fact under each.', '**Check:** ~700k refugees'],
-        ['2 · Speak Aloud', 'speech', 'Two 1948 Experiences', 'Explain aloud why Israelis recall **growth & Law of Return** while Palestinians remember **al-Nakba & UNRWA camps**.', '**Include:** Res. 194 dispute'],
+        ['2 · Speak Aloud', 'speech', 'Two 1948 Experiences', 'Explain aloud why Israelis recall **growth & Law of Return** while Palestinians remember **al-Nakba & UNRWA camps**.', '**Include:** Resolution 194 dispute'],
         ['3 · Judge', 'scale', 'Link to 1955–56', 'Write 2 sentences explaining how **unresolved refugees** and the **Suez blockade** fed tension between Israel and Egypt.', '**Check:** Free Officers (1952)'],
       ],
       mapRef: { page: 11, label: '1949 Armistice Lines (Green Line)' },
@@ -938,9 +1091,9 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
         'Ended **British & French imperial clout**; the **USA and USSR** now dominated Middle East diplomacy.',
         '**UNEF removal & Tiran closure** eleven years later became the direct spark for **June 1967** (→ p. 15).',
       ],
-      figures: [['Gamal Abdel Nasser', 'Pan-Arab hero; UAR 1958'], ['Sir Anthony Eden', 'UK PM; resigned Jan 1957'], ['Dwight Eisenhower', 'US Pres.; halted invasion']],
+      figures: [['Gamal Abdel Nasser', 'Pan-Arab hero; UAR 1958'], ['Sir Anthony Eden', 'UK PM; resigned Jan 1957'], ['Dwight Eisenhower', 'US President; halted invasion']],
       terms: [['Nationalise', 'State takes over a company'], ['UNEF', 'UN Sinai buffer force'], ['UAR', 'Egypt–Syria union (1958–61)'], ['Sèvres Protocol', 'Secret 1956 invasion pact'], ['Aswan Dam', 'Egyptian Nile power project'], ['Gaza Raid', '1955 Israeli strike on Egypt']],
-      stats: [['38', 'killed in 1955 Gaza Raid'], ['10 yrs', 'UNEF buffer (1957–67)'], ['1958', 'UAR formed (Egypt–Syria)']],
+      stats: [['38', 'killed in 1955 Gaza Raid'], ['10 years', 'UNEF buffer (1957–67)'], ['1958', 'UAR formed (Egypt–Syria)']],
       studio: [
         ['1 · Sketch', 'pencil', 'Suez Escalation Ladder', 'Sketch 4 rising rungs: **Gaza Raid (Feb 55) → Czech arms → Aswan cut → Canal seized (Jul 56)**, adding Sèvres at the top.', '**Check:** Port Said (Nov 56)'],
         ['2 · Speak Aloud', 'speech', 'Military Loss, Political Win', 'Cover the page and explain aloud why **Nasser emerged stronger** even though Britain, France & Israel invaded Sinai.', '**Include:** US loan pressure'],
@@ -1077,7 +1230,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
         'A classic **escalation spiral**: false Soviet intelligence, brinkmanship, and weak UN/US action turned deterrence into war.',
         'By **1 June 1967**, Israel’s cabinet believed waiting risked destruction and economic collapse (→ p. 16).',
       ],
-      figures: [['Gamal Abdel Nasser', 'Closed Tiran; expelled UNEF'], ['Lyndon B. Johnson', 'US Pres.; naval plan stalled'], ['Moshe Dayan', 'Joined cabinet 1 June']],
+      figures: [['Gamal Abdel Nasser', 'Closed Tiran; expelled UNEF'], ['Lyndon B. Johnson', 'US President; naval plan stalled'], ['Moshe Dayan', 'Joined cabinet 1 June']],
       terms: [['Straits of Tiran', 'Sea choke-point to Eilat'], ['Pre-emptive', 'Striking first to avert attack'], ['Brinkmanship', 'Pushing risk near war'], ['Chokepoint', 'Narrow vital sea lane'], ['UNEF', 'UN Sinai buffer force'], ['Unity cabinet', '1967 Israeli war coalition']],
       stats: [['100k', 'Egyptian troops in Sinai'], ['~15 km', 'Israel’s narrowest waist'], ['22 May', 'Tiran red line crossed']],
       studio: [
@@ -1171,7 +1324,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
       flow: [
         { k: 'Cause', t: 'Israel holds **5 new territories**; Suez blocked' },
         { k: 'Event', t: '**E. Jerusalem annexed**; **Khartoum “Three Nos”**' },
-        { k: 'Framework', t: '**UN Res. 242 (Nov 1967)** — vague wording' },
+        { k: 'Framework', t: '**UN Resolution 242 (Nov 1967)** — vague wording' },
         { k: 'Consequence', t: '**Settlements** & **Bar-Lev Line** freeze peace' },
       ],
       sections: [
@@ -1180,7 +1333,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
           b: [
             '**Five occupied territories:** Israel now held **Sinai, Gaza Strip, West Bank, East Jerusalem** (annexed Jun 1967; **UN called invalid**), and the **Golan Heights**.',
             '**Suez Canal stayed closed (1967–75):** Sunken ships trapped freighters and cut vital Egyptian toll revenue while 1948 refugees faced a second displacement.',
-            '**No peace, no talks:** Khartoum’s **“Three Nos” (Sept 1967)** shut diplomatic doors publicly, even as Jordan and Egypt later signalled interest in Res. 242.',
+            '**No peace, no talks:** Khartoum’s **“Three Nos” (Sept 1967)** shut diplomatic doors publicly, even as Jordan and Egypt later signalled interest in Resolution 242.',
           ],
         },
         {
@@ -1209,19 +1362,19 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
         ['1968–69', 'Bar-Lev Line built'],
       ],
       pov: [
-        ['Res. 242 allowed border adjustments for safety; settlements protected Jerusalem and the Jordan Valley.', 'Holding Sinai/Golan offered bargaining chips once Arab leaders accepted direct peace.'],
+        ['Resolution 242 allowed border adjustments for safety; settlements protected Jerusalem and the Jordan Valley.', 'Holding Sinai/Golan offered bargaining chips once Arab leaders accepted direct peace.'],
         ['East Jerusalem’s annexation and settlements broke international law (Fourth Geneva Convention).', 'Reducing Palestinians to “refugees” ignored national rights and hardened support for armed struggle.'],
       ],
       sig: [
-        '**Res. 242** became the foundation of **Camp David (1978)** and **Oslo (1993)** — yet its ambiguity blocked rapid deals.',
+        '**Resolution 242** became the foundation of **Camp David (1978)** and **Oslo (1993)** — yet its ambiguity blocked rapid deals.',
         '**Settlements** steadily shrunk the land left for any future Palestinian state (→ pp. 26–27).',
       ],
       figures: [['Levi Eshkol', 'Israeli PM; East Jerusalem'], ['Yigal Allon', 'Security settlement plan'], ['Gamal Abdel Nasser', 'Khartoum “Three Nos”']],
-      terms: [['Land for peace', 'Core Res. 242 principle'], ['Settlement', 'Civilian town in OT'], ['Bar-Lev Line', 'Suez concrete/sand forts'], ['Khartoum “3 Nos”', 'No peace/recog./talks (67)'], ['Allon Plan', 'Jordan Valley buffer map'], ['Gush Emunim', 'Religious settler movement']],
+      terms: [['Land for peace', 'Core Resolution 242 principle'], ['Settlement', 'Civilian town in OT'], ['Bar-Lev Line', 'Suez concrete/sand forts'], ['Khartoum “3 Nos”', 'No peace/recog./talks (67)'], ['Allon Plan', 'Jordan Valley buffer map'], ['Gush Emunim', 'Religious settler movement']],
       stats: [['242', 'Nov 1967 UN Resolution'], ['20 m', 'Bar-Lev sand rampart'], ['1968', 'US Phantom jet sales']],
       studio: [
         ['1 · Sketch', 'pencil', 'Missing “The” Split Box', 'Draw 2 boxes side by side: **English (“from territories”)** vs **French (“des territoires”)** — note how each side read it.', '**Check:** 22 Nov 1967'],
-        ['2 · Speak Aloud', 'speech', 'Why Jarring Failed', 'Cover the page and give **3 reasons** aloud why Res. 242 could not bring a peace deal between 1967 and 1971.', '**Include:** PLO rejected 242'],
+        ['2 · Speak Aloud', 'speech', 'Why Jarring Failed', 'Cover the page and give **3 reasons** aloud why Resolution 242 could not bring a peace deal between 1967 and 1971.', '**Include:** PLO rejected 242'],
         ['3 · Judge', 'scale', 'Facts on the Ground', 'Write 2 sentences explaining how **early settlements** and the **Bar-Lev Line** changed diplomatic choices after 1967.', '**Check:** Kfar Etzion (Sep 67)'],
       ],
       imgs: [
@@ -1240,22 +1393,22 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
       flow: [
         { k: 'Cause', t: '1967 defeat ends faith in Arab state armies' },
         { k: 'Event', t: '**Karameh (1968)** → **Arafat leads PLO (1969)**' },
-        { k: 'Escalation', t: '**Hijacks & Black Sept (1970)** → **Munich (1972)**' },
+        { k: 'Escalation', t: '**Hijacks & Black September (1970)** → **Munich (1972)**' },
         { k: 'Consequence', t: 'PLO moves to **Lebanon**; global awareness & backlash' },
       ],
       sections: [
         {
           h: '1 · 1968–1969 — Karameh Made Arafat PLO Head',
           b: [
-            '**Battle of Karameh (21 Mar 1968):** Fatah fighters (backed by **Jordanian artillery**) inflicted **28 Israeli deaths** during a raid on their camp — turning heavy losses into a symbol of defiance.',
+            '**Battle of Karameh (21 Mar 1968):** Fatah (backed by **Jordanian artillery**) inflicted **28 Israeli deaths** in a camp raid — becoming a symbol of defiance.',
             '**TV boost & recruits:** Images of damaged Israeli tanks drove thousands of young Palestinians to join **Fatah**.',
-            '**Arafat led PLO (Feb 1969):** Elected chairman; the **Palestinian National Charter** backed armed struggle, uniting Fatah with Marxists like **George Habash’s PFLP**.',
+            '**Arafat led PLO (Feb 1969):** Elected chairman; the **Palestinian National Charter** backed armed struggle, uniting Fatah with **George Habash’s PFLP**.',
           ],
         },
         {
           h: '2 · SEPT 1970 — Hijacks & Black September',
           b: [
-            '**Dawson’s Field hijacks:** **PFLP** (Habash & **Leila Khaled**) carried out **airplane hijacks** of **4 passenger jets** (+1 attempt), blowing up **3 empty planes** before TV cameras in Jordan.',
+            '**Dawson’s Field hijacks:** **PFLP** (Habash & **Leila Khaled**) carried out **airplane hijacks** of **4 jets** (+1 attempt), blowing up **3 empty planes** on TV in Jordan.',
             '**Jordan crushed PLO:** Militias acted as a **“state within a state”**; **King Hussein** ordered his army in (repelling Syrian tanks) — c. **3,000** Palestinians died (**Black September**).',
             '**Moved to Lebanon (1971):** Following the **expulsion of the PLO from Jordan**, fighters rebuilt HQ in Beirut and southern **“Fatahland”**, sparking future cross-border raids.',
           ],
@@ -1286,10 +1439,10 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
         '**Munich** gave global publicity at a steep cost — Western nations labelled the PLO terrorists until **1988**.',
       ],
       figures: [['Yasser Arafat', 'Fatah & PLO Chair (1969)'], ['George Habash', 'PFLP Marxist leader'], ['King Hussein', 'Expelled PLO (1970–71)']],
-      terms: [['PFLP', 'Radical Marxist faction'], ['Hijacking', 'Seizing aircraft for leverage'], ['Black Sept.', '1970 war; later terror cell'], ['Fatahland', 'PLO bases, south Lebanon'], ['Karameh', 'Mar 1968 Fatah clash'], ['Wrath of God', 'Israeli post-Munich reprisals']],
+      terms: [['PFLP', 'Radical Marxist faction'], ['Hijacking', 'Seizing aircraft for leverage'], ['Black September', '1970 war; later terror cell'], ['Fatahland', 'PLO bases, south Lebanon'], ['Karameh', 'Mar 1968 Fatah clash'], ['Wrath of God', 'Israeli post-Munich reprisals']],
       stats: [['~3,000', 'killed, Black September'], ['11', 'Israelis killed at Munich'], ['900M', 'global TV audience (1972)']],
       studio: [
-        ['1 · Sketch', 'pencil', 'PLO Route: 1968–72', 'Draw a 3-stop arrow line: **Karameh (Jordan, 68) → Black Sept (70) → Beirut & Munich (71–72)** with one result each.', '**Check:** State within state'],
+        ['1 · Sketch', 'pencil', 'PLO Route: 1968–72', 'Draw a 3-stop arrow line: **Karameh (Jordan, 68) → Black September (70) → Beirut & Munich (71–72)** with one result each.', '**Check:** State within state'],
         ['2 · Speak Aloud', 'speech', 'Publicity vs Backlash', 'Cover the page and explain aloud how **hijacks and Munich** brought global attention while damaging Western backing.', '**Include:** 900M TV viewers'],
         ['3 · Judge', 'scale', 'Consequence of Sept 1970', 'Write 2 sentences explaining why the **expulsion of the PLO from Jordan** changed Lebanon’s stability across the 1970s.', '**Check:** Fatahland bases'],
       ],
@@ -1354,7 +1507,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
         'Showed **Egypt moved away from Moscow** even before 1973 — laying groundwork for US-led peace.',
         'Mobile SAMs and anti-tank weapons directly broke Israel’s **1967-era assumptions** in **October 1973** (→ p. 21).',
       ],
-      figures: [['Anwar Sadat', 'Egypt Pres. from Sept 1970'], ['Golda Meir', 'Rejected 1971 pullback bid'], ['Leonid Brezhnev', 'Sent SAMs; urged caution']],
+      figures: [['Anwar Sadat', 'Egypt President from Sept 1970'], ['Golda Meir', 'Rejected 1971 pullback bid'], ['Leonid Brezhnev', 'Sent SAMs; urged caution']],
       terms: [['Attrition', 'Wearing down an enemy'], ['SAM', 'Surface-to-air missile'], ['Détente', 'US–USSR tension easing'], ['Rogers Plan', '1970 US 90-day truce'], ['Bar-Lev Line', 'Suez sand/bunker forts'], ['Khartoum aid', 'Gulf funds backing Egypt']],
       stats: [['17 mo', 'War of Attrition (69–70)'], ['15,000', 'Soviets expelled (1972)'], ['1971', 'rejected peace feeler']],
       studio: [
@@ -1379,7 +1532,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
         { k: 'Cause', t: 'Deadlock since 1967; **Egypt & Syria** strike first' },
         { k: 'Event', t: '**6 Oct 1973**: **80k** cross Suez; **1,400 tanks** on Golan' },
         { k: 'Escalation', t: '**US/USSR airlifts** + **DEFCON 3** + **OPEC oil ×4**' },
-        { k: 'Consequence', t: '**UN Res. 338**; Arab pride up → **peace possible**' },
+        { k: 'Consequence', t: '**UN Resolution 338**; Arab pride up → **peace possible**' },
       ],
       sections: [
         {
@@ -1402,7 +1555,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
           h: '3 · 17–22 OCT 1973 — Oil Weapon & Resolution 338',
           b: [
             '**Oil prices quadrupled:** **OAPEC** Arab oil producers embargoed states backing Israel (USA, Netherlands) — sparking **Western fuel queues** and inflation.',
-            '**UN Resolution 338 (22 Oct):** Ceasefire ordering immediate peace talks under **Res. 242**; **Kilometre 101** saw first direct Egypt–Israel military talks.',
+            '**UN Resolution 338 (22 Oct):** Ceasefire ordering immediate peace talks under **Resolution 242**; **Kilometre 101** saw first direct Egypt–Israel military talks.',
             '**Political earthquake:** Israel lost **c. 2,600** killed; the **Agranat Commission** probed intelligence failures and **Meir resigned (1974)**.',
           ],
         },
@@ -1412,7 +1565,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
         ['14 Oct 1973', 'US Nickel Grass airlift'],
         ['15–16 Oct', 'Sharon crosses Suez'],
         ['17 Oct 1973', 'Arab oil embargo begins'],
-        ['22 Oct 1973', 'UN Res. 338 ceasefire'],
+        ['22 Oct 1973', 'UN Resolution 338 ceasefire'],
         ['Nov 1973', 'Kilometre 101 talks'],
       ],
       pov: [
@@ -1424,11 +1577,11 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
         'Superpower nuclear danger (**DEFCON 3**) and **×4 oil prices** forced the **USA** to take direct charge of mediation.',
       ],
       figures: [['Anwar Sadat', 'Launched limited war'], ['Henry Kissinger', 'Coordinated US airlift & truce'], ['Golda Meir', 'Resigned after 1974 report']],
-      terms: [['OAPEC', 'Arab oil export group'], ['DEFCON 3', 'High US nuclear readiness'], ['Kilometre 101', 'First direct Egypt–Israel talks'], ['Res. 338', '1973 ceasefire invoking 242'], ['Nickel Grass', '1973 US arms airlift'], ['Agranat Report', 'Israeli 1973 war inquiry']],
+      terms: [['OAPEC', 'Arab oil export group'], ['DEFCON 3', 'High US nuclear readiness'], ['Kilometre 101', 'First direct Egypt–Israel talks'], ['Resolution 338', '1973 ceasefire invoking 242'], ['Nickel Grass', '1973 US arms airlift'], ['Agranat Report', 'Israeli 1973 war inquiry']],
       stats: [['22k t', 'US airlifted supplies'], ['×4', 'oil price surge (1973–74)'], ['~2,600', 'Israeli soldiers killed']],
       studio: [
         ['1 · Sketch', 'pencil', 'Dual-Front 1973 Sketch', 'Draw a quick T-sketch showing **Suez (80k crossing)** on the left and **Golan (1,400 tanks)** at the top, plus **US airlift**.', '**Check:** Water turbines'],
-        ['2 · Speak Aloud', 'speech', 'Why 1973 Unlocked Peace', 'Explain aloud in 45 seconds how **DEFCON 3**, **×4 oil prices** & **restored Arab pride** shifted both superpowers.', '**Include:** Res. 338 (22 Oct)'],
+        ['2 · Speak Aloud', 'speech', 'Why 1973 Unlocked Peace', 'Explain aloud in 45 seconds how **DEFCON 3**, **×4 oil prices** & **restored Arab pride** shifted both superpowers.', '**Include:** Resolution 338 (22 Oct)'],
         ['3 · Judge', 'scale', 'Biggest 1973 Impact', 'Write 2 sentences judging whether **military shock** or the **OAPEC oil weapon** mattered more for 1974–79 talks.', '**Check:** Agranat Report'],
       ],
       mapRef: { page: 22, label: 'Yom Kippur War Fronts (Oct 1973)' },
@@ -1495,7 +1648,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
       ],
       figures: [['Henry Kissinger', 'Step-by-step shuttle broker'], ['Jimmy Carter', 'Hosted 13-day summit'], ['Menachem Begin', 'Likud PM; gave back Sinai']],
       terms: [['Shuttle diplomacy', 'Mediator flying between sides'], ['Knesset', 'Israeli parliament'], ['Autonomy', 'Limited local self-rule'], ['Sinai I & II', '1974–75 pullback deals'], ['Camp David', '1978 US-hosted peace talks'], ['Yamit', 'Sinai town cleared in 1982']],
-      stats: [['13 days', 'Camp David talks (1978)'], ['10 yrs', 'Egypt out of Arab League'], ['1979', 'Treaty of Washington']],
+      stats: [['13 days', 'Camp David talks (1978)'], ['10 years', 'Egypt out of Arab League'], ['1979', 'Treaty of Washington']],
       studio: [
         ['1 · Sketch', 'pencil', '1974–79 Peace Staircase', 'Draw 4 steps up: **Sinai I/II (74–75) → Jerusalem (77) → Camp David (78) → Treaty (79)**, noting one key concession.', '**Check:** Suez reopened (75)'],
         ['2 · Speak Aloud', 'speech', 'Why Sadat Took the Risk', 'Cover the page and list **2 reasons Sadat flew to Jerusalem** and **2 reactions** from Arab states and Palestinians.', '**Include:** Bread riots (Jan 77)'],
@@ -1585,7 +1738,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
       dates: '1987–1993',
       hookQuestion: 'What Changed in the First Intifada?',
       flow: [
-        { k: 'Cause', t: '**20 yrs occupation** + Gaza truck crash (Dec 87)' },
+        { k: 'Cause', t: '**20 years occupation** + Gaza truck crash (Dec 87)' },
         { k: 'Event', t: '**Stones, strikes, boycotts** & **Hamas** founded' },
         { k: 'Escalation', t: '**“Iron Fist”** + **global TV backlash**' },
         { k: 'Consequence', t: '**Dec 1988 UN speech** → **US talks with PLO**' },
@@ -1610,7 +1763,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
         {
           h: '3 · DEC 1988 — 1988 UN Renunciation',
           b: [
-            '**Accepted UN Res. 242:** After **King Hussein dropped Jordan’s West Bank claim (Jul 1988)**, Arafat addressed the **UN in Geneva (Dec 1988)**, renouncing terrorism and recognising Israel.',
+            '**Accepted UN Resolution 242:** After **King Hussein dropped Jordan’s West Bank claim (Jul 1988)**, Arafat addressed the **UN in Geneva (Dec 1988)**, renouncing terrorism and recognising Israel.',
             '**Two-state goal backed:** Following the **Nov 1988** declaration of Palestine, **80+ states** recognised Palestinian statehood by 1989.',
             '**USA began PLO talks:** Washington ended its 13-year ban on talking to the PLO — opening the real diplomatic path toward Madrid and Oslo (→ p. 27).',
           ],
@@ -1633,12 +1786,12 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
         '**Arafat’s Dec 1988 speech** directly unlocked US engagement and the **1990s peace process** (→ p. 27).',
       ],
       figures: [['Sheikh Ahmed Yassin', 'Founded Hamas (Dec 1987)'], ['Yitzhak Rabin', 'Directed “Iron Fist”'], ['King Hussein', 'Dropped West Bank claim']],
-      terms: [['Intifada', '“Shaking off” — uprising'], ['UNLU', 'Local protest leadership'], ['Hamas', 'Islamist PLO rival (1987)'], ['Iron Fist', 'Tough IDF riot policing'], ['Geneva 1988', 'Arafat backs Res. 242'], ['Two-state goal', 'Israel & Palestine side-by-side']],
+      terms: [['Intifada', '“Shaking off” — uprising'], ['UNLU', 'Local protest leadership'], ['Hamas', 'Islamist PLO rival (1987)'], ['Iron Fist', 'Tough IDF riot policing'], ['Geneva 1988', 'Arafat backs Resolution 242'], ['Two-state goal', 'Israel & Palestine side-by-side']],
       stats: [['~1,200', 'Palestinians killed'], ['~160', 'Israelis killed'], ['80+', 'states backed Palestine (89)']],
       studio: [
         ['1 · Sketch', 'pencil', 'Two-Track 1987–88 Split', 'Draw 2 branches from **Dec 1987**: top = **local protests & Hamas**, bottom = **Jordan exit → Geneva UN (Dec 88)**.', '**Check:** US–PLO talks open'],
         ['2 · Speak Aloud', 'speech', 'Why TV Mattered', 'Cover the page and explain aloud how **nightly Intifada footage** changed attitudes inside Israel and the USA.', '**Include:** Strikes & boycotts'],
-        ['3 · Judge', 'scale', 'Most Important 1988 Shift', 'Write 2 sentences judging why **Arafat’s Geneva speech** mattered for moving from stalemate toward Madrid and Oslo.', '**Check:** Res. 242 accepted'],
+        ['3 · Judge', 'scale', 'Most Important 1988 Shift', 'Write 2 sentences judging why **Arafat’s Geneva speech** mattered for moving from stalemate toward Madrid and Oslo.', '**Check:** Resolution 242 accepted'],
       ],
       imgs: [
         { src: 'units/cme_new/assets/cme_intifada_gaza_dec1987_sharir.jpg', cap: 'First Intifada in **Gaza, Dec 1987**' },

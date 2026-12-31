@@ -101,7 +101,7 @@ function renderMedicinePage5Roadmap({ esc, runningChrome, P, CFG, edgeStripHtml 
 
       <div class="med-p1-bar">
         <div><b>PAPER 1 AT A GLANCE (2026+):</b> 1 hr 20 mins &middot; 52 marks (+4 SPaG on Q5/Q6) &middot; 30% of GCSE</div>
-        <div>Sec A: Q1a/b (2+2) &middot; Q2a (8) &middot; Q2b (4) &nbsp;|&nbsp; Sec B: Q3 (4) &middot; Q4 (12) &middot; Q5 OR Q6 (16+4)</div>
+        <div>Section A: Q1a/b (2+2) &middot; Q2a (8) &middot; Q2b (4) &nbsp;|&nbsp; Section B: Q3 (4) &middot; Q4 (12) &middot; Q5 OR Q6 (16+4)</div>
       </div>
     </div>
     ${c.ftr}
@@ -115,12 +115,12 @@ async function renderMedicineExamPages({ esc, runningChrome, P, CFG, L, edgeStri
   const c106 = runningChrome(L.examQuickMapPg, '<b>Paper 1 Exam Quick-Map</b>', 'For Edexcel 1HI0/11 (2026+)', P.kt[3].main);
   const p108Qr = makeLessonQrHtml ? await makeLessonQrHtml('', { label: 'EXAM HUB', idSuffix: `p${L.examQuickMapPg}-hub` }) : '';
   const qRows = [
-    ['Q1(a) & Q1(b)', 'Sec A · 2 + 2 = 4m · ~5m', 5, 'Describe one feature of [topic A]. / Describe one feature of [topic B].', '1 valid feature + 1 specific supporting detail (date/fact/place) per item. Two completely separate features!', 'Never blend Q1a and Q1b into one essay or copy vague generalities.', '“One feature of… was… For example, …”'],
-    ['Q2(a) Utility', 'Sec A · 8 marks · ~12m', 5, 'How useful are Sources A and B for an enquiry into…?', 'Judge BOTH sources: content quote + accurate own knowledge + NOP provenance (nature, origin, purpose) — what it shows AND its limits.', 'Do not say “biased = useless”. Every source has some utility.', '“Source A is useful because… However, its purpose as…”'],
-    ['Q2(b) Follow-Up', 'Sec A · 4 marks · ~6m', 5, 'How could you follow up Source A/B to find out more about…?', '4 sharp lines: (1) Detail from content, (2) Enquiry question linked to stem, (3) Specific real archive/record, (4) What data inside answers Q2.', 'Never write generic “RAMC records”, “diary”, or “Google/interview”.', '“I would check RAMC War Diaries at The National Archives…”'],
-    ['Q3 Comparison', 'Sec B · 4 marks · ~6m', 1, 'Explain one way in which [X] in period 1 was similar to / different from period 2.', 'ONE explained similarity OR difference backed by exact facts from BOTH named periods.', 'Describing both periods separately with zero explicit link caps at 2/4.', '“One similarity was… In c1250–c1500… Similarly, in c1500–c1700…”'],
-    ['Q4 Explain Why', 'Sec B · 12 marks · ~18m', 3, 'Explain why [change / continuity] in period… (2 bullets)', '3 developed PEEL paragraphs (3+ aspects required past 8/12) + exact dates + explicit link back to the exact stem words.', 'Sticking only to the 2 bullet prompts caps your mark at 8/12.', '“Another decisive reason was… This meant that…”'],
-    ['Q5 OR Q6', 'Sec B · 16 + 4 SPaG · ~30m', 4, '[Statement.] How far do you agree? (Pick ONE)', 'Balanced intro verdict + 3 distinct aspects (for & against) + sustained criteria + weighed conclusion. Keep SPaG & specialist terms crisp (+4m).', 'Never answer both Q5 and Q6. Avoid sitting on the fence with zero judgement.', '“While X mattered greatly, Y was more decisive because…”'],
+    ['Q1(a) & Q1(b)', 'Section A · 2 + 2 = 4m · ~5m', 5, 'Describe one feature of [topic A]. / Describe one feature of [topic B].', '1 valid feature + 1 specific supporting detail (date/fact/place) per item. Two completely separate features!', 'Never blend Q1a and Q1b into one essay or copy vague generalities.', '“One feature of… was… For example, …”'],
+    ['Q2(a) Utility', 'Section A · 8 marks · ~12m', 5, 'How useful are Sources A and B for an enquiry into…?', 'Judge BOTH sources: content quote + accurate own knowledge + NOP provenance (nature, origin, purpose) — what it shows AND its limits.', 'Do not say “biased = useless”. Every source has some utility.', '“Source A is useful because… However, its purpose as…”'],
+    ['Q2(b) Follow-Up', 'Section A · 4 marks · ~6m', 5, 'How could you follow up Source A/B to find out more about…?', '4 sharp lines: (1) Detail from content, (2) Enquiry question linked to stem, (3) Specific real archive/record, (4) What data inside answers Q2.', 'Never write generic “RAMC records”, “diary”, or “Google/interview”.', '“I would check RAMC War Diaries at The National Archives…”'],
+    ['Q3 Comparison', 'Section B · 4 marks · ~6m', 1, 'Explain one way in which [X] in period 1 was similar to / different from period 2.', 'ONE explained similarity OR difference backed by exact facts from BOTH named periods.', 'Describing both periods separately with zero explicit link caps at 2/4.', '“One similarity was… In c1250–c1500… Similarly, in c1500–c1700…”'],
+    ['Q4 Explain Why', 'Section B · 12 marks · ~18m', 3, 'Explain why [change / continuity] in period… (2 bullets)', '3 developed PEEL paragraphs (3+ aspects required past 8/12) + exact dates + explicit link back to the exact stem words.', 'Sticking only to the 2 bullet prompts caps your mark at 8/12.', '“Another decisive reason was… This meant that…”'],
+    ['Q5 OR Q6', 'Section B · 16 + 4 SPaG · ~30m', 4, '[Statement.] How far do you agree? (Pick ONE)', 'Balanced intro verdict + 3 distinct aspects (for & against) + sustained criteria + weighed conclusion. Keep SPaG & specialist terms crisp (+4m).', 'Never answer both Q5 and Q6. Avoid sitting on the fence with zero judgement.', '“While X mattered greatly, Y was more decisive because…”'],
   ];
 
   const p106 = `
@@ -203,7 +203,7 @@ async function renderMedicineExamPages({ esc, runningChrome, P, CFG, L, edgeStri
           ${grps}
         </div>
 
-        <div class="epb-chk" style="margin:0;border:1px solid #CBD5E1;border-radius:5px;padding:7px 12px;justify-content:space-between;background:#F8FAFC;font-size:8.6px;"><span><b>Self-check every essay:</b></span><span>&#9744; 3+ distinct aspects</span><span>&#9744; Exact date / name / stat</span><span>&#9744; Judgement tied to stem</span><span>&#9744; SPaG proofread</span></div>
+        <div class="epb-chk" style="margin:0;border:1px solid #CBD5E1;border-radius:5px;padding:7px 12px;justify-content:space-between;background:#F8FAFC;font-size:8.6px;"><span><b>Self-check every essay:</b></span><span>&#9744; 3+ distinct aspects</span><span>&#9744; Exact date / name / figure</span><span>&#9744; Judgement tied to stem</span><span>&#9744; SPaG proofread</span></div>
 
         <div class="epb-callout">
           <b>&#9733; Self-Marking &amp; Free Online Mock Review</b><br>
@@ -500,7 +500,7 @@ async function renderMedicineCustomPage(slot, pgNo, { esc, loadImageUri, makeSou
     });
     const locks = [
       ['Church Censorship', 'Monks copied Latin books. Questioning Galen risked heresy &mdash; <strong>Roger Bacon</strong> was jailed (~1277).'],
-      ['Galen&rsquo;s Animal Errors', 'Dissection bans forced Galen to cut pigs &amp; apes &mdash; unchallenged in England for 1,500 yrs.'],
+      ['Galen&rsquo;s Animal Errors', 'Dissection bans forced Galen to cut pigs &amp; apes &mdash; unchallenged in England for 1,500 years.'],
       ['Everyday &ldquo;Proof&rdquo;', 'Winter phlegm, fevers &amp; foul smells seemed to prove humours and miasma daily.'],
       ['Tradition &amp; High Fees', 'University physicians charged steep fees for Latin books &amp; urine charts, resisting change.'],
     ];
@@ -529,7 +529,7 @@ async function renderMedicineCustomPage(slot, pgNo, { esc, loadImageUri, makeSou
           </div>
 
           <div>
-            <div class="med-sec-lbl" style="margin-bottom:6px;color:var(--navy);">Cause Belief &rarr; Action Taken (incl. 1348 Black Death) &rarr; Real Impact</div>
+            <div class="med-sec-lbl" style="margin-bottom:6px;color:var(--navy);">Cause Belief &rarr; Action Taken (including 1348 Black Death) &rarr; Real Impact</div>
             <table class="med-vf-tbl v5-tbl-roomy">
               <thead><tr><th style="width:19%;">Belief</th><th style="width:25%;">What People Blamed</th><th style="width:31%;">Exact Cure / Prevention</th><th>Real Result</th></tr></thead>
               <tbody>
@@ -781,7 +781,7 @@ async function renderMedicineCustomPage(slot, pgNo, { esc, loadImageUri, makeSou
           </div>
 
           <div class="v5-ms-strip">
-            <div class="v5-ms-tile" style="--c:#7C2D12;"><b>10 yrs</b><span>Fleming&rsquo;s 1928 discovery to Oxford&rsquo;s 1938 trial</span></div>
+            <div class="v5-ms-tile" style="--c:#7C2D12;"><b>10 years</b><span>Fleming&rsquo;s 1928 discovery to Oxford&rsquo;s 1938 trial</span></div>
             <div class="v5-ms-tile" style="--c:#0F766E;"><b>200&times;</b><span>Output jump via Peoria deep-tank fermenters</span></div>
             <div class="v5-ms-tile" style="--c:#1D4ED8;"><b>$80m</b><span>US wartime government grants &amp; firm contracts</span></div>
             <div class="v5-ms-tile" style="--c:#B45309;"><b>2.3m</b><span>Mass-produced doses ready for D-Day (Jun 1944)</span></div>
@@ -879,7 +879,7 @@ async function renderMedicineCustomPage(slot, pgNo, { esc, loadImageUri, makeSou
                 <th style="width:14%;background:#14233C;">Strand</th>
                 <th style="width:21.5%;background:var(--kt1);">Medieval<br><small>c1250&#8211;c1500</small></th>
                 <th style="width:21.5%;background:var(--kt2);">Renaissance<br><small>c1500&#8211;c1700</small></th>
-                <th style="width:21.5%;background:var(--kt3);">18th&#8211;19th C.<br><small>c1700&#8211;c1900</small></th>
+                <th style="width:21.5%;background:var(--kt3);">18th&#8211;19th Century<br><small>c1700&#8211;c1900</small></th>
                 <th style="width:21.5%;background:var(--kt4);">Modern<br><small>c1900&#8211;present</small></th>
               </tr>
             </thead>
@@ -991,10 +991,10 @@ async function renderMedicineCustomPage(slot, pgNo, { esc, loadImageUri, makeSou
   const lessonQrHtml = await makeLessonQrHtml('lesson_5_7', { idSuffix: 'p115-57' });
   const archives = [
     ['TNA / Army Museum', 'RAMC War Diaries (WO 95) &amp; Unit Sick Returns', 'Daily wound totals, mud delays &amp; trench-foot rates.'],
-    ['Army Medical Stats', 'Field Medical Cards &amp; Official Medical History', 'Admission counts, gas tolls &amp; Thomas-splint survival.'],
+    ['Army Medical Statistics', 'Field Medical Cards &amp; Official Medical History', 'Admission counts, gas tolls &amp; Thomas-splint survival.'],
     ['Hospital Records', 'CCS Admission Books &amp; Base Logs (&Eacute;taples)', 'Exact wound types, operations &amp; sepsis deaths.'],
     ['Personal &amp; Press', 'RAMC/FANY diaries (IWM) &amp; BMJ / Lancet articles', 'Day-to-day reality, nurse views &amp; surgical trials.'],
-    ['Govt &amp; Photos', 'War Office reports &amp; official IWM photos', 'Helmet/mask policy, terrain &amp; ward layouts.'],
+    ['Government &amp; Photos', 'War Office reports &amp; official IWM photos', 'Helmet/mask policy, terrain &amp; ward layouts.'],
   ];
   const factors = [
     ['Individuals', 'Galen &rarr; Vesalius, Harvey, Sydenham &rarr; Jenner, Nightingale, Snow, Simpson, Lister, Pasteur, Koch &rarr; Fleming team, Bevan, Gillies.', '#7C2D12'],
@@ -1057,8 +1057,8 @@ async function renderMedicineCustomPage(slot, pgNo, { esc, loadImageUri, makeSou
 export const MEDICINE_COLOUR_CONFIG = {
   unitId: 'edexcel_medicine',
   slug: 'edexcel-medicine',
-  editionId: 'HS-CRB-MED-COLOUR-118P-V6',
-  versionLabel: 'v6',
+  editionId: 'HS-CRB-MED-COLOUR-118P-V7',
+  versionLabel: 'v7',
   designTheme: 'C',
   interiorBleed: true,
   allowHistoricalPdMaps: ['images/snow_cholera_map.jpg'],
@@ -1067,7 +1067,7 @@ export const MEDICINE_COLOUR_CONFIG = {
   expectedQuizQs: 80,
   quizPageCount: 8,
   answerKeyPageCount: 2,
-  uploadSheetFile: 'KDP_UPLOAD_SHEET_MEDICINE_COLOUR_118P_V6.md',
+  uploadSheetFile: 'KDP_UPLOAD_SHEET_MEDICINE_COLOUR_118P_V7.md',
   fileBase: 'HistoryStep-Medicine-Colour-Active-Recall-KDP',
   uploadPrices: [
     [9.99, ''],
@@ -1106,10 +1106,127 @@ export const MEDICINE_COLOUR_CONFIG = {
   coverEras: [
     ['c1250–1500', 'Medieval'],
     ['c1500–1700', 'Renaissance'],
-    ['c1700–1900', '18th–19th C.'],
+    ['c1700–1900', '18th–19th Century'],
     ['c1900–now', 'Modern'],
     ['1914–18', 'Western Front'],
   ],
+  p1EraCards: [
+    {
+      ktNum: 1, dates: 'c1250–c1500', title: 'Medieval',
+      bullets: ['Four Humours & Galen', 'Church care & herbs', 'Black Death (1348–49)'],
+    },
+    {
+      ktNum: 2, dates: 'c1500–c1700', title: 'Renaissance',
+      bullets: ['Vesalius & Harvey', 'Print & Royal Society', 'Great Plague (1665)'],
+    },
+    {
+      ktNum: 3, dates: 'c1700–c1900', title: '18th–19th Century',
+      bullets: ['Jenner & Germ Theory', 'Snow & 1875 Act', 'Anaesthetics & Lister'],
+    },
+    {
+      ktNum: 4, dates: 'c1900–present', title: 'Modern Britain',
+      bullets: ['Penicillin & NHS (1948)', 'DNA & CT/MRI scans', 'Lung cancer campaigns'],
+    },
+    {
+      ktNum: 5, dates: '1914–1918', title: 'Western Front',
+      bullets: ['Terrain & trench illness', 'Chain of evacuation', 'Splint, X-rays & blood'],
+    },
+  ],
+  p5Title: '775 Years at a Glance: Turning Points & Continuity',
+  p5Subtitle: 'Compare what changed and what stayed the same across all 4 Thematic eras and the Western Front — then log your quiz scores below.',
+  p5BarLeft: '<b>PAPER 1 (2026+):</b> 80 mins &middot; 52 marks (+4 SPaG) &middot; 30% of GCSE &middot; <b style="color:#fff;">Section&nbsp;A 16m + Section&nbsp;B 36m</b>',
+  p5BarRight: 'Q1 (4m) &middot; Q2a (8m) &middot; Q2b (4m) &middot; Q3 (4m) &middot; Q4 (12m) &middot; Q5/Q6 (16+4)',
+  specChecklist: {
+    totalPts: 29,
+    boardLine: 'Aligned Nominatively to Edexcel 1HI0/11 (2026+)',
+    subtitle: 'Circle R (re-read), A (practise), or G (exam-ready) across all 4 Thematic eras (Section B) and the Western Front (Section A).',
+    startHereHtml: '<b>Start Here:</b> Master Timeline (<b>p.&nbsp;4</b>) &middot; Big Picture &amp; Quiz Scoreboard (<b>p.&nbsp;5</b>) &middot; Key Laws &amp; 16 Portraits (<b>pp.&nbsp;41–43</b>).',
+    mapBarRight: 'Visual Guides: pp. 11, 17, 23–24, 29, 31, 33, 37 &middot; Recall: pp. 44–97 &middot; Quiz: pp. 98–107 &middot; Exam: pp. 108–109 &middot; Timeline: pp. 110–114 &middot; Archives: p. 115',
+    groups: [
+      {
+        ktNum: 1, heading: 'Era 1 · Medicine in Medieval England', years: 'c1250–c1500', rightMeta: '5 Spec Points · Section B',
+        clusters: [
+          { code: 'Causes', label: 'Disease Beliefs', alt: false, rows: [
+            { text: 'Supernatural & religious explanations of disease and illness', topicIds: ['lesson_1_1'] },
+            { text: 'Four Humours, miasma theory & enduring influence of Galen', topicIds: ['lesson_1_2'] },
+          ] },
+          { code: 'Care & Cure', label: 'Prevention & Healers', alt: true, rows: [
+            { text: 'Religious actions, bleeding, purging & purifying the air', topicIds: ['lesson_1_3'] },
+            { text: 'Physician, apothecary, barber surgeon, hospitals & herbal remedies', topicIds: ['lesson_1_4'] },
+          ] },
+          { code: 'Case Study', label: '1348–49 Crisis', alt: false, rows: [
+            { text: 'Black Death (1348–49): treatments & preventing spread', topicIds: ['lesson_1_5'], extraRef: 'Visual p. 11' },
+          ] },
+        ],
+      },
+      {
+        ktNum: 2, heading: 'Era 2 · The Medical Renaissance in England', years: 'c1500–c1700', rightMeta: '5 Spec Points · Section B',
+        clusters: [
+          { code: 'Causes', label: 'New Approaches', alt: false, rows: [
+            { text: 'Scientific approach, Sydenham, printing press & Royal Society', topicIds: ['lesson_2_1', 'lesson_2_2'] },
+          ] },
+          { code: 'Care & Cure', label: 'Training & Hospitals', alt: true, rows: [
+            { text: 'Continuity & change in community and hospital care', topicIds: ['lesson_2_5'] },
+            { text: 'Improvements in medical training & impact of Vesalius (1543)', topicIds: ['lesson_2_3'] },
+          ] },
+          { code: 'Case Studies', label: 'Harvey & 1665', alt: false, rows: [
+            { text: 'William Harvey & discovery of blood circulation (1628)', topicIds: ['lesson_2_4'] },
+            { text: 'Great Plague in London (1665): treatment & prevention', topicIds: ['lesson_2_5'], extraRef: 'Visual p. 17' },
+          ] },
+        ],
+      },
+      {
+        ktNum: 3, heading: 'Era 3 · 18th- & 19th-Century Britain', years: 'c1700–c1900', rightMeta: '5 Spec Points · Section B',
+        clusters: [
+          { code: 'Causes', label: 'Germ Science', alt: false, rows: [
+            { text: 'Continuity & change: Pasteur’s Germ Theory (1861) & Koch’s microbes', topicIds: ['lesson_3_1'] },
+          ] },
+          { code: 'Care & Cure', label: 'Surgery & Health', alt: true, rows: [
+            { text: 'Hospital care, Nightingale, anaesthetics & antiseptics in surgery', topicIds: ['lesson_3_3', 'lesson_3_4'] },
+            { text: 'New prevention: vaccinations & Public Health Act (1875)', topicIds: ['lesson_3_5'] },
+          ] },
+          { code: 'Case Studies', label: 'Jenner & Cholera', alt: false, rows: [
+            { text: 'Edward Jenner & smallpox vaccination (1796)', topicIds: ['lesson_3_2'] },
+            { text: 'Combating cholera (1854): Snow & Broad Street pump', topicIds: ['lesson_3_5'], extraRef: 'Focus pp. 23–24' },
+          ] },
+        ],
+      },
+      {
+        ktNum: 4, heading: 'Era 4 · Medicine in Modern Britain', years: 'c1900–present', rightMeta: '6 Spec Points · Section B',
+        clusters: [
+          { code: 'Causes', label: 'Genetics & Tech', alt: false, rows: [
+            { text: 'Genetic (DNA) & lifestyle factors shaping health and disease', topicIds: ['lesson_4_1'] },
+            { text: 'Improved diagnosis: blood tests, scans & hospital monitors', topicIds: ['lesson_4_2'] },
+          ] },
+          { code: 'Care & Cure', label: 'NHS & Campaigns', alt: true, rows: [
+            { text: 'NHS (1948), magic bullets, antibiotics & high-tech hospital care', topicIds: ['lesson_4_3'] },
+            { text: 'Mass vaccinations & government lifestyle campaigns', topicIds: ['lesson_4_3'] },
+          ] },
+          { code: 'Case Studies', label: 'Drugs & Cancer', alt: false, rows: [
+            { text: 'Fleming, Florey & Chain: penicillin (1928–45)', topicIds: ['lesson_4_4'], extraRef: 'Visual p. 29' },
+            { text: '21st-century fight against lung cancer: technology & government action', topicIds: ['lesson_4_5'] },
+          ] },
+        ],
+      },
+      {
+        ktNum: 5, heading: 'Section A · British Sector of the Western Front', years: '1914–18', rightMeta: '8 Rows · Historic Environment',
+        clusters: [
+          { code: 'Content', label: 'Trenches, Wounds & Evacuation', alt: false, rows: [
+            { text: 'Ypres, Somme, Arras, Cambrai, trenches & terrain impact', topicIds: ['lesson_5_1'], extraRef: 'Map p. 33' },
+            { text: 'Trench ill health, rifle & explosive wounds, shrapnel, head wounds & gas', topicIds: ['lesson_5_2', 'lesson_5_3'] },
+            { text: 'RAMC, nurses, chain of evacuation & Arras underground hospital', topicIds: ['lesson_5_4'], extraRef: 'Focus p. 37' },
+            { text: 'Experiments: wound care, Thomas splint, mobile X-rays & Cambrai blood bank', topicIds: ['lesson_5_5', 'lesson_5_6'] },
+            { text: 'Early 1900s context: asepsis, X-rays & blood transfusion storage', topicIds: ['lesson_5_5', 'lesson_5_6'] },
+          ] },
+          { code: 'Sources Q2', label: 'Historical Enquiries', alt: true, rows: [
+            { text: 'National & local sources: army, press, government, hospital, personal & statistics', topicIds: ['lesson_5_7'] },
+            { text: 'Evaluating source strengths & limitations for enquiries (Q2a utility)', topicIds: ['lesson_5_7'] },
+            { text: 'Follow-up questions & selecting real archives (Q2b)', topicIds: ['lesson_5_7'], extraRef: 'Bank p. 115' },
+          ] },
+        ],
+      },
+    ],
+  },
   backCoverSpec: 'FOR EDEXCEL GCSE (9–1) HISTORY · c1250–PRESENT',
   backCoverHook: 'Revise visually. Recall from memory. Lock in every fact.',
   backCoverSub:
@@ -1132,7 +1249,7 @@ export const MEDICINE_COLOUR_CONFIG = {
     public_health_breakthrough: 'Public Health (1848–75)',
     surgical_revolution: 'Surgical Revolution',
     penicillin_chain: 'Penicillin 4-Factor Chain',
-    change_continuity_matrix: '775-Yr Matrix',
+    change_continuity_matrix: '775-Year Matrix',
     chain_of_evacuation: '4-Stage Evacuation',
   },
 
@@ -1154,37 +1271,37 @@ export const MEDICINE_COLOUR_CONFIG = {
     kt: {
       1: {
         num: 1, short: 'Medieval', dates: 'c1250–c1500',
-        main: '#7C2D12', wash: '#FDF4F0', border: '#E8C4B4',
-        title: 'Medieval Medicine · c1250–c1500',
+        main: '#7C2D12', wash: '#FDF4F0', w2: '#F6E0D6', border: '#E8C4B4',
+        title: 'Era 1 · Medicine in Medieval England · c1250–c1500',
         turningPoint: 'Four Humours, miasma, Church monopoly, monastic “care not cure” hospitals & Black Death (1348–49).',
         continuity: 'Zero germ theory, Galen’s animal errors & reliance on prayer, bleeding and purging persisted.',
       },
       2: {
         num: 2, short: 'Renaissance', dates: 'c1500–c1700',
-        main: '#6D28D9', wash: '#F5F3FF', border: '#DDD6FE',
-        title: 'Medical Renaissance · c1500–c1700',
+        main: '#6D28D9', wash: '#F5F3FF', w2: '#E6DEFD', border: '#DDD6FE',
+        title: 'Era 2 · The Medical Renaissance in England · c1500–c1700',
         turningPoint: 'Printing press, Humanism, Vesalius (1543), Harvey (1628), Royal Society (1660) & Sydenham (1676).',
         continuity: 'Everyday treatments barely shifted; the 1665 Great Plague still met miasma fires & quarantine.',
       },
       3: {
-        num: 3, short: '18th–19th C.', dates: 'c1700–c1900',
-        main: '#0F766E', wash: '#EEF7F6', border: '#99D5CE',
-        title: '18th–19th Century Britain · c1700–c1900',
+        num: 3, short: '18th–19th Century', dates: 'c1700–c1900',
+        main: '#0F766E', wash: '#EEF7F6', w2: '#D6EEEA', border: '#99D5CE',
+        title: 'Era 3 · 18th- & 19th-Century Britain · c1700–c1900',
         turningPoint: 'Jenner (1796), Snow (1854), Nightingale (1854), chloroform & carbolic acid, Pasteur (1861), Koch & 1875 Act.',
         continuity: 'Slow acceptance of germs & laissez-faire resistance delayed cures until after 1861–75.',
       },
       4: {
         num: 4, short: 'Modern', dates: 'c1900–present',
-        main: '#1D4ED8', wash: '#EFF6FF', border: '#BFDBFE',
-        title: 'Modern Britain · c1900–present',
+        main: '#1D4ED8', wash: '#EFF6FF', w2: '#DAE8FE', border: '#BFDBFE',
+        title: 'Era 4 · Medicine in Modern Britain · c1900–present',
         turningPoint: 'Magic bullets, penicillin (1928–45), NHS (1948), DNA (1953), CT/MRI scans, vaccines & lung cancer laws.',
         continuity: 'Lifestyle risks, late-stage diagnosis & unequal global access remain pressing modern challenges.',
       },
       5: {
-        num: 5, short: 'W. Front', dates: '1914–1918',
-        main: '#3F5230', wash: '#F4F6F0', border: '#C5CFB5',
-        title: 'British Sector, Western Front · 1914–18',
-        turningPoint: 'Ypres/Somme/Arras/Cambrai terrain, gas, RAMC evacuation chain, Thomas splint, X-rays & blood banks.',
+        num: 5, short: 'Western Front', dates: '1914–1918',
+        main: '#3F5230', wash: '#F4F6F0', w2: '#E3E9D8', border: '#C5CFB5',
+        title: 'Section A · British Sector, Western Front · 1914–18',
+        turningPoint: 'Ypres, Somme, Arras & Cambrai terrain, gas, RAMC evacuation chain, Thomas splint, X-rays & blood banks.',
         continuity: 'Mud, shellfire & congested communication trenches slowed evacuation across all four war years.',
       },
     },
@@ -1288,15 +1405,16 @@ export const MEDICINE_COLOUR_CONFIG = {
 .med-qm-st { background: #FFFFFF; border: 0.75px solid #E2E8F0; border-left: 2.5px solid var(--c); border-radius: 0 4px 4px 0; padding: 4px 8px; font-size: 8.8px; line-height: 1.28; color: #334155; }
 .med-qm-st b { color: var(--c); }
 
-.med-epb-grp { border: 1px solid #CBD5E1; border-radius: 6px; overflow: hidden; background: #FFFFFF; }
+.med-epb-grp { flex: 1 1 auto; display: flex; flex-direction: column; border: 1px solid #CBD5E1; border-radius: 6px; overflow: hidden; background: #FFFFFF; }
 .med-epb-gh {
   font-size: 8.3px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.07em;
   color: #FFFFFF; background: var(--navy); padding: 6.5px 12px;
   display: flex; justify-content: space-between; align-items: center;
 }
 .med-epb-row {
-  display: grid; grid-template-columns: 78px 1fr 56px; gap: 10px; align-items: start;
-  border-bottom: 0.7px solid #E2E8F0; padding: 19px 12px; background: #FFFFFF;
+  flex: 1 1 auto;
+  display: grid; grid-template-columns: 78px 1fr 56px; gap: 10px; align-items: center;
+  border-bottom: 0.7px solid #E2E8F0; padding: 14px 12px; background: #FFFFFF;
 }
 .med-epb-row:nth-of-type(even) { background: #F8FAFC; }
 .med-epb-row:last-of-type { border-bottom: none; }
@@ -1521,7 +1639,7 @@ export const MEDICINE_COLOUR_CONFIG = {
   p2Steps: [
     [
       'Part 1 — 27 Visual Pages, 7 Visual Guides & Rotated Atlas (Pages 6–43)',
-      'Master all <b>20 Thematic pages</b> (Medieval, Renaissance, 18th–19th C., Modern) and <b>7 Western Front pages</b> — each with a top-right <b>Open Lesson QR</b>, <b>6 Key Terms</b>, <b>Active Revision Studio</b> scrap-paper tasks, <b>Source Audio QRs on every visual</b>, a <b>90&deg;-rotated Western Front &amp; Ypres Atlas</b> (p. 33), <b>7 bespoke visual guides</b>, Key Laws (p. 41), and <b>16 portraits</b> (pp. 42–43).',
+      'Master all <b>20 Thematic pages</b> (Medieval, Renaissance, 18th–19th Century, Modern) and <b>7 Western Front pages</b> — each with a top-right <b>Open Lesson QR</b>, <b>6 Key Terms</b>, <b>Active Revision Studio</b> scrap-paper tasks, <b>Source Audio QRs on every visual</b>, a <b>90&deg;-rotated Western Front &amp; Ypres Atlas</b> (p. 33), <b>7 bespoke visual guides</b>, Key Laws (p. 41), and <b>16 portraits</b> (pp. 42–43).',
     ],
     [
       'Part 2 — 27 Facing Active Recall Spreads (Pages 44–97)',
@@ -1534,8 +1652,8 @@ export const MEDICINE_COLOUR_CONFIG = {
   ],
   p2RulesHeading: 'Three Golden Rules for Top-Band Paper 1 Writing',
   p2Rules: [
-    ['1. Lock Exact Eras', 'Keep Medieval (c1250–1500), Renaissance (c1500–1700), 18th–19th C. &amp; Modern sharply separated — never mix 1348 with 1665.'],
-    ['2. Weigh Factors', 'Link <i>Individuals, Institutions, Science/Tech, War, Govt</i> &amp; <i>Attitudes</i> — explain what stopped progress too.'],
+    ['1. Lock Exact Eras', 'Keep Medieval (c1250–1500), Renaissance (c1500–1700), 18th–19th Century &amp; Modern sharply separated — never mix 1348 with 1665.'],
+    ['2. Weigh Factors', 'Link <i>Individuals, Institutions, Science/Tech, War, Government</i> &amp; <i>Attitudes</i> — explain what stopped progress too.'],
     ['3. Real Archives in Q2b', 'Always name a specific existing record (e.g. <i>RAMC War Diaries</i>), never generic websites or vague “diaries”.'],
   ],
   p2ImprintBoard:
@@ -1557,22 +1675,21 @@ export const MEDICINE_COLOUR_CONFIG = {
     <tr class="meta-row"><td class="toc-code" style="--c:var(--kt5);">ARCH</td><td>Western Front Q2(b) Follow-Up Archive &amp; 7 Factors Cheat-Sheet</td><td class="toc-pg">p. 115</td><td class="toc-pg">&mdash;</td><td class="c" style="--c:var(--kt5);"><span class="chk-sq"></span></td><td class="c">&mdash;</td><td class="c">&mdash;</td></tr>
     <tr class="meta-row"><td class="toc-code" style="--c:#475569;">BACK</td><td>Picture Credits (p. 116) &middot; Free Audio Hub (p. 117) &middot; Command Words &amp; Details (p. 118)</td><td class="toc-pg">pp. 116–118</td><td class="toc-pg">&mdash;</td><td class="c">&mdash;</td><td class="c">&mdash;</td><td class="c">&mdash;</td></tr>`,
   quizScoreboard: [
-    ['Med & Ren (pp. 98–99)', 'var(--kt1)'],
-    ['18th–19th C (pp. 100–101)', 'var(--kt3)'],
-    ['Modern (pp. 102–103)', 'var(--kt4)'],
-    ['WF & Mixed (pp. 104–105)', 'var(--kt5)'],
+    ['Medieval & Renaissance (98–99)', 'var(--kt1)'],
+    ['18th–19th Century (100–101)', 'var(--kt3)'],
+    ['Modern Britain (102–103)', 'var(--kt4)'],
+    ['Western Front & Mixed (104–105)', 'var(--kt5)'],
   ],
 
   p4RunTitle: 'Master Timeline (c1250–present)',
   p4Kicker: 'Chronological Spine · Medieval Beliefs to Modern Medicine & Western Front',
   p4Title: 'Master Timeline, c1250–present',
-  p4Legend: ['Medieval (c1250–1500)', 'Renaissance (c1500–1700)', '18th–19th C. (c1700–1900)', 'Modern (c1900–now)', 'Western Front (1914–18)'],
+  p4Legend: ['Medieval (c1250–1500)', 'Renaissance (c1500–1700)', '18th–19th Century (c1700–1900)', 'Modern (c1900–now)', 'Western Front (1914–18)'],
   p4KtOfYear: (d) => {
     const yr = parseInt((String(d).match(/\d{4}/) || ['1300'])[0], 10);
     return yr < 1500 ? 1 : yr < 1700 ? 2 : yr < 1900 ? 3 : 4;
   },
 
-  renderPage5Roadmap: renderMedicinePage5Roadmap,
   renderExamPages: renderMedicineExamPages,
   renderCustomPage: renderMedicineCustomPage,
 
@@ -1653,7 +1770,7 @@ export const MEDICINE_COLOUR_CONFIG = {
       items: [
         { code: '4.1', title: 'Genetics & Diagnosis', summary: 'DNA, Genome Project, lifestyle, blood tests, scans & monitors.', revPages: '25–26', blurtPages: '74–77' },
         { code: '4.2', title: 'NHS & Prevention', summary: 'Magic bullets, NHS (1948), vaccines & lifestyle campaigns.', revPages: '27', blurtPages: '78–79' },
-        { code: '4.3', title: 'Penicillin & Lung Cancer', summary: 'Fleming/Florey/Chain, 4-Factor chain & 775-Yr Grid.', revPages: '28–31', blurtPages: '80–83' },
+        { code: '4.3', title: 'Penicillin & Lung Cancer', summary: 'Fleming/Florey/Chain, 4-Factor chain & 775-Year Grid.', revPages: '28–31', blurtPages: '80–83' },
       ],
     },
     {
@@ -1693,7 +1810,7 @@ export const MEDICINE_COLOUR_CONFIG = {
     { kind: 'topic', id: 'lesson_4_4' },                           // p. 28 (V)
     { kind: 'custom', key: 'penicillin_chain', ktNum: 4 },         // p. 29 (R) Visual Focus 5 (4-Factor Chain)
     { kind: 'topic', id: 'lesson_4_5' },                           // p. 30 (V)
-    { kind: 'custom', key: 'change_continuity_matrix', ktNum: 4 }, // p. 31 (R) Visual Focus 6 (775-Yr Matrix)
+    { kind: 'custom', key: 'change_continuity_matrix', ktNum: 4 }, // p. 31 (R) Visual Focus 6 (775-Year Matrix)
     { kind: 'topic', id: 'lesson_5_1' },                           // p. 32 (V)
     { kind: 'map', num: 1 },                                       // p. 33 (R) ROTATED FULL-PAGE Western Front Atlas + Ypres Inset!
     { kind: 'topic', id: 'lesson_5_2' },                           // p. 34 (V)
@@ -1805,7 +1922,7 @@ export const MEDICINE_COLOUR_CONFIG = {
     lesson_4_1: ['DNA & Genome Promise', 'Ethical & Cost Limits'],
     lesson_4_2: ['High-Tech Diagnostic Gains', 'Lifestyle & Late Risks'],
     lesson_4_3: ['Magic Bullets & Free NHS', 'Funding & Superbug Limits'],
-    lesson_4_4: ['Individuals & Discovery', 'War & US Govt Funding'],
+    lesson_4_4: ['Individuals & Discovery', 'War & US Government Funding'],
     lesson_4_5: ['Tech Screening & Treatment', 'Prevention Laws Needed'],
     lesson_5_1: ['Terrain Advantages (Arras)', 'Terrain Hazards (Ypres/Somme)'],
     lesson_5_2: ['Army Prevention Steps', 'Persistent Trench Risks'],
@@ -1960,7 +2077,7 @@ export const MEDICINE_COLOUR_CONFIG = {
       id: 'lesson_1_4', ktNum: 1, ktCode: 'KT 1.4', dates: 'c1250–c1500',
       title: 'Medical Providers & Monastic Hospitals',
       flow: [
-        { k: 'Elite', t: '**<100 university physicians** (10-yr Latin)' },
+        { k: 'Elite', t: '**<100 university physicians** (10-year Latin)' },
         { k: 'Town Guilds', t: '**Apothecaries** & **barber surgeons**' },
         { k: 'Hospitals', t: '**1,100+ monastic houses** (“care not cure”)' },
         { k: 'Home', t: '**Wise women** & handwritten leechbooks' },
@@ -1992,7 +2109,7 @@ export const MEDICINE_COLOUR_CONFIG = {
       terms: [
         ['Apothecary', 'Guild remedy mixer'], ['Barber surgeon', 'Tooth & limb cutter'],
         ['Care not cure', 'Prayer, rest & clean beds'], ['Leechbook', 'Handwritten herbal book'],
-        ['Physician', '10-yr Latin elite doctor'], ['Wise woman', 'Rural home & birth healer'],
+        ['Physician', '10-year Latin elite doctor'], ['Wise woman', 'Rural home & birth healer'],
       ],
       stats: [['<100', 'English physicians (1300)'], ['1,100+', 'hospitals by 1500'], ['>90%', 'rural home-based care']],
       studio: [
@@ -2223,7 +2340,7 @@ export const MEDICINE_COLOUR_CONFIG = {
         ['Capillaries', 'Microscopic link vessels'], ['One-way valves', 'Stopped backwards flow'],
         ['Closed circuit', 'Blood loops continuously'], ['Circulator', 'Insult thrown at Harvey'],
       ],
-      stats: [['1628', 'circulation published'], ['1661', 'capillaries seen'], ['~50 yrs', 'textbook delay']],
+      stats: [['1628', 'circulation published'], ['1661', 'capillaries seen'], ['~50 years', 'textbook delay']],
       studio: [
         ['1 · Sketch', 'pencil', 'Closed Circulatory Loop', 'Draw a simple **heart pump → arteries → tiny dots (capillaries) → veins** loop. Add 1 **one-way valve** arrow.', '**Check:** Malpighi (1661)'],
         ['2 · Speak Aloud', 'speech', 'Prove Galen Wrong', 'Cover the page and explain aloud **3 proofs Harvey used** against Galen’s liver blood-making myth.', '**Include:** Lizards & maths'],
@@ -2492,7 +2609,7 @@ export const MEDICINE_COLOUR_CONFIG = {
       sig: ['**Decisive end of laissez-faire** in British public health (→ Visual Focus p. 23).', 'Strong anchor for **Government & Law** paragraphs in Paper 1 essays.'],
       figures: [['John Snow', '1854 Broad Street map'], ['Edwin Chadwick', '1842 poverty/filth report'], ['Joseph Bazalgette', 'London main sewers']],
       terms: [
-        ['Laissez-faire', 'Govt “leave it alone”'], ['Great Stink', '1858 Thames crisis'],
+        ['Laissez-faire', 'Government “leave it alone”'], ['Great Stink', '1858 Thames crisis'],
         ['Medical Officer', 'Compulsory inspector'], ['Spot map', '1854 Soho death map'],
         ['1848 Act', 'Optional weak boards'], ['1875 Health Act', 'Compulsory clean water'],
       ],
@@ -2678,7 +2795,7 @@ export const MEDICINE_COLOUR_CONFIG = {
         ['Deep-tank brewing', 'Bulk steel vat output'], ['Penicillium', '1928 killing mould'],
         ['Freeze-drying', 'Oxford keeping step'], ['MRSA', 'Resistant superbug'],
       ],
-      stats: [['10 yrs', 'stalled after 1928'], ['$80m', 'US WWII funding'], ['2.3m', 'D-Day doses (Jun 44)']],
+      stats: [['10 years', 'stalled after 1928'], ['$80m', 'US WWII funding'], ['2.3m', 'D-Day doses (Jun 44)']],
       tocNote: '(4-Factor Chain p. 29)',
       studio: [
         ['1 · Sketch', 'pencil', 'Petri Dish → Deep Tank', 'Sketch **Fleming’s 1928 halo dish** connected by an arrow to a **Peoria steel vat** ($80m US cash).', '**Check:** 200× · 2.3m D-Day'],
@@ -2720,7 +2837,7 @@ export const MEDICINE_COLOUR_CONFIG = {
         ['**Still Britain’s deadliest cancer** — late diagnosis keeps 5-year survival low.', 'Tech alone cannot beat smoking without prevention laws & early screening.'],
       ],
       sig: ['Directly ticks **1HI0/11 KT 4.5** — pairs high-tech medicine with modern **government action**.', 'Ideal fresh example for **c1900–present Q6 essays**.'],
-      figures: [['Sir Richard Doll', '1950 smoking link study'], ['Austin Bradford Hill', '1950 lung-cancer stats'], ['UK Govt (2007)', 'Public smoking ban']],
+      figures: [['Sir Richard Doll', '1950 smoking link study'], ['Austin Bradford Hill', '1950 lung-cancer statistics'], ['UK Government (2007)', 'Public smoking ban']],
       terms: [
         ['Bronchoscopy', 'Lung airway camera'], ['Immunotherapy', 'Boosts immune attack'],
         ['Plain packs (2016)', 'Removed brand logos'], ['Carcinoma', 'Malignant lung tumour'],
@@ -3001,7 +3118,7 @@ export const MEDICINE_COLOUR_CONFIG = {
         ['Tubed pedicle', 'Blood-fed skin graft'], ['ABO groups', '1901 matching types'],
         ['Type O', 'Universal donor blood'], ['Glucose + fridge', '4-week cell storage'],
       ],
-      stats: [['4 wks', 'citrate-glucose storage'], ['22 units', 'Cambrai Type O store'], ['5,000+', 'Gillies facial cases']],
+      stats: [['4 weeks', 'citrate-glucose storage'], ['22 units', 'Cambrai Type O store'], ['5,000+', 'Gillies facial cases']],
       studio: [
         ['1 · Sketch', 'pencil', 'Blood-Storage Ladder', 'Draw 4 steps: **1901 ABO → 1915 citrate (2d) → 1916 glucose (4w) → Nov 1917 Cambrai depot**.', '**Check:** 22 Type O units'],
         ['2 · Speak Aloud', 'speech', 'Cushing & Gillies Duo', 'Say aloud **1 innovation and 1 result** for **Harvey Cushing (brain)** and **Harold Gillies (Sidcup face)**.', '**Include:** ~80%→25% · 5k+'],
@@ -3027,7 +3144,7 @@ export const MEDICINE_COLOUR_CONFIG = {
         ]},
         { h: '2 · Q2a (8m) — Judging Utility Fairly', b: [
           '**Both sources + balance:** Quote content → test against **accurate own knowledge** (*is it typical?*) → judge **Nature, Origin & Purpose (NOP)**.',
-          '**Spot limits:** Wartime press faced **censorship**; one soldier’s diary is *vivid yet narrow* (one trench only); official stats can miss unrecorded deaths.',
+          '**Spot limits:** Wartime press faced **censorship**; one soldier’s diary is *vivid yet narrow* (one trench only); official statistics can miss unrecorded deaths.',
           '**Always stay positive:** Explain what each source *IS* useful for — never dismiss it as “biased = useless”.',
         ]},
         { h: '3 · Q2b (4m) — Picking the Right Archive', b: [
@@ -3037,7 +3154,7 @@ export const MEDICINE_COLOUR_CONFIG = {
         ]},
       ],
       pov: [
-        ['**Cross-checking types wins marks:** pairing emotional diaries with dry army stats balances limits.', 'Even censored newspapers reveal *what the public was told* at home.'],
+        ['**Cross-checking types wins marks:** pairing emotional diaries with dry army statistics balances limits.', 'Even censored newspapers reveal *what the public was told* at home.'],
         ['**Never call a source “useless” or “biased = bad”.** Always explain *what it IS useful for*.', 'Generic answers like “a museum” or “RAMC records” drop marks on Q2(b).'],
       ],
       sig: ['**Worth 12 of the 16 Section A marks** (Q2a 8m + Q2b 4m) — pure exam technique!', 'Review exact real archives & 4-step recipe on **p. 115**.'],
@@ -3049,7 +3166,7 @@ export const MEDICINE_COLOUR_CONFIG = {
       ],
       stats: [['12 / 16', 'Section A source marks'], ['4 + 4', 'national + local types'], ['4 steps', 'Q2(b) follow-up recipe']],
       studio: [
-        ['1 · Sketch', 'pencil', '4 National + 4 Local T-Chart', 'Draw a T-chart sorting **War Diaries, Press, Govt, BMJ** vs **Diaries, Photos, CCS Logs, Stats**.', '**Check:** Pair both types'],
+        ['1 · Sketch', 'pencil', '4 National + 4 Local T-Chart', 'Draw a T-chart sorting **War Diaries, Press, Government, BMJ** vs **Diaries, Photos, CCS Logs, Statistics**.', '**Check:** Pair both types'],
         ['2 · Speak Aloud', 'speech', 'Say the 4-Step Q2(b)', 'Cover the page and run a **4-step Q2(b) answer** aloud for **gas masks** naming one real archive.', '**Include:** Detail → Q → Archive'],
         ['3 · Judge', 'scale', 'Fix a Bad Q2(a) Line', 'Rewrite *“This newspaper is biased so it is useless”* into **1 balanced utility sentence** noting purpose.', '**Check:** Shows morale msg'],
       ],
@@ -3065,7 +3182,7 @@ export const MEDICINE_COLOUR_CONFIG = {
     'KT 3': { main: '#1D4ED8', wash: '#EFF6FF', border: '#BFDBFE' },
     MIXED: { main: '#3F5230', wash: '#F4F6F0', border: '#C5CFB5' },
   },
-  quizDisplayBadges: ['MED & REN', '18TH–19TH C', 'MODERN', 'WF & MIXED'],
+  quizDisplayBadges: ['MEDIEVAL & RENAISSANCE', '18TH–19TH CENTURY', 'MODERN', 'WESTERN FRONT & MIXED'],
   quizDisplayTitles: [
     'Medieval & Renaissance Britain (c1250–c1700)',
     '18th–19th Century Britain (c1700–c1900)',
@@ -3073,14 +3190,14 @@ export const MEDICINE_COLOUR_CONFIG = {
     'Western Front (1914–18) & Synoptic Mixed',
   ],
   quizKeyLabels: [
-    'Sec 1 · Medieval & Renaissance (Q1–20)',
-    'Sec 2 · 18th–19th Century (Q21–40)',
-    'Sec 3 · Modern Britain (Q41–60)',
-    'Sec 4 · Western Front & Mixed (Q61–80)',
+    'Section 1 · Medieval & Renaissance (Q1–20)',
+    'Section 2 · 18th–19th Century (Q21–40)',
+    'Section 3 · Modern Britain (Q41–60)',
+    'Section 4 · Western Front & Mixed (Q61–80)',
   ],
-  quizKeySub: ['Medieval, Renaissance & 18th–19th C (40)', 'Modern, Western Front & Mixed (40)'],
+  quizKeySub: ['Medieval, Renaissance & 18th–19th Century (40)', 'Modern, Western Front & Mixed (40)'],
   quizKeyHeadings: [
-    'Answer Key: Medieval–Renaissance & 18th–19th C (Q1–40)',
+    'Answer Key: Medieval–Renaissance & 18th–19th Century (Q1–40)',
     'Answer Key: Modern Britain & Western Front (Q41–80)',
   ],
   buildQuizSections: () => [
@@ -3153,7 +3270,7 @@ export const MEDICINE_COLOUR_CONFIG = {
         { num: 48, q: 'Name Paul Ehrlich’s 1909 magic bullet and the illness it cured.', a: 'Salvarsan 606, curing syphilis', keywords: ['Salvarsan 606', 'syphilis'] },
         { num: 49, q: 'Which red dye discovered by Gerhard Domagk (1932) killed blood poisoning?', a: 'Prontosil (active drug: sulphonamide)', keywords: ['Prontosil', 'sulphonamide'] },
         { num: 50, q: 'Who identified ABO blood groups in 1901, unlocking safe transfusions?', a: 'Karl Landsteiner', keywords: ['Karl Landsteiner'] },
-        { num: 51, q: 'Which 1942 report urged Britain to fight the “Five Giants” incl. Disease?', a: 'The Beveridge Report (1942)', keywords: ['Beveridge Report', '1942'] },
+        { num: 51, q: 'Which 1942 report urged Britain to fight the “Five Giants” including Disease?', a: 'The Beveridge Report (1942)', keywords: ['Beveridge Report', '1942'] },
         { num: 52, q: 'Who launched the free NHS, and on what exact date?', a: 'Aneurin Bevan on 5 July 1948', keywords: ['Aneurin Bevan', '5 July 1948'] },
         { num: 53, q: 'Where and when did Alexander Fleming spot Penicillium mould?', a: 'St Mary’s Hospital, London, September 1928', keywords: ['St Mary’s', '1928'] },
         { num: 54, q: 'Why did penicillin remain unused as a drug for ten years after 1929?', a: 'Crude juice stayed weak; Fleming could not purify bulk', keywords: ['weak', 'purify'] },
@@ -3183,7 +3300,7 @@ export const MEDICINE_COLOUR_CONFIG = {
         { num: 71, q: 'Why did the army use smooth canal barges for severe head/chest wounds?', a: 'Avoided bumpy road jolting on ambulance journeys', keywords: ['Avoided bumpy', 'jolting'] },
         { num: 72, q: 'By how much did the Thomas splint cut broken-thigh death rates?', a: 'From 80% down to ~20%', keywords: ['80%', '20%'] },
         { num: 73, q: 'What did Carrel–Dakin rubber tubes drip inside deep jagged wounds?', a: 'Mild bleach wash (sodium hypochlorite) every 2 hours', keywords: ['sodium hypochlorite', 'bleach'] },
-        { num: 74, q: 'Which chemical stopped clotting (1915), and what fed cells for 4 weeks?', a: 'Sodium citrate (clotting) and glucose/sugar (4 wks)', keywords: ['Sodium citrate', 'glucose'] },
+        { num: 74, q: 'Which chemical stopped clotting (1915), and what fed cells for 4 weeks?', a: 'Sodium citrate (clotting) and glucose/sugar (4 weeks)', keywords: ['Sodium citrate', 'glucose'] },
         { num: 75, q: 'Where and when did Capt. Oswald Robertson run the first stored blood bank?', a: 'Battle of Cambrai, November 1917 (22 Type O units)', keywords: ['Cambrai', 'November 1917'] },
         { num: 76, q: 'Who ran Queen’s Hospital, Sidcup, pioneering tubed-pedicle facial grafts?', a: 'Sir Harold Gillies (1917, 5,000+ cases)', keywords: ['Harold Gillies', 'Sidcup'] },
         { num: 77, q: 'Which brain surgeon cut skull-wound deaths using magnets and local painkillers?', a: 'Harvey Cushing (~80% down to ~25%)', keywords: ['Harvey Cushing', 'magnets'] },
@@ -3208,8 +3325,8 @@ export const MEDICINE_COLOUR_CONFIG = {
     {
       group: 'Section B — Thematic Study: Medicine in Britain (36 marks + 4 SPaG · ~55 mins)',
       items: [
-        { q: 'Q3 · Sim.', ktNum: 1, stem: 'Explain one way in which ideas about the causes of disease in the period c1500–c1700 were similar to ideas about the causes of disease in the period c1250–c1500.', marks: '4m' },
-        { q: 'Q4 · Expl.', ktNum: 4, stem: 'Explain why there was rapid change in the treatment of disease in the period c1900–present.', bullets: ['magic bullets', 'the National Health Service (NHS)'], marks: '12m' },
+        { q: 'Q3 · Compare', ktNum: 1, stem: 'Explain one way in which ideas about the causes of disease in the period c1500–c1700 were similar to ideas about the causes of disease in the period c1250–c1500.', marks: '4m' },
+        { q: 'Q4 · Explain', ktNum: 4, stem: 'Explain why there was rapid change in the treatment of disease in the period c1900–present.', bullets: ['magic bullets', 'the National Health Service (NHS)'], marks: '12m' },
         { q: 'Q5 · Essay', ktNum: 3, stem: '‘The work of John Snow was the most important factor in improving public health in the period c1700–c1900.’ How far do you agree?', bullets: ['the Broad Street pump', 'the Public Health Act (1875)'], marks: '16+4 SPaG' },
         { q: 'OR Q6', ktNum: 4, stem: '‘Government action has been the main reason for improvements in the prevention of disease in Britain in the period c1900–present.’ How far do you agree?', bullets: ['mass vaccinations', 'the fight against lung cancer'], marks: '16+4 SPaG' },
       ],
@@ -3221,13 +3338,13 @@ export const MEDICINE_COLOUR_CONFIG = {
   examClockSub: '52 marks + 4 SPaG (Q5/Q6 only) · Section A first (25 mins) → Section B (55 mins)',
   examClockGridCols: '1.15fr 1.15fr 1.6fr 0.7fr',
   examClockBars: [
-    { w: '31%', bg: '#3F5230', txt: 'Sec A: Q1–2b · 25m' },
-    { w: '30%', bg: '#0F766E', txt: 'Sec B: Q3–4 · 24m' },
+    { w: '31%', bg: '#3F5230', txt: 'Section A: Q1–2b · 25m' },
+    { w: '30%', bg: '#0F766E', txt: 'Section B: Q3–4 · 24m' },
     { w: '33%', bg: '#1D4ED8', txt: 'Q5 OR Q6 Essay · 26m' },
     { w: '6%', bg: '#B45309', txt: '5m' },
   ],
   examClock: [
-    ['0–25 min', 'Sec A (16m)', 'Q1a+b (5m) · Q2a Utility (12m) · Q2b 4-step Archive (6–8m).'],
+    ['0–25 min', 'Section A (16m)', 'Q1a+b (5m) · Q2a Utility (12m) · Q2b 4-step Archive (6–8m).'],
     ['25–49 min', 'Q3 & Q4 (16m)', 'Q3 comparison (6m, both periods) · Q4 3-PEEL (18m).'],
     ['49–75 min', 'Q5 OR Q6 (20m)', 'Pick ONE only! Intro verdict, 3 aspects, weighed conclusion.'],
     ['75–80 min', 'SPaG Check', 'Check dates, terms & spelling on Q5/Q6 (+4 marks).'],
@@ -3291,7 +3408,7 @@ export const MEDICINE_COLOUR_CONFIG = {
             { tag: 'LIMITS', prompt: 'Why Slow Adoption?', cue: 'Missing capillaries (1661) & critics' },
           ],
           linkPrompt: 'Why did neither Vesalius nor Harvey save patients instantly?',
-          wordBank: ['Fabrica (1543)', '1-bone jaw', 'De Motu Cordis', 'Tourniquet', 'Malpighi (1661)', '50-yr delay'],
+          wordBank: ['Fabrica (1543)', '1-bone jaw', 'De Motu Cordis', 'Tourniquet', 'Malpighi (1661)', '50-year delay'],
         },
         { ktNum: 2, code: '2.5', dates: '1536–1665', title: 'Dissolution & Great Plague of London', checkPages: 'Check: pp. 16–17',
           stages: [
@@ -3305,7 +3422,7 @@ export const MEDICINE_COLOUR_CONFIG = {
       ],
     },
     {
-      pageNum: 112, ktBadge: 'PART 3 OF 5 · 18TH–19TH C. · c1700–c1900',
+      pageNum: 112, ktBadge: 'PART 3 OF 5 · 18TH–19TH CENTURY · c1700–c1900',
       heading: 'Fillable Visual Organiser: Industrial Revolution',
       range: 'Germ Theory, Jenner, Nightingale, Surgery & 1875 Act',
       accentKt: 3, hasExamClock: false,
@@ -3401,7 +3518,7 @@ export const MEDICINE_COLOUR_CONFIG = {
         { ktNum: 5, code: '5.5–5.6', dates: '1914–1918', title: 'Thomas Splint, X-Rays, Blood & Plastic Surgery', checkPages: 'Check: pp. 38–39',
           stages: [
             { tag: 'SEPSIS & LEG', prompt: 'Debridement & Splint', cue: 'Carrel–Dakin & thigh 80%→20%' },
-            { tag: 'X-RAYS/BLOOD', prompt: '6 Vans & Cambrai', cue: 'Citrate + glucose → 4 wks store' },
+            { tag: 'X-RAYS/BLOOD', prompt: '6 Vans & Cambrai', cue: 'Citrate + glucose → 4 weeks store' },
             { tag: 'SPECIALIST', prompt: 'Brain & Face Wards', cue: 'Cushing magnets; Gillies Sidcup' },
           ],
           linkPrompt: 'Name 1 pre-1914 advance that WW1 doctors adapted:',
@@ -3418,9 +3535,9 @@ export const MEDICINE_COLOUR_CONFIG = {
   amazonDescriptionHtml: `<p><b>Revise visually. Recall from memory. Lock in every fact for exam day.</b></p>
 <p>Designed in one seamless study flow inside a <b>118-page full-colour 8.5 &times; 11 in paperback (with bleed)</b>, this HistoryStep guide pairs modern colour-masthead visual revision pages with <b>100% Source Audio QRs</b>, a <b>90&deg;-rotated full-page Western Front &amp; Ypres Salient Atlas</b>, <b>7 bespoke visual comparison, archival &amp; flowchart guides</b>, <b>27 facing Active Recall spreads</b>, 80 quick-fire quiz questions with a compact 2-page Answer Key, a <b>5-page Fillable Visual Knowledge Organiser Timeline</b>, and a dedicated Western Front Q2(b) Archive &amp; 7 Factors cheat-sheet.</p>
 <ul>
-  <li><b>Part 1 &mdash; Visual Revision Guide + 7 Visual Focuses + Rotated Atlas (pp. 6–43):</b> <b>27 full-colour visual topic pages</b> (20 Thematic across Medieval, Renaissance, 18th–19th C. &amp; Modern Britain + 7 Western Front), <b>every visual source linked to a British Studio Audio QR</b>, <b>7 bespoke visual guides</b> (Four Humours Wheel, 1349 Tournai vs 1665 Plague Street Diptych, John Snow&rsquo;s Original 1854 Spot Map + Bazalgette Cutaway + 315 vs 37 Chart + 5-Step Public Health Flowchart, Liston 1846 &amp; St Bart&rsquo;s c.1895 + 3-Barrier Surgical Flowchart, Penicillin 4-Factor Chain, 775-Year Matrix &amp; 4-Stage Evacuation Blueprint), a <b>90&deg;-rotated full-page Western Front &amp; Ypres Atlas</b> (p. 33), 16 key laws &amp; 16 colour portraits.</li>
+  <li><b>Part 1 &mdash; Visual Revision Guide + 7 Visual Focuses + Rotated Atlas (pp. 6–43):</b> <b>27 full-colour visual topic pages</b> (20 Thematic across Medieval, Renaissance, 18th–19th Century &amp; Modern Britain + 7 Western Front), <b>every visual source linked to a British Studio Audio QR</b>, <b>7 bespoke visual guides</b> (Four Humours Wheel, 1349 Tournai vs 1665 Plague Street Diptych, John Snow&rsquo;s Original 1854 Spot Map + Bazalgette Cutaway + 315 vs 37 Chart + 5-Step Public Health Flowchart, Liston 1846 &amp; St Bart&rsquo;s c.1895 + 3-Barrier Surgical Flowchart, Penicillin 4-Factor Chain, 775-Year Matrix &amp; 4-Stage Evacuation Blueprint), a <b>90&deg;-rotated full-page Western Front &amp; Ypres Atlas</b> (p. 33), 16 key laws &amp; 16 colour portraits.</li>
   <li><b>Part 2 &mdash; 27 Facing Active Recall Spreads (pp. 44–97):</b> Every left-hand <b>1-Min Recall Key</b> sits directly opposite its matching right-hand <b>8.5&nbsp;mm Recall Sheet</b> (with 3-line Quick Exam-Link Recall and free British Studio Audio QRs). Cover the left page, recall written or aloud, then green-pen instantly.</li>
-  <li><b>Part 3 &mdash; 80 Quick-Fire Quiz Qs, Paper 1 Guide &amp; 5-Page Fillable Timeline (pp. 98–115):</b> 80 unique non-MCQ questions (Medieval–Renaissance, 18th–19th C., Modern &amp; Western Front/Mixed) with a compact 2-page Answer Key, Paper 1 quick-map, <b>8 fresh exercise-book practice stems</b>, a <b>5-page Fillable Visual Knowledge Organiser Timeline</b> with Word Banks &amp; 80-min Exam Clock, plus the Q2(b) Archive &amp; 7 Factors cheat-sheet.</li>
+  <li><b>Part 3 &mdash; 80 Quick-Fire Quiz Qs, Paper 1 Guide &amp; 5-Page Fillable Timeline (pp. 98–115):</b> 80 unique non-MCQ questions (Medieval–Renaissance, 18th–19th Century, Modern &amp; Western Front/Mixed) with a compact 2-page Answer Key, Paper 1 quick-map, <b>8 fresh exercise-book practice stems</b>, a <b>5-page Fillable Visual Knowledge Organiser Timeline</b> with Word Banks &amp; 80-min Exam Clock, plus the Q2(b) Archive &amp; 7 Factors cheat-sheet.</li>
 </ul>
 <p><b>Independent study guide aligned nominatively to Pearson Edexcel GCSE (9–1) History Paper 1, Option 11 (1HI0/11);</b> not endorsed by Pearson Education Ltd. <b>100% genuine archives &amp; commercially cleared assets (zero AI artwork, zero modern raster maps).</b></p>`,
 
