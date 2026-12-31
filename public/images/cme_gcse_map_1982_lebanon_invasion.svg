@@ -147,23 +147,21 @@
     </g>
     <text x="769" y="490" text-anchor="end" class="city-lbl">Damascus</text>
 
-    <!-- Clean Divided Beirut Inset (Upper-Left Open Sea) -->
-    <g id="beirut-zoom-inset" filter="url(#card-shadow)">
-      <rect x="20" y="88" width="248" height="172" rx="8" fill="#cbe8fb" stroke="#334155" stroke-width="1.5" />
-      <path d="M 84,260 L 84,210 C 80,188 74,168 80,150 C 88,134 122,132 162,138 C 194,142 228,134 268,122 L 268,260 Z" fill="#faf6ee" stroke="#0284c7" stroke-width="1.3" />
-      <path d="M 182,138 C 208,141 234,133 268,122 L 268,260 L 184,260 Z" fill="#f1ece1" />
-      <line x1="182" y1="138" x2="184" y2="260" stroke="#15803d" stroke-width="2" stroke-dasharray="4,3" />
-      <path d="M 74,148 C 108,124 164,130 174,156 C 176,182 164,200 82,200" fill="none" stroke="#dc2626" stroke-width="2.2" stroke-dasharray="5,3" />
-      <text x="128" y="162" text-anchor="middle" font-family="'Inter', Arial, sans-serif" font-size="10" font-weight="800" fill="#991b1b">WEST BEIRUT</text>
-      <text x="128" y="175" text-anchor="middle" font-family="'Inter', Arial, sans-serif" font-size="8.6" font-weight="700" fill="#475569">(PLO HQ)</text>
-      <text x="226" y="166" text-anchor="middle" font-family="'Inter', Arial, sans-serif" font-size="10" font-weight="800" fill="#334155">EAST BEIRUT</text>
-      <text x="226" y="179" text-anchor="middle" font-family="'Inter', Arial, sans-serif" font-size="8.6" font-weight="700" fill="#64748b">(Phalange)</text>
-      <polygon points="135,209 141,216 135,223 129,216" fill="#7c2d12" stroke="#ffffff" stroke-width="1.3" />
-      <text x="135" y="236" text-anchor="middle" font-family="'Inter', Arial, sans-serif" font-size="9.2" font-weight="800" fill="#7c2d12">Sabra &amp; Shatila</text>
-      <text x="135" y="248" text-anchor="middle" font-family="'Inter', Arial, sans-serif" font-size="8.2" font-weight="700" fill="#9a3412">Massacre (Sept 1982)</text>
-      <rect x="20" y="88" width="248" height="23" rx="8" fill="#0f172a" />
-      <rect x="20" y="102" width="248" height="9" fill="#0f172a" />
-      <text x="30" y="103" font-family="'Inter', Arial, sans-serif" font-size="9.5" font-weight="800" fill="#fbbf24" letter-spacing="0.9">INSET: DIVIDED BEIRUT (1982)</text>
+    <!-- Editorial Callout Card: Divided Beirut & Siege (replaces zoomed inset) -->
+    <g id="beirut-callout-card" filter="url(#card-shadow)">
+      <line x1="288" y1="168" x2="366" y2="269" stroke="#ffffff" stroke-width="3.8" stroke-linecap="round"/>
+      <line x1="288" y1="168" x2="366" y2="269" stroke="#b91c1c" stroke-width="1.8" stroke-dasharray="5 3" stroke-linecap="round"/>
+      <circle cx="366" cy="269" r="2.8" fill="#b91c1c" stroke="#ffffff" stroke-width="1.2"/>
+      <rect x="20" y="102" width="268" height="114" rx="7" fill="#ffffff" fill-opacity="0.97" stroke="#b91c1c" stroke-width="1.5"/>
+      <path d="M20,109 Q20,102 27,102 L281,102 Q288,102 288,109 L288,125 L20,125 Z" fill="#991b1b"/>
+      <text x="31" y="117.5" font-family="'Inter', Arial, sans-serif" font-size="9.5" font-weight="800" fill="#ffffff" letter-spacing="0.6">DIVIDED BEIRUT &amp; SIEGE (1982)</text>
+      <text x="31" y="144" font-family="'Inter', Arial, sans-serif" font-size="9.8" font-weight="700" fill="#1e293b">• West Beirut (PLO HQ):</text>
+      <text x="39" y="157.5" font-family="'Inter', Arial, sans-serif" font-size="9.4" font-weight="500" fill="#475569">10-week IDF siege cut water &amp; power (Jun–Aug).</text>
+      <text x="31" y="174" font-family="'Inter', Arial, sans-serif" font-size="9.8" font-weight="700" fill="#1e293b">• East Beirut:</text>
+      <text x="99" y="174" font-family="'Inter', Arial, sans-serif" font-size="9.4" font-weight="500" fill="#475569">Christian Phalange zone.</text>
+      <text x="31" y="190.5" font-family="'Inter', Arial, sans-serif" font-size="9.5" font-weight="700" fill="#7c2d12">• Sept 1982:</text>
+      <text x="90" y="190.5" font-family="'Inter', Arial, sans-serif" font-size="9.2" font-weight="600" fill="#9a3412">Phalange killed civilians at Sabra &amp;</text>
+      <text x="39" y="202" font-family="'Inter', Arial, sans-serif" font-size="9.2" font-weight="500" fill="#9a3412">Shatila camps inside IDF-ringed Beirut.</text>
     </g>
 
     <g id="atlas-north-scale" filter="url(#card-shadow)">

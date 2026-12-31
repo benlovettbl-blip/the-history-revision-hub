@@ -40,6 +40,7 @@
 | Compile 1-Min Revision Pack PDF | `node scripts/generate_rapid_revision_pack.mjs --unit=<unit_id>` |
 | Compile Duplex A5 Revision Cards PDF | `node scripts/generate_rapid_revision_cards.mjs --unit=<unit_id>` |
 | Compile KDP A4 Paperback (GCSE 1-Min Book) | `node scripts/generate_kdp_rapid_revision_book.mjs` *(AQA site books: `generate_kdp_aqa_site_book.mjs`)* |
+| Compile KDP 80p Full-Colour Visual Revision & Active Recall Book (v6 Locked Master) | `node scripts/generate_kdp_colour_revision_blurt_book.mjs --unit=<unit_id>` |
 | Compile Wide Kindle EPUB3 & A+ Packs | `node scripts/generate_kdp_ebook.mjs` & `node scripts/generate_kdp_ebook_aplus_pack.mjs` |
 | KDP Exam Authenticity & Commercial Rights Gates | `node scripts/audit_kdp_exam_authenticity.cjs --all` & `node scripts/audit_kdp_commercial_rights.cjs --scan-all-kdp` |
 | YouTube Analytics & Scheduled Uploads | `node scripts/upload_youtube_api.mjs --analytics` *(always `--dry-run` before upload)* |

@@ -226,7 +226,7 @@
     </g>
 
     <!-- East Jerusalem: compact 2-line inside central Israel well east of coast & below Pin 3's left-extending pill even at 340px H! -->
-    <text x="566.3" y="378.0" text-anchor="end" class="sans halo" font-size="10.8" font-weight="800" fill="#9a3412">East Jerusalem</text>
+    <text x="556.0" y="388.0" text-anchor="end" class="sans halo" font-size="10.5" font-weight="800" fill="#9a3412">East Jerusalem</text>
 
     <!-- Sharm el-Sheikh: lifted UP onto southern Sinai tip (y~850) so Pin 1 (align:left at y~892) has 100% open Red Sea even at 340px H! -->
     <circle cx="454.5" cy="908.7" r="3.4" fill="#0f172a" stroke="#ffffff" stroke-width="1.4"/>
