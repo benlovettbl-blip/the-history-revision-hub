@@ -291,7 +291,7 @@ export function renderSchoolsShowcase(options = {}) {
 
   const freeTools = [
     {
-      title: 'Courses, Flipbooks & Lesson Sheets',
+      title: 'Lessons & Flipbooks',
       count: `${totalCourses} courses`,
       icon: 'fa-book-open',
       desc: `${VERIFIED_STATS.lessons.toLocaleString()} KS1–IGCSE lessons with British narration, 2-page on-screen Digital Flipbooks, free single-lesson printable sheets, and 1-click Teacher Mode.`,
@@ -300,8 +300,8 @@ export function renderSchoolsShowcase(options = {}) {
     },
     {
       id: 'schools-revision-trio',
-      title: '1-Min Hide & Blurt Audio',
-      count: `${VERIFIED_STATS.trioUnits}/${VERIFIED_STATS.trioUnits} GCSE & IGCSE`,
+      title: '1-Min Hide & Blurt',
+      count: `${VERIFIED_STATS.trioUnits} units`,
       icon: 'fa-headphones',
       desc: `${VERIFIED_STATS.trioCards} sixty-second British audio recall cards across Edexcel, AQA, OCR, Cambridge 0470 & Edexcel 4HI1.`,
       href: '/weimar-nazi-germany/?recap=lesson_1_1',
@@ -365,7 +365,7 @@ export function renderSchoolsShowcase(options = {}) {
 
   const heroEyebrow = isIntlActive
     ? '100% Free • Cambridge 0470/0977 & Edexcel 4HI1 • Zero Student Logins'
-    : '100% Free • Built by a UK History Teacher • Zero Student Logins';
+    : '100% Free • Built by a UK Teacher • Zero Student Logins';
 
   const heroTitle = isIntlActive
     ? 'Free International GCSE History — built for global classrooms &amp; EAL learners'
