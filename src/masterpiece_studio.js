@@ -142,6 +142,14 @@ const MASTERPIECE_TOUR_IDS = {
   promontory_golden_spike_1869: 'masterpiece_promontory_golden_spike_1869',
   ford_assembly_line_1913: 'masterpiece_ford_assembly_line_1913',
   petrograd_womens_day_1917: 'masterpiece_petrograd_womens_day_1917',
+  granada_surrender_1492: 'masterpiece_granada_surrender_1492',
+  nixon_mao_1972: 'masterpiece_nixon_mao_1972',
+  cnut_emma_liber_vitae_1031: 'masterpiece_cnut_emma_liber_vitae_1031',
+  luttrell_feast_1335: 'masterpiece_luttrell_feast_1335',
+  hogarth_noon_1738: 'masterpiece_hogarth_noon_1738',
+  kings_bench_court_1460: 'masterpiece_kings_bench_court_1460',
+  visored_bascinet_1425: 'masterpiece_visored_bascinet_1425',
+  wooden_rocking_horse_1937: 'masterpiece_wooden_rocking_horse_1937',
 };
 
 // Razor-sharp 1-line teen intrigue hooks + Key Stage mapping (zero museum-placard bloat)
@@ -553,6 +561,46 @@ const GALLERY_CURATION_META = {
     stage: 'GCSE',
     kind: 'photography',
     hook: 'Headscarved workers stop a tram — and armed Tsarist soldiers stand quietly beside them.',
+  },
+  granada_surrender_1492: {
+    stage: 'GCSE',
+    kind: 'painting',
+    hook: 'Boabdil hands over the brass keys to Granada as two rival worlds meet before the red towers.',
+  },
+  nixon_mao_1972: {
+    stage: 'GCSE',
+    kind: 'photography',
+    hook: 'One handshake inside a Beijing study rewrites the Cold War balance across the globe.',
+  },
+  cnut_emma_liber_vitae_1031: {
+    stage: 'KS3',
+    kind: 'painting',
+    hook: 'A Danish king and Norman queen lay a golden cross on Winchester’s altar — watched from above.',
+  },
+  luttrell_feast_1335: {
+    stage: 'KS3',
+    kind: 'painting',
+    hook: 'Silver goblets, carved swans, and watchful dogs frame a fourteenth-century lord’s feast.',
+  },
+  hogarth_noon_1738: {
+    stage: 'GCSE',
+    kind: 'cartoon',
+    hook: 'French Huguenot refugees step out in silk beside a rowdy London alley overflowing with pie.',
+  },
+  kings_bench_court_1460: {
+    stage: 'KS2',
+    kind: 'painting',
+    hook: 'Red-robed judges, whispering clerks, and shackled prisoners crowd England’s highest court.',
+  },
+  visored_bascinet_1425: {
+    stage: 'KS2',
+    kind: 'artefact',
+    hook: 'A hinged iron snout with breathing holes built to turn away arrows and keep a knight alive.',
+  },
+  wooden_rocking_horse_1937: {
+    stage: 'KS2',
+    kind: 'artefact',
+    hook: 'Carved pine, leather saddle, and swinging iron brackets — playtime long before batteries existed.',
   },
 };
 
@@ -5298,6 +5346,11 @@ const HOMEPAGE_SPOTLIGHT_POOL_KS2 = [
   'ward_declaration_of_rights_1689',
   'family_of_henry_viii_c1545',
   'trumbull_declaration_independence',
+  'kings_bench_court_1460',
+  'visored_bascinet_1425',
+  'wooden_rocking_horse_1937',
+  'cnut_emma_liber_vitae_1031',
+  'luttrell_feast_1335',
   'van_eyck_arnolfini',
   'cranach_martin_luther_1529',
   'velazquez_meninas',

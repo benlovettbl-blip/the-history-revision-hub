@@ -697,7 +697,7 @@ export function prepareUnitPrologueAndSourceJobs(unitId, { forceAudio = false } 
 
       (lesson.sources || []).forEach((src, sIdx) => {
         if (!src || src.perspective_pair) return;
-        const rawSrcText = String(src.text || src.content || src.extract || src.quote || '').trim();
+        const rawSrcText = String(src.audio_script || src.text || src.content || src.extract || src.quote || '').trim();
         const plainCheck = rawSrcText.replace(/<[^>]+>/g, '').trim();
         if (plainCheck.length <= 15) return;
 

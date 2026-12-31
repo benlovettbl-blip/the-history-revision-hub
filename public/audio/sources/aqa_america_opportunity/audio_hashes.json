@@ -182,6 +182,90 @@
       "voiceKey": "female_historian",
       "badge": "Betty Friedan Describes \"The Pro…",
       "updatedAt": "2026-12-05T12:27:10.100Z"
+    },
+    "aqa_america_opportunity_l02_interp_a": {
+      "hash": "bcbc41c894e863f9",
+      "bytes": 85005,
+      "voiceKey": "aw_homestead_woman",
+      "badge": "Period US Voice · Interp A",
+      "updatedAt": "2026-12-31T01:26:47.087Z"
+    },
+    "aqa_america_opportunity_l04_interp_a": {
+      "hash": "261eacc6b92065db",
+      "bytes": 96525,
+      "voiceKey": "aw_frontier_editor",
+      "badge": "Period US Voice · Interp A",
+      "updatedAt": "2026-12-31T01:26:49.129Z"
+    },
+    "aqa_america_opportunity_l05_interp_a": {
+      "hash": "9c89464d5fd59b7f",
+      "bytes": 103341,
+      "voiceKey": "aw_frontier_editor",
+      "badge": "Period US Voice · Interp A",
+      "updatedAt": "2026-12-31T01:26:49.539Z"
+    },
+    "aqa_america_opportunity_l07_interp_a": {
+      "hash": "6a05ab7406347a79",
+      "bytes": 93645,
+      "voiceKey": "aw_frontier_editor",
+      "badge": "Period US Voice · Interp A",
+      "updatedAt": "2026-12-31T01:26:49.924Z"
+    },
+    "aqa_america_opportunity_l10_interp_a": {
+      "hash": "2cf48f50e53cd139",
+      "bytes": 111789,
+      "voiceKey": "aw_frontier_editor",
+      "badge": "Period US Voice · Interp A",
+      "updatedAt": "2026-12-31T01:26:50.353Z"
+    },
+    "aqa_america_opportunity_l12_interp_a": {
+      "hash": "6bb815b40c500374",
+      "bytes": 94221,
+      "voiceKey": "aw_frontier_editor",
+      "badge": "Period US Voice · Interp A",
+      "updatedAt": "2026-12-31T01:26:50.757Z"
+    },
+    "aqa_america_opportunity_l02_interp_b": {
+      "hash": "977bf1a447f77b85",
+      "bytes": 87885,
+      "voiceKey": "female_historian",
+      "badge": "British Historian · Interp B",
+      "updatedAt": "2026-12-31T01:27:08.946Z"
+    },
+    "aqa_america_opportunity_l04_interp_b": {
+      "hash": "cdb3dc5f45edbf72",
+      "bytes": 94029,
+      "voiceKey": "female_historian",
+      "badge": "British Historian · Interp B",
+      "updatedAt": "2026-12-31T01:27:09.234Z"
+    },
+    "aqa_america_opportunity_l05_interp_b": {
+      "hash": "9798e44141c89d00",
+      "bytes": 86637,
+      "voiceKey": "female_historian",
+      "badge": "British Historian · Interp B",
+      "updatedAt": "2026-12-31T01:27:09.497Z"
+    },
+    "aqa_america_opportunity_l07_interp_b": {
+      "hash": "4a5f9efdd61d0143",
+      "bytes": 101133,
+      "voiceKey": "female_historian",
+      "badge": "British Historian · Interp B",
+      "updatedAt": "2026-12-31T01:27:09.847Z"
+    },
+    "aqa_america_opportunity_l10_interp_b": {
+      "hash": "1e546e5076f6b429",
+      "bytes": 91053,
+      "voiceKey": "female_historian",
+      "badge": "British Historian · Interp B",
+      "updatedAt": "2026-12-31T01:27:10.232Z"
+    },
+    "aqa_america_opportunity_l12_interp_b": {
+      "hash": "b3332a78aa1f89aa",
+      "bytes": 102861,
+      "voiceKey": "female_historian",
+      "badge": "British Historian · Interp B",
+      "updatedAt": "2026-12-31T01:27:10.617Z"
     }
   }
 }

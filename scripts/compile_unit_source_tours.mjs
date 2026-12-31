@@ -53,6 +53,16 @@ const ROOT = path.resolve(__dirname, '..');
 const AUDIO_DIR = path.join(ROOT, 'public', 'audio', 'source_tours');
 const HASH_CACHE_DIR = path.join(ROOT, 'data', 'source_tours_hashes');
 const UNIT_BEAT_CACHE_DIR = path.join(ROOT, 'data', 'source_tours_hashes', 'unit_beat_wavs');
+const R2_MANIFEST_PATH = path.join(ROOT, 'data', 'r2_audio_sync_manifest.json');
+const R2_AUDIO_FILES = (() => {
+  try {
+    if (!fs.existsSync(R2_MANIFEST_PATH)) return {};
+    const parsed = JSON.parse(fs.readFileSync(R2_MANIFEST_PATH, 'utf8'));
+    return parsed.files || parsed || {};
+  } catch {
+    return {};
+  }
+})();
 const FORCE_BATCH = process.argv.includes('--batch');
 const MULTI_BREATH_SEC = 0.18;
 const MULTI_FINAL_LINGER_SEC = 1.2;
@@ -426,7 +436,10 @@ async function compileSingleUnit(unitId, apiKey, voiceIdMap, onlySet = null, dry
       .slice(0, 16);
 
     nextHashes[tour.id] = hash;
-    const isCached = prevHashes[tour.id] === hash && fs.existsSync(outMp3Path) && fs.statSync(outMp3Path).size > 8000;
+    const r2Key = `audio/source_tours/${tour.id}.mp3`;
+    const inR2 = Boolean(R2_AUDIO_FILES[r2Key] || R2_AUDIO_FILES[`public/${r2Key}`]);
+    const onDisk = fs.existsSync(outMp3Path) && fs.statSync(outMp3Path).size > 8000;
+    const isCached = prevHashes[tour.id] === hash && (onDisk || inR2);
     const fullPlainText = tour.beats.map((b) => String(b.text || b.subtitle || '')).join(' ');
     for (const pat of EVERGREEN_MUTABLE_PATTERNS) {
       if (pat.test(fullPlainText)) {
@@ -492,7 +505,14 @@ async function finalizeCompiledUnit(plan, multiBeatDursMap) {
 
   for (const tour of toursList) {
     const outMp3Path = path.join(AUDIO_DIR, `${tour.id}.mp3`);
-    const dur = getMediaDurationSec(outMp3Path);
+    const onDisk = fs.existsSync(outMp3Path) && fs.statSync(outMp3Path).size > 8000;
+    const dur = onDisk
+      ? getMediaDurationSec(outMp3Path)
+      : Number(prevExistingTours[tour.id]?.durationSec || 0);
+    if (!onDisk && prevExistingTours[tour.id]) {
+      outTours[tour.id] = { ...prevExistingTours[tour.id], audioHash: nextHashes[tour.id] };
+      continue;
+    }
     const multi = isMultiVoiceTour(tour);
     let computedBeats;
     if (multi && multiBeatDursMap.has(tour.id)) {

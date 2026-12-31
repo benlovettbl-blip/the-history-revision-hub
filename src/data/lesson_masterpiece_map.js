@@ -78,6 +78,19 @@ export const UNIT_SHORT_LABELS = {
   aqa_norman_england: 'AQA Norman England',
   igcse_edexcel_medicine: 'Edexcel 4HI1 Medicine',
   igcse_edexcel_cold_war: 'Edexcel 4HI1 Cold War',
+  spain_new_world: 'Edexcel Spain & New World',
+  maos_china: 'Edexcel Mao’s China',
+  pre_1066_britain: 'KS3 Before 1066',
+  medieval_lives_and_wars: 'KS3 Medieval Lives & Wars',
+  ks2_crime_and_punishment: 'KS2 Crime & Punishment',
+  ks1_castles_and_monarchs: 'KS1 Castles & Monarchs',
+  ks1_toys_homes_seaside: 'KS1 Toys, Homes & Seaside',
+  cie_20c_core: 'CIE 0470 20th Century',
+  cie_germany: 'CIE 0470 Germany',
+  cie_ww1: 'CIE 0470 WWI',
+  igcse_edexcel_germany: 'Edexcel 4HI1 Germany',
+  igcse_edexcel_ussr: 'Edexcel 4HI1 USSR',
+  igcse_edexcel_ww1: 'Edexcel 4HI1 WWI',
 };
 
 export const LESSON_MASTERPIECE_MAP = {
@@ -482,11 +495,151 @@ export const LESSON_MASTERPIECE_MAP = {
     },
   },
   aqa_migration_empires: {
+    lesson_8: {
+      id: 'hogarth_noon_1738',
+      kind: 'cartoon',
+      shortTitle: 'Hogarth’s Noon (1738)',
+      duration: '1:08',
+    },
     lesson_11: {
       id: 'sambourne_rhodes_colossus_1892',
       kind: 'cartoon',
       shortTitle: 'The Rhodes Colossus',
       duration: '1:16',
+    },
+  },
+  spain_new_world: {
+    lesson_1: {
+      id: 'granada_surrender_1492',
+      shortTitle: 'Surrender of Granada (1492)',
+      duration: '1:14',
+    },
+  },
+  maos_china: {
+    lesson_12: {
+      id: 'nixon_mao_1972',
+      shortTitle: 'Nixon Meets Mao (1972)',
+      duration: '1:10',
+    },
+  },
+  pre_1066_britain: {
+    l4_vikings_cnut_dark_ages_myth: {
+      id: 'cnut_emma_liber_vitae_1031',
+      shortTitle: 'Cnut & Emma (1031)',
+      duration: '1:06',
+    },
+  },
+  medieval_lives_and_wars: {
+    l1_parish_faith_calendars: {
+      id: 'luttrell_feast_1335',
+      shortTitle: 'The Luttrell Feast (c.1335)',
+      duration: '1:03',
+    },
+  },
+  ks2_crime_and_punishment: {
+    lesson_3: {
+      id: 'kings_bench_court_1460',
+      shortTitle: 'Court of King’s Bench (c.1460)',
+      duration: '1:05',
+    },
+  },
+  ks1_castles_and_monarchs: {
+    cm_l03: {
+      id: 'visored_bascinet_1425',
+      kind: 'artefact',
+      shortTitle: 'Knight’s Visored Helmet',
+      duration: '0:46',
+    },
+  },
+  ks1_toys_homes_seaside: {
+    th_l02: {
+      id: 'wooden_rocking_horse_1937',
+      kind: 'artefact',
+      shortTitle: 'Wooden Rocking Horse',
+      duration: '0:55',
+    },
+  },
+  cie_20c_core: {
+    lesson_1: {
+      id: 'orpen_signing_treaty_versailles_1919',
+      shortTitle: 'Treaty of Versailles',
+      duration: '1:49',
+    },
+    lesson_3: {
+      id: 'raven_hill_gap_in_the_bridge_1919',
+      kind: 'cartoon',
+      shortTitle: 'The Gap in the Bridge',
+      duration: '1:05',
+    },
+    lesson_8: {
+      id: 'parallel_cw_1948_berlin_blockade',
+      kind: 'parallel_witness',
+      shortTitle: '1948–49: Airlift & Currency',
+      duration: '2:04',
+    },
+    lesson_11: {
+      id: 'parallel_cw_1961_berlin_wall',
+      kind: 'parallel_witness',
+      shortTitle: '1961: Sealing the Gate',
+      duration: '2:00',
+    },
+  },
+  cie_germany: {
+    lesson_2: {
+      id: 'orpen_signing_treaty_versailles_1919',
+      shortTitle: 'Treaty of Versailles',
+      duration: '1:49',
+    },
+    lesson_5: {
+      id: 'partridge_temporary_triangle_1933',
+      kind: 'cartoon',
+      shortTitle: 'The Temporary Triangle',
+      duration: '1:10',
+    },
+  },
+  cie_ww1: {
+    lesson_2: {
+      id: 'sargent_gassed',
+      shortTitle: 'Gassed',
+      duration: '1:44',
+    },
+    lesson_9: {
+      id: 'leete_kitchener_wants_you_1914',
+      shortTitle: 'Kitchener Wants You',
+      duration: '1:54',
+    },
+  },
+  igcse_edexcel_germany: {
+    lesson_2: {
+      id: 'orpen_signing_treaty_versailles_1919',
+      shortTitle: 'Treaty of Versailles',
+      duration: '1:49',
+    },
+    lesson_5: {
+      id: 'partridge_temporary_triangle_1933',
+      kind: 'cartoon',
+      shortTitle: 'The Temporary Triangle',
+      duration: '1:10',
+    },
+  },
+  igcse_edexcel_ussr: {
+    lesson_1: {
+      id: 'petrograd_womens_day_1917',
+      shortTitle: 'Petrograd, Feb 1917',
+      duration: '1:24',
+    },
+  },
+  igcse_edexcel_ww1: {
+    lesson_4: {
+      id: 'harding_threatening_situation_1914',
+      kind: 'cartoon',
+      shortTitle: 'A Threatening Situation',
+      duration: '1:15',
+    },
+    lesson_6: {
+      id: 'sargent_gassed',
+      shortTitle: 'Gassed',
+      duration: '1:44',
     },
   },
   ocr_persian_empire: {
@@ -1826,6 +1979,62 @@ export const MASTERPIECE_IMAGE_INDEX = {
     duration: '1:24',
     kind: 'photography',
     ks2Safe: false,
+  },
+  l01_banner_granada_1492: {
+    id: 'granada_surrender_1492',
+    shortTitle: 'Surrender of Granada (1492)',
+    duration: '1:14',
+    kind: 'painting',
+    ks2Safe: false,
+  },
+  l12_b3_nixon_mao_1972: {
+    id: 'nixon_mao_1972',
+    shortTitle: 'Nixon Meets Mao (1972)',
+    duration: '1:10',
+    kind: 'photography',
+    ks2Safe: false,
+  },
+  pre1066_l4_cnut_emma_liber_vitae: {
+    id: 'cnut_emma_liber_vitae_1031',
+    shortTitle: 'Cnut & Emma (1031)',
+    duration: '1:06',
+    kind: 'painting',
+    ks2Safe: true,
+  },
+  mlw_l1_plate_feast_luttrell: {
+    id: 'luttrell_feast_1335',
+    shortTitle: 'The Luttrell Feast (c.1335)',
+    duration: '1:03',
+    kind: 'painting',
+    ks2Safe: true,
+  },
+  l08_s2_hogarth_noon_huguenots: {
+    id: 'hogarth_noon_1738',
+    shortTitle: 'Hogarth’s Noon (1738)',
+    duration: '1:08',
+    kind: 'cartoon',
+    ks2Safe: false,
+  },
+  whaddon_folio_kings_bench_court: {
+    id: 'kings_bench_court_1460',
+    shortTitle: 'Court of King’s Bench (c.1460)',
+    duration: '1:05',
+    kind: 'painting',
+    ks2Safe: true,
+  },
+  visored_bascinet_helmet_1425: {
+    id: 'visored_bascinet_1425',
+    shortTitle: 'Knight’s Visored Helmet',
+    duration: '0:46',
+    kind: 'artefact',
+    ks2Safe: true,
+  },
+  wooden_rocking_horse: {
+    id: 'wooden_rocking_horse_1937',
+    shortTitle: 'Wooden Rocking Horse',
+    duration: '0:55',
+    kind: 'artefact',
+    ks2Safe: true,
   },
 };
 

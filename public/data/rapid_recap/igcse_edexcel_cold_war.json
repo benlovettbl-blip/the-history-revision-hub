@@ -7,7 +7,7 @@
   ],
   "voiceLabel": "2-Voice Studio British — Zero Music",
   "lessonCount": 12,
-  "totalDurationSec": 846.4,
+  "totalDurationSec": 846.2,
   "lessons": [
     {
       "id": "lesson_1",
@@ -2053,8 +2053,8 @@
       "lensLabel": "3 SHIFTS + VERDICT",
       "hookQuestion": "How Much Did Détente Change by 1972?",
       "audioPath": "/audio/rapid_recap/igcse_edexcel_cold_war/rapid_map_lesson_12.mp3",
-      "totalAudioDuration": 72.84,
-      "avgWpm": 124.4,
+      "totalAudioDuration": 72.6,
+      "avgWpm": 124.8,
       "nodes": [
         {
           "tag": "1969–1972",
@@ -2188,41 +2188,41 @@
         {
           "stageIdx": 3,
           "start": 27.38,
-          "dur": 11.356,
-          "voiceEnd": 10.551,
-          "spoken": "Third, cracks remained: MIRV warheads stayed uncapped, American Vietnam bombing went on through 1972, and Soviet police still jailed dissidents like Solzhenitsyn."
+          "dur": 11.114,
+          "voiceEnd": 10.313,
+          "spoken": "Third, cracks remained, MIRV warheads stayed uncapped, American Vietnam bombing went on through 1972, and Soviet police still jailed dissidents like Solzhenitsyn."
         },
         {
           "stageIdx": 4,
-          "start": 38.736,
+          "start": 38.494,
           "dur": 5.692,
           "voiceEnd": 5.308,
           "spoken": "Verdict: SALT 1 capped launchers first time. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 44.428,
+          "start": 44.186,
           "dur": 5.54,
           "voiceEnd": 5.16,
           "spoken": "On point one, Ostpolitik and Nixon's visit to China reshaped Cold War diplomacy swiftly."
         },
         {
           "stageIdx": 6,
-          "start": 49.968,
+          "start": 49.726,
           "dur": 6.85,
           "voiceEnd": 6.47,
           "spoken": "Most decisively, point two, SALT 1 placed the first real limits on strategic missiles."
         },
         {
           "stageIdx": 7,
-          "start": 56.818,
+          "start": 56.576,
           "dur": 6.67,
           "voiceEnd": 6.17,
           "spoken": "On point three, uncapped warheads and Vietnam proved deep rivalry still burned beneath smiles."
         },
         {
           "stageIdx": 8,
-          "start": 63.488,
+          "start": 63.246,
           "dur": 9.35,
           "voiceEnd": 8.6,
           "spoken": "Or argue: Uncapped MIRVs, ongoing Vietnam bombing, and crushed Soviet dissent showed détente only paused danger without ending deep rivalry."

@@ -7,7 +7,7 @@
   ],
   "voiceLabel": "2-Voice Studio British — Zero Music",
   "lessonCount": 12,
-  "totalDurationSec": 837.5,
+  "totalDurationSec": 838.3,
   "lessons": [
     {
       "id": "lesson_1",
@@ -18,7 +18,7 @@
       "lensLabel": "3 CAUSES + VERDICT",
       "hookQuestion": "Why Was Tsarist Russia So Hard to Rule in 1905?",
       "audioPath": "/audio/rapid_recap/cie_russia/rapid_map_lesson_1.mp3",
-      "totalAudioDuration": 70.52,
+      "totalAudioDuration": 70.53,
       "avgWpm": 134.4,
       "nodes": [
         {
@@ -153,41 +153,41 @@
         {
           "stageIdx": 3,
           "start": 26.89,
-          "dur": 11.584,
-          "voiceEnd": 10.781,
-          "spoken": "Third, opposition groups divided: Liberals sought a vote, Social Revolutionaries (SRs) backed peasants, and Marxists split in 1903 into rival Mensheviks and Bolsheviks."
+          "dur": 11.594,
+          "voiceEnd": 10.785,
+          "spoken": "Third, opposition groups divided, Liberals sought a vote, Social Revolutionaries (SRs) backed peasants, and Marxists split in 1903 into rival Mensheviks and Bolsheviks."
         },
         {
           "stageIdx": 4,
-          "start": 38.474,
+          "start": 38.484,
           "dur": 4.74,
           "voiceEnd": 4.36,
           "spoken": "Verdict: Autocracy trapped a growing empire. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 43.214,
+          "start": 43.224,
           "dur": 7.06,
           "voiceEnd": 6.68,
           "spoken": "Most decisively, point one, autocracy built fear while leaving a vast empire fragile and weakly governed."
         },
         {
           "stageIdx": 6,
-          "start": 50.274,
+          "start": 50.284,
           "dur": 5.53,
           "voiceEnd": 5.161,
           "spoken": "On point two, deep hardship united very different classes in growing anger against the state."
         },
         {
           "stageIdx": 7,
-          "start": 55.804,
+          "start": 55.814,
           "dur": 6.7,
           "voiceEnd": 6.2,
           "spoken": "On point three, rival groups spread radical ideas, yet remained deeply divided and hunted underground."
         },
         {
           "stageIdx": 8,
-          "start": 62.504,
+          "start": 62.514,
           "dur": 8.02,
           "voiceEnd": 7.27,
           "spoken": "Or argue: Even a wiser Tsar would struggle to govern impoverished peasants, angry factory towns, and diverse minorities at once."
@@ -573,8 +573,8 @@
       "lensLabel": "3 CAUSES + VERDICT",
       "hookQuestion": "Why Did Provisional Rule Fail So Fast in 1917?",
       "audioPath": "/audio/rapid_recap/cie_russia/rapid_map_lesson_4.mp3",
-      "totalAudioDuration": 64.54,
-      "avgWpm": 145,
+      "totalAudioDuration": 65.36,
+      "avgWpm": 143.2,
       "nodes": [
         {
           "tag": "DUAL POWER",
@@ -701,48 +701,48 @@
         {
           "stageIdx": 2,
           "start": 14.35,
-          "dur": 9.76,
-          "voiceEnd": 9.34,
-          "spoken": "Second, returning in a sealed train, Lenin's April Theses demanded All Power to the Soviets and offered starving Russia simple hope: Peace, Bread, Land."
+          "dur": 10.58,
+          "voiceEnd": 10.16,
+          "spoken": "Second, returning in a sealed train, Lenin's April Theses demanded All Power to the Soviets and offered starving Russia simple hope, Peace, Bread, Land."
         },
         {
           "stageIdx": 3,
-          "start": 24.11,
+          "start": 24.93,
           "dur": 9.48,
           "voiceEnd": 8.68,
           "spoken": "Third, after the July Days setback nearly broke them, the August Kornilov Affair triggered surging Bolshevik arming of Red Guards to save Petrograd's Soviets."
         },
         {
           "stageIdx": 4,
-          "start": 33.59,
+          "start": 34.41,
           "dur": 4.74,
           "voiceEnd": 4.36,
           "spoken": "Verdict: Kornilov made Bolsheviks unstoppable. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 38.33,
+          "start": 39.15,
           "dur": 5.198,
           "voiceEnd": 4.828,
           "spoken": "On point one, Dual Power left ministers weak and hated for continuing the war."
         },
         {
           "stageIdx": 6,
-          "start": 43.528,
+          "start": 44.348,
           "dur": 5.54,
           "voiceEnd": 5.16,
           "spoken": "On point two, Lenin's sharp slogans promised exactly what exhausted soldiers and workers craved."
         },
         {
           "stageIdx": 7,
-          "start": 49.068,
+          "start": 49.888,
           "dur": 7.22,
           "voiceEnd": 6.72,
           "spoken": "Most decisively, point three, the Kornilov Affair handed rifles and Soviet majorities straight to Bolsheviks."
         },
         {
           "stageIdx": 8,
-          "start": 56.288,
+          "start": 57.108,
           "dur": 8.25,
           "voiceEnd": 7.5,
           "spoken": "Or argue: Without Dual Power weaknesses and Lenin's Peace, Bread, Land slogans, armed workers would not have backed a Bolshevik takeover."

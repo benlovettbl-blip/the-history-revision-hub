@@ -15693,6 +15693,782 @@
           "subtitle": "Later posters turned nineteen seventeen into a neat story of heroic leaders. This blurred winter photograph remembers the truth: it began with tired women in headscarves demanding bread."
         }
       ]
+    },
+    "masterpiece_granada_surrender_1492": {
+      "mode": "source_tour",
+      "voice": "Two-Voice Studio Dialogue",
+      "ctaLabel": "Listen (1:14)",
+      "matchSourceIds": [
+        "masterpiece_granada_surrender_1492"
+      ],
+      "matchImageSubstrings": [],
+      "title": "The Surrender of Granada (1492)",
+      "eyebrow": "History Painting · Francisco Pradilla, 1882",
+      "image": "/images/spain_new_world/l01_banner_granada_1492.jpg",
+      "audio": "/audio/source_tours/masterpiece_granada_surrender_1492_v7.mp3",
+      "credit": "Francisco Pradilla y Ortiz, La Rendición de Granada (1882) · Public Domain",
+      "durationSec": 74.2,
+      "archivalPrompt": null,
+      "visualDare": {
+        "prompt": "Visual Dare: Tap the pale fortress gleaming on the misty hillside far behind the riders — or press Listen.",
+        "targetX": 18,
+        "targetY": 28,
+        "radius": 15,
+        "hitText": "Got it! That is the Alhambra — the last Muslim palace fortress in Spain, glowing softly as its keys change hands below."
+      },
+      "painterTrack": null,
+      "classChallenge": null,
+      "annotationHotspots": null,
+      "beats": [
+        {
+          "id": "b1",
+          "speaker": "Curator",
+          "voiceKey": "female_historian",
+          "startSec": 0,
+          "durSec": 13.08,
+          "isPullBack": false,
+          "scale": 1.45,
+          "originX": 24,
+          "originY": 50,
+          "subtitle": "Stop right on those muddy wheel ruts in the snow-chilled road. On the left, Emir Boabdil sits astride a black warhorse, handing over the keys of his own city."
+        },
+        {
+          "id": "b2",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 13.08,
+          "durSec": 10.16,
+          "isPullBack": false,
+          "scale": 1.5,
+          "originX": 70,
+          "originY": 42,
+          "subtitle": "Now swing across to the right — gleaming crimson and white robes, royal banners soaring into the sky, Queen Isabella crowned in blue and gold beside King Ferdinand."
+        },
+        {
+          "id": "b3",
+          "speaker": "Curator",
+          "voiceKey": "female_historian",
+          "startSec": 23.24,
+          "durSec": 8.48,
+          "isPullBack": false,
+          "scale": 1.6,
+          "originX": 84,
+          "originY": 72,
+          "subtitle": "And look at the herald dressed in red-and-gold castles and lions right at the front. He’s turning away as if the show is already his!"
+        },
+        {
+          "id": "b4",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 31.72,
+          "durSec": 15.3,
+          "isPullBack": false,
+          "scale": 1.5,
+          "originX": 18,
+          "originY": 28,
+          "subtitle": "Wait though — remember this canvas was painted nearly four hundred years later in eighteen eighty-two. Pradilla arranged the clouds, light, and bowed heads to turn one political surrender into a sweeping national myth."
+        },
+        {
+          "id": "b5",
+          "speaker": "Curator",
+          "voiceKey": "female_historian",
+          "startSec": 47.02,
+          "durSec": 13.84,
+          "isPullBack": false,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "And that very same year, fourteen ninety-two, freed Spain’s monarchs to fund Columbus’s voyage west — linking the fall of Granada straight to the birth of an Atlantic empire."
+        },
+        {
+          "id": "b6",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 60.86,
+          "durSec": 13.28,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "One muddy handshake between two empires closed eight centuries of Muslim rule in Spain — and opened a century that would remake two continents."
+        }
+      ]
+    },
+    "masterpiece_nixon_mao_1972": {
+      "mode": "source_tour",
+      "voice": "Two-Voice Studio Dialogue",
+      "ctaLabel": "Listen (1:10)",
+      "matchSourceIds": [
+        "masterpiece_nixon_mao_1972"
+      ],
+      "matchImageSubstrings": [],
+      "title": "Nixon Meets Mao in Beijing (1972)",
+      "eyebrow": "Official Photograph · February 1972",
+      "image": "/images/maos_china/l12_b3_nixon_mao_1972.jpg",
+      "audio": "/audio/source_tours/masterpiece_nixon_mao_1972_v7.mp3",
+      "credit": "White House Photo Office, NARA · Public Domain",
+      "durationSec": 70.2,
+      "archivalPrompt": null,
+      "visualDare": {
+        "prompt": "Visual Dare: Tap the exact handclasp bridging twenty-three years of Cold War silence — or press Listen.",
+        "targetX": 41,
+        "targetY": 82,
+        "radius": 16,
+        "hitText": "Spot on! For twenty-three years the United States refused to recognise Communist China — then this single handshake changed the global map."
+      },
+      "painterTrack": null,
+      "classChallenge": null,
+      "annotationHotspots": null,
+      "beats": [
+        {
+          "id": "b1",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 0,
+          "durSec": 11.61,
+          "isPullBack": false,
+          "scale": 1.7,
+          "originX": 41,
+          "originY": 82,
+          "subtitle": "Just look at that grip at the bottom of the frame. A firm, beaming American handshake meeting a frail Chinese chairman who could barely walk down the hall."
+        },
+        {
+          "id": "b2",
+          "speaker": "Curator",
+          "voiceKey": "female_historian",
+          "startSec": 11.61,
+          "durSec": 8.36,
+          "isPullBack": false,
+          "scale": 1.65,
+          "originX": 74,
+          "originY": 34,
+          "subtitle": "Wait — why is Richard Nixon, the fiercest anti-communist politician in Washington, grinning like he’s just won a trophy?"
+        },
+        {
+          "id": "b3",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 19.97,
+          "durSec": 11.19,
+          "isPullBack": false,
+          "scale": 1.65,
+          "originX": 23,
+          "originY": 40,
+          "subtitle": "Because both men had the exact same rival: Moscow! By nineteen seventy-two, China and the Soviet Union had split bitterly — even clashing along their border."
+        },
+        {
+          "id": "b4",
+          "speaker": "Curator",
+          "voiceKey": "female_historian",
+          "startSec": 31.16,
+          "durSec": 15.52,
+          "isPullBack": false,
+          "scale": 1.4,
+          "originX": 49,
+          "originY": 32,
+          "subtitle": "Look how plain the room is behind them. No flags, no banners, just closed dark curtains — keeping this shock meeting calm, controlled, and intensely staged for cameras worldwide."
+        },
+        {
+          "id": "b5",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 46.68,
+          "durSec": 12.9,
+          "isPullBack": false,
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Nixon hoped China would pressure Vietnam into peace; Mao gained international prestige and a shield against the Soviets. Neither side suddenly trusted the other."
+        },
+        {
+          "id": "b6",
+          "speaker": "Curator",
+          "voiceKey": "female_historian",
+          "startSec": 59.58,
+          "durSec": 10.6,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Yet once that handshake flashed across newspapers from Beijing to Boston, the rigid two-side Cold War turned forever into a three-cornered chess game."
+        }
+      ]
+    },
+    "masterpiece_cnut_emma_liber_vitae_1031": {
+      "mode": "source_tour",
+      "voice": "Two-Voice Studio Dialogue",
+      "ctaLabel": "Listen (1:06)",
+      "matchSourceIds": [
+        "masterpiece_cnut_emma_liber_vitae_1031"
+      ],
+      "matchImageSubstrings": [],
+      "title": "King Cnut and Queen Emma’s Golden Cross",
+      "eyebrow": "Illuminated Manuscript · New Minster, c. 1031",
+      "image": "/images/pre_1066_britain/pre1066_l4_cnut_emma_liber_vitae.jpg",
+      "audio": "/audio/source_tours/masterpiece_cnut_emma_liber_vitae_1031_v7.mp3",
+      "credit": "Liber Vitae of New Minster, Winchester (c. 1031) · Public Domain",
+      "durationSec": 66.4,
+      "archivalPrompt": null,
+      "visualDare": {
+        "prompt": "Visual Dare: Tap the angel placing the crown straight onto King Cnut’s head — or press Listen.",
+        "targetX": 73,
+        "targetY": 42,
+        "radius": 15,
+        "hitText": "Sharp eyes! The artist shows God’s angel crowning the former Viking conqueror himself, telling English readers he rules by divine blessing."
+      },
+      "painterTrack": null,
+      "classChallenge": null,
+      "annotationHotspots": null,
+      "beats": [
+        {
+          "id": "b1",
+          "speaker": "Curator",
+          "voiceKey": "female_historian",
+          "startSec": 0,
+          "durSec": 11.85,
+          "isPullBack": false,
+          "scale": 1.7,
+          "originX": 72,
+          "originY": 50,
+          "subtitle": "Hold on — look at the fierce warrior clutching a sword on the right, boldly labelled Cnut Rex. Wasn’t he a Viking invader who conquered England?"
+        },
+        {
+          "id": "b2",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 11.85,
+          "durSec": 11.1,
+          "isPullBack": false,
+          "scale": 1.75,
+          "originX": 73,
+          "originY": 42,
+          "subtitle": "He certainly was! Yet look right above his head: an angel swoops down to set the crown neatly on his brow — pure eleventh-century image-making."
+        },
+        {
+          "id": "b3",
+          "speaker": "Curator",
+          "voiceKey": "female_historian",
+          "startSec": 22.95,
+          "durSec": 15.1,
+          "isPullBack": false,
+          "scale": 1.75,
+          "originX": 25,
+          "originY": 48,
+          "subtitle": "And don’t miss the woman reaching gracefully toward the gold altar cross. That is Queen Emma — labelled by her English name Ælfgyfu — bridging Norman roots, Danish power, and English royal custom."
+        },
+        {
+          "id": "b4",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 38.05,
+          "durSec": 10.37,
+          "isPullBack": false,
+          "scale": 1.6,
+          "originX": 50,
+          "originY": 88,
+          "subtitle": "Right along the bottom arches, tiny monks crane upward clutching prayer books, grateful for the glittering golden cross the royal couple just gifted their abbey."
+        },
+        {
+          "id": "b5",
+          "speaker": "Curator",
+          "voiceKey": "female_historian",
+          "startSec": 48.42,
+          "durSec": 4.47,
+          "isPullBack": false,
+          "scale": 1.4,
+          "originX": 50,
+          "originY": 20,
+          "subtitle": "So is this really a portrait of a pious king — or clever politics?"
+        },
+        {
+          "id": "b6",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 52.89,
+          "durSec": 13.51,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Both at once. By winning over English monks, English laws, and an English queen, Cnut turned a foreign conquest into one of the calmest reigns before ten sixty-six."
+        }
+      ]
+    },
+    "masterpiece_luttrell_feast_1335": {
+      "mode": "source_tour",
+      "voice": "Two-Voice Studio Dialogue",
+      "ctaLabel": "Listen (1:03)",
+      "matchSourceIds": [
+        "masterpiece_luttrell_feast_1335"
+      ],
+      "matchImageSubstrings": [],
+      "title": "Feasting at the High Table",
+      "eyebrow": "Illuminated Psalter · c. 1335",
+      "image": "/images/medieval_lives_and_wars/mlw_l1_plate_feast_luttrell.jpg",
+      "audio": "/audio/source_tours/masterpiece_luttrell_feast_1335_v7.mp3",
+      "credit": "Luttrell Psalter, Lincolnshire (c. 1335) · Public Domain",
+      "durationSec": 63.2,
+      "archivalPrompt": null,
+      "visualDare": {
+        "prompt": "Visual Dare: Tap the kneeling servant bringing a platter right up to the front of the table — or press Listen.",
+        "targetX": 46,
+        "targetY": 82,
+        "radius": 15,
+        "hitText": "Nice spot! Servants crouched low before the high table so noble guests could be served with strict medieval ceremony."
+      },
+      "painterTrack": null,
+      "classChallenge": null,
+      "annotationHotspots": null,
+      "beats": [
+        {
+          "id": "b1",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 0,
+          "durSec": 9.73,
+          "isPullBack": false,
+          "scale": 1.6,
+          "originX": 55,
+          "originY": 42,
+          "subtitle": "Look at that rich blue star-studded cloth hung directly behind the diners. Sitting under glowing stars inside a drafty hall tells you instantly who owns the land."
+        },
+        {
+          "id": "b2",
+          "speaker": "Curator",
+          "voiceKey": "female_historian",
+          "startSec": 9.73,
+          "durSec": 12.03,
+          "isPullBack": false,
+          "scale": 1.7,
+          "originX": 35,
+          "originY": 44,
+          "subtitle": "Look closely along the bench — two tonsured monks sit quietly on the left, while women in crisp white linen headdresses lift tiny knives and cups beside them."
+        },
+        {
+          "id": "b3",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 21.76,
+          "durSec": 6.23,
+          "isPullBack": false,
+          "scale": 1.75,
+          "originX": 59,
+          "originY": 43,
+          "subtitle": "Notice the bearded host in his yellow floppy hood raising a goblet straight out of the page toward us!"
+        },
+        {
+          "id": "b4",
+          "speaker": "Curator",
+          "voiceKey": "female_historian",
+          "startSec": 27.99,
+          "durSec": 12.51,
+          "isPullBack": false,
+          "scale": 1.7,
+          "originX": 46,
+          "originY": 82,
+          "subtitle": "Yet step below the white tablecloth. A bearded steward brings bowls from the left, and a servant drops to one knee on bare floor just to pass a dish across."
+        },
+        {
+          "id": "b5",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 40.5,
+          "durSec": 11.69,
+          "isPullBack": false,
+          "scale": 1.45,
+          "originX": 50,
+          "originY": 22,
+          "subtitle": "Read the bold dark Latin above: In trouble and sorrow I called upon the Lord. Funny pairing, isn’t it — solemn prayer words towering over a golden banquet?"
+        },
+        {
+          "id": "b6",
+          "speaker": "Curator",
+          "voiceKey": "female_historian",
+          "startSec": 52.19,
+          "durSec": 10.94,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "That single page captures medieval hierarchy in full colour — power, faith, manners, and silent labour sharing the exact same room."
+        }
+      ]
+    },
+    "masterpiece_hogarth_noon_1738": {
+      "mode": "source_tour",
+      "voice": "Two-Voice Studio Dialogue",
+      "ctaLabel": "Listen (1:08)",
+      "matchSourceIds": [
+        "masterpiece_hogarth_noon_1738"
+      ],
+      "matchImageSubstrings": [],
+      "title": "Hogarth’s Noon: Huguenots in Soho",
+      "eyebrow": "Copper Engraving · William Hogarth, 1738",
+      "image": "/images/aqa_migration_empires/l08_s2_hogarth_noon_huguenots.jpg",
+      "audio": "/audio/source_tours/masterpiece_hogarth_noon_1738_v7.mp3",
+      "credit": "William Hogarth, Four Times of the Day: Noon (1738) · Public Domain",
+      "durationSec": 67.7,
+      "archivalPrompt": null,
+      "visualDare": {
+        "prompt": "Visual Dare: Tap the crying boy whose precious meat pie has just crashed down in the street — or press Listen.",
+        "targetX": 29,
+        "targetY": 75,
+        "radius": 15,
+        "hitText": "Got him! Hogarth contrasts the messy English street and spilled pie on the left with the neat, dressed-up Huguenot families leaving church on the right."
+      },
+      "painterTrack": null,
+      "classChallenge": null,
+      "annotationHotspots": null,
+      "beats": [
+        {
+          "id": "b1",
+          "speaker": "Curator",
+          "voiceKey": "female_historian",
+          "startSec": 0,
+          "durSec": 9.38,
+          "isPullBack": false,
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 85,
+          "subtitle": "One narrow stone gutter slices this London street straight down the middle — and turns it into two completely different worlds."
+        },
+        {
+          "id": "b2",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 9.38,
+          "durSec": 12.37,
+          "isPullBack": false,
+          "scale": 1.75,
+          "originX": 73,
+          "originY": 66,
+          "subtitle": "On the right, spotless French Huguenot refugees file out of their brick church in silk coats, powdered wigs, and lace — even the little boy struts along with a tiny sword."
+        },
+        {
+          "id": "b3",
+          "speaker": "Curator",
+          "voiceKey": "female_historian",
+          "startSec": 21.75,
+          "durSec": 14.21,
+          "isPullBack": false,
+          "scale": 1.75,
+          "originX": 29,
+          "originY": 75,
+          "subtitle": "Step across that gutter to the English tavern marked Good Eating and total chaos erupts! A boy howls over a smashed pie while a hungry girl scoops pastry straight off the cobbles."
+        },
+        {
+          "id": "b4",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 35.96,
+          "durSec": 7.72,
+          "isPullBack": false,
+          "scale": 1.65,
+          "originX": 47,
+          "originY": 25,
+          "subtitle": "Even look up at the distant church clock — a tangled kite hangs limp from the steeple, freezing noon in mid-air."
+        },
+        {
+          "id": "b5",
+          "speaker": "Curator",
+          "voiceKey": "female_historian",
+          "startSec": 43.68,
+          "durSec": 13.45,
+          "isPullBack": false,
+          "scale": 1.2,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Hogarth pokes fun at everyone here — teasing French vanity AND English messiness. Yet look closely: he shows Huguenot newcomers as proud, settled Londoners with thriving trades."
+        },
+        {
+          "id": "b6",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 57.13,
+          "durSec": 10.55,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "One street corner in seventeen thirty-eight proves migration wasn’t a distant statistic — it was neighbours brushing shoulders every Sunday lunchtime."
+        }
+      ]
+    },
+    "masterpiece_kings_bench_court_1460": {
+      "mode": "source_tour",
+      "voice": "Two-Voice Studio Dialogue",
+      "ctaLabel": "Listen (1:05)",
+      "matchSourceIds": [
+        "masterpiece_kings_bench_court_1460"
+      ],
+      "matchImageSubstrings": [],
+      "title": "Inside the Court of King’s Bench",
+      "eyebrow": "Legal Manuscript · Whaddon Folio, c. 1460",
+      "image": "/units/ks2_crime_and_punishment/assets/whaddon_folio_kings_bench_court.jpg",
+      "audio": "/audio/source_tours/masterpiece_kings_bench_court_1460_v7.mp3",
+      "credit": "Inner Temple Whaddon Folio (c. 1460) · Public Domain",
+      "durationSec": 65.2,
+      "archivalPrompt": null,
+      "visualDare": {
+        "prompt": "Visual Dare: Tap the row of five judges wearing bright scarlet robes near the top — or press Listen.",
+        "targetX": 50,
+        "targetY": 22,
+        "radius": 16,
+        "hitText": "Well spotted! Those five judges sit highest beneath the royal coats of arms, showing they speak with the King’s own authority."
+      },
+      "painterTrack": null,
+      "classChallenge": null,
+      "annotationHotspots": null,
+      "beats": [
+        {
+          "id": "b1",
+          "speaker": "Guide",
+          "voiceKey": "ks2_storyteller_female",
+          "startSec": 0,
+          "durSec": 11.46,
+          "isPullBack": false,
+          "scale": 1.6,
+          "originX": 50,
+          "originY": 22,
+          "subtitle": "Five judges in glowing red robes sit right at the top beneath colourful royal shields. Why do you think the artist put them highest on the page?"
+        },
+        {
+          "id": "b2",
+          "speaker": "Detective",
+          "voiceKey": "ks2_storyteller_male",
+          "startSec": 11.46,
+          "durSec": 13.32,
+          "isPullBack": false,
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 40,
+          "subtitle": "Because they held the King’s law! Now look straight down at that bright green cloth table — clerks lean in over curly white parchment scrolls and tiny dark inkpots."
+        },
+        {
+          "id": "b3",
+          "speaker": "Guide",
+          "voiceKey": "ks2_storyteller_female",
+          "startSec": 24.78,
+          "durSec": 6.38,
+          "isPullBack": false,
+          "scale": 1.7,
+          "originX": 74,
+          "originY": 54,
+          "subtitle": "Beside the wooden rail stand lawyers in bright blue and green robes, arguing carefully over every written rule."
+        },
+        {
+          "id": "b4",
+          "speaker": "Detective",
+          "voiceKey": "ks2_storyteller_male",
+          "startSec": 31.16,
+          "durSec": 12.41,
+          "isPullBack": false,
+          "scale": 1.6,
+          "originX": 50,
+          "originY": 78,
+          "subtitle": "And look right down at the bottom row. Prisoners stand waiting behind a wooden bar with iron chains on their ankles — medieval courts could be very strict and frightening places."
+        },
+        {
+          "id": "b5",
+          "speaker": "Guide",
+          "voiceKey": "ks2_storyteller_female",
+          "startSec": 43.57,
+          "durSec": 13.78,
+          "isPullBack": false,
+          "scale": 1.25,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Yet notice one huge change from earlier times: no hot iron or cold-water trial here! By fourteen sixty, written records, trained judges, and juries decided the case."
+        },
+        {
+          "id": "b6",
+          "speaker": "Detective",
+          "voiceKey": "ks2_storyteller_male",
+          "startSec": 57.35,
+          "durSec": 7.8,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "One colourful medieval painting shows us how modern courtrooms grew slowly out of royal halls nearly six hundred years ago."
+        }
+      ]
+    },
+    "masterpiece_visored_bascinet_1425": {
+      "mode": "source_tour",
+      "voice": "Two-Voice Studio Dialogue",
+      "ctaLabel": "Listen (0:46)",
+      "matchSourceIds": [
+        "masterpiece_visored_bascinet_1425"
+      ],
+      "matchImageSubstrings": [],
+      "title": "A Knight’s Visored Bascinet Helmet",
+      "eyebrow": "Steel Armour · c. 1425",
+      "image": "/images/ks1_castles_and_monarchs/museum/visored_bascinet_helmet_1425.jpg",
+      "audio": "/audio/source_tours/masterpiece_visored_bascinet_1425_v7.mp3",
+      "credit": "Italian Workshop Steel Helmet (c. 1425) · CC0",
+      "durationSec": 46.3,
+      "archivalPrompt": null,
+      "visualDare": {
+        "prompt": "Visual Dare: Tap the tiny eye slit that let a knight peek out safely — or press Listen.",
+        "targetX": 66,
+        "targetY": 48,
+        "radius": 15,
+        "hitText": "Got it! That narrow horizontal slit kept sharp arrows out while still letting the knight see straight ahead."
+      },
+      "painterTrack": null,
+      "classChallenge": null,
+      "annotationHotspots": null,
+      "beats": [
+        {
+          "id": "b1",
+          "speaker": "Storyteller",
+          "voiceKey": "ks1_scottish_female",
+          "startSec": 0,
+          "durSec": 10.74,
+          "isPullBack": false,
+          "scale": 1.65,
+          "originX": 66,
+          "originY": 48,
+          "subtitle": "Imagine putting your head inside this heavy shiny helmet! All you could peek through was that thin dark eye slit across the front."
+        },
+        {
+          "id": "b2",
+          "speaker": "Explorer",
+          "voiceKey": "ks1_london_male",
+          "startSec": 10.74,
+          "durSec": 6.11,
+          "isPullBack": false,
+          "scale": 1.75,
+          "originX": 35,
+          "originY": 58,
+          "subtitle": "Whoa — look closely at the little metal hinge on the side! Wait, what was that for?"
+        },
+        {
+          "id": "b3",
+          "speaker": "Storyteller",
+          "voiceKey": "ks1_scottish_female",
+          "startSec": 16.85,
+          "durSec": 10.01,
+          "isPullBack": false,
+          "scale": 1.7,
+          "originX": 50,
+          "originY": 16,
+          "subtitle": "It let the knight flip the front mask up for fresh air! And feel how pointy the top is — swords and arrows slid straight off the curved steel."
+        },
+        {
+          "id": "b4",
+          "speaker": "Explorer",
+          "voiceKey": "ks1_london_male",
+          "startSec": 26.86,
+          "durSec": 9.15,
+          "isPullBack": false,
+          "scale": 1.65,
+          "originX": 66,
+          "originY": 86,
+          "subtitle": "And look right at the bottom — a tiny metal catch locked the front shut so it wouldn’t pop open during a noisy castle battle."
+        },
+        {
+          "id": "b5",
+          "speaker": "Storyteller",
+          "voiceKey": "ks1_scottish_female",
+          "startSec": 36.01,
+          "durSec": 10.25,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Clever blacksmiths hammered one flat lump of metal into a knight’s safest hat nearly six hundred years ago!"
+        }
+      ]
+    },
+    "masterpiece_wooden_rocking_horse_1937": {
+      "mode": "source_tour",
+      "voice": "Two-Voice Studio Dialogue",
+      "ctaLabel": "Listen (0:55)",
+      "matchSourceIds": [
+        "masterpiece_wooden_rocking_horse_1937"
+      ],
+      "matchImageSubstrings": [],
+      "title": "A Hand-Painted Wooden Rocking Horse",
+      "eyebrow": "Museum Watercolour · Helen E. Gilman, 1937",
+      "image": "/units/ks1_toys_homes_seaside/assets/wooden_rocking_horse.jpg",
+      "audio": "/audio/source_tours/masterpiece_wooden_rocking_horse_1937_v7.mp3",
+      "credit": "Helen E. Gilman, Index of American Design (1937) · CC0",
+      "durationSec": 55.4,
+      "archivalPrompt": null,
+      "visualDare": {
+        "prompt": "Visual Dare: Tap the cosy plaid cloth saddle where a child sat to ride — or press Listen.",
+        "targetX": 52,
+        "targetY": 43,
+        "radius": 15,
+        "hitText": "Nice spot! No shiny plastic anywhere — just warm carved wood and a tiny stitched cloth saddle made to last for years."
+      },
+      "painterTrack": null,
+      "classChallenge": null,
+      "annotationHotspots": null,
+      "beats": [
+        {
+          "id": "b1",
+          "speaker": "Grandad",
+          "voiceKey": "ks1_story_grandad",
+          "startSec": 0,
+          "durSec": 9.05,
+          "isPullBack": false,
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 68,
+          "subtitle": "Before batteries or computer screens, children galloped across the living room rug on wooden rockers just like these!"
+        },
+        {
+          "id": "b2",
+          "speaker": "Clara",
+          "voiceKey": "ks1_yorkshire_female",
+          "startSec": 9.05,
+          "durSec": 9.8,
+          "isPullBack": false,
+          "scale": 1.75,
+          "originX": 52,
+          "originY": 43,
+          "subtitle": "Look at that soft checked cloth saddle stitched straight onto the red painted back. You can even see where tiny boots wore the paint smooth!"
+        },
+        {
+          "id": "b3",
+          "speaker": "Grandad",
+          "voiceKey": "ks1_story_grandad",
+          "startSec": 18.85,
+          "durSec": 12.37,
+          "isPullBack": false,
+          "scale": 1.75,
+          "originX": 30,
+          "originY": 32,
+          "subtitle": "No flashing buttons, no charging cable — just two long curved pieces of sturdy wood, clever hand carving, and plenty of imagination."
+        },
+        {
+          "id": "b4",
+          "speaker": "Clara",
+          "voiceKey": "ks1_yorkshire_female",
+          "startSec": 31.22,
+          "durSec": 16.15,
+          "isPullBack": false,
+          "scale": 1.65,
+          "originX": 91,
+          "originY": 93,
+          "subtitle": "And peek in the bottom corner! Tiny pencil notes say Figure three hundred twenty-three — an artist carefully painted this toy in nineteen thirty-seven so we wouldn’t forget how old toys looked."
+        },
+        {
+          "id": "b5",
+          "speaker": "Grandad",
+          "voiceKey": "ks1_story_grandad",
+          "startSec": 47.37,
+          "durSec": 7.98,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "A hundred years from now, I wonder which toy from your bedroom someone might paint inside a museum book?"
+        }
+      ]
     }
   }
 }

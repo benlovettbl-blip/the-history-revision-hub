@@ -503,8 +503,29 @@ export const UNIT_VOICE_ASSIGNMENTS = {
   ks1_local_history_doorstep: 'ks1_yorkshire_female',
 };
 
+export const KS2_LESSON_VOICE_ASSIGNMENTS = {
+  ks2_stone_to_iron_age: 'ks2_storyteller_male',
+  ks2_ancient_greece: 'ks2_storyteller_male',
+  ks2_anglo_saxons_vikings: 'ks2_storyteller_male',
+  ks2_maya_civilisation: 'ks2_storyteller_male',
+  ks2_kingdom_of_benin: 'ks2_storyteller_male',
+  ks2_local_history_detective: 'ks2_storyteller_male',
+  ks2_ancient_egypt: 'ks2_storyteller_female',
+  ks2_romans: 'ks2_storyteller_female',
+  ks2_early_islamic_baghdad: 'ks2_storyteller_female',
+  ks2_victorian_britain: 'ks2_storyteller_female',
+  ks2_crime_and_punishment: 'ks2_storyteller_female',
+  ks2_ww2: 'ks2_storyteller_female',
+};
+
 export function getUnitVoicePersona(unitId) {
   const voiceKey = UNIT_VOICE_ASSIGNMENTS[unitId] || 'male_historian';
+  return ALL_STUDIO_VOICES[voiceKey] || HOUSE_VOICES.male_historian;
+}
+
+export function getUnitLessonVoicePersona(unitId) {
+  const voiceKey =
+    KS2_LESSON_VOICE_ASSIGNMENTS[unitId] || UNIT_VOICE_ASSIGNMENTS[unitId] || 'male_historian';
   return ALL_STUDIO_VOICES[voiceKey] || HOUSE_VOICES.male_historian;
 }
 

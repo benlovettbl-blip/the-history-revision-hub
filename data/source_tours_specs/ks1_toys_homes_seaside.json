@@ -1,0 +1,40 @@
+{
+  "unitId": "ks1_toys_homes_seaside",
+  "tours": [
+    {
+      "id": "ks1_pc_07_seaside_long_ago",
+      "mode": "source_tour",
+      "voiceKey": "ks1_story_grandad",
+      "title": "By the Seaside Long Ago",
+      "eyebrow": "Old Photograph · c. 1900",
+      "image": "/units/ks1_toys_homes_seaside/assets/seaside_old_uk.jpg",
+      "credit": "British Seaside Archive · Public Domain",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Splashing Big Waves",
+          "scale": 1.65,
+          "originX": 40,
+          "originY": 66,
+          "text": "Whoa, watch out for the splash! Foamy white waves leap right over the long stone sea wall on a windy seaside day."
+        },
+        {
+          "id": "b2",
+          "label": "2. Tall Brick Holiday Hotel",
+          "scale": 1.75,
+          "originX": 74,
+          "originY": 36,
+          "text": "Look up at that grand brick hotel with pointed round towers! Families took steam trains here for a special summer treat."
+        },
+        {
+          "id": "b3",
+          "label": "3. Coats on the Promenade",
+          "scale": 1.2,
+          "originX": 52,
+          "originY": 54,
+          "text": "Long ago, British seaside holidays meant big waves, bracing wind, and wearing your smart coat while walking beside the sea!"
+        }
+      ]
+    }
+  ]
+}

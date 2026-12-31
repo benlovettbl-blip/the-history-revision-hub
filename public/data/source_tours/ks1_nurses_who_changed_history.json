@@ -1,0 +1,48 @@
+{
+  "unitId": "ks1_nurses_who_changed_history",
+  "version": 1,
+  "tours": {
+    "ks1_pc_03_nightingale_scutari": {
+      "mode": "source_tour",
+      "voice": "Isla — Musical Scottish Storyteller",
+      "voiceKey": "ks1_scottish_female",
+      "voiceGender": "female",
+      "title": "Florence Nightingale at Scutari",
+      "eyebrow": "Old Painting · 1856",
+      "image": "/units/ks1_nurses_who_changed_history/assets/scutari_ward_barrett.jpg",
+      "audio": "/audio/source_tours/ks1_pc_03_nightingale_scutari.mp3",
+      "audioHash": "b936790af7e2127c",
+      "credit": "Jerry Barrett (1856) · Public Domain",
+      "durationSec": 36.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A Calm Nurse Arrives",
+          "startSec": 0,
+          "scale": 1.85,
+          "originX": 36,
+          "originY": 52,
+          "subtitle": "Can you spot Florence Nightingale in her neat grey dress and white cap? She is holding important notes to help the sick soldiers."
+        },
+        {
+          "id": "b2",
+          "label": "2. Kind Hands & Clean Water",
+          "startSec": 11.9,
+          "scale": 1.85,
+          "originX": 38,
+          "originY": 72,
+          "subtitle": "Just in front of her, a kind helper kneels beside a hurt man and offers a cool drink. Clean rooms helped people get better."
+        },
+        {
+          "id": "b3",
+          "label": "3. Sunshine Through the Arch",
+          "startSec": 24.3,
+          "scale": 1.55,
+          "originX": 83,
+          "originY": 44,
+          "subtitle": "Look through the big open doorway to the sparkling blue sea and tall towers far away. Florence made hospitals safer for everyone."
+        }
+      ]
+    }
+  }
+}

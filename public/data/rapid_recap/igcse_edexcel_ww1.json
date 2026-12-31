@@ -7,7 +7,7 @@
   ],
   "voiceLabel": "2-Voice Studio British — Zero Music",
   "lessonCount": 12,
-  "totalDurationSec": 829.8,
+  "totalDurationSec": 829,
   "lessons": [
     {
       "id": "lesson_1",
@@ -203,8 +203,8 @@
       "lensLabel": "3 CAUSES + VERDICT",
       "hookQuestion": "Why Did Imperial & Naval Rivalry Grow?",
       "audioPath": "/audio/rapid_recap/igcse_edexcel_ww1/rapid_map_lesson_2.mp3",
-      "totalAudioDuration": 71.75,
-      "avgWpm": 128.8,
+      "totalAudioDuration": 71.23,
+      "avgWpm": 129.7,
       "nodes": [
         {
           "tag": "WELTPOLITIK",
@@ -338,41 +338,41 @@
         {
           "stageIdx": 3,
           "start": 27.66,
-          "dur": 11.88,
-          "voiceEnd": 11.08,
-          "spoken": "Third, land rearmament surged across Europe: German military spending jumped 73 per cent, France extended 3-year service, and Russia began its 1913 Great Programme."
+          "dur": 11.36,
+          "voiceEnd": 10.56,
+          "spoken": "Third, land rearmament surged across Europe, German military spending jumped 73 per cent, France extended 3-year service, and Russia began its 1913 Great Programme."
         },
         {
           "stageIdx": 4,
-          "start": 39.54,
+          "start": 39.02,
           "dur": 4.94,
           "voiceEnd": 4.56,
           "spoken": "Verdict: Naval race poisoned Anglo-German trust. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 44.48,
+          "start": 43.96,
           "dur": 6.7,
           "voiceEnd": 6.32,
           "spoken": "On point one, Weltpolitik and the Berlin-Baghdad Railway alarmed Britain over imperial trade security."
         },
         {
           "stageIdx": 6,
-          "start": 51.18,
+          "start": 50.66,
           "dur": 6.5,
           "voiceEnd": 6.12,
           "spoken": "Most decisively, point two, the Anglo-German naval race struck straight at Britain's island survival."
         },
         {
           "stageIdx": 7,
-          "start": 57.68,
+          "start": 57.16,
           "dur": 5.475,
           "voiceEnd": 4.989,
           "spoken": "On point three, massive army expansion convinced German generals that time was running out."
         },
         {
           "stageIdx": 8,
-          "start": 63.155,
+          "start": 62.635,
           "dur": 8.6,
           "voiceEnd": 7.85,
           "spoken": "Or argue: Huge land armies and Russia's 1913 Great Programme worried German generals far more directly than North Sea warships."
@@ -388,7 +388,7 @@
       "lensLabel": "3 CRISES + VERDICT",
       "hookQuestion": "How Did 1905–13 Crises Push War Closer?",
       "audioPath": "/audio/rapid_recap/igcse_edexcel_ww1/rapid_map_lesson_3.mp3",
-      "totalAudioDuration": 71.78,
+      "totalAudioDuration": 71.79,
       "avgWpm": 132.9,
       "nodes": [
         {
@@ -509,55 +509,55 @@
         {
           "stageIdx": 1,
           "start": 5.84,
-          "dur": 12.022,
-          "voiceEnd": 11.589,
-          "spoken": "First, both Moroccan crises backfired: the 1905 Tangier crisis brought Germany's 1906 Algeciras defeat, and the 1911 Agadir gunboat tightened Anglo-French naval ties."
+          "dur": 12.031,
+          "voiceEnd": 11.607,
+          "spoken": "First, both Moroccan crises backfired. The 1905 Tangier crisis brought Germany's 1906 Algeciras defeat, and the 1911 Agadir gunboat tightened Anglo-French naval ties."
         },
         {
           "stageIdx": 2,
-          "start": 17.862,
+          "start": 17.871,
           "dur": 11.71,
           "voiceEnd": 11.29,
           "spoken": "Second, Austria-Hungary triggered the 1908 Bosnian crisis by annexing Bosnia-Herzegovina, fuelling Slav nationalism fury across Serbia while Germany humiliated a recovering Russia into backing down."
         },
         {
           "stageIdx": 3,
-          "start": 29.572,
+          "start": 29.581,
           "dur": 10.421,
           "voiceEnd": 9.63,
           "spoken": "Third, during the 1912–13 Balkan Wars, the First Balkan War beat Ottoman rule and Serbia doubled in size, yet Vienna backed Albania to block a port."
         },
         {
           "stageIdx": 4,
-          "start": 39.993,
+          "start": 40.003,
           "dur": 4.86,
           "voiceEnd": 4.48,
           "spoken": "Verdict: Balkan Wars ignited regional hatred. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 44.853,
+          "start": 44.863,
           "dur": 5.75,
           "voiceEnd": 5.376,
           "spoken": "On point one, both Moroccan crises pushed Britain and France closer instead of splitting them."
         },
         {
           "stageIdx": 6,
-          "start": 50.604,
+          "start": 50.613,
           "dur": 5.448,
           "voiceEnd": 5.075,
           "spoken": "On point two, the Bosnian crisis made Russia swear never to abandon Serbia again."
         },
         {
           "stageIdx": 7,
-          "start": 56.052,
+          "start": 56.062,
           "dur": 6.66,
           "voiceEnd": 6.16,
           "spoken": "Most decisively, point three, the Balkan Wars left a proud Serbia and panicked Austria-Hungary colliding."
         },
         {
           "stageIdx": 8,
-          "start": 62.712,
+          "start": 62.722,
           "dur": 9.07,
           "voiceEnd": 8.32,
           "spoken": "Or argue: Russia's 1908 Bosnian crisis humiliation ensured Moscow would risk war rather than retreat a second time in 1914."
@@ -943,8 +943,8 @@
       "lensLabel": "3 FEATURES + BIGGEST IMPACT",
       "hookQuestion": "How Did Trenches & Weapons Shape Warfare?",
       "audioPath": "/audio/rapid_recap/igcse_edexcel_ww1/rapid_map_lesson_6.mp3",
-      "totalAudioDuration": 69.77,
-      "avgWpm": 131.6,
+      "totalAudioDuration": 69.52,
+      "avgWpm": 132.1,
       "nodes": [
         {
           "tag": "TRENCH LIFE",
@@ -1071,48 +1071,48 @@
         {
           "stageIdx": 2,
           "start": 15.689,
-          "dur": 10.83,
-          "voiceEnd": 10.41,
-          "spoken": "Second, industrial weapons locked defence ahead of attack: 500-round-a-minute machine guns, coiled barbed wire, and heavy artillery shells shattered charges before lines broke."
+          "dur": 10.58,
+          "voiceEnd": 10.16,
+          "spoken": "Second, industrial weapons locked defence ahead of attack, 500-round-a-minute machine guns, coiled barbed wire, and heavy artillery shells shattered charges before lines broke."
         },
         {
           "stageIdx": 3,
-          "start": 26.519,
+          "start": 26.269,
           "dur": 11.35,
           "voiceEnd": 10.55,
           "spoken": "Third, new weapons like chlorine and mustard gas, flamethrowers, early September 1916 tanks, and scout biplane aircraft brought shock yet only limited breakthroughs."
         },
         {
           "stageIdx": 4,
-          "start": 37.869,
+          "start": 37.619,
           "dur": 4.66,
           "voiceEnd": 4.28,
           "spoken": "Verdict: Guns and artillery kept defence dominant. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 42.529,
+          "start": 42.279,
           "dur": 5.404,
           "voiceEnd": 5.032,
           "spoken": "On point one, grim trench conditions drained health and morale even on quiet days."
         },
         {
           "stageIdx": 6,
-          "start": 47.932,
+          "start": 47.682,
           "dur": 6.474,
           "voiceEnd": 6.094,
           "spoken": "Most decisively, point two, machine guns, wire, and heavy artillery punished open attacks."
         },
         {
           "stageIdx": 7,
-          "start": 54.407,
+          "start": 54.157,
           "dur": 5.98,
           "voiceEnd": 5.48,
           "spoken": "On point three, gas, early tanks, and aircraft lacked reliability to win decisive victories."
         },
         {
           "stageIdx": 8,
-          "start": 60.387,
+          "start": 60.137,
           "dur": 9.38,
           "voiceEnd": 8.63,
           "spoken": "Or argue: Early armoured tanks and scout aircraft still pioneered tactics that finally smashed German lines during 1918's combined-arms attacks."
@@ -2053,8 +2053,8 @@
       "lensLabel": "3 CAUSES + VERDICT",
       "hookQuestion": "Why Did Germany Surrender in Nov 1918?",
       "audioPath": "/audio/rapid_recap/igcse_edexcel_ww1/rapid_map_lesson_12.mp3",
-      "totalAudioDuration": 69.21,
-      "avgWpm": 126.6,
+      "totalAudioDuration": 69.22,
+      "avgWpm": 126.5,
       "nodes": [
         {
           "tag": "ALLIES COLLAPSED",
@@ -2174,55 +2174,55 @@
         {
           "stageIdx": 1,
           "start": 4.16,
-          "dur": 11.198,
-          "voiceEnd": 10.781,
-          "spoken": "First, Germany's allies fell fast: Bulgaria surrendered in September 1918, the Ottoman Empire on 30 October, and Austria-Hungary on 3 November, isolating Berlin."
+          "dur": 11.214,
+          "voiceEnd": 10.785,
+          "spoken": "First, Germany's allies fell fast, Bulgaria surrendered in September 1918, the Ottoman Empire on 30 October, and Austria-Hungary on 3 November, isolating Berlin."
         },
         {
           "stageIdx": 2,
-          "start": 15.358,
+          "start": 15.374,
           "dur": 11.29,
           "voiceEnd": 10.87,
           "spoken": "Second, admirals' suicide battle plans sparked the November 1918 Kiel Mutiny and revolution; Kaiser Wilhelm II abdicated on 9 November and a republic formed."
         },
         {
           "stageIdx": 3,
-          "start": 26.648,
+          "start": 26.664,
           "dur": 11.61,
           "voiceEnd": 10.81,
           "spoken": "Third, German civilians signed the 11 November 1918 Armistice at Compiègne, surrendering 5,000 heavy guns, letting nationalists spread the dangerous stab-in-the-back myth."
         },
         {
           "stageIdx": 4,
-          "start": 38.258,
+          "start": 38.274,
           "dur": 4.74,
           "voiceEnd": 4.36,
           "spoken": "Verdict: Kiel Mutiny forced rapid surrender. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 42.998,
+          "start": 43.014,
           "dur": 5.42,
           "voiceEnd": 5.04,
           "spoken": "On point one, collapsing allies left Germany isolated against closing Allied armies."
         },
         {
           "stageIdx": 6,
-          "start": 48.418,
+          "start": 48.434,
           "dur": 5.82,
           "voiceEnd": 5.44,
           "spoken": "Most decisively, point two, the Kiel Mutiny and revolution forced the Kaiser's abdication."
         },
         {
           "stageIdx": 7,
-          "start": 54.238,
+          "start": 54.254,
           "dur": 5.78,
           "voiceEnd": 5.28,
           "spoken": "On point three, signing the Armistice ended bloodshed yet fuelled Germany's stab-in-the-back myth."
         },
         {
           "stageIdx": 8,
-          "start": 60.018,
+          "start": 60.034,
           "dur": 9.19,
           "voiceEnd": 8.44,
           "spoken": "Or argue: Allied Hundred Days victories and collapsing partners had already forced General Ludendorff to request an armistice weeks before Kiel."

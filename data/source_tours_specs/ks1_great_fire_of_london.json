@@ -1,0 +1,75 @@
+{
+  "unitId": "ks1_great_fire_of_london",
+  "tours": [
+    {
+      "id": "ks1_pc_01_great_fire",
+      "mode": "source_tour",
+      "voiceKey": "ks1_story_grandad",
+      "title": "The Great Fire of London, 1666",
+      "eyebrow": "Old Painting · 1666",
+      "image": "/units/ks1_great_fire_of_london/assets/cover_great_fire_london.jpg",
+      "credit": "17th-Century Dutch School · Public Domain",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Flames Over Old Houses",
+          "scale": 1.65,
+          "originX": 46,
+          "originY": 50,
+          "text": "Oh my, look at that glowing night sky! Bright orange flames leap high above the crowded wooden roofs of old London."
+        },
+        {
+          "id": "b2",
+          "label": "2. Escape Along the River",
+          "scale": 1.65,
+          "originX": 20,
+          "originY": 78,
+          "text": "Down on the water, tiny wooden boats hurry away from the heat. Families packed everything they loved onto carts and barges."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Stone Tower Stands",
+          "scale": 1.5,
+          "originX": 84,
+          "originY": 48,
+          "text": "Look over on the right. The strong stone walls of the Tower of London stayed safe when wooden homes burned down."
+        }
+      ]
+    },
+    {
+      "id": "ks1_pc_02_pepys_bookcase",
+      "mode": "source_tour",
+      "voiceKey": "ks1_london_male",
+      "title": "Samuel Pepys’s Tall Bookcase",
+      "eyebrow": "Real Object · 1666",
+      "image": "/units/ks1_great_fire_of_london/assets/pepys_diary_book_archive.jpg",
+      "credit": "Pepys Library Photograph · Public Domain",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Glass Doors Full of Books",
+          "scale": 1.7,
+          "originX": 34,
+          "originY": 44,
+          "text": "Look at this tall, shiny oak cupboard behind the glass panes! It kept Samuel Pepys’s favourite books neat, clean, and safe."
+        },
+        {
+          "id": "b2",
+          "label": "2. Secret Diary Inside",
+          "scale": 1.65,
+          "originX": 52,
+          "originY": 60,
+          "text": "Inside cases just like this sat his famous little diaries. He wrote them in a secret code about the Great Fire!"
+        },
+        {
+          "id": "b3",
+          "label": "3. Cosy Old Study Room",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "Next to the fireplace and wooden desk, those tiny handwritten pages help us know what happened nearly four hundred years ago."
+        }
+      ]
+    }
+  ]
+}

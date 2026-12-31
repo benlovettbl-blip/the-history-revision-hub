@@ -7,7 +7,7 @@
   ],
   "voiceLabel": "2-Voice Studio British — Zero Music",
   "lessonCount": 12,
-  "totalDurationSec": 798.1,
+  "totalDurationSec": 797.4,
   "lessons": [
     {
       "id": "lesson_1_1",
@@ -1868,8 +1868,8 @@
       "lensLabel": "3 FACTORS + VERDICT",
       "hookQuestion": "Why Did Octavian Win the Battle of Actium?",
       "audioPath": "/audio/rapid_recap/ocr_cleopatra/rapid_map_lesson_4_2.mp3",
-      "totalAudioDuration": 66.45,
-      "avgWpm": 137.2,
+      "totalAudioDuration": 65.72,
+      "avgWpm": 138.8,
       "nodes": [
         {
           "tag": "BATTLE TACTICS",
@@ -2003,41 +2003,41 @@
         {
           "stageIdx": 3,
           "start": 24.4,
-          "dur": 11.65,
-          "voiceEnd": 10.85,
-          "spoken": "Third, sources differ sharply: Plutarch notes loaded sails, Velleius praises brave soldiers, while Virgil's Shield of Aeneas erases civil war behind foreign gods."
+          "dur": 10.92,
+          "voiceEnd": 10.12,
+          "spoken": "Third, sources differ sharply, Plutarch notes loaded sails, Velleius praises brave soldiers, while Virgil's Shield of Aeneas erases civil war behind foreign gods."
         },
         {
           "stageIdx": 4,
-          "start": 36.05,
+          "start": 35.32,
           "dur": 4.85,
           "voiceEnd": 4.47,
           "spoken": "Verdict: Agrippa's plan forced the breakout. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 40.9,
+          "start": 40.17,
           "dur": 5.91,
           "voiceEnd": 5.53,
           "spoken": "Most decisively, point one, Agrippa's flanking manoeuvre forced a breakout plan never built to win."
         },
         {
           "stageIdx": 6,
-          "start": 46.81,
+          "start": 46.08,
           "dur": 6.68,
           "voiceEnd": 6.3,
           "spoken": "On point two, saving Egypt's war chest worked briefly, yet cost Antony his loyal land army."
         },
         {
           "stageIdx": 7,
-          "start": 53.49,
+          "start": 52.76,
           "dur": 5.9,
           "voiceEnd": 5.4,
           "spoken": "On point three, later Augustan writers described the battle as noble victory over foreign gods."
         },
         {
           "stageIdx": 8,
-          "start": 59.39,
+          "start": 58.66,
           "dur": 7.06,
           "voiceEnd": 6.31,
           "spoken": "Or argue: Antony abandoning nineteen loyal land legions sealed defeat far faster than losing ships."

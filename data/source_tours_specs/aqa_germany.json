@@ -1468,6 +1468,181 @@
           "text": "Spotted by a caretaker, tried by Roland Freisler’s People’s Court, and executed four days later, the Scholls stood alongside Edelweiss Pirates, Bishop Galen, and Colonel Stauffenberg’s July Bomb Plot. Why was German resistance so fragmented—yet never extinguished?"
         }
       ]
+    },
+    {
+      "id": "aqag_pc_02_krupp",
+      "mode": "source_tour",
+      "voiceKey": "rev_male_northern_gb",
+      "title": "The Gatehouse of Krupp Steelworks, Essen",
+      "eyebrow": "Archival Postcard · c. 1900",
+      "image": "/images/aqa_germany/l01_b2_krupp_steelworks_essen_1900.jpg",
+      "credit": "Essen Ruhr Archival Postcard · Public Domain",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Clocktower Above the Shift",
+          "scale": 1.75,
+          "originX": 62,
+          "originY": 28,
+          "text": "A factory gatehouse that looked like a town hall. Beneath Krupp’s brick clocktower in Essen, thousands of workers marched straight into the furnace yards by the minute."
+        },
+        {
+          "id": "b2",
+          "label": "2. Iron Bridges & Smokestacks",
+          "scale": 1.65,
+          "originX": 28,
+          "originY": 44,
+          "text": "Look up the wide avenue: crowds spill past steel railway bridges and rising chimneys — the beating industrial heart that turned a young empire into Britain’s fiercest steel rival."
+        },
+        {
+          "id": "b3",
+          "label": "3. Empire Built on Steel",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Krupp didn’t just forge rails and engines; it cast the heavy naval guns that powered Kaiser Wilhelm’s dreams — and worried every rival capital in Europe."
+        }
+      ]
+    },
+    {
+      "id": "aqag_pc_03_high_seas_fleet",
+      "mode": "source_tour",
+      "voiceKey": "rev_female_modern_gb",
+      "title": "The German High Seas Fleet at Sea",
+      "eyebrow": "Naval Postcard · c. 1910",
+      "image": "/images/aqa_germany/l01_b5_high_seas_fleet_line.jpg",
+      "credit": "Imperial German Naval Postcard · Public Domain",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Lead Battleship Steaming Ahead",
+          "scale": 1.7,
+          "originX": 30,
+          "originY": 52,
+          "text": "A wall of dark steel slicing across the flat North Sea. The lead dreadnought belches thick black coal smoke straight across the horizon like a floating industrial town."
+        },
+        {
+          "id": "b2",
+          "label": "2. Line of Seven More Hulls",
+          "scale": 1.65,
+          "originX": 68,
+          "originY": 56,
+          "text": "Count the masts trailing back into the haze — ship after ship locked in tight battle formation, each one built under Admiral Tirpitz’s vast naval expansion laws."
+        },
+        {
+          "id": "b3",
+          "label": "3. Postcard Pride & Tension",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 54,
+          "text": "Printed as a proud souvenir in Hamburg, postcards like this brought fleet fever into ordinary German homes — even as the naval race pushed Britain closer to France and Russia."
+        }
+      ]
+    },
+    {
+      "id": "aqag_pc_04_weimar_assembly",
+      "mode": "source_tour",
+      "voiceKey": "rev_male_modern_gb",
+      "title": "The Weimar National Assembly in Theatre",
+      "eyebrow": "Archival Photograph · 1919",
+      "image": "/images/aqa_germany/l02_b5_weimar_assembly_1919.jpg",
+      "credit": "Weimar National Assembly Photograph · Public Domain",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A Parliament on Stage",
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 30,
+          "text": "Notice the velvet stage curtains and swags of pine garland above the speakers’ bench. Street fighting in Berlin made the capital too dangerous, so Germany’s brand-new democracy had to meet inside a Weimar theatre."
+        },
+        {
+          "id": "b2",
+          "label": "2. Packed Tiers of Deputies",
+          "scale": 1.6,
+          "originX": 28,
+          "originY": 55,
+          "text": "Every row fills with newly elected deputies — including thirty-seven women for the first time in German history — hammering out a constitution under huge pressure."
+        },
+        {
+          "id": "b3",
+          "label": "3. Journalists Below the Footlights",
+          "scale": 1.35,
+          "originX": 82,
+          "originY": 85,
+          "text": "Reporters hunch over newspapers in the front pit. From its very opening curtain, Weimar democracy faced hostile enemies waiting just outside the doors."
+        }
+      ]
+    },
+    {
+      "id": "aqag_pc_06_stresemann_geneva",
+      "mode": "source_tour",
+      "voiceKey": "rev_female_scottish_gb",
+      "title": "Stresemann Arrives in Geneva (1926)",
+      "eyebrow": "Glass-Plate Photograph · 1926",
+      "image": "/images/aqa_germany/l04_b3_stresemann_geneva_1926.jpg",
+      "credit": "Agence Meurisse / BnF · Public Domain",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Bowler Hat & Walking Stick",
+          "scale": 1.85,
+          "originX": 46,
+          "originY": 42,
+          "text": "Find the stout man striding down the sunny Geneva pavement with his walking cane and round bowler hat. That is Gustav Stresemann — the Foreign Minister carrying Germany back into world diplomacy."
+        },
+        {
+          "id": "b2",
+          "label": "2. Everyday Street, Historic Moment",
+          "scale": 1.6,
+          "originX": 78,
+          "originY": 50,
+          "text": "No armed guards or barricades clear this pavement — shoppers and cyclists wander right alongside the German delegation as crowds gather to watch."
+        },
+        {
+          "id": "b3",
+          "label": "3. Fragile Recovery",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "Germany’s entry to the League of Nations looked like permanent peace in nineteen twenty-six — yet beneath those calm smiles, extremists back home waited for the next crash."
+        }
+      ]
+    },
+    {
+      "id": "aqag_pc_08_wall_street_crash",
+      "mode": "source_tour",
+      "voiceKey": "rev_male_northern_gb",
+      "title": "Crowds Outside Federal Hall, Wall Street",
+      "eyebrow": "News Photograph · October 1929",
+      "image": "/images/aqa_germany/l05_b1_wall_street_crash_1929.jpg",
+      "credit": "US News Archive · Public Domain",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Beneath Washington’s Statue",
+          "scale": 1.75,
+          "originX": 76,
+          "originY": 28,
+          "text": "High on those marble steps stands George Washington, stone hand stretched out over a sea of anxious hats as share prices collapsed across New York."
+        },
+        {
+          "id": "b2",
+          "label": "2. Packed Faces on the Steps",
+          "scale": 1.75,
+          "originX": 30,
+          "originY": 54,
+          "text": "Zoom in on the crowds crammed shoulder to shoulder beneath the fluted columns. Brokers, clerks, and ordinary savers stood watching fortunes vanish in a single afternoon."
+        },
+        {
+          "id": "b3",
+          "label": "3. Shockwave Across the Atlantic",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 52,
+          "text": "When American banks panicked, they called back the short-term loans propping up German factories — turning a New York street crisis straight into Weimar’s fatal spiral."
+        }
+      ]
     }
   ]
 }

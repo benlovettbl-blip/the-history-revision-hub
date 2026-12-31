@@ -1317,6 +1317,146 @@
           "text": "Printed the exact year the NHS opened in 1948—and barely two years before Bradford Hill and Richard Doll exposed tobacco lung cancer—showing why lifestyle hazards rivalled germs."
         }
       ]
+    },
+    {
+      "id": "aqahp_pc_01_quack_fair",
+      "mode": "source_tour",
+      "voiceKey": "rev_female_modern_gb",
+      "title": "The Quack Doctor at the Village Fair",
+      "eyebrow": "Oil Painting · Jan Steen, c. 1650s",
+      "image": "/images/aqa_health_people/l06_b2_jan_steen_quack.jpg",
+      "credit": "Jan Steen, The Quack · Public Domain",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Medicine as Street Theatre",
+          "scale": 1.85,
+          "originX": 57,
+          "originY": 42,
+          "text": "High on a plank stage, a grinning quack in a tall black hat waves a tiny trophy aloft while two helpers wrench open a terrified villager’s jaw."
+        },
+        {
+          "id": "b2",
+          "label": "2. Fake Seals & Hidden Jokes",
+          "scale": 1.85,
+          "originX": 71,
+          "originY": 61,
+          "text": "Notice the grand red wax seal dangling from the tablecloth to fake official authority — and don’t miss the cheeky monkey perched right up on the top-right roof."
+        },
+        {
+          "id": "b3",
+          "label": "3. Why Crowds Still Paid",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 52,
+          "text": "From the child with eggs in a basket to the tipsy man in a wheelbarrow, ordinary families had no trained doctor they could afford — so desperate hope filled the quack’s purse."
+        }
+      ]
+    },
+    {
+      "id": "aqahp_pc_03_dr_tulp",
+      "mode": "source_tour",
+      "voiceKey": "rev_male_modern_gb",
+      "title": "The Anatomy Lesson of Dr Nicolaes Tulp",
+      "eyebrow": "Oil Painting · Rembrandt, 1632",
+      "image": "/images/aqa_health_people/cover_unit_health_people.jpg",
+      "credit": "Rembrandt van Rijn (1632) · Public Domain",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Surgeons Leaning In",
+          "scale": 1.75,
+          "originX": 39,
+          "originY": 47,
+          "text": "Every face catches Rembrandt’s sharp theatre light. Amsterdam’s guild surgeons crowd forward, eyes locked on exposed forearm tendons instead of taking old textbooks on trust."
+        },
+        {
+          "id": "b2",
+          "label": "2. Authority in a Wide Black Hat",
+          "scale": 1.75,
+          "originX": 64,
+          "originY": 40,
+          "text": "Only Doctor Tulp keeps his wide black hat on — lifting a muscle tendon with gleaming forceps while demonstrating how a living hand curls its fingers."
+        },
+        {
+          "id": "b3",
+          "label": "3. Open Book at the Foot",
+          "scale": 1.35,
+          "originX": 84,
+          "originY": 84,
+          "text": "A giant printed anatomy textbook lies propped at the edge of the table, marking the shift from blind medieval faith to hands-on scientific observation."
+        }
+      ]
+    },
+    {
+      "id": "aqahp_pc_04_coram_hospital",
+      "mode": "source_tour",
+      "voiceKey": "rev_female_scottish_gb",
+      "title": "Thomas Coram’s Foundling Hospital",
+      "eyebrow": "Copper Engraving · c. 1753",
+      "image": "/images/aqa_health_people/l06_b5_foundling_hospital_coram.jpg",
+      "credit": "B. Cole Engraving (1753) · Public Domain",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Symmetry & Fresh Air",
+          "scale": 1.55,
+          "originX": 50,
+          "originY": 32,
+          "text": "Wide sunlit windows, brick wings, and a sweeping open courtyard — designed deliberately far from crowded, smoky London alleys to give abandoned infants a fighting chance at life."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Coat of Arms Gate",
+          "scale": 1.8,
+          "originX": 50,
+          "originY": 60,
+          "text": "Over the central brick entrance sits the carved emblem of sea captain Thomas Coram’s charity, funded by donations, art exhibitions, and Handel’s concerts rather than the state."
+        },
+        {
+          "id": "b3",
+          "label": "3. Voluntary Care in Georgian Britain",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 48,
+          "text": "Georgian hospitals marked a turning point from medieval alms toward dedicated medical charities — though most ordinary sick people still waited a century for proper public health laws."
+        }
+      ]
+    },
+    {
+      "id": "aqahp_pc_08_emi_ct_scanner",
+      "mode": "source_tour",
+      "voiceKey": "rev_male_northern_gb",
+      "title": "The First EMI Brain CT Scanner",
+      "eyebrow": "Archival Photograph · 1970s",
+      "image": "/images/aqa_health_people/l14_b4_emi_ct_scanner.jpg",
+      "credit": "Wellcome / Archival Scan · Public Domain",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Head-Only Aperture",
+          "scale": 1.7,
+          "originX": 72,
+          "originY": 42,
+          "text": "Look how tight that circular ring is — early CT scanners could image only a patient’s head, sliding them gently into the dark humming cabinet on a flat steel trolley."
+        },
+        {
+          "id": "b2",
+          "label": "2. Tiny EMI Badge",
+          "scale": 1.9,
+          "originX": 89,
+          "originY": 12,
+          "text": "Right up in the top corner sits the small rectangular badge reading EMI Scanner — funded partly by the massive record-company profits from the Beatles."
+        },
+        {
+          "id": "b3",
+          "label": "3. Seeing Inside Without a Knife",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 52,
+          "text": "Godfrey Hounsfield’s invention turned X-rays and computer maths into crisp cross-section slices — letting surgeons spot tumours and strokes before ever picking up a scalpel."
+        }
+      ]
     }
   ]
 }

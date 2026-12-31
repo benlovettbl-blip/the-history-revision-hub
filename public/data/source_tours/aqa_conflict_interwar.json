@@ -1998,6 +1998,174 @@
       ],
       "targetStage": 2,
       "audioHash": "4ee29cbc20fe"
+    },
+    "aqaci_pc_02_hall_of_mirrors": {
+      "mode": "source_tour",
+      "voice": "HistoryStep Female — Modern British (30s)",
+      "voiceKey": "rev_female_modern_gb",
+      "voiceGender": "female",
+      "title": "Signing the Treaty inside the Hall of Mirrors",
+      "eyebrow": "Archival Photograph · 28 June 1919",
+      "image": "/images/aqa_conflict_interwar/unit_cover_versailles_hall_of_mirrors_1919.jpg",
+      "audio": "/audio/source_tours/aqaci_pc_02_hall_of_mirrors.mp3",
+      "audioHash": "7a690b40f5eda863",
+      "credit": "Edward N. Jackson / US Signal Corps · Public Domain",
+      "durationSec": 28.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Glass Walls & Towering Arches",
+          "startSec": 0,
+          "scale": 1.55,
+          "originX": 22,
+          "originY": 36,
+          "subtitle": "Sunlight floods off seventeen towering mirrored arches down the palace gallery where Germany had triumphantly proclaimed its own empire forty-eight years earlier."
+        },
+        {
+          "id": "b2",
+          "label": "2. Distant Signing Table",
+          "startSec": 8.4,
+          "scale": 1.9,
+          "originX": 54,
+          "originY": 54,
+          "subtitle": "Far down the sea of dark coats sits the long signing table — buried beneath over a thousand diplomats, soldiers, and journalists craning for a glimpse of history."
+        },
+        {
+          "id": "b3",
+          "label": "3. Symbol Chosen to Sting",
+          "startSec": 19,
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 54,
+          "subtitle": "France didn’t pick Versailles for its chandeliers; choosing this exact room stamped defeat and humiliation onto the treaty before a single clause had dried."
+        }
+      ]
+    },
+    "aqaci_pc_04_nansen_league": {
+      "mode": "source_tour",
+      "voice": "HistoryStep Male — Warm Northern English (30s)",
+      "voiceKey": "rev_male_northern_gb",
+      "voiceGender": "male",
+      "title": "The League of Nations Assembly Hall, Geneva",
+      "eyebrow": "Archival Photograph · 1920s",
+      "image": "/images/aqa_conflict_interwar/cinema/l06_nansen_refugee_relief_1920s.jpg",
+      "audio": "/audio/source_tours/aqaci_pc_04_nansen_league.mp3",
+      "audioHash": "099d651fc2683048",
+      "credit": "Fred Boissonnas / League Archive · Public Domain",
+      "durationSec": 32.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Potted Palms & High Bench",
+          "startSec": 0,
+          "scale": 1.7,
+          "originX": 50,
+          "originY": 35,
+          "subtitle": "Under the huge pale arch framed by four potted palms sat the Assembly President — while beneath him gathered delegates speaking for dozens of nations hoping to replace war with talk."
+        },
+        {
+          "id": "b2",
+          "label": "2. Packed Public Galleries",
+          "startSec": 12.3,
+          "scale": 1.65,
+          "originX": 14,
+          "originY": 20,
+          "subtitle": "High up along the wooden balconies leaned reporters and ordinary spectators, eager to believe open diplomacy in Geneva would stop another nineteen fourteen."
+        },
+        {
+          "id": "b3",
+          "label": "3. Quiet Work vs. Missing Teeth",
+          "startSec": 21.5,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 58,
+          "subtitle": "Inside these rows, League agencies genuinely helped refugees and fought disease — yet with no standing army and America absent, fine speeches struggled against ruthless dictators."
+        }
+      ]
+    },
+    "aqaci_pc_06_kellogg_briand": {
+      "mode": "source_tour",
+      "voice": "HistoryStep Female — Educated Scottish (30s)",
+      "voiceKey": "rev_female_scottish_gb",
+      "voiceGender": "female",
+      "title": "Arriving for the Kellogg–Briand Pact, Paris",
+      "eyebrow": "Glass-Plate Photograph · August 1928",
+      "image": "/images/aqa_conflict_interwar/l07_b2_kellogg_briand_1928.jpg",
+      "audio": "/audio/source_tours/aqaci_pc_06_kellogg_briand.mp3",
+      "audioHash": "949fb172c2ff8f7d",
+      "credit": "Agence Rol / BnF · Public Domain",
+      "durationSec": 32.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Top Hat on the Marble Steps",
+          "startSec": 0,
+          "scale": 1.8,
+          "originX": 38,
+          "originY": 42,
+          "subtitle": "Adjusting his glasses beneath a tall silk top hat, German Foreign Minister Gustav Stresemann climbs the grand white staircase at the French Foreign Ministry in Paris."
+        },
+        {
+          "id": "b2",
+          "label": "2. Former Rivals Under One Roof",
+          "startSec": 9.7,
+          "scale": 1.6,
+          "originX": 84,
+          "originY": 28,
+          "subtitle": "Across the stone balustrade, statesmen and photographers greet Germany’s arrival — a sight few could have imagined just five years earlier during the bitter Ruhr crisis."
+        },
+        {
+          "id": "b3",
+          "label": "3. High Hopes, Zero Penalties",
+          "startSec": 19.4,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Over sixty nations signed the promise never to use war as an instrument of policy — yet without a single way to enforce it, optimism alone could not survive the nineteen thirties."
+        }
+      ]
+    },
+    "aqaci_pc_08_spitfires_1939": {
+      "mode": "source_tour",
+      "voice": "HistoryStep Male — Modern British (30s)",
+      "voiceKey": "rev_male_modern_gb",
+      "voiceGender": "male",
+      "title": "Ground Crew & Spitfire Pilot on Readiness",
+      "eyebrow": "RAF Archival Photograph · 1940",
+      "image": "/images/aqa_conflict_interwar/cinema/l11_spitfire_raf_rearmament.jpg",
+      "audio": "/audio/source_tours/aqaci_pc_08_spitfires_1939.mp3",
+      "audioHash": "182db83204984f03",
+      "credit": "Crown Copyright Expired / IWM · Public Domain",
+      "durationSec": 25.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Stepping Off the Cockpit Door",
+          "startSec": 0,
+          "scale": 1.75,
+          "originX": 60,
+          "originY": 42,
+          "subtitle": "Wind-swept hair flying, a Spitfire sergeant pilot swings carefully over the drop-down side flap in his flying boots straight after a sortie."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Man Who Kept It Flying",
+          "startSec": 6.9,
+          "scale": 1.75,
+          "originX": 36,
+          "originY": 46,
+          "subtitle": "Right beside him on the metal wing root stands a ground mechanic in rolled-up shirtsleeves and braces — checking every rivet, bullet hole, and engine rattle before the next scramble."
+        },
+        {
+          "id": "b3",
+          "label": "3. Britain’s Late Rearmament",
+          "startSec": 16.4,
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "By late nineteen thirty-eight, factories raced to turn out sleek metal fighters like this — proving the breathing space bought by appeasement changed the odds in the sky."
+        }
+      ]
     }
   }
 }

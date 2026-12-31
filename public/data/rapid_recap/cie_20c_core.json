@@ -7,7 +7,7 @@
   ],
   "voiceLabel": "2-Voice Studio British — Zero Music",
   "lessonCount": 12,
-  "totalDurationSec": 839.6,
+  "totalDurationSec": 840.7,
   "lessons": [
     {
       "id": "lesson_1",
@@ -203,8 +203,8 @@
       "lensLabel": "3 ANGLES + VERDICT",
       "hookQuestion": "Could Versailles Be Justified by 1923?",
       "audioPath": "/audio/rapid_recap/cie_20c_core/rapid_map_lesson_2.mp3",
-      "totalAudioDuration": 70.12,
-      "avgWpm": 135.2,
+      "totalAudioDuration": 71.23,
+      "avgWpm": 133.1,
       "nodes": [
         {
           "tag": "POLITICAL SHOCK",
@@ -338,41 +338,41 @@
         {
           "stageIdx": 3,
           "start": 27.275,
-          "dur": 11.04,
-          "voiceEnd": 10.24,
-          "spoken": "Third, contemporary reactions argued whether Versailles was justified: Keynes warned of ruin, yet Brest-Litovsk precedent showed ruined France needed aid after devastating German attacks."
+          "dur": 12.15,
+          "voiceEnd": 11.35,
+          "spoken": "Third, contemporary reactions argued whether Versailles was justified, Keynes warned of ruin, yet Brest-Litovsk precedent showed ruined France needed aid after devastating German attacks."
         },
         {
           "stageIdx": 4,
-          "start": 38.315,
+          "start": 39.425,
           "dur": 4.81,
           "voiceEnd": 4.43,
           "spoken": "Verdict: Economic shock eclipsed fair aims. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 43.125,
+          "start": 44.235,
           "dur": 5.85,
           "voiceEnd": 5.47,
           "spoken": "On point one, violent uprisings and bitter rumours weakened trust in Germany's young republic."
         },
         {
           "stageIdx": 6,
-          "start": 48.975,
+          "start": 50.085,
           "dur": 7.14,
           "voiceEnd": 6.76,
           "spoken": "Most decisively, point two, hyperinflation ruined ordinary savers and caused deep economic and social shock."
         },
         {
           "stageIdx": 7,
-          "start": 56.115,
+          "start": 57.225,
           "dur": 5.9,
           "voiceEnd": 5.4,
           "spoken": "On point three, contemporary arguments clashed sharply over whether harsh terms could ever be justified."
         },
         {
           "stageIdx": 8,
-          "start": 62.015,
+          "start": 63.125,
           "dur": 8.11,
           "voiceEnd": 7.36,
           "spoken": "Or argue: Allies pointed to Brest-Litovsk and ruined French towns as real arguments that reparations could be justified."
@@ -388,8 +388,8 @@
       "lensLabel": "3 TESTS + VERDICT",
       "hookQuestion": "How Successful Was the 1920s League?",
       "audioPath": "/audio/rapid_recap/cie_20c_core/rapid_map_lesson_3.mp3",
-      "totalAudioDuration": 71.56,
-      "avgWpm": 134.2,
+      "totalAudioDuration": 72.23,
+      "avgWpm": 132.9,
       "nodes": [
         {
           "tag": "WEAK FOUNDATIONS",
@@ -509,55 +509,55 @@
         {
           "stageIdx": 1,
           "start": 6.129,
-          "dur": 9.25,
-          "voiceEnd": 8.83,
-          "spoken": "First, League organisation and membership held real weaknesses: the absence of the USA, no army of its own, and a slow unanimous voting rule."
+          "dur": 9.47,
+          "voiceEnd": 9.05,
+          "spoken": "First, League organisation and membership held real weaknesses. The absence of the USA, no army of its own, and a slow unanimous voting rule."
         },
         {
           "stageIdx": 2,
-          "start": 15.379,
-          "dur": 11.51,
-          "voiceEnd": 11.09,
-          "spoken": "Second, 1920s peacekeeping stayed mixed: Aaland Islands and Bulgaria calmed disputes, yet Vilna was lost in 1920 and Corfu in 1923 left Greece bullied by Italy."
+          "start": 15.599,
+          "dur": 12.11,
+          "voiceEnd": 11.69,
+          "spoken": "Second, 1920s peacekeeping stayed mixed, Aaland Islands and Bulgaria calmed disputes, yet Vilna was lost in 1920 and Corfu in 1923 left Greece bullied by Italy."
         },
         {
           "stageIdx": 3,
-          "start": 26.889,
-          "dur": 12.42,
-          "voiceEnd": 11.62,
-          "spoken": "Third, humanitarian work helped refugees, health, working conditions: 400,000 POWs were sent home, typhus and cholera rules spread, and 200,000 were freed from slavery."
+          "start": 27.709,
+          "dur": 12.27,
+          "voiceEnd": 11.47,
+          "spoken": "Third, humanitarian work helped refugees, health, working conditions, 400,000 POWs were sent home, typhus and cholera rules spread, and 200,000 were freed from slavery."
         },
         {
           "stageIdx": 4,
-          "start": 39.309,
+          "start": 39.979,
           "dur": 4.7,
           "voiceEnd": 4.32,
           "spoken": "Verdict: Structural flaws limited real success. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 44.009,
+          "start": 44.679,
           "dur": 6.46,
           "voiceEnd": 6.08,
           "spoken": "Most decisively, point one, missing powers and no army left Geneva weak against determined states."
         },
         {
           "stageIdx": 6,
-          "start": 50.469,
+          "start": 51.139,
           "dur": 6.78,
           "voiceEnd": 6.4,
           "spoken": "On point two, peacekeeping stopped smaller rivals while exposing clear double standards toward powerful states."
         },
         {
           "stageIdx": 7,
-          "start": 57.249,
+          "start": 57.919,
           "dur": 6.54,
           "voiceEnd": 6.04,
           "spoken": "On point three, humanitarian agencies achieved real, lasting relief for hundreds of thousands worldwide."
         },
         {
           "stageIdx": 8,
-          "start": 63.789,
+          "start": 64.459,
           "dur": 7.77,
           "voiceEnd": 7.02,
           "spoken": "Or argue: Aaland Islands, Upper Silesia, and Nansen's refugee work proved Geneva could succeed when powers cooperated."
@@ -758,8 +758,8 @@
       "lensLabel": "3 STEPS + VERDICT",
       "hookQuestion": "Why Was Hitler Unchecked, 1933–1938?",
       "audioPath": "/audio/rapid_recap/cie_20c_core/rapid_map_lesson_5.mp3",
-      "totalAudioDuration": 72.42,
-      "avgWpm": 128.4,
+      "totalAudioDuration": 72.21,
+      "avgWpm": 128.8,
       "nodes": [
         {
           "tag": "AIMS & LEGACY",
@@ -879,55 +879,55 @@
         {
           "stageIdx": 1,
           "start": 6.68,
-          "dur": 10.82,
-          "voiceEnd": 10.4,
-          "spoken": "First, Hitler's foreign policy exploited long-term Versailles and League of Nations failures: overturning Versailles, Lebensraum in the East, uniting Germans, and ending communism."
+          "dur": 10.61,
+          "voiceEnd": 10.19,
+          "spoken": "First, Hitler's foreign policy exploited long-term Versailles and League of Nations failures. Overturning Versailles, Lebensraum in the East, uniting Germans, and ending communism."
         },
         {
           "stageIdx": 2,
-          "start": 17.5,
+          "start": 17.29,
           "dur": 11.4,
           "voiceEnd": 10.98,
           "spoken": "Second, rearmament built a 550,000 army and Luftwaffe, 90 per cent voted to return in the Saar plebiscite, and 22,000 marched into Rhineland remilitarisation."
         },
         {
           "stageIdx": 3,
-          "start": 28.9,
+          "start": 28.69,
           "dur": 11.63,
           "voiceEnd": 10.83,
           "spoken": "Third, the 1936 Rome-Berlin Axis let Hitler complete Anschluss with Austria, taken March 1938, holding a staged Austrian plebiscite reaching 99 per cent approval."
         },
         {
           "stageIdx": 4,
-          "start": 40.53,
+          "start": 40.32,
           "dur": 4.67,
           "voiceEnd": 4.29,
           "spoken": "Verdict: Rhineland ended allied deterrence. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 45.2,
+          "start": 44.99,
           "dur": 5.82,
           "voiceEnd": 5.44,
           "spoken": "On point one, Hitler's clear goals exploited long-term treaty resentment and weak allied willpower."
         },
         {
           "stageIdx": 6,
-          "start": 51.02,
+          "start": 50.81,
           "dur": 5.96,
           "voiceEnd": 5.58,
           "spoken": "Most decisively, point two, letting Germany rearm and take the Rhineland threw away allied strength."
         },
         {
           "stageIdx": 7,
-          "start": 56.98,
+          "start": 56.77,
           "dur": 6.26,
           "voiceEnd": 5.76,
           "spoken": "On point three, alliances freed Hitler to absorb Austria and encircle democratic Czechoslovakia."
         },
         {
           "stageIdx": 8,
-          "start": 63.24,
+          "start": 63.03,
           "dur": 9.18,
           "voiceEnd": 8.43,
           "spoken": "Or argue: Even without 1936 inaction, Hitler's Lebensraum ambition and Italy's new alliance still drove Germany toward war."
@@ -943,8 +943,8 @@
       "lensLabel": "3 TURNS + VERDICT",
       "hookQuestion": "Why Did War Break Out in September 1939?",
       "audioPath": "/audio/rapid_recap/cie_20c_core/rapid_map_lesson_6.mp3",
-      "totalAudioDuration": 68.78,
-      "avgWpm": 134.3,
+      "totalAudioDuration": 68.92,
+      "avgWpm": 134.1,
       "nodes": [
         {
           "tag": "APPEASEMENT",
@@ -1064,55 +1064,55 @@
         {
           "stageIdx": 1,
           "start": 5.56,
-          "dur": 10.02,
-          "voiceEnd": 9.6,
-          "spoken": "First, arguments for and against appeasement clashed: Britain needed time to rearm and feared bombing London, yet Churchill called it weak and warned against concessions."
+          "dur": 10.16,
+          "voiceEnd": 9.74,
+          "spoken": "First, arguments for and against appeasement clashed, Britain needed time to rearm and feared bombing London, yet Churchill called it weak and warned against concessions."
         },
         {
           "stageIdx": 2,
-          "start": 15.58,
+          "start": 15.72,
           "dur": 12.01,
           "voiceEnd": 11.579,
           "spoken": "Second, the Sudetenland crisis ended with September 1938's Munich pact agreement shutting Czechs and USSR out, before March 1939's invasion of Czechoslovakia seized Prague."
         },
         {
           "stageIdx": 3,
-          "start": 27.59,
+          "start": 27.73,
           "dur": 11.47,
           "voiceEnd": 10.67,
           "spoken": "Third, August 1939's Nazi-Soviet Pact let Hitler and Stalin make a secret Poland division; British and French declarations of war followed on 3 September."
         },
         {
           "stageIdx": 4,
-          "start": 39.06,
+          "start": 39.2,
           "dur": 3.94,
           "voiceEnd": 3.56,
           "spoken": "Verdict: Hitler's pact gamble sparked war. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 43,
+          "start": 43.14,
           "dur": 6.18,
           "voiceEnd": 5.8,
           "spoken": "On point one, appeasement bought vital rearming time yet emboldened Hitler and alienated Stalin."
         },
         {
           "stageIdx": 6,
-          "start": 49.18,
+          "start": 49.32,
           "dur": 5.66,
           "voiceEnd": 5.28,
           "spoken": "On point two, invading Czechoslovakia proved Hitler lied and ended appeasement policy completely."
         },
         {
           "stageIdx": 7,
-          "start": 54.84,
+          "start": 54.98,
           "dur": 6.74,
           "voiceEnd": 6.24,
           "spoken": "Most decisively, point three, the Nazi-Soviet Pact removed two-front fear and unlocked immediate war."
         },
         {
           "stageIdx": 8,
-          "start": 61.58,
+          "start": 61.72,
           "dur": 7.2,
           "voiceEnd": 6.45,
           "spoken": "Or argue: Years of appeasement convinced Hitler that Britain and France lacked courage to honour their Polish pledge."
@@ -1313,8 +1313,8 @@
       "lensLabel": "3 CLASHES + VERDICT",
       "hookQuestion": "Who Was More to Blame for the Cold War?",
       "audioPath": "/audio/rapid_recap/cie_20c_core/rapid_map_lesson_8.mp3",
-      "totalAudioDuration": 71.51,
-      "avgWpm": 132.6,
+      "totalAudioDuration": 70.91,
+      "avgWpm": 133.7,
       "nodes": [
         {
           "tag": "US CONTAINMENT",
@@ -1434,55 +1434,55 @@
         {
           "stageIdx": 1,
           "start": 5.475,
-          "dur": 11.25,
-          "voiceEnd": 10.83,
-          "spoken": "First, US reaction to Soviet expansion launched containment: Truman Doctrine aid for Greece and Turkey, the 13 billion dollar Marshall Plan, and Comecon's rival bloc."
+          "dur": 10.65,
+          "voiceEnd": 10.23,
+          "spoken": "First, US reaction to Soviet expansion launched containment, Truman Doctrine aid for Greece and Turkey, the 13 billion dollar Marshall Plan, and Comecon's rival bloc."
         },
         {
           "stageIdx": 2,
-          "start": 16.725,
+          "start": 16.125,
           "dur": 10.85,
           "voiceEnd": 10.43,
           "spoken": "Second, the Deutschmark sparked a rift and the Berlin Blockade; during the 324 day Berlin Airlift, Allied planes had flown 2.3 million tons inside."
         },
         {
           "stageIdx": 3,
-          "start": 27.575,
+          "start": 26.975,
           "dur": 12.34,
           "voiceEnd": 11.54,
           "spoken": "Third, 1949 saw the division of Germany into FRG and GDR, NATO founded in April, and Moscow answering with the 1955 Warsaw Pact alliance."
         },
         {
           "stageIdx": 4,
-          "start": 39.915,
+          "start": 39.315,
           "dur": 4.78,
           "voiceEnd": 4.4,
           "spoken": "Verdict: Mutual fear drove both sides. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 44.695,
+          "start": 44.095,
           "dur": 6.52,
           "voiceEnd": 6.14,
           "spoken": "On point one, American dollars and Truman's pledge turned European recovery into superpower rivalry."
         },
         {
           "stageIdx": 6,
-          "start": 51.215,
+          "start": 50.615,
           "dur": 6.42,
           "voiceEnd": 6.04,
           "spoken": "On point two, blockading West Berlin backfired publicly and deepened hostility across divided Germany."
         },
         {
           "stageIdx": 7,
-          "start": 57.635,
+          "start": 57.035,
           "dur": 6.09,
           "voiceEnd": 5.59,
           "spoken": "Most decisively, point three, rival actions by both powers locked Europe into armed camps."
         },
         {
           "stageIdx": 8,
-          "start": 63.725,
+          "start": 63.125,
           "dur": 7.78,
           "voiceEnd": 7.03,
           "spoken": "Or argue: Stalin's blockade starving 2.2 million civilians pushed Europe closer to war than any Western aid plan."

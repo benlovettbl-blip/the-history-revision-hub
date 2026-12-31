@@ -1,0 +1,90 @@
+{
+  "unitId": "ks1_great_fire_of_london",
+  "version": 1,
+  "tours": {
+    "ks1_pc_01_great_fire": {
+      "mode": "source_tour",
+      "voice": "Arthur — Cosy Storytelling Grandad",
+      "voiceKey": "ks1_story_grandad",
+      "voiceGender": "male",
+      "title": "The Great Fire of London, 1666",
+      "eyebrow": "Old Painting · 1666",
+      "image": "/units/ks1_great_fire_of_london/assets/cover_great_fire_london.jpg",
+      "audio": "/audio/source_tours/ks1_pc_01_great_fire.mp3",
+      "audioHash": "48a21d6385a04f1b",
+      "credit": "17th-Century Dutch School · Public Domain",
+      "durationSec": 32,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Flames Over Old Houses",
+          "startSec": 0,
+          "scale": 1.65,
+          "originX": 46,
+          "originY": 50,
+          "subtitle": "Oh my, look at that glowing night sky! Bright orange flames leap high above the crowded wooden roofs of old London."
+        },
+        {
+          "id": "b2",
+          "label": "2. Escape Along the River",
+          "startSec": 10.4,
+          "scale": 1.65,
+          "originX": 20,
+          "originY": 78,
+          "subtitle": "Down on the water, tiny wooden boats hurry away from the heat. Families packed everything they loved onto carts and barges."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Stone Tower Stands",
+          "startSec": 20.9,
+          "scale": 1.5,
+          "originX": 84,
+          "originY": 48,
+          "subtitle": "Look over on the right. The strong stone walls of the Tower of London stayed safe when wooden homes burned down."
+        }
+      ]
+    },
+    "ks1_pc_02_pepys_bookcase": {
+      "mode": "source_tour",
+      "voice": "Sam — Lively London Explorer",
+      "voiceKey": "ks1_london_male",
+      "voiceGender": "male",
+      "title": "Samuel Pepys’s Tall Bookcase",
+      "eyebrow": "Real Object · 1666",
+      "image": "/units/ks1_great_fire_of_london/assets/pepys_diary_book_archive.jpg",
+      "audio": "/audio/source_tours/ks1_pc_02_pepys_bookcase.mp3",
+      "audioHash": "48cea19ce024bcd2",
+      "credit": "Pepys Library Photograph · Public Domain",
+      "durationSec": 28.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Glass Doors Full of Books",
+          "startSec": 0,
+          "scale": 1.7,
+          "originX": 34,
+          "originY": 44,
+          "subtitle": "Look at this tall, shiny oak cupboard behind the glass panes! It kept Samuel Pepys’s favourite books neat, clean, and safe."
+        },
+        {
+          "id": "b2",
+          "label": "2. Secret Diary Inside",
+          "startSec": 9.4,
+          "scale": 1.65,
+          "originX": 52,
+          "originY": 60,
+          "subtitle": "Inside cases just like this sat his famous little diaries. He wrote them in a secret code about the Great Fire!"
+        },
+        {
+          "id": "b3",
+          "label": "3. Cosy Old Study Room",
+          "startSec": 18.8,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Next to the fireplace and wooden desk, those tiny handwritten pages help us know what happened nearly four hundred years ago."
+        }
+      ]
+    }
+  }
+}

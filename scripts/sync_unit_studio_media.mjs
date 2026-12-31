@@ -29,6 +29,7 @@ import { fileURLToPath } from 'node:url';
 import {
   UNIT_VOICE_ASSIGNMENTS,
   getUnitVoicePersona,
+  getUnitLessonVoicePersona,
   resolveGeminiApiKey,
   ensureHouseVoiceId,
 } from './studio_voice_registry.mjs';
@@ -1220,9 +1221,11 @@ async function syncSingleUnit(unitId, { initAudio = false, forceAudio = false, s
   const unitPayload = rawJson.data || rawJson;
   const lessons = Array.isArray(unitPayload.lessons) ? unitPayload.lessons : [];
   const persona = getUnitVoicePersona(unitId);
+  const lessonPersona = getUnitLessonVoicePersona(unitId);
   const courseFooterTitle = String(unitPayload.title || unitId).replace(/^Paper\s+\d+:\s*/i, '');
 
   const ttsJobs = [];
+  const lessonTtsJobs = [];
 
   // =========================================================================
   // PART 1: 1-PAGE VISUAL STORY SHEETS (HTML + PROVENANCE + CO-ADAPTATION + AUDIO HASHES)
@@ -1413,10 +1416,10 @@ async function syncSingleUnit(unitId, { initAudio = false, forceAudio = false, s
   if (existingLessonManifest || initAudio) {
     const lessonHashes = existingLessonManifest || {
       unitId,
-      voiceKey: persona.key,
+      voiceKey: lessonPersona.key,
       blocks: {},
     };
-    lessonHashes.voiceKey = persona.key;
+    lessonHashes.voiceKey = lessonPersona.key;
 
     let totalProseBlocks = 0;
     let cachedProseBlocks = 0;
@@ -1432,7 +1435,7 @@ async function syncSingleUnit(unitId, { initAudio = false, forceAudio = false, s
         const blockKey = `${lesson.id}_b${idx + 1}`;
         const outMp3Path = path.join(lessonAudioDir, `${blockKey}.mp3`);
         const r2RelKey = `audio/lessons/${unitId}/${blockKey}.mp3`;
-        const contentHash = sha256(`${persona.key}::${spokenText}`);
+        const contentHash = sha256(`${lessonPersona.key}::${spokenText}`);
         const prev = lessonHashes.blocks[blockKey];
         const mp3Exists = isClipCachedOnDiskOrR2(outMp3Path, r2RelKey);
 
@@ -1441,7 +1444,7 @@ async function syncSingleUnit(unitId, { initAudio = false, forceAudio = false, s
           return;
         }
 
-        ttsJobs.push({
+        lessonTtsJobs.push({
           label: `lessons/${unitId}/${blockKey}.mp3`,
           text: spokenText,
           outMp3Path,
@@ -1474,7 +1477,8 @@ async function syncSingleUnit(unitId, { initAudio = false, forceAudio = false, s
   // =========================================================================
   const hasLessonAudio = fs.existsSync(lessonHashPath);
 
-  if (ttsJobs.length === 0) {
+  const totalPendingJobs = ttsJobs.length + lessonTtsJobs.length;
+  if (totalPendingJobs === 0) {
     if (hasLessonAudio && ! fs.existsSync(path.join(lessonAudioDir, 'timings.json'))) {
       const alignedCount = buildUnitLessonTimingsJson(ROOT, unitId);
       console.log(`⏱️  [Acoustic Timings · ${unitId}] Generated exact sentence timestamps for ${alignedCount} blocks.`);
@@ -1501,20 +1505,26 @@ async function syncSingleUnit(unitId, { initAudio = false, forceAudio = false, s
   }
 
   if (skipTts) {
-    console.log(`⏭️  [Studio Media Engine · ${unitId}] --skip-tts set; ${ttsJobs.length} clip(s) pending synthesis.`);
+    console.log(`⏭️  [Studio Media Engine · ${unitId}] --skip-tts set; ${totalPendingJobs} clip(s) pending synthesis.`);
     return;
   }
 
   const apiKey = resolveGeminiApiKey();
   if (!apiKey) {
     console.warn(
-      `⚠️  [Studio Media Engine · ${unitId}] GEMINI_API_KEY not found in environment/.env; skipping ${ttsJobs.length} pending TTS clip(s).`,
+      `⚠️  [Studio Media Engine · ${unitId}] GEMINI_API_KEY not found in environment/.env; skipping ${totalPendingJobs} pending TTS clip(s).`,
     );
     return;
   }
 
-  const voiceId = await ensureHouseVoiceId(apiKey, persona.key);
-  await runDualLaneQueue(apiKey, voiceId, persona, ttsJobs, { realtime });
+  if (ttsJobs.length > 0) {
+    const voiceId = await ensureHouseVoiceId(apiKey, persona.key);
+    await runDualLaneQueue(apiKey, voiceId, persona, ttsJobs, { realtime });
+  }
+  if (lessonTtsJobs.length > 0) {
+    const lessonVoiceId = await ensureHouseVoiceId(apiKey, lessonPersona.key);
+    await runDualLaneQueue(apiKey, lessonVoiceId, lessonPersona, lessonTtsJobs, { realtime });
+  }
 
   if (hasLessonAudio) {
     const alignedCount = buildUnitLessonTimingsJson(ROOT, unitId);
@@ -1538,7 +1548,7 @@ async function syncSingleUnit(unitId, { initAudio = false, forceAudio = false, s
       }
     }
   }
-  console.log(`🎉 [Studio Media Engine · ${unitId}] Synthesized ${ttsJobs.length} clip(s) & locked SHA-256 hashes!`);
+  console.log(`🎉 [Studio Media Engine · ${unitId}] Synthesized ${totalPendingJobs} clip(s) & locked SHA-256 hashes!`);
 }
 
 function autoSyncAudioToR2IfConfigured(skipR2) {

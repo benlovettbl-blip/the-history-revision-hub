@@ -5222,4 +5222,204 @@ export const MASTERPIECES_DATA = [
       "reveal": "Uniformed Imperial Russian soldiers standing peacefully beside the demonstrators instead of clearing the street with rifles."
     }
   },
+  {
+    "id": "granada_surrender_1492",
+    "weekTitle": "Masterpiece Archive · Renaissance Spain",
+    "title": "The Surrender of Granada (1492)",
+    "artist": "Francisco Pradilla y Ortiz",
+    "artistDates": "1848–1921",
+    "date": "1882",
+    "medium": "Oil on canvas",
+    "location": "Public Domain Archive",
+    "dimensions": "330 cm × 550 cm",
+    "image": "/images/spain_new_world/l01_banner_granada_1492.jpg",
+    "curatorBadge": "19th-Century History Painting · Spain 1492",
+    "curatorHook": "Painted nearly four centuries after 1492, Pradilla stages Emir Boabdil handing over the keys of Granada to Ferdinand and Isabella — closing eight centuries of Muslim rule in Spain.",
+    "thematicLinks": ["Reconquista & Granada (1492)", "Columbus & Atlantic Voyages", "History Painting as National Myth"],
+    "starterQuestions": [
+      { "step": 1, "timeRange": "03:00 – 02:00", "phaseName": "Forensic Look", "badge": "Silent Observation", "color": "#f59e0b", "icon": "fa-magnifying-glass", "question": "Compare the posture, horses, and colours of Boabdil’s riders on the left with Ferdinand and Isabella’s court on the right. How has the painter tipped the balance?", "teacherHint": "Point pupils to the muddy foreground road, the black vs. white horse, and the towering royal standards." },
+      { "step": 2, "timeRange": "02:00 – 00:30", "phaseName": "Turn & Talk", "badge": "Paired Discussion", "color": "#8b5cf6", "icon": "fa-comments", "question": "This canvas was painted in 1882 — nearly 400 years after 1492. Why would a 19th-century Spanish artist present this event so triumphantly?", "teacherHint": "Connect the painting’s drama to national identity and empire-building pride." },
+      { "step": 3, "timeRange": "00:30 – 00:00", "phaseName": "Final Verdict", "badge": "Classroom Consensus", "color": "#ef4444", "icon": "fa-gavel", "question": "Was the fall of Granada mainly an ending, or the direct trigger for Spain’s Atlantic empire?", "teacherHint": "Link January 1492 in Granada to Columbus’s April 1492 contract." }
+    ],
+    "detectiveRiddle": {
+      "title": "The Curator’s Detective Challenge",
+      "riddle": "Look past the riders to the misty hillside on the left — what palace fortress watches the surrender?",
+      "reveal": "The Alhambra, the last Muslim royal fortress on the Iberian Peninsula."
+    }
+  },
+  {
+    "id": "nixon_mao_1972",
+    "weekTitle": "Masterpiece Archive · Cold War Diplomacy",
+    "title": "Nixon Meets Mao in Beijing (1972)",
+    "artist": "White House Photo Office",
+    "artistDates": "Official Archive",
+    "date": "21 February 1972",
+    "medium": "Archival gelatin silver photograph",
+    "location": "US National Archives (Public Domain)",
+    "dimensions": "Archival print",
+    "image": "/images/maos_china/l12_b3_nixon_mao_1972.jpg",
+    "curatorBadge": "Cold War Photograph · Sino-US Rapprochement",
+    "curatorHook": "One beaming handshake in a plain curtained room ended twenty-three years of official silence between Washington and Beijing — turning a two-side Cold War into a three-power chess game.",
+    "thematicLinks": ["Sino-Soviet Split", "Mao’s China Foreign Policy", "Triangular Cold War Diplomacy"],
+    "starterQuestions": [
+      { "step": 1, "timeRange": "03:00 – 02:00", "phaseName": "Forensic Look", "badge": "Silent Observation", "color": "#f59e0b", "icon": "fa-magnifying-glass", "question": "Compare Nixon’s and Mao’s facial expressions, clothing, and body language — and notice what is missing from the room behind them.", "teacherHint": "Zero flags or slogans: plain dark curtains kept the image tightly controlled." },
+      { "step": 2, "timeRange": "02:00 – 00:30", "phaseName": "Turn & Talk", "badge": "Paired Discussion", "color": "#8b5cf6", "icon": "fa-comments", "question": "Why did a staunchly anti-communist US president and China’s Communist chairman both want this handshake in 1972?", "teacherHint": "Both feared Moscow after the bitter Sino-Soviet split." },
+      { "step": 3, "timeRange": "00:30 – 00:00", "phaseName": "Final Verdict", "badge": "Classroom Consensus", "color": "#ef4444", "icon": "fa-gavel", "question": "Who gained more from this single photograph — Richard Nixon or Mao Zedong?", "teacherHint": "Weigh Vietnam leverage & re-election vs. UN seat & Soviet deterrence." }
+    ],
+    "detectiveRiddle": {
+      "title": "The Curator’s Detective Challenge",
+      "riddle": "Notice the closed dark doors behind the handshake — why were there no flags or banners on display?",
+      "reveal": "Because formal diplomatic relations did not exist yet; a neutral backdrop prevented domestic backlash on either side."
+    }
+  },
+  {
+    "id": "cnut_emma_liber_vitae_1031",
+    "weekTitle": "Masterpiece Archive · Anglo-Saxon & Viking England",
+    "title": "King Cnut and Queen Emma’s Golden Cross",
+    "artist": "Winchester Abbey Scribe",
+    "artistDates": "11th century",
+    "date": "c. 1031",
+    "medium": "Ink & wash on vellum",
+    "location": "Liber Vitae, New Minster (Public Domain)",
+    "dimensions": "Folio 6r",
+    "image": "/images/pre_1066_britain/pre1066_l4_cnut_emma_liber_vitae.jpg",
+    "curatorBadge": "Anglo-Saxon Manuscript · Royal Propaganda",
+    "curatorHook": "An angel places a crown onto former Viking invader King Cnut while Queen Emma reaches toward a golden altar cross — pure eleventh-century image-making uniting conqueror and Church.",
+    "thematicLinks": ["Viking England & King Cnut", "Queen Emma of Normandy", "Medieval Kingship & Church"],
+    "starterQuestions": [
+      { "step": 1, "timeRange": "03:00 – 02:00", "phaseName": "Forensic Look", "badge": "Silent Observation", "color": "#f59e0b", "icon": "fa-magnifying-glass", "question": "Find Cnut holding his sword on the right and the angel above his head. Why is a Danish conqueror shown being crowned from heaven?", "teacherHint": "Highlight divine legitimacy winning over English subjects." },
+      { "step": 2, "timeRange": "02:00 – 00:30", "phaseName": "Turn & Talk", "badge": "Paired Discussion", "color": "#8b5cf6", "icon": "fa-comments", "question": "Why is Queen Emma labelled by her English name ‘Ælfgyfu’ rather than her Norman birth name?", "teacherHint": "She bridged English continuity, Danish power, and Norman kinship." },
+      { "step": 3, "timeRange": "00:30 – 00:00", "phaseName": "Final Verdict", "badge": "Classroom Consensus", "color": "#ef4444", "icon": "fa-gavel", "question": "Is this drawing mainly about faith — or clever medieval politics?", "teacherHint": "Explore how royal generosity won monastic chronicles and calm rule." }
+    ],
+    "detectiveRiddle": {
+      "title": "The Curator’s Detective Challenge",
+      "riddle": "Look below the royal altar inside the little row of arches — who is looking up with prayer books?",
+      "reveal": "The grateful monks of New Minster, Winchester, praying for Cnut and Emma’s souls."
+    }
+  },
+  {
+    "id": "luttrell_feast_1335",
+    "weekTitle": "Masterpiece Archive · Medieval Daily Life",
+    "title": "Feasting at the High Table",
+    "artist": "Luttrell Psalter Atelier",
+    "artistDates": "14th century",
+    "date": "c. 1335",
+    "medium": "Tempera & gold leaf on parchment",
+    "location": "Luttrell Psalter (Public Domain)",
+    "dimensions": "Illuminated folio",
+    "image": "/images/medieval_lives_and_wars/mlw_l1_plate_feast_luttrell.jpg",
+    "curatorBadge": "Illuminated Manuscript · Medieval Hierarchy",
+    "curatorHook": "Beneath solemn Latin prayer words sits a vivid medieval banquet: lords under starry cloth, tonsured monks alongside noblewomen, and a servant dropping to one knee on bare floor to pass a dish.",
+    "thematicLinks": ["Medieval Society & Hierarchy", "Feasting & Hospitality", "Faith & Everyday Power"],
+    "starterQuestions": [
+      { "step": 1, "timeRange": "03:00 – 02:00", "phaseName": "Forensic Look", "badge": "Silent Observation", "color": "#f59e0b", "icon": "fa-magnifying-glass", "question": "Spot the starry blue cloth behind the diners, the bearded monks, and the servant kneeling in front. What does each detail tell you about rank?", "teacherHint": "Notice who sits, who stands, and who kneels." },
+      { "step": 2, "timeRange": "02:00 – 00:30", "phaseName": "Turn & Talk", "badge": "Paired Discussion", "color": "#8b5cf6", "icon": "fa-comments", "question": "The Latin above translates: ‘In trouble and sorrow I called upon the Lord.’ Why put those words right above a feast?", "teacherHint": "Psalters blended devotion with displays of family wealth." },
+      { "step": 3, "timeRange": "00:30 – 00:00", "phaseName": "Final Verdict", "badge": "Classroom Consensus", "color": "#ef4444", "icon": "fa-gavel", "question": "How reliable is a rich lord’s prayer book for learning about ordinary village meals?", "teacherHint": "Compare the high table’s silver cups and spices against peasant pottage." }
+    ],
+    "detectiveRiddle": {
+      "title": "The Curator’s Detective Challenge",
+      "riddle": "Find the kneeling servant below the tablecloth — why is he crouching instead of standing upright?",
+      "reveal": "Strict noble etiquette demanded servants kneel low when presenting platters to the lord’s high table."
+    }
+  },
+  {
+    "id": "hogarth_noon_1738",
+    "weekTitle": "Masterpiece Archive · Migration & Georgian London",
+    "title": "Hogarth’s Noon: Huguenots in Soho",
+    "artist": "William Hogarth",
+    "artistDates": "1697–1764",
+    "date": "1738",
+    "medium": "Etching & engraving on laid paper",
+    "location": "Public Domain Archive",
+    "dimensions": "49 cm × 40 cm",
+    "image": "/images/aqa_migration_empires/l08_s2_hogarth_noon_huguenots.jpg",
+    "curatorBadge": "Georgian Engraving · Huguenot London",
+    "curatorHook": "One narrow stone gutter divides London in half: fashionable French Huguenot refugees emerging calmly from church on the right, versus chaotic English street life and a smashed pie on the left.",
+    "thematicLinks": ["Huguenot Refugees in Britain", "18th-Century London", "Migration & Cultural Exchange"],
+    "starterQuestions": [
+      { "step": 1, "timeRange": "03:00 – 02:00", "phaseName": "Forensic Look", "badge": "Silent Observation", "color": "#f59e0b", "icon": "fa-magnifying-glass", "question": "Trace the stone gutter down the middle. List three contrasts between the French church side on the right and the tavern side on the left.", "teacherHint": "Spot the silk coats, little boy’s sword, smashed pie, and girl scooping food." },
+      { "step": 2, "timeRange": "02:00 – 00:30", "phaseName": "Turn & Talk", "badge": "Paired Discussion", "color": "#8b5cf6", "icon": "fa-comments", "question": "Is Hogarth mocking the French newcomers, laughing at English neighbours — or poking fun at both?", "teacherHint": "Discuss balanced Georgian satire." },
+      { "step": 3, "timeRange": "00:30 – 00:00", "phaseName": "Final Verdict", "badge": "Classroom Consensus", "color": "#ef4444", "icon": "fa-gavel", "question": "What does this street corner reveal about how Huguenot families had settled in London by 1738?", "teacherHint": "Silk weaving, flourishing churches, and everyday integration." }
+    ],
+    "detectiveRiddle": {
+      "title": "The Curator’s Detective Challenge",
+      "riddle": "Look straight up at the distant church clock steeple — what odd everyday object is tangled there?",
+      "reveal": "A stuck paper kite hanging limp above the clock tower!"
+    }
+  },
+  {
+    "id": "kings_bench_court_1460",
+    "weekTitle": "Masterpiece Archive · KS2 Crime & Law",
+    "title": "Inside the Court of King’s Bench",
+    "artist": "English Legal Illuminator",
+    "artistDates": "15th century",
+    "date": "c. 1460",
+    "medium": "Tempera & ink on vellum",
+    "location": "Whaddon Folio (Public Domain)",
+    "dimensions": "Illuminated leaf",
+    "image": "/units/ks2_crime_and_punishment/assets/whaddon_folio_kings_bench_court.jpg",
+    "curatorBadge": "KS2 Archive · Medieval Royal Court",
+    "curatorHook": "Five scarlet-robed judges sit beneath royal shields above a green cloth desk piled with curled parchment rolls — showing how written law replaced older trial-by-ordeal tests.",
+    "thematicLinks": ["KS2 Crime & Punishment", "Medieval Courts & Juries", "Change & Continuity in Law"],
+    "starterQuestions": [
+      { "step": 1, "timeRange": "03:00 – 02:00", "phaseName": "Forensic Look", "badge": "Silent Observation", "color": "#f59e0b", "icon": "fa-magnifying-glass", "question": "Count the red-robed judges at the top and look at the green table below them. What clues tell you who is in charge?", "teacherHint": "Height, royal coats of arms, and clerks writing down every word." },
+      { "step": 2, "timeRange": "02:00 – 00:30", "phaseName": "Turn & Talk", "badge": "Paired Discussion", "color": "#8b5cf6", "icon": "fa-comments", "question": "How is this courtroom similar to — and different from — a courtroom today?", "teacherHint": "Notice written records & judges (similar) vs. leg-irons (different)." },
+      { "step": 3, "timeRange": "00:30 – 00:00", "phaseName": "Final Verdict", "badge": "Classroom Consensus", "color": "#ef4444", "icon": "fa-gavel", "question": "Was a royal court with written rolls fairer than trial by hot iron?", "teacherHint": "Encourage simple evidence-based comparison." }
+    ],
+    "detectiveRiddle": {
+      "title": "The Curator’s Detective Challenge",
+      "riddle": "Look closely at the long green table — what two tools do clerks need to record the judge’s words?",
+      "reveal": "Curled parchment scrolls and dark inkwells!"
+    }
+  },
+  {
+    "id": "visored_bascinet_1425",
+    "weekTitle": "Masterpiece Archive · KS1 Castles & Knights",
+    "title": "A Knight’s Visored Bascinet Helmet",
+    "artist": "Italian Armourer Workshop",
+    "artistDates": "15th century",
+    "date": "c. 1425",
+    "medium": "Forged steel & iron hinge",
+    "location": "Museum Archive (CC0)",
+    "dimensions": "Real knight’s helmet",
+    "image": "/images/ks1_castles_and_monarchs/museum/visored_bascinet_helmet_1425.jpg",
+    "curatorBadge": "KS1 Real Object · Medieval Armour",
+    "curatorHook": "Hammered from solid steel with a tiny eye slit and hinged flip-up visor, this pointed helmet let medieval knights breathe fresh air between battles while glancing arrows straight off the top.",
+    "thematicLinks": ["KS1 Castles & Monarchs", "Materials Then & Now", "Everyday Life of Knights"],
+    "starterQuestions": [
+      { "step": 1, "timeRange": "03:00 – 02:00", "phaseName": "Forensic Look", "badge": "Silent Observation", "color": "#f59e0b", "icon": "fa-magnifying-glass", "question": "Find the eye slit, the side hinge, and the tiny bottom pin. Why is the top of the helmet shaped like a steep point?", "teacherHint": "Swords and arrows slid right off a curved point!" },
+      { "step": 2, "timeRange": "02:00 – 00:30", "phaseName": "Turn & Talk", "badge": "Paired Discussion", "color": "#8b5cf6", "icon": "fa-comments", "question": "Would it feel hot, heavy, or hard to see inside this helmet? What do you think knights did to cool down?", "teacherHint": "Flip the visor up on its little side hinge!" },
+      { "step": 3, "timeRange": "00:30 – 00:00", "phaseName": "Final Verdict", "badge": "Classroom Consensus", "color": "#ef4444", "icon": "fa-gavel", "question": "Would you rather protect your head with a wool hat, wood, or heavy steel?", "teacherHint": "Compare weight vs. safety." }
+    ],
+    "detectiveRiddle": {
+      "title": "The Curator’s Detective Challenge",
+      "riddle": "Spot the tiny metal hinge on the left cheek — what clever job did it do?",
+      "reveal": "It let the knight lift the visor mask upward to breathe, drink, and talk clearly!"
+    }
+  },
+  {
+    "id": "wooden_rocking_horse_1937",
+    "weekTitle": "Masterpiece Archive · KS1 Toys Long Ago",
+    "title": "A Hand-Painted Wooden Rocking Horse",
+    "artist": "Helen E. Gilman",
+    "artistDates": "20th century",
+    "date": "1937",
+    "medium": "Watercolour & pencil on paper",
+    "location": "Index of American Design (CC0)",
+    "dimensions": "Museum watercolour plate",
+    "image": "/units/ks1_toys_homes_seaside/assets/wooden_rocking_horse.jpg",
+    "curatorBadge": "KS1 Archive · Toys Long Ago",
+    "curatorHook": "No plastic, no batteries, no flashing screens — just carved red-painted wood, long twin rockers, and a stitched plaid cloth saddle built to last for generations.",
+    "thematicLinks": ["KS1 Toys & Homes", "Comparing Old & New Toys", "Handmade Materials"],
+    "starterQuestions": [
+      { "step": 1, "timeRange": "03:00 – 02:00", "phaseName": "Forensic Look", "badge": "Silent Observation", "color": "#f59e0b", "icon": "fa-magnifying-glass", "question": "What materials was this toy made from? Can you find any plastic or batteries anywhere on the horse?", "teacherHint": "Point out the curved wood rockers and stitched cloth saddle." },
+      { "step": 2, "timeRange": "02:00 – 00:30", "phaseName": "Turn & Talk", "badge": "Paired Discussion", "color": "#8b5cf6", "icon": "fa-comments", "question": "How is this toy similar to — and different from — a toy you play with at home today?", "teacherHint": "Compare wood/cloth/imagination with plastic/electronics." },
+      { "step": 3, "timeRange": "00:30 – 00:00", "phaseName": "Final Verdict", "badge": "Classroom Consensus", "color": "#ef4444", "icon": "fa-gavel", "question": "Which toy from your bedroom might still be in a museum in a hundred years?", "teacherHint": "Encourage thinking about sturdy materials." }
+    ],
+    "detectiveRiddle": {
+      "title": "The Curator’s Detective Challenge",
+      "riddle": "Peek in the bottom-right corner — what tiny clue proves this is a museum artist’s drawing?",
+      "reveal": "Pencil notes reading ‘Fig 323 Page 143’ from a 1937 museum toy record book!"
+    }
+  },
 ];

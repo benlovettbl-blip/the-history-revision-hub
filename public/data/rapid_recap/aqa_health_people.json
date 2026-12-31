@@ -8,7 +8,7 @@
   ],
   "voiceLabel": "2-Voice Studio British — Zero Music",
   "lessonCount": 16,
-  "totalDurationSec": 1198.7,
+  "totalDurationSec": 1199.6,
   "lessons": [
     {
       "id": "lesson_1",
@@ -19,8 +19,8 @@
       "lensLabel": "3 FACTORS + VERDICT",
       "hookQuestion": "Why Did Ancient Theories Rule Medieval Medicine?",
       "audioPath": "/audio/rapid_recap/aqa_health_people/rapid_map_lesson_1.mp3",
-      "totalAudioDuration": 69.96,
-      "avgWpm": 140.7,
+      "totalAudioDuration": 69.8,
+      "avgWpm": 141,
       "nodes": [
         {
           "tag": "GOD & ASTROLOGY",
@@ -147,48 +147,48 @@
         {
           "stageIdx": 2,
           "start": 15.05,
-          "dur": 10.34,
-          "voiceEnd": 9.92,
-          "spoken": "Second, natural approaches followed Hippocrates and Galen: keeping the Four Humours in balance using the Theory of Opposites, alongside strong miasma foul-air fear."
+          "dur": 10.18,
+          "voiceEnd": 9.76,
+          "spoken": "Second, natural approaches followed Hippocrates and Galen. Keeping the Four Humours in balance using the Theory of Opposites, alongside strong miasma foul-air fear."
         },
         {
           "stageIdx": 3,
-          "start": 25.39,
+          "start": 25.23,
           "dur": 10.16,
           "voiceEnd": 9.36,
           "spoken": "Third, university doctors spent 7 to 10 years in Latin study, checking urine flasks and pulse beats before ordering weakening bloodletting and harsh purging."
         },
         {
           "stageIdx": 4,
-          "start": 35.55,
+          "start": 35.39,
           "dur": 5.02,
           "voiceEnd": 4.64,
           "spoken": "Verdict: Church authority froze ancient ideas. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 40.57,
+          "start": 40.41,
           "dur": 7.26,
           "voiceEnd": 6.88,
           "spoken": "Most decisively, point one, tying illness to sin limited medical progress by shielding ancient Church-approved books."
         },
         {
           "stageIdx": 6,
-          "start": 47.83,
+          "start": 47.67,
           "dur": 6.297,
           "voiceEnd": 5.926,
           "spoken": "On point two, coughs and rotting smells made humours and bad air seem logical at sickbeds."
         },
         {
           "stageIdx": 7,
-          "start": 54.127,
+          "start": 53.967,
           "dur": 6.46,
           "voiceEnd": 5.96,
           "spoken": "On point three, high fees and Latin degrees kept physicians loyal to unchallenged ancient cures."
         },
         {
           "stageIdx": 8,
-          "start": 60.587,
+          "start": 60.427,
           "dur": 9.37,
           "voiceEnd": 8.62,
           "spoken": "Or argue: The Four Humours and miasma looked persuasive beside sickbeds because phlegm, blood, and foul drains matched everyday symptoms directly."
@@ -389,8 +389,8 @@
       "lensLabel": "CHANGE VS CONTINUITY + VERDICT",
       "hookQuestion": "Why Were Monasteries Cleaner Than Medieval Towns?",
       "audioPath": "/audio/rapid_recap/aqa_health_people/rapid_map_lesson_3.mp3",
-      "totalAudioDuration": 73.88,
-      "avgWpm": 131.6,
+      "totalAudioDuration": 73.98,
+      "avgWpm": 131.4,
       "nodes": [
         {
           "tag": "MONASTIC HYGIENE",
@@ -517,48 +517,48 @@
         {
           "stageIdx": 2,
           "start": 16.2,
-          "dur": 10.33,
-          "voiceEnd": 9.91,
-          "spoken": "Second, medieval towns tried hard: councils built public river toilets, paid night-time gong farmers to empty cesspits, and hired rakers who cleared street dung."
+          "dur": 10.43,
+          "voiceEnd": 10.01,
+          "spoken": "Second, medieval towns tried hard. Councils built public river toilets, paid night-time gong farmers to empty cesspits, and hired rakers who cleared street dung."
         },
         {
           "stageIdx": 3,
-          "start": 26.53,
+          "start": 26.63,
           "dur": 10.59,
           "voiceEnd": 9.79,
           "spoken": "Third, king’s ordinances like Edward III’s 1349 order and the 1388 Cambridge Statute failed because towns had no regular taxes or paid inspectors."
         },
         {
           "stageIdx": 4,
-          "start": 37.12,
+          "start": 37.22,
           "dur": 5.7,
           "voiceEnd": 5.32,
           "spoken": "Verdict: Weak enforcement maintained urban continuity. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 42.82,
+          "start": 42.92,
           "dur": 6.605,
           "voiceEnd": 6.237,
           "spoken": "On point one, rich river sites let monastic hygiene systems separate clean water supplies from sewage safely."
         },
         {
           "stageIdx": 6,
-          "start": 49.424,
+          "start": 49.524,
           "dur": 6.66,
           "voiceEnd": 6.28,
           "spoken": "On point two, hired cleaners improved street sanitation, overturning the myth that nobody swept medieval towns."
         },
         {
           "stageIdx": 7,
-          "start": 56.084,
+          "start": 56.184,
           "dur": 6.7,
           "voiceEnd": 6.2,
           "spoken": "Most decisively, point three, missing regular taxes and inspectors stopped town hygiene laws lasting."
         },
         {
           "stageIdx": 8,
-          "start": 62.784,
+          "start": 62.884,
           "dur": 11.1,
           "voiceEnd": 10.35,
           "spoken": "Or argue: Monastic waterworks like Canterbury Priory’s 1165 lead pipes and settling tanks proved medieval engineers could already build clean systems when properly funded."
@@ -2794,8 +2794,8 @@
       "lensLabel": "CHANGE VS CONTINUITY + VERDICT",
       "hookQuestion": "How Did the NHS Transform Modern Britain?",
       "audioPath": "/audio/rapid_recap/aqa_health_people/rapid_map_lesson_16.mp3",
-      "totalAudioDuration": 78.86,
-      "avgWpm": 130.9,
+      "totalAudioDuration": 79.81,
+      "avgWpm": 129.3,
       "nodes": [
         {
           "tag": "NHS LAUNCH & BMA",
@@ -2929,41 +2929,41 @@
         {
           "stageIdx": 3,
           "start": 31.51,
-          "dur": 11.11,
-          "voiceEnd": 10.31,
-          "spoken": "Third, seven factors interlocked since 1000: individuals and print spread ideas, war, chance, and science drove breakthroughs, while government and religion shaped lasting change."
+          "dur": 12.053,
+          "voiceEnd": 11.25,
+          "spoken": "Third, seven factors interlocked since 1000. Individuals and print spread ideas, war, chance, and science drove breakthroughs, while government and religion shaped lasting change."
         },
         {
           "stageIdx": 4,
-          "start": 42.62,
+          "start": 43.563,
           "dur": 5.39,
           "voiceEnd": 5.01,
           "spoken": "Verdict: NHS transformed everyday life most. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 48.01,
+          "start": 48.953,
           "dur": 7.409,
           "voiceEnd": 7.031,
           "spoken": "Most decisively, point one, overcoming fierce BMA opposition gave millions free universal NHS care overnight."
         },
         {
           "stageIdx": 6,
-          "start": 55.419,
+          "start": 56.363,
           "dur": 5.664,
           "voiceEnd": 5.29,
           "spoken": "On point two, longer lives and costly scanners forced governments to focus harder on prevention."
         },
         {
           "stageIdx": 7,
-          "start": 61.083,
+          "start": 62.027,
           "dur": 6.23,
           "voiceEnd": 5.73,
           "spoken": "On point three, no single factor worked alone, because government turned breakthroughs into national laws."
         },
         {
           "stageIdx": 8,
-          "start": 67.313,
+          "start": 68.257,
           "dur": 11.55,
           "voiceEnd": 10.8,
           "spoken": "Or argue: Long-term pressures persisted because modern healthcare still fights scarce budgets, ageing-population care, and lifestyle illnesses just as governments once fought slums."

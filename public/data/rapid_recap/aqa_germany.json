@@ -10,7 +10,7 @@
   ],
   "voiceLabel": "2-Voice Studio British — Zero Music",
   "lessonCount": 12,
-  "totalDurationSec": 824.6,
+  "totalDurationSec": 823.8,
   "lessons": [
     {
       "id": "lesson_1",
@@ -21,8 +21,8 @@
       "lensLabel": "3 CAUSES + VERDICT",
       "hookQuestion": "Why Was Wilhelm's Germany Hard to Rule?",
       "audioPath": "/audio/rapid_recap/aqa_germany/rapid_map_lesson_1.mp3",
-      "totalAudioDuration": 71.08,
-      "avgWpm": 128.3,
+      "totalAudioDuration": 70.73,
+      "avgWpm": 128.9,
       "nodes": [
         {
           "tag": "PERSONAL RULE",
@@ -142,55 +142,55 @@
         {
           "stageIdx": 1,
           "start": 4.953,
-          "dur": 9.73,
-          "voiceEnd": 9.31,
-          "spoken": "First, Wilhelm's character drove personal rule: the Kaiser picked the Chancellor, the Bundesrat vetoed bills, and the Reichstag had no real control."
+          "dur": 9.38,
+          "voiceEnd": 8.96,
+          "spoken": "First, Wilhelm's character drove personal rule. The Kaiser picked the Chancellor, the Bundesrat vetoed bills, and the Reichstag had no real control."
         },
         {
           "stageIdx": 2,
-          "start": 14.683,
+          "start": 14.333,
           "dur": 12.02,
           "voiceEnd": 11.6,
           "spoken": "Second, during rapid industrialisation, Krupp and Siemens boomed, 3 million trade union members rose, and the SPD Social Democratic Party won 110 seats in 1912."
         },
         {
           "stageIdx": 3,
-          "start": 26.703,
+          "start": 26.353,
           "dur": 11.32,
           "voiceEnd": 10.52,
           "spoken": "Third, Prussian militarism, ambitious Weltpolitik abroad, and five Navy Laws passed from 1898 to 1912 drained imperial taxes and alarmed rival European powers."
         },
         {
           "stageIdx": 4,
-          "start": 38.023,
+          "start": 37.673,
           "dur": 4.69,
           "voiceEnd": 4.31,
           "spoken": "Verdict: Personal rule froze reform. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 42.713,
+          "start": 42.363,
           "dur": 7.147,
           "voiceEnd": 6.766,
           "spoken": "Most decisively, point one, personal rule blocked reform before Germany's growing tensions finally exploded."
         },
         {
           "stageIdx": 6,
-          "start": 49.859,
+          "start": 49.509,
           "dur": 6.14,
           "voiceEnd": 5.76,
           "spoken": "On point two, workers demanded parliamentary government, yet conservatives still held real state power."
         },
         {
           "stageIdx": 7,
-          "start": 55.999,
+          "start": 55.649,
           "dur": 6.019,
           "voiceEnd": 5.527,
           "spoken": "On point three, the fleet was a costly gamble that divided taxpayers and isolated Germany."
         },
         {
           "stageIdx": 8,
-          "start": 62.018,
+          "start": 61.668,
           "dur": 9.06,
           "voiceEnd": 8.31,
           "spoken": "Or argue: Rapid industrialisation and 110 SPD seats created tensions even a wiser Kaiser would struggle to contain."
@@ -391,7 +391,7 @@
       "lensLabel": "3 CAUSES + VERDICT",
       "hookQuestion": "Why Did Weimar Nearly Collapse (1919–23)?",
       "audioPath": "/audio/rapid_recap/aqa_germany/rapid_map_lesson_3.mp3",
-      "totalAudioDuration": 73.45,
+      "totalAudioDuration": 73.46,
       "avgWpm": 129.9,
       "nodes": [
         {
@@ -519,48 +519,48 @@
         {
           "stageIdx": 2,
           "start": 19.322,
-          "dur": 12.139,
+          "dur": 12.147,
           "voiceEnd": 11.719,
-          "spoken": "Second, Weimar faced political uprisings from both sides: Spartacists in January 1919, the Kapp Putsch in March 1920, and Hitler's Munich Putsch in November 1923."
+          "spoken": "Second, Weimar faced political uprisings from both sides, Spartacists in January 1919, the Kapp Putsch in March 1920, and Hitler's Munich Putsch in November 1923."
         },
         {
           "stageIdx": 3,
-          "start": 31.461,
+          "start": 31.468,
           "dur": 10.96,
           "voiceEnd": 10.16,
           "spoken": "Third, the 1923 Ruhr occupation sparked passive resistance, reckless money printing, and hyperinflation so fierce that a single bread loaf cost 200 billion marks."
         },
         {
           "stageIdx": 4,
-          "start": 42.421,
+          "start": 42.428,
           "dur": 4.66,
           "voiceEnd": 4.28,
           "spoken": "Verdict: Versailles and weak rules came first. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 47.081,
+          "start": 47.088,
           "dur": 5.62,
           "voiceEnd": 5.24,
           "spoken": "Most decisively, point one, weak rules under the President and hated treaty fuelled anger."
         },
         {
           "stageIdx": 6,
-          "start": 52.701,
+          "start": 52.708,
           "dur": 6.02,
           "voiceEnd": 5.64,
           "spoken": "On point two, repeated coups showed Weimar lacked full army loyalty, though none held Berlin."
         },
         {
           "stageIdx": 7,
-          "start": 58.721,
+          "start": 58.728,
           "dur": 6.02,
           "voiceEnd": 5.52,
           "spoken": "On point three, hyperinflation wiped out middle-class savings in Weimar's worst peak crisis."
         },
         {
           "stageIdx": 8,
-          "start": 64.741,
+          "start": 64.748,
           "dur": 8.71,
           "voiceEnd": 7.96,
           "spoken": "Or argue: The 1923 Ruhr occupation and hyperinflation wiped out middle-class savings and pushed Weimar closest to collapse."
@@ -576,8 +576,8 @@
       "lensLabel": "RECOVERY VS CONTINUITY",
       "hookQuestion": "Was 1924–29 a Real Weimar Golden Age?",
       "audioPath": "/audio/rapid_recap/aqa_germany/rapid_map_lesson_4.mp3",
-      "totalAudioDuration": 74.77,
-      "avgWpm": 123.6,
+      "totalAudioDuration": 74.23,
+      "avgWpm": 124.5,
       "nodes": [
         {
           "tag": "ECONOMIC CHANGE",
@@ -711,41 +711,41 @@
         {
           "stageIdx": 3,
           "start": 29.568,
-          "dur": 12.203,
-          "voiceEnd": 11.402,
-          "spoken": "Third, continuity lingered underneath: short-term US loans propped up industry, farm debt climbed from 1927, and traditionalist right-wing backlash opposed modern Weimar culture."
+          "dur": 11.659,
+          "voiceEnd": 10.85,
+          "spoken": "Third, continuity lingered underneath. Short-term US loans propped up industry, farm debt climbed from 1927, and traditionalist right-wing backlash opposed modern Weimar culture."
         },
         {
           "stageIdx": 4,
-          "start": 41.771,
+          "start": 41.227,
           "dur": 5.29,
           "voiceEnd": 4.91,
           "spoken": "Verdict: Fragile recovery hid deep continuity. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 47.061,
+          "start": 46.517,
           "dur": 6.3,
           "voiceEnd": 5.92,
           "spoken": "On point one, stabilised money and American loans ended panic and rebuilt German factories fast."
         },
         {
           "stageIdx": 6,
-          "start": 53.361,
+          "start": 52.817,
           "dur": 6.1,
           "voiceEnd": 5.72,
           "spoken": "On point two, diplomacy restored Germany's status abroad and sparked a fearless creative boom."
         },
         {
           "stageIdx": 7,
-          "start": 59.461,
+          "start": 58.917,
           "dur": 6.6,
           "voiceEnd": 6.1,
           "spoken": "Most decisively, point three, hidden cracks left Weimar fragile, dancing on a dangerous volcano."
         },
         {
           "stageIdx": 8,
-          "start": 66.061,
+          "start": 65.517,
           "dur": 8.71,
           "voiceEnd": 7.96,
           "spoken": "Or argue: Cutting reparations, joining the League, and shrinking Nazi seats to twelve show genuine stability before 1929."

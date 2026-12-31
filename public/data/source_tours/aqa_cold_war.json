@@ -2050,6 +2050,132 @@
         "question": "Why could a non-military space photograph captured during 1968 shift public attitudes toward superpower arms talks in ways diplomatic speeches could not?"
       },
       "audioHash": "0ca7329ca855"
+    },
+    "aqacw_pc_03_berlin_airlift": {
+      "mode": "source_tour",
+      "voice": "HistoryStep Male — Warm Northern English (30s)",
+      "voiceKey": "rev_male_northern_gb",
+      "voiceGender": "male",
+      "title": "Unloading a C-54 Skymaster in Berlin",
+      "eyebrow": "USAF Photograph · 1948",
+      "image": "/images/aqa_cold_war/l04_b2_c54_skymaster_unloading_1948.jpg",
+      "audio": "/audio/source_tours/aqacw_pc_03_berlin_airlift.mp3",
+      "audioHash": "291c3af399d019e6",
+      "credit": "US Air Force Historical Archive · Public Domain",
+      "durationSec": 30,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Brought Across an Ocean",
+          "startSec": 0,
+          "scale": 1.75,
+          "originX": 18,
+          "originY": 52,
+          "subtitle": "Painted on the silver nose are the words Pacific Division. Western airlifts were so desperate for heavy four-engine planes that aircraft were pulled straight off trans-Pacific routes."
+        },
+        {
+          "id": "b2",
+          "label": "2. Cargo Straight Into Lorries",
+          "startSec": 9.9,
+          "scale": 1.8,
+          "originX": 73,
+          "originY": 58,
+          "subtitle": "No time wasted on trolleys — the lorry backs flush against the open cargo door while crews swing sacks of flour and coal straight off the belly."
+        },
+        {
+          "id": "b3",
+          "label": "3. Keeping a City Alive by Sky",
+          "startSec": 19.8,
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Stalin shut the roads and rails expecting West Berlin to surrender to hunger; instead, roaring air corridors fed over two million people through an icy winter."
+        }
+      ]
+    },
+    "aqacw_pc_04_nato_treaty": {
+      "mode": "source_tour",
+      "voice": "HistoryStep Female — Educated Scottish (30s)",
+      "voiceKey": "rev_female_scottish_gb",
+      "voiceGender": "female",
+      "title": "President Truman Signs the NATO Treaty",
+      "eyebrow": "White House Photograph · August 1949",
+      "image": "/images/aqa_cold_war/l04_b5_truman_signing_nato_1949.jpg",
+      "audio": "/audio/source_tours/aqacw_pc_04_nato_treaty.mp3",
+      "audioHash": "41646cdcb8dafefc",
+      "credit": "White House / US National Archives · Public Domain",
+      "durationSec": 33.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. One Pen Stroke in the Oval Office",
+          "startSec": 0,
+          "scale": 1.8,
+          "originX": 52,
+          "originY": 61,
+          "subtitle": "Seated low behind the heavy mahogany desk, Harry Truman dips his pen to sign the North Atlantic Treaty into American law — permanently reversing decades of US isolation."
+        },
+        {
+          "id": "b2",
+          "label": "2. Allied Eyes Watching",
+          "startSec": 11.2,
+          "scale": 1.55,
+          "originX": 48,
+          "originY": 42,
+          "subtitle": "Diplomats and senators crowd tightly behind his chair beneath tall velvet drapes and golden eagle flagpoles, knowing Europe’s security now hinged on one promise: an attack on one meant an attack on all."
+        },
+        {
+          "id": "b3",
+          "label": "3. Two Armed Camps",
+          "startSec": 24.3,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "From this moment, Cold War rivalry locked into permanent military alliances facing each other straight across the heart of divided Europe."
+        }
+      ]
+    },
+    "aqacw_pc_05_u2_aircraft": {
+      "mode": "source_tour",
+      "voice": "HistoryStep Male — Modern British (30s)",
+      "voiceKey": "rev_male_modern_gb",
+      "voiceGender": "male",
+      "title": "Lockheed U-2 High-Altitude Spy Plane",
+      "eyebrow": "Test-Flight Photograph · 1955",
+      "image": "/images/aqa_cold_war/l08_b4_lockheed_u2_aircraft.jpg",
+      "audio": "/audio/source_tours/aqacw_pc_05_u2_aircraft.mp3",
+      "audioHash": "8056487175dda6ce",
+      "credit": "CIA / US Government Archive · Public Domain",
+      "durationSec": 33,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Glider-Long Wings",
+          "startSec": 0,
+          "scale": 1.65,
+          "originX": 28,
+          "originY": 54,
+          "subtitle": "Look at that razor-thin tail and huge sagging wing tipping down on a tiny outrigger wheel. Built almost like a powered glider, the U-2 was stripped to climb seventy thousand feet above Soviet fighters."
+        },
+        {
+          "id": "b2",
+          "label": "2. Camera Nose & High Cockpit",
+          "startSec": 12.2,
+          "scale": 1.75,
+          "originX": 78,
+          "originY": 44,
+          "subtitle": "Packed beneath that sleek silver fuselage rode giant lenses sharp enough to read factory yards and missile pads from the edge of space — completely unseen, American planners hoped."
+        },
+        {
+          "id": "b3",
+          "label": "3. Illusion Shattered Over Sverdlovsk",
+          "startSec": 22.6,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "When a Soviet missile finally downed Gary Powers in May nineteen sixty, the secret plane wreck blew open the Paris Summit and sent Cold War distrust soaring."
+        }
+      ]
     }
   }
 }

@@ -1502,6 +1502,111 @@
           "text": "With zero visible borders across Earth’s atmosphere, images like Earthrise reinforced public pressure on Washington and Moscow to limit nuclear arms under SALT I."
         }
       ]
+    },
+    {
+      "id": "aqacw_pc_03_berlin_airlift",
+      "mode": "source_tour",
+      "voiceKey": "rev_male_northern_gb",
+      "title": "Unloading a C-54 Skymaster in Berlin",
+      "eyebrow": "USAF Photograph · 1948",
+      "image": "/images/aqa_cold_war/l04_b2_c54_skymaster_unloading_1948.jpg",
+      "credit": "US Air Force Historical Archive · Public Domain",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Brought Across an Ocean",
+          "scale": 1.75,
+          "originX": 18,
+          "originY": 52,
+          "text": "Painted on the silver nose are the words Pacific Division. Western airlifts were so desperate for heavy four-engine planes that aircraft were pulled straight off trans-Pacific routes."
+        },
+        {
+          "id": "b2",
+          "label": "2. Cargo Straight Into Lorries",
+          "scale": 1.8,
+          "originX": 73,
+          "originY": 58,
+          "text": "No time wasted on trolleys — the lorry backs flush against the open cargo door while crews swing sacks of flour and coal straight off the belly."
+        },
+        {
+          "id": "b3",
+          "label": "3. Keeping a City Alive by Sky",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Stalin shut the roads and rails expecting West Berlin to surrender to hunger; instead, roaring air corridors fed over two million people through an icy winter."
+        }
+      ]
+    },
+    {
+      "id": "aqacw_pc_04_nato_treaty",
+      "mode": "source_tour",
+      "voiceKey": "rev_female_scottish_gb",
+      "title": "President Truman Signs the NATO Treaty",
+      "eyebrow": "White House Photograph · August 1949",
+      "image": "/images/aqa_cold_war/l04_b5_truman_signing_nato_1949.jpg",
+      "credit": "White House / US National Archives · Public Domain",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. One Pen Stroke in the Oval Office",
+          "scale": 1.8,
+          "originX": 52,
+          "originY": 61,
+          "text": "Seated low behind the heavy mahogany desk, Harry Truman dips his pen to sign the North Atlantic Treaty into American law — permanently reversing decades of US isolation."
+        },
+        {
+          "id": "b2",
+          "label": "2. Allied Eyes Watching",
+          "scale": 1.55,
+          "originX": 48,
+          "originY": 42,
+          "text": "Diplomats and senators crowd tightly behind his chair beneath tall velvet drapes and golden eagle flagpoles, knowing Europe’s security now hinged on one promise: an attack on one meant an attack on all."
+        },
+        {
+          "id": "b3",
+          "label": "3. Two Armed Camps",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 48,
+          "text": "From this moment, Cold War rivalry locked into permanent military alliances facing each other straight across the heart of divided Europe."
+        }
+      ]
+    },
+    {
+      "id": "aqacw_pc_05_u2_aircraft",
+      "mode": "source_tour",
+      "voiceKey": "rev_male_modern_gb",
+      "title": "Lockheed U-2 High-Altitude Spy Plane",
+      "eyebrow": "Test-Flight Photograph · 1955",
+      "image": "/images/aqa_cold_war/l08_b4_lockheed_u2_aircraft.jpg",
+      "credit": "CIA / US Government Archive · Public Domain",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Glider-Long Wings",
+          "scale": 1.65,
+          "originX": 28,
+          "originY": 54,
+          "text": "Look at that razor-thin tail and huge sagging wing tipping down on a tiny outrigger wheel. Built almost like a powered glider, the U-2 was stripped to climb seventy thousand feet above Soviet fighters."
+        },
+        {
+          "id": "b2",
+          "label": "2. Camera Nose & High Cockpit",
+          "scale": 1.75,
+          "originX": 78,
+          "originY": 44,
+          "text": "Packed beneath that sleek silver fuselage rode giant lenses sharp enough to read factory yards and missile pads from the edge of space — completely unseen, American planners hoped."
+        },
+        {
+          "id": "b3",
+          "label": "3. Illusion Shattered Over Sverdlovsk",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 48,
+          "text": "When a Soviet missile finally downed Gary Powers in May nineteen sixty, the secret plane wreck blew open the Paris Summit and sent Cold War distrust soaring."
+        }
+      ]
     }
   ]
 }

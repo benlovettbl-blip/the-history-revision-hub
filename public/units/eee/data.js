@@ -13273,7 +13273,6 @@ export default {
           "type": "written",
           "title": "Source E: Sir Francis Drake’s Dispatch From Cadiz (27 April 1587)",
           "text": "The 19th of April we arrived within Cadiz Road, where we found much shipping; but, among the rest, thirty-two ships of exceeding great burthen, laden, and to be laden, with provision and prepared to furnish the King’s forces.",
-          "content": "Right Honourable, on the nineteenth of this month we arrived within the road of Cadiz, where we found sundry great ships of tremendous burden laden with provisions, biscuits, wine, and great store of hoops and pipe-staves prepared for the King of Spain’s service against England. By God’s mercy we have sunk, burned, and carried away above thirty sail... Look well to the coast of England, for the Duke of Parma and the Spaniards prepare mighty forces, though we have singed the King of Spain’s beard for this summer.",
           "caption": "Sir Francis Drake reporting directly to spymaster Sir Francis Walsingham immediately after destroying Spanish ships and seasoned barrel staves at Cadiz.",
           "desc": "Naval dispatch from Sir Francis Drake to Sir Francis Walsingham aboard HMS Elizabeth Bonaventure, 27 April 1587.",
           "provenance": "Letter from Sir Francis Drake to Sir Francis Walsingham, 27 April 1587 (State Papers Domestic; spelling modernised).",

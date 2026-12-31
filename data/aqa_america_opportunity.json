@@ -2493,12 +2493,16 @@
           {
             "author": "A Fashion Journalist in New York (1928)",
             "provenance": "Adapted from a 1928 lifestyle column in a New York women’s magazine celebrating the \"Modern American Girl\".",
-            "text": "Never before has the American woman enjoyed such glorious freedom. Earning good wages in gleaming city offices, millions of smartly bobbed flappers cast off Victorian corsets, drive their own cars, dance nightly to jazz, and cast their ballots as full citizens."
+            "text": "Never before has the American woman enjoyed such glorious freedom. Earning good wages in gleaming city offices, millions of smartly bobbed flappers cast off Victorian corsets, drive their own cars, dance nightly to jazz, and cast their ballots as full citizens.",
+            "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l02_interp_a.mp3",
+            "studio_voice_label": "Period US Voice · Interp A"
           },
           {
             "author": "Modern Social Historian (2019)",
             "provenance": "Adapted from a 2019 academic history of American women between the wars, based on US Census employment and rural household surveys.",
-            "text": "Flapper glamour captured magazine covers but masked harsh limits for most American women. Outside wealthy big-city youth, eighty-five per cent of farm wives lived without electricity, working women earned barely half male wages, and Black women faced relentless segregation and domestic drudgery."
+            "text": "Flapper glamour captured magazine covers but masked harsh limits for most American women. Outside wealthy big-city youth, eighty-five per cent of farm wives lived without electricity, working women earned barely half male wages, and Black women faced relentless segregation and domestic drudgery.",
+            "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l02_interp_b.mp3",
+            "studio_voice_label": "British Historian · Interp B"
           }
         ],
         "questions": [
@@ -2516,12 +2520,16 @@
               {
                 "author": "A Fashion Journalist in New York (1928)",
                 "provenance": "Adapted from a 1928 lifestyle column in a New York women’s magazine celebrating the \"Modern American Girl\".",
-                "text": "Never before has the American woman enjoyed such glorious freedom. Earning good wages in gleaming city offices, millions of smartly bobbed flappers cast off Victorian corsets, drive their own cars, dance nightly to jazz, and cast their ballots as full citizens."
+                "text": "Never before has the American woman enjoyed such glorious freedom. Earning good wages in gleaming city offices, millions of smartly bobbed flappers cast off Victorian corsets, drive their own cars, dance nightly to jazz, and cast their ballots as full citizens.",
+                "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l02_interp_a.mp3",
+                "studio_voice_label": "Period US Voice · Interp A"
               },
               {
                 "author": "Modern Social Historian (2019)",
                 "provenance": "Adapted from a 2019 academic history of American women between the wars, based on US Census employment and rural household surveys.",
-                "text": "Flapper glamour captured magazine covers but masked harsh limits for most American women. Outside wealthy big-city youth, eighty-five per cent of farm wives lived without electricity, working women earned barely half male wages, and Black women faced relentless segregation and domestic drudgery."
+                "text": "Flapper glamour captured magazine covers but masked harsh limits for most American women. Outside wealthy big-city youth, eighty-five per cent of farm wives lived without electricity, working women earned barely half male wages, and Black women faced relentless segregation and domestic drudgery.",
+                "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l02_interp_b.mp3",
+                "studio_voice_label": "British Historian · Interp B"
               }
             ],
             "prompt": "Compare the CONTENT and main claims of Interpretation B and Interpretation A directly. Do NOT mention provenance or add outside facts.",
@@ -2570,12 +2578,16 @@
               {
                 "author": "A Fashion Journalist in New York (1928)",
                 "provenance": "Adapted from a 1928 lifestyle column in a New York women’s magazine celebrating the \"Modern American Girl\".",
-                "text": "Never before has the American woman enjoyed such glorious freedom. Earning good wages in gleaming city offices, millions of smartly bobbed flappers cast off Victorian corsets, drive their own cars, dance nightly to jazz, and cast their ballots as full citizens."
+                "text": "Never before has the American woman enjoyed such glorious freedom. Earning good wages in gleaming city offices, millions of smartly bobbed flappers cast off Victorian corsets, drive their own cars, dance nightly to jazz, and cast their ballots as full citizens.",
+                "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l02_interp_a.mp3",
+                "studio_voice_label": "Period US Voice · Interp A"
               },
               {
                 "author": "Modern Social Historian (2019)",
                 "provenance": "Adapted from a 2019 academic history of American women between the wars, based on US Census employment and rural household surveys.",
-                "text": "Flapper glamour captured magazine covers but masked harsh limits for most American women. Outside wealthy big-city youth, eighty-five per cent of farm wives lived without electricity, working women earned barely half male wages, and Black women faced relentless segregation and domestic drudgery."
+                "text": "Flapper glamour captured magazine covers but masked harsh limits for most American women. Outside wealthy big-city youth, eighty-five per cent of farm wives lived without electricity, working women earned barely half male wages, and Black women faced relentless segregation and domestic drudgery.",
+                "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l02_interp_b.mp3",
+                "studio_voice_label": "British Historian · Interp B"
               }
             ],
             "prompt": "Focus ONLY on Provenance (who wrote each interpretation, when, for what purpose/audience, or using what evidence).",
@@ -2624,12 +2636,16 @@
               {
                 "author": "A Fashion Journalist in New York (1928)",
                 "provenance": "Adapted from a 1928 lifestyle column in a New York women’s magazine celebrating the \"Modern American Girl\".",
-                "text": "Never before has the American woman enjoyed such glorious freedom. Earning good wages in gleaming city offices, millions of smartly bobbed flappers cast off Victorian corsets, drive their own cars, dance nightly to jazz, and cast their ballots as full citizens."
+                "text": "Never before has the American woman enjoyed such glorious freedom. Earning good wages in gleaming city offices, millions of smartly bobbed flappers cast off Victorian corsets, drive their own cars, dance nightly to jazz, and cast their ballots as full citizens.",
+                "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l02_interp_a.mp3",
+                "studio_voice_label": "Period US Voice · Interp A"
               },
               {
                 "author": "Modern Social Historian (2019)",
                 "provenance": "Adapted from a 2019 academic history of American women between the wars, based on US Census employment and rural household surveys.",
-                "text": "Flapper glamour captured magazine covers but masked harsh limits for most American women. Outside wealthy big-city youth, eighty-five per cent of farm wives lived without electricity, working women earned barely half male wages, and Black women faced relentless segregation and domestic drudgery."
+                "text": "Flapper glamour captured magazine covers but masked harsh limits for most American women. Outside wealthy big-city youth, eighty-five per cent of farm wives lived without electricity, working women earned barely half male wages, and Black women faced relentless segregation and domestic drudgery.",
+                "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l02_interp_b.mp3",
+                "studio_voice_label": "British Historian · Interp B"
               }
             ],
             "prompt": "Test BOTH interpretations against your own contextual knowledge and reach a substantiated comparative verdict.",
@@ -5116,12 +5132,16 @@
           {
             "author": "A Republican Senator Supporting the 1924 Quota Act",
             "provenance": "Adapted from a speech delivered in the US Senate during debates on the National Origins Act, May 1924.",
-            "text": "America must safeguard its historic character before vast waves of unassimilated southern and eastern Europeans overwhelm our cities. Limiting immigration to two per cent of our 1890 population preserves high wages for native workers and keeps out dangerous foreign revolutionaries."
+            "text": "America must safeguard its historic character before vast waves of unassimilated southern and eastern Europeans overwhelm our cities. Limiting immigration to two per cent of our 1890 population preserves high wages for native workers and keeps out dangerous foreign revolutionaries.",
+            "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l04_interp_a.mp3",
+            "studio_voice_label": "Period US Voice · Interp A"
           },
           {
             "author": "Modern Civil Rights Historian (2020)",
             "provenance": "Adapted from a 2020 university study of intolerance in 1920s America, examining court records, census data, and NAACP archives.",
-            "text": "Rather than protecting American liberty, 1920s intolerance betrayed it. The 1921 and 1924 Quota Acts enshrined racial prejudice into federal law, the execution of Sacco and Vanzetti mocked fair trials, and five million Klansmen enforced terror alongside southern Jim Crow segregation."
+            "text": "Rather than protecting American liberty, 1920s intolerance betrayed it. The 1921 and 1924 Quota Acts enshrined racial prejudice into federal law, the execution of Sacco and Vanzetti mocked fair trials, and five million Klansmen enforced terror alongside southern Jim Crow segregation.",
+            "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l04_interp_b.mp3",
+            "studio_voice_label": "British Historian · Interp B"
           }
         ],
         "questions": [
@@ -5139,12 +5159,16 @@
               {
                 "author": "A Republican Senator Supporting the 1924 Quota Act",
                 "provenance": "Adapted from a speech delivered in the US Senate during debates on the National Origins Act, May 1924.",
-                "text": "America must safeguard its historic character before vast waves of unassimilated southern and eastern Europeans overwhelm our cities. Limiting immigration to two per cent of our 1890 population preserves high wages for native workers and keeps out dangerous foreign revolutionaries."
+                "text": "America must safeguard its historic character before vast waves of unassimilated southern and eastern Europeans overwhelm our cities. Limiting immigration to two per cent of our 1890 population preserves high wages for native workers and keeps out dangerous foreign revolutionaries.",
+                "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l04_interp_a.mp3",
+                "studio_voice_label": "Period US Voice · Interp A"
               },
               {
                 "author": "Modern Civil Rights Historian (2020)",
                 "provenance": "Adapted from a 2020 university study of intolerance in 1920s America, examining court records, census data, and NAACP archives.",
-                "text": "Rather than protecting American liberty, 1920s intolerance betrayed it. The 1921 and 1924 Quota Acts enshrined racial prejudice into federal law, the execution of Sacco and Vanzetti mocked fair trials, and five million Klansmen enforced terror alongside southern Jim Crow segregation."
+                "text": "Rather than protecting American liberty, 1920s intolerance betrayed it. The 1921 and 1924 Quota Acts enshrined racial prejudice into federal law, the execution of Sacco and Vanzetti mocked fair trials, and five million Klansmen enforced terror alongside southern Jim Crow segregation.",
+                "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l04_interp_b.mp3",
+                "studio_voice_label": "British Historian · Interp B"
               }
             ],
             "prompt": "Compare the CONTENT and main claims of Interpretation B and Interpretation A directly. Do NOT mention provenance or add outside facts.",
@@ -5193,12 +5217,16 @@
               {
                 "author": "A Republican Senator Supporting the 1924 Quota Act",
                 "provenance": "Adapted from a speech delivered in the US Senate during debates on the National Origins Act, May 1924.",
-                "text": "America must safeguard its historic character before vast waves of unassimilated southern and eastern Europeans overwhelm our cities. Limiting immigration to two per cent of our 1890 population preserves high wages for native workers and keeps out dangerous foreign revolutionaries."
+                "text": "America must safeguard its historic character before vast waves of unassimilated southern and eastern Europeans overwhelm our cities. Limiting immigration to two per cent of our 1890 population preserves high wages for native workers and keeps out dangerous foreign revolutionaries.",
+                "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l04_interp_a.mp3",
+                "studio_voice_label": "Period US Voice · Interp A"
               },
               {
                 "author": "Modern Civil Rights Historian (2020)",
                 "provenance": "Adapted from a 2020 university study of intolerance in 1920s America, examining court records, census data, and NAACP archives.",
-                "text": "Rather than protecting American liberty, 1920s intolerance betrayed it. The 1921 and 1924 Quota Acts enshrined racial prejudice into federal law, the execution of Sacco and Vanzetti mocked fair trials, and five million Klansmen enforced terror alongside southern Jim Crow segregation."
+                "text": "Rather than protecting American liberty, 1920s intolerance betrayed it. The 1921 and 1924 Quota Acts enshrined racial prejudice into federal law, the execution of Sacco and Vanzetti mocked fair trials, and five million Klansmen enforced terror alongside southern Jim Crow segregation.",
+                "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l04_interp_b.mp3",
+                "studio_voice_label": "British Historian · Interp B"
               }
             ],
             "prompt": "Focus ONLY on Provenance (who wrote each interpretation, when, for what purpose/audience, or using what evidence).",
@@ -5247,12 +5275,16 @@
               {
                 "author": "A Republican Senator Supporting the 1924 Quota Act",
                 "provenance": "Adapted from a speech delivered in the US Senate during debates on the National Origins Act, May 1924.",
-                "text": "America must safeguard its historic character before vast waves of unassimilated southern and eastern Europeans overwhelm our cities. Limiting immigration to two per cent of our 1890 population preserves high wages for native workers and keeps out dangerous foreign revolutionaries."
+                "text": "America must safeguard its historic character before vast waves of unassimilated southern and eastern Europeans overwhelm our cities. Limiting immigration to two per cent of our 1890 population preserves high wages for native workers and keeps out dangerous foreign revolutionaries.",
+                "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l04_interp_a.mp3",
+                "studio_voice_label": "Period US Voice · Interp A"
               },
               {
                 "author": "Modern Civil Rights Historian (2020)",
                 "provenance": "Adapted from a 2020 university study of intolerance in 1920s America, examining court records, census data, and NAACP archives.",
-                "text": "Rather than protecting American liberty, 1920s intolerance betrayed it. The 1921 and 1924 Quota Acts enshrined racial prejudice into federal law, the execution of Sacco and Vanzetti mocked fair trials, and five million Klansmen enforced terror alongside southern Jim Crow segregation."
+                "text": "Rather than protecting American liberty, 1920s intolerance betrayed it. The 1921 and 1924 Quota Acts enshrined racial prejudice into federal law, the execution of Sacco and Vanzetti mocked fair trials, and five million Klansmen enforced terror alongside southern Jim Crow segregation.",
+                "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l04_interp_b.mp3",
+                "studio_voice_label": "British Historian · Interp B"
               }
             ],
             "prompt": "Test BOTH interpretations against your own contextual knowledge and reach a substantiated comparative verdict.",
@@ -6485,12 +6517,16 @@
           {
             "author": "President Herbert Hoover, Campaign Speech (October 1932)",
             "provenance": "Adapted from Herbert Hoover’s radio address during the 1932 presidential campaign defending Republican principles.",
-            "text": "Our American system rests upon rugged individualism and self-reliance rather than turning citizens into dependants of Washington bureaucrats. Direct federal handouts will destroy our national budget and weaken personal initiative, whereas private charities and steady bank credit will restore natural prosperity."
+            "text": "Our American system rests upon rugged individualism and self-reliance rather than turning citizens into dependants of Washington bureaucrats. Direct federal handouts will destroy our national budget and weaken personal initiative, whereas private charities and steady bank credit will restore natural prosperity.",
+            "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l05_interp_a.mp3",
+            "studio_voice_label": "Period US Voice · Interp A"
           },
           {
             "author": "Modern Economic Historian (2018)",
             "provenance": "Adapted from a 2018 academic study of the Great Depression, drawing on unemployment surveys, farm records, and Washington relief archives.",
-            "text": "Hoover’s reliance on rugged individualism failed completely in the face of national collapse. With five thousand banks closed, city charities empty, and thirteen million unemployed, local relief could never cope—and sending troops against the Bonus Army confirmed his fatal detachment from ordinary suffering."
+            "text": "Hoover’s reliance on rugged individualism failed completely in the face of national collapse. With five thousand banks closed, city charities empty, and thirteen million unemployed, local relief could never cope—and sending troops against the Bonus Army confirmed his fatal detachment from ordinary suffering.",
+            "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l05_interp_b.mp3",
+            "studio_voice_label": "British Historian · Interp B"
           }
         ],
         "questions": [
@@ -6508,12 +6544,16 @@
               {
                 "author": "President Herbert Hoover, Campaign Speech (October 1932)",
                 "provenance": "Adapted from Herbert Hoover’s radio address during the 1932 presidential campaign defending Republican principles.",
-                "text": "Our American system rests upon rugged individualism and self-reliance rather than turning citizens into dependants of Washington bureaucrats. Direct federal handouts will destroy our national budget and weaken personal initiative, whereas private charities and steady bank credit will restore natural prosperity."
+                "text": "Our American system rests upon rugged individualism and self-reliance rather than turning citizens into dependants of Washington bureaucrats. Direct federal handouts will destroy our national budget and weaken personal initiative, whereas private charities and steady bank credit will restore natural prosperity.",
+                "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l05_interp_a.mp3",
+                "studio_voice_label": "Period US Voice · Interp A"
               },
               {
                 "author": "Modern Economic Historian (2018)",
                 "provenance": "Adapted from a 2018 academic study of the Great Depression, drawing on unemployment surveys, farm records, and Washington relief archives.",
-                "text": "Hoover’s reliance on rugged individualism failed completely in the face of national collapse. With five thousand banks closed, city charities empty, and thirteen million unemployed, local relief could never cope—and sending troops against the Bonus Army confirmed his fatal detachment from ordinary suffering."
+                "text": "Hoover’s reliance on rugged individualism failed completely in the face of national collapse. With five thousand banks closed, city charities empty, and thirteen million unemployed, local relief could never cope—and sending troops against the Bonus Army confirmed his fatal detachment from ordinary suffering.",
+                "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l05_interp_b.mp3",
+                "studio_voice_label": "British Historian · Interp B"
               }
             ],
             "prompt": "Compare the CONTENT and main claims of Interpretation B and Interpretation A directly. Do NOT mention provenance or add outside facts.",
@@ -6562,12 +6602,16 @@
               {
                 "author": "President Herbert Hoover, Campaign Speech (October 1932)",
                 "provenance": "Adapted from Herbert Hoover’s radio address during the 1932 presidential campaign defending Republican principles.",
-                "text": "Our American system rests upon rugged individualism and self-reliance rather than turning citizens into dependants of Washington bureaucrats. Direct federal handouts will destroy our national budget and weaken personal initiative, whereas private charities and steady bank credit will restore natural prosperity."
+                "text": "Our American system rests upon rugged individualism and self-reliance rather than turning citizens into dependants of Washington bureaucrats. Direct federal handouts will destroy our national budget and weaken personal initiative, whereas private charities and steady bank credit will restore natural prosperity.",
+                "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l05_interp_a.mp3",
+                "studio_voice_label": "Period US Voice · Interp A"
               },
               {
                 "author": "Modern Economic Historian (2018)",
                 "provenance": "Adapted from a 2018 academic study of the Great Depression, drawing on unemployment surveys, farm records, and Washington relief archives.",
-                "text": "Hoover’s reliance on rugged individualism failed completely in the face of national collapse. With five thousand banks closed, city charities empty, and thirteen million unemployed, local relief could never cope—and sending troops against the Bonus Army confirmed his fatal detachment from ordinary suffering."
+                "text": "Hoover’s reliance on rugged individualism failed completely in the face of national collapse. With five thousand banks closed, city charities empty, and thirteen million unemployed, local relief could never cope—and sending troops against the Bonus Army confirmed his fatal detachment from ordinary suffering.",
+                "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l05_interp_b.mp3",
+                "studio_voice_label": "British Historian · Interp B"
               }
             ],
             "prompt": "Focus ONLY on Provenance (who wrote each interpretation, when, for what purpose/audience, or using what evidence).",
@@ -6616,12 +6660,16 @@
               {
                 "author": "President Herbert Hoover, Campaign Speech (October 1932)",
                 "provenance": "Adapted from Herbert Hoover’s radio address during the 1932 presidential campaign defending Republican principles.",
-                "text": "Our American system rests upon rugged individualism and self-reliance rather than turning citizens into dependants of Washington bureaucrats. Direct federal handouts will destroy our national budget and weaken personal initiative, whereas private charities and steady bank credit will restore natural prosperity."
+                "text": "Our American system rests upon rugged individualism and self-reliance rather than turning citizens into dependants of Washington bureaucrats. Direct federal handouts will destroy our national budget and weaken personal initiative, whereas private charities and steady bank credit will restore natural prosperity.",
+                "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l05_interp_a.mp3",
+                "studio_voice_label": "Period US Voice · Interp A"
               },
               {
                 "author": "Modern Economic Historian (2018)",
                 "provenance": "Adapted from a 2018 academic study of the Great Depression, drawing on unemployment surveys, farm records, and Washington relief archives.",
-                "text": "Hoover’s reliance on rugged individualism failed completely in the face of national collapse. With five thousand banks closed, city charities empty, and thirteen million unemployed, local relief could never cope—and sending troops against the Bonus Army confirmed his fatal detachment from ordinary suffering."
+                "text": "Hoover’s reliance on rugged individualism failed completely in the face of national collapse. With five thousand banks closed, city charities empty, and thirteen million unemployed, local relief could never cope—and sending troops against the Bonus Army confirmed his fatal detachment from ordinary suffering.",
+                "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l05_interp_b.mp3",
+                "studio_voice_label": "British Historian · Interp B"
               }
             ],
             "prompt": "Test BOTH interpretations against your own contextual knowledge and reach a substantiated comparative verdict.",
@@ -9102,12 +9150,16 @@
           {
             "author": "A Republican Critic Speaking in Congress (1936)",
             "provenance": "Adapted from a 1936 Congressional debate by a conservative midwestern Republican criticizing Roosevelt’s spending.",
-            "text": "The New Deal has piled billions onto our national debt while stifling private businesses under reckless taxes and bureaucracy. Instead of allowing enterprise to recover naturally, Washington wastes taxpayers’ dollars on leaf-raking schemes and strips the states of their rightful constitutional freedom."
+            "text": "The New Deal has piled billions onto our national debt while stifling private businesses under reckless taxes and bureaucracy. Instead of allowing enterprise to recover naturally, Washington wastes taxpayers’ dollars on leaf-raking schemes and strips the states of their rightful constitutional freedom.",
+            "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l07_interp_a.mp3",
+            "studio_voice_label": "Period US Voice · Interp A"
           },
           {
             "author": "Modern Social Historian (2019)",
             "provenance": "Adapted from a 2019 academic study evaluating the social legacy of the New Deal using labour, census, and oral history archives.",
-            "text": "Although the New Deal never eliminated unemployment before 1939 and tolerated racial exclusions, it rescued American democracy during its darkest hour. By empowering unions, feeding desperate households, conserving rural land, and establishing Social Security, Roosevelt gave marginalised millions renewed hope and federal protection."
+            "text": "Although the New Deal never eliminated unemployment before 1939 and tolerated racial exclusions, it rescued American democracy during its darkest hour. By empowering unions, feeding desperate households, conserving rural land, and establishing Social Security, Roosevelt gave marginalised millions renewed hope and federal protection.",
+            "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l07_interp_b.mp3",
+            "studio_voice_label": "British Historian · Interp B"
           }
         ],
         "questions": [
@@ -9125,12 +9177,16 @@
               {
                 "author": "A Republican Critic Speaking in Congress (1936)",
                 "provenance": "Adapted from a 1936 Congressional debate by a conservative midwestern Republican criticizing Roosevelt’s spending.",
-                "text": "The New Deal has piled billions onto our national debt while stifling private businesses under reckless taxes and bureaucracy. Instead of allowing enterprise to recover naturally, Washington wastes taxpayers’ dollars on leaf-raking schemes and strips the states of their rightful constitutional freedom."
+                "text": "The New Deal has piled billions onto our national debt while stifling private businesses under reckless taxes and bureaucracy. Instead of allowing enterprise to recover naturally, Washington wastes taxpayers’ dollars on leaf-raking schemes and strips the states of their rightful constitutional freedom.",
+                "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l07_interp_a.mp3",
+                "studio_voice_label": "Period US Voice · Interp A"
               },
               {
                 "author": "Modern Social Historian (2019)",
                 "provenance": "Adapted from a 2019 academic study evaluating the social legacy of the New Deal using labour, census, and oral history archives.",
-                "text": "Although the New Deal never eliminated unemployment before 1939 and tolerated racial exclusions, it rescued American democracy during its darkest hour. By empowering unions, feeding desperate households, conserving rural land, and establishing Social Security, Roosevelt gave marginalised millions renewed hope and federal protection."
+                "text": "Although the New Deal never eliminated unemployment before 1939 and tolerated racial exclusions, it rescued American democracy during its darkest hour. By empowering unions, feeding desperate households, conserving rural land, and establishing Social Security, Roosevelt gave marginalised millions renewed hope and federal protection.",
+                "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l07_interp_b.mp3",
+                "studio_voice_label": "British Historian · Interp B"
               }
             ],
             "prompt": "Compare the CONTENT and main claims of Interpretation B and Interpretation A directly. Do NOT mention provenance or add outside facts.",
@@ -9179,12 +9235,16 @@
               {
                 "author": "A Republican Critic Speaking in Congress (1936)",
                 "provenance": "Adapted from a 1936 Congressional debate by a conservative midwestern Republican criticizing Roosevelt’s spending.",
-                "text": "The New Deal has piled billions onto our national debt while stifling private businesses under reckless taxes and bureaucracy. Instead of allowing enterprise to recover naturally, Washington wastes taxpayers’ dollars on leaf-raking schemes and strips the states of their rightful constitutional freedom."
+                "text": "The New Deal has piled billions onto our national debt while stifling private businesses under reckless taxes and bureaucracy. Instead of allowing enterprise to recover naturally, Washington wastes taxpayers’ dollars on leaf-raking schemes and strips the states of their rightful constitutional freedom.",
+                "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l07_interp_a.mp3",
+                "studio_voice_label": "Period US Voice · Interp A"
               },
               {
                 "author": "Modern Social Historian (2019)",
                 "provenance": "Adapted from a 2019 academic study evaluating the social legacy of the New Deal using labour, census, and oral history archives.",
-                "text": "Although the New Deal never eliminated unemployment before 1939 and tolerated racial exclusions, it rescued American democracy during its darkest hour. By empowering unions, feeding desperate households, conserving rural land, and establishing Social Security, Roosevelt gave marginalised millions renewed hope and federal protection."
+                "text": "Although the New Deal never eliminated unemployment before 1939 and tolerated racial exclusions, it rescued American democracy during its darkest hour. By empowering unions, feeding desperate households, conserving rural land, and establishing Social Security, Roosevelt gave marginalised millions renewed hope and federal protection.",
+                "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l07_interp_b.mp3",
+                "studio_voice_label": "British Historian · Interp B"
               }
             ],
             "prompt": "Focus ONLY on Provenance (who wrote each interpretation, when, for what purpose/audience, or using what evidence).",
@@ -9233,12 +9293,16 @@
               {
                 "author": "A Republican Critic Speaking in Congress (1936)",
                 "provenance": "Adapted from a 1936 Congressional debate by a conservative midwestern Republican criticizing Roosevelt’s spending.",
-                "text": "The New Deal has piled billions onto our national debt while stifling private businesses under reckless taxes and bureaucracy. Instead of allowing enterprise to recover naturally, Washington wastes taxpayers’ dollars on leaf-raking schemes and strips the states of their rightful constitutional freedom."
+                "text": "The New Deal has piled billions onto our national debt while stifling private businesses under reckless taxes and bureaucracy. Instead of allowing enterprise to recover naturally, Washington wastes taxpayers’ dollars on leaf-raking schemes and strips the states of their rightful constitutional freedom.",
+                "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l07_interp_a.mp3",
+                "studio_voice_label": "Period US Voice · Interp A"
               },
               {
                 "author": "Modern Social Historian (2019)",
                 "provenance": "Adapted from a 2019 academic study evaluating the social legacy of the New Deal using labour, census, and oral history archives.",
-                "text": "Although the New Deal never eliminated unemployment before 1939 and tolerated racial exclusions, it rescued American democracy during its darkest hour. By empowering unions, feeding desperate households, conserving rural land, and establishing Social Security, Roosevelt gave marginalised millions renewed hope and federal protection."
+                "text": "Although the New Deal never eliminated unemployment before 1939 and tolerated racial exclusions, it rescued American democracy during its darkest hour. By empowering unions, feeding desperate households, conserving rural land, and establishing Social Security, Roosevelt gave marginalised millions renewed hope and federal protection.",
+                "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l07_interp_b.mp3",
+                "studio_voice_label": "British Historian · Interp B"
               }
             ],
             "prompt": "Test BOTH interpretations against your own contextual knowledge and reach a substantiated comparative verdict.",
@@ -13010,12 +13074,16 @@
           {
             "author": "A Civil Rights Biographer Writing on Federal Leaders (1998)",
             "provenance": "Adapted from a 1998 study of federal civil rights policy drawing on White House tapes and Congressional records.",
-            "text": "Legal change between 1954 and 1965 depended above all on Washington leadership. Thurgood Marshall’s Supreme Court victory in Brown, Eisenhower sending troops to Little Rock, and Lyndon B. Johnson’s unmatched mastery of Congress broke southern blockades to pass the 1964 Civil Rights and 1965 Voting Rights Acts."
+            "text": "Legal change between 1954 and 1965 depended above all on Washington leadership. Thurgood Marshall’s Supreme Court victory in Brown, Eisenhower sending troops to Little Rock, and Lyndon B. Johnson’s unmatched mastery of Congress broke southern blockades to pass the 1964 Civil Rights and 1965 Voting Rights Acts.",
+            "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l10_interp_a.mp3",
+            "studio_voice_label": "Period US Voice · Interp A"
           },
           {
             "author": "Modern Grassroots Movement Historian (2021)",
             "provenance": "Adapted from a 2021 study of southern black activism drawing on SNCC records, church archives, and oral histories.",
-            "text": "Presidents acted only when ordinary African Americans forced their hand. From Rosa Parks and Montgomery’s bus riders to Greensboro students, Freedom Riders, Birmingham schoolchildren, and beaten Selma marchers, disciplined grassroots courage exposed white terror on television and left Washington no choice but to pass new laws."
+            "text": "Presidents acted only when ordinary African Americans forced their hand. From Rosa Parks and Montgomery’s bus riders to Greensboro students, Freedom Riders, Birmingham schoolchildren, and beaten Selma marchers, disciplined grassroots courage exposed white terror on television and left Washington no choice but to pass new laws.",
+            "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l10_interp_b.mp3",
+            "studio_voice_label": "British Historian · Interp B"
           }
         ],
         "questions": [
@@ -13033,12 +13101,16 @@
               {
                 "author": "A Civil Rights Biographer Writing on Federal Leaders (1998)",
                 "provenance": "Adapted from a 1998 study of federal civil rights policy drawing on White House tapes and Congressional records.",
-                "text": "Legal change between 1954 and 1965 depended above all on Washington leadership. Thurgood Marshall’s Supreme Court victory in Brown, Eisenhower sending troops to Little Rock, and Lyndon B. Johnson’s unmatched mastery of Congress broke southern blockades to pass the 1964 Civil Rights and 1965 Voting Rights Acts."
+                "text": "Legal change between 1954 and 1965 depended above all on Washington leadership. Thurgood Marshall’s Supreme Court victory in Brown, Eisenhower sending troops to Little Rock, and Lyndon B. Johnson’s unmatched mastery of Congress broke southern blockades to pass the 1964 Civil Rights and 1965 Voting Rights Acts.",
+                "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l10_interp_a.mp3",
+                "studio_voice_label": "Period US Voice · Interp A"
               },
               {
                 "author": "Modern Grassroots Movement Historian (2021)",
                 "provenance": "Adapted from a 2021 study of southern black activism drawing on SNCC records, church archives, and oral histories.",
-                "text": "Presidents acted only when ordinary African Americans forced their hand. From Rosa Parks and Montgomery’s bus riders to Greensboro students, Freedom Riders, Birmingham schoolchildren, and beaten Selma marchers, disciplined grassroots courage exposed white terror on television and left Washington no choice but to pass new laws."
+                "text": "Presidents acted only when ordinary African Americans forced their hand. From Rosa Parks and Montgomery’s bus riders to Greensboro students, Freedom Riders, Birmingham schoolchildren, and beaten Selma marchers, disciplined grassroots courage exposed white terror on television and left Washington no choice but to pass new laws.",
+                "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l10_interp_b.mp3",
+                "studio_voice_label": "British Historian · Interp B"
               }
             ],
             "prompt": "Compare the CONTENT and main claims of Interpretation B and Interpretation A directly. Do NOT mention provenance or add outside facts.",
@@ -13087,12 +13159,16 @@
               {
                 "author": "A Civil Rights Biographer Writing on Federal Leaders (1998)",
                 "provenance": "Adapted from a 1998 study of federal civil rights policy drawing on White House tapes and Congressional records.",
-                "text": "Legal change between 1954 and 1965 depended above all on Washington leadership. Thurgood Marshall’s Supreme Court victory in Brown, Eisenhower sending troops to Little Rock, and Lyndon B. Johnson’s unmatched mastery of Congress broke southern blockades to pass the 1964 Civil Rights and 1965 Voting Rights Acts."
+                "text": "Legal change between 1954 and 1965 depended above all on Washington leadership. Thurgood Marshall’s Supreme Court victory in Brown, Eisenhower sending troops to Little Rock, and Lyndon B. Johnson’s unmatched mastery of Congress broke southern blockades to pass the 1964 Civil Rights and 1965 Voting Rights Acts.",
+                "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l10_interp_a.mp3",
+                "studio_voice_label": "Period US Voice · Interp A"
               },
               {
                 "author": "Modern Grassroots Movement Historian (2021)",
                 "provenance": "Adapted from a 2021 study of southern black activism drawing on SNCC records, church archives, and oral histories.",
-                "text": "Presidents acted only when ordinary African Americans forced their hand. From Rosa Parks and Montgomery’s bus riders to Greensboro students, Freedom Riders, Birmingham schoolchildren, and beaten Selma marchers, disciplined grassroots courage exposed white terror on television and left Washington no choice but to pass new laws."
+                "text": "Presidents acted only when ordinary African Americans forced their hand. From Rosa Parks and Montgomery’s bus riders to Greensboro students, Freedom Riders, Birmingham schoolchildren, and beaten Selma marchers, disciplined grassroots courage exposed white terror on television and left Washington no choice but to pass new laws.",
+                "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l10_interp_b.mp3",
+                "studio_voice_label": "British Historian · Interp B"
               }
             ],
             "prompt": "Focus ONLY on Provenance (who wrote each interpretation, when, for what purpose/audience, or using what evidence).",
@@ -13141,12 +13217,16 @@
               {
                 "author": "A Civil Rights Biographer Writing on Federal Leaders (1998)",
                 "provenance": "Adapted from a 1998 study of federal civil rights policy drawing on White House tapes and Congressional records.",
-                "text": "Legal change between 1954 and 1965 depended above all on Washington leadership. Thurgood Marshall’s Supreme Court victory in Brown, Eisenhower sending troops to Little Rock, and Lyndon B. Johnson’s unmatched mastery of Congress broke southern blockades to pass the 1964 Civil Rights and 1965 Voting Rights Acts."
+                "text": "Legal change between 1954 and 1965 depended above all on Washington leadership. Thurgood Marshall’s Supreme Court victory in Brown, Eisenhower sending troops to Little Rock, and Lyndon B. Johnson’s unmatched mastery of Congress broke southern blockades to pass the 1964 Civil Rights and 1965 Voting Rights Acts.",
+                "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l10_interp_a.mp3",
+                "studio_voice_label": "Period US Voice · Interp A"
               },
               {
                 "author": "Modern Grassroots Movement Historian (2021)",
                 "provenance": "Adapted from a 2021 study of southern black activism drawing on SNCC records, church archives, and oral histories.",
-                "text": "Presidents acted only when ordinary African Americans forced their hand. From Rosa Parks and Montgomery’s bus riders to Greensboro students, Freedom Riders, Birmingham schoolchildren, and beaten Selma marchers, disciplined grassroots courage exposed white terror on television and left Washington no choice but to pass new laws."
+                "text": "Presidents acted only when ordinary African Americans forced their hand. From Rosa Parks and Montgomery’s bus riders to Greensboro students, Freedom Riders, Birmingham schoolchildren, and beaten Selma marchers, disciplined grassroots courage exposed white terror on television and left Washington no choice but to pass new laws.",
+                "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l10_interp_b.mp3",
+                "studio_voice_label": "British Historian · Interp B"
               }
             ],
             "prompt": "Test BOTH interpretations against your own contextual knowledge and reach a substantiated comparative verdict.",
@@ -15651,12 +15731,16 @@
           {
             "author": "A Great Society Supporter & Former Adviser (1995)",
             "provenance": "Adapted from a 1995 memoir by a former Johnson administration welfare official reflecting on 1960s reforms.",
-            "text": "Lyndon Johnson’s Great Society stands as the finest compassion in modern American governance. Medicare protected millions of elderly people from financial ruin, Medicaid healed poor children, Head Start transformed classrooms, and poverty was nearly cut in half within a decade."
+            "text": "Lyndon Johnson’s Great Society stands as the finest compassion in modern American governance. Medicare protected millions of elderly people from financial ruin, Medicaid healed poor children, Head Start transformed classrooms, and poverty was nearly cut in half within a decade.",
+            "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l12_interp_a.mp3",
+            "studio_voice_label": "Period US Voice · Interp A"
           },
           {
             "author": "Conservative Economic Commentator (2015)",
             "provenance": "Adapted from a 2015 critique of 1960s federal spending written for a conservative Washington policy institute.",
-            "text": "Well-meaning though Johnson’s War on Poverty sounded, billions poured into Great Society agencies swelled Washington bureaucracy, raised taxes, and trapped many inner-city families in state dependency. When soaring overseas military bills collided with domestic programmes after 1966, inflation jumped and promises stayed unfulfilled."
+            "text": "Well-meaning though Johnson’s War on Poverty sounded, billions poured into Great Society agencies swelled Washington bureaucracy, raised taxes, and trapped many inner-city families in state dependency. When soaring overseas military bills collided with domestic programmes after 1966, inflation jumped and promises stayed unfulfilled.",
+            "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l12_interp_b.mp3",
+            "studio_voice_label": "British Historian · Interp B"
           }
         ],
         "questions": [
@@ -15674,12 +15758,16 @@
               {
                 "author": "A Great Society Supporter & Former Adviser (1995)",
                 "provenance": "Adapted from a 1995 memoir by a former Johnson administration welfare official reflecting on 1960s reforms.",
-                "text": "Lyndon Johnson’s Great Society stands as the finest compassion in modern American governance. Medicare protected millions of elderly people from financial ruin, Medicaid healed poor children, Head Start transformed classrooms, and poverty was nearly cut in half within a decade."
+                "text": "Lyndon Johnson’s Great Society stands as the finest compassion in modern American governance. Medicare protected millions of elderly people from financial ruin, Medicaid healed poor children, Head Start transformed classrooms, and poverty was nearly cut in half within a decade.",
+                "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l12_interp_a.mp3",
+                "studio_voice_label": "Period US Voice · Interp A"
               },
               {
                 "author": "Conservative Economic Commentator (2015)",
                 "provenance": "Adapted from a 2015 critique of 1960s federal spending written for a conservative Washington policy institute.",
-                "text": "Well-meaning though Johnson’s War on Poverty sounded, billions poured into Great Society agencies swelled Washington bureaucracy, raised taxes, and trapped many inner-city families in state dependency. When soaring overseas military bills collided with domestic programmes after 1966, inflation jumped and promises stayed unfulfilled."
+                "text": "Well-meaning though Johnson’s War on Poverty sounded, billions poured into Great Society agencies swelled Washington bureaucracy, raised taxes, and trapped many inner-city families in state dependency. When soaring overseas military bills collided with domestic programmes after 1966, inflation jumped and promises stayed unfulfilled.",
+                "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l12_interp_b.mp3",
+                "studio_voice_label": "British Historian · Interp B"
               }
             ],
             "prompt": "Compare the CONTENT and main claims of Interpretation B and Interpretation A directly. Do NOT mention provenance or add outside facts.",
@@ -15728,12 +15816,16 @@
               {
                 "author": "A Great Society Supporter & Former Adviser (1995)",
                 "provenance": "Adapted from a 1995 memoir by a former Johnson administration welfare official reflecting on 1960s reforms.",
-                "text": "Lyndon Johnson’s Great Society stands as the finest compassion in modern American governance. Medicare protected millions of elderly people from financial ruin, Medicaid healed poor children, Head Start transformed classrooms, and poverty was nearly cut in half within a decade."
+                "text": "Lyndon Johnson’s Great Society stands as the finest compassion in modern American governance. Medicare protected millions of elderly people from financial ruin, Medicaid healed poor children, Head Start transformed classrooms, and poverty was nearly cut in half within a decade.",
+                "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l12_interp_a.mp3",
+                "studio_voice_label": "Period US Voice · Interp A"
               },
               {
                 "author": "Conservative Economic Commentator (2015)",
                 "provenance": "Adapted from a 2015 critique of 1960s federal spending written for a conservative Washington policy institute.",
-                "text": "Well-meaning though Johnson’s War on Poverty sounded, billions poured into Great Society agencies swelled Washington bureaucracy, raised taxes, and trapped many inner-city families in state dependency. When soaring overseas military bills collided with domestic programmes after 1966, inflation jumped and promises stayed unfulfilled."
+                "text": "Well-meaning though Johnson’s War on Poverty sounded, billions poured into Great Society agencies swelled Washington bureaucracy, raised taxes, and trapped many inner-city families in state dependency. When soaring overseas military bills collided with domestic programmes after 1966, inflation jumped and promises stayed unfulfilled.",
+                "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l12_interp_b.mp3",
+                "studio_voice_label": "British Historian · Interp B"
               }
             ],
             "prompt": "Focus ONLY on Provenance (who wrote each interpretation, when, for what purpose/audience, or using what evidence).",
@@ -15782,12 +15874,16 @@
               {
                 "author": "A Great Society Supporter & Former Adviser (1995)",
                 "provenance": "Adapted from a 1995 memoir by a former Johnson administration welfare official reflecting on 1960s reforms.",
-                "text": "Lyndon Johnson’s Great Society stands as the finest compassion in modern American governance. Medicare protected millions of elderly people from financial ruin, Medicaid healed poor children, Head Start transformed classrooms, and poverty was nearly cut in half within a decade."
+                "text": "Lyndon Johnson’s Great Society stands as the finest compassion in modern American governance. Medicare protected millions of elderly people from financial ruin, Medicaid healed poor children, Head Start transformed classrooms, and poverty was nearly cut in half within a decade.",
+                "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l12_interp_a.mp3",
+                "studio_voice_label": "Period US Voice · Interp A"
               },
               {
                 "author": "Conservative Economic Commentator (2015)",
                 "provenance": "Adapted from a 2015 critique of 1960s federal spending written for a conservative Washington policy institute.",
-                "text": "Well-meaning though Johnson’s War on Poverty sounded, billions poured into Great Society agencies swelled Washington bureaucracy, raised taxes, and trapped many inner-city families in state dependency. When soaring overseas military bills collided with domestic programmes after 1966, inflation jumped and promises stayed unfulfilled."
+                "text": "Well-meaning though Johnson’s War on Poverty sounded, billions poured into Great Society agencies swelled Washington bureaucracy, raised taxes, and trapped many inner-city families in state dependency. When soaring overseas military bills collided with domestic programmes after 1966, inflation jumped and promises stayed unfulfilled.",
+                "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l12_interp_b.mp3",
+                "studio_voice_label": "British Historian · Interp B"
               }
             ],
             "prompt": "Test BOTH interpretations against your own contextual knowledge and reach a substantiated comparative verdict.",

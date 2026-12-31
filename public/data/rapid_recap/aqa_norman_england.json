@@ -8,7 +8,7 @@
   ],
   "voiceLabel": "2-Voice Studio British — Zero Music",
   "lessonCount": 13,
-  "totalDurationSec": 945.9,
+  "totalDurationSec": 944.8,
   "lessons": [
     {
       "id": "lesson_1",
@@ -204,8 +204,8 @@
       "lensLabel": "3 FACTORS + VERDICT",
       "hookQuestion": "Why Did William Win the Battle of Hastings?",
       "audioPath": "/audio/rapid_recap/aqa_norman_england/rapid_map_lesson_2.mp3",
-      "totalAudioDuration": 72.02,
-      "avgWpm": 137.5,
+      "totalAudioDuration": 72.23,
+      "avgWpm": 137.1,
       "nodes": [
         {
           "tag": "STAMFORD BRIDGE (SEP)",
@@ -332,48 +332,48 @@
         {
           "stageIdx": 2,
           "start": 16.027,
-          "dur": 12.148,
-          "voiceEnd": 11.719,
-          "spoken": "Second, Anglo-Saxon and Norman tactics collided on 14 October: 7,000 men held Senlac’s housecarls and fyrd wall against William’s cavalry, massed bows, and military innovations."
+          "dur": 12.36,
+          "voiceEnd": 11.94,
+          "spoken": "Second, Anglo-Saxon and Norman tactics collided on 14 October, 7,000 men held Senlac’s housecarls and fyrd wall against William’s cavalry, massed bows, and military innovations."
         },
         {
           "stageIdx": 3,
-          "start": 28.175,
+          "start": 28.387,
           "dur": 8.87,
           "voiceEnd": 8.075,
           "spoken": "Third, fake flights lured the fyrd downhill during the Battle of Hastings until Gyrth and Leofwine died and King Harold was killed beside his banner."
         },
         {
           "stageIdx": 4,
-          "start": 37.045,
+          "start": 37.257,
           "dur": 5.3,
           "voiceEnd": 4.92,
           "spoken": "Verdict: Norman mixed-arm tactics decided Senlac. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 42.345,
+          "start": 42.557,
           "dur": 6.26,
           "voiceEnd": 5.88,
           "spoken": "On point one, Stamford Bridge exhausted England's elite housecarls just days before William crossed the Channel."
         },
         {
           "stageIdx": 6,
-          "start": 48.605,
+          "start": 48.817,
           "dur": 7.882,
           "voiceEnd": 7.5,
           "spoken": "Most decisively, point two, pairing cavalry charges with massed bows finally cracked an exhausted infantry shieldwall."
         },
         {
           "stageIdx": 7,
-          "start": 56.488,
+          "start": 56.7,
           "dur": 6.38,
           "voiceEnd": 5.88,
           "spoken": "On point three, killing Harold beside his banner snapped remaining English resistance in a single afternoon."
         },
         {
           "stageIdx": 8,
-          "start": 62.868,
+          "start": 63.08,
           "dur": 9.15,
           "voiceEnd": 8.4,
           "spoken": "Or argue: Had Harold waited in London for northern earls and fresh archers instead of rushing straight south, Senlac’s shieldwall might have held."
@@ -1129,8 +1129,8 @@
       "lensLabel": "CHANGE VS CONTINUITY + VERDICT",
       "hookQuestion": "How Much Did Village Life Change by c1100?",
       "audioPath": "/audio/rapid_recap/aqa_norman_england/rapid_map_lesson_7.mp3",
-      "totalAudioDuration": 74.78,
-      "avgWpm": 132.4,
+      "totalAudioDuration": 74.02,
+      "avgWpm": 133.7,
       "nodes": [
         {
           "tag": "CONTINUITY • FARMING",
@@ -1250,55 +1250,55 @@
         {
           "stageIdx": 1,
           "start": 5.56,
-          "dur": 10.988,
-          "voiceEnd": 10.561,
-          "spoken": "First, continuity ruled rural England’s villages: farmers worked open-field oxen strips, ate barley bread, pottage, and ale, and slept inside wattle-and-daub cottages."
+          "dur": 11.123,
+          "voiceEnd": 10.692,
+          "spoken": "First, continuity ruled rural England’s villages. Farmers worked open-field oxen strips, ate barley bread, pottage, and ale, and slept inside wattle-and-daub cottages."
         },
         {
           "stageIdx": 2,
-          "start": 16.548,
+          "start": 16.683,
           "dur": 10.9,
           "voiceEnd": 10.48,
           "spoken": "Second, economic and social changes pressed peasants harder with steeper cash rents, lordly mill and bread-oven tolls, and new limestone parish churches replacing timber."
         },
         {
           "stageIdx": 3,
-          "start": 27.448,
-          "dur": 11.48,
-          "voiceEnd": 10.68,
-          "spoken": "Third, regional devastation varied sharply: the 1066 Sussex march scorched farms, Welsh border raids scarred villages, and a third of Yorkshire stayed waste."
+          "start": 27.583,
+          "dur": 10.59,
+          "voiceEnd": 9.79,
+          "spoken": "Third, regional devastation varied sharply. The 1066 Sussex march scorched farms, Welsh border raids scarred villages, and a third of Yorkshire stayed waste."
         },
         {
           "stageIdx": 4,
-          "start": 38.928,
+          "start": 38.173,
           "dur": 4.86,
           "voiceEnd": 4.48,
           "spoken": "Verdict: Continuity ruled everyday village life. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 43.788,
+          "start": 43.033,
           "dur": 8.22,
           "voiceEnd": 7.84,
           "spoken": "Most decisively, point one, Norman lords needed profitable harvests, so English farming, food, and housing barely shifted."
         },
         {
           "stageIdx": 6,
-          "start": 52.008,
+          "start": 51.253,
           "dur": 6.2,
           "voiceEnd": 5.82,
           "spoken": "On point two, steeper cash rents and mill tolls drained peasant pockets while shrinking everyday freedom."
         },
         {
           "stageIdx": 7,
-          "start": 58.208,
+          "start": 57.453,
           "dur": 6.041,
           "voiceEnd": 5.556,
           "spoken": "On point three, violent raids spared quiet southern farms yet shattered northern valleys for decades."
         },
         {
           "stageIdx": 8,
-          "start": 64.249,
+          "start": 63.494,
           "dur": 10.53,
           "voiceEnd": 9.78,
           "spoken": "Or argue: In northern Yorkshire where a third of farmland lay waste in 1086, calling life mostly continuity hides catastrophic loss of homes and lives."
@@ -1869,8 +1869,8 @@
       "lensLabel": "3 FACTORS + VERDICT",
       "hookQuestion": "Why Did Rufus & Anselm Clash Over Power?",
       "audioPath": "/audio/rapid_recap/aqa_norman_england/rapid_map_lesson_11.mp3",
-      "totalAudioDuration": 75.04,
-      "avgWpm": 132.7,
+      "totalAudioDuration": 74.59,
+      "avgWpm": 133.5,
       "nodes": [
         {
           "tag": "WILLIAM I & POPE",
@@ -1990,55 +1990,55 @@
         {
           "stageIdx": 1,
           "start": 6.14,
-          "dur": 9.92,
-          "voiceEnd": 9.5,
-          "spoken": "First, relations with the Papacy stayed calm under William I: he paid Peter’s Pence tax, refused vassal homage, and vetted every pope letter himself."
+          "dur": 9.47,
+          "voiceEnd": 9.05,
+          "spoken": "First, relations with the Papacy stayed calm under William I. He paid Peter’s Pence tax, refused vassal homage, and vetted every pope letter himself."
         },
         {
           "stageIdx": 2,
-          "start": 16.06,
+          "start": 15.61,
           "dur": 11.59,
           "voiceEnd": 11.17,
           "spoken": "Second, after Lanfranc died in May 1089, Rufus and Ranulf Flambard drained cash from empty sees until illness in 1093 forced Archbishop Anselm into Canterbury."
         },
         {
           "stageIdx": 3,
-          "start": 27.65,
+          "start": 27.2,
           "dur": 10.56,
           "voiceEnd": 9.76,
           "spoken": "Third, clashing over Anselm’s pallium from Urban II sparked the 1095 Rockingham standoff and his 1097 exile amid Europe’s wider Investiture Controversy."
         },
         {
           "stageIdx": 4,
-          "start": 38.21,
+          "start": 37.76,
           "dur": 5.41,
           "voiceEnd": 5.03,
           "spoken": "Verdict: Rufus and Flambard's greed shattered harmony. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 43.62,
+          "start": 43.17,
           "dur": 5.66,
           "voiceEnd": 5.28,
           "spoken": "On point one, moral reform kept Rome peaceful while William firmly guarded royal control."
         },
         {
           "stageIdx": 6,
-          "start": 49.28,
+          "start": 48.83,
           "dur": 7.54,
           "voiceEnd": 7.16,
           "spoken": "Most decisively, point two, royal exploitation of empty bishoprics destroyed harmony and pushed Anselm into open conflict."
         },
         {
           "stageIdx": 7,
-          "start": 56.82,
+          "start": 56.37,
           "dur": 6.9,
           "voiceEnd": 6.4,
           "spoken": "On point three, royal power versus papal authority broke peaceful Church-Crown cooperation for generations to come."
         },
         {
           "stageIdx": 8,
-          "start": 63.72,
+          "start": 63.27,
           "dur": 11.32,
           "voiceEnd": 10.57,
           "spoken": "Or argue: Even without Flambard looting empty sees, Pope Gregory's Gregorian Reform and Anselm's loyalty to Urban II made royal-papal conflict unavoidable."

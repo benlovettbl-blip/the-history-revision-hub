@@ -7,7 +7,7 @@
   ],
   "voiceLabel": "2-Voice Studio British — Zero Music",
   "lessonCount": 12,
-  "totalDurationSec": 869.7,
+  "totalDurationSec": 870.7,
   "lessons": [
     {
       "id": "lesson_1",
@@ -1128,8 +1128,8 @@
       "lensLabel": "CHANGE VS HARDSHIP + VERDICT",
       "hookQuestion": "Did Soviet Living Standards Improve by 1941?",
       "audioPath": "/audio/rapid_recap/igcse_edexcel_ussr/rapid_map_lesson_7.mp3",
-      "totalAudioDuration": 71.33,
-      "avgWpm": 134.6,
+      "totalAudioDuration": 72.27,
+      "avgWpm": 132.8,
       "nodes": [
         {
           "tag": "TOWN LIFE",
@@ -1256,48 +1256,48 @@
         {
           "stageIdx": 2,
           "start": 16.97,
-          "dur": 9.24,
-          "voiceEnd": 8.82,
-          "spoken": "Second, living and working conditions in the countryside stayed grim: peasants lived without passports or fixed rural wages, relying on tiny garden plots."
+          "dur": 10.18,
+          "voiceEnd": 9.76,
+          "spoken": "Second, living and working conditions in the countryside stayed grim. Peasants lived without passports or fixed rural wages, relying on tiny garden plots."
         },
         {
           "stageIdx": 3,
-          "start": 26.21,
+          "start": 27.15,
           "dur": 11.76,
           "voiceEnd": 10.96,
           "spoken": "Third, urban welfare rose as doctors tripled by 1940 and the Moscow Metro opened in May 1935, yet nomenklatura elites shopped inside closed stores."
         },
         {
           "stageIdx": 4,
-          "start": 37.97,
+          "start": 38.91,
           "dur": 5.06,
           "voiceEnd": 4.68,
           "spoken": "Verdict: Rural hardship marked strong continuity. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 43.03,
+          "start": 43.97,
           "dur": 6.28,
           "voiceEnd": 5.9,
           "spoken": "On point one, city jobs expanded rapidly yet cramped flats and harsh penalties squeezed daily life."
         },
         {
           "stageIdx": 6,
-          "start": 49.31,
+          "start": 50.25,
           "dur": 6.951,
           "voiceEnd": 6.563,
           "spoken": "Most decisively, point two, continuity of hardship trapped collective farmers far behind urban workers."
         },
         {
           "stageIdx": 7,
-          "start": 56.261,
+          "start": 57.201,
           "dur": 5.58,
           "voiceEnd": 5.08,
           "spoken": "On point three, better clinics and grand subways shone brightest for privileged city elites."
         },
         {
           "stageIdx": 8,
-          "start": 61.841,
+          "start": 62.781,
           "dur": 9.49,
           "voiceEnd": 8.74,
           "spoken": "Or argue: In Soviet towns, tripled doctor numbers, full employment, and the grand Moscow Metro marked genuine progress over the 1920s."

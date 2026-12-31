@@ -348,5 +348,161 @@
         27.12
       ]
     ]
+  },
+  "aqa_america_opportunity_l02_interp_a": {
+    "dur": 21.15,
+    "sentences": [
+      [
+        0.08,
+        4.58
+      ],
+      [
+        5.42,
+        20.89
+      ]
+    ]
+  },
+  "aqa_america_opportunity_l04_interp_a": {
+    "dur": 24.04,
+    "sentences": [
+      [
+        0.08,
+        11.37
+      ],
+      [
+        12.56,
+        23.78
+      ]
+    ]
+  },
+  "aqa_america_opportunity_l05_interp_a": {
+    "dur": 25.73,
+    "sentences": [
+      [
+        0.29,
+        11.42
+      ],
+      [
+        12.48,
+        25.44
+      ]
+    ]
+  },
+  "aqa_america_opportunity_l07_interp_a": {
+    "dur": 23.31,
+    "sentences": [
+      [
+        0.08,
+        9.4
+      ],
+      [
+        10.51,
+        22.99
+      ]
+    ]
+  },
+  "aqa_america_opportunity_l10_interp_a": {
+    "dur": 27.86,
+    "sentences": [
+      [
+        0.32,
+        8.84
+      ],
+      [
+        9.6,
+        27.6
+      ]
+    ]
+  },
+  "aqa_america_opportunity_l12_interp_a": {
+    "dur": 23.45,
+    "sentences": [
+      [
+        0.08,
+        6.99
+      ],
+      [
+        8.06,
+        23.16
+      ]
+    ]
+  },
+  "aqa_america_opportunity_l02_interp_b": {
+    "dur": 21.87,
+    "sentences": [
+      [
+        0.08,
+        6.08
+      ],
+      [
+        6.52,
+        21.57
+      ]
+    ]
+  },
+  "aqa_america_opportunity_l04_interp_b": {
+    "dur": 23.41,
+    "sentences": [
+      [
+        0.08,
+        5.73
+      ],
+      [
+        6.17,
+        23.02
+      ]
+    ]
+  },
+  "aqa_america_opportunity_l05_interp_b": {
+    "dur": 21.57,
+    "sentences": [
+      [
+        0.08,
+        6.38
+      ],
+      [
+        6.69,
+        21.31
+      ]
+    ]
+  },
+  "aqa_america_opportunity_l07_interp_b": {
+    "dur": 25.18,
+    "sentences": [
+      [
+        0.08,
+        11.37
+      ],
+      [
+        11.81,
+        24.88
+      ]
+    ]
+  },
+  "aqa_america_opportunity_l10_interp_b": {
+    "dur": 22.67,
+    "sentences": [
+      [
+        0.08,
+        4.86
+      ],
+      [
+        5.12,
+        22.4
+      ]
+    ]
+  },
+  "aqa_america_opportunity_l12_interp_b": {
+    "dur": 25.61,
+    "sentences": [
+      [
+        0.08,
+        14.39
+      ],
+      [
+        15.2,
+        25.2
+      ]
+    ]
   }
 }

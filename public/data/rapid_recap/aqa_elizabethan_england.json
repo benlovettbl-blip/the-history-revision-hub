@@ -8,7 +8,7 @@
   ],
   "voiceLabel": "2-Voice Studio British — Zero Music",
   "lessonCount": 13,
-  "totalDurationSec": 905.6,
+  "totalDurationSec": 906.4,
   "lessons": [
     {
       "id": "lesson_1",
@@ -389,8 +389,8 @@
       "lensLabel": "3 FACTORS + VERDICT",
       "hookQuestion": "Why Did Staying Unmarried Strengthen Elizabeth?",
       "audioPath": "/audio/rapid_recap/aqa_elizabethan_england/rapid_map_lesson_3.mp3",
-      "totalAudioDuration": 70.07,
-      "avgWpm": 133.6,
+      "totalAudioDuration": 70.47,
+      "avgWpm": 132.8,
       "nodes": [
         {
           "tag": "SUCCESSION CRISIS",
@@ -517,48 +517,48 @@
         {
           "stageIdx": 2,
           "start": 16.057,
-          "dur": 11.682,
-          "voiceEnd": 11.252,
-          "spoken": "Second, Elizabeth stalled suitors: Philip II's 1559 offer, Dudley after Amy Robsart died, and the Duke of Anjou in 1578, keeping foreign rivals guessing."
+          "dur": 12.09,
+          "voiceEnd": 11.67,
+          "spoken": "Second, Elizabeth stalled suitors, Philip II's 1559 offer, Dudley after Amy Robsart died, and the Duke of Anjou in 1578, keeping foreign rivals guessing."
         },
         {
           "stageIdx": 3,
-          "start": 27.739,
+          "start": 28.147,
           "dur": 10.93,
           "voiceEnd": 10.13,
           "spoken": "Third, claiming she was married to England, Elizabeth shone on 17 November Accession Day while strict Hilliard portrait rules kept her image eternally youthful."
         },
         {
           "stageIdx": 4,
-          "start": 38.669,
+          "start": 39.077,
           "dur": 4.54,
           "voiceEnd": 4.16,
           "spoken": "Verdict: Marriage diplomacy shielded England. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 43.209,
+          "start": 43.617,
           "dur": 5.357,
           "voiceEnd": 4.989,
           "spoken": "On point one, fear of sudden death pressured Elizabeth to wed and name heirs."
         },
         {
           "stageIdx": 6,
-          "start": 48.566,
+          "start": 48.974,
           "dur": 5.9,
           "voiceEnd": 5.52,
           "spoken": "Most decisively, point two, slow courtship kept Catholic rivals divided and shielded England."
         },
         {
           "stageIdx": 7,
-          "start": 54.466,
+          "start": 54.874,
           "dur": 5.82,
           "voiceEnd": 5.32,
           "spoken": "On point three, Virgin Queen propaganda turned public doubt into loyal national devotion."
         },
         {
           "stageIdx": 8,
-          "start": 60.286,
+          "start": 60.694,
           "dur": 9.78,
           "voiceEnd": 9.03,
           "spoken": "Or argue: Even after courtship ended in 1581, approved Virgin Queen portraits kept Elizabeth's authority glowing through fierce late crises."
@@ -759,8 +759,8 @@
       "lensLabel": "CHANGE VS CONTINUITY + VERDICT",
       "hookQuestion": "Was Elizabethan England Truly a Golden Age?",
       "audioPath": "/audio/rapid_recap/aqa_elizabethan_england/rapid_map_lesson_5.mp3",
-      "totalAudioDuration": 66.51,
-      "avgWpm": 138,
+      "totalAudioDuration": 66.61,
+      "avgWpm": 137.8,
       "nodes": [
         {
           "tag": "CHANGE • GENTRY RISE",
@@ -887,48 +887,48 @@
         {
           "stageIdx": 2,
           "start": 14.746,
-          "dur": 11.679,
-          "voiceEnd": 11.25,
-          "spoken": "Second, peaceful rebuilding replaced castles: Bess of Hardwick hired architect Robert Smythson to design Hardwick Hall from 1590 to 1597 with towering glass windows."
+          "dur": 11.78,
+          "voiceEnd": 11.36,
+          "spoken": "Second, peaceful rebuilding replaced castles, Bess of Hardwick hired architect Robert Smythson to design Hardwick Hall from 1590 to 1597 with towering glass windows."
         },
         {
           "stageIdx": 3,
-          "start": 26.424,
+          "start": 26.526,
           "dur": 9.652,
           "voiceEnd": 8.86,
           "spoken": "Third, inside the Great Chain of Being, inflation halved real farm wages while cottagers survived on rye bread and pottage amid plague and famine."
         },
         {
           "stageIdx": 4,
-          "start": 36.076,
+          "start": 36.178,
           "dur": 4.62,
           "voiceEnd": 4.24,
           "spoken": "Verdict: Continuity ruled ordinary lives. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 40.696,
+          "start": 40.798,
           "dur": 5.69,
           "voiceEnd": 5.31,
           "spoken": "On point one, rising rents lifted middling landowners into unmistakable comfort and power."
         },
         {
           "stageIdx": 6,
-          "start": 46.386,
+          "start": 46.488,
           "dur": 5.151,
           "voiceEnd": 4.785,
           "spoken": "On point two, bright country houses replaced defensive forts as trophies of wealth."
         },
         {
           "stageIdx": 7,
-          "start": 51.537,
+          "start": 51.639,
           "dur": 6.02,
           "voiceEnd": 5.52,
           "spoken": "Most decisively, point three, poverty kept any Golden Age beyond most ordinary families."
         },
         {
           "stageIdx": 8,
-          "start": 57.557,
+          "start": 57.659,
           "dur": 8.95,
           "voiceEnd": 8.2,
           "spoken": "Or argue: Hardwick Hall, yeoman chimneys, and seventy new grammar schools marked genuine prosperity for gentry and middling families."
@@ -1129,8 +1129,8 @@
       "lensLabel": "CHANGE VS CONTINUITY + VERDICT",
       "hookQuestion": "Poor Relief 1568–1601: Change or Continuity?",
       "audioPath": "/audio/rapid_recap/aqa_elizabethan_england/rapid_map_lesson_7.mp3",
-      "totalAudioDuration": 72.29,
-      "avgWpm": 127,
+      "totalAudioDuration": 72.78,
+      "avgWpm": 126.1,
       "nodes": [
         {
           "tag": "BEFORE • ROOT CAUSES",
@@ -1257,48 +1257,48 @@
         {
           "stageIdx": 2,
           "start": 17.46,
-          "dur": 11.01,
-          "voiceEnd": 10.59,
-          "spoken": "Second, fears split deserving from idle poor: Thomas Harman's pamphlet panic about fake beggars helped pass the harsh 1572 ear-boring law punishing repeat vagabonds."
+          "dur": 11.5,
+          "voiceEnd": 11.08,
+          "spoken": "Second, fears split deserving from idle poor, Thomas Harman's pamphlet panic about fake beggars helped pass the harsh 1572 ear-boring law punishing repeat vagabonds."
         },
         {
           "stageIdx": 3,
-          "start": 28.47,
+          "start": 28.96,
           "dur": 12.61,
           "voiceEnd": 11.81,
           "spoken": "Third, the Norwich 1570 Census, Ipswich youth training, and Burghley's almshouses inspired the 1601 Poor Law nationwide, taxing parishes to support and employ needy locals."
         },
         {
           "stageIdx": 4,
-          "start": 41.08,
+          "start": 41.57,
           "dur": 5.06,
           "voiceEnd": 4.68,
           "spoken": "Verdict: 1601 law built state relief. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 46.14,
+          "start": 46.63,
           "dur": 5.85,
           "voiceEnd": 5.47,
           "spoken": "On point one, sweeping economic shocks overwhelmed old village and private charity completely."
         },
         {
           "stageIdx": 6,
-          "start": 51.99,
+          "start": 52.48,
           "dur": 5.18,
           "voiceEnd": 4.815,
           "spoken": "On point two, fear of disorder kept brutal penalties aimed at roaming strangers."
         },
         {
           "stageIdx": 7,
-          "start": 57.17,
+          "start": 57.66,
           "dur": 7.127,
           "voiceEnd": 6.617,
           "spoken": "Most decisively, point three, compulsory parish taxes built a national welfare framework lasting centuries."
         },
         {
           "stageIdx": 8,
-          "start": 64.297,
+          "start": 64.787,
           "dur": 7.99,
           "voiceEnd": 7.24,
           "spoken": "Or argue: Fear of idle vagabonds lingered inside compulsory Houses of Correction for anyone refusing parish work."
@@ -2239,8 +2239,8 @@
       "lensLabel": "3 SHIFTS + VERDICT",
       "hookQuestion": "Why Do Historic Sites Matter to Tudor History?",
       "audioPath": "/audio/rapid_recap/aqa_elizabethan_england/rapid_map_lesson_13.mp3",
-      "totalAudioDuration": 72.38,
-      "avgWpm": 127.7,
+      "totalAudioDuration": 72.23,
+      "avgWpm": 127.9,
       "nodes": [
         {
           "tag": "FIVE SITE LENSES",
@@ -2360,55 +2360,55 @@
         {
           "stageIdx": 1,
           "start": 7.36,
-          "dur": 11.655,
-          "voiceEnd": 11.224,
-          "spoken": "First, studying historic sites uses five lenses: exact location and terrain, physical layout and design, materials, and connected people alongside intended site functions."
+          "dur": 11.504,
+          "voiceEnd": 11.075,
+          "spoken": "First, studying historic sites uses five lenses. Exact location and terrain, physical layout and design, materials, and connected people alongside intended site functions."
         },
         {
           "stageIdx": 2,
-          "start": 19.015,
+          "start": 18.864,
           "dur": 12.618,
           "voiceEnd": 12.187,
           "spoken": "Second, rotating sites cover the 2027 Spanish Armada corridor, 2028 Kenilworth Castle, and Burghley's Almshouses in Stamford, illuminating politics, wealth, religion, poverty, and warfare."
         },
         {
           "stageIdx": 3,
-          "start": 31.633,
+          "start": 31.482,
           "dur": 10.72,
           "voiceEnd": 9.92,
           "spoken": "Third, strong arguments apply site-specific evidence to historical statements, testing one main factor directly while fairly weighing two rival views across Tudor context."
         },
         {
           "stageIdx": 4,
-          "start": 42.353,
+          "start": 42.202,
           "dur": 4.65,
           "voiceEnd": 4.27,
           "spoken": "Verdict: Evidence beats flat description. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 47.003,
+          "start": 46.852,
           "dur": 5.47,
           "voiceEnd": 5.09,
           "spoken": "On point one, reading physical features turns stone buildings into hard historical proof."
         },
         {
           "stageIdx": 6,
-          "start": 52.473,
+          "start": 52.322,
           "dur": 5.183,
           "voiceEnd": 4.815,
           "spoken": "On point two, each chosen site preserves a distinct side of Tudor society."
         },
         {
           "stageIdx": 7,
-          "start": 57.657,
+          "start": 57.505,
           "dur": 6.25,
           "voiceEnd": 5.75,
           "spoken": "Most decisively, point three, concrete evidence lifts flat description into convincing balanced argument."
         },
         {
           "stageIdx": 8,
-          "start": 63.907,
+          "start": 63.755,
           "dur": 8.47,
           "voiceEnd": 7.72,
           "spoken": "Or argue: Knowing location, terrain, and key people connected with each site must come first before building convincing balanced judgements."

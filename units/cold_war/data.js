@@ -12238,10 +12238,11 @@ export default {
             "hinge_question": "If having 500 nuclear bombs is enough to destroy human civilisation, why did the two superpowers spend billions building over 60,000 warheads?"
           },
           "studio_audio": "/audio/sources/cold_war/lesson_7_sE.mp3",
-          "studio_voice_label": "The Castle Bravo 15-Megaton Ther…",
+          "studio_voice_label": "Nuclear Stockpile Summary (1945–1990)",
           "target_stage": 5,
           "evidential_move": "Links Megaton Stockpiles to Nuclear Deterrence",
-          "story_bridge": "Pairing Bikini Atoll’s 15-megaton fireball with global warhead counts, this evidence shows why Mutually Assured Destruction ruled out direct superpower combat."
+          "story_bridge": "Pairing Bikini Atoll’s 15-megaton fireball with global warhead counts, this evidence shows why Mutually Assured Destruction ruled out direct superpower combat.",
+          "audio_script": "Global Nuclear Stockpiles from nineteen forty-five to nineteen ninety. Starting with just two American warheads in nineteen forty-five, both superpowers built arsenals at breakneck speed after the fifteen-megaton Castle Bravo hydrogen bomb test of nineteen fifty-four. By nineteen sixty-five, the United States held over thirty-one thousand warheads while the Soviet Union held six thousand. The Cold War arms race peaked in nineteen eighty-six at sixty-three thousand, four hundred and seventy-six warheads worldwide, forty thousand Soviet and twenty-three thousand American."
         }
       ],
       "causal_domino_spine": {

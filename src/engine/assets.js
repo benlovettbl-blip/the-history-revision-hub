@@ -15,6 +15,22 @@ const KS1_STUDIO_AUDIO_VERSIONS = {
   ks1_local_history_doorstep: 'ks1s2',
 };
 
+const LESSON_AUDIO_CACHE_VERSIONS = {
+  ks2_stone_to_iron_age: 'ks2v2',
+  ks2_ancient_egypt: 'ks2v2',
+  ks2_ancient_greece: 'ks2v2',
+  ks2_romans: 'ks2v2',
+  ks2_anglo_saxons_vikings: 'ks2v2',
+  ks2_early_islamic_baghdad: 'ks2v2',
+  ks2_maya_civilisation: 'ks2v2',
+  ks2_kingdom_of_benin: 'ks2v2',
+  ks2_victorian_britain: 'ks2v2',
+  ks2_crime_and_punishment: 'ks2v2',
+  ks2_local_history_detective: 'ks2v2',
+  ks2_ww2: 'ks2v2',
+  aqa_elizabethan_england: 'v2',
+};
+
 const SOURCE_AUDIO_CACHE_VERSIONS = {
   cie_20c_core: 'sord2',
   cie_germany: 'sord2',
@@ -26,6 +42,11 @@ const SOURCE_AUDIO_CACHE_VERSIONS = {
   igcse_edexcel_usa: 'sord2',
   igcse_edexcel_ussr: 'sord2',
   igcse_edexcel_ww1: 'sord2',
+  cold_war: 'v2',
+  ks2_ww2: 'v2',
+  cme_new: 'v2',
+  aqa_germany: 'v2',
+  aqa_america_opportunity: 'v2',
 };
 
 const RAPID_RECAP_AUDIO_VERSIONS = {
@@ -48,6 +69,19 @@ const RAPID_RECAP_AUDIO_VERSIONS = {
   russia_soviet_union: 'bfv2',
   migrants_britain: 'bfv2',
   warfare_british_society: 'bfv2',
+  aqa_elizabethan_england: 'bfv2c',
+  aqa_germany: 'bfv2c',
+  aqa_health_people: 'bfv2c',
+  aqa_norman_england: 'bfv2c',
+  cie_20c_core: 'bfv2c',
+  cie_russia: 'bfv2c',
+  cie_usa: 'bfv2c',
+  igcse_edexcel_cold_war: 'bfv2c',
+  igcse_edexcel_usa: 'bfv2c',
+  igcse_edexcel_ussr: 'bfv2c',
+  igcse_edexcel_ww1: 'bfv2c',
+  ocr_cleopatra: 'bfv2c',
+  ocr_foundations_of_rome: 'bfv2c',
 };
 
 export function resolveAudioUrl(path) {
@@ -70,6 +104,14 @@ export function resolveAudioUrl(path) {
   const ks1Match = normalized.match(/^\/audio\/(?:lessons|sources|vocab|people|quiz)\/(ks1_[^/]+)\//);
   if (ks1Match && !/[?&]v=/.test(normalized)) {
     const ver = KS1_STUDIO_AUDIO_VERSIONS[ks1Match[1]];
+    if (ver) {
+      normalized = `${normalized}${normalized.includes('?') ? '&' : '?'}v=${ver}`;
+    }
+  }
+
+  const lessonCacheMatch = normalized.match(/^\/audio\/lessons\/([^/]+)\//);
+  if (lessonCacheMatch && !/[?&]v=/.test(normalized)) {
+    const ver = LESSON_AUDIO_CACHE_VERSIONS[lessonCacheMatch[1]];
     if (ver) {
       normalized = `${normalized}${normalized.includes('?') ? '&' : '?'}v=${ver}`;
     }

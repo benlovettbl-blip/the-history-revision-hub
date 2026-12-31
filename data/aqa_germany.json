@@ -2758,14 +2758,18 @@
             "label": "Interpretation A",
             "author": "Field Marshal Paul von Hindenburg",
             "provenance": "Adapted from Hindenburg’s testimony to a German parliamentary inquiry into the causes of the 1918 defeat (November 1919).",
-            "text": "Our valiant German field army stood unbroken on enemy soil in autumn 1918. Yet secret agitation by socialists and mutineers behind the lines ruined supplies and morale. Just as an English general observed, the German army was stabbed in the back from home."
+            "text": "Our valiant German field army stood unbroken on enemy soil in autumn 1918. Yet secret agitation by socialists and mutineers behind the lines ruined supplies and morale. Just as an English general observed, the German army was stabbed in the back from home.",
+            "studio_audio": "/audio/sources/aqa_germany/lesson_2_interp_a.mp3",
+            "studio_voice_label": "Period Perspective · Interp A"
           },
           {
             "id": "aqa_germany_l2_interp_b",
             "label": "Interpretation B",
             "author": "Modern Military Historian (2018)",
             "provenance": "Adapted from a modern academic history of the First World War published in 2018 using German military archives.",
-            "text": "Imperial Germany collapsed in 1918 because of unmistakable military defeat and economic exhaustion. Allied breakthroughs on the Western Front and the British naval blockade broke Germany’s capacity to fight long before sailors mutinied at Kiel; the generals themselves begged for an armistice in September 1918."
+            "text": "Imperial Germany collapsed in 1918 because of unmistakable military defeat and economic exhaustion. Allied breakthroughs on the Western Front and the British naval blockade broke Germany’s capacity to fight long before sailors mutinied at Kiel; the generals themselves begged for an armistice in September 1918.",
+            "studio_audio": "/audio/sources/aqa_germany/lesson_2_interp_b.mp3",
+            "studio_voice_label": "British Historian · Interp B"
           }
         ],
         "questions": [
@@ -2785,14 +2789,18 @@
                 "label": "Interpretation A",
                 "author": "Field Marshal Paul von Hindenburg",
                 "provenance": "Adapted from Hindenburg’s testimony to a German parliamentary inquiry into the causes of the 1918 defeat (November 1919).",
-                "text": "Our valiant German field army stood unbroken on enemy soil in autumn 1918. Yet secret agitation by socialists and mutineers behind the lines ruined supplies and morale. Just as an English general observed, the German army was stabbed in the back from home."
+                "text": "Our valiant German field army stood unbroken on enemy soil in autumn 1918. Yet secret agitation by socialists and mutineers behind the lines ruined supplies and morale. Just as an English general observed, the German army was stabbed in the back from home.",
+                "studio_audio": "/audio/sources/aqa_germany/lesson_2_interp_a.mp3",
+                "studio_voice_label": "Period Perspective · Interp A"
               },
               {
                 "id": "aqa_germany_l2_interp_b",
                 "label": "Interpretation B",
                 "author": "Modern Military Historian (2018)",
                 "provenance": "Adapted from a modern academic history of the First World War published in 2018 using German military archives.",
-                "text": "Imperial Germany collapsed in 1918 because of unmistakable military defeat and economic exhaustion. Allied breakthroughs on the Western Front and the British naval blockade broke Germany’s capacity to fight long before sailors mutinied at Kiel; the generals themselves begged for an armistice in September 1918."
+                "text": "Imperial Germany collapsed in 1918 because of unmistakable military defeat and economic exhaustion. Allied breakthroughs on the Western Front and the British naval blockade broke Germany’s capacity to fight long before sailors mutinied at Kiel; the generals themselves begged for an armistice in September 1918.",
+                "studio_audio": "/audio/sources/aqa_germany/lesson_2_interp_b.mp3",
+                "studio_voice_label": "British Historian · Interp B"
               }
             ],
             "prompt": "Compare strictly WHAT Interpretations A and B say (content only — zero provenance here). Back each contrast with brief quotes.",
@@ -2864,14 +2872,18 @@
                 "label": "Interpretation A",
                 "author": "Field Marshal Paul von Hindenburg",
                 "provenance": "Adapted from Hindenburg’s testimony to a German parliamentary inquiry into the causes of the 1918 defeat (November 1919).",
-                "text": "Our valiant German field army stood unbroken on enemy soil in autumn 1918. Yet secret agitation by socialists and mutineers behind the lines ruined supplies and morale. Just as an English general observed, the German army was stabbed in the back from home."
+                "text": "Our valiant German field army stood unbroken on enemy soil in autumn 1918. Yet secret agitation by socialists and mutineers behind the lines ruined supplies and morale. Just as an English general observed, the German army was stabbed in the back from home.",
+                "studio_audio": "/audio/sources/aqa_germany/lesson_2_interp_a.mp3",
+                "studio_voice_label": "Period Perspective · Interp A"
               },
               {
                 "id": "aqa_germany_l2_interp_b",
                 "label": "Interpretation B",
                 "author": "Modern Military Historian (2018)",
                 "provenance": "Adapted from a modern academic history of the First World War published in 2018 using German military archives.",
-                "text": "Imperial Germany collapsed in 1918 because of unmistakable military defeat and economic exhaustion. Allied breakthroughs on the Western Front and the British naval blockade broke Germany’s capacity to fight long before sailors mutinied at Kiel; the generals themselves begged for an armistice in September 1918."
+                "text": "Imperial Germany collapsed in 1918 because of unmistakable military defeat and economic exhaustion. Allied breakthroughs on the Western Front and the British naval blockade broke Germany’s capacity to fight long before sailors mutinied at Kiel; the generals themselves begged for an armistice in September 1918.",
+                "studio_audio": "/audio/sources/aqa_germany/lesson_2_interp_b.mp3",
+                "studio_voice_label": "British Historian · Interp B"
               }
             ],
             "prompt": "Compare provenance (author, date, status, purpose, audience) of BOTH Interpretations A and B and explain how this shaped their views.",
@@ -2943,14 +2955,18 @@
                 "label": "Interpretation A",
                 "author": "Field Marshal Paul von Hindenburg",
                 "provenance": "Adapted from Hindenburg’s testimony to a German parliamentary inquiry into the causes of the 1918 defeat (November 1919).",
-                "text": "Our valiant German field army stood unbroken on enemy soil in autumn 1918. Yet secret agitation by socialists and mutineers behind the lines ruined supplies and morale. Just as an English general observed, the German army was stabbed in the back from home."
+                "text": "Our valiant German field army stood unbroken on enemy soil in autumn 1918. Yet secret agitation by socialists and mutineers behind the lines ruined supplies and morale. Just as an English general observed, the German army was stabbed in the back from home.",
+                "studio_audio": "/audio/sources/aqa_germany/lesson_2_interp_a.mp3",
+                "studio_voice_label": "Period Perspective · Interp A"
               },
               {
                 "id": "aqa_germany_l2_interp_b",
                 "label": "Interpretation B",
                 "author": "Modern Military Historian (2018)",
                 "provenance": "Adapted from a modern academic history of the First World War published in 2018 using German military archives.",
-                "text": "Imperial Germany collapsed in 1918 because of unmistakable military defeat and economic exhaustion. Allied breakthroughs on the Western Front and the British naval blockade broke Germany’s capacity to fight long before sailors mutinied at Kiel; the generals themselves begged for an armistice in September 1918."
+                "text": "Imperial Germany collapsed in 1918 because of unmistakable military defeat and economic exhaustion. Allied breakthroughs on the Western Front and the British naval blockade broke Germany’s capacity to fight long before sailors mutinied at Kiel; the generals themselves begged for an armistice in September 1918.",
+                "studio_audio": "/audio/sources/aqa_germany/lesson_2_interp_b.mp3",
+                "studio_voice_label": "British Historian · Interp B"
               }
             ],
             "prompt": "Test claims in BOTH Interpretation A and Interpretation B against precise own historical knowledge (what fits vs exaggerates/omits), then deliver a clear final verdict.",
@@ -5869,14 +5885,18 @@
             "label": "Interpretation A",
             "author": "British Newspaper Correspondent (1928)",
             "provenance": "Adapted from an article published in a London liberal newspaper following a visit to Berlin in summer 1928.",
-            "text": "Germany has achieved an astonishing recovery under Dr Stresemann. Modern factories hum with American investment, Berlin’s theatres and Bauhaus studios dazzle Europe, and Germany sits honoured at the League of Nations. Extremist parties have shrunk to tiny fringes because ordinary Germans now enjoy steady wages and peace."
+            "text": "Germany has achieved an astonishing recovery under Dr Stresemann. Modern factories hum with American investment, Berlin’s theatres and Bauhaus studios dazzle Europe, and Germany sits honoured at the League of Nations. Extremist parties have shrunk to tiny fringes because ordinary Germans now enjoy steady wages and peace.",
+            "studio_audio": "/audio/sources/aqa_germany/lesson_4_interp_a.mp3",
+            "studio_voice_label": "British Historian · Interp A"
           },
           {
             "id": "aqa_germany_l4_interp_b",
             "label": "Interpretation B",
             "author": "Modern Historian of Interwar Europe (2016)",
             "provenance": "Adapted from a modern academic textbook on interwar Europe written in 2016.",
-            "text": "Weimar’s \"Golden Twenties\" were dangerously fragile. Prosperity rested on short-term US loans that could vanish overnight, German farmers faced mounting debt from 1927, and rural traditionalists despised Berlin’s modern culture. With monarchist Hindenburg as President and weak coalitions still collapsing, democracy lacked deep roots."
+            "text": "Weimar’s \"Golden Twenties\" were dangerously fragile. Prosperity rested on short-term US loans that could vanish overnight, German farmers faced mounting debt from 1927, and rural traditionalists despised Berlin’s modern culture. With monarchist Hindenburg as President and weak coalitions still collapsing, democracy lacked deep roots.",
+            "studio_audio": "/audio/sources/aqa_germany/lesson_4_interp_b.mp3",
+            "studio_voice_label": "British Historian · Interp B"
           }
         ],
         "questions": [
@@ -5896,14 +5916,18 @@
                 "label": "Interpretation A",
                 "author": "British Newspaper Correspondent (1928)",
                 "provenance": "Adapted from an article published in a London liberal newspaper following a visit to Berlin in summer 1928.",
-                "text": "Germany has achieved an astonishing recovery under Dr Stresemann. Modern factories hum with American investment, Berlin’s theatres and Bauhaus studios dazzle Europe, and Germany sits honoured at the League of Nations. Extremist parties have shrunk to tiny fringes because ordinary Germans now enjoy steady wages and peace."
+                "text": "Germany has achieved an astonishing recovery under Dr Stresemann. Modern factories hum with American investment, Berlin’s theatres and Bauhaus studios dazzle Europe, and Germany sits honoured at the League of Nations. Extremist parties have shrunk to tiny fringes because ordinary Germans now enjoy steady wages and peace.",
+                "studio_audio": "/audio/sources/aqa_germany/lesson_4_interp_a.mp3",
+                "studio_voice_label": "British Historian · Interp A"
               },
               {
                 "id": "aqa_germany_l4_interp_b",
                 "label": "Interpretation B",
                 "author": "Modern Historian of Interwar Europe (2016)",
                 "provenance": "Adapted from a modern academic textbook on interwar Europe written in 2016.",
-                "text": "Weimar’s \"Golden Twenties\" were dangerously fragile. Prosperity rested on short-term US loans that could vanish overnight, German farmers faced mounting debt from 1927, and rural traditionalists despised Berlin’s modern culture. With monarchist Hindenburg as President and weak coalitions still collapsing, democracy lacked deep roots."
+                "text": "Weimar’s \"Golden Twenties\" were dangerously fragile. Prosperity rested on short-term US loans that could vanish overnight, German farmers faced mounting debt from 1927, and rural traditionalists despised Berlin’s modern culture. With monarchist Hindenburg as President and weak coalitions still collapsing, democracy lacked deep roots.",
+                "studio_audio": "/audio/sources/aqa_germany/lesson_4_interp_b.mp3",
+                "studio_voice_label": "British Historian · Interp B"
               }
             ],
             "prompt": "Compare strictly WHAT Interpretations A and B say (content only — zero provenance here). Back each contrast with brief quotes.",
@@ -5975,14 +5999,18 @@
                 "label": "Interpretation A",
                 "author": "British Newspaper Correspondent (1928)",
                 "provenance": "Adapted from an article published in a London liberal newspaper following a visit to Berlin in summer 1928.",
-                "text": "Germany has achieved an astonishing recovery under Dr Stresemann. Modern factories hum with American investment, Berlin’s theatres and Bauhaus studios dazzle Europe, and Germany sits honoured at the League of Nations. Extremist parties have shrunk to tiny fringes because ordinary Germans now enjoy steady wages and peace."
+                "text": "Germany has achieved an astonishing recovery under Dr Stresemann. Modern factories hum with American investment, Berlin’s theatres and Bauhaus studios dazzle Europe, and Germany sits honoured at the League of Nations. Extremist parties have shrunk to tiny fringes because ordinary Germans now enjoy steady wages and peace.",
+                "studio_audio": "/audio/sources/aqa_germany/lesson_4_interp_a.mp3",
+                "studio_voice_label": "British Historian · Interp A"
               },
               {
                 "id": "aqa_germany_l4_interp_b",
                 "label": "Interpretation B",
                 "author": "Modern Historian of Interwar Europe (2016)",
                 "provenance": "Adapted from a modern academic textbook on interwar Europe written in 2016.",
-                "text": "Weimar’s \"Golden Twenties\" were dangerously fragile. Prosperity rested on short-term US loans that could vanish overnight, German farmers faced mounting debt from 1927, and rural traditionalists despised Berlin’s modern culture. With monarchist Hindenburg as President and weak coalitions still collapsing, democracy lacked deep roots."
+                "text": "Weimar’s \"Golden Twenties\" were dangerously fragile. Prosperity rested on short-term US loans that could vanish overnight, German farmers faced mounting debt from 1927, and rural traditionalists despised Berlin’s modern culture. With monarchist Hindenburg as President and weak coalitions still collapsing, democracy lacked deep roots.",
+                "studio_audio": "/audio/sources/aqa_germany/lesson_4_interp_b.mp3",
+                "studio_voice_label": "British Historian · Interp B"
               }
             ],
             "prompt": "Compare provenance (author, date, status, purpose, audience) of BOTH Interpretations A and B and explain how this shaped their views.",
@@ -6054,14 +6082,18 @@
                 "label": "Interpretation A",
                 "author": "British Newspaper Correspondent (1928)",
                 "provenance": "Adapted from an article published in a London liberal newspaper following a visit to Berlin in summer 1928.",
-                "text": "Germany has achieved an astonishing recovery under Dr Stresemann. Modern factories hum with American investment, Berlin’s theatres and Bauhaus studios dazzle Europe, and Germany sits honoured at the League of Nations. Extremist parties have shrunk to tiny fringes because ordinary Germans now enjoy steady wages and peace."
+                "text": "Germany has achieved an astonishing recovery under Dr Stresemann. Modern factories hum with American investment, Berlin’s theatres and Bauhaus studios dazzle Europe, and Germany sits honoured at the League of Nations. Extremist parties have shrunk to tiny fringes because ordinary Germans now enjoy steady wages and peace.",
+                "studio_audio": "/audio/sources/aqa_germany/lesson_4_interp_a.mp3",
+                "studio_voice_label": "British Historian · Interp A"
               },
               {
                 "id": "aqa_germany_l4_interp_b",
                 "label": "Interpretation B",
                 "author": "Modern Historian of Interwar Europe (2016)",
                 "provenance": "Adapted from a modern academic textbook on interwar Europe written in 2016.",
-                "text": "Weimar’s \"Golden Twenties\" were dangerously fragile. Prosperity rested on short-term US loans that could vanish overnight, German farmers faced mounting debt from 1927, and rural traditionalists despised Berlin’s modern culture. With monarchist Hindenburg as President and weak coalitions still collapsing, democracy lacked deep roots."
+                "text": "Weimar’s \"Golden Twenties\" were dangerously fragile. Prosperity rested on short-term US loans that could vanish overnight, German farmers faced mounting debt from 1927, and rural traditionalists despised Berlin’s modern culture. With monarchist Hindenburg as President and weak coalitions still collapsing, democracy lacked deep roots.",
+                "studio_audio": "/audio/sources/aqa_germany/lesson_4_interp_b.mp3",
+                "studio_voice_label": "British Historian · Interp B"
               }
             ],
             "prompt": "Test claims in BOTH Interpretation A and Interpretation B against precise own historical knowledge (what fits vs exaggerates/omits), then deliver a clear final verdict.",
@@ -8968,14 +9000,18 @@
             "label": "Interpretation A",
             "author": "Former Nazi Propaganda Official (1936)",
             "provenance": "Adapted from a 1936 Nazi Party celebratory booklet recounting the 1930–32 election campaigns.",
-            "text": "Our triumph in 1932 came from the unmatched genius of Adolf Hitler’s voice and Dr Goebbels’s modern propaganda. Flying across Germany by aeroplane, Hitler spoke straight to the heart of every German, uniting workers, farmers, and businessmen behind our 25-Point Programme."
+            "text": "Our triumph in 1932 came from the unmatched genius of Adolf Hitler’s voice and Dr Goebbels’s modern propaganda. Flying across Germany by aeroplane, Hitler spoke straight to the heart of every German, uniting workers, farmers, and businessmen behind our 25-Point Programme.",
+            "studio_audio": "/audio/sources/aqa_germany/lesson_6_interp_a.mp3",
+            "studio_voice_label": "Period Perspective · Interp A"
           },
           {
             "id": "aqa_germany_l6_interp_b",
             "label": "Interpretation B",
             "author": "Modern Economic Historian (2019)",
             "provenance": "Adapted from an academic study of Weimar voting patterns published in 2019.",
-            "text": "Nazi propaganda alone could not have won power—in 1928, using the same leader and programme, the Nazis won only 2.6 per cent of votes. It was the catastrophe of six million unemployed after 1929, combined with middle-class terror of the growing Communist KPD, that drove desperate protest voters into Hitler’s arms."
+            "text": "Nazi propaganda alone could not have won power—in 1928, using the same leader and programme, the Nazis won only 2.6 per cent of votes. It was the catastrophe of six million unemployed after 1929, combined with middle-class terror of the growing Communist KPD, that drove desperate protest voters into Hitler’s arms.",
+            "studio_audio": "/audio/sources/aqa_germany/lesson_6_interp_b.mp3",
+            "studio_voice_label": "British Historian · Interp B"
           }
         ],
         "questions": [
@@ -8995,14 +9031,18 @@
                 "label": "Interpretation A",
                 "author": "Former Nazi Propaganda Official (1936)",
                 "provenance": "Adapted from a 1936 Nazi Party celebratory booklet recounting the 1930–32 election campaigns.",
-                "text": "Our triumph in 1932 came from the unmatched genius of Adolf Hitler’s voice and Dr Goebbels’s modern propaganda. Flying across Germany by aeroplane, Hitler spoke straight to the heart of every German, uniting workers, farmers, and businessmen behind our 25-Point Programme."
+                "text": "Our triumph in 1932 came from the unmatched genius of Adolf Hitler’s voice and Dr Goebbels’s modern propaganda. Flying across Germany by aeroplane, Hitler spoke straight to the heart of every German, uniting workers, farmers, and businessmen behind our 25-Point Programme.",
+                "studio_audio": "/audio/sources/aqa_germany/lesson_6_interp_a.mp3",
+                "studio_voice_label": "Period Perspective · Interp A"
               },
               {
                 "id": "aqa_germany_l6_interp_b",
                 "label": "Interpretation B",
                 "author": "Modern Economic Historian (2019)",
                 "provenance": "Adapted from an academic study of Weimar voting patterns published in 2019.",
-                "text": "Nazi propaganda alone could not have won power—in 1928, using the same leader and programme, the Nazis won only 2.6 per cent of votes. It was the catastrophe of six million unemployed after 1929, combined with middle-class terror of the growing Communist KPD, that drove desperate protest voters into Hitler’s arms."
+                "text": "Nazi propaganda alone could not have won power—in 1928, using the same leader and programme, the Nazis won only 2.6 per cent of votes. It was the catastrophe of six million unemployed after 1929, combined with middle-class terror of the growing Communist KPD, that drove desperate protest voters into Hitler’s arms.",
+                "studio_audio": "/audio/sources/aqa_germany/lesson_6_interp_b.mp3",
+                "studio_voice_label": "British Historian · Interp B"
               }
             ],
             "prompt": "Compare strictly WHAT Interpretations A and B say (content only — zero provenance here). Back each contrast with brief quotes.",
@@ -9074,14 +9114,18 @@
                 "label": "Interpretation A",
                 "author": "Former Nazi Propaganda Official (1936)",
                 "provenance": "Adapted from a 1936 Nazi Party celebratory booklet recounting the 1930–32 election campaigns.",
-                "text": "Our triumph in 1932 came from the unmatched genius of Adolf Hitler’s voice and Dr Goebbels’s modern propaganda. Flying across Germany by aeroplane, Hitler spoke straight to the heart of every German, uniting workers, farmers, and businessmen behind our 25-Point Programme."
+                "text": "Our triumph in 1932 came from the unmatched genius of Adolf Hitler’s voice and Dr Goebbels’s modern propaganda. Flying across Germany by aeroplane, Hitler spoke straight to the heart of every German, uniting workers, farmers, and businessmen behind our 25-Point Programme.",
+                "studio_audio": "/audio/sources/aqa_germany/lesson_6_interp_a.mp3",
+                "studio_voice_label": "Period Perspective · Interp A"
               },
               {
                 "id": "aqa_germany_l6_interp_b",
                 "label": "Interpretation B",
                 "author": "Modern Economic Historian (2019)",
                 "provenance": "Adapted from an academic study of Weimar voting patterns published in 2019.",
-                "text": "Nazi propaganda alone could not have won power—in 1928, using the same leader and programme, the Nazis won only 2.6 per cent of votes. It was the catastrophe of six million unemployed after 1929, combined with middle-class terror of the growing Communist KPD, that drove desperate protest voters into Hitler’s arms."
+                "text": "Nazi propaganda alone could not have won power—in 1928, using the same leader and programme, the Nazis won only 2.6 per cent of votes. It was the catastrophe of six million unemployed after 1929, combined with middle-class terror of the growing Communist KPD, that drove desperate protest voters into Hitler’s arms.",
+                "studio_audio": "/audio/sources/aqa_germany/lesson_6_interp_b.mp3",
+                "studio_voice_label": "British Historian · Interp B"
               }
             ],
             "prompt": "Compare provenance (author, date, status, purpose, audience) of BOTH Interpretations A and B and explain how this shaped their views.",
@@ -9153,14 +9197,18 @@
                 "label": "Interpretation A",
                 "author": "Former Nazi Propaganda Official (1936)",
                 "provenance": "Adapted from a 1936 Nazi Party celebratory booklet recounting the 1930–32 election campaigns.",
-                "text": "Our triumph in 1932 came from the unmatched genius of Adolf Hitler’s voice and Dr Goebbels’s modern propaganda. Flying across Germany by aeroplane, Hitler spoke straight to the heart of every German, uniting workers, farmers, and businessmen behind our 25-Point Programme."
+                "text": "Our triumph in 1932 came from the unmatched genius of Adolf Hitler’s voice and Dr Goebbels’s modern propaganda. Flying across Germany by aeroplane, Hitler spoke straight to the heart of every German, uniting workers, farmers, and businessmen behind our 25-Point Programme.",
+                "studio_audio": "/audio/sources/aqa_germany/lesson_6_interp_a.mp3",
+                "studio_voice_label": "Period Perspective · Interp A"
               },
               {
                 "id": "aqa_germany_l6_interp_b",
                 "label": "Interpretation B",
                 "author": "Modern Economic Historian (2019)",
                 "provenance": "Adapted from an academic study of Weimar voting patterns published in 2019.",
-                "text": "Nazi propaganda alone could not have won power—in 1928, using the same leader and programme, the Nazis won only 2.6 per cent of votes. It was the catastrophe of six million unemployed after 1929, combined with middle-class terror of the growing Communist KPD, that drove desperate protest voters into Hitler’s arms."
+                "text": "Nazi propaganda alone could not have won power—in 1928, using the same leader and programme, the Nazis won only 2.6 per cent of votes. It was the catastrophe of six million unemployed after 1929, combined with middle-class terror of the growing Communist KPD, that drove desperate protest voters into Hitler’s arms.",
+                "studio_audio": "/audio/sources/aqa_germany/lesson_6_interp_b.mp3",
+                "studio_voice_label": "British Historian · Interp B"
               }
             ],
             "prompt": "Test claims in BOTH Interpretation A and Interpretation B against precise own historical knowledge (what fits vs exaggerates/omits), then deliver a clear final verdict.",
@@ -12030,14 +12078,18 @@
             "label": "Interpretation A",
             "author": "Modern Political Historian (2017)",
             "provenance": "Adapted from a university history textbook on the collapse of the Weimar Republic (2017).",
-            "text": "Hitler’s dictatorship was built above all through clever legal decrees disguised as constitutional acts. The Reichstag Fire Decree suspended rights legally under Article 48, and the Enabling Act of March 1933 gave Hitler lawful power to ban unions, abolish rival parties, and create a one-party state without provoking an army coup."
+            "text": "Hitler’s dictatorship was built above all through clever legal decrees disguised as constitutional acts. The Reichstag Fire Decree suspended rights legally under Article 48, and the Enabling Act of March 1933 gave Hitler lawful power to ban unions, abolish rival parties, and create a one-party state without provoking an army coup.",
+            "studio_audio": "/audio/sources/aqa_germany/lesson_8_interp_a.mp3",
+            "studio_voice_label": "British Historian · Interp A"
           },
           {
             "id": "aqa_germany_l8_interp_b",
             "label": "Interpretation B",
             "author": "Modern Military Historian (2020)",
             "provenance": "Adapted from a scholarly study of Nazi terror and the German armed forces published in 2020.",
-            "text": "Legal paperwork was only a mask for raw physical terror and ruthless violence. Without 50,000 SA auxiliary police jailing Communists, armed stormtroopers menacing deputies at the Kroll Opera House, Dachau camp, and the bloody murders of the Night of the Long Knives in June 1934, Hitler could never have broken opposition or won the Army Oath."
+            "text": "Legal paperwork was only a mask for raw physical terror and ruthless violence. Without 50,000 SA auxiliary police jailing Communists, armed stormtroopers menacing deputies at the Kroll Opera House, Dachau camp, and the bloody murders of the Night of the Long Knives in June 1934, Hitler could never have broken opposition or won the Army Oath.",
+            "studio_audio": "/audio/sources/aqa_germany/lesson_8_interp_b.mp3",
+            "studio_voice_label": "British Historian · Interp B"
           }
         ],
         "questions": [
@@ -12057,14 +12109,18 @@
                 "label": "Interpretation A",
                 "author": "Modern Political Historian (2017)",
                 "provenance": "Adapted from a university history textbook on the collapse of the Weimar Republic (2017).",
-                "text": "Hitler’s dictatorship was built above all through clever legal decrees disguised as constitutional acts. The Reichstag Fire Decree suspended rights legally under Article 48, and the Enabling Act of March 1933 gave Hitler lawful power to ban unions, abolish rival parties, and create a one-party state without provoking an army coup."
+                "text": "Hitler’s dictatorship was built above all through clever legal decrees disguised as constitutional acts. The Reichstag Fire Decree suspended rights legally under Article 48, and the Enabling Act of March 1933 gave Hitler lawful power to ban unions, abolish rival parties, and create a one-party state without provoking an army coup.",
+                "studio_audio": "/audio/sources/aqa_germany/lesson_8_interp_a.mp3",
+                "studio_voice_label": "British Historian · Interp A"
               },
               {
                 "id": "aqa_germany_l8_interp_b",
                 "label": "Interpretation B",
                 "author": "Modern Military Historian (2020)",
                 "provenance": "Adapted from a scholarly study of Nazi terror and the German armed forces published in 2020.",
-                "text": "Legal paperwork was only a mask for raw physical terror and ruthless violence. Without 50,000 SA auxiliary police jailing Communists, armed stormtroopers menacing deputies at the Kroll Opera House, Dachau camp, and the bloody murders of the Night of the Long Knives in June 1934, Hitler could never have broken opposition or won the Army Oath."
+                "text": "Legal paperwork was only a mask for raw physical terror and ruthless violence. Without 50,000 SA auxiliary police jailing Communists, armed stormtroopers menacing deputies at the Kroll Opera House, Dachau camp, and the bloody murders of the Night of the Long Knives in June 1934, Hitler could never have broken opposition or won the Army Oath.",
+                "studio_audio": "/audio/sources/aqa_germany/lesson_8_interp_b.mp3",
+                "studio_voice_label": "British Historian · Interp B"
               }
             ],
             "prompt": "Compare strictly WHAT Interpretations A and B say (content only — zero provenance here). Back each contrast with brief quotes.",
@@ -12136,14 +12192,18 @@
                 "label": "Interpretation A",
                 "author": "Modern Political Historian (2017)",
                 "provenance": "Adapted from a university history textbook on the collapse of the Weimar Republic (2017).",
-                "text": "Hitler’s dictatorship was built above all through clever legal decrees disguised as constitutional acts. The Reichstag Fire Decree suspended rights legally under Article 48, and the Enabling Act of March 1933 gave Hitler lawful power to ban unions, abolish rival parties, and create a one-party state without provoking an army coup."
+                "text": "Hitler’s dictatorship was built above all through clever legal decrees disguised as constitutional acts. The Reichstag Fire Decree suspended rights legally under Article 48, and the Enabling Act of March 1933 gave Hitler lawful power to ban unions, abolish rival parties, and create a one-party state without provoking an army coup.",
+                "studio_audio": "/audio/sources/aqa_germany/lesson_8_interp_a.mp3",
+                "studio_voice_label": "British Historian · Interp A"
               },
               {
                 "id": "aqa_germany_l8_interp_b",
                 "label": "Interpretation B",
                 "author": "Modern Military Historian (2020)",
                 "provenance": "Adapted from a scholarly study of Nazi terror and the German armed forces published in 2020.",
-                "text": "Legal paperwork was only a mask for raw physical terror and ruthless violence. Without 50,000 SA auxiliary police jailing Communists, armed stormtroopers menacing deputies at the Kroll Opera House, Dachau camp, and the bloody murders of the Night of the Long Knives in June 1934, Hitler could never have broken opposition or won the Army Oath."
+                "text": "Legal paperwork was only a mask for raw physical terror and ruthless violence. Without 50,000 SA auxiliary police jailing Communists, armed stormtroopers menacing deputies at the Kroll Opera House, Dachau camp, and the bloody murders of the Night of the Long Knives in June 1934, Hitler could never have broken opposition or won the Army Oath.",
+                "studio_audio": "/audio/sources/aqa_germany/lesson_8_interp_b.mp3",
+                "studio_voice_label": "British Historian · Interp B"
               }
             ],
             "prompt": "Compare provenance (author, date, status, purpose, audience) of BOTH Interpretations A and B and explain how this shaped their views.",
@@ -12215,14 +12275,18 @@
                 "label": "Interpretation A",
                 "author": "Modern Political Historian (2017)",
                 "provenance": "Adapted from a university history textbook on the collapse of the Weimar Republic (2017).",
-                "text": "Hitler’s dictatorship was built above all through clever legal decrees disguised as constitutional acts. The Reichstag Fire Decree suspended rights legally under Article 48, and the Enabling Act of March 1933 gave Hitler lawful power to ban unions, abolish rival parties, and create a one-party state without provoking an army coup."
+                "text": "Hitler’s dictatorship was built above all through clever legal decrees disguised as constitutional acts. The Reichstag Fire Decree suspended rights legally under Article 48, and the Enabling Act of March 1933 gave Hitler lawful power to ban unions, abolish rival parties, and create a one-party state without provoking an army coup.",
+                "studio_audio": "/audio/sources/aqa_germany/lesson_8_interp_a.mp3",
+                "studio_voice_label": "British Historian · Interp A"
               },
               {
                 "id": "aqa_germany_l8_interp_b",
                 "label": "Interpretation B",
                 "author": "Modern Military Historian (2020)",
                 "provenance": "Adapted from a scholarly study of Nazi terror and the German armed forces published in 2020.",
-                "text": "Legal paperwork was only a mask for raw physical terror and ruthless violence. Without 50,000 SA auxiliary police jailing Communists, armed stormtroopers menacing deputies at the Kroll Opera House, Dachau camp, and the bloody murders of the Night of the Long Knives in June 1934, Hitler could never have broken opposition or won the Army Oath."
+                "text": "Legal paperwork was only a mask for raw physical terror and ruthless violence. Without 50,000 SA auxiliary police jailing Communists, armed stormtroopers menacing deputies at the Kroll Opera House, Dachau camp, and the bloody murders of the Night of the Long Knives in June 1934, Hitler could never have broken opposition or won the Army Oath.",
+                "studio_audio": "/audio/sources/aqa_germany/lesson_8_interp_b.mp3",
+                "studio_voice_label": "British Historian · Interp B"
               }
             ],
             "prompt": "Test claims in BOTH Interpretation A and Interpretation B against precise own historical knowledge (what fits vs exaggerates/omits), then deliver a clear final verdict.",
@@ -15109,14 +15173,18 @@
             "label": "Interpretation A",
             "author": "Former Hitler Youth Member (1970s Interview)",
             "provenance": "Adapted from a 1970s oral-history interview with a German man who joined the Hitler Youth aged twelve in 1935.",
-            "text": "For most of us, the Hitler Youth was thrilling. We wore smart uniforms, went camping in the mountains for the first time, sang round bonfires, and felt part of something huge and heroic. At school and camp we truly believed the Führer was building a great future."
+            "text": "For most of us, the Hitler Youth was thrilling. We wore smart uniforms, went camping in the mountains for the first time, sang round bonfires, and felt part of something huge and heroic. At school and camp we truly believed the Führer was building a great future.",
+            "studio_audio": "/audio/sources/aqa_germany/lesson_10_interp_a.mp3",
+            "studio_voice_label": "British Historian · Interp A"
           },
           {
             "id": "aqa_germany_l10_interp_b",
             "label": "Interpretation B",
             "author": "Modern Social Historian (2018)",
             "provenance": "Adapted from an academic study of German youth culture under the Third Reich published in 2018.",
-            "text": "Nazi youth indoctrination was far less complete than propaganda claimed. Once membership became compulsory in 1936–39 and military drill replaced games, attendance slipped, boredom spread, and thousands of rebellious teenagers joined groups like the Edelweiss Pirates or Swing Youth."
+            "text": "Nazi youth indoctrination was far less complete than propaganda claimed. Once membership became compulsory in 1936–39 and military drill replaced games, attendance slipped, boredom spread, and thousands of rebellious teenagers joined groups like the Edelweiss Pirates or Swing Youth.",
+            "studio_audio": "/audio/sources/aqa_germany/lesson_10_interp_b.mp3",
+            "studio_voice_label": "British Historian · Interp B"
           }
         ],
         "questions": [
@@ -15136,14 +15204,18 @@
                 "label": "Interpretation A",
                 "author": "Former Hitler Youth Member (1970s Interview)",
                 "provenance": "Adapted from a 1970s oral-history interview with a German man who joined the Hitler Youth aged twelve in 1935.",
-                "text": "For most of us, the Hitler Youth was thrilling. We wore smart uniforms, went camping in the mountains for the first time, sang round bonfires, and felt part of something huge and heroic. At school and camp we truly believed the Führer was building a great future."
+                "text": "For most of us, the Hitler Youth was thrilling. We wore smart uniforms, went camping in the mountains for the first time, sang round bonfires, and felt part of something huge and heroic. At school and camp we truly believed the Führer was building a great future.",
+                "studio_audio": "/audio/sources/aqa_germany/lesson_10_interp_a.mp3",
+                "studio_voice_label": "British Historian · Interp A"
               },
               {
                 "id": "aqa_germany_l10_interp_b",
                 "label": "Interpretation B",
                 "author": "Modern Social Historian (2018)",
                 "provenance": "Adapted from an academic study of German youth culture under the Third Reich published in 2018.",
-                "text": "Nazi youth indoctrination was far less complete than propaganda claimed. Once membership became compulsory in 1936–39 and military drill replaced games, attendance slipped, boredom spread, and thousands of rebellious teenagers joined groups like the Edelweiss Pirates or Swing Youth."
+                "text": "Nazi youth indoctrination was far less complete than propaganda claimed. Once membership became compulsory in 1936–39 and military drill replaced games, attendance slipped, boredom spread, and thousands of rebellious teenagers joined groups like the Edelweiss Pirates or Swing Youth.",
+                "studio_audio": "/audio/sources/aqa_germany/lesson_10_interp_b.mp3",
+                "studio_voice_label": "British Historian · Interp B"
               }
             ],
             "prompt": "Compare strictly WHAT Interpretations A and B say (content only — zero provenance here). Back each contrast with brief quotes.",
@@ -15215,14 +15287,18 @@
                 "label": "Interpretation A",
                 "author": "Former Hitler Youth Member (1970s Interview)",
                 "provenance": "Adapted from a 1970s oral-history interview with a German man who joined the Hitler Youth aged twelve in 1935.",
-                "text": "For most of us, the Hitler Youth was thrilling. We wore smart uniforms, went camping in the mountains for the first time, sang round bonfires, and felt part of something huge and heroic. At school and camp we truly believed the Führer was building a great future."
+                "text": "For most of us, the Hitler Youth was thrilling. We wore smart uniforms, went camping in the mountains for the first time, sang round bonfires, and felt part of something huge and heroic. At school and camp we truly believed the Führer was building a great future.",
+                "studio_audio": "/audio/sources/aqa_germany/lesson_10_interp_a.mp3",
+                "studio_voice_label": "British Historian · Interp A"
               },
               {
                 "id": "aqa_germany_l10_interp_b",
                 "label": "Interpretation B",
                 "author": "Modern Social Historian (2018)",
                 "provenance": "Adapted from an academic study of German youth culture under the Third Reich published in 2018.",
-                "text": "Nazi youth indoctrination was far less complete than propaganda claimed. Once membership became compulsory in 1936–39 and military drill replaced games, attendance slipped, boredom spread, and thousands of rebellious teenagers joined groups like the Edelweiss Pirates or Swing Youth."
+                "text": "Nazi youth indoctrination was far less complete than propaganda claimed. Once membership became compulsory in 1936–39 and military drill replaced games, attendance slipped, boredom spread, and thousands of rebellious teenagers joined groups like the Edelweiss Pirates or Swing Youth.",
+                "studio_audio": "/audio/sources/aqa_germany/lesson_10_interp_b.mp3",
+                "studio_voice_label": "British Historian · Interp B"
               }
             ],
             "prompt": "Compare provenance (author, date, status, purpose, audience) of BOTH Interpretations A and B and explain how this shaped their views.",
@@ -15294,14 +15370,18 @@
                 "label": "Interpretation A",
                 "author": "Former Hitler Youth Member (1970s Interview)",
                 "provenance": "Adapted from a 1970s oral-history interview with a German man who joined the Hitler Youth aged twelve in 1935.",
-                "text": "For most of us, the Hitler Youth was thrilling. We wore smart uniforms, went camping in the mountains for the first time, sang round bonfires, and felt part of something huge and heroic. At school and camp we truly believed the Führer was building a great future."
+                "text": "For most of us, the Hitler Youth was thrilling. We wore smart uniforms, went camping in the mountains for the first time, sang round bonfires, and felt part of something huge and heroic. At school and camp we truly believed the Führer was building a great future.",
+                "studio_audio": "/audio/sources/aqa_germany/lesson_10_interp_a.mp3",
+                "studio_voice_label": "British Historian · Interp A"
               },
               {
                 "id": "aqa_germany_l10_interp_b",
                 "label": "Interpretation B",
                 "author": "Modern Social Historian (2018)",
                 "provenance": "Adapted from an academic study of German youth culture under the Third Reich published in 2018.",
-                "text": "Nazi youth indoctrination was far less complete than propaganda claimed. Once membership became compulsory in 1936–39 and military drill replaced games, attendance slipped, boredom spread, and thousands of rebellious teenagers joined groups like the Edelweiss Pirates or Swing Youth."
+                "text": "Nazi youth indoctrination was far less complete than propaganda claimed. Once membership became compulsory in 1936–39 and military drill replaced games, attendance slipped, boredom spread, and thousands of rebellious teenagers joined groups like the Edelweiss Pirates or Swing Youth.",
+                "studio_audio": "/audio/sources/aqa_germany/lesson_10_interp_b.mp3",
+                "studio_voice_label": "British Historian · Interp B"
               }
             ],
             "prompt": "Test claims in BOTH Interpretation A and Interpretation B against precise own historical knowledge (what fits vs exaggerates/omits), then deliver a clear final verdict.",
@@ -18167,14 +18247,18 @@
             "label": "Interpretation A",
             "author": "Modern Historian of Nazi Propaganda (2017)",
             "provenance": "Adapted from a scholarly study of media and public opinion in Nazi Germany published in 2017.",
-            "text": "The Nazis kept control primarily through clever persuasion and genuine popularity, not just fear. Goebbels’s cheap Volksempfänger radios, dazzling Nuremberg rallies, the 1936 Berlin Olympics, and pre-war economic recovery convinced millions of ordinary Germans to admire the \"Hitler Myth\" willingly."
+            "text": "The Nazis kept control primarily through clever persuasion and genuine popularity, not just fear. Goebbels’s cheap Volksempfänger radios, dazzling Nuremberg rallies, the 1936 Berlin Olympics, and pre-war economic recovery convinced millions of ordinary Germans to admire the \"Hitler Myth\" willingly.",
+            "studio_audio": "/audio/sources/aqa_germany/lesson_12_interp_a.mp3",
+            "studio_voice_label": "Period Perspective · Interp A"
           },
           {
             "id": "aqa_germany_l12_interp_b",
             "label": "Interpretation B",
             "author": "Modern Historian of the Nazi Police State (2021)",
             "provenance": "Adapted from an academic study of the Gestapo, camps, and German resistance published in 2021.",
-            "text": "Beneath the surface spectacle, ruthless terror was the real glue holding Nazi Germany together. Because Himmler’s SS camps, Gestapo arrest without trial, neighbour informers, and execution of resisters like Sophie Scholl and the July 1944 plotters crushed dissent instantly, ordinary Germans had no safe way to oppose the regime."
+            "text": "Beneath the surface spectacle, ruthless terror was the real glue holding Nazi Germany together. Because Himmler’s SS camps, Gestapo arrest without trial, neighbour informers, and execution of resisters like Sophie Scholl and the July 1944 plotters crushed dissent instantly, ordinary Germans had no safe way to oppose the regime.",
+            "studio_audio": "/audio/sources/aqa_germany/lesson_12_interp_b.mp3",
+            "studio_voice_label": "British Historian · Interp B"
           }
         ],
         "questions": [
@@ -18194,14 +18278,18 @@
                 "label": "Interpretation A",
                 "author": "Modern Historian of Nazi Propaganda (2017)",
                 "provenance": "Adapted from a scholarly study of media and public opinion in Nazi Germany published in 2017.",
-                "text": "The Nazis kept control primarily through clever persuasion and genuine popularity, not just fear. Goebbels’s cheap Volksempfänger radios, dazzling Nuremberg rallies, the 1936 Berlin Olympics, and pre-war economic recovery convinced millions of ordinary Germans to admire the \"Hitler Myth\" willingly."
+                "text": "The Nazis kept control primarily through clever persuasion and genuine popularity, not just fear. Goebbels’s cheap Volksempfänger radios, dazzling Nuremberg rallies, the 1936 Berlin Olympics, and pre-war economic recovery convinced millions of ordinary Germans to admire the \"Hitler Myth\" willingly.",
+                "studio_audio": "/audio/sources/aqa_germany/lesson_12_interp_a.mp3",
+                "studio_voice_label": "Period Perspective · Interp A"
               },
               {
                 "id": "aqa_germany_l12_interp_b",
                 "label": "Interpretation B",
                 "author": "Modern Historian of the Nazi Police State (2021)",
                 "provenance": "Adapted from an academic study of the Gestapo, camps, and German resistance published in 2021.",
-                "text": "Beneath the surface spectacle, ruthless terror was the real glue holding Nazi Germany together. Because Himmler’s SS camps, Gestapo arrest without trial, neighbour informers, and execution of resisters like Sophie Scholl and the July 1944 plotters crushed dissent instantly, ordinary Germans had no safe way to oppose the regime."
+                "text": "Beneath the surface spectacle, ruthless terror was the real glue holding Nazi Germany together. Because Himmler’s SS camps, Gestapo arrest without trial, neighbour informers, and execution of resisters like Sophie Scholl and the July 1944 plotters crushed dissent instantly, ordinary Germans had no safe way to oppose the regime.",
+                "studio_audio": "/audio/sources/aqa_germany/lesson_12_interp_b.mp3",
+                "studio_voice_label": "British Historian · Interp B"
               }
             ],
             "prompt": "Compare strictly WHAT Interpretations A and B say (content only — zero provenance here). Back each contrast with brief quotes.",
@@ -18273,14 +18361,18 @@
                 "label": "Interpretation A",
                 "author": "Modern Historian of Nazi Propaganda (2017)",
                 "provenance": "Adapted from a scholarly study of media and public opinion in Nazi Germany published in 2017.",
-                "text": "The Nazis kept control primarily through clever persuasion and genuine popularity, not just fear. Goebbels’s cheap Volksempfänger radios, dazzling Nuremberg rallies, the 1936 Berlin Olympics, and pre-war economic recovery convinced millions of ordinary Germans to admire the \"Hitler Myth\" willingly."
+                "text": "The Nazis kept control primarily through clever persuasion and genuine popularity, not just fear. Goebbels’s cheap Volksempfänger radios, dazzling Nuremberg rallies, the 1936 Berlin Olympics, and pre-war economic recovery convinced millions of ordinary Germans to admire the \"Hitler Myth\" willingly.",
+                "studio_audio": "/audio/sources/aqa_germany/lesson_12_interp_a.mp3",
+                "studio_voice_label": "Period Perspective · Interp A"
               },
               {
                 "id": "aqa_germany_l12_interp_b",
                 "label": "Interpretation B",
                 "author": "Modern Historian of the Nazi Police State (2021)",
                 "provenance": "Adapted from an academic study of the Gestapo, camps, and German resistance published in 2021.",
-                "text": "Beneath the surface spectacle, ruthless terror was the real glue holding Nazi Germany together. Because Himmler’s SS camps, Gestapo arrest without trial, neighbour informers, and execution of resisters like Sophie Scholl and the July 1944 plotters crushed dissent instantly, ordinary Germans had no safe way to oppose the regime."
+                "text": "Beneath the surface spectacle, ruthless terror was the real glue holding Nazi Germany together. Because Himmler’s SS camps, Gestapo arrest without trial, neighbour informers, and execution of resisters like Sophie Scholl and the July 1944 plotters crushed dissent instantly, ordinary Germans had no safe way to oppose the regime.",
+                "studio_audio": "/audio/sources/aqa_germany/lesson_12_interp_b.mp3",
+                "studio_voice_label": "British Historian · Interp B"
               }
             ],
             "prompt": "Compare provenance (author, date, status, purpose, audience) of BOTH Interpretations A and B and explain how this shaped their views.",
@@ -18352,14 +18444,18 @@
                 "label": "Interpretation A",
                 "author": "Modern Historian of Nazi Propaganda (2017)",
                 "provenance": "Adapted from a scholarly study of media and public opinion in Nazi Germany published in 2017.",
-                "text": "The Nazis kept control primarily through clever persuasion and genuine popularity, not just fear. Goebbels’s cheap Volksempfänger radios, dazzling Nuremberg rallies, the 1936 Berlin Olympics, and pre-war economic recovery convinced millions of ordinary Germans to admire the \"Hitler Myth\" willingly."
+                "text": "The Nazis kept control primarily through clever persuasion and genuine popularity, not just fear. Goebbels’s cheap Volksempfänger radios, dazzling Nuremberg rallies, the 1936 Berlin Olympics, and pre-war economic recovery convinced millions of ordinary Germans to admire the \"Hitler Myth\" willingly.",
+                "studio_audio": "/audio/sources/aqa_germany/lesson_12_interp_a.mp3",
+                "studio_voice_label": "Period Perspective · Interp A"
               },
               {
                 "id": "aqa_germany_l12_interp_b",
                 "label": "Interpretation B",
                 "author": "Modern Historian of the Nazi Police State (2021)",
                 "provenance": "Adapted from an academic study of the Gestapo, camps, and German resistance published in 2021.",
-                "text": "Beneath the surface spectacle, ruthless terror was the real glue holding Nazi Germany together. Because Himmler’s SS camps, Gestapo arrest without trial, neighbour informers, and execution of resisters like Sophie Scholl and the July 1944 plotters crushed dissent instantly, ordinary Germans had no safe way to oppose the regime."
+                "text": "Beneath the surface spectacle, ruthless terror was the real glue holding Nazi Germany together. Because Himmler’s SS camps, Gestapo arrest without trial, neighbour informers, and execution of resisters like Sophie Scholl and the July 1944 plotters crushed dissent instantly, ordinary Germans had no safe way to oppose the regime.",
+                "studio_audio": "/audio/sources/aqa_germany/lesson_12_interp_b.mp3",
+                "studio_voice_label": "British Historian · Interp B"
               }
             ],
             "prompt": "Test claims in BOTH Interpretation A and Interpretation B against precise own historical knowledge (what fits vs exaggerates/omits), then deliver a clear final verdict.",
@@ -18566,14 +18662,18 @@
                 "title": "Interpretation A: Former Conservative Politician (1947 Memoir)",
                 "author": "Former Conservative Politician (1947 Memoir)",
                 "provenance": "Adapted from memoirs published in 1947 by a conservative politician who served in Weimar cabinets during 1932.",
-                "content": "Nothing could have stopped Adolf Hitler once six million Germans stood desperate in the dole queues after the Wall Street Crash. Traditional moderate parties had lost all public faith, leaving conservative leaders with no realistic choice except to bring the largest party into government in January 1933."
+                "content": "Nothing could have stopped Adolf Hitler once six million Germans stood desperate in the dole queues after the Wall Street Crash. Traditional moderate parties had lost all public faith, leaving conservative leaders with no realistic choice except to bring the largest party into government in January 1933.",
+                "studio_audio": "/audio/sources/aqa_germany/lesson_12_mock_interp_a.mp3",
+                "studio_voice_label": "Period Perspective · Interp A"
               },
               {
                 "interpNum": "B",
                 "title": "Interpretation B: Modern Political Historian (2019)",
                 "author": "Modern Political Historian (2019)",
                 "provenance": "Adapted from a 2019 academic study of Weimar politics using private letters and cabinet records from 1932–33.",
-                "content": "The Great Depression created the crisis, yet it did not hand Hitler the Chancellorship automatically. Nazi support actually fell by two million votes in November 1932, leaving the party nearly bankrupt. Hitler entered power only because Franz von Papen’s backstairs intrigue fooled President Hindenburg into appointing him."
+                "content": "The Great Depression created the crisis, yet it did not hand Hitler the Chancellorship automatically. Nazi support actually fell by two million votes in November 1932, leaving the party nearly bankrupt. Hitler entered power only because Franz von Papen’s backstairs intrigue fooled President Hindenburg into appointing him.",
+                "studio_audio": "/audio/sources/aqa_germany/lesson_12_mock_interp_b.mp3",
+                "studio_voice_label": "British Historian · Interp B"
               }
             ],
             "model": "<p>Interpretation A claims Hitler’s appointment was unavoidable once six million Germans were unemployed, leaving conservatives \"no realistic choice\" except to bring the largest party into government. By contrast, Interpretation B denies the Depression handed Hitler office automatically—noting Nazi support dropped by two million votes in November 1932—and blames Franz von Papen’s backstairs intrigue for fooling Hindenburg.</p>",
@@ -18652,14 +18752,18 @@
                 "title": "Interpretation A: Former Conservative Politician (1947 Memoir)",
                 "author": "Former Conservative Politician (1947 Memoir)",
                 "provenance": "Adapted from memoirs published in 1947 by a conservative politician who served in Weimar cabinets during 1932.",
-                "content": "Nothing could have stopped Adolf Hitler once six million Germans stood desperate in the dole queues after the Wall Street Crash. Traditional moderate parties had lost all public faith, leaving conservative leaders with no realistic choice except to bring the largest party into government in January 1933."
+                "content": "Nothing could have stopped Adolf Hitler once six million Germans stood desperate in the dole queues after the Wall Street Crash. Traditional moderate parties had lost all public faith, leaving conservative leaders with no realistic choice except to bring the largest party into government in January 1933.",
+                "studio_audio": "/audio/sources/aqa_germany/lesson_12_mock_interp_a.mp3",
+                "studio_voice_label": "Period Perspective · Interp A"
               },
               {
                 "interpNum": "B",
                 "title": "Interpretation B: Modern Political Historian (2019)",
                 "author": "Modern Political Historian (2019)",
                 "provenance": "Adapted from a 2019 academic study of Weimar politics using private letters and cabinet records from 1932–33.",
-                "content": "The Great Depression created the crisis, yet it did not hand Hitler the Chancellorship automatically. Nazi support actually fell by two million votes in November 1932, leaving the party nearly bankrupt. Hitler entered power only because Franz von Papen’s backstairs intrigue fooled President Hindenburg into appointing him."
+                "content": "The Great Depression created the crisis, yet it did not hand Hitler the Chancellorship automatically. Nazi support actually fell by two million votes in November 1932, leaving the party nearly bankrupt. Hitler entered power only because Franz von Papen’s backstairs intrigue fooled President Hindenburg into appointing him.",
+                "studio_audio": "/audio/sources/aqa_germany/lesson_12_mock_interp_b.mp3",
+                "studio_voice_label": "British Historian · Interp B"
               }
             ],
             "model": "<p>Their views differ because of personal motive, timing, and evidence. A conservative cabinet politician writing memoirs in 1947 after Nazi ruin had a strong self-justifying motive to claim the Depression left leaders helpless rather than admit fatal miscalculation in 1933. Conversely, the 2019 historian had no reputation to protect and used private 1932–33 cabinet records to expose Papen’s intrigue.</p>",

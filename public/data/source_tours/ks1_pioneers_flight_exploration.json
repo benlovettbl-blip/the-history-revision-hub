@@ -1,0 +1,48 @@
+{
+  "unitId": "ks1_pioneers_flight_exploration",
+  "version": 1,
+  "tours": {
+    "ks1_pc_06_earthrise": {
+      "mode": "source_tour",
+      "voice": "Sam — Lively London Explorer",
+      "voiceKey": "ks1_london_male",
+      "voiceGender": "male",
+      "title": "Earthrise From the Moon",
+      "eyebrow": "Space Photograph · 1968",
+      "image": "/units/ks1_pioneers_flight_exploration/assets/apollo8_earthrise.jpg",
+      "audio": "/audio/source_tours/ks1_pc_06_earthrise.mp3",
+      "audioHash": "45492c1d4456db42",
+      "credit": "William Anders, Apollo 8 / NASA · Public Domain",
+      "durationSec": 33.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Our Blue Marble Home",
+          "startSec": 0,
+          "scale": 1.9,
+          "originX": 57,
+          "originY": 52,
+          "subtitle": "Look right into the dark sky! Floating in deep black space is our home planet Earth, glowing bright blue with swirling white clouds."
+        },
+        {
+          "id": "b2",
+          "label": "2. Grey Bumpy Moon Below",
+          "startSec": 11.7,
+          "scale": 1.65,
+          "originX": 42,
+          "originY": 86,
+          "subtitle": "Down at the bottom sits the dusty, rocky Moon. Not one tree, river, or rainbow grows anywhere on its bumpy surface."
+        },
+        {
+          "id": "b3",
+          "label": "3. A First View From Space",
+          "startSec": 22.4,
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Three brave astronauts snapped this real photo in nineteen sixty-eight. Seeing Earth look so small and precious amazed the whole world."
+        }
+      ]
+    }
+  }
+}

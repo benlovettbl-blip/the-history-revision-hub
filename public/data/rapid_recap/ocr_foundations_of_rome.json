@@ -7,7 +7,7 @@
   ],
   "voiceLabel": "2-Voice Studio British — Zero Music",
   "lessonCount": 12,
-  "totalDurationSec": 841.5,
+  "totalDurationSec": 841.2,
   "lessons": [
     {
       "id": "lesson_1_1",
@@ -18,8 +18,8 @@
       "lensLabel": "3 WAYS IT MATTERED + VERDICT",
       "hookQuestion": "Myths, Texts or Soil: What Built Rome?",
       "audioPath": "/audio/rapid_recap/ocr_foundations_of_rome/rapid_map_lesson_1_1.mp3",
-      "totalAudioDuration": 65.85,
-      "avgWpm": 145.8,
+      "totalAudioDuration": 65.8,
+      "avgWpm": 145.9,
       "nodes": [
         {
           "tag": "FOUNDATION MYTHS",
@@ -146,48 +146,48 @@
         {
           "stageIdx": 2,
           "start": 14.55,
-          "dur": 9.81,
-          "voiceEnd": 9.39,
-          "spoken": "Second, evidence for this period comes late: Livy wrote around 30 BC, Dionysius used a Greek lens, and both relied on oral tales and ballads."
+          "dur": 9.76,
+          "voiceEnd": 9.34,
+          "spoken": "Second, evidence for this period comes late, Livy wrote around 30 BC, Dionysius used a Greek lens, and both relied on oral tales and ballads."
         },
         {
           "stageIdx": 3,
-          "start": 24.36,
+          "start": 24.31,
           "dur": 10.54,
           "voiceEnd": 9.74,
           "spoken": "Third, soil and site tell a clearer story, as Palatine hut post-holes, Villanovan hut urns, and the Tiber Island salt ford prove villages merged gradually."
         },
         {
           "stageIdx": 4,
-          "start": 34.9,
+          "start": 34.85,
           "dur": 5.09,
           "voiceEnd": 4.71,
           "spoken": "Verdict: soil and geography explain real origins. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 39.99,
+          "start": 39.94,
           "dur": 5.858,
           "voiceEnd": 5.495,
           "spoken": "On point one, the Aeneas and Romulus myths gave Rome noble roots, yet lacked real proof."
         },
         {
           "stageIdx": 6,
-          "start": 45.848,
+          "start": 45.798,
           "dur": 5.913,
           "voiceEnd": 5.548,
           "spoken": "On point two, late writers turned fragile legends into history during this period of myth."
         },
         {
           "stageIdx": 7,
-          "start": 51.761,
+          "start": 51.711,
           "dur": 7.1,
           "voiceEnd": 6.6,
           "spoken": "Most decisively, point three, geographical issues and village merging explain why real Rome actually grew and prospered."
         },
         {
           "stageIdx": 8,
-          "start": 58.861,
+          "start": 58.811,
           "dur": 6.99,
           "voiceEnd": 6.24,
           "spoken": "Or argue: Foundation myths mattered most for uniting Romans around shared Trojan and divine pride."
@@ -1128,8 +1128,8 @@
       "lensLabel": "CHANGE VS CONTINUITY + VERDICT",
       "hookQuestion": "How Much Changed When Kings Fell in 509 BC?",
       "audioPath": "/audio/rapid_recap/ocr_foundations_of_rome/rapid_map_lesson_3_1.mp3",
-      "totalAudioDuration": 69.39,
-      "avgWpm": 134.9,
+      "totalAudioDuration": 69.09,
+      "avgWpm": 135.5,
       "nodes": [
         {
           "tag": "REMOVAL (509 BC)",
@@ -1263,41 +1263,41 @@
         {
           "stageIdx": 3,
           "start": 24.86,
-          "dur": 12.05,
-          "voiceEnd": 11.25,
-          "spoken": "Third, safeguards followed swiftly: Collatinus exited calmly, Brutus beheaded his 2 plotting sons, and co-consul Publicola backed provocatio appeal to protect ordinary citizens."
+          "dur": 11.755,
+          "voiceEnd": 10.953,
+          "spoken": "Third, safeguards followed swiftly, Collatinus exited calmly, Brutus beheaded his 2 plotting sons, and co-consul Publicola backed provocatio appeal to protect ordinary citizens."
         },
         {
           "stageIdx": 4,
-          "start": 36.91,
+          "start": 36.615,
           "dur": 5.688,
           "voiceEnd": 5.308,
           "spoken": "Verdict: Consulship and Senate replaced one throne. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 42.598,
+          "start": 42.303,
           "dur": 5.66,
           "voiceEnd": 5.28,
           "spoken": "On point one, outrage over Lucretia united nobles and troops to end kingship swiftly."
         },
         {
           "stageIdx": 6,
-          "start": 48.258,
+          "start": 47.963,
           "dur": 7.28,
           "voiceEnd": 6.9,
           "spoken": "Most decisively, point two, annual shared consuls and 300 senators replaced one throne with lasting institutions."
         },
         {
           "stageIdx": 7,
-          "start": 55.538,
+          "start": 55.243,
           "dur": 6.3,
           "voiceEnd": 5.8,
           "spoken": "On point three, tough public checks reassured ordinary Romans that the new Republic protected citizen liberty."
         },
         {
           "stageIdx": 8,
-          "start": 61.838,
+          "start": 61.543,
           "dur": 7.55,
           "voiceEnd": 6.8,
           "spoken": "Or argue: Continuity mattered most because patricians kept the fasces, armies, and lifelong Senate control."

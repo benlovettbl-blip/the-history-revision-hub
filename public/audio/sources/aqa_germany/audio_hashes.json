@@ -196,6 +196,104 @@
       "voiceKey": "female_historian",
       "badge": "Colonel Claus von Stauffenberg’s…",
       "updatedAt": "2026-11-30T00:06:15.379Z"
+    },
+    "lesson_2_interp_a": {
+      "hash": "5118a71e5e258342",
+      "bytes": 105357,
+      "voiceKey": "ww1_german_voice",
+      "badge": "Period Perspective · Interp A",
+      "updatedAt": "2026-12-31T01:26:59.252Z"
+    },
+    "lesson_6_interp_a": {
+      "hash": "6bd4b708d55f103d",
+      "bytes": 105357,
+      "voiceKey": "ww1_german_voice",
+      "badge": "Period Perspective · Interp A",
+      "updatedAt": "2026-12-31T01:26:59.664Z"
+    },
+    "lesson_12_interp_a": {
+      "hash": "49ec232419784f25",
+      "bytes": 108909,
+      "voiceKey": "ww1_german_voice",
+      "badge": "Period Perspective · Interp A",
+      "updatedAt": "2026-12-31T01:27:00.066Z"
+    },
+    "lesson_4_interp_a": {
+      "hash": "f7c864172b22ca0f",
+      "bytes": 101229,
+      "voiceKey": "male_historian",
+      "badge": "British Historian · Interp A",
+      "updatedAt": "2026-12-31T01:27:04.993Z"
+    },
+    "lesson_8_interp_a": {
+      "hash": "691a8ceeeeef6e2f",
+      "bytes": 108045,
+      "voiceKey": "male_historian",
+      "badge": "British Historian · Interp A",
+      "updatedAt": "2026-12-31T01:27:05.344Z"
+    },
+    "lesson_10_interp_a": {
+      "hash": "d514f27ab8fc9f63",
+      "bytes": 79245,
+      "voiceKey": "male_historian",
+      "badge": "British Historian · Interp A",
+      "updatedAt": "2026-12-31T01:27:05.616Z"
+    },
+    "lesson_2_interp_b": {
+      "hash": "4e7e20ead64daff0",
+      "bytes": 86349,
+      "voiceKey": "female_historian",
+      "badge": "British Historian · Interp B",
+      "updatedAt": "2026-12-31T01:27:07.270Z"
+    },
+    "lesson_4_interp_b": {
+      "hash": "52ceec4f48ea96f4",
+      "bytes": 99117,
+      "voiceKey": "female_historian",
+      "badge": "British Historian · Interp B",
+      "updatedAt": "2026-12-31T01:27:07.538Z"
+    },
+    "lesson_6_interp_b": {
+      "hash": "6e8859e5c05ece7f",
+      "bytes": 101997,
+      "voiceKey": "female_historian",
+      "badge": "British Historian · Interp B",
+      "updatedAt": "2026-12-31T01:27:07.823Z"
+    },
+    "lesson_8_interp_b": {
+      "hash": "f5f39f8eea9dc6d6",
+      "bytes": 104205,
+      "voiceKey": "female_historian",
+      "badge": "British Historian · Interp B",
+      "updatedAt": "2026-12-31T01:27:08.109Z"
+    },
+    "lesson_10_interp_b": {
+      "hash": "9b8a56de0449ec0b",
+      "bytes": 89997,
+      "voiceKey": "female_historian",
+      "badge": "British Historian · Interp B",
+      "updatedAt": "2026-12-31T01:27:08.390Z"
+    },
+    "lesson_12_interp_b": {
+      "hash": "1cdef277d9527c60",
+      "bytes": 101997,
+      "voiceKey": "female_historian",
+      "badge": "British Historian · Interp B",
+      "updatedAt": "2026-12-31T01:27:08.677Z"
+    },
+    "lesson_12_mock_interp_b": {
+      "hash": "59e0a0e404f58c5d",
+      "bytes": 89229,
+      "voiceKey": "female_historian",
+      "badge": "British Historian · Interp B",
+      "updatedAt": "2026-12-31T01:32:13.658Z"
+    },
+    "lesson_12_mock_interp_a": {
+      "hash": "c0ddc9e00c9d9e48",
+      "bytes": 100749,
+      "voiceKey": "ww1_german_voice",
+      "badge": "Period Perspective · Interp A",
+      "updatedAt": "2026-12-31T01:32:14.385Z"
     }
   }
 }

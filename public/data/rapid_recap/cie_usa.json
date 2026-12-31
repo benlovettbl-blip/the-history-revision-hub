@@ -7,7 +7,7 @@
   ],
   "voiceLabel": "2-Voice Studio British — Zero Music",
   "lessonCount": 12,
-  "totalDurationSec": 815.6,
+  "totalDurationSec": 815.1,
   "lessons": [
     {
       "id": "lesson_1",
@@ -1683,8 +1683,8 @@
       "lensLabel": "3 ACTIONS + VERDICT",
       "hookQuestion": "How Did the First New Deal Restore Hope?",
       "audioPath": "/audio/rapid_recap/cie_usa/rapid_map_lesson_10.mp3",
-      "totalAudioDuration": 71.87,
-      "avgWpm": 130.2,
+      "totalAudioDuration": 71.21,
+      "avgWpm": 131.4,
       "nodes": [
         {
           "tag": "BANK TRUST",
@@ -1811,48 +1811,48 @@
         {
           "stageIdx": 2,
           "start": 14.556,
-          "dur": 12.811,
-          "voiceEnd": 12.383,
-          "spoken": "Second, Alphabet Agencies brought rescue: CCC, AAA, NRA, PWA, and the Tennessee Valley Authority TVA lifted farm prices, raised dams, and funded building."
+          "dur": 12.153,
+          "voiceEnd": 11.729,
+          "spoken": "Second, Alphabet Agencies brought rescue, CCC, AAA, NRA, PWA, and the Tennessee Valley Authority TVA lifted farm prices, raised dams, and funded building."
         },
         {
           "stageIdx": 3,
-          "start": 27.366,
+          "start": 26.709,
           "dur": 10.66,
           "voiceEnd": 9.86,
           "spoken": "Third, FDR balanced urgent relief jobs, economic recovery aims, and lasting reform despite limits, helping millions find temporary work while ten million remained idle."
         },
         {
           "stageIdx": 4,
-          "start": 38.026,
+          "start": 37.369,
           "dur": 4.42,
           "voiceEnd": 4.04,
           "spoken": "Verdict: Restoring bank trust came first. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 42.446,
+          "start": 41.789,
           "dur": 6.78,
           "voiceEnd": 6.4,
           "spoken": "Most decisively, point one, closing unsafe banks and speaking calmly on radio saved the banking system."
         },
         {
           "stageIdx": 6,
-          "start": 49.226,
+          "start": 48.569,
           "dur": 5.94,
           "voiceEnd": 5.56,
           "spoken": "On point two, Alphabet Agencies brought real wages, dams, and electricity to hard-hit communities."
         },
         {
           "stageIdx": 7,
-          "start": 55.166,
+          "start": 54.509,
           "dur": 6.47,
           "voiceEnd": 5.97,
           "spoken": "On point three, relief stopped total collapse, yet ten million stayed unemployed into 1934."
         },
         {
           "stageIdx": 8,
-          "start": 61.636,
+          "start": 60.979,
           "dur": 10.23,
           "voiceEnd": 9.48,
           "spoken": "Or argue: Rebuilding confidence alone could not feed families; CCC camps, PWA bridges, and TVA dams put real money into pockets."
@@ -2053,8 +2053,8 @@
       "lensLabel": "3 VERDICTS + JUDGEMENT",
       "hookQuestion": "How Successful Was the New Deal Overall?",
       "audioPath": "/audio/rapid_recap/cie_usa/rapid_map_lesson_12.mp3",
-      "totalAudioDuration": 69.89,
-      "avgWpm": 131.3,
+      "totalAudioDuration": 70.01,
+      "avgWpm": 131.1,
       "nodes": [
         {
           "tag": "ECONOMY",
@@ -2174,55 +2174,55 @@
         {
           "stageIdx": 1,
           "start": 4.64,
-          "dur": 10.33,
-          "voiceEnd": 9.91,
-          "spoken": "First, job gains versus ongoing unemployment exposed limits: a 1937 recession hit hard, and slow farm recovery left nine million Americans still jobless."
+          "dur": 10.45,
+          "voiceEnd": 10.03,
+          "spoken": "First, job gains versus ongoing unemployment exposed limits. A 1937 recession hit hard, and slow farm recovery left nine million Americans still jobless."
         },
         {
           "stageIdx": 2,
-          "start": 14.97,
+          "start": 15.09,
           "dur": 10.3,
           "voiceEnd": 9.88,
           "spoken": "Second, mixed impact touched women, African American groups, and Native Americans with real gains yet stubborn barriers, while industrial unions won sweeping rights."
         },
         {
           "stageIdx": 3,
-          "start": 25.27,
+          "start": 25.39,
           "dur": 9.41,
           "voiceEnd": 8.61,
           "spoken": "Third, the 1941 Lend-Lease Act and massive war production brought full shifts, so the Second World War finally succeeded in ending the Depression."
         },
         {
           "stageIdx": 4,
-          "start": 34.68,
+          "start": 34.8,
           "dur": 4.62,
           "voiceEnd": 4.24,
           "spoken": "Verdict: Wartime spending ended mass joblessness. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 39.3,
+          "start": 39.42,
           "dur": 7.02,
           "voiceEnd": 6.64,
           "spoken": "On point one, spending cuts sparked a 1937 recession, proving peacetime recovery stayed incomplete."
         },
         {
           "stageIdx": 6,
-          "start": 46.32,
+          "start": 46.44,
           "dur": 6.64,
           "voiceEnd": 6.26,
           "spoken": "On point two, unions won major rights, yet women and minorities faced persistent unfair barriers."
         },
         {
           "stageIdx": 7,
-          "start": 52.96,
+          "start": 53.08,
           "dur": 6.98,
           "voiceEnd": 6.48,
           "spoken": "Most decisively, point three, Lend-Lease orders and total war production finally erased mass unemployment."
         },
         {
           "stageIdx": 8,
-          "start": 59.94,
+          "start": 60.06,
           "dur": 9.95,
           "voiceEnd": 9.2,
           "spoken": "Or argue: Without New Deal banking laws, TVA dams, Social Security, and union rights, wartime recovery would have rested on fragile foundations."

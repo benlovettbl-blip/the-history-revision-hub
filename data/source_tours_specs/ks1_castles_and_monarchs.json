@@ -1,0 +1,40 @@
+{
+  "unitId": "ks1_castles_and_monarchs",
+  "tours": [
+    {
+      "id": "ks1_pc_08_cliffords_tower",
+      "mode": "source_tour",
+      "voiceKey": "ks1_scottish_female",
+      "title": "Clifford’s Tower, York",
+      "eyebrow": "Real Castle · York",
+      "image": "/units/ks1_castles_and_monarchs/assets/motte_bailey_castle.jpg",
+      "credit": "Clifford’s Tower Photograph · Public Domain",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Giant Grassy Hill",
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 76,
+          "text": "Try climbing up that steep green hill! Workers piled up tons of earth and mud so enemies would get tired climbing to the top."
+        },
+        {
+          "id": "b2",
+          "label": "2. Strong Stone Keep",
+          "scale": 1.75,
+          "originX": 50,
+          "originY": 42,
+          "text": "Crowning the hill sits a bright curved stone tower. Its thick walls replaced an earlier wooden castle to keep soldiers even safer."
+        },
+        {
+          "id": "b3",
+          "label": "3. High Above the City",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "Look at the tall thin windows where guards watched for miles around. Castles were built high so everyone knew who was in charge!"
+        }
+      ]
+    }
+  ]
+}

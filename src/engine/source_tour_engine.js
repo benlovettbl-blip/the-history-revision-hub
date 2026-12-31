@@ -98,6 +98,12 @@ export const UNITS_WITH_SOURCE_TOURS = new Set([
   'early_modern_empires',
   'russia_china_revolutions',
   'ks3_migration_britain',
+  'ks1_great_fire_of_london',
+  'ks1_nurses_who_changed_history',
+  'ks1_local_history_doorstep',
+  'ks1_pioneers_flight_exploration',
+  'ks1_toys_homes_seaside',
+  'ks1_castles_and_monarchs',
   'masterpiece_gallery',
 ]);
 

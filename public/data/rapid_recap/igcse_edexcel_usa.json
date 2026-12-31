@@ -7,7 +7,7 @@
   ],
   "voiceLabel": "2-Voice Studio British — Zero Music",
   "lessonCount": 12,
-  "totalDurationSec": 876.4,
+  "totalDurationSec": 877.3,
   "lessons": [
     {
       "id": "lesson_1",
@@ -388,8 +388,8 @@
       "lensLabel": "CHANGE VS CONTINUITY",
       "hookQuestion": "How Far Did Life Change in the 1920s?",
       "audioPath": "/audio/rapid_recap/igcse_edexcel_usa/rapid_map_lesson_3.mp3",
-      "totalAudioDuration": 72.02,
-      "avgWpm": 140.8,
+      "totalAudioDuration": 72.84,
+      "avgWpm": 139.2,
       "nodes": [
         {
           "tag": "JAZZ & CINEMA",
@@ -523,41 +523,41 @@
         {
           "stageIdx": 3,
           "start": 24.98,
-          "dur": 10.44,
-          "voiceEnd": 9.64,
-          "spoken": "Third, traditional continuity lasted: most farm wives had no rural electricity, working women stayed paid less than men, and few women reached top posts."
+          "dur": 11.26,
+          "voiceEnd": 10.46,
+          "spoken": "Third, traditional continuity lasted. Most farm wives had no rural electricity, working women stayed paid less than men, and few women reached top posts."
         },
         {
           "stageIdx": 4,
-          "start": 35.42,
+          "start": 36.24,
           "dur": 5.04,
           "voiceEnd": 4.66,
           "spoken": "Verdict: Change stayed narrow and urban. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 40.46,
+          "start": 41.28,
           "dur": 6.66,
           "voiceEnd": 6.28,
           "spoken": "On point one, radio, jazz, and Hollywood cinema created a fast shared national culture across American cities."
         },
         {
           "stageIdx": 6,
-          "start": 47.12,
+          "start": 47.94,
           "dur": 6.9,
           "voiceEnd": 6.52,
           "spoken": "On point two, paid city work, voting rights, and flapper fashion expanded daily freedom for younger urban women."
         },
         {
           "stageIdx": 7,
-          "start": 54.02,
+          "start": 54.84,
           "dur": 7.5,
           "voiceEnd": 7,
           "spoken": "Most decisively, point three, traditional rural hardship and unequal pay meant most women saw limited real change."
         },
         {
           "stageIdx": 8,
-          "start": 61.52,
+          "start": 62.34,
           "dur": 10.5,
           "voiceEnd": 9.75,
           "spoken": "Or argue: Winning the 1920 vote, rising office employment, and nationwide radio and cinema genuinely transformed young urban Americans' independence."
@@ -758,8 +758,8 @@
       "lensLabel": "3 CAUSES + VERDICT",
       "hookQuestion": "Why Did Prohibition Fail by 1933?",
       "audioPath": "/audio/rapid_recap/igcse_edexcel_usa/rapid_map_lesson_5.mp3",
-      "totalAudioDuration": 75.91,
-      "avgWpm": 131.2,
+      "totalAudioDuration": 76.42,
+      "avgWpm": 130.3,
       "nodes": [
         {
           "tag": "DRY LAW",
@@ -893,41 +893,41 @@
         {
           "stageIdx": 3,
           "start": 26.31,
-          "dur": 12.27,
-          "voiceEnd": 11.47,
-          "spoken": "Third, organised crime boomed: Al Capone built a 60 million dollar empire and ordered the 1929 St Valentine's Day Massacre before 1933 21st Amendment repeal."
+          "dur": 12.78,
+          "voiceEnd": 11.98,
+          "spoken": "Third, organised crime boomed, Al Capone built a 60 million dollar empire and ordered the 1929 St Valentine's Day Massacre before 1933 21st Amendment repeal."
         },
         {
           "stageIdx": 4,
-          "start": 38.58,
+          "start": 39.09,
           "dur": 4.82,
           "voiceEnd": 4.44,
           "spoken": "Verdict: Weak policing and bribery ruined it. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 43.4,
+          "start": 43.91,
           "dur": 7.42,
           "voiceEnd": 7.04,
           "spoken": "On point one, banning alcohol through Prohibition failed because millions simply kept drinking inside secret city speakeasies."
         },
         {
           "stageIdx": 6,
-          "start": 50.82,
+          "start": 51.33,
           "dur": 7.74,
           "voiceEnd": 7.36,
           "spoken": "Most decisively, point two, tiny agent numbers and widespread bribery made federal Prohibition completely impossible to enforce."
         },
         {
           "stageIdx": 7,
-          "start": 58.56,
+          "start": 59.07,
           "dur": 7.36,
           "voiceEnd": 6.86,
           "spoken": "On point three, Capone's violent organised crime horrified citizens and pushed Roosevelt toward full 1933 repeal."
         },
         {
           "stageIdx": 8,
-          "start": 65.92,
+          "start": 66.43,
           "dur": 9.99,
           "voiceEnd": 9.24,
           "spoken": "Or argue: Brazen gang warfare like the 1929 St Valentine's Day Massacre finally convinced disgusted voters to back repeal during the Depression."
@@ -1868,8 +1868,8 @@
       "lensLabel": "RECOVERY VS LIMITS",
       "hookQuestion": "Did the Second New Deal End Depression?",
       "audioPath": "/audio/rapid_recap/igcse_edexcel_usa/rapid_map_lesson_11.mp3",
-      "totalAudioDuration": 80.18,
-      "avgWpm": 126.5,
+      "totalAudioDuration": 79.68,
+      "avgWpm": 128.8,
       "nodes": [
         {
           "tag": "SECOND NEW DEAL",
@@ -1989,55 +1989,55 @@
         {
           "stageIdx": 1,
           "start": 4.641,
-          "dur": 10.92,
-          "voiceEnd": 10.5,
-          "spoken": "First, Second New Deal: the WPA hired 8 million workers, the 1935 Social Security Act began pensions, and the Wagner Act aided Flint strikers."
+          "dur": 10.68,
+          "voiceEnd": 10.26,
+          "spoken": "First, under the Second New Deal, the WPA hired 8 million workers, the 1935 Social Security Act began pensions, and the Wagner Act aided Flint strikers."
         },
         {
           "stageIdx": 2,
-          "start": 15.561,
-          "dur": 11.675,
-          "voiceEnd": 11.25,
-          "spoken": "Second, impact on recovery hit limits: 9 million stayed jobless in 1939, domestic and farm staff were excluded, despite the 1934 Indian Reorganisation Act."
+          "start": 15.321,
+          "dur": 11.42,
+          "voiceEnd": 11,
+          "spoken": "Second, impact on recovery hit limits, 9 million stayed jobless in 1939, domestic and farm staff were excluded, despite the 1934 Indian Reorganisation Act."
         },
         {
           "stageIdx": 3,
-          "start": 27.236,
+          "start": 26.741,
           "dur": 11.55,
           "voiceEnd": 10.75,
           "spoken": "Third, March 1941 Lend-Lease orders restarted idle mills with spending beating every New Deal agency, until Pearl Harbor on 7 December 1941 ended joblessness."
         },
         {
           "stageIdx": 4,
-          "start": 38.786,
+          "start": 38.291,
           "dur": 4.94,
           "voiceEnd": 4.56,
           "spoken": "Verdict: War ended depression, not reform. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 43.726,
+          "start": 43.231,
           "dur": 8.08,
           "voiceEnd": 7.7,
           "spoken": "On point one, the WPA, Wagner Act, and Social Security Act reshaped American welfare and worker protections permanently."
         },
         {
           "stageIdx": 6,
-          "start": 51.806,
+          "start": 51.311,
           "dur": 7.6,
           "voiceEnd": 7.22,
           "spoken": "On point two, uneven minority rights and the 1937 recession kept nine million idle even by 1939."
         },
         {
           "stageIdx": 7,
-          "start": 59.406,
+          "start": 58.911,
           "dur": 9.22,
           "voiceEnd": 8.72,
           "spoken": "Most decisively, point three, huge wartime orders and total mobilisation finally ended unemployment far faster than peacetime reform."
         },
         {
           "stageIdx": 8,
-          "start": 68.626,
+          "start": 68.131,
           "dur": 11.55,
           "voiceEnd": 10.8,
           "spoken": "Or argue: Without WPA work, unions, and Social Security pensions, ordinary families would never have survived 1933–39 long enough to reach wartime recovery."

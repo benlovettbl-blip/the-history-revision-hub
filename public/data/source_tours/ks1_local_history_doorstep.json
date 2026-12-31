@@ -1,0 +1,48 @@
+{
+  "unitId": "ks1_local_history_doorstep",
+  "version": 1,
+  "tours": {
+    "ks1_pc_04_victorian_class": {
+      "mode": "source_tour",
+      "voice": "Clara — Warm Yorkshire Storyteller",
+      "voiceKey": "ks1_yorkshire_female",
+      "voiceGender": "female",
+      "title": "A Victorian School Class",
+      "eyebrow": "Old Photograph · c. 1890s",
+      "image": "/units/ks1_local_history_doorstep/assets/victorian_classroom.jpg",
+      "audio": "/audio/source_tours/ks1_pc_04_victorian_class.mp3",
+      "audioHash": "6f7b80f2c803c46d",
+      "credit": "Victorian School Archive · Public Domain",
+      "durationSec": 36,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Tiny Chalkboard",
+          "startSec": 0,
+          "scale": 1.9,
+          "originX": 47,
+          "originY": 73,
+          "subtitle": "Zoom right onto the little board held at the front! It says Orange Street, Third Class, in neat white chalk."
+        },
+        {
+          "id": "b2",
+          "label": "2. Very Strict Faces",
+          "startSec": 10.5,
+          "scale": 1.8,
+          "originX": 86,
+          "originY": 26,
+          "subtitle": "Look at the teacher standing tall on the right in her dark dress. Almost nobody smiled because old cameras took a long time!"
+        },
+        {
+          "id": "b3",
+          "label": "3. Aprons & Lace Boots",
+          "startSec": 22.6,
+          "scale": 1.25,
+          "originX": 50,
+          "originY": 54,
+          "subtitle": "Notice the children’s crisp white pinafores and tiny lace-up boots. Would you like to sit on a cold brick playground for your class photo?"
+        }
+      ]
+    }
+  }
+}

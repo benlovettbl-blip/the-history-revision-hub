@@ -26,7 +26,7 @@ import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import {
   UNIT_VOICE_ASSIGNMENTS,
-  getUnitVoicePersona,
+  getUnitLessonVoicePersona,
   resolveGeminiApiKey,
   ensureHouseVoiceId,
 } from './studio_voice_registry.mjs';
@@ -277,7 +277,7 @@ async function syncUnitLessonAudio(apiKey, unitId, opts = {}) {
   }
   const raw = JSON.parse(fs.readFileSync(dataPath, 'utf8'));
   const lessons = (raw.data || raw).lessons || [];
-  const persona = getUnitVoicePersona(unitId);
+  const persona = getUnitLessonVoicePersona(unitId);
 
   const audioDir = path.join(ROOT, 'public', 'audio', 'lessons', unitId);
   const hashPath = path.join(audioDir, 'audio_hashes.json');

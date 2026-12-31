@@ -61,6 +61,8 @@ export function splitIntoAlignedSentences(rawBlockText) {
   s = s.replace(/\[Key\s+[^:\]]+:\s*([^\]]+)\]/gi, '$1');
   // Strip [1.1] paragraph indices (skipped in DOM by prepareHighlightableText)
   s = s.replace(/\[\s*\d+(?:\.\d+)?\s*\]/g, ' ');
+  // Strip inline phonetic pronunciation guides (e.g. "[mih-NOH-un]", "[CHURLZ]")
+  s = s.replace(/\s*\[(?=[A-Za-z' -]*[A-Z]{2,})[A-Za-z' -]+\]/g, '');
   s = s.replace(/\*\*([^*]+)\*\*/g, '$1').replace(/\*([^*]+)\*/g, '$1');
   s = s.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
 
