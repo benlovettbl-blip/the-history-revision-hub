@@ -1,0 +1,283 @@
+{
+  "unitId": "aqa_migration_empires",
+  "title": "Paper 2A: Britain: Migration, Empires and the People, c790 to the Present Day",
+  "board": "AQA 8145",
+  "setLabels": [
+    "Figures 1–8",
+    "Figures 9–16"
+  ],
+  "figures": [
+    {
+      "num": 1,
+      "slug": "king_alfred",
+      "name": "King Alfred of Wessex",
+      "role": "King of Wessex & Danelaw Treaty Maker",
+      "dates": "871–899",
+      "ktNum": 1,
+      "image": "/units/ks2_crime_and_punishment/assets/ki_alfred_the_great.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Defeated Guthrum's Great Heathen Army at Edington in 878 after hiding at Athelney",
+        "Negotiated the Watling Street frontier establishing Viking Danelaw alongside Wessex",
+        "Built fortified burhs, a royal navy, and English-language schooling against future raids"
+      ],
+      "dontMixUp": "Don't claim Alfred drove every Viking out of England—his treaties recognised Viking Danelaw settlements across the north and east, forging lasting shared identity.",
+      "script": "King Alfred of Wessex reigned from 871 to 899, turning desperate survival against Viking invaders into lasting English state-building. When Guthrum's Great Heathen Army overran Chippenham in January 878, Alfred regrouped in the Somerset marshes at Athelney before defeating the Danes at Edington. Rather than fighting endlessly, he negotiated a pragmatic frontier along Watling Street, formally recognising Viking settlement in the Danelaw while Guthrum accepted Christian baptism. Alfred then protected Wessex with a network of fortified burh towns, a stronger fleet, and English-language learning, laying foundations for a united kingdom. In AQA factor essays, Alfred links war, religion, and government to explain early migration reshaping Britain. Don't mix him up with King Cnut: Alfred contained Danish invaders, whereas Cnut later ruled all England as king."
+    },
+    {
+      "num": 2,
+      "slug": "cnut_and_emma",
+      "name": "King Cnut & Emma of Normandy",
+      "role": "Rulers of the North Sea Empire",
+      "dates": "1002–1052",
+      "ktNum": 1,
+      "image": "/images/aqa_migration_empires/ki_king_cnut_emma.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Cnut conquered England in 1016 and united England, Denmark, and Norway peacefully",
+        "Emma married Æthelred II (1002) and then Cnut (1017), uniting three royal worlds",
+        "Their cross-Channel ties helped draw Norman dukes directly toward 1066"
+      ],
+      "dontMixUp": "Don't confuse Cnut's Scandinavian North Sea Empire (facing east toward Denmark and Norway) with Henry II's later French-facing Angevin Empire.",
+      "script": "King Cnut and Queen Emma of Normandy forged Britain's eleventh-century North Sea Empire, tying England closely to both Scandinavia and northern France. After Danish conquest brought Cnut to the English throne in 1016, he ruled England, Denmark, and Norway together, backing English laws, Church patronage, and lucrative North Sea trade. Beside him stood Emma of Normandy—previously married to Anglo-Saxon King Æthelred the Second and then to Cnut in 1017—whose shrewd diplomacy bridged competing elites and secured her children's royal claims. Their union directly fed the chain of cross-Channel links culminating in the Norman Conquest of 1066. In similarity and change essays, they prove early England sat inside shifting European empires long before overseas colonies. Don't mix up their North Sea world with Henry the Second's French-facing Angevin Empire."
+    },
+    {
+      "num": 3,
+      "slug": "henry_ii_eleanor",
+      "name": "King Henry II & Eleanor of Aquitaine",
+      "role": "Founders of the Angevin Empire",
+      "dates": "1152–1204",
+      "ktNum": 1,
+      "image": "/images/aqa_migration_empires/ki_eleanor_aquitaine.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Joined Normandy, Anjou, England, and Aquitaine from Scotland to the Pyrenees",
+        "Oversaw the 1169–71 Anglo-Norman invasion establishing English power in Ireland",
+        "Saw family feuds weaken Plantagenet control before John lost Normandy in 1204"
+      ],
+      "dontMixUp": "Don't mix up Henry II and Eleanor's vast Angevin expansion across France and Ireland with their son King John, whose defeats in 1204 and 1214 broke it apart.",
+      "script": "King Henry the Second and Eleanor of Aquitaine built the sweeping Angevin Empire connecting Britain directly to France and Ireland. Married in 1152, they combined England, Normandy, Anjou, and Eleanor's vast Duchy of Aquitaine, stretching from the Scottish border down to the Pyrenees and drawing Bordeaux wine wealth into cross-Channel trade. Henry also launched royal involvement in Ireland after Anglo-Norman barons backed exiled king Dermot MacMurrough in 1169, anchoring English control around Dublin's Pale. Though bitter family rebellions involving Eleanor and their sons fractured that empire, Angevin rule permanently entangled English politics with France. In AQA thematic answers, Henry and Eleanor show dynastic marriage and war driving early expansion. Don't mix them up with King John, who lost Normandy in 1204 and broke the empire apart."
+    },
+    {
+      "num": 4,
+      "slug": "joan_of_arc",
+      "name": "Joan of Arc",
+      "role": "French Leader Turning the Hundred Years' War",
+      "dates": "c1412–1431",
+      "ktNum": 1,
+      "image": "/images/aqa_migration_empires/l04_s2_joan_of_arc_orleans.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Inspired French troops to relieve the English siege of Orléans in May 1429",
+        "Helped Charles VII reach Reims for coronation, reviving French national unity",
+        "Captured and burned in 1431, yet helped turn England back from France by 1453"
+      ],
+      "dontMixUp": "Don't overlook how Joan's reversal shaped England itself—losing France by 1453 pushed English monarchs away from Europe and later west toward Atlantic trade and colonies.",
+      "script": "Joan of Arc was the teenage peasant commander who swung the Hundred Years' War decisively against England between 1429 and 1431. Following King Henry the Fifth's triumph at Agincourt, English armies held northern France and besieged Orléans. Claiming divine visions, Joan rallied demoralised French soldiers to break the siege in May 1429 and escorted the Dauphin Charles to Reims for coronation, forging renewed French national pride. Captured by Burgundian allies and burned for heresy in Rouen in 1431, she could not witness final victory, yet France went on to expel England from every territory except Calais by 1453. In AQA significance essays, Joan matters for Britain too: losing France helped forge distinct English identity and redirected ambition west across the Atlantic. Don't mix her up with Henry the Fifth's earlier Agincourt peak."
+    },
+    {
+      "num": 5,
+      "slug": "john_hawkins",
+      "name": "Sir John Hawkins",
+      "role": "Elizabethan Privateer & Slave Trade Pioneer",
+      "dates": "1532–1595",
+      "ktNum": 2,
+      "image": "/images/aqa_migration_empires/ki_john_hawkins.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Sailed from 1562 onward seizing West Africans to sell in the Spanish Caribbean",
+        "Received royal backing from Elizabeth I, who invested ships for rich returns",
+        "Helped launch the transatlantic triangle enriching British ports and merchants"
+      ],
+      "dontMixUp": "Don't confuse John Hawkins (pioneering English slave trader and Caribbean privateer) with Sir Walter Raleigh, who pursued North American settlement at Roanoke.",
+      "script": "Sir John Hawkins was an Elizabethan sea captain, privateer, and treasurer who pioneered England's involvement in the transatlantic slave trade. Beginning in 1562, he sailed to West Africa, violently seized hundreds of African captives, and shipped them across the Atlantic to sell unlawfully into Spain's Caribbean colonies in exchange for sugar, hides, and silver. Queen Elizabeth the First backed his later voyages financially, granting him ships and a coat of arms despite Spanish outrage. Hawkins's profitable runs demonstrated the huge wealth waiting in Caribbean plantations, laying the brutal commercial blueprint for Barbados sugar colonies and port booms in Bristol and Liverpool. In AQA factor essays, he links economic greed directly to early empire. Don't mix him up with Walter Raleigh, who focused on colonising Virginia rather than trafficking enslaved Africans."
+    },
+    {
+      "num": 6,
+      "slug": "olaudah_equiano",
+      "name": "Olaudah Equiano",
+      "role": "Formerly Enslaved Author & Abolitionist",
+      "dates": "c1745–1797",
+      "ktNum": 2,
+      "image": "/images/aqa_migration_empires/ki_olaudah_equiano.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Survived the Middle Passage, bought freedom in 1766, and settled in Georgian London",
+        "Exposed Atlantic slavery horrors in his bestselling 1789 autobiography",
+        "Built public pressure across Britain ahead of the 1807 abolition of the slave trade"
+      ],
+      "dontMixUp": "Don't tell the Atlantic slave trade story only through British captains like Hawkins—Equiano centres African survival, Black London life, and moral resistance inside Britain.",
+      "script": "Olaudah Equiano, a formerly enslaved sailor and bestselling writer, exposed the human reality of Britain's Atlantic empire to thousands of readers. Having survived the horrors of the Middle Passage and purchased his own freedom in 1766, he became a prominent voice in Georgian London's Black community. His 1789 autobiography ran through nine editions, vividly recording both plantation brutality and Black civic life in Britain, while his speaking tours rallied nationwide petitions and sugar boycotts. Paired with grassroots Caribbean resistance, Equiano's campaigning helped turn public opinion decisively against the trade abolished by Parliament in 1807. In AQA essays on the impact of empire upon both ruled and ruling, he anchors moral ideas alongside economic shifts. Don't mix him up with Mary Prince, whose 1831 book later pushed full 1833 emancipation."
+    },
+    {
+      "num": 7,
+      "slug": "matoaka_pocahontas",
+      "name": "Matoaka (Pocahontas)",
+      "role": "Powhatan Envoy & Jamestown Mediator",
+      "dates": "c1596–1617",
+      "ktNum": 2,
+      "image": "/images/aqa_migration_empires/l06_s1_pocahontas_engraving_1616.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Daughter of Chief Powhatan bridging fragile early trade with Jamestown settlers",
+        "Married John Rolfe in 1614 during tobacco expansion across Indigenous land",
+        "Travelled to Jacobean London in 1616 as a celebrated envoy before dying at Gravesend"
+      ],
+      "dontMixUp": "Don't rely on Disney myths about Pocahontas—use her real role as Matoaka, a Powhatan diplomat revealing how early North American colonies depended on Indigenous survival knowledge.",
+      "script": "Matoaka, widely known as Pocahontas, was a Powhatan diplomat whose life captures early encounters between Indigenous North Americans and English Jamestown settlers. After Sir Walter Raleigh's Roanoke colonies failed, merchants backed Virginia in 1607, surviving early starvation largely thanks to Powhatan trade and diplomacy. As daughter of Paramount Chief Powhatan, Matoaka helped bridge tense exchanges before English colonists captured her and she married tobacco planter John Rolfe in 1614, ushering in a brief truce. In 1616 she sailed to Jacobean London, where crowds greeted her as visiting royalty before illness ended her life at Gravesend. In AQA significance essays, Matoaka reminds examiners colonisation relied on Indigenous diplomacy before tobacco greed drove violent dispossession. Don't confuse her real Powhatan diplomacy with romantic myths or Raleigh's earlier Roanoke ventures."
+    },
+    {
+      "num": 8,
+      "slug": "george_washington",
+      "name": "George Washington",
+      "role": "Continental Army Commander & US Founder",
+      "dates": "1732–1799",
+      "ktNum": 2,
+      "image": "/images/aqa_migration_empires/ki_george_washington.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Commanded American colonial forces against Britain from 1775 to 1783",
+        "Held a struggling army together until French allies helped seal Yorktown (1781)",
+        "Ended Britain's Thirteen Colonies, steering imperial focus toward India and Asia"
+      ],
+      "dontMixUp": "Don't say Washington won American independence alone—French naval power, money, and troops were vital to trapping Cornwallis at Yorktown in October 1781.",
+      "script": "George Washington commanded the Continental Army during the American War of Independence, ending Britain's first Atlantic empire between 1775 and 1783. Formerly a Virginia officer in Britain's Seven Years' War, he turned against Westminster after taxes without representation united the Thirteen Colonies. Despite shortages, defeats, and harsh winters like Valley Forge, Washington kept colonial resistance alive long enough to exhaust British patience and supply lines. Aided decisively by French ships, loans, and troops, he trapped Lord Cornwallis at Yorktown in October 1781, forcing Britain to recognise American independence in 1783. In AQA factor and turning-point essays, Washington marks the shift from Britain's First Empire in America toward its Second Empire across India, Australia, and Africa. Don't mix him up with Robert Clive, who expanded British power eastward."
+    },
+    {
+      "num": 9,
+      "slug": "robert_clive",
+      "name": "Robert Clive",
+      "role": "East India Company Commander in Bengal",
+      "dates": "1725–1774",
+      "ktNum": 3,
+      "image": "/images/aqa_migration_empires/ki_robert_clive.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Won the Battle of Plassey (1757) using bribery and betrayal against Bengal's Nawab",
+        "Secured the 1765 Diwani tax-collection grant over millions in Bengal",
+        "Transformed the East India Company from coastal trader into territorial ruler"
+      ],
+      "dontMixUp": "Don't confuse Robert Clive (the military victor of Plassey 1757 and Diwani 1765) with Warren Hastings, who later reorganised Company courts and faced impeachment.",
+      "script": "Robert Clive turned the East India Company from a commercial trading firm into the territorial master of Bengal between 1757 and 1765. Exploiting rivalry between local rulers and French competitors, Clive bribed Bengali commander Mir Jafar to betray the Nawab at the Battle of Plassey in June 1757. Eight years later, he secured the 1765 Diwani grant from the Mughal Emperor, handing the Company legal authority to tax millions of people across Bengal, Bihar, and Orissa. That wealth paid for larger sepoy armies and British cotton imports, even while Company greed worsened devastating famine in 1770. In AQA factor essays, Clive proves economic resources, individual opportunism, and military alliances built the British Raj's foundations. Don't mix him up with Warren Hastings, the Governor-General who later tried governing and reforming those territories."
+    },
+    {
+      "num": 10,
+      "slug": "rani_lakshmibai",
+      "name": "Rani Lakshmibai of Jhansi",
+      "role": "Queen & 1857 Rebellion Leader",
+      "dates": "1828–1858",
+      "ktNum": 3,
+      "image": "/images/aqa_migration_empires/ki_rani_lakshmibai.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Resisted Lord Dalhousie's Doctrine of Lapse annexing her kingdom of Jhansi",
+        "Led rebel forces on horseback during the 1857 Indian Rebellion before dying in 1858",
+        "Symbolised fierce Indian anger prompting Britain's 1858 switch to direct Crown rule"
+      ],
+      "dontMixUp": "Don't blame the 1857 Rebellion on greased rifle cartridges alone—Rani Lakshmibai shows deep political anger over land annexations, taxation, and cultural disrespect.",
+      "script": "Rani Lakshmibai, Queen of Jhansi, became one of the most iconic leaders resisting British rule during the 1857 Indian Rebellion. Long before sepoys rebelled over greased Enfield rifle cartridges, Lord Dalhousie's Doctrine of Lapse had outraged Indian rulers by seizing kingdoms lacking a natural male heir, including Jhansi. Refusing to surrender her people passively, Lakshmibai raised troops, defended her fortress against British siege, and fought on horseback alongside rebel allies until killed near Gwalior in June 1858. Shaken by the scale and violence of the uprising, Britain abolished East India Company rule and placed India directly under Crown control as the British Raj. In AQA cause-and-impact answers, Lakshmibai proves political grievance drove 1857 just as much as military spark. Don't mix her up with Gandhi's later non-violent movement."
+    },
+    {
+      "num": 11,
+      "slug": "cecil_rhodes",
+      "name": "Cecil Rhodes",
+      "role": "Diamond Magnate & Southern African Imperialist",
+      "dates": "1853–1902",
+      "ktNum": 3,
+      "image": "/images/aqa_migration_empires/ki_cecil_rhodes.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Built De Beers diamond monopoly and seized Ndebele lands via the BSA Company",
+        "Promoted Cape-to-Cairo empire and Social Darwinist ideas of British supremacy",
+        "Backed the failed 1895 Jameson Raid pushing southern Africa toward the Boer War"
+      ],
+      "dontMixUp": "Don't confuse Rhodes (the expansionist architect exploiting mines and provoking the Boer War) with Emily Hobhouse, who exposed deadly British Boer War concentration camps.",
+      "script": "Cecil Rhodes personified the aggressive mix of wealth, racism, and expansion driving Britain's late-Victorian Scramble for Africa. Building a fortune in Kimberley diamonds through De Beers, he used his British South Africa Company to seize vast African lands later called Rhodesia. As Prime Minister of Cape Colony, Rhodes preached Social Darwinism and dreamed of painting Africa British red from Cape Town to Cairo, backed by imperial propaganda at home. His disastrous 1895 Jameson Raid aimed to topple the Boer republic of the Transvaal, poisoning tensions directly before the 1899 to 1902 Boer War. In AQA multi-factor essays, Rhodes binds economic resources directly to imperialist ideas. Don't mix him up with Emily Hobhouse, the British humanitarian who shamed London by exposing lethal Boer War camps."
+    },
+    {
+      "num": 12,
+      "slug": "israel_zangwill",
+      "name": "Israel Zangwill",
+      "role": "Whitechapel Author & Migration Defender",
+      "dates": "1864–1926",
+      "ktNum": 3,
+      "image": "/images/aqa_migration_empires/ki_israel_zangwill.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Born to Eastern European Jewish refugees settling in London's East End",
+        "Celebrated vibrant immigrant urban culture and co-popularised the melting pot idea",
+        "Campaigned against anti-immigrant rhetoric and the exclusionary 1905 Aliens Act"
+      ],
+      "dontMixUp": "Don't focus Victorian migration solely on people leaving Britain for Empire—Zangwill illuminates Jewish immigration into Britain and the first major state border law of 1905.",
+      "script": "Israel Zangwill, a celebrated novelist raised in London's Whitechapel, became a leading defender of Jewish immigrants in late-Victorian and Edwardian Britain. Born to refugees fleeing persecution and poverty in Eastern Europe, he brought East End tailoring workshops, synagogues, and family resilience vividly to life in his bestseller Children of the Ghetto. As newspapers and politicians stoked fear about job competition, Zangwill fiercely opposed the restrictive 1905 Aliens Act—Britain's first modern law limiting immigration from outside the empire—and championed diverse cities as vibrant melting pots. In AQA migration comparisons, he pairs directly with Irish famine migrants and post-1948 arrivals, showing both welcoming contribution and repeated state pushback. Don't mix him up with Dadabhai Naoroji, Britain's first Asian MP who critiqued Indian Raj wealth drain."
+    },
+    {
+      "num": 13,
+      "slug": "mahatma_gandhi",
+      "name": "Mahatma Gandhi",
+      "role": "Leader of Non-Violent Indian Independence",
+      "dates": "1869–1948",
+      "ktNum": 4,
+      "image": "/images/aqa_migration_empires/ki_mahatma_gandhi_1931.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Replaced violent rebellion with peaceful non-cooperation and swadeshi cloth boycotts",
+        "Led the 1930 Salt March challenging British monopolies and global prestige",
+        "Weakened British hold alongside WWII strain, culminating in 1947 independence"
+      ],
+      "dontMixUp": "Don't credit Indian independence in 1947 to Gandhi alone—weigh his mass moral protests against Second World War bankruptcy, Labour politics, and post-war military exhaustion.",
+      "script": "Mahatma Gandhi led India's mass non-violent struggle for independence, transforming anti-colonial resistance between the 1920s and 1947. Urging Indians to boycott British courts, schools, and Lancashire cotton in favour of homespun cloth, he exposed how deeply the Raj relied on Indian cooperation. His famous 1930 Salt March—walking 240 miles to gather untaxed sea salt—captured international newspapers and humiliated British moral authority, followed by his 1942 Quit India demand during wartime crisis. Combined with Britain's crushing Second World War debts and exhausted army, Gandhi helped make holding India unsustainable by August 1947, though partition brought tragic bloodshed. In AQA factor essays, weigh his moral leadership against economic decline and global war. Don't mix him up with Rani Lakshmibai's armed 1857 rebellion."
+    },
+    {
+      "num": 14,
+      "slug": "nkrumah_and_kenyatta",
+      "name": "Kwame Nkrumah & Jomo Kenyatta",
+      "role": "African Independence Leaders",
+      "dates": "1945–1963",
+      "ktNum": 4,
+      "image": "/images/aqa_migration_empires/l13_b5_kwame_nkrumah_ghana.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Imprisoned under British colonial rule before leading nationalist mass parties",
+        "Nkrumah guided Ghana to independence in 1957; Kenyatta led Kenya in 1963",
+        "Proved post-Suez Britain could no longer hold its African colonies cheaply"
+      ],
+      "dontMixUp": "Don't treat African decolonisation as identical everywhere—Ghana moved largely via strikes and boycotts under Nkrumah, whereas Kenya faced violent Mau Mau emergency suppression.",
+      "script": "Kwame Nkrumah and Jomo Kenyatta symbolise the rapid collapse of Britain's African empire after the Second World War and the 1956 Suez Crisis. Both studied overseas, built powerful nationalist movements, and endured British imprisonment before emerging as founding national leaders. In West Africa, Nkrumah used peaceful strikes and mass boycotts to win independence for Ghana in 1957, inspiring liberation movements across the continent. In East Africa, where white settlers held prime farmland and Britain crushed the brutal Mau Mau uprising during the 1950s, Kenyatta emerged from detention to lead Kenya to independence in 1963. In AQA comparison answers, they show why decolonisation differed sharply between settler and non-settler colonies. Don't mix up their distinct national paths: Ghana pioneered 1957 self-rule, while Kenya achieved independence six years later."
+    },
+    {
+      "num": 15,
+      "slug": "claudia_jones",
+      "name": "Claudia Jones",
+      "role": "Journalist & Carnival Founder in Britain",
+      "dates": "1915–1964",
+      "ktNum": 4,
+      "image": "/images/aqa_migration_empires/ki_claudia_jones.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Deported from the USA to London in 1955 during post-war Windrush settlement",
+        "Founded Britain's first major Black newspaper, the West Indian Gazette, in 1958",
+        "Launched the 1959 Caribbean Carnival countering racism after Notting Hill riots"
+      ],
+      "dontMixUp": "Don't mix up Claudia Jones (print journalist and 1959 Carnival pioneer after Windrush) with Jayaben Desai, who led Ugandan-Asian women during the 1976–78 Grunwick strike.",
+      "script": "Claudia Jones became a cornerstone of post-Windrush Caribbean life and civil rights in Britain during the late 1950s and early 1960s. Settling in London in 1955 as Commonwealth citizens arrived to rebuild post-war transport and hospitals, she confronted housing discrimination, colour bars, and violent racist attacks in Notting Hill in 1958. That very year she launched Britain's first major Black newspaper, the West Indian Gazette, giving migrants an independent voice against hostile press coverage. In January 1959 she organised London's first indoor Caribbean Carnival—declaring a people's art is the genesis of their freedom—laying roots for Notting Hill Carnival today. In AQA essays on Empire's legacy inside Britain, Jones demonstrates cultural resilience and migrant agency. Don't mix her up with Jayaben Desai's 1976 Grunwick factory strike."
+    },
+    {
+      "num": 16,
+      "slug": "margaret_thatcher",
+      "name": "Margaret Thatcher",
+      "role": "Prime Minister in the Falklands & EU Era",
+      "dates": "PM 1979–1990",
+      "ktNum": 4,
+      "image": "/images/aqa_migration_empires/ki_margaret_thatcher.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Dispatched the 1982 naval Task Force to recapture the Falkland Islands",
+        "Clashed with Commonwealth leaders by resisting full sanctions on apartheid South Africa",
+        "Set sceptical debates over European integration in her 1988 Bruges speech"
+      ],
+      "dontMixUp": "Don't portray the 1982 Falklands War as proof Britain rebuilt its old empire—Thatcher defended a tiny self-governing territory while decolonisation and EU trade reshaped Britain.",
+      "script": "Margaret Thatcher steered Britain's global identity from 1979 to 1990 across the final legacies of Empire and growing friction inside Europe. When Argentina's military dictatorship seized the Falkland Islands in April 1982, she sent a naval Task Force 8,000 miles south to recapture them, stirring patriotic pride and fierce debate over post-imperial power. Yet inside the Commonwealth she clashed openly with African, Asian, and Caribbean leaders by resisting tough sanctions against apartheid South Africa. Turning toward Europe, her 1988 Bruges speech warned against a European superstate even after Britain had backed single-market trade. In AQA evaluation essays on modern Britain, Thatcher shows shifting ties across Commonwealth, sovereignty, and the European Community. Don't mix up her 1982 Falklands victory with a return to global Victorian empire."
+    }
+  ]
+}

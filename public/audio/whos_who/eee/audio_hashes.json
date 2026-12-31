@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "clips": {
+    "queen_mary_i_mary_tudor": {
+      "hash": "3783a1a143911ff1",
+      "bytes": 207693,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:06:13.872Z"
+    },
+    "robert_dudley_earl_of_leicester": {
+      "hash": "67e93408f8372220",
+      "bytes": 225645,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:06:14.283Z"
+    },
+    "the_duke_of_norfolk_thomas_howard": {
+      "hash": "bc37e1f0c329c528",
+      "bytes": 227853,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:06:14.692Z"
+    },
+    "anthony_babington": {
+      "hash": "1b06e7d843cdb9fe",
+      "bytes": 243501,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:06:15.112Z"
+    },
+    "the_duke_of_alba": {
+      "hash": "e3d0bbcee771f110",
+      "bytes": 208269,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:06:15.519Z"
+    },
+    "the_duke_of_medina_sidonia": {
+      "hash": "9d00745ff97bbda3",
+      "bytes": 219213,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:06:15.984Z"
+    },
+    "queen_elizabeth_i": {
+      "hash": "5fbc84179073ecb3",
+      "bytes": 230541,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:06:23.338Z"
+    },
+    "sir_william_cecil_lord_burghley": {
+      "hash": "a6c66da237a1c8d6",
+      "bytes": 237549,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:06:23.812Z"
+    },
+    "mary_queen_of_scots_mary_stuart": {
+      "hash": "e97571dc96cce1ec",
+      "bytes": 209133,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:06:24.244Z"
+    },
+    "sir_francis_walsingham": {
+      "hash": "c7de74b026e965bd",
+      "bytes": 245997,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:06:24.713Z"
+    },
+    "king_philip_ii_of_spain": {
+      "hash": "aa90fb06e3782316",
+      "bytes": 230733,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:06:25.176Z"
+    },
+    "the_duke_of_parma": {
+      "hash": "b48451402e5730c0",
+      "bytes": 206829,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:06:25.624Z"
+    },
+    "sir_francis_drake": {
+      "hash": "7fdc7754d20a130b",
+      "bytes": 228717,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:08:30.193Z"
+    },
+    "chief_wingina": {
+      "hash": "edda18c6a772fd31",
+      "bytes": 204525,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:08:30.625Z"
+    },
+    "sir_john_hawkins": {
+      "hash": "ed6c75c96c5f9e35",
+      "bytes": 253677,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:08:42.738Z"
+    },
+    "sir_walter_raleigh": {
+      "hash": "21dda4f4330887a8",
+      "bytes": 227757,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:08:43.206Z"
+    }
+  }
+}

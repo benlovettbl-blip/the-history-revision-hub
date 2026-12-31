@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "clips": {
+    "stephen_langton": {
+      "hash": "e97deeec96eb91c3",
+      "bytes": 230157,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:08:56.715Z"
+    },
+    "wat_tyler": {
+      "hash": "31ae396653e7945d",
+      "bytes": 211149,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:08:57.104Z"
+    },
+    "king_charles_i": {
+      "hash": "2b2082563aeb846f",
+      "bytes": 237645,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:08:57.532Z"
+    },
+    "john_lilburne": {
+      "hash": "9c2029a29bf44406",
+      "bytes": 228333,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:08:57.985Z"
+    },
+    "william_lovett": {
+      "hash": "29a6aca487cb740b",
+      "bytes": 248397,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:08:58.457Z"
+    },
+    "sarah_chapman": {
+      "hash": "aa29072c36672bd9",
+      "bytes": 226029,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:08:58.905Z"
+    },
+    "barbara_castle": {
+      "hash": "c877bd8a22fe6cf2",
+      "bytes": 223821,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:08:59.311Z"
+    },
+    "olive_morris": {
+      "hash": "db7c84cc66c4c172",
+      "bytes": 250893,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:08:59.739Z"
+    },
+    "king_john": {
+      "hash": "062545324f986ee2",
+      "bytes": 233421,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:09:04.049Z"
+    },
+    "simon_de_montfort": {
+      "hash": "78ab1f990c2c6069",
+      "bytes": 238797,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:09:04.530Z"
+    },
+    "robert_aske": {
+      "hash": "d880729ff7a00394",
+      "bytes": 239853,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:09:04.975Z"
+    },
+    "oliver_cromwell": {
+      "hash": "dac4fc7a4eefc5dc",
+      "bytes": 237645,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:09:05.447Z"
+    },
+    "olaudah_equiano": {
+      "hash": "08012b847d0efb36",
+      "bytes": 235725,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:09:05.934Z"
+    },
+    "richard_cobden": {
+      "hash": "0350e57b3fff64c1",
+      "bytes": 253005,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:09:06.507Z"
+    },
+    "sylvia_pankhurst": {
+      "hash": "3fab8423cd50f2f0",
+      "bytes": 251373,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:09:06.971Z"
+    },
+    "margaret_thatcher": {
+      "hash": "efeda10a0edf2562",
+      "bytes": 275277,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:09:07.435Z"
+    }
+  }
+}

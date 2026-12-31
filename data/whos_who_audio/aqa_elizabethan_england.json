@@ -1,0 +1,280 @@
+{
+  "unitId": "aqa_elizabethan_england",
+  "title": "Elizabethan England, c1568–1603",
+  "board": "AQA 8145",
+  "setLabels": ["Figures 1–8", "Figures 9–16"],
+  "figures": [
+    {
+      "num": 1,
+      "slug": "queen_elizabeth_i",
+      "name": "Queen Elizabeth I",
+      "role": "Monarch & Supreme Governor",
+      "dates": "r. 1558–1603",
+      "ktNum": 1,
+      "image": "/images/aqa_elizabethan_england/elizabeth_pelican_portrait.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Built the 1559 Protestant Middle Way, avoiding religious civil war for 44 years",
+        "Used patronage, progresses and portraits to manage rival Privy Councillors",
+        "Defied the 1588 Armada at Tilbury and closed strongly with the 1601 Golden Speech"
+      ],
+      "dontMixUp": "Do not confuse Elizabeth I’s supreme final casting vote over government with William Cecil’s advisory role as Secretary of State and Lord Treasurer.",
+      "script": "Queen Elizabeth the First ruled England and Ireland from 1558 to 1603 as Supreme Governor of the Church. Facing unprecedented challenges as an unmarried female ruler, she forged the 1559 Religious Settlement, a Protestant Middle Way that spared England religious civil war for forty-four years. She skilfully balanced ambitious Privy Councillors through royal patronage, summer progresses, and carefully controlled portraits while defending her royal prerogative against Parliament. In 1588, her Tilbury speech rallied forces against Spain's Armada, and her 1601 Golden Speech steadied late-reign tension over monopolies. In interpretation essays asking who really governed Elizabethan England, prove Elizabeth kept the final decision right until 1603. Do not mix up her royal authority with William Cecil's supporting administrative role."
+    },
+    {
+      "num": 2,
+      "slug": "william_cecil_burghley",
+      "name": "William Cecil, Lord Burghley",
+      "role": "Secretary of State & Lord Treasurer",
+      "dates": "1558–1598",
+      "ktNum": 1,
+      "image": "/images/aqa_elizabethan_england/ki_william_cecil.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Managed Crown finances and Privy Council stability for forty years",
+        "Backed the 1585 Bond of Association and signed Mary Stuart’s death warrant",
+        "Rebuilt Burghley’s Almshouses in Stamford (1597), reflecting deserving-poor ideas"
+      ],
+      "dontMixUp": "Do not confuse William Cecil, Lord Burghley, Elizabeth’s cautious lifelong chief minister, with his son Sir Robert Cecil, who succeeded him in the 1590s and defeated the Earl of Essex.",
+      "script": "William Cecil, Lord Burghley, was Elizabeth's most trusted minister, serving as Secretary of State and then Lord High Treasurer across forty years until 1598. Cautious and methodical, he steadied Crown finances, guided Privy Council policy, and steered royal business smoothly through Parliament. He also helped drive the 1585 Bond of Association and sent Mary, Queen of Scots's execution warrant to Fotheringhay. Beyond court politics, he rebuilt St Martin's Hospital, known as Burghley's Almshouses, in Stamford in 1597, illustrating elite support for the deserving poor ahead of the 1601 Poor Law. For Historic Environment and importance essays, link Burghley directly to both stability and Tudor welfare. Do not mix him up with his son, Sir Robert Cecil, who managed late-1590s faction."
+    },
+    {
+      "num": 3,
+      "slug": "francis_walsingham",
+      "name": "Sir Francis Walsingham",
+      "role": "Principal Secretary & Spymaster",
+      "dates": "1573–1590",
+      "ktNum": 1,
+      "image": "/images/aqa_elizabethan_england/ki_walsingham.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Built a European network of double agents and codebreakers across Paris and Madrid",
+        "Exposed the 1583 Throckmorton Plot and set the 1586 Babington beer-barrel trap",
+        "Pushed militant Protestant intervention abroad and backed Francis Drake’s voyages"
+      ],
+      "dontMixUp": "Do not confuse Sir Francis Walsingham, the Puritan spymaster who trapped Catholic plotters legally, with Robert Dudley, the court favourite who commanded troops and patronised Kenilworth Castle.",
+      "script": "Sir Francis Walsingham was Elizabeth's fiercely Protestant Principal Secretary and master spymaster from 1573 until 1590. To protect a threatened queen from Catholic invasion and assassination, he built a wide European network of double agents, informers, and cryptographers monitoring coded letters from Paris, Madrid, and Rome. He uncovered the 1583 Throckmorton Plot, then sprang the famous 1586 beer-barrel trap at Chartley Hall, catching Mary, Queen of Scots approving Elizabeth's murder during the Babington Plot. Alongside his intelligence work, he urged militant support for Dutch Protestants and backed Drake's voyages. In write-an-account answers explaining how Elizabeth survived Catholic plots, highlight Walsingham's codebreaker Thomas Phelippes unlocking vital legal proof. Do not mix him up with Robert Dudley, Elizabeth's soldier and court favourite."
+    },
+    {
+      "num": 4,
+      "slug": "robert_dudley_leicester",
+      "name": "Robert Dudley, Earl of Leicester",
+      "role": "Court Favourite & Kenilworth Patron",
+      "dates": "1558–1588",
+      "ktNum": 1,
+      "image": "/images/aqa_elizabethan_england/ki_robert_dudley.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Upgraded Kenilworth Castle and hosted Elizabeth’s lavish 19-day progress in 1575",
+        "Urged military aid for Dutch Protestants under the 1585 Treaty of Nonsuch",
+        "Protected Puritan preachers and licensed the leading acting troupe Leicester’s Men"
+      ],
+      "dontMixUp": "Do not confuse Robert Dudley, Earl of Leicester, Elizabeth’s influential 1560s–80s favourite and Kenilworth host, with his stepson Robert Devereux, Earl of Essex, the reckless 1590s rebel.",
+      "script": "Robert Dudley, Earl of Leicester, was Elizabeth's closest court favourite and leading Privy Councillor until his death in 1588. Gifted Kenilworth Castle in 1563, he spent lavishly transforming it into a Renaissance palace and famously entertained Elizabeth for nineteen days in 1575 to display loyalty and status. Politically, he headed the interventionist faction pressing Elizabeth to defend Dutch Protestants, leading English troops under the 1585 Treaty of Nonsuch. He also sheltered Puritan ministers and licensed Leicester's Men, boosting early commercial theatre. In Historic Environment essays on Kenilworth or interpretations of court life, show how Elizabeth rewarded favourites generously yet checked even Dudley when he overstepped. Do not mix him up with his stepson, the Earl of Essex, who rebelled in 1601."
+    },
+    {
+      "num": 5,
+      "slug": "peter_wentworth",
+      "name": "Peter Wentworth",
+      "role": "Puritan MP & Free-Speech Champion",
+      "dates": "1571–1597",
+      "ktNum": 1,
+      "image": null,
+      "voiceKey": "male_historian",
+      "facts": [
+        "Made a bold 1576 Commons speech defending MPs’ freedom of speech against intimidation",
+        "Repeatedly pressed Parliament (1571, 1576, 1593) on religion and succession",
+        "Jailed inside the Tower of London until 1597 for crossing royal prerogative"
+      ],
+      "dontMixUp": "Do not confuse Peter Wentworth, a Puritan MP jailed for demanding free parliamentary speech, with Edmund Campion, a Catholic Jesuit priest executed for secret preaching.",
+      "script": "Peter Wentworth was a determined Puritan Member of Parliament who challenged Elizabeth's limits on parliamentary freedom between 1571 and 1597. In 1576, he stood before the House of Commons to denounce royal whispers and intimidation, arguing MPs needed genuine free speech to serve the realm properly. Across the 1570s and 1593, he repeatedly pushed Parliament to debate further Protestant Church reform and force Elizabeth to name a successor. Crossing that line cost him dearly: fellow cautious MPs helped silence him, and he died imprisoned in the Tower of London in 1597. In answers weighing how powerful Elizabethan Parliament really was, Wentworth maps exact constitutional boundaries around royal prerogative. Do not mix him up with Edmund Campion, the executed Catholic Jesuit missionary."
+    },
+    {
+      "num": 6,
+      "slug": "robert_cecil",
+      "name": "Sir Robert Cecil",
+      "role": "Secretary of State (1596–1603)",
+      "dates": "1596–1603",
+      "ktNum": 1,
+      "image": "/images/aqa_elizabethan_england/ki_robert_cecil_salisbury.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Inherited Burghley’s Whitehall control after 1598, outmanoeuvring the Earl of Essex",
+        "Crushed Essex’s February 1601 rising inside London within twelve hours",
+        "Secured a smooth, peaceful 1603 succession via secret talks with James VI"
+      ],
+      "dontMixUp": "Do not confuse Sir Robert Cecil, the calm 1590s bureaucrat who arranged James VI’s peaceful accession, with his father William Cecil, Lord Burghley, who died in 1598.",
+      "script": "Sir Robert Cecil served as Elizabeth's Secretary of State from 1596 to 1603 and secured England's peaceful handover to a new dynasty. Taking over Whitehall's paperwork and patronage after his father Lord Burghley died in 1598, he faced fierce factional rivalry from the glamorous Earl of Essex. While Essex chased military glory, Cecil mastered detail, crushing Essex's clumsy February 1601 rebellion inside London in twelve hours by swiftly proclaiming him a traitor. Even more importantly, he secretly exchanged letters with King James the Sixth of Scotland, ensuring a smooth, bloodless succession when Elizabeth died in 1603. In essays judging late-Elizabethan authority, contrast Cecil's quiet discipline against aristocratic disorder. Do not mix him up with his father, William Cecil, who guided Elizabeth's earlier decades."
+    },
+    {
+      "num": 7,
+      "slug": "robert_devereux_essex",
+      "name": "Robert Devereux, Earl of Essex",
+      "role": "1590s Favourite & Executed Rebel",
+      "dates": "1588–1601",
+      "ktNum": 1,
+      "image": "/images/aqa_elizabethan_england/ki_robert_devereux_essex.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Gained London popularity seizing Cadiz (1596) while clashing with Robert Cecil",
+        "Made an unauthorised truce in Ireland (1599) despite leading 16,000 English troops",
+        "Marched 200 armed men into London (Feb 1601) and won zero citizen support"
+      ],
+      "dontMixUp": "Do not confuse Robert Devereux, Earl of Essex, executed after the 1601 rebellion, with Robert Dudley, Earl of Leicester, who stayed loyal to Elizabeth until his death in 1588.",
+      "script": "Robert Devereux, Earl of Essex, was the dashing favourite of Elizabeth's final decade whose pride ended in treason in 1601. After cheering London crowds celebrated his 1596 raid on Spanish Cadiz, Essex clashed furiously with Sir Robert Cecil over court jobs and royal monopolies. Sent to Ireland with sixteen thousand troops in 1599, he disobeyed orders by making an unauthorised truce with Hugh O'Neill, then burst uninvited into Elizabeth's bedchamber. Stripped of lucrative wine monopolies, he hired Shakespeare's Richard the Second and marched two hundred armed followers into London in February 1601. Crucially, zero ordinary Londoners joined him. In essays testing whether Elizabeth lost control late in life, Essex's swift execution proves her authority still held. Do not mix him up with Robert Dudley."
+    },
+    {
+      "num": 8,
+      "slug": "bess_of_hardwick",
+      "name": "Bess of Hardwick",
+      "role": "Countess of Shrewsbury & Builder",
+      "dates": "c1527–1608",
+      "ktNum": 2,
+      "image": "/images/aqa_elizabethan_england/ki_bess_of_hardwick.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Rose from minor gentry through four marriages to run vast coal, lead and land estates",
+        "Hired Robert Smythson to build Hardwick Hall (1590–97) in glass-rich style",
+        "Acted as custodian for Mary, Queen of Scots across fifteen Midlands years"
+      ],
+      "dontMixUp": "Do not confuse Bess of Hardwick, the wealthy gentry builder who guarded Mary Stuart, with Agnes Hargrave, an impoverished Norwich wool spinner representing England’s urban poor.",
+      "script": "Bess of Hardwick, Countess of Shrewsbury, was one of Elizabethan England's sharpest estate builders and symbolised the rising gentry class. Starting from minor Derbyshire gentry, she gained immense wealth through four marriages and managed huge coal, lead, and farming estates independently. Between 1590 and 1597, she hired architect Robert Smythson to build Hardwick Hall, famous as more glass than wall, proudly displaying her initials across its symmetrical roofline. Earlier, alongside her fourth husband, she guarded Mary, Queen of Scots in comfortable Midlands custody for fifteen years. In questions examining whether Elizabethan England was truly a Golden Age, pair Hardwick Hall's luxury against widening poverty below. Do not mix her up with Agnes Hargrave, whose hard life illustrates the urban working poor."
+    },
+    {
+      "num": 9,
+      "slug": "william_shakespeare",
+      "name": "William Shakespeare",
+      "role": "Playwright & Globe Shareholder",
+      "dates": "1590s–1603",
+      "ktNum": 2,
+      "image": "/images/aqa_elizabethan_england/ki_shakespeare.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Starred and wrote inside the Lord Chamberlain’s Men under noble patronage",
+        "Co-owned Southwark’s purpose-built Globe playhouse from 1599",
+        "Wrote Henry V, Julius Caesar and Richard II, hired by Essex’s 1601 plotters"
+      ],
+      "dontMixUp": "Do not confuse Elizabethan commercial theatre, supported by court and noble patrons like Shakespeare’s sponsors, with Puritan and London authority opposition that wanted playhouses shut.",
+      "script": "William Shakespeare was Elizabethan England's most celebrated playwright, actor, and commercial theatre shareholder during the 1590s. Educated at Stratford grammar school, he thrived in London's booming entertainment market inside the Lord Chamberlain's Men, where noble patronage shielded players from the 1572 Vagabond Act and hostile City bans. By 1599, he co-owned the Globe Theatre in Southwark, packing penny groundlings and wealthy gallery elites together to watch histories and dramas like Henry the Fifth, Julius Caesar, and Richard the Second, which Essex plotters paid to stage in 1601. In importance and culture answers, use Shakespeare to explain both Golden Age prosperity and sharp Puritan clashes over morality and disorder. Do not confuse courtly enthusiasm for theatre with Puritan opposition condemning playhouses."
+    },
+    {
+      "num": 10,
+      "slug": "agnes_hargrave_norwich",
+      "name": "Agnes Hargrave & Norwich Spinners",
+      "role": "Urban Labouring Poor (1570 Census)",
+      "dates": "fl. 1570",
+      "ktNum": 2,
+      "image": null,
+      "voiceKey": "female_historian",
+      "facts": [
+        "Recorded in Norwich’s 1570 Census supporting two children on twopence a week",
+        "Showed poverty struck hardworking widows and artisans, not merely ‘idle’ beggars",
+        "Helped inspire local poor rates, work schemes and the 1601 Elizabethan Poor Law"
+      ],
+      "dontMixUp": "Do not confuse the genuine working poor documented in the 1570 Norwich Census with Thomas Harman’s sensational 1567 pamphlets portraying beggars as cunning tricksters.",
+      "script": "Agnes Hargrave and Norwich's wool spinners represent ordinary English families recorded in Norwich's groundbreaking 1570 Census of the Poor. Unlike sensational pamphlets accusing beggars of laziness, the census documented real lives: Agnes worked spinning wool for twopence weekly to feed two children. Evidence like hers convinced city magistrates that rising inflation, bad harvests, and enclosure pushed hardworking widows, injured artisans, and low-paid mothers into poverty. In response, Norwich introduced compulsory weekly poor rates and paid spinning work, shaping the national Elizabethan Poor Law of 1601. In interpretation questions challenging the idea of a Golden Age, Agnes Hargrave provides grounded working-class proof that balances palaces like Hardwick Hall. Do not mix up real Norwich poor records with Thomas Harman's exaggerated vagabond stories."
+    },
+    {
+      "num": 11,
+      "slug": "francis_drake_hawkins",
+      "name": "Sir Francis Drake (with John Hawkins)",
+      "role": "Privateer, Circumnavigator & Admiral",
+      "dates": "1568–1596",
+      "ktNum": 2,
+      "image": "/images/aqa_elizabethan_england/ki_francis_drake.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Survived Spain’s 1568 San Juan de Ulúa ambush beside slave-trader John Hawkins",
+        "Circumnavigated the globe (1577–80), returning silver for 4,700% investor profit",
+        "Raided Cadiz (1587) and led English tactics at Calais and Gravelines (1588)"
+      ],
+      "dontMixUp": "Do not confuse Sir Francis Drake, the active sea captain who sailed around the world and fought in 1588, with Sir Walter Raleigh, who financed Roanoke voyages from Whitehall without sailing there.",
+      "script": "Sir Francis Drake, working closely with his cousin John Hawkins, reshaped English sea power, privateering, and conflict with Spain. Both survived Spain's ambush at San Juan de Ulúa in 1568 after Hawkins pioneered violent English slave-raiding voyages. Between 1577 and 1580, Drake circumnavigated the globe aboard the Golden Hind, seizing Spanish silver that returned huge profits and earned him a royal knighthood. In 1587, his raid on Cadiz destroyed thirty ships and seasoned barrel wood, delaying the Armada by a year, before he fought prominently at Calais and Gravelines in 1588. In essays on Anglo-Spanish war or exploration, weigh seamanship honestly beside privateering and slavery. Do not mix up Drake's hands-on voyages with Sir Walter Raleigh's court-sponsored Roanoke expeditions."
+    },
+    {
+      "num": 12,
+      "slug": "walter_raleigh",
+      "name": "Sir Walter Raleigh",
+      "role": "Courtier & Roanoke Sponsor",
+      "dates": "1584–1603",
+      "ktNum": 2,
+      "image": "/images/aqa_elizabethan_england/ki_walter_raleigh.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Secured a 1584 royal patent to colonise ‘Virginia’ across two Roanoke ventures",
+        "Sent John White and Thomas Harriot to map coastlines and Secotan towns",
+        "Failed due to supply delays (1588), poor planning and Secotan conflict"
+      ],
+      "dontMixUp": "Do not confuse Sir Walter Raleigh, who organised and funded Roanoke from London, with Sir Francis Drake, who actually commanded ships across the Pacific and fought the 1588 Armada.",
+      "script": "Sir Walter Raleigh was a royal favourite and expedition sponsor behind England's first American colonisation attempts at Roanoke from 1584 onwards. Armed with a royal patent to settle Virginia, he raised merchant cash for two expeditions in 1585 and 1587, sending John White and Thomas Harriot to map coastlines and study local Secotan Algonquian life. Crucially, Raleigh himself stayed in England organising from court. Both settlements collapsed because supply ships were delayed by the 1588 Armada, settlers struggled to farm, and aggressive English grain seizures turned Secotan hosts under Chief Wingina into bitter enemies. In importance answers on voyages, show how Raleigh's failures exposed mistakes later colonies had to fix. Do not mix him up with Sir Francis Drake, the fighting sea captain."
+    },
+    {
+      "num": 13,
+      "slug": "edmund_campion",
+      "name": "Edmund Campion",
+      "role": "Jesuit Missionary Priest & Martyr",
+      "dates": "1580–1581",
+      "ktNum": 3,
+      "image": "/images/aqa_elizabethan_england/ki_edmund_campion.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Returned secretly to England (1580) to minister inside gentry priest holes",
+        "Wrote ‘Campion’s Brag’ insisting his Jesuit mission was purely spiritual",
+        "Captured, tortured and executed at Tyburn in December 1581"
+      ],
+      "dontMixUp": "Do not confuse Edmund Campion, a university-trained Jesuit priest executed in 1581, with Margaret Clitherow, an ordinary York butcher’s wife killed in 1586 for sheltering priests.",
+      "script": "Edmund Campion was an Oxford scholar turned Jesuit missionary priest who revived English Catholic devotion between 1580 and December 1581. Entering England secretly from continental exile, he travelled between sympathetic gentry homes, preaching from hidden priest holes to strengthen recusants. In his famous pamphlet Campion's Brag, he insisted his mission was purely spiritual rather than political treason. However, coming after the 1570 Papal Bull and mounting fears of Spain, Walsingham's government viewed every Jesuit as a potential traitor. Captured, tortured, and executed at Tyburn in December 1581, Campion helped trigger tougher twenty-pound monthly recusancy fines that year. In accounts explaining why religious persecution escalated in the 1580s, distinguish his spiritual claims from invasion fears. Do not mix him up with laywoman Margaret Clitherow."
+    },
+    {
+      "num": 14,
+      "slug": "margaret_clitherow",
+      "name": "Margaret Clitherow",
+      "role": "York Butcher’s Wife & Lay Catholic",
+      "dates": "c1556–1586",
+      "ktNum": 3,
+      "image": "/images/aqa_elizabethan_england/ki_margaret_clitherow.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Converted to Catholicism in York and hid hunted priests inside an attic chapel",
+        "Refused to plead in March 1586 so children and servants avoided testifying",
+        "Pressed to death under the harsh 1585 Priests Act making sheltering a capital crime"
+      ],
+      "dontMixUp": "Do not confuse Margaret Clitherow, an ordinary urban laywoman executed under the 1585 Priests Act, with Mary, Queen of Scots, a royal claimant linked to foreign invasion plots.",
+      "script": "Margaret Clitherow was a York butcher's wife whose death in March 1586 showed how harshly Elizabeth's crackdown struck ordinary Catholic families. Having converted despite her conforming Protestant husband, she ran a secret attic chapel inside the Shambles to shelter hunted missionary priests. Arrested under the brutal 1585 Priests Act, which made hiding priests a capital offence, she refused to enter a courtroom plea so her children and servants would not be forced to give evidence against her. As English law demanded for refusing to plead, she was pressed to death on Ouse Bridge. In essays weighing whether Elizabeth's religious settlement stayed tolerant, Margaret proves anti-Catholic laws reached far beyond noble plotters. Do not mix her up with Mary, Queen of Scots."
+    },
+    {
+      "num": 15,
+      "slug": "mary_queen_of_scots",
+      "name": "Mary, Queen of Scots",
+      "role": "Ex-Queen of Scotland & Claimant",
+      "dates": "1568–1587",
+      "ktNum": 3,
+      "image": "/images/aqa_elizabethan_england/ki_mary_queen_of_scots.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Fled Scotland to England in May 1568, creating a nineteen-year royal dilemma",
+        "Focus of the 1569 Northern Rebellion, 1571 Ridolfi and 1583 Throckmorton plots",
+        "Trapped by the 1586 Babington cipher and executed at Fotheringhay (8 Feb 1587)"
+      ],
+      "dontMixUp": "Do not confuse Mary, Queen of Scots’s execution in February 1587 (removing the domestic Catholic claimant) with King Philip II’s launch of the Spanish Armada in May 1588 (triggered partly in revenge).",
+      "script": "Mary, Queen of Scots, was Elizabeth's Catholic cousin and heir, whose arrival in England in May 1568 triggered a nineteen-year security crisis. Even under close Midlands custody, she became the natural rallying point for Catholic conspiracies: the 1569 Northern Rebellion, the 1571 Ridolfi Plot, and the 1583 Throckmorton Plot. Elizabeth hesitated to execute an anointed fellow monarch until Walsingham's Chartley trap caught Mary approving Elizabeth's assassination in the 1586 Babington Plot. Beheaded at Fotheringhay Castle on 8 February 1587, she removed England's domestic Catholic claimant, yet left her claim to King Philip the Second of Spain. In account questions connecting plots to the Armada, show how Mary's death turned internal danger into foreign crusade. Do not mix up her 1587 execution with Spain's 1588 invasion."
+    },
+    {
+      "num": 16,
+      "slug": "philip_ii_spain_howard",
+      "name": "King Philip II of Spain (with Lord Charles Howard)",
+      "role": "Spanish Monarch & 1588 Armada Rival",
+      "dates": "1568–1598",
+      "ktNum": 3,
+      "image": "/images/aqa_elizabethan_england/ki_philip_ii.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Turned against Elizabeth over Protestantism, Drake’s raids and the 1585 Dutch treaty",
+        "Sent 130 ships under Medina Sidonia to fetch Parma’s army without a deep Channel port",
+        "Defeated by Howard’s faster race-built galleons, Calais fireships, Gravelines and gales"
+      ],
+      "dontMixUp": "Do not assume the 1588 Armada defeat ended Spain’s power forever; Philip II rebuilt his navy and kept Anglo-Spanish war going until 1604, draining English taxes throughout the 1590s.",
+      "script": "King Philip the Second of Spain ruled a vast Catholic empire, pitted against England's Lord High Admiral Charles Howard during the 1588 Armada. Angered by English privateering, Elizabeth's 1585 treaty with Dutch rebels, and Mary Stuart's execution, Philip launched 130 ships under cautious Medina Sidonia to collect the Duke of Parma's invasion army. Yet Spain lacked a deep-water Channel port, and Lord Charles Howard's nimble race-built galleons, long-range cannon, Calais fireships, and the Battle of Gravelines broke the crescent before ferocious northern gales wrecked the fleet. For 2027 Historic Environment Armada essays, weigh tactics, leadership, planning flaws, and weather together. Do not assume 1588 finished Philip: Spain rebuilt its navy and fought England expensively right through the 1590s."
+    }
+  ]
+}

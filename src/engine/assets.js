@@ -39,7 +39,6 @@ const SOURCE_AUDIO_CACHE_VERSIONS = {
   cie_ww1: 'sord2',
   igcse_edexcel_cold_war: 'sord2',
   igcse_edexcel_germany: 'sord2',
-  igcse_edexcel_usa: 'sord2',
   igcse_edexcel_ussr: 'sord2',
   igcse_edexcel_ww1: 'sord2',
   cold_war: 'v2',
@@ -47,6 +46,11 @@ const SOURCE_AUDIO_CACHE_VERSIONS = {
   cme_new: 'v2',
   aqa_germany: 'v2',
   aqa_america_opportunity: 'v2',
+  maos_china: 'v2',
+  russia_soviet_union: 'v2',
+  weimar_nazi_germany: 'v2',
+  usa: 'v2',
+  igcse_edexcel_usa: 'v2',
 };
 
 const RAPID_RECAP_AUDIO_VERSIONS = {

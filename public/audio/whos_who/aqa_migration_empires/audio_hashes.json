@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "clips": {
+    "king_alfred": {
+      "hash": "f1ecd0a579184396",
+      "bytes": 248109,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:10:39.249Z"
+    },
+    "henry_ii_eleanor": {
+      "hash": "2ee4871ede367cb4",
+      "bytes": 241677,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:10:39.744Z"
+    },
+    "john_hawkins": {
+      "hash": "f38bc11b68d790c1",
+      "bytes": 241101,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:10:40.189Z"
+    },
+    "matoaka_pocahontas": {
+      "hash": "f1bccbdbeeee3259",
+      "bytes": 266349,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:10:40.682Z"
+    },
+    "robert_clive": {
+      "hash": "5180acb72c28af41",
+      "bytes": 256461,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:10:41.178Z"
+    },
+    "cecil_rhodes": {
+      "hash": "7a1c1b64e3a37c92",
+      "bytes": 237261,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:10:41.694Z"
+    },
+    "mahatma_gandhi": {
+      "hash": "4fee6e936097b0f9",
+      "bytes": 264717,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:10:42.229Z"
+    },
+    "claudia_jones": {
+      "hash": "4a75b68119cb5b57",
+      "bytes": 241677,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:10:42.710Z"
+    },
+    "cnut_and_emma": {
+      "hash": "3ad075d1d723fee4",
+      "bytes": 237837,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:10:55.394Z"
+    },
+    "joan_of_arc": {
+      "hash": "956cb0fb66dcf010",
+      "bytes": 245421,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:10:55.889Z"
+    },
+    "olaudah_equiano": {
+      "hash": "5710170711e8b8e3",
+      "bytes": 241773,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:10:56.376Z"
+    },
+    "george_washington": {
+      "hash": "9a2e044c14150988",
+      "bytes": 248205,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:10:56.826Z"
+    },
+    "rani_lakshmibai": {
+      "hash": "db2a2c6bf5069845",
+      "bytes": 231021,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:10:57.263Z"
+    },
+    "israel_zangwill": {
+      "hash": "261718c5a02dd0a9",
+      "bytes": 235149,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:10:57.704Z"
+    },
+    "nkrumah_and_kenyatta": {
+      "hash": "6419dea943cd5549",
+      "bytes": 249549,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:10:58.197Z"
+    },
+    "margaret_thatcher": {
+      "hash": "0c17ceb4841e8e3c",
+      "bytes": 221805,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:10:58.698Z"
+    }
+  }
+}

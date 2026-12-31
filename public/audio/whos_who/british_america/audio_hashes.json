@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "clips": {
+    "governor_alexander_spotswood": {
+      "hash": "0db80d8ddf73c0f5",
+      "bytes": 259917,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:09:17.231Z"
+    },
+    "francisco_menendez": {
+      "hash": "7a595613d283d9e4",
+      "bytes": 236685,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:09:17.711Z"
+    },
+    "benjamin_franklin": {
+      "hash": "6a3800626f6224d3",
+      "bytes": 240237,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:09:18.197Z"
+    },
+    "chief_pontiac": {
+      "hash": "9ffc87e39f8917a4",
+      "bytes": 225453,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:09:18.636Z"
+    },
+    "phillis_wheatley": {
+      "hash": "951628db307d3094",
+      "bytes": 230925,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:09:19.059Z"
+    },
+    "thomas_paine": {
+      "hash": "af333a04f0735e4a",
+      "bytes": 238125,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:09:19.498Z"
+    },
+    "george_washington": {
+      "hash": "b5d0367b634f9b55",
+      "bytes": 227085,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:09:19.943Z"
+    },
+    "boston_king": {
+      "hash": "9693704253f2468a",
+      "bytes": 238029,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:09:20.419Z"
+    },
+    "edward_teach_blackbeard": {
+      "hash": "ab53b27b9b62b9f5",
+      "bytes": 256461,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:09:22.337Z"
+    },
+    "jemmy_cato": {
+      "hash": "9255791487e4aca4",
+      "bytes": 245613,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:09:22.867Z"
+    },
+    "george_whitefield": {
+      "hash": "41cd1723c31d07a3",
+      "bytes": 267789,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:09:23.426Z"
+    },
+    "james_wolfe": {
+      "hash": "daf8a8e3a10e90ea",
+      "bytes": 221421,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:09:23.927Z"
+    },
+    "crispus_attucks": {
+      "hash": "43d042192c22e104",
+      "bytes": 245325,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:09:24.409Z"
+    },
+    "mercy_otis_warren": {
+      "hash": "9f55d8b0a0e6bba2",
+      "bytes": 245613,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:09:24.896Z"
+    },
+    "thomas_jefferson": {
+      "hash": "e09d1565c09fdb87",
+      "bytes": 238125,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:09:25.362Z"
+    },
+    "thayendanegea_joseph_brant": {
+      "hash": "f142c43289239b49",
+      "bytes": 257613,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:09:25.911Z"
+    }
+  }
+}

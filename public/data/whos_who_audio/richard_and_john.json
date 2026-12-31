@@ -1,0 +1,837 @@
+{
+  "unitId": "richard_and_john",
+  "title": "Paper 2: King Richard I & King John, 1189–1216",
+  "board": "Edexcel 1HI0",
+  "setLabels": [
+    "Figures 1–8",
+    "Figures 9–16"
+  ],
+  "figures": [
+    {
+      "num": 1,
+      "slug": "king_richard_i_lionheart",
+      "name": "King Richard I (‘Lionheart’)",
+      "role": "Angevin King of England & Crusading Leader",
+      "dates": "Reign 1189–1199",
+      "ktNum": 1,
+      "image": "/images/richard_and_john/ki_richard_i_effigy.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/richard_and_john/king_richard_i_lionheart.mp3",
+      "durationSec": 60.37,
+      "facts": [
+        "Spent only six months in England during a ten-year reign, funding the Crusade",
+        "Defeated Saladin at Arsuf and built Chateau Gaillard to guard Normandy",
+        "Captured returning home (1192), costing England a huge 150,000-mark ransom"
+      ],
+      "dontMixUp": "Do not confuse King Richard the First, respected warrior who kept Normandy, with his brother King John, who lost Normandy in 1204.",
+      "timings": [
+        {
+          "start": 0.21,
+          "end": 12.3,
+          "text": "King Richard the First, nicknamed Lionheart, reigned over England and the Angevin Empire from 1189 to 1199 and set the medieval benchmark for chivalric kingship."
+        },
+        {
+          "start": 12.87,
+          "end": 23.2,
+          "text": "Famous for military brilliance, Richard spent barely six months in England across ten years, selling offices and levying heavy taxes to fund the Third Crusade."
+        },
+        {
+          "start": 23.91,
+          "end": 40.05,
+          "text": "In the Holy Land he captured Acre, beat Saladin at Arsuf, and signed the 1192 Treaty of Jaffa, yet shipwreck led to capture in Austria and a crippling 150,000-mark ransom squeezing English subjects dry."
+        },
+        {
+          "start": 41.02,
+          "end": 49.72,
+          "text": "Freed in 1194, Richard rebuilt royal power and engineered formidable Chateau Gaillard before dying at Chalus in 1199."
+        },
+        {
+          "start": 50.39,
+          "end": 55.18,
+          "text": "Exam essays praise his warrior reputation while noting fiscal strain."
+        },
+        {
+          "start": 55.71,
+          "end": 60.07,
+          "text": "Do not mix Richard up with John, his younger brother who lost continental lands."
+        }
+      ]
+    },
+    {
+      "num": 2,
+      "slug": "king_john_lackland",
+      "name": "King John (‘Lackland’)",
+      "role": "Angevin King of England & Lord of Ireland",
+      "dates": "Reign 1199–1216",
+      "ktNum": 1,
+      "image": "/images/richard_and_john/ki_king_john_effigy.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/richard_and_john/king_john_lackland.mp3",
+      "durationSec": 60.96,
+      "facts": [
+        "Lost Normandy and most French lands to Philip II Augustus by 1204",
+        "Clashed with Pope Innocent III, causing the 1208 Interdict and 1209 excommunication",
+        "Heavy scutage and arbitrary cruelty provoked Magna Carta (1215) and civil war"
+      ],
+      "dontMixUp": "Do not confuse King John, who stayed in England yet alienated barons and lost Normandy, with Richard, who stayed absent yet held loyal backing.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 13.85,
+          "text": "King John, scorned as Lackland, ruled England from 1199 until October 1216—an energetic, deeply suspicious monarch whose reign ended in civil war and French invasion."
+        },
+        {
+          "start": 14.39,
+          "end": 30.03,
+          "text": "Unlike absent Richard, John travelled England constantly overseeing royal courts, yet alienated noblemen with cruelty, ruthless murder of his nephew Arthur, and relentless demands for scutage, reliefs, and forest fines."
+        },
+        {
+          "start": 30.51,
+          "end": 45.37,
+          "text": "After losing Normandy to Philip Augustus in 1204, John defied Pope Innocent the Third over Stephen Langton, enduring the 1208 Interdict and personal excommunication until surrendering England as a papal fief in 1213."
+        },
+        {
+          "start": 45.9,
+          "end": 55.33,
+          "text": "Defeat at Bouvines sparked baronial revolt, forcing Magna Carta at Runnymede in June 1215 before John sparked the First Barons' War."
+        },
+        {
+          "start": 55.92,
+          "end": 60.7,
+          "text": "Do not mix John up with Richard, whose battlefield prestige buffered high taxation."
+        }
+      ]
+    },
+    {
+      "num": 3,
+      "slug": "queen_eleanor_of_aquitaine",
+      "name": "Queen Eleanor of Aquitaine",
+      "role": "Duchess of Aquitaine & Queen Mother",
+      "dates": "Regency 1189–1204",
+      "ktNum": 1,
+      "image": "/images/richard_and_john/ki_eleanor_aquitaine_effigy.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/richard_and_john/queen_eleanor_of_aquitaine.mp3",
+      "durationSec": 57.55,
+      "facts": [
+        "Ruled as queen mother, keeping England and Aquitaine loyal during Richard's absence",
+        "Travelled across Europe in her seventies to deliver Richard's vast ransom",
+        "Secured Aquitaine for King John until her death on 1 April 1204"
+      ],
+      "dontMixUp": "Do not confuse Eleanor of Aquitaine, queen mother who held the Angevin Empire together, with Nicola de la Haye, who held Lincoln Castle in 1217.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 12.15,
+          "text": "Queen Eleanor of Aquitaine was one of medieval Europe's most formidable rulers, acting as indispensable political glue across both Richard's and John's reigns until her death in 1204."
+        },
+        {
+          "start": 12.81,
+          "end": 24.13,
+          "text": "Released from confinement upon Richard's accession in 1189, Eleanor toured England securing baronial oaths and later blocked Prince John's plotting while Richard fought overseas."
+        },
+        {
+          "start": 24.82,
+          "end": 33.56,
+          "text": "Remarkably, in her early seventies, she personally carried immense treasure across Europe to negotiate Richard's release from Emperor Henry the Sixth."
+        },
+        {
+          "start": 34.24,
+          "end": 43.88,
+          "text": "After 1199, Eleanor rode tirelessly to safeguard her vast duchy of Aquitaine for King John, surviving siege at Mirebeau aged eighty."
+        },
+        {
+          "start": 44.58,
+          "end": 50.3,
+          "text": "Her death in April 1204 removed a vital pillar just as Normandy collapsed."
+        },
+        {
+          "start": 50.73,
+          "end": 57.28,
+          "text": "Do not mix Eleanor up with Nicola de la Haye, the loyal castellan defending Lincoln Castle for Henry the Third."
+        }
+      ]
+    },
+    {
+      "num": 4,
+      "slug": "archbishop_hubert_walter",
+      "name": "Archbishop Hubert Walter",
+      "role": "Archbishop of Canterbury & Chief Justiciar",
+      "dates": "Office 1193–1205",
+      "ktNum": 1,
+      "image": "/images/richard_and_john/ki_hubert_walter_tomb.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/richard_and_john/archbishop_hubert_walter.mp3",
+      "durationSec": 59.23,
+      "facts": [
+        "Served as Richard's crusading negotiator, Archbishop, Justiciar, and Chancellor",
+        "Raised the massive 150,000-mark ransom and kept England orderly and solvent",
+        "Created coroners, record rolls, and kept peace until his death in July 1205"
+      ],
+      "dontMixUp": "Do not confuse Archbishop Hubert Walter, loyal royal administrator who died in 1205, with Stephen Langton, whose 1207 appointment sparked the Interdict.",
+      "timings": [
+        {
+          "start": 0.24,
+          "end": 9.55,
+          "text": "Archbishop Hubert Walter governed England brilliantly in Richard's absence and guided John's early administration until dying in July 1205."
+        },
+        {
+          "start": 10.06,
+          "end": 22.83,
+          "text": "Holding the rare triple summit of Archbishop of Canterbury, Chief Justiciar, and later Lord Chancellor, Walter proved medieval government functioned smoothly when honest professionals held the levers."
+        },
+        {
+          "start": 23.4,
+          "end": 34.44,
+          "text": "Returning from the Third Crusade, he successfully gathered Richard's staggering 150,000-mark ransom through efficient taxation without sparking wide baronial rebellion."
+        },
+        {
+          "start": 34.99,
+          "end": 43.99,
+          "text": "To curb corrupt sheriffs and preserve justice, he introduced coroners and systematic royal record rolls that strengthened the Exchequer for centuries."
+        },
+        {
+          "start": 44.7,
+          "end": 50.77,
+          "text": "Exam answers use Walter to show why John's troubles deepened once wise advisers died."
+        },
+        {
+          "start": 51.18,
+          "end": 58.77,
+          "text": "Do not mix him up with Stephen Langton, the later archbishop whose appointment triggered conflict with Rome and inspired Magna Carta."
+        }
+      ]
+    },
+    {
+      "num": 5,
+      "slug": "benedict_of_york_jewish_communities",
+      "name": "Benedict of York & Jewish Communities",
+      "role": "Jewish Financiers & Royal Wards",
+      "dates": "Pogroms 1189–1190 · To 1216",
+      "ktNum": 1,
+      "image": null,
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/richard_and_john/benedict_of_york_jewish_communities.mp3",
+      "durationSec": 63.13,
+      "facts": [
+        "Barred from owning land or guilds, lending money to nobles, churches, and the Crown",
+        "Protected legally only as royal property, taxed ruthlessly through tallages",
+        "Targeted in deadly 1189–90 pogroms including London and Clifford's Tower, York"
+      ],
+      "dontMixUp": "Do not confuse medieval Jewish lenders' wealth with political freedom; they lacked legal rights and depended completely on unstable royal protection.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 13.04,
+          "text": "Benedict of York and England's Jewish communities—settled across London, York, Lincoln, and Norwich—reveal both economic importance and lethal vulnerability inside Angevin society."
+        },
+        {
+          "start": 13.54,
+          "end": 26.35,
+          "text": "Legally barred from owning land or joining Christian guilds, Jewish families supplied vital credit funding stone abbeys, trade, and royal wars because Christians were forbidden to charge interest."
+        },
+        {
+          "start": 27.02,
+          "end": 34.49,
+          "text": "Yet every Jew ranked as direct property of the king, facing steep special tallages whenever monarchs needed cash."
+        },
+        {
+          "start": 35.06,
+          "end": 44.27,
+          "text": "At Richard's 1189 coronation, guards turned away elders like Benedict, sparking rumours and deadly anti-Jewish riots across London."
+        },
+        {
+          "start": 44.94,
+          "end": 53.62,
+          "text": "Months later, mobs trapped York's Jewish community inside Clifford's Tower in March 1190, ending in tragedy and burnt debt records."
+        },
+        {
+          "start": 54.16,
+          "end": 57.9,
+          "text": "Exam answers link persecution to religion and debt."
+        },
+        {
+          "start": 58.51,
+          "end": 62.85,
+          "text": "Do not mistake Jewish financial wealth for security or social equality."
+        }
+      ]
+    },
+    {
+      "num": 6,
+      "slug": "archbishop_baldwin_crusaders",
+      "name": "Archbishop Baldwin & English Crusaders",
+      "role": "Crusade Preacher & Ordinary Campaigners",
+      "dates": "Third Crusade 1188–1192",
+      "ktNum": 2,
+      "image": null,
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/richard_and_john/archbishop_baldwin_crusaders.mp3",
+      "durationSec": 60.55,
+      "facts": [
+        "Preached across Wales and England recruiting volunteers driven by faith and indulgences",
+        "English force relied heavily on archers, sailors, siege sappers, and camp women",
+        "Many thousands died from disease, thirst, and fighting at Acre before Jaffa"
+      ],
+      "dontMixUp": "Do not confuse ordinary English crusaders and Archbishop Baldwin with Hubert Walter; Baldwin died at Acre in 1190 while Walter ran England afterwards.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 11.74,
+          "text": "Archbishop Baldwin of Canterbury and thousands of ordinary English crusaders correct the narrow myth that the Third Crusade belonged solely to famous knights in shining mail."
+        },
+        {
+          "start": 12.31,
+          "end": 26.55,
+          "text": "Following Jerusalem's capture by Saladin in 1187, Baldwin preached passionately across England and Wales, offering papal indulgences—full forgiveness of sins—alongside adventure, honour, and escape from debt."
+        },
+        {
+          "start": 27.13,
+          "end": 39.59,
+          "text": "Joining Richard's army were skilled English archers, coastal sailors hauling supplies, tunnel-digging sappers breaching Acre's walls, and vital camp women washing clothes and tending sick troops."
+        },
+        {
+          "start": 40.16,
+          "end": 51.99,
+          "text": "Battling blistering heat, dysentery, and famine outside Acre—where Baldwin himself died in late 1190—ordinary participants kept the campaign moving until the 1192 truce."
+        },
+        {
+          "start": 52.48,
+          "end": 56.16,
+          "text": "For exam breadth, they illustrate religious motive and logistics."
+        },
+        {
+          "start": 56.47,
+          "end": 60.26,
+          "text": "Do not mix Baldwin up with Hubert Walter, who returned home to govern."
+        }
+      ]
+    },
+    {
+      "num": 7,
+      "slug": "sultan_saladin",
+      "name": "Sultan Saladin (Salah al-Din)",
+      "role": "Ayyubid Sultan of Egypt & Syria",
+      "dates": "Crusade 1187–1192 · d. 1193",
+      "ktNum": 2,
+      "image": "/images/richard_and_john/ki_saladin_portrait.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/richard_and_john/sultan_saladin.mp3",
+      "durationSec": 65.87,
+      "facts": [
+        "United Muslim lands and recaptured Jerusalem in 1187, sparking the Third Crusade",
+        "Used scorched-earth tactics and horse archers, signing the 1192 Treaty of Jaffa",
+        "Famous for chivalric generosity yet denied crusaders permanent control of Jerusalem"
+      ],
+      "dontMixUp": "Do not confuse Saladin, who kept Jerusalem in Muslim hands under the 1192 truce, with Philip Augustus, Richard's French rival who plotted in Europe.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 11.45,
+          "text": "Sultan Saladin, founder of the Ayyubid dynasty ruling Egypt and Syria, was Richard the Lionheart's brilliant and widely respected adversary during the Third Crusade."
+        },
+        {
+          "start": 11.87,
+          "end": 24.94,
+          "text": "By uniting rival Muslim territories and crushing crusader knights at Hattin, Saladin recaptured Jerusalem peacefully in 1187, directly provoking Western Europe's expedition."
+        },
+        {
+          "start": 25.55,
+          "end": 38.93,
+          "text": "Against Richard, Saladin fought cautiously—avoiding set-piece ruin after Arsuf in 1191 while using scorched-earth tactics and mobile horse archers to exhaust invading supply lines."
+        },
+        {
+          "start": 39.21,
+          "end": 46.76,
+          "text": "Famously courteous, he sent fresh fruit and snow to feverish Richard yet firmly held strategic advantage."
+        },
+        {
+          "start": 47.19,
+          "end": 56.9,
+          "text": "Under the September 1192 Treaty of Jaffa, Jerusalem stayed in Muslim hands while unarmed Christian pilgrims gained safe access."
+        },
+        {
+          "start": 57.36,
+          "end": 61.28,
+          "text": "Exam answers use Saladin to weigh Richard's real success."
+        },
+        {
+          "start": 61.5,
+          "end": 65.59,
+          "text": "Do not mix him up with Philip Augustus, Richard's European rival."
+        }
+      ]
+    },
+    {
+      "num": 8,
+      "slug": "king_philip_ii_augustus",
+      "name": "King Philip II Augustus of France",
+      "role": "Capetian King & Arch-Rival of the Angevins",
+      "dates": "Reign 1180–1223",
+      "ktNum": 2,
+      "image": "/images/richard_and_john/ki_philip_ii_augustus.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/richard_and_john/king_philip_ii_augustus.mp3",
+      "durationSec": 55.92,
+      "facts": [
+        "Abandoned the Third Crusade early in 1191 to raid Richard's French territories",
+        "Captured Chateau Gaillard and seized Normandy, Anjou, and Maine in 1204",
+        "Crushed John's allies at Bouvines (1214), trapping John inside England"
+      ],
+      "dontMixUp": "Do not confuse King Philip the Second Augustus, who conquered Normandy in 1204, with his son Prince Louis, who invaded England itself in 1216.",
+      "timings": [
+        {
+          "start": 0.22,
+          "end": 10.53,
+          "text": "King Philip the Second Augustus of France was the patient Capetian strategist who dismantled the continental Angevin Empire between 1191 and 1214."
+        },
+        {
+          "start": 10.87,
+          "end": 23.14,
+          "text": "Feigning illness to leave the Third Crusade early, Philip quickly exploited Richard's Austrian captivity and encouraged Prince John's plots before fierce fighting held him at bay until 1199."
+        },
+        {
+          "start": 23.41,
+          "end": 36.23,
+          "text": "Against clumsier King John, Philip weaponised feudal law, declaring John a disloyal vassal after Arthur's disappearance and conquering Normandy in 1204 following the siege of Chateau Gaillard."
+        },
+        {
+          "start": 36.52,
+          "end": 46.09,
+          "text": "Ten years later, Philip's decisive triumph at the Battle of Bouvines crushed John's expensive comeback coalition, shattering royal authority at home."
+        },
+        {
+          "start": 46.43,
+          "end": 50.14,
+          "text": "On Paper Two, Philip's victories directly set up Magna Carta."
+        },
+        {
+          "start": 50.63,
+          "end": 55.58,
+          "text": "Do not mix him up with his son Prince Louis, who later sailed to invade England in 1216."
+        }
+      ]
+    },
+    {
+      "num": 9,
+      "slug": "constable_roger_de_lacy",
+      "name": "Constable Roger de Lacy",
+      "role": "Royalist Defender of Chateau Gaillard",
+      "dates": "Siege 1203–1204",
+      "ktNum": 2,
+      "image": null,
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/richard_and_john/constable_roger_de_lacy.mp3",
+      "durationSec": 57.46,
+      "facts": [
+        "Commanded the garrison of Richard's concentric fortress Chateau Gaillard",
+        "Held Philip Augustus at bay through a brutal seven-month siege (1203–04)",
+        "Proved the castle fell because John failed to relieve it, not poor design"
+      ],
+      "dontMixUp": "Do not confuse Roger de Lacy, defending Normandy for John in 1204, with Nicola de la Haye, defending Lincoln Castle against Louis in 1217.",
+      "timings": [
+        {
+          "start": 0.31,
+          "end": 11.72,
+          "text": "Constable Roger de Lacy led the stubborn royalist garrison inside Chateau Gaillard—Richard the Lionheart's towering concentric fortress guarding the Seine road toward Rouen."
+        },
+        {
+          "start": 12.41,
+          "end": 27.05,
+          "text": "Besieged by Philip Augustus from September 1203 until March 1204, de Lacy fought bitterly through freezing winter starvation, even tragically expelling local civilians between the lines to stretch remaining grain."
+        },
+        {
+          "start": 27.91,
+          "end": 38.52,
+          "text": "For seven exhausting months, his defence held French armies back—proving Richard's cutting-edge round towers, machicolations, and triple baileys were genuinely formidable."
+        },
+        {
+          "start": 39.14,
+          "end": 48.1,
+          "text": "Ultimately, French troops crawled up a drainage chute and broke the inner ward only because King John fled back to England without launching a serious rescue."
+        },
+        {
+          "start": 48.7,
+          "end": 52.55,
+          "text": "De Lacy matters because he shifts blame squarely onto John's weak strategy."
+        },
+        {
+          "start": 52.71,
+          "end": 57.13,
+          "text": "Do not mix him up with Nicola de la Haye, defender of Lincoln Castle."
+        }
+      ]
+    },
+    {
+      "num": 10,
+      "slug": "geoffrey_fitz_peter",
+      "name": "Geoffrey fitz Peter (Earl of Essex)",
+      "role": "Chief Justiciar of England",
+      "dates": "Justiciar 1198–1213",
+      "ktNum": 3,
+      "image": null,
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/richard_and_john/geoffrey_fitz_peter.mp3",
+      "durationSec": 57.77,
+      "facts": [
+        "Succeeded Hubert Walter as Chief Justiciar overseeing English law and taxes",
+        "Helped restrain King John's worst anger while keeping baronial cooperation",
+        "Died on 14 October 1213, prompting John's boast he was finally King of England"
+      ],
+      "dontMixUp": "Do not confuse Geoffrey fitz Peter, loyal native Justiciar who restrained John until 1213, with Robert FitzWalter, the rebel barons' military leader.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 14.9,
+          "text": "Geoffrey fitz Peter, Earl of Essex, served as Chief Justiciar of England from 1198 until his death on 14 October 1213, forming the last trusted bridge between King John and England's barons."
+        },
+        {
+          "start": 15.48,
+          "end": 28.61,
+          "text": "Following Hubert Walter's steady tradition, fitz Peter supervised royal finances, ran courts faithfully across the shires, and kept noble discontent from boiling over during John's continental wars."
+        },
+        {
+          "start": 29.15,
+          "end": 44.36,
+          "text": "Revealingly, upon hearing of fitz Peter's death in late 1213, John reportedly burst out laughing, declaring that now at last he was truly King and Lord of England—free from any respected minister capable of checking his will."
+        },
+        {
+          "start": 44.92,
+          "end": 49.66,
+          "text": "Within eighteen months, unchecked royal abuse pushed barons into armed revolt."
+        },
+        {
+          "start": 50.16,
+          "end": 53.3,
+          "text": "Exam essays cite his death as a quiet trigger."
+        },
+        {
+          "start": 53.76,
+          "end": 57.5,
+          "text": "Do not mix him up with Robert FitzWalter, the hardline rebel leader."
+        }
+      ]
+    },
+    {
+      "num": 11,
+      "slug": "pope_innocent_iii",
+      "name": "Pope Innocent III",
+      "role": "Supreme Pontiff & England’s Feudal Overlord",
+      "dates": "Papacy 1198–1216",
+      "ktNum": 3,
+      "image": "/images/richard_and_john/ki_pope_innocent_iii.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/richard_and_john/pope_innocent_iii.mp3",
+      "durationSec": 65.75,
+      "facts": [
+        "Appointed Stephen Langton over John's rival, sparking the 1208 Interdict",
+        "Excommunicated John (1209) until John surrendered England as a papal fief (1213)",
+        "Annulled Magna Carta in August 1215, unleashing the First Barons' War"
+      ],
+      "dontMixUp": "Do not confuse Pope Innocent the Third, who ended up backing John and annulling Magna Carta, with Stephen Langton, who mediated the charter.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 12.14,
+          "text": "Pope Innocent the Third wielded the medieval Papacy's highest political power between 1198 and 1216, shaping both King John's humiliation and Magna Carta's collapse."
+        },
+        {
+          "start": 12.72,
+          "end": 29.68,
+          "text": "Rejecting John's candidate for Canterbury, Innocent consecrated scholar Stephen Langton in 1207 and punished John's defiance with the crushing 1208 Interdict—halting most church sacraments across England—followed by excommunication in 1209."
+        },
+        {
+          "start": 30.38,
+          "end": 41.15,
+          "text": "Facing threatened French invasion, John capitulated completely in May 1213, surrendering England and Ireland as papal fiefs paying annual tribute."
+        },
+        {
+          "start": 41.77,
+          "end": 52.66,
+          "text": "Instantly transformed into John's protector, Innocent declared Runnymede's 1215 Magna Carta null and void as signed under duress, triggering civil war."
+        },
+        {
+          "start": 53.39,
+          "end": 58.54,
+          "text": "On Paper Two, Innocent illustrates spiritual weapons deciding secular power."
+        },
+        {
+          "start": 59.25,
+          "end": 65.48,
+          "text": "Do not mix him up with Archbishop Langton, who opposed royal tyranny even after Innocent switched sides."
+        }
+      ]
+    },
+    {
+      "num": 12,
+      "slug": "archbishop_stephen_langton",
+      "name": "Archbishop Stephen Langton",
+      "role": "Archbishop of Canterbury & Charter Mediator",
+      "dates": "Office 1207–1228",
+      "ktNum": 3,
+      "image": "/images/callsigns/stephen-langton.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/richard_and_john/archbishop_stephen_langton.mp3",
+      "durationSec": 62.02,
+      "facts": [
+        "Paris theologian chosen by Innocent III yet barred from England until 1213",
+        "Revived Henry I's coronation charter to give rebels principled legal demands",
+        "Helped draft Magna Carta at Runnymede (June 1215) defending law and Church"
+      ],
+      "dontMixUp": "Do not confuse Stephen Langton, the peacemaking scholar shaping Magna Carta, with Robert FitzWalter, the rebel commander driving war.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 12.05,
+          "text": "Archbishop Stephen Langton was the Paris scholar whose appointment in 1207 provoked England's bitter Interdict yet who became the intellectual architect of Magna Carta."
+        },
+        {
+          "start": 12.69,
+          "end": 24.58,
+          "text": "Allowed home in 1213 once John submitted to Rome, Langton quickly recognised raw noble anger over debts and personal grudges needed lasting moral structure."
+        },
+        {
+          "start": 25.35,
+          "end": 38.14,
+          "text": "Pointing barons back to Henry the First's coronation charter, he broadened selfish grievances into enduring principles uniting Church freedom, fair trial, and royal obedience to the law."
+        },
+        {
+          "start": 38.82,
+          "end": 51.3,
+          "text": "At Runnymede in June 1215, Langton mediated tense negotiations between John and armed rebels, refusing even Pope Innocent's order to suspend the charter before war broke out."
+        },
+        {
+          "start": 51.97,
+          "end": 56.85,
+          "text": "Exam essays credit him with shaping Magna Carta's long-term significance."
+        },
+        {
+          "start": 57.2,
+          "end": 61.72,
+          "text": "Do not mix him up with Robert FitzWalter, the angry baronial general."
+        }
+      ]
+    },
+    {
+      "num": 13,
+      "slug": "robert_fitzwalter",
+      "name": "Robert FitzWalter",
+      "role": "‘Marshal of the Army of God’ & Rebel Leader",
+      "dates": "Revolt 1212–1217",
+      "ktNum": 3,
+      "image": null,
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/richard_and_john/robert_fitzwalter.mp3",
+      "durationSec": 62.04,
+      "facts": [
+        "East Anglian baron driven by personal feuds, heavy debts, and wounded pride",
+        "Led rebel forces capturing London (May 1215) and enforcing Clause 61",
+        "Invited French Prince Louis over to claim England during the First Barons' War"
+      ],
+      "dontMixUp": "Do not confuse Robert FitzWalter, hardline rebel leader who invited Louis to England, with William Marshal, who stayed loyal and defeated Louis.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 12.35,
+          "text": "Robert FitzWalter, an East Anglian baron calling himself ‘Marshal of the Army of God’, led the hardline rebels fighting King John between 1212 and 1217."
+        },
+        {
+          "start": 12.9,
+          "end": 30.65,
+          "text": "Mixing genuine outrage over taxation with deep personal feuds and royal slights—including rumours John pursued his daughter—FitzWalter fled to France in 1212 before returning to seize London in May 1215, cutting John's revenue at a stroke."
+        },
+        {
+          "start": 31.28,
+          "end": 39.05,
+          "text": "He spearheaded enforcement of Magna Carta's tough security committee in Clause 61, leaving John humiliated."
+        },
+        {
+          "start": 39.68,
+          "end": 51.17,
+          "text": "When war restarted after papal annulment, FitzWalter took the drastic step of inviting French Prince Louis to seize England's throne, though Louis's defeat at Lincoln ended his bid."
+        },
+        {
+          "start": 51.89,
+          "end": 57.21,
+          "text": "FitzWalter reveals baronial self-interest behind constitutional ideals."
+        },
+        {
+          "start": 57.75,
+          "end": 61.78,
+          "text": "Do not mix him up with William Marshal, who saved the Plantagenet dynasty."
+        }
+      ]
+    },
+    {
+      "num": 14,
+      "slug": "prince_louis_of_france",
+      "name": "Prince Louis of France (Louis VIII)",
+      "role": "Capetian Invader & Claimant to England",
+      "dates": "Invasion 1216–1217",
+      "ktNum": 3,
+      "image": "/images/richard_and_john/ki_louis_viii_france.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/richard_and_john/prince_louis_of_france.mp3",
+      "durationSec": 53.71,
+      "facts": [
+        "Invited by rebel barons claiming England via marriage to John's niece Blanche",
+        "Landed in May 1216, capturing London, Winchester, and half the kingdom",
+        "Forced to renounce his claim after 1217 defeats at Lincoln and Sandwich"
+      ],
+      "dontMixUp": "Do not confuse Prince Louis, the invading Capetian son who reached London in 1216, with his father Philip Augustus, who conquered Normandy in 1204.",
+      "timings": [
+        {
+          "start": 0.2,
+          "end": 12.35,
+          "text": "Prince Louis of France, eldest son of Philip Augustus and later King Louis the Eighth, nearly ended Plantagenet rule in England during the chaotic crisis of 1216 to 1217."
+        },
+        {
+          "start": 12.7,
+          "end": 22.81,
+          "text": "Invited by rebel barons desperate after John annulled Magna Carta, Louis claimed England through his wife Blanche of Castile, granddaughter of Henry the Second."
+        },
+        {
+          "start": 23.23,
+          "end": 33.95,
+          "text": "Landing unopposed in Kent in May 1216, he swiftly controlled London, Winchester, and nearly half of eastern England while John retreated north and died."
+        },
+        {
+          "start": 34.67,
+          "end": 42.2,
+          "text": "Yet once young Henry the Third succeeded and William Marshal reissued Magna Carta, English barons balked at French rule."
+        },
+        {
+          "start": 42.6,
+          "end": 49.01,
+          "text": "Twin defeats at Lincoln and sea off Sandwich forced Louis home under the 1217 Treaty of Lambeth."
+        },
+        {
+          "start": 49.25,
+          "end": 53.37,
+          "text": "Do not mix him up with Philip Augustus, who kept continental Normandy."
+        }
+      ]
+    },
+    {
+      "num": 15,
+      "slug": "nicola_de_la_haye",
+      "name": "Nicola de la Haye",
+      "role": "Castellan of Lincoln & Royal Sheriff",
+      "dates": "Defence 1216–1217 · d. 1230",
+      "ktNum": 3,
+      "image": null,
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/richard_and_john/nicola_de_la_haye.mp3",
+      "durationSec": 55.68,
+      "facts": [
+        "Hereditary female castellan defending Lincoln Castle for both John and Henry III",
+        "Appointed royal Sheriff of Lincolnshire in 1216 despite prevailing male norms",
+        "Held out during a forty-day siege until Marshal's 1217 Battle of Lincoln"
+      ],
+      "dontMixUp": "Do not confuse Nicola de la Haye, holding Lincoln Castle against French invasion in 1217, with Roger de Lacy, holding Chateau Gaillard in 1204.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 11.73,
+          "text": "Nicola de la Haye was the formidable hereditary castellan of Lincoln Castle and rare female Sheriff of Lincolnshire whose defiance kept northern England alive for the Plantagenets."
+        },
+        {
+          "start": 12.18,
+          "end": 23.62,
+          "text": "Widowed in the 1190s, she had already held Lincoln for John before bravely refusing to surrender the fortress in 1216 while Prince Louis controlled London and much of the east."
+        },
+        {
+          "start": 24.09,
+          "end": 30.67,
+          "text": "In gratitude, dying King John formally appointed her Sheriff—an extraordinary role for a medieval woman."
+        },
+        {
+          "start": 31.22,
+          "end": 42.12,
+          "text": "Through early 1217, de la Haye endured a harsh forty-day Franco-rebel siege until William Marshal smashed the besiegers at the Battle of Lincoln in May."
+        },
+        {
+          "start": 42.66,
+          "end": 48.65,
+          "text": "Her stand highlights both female political agency and decisive northern logistics."
+        },
+        {
+          "start": 49.23,
+          "end": 55.37,
+          "text": "Do not mix her up with Roger de Lacy, who defended Chateau Gaillard unsuccessfully in 1204."
+        }
+      ]
+    },
+    {
+      "num": 16,
+      "slug": "william_marshal",
+      "name": "William Marshal (Earl of Pembroke)",
+      "role": "Loyal Counsellor & Protector of England",
+      "dates": "Regent 1216–1219",
+      "ktNum": 3,
+      "image": "/images/richard_and_john/ki_william_marshal_effigy.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/richard_and_john/william_marshal.mp3",
+      "durationSec": 55.49,
+      "facts": [
+        "Celebrated tournament knight who served Richard, John, and nine-year-old Henry III",
+        "Reissued a modified Magna Carta (1216), winning moderate rebel barons back",
+        "Led the decisive charge at Lincoln (May 1217) aged seventy, ending French hopes"
+      ],
+      "dontMixUp": "Do not confuse William Marshal, loyal protector who saved Henry the Third's crown, with Robert FitzWalter, the rebel who invited France to invade.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 9.43,
+          "text": "William Marshal, Earl of Pembroke, was the legendary tournament knight who guided England out of near-collapse after King John died in October 1216."
+        },
+        {
+          "start": 9.88,
+          "end": 23.81,
+          "text": "Having served Richard and John loyally despite deep royal suspicions, Marshal stepped in aged seventy as Protector for nine-year-old King Henry the Third, facing Prince Louis and rebel barons holding half the realm."
+        },
+        {
+          "start": 24.3,
+          "end": 38.37,
+          "text": "Pairing military grit with brilliant statesmanship, Marshal immediately reissued a slimmed-down Magna Carta in 1216 and 1217, stripping Clause 61 yet proving the new regime honoured law."
+        },
+        {
+          "start": 38.95,
+          "end": 42.27,
+          "text": "That move split moderate rebels away from French rule."
+        },
+        {
+          "start": 42.8,
+          "end": 48.15,
+          "text": "Leading the winning charge at Lincoln in May 1217, Marshal forced Louis out peaceably."
+        },
+        {
+          "start": 48.71,
+          "end": 52.22,
+          "text": "In exam conclusions on 1216, he rescued the monarchy."
+        },
+        {
+          "start": 52.67,
+          "end": 55.22,
+          "text": "Do not mix him up with rebel Robert FitzWalter."
+        }
+      ]
+    }
+  ]
+}

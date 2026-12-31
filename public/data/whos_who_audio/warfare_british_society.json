@@ -1,0 +1,817 @@
+{
+  "unitId": "warfare_british_society",
+  "title": "Warfare and British Society, c1250–present & London WWII, 1939–45",
+  "board": "Edexcel 1HI0",
+  "setLabels": [
+    "Figures 1–8",
+    "Figures 9–16"
+  ],
+  "figures": [
+    {
+      "num": 1,
+      "slug": "edward_i",
+      "name": "King Edward I",
+      "role": "King of England",
+      "dates": "Reigned 1272–1307",
+      "ktNum": 1,
+      "image": "/images/warfare_british_society/ki_edward_i.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/warfare_british_society/edward_i.mp3",
+      "durationSec": 54.95,
+      "facts": [
+        "Invaded Scotland in 1298 after Stirling Bridge defeat",
+        "Used Welsh longbowmen to break Scottish schiltrons at Falkirk",
+        "Combined archery volleys with heavy cavalry charges"
+      ],
+      "dontMixUp": "Do not mix him up with Henry V at Agincourt in 1415 — Edward I fought Scottish schiltrons at Falkirk in 1298 using offensive archery plus cavalry.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 10.18,
+          "text": "King Edward the First, ruler of England from 1272 to 1307, dominated medieval warfare at the Battle of Falkirk in July 1298."
+        },
+        {
+          "start": 10.65,
+          "end": 19.98,
+          "text": "Furious after William Wallace crushed an English force at Stirling Bridge the previous year, Edward marched north determined to smash Scottish resistance."
+        },
+        {
+          "start": 20.46,
+          "end": 34.67,
+          "text": "When his mounted knights failed to pierce Wallace’s dense pike circles, Edward changed tactics mid-battle, ordering Welsh longbowmen forward to tear gaping holes in the static schiltrons before sending cavalry straight through."
+        },
+        {
+          "start": 35.3,
+          "end": 44.73,
+          "text": "For change and continuity, Falkirk marks an early shift towards combined-arms tactics, yet high social rank still decided army command."
+        },
+        {
+          "start": 45.38,
+          "end": 54.29,
+          "text": "Don’t mix him up with Henry the Fifth at Agincourt in 1415, who fought defensively against French knights behind wooden stakes rather than breaking Scottish pike rings."
+        }
+      ]
+    },
+    {
+      "num": 2,
+      "slug": "william_wallace",
+      "name": "Sir William Wallace",
+      "role": "Scottish Commander",
+      "dates": "c1297–1305",
+      "ktNum": 1,
+      "image": "/images/warfare_british_society/ki_william_wallace.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/warfare_british_society/william_wallace.mp3",
+      "durationSec": 57.46,
+      "facts": [
+        "Defeated an English army at Stirling Bridge (1297)",
+        "Used scorched-earth tactics before Falkirk (1298)",
+        "Formed static pike schiltrons that stopped initial knight charges"
+      ],
+      "dontMixUp": "Do not confuse him with Edward I — Wallace led the Scottish infantry schiltrons defeated by Edward’s archers and cavalry at Falkirk in 1298.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 10.61,
+          "text": "Sir William Wallace, the Scottish commander who challenged English control between 1297 and 1305, transformed how foot soldiers faced mounted knights."
+        },
+        {
+          "start": 11.1,
+          "end": 18.37,
+          "text": "After stunning England at Stirling Bridge in September 1297, Wallace prepared carefully for King Edward the First’s revenge."
+        },
+        {
+          "start": 19.15,
+          "end": 30.04,
+          "text": "Marching south to Falkirk in July 1298, he burned crops to starve English supply trains and packed his infantry into bristling circular spear walls called schiltrons."
+        },
+        {
+          "start": 30.52,
+          "end": 42.57,
+          "text": "Those tight formations threw back Edward’s first cavalry charges, yet without enough cavalry or archers to protect them, Wallace’s stationary rings became helpless targets for English longbow volleys."
+        },
+        {
+          "start": 42.99,
+          "end": 51.95,
+          "text": "In terms of change and continuity, Wallace proved ordinary infantry could resist noble knights, exposing how vulnerable single-arm tactics remained."
+        },
+        {
+          "start": 52.43,
+          "end": 57.19,
+          "text": "Don’t mix him up with Edward the First, whose combined-arms attack destroyed those schiltrons."
+        }
+      ]
+    },
+    {
+      "num": 3,
+      "slug": "henry_v",
+      "name": "King Henry V",
+      "role": "King of England",
+      "dates": "Reigned 1413–1422",
+      "ktNum": 1,
+      "image": "/images/warfare_british_society/ki_henry_v.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/warfare_british_society/henry_v.mp3",
+      "durationSec": 63.03,
+      "facts": [
+        "Used heavy cannon to breach Harfleur’s walls (1415)",
+        "Commanded an army mostly made of foot longbowmen",
+        "Won Agincourt (25 October 1415) using mud, narrowing woods and stakes"
+      ],
+      "dontMixUp": "Do not mix him up with Edward I at Falkirk — Henry V fought a defensive battle in France at Agincourt in 1415 using wooden stakes and heavy siege cannon.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 12.54,
+          "text": "King Henry the Fifth, reigning from 1413 to 1422, led England’s most famous medieval victory at Agincourt on 25 October 1415."
+        },
+        {
+          "start": 13.13,
+          "end": 22.89,
+          "text": "Earlier that campaign, Henry deployed heavy cannon to batter down the French port of Harfleur, showing gunpowder already transforming siege warfare."
+        },
+        {
+          "start": 23.57,
+          "end": 36.02,
+          "text": "Trapped on a rain-soaked, ploughed field flanked by thick woodland, his outnumbered army consisted mostly of yeoman longbowmen, shielded behind sharpened wooden stakes driven into the mud."
+        },
+        {
+          "start": 36.62,
+          "end": 45.24,
+          "text": "Exhausted French knights struggled forward on foot and fell in thousands to disciplined archery and melee fighting."
+        },
+        {
+          "start": 45.76,
+          "end": 55.15,
+          "text": "For change and continuity, Agincourt confirmed the decline of the mounted knight, though nobles still led the army under royal command."
+        },
+        {
+          "start": 55.78,
+          "end": 62.77,
+          "text": "Don’t mix him up with Edward the First at Falkirk, who used longbows offensively against Scottish schiltrons."
+        }
+      ]
+    },
+    {
+      "num": 4,
+      "slug": "oliver_cromwell",
+      "name": "Oliver Cromwell",
+      "role": "Parliamentary Cavalry Leader",
+      "dates": "1642–1658",
+      "ktNum": 2,
+      "image": "/images/warfare_british_society/ki_oliver_cromwell.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/warfare_british_society/oliver_cromwell.mp3",
+      "durationSec": 57.14,
+      "facts": [
+        "Helped build the professional New Model Army (1645)",
+        "Promoted officers on merit rather than noble rank",
+        "Rallied disciplined Ironside cavalry to win Naseby (14 June 1645)"
+      ],
+      "dontMixUp": "Do not confuse him with the Duke of Wellington — Cromwell commanded Parliament’s New Model Army cavalry at Naseby in 1645, not Napoleonic infantry squares at Waterloo.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 9.38,
+          "text": "Oliver Cromwell, Parliament’s leading cavalry commander during the English Civil War, reshaped British soldiering between 1642 and 1658."
+        },
+        {
+          "start": 9.89,
+          "end": 19.9,
+          "text": "Alongside Sir Thomas Fairfax, he helped forge the New Model Army in 1645, a paid, nationwide force replacing chaotic county militias."
+        },
+        {
+          "start": 20.46,
+          "end": 30.14,
+          "text": "Officers won promotion through skill and discipline rather than aristocratic title, while troopers drilled hard in pike-and-shot tactics and close cavalry control."
+        },
+        {
+          "start": 30.69,
+          "end": 43.33,
+          "text": "At the Battle of Naseby on 14 June 1645, Cromwell’s Ironsides scattered the Royalist left wing, kept tight formation instead of chasing plunder, and wheeled back to crush King Charles the First’s infantry."
+        },
+        {
+          "start": 43.86,
+          "end": 51.48,
+          "text": "For change and continuity, Naseby ended medieval amateur levies and paved the way for a permanent standing army."
+        },
+        {
+          "start": 52.2,
+          "end": 56.82,
+          "text": "Don’t mix him up with Wellington, who defeated Napoleon using redcoat squares at Waterloo."
+        }
+      ]
+    },
+    {
+      "num": 5,
+      "slug": "duke_of_wellington",
+      "name": "Arthur Wellesley, Duke of Wellington",
+      "role": "British Army Commander",
+      "dates": "1769–1852",
+      "ktNum": 3,
+      "image": "/images/warfare_british_society/ki_duke_of_wellington.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/warfare_british_society/duke_of_wellington.mp3",
+      "durationSec": 59.76,
+      "facts": [
+        "Chose the reverse slope of Mont-Saint-Jean at Waterloo (1815)",
+        "Used infantry squares and strongholds like Hougoumont to halt attacks",
+        "Held firm until Prussian forces under Blücher arrived"
+      ],
+      "dontMixUp": "Do not mix him up with Lord Raglan — Wellington won decisively at Waterloo in 1815 through careful terrain choice, whereas Raglan presided over fatal confusion at Balaclava in 1854.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 9.57,
+          "text": "Arthur Wellesley, Duke of Wellington, commanded the allied army that ended Napoleon’s power at the Battle of Waterloo on 18 June 1815."
+        },
+        {
+          "start": 10.05,
+          "end": 17.59,
+          "text": "Leading roughly 68,000 British, Dutch, Belgian, and German troops, Wellington used the terrain brilliantly."
+        },
+        {
+          "start": 18.13,
+          "end": 32.84,
+          "text": "He hid redcoats flat behind the reverse slope of Mont-Saint-Jean ridge to shelter them from French artillery, anchored his front with fortified farms such as Hougoumont, and formed tight infantry squares whenever French cavalry swept uphill."
+        },
+        {
+          "start": 33.41,
+          "end": 40.64,
+          "text": "His line held stubbornly until Marshal Blücher’s 48,000 Prussians struck Napoleon’s eastern flank."
+        },
+        {
+          "start": 41.15,
+          "end": 51.36,
+          "text": "For change and continuity, Waterloo showcased disciplined musketry and battlefield positioning, yet officers still bought commissions through wealth rather than exams."
+        },
+        {
+          "start": 51.66,
+          "end": 59.47,
+          "text": "Don’t mix him up with Lord Raglan, whose vague ridge-top orders led to Balaclava’s disastrous charge in 1854."
+        }
+      ]
+    },
+    {
+      "num": 6,
+      "slug": "lord_raglan",
+      "name": "Field Marshal Lord Raglan",
+      "role": "Crimean Commander-in-Chief",
+      "dates": "1788–1855",
+      "ktNum": 3,
+      "image": "/images/warfare_british_society/ki_lord_raglan.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/warfare_british_society/lord_raglan.mp3",
+      "durationSec": 55.66,
+      "facts": [
+        "Had not led troops in battle since Waterloo (1815)",
+        "Watched Balaclava (25 October 1854) from high Sapouné Ridge",
+        "Sent ambiguous orders triggering the Charge of the Light Brigade"
+      ],
+      "dontMixUp": "Do not confuse him with Edward Cardwell — Raglan exemplified outdated aristocratic command at Balaclava in 1854, whereas Cardwell abolished commission purchase in 1871.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 9.96,
+          "text": "Field Marshal Lord Raglan commanded Britain’s army during the Crimean War, most infamously at the Battle of Balaclava on 25 October 1854."
+        },
+        {
+          "start": 10.26,
+          "end": 20.82,
+          "text": "A sixty-six-year-old Waterloo veteran who had not led soldiers in combat for thirty-nine years, Raglan directed events from 600-foot cliffs above the battlefield."
+        },
+        {
+          "start": 21.12,
+          "end": 27.66,
+          "text": "That high vantage point distorted what his cavalry generals, Lucan and Cardigan, could see inside the valleys below."
+        },
+        {
+          "start": 27.99,
+          "end": 40.27,
+          "text": "When Raglan sent down a rushed, vague written order to retake captured guns, miscommunication sent the Light Brigade straight down the wrong valley into Russian cannon fire, costing heavy lives."
+        },
+        {
+          "start": 40.81,
+          "end": 48.56,
+          "text": "For change and continuity, Balaclava exposed how aristocratic command had fallen behind rifled weaponry and industrial war."
+        },
+        {
+          "start": 48.84,
+          "end": 55.36,
+          "text": "Don’t mix him up with Edward Cardwell, the reforming minister who dismantled purchase commissions in 1871."
+        }
+      ]
+    },
+    {
+      "num": 7,
+      "slug": "edward_cardwell",
+      "name": "Edward Cardwell, 1st Viscount Cardwell",
+      "role": "Secretary of State for War",
+      "dates": "In office 1868–1874",
+      "ktNum": 3,
+      "image": "/images/warfare_british_society/ki_edward_cardwell.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/warfare_british_society/edward_cardwell.mp3",
+      "durationSec": 64.03,
+      "facts": [
+        "Abolished the purchase of officer commissions (1871)",
+        "Introduced shorter twelve-year service split with reserves",
+        "Grouped regiments into local county depots and ended flogging in peacetime"
+      ],
+      "dontMixUp": "Do not mix him up with Lord Raglan — Cardwell was a civilian cabinet minister who modernised the army after Crimean failures, never a battlefield general.",
+      "timings": [
+        {
+          "start": 0.21,
+          "end": 9.83,
+          "text": "Edward Cardwell, Secretary of State for War from 1868 to 1874, dragged Britain’s volunteer army into the modern age."
+        },
+        {
+          "start": 10.27,
+          "end": 22.25,
+          "text": "Stung by humiliating failures in Crimea and watching Prussia’s efficient armies rise in Europe, Cardwell passed sweeping reforms despite fierce opposition from wealthy officers."
+        },
+        {
+          "start": 22.66,
+          "end": 30.72,
+          "text": "He abolished the purchase of commissions in 1871 so leadership rewarded training and merit instead of private fortunes."
+        },
+        {
+          "start": 31.09,
+          "end": 45.09,
+          "text": "He also replaced punishing twenty-one-year terms with shorter twelve-year enlistment split between active duty and reserves, banned peacetime flogging, and linked regiments to local county depots to boost recruitment."
+        },
+        {
+          "start": 45.81,
+          "end": 55.66,
+          "text": "For change and continuity, Cardwell delivered real professionalisation, yet Britain still rejected peacetime conscription until 1916."
+        },
+        {
+          "start": 56.29,
+          "end": 63.5,
+          "text": "Don’t mix him up with Lord Raglan, whose old-guard command showed precisely why Cardwell’s reforms were needed."
+        }
+      ]
+    },
+    {
+      "num": 8,
+      "slug": "william_howard_russell",
+      "name": "Sir William Howard Russell",
+      "role": "War Correspondent, The Times",
+      "dates": "Crimea 1854–1856",
+      "ktNum": 3,
+      "image": "/images/warfare_british_society/ki_wh_russell.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/warfare_british_society/william_howard_russell.mp3",
+      "durationSec": 57.82,
+      "facts": [
+        "Used telegraph lines to send rapid Crimean dispatches to The Times",
+        "Coined the phrase “thin red streak” describing Balaclava’s Highlanders",
+        "Exposed freezing winter shortages and incompetent army logistics"
+      ],
+      "dontMixUp": "Do not confuse him with Roger Fenton — Russell wrote critical uncensored newspaper reports exposing suffering, whereas Fenton took calm, reassuring photographs.",
+      "timings": [
+        {
+          "start": 0.28,
+          "end": 11.13,
+          "text": "Sir William Howard Russell, war correspondent for The Times during the Crimean War from 1854 to 1856, changed how civilians witnessed conflict forever."
+        },
+        {
+          "start": 11.4,
+          "end": 20.68,
+          "text": "Using the newly laid electric telegraph, Russell wired vivid eyewitness accounts straight to London newspapers before army censors could bury them."
+        },
+        {
+          "start": 21.12,
+          "end": 30.95,
+          "text": "He celebrated the Highlanders standing in a thin red streak tipped with steel at Balaclava, yet he refused to soften the horrors back at camp."
+        },
+        {
+          "start": 31.42,
+          "end": 44.43,
+          "text": "Readers learned about freezing soldiers lacking boots, rotten rations, cholera outbreaks, and medical neglect, sparking public outrage that forced government collapse and backed Florence Nightingale’s hospital reforms."
+        },
+        {
+          "start": 44.8,
+          "end": 50.5,
+          "text": "For change and continuity, Russell turned warfare into daily domestic politics."
+        },
+        {
+          "start": 50.9,
+          "end": 57.56,
+          "text": "Don’t mix him up with Roger Fenton, the royal-backed photographer who produced carefully staged, reassuring camp scenes."
+        }
+      ]
+    },
+    {
+      "num": 9,
+      "slug": "roger_fenton",
+      "name": "Roger Fenton",
+      "role": "Crimean War Photographer",
+      "dates": "Crimea 1855",
+      "ktNum": 3,
+      "image": "/images/warfare_british_society/ki_roger_fenton.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/warfare_british_society/roger_fenton.mp3",
+      "durationSec": 61.39,
+      "facts": [
+        "Travelled to Crimea in 1855 with a bulky horse-drawn darkroom wagon",
+        "Used slow wet-glass plate cameras that could not capture live action",
+        "Produced calm, reassuring images avoiding corpses and brutal suffering"
+      ],
+      "dontMixUp": "Do not mix him up with William Howard Russell — Fenton captured sanitised, posed glass-plate photographs for royal patrons, unlike Russell’s hard-hitting critical articles.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 10.74,
+          "text": "Roger Fenton, pioneering British photographer sent to Crimea in 1855, introduced camera images to war reporting while revealing their early limits."
+        },
+        {
+          "start": 11.21,
+          "end": 21.69,
+          "text": "Travelling in a converted wine wagon stuffed with darkroom chemicals, Fenton worked with heavy wet-collodion glass plates that demanded long, still exposures."
+        },
+        {
+          "start": 22.13,
+          "end": 27.88,
+          "text": "That slow technology made capturing charging cavalry or exploding shells impossible."
+        },
+        {
+          "start": 28.35,
+          "end": 43.51,
+          "text": "Equally important, royal patrons and publishers wanted reassuring pictures rather than bloodied bodies, so Fenton photographed neat tent rows, relaxed officers, and empty roads strewn with cannonballs rather than dying men in mud."
+        },
+        {
+          "start": 44.17,
+          "end": 54.15,
+          "text": "For change and continuity, Fenton launched battlefield photography, yet early visual reporting stayed far gentler than uncensored newspaper prose."
+        },
+        {
+          "start": 54.48,
+          "end": 61.12,
+          "text": "Don’t mix him up with William Howard Russell, whose sharp dispatches sparked fierce anger over army failures."
+        }
+      ]
+    },
+    {
+      "num": 10,
+      "slug": "emily_hobhouse",
+      "name": "Emily Hobhouse",
+      "role": "Boer War Humanitarian Campaigner",
+      "dates": "South Africa 1900–1902",
+      "ktNum": 3,
+      "image": "/images/aqa_migration_empires/l11_s5_emily_hobhouse_bloemfontein.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/warfare_british_society/emily_hobhouse.mp3",
+      "durationSec": 60.32,
+      "facts": [
+        "Inspected British concentration camps in South Africa (1901)",
+        "Reported overcrowding, poor sanitation and starvation in Bloemfontein",
+        "Exposed conditions where roughly 28,000 civilians died of disease"
+      ],
+      "dontMixUp": "Do not confuse her with William Howard Russell — Hobhouse exposed civilian concentration camps during the 1899–1902 Boer War, nearly fifty years after Russell’s Crimean reports.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 11.19,
+          "text": "Emily Hobhouse, a British humanitarian campaigner active during the Boer War of 1899 to 1902, proved investigative reporting could shake imperial war policy."
+        },
+        {
+          "start": 11.63,
+          "end": 21.35,
+          "text": "In 1901, Hobhouse inspected British concentration camps holding Boer women and children removed from scorched farms, including Bloemfontein."
+        },
+        {
+          "start": 21.69,
+          "end": 33.49,
+          "text": "Her detailed reports exposed torn tents, contaminated water, scarce soap, and starvation rations that drove epidemics claiming roughly twenty-eight thousand civilian lives."
+        },
+        {
+          "start": 33.94,
+          "end": 45.35,
+          "text": "Returning to Britain, she faced fierce hostility from pro-war newspapers and politicians, yet her speeches forced the government to send an official commission that cut camp mortality sharply."
+        },
+        {
+          "start": 46.17,
+          "end": 53.88,
+          "text": "For change and continuity, Hobhouse widened public scrutiny from soldiers’ welfare to civilian casualties in imperial war."
+        },
+        {
+          "start": 54.48,
+          "end": 60.02,
+          "text": "Don’t mix her up with William Howard Russell, who reported soldiers’ suffering in Crimea decades earlier."
+        }
+      ]
+    },
+    {
+      "num": 11,
+      "slug": "douglas_haig",
+      "name": "Field Marshal Sir Douglas Haig",
+      "role": "British Commander, Western Front",
+      "dates": "Commander 1915–1918",
+      "ktNum": 4,
+      "image": "/images/warfare_british_society/ki_douglas_haig.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/warfare_british_society/douglas_haig.mp3",
+      "durationSec": 63.2,
+      "facts": [
+        "Launched the Battle of the Somme on 1 July 1916 to relieve Verdun",
+        "Relied on a week-long artillery barrage and newly raised Pals battalions",
+        "Suffered nearly 20,000 British dead on day one before learning new tactics"
+      ],
+      "dontMixUp": "Do not mix him up with Lord Raglan — Haig commanded industrial trench warfare and mass conscript armies on the Western Front in 1916, whereas Raglan fought at Balaclava in 1854.",
+      "timings": [
+        {
+          "start": 0.21,
+          "end": 10.33,
+          "text": "Field Marshal Sir Douglas Haig commanded British forces on the Western Front from 1915 to 1918, becoming the most debated general of modern warfare."
+        },
+        {
+          "start": 10.94,
+          "end": 19.72,
+          "text": "On 1 July 1916, he launched the Battle of the Somme to pull German pressure away from France’s fortress at Verdun."
+        },
+        {
+          "start": 20.19,
+          "end": 32.73,
+          "text": "Haig trusted a week-long artillery bombardment to smash German barbed wire and dugouts, sending poorly trained volunteer Pals battalions forward under sixty-six-pound packs."
+        },
+        {
+          "start": 33.25,
+          "end": 39.36,
+          "text": "Instead, intact machine-gunners inflicted catastrophic losses on the opening morning."
+        },
+        {
+          "start": 39.84,
+          "end": 48.82,
+          "text": "Yet defenders note Haig adapted later, adopting tanks, creeping barrages, and combined-arms coordination by 1918."
+        },
+        {
+          "start": 49.47,
+          "end": 56.67,
+          "text": "For change and continuity, Haig illustrates industrialised attrition alongside steep learning curves."
+        },
+        {
+          "start": 57.37,
+          "end": 62.92,
+          "text": "Don’t mix him up with Lord Raglan, who faced far smaller Crimean armies sixty years earlier."
+        }
+      ]
+    },
+    {
+      "num": 12,
+      "slug": "king_george_vi_queen_elizabeth",
+      "name": "King George VI & Queen Elizabeth",
+      "role": "British Royal Family in the Blitz",
+      "dates": "Blitz 1940–1941",
+      "ktNum": 5,
+      "image": "/images/warfare_british_society/ki_king_george_vi.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/warfare_british_society/king_george_vi_queen_elizabeth.mp3",
+      "durationSec": 51.76,
+      "facts": [
+        "Refused evacuation overseas and stayed at Buckingham Palace during raids",
+        "Buckingham Palace suffered nine direct bomb hits including the chapel",
+        "Visited bombed East End streets immediately to strengthen London morale"
+      ],
+      "dontMixUp": "Do not confuse them with Winston Churchill — the royal couple provided visible symbolic solidarity during air raids, while Churchill directed cabinet war strategy and speeches.",
+      "timings": [
+        {
+          "start": 0.26,
+          "end": 8.55,
+          "text": "King George the Sixth and Queen Elizabeth became vital symbols of London’s defiance throughout the Blitz of 1940 and 1941."
+        },
+        {
+          "start": 9.02,
+          "end": 19.75,
+          "text": "Although Princesses Elizabeth and Margaret moved to Windsor Castle for safety, the King and Queen refused advice to leave the capital, choosing to sleep and work inside Buckingham Palace."
+        },
+        {
+          "start": 20.22,
+          "end": 29.03,
+          "text": "When German bombers struck the Palace nine times, damaging the chapel and quadrangle, the Queen remarked she could finally look the East End in the face."
+        },
+        {
+          "start": 29.68,
+          "end": 38.56,
+          "text": "Their rapid visits to shattered Stepney streets and Rest Centres helped convince wary working-class families that the nation shared danger equally."
+        },
+        {
+          "start": 39.16,
+          "end": 45.59,
+          "text": "Within London’s Second World War response, propaganda and royal presence steadily bolstered morale."
+        },
+        {
+          "start": 46.21,
+          "end": 51.51,
+          "text": "Don’t mix them up with Churchill, who steered wartime strategy from Whitehall and the Cabinet War Rooms."
+        }
+      ]
+    },
+    {
+      "num": 13,
+      "slug": "winston_churchill",
+      "name": "Sir Winston Churchill",
+      "role": "Wartime Prime Minister",
+      "dates": "PM 1940–1945",
+      "ktNum": 5,
+      "image": "/images/warfare_british_society/ki_winston_churchill.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/warfare_british_society/winston_churchill.mp3",
+      "durationSec": 59.81,
+      "facts": [
+        "Directed war strategy from the underground Cabinet War Rooms",
+        "Used BBC radio broadcasts and censorship to sustain public resolve",
+        "Backed civilian-led tribunals tolerating genuine conscientious objectors"
+      ],
+      "dontMixUp": "Do not mix him up with Ellen Wilkinson — Churchill ran overall national war strategy from Whitehall bunkers, whereas Wilkinson spearheaded London’s practical air-raid shelter upgrades.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 9.99,
+          "text": "Sir Winston Churchill, Britain’s Prime Minister from 1940 to 1945, anchored national leadership during the heaviest bombing London had ever suffered."
+        },
+        {
+          "start": 10.46,
+          "end": 22.12,
+          "text": "While Luftwaffe raids battered the docks and East End, Churchill refused to abandon the capital, coordinating military operations safely beneath Whitehall inside the reinforced Cabinet War Rooms."
+        },
+        {
+          "start": 22.61,
+          "end": 31.34,
+          "text": "His stirring BBC radio speeches paired defiance with careful government censorship to calm panic and preserve war morale."
+        },
+        {
+          "start": 31.9,
+          "end": 44.78,
+          "text": "Across the wider Home Front, memories of First World War cruelty also pushed Churchill to insist that genuine conscientious objectors face fair civilian tribunals rather than harsh military punishment."
+        },
+        {
+          "start": 45.21,
+          "end": 52.97,
+          "text": "For change and continuity, Churchill combined modern total-war mobilisation with managed democratic consent."
+        },
+        {
+          "start": 53.49,
+          "end": 59.54,
+          "text": "Don’t mix him up with Ellen Wilkinson, the minister tasked directly with transforming London’s air-raid shelters."
+        }
+      ]
+    },
+    {
+      "num": 14,
+      "slug": "ellen_wilkinson",
+      "name": "Ellen Wilkinson MP (\"The Shelter Queen\")",
+      "role": "Home Security Junior Minister",
+      "dates": "London Blitz 1940–1941",
+      "ktNum": 5,
+      "image": "/images/warfare_british_society/ki_ellen_wilkinson.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/warfare_british_society/ellen_wilkinson.mp3",
+      "durationSec": 55.51,
+      "facts": [
+        "Appointed alongside Herbert Morrison to overhaul air-raid precautions",
+        "Promoted indoor steel Morrison cages and deep underground shelters",
+        "Upgraded East End Rest Centres with hot meals, cash grants and medical care"
+      ],
+      "dontMixUp": "Do not confuse her with Mickey and Doris Davies — Wilkinson was a government minister directing citywide shelter policy, not a local bombed-out couple running one volunteer shelter.",
+      "timings": [
+        {
+          "start": 0.27,
+          "end": 9.91,
+          "text": "Ellen Wilkinson, Member of Parliament nicknamed the Shelter Queen, transformed London’s air-raid precautions between 1940 and 1941."
+        },
+        {
+          "start": 10.15,
+          "end": 22.83,
+          "text": "After early Blitz chaos and tragedies such as South Hallsville School exposed weak official planning, Prime Minister Churchill brought in Herbert Morrison and Wilkinson to listen to furious East Enders."
+        },
+        {
+          "start": 23.31,
+          "end": 41.09,
+          "text": "Touring crowded cellars nightly, Wilkinson pushed forward indoor steel Morrison shelters for homes without gardens, widened deep-tunnel protections, and ordered sweeping improvements to Rest Centres supplying hot meals, medical checks, emergency cash grants, and replacement ration books."
+        },
+        {
+          "start": 41.5,
+          "end": 47.44,
+          "text": "In London’s wartime response, she turned reactive crisis charity into organised state welfare."
+        },
+        {
+          "start": 47.96,
+          "end": 55.1,
+          "text": "Don’t mix her up with Mickey and Doris Davies, the ordinary East End couple whose grassroots shelter helped inspire officials to act."
+        }
+      ]
+    },
+    {
+      "num": 15,
+      "slug": "mickey_and_doris_davies",
+      "name": "Mickey & Doris Davies",
+      "role": "East End Shelter Organisers",
+      "dates": "London Blitz 1940–1941",
+      "ktNum": 5,
+      "image": null,
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/warfare_british_society/mickey_and_doris_davies.mp3",
+      "durationSec": 63.18,
+      "facts": [
+        "Bombed-out optician and wife who organised Stepney’s warehouse shelter",
+        "Raised donations for a canteen, medical clinic and safe wooden bunks",
+        "Convinced Lord Horder’s committee to copy their standards across London"
+      ],
+      "dontMixUp": "Do not mix them up with Ellen Wilkinson — Mickey and Doris Davies were ordinary Stepney citizens running one model community shelter, not Whitehall ministers.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 12.31,
+          "text": "Mickey and Doris Davies, a bombed-out Stepney optician and his wife, became the most famous example of citizen leadership during the London Blitz of 1940 and 1941."
+        },
+        {
+          "start": 12.91,
+          "end": 24.43,
+          "text": "When local authorities struggled to shelter thousands nightly, the Davieses took charge inside Stepney’s Fruit and Wool Exchange basement, soon dubbed Mickey’s Shelter."
+        },
+        {
+          "start": 25.02,
+          "end": 39.65,
+          "text": "Raising donations themselves, they turned bleak concrete vaults into a clean, disciplined refuge complete with numbered tickets, wooden bunks, proper toilets, a canteen serving hot tea, and a basic medical clinic."
+        },
+        {
+          "start": 40.4,
+          "end": 49.84,
+          "text": "Their impressive self-organisation helped persuade Lord Horder’s government committee to appoint official marshals and upgrade public shelters citywide."
+        },
+        {
+          "start": 50.51,
+          "end": 57.52,
+          "text": "Within the Historic Environment, their story proves ordinary Londoners drove practical change from below."
+        },
+        {
+          "start": 58.13,
+          "end": 62.74,
+          "text": "Don’t mix them up with Ellen Wilkinson, the minister enforcing reforms from Whitehall."
+        }
+      ]
+    },
+    {
+      "num": 16,
+      "slug": "london_arp_wardens_firefighters",
+      "name": "London ARP Wardens & Auxiliary Firefighters",
+      "role": "Civil Defence Frontline",
+      "dates": "London Blitz 1939–1945",
+      "ktNum": 5,
+      "image": "/images/warfare_british_society/ki_lily_butler_civilian.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/warfare_british_society/london_arp_wardens_firefighters.mp3",
+      "durationSec": 60.98,
+      "facts": [
+        "Enforced blackout rules and distributed gas masks across London streets",
+        "Tackled deadly incendiary showers and guided bomb-hit residents to safety",
+        "Included thousands of women and volunteers defending the docks and East End"
+      ],
+      "dontMixUp": "Do not confuse them with wartime soldiers abroad — ARP wardens and auxiliary firefighters were unpaid or part-time Home Front civilians defending London streets during raids.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 10.91,
+          "text": "London’s Air Raid Precautions wardens and Auxiliary Fire Service crews formed the civilian frontline across the capital from 1939 to 1945."
+        },
+        {
+          "start": 11.22,
+          "end": 26.01,
+          "text": "Drawn from everyday workers, including thousands of women and volunteers, wardens patrolled dark streets each night checking blackout curtains, handing out gas masks, sounding warning whistles, and logging every fallen bomb."
+        },
+        {
+          "start": 26.38,
+          "end": 44.93,
+          "text": "Meanwhile, firefighters wrestled blistering firestorms after Black Saturday on 7 September 1940, hauling heavy hoses over shattered cobbles while waves of incendiaries, high-explosive bombs, and later V1 and V2 rockets struck the docks and East End."
+        },
+        {
+          "start": 45.31,
+          "end": 54.76,
+          "text": "For change and continuity, modern aerial bombing blurred the line between battlefield and bedroom, demanding organised civilian defence."
+        },
+        {
+          "start": 55.19,
+          "end": 60.7,
+          "text": "Don’t mix them up with overseas army troops, because they fought directly among their own neighbours."
+        }
+      ]
+    }
+  ]
+}

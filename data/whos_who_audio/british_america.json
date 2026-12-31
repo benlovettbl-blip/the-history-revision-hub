@@ -1,0 +1,280 @@
+{
+  "unitId": "british_america",
+  "title": "Paper 2: British America, 1713–83: empire and revolution",
+  "board": "Edexcel 1HI0",
+  "setLabels": ["Figures 1–8", "Figures 9–16"],
+  "figures": [
+    {
+      "num": 1,
+      "slug": "edward_teach_blackbeard",
+      "name": "Edward Teach (‘Blackbeard’)",
+      "role": "Atlantic Pirate Captain",
+      "dates": "Active 1716–1718",
+      "ktNum": 1,
+      "image": "/images/british_america/plate_blackbeard_engraving.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Plundered British tobacco, rice and sugar shipping lanes across the Atlantic",
+        "Blockaded Charleston harbour in May 1718 demanding medical supplies",
+        "Killed off North Carolina (Nov 1718) by Governor Spotswood’s naval force"
+      ],
+      "dontMixUp": "Do not mix him up with Governor Alexander Spotswood — Blackbeard crippled colonial trade with piracy, whereas Virginia’s Governor Spotswood funded the Royal Navy hunt that killed him.",
+      "script": "Edward Teach, famously known as Blackbeard, personified the pirate threat crippling British colonial trade between 1716 and 1718. Sailing sleek captured ships alongside rival captains like Black Sam Bellamy, Blackbeard raided tobacco, rice, and sugar vessels vital to Britain’s Atlantic economy, terrorising sailors with smoking fuses tucked beneath his hat. In May 1718, he brazenly blockaded Charleston harbour in South Carolina for a week, seizing hostages until town leaders surrendered a chest of medicine. Panic among London and colonial merchants pushed Parliament to enforce the 1717 Piracy Act alongside King George the First’s pardon proclamation, ending in November 1718 when naval hunters killed Blackbeard off North Carolina. Historically, suppressing piracy helped lock in safe imperial trade. Don’t mix him up with Governor Spotswood, who organised the crackdown destroying him."
+    },
+    {
+      "num": 2,
+      "slug": "governor_alexander_spotswood",
+      "name": "Governor Alexander Spotswood",
+      "role": "Lieutenant-Governor of Virginia",
+      "dates": "In office 1710–1722",
+      "ktNum": 1,
+      "image": "/images/british_america/portrait_spotswood.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Enforced Britain’s crackdown on Atlantic piracy after 1717",
+        "Personally financed two sloops under Lieutenant Maynard to kill Blackbeard (1718)",
+        "Strengthened royal authority, trade protection and frontier settlement in Virginia"
+      ],
+      "dontMixUp": "Do not confuse him with Major-General James Wolfe — Spotswood secured Virginia’s sea lanes against pirates around 1718, whereas Wolfe defeated France at Quebec forty years later in 1759.",
+      "script": "Governor Alexander Spotswood, Lieutenant-Governor of Virginia from 1710 to 1722, stamped royal authority decisively onto Britain’s young Atlantic empire. Watching pirates plunder lucrative tobacco fleets while rival governors looked the other way, Spotswood seized the moment after King George the First’s 1717 proclamation and Piracy Act. Acting boldly beyond Virginia’s border, he secretly hired two Royal Navy sloops led by Lieutenant Robert Maynard to ambush Blackbeard inside Ocracoke Inlet in November 1718, bringing the pirate’s head back as a grim warning against lawlessness. Beyond fighting piracy, Spotswood promoted western frontier expansion, regulated tobacco inspections, and protected imperial customs links tying colonies securely to London. In Paper 2 consequences, his decisive crackdown reassured Atlantic merchants. Don’t mix him up with General Wolfe, who captured Quebec decades later in 1759."
+    },
+    {
+      "num": 3,
+      "slug": "jemmy_cato",
+      "name": "Jemmy (Cato)",
+      "role": "Stono Rebellion Leader",
+      "dates": "South Carolina 1739",
+      "ktNum": 1,
+      "image": null,
+      "voiceKey": "male_historian",
+      "facts": [
+        "Enslaved Kongo fighter who led the Stono Rebellion (9 September 1739)",
+        "Raided Hutchinson’s store, marched under drums towards Spanish Florida",
+        "Prompted South Carolina’s harsh 1740 Negro Act restricting movement and literacy"
+      ],
+      "dontMixUp": "Do not mix him up with Francisco Menéndez — Jemmy led the enslaved uprising inside South Carolina in 1739, whereas Menéndez already commanded Spain’s free sanctuary garrison in Florida.",
+      "script": "Jemmy, also recorded as Cato, was an enslaved man likely trained as a soldier in the Kingdom of Kongo who led British America’s largest slave uprising. On Sunday, 9 September 1739, while white planters attended church, Jemmy gathered roughly twenty enslaved men beside the Stono River outside Charleston. They raided Hutchinson’s store for guns, beat war drums shouting Liberty, burned plantations, and marched south towards freedom promised by Spanish Florida, swelling to nearly one hundred fighters before colonial militia crushed them. Terrified planters soon passed the harsh 1740 Negro Act, outlawing drums, writing, and unguarded movement while fuelling panic echoed in the 1741 New York Conspiracy. Historically, Jemmy proved enslaved people resisted brutally and strategically. Don’t mix him up with Francisco Menéndez, commanding Florida’s free Black fort."
+    },
+    {
+      "num": 4,
+      "slug": "francisco_menendez",
+      "name": "Francisco Menéndez",
+      "role": "Commander of Fort Mose",
+      "dates": "Spanish Florida 1738–1740s",
+      "ktNum": 1,
+      "image": null,
+      "voiceKey": "female_historian",
+      "facts": [
+        "Formerly enslaved Mandinka leader who escaped South Carolina plantations",
+        "Commanded the free Black garrison at Fort Mose near St Augustine (1738)",
+        "Turned Spain’s sanctuary policy into a powerful beacon for runaway people"
+      ],
+      "dontMixUp": "Do not confuse him with Jemmy (Cato) — Menéndez gained freedom and commanded Spain’s defended settlement at Fort Mose, inspiring enslaved rebels like Jemmy to march south in 1739.",
+      "script": "Francisco Menéndez, a formerly enslaved Mandinka warrior who escaped brutal Carolina plantations, commanded the first legally sanctioned free Black town in North America. Seeking to weaken rival British colonies, Spain granted freedom and Catholic baptism to enslaved fugitives crossing the southern border. In 1738, Spanish officials placed Menéndez in charge of Fort Mose, a fortified militia outpost guarding northern approaches to St Augustine, Florida. Word carried quietly along Carolina riverways that sanctuary lay under two hundred miles south, directly fuelling the Stono Rebellion in 1739 and keeping planter anxiety boiling throughout the 1740s alongside fears behind New York’s 1741 trials. For Paper 2 analysis, Menéndez links imperial rivalry directly to Black resistance. Don’t mix him up with Jemmy, who led the Stono march towards him."
+    },
+    {
+      "num": 5,
+      "slug": "george_whitefield",
+      "name": "George Whitefield",
+      "role": "Great Awakening Preacher",
+      "dates": "Tours 1739–1740s",
+      "ktNum": 2,
+      "image": "/images/british_america/portrait_whitefield.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "English evangelist who preached outdoors to crowds reaching 20,000 people",
+        "Inspired travelling revivalist preachers speaking across all thirteen colonies",
+        "Challenged old parish elites by offering personal salvation across race and class"
+      ],
+      "dontMixUp": "Do not mix him up with Benjamin Franklin — Whitefield ignited emotional religious revivals across colonial towns, whereas Franklin championed scientific reason, print and secular Enlightenment clubs.",
+      "script": "George Whitefield, the booming-voiced English evangelist arriving in 1739, turned scattered religious stirrings into the Great Awakening sweeping British America. Ignoring stuffy parish walls, Whitefield preached outdoors to packed fields of twenty thousand listeners from Boston to Charleston, even winning admiration from practical printer Benjamin Franklin. His dramatic style inspired hundreds of travelling revivalist preachers urging rich planters, poor artisans, women, and enslaved Africans alike to claim personal salvation directly rather than obey wealthy church elites automatically. That emotional equality built a shared intercolonial culture while weakening automatic deference towards established authority long before Parliament taxed tea. In Paper 2 cultural topics, Whitefield’s sermons planted independent thinking everywhere. Don’t mix him up with Franklin, who championed secular Enlightenment science instead."
+    },
+    {
+      "num": 6,
+      "slug": "benjamin_franklin",
+      "name": "Benjamin Franklin",
+      "role": "Writer, Scientist & Diplomat",
+      "dates": "1730s–1783",
+      "ktNum": 2,
+      "image": "/images/british_america/portrait_franklin.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Founded America’s first public library, newspapers and Enlightenment debates",
+        "Championed scientific experiments and practical civic philanthropy",
+        "Helped secure the French alliance and negotiated the Peace of Paris (1783)"
+      ],
+      "dontMixUp": "Do not confuse him with Thomas Paine — Franklin blended Enlightenment science and elite diplomacy ending in the 1783 Peace of Paris, whereas Paine wrote fiery street-level pamphlets demanding independence.",
+      "script": "Benjamin Franklin, Philadelphia printer, inventor, philanthropist, and diplomat, bridged the American Enlightenment all the way to the 1783 Peace of Paris. During the 1740s and 1750s, Franklin founded America’s first lending library, launched influential newspapers, organised civic fire companies, and won European fame proving lightning was electricity. Promoting education and questioning old traditions through reason, he helped build a confident colonial identity linked across print networks. Decades later, his unmatched charm in Paris won vital French military backing after Saratoga and secured generous independence borders inside the 1783 Peace of Paris treaty. For Paper 2 significance essays, Franklin spans culture, war, and diplomacy seamlessly. Don’t mix him up with Thomas Paine, the blunt radical journalist behind Common Sense."
+    },
+    {
+      "num": 7,
+      "slug": "james_wolfe",
+      "name": "Major-General James Wolfe",
+      "role": "British Army Commander",
+      "dates": "Quebec 1759",
+      "ktNum": 2,
+      "image": "/images/british_america/portrait_wolfe.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Led William Pitt’s daring strike up the St Lawrence River against Quebec (1759)",
+        "Scaled steep night-time paths onto the Plains of Abraham above the city",
+        "Died winning the battle that sealed French defeat and the 1763 Treaty of Paris"
+      ],
+      "dontMixUp": "Do not mix him up with George Washington — Wolfe commanded British redcoats defeating France at Quebec in 1759, whereas Washington later defeated Britain’s empire during the 1775–83 war.",
+      "script": "Major-General James Wolfe, chosen by decisive minister William Pitt, delivered Britain’s towering victory in the French and Indian War at Quebec in September 1759. Tasked with seizing New France’s cliff-top fortress after months of stalled siege, Wolfe gambled desperately on 13 September, ferrying troops quietly downstream under darkness to scale a narrow cove path onto the Plains of Abraham. Forming disciplined redcoat lines before French commander Montcalm could regroup, British musket volleys shattered the charging enemy inside twenty minutes. Both generals fell mortally wounded, yet Quebec’s fall broke French power, yielding Canada under the 1763 Treaty of Paris—and unleashing costly postwar debts and tensions. Don’t mix him up with George Washington, who fought Britain twenty years later."
+    },
+    {
+      "num": 8,
+      "slug": "chief_pontiac",
+      "name": "Chief Pontiac (Obwandiyag)",
+      "role": "Odawa War Leader",
+      "dates": "Rebellion 1763–1764",
+      "ktNum": 2,
+      "image": null,
+      "voiceKey": "female_historian",
+      "facts": [
+        "Inspired by Lenape prophet Neolin to unite Great Lakes nations against Britain",
+        "Captured or destroyed eight British frontier forts after the 1763 Treaty of Paris",
+        "Forced London to issue the 1763 Proclamation Act blocking western settlement"
+      ],
+      "dontMixUp": "Do not confuse him with Thayendanegea (Joseph Brant) — Pontiac fought British redcoats after France fell in 1763, whereas Brant later allied with Britain against Patriot settlers during the Revolution.",
+      "script": "Chief Pontiac, an Odawa war leader uniting Indigenous nations across the Great Lakes from 1763 to 1764, stunned Britain moments after its triumph over France. Outraged when General Jeffery Amherst cut traditional gift-giving and raised ammunition prices, Pontiac echoed Lenape prophet Neolin’s spiritual call to reject European dependency and push redcoats off ancestral lands. Beginning around Fort Detroit in May 1763, allied warriors seized eight British forts, battered supply columns, and halted frontier expansion completely. Exhausted and deep in debt, King George the Third issued the 1763 Proclamation Act, banning colonial settlement west of the Appalachians—enraging land-hungry colonists and worsening disputes with London. Don’t mix him up with Joseph Brant, who later sided with Britain against American revolutionaries."
+    },
+    {
+      "num": 9,
+      "slug": "crispus_attucks",
+      "name": "Crispus Attucks",
+      "role": "Boston Dockworker & Sailor",
+      "dates": "Killed 5 March 1770",
+      "ktNum": 3,
+      "image": "/images/british_america/portrait_crispus_attucks.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Sailor and dockworker of African and Wampanoag heritage living in Boston",
+        "First civilian killed when British troops fired at the Boston Massacre (1770)",
+        "Turned by Patriot printmakers into an enduring symbol of British tyranny"
+      ],
+      "dontMixUp": "Do not mix him up with Boston King — Attucks died facing British troops in 1770 becoming a Patriot icon, whereas Boston King escaped slavery to join the British Loyalists.",
+      "script": "Crispus Attucks, a dockworker and sailor of African and Wampanoag heritage, became the first fatality of the clash later called the Boston Massacre on 5 March 1770. Amid boiling anger over Townshend Duties, customs raids, and occupying redcoats competing for scarce waterfront jobs, a tense crowd hurled snowballs and clubs outside Boston’s Customs House. When frightened soldiers opened fire without clear orders, five civilians fell dead—led by Attucks. Patriot propagandists quickly seized his death, printing dramatic engravings portraying innocent martyrs crushed by royal troops, even though lawyer John Adams defended the soldiers and won mostly acquittals. For Paper 2 explanations, Attucks shows how diverse working people stood at revolution’s centre. Don’t mix him up with Boston King, who later chose British freedom."
+    },
+    {
+      "num": 10,
+      "slug": "phillis_wheatley",
+      "name": "Phillis Wheatley",
+      "role": "Enslaved Poet & Abolition Voice",
+      "dates": "Published 1770–1773",
+      "ktNum": 3,
+      "image": "/images/british_america/portrait_phillis_wheatley.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "First published Black female poet in British America, famed for her 1770 elegy",
+        "Won wide notice in Britain and America praising George Whitefield’s open message",
+        "Challenged Patriot hypocrisy over demanding liberty while keeping slavery"
+      ],
+      "dontMixUp": "Do not confuse her with Mercy Otis Warren — Wheatley was an enslaved Black poet questioning liberty alongside slavery, whereas Warren was a free white Patriot satirist pushing boycotts.",
+      "script": "Phillis Wheatley, an enslaved woman in Boston who became the first published Black female poet in British America, bridged revival faith and revolutionary argument. In 1770, her moving elegy praising evangelist George Whitefield raced across Atlantic newspapers, echoing the Great Awakening’s promise that salvation belonged equally to Africans and Europeans alike. Publishing a full book of poems in London in 1773, Wheatley stunned sceptical white readers who doubted enslaved minds could master classical verse. Yet she also sharpened the sharpest moral contradiction of the era, politely asking how colonists complaining of British tyranny could justify holding fellow human beings in chains. For Paper 2 source enquiries, her voice exposes liberty’s glaring limits. Don’t mix her up with Mercy Otis Warren, a white Patriot playwright."
+    },
+    {
+      "num": 11,
+      "slug": "mercy_otis_warren",
+      "name": "Mercy Otis Warren",
+      "role": "Patriot Writer & Boycott Voice",
+      "dates": "Active 1765–1783",
+      "ktNum": 3,
+      "image": "/images/british_america/portrait_mercy_otis_warren.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Published sharp political satires attacking royal governors and British duties",
+        "Urged women to weaponise spinning wheels and homespun cloth against English tea",
+        "Recorded the Patriot movement’s ideas across Boston’s resistance networks"
+      ],
+      "dontMixUp": "Do not mix her up with Phillis Wheatley — Warren wrote political satires cheering white colonial boycotts against Britain, whereas Wheatley was an enslaved poet highlighting racial hypocrisy.",
+      "script": "Mercy Otis Warren, Massachusetts writer, playwright, and sharp political satirist, proved revolutionary resistance depended heavily on women inside everyday households. From the Stamp Act crisis onwards, Warren penned biting plays mocking corrupt royal governors and Parliament’s taxes without representation, circulating ideas rapidly through Patriot newspapers and private letters. Equally powerful, she celebrated domestic boycotts: every spinning wheel humming with coarse homespun cloth, and every family rejecting British tea, struck London merchants far deeper than angry street riots. When war erupted in 1775, Warren advised leading thinkers including John Adams while chronicling the struggle firsthand. Within Paper 2 narratives of growing opposition, she highlights non-violent mobilisation beyond male assembly halls. Don’t mix her up with Phillis Wheatley, whose poetry questioned Patriots’ own slavery."
+    },
+    {
+      "num": 12,
+      "slug": "thomas_paine",
+      "name": "Thomas Paine",
+      "role": "Radical Pamphleteer",
+      "dates": "Common Sense Jan 1776",
+      "ktNum": 3,
+      "image": "/images/british_america/portrait_thomas_paine.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "English-born writer who published the forty-seven-page pamphlet Common Sense",
+        "Used plain language mocking hereditary kingship to sway ordinary colonists",
+        "Turned cautious tax protest into surging popular demand for full independence"
+      ],
+      "dontMixUp": "Do not confuse him with Thomas Jefferson — Paine wrote the plain-spoken pamphlet Common Sense persuading ordinary crowds in January 1776, whereas Jefferson drafted the formal Declaration six months later.",
+      "script": "Thomas Paine, an English-born radical journalist, shattered lingering loyalty to King George the Third overnight in January 1776. His plain-spoken forty-seven-page pamphlet, Common Sense, skipped lofty Latin references so farmers, apprentices, and sailors could read it aloud inside taverns. Paine asked bluntly why a tiny distant island should govern a vast thriving continent, ridiculing hereditary kingship and declaring that trading inside Britain’s wars dragged colonies into needless ruin. Selling over 100,000 copies within months, the pamphlet transformed hesitant protests over tea and taxes into an unstoppable call for total separation. For Paper 2 causation and importance essays, Common Sense was the decisive spark for independence. Don’t mix him up with Thomas Jefferson, who drafted Congress’s formal Declaration that July."
+    },
+    {
+      "num": 13,
+      "slug": "thomas_jefferson",
+      "name": "Thomas Jefferson",
+      "role": "Declaration Author & Virginian",
+      "dates": "1774–1783",
+      "ktNum": 3,
+      "image": "/images/british_america/portrait_thomas_jefferson.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Drafted the Declaration of Independence adopted on 4 July 1776",
+        "Borrowed Enlightenment ideas that governments rule by consent of the governed",
+        "Owned enslaved people himself, spotlighting the revolution’s core contradiction"
+      ],
+      "dontMixUp": "Do not mix him up with Thomas Paine — Jefferson drafted the official July 1776 Declaration for the Second Continental Congress, whereas Paine authored the popular pamphlet Common Sense.",
+      "script": "Thomas Jefferson, a young Virginia planter and Enlightenment thinker sitting in the Second Continental Congress, gave the American Revolution its defining political statement. Chosen in June 1776 to draft the Declaration of Independence, Jefferson fused John Locke’s ideas with colonial grievances, proclaiming all men created equal with natural rights to life, liberty, and the pursuit of happiness. Adopted on 4 July 1776, the document turned a civil dispute inside the British Empire into a formal bid for foreign alliances—crucially inviting France and Spain into the war. Yet historians stress the glaring irony: Jefferson held scores of enslaved people on his own plantation, leaving slavery untouched after victory. Don’t mix him up with Thomas Paine, who swayed public opinion first with Common Sense."
+    },
+    {
+      "num": 14,
+      "slug": "george_washington",
+      "name": "George Washington",
+      "role": "Continental Army Commander",
+      "dates": "1754–1783",
+      "ktNum": 3,
+      "image": "/images/british_america/portrait_george_washington.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Sparked early skirmishes starting the French and Indian War (1754)",
+        "Commanded the Continental Army from 1775, holding troops together despite defeats",
+        "Trapped Cornwallis at Yorktown (1781) with crucial French naval and army help"
+      ],
+      "dontMixUp": "Do not confuse him with James Wolfe — Washington commanded the American Continental Army winning Yorktown in 1781, whereas British General Wolfe captured French Quebec back in 1759.",
+      "script": "George Washington, Virginia militia officer turned Commander-in-Chief of the Continental Army, bridged both major wars defining British America. Ironically, his 1754 frontier ambush at Jumonville Glen helped ignite the French and Indian War that later triggered Britain’s crippling debts. Appointed in 1775 to lead ragged Patriot militias, Washington avoided reckless open battles against superior British armies, holding starving troops together through harsh retreats until French allies entered after Saratoga. In October 1781, combining American regiments seamlessly with French soldiers and de Grasse’s navy, Washington trapped Lord Cornwallis at Yorktown, forcing surrender and securing independence by 1783. Yet he also ordered harsh 1779 raids devastating Haudenosaunee towns. Don’t mix him up with Wolfe, Britain’s victor at Quebec."
+    },
+    {
+      "num": 15,
+      "slug": "thayendanegea_joseph_brant",
+      "name": "Thayendanegea (Joseph Brant)",
+      "role": "Mohawk Leader & Diplomat",
+      "dates": "War 1775–1783+",
+      "ktNum": 3,
+      "image": "/images/british_america/portrait_joseph_brant.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Led four Haudenosaunee nations siding with Britain to protect ancestral land",
+        "Feared an independent United States would erase the 1763 Proclamation Line",
+        "Lost homelands in 1779–83 and resettled followers north into Canada"
+      ],
+      "dontMixUp": "Do not mix him up with Chief Pontiac — Brant allied with Britain during the 1775–83 War of Independence to stop land-hungry Patriots, whereas Pontiac attacked Britain’s forts in 1763.",
+      "script": "Thayendanegea, widely known as Joseph Brant, was the Mohawk diplomat and war leader who steered four Haudenosaunee nations into alliance with Britain during the Revolutionary War. Unlike earlier conflicts, Brant reasoned accurately that an independent United States would sweep away King George’s 1763 Proclamation Line and swallow Indigenous homelands immediately. With Oneida and Tuscarora nations backing Patriots, the centuries-old Iroquois Confederacy tragically fractured. Brant fought bravely along the frontier, yet Washington’s brutal 1779 Sullivan Expedition burned villages and crops, and the 1783 Peace of Paris ignored Indigenous allies completely, forcing resettlement north across Niagara into British Canada. For Paper 2 consequence essays, Brant shows who paid independence’s heaviest price. Don’t mix him up with Pontiac, who fought Britain itself in 1763."
+    },
+    {
+      "num": 16,
+      "slug": "boston_king",
+      "name": "Boston King",
+      "role": "Black Loyalist & Memoirist",
+      "dates": "Evacuated 1783",
+      "ktNum": 3,
+      "image": null,
+      "voiceKey": "female_historian",
+      "facts": [
+        "Enslaved carpenter who escaped to join Britain’s promises of wartime freedom",
+        "Recorded in the 1783 Book of Negroes sailing to Nova Scotia after Yorktown",
+        "Wrote a memoir detailing hard winter poverty and racism inside Birchtown"
+      ],
+      "dontMixUp": "Do not confuse him with Crispus Attucks — Boston King escaped slavery to join Britain’s Loyalists and reach Nova Scotia, whereas Attucks died in Boston in 1770 resisting British soldiers.",
+      "script": "Boston King, an enslaved carpenter who fled Patriot plantations to claim Britain’s promise of freedom, illuminates the harsh aftermath of 1783 for thousands of Black Loyalists. Risking recapture during the War of Independence, King worked behind British lines until peace loomed at New York. Facing bitter Patriot demands to return enslaved people, British officials logged roughly three thousand names inside the Book of Negroes, evacuating King north to Nova Scotia. Helping build Birchtown—then the largest free Black settlement outside Africa—King survived brutal winters, broken land promises, and sharp racial discrimination, later publishing a vivid memoir recording freedom’s fragile cost. For Paper 2 consequences, his journey exposes independence’s stark limits. Don’t mix him up with Crispus Attucks, killed facing British troops in 1770."
+    }
+  ]
+}

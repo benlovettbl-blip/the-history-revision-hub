@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "clips": {
+    "christopher_columbus": {
+      "hash": "929f591f818358c5",
+      "bytes": 245037,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:07:05.608Z"
+    },
+    "chief_hatuey": {
+      "hash": "f521f4c198ef5b65",
+      "bytes": 247149,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:07:06.353Z"
+    },
+    "ferdinand_magellan": {
+      "hash": "22dcb30c02f98044",
+      "bytes": 240333,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:07:07.012Z"
+    },
+    "hernan_cortes": {
+      "hash": "7143d5baaca4fca1",
+      "bytes": 254157,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:07:07.636Z"
+    },
+    "emperor_cuauhtemoc": {
+      "hash": "ce912413a52c5cf8",
+      "bytes": 242637,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:07:08.266Z"
+    },
+    "emperor_atahuallpa": {
+      "hash": "bb0b5b1a2ccea9c9",
+      "bytes": 224685,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:07:08.981Z"
+    },
+    "queen_isabella_i": {
+      "hash": "49d2428aec6eb967",
+      "bytes": 243981,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:07:30.764Z"
+    },
+    "chief_guacanagari": {
+      "hash": "64a51be3c2332204",
+      "bytes": 258477,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:07:31.403Z"
+    },
+    "vasco_nunez_de_balboa": {
+      "hash": "46325c8633e81fb3",
+      "bytes": 228333,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:07:32.123Z"
+    },
+    "malintzin_dona_marina": {
+      "hash": "862bda58805ca1a4",
+      "bytes": 238509,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:07:32.565Z"
+    },
+    "emperor_montezuma_ii": {
+      "hash": "0e3f467e4e01eb46",
+      "bytes": 269997,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:07:33.106Z"
+    },
+    "francisco_pizarro": {
+      "hash": "d56a3d891cf4c081",
+      "bytes": 256749,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:07:33.573Z"
+    },
+    "bartolome_de_las_casas": {
+      "hash": "efe3b517aacb5519",
+      "bytes": 248589,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:09:16.323Z"
+    },
+    "king_charles_i_charles_v": {
+      "hash": "4208a3fdea1060cc",
+      "bytes": 223053,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:09:16.749Z"
+    },
+    "manco_inca_yupanqui": {
+      "hash": "e0e5e50fd225d484",
+      "bytes": 254349,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:09:21.354Z"
+    },
+    "gonzalo_pizarro": {
+      "hash": "d89a89ba144964de",
+      "bytes": 240045,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:09:21.835Z"
+    }
+  }
+}

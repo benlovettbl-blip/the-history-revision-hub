@@ -1,0 +1,832 @@
+{
+  "unitId": "aqa_power_people",
+  "title": "Paper 2A: Britain: Power and the People, c1170 to the Present Day",
+  "board": "AQA 8145",
+  "setLabels": [
+    "Figures 1–8",
+    "Figures 9–16"
+  ],
+  "figures": [
+    {
+      "num": 1,
+      "slug": "king_john",
+      "name": "King John",
+      "role": "Angevin King Who Sealed Magna Carta",
+      "dates": "1199–1216",
+      "ktNum": 1,
+      "image": "/images/aqa_power_people/ki_king_john.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/aqa_power_people/king_john.mp3",
+      "durationSec": 58.25,
+      "facts": [
+        "Levied heavy scutage, arbitrary fines, and forest fees for continental wars",
+        "Defied Pope Innocent III over Stephen Langton, triggering the 1208 interdict",
+        "Sealed Magna Carta at Runnymede in June 1215 before seeking papal annulment"
+      ],
+      "dontMixUp": "Don't confuse King John (who sealed Magna Carta in 1215 and had it annulled) with his son Henry III, whose reissues made Clause 39 endure.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 8.19,
+          "text": "King John ruled England from 1199 to 1216 and unintentionally sparked the written limits on monarchy."
+        },
+        {
+          "start": 8.74,
+          "end": 16.93,
+          "text": "To fund failing wars in France, he drained the barons with heavy scutage taxes, arbitrary fines, and harsh forest levies."
+        },
+        {
+          "start": 17.51,
+          "end": 25.33,
+          "text": "His bitter quarrel with Pope Innocent the Third over Archbishop Stephen Langton brought England under a papal interdict in 1208."
+        },
+        {
+          "start": 26.09,
+          "end": 37.84,
+          "text": "Cornered by rebellious barons and Londoners, John sealed Magna Carta at Runnymede on 15 June 1215, promising lawful judgement rather than royal whim."
+        },
+        {
+          "start": 38.52,
+          "end": 48.96,
+          "text": "In an exam factors essay, John links war, the economy, and religion, yet proves an individual ruler's failure could force lasting constitutional change."
+        },
+        {
+          "start": 49.63,
+          "end": 57.96,
+          "text": "Don't mix him up with his son Henry the Third: John had Magna Carta annulled within weeks, whereas Henry's reissues made it endure."
+        }
+      ]
+    },
+    {
+      "num": 2,
+      "slug": "stephen_langton",
+      "name": "Archbishop Stephen Langton",
+      "role": "Archbishop of Canterbury & Magna Carta Mediator",
+      "dates": "c1150–1228",
+      "ktNum": 1,
+      "image": "/images/callsigns/stephen-langton.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/aqa_power_people/stephen_langton.mp3",
+      "durationSec": 57.44,
+      "facts": [
+        "Appointed by Pope Innocent III in 1207 against King John's wishes",
+        "Shared Henry I's 1100 Coronation Charter to steer barons toward written law",
+        "Helped broker Magna Carta Clauses 39–40 protecting Church freedom and fair trial"
+      ],
+      "dontMixUp": "Unlike angry feudal barons seeking narrow tax revenge, Langton used religion and legal precedent to frame universal rules binding the king.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 6.97,
+          "text": "Archbishop Stephen Langton served as head of the English Church during the Magna Carta crisis of 1215."
+        },
+        {
+          "start": 7.27,
+          "end": 16.01,
+          "text": "Appointed by Pope Innocent the Third in 1207 against King John's wishes, Langton stayed in exile until John submitted in 1213."
+        },
+        {
+          "start": 16.43,
+          "end": 29.16,
+          "text": "Once home, he did something decisive: he reminded rebellious barons of Henry the First's 1100 Coronation Charter, turning a selfish tax feud into a principled demand for lawful government."
+        },
+        {
+          "start": 29.76,
+          "end": 39.49,
+          "text": "At Runnymede in 1215, Langton helped shape the settlement safeguarding Church freedom and guaranteeing fair trial under Clauses 39 and 40."
+        },
+        {
+          "start": 40.05,
+          "end": 49.61,
+          "text": "For significance and factor questions, he proves religion and ideas acted as creative architects of English rights, not just royal rivals."
+        },
+        {
+          "start": 50.05,
+          "end": 57.15,
+          "text": "Don't confuse him with rebel barons: they sought revenge and lower taxes, while Langton wrote law binding the Crown."
+        }
+      ]
+    },
+    {
+      "num": 3,
+      "slug": "simon_de_montfort",
+      "name": "Simon de Montfort",
+      "role": "Earl of Leicester & Summoner of 1265 Parliament",
+      "dates": "c1208–1265",
+      "ktNum": 1,
+      "image": "/images/aqa_power_people/ki_simon_de_montfort.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/aqa_power_people/simon_de_montfort.mp3",
+      "durationSec": 59.6,
+      "facts": [
+        "Forced Henry III to accept the 1258 Provisions of Oxford council reforms",
+        "Captured Henry III at the Battle of Lewes in May 1264",
+        "Summoned elected knights and town burgesses to the 1265 Parliament"
+      ],
+      "dontMixUp": "Don't mix up Montfort's temporary 1265 Parliament with Edward I's permanent 1295 Model Parliament—Montfort called townsmen chiefly to shore up rebel support.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 8.65,
+          "text": "Simon de Montfort, Earl of Leicester, led the baronial challenge to King Henry the Third between 1258 and 1265."
+        },
+        {
+          "start": 9.17,
+          "end": 21.46,
+          "text": "Furious at Henry's costly foreign wars and favouritism, Montfort helped impose the 1258 Provisions of Oxford, forcing the king to share power with an elected baronial council."
+        },
+        {
+          "start": 22.02,
+          "end": 28.01,
+          "text": "When civil war erupted, Montfort captured Henry at the Battle of Lewes in May 1264."
+        },
+        {
+          "start": 28.58,
+          "end": 39.93,
+          "text": "Short of elite allies, he summoned two knights from each shire and two burgesses from each borough to his January 1265 Parliament before dying at Evesham that August."
+        },
+        {
+          "start": 40.52,
+          "end": 51.12,
+          "text": "In significance and similarity essays, Montfort marks a turning point because ordinary town wealth entered national politics alongside the nobility."
+        },
+        {
+          "start": 51.6,
+          "end": 58.99,
+          "text": "Don't mix up his emergency 1265 assembly with Edward the First's permanent 1295 Model Parliament."
+        }
+      ]
+    },
+    {
+      "num": 4,
+      "slug": "wat_tyler",
+      "name": "Wat Tyler",
+      "role": "Kentish Commander of the 1381 Peasants' Revolt",
+      "dates": "d. 1381",
+      "ktNum": 1,
+      "image": null,
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/aqa_power_people/wat_tyler.mp3",
+      "durationSec": 52.69,
+      "facts": [
+        "Led Kentish rebels into London against Poll Taxes and wage freezes in June 1381",
+        "Directed disciplined attacks on the Savoy Palace and royal tax records",
+        "Confronted Richard II at Smithfield demanding free labour before being killed"
+      ],
+      "dontMixUp": "Don't confuse Wat Tyler (the tactical rebel commander killed at Smithfield) with John Ball, the radical priest who supplied the revolt's equality slogan.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 5.39,
+          "text": "Wat Tyler commanded the Kentish rebels during the Peasants' Revolt of June 1381."
+        },
+        {
+          "start": 6.06,
+          "end": 18.18,
+          "text": "Triggered by the third Poll Tax, the Statute of Labourers wage freeze, and resentment after the Black Death, Tyler marched craftsmen, veterans, and villagers from Canterbury and Blackheath straight into London."
+        },
+        {
+          "start": 19,
+          "end": 26.47,
+          "text": "Under his discipline, rebels avoided wild looting and instead targeted the Savoy Palace and burned feudal tax rolls."
+        },
+        {
+          "start": 27.19,
+          "end": 37.55,
+          "text": "At Smithfield on 15 June, Tyler faced the young King Richard the Second face to face, demanding an end to serfdom and Church wealth before London's mayor struck him down."
+        },
+        {
+          "start": 38.25,
+          "end": 46.8,
+          "text": "For comparison and significance answers, Tyler proves ordinary subjects could organise political resistance inside the capital, even after defeat."
+        },
+        {
+          "start": 47.14,
+          "end": 52.42,
+          "text": "Don't mix him up with John Ball: Ball preached equality, while Tyler commanded the march."
+        }
+      ]
+    },
+    {
+      "num": 5,
+      "slug": "robert_aske",
+      "name": "Robert Aske",
+      "role": "Yorkshire Lawyer & Pilgrimage of Grace Leader",
+      "dates": "1500–1537",
+      "ktNum": 2,
+      "image": null,
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/aqa_power_people/robert_aske.mp3",
+      "durationSec": 59.87,
+      "facts": [
+        "Led 30,000–40,000 Northern rebels under the Five Wounds banner in 1536",
+        "Demanded restored monasteries, sacked advisers, and protection from Tudor taxes",
+        "Trusted Henry VIII's Doncaster pardon before being hanged in chains at York"
+      ],
+      "dontMixUp": "Unlike Wat Tyler's violent London showdown or the barons' victory at Runnymede, Aske kept disciplined peaceful talks and lost everything by trusting royal promises.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 8.14,
+          "text": "Robert Aske, a Yorkshire lawyer, led the Pilgrimage of Grace against Henry the Eighth between 1536 and 1537."
+        },
+        {
+          "start": 8.56,
+          "end": 18.5,
+          "text": "As the king dissolved northern monasteries and tightened tax demands, Aske rallied thirty to forty thousand rebels beneath the Five Wounds of Christ banner."
+        },
+        {
+          "start": 19.22,
+          "end": 29.2,
+          "text": "Remarkably disciplined, he banned looting, swore oaths to defend both Church and Crown, and demanded the dismissal of minister Thomas Cromwell rather than the king's overthrow."
+        },
+        {
+          "start": 30.06,
+          "end": 36.78,
+          "text": "In December 1536, Aske trusted Henry's Doncaster truce and promised pardon, sending his army home."
+        },
+        {
+          "start": 37.67,
+          "end": 44.27,
+          "text": "Months later, Henry exploited fresh northern unrest to arrest Aske and hang him in chains at York."
+        },
+        {
+          "start": 44.8,
+          "end": 51.9,
+          "text": "In AQA comparison essays, Aske shows Tudor centralisation crushing peaceful regional protest."
+        },
+        {
+          "start": 52.47,
+          "end": 59.56,
+          "text": "Don't mix him up with Wat Tyler: Tyler confronted London violently, whereas Aske trusted royal negotiation."
+        }
+      ]
+    },
+    {
+      "num": 6,
+      "slug": "king_charles_i",
+      "name": "King Charles I",
+      "role": "Stuart Monarch Tried & Executed for Treason",
+      "dates": "1625–1649",
+      "ktNum": 2,
+      "image": "/images/aqa_power_people/ki_charles_i.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/aqa_power_people/king_charles_i.mp3",
+      "durationSec": 59.32,
+      "facts": [
+        "Ruled without Parliament for Eleven Years' Tyranny (1629–1640) via Ship Money",
+        "Clashed with MPs over religious reforms and marched into the Commons in 1642",
+        "Tried and executed in January 1649 as a tyrant, traitor, and public enemy"
+      ],
+      "dontMixUp": "Don't confuse Charles I (executed for defending Divine Right absolutism) with King John, who yielded to barons in 1215 and kept his crown.",
+      "timings": [
+        {
+          "start": 0.25,
+          "end": 6.85,
+          "text": "King Charles the First ruled England from 1625 until his execution in January 1649."
+        },
+        {
+          "start": 7.11,
+          "end": 22.74,
+          "text": "Convinced he answered only to God through the Divine Right of Kings, Charles governed without Parliament for eleven years from 1629, raising Ship Money taxes and backing Archbishop Laud's controversial church reforms."
+        },
+        {
+          "start": 23.05,
+          "end": 34.84,
+          "text": "Defeat against Scotland forced him to recall Parliament in 1640, and his failed attempt to arrest five MPs in January 1642 ignited the English Civil War."
+        },
+        {
+          "start": 35.26,
+          "end": 45.09,
+          "text": "After losing to Parliament's New Model Army, Charles refused to recognise the court trying him and was beheaded in Whitehall on 30 January 1649."
+        },
+        {
+          "start": 45.41,
+          "end": 51.66,
+          "text": "In change-over-time essays, his trial permanently shattered absolute monarchy in England."
+        },
+        {
+          "start": 51.97,
+          "end": 59,
+          "text": "Don't mix him up with King John: John sealed Magna Carta to survive, whereas Charles died defending Divine Right."
+        }
+      ]
+    },
+    {
+      "num": 7,
+      "slug": "oliver_cromwell",
+      "name": "Oliver Cromwell",
+      "role": "New Model Army Commander & Lord Protector",
+      "dates": "1599–1658",
+      "ktNum": 2,
+      "image": "/images/aqa_power_people/ki_oliver_cromwell.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/aqa_power_people/oliver_cromwell.mp3",
+      "durationSec": 59.32,
+      "facts": [
+        "Forged Parliament's New Model Army into a victorious force at Naseby (1645)",
+        "Signed Charles I's death warrant (1649) yet crushed Leveller soldiers at Burford",
+        "Dismissed Parliament in 1653 and ruled as military Lord Protector via Major-Generals"
+      ],
+      "dontMixUp": "Don't mix up Cromwell with radical Leveller John Lilburne—Cromwell fought the king for parliamentary power, then silenced working soldiers demanding equal votes.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 10.85,
+          "text": "Oliver Cromwell rose from Puritan MP to commander of Parliament's New Model Army and Lord Protector of the Commonwealth from 1653 to 1658."
+        },
+        {
+          "start": 11.33,
+          "end": 21.53,
+          "text": "His disciplined cavalry helped crush royalist forces at Naseby in 1645, and in January 1649 he signed King Charles the First's death warrant."
+        },
+        {
+          "start": 22.15,
+          "end": 25.06,
+          "text": "Yet victory exposed his sharp limits."
+        },
+        {
+          "start": 25.56,
+          "end": 32.79,
+          "text": "When radical Leveller soldiers demanded wider manhood votes, Cromwell crushed their mutiny at Burford that spring."
+        },
+        {
+          "start": 33.39,
+          "end": 43.05,
+          "text": "In 1653 he forcibly dismissed the Rump Parliament and governed Britain through regional Major-Generals, enforcing strict Puritan moral laws."
+        },
+        {
+          "start": 43.55,
+          "end": 51.42,
+          "text": "For significance and factor questions, Cromwell proves removing a monarch does not automatically deliver democracy or freedom."
+        },
+        {
+          "start": 51.87,
+          "end": 59.04,
+          "text": "Don't confuse him with John Lilburne: Cromwell defeated absolutism in battle, yet became an authoritarian ruler himself."
+        }
+      ]
+    },
+    {
+      "num": 8,
+      "slug": "john_lilburne",
+      "name": "John Lilburne",
+      "role": "Leveller Writer & Putney Democratic Theorist",
+      "dates": "c1614–1657",
+      "ktNum": 2,
+      "image": "/images/aqa_power_people/ki_john_lilburne.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/aqa_power_people/john_lilburne.mp3",
+      "durationSec": 56.98,
+      "facts": [
+        "Defied Star Chamber censorship in 1637 despite public whipping and pillory",
+        "Co-wrote the Leveller Agreement of the People (1647–49) demanding equal votes",
+        "Championed freeborn rights at Putney before Cromwell imprisoned him in the Tower"
+      ],
+      "dontMixUp": "Unlike Oliver Cromwell, who protected propertied order under military rule, Lilburne demanded written constitutions and annual Parliaments for ordinary men.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 6.8,
+          "text": "John Lilburne, known as Freeborn John, was the fiery voice of the Levellers during the English Civil War."
+        },
+        {
+          "start": 7.05,
+          "end": 17.24,
+          "text": "Whipped and pilloried in 1637 for challenging Star Chamber censorship, he later fought for Parliament before turning his printing press against Cromwell's generals."
+        },
+        {
+          "start": 17.64,
+          "end": 31.17,
+          "text": "Lilburne helped draft the Agreement of the People between 1647 and 1649, calling for annual Parliaments, religious toleration, equality before the law, and far wider manhood suffrage."
+        },
+        {
+          "start": 31.58,
+          "end": 39.99,
+          "text": "Those ideas echoed inside the 1647 Putney Debates, yet Cromwell jailed Lilburne in the Tower rather than risk social upheaval."
+        },
+        {
+          "start": 40.39,
+          "end": 48.58,
+          "text": "For AQA similarity questions, Lilburne's printed demands link straight forward to the Chartists nearly two centuries later."
+        },
+        {
+          "start": 48.89,
+          "end": 56.27,
+          "text": "Don't mix him up with Cromwell: Lilburne risked prison to expand ordinary citizenship, while Cromwell locked those radicals away."
+        }
+      ]
+    },
+    {
+      "num": 9,
+      "slug": "olaudah_equiano",
+      "name": "Olaudah Equiano",
+      "role": "Formerly Enslaved Abolitionist & Author",
+      "dates": "c1745–1797",
+      "ktNum": 3,
+      "image": "/images/aqa_power_people/ki_olaudah_equiano.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/aqa_power_people/olaudah_equiano.mp3",
+      "durationSec": 58.83,
+      "facts": [
+        "Bought his freedom in 1766 and became a prominent Son of Africa in London",
+        "Brought the 1781 Zong massacre to Granville Sharp's attention in 1783",
+        "Published his bestselling 1789 autobiography and toured Britain gathering petitions"
+      ],
+      "dontMixUp": "Don't attribute abolition to William Wilberforce alone—Equiano's eyewitness book and nationwide lectures mobilised public outrage behind the 1807 ban.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 8.6,
+          "text": "Olaudah Equiano, also known as Gustavus Vassa, stood at the heart of Britain's anti-slavery movement in the late eighteenth century."
+        },
+        {
+          "start": 9.12,
+          "end": 17.06,
+          "text": "Having survived enslavement and purchased his freedom in 1766, he settled in London as a leader of the Sons of Africa."
+        },
+        {
+          "start": 17.84,
+          "end": 26.99,
+          "text": "In 1783 he alerted legal reformer Granville Sharp to the Zong massacre, turning a horrific shipboard atrocity into a national scandal."
+        },
+        {
+          "start": 27.73,
+          "end": 41.21,
+          "text": "Six years later, his 1789 autobiography ran through nine British editions, while his nationwide speaking tours fuelled mass petitions and sugar boycotts ahead of the 1807 Slave Trade Act."
+        },
+        {
+          "start": 41.78,
+          "end": 49.87,
+          "text": "In factor essays on communication and ideas, Equiano proves print and African agency drove parliamentary reform."
+        },
+        {
+          "start": 50.41,
+          "end": 58.56,
+          "text": "Don't mix up his role with William Wilberforce's: Wilberforce argued inside Westminster, while Equiano moved the public outside."
+        }
+      ]
+    },
+    {
+      "num": 10,
+      "slug": "william_lovett",
+      "name": "William Lovett",
+      "role": "London Artisan & Author of the People's Charter",
+      "dates": "1800–1877",
+      "ktNum": 3,
+      "image": "/images/aqa_power_people/ki_william_lovett.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/aqa_power_people/william_lovett.mp3",
+      "durationSec": 61.99,
+      "facts": [
+        "Co-founded the London Working Men's Association in 1836 after the 1832 Act",
+        "Drafted the Six Points of the 1838 People's Charter including secret ballots",
+        "Led peaceful Moral Force Chartism via schools, libraries, and mass petitions"
+      ],
+      "dontMixUp": "Don't confuse William Lovett (peaceful Moral Force drafter of the Charter) with Feargus O'Connor, the fiery Physical Force rival who led mass rallies and threats.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 9.63,
+          "text": "William Lovett, a self-taught Cornish cabinetmaker, co-founded Chartism after working men were excluded from the 1832 Great Reform Act."
+        },
+        {
+          "start": 10.16,
+          "end": 29.84,
+          "text": "In 1836 he helped establish the London Working Men's Association, and in 1838 he drafted the People's Charter with its Six Points: universal manhood suffrage, secret ballots, paid MPs, no property qualification, equal constituencies, and annual Parliaments."
+        },
+        {
+          "start": 30.65,
+          "end": 44.54,
+          "text": "Arrested after the 1839 Birmingham Bull Ring riots, Lovett spent a year in Warwick Gaol yet stayed committed to peaceful Moral Force tactics—winning votes through education, sobriety, and petitions."
+        },
+        {
+          "start": 45.28,
+          "end": 52.24,
+          "text": "In long-term significance answers, five of his six Charter points eventually became cornerstones of British democracy."
+        },
+        {
+          "start": 52.71,
+          "end": 61.72,
+          "text": "Don't mix him up with Feargus O'Connor: O'Connor mobilised fiery Physical Force rallies, whereas Lovett built peaceful Moral Force reform."
+        }
+      ]
+    },
+    {
+      "num": 11,
+      "slug": "richard_cobden",
+      "name": "Richard Cobden",
+      "role": "Co-Founder of the Anti-Corn Law League",
+      "dates": "1804–1865",
+      "ktNum": 3,
+      "image": "/images/aqa_power_people/ki_richard_cobden.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/aqa_power_people/richard_cobden.mp3",
+      "durationSec": 63.15,
+      "facts": [
+        "Co-founded the Anti-Corn Law League in Manchester in 1839 to cut bread prices",
+        "Used the 1840 Penny Post, Free Trade Halls, and railways to lobby voters",
+        "Entered Parliament in 1841 and helped win the 1846 repeal of the Corn Laws"
+      ],
+      "dontMixUp": "Unlike working-class Chartist William Lovett, whose petitions failed in 1839–48, Cobden enjoyed wealthy business funds, MPs inside Westminster, and the 1845 famine crisis.",
+      "timings": [
+        {
+          "start": 0.23,
+          "end": 13.15,
+          "text": "Richard Cobden, a Manchester manufacturer and MP, co-founded the Anti-Corn Law League in 1839 to abolish tariffs that kept bread expensive and protected wealthy landowners."
+        },
+        {
+          "start": 13.7,
+          "end": 26.6,
+          "text": "Alongside John Bright, Cobden pioneered modern pressure-group campaigning, combining the new 1840 Penny Post, railway lecture tours, huge Free Trade Halls, and millions of cheap pamphlets."
+        },
+        {
+          "start": 27.14,
+          "end": 33.7,
+          "text": "Elected to Parliament in 1841, he carried middle-class business pressure straight onto the floor of Westminster."
+        },
+        {
+          "start": 34.15,
+          "end": 44.35,
+          "text": "When the devastating 1845 Irish Potato Famine struck, Conservative Prime Minister Robert Peel gave way and repealed the Corn Laws in 1846."
+        },
+        {
+          "start": 44.77,
+          "end": 55.4,
+          "text": "In AQA factor and comparison essays, Cobden illustrates how money, communication, and economic crisis brought faster success than working-class protest."
+        },
+        {
+          "start": 55.75,
+          "end": 62.81,
+          "text": "Don't confuse him with William Lovett: Lovett fought unsuccessfully for democracy, while Cobden won free trade."
+        }
+      ]
+    },
+    {
+      "num": 12,
+      "slug": "sarah_chapman",
+      "name": "Sarah Chapman",
+      "role": "Co-Leader of the 1888 Matchgirls' Strike",
+      "dates": "1862–1945",
+      "ktNum": 3,
+      "image": "/images/aqa_power_people/ki_sarah_chapman.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/aqa_power_people/sarah_chapman.mp3",
+      "durationSec": 56.42,
+      "facts": [
+        "Worked amid toxic white phosphorus causing phossy jaw at Bryant and May",
+        "Co-led 1,400 young East End women out on strike in July 1888 without funds",
+        "Helped win abolition of unfair fines, reinstatements, and separate meal rooms"
+      ],
+      "dontMixUp": "Don't credit journalist Annie Besant alone for 1888—Sarah Chapman chaired the workers' own strike committee, launching New Unionism a year before Ben Tillett's dockers.",
+      "timings": [
+        {
+          "start": 0.26,
+          "end": 8.48,
+          "text": "Sarah Chapman was a young East London matchmaker who helped ignite Britain's New Unionism wave in July 1888."
+        },
+        {
+          "start": 9.06,
+          "end": 18.38,
+          "text": "At Bryant and May's Bow factory, poorly paid teenage girls faced fines for tiny mistakes and suffered phossy jaw from toxic white phosphorus."
+        },
+        {
+          "start": 18.86,
+          "end": 28.93,
+          "text": "When management sacked workers who spoke to journalist Annie Besant, Chapman chaired the strike committee and led around 1,400 women out without a single penny in strike funds."
+        },
+        {
+          "start": 29.59,
+          "end": 40.17,
+          "text": "Public donations and press exposure forced the company to back down within two weeks, cancelling unfair fines, reinstating sacked staff, and opening separate meal rooms."
+        },
+        {
+          "start": 40.78,
+          "end": 48.07,
+          "text": "For change-and-continuity essays, Chapman proves unskilled women could organise and defeat powerful employers."
+        },
+        {
+          "start": 48.52,
+          "end": 56.08,
+          "text": "Don't mix up her leadership with Annie Besant's publicity—or confuse her 1888 victory with Ben Tillett's 1889 Dockers' Strike."
+        }
+      ]
+    },
+    {
+      "num": 13,
+      "slug": "sylvia_pankhurst",
+      "name": "Sylvia Pankhurst",
+      "role": "Suffragette & East London Federation Founder",
+      "dates": "1882–1960",
+      "ktNum": 4,
+      "image": "/images/aqa_power_people/ki_sylvia_pankhurst.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/aqa_power_people/sylvia_pankhurst.mp3",
+      "durationSec": 62.75,
+      "facts": [
+        "Designed WSPU banners and endured arrests and force-feeding during hunger strikes",
+        "Split with Emmeline and Christabel in 1914 to form the East London Federation",
+        "Campaigned for universal adult suffrage and opened Bow wartime clinics and nurseries"
+      ],
+      "dontMixUp": "Don't treat the Pankhursts as one identical voice—Sylvia championed working-class women and universal votes, breaking sharply from Christabel's wartime halt and property-based demands.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 7.59,
+          "text": "Sylvia Pankhurst bridged militant women's suffrage and working-class socialism during the early twentieth century."
+        },
+        {
+          "start": 8.09,
+          "end": 19.09,
+          "text": "Initially designing purple, white, and green banners for the Women's Social and Political Union, she endured repeated imprisonment and brutal force-feeding during hunger strikes."
+        },
+        {
+          "start": 19.57,
+          "end": 30.49,
+          "text": "Yet by 1914 she broke sharply with her mother Emmeline and sister Christabel, founding the East London Federation of Suffragettes alongside dockers' wives in Bow."
+        },
+        {
+          "start": 31.1,
+          "end": 45.91,
+          "text": "During the First World War, while mainstream WSPU leaders halted campaigning to back the war, Sylvia opposed conscription, opened cost-price restaurants and nurseries, and demanded votes for every adult regardless of wealth."
+        },
+        {
+          "start": 46.45,
+          "end": 53.01,
+          "text": "For exam essays on women's rights, she reveals sharp class divisions inside suffrage protest."
+        },
+        {
+          "start": 53.49,
+          "end": 62.48,
+          "text": "Don't mix her up with Christabel Pankhurst: Christabel prized middle-class militancy, whereas Sylvia organised poor East End families."
+        }
+      ]
+    },
+    {
+      "num": 14,
+      "slug": "barbara_castle",
+      "name": "Barbara Castle",
+      "role": "Employment Secretary & 1970 Equal Pay Architect",
+      "dates": "1910–2002",
+      "ktNum": 4,
+      "image": "/images/aqa_power_people/ki_barbara_castle.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/aqa_power_people/barbara_castle.mp3",
+      "durationSec": 55.86,
+      "facts": [
+        "Served as Labour's Secretary of State for Employment under Harold Wilson",
+        "Invited striking Ford Dagenham sewing machinists to Whitehall in June 1968",
+        "Steered the 1970 Equal Pay Act into law, ending explicit lower female pay grades"
+      ],
+      "dontMixUp": "Don't credit Castle's 1970 Act purely to Whitehall politicians—she moved decisively only after Ford Dagenham's 187 women machinists shut down car assembly lines in 1968.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 9.2,
+          "text": "Barbara Castle, Labour MP for Blackburn and Secretary of State for Employment, steered Britain's landmark 1970 Equal Pay Act through Parliament."
+        },
+        {
+          "start": 9.5,
+          "end": 19.89,
+          "text": "Her turning point arrived in June 1968, when 187 women sewing machinists walked out of Ford's Dagenham car plant protesting lower skilled pay grades."
+        },
+        {
+          "start": 20.19,
+          "end": 31.37,
+          "text": "With production grinding to a halt across Britain, Castle invited the strikers directly to Whitehall for tea and negotiated a settlement raising their wages to 92 per cent of male rates."
+        },
+        {
+          "start": 31.78,
+          "end": 40.61,
+          "text": "Building on that momentum, she passed the Equal Pay Act of 1970, outlawing explicitly separate lower pay scales for women doing identical work."
+        },
+        {
+          "start": 41.06,
+          "end": 47.8,
+          "text": "In factor essays on government versus protest, Castle shows legislation followed grassroots economic disruption."
+        },
+        {
+          "start": 48.1,
+          "end": 55.6,
+          "text": "Don't mix her up with Margaret Thatcher: Castle advanced workplace equality law under Labour, while Thatcher later broke union power."
+        }
+      ]
+    },
+    {
+      "num": 15,
+      "slug": "margaret_thatcher",
+      "name": "Margaret Thatcher",
+      "role": "First Female Prime Minister & Union Reformer",
+      "dates": "PM 1979–1990",
+      "ktNum": 4,
+      "image": "/images/aqa_power_people/ki_margaret_thatcher.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/aqa_power_people/margaret_thatcher.mp3",
+      "durationSec": 68.71,
+      "facts": [
+        "Became Britain's first female Prime Minister in May 1979 after the Winter of Discontent",
+        "Passed 1980, 1982, and 1984 Employment Acts curbing pickets and requiring secret ballots",
+        "Stockpiled coal to defeat Arthur Scargill's year-long 1984–85 Miners' Strike"
+      ],
+      "dontMixUp": "Don't focus solely on Thatcher breaking the 1984–85 Miners' Strike—in AQA thematic essays, note her dual significance as Britain's first female Prime Minister too.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 8.99,
+          "text": "Margaret Thatcher served as Prime Minister from 1979 to 1990, leaving a double mark across modern British power."
+        },
+        {
+          "start": 9.51,
+          "end": 22.05,
+          "text": "Winning power after the 1978 to 1979 Winter of Discontent, she broke Britain's highest political barrier as its first female Prime Minister, even while appointing few women to Cabinet."
+        },
+        {
+          "start": 22.7,
+          "end": 38.71,
+          "text": "On workers' rights, her government transformed industrial law through the 1980, 1982, and 1984 Employment Acts, banning secondary flying pickets, weakening closed shops, and mandating secret ballots before strikes."
+        },
+        {
+          "start": 39.3,
+          "end": 50.84,
+          "text": "Having stockpiled power-station coal in advance, she faced down Arthur Scargill's ballotless 1984 to 1985 Miners' Strike, permanently curbing union clout."
+        },
+        {
+          "start": 51.3,
+          "end": 58.65,
+          "text": "In change-over-time essays, Thatcher shows the state reclaiming dominance after 1970s union strength."
+        },
+        {
+          "start": 59.09,
+          "end": 68.43,
+          "text": "Don't confuse her record with Barbara Castle's: Castle strengthened statutory workplace protections, whereas Thatcher dismantled collective union power."
+        }
+      ]
+    },
+    {
+      "num": 16,
+      "slug": "olive_morris",
+      "name": "Olive Morris",
+      "role": "Brixton Black Women's Group & Housing Activist",
+      "dates": "1952–1979",
+      "ktNum": 4,
+      "image": "/images/aqa_power_people/ki_olive_morris.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/aqa_power_people/olive_morris.mp3",
+      "durationSec": 62.62,
+      "facts": [
+        "Challenged racist policing and Sus Law abuses in Brixton during the 1970s",
+        "Co-founded the Brixton Black Women's Group in 1973 and Sabarr Books",
+        "Organised Railton Road squats providing homes for homeless local families"
+      ],
+      "dontMixUp": "Don't confuse Olive Morris (who died in 1979 campaigning in Brixton before the 1981 riots) with Claudia Jones, who founded the West Indian Gazette and Notting Hill Carnival in 1958–59.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 9.19,
+          "text": "Olive Morris was a fearless Brixton activist who campaigned against racism, housing poverty, and police abuses throughout the 1970s."
+        },
+        {
+          "start": 9.56,
+          "end": 21.77,
+          "text": "Joining Britain's Black Panther Movement aged seventeen, she confronted heavy-handed enforcement of the nineteenth-century Sus Law, which disproportionately targeted young Black residents in Lambeth."
+        },
+        {
+          "start": 22.19,
+          "end": 34.27,
+          "text": "In 1973 she co-founded the Brixton Black Women's Group and helped open Sabarr Books to foster political education, while squatting empty Railton Road buildings to house homeless families."
+        },
+        {
+          "start": 34.73,
+          "end": 49.86,
+          "text": "Although she died in 1979, just two years before the April 1981 Brixton Riots and the Scarman Report, her organising exposed the exact grievances that finally forced official scrutiny of policing and deprivation."
+        },
+        {
+          "start": 50.39,
+          "end": 55.33,
+          "text": "In thematic essays, Morris unites women's equality and minority rights."
+        },
+        {
+          "start": 55.65,
+          "end": 62.34,
+          "text": "Don't mix her up with Claudia Jones: Jones built 1950s Carnival and print solidarity in Notting Hill."
+        }
+      ]
+    }
+  ]
+}

@@ -150,6 +150,12 @@ const MASTERPIECE_TOUR_IDS = {
   kings_bench_court_1460: 'masterpiece_kings_bench_court_1460',
   visored_bascinet_1425: 'masterpiece_visored_bascinet_1425',
   wooden_rocking_horse_1937: 'masterpiece_wooden_rocking_horse_1937',
+  holbein_steelyard_merchant_1532: 'masterpiece_holbein_steelyard_merchant_1532',
+  kracowski_family_portrait_1935: 'masterpiece_kracowski_family_portrait_1935',
+  victorian_board_school_class: 'masterpiece_victorian_board_school_class',
+  ordnance_survey_victorian_map: 'masterpiece_ordnance_survey_victorian_map',
+  victorian_census_schedule: 'masterpiece_victorian_census_schedule',
+  turner_trafalgar_1822: 'masterpiece_turner_trafalgar_1822',
 };
 
 // Razor-sharp 1-line teen intrigue hooks + Key Stage mapping (zero museum-placard bloat)
@@ -601,6 +607,36 @@ const GALLERY_CURATION_META = {
     stage: 'KS2',
     kind: 'artefact',
     hook: 'Carved pine, leather saddle, and swinging iron brackets — playtime long before batteries existed.',
+  },
+  holbein_steelyard_merchant_1532: {
+    stage: 'KS3',
+    kind: 'painting',
+    hook: 'A German merchant in Tudor London slicing open shipping news beside gold coins and a brass seal.',
+  },
+  kracowski_family_portrait_1935: {
+    stage: 'KS3',
+    kind: 'photography',
+    hook: 'Nine ordinary lives in a late-summer garden — four years to the day before invasion changed everything.',
+  },
+  victorian_board_school_class: {
+    stage: 'KS2',
+    kind: 'photography',
+    hook: 'Zero smiles in four rows — not miserable children, just slow old cameras freezing still.',
+  },
+  ordnance_survey_victorian_map: {
+    stage: 'KS2',
+    kind: 'artefact',
+    hook: 'Striped roofs hide a Theatre Royal, a Fire Station — and an ancient Roman temple underneath.',
+  },
+  victorian_census_schedule: {
+    stage: 'KS3',
+    kind: 'artefact',
+    hook: 'Dip-pen ink preserves a sixteen-year-old Swindon servant living under one Chelsea roof.',
+  },
+  turner_trafalgar_1822: {
+    stage: 'KS3',
+    kind: 'painting',
+    hook: 'Golden victory sails soar above while torn flags and clinging sailors haunt the dark sea below.',
   },
 };
 
@@ -5349,6 +5385,11 @@ const HOMEPAGE_SPOTLIGHT_POOL_KS2 = [
   'kings_bench_court_1460',
   'visored_bascinet_1425',
   'wooden_rocking_horse_1937',
+  'holbein_steelyard_merchant_1532',
+  'victorian_board_school_class',
+  'ordnance_survey_victorian_map',
+  'victorian_census_schedule',
+  'turner_trafalgar_1822',
   'cnut_emma_liber_vitae_1031',
   'luttrell_feast_1335',
   'van_eyck_arnolfini',

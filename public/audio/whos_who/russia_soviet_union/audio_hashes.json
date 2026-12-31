@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "clips": {
+    "tsar_nicholas_ii": {
+      "hash": "d1f2647dfc6e86cb",
+      "bytes": 249549,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:06:46.496Z"
+    },
+    "alexander_kerensky": {
+      "hash": "56f0f7338bd0bf67",
+      "bytes": 241197,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:06:47.166Z"
+    },
+    "vladimir_lenin": {
+      "hash": "4858c6985c241eb3",
+      "bytes": 240045,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:06:47.792Z"
+    },
+    "felix_dzerzhinsky": {
+      "hash": "6ecf46823a76e4c5",
+      "bytes": 252525,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:06:48.427Z"
+    },
+    "joseph_stalin": {
+      "hash": "74c7344b0ae3186e",
+      "bytes": 241581,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:06:49.076Z"
+    },
+    "sergei_kirov": {
+      "hash": "f79f7022dcaecf85",
+      "bytes": 250893,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:06:49.851Z"
+    },
+    "varlam_shalamov": {
+      "hash": "f0c43b54f47b5973",
+      "bytes": 261837,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:06:50.864Z"
+    },
+    "anna_akhmatova": {
+      "hash": "5726ad7eea98746b",
+      "bytes": 241197,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:06:58.829Z"
+    },
+    "grigory_rasputin": {
+      "hash": "4088101a356a81e1",
+      "bytes": 240525,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:07:19.189Z"
+    },
+    "lavr_kornilov": {
+      "hash": "9fb121af5c51eba7",
+      "bytes": 246285,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:07:19.848Z"
+    },
+    "leon_trotsky": {
+      "hash": "9b2cce83e5c50ea9",
+      "bytes": 253965,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:07:20.588Z"
+    },
+    "aleksandra_kollontai": {
+      "hash": "743a1a3f7e9e677c",
+      "bytes": 234189,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:07:21.249Z"
+    },
+    "nikolai_bukharin": {
+      "hash": "d58946e9580aeb2e",
+      "bytes": 238413,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:07:21.839Z"
+    },
+    "nikolai_yezhov": {
+      "hash": "607587153ed23e60",
+      "bytes": 267693,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:07:22.574Z"
+    },
+    "alexei_stakhanov": {
+      "hash": "64c12374b7994ca8",
+      "bytes": 240909,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:07:23.300Z"
+    },
+    "pasha_angelina": {
+      "hash": "4d011b21ff934129",
+      "bytes": 260397,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:07:24.697Z"
+    }
+  }
+}

@@ -1,0 +1,283 @@
+{
+  "unitId": "weimar_nazi_germany",
+  "title": "Paper 3: Weimar and Nazi Germany, 1918–39",
+  "board": "Edexcel 1HI0",
+  "setLabels": [
+    "Figures 1–8",
+    "Figures 9–16"
+  ],
+  "figures": [
+    {
+      "num": 1,
+      "slug": "friedrich_ebert",
+      "name": "Friedrich Ebert",
+      "role": "First Weimar President",
+      "dates": "Pres. 1919–25",
+      "ktNum": 1,
+      "image": "/images/weimar_individuals/friedrich_ebert.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Signed 1918 Armistice & Weimar laws",
+        "Made secret Ebert–Groener army pact",
+        "Crushed Spartacists & halted Kapp Putsch"
+      ],
+      "dontMixUp": "Do not confuse Friedrich Ebert, the moderate SPD first President who defended democracy, with Paul von Hindenburg, the conservative WWI general who succeeded him in 1925.",
+      "script": "Friedrich Ebert led the moderate Social Democratic Party and became the Weimar Republic’s first President from 1919 until his death in 1925. Taking charge during Germany’s chaotic collapse in November 1918, he backed the Armistice, struck the secret Ebert–Groener Pact keeping the old army loyal against communists, and oversaw the progressive 1919 Weimar Constitution. He survived the Spartacist Uprising using Freikorps fighters and defeated the 1920 Kapp Putsch by calling Berlin workers out on general strike. Judged carefully, Ebert rescued democracy from early civil war, yet relying on anti-democratic army chiefs weakened republican foundations and left him smeared unfairly as a November Criminal. Do not confuse socialist President Ebert with his conservative successor Paul von Hindenburg."
+    },
+    {
+      "num": 2,
+      "slug": "rosa_luxemburg",
+      "name": "Rosa Luxemburg",
+      "role": "Spartacist Leader",
+      "dates": "1871–1919",
+      "ktNum": 1,
+      "image": "/images/weimar_individuals/rosa_luxemburg.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Co-led far-left Spartacist League",
+        "Launched Jan 1919 Berlin uprising",
+        "Murdered in custody by Freikorps"
+      ],
+      "dontMixUp": "Do not confuse Rosa Luxemburg, the communist leader crushed in the 1919 Spartacist Uprising, with Wolfgang Kapp, the right-wing nationalist who launched the 1920 putsch.",
+      "script": "Rosa Luxemburg, living from 1871 to 1919, was the fearless Polish-born co-leader of Germany’s extreme left-wing Spartacist League alongside Karl Liebknecht. Deeply dissatisfied with Friedrich Ebert’s moderate parliamentary republic, she demanded a sweeping workers’ revolution inspired by Russia’s Bolsheviks. In January 1919, Spartacist supporters seized Berlin newspaper offices and rail stations, sparking chaotic street fighting until Ebert deployed right-wing Freikorps ex-soldiers to crush the rising and murder both leaders in custody. Her killing holds huge causal weight for examiners: it permanently poisoned relations between Social Democrats and Communists, fatally splitting Germany’s left wing against Hitler fourteen years later. Do not confuse far-left rebel Rosa Luxemburg with right-wing coup leader Wolfgang Kapp."
+    },
+    {
+      "num": 3,
+      "slug": "gustav_stresemann",
+      "name": "Gustav Stresemann",
+      "role": "Chancellor & Foreign Minister",
+      "dates": "1923–1929",
+      "ktNum": 1,
+      "image": "/images/weimar_individuals/gustav_stresemann.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Launched Rentenmark to end hyperinflation",
+        "Negotiated 1924 Dawes & 1929 Young plans",
+        "Signed Locarno & joined League (1926)"
+      ],
+      "dontMixUp": "Do not confuse Gustav Stresemann, architect of Weimar’s 1924–29 recovery, with Heinrich Brüning, the Depression-era ‘Hunger Chancellor’ who ruled by Article 48 cuts.",
+      "script": "Gustav Stresemann became Chancellor in August 1923 and served as Foreign Minister until his death in October 1929, steering Weimar’s fragile recovery. Halting Ruhr passive resistance, he introduced the Rentenmark in November 1923 to crush hyperinflation and stabilise prices overnight. Through his realistic policy of fulfilment, he negotiated the 1924 Dawes Plan and 1929 Young Plan easing reparations, signed the 1925 Locarno Pact, and brought Germany into the League of Nations in 1926. Yet evaluate limits sharply: stability depended dangerously on short-term American loans, so Stresemann himself warned Germany was dancing on a volcano just before Wall Street crashed. Do not confuse recovery statesman Stresemann with austerity Chancellor Heinrich Brüning."
+    },
+    {
+      "num": 4,
+      "slug": "marlene_dietrich",
+      "name": "Marlene Dietrich",
+      "role": "Actor & Cultural Icon",
+      "dates": "1901–1992",
+      "ktNum": 1,
+      "image": "/images/weimar_individuals/marlene_dietrich.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Starred in The Blue Angel (April 1930)",
+        "Symbolised Weimar’s ‘New Woman’ freedom",
+        "Backed freedom & opposed Nazi rule"
+      ],
+      "dontMixUp": "Do not confuse Marlene Dietrich, symbol of independent Weimar culture and cinema, with Gertrud Scholtz-Klink, the Nazi leader pushing motherhood and domestic obedience.",
+      "script": "Marlene Dietrich, celebrated German actor living from 1901 to 1992, captured both the glamour and fierce backlash of Weimar’s cultural golden years. Bursting to international fame in the groundbreaking sound film The Blue Angel in April 1930, she embodied the independent ‘New Woman’: wearing sharp suits, smoking in public, and rejecting stiff pre-war gender rules. Alongside bold Bauhaus architecture and cabaret nightlife, her image signalled liberated modern Berlin—yet simultaneously enraged rural conservatives, church leaders, and early Nazis who denounced Weimar cities as immoral decay. Remember that cultural split when judging recovery: artistic brilliance thrived alongside deep resentment. Do not confuse liberated film star Marlene Dietrich with Nazi Women’s Leader Gertrud Scholtz-Klink."
+    },
+    {
+      "num": 5,
+      "slug": "adolf_hitler",
+      "name": "Adolf Hitler",
+      "role": "Nazi Party Leader & Führer",
+      "dates": "1889–1945",
+      "ktNum": 2,
+      "image": "/images/weimar_individuals/adolf_hitler.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Co-wrote 25-Point Programme & led NSDAP",
+        "Shifted to legal ballot path post-1923",
+        "Named Chancellor 30 January 1933"
+      ],
+      "dontMixUp": "Do not confuse Hitler’s failed 1923 violent Munich Putsch with his legal appointment as Chancellor in January 1933 following conservative backstairs deals.",
+      "script": "Adolf Hitler transformed a tiny Munich fringe group into Germany’s ruling dictatorship between 1919 and 1934. Taking over the German Workers’ Party through ferocious speeches, he co-authored the Twenty-Five Point Programme and built the swastika-branded Nazi Party with SA street muscle. After the 1923 Munich Putsch collapsed, Hitler pivoted from violent coups to winning legal votes, exploiting Great Depression misery, middle-class fears of communism, and conservative miscalculations to become Chancellor on 30 January 1933. Within eighteen months, combining terror with emergency laws, he fused Chancellor and President into absolute Führer. For strong judgement essays, balance Hitler’s ruthless leadership against the wider crises that opened his door. Do not confuse his 1923 failure with his 1933 legal rise."
+    },
+    {
+      "num": 6,
+      "slug": "ernst_rohm",
+      "name": "Ernst Röhm",
+      "role": "Commander of the SA",
+      "dates": "1887–1934",
+      "ktNum": 2,
+      "image": "/images/weimar_individuals/ernst_r_hm.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Led 3 million SA stormtroopers by 1934",
+        "Demanded socialist ‘second revolution’",
+        "Shot in Night of the Long Knives (1934)"
+      ],
+      "dontMixUp": "Do not confuse Ernst Röhm, head of the rowdy SA purged in June 1934, with Heinrich Himmler, head of the disciplined SS who replaced and executed him.",
+      "script": "Ernst Röhm, living from 1887 to 1934, built and commanded the Sturmabteilung, the brownshirt SA stormtroopers who propelled Hitler toward power. Recruiting unemployed veterans and street fighters to smash Communist rallies, Röhm swelled the SA to roughly three million men by 1934. Yet once Hitler became Chancellor, Röhm grew dangerous: he attacked wealthy industrialists and demanded a ‘second revolution’ merging Germany’s proud 100,000-man regular army into his SA. Alarmed generals and President Hindenburg warned Hitler to rein him in. On 30 June 1934, during the Night of the Long Knives, SS squads shot Röhm dead, winning total army loyalty and catapulting Himmler’s SS supreme. Do not confuse purged SA chief Röhm with SS rival Heinrich Himmler."
+    },
+    {
+      "num": 7,
+      "slug": "heinrich_bruening",
+      "name": "Heinrich Brüning",
+      "role": "‘Hunger Chancellor’",
+      "dates": "Chan. 1930–32",
+      "ktNum": 2,
+      "image": "/images/weimar_individuals/heinrich_br_ning.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Slashed benefits & raised Depression taxes",
+        "Bypassed Reichstag using Article 48",
+        "Lost Reichstag & Hindenburg’s backing"
+      ],
+      "dontMixUp": "Do not confuse Heinrich Brüning, the austere Centre Party Chancellor ruling via Article 48 cuts, with Franz von Papen, the aristocrat who plotted Hitler into office.",
+      "script": "Heinrich Brüning, Centre Party Chancellor from March 1930 to May 1932, inadvertently helped wreck Weimar democracy while trying to save its finances. Facing six million unemployed during the Great Depression, Brüning cut civil-service wages, slashed unemployment benefits, and raised taxes to avoid hyperinflation, earning bitter hatred as the Hunger Chancellor. When furious deputies blocked his cuts, he bypassed parliament repeatedly through President Hindenburg’s Article 48 emergency decrees, normalising authoritarian rule long before Hitler took office. Judged for causation, Brüning’s harsh austerity drove desperate voters into Communist and Nazi arms, destroying faith in democratic parties before his resignation in May 1932. Do not confuse austerity Chancellor Brüning with scheming conservative Franz von Papen."
+    },
+    {
+      "num": 8,
+      "slug": "paul_von_hindenburg",
+      "name": "Paul von Hindenburg",
+      "role": "Second Weimar President",
+      "dates": "Pres. 1925–34",
+      "ktNum": 2,
+      "image": "/images/weimar_individuals/paul_von_hindenburg.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "WWI hero elected President (1925, 1932)",
+        "Overused Article 48 decrees (1930–32)",
+        "Appointed Hitler Chancellor (Jan 1933)"
+      ],
+      "dontMixUp": "Do not confuse Paul von Hindenburg, the aged President who signed decrees and appointed Hitler, with Friedrich Ebert, the pro-democracy first President who died in 1925.",
+      "script": "Field Marshal Paul von Hindenburg served as Weimar’s second President from 1925 until his death in August 1934, holding the republic’s fate in conservative hands. Though initially respecting the constitution during calm recovery years, the ageing war hero distrusted democracy and began issuing Article 48 decrees constantly after 1930. Despite scorning Hitler privately as a Bohemian corporal, Hindenburg defeated him in 1932’s presidential race before conservative advisers persuaded him that naming Hitler Chancellor on 30 January 1933 was the only way to break parliamentary deadlock. When Hindenburg died in August 1934, Hitler swiftly seized the presidency too, ending the final legal restraint on dictatorship. Do not confuse monarchist President Hindenburg with democratic predecessor Friedrich Ebert."
+    },
+    {
+      "num": 9,
+      "slug": "franz_von_papen",
+      "name": "Franz von Papen",
+      "role": "Conservative Schemer",
+      "dates": "Chan. 1932",
+      "ktNum": 2,
+      "image": "/images/weimar_individuals/franz_von_papen.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Led unelected 1932 ‘Cabinet of Barons’",
+        "Lifted SA ban, fuelling street riots",
+        "Boasted he hired Hitler as a puppet"
+      ],
+      "dontMixUp": "Do not confuse Franz von Papen, the plotting politician who became Hitler’s Vice-Chancellor, with Kurt von Schleicher, the army general he helped push aside.",
+      "script": "Franz von Papen, an aristocratic conservative politician, played the fatal miscalculation that handed Adolf Hitler the Chancellorship. Appointed by Hindenburg in May 1932 to head an unelected ‘Cabinet of Barons’, Papen lifted the ban on the SA to win Nazi goodwill, unleashing bloody summer street violence, before general Kurt von Schleicher replaced him in December. Bent on revenge, Papen met Hitler secretly at Baron Schröder’s house, convincing Hindenburg to make Hitler Chancellor with himself as Vice-Chancellor inside a cabinet containing only two other Nazis. Papen famously boasted he had hired Hitler and would squeeze him into a corner within two months—a catastrophic blunder proving elites handed Hitler power. Do not confuse civilian schemer Papen with army rival Kurt von Schleicher."
+    },
+    {
+      "num": 10,
+      "slug": "heinrich_himmler",
+      "name": "Heinrich Himmler",
+      "role": "Head of the SS & Police",
+      "dates": "1900–1945",
+      "ktNum": 3,
+      "image": "/images/weimar_individuals/heinrich_himmler.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Grew SS into elite police empire",
+        "Ran concentration camps from Dachau",
+        "Merged all German police by 1936"
+      ],
+      "dontMixUp": "Do not confuse Heinrich Himmler, overall master of the black-shirted SS and concentration camps, with Reinhard Heydrich, his deputy running the SD and Gestapo day to day.",
+      "script": "Heinrich Himmler, living from 1900 to 1945, built the ruthless terror machine safeguarding Nazi dictatorship above German law. Taking over the small Schutzstaffel in 1929, he shaped the black-shirted SS into an elite racial force loyal solely to Hitler, replacing the rowdy SA after the 1934 Night of the Long Knives. From Dachau in March 1933 onwards, Himmler’s Death’s Head squads ran the expanding concentration camp network, and by 1936 he unified every German police department, detective force, and Gestapo unit under his personal command. Judged beside propaganda, Himmler’s empire proved fear and surveillance crushed organised political dissent quickly, even though everyday loyalty also drew on jobs and slogans. Do not confuse SS supreme chief Himmler with deputy intelligence director Reinhard Heydrich."
+    },
+    {
+      "num": 11,
+      "slug": "reinhard_heydrich",
+      "name": "Reinhard Heydrich",
+      "role": "Chief of SD & Gestapo",
+      "dates": "1904–1942",
+      "ktNum": 3,
+      "image": "/images/weimar_individuals/reinhard_heydrich.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Directed SD spying & informer files",
+        "Oversaw Gestapo terror network",
+        "Told police not to halt Kristallnacht"
+      ],
+      "dontMixUp": "Do not confuse Reinhard Heydrich, Himmler’s operational deputy running the SD and Gestapo files, with Joseph Goebbels, Hitler’s Minister of Propaganda controlling media.",
+      "script": "Reinhard Heydrich, living from 1904 to 1942, served as Heinrich Himmler’s cold, efficient deputy running Nazi intelligence and secret policing. Heading the SD spy service, he assembled vast index files tracking critics inside and outside the Nazi Party. Alongside Gestapo leadership, barely 30,000 plainclothes officers relied heavily on fearful or spiteful neighbours denouncing everyday jokes or banned broadcasts. Heydrich also sharpened anti-Jewish persecution, ordering police forces not to stop mob violence during Kristallnacht in November 1938 and overseeing 30,000 Jewish men dragged into concentration camps afterwards. Examining Heydrich shows Nazi terror worked through bureaucracy and citizen informers, not simply brute stormtroopers. Do not confuse intelligence chief Heydrich with propaganda minister Joseph Goebbels."
+    },
+    {
+      "num": 12,
+      "slug": "joseph_goebbels",
+      "name": "Joseph Goebbels",
+      "role": "Minister of Propaganda",
+      "dates": "1897–1945",
+      "ktNum": 3,
+      "image": "/images/weimar_individuals/joseph_goebbels.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Ran modern 1930–32 election tours",
+        "Led 1933 Reich Chamber of Culture",
+        "Controlled press, radio, film & rallies"
+      ],
+      "dontMixUp": "Do not confuse Joseph Goebbels, who persuaded minds through propaganda and censorship, with Heinrich Himmler, who crushed resistance through SS terror and camps.",
+      "script": "Joseph Goebbels, active from 1897 to 1945, stood as the master architect behind Nazi persuasion both before and after 1933. During the Depression elections, he engineered modern targeted posters, loudspeakers, and Hitler’s aircraft tours, tailoring promises to farmers, workers, and terrified middle-class voters. As Minister of Propaganda from March 1933, he formed the seven-branch Reich Chamber of Culture, censoring newspapers, burning banned books, placing cheap Volksempfänger radios inside homes, and policing cinema newsreels. He also helped ignite the November 1938 Kristallnacht pogrom. Remember examiners reward weighing limits: propaganda shaped the young strongly, yet many adults quietly tuned into foreign broadcasts or grew cynical over endless rallies. Do not confuse propagandist Goebbels with police-state chief Heinrich Himmler."
+    },
+    {
+      "num": 13,
+      "slug": "martin_niemoller",
+      "name": "Martin Niemöller",
+      "role": "Confessing Church Pastor",
+      "dates": "1892–1984",
+      "ktNum": 3,
+      "image": "/images/weimar_individuals/martin_niem_ller.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Co-founded Confessing Church (1934)",
+        "Opposed Nazi Reich Church meddling",
+        "Jailed in camps from 1937 to 1945"
+      ],
+      "dontMixUp": "Do not confuse Martin Niemöller, the Protestant pastor who defied the Reich Church from the pulpit, with Dietrich Bonhoeffer, who later joined secret plots to overthrow Hitler.",
+      "script": "Pastor Martin Niemöller, living from 1892 to 1984, exemplified the courage and real limits of Christian resistance inside Nazi Germany. An early nationalist who initially welcomed Hitler’s promise of order, he turned fiercely defiant once Nazis hijacked Protestant faith through the Reich Church and tried erasing Jewish roots from Scripture. In 1934, Niemöller co-founded the Confessing Church, attracting roughly 6,000 clergy insisting Christ, not Hitler, ruled Christian conscience. Arrested in 1937 and held in Sachsenhausen and Dachau until 1945, he proved police terror could not silence every pulpit—yet also illustrates why opposition stayed fragmented, defending faith bravely without halting wider dictatorship. Do not confuse imprisoned preacher Niemöller with theologian Dietrich Bonhoeffer, who joined active conspiracy."
+    },
+    {
+      "num": 14,
+      "slug": "gertrud_scholtz_klink",
+      "name": "Gertrud Scholtz-Klink",
+      "role": "Reich Women’s Leader",
+      "dates": "1902–1999",
+      "ktNum": 4,
+      "image": "/images/weimar_individuals/gertrud_scholtz_klink.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Headed Nazi Women’s League",
+        "Promoted children, kitchen & church",
+        "Pushed wives out of senior jobs"
+      ],
+      "dontMixUp": "Do not confuse Gertrud Scholtz-Klink, enforcer of Nazi domestic motherhood ideals, with Marlene Dietrich, international icon of Weimar’s independent ‘New Woman’.",
+      "script": "Gertrud Scholtz-Klink, living from 1902 to 1999, served as Reich Women’s Leader overseeing Nazi efforts to reshape everyday female life. Leading the Nazi Women’s League and German Women’s Enterprise, she championed the traditional motto of children, kitchen, and church, urging women to reject make-up, dye, heels, and Weimar emancipation in favour of bearing healthy Aryan families. Courses trained millions of wives in cooking, thrifty wartime housekeeping, and infant care while regime laws pushed married women out of medicine, law, and civil-service posts. Yet judge impact carefully: rearmament labour shortages after 1937 quietly pulled women back into factories, exposing deep limits in Nazi ideology. Do not confuse Nazi domestic leader Scholtz-Klink with Weimar icon Marlene Dietrich."
+    },
+    {
+      "num": 15,
+      "slug": "judith_kerr",
+      "name": "Judith Kerr",
+      "role": "Jewish Child Refugee Witness",
+      "dates": "1923–2019",
+      "ktNum": 4,
+      "image": "/images/weimar_individuals/judith_kerr.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Fled Nazi Berlin with family (1933)",
+        "Father targeted as anti-Nazi writer",
+        "Wrote When Hitler Stole Pink Rabbit"
+      ],
+      "dontMixUp": "Do not confuse Judith Kerr, a Jewish child forced into exile in 1933, with Gertrud Scholtz-Klink, the Nazi official implementing policies inside the regime.",
+      "script": "Judith Kerr, living from 1923 to 2019, gives the human face behind statistics on Nazi persecution of Jewish families after 1933. Just as Hitler seized power, her family escaped Berlin narrowly before Gestapo officers arrived to arrest her father, an outspoken Jewish theatre critic who had attacked the Nazis. Forced to leave possessions behind, she moved across Switzerland, France, and Britain—experiences later preserved in her classic memoir-novel When Hitler Stole Pink Rabbit. Alongside wider milestones like the April 1933 shop boycott, 1935 Nuremberg Laws, and 1938 Kristallnacht, Kerr’s exile highlights that persecution began long before the war, stripping ordinary families of homes, livelihoods, and citizenship. Do not confuse refugee witness Judith Kerr with Nazi official Gertrud Scholtz-Klink."
+    },
+    {
+      "num": 16,
+      "slug": "friedrich_paul_von_groszheim",
+      "name": "Friedrich-Paul von Groszheim",
+      "role": "Paragraph 175 Survivor",
+      "dates": "1906–2006",
+      "ktNum": 4,
+      "image": "/images/weimar_individuals/friedrich_paul_von_groszheim.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Arrested under tightened Paragraph 175",
+        "Tortured by Gestapo for being gay",
+        "Forcibly sterilised to secure release"
+      ],
+      "dontMixUp": "Do not confuse Friedrich-Paul von Groszheim, persecuted as a minority victim under Paragraph 175, with Ernst Röhm, a violent Nazi SA leader killed in a political purge.",
+      "script": "Friedrich-Paul von Groszheim, living from 1906 to 2006, stands as vital eyewitness evidence of how Nazi racial hygiene targeted minorities well beyond politics. After the regime tightened criminal Paragraph 175 in 1935, police arrested roughly 50,000 gay men during the Nazi era, viewing them as threats to Germany’s birth rate. Arrested and beaten by the Gestapo in Lübeck, von Groszheim was forced to agree to sterilisation as the price of release from custody—mirroring brutal treatment also inflicted on disabled Germans, Roma, and Sinti. His survival exposes the regime’s sweeping claim to control private bodies and human identity in service of the Volksgemeinschaft. Do not confuse innocent victim von Groszheim with SA chief Ernst Röhm, killed during Hitler’s 1934 power purge."
+    }
+  ]
+}

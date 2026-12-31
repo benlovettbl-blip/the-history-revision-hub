@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "clips": {
+    "king_henry_ii": {
+      "hash": "6320df4ca08f2025",
+      "bytes": 232845,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:08:34.872Z"
+    },
+    "anne_askew": {
+      "hash": "0a4be7e94fdee818",
+      "bytes": 231789,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:08:35.359Z"
+    },
+    "matthew_hopkins": {
+      "hash": "c9bd5be5c4b2719e",
+      "bytes": 243405,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:08:35.812Z"
+    },
+    "george_loveless_tolpuddle_martyrs": {
+      "hash": "255a08d5f589cdad",
+      "bytes": 226125,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:08:36.266Z"
+    },
+    "john_howard": {
+      "hash": "6bd736523a20cb05",
+      "bytes": 232653,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:08:36.719Z"
+    },
+    "king_william_i": {
+      "hash": "4d7b98fd3696c10f",
+      "bytes": 236685,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:08:47.681Z"
+    },
+    "pope_innocent_iii": {
+      "hash": "77312019cba0c10e",
+      "bytes": 228429,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:08:48.092Z"
+    },
+    "robert_catesby_guy_fawkes": {
+      "hash": "6803b0c15fc903e1",
+      "bytes": 241197,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:08:48.518Z"
+    },
+    "richard_dick_turpin": {
+      "hash": "258aa5db8ca7af1f",
+      "bytes": 244077,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:08:48.957Z"
+    },
+    "henry_john_fielding": {
+      "hash": "0a8c3dd343ba9d38",
+      "bytes": 226605,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:08:49.396Z"
+    },
+    "sir_robert_peel": {
+      "hash": "48e508291cadd074",
+      "bytes": 228045,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:08:55.421Z"
+    },
+    "timothy_evans_derek_bentley_ruth_ellis": {
+      "hash": "2d2daea3bff8d8ca",
+      "bytes": 224973,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:08:55.855Z"
+    },
+    "sir_charles_warren_inspector_abberline": {
+      "hash": "629564a52858fb79",
+      "bytes": 250509,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:08:56.292Z"
+    },
+    "elizabeth_fry": {
+      "hash": "77ccc4d2ef9835b0",
+      "bytes": 241293,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:09:02.469Z"
+    },
+    "wwi_wwii_conscientious_objectors": {
+      "hash": "a800e2899d9b2ca7",
+      "bytes": 254829,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:09:02.962Z"
+    },
+    "professor_sir_alec_jeffreys": {
+      "hash": "4fb11199ea0ff7e5",
+      "bytes": 264333,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:09:03.540Z"
+    }
+  }
+}

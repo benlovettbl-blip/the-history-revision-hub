@@ -186,6 +186,12 @@ export const UNITS_WITH_OVERTURES = new Set([
   'ks2_crime_and_punishment',
   'ks2_victorian_britain',
   'ks2_local_history_detective',
+  'ks1_great_fire_of_london',
+  'ks1_toys_homes_seaside',
+  'ks1_castles_and_monarchs',
+  'ks1_nurses_who_changed_history',
+  'ks1_pioneers_flight_exploration',
+  'ks1_local_history_doorstep',
 ]);
 
 export const SOLEMN_ATROCITY_UNITS = new Set(['the_shoah']);

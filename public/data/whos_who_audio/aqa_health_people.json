@@ -1,0 +1,827 @@
+{
+  "unitId": "aqa_health_people",
+  "title": "Britain: Health and the People, c1000–Present",
+  "board": "AQA 8145",
+  "setLabels": [
+    "Figures 1–8",
+    "Figures 9–16"
+  ],
+  "figures": [
+    {
+      "num": 1,
+      "slug": "hippocrates",
+      "name": "Hippocrates of Kos",
+      "role": "Ancient Greek Clinical Physician",
+      "dates": "c460–c370 BC",
+      "ktNum": 1,
+      "image": "/images/aqa_health_people/ki_hippocrates.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/aqa_health_people/hippocrates.mp3",
+      "durationSec": 60.96,
+      "facts": [
+        "Rejected supernatural causes, proposing the natural Theory of the Four Humours",
+        "Pioneered daily bedside clinical observation and careful symptom recording",
+        "Created the ethical Hippocratic Oath shaping doctor conduct for centuries"
+      ],
+      "dontMixUp": "Do not confuse Hippocrates, the Greek founder of the Four Humours and bedside observation, with Galen, the later Roman physician who added the Theory of Opposites and dissected animals.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 11.47,
+          "text": "Hippocrates of Kos was an ancient Greek physician whose ideas shaped medieval British medicine long after his lifetime around 460 to 370 BC."
+        },
+        {
+          "start": 11.78,
+          "end": 22.76,
+          "text": "Rejecting myths that gods sent disease, he proposed a natural explanation: the Four Humours of blood, phlegm, yellow bile, and black bile."
+        },
+        {
+          "start": 23.47,
+          "end": 34.07,
+          "text": "Just as importantly, he established bedside clinical observation, urging doctors to record symptoms carefully every day, and introduced the ethical Hippocratic Oath."
+        },
+        {
+          "start": 34.75,
+          "end": 45.93,
+          "text": "When answering AQA questions comparing change and continuity across periods, separate Hippocrates's lasting method of clinical observation from his flawed humoral theory."
+        },
+        {
+          "start": 46.58,
+          "end": 53.07,
+          "text": "That distinction explains why both medieval universities and Renaissance doctors looked back to him for different reasons."
+        },
+        {
+          "start": 53.76,
+          "end": 60.69,
+          "text": "Do not mix him up with Claudius Galen, the later Roman doctor who expanded his humours with the Theory of Opposites."
+        }
+      ]
+    },
+    {
+      "num": 2,
+      "slug": "claudius_galen",
+      "name": "Claudius Galen of Pergamon",
+      "role": "Roman Physician & Medieval Authority",
+      "dates": "AD 129–c216",
+      "ktNum": 1,
+      "image": "/images/aqa_health_people/ki_galen.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/aqa_health_people/claudius_galen.mp3",
+      "durationSec": 58.69,
+      "facts": [
+        "Expanded the Four Humours with the Theory of Opposites and hundreds of books",
+        "Fitted Christian belief in one Creator, winning Church backing for 1,000+ years",
+        "Dissected pigs and apes, embedding jawbone, sternum and heart errors until 1543"
+      ],
+      "dontMixUp": "Do not confuse Galen, who relied on animal dissection and won Church approval for his books, with Andreas Vesalius, who overturned Galen’s anatomical errors through human dissection in 1543.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 12.29,
+          "text": "Claudius Galen of Pergamon was a Roman physician living around AD 129 to 216 whose writings dominated medieval medicine for over a thousand years."
+        },
+        {
+          "start": 12.71,
+          "end": 21.43,
+          "text": "Building on Hippocrates, he developed the Theory of Opposites, recommending hot cures for cold illnesses, and wrote hundreds of influential textbooks."
+        },
+        {
+          "start": 21.87,
+          "end": 30.16,
+          "text": "Because his belief that one Creator designed the human body matched Christian teaching, the medieval Church protected his authority fiercely."
+        },
+        {
+          "start": 30.8,
+          "end": 40.8,
+          "text": "Yet because Roman law restricted human dissection, Galen cut open pigs and apes instead, spreading serious errors about the jawbone, breastbone, and heart."
+        },
+        {
+          "start": 41.25,
+          "end": 49.91,
+          "text": "In factor essays evaluating religion and communication, show how Church endorsement simultaneously preserved learning and held back progress."
+        },
+        {
+          "start": 50.41,
+          "end": 58.39,
+          "text": "Do not mix him up with Andreas Vesalius, the Renaissance anatomist who finally exposed over three hundred of his mistakes in 1543."
+        }
+      ]
+    },
+    {
+      "num": 3,
+      "slug": "avicenna",
+      "name": "Avicenna (Ibn Sina)",
+      "role": "Persian Polymath & Medical Author",
+      "dates": "980–1037",
+      "ktNum": 1,
+      "image": "/images/aqa_health_people/l02_b1_avicenna_ibn_sina.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/aqa_health_people/avicenna.mp3",
+      "durationSec": 59.28,
+      "facts": [
+        "Wrote the million-word Canon of Medicine cataloguing 760 drugs and treatments",
+        "Described clinical drug testing and contagious spread through water and soil",
+        "Used as a core European textbook at Oxford and Paris universities until the 1600s"
+      ],
+      "dontMixUp": "Do not confuse Avicenna, who compiled the encyclopaedic Canon of Medicine, with Western medieval Christian scholars, who often depended on Latin translations of Islamic texts to recover Greek ideas.",
+      "timings": [
+        {
+          "start": 0.21,
+          "end": 11.04,
+          "text": "Avicenna, known in Arabic as Ibn Sina, was a Persian polymath and physician active from 980 to 1037 during the golden age of Islamic medicine."
+        },
+        {
+          "start": 11.63,
+          "end": 21.01,
+          "text": "His million-word encyclopaedia, the Canon of Medicine, blended Greek and Islamic learning while cataloguing 760 different drugs."
+        },
+        {
+          "start": 21.72,
+          "end": 30.34,
+          "text": "Remarkably, he described testing new medicines logically and warned that diseases could spread invisibly through contaminated water and soil."
+        },
+        {
+          "start": 30.94,
+          "end": 40.01,
+          "text": "Translated into Latin at Toledo and Salerno, his Canon became a standard medical textbook at Oxford and Paris right into the 1600s."
+        },
+        {
+          "start": 40.64,
+          "end": 49.69,
+          "text": "For AQA comparison questions contrasting Islamic and Christian medieval care, Avicenna proves Europe did not monopolise medical progress."
+        },
+        {
+          "start": 50.18,
+          "end": 59.01,
+          "text": "Do not mix him up with European university monks, who relied heavily on translated Islamic works like his to preserve and understand classical medicine."
+        }
+      ]
+    },
+    {
+      "num": 4,
+      "slug": "andreas_vesalius",
+      "name": "Andreas Vesalius",
+      "role": "Renaissance Anatomist at Padua",
+      "dates": "1514–1564",
+      "ktNum": 2,
+      "image": "/images/aqa_health_people/ki_vesalius.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/aqa_health_people/andreas_vesalius.mp3",
+      "durationSec": 55.2,
+      "facts": [
+        "Dissected executed criminals hands-on at Padua instead of reading Galen aloud",
+        "Published On the Fabric of the Human Body (1543) exposing 300+ Galenic errors",
+        "Proved the jawbone is one bone, the breastbone has three parts, and septum is solid"
+      ],
+      "dontMixUp": "Do not confuse Andreas Vesalius, who mapped static human anatomy (bones and muscles) in 1543, with William Harvey, who proved how the living heart pumps blood in a closed loop in 1628.",
+      "timings": [
+        {
+          "start": 0.28,
+          "end": 9.41,
+          "text": "Andreas Vesalius was a Renaissance anatomist working at Padua who revolutionised medical knowledge between 1514 and 1564."
+        },
+        {
+          "start": 9.83,
+          "end": 18.96,
+          "text": "Rather than sitting aloof on a raised chair reading Galen aloud, he performed hands-on dissections of executed criminals himself."
+        },
+        {
+          "start": 19.35,
+          "end": 31.71,
+          "text": "In 1543, he used the new printing press to publish On the Fabric of the Human Body, packed with detailed woodcuts exposing over three hundred errors in Galen's animal-based anatomy."
+        },
+        {
+          "start": 31.99,
+          "end": 39.47,
+          "text": "He proved the human jawbone is a single bone, the breastbone has three parts, and the heart's septum has no invisible holes."
+        },
+        {
+          "start": 39.88,
+          "end": 48.89,
+          "text": "In eight-mark significance answers, note that Vesalius shattered blind respect for authority immediately, even though everyday cures barely improved yet."
+        },
+        {
+          "start": 49.39,
+          "end": 54.9,
+          "text": "Do not mix him up with William Harvey, who solved dynamic blood circulation eighty-five years later."
+        }
+      ]
+    },
+    {
+      "num": 5,
+      "slug": "ambroise_pare",
+      "name": "Ambroise Paré",
+      "role": "French Battlefield Surgeon",
+      "dates": "1510–1590",
+      "ktNum": 2,
+      "image": "/images/aqa_health_people/l05_b3_ambroise_pare.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/aqa_health_people/ambroise_pare.mp3",
+      "durationSec": 59.41,
+      "facts": [
+        "Replaced boiling oil with egg yolk, rose oil and turpentine ointment (1536)",
+        "Used silk ligatures instead of red-hot cautery irons to tie severed arteries",
+        "Designed prosthetic limbs and spread ideas in Works on Surgery (1575)"
+      ],
+      "dontMixUp": "Do not confuse Ambroise Paré’s silk ligatures, which reduced pain but still carried germs in the 1500s, with Joseph Lister’s carbolic acid antiseptics, which actively killed wound bacteria after 1865.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 10.77,
+          "text": "Ambroise Paré was a French Renaissance battlefield surgeon active from the 1530s until 1590 whose innovations reached British surgical training too."
+        },
+        {
+          "start": 11.39,
+          "end": 25.51,
+          "text": "During the 1536 Siege of Turin, he ran out of boiling oil by pure chance and treated gunshot wounds with a gentle ointment of egg yolk, rose oil, and turpentine, discovering patients healed far better."
+        },
+        {
+          "start": 26.27,
+          "end": 39.51,
+          "text": "He also replaced agonising red-hot cauterisation irons by tying bleeding arteries with silk ligatures, and designed spring-loaded prosthetic limbs before publishing Works on Surgery in 1575."
+        },
+        {
+          "start": 40.11,
+          "end": 51.86,
+          "text": "In AQA factor essays, Paré is ideal for showing war, chance, individual genius, and printing working together, though dirty threads still risked fatal infection."
+        },
+        {
+          "start": 52.33,
+          "end": 59.12,
+          "text": "Do not mix him up with Joseph Lister, who solved surgical infection using carbolic acid three centuries later."
+        }
+      ]
+    },
+    {
+      "num": 6,
+      "slug": "william_harvey",
+      "name": "William Harvey",
+      "role": "English Royal Physician",
+      "dates": "1578–1657",
+      "ktNum": 2,
+      "image": "/images/aqa_health_people/ki_harvey.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/aqa_health_people/william_harvey.mp3",
+      "durationSec": 58.69,
+      "facts": [
+        "Measured blood flow and studied vein valves and cold-blooded animal hearts",
+        "Published De Motu Cordis (1628), proving blood circulates in one closed loop",
+        "Disproved Galen’s claim that the liver constantly manufactured fresh blood"
+      ],
+      "dontMixUp": "Do not confuse William Harvey, who proved how blood circulates in 1628 (physiology), with Andreas Vesalius, who corrected the body’s structural drawings in 1543 (anatomy).",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 10.19,
+          "text": "William Harvey was an English royal physician who overturned centuries of ancient physiology during his career from 1578 to 1657."
+        },
+        {
+          "start": 10.56,
+          "end": 23.04,
+          "text": "Using the scientific method, he inspected one-way valves in human veins, dissected cold-blooded animals to slow heartbeats, and calculated how much blood the heart pumped each hour."
+        },
+        {
+          "start": 23.32,
+          "end": 33.77,
+          "text": "In 1628, he published De Motu Cordis, proving the heart acts like a pump pushing one fixed blood supply continuously around a closed loop."
+        },
+        {
+          "start": 34.03,
+          "end": 39.33,
+          "text": "That directly destroyed Galen's old claim that the liver constantly made new blood."
+        },
+        {
+          "start": 39.63,
+          "end": 52.15,
+          "text": "In significance and change essays, contrast Harvey's limited short-term impact, since bloodletting persisted for decades, with his massive long-term legacy for transfusions and modern surgery."
+        },
+        {
+          "start": 52.82,
+          "end": 58.41,
+          "text": "Do not mix him up with Andreas Vesalius, who mapped static anatomy rather than living blood flow."
+        }
+      ]
+    },
+    {
+      "num": 7,
+      "slug": "edward_jenner",
+      "name": "Edward Jenner",
+      "role": "Gloucestershire Country Doctor",
+      "dates": "1749–1823",
+      "ktNum": 2,
+      "image": "/images/aqa_health_people/ki_jenner.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/aqa_health_people/edward_jenner.mp3",
+      "durationSec": 65.61,
+      "facts": [
+        "Tested milkmaid folklore by vaccinating James Phipps with cowpox (14 May 1796)",
+        "Published his 1798 Inquiry despite Royal Society scepticism and satire",
+        "Won £30,000 in Parliament grants, leading towards compulsory acts and eradication"
+      ],
+      "dontMixUp": "Do not confuse Edward Jenner’s safe 1796 cowpox vaccination with Lady Mary Wortley Montagu’s riskier 1721 variolation, which used live smallpox matter directly.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 11.31,
+          "text": "Edward Jenner was a Gloucestershire doctor trained by John Hunter who pioneered smallpox vaccination between 1796 and his death in 1823."
+        },
+        {
+          "start": 11.88,
+          "end": 26.08,
+          "text": "Testing local milkmaid folklore on 14 May 1796, he infected eight-year-old James Phipps with mild cowpox and later exposed him to deadly smallpox, proving Phipps stayed healthy."
+        },
+        {
+          "start": 26.81,
+          "end": 36.57,
+          "text": "After checking twenty-three more cases, Jenner published his 1798 Inquiry despite Royal Society scepticism and cartoons mocking cow heads."
+        },
+        {
+          "start": 36.96,
+          "end": 46.81,
+          "text": "Parliament granted him thirty thousand pounds, paving the way for the compulsory Vaccination Act of 1853 and eventual global eradication."
+        },
+        {
+          "start": 47.55,
+          "end": 56.42,
+          "text": "In AQA factor essays, show Jenner achieved a miracle without knowing Germ Theory, so his vaccine stayed a one-off until Pasteur."
+        },
+        {
+          "start": 56.94,
+          "end": 65.3,
+          "text": "Do not mix up Jenner's safe cowpox vaccination with Lady Mary Wortley Montagu's live-smallpox inoculation of 1721."
+        }
+      ]
+    },
+    {
+      "num": 8,
+      "slug": "james_young_simpson",
+      "name": "Sir James Young Simpson",
+      "role": "Edinburgh Professor of Midwifery",
+      "dates": "1811–1870",
+      "ktNum": 3,
+      "image": "/images/aqa_health_people/ki_simpson.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/aqa_health_people/james_young_simpson.mp3",
+      "durationSec": 59.08,
+      "facts": [
+        "Discovered smooth chloroform anaesthetic in Edinburgh in November 1847",
+        "Overcame religious critics who claimed pain in childbirth was divinely natural",
+        "Gained respectability after Queen Victoria used chloroform in childbirth (1853)"
+      ],
+      "dontMixUp": "Do not confuse James Young Simpson, who defeated surgical pain with chloroform in 1847, with Joseph Lister, who defeated surgical infection with carbolic acid after 1865.",
+      "timings": [
+        {
+          "start": 0.28,
+          "end": 8.21,
+          "text": "Sir James Young Simpson was an Edinburgh professor of midwifery who transformed painless surgery in 1847."
+        },
+        {
+          "start": 8.51,
+          "end": 19.89,
+          "text": "Searching for a gentler alternative to irritating ether, Simpson and colleagues tested chemicals around his dining table in November 1847 and discovered chloroform."
+        },
+        {
+          "start": 20.27,
+          "end": 27.9,
+          "text": "Fierce religious and traditional critics protested that pain was natural, and early deaths from overdoses frightened hospitals."
+        },
+        {
+          "start": 28.38,
+          "end": 37.61,
+          "text": "Respectability arrived once John Snow designed a safe metered inhaler and Queen Victoria chose chloroform during childbirth in 1853."
+        },
+        {
+          "start": 38.07,
+          "end": 51.12,
+          "text": "In surgery comparison essays, always note the cruel paradox: conquering pain encouraged surgeons to cut deeper and longer before germs were understood, worsening fatal sepsis during the Black Period."
+        },
+        {
+          "start": 51.47,
+          "end": 58.74,
+          "text": "Do not mix up Simpson, who tackled pain with anaesthetics, with Joseph Lister, who solved infection using antiseptics."
+        }
+      ]
+    },
+    {
+      "num": 9,
+      "slug": "joseph_lister",
+      "name": "Joseph Lister",
+      "role": "Glasgow Antiseptic Surgeon",
+      "dates": "1827–1912",
+      "ktNum": 3,
+      "image": "/images/aqa_health_people/ki_lister.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/aqa_health_people/joseph_lister.mp3",
+      "durationSec": 64.59,
+      "facts": [
+        "Applied Louis Pasteur’s 1861 Germ Theory directly to rotting hospital wounds",
+        "Used carbolic acid from August 1865, slashing ward mortality from 46% to 15%",
+        "Overcame harsh 1870s opposition to pave the way for aseptic theatres by 1900"
+      ],
+      "dontMixUp": "Do not confuse Joseph Lister’s chemical antiseptic method (killing germs inside wounds during surgery) with James Young Simpson’s chloroform anaesthetic (putting patients safely to sleep).",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 8.38,
+          "text": "Joseph Lister was a Glasgow surgeon who defeated deadly wound sepsis between 1865 and 1912."
+        },
+        {
+          "start": 8.86,
+          "end": 19.6,
+          "text": "Crucially, he read Louis Pasteur's 1861 Germ Theory and realised rotting surgical wounds were caused by microscopic germs, not miasma."
+        },
+        {
+          "start": 20.1,
+          "end": 35.06,
+          "text": "In August 1865, he treated eleven-year-old Jamie Greenlees's crushed leg with carbolic acid dressings, saving the limb and cutting amputation ward deaths from 46 per cent down to 15 per cent."
+        },
+        {
+          "start": 35.55,
+          "end": 47.56,
+          "text": "Despite harsh opposition from older surgeons annoyed by cracked skin and stinging spray, Lister's work unlocked germ-free aseptic operating theatres by 1900."
+        },
+        {
+          "start": 48.1,
+          "end": 56.45,
+          "text": "When evaluating factors in surgery, pair Lister's brilliant individual observation directly with Pasteur's science and communication."
+        },
+        {
+          "start": 57,
+          "end": 64.31,
+          "text": "Do not mix up Lister's germ-killing carbolic antiseptics with James Young Simpson's pain-blocking chloroform."
+        }
+      ]
+    },
+    {
+      "num": 10,
+      "slug": "louis_pasteur",
+      "name": "Louis Pasteur",
+      "role": "French Chemist & Germ Theory Author",
+      "dates": "1822–1895",
+      "ktNum": 3,
+      "image": "/images/aqa_health_people/ki_pasteur.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/aqa_health_people/louis_pasteur.mp3",
+      "durationSec": 56.1,
+      "facts": [
+        "Used swan-neck flasks (1861) to prove airborne microbes caused decay",
+        "Discovered weakened-germ vaccination by chance (1879), explaining Jenner’s success",
+        "Developed life-saving vaccines for anthrax (1881) and human rabies (1885)"
+      ],
+      "dontMixUp": "Do not confuse Louis Pasteur, who proved the general theory that germs cause decay and developed vaccines, with Robert Koch, who isolated and stained specific human bacteria such as tuberculosis and cholera.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 8.47,
+          "text": "Louis Pasteur was a French chemist whose 1861 Germ Theory marks the single greatest conceptual turning point in medical history."
+        },
+        {
+          "start": 8.83,
+          "end": 19.51,
+          "text": "Using curved swan-neck flasks, he proved airborne microbes caused liquids to sour, smashing the ancient belief in spontaneous generation and undermining miasma."
+        },
+        {
+          "start": 19.87,
+          "end": 31.45,
+          "text": "In 1879, a holiday mistake led him to weakened-germ chicken cholera vaccines, finally explaining scientifically how Jenner's 1796 smallpox vaccine worked."
+        },
+        {
+          "start": 31.78,
+          "end": 37.75,
+          "text": "He went on to produce vaccines against anthrax in 1881 and human rabies in 1885."
+        },
+        {
+          "start": 38.11,
+          "end": 46.62,
+          "text": "In sixteen-mark factor essays, Pasteur links science, industry, and chance while unlocking Lister's antiseptics and Koch's bacteriology."
+        },
+        {
+          "start": 46.92,
+          "end": 55.84,
+          "text": "Do not mix up Pasteur, who established broad Germ Theory and vaccines, with Robert Koch, his German rival who hunted down specific disease bacteria."
+        }
+      ]
+    },
+    {
+      "num": 11,
+      "slug": "robert_koch",
+      "name": "Dr Robert Koch",
+      "role": "German Microbe Hunter & Bacteriologist",
+      "dates": "1843–1910",
+      "ktNum": 3,
+      "image": "/images/aqa_health_people/ki_koch.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/aqa_health_people/robert_koch.mp3",
+      "durationSec": 62.5,
+      "facts": [
+        "Pioneered solid agar plates and chemical dye staining to photograph pure bacteria",
+        "Identified exact bacteria causing anthrax (1876), TB (1882) and cholera (1883)",
+        "Silenced British Germ Theory sceptics and inspired Ehrlich’s magic bullet drugs"
+      ],
+      "dontMixUp": "Do not confuse Robert Koch, who perfected dyes and agar plates to pinpoint individual killer bacteria, with Louis Pasteur, who proved general Germ Theory and created early weakened-germ vaccines.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 10.51,
+          "text": "Doctor Robert Koch was a German bacteriologist working across the late nineteenth century who transformed Pasteur's broad theory into precise microbe hunting."
+        },
+        {
+          "start": 11.17,
+          "end": 21.27,
+          "text": "Inventing solid agar Petri dishes and industrial chemical dye staining, he isolated and photographed individual bacteria clearly under microscopes."
+        },
+        {
+          "start": 21.82,
+          "end": 33.94,
+          "text": "Using these methods, he identified the exact germs behind anthrax in 1876, wound sepsis in 1878, tuberculosis in 1882, and cholera in 1883."
+        },
+        {
+          "start": 34.52,
+          "end": 43.82,
+          "text": "Those discoveries finally silenced lingering British miasma believers and inspired Paul Ehrlich's targeted magic bullet drug, Salvarsan 606."
+        },
+        {
+          "start": 44.42,
+          "end": 54.58,
+          "text": "In AQA essays on war and government, spotlight how Franco-Prussian War rivalry and German state funding powered Koch's scientific race against France."
+        },
+        {
+          "start": 54.84,
+          "end": 62.22,
+          "text": "Do not mix him up with Louis Pasteur, who proved general Germ Theory rather than tagging each separate human bacterium."
+        }
+      ]
+    },
+    {
+      "num": 12,
+      "slug": "edwin_chadwick",
+      "name": "Edwin Chadwick",
+      "role": "Victorian Sanitary Reformer",
+      "dates": "1800–1890",
+      "ktNum": 3,
+      "image": "/images/aqa_health_people/ki_chadwick.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/aqa_health_people/edwin_chadwick.mp3",
+      "durationSec": 59.81,
+      "facts": [
+        "Published the 1842 Sanitary Report linking urban filth to early death and poor rates",
+        "Pushed glazed sewer pipes and clean water, sparking the 1848 Public Health Act",
+        "Faced fierce laissez-faire backlash and dismissal in 1854 before 1875 reform"
+      ],
+      "dontMixUp": "Do not confuse Edwin Chadwick, who championed sewers while still wrongly blaming miasma (bad air), with Dr John Snow, who scientifically proved cholera spread through dirty drinking water.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 9.68,
+          "text": "Edwin Chadwick was a Victorian civil servant whose 1842 Sanitary Report dragged industrial public health firmly onto Parliament's agenda."
+        },
+        {
+          "start": 10.11,
+          "end": 19.74,
+          "text": "Studying cramped towns, he proved filth killed young working fathers, forcing taxpayers to pay higher poor rates for widows and orphans."
+        },
+        {
+          "start": 20.22,
+          "end": 31.9,
+          "text": "Chadwick argued clean piped water, glazed sewer pipes, and regular street clearing would save money as well as lives, helping prompt the voluntary 1848 Public Health Act."
+        },
+        {
+          "start": 32.58,
+          "end": 43.62,
+          "text": "Furious laissez-faire opponents resisted compulsory spending and got him sacked in 1854, yet his blueprint underpinned the landmark 1875 Act."
+        },
+        {
+          "start": 44.28,
+          "end": 53.07,
+          "text": "In comparison and factor questions, highlight the sharp irony of his work: he backed the right solution for the wrong scientific reason."
+        },
+        {
+          "start": 53.49,
+          "end": 59.54,
+          "text": "Do not mix up Chadwick, who blamed miasma, with Doctor John Snow, who proved cholera was waterborne."
+        }
+      ]
+    },
+    {
+      "num": 13,
+      "slug": "john_snow",
+      "name": "Dr John Snow",
+      "role": "Anaesthetist & Epidemiologist",
+      "dates": "1813–1858",
+      "ktNum": 3,
+      "image": "/images/aqa_health_people/ki_john_snow.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/aqa_health_people/john_snow.mp3",
+      "durationSec": 60.83,
+      "facts": [
+        "Mapped 500+ Soho cholera deaths (1854) and removed the Broad Street pump handle",
+        "Ran his 1855 Grand Experiment exposing deadly South London water firms",
+        "Also built a safer metered chloroform inhaler used by Queen Victoria (1853)"
+      ],
+      "dontMixUp": "Do not confuse Dr John Snow, who proved cholera travelled in water in 1854, with Edwin Chadwick, the civil servant reformer who pushed the 1848 Act while still blaming miasma.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 10.39,
+          "text": "Doctor John Snow was a Victorian doctor who pioneered both modern epidemiology and safer anaesthetics before his death in 1858."
+        },
+        {
+          "start": 10.96,
+          "end": 25.42,
+          "text": "During London's 1854 cholera outbreak, he mapped over five hundred Soho deaths tightly around the Broad Street water pump, persuaded officials to remove its handle, and traced the contamination to a leaking cesspit."
+        },
+        {
+          "start": 26.12,
+          "end": 36.1,
+          "text": "His 1855 comparison of South London water companies added rock-solid statistical proof, though Parliament ignored him until Germ Theory arrived later."
+        },
+        {
+          "start": 36.78,
+          "end": 46.76,
+          "text": "Do not overlook his surgical role either: he engineered the metered chloroform inhaler given to Queen Victoria in 1853 and 1857."
+        },
+        {
+          "start": 47.59,
+          "end": 55.85,
+          "text": "In utility and significance questions, praise his observation while explaining why Parliament resisted change before Pasteur and Koch."
+        },
+        {
+          "start": 56.6,
+          "end": 60.54,
+          "text": "Do not mix him up with Edwin Chadwick, who still believed in miasma."
+        }
+      ]
+    },
+    {
+      "num": 14,
+      "slug": "joseph_bazalgette",
+      "name": "Sir Joseph Bazalgette",
+      "role": "Chief Engineer, London Sewers",
+      "dates": "1819–1891",
+      "ktNum": 3,
+      "image": "/images/aqa_health_people/ki_bazalgette.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/aqa_health_people/joseph_bazalgette.mp3",
+      "durationSec": 61.49,
+      "facts": [
+        "Engineered 83 miles of interceptor sewers and 1,100 miles of drains after 1858",
+        "Secured a £3 million grant following the Great Stink beside Parliament",
+        "Built Thames Embankments and pumping stations ending London cholera forever"
+      ],
+      "dontMixUp": "Do not confuse Sir Joseph Bazalgette, the engineer who physically built London’s sewer network after 1858, with Edwin Chadwick, the civil servant who wrote the 1842 Sanitary Report.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 10.32,
+          "text": "Sir Joseph Bazalgette was the chief engineer who built London's revolutionary main drainage sewer network following the Great Stink of 1858."
+        },
+        {
+          "start": 10.85,
+          "end": 20.52,
+          "text": "When raw sewage boiling in the Thames drove choked MPs out of Parliament, government finally unlocked three million pounds to end laissez-faire delay."
+        },
+        {
+          "start": 21.06,
+          "end": 36.59,
+          "text": "Bazalgette designed eighty-three miles of oval brick interceptor sewers, 1,100 miles of street drains, the Thames Embankments, and monumental steam pumping stations at Abbey Mills and Crossness to flush waste far downstream."
+        },
+        {
+          "start": 37.06,
+          "end": 44.11,
+          "text": "Wisely building tunnels twice as wide as demanded, he ended major London cholera epidemics permanently."
+        },
+        {
+          "start": 44.5,
+          "end": 55.31,
+          "text": "In factor essays on government and technology, pair Bazalgette's capital engineering with Disraeli's nationwide compulsory 1875 Public Health Act."
+        },
+        {
+          "start": 55.78,
+          "end": 61.22,
+          "text": "Do not mix him up with Edwin Chadwick, who campaigned on paper rather than building the sewers."
+        }
+      ]
+    },
+    {
+      "num": 15,
+      "slug": "fleming_florey_chain",
+      "name": "Alexander Fleming, Howard Florey & Ernst Chain",
+      "role": "Penicillin Discoverer & Oxford Team",
+      "dates": "1928–1945",
+      "ktNum": 4,
+      "image": "/images/aqa_health_people/ki_florey_chain.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/aqa_health_people/fleming_florey_chain.mp3",
+      "durationSec": 66.48,
+      "facts": [
+        "Fleming spotted Penicillium mould killing bacteria by chance in September 1928",
+        "Florey, Chain and Norman Heatley purified penicillin at Oxford (1940–41)",
+        "US wartime funding produced 2.3 million doses in time for D-Day (1944)"
+      ],
+      "dontMixUp": "Do not make the classic error of crediting Alexander Fleming alone for penicillin; Florey, Chain, Heatley, and American wartime mass production were essential to turning mould into medicine.",
+      "timings": [
+        {
+          "start": 0.24,
+          "end": 9.31,
+          "text": "Alexander Fleming, Howard Florey, and Ernst Chain together launched the antibiotic age between 1928 and 1945."
+        },
+        {
+          "start": 9.85,
+          "end": 23.24,
+          "text": "At St Mary's Hospital in September 1928, Fleming noticed by chance that Penicillium mould stopped deadly bacteria growing on a forgotten dish, publishing his findings in 1929."
+        },
+        {
+          "start": 23.78,
+          "end": 27.29,
+          "text": "Yet he could not purify penicillin in bulk."
+        },
+        {
+          "start": 27.97,
+          "end": 41,
+          "text": "A decade later at Oxford, Florey, Chain, and colleague Norman Heatley cracked purification, proving it cured infected mice in 1940 and treating Albert Alexander in 1941."
+        },
+        {
+          "start": 41.53,
+          "end": 52.06,
+          "text": "Florey then persuaded American factories to mass-produce 2.3 million doses for D-Day in 1944, earning the 1945 Nobel Prize."
+        },
+        {
+          "start": 52.85,
+          "end": 60.85,
+          "text": "In AQA factor essays, this team proves chance needs science, war urgency, and government funding."
+        },
+        {
+          "start": 61.5,
+          "end": 66.21,
+          "text": "Do not mix up Fleming's discovery with Florey and Chain's decisive development work."
+        }
+      ]
+    },
+    {
+      "num": 16,
+      "slug": "aneurin_bevan",
+      "name": "Aneurin Bevan",
+      "role": "Health Minister & NHS Founder",
+      "dates": "1945–1951",
+      "ktNum": 4,
+      "image": "/images/aqa_health_people/ki_bevan.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/aqa_health_people/aneurin_bevan.mp3",
+      "durationSec": 55.53,
+      "facts": [
+        "Drafted the 1946 NHS Act nationalising over 2,600 hospitals for free care",
+        "Won over BMA doctors using private pay-bed concessions and GP contracts",
+        "Launched the free National Health Service at Park Hospital on 5 July 1948"
+      ],
+      "dontMixUp": "Do not confuse Aneurin Bevan, the Labour minister who actually built and launched the NHS in 1948, with Edwin Chadwick, the Victorian reformer behind the 1842 Sanitary Report.",
+      "timings": [
+        {
+          "start": 0.27,
+          "end": 8.14,
+          "text": "Aneurin Bevan, known as Nye, was Labour's Minister of Health who built Britain's National Health Service from 1945 to 1948."
+        },
+        {
+          "start": 8.61,
+          "end": 23.1,
+          "text": "Inspired by the working-class medical aid society in Tredegar, he turned the 1942 Beveridge Report's vision into law through the 1946 NHS Act, nationalising more than 2,600 hospitals to provide care free at the point of need."
+        },
+        {
+          "start": 23.58,
+          "end": 35.98,
+          "text": "When around 90 per cent of British Medical Association doctors threatened to boycott the scheme, Bevan stayed firm yet pragmatic, granting consultants private pay-beds and keeping GPs as independent contractors."
+        },
+        {
+          "start": 36.67,
+          "end": 41.58,
+          "text": "On 5 July 1948, he launched the NHS at Park Hospital, Manchester."
+        },
+        {
+          "start": 42,
+          "end": 48.52,
+          "text": "For essays weighing government's growing role from medieval towns to today, Bevan marks the decisive climax."
+        },
+        {
+          "start": 48.95,
+          "end": 55.26,
+          "text": "Do not mix him up with Edwin Chadwick, whose Victorian campaign stopped far short of free universal care."
+        }
+      ]
+    }
+  ]
+}

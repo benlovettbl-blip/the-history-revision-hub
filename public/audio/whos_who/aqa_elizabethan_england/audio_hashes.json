@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "clips": {
+    "william_cecil_burghley": {
+      "hash": "6023cf4c651709f4",
+      "bytes": 220269,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:07:01.985Z"
+    },
+    "robert_dudley_leicester": {
+      "hash": "bfea00cf32df0ad9",
+      "bytes": 228621,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:07:02.687Z"
+    },
+    "robert_cecil": {
+      "hash": "2f0e1c1f7ad6ddd5",
+      "bytes": 232941,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:07:03.533Z"
+    },
+    "bess_of_hardwick": {
+      "hash": "d955e0411f725520",
+      "bytes": 232077,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:07:04.311Z"
+    },
+    "agnes_hargrave_norwich": {
+      "hash": "26ebc984ea405c19",
+      "bytes": 238509,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:07:05.065Z"
+    },
+    "walter_raleigh": {
+      "hash": "d5121af85f4cb157",
+      "bytes": 235629,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:07:05.756Z"
+    },
+    "queen_elizabeth_i": {
+      "hash": "d749145cab3ce44f",
+      "bytes": 248397,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:07:12.841Z"
+    },
+    "francis_walsingham": {
+      "hash": "e540bb591441e02f",
+      "bytes": 251373,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:07:13.511Z"
+    },
+    "peter_wentworth": {
+      "hash": "43678b002aa20c51",
+      "bytes": 235725,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:07:14.167Z"
+    },
+    "robert_devereux_essex": {
+      "hash": "11db13cebd58e539",
+      "bytes": 247341,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:07:14.922Z"
+    },
+    "william_shakespeare": {
+      "hash": "7d06d93db357e45c",
+      "bytes": 244461,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:07:15.573Z"
+    },
+    "francis_drake_hawkins": {
+      "hash": "e34c2fbb3cde6b87",
+      "bytes": 226701,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:07:16.177Z"
+    },
+    "margaret_clitherow": {
+      "hash": "83daa9790426c515",
+      "bytes": 209517,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:08:38.165Z"
+    },
+    "philip_ii_spain_howard": {
+      "hash": "99ba6eaed8c1421e",
+      "bytes": 228717,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:08:38.647Z"
+    },
+    "edmund_campion": {
+      "hash": "a537953001819def",
+      "bytes": 237741,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:09:53.629Z"
+    },
+    "mary_queen_of_scots": {
+      "hash": "c3f535538216bd70",
+      "bytes": 257133,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:09:54.164Z"
+    }
+  }
+}

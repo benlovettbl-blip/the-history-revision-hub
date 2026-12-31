@@ -1,0 +1,832 @@
+{
+  "unitId": "usa",
+  "title": "Paper 3: The USA, 1954–75: Conflict at Home and Abroad",
+  "board": "Edexcel 1HI0",
+  "setLabels": [
+    "Figures 1–8",
+    "Figures 9–16"
+  ],
+  "figures": [
+    {
+      "num": 1,
+      "slug": "thurgood_marshall",
+      "name": "Thurgood Marshall",
+      "role": "NAACP Chief Counsel & Supreme Court Justice",
+      "dates": "Cases 1954–1967",
+      "ktNum": 1,
+      "image": "/units/usa/assets/sources/portraits/thurgood_marshall.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/usa/thurgood_marshall.mp3",
+      "durationSec": 59.4,
+      "facts": [
+        "Won Brown v. Board of Education (1954) overturning school segregation",
+        "Secured Browder v. Gayle (1956) and Cooper v. Aaron (1958) court victories",
+        "Appointed first Black US Supreme Court Justice by Johnson in 1967"
+      ],
+      "dontMixUp": "Do not confuse Thurgood Marshall, the NAACP lawyer arguing the cases, with Chief Justice Earl Warren, the judge who delivered the Brown verdict.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 9.71,
+          "text": "Thurgood Marshall was chief legal counsel for the NAACP Legal Defense Fund and the courtroom architect of America's early civil rights breakthroughs."
+        },
+        {
+          "start": 10.11,
+          "end": 22.66,
+          "text": "Challenging the old doctrine of separate but equal, Marshall argued Brown versus Board of Education in 1954, winning a unanimous ruling that segregated public schools were inherently unequal."
+        },
+        {
+          "start": 23.1,
+          "end": 36.2,
+          "text": "He followed that triumph with Browder versus Gayle in 1956, ending Montgomery's segregated buses legally, and Cooper versus Aaron in 1958, affirming federal law bound defiant states."
+        },
+        {
+          "start": 36.71,
+          "end": 42.2,
+          "text": "In 1967 President Johnson appointed him the first Black Supreme Court Justice."
+        },
+        {
+          "start": 42.65,
+          "end": 50.7,
+          "text": "On Paper Three, Marshall proves legal strategy unlocked real change even when southern backlash stalled classroom integration."
+        },
+        {
+          "start": 51.05,
+          "end": 58.7,
+          "text": "Do not mix Marshall up with Earl Warren, the white Chief Justice who chaired the Court and read the 1954 ruling aloud."
+        }
+      ]
+    },
+    {
+      "num": 2,
+      "slug": "rosa_parks_and_jo_ann_robinson",
+      "name": "Rosa Parks & Jo Ann Robinson",
+      "role": "Montgomery Boycott Pioneers",
+      "dates": "Boycott 1955–1956",
+      "ktNum": 1,
+      "image": "/units/usa/assets/sources/portraits/rosa_parks.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/usa/rosa_parks_and_jo_ann_robinson.mp3",
+      "durationSec": 63.52,
+      "facts": [
+        "Parks, an experienced NAACP secretary, refused her bus seat (1 Dec 1955)",
+        "Robinson's Women's Political Council printed 50,000 boycott flyers overnight",
+        "Sustained a 381-day boycott crippling bus revenue until Browder v. Gayle"
+      ],
+      "dontMixUp": "Do not confuse Rosa Parks and Jo Ann Robinson, grassroots women organisers, with Martin Luther King Jr., who was chosen as boycott spokesman.",
+      "timings": [
+        {
+          "start": 0.25,
+          "end": 12.52,
+          "text": "Rosa Parks and Jo Ann Robinson ignited and organised the 1955 to 1956 Montgomery Bus Boycott, transforming local anger into a disciplined national campaign."
+        },
+        {
+          "start": 13.33,
+          "end": 26.81,
+          "text": "Far from a simply tired commuter, Parks was Montgomery's trained NAACP secretary whose calm arrest on 1 December 1955 gave campaigners an unshakeable test case."
+        },
+        {
+          "start": 27.62,
+          "end": 36.91,
+          "text": "Overnight, Robinson—leader of the Women's Political Council—secretly mimeographed over 50,000 flyers urging Black riders off city buses."
+        },
+        {
+          "start": 37.41,
+          "end": 52.13,
+          "text": "For 381 days, ordinary women and workers ran carpools and walked miles in heat and rain, stripping roughly two-thirds of bus fares until the Supreme Court outlawed segregated buses in November 1956."
+        },
+        {
+          "start": 52.77,
+          "end": 57.67,
+          "text": "Exam answers use them to show grassroots women drove early success."
+        },
+        {
+          "start": 58.08,
+          "end": 63.25,
+          "text": "Do not mix them up with Martin Luther King, the young pastor picked to speak publicly for their coalition."
+        }
+      ]
+    },
+    {
+      "num": 3,
+      "slug": "dwight_d_eisenhower",
+      "name": "President Dwight D. Eisenhower",
+      "role": "34th President of the United States",
+      "dates": "Pres. 1953–1961",
+      "ktNum": 1,
+      "image": "/units/usa/assets/sources/portraits/eisenhower.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/usa/dwight_d_eisenhower.mp3",
+      "durationSec": 63.95,
+      "facts": [
+        "Issued Executive Order 10730 sending 1,000 paratroopers to Little Rock (1957)",
+        "Signed modest Civil Rights Acts in 1957 and 1960 without strong enforcement",
+        "Backed Ngo Dinh Diem in South Vietnam under the Cold War Domino Theory"
+      ],
+      "dontMixUp": "Do not confuse Eisenhower, who hesitated on rights yet sent troops to Little Rock in 1957, with Kennedy or Johnson, who drove 1960s legislation.",
+      "timings": [
+        {
+          "start": 0.32,
+          "end": 13.04,
+          "text": "Dwight D. Eisenhower served as thirty-fourth President of the United States from 1953 to 1961, bridging cautious domestic civil rights action with rising Vietnam commitment."
+        },
+        {
+          "start": 13.58,
+          "end": 25.31,
+          "text": "Reluctant to force southern racial change personally, Eisenhower nonetheless acted firmly when Arkansas Governor Orval Faubus defied court orders in September 1957."
+        },
+        {
+          "start": 25.81,
+          "end": 40.17,
+          "text": "Signing Executive Order 10730, Eisenhower federalised the state National Guard and sent 1,000 paratroopers of the 101st Airborne to escort the Little Rock Nine safely inside Central High School."
+        },
+        {
+          "start": 41.02,
+          "end": 51.17,
+          "text": "Abroad, fearing the Cold War Domino Theory after France left Indochina, Eisenhower poured funding and military advisers into Ngo Dinh Diem's South Vietnam."
+        },
+        {
+          "start": 51.86,
+          "end": 56.49,
+          "text": "His presidency highlights how Cold War image drove American intervention."
+        },
+        {
+          "start": 57.17,
+          "end": 63.69,
+          "text": "Do not mix him up with Lyndon Johnson, who passed sweeping civil rights laws yet escalated to combat troops."
+        }
+      ]
+    },
+    {
+      "num": 4,
+      "slug": "elizabeth_eckford_little_rock_nine",
+      "name": "Elizabeth Eckford & the Little Rock Nine",
+      "role": "Central High Integration Pioneers",
+      "dates": "School Year 1957–1958",
+      "ktNum": 1,
+      "image": "/images/usa/kt1/usa_l02_101st_airborne_little_rock_1957.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/usa/elizabeth_eckford_little_rock_nine.mp3",
+      "durationSec": 59.6,
+      "facts": [
+        "Nine Black teenagers enrolled at all-white Little Rock Central High (Sep 1957)",
+        "Global TV images showed Eckford facing mobs and Guard bayonets alone",
+        "Prompted federal troops, yet Faubus shut high schools in 1958–59"
+      ],
+      "dontMixUp": "Do not confuse the Little Rock Nine, high-school pioneers in 1957, with James Meredith, the veteran integrating Ole Miss University in 1962.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 11.97,
+          "text": "Elizabeth Eckford and the Little Rock Nine were the nine courageous Black teenagers who tested Brown versus Board of Education at Arkansas's Central High School in September 1957."
+        },
+        {
+          "start": 12.48,
+          "end": 29.05,
+          "text": "When fifteen-year-old Eckford arrived alone without a phone message warning of danger, photographs and television crews broadcast her walking serenely past screaming segregationist mobs and armed National Guard soldiers ordered out by Governor Orval Faubus."
+        },
+        {
+          "start": 29.71,
+          "end": 40.3,
+          "text": "Humiliated worldwide during the Cold War, President Eisenhower dispatched 1,000 federal paratroopers so the students could finish the term inside hostile corridors."
+        },
+        {
+          "start": 40.95,
+          "end": 47.3,
+          "text": "Still, Faubus closed Little Rock's public high schools the very next year, revealing fierce white resistance."
+        },
+        {
+          "start": 47.87,
+          "end": 53.36,
+          "text": "Their ordeal shows both the power of media sympathy and the limits of federal speed."
+        },
+        {
+          "start": 53.93,
+          "end": 59.32,
+          "text": "Do not mix them up with James Meredith, who integrated Mississippi's university in 1962."
+        }
+      ]
+    },
+    {
+      "num": 5,
+      "slug": "martin_luther_king_jr",
+      "name": "Dr Martin Luther King Jr.",
+      "role": "MIA President & SCLC Co-Founder",
+      "dates": "Active 1955–1968",
+      "ktNum": 2,
+      "image": "/units/usa/assets/sources/portraits/mlk.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/usa/martin_luther_king_jr.mp3",
+      "durationSec": 61.69,
+      "facts": [
+        "Led disciplined non-violent protests in Birmingham (1963) and Selma (1965)",
+        "Keynote voice of the 1963 March on Washington backing landmark 1964–65 laws",
+        "Shifted north against poverty and opposed Vietnam before his 1968 murder"
+      ],
+      "dontMixUp": "Do not confuse Martin Luther King Jr., advocate of interracial non-violence, with Malcolm X, who championed Black separatism and self-defence.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 15.86,
+          "text": "Doctor Martin Luther King Junior, Baptist minister and co-founder of the Southern Christian Leadership Conference, stood as the most recognisable voice of non-violent civil rights from 1955 until his assassination in April 1968."
+        },
+        {
+          "start": 16.39,
+          "end": 36.52,
+          "text": "Drawing on Christian ethics and Gandhian protest, King engineered television-conscious campaigns in Birmingham in 1963 and Selma in 1965 alongside the March on Washington, putting unstoppable moral pressure behind the 1964 Civil Rights Act and 1965 Voting Rights Act."
+        },
+        {
+          "start": 37.09,
+          "end": 46.31,
+          "text": "Yet later campaigns against northern slum housing in Chicago stalled, and his outspoken opposition to the Vietnam War alienated President Johnson."
+        },
+        {
+          "start": 46.88,
+          "end": 53.36,
+          "text": "On Paper Three, King demonstrates both legislative triumph and fading patience among urban youth."
+        },
+        {
+          "start": 53.69,
+          "end": 61.42,
+          "text": "Do not mix him up with Malcolm X, who rejected submissive integration in favour of self-reliance and armed self-defence."
+        }
+      ]
+    },
+    {
+      "num": 6,
+      "slug": "eugene_bull_connor",
+      "name": "Eugene ‘Bull’ Connor",
+      "role": "Birmingham Commissioner of Public Safety",
+      "dates": "Clashes 1961–1963",
+      "ktNum": 2,
+      "image": "/units/usa/assets/sources/portraits/bull_connor.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/usa/eugene_bull_connor.mp3",
+      "durationSec": 58.84,
+      "facts": [
+        "Gave Ku Klux Klan mobs fifteen minutes to beat Freedom Riders (May 1961)",
+        "Unleashed attack dogs and high-pressure hoses on youth marchers (May 1963)",
+        "Television footage outraged northern voters and forced JFK's federal bill"
+      ],
+      "dontMixUp": "Do not confuse Bull Connor, the city police commissioner in Birmingham, with Orval Faubus, the Arkansas governor who blocked Little Rock Central High.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 12.35,
+          "text": "Eugene ‘Bull’ Connor was the hardline Commissioner of Public Safety in Birmingham, Alabama, whose brutal policing accidentally handed the civil rights movement its sharpest television victory."
+        },
+        {
+          "start": 12.8,
+          "end": 22.57,
+          "text": "In May 1961, Connor deliberately kept police away for fifteen minutes so Ku Klux Klan mobs could batter arriving Freedom Riders inside the bus terminal."
+        },
+        {
+          "start": 23.13,
+          "end": 35.82,
+          "text": "Two years later, facing peaceful teenagers in Martin Luther King's 1963 Children's Crusade, Connor ordered police dogs and skin-stripping high-pressure fire hoses straight into marching crowds."
+        },
+        {
+          "start": 36.24,
+          "end": 46.97,
+          "text": "Broadcast into millions of northern homes and around the globe, those shocking images forced reluctant President Kennedy to propose sweeping federal civil rights legislation that June."
+        },
+        {
+          "start": 47.57,
+          "end": 53.99,
+          "text": "Exam questions highlight Connor under consequence: southern excess accelerated federal intervention."
+        },
+        {
+          "start": 54.32,
+          "end": 58.47,
+          "text": "Do not mix him up with Orval Faubus, the governor who closed Arkansas schools."
+        }
+      ]
+    },
+    {
+      "num": 7,
+      "slug": "malcolm_x",
+      "name": "Malcolm X",
+      "role": "Nation of Islam Spokesperson & Activist",
+      "dates": "Peak 1958–1965",
+      "ktNum": 2,
+      "image": "/units/usa/assets/sources/portraits/malcolm_x.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/usa/malcolm_x.mp3",
+      "durationSec": 58.27,
+      "facts": [
+        "Voiced northern Black anger at slums, job barriers, and police brutality",
+        "Rejected integration early on, urging Black pride and self-defence",
+        "Split with the Nation of Islam in 1964 and was assassinated in February 1965"
+      ],
+      "dontMixUp": "Do not confuse Malcolm X, who spoke for northern Black nationalism before 1965, with Stokely Carmichael, who popularised the ‘Black Power’ chant in 1966.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 13.5,
+          "text": "Malcolm X was the electrifying spokesperson of the Nation of Islam and later founder of the Organisation of Afro-American Unity, giving voice to millions of Black Americans locked out of northern prosperity."
+        },
+        {
+          "start": 14.09,
+          "end": 27.94,
+          "text": "While King focused on southern Jim Crow laws, Malcolm challenged de facto poverty, failing schools, and police violence in Harlem and northern cities, declaring Black people should defend themselves by any means necessary."
+        },
+        {
+          "start": 28.64,
+          "end": 37.09,
+          "text": "His sharp message of cultural pride rejected begging white America for acceptance and inspired younger militants across the country."
+        },
+        {
+          "start": 37.75,
+          "end": 47.3,
+          "text": "After visiting Mecca in 1964, Malcolm moderated his separatism and sought wider alliances before his assassination in February 1965."
+        },
+        {
+          "start": 47.86,
+          "end": 52.46,
+          "text": "On exam papers, he explains why the movement split after 1964."
+        },
+        {
+          "start": 52.72,
+          "end": 58,
+          "text": "Do not mix him up with Stokely Carmichael, who launched the ‘Black Power’ slogan in 1966."
+        }
+      ]
+    },
+    {
+      "num": 8,
+      "slug": "stokely_carmichael",
+      "name": "Stokely Carmichael",
+      "role": "SNCC Chairman & Black Power Leader",
+      "dates": "Black Power 1966–1967",
+      "ktNum": 2,
+      "image": "/units/usa/assets/sources/portraits/stokely_carmichael.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/usa/stokely_carmichael.mp3",
+      "durationSec": 59.45,
+      "facts": [
+        "Became chairman of the Student Nonviolent Coordinating Committee in 1966",
+        "Popularised the ‘We want Black Power!’ chant during the June 1966 march",
+        "Pushed SNCC and CORE away from white allies toward self-determination"
+      ],
+      "dontMixUp": "Do not confuse Stokely Carmichael, who shifted SNCC to Black Power in 1966, with Huey Newton, who co-founded Oakland's Black Panther Party that autumn.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 10.26,
+          "text": "Stokely Carmichael became chairman of the Student Nonviolent Coordinating Committee in 1966 and ignited the decisive turn toward Black Power."
+        },
+        {
+          "start": 10.93,
+          "end": 25.12,
+          "text": "Growing disillusioned after years of beatings in Mississippi and slow gains following the 1965 Voting Rights Act, Carmichael joined the June 1966 March Against Fear after veteran James Meredith was shot."
+        },
+        {
+          "start": 25.65,
+          "end": 32.99,
+          "text": "Addressing angry crowds in Greenwood, Mississippi, he electrified young activists with the cry, ‘We want Black Power!’"
+        },
+        {
+          "start": 33.69,
+          "end": 44.02,
+          "text": "Under Carmichael, SNCC—and soon CORE—expelled white members, abandoned strict pacifism, and called for Black control of neighbourhood politics, businesses, and pride."
+        },
+        {
+          "start": 44.67,
+          "end": 51.34,
+          "text": "Exam essays treat him as a sharp turning point dividing older integrationists from impatient radicals."
+        },
+        {
+          "start": 51.76,
+          "end": 59.05,
+          "text": "Do not mix him up with Huey Newton, who co-founded the separate, armed Black Panther Party in Oakland later that same year."
+        }
+      ]
+    },
+    {
+      "num": 9,
+      "slug": "black_panther_party",
+      "name": "Black Panther Party (Newton & Seale)",
+      "role": "Oakland Self-Defence & Community Party",
+      "dates": "Founded Oct 1966",
+      "ktNum": 2,
+      "image": "/units/usa/assets/sources/portraits/huey_newton.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/usa/black_panther_party.mp3",
+      "durationSec": 61.47,
+      "facts": [
+        "Founded in Oakland (Oct 1966) by Huey P. Newton and Bobby Seale",
+        "Ran armed patrols monitoring police arrests plus a Ten-Point Program",
+        "Built Free Breakfast and health clinics before FBI raids fractured the party"
+      ],
+      "dontMixUp": "Do not confuse the Black Panther Party, an urban political and welfare organisation, with the Nation of Islam led earlier by Elijah Muhammad and Malcolm X.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 15.39,
+          "text": "Founded in Oakland, California in October 1966 by Huey P. Newton and Bobby Seale, the Black Panther Party became the most iconic organisation of late-1960s revolutionary Black nationalism."
+        },
+        {
+          "start": 15.93,
+          "end": 32.48,
+          "text": "Wearing black berets and leather jackets, the Panthers exploited legal gun laws to run armed patrols monitoring police arrests across poor neighbourhoods, winning media notoriety while demanding full jobs, housing, and justice in their Ten-Point Program."
+        },
+        {
+          "start": 33.08,
+          "end": 41.96,
+          "text": "Less sensational yet deeply popular were their practical Survival Programs, including free breakfasts for children and community health clinics."
+        },
+        {
+          "start": 42.38,
+          "end": 49.56,
+          "text": "Aggressive police shootouts and secret FBI disruption soon jailed leaders and fractured the party internally."
+        },
+        {
+          "start": 50.11,
+          "end": 55.26,
+          "text": "On Paper Three, the Panthers show both radical pride and harsh state pushback."
+        },
+        {
+          "start": 55.6,
+          "end": 61.17,
+          "text": "Do not mix them up with the Nation of Islam, a religious movement focused on spiritual separatism."
+        }
+      ]
+    },
+    {
+      "num": 10,
+      "slug": "john_f_kennedy",
+      "name": "President John F. Kennedy",
+      "role": "35th President of the United States",
+      "dates": "Pres. 1961–1963",
+      "ktNum": 3,
+      "image": "/images/cold_war/jfk_cuba_address_oval_office_1962.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/usa/john_f_kennedy.mp3",
+      "durationSec": 64.23,
+      "facts": [
+        "Lifted US Vietnam advisers from about 900 to over 16,000 by November 1963",
+        "Backed Strategic Hamlets (1962) and tacitly approved Diem's coup (Nov 1963)",
+        "Proposed the 1963 Civil Rights Bill after Birmingham before his assassination"
+      ],
+      "dontMixUp": "Do not confuse Kennedy, who kept US troops as advisers in Vietnam, with Lyndon Johnson, who sent over 500,000 combat troops after 1964.",
+      "timings": [
+        {
+          "start": 0.2,
+          "end": 13.93,
+          "text": "John F. Kennedy served as thirty-fifth President from 1961 until his assassination on 22 November 1963, deepening American commitments both at home and in Southeast Asia."
+        },
+        {
+          "start": 14.42,
+          "end": 29.94,
+          "text": "On civil rights, Kennedy initially hesitated to alienate southern Democrats, yet events at Ole Miss and Birmingham finally pushed him to send marshals and introduce a bold Civil Rights Bill in June 1963."
+        },
+        {
+          "start": 30.34,
+          "end": 52.57,
+          "text": "In Vietnam, determined not to look weak on Communism, Kennedy raised American military advisers from roughly 900 to more than 16,000, funded the deeply unpopular Strategic Hamlet resettlement plan, and quietly approved the South Vietnamese army coup that killed Ngo Dinh Diem weeks before his own murder."
+        },
+        {
+          "start": 53.03,
+          "end": 57.98,
+          "text": "In exam essays on escalation, Kennedy built the ladder."
+        },
+        {
+          "start": 58.39,
+          "end": 63.94,
+          "text": "Do not mix him up with Lyndon Johnson, who launched open bombing and mass combat deployment."
+        }
+      ]
+    },
+    {
+      "num": 11,
+      "slug": "lyndon_b_johnson",
+      "name": "President Lyndon B. Johnson",
+      "role": "36th President of the United States",
+      "dates": "Pres. 1963–1969",
+      "ktNum": 3,
+      "image": "/units/usa/assets/sources/portraits/johnson.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/usa/lyndon_b_johnson.mp3",
+      "durationSec": 70.51,
+      "facts": [
+        "Signed the 1964 Civil Rights Act, 1965 Voting Rights Act, and 1968 Fair Housing Act",
+        "Used the 1964 Gulf of Tonkin Resolution to launch Rolling Thunder and combat troops",
+        "Saw 500,000+ troops bogged down; quit the 1968 election race after Tet"
+      ],
+      "dontMixUp": "Do not confuse Johnson, who escalated Vietnam and passed landmark civil rights laws, with Richard Nixon, who introduced Vietnamisation in 1969.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 10.18,
+          "text": "Lyndon B. Johnson was thirty-sixth President from 1963 to 1969—a ruler of stark historical paradox."
+        },
+        {
+          "start": 10.79,
+          "end": 28.77,
+          "text": "Using unmatched congressional skill and sympathy after Kennedy's death, Johnson signed the landmark 1964 Civil Rights Act, the 1965 Voting Rights Act, and the 1968 Fair Housing Act, dismantling legal Jim Crow nationwide."
+        },
+        {
+          "start": 29.19,
+          "end": 35.57,
+          "text": "Yet Vietnam consumed his Great Society budget and destroyed his presidency."
+        },
+        {
+          "start": 36.25,
+          "end": 50.33,
+          "text": "Following the disputed August 1964 Gulf of Tonkin incident, Congress handed Johnson blank-cheque war powers, sparking Operation Rolling Thunder bombing and over 500,000 combat troops."
+        },
+        {
+          "start": 50.82,
+          "end": 58.48,
+          "text": "Shock at the January 1968 Tet Offensive shattered public trust, forcing Johnson to abandon re-election."
+        },
+        {
+          "start": 59.07,
+          "end": 63.48,
+          "text": "On Paper Three, he links domestic triumph to foreign quagmire."
+        },
+        {
+          "start": 63.89,
+          "end": 70.24,
+          "text": "Do not mix him up with Richard Nixon, who inherited the war and gradually withdrew ground troops."
+        }
+      ]
+    },
+    {
+      "num": 12,
+      "slug": "ngo_dinh_diem",
+      "name": "Ngo Dinh Diem",
+      "role": "President of South Vietnam",
+      "dates": "Rule 1955–1963",
+      "ktNum": 3,
+      "image": "/units/usa/assets/sources/portraits/diem.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/usa/ngo_dinh_diem.mp3",
+      "durationSec": 62.05,
+      "facts": [
+        "US-backed anti-Communist Catholic leader in overwhelmingly Buddhist South Vietnam",
+        "Reversed peasant land reforms and forced villagers into Strategic Hamlets",
+        "Persecuted Buddhists, fuelling the Vietcong and his November 1963 coup"
+      ],
+      "dontMixUp": "Do not confuse Ngo Dinh Diem, the US-backed ruler of South Vietnam, with Ho Chi Minh, the Communist president leading North Vietnam.",
+      "timings": [
+        {
+          "start": 0.26,
+          "end": 9.45,
+          "text": "Ngo Dinh Diem was the American-backed President of South Vietnam from 1955 until his overthrow and murder in November 1963."
+        },
+        {
+          "start": 9.77,
+          "end": 18.33,
+          "text": "Washington praised Diem purely as a reliable anti-Communist barrier, overlooking deep weaknesses that crippled his regime from within."
+        },
+        {
+          "start": 18.71,
+          "end": 34.89,
+          "text": "A wealthy Catholic ruling a largely Buddhist peasant society, Diem rigged elections, packed government posts with family members, cancelled Viet Minh land reforms, and forced rural families into barbed-wire Strategic Hamlets away from ancestral graves."
+        },
+        {
+          "start": 35.4,
+          "end": 45.92,
+          "text": "When Buddhist monks burned themselves in protest during 1963, Diem's brutal crackdown drove horrified villagers straight toward the Vietcong, formed in 1960."
+        },
+        {
+          "start": 46.49,
+          "end": 51.98,
+          "text": "His murder in a tacitly US-backed army coup left Saigon even less stable."
+        },
+        {
+          "start": 52.61,
+          "end": 57.27,
+          "text": "Exam essays cite Diem to explain why America backed a failing cause."
+        },
+        {
+          "start": 57.56,
+          "end": 61.77,
+          "text": "Do not mix him up with Ho Chi Minh, North Vietnam's popular Communist leader."
+        }
+      ]
+    },
+    {
+      "num": 13,
+      "slug": "ho_chi_minh_and_vo_nguyen_giap",
+      "name": "Ho Chi Minh & Gen. Vo Nguyen Giap",
+      "role": "North Vietnamese Leaders & Strategists",
+      "dates": "War 1954–1975",
+      "ktNum": 3,
+      "image": "/units/usa/assets/sources/portraits/general_giap.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/usa/ho_chi_minh_and_vo_nguyen_giap.mp3",
+      "durationSec": 60.88,
+      "facts": [
+        "United Vietnamese nationalism and Communism against foreign rule",
+        "Used patient guerrilla war, Cu Chi tunnels, and the Ho Chi Minh Trail",
+        "Launched the January 1968 Tet Offensive, breaking American public will"
+      ],
+      "dontMixUp": "Do not confuse Ho Chi Minh and General Giap, leading Hanoi against America, with William Westmoreland, the US commander fighting attrition.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 11.99,
+          "text": "Ho Chi Minh, President of North Vietnam, and General Vo Nguyen Giap, commander of its armed forces, outlasted the world's richest military superpower through patience and terrain."
+        },
+        {
+          "start": 12.62,
+          "end": 24.01,
+          "text": "Blending anti-colonial nationalism with Communist discipline, they supplied southern Vietcong fighters relentlessly along the camouflaged Ho Chi Minh Trail running through Laos and Cambodia."
+        },
+        {
+          "start": 24.57,
+          "end": 39.34,
+          "text": "Knowing conventional battles favoured American firepower, Giap ordered guerrillas to strike suddenly, hide among villages, slip into 250 kilometres of Cu Chi tunnels, and hang close to American units to block heavy airstrikes."
+        },
+        {
+          "start": 39.89,
+          "end": 49.54,
+          "text": "Although the January 1968 Tet Offensive cost heavy Communist casualties, its television shock convinced American voters the war was unwinnable."
+        },
+        {
+          "start": 50.09,
+          "end": 51.08,
+          "text": "On Paper Three, they explain why superior weapons failed."
+        },
+        {
+          "start": 51.32,
+          "end": 60.61,
+          "text": "Do not mix them up with General Westmoreland, whose attrition strategy underestimated Vietnamese resolve."
+        }
+      ]
+    },
+    {
+      "num": 14,
+      "slug": "general_william_westmoreland",
+      "name": "General William Westmoreland",
+      "role": "Commander of US Forces in Vietnam (MACV)",
+      "dates": "Command 1964–1968",
+      "ktNum": 3,
+      "image": "/units/usa/assets/sources/portraits/westmoreland.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/usa/general_william_westmoreland.mp3",
+      "durationSec": 59.66,
+      "facts": [
+        "Directed Search and Destroy raids judging success by enemy body counts",
+        "Oversaw Operation Ranch Hand defoliants like Agent Orange and napalm",
+        "Promised light at the tunnel's end right before the 1968 Tet Offensive"
+      ],
+      "dontMixUp": "Do not confuse General Westmoreland, senior US commander in Vietnam, with Lieutenant William Calley, the junior officer at My Lai.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 11.21,
+          "text": "General William Westmoreland commanded American military forces in Vietnam from 1964 until mid-1968, championing a high-tech strategy of attrition."
+        },
+        {
+          "start": 11.71,
+          "end": 27.94,
+          "text": "Convinced massive firepower could break Communist morale, he deployed helicopter-borne Search and Destroy missions, chemical defoliants such as Agent Orange under Operation Ranch Hand, and devastating napalm strikes, measuring victory by daily body counts."
+        },
+        {
+          "start": 28.43,
+          "end": 40.5,
+          "text": "In practice, Zippo raids burning villages and mounting civilian deaths alienated the very South Vietnamese peasants America claimed to protect, while raw conscript morale steadily eroded."
+        },
+        {
+          "start": 41.17,
+          "end": 49.77,
+          "text": "Weeks after Westmoreland assured Congress there was light at the end of the tunnel, the January 1968 Tet Offensive shattered his credibility."
+        },
+        {
+          "start": 50.15,
+          "end": 53.46,
+          "text": "Exam answers link him directly to tactical failure."
+        },
+        {
+          "start": 53.79,
+          "end": 59.37,
+          "text": "Do not mix Westmoreland up with Lieutenant Calley, the junior platoon leader responsible for My Lai."
+        }
+      ]
+    },
+    {
+      "num": 15,
+      "slug": "lieutenant_william_calley",
+      "name": "Lieutenant William Calley",
+      "role": "Platoon Leader at the My Lai Massacre",
+      "dates": "Massacre Mar 1968 · Trial 1971",
+      "ktNum": 4,
+      "image": "/units/usa/assets/sources/portraits/william_calley.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/usa/lieutenant_william_calley.mp3",
+      "durationSec": 63.13,
+      "facts": [
+        "Ordered the killing of 347 to 504 unarmed villagers on 16 March 1968",
+        "Halted only after helicopter pilot Hugh Thompson intervened on scene",
+        "Exposed by Seymour Hersh (Nov 1969), fuelling mass anti-war revulsion"
+      ],
+      "dontMixUp": "Do not confuse William Calley, the convicted junior officer of Charlie Company, with General Westmoreland, who directed overall war strategy.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 11.76,
+          "text": "Second Lieutenant William Calley led a Charlie Company platoon during the My Lai Massacre of 16 March 1968—the worst American war atrocity exposed during the conflict."
+        },
+        {
+          "start": 12.14,
+          "end": 26.21,
+          "text": "Entering the hamlet expecting Vietcong fighters but finding none, Calley ordered soldiers to murder between 347 and 504 unarmed civilians, overwhelmingly women, children, and elderly men."
+        },
+        {
+          "start": 26.64,
+          "end": 36.12,
+          "text": "The slaughter stopped only when army helicopter pilot Hugh Thompson Junior landed between troops and villagers and ordered his crew to protect the survivors."
+        },
+        {
+          "start": 36.63,
+          "end": 47.37,
+          "text": "Military chiefs buried the truth for twenty months until journalist Seymour Hersh exposed it in November 1969, triggering outrage across campuses and living rooms."
+        },
+        {
+          "start": 47.78,
+          "end": 52.32,
+          "text": "Calley was the sole soldier convicted, serving minimal house arrest."
+        },
+        {
+          "start": 52.86,
+          "end": 56.7,
+          "text": "His case turns Vietnam debates towards moral collapse."
+        },
+        {
+          "start": 56.86,
+          "end": 62.38,
+          "text": "Do not mix him up with Westmoreland, the senior commander who shaped army strategy."
+        }
+      ]
+    },
+    {
+      "num": 16,
+      "slug": "richard_nixon_and_henry_kissinger",
+      "name": "President Richard Nixon & Henry Kissinger",
+      "role": "US President & Chief Peace Negotiator",
+      "dates": "Term 1969–1974",
+      "ktNum": 4,
+      "image": "/units/usa/assets/sources/portraits/nixon.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/usa/richard_nixon_and_henry_kissinger.mp3",
+      "durationSec": 62.27,
+      "facts": [
+        "Launched Vietnamisation, handing combat back to South Vietnamese forces",
+        "Secretly bombed Cambodia (sparking 1970 Kent State deaths) and Hanoi (1972)",
+        "Signed the January 1973 Paris Peace Accords; Saigon fell in April 1975"
+      ],
+      "dontMixUp": "Do not confuse Nixon and Kissinger, who negotiated US withdrawal after 1969, with Johnson, who committed half a million combat troops earlier.",
+      "timings": [
+        {
+          "start": 0.25,
+          "end": 12.77,
+          "text": "President Richard Nixon and his National Security Adviser Henry Kissinger inherited an exhausting war in 1969, promising peace with honour while expanding bombing behind the scenes."
+        },
+        {
+          "start": 13.24,
+          "end": 27.21,
+          "text": "Through Vietnamisation, Nixon steadily pulled American troops home while training and arming South Vietnam's army to fight alone, appealing to his conservative Silent Majority against noisy anti-war marches."
+        },
+        {
+          "start": 27.72,
+          "end": 37.75,
+          "text": "Yet secret bombing and invasion of Cambodia sparked furious campus protests—culminating in four student deaths at Kent State in May 1970."
+        },
+        {
+          "start": 38.35,
+          "end": 49.56,
+          "text": "After intense December 1972 Christmas Bombings, Kissinger concluded the January 1973 Paris Peace Accords with Le Duc Tho, ending direct American combat."
+        },
+        {
+          "start": 50.11,
+          "end": 56.21,
+          "text": "Barely two years later, Saigon fell to North Vietnam on 30 April 1975."
+        },
+        {
+          "start": 56.64,
+          "end": 61.74,
+          "text": "Do not mix Nixon and Kissinger up with Johnson, who escalated the ground war earlier."
+        }
+      ]
+    }
+  ]
+}

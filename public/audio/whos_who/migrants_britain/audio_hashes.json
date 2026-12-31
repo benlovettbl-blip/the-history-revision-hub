@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "clips": {
+    "paul_stephenson": {
+      "hash": "bd659a013478fecb",
+      "bytes": 243981,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:09:02.602Z"
+    },
+    "claudia_jones": {
+      "hash": "6552687c5d674e6c",
+      "bytes": 242253,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:09:03.100Z"
+    },
+    "crichlow_jones_lecointe_howe": {
+      "hash": "e28d2f445076cf85",
+      "bytes": 241005,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:09:03.630Z"
+    },
+    "israel_zangwill": {
+      "hash": "0d8d183f6afc5252",
+      "bytes": 244845,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:09:05.350Z"
+    },
+    "jayaben_desai": {
+      "hash": "2af1f24f599bc586",
+      "bytes": 250893,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:09:05.848Z"
+    },
+    "reverend_bruce_kenrick": {
+      "hash": "de19d5da3eac2c2c",
+      "bytes": 243693,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:09:06.386Z"
+    },
+    "john_blanke": {
+      "hash": "3109560c148e91dc",
+      "bytes": 233037,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:09:25.894Z"
+    },
+    "sir_cornelius_vermuyden": {
+      "hash": "5d4d006c2e6ead51",
+      "bytes": 236205,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:09:26.438Z"
+    },
+    "ignatius_sancho": {
+      "hash": "9387f1bb355eaebb",
+      "bytes": 236013,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:09:26.974Z"
+    },
+    "william_cuffay": {
+      "hash": "ce89687c69a18d65",
+      "bytes": 238989,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:09:27.485Z"
+    },
+    "south_asian_ayahs_and_lascars": {
+      "hash": "6901caa7ccd3e759",
+      "bytes": 236301,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:09:27.991Z"
+    },
+    "licoricia_of_winchester": {
+      "hash": "319d706463a803e6",
+      "bytes": 263757,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:09:56.694Z"
+    },
+    "flemish_walloon_strangers": {
+      "hash": "80ca3f35c2a0f23b",
+      "bytes": 268077,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:09:57.295Z"
+    },
+    "huguenot_refugees": {
+      "hash": "4e2029832524c29c",
+      "bytes": 247053,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:09:57.809Z"
+    },
+    "olaudah_equiano": {
+      "hash": "7ba2cb60ba7b27f1",
+      "bytes": 238221,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:09:58.289Z"
+    },
+    "mary_seacole": {
+      "hash": "2bf928e43a79fffb",
+      "bytes": 247917,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:09:58.778Z"
+    }
+  }
+}

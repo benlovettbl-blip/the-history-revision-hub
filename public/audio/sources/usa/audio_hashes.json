@@ -651,6 +651,76 @@
       "voiceKey": "female_historian",
       "badge": "Excerpt from the Black Panther P…",
       "updatedAt": "2026-11-30T07:48:11.986Z"
+    },
+    "lesson_1_3_exam_src_1_2b502d": {
+      "hash": "b56baec955fd69e9",
+      "bytes": 75405,
+      "voiceKey": "aw_homestead_woman",
+      "badge": "US Archive Voice",
+      "updatedAt": "2026-12-31T15:03:22.466Z"
+    },
+    "lesson_1_3_exam_src_2_45a0dc": {
+      "hash": "4b28a05bdeee6427",
+      "bytes": 117933,
+      "voiceKey": "aw_frontier_editor",
+      "badge": "US Primary Source",
+      "updatedAt": "2026-12-31T15:04:22.935Z"
+    },
+    "lesson_2_3_exam_src_1_f65165": {
+      "hash": "118a410eb80afe7b",
+      "bytes": 44877,
+      "voiceKey": "aw_frontier_editor",
+      "badge": "US Primary Source",
+      "updatedAt": "2026-12-31T15:04:23.228Z"
+    },
+    "lesson_2_3_exam_src_2_7ed5b3": {
+      "hash": "e11a01bee4e92ca6",
+      "bytes": 218637,
+      "voiceKey": "aw_frontier_editor",
+      "badge": "US Primary Source",
+      "updatedAt": "2026-12-31T15:04:23.710Z"
+    },
+    "lesson_2_4_exam_src_1_7c92f1": {
+      "hash": "461b215db8c6b147",
+      "bytes": 51597,
+      "voiceKey": "aw_frontier_editor",
+      "badge": "US Primary Source",
+      "updatedAt": "2026-12-31T15:04:23.980Z"
+    },
+    "lesson_2_4_exam_src_2_f57ac3": {
+      "hash": "1263faeb4eb30b5b",
+      "bytes": 62925,
+      "voiceKey": "aw_frontier_editor",
+      "badge": "US Primary Source",
+      "updatedAt": "2026-12-31T15:04:24.248Z"
+    },
+    "lesson_3_3_exam_src_1_86df26": {
+      "hash": "bc86c18715f885c1",
+      "bytes": 41037,
+      "voiceKey": "aw_frontier_editor",
+      "badge": "US Primary Source",
+      "updatedAt": "2026-12-31T15:04:24.469Z"
+    },
+    "lesson_3_3_exam_src_2_4c733f": {
+      "hash": "49106d8c7a997db6",
+      "bytes": 148845,
+      "voiceKey": "aw_frontier_editor",
+      "badge": "US Primary Source",
+      "updatedAt": "2026-12-31T15:04:24.827Z"
+    },
+    "lesson_2_4_exam_interp_2_cdeb26": {
+      "hash": "ce9374bf4dde12e0",
+      "bytes": 94605,
+      "voiceKey": "female_historian",
+      "badge": "British Historian · Interp 2",
+      "updatedAt": "2026-12-31T15:04:52.374Z"
+    },
+    "lesson_2_4_exam_interp_1_4a865a": {
+      "hash": "5feadaaa54078cc6",
+      "bytes": 126093,
+      "voiceKey": "male_historian",
+      "badge": "British Historian · Interp 1",
+      "updatedAt": "2026-12-31T15:05:02.176Z"
     }
   }
 }

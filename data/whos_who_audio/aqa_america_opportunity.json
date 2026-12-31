@@ -1,0 +1,283 @@
+{
+  "unitId": "aqa_america_opportunity",
+  "title": "Paper 1A: America, 1920–1973: Opportunity and Inequality",
+  "board": "AQA 8145",
+  "setLabels": [
+    "Figures 1–8",
+    "Figures 9–16"
+  ],
+  "figures": [
+    {
+      "num": 1,
+      "slug": "henry_ford",
+      "name": "Henry Ford",
+      "role": "Automaker & Mass-Production Pioneer",
+      "dates": "1863–1947",
+      "ktNum": 1,
+      "image": "/images/aqa_america_opportunity/ki_henry_ford.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Built the moving assembly line cutting Model T costs so millions could buy one",
+        "Sparked boom-era multiplier growth across steel, rubber, glass, oil, and roads",
+        "Paid five dollars a day yet blocked independent trade unions until 1941"
+      ],
+      "dontMixUp": "Don't present Ford purely as a boom hero—historians also challenge his rigid factory discipline, anti-union violence, and exclusion of struggling farmers.",
+      "script": "Henry Ford, founder of the Ford Motor Company, transformed American industry and daily life during the 1920s economic boom. By perfecting the moving assembly line, he built a Model T car in ninety-three minutes and slashed its price so ordinary families could buy one using hire purchase. His output created a powerful cycle of prosperity, boosting steel, rubber, glass, oil, and road-building jobs nationwide. Yet opportunity had sharp edges: Ford demanded exhausting repetitive labour, opposed independent trade unions until 1941, and never lifted struggling farmers or old textile towns. In AQA interpretation questions, Ford helps explain why one historian celebrates mass consumer prosperity while another stresses worker exploitation and uneven wealth. Don't mix him up with Republican presidents: Ford drove innovation from the factory floor, not laissez-faire tax cuts."
+    },
+    {
+      "num": 2,
+      "slug": "bessie_smith",
+      "name": "Bessie Smith",
+      "role": "Blues Vocalist & Roaring Twenties Icon",
+      "dates": "1894–1937",
+      "ktNum": 1,
+      "image": "/images/aqa_america_opportunity/ki_bessie_smith.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Sold millions of blues records during the 1920s jazz and radio boom",
+        "Showcased African American creativity alongside the Harlem Renaissance",
+        "Still endured strict Jim Crow segregation, unequal pay, and travel bans offstage"
+      ],
+      "dontMixUp": "Don't treat Bessie Smith's fame as proof of racial equality—compare her booming record sales with Cotton Club segregation and 1920s lynching.",
+      "script": "Bessie Smith, crowned the Empress of the Blues, embodied both the cultural brilliance and racial contradictions of 1920s America. Through booming record sales, live theatres, and radio, she carried African American blues music across the nation alongside the Harlem Renaissance and the Jazz Age. For young listeners, her voice symbolised modern urban energy and women's growing artistic independence. Yet offstage, Jim Crow laws still barred Black performers from white hotels, restaurants, and equal contracts, proving entertainment fame did not erase segregation or Ku Klux Klan terror. In interpretation answers, Smith lets you test optimistic views of a roaring golden age against historians emphasising deep racial division. Don't mix up her cultural breakthrough with political equality: white audiences bought her records while southern states still denied Black citizens equal rights."
+    },
+    {
+      "num": 3,
+      "slug": "al_capone",
+      "name": "Al Capone",
+      "role": "Chicago Mob Boss During Prohibition",
+      "dates": "1925–1931",
+      "ktNum": 1,
+      "image": "/images/aqa_america_opportunity/ki_al_capone.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Profited massively from illegal speakeasies and bootlegging across Chicago",
+        "Corrupted police, judges, and politicians while eliminating rival gangs",
+        "Linked to the 1929 St Valentine's Day Massacre before a 1931 tax conviction"
+      ],
+      "dontMixUp": "Don't say Prohibition jailed Capone for murder or selling alcohol directly—federal agents finally convicted him of income tax evasion in 1931.",
+      "script": "Al Capone dominated Chicago organised crime during Prohibition, turning the 1920 ban on alcohol into a violent multi-million-dollar empire. Supplying thousands of hidden speakeasies with bootlegged liquor, he bribed police officers, judges, and mayors so witnesses refused to testify against him. Public revulsion peaked after the February 1929 St Valentine's Day Massacre, when gunmen slaughtered seven rival gangsters in a Chicago garage. Unable to nail him for murder or bootlegging, federal agents finally jailed Capone in 1931 for income tax evasion. In causation essays, Capone explains why Prohibition backfired so badly: instead of improving morality, it funded gang violence, spread corruption, and accelerated repeal via the 1933 Twenty-First Amendment. Don't mix him up with Sacco and Vanzetti: Capone ran real violent crime, whereas they were convicted amid anti-immigrant hysteria."
+    },
+    {
+      "num": 4,
+      "slug": "sacco_and_vanzetti",
+      "name": "Nicola Sacco & Bartolomeo Vanzetti",
+      "role": "Italian Immigrant Anarchists Tried in 1921",
+      "dates": "1920–1927",
+      "ktNum": 1,
+      "image": "/images/aqa_america_opportunity/ki_sacco_vanzetti.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Arrested for a 1920 Massachusetts payroll robbery and murder amid Red Scare panic",
+        "Judge openly mocked their Italian origins and radical anarchist beliefs",
+        "Executed in August 1927 despite weak evidence and worldwide protests"
+      ],
+      "dontMixUp": "Don't mix up Sacco and Vanzetti's 1920s anti-immigrant Red Scare trial with Joseph McCarthy's 1950s Cold War Senate hearings against alleged Soviet spies.",
+      "script": "Nicola Sacco and Bartolomeo Vanzetti were two Italian immigrant anarchists whose 1921 murder trial exposed intolerance in booming 1920s America. Arrested during the post-war Red Scare for a deadly robbery in Massachusetts, the pair faced a hostile judge and flimsy eyewitness evidence, yet their radical politics and foreign accents dominated the courtroom. Despite global protests and another man's confession, they were executed in August 1927. Paired with the 1921 Emergency Quota Act and 1924 National Origins Act, their fate anchors exam essays showing why prosperity did not mean equal opportunity for southern and eastern European newcomers. In interpretation tasks, they challenge glowing claims about tolerant American freedom. Don't mix up their 1920s Red Scare trial with Senator McCarthy's 1950s Cold War hearings targeting government employees and Hollywood."
+    },
+    {
+      "num": 5,
+      "slug": "herbert_hoover",
+      "name": "Herbert Hoover",
+      "role": "31st US President During the Crash & Depression",
+      "dates": "Pres. 1929–1933",
+      "ktNum": 2,
+      "image": "/images/aqa_america_opportunity/ki_herbert_hoover.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Preached rugged individualism and rejected direct federal unemployment relief",
+        "Passed Hawley-Smoot tariffs and late 1932 RFC loans that proved too little, too late",
+        "Saw shantytowns dubbed Hoovervilles and lost heavily after the 1932 Bonus Army clash"
+      ],
+      "dontMixUp": "Don't claim Hoover did absolutely nothing—note his late 1932 Reconstruction Finance Corporation loans, which contrasted sharply with Roosevelt's direct federal jobs and relief.",
+      "script": "Herbert Hoover served as President from 1929 to 1933 and bore the political blame for the Great Depression. Following the October 1929 Wall Street Crash, Hoover clung to Republican laissez-faire ideas and rugged individualism, arguing charity rather than Washington should feed jobless families. Although he eventually backed public-works spending and the 1932 Reconstruction Finance Corporation to lend money to banks, millions lost homes and gathered in shantytowns angrily nicknamed Hoovervilles. When troops violently cleared the protesting Bonus Army veterans from Washington in summer 1932, his public standing collapsed. For AQA cause-and-effect questions, Hoover explains Franklin Roosevelt's landslide 1932 victory and the dramatic shift toward federal intervention. Don't confuse Hoover with someone who tried zero measures—his remedies were simply too cautious, too indirect, and too late."
+    },
+    {
+      "num": 6,
+      "slug": "franklin_d_roosevelt",
+      "name": "Franklin D. Roosevelt",
+      "role": "32nd US President & Architect of the New Deal",
+      "dates": "Pres. 1933–1945",
+      "ktNum": 2,
+      "image": "/images/aqa_america_opportunity/ki_franklin_roosevelt.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Launched the Hundred Days, Emergency Banking Act, and reassuring Fireside Chats",
+        "Created Alphabet Agencies (CCC, AAA, TVA, WPA) plus Social Security and Wagner Act",
+        "Still left southern Jim Crow intact to protect Democratic votes in Congress"
+      ],
+      "dontMixUp": "Don't treat Roosevelt's New Deal as a total recovery—historians note unemployment stayed high until Second World War production exploded after 1940.",
+      "script": "Franklin D. Roosevelt transformed the presidency during the Great Depression and Second World War, serving from 1933 to 1945. Opening with his energetic Hundred Days, he shut fragile banks under the Emergency Banking Act, restored public trust through radio Fireside Chats, and built Alphabet Agencies such as the CCC, TVA, AAA, and WPA. His Second New Deal added lasting cornerstones: the Wagner Act protecting unions and the 1935 Social Security Act. Yet balanced exam evaluation requires limits too. Dependent on southern Democratic votes, Roosevelt refused to back federal anti-lynching laws, and full employment returned only with wartime arms orders. In interpretation questions, Roosevelt sits right between praise for saving capitalism and criticism for incomplete reform. Don't mix up his interventionist New Deal with Hoover's cautious laissez-faire approach."
+    },
+    {
+      "num": 7,
+      "slug": "frances_perkins",
+      "name": "Frances Perkins",
+      "role": "US Labor Secretary & First Female Cabinet Member",
+      "dates": "1933–1945",
+      "ktNum": 2,
+      "image": "/images/aqa_america_opportunity/ki_frances_perkins.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Became the first woman ever appointed to a US presidential Cabinet in 1933",
+        "Engineered the 1935 Social Security Act and 1938 Fair Labor Standards Act",
+        "Achieved federal welfare breakthroughs even as NRA codes paid women less"
+      ],
+      "dontMixUp": "Don't mix up Frances Perkins (Cabinet architect of Social Security and labour law) with Mary McLeod Bethune, who led Roosevelt's informal Black Cabinet and youth aid.",
+      "script": "Frances Perkins made American history in 1933 as the first woman ever appointed to a presidential Cabinet, serving as Franklin Roosevelt's Labor Secretary until 1945. Drawing on years of industrial safety campaigning, she championed the core laws of the Second New Deal: the 1935 Social Security Act creating pensions and unemployment insurance, the Wagner Act defending collective bargaining, and the 1938 Fair Labor Standards Act introducing a minimum wage and forty-hour week. Yet Perkins also highlights the New Deal's uneven record for ordinary women, since many NRA codes allowed lower female pay and domestic workers missed Social Security benefits. In AQA evaluation essays, she shows individual reform shaping permanent government power. Don't mix her up with Mary McLeod Bethune: Perkins held formal Cabinet office, whereas Bethune advised through the Black Cabinet."
+    },
+    {
+      "num": 8,
+      "slug": "mary_mcleod_bethune",
+      "name": "Mary McLeod Bethune",
+      "role": "Educator & Head of FDR's Black Cabinet",
+      "dates": "1875–1955",
+      "ktNum": 2,
+      "image": "/images/aqa_america_opportunity/ki_mary_mcleod_bethune.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Directed Negro Affairs at the National Youth Administration under the New Deal",
+        "Led Roosevelt's informal Black Cabinet securing training and relief funds",
+        "Worked alongside deep limits as AAA policies displaced Black sharecroppers"
+      ],
+      "dontMixUp": "Don't confuse Bethune's Depression-era New Deal advisory role with Fannie Lou Hamer's 1960s grassroots voting-rights protests against Mississippi terror.",
+      "script": "Mary McLeod Bethune, a respected African American educator, became the highest-ranking Black woman in Franklin Roosevelt's administration during the New Deal. As Director of Negro Affairs at the National Youth Administration and leader of Roosevelt's informal Black Cabinet, she pushed federal agencies to channel vital training grants, scholarships, and emergency jobs toward Black families hit hardest by the Depression. Her direct friendship with Eleanor Roosevelt gave African Americans an unprecedented voice inside Washington. Still, Bethune's gains stood beside brutal exclusions: AAA subsidies pushed thousands of Black sharecroppers off southern land, and farm and domestic workers were cut out of Social Security. In AQA essays judging New Deal effectiveness, Bethune provides essential balanced nuance. Don't mix her up with Fannie Lou Hamer: Bethune lobbied inside 1930s Washington, while Hamer fought on 1960s Mississippi streets."
+    },
+    {
+      "num": 9,
+      "slug": "huey_long",
+      "name": "Huey Long",
+      "role": "Louisiana Senator & Share Our Wealth Critic",
+      "dates": "1893–1935",
+      "ktNum": 2,
+      "image": "/images/aqa_america_opportunity/ki_huey_long.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Built wide appeal attacking Roosevelt's New Deal for not helping the poor enough",
+        "Proposed Share Our Wealth caps on personal fortunes and guaranteed family incomes",
+        "Pressured FDR toward bolder 1935 Second New Deal taxation and welfare"
+      ],
+      "dontMixUp": "Don't lump Huey Long together with Republican business critics—wealthy conservatives said FDR went too far, whereas Long attacked from the left saying he hadn't gone far enough.",
+      "script": "Huey Long, Governor and US Senator from Louisiana, became Franklin Roosevelt's most dangerous left-wing rival before his assassination in 1935. While rich industrialists denounced the New Deal as creeping socialism, Long attacked from the opposite side, claiming Roosevelt failed to redistribute enough wealth to desperate workers and farmers. His wildly popular Share Our Wealth clubs proposed confiscating giant fortunes above a strict cap to guarantee every family a home, a car, a radio, and free college education. Millions joined before he was shot dead in September 1935. In causation and opposition essays, Long explains why Roosevelt shifted left in the Second New Deal, adding steeper taxes and Social Security to blunt populist rivals. Don't confuse him with Liberty League conservatives: Long wanted far more radical redistribution, not less."
+    },
+    {
+      "num": 10,
+      "slug": "a_philip_randolph",
+      "name": "A. Philip Randolph",
+      "role": "Black Union Leader & March Organiser",
+      "dates": "1889–1979",
+      "ktNum": 2,
+      "image": "/images/aqa_america_opportunity/ki_a_philip_randolph.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Led the Brotherhood of Sleeping Car Porters linking labour rights to civil rights",
+        "Threatened a 1941 March on Washington, forcing FDR's Executive Order 8802",
+        "Helped organise the historic August 1963 March on Washington for Jobs and Freedom"
+      ],
+      "dontMixUp": "Don't place Randolph only in the 1963 March—his 1941 wartime threat forced the first major federal anti-discrimination order since Reconstruction.",
+      "script": "A. Philip Randolph forged the vital bridge between Black labour organisation and mass civil rights protest across four decades. As president of the Brotherhood of Sleeping Car Porters, he turned economic leverage into political pressure. In 1941, furious that Black workers were shut out of booming defence factories, Randolph threatened to march 100,000 protesters on Washington during the Double V campaign. Alarmed by global embarrassment on the brink of war, President Roosevelt signed Executive Order 8802 banning racial discrimination in defence plants. Twenty-two years later, Randolph helped organise the August 1963 March on Washington for Jobs and Freedom. For continuity-and-cause essays, he shows Second World War activism laid direct foundations for the 1960s movement. Don't mix up his long economic strategy with King's southern church-led boycotts: they reinforced each other."
+    },
+    {
+      "num": 11,
+      "slug": "joseph_mccarthy",
+      "name": "Senator Joseph McCarthy",
+      "role": "Republican Senator & Anti-Communist Campaigner",
+      "dates": "1908–1957",
+      "ktNum": 3,
+      "image": "/images/aqa_america_opportunity/ki_joseph_mccarthy.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Claimed in 1950 to hold a list of Communists inside the US State Department",
+        "Fuelled Second Red Scare fear amid Korean War panic and Rosenberg spy trials",
+        "Collapsed after televised 1954 Army-McCarthy hearings exposed his bullying"
+      ],
+      "dontMixUp": "Don't confuse McCarthy's Senate hearings with the House Un-American Activities Committee (HUAC), which led the earlier 1947 Hollywood blacklist interrogations.",
+      "script": "Senator Joseph McCarthy, a Wisconsin Republican, gave his name to the anti-communist witch-hunt that gripped early 1950s America. In February 1950, exploiting Cold War panic over the Soviet atomic bomb, Communist China, the Alger Hiss case, and the Korean War, he claimed to possess a list of Communists working inside the State Department. Though he never proved a single spy inside his Senate committee, McCarthy ruined careers, silenced critics, and bred conformity even amid post-war suburban affluence. His fall came swiftly in 1954, when live television broadcasts of the Army-McCarthy hearings exposed his bullying tactics to millions of viewers. In interpretation essays, McCarthy reveals fear thriving inside booming 1950s democracy. Don't mix up his Senate committee with HUAC in the House of Representatives, which had already interrogated Hollywood writers in 1947."
+    },
+    {
+      "num": 12,
+      "slug": "rosa_parks",
+      "name": "Rosa Parks",
+      "role": "NAACP Secretary & Bus Boycott Catalyst",
+      "dates": "1913–2005",
+      "ktNum": 3,
+      "image": "/images/aqa_america_opportunity/ki_rosa_parks.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Served as a trained Montgomery NAACP secretary before her December 1955 arrest",
+        "Refused to surrender her bus seat to a white passenger, sparking a 381-day boycott",
+        "Helped trigger Browder v. Gayle (1956), outlawing segregated Montgomery buses"
+      ],
+      "dontMixUp": "Don't portray Rosa Parks simply as a tired lone seamstress—she was an experienced NAACP organiser working inside a planned boycott led alongside Jo Ann Robinson.",
+      "script": "Rosa Parks sparked the landmark Montgomery Bus Boycott on 1 December 1955, launching the modern mass Civil Rights Movement. When a white driver ordered her to vacate her seat in the middle section of a segregated Alabama bus, Parks quietly refused and was arrested. That courageous moment was no random accident: she was an experienced secretary of the Montgomery NAACP, and overnight Jo Ann Robinson's Women's Political Council distributed thousands of leaflets calling Black commuters to boycott the buses. For 381 days, African Americans carpooled and walked until lost fares and the 1956 Supreme Court ruling Browder versus Gayle outlawed bus segregation. In cause-and-effect answers, Parks proves disciplined local organisation turned legal rulings into real victory. Don't mix her up with a lone tired passer-by: her activism was strategic and deeply rooted."
+    },
+    {
+      "num": 13,
+      "slug": "martin_luther_king_jr",
+      "name": "Dr Martin Luther King Jr.",
+      "role": "SCLC Leader & Non-Violent Civil Rights Voice",
+      "dates": "1929–1968",
+      "ktNum": 3,
+      "image": "/images/aqa_america_opportunity/ki_martin_luther_king.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Led SCLC non-violent protests in Montgomery, Birmingham (1963), and Selma (1965)",
+        "Delivered the I Have a Dream speech at the 1963 March on Washington",
+        "Helped win the 1964 Civil Rights Act and 1965 Voting Rights Act before his 1968 murder"
+      ],
+      "dontMixUp": "Don't freeze King in 1963—after 1965 he tackled northern poverty in Chicago and opposed the Vietnam War, clashing with Black Power critics before his 1968 assassination.",
+      "script": "Doctor Martin Luther King Junior led the Southern Christian Leadership Conference and became the defining voice of non-violent civil rights between 1955 and 1968. Drawing on Christian morality and Gandhi's peaceful resistance, King organised boycotts and marches in Montgomery, Birmingham in 1963, and Selma in 1965, deliberately exposing white supremacist violence before national television cameras. His eloquence at the 1963 March on Washington helped persuade President Lyndon Johnson to pass the 1964 Civil Rights Act and 1965 Voting Rights Act. Yet examiners reward balance: after 1965, King struggled against entrenched northern housing poverty in Chicago and lost younger activists to Black Power before his murder in April 1968. Don't mix up his southern legal victories with Malcolm X's northern Black Nationalism: King pursued integration through non-violence."
+    },
+    {
+      "num": 14,
+      "slug": "fannie_lou_hamer",
+      "name": "Fannie Lou Hamer",
+      "role": "Mississippi Sharecropper & Voting Rights Leader",
+      "dates": "1917–1977",
+      "ktNum": 3,
+      "image": "/images/aqa_america_opportunity/ki_fannie_lou_hamer.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Evicted from her Mississippi plantation and brutally beaten for registering Black voters",
+        "Co-founded the Mississippi Freedom Democratic Party during 1964 Freedom Summer",
+        "Shamed Washington on live television, building unstoppable pressure for the 1965 Act"
+      ],
+      "dontMixUp": "Don't assume the July 1964 Civil Rights Act solved southern racism—Hamer's televised August 1964 testimony proved voting terror still demanded the 1965 Voting Rights Act.",
+      "script": "Fannie Lou Hamer, a Mississippi sharecropper and SNCC field organiser, embodied the grassroots courage behind the 1965 Voting Rights Act. Fired from her plantation home for daring to register to vote in 1962, she survived a brutal jailhouse beating in Winona that left her permanently injured. Undeterred, she co-founded the Mississippi Freedom Democratic Party during the 1964 Freedom Summer and challenged the state's all-white delegation at the Democratic National Convention that August. Her raw televised speech, ending with the line about questioning America as the land of the free, shook viewers nationwide and kept President Johnson under intense pressure until he signed the Voting Rights Act of 1965. In AQA evaluation answers, Hamer proves working-class women drove change. Don't mix her up with Rosa Parks: Parks launched 1955 bus resistance, whereas Hamer broke voting terror."
+    },
+    {
+      "num": 15,
+      "slug": "malcolm_x",
+      "name": "Malcolm X",
+      "role": "Nation of Islam Spokesperson & Black Nationalist",
+      "dates": "1925–1965",
+      "ktNum": 3,
+      "image": "/images/aqa_america_opportunity/ki_malcolm_x.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Preached Black pride, self-defence, and economic independence for the Nation of Islam",
+        "Criticised non-violent integration as too slow for northern ghetto poverty",
+        "Softened his view of racial cooperation after Mecca in 1964 before his 1965 murder"
+      ],
+      "dontMixUp": "Don't confuse Malcolm X with Stokely Carmichael or the Black Panthers—Malcolm X inspired Black Power intellectually, yet was assassinated in February 1965 before they rose.",
+      "script": "Malcolm X emerged as the sharpest alternative to non-violent integration during the early 1960s. Speaking powerfully as a Nation of Islam minister, he addressed northern Black communities frustrated by police brutality, poor schools, and ghetto poverty that southern courtroom victories left untouched. Where Martin Luther King urged turning the other cheek and seeking integration, Malcolm X championed Black pride, cultural self-reliance, and self-defence by any means necessary. In 1964, after leaving the Nation of Islam and visiting Mecca, he broadened his vision toward universal human rights and cooperation across races before rivals assassinated him in February 1965. In interpretation essays, he illuminates why civil rights split after 1965. Don't mix him up with Stokely Carmichael or the Black Panthers: Malcolm X laid the foundation they later built on."
+    },
+    {
+      "num": 16,
+      "slug": "betty_friedan",
+      "name": "Betty Friedan",
+      "role": "Author & Co-Founder of NOW",
+      "dates": "1921–2006",
+      "ktNum": 3,
+      "image": "/images/aqa_america_opportunity/ki_betty_friedan.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Published The Feminine Mystique (1963) naming suburban women's frustration",
+        "Co-founded the National Organization for Women (NOW) in 1966 for legal equality",
+        "Backed Equal Pay, Title IX (1972), and the Equal Rights Amendment campaign"
+      ],
+      "dontMixUp": "Don't assume Friedan spoke for every American woman—Black and working-class women raised economic priorities, while Phyllis Schlafly rallied conservative opposition to stop the ERA.",
+      "script": "Betty Friedan ignited America's second-wave feminist movement from the 1960s into the early 1970s. Her 1963 bestseller, The Feminine Mystique, gave a name to the frustration felt by college-educated suburban housewives trapped in purely domestic roles after the post-war boom. Three years later, she co-founded the National Organization for Women, or NOW, lobbying courts and Congress to enforce the 1963 Equal Pay Act and end workplace sex discrimination. Alongside wider protests, NOW helped push forward Title IX in 1972 and the Equal Rights Amendment campaign, even as Roe versus Wade transformed reproductive law in 1973. In AQA evaluation essays, keep balance: critics noted Friedan centred white middle-class concerns, while Phyllis Schlafly mobilised conservative women to defeat the ERA. Don't mix her up with Frances Perkins's 1930s welfare reforms."
+    }
+  ]
+}

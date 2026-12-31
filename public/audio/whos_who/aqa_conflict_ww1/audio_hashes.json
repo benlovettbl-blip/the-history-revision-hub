@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "clips": {
+    "alfred_von_tirpitz": {
+      "hash": "f281677097fc3763",
+      "bytes": 232941,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:10:45.616Z"
+    },
+    "franz_ferdinand": {
+      "hash": "4af011c6a5cc10d2",
+      "bytes": 235533,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:10:46.059Z"
+    },
+    "khudadad_khan": {
+      "hash": "494297ce4825c673",
+      "bytes": 224013,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:10:46.493Z"
+    },
+    "mustafa_kemal": {
+      "hash": "b6a1da4415f38547",
+      "bytes": 234381,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:10:46.971Z"
+    },
+    "walter_tull": {
+      "hash": "7e3068b928f2518c",
+      "bytes": 221517,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:10:47.447Z"
+    },
+    "siegfried_sassoon": {
+      "hash": "0a00b0e453c6563f",
+      "bytes": 232845,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:10:47.938Z"
+    },
+    "erich_ludendorff": {
+      "hash": "a4af83ff46291317",
+      "bytes": 251277,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:10:48.411Z"
+    },
+    "rosa_luxemburg": {
+      "hash": "02a2d689e74e058e",
+      "bytes": 244173,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:10:48.863Z"
+    },
+    "kaiser_wilhelm_ii": {
+      "hash": "8cfeda2bd4e8d8f2",
+      "bytes": 271437,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:11:05.000Z"
+    },
+    "jackie_fisher": {
+      "hash": "e6850fe2238c88e7",
+      "bytes": 240525,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:11:05.455Z"
+    },
+    "gavrilo_princip": {
+      "hash": "8fe8b00949115ad8",
+      "bytes": 240909,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:11:05.889Z"
+    },
+    "edith_cavell": {
+      "hash": "88698f4f5e8ed8cf",
+      "bytes": 248013,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:11:06.365Z"
+    },
+    "douglas_haig": {
+      "hash": "f879bb453e1d7b2c",
+      "bytes": 233229,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:11:06.852Z"
+    },
+    "vera_brittain": {
+      "hash": "528840f35fc61708",
+      "bytes": 216333,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:11:07.308Z"
+    },
+    "woodrow_wilson": {
+      "hash": "4fc4c93ce5b7204b",
+      "bytes": 254637,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:11:07.791Z"
+    },
+    "ferdinand_foch": {
+      "hash": "9a381487e7aa1dc4",
+      "bytes": 243213,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:11:08.254Z"
+    }
+  }
+}

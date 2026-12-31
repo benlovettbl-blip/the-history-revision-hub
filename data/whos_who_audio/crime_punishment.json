@@ -1,0 +1,283 @@
+{
+  "unitId": "crime_punishment",
+  "title": "Paper 1: Crime and Punishment, c1000–present & Whitechapel",
+  "board": "Edexcel 1HI0",
+  "setLabels": [
+    "Figures 1–8",
+    "Figures 9–16"
+  ],
+  "figures": [
+    {
+      "num": 1,
+      "slug": "king_william_i",
+      "name": "King William I (William the Conqueror)",
+      "role": "First Norman King of England",
+      "dates": "Reigned 1066–87",
+      "ktNum": 1,
+      "image": "/images/crime_punishment/kt1_bayeux_william_normans.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Enforced Forest Laws & poaching bans",
+        "Introduced collective Murdrum fine",
+        "Ended Saxon Wergild; kept tithings"
+      ],
+      "dontMixUp": "Do not confuse William I, who imposed Forest Laws and Murdrum fines after 1066, with Henry II, who later centralised royal courts and common law in the 1160s.",
+      "script": "King William the First ruled England from 1066 to 1087, using harsh criminal law to cement Norman authority over a conquered Anglo-Saxon population. He replaced Saxon Wergild compensation with heavy fines paid directly to the Crown, imposed the collective Murdrum fine whenever a Norman was killed, and introduced hated Forest Laws banning peasants from hunting royal deer or gathering firewood. Crucially for Paper One change and continuity essays, William kept local Saxon systems that already worked well, including tithings and the hue and cry, proving conquest blended sharp royal control with durable everyday policing. Do not confuse conqueror William the First, architect of Forest Laws, with his great-grandson Henry the Second, architect of royal travelling judges."
+    },
+    {
+      "num": 2,
+      "slug": "king_henry_ii",
+      "name": "King Henry II",
+      "role": "Medieval Reformer King",
+      "dates": "Reigned 1154–89",
+      "ktNum": 1,
+      "image": "/units/ks2_crime_and_punishment/assets/ki_henry_ii.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Sent royal judges around England",
+        "Standardised nationwide common law",
+        "Passed 1166 Assize of Clarendon"
+      ],
+      "dontMixUp": "Do not confuse Henry II, who centralised secular royal courts and jury trials, with Pope Innocent III, who ended Church-backed Trial by Ordeal in 1215.",
+      "script": "King Henry the Second ruled England from 1154 to 1189, transforming fragmented local justice into one centralised royal system. Through the 1166 Assize of Clarendon, he reorganised counties into circuits visited regularly by travelling royal judges, applying the same common law nationwide instead of patchy feudal customs. He strengthened sworn juries of local men to accuse suspects and decide cases, while clashing bitterly with the Church over clerks escaping royal punishments through benefit of clergy. His reforms mark a dramatic medieval shift from community-run dispute settlement towards central royal authority—yet harsh penalties and superstitious ordeals still survived beside his courts. Do not confuse legal reformer Henry the Second with Pope Innocent the Third, who banned clerical ordeals."
+    },
+    {
+      "num": 3,
+      "slug": "pope_innocent_iii",
+      "name": "Pope Innocent III",
+      "role": "Head of Catholic Church",
+      "dates": "Pope 1198–1216",
+      "ktNum": 1,
+      "image": "/images/crime_punishment/kt1_innocent_iii_lateran_1215.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Held Fourth Lateran Council (1215)",
+        "Banned priests from blessing ordeals",
+        "Forced England towards jury trials"
+      ],
+      "dontMixUp": "Do not confuse Pope Innocent III, whose 1215 religious decree accidentally sped up jury verdicts, with Henry II, whose royal laws built the circuit-court framework.",
+      "script": "Pope Innocent the Third led the Catholic Church from 1198 to 1216, demonstrating how religion acted as a decisive factor changing English trial methods. By the thirteenth century, critics doubted trial by hot iron or cold water, whispering that priests took bribes and saying mortals should never test God for miracles. In November 1215, Innocent chaired the Fourth Lateran Council in Rome and forbade clergy from blessing judicial ordeals. Stripped of priests’ prayers, trial by ordeal collapsed almost overnight across England, pushing royal judges to rely decisively on human jury verdicts instead. Notice the unintended consequence: a Church reform secularised English justice dramatically. Do not confuse Pope Innocent the Third with secular court builder Henry the Second."
+    },
+    {
+      "num": 4,
+      "slug": "anne_askew",
+      "name": "Anne Askew",
+      "role": "Protestant Heresy Victim",
+      "dates": "c.1521–1546",
+      "ktNum": 2,
+      "image": "/images/crime_punishment/kt2_smithfield_burning_foxes_martyrs.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Denied Catholic Mass beliefs publicly",
+        "Racked illegally inside Tower of London",
+        "Burned at Smithfield stake (July 1546)"
+      ],
+      "dontMixUp": "Do not confuse Anne Askew, a Protestant burned for heresy under Tudor religious swings, with Matthew Hopkins, the Stuart witch-hunter active a century later.",
+      "script": "Anne Askew, an educated Lincolnshire gentlewoman living from roughly 1521 to 1546, reveals how swiftly Tudor politics redefined religious belief as a deadly crime. Under King Henry the Eighth’s late conservative backlash, she was arrested for heresy after denying that bread and wine literally transformed during Mass. Interrogators illegally racked her inside the Tower of London to force names of powerful court ladies, yet she stayed silent and was carried to Smithfield to be burned at the stake in July 1546. Her fate illustrates the Tudor religious rollercoaster—switching monarchs repeatedly flipped heresy definitions overnight, making personal conscience punishable by agonising public execution. Do not confuse Tudor heresy victim Anne Askew with seventeenth-century witch-hunter Matthew Hopkins."
+    },
+    {
+      "num": 5,
+      "slug": "robert_catesby_guy_fawkes",
+      "name": "Robert Catesby & Guy Fawkes",
+      "role": "Gunpowder Plot Conspirators",
+      "dates": "Plot 1605",
+      "ktNum": 2,
+      "image": "/units/ks2_crime_and_punishment/assets/ki_guy_fawkes_conspirators.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Plotted to blow up Parliament (Nov 1605)",
+        "Caught with 36 barrels of gunpowder",
+        "Triggered harsher anti-Catholic laws"
+      ],
+      "dontMixUp": "Do not confuse Catesby and Fawkes, Catholic traitors plotting against James I in 1605, with the Tolpuddle Martyrs, farm labourers prosecuted for forming a union in 1834.",
+      "script": "Robert Catesby and Guy Fawkes led the famous 1605 Gunpowder Plot, proving how political instability drove extreme treason punishments in early modern England. Bitter that King James the First kept Elizabeth’s harsh anti-Catholic fines, Catesby devised the plan to pack thirty-six barrels of gunpowder beneath Parliament on 5 November 1605 to assassinate King, lords, and bishops together. Caught guarding the cellar, Fawkes was tortured under royal warrant before the survivors were hanged, drawn, and quartered as terrifying deterrence. Afterwards, the 1606 Popish Recusants Act sharpened anti-Catholic laws, confirming elites punished perceived attacks on Crown and Church ruthlessly. Do not confuse 1605 treason plotters Catesby and Fawkes with the peaceful 1834 Tolpuddle Martyrs."
+    },
+    {
+      "num": 6,
+      "slug": "matthew_hopkins",
+      "name": "Matthew Hopkins",
+      "role": "Self-Styled Witchfinder",
+      "dates": "Witch-hunts 1645–47",
+      "ktNum": 2,
+      "image": "/units/ks2_crime_and_punishment/assets/matthew_hopkins_witches_1647_woodcut.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Charged parishes up to £23 in fees",
+        "Used sleep deprivation & swimming test",
+        "Over 100 executed across East Anglia"
+      ],
+      "dontMixUp": "Do not confuse Matthew Hopkins, who exploited English Civil War chaos in 1645–47 to hunt witches, with Dick Turpin, an eighteenth-century highway robber.",
+      "script": "Matthew Hopkins turned English Civil War fear into profit between 1645 and 1647, styling himself Witchfinder General without parliamentary warrant. Touring anxious East Anglian towns while normal royal courts had collapsed, Hopkins charged hard-pressed parishes up to twenty-three pounds in expenses to interrogate mostly poor, elderly women like widow Elizabeth Clarke. Because rack torture remained illegal, he bypassed the law with days of relentless sleep deprivation, pricking for Devil’s marks, and ducking suspects in icy ponds—causing over one hundred executions. His sudden halt in 1647 proves superstition alone did not drive witch-hunts: war breakdown, panic, and financial greed had to collide. Do not confuse Civil War witch-hunter Hopkins with highwayman Dick Turpin."
+    },
+    {
+      "num": 7,
+      "slug": "richard_dick_turpin",
+      "name": "Richard \"Dick\" Turpin",
+      "role": "Highwayman & Gang Robber",
+      "dates": "1705–1739",
+      "ktNum": 3,
+      "image": "/images/crime_punishment/kt3_dick_turpin_engraving.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Violent Essex Gang horse & coach thief",
+        "Exploited dark turnpikes & weak watches",
+        "Hanged at York (April 1739)"
+      ],
+      "dontMixUp": "Do not confuse violent gang criminal Dick Turpin, hanged in 1739 for horse theft and murder, with George Loveless, a peaceful Dorset preacher transported in 1834.",
+      "script": "Richard ‘Dick’ Turpin, active between 1705 and 1739, reveals how fast-changing eighteenth-century trade reshaped property crime far beyond romantic folklore. Before banks spread widely, wealthy travellers carried gold coin down lonely unlit turnpike roads guarded only by unpaid parish constables—creating golden targets for mounted highwaymen armed with flintlock pistols. Far from the gallant legend spun later in ballads, the real Turpin belonged to the brutal Essex Gang, terrorising isolated farmhouses and killing a gamekeeper before hanging at York in April 1739. His career reflects Parliament’s fierce Bloody Code response to rising property fears, though mounted patrols and paper banking later killed highway robbery. Do not confuse violent thief Dick Turpin with peaceful unionist George Loveless."
+    },
+    {
+      "num": 8,
+      "slug": "george_loveless_tolpuddle_martyrs",
+      "name": "George Loveless & The Tolpuddle Martyrs",
+      "role": "Dorset Farm Labourers",
+      "dates": "Trial 1834–36",
+      "ktNum": 3,
+      "image": null,
+      "voiceKey": "female_historian",
+      "facts": [
+        "Formed union over 7-shilling wages",
+        "Transported under 1797 secret oaths law",
+        "Pardoned 1836 after mass protests"
+      ],
+      "dontMixUp": "Do not confuse George Loveless and the Tolpuddle Martyrs, punished harshly under an outdated oath law in 1834, with Elizabeth Fry or John Howard, wealthy prison reformers.",
+      "script": "Methodist preacher George Loveless and five Dorset farmworkers became the Tolpuddle Martyrs in 1834, exposing how shifting elite fears turned peaceful protest into harsh state crime. Although trade unions were technically legal, terrified landowners hated workers uniting after the French Revolution and 1830 Swing Riots. When local pay dropped toward six shillings weekly, Loveless formed a friendly society swearing loyalty oaths—prompting magistrates to misuse an old 1797 naval mutiny law and transport all six men to Australia for seven years. Massive petitions, marches, and public outrage forced full pardons by 1836, showing growing public sympathy increasingly checked savage judicial punishment. Do not confuse transported labourers the Tolpuddle Martyrs with middle-class prison reformers."
+    },
+    {
+      "num": 9,
+      "slug": "henry_john_fielding",
+      "name": "Henry Fielding & Sir John Fielding",
+      "role": "Bow Street Magistrates",
+      "dates": "Active 1749–80",
+      "ktNum": 3,
+      "image": "/images/crime_punishment/kt3_henry_fielding_portrait.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Founded Bow Street Runners (1749)",
+        "Ran Hue and Cry crime newspaper",
+        "Added mounted patrols & thief-takers"
+      ],
+      "dontMixUp": "Do not confuse the Fielding brothers, who started small paid Bow Street Runners in 1749, with Sir Robert Peel, who launched the full uniformed Metropolitan Police in 1829.",
+      "script": "Magistrates Henry Fielding and his blind half-brother Sir John Fielding bridged medieval amateur policing and modern detective work between 1749 and 1780. Convinced unpaid watchmen could not tame bustling London, they gathered six paid, disciplined Bow Street Runners in 1749 to investigate crimes, track stolen goods, and catch violent gangs professionally. Later, Sir John launched the Hue and Cry newspaper sharing descriptions of suspects nationwide and introduced horse patrols guarding turnpikes against highwaymen. Remember their change-and-continuity balance: the Fieldings proved paid proactive policing worked brilliantly, yet lacked nationwide government funding and met fierce public suspicion against a French-style police force. Do not confuse early Bow Street pioneers the Fieldings with Sir Robert Peel."
+    },
+    {
+      "num": 10,
+      "slug": "john_howard",
+      "name": "John Howard",
+      "role": "Prison Reform Campaigner",
+      "dates": "1726–1790",
+      "ktNum": 3,
+      "image": "/images/crime_punishment/kt3_john_howard_portrait.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Inspected filthy county gaols (1773)",
+        "Wrote The State of the Prisons (1777)",
+        "Backed paid gaolers & clean cells"
+      ],
+      "dontMixUp": "Do not confuse John Howard, who mapped nationwide prison squalor in 1777, with Elizabeth Fry, the Quaker reformer who transformed Newgate’s women’s ward after 1813.",
+      "script": "John Howard, living from 1726 to 1790, sparked Britain’s first systematic shift from punishing bodies to reforming gaols. Appointed High Sheriff of Bedfordshire in 1773, he was horrified to find acquitted prisoners trapped inside damp, typhus-ridden dungeons until they paid corrupt gaolers release fees. Touring hundreds of British and European prisons, Howard published The State of the Prisons in 1777, demanding clean separate cells, healthy food, proper drainage, and salaried warders instead of bribes. Parliament passed the 1774 Gaol Act quickly, yet local apathy meant practical change dragged painfully slowly until nineteenth-century national laws forced compliance. Do not confuse nationwide investigator John Howard with Newgate women’s reformer Elizabeth Fry."
+    },
+    {
+      "num": 11,
+      "slug": "elizabeth_fry",
+      "name": "Elizabeth Fry",
+      "role": "Quaker Prison Reformer",
+      "dates": "1780–1845",
+      "ktNum": 3,
+      "image": "/units/ks2_crime_and_punishment/assets/ki_elizabeth_fry.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Reformed Newgate women’s ward (1813)",
+        "Set up Bible classes & sewing work",
+        "Influenced 1823 Gaols Act reforms"
+      ],
+      "dontMixUp": "Do not confuse Elizabeth Fry, who campaigned for humane education and female warders inside Newgate, with Sir Robert Peel, who steered prison laws and built the Met.",
+      "script": "Elizabeth Fry, a tireless Quaker living from 1780 to 1845, reshaped Victorian thinking around rehabilitation and humane imprisonment. Shocked after visiting Newgate Prison in 1813, where chained women and children begged amid filth and gin, she opened a small prison school, taught sewing so inmates could earn honest money, and supplied clean clothing alongside regular Bible readings. Addressing Parliament in 1818, Fry influenced Home Secretary Robert Peel’s 1823 Gaols Act requiring female warders for female prisoners, regular inspections, and paid staff. Yet observe a key historical irony: reformers’ ideals of redemption later hardened into harsh silent solitary isolation inside 1842 Pentonville Prison. Do not confuse Quaker campaigner Elizabeth Fry with Home Secretary Sir Robert Peel."
+    },
+    {
+      "num": 12,
+      "slug": "sir_robert_peel",
+      "name": "Sir Robert Peel",
+      "role": "Home Secretary & PM",
+      "dates": "1788–1850",
+      "ktNum": 3,
+      "image": "/units/ks2_crime_and_punishment/assets/ki_robert_peel.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Founded Metropolitan Police (1829)",
+        "Repealed 100+ Bloody Code hangings",
+        "Passed 1823 Gaols Act reforms"
+      ],
+      "dontMixUp": "Do not confuse Sir Robert Peel, creator of London’s unarmed uniformed police in 1829, with Sir Charles Warren, the militaristic Commissioner during 1888 Whitechapel.",
+      "script": "Sir Robert Peel, living from 1788 to 1850, achieved the greatest single leap in modern British policing and penal law. As Home Secretary in the 1820s, he dismantled over a hundred obsolete Bloody Code capital offences because soft juries refused to hang petty thieves, and passed the 1823 Gaols Act upgrading county prisons. Above all, facing surging urban growth and riots, he passed the 1829 Metropolitan Police Act creating London’s first full-time, salaried, uniformed force—nicknamed Bobbies or Peelers—wearing blue top-hats instead of army red so citizens accepted policing by consent. Even so, rural counties resisted adopting similar forces until Parliament made them compulsory in 1856. Do not confuse founder Sir Robert Peel with 1888 Commissioner Sir Charles Warren."
+    },
+    {
+      "num": 13,
+      "slug": "wwi_wwii_conscientious_objectors",
+      "name": "WWI & WWII Conscientious Objectors",
+      "role": "Anti-War Refusers",
+      "dates": "1916–1945",
+      "ktNum": 4,
+      "image": "/images/crime_punishment/kt4_ww1_conscientious_objectors_dyce_dartmoor.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "16,000 refused combat in WWI (1916)",
+        "Absolutists jailed in Dartmoor & Dyce",
+        "WWII used fairer civilian tribunals"
+      ],
+      "dontMixUp": "Do not confuse First World War objectors, hauled before harsh military tribunals in 1916, with Second World War objectors, judged by fairer civilian tribunals.",
+      "script": "Conscientious objectors across both world wars reveal how shifting wartime attitudes rapidly transformed moral refusal into—and partly out of—serious crime. Under the 1916 Military Service Acts, around 16,000 Quakers, socialists, and pacifists refused combat; biased military tribunals granted barely four hundred unconditional exemptions. While roughly 12,000 alternativists carried stretchers, about 1,500 absolutists endured brutal hard labour at Dartmoor and Dyce, with seventy-three dying in custody or soon afterwards while crowds handed white feathers in the street. Ashamed of those deaths, Britain’s government shifted markedly in the Second World War, using civilian tribunals and farm work—proving official tolerance evolved even while public resentment lingered. Do not confuse harsh 1916 military tribunals with fairer civilian boards after 1939."
+    },
+    {
+      "num": 14,
+      "slug": "timothy_evans_derek_bentley_ruth_ellis",
+      "name": "Timothy Evans, Derek Bentley & Ruth Ellis",
+      "role": "Miscarriage & Hanging Cases",
+      "dates": "1950–1955",
+      "ktNum": 4,
+      "image": null,
+      "voiceKey": "female_historian",
+      "facts": [
+        "Innocent Timothy Evans hanged (1950)",
+        "Derek Bentley hanged on joint enterprise",
+        "Ruth Ellis last woman hanged (1955)"
+      ],
+      "dontMixUp": "Do not confuse Timothy Evans, wrongly executed in 1950 for murders committed by John Christie, with Derek Bentley, hanged in 1953 despite never firing the fatal shot.",
+      "script": "Three shocking executions between 1950 and 1955 overturned public faith in Britain’s death penalty forever. In 1950, Timothy Evans was wrongly hanged for killing his wife and baby before police uncovered six murdered women hidden by key witness John Christie. In 1953, nineteen-year-old Derek Bentley—who suffered epilepsy and severe learning difficulties—was hanged under joint enterprise after his underage friend Christopher Craig shot a policeman dead, despite a jury mercy plea. Finally, Ruth Ellis became the last woman hanged in 1955 amid fierce anger over rigid murder laws ignoring severe domestic abuse. Together, those cases drove MPs to abolish hanging permanently in 1965. Do not confuse innocent victim Timothy Evans with joint-enterprise prisoner Derek Bentley."
+    },
+    {
+      "num": 15,
+      "slug": "professor_sir_alec_jeffreys",
+      "name": "Professor Sir Alec Jeffreys",
+      "role": "University of Leicester Geneticist",
+      "dates": "DNA 1984",
+      "ktNum": 4,
+      "image": "/units/ks2_crime_and_punishment/assets/ki_alec_jeffreys.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Discovered DNA profiling (Sep 1984)",
+        "Matched unique blood, hair & skin",
+        "Used in 5,000-man screening case"
+      ],
+      "dontMixUp": "Do not confuse Sir Alec Jeffreys, who pioneered 1984 DNA profiling, with the 1901 Scotland Yard specialists who first established Britain’s national fingerprint bureau.",
+      "script": "Professor Sir Alec Jeffreys, working at the University of Leicester, delivered the greatest forensic revolution in twentieth-century policing. In September 1984, studying inherited diseases, he discovered DNA profiling—showing microscopic traces of blood, saliva, hair, or skin carried a unique genetic code separating almost every individual on Earth. First tested in a real murder investigation using mass screening of five thousand Leicestershire men, DNA profiling both convicted violent offenders and cleared wrongly suspected innocents with extraordinary certainty. Placed alongside earlier 1901 fingerprint records, CCTV, and computer databases, Jeffreys shows how science and technology transformed reactive beat policing into lab-driven detective work—though privacy debates around holding DNA data persist. Do not confuse 1984 DNA pioneer Jeffreys with 1901 fingerprint officers."
+    },
+    {
+      "num": 16,
+      "slug": "sir_charles_warren_inspector_abberline",
+      "name": "Sir Charles Warren & Inspector Frederick Abberline",
+      "role": "Met Commissioner & CID Lead",
+      "dates": "Whitechapel 1888",
+      "ktNum": 5,
+      "image": "/images/crime_punishment/kt5_frederick_abberline_portrait.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Warren ran Met under Home Secretary",
+        "Abberline led H Division CID hunt",
+        "Clashed with City Police & press"
+      ],
+      "dontMixUp": "Do not confuse Sir Charles Warren, the army-trained Commissioner distrusted after Bloody Sunday, with Inspector Frederick Abberline, the experienced CID detective chasing leads on foot.",
+      "script": "Sir Charles Warren and Inspector Frederick Abberline expose the stark strengths and limits of 1888 Whitechapel policing. Appointed Metropolitan Commissioner after 1886 riots, former army general Warren imposed strict military boots and drill—yet poisoned working-class trust through his violent Bloody Sunday crackdown in 1887 and famously washed away the Goulston Street chalk clue. On the ground, veteran detective Inspector Frederick Abberline led H Division’s CID investigation using witness statements, sketches, and Miller’s Court photography, hampered by dark overcrowded rookeries, fierce rivalry with the separate City of London Police, sensational newspapers, and zero modern forensics. Together they illustrate why Victorian policing struggled badly against serial crime without DNA or unified records. Do not confuse remote Commissioner Warren with ground detective Abberline."
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "clips": {
+    "vo_nguyen_giap": {
+      "hash": "cb08d8c7802f8605",
+      "bytes": 256461,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:10:36.807Z"
+    },
+    "john_f_kennedy": {
+      "hash": "fcaddc9b0431fda1",
+      "bytes": 258765,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:10:37.274Z"
+    },
+    "william_westmoreland": {
+      "hash": "6a3e8db2d4cc9e09",
+      "bytes": 238605,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:10:37.718Z"
+    },
+    "hugh_thompson": {
+      "hash": "f3edab9752173ef0",
+      "bytes": 258573,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:10:38.182Z"
+    },
+    "richard_nixon": {
+      "hash": "7dcf94f8bdef61f3",
+      "bytes": 275373,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:10:38.746Z"
+    },
+    "syngman_rhee": {
+      "hash": "208bf0dc1f108573",
+      "bytes": 234669,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:10:49.297Z"
+    },
+    "douglas_macarthur": {
+      "hash": "380af22796bb4461",
+      "bytes": 241197,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:10:49.801Z"
+    },
+    "ho_chi_minh": {
+      "hash": "ff92c679aeba6d3e",
+      "bytes": 222957,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:10:50.259Z"
+    },
+    "ngo_dinh_diem": {
+      "hash": "733baf16d0710127",
+      "bytes": 258093,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:10:53.041Z"
+    },
+    "lyndon_b_johnson": {
+      "hash": "e100a16c5aefa14e",
+      "bytes": 254925,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:10:53.558Z"
+    },
+    "dang_thuy_tram": {
+      "hash": "d5062d3078bc7a99",
+      "bytes": 246381,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:10:54.006Z"
+    },
+    "muhammad_ali": {
+      "hash": "221f41b5c025b27d",
+      "bytes": 222093,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:10:54.439Z"
+    },
+    "kissinger_le_duc_tho": {
+      "hash": "ee0568e9a8a8b5fd",
+      "bytes": 244941,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:10:54.897Z"
+    },
+    "kim_il_sung": {
+      "hash": "d033d784ee5a57e5",
+      "bytes": 255981,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:11:08.721Z"
+    },
+    "harry_truman": {
+      "hash": "545e2e237f0dd3e4",
+      "bytes": 257709,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:11:09.212Z"
+    },
+    "mao_zedong": {
+      "hash": "9b07a567b40d3789",
+      "bytes": 254061,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:11:09.732Z"
+    }
+  }
+}

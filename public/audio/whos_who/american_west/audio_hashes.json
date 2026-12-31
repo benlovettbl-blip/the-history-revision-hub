@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "clips": {
+    "brigham_young": {
+      "hash": "3ab61d12b5f53f4a",
+      "bytes": 272781,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:06:49.642Z"
+    },
+    "black_kettle_cheyenne": {
+      "hash": "e777b0232888cd48",
+      "bytes": 248205,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:06:50.749Z"
+    },
+    "charles_goodnight": {
+      "hash": "5d7582c3e2f1f2c2",
+      "bytes": 231981,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:06:51.572Z"
+    },
+    "john_wesley_iliff": {
+      "hash": "ff7ff81aa77389bb",
+      "bytes": 242925,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:06:52.178Z"
+    },
+    "allan_pinkerton": {
+      "hash": "7153e9966b75edb4",
+      "bytes": 249549,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:06:52.757Z"
+    },
+    "crazy_horse_tasunke_witko": {
+      "hash": "0543225010040b75",
+      "bytes": 237837,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:06:53.290Z"
+    },
+    "sarah_winnemucca_thocmetony": {
+      "hash": "76ce05a982a4b3ff",
+      "bytes": 255885,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:06:53.871Z"
+    },
+    "little_crow_thaoyate_duta": {
+      "hash": "a6413f0054f86d3f",
+      "bytes": 220077,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:07:01.729Z"
+    },
+    "red_cloud_mahpiya_luta": {
+      "hash": "9799a3f729c0f64f",
+      "bytes": 212493,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:07:02.374Z"
+    },
+    "joseph_g_mccoy": {
+      "hash": "eacbac3f0fdbb659",
+      "bytes": 227277,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:07:03.104Z"
+    },
+    "nat_love_deadwood_dick": {
+      "hash": "5aff58e8e174b89d",
+      "bytes": 230733,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:07:03.976Z"
+    },
+    "george_armstrong_custer": {
+      "hash": "4e32235de6e39f8a",
+      "bytes": 249837,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:07:04.734Z"
+    },
+    "sitting_bull_tathanka_iyotake": {
+      "hash": "c074adafaf700c9f",
+      "bytes": 233421,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:07:05.438Z"
+    },
+    "benjamin_pap_singleton": {
+      "hash": "60085c5d1d17fbe5",
+      "bytes": 248877,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:07:06.159Z"
+    },
+    "wyatt_earp": {
+      "hash": "33cf37a39b7ff8a1",
+      "bytes": 226989,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:07:09.423Z"
+    },
+    "billy_the_kid_henry_mccarty": {
+      "hash": "f61104e7204e959a",
+      "bytes": 239661,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:07:21.048Z"
+    }
+  }
+}

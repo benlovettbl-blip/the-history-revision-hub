@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "clips": {
+    "claudius_galen": {
+      "hash": "ffc8aa3f2f559f90",
+      "bytes": 235149,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:06:44.249Z"
+    },
+    "andreas_vesalius": {
+      "hash": "982f3c85a8482542",
+      "bytes": 221229,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:06:45.027Z"
+    },
+    "william_harvey": {
+      "hash": "d66f8da32560cc1a",
+      "bytes": 235149,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:06:45.887Z"
+    },
+    "james_young_simpson": {
+      "hash": "6a0bb04204b42a58",
+      "bytes": 236685,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:06:46.669Z"
+    },
+    "louis_pasteur": {
+      "hash": "1858fdf7dc06c13d",
+      "bytes": 224781,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:06:47.272Z"
+    },
+    "edwin_chadwick": {
+      "hash": "88b94dca0cdeefa0",
+      "bytes": 239661,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:06:47.891Z"
+    },
+    "joseph_bazalgette": {
+      "hash": "bdb1dd5d9182b65e",
+      "bytes": 246381,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:06:48.523Z"
+    },
+    "aneurin_bevan": {
+      "hash": "6f281e109f781e01",
+      "bytes": 222477,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:06:56.182Z"
+    },
+    "fleming_florey_chain": {
+      "hash": "0a5344b7a74aa669",
+      "bytes": 266349,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:07:07.066Z"
+    },
+    "hippocrates": {
+      "hash": "40e2c91b0e6a86f8",
+      "bytes": 244269,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:07:23.151Z"
+    },
+    "avicenna": {
+      "hash": "6907f221849e0f13",
+      "bytes": 237549,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:07:23.825Z"
+    },
+    "ambroise_pare": {
+      "hash": "5acd5a02ad791911",
+      "bytes": 238029,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:07:24.460Z"
+    },
+    "edward_jenner": {
+      "hash": "5f8abdf16384959b",
+      "bytes": 262797,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:07:25.146Z"
+    },
+    "joseph_lister": {
+      "hash": "bc403475fbe0efad",
+      "bytes": 258765,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:07:25.892Z"
+    },
+    "robert_koch": {
+      "hash": "b880798c1e9cb972",
+      "bytes": 250413,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:07:26.615Z"
+    },
+    "john_snow": {
+      "hash": "e5420e17277c9952",
+      "bytes": 243693,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:07:27.267Z"
+    }
+  }
+}

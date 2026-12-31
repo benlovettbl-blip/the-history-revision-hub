@@ -1,0 +1,837 @@
+{
+  "unitId": "russia_soviet_union",
+  "title": "Paper 3: Russia and the Soviet Union, 1917–41",
+  "board": "Edexcel 1HI0",
+  "setLabels": [
+    "Figures 1–8",
+    "Figures 9–16"
+  ],
+  "figures": [
+    {
+      "num": 1,
+      "slug": "tsar_nicholas_ii",
+      "name": "Tsar Nicholas II",
+      "role": "Last Emperor of Russia",
+      "dates": "Reigned 1894–1917",
+      "ktNum": 1,
+      "image": "/images/russia_soviet_union/ki_nicholas_ii.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/russia_soviet_union/tsar_nicholas_ii.mp3",
+      "durationSec": 62.28,
+      "facts": [
+        "Assumed personal command of the army in 1915, owning every defeat",
+        "Left Petrograd under Tsarina Alexandra and Rasputin’s influence",
+        "Lost army backing and abdicated in February 1917; executed July 1918"
+      ],
+      "dontMixUp": "Do not mix him up with Alexander Kerensky — Nicholas II was the autocratic monarch overthrown in February 1917, whereas Kerensky led the republican Provisional Government ousted in October.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 11.6,
+          "text": "Tsar Nicholas the Second, autocratic ruler of the Russian Empire until his abdication in February 1917, triggered the collapse of three centuries of Romanov rule."
+        },
+        {
+          "start": 12.31,
+          "end": 23.06,
+          "text": "After early First World War disasters at Tannenberg and the Masurian Lakes, Nicholas made a fatal gamble in 1915 by taking personal command of the army."
+        },
+        {
+          "start": 23.76,
+          "end": 36.3,
+          "text": "From then on, soldiers and civilians blamed the Tsar directly for every retreat, shell shortage, and bread queue, while Petrograd drifted under Tsarina Alexandra and Grigory Rasputin."
+        },
+        {
+          "start": 37.05,
+          "end": 50.93,
+          "text": "When mass strikes and army mutinies erupted in February 1917, generals refused to defend him, forcing his abdication before Bolsheviks executed his family in July 1918."
+        },
+        {
+          "start": 51.72,
+          "end": 56.98,
+          "text": "Historically, his decisions turned military crisis into full political revolution."
+        },
+        {
+          "start": 57.57,
+          "end": 61.45,
+          "text": "Don’t mix him up with Kerensky, who took over after the Tsar fell."
+        }
+      ]
+    },
+    {
+      "num": 2,
+      "slug": "grigory_rasputin",
+      "name": "Grigory Rasputin",
+      "role": "Siberian Mystic at Court",
+      "dates": "Influence 1905–1916",
+      "ktNum": 1,
+      "image": "/images/russia_soviet_union/ki_rasputin.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/russia_soviet_union/grigory_rasputin.mp3",
+      "durationSec": 60.03,
+      "facts": [
+        "Gained Tsarina Alexandra’s trust by calming heir Alexei’s haemophilia",
+        "Influenced frequent wartime firing and hiring of cabinet ministers",
+        "Fuelled deadly court scandals before nobles murdered him in December 1916"
+      ],
+      "dontMixUp": "Do not confuse him with Tsar Nicholas II — Rasputin held no official throne or army command, yet his shadow over royal appointments fatally damaged Nicholas’s authority.",
+      "timings": [
+        {
+          "start": 0.23,
+          "end": 10.05,
+          "text": "Grigory Rasputin, the Siberian mystic who shaped Russia’s royal court until December 1916, became a powerful symbol of tsarist decay."
+        },
+        {
+          "start": 10.67,
+          "end": 23.61,
+          "text": "Trusted deeply by Tsarina Alexandra because he seemed to ease her young son Alexei’s bleeding from haemophilia, Rasputin gained extraordinary private access once Nicholas left for the war front in 1915."
+        },
+        {
+          "start": 24.26,
+          "end": 37.13,
+          "text": "Behind palace doors, he encouraged rapid sackings and replacements of capable ministers, fuelling wild rumours of treason and scandal among hungry workers, front-line soldiers, and angry nobles alike."
+        },
+        {
+          "start": 37.73,
+          "end": 45.84,
+          "text": "Though loyal aristocrats murdered him in December 1916 hoping to save the monarchy, the damage to royal credibility proved irreversible."
+        },
+        {
+          "start": 46.7,
+          "end": 54.56,
+          "text": "In Paper 3 causation questions, Rasputin accelerated distrust of autocracy rather than causing war shortages directly."
+        },
+        {
+          "start": 55.07,
+          "end": 59.76,
+          "text": "Don’t mix him up with Nicholas, who held legal power yet let scandals fester."
+        }
+      ]
+    },
+    {
+      "num": 3,
+      "slug": "alexander_kerensky",
+      "name": "Alexander Kerensky",
+      "role": "Provisional Government Leader",
+      "dates": "March–October 1917",
+      "ktNum": 1,
+      "image": "/images/russia_soviet_union/ki_kerensky.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/russia_soviet_union/alexander_kerensky.mp3",
+      "durationSec": 60.21,
+      "facts": [
+        "Bridged the Petrograd Soviet and Provisional Government under Dual Control",
+        "Kept Russia in the First World War, launching the disastrous June Offensive",
+        "Armed Bolshevik Red Guards against Kornilov in August before October’s fall"
+      ],
+      "dontMixUp": "Do not mix him up with Vladimir Lenin — Kerensky led the moderate Provisional Government defending the war effort, whereas Lenin urged immediate peace and Soviet power.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 12.59,
+          "text": "Alexander Kerensky, the energetic socialist lawyer who rose from Justice Minister to Prime Minister between March and October 1917, tried to hold Russia together after the Tsar’s fall."
+        },
+        {
+          "start": 13.3,
+          "end": 20.63,
+          "text": "Initially, he sat in both the Provisional Government and the Petrograd Soviet, exposing the fragile reality of Dual Control."
+        },
+        {
+          "start": 21.41,
+          "end": 30.43,
+          "text": "Yet Kerensky fatally delayed land redistribution until a future Constituent Assembly and kept exhausted armies fighting the First World War."
+        },
+        {
+          "start": 31,
+          "end": 43.6,
+          "text": "His disastrous June Offensive wrecked morale, and when General Kornilov marched towards Petrograd in August, Kerensky panicked and armed Bolshevik Red Guards, handing rivals weapons and prestige."
+        },
+        {
+          "start": 44.49,
+          "end": 49.28,
+          "text": "By October 1917, his authority collapsed with barely a shot fired."
+        },
+        {
+          "start": 49.86,
+          "end": 55.6,
+          "text": "In interpretations, Kerensky embodies liberal idealism trapped by wartime pressures."
+        },
+        {
+          "start": 56.08,
+          "end": 59.95,
+          "text": "Don’t mix him up with Lenin, who weaponised those failures to seize power."
+        }
+      ]
+    },
+    {
+      "num": 4,
+      "slug": "lavr_kornilov",
+      "name": "General Lavr Kornilov",
+      "role": "Russian Army Commander",
+      "dates": "July–August 1917",
+      "ktNum": 1,
+      "image": "/images/russia_soviet_union/ki_kornilov.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/russia_soviet_union/lavr_kornilov.mp3",
+      "durationSec": 61.47,
+      "facts": [
+        "Appointed Commander-in-Chief by Kerensky in July 1917 to restore discipline",
+        "Marched troops towards Petrograd in August seeking strict military order",
+        "Stopped by railway strikes and newly armed Bolshevik Red Guards"
+      ],
+      "dontMixUp": "Do not confuse him with Leon Trotsky — Kornilov was a conservative tsarist-era general trying to crush radicals in August 1917, not the Bolshevik organiser of October’s Red Guards.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 10.79,
+          "text": "General Lavr Kornilov, the conservative front-line commander appointed in July 1917, inadvertently handed the Bolsheviks their decisive breakthrough."
+        },
+        {
+          "start": 11.34,
+          "end": 21.29,
+          "text": "Chosen by Alexander Kerensky to restore strict army discipline and crack down on desertion, Kornilov grew convinced socialist committees were wrecking Russia."
+        },
+        {
+          "start": 21.8,
+          "end": 29.42,
+          "text": "In late August, he ordered loyal troops towards Petrograd demanding tough military rule in both army and rear."
+        },
+        {
+          "start": 30,
+          "end": 39.21,
+          "text": "Terrified of a right-wing coup, Kerensky appealed to workers for help, freeing jailed Bolsheviks and handing rifles straight to Red Guards."
+        },
+        {
+          "start": 39.64,
+          "end": 46.43,
+          "text": "Railwaymen tore up tracks, agitators persuaded Kornilov’s soldiers to desert, and the march collapsed peacefully."
+        },
+        {
+          "start": 47.06,
+          "end": 55.09,
+          "text": "As a turning point, the Kornilov Revolt destroyed Kerensky’s credibility and made Bolsheviks look like saviours of the revolution."
+        },
+        {
+          "start": 55.73,
+          "end": 61.19,
+          "text": "Don’t mix him up with Trotsky, who turned those newly armed Red Guards into an October victory."
+        }
+      ]
+    },
+    {
+      "num": 5,
+      "slug": "vladimir_lenin",
+      "name": "Vladimir Lenin",
+      "role": "Bolshevik & Soviet Leader",
+      "dates": "1917–1924",
+      "ktNum": 2,
+      "image": "/images/russia_soviet_union/ki_lenin.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/russia_soviet_union/vladimir_lenin.mp3",
+      "durationSec": 59.92,
+      "facts": [
+        "Issued April Theses promising Peace, Bread and Land; led October 1917",
+        "Signed harsh Treaty of Brest-Litovsk (1918) and shut Constituent Assembly",
+        "Replaced unpopular War Communism with the New Economic Policy (1921)"
+      ],
+      "dontMixUp": "Do not mix him up with Joseph Stalin — Lenin led the 1917 revolution, Civil War, and pragmatic NEP retreat before dying in January 1924, long before Stalin’s 1930s purges.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 12.28,
+          "text": "Vladimir Lenin, Marxist leader of the Bolshevik Party and head of Soviet Russia from 1917 until his death in January 1924, proved ruthless yet fiercely adaptable."
+        },
+        {
+          "start": 12.72,
+          "end": 25.19,
+          "text": "Returning from Swiss exile in April 1917, his April Theses demanded Peace, Bread, and Land alongside All Power to the Soviets, capturing impatient urban anger."
+        },
+        {
+          "start": 25.94,
+          "end": 36.41,
+          "text": "After seizing power in October, Lenin closed the elected Constituent Assembly, ended the German war through the punishing Treaty of Brest-Litovsk, and guided early Bolshevik decrees."
+        },
+        {
+          "start": 37.37,
+          "end": 50.07,
+          "text": "During the Civil War he enforced harsh War Communism and created the Politburo, yet after the 1921 Kronstadt Mutiny he pivoted sharply to the New Economic Policy, restoring partial peasant trade."
+        },
+        {
+          "start": 50.52,
+          "end": 53.91,
+          "text": "His turning-point legacy built a one-party state."
+        },
+        {
+          "start": 54.52,
+          "end": 59.63,
+          "text": "Don’t mix him up with Stalin, who abandoned the NEP and unleashed massive 1930s terror."
+        }
+      ]
+    },
+    {
+      "num": 6,
+      "slug": "leon_trotsky",
+      "name": "Leon Trotsky",
+      "role": "War Commissar & Red Army Head",
+      "dates": "1917–1929",
+      "ktNum": 2,
+      "image": "/images/russia_soviet_union/ki_trotsky.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/russia_soviet_union/leon_trotsky.mp3",
+      "durationSec": 63.39,
+      "facts": [
+        "Organised the October 1917 Petrograd seizure through the MRC",
+        "Built a five-million-strong Red Army from his armoured command train",
+        "Outmanoeuvred by Stalin after 1924; expelled and later assassinated"
+      ],
+      "dontMixUp": "Do not confuse him with General Kornilov or Stalin — Trotsky commanded the winning Bolshevik Red Army in the Civil War, yet lost the 1924–28 leadership struggle to Stalin.",
+      "timings": [
+        {
+          "start": 0.31,
+          "end": 10.59,
+          "text": "Leon Trotsky, fiery orator and War Commissar from 1918, delivered both the October seizure of power and Bolshevik survival in the Civil War."
+        },
+        {
+          "start": 11.09,
+          "end": 22.11,
+          "text": "Heading Petrograd’s Military Revolutionary Committee in October 1917, Trotsky timed the takeover of bridges, telegraph offices, and stations with cold precision."
+        },
+        {
+          "start": 22.65,
+          "end": 37.94,
+          "text": "When the Civil War erupted in 1918, he crisscrossed Russia inside an armoured train, transforming chaotic militias into a disciplined five-million-strong Red Army backed by former tsarist officers and strict political commissars."
+        },
+        {
+          "start": 38.48,
+          "end": 50.4,
+          "text": "Despite brilliant speeches, Trotsky seemed arrogant to fellow Bolsheviks after Lenin died in 1924, allowing Stalin’s silent patronage machine to isolate and expel him."
+        },
+        {
+          "start": 50.8,
+          "end": 56.65,
+          "text": "Historically, historians weigh his military genius against his fatal political missteps."
+        },
+        {
+          "start": 57,
+          "end": 63.1,
+          "text": "Don’t mix him up with Stalin, whose administrative control easily defeated Trotsky’s flamboyant intellect."
+        }
+      ]
+    },
+    {
+      "num": 7,
+      "slug": "felix_dzerzhinsky",
+      "name": "Felix Dzerzhinsky",
+      "role": "Founder & Head of the Cheka",
+      "dates": "1917–1926",
+      "ktNum": 2,
+      "image": "/images/russia_soviet_union/ki_dzerzhinsky.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/russia_soviet_union/felix_dzerzhinsky.mp3",
+      "durationSec": 63.03,
+      "facts": [
+        "Appointed by Lenin in December 1917 to lead the Cheka secret police",
+        "Operated outside normal courts to crush counter-revolution and sabotage",
+        "Directed the Red Terror during the Civil War (1918–1921)"
+      ],
+      "dontMixUp": "Do not mix him up with Nikolai Yezhov — Dzerzhinsky ran Lenin’s early Cheka during the 1918–21 Civil War, whereas Yezhov directed Stalin’s mass NKVD Great Terror of 1936–38.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 11.76,
+          "text": "Felix Dzerzhinsky, the Polish-born Bolshevik veteran chosen by Lenin in December 1917 to forge the Cheka secret police, built the first tools of Soviet terror."
+        },
+        {
+          "start": 12.32,
+          "end": 23.71,
+          "text": "Answering directly to party leaders rather than ordinary courts, Dzerzhinsky’s agents hunted suspected spies, deserters, hoarders, and political rivals across towns and railways."
+        },
+        {
+          "start": 24.45,
+          "end": 38.33,
+          "text": "Following an assassination attempt on Lenin in 1918, he launched the Red Terror, imprisoning hostages, silencing rival socialists, and executing tens of thousands without public trial to keep War Communism running."
+        },
+        {
+          "start": 39.08,
+          "end": 47.48,
+          "text": "That fierce secrecy helped secure Bolshevik victory in the Civil War while permanently crushing Russia’s fragile legal freedoms."
+        },
+        {
+          "start": 48.06,
+          "end": 54.86,
+          "text": "For historical significance, Dzerzhinsky forged the police-state model Stalin later expanded enormously."
+        },
+        {
+          "start": 55.47,
+          "end": 62.77,
+          "text": "Don’t mix him up with Nikolai Yezhov, who ran Stalin’s vastly larger NKVD purges during the late 1930s."
+        }
+      ]
+    },
+    {
+      "num": 8,
+      "slug": "aleksandra_kollontai",
+      "name": "Aleksandra Kollontai",
+      "role": "Bolshevik Women’s Leader",
+      "dates": "1917–1930",
+      "ktNum": 2,
+      "image": "/images/russia_soviet_union/ki_kollontai.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/russia_soviet_union/aleksandra_kollontai.mp3",
+      "durationSec": 58.45,
+      "facts": [
+        "Served as first Commissar for Social Welfare in Lenin’s Sovnarkom",
+        "Co-founded Zhenotdel to campaign for legal equality and literacy",
+        "Championed public nurseries and easier divorce before Stalin’s 1930s retreat"
+      ],
+      "dontMixUp": "Do not confuse her with Pasha Angelina — Kollontai was a senior revolutionary politician pushing 1920s women’s rights laws, whereas Angelina was a 1930s collective-farm tractor icon.",
+      "timings": [
+        {
+          "start": 0.28,
+          "end": 10.63,
+          "text": "Aleksandra Kollontai, leading female Bolshevik and first Commissar for Social Welfare after October 1917, championed bold early changes for Soviet women."
+        },
+        {
+          "start": 11.03,
+          "end": 26.32,
+          "text": "Alongside Inessa Armand, she co-founded Zhenotdel, the Communist Party’s women’s department, training female delegates, expanding literacy, and lobbying for public canteens, laundries, and nurseries meant to free mothers from exhausting domestic labour."
+        },
+        {
+          "start": 26.81,
+          "end": 34.85,
+          "text": "Early decrees also granted equal pay on paper, easier divorce, and civil marriage, breaking church control over family life."
+        },
+        {
+          "start": 35.2,
+          "end": 45.69,
+          "text": "Yet Kollontai faced sharp limits: NEP unemployment struck women hardest, traditional male attitudes persisted, and Stalin shut Zhenotdel down in 1930."
+        },
+        {
+          "start": 46.1,
+          "end": 52.36,
+          "text": "For Paper 3 evaluation, she highlights the gap between sweeping Bolshevik promises and everyday reality."
+        },
+        {
+          "start": 52.77,
+          "end": 58.15,
+          "text": "Don’t mix her up with Pasha Angelina, celebrated later as a 1930s collective-farm tractor heroine."
+        }
+      ]
+    },
+    {
+      "num": 9,
+      "slug": "joseph_stalin",
+      "name": "Joseph Stalin",
+      "role": "General Secretary & Dictator",
+      "dates": "1924–1941",
+      "ktNum": 3,
+      "image": "/images/russia_soviet_union/ki_stalin.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/russia_soviet_union/joseph_stalin.mp3",
+      "durationSec": 60.3,
+      "facts": [
+        "Used General Secretary patronage to outmanoeuvre all rivals by 1929",
+        "Imposed collectivisation, Five-Year Plans and the Cult of Stalin",
+        "Unleashed NKVD purges, Gulags and 1936–38 show trials"
+      ],
+      "dontMixUp": "Do not mix him up with Vladimir Lenin — Stalin replaced Lenin’s NEP with forced collectivisation, Five-Year Plans, show trials, and total personal dictatorship across the 1930s.",
+      "timings": [
+        {
+          "start": 0.32,
+          "end": 9.19,
+          "text": "Joseph Stalin, dismissed early by flashy rivals as a dull administrator, ruled the Soviet Union with total authority by 1929."
+        },
+        {
+          "start": 9.76,
+          "end": 20.83,
+          "text": "As Party General Secretary, Stalin packed committees with loyal supporters, played Trotsky, Zinoviev, Kamenev, and Bukharin against one another, and seized complete control."
+        },
+        {
+          "start": 21.46,
+          "end": 33.36,
+          "text": "Determined to overtake Western industry rapidly, he forced collectivisation onto the countryside, triggered catastrophic famine in Ukraine, and drove heavy steel and coal targets through Five-Year Plans."
+        },
+        {
+          "start": 33.96,
+          "end": 47.65,
+          "text": "During the 1930s, he paired glowing propaganda, the 1936 Constitution, and the Cult of Stalin with brutal NKVD purges, labour camps, and staged show trials destroying even old Bolshevik comrades."
+        },
+        {
+          "start": 48.24,
+          "end": 53.81,
+          "text": "In historical debate, Stalin built an industrial superpower at a staggering human cost."
+        },
+        {
+          "start": 54.44,
+          "end": 60.02,
+          "text": "Don’t mix him up with Lenin, who introduced the pragmatic NEP before dying in 1924."
+        }
+      ]
+    },
+    {
+      "num": 10,
+      "slug": "nikolai_bukharin",
+      "name": "Nikolai Bukharin",
+      "role": "Bolshevik Economist & Rival",
+      "dates": "1924–1938",
+      "ktNum": 3,
+      "image": "/images/russia_soviet_union/ki_bukharin.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/russia_soviet_union/nikolai_bukharin.mp3",
+      "durationSec": 59.51,
+      "facts": [
+        "Praised by Lenin as the Party’s favourite; led the Right Opposition",
+        "Defended continuing the New Economic Policy’s gradual deal with peasants",
+        "Outmanoeuvred by Stalin in 1928–29 and executed after the 1938 show trial"
+      ],
+      "dontMixUp": "Do not confuse him with Leon Trotsky — Bukharin backed slow NEP growth and sided temporarily with Stalin against Trotsky, before Stalin purged him too in 1928–29.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 11.7,
+          "text": "Nikolai Bukharin, the warm Bolshevik economist once hailed by Lenin as the favourite of the Party, embodied the moderate alternative defeated by Stalin in 1928."
+        },
+        {
+          "start": 12.12,
+          "end": 24.39,
+          "text": "During the mid-1920s leadership struggle, Bukharin defended the New Economic Policy fiercely, arguing gradual peasant prosperity would fund steady socialism without rural bloodshed."
+        },
+        {
+          "start": 24.9,
+          "end": 30.22,
+          "text": "He even allied briefly with Stalin to isolate Trotsky’s push for rapid industrial growth."
+        },
+        {
+          "start": 30.63,
+          "end": 41.94,
+          "text": "Yet once left rivals fell, Stalin pivoted sharply left, branding Bukharin a soft Right Oppositionist during grain crises in 1928 and stripping him of real power."
+        },
+        {
+          "start": 42.59,
+          "end": 50.19,
+          "text": "A decade later, the final 1938 show trial forced Bukharin to confess absurd treason charges before execution."
+        },
+        {
+          "start": 50.86,
+          "end": 55.68,
+          "text": "Historically, his defeat marked the death of debate inside Soviet leadership."
+        },
+        {
+          "start": 56.09,
+          "end": 59.23,
+          "text": "Don’t mix him up with Trotsky, who opposed the NEP from the start."
+        }
+      ]
+    },
+    {
+      "num": 11,
+      "slug": "sergei_kirov",
+      "name": "Sergei Kirov",
+      "role": "Leningrad Party Chief",
+      "dates": "Murdered Dec 1934",
+      "ktNum": 3,
+      "image": "/images/russia_soviet_union/ki_kirov.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/russia_soviet_union/sergei_kirov.mp3",
+      "durationSec": 62.62,
+      "facts": [
+        "Popular Leningrad leader favouring eased industrial and rural targets",
+        "Received fewer negative votes than Stalin at the 1934 Party Congress",
+        "Assassinated on 1 December 1934, triggering Stalin’s purge decrees"
+      ],
+      "dontMixUp": "Do not mix him up with Nikolai Yezhov — Kirov was the popular victim whose 1934 murder gave Stalin an excuse for terror, whereas Yezhov was the NKVD chief who ran the purges.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 7.59,
+          "text": "Sergei Kirov, the charismatic Communist Party chief of Leningrad, became the fatal spark for Stalin’s Great Terror."
+        },
+        {
+          "start": 8.34,
+          "end": 19.78,
+          "text": "Unlike rigid hardliners, Kirov favoured easing crushing grain collections and factory quotas after the bruising First Five-Year Plan, earning quiet admiration inside the Party."
+        },
+        {
+          "start": 20.42,
+          "end": 31.99,
+          "text": "At the Seventeenth Party Congress in 1934, delegates cast fewer negative ballots against Kirov than against Stalin himself, turning popularity into mortal danger."
+        },
+        {
+          "start": 32.66,
+          "end": 50.26,
+          "text": "When a lone gunman assassinated Kirov on 1 December 1934, Stalin immediately rushed out emergency decrees permitting swift arrests, secret trials, and executions without appeal, blaming shadowy conspirators inside the old Bolshevik leadership."
+        },
+        {
+          "start": 50.99,
+          "end": 58.07,
+          "text": "Historians still debate whether Stalin planned the killing, yet everyone agrees Kirov’s death unleashed the purges."
+        },
+        {
+          "start": 58.67,
+          "end": 62.35,
+          "text": "Don’t mix him up with Yezhov, who later directed those mass arrests."
+        }
+      ]
+    },
+    {
+      "num": 12,
+      "slug": "nikolai_yezhov",
+      "name": "Nikolai Yezhov",
+      "role": "NKVD Secret Police Chief",
+      "dates": "1936–1938",
+      "ktNum": 3,
+      "image": "/images/russia_soviet_union/ki_yezhov.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/russia_soviet_union/nikolai_yezhov.mp3",
+      "durationSec": 66.82,
+      "facts": [
+        "Appointed NKVD head in September 1936, starting the Yezhovshchina",
+        "Issued Order 00447 setting regional quotas to arrest and shoot suspects",
+        "Orchestrated purges of generals, workers and old Bolsheviks before his own execution"
+      ],
+      "dontMixUp": "Do not confuse him with Felix Dzerzhinsky — Yezhov led Stalin’s NKVD mass quotas and military purges in 1936–38, whereas Dzerzhinsky ran Lenin’s smaller Civil War Cheka.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 13.13,
+          "text": "Nikolai Yezhov, appointed People’s Commissar of the NKVD in September 1936, drove the bloodiest phase of Stalin’s dictatorship, remembered as the Yezhovshchina, or Yezhov Time."
+        },
+        {
+          "start": 13.65,
+          "end": 25.93,
+          "text": "Replacing Genrikh Yagoda, Yezhov expanded night arrests, torture, forced confessions, and sweeping purges reaching deep into the Red Army officer corps and ordinary factories."
+        },
+        {
+          "start": 26.41,
+          "end": 44.37,
+          "text": "Under NKVD Order 00447, cities even received fixed numerical quotas of so-called anti-Soviet elements to arrest, imprison, or execute, turning paranoia into bureaucratic targets alongside theatrical Moscow show trials."
+        },
+        {
+          "start": 44.96,
+          "end": 56.16,
+          "text": "Once terror threatened total chaos, Stalin blamed Yezhov for excesses, dismissed him in late 1938, had him executed, and famously airbrushed him out of official photographs."
+        },
+        {
+          "start": 56.73,
+          "end": 62.26,
+          "text": "For Paper 3, he shows how totalitarian terror devoured even its own enforcers."
+        },
+        {
+          "start": 62.61,
+          "end": 66.17,
+          "text": "Don’t mix him up with Dzerzhinsky, founder of Lenin’s earlier Cheka."
+        }
+      ]
+    },
+    {
+      "num": 13,
+      "slug": "varlam_shalamov",
+      "name": "Varlam Shalamov",
+      "role": "Journalist & Gulag Survivor",
+      "dates": "Arrested 1937",
+      "ktNum": 3,
+      "image": null,
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/russia_soviet_union/varlam_shalamov.mp3",
+      "durationSec": 65.37,
+      "facts": [
+        "Arrested during the 1937 Great Terror and sent to Siberian gold mines",
+        "Survived freezing Kolyma barracks, brutal guards and shrinking bread rations",
+        "Recorded firsthand testimony exposing forced-labour camp realities"
+      ],
+      "dontMixUp": "Do not mix him up with Alexei Stakhanov — Shalamov witnessed brutal forced slave labour inside Arctic Gulags, whereas Stakhanov was celebrated in posters as a heroic coal miner.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 12.91,
+          "text": "Varlam Shalamov, a Soviet journalist and poet arrested during the Great Terror of 1937, gave history stark eyewitness testimony from inside Stalin’s Gulag labour camps."
+        },
+        {
+          "start": 13.24,
+          "end": 23.11,
+          "text": "Sentenced to the Arctic gold mines of Kolyma in distant Siberia, Shalamov witnessed healthy prisoners reduced to exhausted shadows within weeks."
+        },
+        {
+          "start": 23.57,
+          "end": 37.4,
+          "text": "Thin wooden barracks let lethal frost seep into boots, twelve-hour shifts broke bodies in sub-zero winds, and guards cut already tiny bread rations whenever workers missed impossible mining quotas."
+        },
+        {
+          "start": 37.92,
+          "end": 48.37,
+          "text": "Millions of political prisoners and minor offenders dug canals, felled timber, and mined ore powering the Five-Year Plans at brutal human cost."
+        },
+        {
+          "start": 49.07,
+          "end": 59.33,
+          "text": "For Paper 3 source enquiries, voices like Shalamov’s puncture glowing Soviet propaganda and the rights promised inside the 1936 Constitution."
+        },
+        {
+          "start": 59.6,
+          "end": 65.11,
+          "text": "Don’t mix him up with Stakhanov, whose rigged mining record decorated official posters."
+        }
+      ]
+    },
+    {
+      "num": 14,
+      "slug": "alexei_stakhanov",
+      "name": "Alexei Stakhanov",
+      "role": "Celebrated Donbas Coal Miner",
+      "dates": "Record Shift Aug 1935",
+      "ktNum": 4,
+      "image": "/images/russia_soviet_union/ki_stakhanov.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/russia_soviet_union/alexei_stakhanov.mp3",
+      "durationSec": 60.13,
+      "facts": [
+        "Cut 102 tonnes of coal in one staged shift in August 1935",
+        "Turned by Stalin into a heroic symbol for the Five-Year Plans",
+        "Pushed quotas sharply upward, sparking resentment from exhausted workers"
+      ],
+      "dontMixUp": "Do not confuse him with Varlam Shalamov — Stakhanov was a state-backed industrial celebrity rewarded with bonuses, while Shalamov endured unpaid forced labour in Kolyma camps.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 9,
+          "text": "Alexei Stakhanov, an ordinary Donbas coal miner, became the poster star of Stalin’s Five-Year Plans after August 1935."
+        },
+        {
+          "start": 9.45,
+          "end": 21.43,
+          "text": "During a single carefully prepared shift, aided by helpers clearing rubble and bracing timbers, Stakhanov hacked out 102 tonnes of coal, roughly fourteen times his standard target."
+        },
+        {
+          "start": 21.88,
+          "end": 34.57,
+          "text": "Sensing propaganda gold, Stalin launched the nationwide Stakhanovite Movement, showering record-breakers with medals, higher pay, and rare apartments to inspire relentless factory output."
+        },
+        {
+          "start": 35.07,
+          "end": 46.65,
+          "text": "Yet beneath newspaper headlines, managers quietly raised targets for ordinary crews lacking special tools, stirring deep resentment, falsified figures, and rushed shoddy goods."
+        },
+        {
+          "start": 47.12,
+          "end": 53.34,
+          "text": "For evaluation questions, Stakhanov reveals how propaganda disguised harsh industrial strain."
+        },
+        {
+          "start": 53.77,
+          "end": 59.84,
+          "text": "Don’t mix him up with Varlam Shalamov, whose testimony exposed deadly forced labour inside Siberian mines."
+        }
+      ]
+    },
+    {
+      "num": 15,
+      "slug": "pasha_angelina",
+      "name": "Pasha Angelina",
+      "role": "Female Tractor Brigade Leader",
+      "dates": "1930s Collectivisation",
+      "ktNum": 4,
+      "image": null,
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/russia_soviet_union/pasha_angelina.mp3",
+      "durationSec": 65.01,
+      "facts": [
+        "Led one of the USSR’s first all-female collective-farm tractor brigades",
+        "Celebrated in posters as proof of modern mechanised farming and equality",
+        "Masked the reality that most women earned less and carried a double burden"
+      ],
+      "dontMixUp": "Do not mix her up with Aleksandra Kollontai — Angelina symbolised 1930s rural mechanisation under Stalin’s collectives, whereas Kollontai led 1920s Bolshevik political campaigns for women’s laws.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 12.95,
+          "text": "Pasha Angelina, pioneer of an all-female tractor brigade on a Ukrainian collective farm during the 1930s, became one of Stalin’s most famous icons of rural modernisation."
+        },
+        {
+          "start": 13.46,
+          "end": 31.09,
+          "text": "As mechanisation pushed across newly collectivised farms following brutal dekulakisation and devastating famine, state posters showcased Angelina smiling beside shiny steel machinery, urging Soviet women to prove equal skill in heavy labour."
+        },
+        {
+          "start": 31.7,
+          "end": 39.96,
+          "text": "Millions of women did enter factories, clinics, and tractor depots, lifting female employment rapidly during the Five-Year Plans."
+        },
+        {
+          "start": 40.48,
+          "end": 56.66,
+          "text": "Yet Angelina’s glamorous image hid harsher everyday truths: managers kept most women inside lower-paid textile or cleaning grades, while scarce nurseries left wives carrying an exhausting double burden of shift work and housework."
+        },
+        {
+          "start": 57.24,
+          "end": 64.74,
+          "text": "Don’t mix her up with Aleksandra Kollontai, the earlier Bolshevik minister who led Zhenotdel during the 1920s."
+        }
+      ]
+    },
+    {
+      "num": 16,
+      "slug": "anna_akhmatova",
+      "name": "Anna Akhmatova & Everyday Cultural Witnesses",
+      "role": "Banned Poet & Terror Witness",
+      "dates": "Late 1930s",
+      "ktNum": 4,
+      "image": "/images/russia_soviet_union/ki_anna_akhmatova.png",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/russia_soviet_union/anna_akhmatova.mp3",
+      "durationSec": 60.21,
+      "facts": [
+        "Banned from official publishing under Stalin’s socialist realism rules",
+        "Waited seventeen months in freezing Leningrad prison queues for her son",
+        "Preserved ordinary mothers’ silent grief against censored state propaganda"
+      ],
+      "dontMixUp": "Do not confuse her with Pasha Angelina — Akhmatova was censored and watched family members arrested during the Yezhov terror, whereas Angelina starred on optimistic Stalinist posters.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 10.58,
+          "text": "Anna Akhmatova, acclaimed Russian poet silenced under socialist realism, stands for countless everyday cultural witnesses across Stalin’s 1930s."
+        },
+        {
+          "start": 11.02,
+          "end": 22.05,
+          "text": "Because official policy outlawed independent art that failed to glorify factories and the leader, Akhmatova’s work vanished from approved bookstores while friends hid verses by memory."
+        },
+        {
+          "start": 22.8,
+          "end": 34.71,
+          "text": "After her husband’s execution and her son Lev’s repeated arrests, she stood seventeen bitter winter months inside Leningrad prison queues alongside ordinary mothers clutching tiny food parcels."
+        },
+        {
+          "start": 35.35,
+          "end": 43.92,
+          "text": "When a shivering woman asked if she could describe that suffering, Akhmatova whispered yes, preserving Requiem secretly until decades later."
+        },
+        {
+          "start": 44.73,
+          "end": 53.71,
+          "text": "For Paper 3 source work, everyday voices expose the crushing human terror hidden behind cheering parades and cheerful official newspapers."
+        },
+        {
+          "start": 54.16,
+          "end": 59.95,
+          "text": "Don’t mix her up with Pasha Angelina, whose upbeat tractor posters reflected approved state propaganda."
+        }
+      ]
+    }
+  ]
+}

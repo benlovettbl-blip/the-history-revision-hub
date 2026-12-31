@@ -1,0 +1,822 @@
+{
+  "unitId": "aqa_conflict_ww1",
+  "title": "Paper 1B: Conflict and Tension: The First World War, 1894–1918",
+  "board": "AQA 8145",
+  "setLabels": [
+    "Figures 1–8",
+    "Figures 9–16"
+  ],
+  "figures": [
+    {
+      "num": 1,
+      "slug": "kaiser_wilhelm_ii",
+      "name": "Kaiser Wilhelm II",
+      "role": "German Emperor",
+      "dates": "1888–1918",
+      "ktNum": 1,
+      "image": "/images/aqa_conflict_ww1/ki_kaiser_wilhelm_ii.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/aqa_conflict_ww1/kaiser_wilhelm_ii.mp3",
+      "durationSec": 67.77,
+      "facts": [
+        "Pursued Weltpolitik, colonial prestige, and a rival North Sea battle fleet",
+        "Provoked Britain during Moroccan Crises (1905, 1911) while fearing encirclement",
+        "Issued the July 1914 Blank Cheque and abdicated on 9 November 1918"
+      ],
+      "dontMixUp": "Don't blame Wilhelm alone for 1914—weigh his impulsive speeches and Blank Cheque alongside real German fear of the 1894 Franco-Russian and 1907 Entente alliances.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 11.59,
+          "text": "Kaiser Wilhelm the Second ruled Germany from 1888 until his abdication in November 1918, shaping both the origins and ending of the First World War."
+        },
+        {
+          "start": 12.18,
+          "end": 24.21,
+          "text": "Determined to win Germany a place in the sun through Weltpolitik, he backed naval expansion and intervened clumsily in the Moroccan Crises of 1905 and 1911."
+        },
+        {
+          "start": 24.8,
+          "end": 33.51,
+          "text": "Yet his aggressive tone concealed real anxiety that the Franco-Russian Alliance and Triple Entente were encircling Germany."
+        },
+        {
+          "start": 34.11,
+          "end": 44.73,
+          "text": "In July 1914, his Blank Cheque promised unconditional support to Austria-Hungary against Serbia, accelerating Europe into continental war."
+        },
+        {
+          "start": 45.42,
+          "end": 53.23,
+          "text": "When Allied victories and the Kiel Mutiny swept Germany in 1918, Wilhelm fled into exile on 9 November."
+        },
+        {
+          "start": 53.79,
+          "end": 61.62,
+          "text": "For source utility and account answers, test Allied anti-Kaiser propaganda against his genuine strategic fears."
+        },
+        {
+          "start": 62.19,
+          "end": 67.5,
+          "text": "Don't confuse his political rule with General Ludendorff's late-war military dictatorship."
+        }
+      ]
+    },
+    {
+      "num": 2,
+      "slug": "alfred_von_tirpitz",
+      "name": "Grand Admiral Alfred von Tirpitz",
+      "role": "German Imperial Navy Secretary",
+      "dates": "1897–1916",
+      "ktNum": 1,
+      "image": "/images/aqa_conflict_ww1/ki_alfred_von_tirpitz.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/aqa_conflict_ww1/alfred_von_tirpitz.mp3",
+      "durationSec": 58.13,
+      "facts": [
+        "Passed German Naval Laws starting in 1898 to build a major North Sea fleet",
+        "Used Risk Theory claiming a strong navy would deter Britain from war",
+        "Actually pushed Britain out of Splendid Isolation into the Triple Entente"
+      ],
+      "dontMixUp": "Don't confuse Tirpitz (who drove German battleship building and submarine pressure) with Admiral Jackie Fisher, who answered with HMS Dreadnought to keep Britain ahead.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 10.37,
+          "text": "Grand Admiral Alfred von Tirpitz served as Secretary of the German Imperial Navy from 1897 to 1916, igniting the Anglo-German naval race."
+        },
+        {
+          "start": 11.12,
+          "end": 18.28,
+          "text": "Through a series of Naval Laws, he expanded Germany's battle fleet inside the North Sea, far from overseas colonies."
+        },
+        {
+          "start": 18.76,
+          "end": 27.96,
+          "text": "Tirpitz argued his Risk Theory was defensive: a fleet strong enough to cripple the Royal Navy would stop Britain interfering with German ambitions."
+        },
+        {
+          "start": 28.4,
+          "end": 41.72,
+          "text": "Instead, London viewed his ships as an existential threat to British food imports and empire, driving Britain out of Splendid Isolation toward the 1904 Entente Cordiale and 1907 agreement with Russia."
+        },
+        {
+          "start": 42.22,
+          "end": 51.18,
+          "text": "In write-an-account answers on why tensions soared before 1914, Tirpitz links military plans straight to diplomatic breakdown."
+        },
+        {
+          "start": 51.55,
+          "end": 57.86,
+          "text": "Don't mix him up with British rival Jackie Fisher: Tirpitz triggered the race, while Fisher revolutionised it."
+        }
+      ]
+    },
+    {
+      "num": 3,
+      "slug": "jackie_fisher",
+      "name": "Admiral Sir John Fisher",
+      "role": "British First Sea Lord",
+      "dates": "1904–10, 1914–15",
+      "ktNum": 1,
+      "image": "/images/aqa_conflict_ww1/ki_jackie_fisher.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/aqa_conflict_ww1/jackie_fisher.mp3",
+      "durationSec": 60.04,
+      "facts": [
+        "Launched HMS Dreadnought in 1906, making every older battleship obsolete",
+        "Drove Britain to win the dreadnought race twenty-nine to seventeen by 1914",
+        "Modernised the Royal Navy that enforced the decisive North Sea blockade"
+      ],
+      "dontMixUp": "Don't forget HMS Dreadnought wiped out Britain's previous lead too—its launch forced a fresh costly building race against Tirpitz's German yards.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 10.18,
+          "text": "Admiral Sir John Fisher, known as Jackie Fisher, served as Britain's First Sea Lord and redesigned the Royal Navy to counter Germany's naval challenge."
+        },
+        {
+          "start": 10.64,
+          "end": 21.88,
+          "text": "By launching HMS Dreadnought in 1906—faster, heavier, and packed with big guns—Fisher rendered every existing battleship on earth obsolete overnight."
+        },
+        {
+          "start": 22.41,
+          "end": 38.49,
+          "text": "That bold gamble briefly reset the naval race to zero, triggering fierce political uproar in Britain until the 1909 mantra, we want eight and we won't wait, secured twenty-nine British dreadnoughts against Germany's seventeen by 1914."
+        },
+        {
+          "start": 39.1,
+          "end": 46.12,
+          "text": "His modernised fleet later enforced the suffocating North Sea blockade that starved Germany by 1918."
+        },
+        {
+          "start": 46.64,
+          "end": 52.84,
+          "text": "In source utility questions, check cartoons about dreadnought fever against real spending fears."
+        },
+        {
+          "start": 53.24,
+          "end": 59.78,
+          "text": "Don't mix him up with Tirpitz: Tirpitz challenged British sea mastery, while Fisher built the ships that kept it."
+        }
+      ]
+    },
+    {
+      "num": 4,
+      "slug": "franz_ferdinand",
+      "name": "Archduke Franz Ferdinand",
+      "role": "Heir to the Austro-Hungarian Throne",
+      "dates": "1896–1914",
+      "ktNum": 1,
+      "image": "/images/aqa_conflict_ww1/ki_franz_ferdinand.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/aqa_conflict_ww1/franz_ferdinand.mp3",
+      "durationSec": 58.78,
+      "facts": [
+        "Heir to Emperor Franz Joseph touring annexed Bosnia on 28 June 1914",
+        "Favoured federal reforms granting Slavs greater voice inside the empire",
+        "Shot in Sarajevo, triggering Austria-Hungary's ultimatum and July Crisis"
+      ],
+      "dontMixUp": "Don't think Black Hand radicals shot him for being cruel to Slavs—they feared his moderate reforms might weaken support for uniting Bosnia with Serbia.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 10.89,
+          "text": "Archduke Franz Ferdinand was heir to the Austro-Hungarian throne whose assassination in Sarajevo on 28 June 1914 lit the fuse for world war."
+        },
+        {
+          "start": 11.66,
+          "end": 20.72,
+          "text": "Visiting Bosnia—annexed by Austria-Hungary during the 1908 crisis—he chose the symbolic Serbian national day of Saint Vitus for his inspection."
+        },
+        {
+          "start": 21.34,
+          "end": 30.64,
+          "text": "Ironically, Franz Ferdinand opposed war with Serbia and favoured cautious federal reforms giving Slav subjects a fairer voice inside the Habsburg Empire."
+        },
+        {
+          "start": 31.35,
+          "end": 38.06,
+          "text": "That very prospect alarmed radical nationalists who feared reforms would undermine their dream of a Greater Serbia."
+        },
+        {
+          "start": 38.92,
+          "end": 45.99,
+          "text": "His death handed Austrian hawks the excuse to demand an impossible ultimatum after securing Germany's Blank Cheque."
+        },
+        {
+          "start": 46.76,
+          "end": 54.24,
+          "text": "In account questions on July 1914, trace how Sarajevo became lethal only because rival alliances locked together."
+        },
+        {
+          "start": 54.82,
+          "end": 58.43,
+          "text": "Don't mix up his role as victim with assassin Gavrilo Princip."
+        }
+      ]
+    },
+    {
+      "num": 5,
+      "slug": "gavrilo_princip",
+      "name": "Gavrilo Princip",
+      "role": "Bosnian Serb Nationalist Assassin",
+      "dates": "1894–1918",
+      "ktNum": 1,
+      "image": "/images/aqa_conflict_ww1/ki_gavrilo_princip.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/aqa_conflict_ww1/gavrilo_princip.mp3",
+      "durationSec": 60.14,
+      "facts": [
+        "Bosnian Serb member of Young Bosnia armed by Serbia's Black Hand",
+        "Shot Franz Ferdinand and Sophie after a wrong turn near Appel Quay",
+        "Died of tuberculosis in prison in April 1918 before the war ended"
+      ],
+      "dontMixUp": "Don't treat Princip's shot as the sole cause of the First World War—it was the short-term spark igniting years of alliance tension, militarism, and Balkan crises.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 8.81,
+          "text": "Gavrilo Princip was the nineteen-year-old Bosnian Serb nationalist who fired the shots that triggered the July Crisis of 1914."
+        },
+        {
+          "start": 9.4,
+          "end": 22.5,
+          "text": "Linked to Young Bosnia and supplied with pistols and bombs by Serbia's secret Black Hand group, he waited in Sarajevo on 28 June 1914 after an earlier bomb plot missed its mark."
+        },
+        {
+          "start": 23.12,
+          "end": 33.65,
+          "text": "When Franz Ferdinand's driver took a wrong turn and stalled near Princip's café, the assassin stepped forward and killed both the Archduke and his wife Sophie."
+        },
+        {
+          "start": 34.25,
+          "end": 52.35,
+          "text": "For AQA write-an-account and evaluation essays, keep cause and trigger crystal clear: Princip provided the sudden Balkan spark, yet great powers' ultimatums, mobilisation timetables, and the Schlieffen Plan turned murder into global war."
+        },
+        {
+          "start": 52.99,
+          "end": 59.84,
+          "text": "Don't confuse Princip's local Slav nationalism with Germany's wider imperial rivalries across Europe."
+        }
+      ]
+    },
+    {
+      "num": 6,
+      "slug": "khudadad_khan",
+      "name": "Sepoy Khudadad Khan VC",
+      "role": "129th Baluchis Machine-Gunner",
+      "dates": "1888–1971",
+      "ktNum": 2,
+      "image": "/images/aqa_conflict_ww1/ki_khudadad_khan.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/aqa_conflict_ww1/khudadad_khan.mp3",
+      "durationSec": 55.9,
+      "facts": [
+        "Fought with the Indian Expeditionary Force near Ypres in October 1914",
+        "Kept firing his machine gun alone while severely wounded after teammates fell",
+        "Became the first South Asian soldier awarded the Victoria Cross"
+      ],
+      "dontMixUp": "Don't imagine the Western Front held only white British troops—Khudadad Khan represents over 1.3 million Indian soldiers deployed across global fronts from 1914.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 9.14,
+          "text": "Sepoy Khudadad Khan, a machine-gunner in the 129th Baluchis, held the line near Ypres during the desperate autumn of 1914."
+        },
+        {
+          "start": 9.66,
+          "end": 20.3,
+          "text": "As the Schlieffen Plan collapsed into the Race to the Sea, Britain rushed its Indian Expeditionary Force to France to hold vital Channel ports while new volunteer armies trained."
+        },
+        {
+          "start": 21.11,
+          "end": 38.81,
+          "text": "On 31 October 1914 at Hollebeke, after every comrade beside him was killed or disabled, Khudadad Khan kept firing his gun alone despite severe wounds until overrun, later becoming the first South Asian soldier to receive the Victoria Cross."
+        },
+        {
+          "start": 39.65,
+          "end": 47.11,
+          "text": "In wider-war and source utility answers, he counters narrow myths that only British volunteers fought on the Western Front."
+        },
+        {
+          "start": 47.49,
+          "end": 55.63,
+          "text": "Don't mix him up with Walter Tull: Khan served in 1914 with imperial Indian forces, while Tull led British infantry later."
+        }
+      ]
+    },
+    {
+      "num": 7,
+      "slug": "edith_cavell",
+      "name": "Edith Cavell",
+      "role": "British Nurse & Belgian Resistance Helper",
+      "dates": "1865–1915",
+      "ktNum": 2,
+      "image": "/images/aqa_conflict_ww1/ki_edith_cavell.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/aqa_conflict_ww1/edith_cavell.mp3",
+      "durationSec": 61.91,
+      "facts": [
+        "Directed a Brussels nursing clinic treating wounded soldiers of both sides",
+        "Helped around 200 Allied troops escape occupied Belgium toward neutral Holland",
+        "Executed by German firing squad in October 1915, fuelling global outrage"
+      ],
+      "dontMixUp": "Don't confuse Edith Cavell (executed in occupied Belgium for smuggling soldiers) with Vera Brittain, who survived Western Front nursing to write anti-war testimony.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 9.79,
+          "text": "Edith Cavell was a British matron in occupied Brussels whose October 1915 execution became a huge propaganda setback for Germany."
+        },
+        {
+          "start": 10.43,
+          "end": 18.67,
+          "text": "Running a Red Cross clinic after the German invasion of neutral Belgium, she tended wounded soldiers from both sides without prejudice."
+        },
+        {
+          "start": 19.23,
+          "end": 28.08,
+          "text": "Yet she also joined an underground network helping roughly two hundred British, French, and Belgian troops escape across the Dutch border."
+        },
+        {
+          "start": 28.77,
+          "end": 39,
+          "text": "Arrested and court-martialled, she admitted her actions and was shot by firing squad on 12 October 1915 despite frantic neutral protests."
+        },
+        {
+          "start": 39.58,
+          "end": 53.74,
+          "text": "For AQA source utility questions, remember Cavell's martyrdom was rapidly weaponised in Allied recruitment posters alongside Belgian atrocities like Louvain, so examine both genuine facts and propaganda purpose."
+        },
+        {
+          "start": 54.28,
+          "end": 61.64,
+          "text": "Don't mix her up with Vera Brittain: Cavell resisted behind German lines, while Brittain nursed Allied wounded behind the trenches."
+        }
+      ]
+    },
+    {
+      "num": 8,
+      "slug": "mustafa_kemal",
+      "name": "Mustafa Kemal",
+      "role": "Ottoman Divisional Commander at Gallipoli",
+      "dates": "1881–1938",
+      "ktNum": 2,
+      "image": "/images/aqa_conflict_ww1/ki_mustafa_kemal.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/aqa_conflict_ww1/mustafa_kemal.mp3",
+      "durationSec": 58.5,
+      "facts": [
+        "Commanded Ottoman reserves confronting the April 1915 ANZAC landings",
+        "Rushed troops onto high ground at Chunuk Bair without awaiting fresh orders",
+        "Helped defeat Churchill's Gallipoli campaign and keep the Dardanelles closed"
+      ],
+      "dontMixUp": "Don't explain Gallipoli's failure solely through British mistakes—Mustafa Kemal's swift Ottoman defence on steep ridges played an equally decisive role.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 10.19,
+          "text": "Mustafa Kemal, later known as Atatürk, was the Ottoman divisional commander whose battlefield initiative wrecked Allied hopes at Gallipoli in 1915."
+        },
+        {
+          "start": 10.58,
+          "end": 20.74,
+          "text": "Winston Churchill hoped capturing the Dardanelles straits would break Western Front stalemate, knock out the Ottoman Empire, and open warm-water supply routes to Russia."
+        },
+        {
+          "start": 21.25,
+          "end": 35.69,
+          "text": "When Australian and New Zealand troops landed on 25 April 1915, Kemal seized high ground overlooking the beaches without waiting for slow HQ approval, famously ordering his men to die rather than retreat."
+        },
+        {
+          "start": 35.96,
+          "end": 42.85,
+          "text": "Months of brutal ridge warfare pinned down Allied forces until Britain evacuated in January 1916."
+        },
+        {
+          "start": 43.18,
+          "end": 51.14,
+          "text": "In evaluation essays on wider fronts, Kemal prevents one-sided explanations focusing solely on Allied blunders."
+        },
+        {
+          "start": 51.55,
+          "end": 58.2,
+          "text": "Don't confuse him with General Haig: Kemal won defensive victories at Gallipoli, not attrition offensives on the Somme."
+        }
+      ]
+    },
+    {
+      "num": 9,
+      "slug": "douglas_haig",
+      "name": "Field Marshal Sir Douglas Haig",
+      "role": "Commander-in-Chief, British Expeditionary Force",
+      "dates": "1915–1918",
+      "ktNum": 2,
+      "image": "/images/aqa_conflict_ww1/ki_douglas_haig.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/aqa_conflict_ww1/douglas_haig.mp3",
+      "durationSec": 58.2,
+      "facts": [
+        "Oversaw Somme (1916) and Passchendaele (1917), costing massive British losses",
+        "Argued offensives relieved French defenders at Verdun and wore Germany down",
+        "Adopted combined-arms tactics during the victorious 1918 Hundred Days"
+      ],
+      "dontMixUp": "Don't label Haig simply a callous donkey—top-band answers weigh 1 July 1916 and Passchendaele mud against Verdun relief and Britain's 1918 combined-arms breakthroughs.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 13.11,
+          "text": "Field Marshal Sir Douglas Haig commanded the British Expeditionary Force on the Western Front from December 1915 until victory in 1918, making him the war's most fiercely debated British leader."
+        },
+        {
+          "start": 13.69,
+          "end": 26.16,
+          "text": "Critics point to the 57,000 British casualties on the first day of the Somme in July 1916 and the drowned mud of Passchendaele in 1917 as proof of inflexible attrition."
+        },
+        {
+          "start": 26.72,
+          "end": 42.86,
+          "text": "Defenders reply that he faced immense pressure to relieve France at Verdun, wore down irreplaceable German reserves, and adapted by 1918 to combined-arms warfare using tanks, aircraft, and creeping barrages to smash the Hindenburg Line."
+        },
+        {
+          "start": 43.46,
+          "end": 50.29,
+          "text": "For source utility and judgement essays, always balance criticism against context and 1918 learning."
+        },
+        {
+          "start": 50.92,
+          "end": 57.93,
+          "text": "Don't mix him up with Marshal Foch: Haig led British armies, while Foch coordinated all Allied forces in 1918."
+        }
+      ]
+    },
+    {
+      "num": 10,
+      "slug": "walter_tull",
+      "name": "Second Lieutenant Walter Tull",
+      "role": "First Black Regular Army Infantry Officer",
+      "dates": "1888–1918",
+      "ktNum": 2,
+      "image": "/images/aqa_conflict_ww1/ki_walter_tull.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/aqa_conflict_ww1/walter_tull.mp3",
+      "durationSec": 55.28,
+      "facts": [
+        "Fought with the Footballers' Battalion on the Somme during 1916 attrition",
+        "Became the first Black officer commanding white regular British infantry in 1917",
+        "Killed on 25 March 1918 holding the line during Ludendorff's Spring Offensive"
+      ],
+      "dontMixUp": "Don't confuse Walter Tull (a British-born infantry officer on the Somme, Italy, and 1918 line) with Khudadad Khan, a South Asian machine-gunner serving in the Indian Army.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 8.63,
+          "text": "Second Lieutenant Walter Tull, a professional footballer turned soldier, shattered racial barriers inside the British Army during the First World War."
+        },
+        {
+          "start": 8.99,
+          "end": 19.87,
+          "text": "After fighting on the Somme during the brutal attrition of 1916, he earned a commission in May 1917 despite army regulations officially barring non-European officers."
+        },
+        {
+          "start": 20.27,
+          "end": 27.5,
+          "text": "Leading white British troops in Italy, he won praise for coolness under fire before returning to France in early 1918."
+        },
+        {
+          "start": 27.97,
+          "end": 37.63,
+          "text": "On 25 March 1918, just days into General Ludendorff's Spring Offensive, Tull was killed while rallying his men during a desperate fighting retreat."
+        },
+        {
+          "start": 38.11,
+          "end": 46.18,
+          "text": "In source and diversity answers, his story connects the 1916 stalemate directly to the desperate 1918 climax."
+        },
+        {
+          "start": 46.44,
+          "end": 55.01,
+          "text": "Don't mix him up with Sepoy Khudadad Khan: Khan fought with the Indian Expeditionary Force in 1914, whereas Tull commanded regular British infantry."
+        }
+      ]
+    },
+    {
+      "num": 11,
+      "slug": "vera_brittain",
+      "name": "Vera Brittain",
+      "role": "VAD Nurse & Wartime Eyewitness",
+      "dates": "1893–1970",
+      "ktNum": 2,
+      "image": "/images/aqa_conflict_ww1/ki_vera_brittain.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/aqa_conflict_ww1/vera_brittain.mp3",
+      "durationSec": 53.99,
+      "facts": [
+        "Left Oxford studies to serve as a Voluntary Aid Detachment nurse in France and Malta",
+        "Lost her fiancé, brother, and close friends across Somme and Italian Front battles",
+        "Recorded women's grief and trauma in her post-war memoir Testament of Youth"
+      ],
+      "dontMixUp": "When assessing source utility, remember Brittain's post-war writing reflects deep personal grief and hindsight—making it rich for human cost yet shaped by later pacifism.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 8.51,
+          "text": "Vera Brittain served as a Voluntary Aid Detachment nurse during the First World War and preserved one of its sharpest civilian eyewitness records."
+        },
+        {
+          "start": 8.81,
+          "end": 17.11,
+          "text": "Abandoning her Oxford degree, she tended shattered men from the Western Front and Mediterranean, enduring exhausting wards and gas-soaked wounds."
+        },
+        {
+          "start": 17.48,
+          "end": 27.89,
+          "text": "Between 1915 and 1918 the war claimed her fiancé, her brother, and two closest friends, stripping away her early romantic belief in patriotic duty."
+        },
+        {
+          "start": 28.23,
+          "end": 34.23,
+          "text": "Her later memoir, Testament of Youth, captured the grief of an entire generation of women behind the battlefields."
+        },
+        {
+          "start": 34.66,
+          "end": 47.12,
+          "text": "In AQA source utility questions, note both value and caution: diaries written during service capture immediate exhaustion, whereas post-war pacifist memoirs look back with bitter hindsight."
+        },
+        {
+          "start": 47.43,
+          "end": 53.72,
+          "text": "Don't mix her up with Edith Cavell: Cavell was shot smuggling soldiers in Belgium, while Brittain survived to write."
+        }
+      ]
+    },
+    {
+      "num": 12,
+      "slug": "siegfried_sassoon",
+      "name": "Captain Siegfried Sassoon MC",
+      "role": "Infantry Officer & Anti-War Poet",
+      "dates": "1886–1967",
+      "ktNum": 2,
+      "image": "/images/aqa_conflict_ww1/ki_siegfried_sassoon.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/aqa_conflict_ww1/siegfried_sassoon.mp3",
+      "durationSec": 58.12,
+      "facts": [
+        "Won the Military Cross for reckless trench courage before turning against the war",
+        "Issued a 1917 public protest accusing leaders of needlessly prolonging suffering",
+        "Wrote biting poems exposing the gap between home-front optimism and trench reality"
+      ],
+      "dontMixUp": "Don't dismiss Sassoon as a reluctant shirker—his Military Cross made his 1917 protest against attrition impossible for British generals to wave aside as cowardice.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 11.67,
+          "text": "Captain Siegfried Sassoon fought bravely as an infantry officer on the Western Front, earning the Military Cross before becoming Britain's most biting anti-war soldier poet."
+        },
+        {
+          "start": 12.26,
+          "end": 25.73,
+          "text": "Having witnessed mud, shell shock, and pointless attrition around the Somme and Arras, he published a fierce public statement in 1917 accusing Britain's leaders of prolonging a war of aggression instead of ending it."
+        },
+        {
+          "start": 26.37,
+          "end": 34.21,
+          "text": "Authorities avoided a sensational court martial by sending him to Craiglockhart hospital for shell shock, where he encouraged Wilfred Owen."
+        },
+        {
+          "start": 35.05,
+          "end": 48.36,
+          "text": "In AQA source utility questions, Sassoon's poetry offers sharp firsthand disgust at leadership, though remember a disgusted junior officer saw only his narrow sector, not global strategy."
+        },
+        {
+          "start": 49.02,
+          "end": 57.86,
+          "text": "Don't mix him up with Vera Brittain: Sassoon wrote satirical trench protests as a decorated combat officer, while Brittain recorded nursing grief."
+        }
+      ]
+    },
+    {
+      "num": 13,
+      "slug": "woodrow_wilson",
+      "name": "President Woodrow Wilson",
+      "role": "US President Who Entered the War in 1917",
+      "dates": "Pres. 1913–1921",
+      "ktNum": 3,
+      "image": "/images/aqa_conflict_ww1/ki_woodrow_wilson.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/aqa_conflict_ww1/woodrow_wilson.mp3",
+      "durationSec": 63.57,
+      "facts": [
+        "Brought the USA into war in April 1917 after U-boats and the Zimmermann Telegram",
+        "Delivered fresh troops, loans, food, and huge morale just as Russia collapsed",
+        "Issued the Fourteen Points and insisted on democratic reform before armistice"
+      ],
+      "dontMixUp": "Don't say America fought from 1914 or won the war alone—US troops arrived in huge numbers during 1918, adding vital weight to battered British and French armies.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 9.51,
+          "text": "President Woodrow Wilson kept the United States neutral for nearly three years before bringing America into the First World War in April 1917."
+        },
+        {
+          "start": 10.06,
+          "end": 22.22,
+          "text": "Two German gambles tipped him over the edge: unrestricted submarine warfare sinking American ships, and the secret Zimmermann Telegram urging Mexico to attack the United States."
+        },
+        {
+          "start": 22.78,
+          "end": 35.22,
+          "text": "Wilson's entry brought enormous loans, industrial supplies, food, and eventually two million fresh American soldiers just as Bolshevik revolution knocked Russia out of the war."
+        },
+        {
+          "start": 35.79,
+          "end": 47.32,
+          "text": "Just as vital, his January 1918 Fourteen Points promised fairer peace terms and pushed German leaders toward democratic change before granting the November Armistice."
+        },
+        {
+          "start": 47.84,
+          "end": 55.76,
+          "text": "In evaluation essays weighing why Germany lost, balance US entry against the blockade and Allied tactics."
+        },
+        {
+          "start": 56.17,
+          "end": 63.27,
+          "text": "Don't mix up Wilson's 1917 intervention with earlier 1914 Allied alliances."
+        }
+      ]
+    },
+    {
+      "num": 14,
+      "slug": "erich_ludendorff",
+      "name": "General Erich Ludendorff",
+      "role": "First Quartermaster-General of Germany",
+      "dates": "1916–1918",
+      "ktNum": 3,
+      "image": "/images/aqa_conflict_ww1/ki_erich_ludendorff.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/aqa_conflict_ww1/erich_ludendorff.mp3",
+      "durationSec": 62.71,
+      "facts": [
+        "Used troops freed by Brest-Litovsk for the March 1918 Spring Offensive",
+        "Relied on rapid stormtrooper attacks that outran supply lines and exhausted reserves",
+        "Urged civilian politicians to seek peace after defeat at Amiens in August 1918"
+      ],
+      "dontMixUp": "Don't confuse Ludendorff's initial Spring Offensive gains with final strategic success—breaking forward forty miles only left starving German armies exposed to Allied counterattack.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 9.55,
+          "text": "General Erich Ludendorff effectively steered Germany's military effort from 1916 to October 1918 alongside Hindenburg."
+        },
+        {
+          "start": 9.83,
+          "end": 21.58,
+          "text": "After Russia signed the Treaty of Brest-Litovsk in March 1918, Ludendorff gambled everything on a massive Spring Offensive before fresh American divisions flooded France."
+        },
+        {
+          "start": 22.36,
+          "end": 31.68,
+          "text": "Using elite stormtroopers and brief artillery barrages, Operation Michael shattered British lines and surged within forty miles of Paris."
+        },
+        {
+          "start": 32.29,
+          "end": 42.57,
+          "text": "Yet the gamble backfired fatally: supply wagons stuck in craters, elite casualties proved irreplaceable, and tired troops halted before the Second Battle of the Marne."
+        },
+        {
+          "start": 43.52,
+          "end": 50.39,
+          "text": "When Allied tanks smashed forward at Amiens in August 1918, Ludendorff warned Berlin the war was lost."
+        },
+        {
+          "start": 51.25,
+          "end": 57.69,
+          "text": "In account answers, separate his clever opening tactics from catastrophic strategic overstretch."
+        },
+        {
+          "start": 58.2,
+          "end": 62.31,
+          "text": "Don't mix him up with Marshal Foch, who directed the rolling Allied counterattack."
+        }
+      ]
+    },
+    {
+      "num": 15,
+      "slug": "ferdinand_foch",
+      "name": "Marshal Ferdinand Foch",
+      "role": "Supreme Allied Commander in 1918",
+      "dates": "1918",
+      "ktNum": 3,
+      "image": "/images/aqa_conflict_ww1/ki_ferdinand_foch.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/aqa_conflict_ww1/ferdinand_foch.mp3",
+      "durationSec": 60.7,
+      "facts": [
+        "Appointed Supreme Allied Commander in March 1918 to halt German breakthroughs",
+        "Coordinated rolling British, French, and American strikes during the Hundred Days",
+        "Accepted the German Armistice in a railway carriage at Compiègne on 11 November"
+      ],
+      "dontMixUp": "Don't treat the 1918 Hundred Days as another single-sector slog like Passchendaele—Foch hit shifting points along the whole front so depleted German reserves never rested.",
+      "timings": [
+        {
+          "start": 0.28,
+          "end": 11.28,
+          "text": "Marshal Ferdinand Foch became Supreme Allied Commander in March 1918 after Ludendorff's Spring Offensive exposed the danger of split British and French leadership."
+        },
+        {
+          "start": 11.62,
+          "end": 21.54,
+          "text": "Under unified command, Foch pooled reserves to stem the German advance before launching the rolling Hundred Days Offensive from August 1918 onward."
+        },
+        {
+          "start": 21.88,
+          "end": 37.05,
+          "text": "Rather than bleeding dry in one muddy sector, he coordinated staggered British, French, Dominion, and American blows across the entire Western Front, denying exhausted German commanders any chance to shift reinforcements."
+        },
+        {
+          "start": 37.48,
+          "end": 48.87,
+          "text": "Combined with collapsing allies in the Balkans and Middle East, this relentless pressure forced Germany to ask Foch for the Armistice signed at Compiègne on 11 November 1918."
+        },
+        {
+          "start": 49.32,
+          "end": 54.7,
+          "text": "In evaluation essays, Foch proves Allied leadership adapted decisively."
+        },
+        {
+          "start": 55.17,
+          "end": 60.4,
+          "text": "Don't mix him up with Haig: Haig led the BEF, while Foch directed every Allied army."
+        }
+      ]
+    },
+    {
+      "num": 16,
+      "slug": "rosa_luxemburg",
+      "name": "Rosa Luxemburg",
+      "role": "German Socialist Anti-War Dissenter",
+      "dates": "1871–1919",
+      "ktNum": 3,
+      "image": "/images/aqa_conflict_ww1/ki_rosa_luxemburg.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/aqa_conflict_ww1/rosa_luxemburg.mp3",
+      "durationSec": 60.95,
+      "facts": [
+        "Opposed the First World War from 1914 onward and co-founded the Spartacist League",
+        "Spent much of the war imprisoned while Turnip Winter hunger angered workers",
+        "Echoed the radical anti-war dissent exploding across Germany in November 1918"
+      ],
+      "dontMixUp": "Don't attribute Germany's 1918 surrender purely to frontline battles—Luxemburg highlights growing home-front revolution sparked by the British naval blockade.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 7.4,
+          "text": "Rosa Luxemburg was a German socialist revolutionary who challenged the First World War from inside Germany itself."
+        },
+        {
+          "start": 7.73,
+          "end": 17.96,
+          "text": "Refusing to endorse wartime patriotism, she co-founded the radical Spartacist League and spent long stretches in prison for smuggling out anti-war pamphlets."
+        },
+        {
+          "start": 18.36,
+          "end": 35.41,
+          "text": "As Britain's North Sea naval blockade inflicted severe hunger, fuel shortages, and the brutal Turnip Winter of 1916 to 1917, her warnings against fighting for the Kaiser resonated among exhausted factory workers and mutinous sailors."
+        },
+        {
+          "start": 36.01,
+          "end": 45.67,
+          "text": "That rising domestic unrest finally erupted in the Kiel Mutiny and German Revolution of November 1918, toppling the monarchy before the Armistice."
+        },
+        {
+          "start": 45.99,
+          "end": 54.61,
+          "text": "For AQA source utility and evaluation answers, Luxemburg lets you weigh internal revolution against Allied battlefield power."
+        },
+        {
+          "start": 55.03,
+          "end": 60.68,
+          "text": "Don't mix her up with Kaiser Wilhelm's military leaders, who blamed civilians to hide army defeat."
+        }
+      ]
+    }
+  ]
+}

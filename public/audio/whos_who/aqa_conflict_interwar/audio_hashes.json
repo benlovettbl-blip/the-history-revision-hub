@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "clips": {
+    "georges_clemenceau": {
+      "hash": "a2127f3b87657334",
+      "bytes": 229677,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:06:56.710Z"
+    },
+    "fridtjof_nansen": {
+      "hash": "4fc26d22638048ed",
+      "bytes": 217773,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:06:57.276Z"
+    },
+    "gustav_stresemann": {
+      "hash": "dd7fc6935faecc25",
+      "bytes": 246765,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:06:57.896Z"
+    },
+    "lord_victor_lytton": {
+      "hash": "7690c67ce26a37e1",
+      "bytes": 236109,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:06:58.492Z"
+    },
+    "benito_mussolini": {
+      "hash": "835a9397830f0ef4",
+      "bytes": 245613,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:06:59.070Z"
+    },
+    "kurt_schuschnigg": {
+      "hash": "b4373ce2ac4d29a0",
+      "bytes": 227469,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:06:59.824Z"
+    },
+    "neville_chamberlain": {
+      "hash": "42a93c5188c2f63f",
+      "bytes": 231405,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:07:00.604Z"
+    },
+    "joseph_stalin": {
+      "hash": "1c644906b03d86bb",
+      "bytes": 225741,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:07:01.359Z"
+    },
+    "woodrow_wilson": {
+      "hash": "eba94555b59ac895",
+      "bytes": 247725,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:07:07.680Z"
+    },
+    "david_lloyd_george": {
+      "hash": "37d2701a2fcc9501",
+      "bytes": 217677,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:07:08.250Z"
+    },
+    "rachel_crowdy": {
+      "hash": "af49bce7ee24ae25",
+      "bytes": 230349,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:07:08.986Z"
+    },
+    "aristide_briand": {
+      "hash": "9cd7d38edb644289",
+      "bytes": 237261,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:07:09.691Z"
+    },
+    "haile_selassie": {
+      "hash": "79041813ffc26837",
+      "bytes": 229485,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:07:10.238Z"
+    },
+    "adolf_hitler": {
+      "hash": "dc9cf280fd40c0ed",
+      "bytes": 238989,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:07:10.819Z"
+    },
+    "edvard_benes": {
+      "hash": "38fae2cedc5977df",
+      "bytes": 247917,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:07:11.479Z"
+    },
+    "winston_churchill": {
+      "hash": "4889a73fdfabd17b",
+      "bytes": 242253,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:07:12.204Z"
+    }
+  }
+}

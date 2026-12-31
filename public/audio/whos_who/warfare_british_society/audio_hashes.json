@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "clips": {
+    "edward_i": {
+      "hash": "bfb45f57cb1363fc",
+      "bytes": 220173,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:06:39.693Z"
+    },
+    "henry_v": {
+      "hash": "8354f21c255ae3f6",
+      "bytes": 252525,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:06:40.609Z"
+    },
+    "duke_of_wellington": {
+      "hash": "ce2046eb5d91bf9f",
+      "bytes": 239469,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:06:41.443Z"
+    },
+    "edward_cardwell": {
+      "hash": "4abaacc080f814bf",
+      "bytes": 256557,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:06:42.177Z"
+    },
+    "roger_fenton": {
+      "hash": "47eef16ad4564110",
+      "bytes": 245997,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:06:42.893Z"
+    },
+    "douglas_haig": {
+      "hash": "a44e090ab8a90e1b",
+      "bytes": 253197,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:06:43.840Z"
+    },
+    "winston_churchill": {
+      "hash": "299bdbaaf49ce1df",
+      "bytes": 239661,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:06:44.661Z"
+    },
+    "mickey_and_doris_davies": {
+      "hash": "ef6ad0927c016711",
+      "bytes": 253101,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:06:45.699Z"
+    },
+    "william_wallace": {
+      "hash": "c559857b046ae16f",
+      "bytes": 230253,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:07:14.143Z"
+    },
+    "oliver_cromwell": {
+      "hash": "767da28f513c0257",
+      "bytes": 228909,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:07:14.808Z"
+    },
+    "lord_raglan": {
+      "hash": "423cf1b317d68fe3",
+      "bytes": 223053,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:07:15.437Z"
+    },
+    "william_howard_russell": {
+      "hash": "300cc83f6e50edaf",
+      "bytes": 231693,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:07:16.022Z"
+    },
+    "emily_hobhouse": {
+      "hash": "c6b3d1af2dd59e25",
+      "bytes": 241677,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:07:16.654Z"
+    },
+    "king_george_vi_queen_elizabeth": {
+      "hash": "95ffb0108e9b46a9",
+      "bytes": 207405,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:07:17.295Z"
+    },
+    "ellen_wilkinson": {
+      "hash": "dc6e4d09810c22ef",
+      "bytes": 222477,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:07:17.914Z"
+    },
+    "london_arp_wardens_firefighters": {
+      "hash": "93bcbbfdbf28f515",
+      "bytes": 244269,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:07:18.558Z"
+    }
+  }
+}

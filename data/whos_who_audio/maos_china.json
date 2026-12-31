@@ -1,0 +1,280 @@
+{
+  "unitId": "maos_china",
+  "title": "Paper 3: Mao’s China, 1945–76",
+  "board": "Edexcel 1HI0",
+  "setLabels": ["Figures 1–8", "Figures 9–16"],
+  "figures": [
+    {
+      "num": 1,
+      "slug": "chiang_kai_shek",
+      "name": "Chiang Kai-shek",
+      "role": "Guomindang Nationalist Leader",
+      "dates": "Civil War 1945–1949",
+      "ktNum": 1,
+      "image": "/images/maos_china/ki_chiang_kai_shek.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Led larger, US-backed Nationalist armies at the start of the Civil War",
+        "Lost urban and peasant support through hyperinflation, corruption and terror",
+        "Defeated by the PLA in 1949 and retreated with supporters to Taiwan"
+      ],
+      "dontMixUp": "Do not mix him up with Mao Zedong — Chiang led the losing US-backed Guomindang Nationalists during the 1945–49 Civil War, retreating to Taiwan when Mao declared the PRC.",
+      "script": "Chiang Kai-shek, generalissimo of China’s ruling Guomindang Party from 1945 to 1949, began the Chinese Civil War holding overwhelming paper advantages. With roughly three million troops, American airlifts, and control over wealthy coastal cities, victory initially looked certain against Mao’s smaller forces. Yet Chiang fatally alienated ordinary Chinese citizens. Rampant army corruption, brutal censorship, crushing taxes, and runaway hyperinflation wiped out urban savings while forcing peasants into hated conscription. Meanwhile, poor military tactics trapped his best divisions inside northern cities, letting the People’s Liberation Army claim sweeping victories by 1949 and drive Chiang’s remnant government onto Taiwan. For Paper 3 causation answers, Chiang’s weaknesses mattered almost as much as Communist strengths. Don’t mix him up with Mao Zedong, whose disciplined armies triumphed on the mainland."
+    },
+    {
+      "num": 2,
+      "slug": "mao_zedong",
+      "name": "Mao Zedong",
+      "role": "CCP Chairman & Leader of China",
+      "dates": "1945–1976",
+      "ktNum": 1,
+      "image": "/images/maos_china/ki_mao_zedong.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Led the CCP to victory in 1949 and founded the People’s Republic of China",
+        "Launched Hundred Flowers, Great Leap Forward and the Cultural Revolution",
+        "Maintained supreme authority via democratic centralism and the cult of Mao"
+      ],
+      "dontMixUp": "Do not confuse him with Zhou Enlai or Deng Xiaoping — Mao drove ideological mass campaigns like the Great Leap Forward and Cultural Revolution, rather than cautious administrative recovery.",
+      "script": "Mao Zedong, Chairman of the Chinese Communist Party, shaped every decisive turning point in China from 1945 until his death on 9 September 1976. Blending peasant mobilisation with disciplined guerrilla war, Mao defeated Chiang Kai-shek in 1949 and placed Communist power inside a tightly controlled one-party state. Eager to transform China overnight, he pushed land reform, launched the 1956 Hundred Flowers trap, and drove the catastrophic Great Leap Forward communes whose policies caused the Great Famine. Sidelined briefly after 1962, Mao struck back furiously in 1966 with the Cultural Revolution, mobilising Red Guards and a towering personality cult to purge rivals. Historians weigh rising literacy and national unity against tens of millions of deaths. Don’t mix him up with Zhou Enlai, the smoother administrator keeping ministries running."
+    },
+    {
+      "num": 3,
+      "slug": "soong_ching_ling",
+      "name": "Soong Ching-ling (Madame Sun Yat-sen)",
+      "role": "Progressive Stateswoman",
+      "dates": "1949–1976",
+      "ktNum": 1,
+      "image": "/images/maos_china/ki_soong_ching_ling.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Widow of republican founder Sun Yat-sen who backed the new 1949 government",
+        "Joined the CPPCC united front adopting the Common Programme",
+        "Championed maternal health, literacy and children’s welfare under the PRC"
+      ],
+      "dontMixUp": "Do not mix her up with Jiang Qing — Soong Ching-ling was Sun Yat-sen’s respected widow lending early unity and welfare credibility in 1949, not Mao’s radical Cultural Revolution wife.",
+      "script": "Soong Ching-ling, respected stateswoman and widow of China’s republican founder Sun Yat-sen, gave Mao’s early government vital credibility in 1949. By joining the Chinese People’s Political Consultative Conference to adopt the Common Programme, she helped present the new People’s Republic as a broad united front rather than a narrow party takeover. Working tirelessly behind that façade of shared power, Soong championed maternal healthcare, clinics, literacy drives, and children’s welfare across recovering cities and villages, earning genuine affection even among non-Communist citizens. Yet real authority remained firmly locked inside the CCP Politburo under democratic centralism, proving coalition partners served largely symbolic roles. For Paper 3 evaluation, she illustrates how early persuasion paired with coercion. Don’t mix her up with Jiang Qing, Mao’s fiery wife leading Cultural Revolution purges."
+    },
+    {
+      "num": 4,
+      "slug": "ding_ling",
+      "name": "Ding Ling",
+      "role": "Feminist & Land Reform Writer",
+      "dates": "Purged 1957",
+      "ktNum": 1,
+      "image": "/images/maos_china/ki_ding_ling.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Won praise in 1951 for her Land Reform novel about peasant struggles",
+        "Spoke out during the 1956–57 Hundred Flowers call for honest criticism",
+        "Denounced as a rightist, stripped of work and exiled during the Anti-Rightist purge"
+      ],
+      "dontMixUp": "Do not confuse her with Wu Han — Ding Ling was a celebrated feminist novelist targeted in the 1957 Anti-Rightist purge, whereas Wu Han was a Ming historian attacked in 1965.",
+      "script": "Ding Ling, one of modern China’s most celebrated women writers, revealed the sudden cruelty of Mao’s 1956 to 1957 Hundred Flowers campaign. Initially a committed Communist ally who won the 1951 Stalin Prize for her novel praising Land Reform, Ding Ling believed Party promises welcoming sincere artistic debate. Responding to Mao’s slogan inviting criticism in 1956, writers and teachers exposed censorship, bullying officials, and rigid dogma. Alarmed by fierce pushback and unrest in Hungary, Mao snapped the trap shut in 1957 with the Anti-Rightist purge. Ding Ling endured humiliating struggle meetings, forced confessions, dismissal, and years of harsh rural exile alongside over half a million intellectuals. Historically, her silencing ended open debate across China for decades. Don’t mix her up with Wu Han, whose play sparked the 1966 Cultural Revolution."
+    },
+    {
+      "num": 5,
+      "slug": "zhou_enlai",
+      "name": "Zhou Enlai",
+      "role": "Premier & Chief Diplomat",
+      "dates": "1949–1976",
+      "ktNum": 2,
+      "image": "/images/maos_china/ki_zhou_enlai.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Announced the heavy-industry targets of the First Five-Year Plan (1953–57)",
+        "Kept Beijing’s ministries functioning through the Great Leap and Cultural Revolution",
+        "Welcomed US President Nixon (1972) and backed Deng Xiaoping’s return (1973–74)"
+      ],
+      "dontMixUp": "Do not mix him up with Liu Shaoqi — Zhou stayed fiercely loyal to Mao and survived in office until January 1976, whereas Liu challenged Mao’s line and died purged in 1969.",
+      "script": "Zhou Enlai, China’s tireless Premier from 1949 until his death in January 1976, held the state machine together beneath Mao’s stormy campaigns. Alongside planner Chen Yun, Zhou announced the Soviet-backed First Five-Year Plan from 1953 to 1957, pouring nearly eighty-eight per cent of industrial spending into coal, steel, and power. Unlike bolder rivals, Zhou carefully stayed loyal to Mao while quietly limiting chaos during the Cultural Revolution, sheltering historic sites and key technicians wherever possible. In the early 1970s, he opened a dramatic diplomatic breakthrough by welcoming American President Richard Nixon to Beijing in 1972 and persuaded Mao to restore Deng Xiaoping to rescue the economy. For Paper 3 analysis, Zhou balances ideological upheaval with practical survival. Don’t mix him up with Liu Shaoqi, who was purged to death in 1969."
+    },
+    {
+      "num": 6,
+      "slug": "hao_jianxiu",
+      "name": "Hao Jianxiu",
+      "role": "Model Cotton-Mill Worker",
+      "dates": "Model Worker 1951",
+      "ktNum": 2,
+      "image": "/images/maos_china/ki_hao_jianxiu.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Teenage cotton spinner in Qingdao whose patrol routine slashed yarn waste",
+        "Became a nationwide propaganda symbol during early industrial drives",
+        "Represented new urban women earning cash wages and workplace respect"
+      ],
+      "dontMixUp": "Do not confuse her with Song Binbin — Hao Jianxiu was a 1950s factory role model boosting textile production, whereas Song Binbin was a 1966 Red Guard student leader.",
+      "script": "Hao Jianxiu, a young female cotton-spinning worker from Qingdao, became a celebrated national model during China’s early industrial drive in 1951. Watching broken threads slow output across busy mills, she devised a disciplined walking-patrol routine that cut wasted cotton fluff dramatically, soon copied across textile plants nationwide. Party newspapers turned her into a proud propaganda emblem just before the First Five-Year Plan, showing urban factories achieving modern efficiency alongside Soviet machines and technicians. Her fame also highlighted real social shifts under the new Marriage Law: young working women earned independent cash wages, workplace nurseries, and public status far beyond older family confines. Yet model posters masked punishing quotas and tight state discipline. Don’t mix her up with Song Binbin, the teenager symbolising 1966 Red Guard chaos."
+    },
+    {
+      "num": 7,
+      "slug": "peng_dehuai",
+      "name": "Marshal Peng Dehuai",
+      "role": "Defence Minister & Critic",
+      "dates": "Purged Lushan 1959",
+      "ktNum": 2,
+      "image": "/images/maos_china/ki_peng_dehuai.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Veteran PLA marshal who led Chinese forces in the Korean War",
+        "Inspected rural hometown famine conditions in late 1958",
+        "Wrote a blunt private letter to Mao at Lushan (1959) and was promptly purged"
+      ],
+      "dontMixUp": "Do not mix him up with Lin Biao — Peng was purged in 1959 for warning Mao about Great Leap starvation, while Lin replaced him and built Mao’s Little Red Book cult.",
+      "script": "Marshal Peng Dehuai, blunt veteran soldier and Minister of Defence who led Chinese forces in Korea, risked everything to warn Mao about the Great Leap Forward. Visiting his Hunan home region in late 1958, Peng saw backyard furnaces melting vital farm tools, fake inflated grain reports, and starving villagers stripped of crops. At the Lushan Conference in July 1959, he handed Mao a private letter honestly outlining the disaster, hoping his old comrade would reverse course. Instead, furious Mao denounced Peng publicly, sacked him, and relaunched an even harsher Leap, condemning millions more to the Great Famine until 1962. For Paper 3, Lushan proves fear silenced honest feedback inside the CCP. Don’t mix him up with Lin Biao, who replaced Peng and built Mao’s army cult."
+    },
+    {
+      "num": 8,
+      "slug": "liu_shaoqi",
+      "name": "Liu Shaoqi",
+      "role": "State President & Reformer",
+      "dates": "Reforms 1962–1965",
+      "ktNum": 2,
+      "image": "/images/maos_china/ki_liu_shaoqi.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Served as Mao’s designated heir and State President after 1959",
+        "Partnered with Deng Xiaoping (1962–65) restoring private plots and markets",
+        "Branded China’s top capitalist roader and died abused in 1969"
+      ],
+      "dontMixUp": "Do not confuse him with Deng Xiaoping — Liu led the 1962–65 recovery alongside Deng but died horribly during the Cultural Revolution, whereas Deng survived to return in 1973–74.",
+      "script": "Liu Shaoqi, disciplined Party organiser and China’s State President during the early 1960s, stepped in to rescue a starving country after Mao’s Great Leap Forward collapsed. Working closely with Deng Xiaoping between 1962 and 1965, Liu broke up bloated communal kitchens, allowed peasant families small private plots and rural markets, and placed technical experts back inside factories. Food supplies recovered steadily, earning Liu huge respect among practical officials, yet deeply wounding Mao’s pride. Convinced Liu was steering China towards capitalism and sidelining his revolution, Mao launched the Cultural Revolution in 1966 specifically to destroy him. Tortured, denied medicine, and stripped of office, Liu died anonymously in 1969. Don’t mix him up with Deng Xiaoping, his surviving reform partner brought back after Mao softened the chaos."
+    },
+    {
+      "num": 9,
+      "slug": "deng_xiaoping",
+      "name": "Deng Xiaoping",
+      "role": "Pragmatic CCP Reformer",
+      "dates": "1962–1976",
+      "ktNum": 2,
+      "image": "/images/maos_china/ki_deng_xiaoping.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Co-led 1962–65 recovery saying it didn’t matter if a cat was black or white",
+        "Purged as a capitalist roader in 1966 during the Cultural Revolution",
+        "Returned to power in 1973–74 under Zhou Enlai to revive industry and railways"
+      ],
+      "dontMixUp": "Do not mix him up with Liu Shaoqi — Deng survived both Cultural Revolution purges and returned as First Vice-Premier in 1973–74, outlasting Mao and the Gang of Four.",
+      "script": "Deng Xiaoping, pragmatic Sichuan veteran and close ally of Liu Shaoqi, embodied practical problem-solving against Mao’s ideological extremes between 1962 and 1976. Helping rebuild farming after the Great Famine, Deng famously quipped that it did not matter whether a cat was black or white so long as it caught mice, defending household plots and realistic targets over blind dogma. Mao raged against such policies, purging Deng alongside Liu in 1966 as a leading capitalist roader and sending him to labour inside a tractor workshop. Yet when industry stalled and Premier Zhou Enlai fell gravely ill, Mao recalled Deng in 1973 to restore railways and factory discipline, setting up another clash with the Gang of Four. Don’t mix him up with Liu Shaoqi, who died in prison in 1969."
+    },
+    {
+      "num": 10,
+      "slug": "wu_han",
+      "name": "Wu Han",
+      "role": "Historian & Deputy Mayor",
+      "dates": "Play Attacked Nov 1965",
+      "ktNum": 3,
+      "image": "/images/maos_china/ki_wu_han.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Ming Dynasty historian and deputy mayor inside Beijing’s Party leadership",
+        "Wrote Hai Rui Dismissed from Office about an honest sacked official",
+        "Targeted by Jiang Qing and Yao Wenyuan in November 1965 to spark purge"
+      ],
+      "dontMixUp": "Do not confuse him with Ding Ling — Wu Han’s Ming play triggered the 1966 Cultural Revolution attack on Beijing leaders, nine years after Ding Ling’s 1957 purge.",
+      "script": "Wu Han, a respected historian of the Ming Dynasty and deputy mayor of Beijing, became the unwitting spark for the Cultural Revolution in November 1965. Years earlier he had staged a historical drama, Hai Rui Dismissed from Office, telling the story of an upright sixteenth-century official sacked by a stubborn emperor for defending starving peasants. Working secretly from Shanghai, Mao’s wife Jiang Qing and writer Yao Wenyuan published blistering attacks claiming Wu Han’s play really praised purged Defence Minister Peng Dehuai and mocked Mao’s Great Leap Forward. When Beijing mayor Peng Zhen tried shielding him, Mao purged the city leadership entirely in May 1966. For causation, Wu Han shows how culture became a deadly political weapon. Don’t mix him up with Ding Ling, purged earlier in 1957."
+    },
+    {
+      "num": 11,
+      "slug": "song_binbin",
+      "name": "Song Binbin",
+      "role": "Red Guard Rally Representative",
+      "dates": "Tiananmen Aug 1966",
+      "ktNum": 3,
+      "image": null,
+      "voiceKey": "male_historian",
+      "facts": [
+        "Teenage Beijing student who pinned a Red Guard armband onto Mao (Aug 1966)",
+        "Symbolised Mao’s direct grip over youth during eight giant Tiananmen rallies",
+        "Helped ignite student attacks on teachers, officials and the four olds"
+      ],
+      "dontMixUp": "Do not mix her up with Hao Jianxiu — Song Binbin represents 1966 Red Guard student militancy in Tiananmen Square, whereas Hao Jianxiu represented 1950s factory textile productivity.",
+      "script": "Song Binbin, a teenage Beijing schoolgirl photographed on Tiananmen Rostrum in August 1966, captured the electrifying moment Mao unleashed the Red Guards. During the first of eight vast mass rallies drawing millions of ecstatic youths into the capital, Song pinned a red armband onto Chairman Mao’s military sleeve while crowds wept and waved Little Red Books. Freed from lessons and urged to bombard headquarters, students across China embraced Mao’s thrilling slogan declaring it right to rebel. Overnight, teenager gangs attacked teachers, smashed temples, burned classical books, and humiliated veteran officials in the name of wiping out the four olds. For Paper 3, her brief moment reveals Mao’s immense psychological hold over young people. Don’t mix her up with Hao Jianxiu, the calm 1950s cotton-mill model worker."
+    },
+    {
+      "num": 12,
+      "slug": "lin_biao",
+      "name": "Marshal Lin Biao",
+      "role": "Defence Minister & Mao’s Heir",
+      "dates": "1959–1971",
+      "ktNum": 3,
+      "image": "/images/maos_china/ki_lin_biao.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Replaced Peng Dehuai in 1959 and built Mao’s cult via the Little Red Book",
+        "Used the PLA to back Mao in 1966 and restore order after Red Guard anarchy",
+        "Named official heir in 1969 before dying in a 1971 plane crash in Mongolia"
+      ],
+      "dontMixUp": "Do not confuse him with Peng Dehuai — Lin replaced Peng after Lushan, flattered Mao relentlessly, and rose to official successor before his mysterious 1971 fall.",
+      "script": "Marshal Lin Biao, a brilliant Civil War strategist who replaced Peng Dehuai as Defence Minister in 1959, built the army loyalty that powered the Cultural Revolution. Inside the People’s Liberation Army, Lin compiled Quotations from Chairman Mao Zedong—the famous Little Red Book—turning political study into daily soldier devotion. When Mao attacked Party leaders in 1966, Lin’s troops guarded rallies, shielded radicals, and later reined in anarchic Red Guards, pushing millions of youths out to rural villages. Rewarded in 1969 as Mao’s named successor, Lin soon fell under deep suspicion as Mao feared military dominance. Following an alleged coup plot in September 1971, Lin died fleeing aboard a crashed aircraft in Mongolia, shattering faith in Mao’s judgement. Don’t mix him up with Peng Dehuai, purged back in 1959."
+    },
+    {
+      "num": 13,
+      "slug": "jiang_qing",
+      "name": "Jiang Qing",
+      "role": "Gang of Four Leader & Mao’s Wife",
+      "dates": "1966–1976",
+      "ktNum": 3,
+      "image": "/images/maos_china/ki_jiang_qing.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Directed the Central Cultural Revolution Group attacking Party veterans (1966)",
+        "Outlawed traditional arts, enforcing eight revolutionary model operas",
+        "Led the radical Gang of Four until arrested in October 1976"
+      ],
+      "dontMixUp": "Do not mix her up with Soong Ching-ling — Jiang Qing was Mao’s wife leading radical Cultural Revolution censorship and the Gang of Four, not Sun Yat-sen’s moderate widow.",
+      "script": "Jiang Qing, a former Shanghai film actress who married Mao in Yan’an and rose fiercely in 1966, steered the most radical phase of the Cultural Revolution. Heading the Central Cultural Revolution Group alongside Shanghai allies Zhang Chunqiao, Yao Wenyuan, and Wang Hongwen, she whipped Red Guards into tearing down Party veterans, teachers, and ancient monuments. In cultural life, Jiang Qing banned traditional operas, classical music, religion, and Western literature, replacing them exclusively with eight stark revolutionary model works celebrating heroic workers and soldiers. As Mao weakened, her faction—later labelled the Gang of Four—fought bitterly against moderate reformers until arrested weeks after Mao’s death. For Paper 3, she links political terror directly to cultural control. Don’t mix her up with Soong Ching-ling, Sun Yat-sen’s respected welfare-minded widow."
+    },
+    {
+      "num": 14,
+      "slug": "hua_guofeng",
+      "name": "Hua Guofeng",
+      "role": "Mao’s Moderate Successor",
+      "dates": "Premier & Chair 1976",
+      "ktNum": 3,
+      "image": null,
+      "voiceKey": "female_historian",
+      "facts": [
+        "Chosen by Mao as a cautious compromise successor before September 1976",
+        "Allied with veteran marshals and palace guards to arrest the Gang of Four",
+        "Ended ten years of Cultural Revolution chaos four weeks after Mao’s funeral"
+      ],
+      "dontMixUp": "Do not confuse him with Lin Biao — Lin was Mao’s army heir who perished in 1971, whereas Hua succeeded Mao peacefully in 1976 and jailed Jiang Qing’s Gang of Four.",
+      "script": "Hua Guofeng, the cautious provincial leader chosen by an ailing Mao in 1976, ended the Cultural Revolution barely four weeks after Mao’s funeral. Left facing the ruthless Gang of Four while radical propaganda remained locked under Jiang Qing’s grip, Hua appeared modest and harmless on the surface. Yet behind closed doors, he acted swiftly with veteran army marshals and elite palace bodyguards in October 1976, arresting Jiang Qing and her three Shanghai allies cleanly without civil war. Crowds across Chinese cities celebrated openly, relieved that a decade of purges, closed universities, and street battles had finally drawn to a close. Historically, Hua bridged the chaotic Maoist era towards calmer recovery. Don’t mix him up with Lin Biao, the earlier designated heir killed fleeing China in 1971."
+    },
+    {
+      "num": 15,
+      "slug": "lin_zhao",
+      "name": "Lin Zhao",
+      "role": "Student Dissident & Writer",
+      "dates": "Purged 1957–1968",
+      "ktNum": 4,
+      "image": "/images/maos_china/ki_lin_zhao.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Branded a rightist in 1957 for defending persecuted classmates",
+        "Wrote underground pamphlets exposing the Great Famine and CCP tyranny",
+        "Imprisoned in Shanghai and executed in 1968 for refusing to recant"
+      ],
+      "dontMixUp": "Do not mix her up with Zhang Zhixin — Lin Zhao was a university student jailed after 1957 for underground famine pamphlets, whereas Zhang Zhixin was a provincial Party worker.",
+      "script": "Lin Zhao, an idealistic literature student who refused to bow before Mao’s thought-control machine, embodies silenced conscience inside Communist China. First branded a rightist during the 1957 Anti-Rightist purge simply for defending attacked classmates, she grew deeply horrified as reports of Great Famine starvation leaked out from the countryside. Helping edit underground pamphlets attacking Mao’s tyranny, she was arrested and jailed inside a grim Shanghai prison where guards tried forcing written confessions. Remarkably, even after losing paper and ink, Lin Zhao wrote fierce essays protesting cruelty with her own blood until authorities executed her in 1968. Within Paper 3 studies of propaganda, censorship, and the Laogai, her courage proves dissent survived despite total surveillance. Don’t mix her up with Zhang Zhixin, a loyal Party cadre executed later for criticising the Cultural Revolution."
+    },
+    {
+      "num": 16,
+      "slug": "zhang_zhixin",
+      "name": "Zhang Zhixin",
+      "role": "CCP Propaganda Worker & Critic",
+      "dates": "Purged 1969–1975",
+      "ktNum": 4,
+      "image": null,
+      "voiceKey": "female_historian",
+      "facts": [
+        "Provincial Party worker in Shenyang who served inside the CCP itself",
+        "Questioned Mao’s Great Leap mistakes and defended Liu Shaoqi and Peng Dehuai",
+        "Jailed, tortured and executed in 1975 for condemning Cultural Revolution abuses"
+      ],
+      "dontMixUp": "Do not confuse her with Lin Zhao — Zhang Zhixin was an inside CCP propaganda cadre condemning Jiang Qing and Mao’s line in Party meetings, not a 1957 student pamphleteer.",
+      "script": "Zhang Zhixin, a devoted provincial Communist Party propaganda worker in Shenyang, showed that even loyal insiders could not safely question Mao’s dictatorship. Disturbed by human suffering during the Great Leap Forward and the violent humiliation of veterans like Peng Dehuai and Liu Shaoqi, Zhang spoke honestly inside closed Party meetings, criticising Mao’s infallibility and Jiang Qing’s Cultural Revolution excesses. Rather than listen, authorities arrested her in 1969, beat her relentlessly, demanded humiliating self-criticism, and held her in solitary confinement for years. Refusing to retract her beliefs, she was executed in 1975, shortly before Mao’s death ended the era. For Paper 3 evaluation of control systems, Zhang reveals how fear crushed even faithful Party members. Don’t mix her up with Lin Zhao, the university student executed earlier in Shanghai."
+    }
+  ]
+}

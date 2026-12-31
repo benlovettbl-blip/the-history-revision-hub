@@ -581,6 +581,62 @@
       "voiceKey": "male_historian",
       "badge": "British Consul-General Report fr…",
       "updatedAt": "2026-11-23T23:03:10.816Z"
+    },
+    "lesson_1_3_exam_src_1_61fe6e": {
+      "hash": "237109103ac9f370",
+      "bytes": 60237,
+      "voiceKey": "ww1_german_voice",
+      "badge": "Period Perspective",
+      "updatedAt": "2026-12-31T15:03:23.060Z"
+    },
+    "lesson_4_4_exam_interp_2_2c2603": {
+      "hash": "04016b9e8045d25c",
+      "bytes": 137901,
+      "voiceKey": "female_historian",
+      "badge": "British Historian · Interp 2",
+      "updatedAt": "2026-12-31T15:04:52.132Z"
+    },
+    "lesson_1_3_exam_src_2_5f4a1c": {
+      "hash": "f107bbff6322cd7d",
+      "bytes": 228717,
+      "voiceKey": "male_historian",
+      "badge": "Archival Source",
+      "updatedAt": "2026-12-31T15:04:59.968Z"
+    },
+    "lesson_2_3_exam_src_1_d0de8d": {
+      "hash": "3587f4b2541fafc0",
+      "bytes": 181197,
+      "voiceKey": "male_historian",
+      "badge": "Archival Source",
+      "updatedAt": "2026-12-31T15:05:00.431Z"
+    },
+    "lesson_3_3_exam_src_1_e2b103": {
+      "hash": "82a3ffed0d8cefb0",
+      "bytes": 238509,
+      "voiceKey": "male_historian",
+      "badge": "Archival Source",
+      "updatedAt": "2026-12-31T15:05:00.865Z"
+    },
+    "lesson_4_3_exam_src_1_ec3c62": {
+      "hash": "bfb800affc14bfa2",
+      "bytes": 191853,
+      "voiceKey": "male_historian",
+      "badge": "Archival Source",
+      "updatedAt": "2026-12-31T15:05:01.235Z"
+    },
+    "lesson_4_4_exam_src_1_23841a": {
+      "hash": "6f30020e9eaef9f5",
+      "bytes": 177933,
+      "voiceKey": "male_historian",
+      "badge": "Archival Source",
+      "updatedAt": "2026-12-31T15:05:01.578Z"
+    },
+    "lesson_4_4_exam_interp_1_bc2d1c": {
+      "hash": "9431b7586a0d9748",
+      "bytes": 156909,
+      "voiceKey": "male_historian",
+      "badge": "British Historian · Interp 1",
+      "updatedAt": "2026-12-31T15:05:01.891Z"
     }
   }
 }

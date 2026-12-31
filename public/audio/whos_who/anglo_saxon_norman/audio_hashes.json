@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "clips": {
+    "king_edward_the_confessor": {
+      "hash": "d8d735c9df359290",
+      "bytes": 234573,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:06:43.692Z"
+    },
+    "king_harold_ii_godwinson": {
+      "hash": "7da691753752c446",
+      "bytes": 235437,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:06:44.463Z"
+    },
+    "king_william_i_conqueror": {
+      "hash": "a71cedf4d9994e84",
+      "bytes": 253869,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:06:45.430Z"
+    },
+    "earls_edwin_and_morcar": {
+      "hash": "77148937d636fbee",
+      "bytes": 254733,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:06:46.217Z"
+    },
+    "hereward_the_wake": {
+      "hash": "ae38441f807c2f06",
+      "bytes": 235245,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:06:46.949Z"
+    },
+    "bishop_odo_of_bayeux": {
+      "hash": "9b60aef4ceb8a98f",
+      "bytes": 257037,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:06:47.608Z"
+    },
+    "archbishop_lanfranc": {
+      "hash": "ef27a985aeeff5bc",
+      "bytes": 239661,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:06:48.234Z"
+    },
+    "robert_curthose": {
+      "hash": "d9cecc54e01c5236",
+      "bytes": 249261,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:06:48.886Z"
+    },
+    "earl_tostig_godwinson": {
+      "hash": "b5059024edb5d8af",
+      "bytes": 215853,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:06:56.494Z"
+    },
+    "king_harald_hardrada": {
+      "hash": "0bea78420f20ac93",
+      "bytes": 208845,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:06:56.993Z"
+    },
+    "countess_gytha_thorkelsdottir": {
+      "hash": "eefd32492a7670b7",
+      "bytes": 235725,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:06:57.617Z"
+    },
+    "edgar_the_aethling": {
+      "hash": "71ac00d3f42e6d14",
+      "bytes": 206541,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:06:58.215Z"
+    },
+    "earl_waltheof_of_northumbria": {
+      "hash": "3d5bb7ebe9ae9f79",
+      "bytes": 233421,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:06:58.767Z"
+    },
+    "archbishop_stigand": {
+      "hash": "1d7de70f8a30fdae",
+      "bytes": 234765,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:06:59.371Z"
+    },
+    "bishop_wulfstan_of_worcester": {
+      "hash": "4144fc3ed6d0f5cc",
+      "bytes": 239181,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:07:00.240Z"
+    },
+    "king_william_ii_rufus": {
+      "hash": "fb4d79fcd4a709aa",
+      "bytes": 241773,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:07:01.063Z"
+    }
+  }
+}

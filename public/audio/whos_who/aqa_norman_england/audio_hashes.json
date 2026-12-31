@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "clips": {
+    "harold_godwinson": {
+      "hash": "8ca08dd19cab91f1",
+      "bytes": 225357,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:08:39.122Z"
+    },
+    "edgar_aetheling": {
+      "hash": "573830c76545ec10",
+      "bytes": 216237,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:08:39.586Z"
+    },
+    "edwin_and_morcar": {
+      "hash": "d9fd70f6845f5036",
+      "bytes": 226797,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:08:40.056Z"
+    },
+    "bishop_odo_bayeux": {
+      "hash": "0e0877d326201e10",
+      "bytes": 217869,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:08:40.538Z"
+    },
+    "robert_curthose": {
+      "hash": "fe822bbae3090139",
+      "bytes": 230349,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:08:41.100Z"
+    },
+    "ranulf_flambard": {
+      "hash": "19c554af895237c3",
+      "bytes": 210669,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:08:41.690Z"
+    },
+    "archbishop_stigand": {
+      "hash": "05fefd9de5bc839b",
+      "bytes": 210765,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:08:42.131Z"
+    },
+    "st_anselm_canterbury": {
+      "hash": "1f25c3bc5169d3e6",
+      "bytes": 224877,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:08:42.593Z"
+    },
+    "william_i": {
+      "hash": "40400de52ff2e762",
+      "bytes": 214317,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:09:54.654Z"
+    },
+    "harald_hardrada": {
+      "hash": "9de3f6374eca54c6",
+      "bytes": 227373,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:09:55.113Z"
+    },
+    "hereward_the_wake": {
+      "hash": "e3ab5e57e3fe836f",
+      "bytes": 222477,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:09:55.551Z"
+    },
+    "waltheof_and_judith": {
+      "hash": "fcbb27584eb183d4",
+      "bytes": 233901,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:09:56.021Z"
+    },
+    "william_ii_rufus": {
+      "hash": "299df23eb5f7f8cd",
+      "bytes": 238125,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:09:56.544Z"
+    },
+    "robert_de_mortain": {
+      "hash": "de632e5f19133555",
+      "bytes": 241389,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:09:57.080Z"
+    },
+    "warennes_and_villagers": {
+      "hash": "627d0bc3ba815ab4",
+      "bytes": 261645,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:09:57.639Z"
+    },
+    "archbishop_lanfranc": {
+      "hash": "11e90e03fd685ec7",
+      "bytes": 224301,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:09:58.123Z"
+    }
+  }
+}

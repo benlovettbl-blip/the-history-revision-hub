@@ -1,0 +1,797 @@
+{
+  "unitId": "migrants_britain",
+  "title": "Paper 1: Migrants in Britain & Notting Hill",
+  "board": "Edexcel 1HI0",
+  "setLabels": [
+    "Figures 1–8",
+    "Figures 9–16"
+  ],
+  "figures": [
+    {
+      "num": 1,
+      "slug": "licoricia_of_winchester",
+      "name": "Licoricia of Winchester",
+      "role": "Medieval Anglo-Jewish Financier",
+      "dates": "Active c1240–1277",
+      "ktNum": 1,
+      "image": null,
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/migrants_britain/licoricia_of_winchester.mp3",
+      "durationSec": 65.83,
+      "facts": [
+        "Wealthy widow financier lending thousands of pounds to King Henry III",
+        "Helped fund rebuilding of Westminster Abbey amid royal special tallages",
+        "Murders and heavy Crown taxes preceded Edward I's 1290 Expulsion"
+      ],
+      "dontMixUp": "Do not confuse Licoricia, a medieval Jewish royal lender before 1290, with Israel Zangwill, an East End Anglo-Jewish writer after 1881.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 12.76,
+          "text": "Licoricia of Winchester was one of the most influential businesswomen in medieval England, demonstrating both Jewish economic vitality and tragic legal vulnerability before 1290."
+        },
+        {
+          "start": 13.49,
+          "end": 30.13,
+          "text": "Widowed twice in the thirteenth century, Licoricia built a thriving money-lending enterprise serving nobles and merchants across southern England while lending thousands of pounds directly to King Henry the Third—helping fund the rebuilding of Westminster Abbey."
+        },
+        {
+          "start": 30.75,
+          "end": 40.74,
+          "text": "Yet like every medieval Jew, she remained a direct royal possession whom monarchs could imprison and tax relentlessly through arbitrary tallages."
+        },
+        {
+          "start": 41.33,
+          "end": 52.34,
+          "text": "Murdered in her Winchester home in 1277, she lived barely thirteen years before Edward the First expelled England's entire Jewish community in 1290."
+        },
+        {
+          "start": 52.96,
+          "end": 59.6,
+          "text": "On Paper One, Licoricia captures medieval change from royal invitation to expulsion."
+        },
+        {
+          "start": 60.34,
+          "end": 65.55,
+          "text": "Do not mix her up with Israel Zangwill, chronicling Victorian East End migration."
+        }
+      ]
+    },
+    {
+      "num": 2,
+      "slug": "john_blanke",
+      "name": "John Blanke",
+      "role": "Tudor Royal Court Trumpeter",
+      "dates": "Records 1507–1512",
+      "ktNum": 2,
+      "image": "/images/migrants_britain/ki_john_blanke_tournament_roll.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/migrants_britain/john_blanke.mp3",
+      "durationSec": 58.17,
+      "facts": [
+        "Salaried Black trumpeter serving both Henry VII and Henry VIII at court",
+        "Depicted in the 1511 Westminster Tournament Roll wearing royal livery",
+        "Successfully petitioned Henry VIII for doubled wages of sixteen pence a day"
+      ],
+      "dontMixUp": "Do not confuse John Blanke, a free salaried Tudor musician, with Olaudah Equiano, a formerly enslaved eighteenth-century abolitionist.",
+      "timings": [
+        {
+          "start": 0.28,
+          "end": 16.9,
+          "text": "John Blanke served as a royal court trumpeter to both Henry the Seventh and Henry the Eighth between 1507 and 1512—the earliest named person of African descent in British history with both an identifiable portrait and wage records."
+        },
+        {
+          "start": 17.63,
+          "end": 30.16,
+          "text": "Painted proudly on horseback wearing a green-and-gold turban in the 1511 Westminster Tournament Roll, Blanke was a free, skilled professional earning regular royal pay rather than an enslaved labourer."
+        },
+        {
+          "start": 30.67,
+          "end": 39.94,
+          "text": "Boldly petitioning Henry the Eighth for a raise, he doubled his daily wage to sixteen pence and received wedding fabric from the Crown wardrobe."
+        },
+        {
+          "start": 40.55,
+          "end": 51.24,
+          "text": "For Paper One change-and-continuity essays, Blanke proves early modern Black presence carried dignity before transatlantic plantation slavery hardened racial prejudice."
+        },
+        {
+          "start": 51.87,
+          "end": 57.64,
+          "text": "Do not mix him up with Olaudah Equiano, who fought the slave trade two centuries later."
+        }
+      ]
+    },
+    {
+      "num": 3,
+      "slug": "flemish_walloon_strangers",
+      "name": "Flemish & Walloon ‘Strangers’",
+      "role": "Protestant Textile & Farming Refugees",
+      "dates": "Settlement 1561–1600s",
+      "ktNum": 2,
+      "image": null,
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/migrants_britain/flemish_walloon_strangers.mp3",
+      "durationSec": 66.93,
+      "facts": [
+        "Fled Catholic Spanish persecution in the Low Countries to Sandwich and Canterbury",
+        "Introduced lightweight ‘new draperies’ like bays and says plus market gardening",
+        "Welcomed by civic charters to revive dying towns, though tensions still flared"
+      ],
+      "dontMixUp": "Do not confuse the 1560s Flemish and Walloon ‘Strangers’ of Kent with the later French Huguenots arriving in Spitalfields after 1685.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 14.73,
+          "text": "The Flemish and Walloon ‘Strangers’ were sixteenth-century Protestant refugees from the Spanish-controlled Low Countries who revived struggling English towns like Sandwich and Canterbury from 1561 onwards."
+        },
+        {
+          "start": 15.33,
+          "end": 38.59,
+          "text": "Invited under Elizabeth the First's royal letters patent despite occasional local suspicion, Dutch- and French-speaking newcomers transformed coastal economies with innovative ‘new draperies’—lighter, cheaper woollen cloths called bays and says—while introducing market gardening of celery, carrots, and hops across Kent."
+        },
+        {
+          "start": 39.1,
+          "end": 51.57,
+          "text": "Civic authorities protected them with shared Protestant solidarity and their own worship spaces, though town guilds occasionally restricted their retail sales to shield native artisans."
+        },
+        {
+          "start": 52.06,
+          "end": 59.47,
+          "text": "In Paper One case studies, the Strangers exemplify how skills and shared religion boosted acceptance."
+        },
+        {
+          "start": 59.93,
+          "end": 66.65,
+          "text": "Do not mix them up with the Huguenots, French Protestant silk weavers arriving largely after 1685."
+        }
+      ]
+    },
+    {
+      "num": 4,
+      "slug": "sir_cornelius_vermuyden",
+      "name": "Sir Cornelius Vermuyden",
+      "role": "Dutch Drainage Engineer in England",
+      "dates": "Projects 1621–1650s",
+      "ktNum": 2,
+      "image": null,
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/migrants_britain/sir_cornelius_vermuyden.mp3",
+      "durationSec": 58.96,
+      "facts": [
+        "Knighted by Charles I for draining Hatfield Chase and the Great Fens",
+        "Brought advanced Dutch polder, sluice, and windmill technology to England",
+        "Faced violent resistance from English ‘Fen Tigers’ losing common fishing rights"
+      ],
+      "dontMixUp": "Do not confuse Cornelius Vermuyden, a wealthy Crown-backed technical migrant, with the Flemish ‘Strangers’, who arrived as religious refugees.",
+      "timings": [
+        {
+          "start": 0.3,
+          "end": 11.91,
+          "text": "Sir Cornelius Vermuyden was a wealthy Dutch drainage engineer hired by King James the First and King Charles the First to reclaim flooded English wetlands from the 1620s onwards."
+        },
+        {
+          "start": 12.37,
+          "end": 28.54,
+          "text": "Bringing cutting-edge Dutch canals, sluices, and wind-pumps to Hatfield Chase and the Great Fens, Vermuyden turned vast marshlands into rich farmland yielding wheat, oats, and rapeseed—earning a royal knighthood and massive Crown backing."
+        },
+        {
+          "start": 29.15,
+          "end": 42.66,
+          "text": "Yet local English villagers nicknamed ‘Fen Tigers’ furiously hated the project because drainage destroyed centuries-old common rights to fish, catch wildfowl, cut peat, and graze animals."
+        },
+        {
+          "start": 43.49,
+          "end": 48.41,
+          "text": "Rioters sabotaged dykes repeatedly across the 1630s and Civil War."
+        },
+        {
+          "start": 48.99,
+          "end": 54.58,
+          "text": "Exam essays use Vermuyden to show royal welcome did not guarantee popular acceptance."
+        },
+        {
+          "start": 54.96,
+          "end": 58.66,
+          "text": "Do not mix him up with fleeing Flemish weavers seeking religious safety."
+        }
+      ]
+    },
+    {
+      "num": 5,
+      "slug": "huguenot_refugees",
+      "name": "Huguenot Refugees",
+      "role": "French Protestant Artisans & Financiers",
+      "dates": "Peak 1681–1750s",
+      "ktNum": 2,
+      "image": null,
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/migrants_britain/huguenot_refugees.mp3",
+      "durationSec": 61.66,
+      "facts": [
+        "Around 50,000 fled Louis XIV's Catholic persecution, peaking after 1685",
+        "Transformed Spitalfields silk weaving, Soho silversmithing, and Bank of England",
+        "Coined the English word ‘refugee’ and integrated rapidly within three generations"
+      ],
+      "dontMixUp": "Do not confuse the seventeenth-century Huguenots from France with the nineteenth-century Jewish migrants fleeing Russian pogroms into the same Spitalfields streets.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 17.08,
+          "text": "The Huguenots were roughly 50,000 French Protestant refugees who fled King Louis the Fourteenth's brutal persecution, peaking after the 1685 Revocation of the Edict of Nantes—even introducing the French word ‘réfugié’, or refugee, into English."
+        },
+        {
+          "start": 17.68,
+          "end": 31.62,
+          "text": "Welcomed by Protestant monarchs and public charity collections, Huguenot communities clustered thickly around Spitalfields and Soho, revolutionising English luxury silk weaving, watchmaking, glassmaking, and silversmithing."
+        },
+        {
+          "start": 32.21,
+          "end": 40.6,
+          "text": "Wealthier Huguenot financiers also helped launch the Bank of England in 1694, while soldiers fought proudly for William the Third."
+        },
+        {
+          "start": 41.22,
+          "end": 50.5,
+          "text": "Despite brief envy from London apprentices, high skills and shared Protestant identity enabled rapid assimilation within three generations."
+        },
+        {
+          "start": 51.13,
+          "end": 55.19,
+          "text": "On Paper One, they set the benchmark for successful integration."
+        },
+        {
+          "start": 55.57,
+          "end": 61.36,
+          "text": "Do not mix them up with East End Jewish newcomers arriving in the very same streets two centuries later."
+        }
+      ]
+    },
+    {
+      "num": 6,
+      "slug": "ignatius_sancho",
+      "name": "Ignatius Sancho",
+      "role": "Georgian Writer, Grocer & First Black Voter",
+      "dates": "Public Life 1760s–1780",
+      "ktNum": 3,
+      "image": "/images/migrants_britain/ki_ignatius_sancho_gainsborough.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/migrants_britain/ignatius_sancho.mp3",
+      "durationSec": 58.9,
+      "facts": [
+        "Ran an independent Westminster grocery shop meeting male property rules to vote",
+        "First known person of African heritage to vote in a British election (1774)",
+        "Published celebrated letters challenging racist Enlightenment stereotypes"
+      ],
+      "dontMixUp": "Do not confuse Ignatius Sancho, a Westminster grocer and literary voter, with Olaudah Equiano, a former sailor campaigning across Britain against slavery.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 9.52,
+          "text": "Ignatius Sancho was a Georgian composer, writer, and Westminster grocer who broke racial barriers across eighteenth-century London society."
+        },
+        {
+          "start": 10.01,
+          "end": 20.16,
+          "text": "Born on a transatlantic slave ship and brought to England as a child, Sancho earned freedom, patronage, and literary acclaim, sitting for painter Thomas Gainsborough."
+        },
+        {
+          "start": 20.44,
+          "end": 34.19,
+          "text": "Crucially, owning his independent grocery business satisfied the male property qualification—making Sancho in 1774 the first known person of African heritage to vote in a British parliamentary election."
+        },
+        {
+          "start": 34.51,
+          "end": 47.05,
+          "text": "After his death in 1780, his widely read published letters proved Africans possessed equal wit and intellect, directly dismantling racist Enlightenment claims used to excuse enslavement."
+        },
+        {
+          "start": 47.36,
+          "end": 52.12,
+          "text": "In exam essays on impact, Sancho highlights cultural and civic achievement."
+        },
+        {
+          "start": 52.44,
+          "end": 58.64,
+          "text": "Do not mix him up with Olaudah Equiano, whose fiery speaking tours drove mass abolition petitions."
+        }
+      ]
+    },
+    {
+      "num": 7,
+      "slug": "olaudah_equiano",
+      "name": "Olaudah Equiano (Gustavus Vassa)",
+      "role": "Abolitionist Author & Sons of Africa Leader",
+      "dates": "Campaign 1780s–1797",
+      "ktNum": 3,
+      "image": "/images/migrants_britain/ki_olaudah_equiano_1789.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/migrants_britain/olaudah_equiano.mp3",
+      "durationSec": 59.45,
+      "facts": [
+        "Formerly enslaved seafarer who bought his own freedom and joined Sons of Africa",
+        "Published his bestselling 1789 autobiography running through nine editions",
+        "Toured Britain giving eyewitness lectures backing the 1807 Slave Trade Act"
+      ],
+      "dontMixUp": "Do not confuse Olaudah Equiano, a leading voice against the slave trade in the 1780s, with William Cuffay, a Black Chartist fighting for voting rights in 1848.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 12.85,
+          "text": "Olaudah Equiano, also known as Gustavus Vassa, was a formerly enslaved seafarer whose bestselling autobiography transformed Britain's campaign to abolish the transatlantic slave trade."
+        },
+        {
+          "start": 13.26,
+          "end": 25.97,
+          "text": "Having purchased his own freedom through maritime trading, Equiano joined London's Black abolitionist group the Sons of Africa, exposing horrors like the 1781 Zong massacre to British MPs."
+        },
+        {
+          "start": 26.23,
+          "end": 37.83,
+          "text": "In 1789 he published The Interesting Narrative, running through nine editions in his lifetime and placing powerful first-hand African testimony into middle-class drawing rooms."
+        },
+        {
+          "start": 38.27,
+          "end": 47.74,
+          "text": "Touring Britain relentlessly, Equiano sparked boycotts and mass petitions that built public momentum ahead of the 1807 Slave Trade Act."
+        },
+        {
+          "start": 48.19,
+          "end": 51.82,
+          "text": "Exam questions link him to political impact from Black migrants."
+        },
+        {
+          "start": 52.14,
+          "end": 58.71,
+          "text": "Do not mix him up with William Cuffay, the later London tailor leading Chartist demands for workers' votes."
+        }
+      ]
+    },
+    {
+      "num": 8,
+      "slug": "william_cuffay",
+      "name": "William Cuffay",
+      "role": "Tailor & London Chartist President",
+      "dates": "Chartism 1839–1848 · d. 1870",
+      "ktNum": 3,
+      "image": "/images/aqa_power_people/ki_william_cuffay.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/migrants_britain/william_cuffay.mp3",
+      "durationSec": 59.65,
+      "facts": [
+        "Son of a formerly enslaved sailor working as a skilled London tailor",
+        "Elected president of London Chartism in 1848 demanding democratic votes",
+        "Faced racist press caricature and was transported to Tasmania for twenty-one years"
+      ],
+      "dontMixUp": "Do not confuse William Cuffay, a Victorian trade unionist and Chartist transported in 1848, with Paul Stephenson, leading the 1963 Bristol Bus Boycott.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 11.79,
+          "text": "William Cuffay, son of a formerly enslaved sailor, rose from London tailoring workshops to become elected President of London Chartism during the turbulent year 1848."
+        },
+        {
+          "start": 12.38,
+          "end": 26.78,
+          "text": "Sacked earlier for joining a tailors' strike, Cuffay threw himself into the working-class campaign demanding universal male suffrage, secret ballots, and fairer parliaments—winning deep loyalty from white and Black peers alike."
+        },
+        {
+          "start": 27.27,
+          "end": 36.29,
+          "text": "Establishment newspapers reacted viciously, printing racist cartoons mocking ‘the black man and his party’ to discredit Chartist demands."
+        },
+        {
+          "start": 36.84,
+          "end": 47.59,
+          "text": "Arrested over alleged insurrection plans based on spy testimony, Cuffay was convicted and transported to Tasmania for twenty-one years, refusing pardon on principle."
+        },
+        {
+          "start": 48.22,
+          "end": 53.97,
+          "text": "His story shows both solid working-class integration and hostile state racism."
+        },
+        {
+          "start": 54.48,
+          "end": 59.37,
+          "text": "Do not mix him up with Paul Stephenson, campaigning over colour bars a century later."
+        }
+      ]
+    },
+    {
+      "num": 9,
+      "slug": "mary_seacole",
+      "name": "Mary Seacole",
+      "role": "Jamaican-Scottish Nurse & Crimean Author",
+      "dates": "Crimea 1854–1857 · d. 1881",
+      "ktNum": 3,
+      "image": "/images/migrants_britain/ki_mary_seacole_challen.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/migrants_britain/mary_seacole.mp3",
+      "durationSec": 61.87,
+      "facts": [
+        "Rejected by the War Office and Florence Nightingale's unit in London (1854)",
+        "Self-funded her British Hotel in Crimea treating wounded soldiers under fire",
+        "Won huge public acclaim, a 1857 gala fundraiser, and a bestselling memoir"
+      ],
+      "dontMixUp": "Do not confuse Mary Seacole, the Jamaican-Scottish nurse working independently near Balaclava, with Jayaben Desai, leading the 1976 Grunwick strike.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 12.7,
+          "text": "Mary Seacole was a Jamaican-Scottish nurse, entrepreneur, and herbal healer whose Crimean War career exposed the sharp gulf between official prejudice and popular British respect."
+        },
+        {
+          "start": 13.26,
+          "end": 25.63,
+          "text": "Travelling to London in 1854 to offer proven expertise with cholera and battlefield medicine, Seacole was rejected by both the War Office and Florence Nightingale's nursing team."
+        },
+        {
+          "start": 26.24,
+          "end": 36.87,
+          "text": "Unfazed, she sailed independently and built the British Hotel near Balaclava, supplying hot meals, medicines, and nursing care directly on the battlefield."
+        },
+        {
+          "start": 37.6,
+          "end": 48.08,
+          "text": "Returning bankrupt, ordinary soldiers and Londoners rallied behind a massive four-day fundraiser gala before reading her witty 1857 autobiography."
+        },
+        {
+          "start": 48.62,
+          "end": 54.83,
+          "text": "On Paper One, Seacole contrasts institutional exclusion with genuine public affection."
+        },
+        {
+          "start": 55.41,
+          "end": 61.61,
+          "text": "Do not mix her up with twentieth-century campaigners like Jayaben Desai fighting factory injustice."
+        }
+      ]
+    },
+    {
+      "num": 10,
+      "slug": "south_asian_ayahs_and_lascars",
+      "name": "South Asian Ayahs & Lascar Seafarers",
+      "role": "Imperial Nannies & Maritime Crews",
+      "dates": "Peak 1823–1939",
+      "ktNum": 3,
+      "image": "/images/migrants_britain/l09_src_c_ayahs_group_portrait_hackney.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/migrants_britain/south_asian_ayahs_and_lascars.mp3",
+      "durationSec": 58.98,
+      "facts": [
+        "Ayahs nursed British colonial families home, often stranded in London ports",
+        "Lascars manned steamships after the 1869 Suez Canal opened global routes",
+        "1823 Merchant Shipping Act paid fraction wages and restricted settlement rights"
+      ],
+      "dontMixUp": "Do not confuse nineteenth-century ayahs and lascar maritime workers with post-1960s Ugandan Asian industrial strikers like Jayaben Desai.",
+      "timings": [
+        {
+          "start": 0.25,
+          "end": 12.97,
+          "text": "South Asian ayahs—imperial nannies—and lascar seafarers formed the vital, largely overlooked Asian workforce keeping Victorian shipping and colonial households running."
+        },
+        {
+          "start": 13.54,
+          "end": 33.59,
+          "text": "After the 1869 Suez Canal sped up steamships from India and China, British merchant fleets depended heavily on lascar crews working dangerous boiler rooms, yet the 1823 Merchant Shipping Act locked them into inferior contracts paying fractions of white sailors' wages and barring easy residency."
+        },
+        {
+          "start": 34.41,
+          "end": 44.59,
+          "text": "Meanwhile, ayahs tended colonial children aboard long voyages home, only to be dismissed penniless in London until hostels like Hackney's Ayahs' Home stepped in."
+        },
+        {
+          "start": 45.24,
+          "end": 52.11,
+          "text": "Exam essays use them to challenge myths of all-white Victorian Britain while exposing unequal imperial law."
+        },
+        {
+          "start": 52.58,
+          "end": 58.73,
+          "text": "Do not mix them up with later East African Asian workers leading the 1970s Grunwick strike."
+        }
+      ]
+    },
+    {
+      "num": 11,
+      "slug": "israel_zangwill",
+      "name": "Israel Zangwill",
+      "role": "Anglo-Jewish Novelist & East End Voice",
+      "dates": "East End 1880s–1926",
+      "ktNum": 3,
+      "image": "/images/migrants_britain/ki_israel_zangwill_1905.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/migrants_britain/israel_zangwill.mp3",
+      "durationSec": 61.12,
+      "facts": [
+        "Educated at Spitalfields' Jews' Free School bridging Yiddish and English life",
+        "Wrote Children of the Ghetto (1892) vividly portraying East End migrant families",
+        "Coined the phrase ‘melting pot’ amidst rising hostility before the 1905 Aliens Act"
+      ],
+      "dontMixUp": "Do not confuse Israel Zangwill, capturing late-Victorian Jewish immigration in Spitalfields, with Licoricia of Winchester, who lived before the 1290 Expulsion.",
+      "timings": [
+        {
+          "start": 0.3,
+          "end": 11.13,
+          "text": "Israel Zangwill, acclaimed Spitalfields novelist and playwright, bridged Yiddish-speaking Eastern European refugee families and mainstream Victorian literature."
+        },
+        {
+          "start": 11.61,
+          "end": 28.12,
+          "text": "Educated at the famous Jews' Free School alongside thousands of newcomers fleeing Russian pogroms after 1881, Zangwill witnessed both crowded Whitechapel workshops and intense anti-alien hostility leading to the 1905 Aliens Act."
+        },
+        {
+          "start": 28.83,
+          "end": 42.95,
+          "text": "His landmark 1892 novel Children of the Ghetto gave British readers compassionate, authentic insight into migrant poverty, faith, and ambition, while his later play popularised the phrase ‘melting pot’."
+        },
+        {
+          "start": 43.54,
+          "end": 53.84,
+          "text": "He demonstrates how schooling and writing enabled rapid cultural contribution across one generation—turning economic fear into celebrated English letters."
+        },
+        {
+          "start": 54.26,
+          "end": 60.82,
+          "text": "Do not mix him up with Licoricia of Winchester, a medieval Jewish financier living six centuries earlier."
+        }
+      ]
+    },
+    {
+      "num": 12,
+      "slug": "paul_stephenson",
+      "name": "Paul Stephenson OBE",
+      "role": "Spokesman of the 1963 Bristol Bus Boycott",
+      "dates": "Boycott Apr–Aug 1963",
+      "ktNum": 4,
+      "image": null,
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/migrants_britain/paul_stephenson.mp3",
+      "durationSec": 60.9,
+      "facts": [
+        "Exposed Bristol Omnibus Company's racist colour bar using Guy Bailey's test",
+        "Adapted Rosa Parks's Montgomery strategy into a four-month citywide boycott",
+        "Victory ended the colour bar and accelerated the 1965 Race Relations Act"
+      ],
+      "dontMixUp": "Do not confuse Paul Stephenson, leader of Bristol's 1963 Bus Boycott, with Claudia Jones, founder of Notting Hill's West Indian Gazette and Carnival.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 12.45,
+          "text": "Paul Stephenson, a young Black youth worker in Bristol, spearheaded the 1963 Bristol Bus Boycott—a landmark victory over institutional racism in modern Britain."
+        },
+        {
+          "start": 12.83,
+          "end": 34.17,
+          "text": "Adapting Rosa Parks's non-violent Montgomery strategy, Stephenson booked a conductor interview for qualified applicant Guy Bailey without mentioning race; once turned away on sight, the West Indian Development Council launched a disciplined four-month boycott uniting Caribbean residents, students, and sympathetic white allies."
+        },
+        {
+          "start": 34.74,
+          "end": 48.69,
+          "text": "Mounting pressure and national headlines forced the Bristol Omnibus Company to scrap its colour bar in August 1963, directly pushing Parliament toward Britain's first Race Relations Act in 1965."
+        },
+        {
+          "start": 49.26,
+          "end": 54.59,
+          "text": "On Paper One, Stephenson proves grassroots protest forced legal reform."
+        },
+        {
+          "start": 54.88,
+          "end": 60.62,
+          "text": "Do not mix him up with Claudia Jones, whose journalism and Carnival reshaped post-war Notting Hill."
+        }
+      ]
+    },
+    {
+      "num": 13,
+      "slug": "jayaben_desai",
+      "name": "Jayaben Desai",
+      "role": "Leader of the 1976–78 Grunwick Strike",
+      "dates": "Strike Aug 1976–1978",
+      "ktNum": 4,
+      "image": "/images/aqa_migration_empires/ki_jayaben_desai.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/migrants_britain/jayaben_desai.mp3",
+      "durationSec": 62.63,
+      "facts": [
+        "Ugandan-Indian worker leading the Willesden film-processing walkout (Aug 1976)",
+        "‘Strikers in Saris’ drew 20,000 miners, postmen, and unionists onto picket lines",
+        "Shattered stereotypes and reshaped anti-racism inside British trade unions"
+      ],
+      "dontMixUp": "Do not confuse Jayaben Desai, leader of the 1976–78 Grunwick workplace strike, with Claudia Jones, who launched Notting Hill's Carnival in 1959.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 16.65,
+          "text": "Jayaben Desai, a Ugandan-Indian migrant worker, led the historic 1976 to 1978 Grunwick Strike in Willesden, turning a factory dispute over low pay and respect into a defining moment for British trade unionism."
+        },
+        {
+          "start": 17.07,
+          "end": 29.8,
+          "text": "Walking out in August 1976 alongside fellow South Asian women nicknamed ‘Strikers in Saris’, Desai bravely demanded union recognition against stubborn management resistance."
+        },
+        {
+          "start": 30.45,
+          "end": 45.68,
+          "text": "Over two dramatic years, her fiery speeches shattered racist stereotypes of passive Asian women and won massive solidarity—drawing Yorkshire miners, postal workers, and 20,000 unionists to join the picket line."
+        },
+        {
+          "start": 46.27,
+          "end": 54.17,
+          "text": "Even without winning reinstatement at Grunwick itself, the strike cemented anti-racism inside mainstream labour politics."
+        },
+        {
+          "start": 54.44,
+          "end": 62.37,
+          "text": "Do not mix her up with Claudia Jones, whose Notting Hill newspaper and Carnival answered 1958 racist riots."
+        }
+      ]
+    },
+    {
+      "num": 14,
+      "slug": "claudia_jones",
+      "name": "Claudia Jones",
+      "role": "Founder of West Indian Gazette & Carnival",
+      "dates": "Notting Hill 1958–1964",
+      "ktNum": 5,
+      "image": "/images/aqa_power_people/ki_claudia_jones.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/migrants_britain/claudia_jones.mp3",
+      "durationSec": 60.46,
+      "facts": [
+        "Launched Britain's first major Black newspaper, the West Indian Gazette (1958)",
+        "Created the indoor St Pancras Caribbean Carnival (Jan 1959) after the riots",
+        "United pan-Caribbean culture, pride, and campaigning against colour bars"
+      ],
+      "dontMixUp": "Do not confuse Claudia Jones, the journalist and Carnival founder after 1958, with Altheia Jones-LeCointe, one of the Mangrove Nine defendants in 1971.",
+      "timings": [
+        {
+          "start": 0.22,
+          "end": 12.19,
+          "text": "Claudia Jones, a Trinidadian journalist deported from the United States in 1955, forged a united pan-Caribbean voice inside post-war Notting Hill and across Britain."
+        },
+        {
+          "start": 12.68,
+          "end": 26.78,
+          "text": "Months before the 1958 Notting Hill Riots, she founded the West Indian Gazette—Britain's first major Black newspaper—connecting Caribbean migrants around shared rights, news, and political solidarity."
+        },
+        {
+          "start": 27.4,
+          "end": 45.25,
+          "text": "When racist gangs terrorised West London streets that summer, Jones responded with cultural defiance rather than fear, organising January 1959's televised indoor Caribbean Carnival in St Pancras Town Hall, proclaiming a people's art to be the genesis of freedom."
+        },
+        {
+          "start": 46.09,
+          "end": 49.63,
+          "text": "That tradition grew into London's enduring Notting Hill Carnival."
+        },
+        {
+          "start": 49.9,
+          "end": 54.9,
+          "text": "On Historic Environment questions, Jones embodies creative resilience."
+        },
+        {
+          "start": 55.4,
+          "end": 60.15,
+          "text": "Do not mix her up with Altheia Jones-LeCointe, leader during the Mangrove Nine trial."
+        }
+      ]
+    },
+    {
+      "num": 15,
+      "slug": "reverend_bruce_kenrick",
+      "name": "Reverend Bruce Kenrick",
+      "role": "Founder of Notting Hill Housing Trust",
+      "dates": "Housing 1962–1966+",
+      "ktNum": 5,
+      "image": null,
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/migrants_britain/reverend_bruce_kenrick.mp3",
+      "durationSec": 60.83,
+      "facts": [
+        "Church of Scotland minister witnessing slum HMOs and Rachmanism in W11",
+        "Borrowed ten pounds to launch the Notting Hill Housing Trust in December 1963",
+        "Complemented Caribbean ‘pardner’ savings clubs; co-founded Shelter in 1966"
+      ],
+      "dontMixUp": "Do not confuse Bruce Kenrick, the minister founding fair-rent charitable housing, with Peter Rachman, the exploitative landlord terrorising Notting Hill tenants.",
+      "timings": [
+        {
+          "start": 0.28,
+          "end": 13.04,
+          "text": "Reverend Bruce Kenrick, a Church of Scotland minister who moved into North Kensington in 1962, turned shock over Notting Hill's housing scandal into Britain's modern housing-association movement."
+        },
+        {
+          "start": 13.69,
+          "end": 32.11,
+          "text": "Seeing Caribbean and working-class families squeezed into damp, overpriced multiple-occupancy rooms under exploitative landlords like Peter Rachman, Kenrick borrowed ten pounds to print an appeal launching the charitable Notting Hill Housing Trust in December 1963."
+        },
+        {
+          "start": 32.62,
+          "end": 43.66,
+          "text": "Working alongside local residents—who had already built informal Caribbean ‘pardner’ savings pools to buy homes themselves—the Trust bought run-down houses and rented them fairly."
+        },
+        {
+          "start": 44.2,
+          "end": 48.62,
+          "text": "Kenrick later co-founded national charity Shelter in 1966."
+        },
+        {
+          "start": 49.02,
+          "end": 55.11,
+          "text": "Exam answers use him to illustrate grassroots housing responses before strong laws existed."
+        },
+        {
+          "start": 55.48,
+          "end": 60.51,
+          "text": "Do not mix him up with Rachman, the abusive slum landlord he worked to defeat."
+        }
+      ]
+    },
+    {
+      "num": 16,
+      "slug": "crichlow_jones_lecointe_howe",
+      "name": "Crichlow, Jones-LeCointe & Howe",
+      "role": "Mangrove Nine & Black Panther Leaders",
+      "dates": "Trial 1970–1971",
+      "ktNum": 5,
+      "image": null,
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/migrants_britain/crichlow_jones_lecointe_howe.mp3",
+      "durationSec": 60.15,
+      "facts": [
+        "Defended All Saints Road's Mangrove Restaurant after twelve fruitless police raids",
+        "Marched on 9 August 1970; Howe and Jones-LeCointe defended themselves in court",
+        "16 December 1971 verdict brought Britain's first judicial admission of police racism"
+      ],
+      "dontMixUp": "Do not confuse the Mangrove Nine, winning a landmark 1971 Old Bailey verdict over police harassment, with the 1958 Notting Hill Riots against Teddy Boys.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 12.22,
+          "text": "Frank Crichlow, Altheia Jones-LeCointe, and Darcus Howe stood at the centre of the Mangrove Nine—turning relentless police harassment in Notting Hill into a historic courtroom breakthrough."
+        },
+        {
+          "start": 12.78,
+          "end": 23.44,
+          "text": "Crichlow's Mangrove Restaurant on All Saints Road served as a lively community hub, yet endured twelve fruitless police raids between 1969 and 1970."
+        },
+        {
+          "start": 23.94,
+          "end": 32.26,
+          "text": "Alongside British Black Panthers, they led a protest march on 9 August 1970 that ended in incitement-to-riot arrests."
+        },
+        {
+          "start": 32.77,
+          "end": 41.41,
+          "text": "At the fifty-five-day Old Bailey trial, Howe and Jones-LeCointe acted as their own barristers, exposing police collusion directly."
+        },
+        {
+          "start": 42,
+          "end": 52.45,
+          "text": "On 16 December 1971 jurors acquitted all nine of incitement, prompting Judge Edward Clarke's historic admission of racial hatred inside policing."
+        },
+        {
+          "start": 52.9,
+          "end": 59.76,
+          "text": "Do not mix this 1971 legal landmark up with the 1958 riots involving white street gangs."
+        }
+      ]
+    }
+  ]
+}

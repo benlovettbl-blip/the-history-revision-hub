@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "clips": {
+    "rosa_luxemburg": {
+      "hash": "d56b8254830a57fc",
+      "bytes": 234093,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:08:31.098Z"
+    },
+    "marlene_dietrich": {
+      "hash": "a44bdcde76912946",
+      "bytes": 234573,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:08:31.590Z"
+    },
+    "ernst_rohm": {
+      "hash": "efcbba28f78c7309",
+      "bytes": 240621,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:08:32.053Z"
+    },
+    "paul_von_hindenburg": {
+      "hash": "b1d179574f4c6100",
+      "bytes": 232077,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:08:32.521Z"
+    },
+    "heinrich_himmler": {
+      "hash": "5b050c1c847b568d",
+      "bytes": 233421,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:08:32.978Z"
+    },
+    "joseph_goebbels": {
+      "hash": "4ece0ac449e9b4c8",
+      "bytes": 254925,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:08:33.491Z"
+    },
+    "gertrud_scholtz_klink": {
+      "hash": "b86f7d3e1b93d8a6",
+      "bytes": 234285,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:08:33.926Z"
+    },
+    "friedrich_paul_von_groszheim": {
+      "hash": "a13b308f5afe3c2c",
+      "bytes": 236301,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:08:34.403Z"
+    },
+    "friedrich_ebert": {
+      "hash": "f097cba4b49da6af",
+      "bytes": 229965,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:08:43.683Z"
+    },
+    "gustav_stresemann": {
+      "hash": "8de45974b20b6519",
+      "bytes": 250989,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:08:44.182Z"
+    },
+    "adolf_hitler": {
+      "hash": "f3c7455b3010d6b2",
+      "bytes": 239949,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:08:44.734Z"
+    },
+    "heinrich_bruening": {
+      "hash": "bdf8785fc6e53816",
+      "bytes": 240525,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:08:45.355Z"
+    },
+    "franz_von_papen": {
+      "hash": "c7827397564c012c",
+      "bytes": 236589,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:08:45.801Z"
+    },
+    "reinhard_heydrich": {
+      "hash": "5005e0d106a4d954",
+      "bytes": 253485,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:08:46.243Z"
+    },
+    "martin_niemoller": {
+      "hash": "298d3579ff454502",
+      "bytes": 255789,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:08:46.731Z"
+    },
+    "judith_kerr": {
+      "hash": "b38e511acc5f591f",
+      "bytes": 240621,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:08:47.215Z"
+    }
+  }
+}

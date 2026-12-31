@@ -16,6 +16,10 @@ import {
   renderInlineExtensionPillHTML,
   hydrateKeyIndividualExtensions,
 } from './extension_registry.js';
+import {
+  UNITS_WITH_WHOS_WHO_AUDIO,
+  openWhosWhoAudioPlayer,
+} from './engine/whos_who_audio_player.js';
 
 export function isOrganisationEntity(entity) {
   if (!entity || typeof entity !== 'object') return false;
@@ -1034,11 +1038,28 @@ export function initKeyIndividualsTask(
     `
     : '';
 
+  const hasWhosWhoAudio = Boolean(activeUnitId && UNITS_WITH_WHOS_WHO_AUDIO.has(activeUnitId));
+  const whosWhoLaunchHtml = hasWhosWhoAudio
+    ? `
+      <div style="margin-top: 14px; display: flex; justify-content: center;">
+        <button type="button" data-launch-whoswho-audio="${activeUnitId}" style="min-height: 44px; padding: 0 18px; border-radius: 999px; border: 1.5px solid #d97706; background: linear-gradient(135deg, #0b1628 0%, #162a4a 100%); color: #fef3c7; font-size: 0.92rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; box-shadow: 0 4px 12px rgba(15,23,42,0.16);">
+          <i class="fa-solid fa-headphones" style="color: #fbbf24;"></i>
+          <span>Who’s Who Audio Dossiers (16)</span>
+        </button>
+      </div>
+    `
+    : '';
+
   header.innerHTML = `
     <h1 style="font-family: var(--font-heading); color: var(--primary); margin-bottom: 10px; font-size: clamp(1.8rem, 4vw, 2.45rem);">${title}</h1>
     <p style="color: var(--text-muted); font-size: 1.02rem; max-width: 680px; margin: 0 auto; line-height: 1.5;">${desc}</p>
+    ${whosWhoLaunchHtml}
     ${filterBarHtml}
   `;
+  const wwBtn = header.querySelector('[data-launch-whoswho-audio]');
+  if (wwBtn) {
+    wwBtn.addEventListener('click', () => openWhosWhoAudioPlayer(activeUnitId, '1'));
+  }
   wrapper.appendChild(header);
 
   const grouped = Boolean(keyIndividualsData.length > 0 && keyIndividualsData[0].group);

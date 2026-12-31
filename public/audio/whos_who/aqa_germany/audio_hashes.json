@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "clips": {
+    "august_bebel": {
+      "hash": "6dc17a23da45fa34",
+      "bytes": 210669,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:06:37.724Z"
+    },
+    "rosa_luxemburg": {
+      "hash": "4dd8489cbb1a4cd1",
+      "bytes": 232557,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:06:38.546Z"
+    },
+    "gustav_stresemann": {
+      "hash": "046c0c575388cbc2",
+      "bytes": 233517,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:06:39.583Z"
+    },
+    "paul_von_hindenburg": {
+      "hash": "4ae21f76c0c57cd7",
+      "bytes": 251469,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:06:40.427Z"
+    },
+    "joseph_goebbels": {
+      "hash": "55f91988d8df57ee",
+      "bytes": 245517,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:06:41.287Z"
+    },
+    "martin_niemoller": {
+      "hash": "bc7835cde6c767ba",
+      "bytes": 241485,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:06:41.975Z"
+    },
+    "sophie_scholl": {
+      "hash": "e300123b340c2987",
+      "bytes": 234093,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:06:42.702Z"
+    },
+    "claus_von_stauffenberg": {
+      "hash": "56078728565130d3",
+      "bytes": 215949,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:06:43.472Z"
+    },
+    "kaiser_wilhelm_ii": {
+      "hash": "6b4d1c96ffbb02ed",
+      "bytes": 249357,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:07:17.610Z"
+    },
+    "friedrich_ebert": {
+      "hash": "5ede9640f2e89e8e",
+      "bytes": 247917,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:07:18.280Z"
+    },
+    "marie_juchacz": {
+      "hash": "cbc6f96fe9d5b3f5",
+      "bytes": 244749,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:07:18.923Z"
+    },
+    "heinrich_bruning": {
+      "hash": "7799c6771a073202",
+      "bytes": 258669,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:07:19.599Z"
+    },
+    "adolf_hitler": {
+      "hash": "acbc1b05126210f2",
+      "bytes": 276717,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:07:20.363Z"
+    },
+    "hjalmar_schacht": {
+      "hash": "5c7d533d3e8dcaeb",
+      "bytes": 271149,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:07:21.083Z"
+    },
+    "victor_klemperer": {
+      "hash": "ea092f1d2565815a",
+      "bytes": 261645,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:07:21.699Z"
+    },
+    "dietrich_bonhoeffer": {
+      "hash": "e740c4560badbebd",
+      "bytes": 268653,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:07:22.413Z"
+    }
+  }
+}

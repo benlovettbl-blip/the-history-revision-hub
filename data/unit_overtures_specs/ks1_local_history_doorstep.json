@@ -1,0 +1,97 @@
+{
+  "unitId": "ks1_local_history_doorstep",
+  "id": "ks1_local_history_doorstep_unit_cover",
+  "mode": "unit_cover_intro",
+  "isOverture": true,
+  "ctaLabel": "Unit Trailer · The Big Story",
+  "matchSourceIds": ["ks1_local_history_doorstep_unit_cover"],
+  "title": "History on Our Doorstep — The Big Story",
+  "eyebrow": "KS1 HISTORY DETECTIVES • LOCAL CLUES",
+  "image": "/units/ks1_local_history_doorstep/assets/postbox_vr.jpg",
+  "credit": "UK Local Heritage Photography (CC0 / Public Domain)",
+  "coldOpenSec": 1.4,
+  "actSwellSec": 0.45,
+  "turnPauseSec": 0.16,
+  "finalLingerSec": 2.0,
+  "openingTitle": {
+    "eyebrow": "KS1 HISTORY • YOUR STREET",
+    "title": "History on Our Doorstep",
+    "subtitle": "What secret clues hide on postboxes, walls, and old trains right outside?"
+  },
+  "closingTitle": {
+    "eyebrow": "LOCAL DETECTIVES",
+    "title": "What clues will you spot on your walk home?",
+    "tagline": "Six Lessons • Look Closer"
+  },
+  "scorePrompt": "Create a 65-second strictly instrumental cheerful, curious British detective-walk soundtrack for children ages 5 to 7 exploring their own neighbourhood. Strictly NO vocals, NO singing. Plucky pizzicato strings, warm clarinet melody, gentle ticking woodblock rhythm, and light glockenspiel sparkles at 88 BPM like following clues along a sunny UK high street, landing on a happy resolved chord. Soft mix for clear voiceover.",
+  "endDilemma": {
+    "eyebrow": "CLASS TALK • 60 SECONDS",
+    "question": "Have you ever spotted an old red postbox, a carved date on a wall, or a blue sign near where you live?",
+    "tip": "Next time you walk past a red postbox, look for the secret letters underneath the slot!",
+    "bookendNote": "Grab your detective notebook — history starts right outside our door!"
+  },
+  "beats": [
+    {
+      "id": "b1",
+      "label": "1. Secret Letters on Red Boxes",
+      "eraBadge": "ROYAL POSTBOXES",
+      "speaker": "Storyteller",
+      "voiceKey": "ks2_storyteller_female",
+      "style": "warm, curious, playful British primary storyteller for ages 5 to 7",
+      "image": "/units/ks1_local_history_doorstep/assets/postbox_vr.jpg",
+      "objectPosition": "46% 52%",
+      "startScale": 1.25,
+      "scale": 1.45,
+      "originX": 46,
+      "originY": 52,
+      "text": "History isn’t only inside giant museums! Look right below the slot on this six-sided red postbox — those curly V R letters stand for Queen Victoria!"
+    },
+    {
+      "id": "b2",
+      "label": "2. Blue Plaques Tell Stories",
+      "eraBadge": "FAMOUS NEIGHBOURS",
+      "speaker": "Detective",
+      "voiceKey": "ks2_storyteller_male",
+      "style": "bright, friendly British primary storyteller",
+      "image": "/units/ks1_local_history_doorstep/assets/blue_plaque_uk.jpg",
+      "fit": "contain",
+      "startScale": 0.94,
+      "scale": 1.05,
+      "cutMode": "hard",
+      "text": "Round blue signs like this one for author P D James tell walkers who lived right inside a house years before we passed by!"
+    },
+    {
+      "id": "b3",
+      "label": "3. Tall-Chimney Steam Power",
+      "eraBadge": "OLD TRAINS",
+      "speaker": "Storyteller",
+      "voiceKey": "ks2_storyteller_female",
+      "style": "lively, amazed British primary storyteller",
+      "image": "/units/ks1_local_history_doorstep/assets/stephenson_rocket.jpg",
+      "objectPosition": "46% 52%",
+      "startScale": 1.08,
+      "scale": 1.26,
+      "originX": 46,
+      "originY": 52,
+      "cutMode": "crossfade",
+      "text": "Long before electric trains, tall black chimneys like Stephenson’s Rocket puffed steam across Britain and changed how towns grew!"
+    },
+    {
+      "id": "b4",
+      "label": "4. Become a Street Detective",
+      "eraBadge": "YOUR TOWN’S STORY",
+      "speaker": "Detective",
+      "voiceKey": "ks2_storyteller_male",
+      "style": "warm, encouraging British primary storyteller",
+      "image": "/units/ks1_local_history_doorstep/assets/postbox_vr.jpg",
+      "objectPosition": "50% 50%",
+      "startScale": 1.06,
+      "scale": 1.0,
+      "originX": 50,
+      "originY": 50,
+      "cutMode": "dip-black",
+      "scoreDrop": true,
+      "text": "Open your eyes wide on every street corner — old schools, red buses, stone dates, and royal postboxes are waiting to tell you their story!"
+    }
+  ]
+}

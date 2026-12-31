@@ -1,0 +1,99 @@
+{
+  "unitId": "ks1_pioneers_flight_exploration",
+  "id": "ks1_pioneers_flight_exploration_unit_cover",
+  "mode": "unit_cover_intro",
+  "isOverture": true,
+  "ctaLabel": "Unit Trailer · The Big Story",
+  "matchSourceIds": ["ks1_pioneers_flight_exploration_unit_cover"],
+  "title": "Pioneers of Flight & Exploration — The Big Story",
+  "eyebrow": "KS1 HISTORY DETECTIVES • 1903–1969",
+  "image": "/units/ks1_pioneers_flight_exploration/assets/apollo11_aldrin_moon.jpg",
+  "credit": "NASA & Library of Congress Archives (Public Domain)",
+  "coldOpenSec": 1.4,
+  "actSwellSec": 0.45,
+  "turnPauseSec": 0.16,
+  "finalLingerSec": 2.0,
+  "openingTitle": {
+    "eyebrow": "KS1 HISTORY • 1903–1969",
+    "title": "Up, Up & Away!",
+    "subtitle": "How did humans zoom from a tiny beach hop to footprints on the Moon?"
+  },
+  "closingTitle": {
+    "eyebrow": "FLIGHT & EXPLORATION",
+    "title": "How fast can curious minds travel in 66 years?",
+    "tagline": "Six Lessons • Look Closer"
+  },
+  "scorePrompt": "Create a 65-second strictly instrumental soaring, wondrous, child-friendly orchestral soundtrack about airplanes and space exploration for ages 5 to 7. Strictly NO vocals, NO singing. Sparkling celesta and gentle strings open starry and curious at 80 BPM, lifting into soaring flutes and hopeful horns celebrating the first flight, then floating wide and peaceful like Earth seen from the Moon. Soft mix for clear voiceover.",
+  "endDilemma": {
+    "eyebrow": "CLASS TALK • 60 SECONDS",
+    "question": "Which journey do you think took more bravery — the very first little plane hop in 1903, or flying all the way to the Moon in 1969?",
+    "tip": "Think about what nobody had ever tried before!",
+    "bookendNote": "Keep your choice in mind as we meet our sky pioneers!"
+  },
+  "beats": [
+    {
+      "id": "b1",
+      "label": "1. Twelve Freezing Seconds",
+      "eraBadge": "KITTY HAWK • 1903",
+      "speaker": "Detective",
+      "voiceKey": "ks2_storyteller_male",
+      "style": "excited, warm, bright British primary storyteller for ages 5 to 7",
+      "image": "/units/ks1_pioneers_flight_exploration/assets/wright_first_flight_1903.jpg",
+      "objectPosition": "52% 46%",
+      "startScale": 1.38,
+      "scale": 1.15,
+      "originX": 52,
+      "originY": 46,
+      "text": "One windy morning in nineteen oh three, two bicycle makers lifted a wooden plane off sandy grass — flying for just twelve amazing seconds!"
+    },
+    {
+      "id": "b2",
+      "label": "2. Footprints on the Moon",
+      "eraBadge": "APOLLO 11 • 1969",
+      "speaker": "Storyteller",
+      "voiceKey": "ks2_storyteller_female",
+      "style": "amazed, gentle, soaring British primary storyteller",
+      "image": "/units/ks1_pioneers_flight_exploration/assets/apollo11_aldrin_moon.jpg",
+      "objectPosition": "50% 35%",
+      "startScale": 1.28,
+      "scale": 1.05,
+      "originX": 50,
+      "originY": 35,
+      "cutMode": "crossfade",
+      "text": "Only sixty-six years later, astronaut Buzz Aldrin stood on grey dusty Moon rock — with his friend and gold spaceship shining right inside his visor!"
+    },
+    {
+      "id": "b3",
+      "label": "3. Home Floating in Black Space",
+      "eraBadge": "EARTHRISE • 1968",
+      "speaker": "Detective",
+      "voiceKey": "ks2_storyteller_male",
+      "style": "quiet, wonder-filled British primary storyteller",
+      "image": "/units/ks1_pioneers_flight_exploration/assets/apollo8_earthrise.jpg",
+      "objectPosition": "56% 52%",
+      "startScale": 1.2,
+      "scale": 1.4,
+      "originX": 56,
+      "originY": 52,
+      "cutMode": "dip-black",
+      "scoreDrop": true,
+      "text": "From all that way up, astronauts looked back and photographed our swirling blue Earth — reminding everyone how special our little planet is."
+    },
+    {
+      "id": "b4",
+      "label": "4. Ready for Take-Off!",
+      "eraBadge": "DREAMERS & BUILDERS",
+      "speaker": "Storyteller",
+      "voiceKey": "ks2_storyteller_female",
+      "style": "bright, joyful British primary storyteller",
+      "image": "/units/ks1_pioneers_flight_exploration/assets/wright_first_flight_1903.jpg",
+      "objectPosition": "50% 50%",
+      "startScale": 1.04,
+      "scale": 1.0,
+      "originX": 50,
+      "originY": 50,
+      "cutMode": "hard",
+      "text": "From cotton balloons to clever pilots and rockets to the stars — buckle up and meet the pioneers who taught humans to fly!"
+    }
+  ]
+}

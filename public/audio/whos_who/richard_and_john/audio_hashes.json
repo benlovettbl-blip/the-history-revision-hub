@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "clips": {
+    "king_john_lackland": {
+      "hash": "01e85fa8a5f90928",
+      "bytes": 244269,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:09:21.995Z"
+    },
+    "archbishop_hubert_walter": {
+      "hash": "c65cae293181bc9c",
+      "bytes": 237357,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:09:22.476Z"
+    },
+    "archbishop_baldwin_crusaders": {
+      "hash": "bbcbdeeeb26ae9fb",
+      "bytes": 242637,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:09:23.009Z"
+    },
+    "king_philip_ii_augustus": {
+      "hash": "526ce5ee0f2657cc",
+      "bytes": 224109,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:09:23.494Z"
+    },
+    "geoffrey_fitz_peter": {
+      "hash": "b2abcf55b685d91d",
+      "bytes": 231501,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:09:23.984Z"
+    },
+    "archbishop_stephen_langton": {
+      "hash": "f53fb8f2b0ffaf8a",
+      "bytes": 248493,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:09:24.480Z"
+    },
+    "prince_louis_of_france": {
+      "hash": "80b0afaedc071020",
+      "bytes": 215277,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:09:24.936Z"
+    },
+    "william_marshal": {
+      "hash": "75dd2c98ef4da4f2",
+      "bytes": 222381,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:09:25.383Z"
+    },
+    "king_richard_i_lionheart": {
+      "hash": "455fc02d5b8e2436",
+      "bytes": 241869,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:09:52.621Z"
+    },
+    "queen_eleanor_of_aquitaine": {
+      "hash": "faabfc82ea0a77bb",
+      "bytes": 230637,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:09:53.070Z"
+    },
+    "benedict_of_york_jewish_communities": {
+      "hash": "e43b8e0a8a4b6bd2",
+      "bytes": 252909,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:09:53.586Z"
+    },
+    "sultan_saladin": {
+      "hash": "0c7d9bdd4149eb99",
+      "bytes": 263853,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:09:54.156Z"
+    },
+    "constable_roger_de_lacy": {
+      "hash": "1162a4762e5d1072",
+      "bytes": 230253,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:09:54.667Z"
+    },
+    "pope_innocent_iii": {
+      "hash": "81eed5b95f484d71",
+      "bytes": 263373,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:09:55.191Z"
+    },
+    "robert_fitzwalter": {
+      "hash": "646aa266554cc5a2",
+      "bytes": 248589,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:09:55.674Z"
+    },
+    "nicola_de_la_haye": {
+      "hash": "501bc884b4467fd5",
+      "bytes": 223149,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:09:56.136Z"
+    }
+  }
+}

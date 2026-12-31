@@ -5392,14 +5392,18 @@ const unitData = {
                 "title": "Source B: A $1,000 German External Loan (Dawes Loan) Gold Bond Certificate (October 1924)",
                 "image": "/images/weimar_dawes_bond_1924.jpg",
                 "provenance": "German External Loan 1924 (Dawes Plan), Federal Reserve Bank of New York / Bundesarchiv Numismatic Archives.",
-                "content": "Official 7% Gold Bond certificate for $1,000 issued by the German government under the Dawes Plan, floated by J.P. Morgan & Co. in New York to finance German economic recovery."
+                "content": "Official 7% Gold Bond certificate for $1,000 issued by the German government under the Dawes Plan, floated by J.P. Morgan & Co. in New York to finance German economic recovery.",
+                "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_1_3_exam_src_1_61fe6e.mp3",
+                "studio_voice_label": "Period Perspective"
               },
               {
                 "id": "weimar_l3_source_c",
                 "letter": "C",
                 "title": "Source C: Gustav Stresemann's Confidential Letter to the Former Crown Prince Wilhelm (7 September 1925)",
                 "provenance": "From a confidential letter sent by Foreign Minister Gustav Stresemann to the exiled Crown Prince Wilhelm, outlining his diplomatic strategy, 7 September 1925.",
-                "content": "German foreign policy must for the foreseeable future pursue three great objectives. First, the solution of the reparations burden in a tolerable manner and the maintenance of peace. Second, the protection of ten million Germans living under foreign rule in ceded territories. Third, the adjustment of our eastern frontiers: the recovery of Danzig and the Polish Corridor, and a revision of the frontier in Upper Silesia. In the background stands the eventual union with German Austria. But the principal thing is the liberation of our soil from foreign military occupation. We must first get the strangler off our throat. For this reason, German diplomacy must at present proceed with finesse and avoid catastrophic military confrontations."
+                "content": "German foreign policy must for the foreseeable future pursue three great objectives. First, the solution of the reparations burden in a tolerable manner and the maintenance of peace. Second, the protection of ten million Germans living under foreign rule in ceded territories. Third, the adjustment of our eastern frontiers: the recovery of Danzig and the Polish Corridor, and a revision of the frontier in Upper Silesia. In the background stands the eventual union with German Austria. But the principal thing is the liberation of our soil from foreign military occupation. We must first get the strangler off our throat. For this reason, German diplomacy must at present proceed with finesse and avoid catastrophic military confrontations.",
+                "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_1_3_exam_src_2_5f4a1c.mp3",
+                "studio_voice_label": "Archival Source"
               }
             ]
           }
@@ -13828,7 +13832,9 @@ const unitData = {
                 "letter": "C",
                 "title": "Source C: Report of the Berlin Police President on Mass Unemployment and Evictions (November 1930)",
                 "provenance": "From Report of the Berlin Police President on Mass Unemployment and Evictions (November 1930).",
-                "content": "The economic collapse following the recall of American short-term loans has generated catastrophic social distress across greater Berlin. Industrial production has slumped by nearly 40%. Long queues of desperate unemployed workers form daily outside the labour exchanges in Neukölln and Wedding. Eviction notices have multiplied tenfold, and thousands of homeless families are forced to dwell in unheated shacks on the city periphery. Communist and National Socialist agitation is intensifying daily."
+                "content": "The economic collapse following the recall of American short-term loans has generated catastrophic social distress across greater Berlin. Industrial production has slumped by nearly 40%. Long queues of desperate unemployed workers form daily outside the labour exchanges in Neukölln and Wedding. Eviction notices have multiplied tenfold, and thousands of homeless families are forced to dwell in unheated shacks on the city periphery. Communist and National Socialist agitation is intensifying daily.",
+                "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_2_3_exam_src_1_d0de8d.mp3",
+                "studio_voice_label": "Archival Source"
               }
             ]
           }
@@ -22378,7 +22384,9 @@ const unitData = {
                 "letter": "C",
                 "title": "Source C: William L. Shirer, Berlin Diary on the Nuremberg Party Rally (September 1934)",
                 "provenance": "From the personal journal of American correspondent William L. Shirer, recording his impressions while attending the Nuremberg Party Rally in September 1934.",
-                "content": "I'm beginning to comprehend some of the reasons for Hitler's astonishing success... He is restoring pageantry and colour and mystical excitement to a people whose lives have been drab and gray since the defeat of 1918. When he entered the stadium, a sea of arms went up and a roar of \"Heil!\" shook the earth. It is not just obedience; it is a religious frenzy. These people look upon Hitler not as a politician, but as a redeemer sent by Providence. The vast night assemblies under the giant searchlights—Speer's \"cathedral of light\"—produce an optical and acoustic hypnosis that overwhelms individual critical thought. In that vast throng, even a detached foreigner feels the magnetic pull of the herd."
+                "content": "I'm beginning to comprehend some of the reasons for Hitler's astonishing success... He is restoring pageantry and colour and mystical excitement to a people whose lives have been drab and gray since the defeat of 1918. When he entered the stadium, a sea of arms went up and a roar of \"Heil!\" shook the earth. It is not just obedience; it is a religious frenzy. These people look upon Hitler not as a politician, but as a redeemer sent by Providence. The vast night assemblies under the giant searchlights—Speer's \"cathedral of light\"—produce an optical and acoustic hypnosis that overwhelms individual critical thought. In that vast throng, even a detached foreigner feels the magnetic pull of the herd.",
+                "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_3_3_exam_src_1_e2b103.mp3",
+                "studio_voice_label": "Archival Source"
               }
             ]
           }
@@ -30536,7 +30544,9 @@ const unitData = {
                 "letter": "C",
                 "title": "Source C: Robert Ley’s Proclamation on the Dissolution of Trade Unions (2 May 1933)",
                 "provenance": "From a proclamation issued to the German working class by Robert Ley on 2 May 1933, the day SA stormtroopers occupied all trade union offices across Germany.",
-                "content": "German workers! Your institutions are sacred and inviolable to us National Socialists. I swear to you that we will not only preserve everything that exists, we will protect the rights of the worker and build them up further... But we must tear down the barriers of class struggle, the Marxist party hatred, and the corrupt trade union bosses who have divided the German nation. In their place arises the German Labour Front (DAF)—a united community of all productive Germans, workers of the brow and workers of the fist, united in iron loyalty to the Führer!"
+                "content": "German workers! Your institutions are sacred and inviolable to us National Socialists. I swear to you that we will not only preserve everything that exists, we will protect the rights of the worker and build them up further... But we must tear down the barriers of class struggle, the Marxist party hatred, and the corrupt trade union bosses who have divided the German nation. In their place arises the German Labour Front (DAF)—a united community of all productive Germans, workers of the brow and workers of the fist, united in iron loyalty to the Führer!",
+                "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_4_3_exam_src_1_ec3c62.mp3",
+                "studio_voice_label": "Archival Source"
               }
             ]
           }
@@ -32460,7 +32470,9 @@ const unitData = {
                 "letter": "C",
                 "title": "Source C: The Reich Citizenship Law and Law for the Protection of German Blood and Honour (15 September 1935)",
                 "provenance": "From the Nuremberg Laws passed unanimously by the Reichstag on 15 September 1935 and published in the Reichsgesetzblatt, Part I, No. 100, Berlin, 16 September 1935.",
-                "content": "Reich Citizenship Law: § 2 (1) A citizen of the Reich is that subject only who is of German or kindred blood. § 2 (3) A Jew cannot be a citizen of the Reich. He has no right to vote in political affairs and cannot hold a public office. Law for the Protection of German Blood and German Honour: § 1 (1) Marriages between Jews and citizens of German or kindred blood are forbidden. § 2 Extramarital intercourse between Jews and citizens of German or kindred blood is forbidden."
+                "content": "Reich Citizenship Law: § 2 (1) A citizen of the Reich is that subject only who is of German or kindred blood. § 2 (3) A Jew cannot be a citizen of the Reich. He has no right to vote in political affairs and cannot hold a public office. Law for the Protection of German Blood and German Honour: § 1 (1) Marriages between Jews and citizens of German or kindred blood are forbidden. § 2 Extramarital intercourse between Jews and citizens of German or kindred blood is forbidden.",
+                "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_4_4_exam_src_1_23841a.mp3",
+                "studio_voice_label": "Archival Source"
               }
             ],
             "supporting_sources": [
@@ -32542,12 +32554,16 @@ const unitData = {
               {
                 "label": "Interpretation 1",
                 "provenance": "From a modern history of Nazi antisemitic terror in the late 1930s.",
-                "content": "Kristallnacht in November 1938 was the decisive turning point in the persecution of Jewish people. For the first time, the Nazi state replaced legal pressure with nationwide physical terror, sending SA and SS squads to burn over 1,000 synagogues and wreck 7,500 Jewish businesses. With 91 Jews murdered, 30,000 Jewish men sent to concentration camps, and a one-billion-mark fine, Jewish economic life in Germany effectively ended."
+                "content": "Kristallnacht in November 1938 was the decisive turning point in the persecution of Jewish people. For the first time, the Nazi state replaced legal pressure with nationwide physical terror, sending SA and SS squads to burn over 1,000 synagogues and wreck 7,500 Jewish businesses. With 91 Jews murdered, 30,000 Jewish men sent to concentration camps, and a one-billion-mark fine, Jewish economic life in Germany effectively ended.",
+                "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_4_4_exam_interp_1_bc2d1c.mp3",
+                "studio_voice_label": "British Historian · Interp 1"
               },
               {
                 "label": "Interpretation 2",
                 "provenance": "From a modern legal and social history of the Third Reich, 1933–1939.",
-                "content": "The gradual legal persecution between 1933 and 1935 was more significant than Kristallnacht itself. Beginning with the April 1933 shop boycott and Civil Service purges, the regime built towards the September 1935 Nuremberg Laws, which stripped Jewish Germans of citizenship and banned mixed marriages. By turning antisemitism into everyday law, Nazi rulers isolated Jewish citizens and normalised persecution years before November 1938."
+                "content": "The gradual legal persecution between 1933 and 1935 was more significant than Kristallnacht itself. Beginning with the April 1933 shop boycott and Civil Service purges, the regime built towards the September 1935 Nuremberg Laws, which stripped Jewish Germans of citizenship and banned mixed marriages. By turning antisemitism into everyday law, Nazi rulers isolated Jewish citizens and normalised persecution years before November 1938.",
+                "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_4_4_exam_interp_2_2c2603.mp3",
+                "studio_voice_label": "British Historian · Interp 2"
               }
             ],
             "examiner_tip": "Q3(b) Main Difference (4m): Define the overarching clash of view in your first sentence, then quote both interpretations briefly. Zero provenance or own knowledge.",
@@ -32608,12 +32624,16 @@ const unitData = {
               {
                 "label": "Interpretation 1",
                 "provenance": "From a modern history of Nazi antisemitic terror in the late 1930s.",
-                "content": "Kristallnacht in November 1938 was the decisive turning point in the persecution of Jewish people. For the first time, the Nazi state replaced legal pressure with nationwide physical terror, sending SA and SS squads to burn over 1,000 synagogues and wreck 7,500 Jewish businesses. With 91 Jews murdered, 30,000 Jewish men sent to concentration camps, and a one-billion-mark fine, Jewish economic life in Germany effectively ended."
+                "content": "Kristallnacht in November 1938 was the decisive turning point in the persecution of Jewish people. For the first time, the Nazi state replaced legal pressure with nationwide physical terror, sending SA and SS squads to burn over 1,000 synagogues and wreck 7,500 Jewish businesses. With 91 Jews murdered, 30,000 Jewish men sent to concentration camps, and a one-billion-mark fine, Jewish economic life in Germany effectively ended.",
+                "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_4_4_exam_interp_1_bc2d1c.mp3",
+                "studio_voice_label": "British Historian · Interp 1"
               },
               {
                 "label": "Interpretation 2",
                 "provenance": "From a modern legal and social history of the Third Reich, 1933–1939.",
-                "content": "The gradual legal persecution between 1933 and 1935 was more significant than Kristallnacht itself. Beginning with the April 1933 shop boycott and Civil Service purges, the regime built towards the September 1935 Nuremberg Laws, which stripped Jewish Germans of citizenship and banned mixed marriages. By turning antisemitism into everyday law, Nazi rulers isolated Jewish citizens and normalised persecution years before November 1938."
+                "content": "The gradual legal persecution between 1933 and 1935 was more significant than Kristallnacht itself. Beginning with the April 1933 shop boycott and Civil Service purges, the regime built towards the September 1935 Nuremberg Laws, which stripped Jewish Germans of citizenship and banned mixed marriages. By turning antisemitism into everyday law, Nazi rulers isolated Jewish citizens and normalised persecution years before November 1938.",
+                "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_4_4_exam_interp_2_2c2603.mp3",
+                "studio_voice_label": "British Historian · Interp 2"
               }
             ],
             "sources": [
@@ -32630,7 +32650,9 @@ const unitData = {
                 "letter": "C",
                 "title": "Source C: The Reich Citizenship Law and Law for the Protection of German Blood and Honour (15 September 1935)",
                 "provenance": "From the Nuremberg Laws passed unanimously by the Reichstag on 15 September 1935 and published in the Reichsgesetzblatt, Part I, No. 100, Berlin, 16 September 1935.",
-                "content": "Reich Citizenship Law: § 2 (1) A citizen of the Reich is that subject only who is of German or kindred blood. § 2 (3) A Jew cannot be a citizen of the Reich. He has no right to vote in political affairs and cannot hold a public office. Law for the Protection of German Blood and German Honour: § 1 (1) Marriages between Jews and citizens of German or kindred blood are forbidden. § 2 Extramarital intercourse between Jews and citizens of German or kindred blood is forbidden."
+                "content": "Reich Citizenship Law: § 2 (1) A citizen of the Reich is that subject only who is of German or kindred blood. § 2 (3) A Jew cannot be a citizen of the Reich. He has no right to vote in political affairs and cannot hold a public office. Law for the Protection of German Blood and German Honour: § 1 (1) Marriages between Jews and citizens of German or kindred blood are forbidden. § 2 Extramarital intercourse between Jews and citizens of German or kindred blood is forbidden.",
+                "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_4_4_exam_src_1_23841a.mp3",
+                "studio_voice_label": "Archival Source"
               }
             ],
             "supporting_sources": [
@@ -32705,12 +32727,16 @@ const unitData = {
               {
                 "label": "Interpretation 1",
                 "provenance": "From a modern history of Nazi antisemitic terror in the late 1930s.",
-                "content": "Kristallnacht in November 1938 was the decisive turning point in the persecution of Jewish people. For the first time, the Nazi state replaced legal pressure with nationwide physical terror, sending SA and SS squads to burn over 1,000 synagogues and wreck 7,500 Jewish businesses. With 91 Jews murdered, 30,000 Jewish men sent to concentration camps, and a one-billion-mark fine, Jewish economic life in Germany effectively ended."
+                "content": "Kristallnacht in November 1938 was the decisive turning point in the persecution of Jewish people. For the first time, the Nazi state replaced legal pressure with nationwide physical terror, sending SA and SS squads to burn over 1,000 synagogues and wreck 7,500 Jewish businesses. With 91 Jews murdered, 30,000 Jewish men sent to concentration camps, and a one-billion-mark fine, Jewish economic life in Germany effectively ended.",
+                "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_4_4_exam_interp_1_bc2d1c.mp3",
+                "studio_voice_label": "British Historian · Interp 1"
               },
               {
                 "label": "Interpretation 2",
                 "provenance": "From a modern legal and social history of the Third Reich, 1933–1939.",
-                "content": "The gradual legal persecution between 1933 and 1935 was more significant than Kristallnacht itself. Beginning with the April 1933 shop boycott and Civil Service purges, the regime built towards the September 1935 Nuremberg Laws, which stripped Jewish Germans of citizenship and banned mixed marriages. By turning antisemitism into everyday law, Nazi rulers isolated Jewish citizens and normalised persecution years before November 1938."
+                "content": "The gradual legal persecution between 1933 and 1935 was more significant than Kristallnacht itself. Beginning with the April 1933 shop boycott and Civil Service purges, the regime built towards the September 1935 Nuremberg Laws, which stripped Jewish Germans of citizenship and banned mixed marriages. By turning antisemitism into everyday law, Nazi rulers isolated Jewish citizens and normalised persecution years before November 1938.",
+                "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_4_4_exam_interp_2_2c2603.mp3",
+                "studio_voice_label": "British Historian · Interp 2"
               }
             ],
             "sources": [
@@ -32727,7 +32753,9 @@ const unitData = {
                 "letter": "C",
                 "title": "Source C: The Reich Citizenship Law and Law for the Protection of German Blood and Honour (15 September 1935)",
                 "provenance": "From the Nuremberg Laws passed unanimously by the Reichstag on 15 September 1935 and published in the Reichsgesetzblatt, Part I, No. 100, Berlin, 16 September 1935.",
-                "content": "Reich Citizenship Law: § 2 (1) A citizen of the Reich is that subject only who is of German or kindred blood. § 2 (3) A Jew cannot be a citizen of the Reich. He has no right to vote in political affairs and cannot hold a public office. Law for the Protection of German Blood and German Honour: § 1 (1) Marriages between Jews and citizens of German or kindred blood are forbidden. § 2 Extramarital intercourse between Jews and citizens of German or kindred blood is forbidden."
+                "content": "Reich Citizenship Law: § 2 (1) A citizen of the Reich is that subject only who is of German or kindred blood. § 2 (3) A Jew cannot be a citizen of the Reich. He has no right to vote in political affairs and cannot hold a public office. Law for the Protection of German Blood and German Honour: § 1 (1) Marriages between Jews and citizens of German or kindred blood are forbidden. § 2 Extramarital intercourse between Jews and citizens of German or kindred blood is forbidden.",
+                "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_4_4_exam_src_1_23841a.mp3",
+                "studio_voice_label": "Archival Source"
               }
             ],
             "supporting_sources": [

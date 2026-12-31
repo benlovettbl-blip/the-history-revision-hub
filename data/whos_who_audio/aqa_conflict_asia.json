@@ -1,0 +1,283 @@
+{
+  "unitId": "aqa_conflict_asia",
+  "title": "Paper 1B: Conflict and Tension in Asia, 1950–1975",
+  "board": "AQA 8145",
+  "setLabels": [
+    "Figures 1–8",
+    "Figures 9–16"
+  ],
+  "figures": [
+    {
+      "num": 1,
+      "slug": "kim_il_sung",
+      "name": "Kim Il Sung",
+      "role": "Communist Leader of North Korea",
+      "dates": "1948–1994",
+      "ktNum": 1,
+      "image": "/images/aqa_conflict_asia/l01_s4_kim_il_sung_1950.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Led Soviet-backed North Korea north of the 38th parallel after 1948",
+        "Repeatedly pressed Stalin and Mao to back a forcible takeover of South Korea",
+        "Launched the June 1950 invasion driving UN troops back to Pusan"
+      ],
+      "dontMixUp": "Don't depict Kim Il Sung merely as Stalin's passive puppet—he actively lobbied Moscow and Beijing for months to secure permission for the June 1950 invasion.",
+      "script": "Kim Il Sung led Communist North Korea from 1948 through the Korean War and beyond, determined to reunite the divided peninsula under his rule. After Japan's 1945 defeat split Korea along the 38th parallel, Kim consolidated power in Pyongyang while clashing repeatedly along the frontier. Far from acting merely as Moscow's puppet, he persistently lobbied Joseph Stalin and Mao Zedong during 1949 and early 1950 until both finally backed his assault. On 25 June 1950, his Soviet-equipped army surged south, capturing Seoul and trapping defenders inside the Pusan Perimeter before United Nations forces counterattacked. In write-an-account answers on why Korea erupted, balance Kim's own Korean nationalism against Cold War rivalry. Don't mix him up with Syngman Rhee, his anti-communist rival in South Korea."
+    },
+    {
+      "num": 2,
+      "slug": "syngman_rhee",
+      "name": "Syngman Rhee",
+      "role": "President of South Korea",
+      "dates": "1948–1960",
+      "ktNum": 1,
+      "image": "/images/aqa_conflict_asia/l01_s1_syngman_rhee_macarthur_1948.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Led US-backed South Korea as a strongly anti-communist authoritarian ruler",
+        "Jailed domestic critics and openly wanted Korea forcibly reunited under his rule",
+        "Tried to block the 1953 Armistice by unilaterally freeing anti-communist POWs"
+      ],
+      "dontMixUp": "Don't assume Washington backed a flawless democracy in Seoul—Rhee suppressed rivals harshly and later sabotaged prisoner-of-war talks to resist ceasefire compromise.",
+      "script": "Syngman Rhee served as President of South Korea from 1948 to 1960, showing how local Asian leaders shaped American Cold War policy. Strongly anti-communist yet fiercely authoritarian, Rhee jailed political opponents and repeatedly demanded American weapons to march north and unite Korea under Seoul. That ambition worried Washington even before June 1950, though Truman still rushed to defend South Korea against Kim Il Sung's invasion to uphold containment. Near the end of the stalemate in 1953, Rhee resisted peace talks at Panmunjom and unilaterally released thousands of anti-communist prisoners of war, nearly wrecking the July Armistice. In source utility answers, check American claims about defending freedom against Rhee's harsh record on the ground. Don't mix him up with Ngo Dinh Diem in South Vietnam, though both became awkward authoritarian allies."
+    },
+    {
+      "num": 3,
+      "slug": "harry_truman",
+      "name": "President Harry S. Truman",
+      "role": "US President During the Korean War",
+      "dates": "Pres. 1945–1953",
+      "ktNum": 1,
+      "image": "/images/aqa_conflict_asia/ki_harry_truman.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Secured UN Resolution 83 during the Soviet boycott to defend South Korea",
+        "Backed MacArthur's push north to the Yalu River, provoking Chinese entry",
+        "Sacked MacArthur in April 1951 to preserve limited war over nuclear escalation"
+      ],
+      "dontMixUp": "Don't confuse Truman's initial containment victory (saving South Korea) with his rollback gamble north of the 38th parallel, which triggered China's massive counterattack.",
+      "script": "President Harry Truman turned Cold War containment into armed conflict in Asia when North Korea invaded the South in June 1950. Exploiting the Soviet boycott of the UN Security Council, he secured Resolution 83, rallying sixteen nations behind American troops. Yet after MacArthur's brilliant Inchon landing liberated South Korea, Truman allowed forces to cross the 38th parallel toward China's Yalu River border, shifting from containment to rollback and sparking catastrophic Chinese intervention. When MacArthur publicly demanded bombing China and risking nuclear war, Truman stood firm for limited war and dismissed the popular general in April 1951. In evaluation essays, Truman exemplifies both UN decisive action and risky superpower miscalculation. Don't mix him up with President Eisenhower, who later oversaw the final July 1953 Armistice."
+    },
+    {
+      "num": 4,
+      "slug": "douglas_macarthur",
+      "name": "General Douglas MacArthur",
+      "role": "UN Command Commander-in-Chief in Korea",
+      "dates": "1950–1951",
+      "ktNum": 1,
+      "image": "/images/aqa_conflict_asia/ki_douglas_macarthur.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Executed the daring amphibious Inchon landing in September 1950",
+        "Dismissed warnings of Chinese intervention and pushed troops to the Yalu River",
+        "Publicly urged total war against China, leading Truman to fire him in April 1951"
+      ],
+      "dontMixUp": "Don't view MacArthur solely as a reckless rogue or solely as a genius—compare his Inchon triumph directly against his Wake Island blunder and defiance of Truman.",
+      "script": "General Douglas MacArthur commanded United Nations forces in Korea from June 1950 until his dramatic dismissal in April 1951. His military daring peaked in September 1950 with the amphibious landing at Inchon, slicing behind North Korean supply lines and saving the collapsing Pusan Perimeter. Yet confidence soon bred disaster. Ignoring Chinese warnings, MacArthur assured President Truman at Wake Island that China would not intervene, only for hundreds of thousands of People's Volunteer Army troops to smash UN columns near the Yalu River. When MacArthur leaked a letter declaring there is no substitute for victory and pressing to bomb China, Truman sacked him for defying civilian authority. In account answers, MacArthur explains how success swiftly escalated the war. Don't mix him up with William Westmoreland, who led US attrition in Vietnam."
+    },
+    {
+      "num": 5,
+      "slug": "mao_zedong",
+      "name": "Mao Zedong",
+      "role": "Chairman of Communist China",
+      "dates": "1949–1976",
+      "ktNum": 1,
+      "image": "/images/aqa_conflict_asia/ki_mao_zedong.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Won the 1949 Chinese Civil War, triggering American Domino Theory fears",
+        "Sent Peng Dehuai's People's Volunteer Army across the Yalu River in October 1950",
+        "Backed North Vietnam with aid and later welcomed President Nixon in February 1972"
+      ],
+      "dontMixUp": "Don't assume China and the USSR stayed united throughout Asia's wars—the 1960s Sino-Soviet split allowed Nixon to visit Mao's Beijing in 1972 seeking Vietnam leverage.",
+      "script": "Mao Zedong, Chairman of the Chinese Communist Party from 1949 to 1976, reshaped both the Korean and Vietnam conflicts. His 1949 revolution triggered American fears that communism would topple Asia like dominoes. When United Nations troops advanced toward the Yalu River in autumn 1950, Mao feared invasion of Manchuria and dispatched Marshal Peng Dehuai's People's Volunteer Army, forcing UN armies south into bitter stalemate and proving China could match American firepower. Later, China sent weapons, rail repair crews, and supplies supporting North Vietnam against Washington. Yet Asian communism was never a single bloc: by the late 1960s, rivalry with Moscow allowed Nixon to visit Beijing in 1972. In wider evaluation essays, Mao reveals Cold War Asia's shifting triangle. Don't mix him up with Ho Chi Minh, who led Vietnamese nationalism."
+    },
+    {
+      "num": 6,
+      "slug": "ho_chi_minh",
+      "name": "Ho Chi Minh",
+      "role": "President of North Vietnam",
+      "dates": "1945–1969",
+      "ktNum": 2,
+      "image": "/images/aqa_conflict_asia/ki_ho_chi_minh.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Led Viet Minh resistance defeating French colonial rule at Dien Bien Phu (1954)",
+        "Fused Vietnamese national independence tightly with Communist revolution",
+        "Backed southern Vietcong reunification after cancelled 1956 Geneva elections"
+      ],
+      "dontMixUp": "Don't paint Ho Chi Minh solely as a Cold War Moscow puppet—even President Eisenhower privately conceded eighty per cent of Vietnamese would have voted for Ho in 1956.",
+      "script": "Ho Chi Minh served as President of North Vietnam from 1945 until his death in 1969, symbolising the fusion of nationalism and communism that frustrated Washington. Leading the Viet Minh against Japanese occupation and French colonial rule, he helped build the independence movement that culminated in victory at Dien Bien Phu in May 1954. When the Geneva Accords split Vietnam at the 17th parallel and promised 1956 nationwide elections, Eisenhower privately noted roughly eighty per cent of voters would choose Ho. After Diem cancelled those elections, Ho's government sustained the Vietcong and kept the Ho Chi Minh Trail flowing through bombings and casualties. In evaluation essays on why America failed, Ho explains unmatched local legitimacy and endurance. Don't confuse him with General Giap, who directed North Vietnam's battlefield strategy."
+    },
+    {
+      "num": 7,
+      "slug": "vo_nguyen_giap",
+      "name": "General Vo Nguyen Giap",
+      "role": "Viet Minh & North Vietnamese Commander",
+      "dates": "1945–1975",
+      "ktNum": 2,
+      "image": "/images/aqa_conflict_asia/ki_vo_nguyen_giap.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Encircled and defeated French troops at Dien Bien Phu in May 1954",
+        "Combined Ho Chi Minh Trail logistics with long-war guerrilla attrition",
+        "Directed the 1968 Tet Offensive, trading heavy losses for US political shock"
+      ],
+      "dontMixUp": "Don't confuse Giap's tactical setbacks during Tet (heavy Vietcong casualties) with strategic defeat—Tet shattered American television morale and ended Johnson's re-election bid.",
+      "script": "General Vo Nguyen Giap commanded Viet Minh and North Vietnamese forces, proving determined logistics and patience could exhaust two Western powers. In May 1954, hauling artillery piece by piece up steep jungle slopes, he crushed French colonial garrisons at Dien Bien Phu, forcing France out of Indochina. Facing superior American helicopters, napalm, and B-52 bombers during the 1960s, Giap relied on tunnels, booby traps, peasant networks, and the Ho Chi Minh Trail to deny Washington a decisive battlefield kill. His January 1968 Tet Offensive suffered severe tactical losses, yet shattered US public confidence on television and halted escalation. In write-an-account and factor answers, Giap illustrates asymmetrical warfare turning military limits into political victory. Don't mix him up with Ho Chi Minh: Ho stood as political icon, while Giap ran military campaigns."
+    },
+    {
+      "num": 8,
+      "slug": "ngo_dinh_diem",
+      "name": "President Ngo Dinh Diem",
+      "role": "President of South Vietnam",
+      "dates": "1955–1963",
+      "ktNum": 2,
+      "image": "/images/aqa_conflict_asia/ki_ngo_dinh_diem.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Refused the 1956 nationwide elections promised at the Geneva Conference",
+        "Alienated rural peasants via nepotism, Strategic Hamlets, and anti-Buddhist crackdowns",
+        "Overthrown and assassinated in a US-tolerated coup in November 1963"
+      ],
+      "dontMixUp": "Don't confuse Diem's 1963 fall with peace—his murder created revolving-door Saigon coups that pulled Presidents Kennedy and Johnson even deeper into direct war.",
+      "script": "Ngo Dinh Diem governed South Vietnam from 1955 until his overthrow in November 1963, exposing Washington's fatal weakness in nation-building. Backed by Eisenhower's Domino Theory funds, Diem blocked the 1956 Geneva reunification elections to keep communists out of power. Yet his corrupt, family-dominated regime rigged votes, forced villagers from ancestral land into guarded Strategic Hamlets, and brutally repressed majority Buddhists during the 1963 crisis, driving desperate monks to self-immolation on world television. Far from defeating the Vietcong, his unpopularity fuelled recruitment until the United States quietly tolerated a military coup that killed Diem in November 1963. In evaluation essays, Diem proves billions of American dollars could not manufacture popular loyalty. Don't mix him up with Syngman Rhee: Rhee ruled South Korea after war, while Diem collapsed before US combat divisions landed."
+    },
+    {
+      "num": 9,
+      "slug": "john_f_kennedy",
+      "name": "President John F. Kennedy",
+      "role": "US President Expanding Advisers in Vietnam",
+      "dates": "Pres. 1961–1963",
+      "ktNum": 2,
+      "image": "/images/aqa_conflict_asia/ki_john_f_kennedy.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Raised US military advisers in South Vietnam from about 900 to over 16,000",
+        "Backed counter-insurgency, Green Berets, and the flawed Strategic Hamlet Program",
+        "Tolerated the November 1963 coup against Diem weeks before his own assassination"
+      ],
+      "dontMixUp": "Don't confuse Kennedy's adviser build-up with Johnson's combat war—Kennedy sent roughly 16,000 advisers without regular combat divisions, yet locked US prestige firmly into Saigon.",
+      "script": "President John F. Kennedy deepened American involvement in Vietnam between 1961 and November 1963 without committing full combat divisions. Keen to look tough against communism after setbacks in Cuba and Berlin, he expanded US military advisers from under one thousand to more than sixteen thousand, sending helicopters, Special Forces, and funds behind the Strategic Hamlet Program. When Diem's repression of Buddhists ruined Saigon's image in 1963, Kennedy's administration signalled it would not block a generals' coup—three weeks before Kennedy himself was assassinated in Dallas. For write-an-account answers on escalation, Kennedy represents the vital halfway bridge between Eisenhower's cash and Johnson's ground war. Don't mix him up with Lyndon Johnson: Kennedy avoided Gulf of Tonkin style bombers and draftees, whereas Johnson Americanised the entire conflict."
+    },
+    {
+      "num": 10,
+      "slug": "lyndon_b_johnson",
+      "name": "President Lyndon B. Johnson",
+      "role": "US President Escalating Vietnam Combat",
+      "dates": "Pres. 1963–1969",
+      "ktNum": 2,
+      "image": "/images/aqa_conflict_asia/ki_lyndon_b_johnson.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Won the August 1964 Gulf of Tonkin Resolution after disputed naval incidents",
+        "Launched Operation Rolling Thunder and sent US combat troops to over 500,000",
+        "Withdrew from the 1968 presidential race after Tet destroyed public credibility"
+      ],
+      "dontMixUp": "Don't say Johnson wanted an endless war—fear of losing Vietnam like China trapped him between escalation and Great Society ambitions, before Tet destroyed his credibility.",
+      "script": "President Lyndon Johnson transformed Vietnam from an advisory mission into America's largest Cold War battlefield between 1964 and 1968. Determined not to be blamed for losing South Vietnam to communism, he used disputed attacks in the Gulf of Tonkin in August 1964 to secure Congress's sweeping Resolution authorising armed force. In March 1965 he launched Operation Rolling Thunder bombing and landed Marines at Da Nang, eventually lifting troop levels past half a million. Yet the January 1968 Tet Offensive shattered optimistic claims on evening television, widening a devastating credibility gap until news anchor Walter Cronkite branded the war a stalemate. On 31 March 1968 Johnson halted most bombing, offered peace talks, and declined re-election. Don't confuse his huge escalation with Nixon's gradual Vietnamisation troop withdrawals."
+    },
+    {
+      "num": 11,
+      "slug": "william_westmoreland",
+      "name": "General William Westmoreland",
+      "role": "US Forces Commander in Vietnam",
+      "dates": "1964–1968",
+      "ktNum": 2,
+      "image": "/images/aqa_conflict_asia/ki_william_westmoreland.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Built strategy around Search and Destroy missions, artillery, and body-count targets",
+        "Insisted in late 1967 that light appeared at the end of the tunnel",
+        "Requested 206,000 extra troops after Tet 1968, undermining Washington's trust"
+      ],
+      "dontMixUp": "Don't blame failure on lack of US firepower—Westmoreland won nearly every conventional battle yet drove South Vietnamese villagers toward the Vietcong through Zippo raids and destruction.",
+      "script": "General William Westmoreland commanded American forces in Vietnam from 1964 to 1968 and championed the high-tech strategy of attrition. Relying on Search and Destroy helicopter sweeps, napalm, Agent Orange defoliants, and daily enemy body counts, he aimed to kill Vietcong fighters faster than Hanoi could replace them. Yet villagers alienated by burning huts and civilian deaths turned against Saigon, while northern supplies kept pouring down the Ho Chi Minh Trail. Worse still, Westmoreland told Americans in late 1967 there was light at the end of the tunnel—making January's Tet Offensive devastating politically, especially when he requested 206,000 extra troops. In source utility questions, compare his confident official briefings with television images from Saigon. Don't mix him up with Douglas MacArthur, who led bold amphibious war in Korea."
+    },
+    {
+      "num": 12,
+      "slug": "dang_thuy_tram",
+      "name": "Dr Đặng Thùy Trâm",
+      "role": "Vietnamese Field Surgeon & Wartime Diarist",
+      "dates": "1967–1970",
+      "ktNum": 2,
+      "image": "/images/aqa_conflict_asia/ki_dang_thuy_tram.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Served as a young doctor treating wounded fighters and villagers in central Vietnam",
+        "Kept intimate diaries documenting napalm injuries, fear, and unwavering resolve",
+        "Killed in June 1970; her rescued journals illuminate Vietnamese wartime endurance"
+      ],
+      "dontMixUp": "Don't view Vietnam only through Pentagon body counts—Trâm's private diary captures the human motivation and morale US bombs failed to break.",
+      "script": "Doctor Đặng Thùy Trâm volunteered as a North Vietnamese field surgeon along the southern mountains from 1967 until her death in June 1970. Operating in cramped jungle clinics beneath constant air raids and chemical spraying, she treated wounded fighters and local peasants with scarce medicines and remarkable devotion. Her wartime diaries, preserved unexpectedly after her death by an American intelligence officer, reveal sharp sorrow and exhaustion alongside unshakeable patriotic commitment to national independence. For AQA source utility and evaluation answers, Trâm's diary supplies crucial Vietnamese human testimony explaining why years of Rolling Thunder bombing and Search and Destroy missions failed to break enemy morale. Don't mix up her authentic private wartime voice with official Hanoi propaganda posters—she wrote honestly about fear as well as hope."
+    },
+    {
+      "num": 13,
+      "slug": "hugh_thompson",
+      "name": "Warrant Officer Hugh Thompson Jr",
+      "role": "US Helicopter Pilot at My Lai",
+      "dates": "1968",
+      "ktNum": 2,
+      "image": "/images/aqa_conflict_asia/ki_hugh_thompson.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Discovered American soldiers murdering unarmed civilians at My Lai in March 1968",
+        "Landed his helicopter between troops and villagers, ordering crew to protect survivors",
+        "Reported the atrocity immediately, exposing a senior cover-up revealed in 1969"
+      ],
+      "dontMixUp": "Don't confuse Hugh Thompson with Lieutenant William Calley—Calley commanded the killings at My Lai, whereas Thompson risked his life to halt them and tell the truth.",
+      "script": "Warrant Officer Hugh Thompson Junior was the American observation helicopter pilot who intervened during the My Lai Massacre on 16 March 1968. Flying overhead expecting a battle, he spotted ditches packed with dead women, children, and elderly villagers. Realising Charlie Company under Lieutenant William Calley was slaughtering unarmed civilians, Thompson landed between US soldiers and terrified survivors, ordered his door gunners to fire if American troops attacked the villagers, and radioed for rescue helicopters. Senior officers buried his angry report for over a year until investigative journalism exposed My Lai in 1969, sending shockwaves across America's anti-war movement. In source and judgement answers, Thompson proves soldiers had moral agency even during brutal counter-insurgency. Don't mix him up with Lieutenant Calley, the officer convicted for ordering the murders."
+    },
+    {
+      "num": 14,
+      "slug": "muhammad_ali",
+      "name": "Muhammad Ali",
+      "role": "World Champion Boxer & Anti-War Resister",
+      "dates": "1967–1971",
+      "ktNum": 3,
+      "image": "/images/aqa_conflict_asia/ki_muhammad_ali.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Refused induction into the Vietnam War draft in April 1967 on religious grounds",
+        "Stripped of his heavyweight boxing title and barred from fighting for years",
+        "Linked Black civil rights directly to unfair working-class and racial conscription"
+      ],
+      "dontMixUp": "Don't reduce anti-war protest to white university hippies alone—Ali shows draft inequality fused civil rights anger directly with opposition to Vietnam.",
+      "script": "Muhammad Ali, the world heavyweight boxing champion, became one of the most influential symbols of opposition to the Vietnam War. In April 1967 he refused military induction as a conscientious objector, declaring he had no quarrel with the Vietcong and highlighting the hypocrisy of sending Black Americans abroad to defend freedoms denied them at home. Courts convicted him of draft evasion, boxing authorities stripped his title, and he lost prime years of his career before the Supreme Court overturned his conviction in 1971. In AQA evaluation essays on the anti-war movement, Ali counters the lazy stereotype that only middle-class students resisted Vietnam; racial and economic draft inequalities hit working-class and Black families hardest. Don't mix him up with student marches at Kent State: Ali challenged conscription directly."
+    },
+    {
+      "num": 15,
+      "slug": "richard_nixon",
+      "name": "President Richard Nixon",
+      "role": "US President Pursuing Vietnamisation",
+      "dates": "Pres. 1969–1974",
+      "ktNum": 3,
+      "image": "/images/aqa_conflict_asia/ki_richard_nixon.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Cut US troop levels via Vietnamisation while expanding secret bombing into Cambodia",
+        "Combined détente talks with China and the USSR with the 1972 Christmas Bombing",
+        "Ended US combat role in 1973, though Saigon fell to North Vietnam in April 1975"
+      ],
+      "dontMixUp": "Don't call Vietnamisation a simple peace withdrawal—Nixon pulled ground troops home publicly while secretly widening air raids and ground incursions into Cambodia and Laos.",
+      "script": "President Richard Nixon took office in 1969 promising peace with honour, yet oversaw four more years of ferocious fighting across Indochina. Through Vietnamisation, he withdrew American combat troops while training and arming South Vietnam's ARVN to shoulder the war. Yet simultaneously, he expanded destruction via secret Operation Menu bombings and the 1970 Cambodia incursion, triggering fatal campus protests at Kent State. Combining Madman Theory threats with historic diplomacy in Beijing and Moscow in 1972, Nixon used December's Christmas Bombing to push Hanoi toward the January 1973 Paris Peace Accords. Though US soldiers came home, Watergate weakened Washington and Congress cut aid, leaving Saigon to fall in April 1975. Don't mix up Nixon's phased exit with Johnson's massive troop escalation between 1965 and 1968."
+    },
+    {
+      "num": 16,
+      "slug": "kissinger_le_duc_tho",
+      "name": "Henry Kissinger & Le Duc Tho",
+      "role": "Chief Paris Peace Negotiators",
+      "dates": "1969–1973",
+      "ktNum": 3,
+      "image": "/images/aqa_conflict_asia/ki_henry_kissinger.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Led years of secret Paris talks balancing US exit aims against Hanoi sovereignty",
+        "Signed the January 1973 Paris Peace Accords freeing US prisoners and ending draft",
+        "Left 100,000+ North Vietnamese troops in the South, exposing Saigon's regime"
+      ],
+      "dontMixUp": "Don't forget North Vietnam's key concession—Kissinger won an American exit and prisoner return, while Le Duc Tho refused to withdraw NVA units already inside South Vietnam.",
+      "script": "Henry Kissinger and Le Duc Tho led the protracted secret Paris peace talks that produced the January 1973 Paris Peace Accords. Kissinger, Nixon's National Security Adviser, sought a decent interval—getting American troops out and prisoners of war home without immediately betraying South Vietnam. Opposite him, North Vietnam's Le Duc Tho patiently outlasted bombing raids and stalled talks while protecting Hanoi's vital goal: American forces had to leave, yet over 100,000 North Vietnamese troops stayed positioned inside South Vietnam. Both men were jointly awarded the 1973 Nobel Peace Prize, though Tho declined it because real peace had not arrived. In evaluation answers, Paris ended US combat yet doomed Saigon by 1975. Don't mix up these secret male envoys with Nguyễn Thị Bình, the outspoken PRG female diplomat at the public table."
+    }
+  ]
+}

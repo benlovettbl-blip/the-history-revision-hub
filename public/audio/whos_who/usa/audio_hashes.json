@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "clips": {
+    "rosa_parks_and_jo_ann_robinson": {
+      "hash": "175d6f749cd935a3",
+      "bytes": 254445,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:07:10.079Z"
+    },
+    "elizabeth_eckford_little_rock_nine": {
+      "hash": "17d8d7ffbef84e8e",
+      "bytes": 238797,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:07:10.659Z"
+    },
+    "eugene_bull_connor": {
+      "hash": "a4001a452b58ded7",
+      "bytes": 235725,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:07:11.287Z"
+    },
+    "stokely_carmichael": {
+      "hash": "662e44d496de5852",
+      "bytes": 238221,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:07:11.976Z"
+    },
+    "john_f_kennedy": {
+      "hash": "773bdac5d298330d",
+      "bytes": 257325,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:07:12.644Z"
+    },
+    "ngo_dinh_diem": {
+      "hash": "9cffc468ce8be68c",
+      "bytes": 248589,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:07:13.302Z"
+    },
+    "general_william_westmoreland": {
+      "hash": "9ecea8d6b0a8b731",
+      "bytes": 238989,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:07:13.946Z"
+    },
+    "richard_nixon_and_henry_kissinger": {
+      "hash": "81a794bf16a0a444",
+      "bytes": 249453,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:07:14.716Z"
+    },
+    "thurgood_marshall": {
+      "hash": "b6dfa3fffbfd6908",
+      "bytes": 238029,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:07:21.634Z"
+    },
+    "dwight_d_eisenhower": {
+      "hash": "d9650e2de23fee10",
+      "bytes": 256173,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:07:22.299Z"
+    },
+    "martin_luther_king_jr": {
+      "hash": "6edba236a065800a",
+      "bytes": 247149,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:07:23.041Z"
+    },
+    "malcolm_x": {
+      "hash": "8254a8ccbf7a0b72",
+      "bytes": 233517,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:07:23.707Z"
+    },
+    "black_panther_party": {
+      "hash": "39ef505e0b15afa6",
+      "bytes": 246285,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:07:24.366Z"
+    },
+    "lyndon_b_johnson": {
+      "hash": "3b981c5fc515030d",
+      "bytes": 282477,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:07:25.095Z"
+    },
+    "ho_chi_minh_and_vo_nguyen_giap": {
+      "hash": "5eb13229f8d4a4ee",
+      "bytes": 243885,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:07:25.806Z"
+    },
+    "lieutenant_william_calley": {
+      "hash": "7df679d6d42b293f",
+      "bytes": 252909,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:07:26.550Z"
+    }
+  }
+}

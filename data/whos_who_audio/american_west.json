@@ -1,0 +1,280 @@
+{
+  "unitId": "american_west",
+  "title": "Paper 2: The American West, c. 1835–1895",
+  "board": "Edexcel 1HI0",
+  "setLabels": ["Figures 1–8", "Figures 9–16"],
+  "figures": [
+    {
+      "num": 1,
+      "slug": "brigham_young",
+      "name": "Brigham Young",
+      "role": "Mormon Leader & Utah Territorial Governor",
+      "dates": "Trek 1846–47 · d. 1877",
+      "ktNum": 1,
+      "image": "/images/american_west/portrait_brigham_young.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Led 16,000 Mormons west to Great Salt Lake Valley outside US control",
+        "Organised disciplined wagon companies, waystations, and Winter Quarters",
+        "Controlled irrigation and land communally via the Perpetual Emigrating Fund"
+      ],
+      "dontMixUp": "Do not confuse Brigham Young's disciplined Mormon migration with the disastrous 1846 Donner Party, which split up and took an untested shortcut.",
+      "script": "Brigham Young became leader of the Mormon Church after Joseph Smith's murder and guided the Great Migration to the Great Salt Lake Valley between 1846 and 1847. Driven by eastern persecution, Young chose desert land outside United States borders where Mormons could worship freely. Unlike chaotic lone pioneers, he drilled wagon trains into strict military-style companies, planted crops ahead at waystations, and established Winter Quarters. Once in Utah, Young ended private water monopolies, directing shared irrigation ditches, town grids, and the Perpetual Emigrating Fund to bring European converts west. In Paper Two questions on successful early settlement, Young proves organisation overcame harsh geography. Do not mix him up with George Donner, whose poorly led 1846 party broke apart on the untested Hastings Cutoff and suffered catastrophe in the Sierra Nevada."
+    },
+    {
+      "num": 2,
+      "slug": "little_crow_thaoyate_duta",
+      "name": "Little Crow (Thaóyate Dúta)",
+      "role": "Mdewakanton Santee Dakota Chief",
+      "dates": "War 1862 · c1810–1863",
+      "ktNum": 2,
+      "image": "/images/american_west/portrait_little_crow.png",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Signed 1851 and 1858 Minnesota land treaties expecting fair annuities",
+        "Reluctantly led Little Crow's War (1862) amid crop failure and ration theft",
+        "Aftermath saw 38 Dakota hanged at Mankato and forced western expulsion"
+      ],
+      "dontMixUp": "Do not confuse Thaóyate Dúta, Little Crow, who lost his 1862 uprising in Minnesota, with Maȟpíya Lúta, Red Cloud, who won his 1866–68 war.",
+      "script": "Thaóyate Dúta, known in English as Little Crow, was a Mdewakanton Santee Dakota chief whose reluctant 1862 uprising opened a brutal era of Plains conflict. After signing treaties confining his people to narrow Minnesota strip reservations, Little Crow watched corrupt agency traders withhold promised food and cash annuities during the hungry summer of 1862, while telling starving families to eat grass. Knowing war against the United States was unwinnable, he nonetheless agreed to lead young warriors in Little Crow's War to protect his nation. Federal troops crushed the rising, hanged thirty-eight Dakota men at Mankato in America's largest mass execution, and expelled the survivors west. Exam answers link him to the collapse of early reservation trust. Do not mix him up with Red Cloud, whose Lakota campaign later forced the army to evacuate its forts."
+    },
+    {
+      "num": 3,
+      "slug": "black_kettle_cheyenne",
+      "name": "Black Kettle (Mo’ôhtávêheto’o)",
+      "role": "Southern Cheyenne Peace Chief",
+      "dates": "Sand Creek 1864 · d. 1868",
+      "ktNum": 2,
+      "image": "/images/american_west/portrait_black_kettle.png",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Signed the 1861 Treaty of Fort Wise seeking peace after Colorado gold rushes",
+        "Flew both an American flag and white truce flag at Sand Creek (29 Nov 1864)",
+        "Survived Chivington's massacre only to be killed at the Washita River (1868)"
+      ],
+      "dontMixUp": "Do not confuse Black Kettle, a Cheyenne peace chief betrayed twice, with Crazy Horse, an Oglala Lakota war leader who rejected treaties altogether.",
+      "script": "Mo’ôhtávêheto’o, widely known as Black Kettle, was a Southern Cheyenne peace chief whose tragic fate destroyed Indigenous faith in American treaties. Facing flood after flood of Colorado gold prospectors, Black Kettle signed the 1861 Treaty of Fort Wise and camped peacefully at Sand Creek in November 1864 under promises of army protection. Even though he raised both an American flag and a white truce flag, Colonel John Chivington's Colorado volunteers attacked at dawn, killing roughly 150 to 200 Cheyenne and Arapaho people, mostly women, children, and elders. Black Kettle escaped, only to die four years later in Custer's 1868 Washita River raid. His story explains why younger Dog Soldiers turned away from compromise. Do not mix him up with Crazy Horse, the Lakota war leader who refused reservations and photographs alike."
+    },
+    {
+      "num": 4,
+      "slug": "red_cloud_mahpiya_luta",
+      "name": "Red Cloud (Maȟpíya Lúta)",
+      "role": "Oglala Lakota War Leader & Diplomat",
+      "dates": "War 1866–68 · 1822–1909",
+      "ktNum": 2,
+      "image": "/images/american_west/portrait_red_cloud.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Fought US forts built illegally along the Bozeman Trail (1866–68)",
+        "Victory forced Washington to sign the Second Fort Laramie Treaty (1868)",
+        "Later moved to Pine Ridge Agency to resist through peaceful diplomacy"
+      ],
+      "dontMixUp": "Do not confuse Red Cloud, who accepted the 1868 treaty and later Pine Ridge diplomacy, with Sitting Bull, who led resistance outside the agency.",
+      "script": "Maȟpíya Lúta, or Red Cloud, was an Oglala Lakota leader and the only Indigenous Plains commander to win an entire war against the United States. In 1866, while peace talks were still underway, American troops began building Forts Phil Kearny, C. F. Smith, and Reno along the Bozeman Trail through Lakota hunting grounds. Red Cloud walked out of negotiations, united Lakota, Cheyenne, and Arapaho allies, and blockaded the forts until Washington backed down. The resulting 1868 Second Fort Laramie Treaty closed the trail and created the Great Sioux Reservation, including the sacred Pahá Sápa, or Black Hills. Red Cloud then chose diplomatic defence at Pine Ridge. For exam consequence questions, his victory proved short-lived once gold arrived. Do not mix him up with Sitting Bull, who refused reservation surrender."
+    },
+    {
+      "num": 5,
+      "slug": "charles_goodnight",
+      "name": "Charles Goodnight",
+      "role": "Texas Cattleman & Trail Innovator",
+      "dates": "Trail 1866 · 1836–1929",
+      "ktNum": 2,
+      "image": "/images/american_west/portrait_charles_goodnight.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Co-blazed the Goodnight-Loving Trail (1866) west to forts and reservations",
+        "Invented the chuckwagon mobile kitchen for long overland cattle drives",
+        "Later built permanent Texas Panhandle ranching operations"
+      ],
+      "dontMixUp": "Do not confuse Charles Goodnight, who sold cattle west to army forts and reservations, with Joseph McCoy, who shipped cattle east by rail from Abilene.",
+      "script": "Charles Goodnight was the pioneering Texas cattleman who opened western beef markets after the American Civil War and transformed life on the trail. Returning home to find five million wild Longhorns worthless in Texas, Goodnight partnered with Oliver Loving in 1866 to blaze the Goodnight-Loving Trail across arid New Mexico toward mining camps, army forts, and hungry reservations. To keep crews fed across hundreds of empty miles, Goodnight built the chuckwagon, a rolling kitchen fitted with cupboards and water barrels that defined cowboy routines. He later helped shift the industry into permanent Panhandle ranching with improved breeds. In exam questions on the cattle boom, Goodnight represents western trail innovation. Do not mix him up with Joseph McCoy, the Illinois businessman who linked southern herds to eastern railroads at Abilene."
+    },
+    {
+      "num": 6,
+      "slug": "joseph_g_mccoy",
+      "name": "Joseph G. McCoy",
+      "role": "Entrepreneur & Founder of Abilene Cow Town",
+      "dates": "Abilene 1867 · 1837–1915",
+      "ktNum": 2,
+      "image": "/images/american_west/ki_joseph_mccoy.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Built stockyards, hotel, and loading ramps beside Kansas Pacific rails (1867)",
+        "Turned four-dollar Texas Longhorns into forty-dollar northern meatpacking beef",
+        "Promoted the Chisholm Trail and sparked the post-war Beef Bonanza"
+      ],
+      "dontMixUp": "Do not confuse Joseph McCoy, creator of the Abilene railhead cow town, with John Wesley Iliff, who ran northern open-range ranches in Colorado.",
+      "script": "Joseph G. McCoy was the Illinois livestock entrepreneur who unlocked America's post-Civil War Beef Bonanza by inventing the first true cow town. Seeing that Texas ranchers could barely earn four dollars a head while northern cities paid forty dollars, McCoy spotted the chance where the Chisholm Trail met the Kansas Pacific Railroad at tiny Abilene. In 1867 he built timber stockyards, loading ramps, offices, and the Drovers' Cottage hotel, sending riders south to advertise safe shipping past quarantine bans. Within four years, over a million cattle passed through Abilene toward Chicago meatpackers. McCoy's enterprise reshaped both western transport and rowdy town policing, forcing Abilene to hire marshals. Do not mix him up with John Wesley Iliff, who bypassed long Texas drives by ranching permanently on Colorado grasslands."
+    },
+    {
+      "num": 7,
+      "slug": "john_wesley_iliff",
+      "name": "John Wesley Iliff",
+      "role": "Colorado ‘Cattle King of the Plains’",
+      "dates": "Ranching 1861–1878",
+      "ktNum": 2,
+      "image": null,
+      "voiceKey": "male_historian",
+      "facts": [
+        "Raised 26,000+ cattle on unfenced public grasslands along the South Platte",
+        "Supplied beef straight to Union Pacific rail crews, forts, and reservations",
+        "Proved cattle could survive northern winters, inspiring cattle barons"
+      ],
+      "dontMixUp": "Do not confuse John Iliff, who pioneered permanent northern open-range ranches, with Charles Goodnight, who drove Texas herds north along trails.",
+      "script": "John Wesley Iliff, celebrated as Colorado's Cattle King of the Plains, transformed ranching from risky seasonal drives into permanent northern open-range empire. Rather than forcing thin Longhorns north from Texas every spring, Iliff bought cheap steers and grazed over 26,000 cattle year-round on unfenced public grass along the South Platte River. By buying small homestead plots controlling scarce waterholes, he effectively locked out rivals while selling beef directly to Union Pacific builders, army forts, and reservations. Iliff proved sturdy cattle could survive harsh Colorado winters and cross-bred heavier meat stock, attracting waves of eastern and British investment. In change-and-continuity essays, Iliff bridges the long drive and giant cattle barons. Do not mix him up with Charles Goodnight, who pioneered overland trails and the chuckwagon."
+    },
+    {
+      "num": 8,
+      "slug": "nat_love_deadwood_dick",
+      "name": "Nat Love (‘Deadwood Dick’)",
+      "role": "African American Trail Cowboy & Author",
+      "dates": "Trails 1869–1890 · d. 1921",
+      "ktNum": 2,
+      "image": "/images/american_west/portrait_nat_love.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Born enslaved, moved west in 1869 to work cattle drives along major trails",
+        "Represents roughly one in four cowboys who were Black or Mexican vaqueros",
+        "Became a Pullman rail porter after barbed wire and railways ended open drives"
+      ],
+      "dontMixUp": "Do not confuse Nat Love, a working Black trail cowboy, with Benjamin 'Pap' Singleton, who organised Black homesteaders moving to Kansas.",
+      "script": "Nat Love, nicknamed Deadwood Dick, was a formerly enslaved African American cowboy whose career shatters the Hollywood myth of the all-white frontier. Heading west in 1869, Love spent twenty years working exhausting trail drives through stampedes, rivers, and rustlers alongside fellow Black riders and skilled Mexican vaqueros—groups who made up roughly a quarter of all working cowboys. On the dusty open range, skill with rope and saddle mattered more than race, though town segregation persisted. When railroads, winter blizzards, and barbed wire ended the long drives by 1890, Love retrained as a Pullman rail porter and wrote his vivid 1907 memoir. His life highlights both diverse frontier labour and economic change. Do not mix him up with Pap Singleton, who led Kansas farming migrations."
+    },
+    {
+      "num": 9,
+      "slug": "allan_pinkerton",
+      "name": "Allan Pinkerton",
+      "role": "Founder of the Pinkerton Detective Agency",
+      "dates": "Agency 1850–1884",
+      "ktNum": 2,
+      "image": "/images/american_west/l07_p3_allan_pinkerton_portrait.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Hired by railroads and express firms to stop mobile train-robber gangs",
+        "Used telegraphs, undercover agents, and mugshot files across state lines",
+        "Heavy-handed raids on gangs like the James-Younger band sparked backlash"
+      ],
+      "dontMixUp": "Do not confuse Allan Pinkerton, a private corporate detective hired by railroads, with Wyatt Earp, a town and federal marshal inside mining settlements.",
+      "script": "Allan Pinkerton founded the Pinkerton National Detective Agency, becoming the key private law-enforcement answer when rapid railroad expansion created fast-moving interstate crime. Local sheriffs could not chase gangs like the Reno Gang or the James-Younger brothers across county and state borders, so wealthy railway and express companies paid Pinkerton's operatives to track express-car robbers nationwide. Using telegraph networks, detailed mugshot files, and undercover informants, Pinkerton agents helped tighten frontier policing during the late 1860s and 1870s. Yet reckless raids—including bombing Jesse James's mother's farmhouse—bred bitter public sympathy for outlaws and proved private gunmen lacked impartial accountability. For exam questions on law and order, Pinkerton reveals corporate influence. Do not mix him up with Wyatt Earp, a partisan town marshal working Tombstone."
+    },
+    {
+      "num": 10,
+      "slug": "george_armstrong_custer",
+      "name": "Lt-Col. George Armstrong Custer",
+      "role": "Commander of the US Seventh Cavalry",
+      "dates": "1874–1876 · b. 1839",
+      "ktNum": 3,
+      "image": "/images/american_west/portrait_george_custer.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Led the 1874 expedition confirming gold in the sacred Pahá Sápa / Black Hills",
+        "Split the Seventh Cavalry and ignored warnings at Little Bighorn (25 June 1876)",
+        "His defeat shocked America into total winter warfare and seizing the Black Hills"
+      ],
+      "dontMixUp": "Do not confuse George Custer, whose reckless charge lost Little Bighorn in 1876, with Colonel John Chivington, who attacked Sand Creek in 1864.",
+      "script": "Lieutenant-Colonel George Armstrong Custer commanded the United States Seventh Cavalry and became the central military catalyst of the Great Sioux War. In 1874, Custer led a survey into the sacred Pahá Sápa, or Black Hills, illegally breaching the 1868 Fort Laramie Treaty and announcing rich gold deposits that drew thousands of miners. Two years later, on 25 June 1876, Custer attacked an enormous Lakota, Cheyenne, and Arapaho camp along the Little Bighorn River without waiting for reinforcements, dividing his 600 men and losing over 200 soldiers including himself. Paradoxically, this stunning defeat doomed Indigenous independence: horrified white voters demanded total winter campaigns that forced surrender and confiscated the Black Hills in 1877. Do not mix Custer up with Chivington, perpetrator of the earlier Sand Creek Massacre."
+    },
+    {
+      "num": 11,
+      "slug": "crazy_horse_tasunke_witko",
+      "name": "Crazy Horse (Tȟašúŋke Witkó)",
+      "role": "Oglala Lakota War Leader",
+      "dates": "1866–1877 · c1840–1877",
+      "ktNum": 3,
+      "image": null,
+      "voiceKey": "male_historian",
+      "facts": [
+        "Used decoy tactics to annihilate eighty troops in Fetterman's Trap (1866)",
+        "Counter-attacked Custer decisively at Greasy Grass / Little Bighorn (1876)",
+        "Refused white photographs or treaty signatures; killed at Fort Robinson (1877)"
+      ],
+      "dontMixUp": "Do not confuse Tȟašúŋke Witkó, Crazy Horse, the battlefield tactician killed in 1877, with Tȟatȟáŋka Íyotake, Sitting Bull, the spiritual leader killed in 1890.",
+      "script": "Tȟašúŋke Witkó, known in English as Crazy Horse, was the brilliant Oglala Lakota war leader whose battlefield skill humbling the American army became legend. Fiercely protective of traditional life, he refused ever to sign away land or sit for a white photographer. In December 1866, during Red Cloud's War, Crazy Horse led the decoy ambush known as Fetterman's Trap, wiping out eighty soldiers outside Fort Phil Kearny. Ten years later, at the Battle of the Greasy Grass—Little Bighorn—he swung swiftly around Custer's ridge, destroying the Seventh Cavalry's immediate strike. Relentless army winter raids finally forced his surrender in May 1877, and months later he was bayoneted during an arrest attempt. Do not mix him up with Sitting Bull, the Hunkpapa holy man killed thirteen years afterwards."
+    },
+    {
+      "num": 12,
+      "slug": "sitting_bull_tathanka_iyotake",
+      "name": "Sitting Bull (Tȟatȟáŋka Íyotake)",
+      "role": "Hunkpapa Lakota Holy Man & Resistance Leader",
+      "dates": "1868–1890 · c1831–1890",
+      "ktNum": 3,
+      "image": "/images/american_west/portrait_sitting_bull.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Rejected the 1868 Fort Laramie Treaty and united camps before Little Bighorn",
+        "Fled to Canada until starvation forced his 1881 Standing Rock surrender",
+        "Shot dead on 15 December 1890 during Ghost Dance fears before Wounded Knee"
+      ],
+      "dontMixUp": "Do not confuse Tȟatȟáŋka Íyotake, Sitting Bull, with Tȟašúŋke Witkó, Crazy Horse; Sitting Bull guided the nation spiritually and lived until 1890.",
+      "script": "Tȟatȟáŋka Íyotake, widely known as Sitting Bull, was the Hunkpapa Lakota holy man and principal voice of unbroken Indigenous sovereignty across twenty-two dramatic years. Rejecting the 1868 reservation treaty outright, Sitting Bull experienced the Sun Dance vision of falling soldiers just before the June 1876 victory at Little Bighorn, uniting thousands of Lakota, Cheyenne, and Arapaho defenders. After crossing into Canada, dwindling buffalo herds forced his surrender in 1881 at Standing Rock, where he remained defiant despite speaking tours in Buffalo Bill's show. On 15 December 1890, fearful agency police tried to arrest him over the spreading Ghost Dance revival and shot him dead, sparking the panicked flight toward the Wounded Knee Massacre. Do not mix him up with Crazy Horse, the younger Oglala field commander killed in 1877."
+    },
+    {
+      "num": 13,
+      "slug": "sarah_winnemucca_thocmetony",
+      "name": "Sarah Winnemucca (Thocmetony)",
+      "role": "Northern Paiute Interpreter & Rights Author",
+      "dates": "Advocacy 1870s–1891",
+      "ktNum": 3,
+      "image": "/images/american_west/portrait_sarah_winnemucca.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Worked as interpreter and scout exposing corrupt federal Indian agents",
+        "Published Life Among the Piutes (1883) and delivered hundreds of lectures",
+        "Founded a bilingual Paiute-run school opposing harsh English-only assimilation"
+      ],
+      "dontMixUp": "Do not confuse Sarah Winnemucca, who resisted assimilation through print and bilingual schools, with Wovoka, the Paiute prophet behind the Ghost Dance.",
+      "script": "Thocmetony, known in English as Sarah Winnemucca, was a Northern Paiute interpreter, educator, and author who proved Indigenous resistance survived fiercely after military defeat. Fluent in multiple languages, she exposed corrupt federal reservation agents who starved Paiute families by stealing rations, travelling to Washington to lobby officials directly. In 1883 she published Life Among the Piutes—the first book written in English by an Indigenous American woman—and delivered hundreds of public lectures challenging land theft and forced removal. Rejecting federal boarding schools designed to erase Indigenous tongues, she opened a pioneering bilingual school led by Paiute teachers. In exam questions on changing Plains lives after 1876, Winnemucca balances military narratives with civic resistance. Do not mix her up with Wovoka, the Paiute spiritual prophet who preached the 1890 Ghost Dance."
+    },
+    {
+      "num": 14,
+      "slug": "benjamin_pap_singleton",
+      "name": "Benjamin ‘Pap’ Singleton",
+      "role": "Leader of the 1879 Kansas Exodusters",
+      "dates": "Exoduster Peak 1879",
+      "ktNum": 3,
+      "image": "/images/american_west/portrait_pap_singleton.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Former enslaved carpenter who built Black land companies in Tennessee",
+        "Organised flyers leading thousands of Exodusters to Kansas in 1879",
+        "Used the 1862 Homestead Act to flee Ku Klux Klan terror and sharecropping"
+      ],
+      "dontMixUp": "Do not confuse Pap Singleton, organiser of the 1879 Black Exoduster migration to Kansas, with Nat Love, a cowboy riding cattle trails west.",
+      "script": "Benjamin Singleton, affectionately called Pap Singleton, was a formerly enslaved carpenter and abolitionist who championed collective African American migration to the Kansas Plains. Watching southern Reconstruction collapse under Ku Klux Klan violence, disenfranchisement, and debt-trapped sharecropping, Singleton distributed thousands of flyers promoting Kansas as a promised land under the 1862 Homestead Act. In 1879, around twenty to forty thousand Black migrants known as Exodusters moved west, founding resilient farming towns such as Nicodemus despite scarce timber, dry droughts, and cold sod houses. Though many lacked cash for ploughs or horses, Singleton proved migration was not solely a white homestead story. In exam comparisons on settlement motives, Exodusters blended freedom push factors with land pull factors. Do not mix Singleton up with Nat Love, a cowboy on cattle trails."
+    },
+    {
+      "num": 15,
+      "slug": "billy_the_kid_henry_mccarty",
+      "name": "Billy the Kid (Henry McCarty)",
+      "role": "Outlaw of the Lincoln County War",
+      "dates": "Feud 1878–1881",
+      "ktNum": 3,
+      "image": "/images/american_west/l10_p1_billy_the_kid_tintype.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Joined John Tunstall's Regulators during the 1878 Lincoln County War",
+        "Ambushed rival Sheriff Brady while sheltered by poor Mexican-American families",
+        "Tracked and shot dead at Fort Sumner by Sheriff Pat Garrett (July 1881)"
+      ],
+      "dontMixUp": "Do not confuse Billy the Kid, a factional outlaw of New Mexico's Lincoln County War, with Wyatt Earp, a Tombstone lawman involved in Arizona feuds.",
+      "script": "Henry McCarty, immortalised as Billy the Kid, was a teenage ranch hand whose career exposed how corrupt local politics blurred crime and justice in the late frontier. During New Mexico's 1878 Lincoln County War, a violent fight between rival supply monopolies, Billy joined the Regulators to avenge his murdered employer John Tunstall and ambushed partisan Sheriff Brady. Poor Mexican-American villagers repeatedly sheltered Billy against Anglo business bosses, turning a killer into a folk hero for locals who distrusted territorial courts. His run ended in July 1881 when newly elected Sheriff Pat Garrett shot him dead at Fort Sumner. For exam questions on lawlessness, Billy proves sheriffs often served faction rather than neutral law. Do not mix him up with Wyatt Earp, a badge-holder whose revenge followed Tombstone's OK Corral."
+    },
+    {
+      "num": 16,
+      "slug": "wyatt_earp",
+      "name": "Wyatt Earp",
+      "role": "Dodge City & Tombstone Lawman",
+      "dates": "OK Corral 1881 · d. 1929",
+      "ktNum": 3,
+      "image": "/images/american_west/portrait_wyatt_earp.png",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Served as Dodge City law officer before moving to silver boomtown Tombstone",
+        "Fought alongside brothers Virgil and Morgan at the OK Corral (26 Oct 1881)",
+        "Pursued deadly personal revenge after Morgan was shot, escaping trial"
+      ],
+      "dontMixUp": "Do not confuse Wyatt Earp, a badge-wearing Arizona lawman drawn into faction violence, with Billy the Kid, an outlaw hunted by Sheriff Pat Garrett.",
+      "script": "Wyatt Earp was the frontier lawman whose career in Dodge City and Tombstone epitomises the thin line between badge-holder and gunfighter. Arriving in Arizona's booming silver town of Tombstone in 1879, Wyatt backed his brother, Town Marshal Virgil Earp, alongside northern mine-owners against rural Democratic cowboy factions tied to the Clantons and McLaurys. Tension erupted on 26 October 1881 in the thirty-second Gunfight at the OK Corral, leaving three cowboys dead. When Morgan Earp was later murdered in ambush, Wyatt abandoned formal courts entirely for a bloody vendetta ride before leaving Arizona unpunished. Exam essays use Earp to show law officers could deepen disorder when loyalty followed business or family. Do not mix him up with Billy the Kid, the rival outlaw tracked in New Mexico."
+    }
+  ]
+}

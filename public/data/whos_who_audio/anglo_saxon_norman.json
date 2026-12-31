@@ -1,0 +1,847 @@
+{
+  "unitId": "anglo_saxon_norman",
+  "title": "Paper 2: Anglo-Saxon & Norman England, c1060–88",
+  "board": "Edexcel 1HI0",
+  "setLabels": [
+    "Figures 1–8",
+    "Figures 9–16"
+  ],
+  "figures": [
+    {
+      "num": 1,
+      "slug": "king_edward_the_confessor",
+      "name": "King Edward the Confessor",
+      "role": "Penultimate Anglo-Saxon King of England",
+      "dates": "Reign 1042–1066",
+      "ktNum": 1,
+      "image": "/images/anglo_saxon_norman/ki_edward_confessor_bayeux.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/anglo_saxon_norman/king_edward_the_confessor.mp3",
+      "durationSec": 58.54,
+      "facts": [
+        "Devout yet childless king ruling from 1042 to January 1066",
+        "Relied heavily on the House of Godwin to govern England",
+        "Left disputed succession promises before dying on 5 January 1066"
+      ],
+      "dontMixUp": "Do not confuse Edward the Confessor with Edgar the Aethling, who was the young royal claimant passed over in January 1066.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 10.38,
+          "text": "King Edward the Confessor was England's penultimate Anglo-Saxon monarch, reigning from 1042 until his death on 5 January 1066."
+        },
+        {
+          "start": 10.95,
+          "end": 20.21,
+          "text": "Deeply devout and physically weak in later years, Edward presided over a wealthy, well-governed kingdom yet remained childless."
+        },
+        {
+          "start": 20.92,
+          "end": 29.2,
+          "text": "Unable to curb the powerful House of Godwin after 1052, he left royal security dependent on rival noble earldoms."
+        },
+        {
+          "start": 29.77,
+          "end": 42.72,
+          "text": "Days after consecrating his rebuilt Westminster Abbey, Edward died without a clear male heir, leaving behind disputed claims involving Harold Godwinson, Duke William of Normandy, and the Witan."
+        },
+        {
+          "start": 43.42,
+          "end": 51.81,
+          "text": "In an exam, Edward explains causation: his weak succession planning turned a royal funeral into a four-way crisis."
+        },
+        {
+          "start": 52.26,
+          "end": 58.22,
+          "text": "Do not mix him up with Edgar the Aethling, the young prince bypassed by the Witan when Harold took the crown."
+        }
+      ]
+    },
+    {
+      "num": 2,
+      "slug": "earl_tostig_godwinson",
+      "name": "Earl Tostig Godwinson",
+      "role": "Exiled Earl of Northumbria",
+      "dates": "Earl 1055–1065 · d. 1066",
+      "ktNum": 1,
+      "image": null,
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/anglo_saxon_norman/earl_tostig_godwinson.mp3",
+      "durationSec": 53.86,
+      "facts": [
+        "Southern Wessex lord made Earl of Northumbria in 1055",
+        "Faced the October 1065 northern rising over taxes and neglect",
+        "Allied with Harald Hardrada and died at Stamford Bridge (1066)"
+      ],
+      "dontMixUp": "Do not confuse Tostig with his older brother Harold II Godwinson, who refused to back him in 1065 and defeated him in September 1066.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 10.91,
+          "text": "Earl Tostig Godwinson was the ambitious younger brother of Harold Godwinson and served as Earl of Northumbria from 1055 until his exile in October 1065."
+        },
+        {
+          "start": 11.45,
+          "end": 23.12,
+          "text": "As a southern Wessex nobleman governing fiercely independent Anglo-Danish lords, Tostig imposed heavy taxes, neglected Scottish border raids, and stood accused of murdering rival thegns."
+        },
+        {
+          "start": 23.7,
+          "end": 33.04,
+          "text": "When Northumbrian rebels rose against him and demanded Morcar as earl, Edward ordered Harold to crush the revolt, yet Harold backed the rebels to avoid civil war."
+        },
+        {
+          "start": 33.6,
+          "end": 41.92,
+          "text": "Bitter and furious, Tostig allied with Harald Hardrada of Norway and died beside him at Stamford Bridge in September 1066."
+        },
+        {
+          "start": 42.37,
+          "end": 47.08,
+          "text": "His downfall reveals how Godwin family fracture triggered invasion."
+        },
+        {
+          "start": 47.46,
+          "end": 53.58,
+          "text": "Do not mix Tostig up with King Harold, whose choice to sacrifice his brother helped bring Norway north."
+        }
+      ]
+    },
+    {
+      "num": 3,
+      "slug": "king_harold_ii_godwinson",
+      "name": "King Harold II Godwinson",
+      "role": "Earl of Wessex & Last Anglo-Saxon King",
+      "dates": "King Jan–Oct 1066",
+      "ktNum": 1,
+      "image": "/images/anglo_saxon_norman/ki_harold_godwinson_penny.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/anglo_saxon_norman/king_harold_ii_godwinson.mp3",
+      "durationSec": 58.75,
+      "facts": [
+        "Swore an oath to Duke William during his 1064 Normandy embassy",
+        "Marched 185 miles north to crush Hardrada at Stamford Bridge",
+        "Fell at the Battle of Hastings on 14 October 1066"
+      ],
+      "dontMixUp": "Do not confuse Harold Godwinson of England with Harald Hardrada of Norway, whom Harold defeated nineteen days before Hastings.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 10.75,
+          "text": "King Harold the Second, formerly Earl of Wessex, became the last Anglo-Saxon king on 6 January 1066 and reigned for nine turbulent months."
+        },
+        {
+          "start": 11.29,
+          "end": 22.23,
+          "text": "Two years earlier, during his 1064 embassy to Normandy, Harold swore a sacred oath that Norman writers later claimed bound him to back Duke William's claim."
+        },
+        {
+          "start": 22.84,
+          "end": 35.88,
+          "text": "When Norway invaded Yorkshire in September 1066, Harold marched his elite housecarls 185 miles north in five days, shattering Harald Hardrada at Stamford Bridge."
+        },
+        {
+          "start": 36.37,
+          "end": 47.28,
+          "text": "Rushing straight back south with tired troops, Harold fought William's cavalry and archers along Senlac Hill on 14 October 1066 and died on the battlefield."
+        },
+        {
+          "start": 47.81,
+          "end": 53.88,
+          "text": "For exam judgements on consequence, Harold's strength against Norway fatally weakened his shield wall."
+        },
+        {
+          "start": 54.47,
+          "end": 58.49,
+          "text": "Do not mix him up with Harald Hardrada, the Norwegian king killed first."
+        }
+      ]
+    },
+    {
+      "num": 4,
+      "slug": "king_harald_hardrada",
+      "name": "King Harald Hardrada of Norway",
+      "role": "Scandinavian Claimant to the English Throne",
+      "dates": "Invasion Sep 1066",
+      "ktNum": 1,
+      "image": "/images/anglo_saxon_norman/ki_harald_hardrada_arbo.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/anglo_saxon_norman/king_harald_hardrada.mp3",
+      "durationSec": 52.12,
+      "facts": [
+        "Claimed England through an old pact involving Harthacnut and Magnus",
+        "Sailed 300 ships to Yorkshire and won Gate Fulford (20 Sep 1066)",
+        "Killed by Harold's surprise attack at Stamford Bridge (25 Sep 1066)"
+      ],
+      "dontMixUp": "Do not confuse Harald Hardrada, the Viking king of Norway, with Harold Godwinson, the English king who beat him at Stamford Bridge.",
+      "timings": [
+        {
+          "start": 0.29,
+          "end": 7.8,
+          "text": "King Harald Hardrada of Norway was the formidable Viking claimant who invaded northern England in September 1066."
+        },
+        {
+          "start": 8.33,
+          "end": 21.26,
+          "text": "Basing his bid on an earlier pact between King Magnus of Norway and Harthacnut, and encouraged by exiled Earl Tostig, Hardrada sailed around 300 warships and roughly 9,000 warriors up the River Ouse."
+        },
+        {
+          "start": 21.94,
+          "end": 27.7,
+          "text": "On 20 September 1066, he defeated Earls Edwin and Morcar at Gate Fulford outside York."
+        },
+        {
+          "start": 28.34,
+          "end": 34.93,
+          "text": "Five days later, caught without armour on a warm morning at Stamford Bridge, Hardrada fell to King Harold's surprise march."
+        },
+        {
+          "start": 35.74,
+          "end": 44.35,
+          "text": "Although his invasion failed, its consequence was huge: his army mauled English housecarls and dragged Harold north just before William landed."
+        },
+        {
+          "start": 44.86,
+          "end": 51.76,
+          "text": "Do not mix Harald Hardrada up with Harold Godwinson; the Norwegian lost Stamford Bridge, yet indirectly cleared William's path."
+        }
+      ]
+    },
+    {
+      "num": 5,
+      "slug": "king_william_i_conqueror",
+      "name": "King William I (‘the Conqueror’)",
+      "role": "Duke of Normandy & First Norman King of England",
+      "dates": "King 1066–1087",
+      "ktNum": 1,
+      "image": "/images/anglo_saxon_norman/ki_william_conqueror_bayeux.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/anglo_saxon_norman/king_william_i_conqueror.mp3",
+      "durationSec": 63.37,
+      "facts": [
+        "Won Hastings (1066) using cavalry, archers, and feigned retreats",
+        "Crushed rebellions via motte-and-bailey castles and Harrying of the North",
+        "Imposed the feudal system, Forest Laws, and the 1086 Domesday Book"
+      ],
+      "dontMixUp": "Do not confuse William the Conqueror with his son William the Second, called Rufus, who defeated Bishop Odo's 1088 rebellion.",
+      "timings": [
+        {
+          "start": 0.23,
+          "end": 11.13,
+          "text": "King William the First, Duke of Normandy and known as the Conqueror, ruled England from Christmas Day 1066 until his death on 9 September 1087."
+        },
+        {
+          "start": 11.66,
+          "end": 20.83,
+          "text": "Combining cavalry, archers, and feigned retreats, William shattered Harold's shield wall at Hastings before intimidating London into submission."
+        },
+        {
+          "start": 21.49,
+          "end": 35.45,
+          "text": "To hold a hostile kingdom, he built rapid motte-and-bailey castles, created Marcher earldoms along Wales, and devastated northern shires during the brutal Harrying of the North in 1069 and 1070."
+        },
+        {
+          "start": 36.2,
+          "end": 49.26,
+          "text": "Across two decades, William transferred nearly all land to Norman tenants-in-chief, enacted hated Forest Laws, and ordered the 1086 Domesday Book to tighten tax and feudal control."
+        },
+        {
+          "start": 49.87,
+          "end": 56.59,
+          "text": "In exam essays on change and continuity, William transformed England's ruling elite permanently."
+        },
+        {
+          "start": 57.19,
+          "end": 63.07,
+          "text": "Do not mix him up with William Rufus, his second surviving son who inherited England in 1087."
+        }
+      ]
+    },
+    {
+      "num": 6,
+      "slug": "countess_gytha_thorkelsdottir",
+      "name": "Countess Gytha Thorkelsdóttir",
+      "role": "Anglo-Danish Noblewoman & Exeter Rebel Leader",
+      "dates": "Revolt 1068 · c997–c1069",
+      "ktNum": 2,
+      "image": null,
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/anglo_saxon_norman/countess_gytha_thorkelsdottir.mp3",
+      "durationSec": 58.83,
+      "facts": [
+        "Mother of King Harold the Second and vast Wessex landowner",
+        "Led Exeter's refusal to pay higher taxes or swear homage in 1068",
+        "Escaped after an eighteen-day siege before William built Rougemont Castle"
+      ],
+      "dontMixUp": "Do not confuse Countess Gytha, who defied William at Exeter in 1068, with Bishop Wulfstan, who collaborated loyally to preserve peace.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 10.44,
+          "text": "Countess Gytha Thorkelsdóttir was the Anglo-Danish mother of King Harold the Second and one of the wealthiest landowners in western England before the Conquest."
+        },
+        {
+          "start": 11.05,
+          "end": 22.87,
+          "text": "In early 1068, she stood at the heart of Exeter's revolt, uniting townspeople and southwestern estates to refuse William's demand for heavy taxes and direct homage."
+        },
+        {
+          "start": 23.62,
+          "end": 36.27,
+          "text": "Facing an eighteen-day royal siege, Gytha forced the new king to negotiate milder surrender terms than he wanted before slipping away by boat to Bristol Channel islands and later Flanders."
+        },
+        {
+          "start": 37.07,
+          "end": 41.54,
+          "text": "William responded immediately by erecting Rougemont Castle over the city's corner."
+        },
+        {
+          "start": 42.36,
+          "end": 51.99,
+          "text": "Her significance is two-fold: she proves elite women held real political authority, and Exeter marked the first major regional test of Norman control."
+        },
+        {
+          "start": 52.5,
+          "end": 58.24,
+          "text": "Do not mix her up with Bishop Wulfstan, who chose loyal accommodation instead of armed defiance."
+        }
+      ]
+    },
+    {
+      "num": 7,
+      "slug": "earls_edwin_and_morcar",
+      "name": "Earls Edwin & Morcar",
+      "role": "Anglo-Saxon Brother-Earls of Mercia & Northumbria",
+      "dates": "Active 1065–1071",
+      "ktNum": 2,
+      "image": null,
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/anglo_saxon_norman/earls_edwin_and_morcar.mp3",
+      "durationSec": 63.59,
+      "facts": [
+        "Defeated by Hardrada at Gate Fulford on 20 September 1066",
+        "Led a short-lived 1068 rising and submitted swiftly at Warwick",
+        "Rebelled again in 1071; Edwin was killed and Morcar imprisoned"
+      ],
+      "dontMixUp": "Do not confuse Edwin and Morcar, who surrendered early and failed separately, with Earl Waltheof, the sole senior noble executed by William.",
+      "timings": [
+        {
+          "start": 0.24,
+          "end": 11.09,
+          "text": "Earls Edwin of Mercia and Morcar of Northumbria were Anglo-Saxon brothers from the powerful House of Leofric whose hesitation shaped early Norman survival."
+        },
+        {
+          "start": 11.85,
+          "end": 24.14,
+          "text": "Chosen to replace Tostig in Northumbria, Morcar joined Edwin at Gate Fulford in September 1066, where Hardrada crushed their northern levies and kept them absent from Hastings."
+        },
+        {
+          "start": 24.84,
+          "end": 35.6,
+          "text": "Though they submitted at Berkhamsted, resentment over Norman land seizures and William's broken promise of a royal marriage drove them into revolt in 1068."
+        },
+        {
+          "start": 36.47,
+          "end": 41.96,
+          "text": "Yet when William marched north and built Warwick Castle, the brothers swiftly surrendered."
+        },
+        {
+          "start": 42.56,
+          "end": 51.93,
+          "text": "In 1071 they fled again; Edwin was murdered by his own men and Morcar joined Hereward at Ely before lifelong imprisonment."
+        },
+        {
+          "start": 52.72,
+          "end": 57.99,
+          "text": "Their story proves how divided local aims weakened English resistance."
+        },
+        {
+          "start": 58.27,
+          "end": 63.32,
+          "text": "Do not mix them up with Earl Waltheof, the only English earl executed."
+        }
+      ]
+    },
+    {
+      "num": 8,
+      "slug": "edgar_the_aethling",
+      "name": "Edgar the Aethling",
+      "role": "Last Male Royal Prince of the House of Wessex",
+      "dates": "Claimant 1066–1074",
+      "ktNum": 2,
+      "image": null,
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/anglo_saxon_norman/edgar_the_aethling.mp3",
+      "durationSec": 51.54,
+      "facts": [
+        "Young royal grandson of Edmund Ironside passed over in 1066",
+        "Crowned briefly by northern rebels and backed by Scotland and Denmark (1069)",
+        "Submitted peacefully in 1074 after William cut off Scottish aid"
+      ],
+      "dontMixUp": "Do not confuse Edgar the Aethling with Hereward the Wake, who fought a guerrilla campaign in the Fens without any claim to the throne.",
+      "timings": [
+        {
+          "start": 0.27,
+          "end": 12.15,
+          "text": "Edgar the Aethling was the last surviving male prince of the Anglo-Saxon royal House of Wessex, passed over in January 1066 because he was still a teenager lacking wealth or military power."
+        },
+        {
+          "start": 12.75,
+          "end": 20.86,
+          "text": "Briefly named king by London leaders after Hastings, Edgar submitted to William at Berkhamsted, yet remained a dangerous dynastic magnet."
+        },
+        {
+          "start": 21.49,
+          "end": 29.95,
+          "text": "In 1069 he fled to Scotland and became the rallying figurehead for northern rebels, Scottish King Malcolm, and a Danish fleet attacking York."
+        },
+        {
+          "start": 30.49,
+          "end": 36.93,
+          "text": "William answered by paying off the Danes, devastating Yorkshire in the Harrying of the North, and forcing Scotland to expel him."
+        },
+        {
+          "start": 37.64,
+          "end": 40.6,
+          "text": "By 1074 Edgar made lasting peace with William."
+        },
+        {
+          "start": 41.17,
+          "end": 46.99,
+          "text": "His importance lies in legitimacy: without a royal claimant, English revolts lacked national unity."
+        },
+        {
+          "start": 47.49,
+          "end": 51.26,
+          "text": "Do not mix him up with Hereward the Wake, a dispossessed local thegn."
+        }
+      ]
+    },
+    {
+      "num": 9,
+      "slug": "hereward_the_wake",
+      "name": "Hereward the Wake",
+      "role": "Lincolnshire Thegn & Fenland Rebel Leader",
+      "dates": "Ely Revolt 1070–1071",
+      "ktNum": 2,
+      "image": null,
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/anglo_saxon_norman/hereward_the_wake.mp3",
+      "durationSec": 58.71,
+      "facts": [
+        "Dispossessed Lincolnshire thegn who raided Peterborough Abbey (1070)",
+        "Held the marshy Isle of Ely against Norman cavalry alongside Morcar",
+        "Defeated in 1071 after Danish withdrawal and monastic betrayal"
+      ],
+      "dontMixUp": "Do not confuse Hereward the Wake, whose local stand ended at Ely in 1071, with Edgar the Aethling, who led northern royalist resistance.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 11.72,
+          "text": "Hereward the Wake was a dispossessed Lincolnshire thegn who led England's final armed Anglo-Saxon rebellion in the Fenland marshes during 1070 and 1071."
+        },
+        {
+          "start": 12.18,
+          "end": 26.19,
+          "text": "Angry after returning to find Norman lords holding his family lands, Hereward joined Danish raiders to loot Peterborough Abbey before establishing a stronghold on the Isle of Ely, joined later by Earl Morcar."
+        },
+        {
+          "start": 26.65,
+          "end": 34.13,
+          "text": "Fenland waterways neutralised William's feared cavalry and slowed his wooden siege causeway across the reeds."
+        },
+        {
+          "start": 34.57,
+          "end": 45.9,
+          "text": "Ultimately, however, William bribed the Danish fleet to sail away, monks revealed a hidden path into the abbey, and Ely fell in 1071, though Hereward slipped away."
+        },
+        {
+          "start": 46.49,
+          "end": 52.43,
+          "text": "For exam essays on why rebellions failed, Ely highlights local aims and superior Norman patience."
+        },
+        {
+          "start": 52.59,
+          "end": 58.45,
+          "text": "Do not mix Hereward up with Edgar the Aethling, the royal claimant backed by Scotland."
+        }
+      ]
+    },
+    {
+      "num": 10,
+      "slug": "earl_waltheof_of_northumbria",
+      "name": "Earl Waltheof of Northumbria",
+      "role": "Last Surviving Anglo-Saxon Earl",
+      "dates": "Revolt 1075 · d. 1076",
+      "ktNum": 2,
+      "image": null,
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/anglo_saxon_norman/earl_waltheof_of_northumbria.mp3",
+      "durationSec": 58.26,
+      "facts": [
+        "Son of Earl Siward pardoned after the 1069 York uprising",
+        "Drawn into the 1075 Revolt of the Earls before confessing to Lanfranc",
+        "Beheaded on 31 May 1076, the only English earl William executed"
+      ],
+      "dontMixUp": "Do not confuse Earl Waltheof with Edwin and Morcar; Waltheof joined the 1075 Norman barons' plot and was beheaded in 1076.",
+      "timings": [
+        {
+          "start": 0.24,
+          "end": 11.81,
+          "text": "Earl Waltheof of Northumbria, son of Earl Siward, became the last surviving Anglo-Saxon earl in William the Conqueror's kingdom and the only senior nobleman William ever executed."
+        },
+        {
+          "start": 12.32,
+          "end": 20.67,
+          "text": "Twice pardoned after joining northern rebellion at York in 1069, Waltheof married William's niece Judith and seemed securely loyal."
+        },
+        {
+          "start": 21.04,
+          "end": 30.3,
+          "text": "Yet in 1075, two disgruntled Norman earls—Ralph de Gael and Roger de Breteuil—drew him into the Revolt of the Earls during a wedding feast."
+        },
+        {
+          "start": 30.58,
+          "end": 36.92,
+          "text": "Panic-stricken, Waltheof quickly confessed the plot to Archbishop Lanfranc and begged William's mercy in Normandy."
+        },
+        {
+          "start": 37.65,
+          "end": 46.54,
+          "text": "Even so, William ordered Waltheof beheaded outside Winchester on 31 May 1076, signalling zero tolerance for disloyalty."
+        },
+        {
+          "start": 46.83,
+          "end": 52.71,
+          "text": "His execution marks a major turning point: native Anglo-Saxon earls ceased to exist."
+        },
+        {
+          "start": 53.13,
+          "end": 57.9,
+          "text": "Do not mix him up with Edwin and Morcar, whose earlier revolts ended in murder and prison."
+        }
+      ]
+    },
+    {
+      "num": 11,
+      "slug": "bishop_odo_of_bayeux",
+      "name": "Bishop Odo of Bayeux",
+      "role": "Half-Brother of William I & Earl of Kent",
+      "dates": "Active 1066–1088",
+      "ktNum": 2,
+      "image": "/images/anglo_saxon_norman/ki_bishop_odo_bayeux.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/anglo_saxon_norman/bishop_odo_of_bayeux.mp3",
+      "durationSec": 64.15,
+      "facts": [
+        "Half-brother of William who likely commissioned the Bayeux Tapestry",
+        "Made Earl of Kent and co-regent, yet jailed in 1082 for overstepping",
+        "Led the failed 1088 baronial rebellion against King William Rufus"
+      ],
+      "dontMixUp": "Do not confuse Bishop Odo of Bayeux, the warrior earl who rebelled in 1088, with Archbishop Lanfranc, the loyal regent who stopped him.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 10.89,
+          "text": "Bishop Odo of Bayeux was William the Conqueror's ambitious half-brother, rewarded with the wealthy earldom of Kent after supplying ships and fighting at Hastings."
+        },
+        {
+          "start": 11.26,
+          "end": 24.45,
+          "text": "Acting as co-regent during William's early absences, Odo grabbed huge swathes of Church and English land and almost certainly commissioned the famous Bayeux Tapestry to justify the Conquest."
+        },
+        {
+          "start": 24.95,
+          "end": 35.13,
+          "text": "Yet his greed and arrogance went too far; in 1082 William imprisoned him for planning an unauthorised military expedition to Italy."
+        },
+        {
+          "start": 35.68,
+          "end": 49.68,
+          "text": "Freed reluctantly on William's deathbed, Odo promptly ignited the 1088 rebellion, backing Robert Curthose against William Rufus across southeastern castles before being defeated and banished permanently."
+        },
+        {
+          "start": 50.3,
+          "end": 56.49,
+          "text": "Odo shows both the power of Norman family patronage and the limits of royal mercy."
+        },
+        {
+          "start": 57.07,
+          "end": 63.88,
+          "text": "Do not mix him up with Archbishop Lanfranc, the disciplined Church reformer loyal to both kings."
+        }
+      ]
+    },
+    {
+      "num": 12,
+      "slug": "archbishop_stigand",
+      "name": "Archbishop Stigand of Canterbury",
+      "role": "Pre-Conquest Archbishop Deposed in 1070",
+      "dates": "Deposed 1070 · d. 1072",
+      "ktNum": 3,
+      "image": "/images/anglo_saxon_norman/ki_archbishop_stigand_bayeux.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/anglo_saxon_norman/archbishop_stigand.mp3",
+      "durationSec": 58.6,
+      "facts": [
+        "Held both Canterbury and Winchester together through pluralism",
+        "Named on the Bayeux Tapestry beside Harold as an illegitimate prelate",
+        "Deposed by papal legates and replaced by Lanfranc in 1070"
+      ],
+      "dontMixUp": "Do not confuse Stigand, the Anglo-Saxon archbishop accused of pluralism and deposed in 1070, with Lanfranc, the Italian reformer who replaced him.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 10.9,
+          "text": "Archbishop Stigand of Canterbury headed the late Anglo-Saxon Church before becoming Norman propaganda's favourite example of why England supposedly needed reform."
+        },
+        {
+          "start": 11.39,
+          "end": 26.55,
+          "text": "Appointed without proper papal backing after Robert of Jumièges fled in 1052, Stigand broke Church rules through pluralism—holding both Canterbury and wealthy Winchester at once—and stood accused of simony and weak discipline."
+        },
+        {
+          "start": 27.04,
+          "end": 38.06,
+          "text": "Although English chroniclers recorded Ealdred crowning Harold in 1066, the Bayeux Tapestry pointedly placed Stigand beside the new king to cast doubt over Harold's legitimacy."
+        },
+        {
+          "start": 38.68,
+          "end": 48.36,
+          "text": "In 1070, papal legates formally deposed Stigand at Winchester, clearing the way for Archbishop Lanfranc's wholesale Normanisation of English bishoprics."
+        },
+        {
+          "start": 48.7,
+          "end": 53.47,
+          "text": "In exam answers on Church change, Stigand explains the pretext for reform."
+        },
+        {
+          "start": 53.7,
+          "end": 58.33,
+          "text": "Do not mix him up with Lanfranc, the scholar who rebuilt cathedral authority after him."
+        }
+      ]
+    },
+    {
+      "num": 13,
+      "slug": "archbishop_lanfranc",
+      "name": "Archbishop Lanfranc of Canterbury",
+      "role": "Church Reformer & Chief Royal Regent",
+      "dates": "Archbishop 1070–1089",
+      "ktNum": 3,
+      "image": null,
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/anglo_saxon_norman/archbishop_lanfranc.mp3",
+      "durationSec": 59.82,
+      "facts": [
+        "Italian monk-scholar appointed Archbishop of Canterbury in 1070",
+        "Replaced English bishops, built stone cathedrals, and ended simony",
+        "Crushed the 1075 revolt as regent and crowned William Rufus in 1087"
+      ],
+      "dontMixUp": "Do not confuse Archbishop Lanfranc, who led the Norman Church overhaul, with Bishop Wulfstan, the lone Anglo-Saxon bishop kept in post.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 9.91,
+          "text": "Archbishop Lanfranc of Canterbury was William the Conqueror's indispensable partner in governing both Church and kingdom between 1070 and 1089."
+        },
+        {
+          "start": 10.39,
+          "end": 17.67,
+          "text": "An Italian monk and brilliant legal scholar from Normandy, Lanfranc launched sweeping reforms after replacing Stigand."
+        },
+        {
+          "start": 18.14,
+          "end": 31.27,
+          "text": "He asserted Canterbury's supremacy over York, banned clerical marriage and simony, created separate Church courts, moved rural bishoprics into bustling towns, and oversaw vast Romanesque stone cathedrals."
+        },
+        {
+          "start": 31.89,
+          "end": 47.31,
+          "text": "Equally vital was his political loyalty: acting as William's regent during long royal stays in Normandy, Lanfranc coordinated the defeat of the 1075 Revolt of the Earls and later secured the smooth 1087 coronation of William Rufus."
+        },
+        {
+          "start": 47.9,
+          "end": 53.65,
+          "text": "For change-and-continuity questions, Lanfranc reshaped medieval English religion for centuries."
+        },
+        {
+          "start": 54.06,
+          "end": 59.53,
+          "text": "Do not mix him up with Bishop Wulfstan of Worcester, the sole surviving native English bishop who backed him."
+        }
+      ]
+    },
+    {
+      "num": 14,
+      "slug": "bishop_wulfstan_of_worcester",
+      "name": "Bishop Wulfstan of Worcester",
+      "role": "Sole Surviving Native Anglo-Saxon Bishop",
+      "dates": "Bishop 1062–1095",
+      "ktNum": 3,
+      "image": null,
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/anglo_saxon_norman/bishop_wulfstan_of_worcester.mp3",
+      "durationSec": 59.7,
+      "facts": [
+        "Kept his bishopric throughout Lanfranc's Norman Church purge",
+        "Helped campaign against the Bristol slave trade and rebuilt Worcester",
+        "Raised English shire levies to crush rebels in 1075 and 1088"
+      ],
+      "dontMixUp": "Do not confuse Bishop Wulfstan, who stayed in post through loyalty to the Crown, with Archbishop Stigand, who was deposed in 1070.",
+      "timings": [
+        {
+          "start": 0.25,
+          "end": 12.18,
+          "text": "Bishop Wulfstan of Worcester stands out as the lone Anglo-Saxon bishop to keep his office under William the Conqueror and William Rufus, serving from 1062 until 1095."
+        },
+        {
+          "start": 12.63,
+          "end": 24.09,
+          "text": "Unlike Stigand, Wulfstan lived a spotless, devout monastic life, rebuilt Worcester Cathedral in stone, and preached bravely against the Bristol slave trade alongside Lanfranc."
+        },
+        {
+          "start": 24.49,
+          "end": 31.39,
+          "text": "He also recognised that Norman royal peace protected ordinary English villagers better than rebellious barons."
+        },
+        {
+          "start": 31.75,
+          "end": 41.11,
+          "text": "In both 1075 and 1088, Wulfstan personally mobilised loyal English shire troops to halt Norman insurgents marching across the Severn."
+        },
+        {
+          "start": 41.61,
+          "end": 53.98,
+          "text": "In exam essays on continuity after 1066, Wulfstan complicates any simple story of total English collapse: cooperation kept native leadership alive in places."
+        },
+        {
+          "start": 54.29,
+          "end": 59.42,
+          "text": "Do not mix him up with Stigand, whose pluralism invited swift papal removal."
+        }
+      ]
+    },
+    {
+      "num": 15,
+      "slug": "robert_curthose",
+      "name": "Robert Curthose",
+      "role": "Eldest Son of William I & Duke of Normandy",
+      "dates": "Duke 1087–1106 · c1051–1134",
+      "ktNum": 3,
+      "image": "/images/anglo_saxon_norman/ki_robert_curthose_effigy.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/anglo_saxon_norman/robert_curthose.mp3",
+      "durationSec": 62.21,
+      "facts": [
+        "Eldest son mocked as ‘Short-Boots’ and denied real land before 1087",
+        "Rebelled against his father in 1077–80 after the bucket-of-water quarrel",
+        "Inherited Normandy in 1087 yet failed to invade England in 1088"
+      ],
+      "dontMixUp": "Do not confuse Robert Curthose, who inherited Normandy as eldest son, with William Rufus, who seized Winchester's treasury and kept England.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 9.8,
+          "text": "Robert Curthose, nicknamed Short-Boots, was William the Conqueror's eldest surviving son and inherited Normandy in September 1087."
+        },
+        {
+          "start": 10.4,
+          "end": 20.99,
+          "text": "Although barons had previously sworn oaths recognising Robert as William's Norman heir, his father refused to hand him any real land or castles while alive."
+        },
+        {
+          "start": 21.51,
+          "end": 33.5,
+          "text": "Humiliated after his younger brothers poured dirty water over him in 1077, Robert rebelled with French support and even unhorsed his father at Gerberoy in 1079."
+        },
+        {
+          "start": 34.17,
+          "end": 41.31,
+          "text": "On his deathbed, William reluctantly left Normandy to Robert while keeping England separate for William Rufus."
+        },
+        {
+          "start": 41.94,
+          "end": 52.06,
+          "text": "When Bishop Odo launched the 1088 rebellion to reunite both realms under easy-going Robert, the duke failed to sail across in time, sealing defeat."
+        },
+        {
+          "start": 52.63,
+          "end": 56.87,
+          "text": "His rivalry exposes the flaw of a divided Anglo-Norman empire."
+        },
+        {
+          "start": 57.48,
+          "end": 61.93,
+          "text": "Do not mix Robert up with William Rufus, the younger brother who outmanoeuvred him."
+        }
+      ]
+    },
+    {
+      "num": 16,
+      "slug": "king_william_ii_rufus",
+      "name": "King William II (‘Rufus’)",
+      "role": "Second Norman King of England",
+      "dates": "Reign 1087–1100",
+      "ktNum": 3,
+      "image": "/images/anglo_saxon_norman/l12_src_b_william_rufus_silver_penny.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/anglo_saxon_norman/king_william_ii_rufus.mp3",
+      "durationSec": 60.35,
+      "facts": [
+        "Raced to Winchester's treasury and was crowned by Lanfranc in September 1087",
+        "Won English fyrd backing with promises of lower taxes and softer Forest Laws",
+        "Defeated Odo and rebel barons at Rochester Castle in 1088"
+      ],
+      "dontMixUp": "Do not confuse William the Second, Rufus, with his father William the Conqueror; Rufus won the 1088 civil war after the realm split.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 10.79,
+          "text": "King William the Second, known as Rufus for his ruddy complexion, was the Conqueror's second surviving son and ruled England from September 1087 until 1100."
+        },
+        {
+          "start": 11.17,
+          "end": 22.84,
+          "text": "Racing straight from his dying father's bedside to Winchester's treasury, Rufus secured Lanfranc's swift Westminster coronation on 26 September 1087."
+        },
+        {
+          "start": 23.3,
+          "end": 35.53,
+          "text": "Months later, nearly every major cross-Channel baron led by Bishop Odo rebelled in favour of Robert Curthose, hating the strain of holding lands under two rival rulers."
+        },
+        {
+          "start": 35.97,
+          "end": 49.93,
+          "text": "Rufus survived by dividing the barons with bribes, winning Church loyalty, and rallying the English fyrd with promises of fairer taxes and softer Forest Laws before starving out Rochester Castle in 1088."
+        },
+        {
+          "start": 50.61,
+          "end": 55.22,
+          "text": "His victory forged a new partnership between the Norman Crown and England."
+        },
+        {
+          "start": 55.64,
+          "end": 59.98,
+          "text": "Do not mix him up with William the First, whose death triggered that split."
+        }
+      ]
+    }
+  ]
+}

@@ -5422,4 +5422,341 @@ export const MASTERPIECES_DATA = [
       "reveal": "Pencil notes reading ‘Fig 323 Page 143’ from a 1937 museum toy record book!"
     }
   },
+  {
+    "id": "holbein_steelyard_merchant_1532",
+    "weekTitle": "Masterpiece Archive · Tudor London & Migration",
+    "title": "Portrait of a Hanseatic Merchant of the Steelyard",
+    "artist": "Hans Holbein the Younger",
+    "artistDates": "c. 1497–1543",
+    "date": "c. 1532–33",
+    "medium": "Oil on oak panel",
+    "location": "Public Domain Archive",
+    "dimensions": "Oak panel portrait",
+    "image": "/images/migrants_britain/l02_b3_holbein_steelyard_merchant.jpg",
+    "curatorBadge": "KS3 Archive · Migration & Trade",
+    "curatorHook": "No crown or sword — just a watchful German merchant in Tudor London slicing open shipping news beside gold coins and a heavy brass seal.",
+    "thematicLinks": [
+      "KS3 Migration",
+      "Edexcel Migrants in Britain",
+      "Tudor Trade"
+    ],
+    "starterQuestions": [
+      {
+        "step": 1,
+        "timeRange": "03:00 – 02:00",
+        "phaseName": "Forensic Look",
+        "badge": "Silent Observation",
+        "color": "#f59e0b",
+        "icon": "fa-magnifying-glass",
+        "question": "What objects sit on the desk in front of him? Why did he choose these instead of weapons?",
+        "teacherHint": "Point out the opened letter, gold coins, quill, and brass seal stamp."
+      },
+      {
+        "step": 2,
+        "timeRange": "02:00 – 00:30",
+        "phaseName": "Turn & Talk",
+        "badge": "Paired Discussion",
+        "color": "#8b5cf6",
+        "icon": "fa-comments",
+        "question": "Why might English monarchs welcome Hanseatic merchants while local guilds resented their privileges?",
+        "teacherHint": "Compare royal customs revenue with merchant competition."
+      },
+      {
+        "step": 3,
+        "timeRange": "00:30 – 00:00",
+        "phaseName": "Final Verdict",
+        "badge": "Classroom Consensus",
+        "color": "#ef4444",
+        "icon": "fa-gavel",
+        "question": "Does this portrait challenge the idea that Tudor England was isolated from Europe?",
+        "teacherHint": "Link to cloth exports and London’s Steelyard."
+      }
+    ],
+    "detectiveRiddle": {
+      "title": "The Curator’s Detective Challenge",
+      "riddle": "Look beside the quill pen — what tiny metal tool gave this merchant power across the North Sea?",
+      "reveal": "A heavy brass seal stamp used to authenticate contracts and shipments leaving Tudor London."
+    }
+  },
+  {
+    "id": "kracowski_family_portrait_1935",
+    "weekTitle": "Memorial Archive · Pre-War Jewish Life",
+    "title": "The Kracowski Family Portrait (1935)",
+    "artist": "Unknown Family Photographer",
+    "artistDates": "20th century",
+    "date": "1 September 1935",
+    "medium": "Archival gelatin silver photograph",
+    "location": "Kracowski Family Collection (CC0)",
+    "dimensions": "Garden family portrait",
+    "tone": "solemn",
+    "image": "/images/shoah_cover.jpg",
+    "curatorBadge": "Memorial Archive · Solemn Study",
+    "curatorHook": "Nine ordinary lives beneath late-summer leaves — photographed four years to the day before Nazi Germany invaded Poland.",
+    "thematicLinks": [
+      "The Shoah",
+      "Pre-War Jewish Life",
+      "Human Memory"
+    ],
+    "starterQuestions": [
+      {
+        "step": 1,
+        "timeRange": "03:00 – 02:00",
+        "phaseName": "Quiet Observation",
+        "badge": "Silent Reflection",
+        "color": "#64748b",
+        "icon": "fa-magnifying-glass",
+        "question": "What everyday details show three generations celebrating a normal afternoon together?",
+        "teacherHint": "Notice the grandmother’s hands, formal Sunday clothes, and children seated on the grass."
+      },
+      {
+        "step": 2,
+        "timeRange": "02:00 – 00:30",
+        "phaseName": "Turn & Talk",
+        "badge": "Respectful Discussion",
+        "color": "#475569",
+        "icon": "fa-comments",
+        "question": "Why must study of the Shoah begin with vibrant ordinary life in 1935 rather than numbers alone?",
+        "teacherHint": "Focus on individual dignity, community, and diversity across Europe."
+      },
+      {
+        "step": 3,
+        "timeRange": "00:30 – 00:00",
+        "phaseName": "Final Reflection",
+        "badge": "Shared Meaning",
+        "color": "#334155",
+        "icon": "fa-gavel",
+        "question": "How does knowing the date — 1 September 1935 — deepen the power of this family portrait?",
+        "teacherHint": "Four years to the day before 1 September 1939."
+      }
+    ],
+    "detectiveRiddle": {
+      "title": "A Quiet Historical Detail",
+      "riddle": "Notice the exact date this portrait was taken — what happened four years later to the very day?",
+      "reveal": "1 September 1939: Nazi Germany invaded Poland, triggering the Second World War and ending peaceful family afternoons like this."
+    }
+  },
+  {
+    "id": "victorian_board_school_class",
+    "weekTitle": "Masterpiece Archive · Local History Clues",
+    "title": "A Victorian Board School Class",
+    "artist": "Unknown Victorian Photographer",
+    "artistDates": "Late 19th century",
+    "date": "c. 1890s",
+    "medium": "Archival monochrome photograph",
+    "location": "Public Domain / CC0 Archive",
+    "dimensions": "Group portrait",
+    "image": "/units/ks1_local_history_doorstep/assets/victorian_classroom.jpg",
+    "curatorBadge": "KS1 & KS2 Archive · Schools Long Ago",
+    "curatorHook": "Zero smiles across four rows of children — not because they were grumpy, but because slow old cameras blurred anyone who grinned!",
+    "thematicLinks": [
+      "KS1 Doorstep History",
+      "Victorian Schools",
+      "History of Photography"
+    ],
+    "starterQuestions": [
+      {
+        "step": 1,
+        "timeRange": "03:00 – 02:00",
+        "phaseName": "Forensic Look",
+        "badge": "Silent Observation",
+        "color": "#f59e0b",
+        "icon": "fa-magnifying-glass",
+        "question": "How many smiling faces can you find? Why might Victorian children have sat so still?",
+        "teacherHint": "Long camera exposure times meant laughing blurred the photo!"
+      },
+      {
+        "step": 2,
+        "timeRange": "02:00 – 00:30",
+        "phaseName": "Turn & Talk",
+        "badge": "Paired Discussion",
+        "color": "#8b5cf6",
+        "icon": "fa-comments",
+        "question": "Spot three ways this school photo looks different from your class photo today — and one thing that stayed the same!",
+        "teacherHint": "Compare pinafores, boots, brick wall, and slate board with modern jumpers and bright smiles."
+      },
+      {
+        "step": 3,
+        "timeRange": "00:30 – 00:00",
+        "phaseName": "Final Verdict",
+        "badge": "Classroom Consensus",
+        "color": "#ef4444",
+        "icon": "fa-gavel",
+        "question": "What clue proves the photographer wanted people to remember the exact class?",
+        "teacherHint": "Read the small chalk slate held in the front row."
+      }
+    ],
+    "detectiveRiddle": {
+      "title": "The Curator’s Detective Challenge",
+      "riddle": "Can you read the chalk writing on the tiny board held in the front row?",
+      "reveal": "It reads ‘Orange St 3rd Class’ — naming both the street and class!"
+    }
+  },
+  {
+    "id": "ordnance_survey_victorian_map",
+    "weekTitle": "Masterpiece Archive · Local Map Detective",
+    "title": "Victorian Ordnance Survey Town Plan",
+    "artist": "Ordnance Survey Surveyors",
+    "artistDates": "19th century",
+    "date": "c. 1885",
+    "medium": "Engraved ink town plan map",
+    "location": "Ordnance Survey Archive (Public Domain)",
+    "dimensions": "Large-scale town plan",
+    "image": "/units/ks2_local_history_detective/assets/l1_src_a_ordnance_survey_19th_century_map.jpg",
+    "curatorBadge": "KS2 Archive · Map Regression",
+    "curatorHook": "Diagonal-striped roofs hide a Theatre Royal, a Fire Engine Station, and an ancient Roman temple right under Victorian paving stones.",
+    "thematicLinks": [
+      "KS2 Local History",
+      "Ordnance Survey Maps",
+      "Peeling Back Layers"
+    ],
+    "starterQuestions": [
+      {
+        "step": 1,
+        "timeRange": "03:00 – 02:00",
+        "phaseName": "Forensic Look",
+        "badge": "Silent Observation",
+        "color": "#f59e0b",
+        "icon": "fa-magnifying-glass",
+        "question": "Find three named public buildings squeezed around this single crossroads.",
+        "teacherHint": "Look for Theatre Royal, Fire Engine Station, Post Office, and banks."
+      },
+      {
+        "step": 2,
+        "timeRange": "02:00 – 00:30",
+        "phaseName": "Turn & Talk",
+        "badge": "Paired Discussion",
+        "color": "#8b5cf6",
+        "icon": "fa-comments",
+        "question": "Why did Victorian map-makers print ‘Site of’ clues for buildings that were already gone?",
+        "teacherHint": "Connect older Roman temples and medieval crosses to local memory."
+      },
+      {
+        "step": 3,
+        "timeRange": "00:30 – 00:00",
+        "phaseName": "Final Verdict",
+        "badge": "Classroom Consensus",
+        "color": "#ef4444",
+        "icon": "fa-gavel",
+        "question": "How does comparing an old map with today’s street help detectives solve how a town changed?",
+        "teacherHint": "Every street is a layer cake of eras."
+      }
+    ],
+    "detectiveRiddle": {
+      "title": "The Curator’s Detective Challenge",
+      "riddle": "Spot the faint label on the left edge hinting at ancient stone under Victorian shops — what does it say?",
+      "reveal": "‘TEMPLE (Supposed Site of)’ — marking an ancient site right beneath the street!"
+    }
+  },
+  {
+    "id": "victorian_census_schedule",
+    "weekTitle": "Masterpiece Archive · Local Census Records",
+    "title": "Victorian Household Census Schedule",
+    "artist": "UK Census Enumerator",
+    "artistDates": "19th century",
+    "date": "1881",
+    "medium": "Handwritten ink on printed census form",
+    "location": "UK National Census Archive (Public Domain)",
+    "dimensions": "Enumerator’s schedule page",
+    "image": "/images/ks3_local_history_detective/lhd_l2_census_schedule.jpg",
+    "curatorBadge": "KS3 Archive · Adopt a House",
+    "curatorHook": "Looped dip-pen ink preserves a sixteen-year-old servant from Swindon, a widow, an artist, and a governess sharing one Chelsea street.",
+    "thematicLinks": [
+      "KS3 Local History",
+      "Victorian Migration",
+      "Class & Work"
+    ],
+    "starterQuestions": [
+      {
+        "step": 1,
+        "timeRange": "03:00 – 02:00",
+        "phaseName": "Forensic Look",
+        "badge": "Silent Observation",
+        "color": "#f59e0b",
+        "icon": "fa-magnifying-glass",
+        "question": "How many different occupations and birthplaces can you spot on this one single street page?",
+        "teacherHint": "Artist, Domestic Servant, Accountant, Joiner, Governess, Carpenter — born in London, Swindon, Ireland, Isle of Wight."
+      },
+      {
+        "step": 2,
+        "timeRange": "02:00 – 00:30",
+        "phaseName": "Turn & Talk",
+        "badge": "Paired Discussion",
+        "color": "#8b5cf6",
+        "icon": "fa-comments",
+        "question": "What does Augusta Paine’s journey from Swindon to Chelsea tell us about Victorian work and railways?",
+        "teacherHint": "Young rural women moved far from home into urban domestic service."
+      },
+      {
+        "step": 3,
+        "timeRange": "00:30 – 00:00",
+        "phaseName": "Final Verdict",
+        "badge": "Classroom Consensus",
+        "color": "#ef4444",
+        "icon": "fa-gavel",
+        "question": "What vital human stories can a census table NEVER capture on its own?",
+        "teacherHint": "Feelings, wages, daily exhaustion, and private opinions."
+      }
+    ],
+    "detectiveRiddle": {
+      "title": "The Curator’s Detective Challenge",
+      "riddle": "Look halfway down the sheet beneath the Robinson children — who is the 16-year-old worker born outside London?",
+      "reveal": "Augusta Paine, Domestic Servant, born in Swindon, Wiltshire!"
+    }
+  },
+  {
+    "id": "turner_trafalgar_1822",
+    "weekTitle": "Masterpiece #100 Finale · Age of Revolutions",
+    "title": "The Battle of Trafalgar (21 October 1805)",
+    "artist": "J. M. W. Turner",
+    "artistDates": "1775–1851",
+    "date": "1822–24",
+    "medium": "Oil on canvas",
+    "location": "Royal Museums Greenwich (Public Domain)",
+    "dimensions": "261.5 × 368.5 cm",
+    "image": "/images/age_of_revolutions/l03_src_e_trafalgar_turner_1822.jpg",
+    "curatorBadge": "Gallery #100 Finale · Naval History",
+    "curatorHook": "Golden victory sails tower above while ripped Union Flags and clinging sailors force viewers to confront the human price of war.",
+    "thematicLinks": [
+      "Age of Revolutions",
+      "Edexcel Warfare",
+      "Napoleonic Wars"
+    ],
+    "starterQuestions": [
+      {
+        "step": 1,
+        "timeRange": "03:00 – 02:00",
+        "phaseName": "Forensic Look",
+        "badge": "Silent Observation",
+        "color": "#f59e0b",
+        "icon": "fa-magnifying-glass",
+        "question": "Compare the top half of Turner’s painting with the dark bottom waterline — why are the moods so opposite?",
+        "teacherHint": "Sunlit soaring Victory masts above vs struggling sailors and torn flag below."
+      },
+      {
+        "step": 2,
+        "timeRange": "02:00 – 00:30",
+        "phaseName": "Turn & Talk",
+        "badge": "Paired Discussion",
+        "color": "#8b5cf6",
+        "icon": "fa-comments",
+        "question": "Why did Royal Navy veterans criticise Turner for squeezing Nelson’s opening flags into peak cannon smoke?",
+        "teacherHint": "Artistic drama vs literal battle accuracy."
+      },
+      {
+        "step": 3,
+        "timeRange": "00:30 – 00:00",
+        "phaseName": "Final Verdict",
+        "badge": "Classroom Consensus",
+        "color": "#ef4444",
+        "icon": "fa-gavel",
+        "question": "Is Turner’s Trafalgar celebrating imperial glory, warning of war’s cost, or deliberately doing both?",
+        "teacherHint": "Hold both halves of the canvas in tension."
+      }
+    ],
+    "detectiveRiddle": {
+      "title": "The Curator’s Detective Challenge",
+      "riddle": "Which famous flag lies soaked and torn right inside the dark foreground waves?",
+      "reveal": "A ripped British Union Flag beside sailors fighting to stay afloat!"
+    }
+  },
 ];

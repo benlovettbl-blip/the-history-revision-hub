@@ -1,0 +1,97 @@
+{
+  "unitId": "ks1_great_fire_of_london",
+  "id": "ks1_great_fire_of_london_unit_cover",
+  "mode": "unit_cover_intro",
+  "isOverture": true,
+  "ctaLabel": "Unit Trailer · The Big Story",
+  "matchSourceIds": ["ks1_great_fire_of_london_unit_cover"],
+  "title": "The Great Fire of London — The Big Story (1666)",
+  "eyebrow": "KS1 HISTORY DETECTIVES • LONDON 1666",
+  "image": "/units/ks1_great_fire_of_london/assets/cover_great_fire_london.jpg",
+  "credit": "Museum of London, National Portrait Gallery & Archival Photography (Public Domain)",
+  "coldOpenSec": 1.4,
+  "actSwellSec": 0.45,
+  "turnPauseSec": 0.16,
+  "finalLingerSec": 2.0,
+  "openingTitle": {
+    "eyebrow": "KS1 HISTORY • SEPTEMBER 1666",
+    "title": "The Great Fire of London",
+    "subtitle": "How did one tiny bakery spark change London forever?"
+  },
+  "closingTitle": {
+    "eyebrow": "GREAT FIRE • 1666",
+    "title": "How did people save what mattered most?",
+    "tagline": "Six Lessons • Look Closer"
+  },
+  "scorePrompt": "Create a 65-second strictly instrumental warm, adventurous British children's storybook documentary score for Key Stage 1 history about London in 1666. Strictly NO vocals, NO singing, NO scary horror blasts. Gentle harpsichord and pizzicato strings open curious and mysterious at 78 BPM, rising with warm flutes and light tambourine pulse for discovery and rescue, then settling gently on a hopeful bright string chord symbolizing London rebuilt in stone. Soft mix for clear voiceover.",
+  "endDilemma": {
+    "eyebrow": "CLASS TALK • 60 SECONDS",
+    "question": "Before we start: Why do you think a fire in one tiny bakery spread across almost all of London in 1666?",
+    "tip": "Think about what houses were made of, how close together they stood, and what the weather was like!",
+    "bookendNote": "Share your first guess now — then compare it after Lesson 6!"
+  },
+  "beats": [
+    {
+      "id": "b1",
+      "label": "1. Flames in the Dark",
+      "eraBadge": "SEPTEMBER 1666",
+      "speaker": "Storyteller",
+      "voiceKey": "ks2_storyteller_female",
+      "style": "warm, gentle, bright British primary storyteller captivating ages 5 to 7",
+      "image": "/units/ks1_great_fire_of_london/assets/cover_great_fire_london.jpg",
+      "objectPosition": "48% 52%",
+      "startScale": 1.42,
+      "scale": 1.18,
+      "originX": 48,
+      "originY": 52,
+      "text": "One warm night in sixteen sixty-six, orange flames lit up the dark London sky and turned the river bright as day."
+    },
+    {
+      "id": "b2",
+      "label": "2. Wooden Boats to Safety",
+      "eraBadge": "ESCAPE BY RIVER",
+      "speaker": "Detective",
+      "voiceKey": "ks2_storyteller_male",
+      "style": "warm, friendly, lively British primary storyteller for ages 5 to 7",
+      "image": "/units/ks1_great_fire_of_london/assets/cover_great_fire_london.jpg",
+      "objectPosition": "20% 78%",
+      "startScale": 1.75,
+      "scale": 1.45,
+      "originX": 20,
+      "originY": 78,
+      "cutMode": "crossfade",
+      "text": "Families packed bundles onto carts and tiny wooden boats, escaping straight down the River Thames while sparks drifted over the water."
+    },
+    {
+      "id": "b3",
+      "label": "3. Samuel Pepys Writes It Down",
+      "eraBadge": "EYEWITNESS DIARY",
+      "speaker": "Storyteller",
+      "voiceKey": "ks2_storyteller_female",
+      "style": "bright, curious, friendly British primary storyteller",
+      "image": "/units/ks1_great_fire_of_london/assets/samuel_pepys_portrait_1666.jpg",
+      "fit": "contain",
+      "startScale": 0.94,
+      "scale": 1.04,
+      "cutMode": "hard",
+      "text": "How do we know what happened? Samuel Pepys wrote every clue inside his secret diary — and even buried his favourite cheese to keep it safe!"
+    },
+    {
+      "id": "b4",
+      "label": "4. A Tall Stone Reminder",
+      "eraBadge": "LONDON REBUILT",
+      "speaker": "Detective",
+      "voiceKey": "ks2_storyteller_male",
+      "style": "warm, proud, gentle British primary storyteller",
+      "image": "/units/ks1_great_fire_of_london/assets/monument_great_fire_london.jpg",
+      "objectPosition": "50% 45%",
+      "startScale": 1.05,
+      "scale": 1.2,
+      "originX": 50,
+      "originY": 45,
+      "cutMode": "dip-black",
+      "scoreDrop": true,
+      "text": "After four fierce days, London rebuilt stronger in brick and stone — and raised this towering Monument so nobody would ever forget!"
+    }
+  ]
+}

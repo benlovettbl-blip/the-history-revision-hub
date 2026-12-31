@@ -1524,6 +1524,18 @@ const bootHistoryHubApp = async () => {
     setTimeout(launchExhibit, 260);
   }
 
+  // Direct Key Figure ("Who's Who") Audio Companion Deep-Link (?unit=...&whoswho=1|2|all)
+  const whosWhoParam = (urlParams.get('whoswho') || '').trim().toLowerCase();
+  if (whosWhoParam && !tourParam && !exhibitParam) {
+    const wwUnit = unit || 'edexcel_medicine';
+    const wwSet = whosWhoParam === '2' || whosWhoParam === 'all' ? whosWhoParam : '1';
+    import('./engine/whos_who_audio_player.js')
+      .then(({ openWhosWhoAudioPlayer }) => {
+        setTimeout(() => openWhosWhoAudioPlayer(wwUnit, wwSet), 240);
+      })
+      .catch(() => {});
+  }
+
   // Direct Primary Source Drawer QR Deep-Link (?unit=...&lesson=...&source=D)
   const sourceParam = (urlParams.get('source') || '').trim().toUpperCase();
   if (sourceParam) {

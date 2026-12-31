@@ -588,6 +588,174 @@
       "voiceKey": "female_historian",
       "badge": "Supreme Court Ruling on the Sche…",
       "updatedAt": "2026-12-19T17:51:39.045Z"
+    },
+    "lesson_3_exam_src_2_60b42e": {
+      "hash": "b24f9e82c32d6449",
+      "bytes": 52173,
+      "voiceKey": "aw_homestead_woman",
+      "badge": "US Archive Voice",
+      "updatedAt": "2026-12-31T15:03:22.717Z"
+    },
+    "lesson_1_exam_src_1_44729f": {
+      "hash": "fba6bdca548644af",
+      "bytes": 62445,
+      "voiceKey": "aw_frontier_editor",
+      "badge": "US Primary Source",
+      "updatedAt": "2026-12-31T15:04:25.130Z"
+    },
+    "lesson_1_exam_src_2_d277f0": {
+      "hash": "8d77e7e722af232a",
+      "bytes": 55821,
+      "voiceKey": "aw_frontier_editor",
+      "badge": "US Primary Source",
+      "updatedAt": "2026-12-31T15:04:25.388Z"
+    },
+    "lesson_2_exam_src_1_28bede": {
+      "hash": "3ff0db44b32fd0a3",
+      "bytes": 58221,
+      "voiceKey": "aw_frontier_editor",
+      "badge": "US Primary Source",
+      "updatedAt": "2026-12-31T15:04:25.670Z"
+    },
+    "lesson_2_exam_src_2_3ed931": {
+      "hash": "c600325be548ebc3",
+      "bytes": 60237,
+      "voiceKey": "aw_frontier_editor",
+      "badge": "US Primary Source",
+      "updatedAt": "2026-12-31T15:04:25.926Z"
+    },
+    "lesson_3_exam_src_1_b997bf": {
+      "hash": "3160af6aac7787a8",
+      "bytes": 57165,
+      "voiceKey": "aw_frontier_editor",
+      "badge": "US Primary Source",
+      "updatedAt": "2026-12-31T15:04:26.192Z"
+    },
+    "lesson_4_exam_src_1_41f892": {
+      "hash": "3ed463ce5dc67791",
+      "bytes": 64365,
+      "voiceKey": "aw_frontier_editor",
+      "badge": "US Primary Source",
+      "updatedAt": "2026-12-31T15:04:26.447Z"
+    },
+    "lesson_4_exam_src_2_2b66a0": {
+      "hash": "d4acd0e5180dfdc6",
+      "bytes": 48333,
+      "voiceKey": "aw_frontier_editor",
+      "badge": "US Primary Source",
+      "updatedAt": "2026-12-31T15:04:26.764Z"
+    },
+    "lesson_5_exam_src_1_fa09b4": {
+      "hash": "94cb27e54b925f05",
+      "bytes": 44205,
+      "voiceKey": "aw_frontier_editor",
+      "badge": "US Primary Source",
+      "updatedAt": "2026-12-31T15:04:27.185Z"
+    },
+    "lesson_5_exam_src_2_53b1e6": {
+      "hash": "32be445188b3990b",
+      "bytes": 56685,
+      "voiceKey": "aw_frontier_editor",
+      "badge": "US Primary Source",
+      "updatedAt": "2026-12-31T15:06:10.104Z"
+    },
+    "lesson_6_exam_src_1_93ca85": {
+      "hash": "8611271202b321b5",
+      "bytes": 46701,
+      "voiceKey": "aw_frontier_editor",
+      "badge": "US Primary Source",
+      "updatedAt": "2026-12-31T15:06:10.291Z"
+    },
+    "lesson_6_exam_src_2_330459": {
+      "hash": "520f45b04d711e42",
+      "bytes": 53517,
+      "voiceKey": "aw_frontier_editor",
+      "badge": "US Primary Source",
+      "updatedAt": "2026-12-31T15:06:10.492Z"
+    },
+    "lesson_7_exam_src_1_28e53a": {
+      "hash": "2d4b65a2ebc5fd7f",
+      "bytes": 48909,
+      "voiceKey": "aw_frontier_editor",
+      "badge": "US Primary Source",
+      "updatedAt": "2026-12-31T15:06:10.685Z"
+    },
+    "lesson_7_exam_src_2_42756e": {
+      "hash": "32317ba2ebd57f42",
+      "bytes": 59277,
+      "voiceKey": "aw_frontier_editor",
+      "badge": "US Primary Source",
+      "updatedAt": "2026-12-31T15:06:10.964Z"
+    },
+    "lesson_8_exam_src_1_2f3257": {
+      "hash": "c82860780ee99ec1",
+      "bytes": 61581,
+      "voiceKey": "aw_frontier_editor",
+      "badge": "US Primary Source",
+      "updatedAt": "2026-12-31T15:06:11.286Z"
+    },
+    "lesson_8_exam_src_2_5f3162": {
+      "hash": "c444fe59733500be",
+      "bytes": 50157,
+      "voiceKey": "aw_frontier_editor",
+      "badge": "US Primary Source",
+      "updatedAt": "2026-12-31T15:06:11.514Z"
+    },
+    "lesson_9_exam_src_1_9fcd3b": {
+      "hash": "3016aa6db3dfb694",
+      "bytes": 49773,
+      "voiceKey": "aw_frontier_editor",
+      "badge": "US Primary Source",
+      "updatedAt": "2026-12-31T15:06:11.781Z"
+    },
+    "lesson_9_exam_src_2_1a9818": {
+      "hash": "a5e853a515b37ce1",
+      "bytes": 54573,
+      "voiceKey": "aw_frontier_editor",
+      "badge": "US Primary Source",
+      "updatedAt": "2026-12-31T15:06:12.066Z"
+    },
+    "lesson_10_exam_src_1_101684": {
+      "hash": "c354c9b8b0b2fd07",
+      "bytes": 58413,
+      "voiceKey": "aw_frontier_editor",
+      "badge": "US Primary Source",
+      "updatedAt": "2026-12-31T15:06:12.270Z"
+    },
+    "lesson_10_exam_src_2_df2992": {
+      "hash": "01de7acc173924c9",
+      "bytes": 60909,
+      "voiceKey": "aw_frontier_editor",
+      "badge": "US Primary Source",
+      "updatedAt": "2026-12-31T15:06:12.473Z"
+    },
+    "lesson_11_exam_src_1_6eee02": {
+      "hash": "05becbae85f98b92",
+      "bytes": 50829,
+      "voiceKey": "aw_frontier_editor",
+      "badge": "US Primary Source",
+      "updatedAt": "2026-12-31T15:06:12.671Z"
+    },
+    "lesson_11_exam_src_2_305938": {
+      "hash": "5a075da6191e3248",
+      "bytes": 62925,
+      "voiceKey": "aw_frontier_editor",
+      "badge": "US Primary Source",
+      "updatedAt": "2026-12-31T15:06:12.875Z"
+    },
+    "lesson_12_exam_src_1_3e75a8": {
+      "hash": "1c4b82ba3b8c740e",
+      "bytes": 51213,
+      "voiceKey": "aw_frontier_editor",
+      "badge": "US Primary Source",
+      "updatedAt": "2026-12-31T15:06:13.099Z"
+    },
+    "lesson_12_exam_src_2_1f1314": {
+      "hash": "62ac6c09fdff2b62",
+      "bytes": 50541,
+      "voiceKey": "aw_frontier_editor",
+      "badge": "US Primary Source",
+      "updatedAt": "2026-12-31T15:06:13.294Z"
     }
   }
 }

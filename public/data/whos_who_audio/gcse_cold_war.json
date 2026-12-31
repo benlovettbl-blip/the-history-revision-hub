@@ -1,0 +1,757 @@
+{
+  "unitId": "gcse_cold_war",
+  "title": "Paper 2: Superpower Relations and the Cold War, 1941–91",
+  "board": "Edexcel 1HI0",
+  "setLabels": [
+    "Figures 1–8",
+    "Figures 9–16"
+  ],
+  "figures": [
+    {
+      "num": 1,
+      "slug": "f_d_roosevelt",
+      "name": "F. D. Roosevelt",
+      "role": "President of the USA",
+      "dates": "US Pres. 1933–45",
+      "ktNum": 1,
+      "image": "/images/gcse_cold_war/fdr_portrait_1944.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/gcse_cold_war/f_d_roosevelt.mp3",
+      "durationSec": 61.99,
+      "facts": [
+        "Led USA at Tehran (43) & Yalta (45)",
+        "Backed UN & wartime Soviet ties",
+        "Died April 1945 before Potsdam"
+      ],
+      "dontMixUp": "Do not confuse Franklin D. Roosevelt, who worked cooperatively with Stalin at Tehran and Yalta, with Harry S. Truman, who took a much tougher atomic-era stance at Potsdam.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 11.21,
+          "text": "Franklin Delano Roosevelt, President of the United States from 1933 to 1945, anchored the fragile Grand Alliance against Nazi Germany."
+        },
+        {
+          "start": 11.83,
+          "end": 27.52,
+          "text": "Leading American delegations at Tehran in 1943 and Yalta in February 1945, he prioritised Soviet help against Japan, backed creation of the United Nations, and trusted personal diplomacy to manage Joseph Stalin."
+        },
+        {
+          "start": 28.22,
+          "end": 34.73,
+          "text": "However, Roosevelt died in April 1945, three months before the Potsdam Conference opened."
+        },
+        {
+          "start": 35.21,
+          "end": 50.57,
+          "text": "His passing marked a decisive Cold War turning point: once shared wartime victory drew near, Roosevelt’s conciliatory bridge vanished, accelerating mutual suspicion between East and West over Poland and Germany."
+        },
+        {
+          "start": 51.18,
+          "end": 61.7,
+          "text": "Do not confuse Roosevelt, who cooperated warmly with Stalin at Tehran and Yalta, with his successor Harry S. Truman, who confronted Stalin firmly at Potsdam."
+        }
+      ]
+    },
+    {
+      "num": 2,
+      "slug": "winston_churchill",
+      "name": "Winston Churchill",
+      "role": "British Prime Minister",
+      "dates": "UK PM 40–45, 51–55",
+      "ktNum": 1,
+      "image": "/images/warfare_british_society/ki_winston_churchill.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/gcse_cold_war/winston_churchill.mp3",
+      "durationSec": 52.19,
+      "facts": [
+        "Distrusted Stalin over Poland (45)",
+        "Replaced by Attlee mid-Potsdam",
+        "1946 Fulton “Iron Curtain” speech"
+      ],
+      "dontMixUp": "Do not mix up Winston Churchill, who urged firm resistance to Stalin and warned of an Iron Curtain in 1946, with Clement Attlee, who replaced him mid-Potsdam.",
+      "timings": [
+        {
+          "start": 0.24,
+          "end": 8.75,
+          "text": "Winston Churchill led Britain as Prime Minister from 1940 to 1945 and returned from 1951 to 1955."
+        },
+        {
+          "start": 9.2,
+          "end": 16.9,
+          "text": "Though allied to Moscow against Hitler, he deeply distrusted Stalin’s ambitions over Poland at Yalta in 1945."
+        },
+        {
+          "start": 17.28,
+          "end": 31.22,
+          "text": "Replaced by Labour’s Clement Attlee midway through the Potsdam Conference after losing the general election, Churchill remained a powerful Cold War voice, delivering his famous March 1946 Iron Curtain speech in Fulton, Missouri."
+        },
+        {
+          "start": 31.68,
+          "end": 42.5,
+          "text": "That speech carried dramatic consequences: Stalin denounced it as a call to war, while Washington hardened its commitment to halting Soviet expansion across Western Europe."
+        },
+        {
+          "start": 42.86,
+          "end": 51.89,
+          "text": "Do not mix up Churchill, the hawkish wartime leader warning of Soviet control, with Clement Attlee, the Labour Prime Minister who took his seat at Potsdam."
+        }
+      ]
+    },
+    {
+      "num": 3,
+      "slug": "joseph_stalin",
+      "name": "Joseph Stalin",
+      "role": "Leader of the Soviet Union",
+      "dates": "1924–53",
+      "ktNum": 1,
+      "image": "/images/ks3_cold_war/cw_l1_cameo_stalin_portrait_1942.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/gcse_cold_war/joseph_stalin.mp3",
+      "durationSec": 57.36,
+      "facts": [
+        "Built Eastern Bloc satellite buffer",
+        "Ordered 1948–49 Berlin Blockade",
+        "Died March 1953 (not 1956/61!)"
+      ],
+      "dontMixUp": "Do not confuse Joseph Stalin, who died in March 1953 after the Berlin Blockade, with Nikita Khrushchev, who crushed Hungary in 1956 and built the Berlin Wall in 1961.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 8.49,
+          "text": "Joseph Stalin ruled the Soviet Union with ruthless control from 1924 until his death in March 1953."
+        },
+        {
+          "start": 9.01,
+          "end": 18.57,
+          "text": "Determined never to face another Western invasion, he constructed an Eastern Bloc buffer zone of loyal communist satellite states across Eastern Europe."
+        },
+        {
+          "start": 19.09,
+          "end": 33.78,
+          "text": "When Western allies united their German zones and introduced a new currency, Stalin ordered the 1948 to 1949 Berlin Blockade, starving West Berlin of land supplies until the Allied airlift forced retreat."
+        },
+        {
+          "start": 34.31,
+          "end": 49.63,
+          "text": "His actions accelerated the permanent division of Europe into hostile NATO and Soviet camps, and note one vital exam trap: Stalin died in March 1953, years before Hungary or the Berlin Wall."
+        },
+        {
+          "start": 49.91,
+          "end": 57.04,
+          "text": "Do not confuse Stalin with his successor Nikita Khrushchev, who oversaw 1956 and 1961."
+        }
+      ]
+    },
+    {
+      "num": 4,
+      "slug": "harry_s_truman",
+      "name": "Harry S. Truman",
+      "role": "President of the USA",
+      "dates": "US Pres. 1945–53",
+      "ktNum": 1,
+      "image": "/images/ks3_cold_war/cw_l2_cameo_truman_portrait_1945.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/gcse_cold_war/harry_s_truman.mp3",
+      "durationSec": 51.98,
+      "facts": [
+        "Clashed with Stalin at Potsdam",
+        "Issued 1947 Truman Doctrine",
+        "Backed Airlift & NATO (1949)"
+      ],
+      "dontMixUp": "Do not mix up Harry S. Truman, who launched containment and NATO in 1947–49, with Dwight Eisenhower, who later faced Hungary and the 1960 U-2 crisis.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 10.76,
+          "text": "Harry S. Truman, President of the United States from 1945 to 1953, transformed American foreign policy from isolation to global containment."
+        },
+        {
+          "start": 11.13,
+          "end": 19.17,
+          "text": "Taking office months before Potsdam, he clashed sharply with Stalin over free elections and armed with news of the atomic bomb."
+        },
+        {
+          "start": 19.81,
+          "end": 33.01,
+          "text": "In 1947, he issued the Truman Doctrine, pledging American aid to any free people resisting communist pressure, followed by Marshall Plan funds, the 1948 Berlin Airlift, and NATO in 1949."
+        },
+        {
+          "start": 33.55,
+          "end": 41.93,
+          "text": "Those commitments turned wartime friction into a permanent military and economic standoff spanning Europe and accelerating the nuclear arms race."
+        },
+        {
+          "start": 42.57,
+          "end": 51.72,
+          "text": "Do not mix up Truman, architect of early containment and NATO, with his successor Dwight Eisenhower, who led America through Hungary and the U-2 crisis."
+        }
+      ]
+    },
+    {
+      "num": 5,
+      "slug": "george_kennan",
+      "name": "George Kennan",
+      "role": "US Diplomat in Moscow",
+      "dates": "1946–47",
+      "ktNum": 1,
+      "image": "/images/cold_war/george_kennan_portrait_1947.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/gcse_cold_war/george_kennan.mp3",
+      "durationSec": 58.96,
+      "facts": [
+        "Wrote 8,000-word Long Telegram",
+        "Warned USSR feared West yet retreated",
+        "Shaped US containment policy"
+      ],
+      "dontMixUp": "Do not confuse George Kennan, the American diplomat behind the Long Telegram, with Nikolai Novikov, the Soviet ambassador whose rival telegram accused America of seeking world dominance.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 10.45,
+          "text": "George Kennan was a senior American diplomat stationed in Moscow during 1946 and 1947 whose ideas reshaped superpower strategy."
+        },
+        {
+          "start": 11.12,
+          "end": 20.42,
+          "text": "Asked to explain Soviet hostility, he wired an 8,000-word analysis known as the Long Telegram in February 1946."
+        },
+        {
+          "start": 20.99,
+          "end": 34.39,
+          "text": "Kennan warned that Stalin’s regime saw capitalism as permanently hostile, yet argued Moscow was pragmatic and would retreat whenever met with firm, patient resistance rather than reckless war."
+        },
+        {
+          "start": 35.09,
+          "end": 47.51,
+          "text": "That single telegram gave Washington the intellectual foundation for containment, directly informing both the Truman Doctrine and Marshall Plan rather than pushing America toward direct invasion."
+        },
+        {
+          "start": 48.3,
+          "end": 58.65,
+          "text": "Do not confuse George Kennan, author of the American Long Telegram, with Nikolai Novikov, the Soviet envoy who penned Moscow’s mirror-image warning about Washington."
+        }
+      ]
+    },
+    {
+      "num": 6,
+      "slug": "dwight_eisenhower",
+      "name": "Dwight Eisenhower",
+      "role": "President of the USA",
+      "dates": "US Pres. 1953–61",
+      "ktNum": 1,
+      "image": "/images/aqa_cold_war/ki_dwight_eisenhower.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/gcse_cold_war/dwight_eisenhower.mp3",
+      "durationSec": 54.06,
+      "facts": [
+        "No US troops to Hungary (1956)",
+        "Met Khrushchev at Camp David (59)",
+        "U-2 flight wrecked 1960 Paris"
+      ],
+      "dontMixUp": "Do not mix up Dwight Eisenhower, who declined to intervene in Hungary and faced the U-2 crisis, with John F. Kennedy, who handled the Berlin Wall and Cuban Missile Crisis.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 9.77,
+          "text": "Dwight Eisenhower served as President of the United States from 1953 to 1961, balancing nuclear deterrence with cautious restraint."
+        },
+        {
+          "start": 10.24,
+          "end": 21.96,
+          "text": "When Soviet tanks crushed Hungary in November 1956, Eisenhower refused to send American troops, accepting Eastern Europe as Moscow’s sphere to avoid triggering nuclear war."
+        },
+        {
+          "start": 22.5,
+          "end": 37.47,
+          "text": "Later, hopes of thaw briefly rose when he hosted Nikita Khrushchev at Camp David in 1959, only to collapse in May 1960 after Soviet missiles shot down an American U-2 spy plane, wrecking the Paris Summit."
+        },
+        {
+          "start": 37.81,
+          "end": 47.32,
+          "text": "That abrupt failure hardened distrust just as Kennedy prepared to take office, proving personal warmth could not overcome spying and arms rivalry."
+        },
+        {
+          "start": 48.1,
+          "end": 53.79,
+          "text": "Do not mix up Eisenhower, leader during Hungary and Paris, with Kennedy, leader during Cuba."
+        }
+      ]
+    },
+    {
+      "num": 7,
+      "slug": "nikita_khrushchev",
+      "name": "Nikita Khrushchev",
+      "role": "Soviet Premier",
+      "dates": "1953–64",
+      "ktNum": 2,
+      "image": "/images/gcse_cold_war/kt2/cw_l5_b2_jfk_khrushchev_vienna_1961.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/gcse_cold_war/nikita_khrushchev.mp3",
+      "durationSec": 61.84,
+      "facts": [
+        "Crushed Hungary (56); built Wall (61)",
+        "Placed nuclear missiles in Cuba (62)",
+        "Ousted in October 1964"
+      ],
+      "dontMixUp": "Do not confuse Nikita Khrushchev, who handled Hungary, the Berlin Wall, and Cuba, with Leonid Brezhnev, who crushed Czechoslovakia in 1968 and invaded Afghanistan in 1979.",
+      "timings": [
+        {
+          "start": 0.27,
+          "end": 13.04,
+          "text": "Nikita Khrushchev emerged from Stalin’s shadow to lead the Soviet Union from 1953 until 1964, championing peaceful coexistence alongside high-risk brinkmanship."
+        },
+        {
+          "start": 13.66,
+          "end": 25.82,
+          "text": "He ordered Soviet tanks to crush the 1956 Hungarian Uprising and approved construction of the Berlin Wall in August 1961 to halt skilled refugees fleeing westward."
+        },
+        {
+          "start": 26.51,
+          "end": 39.17,
+          "text": "His boldest gamble arrived in 1962, secretly placing nuclear missiles in Cuba just ninety miles from Florida before backing down under a tense superpower deal."
+        },
+        {
+          "start": 39.69,
+          "end": 52.85,
+          "text": "Perceived humiliation over Cuba and domestic economic strain led Communist rivals to oust him in October 1964, proving that crises pushed the world toward hotlines and arms limits."
+        },
+        {
+          "start": 53.36,
+          "end": 61.54,
+          "text": "Do not confuse Khrushchev, behind Berlin and Cuba, with Leonid Brezhnev, behind Prague 1968 and Afghanistan."
+        }
+      ]
+    },
+    {
+      "num": 8,
+      "slug": "imre_nagy",
+      "name": "Imre Nagy",
+      "role": "Hungarian Reformer PM",
+      "dates": "Oct–Nov 1956",
+      "ktNum": 1,
+      "image": "/images/gcse_cold_war/imre_nagy_portrait.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/gcse_cold_war/imre_nagy.mp3",
+      "durationSec": 57.79,
+      "facts": [
+        "Promised free multi-party elections",
+        "Declared Warsaw Pact exit (1 Nov)",
+        "Seized & executed in June 1958"
+      ],
+      "dontMixUp": "Do not mix up Hungary’s Imre Nagy, who tried leaving the Warsaw Pact and was executed in 1958, with Czechoslovakia’s Alexander Dubček, who stayed loyal yet was ousted in 1968.",
+      "timings": [
+        {
+          "start": 0.31,
+          "end": 9.97,
+          "text": "Imre Nagy briefly led Hungary’s reformist government during October and November 1956, testing the limits of Soviet control."
+        },
+        {
+          "start": 10.52,
+          "end": 26.69,
+          "text": "Responding to furious street protests against Stalinist tyranny, Nagy promised free multi-party elections, freed political prisoners, and went one fateful step further on 1 November by announcing Hungary would leave the Warsaw Pact."
+        },
+        {
+          "start": 27.15,
+          "end": 36.4,
+          "text": "Khrushchev viewed neutrality as breaking the Eastern Bloc security shield and sent 200,000 Soviet troops and thousands of tanks into Budapest."
+        },
+        {
+          "start": 36.93,
+          "end": 44.08,
+          "text": "Seized despite assurances of safe passage, Nagy was secretly tried and executed in June 1958."
+        },
+        {
+          "start": 44.49,
+          "end": 51.37,
+          "text": "His fate proved Western pledges of liberation rang hollow and terrified satellite reformers for twelve years."
+        },
+        {
+          "start": 51.79,
+          "end": 57.52,
+          "text": "Do not mix up Imre Nagy with Alexander Dubček, who kept Czechoslovakia inside the Warsaw Pact."
+        }
+      ]
+    },
+    {
+      "num": 9,
+      "slug": "john_f_kennedy",
+      "name": "John F. Kennedy",
+      "role": "President of the USA",
+      "dates": "US Pres. 1961–63",
+      "ktNum": 2,
+      "image": "/images/ks3_cold_war/cw_l4_cameo_jfk_white_house_portrait_1963.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/gcse_cold_war/john_f_kennedy.mp3",
+      "durationSec": 61.67,
+      "facts": [
+        "Faced Bay of Pigs & Vienna (61)",
+        "Quarantine + Turkey swap in Cuba (62)",
+        "1963 Berlin speech & Test Ban"
+      ],
+      "dontMixUp": "Do not confuse John F. Kennedy, who defused the 1962 Cuban Missile Crisis and spoke in Berlin, with Richard Nixon, who launched 1970s Détente and SALT 1.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 9.97,
+          "text": "John F. Kennedy, President of the United States from 1961 to 1963, faced the fiercest superpower crises of the Cold War."
+        },
+        {
+          "start": 10.45,
+          "end": 18.86,
+          "text": "His presidency began shakily with the disastrous Bay of Pigs invasion and a bruising 1961 Vienna Summit with Khrushchev."
+        },
+        {
+          "start": 19.37,
+          "end": 34.79,
+          "text": "Yet during the October 1962 Cuban Missile Crisis, he rejected immediate air strikes, imposing a naval quarantine while secretly trading obsolete American missiles in Turkey to remove Soviet launchers from Cuba."
+        },
+        {
+          "start": 35.54,
+          "end": 45.59,
+          "text": "In 1963, he rallied West Berlin with his famous solidarity speech and signed the Partial Test Ban Treaty alongside the Moscow Hotline."
+        },
+        {
+          "start": 46.17,
+          "end": 51.33,
+          "text": "Those steps turned nuclear brinkmanship toward cautious superpower restraint."
+        },
+        {
+          "start": 51.87,
+          "end": 61.4,
+          "text": "Do not confuse Kennedy, crisis manager of 1961 to 1963, with Richard Nixon, architect of 1970s Détente."
+        }
+      ]
+    },
+    {
+      "num": 10,
+      "slug": "fidel_castro",
+      "name": "Fidel Castro",
+      "role": "Revolutionary Leader of Cuba",
+      "dates": "1959–2008",
+      "ktNum": 2,
+      "image": "/images/aqa_cold_war/ki_fidel_castro.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/gcse_cold_war/fidel_castro.mp3",
+      "durationSec": 58.03,
+      "facts": [
+        "Ousted Batista in January 1959",
+        "Traded sugar for Soviet oil/arms",
+        "Hosted Soviet missiles (1962)"
+      ],
+      "dontMixUp": "Do not mix up Fidel Castro, the defiant nationalist leader who stayed in power after Cuba’s crisis, with Fulgencio Batista, the pro-US dictator he overthrew in January 1959.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 12.27,
+          "text": "Fidel Castro led Cuba from his revolutionary victory in January 1959 until 2008, pulling a small Caribbean island straight into the centre of nuclear rivalry."
+        },
+        {
+          "start": 12.94,
+          "end": 24.53,
+          "text": "Overthrowing America’s corrupt ally Fulgencio Batista, Castro nationalised foreign businesses and watched Washington impose trade bans and back the failed Bay of Pigs invasion."
+        },
+        {
+          "start": 25.12,
+          "end": 38.03,
+          "text": "Cut off economically, he traded Cuban sugar for Soviet oil and weapons, declaring himself Marxist and accepting Soviet nuclear missiles on Cuban soil in 1962 to deter future attack."
+        },
+        {
+          "start": 38.66,
+          "end": 49.27,
+          "text": "Even though Khrushchev negotiated removal without consulting Havana, Castro survived in power for decades, transforming Latin America into an active Cold War theatre."
+        },
+        {
+          "start": 49.98,
+          "end": 57.76,
+          "text": "Do not mix up revolutionary leader Fidel Castro with Fulgencio Batista, the American-backed dictator he toppled in 1959."
+        }
+      ]
+    },
+    {
+      "num": 11,
+      "slug": "alexander_dubcek",
+      "name": "Alexander Dubček",
+      "role": "Czechoslovak Leader",
+      "dates": "Jan–Aug 1968",
+      "ktNum": 2,
+      "image": "/images/aqa_cold_war/ki_alexander_dubcek.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/gcse_cold_war/alexander_dubcek.mp3",
+      "durationSec": 57.76,
+      "facts": [
+        "Led 1968 Prague Spring reforms",
+        "Stayed loyal to Warsaw Pact",
+        "Urged peaceful resistance (Aug 68)"
+      ],
+      "dontMixUp": "Do not confuse Alexander Dubček, who stayed loyal to the Warsaw Pact and survived removal in 1968, with Imre Nagy, who broke away and was executed after 1956.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 10.32,
+          "text": "Alexander Dubček led Czechoslovakia between January and August 1968, championing socialism with a human face during the Prague Spring."
+        },
+        {
+          "start": 10.85,
+          "end": 21.81,
+          "text": "Hoping to revive faith in communism without destroying it, he eased press censorship, allowed criticism inside parliament, and promised freer travel and economic reform."
+        },
+        {
+          "start": 22.09,
+          "end": 27.86,
+          "text": "Crucially, he assured Moscow that Czechoslovakia remained completely loyal to the Warsaw Pact."
+        },
+        {
+          "start": 28.31,
+          "end": 42.34,
+          "text": "Even so, Soviet tanks rolled into Prague in August 1968 to stamp out infectious reform; Dubček urged peaceful resistance, sparing widespread bloodshed, and was quietly demoted rather than executed."
+        },
+        {
+          "start": 42.76,
+          "end": 50.18,
+          "text": "His downfall birthed the Brezhnev Doctrine, cementing Soviet limits across Eastern Europe until Gorbachev took power."
+        },
+        {
+          "start": 50.61,
+          "end": 57.5,
+          "text": "Do not confuse cautious reformer Dubček with Imre Nagy, who exited the Warsaw Pact in 1956."
+        }
+      ]
+    },
+    {
+      "num": 12,
+      "slug": "leonid_brezhnev",
+      "name": "Leonid Brezhnev",
+      "role": "General Secretary of USSR",
+      "dates": "1964–82",
+      "ktNum": 2,
+      "image": "/images/gcse_cold_war/leonid_brezhnev_portrait.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/gcse_cold_war/leonid_brezhnev.mp3",
+      "durationSec": 52.52,
+      "facts": [
+        "Issued 1968 Brezhnev Doctrine",
+        "Signed SALT 1 (72) & Helsinki (75)",
+        "Ordered Dec 1979 Afghan invasion"
+      ],
+      "dontMixUp": "Do not mix up Leonid Brezhnev, who enforced the Brezhnev Doctrine and invaded Afghanistan, with Mikhail Gorbachev, who later replaced it with ‘New Thinking’ and non-intervention.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 10.18,
+          "text": "Leonid Brezhnev led the Soviet Union as General Secretary from 1964 to 1982, presiding over both peak Détente and its sudden collapse."
+        },
+        {
+          "start": 10.79,
+          "end": 18.66,
+          "text": "In 1968, he issued the Brezhnev Doctrine, claiming Moscow’s right to invade any socialist ally drifting toward capitalism."
+        },
+        {
+          "start": 19.16,
+          "end": 29.78,
+          "text": "Yet in the early 1970s he pursued practical arms stability, signing SALT One in 1972 and the Helsinki Accords in 1975 alongside Western leaders."
+        },
+        {
+          "start": 30.36,
+          "end": 44.61,
+          "text": "That fragile thaw shattered in December 1979 when Brezhnev ordered Soviet forces into Afghanistan to prop up a crumbling communist government, draining Soviet finances and credibility in a brutal ten-year quagmire."
+        },
+        {
+          "start": 45.28,
+          "end": 52.2,
+          "text": "Do not mix up rigid hardliner Brezhnev with reformer Mikhail Gorbachev, who later abandoned force across Eastern Europe."
+        }
+      ]
+    },
+    {
+      "num": 13,
+      "slug": "richard_nixon",
+      "name": "Richard Nixon",
+      "role": "President of the USA",
+      "dates": "US Pres. 1969–74",
+      "ktNum": 3,
+      "image": "/images/aqa_cold_war/ki_richard_nixon.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/gcse_cold_war/richard_nixon.mp3",
+      "durationSec": 61.4,
+      "facts": [
+        "Visited Mao’s China (Feb 1972)",
+        "Signed SALT 1 & ABM Treaty (72)",
+        "Launched pragmatic 1970s Détente"
+      ],
+      "dontMixUp": "Do not confuse Richard Nixon, the realist who launched Détente and signed SALT 1 in 1972, with Ronald Reagan, who fiercely escalated spending in the 1980s before later signing INF.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 11.33,
+          "text": "Richard Nixon served as President of the United States from 1969 to 1974, reshaping superpower rivalry through hard-headed realism."
+        },
+        {
+          "start": 11.95,
+          "end": 26.63,
+          "text": "Seeking leverage over Moscow amid the costly Vietnam War, he made a historic visit to Mao’s China in February 1972, exploiting the Sino-Soviet split to push Russia toward negotiation."
+        },
+        {
+          "start": 27.51,
+          "end": 41.12,
+          "text": "Months later in Moscow, he signed SALT One and the Anti-Ballistic Missile Treaty, launching pragmatic 1970s Détente to freeze strategic missile numbers while managing mutual distrust."
+        },
+        {
+          "start": 41.86,
+          "end": 51.3,
+          "text": "Those accords did not end ideological conflict, yet they eased nuclear peril, lowered military burdens, and paved the way for Helsinki."
+        },
+        {
+          "start": 52.15,
+          "end": 61.08,
+          "text": "Do not confuse realist Richard Nixon, launcher of early Détente, with Ronald Reagan, who opened the 1980s with massive rearmament."
+        }
+      ]
+    },
+    {
+      "num": 14,
+      "slug": "jimmy_carter",
+      "name": "Jimmy Carter",
+      "role": "President of the USA",
+      "dates": "US Pres. 1977–81",
+      "ktNum": 3,
+      "image": "/images/gcse_cold_war/jimmy_carter_portrait_1977.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/gcse_cold_war/jimmy_carter.mp3",
+      "durationSec": 55.32,
+      "facts": [
+        "Signed SALT 2 (Jun 1979)",
+        "Withdrew treaty after Kabul (Dec 79)",
+        "1980 Carter Doctrine & boycott"
+      ],
+      "dontMixUp": "Do not mix up Jimmy Carter, who withdrew SALT 2 and led the 1980 Moscow boycott, with Gerald Ford, who signed Helsinki, or Reagan, who unveiled Star Wars.",
+      "timings": [
+        {
+          "start": 0.3,
+          "end": 10.19,
+          "text": "Jimmy Carter, President of the United States from 1977 to 1981, oversaw the dramatic death of 1970s Détente."
+        },
+        {
+          "start": 10.45,
+          "end": 17.76,
+          "text": "Hoping to deepen arms control, he signed SALT Two with Leonid Brezhnev in Vienna in June 1979."
+        },
+        {
+          "start": 18.04,
+          "end": 38.02,
+          "text": "Yet six months later, when Soviet troops invaded Afghanistan, Carter slammed the brakes on cooperation: he withdrew SALT Two from the Senate, halted grain exports, announced the 1980 Carter Doctrine promising force to defend Persian Gulf oil, and led a boycott of the Moscow Olympics."
+        },
+        {
+          "start": 38.25,
+          "end": 46.49,
+          "text": "Those sharp reversals turned cooling suspicion into open hostility, setting the stage for Reagan’s Second Cold War."
+        },
+        {
+          "start": 46.92,
+          "end": 54.97,
+          "text": "Do not mix up Carter, who abandoned SALT Two after Kabul, with Ronald Reagan, who launched Star Wars in 1983."
+        }
+      ]
+    },
+    {
+      "num": 15,
+      "slug": "ronald_reagan",
+      "name": "Ronald Reagan",
+      "role": "President of the USA",
+      "dates": "US Pres. 1981–89",
+      "ktNum": 3,
+      "image": "/images/gcse_cold_war/ronald_reagan_portrait_1981.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/gcse_cold_war/ronald_reagan.mp3",
+      "durationSec": 55.31,
+      "facts": [
+        "$1tn build-up & SDI (Mar 1983)",
+        "“Evil Empire” → Red Square (88)",
+        "Signed INF Treaty (Dec 1987)"
+      ],
+      "dontMixUp": "Do not confuse Ronald Reagan, whose SDI pressure and summits helped end the arms race, with Richard Nixon, who opened early Détente over a decade earlier.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 10.37,
+          "text": "Ronald Reagan, President of the United States from 1981 to 1989, drove the Cold War from its fiercest late freeze to its sharpest thaw."
+        },
+        {
+          "start": 11.11,
+          "end": 27.23,
+          "text": "Opening with a one-trillion-dollar military build-up and unveiling the Strategic Defence Initiative, nicknamed Star Wars, in March 1983, he branded the Soviet Union an Evil Empire and pushed Moscow’s creaking economy to breaking point."
+        },
+        {
+          "start": 27.88,
+          "end": 45.53,
+          "text": "Yet once Gorbachev emerged, Reagan pivoted dramatically to personal summits in Geneva, Reykjavik, and Moscow’s Red Square in 1988, signing the landmark December 1987 Intermediate-Range Nuclear Forces Treaty eliminating an entire class of missiles."
+        },
+        {
+          "start": 45.92,
+          "end": 54.98,
+          "text": "Do not confuse Reagan’s ‘peace through strength’ turnabout with Nixon’s 1970s Détente, forged when America sought retreat from Vietnam."
+        }
+      ]
+    },
+    {
+      "num": 16,
+      "slug": "mikhail_gorbachev",
+      "name": "Mikhail Gorbachev",
+      "role": "Last Soviet Leader",
+      "dates": "1985–91",
+      "ktNum": 3,
+      "image": "/images/ks3_cold_war/cw_l6_s4_gorbachev_white_house_1987.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/gcse_cold_war/mikhail_gorbachev.mp3",
+      "durationSec": 53.05,
+      "facts": [
+        "Perestroika, Glasnost & new thinking",
+        "Signed INF (87); dropped force (88)",
+        "Resigned Christmas Day 1991"
+      ],
+      "dontMixUp": "Do not mix up Mikhail Gorbachev, who sought to reform communism and dropped the Brezhnev Doctrine, with Boris Yeltsin, who later dismantled the Soviet Union itself.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 9.4,
+          "text": "Mikhail Gorbachev served as the last leader of the Soviet Union from 1985 to 1991, triggering the astonishing end of the Cold War."
+        },
+        {
+          "start": 9.84,
+          "end": 21.45,
+          "text": "Facing severe economic stagnation, he launched perestroika restructuring, glasnost openness, and New Thinking in foreign policy to trim crippling defence costs."
+        },
+        {
+          "start": 21.95,
+          "end": 35.76,
+          "text": "He signed the 1987 Intermediate-Range Nuclear Forces Treaty with Reagan and formally abandoned the Brezhnev Doctrine in 1988, refusing to send tanks when Eastern Europeans tore down the Berlin Wall in 1989."
+        },
+        {
+          "start": 36.26,
+          "end": 47.44,
+          "text": "Though he aimed to save reformed socialism, loosened censorship unleashed national independence movements, forcing his resignation on Christmas Day 1991 as the Soviet flag fell."
+        },
+        {
+          "start": 47.81,
+          "end": 52.74,
+          "text": "Do not mix up reformer Gorbachev with rival Boris Yeltsin, who dissolved the union."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,280 @@
+{
+  "unitId": "aqa_conflict_interwar",
+  "title": "Conflict and Tension: Inter-War Years, 1918–1939",
+  "board": "AQA 8145",
+  "setLabels": ["Figures 1–8", "Figures 9–16"],
+  "figures": [
+    {
+      "num": 1,
+      "slug": "woodrow_wilson",
+      "name": "Woodrow Wilson",
+      "role": "President of the USA",
+      "dates": "Pres. 1913–1921",
+      "ktNum": 1,
+      "image": "/images/aqa_conflict_interwar/ki_woodrow_wilson.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Issued the Fourteen Points (Jan 1918): self-determination and a League of Nations",
+        "Moderated Clemenceau’s Rhineland demands and embedded the League Covenant",
+        "Defeated at home when the US Senate refused Versailles and League membership"
+      ],
+      "dontMixUp": "Do not confuse Woodrow Wilson’s idealistic Fourteen Points with Georges Clemenceau’s harsh French demand to permanently weaken Germany after invasion and 1.4 million deaths.",
+      "script": "Woodrow Wilson was President of the United States from 1913 to 1921 and chief idealist among the Big Three at Paris in 1919. His January 1918 Fourteen Points championed national self-determination, open diplomacy, disarmament, and a new League of Nations. At Versailles, he pushed back against Clemenceau's toughest Rhineland demands and wrote the League Covenant straight into the treaty. Yet America's isolationist Republican Senate refused to ratify Versailles or join the League in 1919 and 1920, robbing peacekeeping of its strongest economic power. In source utility and account answers, contrast Wilson's distant American idealism with European trauma, showing how compromise left all three allies partly dissatisfied. Do not mix him up with Georges Clemenceau, the French Premier demanding crushing long-term security against Germany."
+    },
+    {
+      "num": 2,
+      "slug": "georges_clemenceau",
+      "name": "Georges Clemenceau",
+      "role": "Prime Minister of France",
+      "dates": "PM 1917–1920",
+      "ktNum": 1,
+      "image": "/images/aqa_conflict_interwar/ki_georges_clemenceau.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Negotiated after 1.4 million French deaths and vast north-eastern war damage",
+        "Secured Alsace-Lorraine, Saar coal, a 100,000-man German army and reparations",
+        "Blocked from creating an independent Rhineland; voted out in January 1920"
+      ],
+      "dontMixUp": "Do not confuse Georges Clemenceau’s border-security hardness at Versailles with David Lloyd George’s pragmatic British aim of reviving Germany enough for trade and blocking Communism.",
+      "script": "Georges Clemenceau, nicknamed the Tiger, was Prime Minister of France from 1917 to 1920 and the toughest member of the Big Three at Versailles. Haunted by German invasions in 1870 and 1914, 1.4 million French dead, and ruined north-eastern farmland, he demanded permanent security. He won back Alsace-Lorraine, fifteen years of Saar coal, heavy reparations, a demilitarised Rhineland, and a 100,000-man limit on Germany's army. Yet Wilson and Lloyd George blocked his push to split the Rhineland completely, helping angry French voters defeat him in January 1920. For source-utility questions on fairness, explain why French contemporaries viewed harsh terms as survival rather than revenge. Do not mix him up with David Lloyd George, who quietly sought a balanced Germany strong enough for British trade."
+    },
+    {
+      "num": 3,
+      "slug": "david_lloyd_george",
+      "name": "David Lloyd George",
+      "role": "Prime Minister of Britain",
+      "dates": "PM 1916–1922",
+      "ktNum": 1,
+      "image": "/images/aqa_conflict_interwar/ki_david_lloyd_george.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Protected the Royal Navy and gained German colonies as League mandates",
+        "Balanced public anger with practical goals for European trade recovery",
+        "Warned in the March 1919 Fontainebleau Memorandum of war within twenty years"
+      ],
+      "dontMixUp": "Do not confuse David Lloyd George, Britain’s 1919 peacemaker seeking a workable Versailles compromise, with Neville Chamberlain, Britain’s 1938 Prime Minister who pursued Appeasement against Hitler.",
+      "script": "David Lloyd George was Britain's Prime Minister from 1916 to 1922, steering the middle path between Wilson and Clemenceau at Paris. Having promised grieving British voters tough terms in December 1918, he safeguarded the Royal Navy by rejecting freedom of the seas and claimed former German colonies as League mandates. Privately, however, he wanted Germany revived swiftly enough to buy British exports and act as a barrier against Soviet Communism. In his March 1919 Fontainebleau Memorandum, he warned a vengeful treaty could spark another major war within twenty years. Use him in evaluation essays to prove British doubts about Versailles existed before ink even dried. Do not mix him up with Neville Chamberlain, who led Britain into the Munich Agreement nineteen years later."
+    },
+    {
+      "num": 4,
+      "slug": "fridtjof_nansen",
+      "name": "Fridtjof Nansen",
+      "role": "League High Commissioner for Refugees",
+      "dates": "1920–1930",
+      "ktNum": 2,
+      "image": "/images/aqa_conflict_interwar/ki_fridtjof_nansen.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Repatriated over 400,000 stranded prisoners of war after 1918",
+        "Invented the Nansen Passport helping stateless refugees cross borders legally",
+        "Won the 1922 Nobel Peace Prize for practical League humanitarian rescue"
+      ],
+      "dontMixUp": "Do not confuse Fridtjof Nansen, who rescued war prisoners and refugees, with Dame Rachel Crowdy, who led the League Secretariat’s campaigns against human trafficking and illegal narcotics.",
+      "script": "Fridtjof Nansen was a Norwegian explorer who served as the League of Nations' High Commissioner for Refugees throughout the 1920s. Facing catastrophic displacement after the First World War, he organised the return home of more than four hundred thousand stranded prisoners of war from Russia and central Europe. Even more creatively, he invented the Nansen Passport, giving hundreds of thousands of stateless refugees legal papers to travel, work, and rebuild their lives. That practical triumph won him the 1922 Nobel Peace Prize. In balanced judgement essays evaluating whether the League failed completely, Nansen offers essential evidence of genuine humanitarian success alongside political failures. Do not mix him up with Dame Rachel Crowdy, who tackled human trafficking and opium inside the League Secretariat."
+    },
+    {
+      "num": 5,
+      "slug": "rachel_crowdy",
+      "name": "Dame Rachel Crowdy",
+      "role": "Head, League Social Questions Section",
+      "dates": "1919–1931",
+      "ktNum": 2,
+      "image": "/images/aqa_conflict_interwar/ki_rachel_crowdy.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Only woman to head a League of Nations Secretariat section in Geneva",
+        "Worked with forty governments to curb human trafficking and illegal opium",
+        "Built international public-health and welfare models later used by the UN"
+      ],
+      "dontMixUp": "Do not confuse Dame Rachel Crowdy, who ran successful 1920s League social commissions, with Lord Victor Lytton, who chaired the League’s slow political inquiry into Japan’s 1931 invasion of Manchuria.",
+      "script": "Dame Rachel Crowdy headed the Social Questions and Opium Section of the League of Nations Secretariat from 1919 to 1931. As the sole woman leading a Geneva Secretariat department, she coordinated cross-border investigations with forty governments to fight human trafficking in women and children and restrict dangerous illegal narcotics. Her careful administrative work laid lasting international health and welfare rules later inherited directly by the United Nations. When answering statement-evaluation questions on the League's record, cite Crowdy beside Nansen to show how specialist commissions saved lives even when great powers blocked collective security. Do not mix her up with Lord Victor Lytton, who chaired the political commission investigating Japan's invasion of Manchuria in 1932."
+    },
+    {
+      "num": 6,
+      "slug": "gustav_stresemann",
+      "name": "Gustav Stresemann",
+      "role": "Weimar German Foreign Minister",
+      "dates": "1923–1929",
+      "ktNum": 2,
+      "image": "/images/aqa_conflict_interwar/ki_gustav_stresemann.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Negotiated the Dawes Plan (1924) and Young Plan (1929) cutting reparations",
+        "Signed the 1925 Locarno Treaties accepting western borders and joined the League (1926)",
+        "Shared the 1926 Nobel Peace Prize yet left eastern borders unguaranteed"
+      ],
+      "dontMixUp": "Do not confuse Gustav Stresemann, the cooperative Weimar Foreign Minister of the 1920s, with Aristide Briand, his French counterpart at Locarno and co-author of the Kellogg-Briand Pact.",
+      "script": "Gustav Stresemann served as Weimar Germany's Foreign Minister from 1923 until his death in October 1929, anchoring the hopeful years of inter-war diplomacy. He negotiated the 1924 Dawes Plan and 1929 Young Plan, easing reparations pressure and rebuilding German confidence. By signing the 1925 Locarno Treaties, he voluntarily accepted Germany's western borders with France and Belgium, unlocking League of Nations membership and a Council seat in 1926. Sharing the Nobel Peace Prize with Aristide Briand, he fostered the Spirit of Locarno, though he quietly refused to guarantee Poland's eastern borders. In essays asking why 1920s peace proved fragile, show how Locarno bypassed Geneva and vanished swiftly after 1929. Do not mix him up with Aristide Briand, France's Foreign Minister across the negotiating table."
+    },
+    {
+      "num": 7,
+      "slug": "aristide_briand",
+      "name": "Aristide Briand",
+      "role": "French Foreign Minister",
+      "dates": "1925–1932",
+      "ktNum": 2,
+      "image": "/images/aqa_conflict_interwar/ki_aristide_briand.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Helped steer the League Council to halt the 1925 Bulgaria border crisis swiftly",
+        "Partnered with Stresemann on the 1925 Locarno Treaties reconciling old rivals",
+        "Co-authored the 1928 Kellogg-Briand Pact signed by sixty-five nations"
+      ],
+      "dontMixUp": "Do not confuse Aristide Briand, who pursued 1920s reconciliation with Weimar Germany, with Georges Clemenceau, the tougher 1919 French Premier who imposed Versailles.",
+      "script": "Aristide Briand was France's Foreign Minister across much of the late 1920s and a driving force behind the era's peace diplomacy. In October 1925, he helped the League Council halt Greece's invasion of Bulgaria within days, scoring one of Geneva's clearest political successes. Partnering with Gustav Stresemann at Locarno that same year, he replaced Ruhr hostility with Franco-German reconciliation. In 1928, he co-authored the Kellogg-Briand Pact, persuading sixty-five nations to promise never to use war as foreign policy. In write-an-account answers explaining the League's mixed 1920s record, note that Locarno and Kellogg-Briand worked outside Geneva and carried zero military enforcement teeth. Do not mix him up with Georges Clemenceau, France's far tougher peacemaker at Versailles in 1919."
+    },
+    {
+      "num": 8,
+      "slug": "lord_victor_lytton",
+      "name": "Lord Victor Lytton",
+      "role": "Chair, League Manchurian Commission",
+      "dates": "1931–1932",
+      "ktNum": 2,
+      "image": "/images/aqa_conflict_interwar/ki_lord_lytton.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Led the five-nation League fact-finding mission to Manchuria after Mukden (1931)",
+        "Reported in October 1932 that Japan’s invasion and puppet Manchukuo were illegal",
+        "Backed 42–1 by the Assembly, yet delayed a year with zero effective sanctions"
+      ],
+      "dontMixUp": "Do not confuse Lord Victor Lytton’s slow 1932 Manchuria inquiry with Emperor Haile Selassie’s dramatic 1936 Geneva speech protesting Italy’s invasion of Abyssinia.",
+      "script": "Lord Victor Lytton chaired the League of Nations commission sent to investigate Japan's invasion of Manchuria after the September 1931 Mukden Incident. Travelling slowly by sea across Asia, his five-nation team finally delivered the Lytton Report in October 1932. Honestly and plainly, it ruled that Japan had seized Chinese land illegally and that the puppet state of Manchukuo lacked genuine local support. The League Assembly endorsed his verdict forty-two to one, yet imposed zero meaningful sanctions, and Japan simply walked out in March 1933. In account answers tracing how Manchuria wrecked collective security, show that the twelve-month delay let aggression become irreversible. Do not mix up Lytton's Manchurian inquiry with Emperor Haile Selassie's direct appeal over Abyssinia three years later."
+    },
+    {
+      "num": 9,
+      "slug": "haile_selassie",
+      "name": "Emperor Haile Selassie I",
+      "role": "Emperor of Abyssinia (Ethiopia)",
+      "dates": "1930–1941",
+      "ktNum": 2,
+      "image": "/images/aqa_conflict_interwar/ki_haile_selassie.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Resisted Mussolini’s mechanised 1935 invasion and illegal mustard gas attacks",
+        "Addressed the League Assembly personally in Geneva on 30 June 1936",
+        "Warned fifty-two nations: ‘It is us today. It will be you tomorrow.’"
+      ],
+      "dontMixUp": "Do not confuse Emperor Haile Selassie, the African leader betrayed by the League in 1935–36, with Edvard Beneš, the Czechoslovak president shut out of the 1938 Munich Conference.",
+      "script": "Emperor Haile Selassie the First ruled Abyssinia, modern Ethiopia, and stood as the defining moral witness to the League's collapse in 1935 to 1936. When Mussolini's mechanised army invaded using illegal mustard gas, Abyssinia appealed directly to Geneva for collective security. Yet Britain and France kept the Suez Canal open, avoided an oil ban, and drafted the secret Hoare-Laval Pact carving up his country. Speaking before the League Assembly on 30 June 1936, Haile Selassie delivered his haunting warning: It is us today; it will be you tomorrow. For source utility questions on Abyssinia, pair his address with European colonial self-interest to expose why collective security died. Do not mix him up with Edvard Beneš, sacrificed later at Munich."
+    },
+    {
+      "num": 10,
+      "slug": "benito_mussolini",
+      "name": "Benito Mussolini",
+      "role": "Fascist Dictator of Italy",
+      "dates": "1922–1943",
+      "ktNum": 2,
+      "image": "/images/aqa_conflict_interwar/ki_benito_mussolini.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Exposed Geneva’s weakness in Corfu (1923); blocked Hitler over Austria in 1934",
+        "Invaded Abyssinia (1935), breaking angrily with Britain and France",
+        "Forged the Rome-Berlin Axis (1936), fought in Spain and brokered Munich (1938)"
+      ],
+      "dontMixUp": "Do not confuse Benito Mussolini’s shifting path from anti-Hitler protector of Austria (1934) to Axis partner (1936) with Adolf Hitler’s continuous, relentless drive to dismantle Versailles.",
+      "script": "Benito Mussolini ruled Fascist Italy from 1922 and played a decisive pivot role in ending European peace between 1923 and 1939. Early on, he bypassed the League during the 1923 Corfu Crisis, yet he moved troops to block Hitler during the July 1934 Dollfuss Affair in Austria. Everything shifted in October 1935 when Mussolini invaded Abyssinia. Weak, insulting League sanctions pushed him away from Britain and France straight into Hitler's arms. Together they intervened in the Spanish Civil War, signed the 1936 Rome-Berlin Axis, cleared the way for Anschluss, and staged the 1938 Munich Conference. In essays explaining why Abyssinia mattered more than Manchuria, track Mussolini's switch from rival to ally. Do not mix up his opportunistic diplomacy with Hitler's fixed long-term ideology."
+    },
+    {
+      "num": 11,
+      "slug": "adolf_hitler",
+      "name": "Adolf Hitler",
+      "role": "Chancellor & Führer of Germany",
+      "dates": "1933–1945",
+      "ktNum": 3,
+      "image": "/images/aqa_conflict_interwar/ki_adolf_hitler.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Set goals in Mein Kampf (1925): undo Versailles, Lebensraum, crush Communism",
+        "Quit Disarmament (1933), remilitarised the Rhineland (1936) and took Austria (1938)",
+        "Exploited Munich (1938), seized Prague (Mar 1939) and invaded Poland (Sep 1939)"
+      ],
+      "dontMixUp": "Do not confuse Adolf Hitler’s aggressive foreign-policy expansion with Joseph Stalin’s 1939 Nazi-Soviet Pact motive of buying defensive time after Munich snubbed Moscow.",
+      "script": "Adolf Hitler ruled Nazi Germany from January 1933, making him the central driving force behind the outbreak of the Second World War in September 1939. His aims had stood openly in Mein Kampf since 1925: shatter Versailles, unite German-speakers, conquer eastern Lebensraum, and destroy Communism. Step by step, he quit the Disarmament Conference in 1933, expanded the army in 1935, marched into the Rhineland in 1936, and forced Anschluss with Austria in 1938. Breaking his Munich promise by seizing Prague in March 1939 ended Appeasement, and August's Nazi-Soviet Pact cleared his invasion of Poland. In sixteen-mark essays blaming the war, weigh Hitler's calculated gambles against Allied inaction and Depression chaos. Do not mix up his expansionist goals with Stalin's defensive cynicism in August 1939."
+    },
+    {
+      "num": 12,
+      "slug": "kurt_schuschnigg",
+      "name": "Kurt Schuschnigg",
+      "role": "Chancellor of Austria",
+      "dates": "1934–1938",
+      "ktNum": 3,
+      "image": "/images/aqa_conflict_interwar/ki_kurt_schuschnigg.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Defended Austrian independence after Dollfuss’s murder without Italian backing",
+        "Called a free national plebiscite on 9 March 1938 after Berchtesgaden bullying",
+        "Forced to resign under invasion threat on 11 March; jailed in camps until 1945"
+      ],
+      "dontMixUp": "Do not confuse Kurt Schuschnigg, the Austrian Chancellor crushed by Anschluss in March 1938, with Edvard Beneš, the Czechoslovak President betrayed at Munich six months later.",
+      "script": "Kurt Schuschnigg served as Chancellor of Austria from 1934 until March 1938, struggling to guard Austrian independence after Mussolini abandoned him for Hitler. Summoned to Berchtesgaden in February 1938, he endured ferocious bullying from Hitler demanding Austrian Nazis enter his cabinet. Fighting back, Schuschnigg boldly called a free national plebiscite on 9 March, asking citizens directly whether they wanted a free Austria. Panicked, Hitler threatened immediate invasion, forcing Schuschnigg to resign on 11 March and throwing him into concentration camps until 1945. In source evaluation questions on Anschluss, contrast Schuschnigg's farewell broadcast, We yield to force, against Hitler's rigged 99.7 per cent April ballot. Do not mix him up with Edvard Beneš, President of Czechoslovakia during the Sudeten Crisis."
+    },
+    {
+      "num": 13,
+      "slug": "edvard_benes",
+      "name": "Edvard Beneš",
+      "role": "President of Czechoslovakia",
+      "dates": "1935–1938",
+      "ktNum": 3,
+      "image": "/images/aqa_conflict_interwar/ki_edvard_benes.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Led central Europe’s sole democracy with 35 divisions, forts and Škoda works",
+        "Offered fair Sudeten autonomy in 1938, blocked on Hitler’s secret instructions",
+        "Excluded from Munich (Sep 1938) and forced to surrender border defences"
+      ],
+      "dontMixUp": "Do not confuse Edvard Beneš, who led democratic Czechoslovakia and was locked out of Munich, with Kurt Schuschnigg, the Austrian Chancellor overthrown earlier in March 1938.",
+      "script": "Edvard Beneš was President of Czechoslovakia from 1935 to 1938, leading central Europe's last surviving parliamentary democracy. Backed by modern border fortresses, thirty-five trained divisions, and the mighty Škoda armaments works, he offered generous autonomy to Sudeten Germans during 1938. Yet Konrad Henlein rejected every concession on Hitler's secret orders to keep the crisis boiling. In September 1938, Britain, France, Italy, and Germany locked Czechoslovakia completely outside the Munich Conference, leaving Beneš to cede the Sudetenland or face Germany alone. In account questions connecting Munich to war, trace how losing those mountain forts left Prague defenceless by March 1939 and alienated Stalin permanently. Do not mix him up with Kurt Schuschnigg, Austria's Chancellor forced out six months earlier."
+    },
+    {
+      "num": 14,
+      "slug": "neville_chamberlain",
+      "name": "Neville Chamberlain",
+      "role": "British Prime Minister",
+      "dates": "PM 1937–1940",
+      "ktNum": 3,
+      "image": "/images/aqa_conflict_interwar/ki_neville_chamberlain.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Used Appeasement to avoid war and buy twelve months for RAF fighters and radar",
+        "Signed the September 1938 Munich Agreement, proclaiming ‘peace for our time’",
+        "Ended Appeasement after Prague (Mar 1939) and declared war on 3 September 1939"
+      ],
+      "dontMixUp": "Do not confuse Neville Chamberlain’s 1938 policy of Appeasement, aimed at avoiding war while rearming, with Winston Churchill’s relentless parliamentary warnings to confront Hitler firmly.",
+      "script": "Neville Chamberlain served as British Prime Minister from 1937 to 1940 and remains synonymous with the policy of Appeasement. Hoping to avoid First World War slaughter and aerial bombing like Guernica, while buying twelve crucial months for RAF fighters and radar, he flew three times to Germany in September 1938. Signing the Munich Agreement over Czechoslovakia, he waved the Anglo-German declaration proclaiming peace for our time. When Hitler broke that pledge by occupying Prague in March 1939, Chamberlain abandoned Appeasement, issued the Polish Guarantee, and declared war on 3 September. In judgement essays, evaluate his real 1938 constraints fairly instead of mocking him blindly. Do not mix up his buy-time diplomacy with Winston Churchill's fierce warnings against trusting Hitler."
+    },
+    {
+      "num": 15,
+      "slug": "winston_churchill",
+      "name": "Winston Churchill",
+      "role": "Conservative MP & Anti-Appeaser",
+      "dates": "1933–1939",
+      "ktNum": 3,
+      "image": "/images/aqa_conflict_interwar/ki_winston_churchill.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Warned Parliament throughout the 1930s against rapid Nazi rearmament",
+        "Condemned Munich (Oct 1938) as ‘a total and unmitigated defeat’",
+        "Vindicated by Prague (Mar 1939) and recalled to the War Cabinet on 3 September"
+      ],
+      "dontMixUp": "Do not confuse Winston Churchill’s out-of-office role as a backbench critic in 1938 with his later wartime role as Prime Minister, which began only in May 1940.",
+      "script": "Winston Churchill spent the 1930s outside cabinet as a Conservative MP warning relentlessly about the danger of Nazi Germany. Throughout his wilderness years, he pressed Parliament to speed up British rearmament, especially aircraft production, and opposed giving away strategic allies. On 5 October 1938, days after crowds cheered Neville Chamberlain home, Churchill blasted the Munich Agreement in the Commons as a total and unmitigated defeat, warning it was only the beginning of the reckoning. When Hitler seized Prague in March 1939, events vindicated him, and he returned to the War Cabinet on 3 September. In source utility pairings, use Churchill beside Chamberlain to prove Appeasement's dangers were clearly foreseen at the time. Do not mix up his 1938 critic role with his later premiership."
+    },
+    {
+      "num": 16,
+      "slug": "joseph_stalin",
+      "name": "Joseph Stalin",
+      "role": "Dictator of the Soviet Union",
+      "dates": "1924–1953",
+      "ktNum": 3,
+      "image": "/images/aqa_conflict_interwar/ki_joseph_stalin.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Joined the League (1934) initially seeking collective security against Hitler",
+        "Alienated by exclusion from Munich (1938) and slow 1939 Moscow talks",
+        "Signed the 23 August 1939 Nazi-Soviet Pact partitioning Poland in secret"
+      ],
+      "dontMixUp": "Do not confuse Joseph Stalin’s motives in signing the 1939 Nazi-Soviet Pact (buying time for a purged Red Army and seizing buffer territory) with Adolf Hitler’s plan to attack Poland without a two-front war.",
+      "script": "Joseph Stalin ruled the Soviet Union throughout the inter-war crisis and held the decisive final card of August 1939. Initially fearing Nazi aggression, he led Moscow into the League of Nations in 1934 to pursue collective security. Yet Britain and France excluded him from the September 1938 Munich Conference and sent low-ranking officials to slow Moscow talks in summer 1939. On 23 August, Stalin stunned Europe by signing the Nazi-Soviet Pact with his ideological enemy Hitler, buying time to rebuild his purged Red Army while secretly dividing Poland. In write-an-account essays on why war broke out, show how this pact destroyed Hitler's fear of a two-front war. Do not mix up Stalin's defensive-plus-opportunist motives with Hitler's immediate aim to invade Poland."
+    }
+  ]
+}

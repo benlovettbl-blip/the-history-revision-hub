@@ -6083,12 +6083,16 @@
                 "label": "Source B",
                 "image": "/images/usa/kt1/usa_l03_rosa_parks_police_report_1955_nara.jpg",
                 "provenance": "Montgomery Police Department incident report recording the arrest of Rosa Parks, 1 December 1955 (Warrant #14254).",
-                "text": "Official police arrest form signed by Officers F.B. Day and D.W. Mixon recording that Rosa Parks refused to move back on a Montgomery bus and was charged under Chapter 6, Section 11 of the Montgomery City Code."
+                "text": "Official police arrest form signed by Officers F.B. Day and D.W. Mixon recording that Rosa Parks refused to move back on a Montgomery bus and was charged under Chapter 6, Section 11 of the Montgomery City Code.",
+                "studio_audio": "/audio/sources/usa/lesson_1_3_exam_src_1_2b502d.mp3",
+                "studio_voice_label": "US Archive Voice"
               },
               {
                 "label": "Source C",
                 "provenance": "Oral history account by Reverend B.J. Simms on directing the Montgomery volunteer carpool fleet, recorded in 1972.",
-                "text": "We had over three hundred cars running every morning from five o'clock until nine, and from four in the afternoon until eight at night. We established forty-eight dispatch stations all over Montgomery. The white police commissioner tried to break the car pools by arresting our drivers for carrying more passengers than insurance allowed, and insurance companies cancelled policies on church vehicles. But we kept rollin'."
+                "text": "We had over three hundred cars running every morning from five o'clock until nine, and from four in the afternoon until eight at night. We established forty-eight dispatch stations all over Montgomery. The white police commissioner tried to break the car pools by arresting our drivers for carrying more passengers than insurance allowed, and insurance companies cancelled policies on church vehicles. But we kept rollin'.",
+                "studio_audio": "/audio/sources/usa/lesson_1_3_exam_src_2_45a0dc.mp3",
+                "studio_voice_label": "US Primary Source"
               }
             ],
             "model": "<p>Source B is very useful for showing the official legal spark of the Montgomery Bus Boycott on 1 December 1955. The typed police report records that bus driver J.F. Blake signed Warrant #14254 and that Rosa Parks was charged under Chapter 6, Section 11 of the city code for refusing to leave the white section. From my own knowledge, Parks was already secretary of the local NAACP, and her arrest gave organisers the legal test case that eventually reached the Supreme Court in Browder v. Gayle in 1956. Because it is a routine police form completed at 7:00 pm on the evening of the arrest, it is highly reliable on the date, place, and law used, though its brief bureaucratic format ignores the decades of Black frustration behind Parks’ stand.</p><p>Source C is also highly useful because it explains how the boycott stayed organised for 381 days despite white hostility. Reverend B.J. Simms recalls running over three hundred volunteer cars across forty-eight dispatch stations during morning and evening rush hours, while police harassed drivers and insurers cancelled policies. Context confirms that private donations, Black church collections, and carpools stopped thousands of workers from returning to the buses, cutting bus revenue sharply. However, as an oral history recorded sixteen years later in 1972 by a key organiser, Simms may slightly polish the smooth efficiency of the system and say less about ordinary walkers.</p>",
@@ -13998,12 +14002,16 @@
                 "label": "Source B",
                 "image": "/units/usa/assets/sources/malcolm-x-newspaper.jpg",
                 "provenance": "Press photograph of Malcolm X holding the newspaper Muhammad Speaks with the headline “OUR FREEDOM CAN’T WAIT!”, c.1963–64.",
-                "text": "Malcolm X stands behind microphones raising a front page reading “OUR FREEDOM CAN’T WAIT!” above a report criticising slow progress."
+                "text": "Malcolm X stands behind microphones raising a front page reading “OUR FREEDOM CAN’T WAIT!” above a report criticising slow progress.",
+                "studio_audio": "/audio/sources/usa/lesson_2_3_exam_src_1_f65165.mp3",
+                "studio_voice_label": "US Primary Source"
               },
               {
                 "label": "Source C",
                 "provenance": "Excerpt from the Black Panther Party for Self-Defense Ten-Point Programme, published 15 October 1966.",
-                "text": "1. We want freedom. We want power to determine the destiny of our Black Community. 2. We want full employment for our people. 3. We want an end to the robbery by the white man of our Black Community. 4. We want decent housing, fit for the shelter of human beings. 7. We want an immediate end to POLICE BRUTALITY and MURDER of Black people. 8. We want freedom for all Black men held in federal, state, county and city prisons and jails. 10. We want land, bread, housing, education, clothing, justice and peace."
+                "text": "1. We want freedom. We want power to determine the destiny of our Black Community. 2. We want full employment for our people. 3. We want an end to the robbery by the white man of our Black Community. 4. We want decent housing, fit for the shelter of human beings. 7. We want an immediate end to POLICE BRUTALITY and MURDER of Black people. 8. We want freedom for all Black men held in federal, state, county and city prisons and jails. 10. We want land, bread, housing, education, clothing, justice and peace.",
+                "studio_audio": "/audio/sources/usa/lesson_2_3_exam_src_2_7ed5b3.mp3",
+                "studio_voice_label": "US Primary Source"
               }
             ],
             "model": "<p>Source B is very useful for showing how Malcolm X challenged patient non-violent campaigning and pushed urgent Black self-assertion. Holding up the newspaper headline “OUR FREEDOM CAN’T WAIT!” in front of microphones shows him rejecting the slow pace of integration and speaking directly to Black audiences through independent media. From my own knowledge, Malcolm X built the Nation of Islam’s newspaper circulation into the hundreds of thousands, attracting young northern residents frustrated by poor housing and unemployment. Because this photograph captures a staged public press appearance, it highlights his sharp media message rather than the later split between Malcolm X and Elijah Muhammad in 1964.</p><p>Source C is equally useful because it records the exact economic, housing, and policing demands of the newly founded Black Panther Party in October 1966. Points 1, 2, 4, and 7 call for full employment, decent housing, community control, and an immediate end to police brutality. Context confirms that Huey Newton and Bobby Seale formed the Panthers in Oakland to patrol police arrests and later launched survival programmes such as free breakfasts for children. Because the Ten-Point Programme was written to recruit members and justify their agenda, it presents noble ideals boldly while saying little about the armed confrontations that soon drew fierce FBI repression.</p>",
@@ -16431,24 +16439,32 @@
               {
                 "label": "Interpretation 1",
                 "provenance": "From a legal and political history of US civil rights legislation, 1964–75.",
-                "text": "Between 1964 and 1975, civil rights achieved a historic legal breakthrough. The Civil Rights Act (1964), Voting Rights Act (1965), and Fair Housing Act (1968) dismantled legal segregation, doubled Black voter registration across the Deep South, and opened federal courts and elected offices to thousands of African American citizens."
+                "text": "Between 1964 and 1975, civil rights achieved a historic legal breakthrough. The Civil Rights Act (1964), Voting Rights Act (1965), and Fair Housing Act (1968) dismantled legal segregation, doubled Black voter registration across the Deep South, and opened federal courts and elected offices to thousands of African American citizens.",
+                "studio_audio": "/audio/sources/usa/lesson_2_4_exam_interp_1_4a865a.mp3",
+                "studio_voice_label": "British Historian · Interp 1"
               },
               {
                 "label": "Interpretation 2",
                 "provenance": "From a social history of northern urban poverty and inequality by 1975.",
-                "text": "Despite new laws passed in Washington, everyday inequality remained entrenched for millions of Black Americans in 1975. De facto housing segregation, underfunded city schools, rising unemployment, and tense policing continued to restrict real economic freedom far beyond the formal end of southern Jim Crow signs."
+                "text": "Despite new laws passed in Washington, everyday inequality remained entrenched for millions of Black Americans in 1975. De facto housing segregation, underfunded city schools, rising unemployment, and tense policing continued to restrict real economic freedom far beyond the formal end of southern Jim Crow signs.",
+                "studio_audio": "/audio/sources/usa/lesson_2_4_exam_interp_2_cdeb26.mp3",
+                "studio_voice_label": "British Historian · Interp 2"
               }
             ],
             "sources": [
               {
                 "label": "Source B",
                 "provenance": "Excerpt from the Civil Rights Act of 1968 (Fair Housing Act), signed 11 April 1968.",
-                "text": "Section 804: It shall be unlawful to refuse to sell or rent a dwelling to any person because of race, colour, religion, or national origin."
+                "text": "Section 804: It shall be unlawful to refuse to sell or rent a dwelling to any person because of race, colour, religion, or national origin.",
+                "studio_audio": "/audio/sources/usa/lesson_2_4_exam_src_1_7c92f1.mp3",
+                "studio_voice_label": "US Primary Source"
               },
               {
                 "label": "Source C",
                 "provenance": "Statement by Watts community organiser Tommy Jacquette, August 1965.",
-                "text": "We didn’t burn our own community; we burned the property of white slumlords and merchants who bled our people dry for generations. People felt trapped without fair jobs or decent housing."
+                "text": "We didn’t burn our own community; we burned the property of white slumlords and merchants who bled our people dry for generations. People felt trapped without fair jobs or decent housing.",
+                "studio_audio": "/audio/sources/usa/lesson_2_4_exam_src_2_f57ac3.mp3",
+                "studio_voice_label": "US Primary Source"
               }
             ],
             "model": "<p>The interpretations differ because the historians gave greater weight to different types of primary evidence when judging progress by 1975. Interpretation 1 focuses on official federal legislation such as Source B (the 1968 Fair Housing Act), which outlawed racial discrimination in renting and selling homes and confirms real legal progress. In contrast, Interpretation 2 relies on grassroots urban testimony such as Source C, showing ongoing frustration over poor housing, limited jobs, and everyday hardship that paper laws failed to solve quickly.</p>",
@@ -22594,12 +22610,16 @@
                 "label": "Source B",
                 "image": "/units/usa/assets/sources/cu-chi-tunnel-rats-1967.jpg",
                 "provenance": "US Army photograph of “Tunnel Rats” preparing demolition charges at a Vietcong tunnel entrance near Cu Chi, 1967.",
-                "text": "Two US soldiers crouch beside a narrow hole in the earth lowering demolition packs to a soldier emerging from an underground Vietcong tunnel."
+                "text": "Two US soldiers crouch beside a narrow hole in the earth lowering demolition packs to a soldier emerging from an underground Vietcong tunnel.",
+                "studio_audio": "/audio/sources/usa/lesson_3_3_exam_src_1_86df26.mp3",
+                "studio_voice_label": "US Primary Source"
               },
               {
                 "label": "Source C",
                 "provenance": "Excerpt from US Military Assistance Command Vietnam (MACV) Field Manual FM 5-31, 1967.",
-                "text": "From MACV Field Manual (FM 5-31): The Viet Cong employ simple, highly lethal booby traps constructed from local bamboo, barbed wire, and unexploded American ordnance. The punji stake pit consists of sharpened bamboo sticks hardened over fire and smeared with human or animal excrement to cause rapid gangrenous infection. These are concealed under thin layers of leaves along jungle tracks, designed not only to inflict casualties but to shatter the patrol's psychological morale."
+                "text": "From MACV Field Manual (FM 5-31): The Viet Cong employ simple, highly lethal booby traps constructed from local bamboo, barbed wire, and unexploded American ordnance. The punji stake pit consists of sharpened bamboo sticks hardened over fire and smeared with human or animal excrement to cause rapid gangrenous infection. These are concealed under thin layers of leaves along jungle tracks, designed not only to inflict casualties but to shatter the patrol's psychological morale.",
+                "studio_audio": "/audio/sources/usa/lesson_3_3_exam_src_2_4c733f.mp3",
+                "studio_voice_label": "US Primary Source"
               }
             ],
             "model": "<p>Source B is very useful for showing the dangerous, close-quarters challenge that Vietcong tunnels posed to American soldiers in 1967. The photograph reveals how cramped the shaft was, forcing one soldier underground with demolition packs while comrades crouched beside the narrow opening above, ready to pull him back out. From my own knowledge, the Cu Chi tunnel network stretched over 200 kilometres beneath South Vietnam with hidden living quarters, storage rooms, and kitchens, shielding guerrilla fighters from heavy American bombing and air strikes. As an official US Army photograph, it reliably illustrates the equipment and daily physical risk involved, though it naturally spotlights American soldiers’ courage rather than the civilian villages destroyed around the tunnel zone.</p><p>Source C is equally useful because an official 1967 training manual shows how cheaply and effectively the Vietcong fought a high-tech army. It describes bamboo punji stakes sharpened and coated with waste to cause lethal infections along hidden jungle trails. Context confirms that booby traps and mines caused roughly eleven per cent of American combat deaths and wore down troop morale during long search-and-destroy patrols across unfamiliar terrain. Because MACV wrote FM 5-31 specifically to train incoming soldiers to stay alert, its tone focuses strictly on enemy dangers and leaves out American tactics such as napalm, Agent Orange, and artillery sweeps.</p>",

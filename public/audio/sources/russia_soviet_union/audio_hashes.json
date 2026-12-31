@@ -462,6 +462,188 @@
       "voiceKey": "male_historian",
       "badge": "NKVD Secret Order Deporting Sovi…",
       "updatedAt": "2026-12-05T19:05:43.012Z"
+    },
+    "lesson_1_3_exam_src_1_78ec58": {
+      "hash": "4e9b715d22db5b44",
+      "bytes": 69453,
+      "voiceKey": "male_historian",
+      "badge": "Primary Source Reading",
+      "updatedAt": "2026-12-31T15:02:57.671Z"
+    },
+    "lesson_1_4_exam_interp_1_25ec50": {
+      "hash": "c65d91199ff21056",
+      "bytes": 149517,
+      "voiceKey": "male_historian",
+      "badge": "British Historian · Interp 1",
+      "updatedAt": "2026-12-31T15:02:58.033Z"
+    },
+    "lesson_1_4_exam_interp_3_2a59dc": {
+      "hash": "1bd95c5235b05256",
+      "bytes": 111789,
+      "voiceKey": "male_historian",
+      "badge": "British Historian · Interp 1",
+      "updatedAt": "2026-12-31T15:02:58.337Z"
+    },
+    "lesson_2_3_exam_src_1_5a8d58": {
+      "hash": "c1049ec18d797a43",
+      "bytes": 51981,
+      "voiceKey": "male_historian",
+      "badge": "Primary Source Reading",
+      "updatedAt": "2026-12-31T15:02:58.563Z"
+    },
+    "lesson_2_4_exam_interp_1_efb8ec": {
+      "hash": "3e5851c13a119b56",
+      "bytes": 151725,
+      "voiceKey": "male_historian",
+      "badge": "British Historian · Interp 1",
+      "updatedAt": "2026-12-31T15:02:58.965Z"
+    },
+    "lesson_2_4_exam_interp_3_263579": {
+      "hash": "cac035c5fb9f8154",
+      "bytes": 104397,
+      "voiceKey": "male_historian",
+      "badge": "British Historian · Interp 1",
+      "updatedAt": "2026-12-31T15:02:59.276Z"
+    },
+    "lesson_1_3_exam_src_2_d7144d": {
+      "hash": "6205c79df00db5f2",
+      "bytes": 125997,
+      "voiceKey": "female_historian",
+      "badge": "Primary Source Reading",
+      "updatedAt": "2026-12-31T15:03:05.058Z"
+    },
+    "lesson_1_4_exam_interp_2_76e8de": {
+      "hash": "2ed6290011ae083f",
+      "bytes": 139917,
+      "voiceKey": "female_historian",
+      "badge": "British Historian · Interp 2",
+      "updatedAt": "2026-12-31T15:03:05.503Z"
+    },
+    "lesson_1_4_exam_interp_4_d7692c": {
+      "hash": "cb456e9a2dd6c158",
+      "bytes": 86349,
+      "voiceKey": "female_historian",
+      "badge": "British Historian · Interp 2",
+      "updatedAt": "2026-12-31T15:04:49.189Z"
+    },
+    "lesson_2_3_exam_src_2_d80d1a": {
+      "hash": "7a0d792dfaeb53b8",
+      "bytes": 82029,
+      "voiceKey": "female_historian",
+      "badge": "Primary Source Reading",
+      "updatedAt": "2026-12-31T15:04:49.406Z"
+    },
+    "lesson_2_4_exam_interp_2_536d14": {
+      "hash": "18374647a8a02b8a",
+      "bytes": 137037,
+      "voiceKey": "female_historian",
+      "badge": "British Historian · Interp 2",
+      "updatedAt": "2026-12-31T15:04:49.718Z"
+    },
+    "lesson_2_4_exam_interp_4_2d7607": {
+      "hash": "c7514fda6dd95cab",
+      "bytes": 94701,
+      "voiceKey": "female_historian",
+      "badge": "British Historian · Interp 2",
+      "updatedAt": "2026-12-31T15:04:50.080Z"
+    },
+    "lesson_2_4_exam_src_2_733051": {
+      "hash": "6ff539135a7f218d",
+      "bytes": 65421,
+      "voiceKey": "female_historian",
+      "badge": "Primary Source Reading",
+      "updatedAt": "2026-12-31T15:04:50.319Z"
+    },
+    "lesson_3_3_exam_src_2_c2f30e": {
+      "hash": "e4f3ebbcfc4a06af",
+      "bytes": 95853,
+      "voiceKey": "female_historian",
+      "badge": "Primary Source Reading",
+      "updatedAt": "2026-12-31T15:04:50.572Z"
+    },
+    "lesson_3_4_exam_interp_2_1dadd4": {
+      "hash": "956a9f5321645dbd",
+      "bytes": 142509,
+      "voiceKey": "female_historian",
+      "badge": "British Historian · Interp 2",
+      "updatedAt": "2026-12-31T15:04:50.866Z"
+    },
+    "lesson_3_4_exam_interp_4_fbe031": {
+      "hash": "bc63c273f54b2d66",
+      "bytes": 104685,
+      "voiceKey": "female_historian",
+      "badge": "British Historian · Interp 2",
+      "updatedAt": "2026-12-31T15:04:51.119Z"
+    },
+    "lesson_4_3_exam_src_2_09aa84": {
+      "hash": "8241377c63e33901",
+      "bytes": 73005,
+      "voiceKey": "female_historian",
+      "badge": "Primary Source Reading",
+      "updatedAt": "2026-12-31T15:04:51.331Z"
+    },
+    "lesson_4_4_exam_interp_2_fa13ed": {
+      "hash": "e0965007d746368f",
+      "bytes": 130509,
+      "voiceKey": "female_historian",
+      "badge": "British Historian · Interp 2",
+      "updatedAt": "2026-12-31T15:04:51.605Z"
+    },
+    "lesson_4_4_exam_interp_4_0f3634": {
+      "hash": "5b18d2a967e7f282",
+      "bytes": 97293,
+      "voiceKey": "female_historian",
+      "badge": "British Historian · Interp 2",
+      "updatedAt": "2026-12-31T15:04:51.845Z"
+    },
+    "lesson_2_4_exam_src_1_41f0a6": {
+      "hash": "c19a58ddf1197016",
+      "bytes": 81837,
+      "voiceKey": "male_historian",
+      "badge": "Primary Source Reading",
+      "updatedAt": "2026-12-31T15:04:58.049Z"
+    },
+    "lesson_3_3_exam_src_1_4446eb": {
+      "hash": "856d38f796d5ff8c",
+      "bytes": 55821,
+      "voiceKey": "male_historian",
+      "badge": "Primary Source Reading",
+      "updatedAt": "2026-12-31T15:04:58.244Z"
+    },
+    "lesson_3_4_exam_interp_1_31f671": {
+      "hash": "f9c6b12329fea2fc",
+      "bytes": 162189,
+      "voiceKey": "male_historian",
+      "badge": "British Historian · Interp 1",
+      "updatedAt": "2026-12-31T15:04:58.546Z"
+    },
+    "lesson_3_4_exam_interp_3_cc73fb": {
+      "hash": "5bcd25d0f7af62b4",
+      "bytes": 111309,
+      "voiceKey": "male_historian",
+      "badge": "British Historian · Interp 1",
+      "updatedAt": "2026-12-31T15:04:58.814Z"
+    },
+    "lesson_4_3_exam_src_1_46ef64": {
+      "hash": "f5a7b0ab5c424d0c",
+      "bytes": 53133,
+      "voiceKey": "male_historian",
+      "badge": "Primary Source Reading",
+      "updatedAt": "2026-12-31T15:04:59.008Z"
+    },
+    "lesson_4_4_exam_interp_1_a84059": {
+      "hash": "25891247c2f4653c",
+      "bytes": 149997,
+      "voiceKey": "male_historian",
+      "badge": "British Historian · Interp 1",
+      "updatedAt": "2026-12-31T15:04:59.298Z"
+    },
+    "lesson_4_4_exam_interp_3_0cac8d": {
+      "hash": "546664a312750176",
+      "bytes": 124749,
+      "voiceKey": "male_historian",
+      "badge": "British Historian · Interp 1",
+      "updatedAt": "2026-12-31T15:04:59.570Z"
     }
   }
 }

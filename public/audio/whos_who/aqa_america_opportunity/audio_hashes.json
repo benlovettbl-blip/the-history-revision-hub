@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "clips": {
+    "bessie_smith": {
+      "hash": "115286982182fb78",
+      "bytes": 227853,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:09:00.149Z"
+    },
+    "sacco_and_vanzetti": {
+      "hash": "d0d3d93b479666dc",
+      "bytes": 254925,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:09:00.645Z"
+    },
+    "franklin_d_roosevelt": {
+      "hash": "0e66dd1a373e765a",
+      "bytes": 250893,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:09:01.180Z"
+    },
+    "mary_mcleod_bethune": {
+      "hash": "d75b4cc7f2f5face",
+      "bytes": 242253,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:09:01.711Z"
+    },
+    "henry_ford": {
+      "hash": "8c5f00b2333c9e34",
+      "bytes": 251853,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:09:07.876Z"
+    },
+    "al_capone": {
+      "hash": "2be7aa464c346dea",
+      "bytes": 269997,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:09:08.352Z"
+    },
+    "herbert_hoover": {
+      "hash": "f9993061b37cfcf5",
+      "bytes": 265677,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:09:08.884Z"
+    },
+    "frances_perkins": {
+      "hash": "9611ff9d0a035654",
+      "bytes": 261069,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:09:09.423Z"
+    },
+    "a_philip_randolph": {
+      "hash": "34410b628ff3d56b",
+      "bytes": 243309,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:10:43.695Z"
+    },
+    "rosa_parks": {
+      "hash": "526184cdd9fe5ba5",
+      "bytes": 237357,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:10:44.194Z"
+    },
+    "fannie_lou_hamer": {
+      "hash": "09fe9cedba902c23",
+      "bytes": 244269,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:10:44.689Z"
+    },
+    "betty_friedan": {
+      "hash": "57a6b722b8bb1ac5",
+      "bytes": 242733,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:10:45.175Z"
+    },
+    "huey_long": {
+      "hash": "447641d14f861eee",
+      "bytes": 248109,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:11:02.946Z"
+    },
+    "joseph_mccarthy": {
+      "hash": "a1b5f85fa9e227f5",
+      "bytes": 257613,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:11:03.426Z"
+    },
+    "martin_luther_king_jr": {
+      "hash": "25f82bedf71fb26e",
+      "bytes": 264525,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:11:03.971Z"
+    },
+    "malcolm_x": {
+      "hash": "3ecca8d91892dff9",
+      "bytes": 250797,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:11:04.506Z"
+    }
+  }
+}

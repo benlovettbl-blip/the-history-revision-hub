@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "clips": {
+    "fidel_castro": {
+      "hash": "9fbc99c4c448a787",
+      "bytes": 231213,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:08:30.027Z"
+    },
+    "alexander_dubcek": {
+      "hash": "3b03596cfcbbe289",
+      "bytes": 220557,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:08:30.509Z"
+    },
+    "natalya_gorbanevskaya": {
+      "hash": "81d43116e676ab07",
+      "bytes": 226797,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:08:30.962Z"
+    },
+    "joseph_stalin": {
+      "hash": "c656758fc832abe7",
+      "bytes": 227661,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:08:43.036Z"
+    },
+    "josip_broz_tito": {
+      "hash": "fcf48bafd9b714e5",
+      "bytes": 230253,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:08:43.534Z"
+    },
+    "ho_chi_minh": {
+      "hash": "90734ba2792d2706",
+      "bytes": 213357,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:08:43.968Z"
+    },
+    "imre_nagy": {
+      "hash": "bf57887d3820df03",
+      "bytes": 238029,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:08:44.479Z"
+    },
+    "katherine_johnson": {
+      "hash": "a122090860f62b84",
+      "bytes": 218541,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:08:45.082Z"
+    },
+    "john_f_kennedy": {
+      "hash": "8796ed5d985ee561",
+      "bytes": 253677,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:09:11.151Z"
+    },
+    "vasili_arkhipov": {
+      "hash": "2601ed66d5c7e758",
+      "bytes": 243597,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:09:11.711Z"
+    },
+    "andrei_sakharov": {
+      "hash": "b4ef73d5d09099ad",
+      "bytes": 259725,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:09:12.308Z"
+    },
+    "harry_truman": {
+      "hash": "5511ed83f3b1eefd",
+      "bytes": 247437,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:09:58.595Z"
+    },
+    "george_kennan": {
+      "hash": "c544cbf4b0788d3d",
+      "bytes": 258669,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:09:59.151Z"
+    },
+    "mao_zedong": {
+      "hash": "e2e251a210c9e8ce",
+      "bytes": 228909,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:09:59.719Z"
+    },
+    "nikita_khrushchev": {
+      "hash": "d675e1be843731c9",
+      "bytes": 237837,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:10:00.298Z"
+    },
+    "yuri_gagarin": {
+      "hash": "b9d0053883534e81",
+      "bytes": 249357,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:10:00.837Z"
+    }
+  }
+}

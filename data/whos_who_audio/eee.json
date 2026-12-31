@@ -1,0 +1,283 @@
+{
+  "unitId": "eee",
+  "title": "Paper 2: Early Elizabethan England, 1558–88",
+  "board": "Edexcel 1HI0",
+  "setLabels": [
+    "Figures 1–8",
+    "Figures 9–16"
+  ],
+  "figures": [
+    {
+      "num": 1,
+      "slug": "queen_elizabeth_i",
+      "name": "Queen Elizabeth I",
+      "role": "Queen of England",
+      "dates": "Reigned 1558–1603",
+      "ktNum": 1,
+      "image": "/images/queen_elizabeth_i.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Passed 1559 Religious Settlement",
+        "Refused to marry or name an heir",
+        "Signed Mary’s death warrant (1587)"
+      ],
+      "dontMixUp": "Do not confuse Queen Elizabeth I, who built a Protestant ‘middle way’ as Supreme Governor, with her Catholic sister Mary I, who restored papal rule.",
+      "script": "Queen Elizabeth the First ruled England from 1558 to 1603, turning a fragile, divided realm into a resilient Protestant power. Taking the throne facing debt, foreign threats, and doubts over female rule, she crafted the 1559 Religious Settlement as a calculated ‘middle way’ between Catholic tradition and Protestant faith. Throughout her reign, she refused to marry or name a successor, keeping both rival factions and foreign princes guessing until the Babington Plot finally forced her to sign Mary’s death warrant in 1587. Judged carefully, her cautious delay protected England from early civil war, yet leaving the succession unsettled invited decades of plots and Spanish invasion. Do not confuse Protestant Elizabeth with her Catholic elder sister Mary the First."
+    },
+    {
+      "num": 2,
+      "slug": "queen_mary_i_mary_tudor",
+      "name": "Queen Mary I (Mary Tudor)",
+      "role": "Catholic Queen of England",
+      "dates": "Reigned 1553–58",
+      "ktNum": 1,
+      "image": "/images/queen_mary_i_mary_tudor.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Restored Catholic Mass & Pope’s rule",
+        "Burned nearly 300 Protestants",
+        "Lost Calais & left £300,000 debt"
+      ],
+      "dontMixUp": "Do not confuse Mary I (Mary Tudor), Elizabeth’s Catholic elder sister and predecessor, with Mary, Queen of Scots (Mary Stuart), Elizabeth’s Scottish cousin.",
+      "script": "Queen Mary the First, known as Mary Tudor, ruled England from 1553 to 1558 and directly created the crisis Elizabeth inherited. Reversing her father’s break with Rome, she restored Catholic Mass and papal authority, married Philip of Spain, and burned nearly three hundred Protestants for heresy, driving future reformers into exile in Geneva. Disastrously for English pride and finances, joining Spain’s war against France cost England Calais in 1558 and left the Crown burdened with heavy debt. For examiners weighing causes in 1558, Mary’s reign explains why Elizabeth faced militant Catholic bishops, returning Puritan exiles, and a deeply wary public all at once. Do not confuse Tudor Queen Mary the First with Elizabeth’s cousin Mary, Queen of Scots."
+    },
+    {
+      "num": 3,
+      "slug": "sir_william_cecil_lord_burghley",
+      "name": "Sir William Cecil (Lord Burghley)",
+      "role": "Secretary of State",
+      "dates": "1520–1598",
+      "ktNum": 1,
+      "image": "/images/sir_william_cecil_lord_burghley.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Guided 1559 Settlement in Parliament",
+        "Exposed the 1571 Ridolfi Plot",
+        "Led Privy Council for forty years"
+      ],
+      "dontMixUp": "Do not confuse Sir William Cecil, Elizabeth’s cautious chief minister and Lord Burghley, with Sir Francis Walsingham, her later spymaster who trapped Mary Stuart.",
+      "script": "Sir William Cecil, later Lord Burghley, served as Elizabeth’s indispensable Secretary of State and chief minister across forty years from 1558 to 1598. A tireless moderate Protestant, Cecil steered the 1559 Religious Settlement safely through a hostile House of Lords, stabilised Crown finances, and helped uncover the 1571 Ridolfi Plot by seizing coded letters at Dover. Acting as a steady counterweight to hot-headed courtiers, he repeatedly warned Elizabeth against reckless foreign wars while pushing relentlessly for Mary Stuart’s execution to secure Protestant survival. For top judgement marks, Cecil explains how Elizabethan government stayed coherent and affordable even under extreme Catholic pressure. Do not confuse cautious chief minister Cecil with Elizabeth’s intelligence spymaster Sir Francis Walsingham."
+    },
+    {
+      "num": 4,
+      "slug": "robert_dudley_earl_of_leicester",
+      "name": "Robert Dudley (Earl of Leicester)",
+      "role": "Courtier & Commander",
+      "dates": "1532–1588",
+      "ktNum": 1,
+      "image": "/images/robert_dudley_earl_of_leicester.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Elizabeth’s favourite & marriage rumour",
+        "Pushed Puritan reform at Court",
+        "Led 1585–87 Netherlands campaign"
+      ],
+      "dontMixUp": "Do not confuse Robert Dudley, Earl of Leicester who led English forces in the Netherlands, with the Duke of Norfolk, executed for plotting with Mary Stuart.",
+      "script": "Robert Dudley, Earl of Leicester, lived from 1532 to 1588 as Elizabeth’s closest court favourite and a bold hawk on the Privy Council. Early rumours of marriage scandalised rival nobles after his wife’s suspicious death, convincing councillors he was too divisive to become King. Later, Dudley backed zealous Puritan preachers and urged direct military rescue for Dutch Protestants, commanding Elizabeth’s expedition to the Netherlands from 1585 to 1587. Underfunded by a cautious Queen and quarrelling with Dutch allies, his campaign achieved limited battlefield success, yet his intervention helped provoke Philip of Spain into launching the 1588 Armada. Do not confuse Elizabeth’s trusted Protestant favourite Dudley with the rebellious Catholic Duke of Norfolk."
+    },
+    {
+      "num": 5,
+      "slug": "mary_queen_of_scots_mary_stuart",
+      "name": "Mary, Queen of Scots (Mary Stuart)",
+      "role": "Scottish Queen & Claimant",
+      "dates": "1542–1587",
+      "ktNum": 1,
+      "image": "/images/mary_queen_of_scots_mary_stuart.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Fled to England in May 1568",
+        "Focus of Northern, Ridolfi & Babington plots",
+        "Executed at Fotheringhay (Feb 1587)"
+      ],
+      "dontMixUp": "Do not confuse Mary, Queen of Scots, Elizabeth’s Catholic cousin imprisoned in England, with Queen Mary I, Elizabeth’s older sister who died in 1558.",
+      "script": "Mary, Queen of Scots, living from 1542 to 1587, posed the most dangerous dynastic and religious dilemma of Elizabeth’s reign. Forced to abdicate in Scotland after scandal, the Catholic Stuart cousin fled south to England in May 1568, claiming Elizabeth’s protection while holding a strong hereditary claim to the English throne. For nineteen years under house arrest, she acted as a magnet for discontented Catholics across the Northern Earls Revolt, Ridolfi Plot, Throckmorton Plot, and 1586 Babington Plot. Executing her at Fotheringhay in February 1587 ended domestic plots, yet gifted her claim to Philip the Second and hastened war with Spain. Do not confuse Scottish claimant Mary Stuart with Tudor Queen Mary the First."
+    },
+    {
+      "num": 6,
+      "slug": "the_duke_of_norfolk_thomas_howard",
+      "name": "The Duke of Norfolk (Thomas Howard)",
+      "role": "Senior Catholic Noble",
+      "dates": "1538–1572",
+      "ktNum": 2,
+      "image": "/images/the_duke_of_norfolk_thomas_howard.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Planned marriage to Mary Stuart (1569)",
+        "Backed 1571 Ridolfi invasion plot",
+        "Executed for treason (June 1572)"
+      ],
+      "dontMixUp": "Do not confuse Thomas Howard, Duke of Norfolk executed for the 1571 Ridolfi Plot, with Lord Charles Howard, the loyal admiral who commanded against the Armada.",
+      "script": "Thomas Howard, Duke of Norfolk, living from 1538 to 1572, stood as England’s highest-ranking nobleman and a glaring symbol of aristocratic threat. Angered by losing influence at Court to self-made minister William Cecil, Norfolk secretly agreed in 1569 to marry Mary, Queen of Scots, helping spark the Revolt of the Northern Earls before losing his nerve. Forgiven briefly, he recklessly returned to treason in the 1571 Ridolfi Plot, seeking Spanish money and 10,000 troops to overthrow Elizabeth and restore Catholicism. Cecil caught the courier, sending Norfolk to the block in June 1572. His fall proved even England’s grandest nobles could not outmanoeuvre Elizabeth’s watchful government. Do not confuse traitor Duke of Norfolk with loyal Armada commander Lord Howard."
+    },
+    {
+      "num": 7,
+      "slug": "sir_francis_walsingham",
+      "name": "Sir Francis Walsingham",
+      "role": "Spymaster & Secretary",
+      "dates": "c.1532–1590",
+      "ktNum": 2,
+      "image": "/images/sir_francis_walsingham.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Built Europe-wide spy & cipher ring",
+        "Broke 1583 Throckmorton Plot",
+        "Trapped Mary via Babington beer barrels"
+      ],
+      "dontMixUp": "Do not confuse Sir Francis Walsingham, the zealous Puritan spymaster who trapped Mary Stuart, with Sir William Cecil, the moderate diplomat steering finance and law.",
+      "script": "Sir Francis Walsingham served as Elizabeth’s Secretary of State and formidable spymaster until 1590, forming the steel shield behind the Queen’s survival. A committed Puritan deeply alarmed by continental Catholic violence, he funded an unrivalled network of spies, double agents, and codebreakers stretching across Europe. In 1583, his agents exposed the Throckmorton Plot linking Mary to French invasion plans. Three years later, working with double agent Gilbert Gifford and cipher expert Thomas Phelippes, Walsingham intercepted coded letters hidden inside beer barrels at Chartley Hall, securing undeniable written proof that Mary endorsed Elizabeth’s murder. Without Walsingham’s intelligence mastery, Elizabeth might never have won Parliament’s demand for Mary’s execution. Do not confuse spymaster Walsingham with chief minister William Cecil."
+    },
+    {
+      "num": 8,
+      "slug": "anthony_babington",
+      "name": "Anthony Babington",
+      "role": "Catholic Plot Leader",
+      "dates": "1561–1586",
+      "ktNum": 2,
+      "image": "/images/anthony_babington.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Plotted to murder Elizabeth (1586)",
+        "Wrote coded letters to Mary Stuart",
+        "Directly triggered Mary’s trial & death"
+      ],
+      "dontMixUp": "Do not confuse Anthony Babington, whose 1586 plot directly condemned Mary Stuart, with Francis Throckmorton, the earlier 1583 go-between linked to France.",
+      "script": "Anthony Babington, a wealthy young Catholic gentleman living from 1561 to 1586, launched the final conspiracy that sealed Mary Stuart’s fate. Driven by papal encouragement and fierce anger at English recusancy fines, Babington planned in 1586 for six assassins to kill Elizabeth while a foreign army landed to crown Mary Queen. Unaware that courier Gilbert Gifford reported straight to Sir Francis Walsingham, Babington exchanged encrypted letters tucked inside beer kegs—and fatally kept Mary’s reply approving Elizabeth’s death. Arrested, tortured, and executed in September 1586, Babington gave Parliament the decisive legal trigger under the Act of Association to execute Mary in 1587. Do not confuse 1586 plotter Babington with 1583 intermediary Francis Throckmorton."
+    },
+    {
+      "num": 9,
+      "slug": "king_philip_ii_of_spain",
+      "name": "King Philip II of Spain",
+      "role": "King of Spain",
+      "dates": "Reigned 1556–98",
+      "ktNum": 2,
+      "image": "/images/king_philip_ii_of_spain.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Ruled Spain, Americas & Netherlands",
+        "Backed plots & 1584 Treaty of Joinville",
+        "Launched 130-ship Armada (1588)"
+      ],
+      "dontMixUp": "Do not confuse King Philip II, the Spanish monarch who planned the Armada from Madrid, with the Duke of Medina Sidonia, the noble ordered to sail it.",
+      "script": "King Philip the Second ruled the vast Catholic Spanish Empire from 1556 to 1598, shifting steadily from cautious former brother-in-law to Elizabeth’s deadliest foreign rival. Controlling New World silver and the strategic Netherlands opposite Kent, Philip resented English privateers plundering treasure fleets and Elizabeth secretly funding Dutch Protestant rebels. After signing the 1584 Treaty of Joinville with French Catholics and witnessing Mary Stuart’s execution in 1587, Philip committed to regime change in England, launching the 130-ship Armada in May 1588. Yet his micromanaged strategy, ignoring sea-power warnings and timing delays, contributed heavily to Spain’s defeat. Do not confuse distant King Philip the Second with Armada fleet commander Medina Sidonia."
+    },
+    {
+      "num": 10,
+      "slug": "the_duke_of_alba",
+      "name": "The Duke of Alba",
+      "role": "Spanish General",
+      "dates": "1507–1582",
+      "ktNum": 2,
+      "image": "/images/the_duke_of_alba.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Crushed Dutch Revolt brutally (1567–73)",
+        "His presence alarmed English security",
+        "Cut off Antwerp wool cloth trade"
+      ],
+      "dontMixUp": "Do not confuse the Duke of Alba, the brutal governor who triggered panic in 1567–73, with the Duke of Parma, the skilled general awaiting the 1588 Armada.",
+      "script": "The Duke of Alba, Spanish military commander from 1507 to 1582, triggered England’s sharpest security panic of the late 1560s. Dispatched by Philip the Second in 1567 with 10,000 veteran soldiers to crush the Dutch Protestant revolt, Alba imposed harsh taxes and executed thousands through his feared Council of Blood. Stationing a permanent Catholic army right across the Channel threatened England’s vital woollen cloth exports through Antwerp and pushed Elizabeth to seize Spanish pay ships in the Genoese Loan dispute of 1568. Though recalled in 1573, Alba’s brutality hardened English Protestant fears of Spanish tyranny for a generation. Do not confuse early governor Alba with the Duke of Parma, who later led the 1588 invasion army."
+    },
+    {
+      "num": 11,
+      "slug": "the_duke_of_parma",
+      "name": "The Duke of Parma",
+      "role": "Spanish Army Commander",
+      "dates": "1545–1592",
+      "ktNum": 2,
+      "image": "/images/the_duke_of_parma.png",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Captured Antwerp for Spain (1585)",
+        "Led 27,000 troops awaiting Armada",
+        "Lacked deep-water port & communication"
+      ],
+      "dontMixUp": "Do not confuse the Duke of Parma, commander of Spain’s land troops waiting in Flanders, with the Duke of Medina Sidonia, commander of the sailing Armada fleet.",
+      "script": "The Duke of Parma, ruling the Spanish Netherlands between 1545 and 1592, posed the most alarming battlefield threat to England in the 1580s. Far subtler and abler than Alba, he steadily reconquered rebel Dutch cities, capturing vital Antwerp in 1585 and forcing Elizabeth into open military alliance through the Treaty of Nonsuch. Under Philip’s 1588 Armada plan, Parma assembled 27,000 crack invasion soldiers in Flanders to cross the Channel on flat-bottomed barges. Yet a fatal planning flaw doomed the link-up: without a deep-water port, slow messengers, and Dutch rebel blockaders offshore, Parma was never ready when the Armada anchored off Calais. Do not confuse land general Parma with naval commander Medina Sidonia."
+    },
+    {
+      "num": 12,
+      "slug": "the_duke_of_medina_sidonia",
+      "name": "The Duke of Medina Sidonia",
+      "role": "Armada Admiral",
+      "dates": "1550–1615",
+      "ktNum": 2,
+      "image": "/images/the_duke_of_medina_sidonia.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Reluctant leader of 1588 Armada",
+        "Lacked naval experience & fell seasick",
+        "Scattered by Calais fireships & Gravelines"
+      ],
+      "dontMixUp": "Do not confuse Medina Sidonia, the reluctant Spanish admiral commanding the 1588 fleet, with Sir Francis Drake or Lord Howard leading the agile English navy.",
+      "script": "The Duke of Medina Sidonia, a wealthy Andalusian nobleman living from 1550 to 1615, was reluctantly ordered to command the 1588 Spanish Armada after Spain’s seasoned admiral died. Candidly warning Philip he suffered seasickness and lacked fighting experience at sea, Medina Sidonia nevertheless held his massive crescent formation bravely up the English Channel. Disaster struck at Calais on 7 August when English fireships scattered his anchors, leaving Spanish galleons vulnerable to close broadsides at Gravelines and gale-force Atlantic storms around Scotland and Ireland. Examiners reward balanced judgement: while mistakes hurt, Spain’s defeat owed far more to Philip’s flawed link-up plan and nimble English gunnery than one nobleman alone. Do not confuse Medina Sidonia with English commanders Drake and Howard."
+    },
+    {
+      "num": 13,
+      "slug": "sir_john_hawkins",
+      "name": "Sir John Hawkins",
+      "role": "Navy Treasurer & Privateer",
+      "dates": "1532–1595",
+      "ktNum": 3,
+      "image": "/images/sir_john_hawkins.JPG",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Redesigned sleek race-built galleons",
+        "Survived 1568 San Juan de Ulúa ambush",
+        "Engaged in early transatlantic slave trade"
+      ],
+      "dontMixUp": "Do not confuse Sir John Hawkins, Navy Treasurer who rebuilt England’s race-built warships, with Sir Francis Drake, his younger cousin famous for circumnavigating the globe.",
+      "script": "Sir John Hawkins, merchant, privateer, and Navy Treasurer from 1532 to 1595, transformed English maritime power while playing a brutal role in Atlantic history. In the 1560s, he forced his way into Spain’s closed Caribbean colonies, trafficking enslaved Africans in exchange for silver until Spanish ships ambushed him and Francis Drake at San Juan de Ulúa in 1568. Appointed Treasurer of the Navy, Hawkins spearheaded a crucial technological breakthrough: replacing clumsy medieval carracks with lower, sleeker race-built galleons that turned sharply and delivered devastating cannon broadsides during the 1588 Armada. Notice both sides for balanced evaluation: brilliant naval engineering alongside direct involvement in human exploitation. Do not confuse ship designer Hawkins with circumnavigator Francis Drake."
+    },
+    {
+      "num": 14,
+      "slug": "sir_francis_drake",
+      "name": "Sir Francis Drake",
+      "role": "Explorer & Privateer",
+      "dates": "c.1540–1596",
+      "ktNum": 3,
+      "image": "/images/sir_francis_drake.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Circumnavigated globe (1577–80)",
+        "Raided Cádiz harbour (April 1587)",
+        "Helped defeat 1588 Spanish Armada"
+      ],
+      "dontMixUp": "Do not confuse Sir Francis Drake, who circumnavigated the globe and singed Philip’s beard at Cádiz, with Sir Walter Raleigh, who organised the Virginia colonies.",
+      "script": "Sir Francis Drake, active from roughly 1540 to 1596, embodied the fierce blend of Elizabethan exploration, piracy, and naval warfare. Between 1577 and 1580, he became the first Englishman to circumnavigate the globe, capturing staggering Spanish silver off Peru and earning a provocative knighthood aboard the Golden Hind that enraged Madrid. Returning to war, he burned Spanish ships and vital barrel staves at Cádiz in April 1587, delaying the Armada by a year, before launching decisive fireships at Calais in August 1588. While English ballads hailed Drake as a national hero, Spanish sources condemned him plainly as a ruthless pirate driving both realms into total war. Do not confuse seaman Drake with Virginia coloniser Walter Raleigh."
+    },
+    {
+      "num": 15,
+      "slug": "sir_walter_raleigh",
+      "name": "Sir Walter Raleigh",
+      "role": "Courtier & Coloniser",
+      "dates": "c.1552–1618",
+      "ktNum": 3,
+      "image": "/images/sir_walter_raleigh.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Won royal Virginia patent (March 1584)",
+        "Organised 1585 & 1587 Roanoke colonies",
+        "Relied on gentry backers & Grenville"
+      ],
+      "dontMixUp": "Do not confuse Sir Walter Raleigh, the courtier who funded and planned Virginia from London, with Chief Wingina, the sovereign Algonquian leader defending Roanoke.",
+      "script": "Sir Walter Raleigh, a charismatic courtier living from around 1552 to 1618, spearheaded England’s first serious attempt to settle North America. Winning a royal patent from Elizabeth in March 1584, he named Virginia after the Virgin Queen and raised private investment promising gold, timber, new cloth markets, and a base to raid Spanish fleets. Never sailing to Roanoke himself, Raleigh dispatched scouting voyages, 108 male colonists in 1585, and a family settlement in 1587, both crippled by poor timing, missing supplies, Spanish war distractions, and violent clashes with local hosts. Examining Raleigh explains why early colonisation failed repeatedly yet laid templates for later Jamestown. Do not confuse sponsor Raleigh with Indigenous leader Chief Wingina."
+    },
+    {
+      "num": 16,
+      "slug": "chief_wingina",
+      "name": "Chief Wingina",
+      "role": "Algonquian Leader at Roanoke",
+      "dates": "Died 1 June 1586",
+      "ktNum": 3,
+      "image": "/images/chief_wingina.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Sovereign leader (weroance) at Roanoke",
+        "Halted maize sales amid 1586 drought",
+        "Killed in Ralph Lane’s raid (1 June 1586)"
+      ],
+      "dontMixUp": "Do not confuse Chief Wingina, the sovereign Algonquian leader resisting English demands at Roanoke, with Sir Walter Raleigh, the distant English sponsor funding the fort.",
+      "script": "Chief Wingina, also taking the wary name Pemisapan, ruled the local Secotan Algonquian people around Roanoke until his death on 1 June 1586. Initially welcoming English newcomers cautiously in 1584, Wingina faced harsh reality when armed male settlers demanded constant food, spread unfamiliar disease, and burned a neighbouring village over a missing silver cup. As severe drought hit coastal harvests in spring 1586, Wingina sensibly stopped trading maize so his own people would not starve. Fearing resistance, English commander Ralph Lane raided his village on 1 June 1586 and killed Wingina, instantly ending trade and forcing the hungry settlers to abandon Roanoke. Do not confuse sovereign Indigenous leader Wingina with distant sponsor Walter Raleigh."
+    }
+  ]
+}

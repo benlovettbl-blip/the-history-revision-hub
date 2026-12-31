@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "clips": {
+    "cardinal_thomas_wolsey": {
+      "hash": "27b06394965613a8",
+      "bytes": 232365,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:07:15.395Z"
+    },
+    "john_grene_suffolk_clothworkers": {
+      "hash": "14626a45d35fd430",
+      "bytes": 228717,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:07:15.976Z"
+    },
+    "queen_anne_boleyn": {
+      "hash": "a03f1ddf13f1aa5f",
+      "bytes": 237741,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:07:16.612Z"
+    },
+    "queen_anne_of_cleves": {
+      "hash": "e7c202789f83e154",
+      "bytes": 224205,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:07:17.286Z"
+    },
+    "elizabeth_barton_nun_of_kent": {
+      "hash": "0aed7b66045c74f1",
+      "bytes": 234477,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:07:17.933Z"
+    },
+    "sir_thomas_more": {
+      "hash": "4bea7065a489683e",
+      "bytes": 233325,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:07:18.557Z"
+    },
+    "king_henry_viii": {
+      "hash": "8aab1fd71fa9de55",
+      "bytes": 243693,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:07:27.196Z"
+    },
+    "queen_catherine_of_aragon": {
+      "hash": "971639aab83002ad",
+      "bytes": 237933,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:07:27.778Z"
+    },
+    "thomas_cromwell": {
+      "hash": "b3df6c2c4b751cce",
+      "bytes": 239949,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:07:28.485Z"
+    },
+    "queen_jane_seymour": {
+      "hash": "4add2bc036e54f52",
+      "bytes": 249165,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:07:29.207Z"
+    },
+    "duke_of_norfolk_thomas_howard": {
+      "hash": "264177073a5546a7",
+      "bytes": 239181,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:07:29.809Z"
+    },
+    "bishop_john_fisher": {
+      "hash": "e6c75c64c108adba",
+      "bytes": 224877,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:07:30.412Z"
+    },
+    "archbishop_thomas_cranmer": {
+      "hash": "a32c3cb4f6edb20a",
+      "bytes": 232749,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:09:21.006Z"
+    },
+    "displaced_nuns_friars_alms_poor": {
+      "hash": "8ff223f5f8d96b32",
+      "bytes": 242925,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:09:21.508Z"
+    },
+    "margaret_roper": {
+      "hash": "2519cb16ad85f323",
+      "bytes": 221229,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:09:51.676Z"
+    },
+    "robert_aske_pilgrimage_of_grace": {
+      "hash": "b47f4209ecf2fba0",
+      "bytes": 249453,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:09:52.165Z"
+    }
+  }
+}

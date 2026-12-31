@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "clips": {
+    "winston_churchill": {
+      "hash": "a6728dc4974a4459",
+      "bytes": 209133,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:06:04.715Z"
+    },
+    "harry_s_truman": {
+      "hash": "e81242267cc83473",
+      "bytes": 208269,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:06:05.135Z"
+    },
+    "dwight_eisenhower": {
+      "hash": "4296758c9accba1d",
+      "bytes": 216621,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:06:05.566Z"
+    },
+    "imre_nagy": {
+      "hash": "e565067f039927ab",
+      "bytes": 231597,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:06:06.101Z"
+    },
+    "fidel_castro": {
+      "hash": "e332c0d7a16d48d3",
+      "bytes": 232557,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:06:06.755Z"
+    },
+    "leonid_brezhnev": {
+      "hash": "4b5815ad33fa2c68",
+      "bytes": 210477,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:06:07.304Z"
+    },
+    "jimmy_carter": {
+      "hash": "0d60b11fa9dfb867",
+      "bytes": 221709,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:06:07.756Z"
+    },
+    "mikhail_gorbachev": {
+      "hash": "613206b510fafc5e",
+      "bytes": 212589,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:06:09.430Z"
+    },
+    "ronald_reagan": {
+      "hash": "e53ee7fb69078d10",
+      "bytes": 221613,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:06:19.065Z"
+    },
+    "f_d_roosevelt": {
+      "hash": "c7b18cfdf1d0d7e5",
+      "bytes": 248397,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:06:36.042Z"
+    },
+    "joseph_stalin": {
+      "hash": "c5dc16211357582c",
+      "bytes": 229869,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:06:36.678Z"
+    },
+    "george_kennan": {
+      "hash": "e4b1a4952e52c0ee",
+      "bytes": 236205,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:06:37.388Z"
+    },
+    "nikita_khrushchev": {
+      "hash": "b36a9c5961910084",
+      "bytes": 247725,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:06:38.165Z"
+    },
+    "john_f_kennedy": {
+      "hash": "086d981d9c321301",
+      "bytes": 247053,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:06:39.315Z"
+    },
+    "alexander_dubcek": {
+      "hash": "8bc0e88bddf7d151",
+      "bytes": 231405,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:06:40.194Z"
+    },
+    "richard_nixon": {
+      "hash": "74db652439936cc4",
+      "bytes": 245997,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:06:41.109Z"
+    }
+  }
+}

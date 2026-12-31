@@ -1,0 +1,280 @@
+{
+  "unitId": "henry_viii_ministers",
+  "title": "Paper 2: Henry VIII & his Ministers, 1509–40",
+  "board": "Edexcel 1HI0",
+  "setLabels": ["Figures 1–8", "Figures 9–16"],
+  "figures": [
+    {
+      "num": 1,
+      "slug": "king_henry_viii",
+      "name": "King Henry VIII",
+      "role": "Second Tudor Monarch & Supreme Head of the Church",
+      "dates": "Course 1509–1540",
+      "ktNum": 1,
+      "image": "/images/henry_viii_ministers/ki_henry_viii_holbein_thyssen.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Pursued military glory in France and a legitimate male Tudor heir",
+        "Delegated daily rule to Wolsey and Cromwell yet crushed both when displeased",
+        "Broke with Rome via the 1534 Act of Supremacy and closed monasteries"
+      ],
+      "dontMixUp": "Do not confuse Henry's personal ambition with Wolsey's or Cromwell's policies; the king set ultimate goals and discarded ministers who failed.",
+      "script": "King Henry the Eighth, England's second Tudor monarch from 1509, drove thirty-one dramatic years of ministerial rise, fall, and religious revolution studied between 1509 and 1540. Chasing battlefield glory in France and desperate for a legitimate male heir, Henry preferred delegating tiresome paperwork to brilliant chief ministers—first Cardinal Wolsey, then Thomas Cromwell—while retaining final life-or-death power himself. When Rome blocked his annulment from Catherine of Aragon, Henry backed parliamentary statutes culminating in the 1534 Act of Supremacy, declaring himself Supreme Head of the Church of England and dissolving every monastery by 1540. For Paper Two causation answers, Henry's dynastic anxiety explains why royal whims transformed English law and faith. Do not mix Henry up with his chief ministers; they built machinery, yet served strictly at his pleasure."
+    },
+    {
+      "num": 2,
+      "slug": "cardinal_thomas_wolsey",
+      "name": "Cardinal Thomas Wolsey",
+      "role": "Lord Chancellor, Archbishop & Papal Legate",
+      "dates": "Chief Minister 1515–1529",
+      "ktNum": 1,
+      "image": "/images/henry_viii_ministers/ki_cardinal_wolsey_portrait.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Dominated Church and state as ‘Alter Rex’ holding both secular and papal power",
+        "Passed Eltham Ordinances, Star Chamber reforms, and the 1518 Treaty of London",
+        "Fell in 1529 after the Amicable Grant backlash and failed annulment"
+      ],
+      "dontMixUp": "Do not confuse Cardinal Wolsey, Henry's Catholic Chief Minister who fell in 1529, with Thomas Cromwell, who used Parliament to break with Rome.",
+      "script": "Cardinal Thomas Wolsey, son of an Ipswich butcher, rose to become Lord Chancellor, Archbishop of York, and Papal Legate, dominating Henry the Eighth's government from 1515 to 1529 as a virtual second king. Wolsey expanded fair justice through the Star Chamber, drafted the 1526 Eltham Ordinances, and dazzled Europe with the 1518 Treaty of London and Field of the Cloth of Gold. Yet his ambitious taxation backfired badly during the 1525 Amicable Grant protests, weakening royal patience. When he failed to secure Pope Clement's annulment of Henry's first marriage in 1529, enemies helped bring him down on praemunire charges. Exam essays contrast Wolsey's personal authority with later change: he never reshaped Parliament. Do not mix him up with Thomas Cromwell, who broke Rome's tie permanently."
+    },
+    {
+      "num": 3,
+      "slug": "queen_catherine_of_aragon",
+      "name": "Queen Catherine of Aragon",
+      "role": "First Queen Consort of Henry VIII",
+      "dates": "Queen 1509–1533 · d. 1536",
+      "ktNum": 1,
+      "image": "/images/henry_viii_ministers/ki_catherine_of_aragon_portrait.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Spanish Habsburg princess and widow of Prince Arthur, marrying Henry in 1509",
+        "Defended her marriage at Blackfriars (1529), refusing to enter a nunnery",
+        "Backed by nephew Emperor Charles V, blocking papal annulment for years"
+      ],
+      "dontMixUp": "Do not confuse Catherine of Aragon, whose refusal to yield triggered the Break with Rome, with Anne Boleyn, the evangelical second wife Henry sought.",
+      "script": "Queen Catherine of Aragon, daughter of Spain's rulers and aunt to Holy Roman Emperor Charles the Fifth, served as Henry the Eighth's first queen consort from 1509 until 1533. Having governed faithfully as regent during Flodden in 1513, Catherine suffered multiple miscarriages, leaving only Princess Mary alive and fuelling Henry's fear of renewed civil war. When Henry sought an annulment using Leviticus, Catherine stood firm on conscience at the 1529 Blackfriars court, swearing her brief marriage to Prince Arthur had never been consummated. Backed by Emperor Charles—who effectively controlled Pope Clement—and loved by ordinary Englishwomen, she blocked Wolsey's annulment utterly. Her resistance forces an important consequence: without it, Henry might never have broken with Rome. Do not mix her up with Anne Boleyn, her reformist successor."
+    },
+    {
+      "num": 4,
+      "slug": "john_grene_suffolk_clothworkers",
+      "name": "John Grene & the Suffolk Clothworkers",
+      "role": "Leaders of the 1525 Amicable Grant Protest",
+      "dates": "Protest Mar–May 1525",
+      "ktNum": 1,
+      "image": null,
+      "voiceKey": "female_historian",
+      "facts": [
+        "Clothworkers in Lavenham and Sudbury faced unemployment during trade slumps",
+        "Refused Wolsey's non-parliamentary 1525 Amicable Grant tax in disciplined protest",
+        "Forced Henry into a complete U-turn, proving limits on Tudor royal power"
+      ],
+      "dontMixUp": "Do not confuse the 1525 Suffolk Clothworkers, who protested tax peacefully without violence, with the 1536 Pilgrimage of Grace led by Robert Aske.",
+      "script": "John Grene and the Suffolk clothworkers of Lavenham and Sudbury staged the decisive 1525 resistance against Cardinal Wolsey's hated Amicable Grant. Demanding a sixth of lay wealth without Parliament's approval to fund war in France, the levy landed amid a harsh trade slump leaving weavers hungry and unemployed. When the Duke of Norfolk asked who led the protesting crowd, Grene calmly answered that Poverty was their captain—framing defiance as desperate need rather than treason against the king. Facing thousands of united, peaceful workers and lacking a standing army, Henry cancelled the tax completely and blamed Wolsey. In exam essays on domestic weakness, this protest exposes how fragile Tudor authority remained. Do not mix it up with Robert Aske's 1536 Pilgrimage of Grace, triggered chiefly by religious change."
+    },
+    {
+      "num": 5,
+      "slug": "thomas_cromwell",
+      "name": "Thomas Cromwell, Earl of Essex",
+      "role": "Chief Minister, Vicegerent & Architect of Reform",
+      "dates": "Chief Minister 1532–1540",
+      "ktNum": 2,
+      "image": "/images/henry_viii_ministers/ki_thomas_cromwell_holbein_frick.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Engineered the Break with Rome using statute law inside the Reformation Parliament",
+        "Reformed Privy Council, Court of Augmentations, and royal finance (1534–40)",
+        "Fell in 1540 after the failed Anne of Cleves match and Norfolk's heresy plot"
+      ],
+      "dontMixUp": "Do not confuse Thomas Cromwell, Henry's chief minister executed in 1540, with Cardinal Wolsey, his former patron who fell in 1529.",
+      "script": "Thomas Cromwell, a lawyer rising from Wolsey's household to become Principal Secretary and Earl of Essex, served as Henry the Eighth's most transformative Chief Minister from 1532 until 1540. Unlike Wolsey, Cromwell used parliamentary statute law—rather than papal permission—to unlock the Break with Rome, steering Acts through the Reformation Parliament to establish royal supremacy. He reshaped Tudor government permanently, reorganising the Privy Council, bringing Wales into English law, and founding the Court of Augmentations to manage vast monastic wealth. Yet conservative rivals exploited Henry's fury over the 1540 Anne of Cleves marriage and Cromwell's evangelical leanings, destroying him via an Act of Attainder. For exam judgements on change, Cromwell built modern Tudor bureaucracy. Do not mix him up with Wolsey, who governed chiefly through personal church authority."
+    },
+    {
+      "num": 6,
+      "slug": "queen_anne_boleyn",
+      "name": "Queen Anne Boleyn",
+      "role": "Second Queen Consort & Evangelical Patron",
+      "dates": "Queen 1533–1536",
+      "ktNum": 2,
+      "image": "/images/henry_viii_ministers/ki_anne_boleyn_npg_portrait.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Refused to become Henry's mistress, driving Wolsey's fall and Rome's break",
+        "Married Henry in 1533, bore Princess Elizabeth, and backed reformist clerics",
+        "Executed for treason on 19 May 1536 after trumped-up adultery charges"
+      ],
+      "dontMixUp": "Do not confuse Anne Boleyn, executed after failing to produce a living son in 1536, with Jane Seymour, who bore Prince Edward in 1537.",
+      "script": "Queen Anne Boleyn, educated at European courts and drawn to evangelical reform, served as Henry the Eighth's second consort from 1533 until her execution in May 1536. Refusing to settle as a mere royal mistress, Anne insisted on lawful marriage—catalysing Cardinal Wolsey's downfall and forcing Henry to break with Rome so Archbishop Cranmer could crown her. She bore Princess Elizabeth in September 1533 and promoted reformist thinkers like Cranmer and Tyndale's ideas at court. Yet miscarriages, sharp political feuds, and Henry's roving eye toward Jane Seymour left Anne fatally exposed. Cromwell orchestrated swift treason and adultery charges that sent her to the scaffold on 19 May 1536. Her fall proves how quickly Tudor royal favour evaporated. Do not mix her up with Jane Seymour, Henry's third wife who delivered a son."
+    },
+    {
+      "num": 7,
+      "slug": "queen_jane_seymour",
+      "name": "Queen Jane Seymour",
+      "role": "Third Queen Consort & Mother of Edward VI",
+      "dates": "Queen 1536–1537",
+      "ktNum": 2,
+      "image": "/images/henry_viii_ministers/ki_jane_seymour_holbein_1536.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Married Henry eleven days after Anne Boleyn's execution in May 1536",
+        "Gave birth to legitimate male heir Prince Edward on 12 October 1537",
+        "Died twelve days later, remaining the sole wife buried beside Henry"
+      ],
+      "dontMixUp": "Do not confuse Jane Seymour, mother of the male heir Edward who died in childbirth, with Anne of Cleves, whose annulled marriage doomed Cromwell.",
+      "script": "Queen Jane Seymour became Henry the Eighth's third wife in May 1536, barely eleven days after Anne Boleyn's execution, and achieved the single goal that had obsessed the Tudor court for twenty-eight years. Quiet, dutiful, and sympathetic to Princess Mary and conservative faith, Jane adopted the motto ‘Bound to obey and serve’, offering Henry sharp calm after Anne's fiery reign. On 12 October 1537, she delivered a healthy legitimate son, Prince Edward, securing the male Tudor succession and earning enormous relief across the realm. Tragically, Jane died of childbed fever twelve days afterwards, prompting Henry to wear black and later request burial beside her at Windsor. In exam questions on the 1530s, Jane stabilises the dynasty. Do not mix her up with Anne of Cleves, whose marriage ended peacefully in 1540."
+    },
+    {
+      "num": 8,
+      "slug": "queen_anne_of_cleves",
+      "name": "Queen Anne of Cleves",
+      "role": "Fourth Queen Consort & ‘King’s Beloved Sister’",
+      "dates": "Marriage Jan–Jul 1540 · d. 1557",
+      "ktNum": 2,
+      "image": "/images/henry_viii_ministers/ki_anne_of_cleves_holbein_1539.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "German alliance match arranged by Cromwell to counter Catholic powers",
+        "Henry found the marriage disastrous, granting a quick annulment in July 1540",
+        "Awarded generous estates as ‘King's Beloved Sister’ while Cromwell lost his head"
+      ],
+      "dontMixUp": "Do not confuse Anne of Cleves, who negotiated a wealthy annulment and outlived Henry, with Catherine of Aragon, who fought annulment to her death.",
+      "script": "Queen Anne of Cleves, a German princess from a territory balancing between Catholic and Lutheran powers, briefly served as Henry the Eighth's fourth consort from January to July 1540. Thomas Cromwell arranged the match desperately after France and Spain signed the 1538 Treaty of Nice, threatening Catholic invasion of England. When France and Spain fell out again and Henry took an instant personal dislike to Anne after meeting her disguised in Rochester, the alliance lost its point. Anne wisely agreed to a swift annulment citing a prior betrothal, earning Hever Castle, rich pensions, and the title ‘King's Beloved Sister’. Yet the diplomatic embarrassment wrecked Henry's trust in Cromwell, handing triumph to Norfolk. Do not mix Anne of Cleves up with Catherine of Aragon, who resisted annulment fiercely until 1536."
+    },
+    {
+      "num": 9,
+      "slug": "duke_of_norfolk_thomas_howard",
+      "name": "Thomas Howard, 3rd Duke of Norfolk",
+      "role": "Leader of the Conservative Court Faction",
+      "dates": "Active 1509–1540 · d. 1554",
+      "ktNum": 2,
+      "image": "/images/henry_viii_ministers/ki_duke_of_norfolk_holbein.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "High-ranking Catholic nobleman who served as Earl Marshal and Lord Treasurer",
+        "Outmanoeuvred both Wolsey and Cromwell while crushing northern rebels in 1536",
+        "Advanced niece Catherine Howard yet lacked Cromwell's administrative skill"
+      ],
+      "dontMixUp": "Do not confuse the Duke of Norfolk, head of the conservative noble faction, with Thomas Cromwell, the reforming lawyer-minister Norfolk helped destroy.",
+      "script": "Thomas Howard, third Duke of Norfolk, was England's senior nobleman, Earl Marshal, and relentless leader of the conservative court faction throughout Henry the Eighth's reign. Resenting low-born upstarts seizing royal favour, Norfolk helped engineer the falls of both Cardinal Wolsey in 1529 and Thomas Cromwell in 1540, pushing his own nieces—first Anne Boleyn, later Catherine Howard—toward the king's side. Equally vital was his military dependability: Norfolk defused the 1525 Suffolk tax protest and used tactical promises at Doncaster in 1536 to disperse the Pilgrimage of Grace without losing a battle. Even so, Norfolk never possessed Cromwell's talent for day-to-day administration or royal finance. For exam questions on court faction, he represents traditional noble survival. Do not mix him up with Cromwell, the skilled bureaucrat he brought down."
+    },
+    {
+      "num": 10,
+      "slug": "elizabeth_barton_nun_of_kent",
+      "name": "Elizabeth Barton (‘the Nun of Kent’)",
+      "role": "Popular Catholic Visionary & Critic",
+      "dates": "Prophecies 1525–1534",
+      "ktNum": 3,
+      "image": null,
+      "voiceKey": "female_historian",
+      "facts": [
+        "Former Kentish servant who became a Benedictine nun drawing huge crowds",
+        "Prophesied Henry would lose his throne within months if he married Anne Boleyn",
+        "Executed via Cromwell's Act of Attainder in April 1534, silencing popular dissent"
+      ],
+      "dontMixUp": "Do not confuse Elizabeth Barton, a popular visionary silenced by Attainder in 1534, with Margaret Roper, Thomas More's scholarly humanist daughter.",
+      "script": "Elizabeth Barton, known widely as the Nun of Kent, rose from working as a Kentish farm servant to become the Tudor regime's most unsettling popular voice against royal divorce. After recovering from a severe illness in 1525, Barton joined a Benedictine convent and attracted thousands—including nobles and clergy—with prophecies spoken in plain English. Boldly warning Henry to his face that marrying Anne Boleyn would cost him his crown and life within months, Barton linked popular faith directly to royal legitimacy. Alarmed as the Break with Rome unfolded, Cromwell interrogated her associates, forced public penance, and passed a special Act of Attainder sending Barton to execution in April 1534. Her fate shows the Crown feared grassroots speech. Do not mix her up with Margaret Roper, who resisted quietly within elite humanist circles."
+    },
+    {
+      "num": 11,
+      "slug": "bishop_john_fisher",
+      "name": "Bishop John Fisher of Rochester",
+      "role": "Catholic Bishop & Sole Episcopal Objector",
+      "dates": "Opposition 1527–1535",
+      "ktNum": 3,
+      "image": "/images/henry_viii_ministers/ki_john_fisher_holbein.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Renowned humanist theologian, Cambridge chancellor, and Catherine's adviser",
+        "Only one of England's twenty-six bishops to refuse the 1534 Oath of Succession",
+        "Named a cardinal by the Pope before Henry executed him on 22 June 1535"
+      ],
+      "dontMixUp": "Do not confuse Bishop John Fisher, the sole senior churchman who died opposing Supremacy, with Archbishop Thomas Cranmer, who enforced it.",
+      "script": "Bishop John Fisher of Rochester was a respected humanist scholar, Chancellor of Cambridge, and the sole English bishop brave enough to defy Henry the Eighth's Break with Rome to the death. Acting as Queen Catherine's fearless defender at Blackfriars, Fisher openly compared himself to John the Baptist confronting King Herod over an unlawful marriage. When Parliament required the 1534 Oath of Succession recognising Henry's Supremacy, Fisher stood utterly alone—one bishop out of twenty-six—refusing to swear. Furious after Pope Paul the Third made the imprisoned scholar a cardinal, Henry ordered Fisher beheaded on 22 June 1535, two weeks before More. Exam essays use Fisher to show principled yet isolated Church opposition. Do not mix him up with Thomas Cranmer, the reformist archbishop who secured Henry's annulment."
+    },
+    {
+      "num": 12,
+      "slug": "sir_thomas_more",
+      "name": "Sir Thomas More",
+      "role": "Humanist Author & Former Lord Chancellor",
+      "dates": "Chancellor 1529–1532 · d. 1535",
+      "ktNum": 3,
+      "image": "/images/henry_viii_ministers/ki_sir_thomas_more_holbein_1527.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Famous author of Utopia appointed Lord Chancellor after Wolsey fell (1529)",
+        "Resigned in May 1532 over Church changes and maintained strict silence on oaths",
+        "Executed on 6 July 1535 after Richard Rich's testimony; shocked Europe"
+      ],
+      "dontMixUp": "Do not confuse Sir Thomas More, the Catholic Chancellor executed in 1535, with Thomas Cromwell, the minister who questioned him and oversaw his trial.",
+      "script": "Sir Thomas More, celebrated humanist author of Utopia, succeeded Cardinal Wolsey as Lord Chancellor in 1529 before becoming the most famous martyr of Henry the Eighth's Reformation. Troubled deeply by growing attacks on papal authority, More resigned silently in May 1532, hoping careful legal silence would spare him royal wrath. Yet Cromwell knew More's European prestige lent dangerous moral weight to critics. Imprisoned in the Tower for refusing the 1534 Oath of Succession, More refused to explain his thoughts until Solicitor-General Richard Rich swore More had privately denied Parliament's power to make Henry head of the Church. Beheaded on 6 July 1535, More blackened Henry's image across Europe and hushed domestic dissent. Do not mix him up with Thomas Cromwell, his sharp legal prosecutor."
+    },
+    {
+      "num": 13,
+      "slug": "margaret_roper",
+      "name": "Margaret Roper",
+      "role": "Humanist Scholar & Daughter of Thomas More",
+      "dates": "1534–1535 Crisis · d. 1544",
+      "ktNum": 3,
+      "image": "/images/henry_viii_ministers/ki_margaret_roper_holbein.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Brilliant Renaissance scholar who published translations in Latin and English",
+        "Visited Thomas More in the Tower, preserving his letters and final arguments",
+        "Bribed the bridge guard to rescue More's severed head after July 1535"
+      ],
+      "dontMixUp": "Do not confuse Margaret Roper, who defended her father quietly through learning and loyalty, with Elizabeth Barton, who preached public prophecy.",
+      "script": "Margaret Roper, eldest daughter of Sir Thomas More, embodies both Tudor female humanist excellence and how devout Catholic families navigated danger under Cromwell's surveillance. Fluent in Greek and Latin, she became the first non-royal Englishwoman to publish a book translation, impressing scholars across Europe. During More's fifteen months inside the Tower of London, Margaret visited him repeatedly, debated conscience bravely through letters, and preserved his prison writings for future generations—even though she took a carefully worded oath herself to keep her household safe. After his execution in July 1535, she boldly retrieved More's head from London Bridge spikes and kept it reverently. On Paper Two, Margaret enriches views of opposition beyond public martyrs. Do not mix her up with Elizabeth Barton, who denounced the king openly."
+    },
+    {
+      "num": 14,
+      "slug": "archbishop_thomas_cranmer",
+      "name": "Archbishop Thomas Cranmer",
+      "role": "Reformist Archbishop of Canterbury",
+      "dates": "Archbishop 1533–1540+",
+      "ktNum": 3,
+      "image": "/images/henry_viii_ministers/ki_thomas_cranmer_flicke.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Suggested asking European universities to back Henry's annulment (1529)",
+        "Annulled Catherine's marriage (May 1533) and crowned Anne Boleyn",
+        "Supported the 1539 English Great Bible inside every parish church"
+      ],
+      "dontMixUp": "Do not confuse Archbishop Cranmer, Henry's loyal reformist prelate, with Bishop John Fisher, who died rejecting the royal supremacy.",
+      "script": "Archbishop Thomas Cranmer served as Archbishop of Canterbury from 1533, giving Henry the Eighth vital spiritual cover for his marriages and Break with Rome while quietly steering England toward Protestant worship. First catching Henry's notice in 1529 by proposing European universities judge the marriage scripturally, Cranmer rose rapidly to annul Catherine of Aragon's union in May 1533 and crown Anne Boleyn. Although Henry retained conservative Catholic doctrine in the 1539 Six Articles, Cranmer worked alongside Cromwell to plant an English Great Bible inside every parish church so ordinary worshippers could read scripture directly. For exam essays on doctrinal change, Cranmer represents gradual transformation beneath traditional ritual. Do not mix him up with Bishop John Fisher, who chose death over accepting royal supremacy."
+    },
+    {
+      "num": 15,
+      "slug": "robert_aske_pilgrimage_of_grace",
+      "name": "Robert Aske & the Northern Pilgrims",
+      "role": "Captain of the 1536 Pilgrimage of Grace",
+      "dates": "Revolt Oct 1536–Jul 1537",
+      "ktNum": 3,
+      "image": null,
+      "voiceKey": "male_historian",
+      "facts": [
+        "Yorkshire lawyer uniting around 30,000 pilgrims under the Five Wounds banner",
+        "Demanded restored monasteries, Cromwell's fall, and northern protection",
+        "Dispersed peacefully after Norfolk's promises before execution in July 1537"
+      ],
+      "dontMixUp": "Do not confuse Robert Aske, whose disciplined northern army disbanded on royal promises in 1536, with John Grene, who won a tax U-turn in Suffolk in 1525.",
+      "script": "Robert Aske, a Yorkshire lawyer, became chief captain of the 1536 Pilgrimage of Grace—the largest, best-disciplined popular rebellion of the Tudor century. Gathering around 30,000 northern commons, gentry, and clergy marching beneath the banner of Christ's Five Wounds, Aske insisted protesters were loyal pilgrims targeting ‘evil councillors’ like Thomas Cromwell, not Henry himself. Holding York and facing only 8,000 royal soldiers under the Duke of Norfolk, Aske stopped bloodshed by signing the Doncaster truce after promises of pardon and a northern parliament. When splinter revolts erupted early in 1537, Henry broke faith, arrested Aske, and hanged him in chains at York. In exam essays on why rebellions failed, trusting an anointed king doomed Aske. Do not mix him up with John Grene, whose 1525 Suffolk protest succeeded."
+    },
+    {
+      "num": 16,
+      "slug": "displaced_nuns_friars_alms_poor",
+      "name": "Displaced Nuns, Friars & Alms-Poor",
+      "role": "Social Victims of the 1536–40 Dissolutions",
+      "dates": "Dissolutions 1536–1540",
+      "ktNum": 3,
+      "image": null,
+      "voiceKey": "female_historian",
+      "facts": [
+        "Around 2,000 former nuns received tiny pensions, often just two pounds yearly",
+        "Roughly 1,800 friars were turned out landless with virtually zero pension support",
+        "Sacked servants and poor villagers lost parish charity, hospitals, and shelter"
+      ],
+      "dontMixUp": "Do not confuse these dispossessed groups with the gentry buyers like Sir William Sharington who profited enormously from cheap monastic estates.",
+      "script": "The displaced nuns, friars, and alms-poor of 1536 to 1540 capture the human cost behind Henry the Eighth's closure of over 800 religious houses. While wealthy abbots often secured comfortable pensions and gentry buyers snapped up manors through the Court of Augmentations, ordinary residents fared brutally. Around 2,000 nuns—forbidden to marry under Henry's 1539 Six Articles—often survived on just two pounds a year, closing vital centres of female learning for generations. Roughly 1,800 landless friars received no pensions whatsoever, while thousands of monastic servants, tenant farmers facing higher rents, and sick or hungry villagers lost charity, medicine, and travellers' lodgings. Exam answers on social impact balance Crown profit against deepening vagabondage. Do not mix them up with new gentry landowners who grew rich from the same lands."
+    }
+  ]
+}

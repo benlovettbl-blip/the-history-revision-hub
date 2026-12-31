@@ -1,0 +1,97 @@
+{
+  "unitId": "ks1_toys_homes_seaside",
+  "id": "ks1_toys_homes_seaside_unit_cover",
+  "mode": "unit_cover_intro",
+  "isOverture": true,
+  "ctaLabel": "Unit Trailer · The Big Story",
+  "matchSourceIds": ["ks1_toys_homes_seaside_unit_cover"],
+  "title": "Toys, Homes & Holidays — The Big Story",
+  "eyebrow": "KS1 HISTORY DETECTIVES • LIVING MEMORY",
+  "image": "/units/ks1_toys_homes_seaside/assets/seaside_pier_uk.jpg",
+  "credit": "Archival & Heritage Photography (Public Domain / CC0)",
+  "coldOpenSec": 1.4,
+  "actSwellSec": 0.45,
+  "turnPauseSec": 0.16,
+  "finalLingerSec": 2.0,
+  "openingTitle": {
+    "eyebrow": "KS1 HISTORY • THEN & NOW",
+    "title": "Toys, Homes & Holidays",
+    "subtitle": "How did grandparents play, live, and visit the beach long ago?"
+  },
+  "closingTitle": {
+    "eyebrow": "LIVING MEMORY • THEN & NOW",
+    "title": "What has changed — and what stayed the same?",
+    "tagline": "Six Lessons • Look Closer"
+  },
+  "scorePrompt": "Create a 65-second strictly instrumental sunny, cheerful British seaside-holiday storybook soundtrack for young children ages 5 to 7. Strictly NO vocals, NO singing. Bright glockenspiel, warm acoustic guitar, playful pizzicato strings, and soft brush drums drifting along at 92 BPM like a happy afternoon walk on a British pier, finishing on a cosy gentle major chord. Mixed softly for clear voiceover.",
+  "endDilemma": {
+    "eyebrow": "CLASS TALK • 60 SECONDS",
+    "question": "If you packed a suitcase for a holiday long ago, what would you take — and what modern gadget would stay at home?",
+    "tip": "Think about toys, phones, cameras, and how families travelled to the seaside!",
+    "bookendNote": "Talk with a partner before exploring Lesson 1!"
+  },
+  "beats": [
+    {
+      "id": "b1",
+      "label": "1. Off to the Pier",
+      "eraBadge": "SEASIDE HOLIDAYS",
+      "speaker": "Storyteller",
+      "voiceKey": "ks2_storyteller_female",
+      "style": "sunny, warm, cheerful British primary storyteller for ages 5 to 7",
+      "image": "/units/ks1_toys_homes_seaside/assets/seaside_pier_uk.jpg",
+      "objectPosition": "55% 44%",
+      "startScale": 1.15,
+      "scale": 1.32,
+      "originX": 55,
+      "originY": 44,
+      "text": "Picture hopping onto a busy train for a trip to Brighton Pier — bright flags flying, sea air whistling, and pebbles crunching under your shoes!"
+    },
+    {
+      "id": "b2",
+      "label": "2. Toys Without Batteries",
+      "eraBadge": "OLD TOYS",
+      "speaker": "Detective",
+      "voiceKey": "ks2_storyteller_male",
+      "style": "warm, gentle, playful British primary storyteller",
+      "image": "/units/ks1_toys_homes_seaside/assets/teddy_bear_1903.jpg",
+      "fit": "contain",
+      "startScale": 0.94,
+      "scale": 1.05,
+      "cutMode": "hard",
+      "text": "No flashing screens here — just a fluffy golden bear stitched over a hundred years ago, with a shiny brass button clipped in one ear!"
+    },
+    {
+      "id": "b3",
+      "label": "3. Donkey Rides on the Sand",
+      "eraBadge": "HOLIDAY TRADITIONS",
+      "speaker": "Storyteller",
+      "voiceKey": "ks2_storyteller_female",
+      "style": "warm, smiling British primary storyteller",
+      "image": "/units/ks1_toys_homes_seaside/assets/donkey_rides_scarb.jpg",
+      "objectPosition": "48% 72%",
+      "startScale": 1.12,
+      "scale": 1.3,
+      "originX": 48,
+      "originY": 72,
+      "cutMode": "crossfade",
+      "text": "Even on misty British mornings, children still lined up by the tide for gentle donkey rides — just like their grandparents did!"
+    },
+    {
+      "id": "b4",
+      "label": "4. Spot the Clues",
+      "eraBadge": "THEN & NOW",
+      "speaker": "Detective",
+      "voiceKey": "ks2_storyteller_male",
+      "style": "bright, encouraging British primary storyteller",
+      "image": "/units/ks1_toys_homes_seaside/assets/seaside_pier_uk.jpg",
+      "objectPosition": "50% 50%",
+      "startScale": 1.06,
+      "scale": 1.0,
+      "originX": 50,
+      "originY": 50,
+      "cutMode": "dip-black",
+      "scoreDrop": true,
+      "text": "Ready to become a time detective? Let’s compare old wooden toys, cosy kitchens, and seaside snapshots with your own life today!"
+    }
+  ]
+}

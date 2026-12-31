@@ -1331,12 +1331,16 @@ window.unitData = {
               {
                 "label": "Source A",
                 "text": "By 1927, department stores brimmed with gleaming refrigerators and radios bought effortlessly through monthly instalments. Families enjoyed comfort unimaginable ten years earlier.",
-                "provenance": "New York business magazine, 1927."
+                "provenance": "New York business magazine, 1927.",
+                "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_1_exam_src_1_44729f.mp3",
+                "studio_voice_label": "US Primary Source"
               },
               {
                 "label": "Source B",
                 "text": "Families bought shining goods on credit, yet weekly pay barely kept ahead of instalments. Behind cheerful advertisements sat rising debt and anxious merchants.",
-                "provenance": "Consumer economist report, 1928."
+                "provenance": "Consumer economist report, 1928.",
+                "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_1_exam_src_2_d277f0.mp3",
+                "studio_voice_label": "US Primary Source"
               }
             ],
             "model": "<p>Source B strongly supports Source A on the basic mechanics of the 1920s consumer boom, yet sharply challenges Source A’s glowing judgement about its benefits. First, both sources agree clearly that hire-purchase credit transformed everyday shopping. Source A describes department stores brimming with “gleaming refrigerators and radios bought effortlessly through monthly instalments”, while Source B similarly notes families “bought shining goods on credit”—confirming consumer borrowing powered booming retail sales.</p><p>Nevertheless, the two sources differ markedly in emphasis and verdict. Source A paints an enthusiastic picture of effortless comfort and booming confidence, reflecting its upbeat 1927 business magazine audience. By contrast, Source B stresses financial fragility beneath the surface, warning that “weekly pay barely kept ahead of instalments” and exposing “rising debt and anxious merchants”.</p><p>Overall, Source B offers partial support: it confirms Source A’s factual claim about widespread credit-fuelled buying, yet strongly limits Source A’s optimistic view that prosperity felt safe or effortless for ordinary families.</p>",
@@ -2696,12 +2700,16 @@ window.unitData = {
               {
                 "label": "Source A",
                 "text": "The moving belt turns unskilled men into fast builders earning five dollars daily. Cars roll off cheap enough that workers themselves drive home proudly.",
-                "provenance": "Ford Motor Company publicity sheet, 1925."
+                "provenance": "Ford Motor Company publicity sheet, 1925.",
+                "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_2_exam_src_1_28bede.mp3",
+                "studio_voice_label": "US Primary Source"
               },
               {
                 "label": "Source B",
                 "text": "Men stand ten hours repeating one bolted twist until wrists ache and minds go numb. Pay looks fair, yet anyone pausing loses his place immediately.",
-                "provenance": "Detroit auto worker letter, 1926."
+                "provenance": "Detroit auto worker letter, 1926.",
+                "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_2_exam_src_2_3ed931.mp3",
+                "studio_voice_label": "US Primary Source"
               }
             ],
             "model": "<p>Source B agrees with Source A on the basic pay and efficiency of Ford’s moving assembly line, yet sharply rejects Source A’s glowing claim that factory life felt empowering. Both sources confirm that Ford combined high daily wages with fast, conveyor-belt assembly. Source A praises “unskilled men” earning “five dollars daily”, while Source B similarly acknowledges that “pay looks fair” inside the fast-paced plant.</p><p>Beyond pay, however, the two accounts differ sharply in human experience. Source A—promotional Ford publicity—presents proud workers buying their own cars and thriving under modern efficiency. Source B, written by an ordinary Detroit auto worker, reveals gruelling monotony and fear: “ten hours repeating one bolted twist until wrists ache and minds go numb”, adding that “anyone pausing loses his place immediately”.</p><p>Overall, Source B offers only limited support to Source A. It validates Ford’s headline pay structure and mechanical speed, yet exposes the exhausting human toll concealed inside cheerful company advertising.</p>",
@@ -4071,12 +4079,16 @@ window.unitData = {
               {
                 "label": "Source A",
                 "text": "Young women bob their hair, cast off chaperones, and type briskly downtown before dancing to jazz at midnight. A bold new era of equality has dawned.",
-                "provenance": "New York fashion magazine, 1926."
+                "provenance": "New York fashion magazine, 1926.",
+                "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_3_exam_src_1_b997bf.mp3",
+                "studio_voice_label": "US Primary Source"
               },
               {
                 "label": "Source B",
                 "text": "Out on Iowa farms, mothers still scrub floors, mend shirts, and milk cows before dawn. City flappers fill cinema screens, not ordinary kitchen porches.",
-                "provenance": "Rural farm wife diary, 1927."
+                "provenance": "Rural farm wife diary, 1927.",
+                "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_3_exam_src_2_60b42e.mp3",
+                "studio_voice_label": "US Archive Voice"
               }
             ],
             "model": "<p>Source B gives only slight support to Source A, agreeing narrowly that flappers existed publicly while strongly contradicting Source A’s claim that a “bold new era of equality” reshaped American women broadly. First, both sources recognise the visible modern image of the flapper. Source A celebrates young women bobbing their hair and “dancing to jazz”, while Source B concedes that “city flappers fill cinema screens”—confirming the style captured national media attention.</p><p>However, the two sources differ drastically over how typical that freedom actually was. Source A, written for a fashionable New York magazine, generalises wealthy urban youth to imply universal liberation. By contrast, Source B—a rural farm wife’s diary—highlights unbroken traditional labour: “mothers still scrub floors, mend shirts, and milk cows before dawn”, stressing real kitchens changed far less than Hollywood screens suggested.</p><p>Overall, Source B provides very limited support to Source A: it accepts the flapper as a famous cultural symbol, yet strongly challenges Source A’s sweeping conclusion about equality for ordinary American women.</p>",
@@ -5460,12 +5472,16 @@ window.unitData = {
               {
                 "label": "Source A",
                 "text": "Wheat rots unsold in our barns while the banker nails foreclosure notices onto the fence. Every town radio boasts of riches that never reach our muddy lane.",
-                "provenance": "Kansas farmer letter, 1925."
+                "provenance": "Kansas farmer letter, 1925.",
+                "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_4_exam_src_1_41f892.mp3",
+                "studio_voice_label": "US Primary Source"
               },
               {
                 "label": "Source B",
                 "text": "Northern mills gave my brother work, yet landlords charge double rent for cramped rooms and foremen pay us less than white men beside the same furnace.",
-                "provenance": "Black factory worker interview, Chicago, 1926."
+                "provenance": "Black factory worker interview, Chicago, 1926.",
+                "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_4_exam_src_2_2b66a0.mp3",
+                "studio_voice_label": "US Primary Source"
               }
             ],
             "model": "<p>Source B substantially supports Source A’s central theme that 1920s prosperity bypassed large groups, even though the two sources describe distinct communities and different causes of hardship. Both authors agree clearly that celebrated boom riches never reached ordinary struggling citizens. Source A bitterly contrasts “riches that never reach our muddy lane” against bank foreclosure, while Source B similarly exposes exploitation—paying “double rent” and receiving lower wages “beside the same furnace”.</p><p>Nevertheless, the sources differ in location, group, and specific mechanism of suffering. Source A reflects rural agricultural collapse caused by unsold wheat surpluses and crippling debt in Kansas. By contrast, Source B shifts focus to urban industrial Chicago, revealing how racial discrimination constrained Black migrants even when factory jobs were available.</p><p>Overall, Source B strongly reinforces Source A’s wider judgement: although affecting different populations in contrasting settings, both prove that unfairness and hardship persisted sharply beneath glowing 1920s boom headlines throughout the entire decade. Placing Kansas fields beside Chicago mills proves exclusion crossed both race and region in the 1920s.</p>",
@@ -6825,12 +6841,16 @@ window.unitData = {
               {
                 "label": "Source A",
                 "text": "Saloons stand padlocked along Main Street, workers bring full pay packets home to their families, and public drunkenness has fallen sharply.",
-                "provenance": "Anti-Saloon League pamphlet, 1923."
+                "provenance": "Anti-Saloon League pamphlet, 1923.",
+                "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_5_exam_src_1_fa09b4.mp3",
+                "studio_voice_label": "US Primary Source"
               },
               {
                 "label": "Source B",
                 "text": "Every policeman knows where three speakeasies pour gin behind fake flower shops. Capone’s men shoot rivals openly while bribes silence courtroom judges.",
-                "provenance": "Chicago newspaper editorial, 1929."
+                "provenance": "Chicago newspaper editorial, 1929.",
+                "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_5_exam_src_2_53b1e6.mp3",
+                "studio_voice_label": "US Primary Source"
               }
             ],
             "model": "<p>Source B sharply contradicts Source A, providing very little support for the claim that Prohibition successfully cleaned up American towns. Both sources implicitly confirm that open legal saloons vanished under the 18th Amendment—Source A remarks “saloons stand padlocked”, while Source B describes drinking hidden “behind fake flower shops”—yet their conclusions clash completely.</p><p>Source A, an upbeat 1923 Anti-Saloon League pamphlet, highlights early measurable positives: sober workers bringing “full pay packets home” and falling public drunkenness. By contrast, the 1929 Chicago editorial in Source B exposes catastrophic breakdown six years later: police turning blind eyes to speakeasies, open gangland killings by “Capone’s men”, and bribes silencing “courtroom judges”.</p><p>Overall, Source B offers minimal support to Source A. It acknowledges the closure of legal front-street bars, yet utterly rejects Source A’s optimistic verdict by revealing thriving illegal supply, violence, and deep corruption across major cities. By 1929, public confidence in federal law enforcement had suffered severe lasting damage.</p>",
@@ -8208,12 +8228,16 @@ window.unitData = {
               {
                 "label": "Source A",
                 "text": "Strict immigration quotas protect American wages, preserve traditional values, and bar foreign agitators from poisoning our peaceful towns.",
-                "provenance": "Congressional speech backing the 1924 Quota Act."
+                "provenance": "Congressional speech backing the 1924 Quota Act.",
+                "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_6_exam_src_1_93ca85.mp3",
+                "studio_voice_label": "US Primary Source"
               },
               {
                 "label": "Source B",
                 "text": "Two Italian workers faced an angry judge calling them foreign anarchists despite weak evidence. Fear of newcomers corrupted justice itself.",
-                "provenance": "Defence lawyer protest on Sacco–Vanzetti, 1927."
+                "provenance": "Defence lawyer protest on Sacco–Vanzetti, 1927.",
+                "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_6_exam_src_2_330459.mp3",
+                "studio_voice_label": "US Primary Source"
               }
             ],
             "model": "<p>Source B provides very limited support to Source A: both acknowledge fierce 1920s suspicion toward European immigrants and radicals, yet they interpret its impact in completely opposite ways. Source A warns of “foreign agitators… poisoning our peaceful towns”, while Source B describes an angry judge labelling two Italians “foreign anarchists”—confirming anti-foreign anxiety dominated public life.</p><p>However, the sources clash sharply on whether that attitude protected America. Speaking to pass the 1924 Quota Act, Source A presents restrictions as sensible defence of wages and “traditional values”. By contrast, Source B—a protest over the Sacco–Vanzetti case—condemns the exact same hostility as toxic prejudice that “corrupted justice itself”, leading to execution despite weak physical proof.</p><p>Overall, Source B barely supports Source A: it verifies the strength of anti-immigrant fear, yet rejects Source A’s view that such intolerance was justified or protective. Far from safeguarding peaceful towns, suspicion fuelled deep bitterness and global condemnation after the 1927 executions. Together they show fear of outsiders shaped both lawmaking and courtroom verdicts during the 1920s.</p>",
@@ -9583,12 +9607,16 @@ window.unitData = {
               {
                 "label": "Source A",
                 "text": "Elevator boys and shopkeepers borrowed blindly to chase quick share profits. Once panic whispered, everyone scrambled for the exit at the same moment.",
-                "provenance": "Wall Street broker memoir, 1931."
+                "provenance": "Wall Street broker memoir, 1931.",
+                "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_7_exam_src_1_28e53a.mp3",
+                "studio_voice_label": "US Primary Source"
               },
               {
                 "label": "Source B",
                 "text": "Factories piled up unsold radios and cars months before October. Ordinary families could not buy everything produced, leaving company profits dangerously hollow.",
-                "provenance": "US Senate economic inquiry, 1933."
+                "provenance": "US Senate economic inquiry, 1933.",
+                "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_7_exam_src_2_42756e.mp3",
+                "studio_voice_label": "US Primary Source"
               }
             ],
             "model": "<p>Source B offers partial, complementary support to Source A: both agree that the boom hid fatal weaknesses before October 1929, yet each identifies a completely different primary cause behind the collapse. Both confirm that appearances of unstoppable wealth concealed sudden danger—Source A describes gamblers scrambling “for the exit”, while Source B calls company profits “dangerously hollow”.</p><p>However, the two sources differ sharply in their explanations. Source A—a Wall Street broker’s memoir—focuses strictly on stock-market psychology and reckless margin speculation by ordinary buyers chasing “quick share profits”. By contrast, Source B’s Senate inquiry looks underneath Wall Street toward structural economic flaws: overproduction of “unsold radios and cars” and weak consumer spending caused by uneven wages.</p><p>Overall, Source B supports Source A partially as a deeper companion explanation rather than an identical argument: weak demand hollowed out companies first, while speculative panic finally lit the October 1929 fuse. Both flaws worked together to devastate the US economy.</p>",
@@ -10964,12 +10992,16 @@ window.unitData = {
               {
                 "label": "Source A",
                 "text": "Rows of silent men queue outside soup kitchens while children patch leaking roofs inside our park Hooverville. Nobody asks for luxury—only honest work.",
-                "provenance": "Social worker report, Seattle, 1932."
+                "provenance": "Social worker report, Seattle, 1932.",
+                "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_8_exam_src_1_2f3257.mp3",
+                "studio_voice_label": "US Primary Source"
               },
               {
                 "label": "Source B",
                 "text": "Though times remain sharp, local charities and neighbours share bread freely. Our community keeps dignity alive without waiting for distant bureaucrats.",
-                "provenance": "Midwestern town editor, 1931."
+                "provenance": "Midwestern town editor, 1931.",
+                "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_8_exam_src_2_5f3162.mp3",
+                "studio_voice_label": "US Primary Source"
               }
             ],
             "model": "<p>Source B gives only slight support to Source A: both acknowledge severe hardship requiring charitable food, yet they disagree starkly over how effectively local communities managed the crisis. Both accept families lacked essentials—Source A describes men queuing at “soup kitchens”, while Source B mentions neighbours sharing “bread freely” because “times remain sharp”.</p><p>Beyond that narrow overlap, the two sources diverge sharply in scale and political message. Source A—a 1932 Seattle social worker’s report written at the Depression’s bleakest depth—stresses crushing systemic misery inside leaking shanties of a “park Hooverville”. By contrast, Source B—a smaller-town 1931 editorial—reflects traditional conservative faith in “local charities” protecting dignity “without waiting for distant bureaucrats”.</p><p>Overall, Source B barely supports Source A: it concedes economic pain existed, yet understates the overwhelming urban poverty that soon exhausted every local charity across America by 1932. Local volunteer chests could never cope once 12 million citizens lacked wages. By late 1932, collapsing city tax revenues drained private charity completely dry.</p>",
@@ -12339,12 +12371,16 @@ window.unitData = {
               {
                 "label": "Source A",
                 "text": "Hoover clung stubbornly to rugged individualism while veterans slept in mud outside the Capitol. Sending troops with tear gas sealed his defeat.",
-                "provenance": "Democratic campaign flyer, autumn 1932."
+                "provenance": "Democratic campaign flyer, autumn 1932.",
+                "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_9_exam_src_1_9fcd3b.mp3",
+                "studio_voice_label": "US Primary Source"
               },
               {
                 "label": "Source B",
                 "text": "Federal funds cannot replace local duty overnight. Hoover did build the Hoover Dam and fund emergency loans, though the Capitol clash wrecked his public image.",
-                "provenance": "Republican newspaper review, 1933."
+                "provenance": "Republican newspaper review, 1933.",
+                "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_9_exam_src_2_1a9818.mp3",
+                "studio_voice_label": "US Primary Source"
               }
             ],
             "model": "<p>Source B offers balanced, partial support to Source A: both strongly agree that dispersing the Bonus Marchers fatally ruined Hoover’s public standing in 1932, yet they differ sharply over whether Hoover simply refused to act during the Depression. First, both sources highlight the decisive political blow in Washington—Source A calls “tear gas” the moment that “sealed his defeat”, while Source B plainly concedes “the Capitol clash wrecked his public image”.</p><p>Beyond that event, however, the sources clash significantly in judgement. Source A, a partisan Democratic campaign flyer, portrays Hoover as completely callous and frozen behind “rugged individualism”. By contrast, Source B—a Republican newspaper review—defends Hoover’s record by citing concrete action: building the “Hoover Dam” and launching “emergency loans” through the Reconstruction Finance Corporation while upholding traditional federal limits.</p><p>Overall, Source B supports Source A on the fatal impact of the Bonus March clash, yet substantially moderates Source A’s hostile verdict that Hoover did nothing at all.</p>",
@@ -13722,12 +13758,16 @@ window.unitData = {
               {
                 "label": "Source A",
                 "text": "CCC camps sent young men home healthier, sending twenty-five dollars monthly to starving mothers. Across the Tennessee Valley, TVA lights finally glow inside cabins.",
-                "provenance": "Federal New Deal report, 1935."
+                "provenance": "Federal New Deal report, 1935.",
+                "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_10_exam_src_1_101684.mp3",
+                "studio_voice_label": "US Primary Source"
               },
               {
                 "label": "Source B",
                 "text": "AAA cheques rewarded rich landowners while Black sharecroppers got evicted from plowed fields. Paying farmers to destroy food while children starve looks mad.",
-                "provenance": "Southern tenant farmer letter, 1934."
+                "provenance": "Southern tenant farmer letter, 1934.",
+                "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_10_exam_src_2_df2992.mp3",
+                "studio_voice_label": "US Primary Source"
               }
             ],
             "model": "<p>Source B provides very limited support to Source A, confirming only that New Deal agencies reshaped rural life sharply while clashing sharply over whether they helped poor families fairly. Source A celebrates tangible improvements delivered by the CCC and TVA—young men sending “twenty-five dollars monthly to starving mothers” and electric lights glowing inside once-dark cabins—showing genuine practical relief.</p><p>By contrast, Source B exposes painful unintended harm caused by a different First New Deal agency, the AAA. Written by a southern tenant farmer in 1934, it reveals that government subsidies went straight to “rich landowners” who then evicted “Black sharecroppers”, while destroying cotton and pigs during widespread hunger felt “mad”.</p><p>Overall, Source B gives slight support at best: it shows federal intervention touched everyday rural poverty, yet strongly challenges Source A’s positive tone by proving key policies actually worsened suffering for America’s poorest tenants. Alphabet agencies delivered uneven fairness across rural communities. Comparing both confirms First New Deal programmes delivered uneven fairness across rural states.</p>",
@@ -15106,12 +15146,16 @@ window.unitData = {
               {
                 "label": "Source A",
                 "text": "New WPA schools and bridges serve every county, while elderly parents receive Social Security cheques with quiet dignity instead of begging neighbours.",
-                "provenance": "New Deal supporter pamphlet, 1938."
+                "provenance": "New Deal supporter pamphlet, 1938.",
+                "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_11_exam_src_1_6eee02.mp3",
+                "studio_voice_label": "US Primary Source"
               },
               {
                 "label": "Source B",
                 "text": "Cutting federal spending in 1937 threw millions back onto relief queues overnight. Only wartime orders in 1940–41 finally emptied unemployment offices.",
-                "provenance": "Modern economic historian summary."
+                "provenance": "Modern economic historian summary.",
+                "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_11_exam_src_2_305938.mp3",
+                "studio_voice_label": "US Primary Source"
               }
             ],
             "model": "<p>Source B provides only limited support to Source A, recognising federal spending drove activity while sharply questioning whether the Second New Deal achieved lasting recovery on its own. Source A praises landmark institutional gains that reshaped daily life: “new WPA schools and bridges” alongside “Social Security cheques” protecting elderly citizens from humiliation and poverty.</p><p>By contrast, Source B shifts focus to employment volatility and ultimate recovery. Written with hindsight in 1942, it reveals that the moment Roosevelt trimmed budgets in 1937, “millions” tumbled “back onto relief queues overnight”—arguing forcefully that peacetime New Deal agencies never restored full employment and only “wartime orders in 1940–41” finally solved mass joblessness.</p><p>Overall, Source B gives only narrow support to Source A: it accepts the Second New Deal delivered valuable buildings and lasting welfare security, yet strongly challenges any claim that it ended the Great Depression cleanly by itself. Full employment arrived only once rearmament transformed US industry. Together they separate lasting welfare reform from incomplete peacetime recovery.</p>",
@@ -16476,12 +16520,16 @@ window.unitData = {
               {
                 "label": "Source A",
                 "text": "Roosevelt’s meddling agencies trample state rights and punish hardworking business leaders. Our Supreme Court stands proudly between liberty and tyranny.",
-                "provenance": "American Liberty League leaflet, 1935."
+                "provenance": "American Liberty League leaflet, 1935.",
+                "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_12_exam_src_1_3e75a8.mp3",
+                "studio_voice_label": "US Primary Source"
               },
               {
                 "label": "Source B",
                 "text": "Ordinary elders starve while Roosevelt coddles wealthy bankers. Share the fortunes cleanly now and pay retired folks two hundred dollars monthly.",
-                "provenance": "Townsend & Long rally speech, 1935."
+                "provenance": "Townsend & Long rally speech, 1935.",
+                "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_12_exam_src_2_1f1314.mp3",
+                "studio_voice_label": "US Primary Source"
               }
             ],
             "model": "<p>Source B shares almost no ideological agreement with Source A—even though both confirm Roosevelt faced fierce, nationwide opposition during 1935. Both reject the New Deal’s middle path: Source A complains Roosevelt’s agencies “trample state rights”, while Source B angrily accuses him of failing to relieve “ordinary elders” who starve.</p><p>Beyond opposing Roosevelt himself, the two sources collide head-on over what America actually needed. Speaking for wealthy corporate donors, Source A’s American Liberty League defends laissez-faire capitalism and praises the conservative “Supreme Court” for blocking New Deal laws that regulated business. Conversely, Source B echoes populist critics Huey Long and Francis Townsend—demanding radical wealth redistribution and $200 monthly pensions while accusing FDR of being too cosy with “wealthy bankers”.</p><p>Overall, Source B offers very little support to Source A: they prove Roosevelt caught heavy fire from both left and right simultaneously, yet represent completely opposite critiques of his presidency. That pincer pressure pushed FDR decisively toward bolder 1935 reforms.</p>",

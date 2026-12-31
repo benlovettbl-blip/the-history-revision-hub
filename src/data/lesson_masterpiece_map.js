@@ -91,6 +91,11 @@ export const UNIT_SHORT_LABELS = {
   igcse_edexcel_germany: 'Edexcel 4HI1 Germany',
   igcse_edexcel_ussr: 'Edexcel 4HI1 USSR',
   igcse_edexcel_ww1: 'Edexcel 4HI1 WWI',
+  ks3_migration_britain: 'KS3 Migration to Britain',
+  the_shoah: 'KS3 The Shoah',
+  ks1_local_history_doorstep: 'KS1 Local History',
+  ks2_local_history_detective: 'KS2 Local History',
+  ks3_local_history_detective: 'KS3 Local History',
 };
 
 export const LESSON_MASTERPIECE_MAP = {
@@ -304,11 +309,18 @@ export const LESSON_MASTERPIECE_MAP = {
     },
   },
   migrants_britain: {
-    lesson_2: {
-      id: 'van_eyck_arnolfini',
-      shortTitle: 'The Arnolfini Portrait',
-      duration: '2:07',
-    },
+    lesson_2: [
+      {
+        id: 'van_eyck_arnolfini',
+        shortTitle: 'The Arnolfini Portrait',
+        duration: '2:07',
+      },
+      {
+        id: 'holbein_steelyard_merchant_1532',
+        shortTitle: 'Steelyard Merchant (1532)',
+        duration: '1:21',
+      },
+    ],
     lesson_4: {
       id: 'coppergate_helmet_c775',
       kind: 'artefact',
@@ -559,6 +571,43 @@ export const LESSON_MASTERPIECE_MAP = {
       duration: '0:55',
     },
   },
+  ks3_migration_britain: {
+    l2_normans_jewish_flemish: {
+      id: 'holbein_steelyard_merchant_1532',
+      shortTitle: 'Steelyard Merchant (1532)',
+      duration: '1:21',
+    },
+  },
+  the_shoah: {
+    lesson_1: {
+      id: 'kracowski_family_portrait_1935',
+      shortTitle: 'Kracowski Family (1935)',
+      duration: '1:34',
+    },
+  },
+  ks1_local_history_doorstep: {
+    lh_l03: {
+      id: 'victorian_board_school_class',
+      shortTitle: 'Victorian Class Photo',
+      duration: '1:10',
+    },
+  },
+  ks2_local_history_detective: {
+    lesson_1: {
+      id: 'ordnance_survey_victorian_map',
+      kind: 'artefact',
+      shortTitle: 'Victorian OS Town Plan',
+      duration: '1:09',
+    },
+  },
+  ks3_local_history_detective: {
+    l2_dundee_adopt_a_house: {
+      id: 'victorian_census_schedule',
+      kind: 'artefact',
+      shortTitle: 'Victorian Census Sheet',
+      duration: '1:27',
+    },
+  },
   cie_20c_core: {
     lesson_1: {
       id: 'orpen_signing_treaty_versailles_1919',
@@ -675,11 +724,18 @@ export const LESSON_MASTERPIECE_MAP = {
     },
   },
   warfare_british_society: {
-    lesson_11: {
-      id: 'butler_scotland_for_ever_1881',
-      shortTitle: 'Scotland For Ever!',
-      duration: '1:28',
-    },
+    lesson_11: [
+      {
+        id: 'butler_scotland_for_ever_1881',
+        shortTitle: 'Scotland For Ever!',
+        duration: '1:28',
+      },
+      {
+        id: 'turner_trafalgar_1822',
+        shortTitle: 'Turner: Trafalgar (1805)',
+        duration: '1:26',
+      },
+    ],
     lesson_14: {
       id: 'leete_kitchener_wants_you_1914',
       shortTitle: 'Kitchener Wants You',
@@ -839,6 +895,11 @@ export const LESSON_MASTERPIECE_MAP = {
         id: 'david_napoleon_alps_1801',
         shortTitle: 'Napoleon Crossing the Alps',
         duration: '1:48',
+      },
+      {
+        id: 'turner_trafalgar_1822',
+        shortTitle: 'Turner: Trafalgar (1805)',
+        duration: '1:26',
       },
     ],
     l4_revolution_abroad_reform_home: [
@@ -2034,6 +2095,48 @@ export const MASTERPIECE_IMAGE_INDEX = {
     shortTitle: 'Wooden Rocking Horse',
     duration: '0:55',
     kind: 'artefact',
+    ks2Safe: true,
+  },
+  l02_b3_holbein_steelyard_merchant: {
+    id: 'holbein_steelyard_merchant_1532',
+    shortTitle: 'Steelyard Merchant (1532)',
+    duration: '1:21',
+    kind: 'painting',
+    ks2Safe: true,
+  },
+  shoah_cover: {
+    id: 'kracowski_family_portrait_1935',
+    shortTitle: 'Kracowski Family (1935)',
+    duration: '1:34',
+    kind: 'photography',
+    ks2Safe: false,
+  },
+  victorian_classroom: {
+    id: 'victorian_board_school_class',
+    shortTitle: 'Victorian Class Photo',
+    duration: '1:10',
+    kind: 'photography',
+    ks2Safe: true,
+  },
+  l1_src_a_ordnance_survey_19th_century_map: {
+    id: 'ordnance_survey_victorian_map',
+    shortTitle: 'Victorian OS Town Plan',
+    duration: '1:09',
+    kind: 'artefact',
+    ks2Safe: true,
+  },
+  lhd_l2_census_schedule: {
+    id: 'victorian_census_schedule',
+    shortTitle: 'Victorian Census Sheet',
+    duration: '1:27',
+    kind: 'artefact',
+    ks2Safe: true,
+  },
+  l03_src_e_trafalgar_turner_1822: {
+    id: 'turner_trafalgar_1822',
+    shortTitle: 'Turner: Trafalgar (1805)',
+    duration: '1:26',
+    kind: 'painting',
     ks2Safe: true,
   },
 };

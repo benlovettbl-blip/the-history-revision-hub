@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "clips": {
+    "david_ben_gurion": {
+      "hash": "b541ba3d9bece534",
+      "bytes": 232269,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:06:01.134Z"
+    },
+    "gamal_abdel_nasser": {
+      "hash": "d5f69f34ab0fa8c9",
+      "bytes": 219405,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:06:01.542Z"
+    },
+    "hafez_al_assad": {
+      "hash": "86b25685fa264d27",
+      "bytes": 229197,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:06:01.944Z"
+    },
+    "king_hussein": {
+      "hash": "47262c4f83d20213",
+      "bytes": 238221,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:06:02.390Z"
+    },
+    "edward_said": {
+      "hash": "b0110950df120e8f",
+      "bytes": 260973,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:06:02.838Z"
+    },
+    "henry_kissinger": {
+      "hash": "97892798e6f6743d",
+      "bytes": 243213,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:06:03.311Z"
+    },
+    "jimmy_carter": {
+      "hash": "224e200b992eae62",
+      "bytes": 236589,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:06:03.834Z"
+    },
+    "yitzhak_rabin": {
+      "hash": "aaac4eb090fb3ff5",
+      "bytes": 237261,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:06:04.288Z"
+    },
+    "harry_s_truman": {
+      "hash": "fa436225bf950590",
+      "bytes": 228429,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:06:29.197Z"
+    },
+    "king_abdullah_i": {
+      "hash": "1cae77dccd64945e",
+      "bytes": 233805,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:06:29.879Z"
+    },
+    "levi_eshkol": {
+      "hash": "524d9ad294478298",
+      "bytes": 234093,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:06:30.550Z"
+    },
+    "moshe_dayan": {
+      "hash": "9731920c7ef37d19",
+      "bytes": 253581,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:06:31.309Z"
+    },
+    "golda_meir": {
+      "hash": "66d4636c1615e199",
+      "bytes": 259917,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:06:32.126Z"
+    },
+    "anwar_sadat": {
+      "hash": "699880572de82319",
+      "bytes": 252429,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:06:33.315Z"
+    },
+    "menachem_begin": {
+      "hash": "7b721538ced73762",
+      "bytes": 241677,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:06:34.152Z"
+    },
+    "yasser_arafat": {
+      "hash": "c9ecf881aef09a52",
+      "bytes": 248301,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:06:35.103Z"
+    }
+  }
+}

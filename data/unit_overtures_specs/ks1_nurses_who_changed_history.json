@@ -1,0 +1,95 @@
+{
+  "unitId": "ks1_nurses_who_changed_history",
+  "id": "ks1_nurses_who_changed_history_unit_cover",
+  "mode": "unit_cover_intro",
+  "isOverture": true,
+  "ctaLabel": "Unit Trailer · The Big Story",
+  "matchSourceIds": ["ks1_nurses_who_changed_history_unit_cover"],
+  "title": "Nurses & Healers — The Big Story (1854–1860)",
+  "eyebrow": "KS1 HISTORY DETECTIVES • NIGHTINGALE & SEACOLE",
+  "image": "/units/ks1_nurses_who_changed_history/assets/scutari_ward_barrett.jpg",
+  "credit": "National Portrait Gallery & Archival Portraits (Public Domain)",
+  "coldOpenSec": 1.4,
+  "actSwellSec": 0.45,
+  "turnPauseSec": 0.16,
+  "finalLingerSec": 2.0,
+  "openingTitle": {
+    "eyebrow": "KS1 HISTORY • 1854–1860",
+    "title": "Nurses Who Changed History",
+    "subtitle": "How did two remarkable women make hospitals cleaner and kinder?"
+  },
+  "closingTitle": {
+    "eyebrow": "NIGHTINGALE & SEACOLE",
+    "title": "How can soap, fresh air, and kindness save lives?",
+    "tagline": "Six Lessons • Look Closer"
+  },
+  "scorePrompt": "Create a 65-second strictly instrumental tender, uplifting, hopeful British documentary score for young children ages 5 to 7 about caring nurses in the 1850s. Strictly NO vocals, NO singing, NO sad funeral tones. Warm solo cello, gentle harp arpeggios, bright oboe melody, and soft sustained strings rising with quiet pride and courage at 78 BPM. Soft mix for clear voiceover.",
+  "endDilemma": {
+    "eyebrow": "CLASS TALK • 60 SECONDS",
+    "question": "Before we start: Why do doctors and nurses wash their hands and open windows inside hospitals today?",
+    "tip": "Think about what germs hate — and what Florence and Mary changed long ago!",
+    "bookendNote": "Tell your partner your idea before we meet Florence and Mary!"
+  },
+  "beats": [
+    {
+      "id": "b1",
+      "label": "1. A Crowded Courtyard",
+      "eraBadge": "SCUTARI • 1854",
+      "speaker": "Storyteller",
+      "voiceKey": "ks2_storyteller_female",
+      "style": "warm, caring, steady British primary storyteller for ages 5 to 7",
+      "image": "/units/ks1_nurses_who_changed_history/assets/scutari_ward_barrett.jpg",
+      "objectPosition": "38% 50%",
+      "startScale": 1.38,
+      "scale": 1.15,
+      "originX": 38,
+      "originY": 50,
+      "text": "Far across the sea in eighteen fifty-four, wounded soldiers arrived tired and hungry — and hospitals back then were dusty, dark, and messy."
+    },
+    {
+      "id": "b2",
+      "label": "2. Florence Nightingale",
+      "eraBadge": "CLEAN & SAFE",
+      "speaker": "Detective",
+      "voiceKey": "ks2_storyteller_male",
+      "style": "warm, respectful, clear British primary storyteller",
+      "image": "/units/ks1_nurses_who_changed_history/assets/florence_lamp_museum.jpg",
+      "fit": "contain",
+      "startScale": 0.94,
+      "scale": 1.05,
+      "cutMode": "hard",
+      "text": "Florence Nightingale brought teams of nurses armed with scrubbing brushes, clean sheets, and careful notes — turning dangerous wards into bright healing places."
+    },
+    {
+      "id": "b3",
+      "label": "3. Mary Seacole",
+      "eraBadge": "THE BRITISH HOTEL",
+      "speaker": "Storyteller",
+      "voiceKey": "ks2_storyteller_female",
+      "style": "warm, admiring, vibrant British primary storyteller",
+      "image": "/units/ks1_nurses_who_changed_history/assets/mary_seacole_portrait.jpg",
+      "fit": "contain",
+      "startScale": 0.94,
+      "scale": 1.05,
+      "cutMode": "hard",
+      "text": "And look at the three medals gleaming on Mary Seacole’s coat! She sailed all the way from Jamaica to care for soldiers with hot food and kindness."
+    },
+    {
+      "id": "b4",
+      "label": "4. Helpers Who Changed the World",
+      "eraBadge": "LASTING CHANGE",
+      "speaker": "Detective",
+      "voiceKey": "ks2_storyteller_male",
+      "style": "warm, hopeful, inspiring British primary storyteller",
+      "image": "/units/ks1_nurses_who_changed_history/assets/scutari_ward_barrett.jpg",
+      "objectPosition": "50% 50%",
+      "startScale": 1.06,
+      "scale": 1.0,
+      "originX": 50,
+      "originY": 50,
+      "cutMode": "dip-black",
+      "scoreDrop": true,
+      "text": "Two brave women, two different journeys — and together they helped change how hospitals care for people right up to today!"
+    }
+  ]
+}

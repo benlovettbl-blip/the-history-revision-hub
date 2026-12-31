@@ -1,0 +1,827 @@
+{
+  "unitId": "aqa_germany",
+  "title": "Germany, 1890–1945: Democracy and Dictatorship",
+  "board": "AQA 8145",
+  "setLabels": [
+    "Figures 1–8",
+    "Figures 9–16"
+  ],
+  "figures": [
+    {
+      "num": 1,
+      "slug": "kaiser_wilhelm_ii",
+      "name": "Kaiser Wilhelm II",
+      "role": "German Emperor & King of Prussia",
+      "dates": "r. 1888–1918",
+      "ktNum": 1,
+      "image": "/images/aqa_germany/ki_kaiser_wilhelm_ii.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/aqa_germany/kaiser_wilhelm_ii.mp3",
+      "durationSec": 62.25,
+      "facts": [
+        "Dismissed Bismarck (1890) to pursue personal rule via the Bundesrat and army",
+        "Backed Weltpolitik and five Navy Laws (1898–1912), leaving 5bn marks of debt",
+        "Forced to abdicate on 9 November 1918 after blockade and the Kiel Mutiny"
+      ],
+      "dontMixUp": "Do not confuse Kaiser Wilhelm II, the hereditary emperor overthrown in November 1918, with President Paul von Hindenburg, the elected Weimar head of state from 1925 to 1934.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 8.98,
+          "text": "Kaiser Wilhelm the Second, German Emperor and King of Prussia, ruled Imperial Germany from 1888 until November 1918."
+        },
+        {
+          "start": 9.35,
+          "end": 19.25,
+          "text": "After dismissing Chancellor Bismarck in 1890, he sought direct personal rule backed by Prussian generals and the conservative Bundesrat."
+        },
+        {
+          "start": 19.59,
+          "end": 34.11,
+          "text": "He championed Weltpolitik and pushed through five costly Navy Laws between 1898 and 1912, rivalling Britain's Royal Navy and piling up five billion marks of debt by 1913."
+        },
+        {
+          "start": 34.6,
+          "end": 42.6,
+          "text": "Wartime defeat, the British naval blockade, and the Kiel Mutiny forced his abdication on 9 November 1918."
+        },
+        {
+          "start": 43.07,
+          "end": 55.31,
+          "text": "In exam essays explaining pre-1914 tension or why Weimar struggled to win loyalty, link his militarism to both SPD tax deadlocks and diplomatic isolation."
+        },
+        {
+          "start": 55.64,
+          "end": 61.95,
+          "text": "Do not mix him up with President Paul von Hindenburg, who served later as Weimar's elected head of state."
+        }
+      ]
+    },
+    {
+      "num": 2,
+      "slug": "august_bebel",
+      "name": "August Bebel",
+      "role": "Co-Founder & Leader of the SPD",
+      "dates": "1890–1913",
+      "ktNum": 1,
+      "image": "/images/aqa_germany/ki_august_bebel_spd.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/aqa_germany/august_bebel.mp3",
+      "durationSec": 52.58,
+      "facts": [
+        "Built the SPD alongside three million unionists into Europe’s largest socialist party",
+        "Won 110 Reichstag seats in 1912, making the SPD the largest single party",
+        "Opposed indirect food taxes funding warships and pushed parliamentary reform"
+      ],
+      "dontMixUp": "Do not confuse August Bebel, who built the parliamentary SPD before 1914, with Friedrich Ebert, the SPD leader who actually became Weimar’s first Chancellor and President in 1918–19.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 7.21,
+          "text": "August Bebel led the Social Democratic Party, known as the SPD, throughout Kaiser Wilhelm's reign until 1913."
+        },
+        {
+          "start": 7.9,
+          "end": 16.22,
+          "text": "Working closely with three million trade unionists, this former woodturner turned the SPD into Europe's largest socialist movement."
+        },
+        {
+          "start": 16.8,
+          "end": 24.17,
+          "text": "In the 1912 Reichstag election, his party captured 110 seats, becoming the single largest group in Germany's parliament."
+        },
+        {
+          "start": 24.95,
+          "end": 34.23,
+          "text": "Bebel fiercely opposed indirect food taxes levied to pay for warships and demanded fairer wages, shorter hours, and genuine parliamentary government."
+        },
+        {
+          "start": 34.86,
+          "end": 45.33,
+          "text": "When evaluating Imperial Germany's stability before the First World War, use Bebel's 1912 breakthrough to prove democratic pressures were already strong beneath the Kaiser's surface rule."
+        },
+        {
+          "start": 45.74,
+          "end": 52.3,
+          "text": "Do not mix him up with Friedrich Ebert, who took over the SPD after him and became the first President of the Weimar Republic."
+        }
+      ]
+    },
+    {
+      "num": 3,
+      "slug": "friedrich_ebert",
+      "name": "Friedrich Ebert",
+      "role": "First Weimar Chancellor & President",
+      "dates": "1918–1925",
+      "ktNum": 1,
+      "image": "/images/aqa_germany/ki_friedrich_ebert.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/aqa_germany/friedrich_ebert.mp3",
+      "durationSec": 61.88,
+      "facts": [
+        "Steered Germany from revolution to the 1919 democratic Weimar Constitution",
+        "Signed the Ebert-Groener Pact and used Freikorps to crush early uprisings",
+        "Survived the Spartacist Uprising (1919), Kapp Putsch (1920) and 1923 Ruhr crisis"
+      ],
+      "dontMixUp": "Do not confuse Friedrich Ebert, the democratic SPD president who fought to protect Weimar until 1925, with Rosa Luxemburg, the revolutionary Communist who tried to overthrow his provisional government in 1919.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 10.77,
+          "text": "Friedrich Ebert led the SPD into government and served as the Weimar Republic's first Chancellor and first President between 1918 and 1925."
+        },
+        {
+          "start": 11.21,
+          "end": 22.76,
+          "text": "Taking office on 9 November 1918, he steered Germany away from civil war into parliamentary democracy under the 1919 Weimar Constitution."
+        },
+        {
+          "start": 23.23,
+          "end": 31.34,
+          "text": "To stabilise the young state, he signed the Ebert-Groener Pact with the army and promised workers an eight-hour day."
+        },
+        {
+          "start": 31.92,
+          "end": 42.55,
+          "text": "That coalition kept the Republic standing through the Spartacist Uprising of 1919, the Kapp Putsch of 1920, and the 1923 Ruhr crisis."
+        },
+        {
+          "start": 43.2,
+          "end": 55.02,
+          "text": "For judgement essays weighing Weimar's early survival, balance Ebert's democratic achievement against the cost of leaving conservative Imperial judges and officers untouched."
+        },
+        {
+          "start": 55.46,
+          "end": 61.6,
+          "text": "Do not mix him up with Rosa Luxemburg, the revolutionary Communist who opposed his moderate republic."
+        }
+      ]
+    },
+    {
+      "num": 4,
+      "slug": "rosa_luxemburg",
+      "name": "Rosa Luxemburg",
+      "role": "Co-Leader of the Spartacist League",
+      "dates": "1918–1919",
+      "ktNum": 1,
+      "image": "/images/aqa_germany/ki_rosa_luxemburg.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/aqa_germany/rosa_luxemburg.mp3",
+      "durationSec": 58.05,
+      "facts": [
+        "Opposed the First World War fiercely and co-founded the German Communist Party (KPD)",
+        "Joined Karl Liebknecht in the January 1919 Spartacist Uprising in Berlin",
+        "Murdered without trial by right-wing Freikorps troops ordered in by Ebert"
+      ],
+      "dontMixUp": "Do not confuse Rosa Luxemburg, the radical Communist killed in January 1919, with Marie Juchacz, the moderate SPD deputy who helped build Weimar democracy from inside parliament.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 10.49,
+          "text": "Rosa Luxemburg was a revolutionary socialist thinker and co-leader of the Spartacist League during Weimar's opening crisis of 1918 to 1919."
+        },
+        {
+          "start": 10.92,
+          "end": 22.65,
+          "text": "Having fiercely opposed the First World War from inside Germany, she helped found the German Communist Party, the KPD, seeking a workers' revolution rather than a moderate republic."
+        },
+        {
+          "start": 23.2,
+          "end": 31.78,
+          "text": "In January 1919, alongside Karl Liebknecht, she backed the Spartacist Uprising in Berlin against Ebert's provisional government."
+        },
+        {
+          "start": 32.14,
+          "end": 37.51,
+          "text": "Right-wing Freikorps troops crushed the revolt and murdered her without trial that month."
+        },
+        {
+          "start": 38.06,
+          "end": 49.62,
+          "text": "In causal essays on Hitler's rise, trace how her killing poisoned relations between the SPD and the KPD, blocking any united left-wing front in 1932."
+        },
+        {
+          "start": 50.45,
+          "end": 57.77,
+          "text": "Do not mix her up with Marie Juchacz, the moderate SPD deputy who championed democratic rights inside parliament."
+        }
+      ]
+    },
+    {
+      "num": 5,
+      "slug": "marie_juchacz",
+      "name": "Marie Juchacz",
+      "role": "SPD Deputy & Women’s Rights Pioneer",
+      "dates": "1919–1933",
+      "ktNum": 1,
+      "image": "/images/aqa_germany/ki_marie_juchacz.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/aqa_germany/marie_juchacz.mp3",
+      "durationSec": 61.09,
+      "facts": [
+        "Elected among thirty-seven female deputies to Weimar’s 1919 National Assembly",
+        "First woman to address a German parliament (‘Gentlemen and Ladies!’, Feb 1919)",
+        "Founded Workers’ Welfare before Nazi rule forced her into exile in 1933"
+      ],
+      "dontMixUp": "Do not confuse Marie Juchacz, who represented Weimar’s expanded rights for women in 1919, with Sophie Scholl, a university student executed in 1943 for resisting the Nazi dictatorship.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 11.54,
+          "text": "Marie Juchacz was an SPD deputy and the first woman ever to address a German parliament, active in Weimar politics from 1919 until 1933."
+        },
+        {
+          "start": 12.28,
+          "end": 28.59,
+          "text": "Elected among thirty-seven female deputies to the National Assembly in January 1919, she opened her historic February speech with the words Gentlemen and Ladies, asserting that women had earned equal citizenship through wartime labour."
+        },
+        {
+          "start": 29.18,
+          "end": 39.89,
+          "text": "She went on to found the Workers' Welfare organisation, improving practical support for families, before the Nazi ban on the SPD forced her into exile in 1933."
+        },
+        {
+          "start": 40.65,
+          "end": 53.9,
+          "text": "When answering questions on how German women's lives changed between 1919 and 1945, contrast Juchacz's civic breakthrough directly against Nazi Kinder, Küche, Kirche policies."
+        },
+        {
+          "start": 54.17,
+          "end": 60.81,
+          "text": "Do not mix her up with Sophie Scholl, the student resister executed twenty-four years later under Hitler."
+        }
+      ]
+    },
+    {
+      "num": 6,
+      "slug": "gustav_stresemann",
+      "name": "Gustav Stresemann",
+      "role": "Weimar Chancellor & Foreign Minister",
+      "dates": "1923–1929",
+      "ktNum": 1,
+      "image": "/images/aqa_germany/ki_gustav_stresemann.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/aqa_germany/gustav_stresemann.mp3",
+      "durationSec": 58.29,
+      "facts": [
+        "Halted 1923 hyperinflation by ending Ruhr resistance and issuing the Rentenmark",
+        "Secured Dawes Plan loans (1924) and Young Plan cuts (1929) to lift industry",
+        "Won the 1926 Nobel Peace Prize via Locarno (1925) and League entry (1926)"
+      ],
+      "dontMixUp": "Do not confuse Gustav Stresemann, who steadied Weimar with US loans between 1923 and 1929, with Dr Hjalmar Schacht, the banker who later directed Nazi rearmament funding under the 1934 New Plan.",
+      "timings": [
+        {
+          "start": 0.28,
+          "end": 9.99,
+          "text": "Gustav Stresemann served as Weimar Chancellor in 1923 and Foreign Minister from 1923 until his death in October 1929."
+        },
+        {
+          "start": 10.46,
+          "end": 19.61,
+          "text": "Calling off passive resistance in the Ruhr, he ended Germany's catastrophic hyperinflation and introduced the stable Rentenmark alongside Hjalmar Schacht."
+        },
+        {
+          "start": 20.03,
+          "end": 30.26,
+          "text": "He then negotiated the 1924 Dawes Plan of American loans and the 1929 Young Plan, helping German industry surpass its 1913 output."
+        },
+        {
+          "start": 30.77,
+          "end": 40.8,
+          "text": "Abroad, he won the 1926 Nobel Peace Prize after securing the Locarno Pact, League of Nations membership in 1926, and the Kellogg-Briand Pact."
+        },
+        {
+          "start": 41.39,
+          "end": 52.63,
+          "text": "In interpretation questions debating Weimar's golden years, weigh these genuine successes against his own warning that recovery was dancing on a volcano of American credit."
+        },
+        {
+          "start": 53.11,
+          "end": 57.99,
+          "text": "Do not mix him up with Hjalmar Schacht, who later served Hitler as Economics Minister."
+        }
+      ]
+    },
+    {
+      "num": 7,
+      "slug": "heinrich_bruning",
+      "name": "Heinrich Brüning",
+      "role": "Centre Party Weimar Chancellor",
+      "dates": "1930–1932",
+      "ktNum": 2,
+      "image": "/images/aqa_germany/ki_heinrich_bruning.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/aqa_germany/heinrich_bruning.mp3",
+      "durationSec": 64.57,
+      "facts": [
+        "Governed without a Reichstag majority by relying on Article 48 decrees",
+        "Raised taxes and cut unemployment benefits, earning the label ‘Hunger Chancellor’",
+        "Called the September 1930 election that lifted the Nazis from 12 to 107 seats"
+      ],
+      "dontMixUp": "Do not confuse Heinrich Brüning, the cautious Centre Party Chancellor whose austerity worsened the Depression, with Paul von Hindenburg, the President who appointed him and issued the Article 48 decrees.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 10.19,
+          "text": "Heinrich Brüning was Germany's Centre Party Chancellor from March 1930 to May 1932 during the deepest years of the Great Depression."
+        },
+        {
+          "start": 10.79,
+          "end": 22.8,
+          "text": "Appointed after the Grand Coalition collapsed, he governed without a working Reichstag majority and relied heavily on President Hindenburg's Article 48 emergency decrees."
+        },
+        {
+          "start": 23.7,
+          "end": 35.48,
+          "text": "Terrified of repeating the hyperinflation of 1923, Brüning raised taxes and slashed unemployment benefits, earning bitter public hatred as the Hunger Chancellor."
+        },
+        {
+          "start": 36.22,
+          "end": 43.35,
+          "text": "He also called the fateful September 1930 election, which vaulted the Nazi Party to 107 seats."
+        },
+        {
+          "start": 44.02,
+          "end": 56.49,
+          "text": "In causal essays explaining how Weimar democracy broke down, show how Brüning both worsened everyday misery and normalised ruling by decree before Hitler ever took office."
+        },
+        {
+          "start": 57.03,
+          "end": 64.31,
+          "text": "Do not mix him up with Hindenburg, the ageing President who actually held and signed those emergency powers."
+        }
+      ]
+    },
+    {
+      "num": 8,
+      "slug": "paul_von_hindenburg",
+      "name": "Paul von Hindenburg",
+      "role": "Field Marshal & Weimar President",
+      "dates": "Pres. 1925–1934",
+      "ktNum": 2,
+      "image": "/images/aqa_germany/ki_paul_von_hindenburg.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/aqa_germany/paul_von_hindenburg.mp3",
+      "durationSec": 62.78,
+      "facts": [
+        "Defeated Hitler in the 1932 presidential vote yet issued 66 Article 48 decrees",
+        "Persuaded by Franz von Papen’s intrigue to appoint Hitler Chancellor (30 Jan 1933)",
+        "Signed the Reichstag Fire Decree; died August 1934, clearing Hitler’s path to Führer"
+      ],
+      "dontMixUp": "Do not confuse President Paul von Hindenburg, who handed Hitler the chancellorship in January 1933, with Kaiser Wilhelm II, whom Hindenburg had served as a First World War commander.",
+      "timings": [
+        {
+          "start": 0.25,
+          "end": 10.5,
+          "text": "Field Marshal Paul von Hindenburg, a First World War commander, served as the Weimar Republic's second President from 1925 until August 1934."
+        },
+        {
+          "start": 11.05,
+          "end": 20.61,
+          "text": "Although he spread the stab-in-the-back myth after 1918 and privately scorned Hitler, he held the constitutional keys to Weimar's survival."
+        },
+        {
+          "start": 21.33,
+          "end": 28.86,
+          "text": "During the Depression, he bypassed a deadlocked parliament with sixty-six Article 48 decrees in 1932 alone."
+        },
+        {
+          "start": 29.57,
+          "end": 42.35,
+          "text": "After conservative backstairs intrigue led by Franz von Papen, Hindenburg appointed Hitler Chancellor on 30 January 1933, then signed February's Reichstag Fire Decree crushing civil liberties."
+        },
+        {
+          "start": 42.93,
+          "end": 50.14,
+          "text": "His death in August 1934 allowed Hitler to merge Chancellor and President into supreme Führer."
+        },
+        {
+          "start": 50.7,
+          "end": 57.69,
+          "text": "For exam questions on why Hitler gained power, Hindenburg proves elite miscalculation mattered alongside mass votes."
+        },
+        {
+          "start": 58.07,
+          "end": 62.46,
+          "text": "Do not mix him up with Kaiser Wilhelm II, Germany's former monarch."
+        }
+      ]
+    },
+    {
+      "num": 9,
+      "slug": "adolf_hitler",
+      "name": "Adolf Hitler",
+      "role": "Nazi Leader, Chancellor & Führer",
+      "dates": "1933–1945",
+      "ktNum": 2,
+      "image": "/images/aqa_germany/ki_adolf_hitler.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/aqa_germany/adolf_hitler.mp3",
+      "durationSec": 69.08,
+      "facts": [
+        "Built the Nazis into the largest party (230 seats, July 1932) after the 1923 Putsch",
+        "Used the Reichstag Fire, Enabling Act and Night of the Long Knives to end democracy",
+        "Drove rearmament, police-state terror, total war and the genocidal Final Solution"
+      ],
+      "dontMixUp": "Do not confuse Adolf Hitler’s political power as Chancellor and Führer with Joseph Goebbels’s specialist role running Nazi propaganda, censorship, and the Ministry of Enlightenment.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 14,
+          "text": "Adolf Hitler led the Nazi Party from the 1920s, becoming German Chancellor in January 1933 and absolute Führer from August 1934 until May 1945."
+        },
+        {
+          "start": 14.66,
+          "end": 26.74,
+          "text": "After the failed 1923 Munich Putsch, he pursued power legally through elections, growing the party to 230 Reichstag seats by July 1932."
+        },
+        {
+          "start": 27.33,
+          "end": 40.96,
+          "text": "Appointed through conservative intrigue, he dismantled democracy within eighteen months via the Reichstag Fire Decree, the Enabling Act, Gleichschaltung, and the June 1934 Night of the Long Knives."
+        },
+        {
+          "start": 41.62,
+          "end": 52.9,
+          "text": "His dictatorship drove rearmament, brutal police-state terror, the Second World War, and the genocidal Final Solution murdering six million European Jews."
+        },
+        {
+          "start": 53.56,
+          "end": 63.24,
+          "text": "In evaluation essays, always weigh Hitler's personal charisma and strategy against the Great Depression and anti-Communist fears that enabled him."
+        },
+        {
+          "start": 63.63,
+          "end": 68.54,
+          "text": "Do not mix him up with Joseph Goebbels, who engineered his propaganda image."
+        }
+      ]
+    },
+    {
+      "num": 10,
+      "slug": "joseph_goebbels",
+      "name": "Joseph Goebbels",
+      "role": "Reich Minister of Propaganda",
+      "dates": "1933–1945",
+      "ktNum": 2,
+      "image": "/images/aqa_germany/ki_joseph_goebbels.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/aqa_germany/joseph_goebbels.mp3",
+      "durationSec": 61.27,
+      "facts": [
+        "Modernised 1929–32 Nazi campaigns with posters, loudspeakers and aeroplane tours",
+        "Controlled radios, press, film, Nuremberg rallies and the 1936 Berlin Olympics",
+        "Orchestrated Kristallnacht (Nov 1938) and urged ‘Total War’ after Stalingrad (1943)"
+      ],
+      "dontMixUp": "Do not confuse Joseph Goebbels, who controlled Nazi persuasion, culture and censorship, with Hjalmar Schacht, the economist who directed early Nazi trade, jobs and rearmament finance.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 9,
+          "text": "Joseph Goebbels was Hitler's propaganda chief and Reich Minister of Public Enlightenment and Propaganda from 1933 to 1945."
+        },
+        {
+          "start": 9.4,
+          "end": 19.14,
+          "text": "Before power, he modernised Nazi campaigning with striking posters, loudspeakers, and the 1932 Hitler Over Germany aeroplane tour."
+        },
+        {
+          "start": 19.63,
+          "end": 32.7,
+          "text": "Once in government, he built tight censorship and manufactured consent using cheap people's radios, controlled newspapers, Nuremberg rallies, films, and the 1936 Berlin Olympics."
+        },
+        {
+          "start": 33.28,
+          "end": 43.19,
+          "text": "He also instigated the violent November 1938 Kristallnacht pogrom and delivered the famous Total War speech in February 1943 after Stalingrad."
+        },
+        {
+          "start": 43.83,
+          "end": 54.68,
+          "text": "In exam interpretations weighing whether terror or persuasion kept Germans loyal, pair Goebbels's media machine with the Gestapo and show how propaganda cracked under Allied bombing."
+        },
+        {
+          "start": 55.24,
+          "end": 60.98,
+          "text": "Do not mix him up with Hjalmar Schacht, who managed Nazi economic policy rather than public messaging."
+        }
+      ]
+    },
+    {
+      "num": 11,
+      "slug": "hjalmar_schacht",
+      "name": "Dr Hjalmar Schacht",
+      "role": "Reichsbank President & Economics Minister",
+      "dates": "1934–1937",
+      "ktNum": 3,
+      "image": "/images/aqa_germany/ki_hjalmar_schacht.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/aqa_germany/hjalmar_schacht.mp3",
+      "durationSec": 67.69,
+      "facts": [
+        "Launched the 1934 New Plan limiting imports and signing bilateral trade deals",
+        "Used secret Mefo bills to fund public works and early German rearmament",
+        "Resigned as Economics Minister (1937) warning Göring’s Four-Year Plan risked ruin"
+      ],
+      "dontMixUp": "Do not confuse Dr Hjalmar Schacht’s cautious, trade-based 1934 New Plan with Hermann Göring’s aggressive, war-ready 1936 Four-Year Plan focused on rapid autarky and munitions.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 9.95,
+          "text": "Doctor Hjalmar Schacht was President of the Reichsbank and Nazi Minister of Economics from 1934 until his resignation in 1937."
+        },
+        {
+          "start": 10.72,
+          "end": 19.79,
+          "text": "Having already helped Stresemann tame hyperinflation in 1923, he lent Hitler vital respectability among businessmen and bankers."
+        },
+        {
+          "start": 20.48,
+          "end": 36.68,
+          "text": "His 1934 New Plan cut expensive foreign imports, struck bilateral trade deals with smaller states, and used secret Mefo bills to pay for public works and early rearmament without triggering runaway inflation."
+        },
+        {
+          "start": 37.51,
+          "end": 50.2,
+          "text": "Yet when Hitler accelerated war preparations through Hermann Göring's 1936 Four-Year Plan, Schacht warned spending risked economic ruin and stepped down in 1937."
+        },
+        {
+          "start": 50.94,
+          "end": 62.31,
+          "text": "In essays assessing how German workers and businesses fared under Nazi rule, contrast Schacht's early recovery strategy with Göring's push for autarky and war."
+        },
+        {
+          "start": 62.96,
+          "end": 67.35,
+          "text": "Do not mix up Schacht's New Plan with Göring's Four-Year Plan."
+        }
+      ]
+    },
+    {
+      "num": 12,
+      "slug": "martin_niemoller",
+      "name": "Pastor Martin Niemöller",
+      "role": "Confessional Church Co-Founder",
+      "dates": "1934–1945",
+      "ktNum": 3,
+      "image": "/images/aqa_germany/ki_martin_niemoller.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/aqa_germany/martin_niemoller.mp3",
+      "durationSec": 60.27,
+      "facts": [
+        "Co-founded the Protestant Confessional Church (1934) with around 6,000 pastors",
+        "Resisted Reich Bishop Ludwig Müller’s attempt to put Protestants under Nazi control",
+        "Imprisoned in Sachsenhausen and Dachau (1937–45); inspired ‘First they came…’"
+      ],
+      "dontMixUp": "Do not confuse Pastor Martin Niemöller, who resisted Nazi interference inside the Protestant churches, with Dietrich Bonhoeffer, who went further into active rescue work and political conspiracy against Hitler.",
+      "timings": [
+        {
+          "start": 0.19,
+          "end": 7.11,
+          "text": "Pastor Martin Niemöller was a Protestant minister and co-founder of the Confessional Church during the Nazi dictatorship."
+        },
+        {
+          "start": 7.54,
+          "end": 18.03,
+          "text": "Although a conservative nationalist at first, he rejected Hitler's attempt to fuse Protestant churches into the Nazi-controlled Reich Church led by Bishop Ludwig Müller."
+        },
+        {
+          "start": 18.61,
+          "end": 27.52,
+          "text": "In 1934, Niemöller helped establish the rival Confessional Church, rallying roughly six thousand pastors to protect independent preaching."
+        },
+        {
+          "start": 27.99,
+          "end": 40.89,
+          "text": "Arrested in 1937 as Hitler's personal prisoner, he survived Sachsenhausen and Dachau concentration camps until 1945, later inspiring the warning poem First they came."
+        },
+        {
+          "start": 41.38,
+          "end": 52.65,
+          "text": "When evaluating how completely the Nazis controlled religion, Niemöller proves church opposition remained stubbornly alive, yet shows the limits of early silence over other victims."
+        },
+        {
+          "start": 53.08,
+          "end": 59.69,
+          "text": "Do not mix him up with Dietrich Bonhoeffer, who moved from church protest into active political conspiracy."
+        }
+      ]
+    },
+    {
+      "num": 13,
+      "slug": "victor_klemperer",
+      "name": "Professor Victor Klemperer",
+      "role": "Jewish Scholar & Secret Wartime Diarist",
+      "dates": "1933–1945",
+      "ktNum": 3,
+      "image": "/images/aqa_germany/ki_victor_klemperer.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/aqa_germany/victor_klemperer.mp3",
+      "durationSec": 65.32,
+      "facts": [
+        "War veteran stripped of his Dresden professorship, car, books and citizenship",
+        "Kept secret diaries (1933–45) logging the yellow star, bans and Nazi language",
+        "Survived deportation thanks to his non-Jewish wife Eva and the 1945 Dresden bombing"
+      ],
+      "dontMixUp": "Do not confuse Professor Victor Klemperer, a persecuted Jewish diarist enduring Nazi racial laws inside Germany, with Claus von Stauffenberg, a serving Wehrmacht officer who led the 1944 military bomb plot.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 11.84,
+          "text": "Professor Victor Klemperer was a Jewish-German literature scholar and secret diarist living in Dresden throughout the Nazi era from 1933 to 1945."
+        },
+        {
+          "start": 12.4,
+          "end": 24.81,
+          "text": "Despite being a decorated First World War veteran, escalating Nazi racial laws stripped away his university post, his driving licence, his books, and eventually his citizenship."
+        },
+        {
+          "start": 25.45,
+          "end": 38.93,
+          "text": "Risking arrest every day, he kept meticulous diaries recording the slow suffocation of Jewish life, the yellow star, everyday antisemitism, and how propaganda twisted the German language."
+        },
+        {
+          "start": 39.65,
+          "end": 48.22,
+          "text": "Protected from early deportation by his non-Jewish wife Eva, he escaped during the February 1945 bombing of Dresden."
+        },
+        {
+          "start": 48.81,
+          "end": 58.59,
+          "text": "In exam answers describing how Nazi racial policy affected ordinary lives, Klemperer turns laws like Nuremberg into vivid human evidence."
+        },
+        {
+          "start": 58.99,
+          "end": 65.06,
+          "text": "Do not mix him up with Claus von Stauffenberg, the army officer who plotted Hitler's assassination."
+        }
+      ]
+    },
+    {
+      "num": 14,
+      "slug": "sophie_scholl",
+      "name": "Sophie Scholl (with Hans Scholl)",
+      "role": "White Rose Student Resistance Leader",
+      "dates": "1942–1943",
+      "ktNum": 3,
+      "image": "/images/aqa_germany/ki_sophie_scholl.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/aqa_germany/sophie_scholl.mp3",
+      "durationSec": 58.42,
+      "facts": [
+        "Former BDM girl disillusioned by Nazi terror and Eastern Front massacre reports",
+        "Printed six fearless White Rose leaflets condemning war and the murder of Jews",
+        "Caught at Munich University and guillotined on 22 February 1943 aged twenty-one"
+      ],
+      "dontMixUp": "Do not confuse Sophie and Hans Scholl’s moral, leaflet-based White Rose protest with the Edelweiss Pirates’ rebellious street culture or Stauffenberg’s violent military assassination plot.",
+      "timings": [
+        {
+          "start": 0.25,
+          "end": 10.99,
+          "text": "Sophie Scholl, working beside her brother Hans, was a Munich university student and core leader of the White Rose resistance group between 1942 and 1943."
+        },
+        {
+          "start": 11.41,
+          "end": 23.66,
+          "text": "Once an enthusiastic member of the League of German Maidens, Sophie turned fiercely against Nazism as war, terror, and reports of Eastern Front massacres broke her trust in the regime."
+        },
+        {
+          "start": 24.47,
+          "end": 33.28,
+          "text": "The White Rose secretly printed and distributed six defiant leaflets exposing the murder of Jews and urging passive resistance."
+        },
+        {
+          "start": 33.94,
+          "end": 43.5,
+          "text": "Caught scattering papers at Munich University in February 1943, she faced Judge Roland Freisler calmly and went to the guillotine aged twenty-one."
+        },
+        {
+          "start": 44.12,
+          "end": 52.88,
+          "text": "In answers judging how effectively Nazi schools and youth groups indoctrinated young people, Sophie proves indoctrination had real moral limits."
+        },
+        {
+          "start": 53.4,
+          "end": 58.15,
+          "text": "Do not mix up the White Rose with the rebellious Edelweiss Pirates or the army plotters."
+        }
+      ]
+    },
+    {
+      "num": 15,
+      "slug": "dietrich_bonhoeffer",
+      "name": "Dietrich Bonhoeffer",
+      "role": "Theologian & Anti-Nazi Conspirator",
+      "dates": "1933–1945",
+      "ktNum": 3,
+      "image": "/images/aqa_germany/ki_dietrich_bonhoeffer.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/aqa_germany/dietrich_bonhoeffer.mp3",
+      "durationSec": 67.07,
+      "facts": [
+        "Attacked Nazi antisemitism publicly in April 1933 and ran an underground seminary",
+        "Smuggled Jewish refugees to Switzerland as a double agent inside military intelligence",
+        "Arrested by the Gestapo (1943) and executed at Flossenbürg on 9 April 1945"
+      ],
+      "dontMixUp": "Do not confuse Dietrich Bonhoeffer, who joined active political conspiracy and Jewish rescue work, with Pastor Martin Niemöller, whose protest centred primarily on defending independent Protestant church control.",
+      "timings": [
+        {
+          "start": 0.32,
+          "end": 11.59,
+          "text": "Dietrich Bonhoeffer was a Lutheran theologian, Confessional Church teacher, and active anti-Nazi conspirator from 1933 until April 1945."
+        },
+        {
+          "start": 12.38,
+          "end": 24.9,
+          "text": "Unlike many cautious churchmen, he spoke out publicly against Nazi antisemitism as early as April 1933 and ran an underground seminary training independent pastors."
+        },
+        {
+          "start": 25.63,
+          "end": 36.21,
+          "text": "Going further than spiritual protest, he helped smuggle Jewish refugees into Switzerland and used his role inside military intelligence to pass messages for plots against Hitler."
+        },
+        {
+          "start": 37.09,
+          "end": 47.41,
+          "text": "The Gestapo arrested him in 1943, and he was executed at Flossenbürg concentration camp in April 1945, days before liberation."
+        },
+        {
+          "start": 48.05,
+          "end": 58.77,
+          "text": "When evaluating German opposition in top-band essays, distinguish Bonhoeffer's moral and political resistance from everyday grumbling or narrow church defence."
+        },
+        {
+          "start": 59.28,
+          "end": 66.81,
+          "text": "Do not mix him up with Pastor Martin Niemöller, who survived camp imprisonment after defending Protestant church independence."
+        }
+      ]
+    },
+    {
+      "num": 16,
+      "slug": "claus_von_stauffenberg",
+      "name": "Colonel Claus von Stauffenberg",
+      "role": "Chief Assassin, July Bomb Plot",
+      "dates": "1943–1944",
+      "ktNum": 3,
+      "image": "/images/aqa_germany/ki_claus_von_stauffenberg.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/aqa_germany/claus_von_stauffenberg.mp3",
+      "durationSec": 53.88,
+      "facts": [
+        "Horrified by SS mass shootings and Germany’s catastrophic war leadership",
+        "Placed a briefcase bomb under Hitler’s Wolf’s Lair table on 20 July 1944",
+        "Shot hours after Hitler survived; nearly 5,000 Gestapo executions followed"
+      ],
+      "dontMixUp": "Do not confuse Colonel Claus von Stauffenberg’s late, violent 1944 army conspiracy with the White Rose’s non-violent 1942–43 student leaflets calling for passive resistance.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 8.21,
+          "text": "Colonel Claus von Stauffenberg was a wounded Wehrmacht staff officer who led the July Bomb Plot against Hitler in 1944."
+        },
+        {
+          "start": 8.55,
+          "end": 18.88,
+          "text": "Appalled by SS mass shootings in the east and Germany's looming military ruin, he used his rare access to Hitler's headquarters to launch Operation Valkyrie."
+        },
+        {
+          "start": 19.24,
+          "end": 27.26,
+          "text": "On 20 July 1944, he armed and placed a briefcase bomb beneath the map table at the Wolf's Lair in East Prussia."
+        },
+        {
+          "start": 27.74,
+          "end": 38.49,
+          "text": "A heavy oak table leg shielded Hitler from the blast, and Stauffenberg was executed by firing squad in Berlin that very night, triggering nearly five thousand Gestapo executions."
+        },
+        {
+          "start": 38.97,
+          "end": 49.69,
+          "text": "In essays asking why internal opposition failed to remove Hitler, explain both why the army came closest and how the 1934 Army Oath limited support."
+        },
+        {
+          "start": 50.06,
+          "end": 53.53,
+          "text": "Do not mix him up with the non-violent White Rose student group."
+        }
+      ]
+    }
+  ]
+}

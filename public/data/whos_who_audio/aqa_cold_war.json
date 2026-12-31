@@ -1,0 +1,812 @@
+{
+  "unitId": "aqa_cold_war",
+  "title": "East & West Cold War, 1945–1972",
+  "board": "AQA 8145",
+  "setLabels": [
+    "Figures 1–8",
+    "Figures 9–16"
+  ],
+  "figures": [
+    {
+      "num": 1,
+      "slug": "harry_truman",
+      "name": "Harry S. Truman",
+      "role": "President of the USA",
+      "dates": "Pres. 1945–1953",
+      "ktNum": 1,
+      "image": "/images/aqa_cold_war/ki_harry_truman.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/aqa_cold_war/harry_truman.mp3",
+      "durationSec": 61.75,
+      "facts": [
+        "Took a tougher line at Potsdam (July 1945) and dropped atomic bombs in August",
+        "Launched the 1947 Truman Doctrine and Marshall Plan to contain Communism",
+        "Backed the 1948–49 Berlin Airlift, NATO (1949) and UN action in Korea (1950)"
+      ],
+      "dontMixUp": "Do not confuse Harry Truman’s blunt, anti-communist containment policy after April 1945 with Franklin Roosevelt’s warmer wartime cooperation at Yalta in February 1945.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 12.86,
+          "text": "Harry S. Truman was President of the United States from April 1945 to 1953, turning America permanently away from isolationism into Cold War containment."
+        },
+        {
+          "start": 13.38,
+          "end": 27.2,
+          "text": "Succeeding Franklin Roosevelt before the July 1945 Potsdam Conference, Truman clashed bluntly with Stalin over Poland and atomic secrecy, dropping atom bombs on Hiroshima and Nagasaki that August."
+        },
+        {
+          "start": 27.79,
+          "end": 35.96,
+          "text": "To stop Soviet spread across devastated Europe, he proclaimed the 1947 Truman Doctrine and funded the Marshall Plan."
+        },
+        {
+          "start": 36.66,
+          "end": 48.65,
+          "text": "When Stalin blockaded West Berlin in 1948, Truman ordered the Airlift, helped launch NATO in 1949, and committed US-led UN troops to Korea in 1950."
+        },
+        {
+          "start": 49.44,
+          "end": 56.67,
+          "text": "In essays attributing blame for Cold War origins, weigh American nuclear leverage alongside Soviet expansion."
+        },
+        {
+          "start": 57.3,
+          "end": 61.45,
+          "text": "Do not mix him up with Roosevelt's more conciliatory tone at Yalta."
+        }
+      ]
+    },
+    {
+      "num": 2,
+      "slug": "joseph_stalin",
+      "name": "Joseph Stalin",
+      "role": "Leader of the Soviet Union",
+      "dates": "1924–1953",
+      "ktNum": 1,
+      "image": "/images/aqa_cold_war/ki_joseph_stalin.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/aqa_cold_war/joseph_stalin.mp3",
+      "durationSec": 56.82,
+      "facts": [
+        "Built Eastern Bloc satellite states (1945–48) after 27m Soviet wartime deaths",
+        "Created Cominform (1947) and Comecon (1949); ordered Berlin Blockade (1948–49)",
+        "Achieved the Soviet atom bomb (Aug 1949) and Sino-Soviet Treaty (Feb 1950)"
+      ],
+      "dontMixUp": "Do not confuse Joseph Stalin, who ruled until March 1953 and ordered the 1948 Berlin Blockade, with Nikita Khrushchev, who later crushed Hungary in 1956 and built the Berlin Wall in 1961.",
+      "timings": [
+        {
+          "start": 0.25,
+          "end": 9.8,
+          "text": "Joseph Stalin led the Soviet Union until his death in March 1953, forging the Eastern Bloc that divided Europe across the Cold War."
+        },
+        {
+          "start": 10.22,
+          "end": 24.27,
+          "text": "Haunted by two German invasions and twenty-seven million wartime Soviet deaths, he imposed communist satellite states across Eastern Europe using salami tactics between 1945 and 1948."
+        },
+        {
+          "start": 24.85,
+          "end": 36.07,
+          "text": "He retaliated against Marshall Aid with Cominform in 1947 and Comecon in 1949, expelled Tito's Yugoslavia in 1948, and launched the Berlin Blockade."
+        },
+        {
+          "start": 36.83,
+          "end": 44.16,
+          "text": "By August 1949 he had an atomic bomb, and in February 1950 signed the Sino-Soviet Treaty with Mao."
+        },
+        {
+          "start": 44.78,
+          "end": 51.57,
+          "text": "In origin-of-Cold-War essays, balance real Soviet security trauma against ideological expansion."
+        },
+        {
+          "start": 51.85,
+          "end": 56.55,
+          "text": "Do not mix him up with Nikita Khrushchev, who ruled later during Hungary and the Berlin Wall."
+        }
+      ]
+    },
+    {
+      "num": 3,
+      "slug": "george_kennan",
+      "name": "George F. Kennan",
+      "role": "US Diplomat & Containment Thinker",
+      "dates": "1946–1949",
+      "ktNum": 1,
+      "image": "/images/aqa_cold_war/ki_george_kennan.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/aqa_cold_war/george_kennan.mp3",
+      "durationSec": 64.58,
+      "facts": [
+        "Sent the 8,000-word Long Telegram from Moscow in February 1946",
+        "Argued the USSR feared the West yet retreated when met with firm strength",
+        "Shaped patient political and economic containment behind Truman’s 1947 policies"
+      ],
+      "dontMixUp": "Do not confuse George Kennan’s original idea of political and economic containment in Europe with later military escalation inside Asia and Vietnam, which Kennan himself criticised.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 11.44,
+          "text": "George Kennan was a senior American diplomat in Moscow whose February 1946 Long Telegram reshaped Western strategy across the whole Cold War."
+        },
+        {
+          "start": 12.06,
+          "end": 26.33,
+          "text": "In eight thousand crisp words, he warned Washington that Soviet leaders combined deep insecurity with relentless hostility towards capitalism, yet would retreat when confronted firmly without war."
+        },
+        {
+          "start": 26.92,
+          "end": 36.34,
+          "text": "That insight forged the doctrine of containment, inspiring both the 1947 Truman Doctrine and the Marshall Plan's economic recovery shield."
+        },
+        {
+          "start": 36.89,
+          "end": 49.68,
+          "text": "Crucial nuance lifts exam marks here: Kennan argued mainly for political and economic strength in key industrial regions, later warning against endless land wars like Vietnam."
+        },
+        {
+          "start": 50.25,
+          "end": 58.64,
+          "text": "In source-utility questions exploring Western thinking in 1946, Kennan reveals exactly how fears fed policy."
+        },
+        {
+          "start": 59.12,
+          "end": 64.3,
+          "text": "Do not confuse his economic containment with later military wars across Asia."
+        }
+      ]
+    },
+    {
+      "num": 4,
+      "slug": "josip_broz_tito",
+      "name": "Josip Broz Tito",
+      "role": "Communist Leader of Yugoslavia",
+      "dates": "1945–1972",
+      "ktNum": 1,
+      "image": "/images/aqa_cold_war/ki_josip_broz_tito.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/aqa_cold_war/josip_broz_tito.mp3",
+      "durationSec": 57.46,
+      "facts": [
+        "Liberated Yugoslavia via domestic Partisans without relying on the Red Army",
+        "Defied Stalin in the 1948 split, surviving expulsion from Cominform",
+        "Accepted Western aid while staying communist and co-founding Non-Alignment"
+      ],
+      "dontMixUp": "Do not confuse Josip Broz Tito’s successful 1948 break from Stalin in Yugoslavia with Imre Nagy’s crushed 1956 Hungarian Uprising, where Soviet tanks stood directly inside the country.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 9.77,
+          "text": "Josip Broz Tito was the independent communist leader of Yugoslavia who defied Joseph Stalin and survived during the pivotal split of 1948."
+        },
+        {
+          "start": 10.46,
+          "end": 21.57,
+          "text": "Because his own Partisan guerrillas liberated Yugoslavia in 1945 without waiting for Soviet Red Army occupation, Moscow lacked the tanks to topple him easily."
+        },
+        {
+          "start": 21.99,
+          "end": 30.14,
+          "text": "When Stalin demanded obedience, Tito refused, surviving expulsion from Cominform, trade blockades, and sabotage plots."
+        },
+        {
+          "start": 30.62,
+          "end": 40.51,
+          "text": "Shrewdly, he accepted Western economic aid while remaining communist, later helping launch the Non-Aligned Movement outside NATO and the Warsaw Pact."
+        },
+        {
+          "start": 41.08,
+          "end": 49.98,
+          "text": "In statement-evaluation essays testing Soviet control of Eastern Europe, Tito proves communism was never a single Moscow monolith."
+        },
+        {
+          "start": 50.4,
+          "end": 57.13,
+          "text": "Do not mix him up with Imre Nagy, whose 1956 Hungarian revolt ended under Soviet tanks."
+        }
+      ]
+    },
+    {
+      "num": 5,
+      "slug": "mao_zedong",
+      "name": "Mao Zedong",
+      "role": "Chairman of China (PRC)",
+      "dates": "1949–1972",
+      "ktNum": 2,
+      "image": "/images/aqa_cold_war/l05_banner_mao_prc_1949.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/aqa_cold_war/mao_zedong.mp3",
+      "durationSec": 57.12,
+      "facts": [
+        "Founded the communist People’s Republic of China on 1 October 1949",
+        "Signed the 1950 Sino-Soviet Treaty and sent 300,000+ troops into Korea",
+        "Later split with Moscow, welcoming President Nixon to Beijing (Feb 1972)"
+      ],
+      "dontMixUp": "Do not assume China stayed permanently allied to the Soviet Union; Mao signed the 1950 treaty with Stalin, but the bitter 1960s Sino-Soviet split helped Nixon open Détente in 1972.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 12.03,
+          "text": "Mao Zedong proclaimed the communist People's Republic of China on 1 October 1949, transforming the Cold War from a European standoff into a global struggle."
+        },
+        {
+          "start": 12.92,
+          "end": 21.03,
+          "text": "Bringing five hundred million people into the communist bloc stunned Washington and stoked fears of Asian dominoes falling."
+        },
+        {
+          "start": 21.9,
+          "end": 34.2,
+          "text": "In February 1950, Mao signed the Sino-Soviet Treaty with Stalin, and that October sent over three hundred thousand Chinese troops into the Korean War to push UN forces back."
+        },
+        {
+          "start": 34.95,
+          "end": 44.9,
+          "text": "Yet the alliance cracked badly in the 1960s, leading Mao to shock the world by welcoming President Richard Nixon to Beijing in February 1972."
+        },
+        {
+          "start": 45.52,
+          "end": 53,
+          "text": "In account essays covering both Asia and Détente, trace Mao's journey from Soviet partner to strategic rival."
+        },
+        {
+          "start": 53.67,
+          "end": 56.86,
+          "text": "Do not treat China and Moscow as lifelong allies."
+        }
+      ]
+    },
+    {
+      "num": 6,
+      "slug": "ho_chi_minh",
+      "name": "Ho Chi Minh",
+      "role": "North Vietnamese Nationalist Leader",
+      "dates": "1945–1969",
+      "ktNum": 2,
+      "image": "/images/aqa_cold_war/ki_ho_chi_minh.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/aqa_cold_war/ho_chi_minh.mp3",
+      "durationSec": 53.24,
+      "facts": [
+        "Founded the Viet Minh and cited the US Declaration when declaring freedom (1945)",
+        "His army under General Giáp beat France at Dien Bien Phu (1954), splitting Vietnam",
+        "Backed southern Vietcong via the Ho Chi Minh Trail against US involvement"
+      ],
+      "dontMixUp": "Do not confuse Ho Chi Minh’s combined anti-colonial nationalism and communism with Washington’s simple Domino Theory view treating him purely as a puppet controlled from Moscow or Beijing.",
+      "timings": [
+        {
+          "start": 0.3,
+          "end": 9.16,
+          "text": "Ho Chi Minh was the Vietnamese nationalist leader and President of North Vietnam whose struggle drew both France and America into South-East Asia."
+        },
+        {
+          "start": 9.58,
+          "end": 19.3,
+          "text": "Founding the Viet Minh independence movement, he even quoted America's 1776 Declaration when proclaiming freedom from France in 1945."
+        },
+        {
+          "start": 19.68,
+          "end": 29.83,
+          "text": "In 1954, his commander General Võ Nguyên Giáp crushed French forces at Dien Bien Phu, leading to the Geneva Accords dividing Vietnam temporarily."
+        },
+        {
+          "start": 30.22,
+          "end": 39.67,
+          "text": "As promised elections stalled, Ho supported southern Vietcong insurgents along the Ho Chi Minh Trail while Eisenhower and Kennedy deepened American involvement."
+        },
+        {
+          "start": 40.14,
+          "end": 49.09,
+          "text": "In essays explaining why Cold War tension widened into Asia, highlight how Washington read Ho's nationalism purely as Moscow-led aggression."
+        },
+        {
+          "start": 49.58,
+          "end": 52.96,
+          "text": "Do not mistake him for a passive puppet of Beijing or the Kremlin."
+        }
+      ]
+    },
+    {
+      "num": 7,
+      "slug": "nikita_khrushchev",
+      "name": "Nikita Khrushchev",
+      "role": "Soviet Leader (First Secretary)",
+      "dates": "1953–1964",
+      "ktNum": 2,
+      "image": "/images/aqa_cold_war/l08_b1_khrushchev_portrait_1959.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/aqa_cold_war/nikita_khrushchev.mp3",
+      "durationSec": 59.36,
+      "facts": [
+        "Launched the ‘Thaw’ and peaceful coexistence, yet crushed Hungary (1956)",
+        "Walked out of Paris over the 1960 U-2 Crisis and approved the Berlin Wall (1961)",
+        "Gambled on Cuban missiles (1962) before backing the Hotline and Test Ban Treaty"
+      ],
+      "dontMixUp": "Do not confuse Nikita Khrushchev, who oversaw the 1956 Thaw, Berlin Wall and Cuban Missile Crisis, with Leonid Brezhnev, who later crushed Czechoslovakia in 1968 and signed SALT I in 1972.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 11.1,
+          "text": "Nikita Khrushchev led the Soviet Union from 1953 to 1964, embodying the sharp contradictions between cautious Thaw and nuclear brinkmanship."
+        },
+        {
+          "start": 11.69,
+          "end": 24.72,
+          "text": "Denouncing Stalin's terror in his 1956 Secret Speech, he championed peaceful coexistence with the West, yet sent Soviet tanks into Hungary later that year to save the Warsaw Pact."
+        },
+        {
+          "start": 25.44,
+          "end": 39.03,
+          "text": "After the May 1960 U-2 spy plane wrecked the Paris Summit, he approved the August 1961 Berlin Wall and gambled recklessly by placing nuclear missiles in Cuba in October 1962."
+        },
+        {
+          "start": 39.67,
+          "end": 48.56,
+          "text": "Backing down through Kennedy's compromise, he helped launch the 1963 Hotline and Test Ban Treaty before losing power in 1964."
+        },
+        {
+          "start": 49.25,
+          "end": 54.11,
+          "text": "In essays weighing personality against rivalry, track his swings closely."
+        },
+        {
+          "start": 54.74,
+          "end": 59.04,
+          "text": "Do not mix him up with Brezhnev, leader during Prague and SALT One."
+        }
+      ]
+    },
+    {
+      "num": 8,
+      "slug": "imre_nagy",
+      "name": "Imre Nagy",
+      "role": "Reformist Hungarian PM",
+      "dates": "Oct–Nov 1956",
+      "ktNum": 2,
+      "image": "/images/aqa_cold_war/ki_imre_nagy.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/aqa_cold_war/imre_nagy.mp3",
+      "durationSec": 59.41,
+      "facts": [
+        "Promised free multi-party elections and freed prisoners during the 1956 rising",
+        "Announced Hungary would leave the Warsaw Pact on 1 November 1956",
+        "Refused to recant after Soviet tanks struck; executed secretly in June 1958"
+      ],
+      "dontMixUp": "Do not confuse Imre Nagy, who declared Hungary would exit the Warsaw Pact in 1956, with Alexander Dubček, who kept Czechoslovakia loyal inside the Warsaw Pact in 1968.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 7.54,
+          "text": "Imre Nagy was the reformist Prime Minister of Hungary during the dramatic uprising of October and November 1956."
+        },
+        {
+          "start": 7.92,
+          "end": 17.34,
+          "text": "Riding a wave of popular anger against brutal Stalinist rule, he promised free multi-party elections and freed political prisoners."
+        },
+        {
+          "start": 17.8,
+          "end": 30.79,
+          "text": "Crucially, on 1 November 1956, Nagy went past Moscow's absolute red line by announcing Hungary would leave the Warsaw Pact and seek United Nations neutrality."
+        },
+        {
+          "start": 31.36,
+          "end": 42.05,
+          "text": "Three days later, Soviet tanks rolled into Budapest, killing thousands and seizing Nagy, who refused to recant before his secret execution in June 1958."
+        },
+        {
+          "start": 42.52,
+          "end": 50.82,
+          "text": "In comparative essays on Soviet control, Nagy exposes the narrow limits of Khrushchev's Thaw and Western reluctance to intervene."
+        },
+        {
+          "start": 51.35,
+          "end": 59.06,
+          "text": "Do not mix him up with Alexander Dubček, whose 1968 Prague Spring carefully stayed inside the Warsaw Pact."
+        }
+      ]
+    },
+    {
+      "num": 9,
+      "slug": "yuri_gagarin",
+      "name": "Yuri Gagarin",
+      "role": "Soviet Cosmonaut, First in Space",
+      "dates": "1961–1968",
+      "ktNum": 2,
+      "image": "/images/aqa_cold_war/ki_yuri_gagarin.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/aqa_cold_war/yuri_gagarin.mp3",
+      "durationSec": 62.25,
+      "facts": [
+        "Completed a 108-minute orbit aboard Vostok 1 on 12 April 1961",
+        "Flew atop an adapted R-7 ICBM rocket, intensifying US missile-gap fears",
+        "Triggered Kennedy’s Apollo Moon pledge six weeks later (May 1961)"
+      ],
+      "dontMixUp": "Do not treat Yuri Gagarin’s 1961 flight as harmless science; remember his Vostok rocket was a dual-use nuclear ICBM proving Soviet power, unlike later 1963 pioneer Valentina Tereshkova’s gender-equality message.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 7.92,
+          "text": "Yuri Gagarin was the Soviet cosmonaut who became the first human in outer space on 12 April 1961."
+        },
+        {
+          "start": 8.46,
+          "end": 20.57,
+          "text": "Completing a 108-minute orbit of Earth aboard Vostok One, he soared into headlines worldwide as living proof of Soviet science, education, and industrial strength."
+        },
+        {
+          "start": 21.06,
+          "end": 36.3,
+          "text": "Far more than a peaceful trophy, Gagarin flew atop an adapted R-7 intercontinental ballistic missile, magnifying American dread after Sputnik in 1957 that Moscow could strike US cities with nuclear warheads."
+        },
+        {
+          "start": 37.04,
+          "end": 45.04,
+          "text": "Six weeks later, shaken President Kennedy pledged to land Americans on the Moon before 1970, igniting the Apollo programme."
+        },
+        {
+          "start": 45.69,
+          "end": 51.38,
+          "text": "In account answers on Space and Arms Races, link prestige directly to military rocketry."
+        },
+        {
+          "start": 51.87,
+          "end": 61.97,
+          "text": "Do not separate Gagarin's scientific triumph from Cold War nuclear fear, or confuse him with 1963 trailblazer Valentina Tereshkova."
+        }
+      ]
+    },
+    {
+      "num": 10,
+      "slug": "katherine_johnson",
+      "name": "Katherine Johnson",
+      "role": "NASA Orbital Mathematician",
+      "dates": "1961–1969",
+      "ktNum": 2,
+      "image": "/images/aqa_cold_war/ki_katherine_johnson.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/aqa_cold_war/katherine_johnson.mp3",
+      "durationSec": 54.54,
+      "facts": [
+        "Calculated hand-checked trajectories for Shepard (1961) and John Glenn (1962)",
+        "Computed lunar rendezvous paths critical to Apollo 11’s July 1969 landing",
+        "Worked through Jim Crow segregation inside NASA’s Virginia laboratories"
+      ],
+      "dontMixUp": "Do not reduce the Space Race solely to astronauts like Yuri Gagarin; behind-the-scenes scientists like Katherine Johnson powered Apollo’s 1969 triumph while exposing American segregation.",
+      "timings": [
+        {
+          "start": 0.25,
+          "end": 9.03,
+          "text": "Katherine Johnson was an African American mathematician at NASA whose orbital calculations drove America's comeback in the Cold War Space Race."
+        },
+        {
+          "start": 9.74,
+          "end": 26.34,
+          "text": "Working inside Virginia's racially segregated Langley laboratories, she hand-checked critical flight paths for Alan Shepard in 1961 and John Glenn's historic 1962 orbital flight, with Glenn trusting her numbers over early electronic computers."
+        },
+        {
+          "start": 26.66,
+          "end": 33.68,
+          "text": "She went on to calculate the lunar rendezvous trajectories essential to Apollo Eleven's triumph in July 1969."
+        },
+        {
+          "start": 33.97,
+          "end": 47.07,
+          "text": "In balanced essays examining the Space Race, Johnson highlights both the deep scientific workforce needed to catch the Soviets and the awkward civil-rights contradiction undermining America's claim to represent global freedom."
+        },
+        {
+          "start": 47.4,
+          "end": 54.29,
+          "text": "Do not overlook scientists like her by crediting Space Race victories solely to male astronauts like Yuri Gagarin."
+        }
+      ]
+    },
+    {
+      "num": 11,
+      "slug": "john_f_kennedy",
+      "name": "John F. Kennedy",
+      "role": "President of the USA",
+      "dates": "Pres. 1961–1963",
+      "ktNum": 3,
+      "image": "/images/aqa_cold_war/ki_john_f_kennedy.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/aqa_cold_war/john_f_kennedy.mp3",
+      "durationSec": 63.32,
+      "facts": [
+        "Survived Bay of Pigs (Apr 1961) and Vienna bullying; accepted the Berlin Wall",
+        "Handled Cuba (Oct 1962) with quarantine and secret Turkey missile swap",
+        "Signed the 1963 Hotline, Test Ban Treaty and delivered ‘Ich bin ein Berliner’"
+      ],
+      "dontMixUp": "Do not confuse John F. Kennedy’s disciplined diplomacy during the 1962 Cuban Missile Crisis with his rocky early 1961 launch at the Bay of Pigs and Vienna Summit.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 11.94,
+          "text": "John F. Kennedy served as President of the United States from 1961 until November 1963, navigating the sharpest nuclear crises of the entire Cold War."
+        },
+        {
+          "start": 12.56,
+          "end": 22.04,
+          "text": "His opening months stumbled badly through April 1961's disastrous Bay of Pigs invasion and Khrushchev's bruising Vienna ultimatum."
+        },
+        {
+          "start": 22.69,
+          "end": 34.08,
+          "text": "Accepting the August 1961 Berlin Wall pragmatically as better than a war, he still stood firm at Checkpoint Charlie and rallied West Berliners in 1963."
+        },
+        {
+          "start": 34.9,
+          "end": 49.23,
+          "text": "His finest hour came in October 1962: rejecting hawks' airstrike demands, he chose a naval quarantine and secret Turkey missile swap, unlocking the Hotline and 1963 Test Ban Treaty."
+        },
+        {
+          "start": 49.97,
+          "end": 55.43,
+          "text": "In judgement answers assessing leadership, trace Kennedy's steep learning curve clearly."
+        },
+        {
+          "start": 55.92,
+          "end": 62.99,
+          "text": "Do not flatten his presidency by confusing 1961 missteps with 1962 crisis restraint."
+        }
+      ]
+    },
+    {
+      "num": 12,
+      "slug": "fidel_castro",
+      "name": "Fidel Castro",
+      "role": "Revolutionary Leader of Cuba",
+      "dates": "1959–1972",
+      "ktNum": 3,
+      "image": "/images/aqa_cold_war/ki_fidel_castro.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/aqa_cold_war/fidel_castro.mp3",
+      "durationSec": 57.71,
+      "facts": [
+        "Toppled US-backed Batista (Jan 1959) and nationalised US sugar and oil firms",
+        "Defeated the CIA-backed Bay of Pigs invasion (April 1961) in seventy-two hours",
+        "Hosted Soviet missiles in 1962 to deter invasion, keeping power afterward"
+      ],
+      "dontMixUp": "Do not treat Fidel Castro merely as a pawn between Kennedy and Khrushchev; his real fear of US invasion after Bay of Pigs drove him to request Soviet nuclear protection.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 10.08,
+          "text": "Fidel Castro led Cuba's 1959 revolution and turned an island ninety miles off Florida into the Cold War's deadliest nuclear flashpoint."
+        },
+        {
+          "start": 10.7,
+          "end": 22.91,
+          "text": "Overthrowing US-backed dictator Fulgencio Batista in January 1959, he nationalised American sugar and oil companies, prompting US trade bans and growing ties with Moscow."
+        },
+        {
+          "start": 23.4,
+          "end": 35.79,
+          "text": "After crushing the April 1961 CIA-backed Bay of Pigs invasion within seventy-two hours, Castro declared Cuba Marxist-Leninist and feared a full-scale US attack would follow."
+        },
+        {
+          "start": 36.33,
+          "end": 48.1,
+          "text": "Hosting Soviet nuclear missiles in 1962 was therefore his own urgent deterrent, not just a Kremlin plot, and Kennedy's non-invasion pledge kept Castro securely in power."
+        },
+        {
+          "start": 48.61,
+          "end": 57.1,
+          "text": "In account answers explaining why Cuba erupted, give Castro genuine agency rather than treating him purely as Khrushchev's pawn."
+        }
+      ]
+    },
+    {
+      "num": 13,
+      "slug": "vasili_arkhipov",
+      "name": "Vasili Arkhipov",
+      "role": "Soviet Submarine Officer (B-59)",
+      "dates": "Oct 1962",
+      "ktNum": 3,
+      "image": "/images/aqa_cold_war/ki_vasili_arkhipov.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/aqa_cold_war/vasili_arkhipov.mp3",
+      "durationSec": 60.79,
+      "facts": [
+        "Senior officer aboard submarine B-59 trapped beneath US depth charges (27 Oct 1962)",
+        "Alone refused unanimous consent needed to fire a 10-kiloton nuclear torpedo",
+        "Persuaded the boat to surface calmly, averting potential thermonuclear war"
+      ],
+      "dontMixUp": "Do not think the Cuban Missile Crisis stayed neatly under Kennedy and Khrushchev’s personal control; officers like Vasili Arkhipov show how accidental miscommunication nearly triggered war.",
+      "timings": [
+        {
+          "start": 0.33,
+          "end": 13.52,
+          "text": "Vasili Arkhipov was the Soviet submarine flotilla chief of staff aboard vessel B-59 during the terrifying climax of the Cuban Missile Crisis on 27 October 1962."
+        },
+        {
+          "start": 14.13,
+          "end": 27.05,
+          "text": "Cut off from Moscow beneath American Navy signalling depth charges, sweltering in extreme heat, his exhausted captain feared war had begun and wanted to fire a ten-kiloton nuclear torpedo."
+        },
+        {
+          "start": 27.74,
+          "end": 31.91,
+          "text": "Launching required unanimous approval from three senior officers."
+        },
+        {
+          "start": 32.48,
+          "end": 43.6,
+          "text": "Arkhipov alone refused, calmly persuading the captain to surface and await orders instead, preventing a strike that could have unleashed immediate thermonuclear retaliation."
+        },
+        {
+          "start": 44.42,
+          "end": 56.21,
+          "text": "In essays evaluating how close the world came to war in 1962, pair Arkhipov with Black Saturday's U-2 shootdown to prove accidents nearly outran leaders."
+        },
+        {
+          "start": 56.74,
+          "end": 60.52,
+          "text": "Do not assume Kennedy and Khrushchev controlled every trigger."
+        }
+      ]
+    },
+    {
+      "num": 14,
+      "slug": "alexander_dubcek",
+      "name": "Alexander Dubček",
+      "role": "Czechoslovak Party Leader",
+      "dates": "1968–1969",
+      "ktNum": 3,
+      "image": "/images/aqa_cold_war/ki_alexander_dubcek.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/aqa_cold_war/alexander_dubcek.mp3",
+      "durationSec": 55.03,
+      "facts": [
+        "Unveiled the April 1968 Prague Spring promising ‘socialism with a human face’",
+        "Lifted censorship and curbed terror while staying loyal to the Warsaw Pact",
+        "Ordered no armed resistance when 500,000 Warsaw Pact troops invaded (Aug 1968)"
+      ],
+      "dontMixUp": "Do not confuse Alexander Dubček’s 1968 Prague Spring, which stayed inside the Warsaw Pact, with Imre Nagy’s 1956 Hungary revolt, which tried to quit the Warsaw Pact.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 9.8,
+          "text": "Alexander Dubček became First Secretary of Czechoslovakia's Communist Party in January 1968 and led the hopeful Prague Spring reforms."
+        },
+        {
+          "start": 10.2,
+          "end": 23.57,
+          "text": "His April Action Programme promised socialism with a human face, ending press censorship and curbing secret police fear while carefully reassuring Moscow that Czechoslovakia would remain loyal inside the Warsaw Pact."
+        },
+        {
+          "start": 24.13,
+          "end": 29.82,
+          "text": "Even so, Leonid Brezhnev feared democratic contagion spreading across Eastern Europe."
+        },
+        {
+          "start": 30.31,
+          "end": 41.29,
+          "text": "On 20 August 1968, five hundred thousand Warsaw Pact troops invaded, and Dubček ordered soldiers not to fire, sparing Prague a Budapest-style bloodbath."
+        },
+        {
+          "start": 41.88,
+          "end": 49.4,
+          "text": "In write-an-account answers explaining the Brezhnev Doctrine, stress the crucial contrast: Dubček did not quit the Pact."
+        },
+        {
+          "start": 49.83,
+          "end": 54.77,
+          "text": "Do not mix him up with Hungary's Imre Nagy, who declared neutrality in 1956."
+        }
+      ]
+    },
+    {
+      "num": 15,
+      "slug": "andrei_sakharov",
+      "name": "Andrei Sakharov",
+      "role": "Physicist & Human Rights Dissident",
+      "dates": "1968–1972",
+      "ktNum": 3,
+      "image": "/images/aqa_cold_war/l12_b2_andrei_sakharov.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/aqa_cold_war/andrei_sakharov.mp3",
+      "durationSec": 64.83,
+      "facts": [
+        "Former nuclear physicist who turned against testing and Soviet repression",
+        "Circulated a 1968 samizdat essay linking arms control with democratic freedom",
+        "Co-founded the Moscow Human Rights Committee (1970) ahead of SALT I"
+      ],
+      "dontMixUp": "Do not confuse Andrei Sakharov, the scientific dissident writing essays and forming the Human Rights Committee, with Natalya Gorbanevskaya, who organised the 1968 Red Square street protest.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 11.95,
+          "text": "Andrei Sakharov was a brilliant Soviet physicist who turned from nuclear weapons design into the country's most famous human rights dissident by 1968 to 1972."
+        },
+        {
+          "start": 12.66,
+          "end": 29.34,
+          "text": "Shocked by radioactive fallout and state censorship, he circulated a daring underground samizdat essay in 1968 arguing that genuine nuclear peace demanded democracy and free speech alongside missile treaties."
+        },
+        {
+          "start": 30,
+          "end": 44.06,
+          "text": "In 1970, he co-founded the Moscow Human Rights Committee, drawing international attention to KGB persecution and forced psychiatric detention even as Nixon and Brezhnev moved towards Détente."
+        },
+        {
+          "start": 44.76,
+          "end": 58.23,
+          "text": "In essays evaluating how warm Cold War relations really became by the 1972 SALT One Treaty, Sakharov reveals continuing human rights tension underneath diplomatic handshakes."
+        },
+        {
+          "start": 58.7,
+          "end": 64.55,
+          "text": "Do not mix him up with Natalya Gorbanevskaya, leader of the Red Square Prague protest."
+        }
+      ]
+    },
+    {
+      "num": 16,
+      "slug": "natalya_gorbanevskaya",
+      "name": "Natalya Gorbanevskaya",
+      "role": "Dissident Poet & Samizdat Editor",
+      "dates": "1968–1972",
+      "ktNum": 3,
+      "image": "/images/aqa_cold_war/ki_natalya_gorbanevskaya.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/aqa_cold_war/natalya_gorbanevskaya.mp3",
+      "durationSec": 56.59,
+      "facts": [
+        "Co-led the seven-person Red Square protest against Prague’s invasion (25 Aug 1968)",
+        "Founded and typed early issues of the underground Chronicle of Current Events",
+        "Endured KGB arrest and forced psychiatric detention to expose state abuses"
+      ],
+      "dontMixUp": "Do not confuse Natalya Gorbanevskaya, the grassroots poet behind the 1968 Red Square protest and samizdat bulletins, with Andrei Sakharov, the prominent physicist behind the 1970 rights committee.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 9.92,
+          "text": "Natalya Gorbanevskaya was a Soviet poet and underground editor whose bravery gave real human substance to dissent during early Détente."
+        },
+        {
+          "start": 10.68,
+          "end": 23.52,
+          "text": "Five days after Warsaw Pact tanks crushed the Prague Spring, on 25 August 1968, she helped stage a courageous seven-person Red Square protest waving banners for Czech freedom."
+        },
+        {
+          "start": 24.04,
+          "end": 36.49,
+          "text": "She also launched and typed early issues of the secret samizdat bulletin A Chronicle of Current Events, calmly documenting KGB arrests, trials, and human rights abuses across the Soviet Union."
+        },
+        {
+          "start": 37.2,
+          "end": 43.53,
+          "text": "Detained in a forced psychiatric hospital by the state, she inspired activists across Moscow and Prague."
+        },
+        {
+          "start": 44.04,
+          "end": 52.7,
+          "text": "In top-band essays on continuing East-West tension around 1968 to 1972, cite her alongside official summits."
+        },
+        {
+          "start": 53.03,
+          "end": 56.23,
+          "text": "Do not mix her up with physicist Andrei Sakharov."
+        }
+      ]
+    }
+  ]
+}

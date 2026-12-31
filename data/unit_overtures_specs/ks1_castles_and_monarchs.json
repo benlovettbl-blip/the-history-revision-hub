@@ -1,0 +1,99 @@
+{
+  "unitId": "ks1_castles_and_monarchs",
+  "id": "ks1_castles_and_monarchs_unit_cover",
+  "mode": "unit_cover_intro",
+  "isOverture": true,
+  "ctaLabel": "Unit Trailer · The Big Story",
+  "matchSourceIds": ["ks1_castles_and_monarchs_unit_cover"],
+  "title": "Castles, Kings & Queens — The Big Story",
+  "eyebrow": "KS1 HISTORY DETECTIVES • 1066–TODAY",
+  "image": "/units/ks1_castles_and_monarchs/assets/bodiam_castle.jpg",
+  "credit": "Heritage & Architectural Photography (Public Domain / CC0)",
+  "coldOpenSec": 1.4,
+  "actSwellSec": 0.45,
+  "turnPauseSec": 0.16,
+  "finalLingerSec": 2.0,
+  "openingTitle": {
+    "eyebrow": "KS1 HISTORY • 1066–TODAY",
+    "title": "Castles, Kings & Queens",
+    "subtitle": "Why did rulers build thick stone towers and wide watery moats?"
+  },
+  "closingTitle": {
+    "eyebrow": "CASTLES & MONARCHS",
+    "title": "Was a castle built for fighting, or for living?",
+    "tagline": "Six Lessons • Look Closer"
+  },
+  "scorePrompt": "Create a 65-second strictly instrumental noble, fairytale-friendly medieval British documentary soundtrack for children ages 5 to 7. Strictly NO vocals, NO singing, NO heavy war drums. Gentle lute, wooden recorder, warm strings, and a playful light snare pulse at 84 BPM evoking stone towers reflected in a calm moat, ending on a warm radiant brass-and-string chord. Soft mix for clear voiceover.",
+  "endDilemma": {
+    "eyebrow": "CLASS TALK • 60 SECONDS",
+    "question": "If you lived inside a stone castle long ago, which room or part would keep you safest — and what would feel chilly?",
+    "tip": "Think about thick walls, tiny windows, deep moats, and tall stone towers!",
+    "bookendNote": "Share your guess now, then step inside our first castle!"
+  },
+  "beats": [
+    {
+      "id": "b1",
+      "label": "1. A Castle in the Water",
+      "eraBadge": "MEDIEVAL CASTLES",
+      "speaker": "Storyteller",
+      "voiceKey": "ks2_storyteller_female",
+      "style": "warm, wondering, magical British primary storyteller for ages 5 to 7",
+      "image": "/units/ks1_castles_and_monarchs/assets/bodiam_castle.jpg",
+      "objectPosition": "48% 42%",
+      "startScale": 1.25,
+      "scale": 1.08,
+      "originX": 48,
+      "originY": 42,
+      "text": "Look at those round stone towers mirroring in the water! Why would a knight dig a giant ring of water all the way around his home?"
+    },
+    {
+      "id": "b2",
+      "label": "2. William’s White Tower",
+      "eraBadge": "1066 & NORMAN LONDON",
+      "speaker": "Detective",
+      "voiceKey": "ks2_storyteller_male",
+      "style": "warm, enthusiastic British primary storyteller",
+      "image": "/units/ks1_castles_and_monarchs/assets/white_tower_london.jpg",
+      "objectPosition": "50% 42%",
+      "startScale": 1.1,
+      "scale": 1.28,
+      "originX": 50,
+      "originY": 42,
+      "cutMode": "crossfade",
+      "text": "Almost a thousand years ago, William built the White Tower in sturdy pale stone — tall enough for everyone in London to see who was in charge!"
+    },
+    {
+      "id": "b3",
+      "label": "3. Royal Home Today",
+      "eraBadge": "WINDSOR CASTLE",
+      "speaker": "Storyteller",
+      "voiceKey": "ks2_storyteller_female",
+      "style": "bright, friendly British primary storyteller",
+      "image": "/units/ks1_castles_and_monarchs/assets/windsor_castle.jpg",
+      "objectPosition": "50% 35%",
+      "startScale": 1.12,
+      "scale": 1.28,
+      "originX": 50,
+      "originY": 35,
+      "cutMode": "hard",
+      "text": "And look down the tree-lined path to Windsor Castle! Its round stone tower still flies the royal flag nearly a thousand years later."
+    },
+    {
+      "id": "b4",
+      "label": "4. Ready to Explore?",
+      "eraBadge": "KINGS & QUEENS",
+      "speaker": "Detective",
+      "voiceKey": "ks2_storyteller_male",
+      "style": "warm, inviting British primary storyteller",
+      "image": "/units/ks1_castles_and_monarchs/assets/bodiam_castle.jpg",
+      "objectPosition": "50% 50%",
+      "startScale": 1.05,
+      "scale": 1.0,
+      "originX": 50,
+      "originY": 50,
+      "cutMode": "dip-black",
+      "scoreDrop": true,
+      "text": "Come raise the drawbridge and meet brave kings, clever queens, and the builders who stacked castles high into the clouds!"
+    }
+  ]
+}

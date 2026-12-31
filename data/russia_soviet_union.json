@@ -671,7 +671,7 @@
           ],
           "model_sentence": "Conscripting 15 million peasants and requisitioning horses hurt villages from 1915 to 1917, while treble inflation led peasants to hoard grain rather than sell for paper roubles.",
           "level_4": "Conscripting 15 million peasants and requisitioning horses hurt villages from 1915 to 1917, while treble inflation led peasants to hoard grain rather than sell for paper roubles.",
-          "prose_hash": "40a1ef8dcc"
+          "prose_hash": "ed3139366d"
         },
         {
           "step": 3,
@@ -800,7 +800,7 @@
             "connective": "reduced urban grain deliveries while turning exhausted villages sharply against tsarist officials.",
             "question": "Why did peasant discontent grow between 1915 and 1917?",
             "step": 2,
-            "prose_hash": "40a1ef8dcc"
+            "prose_hash": "ed3139366d"
           },
           {
             "stage": 3,
@@ -3560,7 +3560,7 @@
           ],
           "model_sentence": "Formed by unelected upper- and middle-class Duma politicians under Prince Lvov and Justice Minister Kerensky, the Provisional Government granted wide democratic freedoms yet lacked public legitimacy until an elected Constituent Assembly could meet.",
           "level_4": "Formed by unelected upper- and middle-class Duma politicians under Prince Lvov and Justice Minister Kerensky, the Provisional Government granted wide democratic freedoms yet lacked public legitimacy until an elected Constituent Assembly could meet.",
-          "prose_hash": "9a68a2b1cb"
+          "prose_hash": "a9b297ad74"
         },
         {
           "step": 2,
@@ -3709,7 +3709,7 @@
             "connective": "granted sweeping civil liberties yet lacked any democratic mandate from voters.",
             "question": "What problems did the newly formed Provisional Government face in March 1917?",
             "step": 1,
-            "prose_hash": "9a68a2b1cb"
+            "prose_hash": "a9b297ad74"
           },
           {
             "stage": 2,
@@ -4367,7 +4367,9 @@
                 "title": "Bolshevik Demonstration in Petrograd (18 June 1917)",
                 "citation": "Contemporary Russian press photograph, Petrograd, 18 June 1917.",
                 "content": "Marchers along a Petrograd avenue carry banners reading “Peace to the whole world — All power to the people — All land to the people” and “Down with the capitalist ministers” on the day Kerensky’s summer offensive opened.",
-                "provenance": "Contemporary Russian press photograph taken in Petrograd on 18 June 1917."
+                "provenance": "Contemporary Russian press photograph taken in Petrograd on 18 June 1917.",
+                "studio_audio": "/audio/sources/russia_soviet_union/lesson_1_3_exam_src_1_78ec58.mp3",
+                "studio_voice_label": "Primary Source Reading"
               },
               {
                 "id": "russia_lesson_1_3_source_b",
@@ -4376,7 +4378,9 @@
                 "title": "Soviet Order Number 1 (1 March 1917)",
                 "citation": "Petrograd Soviet of Workers’ and Soldiers’ Deputies, 1 March 1917.",
                 "content": "“3. In all political actions, each military unit is subordinate to the Soviet of Workers’ and Soldiers’ Deputies and its committees. 4. Orders of the Military Commission of the State Duma shall be carried out only in such cases as do not conflict with orders and decrees of the Soviet. 5. All arms—rifles, machine guns, armoured cars—must remain under the control of company and battalion committees.”",
-                "provenance": "Decree drafted and published by the Petrograd Soviet of Workers’ and Soldiers’ Deputies, 1 March 1917."
+                "provenance": "Decree drafted and published by the Petrograd Soviet of Workers’ and Soldiers’ Deputies, 1 March 1917.",
+                "studio_audio": "/audio/sources/russia_soviet_union/lesson_1_3_exam_src_2_d7144d.mp3",
+                "studio_voice_label": "Primary Source Reading"
               }
             ],
             "provenance_clue": "Contrast the public purpose of a 18 June 1917 street photograph (showing urban opposition slogans on the day the June Offensive launched) against the official legal authority of Soviet Order Number 1 (stripping cabinet control over guns and garrisons from day one).",
@@ -5951,13 +5955,17 @@
                 "interpNum": "1",
                 "title": "Interpretation 1: From a modern social history of the Provisional Government’s collapse in 1917.",
                 "author": "From a modern social history of the Provisional Government’s collapse in 1917.",
-                "content": "“The Bolsheviks succeeded in October 1917 mainly because the Provisional Government collapsed from within. By continuing an unpopular war after the failed June Offensive and delaying land redistribution until a Constituent Assembly, Kerensky lost the backing of soldiers and peasants. When the Kornilov Revolt forced Kerensky to arm factory workers, the Provisional Government practically dismantled its own authority before Trotsky’s Red Guards even marched.”"
+                "content": "“The Bolsheviks succeeded in October 1917 mainly because the Provisional Government collapsed from within. By continuing an unpopular war after the failed June Offensive and delaying land redistribution until a Constituent Assembly, Kerensky lost the backing of soldiers and peasants. When the Kornilov Revolt forced Kerensky to arm factory workers, the Provisional Government practically dismantled its own authority before Trotsky’s Red Guards even marched.”",
+                "studio_audio": "/audio/sources/russia_soviet_union/lesson_1_4_exam_interp_1_25ec50.mp3",
+                "studio_voice_label": "British Historian · Interp 1"
               },
               {
                 "interpNum": "2",
                 "title": "Interpretation 2: From a modern political history of Bolshevik organisation in October 1917.",
                 "author": "From a modern political history of Bolshevik organisation in October 1917.",
-                "content": "“October 1917 was not an inevitable popular uprising but a disciplined coup carried out by a determined Bolshevik leadership. Lenin’s April Theses gave the party simple, attractive slogans when rivals prevaricated, and his relentless pressure overcame hesitation inside his own Central Committee. Without Leon Trotsky’s tactical planning as chairman of the Military Revolutionary Committee, controlling railways, bridges, and the Petrograd garrison, the Bolsheviks could never have seized power.”"
+                "content": "“October 1917 was not an inevitable popular uprising but a disciplined coup carried out by a determined Bolshevik leadership. Lenin’s April Theses gave the party simple, attractive slogans when rivals prevaricated, and his relentless pressure overcame hesitation inside his own Central Committee. Without Leon Trotsky’s tactical planning as chairman of the Military Revolutionary Committee, controlling railways, bridges, and the Petrograd garrison, the Bolsheviks could never have seized power.”",
+                "studio_audio": "/audio/sources/russia_soviet_union/lesson_1_4_exam_interp_2_76e8de.mp3",
+                "studio_voice_label": "British Historian · Interp 2"
               }
             ],
             "model": "<p>The main difference is over whether Bolshevik success came from the Provisional Government’s self-destruction or from deliberate Bolshevik leadership and planning. Interpretation 1 argues the Provisional Government “collapsed from within” after the June Offensive, delayed land reform, and arming workers during the Kornilov Revolt. By contrast, Interpretation 2 presents October 1917 as a “disciplined coup” driven by Lenin’s relentless pressure on his Central Committee and Trotsky’s tactical control of railways, bridges, and the garrison.</p>",
@@ -6008,13 +6016,17 @@
                 "interpNum": "1",
                 "title": "Interpretation 1: From a modern social history of the Provisional Government’s collapse in 1917.",
                 "author": "From a modern social history of the Provisional Government’s collapse in 1917.",
-                "content": "“The Bolsheviks succeeded in October 1917 mainly because the Provisional Government collapsed from within. By continuing an unpopular war after the failed June Offensive and delaying land redistribution until a Constituent Assembly, Kerensky lost the backing of soldiers and peasants. When the Kornilov Revolt forced Kerensky to arm factory workers, the Provisional Government practically dismantled its own authority before Trotsky’s Red Guards even marched.”"
+                "content": "“The Bolsheviks succeeded in October 1917 mainly because the Provisional Government collapsed from within. By continuing an unpopular war after the failed June Offensive and delaying land redistribution until a Constituent Assembly, Kerensky lost the backing of soldiers and peasants. When the Kornilov Revolt forced Kerensky to arm factory workers, the Provisional Government practically dismantled its own authority before Trotsky’s Red Guards even marched.”",
+                "studio_audio": "/audio/sources/russia_soviet_union/lesson_1_4_exam_interp_1_25ec50.mp3",
+                "studio_voice_label": "British Historian · Interp 1"
               },
               {
                 "interpNum": "2",
                 "title": "Interpretation 2: From a modern political history of Bolshevik organisation in October 1917.",
                 "author": "From a modern political history of Bolshevik organisation in October 1917.",
-                "content": "“October 1917 was not an inevitable popular uprising but a disciplined coup carried out by a determined Bolshevik leadership. Lenin’s April Theses gave the party simple, attractive slogans when rivals prevaricated, and his relentless pressure overcame hesitation inside his own Central Committee. Without Leon Trotsky’s tactical planning as chairman of the Military Revolutionary Committee, controlling railways, bridges, and the Petrograd garrison, the Bolsheviks could never have seized power.”"
+                "content": "“October 1917 was not an inevitable popular uprising but a disciplined coup carried out by a determined Bolshevik leadership. Lenin’s April Theses gave the party simple, attractive slogans when rivals prevaricated, and his relentless pressure overcame hesitation inside his own Central Committee. Without Leon Trotsky’s tactical planning as chairman of the Military Revolutionary Committee, controlling railways, bridges, and the Petrograd garrison, the Bolsheviks could never have seized power.”",
+                "studio_audio": "/audio/sources/russia_soviet_union/lesson_1_4_exam_interp_2_76e8de.mp3",
+                "studio_voice_label": "British Historian · Interp 2"
               }
             ],
             "sources": [
@@ -6129,13 +6141,17 @@
                 "interpNum": "1",
                 "title": "Interpretation 1: From a modern social history of the Provisional Government’s collapse in 1917.",
                 "author": "From a modern social history of the Provisional Government’s collapse in 1917.",
-                "content": "“The Bolsheviks succeeded in October 1917 mainly because the Provisional Government collapsed from within. By continuing an unpopular war after the failed June Offensive and delaying land redistribution until a Constituent Assembly, Kerensky lost the backing of soldiers and peasants. When the Kornilov Revolt forced Kerensky to arm factory workers, the Provisional Government practically dismantled its own authority before Trotsky’s Red Guards even marched.”"
+                "content": "“The Bolsheviks succeeded in October 1917 mainly because the Provisional Government collapsed from within. By continuing an unpopular war after the failed June Offensive and delaying land redistribution until a Constituent Assembly, Kerensky lost the backing of soldiers and peasants. When the Kornilov Revolt forced Kerensky to arm factory workers, the Provisional Government practically dismantled its own authority before Trotsky’s Red Guards even marched.”",
+                "studio_audio": "/audio/sources/russia_soviet_union/lesson_1_4_exam_interp_1_25ec50.mp3",
+                "studio_voice_label": "British Historian · Interp 1"
               },
               {
                 "interpNum": "2",
                 "title": "Interpretation 2: From a modern political history of Bolshevik organisation in October 1917.",
                 "author": "From a modern political history of Bolshevik organisation in October 1917.",
-                "content": "“October 1917 was not an inevitable popular uprising but a disciplined coup carried out by a determined Bolshevik leadership. Lenin’s April Theses gave the party simple, attractive slogans when rivals prevaricated, and his relentless pressure overcame hesitation inside his own Central Committee. Without Leon Trotsky’s tactical planning as chairman of the Military Revolutionary Committee, controlling railways, bridges, and the Petrograd garrison, the Bolsheviks could never have seized power.”"
+                "content": "“October 1917 was not an inevitable popular uprising but a disciplined coup carried out by a determined Bolshevik leadership. Lenin’s April Theses gave the party simple, attractive slogans when rivals prevaricated, and his relentless pressure overcame hesitation inside his own Central Committee. Without Leon Trotsky’s tactical planning as chairman of the Military Revolutionary Committee, controlling railways, bridges, and the Petrograd garrison, the Bolsheviks could never have seized power.”",
+                "studio_audio": "/audio/sources/russia_soviet_union/lesson_1_4_exam_interp_2_76e8de.mp3",
+                "studio_voice_label": "British Historian · Interp 2"
               }
             ],
             "sources": [
@@ -6252,13 +6268,17 @@
                 "interpNum": "1",
                 "title": "Interpretation 1: From a modern history of Russia’s First World War crisis.",
                 "author": "From a modern history of Russia’s First World War crisis.",
-                "content": "“Tsarism collapsed in February 1917 because the First World War broke the empire’s economy and army long before street marches began. Taking personal command at Mogilev tied Nicholas II directly to defeats, while inflation, rail jams, and Rasputin scandals stripped away middle-class and elite loyalty across Russia.”"
+                "content": "“Tsarism collapsed in February 1917 because the First World War broke the empire’s economy and army long before street marches began. Taking personal command at Mogilev tied Nicholas II directly to defeats, while inflation, rail jams, and Rasputin scandals stripped away middle-class and elite loyalty across Russia.”",
+                "studio_audio": "/audio/sources/russia_soviet_union/lesson_1_4_exam_interp_3_2a59dc.mp3",
+                "studio_voice_label": "British Historian · Interp 1"
               },
               {
                 "interpNum": "2",
                 "title": "Interpretation 2: From a modern social study of Petrograd in February 1917.",
                 "author": "From a modern social study of Petrograd in February 1917.",
-                "content": "“The end of the Romanov dynasty was decided suddenly on Petrograd’s freezing streets, not on the distant front. When International Women’s Day bread protests joined Putilov factory strikes, the crisis only became a revolution once the Petrograd garrison mutinied and refused to fire on ordinary crowds.”"
+                "content": "“The end of the Romanov dynasty was decided suddenly on Petrograd’s freezing streets, not on the distant front. When International Women’s Day bread protests joined Putilov factory strikes, the crisis only became a revolution once the Petrograd garrison mutinied and refused to fire on ordinary crowds.”",
+                "studio_audio": "/audio/sources/russia_soviet_union/lesson_1_4_exam_interp_4_d7692c.mp3",
+                "studio_voice_label": "British Historian · Interp 2"
               }
             ],
             "model": "<p>The main difference is over whether Tsarism fell because of long-term First World War breakdown or sudden street revolt in Petrograd. Interpretation 1 argues the war destroyed loyalty early, noting “inflation, rail jams, and Rasputin scandals” alongside Nicholas II taking command at Mogilev. By contrast, Interpretation 2 claims the outcome was decided “suddenly on Petrograd’s freezing streets” when bread marches, Putilov strikes, and the mutiny of the Petrograd garrison forced abdication.</p>",
@@ -10823,7 +10843,9 @@
                 "title": "Red Army Assault on Kronstadt Across the Frozen Gulf of Finland (March 1921)",
                 "citation": "Contemporary Russian archival photograph, March 1921.",
                 "content": "Red Army soldiers in pale camouflage cloaks advance under red banners across the open ice towards the Kronstadt naval fortress to crush the sailors’ mutiny.",
-                "provenance": "Contemporary Russian archival photograph taken during the suppression of the Kronstadt mutiny, March 1921."
+                "provenance": "Contemporary Russian archival photograph taken during the suppression of the Kronstadt mutiny, March 1921.",
+                "studio_audio": "/audio/sources/russia_soviet_union/lesson_2_3_exam_src_1_5a8d58.mp3",
+                "studio_voice_label": "Primary Source Reading"
               },
               {
                 "id": "russia_lesson_2_3_source_d",
@@ -10832,7 +10854,9 @@
                 "title": "Demands of the Kronstadt Sailors’ Committee (1 March 1921)",
                 "citation": "Adopted by 16,000 sailors and dockyard workers on Anchor Square, Kronstadt, 1 March 1921.",
                 "content": "“Because the present Soviets do not express the will of the workers and peasants, immediately hold new elections by secret ballot. Grant freedom of speech and press to workers, peasants and Left socialist parties. Give peasants full freedom over their own land.”",
-                "provenance": "Public resolution adopted by 16,000 sailors and workers at Kronstadt naval base, 1 March 1921."
+                "provenance": "Public resolution adopted by 16,000 sailors and workers at Kronstadt naval base, 1 March 1921.",
+                "studio_audio": "/audio/sources/russia_soviet_union/lesson_2_3_exam_src_2_d80d1a.mp3",
+                "studio_voice_label": "Primary Source Reading"
               }
             ],
             "provenance_clue": "Weigh the visual evidence of state military force in the March 1921 ice-assault photograph against the insider socialist grievances of the Kronstadt sailors’ formal Anchor Square resolution.",
@@ -12475,13 +12499,17 @@
                 "interpNum": "1",
                 "title": "Interpretation 1: From a modern military and economic study of Red Army advantages in the Civil War.",
                 "author": "From a modern military and economic study of Red Army advantages in the Civil War.",
-                "content": "“The Reds won the Civil War above all because they held strategic and economic advantages. Controlling central European Russia meant commanding Moscow and Petrograd, the main munitions factories, a dense railway network radiating outward, and a larger population base than the scattered White peripheries. Even with harsh War Communism requisitioning grain for the Red Army, internal lines of communication allowed Bolshevik commanders to shift troops swiftly from front to front.”"
+                "content": "“The Reds won the Civil War above all because they held strategic and economic advantages. Controlling central European Russia meant commanding Moscow and Petrograd, the main munitions factories, a dense railway network radiating outward, and a larger population base than the scattered White peripheries. Even with harsh War Communism requisitioning grain for the Red Army, internal lines of communication allowed Bolshevik commanders to shift troops swiftly from front to front.”",
+                "studio_audio": "/audio/sources/russia_soviet_union/lesson_2_4_exam_interp_1_efb8ec.mp3",
+                "studio_voice_label": "British Historian · Interp 1"
               },
               {
                 "interpNum": "2",
                 "title": "Interpretation 2: From a modern political and social history of White divisions and Bolshevik coercion.",
                 "author": "From a modern political and social history of White divisions and Bolshevik coercion.",
-                "content": "“Bolshevik victory owed less to Red brilliance than to the fatal political weaknesses of the Whites and Trotsky’s ruthless military discipline. White commanders such as Kolchak, Denikin, and Yudenich fought separate campaigns with no shared vision beyond restoration. Their terror and return of land to nobles disgusted peasants, while Trotsky rebuilt the Red Army into a five-million-strong force using former tsarist officers watched by political commissars and backed by the Red Terror.”"
+                "content": "“Bolshevik victory owed less to Red brilliance than to the fatal political weaknesses of the Whites and Trotsky’s ruthless military discipline. White commanders such as Kolchak, Denikin, and Yudenich fought separate campaigns with no shared vision beyond restoration. Their terror and return of land to nobles disgusted peasants, while Trotsky rebuilt the Red Army into a five-million-strong force using former tsarist officers watched by political commissars and backed by the Red Terror.”",
+                "studio_audio": "/audio/sources/russia_soviet_union/lesson_2_4_exam_interp_2_536d14.mp3",
+                "studio_voice_label": "British Historian · Interp 2"
               }
             ],
             "model": "<p>The main difference between the two interpretations is over whether Bolshevik victory resulted primarily from structural and geographical advantages or from White political failures and Red military discipline. Interpretation 1 argues the Reds won “above all because they held strategic and economic advantages”, citing Moscow and Petrograd’s munitions factories and radiating railways. By contrast, Interpretation 2 argues victory owed “less to Red brilliance” than to White disunity, peasant alienation, and Trotsky’s “ruthless military discipline” backed by the Red Terror.</p>",
@@ -12532,13 +12560,17 @@
                 "interpNum": "1",
                 "title": "Interpretation 1: From a modern military and economic study of Red Army advantages in the Civil War.",
                 "author": "From a modern military and economic study of Red Army advantages in the Civil War.",
-                "content": "“The Reds won the Civil War above all because they held strategic and economic advantages. Controlling central European Russia meant commanding Moscow and Petrograd, the main munitions factories, a dense railway network radiating outward, and a larger population base than the scattered White peripheries. Even with harsh War Communism requisitioning grain for the Red Army, internal lines of communication allowed Bolshevik commanders to shift troops swiftly from front to front.”"
+                "content": "“The Reds won the Civil War above all because they held strategic and economic advantages. Controlling central European Russia meant commanding Moscow and Petrograd, the main munitions factories, a dense railway network radiating outward, and a larger population base than the scattered White peripheries. Even with harsh War Communism requisitioning grain for the Red Army, internal lines of communication allowed Bolshevik commanders to shift troops swiftly from front to front.”",
+                "studio_audio": "/audio/sources/russia_soviet_union/lesson_2_4_exam_interp_1_efb8ec.mp3",
+                "studio_voice_label": "British Historian · Interp 1"
               },
               {
                 "interpNum": "2",
                 "title": "Interpretation 2: From a modern political and social history of White divisions and Bolshevik coercion.",
                 "author": "From a modern political and social history of White divisions and Bolshevik coercion.",
-                "content": "“Bolshevik victory owed less to Red brilliance than to the fatal political weaknesses of the Whites and Trotsky’s ruthless military discipline. White commanders such as Kolchak, Denikin, and Yudenich fought separate campaigns with no shared vision beyond restoration. Their terror and return of land to nobles disgusted peasants, while Trotsky rebuilt the Red Army into a five-million-strong force using former tsarist officers watched by political commissars and backed by the Red Terror.”"
+                "content": "“Bolshevik victory owed less to Red brilliance than to the fatal political weaknesses of the Whites and Trotsky’s ruthless military discipline. White commanders such as Kolchak, Denikin, and Yudenich fought separate campaigns with no shared vision beyond restoration. Their terror and return of land to nobles disgusted peasants, while Trotsky rebuilt the Red Army into a five-million-strong force using former tsarist officers watched by political commissars and backed by the Red Terror.”",
+                "studio_audio": "/audio/sources/russia_soviet_union/lesson_2_4_exam_interp_2_536d14.mp3",
+                "studio_voice_label": "British Historian · Interp 2"
               }
             ],
             "sources": [
@@ -12653,13 +12685,17 @@
                 "interpNum": "1",
                 "title": "Interpretation 1: From a modern military and economic study of Red Army advantages in the Civil War.",
                 "author": "From a modern military and economic study of Red Army advantages in the Civil War.",
-                "content": "“The Reds won the Civil War above all because they held strategic and economic advantages. Controlling central European Russia meant commanding Moscow and Petrograd, the main munitions factories, a dense railway network radiating outward, and a larger population base than the scattered White peripheries. Even with harsh War Communism requisitioning grain for the Red Army, internal lines of communication allowed Bolshevik commanders to shift troops swiftly from front to front.”"
+                "content": "“The Reds won the Civil War above all because they held strategic and economic advantages. Controlling central European Russia meant commanding Moscow and Petrograd, the main munitions factories, a dense railway network radiating outward, and a larger population base than the scattered White peripheries. Even with harsh War Communism requisitioning grain for the Red Army, internal lines of communication allowed Bolshevik commanders to shift troops swiftly from front to front.”",
+                "studio_audio": "/audio/sources/russia_soviet_union/lesson_2_4_exam_interp_1_efb8ec.mp3",
+                "studio_voice_label": "British Historian · Interp 1"
               },
               {
                 "interpNum": "2",
                 "title": "Interpretation 2: From a modern political and social history of White divisions and Bolshevik coercion.",
                 "author": "From a modern political and social history of White divisions and Bolshevik coercion.",
-                "content": "“Bolshevik victory owed less to Red brilliance than to the fatal political weaknesses of the Whites and Trotsky’s ruthless military discipline. White commanders such as Kolchak, Denikin, and Yudenich fought separate campaigns with no shared vision beyond restoration. Their terror and return of land to nobles disgusted peasants, while Trotsky rebuilt the Red Army into a five-million-strong force using former tsarist officers watched by political commissars and backed by the Red Terror.”"
+                "content": "“Bolshevik victory owed less to Red brilliance than to the fatal political weaknesses of the Whites and Trotsky’s ruthless military discipline. White commanders such as Kolchak, Denikin, and Yudenich fought separate campaigns with no shared vision beyond restoration. Their terror and return of land to nobles disgusted peasants, while Trotsky rebuilt the Red Army into a five-million-strong force using former tsarist officers watched by political commissars and backed by the Red Terror.”",
+                "studio_audio": "/audio/sources/russia_soviet_union/lesson_2_4_exam_interp_2_536d14.mp3",
+                "studio_voice_label": "British Historian · Interp 2"
               }
             ],
             "sources": [
@@ -12776,13 +12812,17 @@
                 "interpNum": "1",
                 "title": "Interpretation 1: From an economic study of Soviet recovery in the 1920s.",
                 "author": "From an economic study of Soviet recovery in the 1920s.",
-                "content": "“The New Economic Policy was a bold and realistic rescue that saved Soviet power from total collapse. Replacing grain requisitioning with a tax in kind persuaded peasants to sow crops again, revived local markets, ended urban famine, and let electricity and small workshops recover quickly by 1924.”"
+                "content": "“The New Economic Policy was a bold and realistic rescue that saved Soviet power from total collapse. Replacing grain requisitioning with a tax in kind persuaded peasants to sow crops again, revived local markets, ended urban famine, and let electricity and small workshops recover quickly by 1924.”",
+                "studio_audio": "/audio/sources/russia_soviet_union/lesson_2_4_exam_interp_3_263579.mp3",
+                "studio_voice_label": "British Historian · Interp 1"
               },
               {
                 "interpNum": "2",
                 "title": "Interpretation 2: From a social history of workers and Party anger under the NEP.",
                 "author": "From a social history of workers and Party anger under the NEP.",
-                "content": "“To many rank-and-file Bolsheviks and urban workers, the NEP felt like a bitter betrayal of October 1917. Private traders known as Nepmen grew rich while factory wages lagged, bread queues lingered, and the Scissors Crisis widened distrust between prosperous peasants and struggling towns.”"
+                "content": "“To many rank-and-file Bolsheviks and urban workers, the NEP felt like a bitter betrayal of October 1917. Private traders known as Nepmen grew rich while factory wages lagged, bread queues lingered, and the Scissors Crisis widened distrust between prosperous peasants and struggling towns.”",
+                "studio_audio": "/audio/sources/russia_soviet_union/lesson_2_4_exam_interp_4_2d7607.mp3",
+                "studio_voice_label": "British Historian · Interp 2"
               }
             ],
             "sources": [
@@ -12792,7 +12832,9 @@
                 "type": "primary_text",
                 "title": "Vladimir Lenin Defending the NEP (15 March 1921)",
                 "content": "“Only an agreement with the peasantry can save the socialist revolution in Russia until revolution occurs in other countries. We must concede freedom of local trade to the small farmer; state capitalism under our supervision is not fatal.”",
-                "provenance": "Speech delivered by Vladimir Lenin at the Tenth Party Congress, 15 March 1921."
+                "provenance": "Speech delivered by Vladimir Lenin at the Tenth Party Congress, 15 March 1921.",
+                "studio_audio": "/audio/sources/russia_soviet_union/lesson_2_4_exam_src_1_41f0a6.mp3",
+                "studio_voice_label": "Primary Source Reading"
               },
               {
                 "id": "russia_lesson_2_4_source_b",
@@ -12800,7 +12842,9 @@
                 "type": "primary_text",
                 "title": "Moscow Worker’s Reaction to Nepmen Prosperity (1923)",
                 "content": "“While my comrades lie in graves from the Civil War and my sister queues for bread, silk-hatted Nepmen dine on pastries in Arbat cafés. Did we bleed against Kolchak so new shopkeepers could grow fat?”",
-                "provenance": "Complaint printed in factory wall-newspapers and letters to Rabochaya Gazeta, 1923."
+                "provenance": "Complaint printed in factory wall-newspapers and letters to Rabochaya Gazeta, 1923.",
+                "studio_audio": "/audio/sources/russia_soviet_union/lesson_2_4_exam_src_2_733051.mp3",
+                "studio_voice_label": "Primary Source Reading"
               }
             ],
             "model": "<p>One reason Interpretations 1 and 2 give different views is that the historians weighted contrasting types of evidence. Interpretation 1 reflects high-level economic recovery and survival arguments, matching Lenin’s 1921 speech in Source B claiming “only an agreement with the peasantry can save the socialist revolution” through local trade. Interpretation 2 focuses instead on everyday class anger inside Soviet towns, echoing the 1923 Moscow worker in Source C resenting “silk-hatted Nepmen” eating pastries while his sister queued for bread.</p>",
@@ -13679,7 +13723,7 @@
           ],
           "model_sentence": "In 1928, a peasant grain procurement crisis over low prices let Stalin abandon the NEP, steal Trotsky’s forced grain and rapid industrialisation policies, expel \"Right Deviationist\" Bukharin from the Politburo in 1929 and emerge supreme leader.",
           "level_4": "In 1928, a peasant grain procurement crisis over low prices let Stalin abandon the NEP, steal Trotsky’s forced grain and rapid industrialisation policies, expel \"Right Deviationist\" Bukharin from the Politburo in 1929 and emerge supreme leader.",
-          "prose_hash": "67a02cfb83"
+          "prose_hash": "918d9f37e0"
         }
       ],
       "causal_domino_spine": {
@@ -13748,7 +13792,7 @@
             "connective": "Backers from Stalin’s Secretariat expelled Right Deviationist Bukharin from the Politburo in 1929, completing the removal of leadership rivals.",
             "question": "How did the 1928 grain crisis complete Stalin’s rise over Bukharin?",
             "step": 5,
-            "prose_hash": "67a02cfb83"
+            "prose_hash": "918d9f37e0"
           }
         ]
       },
@@ -17339,7 +17383,9 @@
                 "title": "“The Triumph of Christianity” Anti-Religious Poster by Dmitry Moor (c. 1922–30)",
                 "citation": "League of the Militant Godless, Moscow.",
                 "content": "Anti-religious propaganda poster showing a top-hatted capitalist pulling puppet strings connected to a giant yellow cross dragging chained workers upward toward Christ.",
-                "provenance": "Published by Moscow’s League of the Militant Godless to undermine Christian belief among workers and peasants."
+                "provenance": "Published by Moscow’s League of the Militant Godless to undermine Christian belief among workers and peasants.",
+                "studio_audio": "/audio/sources/russia_soviet_union/lesson_3_3_exam_src_1_4446eb.mp3",
+                "studio_voice_label": "Primary Source Reading"
               },
               {
                 "id": "russia_lesson_3_3_source_d",
@@ -17348,7 +17394,9 @@
                 "title": "Articles 125 & 126 of the Constitution of the USSR (1936)",
                 "citation": "Adopted by the Eighth Extraordinary Congress of Soviets, 5 December 1936.",
                 "content": "“Article 125: Citizens of the USSR are guaranteed by law freedom of speech, freedom of the press and freedom of assembly… Article 126: Citizens unite in the Communist Party, which is the vanguard of the working people and the leading core of all organisations, both public and state.”",
-                "provenance": "Official legal text of the 1936 Soviet Constitution, 5 December 1936."
+                "provenance": "Official legal text of the 1936 Soviet Constitution, 5 December 1936.",
+                "studio_audio": "/audio/sources/russia_soviet_union/lesson_3_3_exam_src_2_c2f30e.mp3",
+                "studio_voice_label": "Primary Source Reading"
               }
             ],
             "provenance_clue": "Analyse how Moor’s anti-religious propaganda poster reveals the regime’s campaign against rival loyalties, while comparing the formal wording of Article 125’s freedoms with Article 126’s one-party monopoly inside the 1936 Constitution.",
@@ -19000,13 +19048,17 @@
                 "interpNum": "1",
                 "title": "Interpretation 1: From a modern political study of Stalin’s personal control over the 1934–38 purges.",
                 "author": "From a modern political study of Stalin’s personal control over the 1934–38 purges.",
-                "content": "“The Great Terror of 1934–38 was carefully directed from above by Stalin himself. Suffering from deep suspicion and determined to eliminate every Old Bolshevik rival who knew Lenin, Stalin used Sergei Kirov’s 1934 murder as the pretext to destroy Zinoviev, Kamenev, Bukharin, and the Red Army high command. Through NKVD chiefs Yagoda and Yezhov, Stalin personally signed hundreds of execution lists to build an unquestioned personal dictatorship.”"
+                "content": "“The Great Terror of 1934–38 was carefully directed from above by Stalin himself. Suffering from deep suspicion and determined to eliminate every Old Bolshevik rival who knew Lenin, Stalin used Sergei Kirov’s 1934 murder as the pretext to destroy Zinoviev, Kamenev, Bukharin, and the Red Army high command. Through NKVD chiefs Yagoda and Yezhov, Stalin personally signed hundreds of execution lists to build an unquestioned personal dictatorship.”",
+                "studio_audio": "/audio/sources/russia_soviet_union/lesson_3_4_exam_interp_1_31f671.mp3",
+                "studio_voice_label": "British Historian · Interp 1"
               },
               {
                 "interpNum": "2",
                 "title": "Interpretation 2: From a modern administrative history of local party rivalries and security fears in the 1930s.",
                 "author": "From a modern administrative history of local party rivalries and security fears in the 1930s.",
-                "content": "“Stalin did not plan every arrest from a master blueprint in Moscow. While he feared Nazi German invasion and wanted to remove potential fifth-columnists and incompetent managers blamed for Five-Year Plan breakdowns, the purges spiralled out of control locally. Regional Party bosses, ambitious juniors, and rival workers used denunciation campaigns to settle personal scores, meet NKVD arrest quotas, and seize promoted jobs—snowballing far beyond Kremlin expectations.”"
+                "content": "“Stalin did not plan every arrest from a master blueprint in Moscow. While he feared Nazi German invasion and wanted to remove potential fifth-columnists and incompetent managers blamed for Five-Year Plan breakdowns, the purges spiralled out of control locally. Regional Party bosses, ambitious juniors, and rival workers used denunciation campaigns to settle personal scores, meet NKVD arrest quotas, and seize promoted jobs—snowballing far beyond Kremlin expectations.”",
+                "studio_audio": "/audio/sources/russia_soviet_union/lesson_3_4_exam_interp_2_1dadd4.mp3",
+                "studio_voice_label": "British Historian · Interp 2"
               }
             ],
             "model": "<p>The main difference between the two interpretations concerns who controlled and drove the Great Terror. Interpretation 1 argues the purges were “carefully directed from above by Stalin himself” out of suspicion to destroy Old Bolshevik rivals and build “an unquestioned personal dictatorship.” By contrast, Interpretation 2 contends Stalin had no “master blueprint”; instead, war fears and industrial scapegoating triggered arrests that “spiralled out of control locally” through denunciations, personal scores, and promotion-seeking beyond Kremlin expectations.</p>",
@@ -19057,13 +19109,17 @@
                 "interpNum": "1",
                 "title": "Interpretation 1: From a modern political study of Stalin’s personal control over the 1934–38 purges.",
                 "author": "From a modern political study of Stalin’s personal control over the 1934–38 purges.",
-                "content": "“The Great Terror of 1934–38 was carefully directed from above by Stalin himself. Suffering from deep suspicion and determined to eliminate every Old Bolshevik rival who knew Lenin, Stalin used Sergei Kirov’s 1934 murder as the pretext to destroy Zinoviev, Kamenev, Bukharin, and the Red Army high command. Through NKVD chiefs Yagoda and Yezhov, Stalin personally signed hundreds of execution lists to build an unquestioned personal dictatorship.”"
+                "content": "“The Great Terror of 1934–38 was carefully directed from above by Stalin himself. Suffering from deep suspicion and determined to eliminate every Old Bolshevik rival who knew Lenin, Stalin used Sergei Kirov’s 1934 murder as the pretext to destroy Zinoviev, Kamenev, Bukharin, and the Red Army high command. Through NKVD chiefs Yagoda and Yezhov, Stalin personally signed hundreds of execution lists to build an unquestioned personal dictatorship.”",
+                "studio_audio": "/audio/sources/russia_soviet_union/lesson_3_4_exam_interp_1_31f671.mp3",
+                "studio_voice_label": "British Historian · Interp 1"
               },
               {
                 "interpNum": "2",
                 "title": "Interpretation 2: From a modern administrative history of local party rivalries and security fears in the 1930s.",
                 "author": "From a modern administrative history of local party rivalries and security fears in the 1930s.",
-                "content": "“Stalin did not plan every arrest from a master blueprint in Moscow. While he feared Nazi German invasion and wanted to remove potential fifth-columnists and incompetent managers blamed for Five-Year Plan breakdowns, the purges spiralled out of control locally. Regional Party bosses, ambitious juniors, and rival workers used denunciation campaigns to settle personal scores, meet NKVD arrest quotas, and seize promoted jobs—snowballing far beyond Kremlin expectations.”"
+                "content": "“Stalin did not plan every arrest from a master blueprint in Moscow. While he feared Nazi German invasion and wanted to remove potential fifth-columnists and incompetent managers blamed for Five-Year Plan breakdowns, the purges spiralled out of control locally. Regional Party bosses, ambitious juniors, and rival workers used denunciation campaigns to settle personal scores, meet NKVD arrest quotas, and seize promoted jobs—snowballing far beyond Kremlin expectations.”",
+                "studio_audio": "/audio/sources/russia_soviet_union/lesson_3_4_exam_interp_2_1dadd4.mp3",
+                "studio_voice_label": "British Historian · Interp 2"
               }
             ],
             "sources": [
@@ -19178,13 +19234,17 @@
                 "interpNum": "1",
                 "title": "Interpretation 1: From a modern political study of Stalin’s personal control over the 1934–38 purges.",
                 "author": "From a modern political study of Stalin’s personal control over the 1934–38 purges.",
-                "content": "“The Great Terror of 1934–38 was carefully directed from above by Stalin himself. Suffering from deep suspicion and determined to eliminate every Old Bolshevik rival who knew Lenin, Stalin used Sergei Kirov’s 1934 murder as the pretext to destroy Zinoviev, Kamenev, Bukharin, and the Red Army high command. Through NKVD chiefs Yagoda and Yezhov, Stalin personally signed hundreds of execution lists to build an unquestioned personal dictatorship.”"
+                "content": "“The Great Terror of 1934–38 was carefully directed from above by Stalin himself. Suffering from deep suspicion and determined to eliminate every Old Bolshevik rival who knew Lenin, Stalin used Sergei Kirov’s 1934 murder as the pretext to destroy Zinoviev, Kamenev, Bukharin, and the Red Army high command. Through NKVD chiefs Yagoda and Yezhov, Stalin personally signed hundreds of execution lists to build an unquestioned personal dictatorship.”",
+                "studio_audio": "/audio/sources/russia_soviet_union/lesson_3_4_exam_interp_1_31f671.mp3",
+                "studio_voice_label": "British Historian · Interp 1"
               },
               {
                 "interpNum": "2",
                 "title": "Interpretation 2: From a modern administrative history of local party rivalries and security fears in the 1930s.",
                 "author": "From a modern administrative history of local party rivalries and security fears in the 1930s.",
-                "content": "“Stalin did not plan every arrest from a master blueprint in Moscow. While he feared Nazi German invasion and wanted to remove potential fifth-columnists and incompetent managers blamed for Five-Year Plan breakdowns, the purges spiralled out of control locally. Regional Party bosses, ambitious juniors, and rival workers used denunciation campaigns to settle personal scores, meet NKVD arrest quotas, and seize promoted jobs—snowballing far beyond Kremlin expectations.”"
+                "content": "“Stalin did not plan every arrest from a master blueprint in Moscow. While he feared Nazi German invasion and wanted to remove potential fifth-columnists and incompetent managers blamed for Five-Year Plan breakdowns, the purges spiralled out of control locally. Regional Party bosses, ambitious juniors, and rival workers used denunciation campaigns to settle personal scores, meet NKVD arrest quotas, and seize promoted jobs—snowballing far beyond Kremlin expectations.”",
+                "studio_audio": "/audio/sources/russia_soviet_union/lesson_3_4_exam_interp_2_1dadd4.mp3",
+                "studio_voice_label": "British Historian · Interp 2"
               }
             ],
             "sources": [
@@ -19302,13 +19362,17 @@
                 "interpNum": "1",
                 "title": "Interpretation 1: From a social history of Soviet youth enthusiasm in the 1930s.",
                 "author": "From a social history of Soviet youth enthusiasm in the 1930s.",
-                "content": "“Stalin secured genuine backing among young people through pride, opportunity, and constant visibility. Millions joined the Young Pioneers and Komsomol for sport, camping, and social promotion, while schools, posters, and films presenting Stalin as a wise father figure built real loyalty to the future Soviet state.”"
+                "content": "“Stalin secured genuine backing among young people through pride, opportunity, and constant visibility. Millions joined the Young Pioneers and Komsomol for sport, camping, and social promotion, while schools, posters, and films presenting Stalin as a wise father figure built real loyalty to the future Soviet state.”",
+                "studio_audio": "/audio/sources/russia_soviet_union/lesson_3_4_exam_interp_3_cc73fb.mp3",
+                "studio_voice_label": "British Historian · Interp 1"
               },
               {
                 "interpNum": "2",
                 "title": "Interpretation 2: From a political history of censorship and fear in Stalin’s schools.",
                 "author": "From a political history of censorship and fear in Stalin’s schools.",
-                "content": "“Youth loyalty under Stalin relied far more on strict censorship, rewritten history, and quiet fear than on genuine belief. Teachers drilled approved myths from the 1938 Short Course, ink-erased purged leaders from textbooks, and warned families through stories like Pavlik Morozov that loyalty to Stalin outweighed private doubt.”"
+                "content": "“Youth loyalty under Stalin relied far more on strict censorship, rewritten history, and quiet fear than on genuine belief. Teachers drilled approved myths from the 1938 Short Course, ink-erased purged leaders from textbooks, and warned families through stories like Pavlik Morozov that loyalty to Stalin outweighed private doubt.”",
+                "studio_audio": "/audio/sources/russia_soviet_union/lesson_3_4_exam_interp_4_fbe031.mp3",
+                "studio_voice_label": "British Historian · Interp 2"
               }
             ],
             "model": "<p>Judged by which force stopped dissent when hardship grew in the 1930s, I largely agree with Interpretation 2’s argument that censorship, rewritten history, and quiet fear formed the core of Stalin’s control over youth and memory.</p><p>Its crisp, critical tone highlights deliberate manipulation—calling myths “drilled” from the 1938 <em>Short Course</em>—and historical evidence backs that firmly. State publishers turned history into a party script where Trotsky, Zinoviev, Kamenev, and Bukharin were written out as traitors or airbrushed from photographs beside Lenin. Teachers faced NKVD dismissal or arrest if they left disgraced generals like Tukhachevsky uncrossed in school libraries, and mandatory exams tested memorised party slogans rather than open questioning. Meanwhile, the official legend of Pavlik Morozov taught children to report even parents for hoarding grain, spreading caution inside homes as well as classrooms. Secret diaries like Moscow pupil Nina Lugovskaya’s reveal students praising Stalin loudly at assembly while whispering about arrests and bread queues behind closed doors.</p><p>However, Interpretation 1 exposes a real gap by stressing why many young people actually embraced the regime instead of merely obeying out of terror. Its warmer phrasing—“pride, opportunity, and constant visibility”—reminds us that Soviet schooling expanded literacy sharply and opened technical university places for workers’ and peasants’ children who had been locked out under Tsarism. Millions genuinely enjoyed Young Pioneer camps, Komsomol sports, aviation clubs, and marching parades celebrating giant projects like Dnieproges and the Moscow Metro. Socialist realism films, radio songs, and glowing portraits of Stalin smiling with children such as Mamlakat painted a hopeful modern future where loyal youth felt personally needed to build socialism and escape village poverty.</p><p>Weighing both views by depth and durability of control, genuine enthusiasm certainly strengthened Stalin’s appeal among ambitious urban youths during the 1930s, just as Interpretation 1 argues. Even so, I agree more strongly with Interpretation 2: optimism and youth clubs worked because censorship erased alternative ideas and the <em>Short Course</em> closed off debate, ensuring no pupil could publicly question shortages, collectivisation, or the Moscow Show Trials. Pride attracted loyal supporters and energetic activists, yet tight control over books, memory, and family trust kept silence intact whenever lived reality clashed with official propaganda.</p>",
@@ -23854,7 +23918,9 @@
                 "title": "Children of Deported Kulaks Outside a Snowy “Children’s Barrack”, Northern Krai (1930)",
                 "citation": "Archival photograph, Northern Krai special settlement, 1930.",
                 "content": "Families and young children in heavy winter coats stand in deep snow outside a rough log barrack bearing the Russian sign “Children’s Barrack” (“ДЕТСКИЙ БАРАК”).",
-                "provenance": "Archival photograph documenting families deported to remote northern special-settlement barracks, 1930."
+                "provenance": "Archival photograph documenting families deported to remote northern special-settlement barracks, 1930.",
+                "studio_audio": "/audio/sources/russia_soviet_union/lesson_4_3_exam_src_1_46ef64.mp3",
+                "studio_voice_label": "Primary Source Reading"
               },
               {
                 "id": "russia_lesson_4_3_source_d",
@@ -23863,7 +23929,9 @@
                 "title": "Resident’s Account of Life Inside a Moscow Kommunalka (Mid-1930s)",
                 "citation": "Recollection collected from a 1930s Moscow communal flat resident.",
                 "content": "“Thirty-two people shared our six-room flat and one gas ring in the hall. Everyone hung their own enamel pan on a nail by the wall with little padlocks on tea canisters, and you had to schedule five minutes in the lavatory before seven o’clock factory sirens rang.”",
-                "provenance": "Personal recollection collected from a 1930s Moscow communal flat (“kommunalka”) survivor."
+                "provenance": "Personal recollection collected from a 1930s Moscow communal flat (“kommunalka”) survivor.",
+                "studio_audio": "/audio/sources/russia_soviet_union/lesson_4_3_exam_src_2_09aa84.mp3",
+                "studio_voice_label": "Primary Source Reading"
               }
             ],
             "provenance_clue": "Compare the visual evidence of rural exile hardship inside a 1930 northern special settlement photograph with the intimate domestic detail of a survivor recalling crowded Moscow communal flats (kommunalki).",
@@ -24618,7 +24686,7 @@
           ],
           "model_sentence": "Worried by falling birth rates, teenage street gangs (bezprizorniki) and broken homes needed to raise future workers and soldiers, Stalin abolished Zhenotdel in 1930 and passed the 1936 Family Code banning abortion and taxing divorce.",
           "level_4": "Worried by falling birth rates, teenage street gangs (bezprizorniki) and broken homes needed to raise future workers and soldiers, Stalin abolished Zhenotdel in 1930 and passed the 1936 Family Code banning abortion and taxing divorce.",
-          "prose_hash": "565c5a4daf"
+          "prose_hash": "8fd36f4443"
         },
         {
           "step": 2,
@@ -24771,7 +24839,7 @@
             "connective": "Restoring traditional marriage for population growth",
             "question": "Why did Stalin reverse early Bolshevik freedoms with the 1936 Family Code?",
             "step": 1,
-            "prose_hash": "565c5a4daf"
+            "prose_hash": "8fd36f4443"
           },
           {
             "stage": 2,
@@ -25534,13 +25602,17 @@
                 "interpNum": "1",
                 "title": "Interpretation 1: From a modern economic history of Soviet heavy industry during the Five-Year Plans.",
                 "author": "From a modern economic history of Soviet heavy industry during the Five-Year Plans.",
-                "content": "“In just ten years, the Five-Year Plans transformed the Soviet Union from a backward agricultural state into the world’s second largest industrial power. Huge steel works at Magnitogorsk, hydroelectric dams at Dnieproges, and new eastern railways created vast manufacturing capacity and built a literate technical workforce—producing the armaments that ultimately enabled the USSR to survive Hitler’s 1941 invasion.”"
+                "content": "“In just ten years, the Five-Year Plans transformed the Soviet Union from a backward agricultural state into the world’s second largest industrial power. Huge steel works at Magnitogorsk, hydroelectric dams at Dnieproges, and new eastern railways created vast manufacturing capacity and built a literate technical workforce—producing the armaments that ultimately enabled the USSR to survive Hitler’s 1941 invasion.”",
+                "studio_audio": "/audio/sources/russia_soviet_union/lesson_4_4_exam_interp_1_a84059.mp3",
+                "studio_voice_label": "British Historian · Interp 1"
               },
               {
                 "interpNum": "2",
                 "title": "Interpretation 2: From a modern social and economic study of living standards under the Five-Year Plans.",
                 "author": "From a modern social and economic study of living standards under the Five-Year Plans.",
-                "content": "“Beneath headline statistics, Stalin’s Five-Year Plans were riddled with waste, inefficiency, and terrible human suffering. Unrealistic Gosplan targets caused shortages of raw materials, bribery, and poor-quality goods, while consumer textiles and housing were severely neglected. Real wages halved after 1928, urban barracks overflowed, and major projects such as the Belomor Canal relied on deadly forced Gulag labour.”"
+                "content": "“Beneath headline statistics, Stalin’s Five-Year Plans were riddled with waste, inefficiency, and terrible human suffering. Unrealistic Gosplan targets caused shortages of raw materials, bribery, and poor-quality goods, while consumer textiles and housing were severely neglected. Real wages halved after 1928, urban barracks overflowed, and major projects such as the Belomor Canal relied on deadly forced Gulag labour.”",
+                "studio_audio": "/audio/sources/russia_soviet_union/lesson_4_4_exam_interp_2_fa13ed.mp3",
+                "studio_voice_label": "British Historian · Interp 2"
               }
             ],
             "model": "<p>The main difference between the two interpretations is over whether the Five-Year Plans were a triumph of modernisation and survival or a wasteful, destructive failure. Interpretation 1 praises the Plans for turning the USSR into “the world’s second largest industrial power” with capacity to “survive Hitler’s 1941 invasion.” By contrast, Interpretation 2 judges them as “riddled with waste, inefficiency, and terrible human suffering”, highlighting collapsed real wages, neglected consumer goods, and “deadly forced Gulag labour.”</p>",
@@ -25591,13 +25663,17 @@
                 "interpNum": "1",
                 "title": "Interpretation 1: From a modern economic history of Soviet heavy industry during the Five-Year Plans.",
                 "author": "From a modern economic history of Soviet heavy industry during the Five-Year Plans.",
-                "content": "“In just ten years, the Five-Year Plans transformed the Soviet Union from a backward agricultural state into the world’s second largest industrial power. Huge steel works at Magnitogorsk, hydroelectric dams at Dnieproges, and new eastern railways created vast manufacturing capacity and built a literate technical workforce—producing the armaments that ultimately enabled the USSR to survive Hitler’s 1941 invasion.”"
+                "content": "“In just ten years, the Five-Year Plans transformed the Soviet Union from a backward agricultural state into the world’s second largest industrial power. Huge steel works at Magnitogorsk, hydroelectric dams at Dnieproges, and new eastern railways created vast manufacturing capacity and built a literate technical workforce—producing the armaments that ultimately enabled the USSR to survive Hitler’s 1941 invasion.”",
+                "studio_audio": "/audio/sources/russia_soviet_union/lesson_4_4_exam_interp_1_a84059.mp3",
+                "studio_voice_label": "British Historian · Interp 1"
               },
               {
                 "interpNum": "2",
                 "title": "Interpretation 2: From a modern social and economic study of living standards under the Five-Year Plans.",
                 "author": "From a modern social and economic study of living standards under the Five-Year Plans.",
-                "content": "“Beneath headline statistics, Stalin’s Five-Year Plans were riddled with waste, inefficiency, and terrible human suffering. Unrealistic Gosplan targets caused shortages of raw materials, bribery, and poor-quality goods, while consumer textiles and housing were severely neglected. Real wages halved after 1928, urban barracks overflowed, and major projects such as the Belomor Canal relied on deadly forced Gulag labour.”"
+                "content": "“Beneath headline statistics, Stalin’s Five-Year Plans were riddled with waste, inefficiency, and terrible human suffering. Unrealistic Gosplan targets caused shortages of raw materials, bribery, and poor-quality goods, while consumer textiles and housing were severely neglected. Real wages halved after 1928, urban barracks overflowed, and major projects such as the Belomor Canal relied on deadly forced Gulag labour.”",
+                "studio_audio": "/audio/sources/russia_soviet_union/lesson_4_4_exam_interp_2_fa13ed.mp3",
+                "studio_voice_label": "British Historian · Interp 2"
               }
             ],
             "sources": [
@@ -25712,13 +25788,17 @@
                 "interpNum": "1",
                 "title": "Interpretation 1: From a modern economic history of Soviet heavy industry during the Five-Year Plans.",
                 "author": "From a modern economic history of Soviet heavy industry during the Five-Year Plans.",
-                "content": "“In just ten years, the Five-Year Plans transformed the Soviet Union from a backward agricultural state into the world’s second largest industrial power. Huge steel works at Magnitogorsk, hydroelectric dams at Dnieproges, and new eastern railways created vast manufacturing capacity and built a literate technical workforce—producing the armaments that ultimately enabled the USSR to survive Hitler’s 1941 invasion.”"
+                "content": "“In just ten years, the Five-Year Plans transformed the Soviet Union from a backward agricultural state into the world’s second largest industrial power. Huge steel works at Magnitogorsk, hydroelectric dams at Dnieproges, and new eastern railways created vast manufacturing capacity and built a literate technical workforce—producing the armaments that ultimately enabled the USSR to survive Hitler’s 1941 invasion.”",
+                "studio_audio": "/audio/sources/russia_soviet_union/lesson_4_4_exam_interp_1_a84059.mp3",
+                "studio_voice_label": "British Historian · Interp 1"
               },
               {
                 "interpNum": "2",
                 "title": "Interpretation 2: From a modern social and economic study of living standards under the Five-Year Plans.",
                 "author": "From a modern social and economic study of living standards under the Five-Year Plans.",
-                "content": "“Beneath headline statistics, Stalin’s Five-Year Plans were riddled with waste, inefficiency, and terrible human suffering. Unrealistic Gosplan targets caused shortages of raw materials, bribery, and poor-quality goods, while consumer textiles and housing were severely neglected. Real wages halved after 1928, urban barracks overflowed, and major projects such as the Belomor Canal relied on deadly forced Gulag labour.”"
+                "content": "“Beneath headline statistics, Stalin’s Five-Year Plans were riddled with waste, inefficiency, and terrible human suffering. Unrealistic Gosplan targets caused shortages of raw materials, bribery, and poor-quality goods, while consumer textiles and housing were severely neglected. Real wages halved after 1928, urban barracks overflowed, and major projects such as the Belomor Canal relied on deadly forced Gulag labour.”",
+                "studio_audio": "/audio/sources/russia_soviet_union/lesson_4_4_exam_interp_2_fa13ed.mp3",
+                "studio_voice_label": "British Historian · Interp 2"
               }
             ],
             "sources": [
@@ -25836,13 +25916,17 @@
                 "interpNum": "1",
                 "title": "Interpretation 1: From an economic study of female employment under Stalin.",
                 "author": "From an economic study of female employment under Stalin.",
-                "content": "“Between 1928 and 1941, Stalin’s Five-Year Plans transformed opportunities for Soviet women on a scale unseen in Western Europe. Millions left domestic isolation to enter factories, engineering colleges, and hospitals, making up over two-fifths of the industrial workforce and gaining paid independence, literacy, and maternity clinics.”"
+                "content": "“Between 1928 and 1941, Stalin’s Five-Year Plans transformed opportunities for Soviet women on a scale unseen in Western Europe. Millions left domestic isolation to enter factories, engineering colleges, and hospitals, making up over two-fifths of the industrial workforce and gaining paid independence, literacy, and maternity clinics.”",
+                "studio_audio": "/audio/sources/russia_soviet_union/lesson_4_4_exam_interp_3_0cac8d.mp3",
+                "studio_voice_label": "British Historian · Interp 1"
               },
               {
                 "interpNum": "2",
                 "title": "Interpretation 2: From a social history of family life and inequality in the 1930s.",
                 "author": "From a social history of family life and inequality in the 1930s.",
-                "content": "“For most Soviet women, Stalin’s rule meant heavier pressure rather than real equality. The 1936 Family Code banned abortion and raised divorce fees, the closure of Zhenotdel silenced independent women’s campaigning, and mothers faced an exhausting double burden of ten-hour factory shifts plus housework with scarce nurseries.”"
+                "content": "“For most Soviet women, Stalin’s rule meant heavier pressure rather than real equality. The 1936 Family Code banned abortion and raised divorce fees, the closure of Zhenotdel silenced independent women’s campaigning, and mothers faced an exhausting double burden of ten-hour factory shifts plus housework with scarce nurseries.”",
+                "studio_audio": "/audio/sources/russia_soviet_union/lesson_4_4_exam_interp_4_0f3634.mp3",
+                "studio_voice_label": "British Historian · Interp 2"
               }
             ],
             "model": "<p>Judging impact by genuine freedom and everyday wellbeing rather than raw job totals alone, I mostly agree with Interpretation 2’s view that Stalin’s policies brought exhausting pressure rather than true equality.</p><p>Its blunt emphasis on “heavier pressure” and “scarce nurseries” reflects the legal rollback known as the Great Retreat. After shutting down the Party’s independent women’s department, <em>Zhenotdel</em>, in 1930, Stalin reversed early Bolshevik freedoms with the June 1936 Family Code, which banned abortion except when life was endangered, made divorce far costlier, and offered cash bonuses only to mothers bearing seven or more children in order to reverse falling birth rates. At work, women remained shut out of senior Communist power, holding virtually zero Politburo seats and generally lower pay grades than male supervisors across heavy industry. Letters printed in <em>Rabotnitsa</em> magazine exposed the harsh double burden: mothers worked long industrial shifts before queuing for scarce bread, cooking inside crowded <em>kommunalki</em>, and competing for grossly underfunded crèches—sometimes only forty cots for three hundred factory mothers.</p><p>Yet Interpretation 1 prevents a one-sided verdict by highlighting major economic shifts that genuinely broadened women’s horizons across the Soviet Union. Its upbeat language—“transformed opportunities” and “paid independence”—rests on striking evidence. Thirteen million women entered waged employment between 1928 and 1941, rising to 43 per cent of industrial workers and roughly 40 per cent of trained engineers and doctors by 1940—far ahead of Britain or the United States during the same decade. Adult literacy drives, expanding rural maternity clinics, and the Central Asian <em>Hujum</em> unveiling campaign also challenged traditional male restrictions, although forceful unveiling often triggered fierce local backlash and danger in rural communities.</p><p>Overall, measured across real equality, independent political voice, and everyday home life, I agree more strongly with Interpretation 2 than Interpretation 1. The Five-Year Plans clearly pulled millions of women into skilled public work and vital professions, creating real economic independence for some younger single workers. However, Stalin pursued these changes chiefly to meet desperate industrial labour targets—not genuine women’s liberation—leaving the restrictive 1936 Family Code, low representation in leadership, and the exhausting double burden firmly in place across the USSR by 1941.</p>",

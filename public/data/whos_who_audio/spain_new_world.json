@@ -1,0 +1,827 @@
+{
+  "unitId": "spain_new_world",
+  "title": "Paper 2: Spain and the ‘New World’, c1490–c1555",
+  "board": "Edexcel 1HI0",
+  "setLabels": [
+    "Figures 1–8",
+    "Figures 9–16"
+  ],
+  "figures": [
+    {
+      "num": 1,
+      "slug": "queen_isabella_i",
+      "name": "Queen Isabella I of Castile",
+      "role": "Catholic Monarch of Castile",
+      "dates": "Reigned 1474–1504",
+      "ktNum": 1,
+      "image": "/images/spain_new_world/portrait_isabella_i.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/spain_new_world/queen_isabella_i.mp3",
+      "durationSec": 60.9,
+      "facts": [
+        "Finished the Reconquista at Granada (Jan 1492) uniting crusading zeal",
+        "Sponsored Columbus’s 1492 voyage to rival Portugal and spread Christianity",
+        "Backed royal oversight, missionary conversion and opposition to Taino enslavement"
+      ],
+      "dontMixUp": "Do not mix her up with King Charles I — Isabella funded Columbus’s early Caribbean voyages in 1492, whereas her grandson Charles ruled during Cortés, Pizarro and the 1542 New Laws.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 9.11,
+          "text": "Queen Isabella the First of Castile, ruling alongside King Ferdinand of Aragon, launched Spain’s Atlantic empire in 1492."
+        },
+        {
+          "start": 9.67,
+          "end": 22.99,
+          "text": "Fresh from capturing Granada in January 1492 to finish the centuries-long Reconquista, Isabella fused crusading religious zeal with fierce rivalry against Portugal’s sea routes to Asia."
+        },
+        {
+          "start": 23.57,
+          "end": 34.49,
+          "text": "Despite sceptical royal scholars, she sponsored Christopher Columbus’s westward gamble, aiming to spread Catholicism and claim rich trade before Portuguese fleets did."
+        },
+        {
+          "start": 35.1,
+          "end": 50.52,
+          "text": "Once settlements began in the Caribbean, Isabella worked to regulate exploration, build a royal trade monopoly, and insist Tainos were Crown subjects deserving conversion rather than open slavery, though distant governors ignored her orders."
+        },
+        {
+          "start": 51.07,
+          "end": 55.9,
+          "text": "As a turning point, her backing unlocked Europe’s transformation of two continents."
+        },
+        {
+          "start": 56.33,
+          "end": 60.63,
+          "text": "Don’t mix her up with Charles the First, her grandson governing later conquests."
+        }
+      ]
+    },
+    {
+      "num": 2,
+      "slug": "christopher_columbus",
+      "name": "Christopher Columbus",
+      "role": "Navigator & Early Governor",
+      "dates": "Voyages 1492–1504",
+      "ktNum": 1,
+      "image": "/images/spain_new_world/portrait_columbus.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/spain_new_world/christopher_columbus.mp3",
+      "durationSec": 61.16,
+      "facts": [
+        "Crossed the Atlantic (1492), explored the Bahamas and built La Navidad",
+        "Returned to build Santo Domingo (1496) but governed harshly over gold quotas",
+        "Triggered the Treaty of Tordesillas (1494) and disastrous Caribbean contact"
+      ],
+      "dontMixUp": "Do not confuse him with Ferdinand Magellan — Columbus opened the Caribbean crossing in 1492 seeking Asia, whereas Magellan’s 1519–22 expedition sailed round South America to the Pacific.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 11.88,
+          "text": "Christopher Columbus, the Genoese navigator sponsored by Castile across four Atlantic voyages from 1492 to 1504, opened Spain’s fatal collision with the Americas."
+        },
+        {
+          "start": 12.38,
+          "end": 23.82,
+          "text": "Surviving a tense westward crossing without mutiny, he reached the Bahamas and Hispaniola, where the wrecked Santa María supplied timber for Spain’s first outpost, La Navidad."
+        },
+        {
+          "start": 24.41,
+          "end": 39.37,
+          "text": "Returning with settlers, he founded policies leading to Santo Domingo in 1496, yet proved a disastrous governor whose ruthless gold quotas sparked rebellion, starvation, and the forced transport of enslaved Tainos."
+        },
+        {
+          "start": 39.86,
+          "end": 50.13,
+          "text": "His discoveries swiftly forced Spain and Portugal to divide the oceans under the 1494 Treaty of Tordesillas, unleashing waves of disease and conquest."
+        },
+        {
+          "start": 50.54,
+          "end": 56.78,
+          "text": "In consequence questions, Columbus unlocked unimaginable wealth alongside Indigenous collapse."
+        },
+        {
+          "start": 57.05,
+          "end": 60.62,
+          "text": "Don’t mix him up with Magellan, who later crossed the Pacific towards Asia."
+        }
+      ]
+    },
+    {
+      "num": 3,
+      "slug": "chief_guacanagari",
+      "name": "Chief Guacanagarí",
+      "role": "Taino Leader on Hispaniola",
+      "dates": "Contact 1492–1494",
+      "ktNum": 1,
+      "image": null,
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/spain_new_world/chief_guacanagari.mp3",
+      "durationSec": 64.51,
+      "facts": [
+        "Rescued Spanish crew and cargo when the Santa María wrecked (Dec 1492)",
+        "Allied with Columbus hoping for protection against rival Caribbean groups",
+        "Allowed timber to be used to build the fort of La Navidad"
+      ],
+      "dontMixUp": "Do not mix him up with Chief Hatuey — Guacanagarí cooperated cautiously with Columbus on Hispaniola in 1492, whereas Hatuey fled to Cuba to lead fierce armed resistance.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 13.16,
+          "text": "Chief Guacanagarí, a Taino leader on northern Hispaniola between 1492 and 1494, showed how Indigenous politics shaped Europe’s very first foothold in the Americas."
+        },
+        {
+          "start": 13.81,
+          "end": 28.47,
+          "text": "When Columbus’s flagship, the Santa María, split open on a coral reef in December 1492, Guacanagarí sent canoes swiftly to rescue Spanish sailors and unload valuable cargo safely onto the beach."
+        },
+        {
+          "start": 29.07,
+          "end": 41.2,
+          "text": "Hoping alliance with heavily armed newcomers might protect his villages from fierce regional rivals, he permitted Columbus to build the wooden fort of La Navidad holding thirty-nine men."
+        },
+        {
+          "start": 41.8,
+          "end": 51.33,
+          "text": "Yet arrogant Spanish soldiers soon plundered local gold and mistreated women, provoking rival chief Caonabó to destroy the fort completely."
+        },
+        {
+          "start": 52,
+          "end": 59.33,
+          "text": "Historically, Guacanagarí illustrates calculated diplomacy before Spanish greed shattered trust."
+        },
+        {
+          "start": 59.68,
+          "end": 64.13,
+          "text": "Don’t mix him up with Chief Hatuey, who warned Cuban villages to fight back."
+        }
+      ]
+    },
+    {
+      "num": 4,
+      "slug": "chief_hatuey",
+      "name": "Chief Hatuey",
+      "role": "Taino Resistance Leader",
+      "dates": "Cuba 1511–1512",
+      "ktNum": 1,
+      "image": null,
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/spain_new_world/chief_hatuey.mp3",
+      "durationSec": 61.7,
+      "facts": [
+        "Fled brutal Spanish rule on Hispaniola by canoe to warn villages in Cuba",
+        "Threw gold into a river, calling it the real god of Spanish invaders",
+        "Led guerrilla raids against Velázquez’s conquest before execution at the stake"
+      ],
+      "dontMixUp": "Do not confuse him with Chief Guacanagarí — Hatuey resisted Spanish invasion fiercely in Cuba after fleeing Hispaniola, unlike Guacanagarí’s early cooperation during 1492.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 11.21,
+          "text": "Chief Hatuey, a Taino leader who paddled across open sea from Hispaniola to Cuba around 1511, became the Caribbean’s fiercest early voice of Indigenous resistance."
+        },
+        {
+          "start": 11.82,
+          "end": 23.43,
+          "text": "Having watched gold tribute, violence, and disease shatter Hispaniola’s communities, Hatuey warned Cuban villages that Spanish settlers served only one cruel master."
+        },
+        {
+          "start": 23.85,
+          "end": 31.46,
+          "text": "Famously tossing a basket of gold into a river, he urged villagers to drown the Spaniards’ true god before attackers arrived."
+        },
+        {
+          "start": 32.41,
+          "end": 41.95,
+          "text": "When Diego Velázquez landed with roughly three hundred troops to conquer Cuba, Hatuey waged clever hit-and-run forest raids slowing the invasion for months."
+        },
+        {
+          "start": 42.6,
+          "end": 49.41,
+          "text": "Captured and burned alive in 1512, he famously rejected baptism if Spaniards waited inside heaven."
+        },
+        {
+          "start": 50.17,
+          "end": 56.61,
+          "text": "In Paper 2 consequence narratives, Hatuey captures clear-eyed resistance rather than passive surrender."
+        },
+        {
+          "start": 57.09,
+          "end": 61.42,
+          "text": "Don’t mix him up with Guacanagarí, who initially rescued Columbus’s cargo."
+        }
+      ]
+    },
+    {
+      "num": 5,
+      "slug": "vasco_nunez_de_balboa",
+      "name": "Vasco Núñez de Balboa",
+      "role": "Spanish Explorer & Governor",
+      "dates": "Panama 1510–1519",
+      "ktNum": 2,
+      "image": "/images/spain_new_world/portrait_balboa.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/spain_new_world/vasco_nunez_de_balboa.mp3",
+      "durationSec": 56.98,
+      "facts": [
+        "Crossed the jungle isthmus of Panama guided by local Indigenous allies (1513)",
+        "First European to sight and claim the Pacific Ocean for the Spanish Crown",
+        "Opened the route that made Panama the crossroads towards Peru"
+      ],
+      "dontMixUp": "Do not mix him up with Ferdinand Magellan — Balboa walked overland across Panama to claim the Pacific shore in 1513, while Magellan sailed around South America into it in 1520.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 12.03,
+          "text": "Vasco Núñez de Balboa, an ambitious Spanish adventurer active on the mainland from 1510 to 1519, redrew Spain’s map of the globe in September 1513."
+        },
+        {
+          "start": 12.49,
+          "end": 24.56,
+          "text": "Pushing across the dense swamp and mountain isthmus of Panama with local Indigenous guides pointing west, Balboa climbed a ridge and sighted an immense ocean unknown to Europeans."
+        },
+        {
+          "start": 25.11,
+          "end": 34.86,
+          "text": "Wading knee-deep into the surf with drawn sword, he claimed the entire South Sea—later named the Pacific—and every shore touching it for Spain."
+        },
+        {
+          "start": 35.42,
+          "end": 44.31,
+          "text": "That bold claim shattered Columbus’s old belief that the Caribbean touched Asia directly, pointing conquistadors towards wealthy Pacific kingdoms."
+        },
+        {
+          "start": 44.84,
+          "end": 52.33,
+          "text": "Soon, the Spanish base at Panama became the vital shipyard and treasure crossroads supplying Pizarro’s invasion of Peru."
+        },
+        {
+          "start": 52.84,
+          "end": 56.7,
+          "text": "Don’t mix him up with Magellan, who later reached the Pacific by sea."
+        }
+      ]
+    },
+    {
+      "num": 6,
+      "slug": "ferdinand_magellan",
+      "name": "Ferdinand Magellan",
+      "role": "Portuguese Navigator for Spain",
+      "dates": "Voyage 1519–1522",
+      "ktNum": 2,
+      "image": "/images/spain_new_world/portrait_magellan.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/spain_new_world/ferdinand_magellan.mp3",
+      "durationSec": 59.99,
+      "facts": [
+        "Won King Charles I’s backing to seek a western route to the Spice Islands",
+        "Navigated the treacherous strait at South America’s tip into the Pacific (1520)",
+        "Killed in the Philippines (1521); Elcano finished the first global circumnavigation"
+      ],
+      "dontMixUp": "Do not confuse him with Vasco Núñez de Balboa — Magellan led a five-ship sea voyage claiming the Philippines and proving the world round, whereas Balboa marched across Panama on foot.",
+      "timings": [
+        {
+          "start": 0.26,
+          "end": 13.62,
+          "text": "Ferdinand Magellan, a Portuguese captain rejected by his own king but hired by Spain’s young King Charles the First, transformed European empire building between 1519 and 1522."
+        },
+        {
+          "start": 14.19,
+          "end": 26.04,
+          "text": "Sailing west from Seville with five fragile ships and roughly 270 crewmen, Magellan aimed to prove the rich Spice Islands sat inside Spain’s Tordesillas half of the globe."
+        },
+        {
+          "start": 26.75,
+          "end": 38.47,
+          "text": "Surviving mutiny, storms, and scurvy, he threaded the icy strait at South America’s tip in 1520 and crossed the vast Pacific to reach and claim the Philippines for Spain."
+        },
+        {
+          "start": 39.04,
+          "end": 51.61,
+          "text": "Though killed fighting local islanders in 1521, his officer Juan Sebastián Elcano guided one battered vessel home to Spain in 1522, completing history’s first circumnavigation."
+        },
+        {
+          "start": 51.99,
+          "end": 55.85,
+          "text": "Its vast consequence proved the oceans linked globally."
+        },
+        {
+          "start": 56.25,
+          "end": 59.65,
+          "text": "Don’t mix him up with Balboa, who spotted the Pacific overland."
+        }
+      ]
+    },
+    {
+      "num": 7,
+      "slug": "malintzin_dona_marina",
+      "name": "Malintzin (Doña Marina)",
+      "role": "Indigenous Interpreter & Adviser",
+      "dates": "Mexico 1519–1521",
+      "ktNum": 2,
+      "image": "/images/spain_new_world/portrait_malintzin.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/spain_new_world/malintzin_dona_marina.mp3",
+      "durationSec": 59.52,
+      "facts": [
+        "Gifted as an enslaved woman to Cortés on the Gulf coast in 1519",
+        "Fluent in Maya and Nahuatl, quickly mastered Spanish to translate diplomacy",
+        "Helped forge vital alliances with Tlaxcalans and exposed ambushes like Cholula"
+      ],
+      "dontMixUp": "Do not mix her up with Hernán Cortés — Malintzin supplied the linguistic skill and Indigenous diplomacy Cortés depended on; without her, his expedition could never navigate Aztec politics.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 12.55,
+          "text": "Malintzin, known to Spaniards as Doña Marina, was arguably the single most decisive non-Spanish figure in the conquest of Mexico between 1519 and 1521."
+        },
+        {
+          "start": 13.24,
+          "end": 25.06,
+          "text": "Handed over as an enslaved gift by coastal chiefs, she carried extraordinary political value: fluent in both Maya and the Aztec language Nahuatl, she soon mastered Spanish as well."
+        },
+        {
+          "start": 25.73,
+          "end": 36.19,
+          "text": "Standing right beside Cortés during every meeting, Malintzin translated far more than bare words, advising him on local etiquette, rivalries, and hidden threats."
+        },
+        {
+          "start": 36.72,
+          "end": 46.47,
+          "text": "She helped cement the vital alliance with fierce Aztec enemies in Tlaxcala and reportedly warned Cortés of danger before the brutal attack at Cholula."
+        },
+        {
+          "start": 47.1,
+          "end": 54.69,
+          "text": "For Paper 2 explanations, she reminds students that Spain never conquered Mexico alone through steel and horses."
+        },
+        {
+          "start": 55.05,
+          "end": 59.24,
+          "text": "Don’t mix her up with Cortés, who relied entirely on her diplomacy."
+        }
+      ]
+    },
+    {
+      "num": 8,
+      "slug": "hernan_cortes",
+      "name": "Hernán Cortés",
+      "role": "Conquistador & Governor",
+      "dates": "Mexico 1519–1528",
+      "ktNum": 2,
+      "image": "/images/spain_new_world/portrait_cortes.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/spain_new_world/hernan_cortes.mp3",
+      "durationSec": 63.45,
+      "facts": [
+        "Defied Cuba’s governor in 1519, sank his ships and allied with Tlaxcalans",
+        "Captured Tenochtitlan (1521) aided by smallpox, alliances and siege boats",
+        "Ruled as Governor of New Spain (1523–28), launching encomiendas and silver mining"
+      ],
+      "dontMixUp": "Do not confuse him with Francisco Pizarro — Cortés conquered the Aztec Empire in Mexico by 1521, whereas Pizarro conquered the Inca Empire in Peru over a decade later.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 13.09,
+          "text": "Hernán Cortés, daring conquistador and first Governor of New Spain from 1523 to 1528, toppled the mighty Aztec Empire between 1519 and 1521."
+        },
+        {
+          "start": 13.85,
+          "end": 26.66,
+          "text": "Defying orders from Cuba’s Governor Velázquez, Cortés landed roughly 500 men on Mexico’s coast, scuttled his ships to block retreat, and exploited simmering hatred of Aztec tribute rules."
+        },
+        {
+          "start": 27.3,
+          "end": 45.5,
+          "text": "Guided by Malintzin and joined by tens of thousands of Tlaxcalan warriors, he entered Tenochtitlan, seized Emperor Montezuma, and—after devastating smallpox weakened defenders—built lake brigantines to starve the island capital into surrender in August 1521."
+        },
+        {
+          "start": 46.12,
+          "end": 53.98,
+          "text": "As Governor, he planted Catholic churches, distributed encomienda land grants, and founded New Spain on Tenochtitlan’s ruins."
+        },
+        {
+          "start": 54.65,
+          "end": 59.59,
+          "text": "In exam narratives, alliances and disease mattered alongside steel and daring."
+        },
+        {
+          "start": 59.98,
+          "end": 63.19,
+          "text": "Don’t mix him up with Pizarro, conqueror of Peru’s Incas."
+        }
+      ]
+    },
+    {
+      "num": 9,
+      "slug": "emperor_montezuma_ii",
+      "name": "Emperor Montezuma II",
+      "role": "Aztec Emperor",
+      "dates": "Reigned 1502–1520",
+      "ktNum": 2,
+      "image": "/images/spain_new_world/portrait_montezuma.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/spain_new_world/emperor_montezuma_ii.mp3",
+      "durationSec": 67.41,
+      "facts": [
+        "Ruled the Aztec Triple Alliance at Tenochtitlan when Cortés landed (1519)",
+        "Sent generous gold gifts hoping to persuade invaders to sail away",
+        "Taken hostage inside his own palace and killed during the 1520 uprising"
+      ],
+      "dontMixUp": "Do not mix him up with Emperor Cuauhtémoc — Montezuma ruled cautiously when Cortés arrived and was seized in 1519, whereas Cuauhtémoc led the defiant final defence of 1521.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 11.65,
+          "text": "Emperor Montezuma the Second, ruler of the sprawling Aztec Empire centred at Tenochtitlan, faced an unprecedented crisis when Cortés landed in 1519."
+        },
+        {
+          "start": 12.21,
+          "end": 21.84,
+          "text": "Presiding over rich tribute states, rival neighbours such as Tlaxcala, and intense religious obligations, Montezuma responded cautiously."
+        },
+        {
+          "start": 22.46,
+          "end": 32.14,
+          "text": "He sent lavish feathered cloaks, silver discs, and gold gifts hoping to display overwhelming majesty and persuade the strangers to turn home."
+        },
+        {
+          "start": 32.93,
+          "end": 36.71,
+          "text": "Instead, gleaming treasure inflamed Spanish greed."
+        },
+        {
+          "start": 37.44,
+          "end": 55.27,
+          "text": "Allowing Cortés inside his island capital in November 1519, Montezuma was swiftly seized hostage and used as a puppet until furious Aztec crowds rose up in 1520, leaving the emperor dead amid contested Spanish and Mexica accounts."
+        },
+        {
+          "start": 56.02,
+          "end": 62.14,
+          "text": "Historically, his hesitancy handed invaders lethal leverage inside the heart of Mexico."
+        },
+        {
+          "start": 62.58,
+          "end": 67.13,
+          "text": "Don’t mix him up with Cuauhtémoc, the fierce young emperor who refused surrender."
+        }
+      ]
+    },
+    {
+      "num": 10,
+      "slug": "emperor_cuauhtemoc",
+      "name": "Emperor Cuauhtémoc",
+      "role": "Last Aztec Emperor",
+      "dates": "Defended Tenochtitlan 1520–1521",
+      "ktNum": 2,
+      "image": "/images/spain_new_world/portrait_cuauhtemoc.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/spain_new_world/emperor_cuauhtemoc.mp3",
+      "durationSec": 60.56,
+      "facts": [
+        "Led final Aztec resistance after Montezuma’s death and smallpox devastation",
+        "Fought fiercely across Tenochtitlan’s causeways despite starvation and siege",
+        "Captured on Lake Texcoco (Aug 1521) ending independent Aztec rule"
+      ],
+      "dontMixUp": "Do not confuse him with Emperor Montezuma II — Cuauhtémoc refused every peace offer and fought to the end of the 1521 siege, unlike Montezuma’s cautious 1519 diplomacy.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 11.1,
+          "text": "Emperor Cuauhtémoc, the last independent ruler of Tenochtitlan from 1520 to 1521, led one of the fiercest urban defences in sixteenth-century history."
+        },
+        {
+          "start": 11.41,
+          "end": 21.35,
+          "text": "Taking command after Montezuma’s death and as deadly smallpox swept through crowded city streets, young Cuauhtémoc rejected every Spanish demand to submit."
+        },
+        {
+          "start": 21.7,
+          "end": 32.81,
+          "text": "Defenders tore bridges out of lake causeways, trapped European horses inside narrow alleys, and battled Spanish cannon, Tlaxcalan allies, and lake boats house by house."
+        },
+        {
+          "start": 33.17,
+          "end": 47.74,
+          "text": "Only when Cortés cut fresh-water aqueducts and trapped starving families inside Tlatelolco did resistance finally collapse on 13 August 1521, with Cuauhtémoc captured trying to rally fighters across the lake."
+        },
+        {
+          "start": 48.17,
+          "end": 56.15,
+          "text": "For Paper 2 consequence essays, his defiant stand reveals why conquest destroyed an entire city before yielding."
+        },
+        {
+          "start": 56.48,
+          "end": 60.27,
+          "text": "Don’t mix him up with Montezuma, captured diplomatically two years earlier."
+        }
+      ]
+    },
+    {
+      "num": 11,
+      "slug": "francisco_pizarro",
+      "name": "Francisco Pizarro",
+      "role": "Conquistador of Peru",
+      "dates": "Peru 1530–1541",
+      "ktNum": 3,
+      "image": "/images/spain_new_world/portrait_pizarro.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/spain_new_world/francisco_pizarro.mp3",
+      "durationSec": 64.08,
+      "facts": [
+        "Exploited smallpox and the bitter Inca civil war between Atahuallpa and Huascar",
+        "Ambushed and captured Atahuallpa at Cajamarca (Nov 1532), seizing vast ransom",
+        "Marched into Cuzco (1533) before feuds with Almagro led to his murder (1541)"
+      ],
+      "dontMixUp": "Do not mix him up with his brother Gonzalo Pizarro or Hernán Cortés — Francisco conquered the Incas in 1532–33, whereas Gonzalo rebelled against Spain’s own Viceroy in 1546.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 12.73,
+          "text": "Francisco Pizarro, an illiterate but hardened conquistador sailing south from Panama in 1530, brought down South America’s vast Inca Empire with fewer than two hundred men."
+        },
+        {
+          "start": 13.41,
+          "end": 27.35,
+          "text": "Timing handed him an extraordinary gift: smallpox had already killed Emperor Huayna Capac, sparking a bloody civil war between half-brothers Atahuallpa and Huascar that fractured Andean loyalties."
+        },
+        {
+          "start": 28.06,
+          "end": 46.05,
+          "text": "At Cajamarca in November 1532, Pizarro lured Atahuallpa into a walled square, launched a ferocious ambush with cannon and cavalry, seized the ruler alive, and extracted a room filled with gold and silver before executing him regardless."
+        },
+        {
+          "start": 46.64,
+          "end": 57.03,
+          "text": "Marching into Cuzco in 1533, he planted Spanish rule yet sparked bitter rivalries ending in his own assassination in 1541."
+        },
+        {
+          "start": 57.82,
+          "end": 63.82,
+          "text": "Don’t mix him up with his younger brother Gonzalo, who later rebelled against Spain’s New Laws."
+        }
+      ]
+    },
+    {
+      "num": 12,
+      "slug": "emperor_atahuallpa",
+      "name": "Emperor Atahuallpa",
+      "role": "Inca Emperor",
+      "dates": "Civil War & Cajamarca 1532–1533",
+      "ktNum": 3,
+      "image": "/images/spain_new_world/portrait_atahuallpa.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/spain_new_world/emperor_atahuallpa.mp3",
+      "durationSec": 56.07,
+      "facts": [
+        "Defeated his half-brother Huascar in a fierce Inca civil war",
+        "Met Pizarro at Cajamarca (1532) with unarmed attendants and was ambushed",
+        "Paid an immense gold and silver ransom yet was still executed in July 1533"
+      ],
+      "dontMixUp": "Do not confuse him with Manco Inca — Atahuallpa was captured in 1532 immediately after winning the Inca civil war, whereas Manco Inca later launched the huge 1536–37 revolt.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 9.33,
+          "text": "Emperor Atahuallpa, triumphant victor of the Inca civil war in 1532, lost his throne and life within months of meeting Francisco Pizarro."
+        },
+        {
+          "start": 9.68,
+          "end": 21.92,
+          "text": "Having defeated his half-brother Huascar using veteran armies from northern Quito, Atahuallpa felt secure enough to greet fewer than two hundred Spaniards at Cajamarca accompanied largely by unarmed attendants."
+        },
+        {
+          "start": 22.2,
+          "end": 32.76,
+          "text": "When a Spanish friar handed him a Christian prayer book, confusion turned instantly to ambush; gunfire and charging horses stunned thousands, capturing the emperor untouched."
+        },
+        {
+          "start": 33.32,
+          "end": 45.61,
+          "text": "Hoping to buy freedom, Atahuallpa offered a giant room packed once with gold and twice with silver, delivering astonishing wealth yet facing execution by garrotte in July 1533 anyway."
+        },
+        {
+          "start": 45.95,
+          "end": 51.89,
+          "text": "For Paper 2 narratives, his capture paralysed a tightly centralised empire overnight."
+        },
+        {
+          "start": 52.26,
+          "end": 55.8,
+          "text": "Don’t mix him up with Manco Inca, who led fierce revolt afterwards."
+        }
+      ]
+    },
+    {
+      "num": 13,
+      "slug": "manco_inca_yupanqui",
+      "name": "Manco Inca Yupanqui",
+      "role": "Inca Revolt Leader",
+      "dates": "Revolt 1536–1544",
+      "ktNum": 3,
+      "image": null,
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/spain_new_world/manco_inca_yupanqui.mp3",
+      "durationSec": 63.48,
+      "facts": [
+        "Crowned as a young puppet ruler in Cuzco by Pizarro in November 1533",
+        "Escaped brutal mistreatment to launch the mass Inca revolt (1536)",
+        "Besieged Cuzco for months (1536–37) before continuing resistance from Vilcabamba"
+      ],
+      "dontMixUp": "Do not mix him up with Emperor Atahuallpa — Manco Inca started as Pizarro’s puppet in Cuzco before launching the fierce 1536–37 Inca revolt, resisting Spain for another eight years.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 13.65,
+          "text": "Manco Inca Yupanqui, young half-brother of Huascar crowned inside Cuzco by Pizarro in November 1533, proved Spanish conquerors fatally misjudged Andean defiance."
+        },
+        {
+          "start": 14.51,
+          "end": 23.47,
+          "text": "Expecting an obedient puppet, Pizarro’s brothers looted temples, seized royal estates, and even chained and humiliated Manco publicly."
+        },
+        {
+          "start": 24.14,
+          "end": 37.16,
+          "text": "Escaping cleanly in 1536, Manco rallied tens of thousands of fighters, adopted captured Spanish swords and horses, and launched the massive Siege of Cuzco lasting into 1537."
+        },
+        {
+          "start": 37.87,
+          "end": 49.86,
+          "text": "Though Spanish reinforcements and local Indigenous rivals forced him back into the rugged mountains of Vilcabamba, Manco sustained an independent Inca resistance state until 1544."
+        },
+        {
+          "start": 50.61,
+          "end": 58.03,
+          "text": "In consequence essays, his revolt shows conquest remained fiercely contested long after Atahuallpa’s execution."
+        },
+        {
+          "start": 58.63,
+          "end": 63.21,
+          "text": "Don’t mix him up with Atahuallpa, ambushed and executed before the rebellion began."
+        }
+      ]
+    },
+    {
+      "num": 14,
+      "slug": "bartolome_de_las_casas",
+      "name": "Bartolomé de las Casas",
+      "role": "Dominican Friar & Reformer",
+      "dates": "Campaigns 1514–1555",
+      "ktNum": 3,
+      "image": "/images/spain_new_world/portrait_las_casas.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/spain_new_world/bartolome_de_las_casas.mp3",
+      "durationSec": 62.06,
+      "facts": [
+        "Former encomendero who renounced forced labour to defend Indigenous rights",
+        "Exposed brutal gold-tribute abuses across Hispaniola, Cuba and mainland Spain",
+        "Persuaded Charles I to pass the protective New Laws of 1542"
+      ],
+      "dontMixUp": "Do not confuse him with Gonzalo Pizarro — Las Casas campaigned passionately for the 1542 New Laws defending Indigenous peoples, whereas Gonzalo killed Peru’s Viceroy to stop them.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 11.36,
+          "text": "Bartolomé de las Casas, a former Spanish landowner turned Dominican friar, became the fiercest European critic of colonial cruelty between 1514 and 1555."
+        },
+        {
+          "start": 12.23,
+          "end": 24.88,
+          "text": "Witnessing horrific gold-tribute punishments, starvation, and collapsing Taino populations firsthand, Las Casas gave up his own encomienda and spent decades petitioning royal courts in Spain."
+        },
+        {
+          "start": 25.71,
+          "end": 41.59,
+          "text": "His vivid reports documented massacres and forced labour across the Caribbean and mainland, persuading King Charles the First to issue the landmark New Laws of 1542, banning new Indigenous slavery and winding down inherited encomiendas."
+        },
+        {
+          "start": 42.23,
+          "end": 49.62,
+          "text": "Tragically, colonial backlash forced parts of the law back, while settlers accelerated transatlantic African slavery instead."
+        },
+        {
+          "start": 50.34,
+          "end": 57.03,
+          "text": "For Paper 2 analysis, Las Casas exposes the bitter moral clash inside Spain’s imperial government."
+        },
+        {
+          "start": 57.43,
+          "end": 61.8,
+          "text": "Don’t mix him up with Gonzalo Pizarro, leader of the revolt rejecting those laws."
+        }
+      ]
+    },
+    {
+      "num": 15,
+      "slug": "gonzalo_pizarro",
+      "name": "Gonzalo Pizarro",
+      "role": "Rebel Encomendero Leader",
+      "dates": "Peru Revolt 1544–1548",
+      "ktNum": 3,
+      "image": "/images/spain_new_world/l12_p2_gonzalo_pizarro.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/spain_new_world/gonzalo_pizarro.mp3",
+      "durationSec": 59.92,
+      "facts": [
+        "Younger brother of Francisco Pizarro backing wealthy Peruvian encomenderos",
+        "Led open rebellion against the 1542 New Laws threatening settler wealth",
+        "Defeated and beheaded Peru’s first Viceroy (1546) before La Gasca crushed him"
+      ],
+      "dontMixUp": "Do not mix him up with Francisco Pizarro — Francisco conquered Peru from the Incas in 1532, whereas younger brother Gonzalo rebelled against Spain’s own king over the 1542 New Laws.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 9.76,
+          "text": "Gonzalo Pizarro, younger brother of conqueror Francisco, demonstrated how fiercely settlers resisted Madrid’s attempts to govern the empire from afar."
+        },
+        {
+          "start": 10.45,
+          "end": 22.37,
+          "text": "When Spain issued the New Laws in 1542 restricting forced Indigenous labour and inherited encomiendas, wealthy landowners across Peru felt their fortunes threatened overnight."
+        },
+        {
+          "start": 22.81,
+          "end": 31.99,
+          "text": "Rallying armed encomenderos behind him in 1544, Gonzalo marched openly against Spain’s first Viceroy, Blasco Núñez Vela."
+        },
+        {
+          "start": 32.52,
+          "end": 42.03,
+          "text": "At the Battle of Añaquito in 1546, Gonzalo’s rebels defeated and beheaded the king’s own representative, seizing effective control of Peru."
+        },
+        {
+          "start": 42.7,
+          "end": 53.18,
+          "text": "Only when royal diplomat Pedro de la Gasca arrived offering clever pardons did Gonzalo’s allies desert him, ending the rebellion with his execution in 1548."
+        },
+        {
+          "start": 53.61,
+          "end": 59.64,
+          "text": "Don’t mix him up with Francisco Pizarro, who originally invaded the Inca Empire fourteen years earlier."
+        }
+      ]
+    },
+    {
+      "num": 16,
+      "slug": "king_charles_i_charles_v",
+      "name": "King Charles I of Spain (Emperor Charles V)",
+      "role": "Habsburg Monarch & Emperor",
+      "dates": "Reigned 1516–1556",
+      "ktNum": 3,
+      "image": "/images/spain_new_world/l12_p3_charles_v_titian.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/spain_new_world/king_charles_i_charles_v.mp3",
+      "durationSec": 55.66,
+      "facts": [
+        "Backed Magellan’s expedition (1519) and governed conquests of Mexico and Peru",
+        "Built the Council of the Indies and issued the protective New Laws (1542)",
+        "Spent Potosí and Zacatecas silver funding costly European religious wars"
+      ],
+      "dontMixUp": "Do not confuse him with Queen Isabella I — Isabella sponsored Columbus in 1492, while Charles ruled the vast continental empire reliant on Potosí silver and the Council of the Indies.",
+      "timings": [
+        {
+          "start": 0.29,
+          "end": 12.53,
+          "text": "King Charles the First of Spain, also crowned Holy Roman Emperor Charles the Fifth, presided over the greatest imperial expansion of the sixteenth century between 1516 and 1556."
+        },
+        {
+          "start": 12.8,
+          "end": 26.09,
+          "text": "He funded Magellan’s global voyage, received staggering treasures from Cortés and Pizarro, and built imperial oversight through Viceroys, Audiencia courts, the Seville House of Trade, and the Council of the Indies."
+        },
+        {
+          "start": 26.46,
+          "end": 35.9,
+          "text": "Pressed by friars like Las Casas, he even signed the reformist New Laws of 1542, though fear of lost silver forced partial retreat."
+        },
+        {
+          "start": 36.23,
+          "end": 49.81,
+          "text": "When rich silver veins opened at Potosí and Zacatecas in 1545 and 1546, bullion poured into Spain’s coffers—mostly spent fighting European rivals, fuelling debt and inflation."
+        },
+        {
+          "start": 50.14,
+          "end": 55.4,
+          "text": "Don’t mix him up with Queen Isabella, who backed Columbus’s far earlier 1492 voyage."
+        }
+      ]
+    }
+  ]
+}

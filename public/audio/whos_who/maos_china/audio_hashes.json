@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "clips": {
+    "mao_zedong": {
+      "hash": "03458f3ca441951c",
+      "bytes": 253101,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:06:59.531Z"
+    },
+    "ding_ling": {
+      "hash": "03af732b3bd77602",
+      "bytes": 249645,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:07:00.390Z"
+    },
+    "hao_jianxiu": {
+      "hash": "6ad6a6f5c41da876",
+      "bytes": 239949,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:07:01.202Z"
+    },
+    "liu_shaoqi": {
+      "hash": "090d218796b8f977",
+      "bytes": 248301,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:07:01.915Z"
+    },
+    "wu_han": {
+      "hash": "3ffab74d0633c5a4",
+      "bytes": 226317,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:07:02.551Z"
+    },
+    "lin_biao": {
+      "hash": "bc7c87a53d3cd246",
+      "bytes": 235245,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:07:03.316Z"
+    },
+    "hua_guofeng": {
+      "hash": "55faba33f41525e3",
+      "bytes": 224301,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:07:04.155Z"
+    },
+    "zhang_zhixin": {
+      "hash": "fcb28049958ce0f3",
+      "bytes": 240909,
+      "voiceKey": "female_historian",
+      "updatedAt": "2026-12-31T15:07:04.890Z"
+    },
+    "chiang_kai_shek": {
+      "hash": "c4bc4f40d9322a23",
+      "bytes": 241773,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:07:25.425Z"
+    },
+    "soong_ching_ling": {
+      "hash": "cff128b0dc598970",
+      "bytes": 248973,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:07:26.219Z"
+    },
+    "zhou_enlai": {
+      "hash": "ca5ae73833eb8743",
+      "bytes": 253581,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:07:26.899Z"
+    },
+    "peng_dehuai": {
+      "hash": "61a4bc4632003f69",
+      "bytes": 236685,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:07:27.503Z"
+    },
+    "deng_xiaoping": {
+      "hash": "62fb93834631674b",
+      "bytes": 226509,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:07:28.139Z"
+    },
+    "song_binbin": {
+      "hash": "9765f8250d49fed7",
+      "bytes": 235821,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:07:28.821Z"
+    },
+    "jiang_qing": {
+      "hash": "c8f262bb7c6924b0",
+      "bytes": 253869,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:07:29.502Z"
+    },
+    "lin_zhao": {
+      "hash": "35f54e8b1b9c9ad2",
+      "bytes": 245421,
+      "voiceKey": "male_historian",
+      "updatedAt": "2026-12-31T15:07:30.142Z"
+    }
+  }
+}

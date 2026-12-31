@@ -1,0 +1,283 @@
+{
+  "unitId": "edexcel_medicine",
+  "title": "Paper 1: Medicine Through Time with the Western Front",
+  "board": "Edexcel 1HI0",
+  "setLabels": [
+    "Figures 1–8",
+    "Figures 9–16"
+  ],
+  "figures": [
+    {
+      "num": 1,
+      "slug": "claudius_galen",
+      "name": "Claudius Galen",
+      "role": "Roman Physician",
+      "dates": "c129–c216 AD",
+      "ktNum": 1,
+      "image": "/images/edexcel_medicine/kt12/med_l1_2_b2_galen_portrait_wellcome.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Expanded Hippocrates’ Four Humours",
+        "Dissected pigs & apes (300+ errors)",
+        "Church backed his ideas until 1500"
+      ],
+      "dontMixUp": "Do not confuse Galen, who added the Theory of Opposites and dissected animals in Rome, with Hippocrates, the earlier Greek doctor who originated the Four Humours.",
+      "script": "Claudius Galen was a Greek-born Roman physician active around 129 to 216 AD whose writings dominated European medicine for over thirteen centuries. Building on Hippocrates’ Four Humours, Galen championed the Theory of Opposites to rebalance blood, phlegm, black bile, and yellow bile. Because Roman law forbade human dissection, he cut open pigs and apes, embedding over three hundred anatomical mistakes inside medical textbooks. Medieval continuity lasted because the Catholic Church backed Galen’s idea of one creator designing the body perfectly, making criticism feel like heresy and stifling independent progress right up to 1500. Do not confuse Roman Galen, who pioneered animal dissection and opposites, with earlier Greek Hippocrates, who first framed the Four Humours."
+    },
+    {
+      "num": 2,
+      "slug": "andreas_vesalius",
+      "name": "Andreas Vesalius",
+      "role": "Padua Anatomist",
+      "dates": "1514–1564",
+      "ktNum": 2,
+      "image": "/images/edexcel_medicine/kt12/med_l2_3_b0_vesalius_fabrica_author_portrait_met.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Dissected executed criminals directly",
+        "Published De Humani Corporis Fabrica (1543)",
+        "Fixed jawbone, septum & breastbone errors"
+      ],
+      "dontMixUp": "Do not mix up Vesalius, who transformed knowledge of anatomy in 1543, with William Harvey, who proved how blood circulates in 1628.",
+      "script": "Andreas Vesalius was a brilliant Renaissance anatomist at Padua University between 1514 and 1564 who shattered blind respect for ancient books. Instead of letting barbers cut while reading Galen aloud, Vesalius dissected executed criminals himself, checking every claim against real human flesh. In 1543, aided by Renaissance art and the printing press, he published De Humani Corporis Fabrica, correcting Galen’s errors on the jawbone, heart septum, and breastbone. Yet keep change and limits in clear view: Vesalius revolutionised anatomical understanding and encouraged direct enquiry, but fixing bone charts did not cure sick patients in his own lifetime. Do not mix up Vesalius, master of static anatomy in 1543, with William Harvey, who mapped living blood flow."
+    },
+    {
+      "num": 3,
+      "slug": "william_harvey",
+      "name": "William Harvey",
+      "role": "Royal Physician",
+      "dates": "1578–1657",
+      "ktNum": 2,
+      "image": "/images/edexcel_medicine/kt12/med_l2_4_b1_william_harvey_rolls_park_wellcome.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Proved heart pumps blood one way (1628)",
+        "Disproved Galen’s liver blood-making",
+        "Used cold-blooded lizards & tourniquets"
+      ],
+      "dontMixUp": "Do not confuse William Harvey, who discovered one-way blood circulation in 1628, with Andreas Vesalius, who published corrected human anatomy in 1543.",
+      "script": "William Harvey, royal physician to Kings James and Charles between 1578 and 1657, proved one of physiology’s greatest truths. In 1628, he demonstrated that the heart acts like a mechanical pump driving blood continuously in one direction through arteries and veins, completely disproving Galen’s claim that the liver made fresh blood consumed like fuel. Harvey reached this breakthrough through careful experiments, dissecting slow-beating cold-blooded lizards and tying tight tourniquets to watch one-way vein valves. Even so, scientific limits mattered: without powerful microscopes, he could not see tiny capillaries, so many traditional doctors resisted his work and everyday bleeding treatments changed slowly. Do not confuse Harvey’s 1628 circulation discovery with Vesalius’s 1543 anatomy book."
+    },
+    {
+      "num": 4,
+      "slug": "thomas_sydenham",
+      "name": "Thomas Sydenham",
+      "role": "“English Hippocrates”",
+      "dates": "1624–1689",
+      "ktNum": 2,
+      "image": "/images/edexcel_medicine/kt12/med_l2_2_b0_thomas_sydenham_mary_beale.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Studied patients closely at the bedside",
+        "Grouped diseases by distinct symptoms",
+        "Wrote Observationes Medicae (1676)"
+      ],
+      "dontMixUp": "Do not mix up Thomas Sydenham, the English physician who pioneered bedside symptom grouping, with Ambroise Paré or Vesalius, who focused on battlefield wounds and dissection.",
+      "script": "Thomas Sydenham, celebrated between 1624 and 1689 as the English Hippocrates, shifted Renaissance medicine from dusty Latin theory to real patients. Rather than matching illness blindly to urine charts or Humours, he stayed closely at the bedside, recording fevers, rashes, and recoveries carefully across entire epidemics. In Observationes Medicae, published in 1676, he grouped diseases like scarlet fever and measles as distinct species with recognisable symptoms, proving each required its own remedy such as cinchona bark for malaria. Yet change stayed uneven: Sydenham championed modern clinical observation long before Germ Theory existed, meaning causes stayed hidden and poor families still relied on herbal lore. Do not mix up Sydenham’s bedside diagnosis with Vesalius’s anatomical dissections."
+    },
+    {
+      "num": 5,
+      "slug": "edward_jenner",
+      "name": "Edward Jenner",
+      "role": "Gloucestershire Doctor",
+      "dates": "1749–1823",
+      "ktNum": 3,
+      "image": "/images/edexcel_medicine/kt3/med_kt3_l2_cameo_edward_jenner.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Tested cowpox on James Phipps (1796)",
+        "Published Inquiry into vaccination (1798)",
+        "Faced Royal Society & variolator backlash"
+      ],
+      "dontMixUp": "Do not confuse Edward Jenner, who created the 1796 smallpox vaccination by observation without Germ Theory, with Louis Pasteur, who developed lab vaccines after 1861.",
+      "script": "Edward Jenner, a country doctor in Gloucestershire from 1749 to 1823, pioneered the world’s first vaccination long before germs were understood. Hearing milkmaids claimed mild cowpox protected them against deadly smallpox, he tested cowpox matter on eight-year-old James Phipps in 1796, then exposed him to smallpox with zero illness. Publishing his Inquiry in 1798, Jenner faced furious backlash from the Royal Society, fearful religious critics, and lucrative variolation doctors guarding their trade. Change accelerated only when government stepped in, funding clinics and making vaccination compulsory in 1853, proving one brilliant limit: Jenner could not explain why it worked until Pasteur arrived. Do not confuse Jenner’s 1796 observation with Pasteur’s later Germ Theory vaccines."
+    },
+    {
+      "num": 6,
+      "slug": "florence_nightingale",
+      "name": "Florence Nightingale",
+      "role": "Nursing Reformer",
+      "dates": "1820–1910",
+      "ktNum": 3,
+      "image": "/images/edexcel_medicine/kt3/med_kt3_l3_cameo_florence_nightingale.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Cut Scutari ward deaths from 42% to 2%",
+        "Wrote Notes on Nursing (1859)",
+        "Founded St Thomas’ Training School (1860)"
+      ],
+      "dontMixUp": "Do not mix up Florence Nightingale, who transformed hospital hygiene and nurse training, with Joseph Lister, who introduced carbolic antiseptics directly into operating theatres.",
+      "script": "Florence Nightingale, active across 1820 to 1910, turned Victorian hospitals from feared death traps into clean places of genuine recovery. Sent to Scutari during the Crimean War, she scrubbed filthy wards, cleared blocked sewers, improved rations, and demanded fresh air, slashing military mortality from forty-two per cent down to just two per cent. Returning home, she published Notes on Nursing in 1859 and founded the St Thomas’ Training School in 1860, establishing skilled, respectable professional nursing nationwide. Notice the key factor nuance examiners love: Nightingale achieved miraculous hygiene gains while still believing in miasma bad air, proving clean environments saved lives even before Germ Theory triumphed. Do not mix up Nightingale’s ward reform with Lister’s surgical antiseptics."
+    },
+    {
+      "num": 7,
+      "slug": "john_snow",
+      "name": "John Snow",
+      "role": "Doctor & Anaesthetist",
+      "dates": "1813–1858",
+      "ktNum": 3,
+      "image": "/images/edexcel_medicine/kt3/med_kt3_l5_cameo_john_snow_1856.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Mapped Broad St cholera deaths (1854)",
+        "Removed pump handle (8 Sep 1854)",
+        "Also built safer chloroform inhaler"
+      ],
+      "dontMixUp": "Do not confuse John Snow, who linked Soho’s Broad Street pump to cholera and built a chloroform inhaler, with James Young Simpson, who discovered chloroform’s anaesthetic effect.",
+      "script": "John Snow, London doctor and pioneer anaesthetist from 1813 to 1858, shattered belief that cholera spread simply through foul air. During Soho’s deadly 1854 outbreak, he mapped hundreds of deaths door by door, clustering them tightly around the Broad Street water pump polluted by a nearby cesspit. Persuading officials to remove the pump handle on 8 September 1854 halted local deaths swiftly; meanwhile, Snow also engineered safer chloroform inhalers cutting overdose risks in surgery. Yet change stalled initially because Parliament clung to miasma theory, refusing costly sewer reforms until the 1858 Great Stink finally forced Joseph Bazalgette’s London drainage network. Do not confuse water-detective John Snow with James Young Simpson, who first discovered chloroform."
+    },
+    {
+      "num": 8,
+      "slug": "james_young_simpson",
+      "name": "James Young Simpson",
+      "role": "Edinburgh Professor",
+      "dates": "1811–1870",
+      "ktNum": 3,
+      "image": "/images/james_young_simpson_portrait.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Discovered chloroform anaesthetic (1847)",
+        "Queen Victoria used it in birth (1853)",
+        "Beat pain — opened “Black Period” risk"
+      ],
+      "dontMixUp": "Do not mix up James Young Simpson, who solved surgical pain with chloroform in 1847, with Joseph Lister, who later tackled deadly wound infection with carbolic acid.",
+      "script": "James Young Simpson, an Edinburgh midwifery professor living from 1811 to 1870, conquered the agonising terror of conscious surgery. Testing chemical vapours with friends in 1847, he discovered chloroform acted far faster and smelled sweeter than earlier ether. Resistance from doctors and clergy melted after Queen Victoria chose chloroform during Prince Leopold’s birth in 1853, turning royal approval into a powerful factor driving acceptance. Yet note the bitter irony examiners prize: beating pain unleashed surgery’s Black Period, as surgeons cut deeper and slower into unwashed wounds without germs understood, causing deaths from blood loss and infection to jump sharply. Do not mix up Simpson’s 1847 anaesthetic breakthrough with Lister’s later 1865 antiseptic revolution."
+    },
+    {
+      "num": 9,
+      "slug": "joseph_lister",
+      "name": "Joseph Lister",
+      "role": "Glasgow Surgeon",
+      "dates": "1827–1912",
+      "ktNum": 3,
+      "image": "/images/edexcel_medicine/kt3/med_kt3_l4_cameo_joseph_lister.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Linked Pasteur’s germs to wound sepsis",
+        "Used carbolic acid spray & dressings (1865)",
+        "Cut amputation deaths from 46% to 15%"
+      ],
+      "dontMixUp": "Do not confuse Joseph Lister, the Glasgow surgeon who killed germs with carbolic acid, with Louis Pasteur, the French chemist whose Germ Theory inspired him.",
+      "script": "Joseph Lister, a thoughtful Glasgow surgeon from 1827 to 1912, finally ended surgery’s lethal Black Period of post-operation sepsis. Reading Louis Pasteur’s Germ Theory, Lister realised invisible microbes floating into open wounds, not bad air, caused rotting gangrene. Starting in 1865, he soaked dressings, instruments, and hands in carbolic acid, later adding a pungent misting spray over operating tables and slashing amputation death rates from forty-six per cent down to fifteen per cent. Initially, rival surgeons mocked the sticky, skin-burning spray until Koch identified specific microbes and aseptic steam-sterilised theatres replaced carbolic altogether, completing modern clean surgery. Do not confuse surgeon Joseph Lister, who applied antiseptics, with French chemist Louis Pasteur, who proved Germ Theory."
+    },
+    {
+      "num": 10,
+      "slug": "louis_pasteur",
+      "name": "Louis Pasteur",
+      "role": "French Chemist",
+      "dates": "1822–1895",
+      "ktNum": 3,
+      "image": "/images/edexcel_medicine/kt3/med_kt3_l1_cameo_louis_pasteur.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Published Germ Theory (1861)",
+        "Swan-neck flasks killed spontaneous gen.",
+        "Created chicken cholera & rabies vaccines"
+      ],
+      "dontMixUp": "Do not mix up Louis Pasteur, who proved germs cause decay and developed weakened vaccines, with Robert Koch, who stained and isolated individual human bacteria like TB.",
+      "script": "Louis Pasteur, a French chemist active from 1822 to 1895, supplied the decisive scientific breakthrough of modern medicine. Investigating soured wine and beer, he published Germ Theory in 1861, using ingenious swan-neck flasks to kill the ancient belief in spontaneous generation once and for all. Building on accidental lab success, Pasteur later produced weakened vaccines against chicken cholera and rabies, harnessing French government rivalry with Germany to win vast state funding. Still, remember clear limits in Britain: doctors remained reluctant to believe microscopic germs killed humans until Koch linked distinct bacteria directly to named diseases. Do not mix up Pasteur, founder of Germ Theory, with Robert Koch, hunter of specific human microbes."
+    },
+    {
+      "num": 11,
+      "slug": "robert_koch",
+      "name": "Robert Koch",
+      "role": "German Bacteriologist",
+      "dates": "1843–1910",
+      "ktNum": 3,
+      "image": "/images/med_person_koch.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Isolated anthrax (1876) & TB (1882)",
+        "Stained germs with purple dye + agar",
+        "Identified cholera microbe (1883)"
+      ],
+      "dontMixUp": "Do not confuse Robert Koch, who isolated individual bacteria using dyes and solid agar, with Paul Ehrlich, who used chemical dyes to invent the first magic bullet drug.",
+      "script": "Robert Koch, a meticulous German bacteriologist living from 1843 to 1910, turned Pasteur’s broad Germ Theory into exact medical detective work. Using industrial purple chemical dyes, solid agar jelly dishes, and high-grade microscopes, Koch photographed and grew pure bacterial colonies one species at a time. He isolated anthrax in 1876, tuberculosis in 1882, and the cholera microbe in 1883, giving science an unstoppable method to hunt targeted infections. His rivalry with Pasteur, backed by rival national governments after the Franco-Prussian War, accelerated cures dramatically; yet identifying a deadly microbe still did not cure patients until magic bullets arrived. Do not confuse microbe-hunter Robert Koch with drug-maker Paul Ehrlich."
+    },
+    {
+      "num": 12,
+      "slug": "paul_ehrlich",
+      "name": "Paul Ehrlich",
+      "role": "German Scientist (with Hata)",
+      "dates": "1854–1915",
+      "ktNum": 4,
+      "image": "/images/edexcel_medicine/kt4/med_kt4_3_b0_ehrlich_hata_salvarsan_wellcome.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Coined “magic bullet” targeted drug idea",
+        "Tested 605 compounds before success",
+        "Salvarsan 606 cured syphilis (1909)"
+      ],
+      "dontMixUp": "Do not mix up Paul Ehrlich, inventor of synthetic chemical magic bullet Salvarsan 606, with Alexander Fleming, who spotted natural penicillin mould in 1928.",
+      "script": "Paul Ehrlich, a German scientist working from 1854 to 1915 alongside Japanese researcher Sahachiro Hata, launched the chemical revolution in twentieth-century treatment. Inspired by Koch’s staining dyes, Ehrlich coined the magic bullet idea: a drug engineered to hunt and destroy one specific germ without harming human tissue. Doggedly testing 605 arsenic compounds with zero success, his team struck gold in 1909 with Salvarsan 606, curing lethal syphilis for the first time. That triumph proved science could manufacture targeted medicines, though Salvarsan carried severe toxic limits and needed painstaking injections until Gerhard Domagk’s Prontosil and antibiotic penicillin arrived. Do not mix up chemical pioneer Paul Ehrlich with Fleming, discoverer of natural penicillin."
+    },
+    {
+      "num": 13,
+      "slug": "alexander_fleming",
+      "name": "Alexander Fleming",
+      "role": "St Mary’s Bacteriologist",
+      "dates": "1881–1955",
+      "ktNum": 4,
+      "image": "/images/med_person_fleming.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Spotted Penicillium mould halo (Sep 1928)",
+        "Could not purify bulk penicillin alone",
+        "Florey, Chain & Heatley unlocked drug"
+      ],
+      "dontMixUp": "Do not confuse Fleming’s accidental 1928 discovery on a dirty dish with Florey, Chain, and Heatley’s Oxford purification and Second World War mass production.",
+      "script": "Alexander Fleming, a St Mary’s Hospital bacteriologist from 1881 to 1955, stands at the centre of medicine’s biggest teamwork question. Returning from holiday in September 1928, he noticed a clear halo around Penicillium mould killing deadly staphylococcus bacteria on an unwashed dish. Fleming named penicillin and published his note, yet he lacked chemistry skills, funding, and vision to purify bulk quantities, leaving the discovery shelved for a decade. Only when Howard Florey, Ernst Chain, and Norman Heatley joined forces with American wartime factories did penicillin save millions of wounded soldiers by D-Day, proving chance never beats teamwork and money alone. Do not confuse Fleming’s 1928 mould observation with Florey and Chain’s mass-produced miracle drug."
+    },
+    {
+      "num": 14,
+      "slug": "rosalind_franklin",
+      "name": "Rosalind Franklin",
+      "role": "King’s College Chemist",
+      "dates": "1920–1958",
+      "ktNum": 4,
+      "image": "/images/rosalind_franklin_portrait.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Took X-ray Photograph 51 (May 1952)",
+        "Proved DNA’s helical spiral shape",
+        "Guided Crick & Watson’s 1953 model"
+      ],
+      "dontMixUp": "Do not mix up Rosalind Franklin, who captured crucial X-ray Photograph 51 at King’s College, with Watson and Crick, who built the published double-helix model at Cambridge.",
+      "script": "Rosalind Franklin, a skilled King’s College physical chemist living from 1920 to 1958, supplied the decisive visual evidence behind modern genetics. Using high-precision X-ray crystallography in May 1952, she captured Photograph 51, whose unmistakable X-shaped diffraction pattern proved DNA carried a repeating helical spiral structure. Shared without her full knowledge or consent, that remarkable photograph directly guided Francis Crick and James Watson’s famous 1953 double-helix model in Cambridge. Unlocking DNA transformed modern understanding of hereditary causes, from cystic fibrosis to cancer screening and the ambitious Human Genome Project, though diagnostic technology still outruns easy cures for many inherited genetic illnesses today. Do not mix up experimentalist Rosalind Franklin with Cambridge modellers Watson and Crick."
+    },
+    {
+      "num": 15,
+      "slug": "aneurin_bevan",
+      "name": "Aneurin Bevan",
+      "role": "Minister of Health",
+      "dates": "1897–1960",
+      "ktNum": 4,
+      "image": "/images/med_person_bevan.jpg",
+      "voiceKey": "male_historian",
+      "facts": [
+        "Launched the free NHS (5 July 1948)",
+        "Overcame BMA doctors’ strike threats",
+        "Brought care free at point of need"
+      ],
+      "dontMixUp": "Do not confuse Aneurin Bevan, the Labour Minister who actually built the 1948 NHS, with William Beveridge, the civil servant who wrote the earlier 1942 welfare report.",
+      "script": "Aneurin Bevan, Labour Minister of Health from 1897 to 1960, executed the boldest institutional leap in British medical history. Tasked with implementing post-war welfare promises, he launched the National Health Service on 5 July 1948, unifying hospitals, doctors, dentists, and chemists into one tax-funded system. Facing fierce strike threats from the British Medical Association, Bevan famously compromised by allowing senior consultants private beds, overcoming opposition to deliver healthcare completely free at the point of need. Across modern Britain, government funding finally swept away Victorian charity dependence, though surging demand and rising drug costs quickly introduced prescription charges and lasting financial pressure. Do not confuse Minister Aneurin Bevan with William Beveridge, author of the 1942 blueprint."
+    },
+    {
+      "num": 16,
+      "slug": "harold_gillies",
+      "name": "Harold Gillies",
+      "role": "Facial Plastic Surgeon",
+      "dates": "1882–1960",
+      "ktNum": 5,
+      "image": "/images/med_person_gillies.jpg",
+      "voiceKey": "female_historian",
+      "facts": [
+        "Ran Queen’s Hospital, Sidcup (1917)",
+        "Invented tubed-pedicle skin grafts",
+        "Treated 5,000+ disfigured soldiers"
+      ],
+      "dontMixUp": "Do not mix up Harold Gillies, pioneer of facial reconstruction in Kent, with Harvey Cushing, the brain surgeon who used magnets to pull metal shrapnel near the Western Front.",
+      "script": "Harold Gillies, a New Zealand-born surgeon working from 1882 to 1960, showed how the terrifying injuries of the Western Front drove rapid surgical innovation. High-explosive shells and shrapnel shattered faces in ways no peacetime doctor had ever seen. Opening Queen’s Hospital in Sidcup in 1917, Gillies invented tubed-pedicle skin grafts, keeping blood flowing safely while moving healthy tissue onto torn jaws, cheeks, and noses. Collaborating closely with dentists and artists, his team treated over five thousand disfigured soldiers, founding modern plastic surgery and proving war’s dual impact: creating horrifying trauma alongside pioneering techniques that transformed civilian care afterwards. Do not mix up facial pioneer Harold Gillies with American neurosurgeon Harvey Cushing."
+    }
+  ]
+}

@@ -15435,6 +15435,832 @@
           "text": "A hundred years from now, I wonder which toy from your bedroom someone might paint inside a museum book?"
         }
       ]
+    },
+    {
+      "id": "masterpiece_holbein_steelyard_merchant_1532",
+      "mode": "source_tour",
+      "title": "Portrait of a Hanseatic Merchant of the Steelyard",
+      "eyebrow": "Hans Holbein the Younger · Oil on Oak · c. 1532–33",
+      "image": "/images/migrants_britain/l02_b3_holbein_steelyard_merchant.jpg",
+      "credit": "Hans Holbein the Younger (c. 1532–33), Public Domain.",
+      "visualDare": {
+        "prompt": "Visual Dare: Tap the open letter he is slicing apart on the table — or press Listen.",
+        "targetX": 85,
+        "targetY": 80,
+        "radius": 15,
+        "hitText": "Sharp eyes! He is breaking the seal of a private trade letter right beside a stack of gold coins and a brass stamp.",
+        "missText": "Look down at the bottom-right corner where his two hands hold a folded cream sheet..."
+      },
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "Why would a German merchant living in Tudor London pay one of the greatest painters in Europe to show him surrounded by letters, coins, and a brass seal — rather than a sword or a crown?",
+          "tip": "Think about what gave foreign traders at the Steelyard real power in sixteenth-century England."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "Merchants of the German Hanseatic League lived and traded from the walled Steelyard complex beside the River Thames in London.",
+            "They exported vast quantities of English woollen cloth across northern Europe while importing timber, wax, furs, and metal.",
+            "Hans Holbein painted their portraits during his second stay in England in the 1530s."
+          ],
+          "task": "Write a 3-sentence wall plaque explaining what Holbein’s portrait reveals about European migrants and trade in Tudor London. Use TWO facts above and TWO clues from the painting."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on the gold coins and brass seal, and Pin 2 on the black fur-lined coat."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 85,
+          "y": 80,
+          "cue": "Folded letter & hands",
+          "prompt": "He opens real-time shipping news before rivals hear it."
+        },
+        {
+          "num": 2,
+          "x": 89,
+          "y": 87,
+          "cue": "Gold coins on cloth",
+          "prompt": "Profitable cloth exports paid for luxury life in London."
+        },
+        {
+          "num": 3,
+          "x": 40,
+          "y": 88,
+          "cue": "Quill & brass seal stamp",
+          "prompt": "One stamped signature could ship cargo across the North Sea."
+        },
+        {
+          "num": 4,
+          "x": 52,
+          "y": 31,
+          "cue": "Watchful sideways glance",
+          "prompt": "No smiling courtier — a sharp businessman sizing up the room."
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Not a Lord — a Trader",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "intrigued, direct British BBC Radio 4 opener leaning into the painting",
+          "pauseAfterSec": 0.16,
+          "scale": 2.2,
+          "originX": 52,
+          "originY": 31,
+          "text": "No glittering sword. No royal crown. <short pause> Just a bearded German businessman in a heavy black coat looking sideways off the panel as if someone just walked into his office."
+        },
+        {
+          "id": "b1",
+          "label": "2. Hands at Work",
+          "voiceKey": "female_historian",
+          "speaker": "Curator’s Eye",
+          "style": "quick, bright micro-turn moving straight to the hands",
+          "pauseAfterSec": 0.16,
+          "scale": 2.6,
+          "originX": 85,
+          "originY": 80,
+          "text": "Slide down to his hands. He’s literally tearing open a folded merchant’s letter — shipping news straight from across the North Sea."
+        },
+        {
+          "id": "b2",
+          "label": "3. Tools of Trust",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "warm, analytical British tone pointing across the ledger",
+          "pauseAfterSec": 0.2,
+          "scale": 2.4,
+          "originX": 58,
+          "originY": 88,
+          "text": "Follow the dark desk edge: a neat pile of gold coins, an open account book, a goose-quill pen, and a heavy brass seal stamp. In fifteen thirty-two, paper and trust moved more wealth than armies."
+        },
+        {
+          "id": "b3",
+          "label": "4. Inside the Steelyard",
+          "voiceKey": "female_historian",
+          "speaker": "Curator’s Eye",
+          "style": "vivid, engaging British storytelling",
+          "pauseAfterSec": 0.18,
+          "scale": 1.85,
+          "originX": 46,
+          "originY": 50,
+          "text": "Wait — he painted this in London? Yes, inside the walled riverfront warehouse called the Steelyard, where German Hanseatic traders lived together and bought English woollen cloth for export across Europe."
+        },
+        {
+          "id": "b4",
+          "label": "5. Welcome and Friction",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "measured, nuanced British analysis",
+          "pauseAfterSec": 0.24,
+          "scale": 2,
+          "originX": 52,
+          "originY": 36,
+          "text": "And Londoners noticed. Kings loved the tax silver these foreign merchants brought in, while jealous English guilds complained about their royal privileges — a tension that echoed through centuries of migration."
+        },
+        {
+          "id": "b5",
+          "label": "6. Painted Without Flattery",
+          "voiceKey": "female_historian",
+          "speaker": "Curator’s Eye",
+          "isPullBack": true,
+          "style": "resonant, warm closer pulling back to the full oak panel",
+          "pauseAfterSec": 1.85,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Holbein knew how to flatter a king. Here, he painted something subtler: an immigrant merchant who helped tie Tudor England straight into Europe’s trading world."
+        }
+      ]
+    },
+    {
+      "id": "masterpiece_kracowski_family_portrait_1935",
+      "mode": "source_tour",
+      "tone": "solemn",
+      "title": "The Kracowski Family Portrait (1935)",
+      "eyebrow": "Family Photograph · Poland · 1 September 1935",
+      "image": "/images/shoah_cover.jpg",
+      "credit": "Kracowski Family Collection (1 September 1935), CC0 1.0 Universal Public Domain Dedication.",
+      "visualDare": {
+        "prompt": "Pause silently with this photograph. Notice the faces, hands, and ordinary garden setting — then press Listen when ready.",
+        "targetX": 50,
+        "targetY": 50,
+        "radius": 18,
+        "hitText": "Thank you for pausing. Every single person here had a name, a home, and ordinary plans for tomorrow.",
+        "missText": "Look gently across all nine faces gathered together in the garden."
+      },
+      "classChallenge": {
+        "verbal": {
+          "title": "Silent Reflection & Discussion",
+          "prompt": "Why is it essential to begin studying the Shoah with an ordinary family photograph from 1935 rather than with images of camps or persecution?",
+          "tip": "Think about the difference between seeing millions as a statistic and remembering individual families, laughter, and everyday lives."
+        },
+        "written": {
+          "title": "3-Sentence Memorial Reflection",
+          "contextFacts": [
+            "This photograph captures nine members of the Kracowski family outdoors in a garden on 1 September 1935.",
+            "Before 1939, roughly 9.5 million Jewish people lived across Europe — speaking dozens of languages, running shops, studying in schools, and raising families.",
+            "Four years to the day after this picture was taken, on 1 September 1939, Nazi Germany invaded Poland."
+          ],
+          "task": "Write 3 respectful sentences explaining what historians gain by remembering vibrant pre-war Jewish life before studying its destruction."
+        },
+        "spotter": {
+          "title": "Human Clues",
+          "prompt": "Notice three quiet details: the grandmother’s calm folded hands, the schoolboy beside the bench, and the two young children seated on the grass."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 40,
+          "y": 38,
+          "cue": "Grandmother’s hands",
+          "prompt": "Three generations sharing one afternoon under summer leaves."
+        },
+        {
+          "num": 2,
+          "x": 67,
+          "y": 36,
+          "cue": "Father & daughters",
+          "prompt": "Formal Sunday clothes kept neat for a treasured family picture."
+        },
+        {
+          "num": 3,
+          "x": 49,
+          "y": 74,
+          "cue": "Children in front",
+          "prompt": "Sailor collar, white bow, velvet jacket — ordinary childhood in 1935."
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Nine Names in a Garden",
+          "voiceKey": "female_historian",
+          "speaker": "Historian",
+          "style": "quiet, warm, dignified British memorial voice with unhurried stillness",
+          "pauseAfterSec": 0.35,
+          "scale": 1.45,
+          "originX": 50,
+          "originY": 44,
+          "text": "Before any timeline of persecution begins, stay quiet with this garden for a moment. <short pause> Nine people of the Kracowski family posed beneath late-summer leaves on the first of September, nineteen thirty-five."
+        },
+        {
+          "id": "b1",
+          "label": "2. Three Generations",
+          "voiceKey": "male_historian",
+          "speaker": "Curator’s Eye",
+          "style": "gentle, respectful, hushed British tone",
+          "pauseAfterSec": 0.3,
+          "scale": 2,
+          "originX": 40,
+          "originY": 36,
+          "text": "A grandmother folds her hands calmly at the centre. Her family dressed in their best clothes — a patterned frock, a dark jacket, a neat school collar beside the wooden bench."
+        },
+        {
+          "id": "b2",
+          "label": "3. The Front Row",
+          "voiceKey": "female_historian",
+          "speaker": "Historian",
+          "style": "tender, steady, quiet voice",
+          "pauseAfterSec": 0.35,
+          "scale": 2.2,
+          "originX": 50,
+          "originY": 74,
+          "text": "Look down at the two youngest children seated cross-legged on the ground: a girl wearing a bright white bow and sailor collar, and a small boy staring seriously straight at the camera."
+        },
+        {
+          "id": "b3",
+          "label": "4. Europe Before 1939",
+          "voiceKey": "male_historian",
+          "speaker": "Curator’s Eye",
+          "style": "calm, dignified historical clarity",
+          "pauseAfterSec": 0.32,
+          "scale": 1.7,
+          "originX": 66,
+          "originY": 38,
+          "text": "Across Europe that year lived around nine and a half million Jewish people — doctors, bakers, poets, neighbours, and schoolchildren woven deeply into towns from Paris to Warsaw."
+        },
+        {
+          "id": "b4",
+          "label": "5. A Haunting Date",
+          "voiceKey": "female_historian",
+          "speaker": "Historian",
+          "style": "quiet, sombre, measured pause letting the date settle",
+          "pauseAfterSec": 0.42,
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 48,
+          "text": "Read the date again. First of September, nineteen thirty-five. <short pause> Four years later to the very day, German armies crossed into Poland, ending ordinary afternoons like this one forever."
+        },
+        {
+          "id": "b5",
+          "label": "6. Not Numbers — People",
+          "voiceKey": "male_historian",
+          "speaker": "Curator’s Eye",
+          "isPullBack": true,
+          "style": "soft, solemn, respectful closer pulling back slowly to the whole family",
+          "pauseAfterSec": 1.85,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "History often tempts us into giant numbers. Photographs like this refuse that shortcut — insisting we remember lives lived in full, not only how they were taken."
+        }
+      ]
+    },
+    {
+      "id": "masterpiece_victorian_board_school_class",
+      "mode": "source_tour",
+      "title": "A Victorian Board School Class",
+      "eyebrow": "Archival School Photograph · Late 1800s",
+      "image": "/units/ks1_local_history_doorstep/assets/victorian_classroom.jpg",
+      "credit": "Victorian Board School Photograph (c. 1890s), CC0 Public Domain.",
+      "visualDare": {
+        "prompt": "Visual Dare: Tap the tiny slate chalkboard held in the front row — or press Listen.",
+        "targetX": 47,
+        "targetY": 72,
+        "radius": 15,
+        "hitText": "Brilliant spotting! The chalk letters read Orange Street Third Class — telling us the exact street name of this school!",
+        "missText": "Look right near the bottom middle where two children hold a small grey rectangle..."
+      },
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "Why is not a single child smiling in this whole photograph — and what clue tells us how schools long ago differed from yours today?",
+          "tip": "Old cameras took several seconds to snap a photo — holding a smile froze crooked, while a serious face stayed sharp!"
+        },
+        "written": {
+          "title": "3-Sentence History Detective Note",
+          "contextFacts": [
+            "Victorian children wore pinafores, boots, and dark wool clothes over their everyday outfits.",
+            "Old cameras needed people to sit completely still for several seconds so the picture would not blur.",
+            "The slate board reads Orange Street 3rd Class — naming the school group."
+          ],
+          "task": "Write 3 sentences comparing this Victorian class photo with your own school photo today."
+        },
+        "spotter": {
+          "title": "Spot It Fast",
+          "prompt": "Find the teacher standing on the right in a dark dress, and count how many children are squeezed into just four rows."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 47,
+          "y": 72,
+          "cue": "Chalk slate sign",
+          "prompt": "Reads Orange Street 3rd Class — a real clue from the photo itself!"
+        },
+        {
+          "num": 2,
+          "x": 85,
+          "y": 24,
+          "cue": "The teacher",
+          "prompt": "Standing tall beside her large class in a dark Victorian dress."
+        },
+        {
+          "num": 3,
+          "x": 50,
+          "y": 36,
+          "cue": "Serious faces",
+          "prompt": "Early cameras took seconds to shoot — nobody dared twitch or grin!"
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Why Is Nobody Smiling?",
+          "voiceKey": "ks2_storyteller_female",
+          "speaker": "Storyteller",
+          "style": "warm, curious, playful British primary-school storyteller for ages 6 to 10",
+          "pauseAfterSec": 0.14,
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 38,
+          "text": "Stop and count the smiles in this whole school photo. <short pause> Zero! Not one single grin! Were these children all grumpy?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Slow Old Cameras",
+          "voiceKey": "ks2_storyteller_male",
+          "speaker": "Detective",
+          "style": "warm, friendly, chuckling British storyteller explaining the photo trick",
+          "pauseAfterSec": 0.14,
+          "scale": 2.2,
+          "originX": 28,
+          "originY": 64,
+          "text": "Not at all! Old cameras took seconds to snap a picture — so if you laughed, your face went blurry! Look at the little girl on the left who wiggled her arm right when it clicked!"
+        },
+        {
+          "id": "b2",
+          "label": "3. The Secret Slate Clue",
+          "voiceKey": "ks2_storyteller_female",
+          "speaker": "Storyteller",
+          "style": "bright, excited British detective voice zooming straight onto the board",
+          "pauseAfterSec": 0.16,
+          "scale": 2.8,
+          "originX": 47,
+          "originY": 72,
+          "text": "Now zoom right down to the front row. Two children hold a chalk slate reading Orange Street, Third Class — a real clue naming this very group."
+        },
+        {
+          "id": "b3",
+          "label": "4. Brick Walls & Pinafores",
+          "voiceKey": "ks2_storyteller_male",
+          "speaker": "Detective",
+          "style": "warm, clear British voice noticing the clothes and playground wall",
+          "pauseAfterSec": 0.16,
+          "scale": 2,
+          "originX": 84,
+          "originY": 32,
+          "text": "And peek at the teacher on the right in her tall dark collar, guarding twenty-two children lined tight against a brick yard wall in lace-up boots and white aprons."
+        },
+        {
+          "id": "b4",
+          "label": "5. Same and Different",
+          "voiceKey": "ks2_storyteller_female",
+          "speaker": "Storyteller",
+          "style": "thoughtful, gentle British primary tone",
+          "pauseAfterSec": 0.18,
+          "scale": 1.5,
+          "originX": 50,
+          "originY": 50,
+          "text": "Every school still gathers for a class photo today. The big change? Fast cameras, bright jumpers, and permission to pull a silly smile!"
+        },
+        {
+          "id": "b5",
+          "label": "6. Looking Back at Old Photos",
+          "voiceKey": "ks2_storyteller_male",
+          "speaker": "Detective",
+          "isPullBack": true,
+          "style": "warm, memorable British closer pulling back to all twenty-two faces",
+          "pauseAfterSec": 1.85,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Next time you see a serious old photograph, remember: those straight faces weren’t miserable — they were simply working hard to freeze still for history!"
+        }
+      ]
+    },
+    {
+      "id": "masterpiece_ordnance_survey_victorian_map",
+      "mode": "source_tour",
+      "title": "Victorian Ordnance Survey Town Plan",
+      "eyebrow": "Historic Street Map · 19th Century",
+      "image": "/units/ks2_local_history_detective/assets/l1_src_a_ordnance_survey_19th_century_map.jpg",
+      "credit": "Ordnance Survey Historic Town Plan (19th Century), Public Domain.",
+      "visualDare": {
+        "prompt": "Visual Dare: Tap the Theatre Royal hiding inside the dark striped buildings — or press Listen.",
+        "targetX": 47,
+        "targetY": 33,
+        "radius": 15,
+        "hitText": "Spot on! Victorian map-makers drew every building roof in neat diagonal stripes and tucked the Theatre Royal right off the main street.",
+        "missText": "Scan the top middle just right of College Court..."
+      },
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "If you walked down this Victorian street with a magnifying glass, which three buildings on the map show you how ordinary townspeople worked, stayed safe, and had fun?",
+          "tip": "Hunt for the Fire Engine Station, the Post Office, and the Theatre Royal!"
+        },
+        "written": {
+          "title": "3-Sentence Map Detective Note",
+          "contextFacts": [
+            "Victorian Ordnance Survey maps were drawn with exact straight lines, dashed kerb markings, and diagonal roof shading.",
+            "You can spot older history hidden beneath Victorian streets — like the word TEMPLE (Supposed Site of) and High Cross (Site of).",
+            "Key public buildings printed on this map include a Theatre Royal, a Fire Engine Station, banks, and a Post Office."
+          ],
+          "task": "Write 3 sentences explaining how a single old map helps history detectives peel back layers of time on one street."
+        },
+        "spotter": {
+          "title": "Peel Back the Map",
+          "prompt": "Find the tiny label TEMPLE (Supposed Site of) near the left edge — proof of a much older past underneath!"
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 47,
+          "y": 33,
+          "cue": "Theatre Royal",
+          "prompt": "Entertainment packed tight behind busy Victorian shops."
+        },
+        {
+          "num": 2,
+          "x": 40,
+          "y": 56,
+          "cue": "Fire Engine Station",
+          "prompt": "Protecting timber roofs and crowded streets from fire."
+        },
+        {
+          "num": 3,
+          "x": 23,
+          "y": 38,
+          "cue": "TEMPLE (Supposed Site of)",
+          "prompt": "A clue to ancient Roman stone hidden right under Victorian paving!"
+        },
+        {
+          "num": 4,
+          "x": 75,
+          "y": 88,
+          "cue": "Post Office & High Cross",
+          "prompt": "Victorian letters sitting beside a lost medieval town cross."
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Streets Drawn in Ink",
+          "voiceKey": "ks2_storyteller_male",
+          "speaker": "Detective",
+          "style": "warm, intriguing British primary-school history detective voice",
+          "pauseAfterSec": 0.14,
+          "scale": 1.8,
+          "originX": 50,
+          "originY": 48,
+          "text": "An old map looks like a boring black-and-white grid — until you lean in like a detective and read the secret labels hidden along one street!"
+        },
+        {
+          "id": "b1",
+          "label": "2. Follow the High Street",
+          "voiceKey": "ks2_storyteller_female",
+          "speaker": "Storyteller",
+          "style": "bright, curious British voice gliding across the map",
+          "pauseAfterSec": 0.16,
+          "scale": 2.5,
+          "originX": 47,
+          "originY": 33,
+          "text": "Start near the top middle: right behind busy diagonal-striped shops sits the Theatre Royal — where Victorian families cheered plays after dark."
+        },
+        {
+          "id": "b2",
+          "label": "3. Keeping the Town Safe",
+          "voiceKey": "ks2_storyteller_male",
+          "speaker": "Detective",
+          "style": "lively, clear British storytelling",
+          "pauseAfterSec": 0.14,
+          "scale": 2.7,
+          "originX": 40,
+          "originY": 56,
+          "text": "Step straight across the road to spot the Fire Engine Station — tiny, central, and ready to dash out with hoses before sparks spread."
+        },
+        {
+          "id": "b3",
+          "label": "4. Digging Back in Time",
+          "voiceKey": "ks2_storyteller_female",
+          "speaker": "Storyteller",
+          "style": "excited, hushed detective discovery voice",
+          "pauseAfterSec": 0.18,
+          "scale": 2.6,
+          "originX": 23,
+          "originY": 38,
+          "text": "Wait — slide left! See the word TEMPLE, supposed site of? Map-makers weren’t only drawing Victorian shops; they marked clues to an ancient past buried beneath the paving stones!"
+        },
+        {
+          "id": "b4",
+          "label": "5. Mail and Medieval Memory",
+          "voiceKey": "ks2_storyteller_male",
+          "speaker": "Detective",
+          "style": "warm, clear British voice scanning bottom-right",
+          "pauseAfterSec": 0.18,
+          "scale": 2.4,
+          "originX": 75,
+          "originY": 88,
+          "text": "Right at the bottom crossroads sits a brand-new Victorian Post Office — right beside the marked spot of an old medieval High Cross long since gone."
+        },
+        {
+          "id": "b5",
+          "label": "6. Every Street Has Layers",
+          "voiceKey": "ks2_storyteller_female",
+          "speaker": "Storyteller",
+          "isPullBack": true,
+          "style": "warm, inspiring British closer zooming out over the full town plan",
+          "pauseAfterSec": 1.85,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Old Ordnance Survey maps prove your own high street works like a layer cake — Roman stone, medieval market, and Victorian shop stacked side by side!"
+        }
+      ]
+    },
+    {
+      "id": "masterpiece_victorian_census_schedule",
+      "mode": "source_tour",
+      "title": "Victorian Household Census Schedule",
+      "eyebrow": "Archival Census Record · Chelsea, London",
+      "image": "/images/ks3_local_history_detective/lhd_l2_census_schedule.jpg",
+      "credit": "UK National Census Enumerator’s Schedule (19th Century), Public Domain.",
+      "visualDare": {
+        "prompt": "Visual Dare: Tap the line for Augusta Paine, a 16-year-old domestic servant living inside someone else’s house — or press Listen.",
+        "targetX": 46,
+        "targetY": 49,
+        "radius": 14,
+        "hitText": "Sharp detective work! Augusta Paine, aged sixteen, born in Swindon, lived under the same roof as the family she worked for.",
+        "missText": "Scan halfway down the left-middle Name column, right beneath the young children..."
+      },
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "A census only records who slept under each roof on one single night every ten years. What hidden lives does this ink page bring back — and what important feelings can it NEVER tell us?",
+          "tip": "Compare hard facts (age, job, birthplace) with emotions, daily struggles, and voices the enumerator left out."
+        },
+        "written": {
+          "title": "3-Sentence Historian’s Case File",
+          "contextFacts": [
+            "At 1 Thistle Grove Lane in Chelsea, widow Martha R. Robinson heads a multi-generation household including her 31-year-old son John, an Artist.",
+            "Sixteen-year-old Augusta Paine, born in Swindon, Wiltshire, is recorded as a Domestic Servant living in the same house.",
+            "Further down the same page live a lodger working as a 67-year-old Governess, a Joiner, and a young Carpenter."
+          ],
+          "task": "Write 3 sentences explaining how a single Victorian census sheet uncovers class, migration, and work along one ordinary London street."
+        },
+        "spotter": {
+          "title": "Read the Ink",
+          "prompt": "Pin the Occupation column listing Artist, Domestic Servant, Joiner, Governess, and Carpenter — all living yards apart!"
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 40,
+          "y": 24,
+          "cue": "Widow & Artist household",
+          "prompt": "Three generations sharing 1 Thistle Grove Lane."
+        },
+        {
+          "num": 2,
+          "x": 46,
+          "y": 49,
+          "cue": "Augusta Paine, age 16",
+          "prompt": "Domestic servant who travelled east from Swindon to find work."
+        },
+        {
+          "num": 3,
+          "x": 69,
+          "y": 80,
+          "cue": "Governess & Carpenter",
+          "prompt": "Rich, struggling, young, and retired all squeezed onto one street page."
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. One Street, One Night",
+          "voiceKey": "female_historian",
+          "speaker": "Archivist",
+          "style": "warm, curious British BBC Radio 4 opener peering into looped ink handwriting",
+          "pauseAfterSec": 0.16,
+          "scale": 1.9,
+          "originX": 30,
+          "originY": 24,
+          "text": "One ordinary night in Victorian Chelsea, a clerk walked house to house with a dip pen. <short pause> What looks like dry tax columns is actually a doorway straight into real bedrooms and kitchens."
+        },
+        {
+          "id": "b1",
+          "label": "2. Behind Door Number One",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "direct, vivid British voice tracing the first family",
+          "pauseAfterSec": 0.16,
+          "scale": 2.3,
+          "originX": 40,
+          "originY": 26,
+          "text": "Read Number One, Thistle Grove Lane: Martha Robinson, a widow heading three generations at once, her son John working as an artist, and young grandchildren right below."
+        },
+        {
+          "id": "b2",
+          "label": "3. The Hidden Name Below",
+          "voiceKey": "female_historian",
+          "speaker": "Archivist",
+          "style": "quiet, sharply observant British turn",
+          "pauseAfterSec": 0.22,
+          "scale": 2.6,
+          "originX": 46,
+          "originY": 49,
+          "text": "Now drop your eyes past the youngest child — age three — to the extra line tucked beneath: Augusta Paine, just sixteen, Domestic Servant, born all the way west in Swindon."
+        },
+        {
+          "id": "b3",
+          "label": "4. Migration Inside One Line",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "thoughtful micro-turn connecting railways to London streets",
+          "pauseAfterSec": 0.18,
+          "scale": 2.5,
+          "originX": 80,
+          "originY": 49,
+          "text": "Notice what that single birthplace proves: Britain’s railways pulled teenage workers straight from rural Wiltshire into London front parlours."
+        },
+        {
+          "id": "b4",
+          "label": "5. A Street of Contrasts",
+          "voiceKey": "female_historian",
+          "speaker": "Archivist",
+          "style": "measured, engaging British historian summing up the page",
+          "pauseAfterSec": 0.22,
+          "scale": 2.1,
+          "originX": 69,
+          "originY": 80,
+          "text": "Keep scrolling down the ink: an accountant, an Irish visitor, a sixty-seven-year-old governess lodging alone, and a carpenter raising a baby — all sharing the same pavement."
+        },
+        {
+          "id": "b5",
+          "label": "6. What Ink Leaves Out",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "isPullBack": true,
+          "style": "resonant, reflective closer pulling back to the red-ruled schedule sheet",
+          "pauseAfterSec": 1.85,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "The census gives us names, ages, and hard journeys — yet stays completely silent on laughter, exhaustion, and hope. A true historian reads the ink, then listens for what was never written down."
+        }
+      ]
+    },
+    {
+      "id": "masterpiece_turner_trafalgar_1822",
+      "mode": "source_tour",
+      "title": "The Battle of Trafalgar (21 October 1805)",
+      "eyebrow": "J. M. W. Turner · Oil on Canvas · 1822–24 (#100 Finale)",
+      "image": "/images/age_of_revolutions/l03_src_e_trafalgar_turner_1822.jpg",
+      "credit": "J. M. W. Turner (1822–24), Royal Museums Greenwich · Public Domain.",
+      "visualDare": {
+        "prompt": "Visual Dare: Tap the sailors clinging to shattered wreckage and a torn Union Flag in the dark sea — or press Listen.",
+        "targetX": 30,
+        "targetY": 82,
+        "radius": 16,
+        "hitText": "Sharp eye. While golden sails soar above, Turner refuses to hide the broken men fighting to survive right in front of us!",
+        "missText": "Drop your gaze straight down into the dark bottom edge of the waves..."
+      },
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "King George IV commissioned Turner to celebrate Britain’s greatest naval victory. Why did Turner put drowning sailors and a ripped Union Flag right at the front of a royal triumph painting?",
+          "tip": "Compare the soaring golden flagship in the upper half with the dark chaotic foreground."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "J. M. W. Turner painted this huge canvas between 1822 and 1824 for St James’s Palace to commemorate the Battle of Trafalgar (21 October 1805).",
+            "Royal Navy sailors hated it at first because Turner mashed together several moments of the battle and painted ripped sails instead of neat parade ships.",
+            "HMS Victory stands at the centre flying Nelson’s famous signal flags while sailors struggle in dark sea-wreckage below."
+          ],
+          "task": "Write a 3-sentence wall plaque explaining why Turner’s Trafalgar is both a celebration of British sea power AND an honest warning about the cost of war."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on Nelson’s signal flags fluttering up the mainmast, and Pin 2 on the drowning crew in the dark waves."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 41,
+          "y": 18,
+          "cue": "Signal flags on the mast",
+          "prompt": "Turner squeezes Nelson’s famous pre-battle signal right into peak cannon smoke!"
+        },
+        {
+          "num": 2,
+          "x": 52,
+          "y": 50,
+          "cue": "Torn golden sails",
+          "prompt": "HMS Victory glows like a floating cathedral torn open by broadsides."
+        },
+        {
+          "num": 3,
+          "x": 30,
+          "y": 82,
+          "cue": "Torn Union Flag in the sea",
+          "prompt": "Victory’s heavy human price — drowned and clinging sailors front and centre."
+        },
+        {
+          "num": 4,
+          "x": 84,
+          "y": 66,
+          "cue": "Colliding French hull",
+          "prompt": "Enemy ships splinter and vanish into suffocating smoke."
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. The Painting Admirals Hated",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "commanding, dramatic BBC Radio 4 opener bursting straight into cannon smoke",
+          "pauseAfterSec": 0.16,
+          "scale": 1.75,
+          "originX": 50,
+          "originY": 46,
+          "text": "King George the Fourth paid a fortune for Britain’s proudest victory painting — <short pause> and when old Royal Navy admirals walked in to see it, they were furious."
+        },
+        {
+          "id": "b1",
+          "label": "2. Impossible Time-Lapse",
+          "voiceKey": "female_historian",
+          "speaker": "Curator’s Eye",
+          "style": "intrigued, brisk British turn pointing straight up the mast",
+          "pauseAfterSec": 0.16,
+          "scale": 2.5,
+          "originX": 41,
+          "originY": 18,
+          "text": "Why? Check the signal flags fluttering high up the mainmast. Turner flew Nelson’s calm opening message right in the middle of ripping gunfire — squeezing hours of chaos into one impossible frame."
+        },
+        {
+          "id": "b2",
+          "label": "3. Light Through Shredded Canvas",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "sweeping, vivid British visual analysis",
+          "pauseAfterSec": 0.18,
+          "scale": 2.1,
+          "originX": 54,
+          "originY": 50,
+          "text": "HMS Victory towers like a glowing wooden fortress, sunlight slashing straight through cannon-shredded sails while enemy masts splinter into blinding yellow smoke on the right."
+        },
+        {
+          "id": "b3",
+          "label": "4. Look Down at the Dark Sea",
+          "voiceKey": "female_historian",
+          "speaker": "Curator’s Eye",
+          "style": "quiet, sober drop in tone landing the emotional heart",
+          "pauseAfterSec": 0.3,
+          "scale": 2.5,
+          "originX": 30,
+          "originY": 82,
+          "text": "Then Turner drops the curtain straight to the waterline. <short pause> No cheering captains here — just bruised, half-naked sailors gripping splinters beside a soaked, torn Union Flag."
+        },
+        {
+          "id": "b4",
+          "label": "5. Glory Meets Price",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "measured, insightful British conclusion",
+          "pauseAfterSec": 0.24,
+          "scale": 1.9,
+          "originX": 52,
+          "originY": 66,
+          "text": "Naval victory crowned Britain ruler of the waves after eighteen oh five. Yet Turner refused to sell a tidy fairytale: right beneath the triumph, he forced viewers to stare at the blood."
+        },
+        {
+          "id": "b5",
+          "label": "6. Our Hundredth Story",
+          "voiceKey": "female_historian",
+          "speaker": "Curator’s Eye",
+          "isPullBack": true,
+          "style": "resonant, luminous BBC Radio 4 closer pulling back across the full masterpiece",
+          "pauseAfterSec": 1.85,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "That is why art makes the sharpest primary source of all: look past the proud banner, follow the artist’s choices, and the whole human truth climbs straight off the canvas."
+        }
+      ]
     }
   ]
 }

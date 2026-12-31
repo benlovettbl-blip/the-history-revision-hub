@@ -1,0 +1,787 @@
+{
+  "unitId": "cme_new",
+  "title": "Paper 2: Conflict in the Middle East, 1945–1995",
+  "board": "Edexcel 1HI0",
+  "setLabels": [
+    "Figures 1–8",
+    "Figures 9–16"
+  ],
+  "figures": [
+    {
+      "num": 1,
+      "slug": "harry_s_truman",
+      "name": "Harry S. Truman",
+      "role": "President of the USA",
+      "dates": "Pres. 1945–53",
+      "ktNum": 1,
+      "image": "/images/ks3_cold_war/cw_l2_cameo_truman_portrait_1945.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/cme_new/harry_s_truman.mp3",
+      "durationSec": 57.02,
+      "facts": [
+        "Urged Britain to admit 100,000 survivors",
+        "Backed UN Res. 181 partition (1947)",
+        "First leader to recognise Israel (1948)"
+      ],
+      "dontMixUp": "Do not confuse Truman, who backed Israel’s birth in 1948, with Jimmy Carter, who brokered the 1978 Camp David Accords thirty years later.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 10.03,
+          "text": "Harry S. Truman, President of the United States from 1945 to 1953, played a decisive diplomatic role as the British Mandate collapsed."
+        },
+        {
+          "start": 10.63,
+          "end": 16.64,
+          "text": "Shocked by the Holocaust, he pressed Britain to admit 100,000 Jewish survivors to Palestine."
+        },
+        {
+          "start": 17.03,
+          "end": 29.15,
+          "text": "He backed United Nations Resolution 181 to partition the land in 1947, and became the first world leader to recognise Israel eleven minutes after independence in May 1948."
+        },
+        {
+          "start": 29.82,
+          "end": 47.57,
+          "text": "Across the region, his actions carried deeply contrasting consequences: Zionist leaders gained vital superpower legitimacy after years of persecution, whereas Palestinian Arabs and neighbouring states viewed American backing as overriding the majority population’s right to self-determination."
+        },
+        {
+          "start": 48.03,
+          "end": 56.72,
+          "text": "Do not confuse Truman, who backed Israel’s creation in 1948, with Jimmy Carter, who brokered the 1978 Camp David Accords."
+        }
+      ]
+    },
+    {
+      "num": 2,
+      "slug": "david_ben_gurion",
+      "name": "David Ben-Gurion",
+      "role": "Israel’s First Prime Minister",
+      "dates": "PM 1948–63",
+      "ktNum": 1,
+      "image": "/images/cme_bengurion_declaration_1948.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/cme_new/david_ben_gurion.mp3",
+      "durationSec": 57.96,
+      "facts": [
+        "Declared Israel independent (14 May 1948)",
+        "Merged militias into one IDF",
+        "Passed 1950 Law of Return"
+      ],
+      "dontMixUp": "Do not mix up Ben-Gurion, the Labour Zionist who founded Israel in 1948, with Menachem Begin, the former Irgun leader who became Likud Prime Minister in 1977.",
+      "timings": [
+        {
+          "start": 0.29,
+          "end": 8.21,
+          "text": "David Ben-Gurion served as Israel’s first Prime Minister across most of the period from 1948 to 1963."
+        },
+        {
+          "start": 8.52,
+          "end": 15.21,
+          "text": "On 14 May 1948, he declared the establishment of the State of Israel in Tel Aviv."
+        },
+        {
+          "start": 15.6,
+          "end": 30.89,
+          "text": "During the ensuing war, he merged rival Jewish militias into one disciplined national army, the Israel Defence Forces, and later championed the 1950 Law of Return granting citizenship to Jewish immigrants worldwide."
+        },
+        {
+          "start": 31.38,
+          "end": 38.47,
+          "text": "For Jewish refugees seeking safety after the Holocaust, his leadership built a secure democratic state."
+        },
+        {
+          "start": 39.35,
+          "end": 48.09,
+          "text": "For Palestinians, however, the same 1948 war is remembered as the Nakba, displacing over 700,000 people from their homes."
+        },
+        {
+          "start": 48.55,
+          "end": 57.7,
+          "text": "Do not mix up Ben-Gurion, the Labour Zionist founder of 1948, with Menachem Begin, the rival Likud Prime Minister of 1977."
+        }
+      ]
+    },
+    {
+      "num": 3,
+      "slug": "king_abdullah_i",
+      "name": "King Abdullah I",
+      "role": "King of Jordan",
+      "dates": "1946–51",
+      "ktNum": 1,
+      "image": "/images/cme_king_abdullah_i_beaton_1942.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/cme_new/king_abdullah_i.mp3",
+      "durationSec": 58.36,
+      "facts": [
+        "Arab Legion took Old City (1948)",
+        "Annexed West Bank (April 1950)",
+        "Assassinated in Jerusalem (July 1951)"
+      ],
+      "dontMixUp": "Do not confuse King Abdullah I, assassinated in Jerusalem in 1951, with his grandson King Hussein, who lost the West Bank in 1967 and signed peace in 1994.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 6.46,
+          "text": "King Abdullah the First ruled Transjordan, then Jordan, from 1946 until 1951."
+        },
+        {
+          "start": 6.81,
+          "end": 20.97,
+          "text": "During the 1948 war, his British-trained Arab Legion was the strongest Arab fighting force, capturing East Jerusalem and the Old City while preserving sacred Muslim, Christian, and Jewish sites under Jordanian control."
+        },
+        {
+          "start": 21.48,
+          "end": 28.9,
+          "text": "In April 1950, Abdullah formally annexed the West Bank, granting Jordanian citizenship to Palestinian residents."
+        },
+        {
+          "start": 29.27,
+          "end": 35.55,
+          "text": "To some observers he safeguarded territory and sought quiet talks with Israel to secure stability."
+        },
+        {
+          "start": 35.92,
+          "end": 49.93,
+          "text": "To Arab nationalists and many Palestinians, however, annexation undermined an independent Palestinian state and stirred bitter resentment, culminating in his assassination outside the Al-Aqsa Mosque in July 1951."
+        },
+        {
+          "start": 50.4,
+          "end": 58.08,
+          "text": "Do not confuse King Abdullah the First with his grandson King Hussein, who ruled through 1967 and 1994."
+        }
+      ]
+    },
+    {
+      "num": 4,
+      "slug": "gamal_abdel_nasser",
+      "name": "Gamal Abdel Nasser",
+      "role": "President of Egypt",
+      "dates": "Pres. 1954–70",
+      "ktNum": 1,
+      "image": "/images/cme_new/kt1/cme_l3_iconic_nasser_cairo_1956.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/cme_new/gamal_abdel_nasser.mp3",
+      "durationSec": 54.76,
+      "facts": [
+        "Nationalised Suez Canal (July 1956)",
+        "Led UAR union with Syria (1958–61)",
+        "Closed Straits of Tiran (May 1967)"
+      ],
+      "dontMixUp": "Do not mix up Nasser, who nationalised Suez and defied Israel until 1970, with Anwar Sadat, his successor who later flew to Jerusalem and signed the 1979 peace treaty.",
+      "timings": [
+        {
+          "start": 0.35,
+          "end": 9.08,
+          "text": "Gamal Abdel Nasser, President of Egypt from 1954 to 1970, transformed regional politics through Arab nationalism."
+        },
+        {
+          "start": 9.44,
+          "end": 19.23,
+          "text": "In July 1956, he nationalised the Suez Canal to fund the Aswan Dam, surviving invasion by Britain, France, and Israel as a political victor."
+        },
+        {
+          "start": 19.58,
+          "end": 33.08,
+          "text": "He led the short-lived United Arab Republic union with Syria between 1958 and 1961, and in May 1967 closed the Straits of Tiran to Israeli shipping, triggering the catastrophic Six-Day War."
+        },
+        {
+          "start": 33.52,
+          "end": 40.06,
+          "text": "To millions of Arabs, Nasser restored pride against colonial interference and championed Palestinian rights."
+        },
+        {
+          "start": 40.48,
+          "end": 48.23,
+          "text": "To Israeli leaders, his Soviet arms deals, rhetoric, and blockade looked like an existential threat demanding pre-emptive defence."
+        },
+        {
+          "start": 48.75,
+          "end": 54.5,
+          "text": "Do not mix up Nasser with his successor Anwar Sadat, who later signed the 1979 peace treaty."
+        }
+      ]
+    },
+    {
+      "num": 5,
+      "slug": "levi_eshkol",
+      "name": "Levi Eshkol",
+      "role": "Prime Minister of Israel",
+      "dates": "PM 1963–69",
+      "ktNum": 2,
+      "image": "/images/cme_plate_levi_eshkol_pm.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/cme_new/levi_eshkol.mp3",
+      "durationSec": 58.43,
+      "facts": [
+        "Opened National Water Carrier (1964)",
+        "Formed unity cabinet before June 1967",
+        "Oversaw Six-Day War victory"
+      ],
+      "dontMixUp": "Do not confuse Levi Eshkol, Israel’s Prime Minister during the June 1967 Six-Day War, with Golda Meir, who succeeded him in 1969 and led during the 1973 Yom Kippur War.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 9.85,
+          "text": "Levi Eshkol served as Prime Minister of Israel from 1963 until his death in 1969, steering the country through a pivotal turning point."
+        },
+        {
+          "start": 10.41,
+          "end": 19.68,
+          "text": "In 1964, he opened the National Water Carrier, diverting Jordan River water southward to sustain arid farms and growing cities."
+        },
+        {
+          "start": 20.35,
+          "end": 35.68,
+          "text": "As crisis escalated in May 1967, he broadened his coalition into a national unity cabinet and oversaw Israel’s sweeping Six-Day War victory across Sinai, Gaza, the West Bank, East Jerusalem, and the Golan Heights."
+        },
+        {
+          "start": 36.3,
+          "end": 50.34,
+          "text": "For Israelis, victory ended immediate encirclement and deepened security expectations; for Arabs and Palestinians, water diversion fuelled border clashes and occupation brought over a million Palestinians under military rule."
+        },
+        {
+          "start": 51.04,
+          "end": 58.03,
+          "text": "Do not confuse Eshkol, the 1967 Prime Minister, with Golda Meir, who led during 1973."
+        }
+      ]
+    },
+    {
+      "num": 6,
+      "slug": "hafez_al_assad",
+      "name": "Hafez al-Assad",
+      "role": "President of Syria",
+      "dates": "Pres. 1971–00",
+      "ktNum": 2,
+      "image": null,
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/cme_new/hafez_al_assad.mp3",
+      "durationSec": 57.2,
+      "facts": [
+        "Seized power in Syria (Nov 1970)",
+        "Co-launched 1973 Yom Kippur Golan attack",
+        "Opposed Camp David; key force in Lebanon"
+      ],
+      "dontMixUp": "Do not mix up Syria’s Hafez al-Assad, who rejected bilateral peace with Israel, with Egypt’s Anwar Sadat, who broke ranks to negotiate Camp David after 1973.",
+      "timings": [
+        {
+          "start": 0.29,
+          "end": 10.21,
+          "text": "Hafez al-Assad dominated Syria after seizing power in November 1970 and formally becoming president from 1971 until 2000."
+        },
+        {
+          "start": 10.67,
+          "end": 22.84,
+          "text": "Determined to recover the Golan Heights lost in 1967, he partnered with Egypt to co-launch the October 1973 Yom Kippur War, catching Israel off guard across the northern front."
+        },
+        {
+          "start": 23.35,
+          "end": 36.3,
+          "text": "Though Syrian troops were pushed back, Assad later opposed Camp David fiercely and became a decisive power broker inside Lebanon’s civil war, balancing rival factions to protect Syrian security interests."
+        },
+        {
+          "start": 36.58,
+          "end": 50.33,
+          "text": "From Damascus’s perspective, refusing separate treaties defended Arab solidarity and Syrian sovereignty; from Israeli and Western perspectives, his rigid stance and alliances hardened northern border tensions for decades."
+        },
+        {
+          "start": 50.79,
+          "end": 56.9,
+          "text": "Do not mix up Assad, who rejected Camp David, with Egypt’s Anwar Sadat, who embraced diplomacy."
+        }
+      ]
+    },
+    {
+      "num": 7,
+      "slug": "moshe_dayan",
+      "name": "Moshe Dayan",
+      "role": "IDF Chief & Defence Minister",
+      "dates": "1915–81",
+      "ktNum": 2,
+      "image": "/units/cme_new/assets/dayan_rabin_lions_gate_1967.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/cme_new/moshe_dayan.mp3",
+      "durationSec": 63.3,
+      "facts": [
+        "Led Sinai campaign in 1956",
+        "Defence Minister in June 1967 War",
+        "Helped negotiate Camp David (1978)"
+      ],
+      "dontMixUp": "Do not confuse Moshe Dayan, the eye-patched Defence Minister of 1967 and 1973, with Yitzhak Rabin, who served as IDF Chief of Staff in 1967 and Prime Minister at Oslo.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 10.52,
+          "text": "Moshe Dayan, living from 1915 to 1981, became Israel’s most recognisable military strategist and later a pragmatic diplomat."
+        },
+        {
+          "start": 11.02,
+          "end": 28.84,
+          "text": "He led the rapid Sinai campaign during the 1956 Suez Crisis, returned as Defence Minister just before the June 1967 Six-Day War, and later crossed political lines to help Menachem Begin negotiate the 1978 Camp David Accords with Egypt."
+        },
+        {
+          "start": 29.42,
+          "end": 36.12,
+          "text": "Dayan’s career reveals how battlefield triumphs and limits reshaped attitudes across the Middle East."
+        },
+        {
+          "start": 36.82,
+          "end": 53.43,
+          "text": "While Israelis initially praised him as a symbol of resilience, intelligence failures in 1973 damaged his aura, and Palestinians experienced his ‘open bridges’ occupation policy as firm military control despite limited local administration."
+        },
+        {
+          "start": 54.05,
+          "end": 63.02,
+          "text": "Do not confuse Defence Minister Moshe Dayan with Yitzhak Rabin, Israel’s Chief of Staff in 1967 and Prime Minister at Oslo."
+        }
+      ]
+    },
+    {
+      "num": 8,
+      "slug": "king_hussein",
+      "name": "King Hussein",
+      "role": "King of Jordan",
+      "dates": "1952–99",
+      "ktNum": 2,
+      "image": "/images/cme_nixon_hussein_dec1970_nara.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/cme_new/king_hussein.mp3",
+      "durationSec": 59.46,
+      "facts": [
+        "Lost West Bank in June 1967",
+        "Expelled PLO in Black Sept (1970)",
+        "Signed 1994 Israel–Jordan treaty"
+      ],
+      "dontMixUp": "Do not mix up King Hussein, who survived Black September and signed Jordan’s 1994 treaty, with his grandfather King Abdullah I, assassinated in 1951.",
+      "timings": [
+        {
+          "start": 0.42,
+          "end": 8.32,
+          "text": "King Hussein ruled Jordan from 1952 to 1999, navigating immense regional pressures to preserve his kingdom."
+        },
+        {
+          "start": 8.69,
+          "end": 19.4,
+          "text": "Entering the June 1967 war alongside Egypt cost him the West Bank and East Jerusalem, sending fresh waves of Palestinian refugees across the Jordan River."
+        },
+        {
+          "start": 19.93,
+          "end": 31.19,
+          "text": "When armed Palestinian factions challenged royal authority inside Jordan, Hussein violently expelled the Palestine Liberation Organisation during Black September in 1970."
+        },
+        {
+          "start": 31.69,
+          "end": 37.56,
+          "text": "Decades later, following Oslo, he signed the 1994 Israel–Jordan peace treaty."
+        },
+        {
+          "start": 38.05,
+          "end": 54.05,
+          "text": "Historians weigh his pragmatic survival sharply differently: supporters credit him with keeping Jordan stable and securing peace, while critics remember Black September’s heavy civilian toll and divisions between Palestinian refugees and the Jordanian crown."
+        },
+        {
+          "start": 54.58,
+          "end": 58.89,
+          "text": "Do not mix up King Hussein with his grandfather King Abdullah the First."
+        }
+      ]
+    },
+    {
+      "num": 9,
+      "slug": "golda_meir",
+      "name": "Golda Meir",
+      "role": "Prime Minister of Israel",
+      "dates": "PM 1969–74",
+      "ktNum": 2,
+      "image": "/images/cme_golda_meir_knesset_oct_1972.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/cme_new/golda_meir.mp3",
+      "durationSec": 64.87,
+      "facts": [
+        "Rejected Sadat’s 1971 peace feeler",
+        "Ordered reprisals after Munich (1972)",
+        "Resigned after 1973 Agranat fallout"
+      ],
+      "dontMixUp": "Do not confuse Golda Meir, Prime Minister during the 1973 Yom Kippur shock, with Levi Eshkol, who presided over the sweeping 1967 victory.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 10.49,
+          "text": "Golda Meir served as Prime Minister of Israel from 1969 to 1974, embodying both fierce resolve and costly miscalculation."
+        },
+        {
+          "start": 10.99,
+          "end": 19.76,
+          "text": "Convinced Israel’s 1967 borders ensured safety, she rejected Anwar Sadat’s 1971 interim peace feeler."
+        },
+        {
+          "start": 20.3,
+          "end": 31.34,
+          "text": "After Palestinian militants murdered eleven Israeli athletes at the 1972 Munich Olympics, she authorised covert global reprisals targeting Black September organisers."
+        },
+        {
+          "start": 32.03,
+          "end": 42.8,
+          "text": "Yet when Egypt and Syria attacked in October 1973, Israel was caught unprepared, and she resigned following the public fallout of the Agranat Commission report."
+        },
+        {
+          "start": 43.38,
+          "end": 55.93,
+          "text": "Supporters admired her determination to defend a vulnerable state under relentless pressure; critics argued dismissing Arab diplomacy and Palestinian national identity deepened the cycle of conflict."
+        },
+        {
+          "start": 56.61,
+          "end": 64.35,
+          "text": "Do not confuse Golda Meir, who led during 1973, with Levi Eshkol, who led in June 1967."
+        }
+      ]
+    },
+    {
+      "num": 10,
+      "slug": "edward_said",
+      "name": "Edward Said",
+      "role": "Palestinian Scholar & Critic",
+      "dates": "1935–2003",
+      "ktNum": 3,
+      "image": "/images/cme_edward_said_2002.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/cme_new/edward_said.mp3",
+      "durationSec": 65.15,
+      "facts": [
+        "Prominent independent Palestinian voice",
+        "Criticised Oslo I & II interim terms",
+        "Warned deferred issues blocked peace"
+      ],
+      "dontMixUp": "Do not mix up Edward Said, the independent scholar who criticised Oslo’s terms, with Yasser Arafat, the PLO Chairman who signed the accords.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 13.45,
+          "text": "Edward Said, living from 1935 to 2003, stood as a prominent independent Palestinian scholar and literary critic who shaped international debate beyond armed politics."
+        },
+        {
+          "start": 14.1,
+          "end": 25.31,
+          "text": "While initially backing mutual recognition, he fiercely criticised both the Oslo One and Oslo Two interim accords, arguing they left core questions unresolved."
+        },
+        {
+          "start": 25.8,
+          "end": 38.11,
+          "text": "Specifically, Said warned that deferring borders, Jerusalem, Israeli settlements, and Palestinian refugees entrenched inequality rather than delivering genuine independence."
+        },
+        {
+          "start": 38.57,
+          "end": 57.02,
+          "text": "His critique matters deeply for balanced evaluation: while Oslo’s architects celebrated a historic step toward coexistence, Said voiced widespread Palestinian disappointment that interim self-rule fell short of sovereignty, foreshadowing the fragile collapse of the peace process."
+        },
+        {
+          "start": 57.54,
+          "end": 64.89,
+          "text": "Do not mix up scholar Edward Said, who opposed Oslo’s flaws, with Yasser Arafat, who signed the agreements."
+        }
+      ]
+    },
+    {
+      "num": 11,
+      "slug": "anwar_sadat",
+      "name": "Anwar Sadat",
+      "role": "President of Egypt",
+      "dates": "Pres. 1970–81",
+      "ktNum": 3,
+      "image": "/units/cme_new/assets/anwar_sadat.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/cme_new/anwar_sadat.mp3",
+      "durationSec": 63,
+      "facts": [
+        "Expelled 15,000 Soviets (July 1972)",
+        "Launched 1973 war; flew to Jerusalem (77)",
+        "Signed 1979 treaty; killed Oct 1981"
+      ],
+      "dontMixUp": "Do not confuse Anwar Sadat, who broke deadlock to sign peace in 1979, with Gamal Abdel Nasser, who nationalised Suez and refused direct talks with Israel.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 8.24,
+          "text": "Anwar Sadat, President of Egypt from 1970 to 1981, overturned decades of Arab–Israeli deadlock."
+        },
+        {
+          "start": 8.84,
+          "end": 16.07,
+          "text": "In July 1972, he expelled 15,000 Soviet advisers, signalling readiness to deal with Washington."
+        },
+        {
+          "start": 16.61,
+          "end": 31.09,
+          "text": "He then co-launched the October 1973 Yom Kippur War to restore Egyptian pride and force diplomacy, before stunning the world by flying to Jerusalem in November 1977 to address Israel’s parliament."
+        },
+        {
+          "start": 31.57,
+          "end": 38.88,
+          "text": "That bold gamble produced the 1979 Egypt–Israel peace treaty, returning the Sinai Peninsula."
+        },
+        {
+          "start": 39.41,
+          "end": 56.67,
+          "text": "Yet the treaty carried sharply split consequences: Egypt secured peace and American aid, while many Arab states and Palestinians accused Sadat of abandoning wider regional justice, leading Islamist militants to assassinate him in October 1981."
+        },
+        {
+          "start": 57.2,
+          "end": 62.73,
+          "text": "Do not confuse peace-maker Anwar Sadat with his predecessor Gamal Abdel Nasser."
+        }
+      ]
+    },
+    {
+      "num": 12,
+      "slug": "henry_kissinger",
+      "name": "Henry Kissinger",
+      "role": "US Secretary of State",
+      "dates": "1973–77",
+      "ktNum": 3,
+      "image": "/units/cme_new/assets/henry_kissinger.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/cme_new/henry_kissinger.mp3",
+      "durationSec": 60.71,
+      "facts": [
+        "Ran 1973 US arms airlift to Israel",
+        "Led Sinai I & II shuttle diplomacy",
+        "Drew Egypt away from Soviet influence"
+      ],
+      "dontMixUp": "Do not mix up Henry Kissinger, architect of step-by-step shuttle diplomacy after 1973, with Jimmy Carter, the President who personally mediated the 1978 Camp David treaty.",
+      "timings": [
+        {
+          "start": 0.2,
+          "end": 10.71,
+          "text": "Henry Kissinger served as United States Secretary of State between 1973 and 1977, reshaping Cold War diplomacy across the Middle East."
+        },
+        {
+          "start": 10.98,
+          "end": 22.49,
+          "text": "During the October 1973 war, he coordinated the massive American arms airlift sustaining Israel, preventing defeat while ensuring Arab oil pressure did not dictate terms."
+        },
+        {
+          "start": 22.88,
+          "end": 34.68,
+          "text": "Immediately afterwards, he pioneered step-by-step shuttle diplomacy, flying between Cairo, Jerusalem, and Damascus to broker the Sinai One and Sinai Two disengagement agreements."
+        },
+        {
+          "start": 35.1,
+          "end": 42.82,
+          "text": "Strategically, Kissinger achieved a major American breakthrough by drawing Egypt away from Soviet influence towards Washington."
+        },
+        {
+          "start": 43.19,
+          "end": 53.65,
+          "text": "Yet critics note that step-by-step deals bypassed Palestinian representatives altogether, leaving core disputes untouched while deepening superpower rivalry over the region."
+        },
+        {
+          "start": 54.03,
+          "end": 60.44,
+          "text": "Do not mix up Kissinger’s shuttle disengagements with Jimmy Carter’s full 1978 Camp David summit."
+        }
+      ]
+    },
+    {
+      "num": 13,
+      "slug": "menachem_begin",
+      "name": "Menachem Begin",
+      "role": "Irgun Leader & Likud PM",
+      "dates": "PM 1977–83",
+      "ktNum": 3,
+      "image": "/units/cme_new/assets/menachem_begin.jpeg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/cme_new/menachem_begin.mp3",
+      "durationSec": 60.32,
+      "facts": [
+        "Irgun commander in 1946 bombing",
+        "Signed Camp David (78) & returned Sinai",
+        "Ordered 1982 Lebanon invasion"
+      ],
+      "dontMixUp": "Do not confuse Menachem Begin, the Likud Prime Minister who traded Sinai for peace in 1978–79, with Yitzhak Rabin, the Labour leader who later signed Oslo.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 11.33,
+          "text": "Menachem Begin moved from underground fighter to Prime Minister of Israel from 1977 to 1983, illustrating the paradoxes of Middle East leadership."
+        },
+        {
+          "start": 12.04,
+          "end": 18.95,
+          "text": "Earlier, he commanded the Irgun militia during the 1946 King David Hotel bombing against British rule."
+        },
+        {
+          "start": 19.82,
+          "end": 32.77,
+          "text": "Elected in 1977 as Likud’s first Prime Minister, he shocked critics by signing the 1978 Camp David Accords and returning the entire Sinai Peninsula to Egypt for lasting peace."
+        },
+        {
+          "start": 33.48,
+          "end": 44.5,
+          "text": "Yet simultaneously, Begin expanded Israeli settlements in the West Bank and ordered the destructive 1982 invasion of Lebanon to crush the Palestine Liberation Organisation."
+        },
+        {
+          "start": 45.44,
+          "end": 55.06,
+          "text": "Supporters hail his courage in achieving peace with Egypt; Palestinians and international critics condemn the civilian suffering of Lebanon and settlement growth."
+        },
+        {
+          "start": 55.84,
+          "end": 60.06,
+          "text": "Do not confuse Likud’s Begin with Labour’s Yitzhak Rabin."
+        }
+      ]
+    },
+    {
+      "num": 14,
+      "slug": "jimmy_carter",
+      "name": "Jimmy Carter",
+      "role": "President of the USA",
+      "dates": "Pres. 1977–81",
+      "ktNum": 3,
+      "image": "/units/cme_new/assets/carter_congress_camp_david_1978.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/cme_new/jimmy_carter.mp3",
+      "durationSec": 59.05,
+      "facts": [
+        "Hosted 13 days at Camp David (1978)",
+        "Mediated between Sadat & Begin",
+        "Oversaw 1979 Treaty of Washington"
+      ],
+      "dontMixUp": "Do not mix up Jimmy Carter, mediator of the 1978 Camp David Accords, with Harry S. Truman, who recognised Israel thirty years earlier in 1948.",
+      "timings": [
+        {
+          "start": 0.33,
+          "end": 11.63,
+          "text": "Jimmy Carter, President of the United States from 1977 to 1981, achieved the defining diplomatic breakthrough of the Arab–Israeli conflict’s first fifty years."
+        },
+        {
+          "start": 12.15,
+          "end": 26.04,
+          "text": "In September 1978, he hosted thirteen tense days of secret negotiations at Camp David, personally mediating between Egypt’s Anwar Sadat and Israel’s Menachem Begin when talks nearly collapsed."
+        },
+        {
+          "start": 26.55,
+          "end": 35.58,
+          "text": "That persistence yielded the historic March 1979 Treaty of Washington, ending thirty years of formal war between the two regional powers."
+        },
+        {
+          "start": 36.24,
+          "end": 52.27,
+          "text": "Yet judged across all communities, Camp David remained incomplete: Israel and Egypt gained vital security and peace, whereas promised autonomy talks for Palestinians in the West Bank and Gaza quickly stalled, leaving deeper national grievances unresolved."
+        },
+        {
+          "start": 52.82,
+          "end": 58.76,
+          "text": "Do not mix up Carter’s 1978 mediation with Truman’s 1948 recognition of Israel."
+        }
+      ]
+    },
+    {
+      "num": 15,
+      "slug": "yasser_arafat",
+      "name": "Yasser Arafat",
+      "role": "Fatah & PLO Chairman",
+      "dates": "Chair 1969–04",
+      "ktNum": 3,
+      "image": "/images/cme_oslo_handshake_1993.jpg",
+      "voiceKey": "male_historian",
+      "voiceLabel": "British Male Historian",
+      "audioUrl": "/audio/whos_who/cme_new/yasser_arafat.mp3",
+      "durationSec": 61.97,
+      "facts": [
+        "UN “olive branch” speech (Nov 1974)",
+        "Accepted Res. 242 & renounced terror (88)",
+        "Signed Oslo I (93) & led PNA"
+      ],
+      "dontMixUp": "Do not confuse Yasser Arafat, the PLO leader who negotiated Oslo, with Edward Said, the independent Palestinian intellectual who sharply criticised its terms.",
+      "timings": [
+        {
+          "start": 0.08,
+          "end": 13.78,
+          "text": "Yasser Arafat led Fatah and chaired the Palestine Liberation Organisation from 1969 to 2004, personifying the Palestinian national struggle across diplomacy and conflict."
+        },
+        {
+          "start": 14.36,
+          "end": 26.62,
+          "text": "Addressing the United Nations in November 1974, he famously offered both an olive branch and a freedom fighter’s gun, demanding global recognition for stateless Palestinians."
+        },
+        {
+          "start": 27.19,
+          "end": 43.71,
+          "text": "Following the First Intifada, Arafat accepted United Nations Resolution 242 and renounced terrorism in 1988, opening talks that led to the 1993 Oslo One handshake and leadership of the new Palestinian National Authority."
+        },
+        {
+          "start": 44.29,
+          "end": 56.55,
+          "text": "Many Palestinians revered him for keeping their identity alive on the world stage, while Israelis deeply distrusted his militant past and critics within both camps questioned Oslo’s results."
+        },
+        {
+          "start": 57.01,
+          "end": 61.7,
+          "text": "Do not confuse negotiator Arafat with Oslo critic Edward Said."
+        }
+      ]
+    },
+    {
+      "num": 16,
+      "slug": "yitzhak_rabin",
+      "name": "Yitzhak Rabin",
+      "role": "IDF Chief & Prime Minister",
+      "dates": "PM 74–77, 92–95",
+      "ktNum": 3,
+      "image": "/units/cme_new/assets/cme_rabin_oslo2_sep1995_hadani.jpg",
+      "voiceKey": "female_historian",
+      "voiceLabel": "British Female Historian",
+      "audioUrl": "/audio/whos_who/cme_new/yitzhak_rabin.mp3",
+      "durationSec": 59.22,
+      "facts": [
+        "IDF Chief in Six-Day War (1967)",
+        "Used “Iron Fist” in First Intifada",
+        "Signed Oslo I & II; shot 4 Nov 1995"
+      ],
+      "dontMixUp": "Do not mix up Yitzhak Rabin, the soldier turned Oslo peace-maker assassinated in 1995, with Moshe Dayan, his Defence Minister rival in 1967.",
+      "timings": [
+        {
+          "start": 0.24,
+          "end": 12.56,
+          "text": "Yitzhak Rabin served as Israel Defence Forces Chief in 1967 and twice as Prime Minister, from 1974 to 1977 and 1992 to 1995."
+        },
+        {
+          "start": 12.94,
+          "end": 21.73,
+          "text": "Having commanded victory in the Six-Day War, he later used an ‘Iron Fist’ policy as Defence Minister to suppress the First Intifada."
+        },
+        {
+          "start": 22.04,
+          "end": 41.25,
+          "text": "Yet concluding force alone could not bring lasting security, Rabin gambled on diplomacy, signing both Oslo One in 1993 and Oslo Two in 1995 with Yasser Arafat before an Israeli extremist shot him dead on 4 November 1995."
+        },
+        {
+          "start": 41.73,
+          "end": 54.21,
+          "text": "To supporters, Rabin showed remarkable courage trading land for peace; to Israeli hardliners, concessions risked security, while Palestinians remained frustrated as settlements expanded."
+        },
+        {
+          "start": 54.63,
+          "end": 58.93,
+          "text": "Do not mix up Rabin with his 1967 rival Moshe Dayan."
+        }
+      ]
+    }
+  ]
+}
