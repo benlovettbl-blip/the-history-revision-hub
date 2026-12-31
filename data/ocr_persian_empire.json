@@ -2878,13 +2878,13 @@
           "q": "Which governor of Gutium led Cyrus’ vanguard troops into Babylon without a street battle in October 539 BC?",
           "options": [
             "Harpagus of Media",
-            "Ugbaru (Gobryas)",
+            "Ugbaru, or Gobryas",
             "Treasurer Pactyes",
             "Prince Belshazzar"
           ],
           "correct": 1,
-          "answer": "Ugbaru (Gobryas)",
-          "a": "Ugbaru (Gobryas)",
+          "answer": "Ugbaru, or Gobryas",
+          "a": "Ugbaru, or Gobryas",
           "explanation": "Ugbaru entered Babylon with Cyrus’ vanguard and arrested Nabonidus before Cyrus’ ceremonial arrival."
         },
         {
@@ -4191,14 +4191,14 @@
           "question": "In which Persian homeland region did Cyrus build his royal ceremonial capital of Pasargadae?",
           "q": "In which Persian homeland region did Cyrus build his royal ceremonial capital of Pasargadae?",
           "options": [
-            "Persis (southern Iran)",
+            "The southern region of Persis",
             "The fertile valley of Babylonia",
             "The coastal plains of Phoenicia",
             "The highland kingdom of Media"
           ],
           "correct": 0,
-          "answer": "Persis (southern Iran)",
-          "a": "Persis (southern Iran)",
+          "answer": "The southern region of Persis",
+          "a": "The southern region of Persis",
           "explanation": "Pasargadae was built on the Murghab plain in Persis, Cyrus’ highland homeland."
         },
         {
@@ -4236,10 +4236,10 @@
           "question": "What Old Iranian word at Pasargadae gave Greek and English the word \"paradise\"?",
           "q": "What Old Iranian word at Pasargadae gave Greek and English the word \"paradise\"?",
           "options": [
-            "Satrap",
+            "Kshathrapa",
             "Pairidaeza",
-            "Polis",
-            "Daric"
+            "Apadana",
+            "Ahuramazda"
           ],
           "correct": 1,
           "answer": "Pairidaeza",
@@ -4491,9 +4491,9 @@
           "q": "Which physical monument in southern Iran proves that Cyrus’ body was ultimately brought home for royal burial?",
           "options": [
             "The Tomb of Cyrus at Pasargadae",
-            "The Bisitun cliff relief",
-            "The Ishtar Gate",
-            "The Treasury of Delphi"
+            "The Bisitun rock relief of Darius",
+            "The blue Ishtar Gate of Babylon",
+            "The Athenian Treasury at Delphi"
           ],
           "correct": 0,
           "answer": "The Tomb of Cyrus at Pasargadae",
@@ -5575,10 +5575,10 @@
           "question": "Who succeeded Amasis II and commanded Egypt against Cambyses at Pelusium?",
           "q": "Who succeeded Amasis II and commanded Egypt against Cambyses at Pelusium?",
           "options": [
-            "Nabonidus",
+            "King Nabonidus",
             "Psammetichus III",
             "Udjahorresnet",
-            "Croesus"
+            "Croesus of Lydia"
           ],
           "correct": 1,
           "answer": "Psammetichus III",
@@ -5670,14 +5670,14 @@
           "question": "Which Levantine maritime cities formed the backbone of Cambyses’ new Mediterranean war-fleet?",
           "q": "Which Levantine maritime cities formed the backbone of Cambyses’ new Mediterranean war-fleet?",
           "options": [
-            "The Phoenician cities (such as Sidon and Tyre)",
+            "The Phoenician maritime cities including Sidon and Tyre",
             "The Ionian and Dorian Greek fleets of mainland Peloponnese",
             "Carthaginian warships hired from the western Mediterranean coast",
             "Egyptian triremes captured earlier by Cyrus along the Syrian shore"
           ],
           "correct": 0,
-          "answer": "The Phoenician cities (such as Sidon and Tyre)",
-          "a": "The Phoenician cities (such as Sidon and Tyre)",
+          "answer": "The Phoenician maritime cities including Sidon and Tyre",
+          "a": "The Phoenician maritime cities including Sidon and Tyre",
           "explanation": "Phoenicia’s seafaring cities submitted voluntarily and provided Persia’s premier war-fleet."
         },
         {
@@ -5839,14 +5839,14 @@
           "question": "In Passage A (Herodotus 3.4 & 3.9), what quality of Cambyses’ leadership stands out before he entered Egypt?",
           "q": "In Passage A (Herodotus 3.4 & 3.9), what quality of Cambyses’ leadership stands out before he entered Egypt?",
           "options": [
-            "Four patient years of preparation (530–526 BC) to finish his father’s map",
+            "Four patient years of preparation from 530 to 526 BC to finish his father’s map",
             "Immediate reckless haste in 529 BC without securing naval or Arab support",
             "Blindly trusting Delphic prophecies in 527 BC rather than local scout reports",
             "Refusing all Phoenician and Cypriot fleets during his 528 BC Sinai advance"
           ],
           "correct": 0,
-          "answer": "Four patient years of preparation (530–526 BC) to finish his father’s map",
-          "a": "Four patient years of preparation (530–526 BC) to finish his father’s map",
+          "answer": "Four patient years of preparation from 530 to 526 BC to finish his father’s map",
+          "a": "Four patient years of preparation from 530 to 526 BC to finish his father’s map",
           "explanation": "Cambyses’ methodical 526–525 BC preparations contrast sharply with Herodotus’ later tales of madness."
         }
       ],
@@ -7002,14 +7002,14 @@
           "question": "Which Egyptian creator-god of Memphis was the Apis bull believed to embody on earth?",
           "q": "Which Egyptian creator-god of Memphis was the Apis bull believed to embody on earth?",
           "options": [
-            "Ptah (linked also with Osiris)",
+            "Ptah, also linked with Osiris",
             "Amun-Ra of Thebes and Karnak",
             "Neith, war-goddess of Sais",
             "Anubis, guardian of tombs"
           ],
           "correct": 0,
-          "answer": "Ptah (linked also with Osiris)",
-          "a": "Ptah (linked also with Osiris)",
+          "answer": "Ptah, also linked with Osiris",
+          "a": "Ptah, also linked with Osiris",
           "explanation": "At Memphis, the living Apis bull was revered as the earthly manifestation of Ptah."
         },
         {
@@ -7048,9 +7048,9 @@
           "q": "Towards which Western Desert sanctuary did Herodotus claim Cambyses sent 50,000 troops who vanished in a sandstorm?",
           "options": [
             "Siwa Oasis",
-            "Delphi",
-            "Tayma",
-            "Babylon"
+            "Tayma Oasis",
+            "Sais Shrine",
+            "Delos Shrine"
           ],
           "correct": 0,
           "answer": "Siwa Oasis",
@@ -7062,14 +7062,14 @@
           "question": "Which southern kingdom up the Nile did Cambyses march against before supply shortages forced his main column back?",
           "q": "Which southern kingdom up the Nile did Cambyses march against before supply shortages forced his main column back?",
           "options": [
-            "Kush (Ethiopia / Nubia)",
+            "The kingdom of Kush in Nubia",
             "The island kingdom of Cyprus",
             "The Ionian coast of Asia Minor",
             "The Libyan cities of Cyrene"
           ],
           "correct": 0,
-          "answer": "Kush (Ethiopia / Nubia)",
-          "a": "Kush (Ethiopia / Nubia)",
+          "answer": "The kingdom of Kush in Nubia",
+          "a": "The kingdom of Kush in Nubia",
           "explanation": "Logistical overstretch halted the deep march into Kush, though Persia held northern Nubia near Elephantine."
         },
         {
@@ -8566,14 +8566,14 @@
           "question": "Where did Darius carve his monumental trilingual relief and inscription justifying the 522 BC coup?",
           "q": "Where did Darius carve his monumental trilingual relief and inscription justifying the 522 BC coup?",
           "options": [
-            "Three hundred feet up Mount Bisitun (Behistun) beside the Babylon–Ecbatana Royal Road",
+            "Three hundred feet up the cliff of Mount Bisitun beside the Babylon–Ecbatana Royal Road",
             "Above the main limestone gateway of the Royal Palace overlooking the river at Susa in Elam",
             "Inside the subterranean granite burial vaults of the Apis Serapeum near Memphis in Egypt",
             "Beside the six-stepped white limestone tomb of Cyrus the Great on the plain of Pasargadae"
           ],
           "correct": 0,
-          "answer": "Three hundred feet up Mount Bisitun (Behistun) beside the Babylon–Ecbatana Royal Road",
-          "a": "Three hundred feet up Mount Bisitun (Behistun) beside the Babylon–Ecbatana Royal Road",
+          "answer": "Three hundred feet up the cliff of Mount Bisitun beside the Babylon–Ecbatana Royal Road",
+          "a": "Three hundred feet up the cliff of Mount Bisitun beside the Babylon–Ecbatana Royal Road",
           "explanation": "Mount Bisitun in Kermanshah towered directly over the main highway linking Mesopotamia and Media."
         },
         {
@@ -8630,14 +8630,14 @@
           "question": "What cosmic force of rebellion and falsehood did Darius accuse Gaumata and the nine rebel kings of following?",
           "q": "What cosmic force of rebellion and falsehood did Darius accuse Gaumata and the nine rebel kings of following?",
           "options": [
-            "\"The Lie\" (drauga)",
+            "The Lie, or drauga",
             "Treasonous hubris",
             "Egyptian impiety",
             "Median cowardice"
           ],
           "correct": 0,
-          "answer": "\"The Lie\" (drauga)",
-          "a": "\"The Lie\" (drauga)",
+          "answer": "The Lie, or drauga",
+          "a": "The Lie, or drauga",
           "explanation": "Darius cast political rebellion against his rule as religious rebellion (\"the Lie\") against Ahuramazda’s truth."
         },
         {
@@ -10029,14 +10029,14 @@
           "question": "In Darius’ inscriptions, what cosmic evil force stood opposed to Ahuramazda and royal Truth (arta)?",
           "q": "In Darius’ inscriptions, what cosmic evil force stood opposed to Ahuramazda and royal Truth (arta)?",
           "options": [
-            "\"The Lie\" (drauga)",
+            "The Lie, known as drauga",
             "Median priestly magic",
             "Unchecked imperial pride",
             "Foreign Athenian hubris"
           ],
           "correct": 0,
-          "answer": "\"The Lie\" (drauga)",
-          "a": "\"The Lie\" (drauga)",
+          "answer": "The Lie, known as drauga",
+          "a": "The Lie, known as drauga",
           "explanation": "Darius equated political rebellion with \"the Lie\" (drauga) against Ahuramazda’s cosmic order."
         },
         {
@@ -10093,14 +10093,14 @@
           "question": "Which province paid the single richest gold-dust tribute (360 talents) in Darius’ tax list, while Persia (Persis) itself stayed exempt?",
           "q": "Which province paid the single richest gold-dust tribute (360 talents) in Darius’ tax list, while Persia (Persis) itself stayed exempt?",
           "options": [
-            "India (Hindush)",
+            "India, or Hindush",
             "Thrace and Macedon",
             "Ionian Greek ports",
             "Libya and Cyrene"
           ],
           "correct": 0,
-          "answer": "India (Hindush)",
-          "a": "India (Hindush)",
+          "answer": "India, or Hindush",
+          "a": "India, or Hindush",
           "explanation": "Herodotus 3.94 records that the Indians paid 360 talents of gold dust—the largest single contribution."
         },
         {
@@ -10123,14 +10123,14 @@
           "question": "Roughly how quickly could mounted royal couriers ride the 1,677-mile Royal Road between Susa and Sardis using its 111 relay posts?",
           "q": "Roughly how quickly could mounted royal couriers ride the 1,677-mile Royal Road between Susa and Sardis using its 111 relay posts?",
           "options": [
-            "About seven days (compared with ninety days on foot)",
+            "About seven days, compared with ninety days on foot",
             "About thirty-five days on horseback along paved stone highways",
             "Roughly six months travelling through Babylon and Ecbatana",
             "Nearly ninety days matching the pace of an advancing army"
           ],
           "correct": 0,
-          "answer": "About seven days (compared with ninety days on foot)",
-          "a": "About seven days (compared with ninety days on foot)",
+          "answer": "About seven days, compared with ninety days on foot",
+          "a": "About seven days, compared with ninety days on foot",
           "explanation": "Fresh horses stationed at 111 staging posts shrank a three-month march into roughly a single week."
         }
       ],
@@ -12653,14 +12653,14 @@
           "question": "How was Mardonius related to King Darius I when he led the 492 BC expedition?",
           "q": "How was Mardonius related to King Darius I when he led the 492 BC expedition?",
           "options": [
-            "He was Darius’ son-in-law (married to Darius’ daughter Artozostre) and son of conspirator Gobryas",
+            "He was Darius’ son-in-law, married to his daughter Artozostre, and son of conspirator Gobryas",
             "He was Darius’ younger brother and senior cavalry commander during the 522 BC coup at Sikayauvati",
             "He was a surviving son of Cyrus the Great and brother-in-law to King Cambyses II during the Egyptian war",
             "He was a former Ionian Greek tyrant rewarded by Darius for guarding the Danube boat-bridge in 513 BC"
           ],
           "correct": 0,
-          "answer": "He was Darius’ son-in-law (married to Darius’ daughter Artozostre) and son of conspirator Gobryas",
-          "a": "He was Darius’ son-in-law (married to Darius’ daughter Artozostre) and son of conspirator Gobryas",
+          "answer": "He was Darius’ son-in-law, married to his daughter Artozostre, and son of conspirator Gobryas",
+          "a": "He was Darius’ son-in-law, married to his daughter Artozostre, and son of conspirator Gobryas",
           "explanation": "Mardonius was Gobryas’ son and newly married to Darius’ daughter Artozostre."
         },
         {
@@ -12793,14 +12793,14 @@
           "question": "Which professional Athenian long-distance runner covered ~140 miles to Sparta in two days seeking urgent reinforcements?",
           "q": "Which professional Athenian long-distance runner covered ~140 miles to Sparta in two days seeking urgent reinforcements?",
           "options": [
-            "Pheidippides (Philippides)",
+            "Pheidippides, or Philippides",
             "Athenian general Miltiades",
             "Athenian War Archon Callimachus",
             "Naval statesman Themistocles"
           ],
           "correct": 0,
-          "answer": "Pheidippides (Philippides)",
-          "a": "Pheidippides (Philippides)",
+          "answer": "Pheidippides, or Philippides",
+          "a": "Pheidippides, or Philippides",
           "explanation": "Herodotus 6.105–106 records Philippides/Pheidippides running from Athens to Sparta in two days."
         },
         {
@@ -14221,14 +14221,14 @@
           "question": "What are the \"daivas\" condemned in Xerxes’ Persepolis Daiva Inscription (XPh)?",
           "q": "What are the \"daivas\" condemned in Xerxes’ Persepolis Daiva Inscription (XPh)?",
           "options": [
-            "False gods (daivas) whose rebel shrines Xerxes sternly celebrated smashing",
+            "False gods whose rebellious shrines Xerxes sternly celebrated smashing",
             "Rebel Greek city-states whose tribute Xerxes demanded across the Aegean",
             "Royal silver ingots minted at Persepolis to pay the ten thousand Immortals",
             "Sacred fire altars built by Darius along the Royal Road from Susa to Sardis"
           ],
           "correct": 0,
-          "answer": "False gods (daivas) whose rebel shrines Xerxes sternly celebrated smashing",
-          "a": "False gods (daivas) whose rebel shrines Xerxes sternly celebrated smashing",
+          "answer": "False gods whose rebellious shrines Xerxes sternly celebrated smashing",
+          "a": "False gods whose rebellious shrines Xerxes sternly celebrated smashing",
           "explanation": "XPh proclaims \"The daivas shall not be worshipped!\" while celebrating Ahuramazda."
         },
         {
@@ -14267,9 +14267,9 @@
           "q": "What stood on the spear-butts of the thousand elite guardsmen closest to Great King Xerxes?",
           "options": [
             "Golden pomegranates",
-            "Bronze owls",
-            "Iron eagles",
-            "Silver crescents"
+            "Bronze owl emblems",
+            "Iron eagle finials",
+            "Silver crescent tips"
           ],
           "correct": 0,
           "answer": "Golden pomegranates",
@@ -14344,7 +14344,7 @@
           "correct": 0,
           "answer": "Honouring his father's vow, punishing Athens, and winning glory outweighed narrow sea fears",
           "a": "Honouring his father's vow, punishing Athens, and winning glory outweighed narrow sea fears",
-          "explanation": "Although cautious elders warned about geography and hubris, dynastic duty to avenge Marathon and prove royal stature drove Xerxes forward."
+          "explanation": "Despite geographic warnings about narrow seas, Xerxes decided to invade Greece to honour his father’s vow, punish Athens, and win royal glory."
         },
         {
           "stage": 5,
@@ -14366,14 +14366,14 @@
           "question": "Which cautious uncle warned Xerxes at Susa about the dangers of narrow seas, long supply lines, and hubris?",
           "q": "Which cautious uncle warned Xerxes at Susa about the dangers of narrow seas, long supply lines, and hubris?",
           "options": [
-            "Artabanus (brother of Darius)",
+            "Artabanus, brother of Darius",
             "General Megabyzus, son of Zopyrus",
             "Admiral Datis, veteran of Marathon",
             "Satrap Artaphernes of Sardis"
           ],
           "correct": 0,
-          "answer": "Artabanus (brother of Darius)",
-          "a": "Artabanus (brother of Darius)",
+          "answer": "Artabanus, brother of Darius",
+          "a": "Artabanus, brother of Darius",
           "explanation": "Artabanus plays the wise adviser warning Xerxes of geographical limits."
         },
         {
@@ -15573,14 +15573,14 @@
           "question": "What did Greeks mean by saying a city or region \"medised\"?",
           "q": "What did Greeks mean by saying a city or region \"medised\"?",
           "options": [
-            "It submitted to Persia (giving earth and water) or fought on the Persian side",
+            "It submitted to Persia by giving earth and water or fought on the Persian side",
             "It fortified its stone acropolis walls and resisted Xerxes to the death",
             "It joined the Hellenic League at Corinth and supplied triremes to Athens",
             "It evacuated its population by sea to coastal colonies in southern Italy"
           ],
           "correct": 0,
-          "answer": "It submitted to Persia (giving earth and water) or fought on the Persian side",
-          "a": "It submitted to Persia (giving earth and water) or fought on the Persian side",
+          "answer": "It submitted to Persia by giving earth and water or fought on the Persian side",
+          "a": "It submitted to Persia by giving earth and water or fought on the Persian side",
           "explanation": "Because Greeks often called Persians \"Medes\", siding with Persia was termed medising."
         },
         {
@@ -15609,9 +15609,9 @@
           "q": "Roughly how many troops and ships do modern historians estimate Xerxes actually led into Greece in 480 BC?",
           "options": [
             "80,000–150,000 troops and 600–1,200 ships",
-            "1.7 million troops and 5,000 ships",
-            "5,000 troops and 20 ships",
-            "300 troops and 5 ships"
+            "1.5–1.7 million troops and 4,000–5,000 ships",
+            "10,000–20,000 troops and 100–200 ships",
+            "500,000–800,000 troops and 2,500–3,000 ships"
           ],
           "correct": 0,
           "answer": "80,000–150,000 troops and 600–1,200 ships",
@@ -15624,7 +15624,7 @@
           "q": "Which sea strait off northern Euboea was guarded by 271 allied Greek warships to protect Leonidas’ sea flank?",
           "options": [
             "Artemisium",
-            "Lade",
+            "Hellespont",
             "Salamis",
             "Eurymedon"
           ],
@@ -17068,9 +17068,9 @@
           "q": "On which small island in the Straits of Salamis did Athenian leader Aristides land hoplites to wipe out stationed Persian troops?",
           "options": [
             "Psyttaleia",
-            "Delos",
-            "Naxos",
-            "Samos"
+            "Samothrace",
+            "Zakynthos",
+            "Corcyra"
           ],
           "correct": 0,
           "answer": "Psyttaleia",
@@ -17131,14 +17131,14 @@
           "question": "Which monumental portal guarded by colossal winged human-headed bulls did Xerxes build at Persepolis?",
           "q": "Which monumental portal guarded by colossal winged human-headed bulls did Xerxes build at Persepolis?",
           "options": [
-            "The Gate of All Nations (\"Gate of All Lands\")",
+            "The Gate of All Nations, or Gate of All Lands",
             "The Pillared Audience Hall at ancient Pasargadae",
             "The Glazed-Brick Apadana Palace at lowland Susa",
             "The Fortified Rock Citadel Gateway at Sardis"
           ],
           "correct": 0,
-          "answer": "The Gate of All Nations (\"Gate of All Lands\")",
-          "a": "The Gate of All Nations (\"Gate of All Lands\")",
+          "answer": "The Gate of All Nations, or Gate of All Lands",
+          "a": "The Gate of All Nations, or Gate of All Lands",
           "explanation": "Xerxes’ XPa trilingual inscription proudly names the Gate of All Lands at Persepolis."
         },
         {
@@ -17146,14 +17146,14 @@
           "question": "Which two monumental royal halls did Xerxes construct or complete at Persepolis between 479 and 465 BC?",
           "q": "Which two monumental royal halls did Xerxes construct or complete at Persepolis between 479 and 465 BC?",
           "options": [
-            "Completed Darius’ Apadana and began the Hall of a Hundred Columns (plus his own Palace/Hadish)",
+            "Completed Darius’ Apadana and began the Hall of a Hundred Columns, alongside his own Hadish palace",
             "Completed Cyrus’ Palace P at Pasargadae and began the royal cliff tombs at nearby Naqsh-e Rustam",
             "Restored the looted Temple of Marduk in Babylon and rebuilt the cedarwood palace at lowland Susa",
             "Finished the Egyptian Nile-to-Red Sea shipping canal and dedicated the stone Temple of Amun at Hibis"
           ],
           "correct": 0,
-          "answer": "Completed Darius’ Apadana and began the Hall of a Hundred Columns (plus his own Palace/Hadish)",
-          "a": "Completed Darius’ Apadana and began the Hall of a Hundred Columns (plus his own Palace/Hadish)",
+          "answer": "Completed Darius’ Apadana and began the Hall of a Hundred Columns, alongside his own Hadish palace",
+          "a": "Completed Darius’ Apadana and began the Hall of a Hundred Columns, alongside his own Hadish palace",
           "explanation": "Xerxes was Persepolis’ most prolific royal builder between 479 and 465 BC."
         },
         {

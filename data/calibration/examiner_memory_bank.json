@@ -1,6 +1,6 @@
 {
   "schema_version": 6,
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-31",
   "purpose": "Permanent Examiner Calibration Memory Bank combining official Pearson Edexcel 1HI0, AQA 8145, OCR J198, Cambridge IGCSE 0470/0977, and Pearson Edexcel International GCSE 4HI1 marking/standardisation principles with triangulated real-world timed-exam calibration. Feeds automated GCSE/IGCSE/KS3 model-answer audit gates and client-side Coach guidance.",
   "confidentiality_note": "Contains strictly generic, abstracted exam-board methodology and word-count envelopes. Zero live exam paper text, candidate script quotes, or personal examiner details.",
   "standardisation_protocol": {
@@ -90,7 +90,8 @@
       },
       "examiner_rules": [
         "Must go beyond copying source text or repeating the question stem—use own words to make a genuine deduction.",
-        "Do not infer generic 'feelings' unless directly answering the question focus; zero marks for own knowledge or provenance."
+        "Do not infer generic 'feelings' unless directly answering the question focus; zero marks for own knowledge or provenance.",
+        "BLIND STANDARDISATION REFINEMENT (Dec 2026): Every inference MUST stay strictly locked onto the exact subject asked in the stem (e.g. if asked how soldiers behaved, inferring civilian 'feelings' scores 0/2 on that inference even when supported visually — confirmed on maos_china L1 Q1)."
       ]
     },
     "edexcel_interp_diff_4": {
@@ -162,7 +163,8 @@
       },
       "examiner_rules": [
         "Importance strictly means 'what difference did X make for/to Y'—do NOT turn Q3 into a Q2 chronological story.",
-        "End every paragraph with a clear mini-judgement tying X directly back to the exact second half of the question (Y)."
+        "End every paragraph with a clear mini-judgement tying X directly back to the exact second half of the question (Y).",
+        "BLIND STANDARDISATION REFINEMENT (Dec 2026): Detailed chronological description of X without explicit AO2 explanation of 'what difference it made for Y' drops hard into Level 1–2 (2–3/8) regardless of AO1 accuracy — confirmed across American West & CME Mid-tier blind scripts."
       ]
     },
     "edexcel_12m_explain": {
@@ -200,7 +202,8 @@
       "examiner_rules": [
         "Focus on unmistakable Low / Mid / High separation so High is always cleanly 16/16.",
         "Officially Pearson credits 'three aspects of content' as AO1 exemplification (not strictly 3 paragraphs), but our models and coaching ALWAYS separate 3+ aspects into 3 distinct developed paragraphs with wrap-up Links and sustained criteria (e.g. elite vs ordinary, short-term vs long-term) so pupils unambiguously earn 16/16.",
-        "Must stay focused on the statement in the question even when disagreeing."
+        "Must stay focused on the statement in the question even when disagreeing.",
+        "BLIND STANDARDISATION REFINEMENT (Dec 2026): On Edexcel 1HI0 16m essays, Level 3 spans 9–12/16 (NOT 8/16, which is top Level 2). Mid-tier models containing detailed AO1 across 3 aspects plus balanced explanation routinely score 10–12/16 blind — verify mid-tier score labels accurately reflect L2 vs L3 descriptors."
       ],
       "ai_coach_feedback_hooks": [
         "When a pupil squeezes two distinct aspects into one paragraph (e.g. Four Humours + Miasma), credit the knowledge positively and coach them to split into separate developed paragraphs so the examiner unambiguously credits 3+ aspects.",
@@ -221,7 +224,8 @@
         "Interpretation 2 is the anchor focus of the question, but Level 4 requires evaluating BOTH Interpretations 1 and 2.",
         "To unlock top of Level 4 (15-16/16), the answer MUST indicate HOW the historians convey their views (tone/language, emphasis, or selection of details)—integrated naturally in plain Year 11 English.",
         "Do not turn Q3d into an AO3 primary-source provenance critique of Sources B & C.",
-        "Pupils may weave brief factual details from Sources B & C to reinforce contextual knowledge while testing Interpretations 1 & 2, provided they do NOT turn Q3d into an AO3 primary-source provenance critique."
+        "Pupils may weave brief factual details from Sources B & C to reinforce contextual knowledge while testing Interpretations 1 & 2, provided they do NOT turn Q3d into an AO3 primary-source provenance critique.",
+        "BLIND STANDARDISATION REFINEMENT (Dec 2026): Rich two-sided contextual testing with a brief one-sentence verdict reaches top Level 3 (11–12/16) even without discussing how historians convey their views; explicit attention to tone, emphasis, or selected details separates Level 4 (13–16/16) from Level 3."
       ],
       "ai_coach_feedback_hooks": [
         "If a pupil evaluates both interpretations with good own knowledge but never mentions HOW each author conveys their view (tone, emphasis, or chosen details), praise their balanced analysis and coach them to add 1-2 short observations on each historian's emphasis or tone to unlock top Level 4."

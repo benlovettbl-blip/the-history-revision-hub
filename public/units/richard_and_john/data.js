@@ -1164,7 +1164,7 @@ window.unitData = {
           ],
           "answer": "Unfree villeins ploughed and harvested the lord’s fields without pay to generate manor income",
           "a": "Unfree villeins ploughed and harvested the lord’s fields without pay to generate manor income",
-          "explanation": "Peasant week-work and harvest boon-work funded horses, armour, and households."
+          "explanation": "Unfree villeins gave unpaid labour service by ploughing and harvesting manor fields, generating the income knights needed for military equipment."
         },
         {
           "stage": 3,
@@ -2437,7 +2437,7 @@ window.unitData = {
           ],
           "answer": "Made royal rule seem ordained by God himself",
           "a": "Made royal rule seem ordained by God himself",
-          "explanation": "Sacred anointing elevated the king above ordinary nobles while binding him publicly to defend peace, Church, and honest justice."
+          "explanation": "Anointing the king with holy chrism oil and swearing a threefold coronation oath strengthened royal authority by making royal rule seem ordained by God himself."
         },
         {
           "stage": 1,
@@ -16428,7 +16428,7 @@ window.unitData = {
           ],
           "answer": "His mother Queen Isabella’s plain golden circlet",
           "a": "His mother Queen Isabella’s plain golden circlet",
-          "explanation": "Speed mattered far more than Westminster ceremony in October 1216."
+          "explanation": "With Westminster Abbey in French hands after John’s death in October 1216, young Henry III was crowned using his mother Queen Isabella’s plain golden circlet."
         },
         {
           "stage": 3,

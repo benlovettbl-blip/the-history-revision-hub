@@ -3636,14 +3636,15 @@
           "question": "Into what disease-ridden vessels along the River Thames did Parliament cram prisoners during the 1780s prison crisis?",
           "q": "Into what disease-ridden vessels along the River Thames did Parliament cram prisoners during the 1780s prison crisis?",
           "options": [
-            "Luxury ocean liners",
-            "Ironclad steam battleships",
-            "Rotting Thames hulks converted into floating prisons",
-            "Subterranean brick bunkers"
+            "Captured French frigates anchored at Dover",
+            "Merchant East Indiamen docked in Bristol",
+            "Rotting Thames hulks used as floating prisons",
+            "Royal Navy troopships berthed at Portsmouth"
           ],
-          "answer": "Rotting Thames hulks converted into floating prisons",
-          "a": "Rotting Thames hulks converted into floating prisons",
-          "explanation": "Parliament converted rotting Thames hulks into floating prisons where convicts died from typhus and overcrowding."
+          "answer": "Rotting Thames hulks used as floating prisons",
+          "a": "Rotting Thames hulks used as floating prisons",
+          "explanation": "Parliament converted rotting Thames hulks into floating prisons where convicts died from typhus and overcrowding.",
+          "correct": 2
         },
         {
           "stage": 1,
@@ -3711,14 +3712,15 @@
           "question": "Via which two Atlantic and African ports did the First Fleet sail during its eight-month voyage?",
           "q": "Via which two Atlantic and African ports did the First Fleet sail during its eight-month voyage?",
           "options": [
-            "Bombay and Calcutta",
+            "Bombay Harbour and Calcutta",
             "Cape Town and Rio de Janeiro",
-            "Boston and New York",
-            "Surat and Madras"
+            "Philadelphia and New York",
+            "Alexandria and Constantinople"
           ],
           "answer": "Cape Town and Rio de Janeiro",
           "a": "Cape Town and Rio de Janeiro",
-          "explanation": "The First Fleet sailed 15,000 miles over eight months via Rio de Janeiro and Cape Town with fewer than fifty deaths."
+          "explanation": "The First Fleet sailed 15,000 miles over eight months via Rio de Janeiro and Cape Town with fewer than fifty deaths.",
+          "correct": 1
         },
         {
           "stage": 3,
@@ -3726,13 +3728,14 @@
           "q": "Why did Governor Arthur Phillip reject Botany Bay as the site for a permanent colony in January 1788?",
           "options": [
             "Swamps, dry sand, and no fresh river",
-            "Active volcanic eruptions",
-            "French fortress artillery",
-            "Frozen winter sea ice"
+            "Active volcanoes and frequent tremors",
+            "French colonial forts and coastal guns",
+            "Frozen winter sea ice and heavy snow"
           ],
           "answer": "Swamps, dry sand, and no fresh river",
           "a": "Swamps, dry sand, and no fresh river",
-          "explanation": "Phillip found unprotected Botany Bay unsuitable due to swampy land, shallow water, and no reliable freshwater river."
+          "explanation": "Phillip found unprotected Botany Bay unsuitable due to swampy land, shallow water, and no reliable freshwater river.",
+          "correct": 0
         },
         {
           "stage": 3,
@@ -5630,14 +5633,15 @@
           "question": "Which British Governor issued ruthless \"shoot on sight\" orders outlawing Indigenous warriors around Parramatta and the Hawkesbury?",
           "q": "Which British Governor issued ruthless \"shoot on sight\" orders outlawing Indigenous warriors around Parramatta and the Hawkesbury?",
           "options": [
-            "Arthur Phillip",
-            "George Gipps",
+            "Governor Arthur Phillip",
+            "Governor Sir George Gipps",
             "Governor Philip Gidley King",
-            "Edward Trelawny"
+            "Governor Edward Trelawny"
           ],
           "answer": "Governor Philip Gidley King",
           "a": "Governor Philip Gidley King",
-          "explanation": "Governor Philip Gidley King outlawed Aboriginal people in frontier districts and authorised settlers and soldiers to shoot on sight."
+          "explanation": "Governor Philip Gidley King outlawed Aboriginal people in frontier districts and authorised settlers and soldiers to shoot on sight.",
+          "correct": 2
         },
         {
           "stage": 5,
@@ -7487,14 +7491,15 @@
           "question": "Which British missionary persuaded surviving Palawa clans to accept government relocation in the early 1830s?",
           "q": "Which British missionary persuaded surviving Palawa clans to accept government relocation in the early 1830s?",
           "options": [
-            "Granville Sharp",
-            "William Bentinck",
+            "Thomas Fowell Buxton",
+            "Lord William Bentinck",
             "George Augustus Robinson",
-            "Joseph Banks"
+            "William Wilberforce"
           ],
           "answer": "George Augustus Robinson",
           "a": "George Augustus Robinson",
-          "explanation": "Missionary George Augustus Robinson promised surviving Palawa protection and eventual return to their homelands."
+          "explanation": "Missionary George Augustus Robinson promised surviving Palawa protection and eventual return to their homelands.",
+          "correct": 2
         },
         {
           "stage": 3,

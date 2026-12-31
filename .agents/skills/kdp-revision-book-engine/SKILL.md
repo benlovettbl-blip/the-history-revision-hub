@@ -71,6 +71,7 @@ Give every exam board an unmistakable cover badge, spine prefix, and accent trim
    - Cover: pure empty white barcode box, back disclaimer `>= 6.35 mm` above trim, spine text margin `>= 1.59 mm` each side (`>= 79p`). Front-cover captions use clean `9pt` (Paperback) / `30px` (Kindle) plain-English historical labels only — never `(Public Domain)` or archive codes (keep full provenance on Page 2 Copyright & back-cover colophon).
 3. **Visual Inspection Gate:**
    - Render & inspect PNG previews of every modified/new page (`p.1`, spreads, atlas, exam technique, mock prompts, writing booklet, models, self-mark, cover) via `read_file` before upload.
+   - Run the read-only Gemini Vision pre-upload proofreader after the 8 hard layout gates pass: `node scripts/audit_kdp_book_vision.mjs --book=<cme|cold_war|medicine|all>` (Pass A Wrap Cover, Pass B page-by-page layout/caption/fact check, Pass C Part 3 Quiz ↔ Answer Key 1-to-1 parity; mirrors `PROOFREAD_REPORT.md` to the export folder).
 
 ---
 

@@ -998,13 +998,14 @@ window.unitData = {
           "q": "Where did German delegates sign the November 1918 Armistice?",
           "options": [
             "A railway carriage in Compiègne Forest",
-            "Buckingham Palace in London",
-            "The Reichstag in Berlin",
-            "Geneva in Switzerland"
+            "The Hall of Mirrors at Versailles Palace",
+            "The main Reichstag chamber in Berlin",
+            "The French Foreign Ministry in Paris"
           ],
           "answer": "A railway carriage in Compiègne Forest",
           "a": "A railway carriage in Compiègne Forest",
-          "explanation": "German civilian delegates signed the Armistice inside Marshal Foch’s railway carriage on 11 November 1918."
+          "explanation": "German civilian delegates signed the Armistice inside Marshal Foch’s railway carriage on 11 November 1918.",
+          "correct": 0
         },
         {
           "id": "aqa_conflict_interwar_l1_q2",
@@ -5737,13 +5738,14 @@ window.unitData = {
           "q": "How long did the Big Three have to draft the Treaty of Versailles in 1919?",
           "options": [
             "Five frantic months",
-            "Five calm years",
-            "Two weeks",
-            "Ten years"
+            "Two hurried weeks",
+            "Five patient years",
+            "Three full years"
           ],
           "answer": "Five frantic months",
           "a": "Five frantic months",
-          "explanation": "Working twelve-hour days from January to June 1919, the peacemakers faced intense urgency."
+          "explanation": "Working twelve-hour days from January to June 1919, the peacemakers faced intense urgency.",
+          "correct": 0
         },
         {
           "id": "aqa_conflict_interwar_l4_q10",
@@ -7230,13 +7232,14 @@ window.unitData = {
           "q": "How often did the League of Nations Assembly meet each year?",
           "options": [
             "Only once a year in September",
-            "Every single week",
-            "Once every five years",
-            "Every day in Paris"
+            "Every single week in Geneva",
+            "Once every five years in Paris",
+            "Every month throughout the year"
           ],
           "answer": "Only once a year in September",
           "a": "Only once a year in September",
-          "explanation": "Meeting only once a year made the Assembly far too slow for sudden international crises."
+          "explanation": "Meeting only once a year made the Assembly far too slow for sudden international crises.",
+          "correct": 0
         },
         {
           "id": "aqa_conflict_interwar_l5_q6",
@@ -8722,14 +8725,15 @@ window.unitData = {
           "question": "What crucial condition protected islanders when Finland was awarded the Aaland Islands?",
           "q": "What crucial condition protected islanders when Finland was awarded the Aaland Islands?",
           "options": [
-            "Swedish speakers kept their language and no forts could be built",
-            "Finland paid £6.6 billion to Sweden",
-            "British troops occupied the islands permanently",
-            "All Swedish speakers were deported"
+            "Swedish language rights stayed and no forts could be built",
+            "Finland paid Sweden £6.6 billion in war reparations",
+            "British troops garrisoned the islands on a permanent basis",
+            "All Swedish-speaking residents were relocated to Stockholm"
           ],
-          "answer": "Swedish speakers kept their language and no forts could be built",
-          "a": "Swedish speakers kept their language and no forts could be built",
-          "explanation": "Demilitarisation and cultural autonomy satisfied both Stockholm and Helsinki."
+          "answer": "Swedish language rights stayed and no forts could be built",
+          "a": "Swedish language rights stayed and no forts could be built",
+          "explanation": "Demilitarisation and cultural autonomy satisfied both Stockholm and Helsinki.",
+          "correct": 0
         },
         {
           "stage": 1,
@@ -8989,14 +8993,15 @@ window.unitData = {
           "question": "Which League agency banned poisonous white lead in paint and campaigned for eight-hour working days?",
           "q": "Which League agency banned poisonous white lead in paint and campaigned for eight-hour working days?",
           "options": [
-            "The International Labour Organisation (ILO)",
-            "The Conference of Ambassadors",
-            "The Permanent Court of Justice",
-            "The League Council"
+            "The International Labour Organisation",
+            "The Allied Conference of Ambassadors",
+            "The Permanent Court of International Justice",
+            "The League of Nations Mandate Commission"
           ],
-          "answer": "The International Labour Organisation (ILO)",
-          "a": "The International Labour Organisation (ILO)",
-          "explanation": "The ILO brought governments, bosses, and unions together to improve workplace safety worldwide."
+          "answer": "The International Labour Organisation",
+          "a": "The International Labour Organisation",
+          "explanation": "The ILO brought governments, bosses, and unions together to improve workplace safety worldwide.",
+          "correct": 0
         }
       ],
       "exam_practice": {
@@ -10261,13 +10266,14 @@ window.unitData = {
           "q": "Which borders did Germany voluntarily accept under the Locarno Treaties of 1925?",
           "options": [
             "Its western borders with France and Belgium",
-            "Its eastern border with Poland",
-            "Austria’s border with Hungary",
-            "Japan’s border in Manchuria"
+            "Its eastern borders with Poland and Lithuania",
+            "Austria’s post-war borders with Czechoslovakia",
+            "Its former colonial borders in East Africa"
           ],
           "answer": "Its western borders with France and Belgium",
           "a": "Its western borders with France and Belgium",
-          "explanation": "Germany accepted its western borders and a demilitarised Rhineland while avoiding eastern guarantees."
+          "explanation": "Germany accepted its western borders and a demilitarised Rhineland while avoiding eastern guarantees.",
+          "correct": 0
         },
         {
           "id": "aqa_conflict_interwar_l7_q3",
@@ -11846,13 +11852,14 @@ window.unitData = {
           "q": "How did the League Assembly vote on the Lytton Report condemning Japan in February 1933?",
           "options": [
             "42 to 1 in favour of condemning Japan",
-            "Unanimously in favour of Japan",
-            "20 to 20 tied",
-            "It refused to hold a vote"
+            "Unanimously in favour of Japanese rule",
+            "Evenly split 20 to 20 without a verdict",
+            "It postponed the vote indefinitely"
           ],
           "answer": "42 to 1 in favour of condemning Japan",
           "a": "42 to 1 in favour of condemning Japan",
-          "explanation": "Only Japan voted against the Lytton Report, yet Geneva still imposed zero sanctions."
+          "explanation": "Only Japan voted against the Lytton Report, yet Geneva still imposed zero sanctions.",
+          "correct": 0
         },
         {
           "id": "aqa_conflict_interwar_l8_q8",
@@ -12030,13 +12037,14 @@ window.unitData = {
           "q": "Which part of the League’s work continued usefully even after its peacekeeping collapsed in 1936?",
           "options": [
             "Its humanitarian health and refugee committees",
-            "Its standing army",
-            "Its enforcement of Versailles",
-            "Its control of Manchuria"
+            "Its permanent international standing army",
+            "Its military enforcement of Versailles terms",
+            "Its direct administration of Manchuria"
           ],
           "answer": "Its humanitarian health and refugee committees",
           "a": "Its humanitarian health and refugee committees",
-          "explanation": "While political peacekeeping died in 1936, League agencies kept tackling health and refugee needs."
+          "explanation": "While political peacekeeping died in 1936, League agencies kept tackling health and refugee needs.",
+          "correct": 0
         },
         {
           "stage": 5,
@@ -13389,13 +13397,14 @@ window.unitData = {
           "q": "Who was murdered by Austrian Nazis during the July 1934 attempted coup in Vienna?",
           "options": [
             "Austrian Chancellor Engelbert Dollfuss",
-            "President Woodrow Wilson",
-            "Czech President Edvard Beneš",
-            "Gustav Stresemann"
+            "American President Woodrow Wilson",
+            "Czechoslovak President Edvard Beneš",
+            "German Foreign Minister Gustav Stresemann"
           ],
           "answer": "Austrian Chancellor Engelbert Dollfuss",
           "a": "Austrian Chancellor Engelbert Dollfuss",
-          "explanation": "Austrian Nazis killed Chancellor Dollfuss hoping to trigger union with Germany."
+          "explanation": "Austrian Nazis killed Chancellor Dollfuss hoping to trigger union with Germany.",
+          "correct": 0
         },
         {
           "id": "aqa_conflict_interwar_l9_q7",
@@ -13419,13 +13428,14 @@ window.unitData = {
           "q": "Why did Hitler back down so quickly over Austria in July 1934?",
           "options": [
             "Germany’s army was still too weak to fight Italy",
-            "Austrian voters rejected Germany",
-            "The League sent a standing army",
-            "Britain declared war on Berlin"
+            "Austrian voters overwhelmingly rejected union",
+            "The League deployed an international standing army",
+            "Britain and France declared war on Berlin at once"
           ],
           "answer": "Germany’s army was still too weak to fight Italy",
           "a": "Germany’s army was still too weak to fight Italy",
-          "explanation": "In 1934 German rearmament had barely begun, proving firm resistance still deterred Hitler."
+          "explanation": "In 1934 German rearmament had barely begun, proving firm resistance still deterred Hitler.",
+          "correct": 0
         },
         {
           "stage": 3,
@@ -14882,14 +14892,15 @@ window.unitData = {
           "question": "How did photographs of Guernica’s smoking ruins affect voters in Britain and France?",
           "q": "How did photographs of Guernica’s smoking ruins affect voters in Britain and France?",
           "options": [
-            "Fear of bombers hardened democratic determination to avoid war",
-            "They persuaded Britain to invade Spain immediately",
-            "They convinced France to disarm completely",
-            "They ended British rearmament"
+            "Fear of bombers hardened public resolve to avoid war",
+            "Outrage persuaded Britain to invade Spain immediately",
+            "Shock convinced France to disarm its forces completely",
+            "Public protest forced Britain to halt all rearmament"
           ],
-          "answer": "Fear of bombers hardened democratic determination to avoid war",
-          "a": "Fear of bombers hardened democratic determination to avoid war",
-          "explanation": "Fear that \"the bomber will always get through\" strongly reinforced support for Appeasement."
+          "answer": "Fear of bombers hardened public resolve to avoid war",
+          "a": "Fear of bombers hardened public resolve to avoid war",
+          "explanation": "Fear that \"the bomber will always get through\" strongly reinforced support for Appeasement.",
+          "correct": 0
         },
         {
           "id": "aqa_conflict_interwar_l10_q5",
@@ -15056,13 +15067,14 @@ window.unitData = {
           "q": "How did Britain and France react to Germany’s March 1938 annexation of Austria?",
           "options": [
             "Strictly limited to polite diplomatic protests",
-            "By declaring war immediately",
-            "By bombing Vienna",
-            "By sending troops into the Rhineland"
+            "By declaring war on Germany almost immediately",
+            "By launching retaliatory air raids on Vienna",
+            "By marching Allied troops into the Rhineland"
           ],
           "answer": "Strictly limited to polite diplomatic protests",
           "a": "Strictly limited to polite diplomatic protests",
-          "explanation": "France lacked a functioning cabinet and Chamberlain saw union of German speakers as unstoppable without war."
+          "explanation": "France lacked a functioning cabinet and Chamberlain saw union of German speakers as unstoppable without war.",
+          "correct": 0
         },
         {
           "id": "aqa_conflict_interwar_l10_q16",
@@ -16541,13 +16553,14 @@ window.unitData = {
           "q": "Which two German towns did Chamberlain fly to before the final Munich Conference?",
           "options": [
             "Berchtesgaden and Bad Godesberg",
-            "Berlin and Dresden",
-            "Hamburg and Cologne",
-            "Vienna and Prague"
+            "Nuremberg and Friedrichshafen",
+            "Frankfurt am Main and Stuttgart",
+            "Düsseldorf and Braunschweig"
           ],
           "answer": "Berchtesgaden and Bad Godesberg",
           "a": "Berchtesgaden and Bad Godesberg",
-          "explanation": "Chamberlain flew to Germany three times in September 1938 as Hitler kept raising his demands."
+          "explanation": "Chamberlain flew to Germany three times in September 1938 as Hitler kept raising his demands.",
+          "correct": 0
         },
         {
           "id": "aqa_conflict_interwar_l11_q13",
@@ -16556,13 +16569,14 @@ window.unitData = {
           "q": "Which two directly affected countries were deliberately excluded from the Munich Conference?",
           "options": [
             "Czechoslovakia and the USSR",
-            "Italy and Germany",
-            "Britain and France",
-            "Japan and Spain"
+            "Fascist Italy and Nazi Germany",
+            "Great Britain and France",
+            "Imperial Japan and Spain"
           ],
           "answer": "Czechoslovakia and the USSR",
           "a": "Czechoslovakia and the USSR",
-          "explanation": "Czech diplomats waited in a hotel room while Soviet Russia—Prague’s treaty ally—was not even invited."
+          "explanation": "Czech diplomats waited in a hotel room while Soviet Russia—Prague’s treaty ally—was not even invited.",
+          "correct": 0
         },
         {
           "id": "aqa_conflict_interwar_l11_q14",
@@ -16652,14 +16666,15 @@ window.unitData = {
           "question": "What valuable Czechoslovak industrial prize fell intact into Nazi hands in March 1939?",
           "q": "What valuable Czechoslovak industrial prize fell intact into Nazi hands in March 1939?",
           "options": [
-            "The huge Škoda armaments works",
-            "The Ruhr steelworks",
-            "The Saar coalfields",
-            "The Suez Canal"
+            "The Škoda armaments works",
+            "The Ruhr Valley steelworks",
+            "The Saarland coalfields",
+            "The Danzig naval shipyards"
           ],
-          "answer": "The huge Škoda armaments works",
-          "a": "The huge Škoda armaments works",
-          "explanation": "Czech Škoda tanks and artillery directly equipped Wehrmacht divisions for the coming war."
+          "answer": "The Škoda armaments works",
+          "a": "The Škoda armaments works",
+          "explanation": "Czech Škoda tanks and artillery directly equipped Wehrmacht divisions for the coming war.",
+          "correct": 0
         },
         {
           "id": "aqa_conflict_interwar_l11_q20",
@@ -18046,13 +18061,14 @@ window.unitData = {
           "q": "Which Polish garrison in Danzig was shelled by the battleship Schleswig-Holstein at dawn on 1 September 1939?",
           "options": [
             "Westerplatte",
-            "Guernica",
-            "Munich",
-            "Compiègne"
+            "Königsberg",
+            "Strasbourg",
+            "Saarbrücken"
           ],
           "answer": "Westerplatte",
           "a": "Westerplatte",
-          "explanation": "Shelling Westerplatte opened the fighting of the Second World War in Europe."
+          "explanation": "Shelling Westerplatte opened the fighting of the Second World War in Europe.",
+          "correct": 0
         },
         {
           "id": "aqa_conflict_interwar_l12_q11",
@@ -18060,14 +18076,15 @@ window.unitData = {
           "question": "What rapid German military tactic combined Panzer tanks and Stuka dive-bombers against Poland?",
           "q": "What rapid German military tactic combined Panzer tanks and Stuka dive-bombers against Poland?",
           "options": [
-            "Blitzkrieg (\"lightning war\")",
+            "Blitzkrieg warfare",
             "Trench stalemate",
             "Passive resistance",
             "Naval blockade"
           ],
-          "answer": "Blitzkrieg (\"lightning war\")",
-          "a": "Blitzkrieg (\"lightning war\")",
-          "explanation": "Fast coordinated tank and air strikes overwhelmed Polish defences within weeks."
+          "answer": "Blitzkrieg warfare",
+          "a": "Blitzkrieg warfare",
+          "explanation": "Fast coordinated tank and air strikes overwhelmed Polish defences within weeks.",
+          "correct": 0
         },
         {
           "id": "aqa_conflict_interwar_l12_q12",

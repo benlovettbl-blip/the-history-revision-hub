@@ -198,7 +198,10 @@ for (const c of casesData.cases || []) {
         const titleYearMatch = resolved.title.match(/\((1\d{3}|20[0-2]\d)\)/);
         if (titleYearMatch && resolved.rawCaption) {
           const titleYear = titleYearMatch[1];
-          const capWithoutPubRef = resolved.rawCaption.replace(/\bpublished in(?: his)?\s+(?:1\d{3}|20[0-2]\d)\b/gi, '');
+          const capWithoutPubRef = resolved.rawCaption
+            .replace(/\bpublished in(?: his)?\s+(?:1\d{3}|20[0-2]\d)\b/gi, '')
+            .replace(/\bnewly signed\s+(?:1\d{3}|20[0-2]\d)\b/gi, '')
+            .replace(/\bdescribing\b[^.)]{0,120}?\b(?:1\d{3}|20[0-2]\d)\b/gi, '');
           const capYears = extractYears(capWithoutPubRef);
           if (capYears.length === 1 && capYears[0] !== titleYear) {
             groundingWarnings.push({

@@ -684,10 +684,10 @@
           "question": "What was the name of Rome’s famous ancient code of written laws?",
           "q": "What was the name of Rome’s famous ancient code of written laws?",
           "options": [
-            "Magna Carta",
+            "The Magna Carta",
             "The Twelve Tables",
             "The Bloody Code",
-            "Domboc"
+            "Alfred’s Domboc"
           ],
           "correct": 1,
           "answer": "The Twelve Tables",
@@ -827,9 +827,9 @@
           "q": "What was the Roman name for the steaming spa town of Bath in Somerset?",
           "options": [
             "Londinium",
-            "Eboracum",
+            "Verulamium",
             "Aquae Sulis",
-            "Deva"
+            "Camulodunum"
           ],
           "correct": 2,
           "answer": "Aquae Sulis",
@@ -872,9 +872,9 @@
           "q": "Which goddess did bathers at Bath beg to track down and punish unseen thieves?",
           "options": [
             "Sulis Minerva",
-            "Juno",
-            "Venus",
-            "Diana"
+            "Juno Regina",
+            "Venus Victrix",
+            "Diana Trivia"
           ],
           "correct": 0,
           "answer": "Sulis Minerva",
@@ -1748,8 +1748,8 @@
           "options": [
             "Around AD 43",
             "Around AD 410",
-            "In 1215",
-            "In 1829"
+            "Around AD 1215",
+            "Around AD 1829"
           ],
           "correct": 1,
           "answer": "Around AD 410",
@@ -1835,10 +1835,10 @@
           "question": "What dangerous village problem was silver \"wergild\" designed to stop?",
           "q": "What dangerous village problem was silver \"wergild\" designed to stop?",
           "options": [
-            "Rainstorms",
+            "Heavy winter storms and river floods",
             "Deadly family revenge \"blood feuds\"",
-            "Viking shipbuilding",
-            "Stagecoach delays"
+            "Viking longship building along the coast",
+            "Slow horse-drawn carts on muddy roads"
           ],
           "correct": 1,
           "answer": "Deadly family revenge \"blood feuds\"",
@@ -1850,10 +1850,10 @@
           "question": "Which Anglo-Saxon king of Wessex gathered earlier English laws into his famous written law code (Domboc)?",
           "q": "Which Anglo-Saxon king of Wessex gathered earlier English laws into his famous written law code (Domboc)?",
           "options": [
-            "King John",
+            "King John of England",
             "King Alfred the Great",
-            "King Henry VIII",
-            "Emperor Claudius"
+            "King Henry the Eighth",
+            "Roman Emperor Claudius"
           ],
           "correct": 1,
           "answer": "King Alfred the Great",
@@ -4013,9 +4013,9 @@
           "q": "During which turbulent years (1645–1647) did England’s worst witchcraft panic sweep East Anglia?",
           "options": [
             "During the English Civil War",
-            "During Roman rule",
-            "During World War II",
-            "Under Queen Victoria"
+            "During the Roman occupation",
+            "During the Second World War",
+            "During Queen Victoria’s reign"
           ],
           "correct": 0,
           "answer": "During the English Civil War",
@@ -4898,14 +4898,14 @@
           "question": "Why did 18th-century smuggling gangs land tea, silk, and brandy onto dark Cornish and Sussex beaches?",
           "q": "Why did 18th-century smuggling gangs land tea, silk, and brandy onto dark Cornish and Sussex beaches?",
           "options": [
-            "To dodge heavy government import taxes (customs duties)",
+            "To dodge heavy government import taxes",
             "Because inland town shops banned selling tea",
             "To hide stolen goods from village tithings",
             "Because royal foresters guarded every harbour"
           ],
           "correct": 0,
-          "answer": "To dodge heavy government import taxes (customs duties)",
-          "a": "To dodge heavy government import taxes (customs duties)",
+          "answer": "To dodge heavy government import taxes",
+          "a": "To dodge heavy government import taxes",
           "explanation": "Soaring customs duties made untaxed tea and brandy far cheaper for eager local buyers."
         },
         {
@@ -5069,14 +5069,14 @@
           "question": "Between 1787 and 1868, where did Britain transport over 160,000 convicted prisoners?",
           "q": "Between 1787 and 1868, where did Britain transport over 160,000 convicted prisoners?",
           "options": [
-            "Australia (New South Wales and Van Diemen’s Land / Tasmania)",
+            "Australia, including New South Wales and Tasmania",
             "Isolated stone fortresses along Hadrian’s Wall",
             "Distant coastal islands off northern Scotland",
             "New walled prison colonies in southern Spain"
           ],
           "correct": 0,
-          "answer": "Australia (New South Wales and Van Diemen’s Land / Tasmania)",
-          "a": "Australia (New South Wales and Van Diemen’s Land / Tasmania)",
+          "answer": "Australia, including New South Wales and Tasmania",
+          "a": "Australia, including New South Wales and Tasmania",
           "explanation": "After American independence closed American colonies, Britain shipped convicts to Australia from 1787."
         },
         {
@@ -5114,14 +5114,14 @@
           "question": "Which 1823 law—inspired by Elizabeth Fry’s campaign—ordered paid gaolers, female warders for women, and prison inspections?",
           "q": "Which 1823 law—inspired by Elizabeth Fry’s campaign—ordered paid gaolers, female warders for women, and prison inspections?",
           "options": [
-            "The 1823 Gaols Act (promoted by Home Secretary Robert Peel)",
+            "The 1823 Gaols Act promoted by Robert Peel",
             "The 1601 Elizabethan Poor Law punishing beggars",
             "The 1736 Witchcraft Act ending witch trials",
             "The 1810 Bloody Code listing capital crimes"
           ],
           "correct": 0,
-          "answer": "The 1823 Gaols Act (promoted by Home Secretary Robert Peel)",
-          "a": "The 1823 Gaols Act (promoted by Home Secretary Robert Peel)",
+          "answer": "The 1823 Gaols Act promoted by Robert Peel",
+          "a": "The 1823 Gaols Act promoted by Robert Peel",
           "explanation": "Home Secretary Sir Robert Peel worked with reformers’ evidence to pass the landmark 1823 Gaols Act!"
         }
       ],
@@ -6138,14 +6138,14 @@
           "question": "Which British geneticist discovered forensic \"DNA profiling\" at the University of Leicester in September 1984?",
           "q": "Which British geneticist discovered forensic \"DNA profiling\" at the University of Leicester in September 1984?",
           "options": [
-            "Professor Sir Alec Jeffreys",
+            "Sir Alec Jeffreys",
             "Sir Arthur Conan Doyle",
             "Sir Robert Peel",
             "Sir Thomas Knyvet"
           ],
           "correct": 0,
-          "answer": "Professor Sir Alec Jeffreys",
-          "a": "Professor Sir Alec Jeffreys",
+          "answer": "Sir Alec Jeffreys",
+          "a": "Sir Alec Jeffreys",
           "explanation": "Sir Alec Jeffreys spotted unique genetic \"barcodes\" in Leicester on 10 September 1984!"
         },
         {

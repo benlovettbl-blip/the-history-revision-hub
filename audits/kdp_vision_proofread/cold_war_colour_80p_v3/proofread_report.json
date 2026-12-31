@@ -1,0 +1,403 @@
+{
+  "slug": "cold_war_colour_80p_v3",
+  "title": "Superpower Relations & the Cold War, 1941–1991 (80p v3 Theme C)",
+  "model": "gemini-4-neon",
+  "mode": "batch",
+  "generated_at": "2026-12-31T23:40:06.948Z",
+  "interior_path": "G:\\My Drive\\HistoryStep Exports\\kdp\\cold_war_colour_80p_v3\\HistoryStep-Cold-War-Colour-Active-Recall-KDP-Interior-80p-v3-8.5x11.pdf",
+  "cover_path": "G:\\My Drive\\HistoryStep Exports\\kdp\\cold_war_colour_80p_v3\\HistoryStep-Cold-War-Colour-Active-Recall-KDP-Wrap-Cover-80p-v3-8.5x11.pdf",
+  "total_pages": 80,
+  "cover_summary": "The full-bleed wrap cover (front, unlettered navy spine, and back) is print-ready with no genuine defects found across typography, margins, imagery, barcode placement, or GCSE History metadata.",
+  "quiz_parity": {
+    "quiz_pages": [
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69
+    ],
+    "answer_pages": [
+      70,
+      71
+    ],
+    "quiz_question_count": 80,
+    "answer_key_count": 80,
+    "matched_cleanly": false,
+    "summary": "Checked all 80 quiz questions (pp. 62–69) 1-to-1 against all 80 Answer Key entries (pp. 70–71). All 80 items align by number with strong historical accuracy overall, but 4 genuine issues were found: two same-page answer giveaways on p. 65, an indirect Q14/A14 mismatch, and section header numbering that conflicts with the continuous 21–80 numbering on pp. 64–69."
+  },
+  "usage_totals": {
+    "promptTokenCount": 127549,
+    "candidatesTokenCount": 7545,
+    "thoughtsTokenCount": 107838,
+    "totalTokenCount": 242932
+  },
+  "findings": [
+    {
+      "pass": "B_INTERIOR",
+      "severity": "LOW",
+      "page": 2,
+      "category": "typo_or_grammar",
+      "finding": "In the publication notice box, US spelling \"Standard Color\" appears immediately after British spelling \"First Full-Colour Edition\".",
+      "suggested_fix": "Change \"Standard Color\" to \"Standard Colour\" for consistent British English (unless retaining KDP's exact US print-tier label is intentional)."
+    },
+    {
+      "pass": "B_INTERIOR",
+      "severity": "LOW",
+      "page": 6,
+      "category": "typo_or_grammar",
+      "finding": "Under SOVIET PERSPECTIVES, 'pushing Hitler eastward toward Soviet borders' uses US English forms ('eastward toward') rather than British English, inconsistent with 'westwards' on p. 7.",
+      "suggested_fix": "Change 'eastward toward' to 'eastwards towards'."
+    },
+    {
+      "pass": "B_INTERIOR",
+      "severity": "LOW",
+      "page": 8,
+      "category": "typo_or_grammar",
+      "finding": "Under KEY MAP LOCATIONS, 'Industrial heartland fueling Western recovery fears.' uses the US spelling 'fueling'.",
+      "suggested_fix": "Change 'fueling' to UK English 'fuelling'."
+    },
+    {
+      "pass": "B_INTERIOR",
+      "severity": "MED",
+      "page": 8,
+      "category": "historical_fact_error",
+      "finding": "Under Spot on the Map, 'Locate West Berlin 100 miles inside the Soviet Zone — linked by written rights (see Airlift p. 13).' is misleading/inaccurate: only the air corridors had formal written agreements, whereas road and rail access lacked written guarantees (which Stalin exploited in 1948).",
+      "suggested_fix": "Change 'linked by written rights' to 'with written rights only for air corridors (not road/rail)'."
+    },
+    {
+      "pass": "B_INTERIOR",
+      "severity": "HIGH",
+      "page": 10,
+      "category": "image_crop_or_mismatch",
+      "finding": "On Atlas Map 2, Albania is shaded light blue (the 'Marshall Plan (1948 · $13bn+)' colour) and placed on the Western side of the red dashed Iron Curtain line; Communist Albania was aligned with the Soviet bloc (joining Comecon in 1949) and did not receive Marshall Plan aid.",
+      "suggested_fix": "Recolour Albania amber (Soviet Satellite States) on Map 2 and route the Iron Curtain line along Albania's western/southern border with the Adriatic and Greece."
+    },
+    {
+      "pass": "B_INTERIOR",
+      "severity": "MED",
+      "page": 12,
+      "category": "caption_photo_conflict",
+      "finding": "The photo caption reads 'NATO Signed (4 Apr 1949): President Truman signs the collective-defence pact in Washington', whereas the photograph visibly shows US Secretary of State Dean Acheson seated and signing the treaty while President Truman stands behind him watching.",
+      "suggested_fix": "Update the caption to: 'NATO Signed (4 Apr 1949): US Secretary of State Dean Acheson signs the collective-defence pact in Washington as President Truman looks on.'"
+    },
+    {
+      "pass": "B_INTERIOR",
+      "severity": "MED",
+      "page": 12,
+      "category": "historical_fact_error",
+      "finding": "The EXAM KEY TAKEAWAY states 'After the Berlin Blockade ended in May 1949, NATO (April 1949) and the Warsaw Pact (May 1955) turned Europe’s political divide...', which is chronologically contradictory because NATO was formed in April 1949 before the blockade ended on 12 May 1949.",
+      "suggested_fix": "Revise to: 'Following the Berlin Blockade (1948–49), NATO (April 1949) and the Warsaw Pact (May 1955) turned Europe’s political divide into two rival armed alliances facing each other in Germany.'"
+    },
+    {
+      "pass": "B_INTERIOR",
+      "severity": "LOW",
+      "page": 15,
+      "category": "historical_fact_error",
+      "finding": "Comparison table Row 1 states 'Imre Nagy replaced Stalinist Mátyás Rákosi', which conflates party and government roles and omits Ernő Gerő (who replaced Rákosi in July 1956, while Nagy became PM in October 1956).",
+      "suggested_fix": "Revise to 'Imre Nagy replaced hardline Stalinist leadership (following Mátyás Rákosi’s ÁVH terror)' or 'Imre Nagy became PM after hardliners Mátyás Rákosi and Ernő Gerő'."
+    },
+    {
+      "pass": "B_INTERIOR",
+      "severity": "MED",
+      "page": 16,
+      "category": "historical_fact_error",
+      "finding": "Top timeline Step 4 is headed '4 · JUN 1963' and states 'Ultimatum dropped; JFK “Ich bin ein Berliner”', incorrectly placing the withdrawal of Khrushchev's Berlin Ultimatum in June 1963 rather than October 1961.",
+      "suggested_fix": "Change the Step 4 header to '4 · 1961–63' or move 'Ultimatum dropped' to Step 3 ('AUG–OCT 1961') and keep Step 4 focused on 'JUN 1963 · JFK “Ich bin ein Berliner” speech'."
+    },
+    {
+      "pass": "B_INTERIOR",
+      "severity": "MED",
+      "page": 17,
+      "category": "image_crop_or_mismatch",
+      "finding": "Multiple map labels overlap map symbols/lines: the red Brandenburg Gate marker dot sits directly on top of 'Aug' in 'Sealed 13 Aug 1961'; the outer wall/border line cuts through '(British Sector)' under 'Gatow Airfield'; and the inner-city wall line cuts through 'R. Spree'.",
+      "suggested_fix": "Nudge the 'Brandenburg Gate / Sealed 13 Aug 1961', 'Gatow Airfield (British Sector)', and 'R. Spree' text labels slightly clear of the marker dot and wall lines in the GIS map."
+    },
+    {
+      "pass": "B_INTERIOR",
+      "severity": "MED",
+      "page": 18,
+      "category": "historical_fact_error",
+      "finding": "Section 1 states under 'Cuban Revolution (Jan 1959)' that 'Washington cut sugar buys & refused recognition.' Historically, the US formally recognised Castro's government on 7 January 1959 and later cut the sugar quota (July 1960) and broke off diplomatic relations (January 1961).",
+      "suggested_fix": "Revise to 'Washington cut sugar buys & broke off diplomatic ties (Jan 1961)' or 'cut sugar buys & severed relations'."
+    },
+    {
+      "pass": "B_INTERIOR",
+      "severity": "LOW",
+      "page": 18,
+      "category": "typo_or_grammar",
+      "finding": "Section 1 bullet 2 contains awkward wording: 'Castro sought protection right 90 miles off Florida.'",
+      "suggested_fix": "Change 'right 90 miles off Florida' to 'just 90 miles off Florida'."
+    },
+    {
+      "pass": "B_INTERIOR",
+      "severity": "LOW",
+      "page": 21,
+      "category": "typo_or_grammar",
+      "finding": "Section 1 bullet 3 uses US English 'toward' ('alarming Moscow about drift toward Western trade') instead of standard UK English 'towards'.",
+      "suggested_fix": "Change 'toward' to 'towards' to maintain consistent British English throughout."
+    },
+    {
+      "pass": "B_INTERIOR",
+      "severity": "MED",
+      "page": 24,
+      "category": "historical_fact_error",
+      "finding": "In Competing Perspectives, the right-hand column is titled 'SOVIET & DISSIDENT PERSPECTIVES', but both bullet points solely reflect the Soviet government's viewpoint ('Won formal Western recognition of East Germany...' and 'Resented Carter’s human-rights letters as interference inside Soviet internal affairs'), the second of which directly contradicts the perspective of Soviet dissidents.",
+      "suggested_fix": "Rename the column heading to 'SOVIET PERSPECTIVES' (or 'SOVIET / KREMLIN PERSPECTIVES'), or add a distinct point reflecting how dissidents welcomed Basket 3 and Carter's support."
+    },
+    {
+      "pass": "B_INTERIOR",
+      "severity": "LOW",
+      "page": 26,
+      "category": "typo_or_grammar",
+      "finding": "Exam Verdict heading uses US English 'Toward' in 'SDI Forced Moscow Toward Reform'.",
+      "suggested_fix": "Change 'Toward' to British English 'Towards' ('SDI Forced Moscow Towards Reform')."
+    },
+    {
+      "pass": "B_INTERIOR",
+      "severity": "LOW",
+      "page": 28,
+      "category": "typo_or_grammar",
+      "finding": "Under 'SOVIET / GORBACHEV PERSPECTIVES', the second bullet shifts to present tense ('Argues dropping the Brezhnev Doctrine...') while the preceding bullet ('Saw...') and both US perspective bullets ('Credited...', 'Celebrated...') use past tense.",
+      "suggested_fix": "Change 'Argues' to 'Argued' to maintain parallel past tense across the Competing Perspectives bullets."
+    },
+    {
+      "pass": "B_INTERIOR",
+      "severity": "LOW",
+      "page": 30,
+      "category": "historical_fact_error",
+      "finding": "Timeline box 3 ('3 · JUL 1991') states 'Baltics declare exit', which misdates Baltic independence declarations (Lithuania declared independence in March 1990; Estonia and Latvia declared full independence during the August 1991 coup), conflicting with the more accurate '1990–91' and 'Lithuania (Mar 90)' dates on p. 31.",
+      "suggested_fix": "Change box 3 to 'Warsaw Pact dissolved; Baltics break away (1990–91)' or 'Warsaw Pact dissolved; Baltic exit accelerates' to align with p. 31."
+    },
+    {
+      "pass": "B_INTERIOR",
+      "severity": "MED",
+      "page": 31,
+      "category": "caption_photo_conflict",
+      "finding": "Under KEY MAP LOCATIONS, bullet 3 states '15 pink republics: Replaced one superpower from Ukraine to Kazakhstan', which contradicts the map colouring: only 12 former Soviet republics are shaded pink, while the 3 Baltic states (Estonia, Latvia, Lithuania) are shaded orange (as noted in bullet 1).",
+      "suggested_fix": "Revise bullet 3 to '12 pink republics (+ 3 orange Baltics = 15): Replaced one superpower from Ukraine to Kazakhstan.'"
+    },
+    {
+      "pass": "B_INTERIOR",
+      "severity": "MED",
+      "page": 31,
+      "category": "image_crop_or_mismatch",
+      "finding": "In MAP KEY · MAP 8, the light blue-grey fill swatch is labelled 'NATO Western Europe', but the map uses that exact same fill for neutral and non-aligned states (Finland, Sweden, Austria, Switzerland, Ireland, and Communist Yugoslavia), inaccurately grouping them as NATO members.",
+      "suggested_fix": "Either recolour neutral/non-aligned states in a distinct neutral tint or relabel the swatch 'Western & Non-Aligned Europe (NATO & neutral)'."
+    },
+    {
+      "pass": "B_INTERIOR",
+      "severity": "LOW",
+      "page": 35,
+      "category": "typo_or_grammar",
+      "finding": "Under 'Zero Vietnam War (1954–75)', uses US English 'toward' ('pushing the USA toward 1970s Détente') instead of British English 'towards'.",
+      "suggested_fix": "Change 'toward' to 'towards'."
+    },
+    {
+      "pass": "B_INTERIOR",
+      "severity": "LOW",
+      "page": 36,
+      "category": "historical_fact_error",
+      "finding": "George Kennan's subtitle reads 'US DIPLOMAT IN MOSCOW · 1946–47', but Kennan served in Moscow from 1944 to April 1946 (by 1947 he was in Washington heading the Policy Planning Staff).",
+      "suggested_fix": "Change subtitle to 'US DIPLOMAT IN MOSCOW · 1944–46' (or 'US DIPLOMAT · 1946–47')."
+    },
+    {
+      "pass": "B_INTERIOR",
+      "severity": "LOW",
+      "page": 36,
+      "category": "historical_fact_error",
+      "finding": "Nikita Khrushchev's subtitle reads 'SOVIET PREMIER · 1953–64', whereas he was First Secretary from 1953–64 and only became Premier in 1958.",
+      "suggested_fix": "Change subtitle to 'SOVIET LEADER · 1953–64' (or 'FIRST SECRETARY OF USSR · 1953–64')."
+    },
+    {
+      "pass": "B_INTERIOR",
+      "severity": "MED",
+      "page": 38,
+      "category": "historical_fact_error",
+      "finding": "Under Pillar 1 ('1941–1943 Grand Alliance & Tehran'), Grade 8–9 Detail lists 'Clashing Attitudes of Stalin, Truman and Churchill', anachronistically placing Truman in 1941–43 instead of Roosevelt.",
+      "suggested_fix": "Change 'Truman' to 'Roosevelt' (i.e. 'Clashing Attitudes of Stalin, Roosevelt and Churchill')."
+    },
+    {
+      "pass": "B_INTERIOR",
+      "severity": "MED",
+      "page": 40,
+      "category": "typo_or_grammar",
+      "finding": "Under 'GOING DEEPER — 2 STRETCH ANSWERS', item 2 reads 'Britain's Withdrawal from Greece (Feb 1947): That pledge ended US peacetime isolationism and committed America to Europe's security.' — 'That pledge' has no antecedent because Britain's withdrawal was not a pledge (it triggered the Truman Doctrine).",
+      "suggested_fix": "Revise to 'Britain's Withdrawal from Greece (Feb 1947): Triggered the Truman Doctrine, ending US peacetime isolationism and committing America to Europe's security.'"
+    },
+    {
+      "pass": "B_INTERIOR",
+      "severity": "MED",
+      "page": 44,
+      "category": "historical_fact_error",
+      "finding": "Pillar 2 Key Fact 3 reads '3. Kádár & Nagy executed', which implies János Kádár was also executed; Kádár was installed as Hungary's pro-Soviet leader and only Imre Nagy was executed.",
+      "suggested_fix": "Change bullet 3 to '3. Kádár installed; Nagy executed'."
+    },
+    {
+      "pass": "B_INTERIOR",
+      "severity": "MED",
+      "page": 44,
+      "category": "historical_fact_error",
+      "finding": "Pillar 3 summary states 'America offered no military rescue, only United Nations protests, aid, and Olympic boycotts', falsely attributing the 1956 Melbourne Olympic boycotts to the USA (the US competed; only the Netherlands, Spain, and Switzerland boycotted over Hungary).",
+      "suggested_fix": "Reword to separate US actions from European boycotts, e.g. 'America offered no military rescue, only United Nations protests and aid, while some European nations boycotted the Olympics.'"
+    },
+    {
+      "pass": "B_INTERIOR",
+      "severity": "LOW",
+      "page": 46,
+      "category": "typo_or_grammar",
+      "finding": "Pillar 3 Grade 8–9 Detail reads '120,000 Crowds Greeted Kennedy (1963)' and bottom stats read '120k crowds cheered JFK (63)', which grammatically denotes 120,000 separate crowds rather than a crowd of 120,000 people.",
+      "suggested_fix": "Change to 'Crowds of 120,000 Greeted Kennedy (1963)' and '120k crowd cheered JFK (63)'."
+    },
+    {
+      "pass": "B_INTERIOR",
+      "severity": "LOW",
+      "page": 48,
+      "category": "historical_fact_error",
+      "finding": "Pillar 1 summary states 'US refusal to recognise Fidel Castro's government'; the USA formally recognised Castro's government in January 1959 before severing diplomatic relations in January 1961.",
+      "suggested_fix": "Change to 'US hostility to Fidel Castro's government' or 'US severance of ties with Fidel Castro's government'."
+    },
+    {
+      "pass": "B_INTERIOR",
+      "severity": "LOW",
+      "page": 56,
+      "category": "typo_or_grammar",
+      "finding": "Under 'MODEL VERDICT (PILLAR 3)', 'SDI Forced Moscow Toward Reform' uses US English 'Toward' instead of standard British English 'Towards'.",
+      "suggested_fix": "Change 'Toward' to 'Towards' ('SDI Forced Moscow Towards Reform')."
+    },
+    {
+      "pass": "B_INTERIOR",
+      "severity": "MED",
+      "page": 64,
+      "category": "typo_or_grammar",
+      "finding": "Top-right running header reads \"QUESTIONS 1–10\" and the title-right badge reads \"Q1–10\", conflicting with the actual numbered questions on the page (\"21.\" to \"30.\").",
+      "suggested_fix": "Update the running header to \"QUESTIONS 21–30\" and the title-right badge to \"Q21–30\" (or renumber the questions 1–10 if KT 2 resets numbering, ensuring consistency with the Answer Key on p. 70)."
+    },
+    {
+      "pass": "B_INTERIOR",
+      "severity": "LOW",
+      "page": 65,
+      "category": "typo_or_grammar",
+      "finding": "Inconsistent straight vs curly apostrophes: Q35 (\"Dubček's\") and Q40 (\"Prague's\") use straight ASCII apostrophes whereas Q37 and Q38 (\"Dubček’s\") use curly typographic apostrophes.",
+      "suggested_fix": "Standardise all apostrophes to curly typographic apostrophes across the quiz."
+    },
+    {
+      "pass": "B_INTERIOR",
+      "severity": "LOW",
+      "page": 66,
+      "category": "typo_or_grammar",
+      "finding": "US English preposition in Q44: \"pushed both superpowers toward Détente\".",
+      "suggested_fix": "Change \"toward\" to British English \"towards\"."
+    },
+    {
+      "pass": "B_INTERIOR",
+      "severity": "LOW",
+      "page": 67,
+      "category": "historical_fact_error",
+      "finding": "Q58 asks \"On what date did Mikhail Gorbachev resign and the Soviet Union formally dissolve?\" (paired with \"25 December 1991\" on p. 71). Gorbachev resigned on 25 December 1991, whereas the Supreme Soviet formally dissolved the USSR on 26 December 1991.",
+      "suggested_fix": "Reword Q58 to \"On what date did Mikhail Gorbachev resign, signalling the end of the Soviet Union?\" (or note 25–26 December 1991 in the answer key)."
+    },
+    {
+      "pass": "B_INTERIOR",
+      "severity": "LOW",
+      "page": 70,
+      "category": "typo_or_grammar",
+      "finding": "Inconsistent terminal punctuation on full-sentence answers (answers 18, 33, 36, and 37 end with a full stop while answers 4, 14, 16, 19, 20, 22, 34, 35, 39, and 40 do not), and US English \"toward Moscow\" in answer 38.",
+      "suggested_fix": "Standardise terminal full stops across all answer items and change \"toward\" to \"towards\" in answer 38."
+    },
+    {
+      "pass": "B_INTERIOR",
+      "severity": "LOW",
+      "page": 71,
+      "category": "typo_or_grammar",
+      "finding": "Inconsistent terminal punctuation on full-sentence answers: answers 42, 61, and 71 end with a full stop while other full-sentence answers (43, 59, 62, 63, 67, and 80) do not.",
+      "suggested_fix": "Standardise terminal full stops across all answer items."
+    },
+    {
+      "pass": "B_INTERIOR",
+      "severity": "LOW",
+      "page": 72,
+      "category": "typo_or_grammar",
+      "finding": "US English preposition in the Mini Grade 8–9 Upgrade box: \"pushed Gorbachev toward arms cuts.\"",
+      "suggested_fix": "Change \"toward\" to British English \"towards\"."
+    },
+    {
+      "pass": "B_INTERIOR",
+      "severity": "LOW",
+      "page": 73,
+      "category": "typo_or_grammar",
+      "finding": "Question 2 header states '~12 MINS' for the 8-mark Analytical Narrative, which conflicts with the 55-minute exam clock on p. 77 ('Q2 Narrative · 15m') and the Command-Word Cheat Sheet on p. 80 ('Q2 Narrative · 8 MARKS · ~15 MINS').",
+      "suggested_fix": "Update the Question 2 timing on p. 73 to '~15 MINS' (and optionally Q3 to '~11 MINS') to match pp. 77 and 80."
+    },
+    {
+      "pass": "B_INTERIOR",
+      "severity": "LOW",
+      "page": 74,
+      "category": "historical_fact_error",
+      "finding": "The page banner and title state '1941–1949' ('PART 1 OF 4 · KT 1A · 1941–1949' / 'Fillable Visual Knowledge Organiser: 1941–1949'), but row 1.3 covers '1948–55', including H-bombs and the Warsaw Pact (1955).",
+      "suggested_fix": "Change the banner and title date range on p. 74 from '1941–1949' to '1941–1955' so it matches row 1.3 and bridges cleanly to p. 75 (1956–)."
+    },
+    {
+      "pass": "B_INTERIOR",
+      "severity": "LOW",
+      "page": 75,
+      "category": "historical_fact_error",
+      "finding": "The page banner and title state '1956–1963' ('PART 2 OF 4 · KT 1B–2A · 1956–1963' / 'Fillable Visual Knowledge Organiser: 1956–1963'), but row 2.2 extends to 1968 ('2.2 · 1959–68', including OST 1967 and NPT 1968).",
+      "suggested_fix": "Change the banner and title date range on p. 75 from '1956–1963' to '1956–1968' to match row 2.2."
+    },
+    {
+      "pass": "B_INTERIOR",
+      "severity": "MED",
+      "page": 78,
+      "category": "caption_photo_conflict",
+      "finding": "The Picture Credits & Rights Register lists 'Prague Invasion Aerial/Street Photo (1968)' on PG 15 alongside 'Soviet Tank in Budapest Square (1956)'. Per p. 75, pp. 14–15 cover the 1956 Hungarian Uprising, whereas the 1968 Prague Invasion is on pp. 22–23 (per p. 76).",
+      "suggested_fix": "Verify p. 15: if a 1968 Prague photo was mistakenly placed on the 1956 Hungary spread, replace it with a 1956 Budapest photo; if it is actually on p. 22 or p. 23, correct the PG number in the p. 78 register."
+    },
+    {
+      "pass": "B_INTERIOR",
+      "severity": "LOW",
+      "page": 80,
+      "category": "typo_or_grammar",
+      "finding": "In 'Edition & Publication Details', 'Standard Color' uses US spelling ('Color') on the same line as British English 'First Full-Colour Edition'.",
+      "suggested_fix": "Change 'Standard Color' to 'Standard Colour' for consistent British English spelling."
+    },
+    {
+      "pass": "C_QUIZ_PARITY",
+      "severity": "MED",
+      "page": 65,
+      "question_number": 32,
+      "category": "quiz_ambiguous",
+      "finding": "Same-page giveaway: Q32 asks 'Who replaced Antonín Novotný as First Secretary of the Czechoslovak Communist Party on 5 January 1968?' (A32: 'Alexander Dubček'), but Q31 immediately above it ('Which political right did Dubček restore in spring 1968...') as well as Q33, Q35, Q37, and Q38 on the same page explicitly name 'Dubček'.",
+      "suggested_fix": "Move Q32 to the start of the Czechoslovakia sequence (before any question naming Dubček), or replace Q32 with a question not given away on the same page (e.g., asking for the slogan 'Socialism with a human face' or the date of the Warsaw Pact invasion)."
+    },
+    {
+      "pass": "C_QUIZ_PARITY",
+      "severity": "MED",
+      "page": 65,
+      "question_number": 31,
+      "category": "quiz_ambiguous",
+      "finding": "Same-page giveaway: Q31 asks 'Which political right did Dubček restore in spring 1968 that alarmed Moscow most?' (A31: 'Ending press, radio, and TV censorship'), while Q35 on the same page explicitly states 'How did abolishing censorship unintentionally undermine Dubček's efforts to reassure Kremlin leaders?'.",
+      "suggested_fix": "Reword Q35 to avoid giving away Q31's answer (e.g., 'How did Dubček's domestic media freedoms unintentionally undermine his efforts to reassure Kremlin leaders?') or test a different Prague Spring reform in Q31."
+    },
+    {
+      "pass": "C_QUIZ_PARITY",
+      "severity": "MED",
+      "page": 63,
+      "question_number": 14,
+      "category": "quiz_answer_error",
+      "finding": "Stem-to-key mismatch: Q14 asks 'How did Western economic zone mergers between 1947 and 1949 deepen Germany's political division?', whereas A14 (p. 70) answers 'The Berlin Blockade killed hopes of uniting Germany, creating the FRG and GDR' without explaining how the zone mergers (Bizonia and Trizonia) caused the blockade or led directly to the creation of the FRG and GDR.",
+      "suggested_fix": "Update A14 to directly address the mergers: 'Merging Western zones into Bizonia and Trizonia provoked the Berlin Blockade and led to the creation of separate states (FRG and GDR)'."
+    },
+    {
+      "pass": "C_QUIZ_PARITY",
+      "severity": "LOW",
+      "page": 64,
+      "question_number": "21–80",
+      "category": "quiz_numbering_mismatch",
+      "finding": "On pp. 64–69, the top-right running headers and sub-headers reset to 'QUESTIONS 1–10' / 'Q1–10' and 'QUESTIONS 11–20' / 'Q11–20' for KT 2, KT 3, and MIXED, which conflicts with the continuous question numbering (21–80) printed on the questions themselves and in the Answer Key (pp. 70–71).",
+      "suggested_fix": "Update the page headers and sub-headers on pp. 64–69 to match the continuous numbering ('QUESTIONS 21–30' / 'Q21–30' through 'QUESTIONS 71–80' / 'Q71–80')."
+    }
+  ]
+}

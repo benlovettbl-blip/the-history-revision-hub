@@ -5853,12 +5853,13 @@ export default {
           "options": [
             "Fourteen Western imperial nations",
             "Three Western imperial nations",
-            "Twenty-eight nations",
-            "Fifty nations"
+            "Twenty-eight Western imperial nations",
+            "Fifty Western imperial nations"
           ],
           "answer": "Fourteen Western imperial nations",
           "a": "Fourteen Western imperial nations",
-          "explanation": "Delegates from fourteen Western imperial powers negotiated African borders around diplomatic tables in Berlin."
+          "explanation": "Delegates from fourteen Western imperial powers negotiated African borders around diplomatic tables in Berlin.",
+          "correct": 0
         },
         {
           "stage": 1,
@@ -8969,14 +8970,15 @@ export default {
           "question": "Which colony became independent Ghana under Kwame Nkrumah in March 1957?",
           "options": [
             "The Gold Coast",
-            "Kenya",
-            "Nigeria",
-            "Jamaica"
+            "Sierra Leone",
+            "Northern Rhodesia",
+            "British Guiana"
           ],
           "answer": "The Gold Coast",
           "explanation": "In March 1957, Kwame Nkrumah led the Gold Coast to become independent Ghana, the first Black African colony to win self-rule.",
           "q": "Which colony became independent Ghana under Kwame Nkrumah in March 1957?",
-          "a": "The Gold Coast"
+          "a": "The Gold Coast",
+          "correct": 0
         },
         {
           "stage": 4,

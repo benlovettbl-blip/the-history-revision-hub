@@ -919,7 +919,7 @@ window.UNIT_DATA = {
             "That the city had no past"
           ],
           "answer": "That the city had no past",
-          "explanation": "Map regression proves even a 1967 new town rests on layered Roman, medieval, canal, and railway history.",
+          "explanation": "Outsiders joked that 1967 Milton Keynes had no past, but map regression challenges that myth by revealing older railway, canal, and village layers beneath.",
           "correct": 3,
           "q": "What was the main national myth challenged by Enquiry 1?",
           "a": "That the city had no past",
@@ -2864,10 +2864,10 @@ window.UNIT_DATA = {
         {
           "question": "Which free archive stores roughly 50,000 public wartime memories from across Britain and Northern Ireland?",
           "options": [
-            "Open Domesday Online",
-            "National Tithe Viewer",
+            "Open Domesday Online Medieval Survey",
+            "National Tithe Map and Apportionment Viewer",
             "Northern Ireland War Memorial and CWGC",
-            "FreeBMD Vital Records"
+            "FreeBMD Civil Registration Vital Records"
           ],
           "answer": "Northern Ireland War Memorial and CWGC",
           "explanation": "BBC WW2 People’s War preserves first-hand civilian and service accounts searchable by town.",
@@ -4826,16 +4826,16 @@ window.UNIT_DATA = {
         {
           "question": "Which word in Dundas’s 1792 abolition motion sparked intense modern debate?",
           "options": [
-            "Slowing abolition",
-            "Immediate",
-            "Permanent",
-            "Voluntary"
+            "Gradual abolition",
+            "Immediate abolition",
+            "Permanent abolition",
+            "Voluntary abolition"
           ],
-          "answer": "Slowing abolition",
+          "answer": "Gradual abolition",
           "explanation": "Dundas’s amendment for “gradual” abolition delayed the end of the slave trade.",
           "correct": 0,
           "q": "Which word in Dundas’s 1792 abolition motion sparked intense modern debate?",
-          "a": "Slowing abolition",
+          "a": "Gradual abolition",
           "stage": 4,
           "tier": "recall"
         },

@@ -637,10 +637,10 @@
           "question": "Where were the coastal homelands of Jutland, Angeln, and Saxony located?",
           "q": "Where were the coastal homelands of Jutland, Angeln, and Saxony located?",
           "options": [
-            "Southern Spain and Italy",
+            "Southern Spain and northern Italy",
             "Modern Denmark and northern Germany",
-            "North Africa and Egypt",
-            "Iceland and Greenland"
+            "Northern Africa and ancient Egypt",
+            "Iceland and southern Greenland"
           ],
           "correct": 1,
           "answer": "Modern Denmark and northern Germany",
@@ -742,9 +742,9 @@
           "q": "Who sat by the hearth fire inside a grand rectangular timber mead hall sharing honey mead and gold rings?",
           "options": [
             "A warrior king called a cyning",
-            "An Egyptian vizier",
-            "A Roman centurion",
-            "A Norman duke"
+            "A royal adviser called a vizier",
+            "A Roman officer called a centurion",
+            "A Norman noble called a baron"
           ],
           "correct": 0,
           "answer": "A warrior king called a cyning",
@@ -1800,14 +1800,14 @@
           "question": "Which famous coastal monastery did Aidan found beside Christian King Oswald in AD 635?",
           "q": "Which famous coastal monastery did Aidan found beside Christian King Oswald in AD 635?",
           "options": [
-            "Lindisfarne (Holy Island)",
+            "Lindisfarne on Holy Island",
             "Westminster Abbey in London",
             "Battle Abbey near Hastings",
-            "Tamworth Castle"
+            "Tamworth Castle in Mercia"
           ],
           "correct": 0,
-          "answer": "Lindisfarne (Holy Island)",
-          "a": "Lindisfarne (Holy Island)",
+          "answer": "Lindisfarne on Holy Island",
+          "a": "Lindisfarne on Holy Island",
           "explanation": "Beside King Oswald, Aidan founded Lindisfarne Priory on tidal Holy Island off the Northumbrian coast."
         },
         {
@@ -1893,10 +1893,10 @@
           "question": "Which scholar-monk at Jarrow finished his History of the English Church and People in AD 731?",
           "q": "Which scholar-monk at Jarrow finished his History of the English Church and People in AD 731?",
           "options": [
-            "Basil Brown",
-            "Bishop Odo",
+            "Monk Augustine",
+            "King Raedwald",
             "Venerable Bede",
-            "Guthrum"
+            "Viking Guthrum"
           ],
           "correct": 2,
           "answer": "Venerable Bede",
@@ -3731,9 +3731,9 @@
           "q": "When did Viking leader Guthrum launch his surprise winter attack on Chippenham in Wessex?",
           "options": [
             "January AD 878, right after Twelfth Night",
-            "June AD 793, during midsummer",
-            "October 1066, after harvest",
-            "May AD 597, at Easter"
+            "June AD 793, right in the middle of summer",
+            "October AD 1066, just after the harvest",
+            "May AD 597, right after Easter Sunday"
           ],
           "correct": 0,
           "answer": "January AD 878, right after Twelfth Night",
@@ -3745,10 +3745,10 @@
           "question": "Where did King Alfred hide safely with a small band of followers in early AD 878?",
           "q": "Where did King Alfred hide safely with a small band of followers in early AD 878?",
           "options": [
-            "Inside Edinburgh Castle",
+            "Inside a royal fort up in northern Scotland",
             "On Athelney deep in the Somerset marshes",
-            "Across the sea in Rome",
-            "Underneath London Bridge"
+            "Across the sea in the walled city of Rome",
+            "Inside a secret hideout near London Bridge"
           ],
           "correct": 1,
           "answer": "On Athelney deep in the Somerset marshes",
@@ -4822,14 +4822,14 @@
           "question": "What winter pastime and evening board game did Jorvik families enjoy after work?",
           "q": "What winter pastime and evening board game did Jorvik families enjoy after work?",
           "options": [
-            "Playing Senet and riding camels",
-            "Watching gladiators in amphitheatres",
-            "Jousting in plate armour",
-            "Carved bone ice-skates and the board game hnefatafl"
+            "Riding desert camels and playing the game Senet",
+            "Watching Roman gladiators fight in amphitheatres",
+            "Jousting on warhorses in heavy steel plate armour",
+            "Bone ice-skates and the board game hnefatafl"
           ],
           "correct": 3,
-          "answer": "Carved bone ice-skates and the board game hnefatafl",
-          "a": "Carved bone ice-skates and the board game hnefatafl",
+          "answer": "Bone ice-skates and the board game hnefatafl",
+          "a": "Bone ice-skates and the board game hnefatafl",
           "explanation": "Families glided across frozen rivers on polished bone ice-skates and played tactical hnefatafl (\"King’s Table\") by the hearth."
         },
         {
@@ -4977,9 +4977,9 @@
           "q": "Which everyday modern English words came directly from the Vikings’ Old Norse language?",
           "options": [
             "Sky, window, egg, knife, husband, and Thursday",
-            "Pharaoh, pyramid, and papyrus",
-            "Castle, parliament, and beef",
-            "Aqueduct, villa, and centurion"
+            "Pharaoh, pyramid, mummy, sphinx, and papyrus",
+            "Castle, parliament, baron, mutton, and beef",
+            "Aqueduct, villa, forum, toga, and centurion"
           ],
           "correct": 0,
           "answer": "Sky, window, egg, knife, husband, and Thursday",
@@ -5881,13 +5881,13 @@
           "q": "What was \"Danegeld\", paid in huge amounts by King Aethelred from AD 991?",
           "options": [
             "A special silver tax collected in Wessex to pay for building tall Westminster Abbey",
-            "Silver bribes (\"Dane-gold\") paid to try to make raiding Danish fleets sail away",
+            "Silver bribes paid to try to make raiding Danish fleets sail away",
             "Twisted gold rings given to poets inside royal timber mead halls at West Stow",
-            "Arabic coins used only in Baghdad"
+            "Arabic silver coins traded only in distant markets inside Baghdad"
           ],
           "correct": 1,
-          "answer": "Silver bribes (\"Dane-gold\") paid to try to make raiding Danish fleets sail away",
-          "a": "Silver bribes (\"Dane-gold\") paid to try to make raiding Danish fleets sail away",
+          "answer": "Silver bribes paid to try to make raiding Danish fleets sail away",
+          "a": "Silver bribes paid to try to make raiding Danish fleets sail away",
           "explanation": "Paying silver Danegeld failed because raiders simply sailed back demanding even heavier silver payments!"
         },
         {

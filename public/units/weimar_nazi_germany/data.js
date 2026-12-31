@@ -2775,14 +2775,15 @@ const unitData = {
           "question": "Why did French and Belgian troops invade the Ruhr in January 1923?",
           "q": "Why did French and Belgian troops invade the Ruhr in January 1923?",
           "options": [
-            "To steal German weapons stored there",
-            "Because Germany missed coal and timber payments toward its £6.6 billion bill",
-            "To stop a communist uprising in the region",
-            "To force Germany to sign the Treaty of Versailles"
+            "To confiscate hidden German artillery and rifles stored there",
+            "Because Germany missed coal and timber reparations payments",
+            "To crush a violent communist uprising across the Rhineland",
+            "To force the Weimar government to sign the Versailles treaty"
           ],
-          "answer": "Because Germany missed coal and timber payments toward its £6.6 billion bill",
-          "a": "Because Germany had failed to pay its scheduled reparations",
-          "explanation": "Denounced across the political spectrum as a humiliating diktat, the treaty enforced the punitive Article 231 War Guilt clause, requiring Germany to accept sole moral responsibility for the war and justifying astronomical £6.6 billion reparations payments to Allied powers."
+          "answer": "Because Germany missed coal and timber reparations payments",
+          "a": "Because Germany missed coal and timber reparations payments",
+          "explanation": "Denounced across the political spectrum as a humiliating diktat, the treaty enforced the punitive Article 231 War Guilt clause, requiring Germany to accept sole moral responsibility for the war and justifying astronomical £6.6 billion reparations payments to Allied powers.",
+          "correct": 1
         },
         {
           "stage": 3,
@@ -2834,14 +2835,15 @@ const unitData = {
           "question": "How did the Weimar government successfully defeat the Kapp Putsch?",
           "q": "How did the Weimar government successfully defeat the Kapp Putsch?",
           "options": [
-            "They asked the French army for help",
-            "They called on the workers of Berlin to launch a General Strike",
-            "They ordered the Freikorps to attack the rebels",
-            "They surrendered to Wolfgang Kapp"
+            "They appealed to the French army for military intervention",
+            "They called on Berlin workers to launch a general strike",
+            "They ordered loyal Freikorps units to attack the rebels",
+            "They surrendered Berlin and negotiated with Wolfgang Kapp"
           ],
-          "answer": "They called on the workers of Berlin to launch a General Strike",
-          "a": "They called on the workers of Berlin to launch a General Strike",
-          "explanation": "The republic was rescued not by the military, but by a massive nationwide Berlin general strike called by trade unions, which paralysed gas, water, and transport services, causing the putsch to collapse within four days."
+          "answer": "They called on Berlin workers to launch a general strike",
+          "a": "They called on Berlin workers to launch a general strike",
+          "explanation": "The republic was rescued not by the military, but by a massive nationwide Berlin general strike called by trade unions, which paralysed gas, water, and transport services, causing the putsch to collapse within four days.",
+          "correct": 1
         },
         {
           "stage": 1,
@@ -6691,14 +6693,15 @@ const unitData = {
           "question": "What major welfare law was passed in 1927 to protect workers?",
           "q": "What major welfare law was passed in 1927 to protect workers?",
           "options": [
-            "The Rent Tax Act",
-            "The Dawes Plan",
+            "The National Rent Control Act",
+            "The Dawes Reparations Plan",
             "The Unemployment Insurance Act",
-            "The Workers' Rights Bill"
+            "The Weimar Workers' Rights Bill"
           ],
           "answer": "The Unemployment Insurance Act",
           "a": "The Unemployment Insurance Act",
-          "explanation": "In 1927, the Reichstag passed landmark 1927 Unemployment Insurance legislation, guaranteeing weekly state benefits to over seventeen million workers during periods of temporary unemployment."
+          "explanation": "In 1927, the Reichstag passed landmark 1927 Unemployment Insurance legislation, guaranteeing weekly state benefits to over seventeen million workers during periods of temporary unemployment.",
+          "correct": 2
         },
         {
           "stage": 1,
@@ -6747,14 +6750,15 @@ const unitData = {
           "question": "What term was used by the media to describe young, independent, fashion-conscious women in the 1920s?",
           "q": "What term was used by the media to describe young, independent, fashion-conscious women in the 1920s?",
           "options": [
-            "The 'Liberated Woman'",
+            "The 'Free Woman'",
             "The 'Weimar Woman'",
-            "The 'New Woman' (Neue Frau)",
+            "The 'New Woman'",
             "The 'Modern Woman'"
           ],
-          "answer": "The 'New Woman' (Neue Frau)",
-          "a": "The 'New Woman' (Neue Frau)",
-          "explanation": "In major urban centres, young working women embraced the modern image of the Weimar 'New Woman', cutting their hair into short 'Bubikopf' bobs, smoking in public, and wearing fashionable cosmetics."
+          "answer": "The 'New Woman'",
+          "a": "The 'New Woman'",
+          "explanation": "In major urban centres, young working women embraced the modern image of the Weimar 'New Woman', cutting their hair into short 'Bubikopf' bobs, smoking in public, and wearing fashionable cosmetics.",
+          "correct": 2
         },
         {
           "stage": 2,
@@ -6907,14 +6911,15 @@ const unitData = {
           "question": "What subjects did New Objectivity painters like Otto Dix and George Grosz depict to critique post-war Weimar society?",
           "q": "What subjects did New Objectivity painters like Otto Dix and George Grosz depict to critique post-war Weimar society?",
           "options": [
-            "Romanticised medieval knights and castles",
-            "Heroic portraits of Kaiser Wilhelm II",
-            "Idyllic Alpine peasant harvests",
-            "Crippled trench beggars beside fat profiteers, generals, and dancers"
+            "Romanticised medieval knights, castles, and heroic legends",
+            "Heroic imperial portraits of Kaiser Wilhelm II and princes",
+            "Idyllic Alpine peasant harvests and peaceful rural valleys",
+            "Wounded trench beggars beside profiteers, generals, and dancers"
           ],
-          "answer": "Crippled trench beggars beside fat profiteers, generals, and dancers",
-          "a": "Mutilated war veterans and corrupt industrialists",
-          "explanation": "Neue Sachlichkeit artists rejected romantic escapism, painting wounded trench amputees and greedy elites with stinging satirical realism."
+          "answer": "Wounded trench beggars beside profiteers, generals, and dancers",
+          "a": "Wounded trench beggars beside profiteers, generals, and dancers",
+          "explanation": "Neue Sachlichkeit artists rejected romantic escapism, painting wounded trench amputees and greedy elites with stinging satirical realism.",
+          "correct": 3
         },
         {
           "stage": 5,
@@ -8927,14 +8932,15 @@ const unitData = {
           "question": "What did Hitler officially rename the DAP to?",
           "q": "What did Hitler officially rename the DAP to?",
           "options": [
-            "The KPD / Communist Party of Germany",
-            "The SA / Sturmabteilung",
-            "The SDP / Social Democratic Party",
+            "The USPD / Independent Social Democratic Party",
+            "The DNVP / German National People's Party",
+            "The SPD / Social Democratic Party of Germany",
             "The NSDAP / National Socialist German Workers' Party"
           ],
           "answer": "The NSDAP / National Socialist German Workers' Party",
           "a": "The NSDAP / National Socialist German Workers' Party",
-          "explanation": "In summer 1920, Hitler directed an aggressive NSDAP party rebranding, renaming the organisation the National Socialist German Workers' Party to broaden its working-class appeal."
+          "explanation": "In summer 1920, Hitler directed an aggressive NSDAP party rebranding, renaming the organisation the National Socialist German Workers' Party to broaden its working-class appeal.",
+          "correct": 3
         },
         {
           "stage": 3,
@@ -9030,14 +9036,15 @@ const unitData = {
           "question": "What paramilitary street army did Hitler establish in 1921 to protect Nazi meetings and intimidate rivals?",
           "q": "What paramilitary street army did Hitler establish in 1921 to protect Nazi meetings and intimidate rivals?",
           "options": [
-            "The Sturmabteilung (SA or Brownshirts)",
-            "The Gestapo",
-            "The Reichswehr",
-            "The Freikorps Marinebrigade"
+            "The Sturmabteilung, or SA Brownshirts",
+            "The Gestapo secret state police force",
+            "The Reichswehr regular German army",
+            "The Freikorps Marinebrigade veterans"
           ],
-          "answer": "The Sturmabteilung (SA or Brownshirts)",
-          "a": "The Sturmabteilung (SA or Brownshirts)",
-          "explanation": "In 1921, Hitler established the Sturmabteilung (SA or Brownshirts) to serve as the party's paramilitary muscle."
+          "answer": "The Sturmabteilung, or SA Brownshirts",
+          "a": "The Sturmabteilung, or SA Brownshirts",
+          "explanation": "In 1921, Hitler established the Sturmabteilung (SA or Brownshirts) to serve as the party's paramilitary muscle.",
+          "correct": 0
         },
         {
           "stage": 5,
@@ -15205,14 +15212,15 @@ const unitData = {
           "question": "In November 1932, what did wealthy industrialists (like Hjalmar Schacht) send to Hindenburg?",
           "q": "In November 1932, what did wealthy industrialists (like Hjalmar Schacht) send to Hindenburg?",
           "options": [
-            "A threat to move their factories to France",
+            "A threat to relocate their steelworks and factories to France",
             "A formal petition urging him to appoint Hitler as Chancellor",
-            "A massive bribe of two million marks",
-            "A letter demanding he ban the Nazi Party"
+            "A secret cash bribe of two million marks for his re-election",
+            "A joint letter demanding he immediately outlaw the Nazi Party"
           ],
           "answer": "A formal petition urging him to appoint Hitler as Chancellor",
           "a": "A formal petition urging him to appoint Hitler as Chancellor",
-          "explanation": "In a brief ceremony before President Hindenburg, the solemn moment of Hitler sworn chancellor was completed as he took the constitutional oath of the Weimar Republic."
+          "explanation": "In a brief ceremony before President Hindenburg, the solemn moment of Hitler sworn chancellor was completed as he took the constitutional oath of the Weimar Republic.",
+          "correct": 1
         },
         {
           "stage": 5,
@@ -17229,13 +17237,14 @@ const unitData = {
           "q": "What was the name of the young Dutch communist blamed for the February 1933 Reichstag Fire?",
           "options": [
             "Marinus van der Lubbe",
-            "Ernst Röhm",
-            "Gregor Strasser",
-            "Heinrich Himmler"
+            "Kurt von Schleicher",
+            "Baldur von Schirach",
+            "Joachim von Ribbentrop"
           ],
           "answer": "Marinus van der Lubbe",
           "a": "Marinus van der Lubbe",
-          "explanation": "Inside the burning building, police arrested Marinus van der Lubbe, a young Dutch communist found half-naked carrying fire-lighters, who insisted he acted alone to protest capitalist oppression."
+          "explanation": "Inside the burning building, police arrested Marinus van der Lubbe, a young Dutch communist found half-naked carrying fire-lighters, who insisted he acted alone to protest capitalist oppression.",
+          "correct": 0
         },
         {
           "stage": 5,
@@ -19682,28 +19691,30 @@ const unitData = {
           "question": "Who headed the sinister SD intelligence security service established within the SS to monitor public opinion and uncover dissidents?",
           "q": "Who headed the sinister SD intelligence security service established within the SS to monitor public opinion and uncover dissidents?",
           "options": [
-            "Ernst Röhm",
-            "Otto Thierack",
+            "Julius Streicher",
+            "Otto Georg Thierack",
             "Reinhard Heydrich",
-            "Robert Ley"
+            "Joseph Goebbels"
           ],
           "answer": "Reinhard Heydrich",
           "a": "Reinhard Heydrich",
-          "explanation": "Under Heinrich Himmler, Reinhard Heydrich ran the SD intelligence service to gather surveillance on public attitudes and expose opposition across Germany."
+          "explanation": "Under Heinrich Himmler, Reinhard Heydrich ran the SD intelligence service to gather surveillance on public attitudes and expose opposition across Germany.",
+          "correct": 2
         },
         {
           "stage": 1,
           "question": "To over how many men had Heinrich Himmler's black-uniformed SS expanded by 1939?",
           "q": "To over how many men had Heinrich Himmler's black-uniformed SS expanded by 1939?",
           "options": [
-            "Five thousand men",
+            "Roughly twenty-five thousand men",
             "Over two hundred thousand men",
-            "Twenty-five thousand men",
-            "Three million men"
+            "Nearly seventy-five thousand men",
+            "Almost three million German men"
           ],
           "answer": "Over two hundred thousand men",
           "a": "Over two hundred thousand men",
-          "explanation": "Subjected to strict racial screening and ideological indoctrination, the Schutzstaffel grew from 50,000 members in 1933 to over 200,000 by 1939."
+          "explanation": "Subjected to strict racial screening and ideological indoctrination, the Schutzstaffel grew from 50,000 members in 1933 to over 200,000 by 1939.",
+          "correct": 1
         },
         {
           "stage": 2,
@@ -19844,11 +19855,12 @@ const unitData = {
             "The Treaty of Versailles",
             "The Locarno Pact",
             "The Munich Agreement",
-            "The Concordat (Reichskonkordat)"
+            "The Reich Concordat"
           ],
-          "answer": "The Concordat (Reichskonkordat)",
-          "a": "The Concordat (Reichskonkordat)",
-          "explanation": "In July 1933, the regime concluded the Reichskonkordat with the Vatican, guaranteeing religious freedom in exchange for Catholic political withdrawal."
+          "answer": "The Reich Concordat",
+          "a": "The Reich Concordat",
+          "explanation": "In July 1933, the regime concluded the Reichskonkordat with the Vatican, guaranteeing religious freedom in exchange for Catholic political withdrawal.",
+          "correct": 3
         },
         {
           "stage": 5,
@@ -21599,14 +21611,15 @@ const unitData = {
           "question": "In which city did the Nazis hold their massive, carefully choreographed annual rallies?",
           "q": "In which city did the Nazis hold their massive, carefully choreographed annual rallies?",
           "options": [
-            "Munich",
-            "Weimar",
-            "Berlin",
+            "Frankfurt",
+            "Stuttgart",
+            "Düsseldorf",
             "Nuremberg"
           ],
           "answer": "Nuremberg",
           "a": "Nuremberg",
-          "explanation": "The supreme theatrical expression of Nazi propaganda occurred at the Annual Nuremberg Rallies, staged every September on the Zeppelin Field grounds."
+          "explanation": "The supreme theatrical expression of Nazi propaganda occurred at the Annual Nuremberg Rallies, staged every September on the Zeppelin Field grounds.",
+          "correct": 3
         },
         {
           "stage": 3,
@@ -23802,12 +23815,13 @@ const unitData = {
           "options": [
             "The Edelweiss Pirates",
             "The Swing Youth",
-            "Sopade (SPD in Exile)",
+            "The Sopade executive",
             "The Freikorps"
           ],
-          "answer": "Sopade (SPD in Exile)",
-          "a": "Sopade (SPD in Exile)",
-          "explanation": "Operating from exile in Prague as Sopade, Social Democratic leaders compiled Deutschland-Berichte reports and smuggled camouflaged pamphlets (Tarnschriften) across the border."
+          "answer": "The Sopade executive",
+          "a": "The Sopade executive",
+          "explanation": "Operating from exile in Prague as Sopade, Social Democratic leaders compiled Deutschland-Berichte reports and smuggled camouflaged pamphlets (Tarnschriften) across the border.",
+          "correct": 2
         },
         {
           "stage": 2,
@@ -23974,28 +23988,30 @@ const unitData = {
           "question": "Which Protestant pastor co-founded the Confessing Church against Nazi interference before being imprisoned in Sachsenhausen and Dachau from July 1937?",
           "q": "Which Protestant pastor co-founded the Confessing Church against Nazi interference before being imprisoned in Sachsenhausen and Dachau from July 1937?",
           "options": [
-            "Pastor Martin Niemöller",
+            "Martin Niemöller",
             "Ludwig Müller",
             "Bernhard Rust",
             "Baldur von Schirach"
           ],
-          "answer": "Pastor Martin Niemöller",
-          "a": "Pastor Martin Niemöller",
-          "explanation": "Pastor Martin Niemöller co-founded the Pastors' Emergency League (1933) and Confessing Church (1934); over 800 pastors were arrested and Niemöller was jailed in camps from July 1937."
+          "answer": "Martin Niemöller",
+          "a": "Martin Niemöller",
+          "explanation": "Pastor Martin Niemöller co-founded the Pastors' Emergency League (1933) and Confessing Church (1934); over 800 pastors were arrested and Niemöller was jailed in camps from July 1937.",
+          "correct": 0
         },
         {
           "stage": 5,
           "question": "Which Protestant theologian and pastor engaged in active resistance against the regime, ultimately joining the anti-Hitler conspiracy?",
           "q": "Which Protestant theologian and pastor engaged in active resistance against the regime, ultimately joining the anti-Hitler conspiracy?",
           "options": [
-            "Ludwig Müller",
+            "Alfred Rosenberg",
             "Dietrich Bonhoeffer",
-            "Hanns Kerrl",
-            "Otto Thierack"
+            "Baldur von Schirach",
+            "Reinhard Heydrich"
           ],
           "answer": "Dietrich Bonhoeffer",
           "a": "Dietrich Bonhoeffer",
-          "explanation": "In Protestant circles, theological opposition was spearheaded by Pastor Martin Niemöller & Bonhoeffer, who refused state control and established illegal underground seminaries for dissident pastors."
+          "explanation": "In Protestant circles, theological opposition was spearheaded by Pastor Martin Niemöller & Bonhoeffer, who refused state control and established illegal underground seminaries for dissident pastors.",
+          "correct": 1
         },
         {
           "stage": 5,
@@ -25974,14 +25990,15 @@ const unitData = {
           "question": "Who was the 'Reich Women's Leader' in charge of all female organisations?",
           "q": "Who was the 'Reich Women's Leader' in charge of all female organisations?",
           "options": [
-            "Magda Goebbels",
+            "Henriette von Schirach",
             "Leni Riefenstahl",
-            "Eva Braun",
+            "Margarete Himmler",
             "Gertrud Scholtz-Klink"
           ],
           "answer": "Gertrud Scholtz-Klink",
           "a": "Gertrud Scholtz-Klink",
-          "explanation": "Under Reich Women's Leader Gertrud Scholtz-Klink, all female associations were centralised into the Nazi Women's League, training young women in home economics and infant care to serve the national racial community as self-sacrificing mothers."
+          "explanation": "Under Reich Women's Leader Gertrud Scholtz-Klink, all female associations were centralised into the Nazi Women's League, training young women in home economics and infant care to serve the national racial community as self-sacrificing mothers.",
+          "correct": 3
         },
         {
           "stage": 1,
@@ -26004,12 +26021,13 @@ const unitData = {
           "options": [
             "The Law for the Protection of German Blood",
             "The Law for the Encouragement of Marriage",
-            "The Nuremberg Laws",
-            "The Four Year Plan"
+            "The Law Against the Formation of New Parties",
+            "The Law for the Restoration of the Civil Service"
           ],
           "answer": "The Law for the Encouragement of Marriage",
           "a": "The Law for the Encouragement of Marriage",
-          "explanation": "Confronted by declining birth rates, the Nazi regime introduced aggressive financial subsidies to encourage early marriage and large families."
+          "explanation": "Confronted by declining birth rates, the Nazi regime introduced aggressive financial subsidies to encourage early marriage and large families.",
+          "correct": 1
         },
         {
           "stage": 3,
@@ -26017,13 +26035,14 @@ const unitData = {
           "q": "How many children did a mother need to have to receive the Gold Cross of Honour of the German Mother?",
           "options": [
             "Eight or more children",
-            "Four children",
-            "Two children",
-            "Six children"
+            "Four or five children",
+            "Two or three children",
+            "Six or seven children"
           ],
           "answer": "Eight or more children",
           "a": "Eight or more children",
-          "explanation": "The Gold Mother's Cross rewarded mothers who raised eight or more children, while four earned bronze and six earned silver."
+          "explanation": "The Gold Mother's Cross rewarded mothers who raised eight or more children, while four earned bronze and six earned silver.",
+          "correct": 0
         },
         {
           "stage": 2,
@@ -26176,14 +26195,15 @@ const unitData = {
           "question": "What economic plan, introduced by Göring in 1936, forced the Nazis to change their minds about women working?",
           "q": "What economic plan, introduced by Göring in 1936, forced the Nazis to change their minds about women working?",
           "options": [
-            "The New Plan for trade",
+            "The New Plan for foreign trade",
             "The Four Year Plan for rearmament",
-            "The Dawes Plan",
-            "The Young Plan"
+            "The Dawes Plan for reparations",
+            "The Young Plan for war debts"
           ],
           "answer": "The Four Year Plan for rearmament",
           "a": "The Four Year Plan for rearmament",
-          "explanation": "As Hermann Göring’s Four-Year Plan rearmament accelerated armaments production and military conscription depleted industrial factory workforces, severe labour shortages threatened war preparations."
+          "explanation": "As Hermann Göring’s Four-Year Plan rearmament accelerated armaments production and military conscription depleted industrial factory workforces, severe labour shortages threatened war preparations.",
+          "correct": 1
         },
         {
           "stage": 5,
@@ -27835,28 +27855,30 @@ const unitData = {
           "question": "What new compulsory school subject taught children pseudo-scientific racial theory and skull measurement?",
           "q": "What new compulsory school subject taught children pseudo-scientific racial theory and skull measurement?",
           "options": [
-            "Racial science (Rassenkunde)",
+            "Racial science",
             "Modern sociology",
-            "Classical Greek philosophy",
-            "Industrial economics"
+            "Classical Greek",
+            "World economics"
           ],
-          "answer": "Racial science (Rassenkunde)",
-          "a": "Racial science (Rassenkunde)",
-          "explanation": "Alongside domestic skills, members received intensive racial hygiene instruction, memorising genealogical charts to identify suitable Aryan marriage partners and reject racial intermarriage."
+          "answer": "Racial science",
+          "a": "Racial science",
+          "explanation": "Alongside domestic skills, members received intensive racial hygiene instruction, memorising genealogical charts to identify suitable Aryan marriage partners and reject racial intermarriage.",
+          "correct": 0
         },
         {
           "stage": 2,
           "question": "What youth organisation was established for German boys aged ten to fourteen?",
           "q": "What youth organisation was established for German boys aged ten to fourteen?",
           "options": [
-            "The Pimpfen",
+            "The Jungmädelbund",
             "The Hitlerjugend",
-            "The League of German Maidens (BDM)",
-            "The Deutsches Jungvolk (German Young People)"
+            "The Bund Deutscher Mädel",
+            "The Deutsches Jungvolk"
           ],
-          "answer": "The Deutsches Jungvolk (German Young People)",
-          "a": "The Deutsches Jungvolk (German Young People)",
-          "explanation": "While boys aged 10–14 joined the Deutsches Jungvolk, teenage girls aged 14–18 joined the League of German Maidens (Bund Deutscher Mädel, BDM)."
+          "answer": "The Deutsches Jungvolk",
+          "a": "The Deutsches Jungvolk",
+          "explanation": "While boys aged 10–14 joined the Deutsches Jungvolk, teenage girls aged 14–18 joined the League of German Maidens (Bund Deutscher Mädel, BDM).",
+          "correct": 3
         },
         {
           "stage": 2,
@@ -27990,7 +28012,7 @@ const unitData = {
             "Removing skull measurement and military themes from state school timetables after 1936"
           ],
           "answer": "Sacking democratic teachers, pressuring remaining staff, and rewriting maths and history around race and war",
-          "explanation": "Purging the staffroom via the 1933 Civil Service Law and NSLB monitoring cleared the way for Bernhard Rust’s racial-military curriculum."
+          "explanation": "The Nazis controlled German classrooms and textbooks by sacking democratic teachers, pressuring remaining staff, and rewriting maths and history around race and war."
         },
         {
           "stage": 4,
@@ -29708,14 +29730,15 @@ const unitData = {
           "question": "To what official figure had unemployment fallen by 1939, heralded by Nazi propaganda as an economic miracle?",
           "q": "To what official figure had unemployment fallen by 1939, heralded by Nazi propaganda as an economic miracle?",
           "options": [
-            "Zero workers",
+            "One million workers",
             "Two million workers",
-            "Under 300,000 unemployed workers",
+            "Under 300,000 workers",
             "Five million workers"
           ],
-          "answer": "Under 300,000 unemployed workers",
-          "a": "Under 300,000 unemployed workers",
-          "explanation": "By 1939 official unemployment fell under 300,000, heavily aided by rearmament, conscription, and 'invisible unemployment' exclusions."
+          "answer": "Under 300,000 workers",
+          "a": "Under 300,000 workers",
+          "explanation": "By 1939 official unemployment fell under 300,000, heavily aided by rearmament, conscription, and 'invisible unemployment' exclusions.",
+          "correct": 2
         },
         {
           "stage": 2,
@@ -32155,14 +32178,15 @@ const unitData = {
           "question": "What twisted biological theory underpinned Hitler's racial ideology?",
           "q": "What twisted biological theory underpinned Hitler's racial ideology?",
           "options": [
-            "Capitalism",
-            "Eugenics",
+            "Liberal capitalism",
+            "Marxist socialism",
             "Social Darwinism",
-            "Marxism"
+            "Utilitarianism"
           ],
           "answer": "Social Darwinism",
           "a": "Social Darwinism",
-          "explanation": "The racial state targeted all minority groups deemed biologically inferior or socially unproductive."
+          "explanation": "The racial state targeted all minority groups deemed biologically inferior or socially unproductive.",
+          "correct": 2
         },
         {
           "stage": 2,
@@ -32212,13 +32236,14 @@ const unitData = {
           "q": "What violent nationwide pogrom occurred on the night of 9–10 November 1938 across Germany?",
           "options": [
             "The Night of the Long Knives",
-            "The Munich Putsch",
-            "Kristallnacht (The Night of Broken Glass)",
+            "The Munich Beer Hall Putsch",
+            "The Night of Broken Glass",
             "The Spartacist Uprising"
           ],
-          "answer": "Kristallnacht (The Night of Broken Glass)",
-          "a": "Kristallnacht (The Night of Broken Glass)",
-          "explanation": "On 9–10 November 1938, anti-Semitic violence escalated into murderous state-orchestrated terror during the infamous Kristallnacht pogrom (1938)."
+          "answer": "The Night of Broken Glass",
+          "a": "The Night of Broken Glass",
+          "explanation": "On 9–10 November 1938, anti-Semitic violence escalated into murderous state-orchestrated terror during the infamous Kristallnacht pogrom (1938).",
+          "correct": 2
         },
         {
           "stage": 4,

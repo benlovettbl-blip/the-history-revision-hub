@@ -3979,7 +3979,7 @@ window.unitData = {
           ],
           "answer": "England saw no mass scapegoating of foreigners for spreading pestilence",
           "a": "England saw no mass scapegoating of foreigners for spreading pestilence",
-          "explanation": "Jews had already been expelled in 1290, and English authorities did not blame foreign merchants for the plague."
+          "explanation": "Unlike several continental regions during the 1348–50 Black Death, England saw no mass scapegoating of foreigners for spreading pestilence."
         },
         {
           "stage": 3,
@@ -27660,7 +27660,7 @@ window.unitData = {
           ],
           "answer": "Dismissed the riots as ‘hooliganism’ by ‘ruffians of both colours’",
           "a": "Dismissed the riots as ‘hooliganism’ by ‘ruffians of both colours’",
-          "explanation": "Official reluctance to acknowledge racism persisted directly into the 1959 Kelso Cochrane investigation."
+          "explanation": "Instead of recognising racist mob attacks during the 1958 Notting Hill riots, internal police reports dismissed the violence as ‘hooliganism’ by ‘ruffians of both colours’."
         },
         {
           "stage": 3,

@@ -1,0 +1,296 @@
+{
+  "slug": "cme_colour_80p_v10",
+  "title": "Conflict in the Middle East, 1945–1995 (80p v10 Theme C)",
+  "model": "gemini-4-neon",
+  "mode": "batch",
+  "generated_at": "2026-12-31T23:35:07.448Z",
+  "interior_path": "G:\\My Drive\\HistoryStep Exports\\kdp\\cme_colour_80p_v10\\HistoryStep-CME-Colour-Active-Recall-KDP-Interior-80p-v10-8.5x11.pdf",
+  "cover_path": "G:\\My Drive\\HistoryStep Exports\\kdp\\cme_colour_80p_v10\\HistoryStep-CME-Colour-Active-Recall-KDP-Wrap-Cover-80p-v10-8.5x11.pdf",
+  "total_pages": 80,
+  "cover_summary": "No print-production, layout, textual, or compliance defects found across the front cover, unlettered spine, or back cover. All margins, nominative Edexcel phrasing, imagery, and the blank ISBN barcode box are clean and print-ready.",
+  "quiz_parity": {
+    "quiz_pages": [
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69
+    ],
+    "answer_pages": [
+      70,
+      71
+    ],
+    "quiz_question_count": 80,
+    "answer_key_count": 80,
+    "matched_cleanly": false,
+    "summary": "All 80 quiz questions (pp. 62–69) align 1-to-1 in numbering and page references with all 80 Answer Key entries (pp. 70–71), with one minor wording mismatch between question stem and answer at Q53."
+  },
+  "usage_totals": {
+    "promptTokenCount": 122398,
+    "candidatesTokenCount": 4921,
+    "thoughtsTokenCount": 85784,
+    "totalTokenCount": 213103
+  },
+  "findings": [
+    {
+      "pass": "B_INTERIOR",
+      "severity": "LOW",
+      "page": 2,
+      "category": "typo_or_grammar",
+      "finding": "Publication block uses US spelling 'Standard Color' ('Format: 8.5 × 11 in (215.9 × 279.4 mm), Standard Color, 80 pages') immediately after British spelling 'First Full-Colour Edition'.",
+      "suggested_fix": "Change 'Standard Color' to 'Standard Colour' for British English consistency (or place in quotes if citing the KDP tier name)."
+    },
+    {
+      "pass": "B_INTERIOR",
+      "severity": "MED",
+      "page": 4,
+      "category": "historical_fact_error",
+      "finding": "Timeline entry labelled 'Oct 1991' reads 'Gulf War ends; Madrid Peace Conference'. The Gulf War ended on 28 February 1991, eight months before the Madrid Peace Conference (30 October 1991).",
+      "suggested_fix": "Change the date label to '1991' (or 'Feb/Oct 1991') and specify 'Gulf War ends (Feb); Madrid Peace Conference (Oct)'."
+    },
+    {
+      "pass": "B_INTERIOR",
+      "severity": "LOW",
+      "page": 4,
+      "category": "historical_fact_error",
+      "finding": "Timeline entry labelled 'Nov 1977' reads 'Sadat visits Jerusalem; Begin visits Egypt'. Menachem Begin's return visit to Ismailia, Egypt took place in December 1977 (25–26 Dec), not November.",
+      "suggested_fix": "Change the date label to 'Nov–Dec 1977' or note 'Begin visits Egypt (Dec)'."
+    },
+    {
+      "pass": "B_INTERIOR",
+      "severity": "LOW",
+      "page": 5,
+      "category": "typo_or_grammar",
+      "finding": "Sub-topic 2.2 ('Aftermath, Territories & PLO (1967–72)') uses US English spelling 'airplane hijacks'.",
+      "suggested_fix": "Change 'airplane hijacks' to 'aircraft hijacks' or 'plane hijacks' for British English consistency."
+    },
+    {
+      "pass": "B_INTERIOR",
+      "severity": "LOW",
+      "page": 9,
+      "category": "typo_or_grammar",
+      "finding": "In KEY FIGURES, the monogram badge for 'King Abdullah I' reads 'A1' (using the numeral 1 instead of initials, inconsistent with 'KH' for King Hussein on p. 14).",
+      "suggested_fix": "Change the monogram badge from 'A1' to 'KA' (or 'AI')."
+    },
+    {
+      "pass": "B_INTERIOR",
+      "severity": "LOW",
+      "page": 10,
+      "category": "typo_or_grammar",
+      "finding": "In KEY FIGURES, the monogram badge for 'King Abdullah I' reads 'A1' (using the numeral 1 instead of initials, inconsistent with 'KH' for King Hussein on p. 14).",
+      "suggested_fix": "Change the monogram badge from 'A1' to 'KA' (or 'AI')."
+    },
+    {
+      "pass": "B_INTERIOR",
+      "severity": "LOW",
+      "page": 16,
+      "category": "typo_or_grammar",
+      "finding": "Inconsistent plural spelling on the same page: 'Khartoum “Three Nos”' in the top flow bar and 'Khartoum 3 Nos' in KEY TERMS, versus 'Khartoum Three Noes (Sept)' in section 3.",
+      "suggested_fix": "Standardise to 'Three Nos' (or 'Three Noes') across all three occurrences on p. 16."
+    },
+    {
+      "pass": "B_INTERIOR",
+      "severity": "LOW",
+      "page": 18,
+      "category": "typo_or_grammar",
+      "finding": "In EXAM LINK · WHY IT MATTERS (bullet 2), 'Settlements steadily shrunk the land' uses the past participle 'shrunk' instead of the standard simple past 'shrank'.",
+      "suggested_fix": "Change 'shrunk' to 'shrank'."
+    },
+    {
+      "pass": "B_INTERIOR",
+      "severity": "LOW",
+      "page": 19,
+      "category": "typo_or_grammar",
+      "finding": "In Section 2 (bullet 1), 'carried out airplane hijacks' uses the US English spelling 'airplane'.",
+      "suggested_fix": "Change 'airplane' to 'aeroplane' or 'aircraft' (matching the Key Terms box)."
+    },
+    {
+      "pass": "B_INTERIOR",
+      "severity": "MED",
+      "page": 19,
+      "category": "historical_fact_error",
+      "finding": "In Section 3 (bullet 1), 'a bungled West German rescue killed all 11 athletes & coaches' is inaccurate: two Israelis were killed earlier at the Olympic Village, and the remaining nine hostages were killed by the militants during the botched rescue attempt.",
+      "suggested_fix": "Revise to 'two were killed at the Olympic Village and all nine remaining hostages died during a bungled West German rescue' (or 'leaving all 11 athletes & coaches dead after a bungled West German rescue')."
+    },
+    {
+      "pass": "B_INTERIOR",
+      "severity": "LOW",
+      "page": 30,
+      "category": "typo_or_grammar",
+      "finding": "Subtitle instructs students to 'Cover the bullet points beneath each portrait', but the bullet points are positioned to the right of each portrait, not beneath it.",
+      "suggested_fix": "Change 'beneath each portrait' to 'beside each portrait'."
+    },
+    {
+      "pass": "B_INTERIOR",
+      "severity": "LOW",
+      "page": 30,
+      "category": "historical_fact_error",
+      "finding": "David Ben-Gurion's role subtitle states 'PM 1948–63', omitting Moshe Sharett's premiership (1954–55), whereas Yitzhak Rabin on the facing page accurately splits non-consecutive terms ('PM 74–77, 92–95').",
+      "suggested_fix": "Update Ben-Gurion's tenure to 'PM 1948–54, 55–63' for historical accuracy and consistency with p. 31."
+    },
+    {
+      "pass": "B_INTERIOR",
+      "severity": "LOW",
+      "page": 30,
+      "category": "image_crop_or_mismatch",
+      "finding": "Levi Eshkol's portrait frame uses a distant group photo of a cabinet table with roughly 20 people, making Eshkol's face unidentifiable in a portrait gallery.",
+      "suggested_fix": "Replace with a close-up solo portrait of Levi Eshkol matching the framing of the surrounding portraits."
+    },
+    {
+      "pass": "B_INTERIOR",
+      "severity": "LOW",
+      "page": 31,
+      "category": "typo_or_grammar",
+      "finding": "Subtitle instructs students to 'Cover the bullet points beneath each portrait', but the bullet points are positioned to the right of each portrait, not beneath it.",
+      "suggested_fix": "Change 'beneath each portrait' to 'beside each portrait'."
+    },
+    {
+      "pass": "B_INTERIOR",
+      "severity": "MED",
+      "page": 33,
+      "category": "layout_overflow",
+      "finding": "In 'GOING DEEPER — 2 STRETCH FACTS', the prompts 'Clue 1:' and 'Clue 2:' have no clue text printed after the colons, leaving students with no prompt to recall the two stretch answers on the opposite key page.",
+      "suggested_fix": "Populate concise clue prompts after 'Clue 1:' and 'Clue 2:' matching the opposite key page's two stretch answers, or relabel them 'Stretch fact 1:' and 'Stretch fact 2:' if intended as unprompted write-in lines."
+    },
+    {
+      "pass": "B_INTERIOR",
+      "severity": "LOW",
+      "page": 34,
+      "category": "typo_or_grammar",
+      "finding": "Pillar 2 summary contains the tautology 'four-week UN ceasefire truce in June'.",
+      "suggested_fix": "Change to 'four-week UN ceasefire in June' or 'four-week UN truce in June'."
+    },
+    {
+      "pass": "B_INTERIOR",
+      "severity": "MED",
+      "page": 35,
+      "category": "layout_overflow",
+      "finding": "In 'GOING DEEPER — 2 STRETCH FACTS', 'Clue 1:' and 'Clue 2:' have no clue text printed after the colons to prompt the two stretch answers on p. 34.",
+      "suggested_fix": "Add brief clue prompts after 'Clue 1:' and 'Clue 2:' (e.g. relating to heavy losses and Count Bernadotte's truce), or relabel as '1.' and '2.'."
+    },
+    {
+      "pass": "B_INTERIOR",
+      "severity": "LOW",
+      "page": 36,
+      "category": "typo_or_grammar",
+      "finding": "Pillar 3 summary uses US spelling '78 percent' (instead of UK '78 per cent' or '78%') and awkward ellipsis in 'Jordan the West Bank, Egypt Gaza and barred the Suez Canal'.",
+      "suggested_fix": "Change to 'Israel held 78 per cent, Jordan held the West Bank, and Egypt held Gaza and barred the Suez Canal'."
+    },
+    {
+      "pass": "B_INTERIOR",
+      "severity": "MED",
+      "page": 37,
+      "category": "layout_overflow",
+      "finding": "In 'GOING DEEPER — 2 STRETCH FACTS', 'Clue 1:' and 'Clue 2:' have no clue text printed after the colons to prompt the two stretch answers on p. 36.",
+      "suggested_fix": "Add brief clue prompts after 'Clue 1:' and 'Clue 2:' (e.g. relating to Mizrahi airlifts and Plan Dalet), or relabel as '1.' and '2.'."
+    },
+    {
+      "pass": "B_INTERIOR",
+      "severity": "MED",
+      "page": 39,
+      "category": "layout_overflow",
+      "finding": "In 'GOING DEEPER — 2 STRETCH FACTS', 'Clue 1:' and 'Clue 2:' have no clue text printed after the colons to prompt the two stretch answers on p. 38.",
+      "suggested_fix": "Add brief clue prompts after 'Clue 1:' and 'Clue 2:' (e.g. relating to Operation Black Arrow and Operation Kadesh), or relabel as '1.' and '2.'."
+    },
+    {
+      "pass": "B_INTERIOR",
+      "severity": "LOW",
+      "page": 40,
+      "category": "historical_fact_error",
+      "finding": "Pillar 2 summary states that Israel's 1966 Samu raid 'levelled over 100 homes across Jordan'; the raid destroyed over 100 homes in the single Jordanian-controlled West Bank village of Samu, not across Jordan.",
+      "suggested_fix": "Change 'across Jordan' to 'in the Jordanian-held West Bank village of Samu' or 'in Samu, Jordan'."
+    },
+    {
+      "pass": "B_INTERIOR",
+      "severity": "LOW",
+      "page": 44,
+      "category": "typo_or_grammar",
+      "finding": "Inconsistent time punctuation in Pillar 1: bullet 1 uses '7:45 am' while the italic summary directly below uses '7.45 am'.",
+      "suggested_fix": "Standardise both to '7:45 am' (or '7.45 am') across the pillar."
+    },
+    {
+      "pass": "B_INTERIOR",
+      "severity": "LOW",
+      "page": 46,
+      "category": "typo_or_grammar",
+      "finding": "In Pillar 2 italic summary, 'yet the missing word the let rivals dispute borders' lacks quotation marks around 'the', causing a confusing read (whereas bullet 2 above uses single quotes: \"Missing word 'the'\").",
+      "suggested_fix": "Add single quotation marks: \"yet the missing word 'the' let rivals dispute borders\"."
+    },
+    {
+      "pass": "B_INTERIOR",
+      "severity": "LOW",
+      "page": 46,
+      "category": "typo_or_grammar",
+      "finding": "In FORWARD LINK TO NEXT EVENT, 'Settlements steadily shrunk the land' uses the past participle 'shrunk' instead of the standard British English simple past 'shrank'.",
+      "suggested_fix": "Change 'steadily shrunk' to 'steadily shrank'."
+    },
+    {
+      "pass": "B_INTERIOR",
+      "severity": "LOW",
+      "page": 48,
+      "category": "typo_or_grammar",
+      "finding": "In Pillar 2 italic summary, 'Popular Front PFLP airplane hijacks' uses the US English spelling 'airplane' and omits parentheses around the acronym 'PFLP'.",
+      "suggested_fix": "Change to 'Popular Front (PFLP) aeroplane hijacks' (or 'aircraft hijacks')."
+    },
+    {
+      "pass": "B_INTERIOR",
+      "severity": "LOW",
+      "page": 60,
+      "category": "historical_fact_error",
+      "finding": "Pillar 2 summary reads \"Oslo I's 1993 handshake created the Palestinian National Authority, the Israel-Jordan treaty, and Oslo II's Areas A, B, and C\", which grammatically implies Oslo I created the separate October 1994 Israel–Jordan treaty and September 1995 Oslo II zones.",
+      "suggested_fix": "Revise to \"Second, Oslo I's 1993 handshake created the Palestinian National Authority, followed by the Israel–Jordan treaty and Oslo II's Areas A, B, and C, with Area C at about 60%.\""
+    },
+    {
+      "pass": "B_INTERIOR",
+      "severity": "MED",
+      "page": 64,
+      "category": "typo_or_grammar",
+      "finding": "The top-right running header reads \"QUESTIONS 1–10\" and the section label reads \"Q1–10\", which contradicts the actual question numbers printed on the page (21–30).",
+      "suggested_fix": "Update the running header to \"QUESTIONS 21–30\" and the section label to \"Q21–30\" (or renumber the questions 1–10 to match the headers and Answer Key)."
+    },
+    {
+      "pass": "B_INTERIOR",
+      "severity": "MED",
+      "page": 70,
+      "category": "historical_fact_error",
+      "finding": "Answer 38 lists \"OPEC\" as the organisation that enacted the 1973 oil embargo (for Q38 on p. 65), whereas the embargo was enacted specifically by OAPEC (Organization of Arab Petroleum Exporting Countries), which p. 72 itself correctly cites as \"OAPEC’s embargo\".",
+      "suggested_fix": "Update Answer 38 on p. 70 to \"OAPEC (or OPEC)\" — or \"OAPEC (Organization of Arab Petroleum Exporting Countries)\" — and align Q38 on p. 65 (\"Arab oil-exporting nations\") so it matches p. 72."
+    },
+    {
+      "pass": "B_INTERIOR",
+      "severity": "LOW",
+      "page": 76,
+      "category": "typo_or_grammar",
+      "finding": "Row 1 Word Bank uses US English spelling: \"Airplane hijacks\".",
+      "suggested_fix": "Change \"Airplane hijacks\" to British English \"Aeroplane hijacks\" or \"Aircraft hijacks\"."
+    },
+    {
+      "pass": "B_INTERIOR",
+      "severity": "LOW",
+      "page": 76,
+      "category": "historical_fact_error",
+      "finding": "Row 2 header badge states \"2.3 · 1969–72\", which conflicts with Stage 3 in the same row labelled \"STAGE 3 · 1972–73\".",
+      "suggested_fix": "Update the Row 2 header badge from \"2.3 · 1969–72\" to \"2.3 · 1969–73\"."
+    },
+    {
+      "pass": "B_INTERIOR",
+      "severity": "LOW",
+      "page": 76,
+      "category": "historical_fact_error",
+      "finding": "Row 3 Stage 2 is dated \"14–22 OCT\" for \"US airlift, Third Army & nuclear alert\", but the encirclement of the Egyptian Third Army and the US DEFCON 3 nuclear alert occurred on 23–25 October 1973 after the 22 October ceasefire collapsed.",
+      "suggested_fix": "Update Stage 2 date label from \"STAGE 2 · 14–22 OCT\" to \"STAGE 2 · 14–25 OCT\"."
+    },
+    {
+      "pass": "C_QUIZ_PARITY",
+      "severity": "LOW",
+      "page": 67,
+      "question_number": 53,
+      "category": "quiz_ambiguous",
+      "finding": "Q53 asks 'What did Arafat deliver and accept at the United Nations in December 1988?', which implies noun answers (e.g., a speech and UN Resolution 242), whereas A53 on p. 71 answers with verb phrases: 'Renounced terrorism and recognised Israel’s right to exist'.",
+      "suggested_fix": "Revise Q53 to: 'What key commitments did Arafat announce at the United Nations in December 1988?' (or update A53 to include his UN speech and acceptance of UN Resolution 242 alongside renouncing terrorism and recognising Israel's right to exist)."
+    }
+  ]
+}

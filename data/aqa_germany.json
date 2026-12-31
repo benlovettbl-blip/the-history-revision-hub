@@ -2521,13 +2521,14 @@
           "q": "Which institutions seized control of German cities like Hamburg, Cologne, and Munich in November 1918?",
           "options": [
             "Workers’ and soldiers’ councils",
-            "SS stormtroopers",
-            "The Bundesrat",
+            "Imperial Prussian army generals",
+            "The Kaiser’s Bundesrat deputies",
             "British occupation governors"
           ],
           "answer": "Workers’ and soldiers’ councils",
           "a": "Workers’ and soldiers’ councils",
-          "explanation": "Inspired partly by events in Russia, local workers’ and soldiers’ councils took over town halls rapidly."
+          "explanation": "Inspired partly by events in Russia, local workers’ and soldiers’ councils took over town halls rapidly.",
+          "correct": 0
         },
         {
           "stage": 2,
@@ -2599,14 +2600,15 @@
           "question": "Who took over as interim German Chancellor on 9 November 1918?",
           "q": "Who took over as interim German Chancellor on 9 November 1918?",
           "options": [
-            "Friedrich Ebert (SPD)",
+            "Friedrich Ebert",
             "Adolf Hitler",
             "Paul von Hindenburg",
             "Wolfgang Kapp"
           ],
-          "answer": "Friedrich Ebert (SPD)",
-          "a": "Friedrich Ebert (SPD)",
-          "explanation": "Prince Max von Baden handed the Chancellorship to moderate SPD leader Friedrich Ebert."
+          "answer": "Friedrich Ebert",
+          "a": "Friedrich Ebert",
+          "explanation": "Prince Max von Baden handed the Chancellorship to moderate SPD leader Friedrich Ebert.",
+          "correct": 0
         },
         {
           "id": "aqa_germany_l2_q12",
@@ -4165,14 +4167,15 @@
           "question": "What did Germans call the Treaty of Versailles because they were barred from negotiating its terms?",
           "q": "What did Germans call the Treaty of Versailles because they were barred from negotiating its terms?",
           "options": [
-            "A \"Diktat\" (dictated peace)",
-            "A \"Locarno\" agreement",
-            "A \"Concordat\"",
-            "A \"Gleichschaltung\""
+            "A \"Diktat\" or dictated peace",
+            "A \"Locarno\" peace agreement",
+            "A \"Concordat\" church treaty",
+            "A \"Gleichschaltung\" decree"
           ],
-          "answer": "A \"Diktat\" (dictated peace)",
-          "a": "A \"Diktat\" (dictated peace)",
-          "explanation": "Allied powers threatened renewed invasion unless Germany signed the treaty unaltered."
+          "answer": "A \"Diktat\" or dictated peace",
+          "a": "A \"Diktat\" or dictated peace",
+          "explanation": "Allied powers threatened renewed invasion unless Germany signed the treaty unaltered.",
+          "correct": 0
         },
         {
           "id": "aqa_germany_l3_q6",
@@ -4241,13 +4244,14 @@
           "q": "Which force did President Ebert rely on to crush the Spartacist Uprising in January 1919?",
           "options": [
             "Right-wing Freikorps ex-soldiers",
-            "British Royal Marines",
-            "The Hitler Youth",
-            "French occupying forces"
+            "British Royal Marine regiments",
+            "Russian Red Army volunteers",
+            "French Rhineland occupying troops"
           ],
           "answer": "Right-wing Freikorps ex-soldiers",
           "a": "Right-wing Freikorps ex-soldiers",
-          "explanation": "Using anti-democratic Freikorps veterans saved Berlin from communism but alienated radical workers."
+          "explanation": "Using anti-democratic Freikorps veterans saved Berlin from communism but alienated radical workers.",
+          "correct": 0
         },
         {
           "id": "aqa_germany_l3_q11",
@@ -4382,14 +4386,15 @@
           "question": "What key book did Adolf Hitler dictate during his nine months in Landsberg Prison in 1924?",
           "q": "What key book did Adolf Hitler dictate during his nine months in Landsberg Prison in 1924?",
           "options": [
-            "Mein Kampf (\"My Struggle\")",
+            "Mein Kampf, or My Struggle",
             "The Communist Manifesto",
             "All Quiet on the Western Front",
             "The 25-Point Programme"
           ],
-          "answer": "Mein Kampf (\"My Struggle\")",
-          "a": "Mein Kampf (\"My Struggle\")",
-          "explanation": "Mein Kampf set out Hitler’s racial antisemitism, Lebensraum aims, and rejection of democracy."
+          "answer": "Mein Kampf, or My Struggle",
+          "a": "Mein Kampf, or My Struggle",
+          "explanation": "Mein Kampf set out Hitler’s racial antisemitism, Lebensraum aims, and rejection of democracy.",
+          "correct": 0
         },
         {
           "id": "aqa_germany_l3_q20",
@@ -5771,14 +5776,15 @@
           "question": "Which famous 1927 German science-fiction film showcased Weimar cinema’s international brilliance?",
           "q": "Which famous 1927 German science-fiction film showcased Weimar cinema’s international brilliance?",
           "options": [
-            "Metropolis (directed by Fritz Lang)",
-            "The Eternal Jew",
-            "Triumph of the Will",
-            "All Quiet on the Eastern Front"
+            "Fritz Lang’s Metropolis",
+            "Robert Wiene’s Dr Caligari",
+            "F. W. Murnau’s Nosferatu",
+            "Riefenstahl’s Triumph of the Will"
           ],
-          "answer": "Metropolis (directed by Fritz Lang)",
-          "a": "Metropolis (directed by Fritz Lang)",
-          "explanation": "Made at Berlin’s UFA studios, Metropolis pioneered special effects and futuristic design."
+          "answer": "Fritz Lang’s Metropolis",
+          "a": "Fritz Lang’s Metropolis",
+          "explanation": "Made at Berlin’s UFA studios, Metropolis pioneered special effects and futuristic design.",
+          "correct": 0
         },
         {
           "id": "aqa_germany_l4_q15",
@@ -7483,14 +7489,15 @@
           "question": "Who replaced Franz von Papen as Germany’s final Weimar Chancellor in December 1932?",
           "q": "Who replaced Franz von Papen as Germany’s final Weimar Chancellor in December 1932?",
           "options": [
-            "General Kurt von Schleicher",
+            "Kurt von Schleicher",
             "Gustav Stresemann",
             "Friedrich Ebert",
-            "Ernst Röhm"
+            "Heinrich Brüning"
           ],
-          "answer": "General Kurt von Schleicher",
-          "a": "General Kurt von Schleicher",
-          "explanation": "Schleicher lasted just 57 days before failing to win a majority and resigning in January 1933."
+          "answer": "Kurt von Schleicher",
+          "a": "Kurt von Schleicher",
+          "explanation": "Schleicher lasted just 57 days before failing to win a majority and resigning in January 1933.",
+          "correct": 0
         },
         {
           "id": "aqa_germany_l5_q17",
@@ -8811,14 +8818,15 @@
           "question": "Roughly how large had the brown-shirted SA grown by 1932?",
           "q": "Roughly how large had the brown-shirted SA grown by 1932?",
           "options": [
-            "Four hundred thousand brownshirts",
-            "Around 5,000 members",
+            "Around 400,000 members",
             "Around 20,000 members",
-            "Over five million members"
+            "Around 5,000 members",
+            "Around 5,000,000 members"
           ],
-          "answer": "Four hundred thousand brownshirts",
-          "a": "Four hundred thousand brownshirts",
-          "explanation": "Unemployed young men poured into the SA for free uniforms, hot meals, and purpose."
+          "answer": "Around 400,000 members",
+          "a": "Around 400,000 members",
+          "explanation": "Unemployed young men poured into the SA for free uniforms, hot meals, and purpose.",
+          "correct": 0
         },
         {
           "id": "aqa_germany_l6_q10",
@@ -8871,14 +8879,15 @@
           "question": "Which social group formed the single strongest electoral core of Nazi voters by 1932?",
           "q": "Which social group formed the single strongest electoral core of Nazi voters by 1932?",
           "options": [
-            "Protestant middle classes (shopkeepers, clerks, teachers) and northern farmers",
+            "Protestant middle-class shopkeepers, clerks, teachers, and northern farmers",
             "Devout Catholic Centre Party voters across Bavaria and the western Rhineland",
             "Organised socialist and communist steelworkers inside Berlin’s heavy factories",
             "Wealthy aristocratic diplomats and Jewish business owners in Frankfurt and Hamburg"
           ],
-          "answer": "Protestant middle classes (shopkeepers, clerks, teachers) and northern farmers",
-          "a": "Protestant middle classes (shopkeepers, clerks, teachers) and northern farmers",
-          "explanation": "Protestant Mittelstand and rural farmers swung dramatically toward Hitler in 1930–32."
+          "answer": "Protestant middle-class shopkeepers, clerks, teachers, and northern farmers",
+          "a": "Protestant middle-class shopkeepers, clerks, teachers, and northern farmers",
+          "explanation": "Protestant Mittelstand and rural farmers swung dramatically toward Hitler in 1930–32.",
+          "correct": 0
         },
         {
           "id": "aqa_germany_l6_q14",
@@ -8916,14 +8925,15 @@
           "question": "Which two groups of German voters resisted Nazi electoral appeals most strongly in 1932?",
           "q": "Which two groups of German voters resisted Nazi electoral appeals most strongly in 1932?",
           "options": [
-            "Committed Catholic voters (Centre Party) and organised working-class SPD/KPD voters",
+            "Committed Catholic Centre Party voters and organised working-class SPD or KPD voters",
             "Indebted Protestant farmers across rural Schleswig-Holstein, Hanover, and eastern Pomerania",
             "Unemployed former First World War officers and middle-class shopkeepers in Berlin",
             "Wealthy nationalist newspaper owners like Alfred Hugenberg and Ruhr steel barons"
           ],
-          "answer": "Committed Catholic voters (Centre Party) and organised working-class SPD/KPD voters",
-          "a": "Committed Catholic voters (Centre Party) and organised working-class SPD/KPD voters",
-          "explanation": "Strong Catholic church ties and socialist union loyalties kept Nazi votes far lower in those communities."
+          "answer": "Committed Catholic Centre Party voters and organised working-class SPD or KPD voters",
+          "a": "Committed Catholic Centre Party voters and organised working-class SPD or KPD voters",
+          "explanation": "Strong Catholic church ties and socialist union loyalties kept Nazi votes far lower in those communities.",
+          "correct": 0
         },
         {
           "id": "aqa_germany_l6_q17",
@@ -10516,13 +10526,14 @@
           "q": "Where did Franz von Papen meet Adolf Hitler secretly on 4 January 1933 to plot Schleicher’s downfall?",
           "options": [
             "At banker Kurt von Schröder’s house in Cologne",
-            "Inside the Reichstag chamber",
-            "At Landsberg Prison",
-            "In Geneva at the League of Nations"
+            "Inside the main Reichstag chamber in central Berlin",
+            "At Landsberg Prison in southern Bavaria",
+            "At the League of Nations headquarters in Geneva"
           ],
           "answer": "At banker Kurt von Schröder’s house in Cologne",
           "a": "At banker Kurt von Schröder’s house in Cologne",
-          "explanation": "Bankers cleared Nazi debts while Papen proposed making Hitler Chancellor with himself as Vice-Chancellor."
+          "explanation": "Bankers cleared Nazi debts while Papen proposed making Hitler Chancellor with himself as Vice-Chancellor.",
+          "correct": 0
         },
         {
           "id": "aqa_germany_l7_q14",
@@ -11855,14 +11866,15 @@
           "question": "Which political party bravely voted against the Enabling Act despite armed SA guards inside the hall?",
           "q": "Which political party bravely voted against the Enabling Act despite armed SA guards inside the hall?",
           "options": [
-            "The Social Democratic Party (SPD — 94 votes against)",
+            "The Social Democratic Party",
             "The Catholic Centre Party",
-            "The Nationalist DNVP",
-            "The German Communist Party (already barred)"
+            "The German National People’s Party",
+            "The German Communist Party"
           ],
-          "answer": "The Social Democratic Party (SPD — 94 votes against)",
-          "a": "The Social Democratic Party (SPD — 94 votes against)",
-          "explanation": "Otto Wels and 93 SPD colleagues cast the sole 94 votes against Hitler’s Enabling Act."
+          "answer": "The Social Democratic Party",
+          "a": "The Social Democratic Party",
+          "explanation": "Otto Wels and 93 SPD colleagues cast the sole 94 votes against Hitler’s Enabling Act.",
+          "correct": 0
         },
         {
           "id": "aqa_germany_l8_q8",
@@ -13415,14 +13427,15 @@
           "question": "Which famous public works project symbolised early Nazi job creation after 1933?",
           "q": "Which famous public works project symbolised early Nazi job creation after 1933?",
           "options": [
-            "Building seven thousand kilometres of modern autobahns (motorways)",
+            "Building seven thousand kilometres of modern autobahn motorways",
             "Constructing a fortified concrete wall dividing eastern Berlin",
             "Digging a deep shipping canal linking Munich to the North Sea",
             "Erecting modernist Bauhaus glass skyscrapers in every city"
           ],
-          "answer": "Building seven thousand kilometres of modern autobahns (motorways)",
-          "a": "Building seven thousand kilometres of modern autobahns (motorways)",
-          "explanation": "Autobahns created construction jobs, boosted propaganda, and aided rapid military transport."
+          "answer": "Building seven thousand kilometres of modern autobahn motorways",
+          "a": "Building seven thousand kilometres of modern autobahn motorways",
+          "explanation": "Autobahns created construction jobs, boosted propaganda, and aided rapid military transport.",
+          "correct": 0
         },
         {
           "id": "aqa_germany_l9_q2",
@@ -14996,14 +15009,15 @@
           "question": "Which new subject became compulsory in Nazi biology classes?",
           "q": "Which new subject became compulsory in Nazi biology classes?",
           "options": [
-            "Race Studies (Eugenics), teaching false \"Aryan\" racial superiority and antisemitism",
+            "Race Studies and eugenics, teaching false \"Aryan\" racial superiority and antisemitism",
             "Democratic Parliamentary Law, studying how the 1919 Weimar Constitution protected rights",
             "Modern Cultural Studies, examining Weimar Bauhaus architecture and American jazz music",
             "Comparative World Religions, celebrating Catholic, Protestant, and Jewish traditions"
           ],
-          "answer": "Race Studies (Eugenics), teaching false \"Aryan\" racial superiority and antisemitism",
-          "a": "Race Studies (Eugenics), teaching false \"Aryan\" racial superiority and antisemitism",
-          "explanation": "Schools used pseudo-scientific skulls and charts to indoctrinate racial hatred."
+          "answer": "Race Studies and eugenics, teaching false \"Aryan\" racial superiority and antisemitism",
+          "a": "Race Studies and eugenics, teaching false \"Aryan\" racial superiority and antisemitism",
+          "explanation": "Schools used pseudo-scientific skulls and charts to indoctrinate racial hatred.",
+          "correct": 0
         },
         {
           "id": "aqa_germany_l10_q11",
@@ -15042,13 +15056,14 @@
           "q": "Who served as Reich Youth Leader overseeing the Hitler Youth and BDM?",
           "options": [
             "Baldur von Schirach",
-            "Robert Ley",
-            "Bernhard Rust",
+            "Joachim von Ribbentrop",
+            "Heinrich Himmler",
             "Hjalmar Schacht"
           ],
           "answer": "Baldur von Schirach",
           "a": "Baldur von Schirach",
-          "explanation": "Schirach absorbed or banned rival youth groups until eight million children belonged by 1939."
+          "explanation": "Schirach absorbed or banned rival youth groups until eight million children belonged by 1939.",
+          "correct": 0
         },
         {
           "id": "aqa_germany_l10_q14",
@@ -16542,14 +16557,15 @@
           "question": "Besides Jews and disabled people, which other minority groups suffered systematic Nazi camps and persecution?",
           "q": "Besides Jews and disabled people, which other minority groups suffered systematic Nazi camps and persecution?",
           "options": [
-            "Roma and Sinti (Gypsies) and over 50,000 arrested gay men",
+            "Roma and Sinti people and over 50,000 arrested gay men",
             "Wealthy Prussian Junker landowners in eastern Germany",
             "Senior Krupp steel and armaments directors in Essen",
             "Uniformed Hitler Youth and BDM camp leaders across Bavaria"
           ],
-          "answer": "Roma and Sinti (Gypsies) and over 50,000 arrested gay men",
-          "a": "Roma and Sinti (Gypsies) and over 50,000 arrested gay men",
-          "explanation": "Hundreds of thousands of European Roma were murdered and thousands of gay men wore pink triangles in camps."
+          "answer": "Roma and Sinti people and over 50,000 arrested gay men",
+          "a": "Roma and Sinti people and over 50,000 arrested gay men",
+          "explanation": "Hundreds of thousands of European Roma were murdered and thousands of gay men wore pink triangles in camps.",
+          "correct": 0
         },
         {
           "id": "aqa_germany_l11_q5",
@@ -16745,14 +16761,15 @@
           "question": "Who chaired the Wannsee Conference on 20 January 1942 in Berlin?",
           "q": "Who chaired the Wannsee Conference on 20 January 1942 in Berlin?",
           "options": [
-            "Reinhard Heydrich (SS deputy to Heinrich Himmler)",
+            "SS deputy leader Reinhard Heydrich",
             "Reichsbank President Hjalmar Schacht",
             "Confessional Pastor Martin Niemöller",
             "Former Vice-Chancellor Franz von Papen"
           ],
-          "answer": "Reinhard Heydrich (SS deputy to Heinrich Himmler)",
-          "a": "Reinhard Heydrich (SS deputy to Heinrich Himmler)",
-          "explanation": "Heydrich brought together fifteen SS and government officials to coordinate continental mass murder."
+          "answer": "SS deputy leader Reinhard Heydrich",
+          "a": "SS deputy leader Reinhard Heydrich",
+          "explanation": "Heydrich brought together fifteen SS and government officials to coordinate continental mass murder.",
+          "correct": 0
         },
         {
           "stage": 5,
@@ -16779,14 +16796,15 @@
           "question": "Which camp in Nazi-occupied Poland became the largest extermination and slave-labour complex using Zyklon B gas?",
           "q": "Which camp in Nazi-occupied Poland became the largest extermination and slave-labour complex using Zyklon B gas?",
           "options": [
-            "Auschwitz-Birkenau",
-            "Dachau",
-            "Landsberg",
-            "Wannsee"
+            "Auschwitz-Birkenau near Kraków",
+            "Dachau camp near Munich",
+            "Buchenwald camp near Weimar",
+            "Sachsenhausen camp near Berlin"
           ],
-          "answer": "Auschwitz-Birkenau",
-          "a": "Auschwitz-Birkenau",
-          "explanation": "Over 1.1 million people—mostly European Jews—were murdered at Auschwitz-Birkenau alongside camps like Treblinka and Sobibór."
+          "answer": "Auschwitz-Birkenau near Kraków",
+          "a": "Auschwitz-Birkenau near Kraków",
+          "explanation": "Over 1.1 million people—mostly European Jews—were murdered at Auschwitz-Birkenau alongside camps like Treblinka and Sobibór.",
+          "correct": 0
         },
         {
           "id": "aqa_germany_l11_q20",
@@ -18103,14 +18121,15 @@
           "question": "What label did Nazi cultural officials apply to modernist paintings by artists like Otto Dix and Picasso in 1937?",
           "q": "What label did Nazi cultural officials apply to modernist paintings by artists like Otto Dix and Picasso in 1937?",
           "options": [
-            "\"Degenerate Art\" (Entartete Kunst)",
+            "\"Degenerate Art\"",
             "\"Heroic Realism\"",
             "\"Golden Twenties Art\"",
             "\"Aryan Classicism\""
           ],
-          "answer": "\"Degenerate Art\" (Entartete Kunst)",
-          "a": "\"Degenerate Art\" (Entartete Kunst)",
-          "explanation": "Nazis replaced Weimar modernism with traditional romantic scenes of soldiers, farms, and families."
+          "answer": "\"Degenerate Art\"",
+          "a": "\"Degenerate Art\"",
+          "explanation": "Nazis replaced Weimar modernism with traditional romantic scenes of soldiers, farms, and families.",
+          "correct": 0
         },
         {
           "id": "aqa_germany_l12_q13",
@@ -18189,7 +18208,7 @@
           ],
           "answer": "Sophie and Hans Scholl",
           "a": "Sophie and Hans Scholl",
-          "explanation": "Along with friends and Professor Kurt Huber, they printed six leaflets exposing Nazi crimes before execution in Feb 1943."
+          "explanation": "Brother and sister Sophie and Hans Scholl led the Munich student White Rose resistance group, printing anti-Nazi leaflets before their execution in February 1943."
         },
         {
           "id": "aqa_germany_l12_q18",

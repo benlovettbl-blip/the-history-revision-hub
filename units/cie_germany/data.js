@@ -2531,10 +2531,10 @@ export default {
           "stage": 3,
           "question": "How did Weimar courts treat right-wing killers compared with left-wing rebels?",
           "options": [
-            "More harshly",
-            "They refused to arrest left-wingers",
+            "Much harsher sentences for right-wing killers",
+            "Refusal to arrest or try left-wing rebels",
             "Light prison terms for nationalist killers",
-            "Equally strictly"
+            "Equally strict punishments for both sides"
           ],
           "correct": 2,
           "answer": "Light prison terms for nationalist killers",
@@ -2552,7 +2552,7 @@ export default {
           ],
           "correct": 1,
           "answer": "Freikorps murdered both leaders",
-          "explanation": "Ebert relied on right-wing ex-soldiers to crush the Spartacist Uprising ruthlessly."
+          "explanation": "During the January 1919 Spartacist Uprising in Berlin, armed right-wing Freikorps ex-soldiers crushed the revolt and murdered communist leaders Rosa Luxemburg and Karl Liebknecht."
         },
         {
           "id": "cie_germany_l2_mcq_20",
@@ -3704,7 +3704,7 @@ export default {
           ],
           "correct": 0,
           "answer": "Foreign troops left the Ruhr by 1925",
-          "explanation": "Resuming manageable payments ended the 1923 occupation."
+          "explanation": "Because the 1924 Dawes Plan cut yearly reparations instalments and brought US loans, foreign troops withdrew from the Ruhr by 1925."
         },
         {
           "id": "cie_germany_l3_mcq_5",
@@ -9220,7 +9220,7 @@ export default {
           ],
           "correct": 2,
           "answer": "He shut Catholic youth clubs and harassed priests",
-          "explanation": "By 1937, the Pope protested publicly in *With Burning Anxiety*."
+          "explanation": "Hitler broke the 1933 Concordat’s promise of Church independence by shutting down Catholic youth clubs and harassing priests."
         },
         {
           "id": "cie_germany_l7_mcq_12",
@@ -12028,7 +12028,7 @@ export default {
           ],
           "correct": 3,
           "answer": "Flossenbürg camp",
-          "explanation": "He was arrested in 1943 after joining military intelligence plotters against Hitler."
+          "explanation": "After opposing the Nazi regime, theologian Dietrich Bonhoeffer was executed by the Nazis at Flossenbürg concentration camp in April 1945."
         },
         {
           "id": "cie_germany_l9_mcq_19",
@@ -13158,7 +13158,7 @@ export default {
           ],
           "correct": 1,
           "answer": "Baldur von Schirach",
-          "explanation": "He merged or banned rival scout and church clubs from 1933."
+          "explanation": "Baldur von Schirach served as Reich Youth Leader, overseeing the Hitler Youth and shutting down or absorbing rival Catholic and Protestant youth clubs."
         },
         {
           "id": "cie_germany_l10_mcq_2",
@@ -14618,7 +14618,7 @@ export default {
           ],
           "correct": 3,
           "answer": "Invisible unemployment",
-          "explanation": "Official totals dropped under 500,000 by 1939 partly through exclusions."
+          "explanation": "Historians call hiding Jews, women, and prisoners from Nazi jobless statistics invisible unemployment, which helped push official figures below half a million by 1939."
         },
         {
           "id": "cie_germany_l11_mcq_9",
@@ -16142,7 +16142,7 @@ export default {
           ],
           "correct": 1,
           "answer": "Twelve years",
-          "explanation": "Lasting from 1933 to May 1945, it ended in total defeat, division, and ruin."
+          "explanation": "Hitler’s promised Thousand-Year Reich actually lasted only twelve years, from his rise to power in 1933 until Germany’s defeat in May 1945."
         }
       ],
       "exam_practice": {

@@ -2834,14 +2834,15 @@
           "question": "What was the name of the unified alliance formed in October 1945 between the Haganah, Irgun, and Lehi to coordinate armed attacks against British rule?",
           "q": "What was the name of the unified alliance formed in October 1945 between the Haganah, Irgun, and Lehi to coordinate armed attacks against British rule?",
           "options": [
-            "The Hebrew Resistance Movement (United Resistance Movement)",
-            "The Jewish Legion",
+            "The Hebrew Resistance Movement",
+            "The Jewish Brigade Group",
             "The Freedom Fighters of Israel",
             "The Zionist Defence Coalition"
           ],
-          "answer": "The Hebrew Resistance Movement (United Resistance Movement)",
-          "a": "The Hebrew Resistance Movement (United Resistance Movement)",
-          "explanation": "Between October 1945 and August 1946, the Haganah, Irgun, and Lehi operated under a joint command to sabotage British radar stations, railways, and bridges across Palestine."
+          "answer": "The Hebrew Resistance Movement",
+          "a": "The Hebrew Resistance Movement",
+          "explanation": "Between October 1945 and August 1946, the Haganah, Irgun, and Lehi operated under a joint command to sabotage British radar stations, railways, and bridges across Palestine.",
+          "correct": 0
         },
         {
           "stage": 2,
@@ -2895,14 +2896,15 @@
           "question": "Which militant Zionist organisation, led by Menachem Begin, broke away from the Haganah to wage an aggressive armed campaign against British rule?",
           "q": "Which militant Zionist organisation, led by Menachem Begin, broke away from the Haganah to wage an aggressive armed campaign against British rule?",
           "options": [
-            "The Irgun (Etzel)",
+            "Irgun Zvai Leumi",
             "The Palmach",
             "The Jewish Agency",
             "The Arab Legion"
           ],
-          "answer": "The Irgun (Etzel)",
-          "a": "The Irgun (Etzel)",
-          "explanation": "Menachem Begin took command of the Irgun in 1943, declaring a revolt against British rule and carrying out bombings, sabotage, and guerrilla strikes against British military targets."
+          "answer": "Irgun Zvai Leumi",
+          "a": "Irgun Zvai Leumi",
+          "explanation": "Menachem Begin took command of the Irgun in 1943, declaring a revolt against British rule and carrying out bombings, sabotage, and guerrilla strikes against British military targets.",
+          "correct": 0
         },
         {
           "stage": 3,
@@ -4591,14 +4593,15 @@
           "question": "What national military organisation was created by David Ben-Gurion during the 1948 war by merging the Haganah, Irgun, and Lehi into a single force?",
           "q": "What national military organisation was created by David Ben-Gurion during the 1948 war by merging the Haganah, Irgun, and Lehi into a single force?",
           "options": [
-            "Palmach",
-            "Tenuat HaMeri",
-            "The Israeli Defence Forces (IDF)",
-            "The Jewish Legion"
+            "The Palmach Strike Force",
+            "The Tenuat HaMeri Alliance",
+            "The Israeli Defence Forces",
+            "The Jewish Legion of Palestine"
           ],
-          "answer": "The Israeli Defence Forces (IDF)",
-          "a": "The Israeli Defence Forces (IDF)",
-          "explanation": "Ben-Gurion established the IDF (Tzahal) on 26 May 1948 and ordered the dissolution of separate underground militias to establish unified state command and control."
+          "answer": "The Israeli Defence Forces",
+          "a": "The Israeli Defence Forces",
+          "explanation": "Ben-Gurion established the IDF (Tzahal) on 26 May 1948 and ordered the dissolution of separate underground militias to establish unified state command and control.",
+          "correct": 2
         },
         {
           "stage": 1,
@@ -4633,14 +4636,15 @@
           "question": "Which United Nations mediator negotiated the four-week First Truce in June 1948 before being assassinated by Lehi in September?",
           "q": "Which United Nations mediator negotiated the four-week First Truce in June 1948 before being assassinated by Lehi in September?",
           "options": [
-            "Trygve Lie",
+            "Ralph Bunche",
             "Dag Hammarskjöld",
             "Gunnar Jarring",
-            "Count Folke Bernadotte"
+            "Folke Bernadotte"
           ],
-          "answer": "Count Folke Bernadotte",
-          "a": "Count Folke Bernadotte",
-          "explanation": "Swedish diplomat Count Folke Bernadotte brokered the crucial four-week truce in June 1948. He was later assassinated in Jerusalem by the militant group Lehi in September 1948."
+          "answer": "Folke Bernadotte",
+          "a": "Folke Bernadotte",
+          "explanation": "Swedish diplomat Count Folke Bernadotte brokered the crucial four-week truce in June 1948. He was later assassinated in Jerusalem by the militant group Lehi in September 1948.",
+          "correct": 3
         },
         {
           "stage": 2,
@@ -4737,13 +4741,14 @@
           "q": "In which village west of Jerusalem did Irgun and Lehi fighters kill over 100 Palestinian villagers on 9 April 1948?",
           "options": [
             "Deir Yassin",
-            "Karameh",
-            "Quneitra",
-            "Yamit"
+            "Al-Karameh",
+            "Al-Quneitra",
+            "Khan Yunis"
           ],
           "answer": "Deir Yassin",
           "a": "Deir Yassin",
-          "explanation": "News of the 9 April 1948 Deir Yassin Massacre spread panic among Palestinian communities, accelerating mass civilian flight."
+          "explanation": "News of the 9 April 1948 Deir Yassin Massacre spread panic among Palestinian communities, accelerating mass civilian flight.",
+          "correct": 0
         },
         {
           "stage": 4,
@@ -6109,14 +6114,15 @@
           "question": "What political union was formed in February 1958, uniting Egypt and Syria under President Nasser's single leadership?",
           "q": "What political union was formed in February 1958, uniting Egypt and Syria under President Nasser's single leadership?",
           "options": [
-            "The Arab Federation of Iraq and Jordan",
-            "The United Arab Republic (UAR)",
+            "The Arab Federation",
+            "The United Arab Republic",
             "The League of Arab States",
             "The Gulf Cooperation Council"
           ],
-          "answer": "The United Arab Republic (UAR)",
-          "a": "The United Arab Republic (UAR)",
-          "explanation": "Syria's leaders feared a Communist takeover and sought union with Cairo. The UAR lasted until September 1961, when Syrian army officers staged a coup and seceded from Egyptian domination."
+          "answer": "The United Arab Republic",
+          "a": "The United Arab Republic",
+          "explanation": "Syria's leaders feared a Communist takeover and sought union with Cairo. The UAR lasted until September 1961, when Syrian army officers staged a coup and seceded from Egyptian domination.",
+          "correct": 1
         },
         {
           "stage": 1,
@@ -9712,14 +9718,15 @@
           "question": "Over which Arab capital did Israeli fighter jets fly after shooting down Syrian MiGs in April 1967?",
           "q": "Over which Arab capital did Israeli fighter jets fly after shooting down Syrian MiGs in April 1967?",
           "options": [
-            "Cairo",
-            "Amman",
+            "Baghdad",
+            "Khartoum",
             "Beirut",
             "Damascus"
           ],
           "answer": "Damascus",
           "a": "Damascus",
-          "explanation": "Israeli jets pursued Syrian aircraft directly over the Syrian capital of Damascus."
+          "explanation": "Israeli jets pursued Syrian aircraft directly over the Syrian capital of Damascus.",
+          "correct": 3
         },
         {
           "stage": 3,
@@ -11398,14 +11405,15 @@
           "question": "What peacekeeping force did President Nasser expel from the Sinai border in May 1967?",
           "q": "What peacekeeping force did President Nasser expel from the Sinai border in May 1967?",
           "options": [
-            "UNEF (UN Emergency Force)",
-            "NATO",
+            "The UN Emergency Force",
+            "The NATO Security Force",
             "The Arab League Brigade",
-            "British Mandate Constabulary"
+            "British Mandate Police"
           ],
-          "answer": "UNEF (UN Emergency Force)",
-          "a": "UNEF (UN Emergency Force)",
-          "explanation": "Nasser demanded the immediate withdrawal of UNEF peacekeepers on 16 May 1967."
+          "answer": "The UN Emergency Force",
+          "a": "The UN Emergency Force",
+          "explanation": "Nasser demanded the immediate withdrawal of UNEF peacekeepers on 16 May 1967.",
+          "correct": 0
         },
         {
           "stage": 5,
@@ -11442,12 +11450,13 @@
           "options": [
             "The United States",
             "The Soviet Union",
-            "Britain",
-            "China"
+            "The United Kingdom",
+            "Communist China"
           ],
           "answer": "The Soviet Union",
           "a": "The Soviet Union",
-          "explanation": "Moscow’s false 13 May 1967 intelligence report prompted Nasser to march 100,000 Egyptian troops into Sinai to deter Israel."
+          "explanation": "Moscow’s false 13 May 1967 intelligence report prompted Nasser to march 100,000 Egyptian troops into Sinai to deter Israel.",
+          "correct": 1
         },
         {
           "stage": 1,
@@ -11529,14 +11538,15 @@
           "question": "In the 1967 Six-Day War, approximately how many Egyptian combat aircraft were destroyed on the first morning?",
           "q": "In the 1967 Six-Day War, approximately how many Egyptian combat aircraft were destroyed on the first morning?",
           "options": [
-            "50",
-            "150",
+            "About 50",
+            "About 150",
             "Over 1,000",
             "Over 300"
           ],
           "answer": "Over 300",
           "a": "Over 300",
-          "explanation": "Israel destroyed more than 300 Egyptian aircraft on the ground in under three hours."
+          "explanation": "Israel destroyed more than 300 Egyptian aircraft on the ground in under three hours.",
+          "correct": 3
         },
         {
           "stage": 3,
@@ -11599,14 +11609,15 @@
           "question": "Which profoundly symbolic religious site in the Old City of Jerusalem was captured by Israeli paratroopers on 7 June 1967?",
           "q": "Which profoundly symbolic religious site in the Old City of Jerusalem was captured by Israeli paratroopers on 7 June 1967?",
           "options": [
-            "The Church of the Nativity",
-            "The Tomb of the Patriarchs",
-            "The Western Wall (Kotel)",
-            "The Mount of Olives Cemetery"
+            "Church of the Nativity",
+            "Tomb of the Patriarchs",
+            "The Western Wall",
+            "Mount of Olives"
           ],
-          "answer": "The Western Wall (Kotel)",
-          "a": "The Western Wall (Kotel)",
-          "explanation": "On 7 June 1967, Israeli paratroopers led by Motta Gur breached the Lion's Gate and reached the Western Wall, reuniting Jerusalem under Israeli control for the first time since 1948."
+          "answer": "The Western Wall",
+          "a": "The Western Wall",
+          "explanation": "On 7 June 1967, Israeli paratroopers led by Motta Gur breached the Lion's Gate and reached the Western Wall, reuniting Jerusalem under Israeli control for the first time since 1948.",
+          "correct": 2
         },
         {
           "stage": 4,
@@ -11672,7 +11683,7 @@
           ],
           "answer": "Tripling territory and ruling over a million civilians hardened regional defiance at Khartoum",
           "a": "Tripling territory and ruling over a million civilians hardened regional defiance at Khartoum",
-          "explanation": "Occupying Sinai, Gaza, the West Bank, East Jerusalem, and the Golan Heights provoked the Three Noes and prolonged conflict."
+          "explanation": "Israel’s June 1967 victory tripled its territory and placed over a million civilians under its rule, hardening regional defiance at Khartoum and deepening hostility."
         },
         {
           "stage": 5,
@@ -13173,14 +13184,15 @@
           "question": "Approximately how many Palestinian Arabs were newly displaced across the River Jordan after the 1967 war?",
           "q": "Approximately how many Palestinian Arabs were newly displaced across the River Jordan after the 1967 war?",
           "options": [
-            "10,000",
-            "50,000",
-            "Over two million",
+            "Between 10,000 and 15,000",
+            "Between 50,000 and 75,000",
+            "Between 1.5 and 2 million",
             "Between 300,000 and 350,000"
           ],
           "answer": "Between 300,000 and 350,000",
           "a": "Between 300,000 and 350,000",
-          "explanation": "Between 300,000 and 350,000 Palestinians fled into Jordan in 1967, while roughly one million Palestinians across the West Bank and Gaza Strip came under Israeli military rule."
+          "explanation": "Between 300,000 and 350,000 Palestinians fled into Jordan in 1967, while roughly one million Palestinians across the West Bank and Gaza Strip came under Israeli military rule.",
+          "correct": 3
         },
         {
           "stage": 3,
@@ -13215,14 +13227,15 @@
           "question": "What immediate legal step did Israel take regarding East Jerusalem after the Six Day War?",
           "q": "What immediate legal step did Israel take regarding East Jerusalem after the Six Day War?",
           "options": [
-            "Annexed it and declared the city unified under Israeli law",
-            "Returned it to Jordanian municipal police",
-            "Placed it under permanent UN trusteeship",
-            "Divided it with a concrete wall"
+            "Annexed it and unified the city under Israeli law",
+            "Returned it to Jordanian civil and municipal control",
+            "Placed it under permanent United Nations trusteeship",
+            "Divided the city permanently with a concrete barrier"
           ],
-          "answer": "Annexed it and declared the city unified under Israeli law",
-          "a": "Annexed it and declared the city unified under Israeli law",
-          "explanation": "Israel expanded Jerusalem's municipal boundaries and annexed East Jerusalem in June 1967."
+          "answer": "Annexed it and unified the city under Israeli law",
+          "a": "Annexed it and unified the city under Israeli law",
+          "explanation": "Israel expanded Jerusalem's municipal boundaries and annexed East Jerusalem in June 1967.",
+          "correct": 0
         },
         {
           "question": "Which Israeli parliament formally annexed East Jerusalem within weeks of the June 1967 Six-Day War?",
@@ -13469,12 +13482,13 @@
           "options": [
             "Gush Emunim",
             "Peace Now",
-            "Haganah",
-            "UNLU"
+            "The Haganah",
+            "The Palmach"
           ],
           "answer": "Gush Emunim",
           "a": "Gush Emunim",
-          "explanation": "Gush Emunim founded settlements across biblical Judea and Samaria, embedding Jewish communities deep inside the West Bank."
+          "explanation": "Gush Emunim founded settlements across biblical Judea and Samaria, embedding Jewish communities deep inside the West Bank.",
+          "correct": 0
         }
       ],
       "video": [
@@ -14924,14 +14938,15 @@
           "question": "At which Jordanian town did Palestinian fighters resist an Israeli armoured raid on 21 March 1968?",
           "q": "At which Jordanian town did Palestinian fighters resist an Israeli armoured raid on 21 March 1968?",
           "options": [
-            "Samu",
-            "Amman",
+            "Jerash",
+            "Madaba",
             "Karameh",
-            "Zarqa"
+            "Mafraq"
           ],
           "answer": "Karameh",
           "a": "Karameh",
-          "explanation": "The Battle of Karameh took place on 21 March 1968."
+          "explanation": "The Battle of Karameh took place on 21 March 1968.",
+          "correct": 2
         },
         {
           "stage": 1,
@@ -14999,14 +15014,15 @@
           "question": "Which radical Palestinian organisation pioneered international airplane hijackings in the late 1960s?",
           "q": "Which radical Palestinian organisation pioneered international airplane hijackings in the late 1960s?",
           "options": [
-            "Fatah",
-            "The PFLP (Popular Front for the Liberation of Palestine)",
+            "Al-Fatah",
+            "The PFLP",
             "Hamas",
             "Hezbollah"
           ],
-          "answer": "The PFLP (Popular Front for the Liberation of Palestine)",
-          "a": "The PFLP (Popular Front for the Liberation of Palestine)",
-          "explanation": "The PFLP, led by George Habash, carried out international hijackings."
+          "answer": "The PFLP",
+          "a": "The PFLP",
+          "explanation": "The PFLP, led by George Habash, carried out international hijackings.",
+          "correct": 1
         },
         {
           "stage": 2,
@@ -15164,13 +15180,14 @@
           "q": "To which neighbouring country did the PLO relocate its headquarters after being expelled from Jordan?",
           "options": [
             "Syria",
-            "Egypt",
+            "Saudi Arabia",
             "Lebanon",
-            "Iraq"
+            "Egypt"
           ],
           "answer": "Lebanon",
           "a": "Lebanon",
-          "explanation": "The PLO relocated to southern Lebanon and Beirut after being driven from Jordan."
+          "explanation": "The PLO relocated to southern Lebanon and Beirut after being driven from Jordan.",
+          "correct": 2
         },
         {
           "stage": 5,
@@ -17014,14 +17031,15 @@
           "question": "Which advanced Soviet-supplied weapons did Egyptian forces use in October 1973 to neutralise Israeli air and armoured superiority?",
           "q": "Which advanced Soviet-supplied weapons did Egyptian forces use in October 1973 to neutralise Israeli air and armoured superiority?",
           "options": [
-            "Mobile surface-to-air (SAM) missile batteries and wire-guided anti-tank missiles",
+            "Surface-to-air SAM batteries and wire-guided anti-tank missiles",
             "Long-range intercontinental ballistic missiles targeting Tel Aviv",
             "Nuclear-powered submarines blockading Israeli Mediterranean ports",
             "Stealth bombers capable of evading Israeli radar systems"
           ],
-          "answer": "Mobile surface-to-air (SAM) missile batteries and wire-guided anti-tank missiles",
-          "a": "Mobile surface-to-air (SAM) missile batteries and wire-guided anti-tank missiles",
-          "explanation": "Dense Soviet SAM missile umbrellas shot down dozens of Israeli Skyhawks and Phantoms, while infantry armed with portable anti-tank missiles decimated early Israeli tank counter-attacks."
+          "answer": "Surface-to-air SAM batteries and wire-guided anti-tank missiles",
+          "a": "Surface-to-air SAM batteries and wire-guided anti-tank missiles",
+          "explanation": "Dense Soviet SAM missile umbrellas shot down dozens of Israeli Skyhawks and Phantoms, while infantry armed with portable anti-tank missiles decimated early Israeli tank counter-attacks.",
+          "correct": 0
         },
         {
           "stage": 2,
@@ -17103,14 +17121,15 @@
           "question": "What technology did Egyptian engineers use to rapidly wash away the sand ramparts of the Bar-Lev Line?",
           "q": "What technology did Egyptian engineers use to rapidly wash away the sand ramparts of the Bar-Lev Line?",
           "options": [
-            "Dynamite blasting powder",
-            "Bulldozers parachuted from transport planes",
+            "Heavy dynamite charges planted along the canal bank",
+            "Armoured bulldozers parachuted from transport planes",
             "High-pressure water turbines pumping canal water",
-            "Laser-guided artillery shells"
+            "Laser-guided artillery shells fired across the canal"
           ],
           "answer": "High-pressure water turbines pumping canal water",
           "a": "High-pressure water turbines pumping canal water",
-          "explanation": "Engineers used British and German high-pressure water monitors to wash away the sand."
+          "explanation": "Engineers used British and German high-pressure water monitors to wash away the sand.",
+          "correct": 2
         },
         {
           "stage": 4,
@@ -17953,14 +17972,15 @@
           "question": "What assassination occurred on 6 October 1981 during a military victory parade in Cairo?",
           "q": "What assassination occurred on 6 October 1981 during a military victory parade in Cairo?",
           "options": [
-            "Anwar Sadat was assassinated by radical Islamist soldiers belonging to Egyptian Islamic Jihad",
-            "Menachem Begin was assassinated by a right-wing extremist",
-            "A military coup overthrew the Egyptian army leadership",
-            "Israeli jets accidentally bombed the reviewing stand"
+            "Anwar Sadat was assassinated by radical soldiers from Egyptian Islamic Jihad",
+            "Menachem Begin was assassinated by a right-wing extremist during a state visit",
+            "A military coup by disgruntled officers overthrew Egypt’s senior army commanders",
+            "Israeli fighter jets accidentally bombed the presidential reviewing stand in Cairo"
           ],
-          "answer": "Anwar Sadat was assassinated by radical Islamist soldiers belonging to Egyptian Islamic Jihad",
-          "a": "Anwar Sadat was assassinated by radical Islamist soldiers belonging to Egyptian Islamic Jihad",
-          "explanation": "Led by Lieutenant Khalid Islambouli, militant soldiers broke from the parade and opened fire on the presidential stand with assault rifles and grenades, shouting 'I have killed Pharaoh!'"
+          "answer": "Anwar Sadat was assassinated by radical soldiers from Egyptian Islamic Jihad",
+          "a": "Anwar Sadat was assassinated by radical soldiers from Egyptian Islamic Jihad",
+          "explanation": "Led by Lieutenant Khalid Islambouli, militant soldiers broke from the parade and opened fire on the presidential stand with assault rifles and grenades, shouting 'I have killed Pharaoh!'",
+          "correct": 0
         },
         {
           "stage": 5,
@@ -21066,13 +21086,14 @@
           "question": "Which organisation formally recognised the PLO as the sole representative of Palestinians in October 1974?",
           "options": [
             "Arab League leaders",
-            "NATO",
+            "The Warsaw Pact",
             "The European Community",
-            "OPEC"
+            "The Council of Europe"
           ],
           "answer": "Arab League leaders",
           "a": "Arab League leaders",
-          "explanation": "In October 1974 Arab League leaders recognised the PLO as the sole legitimate representative of Palestinians."
+          "explanation": "In October 1974 Arab League leaders recognised the PLO as the sole legitimate representative of Palestinians.",
+          "correct": 0
         },
         {
           "stage": 1,
@@ -22878,7 +22899,7 @@
           ],
           "answer": "Local rivals threatened authority while meeting strict American conditions ended Washington’s diplomatic boycott",
           "a": "Local rivals threatened authority while meeting strict American conditions ended Washington’s diplomatic boycott",
-          "explanation": "Fearing eclipse by UNLU and Hamas, Arafat renounced terrorism and accepted Resolution 242 to open direct US diplomacy."
+          "explanation": "In December 1988, the exiled PLO leadership adopted a two-state policy because local rivals threatened its authority and meeting American conditions ended Washington’s diplomatic boycott."
         },
         {
           "stage": 4,
@@ -23881,26 +23902,28 @@
           "options": [
             "The Supreme Muslim Council",
             "The Arab League Military Commission",
-            "The Palestinian National Authority (PNA / PA)",
+            "The Palestinian National Authority",
             "The United Nations Relief Council"
           ],
-          "answer": "The Palestinian National Authority (PNA / PA)",
-          "a": "The Palestinian National Authority (PNA / PA)",
-          "explanation": "The PA was granted authority over education, health, direct taxation, and policing. Yasser Arafat returned from 27 years in exile in July 1994 to serve as its first elected President."
+          "answer": "The Palestinian National Authority",
+          "a": "The Palestinian National Authority",
+          "explanation": "The PA was granted authority over education, health, direct taxation, and policing. Yasser Arafat returned from 27 years in exile in July 1994 to serve as its first elected President.",
+          "correct": 2
         },
         {
           "stage": 4,
           "question": "What historic bilateral treaty was signed on 26 October 1994 at the Arava border crossing, making this country only the second Arab state to make peace with Israel?",
           "q": "What historic bilateral treaty was signed on 26 October 1994 at the Arava border crossing, making this country only the second Arab state to make peace with Israel?",
           "options": [
-            "The Israel-Lebanon Friendship Pact",
+            "The Israel-Lebanon Peace Pact, signed by Yitzhak Rabin and Elias Hrawi",
             "The Israel-Jordan Peace Treaty, signed by Yitzhak Rabin and King Hussein",
-            "The Israel-Syria Golan Accord, signed by Hafez al-Assad",
-            "The Israel-Saudi Arabia Non-Aggression Treaty"
+            "The Israel-Syria Golan Accord, signed by Yitzhak Rabin and Hafez al-Assad",
+            "The Israel-Saudi Arabia Treaty, signed by Yitzhak Rabin and King Fahd"
           ],
           "answer": "The Israel-Jordan Peace Treaty, signed by Yitzhak Rabin and King Hussein",
           "a": "The Israel-Jordan Peace Treaty, signed by Yitzhak Rabin and King Hussein",
-          "explanation": "Rabin and King Hussein enjoyed genuine personal warmth and mutual respect. The treaty resolved long-standing land and water disputes along the Jordan and Yarmouk rivers."
+          "explanation": "Rabin and King Hussein enjoyed genuine personal warmth and mutual respect. The treaty resolved long-standing land and water disputes along the Jordan and Yarmouk rivers.",
+          "correct": 1
         },
         {
           "stage": 4,

@@ -9669,7 +9669,7 @@ window.unitData = {
           ],
           "answer": "He wrote printed pamphlets, guided Commons debates, packed committees, and monitored by-elections",
           "a": "He wrote printed pamphlets, guided Commons debates, packed committees, and monitored by-elections",
-          "explanation": "Hard parliamentary management—and occasional compromise, as on the 1539 Act of Proclamations—steered radical bills into law."
+          "explanation": "Cromwell managed the House of Commons by writing printed pamphlets, guiding debates, packing committees, and monitoring by-elections to steer royal bills into law."
         },
         {
           "stage": 4,

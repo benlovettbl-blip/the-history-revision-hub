@@ -3892,13 +3892,13 @@ window.unitData = {
           "stage": 4,
           "question": "What old garments did flappers cast aside?",
           "options": [
-            "Rigid corsets, ankle-length skirts",
-            "Canvas working boots",
-            "Leather driving coats",
-            "Wool winter scarves"
+            "Rigid corsets and ankle-length skirts",
+            "Canvas working boots and denim aprons",
+            "Leather driving coats and cloth caps",
+            "Heavy wool scarves and fur-lined muffs"
           ],
           "correct": 0,
-          "answer": "Rigid corsets, ankle-length skirts",
+          "answer": "Rigid corsets and ankle-length skirts",
           "explanation": "Lighter clothes matched jazz-hall nightlife."
         },
         {
@@ -5131,13 +5131,13 @@ window.unitData = {
           "stage": 1,
           "question": "How did US tariffs hurt American farmers overseas?",
           "options": [
-            "Wheat became illegal abroad",
-            "Prices doubled automatically",
-            "Ships refused to sail",
-            "Foreign governments retaliate, blocking wheat"
+            "Foreign courts declared American wheat illegal",
+            "Domestic crop prices automatically doubled",
+            "Atlantic cargo ships refused to leave port",
+            "Foreign governments retaliated, blocking wheat"
           ],
           "correct": 3,
-          "answer": "Foreign governments retaliate, blocking wheat",
+          "answer": "Foreign governments retaliated, blocking wheat",
           "explanation": "Matching tariffs blocked US wheat and cotton."
         },
         {
@@ -5299,10 +5299,10 @@ window.unitData = {
           "stage": 4,
           "question": "What jobs trapped many Black Americans and immigrants?",
           "options": [
-            "Top bank directorships",
-            "Federal judgeships",
+            "Senior Wall Street bank directorships",
+            "Lifetime federal court judgeships",
             "Lowest-paid, harshest casual work",
-            "Steel firm ownership"
+            "Ownership of major steel companies"
           ],
           "correct": 2,
           "answer": "Lowest-paid, harshest casual work",
@@ -8104,7 +8104,7 @@ window.unitData = {
           ],
           "correct": 3,
           "answer": "John Scopes",
-          "explanation": "The 1925 clash aired live on radio."
+          "explanation": "Teacher John Scopes deliberately broke Tennessee's law against teaching evolution, triggering the famous 1925 Monkey Trial."
         },
         {
           "id": "igcse_edexcel_usa_l6_mcq_19",
@@ -14980,7 +14980,7 @@ window.unitData = {
           ],
           "correct": 0,
           "answer": "Ships, tanks, and food",
-          "explanation": "Allied war orders restarted idle steel mills."
+          "explanation": "Under the 1941 Lend-Lease programme, US factories supplied Allied nations with vital war materials including ships, tanks, and food."
         },
         {
           "id": "igcse_edexcel_usa_l11_mcq_16",
@@ -16424,7 +16424,7 @@ window.unitData = {
           ],
           "correct": 2,
           "answer": "Francis Townsend",
-          "explanation": "Helped pressure Roosevelt into passing the 1935 Social Security Act."
+          "explanation": "Dr Francis Townsend led a popular campaign demanding $200 monthly pensions for Americans aged over 60, pressuring Roosevelt to pass Social Security."
         }
       ],
       "exam_practice": {

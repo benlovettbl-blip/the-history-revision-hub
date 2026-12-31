@@ -6602,7 +6602,7 @@ export default {
             "270 survivors"
           ],
           "answer": "18 survivors",
-          "explanation": "Out of roughly 270 sailors who left in 1519.",
+          "explanation": "Only 18 survivors limped back into Seville aboard Victoria in September 1522 out of roughly 270 sailors who departed in 1519.",
           "q": "How many survivors limped into Seville aboard Victoria in September 1522?",
           "a": "18 survivors"
         },
@@ -12091,7 +12091,7 @@ export default {
             "To close all silver mines"
           ],
           "answer": "To tame its own conquerors",
-          "explanation": "Pizarro’s assassination in 1541 proved private rule had collapsed.",
+          "explanation": "Pizarro’s 1541 assassination proved private rule had collapsed, convincing the Spanish Crown to appoint strict royal Viceroys in Peru to tame its own conquerors.",
           "q": "Why did the Spanish Crown decide Peru needed strict royal Viceroys?",
           "a": "To tame its own conquerors"
         }

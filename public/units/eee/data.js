@@ -12956,7 +12956,7 @@ export default {
           ],
           "answer": "Elizabeth wanted Dutch freedoms under Spanish rule while Dudley wanted full independence",
           "a": "Elizabeth wanted Dutch freedoms under Spanish rule while Dudley wanted full independence",
-          "explanation": "Their clashing political goals undermined English strategy throughout 1586."
+          "explanation": "Elizabeth still sought peace talks with Spanish rule in the Netherlands, whereas Robert Dudley accepted the Governor-General title and pushed for full Dutch independence."
         },
         {
           "stage": 2,
@@ -13148,7 +13148,7 @@ export default {
           ],
           "answer": "It gave Elizabeth time to build faster warships, train sailors, and fortify coasts",
           "a": "It gave Elizabeth time to build faster warships, train sailors, and fortify coasts",
-          "explanation": "England entered 1588 far better prepared to resist Spain’s invasion fleet."
+          "explanation": "The twelve-month delay won at Cadiz gave Elizabeth vital time to build faster warships, train sailors, and fortify England's coasts before Spain invaded."
         }
       ],
       "sources": [
@@ -23740,7 +23740,7 @@ export default {
           ],
           "answer": "Sending families fixed recruitment flaws, yet the Armada delayed relief ships for three years",
           "a": "Sending families fixed recruitment flaws, yet the Armada delayed relief ships for three years",
-          "explanation": "Although John White brought women and children to build a lasting community, Elizabeth's naval blockade against Spain stranded them without supplies until 1590."
+          "explanation": "The 1587 expedition sent families to fix earlier recruitment flaws, yet war with the Spanish Armada delayed relief ships for three years and left the colony stranded."
         },
         {
           "stage": 5,

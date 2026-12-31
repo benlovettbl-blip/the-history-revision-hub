@@ -1858,7 +1858,7 @@
           ],
           "answer": "Neighbours blamed sores on internal corruption, so priests declared sufferers legally dead",
           "a": "Neighbours blamed sores on internal corruption, so priests declared sufferers legally dead",
-          "explanation": "Fusing physical disease with moral guilt led communities to treat leprosy as visible proof of sin, enforcing burial-style separation rites and exile to Lazar houses."
+          "explanation": "Guided by Christian beliefs about sin, neighbours blamed leprosy sores on sinful living, so priests declared sufferers legally dead and exiled them to Lazar houses."
         },
         {
           "stage": 3,
@@ -3806,14 +3806,15 @@
           "question": "What pear-shaped glass flask resembling a bladder was the medieval physician's primary diagnostic tool?",
           "q": "What pear-shaped glass flask resembling a bladder was the medieval physician's primary diagnostic tool?",
           "options": [
-            "A matula (uroscopy urine flask)",
-            "A swan-neck flask",
+            "A clear glass matula",
+            "A brass cupping bowl",
             "A pewter clyster pipe",
             "A silver pomander"
           ],
-          "answer": "A matula (uroscopy urine flask)",
-          "a": "A matula (uroscopy urine flask)",
-          "explanation": "Physicians held the glass matula up to the light to inspect a patient's urine without touching the patient."
+          "answer": "A clear glass matula",
+          "a": "A clear glass matula",
+          "explanation": "Physicians held the glass matula up to the light to inspect a patient's urine without touching the patient.",
+          "correct": 0
         },
         {
           "stage": 4,
@@ -9314,14 +9315,15 @@
           "question": "At which Dorset port did the Black Death first arrive in England in June 1348?",
           "q": "At which Dorset port did the Black Death first arrive in England in June 1348?",
           "options": [
-            "Portsmouth",
+            "Kingston upon Hull",
             "Melcombe Regis",
-            "Bristol",
-            "Dover"
+            "Great Yarmouth",
+            "Southampton"
           ],
           "answer": "Melcombe Regis",
           "a": "Melcombe Regis",
-          "explanation": "In June 1348, a merchant ship from Gascony docked at Melcombe Regis in Dorset, bringing the Black Death to England."
+          "explanation": "In June 1348, a merchant ship from Gascony docked at Melcombe Regis in Dorset, bringing the Black Death to England.",
+          "correct": 1
         },
         {
           "stage": 3,
@@ -9478,14 +9480,15 @@
           "question": "Why did every medieval medical treatment fail to halt mortality during the Black Death?",
           "q": "Why did every medieval medical treatment fail to halt mortality during the Black Death?",
           "options": [
-            "Apothecaries ran out of willow bark",
-            "Monasteries refused to pray during 1348",
-            "Nobody knew about germs, blaming God’s wrath and bad air instead",
-            "King Edward III banned all physicians from London"
+            "Apothecaries ran out of imported herbal spices and vinegar",
+            "Monasteries closed their infirmaries and refused to treat patients",
+            "Nobody knew about germs, blaming God’s wrath and miasma instead",
+            "King Edward III banned university physicians from entering London"
           ],
-          "answer": "Nobody knew about germs, blaming God’s wrath and bad air instead",
-          "a": "Nobody knew about germs, blaming God’s wrath and bad air instead",
-          "explanation": "Without understanding Yersinia pestis bacteria or flea vectors, medieval cures had zero pharmacological power against plague."
+          "answer": "Nobody knew about germs, blaming God’s wrath and miasma instead",
+          "a": "Nobody knew about germs, blaming God’s wrath and miasma instead",
+          "explanation": "Without understanding Yersinia pestis bacteria or flea vectors, medieval cures had zero pharmacological power against plague.",
+          "correct": 2
         },
         {
           "stage": 4,
@@ -9546,7 +9549,7 @@
           ],
           "answer": "Acute worker shortages let surviving peasants demand higher pay and leave",
           "a": "Acute worker shortages let surviving peasants demand higher pay and leave",
-          "explanation": "Killing between one-third and one-half of England's population left manors short of workers, driving wage demands that Parliament tried to cap in 1351."
+          "explanation": "Massive plague deaths after 1349 created acute worker shortages, giving surviving peasants the bargaining power to demand higher pay and leave."
         },
         {
           "stage": 5,
@@ -10505,13 +10508,14 @@
           "q": "Whose centuries-old monopoly over written manuscript production was broken by the printing press?",
           "options": [
             "The Royal College of Physicians",
-            "The Company of Apothecaries",
-            "Monks hand-copying books in Church monasteries",
-            "The British Medical Association"
+            "The Worshipful Society of Apothecaries",
+            "Monks copying books in monasteries",
+            "The Guild of Barber-Surgeons"
           ],
-          "answer": "Monks hand-copying books in Church monasteries",
-          "a": "Monks hand-copying books in Church monasteries",
-          "explanation": "Mechanised printing broke the clerical monopoly on manuscript copying previously held by Catholic monastic scriptoria."
+          "answer": "Monks copying books in monasteries",
+          "a": "Monks copying books in monasteries",
+          "explanation": "Mechanised printing broke the clerical monopoly on manuscript copying previously held by Catholic monastic scriptoria.",
+          "correct": 2
         },
         {
           "stage": 1,
@@ -10645,13 +10649,14 @@
           "q": "What pioneering scientific periodical was launched by the Royal Society in 1665?",
           "options": [
             "Philosophical Transactions",
-            "Micrographia",
+            "De Humani Corporis Fabrica",
             "Observationes Medicae",
-            "Notes on Nursing"
+            "De Motu Cordis et Sanguinis"
           ],
           "answer": "Philosophical Transactions",
           "a": "Philosophical Transactions",
-          "explanation": "Launched in 1665, Philosophical Transactions became the world's first continuous scientific journal."
+          "explanation": "Launched in 1665, Philosophical Transactions became the world's first continuous scientific journal.",
+          "correct": 0
         },
         {
           "stage": 4,
@@ -12500,12 +12505,13 @@
           "options": [
             "Black hellebore",
             "Willow bark",
-            "Cinchona bark (quinine)",
-            "Salvarsan 606"
+            "Cinchona bark",
+            "Venice treacle"
           ],
-          "answer": "Cinchona bark (quinine)",
-          "a": "Cinchona bark (quinine)",
-          "explanation": "Sydenham championed South American cinchona bark (containing quinine) because bedside results proved it broke malarial fevers."
+          "answer": "Cinchona bark",
+          "a": "Cinchona bark",
+          "explanation": "Sydenham championed South American cinchona bark (containing quinine) because bedside results proved it broke malarial fevers.",
+          "correct": 2
         },
         {
           "stage": 3,
@@ -14284,14 +14290,15 @@
           "question": "What monumental anatomical textbook did twenty-eight-year-old Andreas Vesalius publish in 1543?",
           "q": "What monumental anatomical textbook did twenty-eight-year-old Andreas Vesalius publish in 1543?",
           "options": [
-            "De Motu Cordis",
+            "De Motu Cordis et Sanguinis",
             "Observationes Medicae",
             "De Humani Corporis Fabrica",
-            "Micrographia"
+            "Philosophical Transactions"
           ],
           "answer": "De Humani Corporis Fabrica",
           "a": "De Humani Corporis Fabrica",
-          "explanation": "In 1543, Vesalius published De Humani Corporis Fabrica (On the Fabric of the Human Body)."
+          "explanation": "In 1543, Vesalius published De Humani Corporis Fabrica (On the Fabric of the Human Body).",
+          "correct": 2
         },
         {
           "stage": 2,
@@ -16231,14 +16238,15 @@
           "question": "What public experiment on a living human arm did Harvey use to demonstrate arterial and venous blood flow?",
           "q": "What public experiment on a living human arm did Harvey use to demonstrate arterial and venous blood flow?",
           "options": [
-            "The forearm tight-ligature (tourniquet) test",
+            "The tight forearm ligature and tourniquet test",
             "The pear-shaped glass uroscopy matching test",
             "The heated brass cupping vessel suction test",
             "The public animal diaphragm dissection display"
           ],
-          "answer": "The forearm tight-ligature (tourniquet) test",
-          "a": "The forearm tight-ligature (tourniquet) test",
-          "explanation": "Using a cord tied around a volunteer's upper arm, Harvey demonstrated arterial inflow and one-way venous return."
+          "answer": "The tight forearm ligature and tourniquet test",
+          "a": "The tight forearm ligature and tourniquet test",
+          "explanation": "Using a cord tied around a volunteer's upper arm, Harvey demonstrated arterial inflow and one-way venous return.",
+          "correct": 0
         },
         {
           "stage": 3,
@@ -18186,14 +18194,15 @@
           "question": "Who guarded nailed-shut plague houses in 1665 to stop trapped families from escaping?",
           "q": "Who guarded nailed-shut plague houses in 1665 to stop trapped families from escaping?",
           "options": [
-            "Monks from St Bartholomew's",
-            "Royal Society fellows",
-            "Battalion stretcher bearers",
-            "Armed watchmen guarding doors day and night"
+            "Physicians from the Royal College",
+            "Fellows of the Royal Society",
+            "Searchers appointed by the parish",
+            "Armed parish watchmen day and night"
           ],
-          "answer": "Armed watchmen guarding doors day and night",
-          "a": "Armed watchmen guarding doors day and night",
-          "explanation": "Armed parish watchmen stood guard outside locked plague houses, trapping healthy relatives inside with the dying."
+          "answer": "Armed parish watchmen day and night",
+          "a": "Armed parish watchmen day and night",
+          "explanation": "Armed parish watchmen stood guard outside locked plague houses, trapping healthy relatives inside with the dying.",
+          "correct": 3
         },
         {
           "stage": 3,
@@ -22746,12 +22755,13 @@
           "options": [
             "The 1840 Vaccination Act",
             "The 1848 Public Health Act",
-            "The Compulsory Vaccination Act (1853)",
+            "The 1853 Compulsory Vaccination Act",
             "The 1911 National Insurance Act"
           ],
-          "answer": "The Compulsory Vaccination Act (1853)",
-          "a": "The Compulsory Vaccination Act (1853)",
-          "explanation": "The 1853 Compulsory Vaccination Act mandated infant vaccination within three months, backed by legal fines."
+          "answer": "The 1853 Compulsory Vaccination Act",
+          "a": "The 1853 Compulsory Vaccination Act",
+          "explanation": "The 1853 Compulsory Vaccination Act mandated infant vaccination within three months, backed by legal fines.",
+          "correct": 2
         },
         {
           "stage": 5,
@@ -24361,14 +24371,15 @@
           "question": "Why did deadly fevers and infections spread so quickly inside early Victorian hospital wards?",
           "q": "Why did deadly fevers and infections spread so quickly inside early Victorian hospital wards?",
           "options": [
-            "Trench foot and shell shock",
-            "Ward doctors moved from dead bodies to patients in blood-stiff coats without washing hands",
-            "Malaria and cowpox",
-            "Scurvy and rickets"
+            "Nurses insisted on opening tall ward windows to let in cold damp night air",
+            "Doctors moved from corpses to living patients in unwashed, blood-stiff coats",
+            "Hospital governors banned the burning of herbal incense and vinegar vapours",
+            "Apothecaries fed patients raw green vegetables instead of plain meat broths"
           ],
-          "answer": "Ward doctors moved from dead bodies to patients in blood-stiff coats without washing hands",
-          "a": "Ward doctors moved from dead bodies to patients in blood-stiff coats without washing hands",
-          "explanation": "Overcrowded septic wards and unwashed bedding spread fatal erysipelas and pyaemia among pauper patients."
+          "answer": "Doctors moved from corpses to living patients in unwashed, blood-stiff coats",
+          "a": "Doctors moved from corpses to living patients in unwashed, blood-stiff coats",
+          "explanation": "Overcrowded septic wards and unwashed bedding spread fatal erysipelas and pyaemia among pauper patients.",
+          "correct": 1
         },
         {
           "stage": 1,
@@ -26279,13 +26290,14 @@
           "q": "Why were surgeons before 1846 judged almost entirely on raw operating speed?",
           "options": [
             "Awake patients felt every cut while strong helpers pinned them down",
-            "Operating room gas lamps went out after one minute",
-            "Royal guild rules fined slow surgeons",
-            "Carbolic spray evaporated within thirty seconds"
+            "Operating theatre gas lamps flickered out after barely sixty seconds",
+            "Royal College rules heavily fined any surgeon who operated too slowly",
+            "Hospital governors limited each surgical table to five minutes a day"
           ],
           "answer": "Awake patients felt every cut while strong helpers pinned them down",
           "a": "Awake patients felt every cut while strong helpers pinned them down",
-          "explanation": "Without effective anaesthesia, surgeons raced against time while orderlies pinned conscious patients down."
+          "explanation": "Without effective anaesthesia, surgeons raced against time while orderlies pinned conscious patients down.",
+          "correct": 0
         },
         {
           "stage": 1,
@@ -26526,14 +26538,15 @@
           "question": "How did late-1880s 'aseptic surgery' differ from Lister's earlier 'antiseptic surgery'?",
           "q": "How did late-1880s 'aseptic surgery' differ from Lister's earlier 'antiseptic surgery'?",
           "options": [
-            "Aseptic surgery relied on bleeding patients before incisions",
-            "Aseptic surgery operated outdoors in open fields",
-            "Aseptic surgery used thicker carbolic fog",
+            "Aseptic surgery relied on bleeding patients heavily before making any incisions",
+            "Aseptic surgery moved major operations outdoors into open sunlit hospital yards",
+            "Aseptic surgery pumped thicker carbolic acid fog directly into open body wounds",
             "Aseptic surgery excluded all microbes from the theatre before operating began"
           ],
           "answer": "Aseptic surgery excluded all microbes from the theatre before operating began",
           "a": "Aseptic surgery excluded all microbes from the theatre before operating began",
-          "explanation": "Instead of killing germs already in wounds, aseptic theatres created a germ-free surgical environment beforehand."
+          "explanation": "Instead of killing germs already in wounds, aseptic theatres created a germ-free surgical environment beforehand.",
+          "correct": 3
         },
         {
           "stage": 5,
@@ -26559,14 +26572,15 @@
           "question": "What sterile protective clothing did surgical staff wear by 1900 after scrubbing thoroughly?",
           "q": "What sterile protective clothing did surgical staff wear by 1900 after scrubbing thoroughly?",
           "options": [
-            "Woollen puttees, steel helmets, and gas respirators",
+            "Heavy woollen frock coats, silk scarves, and starched cuffs",
             "Sterile rubber gloves, surgical masks, and clean white gowns",
-            "Grey cloaks and leather aprons",
-            "Lead aprons and rubber waders"
+            "Thick grey woollen cloaks, leather aprons, and brass goggles",
+            "Waxed canvas overalls, felt slippers, and oiled leather mitts"
           ],
           "answer": "Sterile rubber gloves, surgical masks, and clean white gowns",
           "a": "Sterile rubber gloves, surgical masks, and clean white gowns",
-          "explanation": "Tiled rooms, steam sterilisers, sterile rubber gloves, masks, and white gowns reduced post-operative infection near zero."
+          "explanation": "Tiled rooms, steam sterilisers, sterile rubber gloves, masks, and white gowns reduced post-operative infection near zero.",
+          "correct": 1
         }
       ],
       "banner": {
@@ -28360,13 +28374,14 @@
           "q": "What decisive practical step did Snow persuade parish vestrymen to take on 8 September 1854?",
           "options": [
             "Removing the handle from the Broad Street water pump",
-            "Burning tar barrels along Broad Street",
-            "Slaughtering stray dogs across Soho",
-            "Closing St Thomas' Hospital"
+            "Burning pitch and tar barrels along every Soho street",
+            "Slaughtering stray dogs and rats across the parish",
+            "Closing St Thomas' Hospital wards to cholera cases"
           ],
           "answer": "Removing the handle from the Broad Street water pump",
           "a": "Removing the handle from the Broad Street water pump",
-          "explanation": "Removing the Broad Street pump handle on 8 September 1854 immediately halted the localised Soho outbreak."
+          "explanation": "Removing the Broad Street pump handle on 8 September 1854 immediately halted the localised Soho outbreak.",
+          "correct": 0
         },
         {
           "stage": 3,
@@ -30138,14 +30153,15 @@
           "question": "What thread-like structures inside cell nuclei were observed under compound microscopes in the early 1900s?",
           "q": "What thread-like structures inside cell nuclei were observed under compound microscopes in the early 1900s?",
           "options": [
-            "Thread-like parts inside cells",
+            "Chromosomes",
             "Capillaries",
             "Animalcules",
             "Phagocytes"
           ],
-          "answer": "Thread-like parts inside cells",
-          "a": "Thread-like parts inside cells",
-          "explanation": "Scientists observed chromosomes inside cell nuclei under compound microscopes, though their chemical code remained unknown."
+          "answer": "Chromosomes",
+          "a": "Chromosomes",
+          "explanation": "Scientists observed chromosomes inside cell nuclei under compound microscopes, though their chemical code remained unknown.",
+          "correct": 0
         },
         {
           "stage": 1,
@@ -32179,7 +32195,7 @@
           ],
           "answer": "Longer lives brought chronic sickness draining NHS wards unless stopped early",
           "a": "Longer lives brought chronic sickness draining NHS wards unless stopped early",
-          "explanation": "Defeating infectious killers left an older population prone to heart disease, stroke, and cancer, making state prevention vital to protect NHS budgets."
+          "explanation": "Rising life expectancy created chronic illnesses that strained NHS wards, pushing Whitehall toward taxes and public bans to prevent sickness early."
         },
         {
           "stage": 5,
@@ -33963,14 +33979,15 @@
           "question": "Which shared Second World War home-front experiences built public solidarity for universal welfare reform?",
           "q": "Which shared Second World War home-front experiences built public solidarity for universal welfare reform?",
           "options": [
-            "Trench foot, gas attacks, and Passchendaele mud",
-            "The Great Stink and Soho cholera",
-            "Compulsory smallpox fines and poorhouses",
+            "Trench foot, mustard gas attacks, and mud across Passchendaele Ridge",
+            "The Great Stink of the River Thames and the Soho cholera outbreak",
+            "Compulsory smallpox vaccination fines and parish workhouse infirmaries",
             "War casualties treated free and child evacuation exposing deep poverty"
           ],
           "answer": "War casualties treated free and child evacuation exposing deep poverty",
           "a": "War casualties treated free and child evacuation exposing deep poverty",
-          "explanation": "Shared wartime sacrifice during the Blitz, evacuation, and rationing fuelled demand for egalitarian post-war healthcare."
+          "explanation": "Shared wartime sacrifice during the Blitz, evacuation, and rationing fuelled demand for egalitarian post-war healthcare.",
+          "correct": 3
         },
         {
           "stage": 3,
@@ -34040,12 +34057,13 @@
           "options": [
             "The Royal Society of London",
             "The Company of Barber-Surgeons",
-            "The British Medical Association (BMA)",
+            "The British Medical Association",
             "The Anti-Vaccination League"
           ],
-          "answer": "The British Medical Association (BMA)",
-          "a": "The British Medical Association (BMA)",
-          "explanation": "Over 90% of doctors initially voted through the BMA against state control, fearing loss of clinical independence."
+          "answer": "The British Medical Association",
+          "a": "The British Medical Association",
+          "explanation": "Over 90% of doctors initially voted through the BMA against state control, fearing loss of clinical independence.",
+          "correct": 2
         },
         {
           "stage": 4,
@@ -36010,14 +36028,15 @@
           "question": "Which antibiotic-resistant 'superbug' became a serious threat in modern hospital wards?",
           "q": "Which antibiotic-resistant 'superbug' became a serious threat in modern hospital wards?",
           "options": [
-            "NHS",
-            "CT",
+            "NICE",
+            "COPD",
             "MRSA",
-            "DNA"
+            "mRNA"
           ],
           "answer": "MRSA",
           "a": "MRSA",
-          "explanation": "Antibiotic-resistant superbugs such as MRSA cannot be killed by standard penicillin and require strict hospital infection control."
+          "explanation": "Antibiotic-resistant superbugs such as MRSA cannot be killed by standard penicillin and require strict hospital infection control.",
+          "correct": 2
         }
       ],
       "key_individual": {
@@ -37656,14 +37675,15 @@
           "question": "What is injected into a patient before a PET-CT scan to make active cancer cells light up?",
           "q": "What is injected into a patient before a PET-CT scan to make active cancer cells light up?",
           "options": [
-            "Glowing sugar into an arm vein",
-            "Red Prontosil dye",
-            "Liquid carbolic acid",
-            "Weakened cowpox pus"
+            "Radioactive glucose into a vein",
+            "Red Prontosil dye into a muscle",
+            "Diluted carbolic acid solution",
+            "Weakened cowpox lymph fluid"
           ],
-          "answer": "Glowing sugar into an arm vein",
-          "a": "Glowing sugar into an arm vein",
-          "explanation": "Fast-growing cancer cells absorb injected radioactive glucose rapidly, lighting up on a PET-CT scan to show if cancer is spreading."
+          "answer": "Radioactive glucose into a vein",
+          "a": "Radioactive glucose into a vein",
+          "explanation": "Fast-growing cancer cells absorb injected radioactive glucose rapidly, lighting up on a PET-CT scan to show if cancer is spreading.",
+          "correct": 0
         },
         {
           "stage": 2,
@@ -39703,14 +39723,15 @@
           "question": "How were British trenches organised in depth across the Western Front?",
           "q": "How were British trenches organised in depth across the Western Front?",
           "options": [
-            "In three parallel lines—frontline, support, and reserve—linked by communication trenches",
-            "As one single unlinked ditch facing No Man’s Land",
-            "As open concrete streets running straight toward Berlin",
-            "Inside coastal sea forts behind Boulogne Harbour"
+            "In frontline, support, and reserve lines linked by communication trenches",
+            "As a single unlinked frontline ditch stretching straight across Flanders",
+            "As open concrete roadways running directly towards the German border",
+            "Inside brick coastal sea forts built behind the docks at Boulogne Harbour"
           ],
-          "answer": "In three parallel lines—frontline, support, and reserve—linked by communication trenches",
-          "a": "In three parallel lines—frontline, support, and reserve—linked by communication trenches",
-          "explanation": "British defensive sectors organised parallel frontline, support, and reserve lines linked by narrow communication trenches."
+          "answer": "In frontline, support, and reserve lines linked by communication trenches",
+          "a": "In frontline, support, and reserve lines linked by communication trenches",
+          "explanation": "British defensive sectors organised parallel frontline, support, and reserve lines linked by narrow communication trenches.",
+          "correct": 0
         },
         {
           "stage": 2,
@@ -39731,28 +39752,30 @@
           "question": "Why did British commanders position support and reserve lines behind the frontline trench?",
           "q": "Why did British commanders position support and reserve lines behind the frontline trench?",
           "options": [
-            "To shelter coastal hospital ships from winter storms",
-            "So relief troops could wait in support and reserve dugouts near the front line",
-            "To store medieval botanical herb gardens behind Ypres",
-            "To hide twenty heavy X-ray generators underground"
+            "To house casualty clearing stations away from enemy fire",
+            "To keep relief troops ready in dugouts near the front line",
+            "To protect coastal hospital ships from winter channel storms",
+            "To store horse-drawn ambulances in deep chalk tunnels"
           ],
-          "answer": "So relief troops could wait in support and reserve dugouts near the front line",
-          "a": "So relief troops could wait in support and reserve dugouts near the front line",
-          "explanation": "Three parallel lines kept relief troops close enough in support and reserve dugouts to back up the front line."
+          "answer": "To keep relief troops ready in dugouts near the front line",
+          "a": "To keep relief troops ready in dugouts near the front line",
+          "explanation": "Three parallel lines kept relief troops close enough in support and reserve dugouts to back up the front line.",
+          "correct": 1
         },
         {
           "stage": 2,
           "question": "What design feature inside narrow communication trenches slowed six-foot stretchers down?",
           "q": "What design feature inside narrow communication trenches slowed six-foot stretchers down?",
           "options": [
-            "Polished oak parquet",
-            "Corrugated iron roofs",
+            "Concrete ramps built for motor ambulances",
+            "Overhead steel domes built for artillery guns",
             "Sharp corners built to block shell blasts",
-            "Sawdust ice boxes"
+            "Wide railway tracks laid for supply trains"
           ],
           "answer": "Sharp corners built to block shell blasts",
           "a": "Sharp corners built to block shell blasts",
-          "explanation": "Engineers built trenches with sharp corners to stop shell blasts, which made turning six-foot stretchers very slow."
+          "explanation": "Engineers built trenches with sharp corners to stop shell blasts, which made turning six-foot stretchers very slow.",
+          "correct": 2
         },
         {
           "stage": 3,
@@ -39867,14 +39890,15 @@
           "question": "What utilities enabled surgeons inside Thompson's Cave to operate safely during surface bombardments?",
           "q": "What utilities enabled surgeons inside Thompson's Cave to operate safely during surface bombardments?",
           "options": [
-            "Open gas lamps and rainwater buckets",
-            "Sunlight shafts and hand-pumped canal water",
-            "Generator-driven electric lighting and piped running water",
-            "Battery torches and bottled wine"
+            "Open town gas lamps and collected rainwater buckets",
+            "Overhead sunlight shafts and hand-pumped canal water",
+            "Generator-driven electric lighting and piped water",
+            "Handheld battery torches and boiled rainwater tanks"
           ],
-          "answer": "Generator-driven electric lighting and piped running water",
-          "a": "Generator-driven electric lighting and piped running water",
-          "explanation": "Electric generators and piped water made underground surgery possible uninterrupted beneath heavy shellfire."
+          "answer": "Generator-driven electric lighting and piped water",
+          "a": "Generator-driven electric lighting and piped water",
+          "explanation": "Electric generators and piped water made underground surgery possible uninterrupted beneath heavy shellfire.",
+          "correct": 2
         },
         {
           "stage": 5,
@@ -41876,14 +41900,15 @@
           "question": "What cautious medical label did the British Army initially use for shell shock to avoid spreading panic?",
           "q": "What cautious medical label did the British Army initially use for shell shock to avoid spreading panic?",
           "options": [
-            "trench fever",
-            "Blighty Wound Triage",
-            "Spontaneous Exhaustion",
-            "Not Yet Diagnosed (Nervous)"
+            "Acute Trench Fever Fatigue",
+            "Temporary Blighty Exhaustion",
+            "Delayed Battlefield Collapse",
+            "Not Yet Diagnosed, Nervous"
           ],
-          "answer": "Not Yet Diagnosed (Nervous)",
-          "a": "Not Yet Diagnosed (Nervous)",
-          "explanation": "Army doctors recorded cases as 'Not Yet Diagnosed (Nervous)' (NYDN) while assessing psychological breakdown."
+          "answer": "Not Yet Diagnosed, Nervous",
+          "a": "Not Yet Diagnosed, Nervous",
+          "explanation": "Army doctors recorded cases as 'Not Yet Diagnosed (Nervous)' (NYDN) while assessing psychological breakdown.",
+          "correct": 3
         },
         {
           "stage": 5,
@@ -47888,14 +47913,15 @@
           "question": "After surgical debridement, how long were wounds left open before delayed primary closure?",
           "q": "After surgical debridement, how long were wounds left open before delayed primary closure?",
           "options": [
-            "Nailed shut under bandages for forty days",
-            "Stitched closed within thirty seconds",
-            "Sealed immediately with hot wax",
-            "Left open to fresh air for forty-eight hours before stitching"
+            "Stitched shut within thirty minutes after cleaning",
+            "Sealed under dry bandages for fourteen full days",
+            "Packed tightly with wax for seventy-two hours",
+            "Left open to fresh air for forty-eight hours"
           ],
-          "answer": "Left open to fresh air for forty-eight hours before stitching",
-          "a": "Left open to fresh air for forty-eight hours before stitching",
-          "explanation": "Surgeons left wounds open to fresh air for forty-eight hours before stitching them once infection cleared."
+          "answer": "Left open to fresh air for forty-eight hours",
+          "a": "Left open to fresh air for forty-eight hours",
+          "explanation": "Surgeons left wounds open to fresh air for forty-eight hours before stitching them once infection cleared.",
+          "correct": 3
         },
         {
           "stage": 1,
@@ -49924,14 +49950,15 @@
           "question": "Before 1916, how quickly did citrated blood deteriorate as red blood cells broke down?",
           "q": "Before 1916, how quickly did citrated blood deteriorate as red blood cells broke down?",
           "options": [
-            "Two days in a fridge before spoiling",
-            "Within thirty seconds",
-            "After four weeks",
-            "Within five minutes"
+            "After two days kept inside a fridge",
+            "Within thirty seconds of collection",
+            "After four weeks in a cold cellar",
+            "Within five minutes of leaving veins"
           ],
-          "answer": "Two days in a fridge before spoiling",
-          "a": "Two days in a fridge before spoiling",
-          "explanation": "In 1915, Richard Weil proved citrated blood kept safely in a fridge for two days before spoiling."
+          "answer": "After two days kept inside a fridge",
+          "a": "After two days kept inside a fridge",
+          "explanation": "In 1915, Richard Weil proved citrated blood kept safely in a fridge for two days before spoiling.",
+          "correct": 0
         },
         {
           "stage": 2,
@@ -49953,13 +49980,14 @@
           "q": "What chemical solution did Rous and Turner add alongside refrigeration to preserve red blood cells?",
           "options": [
             "A sodium hypochlorite bleach solution",
-            "An opium and sherry laudanum mix",
-            "Citrate and sugar (glucose) to feed red blood cells",
-            "A boiling elderberry oil emulsion"
+            "An opium and sherry laudanum mixture",
+            "A citrate and glucose sugar solution",
+            "A boiled elderberry and oil emulsion"
           ],
-          "answer": "Citrate and sugar (glucose) to feed red blood cells",
-          "a": "Citrate and sugar (glucose) to feed red blood cells",
-          "explanation": "In 1916, Rous and Turner added citrate and sugar (glucose) to keep chilled blood fresh for four weeks."
+          "answer": "A citrate and glucose sugar solution",
+          "a": "A citrate and glucose sugar solution",
+          "explanation": "In 1916, Rous and Turner added citrate and sugar (glucose) to keep chilled blood fresh for four weeks.",
+          "correct": 2
         },
         {
           "stage": 2,
@@ -49981,13 +50009,14 @@
           "q": "Which Canadian-American medical officer created the world's first mobile blood bank in autumn 1917?",
           "options": [
             "Captain Oswald Robertson",
-            "Richard Lewisohn",
-            "Harvey Cushing",
-            "Robert Jones"
+            "Doctor Richard Lewisohn",
+            "Major Harvey Cushing",
+            "Major-General Robert Jones"
           ],
           "answer": "Captain Oswald Robertson",
           "a": "Captain Oswald Robertson",
-          "explanation": "Ahead of Cambrai in autumn 1917, Captain Oswald Robertson built the first battlefield blood depot."
+          "explanation": "Ahead of Cambrai in autumn 1917, Captain Oswald Robertson built the first battlefield blood depot.",
+          "correct": 0
         },
         {
           "stage": 3,
@@ -50013,14 +50042,15 @@
           "question": "How did Captain Robertson store and chill his twenty-two glass bottles of universal donor blood?",
           "q": "How did Captain Robertson store and chill his twenty-two glass bottles of universal donor blood?",
           "options": [
-            "Kept inside subterranean chalk streams at Arras",
-            "Stored inside high-heat steam baths",
-            "Packed inside iced ammunition boxes insulated with sawdust",
-            "Frozen with liquid nitrogen vans"
+            "Lowered into underground chalk streams near Arras",
+            "Kept inside heated copper water baths near Ypres",
+            "Packed in iced ammunition boxes lined with sawdust",
+            "Stored inside canvas tents cooled with wet sacks"
           ],
-          "answer": "Packed inside iced ammunition boxes insulated with sawdust",
-          "a": "Packed inside iced ammunition boxes insulated with sawdust",
-          "explanation": "Robertson packed 22 bottles of citrated-glucose universal blood into sawdust-lined ice ammunition boxes."
+          "answer": "Packed in iced ammunition boxes lined with sawdust",
+          "a": "Packed in iced ammunition boxes lined with sawdust",
+          "explanation": "Robertson packed 22 bottles of citrated-glucose universal blood into sawdust-lined ice ammunition boxes.",
+          "correct": 2
         },
         {
           "stage": 3,

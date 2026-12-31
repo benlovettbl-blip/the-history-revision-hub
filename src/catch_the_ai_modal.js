@@ -176,27 +176,27 @@ function renderPerspectivePairHtml(pp) {
   `;
 }
 
-function getCitePromptForVerdict(verdict) {
+function getCitePromptForVerdict(verdict, isKs2Case = false) {
   switch (verdict) {
     case 'accurate':
       return {
-        heading: 'Step 2 · Prove your verdict (Supported):',
-        hint: 'Pick the source(s) that back this claim up (1+).',
+        heading: isKs2Case ? 'Step 2 · Show the clue (True Clue):' : 'Step 2 · Prove your verdict (Supported):',
+        hint: isKs2Case ? 'Pick the clue(s) that show this is true (1+).' : 'Pick the source(s) that back this claim up (1+).',
       };
     case 'fact_slip':
       return {
-        heading: 'Step 2 · Prove your verdict (Contradicted):',
-        hint: 'Pick the source(s) that directly clash with this claim (1+).',
+        heading: isKs2Case ? 'Step 2 · Show the clue (Fact Mistake):' : 'Step 2 · Prove your verdict (Contradicted):',
+        hint: isKs2Case ? 'Pick the clue(s) that prove the robot got this wrong (1+).' : 'Pick the source(s) that directly clash with this claim (1+).',
       };
     case 'too_sweeping':
       return {
-        heading: 'Step 2 · Prove your verdict (Overstated):',
-        hint: 'Pick the source(s) showing the exception or other side (1+).',
+        heading: isKs2Case ? 'Step 2 · Show the clue (Goes Too Far):' : 'Step 2 · Prove your verdict (Overstated):',
+        hint: isKs2Case ? 'Pick the clue(s) showing the robot went too far (1+).' : 'Pick the source(s) showing the exception or other side (1+).',
       };
     case 'missing_voice':
       return {
-        heading: "Step 2 · Prove why it's Beyond the Archive:",
-        hint: 'Pick the official or one-sided source(s) here that leave ordinary voices out (1+).',
+        heading: isKs2Case ? 'Step 2 · Show the clue (Missing Voice):' : "Step 2 · Prove why it's Beyond the Archive:",
+        hint: isKs2Case ? 'Pick the clue(s) that leave ordinary people out (1+).' : 'Pick the official or one-sided source(s) here that leave ordinary voices out (1+).',
       };
     default:
       return null;
@@ -296,9 +296,34 @@ function renderModal({ db, caseObj, unitCases, resolvedSources, state }) {
   const prevGuideDetails = dlg.querySelector('.hh-cai-guide-details');
   if (prevGuideDetails) state.guideOpen = prevGuideDetails.open;
   const isSolemn = Boolean(caseObj.isSolemn);
+  const isKs2Case = caseObj.keyStage === 'KS2' || String(caseObj.unitId || '').startsWith('ks2_');
   dlg.classList.toggle('is-solemn', isSolemn);
+  dlg.classList.toggle('is-ks2-clue', isKs2Case);
 
-  const errorTags = db?.meta?.error_tags || {};
+  const rawErrorTags = db?.meta?.error_tags || {};
+  const errorTags = isKs2Case
+    ? {
+        fact_slip: {
+          ...(rawErrorTags.fact_slip || {}),
+          label: 'Fact Mistake',
+          short: 'Fact Mistake',
+          desc: 'Does not match a fact, date, or clue in the evidence.',
+        },
+        too_sweeping: {
+          ...(rawErrorTags.too_sweeping || {}),
+          label: 'Goes Too Far',
+          short: 'Goes Too Far',
+          desc: 'Uses words like all, only, or never when the clues show exceptions.',
+        },
+        missing_voice: {
+          ...(rawErrorTags.missing_voice || {}),
+          label: 'Missing Voice',
+          short: 'Missing Voice',
+          desc: 'Only listens to rulers or officials and leaves ordinary people out.',
+        },
+      }
+    : rawErrorTags;
+  const supportedLabel = isKs2Case ? 'True Clue' : 'Supported';
   const sentences = Array.isArray(caseObj.sentences) ? caseObj.sentences : [];
   const isSentenceReady = (s) => {
     if (!state.verdicts[s.id]) return false;
@@ -363,7 +388,7 @@ function renderModal({ db, caseObj, unitCases, resolvedSources, state }) {
           : spottedFlawWrongTag
             ? `✓ Flaw Caught — Sharpest Label: ${errorTags[expectedVerdict]?.short || expectedVerdict}`
             : expectedVerdict === 'accurate'
-              ? '✗ Actually Supported by the Archive'
+              ? isKs2Case ? '✗ Actually a True Clue' : '✗ Actually Supported by the Archive'
               : `✗ Missed — ${errorTags[expectedVerdict]?.label || expectedVerdict}`;
         const statusCls = exactMatch ? 'ok' : spottedFlawWrongTag ? 'partial' : 'miss';
 
@@ -413,7 +438,7 @@ function renderModal({ db, caseObj, unitCases, resolvedSources, state }) {
       }
 
       const verdictBtns = [
-        { key: 'accurate', label: 'Supported', icon: 'fa-circle-check', title: 'Backed up cleanly by the primary sources.' },
+        { key: 'accurate', label: supportedLabel, icon: 'fa-circle-check', title: isKs2Case ? 'Backed up cleanly by the clues.' : 'Backed up cleanly by the primary sources.' },
         ...tagKeys.map((k) => ({
           key: k,
           label: errorTags[k]?.short || k,
@@ -510,7 +535,7 @@ function renderModal({ db, caseObj, unitCases, resolvedSources, state }) {
         })
         .join('');
 
-      const citePrompt = getCitePromptForVerdict(chosenVerdict);
+      const citePrompt = getCitePromptForVerdict(chosenVerdict, isKs2Case);
       const citeHeaderHtml = isSentenceChecked
         ? `
           <div class="hh-cai-cite-prompt hh-cai-cite-prompt-checked">
@@ -704,11 +729,11 @@ function renderModal({ db, caseObj, unitCases, resolvedSources, state }) {
   const legendItems = [
     {
       key: 'accurate',
-      label: 'Supported',
+      label: supportedLabel,
       icon: 'fa-circle-check',
       bg: '#dcfce7',
       color: '#15803d',
-      desc: 'Backed up cleanly by the primary sources.',
+      desc: isKs2Case ? 'Backed up cleanly by the clues.' : 'Backed up cleanly by the primary sources.',
     },
     ...tagKeys
       .map((k) => {
@@ -756,11 +781,11 @@ function renderModal({ db, caseObj, unitCases, resolvedSources, state }) {
       <div class="hh-cai-header-main">
         <div class="hh-cai-kicker-row">
           <span class="hh-cai-badge">
-            <i class="fa-solid fa-scale-balanced" aria-hidden="true"></i>
-            Research Lab · Evidence Audit
+            <i class="fa-solid ${isKs2Case ? 'fa-magnifying-glass' : 'fa-scale-balanced'}" aria-hidden="true"></i>
+            ${isKs2Case ? 'Clue Detective' : 'Research Lab · Evidence Audit'}
           </span>
           ${caseObj.unitLabel ? `<span class="hh-cai-meta-pill">${escHtml(caseObj.unitLabel)}</span>` : ''}
-          ${caseObj.examLink ? `<span class="hh-cai-meta-pill">${escHtml(caseObj.examLink)}</span>` : ''}
+          ${!isKs2Case && caseObj.examLink ? `<span class="hh-cai-meta-pill">${escHtml(caseObj.examLink)}</span>` : ''}
         </div>
         <h1 id="hh-cai-modal-title" class="hh-cai-title">${escHtml(caseObj.title)}</h1>
       </div>
@@ -819,10 +844,10 @@ function renderModal({ db, caseObj, unitCases, resolvedSources, state }) {
           <details class="hh-cai-guide-details" ${state.guideOpen ? 'open' : ''}>
             <summary>What do the 4 verdicts mean?</summary>
             <ul class="hh-cai-guide-list">
-              <li><strong>Supported:</strong> Backed up cleanly by the primary sources.</li>
-              <li><strong>Contradicted:</strong> Directly clashes with a fact, date, person, or event in the sources.</li>
-              <li><strong>Overstated:</strong> Contains a grain of truth, but goes too far (<em>all / only / never</em>) or ignores exceptions.</li>
-              <li><strong>Beyond the Archive:</strong> Claims elite or official records tell the whole story and leaves out missing voices.</li>
+              <li><strong>${escHtml(supportedLabel)}:</strong> ${isKs2Case ? 'Matches the clues cleanly.' : 'Backed up cleanly by the primary sources.'}</li>
+              <li><strong>${escHtml(errorTags.fact_slip?.label || 'Contradicted')}:</strong> ${escHtml(errorTags.fact_slip?.desc || 'Directly clashes with a fact, date, person, or event in the sources.')}</li>
+              <li><strong>${escHtml(errorTags.too_sweeping?.label || 'Overstated')}:</strong> ${escHtml(errorTags.too_sweeping?.desc || 'Contains a grain of truth, but goes too far (all / only / never) or ignores exceptions.')}</li>
+              <li><strong>${escHtml(errorTags.missing_voice?.label || 'Beyond the Archive')}:</strong> ${escHtml(errorTags.missing_voice?.desc || 'Claims elite or official records tell the whole story and leaves out missing voices.')}</li>
             </ul>
             <p class="hh-cai-guide-tip">
               <em>Borderline?</em> Some overstated claims are also partly contradicted — catching the flaw still earns credit, and we’ll show the sharpest historian label.

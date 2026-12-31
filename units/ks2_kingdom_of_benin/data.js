@@ -1777,8 +1777,8 @@ window.UNIT_DATA = {
           "q": "Which warrior-statesman rebuilt Benin City on a grand scale around AD 1440?",
           "options": [
             "Oba Ewuare the Great",
-            "King John",
-            "Prince Oranmiyan",
+            "King John of England",
+            "Prince Oranmiyan of Ife",
             "Oba Ovonramwen"
           ],
           "correct": 0,
@@ -1867,9 +1867,9 @@ window.UNIT_DATA = {
           "q": "Which precious red material did Oba Ewuare make the sacred symbol of royal crowns and collars?",
           "options": [
             "Polished red coral beads",
-            "Dyed red feathers",
-            "Painted wood",
-            "Red brick dust"
+            "Dyed red parrot feathers",
+            "Painted hardwood carvings",
+            "Woven red cotton threads"
           ],
           "correct": 0,
           "answer": "Polished red coral beads",
@@ -4907,14 +4907,14 @@ window.UNIT_DATA = {
           "question": "At which busy Benin River port did foreign ships have to anchor and ask the Oba’s permission to trade?",
           "q": "At which busy Benin River port did foreign ships have to anchor and ask the Oba’s permission to trade?",
           "options": [
-            "Gwato port (Ughoton)",
+            "Gwato port at Ughoton",
             "Lagos island anchorage",
             "Calabar harbour docks",
             "Lisbon royal shipyard"
           ],
           "correct": 0,
-          "answer": "Gwato port (Ughoton)",
-          "a": "Gwato port (Ughoton)",
+          "answer": "Gwato port at Ughoton",
+          "a": "Gwato port at Ughoton",
           "explanation": "No European trader could buy pepper or cloth at Gwato port without the Oba’s royal licence!"
         },
         {
@@ -5060,14 +5060,14 @@ window.UNIT_DATA = {
           "question": "Which wealthy Dutch town was said in 1668 to be the same size as the Oba’s walled palace alone?",
           "q": "Which wealthy Dutch town was said in 1668 to be the same size as the Oba’s walled palace alone?",
           "options": [
-            "The town of Haarlem",
-            "The port of Delft",
+            "Haarlem",
+            "Delft",
             "Leiden",
             "Rotterdam"
           ],
           "correct": 0,
-          "answer": "The town of Haarlem",
-          "a": "The town of Haarlem",
+          "answer": "Haarlem",
+          "a": "Haarlem",
           "explanation": "Comparing the Royal Palace alone to the entire Dutch city of Haarlem showed readers its vast scale."
         },
         {

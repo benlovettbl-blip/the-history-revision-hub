@@ -2844,27 +2844,29 @@
           "q": "Which category of crime expanded sharply through Murdrum laws and rebellion decrees after 1066?",
           "options": [
             "Crimes against authority",
-            "Cyber offences",
-            "Witchcraft pacts",
-            "Driving offences"
+            "Crimes against property",
+            "Moral and Church crimes",
+            "Merchant guild offences"
           ],
           "answer": "Crimes against authority",
           "a": "Crimes against authority",
-          "explanation": "Challenging Norman rule or harming Norman officials was treated as treasonous defiance."
+          "explanation": "Challenging Norman rule or harming Norman officials was treated as treasonous defiance.",
+          "correct": 0
         },
         {
           "stage": 2,
           "question": "Roughly what percentage of England was placed under William I’s Forest Laws?",
           "q": "Roughly what percentage of England was placed under William I’s Forest Laws?",
           "options": [
-            "Nearly thirty percent",
-            "Two percent",
-            "Ninety-five percent",
-            "Zero percent"
+            "Nearly thirty per cent",
+            "Around five per cent",
+            "About sixty per cent",
+            "Over eighty per cent"
           ],
-          "answer": "Nearly thirty percent",
-          "a": "Nearly thirty percent",
-          "explanation": "Vast tracts including Hampshire’s New Forest became protected royal hunting grounds."
+          "answer": "Nearly thirty per cent",
+          "a": "Nearly thirty per cent",
+          "explanation": "Vast tracts including Hampshire’s New Forest became protected royal hunting grounds.",
+          "correct": 0
         },
         {
           "stage": 2,
@@ -2960,14 +2962,15 @@
           "question": "What happened to the loser of a Norman felony trial by combat if they survived the fight?",
           "q": "What happened to the loser of a Norman felony trial by combat if they survived the fight?",
           "options": [
-            "They were judged guilty by God and immediately hanged",
-            "They paid a small Wergild and went home",
-            "They received a rematch next month",
-            "They became county sheriff"
+            "They were judged guilty by God and hanged",
+            "They paid a small Wergild fine and went free",
+            "They faced a second combat at the shire court",
+            "They swore an oath of loyalty to the sheriff"
           ],
-          "answer": "They were judged guilty by God and immediately hanged",
-          "a": "They were judged guilty by God and immediately hanged",
-          "explanation": "Defeat or surrender before nightfall proved guilt in God’s eyes."
+          "answer": "They were judged guilty by God and hanged",
+          "a": "They were judged guilty by God and hanged",
+          "explanation": "Defeat or surrender before nightfall proved guilt in God’s eyes.",
+          "correct": 0
         },
         {
           "stage": 4,
@@ -4267,12 +4270,13 @@
           "options": [
             "The Statute of Winchester",
             "The Assize of Clarendon",
-            "The Black Act",
-            "The Gaols Act"
+            "The Statute of Labourers",
+            "The Charter of the Forest"
           ],
           "answer": "The Statute of Winchester",
           "a": "The Statute of Winchester",
-          "explanation": "Edward I’s 1285 Statute of Winchester organised parish constables and night watchmen."
+          "explanation": "Edward I’s 1285 Statute of Winchester organised parish constables and night watchmen.",
+          "correct": 0
         },
         {
           "stage": 2,
@@ -4314,12 +4318,13 @@
           "options": [
             "The Justices of the Peace Act",
             "The Statute of Labourers",
-            "The Murder Act",
-            "Magna Carta"
+            "The Statute of Winchester",
+            "The Constitutions of Clarendon"
           ],
           "answer": "The Justices of the Peace Act",
           "a": "The Justices of the Peace Act",
-          "explanation": "Edward III’s 1361 Act established Justices of the Peace across every county."
+          "explanation": "Edward III’s 1361 Act established Justices of the Peace across every county.",
+          "correct": 0
         },
         {
           "stage": 3,
@@ -5707,28 +5712,30 @@
           "question": "What did claiming Benefit of Clergy allow an accused man in a royal court to do?",
           "q": "What did claiming Benefit of Clergy allow an accused man in a royal court to do?",
           "options": [
-            "Transfer into a merciful Church court and escape hanging",
-            "Collect taxes from his tithing",
+            "Move to a Church court and avoid hanging",
+            "Collect annual tithes from his local parish",
             "Demand trial by combat against the sheriff",
-            "Keep half of any stolen cattle"
+            "Pay a small fine to keep any stolen goods"
           ],
-          "answer": "Transfer into a merciful Church court and escape hanging",
-          "a": "Transfer into a merciful Church court and escape hanging",
-          "explanation": "Church courts avoided the death penalty, making Benefit of Clergy a literal lifesaver."
+          "answer": "Move to a Church court and avoid hanging",
+          "a": "Move to a Church court and avoid hanging",
+          "explanation": "Church courts avoided the death penalty, making Benefit of Clergy a literal lifesaver.",
+          "correct": 0
         },
         {
           "stage": 3,
           "question": "How did royal courts test whether a male prisoner qualified for Benefit of Clergy?",
           "q": "How did royal courts test whether a male prisoner qualified for Benefit of Clergy?",
           "options": [
-            "Reading aloud Latin Psalm 51 Verse 1 from the Bible",
-            "Showing a university medical degree",
-            "Carrying a three-pound hot iron bar",
-            "Paying forty-six marks of silver"
+            "Reading aloud Psalm 51 in Latin from the Bible",
+            "Presenting a sealed letter from the local bishop",
+            "Carrying a red-hot iron bar three paces in church",
+            "Swearing an oath of innocence with twelve peers"
           ],
-          "answer": "Reading aloud Latin Psalm 51 Verse 1 from the Bible",
-          "a": "Reading aloud Latin Psalm 51 Verse 1 from the Bible",
-          "explanation": "Because few laymen originally read Latin, literacy served as a quick courtroom test of clerical status."
+          "answer": "Reading aloud Psalm 51 in Latin from the Bible",
+          "a": "Reading aloud Psalm 51 in Latin from the Bible",
+          "explanation": "Because few laymen originally read Latin, literacy served as a quick courtroom test of clerical status.",
+          "correct": 0
         },
         {
           "stage": 3,
@@ -5763,14 +5770,15 @@
           "question": "Which special trial by ordeal was reserved exclusively for accused priests before 1215?",
           "q": "Which special trial by ordeal was reserved exclusively for accused priests before 1215?",
           "options": [
-            "Ordeal by consecrated bread (corsned)",
+            "Ordeal by consecrated bread",
             "Ordeal by swimming in a river",
             "Trial by combat with batons",
             "Ordeal by boiling cauldron"
           ],
-          "answer": "Ordeal by consecrated bread (corsned)",
-          "a": "Ordeal by consecrated bread (corsned)",
-          "explanation": "Priests prayed that swallowing blessed bread and cheese would choke a guilty cleric."
+          "answer": "Ordeal by consecrated bread",
+          "a": "Ordeal by consecrated bread",
+          "explanation": "Priests prayed that swallowing blessed bread and cheese would choke a guilty cleric.",
+          "correct": 0
         },
         {
           "stage": 4,
@@ -5778,13 +5786,14 @@
           "q": "Who ended trial by ordeal across Western Christendom in November 1215?",
           "options": [
             "Pope Innocent III at the Fourth Lateran Council",
-            "King William I at Salisbury",
-            "Archbishop Thomas Becket at Canterbury",
-            "King Edward III in Parliament"
+            "King William I at the Salisbury Oath assembly",
+            "Archbishop Thomas Becket at Canterbury Cathedral",
+            "King Henry II at the Assize of Clarendon"
           ],
           "answer": "Pope Innocent III at the Fourth Lateran Council",
           "a": "Pope Innocent III at the Fourth Lateran Council",
-          "explanation": "Canon 18 forbade Catholic priests from blessing hot iron or water in judicial ordeals."
+          "explanation": "Canon 18 forbade Catholic priests from blessing hot iron or water in judicial ordeals.",
+          "correct": 0
         },
         {
           "stage": 4,
@@ -9799,14 +9808,15 @@
           "question": "Why had English Catholics initially hoped King James I would relax recusancy laws in 1603?",
           "q": "Why had English Catholics initially hoped King James I would relax recusancy laws in 1603?",
           "options": [
-            "Hoped the new king would end recusancy fines",
-            "He had been ordained a Catholic bishop",
-            "He promised to abolish Parliament",
-            "He lived in Spain"
+            "They hoped the new king would end recusancy fines",
+            "He had been ordained as a Catholic bishop in Rome",
+            "He promised to abolish the Protestant Parliament",
+            "He had lived in Catholic Spain before succeeding"
           ],
-          "answer": "Hoped the new king would end recusancy fines",
-          "a": "Hoped the new king would end recusancy fines",
-          "explanation": "Catholics felt betrayed when James I tightened fines and expelled priests in 1604."
+          "answer": "They hoped the new king would end recusancy fines",
+          "a": "They hoped the new king would end recusancy fines",
+          "explanation": "Catholics felt betrayed when James I tightened fines and expelled priests in 1604.",
+          "correct": 0
         },
         {
           "stage": 1,
@@ -9935,14 +9945,15 @@
           "question": "Which Act of Parliament ordered annual church services and bell-ringing so nobody forgot treason’s fate?",
           "q": "Which Act of Parliament ordered annual church services and bell-ringing so nobody forgot treason’s fate?",
           "options": [
-            "The Thanksgiving Act (Observance of 5th November Act)",
+            "The 1606 Observance of 5th November Thanksgiving Act",
             "The Statute of Winchester parish night watch",
             "The Gaols Act introducing salaried prison warders",
             "The Waltham Black Act on forest deer poaching"
           ],
-          "answer": "The Thanksgiving Act (Observance of 5th November Act)",
-          "a": "The Thanksgiving Act (Observance of 5th November Act)",
-          "explanation": "Annual commemorations kept fear of Catholic treason alive for generations."
+          "answer": "The 1606 Observance of 5th November Thanksgiving Act",
+          "a": "The 1606 Observance of 5th November Thanksgiving Act",
+          "explanation": "Annual commemorations kept fear of Catholic treason alive for generations.",
+          "correct": 0
         },
         {
           "stage": 3,
@@ -11273,14 +11284,15 @@
           "question": "Roughly what proportion of people accused of witchcraft in early modern England were women?",
           "q": "Roughly what proportion of people accused of witchcraft in early modern England were women?",
           "options": [
-            "Nearly nine in ten of them women",
-            "Less than ten percent",
-            "Exactly zero percent",
-            "Only noblemen"
+            "Nearly nine in ten were women",
+            "Fewer than one in ten were women",
+            "Roughly half of those accused",
+            "Almost exclusively wealthy men"
           ],
-          "answer": "Nearly nine in ten of them women",
-          "a": "Nearly nine in ten of them women",
-          "explanation": "Poor, elderly, widowed, or disabled women lacking husbands’ legal protection were prime targets."
+          "answer": "Nearly nine in ten were women",
+          "a": "Nearly nine in ten were women",
+          "explanation": "Poor, elderly, widowed, or disabled women lacking husbands’ legal protection were prime targets.",
+          "correct": 0
         },
         {
           "stage": 2,
@@ -11372,13 +11384,14 @@
           "q": "Roughly how many people were executed across East Anglia as a result of Hopkins’s 1645–47 hunts?",
           "options": [
             "Around 112 to 200 people",
-            "Only 3 people",
-            "5,000 people",
-            "Zero people"
+            "Fewer than 10 local people",
+            "Around 5,000 accused people",
+            "No people were executed"
           ],
           "answer": "Around 112 to 200 people",
           "a": "Around 112 to 200 people",
-          "explanation": "More witches were hanged in two years under Hopkins than in the previous hundred years."
+          "explanation": "More witches were hanged in two years under Hopkins than in the previous hundred years.",
+          "correct": 0
         },
         {
           "stage": 4,
@@ -12620,13 +12633,14 @@
           "q": "Which weapon technological change helped lone mounted highwaymen hold up stagecoaches?",
           "options": [
             "Cheaper horses and flintlock pistols",
-            "Longbows from Sherwood Forest",
-            "Automatic machine guns",
-            "Bronze spears"
+            "Wooden longbows and feathered arrows",
+            "Heavy cast-iron naval field cannons",
+            "Medieval iron pikes and broadswords"
           ],
           "answer": "Cheaper horses and flintlock pistols",
           "a": "Cheaper horses and flintlock pistols",
-          "explanation": "Portable flintlocks let one horseman threaten coach drivers and passengers."
+          "explanation": "Portable flintlocks let one horseman threaten coach drivers and passengers.",
+          "correct": 0
         },
         {
           "stage": 1,
@@ -12667,13 +12681,14 @@
           "q": "What force was set up in 1805 along London’s main roads to stop mounted highwaymen?",
           "options": [
             "The armed Bow Street Horse Patrol",
-            "H Division beat constables",
-            "Parish tithingmen",
-            "County coroners"
+            "The Whitechapel H Division patrol",
+            "Unpaid medieval parish tithingmen",
+            "Appointed county shire coroners"
           ],
           "answer": "The armed Bow Street Horse Patrol",
           "a": "The armed Bow Street Horse Patrol",
-          "explanation": "High-paid mounted patrols guarded main turnpikes into London."
+          "explanation": "High-paid mounted patrols guarded main turnpikes into London.",
+          "correct": 0
         },
         {
           "stage": 2,
@@ -14120,14 +14135,15 @@
           "question": "Under which earlier statute were the six Tolpuddle men actually convicted in March 1834?",
           "q": "Under which earlier statute were the six Tolpuddle men actually convicted in March 1834?",
           "options": [
-            "The 1797 Unlawful Oaths (Mutiny) Act against secret oaths",
+            "The 1797 Unlawful Oaths Act against swearing secret oaths",
             "The 1723 Waltham Black Act against disguised rural poachers",
             "The 1829 Metropolitan Police Act creating London beat patrols",
             "The 1601 Elizabethan Poor Law for parish poor relief rates"
           ],
-          "answer": "The 1797 Unlawful Oaths (Mutiny) Act against secret oaths",
-          "a": "The 1797 Unlawful Oaths (Mutiny) Act against secret oaths",
-          "explanation": "Originally passed against naval mutineers at Spithead/Nore in 1797."
+          "answer": "The 1797 Unlawful Oaths Act against swearing secret oaths",
+          "a": "The 1797 Unlawful Oaths Act against swearing secret oaths",
+          "explanation": "Originally passed against naval mutineers at Spithead/Nore in 1797.",
+          "correct": 0
         },
         {
           "stage": 3,
@@ -14135,13 +14151,14 @@
           "q": "What sentence did Judge Williams pass on the six Tolpuddle men at Dorchester Assizes?",
           "options": [
             "Seven years’ transportation to Australia",
-            "One year in Pentonville Prison",
-            "Public hanging outside Newgate",
-            "Forty-shilling fine"
+            "One year’s hard labour in Millbank Gaol",
+            "Public hanging outside Newgate Prison",
+            "A forty-shilling fine and parish stocks"
           ],
           "answer": "Seven years’ transportation to Australia",
           "a": "Seven years’ transportation to Australia",
-          "explanation": "Imposed as the maximum statutory penalty \"as an example to others\"."
+          "explanation": "Imposed as the maximum statutory penalty \"as an example to others\".",
+          "correct": 0
         },
         {
           "stage": 3,
@@ -14223,14 +14240,15 @@
           "question": "Where did the six Tolpuddle men serve two years of convict labour before news of their pardon arrived?",
           "q": "Where did the six Tolpuddle men serve two years of convict labour before news of their pardon arrived?",
           "options": [
-            "New South Wales and Van Diemen’s Land (Tasmania) in Australia",
+            "New South Wales and Van Diemen’s Land in colonial Australia",
             "Virginia and Maryland tobacco plantations across North America",
             "Pentonville and Wandsworth Separate System prisons in London",
             "Dartmoor and Wakefield stone-breaking convict quarries"
           ],
-          "answer": "New South Wales and Van Diemen’s Land (Tasmania) in Australia",
-          "a": "New South Wales and Van Diemen’s Land (Tasmania) in Australia",
-          "explanation": "Five went to New South Wales while George Loveless laboured in Van Diemen’s Land."
+          "answer": "New South Wales and Van Diemen’s Land in colonial Australia",
+          "a": "New South Wales and Van Diemen’s Land in colonial Australia",
+          "explanation": "Five went to New South Wales while George Loveless laboured in Van Diemen’s Land.",
+          "correct": 0
         },
         {
           "stage": 5,
@@ -15431,13 +15449,14 @@
           "q": "Who succeeded Henry Fielding at Bow Street in 1754 and was nicknamed \"the Blind Beak\"?",
           "options": [
             "His half-brother Sir John Fielding",
-            "Sir Alexander Paterson",
-            "John Howard",
-            "Howard Vincent"
+            "Prison commissioner Alexander Paterson",
+            "Prison reformer John Howard of Bedford",
+            "CID director Sir Howard Vincent"
           ],
           "answer": "His half-brother Sir John Fielding",
           "a": "His half-brother Sir John Fielding",
-          "explanation": "Sir John Fielding expanded foot/horse patrols and criminal record-keeping."
+          "explanation": "Sir John Fielding expanded foot/horse patrols and criminal record-keeping.",
+          "correct": 0
         },
         {
           "stage": 1,
@@ -15505,14 +15524,15 @@
           "question": "Which three key prison improvements did Robert Peel’s 1823 Gaols Act require?",
           "q": "Which three key prison improvements did Robert Peel’s 1823 Gaols Act require?",
           "options": [
-            "Salaried warders (no prisoner fees), female warders for women, and regular chaplains/doctors",
+            "Salaried warders ending gaoler fees, female warders for women, and regular chaplains and doctors",
             "Compulsory Separate System cloth masks, solitary chapel stalls, and daily stone-crushing labour",
-            "Unlocked open farm prisons, ankle electronic tags, and supervised early parole boards",
+            "Unlocked open farm prisons, prisoner-run committees, and supervised early parole boards",
             "Fourteen years’ convict transportation to Virginia and Maryland tobacco plantations"
           ],
-          "answer": "Salaried warders (no prisoner fees), female warders for women, and regular chaplains/doctors",
-          "a": "Salaried warders (no prisoner fees), female warders for women, and regular chaplains/doctors",
-          "explanation": "Shaped directly by Elizabeth Fry’s campaigning."
+          "answer": "Salaried warders ending gaoler fees, female warders for women, and regular chaplains and doctors",
+          "a": "Salaried warders ending gaoler fees, female warders for women, and regular chaplains and doctors",
+          "explanation": "Shaped directly by Elizabeth Fry’s campaigning.",
+          "correct": 0
         },
         {
           "stage": 2,
@@ -15566,14 +15586,15 @@
           "question": "What weapons and equipment did an 1829 Metropolitan beat constable carry routinely?",
           "q": "What weapons and equipment did an 1829 Metropolitan beat constable carry routinely?",
           "options": [
-            "Only a concealed wooden truncheon and a wooden alarm rattle (no firearms)",
+            "Only a concealed wooden truncheon and a wooden alarm rattle, with no firearms",
             "A loaded six-shot service revolver, cavalry sabre, and heavy iron wrist shackles",
             "A standard service revolver and early portable two-way patrol radio",
             "A long brass witch-pricking pin and leather notebook for confessions"
           ],
-          "answer": "Only a concealed wooden truncheon and a wooden alarm rattle (no firearms)",
-          "a": "Only a concealed wooden truncheon and a wooden alarm rattle (no firearms)",
-          "explanation": "Whistles replaced wooden rattles in 1884; firearms required special issue."
+          "answer": "Only a concealed wooden truncheon and a wooden alarm rattle, with no firearms",
+          "a": "Only a concealed wooden truncheon and a wooden alarm rattle, with no firearms",
+          "explanation": "Whistles replaced wooden rattles in 1884; firearms required special issue.",
+          "correct": 0
         },
         {
           "stage": 3,
@@ -15610,12 +15631,13 @@
           "options": [
             "The 1856 County and Borough Police Act",
             "The 1829 Metropolitan Police Act",
-            "The 1865 Prisons Act",
-            "The 1878 CID Act"
+            "The 1839 Rural Constabulary Act",
+            "The 1835 Municipal Corporations Act"
           ],
           "answer": "The 1856 County and Borough Police Act",
           "a": "The 1856 County and Borough Police Act",
-          "explanation": "Created Britain’s first truly nationwide professional police network."
+          "explanation": "Created Britain’s first truly nationwide professional police network.",
+          "correct": 0
         },
         {
           "stage": 4,
@@ -17056,14 +17078,15 @@
           "question": "What were two major strengths of Pentonville’s Separate System in operation?",
           "q": "What were two major strengths of Pentonville’s Separate System in operation?",
           "options": [
-            "Clean plumbed cells wiped out typhus (\"gaol fever\"), and solitude stopped hardened thieves corrupting first-timers",
+            "Clean plumbed cells wiped out typhus fever, and solitude stopped hardened thieves corrupting first-timers",
             "Relatively cheap to construct across English counties and allowed inmates to socialise freely inside shared workshops",
             "Eliminated prisoner mental illness altogether and allowed the Home Office to dismiss all salaried prison warders",
             "Allowed entire convict families to live together inside light, airy four-wing apartments beside Regents Park"
           ],
-          "answer": "Clean plumbed cells wiped out typhus (\"gaol fever\"), and solitude stopped hardened thieves corrupting first-timers",
-          "a": "Clean plumbed cells wiped out typhus (\"gaol fever\"), and solitude stopped hardened thieves corrupting first-timers",
-          "explanation": "Every 4m × 2m cell had its own water basin, toilet, heating, and hammock."
+          "answer": "Clean plumbed cells wiped out typhus fever, and solitude stopped hardened thieves corrupting first-timers",
+          "a": "Clean plumbed cells wiped out typhus fever, and solitude stopped hardened thieves corrupting first-timers",
+          "explanation": "Every 4m × 2m cell had its own water basin, toilet, heating, and hammock.",
+          "correct": 0
         },
         {
           "stage": 4,
@@ -18364,28 +18387,30 @@
           "question": "Under which historical category of crime does modern terrorism (such as IRA or 7/7 bombings) belong?",
           "q": "Under which historical category of crime does modern terrorism (such as IRA or 7/7 bombings) belong?",
           "options": [
-            "Crimes against authority (alongside crimes against the person)",
+            "Crimes against authority, alongside crimes against the person",
             "Social crimes routinely sheltered by sympathetic local trial juries",
             "Summary road traffic offences tried without a courtroom jury",
             "Medieval Church moral offences judged by parish bishops alone"
           ],
-          "answer": "Crimes against authority (alongside crimes against the person)",
-          "a": "Crimes against authority (alongside crimes against the person)",
-          "explanation": "Like the 1605 Gunpowder Plot, terrorism uses violence to coerce or destabilise government authority."
+          "answer": "Crimes against authority, alongside crimes against the person",
+          "a": "Crimes against authority, alongside crimes against the person",
+          "explanation": "Like the 1605 Gunpowder Plot, terrorism uses violence to coerce or destabilise government authority.",
+          "correct": 0
         },
         {
           "stage": 3,
           "question": "Which paramilitary organisation carried out mainland bombings in Britain from the 1970s to the 1990s?",
           "q": "Which paramilitary organisation carried out mainland bombings in Britain from the 1970s to the 1990s?",
           "options": [
-            "The Irish Republican Army (IRA)",
-            "The Hawkhurst Gang",
-            "The Waltham Blacks",
+            "The Irish Republican Army",
+            "The Hawkhurst Smuggling Gang",
+            "The Waltham Black Poachers",
             "The Peace Pledge Union"
           ],
-          "answer": "The Irish Republican Army (IRA)",
-          "a": "The Irish Republican Army (IRA)",
-          "explanation": "Used car and timer bombs to campaign against British rule in Northern Ireland."
+          "answer": "The Irish Republican Army",
+          "a": "The Irish Republican Army",
+          "explanation": "Used car and timer bombs to campaign against British rule in Northern Ireland.",
+          "correct": 0
         },
         {
           "stage": 3,
@@ -18454,13 +18479,14 @@
           "q": "What roadside device did the 1967 Road Safety Act give traffic police against drink-driving?",
           "options": [
             "Roadside breathalysers enforcing a strict blood-alcohol limit",
-            "Riding a bicycle without a horse patrol permit",
-            "Travelling between towns without a JP pass",
-            "Parking outside a parish church"
+            "Hand-held radar speed guns checking cars on urban dual carriageways",
+            "Portable roadside weighbridges checking heavy lorry axle loads",
+            "Roadside headlamp testers checking dipped beams after nightfall"
           ],
           "answer": "Roadside breathalysers enforcing a strict blood-alcohol limit",
           "a": "Roadside breathalysers enforcing a strict blood-alcohol limit",
-          "explanation": "Created entirely by modern transport technology and safety legislation."
+          "explanation": "Created entirely by modern transport technology and safety legislation.",
+          "correct": 0
         },
         {
           "stage": 4,
@@ -19701,14 +19727,15 @@
           "question": "Which salaried community-focused role was introduced in 2002 to provide visible foot patrols and tackle anti-social behaviour?",
           "q": "Which salaried community-focused role was introduced in 2002 to provide visible foot patrols and tackle anti-social behaviour?",
           "options": [
-            "Police Community Support Officers (PCSOs)",
+            "Police Community Support Officers",
             "Bow Street Horse Patrol riders",
-            "Unpaid parish constables",
-            "Private thief-takers"
+            "Unpaid parish watch constables",
+            "Private reward-paid thief-takers"
           ],
-          "answer": "Police Community Support Officers (PCSOs)",
-          "a": "Police Community Support Officers (PCSOs)",
-          "explanation": "Created under the 2002 Police Reform Act."
+          "answer": "Police Community Support Officers",
+          "a": "Police Community Support Officers",
+          "explanation": "Created under the 2002 Police Reform Act.",
+          "correct": 0
         },
         {
           "stage": 2,
@@ -19743,14 +19770,15 @@
           "question": "Which national agency (founded in 2013) leads the fight against serious organised crime, major drug trafficking, and people-smuggling?",
           "q": "Which national agency (founded in 2013) leads the fight against serious organised crime, major drug trafficking, and people-smuggling?",
           "options": [
-            "The National Crime Agency (NCA)",
+            "The National Crime Agency",
             "H Division at Leman Street",
-            "The Royal Society",
-            "The Home Guard"
+            "The Royal Society of London",
+            "The Wartime Home Guard"
           ],
-          "answer": "The National Crime Agency (NCA)",
-          "a": "The National Crime Agency (NCA)",
-          "explanation": "Works across UK forces and international partners like Interpol/Europol."
+          "answer": "The National Crime Agency",
+          "a": "The National Crime Agency",
+          "explanation": "Works across UK forces and international partners like Interpol/Europol.",
+          "correct": 0
         },
         {
           "stage": 2,
@@ -19846,14 +19874,15 @@
           "question": "Who discovered forensic DNA profiling at the University of Leicester in September 1984?",
           "q": "Who discovered forensic DNA profiling at the University of Leicester in September 1984?",
           "options": [
-            "Professor Sir Alec Jeffreys",
+            "Sir Alec Jeffreys",
             "Sir Robert Peel",
             "Alexander Paterson",
             "Sydney Silverman"
           ],
-          "answer": "Professor Sir Alec Jeffreys",
-          "a": "Professor Sir Alec Jeffreys",
-          "explanation": "Revolutionised global forensic science."
+          "answer": "Sir Alec Jeffreys",
+          "a": "Sir Alec Jeffreys",
+          "explanation": "Revolutionised global forensic science.",
+          "correct": 0
         },
         {
           "stage": 4,
@@ -21227,14 +21256,15 @@
           "question": "What two Victorian prison punishments were formally abolished by the 1948 Criminal Justice Act?",
           "q": "What two Victorian prison punishments were formally abolished by the 1948 Criminal Justice Act?",
           "options": [
-            "Hard labour and corporal punishment (whipping/flogging) inside prisons",
+            "Hard labour and corporal punishment such as flogging inside prisons",
             "Supervised probation orders and conditional early parole release boards",
             "Compulsory prison literacy classes and agricultural farm labour",
             "Separate Victorian wings and female matrons for women convicts"
           ],
-          "answer": "Hard labour and corporal punishment (whipping/flogging) inside prisons",
-          "a": "Hard labour and corporal punishment (whipping/flogging) inside prisons",
-          "explanation": "Completed the dismantling of the 1865 Prisons Act regime."
+          "answer": "Hard labour and corporal punishment such as flogging inside prisons",
+          "a": "Hard labour and corporal punishment such as flogging inside prisons",
+          "explanation": "Completed the dismantling of the 1865 Prisons Act regime.",
+          "correct": 0
         },
         {
           "stage": 3,
@@ -21283,14 +21313,15 @@
           "question": "What replaced Borstals under the 1982 Criminal Justice Act?",
           "q": "What replaced Borstals under the 1982 Criminal Justice Act?",
           "options": [
-            "Youth Custody Centres / Young Offender Institutions (YOIs)",
+            "Youth Custody Centres and Young Offender Institutions",
             "Adult Thames prison hulks moored near Woolwich",
-            "Parish wooden stocks and market pillories",
-            "First World War army military tribunals"
+            "Parish wooden stocks and market-square pillories",
+            "First World War conscientious objector tribunals"
           ],
-          "answer": "Youth Custody Centres / Young Offender Institutions (YOIs)",
-          "a": "Youth Custody Centres / Young Offender Institutions (YOIs)",
-          "explanation": "High reoffending rates in modern YOIs continue to spark debate over youth custody."
+          "answer": "Youth Custody Centres and Young Offender Institutions",
+          "a": "Youth Custody Centres and Young Offender Institutions",
+          "explanation": "High reoffending rates in modern YOIs continue to spark debate over youth custody.",
+          "correct": 0
         },
         {
           "stage": 4,
@@ -22539,14 +22570,15 @@
           "question": "How old were Derek Bentley and Christopher Craig on the Croydon warehouse roof on 2 November 1952?",
           "q": "How old were Derek Bentley and Christopher Craig on the Croydon warehouse roof on 2 November 1952?",
           "options": [
-            "Derek Bentley was nineteen (with a mental age of around ten); Christopher Craig was sixteen",
+            "Derek Bentley was nineteen with a mental age of around ten, and Christopher Craig was sixteen",
             "Both youths were twenty-five-year-old warehouse workers carrying loaded military service revolvers",
             "Derek Bentley was fifteen years old while Christopher Craig was thirty years old",
             "Both youths were seventeen-year-old apprentice mechanics from south London"
           ],
-          "answer": "Derek Bentley was nineteen (with a mental age of around ten); Christopher Craig was sixteen",
-          "a": "Derek Bentley was nineteen (with a mental age of around ten); Christopher Craig was sixteen",
-          "explanation": "Their three-year age gap created the stark life-vs-death sentencing contrast."
+          "answer": "Derek Bentley was nineteen with a mental age of around ten, and Christopher Craig was sixteen",
+          "a": "Derek Bentley was nineteen with a mental age of around ten, and Christopher Craig was sixteen",
+          "explanation": "Their three-year age gap created the stark life-vs-death sentencing contrast.",
+          "correct": 0
         },
         {
           "stage": 2,
@@ -22643,13 +22675,14 @@
           "q": "Where was Derek Bentley hanged on 28 January 1953?",
           "options": [
             "HM Prison Wandsworth in London",
-            "Tyburn Tree in public",
-            "New Hall Open Prison",
-            "York Castle"
+            "Tyburn Tree gallows in London",
+            "New Hall Open Prison in Yorkshire",
+            "York Castle prison in Yorkshire"
           ],
           "answer": "HM Prison Wandsworth in London",
           "a": "HM Prison Wandsworth in London",
-          "explanation": "Five thousand protestors gathered outside Wandsworth gates."
+          "explanation": "Five thousand protestors gathered outside Wandsworth gates.",
+          "correct": 0
         },
         {
           "stage": 4,
@@ -22745,14 +22778,15 @@
           "question": "Who led the tireless four-decade family campaign that won Derek Bentley a 1993 pardon and 1998 posthumous acquittal?",
           "q": "Who led the tireless four-decade family campaign that won Derek Bentley a 1993 pardon and 1998 posthumous acquittal?",
           "options": [
-            "His sister, Iris Bentley",
+            "Iris Bentley",
             "Ruth Ellis",
             "Elizabeth Fry",
             "Edith Smith"
           ],
-          "answer": "His sister, Iris Bentley",
-          "a": "His sister, Iris Bentley",
-          "explanation": "Lord Chief Justice Bingham formally quashed Derek Bentley’s murder conviction at the Court of Appeal in July 1998."
+          "answer": "Iris Bentley",
+          "a": "Iris Bentley",
+          "explanation": "Lord Chief Justice Bingham formally quashed Derek Bentley’s murder conviction at the Court of Appeal in July 1998.",
+          "correct": 0
         },
         {
           "stage": 5,
@@ -23962,7 +23996,7 @@
           ],
           "answer": "The 1875 Artisans’ Dwellings Act",
           "a": "The 1875 Artisans’ Dwellings Act",
-          "explanation": "Cleared insanitary rookery courts off Royal Mint Street for model flats."
+          "explanation": "Alarmed by cholera and typhus, Parliament passed the 1875 Artisans’ Dwellings Act so councils could buy and demolish condemned Whitechapel slums."
         },
         {
           "stage": 2,
@@ -23970,13 +24004,14 @@
           "q": "How many sanitary flats were opened in the 1881 Whitechapel Peabody Estate off Royal Mint Street?",
           "options": [
             "286 flats across eleven five-storey brick blocks",
-            "12 brick cottages in one narrow yard",
-            "5,000 suburban detached houses",
-            "50 underground rookery cellars"
+            "12 brick cottages arranged around one narrow courtyard",
+            "5,000 suburban detached houses with private gardens",
+            "50 underground rookery cellars beneath Dorset Street"
           ],
           "answer": "286 flats across eleven five-storey brick blocks",
           "a": "286 flats across eleven five-storey brick blocks",
-          "explanation": "Funded by American philanthropist George Peabody’s housing trust."
+          "explanation": "Funded by American philanthropist George Peabody’s housing trust.",
+          "correct": 0
         },
         {
           "stage": 2,
@@ -24016,14 +24051,15 @@
           "question": "Where were Whitechapel’s main workhouse infirmary and casual wards located?",
           "q": "Where were Whitechapel’s main workhouse infirmary and casual wards located?",
           "options": [
-            "South Grove (infirmary) and Baker’s Row (casual wards)",
-            "Pentonville Road prison and Newgate cells",
-            "Trafalgar Square and Westminster Hall",
-            "Mitre Square and Bow Street court"
+            "South Grove infirmary and Baker’s Row casual wards",
+            "Pentonville Road prison and Newgate debtor cells",
+            "Trafalgar Square barracks and Westminster Hall",
+            "Mitre Square lodging houses and Bow Street court"
           ],
-          "answer": "South Grove (infirmary) and Baker’s Row (casual wards)",
-          "a": "South Grove (infirmary) and Baker’s Row (casual wards)",
-          "explanation": "Administered under strict Victorian Poor Law deterrence."
+          "answer": "South Grove infirmary and Baker’s Row casual wards",
+          "a": "South Grove infirmary and Baker’s Row casual wards",
+          "explanation": "Administered under strict Victorian Poor Law deterrence.",
+          "correct": 0
         },
         {
           "stage": 3,
@@ -24044,14 +24080,15 @@
           "question": "What painful manual task did casual-ward inmates have to complete to earn one night’s bed and gruel?",
           "q": "What painful manual task did casual-ward inmates have to complete to earn one night’s bed and gruel?",
           "options": [
-            "Picking oakum (unravelling tarred ship ropes) or breaking stones",
-            "Weaving fine silk tapestries inside warm workshops",
-            "Polishing horse carriages in cobbled yards",
-            "Delivering urgent telegrams on bicycles"
+            "Picking oakum from tarred ship ropes or breaking stones",
+            "Weaving fine silk tapestries inside heated workshops",
+            "Polishing private horse carriages in cobbled yards",
+            "Delivering urgent telegraph messages on bicycles"
           ],
-          "answer": "Picking oakum (unravelling tarred ship ropes) or breaking stones",
-          "a": "Picking oakum (unravelling tarred ship ropes) or breaking stones",
-          "explanation": "Tarred rope tore inmates’ fingers raw, making the casual ward a hated last resort."
+          "answer": "Picking oakum from tarred ship ropes or breaking stones",
+          "a": "Picking oakum from tarred ship ropes or breaking stones",
+          "explanation": "Tarred rope tore inmates’ fingers raw, making the casual ward a hated last resort.",
+          "correct": 0
         },
         {
           "stage": 3,
@@ -25558,14 +25595,15 @@
           "question": "Roughly how many nightly beds were packed inside Whitechapel’s 200+ common lodging houses (\"doss-houses\")?",
           "q": "Roughly how many nightly beds were packed inside Whitechapel’s 200+ common lodging houses (\"doss-houses\")?",
           "options": [
-            "Around 8,500 beds (roughly a quarter of Whitechapel’s population)",
+            "Around 8,500 beds, roughly a quarter of Whitechapel’s population",
             "Exactly 120 licensed beds divided across two small parish hostels",
             "Over 100,000 private flats subsidised by the Peabody Trust",
             "Fewer than 50 spare beds inside Baker’s Row casual wards"
           ],
-          "answer": "Around 8,500 beds (roughly a quarter of Whitechapel’s population)",
-          "a": "Around 8,500 beds (roughly a quarter of Whitechapel’s population)",
-          "explanation": "Concentrated heavily around Flower and Dean Street, Dorset Street, and Thrawl Street."
+          "answer": "Around 8,500 beds, roughly a quarter of Whitechapel’s population",
+          "a": "Around 8,500 beds, roughly a quarter of Whitechapel’s population",
+          "explanation": "Concentrated heavily around Flower and Dean Street, Dorset Street, and Thrawl Street.",
+          "correct": 0
         },
         {
           "stage": 2,
@@ -25586,14 +25624,15 @@
           "question": "What was the \"two-penny hangover\" in a Victorian East End shelter?",
           "q": "What was the \"two-penny hangover\" in a Victorian East End shelter?",
           "options": [
-            "Poorest sleepers paid twopence (2d) to lean across a stretched rope untied at dawn",
+            "Poorest sleepers paid twopence to lean across a stretched rope untied at dawn",
             "A mandatory twopence police-court fine imposed for late-night drunkenness on patrol",
-            "A cheap two-pence measure of adulterated gin sold in Brick Lane gin palaces",
+            "A cheap twopence measure of adulterated gin sold in Brick Lane gin palaces",
             "A condemned prisoner’s execution rope reused at Newgate Prison gallows"
           ],
-          "answer": "Poorest sleepers paid twopence (2d) to lean across a stretched rope untied at dawn",
-          "a": "Poorest sleepers paid twopence (2d) to lean across a stretched rope untied at dawn",
-          "explanation": "The cheapest indoor sleep before rough-sleeping on stairs or streets."
+          "answer": "Poorest sleepers paid twopence to lean across a stretched rope untied at dawn",
+          "a": "Poorest sleepers paid twopence to lean across a stretched rope untied at dawn",
+          "explanation": "The cheapest indoor sleep before rough-sleeping on stairs or streets.",
+          "correct": 0
         },
         {
           "stage": 2,
@@ -25656,14 +25695,15 @@
           "question": "Which specialist Scotland Yard unit was established in 1883 to monitor Fenians and political radicals?",
           "q": "Which specialist Scotland Yard unit was established in 1883 to monitor Fenians and political radicals?",
           "options": [
-            "Special Branch (originally Special Irish Branch)",
-            "The armed Bow Street Horse Patrol squad",
-            "The Mollington Neighbourhood Watch unit",
-            "Thames River Police boat crews"
+            "Special Branch, originally the Special Irish Branch",
+            "The armed Bow Street Horse Patrol mounted squad",
+            "The Mollington Neighbourhood Watch patrol unit",
+            "The Thames River Police dockland boat crews"
           ],
-          "answer": "Special Branch (originally Special Irish Branch)",
-          "a": "Special Branch (originally Special Irish Branch)",
-          "explanation": "Watched Irish nationalists as well as East End socialists and anarchists."
+          "answer": "Special Branch, originally the Special Irish Branch",
+          "a": "Special Branch, originally the Special Irish Branch",
+          "explanation": "Watched Irish nationalists as well as East End socialists and anarchists.",
+          "correct": 0
         },
         {
           "stage": 4,
@@ -25671,13 +25711,14 @@
           "q": "Which March 1881 event in the Russian Empire triggered violent anti-Jewish pogroms across Eastern Europe?",
           "options": [
             "The assassination of Tsar Alexander II",
-            "The Crimean War",
-            "The 1917 Bolshevik Revolution",
-            "The Franco-Prussian War"
+            "The outbreak of the Crimean War",
+            "The Bolshevik Revolution of October 1917",
+            "The start of the Franco-Prussian War"
           ],
           "answer": "The assassination of Tsar Alexander II",
           "a": "The assassination of Tsar Alexander II",
-          "explanation": "Scapegoating violence and harsh May Laws drove mass Jewish flight westward."
+          "explanation": "Scapegoating violence and harsh May Laws drove mass Jewish flight westward.",
+          "correct": 0
         },
         {
           "stage": 4,
@@ -25778,14 +25819,15 @@
           "question": "Why did antisemitic street attacks spike across Whitechapel in autumn 1888?",
           "q": "Why did antisemitic street attacks spike across Whitechapel in autumn 1888?",
           "options": [
-            "Press rumours (\"Leather Apron\") claimed no \"Englishman\" could commit the Ripper murders, scapegoating Jews",
+            "Press \"Leather Apron\" rumours claimed no Englishman could commit the Ripper murders, scapegoating Jews",
             "Russian Tsar Alexander II visited Brick Lane in person and encouraged local crowds to boycott Jewish shops",
             "Parliament repealed the Victorian Poor Law and handed workhouse relief to immigrant clubs",
             "The historic Whitechapel Bell Foundry closed overnight, throwing every local worker onto relief"
           ],
-          "answer": "Press rumours (\"Leather Apron\") claimed no \"Englishman\" could commit the Ripper murders, scapegoating Jews",
-          "a": "Press rumours (\"Leather Apron\") claimed no \"Englishman\" could commit the Ripper murders, scapegoating Jews",
-          "explanation": "Forced H Division officers to guard Jewish residents from hostile crowds."
+          "answer": "Press \"Leather Apron\" rumours claimed no Englishman could commit the Ripper murders, scapegoating Jews",
+          "a": "Press \"Leather Apron\" rumours claimed no Englishman could commit the Ripper murders, scapegoating Jews",
+          "explanation": "Forced H Division officers to guard Jewish residents from hostile crowds.",
+          "correct": 0
         }
       ],
       "exam_practice": {
@@ -28890,14 +28932,15 @@
           "question": "Why was the night of 30 September 1888 (\"The Double Event\") a jurisdictional crisis for London policing?",
           "q": "Why was the night of 30 September 1888 (\"The Double Event\") a jurisdictional crisis for London policing?",
           "options": [
-            "Stride died in Berner Street (Met), then Eddowes was murdered inside Mitre Square (City Police)",
+            "Stride died on Met-policed Berner Street, then Eddowes was murdered in City-policed Mitre Square",
             "Both September murders actually took place across central Paris beyond British police jurisdiction",
             "Thames River Police officers mistakenly arrested Home Secretary Henry Matthews at dawn",
             "The Old Bailey Central Criminal Court burned down on the night of 30 September 1888"
           ],
-          "answer": "Stride died in Berner Street (Met), then Eddowes was murdered inside Mitre Square (City Police)",
-          "a": "Stride died in Berner Street (Met), then Eddowes was murdered inside Mitre Square (City Police)",
-          "explanation": "Required urgent cross-border cooperation between rival forces under Warren and Major Henry Smith."
+          "answer": "Stride died on Met-policed Berner Street, then Eddowes was murdered in City-policed Mitre Square",
+          "a": "Stride died on Met-policed Berner Street, then Eddowes was murdered in City-policed Mitre Square",
+          "explanation": "Required urgent cross-border cooperation between rival forces under Warren and Major Henry Smith.",
+          "correct": 0
         },
         {
           "stage": 2,
@@ -28981,7 +29024,7 @@
           ],
           "answer": "Private night patrols and the From Hell box flooded police with false leads",
           "a": "Private night patrols and the From Hell box flooded police with false leads",
-          "explanation": "Also fuelled fierce press attacks that forced Warren’s resignation in November 1888."
+          "explanation": "The Whitechapel Vigilance Committee hampered the police investigation because its private night patrols and the From Hell box flooded detectives with false leads."
         },
         {
           "stage": 4,
@@ -29002,14 +29045,15 @@
           "question": "Which local source type preserves sworn medical post-mortem findings and witness depositions on sudden or violent Whitechapel deaths?",
           "q": "Which local source type preserves sworn medical post-mortem findings and witness depositions on sudden or violent Whitechapel deaths?",
           "options": [
-            "Coroners’ reports (such as East Middlesex Coroner Wynne Baxter’s inquest records)",
+            "Coroners’ inquest reports, such as East Middlesex Coroner Wynne Baxter’s records",
             "Peabody Estate weekly rent ledgers and tenant laundry rosters off Royal Mint Street",
             "Jewish Board of Guardians kosher meal vouchers and small business loan ledgers",
             "Eighteenth-century turnpike road toll receipts and stagecoach waybills"
           ],
-          "answer": "Coroners’ reports (such as East Middlesex Coroner Wynne Baxter’s inquest records)",
-          "a": "Coroners’ reports (such as East Middlesex Coroner Wynne Baxter’s inquest records)",
-          "explanation": "Recorded verbatim under oath within days of each death."
+          "answer": "Coroners’ inquest reports, such as East Middlesex Coroner Wynne Baxter’s records",
+          "a": "Coroners’ inquest reports, such as East Middlesex Coroner Wynne Baxter’s records",
+          "explanation": "Recorded verbatim under oath within days of each death.",
+          "correct": 0
         },
         {
           "stage": 4,

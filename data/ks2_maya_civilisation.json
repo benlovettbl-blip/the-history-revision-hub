@@ -712,10 +712,10 @@
           "question": "What razor-sharp black volcanic glass did workers dig from the southern highlands?",
           "q": "What razor-sharp black volcanic glass did workers dig from the southern highlands?",
           "options": [
-            "Bronze",
-            "Chalk",
+            "Limestone",
+            "Sandstone",
             "Obsidian",
-            "Amber"
+            "Granite"
           ],
           "correct": 2,
           "answer": "Obsidian",
@@ -899,9 +899,9 @@
           "question": "What farming tool did families in Anglo-Saxon Britain use that Maya farmers did not have?",
           "q": "What farming tool did families in Anglo-Saxon Britain use that Maya farmers did not have?",
           "options": [
-            "Stone metates",
-            "Cacao pods",
-            "Obsidian spears",
+            "Flat stone metates",
+            "Dried cacao beans",
+            "Sharp obsidian spears",
             "Iron-tipped ploughs"
           ],
           "correct": 3,
@@ -2812,9 +2812,9 @@
           "question": "What brushes did Maya scribes use to paint neat red and black glyphs inside codices?",
           "q": "What brushes did Maya scribes use to paint neat red and black glyphs inside codices?",
           "options": [
-            "Iron nib pens",
-            "Plastic markers",
-            "Stiff horsehair brooms",
+            "Carved ivory writing pens",
+            "Thick woven cotton pads",
+            "Coarse palm-fibre brooms",
             "Fine turkey-quill brushes"
           ],
           "correct": 3,
@@ -3947,14 +3947,14 @@
           "question": "Which two highland treasures did merchants carry down into lowland rainforest cities?",
           "q": "Which two highland treasures did merchants carry down into lowland rainforest cities?",
           "options": [
-            "Sea salt and whalebone",
-            "Iron ploughs and sheep wool",
-            "Black volcanic obsidian blades and green jade",
+            "Coastal coral beads and carved whalebone",
+            "Heavy iron ploughs and woven sheep wool",
+            "Volcanic obsidian blades and green jade",
             "Clear glass window panes and silk rugs"
           ],
           "correct": 2,
-          "answer": "Black volcanic obsidian blades and green jade",
-          "a": "Black volcanic obsidian blades and green jade",
+          "answer": "Volcanic obsidian blades and green jade",
+          "a": "Volcanic obsidian blades and green jade",
           "explanation": "Highland traders supplied razor-sharp volcanic obsidian blades and precious green jade for royal ornaments."
         },
         {
@@ -4885,10 +4885,10 @@
           "question": "Which sacred food did the Maya gods finally knead to create grateful human beings?",
           "q": "Which sacred food did the Maya gods finally knead to create grateful human beings?",
           "options": [
-            "Wheat flour and butter",
-            "Crushed seashells",
+            "Soft wheat flour and butter",
+            "Crushed coastal seashells",
             "Yellow and white maize dough",
-            "Melted bronze"
+            "Melted copper and bronze"
           ],
           "correct": 2,
           "answer": "Yellow and white maize dough",
@@ -5909,10 +5909,10 @@
           "question": "Between roughly which dates did families walk away from southern cities like Tikal, Palenque, and Copán?",
           "q": "Between roughly which dates did families walk away from southern cities like Tikal, Palenque, and Copán?",
           "options": [
-            "Around 2000 BC",
+            "Between 2100 and 1950 BC",
             "Between AD 800 and 950",
-            "In AD 1950",
-            "Around AD 100 to 150"
+            "Between AD 1800 and 1950",
+            "Between AD 100 and 250"
           ],
           "correct": 1,
           "answer": "Between AD 800 and 950",
@@ -6091,9 +6091,9 @@
           "question": "How many living Mayan languages are still spoken by Maya families and scholars today?",
           "q": "How many living Mayan languages are still spoken by Maya families and scholars today?",
           "options": [
-            "None at all",
-            "Only one ancient language",
-            "Just two words",
+            "None, as they are all forgotten",
+            "Only one single ancient language",
+            "Just two short spoken dialects",
             "More than thirty Mayan languages"
           ],
           "correct": 3,

@@ -1736,14 +1736,14 @@
           "question": "Which two Abbasid Caliphs expanded Baghdad’s royal library into the famous House of Wisdom?",
           "q": "Which two Abbasid Caliphs expanded Baghdad’s royal library into the famous House of Wisdom?",
           "options": [
-            "al-Mansur and Hulagu Khan",
-            "Harun al-Rashid and his son al-Ma’mun",
-            "Darius I and Xerxes",
-            "Offa and Alfred"
+            "Caliph al-Mansur and Hulagu Khan",
+            "Harun al-Rashid and al-Ma’mun",
+            "King Darius I and King Xerxes",
+            "King Offa and King Alfred"
           ],
           "correct": 1,
-          "answer": "Harun al-Rashid and his son al-Ma’mun",
-          "a": "Harun al-Rashid and his son al-Ma’mun",
+          "answer": "Harun al-Rashid and al-Ma’mun",
+          "a": "Harun al-Rashid and al-Ma’mun",
           "explanation": "Caliph Harun al-Rashid and his son Caliph al-Ma’mun expanded Baghdad’s royal collection into the world-famous House of Wisdom."
         },
         {
@@ -1897,7 +1897,7 @@
           "correct": 3,
           "answer": "A patron",
           "a": "A patron",
-          "explanation": "Visionary women and rulers across the Islamic world acted as patrons who paid for mosques, colleges, and water supplies."
+          "explanation": "A patron is a generous supporter, such as Baghdad’s caliphs and wealthy donors, who funds schools, libraries, hospitals, or public works."
         },
         {
           "stage": 3,
@@ -3848,14 +3848,14 @@
           "question": "What were Baghdad’s shaded covered marketplaces called?",
           "q": "What were Baghdad’s shaded covered marketplaces called?",
           "options": [
-            "Agoras and forums",
-            "Bazaars (or souks)",
+            "Agoras or forums",
+            "Bazaars or souks",
             "Amphitheatres",
-            "Barracks"
+            "Army barracks"
           ],
           "correct": 1,
-          "answer": "Bazaars (or souks)",
-          "a": "Bazaars (or souks)",
+          "answer": "Bazaars or souks",
+          "a": "Bazaars or souks",
           "explanation": "Baghdad’s shaded covered market streets were called bazaars or souks, fragrant with spices and stacked with silk and glass."
         },
         {
@@ -3881,11 +3881,11 @@
             "Every five hundred kilometres across wide deserts",
             "Every two kilometres just outside Baghdad's gates",
             "Only inside major coastal sea ports such as Basra",
-            "Every thirty kilometres (about one day’s camel march)"
+            "Every thirty kilometres, about a day’s camel march"
           ],
           "correct": 3,
-          "answer": "Every thirty kilometres (about one day’s camel march)",
-          "a": "Every thirty kilometres (about one day’s camel march)",
+          "answer": "Every thirty kilometres, about a day’s camel march",
+          "a": "Every thirty kilometres, about a day’s camel march",
           "explanation": "Spacing walled caravanserais 30 km apart meant camel caravans could reach locked gates, water wells, and hot food before nightfall."
         },
         {
@@ -4911,10 +4911,10 @@
           "question": "What stood at the centre of a traditional Baghdad family courtyard home to keep the air pleasant?",
           "q": "What stood at the centre of a traditional Baghdad family courtyard home to keep the air pleasant?",
           "options": [
-            "A smoky iron forge",
+            "A smoky iron forge and glowing bellows",
             "Stone fountains and fragrant orange trees",
-            "A herd of two-humped camels",
-            "A wooden siege catapult"
+            "A crowded pen of two-humped trade camels",
+            "A giant wooden siege catapult for defence"
           ],
           "correct": 1,
           "answer": "Stone fountains and fragrant orange trees",
@@ -5000,9 +5000,9 @@
           "question": "Why did artists avoid placing human or animal statues inside mosques?",
           "q": "Why did artists avoid placing human or animal statues inside mosques?",
           "options": [
-            "They had no chisels or hammers",
-            "Stone crumbled instantly in warm weather",
-            "Caliphs banned all colours except grey",
+            "Baghdad craftsmen had no metal chisels or hammers",
+            "Carved stone statues crumbled instantly in hot weather",
+            "Abbasid Caliphs banned all bright colours except grey",
             "So worshippers honoured God alone without idol statues"
           ],
           "correct": 3,
@@ -5921,14 +5921,14 @@
           "question": "Why had the Abbasid Empire grown harder for Baghdad’s Caliph to defend by the 1250s?",
           "q": "Why had the Abbasid Empire grown harder for Baghdad’s Caliph to defend by the 1250s?",
           "options": [
-            "It had slowly split into smaller rival kingdoms with a weakened army",
-            "The River Tigris had frozen into solid ice",
-            "Everyone in Baghdad had moved to Anglo-Saxon Britain",
-            "Caliphs banned brick walls around cities"
+            "It had split into rival kingdoms with a weaker army",
+            "The River Tigris had frozen into solid winter ice",
+            "Most of Baghdad’s citizens had sailed away to Britain",
+            "Caliphs had banned sturdy brick walls around cities"
           ],
           "correct": 0,
-          "answer": "It had slowly split into smaller rival kingdoms with a weakened army",
-          "a": "It had slowly split into smaller rival kingdoms with a weakened army",
+          "answer": "It had split into rival kingdoms with a weaker army",
+          "a": "It had split into rival kingdoms with a weaker army",
           "explanation": "Over several centuries, the vast Abbasid Empire fragmented into smaller rival states, leaving Baghdad’s defences weakened."
         },
         {

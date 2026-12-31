@@ -1072,14 +1072,15 @@
           "question": "Which Spanish queen failed to give Henry VIII a surviving male heir, triggering his \"Great Matter\"?",
           "q": "Which Spanish queen failed to give Henry VIII a surviving male heir, triggering his \"Great Matter\"?",
           "options": [
-            "Mary Tudor",
+            "Margaret of Anjou",
             "Catherine of Aragon",
-            "Jane Seymour",
-            "Anne Boleyn"
+            "Catherine Howard",
+            "Anne of Cleves"
           ],
           "answer": "Catherine of Aragon",
           "a": "Catherine of Aragon",
-          "explanation": "Catherine of Aragon produced only one surviving child (Princess Mary), prompting Henry to seek an annulment."
+          "explanation": "Catherine of Aragon produced only one surviving child (Princess Mary), prompting Henry to seek an annulment.",
+          "correct": 1
         },
         {
           "stage": 2,
@@ -1159,11 +1160,12 @@
             "Thomas Cranmer",
             "Thomas Cromwell",
             "John Fisher",
-            "Cardinal Thomas Wolsey"
+            "Thomas Wolsey"
           ],
-          "answer": "Cardinal Thomas Wolsey",
-          "a": "Cardinal Thomas Wolsey",
-          "explanation": "When the Pope revoked the case to Rome in 1529, Cardinal Wolsey fell from grace and was arrested."
+          "answer": "Thomas Wolsey",
+          "a": "Thomas Wolsey",
+          "explanation": "When the Pope revoked the case to Rome in 1529, Cardinal Wolsey fell from grace and was arrested.",
+          "correct": 3
         },
         {
           "stage": 3,
@@ -1217,14 +1219,15 @@
           "question": "What landmark 1533 statute officially outlawed all legal appeals from English courts to the Pope in Rome?",
           "q": "What landmark 1533 statute officially outlawed all legal appeals from English courts to the Pope in Rome?",
           "options": [
-            "The Act of Uniformity",
-            "The Treason Act",
-            "The Habeas Corpus Act",
+            "The Act of First Fruits and Tenths",
+            "The Act of Uniformity in Worship",
+            "The Act of Succession to the Crown",
             "The Act in Restraint of Appeals"
           ],
           "answer": "The Act in Restraint of Appeals",
           "a": "The Act in Restraint of Appeals",
-          "explanation": "The 1533 Act in Restraint of Appeals prevented Catherine of Aragon from appealing her divorce to Rome."
+          "explanation": "The 1533 Act in Restraint of Appeals prevented Catherine of Aragon from appealing her divorce to Rome.",
+          "correct": 3
         },
         {
           "stage": 4,
@@ -4784,7 +4787,7 @@
           ],
           "answer": "A year",
           "a": "A year",
-          "explanation": "\"Singeing the King of Spain's beard\" held back the Armada's departure for a crucial year until summer 1588."
+          "explanation": "Francis Drake’s April 1587 raid on Cadiz destroyed thirty Spanish warships and barrel staves, delaying the Spanish invasion fleet by a year."
         },
         {
           "stage": 3,
@@ -4926,14 +4929,15 @@
           "question": "Who was appointed commander of the Spanish Armada despite his protests that he suffered from seasickness?",
           "q": "Who was appointed commander of the Spanish Armada despite his protests that he suffered from seasickness?",
           "options": [
-            "The Duke of Parma",
-            "The Duke of Alba",
+            "Alexander, Duke of Parma",
+            "Fernando, Duke of Alba",
             "The Duke of Medina Sidonia",
-            "Don John of Austria"
+            "The Marquis of Santa Cruz"
           ],
           "answer": "The Duke of Medina Sidonia",
           "a": "The Duke of Medina Sidonia",
-          "explanation": "The Duke of Medina Sidonia was appointed commander following the death of the veteran Marquis of Santa Cruz."
+          "explanation": "The Duke of Medina Sidonia was appointed commander following the death of the veteran Marquis of Santa Cruz.",
+          "correct": 2
         },
         {
           "stage": 5,
@@ -6532,14 +6536,15 @@
           "question": "Where did King Charles I raise his Royal Standard in August 1642, officially beginning the Civil War?",
           "q": "Where did King Charles I raise his Royal Standard in August 1642, officially beginning the Civil War?",
           "options": [
-            "Oxford",
-            "York",
+            "Shrewsbury",
+            "Worcester",
             "Nottingham",
-            "London"
+            "Winchester"
           ],
           "answer": "Nottingham",
           "a": "Nottingham",
-          "explanation": "Charles fled London and raised the Royal Standard at Nottingham."
+          "explanation": "Charles fled London and raised the Royal Standard at Nottingham.",
+          "correct": 2
         },
         {
           "stage": 2,

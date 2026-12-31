@@ -1464,14 +1464,14 @@ window.unitData = {
           "question": "Which god did Apollo at Delphi reportedly instruct Philip II to revere after seeing a serpent beside Olympias?",
           "q": "Which god did Apollo at Delphi reportedly instruct Philip II to revere after seeing a serpent beside Olympias?",
           "options": [
-            "Ammon (Zeus Ammon)",
+            "Zeus Ammon",
             "Poseidon",
-            "Ares",
+            "Dionysus",
             "Hephaestus"
           ],
           "correct": 0,
-          "answer": "Ammon (Zeus Ammon)",
-          "a": "Ammon (Zeus Ammon)",
+          "answer": "Zeus Ammon",
+          "a": "Zeus Ammon",
           "explanation": "Apollo’s oracle told Philip to sacrifice to Ammon—linking Alexander’s birth to Zeus Ammon."
         },
         {
@@ -1618,14 +1618,14 @@ window.unitData = {
           "question": "Which Corinthian guest-friend persuaded Philip II to recall Alexander from exile in 337 BC?",
           "q": "Which Corinthian guest-friend persuaded Philip II to recall Alexander from exile in 337 BC?",
           "options": [
-            "Demaratus of Corinth",
+            "Demaratus",
             "Parmenio",
-            "Cleitus the Black",
+            "Antipater",
             "Harpalus"
           ],
           "correct": 0,
-          "answer": "Demaratus of Corinth",
-          "a": "Demaratus of Corinth",
+          "answer": "Demaratus",
+          "a": "Demaratus",
           "explanation": "Demaratus pointed out Philip could hardly unite Greece while his own house was torn by strife."
         },
         {
@@ -2760,9 +2760,9 @@ window.unitData = {
           "q": "Which Greek universal historian preserves our fullest narrative of Philip II’s murder?",
           "options": [
             "Diodorus Siculus",
-            "Thucydides",
-            "Xenophon",
-            "Herodotus"
+            "Arrian of Nicomedia",
+            "Xenophon of Athens",
+            "Strabo of Amaseia"
           ],
           "correct": 0,
           "answer": "Diodorus Siculus",
@@ -2999,9 +2999,9 @@ window.unitData = {
           "q": "What symbolic act did Alexander perform upon reaching Asian soil at the Hellespont?",
           "options": [
             "He hurled his spear into Asian soil",
-            "He burned his fleet",
-            "He crowned Darius III",
-            "He returned to Macedonia"
+            "He burned his entire transport fleet",
+            "He built a stone bridge for his army",
+            "He marched directly back to Macedonia"
           ],
           "correct": 0,
           "answer": "He hurled his spear into Asian soil",
@@ -4336,8 +4336,8 @@ window.unitData = {
           "options": [
             "Hypaspists",
             "Agrianes",
-            "Magi",
-            "Satraps"
+            "Pezhetairoi",
+            "Prodromoi"
           ],
           "correct": 0,
           "answer": "Hypaspists",
@@ -4365,9 +4365,9 @@ window.unitData = {
           "q": "What lightweight body armour made of glued layers of linen kept Macedonian troops mobile?",
           "options": [
             "Linothorax",
-            "Testudo",
-            "hoplon",
-            "Greaves"
+            "Bronze cuirass",
+            "Greaves",
+            "Pteruges"
           ],
           "correct": 0,
           "answer": "Linothorax",
@@ -5578,9 +5578,9 @@ window.unitData = {
           "q": "From whom did Alexander take a fresh lance after his own xyston shattered?",
           "options": [
             "His groom Demaratus",
-            "Parmenio",
-            "Memnon of Rhodes",
-            "King Midas"
+            "His general Parmenio",
+            "His bodyguard Cleitus",
+            "His friend Hephaestion"
           ],
           "correct": 0,
           "answer": "His groom Demaratus",
@@ -7032,9 +7032,9 @@ window.unitData = {
           "q": "To which remote Libyan desert oasis did Alexander march in early 331 BC?",
           "options": [
             "Siwah Oasis",
-            "Gordium",
-            "Mieza",
-            "Aegae"
+            "Persepolis",
+            "Ecbatana",
+            "Halicarnassus"
           ],
           "correct": 0,
           "answer": "Siwah Oasis",
@@ -7082,9 +7082,9 @@ window.unitData = {
           "q": "Roughly how many genuine foundation cities did Alexander establish across his empire?",
           "options": [
             "Roughly twenty",
-            "Exactly two",
+            "Fewer than five",
             "Five hundred",
-            "Zero"
+            "None at all"
           ],
           "correct": 0,
           "answer": "Roughly twenty",
@@ -9825,7 +9825,7 @@ window.unitData = {
           "options": [
             "The Granicus",
             "Chaeronea",
-            "Tyre",
+            "The Persian Gate",
             "Gaugamela"
           ],
           "correct": 0,
@@ -11187,9 +11187,9 @@ window.unitData = {
           "q": "Who was Callisthenes’ famous philosophical relative in Greece?",
           "options": [
             "Aristotle",
-            "Plato",
+            "Socrates",
             "Diogenes",
-            "Homer"
+            "Isocrates"
           ],
           "correct": 0,
           "answer": "Aristotle",
@@ -12467,14 +12467,14 @@ window.unitData = {
           "question": "How many wooden stakes did Alexander order every soldier to cut at the Aornus ravine?",
           "q": "How many wooden stakes did Alexander order every soldier to cut at the Aornus ravine?",
           "options": [
-            "One hundred wooden stakes",
-            "Five stakes",
+            "One hundred stakes",
+            "Twenty-five stakes",
             "One thousand stakes",
-            "Zero stakes"
+            "Five hundred stakes"
           ],
           "correct": 0,
-          "answer": "One hundred wooden stakes",
-          "a": "One hundred wooden stakes",
+          "answer": "One hundred stakes",
+          "a": "One hundred stakes",
           "explanation": "Each soldier felled 100 stakes to pile a timber-and-earth ramp across the deep chasm."
         },
         {
@@ -12483,9 +12483,9 @@ window.unitData = {
           "q": "How far did Alexander’s timber siege mound advance across the Aornus chasm on the first day?",
           "options": [
             "Two hundred yards",
-            "Two inches",
-            "Ten miles",
-            "Fifty miles"
+            "Twenty-five yards",
+            "Five hundred yards",
+            "Two thousand yards"
           ],
           "correct": 0,
           "answer": "Two hundred yards",
@@ -12513,9 +12513,9 @@ window.unitData = {
           "q": "What exotic animals did Alexander hunt and capture with Indian trackers after taking Aornus?",
           "options": [
             "Wild Indian war elephants",
-            "Lions of Nemea",
-            "Thessalian stallions",
-            "Bactrian camels"
+            "Asiatic hunting leopards",
+            "Thessalian war stallions",
+            "Bactrian baggage camels"
           ],
           "correct": 0,
           "answer": "Wild Indian war elephants",
@@ -13889,14 +13889,14 @@ window.unitData = {
           "question": "Which two Persian royal princesses did Alexander marry simultaneously at Susa?",
           "q": "Which two Persian royal princesses did Alexander marry simultaneously at Susa?",
           "options": [
-            "Stateira (Barsine) and Parysatis",
-            "Roxane of Sogdia and Drypetis",
-            "Barsine of Rhodes and Olympias",
-            "Cleopatra Eurydice and Sisygambis"
+            "Stateira and Parysatis",
+            "Roxane and Drypetis",
+            "Ada of Caria and Olympias",
+            "Eurydice and Sisygambis"
           ],
           "correct": 0,
-          "answer": "Stateira (Barsine) and Parysatis",
-          "a": "Stateira (Barsine) and Parysatis",
+          "answer": "Stateira and Parysatis",
+          "a": "Stateira and Parysatis",
           "explanation": "Alexander married Darius’ eldest daughter Stateira (Barsine) and Artaxerxes III’s daughter Parysatis."
         },
         {
@@ -13955,9 +13955,9 @@ window.unitData = {
           "q": "How much gold did Alexander place on camp tables to pay off soldiers’ debts anonymously?",
           "options": [
             "Twenty thousand talents",
-            "Thirteen talents",
-            "Eighty talents",
-            "Five talents"
+            "Thirteen hundred talents",
+            "Eighty thousand talents",
+            "Five thousand talents"
           ],
           "correct": 0,
           "answer": "Twenty thousand talents",
@@ -15233,9 +15233,9 @@ window.unitData = {
           "q": "What Greek nickname meaning \"lover of Alexander\" did Alexander give Hephaestion?",
           "options": [
             "Philalexandros",
-            "Pothos",
-            "Sarissa",
-            "Epigoni"
+            "Philobasileus",
+            "Somatophylakes",
+            "Pezhetairoi"
           ],
           "correct": 0,
           "answer": "Philalexandros",
@@ -16739,14 +16739,14 @@ window.unitData = {
           "question": "What whispered answer did Alexander reportedly give when asked to whom he left his kingdom?",
           "q": "What whispered answer did Alexander reportedly give when asked to whom he left his kingdom?",
           "options": [
-            "Kratisto (\"to the strongest\")",
+            "To the strongest",
             "To Antipater",
             "To Aristotle",
             "To Darius’ daughters"
           ],
           "correct": 0,
-          "answer": "Kratisto (\"to the strongest\")",
-          "a": "Kratisto (\"to the strongest\")",
+          "answer": "To the strongest",
+          "a": "To the strongest",
           "explanation": "Arrian 7.26 reports writers claiming he whispered \"kratisto\" (\"to the strongest\"), foreseeing civil war."
         },
         {

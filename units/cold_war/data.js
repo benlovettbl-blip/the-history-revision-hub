@@ -1182,14 +1182,15 @@ export default {
           "question": "Which country’s Sudetenland region was handed to Hitler at the September 1938 Munich Agreement without Soviet involvement?",
           "q": "Which country’s Sudetenland region was handed to Hitler at the September 1938 Munich Agreement without Soviet involvement?",
           "options": [
-            "Poland",
+            "The Netherlands",
             "Czechoslovakia",
-            "Austria",
-            "Hungary"
+            "Switzerland",
+            "Yugoslavia"
           ],
           "answer": "Czechoslovakia",
           "a": "Czechoslovakia",
-          "explanation": "Britain and France signed the September 1938 Munich Agreement over Czechoslovakia’s Sudetenland while excluding Moscow completely."
+          "explanation": "Britain and France signed the September 1938 Munich Agreement over Czechoslovakia’s Sudetenland while excluding Moscow completely.",
+          "correct": 1
         },
         {
           "stage": 3,
@@ -2963,14 +2964,15 @@ export default {
           "question": "Where did Allied leaders reconvene outside ruined Berlin in July 1945?",
           "q": "Where did Allied leaders reconvene outside ruined Berlin in July 1945?",
           "options": [
-            "At Potsdam outside ruined Berlin",
+            "At Potsdam in Brandenburg",
             "At Nuremberg in Bavaria",
             "At Geneva in Switzerland",
-            "At Brest-Litovsk"
+            "At Dresden in Saxony"
           ],
-          "answer": "At Potsdam outside ruined Berlin",
-          "a": "At Potsdam outside ruined Berlin",
-          "explanation": "The final wartime summit took place at the Cecilienhof Palace in Potsdam in July 1945."
+          "answer": "At Potsdam in Brandenburg",
+          "a": "At Potsdam in Brandenburg",
+          "explanation": "The final wartime summit took place at the Cecilienhof Palace in Potsdam in July 1945.",
+          "correct": 0
         },
         {
           "stage": 3,
@@ -3055,13 +3057,14 @@ export default {
           "q": "What successful nuclear detonation occurred in New Mexico on 16 July 1945 on the eve of Potsdam?",
           "options": [
             "Operation Crossroads",
-            "Castle Bravo",
+            "The Castle Bravo test",
             "The Trinity nuclear test",
-            "Tsar Bomba"
+            "The Tsar Bomba test"
           ],
           "answer": "The Trinity nuclear test",
           "a": "The Trinity nuclear test",
-          "explanation": "The Trinity test was the world’s first successful detonation of a nuclear weapon."
+          "explanation": "The Trinity test was the world’s first successful detonation of a nuclear weapon.",
+          "correct": 2
         },
         {
           "stage": 4,
@@ -3105,11 +3108,12 @@ export default {
             "$100 billion in gold bars reserves from Berlin",
             "$5 billion in Ruhr coal and steel shipments only",
             "Zero German reparations so European heavy industries could recover rapidly",
-            "$20 billion in German reparations (with $10 billion directly to the USSR)"
+            "$20 billion in total, with half going directly to the USSR"
           ],
-          "answer": "$20 billion in German reparations (with $10 billion directly to the USSR)",
-          "a": "$20 billion in German reparations (with $10 billion directly to the USSR)",
-          "explanation": "Stalin demanded $20 billion in reparations to rebuild the devastated Soviet industrial heartland."
+          "answer": "$20 billion in total, with half going directly to the USSR",
+          "a": "$20 billion in total, with half going directly to the USSR",
+          "explanation": "Stalin demanded $20 billion in reparations to rebuild the devastated Soviet industrial heartland.",
+          "correct": 3
         },
         {
           "stage": 5,
@@ -4965,13 +4969,14 @@ export default {
           "q": "What organisation did Stalin establish in September 1947 to coordinate European communist parties and enforce Moscow’s line?",
           "options": [
             "The Eastern Bloc Warsaw Pact Military Council",
-            "The Cominform (Communist Information Bureau)",
+            "Cominform, the Communist Information Bureau",
             "The Soviet KGB Foreign Directorate",
             "The United Nations Security Council"
           ],
-          "answer": "The Cominform (Communist Information Bureau)",
-          "a": "The Cominform (Communist Information Bureau)",
-          "explanation": "Cominform was created to unify communist regimes and eliminate political deviations."
+          "answer": "Cominform, the Communist Information Bureau",
+          "a": "Cominform, the Communist Information Bureau",
+          "explanation": "Cominform was created to unify communist regimes and eliminate political deviations.",
+          "correct": 1
         },
         {
           "stage": 3,
@@ -6826,15 +6831,16 @@ export default {
           "question": "What deliverable nuclear warhead superiority did the United States possess over the USSR in 1962?",
           "q": "What deliverable nuclear warhead superiority did the United States possess over the USSR in 1962?",
           "options": [
-            "A huge 17-to-1 lead in nuclear warheads",
-            "A 2-to-1 superiority",
-            "Equal numbers of warheads",
-            "Soviet superiority of 5-to-1"
+            "A 17-to-1 American lead in nuclear warheads",
+            "A 2-to-1 American lead in nuclear warheads",
+            "Roughly equal numbers of nuclear warheads",
+            "A 5-to-1 Soviet lead in nuclear warheads"
           ],
-          "answer": "A huge 17-to-1 lead in nuclear warheads",
-          "a": "A huge 17-to-1 lead in nuclear warheads",
+          "answer": "A 17-to-1 American lead in nuclear warheads",
+          "a": "A 17-to-1 American lead in nuclear warheads",
           "explanation": "America held a 17-to-1 lead in nuclear warheads and kept Jupiter missiles in Turkey beside Russia.",
-          "d": "America held a 17-to-1 lead in nuclear warheads and kept Jupiter missiles in Turkey beside Russia."
+          "d": "America held a 17-to-1 lead in nuclear warheads and kept Jupiter missiles in Turkey beside Russia.",
+          "correct": 0
         },
         {
           "stage": 2,
@@ -6856,13 +6862,14 @@ export default {
           "q": "What was the name of the emergency twelve-member council of national security advisors convened by President Kennedy?",
           "options": [
             "The Joint Chiefs of Staff Strategic Nuclear Advisory Council",
-            "The White House Emergency War Cabinet",
-            "ExComm (Executive Committee of the National Security Council)",
-            "The National Security Intelligence Agency"
+            "The White House Emergency War Cabinet for Cuban Affairs",
+            "ExComm, the Executive Committee of the National Security Council",
+            "The National Security Intelligence and Defence Agency"
           ],
-          "answer": "ExComm (Executive Committee of the National Security Council)",
-          "a": "ExComm (Executive Committee of the National Security Council)",
-          "explanation": "ExComm met secretly for thirteen days to formulate the American response to the Cuban crisis."
+          "answer": "ExComm, the Executive Committee of the National Security Council",
+          "a": "ExComm, the Executive Committee of the National Security Council",
+          "explanation": "ExComm met secretly for thirteen days to formulate the American response to the Cuban crisis.",
+          "correct": 2
         },
         {
           "stage": 3,
@@ -6904,14 +6911,15 @@ export default {
           "question": "Which Cold War flashpoint in Europe did President Kennedy fear the Soviet Union would attack if the US bombed Cuba?",
           "q": "Which Cold War flashpoint in Europe did President Kennedy fear the Soviet Union would attack if the US bombed Cuba?",
           "options": [
-            "Budapest",
-            "Prague",
-            "Warsaw",
+            "Yugoslavia",
+            "Copenhagen",
+            "East Berlin",
             "West Berlin"
           ],
           "answer": "West Berlin",
           "a": "West Berlin",
-          "explanation": "Kennedy rejected military airstrikes on Cuba partly because killing Soviet troops there could provoke a direct Soviet counter-attack against vulnerable West Berlin."
+          "explanation": "Kennedy rejected military airstrikes on Cuba partly because killing Soviet troops there could provoke a direct Soviet counter-attack against vulnerable West Berlin.",
+          "correct": 3
         },
         {
           "stage": 4,
@@ -8699,13 +8707,14 @@ export default {
           "q": "What two seismic shocks in late 1949 permanently globalised the Cold War?",
           "options": [
             "The dramatic collapse of the Berlin Wall and Fidel Castro's communist revolution in Cuba",
-            "The Soviet atomic bomb test (RDS-1) and the communist victory in China under Mao Zedong",
+            "The first Soviet atomic bomb test and the communist victory in China under Mao Zedong",
             "The North Korean invasion of Seoul and the Anglo-French Suez Crisis",
             "The Hungarian Uprising in Budapest and the Prague communist coup"
           ],
-          "answer": "The Soviet atomic bomb test (RDS-1) and the communist victory in China under Mao Zedong",
-          "a": "The Soviet atomic bomb test (RDS-1) and the communist victory in China under Mao Zedong",
-          "explanation": "The Soviet bomb and the communist takeover of China shattered American assumptions of supremacy in 1949."
+          "answer": "The first Soviet atomic bomb test and the communist victory in China under Mao Zedong",
+          "a": "The first Soviet atomic bomb test and the communist victory in China under Mao Zedong",
+          "explanation": "The Soviet bomb and the communist takeover of China shattered American assumptions of supremacy in 1949.",
+          "correct": 1
         },
         {
           "stage": 1,
@@ -12377,15 +12386,16 @@ export default {
           "question": "What kind of devastating conventional wars did the superpowers fuel across Asia, Africa, and Latin America?",
           "q": "What kind of devastating conventional wars did the superpowers fuel across Asia, Africa, and Latin America?",
           "options": [
-            "Brutal proxy wars across Asia, Africa, and Latin America",
+            "Brutal proxy wars in the Global South",
             "Maritime colonial tariff disputes",
             "Naval blockades in the North Sea",
             "Cross-Channel amphibious invasions"
           ],
-          "answer": "Brutal proxy wars across Asia, Africa, and Latin America",
-          "a": "Brutal proxy wars across Asia, Africa, and Latin America",
+          "answer": "Brutal proxy wars in the Global South",
+          "a": "Brutal proxy wars in the Global South",
           "explanation": "Superpower rivalry fed brutal proxy wars across the Global South from 1945 to 1991.",
-          "d": "Superpower rivalry fed brutal proxy wars across the Global South from 1945 to 1991."
+          "d": "Superpower rivalry fed brutal proxy wars across the Global South from 1945 to 1991.",
+          "correct": 0
         },
         {
           "stage": 2,

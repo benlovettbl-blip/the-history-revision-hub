@@ -40,6 +40,18 @@ export const CATCH_THE_AI_UNIT_IDS = [
   "igcse_edexcel_ww1",
   "industrialisation_and_empire",
   "interwar_ww2",
+  "ks2_ancient_egypt",
+  "ks2_ancient_greece",
+  "ks2_anglo_saxons_vikings",
+  "ks2_crime_and_punishment",
+  "ks2_early_islamic_baghdad",
+  "ks2_kingdom_of_benin",
+  "ks2_local_history_detective",
+  "ks2_maya_civilisation",
+  "ks2_romans",
+  "ks2_stone_to_iron_age",
+  "ks2_victorian_britain",
+  "ks2_ww2",
   "ks3_local_history_detective",
   "ks3_migration_britain",
   "maos_china",
@@ -1536,5 +1548,149 @@ export const CATCH_THE_AI_LESSON_MAP = {
   "russia_china_revolutions::5": {
     "id": "rcr_cultural_rev_interpretations",
     "label": "Evidence Audit: Was the Cultural Revolution Pure Harmony — And Were Both Revolutions Solely Top-Down?"
+  },
+  "ks2_stone_to_iron_age::0": {
+    "id": "ks2_stone_to_iron_age_l1_clue",
+    "label": "Evidence Audit: Can you spot Robo-Historian's Stone Age mistakes?"
+  },
+  "ks2_stone_to_iron_age::3": {
+    "id": "ks2_stone_to_iron_age_l4_clue",
+    "label": "Evidence Audit: Did Bronze Age treasures belong to everyone?"
+  },
+  "ks2_stone_to_iron_age::5": {
+    "id": "ks2_stone_to_iron_age_l6_clue",
+    "label": "Evidence Audit: Did Iron Age Celts only care about shiny gold treasures?"
+  },
+  "ks2_ancient_egypt::0": {
+    "id": "ks2_ancient_egypt_l1_clue",
+    "label": "Evidence Audit: Did rivers and kings shape early Egypt?"
+  },
+  "ks2_ancient_egypt::3": {
+    "id": "ks2_ancient_egypt_l4_clue",
+    "label": "Evidence Audit: What do tomb clues really tell us about Egyptian beliefs?"
+  },
+  "ks2_ancient_egypt::5": {
+    "id": "ks2_ancient_egypt_l6_clue",
+    "label": "Evidence Audit: What do royal treasures and photos really tell us?"
+  },
+  "ks2_ancient_greece::0": {
+    "id": "ks2_ancient_greece_l1_clue",
+    "label": "Evidence Audit: What do coins and carvings really tell us about Ancient Greece?"
+  },
+  "ks2_ancient_greece::3": {
+    "id": "ks2_ancient_greece_l4_clue",
+    "label": "Evidence Audit: Can our clues tell the whole story of Greek and Persian battles?"
+  },
+  "ks2_ancient_greece::5": {
+    "id": "ks2_ancient_greece_l6_clue",
+    "label": "Evidence Audit: Can you spot the robot's mistakes about Alexander's world?"
+  },
+  "ks2_romans::0": {
+    "id": "ks2_romans_l1_clue",
+    "label": "Evidence Audit: What was Celtic Britain really like before the Romans?"
+  },
+  "ks2_romans::3": {
+    "id": "ks2_romans_l4_clue",
+    "label": "Evidence Audit: Who really lived and worked along Hadrian's Wall?"
+  },
+  "ks2_romans::5": {
+    "id": "ks2_romans_l6_clue",
+    "label": "Evidence Audit: Did the Romans really vanish without a trace?"
+  },
+  "ks2_anglo_saxons_vikings::0": {
+    "id": "ks2_anglo_saxons_vikings_l1_clue",
+    "label": "Evidence Audit: What did the first Anglo-Saxon settlers really leave behind?"
+  },
+  "ks2_anglo_saxons_vikings::3": {
+    "id": "ks2_anglo_saxons_vikings_l4_clue",
+    "label": "Evidence Audit: What do the clues really tell us about King Alfred?"
+  },
+  "ks2_anglo_saxons_vikings::5": {
+    "id": "ks2_anglo_saxons_vikings_l6_clue",
+    "label": "Evidence Audit: Did our robot historian get England's kings right?"
+  },
+  "ks2_early_islamic_baghdad::0": {
+    "id": "ks2_early_islamic_baghdad_l1_clue",
+    "label": "Evidence Audit: Can you spot the robot's mistakes about early Islamic Baghdad?"
+  },
+  "ks2_early_islamic_baghdad::3": {
+    "id": "ks2_early_islamic_baghdad_l4_clue",
+    "label": "Evidence Audit: How far did Baghdad's traders, ships and silver coins travel?"
+  },
+  "ks2_early_islamic_baghdad::5": {
+    "id": "ks2_early_islamic_baghdad_l6_clue",
+    "label": "Evidence Audit: Did Baghdad's great ideas disappear after the siege?"
+  },
+  "ks2_kingdom_of_benin::0": {
+    "id": "ks2_kingdom_of_benin_l1_clue",
+    "label": "Evidence Audit: What do Benin’s clues really tell us about early life?"
+  },
+  "ks2_kingdom_of_benin::3": {
+    "id": "ks2_kingdom_of_benin_l4_clue",
+    "label": "Evidence Audit: What do royal Benin treasures tell us—and what do they miss?"
+  },
+  "ks2_kingdom_of_benin::5": {
+    "id": "ks2_kingdom_of_benin_l6_clue",
+    "label": "Evidence Audit: What happened to Benin's treasures in 1897 and today?"
+  },
+  "ks2_maya_civilisation::0": {
+    "id": "ks2_maya_civilisation_l1_clue",
+    "label": "Evidence Audit: How did ancient Maya families farm and build homes?"
+  },
+  "ks2_maya_civilisation::3": {
+    "id": "ks2_maya_civilisation_l4_clue",
+    "label": "Evidence Audit: Did the Maya drink sweet chocolate and play easy ballgames?"
+  },
+  "ks2_maya_civilisation::5": {
+    "id": "ks2_maya_civilisation_l6_clue",
+    "label": "Evidence Audit: Did the Maya really vanish? Check the robot's clues!"
+  },
+  "ks2_crime_and_punishment::0": {
+    "id": "ks2_crime_and_punishment_l1_clue",
+    "label": "Evidence Audit: How did Romans keep order and deal with crime?"
+  },
+  "ks2_crime_and_punishment::3": {
+    "id": "ks2_crime_and_punishment_l4_clue",
+    "label": "Evidence Audit: Did our robot get Tudor and Stuart crimes right?"
+  },
+  "ks2_crime_and_punishment::5": {
+    "id": "ks2_crime_and_punishment_l6_clue",
+    "label": "Evidence Audit: Can you spot the robot’s mistakes about police, prisons and DNA?"
+  },
+  "ks2_victorian_britain::0": {
+    "id": "ks2_victorian_britain_l1_clue",
+    "label": "Evidence Audit: Did steam trains and stamps really shrink Victorian Britain?"
+  },
+  "ks2_victorian_britain::3": {
+    "id": "ks2_victorian_britain_l4_clue",
+    "label": "Evidence Audit: Did our robot get Victorian classrooms right?"
+  },
+  "ks2_victorian_britain::5": {
+    "id": "ks2_victorian_britain_l6_clue",
+    "label": "Evidence Audit: What do Victorian sports, bikes and coins really tell us?"
+  },
+  "ks2_ww2::0": {
+    "id": "ks2_ww2_l1_clue",
+    "label": "Evidence Audit: How did British families prepare for air raids in 1939?"
+  },
+  "ks2_ww2::5": {
+    "id": "ks2_ww2_l6_clue",
+    "label": "Evidence Audit: Did the robot get the Blitz and shelters right?"
+  },
+  "ks2_ww2::10": {
+    "id": "ks2_ww2_l11_clue",
+    "label": "Evidence Audit: How did the Windermere children begin a new life in 1945?"
+  },
+  "ks2_local_history_detective::0": {
+    "id": "ks2_local_history_detective_l1_clue",
+    "label": "Evidence Audit: Can you spot the robot's mistakes in our old map clues?"
+  },
+  "ks2_local_history_detective::3": {
+    "id": "ks2_local_history_detective_l4_clue",
+    "label": "Evidence Audit: How did roads, canals and streets keep towns moving?"
+  },
+  "ks2_local_history_detective::5": {
+    "id": "ks2_local_history_detective_l6_clue",
+    "label": "Evidence Audit: How do photos, recordings and plaques save local history?"
   }
 };

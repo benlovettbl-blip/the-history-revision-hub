@@ -4775,17 +4775,17 @@ export default {
           "tier": "recall"
         },
         {
-          "question": "How many medieval round shot turned up in the Bosworth survey?",
+          "question": "Where did the 2005–2009 Bosworth survey recover medieval round shot and Richard’s white boar badge?",
           "options": [
-            "Just two small stones near Ambion Hill",
-            "Over five hundred modern brass shells",
-            "Zero iron finds anywhere in Leicestershire",
+            "Ambion Hill’s empty ridge",
+            "Inside Greyfriars car park",
+            "Along the River Thames bank",
             "Fenn Lane marshland"
           ],
           "answer": "Fenn Lane marshland",
-          "explanation": "Those finds proved gunpowder artillery played a real role in 1485.",
+          "explanation": "Foard’s 2005–2009 Bosworth survey pulled medieval round shot and a silver-gilt white boar livery badge from Fenn Lane marshland, two miles from Ambion Hill.",
           "correct": 3,
-          "q": "How many medieval round shot turned up in the Bosworth survey?",
+          "q": "Where did the 2005–2009 Bosworth survey recover medieval round shot and Richard’s white boar badge?",
           "a": "Fenn Lane marshland",
           "stage": 3,
           "tier": "recall"

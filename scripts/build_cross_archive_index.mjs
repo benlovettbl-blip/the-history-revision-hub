@@ -16,7 +16,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
-import { fileURLToPath } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 import sharp from 'sharp';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -26,13 +26,14 @@ const PUBLIC_DIR = path.join(ROOT, 'public');
 const DB_INDEX_PATH = path.join(PUBLIC_DIR, 'data', 'database_index.json');
 const CACHE_PATH = path.join(ROOT, 'scripts', '.cross_archive_embeddings_cache.json');
 const OUT_PATH = path.join(PUBLIC_DIR, 'data', 'cross_archive_index.json');
+const ENRICH_OUT_PATH = path.join(PUBLIC_DIR, 'data', 'semantic_archive_enrichment.json');
 
 const DRY_RUN = process.argv.includes('--dry-run');
 const IF_KEY = process.argv.includes('--if-key');
 const REUSE_CACHE = process.argv.includes('--reuse-cache');
 const EMBED_MODEL = 'gemini-embedding-2';
 const EMBED_DIMS = 768;
-const CONCURRENCY = 6;
+const CONCURRENCY = 8;
 
 function resolveApiKey() {
   if (process.env.GEMINI_API_KEY) return process.env.GEMINI_API_KEY.trim();
@@ -297,6 +298,26 @@ const UNIT_TIMESCALE_META = {
   warfare_british_society: { study_type: 'thematic', start: 1250, end: 2025, span: 775 },
   water_and_sanitation: { study_type: 'thematic', start: 100, end: 2025, span: 1925 },
   weimar_nazi_germany: { study_type: 'depth', start: 1918, end: 1939, span: 21 },
+  // KS2 Primary (12 units — strictly KS2-partitioned in similarity graph)
+  ks2_stone_to_iron_age: { study_type: 'ks2_enquiry', start: -4000, end: 43, span: 4043 },
+  ks2_ancient_egypt: { study_type: 'ks2_enquiry', start: -3100, end: -30, span: 3070 },
+  ks2_ancient_greece: { study_type: 'ks2_enquiry', start: -800, end: -146, span: 654 },
+  ks2_romans: { study_type: 'ks2_enquiry', start: -55, end: 410, span: 465 },
+  ks2_anglo_saxons_vikings: { study_type: 'ks2_enquiry', start: 410, end: 1066, span: 656 },
+  ks2_early_islamic_baghdad: { study_type: 'ks2_enquiry', start: 750, end: 1258, span: 508 },
+  ks2_kingdom_of_benin: { study_type: 'ks2_enquiry', start: 900, end: 1897, span: 997 },
+  ks2_maya_civilisation: { study_type: 'ks2_enquiry', start: -2000, end: 1500, span: 3500 },
+  ks2_crime_and_punishment: { study_type: 'ks2_enquiry', start: 43, end: 2025, span: 1982 },
+  ks2_victorian_britain: { study_type: 'ks2_enquiry', start: 1837, end: 1901, span: 64 },
+  ks2_ww2: { study_type: 'ks2_enquiry', start: 1933, end: 1945, span: 12 },
+  ks2_local_history_detective: { study_type: 'ks2_enquiry', start: 43, end: 2025, span: 1982 },
+  // KS1 Primary (6 units — strictly isolated metadata/KS1-only)
+  ks1_castles_and_monarchs: { study_type: 'ks1_enquiry', start: 1066, end: 1603, span: 537 },
+  ks1_great_fire_of_london: { study_type: 'ks1_enquiry', start: 1660, end: 1675, span: 15 },
+  ks1_local_history_doorstep: { study_type: 'ks1_enquiry', start: 1800, end: 2025, span: 225 },
+  ks1_nurses_who_changed_history: { study_type: 'ks1_enquiry', start: 1850, end: 1915, span: 65 },
+  ks1_pioneers_flight_exploration: { study_type: 'ks1_enquiry', start: 1900, end: 1975, span: 75 },
+  ks1_toys_homes_seaside: { study_type: 'ks1_enquiry', start: 1850, end: 2025, span: 175 },
 };
 
 function cleanUnitArchiveTitle(raw) {
@@ -523,8 +544,10 @@ function assignThemes(source, unitId, lessonTitle) {
 }
 
 function getKeyStage(unitId, unitData) {
+  if (String(unitId).startsWith('ks1_') || unitData.is_ks1) return 'KS1';
+  if (String(unitId).startsWith('ks2_') || unitData.is_ks2) return 'KS2';
   const ks = String(unitData.keyStage || unitData.key_stage || '').toUpperCase();
-  if (ks === 'KS3' || ks === 'GCSE') return ks;
+  if (ks === 'KS1' || ks === 'KS2' || ks === 'KS3' || ks === 'GCSE') return ks;
   const ks3Ids = new Set([
     'pre_1066_britain',
     'medieval_england',
@@ -724,9 +747,9 @@ async function main() {
   }
 
   const dbIdx = JSON.parse(fs.readFileSync(DB_INDEX_PATH, 'utf8'));
-  const unitIds = Object.keys(dbIdx).filter((u) => !u.startsWith('ks2_'));
+  const unitIds = Object.keys(dbIdx);
 
-  console.log(`\n📚 Cross-Archive Indexer — Scanning ${unitIds.length} KS3 & GCSE units (KS2 strictly excluded)...`);
+  console.log(`\n📚 Cross-Archive Indexer — Scanning all ${unitIds.length} units (KS1/KS2 strictly partitioned for safeguarding)...`);
 
   const records = [];
   const unitSummaries = {};
@@ -736,7 +759,6 @@ async function main() {
     const filePath = path.join(DATA_DIR, `${unitId}.json`);
     if (!fs.existsSync(filePath)) continue;
     const unitData = JSON.parse(fs.readFileSync(filePath, 'utf8'));
-    if (unitData.is_ks2 || String(unitData.keyStage || '').toUpperCase() === 'KS2') continue;
 
     const unitTitle = stripHtml(unitData.title || unitData.unit_title || unitId);
     const cleanTitle = cleanUnitArchiveTitle(unitTitle);
@@ -817,6 +839,7 @@ async function main() {
           u: unitId,
           ut: cleanTitle,
           ks: keyStage,
+          ks2_safe: keyStage === 'KS2',
           li: lessonIdx,
           lid: lessonId,
           lt: lessonTitle,
@@ -866,11 +889,177 @@ async function main() {
     };
   }
 
-  console.log(`✅ Collected ${records.length} KS3 & GCSE sources (${records.filter((r) => r._imgFile).length} with archival images).`);
+  console.log(`✅ Collected ${records.length} curriculum sources (${records.filter((r) => r._imgFile).length} with archival images).`);
+
+  // Collect 3 Rich Enrichment Archives: Masterpiece Gallery, Museum V2 (+ Unit Relics), Who's Who Audio
+  const studioSrc = fs.readFileSync(path.join(ROOT, 'src', 'masterpiece_studio.js'), 'utf8');
+  const poolMatch = studioSrc.match(/HOMEPAGE_SPOTLIGHT_POOL_KS2\s*=\s*\[([\s\S]*?)\];/);
+  const ks2GallerySet = new Set(
+    poolMatch ? [...poolMatch[1].matchAll(/['"]([^'"]+)['"]/g)].map((m) => m[1]) : [],
+  );
+  const { MASTERPIECES_DATA } = await import(pathToFileURL(path.join(ROOT, 'src', 'data', 'masterpieces_data.js')).href);
+  const { ALL_UNIT_CURATED } = await import(pathToFileURL(path.join(ROOT, 'src', 'data', 'museum_v2', 'units', 'index.js')).href);
+  const { KS1_MUSEUM_CURATED } = await import(pathToFileURL(path.join(ROOT, 'src', 'data', 'museum_v2', 'units', 'ks1_museum.js')).href);
+  const { THE_SHOAH_CURATED } = await import(pathToFileURL(path.join(ROOT, 'src', 'data', 'museum_v2', 'units', 'the_shoah.js')).href);
+  const { UNIT_RELIC_COLLECTIONS } = await import(pathToFileURL(path.join(ROOT, 'src', 'data', 'unit_relics.js')).href);
+
+  const enrichmentRecords = [];
+  // 1) Masterpiece Gallery
+  for (const m of MASTERPIECES_DATA || []) {
+    const resolvedImg = resolveImageFile(m.image || '');
+    const beatsText = Array.isArray(m.starterQuestions)
+      ? m.starterQuestions.map((sq) => `${sq.phaseName || ''}: ${stripHtml(sq.question || '')}`).join(' | ')
+      : '';
+    const embedText = [
+      `Masterpiece Gallery: ${stripHtml(m.title || m.id)}`,
+      `Artist: ${stripHtml(m.artist || '')} (${stripHtml(m.date || '')})`,
+      m.curatorBadge ? `Category: ${stripHtml(m.curatorBadge)}` : '',
+      m.curatorHook ? `Summary: ${stripHtml(m.curatorHook).slice(0, 500)}` : '',
+      Array.isArray(m.thematicLinks) ? `Themes: ${m.thematicLinks.join(', ')}` : '',
+      beatsText ? `Visual Clues: ${beatsText.slice(0, 500)}` : '',
+    ]
+      .filter(Boolean)
+      .join('\n');
+    const hash = crypto
+      .createHash('sha256')
+      .update(`${EMBED_MODEL}|${EMBED_DIMS}|${embedText}|${resolvedImg ? fs.statSync(resolvedImg).size : 0}`)
+      .digest('hex')
+      .slice(0, 16);
+    enrichmentRecords.push({
+      uid: `gallery::${m.id}`,
+      kind: 'gallery',
+      id: m.id,
+      u: '',
+      t: stripHtml(m.title || m.id),
+      sub: [stripHtml(m.artist || ''), stripHtml(m.date || '')].filter(Boolean).join(' · '),
+      img: m.image || '',
+      ks2_safe: ks2GallerySet.has(m.id),
+      href: `/?view=gallery&piece=${encodeURIComponent(m.id)}`,
+      _embedText: embedText,
+      _imgFile: resolvedImg,
+      _hash: hash,
+    });
+  }
+
+  // 2) Museum V2 + Unit Relics (union deduplicated by exhibit ID)
+  const relicById = new Map();
+  for (const [uId, col] of Object.entries(UNIT_RELIC_COLLECTIONS || {})) {
+    for (const ex of col.exhibits || []) {
+      if (!ex?.id) continue;
+      relicById.set(ex.id, { ...ex, unitId: uId, unitTitle: col.title || uId, keyStage: col.keyStage || '' });
+    }
+  }
+  const mergedMuseum = new Map();
+  for (const [id, ex] of relicById.entries()) mergedMuseum.set(id, ex);
+  for (const [id, cur] of Object.entries(ALL_UNIT_CURATED || {})) {
+    mergedMuseum.set(id, { ...(mergedMuseum.get(id) || {}), ...cur });
+  }
+  for (const [id, cur] of Object.entries(KS1_MUSEUM_CURATED || {})) {
+    mergedMuseum.set(id, { ...(mergedMuseum.get(id) || {}), ...cur });
+  }
+  for (const [id, cur] of Object.entries(THE_SHOAH_CURATED || {})) {
+    mergedMuseum.set(id, { ...(mergedMuseum.get(id) || {}), ...cur });
+  }
+  for (const [id, ex] of mergedMuseum.entries()) {
+    const unitId = ex.unitId || ex.lessons?.[0]?.unitId || '';
+    const ksUpper = String(ex.keyStage || '').toUpperCase();
+    const isSolemn = ex.tone === 'solemn' || unitId === 'the_shoah';
+    const isKs2Safe = !isSolemn && (unitId.startsWith('ks2_') || ksUpper === 'KS2');
+    const title = stripHtml(ex.name || ex.title || id);
+    const imgPath = ex.image || '';
+    const resolvedImg = resolveImageFile(imgPath);
+    const chaptersText = Array.isArray(ex.chapters)
+      ? ex.chapters.map((c) => `${stripHtml(c.heading || '')}: ${stripHtml(c.body || '')}`).join(' | ')
+      : '';
+    const embedText = [
+      `Museum Exhibit: ${title}`,
+      ex.unitTitle ? `Unit: ${stripHtml(ex.unitTitle)} (${ksUpper || 'Museum'})` : '',
+      ex.date ? `Date: ${stripHtml(ex.date)}` : '',
+      ex.hook ? `Hook: ${stripHtml(ex.hook)}` : '',
+      ex.wallLabel ? `Wall Label: ${stripHtml(ex.wallLabel).slice(0, 500)}` : '',
+      chaptersText ? `Details: ${chaptersText.slice(0, 600)}` : '',
+      ex.placard ? `Placard: ${stripHtml(ex.placard).slice(0, 400)}` : '',
+    ]
+      .filter(Boolean)
+      .join('\n');
+    const hash = crypto
+      .createHash('sha256')
+      .update(`${EMBED_MODEL}|${EMBED_DIMS}|${embedText}|${resolvedImg ? fs.statSync(resolvedImg).size : 0}`)
+      .digest('hex')
+      .slice(0, 16);
+    enrichmentRecords.push({
+      uid: `museum::${id}`,
+      kind: 'museum',
+      id,
+      u: unitId,
+      t: title,
+      sub: [stripHtml(ex.date || ex.eraLabel || ''), stripHtml(ex.wing || 'Museum')].filter(Boolean).join(' · '),
+      img: imgPath.startsWith('/') ? imgPath : (imgPath ? `/${imgPath}` : ''),
+      ks2_safe: isKs2Safe,
+      href: unitId
+        ? `/?unit=${encodeURIComponent(unitId)}&view=museum&exhibit=${encodeURIComponent(id)}`
+        : `/?view=museum&exhibit=${encodeURIComponent(id)}`,
+      _embedText: embedText,
+      _imgFile: resolvedImg,
+      _hash: hash,
+    });
+  }
+
+  // 3) Who's Who Audio Dossiers (28 GCSE units = 448 figures; strictly ks2_safe: false)
+  const wwDir = path.join(DATA_DIR, 'whos_who_audio');
+  if (fs.existsSync(wwDir)) {
+    for (const fileName of fs.readdirSync(wwDir).filter((f) => f.endsWith('.json')).sort()) {
+      const wwData = JSON.parse(fs.readFileSync(path.join(wwDir, fileName), 'utf8'));
+      const unitId = wwData.unitId || fileName.replace(/\.json$/, '');
+      const unitTitle = stripHtml(wwData.title || unitId);
+      for (const fig of wwData.figures || []) {
+        const slug = fig.slug || `fig_${fig.num}`;
+        const setNum = Number(fig.num) <= 8 ? '1' : '2';
+        const imgPath = fig.image || '';
+        const resolvedImg = resolveImageFile(imgPath);
+        const embedText = [
+          `Who's Who Audio Dossier: ${stripHtml(fig.name || slug)}`,
+          `Role: ${stripHtml(fig.role || '')} (${stripHtml(fig.dates || '')})`,
+          `Course: ${unitTitle} (${stripHtml(wwData.board || 'GCSE')})`,
+          Array.isArray(fig.facts) ? `Key Facts: ${fig.facts.join(' | ')}` : '',
+          fig.script ? `Biography: ${stripHtml(fig.script).slice(0, 750)}` : '',
+        ]
+          .filter(Boolean)
+          .join('\n');
+        const hash = crypto
+          .createHash('sha256')
+          .update(`${EMBED_MODEL}|${EMBED_DIMS}|${embedText}|${resolvedImg ? fs.statSync(resolvedImg).size : 0}`)
+          .digest('hex')
+          .slice(0, 16);
+        enrichmentRecords.push({
+          uid: `whos_who::${unitId}::${slug}`,
+          kind: 'whos_who',
+          id: slug,
+          u: unitId,
+          t: stripHtml(fig.name || slug),
+          sub: [stripHtml(fig.role || ''), stripHtml(fig.dates || '')].filter(Boolean).join(' · '),
+          img: imgPath,
+          ks2_safe: false,
+          href: `/?unit=${encodeURIComponent(unitId)}&whoswho=${setNum}`,
+          _embedText: embedText,
+          _imgFile: resolvedImg,
+          _hash: hash,
+        });
+      }
+    }
+  }
+
+  const galleryCount = enrichmentRecords.filter((e) => e.kind === 'gallery').length;
+  const museumCount = enrichmentRecords.filter((e) => e.kind === 'museum').length;
+  const wwCount = enrichmentRecords.filter((e) => e.kind === 'whos_who').length;
+  const ks2Count = records.filter((r) => r.ks === 'KS2').length;
+  const ks1Count = records.filter((r) => r.ks === 'KS1').length;
+  console.log(`✅ Enrichment collected: ${galleryCount} Gallery (${ks2GallerySet.size} KS2-safe) | ${museumCount} Museum V2 | ${wwCount} Who's Who`);
+  console.log(`✅ Key Stages: KS1=${ks1Count} | KS2=${ks2Count} | KS3=${records.filter((r) => r.ks === 'KS3').length} | GCSE=${records.filter((r) => r.ks === 'GCSE').length}`);
 
   // Print Missing-Voices preview for key units
   console.log('\n📊 Missing-Voices Snapshot:');
-  for (const u of ['edexcel_medicine', 'weimar_nazi_germany', 'eee', 'cme_new', 'first_british_empire', 'the_shoah']) {
+  for (const u of ['edexcel_medicine', 'weimar_nazi_germany', 'eee', 'cme_new', 'first_british_empire', 'the_shoah', 'ks2_ancient_egypt']) {
     if (unitSummaries[u]) {
       const s = unitSummaries[u];
       console.log(`  - ${u} (${s.total} sources): Authority ${s.auth_pct}% | From Below ${s.below_pct}% | ${JSON.stringify(s.counts)}`);
@@ -892,21 +1081,22 @@ async function main() {
     }
   }
 
+  const allEmbedTargets = [...records, ...enrichmentRecords];
   const todo = REUSE_CACHE
     ? []
-    : records.filter((r) => !cache[r.uid] || cache[r.uid].hash !== r._hash);
+    : allEmbedTargets.filter((r) => !cache[r.uid] || cache[r.uid].hash !== r._hash);
 
   if (REUSE_CACHE) {
-    const cachedCount = records.filter((r) => cache[r.uid]?.vec).length;
-    console.log(`\n✅ [--reuse-cache] Rebuilding enriched metadata & matches from ${cachedCount}/${records.length} cached embeddings ($0.00).`);
+    const cachedCount = allEmbedTargets.filter((r) => cache[r.uid]?.vec).length;
+    console.log(`\n✅ [--reuse-cache] Rebuilding enriched metadata & matches from ${cachedCount}/${allEmbedTargets.length} cached embeddings ($0.00).`);
   } else if (todo.length > 0 && !apiKey && IF_KEY) {
     console.log(
-      `\nℹ️  GEMINI_API_KEY unavailable — rebuilding Cross-Archive metadata & Missing-Voices stats from ${records.length - todo.length} cached embeddings ($0.00).`,
+      `\nℹ️  GEMINI_API_KEY unavailable — rebuilding Cross-Archive metadata & Missing-Voices stats from ${allEmbedTargets.length - todo.length} cached embeddings ($0.00).`,
     );
   } else if (todo.length === 0) {
-    console.log(`\n✅ All ${records.length} sources cached — skipping Gemini API calls ($0.00).`);
+    console.log(`\n✅ All ${allEmbedTargets.length} items cached — skipping Gemini API calls ($0.00).`);
   } else {
-    console.log(`\n🚀 Embedding ${todo.length} new/changed sources via ${EMBED_MODEL} (${records.length - todo.length} cached)...`);
+    console.log(`\n🚀 Embedding ${todo.length} new/changed items via ${EMBED_MODEL} (${allEmbedTargets.length - todo.length} cached)...`);
 
     let completed = 0;
     let imgEmbedded = 0;
@@ -952,15 +1142,26 @@ async function main() {
     fs.writeFileSync(CACHE_PATH, JSON.stringify(cache));
   }
 
-  // Compute exact cosine similarity matches across all KS3 & GCSE sources
-  console.log('\n🔗 Computing Cross-Archive & Change-Over-Time similarity matches...');
+  // Compute exact cosine similarity matches with STRICT Key-Stage Partitioning:
+  //   - KS2 sources match ONLY KS2 sources (`ks2_safe === true`) & KS2-safe enrichment
+  //   - KS1 sources match ONLY KS1 sources (zero enrichment bleed)
+  //   - KS3 / GCSE sources match ONLY KS3 / GCSE sources & all enrichment
+  console.log('\n🔗 Computing Partitioned Cross-Archive & Related Media similarity matches...');
   const vecs = records.map((r) => cache[r.uid]?.vec || null);
+  const enrichVecs = enrichmentRecords.map((e) => cache[e.uid]?.vec || null);
+
+  function samePartition(a, b) {
+    if (a.ks === 'KS2' || b.ks === 'KS2') return a.ks === 'KS2' && b.ks === 'KS2';
+    if (a.ks === 'KS1' || b.ks === 'KS1') return a.ks === 'KS1' && b.ks === 'KS1';
+    return true;
+  }
 
   for (let i = 0; i < records.length; i++) {
     const vi = vecs[i];
     if (!vi) {
       records[i].xm = [];
       records[i].sm = [];
+      records[i].rm = [];
       continue;
     }
 
@@ -970,6 +1171,7 @@ async function main() {
 
     for (let j = 0; j < records.length; j++) {
       if (i === j) continue;
+      if (!samePartition(records[i], records[j])) continue;
       const vj = vecs[j];
       if (!vj) continue;
       const score = dot(vi, vj);
@@ -978,8 +1180,6 @@ async function main() {
           sameUnitCandidates.push([j, score]);
         }
       } else if (records[j]._family === records[i]._family) {
-        // Sister-period unit (e.g. Edexcel vs AQA Elizabethan): enrich Tab 2 (Change Over Time / Within This Era)
-        // with non-duplicate complementary sources, while keeping Tab 1 strictly cross-era
         if (!isLikelySameArtifact(records[i], records[j])) {
           sisterUnitCandidates.push([j, score]);
         }
@@ -1006,7 +1206,7 @@ async function main() {
       chosenCross.push([target.uid, Number(sc.toFixed(3))]);
     }
 
-    // Tab 2 (Within This Era / Change Over Time): up to 3 from home unit + up to 2 complementary sister-unit sources
+    // Tab 2 (Within This Era / Change Over Time)
     const chosenSame = [];
     const usedLessonKeys = new Set();
     for (const [j, sc] of sameUnitCandidates) {
@@ -1038,9 +1238,70 @@ async function main() {
       }
     }
 
+    // Related Enrichment Media (top 3 Gallery / Museum / Who's Who obeying KS2 safeguarding)
+    const rm = [];
+    if (records[i].ks !== 'KS1') {
+      const eCandidates = [];
+      for (let eIdx = 0; eIdx < enrichmentRecords.length; eIdx++) {
+        const item = enrichmentRecords[eIdx];
+        if (records[i].ks === 'KS2' && !item.ks2_safe) continue;
+        const ev = enrichVecs[eIdx];
+        if (!ev) continue;
+        eCandidates.push([eIdx, dot(vi, ev)]);
+      }
+      eCandidates.sort((a, b) => b[1] - a[1]);
+      const kindCap = {};
+      for (const [eIdx, sc] of eCandidates) {
+        if (rm.length >= 3) break;
+        const item = enrichmentRecords[eIdx];
+        if ((kindCap[item.kind] || 0) >= 2) continue;
+        kindCap[item.kind] = (kindCap[item.kind] || 0) + 1;
+        rm.push([item.uid, Number(sc.toFixed(3))]);
+      }
+    }
+
     records[i].xm = chosenCross;
     records[i].sm = chosenSame;
+    records[i].rm = rm;
   }
+
+  // Compute reverse semantic links on enrichment records (obeying ks2_safe!)
+  const cleanEnrichment = enrichmentRecords.map((item, i) => {
+    const vi = enrichVecs[i];
+    const related_sources = [];
+    const related_media = [];
+    if (vi) {
+      const sCand = [];
+      for (let j = 0; j < records.length; j++) {
+        const r = records[j];
+        if (r.ks === 'KS1') continue;
+        if (item.ks2_safe && !r.ks2_safe) continue;
+        const vj = vecs[j];
+        if (!vj) continue;
+        sCand.push([j, dot(vi, vj)]);
+      }
+      sCand.sort((a, b) => b[1] - a[1]);
+      for (const [j, sc] of sCand.slice(0, 4)) {
+        related_sources.push([records[j].uid, Number(sc.toFixed(3))]);
+      }
+
+      const mCand = [];
+      for (let j = 0; j < enrichmentRecords.length; j++) {
+        if (i === j) continue;
+        const other = enrichmentRecords[j];
+        if (item.ks2_safe && !other.ks2_safe) continue;
+        const vj = enrichVecs[j];
+        if (!vj) continue;
+        mCand.push([j, dot(vi, vj)]);
+      }
+      mCand.sort((a, b) => b[1] - a[1]);
+      for (const [j, sc] of mCand.slice(0, 4)) {
+        related_media.push([enrichmentRecords[j].uid, Number(sc.toFixed(3))]);
+      }
+    }
+    const { _embedText, _imgFile, _hash, ...pub } = item;
+    return { ...pub, related_sources, related_media };
+  });
 
   // Strip internal fields before writing public static file
   const cleanSources = records.map(({ _embedText, _imgFile, _hash, _family, ...pub }) => pub);
@@ -1052,7 +1313,15 @@ async function main() {
       dimensions: EMBED_DIMS,
       total_units: Object.keys(unitSummaries).length,
       total_sources: cleanSources.length,
-      ks2_excluded: true,
+      ks2_sources: ks2Count,
+      ks1_sources: ks1Count,
+      ks2_excluded: false,
+      ks2_partitioned: true,
+      enrichment_counts: {
+        gallery: galleryCount,
+        museum: museumCount,
+        whos_who: wwCount,
+      },
     },
     voice_taxonomy: VOICE_TAXONOMY,
     units: unitSummaries,
@@ -1060,9 +1329,25 @@ async function main() {
     sources: cleanSources,
   };
 
+  const enrichOutput = {
+    meta: {
+      generated_at: output.meta.generated_at,
+      model: EMBED_MODEL,
+      dimensions: EMBED_DIMS,
+      total_items: cleanEnrichment.length,
+      gallery: galleryCount,
+      museum: museumCount,
+      whos_who: wwCount,
+    },
+    items: cleanEnrichment,
+  };
+
   fs.writeFileSync(OUT_PATH, JSON.stringify(output));
+  fs.writeFileSync(ENRICH_OUT_PATH, JSON.stringify(enrichOutput));
   const kb = (fs.statSync(OUT_PATH).size / 1024).toFixed(1);
-  console.log(`\n🎉 Saved ${OUT_PATH} (${kb} KB) — ${cleanSources.length} sources across ${Object.keys(unitSummaries).length} KS3 & GCSE units!`);
+  const ekb = (fs.statSync(ENRICH_OUT_PATH).size / 1024).toFixed(1);
+  console.log(`\n🎉 Saved ${OUT_PATH} (${kb} KB) — ${cleanSources.length} sources across ${Object.keys(unitSummaries).length} units!`);
+  console.log(`🎉 Saved ${ENRICH_OUT_PATH} (${ekb} KB) — ${cleanEnrichment.length} enrichment items!`);
 
   // Print sample real matches for verification
   const byUid = new Map(cleanSources.map((s) => [s.uid, s]));

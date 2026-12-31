@@ -2530,14 +2530,15 @@ export default {
           "question": "To what relentless force were factory operatives forced to subordinate their bodies from sunrise to sunset?",
           "q": "To what relentless force were factory operatives forced to subordinate their bodies from sunrise to sunset?",
           "options": [
-            "Seasonal harvest daylight",
+            "Seasonal daylight during harvest time",
             "Steam engines from dawn until dark",
-            "Tidal river currents",
-            "Guild master bells"
+            "Tidal currents along northern rivers",
+            "Parish bells rung by craft guild masters"
           ],
           "answer": "Steam engines from dawn until dark",
           "a": "Steam engines from dawn until dark",
-          "explanation": "Inside steam mills, operatives had to match the tireless, unbroken speed of steam-driven machinery."
+          "explanation": "Inside steam mills, operatives had to match the tireless, unbroken speed of steam-driven machinery.",
+          "correct": 1
         },
         {
           "stage": 2,
@@ -2680,14 +2681,15 @@ export default {
           "question": "Which former child operative testified in 1832 about working sixteen-hour days in Yorkshire mills from age eight?",
           "q": "Which former child operative testified in 1832 about working sixteen-hour days in Yorkshire mills from age eight?",
           "options": [
-            "Henry Cook",
-            "James Watt",
-            "James Ruse",
+            "Richard Arkwright",
+            "George Stephenson",
+            "Samuel Crompton",
             "Matthew Crabtree"
           ],
           "answer": "Matthew Crabtree",
           "a": "Matthew Crabtree",
-          "explanation": "Matthew Crabtree testified before the 1832 committee about exhausting sixteen-hour shifts starting at eight years old."
+          "explanation": "Matthew Crabtree testified before the 1832 committee about exhausting sixteen-hour shifts starting at eight years old.",
+          "correct": 3
         },
         {
           "stage": 4,
@@ -4087,14 +4089,15 @@ export default {
           "question": "What single overflowing toilet facility did dozens of slum families share in crowded courtyards?",
           "q": "What single overflowing toilet facility did dozens of slum families share in crowded courtyards?",
           "options": [
-            "Flush porcelain bathroom",
-            "Intercepting brick sewer",
-            "Chlorinated washhouse",
-            "A single wooden privy over an unlined earth pit"
+            "A tiled indoor flushing water closet",
+            "A buried brick intercepting sewer drain",
+            "A piped municipal bath and washhouse",
+            "A wooden privy over an unlined earth pit"
           ],
-          "answer": "A single wooden privy over an unlined earth pit",
-          "a": "A single wooden privy over an unlined earth pit",
-          "explanation": "Dozens of families shared a single overflowing outdoor earth closet, spilling waste across communal courts."
+          "answer": "A wooden privy over an unlined earth pit",
+          "a": "A wooden privy over an unlined earth pit",
+          "explanation": "Dozens of families shared a single overflowing outdoor earth closet, spilling waste across communal courts.",
+          "correct": 3
         },
         {
           "stage": 2,
@@ -4115,14 +4118,15 @@ export default {
           "question": "How did festering slum waste contaminate residents’ daily drinking and cooking water?",
           "q": "How did festering slum waste contaminate residents’ daily drinking and cooking water?",
           "options": [
-            "Flowing through lead aqueducts",
-            "Rain washed filth through loose soil into shallow wells",
-            "Boiling inside steam condensers",
-            "Freezing in canal locks"
+            "Seeping through overhead stone Roman aqueducts",
+            "Rain washed filth through soil into shallow wells",
+            "Boiling up inside factory steam engine condensers",
+            "Freezing solid inside nearby barge canal locks"
           ],
-          "answer": "Rain washed filth through loose soil into shallow wells",
-          "a": "Rain washed filth through loose soil into shallow wells",
-          "explanation": "Heavy rain washed nightsoil deep into the soil, contaminating groundwater wells used for drinking water."
+          "answer": "Rain washed filth through soil into shallow wells",
+          "a": "Rain washed filth through soil into shallow wells",
+          "explanation": "Heavy rain washed nightsoil deep into the soil, contaminating groundwater wells used for drinking water.",
+          "correct": 1
         },
         {
           "stage": 2,
@@ -5628,13 +5632,14 @@ export default {
           "q": "Under what mythical leader’s name did northern textile craftsmen smash mechanised frames between 1811 and 1816?",
           "options": [
             "Captain Swing",
-            "Anansi",
+            "Orator Henry Hunt",
             "General Ned Ludd",
-            "Lord Ashley"
+            "Lord Shaftesbury"
           ],
           "answer": "General Ned Ludd",
           "a": "General Ned Ludd",
-          "explanation": "Skilled weavers facing wage collapse organised nocturnal machine-breaking raids under the name General Ned Ludd."
+          "explanation": "Skilled weavers facing wage collapse organised nocturnal machine-breaking raids under the name General Ned Ludd.",
+          "correct": 2
         },
         {
           "stage": 1,
@@ -5656,13 +5661,14 @@ export default {
           "q": "Which 1812 parliamentary law made smashing textile machinery a capital offence punishable by hanging?",
           "options": [
             "Frame-Breaking Act",
-            "Six Acts",
-            "Ballot Act",
-            "Factory Act"
+            "Great Reform Act",
+            "Secret Ballot Act",
+            "Public Health Act"
           ],
           "answer": "Frame-Breaking Act",
           "a": "Frame-Breaking Act",
-          "explanation": "Terrified of uprising, Parliament passed the 1812 Frame-Breaking Act making machine breaking punishable by death."
+          "explanation": "Terrified of uprising, Parliament passed the 1812 Frame-Breaking Act making machine breaking punishable by death.",
+          "correct": 0
         },
         {
           "stage": 1,
@@ -7456,14 +7462,15 @@ export default {
           "question": "How many core democratic reforms did the Chartists demand in the 1838 People’s Charter?",
           "q": "How many core democratic reforms did the Chartists demand in the 1838 People’s Charter?",
           "options": [
-            "Six Points including votes for all adult men and secret ballots",
-            "Two narrow property demands",
-            "Ten republican welfare measures",
-            "Fourteen parish tax demands"
+            "Six Points including male suffrage and secret ballots",
+            "Two narrow demands for lower landowner property taxes",
+            "Ten radical measures to abolish the British monarchy",
+            "Fourteen local demands for parish workhouse payments"
           ],
-          "answer": "Six Points including votes for all adult men and secret ballots",
-          "a": "Six Points including votes for all adult men and secret ballots",
-          "explanation": "Chartists rallied millions behind six democratic points including universal male suffrage and a secret ballot."
+          "answer": "Six Points including male suffrage and secret ballots",
+          "a": "Six Points including male suffrage and secret ballots",
+          "explanation": "Chartists rallied millions behind six democratic points including universal male suffrage and a secret ballot.",
+          "correct": 0
         },
         {
           "stage": 4,

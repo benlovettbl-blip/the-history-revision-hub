@@ -3354,14 +3354,15 @@
           "question": "What best explains why President Eisenhower sent the 101st Airborne Division to Little Rock in 1957?",
           "q": "What best explains why President Eisenhower sent the 101st Airborne Division to Little Rock in 1957?",
           "options": [
-            "To implement martial law and shut down the state legislature",
-            "To arrest Governor Orval Faubus for treason",
-            "To support Governor Faubus in maintaining segregation",
-            "To assert federal authority and enforce the Supreme Court desegregation order against state-level resistance."
+            "To impose martial law and permanently suspend the Arkansas state legislature",
+            "To arrest Governor Orval Faubus and charge him with treason against the Union",
+            "To assist Governor Faubus and the National Guard in maintaining segregation",
+            "To assert federal authority and enforce the Supreme Court desegregation order"
           ],
-          "answer": "To assert federal authority and enforce the Supreme Court desegregation order against state-level resistance.",
-          "a": "To assert federal authority and enforce the Supreme Court desegregation order against state-level resistance.",
-          "explanation": "Eisenhower was forced to act when Governor Orval Faubus used the National Guard to block desegregation, creating a constitutional crisis between state and federal authority."
+          "answer": "To assert federal authority and enforce the Supreme Court desegregation order",
+          "a": "To assert federal authority and enforce the Supreme Court desegregation order",
+          "explanation": "Eisenhower was forced to act when Governor Orval Faubus used the National Guard to block desegregation, creating a constitutional crisis between state and federal authority.",
+          "correct": 3
         },
         {
           "stage": 2,
@@ -5107,14 +5108,15 @@
           "question": "Which young minister was chosen to lead the Montgomery Improvement Association (MIA) during the boycott?",
           "q": "Which young minister was chosen to lead the Montgomery Improvement Association (MIA) during the boycott?",
           "options": [
-            "Roy Wilkins",
+            "A. Philip Randolph",
             "Fred Shuttlesworth",
-            "Ralph Abernathy",
+            "Ralph David Abernathy",
             "Martin Luther King Jr."
           ],
           "answer": "Martin Luther King Jr.",
           "a": "Martin Luther King Jr.",
-          "explanation": "The bus boycott brought Martin Luther King Jr. to national prominence as a primary leader of the civil rights movement."
+          "explanation": "The bus boycott brought Martin Luther King Jr. to national prominence as a primary leader of the civil rights movement.",
+          "correct": 3
         },
         {
           "stage": 2,
@@ -5196,14 +5198,15 @@
           "question": "What was the primary reason for the success of the Montgomery Bus Boycott?",
           "q": "What was the primary reason for the success of the Montgomery Bus Boycott?",
           "options": [
-            "The immediate support of the Montgomery city council and mayor",
-            "The high level of community organisation and the economic pressure of sustained Black boycotts.",
-            "The lack of white backlash or opposition in the city",
-            "The federal deployment of troops to protect Black bus riders"
+            "The immediate political support of the Montgomery city council and local mayor",
+            "Strong community organisation and the sustained economic pressure of the boycott",
+            "The complete absence of white opposition or violent backlash across the city",
+            "The federal deployment of armed troops to escort Black passengers onto buses"
           ],
-          "answer": "The high level of community organisation and the economic pressure of sustained Black boycotts.",
-          "a": "The high level of community organisation and the economic pressure of sustained Black boycotts.",
-          "explanation": "The boycott succeeded because the Black community coordinated alternative transport (carpools) and stood united for 381 days, causing massive financial losses to the bus company."
+          "answer": "Strong community organisation and the sustained economic pressure of the boycott",
+          "a": "Strong community organisation and the sustained economic pressure of the boycott",
+          "explanation": "The boycott succeeded because the Black community coordinated alternative transport (carpools) and stood united for 381 days, causing massive financial losses to the bus company.",
+          "correct": 1
         },
         {
           "stage": 3,
@@ -9941,28 +9944,30 @@
           "question": "Which major department store lunch counter in Greensboro, North Carolina, was targeted by four Black college students on 1 February 1960?",
           "q": "Which major department store lunch counter in Greensboro, North Carolina, was targeted by four Black college students on 1 February 1960?",
           "options": [
-            "Macy's.",
-            "Sears Roebuck.",
-            "Walgreens.",
-            "F.W. Woolworth's."
+            "Montgomery Ward",
+            "Sears, Roebuck",
+            "Marshall Field's",
+            "F.W. Woolworth's"
           ],
-          "answer": "F.W. Woolworth's.",
-          "a": "F.W. Woolworth's.",
-          "explanation": "On 1 February 1960, four Black freshmen from North Carolina A&T College (Ezell Blair Jr., David Richmond, Franklin McCain, and Joseph McNeil) sat down at the whites-only lunch counter inside the F.W. Woolworth store in Greensboro, sparking a nationwide sit-in movement."
+          "answer": "F.W. Woolworth's",
+          "a": "F.W. Woolworth's",
+          "explanation": "On 1 February 1960, four Black freshmen from North Carolina A&T College (Ezell Blair Jr., David Richmond, Franklin McCain, and Joseph McNeil) sat down at the whites-only lunch counter inside the F.W. Woolworth store in Greensboro, sparking a nationwide sit-in movement.",
+          "correct": 3
         },
         {
           "stage": 1,
           "question": "Which college did the four Black freshmen known as the 'Greensboro Four' attend when they began the February 1960 sit-ins?",
           "q": "Which college did the four Black freshmen known as the 'Greensboro Four' attend when they began the February 1960 sit-ins?",
           "options": [
-            "Howard University",
-            "Morehouse College",
+            "South Carolina State College",
+            "West Virginia State College",
             "North Carolina A&T College",
-            "Tuskegee Institute"
+            "Prairie View A&M College"
           ],
           "answer": "North Carolina A&T College",
           "a": "North Carolina A&T College",
-          "explanation": "Four freshmen from North Carolina A&T College launched the Woolworth lunch counter sit-in that spread to over one hundred Southern cities."
+          "explanation": "Four freshmen from North Carolina A&T College launched the Woolworth lunch counter sit-in that spread to over one hundred Southern cities.",
+          "correct": 2
         },
         {
           "stage": 2,
@@ -10077,14 +10082,15 @@
           "question": "Which Deep South city was the intended final destination of the May 1961 Freedom Rides departing from Washington, D.C.?",
           "q": "Which Deep South city was the intended final destination of the May 1961 Freedom Rides departing from Washington, D.C.?",
           "options": [
-            "Miami",
-            "Dallas",
+            "Jacksonville",
+            "Baton Rouge",
             "New Orleans",
             "Charleston"
           ],
           "answer": "New Orleans",
           "a": "New Orleans",
-          "explanation": "Thirteen Black and white Freedom Riders set out from Washington, D.C. intending to travel through the Deep South to arrive in New Orleans."
+          "explanation": "Thirteen Black and white Freedom Riders set out from Washington, D.C. intending to travel through the Deep South to arrive in New Orleans.",
+          "correct": 2
         },
         {
           "stage": 4,
@@ -10161,14 +10167,15 @@
           "question": "What was the primary consequence of the Freedom Rides in 1961 on federal policy?",
           "q": "What was the primary consequence of the Freedom Rides in 1961 on federal policy?",
           "options": [
-            "It forced the federal government to actively enforce desegregation rulings on interstate buses and terminals.",
-            "It prompted President Kennedy to veto the Civil Rights Bill",
-            "It led to the immediate repeal of the Jim Crow laws by Southern state legislatures",
-            "It caused SNCC to dissolve and join the Black Muslims"
+            "It forced the federal government to enforce desegregation on interstate buses and terminals",
+            "It prompted President Kennedy to veto federal legislation protecting Black voting rights",
+            "It led Southern state legislatures to repeal Jim Crow segregation laws voluntarily",
+            "It caused SNCC activists to abandon non-violent protest and merge with the Nation of Islam"
           ],
-          "answer": "It forced the federal government to actively enforce desegregation rulings on interstate buses and terminals.",
-          "a": "It forced the federal government to actively enforce desegregation rulings on interstate buses and terminals.",
-          "explanation": "Faced with mob violence against riders, Attorney General Robert Kennedy ordered the Interstate Commerce Commission to enforce federal integration rulings."
+          "answer": "It forced the federal government to enforce desegregation on interstate buses and terminals",
+          "a": "It forced the federal government to enforce desegregation on interstate buses and terminals",
+          "explanation": "Faced with mob violence against riders, Attorney General Robert Kennedy ordered the Interstate Commerce Commission to enforce federal integration rulings.",
+          "correct": 0
         },
         {
           "stage": 5,
@@ -11708,28 +11715,30 @@
           "question": "Who was the segregationist Police Commissioner of Birmingham who ordered the brutal response to protesters?",
           "q": "Who was the segregationist Police Commissioner of Birmingham who ordered the brutal response to protesters?",
           "options": [
-            "Laurie Pritchett",
-            "W. A. Gayle",
-            "Jim Clark",
+            "George Corley Wallace",
+            "William A. Gayle",
+            "James G. Clark Jr.",
             "Eugene 'Bull' Connor"
           ],
           "answer": "Eugene 'Bull' Connor",
           "a": "Eugene 'Bull' Connor",
-          "explanation": "Connor's use of attack dogs and high-pressure fire hoses on television screens shocked the American public. His brutal response on television screens alienated moderate whites and generated massive public sympathy for the movement."
+          "explanation": "Connor's use of attack dogs and high-pressure fire hoses on television screens shocked the American public. His brutal response on television screens alienated moderate whites and generated massive public sympathy for the movement.",
+          "correct": 3
         },
         {
           "stage": 3,
           "question": "What was the most significant consequence of the Civil Rights Act of 1964?",
           "q": "What was the most significant consequence of the Civil Rights Act of 1964?",
           "options": [
-            "It ended de facto segregation in Northern housing markets",
-            "It instantly secured voting rights for all Black Americans in the South",
-            "It outlawed segregation in public accommodations and gave the federal government power to desegregate schools.",
-            "It was vetoed by President Johnson, causing mass riots"
+            "It ended de facto racial segregation across Northern housing markets and suburban neighbourhoods",
+            "It immediately abolished literacy tests and secured voting rights for all Black Southerners",
+            "It outlawed segregation in public places and gave federal authorities power to desegregate schools",
+            "It was vetoed by President Johnson, provoking widespread urban riots across major Northern cities"
           ],
-          "answer": "It outlawed segregation in public accommodations and gave the federal government power to desegregate schools.",
-          "a": "It outlawed segregation in public accommodations and gave the federal government power to desegregate schools.",
-          "explanation": "The 1964 Act was a landmark law that officially ended the legal basis of Jim Crow segregation in businesses and public spaces."
+          "answer": "It outlawed segregation in public places and gave federal authorities power to desegregate schools",
+          "a": "It outlawed segregation in public places and gave federal authorities power to desegregate schools",
+          "explanation": "The 1964 Act was a landmark law that officially ended the legal basis of Jim Crow segregation in businesses and public spaces.",
+          "correct": 2
         },
         {
           "stage": 1,
@@ -11968,7 +11977,7 @@
           ],
           "answer": "Abolishing literacy tests lifted Southern registration past sixty percent yet left ghettos poor",
           "a": "Abolishing literacy tests lifted Southern registration past sixty percent yet left ghettos poor",
-          "explanation": "Outrage over Bloody Sunday secured the 1965 Voting Rights Act, yet urban unrest days later showed ballots alone did not fix northern poverty."
+          "explanation": "Televised violence in Selma spurred the 1965 Voting Rights Act, abolishing literacy tests to boost Southern registration while leaving northern ghettos poor."
         },
         {
           "stage": 5,
@@ -15422,13 +15431,14 @@
           "q": "Which federal law passed in April 1968 banned racial discrimination in the sale or rental of housing?",
           "options": [
             "Voting Rights Act of 1965",
-            "Civil Rights Act of 1968 (Fair Housing Act)",
+            "Civil Rights Act of 1968",
             "Civil Rights Act of 1964",
             "Equal Opportunity Act of 1964"
           ],
-          "answer": "Civil Rights Act of 1968 (Fair Housing Act)",
-          "a": "Civil Rights Act of 1968 (Fair Housing Act)",
-          "explanation": "The act was passed quickly during the national mourning period following MLK's assassination. This act outlawed housing discrimination, representing the final major legislative victory of the civil rights era."
+          "answer": "Civil Rights Act of 1968",
+          "a": "Civil Rights Act of 1968",
+          "explanation": "The act was passed quickly during the national mourning period following MLK's assassination. This act outlawed housing discrimination, representing the final major legislative victory of the civil rights era.",
+          "correct": 1
         },
         {
           "stage": 1,
@@ -15492,13 +15502,14 @@
           "q": "In which all-white Chicago neighborhood was Martin Luther King Jr. struck in the head by a thrown rock during a 1966 housing march?",
           "options": [
             "Marquette Park",
-            "Harlem",
-            "Watts",
-            "Compton"
+            "Lincoln Park",
+            "Garfield Park",
+            "West Pullman"
           ],
           "answer": "Marquette Park",
           "a": "Marquette Park",
-          "explanation": "Thousands of hostile white residents in Marquette Park hurled bricks, bottles, and firecrackers at peaceful open-housing marchers, hitting King in the head."
+          "explanation": "Thousands of hostile white residents in Marquette Park hurled bricks, bottles, and firecrackers at peaceful open-housing marchers, hitting King in the head.",
+          "correct": 0
         },
         {
           "stage": 2,
@@ -19932,13 +19943,14 @@
           "q": "What famous metaphor describes the open-ended war powers that Congress handed President Johnson in the Gulf of Tonkin Resolution?",
           "options": [
             "An Iron Curtain",
-            "A legislative blank cheque",
+            "A blank cheque",
             "A Domino Theory",
             "A Credibility Gap"
           ],
-          "answer": "A legislative blank cheque",
-          "a": "A legislative blank cheque",
-          "explanation": "Lawmakers handed Johnson a legislative 'blank cheque' to take all necessary military measures without passing a formal declaration of war."
+          "answer": "A blank cheque",
+          "a": "A blank cheque",
+          "explanation": "Lawmakers handed Johnson a legislative 'blank cheque' to take all necessary military measures without passing a formal declaration of war.",
+          "correct": 1
         },
         {
           "stage": 4,
@@ -26745,14 +26757,15 @@
           "question": "What was the scale of the nationwide student strike triggered by the Kent State shootings in May 1970?",
           "q": "What was the scale of the nationwide student strike triggered by the Kent State shootings in May 1970?",
           "options": [
-            "Over 2 million students strike across 400 campuses",
-            "500,000 students strike",
-            "5 million students strike",
-            "100,000 students strike"
+            "Over 2 million students struck across 400 campuses",
+            "Around 500,000 students struck across 100 campuses",
+            "Over 5 million students struck across 900 campuses",
+            "Around 100,000 students struck across 50 campuses"
           ],
-          "answer": "Over 2 million students strike across 400 campuses",
-          "a": "Over 2 million students strike across 400 campuses",
-          "explanation": "The shootings galvanised the student anti-war movement, leading to a massive strike of over two million students and closing hundreds of colleges."
+          "answer": "Over 2 million students struck across 400 campuses",
+          "a": "Over 2 million students struck across 400 campuses",
+          "explanation": "The shootings galvanised the student anti-war movement, leading to a massive strike of over two million students and closing hundreds of colleges.",
+          "correct": 0
         },
         {
           "stage": 4,
@@ -26835,13 +26848,14 @@
           "q": "Which landmark 1971 Supreme Court ruling rejected Nixon's attempt to block publication of the Pentagon Papers?",
           "options": [
             "Brown v. Board of Education",
-            "Cooper v. Aaron",
+            "Swann v. Charlotte-Mecklenburg",
             "New York Times Co. v. United States",
-            "Boynton v. Virginia"
+            "Heart of Atlanta Motel v. United States"
           ],
           "answer": "New York Times Co. v. United States",
           "a": "New York Times Co. v. United States",
-          "explanation": "In New York Times Co. v. United States, the Supreme Court upheld press freedom against White House prior restraint, exposing systematic government lies."
+          "explanation": "In New York Times Co. v. United States, the Supreme Court upheld press freedom against White House prior restraint, exposing systematic government lies.",
+          "correct": 2
         }
       ],
       "exam_practice": {
@@ -30698,12 +30712,13 @@
           "options": [
             "Operation Linebacker I",
             "Operation Menu",
-            "Operation Linebacker II (Christmas Bombings)",
+            "Operation Linebacker II",
             "Operation Rolling Thunder"
           ],
-          "answer": "Operation Linebacker II (Christmas Bombings)",
-          "a": "Operation Linebacker II (Christmas Bombings)",
-          "explanation": "Nixon launched intense B-52 raids against Hanoi and Haiphong in December 1972 to force North Vietnam back to the negotiating table. These heavy B-52 raids forced North Vietnam to return to the negotiations and finalise the peace accords."
+          "answer": "Operation Linebacker II",
+          "a": "Operation Linebacker II",
+          "explanation": "Nixon launched intense B-52 raids against Hanoi and Haiphong in December 1972 to force North Vietnam back to the negotiating table. These heavy B-52 raids forced North Vietnam to return to the negotiations and finalise the peace accords.",
+          "correct": 2
         },
         {
           "stage": 1,
@@ -30813,14 +30828,15 @@
           "question": "Why did the January 1973 Paris Peace Accords fail to secure lasting peace for South Vietnam?",
           "q": "Why did the January 1973 Paris Peace Accords fail to secure lasting peace for South Vietnam?",
           "options": [
-            "They left North Vietnamese communist forces embedded inside South Vietnam after US troops departed",
-            "North Vietnam refused to release any American prisoners of war",
-            "The United States kept 150,000 combat troops stationed in Saigon",
-            "The Soviet Union immediately deployed ground divisions to Hanoi"
+            "They allowed North Vietnamese forces to remain inside South Vietnam after US withdrawal",
+            "North Vietnam refused to release any American prisoners of war after the ceasefire began",
+            "The United States kept 150,000 combat troops stationed permanently around Saigon",
+            "The Soviet Union immediately deployed regular ground divisions to reinforce Hanoi"
           ],
-          "answer": "They left North Vietnamese communist forces embedded inside South Vietnam after US troops departed",
-          "a": "They left North Vietnamese communist forces embedded inside South Vietnam after US troops departed",
-          "explanation": "Although the accords ended direct US military involvement and secured the return of 591 POWs, leaving communist forces embedded across South Vietnam guaranteed that fighting would resume."
+          "answer": "They allowed North Vietnamese forces to remain inside South Vietnam after US withdrawal",
+          "a": "They allowed North Vietnamese forces to remain inside South Vietnam after US withdrawal",
+          "explanation": "Although the accords ended direct US military involvement and secured the return of 591 POWs, leaving communist forces embedded across South Vietnam guaranteed that fighting would resume.",
+          "correct": 0
         },
         {
           "stage": 3,

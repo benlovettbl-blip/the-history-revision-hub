@@ -10470,7 +10470,7 @@ export default {
           ],
           "answer": "Creeping barrages, light machine guns, and Mark I tanks",
           "a": "Creeping barrages, light machine guns, and Mark I tanks",
-          "explanation": "Combined tactics steadily improved between July and November 1916."
+          "explanation": "During the 1916 Somme campaign, British armies adopted creeping barrages, light machine guns, and Mark I tanks as combined tactics steadily improved."
         },
         {
           "id": "aqa_conflict_ww1_l7_q12",
@@ -18210,7 +18210,7 @@ export default {
           ],
           "answer": "Failed offensives cost 800,000 troops while blockade starvation and US reinforcements ended resistance",
           "a": "Failed offensives cost 800,000 troops while blockade starvation and US reinforcements ended resistance",
-          "explanation": "Germany's army was already broken militarily in the Hundred Days before civilian delegates signed the Armistice."
+          "explanation": "Failed offensives cost 800,000 troops while British naval blockade starvation and US reinforcements broke Germany's army militarily before revolutionaries or politicians ended resistance."
         },
         {
           "id": "aqa_conflict_ww1_l12_q16",

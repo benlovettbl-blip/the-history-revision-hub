@@ -3818,7 +3818,7 @@ window.unitData = {
           ],
           "correct": 1,
           "answer": "The Holodomor",
-          "explanation": "Armed guards sealed borders and seized even seed grain."
+          "explanation": "The Holodomor is the name given to the catastrophic 1932–33 famine in Ukraine caused by Stalin's forced grain seizures during collectivisation."
         },
         {
           "id": "igcse_edexcel_ussr_l3_mcq_9",
@@ -6507,7 +6507,7 @@ window.unitData = {
           ],
           "correct": 2,
           "answer": "Marshal Tukhachevsky",
-          "explanation": "Three of the USSR’s five Marshals died in the purge."
+          "explanation": "Marshal Tukhachevsky was the brilliant Red Army commander accused of treason and executed in 1937 during Stalin's Great Purges."
         },
         {
           "id": "igcse_edexcel_ussr_l5_mcq_6",
@@ -6703,7 +6703,7 @@ window.unitData = {
           ],
           "correct": 3,
           "answer": "Terror and forced labour",
-          "explanation": "Prisoners mined gold, cut timber, and built canals."
+          "explanation": "Stalin's Gulag camp system served a dual purpose, spreading political terror against opponents while supplying massive forced labour for Soviet industry."
         },
         {
           "id": "igcse_edexcel_ussr_l5_mcq_20",
@@ -12190,7 +12190,7 @@ window.unitData = {
           ],
           "correct": 2,
           "answer": "Russian",
-          "explanation": "Replaced local scripts with Cyrillic letters across republics."
+          "explanation": "Under Stalin's Russification policies, Soviet schools across every republic were required to teach Russian as the primary language."
         },
         {
           "id": "igcse_edexcel_ussr_l9_mcq_15",
@@ -13374,7 +13374,7 @@ window.unitData = {
           ],
           "correct": 1,
           "answer": "22 June 1941",
-          "explanation": "Over three million Axis troops crossed Soviet borders."
+          "explanation": "At dawn on 22 June 1941, Germany shattered the Nazi–Soviet Pact by launching Operation Barbarossa across the Soviet frontier."
         },
         {
           "id": "igcse_edexcel_ussr_l10_mcq_3",
@@ -13556,7 +13556,7 @@ window.unitData = {
           ],
           "correct": 3,
           "answer": "Georgy Zhukov",
-          "explanation": "Winter-trained troops pushed Germans back in December 1941."
+          "explanation": "Marshal Georgy Zhukov rushed fresh winter-trained Siberian divisions to defend Moscow and push German forces back in December 1941."
         },
         {
           "id": "igcse_edexcel_ussr_l10_mcq_16",
@@ -14745,7 +14745,7 @@ window.unitData = {
           ],
           "correct": 1,
           "answer": "Sixth Army",
-          "explanation": "Lost nearly 300,000 Axis soldiers by February 1943."
+          "explanation": "Marshal Zhukov’s Operation Uranus encircled General Paulus’s Sixth Army at Stalingrad, destroying nearly 300,000 Axis soldiers before their surrender in February 1943."
         },
         {
           "id": "igcse_edexcel_ussr_l11_mcq_4",

@@ -1345,13 +1345,14 @@
           "q": "Which northern Greek port city, where over half the population was Jewish, was called the \"Mother of Israel\"?",
           "options": [
             "Thessaloniki",
-            "Marseille",
-            "Gdansk",
-            "Trieste"
+            "Alexandroupoli",
+            "Copenhagen",
+            "Alexandria"
           ],
           "answer": "Thessaloniki",
           "a": "Thessaloniki",
-          "explanation": "For centuries, the bustling port of Thessaloniki (Salonica) was known as the \"Mother of Israel\"."
+          "explanation": "For centuries, the bustling port of Thessaloniki (Salonica) was known as the \"Mother of Israel\".",
+          "correct": 0
         },
         {
           "stage": 4,
@@ -4653,13 +4654,14 @@
           "q": "Where did Heydrich’s September 1939 Schnellbrief order rural Polish Jewish communities to be concentrated?",
           "options": [
             "Major cities with direct railway junctions",
-            "Remote Baltic islands",
-            "Neutral Swiss valleys",
-            "Agricultural collective farms"
+            "Remote Baltic islands off the German coast",
+            "Neutral Swiss valleys near the German border",
+            "State-run agricultural farms in East Prussia"
           ],
           "answer": "Major cities with direct railway junctions",
           "a": "Major cities with direct railway junctions",
-          "explanation": "Heydrich ordered rural Jews concentrated into major cities located on direct railway junctions for future deportation."
+          "explanation": "Heydrich ordered rural Jews concentrated into major cities located on direct railway junctions for future deportation.",
+          "correct": 0
         },
         {
           "stage": 2,
@@ -4680,14 +4682,15 @@
           "question": "What identifying badge were Polish Jews forced to wear on their sleeves from November 1939?",
           "q": "What identifying badge were Polish Jews forced to wear on their sleeves from November 1939?",
           "options": [
-            "Red triangle collar patch",
-            "Black cross brassard",
+            "Red triangle cloth patch on the coat collar",
+            "Black sleeve brassard bearing a white cross",
             "White armband bearing a blue Star of David",
-            "Yellow wooden tag"
+            "Yellow wooden tag pinned to the outer coat"
           ],
           "answer": "White armband bearing a blue Star of David",
           "a": "White armband bearing a blue Star of David",
-          "explanation": "Polish Jews were marked for public humiliation with a white armband bearing a blue Star of David."
+          "explanation": "Polish Jews were marked for public humiliation with a white armband bearing a blue Star of David.",
+          "correct": 2
         },
         {
           "stage": 2,
@@ -4844,14 +4847,15 @@
           "question": "Which historian founded the secret underground archive inside the Warsaw Ghetto?",
           "q": "Which historian founded the secret underground archive inside the Warsaw Ghetto?",
           "options": [
-            "Raul Hilberg",
+            "Mordechai Anielewicz",
             "Raphael Lemkin",
-            "Jan Karski",
+            "Simon Wiesenthal",
             "Emanuel Ringelblum"
           ],
           "answer": "Emanuel Ringelblum",
           "a": "Emanuel Ringelblum",
-          "explanation": "Historian Emanuel Ringelblum led a secret team documenting Jewish life and Nazi crimes inside Warsaw."
+          "explanation": "Historian Emanuel Ringelblum led a secret team documenting Jewish life and Nazi crimes inside Warsaw.",
+          "correct": 3
         },
         {
           "stage": 5,
@@ -8618,13 +8622,14 @@
           "q": "For how many days did young Warsaw Ghetto fighters armed with pistols and petrol bombs hold out against German forces?",
           "options": [
             "2 days of defiance",
-            "90 minutes",
-            "6 months",
+            "9 days of defiance",
+            "60 days of defiance",
             "27 days of defiance"
           ],
           "answer": "27 days of defiance",
           "a": "27 days of defiance",
-          "explanation": "Outgunned ghetto fighters held off German troops and tanks for 27 days—longer than several invaded countries."
+          "explanation": "Outgunned ghetto fighters held off German troops and tanks for 27 days—longer than several invaded countries.",
+          "correct": 3
         },
         {
           "stage": 4,
@@ -10246,12 +10251,13 @@
           "options": [
             "13,000 deported",
             "30,000 deported",
-            "437,000 Hungarians deported",
+            "437,000 deported",
             "7,200 deported"
           ],
-          "answer": "437,000 Hungarians deported",
-          "a": "437,000 Hungarians deported",
-          "explanation": "Hungarian gendarmes and officials collaborated with Eichmann to deport 437,000 Jews to Auschwitz in 1944."
+          "answer": "437,000 deported",
+          "a": "437,000 deported",
+          "explanation": "Hungarian gendarmes and officials collaborated with Eichmann to deport 437,000 Jews to Auschwitz in 1944.",
+          "correct": 2
         },
         {
           "stage": 2,
@@ -10347,14 +10353,15 @@
           "question": "Across the Øresund strait to which neutral country did Danish fishing boats ferry over 7,200 Jews?",
           "q": "Across the Øresund strait to which neutral country did Danish fishing boats ferry over 7,200 Jews?",
           "options": [
-            "Neutral Spain",
+            "Spain",
             "Britain",
             "Finland",
-            "Neutral Sweden"
+            "Sweden"
           ],
-          "answer": "Neutral Sweden",
-          "a": "Neutral Sweden",
-          "explanation": "Danish fishermen ferried more than 7,200 Jewish men, women, and children across the Øresund strait to neutral Sweden."
+          "answer": "Sweden",
+          "a": "Sweden",
+          "explanation": "Danish fishermen ferried more than 7,200 Jewish men, women, and children across the Øresund strait to neutral Sweden.",
+          "correct": 3
         },
         {
           "stage": 4,

@@ -59,7 +59,19 @@
       "igcse_edexcel_usa",
       "igcse_edexcel_ussr",
       "igcse_edexcel_ww1",
-      "british_america"
+      "british_america",
+      "ks2_stone_to_iron_age",
+      "ks2_ancient_egypt",
+      "ks2_ancient_greece",
+      "ks2_romans",
+      "ks2_anglo_saxons_vikings",
+      "ks2_early_islamic_baghdad",
+      "ks2_kingdom_of_benin",
+      "ks2_maya_civilisation",
+      "ks2_crime_and_punishment",
+      "ks2_victorian_britain",
+      "ks2_ww2",
+      "ks2_local_history_detective"
     ],
     "error_tags": {
       "fact_slip": {
@@ -87,7 +99,7 @@
         "desc": "Assumes elite or official records tell the whole story and leaves out missing voices."
       }
     },
-    "totalCases": 176
+    "totalCases": 218
   },
   "cases": [
     {
@@ -688,7 +700,7 @@
             "first_british_empire::1::A",
             "first_british_empire::1::B"
           ],
-          "historianNote": "Supported! Both the wrought-iron shackles (Source A) and the 1769 Charleston auction broadside (Source B) show how British foundries and merchants turned human lives into commercial cargo."
+          "historianNote": "Supported! Both the iron shackles (Source A) and the 1769 Charleston broadside (Source B) show British merchants treating captives as cargo."
         },
         {
           "id": "s2",
@@ -713,7 +725,7 @@
           "validSourceUids": [
             "first_british_empire::1::E"
           ],
-          "historianNote": "Contradicted! Lord Chief Justice Mansfield (Source E) heard the Liverpool owners’ insurance appeal (Gregson v. Gilbert) in May 1783 over 133 murdered captives — it was not a murder conviction and did not abolish the slave trade.",
+          "historianNote": "Contradicted! Source E shows Mansfield heard an insurance appeal (Gregson v. Gilbert) in 1783 — not a murder trial or abolition of the trade.",
           "correctedSentence": "In May 1783, Lord Chief Justice Mansfield presided over the Zong owners’ insurance appeal (Gregson v. Gilbert), rather than convicting them of murder or abolishing the slave trade."
         },
         {
@@ -783,7 +795,7 @@
             "first_british_empire::2::D",
             "first_british_empire::2::E"
           ],
-          "historianNote": "Overstated! Led by commanders like Queen Nanny (Source D) and Captain Leonard Parkinson (Source C), Jamaican Maroons fought guerrilla wars that forced Britain into the 1739 Maroon Peace Treaty with Captain Cudjoe (Source E).",
+          "historianNote": "Overstated! Guerrilla resistance by Queen Nanny and Jamaican Maroons (Sources C–D) forced Britain into the 1739 Peace Treaty (Source E).",
           "correctedSentence": "Armed Maroon resistance in Jamaica, led by figures such as Queen Nanny and Captain Cudjoe, forced British authorities to sign the 1739 Peace Treaty.",
           "acceptedTags": [
             "too_sweeping",
@@ -863,8 +875,8 @@
             "first_british_empire::6::D",
             "first_british_empire::5::E"
           ],
-          "historianNote": "Contradicted! The 1807 Act banned the transatlantic slave trade, not slavery itself — Deacon Samuel Sharpe was still enslaved in Jamaica in 1832 (Source C), and apprentice James Williams still suffered the penal treadmill in 1837 (Source D).",
-          "correctedSentence": "The 1807 Act banned the slave trade rather than slavery itself; forced labour continued through the 1830s under the apprenticeship system."
+          "historianNote": "Contradicted! The 1807 Act ended the slave trade, not slavery: Source C promotes women’s anti-slavery campaigning, and James Williams still faced the treadmill in 1837 (Source D).",
+          "correctedSentence": "The 1807 Act banned the slave trade rather than slavery itself; forced labour continued into the 1830s under the apprenticeship system."
         },
         {
           "id": "s4",
@@ -1000,7 +1012,7 @@
             "industrialisation_and_empire::2::D",
             "industrialisation_and_empire::2::E"
           ],
-          "historianNote": "Overstated! Following the 1858 Great Stink (mocked in Punch's 'Father Thames', Source D), Sir Joseph Bazalgette's 82-mile brick interceptor sewer network was under construction beneath London around 1862 (Source E).",
+          "historianNote": "Overstated! After the 1858 Great Stink (Source D), Bazalgette built London’s 82-mile interceptor sewer network around 1862 (Source E).",
           "correctedSentence": "Bazalgette’s 82-mile interceptor sewer network was built around 1862 following crises such as the 1858 Great Stink.",
           "acceptedTags": [
             "too_sweeping",
@@ -1135,7 +1147,7 @@
             "the_shoah::1::A",
             "the_shoah::1::B"
           ],
-          "historianNote": "Contradicted! State-backed persecution began in 1933 with the 1 April 1933 SA shop boycott (Source A, Lesson 2) and stripped citizenship through the September 1935 Nuremberg Laws (Source B, Lesson 2).",
+          "historianNote": "Contradicted! Persecution began in 1933 with the SA shop boycott (Source A) and continued with the 1935 Nuremberg Laws (Source B).",
           "correctedSentence": "Nazi persecution began immediately in April 1933 with the SA boycott and removed citizenship under the 1935 Nuremberg Laws, years before 1938.",
           "acceptedTags": [
             "fact_slip",
@@ -1307,10 +1319,10 @@
           "isFlawed": true,
           "expectedTag": "fact_slip",
           "validSourceUids": [
-            "the_shoah::5::E"
+            "the_shoah::5::D"
           ],
-          "historianNote": "Contradicted! On 3 October 1943, Bishop Hans Fuglsang-Damgaard and the Bishops of Denmark issued a pastoral protest read aloud in Danish churches condemning racial and religious persecution (Source E).",
-          "correctedSentence": "Pastoral protests such as the October 1943 declaration by the Bishops of Denmark show that church voices openly condemned Nazi persecution.",
+          "historianNote": "Contradicted! Source D pairs the 1943 rescue of Danish Jews with the pastoral protest of Bishop Hans Fuglsang-Damgaard and the Bishops of Denmark.",
+          "correctedSentence": "Pastoral protests such as the declaration by the Bishops of Denmark (Source D) show that church voices openly condemned Nazi persecution.",
           "acceptedTags": [
             "fact_slip"
           ]
@@ -1356,8 +1368,8 @@
             "water_and_sanitation::1::E",
             "water_and_sanitation::1::A"
           ],
-          "historianNote": "Overstated! Christ Church Priory in Canterbury piped spring water through an elaborate waterworks system around 1165 (Source B), and Parliament passed the 1388 Statute of Cambridge (Source E) while local courts fined polluters (Source A).",
-          "correctedSentence": "Medieval monasteries such as Christ Church Priory engineered piped spring-water systems, while Parliament passed national sanitation statutes and town courts fined polluters.",
+          "historianNote": "Overstated! Court records like Alice Wade’s wooden privy pipe case in 1314 (Source B), Winchester’s 1421 presentments (Source A), and the 1388 Statute of Cambridge (Source E) show active medieval rules.",
+          "correctedSentence": "Medieval towns and Parliament actively regulated sanitation through borough courts, nuisance cases, and the 1388 Statute of Cambridge.",
           "acceptedTags": [
             "too_sweeping",
             "fact_slip"
@@ -1583,10 +1595,10 @@
           "isFlawed": true,
           "expectedTag": "fact_slip",
           "validSourceUids": [
-            "second_british_empire::3::E"
+            "second_british_empire::3::B"
           ],
-          "historianNote": "Contradicted! In November 1888 King Lobengula wrote directly to Queen Victoria (Source E, L4) protesting that Rudd had deceived him over gold-digging claims and had not been given his kingdom.",
-          "correctedSentence": "King Lobengula wrote to Queen Victoria in 1888 to challenge British concession hunters and deny that he had signed away his kingdom."
+          "historianNote": "Contradicted! In Source B, King Lobengula wrote directly to Queen Victoria protesting that British concession hunters deceived him and did not own his kingdom.",
+          "correctedSentence": "King Lobengula wrote to Queen Victoria (Source B) to challenge British concession hunters and deny that he had signed away his kingdom."
         },
         {
           "id": "s4",
@@ -1855,7 +1867,7 @@
             "great_war_part2::2::B",
             "great_war_part2::2::D"
           ],
-          "historianNote": "Supported! Both the photograph of the 129th Baluchis in Flanders (Source B, L3) and McLellan's 1917 photograph of Chinese Labour Corps workers at Boulogne (Source D, L3) prove the global scale of the Western Front effort."
+          "historianNote": "Supported! Photos of the 129th Baluchis (Source B) and Chinese Labour Corps at Boulogne (Source D) confirm the global Allied war effort."
         },
         {
           "id": "s2",
@@ -2026,8 +2038,8 @@
           "validSourceUids": [
             "cold_war::4::C"
           ],
-          "historianNote": "Overstated! Even while superpower armies avoided fighting in Europe, Đặng Thùy Trâm's April 1968 diary from an operating bunker under B-52 bombing and NARA combat medic photos show catastrophic warfare in Vietnam (Source C, L5).",
-          "correctedSentence": "While Europe avoided direct superpower war, the Cold War era saw devastating conflicts outside Europe such as the Vietnam War.",
+          "historianNote": "Overstated! Source C shows US Army tunnel warfare in Vietnam, proving deadly Cold War fighting raged beyond Europe.",
+          "correctedSentence": "While superpower armies avoided direct war in Europe, the Cold War era saw devastating conflicts outside Europe such as the Vietnam War.",
           "acceptedTags": [
             "too_sweeping",
             "fact_slip"
@@ -2114,8 +2126,8 @@
             "post_war_britain::1::B",
             "post_war_britain::1::D"
           ],
-          "historianNote": "Overstated! While Bevan's 1946 Commons speech (Source D, L2) reflects government policy, thirteen-year-old Sylvia Diggory's recollection (Source B, L2) preserves the firsthand voice of the NHS's very first patient on 5 July 1948.",
-          "correctedSentence": "Alongside Bevan's parliamentary speeches, firsthand patient recollections such as Sylvia Diggory's capture how ordinary people experienced the launch of the NHS.",
+          "historianNote": "Overstated! Alongside official items like free 1948 NHS spectacles (Source B), Windrush midwife Vernesta Camilla Cyril’s oral history (Source D) preserves a direct frontline NHS voice.",
+          "correctedSentence": "Alongside official records and artefacts from 1948, oral histories such as Vernesta Camilla Cyril’s capture how frontline staff experienced the early NHS.",
           "acceptedTags": [
             "too_sweeping",
             "fact_slip"
@@ -2241,7 +2253,7 @@
             "medieval_england::0::B",
             "medieval_england::0::A"
           ],
-          "historianNote": "Overstated! While the Bayeux Tapestry shows Harold swearing a sacred oath to William (Source A, L1), Harold's London-minted silver penny proclaimed his sovereign legitimacy as King of the English (Source B, L1).",
+          "historianNote": "Overstated! The Bayeux Tapestry shows Harold’s oath (Source A), yet his London-minted silver penny (Source B) proves his royal legitimacy.",
           "correctedSentence": "Norman propaganda in the Bayeux Tapestry depicted Harold as an oath-breaker, whereas English coinage shows he was crowned and accepted as sovereign king.",
           "acceptedTags": [
             "too_sweeping",
@@ -2326,7 +2338,7 @@
             "medieval_england::4::C",
             "medieval_england::4::E"
           ],
-          "historianNote": "Overstated! John Ball's sermon at Blackheath ('When Adam delved and Eve span, who was then the gentleman?', Source C, L5) and the Smithfield confrontation where Richard II rode out to calm armed rebel longbowmen after Wat Tyler was struck down (Source E, L5) show clear political ideas and organisation.",
+          "historianNote": "Overstated! John Ball’s sermon (Source C) and the Smithfield stand-off with Richard II (Source E) show clear ideas and organisation.",
           "correctedSentence": "The peasant rebels marched behind clear egalitarian ideas voiced in John Ball's preaching and confronted King Richard II at Smithfield.",
           "acceptedTags": [
             "too_sweeping",
@@ -2532,20 +2544,20 @@
             "eee::2::B",
             "eee::2::D"
           ],
-          "historianNote": "Overstated! Sir William Cecil noted the Uniformity Bill passed the Lords 'with extreme difficulty' (Source C, L2), nonconforming London clergy clashed over vestments in 1566 (Source B, L3), and Catholic scholars founded Douai College abroad in 1568 (Source D, L3).",
-          "correctedSentence": "The 1559 Settlement faced stiff opposition from Catholic bishops in the Lords and ongoing challenges from both nonconforming London ministers and exiled Catholics."
+          "historianNote": "Overstated! Sources A–C reflect the 1559 Settlement and 1566 vestments clash in London, while William Allen’s 1581 treatise (Source D) shows ongoing Catholic seminary resistance abroad.",
+          "correctedSentence": "The 1559 Settlement faced lasting challenges from nonconforming London ministers in 1566 and Catholic exiles training priests overseas."
         },
         {
           "id": "s3",
-          "text": "Catholic exiles waited until the 1590s before founding an overseas seminary to train English priests, and no London ministers ever refused Archbishop Parker's vestments rules.",
+          "text": "Catholic exiles stopped training English priests overseas after 1559, and no London ministers ever refused Archbishop Parker’s vestments rules.",
           "isFlawed": true,
           "expectedTag": "fact_slip",
           "validSourceUids": [
             "eee::2::D",
             "eee::2::B"
           ],
-          "historianNote": "Contradicted! Father William Allen founded the English Catholic seminary at Douai in 1568 (Source D, L3), and thirty-seven London ministers refused Parker's surplice rules in March 1566 (Source B, L3).",
-          "correctedSentence": "William Allen founded Douai College in 1568 to train English priests in exile, two years after thirty-seven London ministers defied Archbishop Parker's vestments orders in 1566."
+          "historianNote": "Contradicted! Thirty-seven London ministers defied Parker’s vestments rules in March 1566 (Source B), and William Allen defended training exile priests at Douai in his 1581 treatise (Source D).",
+          "correctedSentence": "Thirty-seven London ministers refused Archbishop Parker’s vestments orders in 1566, while William Allen led the overseas English Catholic seminary at Douai."
         },
         {
           "id": "s4",
@@ -4493,10 +4505,10 @@
           "isFlawed": true,
           "expectedTag": "too_sweeping",
           "validSourceUids": [
-            "monarchy_religion_power::1::D"
+            "monarchy_religion_power::1::C"
           ],
-          "historianNote": "Overstated! Pope Pius V's 25 February 1570 Papal Bull Regnans in Excelsis (Source D, L2) explicitly declared Elizabeth a heretic and urged her subjects not to obey her laws.",
-          "correctedSentence": "Far from ending Catholic opposition, Elizabeth's Settlement faced papal excommunication in 1570 and ongoing threats at home and abroad."
+          "historianNote": "Overstated! Pope Pius V’s 25 February 1570 Papal Bull Regnans in Excelsis (Source C) excommunicated Elizabeth and urged Catholics not to obey her.",
+          "correctedSentence": "Far from ending Catholic opposition, Elizabeth’s 1559 Settlement faced papal excommunication in 1570 and ongoing threats at home and abroad."
         },
         {
           "id": "s4",
@@ -4504,12 +4516,11 @@
           "isFlawed": true,
           "expectedTag": "missing_voice",
           "validSourceUids": [
-            "monarchy_religion_power::0::D",
             "monarchy_religion_power::1::B",
-            "monarchy_religion_power::1::D"
+            "monarchy_religion_power::1::C"
           ],
-          "historianNote": "Beyond the Archive! Holbein's Great Bible woodcut (Source D, L1), the 1559 Act (Source B, L2), and the 1570 Papal Bull (Source D, L2) speak for kings, Parliament, and popes — ordinary villagers' feelings about losing familiar parish traditions are unrecorded.",
-          "correctedSentence": "Tudor woodcuts, statutes, and papal decrees represent Crown and Church authorities while leaving ordinary parishioners' private voices silent."
+          "historianNote": "Beyond the Archive! Official texts like the 1559 Book of Common Prayer (Source B) and 1570 Papal Bull (Source C) speak for rulers and popes, leaving ordinary villagers largely silent.",
+          "correctedSentence": "Official prayer books and papal decrees speak for Crown and Church authorities while leaving ordinary parishioners’ private views largely unrecorded."
         }
       ]
     },
@@ -4541,7 +4552,7 @@
             "monarchy_religion_power::3::D",
             "monarchy_religion_power::3::E"
           ],
-          "historianNote": "Supported! James I's March 1610 Divine Right speech (Source C, L5), Charles I's 29 January 1649 death warrant (Source D, L4), and the 16 December 1689 Bill of Rights (Source E, L4) trace this dramatic constitutional shift."
+          "historianNote": "Supported! James I’s 1610 speech (Source C), Charles I’s 1649 death warrant (Source D), and the 1689 Bill of Rights (Source E) trace this shift."
         },
         {
           "id": "s2",
@@ -4556,15 +4567,15 @@
         },
         {
           "id": "s3",
-          "text": "Parliament meekly accepted Stuart claims of Divine Right throughout the seventeenth century and never protested Charles I's government before war began.",
+          "text": "People in England meekly accepted Stuart royal and elite power throughout the seventeenth century and never debated equal voting rights.",
           "isFlawed": true,
           "expectedTag": "too_sweeping",
           "validSourceUids": [
             "monarchy_religion_power::3::B",
             "monarchy_religion_power::4::C"
           ],
-          "historianNote": "Overstated! Despite James I claiming kings sat 'upon God's throne' (Source C, L5), MPs presented the Grand Remonstrance on 1 December 1641 condemning royal misgovernment and demands for reform (Source B, L4).",
-          "correctedSentence": "Stuart Divine Right claims sparked fierce parliamentary opposition, culminating in protests such as the 1641 Grand Remonstrance before civil war broke out.",
+          "historianNote": "Overstated! Far from passive obedience, Colonel Thomas Rainsborough argued for equal voting rights in the 1647 Putney Debates (Source B).",
+          "correctedSentence": "Stuart authority faced fierce political challenge during the 1640s, including calls for equal voting rights at the 1647 Putney Debates.",
           "acceptedTags": [
             "too_sweeping",
             "fact_slip"
@@ -13337,6 +13348,2380 @@
           ],
           "historianNote": "Missing Voices! Official posters and certificates celebrate departure, whereas zhiqing oral histories reveal weeping parents behind platform fences and rural hardship.",
           "correctedSentence": "Official posters and honour certificates highlight state duty, while sent-down youth oral histories uncover family grief and harsh rural life."
+        }
+      ]
+    },
+    {
+      "id": "ks2_stone_to_iron_age_l1_clue",
+      "unitId": "ks2_stone_to_iron_age",
+      "keyStage": "KS2",
+      "unitLabel": "KS2 Stone Age to Iron Age Britain",
+      "lessonIndex": 0,
+      "lessonId": "lesson_1",
+      "lessonLabel": "Enquiry 1: Ice Age Hunters & Sunken Doggerland (c. 800,000–4000 BC)",
+      "title": "Can you spot Robo-Historian's Stone Age mistakes?",
+      "examLink": "",
+      "missingVoicesPrompt": "Whose everyday stories, such as Stone Age women, children, and families, are missing from these three ancient clues?",
+      "sourceUids": [
+        "ks2_stone_to_iron_age::0::A",
+        "ks2_stone_to_iron_age::0::B",
+        "ks2_stone_to_iron_age::0::C"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Old Stone Age toolmakers chipped hard flint with a hammerstone to make sharp handaxes with a rounded base for gripping.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "ks2_stone_to_iron_age::0::A"
+          ],
+          "historianNote": "True Clue! Source A shows a chipped flint handaxe from southern Britain with a sharp tear-drop blade and a rounded base that fitted safely in one hand."
+        },
+        {
+          "id": "s2",
+          "text": "The antler headdress from Star Carr was glued together from wooden sticks and never worn on anyone's head.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "ks2_stone_to_iron_age::0::C"
+          ],
+          "historianNote": "Fact Mistake! Source C shows the headdress was carved from a real red-deer skull and antlers, with two drilled side holes so leather laces could tie it onto someone's head.",
+          "correctedSentence": "The antler headdress from Star Carr was carved from a real red-deer skull and antlers, with holes for leather laces to tie it onto someone's head."
+        },
+        {
+          "id": "s3",
+          "text": "Stone Age people in Britain only ever made plain stone tools and never shaped animal bone or antlers.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "validSourceUids": [
+            "ks2_stone_to_iron_age::0::A",
+            "ks2_stone_to_iron_age::0::C"
+          ],
+          "historianNote": "Goes Too Far! Words like 'only' and 'never' stretch the truth. Source A shows a chipped flint handaxe, and Source C proves Middle Stone Age makers also hollowed out a red-deer skull and drilled strap holes to make an antler headdress.",
+          "correctedSentence": "Stone Age people in Britain made sharp stone tools, and Middle Stone Age makers also shaped real red-deer skulls and antlers into headdresses."
+        },
+        {
+          "id": "s4",
+          "text": "Because we have Cheddar Man's skull, a hunter's handaxe, and a carved headdress, we know the whole story of how everyone lived in Stone Age Britain.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "ks2_stone_to_iron_age::0::A",
+            "ks2_stone_to_iron_age::0::B",
+            "ks2_stone_to_iron_age::0::C"
+          ],
+          "historianNote": "Missing Voice! Sources A, B, and C are exciting clues about a handaxe, Cheddar Man's skull, and a special headdress, but they leave out the daily lives of women, children, and whole Stone Age families.",
+          "correctedSentence": "Cheddar Man's skull, a hunter's handaxe, and a carved headdress give us helpful clues, but they do not tell the whole story of women, children, and everyday family life in Stone Age Britain."
+        }
+      ]
+    },
+    {
+      "id": "ks2_stone_to_iron_age_l4_clue",
+      "unitId": "ks2_stone_to_iron_age",
+      "keyStage": "KS2",
+      "unitLabel": "KS2 Stone Age to Iron Age Britain",
+      "lessonIndex": 3,
+      "lessonId": "lesson_4",
+      "lessonLabel": "Enquiry 4: Enter the Bronze Age & Beaker People (c. 2500–1200 BC)",
+      "title": "Did Bronze Age treasures belong to everyone?",
+      "examLink": "",
+      "missingVoicesPrompt": "Whose everyday lives and voices are missing when we only look at shiny gold treasures buried with rich leaders?",
+      "sourceUids": [
+        "ks2_stone_to_iron_age::3::A",
+        "ks2_stone_to_iron_age::3::B",
+        "ks2_stone_to_iron_age::3::C"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Bronze Age potters pressed a toothed bone comb into soft wet clay to stamp neat zig-zag stripes around bell-shaped drinking cups.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "ks2_stone_to_iron_age::3::A"
+          ],
+          "historianNote": "True Clue! Source A confirms that potters used a toothed bone comb to stamp neat zig-zag stripes into wet clay before baking the cups."
+        },
+        {
+          "id": "s2",
+          "text": "The crescent-moon neck collar from around 2100 BC was made from thick, heavy bronze instead of thin gold.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "ks2_stone_to_iron_age::3::B"
+          ],
+          "historianNote": "Fact Mistake! Source B shows the crescent-moon neck collar (lunula) from around 2100 BC was hammered from thin river gold—thinner than cardboard—not heavy bronze.",
+          "correctedSentence": "The crescent-moon neck collar from around 2100 BC was hammered from thin sheet gold, thinner than cardboard."
+        },
+        {
+          "id": "s3",
+          "text": "As soon as the Bronze Age began, people threw away every stone tool and only ever used bronze weapons.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ],
+          "validSourceUids": [
+            "ks2_stone_to_iron_age::3::A"
+          ],
+          "historianNote": "Goes Too Far! Saying people 'only' used bronze goes too far. Source A displays a stone axe right beside Bronze Age pots, a bronze sword, and spearheads, showing stone tools were still used too!",
+          "correctedSentence": "Even in the Bronze Age, people did not stop using stone right away—they used stone tools like axes alongside new bronze weapons and clay pots."
+        },
+        {
+          "id": "s4",
+          "text": "Because we have shiny gold treasures from rich leaders and chieftains, these clues tell us the whole story of how everyone lived in the Bronze Age.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "ks2_stone_to_iron_age::3::B",
+            "ks2_stone_to_iron_age::3::C"
+          ],
+          "historianNote": "Missing Voice! Sources B and C only show precious gold worn by an important leader and a chieftain near Stonehenge. They leave out the voices of ordinary potters, goldsmiths, farmers, women, and children.",
+          "correctedSentence": "Shiny gold clues like the lunula and Bush Barrow breastplate show us how rich Bronze Age leaders lived, but they miss out the daily lives of ordinary workers, families, and children."
+        }
+      ]
+    },
+    {
+      "id": "ks2_stone_to_iron_age_l6_clue",
+      "unitId": "ks2_stone_to_iron_age",
+      "keyStage": "KS2",
+      "unitLabel": "KS2 Stone Age to Iron Age Britain",
+      "lessonIndex": 5,
+      "lessonId": "lesson_6",
+      "lessonLabel": "Enquiry 6: Iron Age Celts & Giant Hillforts (c. 800 BC–AD 43)",
+      "title": "Did Iron Age Celts only care about shiny gold treasures?",
+      "examLink": "",
+      "missingVoicesPrompt": "Whose stories and daily lives might be missing if we only look at shiny royal treasures from the Iron Age?",
+      "sourceUids": [
+        "ks2_stone_to_iron_age::5::A",
+        "ks2_stone_to_iron_age::5::B",
+        "ks2_stone_to_iron_age::5::C"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Skilled Iron Age craftspeople twisted sixty-four thin gold wires into eight shining ropes to make the Snettisham Great Torc.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "ks2_stone_to_iron_age::5::C"
+          ],
+          "historianNote": "True Clue! Source C shows that the Snettisham Great Torc was made from sixty-four thin gold wires twisted into eight neat ropes for a Celtic king or queen."
+        },
+        {
+          "id": "s2",
+          "text": "The Waterloo Bridge horned helmet was made from heavy iron and was dropped into the River Thames by accident.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "ks2_stone_to_iron_age::5::B"
+          ],
+          "historianNote": "Fact Mistake! Source B shows the Waterloo Bridge helmet was made from thin shiny bronze, not heavy iron, and was placed into the River Thames as a sacred gift.",
+          "correctedSentence": "The Waterloo Bridge horned helmet was made from thin shiny bronze and was placed into the River Thames as a sacred gift."
+        },
+        {
+          "id": "s3",
+          "text": "Iron Age Celts only made fancy bronze and gold treasures and never spent time on everyday jobs like making food.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "validSourceUids": [
+            "ks2_stone_to_iron_age::5::A"
+          ],
+          "historianNote": "Goes Too Far! Words like 'only' and 'never' go too far because Source A shows children spinning a heavy rotary quern stone to grind wheat into flour for bread.",
+          "correctedSentence": "While Iron Age craftspeople made fancy bronze and gold treasures, everyday jobs like grinding wheat into flour were also very important."
+        },
+        {
+          "id": "s4",
+          "text": "Royal treasures like the Snettisham Great Torc and the bronze horned helmet tell us the whole story of Iron Age life, so we do not need clues about ordinary people.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "ks2_stone_to_iron_age::5::A",
+            "ks2_stone_to_iron_age::5::B",
+            "ks2_stone_to_iron_age::5::C"
+          ],
+          "historianNote": "Missing Voice! The gold torc in Source C and the fancy helmet in Source B only show royal or special objects, leaving out ordinary families and children like those grinding grain in Source A.",
+          "correctedSentence": "Treasures like the Snettisham Great Torc and the bronze horned helmet show royal and special Celtic life, but we also need everyday clues like the quern stone to hear the voices of ordinary families and children."
+        }
+      ]
+    },
+    {
+      "id": "ks2_ancient_egypt_l1_clue",
+      "unitId": "ks2_ancient_egypt",
+      "keyStage": "KS2",
+      "unitLabel": "KS2 Ancient Egypt",
+      "lessonIndex": 0,
+      "lessonId": "lesson_1",
+      "lessonLabel": "Enquiry 1: Four River Cradles & The Gift of the Nile (c. 3500–2700 BC)",
+      "title": "Did rivers and kings shape early Egypt?",
+      "examLink": "",
+      "missingVoicesPrompt": "Whose everyday stories and feelings are missing when our clues mostly show kings, temple records, and tomb art?",
+      "sourceUids": [
+        "ks2_ancient_egypt::0::A",
+        "ks2_ancient_egypt::0::B",
+        "ks2_ancient_egypt::0::C"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "In Ancient Egypt, gardeners used a wooden shaduf with a rope to lift Nile canal water onto fruit trees and crops.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "ks2_ancient_egypt::0::B"
+          ],
+          "historianNote": "True Clue! Source B shows an Egyptian gardener pulling down a wooden shaduf rope to lift cool Nile canal water onto leafy fruit trees and crops."
+        },
+        {
+          "id": "s2",
+          "text": "On the Narmer Palette, the royal sandal-bearer is carved on white marble and wears thick leather boots behind the king.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "ks2_ancient_egypt::0::C"
+          ],
+          "historianNote": "Fact Mistake! Source C is carved on dark green siltstone, not white marble, and the sandal-bearer is barefoot while carrying the king's woven sandals and a water pot.",
+          "correctedSentence": "On the Narmer Palette, the royal sandal-bearer is carved on dark green siltstone and walks barefoot while carrying the king's woven sandals and a water pot."
+        },
+        {
+          "id": "s3",
+          "text": "Ancient Egypt was the only river civilisation that developed early writing and farming around 3000 BC.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ],
+          "validSourceUids": [
+            "ks2_ancient_egypt::0::A"
+          ],
+          "historianNote": "Goes Too Far! Watch out for the word 'only'. Source A proves that Ancient Sumer between the Tigris and Euphrates rivers also had sun-baked clay writing tablets counting barley around 3000 BC.",
+          "correctedSentence": "Ancient Egypt was not the only river civilisation with early writing and farming; Ancient Sumer between the Tigris and Euphrates rivers also used clay tablets to count barley around 3000 BC."
+        },
+        {
+          "id": "s4",
+          "text": "Because we have royal carvings like the Narmer Palette and temple barley tablets, we already know everything about what everyday life felt like for ordinary families in river kingdoms.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "ks2_ancient_egypt::0::A",
+            "ks2_ancient_egypt::0::C"
+          ],
+          "historianNote": "Missing Voice! Source A is a temple scribe's barley count and Source C is a ceremonial royal carving for King Narmer, so we do not hear the voices of ordinary mothers, children, or workers sharing their own thoughts.",
+          "correctedSentence": "Royal carvings like the Narmer Palette and temple barley tablets give us helpful clues, but they leave out the personal voices and feelings of ordinary women, children, and workers."
+        }
+      ]
+    },
+    {
+      "id": "ks2_ancient_egypt_l4_clue",
+      "unitId": "ks2_ancient_egypt",
+      "keyStage": "KS2",
+      "unitLabel": "KS2 Ancient Egypt",
+      "lessonIndex": 3,
+      "lessonId": "lesson_4",
+      "lessonLabel": "Enquiry 4: Gods, Mummies & Weighing the Heart (c. 2000–1000 BC)",
+      "title": "What do tomb clues really tell us about Egyptian beliefs?",
+      "examLink": "",
+      "missingVoicesPrompt": "These fancy bronze, stone, and glazed treasures came from wealthy tombs and temples—whose everyday voices and stories are missing from these clues?",
+      "sourceUids": [
+        "ks2_ancient_egypt::3::A",
+        "ks2_ancient_egypt::3::B",
+        "ks2_ancient_egypt::3::C"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Ancient Egyptians placed small glazed clay figures called shabtis in tombs with hieroglyph spells written on them.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "ks2_ancient_egypt::3::C"
+          ],
+          "historianNote": "True Clue! Source C is a hand-sized turquoise glazed clay shabti shaped like a tiny mummy, with two columns of black hieroglyph spells."
+        },
+        {
+          "id": "s2",
+          "text": "The Canopic jar in Source B was made of bright blue clay and topped with the head of a jackal.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "ks2_ancient_egypt::3::B"
+          ],
+          "historianNote": "Fact Mistake! Look closely at Source B: this Canopic jar is carved from cream-white limestone, and its lid shows the calm human face of Imsety, not a jackal.",
+          "correctedSentence": "The Canopic jar in Source B was carved from cream-white limestone and topped with the human head of Imsety."
+        },
+        {
+          "id": "s3",
+          "text": "Every ancient Egyptian statue and tomb object was made only from plain stone with no colour or shine.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ],
+          "validSourceUids": [
+            "ks2_ancient_egypt::3::A",
+            "ks2_ancient_egypt::3::C"
+          ],
+          "historianNote": "Goes Too Far! Saying 'every' and 'only' is too sweeping. While Source B is carved limestone, Source A is dark bronze with gleaming gold leaf and Source C has shiny turquoise glaze.",
+          "correctedSentence": "Some tomb objects were carved from plain limestone, while others used dark bronze, gold leaf, or bright blue glaze."
+        },
+        {
+          "id": "s4",
+          "text": "Because we have rich bronze statues, carved stone jars, and glazed shabtis, we know everything about how ordinary Egyptian workers and children felt about death.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "ks2_ancient_egypt::3::A",
+            "ks2_ancient_egypt::3::B",
+            "ks2_ancient_egypt::3::C"
+          ],
+          "historianNote": "Missing Voice! These special treasures—bronze with gold leaf, carved stone jars, and glazed figures—came from wealthy tombs or temples, leaving out the voices of ordinary workers, women, and children.",
+          "correctedSentence": "These fancy statues, jars, and glazed figures show the beliefs of wealthier Egyptians, but they do not tell us everything about ordinary workers and children."
+        }
+      ]
+    },
+    {
+      "id": "ks2_ancient_egypt_l6_clue",
+      "unitId": "ks2_ancient_egypt",
+      "keyStage": "KS2",
+      "unitLabel": "KS2 Ancient Egypt",
+      "lessonIndex": 5,
+      "lessonId": "lesson_6",
+      "lessonLabel": "Enquiry 6: Tutankhamun's Tomb & Cleopatra VII (1332–30 BC & AD 1922)",
+      "title": "What do royal treasures and photos really tell us?",
+      "examLink": "",
+      "missingVoicesPrompt": "Whose voices are missing from these royal treasures and expedition photos?",
+      "sourceUids": [
+        "ks2_ancient_egypt::5::A",
+        "ks2_ancient_egypt::5::B",
+        "ks2_ancient_egypt::5::C"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Tutankhamun's wooden throne from tomb KV62 was decorated with sheet gold, silver, and coloured glass.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "ks2_ancient_egypt::5::A"
+          ],
+          "historianNote": "True Clue! Source A shows that Tutankhamun's wooden throne was covered in sheet gold, silver, deep-blue and coloured glass, and polished stones."
+        },
+        {
+          "id": "s2",
+          "text": "Queen Cleopatra VII's portrait was stamped onto a gold coin showing her wearing a tall pointed crown.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "ks2_ancient_egypt::5::B"
+          ],
+          "historianNote": "Fact Mistake! Source B is a solid silver coin, not gold, and it shows Cleopatra VII wearing her wavy hair in a neat braided bun with a broad royal headband.",
+          "correctedSentence": "Queen Cleopatra VII's portrait was stamped onto a silver coin showing her wearing a neat braided bun and a broad royal headband."
+        },
+        {
+          "id": "s3",
+          "text": "Howard Carter did all the careful work inside tomb KV62 by himself.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ],
+          "validSourceUids": [
+            "ks2_ancient_egypt::5::C"
+          ],
+          "historianNote": "Goes Too Far! Source C's 1923 photo shows two turbaned Egyptian specialists and a colleague working alongside Howard Carter to steady wooden beams inside tomb KV62.",
+          "correctedSentence": "Howard Carter worked alongside two Egyptian specialists and a colleague to steady padded wooden beams inside tomb KV62."
+        },
+        {
+          "id": "s4",
+          "text": "These royal treasures and expedition photos tell us the whole story of everyday life in Ancient Egypt and inside tomb KV62.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "ks2_ancient_egypt::5::A",
+            "ks2_ancient_egypt::5::B",
+            "ks2_ancient_egypt::5::C"
+          ],
+          "historianNote": "Missing Voice! These clues focus on royal leaders and a famous explorer, leaving out the craftspeople who made the throne, ordinary Egyptians under Cleopatra VII, and the names and stories of the Egyptian specialists in the 1923 photo.",
+          "correctedSentence": "These clues tell us a lot about royal leaders and the 1923 excavation, but we need more clues to hear the voices of ordinary Egyptians and the workers who made and uncovered these treasures."
+        }
+      ]
+    },
+    {
+      "id": "ks2_ancient_greece_l1_clue",
+      "unitId": "ks2_ancient_greece",
+      "keyStage": "KS2",
+      "unitLabel": "KS2 Ancient Greece",
+      "lessonIndex": 0,
+      "lessonId": "lesson_1",
+      "lessonLabel": "Enquiry 1: Mountains, Islands & Rival City-States (c. 800–500 BC)",
+      "title": "What do coins and carvings really tell us about Ancient Greece?",
+      "examLink": "",
+      "missingVoicesPrompt": "Whose everyday voices and stories are missing from these grand stone gates, silver coins and official marble records?",
+      "sourceUids": [
+        "ks2_ancient_greece::0::A",
+        "ks2_ancient_greece::0::B",
+        "ks2_ancient_greece::0::C"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "In southern Greece, the Bronze Age hill fortress of Mycenae had a giant limestone gateway carved with two lions beside a central pillar.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "ks2_ancient_greece::0::A"
+          ],
+          "historianNote": "True Clue! Source A shows the giant limestone Lion Gate at the Bronze Age fortress of Mycenae (c. 1250 BC), with two carved lions rearing up beside a central stone pillar."
+        },
+        {
+          "id": "s2",
+          "text": "Athens made tiny bronze coins showing a fierce lion standing inside a crown of oak leaves.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "ks2_ancient_greece::0::B"
+          ],
+          "historianNote": "Fact Mistake! Source B shows that the Athenian four-drachma coin was made of thick silver, not bronze, and shows Athena's owl on a clay jar inside a wreath of olive leaves.",
+          "correctedSentence": "Athens minted thick silver coins showing Athena's owl perched on a clay jar inside a wreath of olive leaves."
+        },
+        {
+          "id": "s3",
+          "text": "Ancient Greeks only ever made giant stone fortress walls and never created small silver coins or written records.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ],
+          "validSourceUids": [
+            "ks2_ancient_greece::0::B",
+            "ks2_ancient_greece::0::C"
+          ],
+          "historianNote": "Goes Too Far! Using 'only' and 'never' stretches the truth. Source B shows a silver Athenian coin, and Source C shows neat rows of Greek capital letters chiselled into white marble for laws and public records.",
+          "correctedSentence": "As well as giant stone gateways like Mycenae's Lion Gate, Ancient Greeks also minted silver coins and carved laws and public records into marble."
+        },
+        {
+          "id": "s4",
+          "text": "These fortress gates, official silver coins and marble law stones tell us everything about daily life for every person in Ancient Greece.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "ks2_ancient_greece::0::A",
+            "ks2_ancient_greece::0::B",
+            "ks2_ancient_greece::0::C"
+          ],
+          "historianNote": "Missing Voice! These clues only show grand fortresses, city coins and official public records. They leave out the everyday voices of ordinary families, women, children and the workers who carved the stone.",
+          "correctedSentence": "These fortress gates, silver coins and marble records tell us about rulers and city business, but we need other clues to hear the voices of ordinary families, women, children and workers."
+        }
+      ]
+    },
+    {
+      "id": "ks2_ancient_greece_l4_clue",
+      "unitId": "ks2_ancient_greece",
+      "keyStage": "KS2",
+      "unitLabel": "KS2 Ancient Greece",
+      "lessonIndex": 3,
+      "lessonId": "lesson_4",
+      "lessonLabel": "Enquiry 4: Marathon, Thermopylae & Salamis (490–479 BC)",
+      "title": "Can our clues tell the whole story of Greek and Persian battles?",
+      "examLink": "",
+      "missingVoicesPrompt": "Whose voices are missing from these clues about Greek and Persian battles—like women, children, or the workers who built the wooden ships?",
+      "sourceUids": [
+        "ks2_ancient_greece::3::A",
+        "ks2_ancient_greece::3::B",
+        "ks2_ancient_greece::3::C"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Greek citizen hoplites went into battle wearing crested bronze helmets and carrying round shields and long spears.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "ks2_ancient_greece::3::A"
+          ],
+          "historianNote": "True Clue! Source A is a painted Greek clay jar showing armoured citizen hoplites wearing crested bronze helmets and holding round shields and long spears."
+        },
+        {
+          "id": "s2",
+          "text": "Athenian admiral Themistocles persuaded Athens to build 50 giant iron warships for the Greek navy.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "ks2_ancient_greece::3::C"
+          ],
+          "historianNote": "Fact Mistake! Source C tells us that clever Athenian leader Themistocles persuaded Athens to build 200 wooden triremes, not 50 iron warships.",
+          "correctedSentence": "Athenian admiral Themistocles persuaded Athens to build 200 wooden triremes for the Greek navy."
+        },
+        {
+          "id": "s3",
+          "text": "Every ancient fighter wore a bronze helmet and only fought with a spear, never carrying a bow and arrows.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ],
+          "validSourceUids": [
+            "ks2_ancient_greece::3::B"
+          ],
+          "historianNote": "Goes Too Far! Words like 'every', 'only', and 'never' go too far. Source B shows elite Persian Immortals wearing twisted headbands and carrying curved bows and arrow quivers as well as spears.",
+          "correctedSentence": "While Greek hoplites wore bronze helmets and fought with spears, elite Persian Immortals wore twisted headbands and carried curved bows, arrow quivers, and spears."
+        },
+        {
+          "id": "s4",
+          "text": "Because we have a marble bust of Admiral Themistocles and colourful palace bricks showing Persian royal guards, we know everything about how ordinary people felt during the wars.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "ks2_ancient_greece::3::B",
+            "ks2_ancient_greece::3::C"
+          ],
+          "historianNote": "Missing Voice! Source B and Source C focus on a famous admiral and elite royal guards, leaving out the voices of women, children, shipbuilders, and ordinary families who lived through the wars.",
+          "correctedSentence": "Our clues show famous leaders like Themistocles and elite royal guards, so we need more clues to hear from ordinary workers, women, and children during the wars."
+        }
+      ]
+    },
+    {
+      "id": "ks2_ancient_greece_l6_clue",
+      "unitId": "ks2_ancient_greece",
+      "keyStage": "KS2",
+      "unitLabel": "KS2 Ancient Greece",
+      "lessonIndex": 5,
+      "lessonId": "lesson_6",
+      "lessonLabel": "Enquiry 6: Alexander the Great & Greece’s Legacy Today (336–146 BC)",
+      "title": "Can you spot the robot's mistakes about Alexander's world?",
+      "examLink": "",
+      "missingVoicesPrompt": "These grand coins, statues, and building charts show famous rulers and big designs, so whose everyday stories are missing from our clues?",
+      "sourceUids": [
+        "ks2_ancient_greece::5::A",
+        "ks2_ancient_greece::5::B",
+        "ks2_ancient_greece::5::C"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Source A shows young Alexander on a silver coin wearing the knotted lion-skin hood of the hero Heracles.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "ks2_ancient_greece::5::A"
+          ],
+          "historianNote": "True Clue! Source A is a silver four-drachma coin from around 325 BC showing young Alexander wearing Heracles's knotted lion-skin hood."
+        },
+        {
+          "id": "s2",
+          "text": "The bronze statue in Source B shows a rider wearing heavy leather boots on a horse standing completely still.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "ks2_ancient_greece::5::B"
+          ],
+          "historianNote": "Fact Mistake! Look closely at Source B. The young jockey is barefoot, and the racehorse is in a full gallop with its front hooves lifted off the ground.",
+          "correctedSentence": "The bronze statue in Source B shows a barefoot young jockey on a racehorse in a full gallop with its front hooves lifted off the ground."
+        },
+        {
+          "id": "s3",
+          "text": "Every Greek column top was always made in the exact same plain style, with no scrolls or leaves.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "validSourceUids": [
+            "ks2_ancient_greece::5::C"
+          ],
+          "historianNote": "Goes Too Far! Saying 'every' column was plain ignores Source C, which shows three different Greek styles: plain Doric, scrolled Ionic, and leafy Corinthian.",
+          "correctedSentence": "Greek builders did not use only one plain style; Source C shows plain Doric, scrolled Ionic, and leafy Corinthian column tops."
+        },
+        {
+          "id": "s4",
+          "text": "Because we have Alexander's royal silver coin, a famous bronze statue, and a fancy building chart, we already know everything about daily life in Ancient Greece.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "ks2_ancient_greece::5::A",
+            "ks2_ancient_greece::5::B",
+            "ks2_ancient_greece::5::C"
+          ],
+          "historianNote": "Missing Voice! These clues focus on a famous ruler, grand art, and fine buildings, leaving out the voices of ordinary families, women, children, and workers.",
+          "correctedSentence": "These clues tell us about a famous ruler, skilled art, and Greek buildings, but we need more clues to hear the voices of ordinary families, women, children, and workers."
+        }
+      ]
+    },
+    {
+      "id": "ks2_romans_l1_clue",
+      "unitId": "ks2_romans",
+      "keyStage": "KS2",
+      "unitLabel": "KS2 The Romans in Britain",
+      "lessonIndex": 0,
+      "lessonId": "lesson_1",
+      "lessonLabel": "Enquiry 1: Celtic Britain Before the Romans (c. 500 BC–AD 43)",
+      "title": "What was Celtic Britain really like before the Romans?",
+      "examLink": "",
+      "missingVoicesPrompt": "Whose voices are missing from these clues—such as the ordinary Celtic women, children, farmers, and builders who lived in roundhouses and dug Maiden Castle?",
+      "sourceUids": [
+        "ks2_romans::0::A",
+        "ks2_romans::0::B",
+        "ks2_romans::0::C"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "People in Iron Age Britain dug huge chalk-and-earth banks and deep ditches by hand at Maiden Castle in Dorset.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "ks2_romans::0::A"
+          ],
+          "historianNote": "True Clue! Source A shows the giant grass-covered chalk ramparts and deep V-shaped ditches at Maiden Castle, which were dug out by hand."
+        },
+        {
+          "id": "s2",
+          "text": "Celtic roundhouses had tall stone chimneys poking through the very top of their thatched roofs.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "ks2_romans::0::B"
+          ],
+          "historianNote": "Fact Mistake! Look closely at Source B: the roundhouse has wattle-and-daub walls and a steep thatched cone roof with no chimney and no hole at the top.",
+          "correctedSentence": "Celtic roundhouses had wattle-and-daub walls and a steep thatched cone roof with no chimney at the top."
+        },
+        {
+          "id": "s3",
+          "text": "In Iron Age Britain, people only ever used bronze for money and never had gold coins.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ],
+          "validSourceUids": [
+            "ks2_romans::0::C"
+          ],
+          "historianNote": "Goes Too Far! Saying 'only ever' and 'never' goes too far because Source C shows a Celtic gold stater coin and tells us Britons used both bronze and gold coins.",
+          "correctedSentence": "In Iron Age Britain, people used both bronze and gold coins for money."
+        },
+        {
+          "id": "s4",
+          "text": "Roman general Julius Caesar's account tells us the whole story of daily life for everyone in Celtic Britain.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "ks2_romans::0::C"
+          ],
+          "historianNote": "Missing Voice! Source C was written by Julius Caesar, a Roman general. It leaves out the voices of ordinary Celtic families, women, children, farmers, and workers who lived in Britain.",
+          "correctedSentence": "Julius Caesar's account gives a Roman general's view of Britain, so we need other clues to learn about ordinary Celtic families, women, children, and workers."
+        }
+      ]
+    },
+    {
+      "id": "ks2_romans_l4_clue",
+      "unitId": "ks2_romans",
+      "keyStage": "KS2",
+      "unitLabel": "KS2 The Romans in Britain",
+      "lessonIndex": 3,
+      "lessonId": "lesson_4",
+      "lessonLabel": "Enquiry 4: Hadrian's Wall & Frontier Soldiers (AD 122–400)",
+      "title": "Who really lived and worked along Hadrian's Wall?",
+      "examLink": "",
+      "missingVoicesPrompt": "Whose voices are still missing from these clues, such as children, local British villagers, or people who could not write letters or pay for carved tombstones?",
+      "sourceUids": [
+        "ks2_romans::3::A",
+        "ks2_romans::3::B",
+        "ks2_romans::3::C"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Hadrian's Wall was built from AD 122 with guarded stone milecastles perched along high rocky cliffs in Northumberland.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "ks2_romans::3::B"
+          ],
+          "historianNote": "True Clue! Source B shows the stone ruins of Milecastle 39, built from AD 122 along high rocky crags on Hadrian's Wall in Northumberland."
+        },
+        {
+          "id": "s2",
+          "text": "At Vindolanda Roman Fort, a wooden ink letter lists a parcel of heavy iron helmets and spears sent to a cold soldier.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "ks2_romans::3::A"
+          ],
+          "historianNote": "Fact Mistake! Source A shows the Vindolanda letter actually listed a cosy parcel of woollen socks, sandals, and underpants for a cold soldier, not iron helmets and spears.",
+          "correctedSentence": "At Vindolanda Roman Fort, a wooden ink letter lists a cosy parcel of woollen socks, sandals, and underpants sent to a cold soldier."
+        },
+        {
+          "id": "s3",
+          "text": "Every person living near Hadrian's Wall was a soldier who only worked on guard duty and never had time for friends or parties.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "validSourceUids": [
+            "ks2_romans::3::A",
+            "ks2_romans::3::C"
+          ],
+          "historianNote": "Goes Too Far! Words like 'every', 'only', and 'never' stretch the truth. Source A shows Claudia Severa inviting her best friend to a birthday party, and Source C shows families and freed people like Regina, Barates, and Victor lived beside the wall too.",
+          "correctedSentence": "Many soldiers guarded Hadrian's Wall, but clues also show families, friends, and freed people from across the world living nearby and enjoying birthday parties."
+        },
+        {
+          "id": "s4",
+          "text": "Looking at the stone ruins of Hadrian's Wall and its milecastles tells us the whole story of frontier life, so we do not need to look for clues about women, families, or ordinary people.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "ks2_romans::3::A",
+            "ks2_romans::3::B",
+            "ks2_romans::3::C"
+          ],
+          "historianNote": "Missing Voice! Stone ruins like Milecastle 39 in Source B only show the military side of the wall. Without personal clues like Claudia Severa's letter in Source A and the tombstones of Regina and Victor in Source C, we would miss the voices of women, families, and ordinary residents.",
+          "correctedSentence": "The stone ruins of Hadrian's Wall tell us about Roman defence, but we also need personal letters and tombstones to hear the voices of women, families, and ordinary people."
+        }
+      ]
+    },
+    {
+      "id": "ks2_romans_l6_clue",
+      "unitId": "ks2_romans",
+      "keyStage": "KS2",
+      "unitLabel": "KS2 The Romans in Britain",
+      "lessonIndex": 5,
+      "lessonId": "lesson_6",
+      "lessonLabel": "Enquiry 6: Farewell to the Legions & Roman Legacy (AD 410 & Beyond)",
+      "title": "Did the Romans really vanish without a trace?",
+      "examLink": "",
+      "missingVoicesPrompt": "These clues come from emperors, historians, and wealthy families, so whose everyday stories are missing from the end of Roman Britain?",
+      "sourceUids": [
+        "ks2_romans::5::A",
+        "ks2_romans::5::B",
+        "ks2_romans::5::C"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "In AD 410, Emperor Honorius wrote letters telling British towns that they had to guard themselves.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "ks2_romans::5::A"
+          ],
+          "historianNote": "True Clue! Source A shares Zosimus's account of AD 410, which explains that Emperor Honorius wrote to British cities warning them to protect themselves."
+        },
+        {
+          "id": "s2",
+          "text": "The Hoxne Hoard pepper pot was made of cheap clay and was buried all on its own in Suffolk.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "ks2_romans::5::B"
+          ],
+          "historianNote": "Fact Mistake! Check Source B closely. The pepper pot was made of gleaming silver with golden trim, and it was buried inside an oak chest with over 15,000 coins.",
+          "correctedSentence": "The Hoxne Hoard pepper pot was made of silver with golden trim and was buried in an oak chest with over 15,000 coins in Suffolk."
+        },
+        {
+          "id": "s3",
+          "text": "After the Roman armies left, every single Roman stone building in Britain crumbled away and disappeared.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ],
+          "validSourceUids": [
+            "ks2_romans::5::C"
+          ],
+          "historianNote": "Goes Too Far! Saying 'every single' Roman building disappeared is too sweeping. Source C shows the ten-sided Roman stone corner tower at York is still standing tall nearly 1,700 years after it was built.",
+          "correctedSentence": "Although many Roman buildings faded away, some strong stone landmarks like the ten-sided tower in York are still standing today."
+        },
+        {
+          "id": "s4",
+          "text": "Emperor Honorius's letter and the Hoxne Hoard treasure tell us the complete story of how everyone in Britain felt when Roman rule ended.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "ks2_romans::5::A",
+            "ks2_romans::5::B"
+          ],
+          "historianNote": "Missing Voice! Source A comes from an emperor and a historian, and Source B belonged to a wealthy household. These clues leave out ordinary workers, farmers, and children living in Britain.",
+          "correctedSentence": "Emperor Honorius's letter and the Hoxne Hoard show how rulers and rich families reacted, but they leave out the voices of ordinary people and children."
+        }
+      ]
+    },
+    {
+      "id": "ks2_anglo_saxons_vikings_l1_clue",
+      "unitId": "ks2_anglo_saxons_vikings",
+      "keyStage": "KS2",
+      "unitLabel": "KS2 Anglo-Saxons & Vikings",
+      "lessonIndex": 0,
+      "lessonId": "lesson_1",
+      "lessonLabel": "Enquiry 1: Angles, Saxons & Jutes Settle in Britain (c. AD 410–600)",
+      "title": "What did the first Anglo-Saxon settlers really leave behind?",
+      "examLink": "",
+      "missingVoicesPrompt": "Whose everyday voices and stories are missing when we only read a monk's book and look at precious brooches and feast cups?",
+      "sourceUids": [
+        "ks2_anglo_saxons_vikings::0::A",
+        "ks2_anglo_saxons_vikings::0::B",
+        "ks2_anglo_saxons_vikings::0::C"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "According to the monk Bede, three seafaring peoples called the Angles, Saxons, and Jutes sailed across the North Sea to settle in Britain.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "ks2_anglo_saxons_vikings::0::A"
+          ],
+          "historianNote": "True Clue! Source A quotes the monk Bede from AD 731, who explains that the Angles, Saxons, and Jutes sailed across the North Sea to settle new kingdoms across Britain."
+        },
+        {
+          "id": "s2",
+          "text": "Anglo-Saxon glass claw beakers had wide, flat bottoms so guests could easily rest them on the table during feasts.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "ks2_anglo_saxons_vikings::0::C"
+          ],
+          "historianNote": "Fact Mistake! Source C shows that a glass claw beaker had a tiny, narrow, rounded base so drinkers could not put it down while it was still full.",
+          "correctedSentence": "Anglo-Saxon glass claw beakers had tiny, rounded bases so drinkers could not put them down while they were full."
+        },
+        {
+          "id": "s3",
+          "text": "Every Anglo-Saxon settler only used plain wood and never owned bright, finely decorated objects.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "validSourceUids": [
+            "ks2_anglo_saxons_vikings::0::B",
+            "ks2_anglo_saxons_vikings::0::C"
+          ],
+          "historianNote": "Goes Too Far! Saying 'every' and 'never' is too sweeping. Source B shows a gleaming gold-coated bronze brooch with spiral carvings, and Source C shows a delicate blown-glass claw beaker made for feasts.",
+          "correctedSentence": "Although Anglo-Saxons built timber village houses, some people also owned finely crafted treasures such as gold-coated brooches and blown-glass claw beakers."
+        },
+        {
+          "id": "s4",
+          "text": "Reading Bede's account and looking at rich gold-coated brooches and feast beakers tells us the whole story of daily life for everyone in early Anglo-Saxon Britain.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "ks2_anglo_saxons_vikings::0::A",
+            "ks2_anglo_saxons_vikings::0::B",
+            "ks2_anglo_saxons_vikings::0::C"
+          ],
+          "historianNote": "Missing Voice! A monk's writing and grand objects like gold-coated brooches and glass feast beakers do not tell us the whole story. We still do not hear the voices of ordinary villagers, women, children, or the craftworkers who made these things.",
+          "correctedSentence": "Bede's writing and precious artefacts give us great clues about early Anglo-Saxon settlers, but they leave out the everyday voices of ordinary families, children, and craftworkers."
+        }
+      ]
+    },
+    {
+      "id": "ks2_anglo_saxons_vikings_l4_clue",
+      "unitId": "ks2_anglo_saxons_vikings",
+      "keyStage": "KS2",
+      "unitLabel": "KS2 Anglo-Saxons & Vikings",
+      "lessonIndex": 3,
+      "lessonId": "lesson_4",
+      "lessonLabel": "Enquiry 4: Alfred the Great, Burhs & The Danelaw (AD 871–899)",
+      "title": "What do the clues really tell us about King Alfred?",
+      "examLink": "",
+      "missingVoicesPrompt": "Whose voices are missing when most of our clues were ordered by King Alfred himself?",
+      "sourceUids": [
+        "ks2_anglo_saxons_vikings::3::A",
+        "ks2_anglo_saxons_vikings::3::B",
+        "ks2_anglo_saxons_vikings::3::C"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "After Guthrum's surprise winter attack in AD 878, King Alfred hid in the marshes before rallying his warriors to win at Edington.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "ks2_anglo_saxons_vikings::3::A"
+          ],
+          "historianNote": "True Clue! Source A, the Anglo-Saxon Chronicle for AD 878, explains that King Alfred refused to give up, hid in the marshes, and then led his warriors to victory at Edington."
+        },
+        {
+          "id": "s2",
+          "text": "King Alfred's silver pennies stamped him only as 'King of Wessex' because he did not claim to rule any other Saxons.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "ks2_anglo_saxons_vikings::3::B"
+          ],
+          "historianNote": "Fact Mistake! Source B shows that King Alfred's silver penny actually reads 'AELFRED REX SAXONUM' — 'Alfred, King of the Saxons' — not just King of Wessex.",
+          "correctedSentence": "King Alfred's silver pennies stamped him as 'Alfred, King of the Saxons' rather than only King of Wessex."
+        },
+        {
+          "id": "s3",
+          "text": "In King Alfred's kingdom, all important books were kept only in Latin so people could never read them in Old English.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ],
+          "validSourceUids": [
+            "ks2_anglo_saxons_vikings::3::C"
+          ],
+          "historianNote": "Goes Too Far! Saying 'all' books stayed 'only' in Latin goes too far. Source C shows King Alfred translated important Latin books into everyday Old English and ordered the crystal Alfred Jewel as a reading pointer.",
+          "correctedSentence": "Although many books were written in Latin, King Alfred had important books translated into everyday Old English so more people could understand them."
+        },
+        {
+          "id": "s4",
+          "text": "Because we have King Alfred's royal chronicle, silver coins, and gold jewel, these clues tell us the whole story of everyday life in his kingdom.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "ks2_anglo_saxons_vikings::3::A",
+            "ks2_anglo_saxons_vikings::3::B",
+            "ks2_anglo_saxons_vikings::3::C"
+          ],
+          "historianNote": "Missing Voice! Sources A, B, and C were all made for King Alfred and his court. They leave out the voices of ordinary farmers, craftspeople, women, children, and Danish families living in the land.",
+          "correctedSentence": "King Alfred's chronicle, coins, and jewel give us a royal view of his reign, so we also need other clues to hear the voices of ordinary people, women, and children."
+        }
+      ]
+    },
+    {
+      "id": "ks2_anglo_saxons_vikings_l6_clue",
+      "unitId": "ks2_anglo_saxons_vikings",
+      "keyStage": "KS2",
+      "unitLabel": "KS2 Anglo-Saxons & Vikings",
+      "lessonIndex": 5,
+      "lessonId": "lesson_6",
+      "lessonLabel": "Enquiry 6: Aethelflaed, Athelstan, Cnut & 1066 (AD 900–1066)",
+      "title": "Did our robot historian get England's kings right?",
+      "examLink": "",
+      "missingVoicesPrompt": "Whose voices and daily lives are missing when our clues mostly show powerful kings and grand royal scenes?",
+      "sourceUids": [
+        "ks2_anglo_saxons_vikings::5::A",
+        "ks2_anglo_saxons_vikings::5::B",
+        "ks2_anglo_saxons_vikings::5::C"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "The victory poem in the Anglo-Saxon Chronicle celebrates King Athelstan and his brother Edmund winning a battle at Brunanburh.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "ks2_anglo_saxons_vikings::5::A"
+          ],
+          "historianNote": "True Clue! Source A's victory poem praises King Athelstan and Prince Edmund for smashing through the northern invaders' wooden shield wall at Brunanburh in AD 937."
+        },
+        {
+          "id": "s2",
+          "text": "When Harold Godwinson was crowned King of England in 1066, the Bayeux Tapestry shows crowds cheering happily at a rainbow in the sky.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "ks2_anglo_saxons_vikings::5::C"
+          ],
+          "historianNote": "Fact Mistake! Source C shows worried crowds pointing up at blazing Halley's Comet in January 1066 as a warning of danger ahead, not cheering at a rainbow.",
+          "correctedSentence": "When Harold Godwinson was crowned King of England in 1066, the Bayeux Tapestry shows worried crowds pointing up at Halley's Comet as a warning of danger."
+        },
+        {
+          "id": "s3",
+          "text": "Every Danish ruler of England only cared about Denmark and never promised to rule the English people fairly.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ],
+          "validSourceUids": [
+            "ks2_anglo_saxons_vikings::5::B"
+          ],
+          "historianNote": "Goes Too Far! Saying 'every' and 'never' is too sweeping. Source B shows that in AD 1027, Danish King Cnut wrote to the English people promising to rule fairly and keep peaceful laws.",
+          "correctedSentence": "In AD 1027, Danish King Cnut wrote to both nobles and ordinary families in England, promising to rule fairly and keep peaceful laws."
+        },
+        {
+          "id": "s4",
+          "text": "Royal portraits, kings' letters, and grand tapestries tell us the whole story of life in England under Athelstan, Cnut, and Harold.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "ks2_anglo_saxons_vikings::5::A",
+            "ks2_anglo_saxons_vikings::5::B",
+            "ks2_anglo_saxons_vikings::5::C"
+          ],
+          "historianNote": "Missing Voice! These royal clues focus on kings like Athelstan, Cnut, and Harold, leaving out the voices of ordinary families, women, children, and workers.",
+          "correctedSentence": "Royal portraits, letters, and tapestries tell us about kings like Athelstan, Cnut, and Harold, but they leave out the voices and daily lives of ordinary people."
+        }
+      ]
+    },
+    {
+      "id": "ks2_early_islamic_baghdad_l1_clue",
+      "unitId": "ks2_early_islamic_baghdad",
+      "keyStage": "KS2",
+      "unitLabel": "KS2 Early Islamic Civilisation",
+      "lessonIndex": 0,
+      "lessonId": "lesson_1",
+      "lessonLabel": "Enquiry 1: Building the Round City of Baghdad (AD 750–900)",
+      "title": "Can you spot the robot's mistakes about early Islamic Baghdad?",
+      "examLink": "",
+      "missingVoicesPrompt": "These clues show grand buildings and a caliph's gold coin, so whose everyday voices are missing?",
+      "sourceUids": [
+        "ks2_early_islamic_baghdad::0::A",
+        "ks2_early_islamic_baghdad::0::B",
+        "ks2_early_islamic_baghdad::0::C"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "The surviving medieval Abbasid gate called Bab al-Wastani in Baghdad was built from millions of pale tan river-clay bricks.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "ks2_early_islamic_baghdad::0::B"
+          ],
+          "historianNote": "True Clue! Source B shows that Bab al-Wastani in Baghdad is made from millions of pale tan baked river-clay bricks."
+        },
+        {
+          "id": "s2",
+          "text": "In AD 787, Caliph Harun al-Rashid put a portrait of his own face on the front of the gold dinar coin.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "ks2_early_islamic_baghdad::0::C"
+          ],
+          "historianNote": "Fact Mistake! Source C shows that the AD 787 gold dinar has no ruler's portrait on either side, only neat Arabic lettering.",
+          "correctedSentence": "In AD 787, the pure gold Abbasid dinar minted under Caliph Harun al-Rashid carried neat Arabic lettering and no ruler's portrait."
+        },
+        {
+          "id": "s3",
+          "text": "Every early Islamic building was made of plain tan brick and never had colourful tiles or gold decoration.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ],
+          "validSourceUids": [
+            "ks2_early_islamic_baghdad::0::A",
+            "ks2_early_islamic_baghdad::0::B"
+          ],
+          "historianNote": "Goes Too Far! While Source B is pale tan brick, Source A shows the Dome of the Rock gleaming with a golden dome and blue, turquoise, and gold tiles.",
+          "correctedSentence": "Some buildings like Bab al-Wastani were made of pale tan brick, while other early Islamic buildings like the Dome of the Rock had golden domes and colourful tiles."
+        },
+        {
+          "id": "s4",
+          "text": "These grand buildings and gold coins tell us everything about how ordinary workers, women, and children lived in early Islamic Baghdad.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "ks2_early_islamic_baghdad::0::A",
+            "ks2_early_islamic_baghdad::0::B",
+            "ks2_early_islamic_baghdad::0::C"
+          ],
+          "historianNote": "Missing Voice! These clues show a grand shrine, a brick city gate, and a caliph's gold coin, leaving out the everyday lives of brickmakers, builders, women, and children.",
+          "correctedSentence": "These clues show grand buildings and a caliph's gold coin, but we need other clues to hear the voices of ordinary workers, women, and children."
+        }
+      ]
+    },
+    {
+      "id": "ks2_early_islamic_baghdad_l4_clue",
+      "unitId": "ks2_early_islamic_baghdad",
+      "keyStage": "KS2",
+      "unitLabel": "KS2 Early Islamic Civilisation",
+      "lessonIndex": 3,
+      "lessonId": "lesson_4",
+      "lessonLabel": "Enquiry 4: Silk Road Caravans, Dhows & Viking Coins (c. AD 850–1000)",
+      "title": "How far did Baghdad's traders, ships and silver coins travel?",
+      "examLink": "",
+      "missingVoicesPrompt": "Whose everyday stories and voices are missing from these clues about luxury flasks, silver coins and sailing ships?",
+      "sourceUids": [
+        "ks2_early_islamic_baghdad::3::A",
+        "ks2_early_islamic_baghdad::3::B",
+        "ks2_early_islamic_baghdad::3::C"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Pure silver Abbasid dirham coins stamped with Arabic script travelled so far that the same coin type has been dug up in Viking hoards near York.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "ks2_early_islamic_baghdad::3::C"
+          ],
+          "historianNote": "True Clue! Source C shows a pure silver Abbasid dirham coin with crisp Arabic script, and the caption explains that this exact coin type has been dug up in Viking hoards near York."
+        },
+        {
+          "id": "s2",
+          "text": "The perfume flask in Source A is a round clay bottle with a wide opening, made by Viking potters.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "ks2_early_islamic_baghdad::3::A"
+          ],
+          "historianNote": "Fact Mistake! Look closely at Source A: it is a small square-sided glass flask with a narrow round neck opening, crafted in Iraq or Persia, not a clay bottle made by Vikings.",
+          "correctedSentence": "The perfume flask in Source A is a small square-sided glass bottle with a narrow round neck, crafted in Iraq or Persia."
+        },
+        {
+          "id": "s3",
+          "text": "Every person aboard the Arab dhow ship in Source B was a turbaned traveller relaxing inside the arched cabin windows.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ],
+          "validSourceUids": [
+            "ks2_early_islamic_baghdad::3::B"
+          ],
+          "historianNote": "Goes Too Far! Saying 'every person' stretches the clue too far. Source B shows six turbaned travellers peering from cabin windows, but it also shows barefoot sailors working hard to haul ropes and check the mast lookout.",
+          "correctedSentence": "Source B shows six turbaned travellers peering from cabin windows, alongside barefoot sailors hauling ropes and checking the mast lookout."
+        },
+        {
+          "id": "s4",
+          "text": "These fine glass flasks, silver coins and painted merchant ships tell us the complete story of early Islamic trade, so we do not need to hear from anyone else.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "ks2_early_islamic_baghdad::3::A",
+            "ks2_early_islamic_baghdad::3::B",
+            "ks2_early_islamic_baghdad::3::C"
+          ],
+          "historianNote": "Missing Voice! These clues show luxury goods, silver coins and merchants at sea, but they leave out the voices of ordinary glassmakers, coin-stampers, barefoot sailors, women and children whose daily work kept trade moving.",
+          "correctedSentence": "These clues tell us a lot about luxury trade, ships and silver coins, but we would need more clues to hear the voices of ordinary craftspeople, sailors, women and children."
+        }
+      ]
+    },
+    {
+      "id": "ks2_early_islamic_baghdad_l6_clue",
+      "unitId": "ks2_early_islamic_baghdad",
+      "keyStage": "KS2",
+      "unitLabel": "KS2 Early Islamic Civilisation",
+      "lessonIndex": 5,
+      "lessonId": "lesson_6",
+      "lessonLabel": "Enquiry 6: The 1258 Siege of Baghdad & Surviving Ideas",
+      "title": "Did Baghdad's great ideas disappear after the siege?",
+      "examLink": "",
+      "missingVoicesPrompt": "Whose everyday stories and voices are missing from these clues about soldiers, scholars, and science books?",
+      "sourceUids": [
+        "ks2_early_islamic_baghdad::5::A",
+        "ks2_early_islamic_baghdad::5::B",
+        "ks2_early_islamic_baghdad::5::C"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Arabic medical books included detailed diagrams mapping the human eye, its six muscles, and the optic nerve.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "ks2_early_islamic_baghdad::5::C"
+          ],
+          "historianNote": "True Clue! Source C shows a c. AD 1200 Arabic book with neat labels for the round eyeball, six pink muscles, and thick black optic nerve."
+        },
+        {
+          "id": "s2",
+          "text": "In the AD 1307 painting, siege soldiers used metal cannons to knock down the high brick walls.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "ks2_early_islamic_baghdad::5::A"
+          ],
+          "historianNote": "Fact Mistake! Source A shows soldiers pulling ropes on a tall wooden trebuchet beside stacked round stones, not metal cannons.",
+          "correctedSentence": "In the AD 1307 painting, siege soldiers pulled ropes on a tall wooden trebuchet to hurl round stones at the high brick walls."
+        },
+        {
+          "id": "s3",
+          "text": "Only Muslim scholars translated Arabic books in the medieval city of Toledo.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ],
+          "validSourceUids": [
+            "ks2_early_islamic_baghdad::5::B"
+          ],
+          "historianNote": "Goes Too Far! Saying 'only' misses the truth because Source B explains that Muslim, Jewish, and Christian scholars all translated Arabic books into Latin in Toledo.",
+          "correctedSentence": "In the medieval city of Toledo, Muslim, Jewish, and Christian scholars translated Arabic books into Latin."
+        },
+        {
+          "id": "s4",
+          "text": "These battle paintings and scholar clues tell the whole story of medieval life, so we do not need to hear from ordinary families.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "ks2_early_islamic_baghdad::5::A",
+            "ks2_early_islamic_baghdad::5::B",
+            "ks2_early_islamic_baghdad::5::C"
+          ],
+          "historianNote": "Missing Voice! Sources A, B, and C focus on soldiers, scholars, and science books, leaving out ordinary families, women, children, and everyday workers.",
+          "correctedSentence": "These clues tell us about sieges, scholars, and science, but they leave out the voices of ordinary families, women, children, and workers."
+        }
+      ]
+    },
+    {
+      "id": "ks2_kingdom_of_benin_l1_clue",
+      "unitId": "ks2_kingdom_of_benin",
+      "keyStage": "KS2",
+      "unitLabel": "KS2 The Kingdom of Benin",
+      "lessonIndex": 0,
+      "lessonId": "lesson_1",
+      "lessonLabel": "Enquiry 1: Rainforest Kingdom — Ogiso Rulers, Red-Earth Walls and Anglo-Saxon Contrast (c. AD 900–1180)",
+      "title": "What do Benin’s clues really tell us about early life?",
+      "examLink": "",
+      "missingVoicesPrompt": "Whose stories and everyday work are missing from these royal objects and fruit clues?",
+      "sourceUids": [
+        "ks2_kingdom_of_benin::0::A",
+        "ks2_kingdom_of_benin::0::B",
+        "ks2_kingdom_of_benin::0::C"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Skilled craftspeople in Benin City shaped warm red clay into commemorative heads with thick beaded collars and tall caps.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "ks2_kingdom_of_benin::0::B"
+          ],
+          "historianNote": "True Clue! Source B shows a fired red-clay head from Benin City wearing four thick rings of collar beads and a tall, pointed cap."
+        },
+        {
+          "id": "s2",
+          "text": "Benin’s ceremonial eben swords were made of plain wood with narrow, straight blades.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "ks2_kingdom_of_benin::0::C"
+          ],
+          "historianNote": "Fact Mistake! Source C shows that eben dancing swords were forged from iron, with wide leaf-shaped blades decorated with rows of tiny holes.",
+          "correctedSentence": "Benin’s ceremonial eben swords were forged from iron with wide, leaf-shaped blades pierced with rows of tiny decorative holes."
+        },
+        {
+          "id": "s3",
+          "text": "Craftspeople in Benin City only ever worked with red clay to make special objects.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ],
+          "validSourceUids": [
+            "ks2_kingdom_of_benin::0::B",
+            "ks2_kingdom_of_benin::0::C"
+          ],
+          "historianNote": "Goes Too Far! Saying 'only ever' ignores other clues. Source B shows red clay from the brass-casters’ quarter, and Source C proves Benin’s royal blacksmiths also forged iron swords.",
+          "correctedSentence": "Craftspeople in Benin City worked with different materials, including red clay for sculpted heads and iron for ceremonial swords."
+        },
+        {
+          "id": "s4",
+          "text": "These royal clay heads and ceremonial swords tell us the whole story of daily life for everyone in early Benin.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "ks2_kingdom_of_benin::0::A",
+            "ks2_kingdom_of_benin::0::B",
+            "ks2_kingdom_of_benin::0::C"
+          ],
+          "historianNote": "Missing Voice! Sources B and C show royal ceremonies and skilled guilds, and Source A shows palm fruit, but these clues do not let us hear directly from ordinary families, farmers, women, or children.",
+          "correctedSentence": "These clues tell us about oil-palm harvests, royal ceremonies, and skilled guilds, but they leave out the voices and everyday stories of ordinary families, farmers, women, and children."
+        }
+      ]
+    },
+    {
+      "id": "ks2_kingdom_of_benin_l4_clue",
+      "unitId": "ks2_kingdom_of_benin",
+      "keyStage": "KS2",
+      "unitLabel": "KS2 The Kingdom of Benin",
+      "lessonIndex": 3,
+      "lessonId": "lesson_4",
+      "lessonLabel": "Enquiry 4: Sacred Court Rituals — The Oba, Queen Mother Idia and Everyday Edo Life (c. AD 1500–1700)",
+      "title": "What do royal Benin treasures tell us—and what do they miss?",
+      "examLink": "",
+      "missingVoicesPrompt": "Whose everyday stories and voices in the Kingdom of Benin are missing from these royal palace clues?",
+      "sourceUids": [
+        "ks2_kingdom_of_benin::3::A",
+        "ks2_kingdom_of_benin::3::B",
+        "ks2_kingdom_of_benin::3::C"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "The royal palace in Benin City displayed a solid cast brass leopard sculpture covered with raised ring-shaped spots.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "ks2_kingdom_of_benin::3::A"
+          ],
+          "historianNote": "True Clue! Source A shows a solid cast brass leopard with raised ring-shaped spots that stood inside the Oba's palace in Benin City."
+        },
+        {
+          "id": "s2",
+          "text": "Queen Mother Idia's royal belt mask was made of solid brass and showed tiny leopards along her crown.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "ks2_kingdom_of_benin::3::B"
+          ],
+          "historianNote": "Fact Mistake! Source B shows that Queen Mother Idia's belt mask was carved from elephant ivory, not brass, and her crown features tiny bearded Portuguese heads.",
+          "correctedSentence": "Queen Mother Idia's royal belt mask was carved from elephant ivory and featured tiny bearded Portuguese heads along her crown."
+        },
+        {
+          "id": "s3",
+          "text": "Every royal object in the Benin court was made only from cast brass and never used other materials like ivory or iron.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ],
+          "validSourceUids": [
+            "ks2_kingdom_of_benin::3::B",
+            "ks2_kingdom_of_benin::3::C"
+          ],
+          "historianNote": "Goes Too Far! Saying 'only' and 'never' is too sweeping because Source B is carved from elephant ivory with iron bars, and Source C has a hanging iron clapper.",
+          "correctedSentence": "Benin royal craftspeople used cast brass for objects like leopards and altar bells, but they also worked with elephant ivory and iron."
+        },
+        {
+          "id": "s4",
+          "text": "These three royal palace treasures tell us everything we need to know about everyday life for all Edo people in the Kingdom of Benin.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "ks2_kingdom_of_benin::3::A",
+            "ks2_kingdom_of_benin::3::B",
+            "ks2_kingdom_of_benin::3::C"
+          ],
+          "historianNote": "Missing Voice! Sources A, B, and C are precious royal court treasures, so they leave out the daily lives of ordinary Edo farmers, market traders, craftspeople, and children.",
+          "correctedSentence": "These three royal treasures give us great clues about sacred rituals and palace life, but we need other clues to learn about everyday Edo families and workers."
+        }
+      ]
+    },
+    {
+      "id": "ks2_kingdom_of_benin_l6_clue",
+      "unitId": "ks2_kingdom_of_benin",
+      "keyStage": "KS2",
+      "unitLabel": "KS2 The Kingdom of Benin",
+      "lessonIndex": 5,
+      "lessonId": "lesson_6",
+      "lessonLabel": "Enquiry 6: 1897 British Invasion, Looted Bronzes and Living Edo Heritage Today (1897–Present)",
+      "title": "What happened to Benin's treasures in 1897 and today?",
+      "examLink": "",
+      "missingVoicesPrompt": "Whose voices and everyday experiences from Benin City are missing from these three clues?",
+      "sourceUids": [
+        "ks2_kingdom_of_benin::5::A",
+        "ks2_kingdom_of_benin::5::B",
+        "ks2_kingdom_of_benin::5::C"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "In February 1897, British officers seized hundreds of Benin brass plaques and heads from the burned Oba's palace.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "ks2_kingdom_of_benin::5::A"
+          ],
+          "historianNote": "True Clue! Source A shows three British officers sitting behind rows of hundreds of looted brass plaques and heads in the burned Oba's palace courtyard on 18 February 1897."
+        },
+        {
+          "id": "s2",
+          "text": "The British soldiers visited Benin City peacefully in 1897 and did not damage or burn any buildings.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "ks2_kingdom_of_benin::5::B",
+            "ks2_kingdom_of_benin::5::A"
+          ],
+          "historianNote": "Fact Mistake! Source B shows thick dark smoke billowing from burning thatched roofs in Benin City in 1897, and Source A shows charred wooden roof beams in the burned Oba's palace.",
+          "correctedSentence": "In 1897, British soldiers attacked Benin City, leaving compounds and the Oba's palace burning and charred."
+        },
+        {
+          "id": "s3",
+          "text": "After 1897, Benin's brass-makers never cast brass plaques again and no sacred treasures were ever returned.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ],
+          "validSourceUids": [
+            "ks2_kingdom_of_benin::5::C"
+          ],
+          "historianNote": "Goes Too Far! Saying 'never' and 'no' ignores Source C, a bright golden brass plaque cast in 2021 by modern Igun Street master Phil Omodamwen to celebrate the return of sacred coral regalia to Oba Akenzua II.",
+          "correctedSentence": "Even after 1897, Igun Street brass-makers kept their craft alive, and in 2021 Phil Omodamwen cast a brass plaque celebrating the return of sacred coral regalia to Oba Akenzua II."
+        },
+        {
+          "id": "s4",
+          "text": "These photographs of British soldiers and the royal brass plaque tell the whole story of how everyone in Benin City felt.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "ks2_kingdom_of_benin::5::A",
+            "ks2_kingdom_of_benin::5::B",
+            "ks2_kingdom_of_benin::5::C"
+          ],
+          "historianNote": "Missing Voice! These clues focus on British officers, a soldier, and Oba Akenzua II. They leave out the voices of ordinary Edo families, women, children, and workers living in Benin City.",
+          "correctedSentence": "These clues show British soldiers and royal regalia, but they leave out the voices of ordinary Edo families, women, children, and workers in Benin City."
+        }
+      ]
+    },
+    {
+      "id": "ks2_maya_civilisation_l1_clue",
+      "unitId": "ks2_maya_civilisation",
+      "keyStage": "KS2",
+      "unitLabel": "KS2 The Ancient Maya",
+      "lessonIndex": 0,
+      "lessonId": "lesson_1",
+      "lessonLabel": "Enquiry 1: Stone Cities in the Rainforest (c. 2000 BC–AD 600)",
+      "title": "How did ancient Maya families farm and build homes?",
+      "examLink": "",
+      "missingVoicesPrompt": "Whose own words and daily stories are missing from these diagrams, cobs, and photographs of Maya life?",
+      "sourceUids": [
+        "ks2_maya_civilisation::0::A",
+        "ks2_maya_civilisation::0::B",
+        "ks2_maya_civilisation::0::C"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Maya farmers planted tall maize stalks, climbing bean vines, and broad-leaved squash together in the same small earth mound.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "ks2_maya_civilisation::0::B"
+          ],
+          "historianNote": "True Clue! Source B shows all three crops sharing one small earth mound in Three Sisters companion planting."
+        },
+        {
+          "id": "s2",
+          "text": "Traditional Yucatec Maya family houses had square brick walls and flat stone roofs.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "ks2_maya_civilisation::0::C"
+          ],
+          "historianNote": "Fact Mistake! Source C is a 1913 photograph showing a rounded family house with vertical pole walls and a steep, thick palm-thatch roof, while stacked limestone was used for the yard wall.",
+          "correctedSentence": "Traditional Yucatec Maya family houses were rounded, with vertical pole walls, steep palm-thatch roofs, and stacked limestone yard walls."
+        },
+        {
+          "id": "s3",
+          "text": "All Mesoamerican maize cobs grown by Maya farmers were bright yellow.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ],
+          "validSourceUids": [
+            "ks2_maya_civilisation::0::A"
+          ],
+          "historianNote": "Goes Too Far! Saying 'all' maize was yellow misses the clue in Source A, which shows glossy kernels in crimson red, purple-black, yellow, and creamy white.",
+          "correctedSentence": "Maya farmers grew multi-coloured Mesoamerican maize cobs with kernels in yellow, red, purple-black, and creamy white."
+        },
+        {
+          "id": "s4",
+          "text": "This botanical diagram and 1913 photograph tell us the whole story of Maya village life, so we do not need to hear from the ordinary farmers, women, or children who lived there.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "ks2_maya_civilisation::0::B",
+            "ks2_maya_civilisation::0::C"
+          ],
+          "historianNote": "Missing Voice! Sources B and C show crops and a family house, but they do not let us hear the thoughts, stories, or daily experiences of the ordinary villagers, women, and children themselves.",
+          "correctedSentence": "This botanical diagram and 1913 photograph show us how Maya crops and homes looked, but we still miss the own words and voices of the ordinary farmers, women, and children."
+        }
+      ]
+    },
+    {
+      "id": "ks2_maya_civilisation_l4_clue",
+      "unitId": "ks2_maya_civilisation",
+      "keyStage": "KS2",
+      "unitLabel": "KS2 The Ancient Maya",
+      "lessonIndex": 3,
+      "lessonId": "lesson_4",
+      "lessonLabel": "Enquiry 4: Maize Tortillas, Frothy Cacao & Pok-ta-Pok (c. AD 600–900)",
+      "title": "Did the Maya drink sweet chocolate and play easy ballgames?",
+      "examLink": "",
+      "missingVoicesPrompt": "Whose voices are missing when our clues mostly show a lord's carved beaker and a giant stone ballcourt ring?",
+      "sourceUids": [
+        "ks2_maya_civilisation::3::A",
+        "ks2_maya_civilisation::3::B",
+        "ks2_maya_civilisation::3::C"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Maya people poured bitter, chilli-spiced chocolate from a height into tall clay beakers to whip up thick foam.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "ks2_maya_civilisation::3::A"
+          ],
+          "historianNote": "True Clue! Source A shows a tall carved clay beaker made for pouring bitter, chilli-spiced chocolate from a height to whip up thick foam."
+        },
+        {
+          "id": "s2",
+          "text": "The Pok-ta-Pok goal ring at Chichén Itzá was made of light wood and was tiny, no bigger than a child's hand.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "ks2_maya_civilisation::3::C"
+          ],
+          "historianNote": "Fact Mistake! Source C shows the Pok-ta-Pok ring at Chichén Itzá was carved from thick limestone, and a grown man could barely fit his shoulders inside the central opening.",
+          "correctedSentence": "The Pok-ta-Pok goal ring at Chichén Itzá was made of thick carved limestone, with a central opening wide enough for a grown man to barely fit his shoulders inside."
+        },
+        {
+          "id": "s3",
+          "text": "Only bitter flavours were found inside a ripe cacao pod, because every single part of the fruit tasted bitter.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ],
+          "validSourceUids": [
+            "ks2_maya_civilisation::3::B"
+          ],
+          "historianNote": "Goes Too Far! Saying 'only' and 'every single part' goes too far because Source B shows that ripe cacao pods had sweet white pulp surrounding the brown seeds inside.",
+          "correctedSentence": "Not every part of a ripe cacao pod was bitter, because sweet white pulp surrounded the prized brown seeds inside."
+        },
+        {
+          "id": "s4",
+          "text": "The carved lord's beaker and the grand Chichén Itzá ballcourt ring tell us everything about daily life for all Maya people.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "ks2_maya_civilisation::3::A",
+            "ks2_maya_civilisation::3::C"
+          ],
+          "historianNote": "Missing Voice! Source A shows a seated lord in a feathered headdress and Source C shows a grand ballcourt ring, so they leave out ordinary Maya families, farmers, women, and children.",
+          "correctedSentence": "The carved lord's beaker and the grand ballcourt ring show wealthy and famous parts of Maya life, but they leave out the voices of ordinary families, farmers, women, and children."
+        }
+      ]
+    },
+    {
+      "id": "ks2_maya_civilisation_l6_clue",
+      "unitId": "ks2_maya_civilisation",
+      "keyStage": "KS2",
+      "unitLabel": "KS2 The Ancient Maya",
+      "lessonIndex": 5,
+      "lessonId": "lesson_6",
+      "lessonLabel": "Enquiry 6: The AD 900 Mystery & Seven Million Living Maya",
+      "title": "Did the Maya really vanish? Check the robot's clues!",
+      "examLink": "",
+      "missingVoicesPrompt": "Think like a history detective: whose everyday voices and stories are missing from grand stone temples and sharp spear blades?",
+      "sourceUids": [
+        "ks2_maya_civilisation::5::A",
+        "ks2_maya_civilisation::5::B",
+        "ks2_maya_civilisation::5::C"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Building the 47-metre-tall Temple I at Tikal needed huge amounts of cut forest wood to burn lime plaster.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "ks2_maya_civilisation::5::A"
+          ],
+          "historianNote": "True Clue! Source A shows that Temple I rises 47 metres above Tikal's Great Plaza and needed vast amounts of felled forest timber to make lime plaster."
+        },
+        {
+          "id": "s2",
+          "text": "Maya craftspeople made their sharp blades and spear points out of shiny iron metal.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "ks2_maya_civilisation::5::B"
+          ],
+          "historianNote": "Fact Mistake! Source B shows that Classic Maya blades and spear points were chipped from black volcanic obsidian glass and pale flint, not metal.",
+          "correctedSentence": "Maya craftspeople chipped their sharp blades and spear points from black volcanic obsidian glass and pale flint."
+        },
+        {
+          "id": "s3",
+          "text": "All Maya people and their ancient weaving traditions vanished completely after AD 900.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ],
+          "validSourceUids": [
+            "ks2_maya_civilisation::5::C"
+          ],
+          "historianNote": "Goes Too Far! Saying 'all' Maya traditions vanished ignores Source C, which shows a living Maya woman in Guatemala weaving patterned cloth on a backstrap loom — an art over 2,000 years old.",
+          "correctedSentence": "Maya people and their traditions did not vanish; living Maya weavers in Guatemala still create patterned cloth on traditional backstrap looms today."
+        },
+        {
+          "id": "s4",
+          "text": "Looking at grand stone temples and sharp spear blades tells us everything we need to know about Maya life.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "ks2_maya_civilisation::5::A",
+            "ks2_maya_civilisation::5::B"
+          ],
+          "historianNote": "Missing Voice! Source A and Source B show mighty stone temples and weapons, but they leave out the everyday voices of ordinary builders, families, children, and women weavers.",
+          "correctedSentence": "Temples and weapons show grand building and fighting, so we also need clues like Source C to learn about ordinary Maya workers and women weavers."
+        }
+      ]
+    },
+    {
+      "id": "ks2_crime_and_punishment_l1_clue",
+      "unitId": "ks2_crime_and_punishment",
+      "keyStage": "KS2",
+      "unitLabel": "KS2 Crime and Punishment Through Time",
+      "lessonIndex": 0,
+      "lessonId": "lesson_1",
+      "lessonLabel": "Enquiry 1: Roman Law, Twelve Tables and Bath Curse Tablets (AD 43–410)",
+      "title": "How did Romans keep order and deal with crime?",
+      "examLink": "",
+      "missingVoicesPrompt": "Whose voices and everyday stories are missing when we only look at official Roman scales, big ruins, and secret curses?",
+      "sourceUids": [
+        "ks2_crime_and_punishment::0::A",
+        "ks2_crime_and_punishment::0::B",
+        "ks2_crime_and_punishment::0::C"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Roman town officials and merchants used bronze steelyard scales to check for honest weights at markets.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "ks2_crime_and_punishment::0::A"
+          ],
+          "historianNote": "True Clue! Source A shows a Roman bronze steelyard balance beam that town officials and merchants used to check honest weights."
+        },
+        {
+          "id": "s2",
+          "text": "Angry people at Bath painted their curses onto wooden boards and hung them outside the Roman amphitheatre.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "ks2_crime_and_punishment::0::C"
+          ],
+          "historianNote": "Fact Mistake! Source C shows the curse was scratched in Latin onto a thin grey sheet of Roman lead, then folded and dropped into Bath's hot spring.",
+          "correctedSentence": "Angry people at Bath scratched their secret curses onto thin lead sheets, folded them up, and dropped them into the hot spring."
+        },
+        {
+          "id": "s3",
+          "text": "In Roman Britain, people only ever asked town officials and guards to deal with wrongdoing.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "validSourceUids": [
+            "ks2_crime_and_punishment::0::C"
+          ],
+          "historianNote": "Goes Too Far! Saying 'only' ignores Source C, which shows an angry writer scratching a secret curse on lead and dropping it into Sulis Minerva's spring at Bath.",
+          "correctedSentence": "While Roman town officials and guards helped keep order, some angry people also dropped secret curse tablets into Bath's hot spring."
+        },
+        {
+          "id": "s4",
+          "text": "Official market scales and big amphitheatre ruins tell us the whole story of how everyone in Roman Britain felt about law and order.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "ks2_crime_and_punishment::0::A",
+            "ks2_crime_and_punishment::0::B"
+          ],
+          "historianNote": "Missing Voice! Source A and Source B show official market scales and a big amphitheatre, so they leave out the voices of ordinary people, women, children, and workers.",
+          "correctedSentence": "Official market scales and amphitheatre ruins are helpful clues, but they leave out the voices of many ordinary people, women, children, and workers in Roman Britain."
+        }
+      ]
+    },
+    {
+      "id": "ks2_crime_and_punishment_l4_clue",
+      "unitId": "ks2_crime_and_punishment",
+      "keyStage": "KS2",
+      "unitLabel": "KS2 Crime and Punishment Through Time",
+      "lessonIndex": 3,
+      "lessonId": "lesson_4",
+      "lessonLabel": "Enquiry 4: Tudor Vagrants, High Treason and Witchcraft Trials (1485–1700)",
+      "title": "Did our robot get Tudor and Stuart crimes right?",
+      "examLink": "",
+      "missingVoicesPrompt": "Whose voices are missing from these clues—such as the tied vagabonds, the accused women, or their families?",
+      "sourceUids": [
+        "ks2_crime_and_punishment::3::A",
+        "ks2_crime_and_punishment::3::B",
+        "ks2_crime_and_punishment::3::C"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Guy Fawkes carried a dark sheet-iron candle lantern with a sliding shutter in the cellars beneath Parliament in 1605.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "ks2_crime_and_punishment::3::B"
+          ],
+          "historianNote": "True Clue! Source B shows the dark sheet-iron candle lantern with a sliding dark shutter seized from Guy Fawkes beneath Parliament in 1605."
+        },
+        {
+          "id": "s2",
+          "text": "In 1567, a London woodcut showed vagabonds being locked inside a stone tower with no guards nearby.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "ks2_crime_and_punishment::3::A"
+          ],
+          "historianNote": "Fact Mistake! Source A from 1567 does not show a stone tower. It shows two tied men pulled behind a horse cart while a guard raises a branched birch rod.",
+          "correctedSentence": "In 1567, a London woodcut showed two tied men pulled behind a horse cart while a guard raised a branched birch rod."
+        },
+        {
+          "id": "s3",
+          "text": "In Tudor and Stuart times, only men were ever accused of breaking the law.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "validSourceUids": [
+            "ks2_crime_and_punishment::3::C"
+          ],
+          "historianNote": "Goes Too Far! Saying 'only men' leaves out important clues. Source C from 1647 shows two seated women accused of witchcraft and keeping animal 'familiars'.",
+          "correctedSentence": "In Tudor and Stuart times, both men and women were accused of serious crimes, including women accused of witchcraft in 1647."
+        },
+        {
+          "id": "s4",
+          "text": "Pamphlets written by men like Thomas Harman and Matthew Hopkins tell us the whole story of how accused people felt.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "ks2_crime_and_punishment::3::A",
+            "ks2_crime_and_punishment::3::C"
+          ],
+          "historianNote": "Missing Voice! Sources A and C were made by authors and accusers like Thomas Harman and Matthew Hopkins, so we never hear the real words of the tied vagabonds or the two accused women.",
+          "correctedSentence": "Pamphlets by Thomas Harman and Matthew Hopkins show the accusers' side, but they leave out the voices and feelings of the accused vagabonds and women."
+        }
+      ]
+    },
+    {
+      "id": "ks2_crime_and_punishment_l6_clue",
+      "unitId": "ks2_crime_and_punishment",
+      "keyStage": "KS2",
+      "unitLabel": "KS2 Crime and Punishment Through Time",
+      "lessonIndex": 5,
+      "lessonId": "lesson_6",
+      "lessonLabel": "Enquiry 6: Peel’s 1829 Bobbies, Victorian Prisons and Forensics (1829–Present)",
+      "title": "Can you spot the robot’s mistakes about police, prisons and DNA?",
+      "examLink": "",
+      "missingVoicesPrompt": "Whose voices are missing from these clues—such as the prisoners on the tread-mill, ordinary workers, or families affected by crime?",
+      "sourceUids": [
+        "ks2_crime_and_punishment::5::A",
+        "ks2_crime_and_punishment::5::B",
+        "ks2_crime_and_punishment::5::C"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Modern scientists use a micropipette and a gel tank in a laboratory to separate and compare DNA fragments.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "ks2_crime_and_punishment::5::C"
+          ],
+          "historianNote": "True Clue! Source C shows a genetics laboratory bench with a micropipette, sample tubes, and an electrophoresis gel tank used to separate and compare DNA fragments."
+        },
+        {
+          "id": "s2",
+          "text": "Victorian police officers carried plain metal truncheons and used metal whistles before wooden alarm rattles were invented.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "ks2_crime_and_punishment::5::A"
+          ],
+          "historianNote": "Fact Mistake! Source A shows that the truncheons were painted wooden batons, not plain metal, and the wooden alarm rattle-bell was used before metal whistles.",
+          "correctedSentence": "Victorian police officers carried painted wooden truncheons and used a wooden alarm rattle-bell before metal whistles."
+        },
+        {
+          "id": "s3",
+          "text": "Every painted wooden truncheon in the museum display was only used during Victorian times.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ],
+          "validSourceUids": [
+            "ks2_crime_and_punishment::5::A"
+          ],
+          "historianNote": "Goes Too Far! Saying 'every' and 'only' is too sweeping because Source A shows the display also includes 1914–1918 Special Constable batons, not just Victorian ones.",
+          "correctedSentence": "The museum display includes Victorian 'V.R.' wooden truncheons as well as 1914–1918 Special Constable batons."
+        },
+        {
+          "id": "s4",
+          "text": "The 1822 printed broadside and its comic song tell us everything we need to know about how prisoners felt on the Brixton tread-mill.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "ks2_crime_and_punishment::5::B"
+          ],
+          "historianNote": "Missing Voice! Source B was a penny broadside printed with a comic song, so it leaves out the real voices of the prisoners themselves and how hard or tiring the tread-mill felt.",
+          "correctedSentence": "The 1822 broadside shows what Brixton’s tread-mill looked like, but it leaves out the prisoners’ own voices about how hard or tiring it felt."
+        }
+      ]
+    },
+    {
+      "id": "ks2_victorian_britain_l1_clue",
+      "unitId": "ks2_victorian_britain",
+      "keyStage": "KS2",
+      "unitLabel": "KS2 Victorian Britain",
+      "lessonIndex": 0,
+      "lessonId": "lesson_1",
+      "lessonLabel": "Enquiry 1: Young Queen Victoria, Steam Railways and Shrinking Britain (1837–1860)",
+      "title": "Did steam trains and stamps really shrink Victorian Britain?",
+      "examLink": "",
+      "missingVoicesPrompt": "Whose everyday voices and stories are missing from these royal and engineering clues?",
+      "sourceUids": [
+        "ks2_victorian_britain::0::A",
+        "ks2_victorian_britain::0::B",
+        "ks2_victorian_britain::0::C"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "In 1840, Britain printed the Penny Black, the world's first adhesive postage stamp, showing young Queen Victoria's side profile.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "ks2_victorian_britain::0::C"
+          ],
+          "historianNote": "True Clue! Source C shows a sheet of 1840 Penny Black stamps, the world's first adhesive postage stamps, with young Queen Victoria's crowned side profile."
+        },
+        {
+          "id": "s2",
+          "text": "George and Robert Stephenson's 1829 locomotive Rocket had no smokestack and did not use steam pressure to move.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "ks2_victorian_britain::0::A"
+          ],
+          "historianNote": "Fact Mistake! Source A shows that the 1829 locomotive Rocket had a tall black smokestack and angled side cylinders that turned steam pressure into speed.",
+          "correctedSentence": "George and Robert Stephenson's 1829 locomotive Rocket had a tall black smokestack and used angled side cylinders to turn steam pressure into speed."
+        },
+        {
+          "id": "s3",
+          "text": "All Victorian postboxes and postage stamps were bright red from top to bottom.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ],
+          "validSourceUids": [
+            "ks2_victorian_britain::0::B",
+            "ks2_victorian_britain::0::C"
+          ],
+          "historianNote": "Goes Too Far! 'All' is too big a word here. Source B shows the red pillar box had a black iron base, and Source C shows the 1840 Penny Black stamps were printed in black ink.",
+          "correctedSentence": "Although Victorian pillar boxes were painted bright red above a black iron base, the 1840 Penny Black stamps were printed in black ink."
+        },
+        {
+          "id": "s4",
+          "text": "Looking at Queen Victoria's stamps, royal postboxes, and famous engineers tells us everything about how ordinary families and workers felt about these changes.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "ks2_victorian_britain::0::A",
+            "ks2_victorian_britain::0::B",
+            "ks2_victorian_britain::0::C"
+          ],
+          "historianNote": "Missing Voice! Sources A, B, and C show famous inventions and royal symbols like V.R. and Queen Victoria's profile, but they do not tell us what ordinary railway workers, postmen, women, or children thought.",
+          "correctedSentence": "These clues show famous inventions and royal symbols, so we need diaries and letters to hear the voices of ordinary families, children, and workers too."
+        }
+      ]
+    },
+    {
+      "id": "ks2_victorian_britain_l4_clue",
+      "unitId": "ks2_victorian_britain",
+      "keyStage": "KS2",
+      "unitLabel": "KS2 Victorian Britain",
+      "lessonIndex": 3,
+      "lessonId": "lesson_4",
+      "lessonLabel": "Enquiry 4: Inside a Victorian Classroom — Slates, Drill and the 1870 School Act (1870–1901)",
+      "title": "Did our robot get Victorian classrooms right?",
+      "examLink": "",
+      "missingVoicesPrompt": "Whose own thoughts and everyday school stories are missing from this posed photo and these classroom objects?",
+      "sourceUids": [
+        "ks2_victorian_britain::3::A",
+        "ks2_victorian_britain::3::B",
+        "ks2_victorian_britain::3::C"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Victorian pupils wrote on flat dark grey slates set inside protective wooden frames, which were wiped clean after spelling and arithmetic drills.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "ks2_victorian_britain::3::B"
+          ],
+          "historianNote": "True Clue! Source B shows a smooth dark grey writing slate in a wooden frame that was wiped clean after every spelling and arithmetic drill."
+        },
+        {
+          "id": "s2",
+          "text": "In the 1894 Orange Street Board School photograph, twelve pupils stand in two rows wearing light sandals.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "ks2_victorian_britain::3::A"
+          ],
+          "historianNote": "Fact Mistake! Source A actually shows twenty-four Southwark pupils arranged in four tight rows, wearing woollen jackets, white pinafores, and heavy boots.",
+          "correctedSentence": "In the 1894 Orange Street Board School photograph, twenty-four pupils are arranged in four tight rows wearing woollen jackets, white pinafores, and heavy boots."
+        },
+        {
+          "id": "s3",
+          "text": "Victorian pupils only ever practised arithmetic on writing slates and never used counting tools in class.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ],
+          "validSourceUids": [
+            "ks2_victorian_britain::3::B",
+            "ks2_victorian_britain::3::C"
+          ],
+          "historianNote": "Goes Too Far! Watch out for 'only' and 'never'—Source B shows pupils used slates for drills, but Source C shows bead counting frames were also used to teach place value and mental arithmetic.",
+          "correctedSentence": "Victorian pupils practised arithmetic drills on writing slates, and classroom bead counting frames also helped teach mental arithmetic and place value."
+        },
+        {
+          "id": "s4",
+          "text": "Because we have an official 1894 class photograph, a slate, and a counting frame, we know everything about how Victorian pupils felt about school.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "ks2_victorian_britain::3::A",
+            "ks2_victorian_britain::3::B",
+            "ks2_victorian_britain::3::C"
+          ],
+          "historianNote": "Missing Voice! These clues show what Victorian pupils wore and which classroom tools they used, but they leave out the children's own words, diaries, and feelings about school life.",
+          "correctedSentence": "The 1894 class photograph, slate, and counting frame show us Victorian school clothes and tools, but we would need pupils' own letters or memories to know how they really felt."
+        }
+      ]
+    },
+    {
+      "id": "ks2_victorian_britain_l6_clue",
+      "unitId": "ks2_victorian_britain",
+      "keyStage": "KS2",
+      "unitLabel": "KS2 Victorian Britain",
+      "lessonIndex": 5,
+      "lessonId": "lesson_6",
+      "lessonLabel": "Enquiry 6: Rich and Poor Homes, Seaside Holidays and Victoria’s 63-Year Legacy (1850–1901)",
+      "title": "What do Victorian sports, bikes and coins really tell us?",
+      "examLink": "",
+      "missingVoicesPrompt": "Whose everyday voices are missing when our clues only show a men’s football team, a museum bicycle and a royal coin?",
+      "sourceUids": [
+        "ks2_victorian_britain::5::A",
+        "ks2_victorian_britain::5::B",
+        "ks2_victorian_britain::5::C"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "In March 1872, the Royal Engineers Football Club played in the very first FA Cup Final at Kennington Oval.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "ks2_victorian_britain::5::A"
+          ],
+          "historianNote": "True Clue! Source A confirms that the Royal Engineers Football Club played in the first Football Association Challenge Cup Final at Kennington Oval in March 1872."
+        },
+        {
+          "id": "s2",
+          "text": "Victorian penny-farthing bicycles had two matching small wheels with pedals fixed to the back wheel.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "ks2_victorian_britain::5::B"
+          ],
+          "historianNote": "Fact Mistake! Source B shows a towering iron front wheel with pedals fixed directly to the giant front hub, and a tiny back wheel.",
+          "correctedSentence": "Victorian penny-farthing bicycles had a towering front wheel with direct hub pedals and a tiny back wheel."
+        },
+        {
+          "id": "s3",
+          "text": "In Victorian Britain, people only celebrated royal events like the 1887 Jubilee and never enjoyed sports or cycling.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ],
+          "validSourceUids": [
+            "ks2_victorian_britain::5::A",
+            "ks2_victorian_britain::5::B",
+            "ks2_victorian_britain::5::C"
+          ],
+          "historianNote": "Goes Too Far! Source C shows the 1887 Jubilee coin, but Source A shows players at the 1872 FA Cup Final and Source B shows a penny-farthing bicycle.",
+          "correctedSentence": "In Victorian Britain, people marked royal events like the 1887 Jubilee, and some also enjoyed sports like football and riding bicycles."
+        },
+        {
+          "id": "s4",
+          "text": "A silver royal coin, a men’s football team photo and a museum bicycle tell us the whole story of how every Victorian family lived.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "ks2_victorian_britain::5::A",
+            "ks2_victorian_britain::5::B",
+            "ks2_victorian_britain::5::C"
+          ],
+          "historianNote": "Missing Voice! Sources A, B and C only show a men’s football team, a bicycle and a royal coin. They leave out the voices of ordinary families, women, children and poorer workers.",
+          "correctedSentence": "These clues tell us about royal coins, football and bicycles, but we need more clues to hear from ordinary families, women, children and poorer workers."
+        }
+      ]
+    },
+    {
+      "id": "ks2_ww2_l1_clue",
+      "unitId": "ks2_ww2",
+      "keyStage": "KS2",
+      "unitLabel": "KS2 World War II & The Home Front (1933–1945)",
+      "lessonIndex": 0,
+      "lessonId": "lesson_1",
+      "lessonLabel": "Enquiry 1: Outbreak 1939 & Home Front Mobilisation",
+      "title": "How did British families prepare for air raids in 1939?",
+      "examLink": "",
+      "missingVoicesPrompt": "Whose thoughts and feelings are missing from these official rules and photos, such as the children wearing the masks or families sitting in the dark?",
+      "sourceUids": [
+        "ks2_ww2::0::A",
+        "ks2_ww2::0::B",
+        "ks2_ww2::0::C"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "In September 1939, the Blackout Order told people to cover windows with dark blinds or heavy curtains so no light showed outside at night.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "ks2_ww2::0::C"
+          ],
+          "historianNote": "True Clue! Source C shows the 1 September 1939 Blackout Order telling people in houses, shops, and factories to screen all windows so no light was visible outside."
+        },
+        {
+          "id": "s2",
+          "text": "The 1939 government leaflet told people to pack snacks and small toys inside their cardboard gas-mask box to keep everything together.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "ks2_ww2::0::A"
+          ],
+          "historianNote": "Fact Mistake! Source A actually warns people never to carry anything else inside the cardboard box, because sharp edges might pierce the rubber or scratch the window.",
+          "correctedSentence": "The July 1939 government leaflet warned people never to put anything else inside their cardboard gas-mask box in case it damaged the mask."
+        },
+        {
+          "id": "s3",
+          "text": "Only adult ARP wardens had to carry and practise wearing rubber gas masks during the war.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ],
+          "validSourceUids": [
+            "ks2_ww2::0::B",
+            "ks2_ww2::0::A"
+          ],
+          "historianNote": "Goes Too Far! Saying 'only' adult wardens wore masks misses the bigger picture. Source B shows schoolchildren in a London playground wearing rubber gas masks in a drill, and Source A was a leaflet for ordinary civilians.",
+          "correctedSentence": "Both adult ARP wardens and ordinary civilians, including schoolchildren, had to carry and practise wearing rubber gas masks."
+        },
+        {
+          "id": "s4",
+          "text": "Official Home Office leaflets and orders tell us everything about how British families felt about the blackout and gas-mask drills.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "ks2_ww2::0::A",
+            "ks2_ww2::0::C"
+          ],
+          "historianNote": "Missing Voice! Sources A and C only show official government rules. They leave out the voices of ordinary families, workers, and children explaining how scary, uncomfortable, or strange these drills felt.",
+          "correctedSentence": "Official Home Office leaflets and orders tell us the rules, but we also need diaries or letters from ordinary families and children to learn how they really felt."
+        }
+      ]
+    },
+    {
+      "id": "ks2_ww2_l6_clue",
+      "unitId": "ks2_ww2",
+      "keyStage": "KS2",
+      "unitLabel": "KS2 World War II & The Home Front (1933–1945)",
+      "lessonIndex": 5,
+      "lessonId": "lesson_6",
+      "lessonLabel": "Enquiry 6: The Blitz & Air Raid Shelters (1940–1941)",
+      "title": "Did the robot get the Blitz and shelters right?",
+      "examLink": "",
+      "missingVoicesPrompt": "Whose voices are missing from these wartime maps, photos, and official rules?",
+      "sourceUids": [
+        "ks2_ww2::5::A",
+        "ks2_ww2::5::B",
+        "ks2_ww2::5::C"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "During the Blitz, the heaviest bombing in London hugged the River Thames around the docks, where up to 256 bombs fell per square kilometre.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "ks2_ww2::5::A"
+          ],
+          "historianNote": "True Clue! Source A is a secret November 1941 map showing the darkest red band along the River Thames docks, with up to 256 bombs per square kilometre."
+        },
+        {
+          "id": "s2",
+          "text": "Anderson shelters were built on top of the grass and could protect families even from a direct bomb hit.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "ks2_ww2::5::B"
+          ],
+          "historianNote": "Fact Mistake! Source B says to dig a pit four feet deep, cover the steel shelter with earth, and that it protected against anything except a direct hit.",
+          "correctedSentence": "Anderson shelters were sunk four feet into a garden pit, covered with earth, and protected six people from anything except a direct hit."
+        },
+        {
+          "id": "s3",
+          "text": "During night raids in 1940, every Londoner sheltered in a back garden Anderson shelter.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "validSourceUids": [
+            "ks2_ww2::5::C"
+          ],
+          "historianNote": "Goes Too Far! Saying 'every' Londoner used a garden shelter is too sweeping, because Source C shows Londoners sleeping in bunks at Swiss Cottage Underground station in 1940.",
+          "correctedSentence": "While some families used back garden Anderson shelters in 1940, other Londoners slept in bunks on Underground station platforms like Swiss Cottage."
+        },
+        {
+          "id": "s4",
+          "text": "The official government map and Home Office instructions tell us the whole story of what it felt like to live through the Blitz.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "ks2_ww2::5::A",
+            "ks2_ww2::5::B"
+          ],
+          "historianNote": "Missing Voice! Official clues like Source A and Source B show bomb density and shelter rules, but we do not hear from ordinary children, parents, or workers about how frightened or tired they felt.",
+          "correctedSentence": "Official clues like the Ministry map and Home Office instructions show where bombs fell and how shelters worked, but we also need memories from ordinary families and children to know how the Blitz felt."
+        }
+      ]
+    },
+    {
+      "id": "ks2_ww2_l11_clue",
+      "unitId": "ks2_ww2",
+      "keyStage": "KS2",
+      "unitLabel": "KS2 World War II & The Home Front (1933–1945)",
+      "lessonIndex": 10,
+      "lessonId": "lesson_11",
+      "lessonLabel": "Enquiry 11: After the War — The Windermere Children (1945)",
+      "title": "How did the Windermere children begin a new life in 1945?",
+      "examLink": "",
+      "missingVoicesPrompt": "Whose stories are still missing from these clues, such as the girls, the youngest children, or the local people who welcomed them to Lake Windermere?",
+      "sourceUids": [
+        "ks2_ww2::10::A",
+        "ks2_ww2::10::B",
+        "ks2_ww2::10::C"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "In August 1945, child survivors flew to Britain in Royal Air Force Stirling bombers and were welcomed by British helpers before travelling by coach to Lake Windermere.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "ks2_ww2::10::A",
+            "ks2_ww2::10::B"
+          ],
+          "historianNote": "True Clue! Both Source A and Source B confirm that child survivors arrived in August 1945 in Royal Air Force Stirling bombers, were welcomed by British helpers, and travelled by coach to Lake Windermere."
+        },
+        {
+          "id": "s2",
+          "text": "When the children arrived at Lake Windermere, the care team immediately made them talk about their nightmares before they were allowed to play.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "ks2_ww2::10::C"
+          ],
+          "historianNote": "Fact Mistake! Source C shows that the Calgarth Estate care team never forced the children to speak about their nightmares. Instead, they helped them with patience, painting, music, English lessons, football, and daily kindness.",
+          "correctedSentence": "At Lake Windermere, the care team never forced the children to speak about their nightmares, helping them heal through kindness, painting, music, English lessons, and football."
+        },
+        {
+          "id": "s3",
+          "text": "Every child felt completely safe right away at Lake Windermere and never worried about going hungry again.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "validSourceUids": [
+            "ks2_ww2::10::C"
+          ],
+          "historianNote": "Goes Too Far! Words like 'every' and 'never' go too far here. Source C explains that at the first meals, many children hid crusts of bread in their pockets and under their pillows because hunger had taught them not to trust that food would come again tomorrow.",
+          "correctedSentence": "Although the children were welcomed warmly at Lake Windermere, many still worried about going hungry at first and hid crusts of bread until trust slowly returned."
+        },
+        {
+          "id": "s4",
+          "text": "Official Royal Air Force photographs and care team reports tell the whole story of the Windermere children, so we do not need to hear from anyone else.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "ks2_ww2::10::B",
+            "ks2_ww2::10::C"
+          ],
+          "historianNote": "Missing Voice! Official photographs like Source B and care reports like Source C are helpful clues, but they leave out many ordinary voices—such as the girls, the youngest children, and the local Lake District helpers who looked after them.",
+          "correctedSentence": "Official photographs and care reports give us useful clues, but we also need the voices of the girls, the youngest children, and local people around Lake Windermere to understand the full story."
+        }
+      ]
+    },
+    {
+      "id": "ks2_local_history_detective_l1_clue",
+      "unitId": "ks2_local_history_detective",
+      "keyStage": "KS2",
+      "unitLabel": "KS2 History on Our Doorstep",
+      "lessonIndex": 0,
+      "lessonId": "lesson_1",
+      "lessonLabel": "Enquiry 1: Secret Code in Place-Names and Old Ordnance Survey Maps",
+      "title": "Can you spot the robot's mistakes in our old map clues?",
+      "examLink": "",
+      "missingVoicesPrompt": "Whose everyday stories and voices are missing from these official surveys, maps, and carved stone marks?",
+      "sourceUids": [
+        "ks2_local_history_detective::0::A",
+        "ks2_local_history_detective::0::B",
+        "ks2_local_history_detective::0::C"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Victorian mapmakers carved a three-pronged upward arrow and horizontal bar into stone walls, and marked those spots on the 1880s Gloucester street plan with codes like 'B.M. 68.6'.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "ks2_local_history_detective::0::B",
+            "ks2_local_history_detective::0::C"
+          ],
+          "historianNote": "True Clue! Source B shows 'B.M. 68.6' marking a carved street benchmark on the 1880s Gloucester plan, and Source C shows the three-pronged upward arrow and horizontal bar cut into sandstone blocks."
+        },
+        {
+          "id": "s2",
+          "text": "The 1086 Domesday survey was written on thin paper sheets and bound into just one small book.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "ks2_local_history_detective::0::A"
+          ],
+          "historianNote": "Fact Mistake! Source A shows that the 1086 Domesday Books are actually two thick sheepskin-parchment volumes—Great Domesday and smaller Little Domesday—in heavy metal-studded bindings.",
+          "correctedSentence": "The 1086 Domesday survey was written on sheepskin parchment and bound into two thick volumes: Great Domesday and smaller Little Domesday."
+        },
+        {
+          "id": "s3",
+          "text": "The 1880s Ordnance Survey town plan of Gloucester only shows solid Victorian buildings and never marks clues about older medieval places.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ],
+          "validSourceUids": [
+            "ks2_local_history_detective::0::B"
+          ],
+          "historianNote": "Goes Too Far! Source B shows solid Victorian buildings like the Theatre Royal and Post Office, but it also uses dotted crosses and 'Site of' labels to mark vanished medieval churches.",
+          "correctedSentence": "The 1880s Ordnance Survey town plan of Gloucester shows solid Victorian buildings, and it also uses dotted crosses to mark the sites of vanished medieval churches."
+        },
+        {
+          "id": "s4",
+          "text": "Because the 1086 Domesday Books and Victorian Ordnance Survey maps are official records of land and buildings, they tell us the whole story of daily life in old towns.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "ks2_local_history_detective::0::A",
+            "ks2_local_history_detective::0::B"
+          ],
+          "historianNote": "Missing Voice! Official records like the 1086 Domesday Books (Source A) and Victorian street plans (Source B) tell us about land and buildings, but they leave out the everyday feelings and stories of ordinary workers, women, and children.",
+          "correctedSentence": "Official records like the 1086 Domesday Books and Victorian street plans give us great clues about land and buildings, but we need other clues to hear the voices of ordinary people, women, and children."
+        }
+      ]
+    },
+    {
+      "id": "ks2_local_history_detective_l4_clue",
+      "unitId": "ks2_local_history_detective",
+      "keyStage": "KS2",
+      "unitLabel": "KS2 History on Our Doorstep",
+      "lessonIndex": 3,
+      "lessonId": "lesson_4",
+      "lessonLabel": "Enquiry 4: How Our Town Earned Its Living — Farms, Canals, Mills and Stations",
+      "title": "How did roads, canals and streets keep towns moving?",
+      "examLink": "",
+      "missingVoicesPrompt": "Whose everyday voices and stories are missing from these stone milestones, canal locks and cast-iron street signs?",
+      "sourceUids": [
+        "ks2_local_history_detective::3::A",
+        "ks2_local_history_detective::3::B",
+        "ks2_local_history_detective::3::C"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Travellers on the turnpike road could read distances to Lincoln, Grantham and London on a carved limestone milestone, with a stone trough below for thirsty horses.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "ks2_local_history_detective::3::A"
+          ],
+          "historianNote": "True Clue! Source A shows a tall carved limestone milestone listing miles to Lincoln, Grantham and London above a metal spout and stone drinking trough."
+        },
+        {
+          "id": "s2",
+          "text": "The old cast-iron street sign on Narrow Lane welcomed coaches to drive straight down it.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "ks2_local_history_detective::3::C"
+          ],
+          "historianNote": "Fact Mistake! Source C shows the cast-iron plate clearly warns 'NARROW LANE — NO COACHES', so coaches were kept out of that lane.",
+          "correctedSentence": "The old cast-iron street sign on Narrow Lane warned that no coaches were allowed down it."
+        },
+        {
+          "id": "s3",
+          "text": "In the past, all goods and travellers moved only along turnpike roads and never travelled by water.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ],
+          "validSourceUids": [
+            "ks2_local_history_detective::3::A",
+            "ks2_local_history_detective::3::B"
+          ],
+          "historianNote": "Goes Too Far! Watch out for 'all', 'only' and 'never'. Source A shows a turnpike road milestone, but Source B shows a narrowboat passing through Cowley Lock on the Grand Union Canal.",
+          "correctedSentence": "In the past, people and goods travelled along turnpike roads as well as by boat along canals."
+        },
+        {
+          "id": "s4",
+          "text": "Official stone milestones, canal locks and cast-iron street signs tell us everything about how local people earned their living.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "ks2_local_history_detective::3::A",
+            "ks2_local_history_detective::3::B",
+            "ks2_local_history_detective::3::C"
+          ],
+          "historianNote": "Missing Voice! Official signs, milestones and locks show travel routes, but they leave out the voices of ordinary workers, women and children who built, steered and lived alongside them.",
+          "correctedSentence": "Official milestones, canal locks and street signs show travel routes, but we also need clues from ordinary workers, women and children to learn how they earned their living."
+        }
+      ]
+    },
+    {
+      "id": "ks2_local_history_detective_l6_clue",
+      "unitId": "ks2_local_history_detective",
+      "keyStage": "KS2",
+      "unitLabel": "KS2 History on Our Doorstep",
+      "lessonIndex": 5,
+      "lessonId": "lesson_6",
+      "lessonLabel": "Enquiry 6: Living Memory, Oral History and Saving Local Heritage",
+      "title": "How do photos, recordings and plaques save local history?",
+      "examLink": "",
+      "missingVoicesPrompt": "Whose everyday stories and memories might still be missing from these clues?",
+      "sourceUids": [
+        "ks2_local_history_detective::5::A",
+        "ks2_local_history_detective::5::B",
+        "ks2_local_history_detective::5::C"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Oral historians carried portable tape recorders to capture spoken memories from local communities.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "ks2_local_history_detective::5::B"
+          ],
+          "historianNote": "True Clue! Source B shows a portable grey metal tape recorder with a carry handle that oral historians used to record spoken community memories."
+        },
+        {
+          "id": "s2",
+          "text": "The English Heritage Blue Plaque in London honours Octavia Hill as a famous shipbuilder.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "ks2_local_history_detective::5::C"
+          ],
+          "historianNote": "Fact Mistake! Source C says Octavia Hill (1838–1912) was a Housing Reformer and Co-founder of The National Trust, not a shipbuilder.",
+          "correctedSentence": "The English Heritage Blue Plaque in London honours Octavia Hill as a housing reformer and co-founder of The National Trust."
+        },
+        {
+          "id": "s3",
+          "text": "Every local history clue is a written plaque fixed to a brick wall, so historians never use photos or sound recordings.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "validSourceUids": [
+            "ks2_local_history_detective::5::A",
+            "ks2_local_history_detective::5::B",
+            "ks2_local_history_detective::5::C"
+          ],
+          "historianNote": "Goes Too Far! Source C is a Blue Plaque on a brick wall, but Source A is a c. 1900 street photograph and Source B is a tape recorder for spoken memories.",
+          "correctedSentence": "While plaques like Source C are fixed to brick walls, historians also use old photographs and tape recordings to learn about local heritage."
+        },
+        {
+          "id": "s4",
+          "text": "Official plaques for famous reformers and street photos tell the whole story of local history, so we do not need to listen to ordinary shopkeepers or neighbours.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "ks2_local_history_detective::5::A",
+            "ks2_local_history_detective::5::B",
+            "ks2_local_history_detective::5::C"
+          ],
+          "historianNote": "Missing Voice! Source C honours famous reformer Octavia Hill and Source A shows a quiet street scene, but Source B reminds us we need spoken memories from ordinary local people too.",
+          "correctedSentence": "Official plaques and old street photos are helpful clues, but listening to the spoken memories of ordinary shopkeepers and neighbours helps tell a fuller local story."
         }
       ]
     }

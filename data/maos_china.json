@@ -1055,7 +1055,7 @@
           ],
           "answer": "Strict discipline and paying for food contrasted sharply with Nationalist terror and inflation",
           "a": "Strict discipline and paying for food contrasted sharply with Nationalist terror and inflation",
-          "explanation": "Exhausted by hyperinflation and Guomindang street executions, city residents welcomed disciplined PLA soldiers who refused to loot and slept on pavements."
+          "explanation": "Disciplined Communist troops who paid for food and refused to loot faced minimal civilian resistance in 1949, contrasting sharply with Nationalist corruption, terror, and inflation."
         }
       ],
       "exam_practice": {
@@ -1108,11 +1108,11 @@
                 "title": "4/4 Two Supported Inferences",
                 "score": "4 / 4 Marks",
                 "level": "Level 2 (Full Marks)",
-                "text": "<p>First, I can infer that Communist commanders enforced strict military discipline to reassure nervous civilians. This is shown in Source A by the PLA columns marching in orderly formation down Nanjing Road without breaking into closed shopfronts.</p><p>Second, I can infer that ordinary Shanghai residents were curious rather than fleeing in terror. This is shown by crowds standing calmly along the pavements watching the troops pass.</p>",
+                "text": "<p>First, I can infer that Communist commanders enforced strict military discipline to reassure nervous civilians. This is shown in Source A by the PLA columns marching in orderly formation down Nanjing Road without breaking into closed shopfronts.</p><p>Second, I can infer that the PLA avoided using violence or intimidation to clear civilians off the streets. This is shown by soldiers marching past crowds standing calmly along the pavements beside intact buildings.</p>",
                 "verdict": "Level 2 (4/4) — Two distinct inferences clearly supported by visual details from Source A."
               }
             },
-            "model": "<p>First, I can infer that Communist commanders enforced strict military discipline to reassure nervous civilians. This is shown in Source A by the PLA columns marching in orderly formation down Nanjing Road without breaking into closed shopfronts.</p><p>Second, I can infer that ordinary Shanghai residents were curious rather than fleeing in terror. This is shown by crowds standing calmly along the pavements watching the troops pass.</p>"
+            "model": "<p>First, I can infer that Communist commanders enforced strict military discipline to reassure nervous civilians. This is shown in Source A by the PLA columns marching in orderly formation down Nanjing Road without breaking into closed shopfronts.</p><p>Second, I can infer that the PLA avoided using violence or intimidation to clear civilians off the streets. This is shown by soldiers marching past crowds standing calmly along the pavements beside intact buildings.</p>"
           },
           {
             "id": "mc_l1_exam_q2",
@@ -4525,7 +4525,7 @@
             "Because censorship banned all non-Party academic journals"
           ],
           "answer": "Because they feared punishment after earlier CCP purges",
-          "explanation": "Memories of the 1951–52 terror made writers wary until Mao reassured them in February 1957."
+          "explanation": "Intellectuals stayed cautiously silent in 1956 because they feared punishment after earlier CCP purges, only speaking out after Mao’s reassuring February 1957 speech."
         },
         {
           "id": "mc_l4_q6",

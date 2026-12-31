@@ -4105,7 +4105,7 @@ export default {
             "Czechoslovakia and Poland demanded European food aid before joining Moscow’s rival trade bloc"
           ],
           "answer": "Starvation invited Soviet takeover while recovery grants gave factories wealthy European customers",
-          "explanation": "Marshall Aid tackled the poverty and unemployment driving French and Italian communist votes while creating prosperous markets for US goods.",
+          "explanation": "In 1947, American leaders paired military aid with European recovery grants to stop starvation inviting Soviet takeover while giving US factories wealthy European customers.",
           "q": "Why did American leaders pair military aid in 1947 with billions of dollars in European economic recovery?",
           "a": "Starvation invited Soviet takeover while recovery grants gave factories wealthy European customers"
         },
@@ -7191,7 +7191,7 @@ export default {
             "Panmunjom truce talks opened in October 1950 before any Chinese forces crossed the river"
           ],
           "answer": "Massive Chinese armies counterattacked to shield Manchuria, locking trenches near the original border",
-          "explanation": "Switching from containment to rollback alarmed Beijing into sending 300,000 troops, producing bloody stalemate until the 1953 armistice.",
+          "explanation": "Crossing towards the Yalu River alarmed Beijing into sending massive Chinese armies to shield Manchuria, locking both sides in trench deadlock near the original border.",
           "q": "Why did crossing north toward the Yalu River turn a swift victory into years of trench deadlock?",
           "a": "Massive Chinese armies counterattacked to shield Manchuria, locking trenches near the original border"
         },
@@ -9967,7 +9967,7 @@ export default {
             "Soviet tank cuts in 1954 persuaded European leaders to dissolve NATO before West Germany rearmed"
           ],
           "answer": "Western alliance expansion alarmed Russians, binding eight communist states under Soviet command",
-          "explanation": "Having lost 27 million people fighting Germany, the USSR answered West German NATO entry nine days later by forming the Warsaw Pact.",
+          "explanation": "West German rearmament in May 1955 alarmed Russians, prompting Moscow to form the Warsaw Pact and bind eight communist states into an opposing Soviet bloc.",
           "q": "Why did Western rearmament in May 1955 harden Europe into two opposing military blocs?",
           "a": "Western alliance expansion alarmed Russians, binding eight communist states under Soviet command"
         },
@@ -17380,7 +17380,7 @@ export default {
           ],
           "answer": "Building costly ABM shields threatened a ruinous new spending race",
           "a": "Building costly ABM shields threatened a ruinous new spending race",
-          "explanation": "Both budgets favoured capping expensive defensive systems in 1972."
+          "explanation": "With Soviet–US nuclear parity, building costly anti-ballistic missile shields threatened a ruinous spending race, so both sides favoured limiting expensive ABM systems."
         },
         {
           "id": "aqa_cold_war_l12_q16",

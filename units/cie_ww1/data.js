@@ -2416,9 +2416,9 @@ export default {
           "stage": 5,
           "question": "What problem troubled early tank crews inside hulls?",
           "options": [
-            "Freezing ice walls",
-            "Total silence",
-            "Missing armour",
+            "Freezing cold iced the hulls",
+            "Complete silence unnerved crews",
+            "Glass windows cracked easily",
             "Heat and fumes choked crews"
           ],
           "correct": 3,
@@ -2487,9 +2487,9 @@ export default {
           "question": "Which four days pattern rotated troops out of danger?",
           "options": [
             "Front line then support and reserve",
-            "Ten minutes daily",
-            "No rotation ever",
-            "One year nonstop"
+            "Ten minutes on watch then one week off",
+            "Permanent front-line duty with no rest",
+            "One full year nonstop before any leave"
           ],
           "correct": 0,
           "answer": "Front line then support and reserve",
@@ -7715,7 +7715,7 @@ export default {
           ],
           "correct": 1,
           "answer": "11 German ships",
-          "explanation": "Germany boasted tactically yet fled safely back to harbour."
+          "explanation": "At the Battle of Jutland on 31 May 1916, Germany lost 11 ships and 2,551 men, compared with Britain’s fourteen ships and 6,094 sailors."
         },
         {
           "id": "cie_ww1_l6_mcq_7",
@@ -7834,9 +7834,9 @@ export default {
           "stage": 5,
           "question": "How did escorted convoys affect U-boat sinkings and losses?",
           "options": [
-            "Nothing changed at all",
-            "Trade stopped completely",
-            "Losses rose, sinkings fell",
+            "Shipping losses and U-boat deaths stayed steady",
+            "Atlantic trade stopped completely for six months",
+            "Shipping losses rose sharply, U-boat deaths fell",
             "Shipping losses plunged, U-boat deaths climbed"
           ],
           "correct": 3,
@@ -9027,7 +9027,7 @@ export default {
           ],
           "correct": 2,
           "answer": "U-boat attacks & hoarding",
-          "explanation": "Coupon books guaranteed fair shares of sugar, butter, and meat."
+          "explanation": "Unrestricted U-boat attacks sank grain ships in 1917 while wealthy buyers’ hoarding drove food prices up, forcing Britain to begin compulsory rationing in early 1918."
         },
         {
           "id": "cie_ww1_l7_mcq_4",
@@ -10465,7 +10465,7 @@ export default {
           ],
           "correct": 0,
           "answer": "Roughly one million",
-          "explanation": "Demanded immediate peace, bread, and fair voting rights."
+          "explanation": "Exhausted by severe civilian hunger and wartime shortages, roughly one million German workers joined the January 1918 strikes."
         },
         {
           "id": "cie_ww1_l8_mcq_10",
@@ -11715,7 +11715,7 @@ export default {
           ],
           "correct": 2,
           "answer": "White feathers",
-          "explanation": "Sometimes accidentally shamed wounded veterans on leave."
+          "explanation": "White feathers were handed to men out of uniform in public as a deliberate symbol of cowardice to pressure them into enlisting."
         },
         {
           "id": "cie_ww1_l9_mcq_3",
@@ -13039,7 +13039,7 @@ export default {
           ],
           "correct": 3,
           "answer": "Woodrow Wilson",
-          "explanation": "Asked Congress to declare war on 2 April 1917."
+          "explanation": "Woodrow Wilson served as US President throughout the First World War, keeping America neutral from August 1914 before cutting diplomatic ties in 1917."
         },
         {
           "id": "cie_ww1_l10_mcq_2",
@@ -13285,9 +13285,9 @@ export default {
           "question": "What crushed German hopes of winning a war of attrition in 1918?",
           "options": [
             "Fresh American factories and vast manpower",
-            "Weak Belgian forts",
-            "New gas masks",
-            "Short winter days"
+            "Rebuilt Belgian forts along the Meuse river",
+            "Improved British gas masks and trench boots",
+            "Unusually short winter days across Flanders"
           ],
           "correct": 0,
           "answer": "Fresh American factories and vast manpower",
@@ -14406,7 +14406,7 @@ export default {
           ],
           "correct": 3,
           "answer": "Operation Michael",
-          "explanation": "Launched on 21 March 1918 behind dense fog."
+          "explanation": "Operation Michael was the opening assault that launched Germany’s final Spring Offensive on 21 March 1918 under thick morning fog."
         },
         {
           "id": "cie_ww1_l11_mcq_3",

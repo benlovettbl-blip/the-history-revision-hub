@@ -862,10 +862,10 @@
           "question": "What amazing clues do fishing boats still drag up from the North Sea floor today?",
           "q": "What amazing clues do fishing boats still drag up from the North Sea floor today?",
           "options": [
-            "Roman mosaic tiles",
-            "Iron Age chariots",
+            "Broken Roman mosaic floor tiles",
+            "Painted Iron Age wooden chariots",
             "Mammoth teeth and flint tools",
-            "Viking silver helmets"
+            "Viking silver helmets and shields"
           ],
           "correct": 2,
           "answer": "Mammoth teeth and flint tools",
@@ -1735,10 +1735,10 @@
           "question": "Which tame farm animals and grain crops did Neolithic settlers introduce to Britain around 4000 BC?",
           "q": "Which tame farm animals and grain crops did Neolithic settlers introduce to Britain around 4000 BC?",
           "options": [
-            "Turkeys, potatoes, and sweetcorn",
-            "Woolly mammoths and wild reindeer",
+            "Tame turkeys and llamas, plus potatoes and corn",
+            "Woolly mammoths and reindeer, plus wild berries",
             "Sheep, pigs, and cattle, plus wheat and barley",
-            "Elephants, camels, and rice"
+            "Tame elephants and camels, plus rice and olives"
           ],
           "correct": 2,
           "answer": "Sheep, pigs, and cattle, plus wheat and barley",
@@ -2754,9 +2754,9 @@
           "question": "Which natural tools did Neolithic workers use to chip white chalk for Stonehenge's ditch?",
           "q": "Which natural tools did Neolithic workers use to chip white chalk for Stonehenge's ditch?",
           "options": [
-            "Iron spades and steel wheelbarrows",
-            "Wooden oars from oak boats",
-            "Cast bronze socketed axes",
+            "Heavy iron spades and wooden wheelbarrows",
+            "Flat oak oars taken from wooden river boats",
+            "Cast bronze axes and hammered copper chisels",
             "Red-deer antler picks and cattle bone shovels"
           ],
           "correct": 3,
@@ -4672,9 +4672,9 @@
           "q": "How were the Bronze Age wooden roundhouses at Must Farm built around 900 BC?",
           "options": [
             "High on sturdy oak stilts driven into a slow river",
-            "Carved into chalk cliffs beside the sea",
-            "Inside deep limestone caves",
-            "Out of squared Roman stone blocks"
+            "Carved straight into white chalk cliffs by the sea",
+            "Tucked deep inside dry, sheltered limestone caves",
+            "Built from heavy, squared stone blocks and mortar"
           ],
           "correct": 0,
           "answer": "High on sturdy oak stilts driven into a slow river",
@@ -4715,14 +4715,14 @@
           "question": "Why did wood, cloth, and food at Must Farm NOT rot away over 3,000 years?",
           "q": "Why did wood, cloth, and food at Must Farm NOT rot away over 3,000 years?",
           "options": [
-            "Villagers wrapped every item in sheet gold",
-            "Thick, airless waterlogged river mud sealed everything inside",
-            "Dry desert sand covered the Fens",
-            "The river froze into solid ice"
+            "Villagers wrapped every household item in thin sheet gold",
+            "Thick, airless waterlogged river mud sealed everything in",
+            "Hot, dry desert sand blew across and covered the Fenland",
+            "The slow Fenland river froze into solid ice for centuries"
           ],
           "correct": 1,
-          "answer": "Thick, airless waterlogged river mud sealed everything inside",
-          "a": "Thick, airless waterlogged river mud sealed everything inside",
+          "answer": "Thick, airless waterlogged river mud sealed everything in",
+          "a": "Thick, airless waterlogged river mud sealed everything in",
           "explanation": "Airless, waterlogged mud stopped wood-rotting germs from breaking down organic materials!"
         },
         {
@@ -5845,10 +5845,10 @@
           "question": "What giant 110-metre landmark did an Iron Age tribe carve into gleaming white chalk in Oxfordshire?",
           "q": "What giant 110-metre landmark did an Iron Age tribe carve into gleaming white chalk in Oxfordshire?",
           "options": [
-            "The Heel Stone",
+            "The Stonehenge Heel Stone",
             "The Uffington White Horse",
             "West Kennet Long Barrow",
-            "Cheddar Gorge"
+            "The Cheddar Gorge Cliffs"
           ],
           "correct": 1,
           "answer": "The Uffington White Horse",

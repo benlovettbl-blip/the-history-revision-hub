@@ -37,6 +37,83 @@ dialog.hh-xarch-dialog::backdrop {
   backdrop-filter: blur(4px);
 }
 
+.hh-xarch-ks-pill.is-ks2 {
+  background: #fef3c7;
+  color: #92400e;
+  border: 1px solid #fcd34d;
+}
+
+.hh-xarch-enrich-strip {
+  margin-top: 14px;
+  padding: 12px 14px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+}
+
+.hh-xarch-enrich-heading {
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #0f766e;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.hh-xarch-enrich-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 8px;
+}
+
+.hh-xarch-enrich-pill {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 8px 11px;
+  border-radius: 10px;
+  border: 1px solid #e2e8f0;
+  background: #f8fafc;
+  color: #0f172a;
+  text-decoration: none;
+  font-size: 0.8rem;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.hh-xarch-enrich-pill:hover {
+  border-color: #0f766e;
+  background: #f0fdfa;
+}
+
+.hh-xarch-enrich-pill.is-gallery i { color: #b45309; }
+.hh-xarch-enrich-pill.is-museum i { color: #0369a1; }
+.hh-xarch-enrich-pill.is-whoswho i { color: #6d28d9; }
+
+.hh-xarch-enrich-text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.hh-xarch-enrich-kind {
+  font-size: 0.65rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #64748b;
+  letter-spacing: 0.04em;
+}
+
+.hh-xarch-enrich-title {
+  font-weight: 700;
+  color: #0f172a;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
 /* Header */
 .hh-xarch-header {
   display: flex;

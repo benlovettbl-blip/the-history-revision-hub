@@ -1986,17 +1986,18 @@
         {
           "question": "Which son of Shah Jahan seized the Mughal throne in 1658?",
           "options": [
-            "Babur",
-            "Akbar",
-            "Jahangir",
-            "Aurangzeb"
+            "Emperor Babur",
+            "Emperor Akbar",
+            "Emperor Jahangir",
+            "Emperor Aurangzeb"
           ],
-          "answer": "Aurangzeb",
+          "answer": "Emperor Aurangzeb",
           "explanation": "By 1658, when Shah Jahan’s son Aurangzeb seized the throne, Mughal India still stood as an unmatched economic giant.",
           "q": "Which son of Shah Jahan seized the Mughal throne in 1658?",
-          "a": "Aurangzeb",
+          "a": "Emperor Aurangzeb",
           "tier": "recall",
-          "stage": 5
+          "stage": 5,
+          "correct": 3
         },
         {
           "question": "What did French doctor François Bernier observe about European trade with Mughal Bengal?",
@@ -3894,16 +3895,17 @@
           "question": "Which eleventh-century Cairo scholar wrote the Book of Optics printed in Basel in 1572?",
           "options": [
             "Ibn al-Haytham",
-            "Abu’l-Fazl",
-            "Ma Huan",
-            "Mimar Sinan"
+            "Abu’l-Fazl Allami",
+            "Ibn Khaldun",
+            "Koca Mimar Sinan"
           ],
           "answer": "Ibn al-Haytham",
           "explanation": "Ibn al-Haytham (Alhazen) proved light reflects off objects into the eye, guiding European optics.",
           "q": "Which eleventh-century Cairo scholar wrote the Book of Optics printed in Basel in 1572?",
           "a": "Ibn al-Haytham",
           "tier": "recall",
-          "stage": 2
+          "stage": 2,
+          "correct": 0
         },
         {
           "question": "Which Muslim scholar’s medical canon continued to be printed and taught in Europe?",
@@ -4969,17 +4971,18 @@
         {
           "question": "Which Inca stone fortress above Cusco displays giant mortar-free interlocking boulders?",
           "options": [
-            "Cajamarca",
-            "Veracruz",
+            "Tenochtitlán",
+            "Chichén Itzá",
             "Sacsayhuamán",
-            "Potosí"
+            "Cajamarca"
           ],
           "answer": "Sacsayhuamán",
           "explanation": "Inca builders fitted huge Sacsayhuamán boulders tightly enough to resist earthquakes.",
           "q": "Which Inca stone fortress above Cusco displays giant mortar-free interlocking boulders?",
           "a": "Sacsayhuamán",
           "tier": "recall",
-          "stage": 1
+          "stage": 1,
+          "correct": 2
         },
         {
           "question": "Who was the enslaved Nahua woman whose Maya and Nahuatl translation shaped Cortés’s diplomacy?",
@@ -6092,17 +6095,18 @@
         {
           "question": "Which real achievements did the Traditional Eurocentric View highlight after 1492?",
           "options": [
-            "Ming kilns and Dhaka muslin",
-            "Inca khipu and Ottoman millets",
+            "Ming porcelain kilns, Dhaka muslin, and Indian spices",
+            "Inca khipu cords, Ottoman millets, and Andean roads",
             "Gutenberg’s press, Galileo’s telescope, and armed ships",
-            "Mughal coins and Qing exams"
+            "Mughal silver coins, Qing exams, and Silk Road trade"
           ],
           "answer": "Gutenberg’s press, Galileo’s telescope, and armed ships",
           "explanation": "Traditional textbooks focused on European voyages, printing presses, and Newton’s physics.",
           "q": "Which real achievements did the Traditional Eurocentric View highlight after 1492?",
           "a": "Gutenberg’s press, Galileo’s telescope, and armed ships",
           "tier": "recall",
-          "stage": 3
+          "stage": 3,
+          "correct": 2
         },
         {
           "question": "What major flaw weakened nineteenth-century Eurocentric accounts of 1700?",

@@ -1090,13 +1090,14 @@ export default {
           "q": "In which northern English city was the Women’s Social and Political Union founded in October 1903?",
           "options": [
             "Manchester",
-            "Bristol",
-            "York",
-            "Plymouth"
+            "Liverpool",
+            "Sheffield",
+            "Newcastle"
           ],
           "answer": "Manchester",
           "a": "Manchester",
-          "explanation": "Emmeline Pankhurst founded the WSPU in Manchester in October 1903."
+          "explanation": "Emmeline Pankhurst founded the WSPU in Manchester in October 1903.",
+          "correct": 0
         },
         {
           "stage": 2,
@@ -1129,7 +1130,7 @@ export default {
           ],
           "answer": "Politicians had ignored polite petitions for forty years while barring women voters",
           "a": "Politicians had ignored polite petitions for forty years while barring women voters",
-          "explanation": "Seeing decades of lawful lobbying fail to move Westminster, Pankhurst founded the WSPU under 'Deeds, not words' to force political attention."
+          "explanation": "Because male MPs barred women from voting and ignored polite petitions for forty years, Emmeline Pankhurst launched militant direct action in 1903."
         },
         {
           "stage": 3,
@@ -4975,12 +4976,13 @@ export default {
           "options": [
             "Temporary Subjects of the Dominions",
             "Emancipist Overseas Settlers",
-            "Citizens of UK and colonies (CUKC)",
+            "Citizens of the UK and Colonies",
             "Non-Resident Protected Persons"
           ],
-          "answer": "Citizens of UK and colonies (CUKC)",
-          "a": "Citizens of UK and colonies (CUKC)",
-          "explanation": "The 1948 Act established the shared status of Citizens of the United Kingdom and Colonies (CUKC)."
+          "answer": "Citizens of the UK and Colonies",
+          "a": "Citizens of the UK and Colonies",
+          "explanation": "The 1948 Act established the shared status of Citizens of the United Kingdom and Colonies (CUKC).",
+          "correct": 2
         },
         {
           "stage": 2,
@@ -5085,14 +5087,15 @@ export default {
           "question": "What essential financial services did high-street banks routinely deny to Black homebuyers in the 1950s?",
           "q": "What essential financial services did high-street banks routinely deny to Black homebuyers in the 1950s?",
           "options": [
-            "Post Office stamps",
-            "Ration books",
+            "Post Office savings stamps",
+            "Wartime food ration books",
             "Bank loans and mortgages",
-            "Bus tickets"
+            "Weekly bus season tickets"
           ],
           "answer": "Bank loans and mortgages",
           "a": "Bank loans and mortgages",
-          "explanation": "High-street banks refused loans and mortgages to Black families seeking to buy homes."
+          "explanation": "High-street banks refused loans and mortgages to Black families seeking to buy homes.",
+          "correct": 2
         },
         {
           "stage": 4,
@@ -6770,14 +6773,15 @@ export default {
           "question": "From which passenger-facing jobs were Black and Asian staff excluded by the Bristol Omnibus Company?",
           "q": "From which passenger-facing jobs were Black and Asian staff excluded by the Bristol Omnibus Company?",
           "options": [
-            "Garage mechanics",
-            "Black drivers or conductors",
-            "Canteen cooks",
-            "Ticket accountants"
+            "Depot mechanics and fitters",
+            "Bus drivers and conductors",
+            "Staff canteen cooks and servers",
+            "Back-office ticket accountants"
           ],
-          "answer": "Black drivers or conductors",
-          "a": "Black drivers or conductors",
-          "explanation": "While employing Black workers in low-paid garage cleaning roles, the company banned Black drivers and conductors."
+          "answer": "Bus drivers and conductors",
+          "a": "Bus drivers and conductors",
+          "explanation": "While employing Black workers in low-paid garage cleaning roles, the company banned Black drivers and conductors.",
+          "correct": 1
         },
         {
           "stage": 1,
@@ -6801,11 +6805,12 @@ export default {
             "British Medical Association and Royal College",
             "National Union of Mineworkers and Steelmen",
             "Friendly Society of Agricultural Labourers",
-            "Transport and General Workers’ Union (TGWU)"
+            "Transport and General Workers’ Union"
           ],
-          "answer": "Transport and General Workers’ Union (TGWU)",
-          "a": "Transport and General Workers’ Union (TGWU)",
-          "explanation": "Local TGWU branch members backed the colour bar, falsely claiming Black recruitment threatened white wages."
+          "answer": "Transport and General Workers’ Union",
+          "a": "Transport and General Workers’ Union",
+          "explanation": "Local TGWU branch members backed the colour bar, falsely claiming Black recruitment threatened white wages.",
+          "correct": 3
         },
         {
           "stage": 2,
@@ -6824,7 +6829,7 @@ export default {
           ],
           "answer": "Exposing proof in Bristol’s papers launched a boycott leaving red buses half-empty",
           "a": "Exposing proof in Bristol’s papers launched a boycott leaving red buses half-empty",
-          "explanation": "Armed with undeniable evidence of the colour bar, the West Indian Development Council mobilised thousands to walk to work, hitting company revenues."
+          "explanation": "After Guy Bailey’s interview was cancelled in April 1963, exposing proof of Bristol’s colour bar in local papers sparked a boycott that left buses half-empty."
         },
         {
           "stage": 2,
@@ -6983,7 +6988,7 @@ export default {
           ],
           "answer": "United pressure ended the colour bar and prompted national laws against racial discrimination",
           "a": "United pressure ended the colour bar and prompted national laws against racial discrimination",
-          "explanation": "Combining student marches, church solidarity, and MP backing forced the company to retreat in August 1963 and led Harold Wilson's government to pass the Race Relations Acts."
+          "explanation": "United peaceful protest in Bristol ended the Omnibus Company’s colour bar and helped prompt national laws against racial discrimination."
         },
         {
           "stage": 5,
@@ -8796,13 +8801,14 @@ export default {
           "q": "Which major anti-nuclear organisation was founded in London in February 1958?",
           "options": [
             "Royal Observer Corps",
-            "Campaign for Nuclear Disarmament (CND)",
+            "Campaign for Nuclear Disarmament",
             "Women’s Social and Political Union",
             "West Indian Development Council"
           ],
-          "answer": "Campaign for Nuclear Disarmament (CND)",
-          "a": "Campaign for Nuclear Disarmament (CND)",
-          "explanation": "Alarm over radioactive fallout led to the founding of the Campaign for Nuclear Disarmament (CND) in February 1958."
+          "answer": "Campaign for Nuclear Disarmament",
+          "a": "Campaign for Nuclear Disarmament",
+          "explanation": "Alarm over radioactive fallout led to the founding of the Campaign for Nuclear Disarmament (CND) in February 1958.",
+          "correct": 1
         },
         {
           "stage": 2,
@@ -8912,14 +8918,15 @@ export default {
           "question": "How many regional underground command centres did the Home Office construct for the Royal Observer Corps?",
           "q": "How many regional underground command centres did the Home Office construct for the Royal Observer Corps?",
           "options": [
-            "Four command centres",
+            "Four regional command centres",
             "Twenty-nine regional command centres",
-            "One hundred command centres",
-            "Twelve command centres"
+            "One hundred regional command centres",
+            "Twelve regional command centres"
           ],
           "answer": "Twenty-nine regional command centres",
           "a": "Twenty-nine regional command centres",
-          "explanation": "Across Britain, the Home Office built twenty-nine regional underground headquarters for the Royal Observer Corps."
+          "explanation": "Across Britain, the Home Office built twenty-nine regional underground headquarters for the Royal Observer Corps.",
+          "correct": 1
         },
         {
           "stage": 4,
@@ -10663,14 +10670,15 @@ export default {
           "question": "How many coal miners went on strike against pit closures in March 1984?",
           "options": [
             "Over 140,000 miners",
-            "25,000 miners",
-            "50,000 miners",
-            "3,000 miners"
+            "Around 25,000 miners",
+            "Around 50,000 miners",
+            "Around 3,000 miners"
           ],
           "answer": "Over 140,000 miners",
           "explanation": "Over 140,000 NUM members struck for nearly twelve months across 1984–85.",
           "q": "How many coal miners went on strike against pit closures in March 1984?",
-          "a": "Over 140,000 miners"
+          "a": "Over 140,000 miners",
+          "correct": 0
         },
         {
           "stage": 4,
@@ -10704,43 +10712,46 @@ export default {
           "stage": 4,
           "question": "How did Welsh mining communities thank LGSM in 1985?",
           "options": [
-            "Sent coal to Dagenham",
+            "Sent free coal deliveries to Ford Dagenham",
             "Marched at the head of London Pride 1985",
-            "Funded Section 28",
-            "Joined Bristol buses"
+            "Lobbied Parliament to ban Pride marches",
+            "Organised a bus boycott across South Wales"
           ],
           "answer": "Marched at the head of London Pride 1985",
           "explanation": "Welsh miners brought their lodge banners to lead London Pride 1985 and backed Labour gay equality votes.",
           "q": "How did Welsh mining communities thank LGSM in 1985?",
-          "a": "Marched at the head of London Pride 1985"
+          "a": "Marched at the head of London Pride 1985",
+          "correct": 1
         },
         {
           "stage": 5,
           "question": "What key idea did disabled activists use to argue that society’s steps—not people’s bodies—cause exclusion?",
           "options": [
-            "The Medical Model",
+            "The Medical Model of Disability",
             "The Social Model of Disability",
-            "The Charity Charter",
-            "The Beveridge Plan"
+            "The Charity Model of Assistance",
+            "The Beveridge Report on Welfare"
           ],
           "answer": "The Social Model of Disability",
           "explanation": "The social model locates disability in physical, legal, and social barriers created by society.",
           "q": "What key idea did disabled activists use to argue that society’s steps—not people’s bodies—cause exclusion?",
-          "a": "The Social Model of Disability"
+          "a": "The Social Model of Disability",
+          "correct": 1
         },
         {
           "stage": 5,
           "question": "Which campaign group handcuffed wheelchairs to inaccessible London buses from 1993?",
           "options": [
-            "CND",
-            "DAN (Disabled People’s Direct Action Network)",
-            "NUWSS",
-            "TGWU"
+            "Campaign for Nuclear Disarmament",
+            "Disabled People’s Direct Action Network",
+            "National Union of Women’s Suffrage Societies",
+            "Transport and General Workers’ Union"
           ],
-          "answer": "DAN (Disabled People’s Direct Action Network)",
+          "answer": "Disabled People’s Direct Action Network",
           "explanation": "DAN staged non-violent wheelchair blockades across Whitehall and central London.",
           "q": "Which campaign group handcuffed wheelchairs to inaccessible London buses from 1993?",
-          "a": "DAN (Disabled People’s Direct Action Network)"
+          "a": "Disabled People’s Direct Action Network",
+          "correct": 1
         },
         {
           "stage": 5,

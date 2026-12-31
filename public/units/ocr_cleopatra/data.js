@@ -1582,9 +1582,9 @@ window.unitData = {
           "q": "From which homeland did Cleopatra’s Ptolemaic ancestors originally come?",
           "options": [
             "Macedonia",
-            "Persia",
+            "Babylonia",
             "Carthage",
-            "Gaul"
+            "Phoenicia"
           ],
           "correct": 0,
           "answer": "Macedonia",
@@ -1851,9 +1851,9 @@ window.unitData = {
           "q": "Which elder sister of Cleopatra ruled Alexandria during Ptolemy XII’s exile before being executed in 55 BC?",
           "options": [
             "Berenice IV",
-            "Octavia",
-            "Fulvia",
-            "Livia"
+            "Arsinoe IV",
+            "Octavia Minor",
+            "Livia Drusilla"
           ],
           "correct": 0,
           "answer": "Berenice IV",
@@ -4681,8 +4681,8 @@ window.unitData = {
           "options": [
             "Bundles of important papers",
             "Ptolemy XII’s gold crown",
-            "A bronze sistrum",
-            "Pompey’s sword"
+            "A ceremonial bronze sistrum",
+            "Pompey’s captured war sword"
           ],
           "correct": 0,
           "answer": "Bundles of important papers",
@@ -4695,9 +4695,9 @@ window.unitData = {
           "q": "Which allied commander marched from Syria in early 47 BC to help Caesar win the Battle of the Nile?",
           "options": [
             "Mithridates of Pergamum",
-            "Aulus Gabinius",
-            "Marcus Bibulus",
-            "Sextus Pompeius"
+            "Marcus Calpurnius Bibulus",
+            "Marcus Licinius Crassus",
+            "Sextus Pompeius Magnus"
           ],
           "correct": 0,
           "answer": "Mithridates of Pergamum",
@@ -6058,14 +6058,14 @@ window.unitData = {
           "question": "What Greek symbol of agricultural abundance was blended onto Cleopatra’s hybrid statues and coins?",
           "q": "What Greek symbol of agricultural abundance was blended onto Cleopatra’s hybrid statues and coins?",
           "options": [
-            "The cornucopia (horn of plenty)",
+            "The cornucopia, or horn of plenty",
             "A Roman legionary eagle standard",
             "A bronze Spartan hoplite shield",
             "An iron Parthian battle standard"
           ],
           "correct": 0,
-          "answer": "The cornucopia (horn of plenty)",
-          "a": "The cornucopia (horn of plenty)",
+          "answer": "The cornucopia, or horn of plenty",
+          "a": "The cornucopia, or horn of plenty",
           "explanation": "The Greek cornucopia promised Nile fertility and Ptolemaic royal generosity."
         },
         {
@@ -6188,9 +6188,9 @@ window.unitData = {
           "q": "Which Greek goddess of love and fertility was frequently blended with Isis across Mediterranean ports?",
           "options": [
             "Aphrodite",
-            "Hera",
-            "Nemesis",
-            "Hestia"
+            "Persephone",
+            "Artemis",
+            "Nemesis"
           ],
           "correct": 0,
           "answer": "Aphrodite",
@@ -6283,9 +6283,9 @@ window.unitData = {
           "q": "At which Upper Egyptian temple complex do monumental wall reliefs show Cleopatra VII and Caesarion?",
           "options": [
             "The Temple of Hathor at Dendera",
-            "The Parthenon in Athens",
-            "The Forum in Rome",
-            "The Palace of Susa"
+            "The Temple of Zeus at Olympia",
+            "The Temple of Jupiter in Rome",
+            "The Temple of Apollo at Delphi"
           ],
           "correct": 0,
           "answer": "The Temple of Hathor at Dendera",
@@ -8990,14 +8990,14 @@ window.unitData = {
           "question": "Where did Julius Caesar house Cleopatra and her court during her stay in Rome?",
           "q": "Where did Julius Caesar house Cleopatra and her court during her stay in Rome?",
           "options": [
-            "His villa gardens across the Tiber (Horti Caesaris)",
+            "At his Horti Caesaris villa gardens across the Tiber",
             "Inside the official residence beside the Roman Forum",
             "At a coastal estate on the Bay of Naples near Pompeii",
             "Inside Cicero’s private villa on the Palatine Hill"
           ],
           "correct": 0,
-          "answer": "His villa gardens across the Tiber (Horti Caesaris)",
-          "a": "His villa gardens across the Tiber (Horti Caesaris)",
+          "answer": "At his Horti Caesaris villa gardens across the Tiber",
+          "a": "At his Horti Caesaris villa gardens across the Tiber",
           "explanation": "Cleopatra held court inside Caesar’s suburban pleasure gardens on the west bank of the Tiber."
         },
         {
@@ -9006,9 +9006,9 @@ window.unitData = {
           "q": "Who was Julius Caesar’s Roman wife in Rome while Cleopatra lived across the Tiber?",
           "options": [
             "Calpurnia",
-            "Octavia",
-            "Fulvia",
-            "Livia"
+            "Scribonia",
+            "Cornelia",
+            "Servilia"
           ],
           "correct": 0,
           "answer": "Calpurnia",
@@ -9052,8 +9052,8 @@ window.unitData = {
           "options": [
             "Marcus Tullius Cicero",
             "Velleius Paterculus",
-            "Cassius Dio",
-            "Mark Antony"
+            "Lucius Cassius Dio",
+            "Marcus Junius Brutus"
           ],
           "correct": 0,
           "answer": "Marcus Tullius Cicero",
@@ -9114,14 +9114,14 @@ window.unitData = {
           "question": "What unprecedented office did Julius Caesar accept in early 44 BC shortly before his murder?",
           "q": "What unprecedented office did Julius Caesar accept in early 44 BC shortly before his murder?",
           "options": [
-            "Dictator Perpetuo (Dictator for Life)",
+            "Dictator Perpetuo, or Dictator for Life",
             "High Priest and King of Upper Alexandria",
             "Life Governor of the Eastern Provinces",
             "Absolute Monarch of Rome, Italy, and Gaul"
           ],
           "correct": 0,
-          "answer": "Dictator Perpetuo (Dictator for Life)",
-          "a": "Dictator Perpetuo (Dictator for Life)",
+          "answer": "Dictator Perpetuo, or Dictator for Life",
+          "a": "Dictator Perpetuo, or Dictator for Life",
           "explanation": "Becoming Dictator for Life convinced sixty Republican senators that Caesar had permanently ended free government."
         },
         {
@@ -10535,14 +10535,14 @@ window.unitData = {
           "question": "As which goddess did Cleopatra dress beneath her golden canopy at Tarsus in Plutarch Antony 26?",
           "q": "As which goddess did Cleopatra dress beneath her golden canopy at Tarsus in Plutarch Antony 26?",
           "options": [
-            "Aphrodite (linked in Egypt with Isis)",
+            "Aphrodite, linked in Egypt with Isis",
             "Athena in crested bronze battle helmet",
             "Roman Vesta guarding the eternal flame",
             "Artemis of Ephesus with hunting bow"
           ],
           "correct": 0,
-          "answer": "Aphrodite (linked in Egypt with Isis)",
-          "a": "Aphrodite (linked in Egypt with Isis)",
+          "answer": "Aphrodite, linked in Egypt with Isis",
+          "a": "Aphrodite, linked in Egypt with Isis",
           "explanation": "Dressing as Aphrodite answered Antony’s Ephesus claim to be Dionysus-Osiris on equal divine terms."
         },
         {
@@ -10646,9 +10646,9 @@ window.unitData = {
           "q": "What name did Cleopatra and Mark Antony give their feasting society in Alexandria in 41–40 BC?",
           "options": [
             "The Inimitable Livers",
-            "The Sacred Band",
-            "The Liberators",
-            "The Gabinians"
+            "The Theban Sacred Band",
+            "The Roman Liberators",
+            "The Gabinian Garrison"
           ],
           "correct": 0,
           "answer": "The Inimitable Livers",
@@ -12035,14 +12035,14 @@ window.unitData = {
           "question": "Approximately how many soldiers did Antony lose during his disastrous 36 BC Parthian campaign and snow retreat?",
           "q": "Approximately how many soldiers did Antony lose during his disastrous 36 BC Parthian campaign and snow retreat?",
           "options": [
-            "Over 20,000 to 30,000 men (at least a quarter of his army)",
+            "Over 20,000 to 30,000 men, at least a quarter of his army",
             "Fewer than 200 light infantrymen from his forward vanguard",
             "Roughly 1,500 allied cavalrymen supplied from Syrian cities",
             "Almost 90,000 Roman legionaries lost in one pitched battle"
           ],
           "correct": 0,
-          "answer": "Over 20,000 to 30,000 men (at least a quarter of his army)",
-          "a": "Over 20,000 to 30,000 men (at least a quarter of his army)",
+          "answer": "Over 20,000 to 30,000 men, at least a quarter of his army",
+          "a": "Over 20,000 to 30,000 men, at least a quarter of his army",
           "explanation": "Velleius 2.82 and Plutarch 51 confirm catastrophic losses across battle and winter mountain snows."
         },
         {
@@ -12050,14 +12050,14 @@ window.unitData = {
           "question": "At which Phoenician coastal village did Cleopatra rescue Antony’s battered troops with money and clothes?",
           "q": "At which Phoenician coastal village did Cleopatra rescue Antony’s battered troops with money and clothes?",
           "options": [
-            "Leucocome ('White Village')",
-            "Pelusium on the Nile",
+            "Leucocome, the White Village",
+            "Pelusium on the Nile Delta",
             "Canopus near Alexandria",
-            "Brundisium in Italy"
+            "Brundisium in southern Italy"
           ],
           "correct": 0,
-          "answer": "Leucocome ('White Village')",
-          "a": "Leucocome ('White Village')",
+          "answer": "Leucocome, the White Village",
+          "a": "Leucocome, the White Village",
           "explanation": "Plutarch Antony 51 describes Cleopatra sailing into Leucocome with winter uniforms and silver."
         },
         {
@@ -12132,8 +12132,8 @@ window.unitData = {
           "options": [
             "Ptolemy Philadelphus",
             "Ptolemy XV Caesarion",
-            "Ptolemy XIII",
-            "Antyllus"
+            "Ptolemy XIII Theos",
+            "Marcus Antonius Antyllus"
           ],
           "correct": 0,
           "answer": "Ptolemy Philadelphus",
@@ -12147,8 +12147,8 @@ window.unitData = {
           "options": [
             "King Artavasdes of Armenia",
             "King Herod of Judaea",
-            "King Bogudes",
-            "King Croesus"
+            "King Bogudes of Mauretania",
+            "King Phraates of Parthia"
           ],
           "correct": 0,
           "answer": "King Artavasdes of Armenia",
@@ -16544,14 +16544,14 @@ window.unitData = {
           "question": "How does Virgil refer to Cleopatra in Aeneid 8.688 instead of writing her royal name?",
           "q": "How does Virgil refer to Cleopatra in Aeneid 8.688 instead of writing her royal name?",
           "options": [
-            "'(Shameful outrage!) his Egyptian wife'",
+            "'His Egyptian wife — shameful outrage!'",
             "'Glorious Ptolemaic Queen of the East'",
             "'Rightful Daughter of King Ptolemy XII'",
             "'Loyal Friend of the Roman Senate and People'"
           ],
           "correct": 0,
-          "answer": "'(Shameful outrage!) his Egyptian wife'",
-          "a": "'(Shameful outrage!) his Egyptian wife'",
+          "answer": "'His Egyptian wife — shameful outrage!'",
+          "a": "'His Egyptian wife — shameful outrage!'",
           "explanation": "Refusing even to dignify Cleopatra by name underscored Roman outrage at Antony’s foreign union."
         },
         {

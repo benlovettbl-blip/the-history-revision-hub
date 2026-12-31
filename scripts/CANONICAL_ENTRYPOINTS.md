@@ -43,6 +43,7 @@
 | Compile KDP 80p Full-Colour Visual Revision & Active Recall Book (v6 Locked Master) | `node scripts/generate_kdp_colour_revision_blurt_book.mjs --unit=<unit_id>` |
 | Compile Wide Kindle EPUB3 & A+ Packs | `node scripts/generate_kdp_ebook.mjs` & `node scripts/generate_kdp_ebook_aplus_pack.mjs` |
 | KDP Exam Authenticity & Commercial Rights Gates | `node scripts/audit_kdp_exam_authenticity.cjs --all` & `node scripts/audit_kdp_commercial_rights.cjs --scan-all-kdp` |
+| KDP Vision PDF Proofreader (read-only pre-upload) | `node scripts/audit_kdp_book_vision.mjs --book=<cme|cold_war|medicine|all>` |
 | YouTube Analytics & Scheduled Uploads | `node scripts/upload_youtube_api.mjs --analytics` *(always `--dry-run` before upload)* |
 
 ## 5. Quality, Pre-Commit, Release & Parallel Workflow

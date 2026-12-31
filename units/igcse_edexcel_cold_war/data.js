@@ -5139,7 +5139,7 @@ export default {
           ],
           "correct": 0,
           "answer": "Starvation invited Soviet takeover while recovery grants gave factories wealthy European customers",
-          "explanation": "Marshall Aid tackled the poverty and unemployment driving French and Italian communist votes while creating prosperous markets for US goods."
+          "explanation": "In 1947, American leaders paired military aid with European economic recovery to stop starvation inviting Soviet takeover while creating wealthy customers for US factories."
         },
         {
           "id": "igcse_edexcel_cold_war_l4_mcq_9",
@@ -7828,7 +7828,7 @@ export default {
           ],
           "correct": 0,
           "answer": "Western alliance expansion alarmed Russians, binding eight communist states under Soviet command",
-          "explanation": "Having lost 27 million people fighting Germany, the USSR answered West German NATO entry nine days later by forming the Warsaw Pact."
+          "explanation": "West German rearmament inside NATO in May 1955 alarmed Russians, prompting Moscow to form the Warsaw Pact and bind eight communist states under Soviet command."
         },
         {
           "id": "igcse_edexcel_cold_war_l6_mcq_7",
@@ -9336,7 +9336,7 @@ export default {
           ],
           "correct": 0,
           "answer": "János Kádár",
-          "explanation": "János Kádár restored strict Communist Party rule, kept Hungary inside the Warsaw Pact, and oversaw 35,000 arrests."
+          "explanation": "Khrushchev installed János Kádár to replace Imre Nagy in November 1956, restoring strict pro-Soviet Communist rule and keeping Hungary inside the Warsaw Pact."
         },
         {
           "id": "igcse_edexcel_cold_war_l7_mcq_19",

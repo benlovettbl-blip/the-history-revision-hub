@@ -5239,7 +5239,7 @@ export default {
           ],
           "correct": 0,
           "answer": "Collective security collapsed as Italy joined Hitler",
-          "explanation": "The leaked Hoare-Laval Pact shattered trust in Britain, France, and Geneva."
+          "explanation": "After the Abyssinian crisis showed the League could not stop aggression, collective security collapsed and Italy moved into an alliance with Hitler."
         },
         {
           "id": "cie_20c_core_l4_mcq_19",
@@ -12020,7 +12020,7 @@ export default {
           ],
           "correct": 2,
           "answer": "North Korea invaded across the 38th Parallel",
-          "explanation": "With Moscow boycotting the UN Security Council, Truman rallied a UN force to defend the South."
+          "explanation": "On 25 June 1950, North Korea invaded South Korea across the 38th Parallel, prompting President Truman to send US troops and secure UN intervention."
         },
         {
           "id": "cie_20c_core_l9_mcq_20",
@@ -14628,7 +14628,7 @@ export default {
           ],
           "correct": 0,
           "answer": "The Brezhnev Doctrine",
-          "explanation": "It claimed Warsaw Pact states could force allies to stay communist."
+          "explanation": "The Brezhnev Doctrine justified invading Czechoslovakia in 1968 by declaring that Warsaw Pact forces could intervene to keep allied states under communist rule."
         },
         {
           "id": "cie_20c_core_l11_mcq_13",
@@ -16063,7 +16063,7 @@ export default {
           ],
           "correct": 2,
           "answer": "Letting Eastern states go without Red Army force",
-          "explanation": "Allowing satellites to go their own way triggered the peaceful revolutions of 1989."
+          "explanation": "Gorbachev’s Sinatra Doctrine signalled that Eastern European states could choose their own political path without facing Red Army force."
         },
         {
           "id": "cie_20c_core_l12_mcq_19",

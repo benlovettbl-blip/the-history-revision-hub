@@ -2588,13 +2588,14 @@ window.unitData = {
           "q": "Why did eastern cast-iron ploughs repeatedly break on the Great Plains?",
           "options": [
             "Tough, tangled prairie sod roots",
-            "Solid volcanic lava sheets",
-            "Frozen swamp peat",
-            "Saltwater flooding"
+            "Buried sheets of volcanic lava rock",
+            "Thick layers of frozen swamp peat",
+            "Heavy deposits of salty tidal clay"
           ],
           "answer": "Tough, tangled prairie sod roots",
           "a": "Tough, tangled prairie sod roots",
-          "explanation": "Thick, matted prairie sod roots snapped fragile eastern cast-iron ploughshares."
+          "explanation": "Thick, matted prairie sod roots snapped fragile eastern cast-iron ploughshares.",
+          "correct": 0
         },
         {
           "stage": 5,
@@ -3927,14 +3928,15 @@ window.unitData = {
           "question": "Why were county sheriffs often ineffective at pursuing dangerous frontier gangs?",
           "q": "Why were county sheriffs often ineffective at pursuing dangerous frontier gangs?",
           "options": [
-            "Poorly paid, often earning fees by collecting taxes",
-            "Forbidden by law from carrying firearms",
-            "Required to live in Washington, D.C.",
-            "Appointed for only one week"
+            "Poorly paid and reliant on tax-collection fees",
+            "Forbidden by county law from carrying firearms",
+            "Required to reside full-time in Washington, D.C.",
+            "Appointed by town judges for only a single week"
           ],
-          "answer": "Poorly paid, often earning fees by collecting taxes",
-          "a": "Poorly paid, often earning fees by collecting taxes",
-          "explanation": "Underpaid sheriffs relied on tax-collection fees and were vulnerable to bribes from saloon bosses."
+          "answer": "Poorly paid and reliant on tax-collection fees",
+          "a": "Poorly paid and reliant on tax-collection fees",
+          "explanation": "Underpaid sheriffs relied on tax-collection fees and were vulnerable to bribes from saloon bosses.",
+          "correct": 0
         },
         {
           "stage": 2,
@@ -5437,14 +5439,15 @@ window.unitData = {
           "question": "In which two regions did the 1851 Indian Appropriations Act fund early reservations?",
           "q": "In which two regions did the 1851 Indian Appropriations Act fund early reservations?",
           "options": [
-            "Indian Territory (modern Oklahoma) and Minnesota",
+            "Indian Territory in modern Oklahoma and Minnesota",
             "Coastal Oregon Territory and northern California",
             "West Texas plains and eastern Montana Territory",
             "Deseret Utah basin and the Nevada silver ridges"
           ],
-          "answer": "Indian Territory (modern Oklahoma) and Minnesota",
-          "a": "Indian Territory (modern Oklahoma) and Minnesota",
-          "explanation": "The February 1851 Act targeted displaced nations in Indian Territory (Oklahoma) and Minnesota."
+          "answer": "Indian Territory in modern Oklahoma and Minnesota",
+          "a": "Indian Territory in modern Oklahoma and Minnesota",
+          "explanation": "The February 1851 Act targeted displaced nations in Indian Territory (Oklahoma) and Minnesota.",
+          "correct": 0
         },
         {
           "stage": 3,
@@ -7089,14 +7092,15 @@ window.unitData = {
           "question": "Which waterborne disease threatened sod-house families relying on shallow contaminated water?",
           "q": "Which waterborne disease threatened sod-house families relying on shallow contaminated water?",
           "options": [
-            "Typhoid fever",
+            "Typhoid",
             "Malaria",
             "Scurvy",
             "Rickets"
           ],
-          "answer": "Typhoid fever",
-          "a": "Typhoid fever",
-          "explanation": "Scarce clean water and damp earthen homes exposed frontier families to typhoid fever."
+          "answer": "Typhoid",
+          "a": "Typhoid",
+          "explanation": "Scarce clean water and damp earthen homes exposed frontier families to typhoid fever.",
+          "correct": 0
         },
         {
           "stage": 4,
@@ -8657,13 +8661,14 @@ window.unitData = {
           "q": "Which 1870s railway invention allowed dressed chilled beef to be shipped long distances without spoiling?",
           "options": [
             "Refrigerated railroad cars",
-            "Coal hopper wagons",
-            "Pullman sleeping cars",
-            "Open flatbeds"
+            "Covered coal hopper wagons",
+            "Luxury Pullman sleeping cars",
+            "Open timber flatbed wagons"
           ],
           "answer": "Refrigerated railroad cars",
           "a": "Refrigerated railroad cars",
-          "explanation": "Refrigerated railcars expanded meatpacking profits and encouraged British and eastern investment."
+          "explanation": "Refrigerated railcars expanded meatpacking profits and encouraged British and eastern investment.",
+          "correct": 0
         },
         {
           "stage": 4,
@@ -10137,13 +10142,14 @@ window.unitData = {
           "q": "Which 1870 Abilene marshal enforced the firearm ban calmly using his fists rather than gunplay?",
           "options": [
             "Thomas \"Bear River\" Smith",
-            "Wild Bill Hickok",
-            "Billy the Kid",
-            "John Chivington"
+            "James \"Wild Bill\" Hickok",
+            "Henry \"Billy the Kid\" McCarty",
+            "Colonel John M. Chivington"
           ],
           "answer": "Thomas \"Bear River\" Smith",
           "a": "Thomas \"Bear River\" Smith",
-          "explanation": "Former New York officer Thomas Smith subdued armed drovers without shooting until murdered in November 1870."
+          "explanation": "Former New York officer Thomas Smith subdued armed drovers without shooting until murdered in November 1870.",
+          "correct": 0
         },
         {
           "stage": 2,
@@ -13426,13 +13432,14 @@ window.unitData = {
           "q": "Which higher-quality cattle breeds replaced lean Longhorns on fenced ranches after 1887?",
           "options": [
             "Hereford and Aberdeen Angus",
-            "Spanish fighting bulls",
-            "Water buffalo",
-            "Wild bison crosses"
+            "Spanish fighting bulls and oxen",
+            "Asian water buffalo and yaks",
+            "Wild plains bison crossbreeds"
           ],
           "answer": "Hereford and Aberdeen Angus",
           "a": "Hereford and Aberdeen Angus",
-          "explanation": "Selective breeding inside fenced pastures produced heavier, tender Hereford and Aberdeen Angus beef."
+          "explanation": "Selective breeding inside fenced pastures produced heavier, tender Hereford and Aberdeen Angus beef.",
+          "correct": 0
         },
         {
           "stage": 3,
@@ -13482,13 +13489,14 @@ window.unitData = {
           "q": "Who promoted Black Homestead colonies in Kansas and founded Nicodemus in 1877?",
           "options": [
             "Benjamin \"Pap\" Singleton",
-            "Nat Love",
-            "Bass Reeves",
+            "Nat \"Deadwood Dick\" Love",
+            "Deputy Marshal Bass Reeves",
             "Frederick Jackson Turner"
           ],
           "answer": "Benjamin \"Pap\" Singleton",
           "a": "Benjamin \"Pap\" Singleton",
-          "explanation": "Former Tennessee cabinetmaker Benjamin \"Pap\" Singleton organised Black land associations in Kansas."
+          "explanation": "Former Tennessee cabinetmaker Benjamin \"Pap\" Singleton organised Black land associations in Kansas.",
+          "correct": 0
         },
         {
           "stage": 4,
@@ -14794,14 +14802,15 @@ window.unitData = {
           "question": "Which elite organisation of wealthy ranchers dominated Wyoming politics before 1892?",
           "q": "Which elite organisation of wealthy ranchers dominated Wyoming politics before 1892?",
           "options": [
-            "Wyoming Stock Growers Association (WSGA)",
+            "Wyoming Stock Growers Association",
             "Kansas Freedmen’s Relief Association",
-            "Committee of Vigilance",
-            "Perpetual Emigrating Fund"
+            "San Francisco Committee of Vigilance",
+            "Mormon Perpetual Emigrating Fund"
           ],
-          "answer": "Wyoming Stock Growers Association (WSGA)",
-          "a": "Wyoming Stock Growers Association (WSGA)",
-          "explanation": "WSGA cattle barons blamed smallholders for 1886–87 losses and banned them from official roundups."
+          "answer": "Wyoming Stock Growers Association",
+          "a": "Wyoming Stock Growers Association",
+          "explanation": "The Wyoming Stock Growers Association (WSGA) represented wealthy cattle barons, dominated Wyoming politics, and blamed smallholders for 1886–87 winter losses.",
+          "correct": 0
         },
         {
           "stage": 3,
@@ -16169,13 +16178,14 @@ window.unitData = {
           "q": "At which battle eight days before Little Bighorn did Crazy Horse break Sheridan’s three-column convergence?",
           "options": [
             "Battle of the Rosebud",
-            "Fetterman’s Trap",
-            "Sand Creek",
-            "Standing Rock"
+            "Fetterman’s Trap ambush",
+            "Sand Creek Massacre",
+            "Standing Rock skirmish"
           ],
           "answer": "Battle of the Rosebud",
           "a": "Battle of the Rosebud",
-          "explanation": "Halting Crook at the Rosebud on 17 June 1876 left Custer unaware Crook could not support him."
+          "explanation": "Halting Crook at the Rosebud on 17 June 1876 left Custer unaware Crook could not support him.",
+          "correct": 0
         },
         {
           "stage": 1,
@@ -16379,14 +16389,15 @@ window.unitData = {
           "question": "Which sick Miniconjou chief was leading 350 followers toward Pine Ridge for protection in late December 1890?",
           "q": "Which sick Miniconjou chief was leading 350 followers toward Pine Ridge for protection in late December 1890?",
           "options": [
-            "Spotted Elk (Big Foot)",
-            "Oglala chief Red Horse",
+            "Chief Spotted Elk",
+            "Chief Red Horse",
             "Chief American Horse",
-            "Brulé chief Spotted Tail"
+            "Chief Spotted Tail"
           ],
-          "answer": "Spotted Elk (Big Foot)",
-          "a": "Spotted Elk (Big Foot)",
-          "explanation": "Suffering severe pneumonia, Spotted Elk flew a white truce flag when intercepted by the 7th Cavalry."
+          "answer": "Chief Spotted Elk",
+          "a": "Chief Spotted Elk",
+          "explanation": "Suffering severe pneumonia, Spotted Elk flew a white truce flag when intercepted by the 7th Cavalry.",
+          "correct": 0
         },
         {
           "stage": 5,
@@ -16408,13 +16419,14 @@ window.unitData = {
           "q": "Whose rifle discharged accidentally during disarmament at Wounded Knee on 29 December 1890?",
           "options": [
             "Deaf Lakota man Black Coyote",
-            "Colonel James Forsyth",
-            "Agent James McLaughlin",
-            "Crazy Horse"
+            "7th Cavalry Colonel James Forsyth",
+            "Indian Agent James McLaughlin",
+            "Oglala war leader Crazy Horse"
           ],
           "answer": "Deaf Lakota man Black Coyote",
           "a": "Deaf Lakota man Black Coyote",
-          "explanation": "Deaf tribesman Black Coyote did not hear or understand orders to surrender his expensive rifle when soldiers grabbed him."
+          "explanation": "Deaf tribesman Black Coyote did not hear or understand orders to surrender his expensive rifle when soldiers grabbed him.",
+          "correct": 0
         },
         {
           "stage": 5,
@@ -17713,7 +17725,7 @@ window.unitData = {
           ],
           "answer": "Beat children caught speaking Lakota, Cheyenne, or Navajo",
           "a": "Beat children caught speaking Lakota, Cheyenne, or Navajo",
-          "explanation": "Strict English-only rules punished Indigenous languages severely."
+          "explanation": "Under strict English-only rules, boarding-school staff beat pupils caught speaking Lakota, Cheyenne, or Navajo to punish Indigenous languages."
         },
         {
           "stage": 4,

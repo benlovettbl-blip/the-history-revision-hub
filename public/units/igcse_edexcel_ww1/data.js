@@ -12196,7 +12196,7 @@ export default {
           ],
           "correct": 0,
           "answer": "Roughly one million",
-          "explanation": "Demanded immediate peace, bread, and fair voting rights."
+          "explanation": "Roughly one million exhausted German workers joined the January 1918 strikes to protest severe civilian hunger and demand peace, bread, and fair voting rights."
         },
         {
           "id": "igcse_edexcel_ww1_l9_mcq_10",
@@ -14851,7 +14851,7 @@ export default {
           ],
           "correct": 2,
           "answer": "Operation Michael",
-          "explanation": "Launched on 21 March 1918 behind dense fog."
+          "explanation": "Operation Michael was the opening assault of Germany’s Spring Offensive, launched on 21 March 1918 as stormtroopers advanced through thick fog."
         },
         {
           "id": "igcse_edexcel_ww1_l11_mcq_3",

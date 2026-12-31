@@ -853,13 +853,14 @@ export default {
           "q": "How many independent states existed in Central Europe before 1871?",
           "options": [
             "15",
-            "Thirty-nine",
+            "39",
             "50",
             "300"
           ],
-          "answer": "Thirty-nine",
-          "a": "Thirty-nine",
-          "explanation": "Central Europe was split into thirty-nine scattered German states before unification in 1871."
+          "answer": "39",
+          "a": "39",
+          "explanation": "Central Europe was split into thirty-nine scattered German states before unification in 1871.",
+          "correct": 1
         },
         {
           "stage": 1,
@@ -2651,14 +2652,15 @@ export default {
           "question": "How did Kaiser Wilhelm II publicly describe Morocco's status during his 1905 speech in Tangier?",
           "q": "How did Kaiser Wilhelm II publicly describe Morocco's status during his 1905 speech in Tangier?",
           "options": [
-            "A permanent German colony",
-            "Wilhelm backed Moroccan freedom to block rising French rule",
-            "A province of Spain",
-            "A territory of the Ottoman Empire"
+            "A permanent German imperial colony",
+            "A free nation independent of French rule",
+            "An overseas province belonging to Spain",
+            "A western territory of the Ottoman Empire"
           ],
-          "answer": "Wilhelm backed Moroccan freedom to block rising French rule",
-          "a": "Wilhelm backed Moroccan freedom to block rising French rule",
-          "explanation": "At Tangier in March 1905, Wilhelm backed Moroccan freedom to challenge creeping French control."
+          "answer": "A free nation independent of French rule",
+          "a": "A free nation independent of French rule",
+          "explanation": "At Tangier in March 1905, Wilhelm backed Moroccan freedom to challenge creeping French control.",
+          "correct": 1
         },
         {
           "stage": 4,
@@ -5956,14 +5958,15 @@ export default {
           "question": "By how much did victorious Serbia expand its land area and military strength across the 1912–1913 Balkan Wars?",
           "q": "By how much did victorious Serbia expand its land area and military strength across the 1912–1913 Balkan Wars?",
           "options": [
-            "Doubled Serbia’s territory and battlefield strength",
-            "Ten times its former size",
-            "Roughly five percent",
-            "No territorial gain at all"
+            "Doubled its territory and military strength",
+            "Expanded to ten times its former land area",
+            "Grew by roughly five per cent in total size",
+            "Made no territorial or military gain at all"
           ],
-          "answer": "Doubled Serbia’s territory and battlefield strength",
-          "a": "Doubled Serbia’s territory and battlefield strength",
-          "explanation": "Two swift Balkan War campaigns in 1912–1913 doubled Serbia’s territory and battlefield strength."
+          "answer": "Doubled its territory and military strength",
+          "a": "Doubled its territory and military strength",
+          "explanation": "Two swift Balkan War campaigns in 1912–1913 doubled Serbia’s territory and battlefield strength.",
+          "correct": 0
         },
         {
           "stage": 5,
@@ -7325,14 +7328,15 @@ export default {
           "question": "How long did Austria-Hungary give Serbia to accept every demand in its harsh ten-point ultimatum of 23 July 1914?",
           "q": "How long did Austria-Hungary give Serbia to accept every demand in its harsh ten-point ultimatum of 23 July 1914?",
           "options": [
-            "Thirty days",
-            "Six months",
-            "One year",
-            "Forty-eight hours"
+            "30 days",
+            "6 months",
+            "12 months",
+            "48 hours"
           ],
-          "answer": "Forty-eight hours",
-          "a": "Forty-eight hours",
-          "explanation": "Designed deliberately to be rejected, Vienna's ten-point ultimatum gave Belgrade just forty-eight hours to surrender sovereignty."
+          "answer": "48 hours",
+          "a": "48 hours",
+          "explanation": "Designed deliberately to be rejected, Vienna's ten-point ultimatum gave Belgrade just forty-eight hours to surrender sovereignty.",
+          "correct": 3
         },
         {
           "stage": 3,
@@ -8865,14 +8869,15 @@ export default {
           "question": "How many sovereign German states existed before Otto von Bismarck united Germany in 1871?",
           "q": "How many sovereign German states existed before Otto von Bismarck united Germany in 1871?",
           "options": [
-            "39 independent states",
+            "39 states",
             "4 states",
             "100 states",
             "12 states"
           ],
-          "answer": "39 independent states",
-          "a": "39 independent states",
-          "explanation": "Prior to 1871, Central Europe consisted of thirty-nine independent German states, led by Prussia and Austria."
+          "answer": "39 states",
+          "a": "39 states",
+          "explanation": "Prior to 1871, Central Europe consisted of thirty-nine independent German states, led by Prussia and Austria.",
+          "correct": 0
         },
         {
           "stage": 2,
@@ -8926,14 +8931,15 @@ export default {
           "question": "What was Kaiser Wilhelm II’s aggressive foreign policy demanding an empire called?",
           "q": "What was Kaiser Wilhelm II’s aggressive foreign policy demanding an empire called?",
           "options": [
-            "Weltpolitik (\"World Policy\")",
+            "Weltpolitik",
             "Laissez-faire",
             "Realpolitik",
-            "Splendid Isolation"
+            "Isolationism"
           ],
-          "answer": "Weltpolitik (\"World Policy\")",
-          "a": "Weltpolitik (\"World Policy\")",
-          "explanation": "Wilhelm II launched Weltpolitik in the 1890s, demanding Germany’s \"place in the sun\" through colonial and naval expansion."
+          "answer": "Weltpolitik",
+          "a": "Weltpolitik",
+          "explanation": "Wilhelm II launched Weltpolitik in the 1890s, demanding Germany’s \"place in the sun\" through colonial and naval expansion.",
+          "correct": 0
         },
         {
           "stage": 3,
@@ -9029,14 +9035,15 @@ export default {
           "question": "What revolutionary warship feature of HMS Dreadnought restarted the naval arms race from scratch in 1906?",
           "q": "What revolutionary warship feature of HMS Dreadnought restarted the naval arms race from scratch in 1906?",
           "options": [
-            "Submarine periscopes",
+            "Collapsible submarine periscopes",
             "All-big-gun battleship technology",
-            "Twin sailing masts",
-            "Wooden broadside sails"
+            "Twin-masted auxiliary steam sails",
+            "Reinforced wooden broadside decks"
           ],
           "answer": "All-big-gun battleship technology",
           "a": "All-big-gun battleship technology",
-          "explanation": "HMS Dreadnought's all-big-gun armament made older warships obsolete and let Germany compete from a clean slate."
+          "explanation": "HMS Dreadnought's all-big-gun armament made older warships obsolete and let Germany compete from a clean slate.",
+          "correct": 1
         },
         {
           "stage": 5,

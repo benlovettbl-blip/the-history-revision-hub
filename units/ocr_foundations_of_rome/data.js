@@ -2863,14 +2863,14 @@ window.unitData = {
           "question": "How many citizen wards called curiae made up the Comitia Curiata across all three tribes?",
           "q": "How many citizen wards called curiae made up the Comitia Curiata across all three tribes?",
           "options": [
-            "Thirty (ten per tribe)",
-            "Twelve",
-            "One hundred",
-            "One hundred and ninety-three"
+            "Thirty curiae, ten from each tribe",
+            "Twelve curiae, four from each tribe",
+            "Sixty curiae, twenty from each tribe",
+            "Ninety curiae, thirty from each tribe"
           ],
           "correct": 0,
-          "answer": "Thirty (ten per tribe)",
-          "a": "Thirty (ten per tribe)",
+          "answer": "Thirty curiae, ten from each tribe",
+          "a": "Thirty curiae, ten from each tribe",
           "explanation": "Each of the three tribes contained ten curiae, making thirty curiae in total."
         },
         {
@@ -2958,14 +2958,14 @@ window.unitData = {
           "question": "What terms ended Romulus' war against the powerful Etruscan city of Veii?",
           "q": "What terms ended Romulus' war against the powerful Etruscan city of Veii?",
           "options": [
-            "Veii ceded frontier land (Septem Pagi) and salt-works for a 100-year truce",
+            "Veii ceded the Septem Pagi frontier land and salt-works for a 100-year truce",
             "Veii surrendered thirty Latin towns and paid 500 talents for a 30-year peace",
             "Veii tore down its eastern walls and handed 300 hostages for a 50-year truce",
             "Veii ceded the Janiculum Hill and 100 war-horses for a 20-year grain treaty"
           ],
           "correct": 0,
-          "answer": "Veii ceded frontier land (Septem Pagi) and salt-works for a 100-year truce",
-          "a": "Veii ceded frontier land (Septem Pagi) and salt-works for a 100-year truce",
+          "answer": "Veii ceded the Septem Pagi frontier land and salt-works for a 100-year truce",
+          "a": "Veii ceded the Septem Pagi frontier land and salt-works for a 100-year truce",
           "explanation": "Defeated Veii surrendered frontier lands and salt pans in exchange for a hundred-year truce."
         },
         {
@@ -4375,8 +4375,8 @@ window.unitData = {
           "options": [
             "The Janiculum Hill",
             "The Caelian Hill",
-            "Alba Longa",
-            "Lavinium"
+            "The Aventine Hill",
+            "The Quirinal Hill"
           ],
           "correct": 0,
           "answer": "The Janiculum Hill",
@@ -7104,9 +7104,9 @@ window.unitData = {
           "q": "On what basis did Servius' four new urban tribes (Suburana, Esquilina, Collina, Palatina) group citizens?",
           "options": [
             "Based on residence in four urban tribes",
-            "By eye colour",
-            "By whether ancestors fought at Troy",
-            "By priesthood rank"
+            "Based on family lineage and kinship ties",
+            "Based on whether ancestors fought at Troy",
+            "Based on rank within Roman state priesthoods"
           ],
           "correct": 0,
           "answer": "Based on residence in four urban tribes",
@@ -7198,14 +7198,14 @@ window.unitData = {
           "question": "According to Emperor Claudius' Lyon speech (AD 48), by what Etruscan name was Servius Tullius known?",
           "q": "According to Emperor Claudius' Lyon speech (AD 48), by what Etruscan name was Servius Tullius known?",
           "options": [
-            "Mastarna (Macstrna), comrade of Caelius Vibenna",
+            "Mastarna, loyal comrade of Caelius Vibenna",
             "Lucumo of Tarquinii, grandson of Demaratus",
             "Lars Porsena, warlord of northern Clusium",
             "Thefarie Velianas, Etruscan magistrate of Caere"
           ],
           "correct": 0,
-          "answer": "Mastarna (Macstrna), comrade of Caelius Vibenna",
-          "a": "Mastarna (Macstrna), comrade of Caelius Vibenna",
+          "answer": "Mastarna, loyal comrade of Caelius Vibenna",
+          "a": "Mastarna, loyal comrade of Caelius Vibenna",
           "explanation": "Claudius cited Etruscan histories identifying Servius as Caelius Vibenna's comrade Mastarna."
         },
         {
@@ -8451,14 +8451,14 @@ window.unitData = {
           "question": "Storming which wealthy Volscian town yielded forty talents of silver and gold to fund the Capitoline Temple?",
           "q": "Storming which wealthy Volscian town yielded forty talents of silver and gold to fund the Capitoline Temple?",
           "options": [
-            "Suessa Pometia",
-            "Corniculum",
-            "Politorium",
-            "Cures"
+            "The town of Suessa Pometia",
+            "The town of Crustumerium",
+            "The town of Corniculum",
+            "The town of Politorium"
           ],
           "correct": 0,
-          "answer": "Suessa Pometia",
-          "a": "Suessa Pometia",
+          "answer": "The town of Suessa Pometia",
+          "a": "The town of Suessa Pometia",
           "explanation": "Plunder from Volscian Suessa Pometia financed Jupiter's Capitoline Temple."
         },
         {
@@ -9879,9 +9879,9 @@ window.unitData = {
           "q": "What name was given to the leading horsemen enrolled in 509 BC to restore the Senate to 300 members?",
           "options": [
             "Conscripti",
-            "Celeres",
-            "Lictors",
-            "Augurs"
+            "Pontifices",
+            "Quaestors",
+            "Centurions"
           ],
           "correct": 0,
           "answer": "Conscripti",
@@ -11218,9 +11218,9 @@ window.unitData = {
           "q": "Which two Roman writers preserve awkward evidence that Rome actually surrendered to Lars Porsena?",
           "options": [
             "Tacitus and Pliny the Elder",
-            "Virgil and Ovid",
-            "Cicero and Caesar",
-            "Fabius Pictor and Cato"
+            "Virgil and Cornelius Nepos",
+            "Cicero and Julius Caesar",
+            "Fabius Pictor and Cato the Elder"
           ],
           "correct": 0,
           "answer": "Tacitus and Pliny the Elder",
@@ -12455,14 +12455,14 @@ window.unitData = {
           "question": "From whom did Rome’s hereditary patrician families claim descent?",
           "q": "From whom did Rome’s hereditary patrician families claim descent?",
           "options": [
-            "Romulus’ original senatorial fathers (patres)",
+            "Romulus’ original senatorial fathers, the patres",
             "Etruscan noble horsemen brought by Tarquinius",
             "Sabine priests appointed under Numa Pompilius",
             "Trojan royal companions who landed with Aeneas"
           ],
           "correct": 0,
-          "answer": "Romulus’ original senatorial fathers (patres)",
-          "a": "Romulus’ original senatorial fathers (patres)",
+          "answer": "Romulus’ original senatorial fathers, the patres",
+          "a": "Romulus’ original senatorial fathers, the patres",
           "explanation": "Patricians claimed aristocratic descent from the original patres appointed to Romulus’ Senate."
         },
         {
@@ -13882,9 +13882,9 @@ window.unitData = {
           "q": "Which plebeian soldier-leader persuaded the legions in 494 BC to secede peacefully rather than kill the consuls?",
           "options": [
             "Lucius Sicinius Vellutus",
-            "Publius Servilius",
-            "Octavius Mamilius",
-            "Vindicius"
+            "Publius Servilius Priscus",
+            "Agrippa Menenius Lanatus",
+            "Appius Claudius Sabinus"
           ],
           "correct": 0,
           "answer": "Lucius Sicinius Vellutus",
@@ -14007,9 +14007,9 @@ window.unitData = {
           "q": "Which new strictly plebeian magistrates were created in 494 BC to protect common citizens?",
           "options": [
             "Tribunes of the Plebs",
-            "Consuls",
-            "Rex Sacrorum",
-            "Censors"
+            "Annual Roman Consuls",
+            "Rex Sacrorum priests",
+            "Roman State Censors"
           ],
           "correct": 0,
           "answer": "Tribunes of the Plebs",
@@ -15266,9 +15266,9 @@ window.unitData = {
           "q": "Which office did grateful plebeians elect Volero Publilius to hold in 472 and 471 BC?",
           "options": [
             "Tribune of the Plebs",
-            "Consul",
+            "Senior Roman Consul",
             "Master of the Horse",
-            "Rex Sacrorum"
+            "Chief Rex Sacrorum"
           ],
           "correct": 0,
           "answer": "Tribune of the Plebs",
@@ -15461,9 +15461,9 @@ window.unitData = {
           "q": "Which two newly independent tribunes prosecuted ex-consul Appius Claudius before the people in 470 BC?",
           "options": [
             "Marcus Duillius and Gnaeus Siccius",
-            "Titus and Tiberius Brutus",
-            "Damophilus and Gorgasus",
-            "Romulus and Numa"
+            "Titus Brutus and Tiberius Brutus",
+            "Spurius Cassius and Gnaeus Genucius",
+            "Romulus and King Numa Pompilius"
           ],
           "correct": 0,
           "answer": "Marcus Duillius and Gnaeus Siccius",
@@ -16644,9 +16644,9 @@ window.unitData = {
           "q": "Which brave, scarred veteran soldier of 120 battles was secretly ambushed and murdered on Decemviral orders?",
           "options": [
             "Lucius Siccius Dentatus",
-            "Horatius Cocles",
+            "Publius Horatius Cocles",
             "Gaius Mucius Scaevola",
-            "Vindicius"
+            "Gaius Terentilius Harsa"
           ],
           "correct": 0,
           "answer": "Lucius Siccius Dentatus",
@@ -16674,9 +16674,9 @@ window.unitData = {
           "q": "To which army camp did blood-stained Lucius Verginius ride immediately after Verginia’s death?",
           "options": [
             "Mount Algidus",
-            "Ardea",
+            "Latin Ardea",
             "Lake Regillus",
-            "Clusium"
+            "Etruscan Clusium"
           ],
           "correct": 0,
           "answer": "Mount Algidus",

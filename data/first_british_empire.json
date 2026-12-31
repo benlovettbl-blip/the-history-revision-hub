@@ -7354,14 +7354,15 @@
           "question": "Which 1763 royal decree issued by King George III forbade white colonists from settling west of the Appalachian Mountains?",
           "q": "Which 1763 royal decree issued by King George III forbade white colonists from settling west of the Appalachian Mountains?",
           "options": [
-            "Stamp Act of 1765",
+            "British Stamp Act of 1765",
             "Proclamation Line of 1763",
-            "Tea Act of 1773",
-            "Treaty of Paris"
+            "Colonial Tea Act of 1773",
+            "Treaty of Paris of 1763"
           ],
           "answer": "Proclamation Line of 1763",
           "a": "Proclamation Line of 1763",
-          "explanation": "King George III issued the Proclamation Line of 1763 to prevent costly frontier wars with Native American nations."
+          "explanation": "King George III issued the Proclamation Line of 1763 to prevent costly frontier wars with Native American nations.",
+          "correct": 1
         },
         {
           "stage": 1,
@@ -9289,14 +9290,15 @@
           "question": "In which city did the Continental Congress meet in July 1776 to adopt the Declaration of Independence?",
           "q": "In which city did the Continental Congress meet in July 1776 to adopt the Declaration of Independence?",
           "options": [
-            "Boston",
-            "Philadelphia",
-            "New York",
-            "Yorktown"
+            "Boston, Massachusetts",
+            "Philadelphia, Pennsylvania",
+            "New York City, New York",
+            "Charleston, South Carolina"
           ],
-          "answer": "Philadelphia",
-          "a": "Philadelphia",
-          "explanation": "Delegates of the Continental Congress gathered in Philadelphia in July 1776 to adopt the Declaration of Independence."
+          "answer": "Philadelphia, Pennsylvania",
+          "a": "Philadelphia, Pennsylvania",
+          "explanation": "Delegates of the Continental Congress gathered in Philadelphia in July 1776 to adopt the Declaration of Independence.",
+          "correct": 1
         },
         {
           "stage": 2,
@@ -11094,14 +11096,15 @@
           "q": "Which formerly enslaved coachman and brilliant military commander led Saint-Domingue’s revolutionary army in the 1790s?",
           "options": [
             "Toussaint Louverture",
-            "Sam Sharpe",
-            "Mir Jafar",
-            "Crispus Attucks"
+            "William Wilberforce",
+            "Nanny of the Maroons",
+            "Olaudah Equiano"
           ],
           "answer": "Toussaint Louverture",
           "correctIndex": 0,
           "explanation": "Toussaint Louverture trained disciplined guerrilla regiments that outfought French, Spanish, and British armies.",
-          "a": "Toussaint Louverture"
+          "a": "Toussaint Louverture",
+          "correct": 0
         },
         {
           "stage": 3,
@@ -11125,13 +11128,14 @@
           "options": [
             "To seize France’s rich sugar ports and crush the slave rebellion",
             "To help Toussaint Louverture establish an independent republic",
-            "To rescue American Loyalists from Boston",
-            "To search for El Dorado"
+            "To rescue exiled American Loyalists trapped in Spanish colonies",
+            "To build a new naval base for exploring the South American coast"
           ],
           "answer": "To seize France’s rich sugar ports and crush the slave rebellion",
           "correctIndex": 0,
           "explanation": "Pitt hoped to capture Saint-Domingue’s lucrative sugar trade and stop revolutionary ideas spreading to British Jamaica.",
-          "a": "To seize France’s rich sugar ports and crush the slave rebellion"
+          "a": "To seize France’s rich sugar ports and crush the slave rebellion",
+          "correct": 0
         },
         {
           "question": "How many British troops were killed or crippled in Saint-Domingue before Britain evacuated in 1798?",
@@ -12588,15 +12592,16 @@
           "question": "How much taxpayer money did the British government borrow in 1833 to compensate 46,000 slave-owners?",
           "q": "How much taxpayer money did the British government borrow in 1833 to compensate 46,000 slave-owners?",
           "options": [
-            "£20 million (about 40% of the annual state budget)",
-            "£500,000",
-            "£2 million shared equally with freed people",
-            "Zero pounds"
+            "£20 million, around 40% of the yearly state budget",
+            "£500,000, raised purely through colonial sugar taxes",
+            "£2 million, shared equally with newly freed workers",
+            "Zero pounds, as Parliament refused any compensation"
           ],
-          "answer": "£20 million (about 40% of the annual state budget)",
+          "answer": "£20 million, around 40% of the yearly state budget",
           "correctIndex": 0,
           "explanation": "Parliament paid £20 million to 46,000 slaveholders for their \"loss of property\", finally finishing loan repayments in 2015.",
-          "a": "£20 million (about 40% of the annual state budget)"
+          "a": "£20 million, around 40% of the yearly state budget",
+          "correct": 0
         },
         {
           "stage": 4,

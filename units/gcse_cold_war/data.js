@@ -1213,13 +1213,14 @@ export default {
           "q": "Which Yalta pledge committed the Allies to hold free democratic elections across liberated Europe?",
           "options": [
             "The Declaration on Liberated Europe",
-            "The Truman Doctrine",
-            "The Atlantic Charter of 1949",
-            "The Brezhnev Doctrine"
+            "The Potsdam Protocol on Reparations",
+            "The Atlantic Charter of August 1941",
+            "The Truman Doctrine of March 1947"
           ],
           "answer": "The Declaration on Liberated Europe",
           "a": "The Declaration on Liberated Europe",
-          "explanation": "Stalin signed the Declaration on Liberated Europe at Yalta, though he interpreted \"democratic\" very differently from the West."
+          "explanation": "Stalin signed the Declaration on Liberated Europe at Yalta, though he interpreted \"democratic\" very differently from the West.",
+          "correct": 0
         },
         {
           "stage": 3,
@@ -2736,14 +2737,15 @@ export default {
           "question": "Where did Winston Churchill deliver his famous \"Iron Curtain\" speech on 5 March 1946?",
           "q": "Where did Winston Churchill deliver his famous \"Iron Curtain\" speech on 5 March 1946?",
           "options": [
-            "Fulton, Missouri (USA)",
+            "Fulton, Missouri, USA",
             "House of Commons, London",
             "West Berlin Rathaus",
             "Livadia Palace, Yalta"
           ],
-          "answer": "Fulton, Missouri (USA)",
-          "a": "Fulton, Missouri (USA)",
-          "explanation": "Churchill spoke at Westminster College in Fulton, Missouri with President Harry S. Truman seated on the platform."
+          "answer": "Fulton, Missouri, USA",
+          "a": "Fulton, Missouri, USA",
+          "explanation": "Churchill spoke at Westminster College in Fulton, Missouri with President Harry S. Truman seated on the platform.",
+          "correct": 0
         },
         {
           "stage": 2,
@@ -4451,12 +4453,13 @@ export default {
           "options": [
             "The German Democratic Republic (GDR)",
             "The Federal Republic of Germany (FRG)",
-            "Bizonia",
-            "The Polish People’s Republic"
+            "The Western Allied Bizonia Zone",
+            "The Polish People’s Republic (PRL)"
           ],
           "answer": "The German Democratic Republic (GDR)",
           "a": "The German Democratic Republic (GDR)",
-          "explanation": "The Soviet zone became the German Democratic Republic (GDR) in October 1949."
+          "explanation": "The Soviet zone became the German Democratic Republic (GDR) in October 1949.",
+          "correct": 0
         },
         {
           "stage": 5,
@@ -4495,14 +4498,15 @@ export default {
           "question": "What specific event in May 1955 triggered Nikita Khrushchev to establish the Warsaw Pact?",
           "q": "What specific event in May 1955 triggered Nikita Khrushchev to establish the Warsaw Pact?",
           "options": [
-            "Rearmed West Germany (FRG) formally joining NATO",
-            "The launch of the Berlin Airlift",
-            "The Cuban Revolution",
-            "The signing of the Marshall Plan"
+            "Rearmed West Germany formally joining NATO",
+            "The Western launch of the Berlin Airlift",
+            "The Communist triumph in the Cuban Revolution",
+            "The US signing of the Marshall Plan aid deal"
           ],
-          "answer": "Rearmed West Germany (FRG) formally joining NATO",
-          "a": "Rearmed West Germany (FRG) formally joining NATO",
-          "explanation": "Five days after West Germany entered NATO in May 1955, Moscow united the USSR and seven satellites in the Warsaw Pact."
+          "answer": "Rearmed West Germany formally joining NATO",
+          "a": "Rearmed West Germany formally joining NATO",
+          "explanation": "Five days after West Germany entered NATO in May 1955, Moscow united the USSR and seven satellites in the Warsaw Pact.",
+          "correct": 0
         },
         {
           "stage": 5,
@@ -5907,14 +5911,15 @@ export default {
           "question": "What was the primary strategic reason President Eisenhower refused to send US or NATO military forces to Hungary?",
           "q": "What was the primary strategic reason President Eisenhower refused to send US or NATO military forces to Hungary?",
           "options": [
-            "Eisenhower dared not send troops inside a Warsaw Pact state and start nuclear war",
-            "The United States had disbanded its air force in 1955",
-            "Eisenhower supported Mátyás Rákosi’s dictatorship",
-            "Hungary lay outside Europe"
+            "Sending troops into a Warsaw Pact state risked triggering nuclear war",
+            "The United States had permanently disbanded its air force in 1955",
+            "Eisenhower openly supported Mátyás Rákosi’s Communist dictatorship",
+            "The United Nations had formally banned all US troops from Europe"
           ],
-          "answer": "Eisenhower dared not send troops inside a Warsaw Pact state and start nuclear war",
-          "a": "Eisenhower dared not send troops inside a Warsaw Pact state and start nuclear war",
-          "explanation": "With both superpowers armed with hydrogen bombs, Eisenhower refused to risk World War Three inside the Warsaw Pact."
+          "answer": "Sending troops into a Warsaw Pact state risked triggering nuclear war",
+          "a": "Sending troops into a Warsaw Pact state risked triggering nuclear war",
+          "explanation": "With both superpowers armed with hydrogen bombs, Eisenhower refused to risk World War Three inside the Warsaw Pact.",
+          "correct": 0
         },
         {
           "stage": 4,
@@ -5988,7 +5993,7 @@ export default {
           ],
           "answer": "János Kádár",
           "a": "János Kádár",
-          "explanation": "János Kádár restored strict Communist Party rule, kept Hungary inside the Warsaw Pact, and oversaw 35,000 arrests."
+          "explanation": "Khrushchev installed János Kádár to replace Imre Nagy in November 1956, restoring strict pro-Soviet Communist rule and keeping Hungary inside the Warsaw Pact."
         },
         {
           "stage": 5,
@@ -7647,14 +7652,15 @@ export default {
           "question": "Which April 1961 US setback in Cuba led Khrushchev to think he could bully Kennedy at Vienna?",
           "q": "Which April 1961 US setback in Cuba led Khrushchev to think he could bully Kennedy at Vienna?",
           "options": [
-            "The April Bay of Pigs fiasco in Cuba",
-            "The Suez Canal withdrawal",
-            "The Korean armistice",
-            "The Berlin Airlift"
+            "The failed Bay of Pigs invasion",
+            "The British Suez Canal withdrawal",
+            "The stalemate of the Korean War",
+            "The end of the Berlin Airlift"
           ],
-          "answer": "The April Bay of Pigs fiasco in Cuba",
-          "a": "The April Bay of Pigs fiasco in Cuba",
-          "explanation": "Kennedy’s refusal to send US combat troops to rescue Brigade 2506 at the Bay of Pigs convinced Khrushchev the young president lacked resolve."
+          "answer": "The failed Bay of Pigs invasion",
+          "a": "The failed Bay of Pigs invasion",
+          "explanation": "Kennedy’s refusal to send US combat troops to rescue Brigade 2506 at the Bay of Pigs convinced Khrushchev the young president lacked resolve.",
+          "correct": 0
         },
         {
           "stage": 3,
@@ -7772,12 +7778,13 @@ export default {
           "options": [
             "\"Ich bin ein Berliner\"",
             "\"Wir sind das Volk\"",
-            "\"Ostpolitik\"",
-            "\"Stunde Null\""
+            "\"Wandel durch Handel\"",
+            "\"Einigkeit und Recht\""
           ],
           "answer": "\"Ich bin ein Berliner\"",
           "a": "\"Ich bin ein Berliner\"",
-          "explanation": "Speaking outside Schöneberg Rathaus in June 1963, Kennedy proclaimed \"Ich bin ein Berliner\" (\"I am a Berliner\") to express solidarity."
+          "explanation": "Speaking outside Schöneberg Rathaus in June 1963, Kennedy proclaimed \"Ich bin ein Berliner\" (\"I am a Berliner\") to express solidarity.",
+          "correct": 0
         },
         {
           "stage": 5,
@@ -9283,14 +9290,15 @@ export default {
           "question": "What ideological declaration did Fidel Castro make in December 1961 following the Bay of Pigs invasion?",
           "q": "What ideological declaration did Fidel Castro make in December 1961 following the Bay of Pigs invasion?",
           "options": [
-            "Declared Cuba Communist (Marxist-Leninist)",
-            "Declared Cuba a neutral capitalist state",
-            "Restored US ownership of sugar plantations",
+            "Declared Cuba a Communist Marxist-Leninist state",
+            "Declared Cuba a neutral capitalist republic",
+            "Restored US ownership of Cuban sugar plantations",
             "Applied to join the European Economic Community"
           ],
-          "answer": "Declared Cuba Communist (Marxist-Leninist)",
-          "a": "Declared Cuba Communist (Marxist-Leninist)",
-          "explanation": "Convinced Washington would invade again with regular US troops, Castro declared himself a Marxist-Leninist in December 1961 and sought Soviet protection."
+          "answer": "Declared Cuba a Communist Marxist-Leninist state",
+          "a": "Declared Cuba a Communist Marxist-Leninist state",
+          "explanation": "Convinced Washington would invade again with regular US troops, Castro declared himself a Marxist-Leninist in December 1961 and sought Soviet protection.",
+          "correct": 0
         },
         {
           "stage": 2,
@@ -10846,13 +10854,14 @@ export default {
           "q": "What famous slogan summed up Alexander Dubček’s goal during the 1968 Prague Spring?",
           "options": [
             "\"Socialism with a human face\"",
-            "\"Peaceful coexistence\"",
-            "\"Dollar imperialism\"",
-            "\"Salami tactics\""
+            "\"Socialism in one country\"",
+            "\"Workers of the world, unite\"",
+            "\"Peace, land, and bread\""
           ],
           "answer": "\"Socialism with a human face\"",
           "a": "\"Socialism with a human face\"",
-          "explanation": "Dubček wanted to keep socialism while removing fear, censorship, and StB repression so citizens willingly supported the system."
+          "explanation": "Dubček wanted to keep socialism while removing fear, censorship, and StB repression so citizens willingly supported the system.",
+          "correct": 0
         },
         {
           "stage": 2,
@@ -12416,14 +12425,15 @@ export default {
           "question": "How did ordinary Czechoslovaks respond to Dubček’s call for peaceful passive resistance in August 1968?",
           "q": "How did ordinary Czechoslovaks respond to Dubček’s call for peaceful passive resistance in August 1968?",
           "options": [
-            "Painting out road signs, spinning arrows back toward Moscow, and running secret radio",
-            "Launching artillery barrages on Prague bridges",
-            "Welcoming Soviet tanks with flowers",
-            "Blowing up the Berlin Wall"
+            "Painting out road signs, turning arrows toward Moscow, and running secret radio",
+            "Launching heavy artillery barrages against Warsaw Pact tanks on Prague bridges",
+            "Welcoming Soviet armoured divisions into Prague squares with flowers and flags",
+            "Organising a mass armed march across East Germany to tear down the Berlin Wall"
           ],
-          "answer": "Painting out road signs, spinning arrows back toward Moscow, and running secret radio",
-          "a": "Painting out road signs, spinning arrows back toward Moscow, and running secret radio",
-          "explanation": "Citizens removed or repainted road signs to confuse tank columns, argued with soldiers in Russian, and broadcast from hidden studios."
+          "answer": "Painting out road signs, turning arrows toward Moscow, and running secret radio",
+          "a": "Painting out road signs, turning arrows toward Moscow, and running secret radio",
+          "explanation": "Citizens removed or repainted road signs to confuse tank columns, argued with soldiers in Russian, and broadcast from hidden studios.",
+          "correct": 0
         },
         {
           "stage": 2,
@@ -12486,14 +12496,15 @@ export default {
           "question": "Until what year did the Brezhnev Doctrine lock Eastern European satellites under one-party Communist rule?",
           "q": "Until what year did the Brezhnev Doctrine lock Eastern European satellites under one-party Communist rule?",
           "options": [
-            "1989 (under Mikhail Gorbachev)",
-            "1972 (SALT 1)",
+            "1989 (Mikhail Gorbachev)",
+            "1972 (SALT 1 signing)",
             "1975 (Helsinki Accords)",
             "1980 (Moscow Olympics)"
           ],
-          "answer": "1989 (under Mikhail Gorbachev)",
-          "a": "1989 (under Mikhail Gorbachev)",
-          "explanation": "Eastern Bloc regimes remained backed by the threat of Soviet tanks until Mikhail Gorbachev repudiated the Brezhnev Doctrine in 1989."
+          "answer": "1989 (Mikhail Gorbachev)",
+          "a": "1989 (Mikhail Gorbachev)",
+          "explanation": "Eastern Bloc regimes remained backed by the threat of Soviet tanks until Mikhail Gorbachev repudiated the Brezhnev Doctrine in 1989.",
+          "correct": 0
         },
         {
           "stage": 3,
@@ -12594,13 +12605,14 @@ export default {
           "q": "How did US President Lyndon B. Johnson respond to the August 1968 Soviet invasion of Czechoslovakia?",
           "options": [
             "Condemned it verbally and cancelled a Moscow summit",
-            "Sent US paratroopers to defend Prague",
-            "Imposed a naval blockade on Cuba",
-            "Declared nuclear alert DEFCON 2"
+            "Sent US paratroopers to defend Prague from Soviet forces",
+            "Imposed a strict naval blockade around the coast of Cuba",
+            "Ordered US nuclear bombers onto high alert at DEFCON 2"
           ],
           "answer": "Condemned it verbally and cancelled a Moscow summit",
           "a": "Condemned it verbally and cancelled a Moscow summit",
-          "explanation": "Johnson protested verbally and cancelled his planned Moscow summit, yet took zero military action inside the Soviet sphere."
+          "explanation": "Johnson protested verbally and cancelled his planned Moscow summit, yet took zero military action inside the Soviet sphere.",
+          "correct": 0
         },
         {
           "stage": 5,
@@ -14213,14 +14225,15 @@ export default {
           "question": "Which strategic fear since the 1962 Cuban Missile Crisis pushed both superpowers toward Détente in the early 1970s?",
           "q": "Which strategic fear since the 1962 Cuban Missile Crisis pushed both superpowers toward Détente in the early 1970s?",
           "options": [
-            "Mutually Assured Destruction (MAD)",
+            "Mutually Assured Destruction",
             "The immediate collapse of the Berlin Wall",
             "Soviet membership of NATO",
             "The end of the Warsaw Pact in 1968"
           ],
-          "answer": "Mutually Assured Destruction (MAD)",
-          "a": "Mutually Assured Destruction (MAD)",
-          "explanation": "Since the 1962 Cuban crisis, both superpowers dreaded Mutually Assured Destruction (MAD), alongside soaring defence costs and Soviet need for Western grain and technology."
+          "answer": "Mutually Assured Destruction",
+          "a": "Mutually Assured Destruction",
+          "explanation": "Since the 1962 Cuban crisis, both superpowers dreaded Mutually Assured Destruction (MAD), alongside soaring defence costs and Soviet need for Western grain and technology.",
+          "correct": 0
         },
         {
           "stage": 1,
@@ -14242,13 +14255,14 @@ export default {
           "q": "What urgent economic imports did Leonid Brezhnev need from the West in the early 1970s?",
           "options": [
             "Western grain and modern industrial tools",
-            "Crude oil and natural gas",
-            "Iron ore and raw coal",
-            "Naval warships and fighter aircraft"
+            "Imported crude oil and refined natural gas",
+            "High-grade iron ore and raw coking coal",
+            "Modern naval warships and fighter aircraft"
           ],
           "answer": "Western grain and modern industrial tools",
           "a": "Western grain and modern industrial tools",
-          "explanation": "Poor harvests and lagging Soviet computer and consumer industries made American grain and Western technology vital."
+          "explanation": "Poor harvests and lagging Soviet computer and consumer industries made American grain and Western technology vital.",
+          "correct": 0
         },
         {
           "stage": 1,
@@ -17361,14 +17375,15 @@ export default {
           "question": "Which April 1986 catastrophe in Ukraine exposed Soviet technological decay and official state cover-ups?",
           "q": "Which April 1986 catastrophe in Ukraine exposed Soviet technological decay and official state cover-ups?",
           "options": [
-            "The April 1986 Chernobyl nuclear blast",
-            "The Sputnik launch failure",
-            "The Cuban Missile Crisis",
-            "The Prague Spring"
+            "The Chernobyl nuclear plant explosion",
+            "The Baikonur Sputnik launch failure",
+            "The Cuban Missile Crisis standoff",
+            "The Prague Spring reform uprising"
           ],
-          "answer": "The April 1986 Chernobyl nuclear blast",
-          "a": "The April 1986 Chernobyl nuclear blast",
-          "explanation": "The explosion at the Chernobyl nuclear plant in April 1986 spread radiation across Europe and reinforced Gorbachev’s case for openness."
+          "answer": "The Chernobyl nuclear plant explosion",
+          "a": "The Chernobyl nuclear plant explosion",
+          "explanation": "The explosion at the Chernobyl nuclear plant in April 1986 spread radiation across Europe and reinforced Gorbachev’s case for openness.",
+          "correct": 0
         },
         {
           "stage": 2,
@@ -17483,13 +17498,14 @@ export default {
           "q": "Despite ending without a treaty, why was the October 1986 Reykjavik Summit historically significant?",
           "options": [
             "It proved deep nuclear cuts were within reach",
-            "It restarted the Berlin Blockade",
-            "It created the Warsaw Pact",
-            "It launched the Carter Doctrine"
+            "It restarted the Soviet blockade of West Berlin",
+            "It formally created the Warsaw Pact alliance",
+            "It officially launched the US Carter Doctrine"
           ],
           "answer": "It proved deep nuclear cuts were within reach",
           "a": "It proved deep nuclear cuts were within reach",
-          "explanation": "Reykjavik established deep mutual trust and drafted the exact missile-reduction framework signed a year later in Washington."
+          "explanation": "Reykjavik established deep mutual trust and drafted the exact missile-reduction framework signed a year later in Washington.",
+          "correct": 0
         },
         {
           "stage": 4,
@@ -17543,14 +17559,15 @@ export default {
           "question": "Why did Gorbachev drop his demand in February 1987 that Reagan abandon SDI before signing the INF Treaty?",
           "q": "Why did Gorbachev drop his demand in February 1987 that Reagan abandon SDI before signing the INF Treaty?",
           "options": [
-            "Soviet experts told Gorbachev SDI looked unworkable and cheap to beat",
-            "The USA cancelled SDI in 1986",
-            "China offered Moscow laser satellites",
-            "NATO disbanded its European bases"
+            "Soviet advisers said SDI was unworkable and cheap to counter",
+            "The US Congress had already cancelled SDI funding in 1986",
+            "China offered to supply Moscow with rival laser satellites",
+            "NATO agreed to disband all its nuclear bases across Europe"
           ],
-          "answer": "Soviet experts told Gorbachev SDI looked unworkable and cheap to beat",
-          "a": "Soviet experts told Gorbachev SDI looked unworkable and cheap to beat",
-          "explanation": "Advised that SDI technology was unworkable and cheaper to counter than match, Gorbachev uncoupled INF disarmament from SDI."
+          "answer": "Soviet advisers said SDI was unworkable and cheap to counter",
+          "a": "Soviet advisers said SDI was unworkable and cheap to counter",
+          "explanation": "Advised that SDI technology was unworkable and cheaper to counter than match, Gorbachev uncoupled INF disarmament from SDI.",
+          "correct": 0
         },
         {
           "stage": 5,

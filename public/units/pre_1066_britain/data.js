@@ -1700,16 +1700,16 @@ window.UNIT_DATA = {
         {
           "question": "Which northern people carved the Aberlemno No. 2 battle stone?",
           "options": [
-            "Carvers in Pictland",
+            "The Picts",
             "The Iceni",
             "The Normans",
             "The Jutes"
           ],
-          "answer": "Carvers in Pictland",
+          "answer": "The Picts",
           "explanation": "Aberlemno stands in Angus, Scotland, showing Pictish soldiers and riders.",
           "correct": 0,
           "q": "Which northern people carved the Aberlemno No. 2 battle stone?",
-          "a": "Carvers in Pictland",
+          "a": "The Picts",
           "stage": 3,
           "tier": "recall"
         },
@@ -3590,10 +3590,10 @@ window.UNIT_DATA = {
         {
           "question": "In which county was the Cuerdale Hoard found in 1840?",
           "options": [
-            "Wiltshire",
-            "Devonshire",
+            "Beside the River Avon",
+            "Beside the River Exe",
             "Beside the River Ribble",
-            "Nottingham"
+            "Beside the River Trent"
           ],
           "answer": "Beside the River Ribble",
           "explanation": "It was buried beside the River Ribble around AD 905.",
@@ -3751,9 +3751,9 @@ window.UNIT_DATA = {
           "question": "Which manuscript drawing shows Cnut and Queen Emma gifting a gold cross?",
           "options": [
             "Emma and Cnut gifting a gold cross",
-            "The Domesday Book",
-            "The Burghal Hidage",
-            "Gallic War Book 5"
+            "The Domesday Book tax survey list",
+            "The Burghal Hidage fort register",
+            "Julius Caesar’s Gallic War Book 5"
           ],
           "answer": "Emma and Cnut gifting a gold cross",
           "explanation": "Emma appears under her English royal name Ælfgifu beside Cnut.",
@@ -3846,10 +3846,10 @@ window.UNIT_DATA = {
         {
           "question": "Did King Cnut abolish England’s silver penny system after 1016?",
           "options": [
-            "Yes, he banned all silver",
-            "Yes, he used lead discs",
+            "Yes, he banned all silver coinage",
+            "Yes, he replaced coins with lead discs",
             "English mints kept working peacefully",
-            "No, mints moved to Rome"
+            "No, all royal mints moved to Rome"
           ],
           "answer": "English mints kept working peacefully",
           "explanation": "Cnut relied on England’s respected administration and coinage.",

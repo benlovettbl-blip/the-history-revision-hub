@@ -1680,9 +1680,9 @@
           "question": "Which underground metals did Rome want to mine in Britain for coins, water pipes, and weapons?",
           "q": "Which underground metals did Rome want to mine in Britain for coins, water pipes, and weapons?",
           "options": [
-            "Coal and uranium",
-            "Diamonds, rubies, and platinum",
-            "Aluminium and titanium",
+            "Emeralds, sapphires, and pure jade",
+            "Diamonds, rubies, and clear quartz",
+            "Amber, ivory, and polished marble",
             "Silver, Cornish tin, lead, and iron"
           ],
           "correct": 3,
@@ -1760,8 +1760,8 @@
           "q": "What was the Latin name for a legionary's flexible iron strip armour?",
           "options": [
             "Wattle and daub",
-            "Caligae",
-            "Quern stone",
+            "Caligae sandals",
+            "Stone quern mill",
             "Lorica segmentata"
           ],
           "correct": 3,
@@ -1774,10 +1774,10 @@
           "question": "What does the Latin word \"testudo\" mean, describing how soldiers locked their scutum shields overhead and in front?",
           "q": "What does the Latin word \"testudo\" mean, describing how soldiers locked their scutum shields overhead and in front?",
           "options": [
-            "Eagle",
-            "Lion",
+            "Panther",
+            "Leopard",
             "Tortoise",
-            "Dragon"
+            "Scorpion"
           ],
           "correct": 2,
           "answer": "Tortoise",
@@ -3600,9 +3600,9 @@
           "question": "Why is Claudia Severa's birthday party invitation from around AD 100 famous around the world?",
           "q": "Why is Claudia Severa's birthday party invitation from around AD 100 famous around the world?",
           "options": [
-            "It is written in solid gold ink",
-            "It was signed by Julius Caesar",
-            "It contains a secret map to buried treasure",
+            "It was written in melted gold ink on a sheet of silver",
+            "It was signed in wax by the Roman general Julius Caesar",
+            "It shows a secret military map to buried Roman treasure",
             "It holds the oldest surviving Latin handwriting by a woman"
           ],
           "correct": 3,
@@ -3616,8 +3616,8 @@
           "question": "Who did Claudia Severa warmly invite to celebrate her birthday on her Vindolanda wooden tablet?",
           "q": "Who did Claudia Severa warmly invite to celebrate her birthday on her Vindolanda wooden tablet?",
           "options": [
-            "Queen Boudicca",
-            "Emperor Hadrian",
+            "The warrior Queen Boudicca",
+            "The Roman Emperor Hadrian",
             "Her friend Sulpicia Lepidina",
             "Regina of the Catuvellauni"
           ],
@@ -3745,14 +3745,14 @@
           "question": "From which three continents were auxiliary soldiers recruited to guard Hadrian's Wall?",
           "q": "From which three continents were auxiliary soldiers recruited to guard Hadrian's Wall?",
           "options": [
-            "Europe, the Middle East (Asia), and North Africa",
+            "Europe, Western Asia, and North Africa",
             "North America, South America, and Europe",
-            "Australia, Asia, and Antarctica",
+            "Australia, Southern Asia, and Antarctica",
             "Europe, Antarctica, and South America"
           ],
           "correct": 0,
-          "answer": "Europe, the Middle East (Asia), and North Africa",
-          "a": "Europe, the Middle East (Asia), and North Africa",
+          "answer": "Europe, Western Asia, and North Africa",
+          "a": "Europe, Western Asia, and North Africa",
           "explanation": "Auxiliary regiments came from across Europe (Batavians), the Middle East (Syrian archers), and North Africa (Aurelian Moors).",
           "idx": 11
         },
@@ -4780,9 +4780,9 @@
           "q": "What were the thousands of tiny coloured stone cubes pressed into mortar to make a Roman mosaic floor called?",
           "options": [
             "Tesserae",
-            "Pilae",
-            "Castra",
-            "Vici"
+            "Aqueduct",
+            "Basilica",
+            "Hypocaust"
           ],
           "correct": 0,
           "answer": "Tesserae",
@@ -5772,14 +5772,14 @@
           "question": "Which Roman port on the River Thames grew into Britain's modern capital city?",
           "q": "Which Roman port on the River Thames grew into Britain's modern capital city?",
           "options": [
-            "Londinium (London)",
+            "Londinium",
             "Camulodunum",
             "Eboracum",
             "Aquae Sulis"
           ],
           "correct": 0,
-          "answer": "Londinium (London)",
-          "a": "Londinium (London)",
+          "answer": "Londinium",
+          "a": "Londinium",
           "explanation": "Roman Londinium on the River Thames grew into London, the capital city of the United Kingdom today."
         },
         {
@@ -5790,11 +5790,11 @@
             "It was an Iron Age roundhouse farm",
             "It was founded by Julius Caesar's elephants",
             "It had no roads nearby",
-            "It grew on the site of a Roman fort (castra)"
+            "It grew on the site of a Roman fort"
           ],
           "correct": 3,
-          "answer": "It grew on the site of a Roman fort (castra)",
-          "a": "It grew on the site of a Roman fort (castra)",
+          "answer": "It grew on the site of a Roman fort",
+          "a": "It grew on the site of a Roman fort",
           "explanation": "Town names ending in -chester or -caster come from castra, the Latin word for a Roman camp or fort."
         },
         {

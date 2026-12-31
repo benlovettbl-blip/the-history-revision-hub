@@ -7534,14 +7534,15 @@
           "q": "When did Bolshevik guards shut the Constituent Assembly doors after its first day?",
           "question": "When did Bolshevik guards shut the Constituent Assembly doors after its first day?",
           "options": [
-            "The next morning (6 Jan 1918)",
+            "The next morning on 6 January 1918",
             "Four full years later in 1922",
             "Six months later under Kerensky",
             "Two weeks later in Siberia"
           ],
-          "answer": "The next morning (6 Jan 1918)",
-          "a": "The next morning (6 Jan 1918)",
-          "explanation": "Red Guards locked the Tauride Palace doors the very next morning on 6 January 1918."
+          "answer": "The next morning on 6 January 1918",
+          "a": "The next morning on 6 January 1918",
+          "explanation": "Red Guards locked the Tauride Palace doors the very next morning on 6 January 1918.",
+          "correct": 0
         },
         {
           "id": "russia_lesson_2_1_q_12",
@@ -12249,7 +12250,7 @@
           ],
           "answer": "Experimental cinema and art spread propaganda, yet censors banned manuscripts attacking Soviet rule",
           "a": "Experimental cinema and art spread propaganda, yet censors banned manuscripts attacking Soviet rule",
-          "explanation": "While Lenin and Lunacharsky backed avant-garde murals and village film trucks, Glavlit censorship from 1922 policed writers and deported critics."
+          "explanation": "During the 1920s, Bolshevik cultural policy used experimental cinema and art for propaganda while censors strictly banned manuscripts attacking Soviet rule."
         },
         {
           "id": "russia_lesson_2_4_q_19",

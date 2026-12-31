@@ -1778,14 +1778,15 @@ export default {
           "question": "For how many years had Edward the Confessor reigned over England before his death?",
           "q": "For how many years had Edward the Confessor reigned over England before his death?",
           "options": [
-            "Ten years",
+            "Thirty-two years",
             "Twenty-four years",
-            "Fifty years",
+            "Forty-five years",
             "Fourteen years"
           ],
           "answer": "Twenty-four years",
           "a": "Twenty-four years",
-          "explanation": "King Edward the Confessor had reigned over England for twenty-four years before dying without a direct heir."
+          "explanation": "King Edward the Confessor had reigned over England for twenty-four years before dying without a direct heir.",
+          "correct": 1
         },
         {
           "stage": 1,
@@ -3717,14 +3718,15 @@ export default {
           "question": "How quickly could a timber Motte and Bailey castle be erected using forced Anglo-Saxon labour?",
           "q": "How quickly could a timber Motte and Bailey castle be erected using forced Anglo-Saxon labour?",
           "options": [
-            "In six months",
+            "In six to nine months",
             "In two to three days",
             "In eight to fourteen days",
-            "In one year"
+            "In one to two full years"
           ],
           "answer": "In eight to fourteen days",
           "a": "In eight to fourteen days",
-          "explanation": "Using forced peasant labour, a motte and bailey castle could be thrown up in as little as 8 to 14 days."
+          "explanation": "Using forced peasant labour, a motte and bailey castle could be thrown up in as little as 8 to 14 days.",
+          "correct": 2
         },
         {
           "stage": 1,
@@ -3919,13 +3921,14 @@ export default {
           "q": "To roughly how many Norman tenants-in-chief was confiscated Anglo-Saxon land redistributed?",
           "options": [
             "Roughly 200 tenants-in-chief",
-            "About 5,000 barons",
-            "Over 10,000 knights",
-            "Only twelve earls"
+            "About 5,000 Norman barons",
+            "Over 10,000 feudal knights",
+            "Only twelve royal earls"
           ],
           "answer": "Roughly 200 tenants-in-chief",
           "a": "Roughly 200 tenants-in-chief",
-          "explanation": "William concentrated ownership of England into the hands of roughly 200 Norman tenants-in-chief."
+          "explanation": "William concentrated ownership of England into the hands of roughly 200 Norman tenants-in-chief.",
+          "correct": 0
         },
         {
           "stage": 5,
@@ -5549,14 +5552,15 @@ export default {
           "question": "What garment did Thomas Becket secretly wear beneath his archbishop's vestments to show strict religious devotion?",
           "q": "What garment did Thomas Becket secretly wear beneath his archbishop's vestments to show strict religious devotion?",
           "options": [
-            "A coat of chainmail armour",
-            "Crimson velvet royal robes",
-            "A scratchy goat hairshirt infested with lice",
-            "A golden crusader tunic"
+            "A heavy coat of iron chainmail armour",
+            "Fine crimson velvet royal court robes",
+            "A rough goat hairshirt full of lice",
+            "A gilded crusader tunic of white silk"
           ],
-          "answer": "A scratchy goat hairshirt infested with lice",
-          "a": "A scratchy goat hairshirt infested with lice",
-          "explanation": "Throwing off silk robes, Becket wore a lice-infested goat hairshirt as a sign of strict spiritual penance."
+          "answer": "A rough goat hairshirt full of lice",
+          "a": "A rough goat hairshirt full of lice",
+          "explanation": "Throwing off silk robes, Becket wore a lice-infested goat hairshirt as a sign of strict spiritual penance.",
+          "correct": 2
         },
         {
           "stage": 2,
@@ -7279,13 +7283,14 @@ export default {
           "q": "Which King of France outmanoeuvred King John and captured Normandy in 1204?",
           "options": [
             "King Philip II of France",
-            "Prince Louis of France",
-            "Charlemagne",
-            "King Charles V"
+            "King Louis IX of France",
+            "King Hugh Capet of France",
+            "King Charles V of France"
           ],
           "answer": "King Philip II of France",
           "a": "King Philip II of France",
-          "explanation": "In 1204, King Philip II of France seized Normandy, earning John the humiliating baronial nickname \"John Softsword\"."
+          "explanation": "In 1204, King Philip II of France seized Normandy, earning John the humiliating baronial nickname \"John Softsword\".",
+          "correct": 0
         },
         {
           "stage": 1,
@@ -9246,11 +9251,12 @@ export default {
             "Bright red ring-shaped rashes spreading slowly across the back",
             "Sudden loss of eyesight and permanent deafness after high fever",
             "Violent trembling and complete paralysis of both arms and legs",
-            "Agonising black swellings (buboes) in the groin and armpits"
+            "Agonising black swellings called buboes in the groin and armpits"
           ],
-          "answer": "Agonising black swellings (buboes) in the groin and armpits",
-          "a": "Agonising black swellings (buboes) in the groin and armpits",
-          "explanation": "Victims developed agonising swellings called buboes in the groin and armpits before spitting blood."
+          "answer": "Agonising black swellings called buboes in the groin and armpits",
+          "a": "Agonising black swellings called buboes in the groin and armpits",
+          "explanation": "Victims developed agonising swellings called buboes in the groin and armpits before spitting blood.",
+          "correct": 3
         },
         {
           "stage": 1,
@@ -9271,14 +9277,15 @@ export default {
           "question": "What proportion of England's entire population is estimated to have perished during the Black Death by 1350?",
           "q": "What proportion of England's entire population is estimated to have perished during the Black Death by 1350?",
           "options": [
-            "Roughly 10%",
+            "Between 10% and 15%",
             "Between 35% and 50%",
-            "Around 75%",
-            "Less than 5%"
+            "Between 70% and 80%",
+            "Between 5% and 10%"
           ],
           "answer": "Between 35% and 50%",
           "a": "Between 35% and 50%",
-          "explanation": "Between one-third and one-half of England's total population died within barely eighteen months."
+          "explanation": "Between one-third and one-half of England's total population died within barely eighteen months.",
+          "correct": 1
         },
         {
           "stage": 2,
@@ -9341,14 +9348,15 @@ export default {
           "question": "What physical punishment was prescribed for labourers who repeatedly demanded higher pay under the 1351 statute?",
           "q": "What physical punishment was prescribed for labourers who repeatedly demanded higher pay under the 1351 statute?",
           "options": [
-            "Being branded on the forehead with the letter 'F' (for Falsity)",
+            "Being branded on the forehead with the letter 'F' for falsity",
             "Having both ears cropped publicly inside the nearest market town",
             "Immediate public hanging at the county sheriff's stone gallows",
             "Three years of chained imprisonment inside the local village stocks"
           ],
-          "answer": "Being branded on the forehead with the letter 'F' (for Falsity)",
-          "a": "Being branded on the forehead with the letter 'F' (for Falsity)",
-          "explanation": "Disobedient workers could be branded on the forehead with a hot iron with the letter 'F'."
+          "answer": "Being branded on the forehead with the letter 'F' for falsity",
+          "a": "Being branded on the forehead with the letter 'F' for falsity",
+          "explanation": "Disobedient workers could be branded on the forehead with a hot iron with the letter 'F'.",
+          "correct": 0
         },
         {
           "stage": 3,

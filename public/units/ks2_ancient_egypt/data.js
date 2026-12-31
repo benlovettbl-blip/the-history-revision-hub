@@ -1805,10 +1805,10 @@ window.UNIT_DATA = {
           "question": "How did builders move gleaming white Tura limestone across the River Nile to Giza?",
           "q": "How did builders move gleaming white Tura limestone across the River Nile to Giza?",
           "options": [
-            "Inside hot-air balloons",
-            "On iron railway trains",
+            "On wooden sledges across tall stone bridges",
+            "On heavy ox carts along dusty desert tracks",
             "On wooden barges across the flooded Nile",
-            "On the backs of camels over bridges"
+            "On donkeys walking over narrow rope bridges"
           ],
           "correct": 2,
           "answer": "On wooden barges across the flooded Nile",
@@ -4035,9 +4035,9 @@ window.UNIT_DATA = {
           "question": "During Weighing the Heart, what did Anubis balance a person’s heart against on golden scales?",
           "q": "During Weighing the Heart, what did Anubis balance a person’s heart against on golden scales?",
           "options": [
-            "A heavy limestone block",
-            "A solid gold death mask",
-            "A jar of Nile water",
+            "A heavy limestone block from a tomb",
+            "A gleaming gold pharaoh death mask",
+            "A clay jar filled with River Nile water",
             "The light feather of truth from Ma’at"
           ],
           "correct": 3,
@@ -4065,10 +4065,10 @@ window.UNIT_DATA = {
           "question": "What happened to a kind, honest person whose heart was lighter than Ma’at’s feather of truth?",
           "q": "What happened to a kind, honest person whose heart was lighter than Ma’at’s feather of truth?",
           "options": [
-            "Ammit gobbled their heart up",
+            "Fierce monster Ammit gobbled up their heart straight away",
             "They passed Osiris into the sunny Field of Reeds forever",
-            "They had to rebuild Khufu’s pyramid",
-            "They were sent back into the Red Land desert"
+            "They had to stay behind and rebuild Khufu’s Great Pyramid",
+            "They were sent away to wander the hot Red Land desert"
           ],
           "correct": 1,
           "answer": "They passed Osiris into the sunny Field of Reeds forever",
@@ -4961,9 +4961,9 @@ window.UNIT_DATA = {
           "q": "Where did Hatshepsut build her sweeping terraced temple carved with scenes of the Punt voyage?",
           "options": [
             "Deir el-Bahari",
-            "Saqqara",
-            "Alexandria",
-            "Abu Simbel"
+            "Giza Plateau",
+            "Tell el-Amarna",
+            "Ancient Memphis"
           ],
           "correct": 0,
           "answer": "Deir el-Bahari",
@@ -5099,10 +5099,10 @@ window.UNIT_DATA = {
           "question": "Where did Ramesses II carve four twenty-metre seated statues of himself into southern sandstone cliffs?",
           "q": "Where did Ramesses II carve four twenty-metre seated statues of himself into southern sandstone cliffs?",
           "options": [
-            "Saqqara",
+            "Nile Delta",
             "Abu Simbel",
-            "Giza",
-            "Rosetta"
+            "Giza Plateau",
+            "Alexandria"
           ],
           "correct": 1,
           "answer": "Abu Simbel",
@@ -6017,10 +6017,10 @@ window.UNIT_DATA = {
           "question": "Which Greek general entered Egypt in 332 BC and founded the coastal city of Alexandria?",
           "q": "Which Greek general entered Egypt in 332 BC and founded the coastal city of Alexandria?",
           "options": [
-            "Julius Caesar",
-            "King Narmer",
+            "Julius Caesar of Rome",
+            "King Narmer of Egypt",
             "Alexander the Great",
-            "Ramesses II"
+            "Pharaoh Ramesses II"
           ],
           "correct": 2,
           "answer": "Alexander the Great",
@@ -6032,9 +6032,9 @@ window.UNIT_DATA = {
           "question": "What royal family name describes the Greek-speaking rulers — ending with Cleopatra VII — who governed from Alexandria?",
           "q": "What royal family name describes the Greek-speaking rulers — ending with Cleopatra VII — who governed from Alexandria?",
           "options": [
-            "The Shang Dynasty",
-            "The Heptarchy",
-            "The Tudors",
+            "The Shang dynasty",
+            "The Saxon Heptarchy",
+            "The Tudor dynasty",
             "The Ptolemaic dynasty"
           ],
           "correct": 3,

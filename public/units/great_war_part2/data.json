@@ -852,7 +852,7 @@
           ],
           "answer": "Britain had no peacetime conscription laws and fighting would last three years",
           "a": "Britain had no peacetime conscription laws and fighting would last three years",
-          "explanation": "Unlike continental powers with huge conscript reserves, Britain fielded a tiny regular army and Kitchener foresaw a gruelling multi-year conflict."
+          "explanation": "In August 1914, Britain had no peacetime conscription laws and a small regular army, so Lord Kitchener urgently appealed for volunteers for a three-year war."
         },
         {
           "stage": 2,
@@ -874,13 +874,14 @@
           "q": "What violation of international neutrality prompted Great Britain to declare war on Germany on 4 August 1914?",
           "options": [
             "The German invasion of neutral Belgium",
-            "The sinking of the Lusitania",
-            "The bombing of London",
-            "The attack on Pearl Harbor"
+            "The U-boat sinking of the Lusitania",
+            "The Zeppelin bombing of central London",
+            "The German naval raid on Scarborough"
           ],
           "answer": "The German invasion of neutral Belgium",
           "a": "The German invasion of neutral Belgium",
-          "explanation": "Britain issued an ultimatum and declared war after German forces violated Belgian neutrality."
+          "explanation": "Britain issued an ultimatum and declared war after German forces violated Belgian neutrality.",
+          "correct": 0
         },
         {
           "stage": 2,
@@ -1004,14 +1005,15 @@
           "question": "What everyday essentials did taking the King's shilling guarantee to impoverished working-class recruits?",
           "q": "What everyday essentials did taking the King's shilling guarantee to impoverished working-class recruits?",
           "options": [
-            "A private horse, sword, and country cottage",
-            "Free passage to emigrate to America",
-            "Exemption from frontline combat duties",
-            "Regular pay, food, warm woollen uniforms, and sturdy boots"
+            "A private horse, cavalry sword, and country cottage",
+            "Free steamship passage to emigrate to North America",
+            "Guaranteed exemption from all frontline combat duty",
+            "Regular pay, food, warm woollen uniforms, and boots"
           ],
-          "answer": "Regular pay, food, warm woollen uniforms, and sturdy boots",
-          "a": "Regular pay, food, warm woollen uniforms, and sturdy boots",
-          "explanation": "Guaranteed daily pay, hot rations, warm uniforms, and sturdy boots offered real material security to poor families."
+          "answer": "Regular pay, food, warm woollen uniforms, and boots",
+          "a": "Regular pay, food, warm woollen uniforms, and boots",
+          "explanation": "Guaranteed daily pay, hot rations, warm uniforms, and sturdy boots offered real material security to poor families.",
+          "correct": 3
         },
         {
           "stage": 4,
@@ -2677,13 +2679,14 @@
           "q": "At which September 1916 Somme battle did British crews drive Mark I tanks into combat for the first time?",
           "options": [
             "Flers-Courcelette",
-            "First Ypres",
-            "Gallipoli",
+            "First Battle of Ypres",
+            "Aubers Ridge",
             "Passchendaele"
           ],
           "answer": "Flers-Courcelette",
           "a": "Flers-Courcelette",
-          "explanation": "British Mark I tanks entered combat for the first time at Flers-Courcelette in September 1916 to crush barbed wire."
+          "explanation": "British Mark I tanks entered combat for the first time at Flers-Courcelette in September 1916 to crush barbed wire.",
+          "correct": 0
         },
         {
           "stage": 5,
@@ -4137,14 +4140,15 @@
           "question": "Which regiment was formed by over 15,600 Caribbean volunteers who enlisted to serve the British Empire?",
           "q": "Which regiment was formed by over 15,600 Caribbean volunteers who enlisted to serve the British Empire?",
           "options": [
-            "The King's African Rifles Expeditionary Corps",
-            "The Royal Caribbean Mounted Infantry Brigade",
-            "The Colonial West Atlantic Volunteer Division",
-            "The British West Indies Regiment (BWIR)"
+            "The King's African Rifles Corps",
+            "The Royal Caribbean Light Infantry",
+            "The Colonial West Atlantic Division",
+            "The British West Indies Regiment"
           ],
-          "answer": "The British West Indies Regiment (BWIR)",
-          "a": "The British West Indies Regiment (BWIR)",
-          "explanation": "Over 15,600 men from Jamaica, Trinidad, Barbados, and British Guiana joined the British West Indies Regiment."
+          "answer": "The British West Indies Regiment",
+          "a": "The British West Indies Regiment",
+          "explanation": "Over 15,600 men from Jamaica, Trinidad, Barbados, and British Guiana joined the British West Indies Regiment.",
+          "correct": 3
         },
         {
           "stage": 3,
@@ -4193,14 +4197,15 @@
           "question": "How many Chinese civilian volunteers were recruited into the Chinese Labour Corps (CLC) from 1916 onwards?",
           "q": "How many Chinese civilian volunteers were recruited into the Chinese Labour Corps (CLC) from 1916 onwards?",
           "options": [
-            "10,000",
-            "500,000",
-            "1 million",
+            "Roughly 10,000",
+            "Roughly 500,000",
+            "Roughly 1 million",
             "Roughly 140,000"
           ],
           "answer": "Roughly 140,000",
           "a": "Roughly 140,000",
-          "explanation": "Around 140,000 Chinese workers handled munitions, cleared battlefields, and repaired railways on the Western Front."
+          "explanation": "Around 140,000 Chinese workers handled munitions, cleared battlefields, and repaired railways on the Western Front.",
+          "correct": 3
         },
         {
           "stage": 4,
@@ -4268,14 +4273,15 @@
           "question": "How were fallen African porters in East Africa buried compared with white British soldiers who received individual headstones?",
           "q": "How were fallen African porters in East Africa buried compared with white British soldiers who received individual headstones?",
           "options": [
-            "Inside marble mausoleums in Nairobi",
-            "Shipped back to Westminster Abbey",
-            "In unmarked field graves and mass pits without named headstones",
-            "Given individual bronze statues"
+            "Inside carved marble mausoleums built in central Nairobi",
+            "Shipped back by steamer for burial in Westminster Abbey",
+            "In unmarked field graves and mass pits without headstones",
+            "Beneath individual bronze statues in coastal cemeteries"
           ],
-          "answer": "In unmarked field graves and mass pits without named headstones",
-          "a": "In unmarked field graves and mass pits without named headstones",
-          "explanation": "Over 100,000 African Carrier Corps porters died in East Africa, where wartime field graves and mass pits were left unmarked after 1918."
+          "answer": "In unmarked field graves and mass pits without headstones",
+          "a": "In unmarked field graves and mass pits without headstones",
+          "explanation": "Over 100,000 African Carrier Corps porters died in East Africa, where wartime field graves and mass pits were left unmarked after 1918.",
+          "correct": 2
         },
         {
           "stage": 5,
@@ -5480,12 +5486,13 @@
           "options": [
             "The Military Service Act",
             "The Representation of the People Act",
-            "The Defence of the Realm Act (DORA)",
-            "The Munitions Act"
+            "The Defence of the Realm Act",
+            "The Munitions of War Act"
           ],
-          "answer": "The Defence of the Realm Act (DORA)",
-          "a": "The Defence of the Realm Act (DORA)",
-          "explanation": "Passed on 8 August 1914, DORA allowed the government to control industry, censor newspapers, and regulate civilian behaviour."
+          "answer": "The Defence of the Realm Act",
+          "a": "The Defence of the Realm Act",
+          "explanation": "Passed on 8 August 1914, DORA allowed the government to control industry, censor newspapers, and regulate civilian behaviour.",
+          "correct": 2
         },
         {
           "stage": 1,
@@ -7112,14 +7119,15 @@
           "question": "To what maximum strength was the German army restricted under the disarmament clauses of the Versailles Treaty?",
           "q": "To what maximum strength was the German army restricted under the disarmament clauses of the Versailles Treaty?",
           "options": [
-            "500,000 men",
-            "10,000 men",
+            "500,000 volunteers",
+            "10,000 volunteers",
             "100,000 volunteers",
-            "1 million men"
+            "1 million volunteers"
           ],
           "answer": "100,000 volunteers",
           "a": "100,000 volunteers",
-          "explanation": "The treaty limited the German army to 100,000 volunteers, banned conscription, and forbade tanks, military aircraft, and U-boats."
+          "explanation": "The treaty limited the German army to 100,000 volunteers, banned conscription, and forbade tanks, military aircraft, and U-boats.",
+          "correct": 2
         },
         {
           "stage": 4,

@@ -2242,9 +2242,9 @@ window.UNIT_DATA = {
           "question": "Which public places were Jewish families banned from visiting under cruel Nazi laws in the 1930s?",
           "q": "Which public places were Jewish families banned from visiting under cruel Nazi laws in the 1930s?",
           "options": [
-            "Railway ticket offices only",
-            "Food ration offices only",
-            "Foreign embassies only",
+            "Mainline railway ticket offices and docks only",
+            "Local food ration offices and coal yards only",
+            "Foreign embassies and passport desks only",
             "Public parks, swimming pools, and cinemas"
           ],
           "correct": 3,
@@ -2305,11 +2305,11 @@ window.UNIT_DATA = {
             "Operation Pied Piper",
             "The Battle of Britain",
             "The Berlin Airlift",
-            "The November Pogrom (Kristallnacht)"
+            "The November Pogrom"
           ],
           "correct": 3,
-          "answer": "The November Pogrom (Kristallnacht)",
-          "a": "The November Pogrom (Kristallnacht)",
+          "answer": "The November Pogrom",
+          "a": "The November Pogrom",
           "explanation": "In November 1938, Nazi gangs burned synagogues and smashed thousands of Jewish-owned shop windows during the November Pogrom."
         },
         {
@@ -3037,14 +3037,14 @@ window.UNIT_DATA = {
           "question": "What violent event in November 1938 prompted Britain to allow the Kindertransport rescue?",
           "q": "What violent event in November 1938 prompted Britain to allow the Kindertransport rescue?",
           "options": [
-            "The London Blitz",
-            "The long Battle of the Atlantic convoys",
-            "The November Pogrom (Kristallnacht)",
+            "The London Blitz of autumn 1940",
+            "The Battle of the Atlantic convoys",
+            "The November Pogrom, or Kristallnacht",
             "The D-Day landings in northern France"
           ],
           "correct": 2,
-          "answer": "The November Pogrom (Kristallnacht)",
-          "a": "The November Pogrom (Kristallnacht)",
+          "answer": "The November Pogrom, or Kristallnacht",
+          "a": "The November Pogrom, or Kristallnacht",
           "explanation": "Shocked by the violence of the November Pogrom (Kristallnacht) on 9–10 November 1938, Parliament fast-tracked permits for child refugees."
         },
         {
@@ -3116,10 +3116,10 @@ window.UNIT_DATA = {
           "question": "Roughly how many unaccompanied refugee children were brought to safety in Britain on the Kindertransport?",
           "q": "Roughly how many unaccompanied refugee children were brought to safety in Britain on the Kindertransport?",
           "options": [
-            "300 children",
+            "Roughly 300 children",
             "Nearly 10,000 children",
-            "669 children",
-            "1.5 million children"
+            "Around 669 children",
+            "Over 1.5 million children"
           ],
           "correct": 1,
           "answer": "Nearly 10,000 children",
@@ -3207,8 +3207,8 @@ window.UNIT_DATA = {
           "q": "In which country did kind women welcome Kindertransport children at the border with hot chocolate and white bread?",
           "options": [
             "Switzerland",
-            "France",
-            "Denmark",
+            "Czechoslovakia",
+            "Liechtenstein",
             "The Netherlands"
           ],
           "correct": 3,
@@ -4882,8 +4882,8 @@ window.UNIT_DATA = {
           "q": "Which area of London was struck first when German bombers roared up the River Thames on 7 September 1940?",
           "options": [
             "Hampton Court Palace",
-            "Wembley Stadium",
-            "Kew Gardens",
+            "Wembley Park and Stadium",
+            "Royal Botanic Gardens, Kew",
             "London's East End docks"
           ],
           "correct": 3,
@@ -7782,13 +7782,13 @@ window.UNIT_DATA = {
           "q": "Which internal parts of the German cipher machine scrambled every letter pressed on the keyboard?",
           "options": [
             "Glowing glass radio valves and thick strips of punched paper",
-            "Clockwork pendulums and brass bells",
-            "Spinning wired wheels (rotors) and an electrical plugboard",
+            "Clockwork pendulums, coiled springs, and chiming brass bells",
+            "Spinning wired rotor wheels and an electrical plugboard",
             "Heavy magnetic tape reels and brass magnifying glass lenses"
           ],
           "correct": 2,
-          "answer": "Spinning wired wheels (rotors) and an electrical plugboard",
-          "a": "Spinning wired wheels (rotors) and an electrical plugboard",
+          "answer": "Spinning wired rotor wheels and an electrical plugboard",
+          "a": "Spinning wired rotor wheels and an electrical plugboard",
           "explanation": "Spinning rotors and a front electrical plugboard changed the letter connections with every single keystroke."
         },
         {
@@ -7841,8 +7841,8 @@ window.UNIT_DATA = {
           "question": "In which English county was Britain's codebreaking estate at Bletchley Park located?",
           "q": "In which English county was Britain's codebreaking estate at Bletchley Park located?",
           "options": [
-            "Cornwall",
-            "Cumbria",
+            "Gloucestershire",
+            "Northamptonshire",
             "Buckinghamshire",
             "Northumberland"
           ],
@@ -7920,10 +7920,10 @@ window.UNIT_DATA = {
           "question": "By roughly how long do historians estimate Bletchley Park shortened World War II?",
           "q": "By roughly how long do historians estimate Bletchley Park shortened World War II?",
           "options": [
-            "By two weeks",
+            "By roughly two weeks",
             "By at least two years",
-            "By three months",
-            "By ten years"
+            "By about three months",
+            "By almost ten years"
           ],
           "correct": 1,
           "answer": "By at least two years",

@@ -57,6 +57,7 @@ function persistIwbHold(val) {
 }
 
 let indexCachePromise = null;
+let enrichmentCachePromise = null;
 const unitDataCache = new Map();
 let dialogEl = null;
 let zoomDialogEl = null;
@@ -116,11 +117,15 @@ function formatPerspectivePairText(pair) {
   return parts.join('\n\n');
 }
 
-function isAllowedCrossArchiveSource(src) {
+function isAllowedCrossArchiveSource(src, { ks2Mode = false } = {}) {
   if (!src || !src.uid || !src.u) return false;
-  if (String(src.u).startsWith('ks2_') || String(src.ks || '').toUpperCase() === 'KS2') {
-    return false;
+  const isKs2Src = String(src.u).startsWith('ks2_') || String(src.ks || '').toUpperCase() === 'KS2';
+  const isKs1Src = String(src.u).startsWith('ks1_') || String(src.ks || '').toUpperCase() === 'KS1';
+  if (isKs1Src) return false;
+  if (ks2Mode) {
+    return isKs2Src && src.ks2_safe !== false && isUnitAllowedForSchool(src.u);
   }
+  if (isKs2Src) return false;
   return isUnitAllowedForSchool(src.u);
 }
 
@@ -132,17 +137,18 @@ export async function fetchCrossArchiveIndex() {
         return res.json();
       })
       .then((raw) => {
-        const sources = (Array.isArray(raw?.sources) ? raw.sources : []).filter(
-          isAllowedCrossArchiveSource,
-        );
+        const allSources = Array.isArray(raw?.sources) ? raw.sources : [];
         const byUid = new Map();
-        for (const s of sources) {
-          byUid.set(s.uid, s);
+        for (const s of allSources) {
+          if (s && s.uid) byUid.set(s.uid, s);
         }
+        const sources = allSources.filter((s) => isAllowedCrossArchiveSource(s, { ks2Mode: false }));
+        const ks2Sources = allSources.filter((s) => isAllowedCrossArchiveSource(s, { ks2Mode: true }));
         return {
           raw,
           byUid,
           sources,
+          ks2Sources,
           voiceTaxonomy: raw?.voice_taxonomy || {},
           units: raw?.units || {},
           lessonVoiceStats: raw?.lesson_voice_stats || {},
@@ -155,6 +161,25 @@ export async function fetchCrossArchiveIndex() {
       });
   }
   return indexCachePromise;
+}
+
+async function fetchSemanticEnrichment() {
+  if (!enrichmentCachePromise) {
+    enrichmentCachePromise = fetch('/data/semantic_archive_enrichment.json')
+      .then((res) => (res.ok ? res.json() : null))
+      .then((raw) => {
+        const byUid = new Map();
+        for (const item of raw?.items || []) {
+          if (item && item.uid) byUid.set(item.uid, item);
+        }
+        return byUid;
+      })
+      .catch(() => {
+        enrichmentCachePromise = null;
+        return new Map();
+      });
+  }
+  return enrichmentCachePromise;
 }
 
 export function getSourceExploredRecord(uid) {
@@ -422,16 +447,52 @@ function dedupeCaption(caption, titleClean) {
   return cap;
 }
 
-function resolveMatchList(pairs, indexData) {
+function resolveMatchList(pairs, indexData, ks2Mode = false) {
   if (!Array.isArray(pairs)) return [];
   const out = [];
   for (const item of pairs) {
     if (!Array.isArray(item) || !item[0]) continue;
     const target = indexData.byUid.get(item[0]);
-    if (!target || !isAllowedCrossArchiveSource(target)) continue;
+    if (!target || !isAllowedCrossArchiveSource(target, { ks2Mode })) continue;
     out.push({ source: target, score: Number(item[1] || 0) });
   }
   return out;
+}
+
+function buildRelatedEnrichmentHtml(anchor, enrichmentMap, ks2Mode = false) {
+  if (!enrichmentMap || enrichmentMap.size === 0 || !Array.isArray(anchor?.rm) || anchor.rm.length === 0) {
+    return '';
+  }
+  const kindMeta = {
+    gallery: { label: 'Gallery Story', icon: 'fa-palette', cls: 'is-gallery' },
+    museum: { label: 'Museum Object', icon: 'fa-landmark', cls: 'is-museum' },
+    whos_who: { label: "Who's Who Audio", icon: 'fa-headphones', cls: 'is-whoswho' },
+  };
+  const pills = [];
+  for (const [uid] of anchor.rm) {
+    const item = enrichmentMap.get(uid);
+    if (!item) continue;
+    if (ks2Mode && !item.ks2_safe) continue;
+    if (item.u && !isUnitAllowedForSchool(item.u)) continue;
+    const meta = kindMeta[item.kind] || { label: 'Archive', icon: 'fa-compass', cls: '' };
+    pills.push(`
+      <a class="hh-xarch-enrich-pill ${meta.cls}" href="${escHtml(item.href || '#')}">
+        <i class="fa-solid ${meta.icon}" aria-hidden="true"></i>
+        <span class="hh-xarch-enrich-text">
+          <span class="hh-xarch-enrich-kind">${escHtml(meta.label)}</span>
+          <span class="hh-xarch-enrich-title">${escHtml(item.t)}</span>
+        </span>
+      </a>
+    `);
+    if (pills.length >= 3) break;
+  }
+  if (!pills.length) return '';
+  return `
+    <div class="hh-xarch-enrich-strip" aria-label="Related in HistoryStep">
+      <div class="hh-xarch-enrich-heading"><i class="fa-solid fa-sparkles" aria-hidden="true"></i> Related in HistoryStep</div>
+      <div class="hh-xarch-enrich-grid">${pills.join('')}</div>
+    </div>
+  `;
 }
 
 function buildVoiceBadgeHtml(voiceKey, taxonomy, pulseVoice = false) {
@@ -875,8 +936,9 @@ function renderModal({ indexData, state, hydratedMap }) {
   const isSolemn = SOLEMN_UNITS.has(anchor.u) || (state.selectedEcho && SOLEMN_UNITS.has(state.selectedEcho.u));
   dlg.classList.toggle('is-solemn', isSolemn);
 
-  const crossMatches = resolveMatchList(anchor.xm, indexData);
-  const sameUnitMatches = resolveMatchList(anchor.sm, indexData);
+  const ks2Mode = Boolean(state.ks2Mode);
+  const crossMatches = resolveMatchList(anchor.xm, indexData, ks2Mode);
+  const sameUnitMatches = resolveMatchList(anchor.sm, indexData, ks2Mode);
   const activeMatches = state.mode === 'over_time' ? sameUnitMatches : crossMatches;
 
   if (
@@ -936,6 +998,7 @@ function renderModal({ indexData, state, hydratedMap }) {
         </div>
 
         ${renderLabCardHtml({ anchor, echo, state, indexData })}
+        ${buildRelatedEnrichmentHtml(anchor, state.enrichmentMap, ks2Mode)}
       `;
 
   const xarchFeedbackHtml = isLabFeedbackAllowed()
@@ -982,7 +1045,7 @@ function renderModal({ indexData, state, hydratedMap }) {
                 <div class="hh-xarch-match-top">
                   <span class="hh-xarch-score-pill">${Math.round(score * 100)}% Match</span>
                   ${m.yd ? `<span class="hh-xarch-match-date-pill">${escHtml(m.yd)}</span>` : ''}
-                  <span class="hh-xarch-ks-pill ${ksTag === 'GCSE' ? 'is-gcse' : 'is-ks3'}">${escHtml(ksTag)}</span>
+                  <span class="hh-xarch-ks-pill ${ksTag === 'GCSE' ? 'is-gcse' : ksTag === 'KS2' ? 'is-ks2' : 'is-ks3'}">${escHtml(ksTag)}</span>
                   <span class="hh-xarch-voice-pill" style="background:${escHtml(vInfo.bg)};color:${escHtml(vInfo.color)};">
                     <i class="fa-solid ${escHtml(vInfo.icon)}" aria-hidden="true"></i>
                     ${escHtml(vInfo.short || vInfo.label)}
@@ -1270,7 +1333,8 @@ function renderModal({ indexData, state, hydratedMap }) {
     }
 
     if (e.target.closest('[data-xarch-random]')) {
-      const pool = indexData.sources.filter((s) => s.uid !== anchor.uid && Array.isArray(s.xm) && s.xm.length > 0);
+      const sourcePool = state.ks2Mode ? (indexData.ks2Sources || []) : indexData.sources;
+      const pool = sourcePool.filter((s) => s.uid !== anchor.uid && Array.isArray(s.xm) && s.xm.length > 0);
       if (pool.length > 0) {
         const picked = pool[Math.floor(Math.random() * pool.length)];
         state.historyStack.push(anchor.uid);
@@ -1424,6 +1488,7 @@ export async function openCrossArchiveExplorer(
   const isExplicitNonKs2Lesson = Boolean(
     fromLesson && resolvedUnitId && !resolvedUnitId.startsWith('ks2_') && resolvedUnitId !== 'ks2_ww2',
   );
+  const isKs2Lesson = Boolean(resolvedUnitId.startsWith('ks2_'));
   let hasExplicitKs2UrlParam = false;
   try {
     if (typeof window !== 'undefined') {
@@ -1433,10 +1498,20 @@ export async function openCrossArchiveExplorer(
     }
   } catch (_) {}
 
+  const ks2Mode = Boolean(
+    isKs2Lesson ||
+      (!isStaffModeActive() &&
+        (hasExplicitKs2UrlParam ||
+          (!isExplicitNonKs2Lesson && (isKs2PortalSession() || hasOnlyKs2PinnedUnits())))),
+  );
+
+  // If a KS2 portal user tries to deep-link a non-KS2 unit (with Staff Mode OFF), block it safely.
   if (
     !isStaffModeActive() &&
-    (hasExplicitKs2UrlParam ||
-      (!isExplicitNonKs2Lesson && (isKs2PortalSession() || hasOnlyKs2PinnedUnits())))
+    !isKs2Lesson &&
+    !isExplicitNonKs2Lesson &&
+    (hasExplicitKs2UrlParam || isKs2PortalSession() || hasOnlyKs2PinnedUnits()) &&
+    resolvedUnitId
   ) {
     return;
   }
@@ -1463,12 +1538,17 @@ export async function openCrossArchiveExplorer(
   }
 
   try {
-    const indexData = await fetchCrossArchiveIndex();
+    const [indexData, enrichmentMap] = await Promise.all([
+      fetchCrossArchiveIndex(),
+      fetchSemanticEnrichment(),
+    ]);
+    const pool = ks2Mode ? (indexData.ks2Sources || []) : indexData.sources;
     const requested = String(sourceUid || '').trim();
+    const reqCand = requested ? indexData.byUid.get(requested) : null;
     const anchor =
-      (requested && indexData.byUid.get(requested)) ||
-      (unitId && indexData.sources.find((s) => s.u === unitId)) ||
-      indexData.sources[0];
+      (reqCand && isAllowedCrossArchiveSource(reqCand, { ks2Mode }) ? reqCand : null) ||
+      (unitId && pool.find((s) => s.u === unitId)) ||
+      pool[0];
 
     if (!anchor) {
       dlg.innerHTML = `
@@ -1487,6 +1567,8 @@ export async function openCrossArchiveExplorer(
     const hydratedMap = new Map();
     const state = {
       anchor,
+      ks2Mode,
+      enrichmentMap,
       selectedEcho: null,
       selectedScore: 0,
       selectedLens: '',

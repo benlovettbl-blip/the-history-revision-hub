@@ -758,9 +758,9 @@ window.UNIT_DATA = {
           "q": "Which top-hatted engineer designed the Great Western Railway, Box Tunnel, and Clifton Suspension Bridge?",
           "options": [
             "Isambard Kingdom Brunel",
-            "Charles Dickens",
-            "Thomas Barnardo",
-            "Matthew Arnold"
+            "William Ewart Gladstone",
+            "Alexander Graham Bell",
+            "Charles Robert Darwin"
           ],
           "correct": 0,
           "answer": "Isambard Kingdom Brunel",
@@ -802,10 +802,10 @@ window.UNIT_DATA = {
           "question": "Roughly how many miles of iron railway track stretched across Britain by 1850 after \"Railway Mania\"?",
           "q": "Roughly how many miles of iron railway track stretched across Britain by 1850 after \"Railway Mania\"?",
           "options": [
-            "Six miles",
+            "Around 60 miles",
             "Around 6,000 miles",
-            "Half a mile",
-            "Zero miles"
+            "Around 600 miles",
+            "Around 60,000 miles"
           ],
           "correct": 1,
           "answer": "Around 6,000 miles",
@@ -2781,8 +2781,8 @@ window.UNIT_DATA = {
           "options": [
             "The 1834 Poor Law Amendment Act",
             "The 1871 Bank Holidays Act",
-            "The 1840 Penny Post Act",
-            "Magna Carta"
+            "The 1870 Elementary Education Act",
+            "The 1842 Mines and Collieries Act"
           ],
           "correct": 0,
           "answer": "The 1834 Poor Law Amendment Act",
@@ -2963,9 +2963,9 @@ window.UNIT_DATA = {
           "q": "What famous promise was painted across Dr Thomas Barnardo’s East London children’s homes?",
           "options": [
             "\"No Destitute Child Ever Refused Admission\"",
-            "\"Pay One Penny at the Door\"",
-            "\"Silence at All Times\"",
-            "\"Boys Under Ten Only\""
+            "\"Every Child Must Pay One Penny at the Door\"",
+            "\"Strict Silence Must Be Kept at All Times\"",
+            "\"Only Working Boys Under Ten Admitted Here\""
           ],
           "correct": 0,
           "answer": "\"No Destitute Child Ever Refused Admission\"",
@@ -3818,7 +3818,7 @@ window.UNIT_DATA = {
           "correct": 0,
           "answer": "No—over half of poor children never went to school at all",
           "a": "No—over half of poor children never went to school at all",
-          "explanation": "Before 1870, Britain relied on a patchwork of fee-paying schools, church schools, Dame Schools, and Ragged Schools."
+          "explanation": "In 1837, over half of poor children never went to school, as free local state schooling only followed the 1870 Education Act and 1891 abolition of fees."
         },
         {
           "stage": 1,
@@ -3976,9 +3976,9 @@ window.UNIT_DATA = {
           "q": "What humiliating item was placed on the head of a child who struggled to answer sums or spellings?",
           "options": [
             "A tall pointed paper \"Dunce’s Cap\"",
-            "A golden paper crown",
-            "Brunel’s silk top hat",
-            "A policeman’s helmet"
+            "A shiny golden cardboard party crown",
+            "A Victorian gentleman’s silk top hat",
+            "A tall dark-blue policeman’s helmet"
           ],
           "correct": 0,
           "answer": "A tall pointed paper \"Dunce’s Cap\"",
@@ -4853,9 +4853,9 @@ window.UNIT_DATA = {
           "q": "On 1 May 1851, which royal couple opened the Great Exhibition inside London’s Hyde Park?",
           "options": [
             "Queen Victoria and Prince Albert",
-            "King Henry II and Eleanor",
-            "King John and Barons",
-            "William and Mary"
+            "King Henry II and Queen Eleanor",
+            "King William III and Queen Mary",
+            "King George III and Queen Charlotte"
           ],
           "correct": 0,
           "answer": "Queen Victoria and Prince Albert",
@@ -4935,7 +4935,7 @@ window.UNIT_DATA = {
           "correct": 0,
           "answer": "Britain mined the most coal and manufactured world-leading iron, ships, trains, and textiles",
           "a": "Britain mined the most coal and manufactured world-leading iron, ships, trains, and textiles",
-          "explanation": "Half of all 100,000 exhibits inside the 1851 Crystal Palace came from Britain and the British Empire."
+          "explanation": "Britain earned the nickname Workshop of the World because it mined huge coal supplies to manufacture iron, ships, trains, and textiles."
         },
         {
           "stage": 2,
@@ -5077,7 +5077,7 @@ window.UNIT_DATA = {
           ],
           "answer": "One wrote the first algorithm while the other ran battlefield care",
           "a": "One wrote the first algorithm while the other ran battlefield care",
-          "explanation": "Ada Lovelace saw computers could manipulate symbols and music in 1843, while Jamaican healer Mary Seacole funded her British Hotel caring for wounded soldiers."
+          "explanation": "Pioneering women deserve recognition because Ada Lovelace wrote the first computer algorithm in 1843 while Mary Seacole ran battlefield nursing care for wounded soldiers."
         }
       ],
       "video": [
@@ -6008,9 +6008,9 @@ window.UNIT_DATA = {
           "q": "How did Northern cotton-mill and coal families travel cheaply to seaside piers like Blackpool, Brighton, and Margate?",
           "options": [
             "On packed third-class steam excursion trains",
-            "On penny-farthing bicycles carrying six people",
-            "By transatlantic ocean liner",
-            "On horseback"
+            "On tall penny-farthing bicycles with baskets",
+            "By grand transatlantic steam ocean liners",
+            "In hired horse-drawn private stagecoaches"
           ],
           "correct": 0,
           "answer": "On packed third-class steam excursion trains",

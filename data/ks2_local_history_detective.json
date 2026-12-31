@@ -713,10 +713,10 @@
           "question": "If you visit Whitby, Grimsby, or Scunthorpe, which settlers named those -by and -thorpe places?",
           "q": "If you visit Whitby, Grimsby, or Scunthorpe, which settlers named those -by and -thorpe places?",
           "options": [
-            "Roman gladiators",
+            "Roman soldiers in Britannia",
             "Viking settlers in the Danelaw",
-            "Tudor explorers",
-            "Georgian architects"
+            "Tudor explorers from London",
+            "Georgian builders in Bath"
           ],
           "correct": 1,
           "answer": "Viking settlers in the Danelaw",
@@ -837,9 +837,9 @@
           "q": "What shape is carved beneath the horizontal bar of an Ordnance Survey stone benchmark?",
           "options": [
             "An upward-pointing broad arrow",
-            "A five-pointed star",
-            "A Tudor rose",
-            "A Viking longship"
+            "A five-pointed compass star",
+            "A royal five-petalled Tudor rose",
+            "A sailing Viking longship"
           ],
           "correct": 0,
           "answer": "An upward-pointing broad arrow",
@@ -867,13 +867,13 @@
           "q": "What are the four-foot white concrete columns built on British hilltops by the Ordnance Survey from 1936 called?",
           "options": [
             "Roadside turnpike milestones",
-            "Trig pillars (triangulation pillars)",
+            "Trig pillars for triangulation",
             "Cast-iron Victorian postboxes",
-            "Timber-framed town market crosses"
+            "Timber-framed market crosses"
           ],
           "correct": 1,
-          "answer": "Trig pillars (triangulation pillars)",
-          "a": "Trig pillars (triangulation pillars)",
+          "answer": "Trig pillars for triangulation",
+          "a": "Trig pillars for triangulation",
           "explanation": "Over 6,500 concrete trig pillars were built so surveyors could bolt brass theodolites onto hilltops!"
         },
         {
@@ -1902,14 +1902,14 @@
           "question": "What do the cast-iron letters \"V.R.\" on a British pillar postbox stand for?",
           "q": "What do the cast-iron letters \"V.R.\" on a British pillar postbox stand for?",
           "options": [
-            "Victoria Regina (Queen Victoria)",
+            "Victoria Regina, or Queen Victoria",
             "Victorian Royal Mail Service Box",
             "Village Road Pillar Collection",
             "Victoria Railway Station Postbox"
           ],
           "correct": 0,
-          "answer": "Victoria Regina (Queen Victoria)",
-          "a": "Victoria Regina (Queen Victoria)",
+          "answer": "Victoria Regina, or Queen Victoria",
+          "a": "Victoria Regina, or Queen Victoria",
           "explanation": "Postboxes stamped V.R. were put up during Queen Victoria’s reign between 1852 and 1901!"
         },
         {
@@ -4987,9 +4987,9 @@
           "q": "Which pale British stone from Dorset was chosen for Commonwealth War Graves headstones?",
           "options": [
             "White Portland limestone",
-            "Welsh slate",
-            "Cornish granite",
-            "Roman lead"
+            "Dark blue Welsh slate",
+            "Speckled Cornish granite",
+            "Heavy grey Roman lead"
           ],
           "correct": 0,
           "answer": "White Portland limestone",
@@ -5030,14 +5030,14 @@
           "question": "What popular nickname was given to the round bronze WWI Memorial Plaque sent to bereaved families?",
           "q": "What popular nickname was given to the round bronze WWI Memorial Plaque sent to bereaved families?",
           "options": [
-            "The Dead Man’s Penny (or Widow’s Penny)",
+            "The Dead Man’s or Widow’s Penny",
             "The Silver King’s Shilling Medal",
             "The Ceramic Blue Street Plaque",
             "The Stone Ordnance Benchmark"
           ],
           "correct": 0,
-          "answer": "The Dead Man’s Penny (or Widow’s Penny)",
-          "a": "The Dead Man’s Penny (or Widow’s Penny)",
+          "answer": "The Dead Man’s or Widow’s Penny",
+          "a": "The Dead Man’s or Widow’s Penny",
           "explanation": "Shaped like a giant 12-centimetre bronze coin, over 1.35 million plaques were sent to next of kin with a scroll from the King."
         },
         {

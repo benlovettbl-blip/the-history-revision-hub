@@ -9534,7 +9534,7 @@ window.unitData = {
           ],
           "a": "Around one-third",
           "answer": "Around one-third",
-          "explanation": "The 1069–70 Harrying left scarred northern valleys uncultivated sixteen years later."
+          "explanation": "Sixteen years after the 1069–70 Harrying of the North, the 1086 Domesday Book still recorded around one-third of Yorkshire as uncultivated \"waste\"."
         },
         {
           "id": "aqa_norman_england_l07_q16",
@@ -13523,7 +13523,7 @@ window.unitData = {
           ],
           "a": "Swept away and replaced in stone within one generation",
           "answer": "Swept away and replaced in stone within one generation",
-          "explanation": "Canterbury, Winchester, Ely, Lincoln, and Durham rose on colossal Norman scales."
+          "explanation": "Disliking smaller Anglo-Saxon stone minsters, Norman bishops swept away and replaced almost every major cathedral—including Canterbury, Winchester, and Durham—in stone between 1070 and c1100."
         },
         {
           "id": "aqa_norman_england_l10_q6",
@@ -16367,7 +16367,7 @@ window.unitData = {
           ],
           "a": "Private coins, hunting dogs, and worldly meat feasts",
           "answer": "Private coins, hunting dogs, and worldly meat feasts",
-          "explanation": "Strict simplicity replaced looser pre-1066 Saxon abbey comforts."
+          "explanation": "To reform looser pre-1066 Benedictine abbeys, Lanfranc’s Monastic Constitutions enforced strict simplicity by banning private coins, hunting dogs, and worldly meat feasts."
         },
         {
           "id": "aqa_norman_england_l12_q12",
@@ -17846,7 +17846,7 @@ window.unitData = {
           ],
           "a": "Analyse the stated factor first, compare two alternatives, and give a judgement",
           "answer": "Analyse the stated factor first, compare two alternatives, and give a judgement",
-          "explanation": "Balanced comparison anchored in site-specific physical evidence earns 13–16 marks."
+          "explanation": "A Level 4 Paper 2B Question 4 essay evaluates the stated factor first, compares two alternatives using site-specific physical evidence, and reaches a clear judgement."
         },
         {
           "id": "aqa_norman_england_l13_q18",

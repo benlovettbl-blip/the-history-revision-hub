@@ -2413,10 +2413,10 @@ window.unitData = {
           "stage": 5,
           "question": "How did Ford enforce anti-union control?",
           "options": [
-            "Profit-sharing committees",
+            "Joint profit-sharing staff committees",
             "Spies and guards beating organisers",
-            "Free union meetings",
-            "Secret ballot elections"
+            "Free union meetings inside his plants",
+            "Secret ballot elections for workers"
           ],
           "correct": 1,
           "answer": "Spies and guards beating organisers",
@@ -3556,13 +3556,13 @@ window.unitData = {
           "stage": 1,
           "question": "How did US tariffs hurt American farmers overseas?",
           "options": [
-            "Wheat became illegal abroad",
-            "Ships refused to sail",
-            "Prices doubled automatically",
-            "Foreign governments retaliate, blocking wheat"
+            "European governments made US wheat illegal",
+            "Atlantic ships refused to carry farm crops",
+            "World grain prices doubled automatically",
+            "Foreign governments retaliated, blocking wheat"
           ],
           "correct": 3,
-          "answer": "Foreign governments retaliate, blocking wheat",
+          "answer": "Foreign governments retaliated, blocking wheat",
           "explanation": "Matching tariffs blocked US wheat and cotton."
         },
         {
@@ -3724,10 +3724,10 @@ window.unitData = {
           "stage": 4,
           "question": "What jobs trapped many Black Americans and immigrants?",
           "options": [
-            "Federal judgeships",
-            "Top bank directorships",
+            "Senior federal court judgeships",
+            "Top Wall Street bank directorships",
             "Lowest-paid, harshest casual work",
-            "Steel firm ownership"
+            "Private steel corporation ownership"
           ],
           "correct": 2,
           "answer": "Lowest-paid, harshest casual work",
@@ -5044,13 +5044,13 @@ window.unitData = {
           "stage": 4,
           "question": "What old garments did flappers cast aside?",
           "options": [
-            "Wool winter scarves",
-            "Leather driving coats",
-            "Rigid corsets, ankle-length skirts",
-            "Canvas working boots"
+            "Heavy wool scarves and thick mittens",
+            "Long leather coats and driving goggles",
+            "Rigid corsets and ankle-length skirts",
+            "Laced canvas boots and factory overalls"
           ],
           "correct": 2,
-          "answer": "Rigid corsets, ankle-length skirts",
+          "answer": "Rigid corsets and ankle-length skirts",
           "explanation": "Lighter clothes matched jazz-hall nightlife."
         },
         {
@@ -7822,7 +7822,7 @@ window.unitData = {
           ],
           "correct": 0,
           "answer": "John Scopes",
-          "explanation": "The 1925 clash aired live on radio."
+          "explanation": "Teacher John Scopes broke Tennessee's law against teaching evolution, triggering the famous 1925 Monkey Trial that aired live on radio."
         },
         {
           "id": "cie_usa_l6_mcq_19",
@@ -15686,9 +15686,9 @@ window.unitData = {
           "stage": 1,
           "question": "What happened to unemployment between 1933 and early 1937?",
           "options": [
-            "Doubled to 24m",
-            "Stayed exactly 12m",
-            "Vanished completely",
+            "Doubled from twelve million to twenty-four million",
+            "Remained completely unchanged at twelve million",
+            "Vanished entirely as full employment returned",
             "Dropped from twelve million to seven million"
           ],
           "correct": 3,
@@ -15889,7 +15889,7 @@ window.unitData = {
           ],
           "correct": 0,
           "answer": "Ships, tanks, and food",
-          "explanation": "Allied war orders restarted idle steel mills."
+          "explanation": "Under 1941 Lend-Lease, US factories produced ships, tanks, and food for Allied nations, restarting idle American steel mills."
         },
         {
           "id": "cie_usa_l12_mcq_16",

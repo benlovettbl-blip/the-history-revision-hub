@@ -6049,22 +6049,37 @@ export function renderLesson(lesson) {
         }
       }
 
-      // Data-driven "Catch the AI" (Audit the Claim) quick-launch strip across covered KS3 & GCSE units
-      if (index === lesson.narrative_blocks.length - 1 && !isKs2) {
+      // Data-driven "Catch the AI" (KS3/GCSE) & child-friendly "Clue Detective" (KS2) quick-launch strip (KS1 excluded)
+      if (index === lesson.narrative_blocks.length - 1 && !String(unitId).startsWith('ks1_')) {
         const curLi = Number(window.currentLessonIndex);
         const pilotCase = CATCH_THE_AI_LESSON_MAP[`${unitId}::${curLi}`];
         if (pilotCase) {
-          blockSourceHtml += `
-            <div class="hh-catch-ai-strip-v2 no-print">
-              <div style="display: flex; align-items: center; gap: 9px; min-width: 0;">
-                <span style="background: #f5f3ff; color: #5b21b6; border: 1px solid #ddd6fe; font-size: 0.66rem; font-weight: 800; padding: 2px 8px; border-radius: 999px; white-space: nowrap;">RESEARCH LAB</span>
-                <span style="font-size: 0.84rem; font-weight: 700; color: #1e1b4b;">${pilotCase.label}</span>
+          if (isKs2) {
+            const ks2Label = pilotCase.label.replace(/^Evidence Audit:\s*/i, 'Clue Detective: ');
+            blockSourceHtml += `
+              <div class="hh-catch-ai-strip-v2 hh-clue-detective-strip no-print" style="background:#fffbeb;border:1.5px solid #fcd34d;">
+                <div style="display: flex; align-items: center; gap: 9px; min-width: 0;">
+                  <span style="background: #fef3c7; color: #92400e; border: 1px solid #f59e0b; font-size: 0.66rem; font-weight: 800; padding: 2px 8px; border-radius: 999px; white-space: nowrap;">CLUE DETECTIVE</span>
+                  <span style="font-size: 0.86rem; font-weight: 700; color: #78350f;">${ks2Label}</span>
+                </div>
+                <button type="button" class="hh-catch-ai-btn" data-action="open-catch-ai-case" data-case-id="${pilotCase.id}" data-unit-id="${unitId}" style="background:#0f766e;color:#fff;border-color:#0d9488;">
+                  <i class="fa-solid fa-magnifying-glass"></i> Spot the Robot&rsquo;s Mistakes &rarr;
+                </button>
               </div>
-              <button type="button" class="hh-catch-ai-btn" data-action="open-catch-ai-case" data-case-id="${pilotCase.id}" data-unit-id="${unitId}">
-                <i class="fa-solid fa-scale-balanced"></i> Open Evidence Audit &rarr;
-              </button>
-            </div>
-          `;
+            `;
+          } else {
+            blockSourceHtml += `
+              <div class="hh-catch-ai-strip-v2 no-print">
+                <div style="display: flex; align-items: center; gap: 9px; min-width: 0;">
+                  <span style="background: #f5f3ff; color: #5b21b6; border: 1px solid #ddd6fe; font-size: 0.66rem; font-weight: 800; padding: 2px 8px; border-radius: 999px; white-space: nowrap;">RESEARCH LAB</span>
+                  <span style="font-size: 0.84rem; font-weight: 700; color: #1e1b4b;">${pilotCase.label}</span>
+                </div>
+                <button type="button" class="hh-catch-ai-btn" data-action="open-catch-ai-case" data-case-id="${pilotCase.id}" data-unit-id="${unitId}">
+                  <i class="fa-solid fa-scale-balanced"></i> Open Evidence Audit &rarr;
+                </button>
+              </div>
+            `;
+          }
         }
       }
 

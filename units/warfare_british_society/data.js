@@ -19864,7 +19864,7 @@ window.unitData = {
           ],
           "answer": "He relieved Verdun pressure, bled 450,000 irreplaceable German veterans, and adapted modern 1918 tactics",
           "a": "He relieved Verdun pressure, bled 450,000 irreplaceable German veterans, and adapted modern 1918 tactics",
-          "explanation": "Sustained attrition weakened Germany permanently and forced 1917 retreats."
+          "explanation": "Revisionists argue General Haig’s attrition relieved French Verdun, bled 450,000 irreplaceable German veterans, and paved the way for modern 1918 tactics."
         },
         {
           "stage": 4,
@@ -25554,7 +25554,7 @@ window.unitData = {
           ],
           "answer": "Treated bombed victims like \"casual tramps\" on bully-beef and scant blankets",
           "a": "Treated bombed victims like \"casual tramps\" on bully-beef and scant blankets",
-          "explanation": "Shock over South Hallsville forced rapid upgrades of warm London Rest Centres by November 1940."
+          "explanation": "Journalist Ritchie Calder condemned early council care for Blitz homeless because shelters treated bombed victims like \"casual tramps\" with bully-beef and scant blankets."
         },
         {
           "stage": 3,

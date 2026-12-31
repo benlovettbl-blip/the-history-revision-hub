@@ -1742,14 +1742,14 @@ window.UNIT_DATA = {
           "question": "Around 508 BC, what bold new system of government did Athens invent, meaning \"people-power\"?",
           "q": "Around 508 BC, what bold new system of government did Athens invent, meaning \"people-power\"?",
           "options": [
-            "Monarchy",
-            "Demokratia (direct democracy)",
-            "Military kingship",
-            "Pharaoh rule"
+            "Hereditary monarchy by one king",
+            "Direct democracy, or demokratia",
+            "Military kingship by two rulers",
+            "Pharaoh rule by a living god-king"
           ],
           "correct": 1,
-          "answer": "Demokratia (direct democracy)",
-          "a": "Demokratia (direct democracy)",
+          "answer": "Direct democracy, or demokratia",
+          "a": "Direct democracy, or demokratia",
           "explanation": "Combining demos (people) and kratos (power), Athenian demokratia let adult male citizens vote directly on laws."
         },
         {
@@ -2814,14 +2814,14 @@ window.UNIT_DATA = {
           "question": "What stood inside the inner hall of Athens’s gleaming marble Parthenon temple?",
           "q": "What stood inside the inner hall of Athens’s gleaming marble Parthenon temple?",
           "options": [
-            "A wooden Trojan horse",
-            "A bronze battering ram",
-            "A giant gold-and-ivory statue of goddess Athena",
+            "A hollow wooden horse from Troy",
+            "A heavy bronze army battering ram",
+            "A gold-and-ivory statue of Athena",
             "A marble kleroterion jury machine"
           ],
           "correct": 2,
-          "answer": "A giant gold-and-ivory statue of goddess Athena",
-          "a": "A giant gold-and-ivory statue of goddess Athena",
+          "answer": "A gold-and-ivory statue of Athena",
+          "a": "A gold-and-ivory statue of Athena",
           "explanation": "Inside the Parthenon stood sculptor Phidias’s dazzling twelve-metre statue of Athena made with gold plates and carved ivory."
         },
         {
@@ -3001,10 +3001,10 @@ window.UNIT_DATA = {
           "question": "Alongside the barefoot sprint, which other events thrilled crowds at the Ancient Olympics?",
           "q": "Alongside the barefoot sprint, which other events thrilled crowds at the Ancient Olympics?",
           "options": [
-            "Jousting on armoured knights’ horses",
-            "Football, cricket, and tennis",
+            "Jousting and sword fights on armoured horses",
+            "Football, cricket, rugby, and lawn tennis",
             "Discus, javelin, wrestling, and chariot racing",
-            "Ski jumping and ice hockey"
+            "Ski jumping, ice skating, and ice hockey"
           ],
           "correct": 2,
           "answer": "Discus, javelin, wrestling, and chariot racing",
@@ -3875,9 +3875,9 @@ window.UNIT_DATA = {
           "question": "What monument still rises on the plain of Marathon to honour the Athenians who fell in 490 BC?",
           "q": "What monument still rises on the plain of Marathon to honour the Athenians who fell in 490 BC?",
           "options": [
-            "A glass pyramid",
-            "A spiral brick minaret",
-            "A Roman stone aqueduct",
+            "A tall white limestone pyramid",
+            "A spiral baked-brick minaret",
+            "A grand Roman stone aqueduct",
             "A grassy nine-metre burial mound"
           ],
           "correct": 3,
@@ -3925,12 +3925,12 @@ window.UNIT_DATA = {
           "options": [
             "Pericles",
             "Euclid",
-            "King Leonidas",
+            "Leonidas",
             "Hippocrates"
           ],
           "correct": 2,
-          "answer": "King Leonidas",
-          "a": "King Leonidas",
+          "answer": "Leonidas",
+          "a": "Leonidas",
           "explanation": "Spartan King Leonidas led 300 Spartans alongside brave Greek allies to block the narrow coastal pass of Thermopylae."
         },
         {
@@ -5971,10 +5971,10 @@ window.UNIT_DATA = {
           "question": "Which towering landmark guided ships safely into Egypt’s bustling Hellenistic port of Alexandria?",
           "q": "Which towering landmark guided ships safely into Egypt’s bustling Hellenistic port of Alexandria?",
           "options": [
-            "The Lion Gate",
-            "The Parthenon",
+            "The Lion Gate of Mycenae",
+            "The Parthenon of Athens",
             "The Pharos Lighthouse",
-            "The Green Dome"
+            "The Colossus of Rhodes"
           ],
           "correct": 2,
           "answer": "The Pharos Lighthouse",
