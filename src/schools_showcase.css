@@ -297,12 +297,19 @@
 }
 
 .schools-try-panels {
-  display: grid;
+  display: block;
 }
 
-/* Zero padding/border/bg/margin directly on [role="tabpanel"] for hidden="until-found" */
-.schools-try-panel {
-  grid-area: 1 / 1;
+/* Zero padding/border/bg/margin directly on [role="tabpanel"] for hidden="until-found".
+   Block flow lets hidden="until-found" panels collapse to 0px without overlapping
+   the active panel (stacked grid-area: 1 / 1 stretches hidden siblings over clicks). */
+.schools-try-panel[hidden] {
+  pointer-events: none;
+}
+
+.schools-try-panel:not([hidden]) {
+  position: relative;
+  z-index: 1;
 }
 
 .schools-try-panel-inner {

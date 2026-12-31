@@ -662,11 +662,44 @@ async function runSuite() {
         const sampleTabs = ['gallery', 'lesson', 'blurt'];
         for (const tabId of sampleTabs) {
           const sel = `#try-tab-${tabId}`;
+          const panelId = `try-panel-${tabId}`;
           const r = await safeClick(page, sel, `Schools Audio Sample ${tabId}`);
           if (!r.clicked) localFail.push(r.reason);
           await wait(80);
           const isSelected = await page.evaluate((s) => document.querySelector(s)?.getAttribute('aria-selected') === 'true', sel);
           if (!isSelected) localFail.push(`Audio sample tab ${sel} did not activate`);
+          const panelHit = await page.evaluate((pid) => {
+            const panel = document.getElementById(pid);
+            if (!panel) return ['missing panel ' + pid];
+            const errs = [];
+            const checks = [
+              { name: 'audio play', el: panel.querySelector('audio'), dx: 22 },
+              { name: 'transcript summary', el: panel.querySelector('.schools-try-transcript summary') },
+              { name: 'CTA link', el: panel.querySelector('.schools-try-launch') },
+            ];
+            for (const c of checks) {
+              if (!c.el) { errs.push(`${pid}: missing ${c.name}`); continue; }
+              c.el.scrollIntoView({ block: 'center', behavior: 'instant' });
+              const rect = c.el.getBoundingClientRect();
+              const x = c.dx ? rect.left + c.dx : rect.left + rect.width / 2;
+              const y = rect.top + rect.height / 2;
+              const top = document.elementFromPoint(x, y);
+              if (!top || (top !== c.el && !c.el.contains(top) && !top.contains(c.el))) {
+                errs.push(`${pid} ${c.name} blocked by ${top ? `${top.tagName}#${top.id}.${top.className}` : 'null'}`);
+              }
+            }
+            return errs;
+          }, panelId);
+          localFail.push(...panelHit);
+          const sumBox = await page.$eval(`#${panelId} .schools-try-transcript summary`, (el) => {
+            el.scrollIntoView({ block: 'center', behavior: 'instant' });
+            const rect = el.getBoundingClientRect();
+            return { x: rect.left + rect.width / 2, y: rect.top + rect.height / 2 };
+          });
+          await page.mouse.click(sumBox.x, sumBox.y);
+          await wait(60);
+          const transcriptOpened = await page.evaluate((pid) => Boolean(document.querySelector(`#${pid} .schools-try-transcript`)?.open), panelId);
+          if (!transcriptOpened) localFail.push(`${panelId} transcript did not open on mouse click`);
         }
         const stagePills = await page.evaluate(() => document.querySelectorAll('.schools-stage-pill').length);
         if (stagePills !== 7) localFail.push(`Expected 7 stage jumper pills, got ${stagePills}`);
