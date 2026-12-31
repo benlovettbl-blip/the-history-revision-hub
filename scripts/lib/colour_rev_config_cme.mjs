@@ -2,7 +2,7 @@
  * scripts/lib/colour_rev_config_cme.mjs
  *
  * Per-unit editorial config (~15% data layer) for the HistoryStep 80-page
- * Full-Colour 8.5 × 11 in (Standard Color) Visual Revision Guide & Active Recall Book (v5):
+ * Full-Colour 8.5 × 11 in (Standard Color) Visual Revision Guide & Active Recall Book (v7):
  *
  *   Conflict in the Middle East, 1945–1995 (`cme_new`)
  *   Aligned to Pearson Edexcel GCSE (9–1) History Paper 2P (Option P5, 1HI0/P5), 2026+
@@ -18,7 +18,7 @@
 export const CME_COLOUR_CONFIG = {
   unitId: 'cme_new',
   slug: 'conflict-in-the-middle-east',
-  editionId: 'HS-CRB-CME-COLOUR-80P-V6',
+  editionId: 'HS-CRB-CME-COLOUR-80P-V7',
   fileBase: 'HistoryStep-CME-Colour-Active-Recall-KDP',
 
   // Combined Title + ": " + Subtitle = 147 chars (strictly <= 148 char desktop-safe target)
@@ -32,10 +32,26 @@ export const CME_COLOUR_CONFIG = {
   coverStrap: 'VISUAL REVISION GUIDE & ACTIVE RECALL BOOK',
   coverImage: 'images/cme_new/kt3/cme_l9_banner_camp_david_signing_1978.jpg',
   frontCoverCaption: 'Sadat, Carter & Begin — Camp David Accords (1978)',
-  backCoverSpec: 'For Edexcel GCSE Paper 2 (1HI0/P5) · 1945–1995',
+  // v7 Retail Cover Fields (Option 1: Midnight Authority · Brand-Only Front · Zero Jargon)
+  coverBoardBar: 'For Edexcel GCSE (9–1) History',
+  coverExamPill: '2026+ Exams',
+  coverTypeBadge: 'Full-Colour Revision Guide & Active Recall',
+  coverSteps: [
+    ['1. Revise', 'Colour Notes & 7 Full Maps'],
+    ['2. Recall', '15 Write-In Recall Spreads'],
+    ['3. Test', '80 Quiz Qs + Full Answers'],
+  ],
+  coverFootBold: 'Revise · Recall · Remember Every Fact',
+  coverFootSub: '80 Full-Colour Pages · Write-In Recall & Timeline · Paper 2 (1HI0/P5)',
+  coverEras: [
+    ['1945–1963', 'Post-War Era & 1956'],
+    ['1964–1973', '1967 & 1973 Wars'],
+    ['1974–1995', 'Peace Talks to 1995'],
+  ],
+  backCoverSpec: 'FOR EDEXCEL GCSE (9–1) HISTORY · 1945–1995',
   backCoverHook: 'Revise visually. Recall from memory. Lock in every fact.',
   backCoverSub:
-    'A calm, strictly impartial 80-page full-colour guide pairing 15 visual topic pages and 7 interleaved full-page maps with 15 facing 1-min recall spreads, 80 quick-fire quiz questions, and a 4-page Fillable Visual Knowledge Organiser Timeline.',
+    'A clear, structured 80-page full-colour revision guide designed so every topic is easy to understand, test from memory, and review before exams — with zero clutter or filler.',
   backCoverDisclaimer:
     'Independent publication by HistoryStep. Not endorsed by, sponsored by, or affiliated with Pearson Education Ltd or Edexcel. Education Act 1996 ss.406–407. Cover: Camp David Accords signing, White House (17 Sep 1978), U.S. National Archives NAID 181393.',
   companionMockTitle: 'Companion B&W Workbook: Exam Practice & 2 Unseen Paper 2P Mocks',

@@ -3,7 +3,7 @@
  * scripts/generate_kdp_colour_revision_blurt_book.mjs
  *
  * HistoryStep Reusable 80-Page Full-Colour 8.5 × 11 in (Standard Color)
- * Amazon KDP Visual Revision Guide & Active Recall Book Engine (v6 Master).
+ * Amazon KDP Visual Revision Guide & Active Recall Book Engine (v7 Master).
  *
  * Pilot Edition: Conflict in the Middle East, 1945–1995 (`cme_new`, Edexcel 1HI0/P5)
  * Architecture:
@@ -57,15 +57,19 @@ const PUBLIC = path.join(ROOT, 'public');
 function parseArgs(argv) {
   const args = {
     unit: 'cme_new',
-    outDir: path.join('G:\\My Drive\\HistoryStep Exports\\kdp', 'cme_colour_80p_v6'),
+    outDir: path.join('G:\\My Drive\\HistoryStep Exports\\kdp', 'cme_colour_80p_v7'),
     previewDir: null,
     keepHtml: null,
+    author: '',
+    authorOnFront: false,
   };
   for (const a of argv.slice(2)) {
     if (a.startsWith('--unit=')) args.unit = a.slice(7).trim();
     else if (a.startsWith('--out-dir=')) args.outDir = a.slice(10).trim();
     else if (a.startsWith('--preview-dir=')) args.previewDir = a.slice(14).trim();
     else if (a.startsWith('--keep-html=')) args.keepHtml = a.slice(12).trim();
+    else if (a.startsWith('--author=')) args.author = a.slice(9).trim();
+    else if (a === '--author-on-front') args.authorOnFront = true;
   }
   return args;
 }
@@ -408,19 +412,21 @@ html, body { background: #ffffff; color: var(--ink); font-family: 'Inter', Arial
 /* ---- p. 1 TITLE PAGE + OWNERSHIP NAMEPLATE ---- */
 .tp-page { justify-content: space-between; }
 .tp-top { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid var(--navy); padding-bottom: 8px; }
-.tp-brand { font-family: 'Cinzel', serif; font-size: 20px; font-weight: 900; letter-spacing: 0.15em; color: var(--navy); }
-.tp-brand span { color: var(--kt2); }
+.tp-brand { display: inline-flex; align-items: center; gap: 8px; font-family: 'Cinzel', serif; font-size: 20px; font-weight: 900; letter-spacing: 0.15em; color: var(--navy); }
+.tp-brand em { font-style: normal; color: var(--gold); }
 .tp-pill { font-size: 8.6px; font-weight: 800; letter-spacing: 0.09em; text-transform: uppercase; color: var(--navy); border: 1.2px solid var(--navy); padding: 4px 10px; border-radius: 2px; }
 .tp-head { text-align: center; padding: 12px 8px 6px; }
 .tp-eyebrow { font-size: 8.8px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: var(--kt2); margin-bottom: 6px; }
 .tp-title { font-family: 'Cinzel', serif; font-size: 37px; font-weight: 900; line-height: 1.07; color: var(--navy); margin-bottom: 4px; }
 .tp-years { font-family: 'Cinzel', serif; font-size: 24px; font-weight: 700; color: var(--gold-bright); letter-spacing: 0.09em; margin-bottom: 5px; }
 .tp-sub { font-family: 'Inter', sans-serif; font-size: 11.2px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--kt1); }
+.tp-by { font-family: 'Lora', serif; font-style: italic; font-size: 13.5px; color: var(--navy); margin-top: 7px; }
+.tp-by b { font-style: normal; font-weight: 700; }
 .tp-kt-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 6px 0 8px; }
 .tp-kt-chip { padding: 7px 6px 4px; text-align: center; border-top: 2px solid var(--c); background: #fff; font-size: 8.8px; line-height: 1.3; color: #334155; }
-.tp-kt-chip b { display: block; color: var(--c); font-size: 9.2px; letter-spacing: 0.07em; text-transform: uppercase; margin-bottom: 1px; }
+.tp-kt-chip b { display: block; color: var(--c); font-size: 9.2px; letter-spacing: 0.07em; margin-bottom: 1px; }
 .tp-plate { width: 100%; margin: 2px auto 8px; border-top: 3px solid var(--gold-bright); border-bottom: 3px solid var(--gold-bright); line-height: 0; text-align: center; }
-.tp-plate img { width: 100%; height: auto; max-height: 365px; object-fit: contain; display: block; margin: 0 auto; }
+.tp-plate img { width: auto; max-width: 100%; height: auto; max-height: 365px; display: block; margin: 0 auto; }
 .tp-pillars { display: grid; grid-template-columns: repeat(3, 1fr); background: var(--ivory); border-top: 2px solid var(--gold-bright); border-bottom: 1px solid var(--rule); padding: 10px 0; margin-bottom: 8px; }
 .tp-pillars > div { text-align: center; padding: 0 8px; border-right: 1px solid var(--rule); }
 .tp-pillars > div:last-child { border-right: none; }
@@ -842,12 +848,32 @@ function wrapDoc(bodyHtml) {
   return `<!DOCTYPE html><html lang="en-GB"><head><meta charset="utf-8"><style>${CSS}</style></head><body>${bodyHtml}</body></html>`;
 }
 
+const stepLogoSvg = (size = 22, primary = '#F6CF78', secondary = '#FFFFFF') => `<svg width="${size}" height="${size}" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="display:block;flex:0 0 auto;"><rect x="2" y="19" width="24" height="5" rx="1" fill="${secondary}" fill-opacity="0.92"/><rect x="8" y="12" width="18" height="5" rx="1" fill="${primary}"/><rect x="14" y="5" width="12" height="5" rx="1" fill="${primary}"/><rect x="2" y="5" width="9" height="5" rx="1" fill="${secondary}" fill-opacity="0.28"/><rect x="2" y="12" width="3" height="5" rx="1" fill="${secondary}" fill-opacity="0.28"/></svg>`;
+
+const audioSealHtml = (navyHex = '#112038', goldHex = '#F2C15A', sizeMm = '43mm') => `
+<div class="hs-audio-seal" style="width:${sizeMm};height:${sizeMm};background:${goldHex};border:2.4pt solid ${navyHex};box-shadow:0 6px 18px rgba(0,0,0,0.34),inset 0 0 0 4px ${goldHex},inset 0 0 0 5.4px rgba(17,32,56,0.52);transform:rotate(-6deg);">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="${navyHex}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="display:block;margin-bottom:2px;">
+    <path d="M3 18v-6a9 9 0 0 1 18 0v6"/>
+    <path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3z"/>
+    <path d="M3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/>
+  </svg>
+  <span class="has-big" style="font-size:9.3pt;color:${navyHex};">AUDIO INCLUDED</span>
+  <span class="has-top" style="font-size:7pt;color:${navyHex};">ON EVERY TOPIC</span>
+  <span class="has-pill" style="font-size:5.8pt;background:${navyHex};color:#FFFFFF;">SCAN QR TO LISTEN</span>
+  <span class="has-sub" style="font-size:6pt;color:${navyHex};">NO APP NEEDED</span>
+</div>`;
+
 async function renderPage1Title() {
   const { uri } = await loadImageUri(CFG.coverImage, { maxWidth: 2600, maxHeight: 1800, quality: 92, pageNo: 1, role: 'Title Page Plate' });
+  const eraChips = (CFG.coverEras || [
+    ['1945–1963', 'Post-War Era & 1956'],
+    ['1964–1973', '1967 & 1973 Wars'],
+    ['1974–1995', 'Peace Talks to 1995'],
+  ]).map(([dates, lbl], idx) => `<div class="tp-kt-chip" style="--c:var(--kt${idx + 1});"><b>${esc(dates)}</b>${esc(lbl)}</div>`).join('');
   return `
   <section class="page recto tp-page" data-page="1" data-kind="title">
     <div class="tp-top">
-      <div class="tp-brand">HISTORY<span>STEP</span></div>
+      <div class="tp-brand">${stepLogoSvg(20, P.goldBright, P.navy)}<span>HISTORY<em>STEP</em></span></div>
       <div class="tp-pill">${esc(CFG.boardPill)}</div>
     </div>
     <div class="tp-head">
@@ -855,16 +881,13 @@ async function renderPage1Title() {
       <h1 class="tp-title">${balancedTitleHtml(CFG.coverTitle)}</h1>
       <div class="tp-years">${esc(CFG.coverYears)}</div>
       <div class="tp-sub">${esc(CFG.coverStrap)}</div>
+      ${ARGS.author ? `<div class="tp-by">By <b>${esc(ARGS.author)}</b></div>` : ''}
     </div>
-    <div class="tp-kt-row">
-      <div class="tp-kt-chip" style="--c:var(--kt1);--w:var(--kt1-w);"><b>KT 1 · 1945–63</b>Birth of Israel &amp; Suez</div>
-      <div class="tp-kt-chip" style="--c:var(--kt2);--w:var(--kt2-w);"><b>KT 2 · 1964–73</b>Six-Day, PLO &amp; Yom Kippur</div>
-      <div class="tp-kt-chip" style="--c:var(--kt3);--w:var(--kt3-w);"><b>KT 3 · 1974–95</b>Camp David, Intifada &amp; Oslo</div>
-    </div>
+    <div class="tp-kt-row">${eraChips}</div>
     <div class="tp-plate"><img src="${uri}" alt="${esc(CFG.frontCoverCaption)}"></div>
     <div class="tp-pillars">
       <div><b>Part 1 · Full Colour</b><span>15 Visual Pages + 7 Full Maps</span></div>
-      <div><b>Part 2 · Active Recall</b><span>15 Recall Spreads + Audio QRs</span></div>
+      <div><b>Part 2 · Write-In Recall</b><span>15 Recall Spreads + Audio QRs</span></div>
       <div><b>Part 3 · Retrieval</b><span>80 Quiz Qs + 4p Timeline</span></div>
     </div>
     <div class="tp-owner">
@@ -2063,6 +2086,19 @@ function buildWrapCoverHtml({ coverUri, hubQrSvg, lookInsideUris }) {
   const coverWIn = Number((BLEED_IN + TRIM_W_IN + spineIn + TRIM_W_IN + BLEED_IN).toFixed(4)); // 17.4302 in
   const coverHIn = Number((BLEED_IN + TRIM_H_IN + BLEED_IN).toFixed(4)); // 11.25 in
 
+  const stepAccents = ['#2DD4BF', '#F87171', '#F6CF78'];
+  const stepsHtml = (CFG.coverSteps || [
+    ['1. Revise', 'Colour Notes & 7 Full Maps'],
+    ['2. Recall', '15 Write-In Recall Spreads'],
+    ['3. Test', '80 Quiz Qs + Full Answers'],
+  ]).map(([h, sub], i) => `<div class="a-step" style="--c:${stepAccents[i]};"><b>${esc(h)}</b><span>${esc(sub)}</span></div>`).join('');
+
+  const eraPillsHtml = (CFG.coverEras || [
+    ['1945–1963', 'Post-War Era & 1956'],
+    ['1964–1973', '1967 & 1973 Wars'],
+    ['1974–1995', 'Peace Talks to 1995'],
+  ]).map(([dates, lbl], i) => `<div class="bk-era" style="background:${P.kt[i + 1].main};"><b>${esc(dates)}</b><span>${esc(lbl)}</span></div>`).join('');
+
   const html = `<!DOCTYPE html><html lang="en-GB"><head><meta charset="utf-8"><style>
 @font-face { font-family: 'Cinzel'; src: url('${FONTS.cinzel}') format('woff2'); font-weight: 400 900; }
 @font-face { font-family: 'Lora'; src: url('${FONTS.lora}') format('woff2'); font-weight: 400 700; }
@@ -2071,92 +2107,161 @@ function buildWrapCoverHtml({ coverUri, hubQrSvg, lookInsideUris }) {
 @page { size: ${coverWIn}in ${coverHIn}in; margin: 0; }
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html, body { margin: 0; padding: 0; background: #fff; font-family: 'Inter', Arial, sans-serif; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-.wrap { width: ${coverWIn}in; height: ${coverHIn}in; display: flex; overflow: hidden; background: ${P.navy}; }
-.back-panel { width: ${BLEED_IN + TRIM_W_IN}in; height: ${coverHIn}in; background: #faf7f0; display: flex; flex-direction: column; overflow: hidden; padding-left: ${BLEED_IN}in; }
-.spine-panel { width: ${spineIn}in; height: ${coverHIn}in; background: ${P.navy}; border-left: 0.75px solid rgba(255,255,255,0.08); border-right: 0.75px solid rgba(255,255,255,0.08); display: flex; align-items: center; justify-content: center; }
-.front-panel { width: ${TRIM_W_IN + BLEED_IN}in; height: ${coverHIn}in; background: #fbf8f2; display: flex; flex-direction: column; overflow: hidden; }
+.wrap { width: ${coverWIn}in; height: ${coverHIn}in; display: flex; overflow: hidden; background: #112038; }
+.back-panel { width: ${BLEED_IN + TRIM_W_IN}in; height: ${coverHIn}in; background: #FAF7F0; display: flex; flex-direction: column; overflow: hidden; padding-left: ${BLEED_IN}in; }
+.spine-panel { width: ${spineIn}in; height: ${coverHIn}in; background: #112038; border-left: 0.75px solid rgba(255,255,255,0.08); border-right: 0.75px solid rgba(255,255,255,0.08); }
+.front-panel { width: ${TRIM_W_IN + BLEED_IN}in; height: ${coverHIn}in; background: #112038; display: flex; flex-direction: column; overflow: hidden; }
 
-.fr-top { flex: 0 0 auto; background: ${P.navy}; color: #fff; padding: ${BLEED_IN + 0.27}in ${BLEED_IN + 0.55}in 0.22in 0.55in; display: flex; justify-content: space-between; align-items: center; }
-.fr-brand { font-family: 'Cinzel', serif; font-size: 19pt; font-weight: 900; letter-spacing: 0.16em; }
-.fr-brand span { color: #f6cf78; }
-.fr-pill { font-size: 8.2pt; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; color: #f6cf78; border: 1.2px solid rgba(246, 207, 120, 0.85); padding: 4px 10px; border-radius: 2px; }
-.fr-body { flex: 1 1 auto; padding: 0.28in ${BLEED_IN + 0.55}in 0.26in 0.55in; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
-.fr-eyebrow { font-size: 8.4pt; font-weight: 800; letter-spacing: 0.17em; text-transform: uppercase; color: ${P.kt[2].main}; margin-bottom: 0.13in; }
-.fr-title { font-family: 'Cinzel', serif; font-size: 43pt; font-weight: 900; line-height: 1.04; color: ${P.navy}; letter-spacing: 0.01em; }
-.fr-years-row { display: flex; align-items: center; justify-content: center; gap: 0.2in; margin-top: 0.12in; }
-.fr-years-row i { display: block; width: 0.85in; height: 1.5px; background: ${P.goldBright}; }
-.fr-years { font-family: 'Cinzel', serif; font-size: 24pt; font-weight: 800; color: ${P.goldBright}; letter-spacing: 0.12em; }
-.fr-usp { margin-top: 0.2in; display: flex; justify-content: center; align-items: center; gap: 0.15in; font-size: 8.8pt; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: ${P.navy}; white-space: nowrap; }
-.fr-usp em { font-style: normal; color: ${P.goldBright}; font-size: 7pt; }
-.fr-frame { flex: 0 0 auto; width: 100%; line-height: 0; border-top: 4px solid ${P.goldBright}; border-bottom: 4px solid ${P.goldBright}; background: #fff; }
-.fr-frame img { width: 100%; height: auto; display: block; }
-.fr-cap { flex: 0 0 auto; text-align: right; font-family: 'Lora', serif; font-style: italic; font-size: 8.4pt; color: #475569; padding: 0.06in ${BLEED_IN + 0.55}in 0.07in 0.55in; }
-.fr-foot { flex: 0 0 auto; background: ${P.kt[1].main}; color: #fff; padding: 0.2in ${BLEED_IN + 0.55}in ${BLEED_IN + 0.3}in 0.55in; display: flex; justify-content: space-between; align-items: center; gap: 0.3in; }
-.fr-foot-left b { display: block; font-size: 10.6pt; letter-spacing: 0.07em; }
-.fr-foot-left span { font-size: 8.2pt; opacity: 0.92; }
-.fr-url { font-family: 'Cinzel', serif; font-size: 11pt; font-weight: 800; color: #fff8e1; letter-spacing: 0.08em; background: ${P.navy}; padding: 6px 13px; border: 1px solid ${P.goldBright}; }
+/* OPTION 1: MIDNIGHT AUTHORITY (Brand-Only Front · Oxford Revise x Economist Shelf Punch) */
+.a-board-bar {
+  flex: 0 0 auto; background: ${P.kt[1].main}; color: #fff;
+  padding: ${BLEED_IN + 0.14}in ${BLEED_IN + 0.48}in 0.13in 0.48in;
+  display: flex; justify-content: space-between; align-items: center;
+  border-bottom: 3px solid #D9A441;
+}
+.a-board-lbl { font-size: 11.4pt; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: #FFFFFF; }
+.a-exam-pill {
+  background: #F6CF78; color: #112038; font-size: 9pt; font-weight: 800;
+  letter-spacing: 0.09em; text-transform: uppercase; padding: 5px 12px; border-radius: 2px;
+}
+.a-hero {
+  flex: 1 1 auto; padding: 0.20in ${BLEED_IN + 0.44}in 0.18in 0.48in;
+  display: flex; flex-direction: column; align-items: stretch; justify-content: space-between; text-align: left;
+  background: linear-gradient(180deg, #162B4D 0%, #0D1B30 100%);
+  min-height: 0;
+}
+.a-top-row { display: grid; grid-template-columns: 1fr auto; gap: 16px; align-items: center; }
+.a-top-left { display: flex; flex-direction: column; align-items: flex-start; gap: 11px; }
+.a-brand-lockup {
+  display: inline-flex; align-items: center; gap: 10px;
+  padding: 0 12px 5px 0; border-bottom: 1.2px solid rgba(246,207,120,0.48);
+}
+.a-brand-name { font-family: 'Cinzel', serif; font-size: 14.5pt; font-weight: 900; letter-spacing: 0.2em; color: #FFFFFF; }
+.a-brand-name em { font-style: normal; color: #F6CF78; }
+.a-type-badge {
+  display: inline-block; background: ${P.gold}; color: #FFFBEB;
+  border: 1px solid rgba(246,207,120,0.45);
+  font-size: 8.8pt; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase;
+  padding: 5px 12px; border-radius: 2px; white-space: nowrap;
+}
+.a-title {
+  font-family: 'Cinzel', serif; font-size: 38.5pt; font-weight: 900;
+  line-height: 1.03; color: #FFFFFF; letter-spacing: 0.015em;
+  text-shadow: 0 2px 10px rgba(0,0,0,0.28);
+}
+.a-years-row { display: flex; align-items: center; gap: 0.16in; margin-top: 2px; }
+.a-years-row i { display: block; width: 0.72in; height: 2px; background: #D9A441; }
+.a-years { font-family: 'Cinzel', serif; font-size: 24pt; font-weight: 800; color: #F6CF78; letter-spacing: 0.13em; line-height: 1; }
+.a-author { font-family: 'Inter', sans-serif; font-size: 9.2pt; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #E2EBF5; margin-top: 1px; }
+.a-author b { color: #F6CF78; font-weight: 800; }
 
-.bk-top { background: ${P.navy}; color: #fff; padding: ${BLEED_IN + 0.22}in 0.45in 0.18in 0.48in; display: flex; justify-content: space-between; align-items: center; border-bottom: 4px solid ${P.goldBright}; }
-.bk-top b { font-family: 'Cinzel', serif; font-size: 13pt; letter-spacing: 0.12em; color: #f6cf78; }
-.bk-top span { font-size: 8pt; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #e2e8f0; }
+.a-steps { width: 100%; display: grid; grid-template-columns: repeat(3, 1fr); gap: 13px; }
+.a-step {
+  background: rgba(255,255,255,0.09); border-top: 3.5px solid var(--c);
+  border-bottom: 1px solid rgba(255,255,255,0.18); padding: 9px 10px 10px; text-align: center;
+}
+.a-step b { display: block; font-size: 10.4pt; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; color: #FFFFFF; margin-bottom: 3px; }
+.a-step span { display: block; font-size: 8.4pt; font-weight: 500; color: #E2EBF5; line-height: 1.24; white-space: nowrap; }
+
+.a-frame {
+  flex: 0 0 auto; width: 100%; line-height: 0;
+  border-top: 4px solid #D9A441; border-bottom: 4px solid #D9A441; background: #112038;
+}
+.a-frame img { width: 100%; height: auto; display: block; }
+.a-cap {
+  flex: 0 0 auto; background: #0C1829; text-align: right;
+  font-family: 'Lora', serif; font-style: italic; font-size: 8pt; color: #CBD5E1;
+  padding: 0.05in ${BLEED_IN + 0.48}in 0.06in 0.48in;
+}
+.a-foot {
+  flex: 0 0 auto; background: ${P.kt[1].main}; color: #fff;
+  padding: 0.18in ${BLEED_IN + 0.48}in ${BLEED_IN + 0.25}in 0.48in;
+  display: flex; justify-content: space-between; align-items: center; gap: 14px;
+}
+.a-foot-l b { display: block; font-size: 10.2pt; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: #FFFFFF; white-space: nowrap; }
+.a-foot-l span { display: block; font-size: 8pt; color: #E6FFFA; margin-top: 2px; white-space: nowrap; }
+.a-url {
+  font-family: 'Cinzel', serif; font-size: 10.8pt; font-weight: 800; letter-spacing: 0.08em;
+  color: #F6CF78; background: #112038; border: 1.4px solid #D9A441; padding: 7px 14px; white-space: nowrap;
+}
+
+.hs-audio-seal {
+  border-radius: 50%;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  text-align: center; padding: 6px; flex: 0 0 auto;
+}
+.has-big { font-weight: 800; line-height: 1; letter-spacing: 0.015em; white-space: nowrap; }
+.has-top { font-weight: 800; line-height: 1.1; letter-spacing: 0.03em; margin-top: 2px; white-space: nowrap; }
+.has-pill { display: inline-block; font-weight: 800; letter-spacing: 0.04em; padding: 2.5px 7px; border-radius: 99px; margin: 4px 0 3px; white-space: nowrap; }
+.has-sub { font-weight: 800; letter-spacing: 0.08em; white-space: nowrap; }
+
+/* ZERO-JARGON BACK COVER */
+.bk-top { background: #112038; color: #fff; padding: ${BLEED_IN + 0.22}in 0.45in 0.18in 0.48in; display: flex; justify-content: space-between; align-items: center; border-bottom: 4px solid ${P.goldBright}; }
+.bk-top b { font-family: 'Cinzel', serif; font-size: 13.5pt; letter-spacing: 0.13em; color: #FFFFFF; }
+.bk-top b em { font-style: normal; color: #F6CF78; }
+.bk-top > span { font-size: 7.7pt; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: #E2E8F0; }
 .bk-inner { flex: 1; padding: 0.28in 0.45in ${BLEED_IN + 0.30}in 0.48in; display: flex; flex-direction: column; justify-content: space-between; }
-.bk-hook { font-family: 'Cinzel', serif; font-size: 20.5pt; font-weight: 800; line-height: 1.15; color: ${P.navy}; margin-bottom: 7px; }
-.bk-sub { font-family: 'Lora', serif; font-size: 9.8pt; line-height: 1.44; color: #1e293b; margin-bottom: 10px; }
-.bk-pills { display: grid; grid-template-columns: repeat(3, 1fr); gap: 7px; margin-bottom: 10px; }
-.bk-pill { padding: 5px 6px; text-align: center; font-size: 7.4pt; font-weight: 800; color: #fff; border-radius: 3px; }
-.bk-peek-lbl { font-size: 7.4pt; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; color: ${P.muted}; margin-bottom: 5px; }
-.bk-peeks { display: grid; grid-template-columns: repeat(3, 1fr); gap: 11px; margin-bottom: 12px; }
+.bk-hook { font-family: 'Cinzel', serif; font-size: 20pt; font-weight: 900; line-height: 1.13; color: #112038; margin-bottom: 8px; }
+.bk-sub { font-family: 'Lora', serif; font-size: 9.7pt; line-height: 1.44; color: #1E293B; margin-bottom: 11px; }
+.bk-eras { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.bk-era { color: #fff; padding: 7.5px 8px; border-radius: 3px; text-align: center; }
+.bk-era b { display: block; font-size: 9pt; font-weight: 800; letter-spacing: 0.05em; margin-bottom: 1.5px; }
+.bk-era span { display: block; font-size: 7.3pt; opacity: 0.95; letter-spacing: 0.02em; }
+.bk-peek-lbl { font-size: 7.5pt; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; color: #475569; margin-bottom: 6px; }
+.bk-peeks { display: grid; grid-template-columns: repeat(3, 1fr); gap: 11px; }
 .bk-peek { text-align: center; }
-.bk-peek img { width: auto; max-width: 100%; height: auto; max-height: 2.38in; border: 1px solid #94a3b8; box-shadow: 0 3px 10px rgba(15,23,42,0.14); display: block; margin: 0 auto 4px; background: #fff; }
-.bk-peek span { font-size: 7.5pt; font-weight: 800; color: ${P.navy}; }
-.bk-bens { display: flex; flex-direction: column; gap: 6px; margin-bottom: 10px; }
-.bk-ben { border-top: 2px solid var(--c); padding: 7px 0 4px; font-size: 8.5pt; line-height: 1.38; color: #1e293b; }
-.bk-ben b { color: ${P.navy}; }
-.bk-series { border-top: 1px solid #cbd5e1; border-bottom: 1px solid #cbd5e1; padding: 6px 0; font-size: 7.7pt; color: #1e293b; margin-bottom: 8px; }
+.bk-peek img { width: auto; max-width: 100%; height: auto; max-height: 2.38in; border: 1px solid #94A3B8; box-shadow: 0 3px 10px rgba(15,23,42,0.14); display: block; margin: 0 auto 4px; background: #fff; }
+.bk-peek span { font-size: 7.6pt; font-weight: 800; color: #112038; }
+.bk-bens { display: flex; flex-direction: column; gap: 6px; margin-bottom: 9px; }
+.bk-ben { border-top: 2px solid var(--c); padding: 7px 0 3px; font-size: 8.4pt; line-height: 1.38; color: #1E293B; }
+.bk-ben b { color: #112038; }
+.bk-series { background: #FFFFFF; border-top: 1px solid #CBD5E1; border-bottom: 1px solid #CBD5E1; border-left: 3px solid ${P.kt[1].main}; padding: 6px 10px; font-size: 7.6pt; color: #1E293B; }
 .bk-zone4 { display: grid; grid-template-columns: 1fr 2.21in; gap: 14px; align-items: end; }
 .bk-left4 { display: flex; flex-direction: column; gap: 8px; }
-.bk-qr-card { display: grid; grid-template-columns: 60px 1fr; gap: 9px; align-items: center; background: #fff; border-top: 2px solid ${P.navy}; border-bottom: 1px solid #cbd5e1; padding: 7px 8px; }
+.bk-qr-card { display: grid; grid-template-columns: 60px 1fr; gap: 9px; align-items: center; background: #fff; border-top: 2px solid #112038; border-bottom: 1px solid #CBD5E1; padding: 7px 8px; }
 .bk-qr-card svg { width: 56px; height: 56px; display: block; }
-.bk-qr-card b { display: block; font-size: 8.4pt; color: ${P.navy}; }
-.bk-qr-card span { font-size: 7.2pt; color: #334155; line-height: 1.3; }
-.bk-disclaim { font-size: 6.8pt; line-height: 1.34; color: #475569; }
-.kdp-barcode-reserve { width: 56mm; height: 34mm; background: #ffffff; justify-self: end; }
+.bk-qr-card b { display: block; font-size: 8.3pt; color: #112038; margin-bottom: 2px; }
+.bk-qr-card span { font-size: 7.1pt; color: #334155; line-height: 1.3; }
+.bk-disclaim { font-size: 6.7pt; line-height: 1.34; color: #475569; }
+.kdp-barcode-reserve { width: 56mm; height: 34mm; background: #FFFFFF; justify-self: end; }
 </style></head><body>
 <div class="wrap">
   <div class="back-panel">
-    <div class="bk-top"><b>HISTORYSTEP</b><span>${esc(CFG.backCoverSpec)}</span></div>
+    <div class="bk-top">
+      <div style="display:flex;align-items:center;gap:9px;">
+        ${stepLogoSvg(20, '#F6CF78', '#FFFFFF')}
+        <b>HISTORY<em>STEP</em></b>
+      </div>
+      <span>${esc(CFG.backCoverSpec)}</span>
+    </div>
     <div class="bk-inner">
       <div>
-        <div class="bk-hook">${esc(CFG.backCoverHook)}</div>
+        <div class="bk-hook">REVISE VISUALLY.<br>RECALL FROM MEMORY.<br>LOCK IN EVERY FACT.</div>
         <p class="bk-sub">${esc(CFG.backCoverSub)}</p>
-        <div class="bk-pills">
-          <div class="bk-pill" style="background:${P.kt[1].main};">KT 1 · 1945–63</div>
-          <div class="bk-pill" style="background:${P.kt[2].main};">KT 2 · 1964–73</div>
-          <div class="bk-pill" style="background:${P.kt[3].main};">KT 3 · 1974–95</div>
-        </div>
+        <div class="bk-eras">${eraPillsHtml}</div>
       </div>
 
       <div>
-        <div class="bk-peek-lbl">Look Inside &mdash; Visual Pages, Interleaved Full-Page Maps &amp; Facing Recall Spreads</div>
+        <div class="bk-peek-lbl">Look Inside &mdash; Full-Colour Notes, Giant Maps &amp; Active Recall</div>
         <div class="bk-peeks">
-          <div class="bk-peek"><img src="${lookInsideUris.v1}" alt="KT 1.1 Visual Page"><span>KT 1.1 · Visual Page</span></div>
+          <div class="bk-peek"><img src="${lookInsideUris.v1}" alt="Full-Colour Topic Page"><span>Full-Colour Topic Page</span></div>
           <div class="bk-peek"><img src="${lookInsideUris.map}" alt="Full-Page 1947 Map"><span>Full-Page 1947 Map</span></div>
-          <div class="bk-peek"><img src="${lookInsideUris.blurt}" alt="1-Min Recall Sheet"><span>Facing Recall Spread</span></div>
+          <div class="bk-peek"><img src="${lookInsideUris.blurt}" alt="Active Recall Spread"><span>Active Recall Spread</span></div>
         </div>
       </div>
 
       <div>
         <div class="bk-bens">
-          <div class="bk-ben" style="--c:${P.kt[1].main};"><b>Part 1 &mdash; Visual Guide + 7 Interleaved Maps:</b> 15 examined visual pages (plus 1915–39 context), balanced views, 7 full-page maps next to their notes, 14 treaties &amp; 16 portraits.</div>
-          <div class="bk-ben" style="--c:${P.kt[2].main};"><b>Part 2 &mdash; 15 Facing Active Recall Spreads:</b> Left-hand 1-Min Recall Key opposite every 8.5&nbsp;mm Recall Sheet, plus free British Studio Audio QRs.</div>
-          <div class="bk-ben" style="--c:${P.kt[3].main};"><b>Part 3 &mdash; 80 Quiz Qs + 4-Page Fillable Timeline:</b> Fast 2-page Answer Key, 9 exercise-book exam stems, 4-page Fillable Visual Knowledge Organiser Timeline &amp; 55-min Exam Clock.</div>
+          <div class="bk-ben" style="--c:${P.kt[1].main};"><b>1. Visual Revision Guide + 7 Full-Page Maps:</b> 15 clear full-colour topic pages (plus 1915–39 background context), genuine archive photographs, key historical perspectives, 7 giant maps placed right beside their notes, 14 key treaties &amp; 16 portraits.</div>
+          <div class="bk-ben" style="--c:${P.kt[2].main};"><b>2. 15 Facing Write-In Recall Spreads:</b> Every left-hand 1-minute recall summary sits opposite a spacious 8.5&nbsp;mm write-in sheet. Cover the left page, write or say key facts aloud using the free audio QR codes, then check and fix gaps immediately.</div>
+          <div class="bk-ben" style="--c:${P.kt[3].main};"><b>3. 80 Quiz Questions, Answers &amp; Fillable Timeline:</b> Rapid non-MCQ retrieval questions with a compact 2-page Answer Key, 9 exam-style prompts for your exercise book, a 4-page fillable visual timeline, and a 55-minute exam clock.</div>
         </div>
-        <div class="bk-series"><b>Also available:</b> ${esc(CFG.companionMockTitle)} &middot; School orders: <b>contact@historystep.co.uk</b></div>
+        <div class="bk-series"><b>Also in the HistoryStep series:</b> ${esc(CFG.companionMockTitle)} &middot; School orders: <b>contact@historystep.co.uk</b></div>
       </div>
 
       <div class="bk-zone4">
         <div class="bk-left4">
-          <div class="bk-qr-card">${hubQrSvg}<div><b>Free Studio Audio &amp; Hide &amp; Recall</b><span>Scan to stream all 16 two-voice recaps &amp; online quizzes free at <b>historystep.co.uk</b></span></div></div>
+          <div class="bk-qr-card">${hubQrSvg}<div><b>Free Studio Audio &amp; Interactive Recall</b><span>Scan to hear all 16 two-voice 1-minute audio recaps and explore extra quizzes free at <b>historystep.co.uk</b></span></div></div>
           <div class="bk-disclaim">${esc(CFG.backCoverDisclaimer)}</div>
         </div>
         <div class="kdp-barcode-reserve"></div>
@@ -2165,21 +2270,34 @@ html, body { margin: 0; padding: 0; background: #fff; font-family: 'Inter', Aria
   </div>
   <div class="spine-panel"></div>
   <div class="front-panel">
-    <div class="fr-top">
-      <div class="fr-brand">HISTORY<span>STEP</span></div>
-      <div class="fr-pill">${esc(CFG.boardPill)}</div>
+    <div class="a-board-bar">
+      <div class="a-board-lbl">${esc(CFG.coverBoardBar)}</div>
+      <div class="a-exam-pill">${esc(CFG.coverExamPill)}</div>
     </div>
-    <div class="fr-body">
-      <div class="fr-eyebrow">Independent GCSE History &middot; Full-Colour Visual Revision Guide</div>
-      <h1 class="fr-title">${balancedTitleHtml(CFG.coverTitle)}</h1>
-      <div class="fr-years-row"><i></i><div class="fr-years">${esc(CFG.coverYears)}</div><i></i></div>
-      <div class="fr-usp"><span>15 Visual Pages + 7 Maps</span><em>&#9670;</em><span>15 Recall Spreads</span><em>&#9670;</em><span>Free Audio</span><em>&#9670;</em><span>80 Quiz Qs</span></div>
+    <div class="a-hero">
+      <div class="a-top-row">
+        <div class="a-top-left">
+          <div class="a-brand-lockup">
+            ${stepLogoSvg(22, '#F6CF78', '#FFFFFF')}
+            <div class="a-brand-name">HISTORY<em>STEP</em></div>
+          </div>
+          <div class="a-type-badge">${esc(CFG.coverTypeBadge)}</div>
+          <h1 class="a-title">${balancedTitleHtml(CFG.coverTitle)}</h1>
+          <div class="a-years-row"><div class="a-years">${esc(CFG.coverYears)}</div><i></i></div>
+          ${ARGS.author && ARGS.authorOnFront ? `<div class="a-author">Written by <b>${esc(ARGS.author)}</b></div>` : ''}
+        </div>
+        ${audioSealHtml('#112038', '#F2C15A', '43mm')}
+      </div>
+      <div class="a-steps">${stepsHtml}</div>
     </div>
-    <div class="fr-frame"><img src="${coverUri}" alt="${esc(CFG.frontCoverCaption)}"></div>
-    <div class="fr-cap">${esc(CFG.frontCoverCaption)}</div>
-    <div class="fr-foot">
-      <div class="fr-foot-left"><b>${esc(CFG.coverStrap)}</b><span>80 Full-Colour Pages &middot; Balanced &amp; 2026+ Aligned</span></div>
-      <div class="fr-url">HISTORYSTEP.CO.UK</div>
+    <div class="a-frame"><img src="${coverUri}" alt="${esc(CFG.frontCoverCaption)}"></div>
+    <div class="a-cap">${esc(CFG.frontCoverCaption)}</div>
+    <div class="a-foot">
+      <div class="a-foot-l">
+        <b>${esc(CFG.coverFootBold)}</b>
+        <span>${esc(CFG.coverFootSub)}</span>
+      </div>
+      <div class="a-url">HISTORYSTEP.CO.UK</div>
     </div>
   </div>
 </div>
@@ -2191,7 +2309,7 @@ html, body { margin: 0; padding: 0; background: #fff; font-family: 'Inter', Aria
 function buildUploadSheetMd(dims, interiorFile, coverFile, assetCount) {
   const printCost = Number((0.85 + TOTAL_PAGES * 0.027).toFixed(2));
   const net = (price) => (price * 0.6 - printCost).toFixed(2);
-  return `# Amazon KDP Upload Sheet — Conflict in the Middle East (80p Full-Colour Master v6)
+  return `# Amazon KDP Upload Sheet — Conflict in the Middle East (80p Full-Colour Master v7)
 
 > **Ready for £${printCost.toFixed(2)} UK Author Proof Copy (8.5 × 11 in Standard Color).** Built by \`scripts/generate_kdp_colour_revision_blurt_book.mjs\`.
 
@@ -2223,7 +2341,7 @@ ${CFG.kdpKeywords.map((k, i) => `${i + 1}. \`${k}\``).join('\n')}
   <li><b>Part 2 &mdash; 15 Facing Active Recall Spreads (pp. 32–61):</b> Every left-hand <b>1-Min Recall Key</b> sits directly opposite its matching right-hand <b>8.5&nbsp;mm Recall Sheet</b> (with 3-line Quick Exam-Link Recall and free British Studio Audio QRs). Cover the left page, recall written or aloud, then green-pen instantly.</li>
   <li><b>Part 3 &mdash; 80 Quick-Fire Quiz Qs, Exam Bank &amp; 4-Page Fillable Timeline (pp. 62–77):</b> 80 unique non-MCQ questions (KT 1–3 + Synoptic Mixed) with a crisp 2-page Answer Key, Paper 2P quick-map with sentence starters, <b>9 fresh practice stems</b>, a <b>4-page Fillable Visual Knowledge Organiser Timeline</b> with ruled active-recall boxes &amp; Word Banks, and a <b>55-minute Paper 2P Exam Clock</b>.</li>
 </ul>
-<p><b>Strictly impartial</b> under Education Act 1996 ss.406–407. <b>100% genuine archives &amp; ${assetCount} cleared assets (zero AI artwork, zero external raster maps).</b> Independent study guide aligned to Pearson Edexcel GCSE (9–1) History Paper 2P (Option P5, 1HI0/P5); not endorsed by Pearson Education Ltd.</p>
+<p><b>Independent study guide aligned to Pearson Edexcel GCSE (9–1) History Paper 2P (Option P5, 1HI0/P5);</b> not endorsed by Pearson Education Ltd. Education Act 1996 ss.406–407 compliant. <b>100% genuine archives &amp; ${assetCount} cleared assets (zero AI artwork, zero external raster maps).</b></p>
 \`\`\`
 
 ---
@@ -2268,7 +2386,7 @@ ${CFG.kdpKeywords.map((k, i) => `${i + 1}. \`${k}\``).join('\n')}
 // MAIN COMPILE & 8 HARD AUTOMATED QUALITY GATES (v4 STRICT)
 // =========================================================================
 async function main() {
-  console.log(`\n=== HistoryStep 80p Full-Colour Visual Revision & Active Recall Book Engine (v6 Master) ===`);
+  console.log(`\n=== HistoryStep 80p Full-Colour Visual Revision & Active Recall Book Engine (v7 Master) ===`);
   console.log(`Unit: ${ARGS.unit} | Trim: 8.5×11 in Standard Color | Out: ${ARGS.outDir}`);
 
   const combinedTitleLen = CFG.title.length + 2 + CFG.subtitle.length;
@@ -2676,7 +2794,7 @@ async function main() {
       domAudit.minVrFs >= 10.5 && domAudit.cropViolations.length === 0 &&
       colGaps.length === 0 && rkBad.length === 0 && domAudit.largeGaps.length === 0;
 
-    console.log('\n=== 8 HARD AUTOMATED QUALITY GATES (v6 · 80p MASTER) ===');
+    console.log('\n=== 8 HARD AUTOMATED QUALITY GATES (v7 · 80p MASTER) ===');
     console.log(`  1. Rights & 0 Raster Maps:  ${rightsReport.ok && rasterMapHits.length === 0 ? 'PASS' : 'FAIL'} (${rightsReport.images.length} assets, rasterMaps=${rasterMapHits.length})`);
     console.log(`  2. Exact 80-Page Count:     ${domAudit.pageCount === TOTAL_PAGES ? 'PASS' : 'FAIL'} (${domAudit.pageCount})`);
     console.log(`  3. Zero Overflow & Broken:  ${domAudit.overflows.length === 0 && domAudit.brokenImgs.length === 0 ? 'PASS' : 'FAIL'} (ovf=${domAudit.overflows.length}, broken=${domAudit.brokenImgs.length})`, domAudit.overflows, domAudit.brokenImgs);
@@ -2722,7 +2840,7 @@ async function main() {
 
     // Emit 80p No-Bleed Interior PDF
     fs.mkdirSync(ARGS.outDir, { recursive: true });
-    const intFile = `${CFG.fileBase}-Interior-80p-v6-8.5x11.pdf`;
+    const intFile = `${CFG.fileBase}-Interior-80p-v7-8.5x11.pdf`;
     const intPath = path.join(ARGS.outDir, intFile);
     const intBuf = await page.pdf({
       width: `${TRIM_W_IN}in`,
@@ -2752,12 +2870,14 @@ async function main() {
       const wrapRect = document.querySelector('.wrap').getBoundingClientRect();
       const bc = document.querySelector('.kdp-barcode-reserve');
       const disclaim = document.querySelector('.bk-disclaim');
-      const frFoot = document.querySelector('.fr-foot-left');
+      const frFoot = document.querySelector('.a-foot-l');
+      const hero = document.querySelector('.a-hero');
       const spine = document.querySelector('.spine-panel');
-      const frImg = document.querySelector('.fr-frame img');
-      const natDiff = Math.abs(frImg.naturalWidth / frImg.naturalHeight - frImg.getBoundingClientRect().width / frImg.getBoundingClientRect().height);
+      const frImg = document.querySelector('.a-frame img');
+      const imgRect = frImg.getBoundingClientRect();
+      const natDiff = Math.abs(frImg.naturalWidth / frImg.naturalHeight - imgRect.width / imgRect.height);
       const covTxt = document.body.innerText || '';
-      const strayBlurt = /\bblurt/i.test(covTxt);
+      const frontTxt = document.querySelector('.front-panel')?.innerText || '';
       return {
         ovX: Math.max(0, document.documentElement.scrollWidth - window.innerWidth),
         ovY: Math.max(0, document.documentElement.scrollHeight - window.innerHeight),
@@ -2767,8 +2887,12 @@ async function main() {
         bcBotMm: Number((((wrapRect.bottom - bc.getBoundingClientRect().bottom) * 25.4) / 96 - bleedMm).toFixed(2)),
         disBotMm: Number((((wrapRect.bottom - disclaim.getBoundingClientRect().bottom) * 25.4) / 96 - bleedMm).toFixed(2)),
         frBotMm: Number((((wrapRect.bottom - frFoot.getBoundingClientRect().bottom) * 25.4) / 96 - bleedMm).toFixed(2)),
+        upperToPhotoGapPx: Math.round(imgRect.top - hero.getBoundingClientRect().bottom),
         frImgDiff: Number(natDiff.toFixed(4)),
-        strayBlurt,
+        strayBlurt: /\bblurt/i.test(covTxt),
+        hasKT: /\bKT\s*\d/i.test(covTxt),
+        hasBirthSuez: /birth of israel|suez/i.test(covTxt),
+        hasFrontBalancedImpartial: /balanced|impartial/i.test(frontTxt),
       };
     }, dims.bleedIn * 25.4);
 
@@ -2777,7 +2901,8 @@ async function main() {
       covAudit.bcBg === 'rgb(255, 255, 255)' && covAudit.bcTxt === '' &&
       covAudit.spineTxt === '' &&
       covAudit.bcBotMm >= 6.35 && covAudit.disBotMm >= 6.35 && covAudit.frBotMm >= 6.35 &&
-      covAudit.frImgDiff <= 0.04 && !covAudit.strayBlurt;
+      covAudit.upperToPhotoGapPx >= 0 && covAudit.frImgDiff <= 0.04 &&
+      !covAudit.strayBlurt && !covAudit.hasKT && !covAudit.hasBirthSuez && !covAudit.hasFrontBalancedImpartial;
 
     console.log(`  8. Wrap Cover Gate:         ${covPass ? 'PASS' : 'FAIL'}`, JSON.stringify(covAudit));
     if (ARGS.previewDir) {
@@ -2788,7 +2913,7 @@ async function main() {
       throw new Error(`Wrap cover gate failed: ${JSON.stringify(covAudit)}`);
     }
 
-    const covFile = `${CFG.fileBase}-Wrap-Cover-80p-v6-8.5x11.pdf`;
+    const covFile = `${CFG.fileBase}-Wrap-Cover-80p-v7-8.5x11.pdf`;
     const covPath = path.join(ARGS.outDir, covFile);
     const covBuf = await cPage.pdf({
       width: `${dims.coverWIn}in`,
@@ -2804,7 +2929,7 @@ async function main() {
     console.log(`✅ WRAP COVER PDF: ${covPath} | ${(covBuf.length / (1024 * 1024)).toFixed(2)} MB | ${dims.coverWIn}×${dims.coverHIn} in (spine ${dims.spineMm} mm)`);
     await cPage.close();
 
-    const sheetPath = path.join(ARGS.outDir, 'KDP_UPLOAD_SHEET_CME_COLOUR_80P_V6.md');
+    const sheetPath = path.join(ARGS.outDir, 'KDP_UPLOAD_SHEET_CME_COLOUR_80P_V7.md');
     fs.writeFileSync(sheetPath, buildUploadSheetMd(dims, intFile, covFile, rightsReport.images.length), 'utf8');
     fs.writeFileSync(path.join(ARGS.outDir, 'COMMERCIAL_RIGHTS_AUDIT.json'), JSON.stringify({ ...rightsReport, creditsHtml: undefined }, null, 2), 'utf8');
     console.log(`✅ UPLOAD SHEET: ${sheetPath}`);

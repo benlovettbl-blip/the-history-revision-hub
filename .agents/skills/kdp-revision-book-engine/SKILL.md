@@ -102,12 +102,13 @@ Give every exam board an unmistakable cover badge, spine prefix, and accent trim
 
 ---
 
-## 6. Locked 80-Page Full-Colour Visual Revision Guide & Active Recall Book Engine (`v6`)
+## 6. Locked 80-Page Full-Colour Visual Revision Guide & Active Recall Book Engine (`v7`)
 
-- **Engine & Config Split:** `scripts/generate_kdp_colour_revision_blurt_book.mjs` (~85% reusable) + `scripts/lib/colour_rev_config_<slug>.mjs` (~15% per-unit config). Locked pilot edition: **`cme_new`** (`HS-CRB-CME-COLOUR-80P-V6`, exported to `G:\My Drive\HistoryStep Exports\kdp\cme_colour_80p_v6\`, scripts frozen in `temp_backups/kdp_colour_v6_final_locked/`).
+- **Engine & Config Split:** `scripts/generate_kdp_colour_revision_blurt_book.mjs` (~85% reusable) + `scripts/lib/colour_rev_config_<slug>.mjs` (~15% per-unit config). Locked pilot edition: **`cme_new`** (`HS-CRB-CME-COLOUR-80P-V7`, exported to `G:\My Drive\HistoryStep Exports\kdp\cme_colour_80p_v7\`, scripts frozen in `temp_backups/kdp_colour_v7_final_locked/`). Supports optional `--author="Name"` (`Page 1`) and `--author-on-front` (`Front Cover`); defaults to clean **brand-only (`HISTORYSTEP`)** front cover while keeping human author metadata in KDP Tab 1.
+- **Commercial Retail Cover (`v7` Option 1 — Midnight Authority):** Full-bleed midnight navy upper half (`#162B4D → #0D1B30`), top `#0F766E` teal exam-board bar (`For Edexcel GCSE (9–1) History` + gold `2026+ EXAMS`), rising 3-step `HISTORYSTEP` geometric SVG mark, tilted `-6°` warm-gold **`AUDIO INCLUDED / ON EVERY TOPIC / SCAN QR TO LISTEN / NO APP NEEDED`** seal, 3-step `1. Revise · 2. Recall (15 Write-In Recall Spreads) · 3. Test` strip, uncropped Camp David plate, bottom teal bar (`Revise · Recall · Remember Every Fact` / `80 Full-Colour Pages · Write-In Recall & Timeline · Paper 2 (1HI0/P5)`), zero `KT` / zero `Blurt` / zero `Balanced & Impartial` on front cover. Zero-jargon back cover with 3 plain chronological bands.
 - **Print & Cost Specs:** **`8.5 × 11 in`** (`215.9 × 279.4 mm`) Standard Color interior with white paper, **exact `80p`** (**£3.01 UK print cost**), No Bleed interior + **`0.125 in` bleed Matte wrap cover** (`17.4302 × 11.25 in`) with unlettered navy spine (`4.576 mm`) and pure empty white `56 × 34 mm` barcode reserve.
 - **Locked 80-Page Architecture:**
-  - `p. 1`: No-bleed Title Page + Ownership Nameplate · `p. 2`: How to Use, 2×2 Habits, 3 Rules & Imprint · `p. 3`: Single-Table Contents & Scoreboard · `p. 4`: Master Timeline · `p. 5`: 3-KT Roadmap & balanced 9-Subtopic Coverage Grid (`p5SubGap = 0px`).
+  - `p. 1`: No-bleed Title Page (`HISTORYSTEP` + 3 plain date bands + Ownership Nameplate) · `p. 2`: How to Use, 2×2 Habits, 3 Rules & Imprint · `p. 3`: Single-Table Contents & Scoreboard · `p. 4`: Master Timeline · `p. 5`: 3-KT Roadmap & balanced 9-Subtopic Coverage Grid (`p5SubGap = 0px`).
   - `pp. 6–28`: **Part 1** — Context page (`p. 6`, non-examined) + 15 examined visual pages + **7 interleaved full-page original GIS maps** (`d3-geo` Natural Earth SVGs, zero external raster maps).
   - `p. 29`: 14 Treaties & UN Resolutions · `pp. 30–31`: 16-leader colour Who's Who gallery.
   - `pp. 32–61`: **Part 2** — 15 facing Active Recall spreads (L: 1-Min Recall Key ↔ R: `8.5 mm` 1-Min Recall Sheet w/ British Studio Audio QR).
