@@ -81,6 +81,7 @@ function parseArgs(argv) {
     authorOnFront: false,
     dumpQrs: '',
     uploadSheetOnly: false,
+    coverAndSheetOnly: false,
   };
   for (const a of argv.slice(2)) {
     if (a.startsWith('--unit=')) args.unit = a.slice(7).trim();
@@ -92,6 +93,7 @@ function parseArgs(argv) {
     else if (a === '--author-on-front') args.authorOnFront = true;
     else if (a === '--all-previews') args.allPreviews = true;
     else if (a === '--upload-sheet-only') args.uploadSheetOnly = true;
+    else if (a === '--cover-and-sheet-only') args.coverAndSheetOnly = true;
   }
   return args;
 }
@@ -1982,18 +1984,43 @@ function wrapDoc(bodyHtml) {
 
 const stepLogoSvg = (size = 22, primary = '#F6CF78', secondary = '#FFFFFF') => `<svg width="${size}" height="${size}" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="display:block;flex:0 0 auto;"><rect x="2" y="19" width="24" height="5" rx="1" fill="${secondary}" fill-opacity="0.92"/><rect x="8" y="12" width="18" height="5" rx="1" fill="${primary}"/><rect x="14" y="5" width="12" height="5" rx="1" fill="${primary}"/><rect x="2" y="5" width="9" height="5" rx="1" fill="${secondary}" fill-opacity="0.28"/><rect x="2" y="12" width="3" height="5" rx="1" fill="${secondary}" fill-opacity="0.28"/></svg>`;
 
-const audioSealHtml = (navyHex = '#112038', goldHex = '#F2C15A', sizeMm = '43mm') => `
-<div class="hs-audio-seal" style="width:${sizeMm};height:${sizeMm};background:${goldHex};border:2.4pt solid ${navyHex};box-shadow:0 6px 18px rgba(0,0,0,0.34),inset 0 0 0 4px ${goldHex},inset 0 0 0 5.4px rgba(17,32,56,0.52);transform:rotate(-6deg);">
-  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="${navyHex}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="display:block;margin-bottom:2px;">
+const audioSealHtml = (navyHex = '#112038', goldHex = '#F2C15A', sizeMm = '45mm') => `
+<div class="hs-audio-seal" style="width:${sizeMm};height:${sizeMm};background:${goldHex};border:2.6pt solid ${navyHex};box-shadow:0 6px 18px rgba(0,0,0,0.34),inset 0 0 0 4px ${goldHex},inset 0 0 0 5.6px rgba(17,32,56,0.52);transform:rotate(-5deg);">
+  <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="${navyHex}" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="display:block;margin-bottom:4px;">
     <path d="M3 18v-6a9 9 0 0 1 18 0v6"/>
     <path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3z"/>
     <path d="M3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/>
   </svg>
-  <span class="has-big" style="font-size:9.3pt;color:${navyHex};">AUDIO INCLUDED</span>
-  <span class="has-top" style="font-size:7pt;color:${navyHex};">ON EVERY TOPIC</span>
-  <span class="has-pill" style="font-size:5.8pt;background:${navyHex};color:#FFFFFF;">SCAN QR TO LISTEN</span>
-  <span class="has-sub" style="font-size:6pt;color:${navyHex};">NO APP NEEDED</span>
+  <span style="font-family:'Cinzel','Inter',sans-serif;font-size:13.5pt;font-weight:900;line-height:1.04;letter-spacing:0.03em;color:${navyHex};text-align:center;">AUDIO<br>INCLUDED</span>
 </div>`;
+
+async function prepareCoverPlateUri(relPath, { cropBox = null, photoPos = 'centre', brighten = false } = {}) {
+  const clean = String(relPath || '').replace(/\\/g, '/').replace(/^\/+/, '');
+  const pubFull = path.join(PUBLIC, clean);
+  const rootFull = path.join(ROOT, clean);
+  const full = fs.existsSync(pubFull) ? pubFull : rootFull;
+  if (!fs.existsSync(full)) {
+    throw new Error(`Cover image missing on disk: ${pubFull} (or ${rootFull})`);
+  }
+  let pipe = sharp(full);
+  if (Array.isArray(cropBox) && cropBox.length === 4) {
+    const m = await pipe.metadata();
+    const left = Math.max(0, Math.min(m.width - 10, Math.round(cropBox[0] * m.width)));
+    const top = Math.max(0, Math.min(m.height - 10, Math.round(cropBox[1] * m.height)));
+    const width = Math.max(10, Math.min(m.width - left, Math.round(cropBox[2] * m.width)));
+    const height = Math.max(10, Math.min(m.height - top, Math.round(cropBox[3] * m.height)));
+    pipe = pipe.extract({ left, top, width, height });
+  }
+  if (brighten) {
+    pipe = pipe.modulate({ brightness: 1.08 }).linear(1.07, -7);
+  }
+  const pos = photoPos === 'top' ? 'north' : (photoPos === 'bottom' ? 'south' : (photoPos || 'centre'));
+  const buf = await pipe
+    .resize({ width: 2588, height: 1545, fit: 'cover', position: pos })
+    .jpeg({ quality: 92 })
+    .toBuffer();
+  return `data:image/jpeg;base64,${buf.toString('base64')}`;
+}
 
 async function renderPage1Title() {
   const { uri } = await loadImageUri(CFG.coverImage, { maxWidth: 2600, maxHeight: 1800, quality: 92, pageNo: 1, role: 'Title Page Plate', cropBox: CFG.coverCropBox || null });
@@ -4000,13 +4027,6 @@ function buildWrapCoverHtml({ coverUri, hubQrSvg, lookInsideUris }) {
   const coverWIn = Number((BLEED_IN + TRIM_W_IN + spineIn + TRIM_W_IN + BLEED_IN).toFixed(4)); // 17.4302 in
   const coverHIn = Number((BLEED_IN + TRIM_H_IN + BLEED_IN).toFixed(4)); // 11.25 in
 
-  const stepAccents = CFG.stepAccents || ['#2DD4BF', '#F87171', '#F6CF78'];
-  const stepsHtml = (CFG.coverSteps || [
-    ['1. Revise', 'Colour Notes & 7 Full Maps'],
-    ['2. Recall', '15 Write-In Recall Spreads'],
-    ['3. Test', '80 Quiz Qs + Full Answers'],
-  ]).map(([h, sub], i) => `<div class="a-step" style="--c:${stepAccents[i % stepAccents.length]};"><b>${esc(h)}</b><span>${esc(sub)}</span></div>`).join('');
-
   const coverErasList = CFG.coverEras || [
     ['1945–1963', 'Post-War Era & 1956'],
     ['1964–1973', '1967 & 1973 Wars'],
@@ -4031,69 +4051,61 @@ html, body { margin: 0; padding: 0; background: #fff; font-family: 'Inter', Aria
 /* OPTION 1: MIDNIGHT AUTHORITY (Brand-Only Front · Oxford Revise x Economist Shelf Punch) */
 .a-board-bar {
   flex: 0 0 auto; background: ${COVER_ACCENT}; color: #fff;
-  padding: ${BLEED_IN + 0.14}in ${BLEED_IN + 0.48}in 0.13in 0.48in;
-  display: flex; justify-content: space-between; align-items: center;
+  padding: ${BLEED_IN + 0.14}in ${BLEED_IN + 0.50}in 0.13in 0.48in;
+  display: flex; justify-content: space-between; align-items: center; gap: 12px;
   border-bottom: 3px solid #D9A441;
 }
-.a-board-lbl { font-size: 11.4pt; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: #FFFFFF; }
+.a-board-lbl { font-size: 15.2pt; font-weight: 800; letter-spacing: 0.055em; text-transform: uppercase; color: #FFFFFF; white-space: nowrap; }
 .a-exam-pill {
-  background: #F6CF78; color: #112038; font-size: 9pt; font-weight: 800;
-  letter-spacing: 0.09em; text-transform: uppercase; padding: 5px 12px; border-radius: 2px;
+  background: #F6CF78; color: #112038; font-size: 10.8pt; font-weight: 800;
+  letter-spacing: 0.07em; text-transform: uppercase; padding: 6px 14px; border-radius: 2px; white-space: nowrap;
 }
 .a-hero {
-  flex: 1 1 auto; padding: 0.20in ${BLEED_IN + 0.44}in 0.18in 0.48in;
-  display: flex; flex-direction: column; align-items: stretch; justify-content: space-between; text-align: left;
+  flex: 1 1 auto; padding: 0.24in ${BLEED_IN + 0.44}in 0.22in 0.48in;
+  display: flex; flex-direction: column; align-items: stretch; justify-content: center; text-align: left;
   background: linear-gradient(180deg, #162B4D 0%, #0D1B30 100%);
   min-height: 0;
 }
-.a-top-row { display: grid; grid-template-columns: 1fr auto; gap: 16px; align-items: center; }
-.a-top-left { display: flex; flex-direction: column; align-items: flex-start; gap: 11px; }
+.a-top-row { display: grid; grid-template-columns: 1fr auto; gap: 18px; align-items: center; }
+.a-top-left { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
 .a-brand-lockup {
   display: inline-flex; align-items: center; gap: 10px;
   padding: 0 12px 5px 0; border-bottom: 1.2px solid rgba(246,207,120,0.48);
 }
-.a-brand-name { font-family: 'Cinzel', serif; font-size: 14.5pt; font-weight: 900; letter-spacing: 0.2em; color: #FFFFFF; }
+.a-brand-name { font-family: 'Cinzel', serif; font-size: 15pt; font-weight: 900; letter-spacing: 0.2em; color: #FFFFFF; }
 .a-brand-name em { font-style: normal; color: #F6CF78; }
 .a-type-badge {
   display: inline-block; background: ${P.gold}; color: #FFFBEB;
   border: 1px solid rgba(246,207,120,0.45);
-  font-size: 8.8pt; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase;
-  padding: 5px 12px; border-radius: 2px; white-space: nowrap;
+  font-size: 9.8pt; font-weight: 800; letter-spacing: 0.085em; text-transform: uppercase;
+  padding: 5.5px 13px; border-radius: 2px; white-space: nowrap;
 }
 .a-title {
-  font-family: 'Cinzel', serif; font-size: 38.5pt; font-weight: 900;
+  font-family: 'Cinzel', serif; font-size: ${CFG.coverTitleFontPt || 41.5}pt; font-weight: 900;
   line-height: 1.03; color: #FFFFFF; letter-spacing: 0.015em;
   text-shadow: 0 2px 10px rgba(0,0,0,0.28);
 }
 .a-years-row { display: flex; align-items: center; gap: 0.16in; margin-top: 2px; }
 .a-years-row i { display: block; width: 0.72in; height: 2px; background: #D9A441; }
-.a-years { font-family: 'Cinzel', serif; font-size: 24pt; font-weight: 800; color: #F6CF78; letter-spacing: 0.13em; line-height: 1; }
+.a-years { font-family: 'Cinzel', serif; font-size: 25pt; font-weight: 800; color: #F6CF78; letter-spacing: 0.13em; line-height: 1; }
 .circa-c { font-family: 'Lora', serif; font-style: italic; font-weight: 700; text-transform: none; font-size: 0.88em; letter-spacing: 0; margin-right: 1px; }
 .a-author { font-family: 'Inter', sans-serif; font-size: 9.2pt; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #E2EBF5; margin-top: 1px; }
 .a-author b { color: #F6CF78; font-weight: 800; }
 
-.a-steps { width: 100%; display: grid; grid-template-columns: repeat(3, 1fr); gap: 13px; }
-.a-step {
-  background: rgba(255,255,255,0.09); border-top: 3.5px solid var(--c);
-  border-bottom: 1px solid rgba(255,255,255,0.18); padding: 9px 10px 10px; text-align: center;
-}
-.a-step b { display: block; font-size: 10.4pt; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; color: #FFFFFF; margin-bottom: 3px; }
-.a-step span { display: block; font-size: 8.4pt; font-weight: 500; color: #E2EBF5; line-height: 1.24; white-space: nowrap; }
-
 .a-frame {
-  flex: 0 0 auto; width: 100%; line-height: 0;
+  flex: 0 0 auto; width: 100%; height: 5.15in; line-height: 0;
   border-top: 4px solid #D9A441; border-bottom: 4px solid #D9A441; background: #0C1829;
-  ${CFG.coverImgMaxHIn ? 'display:flex;justify-content:center;align-items:center;' : ''}
+  overflow: hidden;
 }
-.a-frame img { ${CFG.coverImgMaxHIn ? `width: auto; max-width: 100%; height: ${CFG.coverImgMaxHIn}in; max-height: ${CFG.coverImgMaxHIn}in; margin: 0 auto;` : 'width: 100%; height: auto;'} display: block; }
+.a-frame img { width: 100%; height: 100%; display: block; }
 .a-cap {
   flex: 0 0 auto; background: #0C1829; text-align: right;
-  font-family: 'Lora', serif; font-style: italic; font-size: 8pt; color: #CBD5E1;
-  padding: 0.05in ${BLEED_IN + 0.48}in 0.06in 0.48in;
+  font-family: 'Lora', serif; font-style: italic; font-size: 7.9pt; color: #CBD5E1;
+  padding: 0.05in ${BLEED_IN + 0.50}in 0.06in 0.48in;
 }
 .a-foot {
   flex: 0 0 auto; background: ${COVER_ACCENT}; color: #fff;
-  padding: 0.18in ${BLEED_IN + 0.48}in ${BLEED_IN + 0.25}in 0.48in;
+  padding: 0.18in ${BLEED_IN + 0.50}in ${BLEED_IN + 0.25}in 0.48in;
   display: flex; justify-content: space-between; align-items: center; gap: 14px;
 }
 .a-foot-l b { display: block; font-size: 10.2pt; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: #FFFFFF; white-space: nowrap; }
@@ -4126,14 +4138,16 @@ html, body { margin: 0; padding: 0; background: #fff; font-family: 'Inter', Aria
 .bk-era b { display: block; font-size: 9pt; font-weight: 800; letter-spacing: 0.05em; margin-bottom: 1.5px; }
 .bk-era span { display: block; font-size: 7.3pt; opacity: 0.95; letter-spacing: 0.02em; }
 .bk-peek-lbl { font-size: 7.5pt; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; color: #475569; margin-bottom: 6px; }
-.bk-peeks { display: grid; grid-template-columns: repeat(3, 1fr); gap: 11px; }
-.bk-peek { text-align: center; }
-.bk-peek img { width: auto; max-width: 100%; height: auto; max-height: 2.38in; border: 1px solid #94A3B8; box-shadow: 0 3px 10px rgba(15,23,42,0.14); display: block; margin: 0 auto 4px; background: #fff; }
-.bk-peek span { font-size: 7.6pt; font-weight: 800; color: #112038; }
-.bk-bens { display: flex; flex-direction: column; gap: 6px; margin-bottom: 9px; }
-.bk-ben { border-top: 2px solid var(--c); padding: 7px 0 3px; font-size: 8.4pt; line-height: 1.38; color: #1E293B; }
+.bk-peeks { display: grid; grid-template-columns: repeat(3, 1fr); gap: 11px; align-items: end; }
+.bk-peek { text-align: center; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 4px; }
+.bk-peek img { width: auto; max-width: 100%; height: auto; max-height: 2.24in; object-fit: contain; border: 1px solid #94A3B8; box-shadow: 0 3px 10px rgba(15,23,42,0.14); display: block; margin: 0 auto; background: #fff; }
+.bk-peek span { font-size: 7.5pt; font-weight: 800; color: #112038; }
+.bk-bens { display: flex; flex-direction: column; gap: 5.5px; margin-bottom: 8px; }
+.bk-ben { border-top: 2px solid var(--c); padding: 6.5px 0 2.5px; font-size: 8.3pt; line-height: 1.36; color: #1E293B; }
 .bk-ben b { color: #112038; }
-.bk-series { background: #FFFFFF; border-top: 1px solid #CBD5E1; border-bottom: 1px solid #CBD5E1; border-left: 3px solid ${COVER_ACCENT}; padding: 6px 10px; font-size: 7.6pt; color: #1E293B; }
+.bk-value { background: #FFFBEB; border-top: 1px solid #FDE68A; border-bottom: 1px solid #FDE68A; border-left: 3px solid #C9932F; padding: 5.5px 10px; font-size: 7.45pt; color: #1E293B; margin-bottom: 5px; }
+.bk-value b { color: #92400E; }
+.bk-series { background: #FFFFFF; border-top: 1px solid #CBD5E1; border-bottom: 1px solid #CBD5E1; border-left: 3px solid ${COVER_ACCENT}; padding: 5.5px 10px; font-size: 7.5pt; color: #1E293B; }
 .bk-zone4 { display: grid; grid-template-columns: 1fr 2.21in; gap: 14px; align-items: end; }
 .bk-left4 { display: flex; flex-direction: column; gap: 8px; }
 .bk-qr-card { display: grid; grid-template-columns: 60px 1fr; gap: 9px; align-items: center; background: #fff; border-top: 2px solid #112038; border-bottom: 1px solid #CBD5E1; padding: 7px 8px; }
@@ -4160,7 +4174,7 @@ html, body { margin: 0; padding: 0; background: #fff; font-family: 'Inter', Aria
       </div>
 
       <div>
-        <div class="bk-peek-lbl">Look Inside &mdash; Full-Colour Notes, Giant Maps &amp; Active Recall</div>
+        <div class="bk-peek-lbl">Look Inside &mdash; Full-Colour Notes, Giant Maps &amp; Grade 8&ndash;9 Models</div>
         <div class="bk-peeks">
           <div class="bk-peek"><img src="${lookInsideUris.v1}" alt="${esc(LOOK_INSIDE_LABELS[0])}"><span>${esc(LOOK_INSIDE_LABELS[0])}</span></div>
           <div class="bk-peek"><img src="${lookInsideUris.map}" alt="${esc(LOOK_INSIDE_LABELS[1])}"><span>${esc(LOOK_INSIDE_LABELS[1])}</span></div>
@@ -4173,9 +4187,10 @@ html, body { margin: 0; padding: 0; background: #fff; font-family: 'Inter', Aria
           ${(CFG.backCoverBenefits || [
             `<b>1. Visual Revision Guide + 7 Full-Page Maps:</b> 15 clear full-colour topic pages (plus 1915–39 background context), genuine archive photographs, key historical perspectives, 7 giant maps placed right beside their notes, 14 key treaties &amp; 16 portraits.`,
             `<b>2. 15 Facing Write-In Recall Spreads:</b> Every left-hand 1-minute recall summary sits opposite a spacious 8.5&nbsp;mm write-in sheet. Cover the left page, write or say key facts aloud using the free audio QR codes, then check and fix gaps immediately.`,
-            `<b>3. 80 Quiz Questions, Answers &amp; Fillable Timeline:</b> Rapid non-MCQ retrieval questions with a compact 2-page Answer Key, 9 exam-style prompts for your exercise book, a 4-page fillable visual timeline, and a 55-minute exam clock.`,
+            `<b>3. 80 Quiz Questions, Answers &amp; Fillable Timeline:</b> Rapid short-answer retrieval questions with a compact 2-page Answer Key, a full Mock Exam Paper with colour-annotated Grade 8–9 models, and a 4-page fillable visual timeline.`,
           ]).map((b, i) => `<div class="bk-ben" style="--c:${P.kt[i + 1].main};">${b}</div>`).join('')}
         </div>
+        <div class="bk-value"><b>All-in-One Value:</b> Replaces a separate revision guide, write-in workbook, mock paper &amp; audio app &middot; Genuine museum archives (zero AI artwork).</div>
         <div class="bk-series"><b>Also in the HistoryStep series:</b> ${esc(CFG.backCoverSeriesText || 'Full-Colour GCSE Visual Revision & Active Recall Guides across Edexcel Papers 1, 2 & 3')}.</div>
       </div>
 
@@ -4206,9 +4221,8 @@ html, body { margin: 0; padding: 0; background: #fff; font-family: 'Inter', Aria
           <div class="a-years-row"><div class="a-years">${formatCircaHtml(CFG.coverYears)}</div><i></i></div>
           ${ARGS.author && ARGS.authorOnFront ? `<div class="a-author">Written by <b>${esc(ARGS.author)}</b></div>` : ''}
         </div>
-        ${audioSealHtml('#112038', '#F2C15A', '43mm')}
+        ${audioSealHtml('#112038', '#F2C15A', '45mm')}
       </div>
-      <div class="a-steps">${stepsHtml}</div>
     </div>
     <div class="a-frame"><img src="${coverUri}" alt="${esc(CFG.frontCoverCaption)}"></div>
     <div class="a-cap">${esc(CFG.frontCoverCaption)}</div>
@@ -4217,7 +4231,7 @@ html, body { margin: 0; padding: 0; background: #fff; font-family: 'Inter', Aria
         <b>${esc(CFG.coverFootBold)}</b>
         <span>${esc(CFG.coverFootSub)}</span>
       </div>
-      <div class="a-url">HISTORYSTEP.CO.UK</div>
+      <div class="a-url">${TOTAL_PAGES} COLOUR PAGES</div>
     </div>
   </div>
 </div>
@@ -4336,6 +4350,143 @@ async function main() {
     const sheetPath = path.join(ARGS.outDir, sheetFile);
     fs.writeFileSync(sheetPath, buildUploadSheetMd(dims, intFile, covFile, assetCount), 'utf8');
     console.log(`✅ UPLOAD SHEET ONLY (0 PDFs modified): ${sheetPath}`);
+    return;
+  }
+
+  if (ARGS.coverAndSheetOnly) {
+    if (!ARGS.previewDir) throw new Error('--cover-and-sheet-only requires --preview-dir=<dir> containing pXX.png previews.');
+    const readLookUri = async (pgNo, rotateMap = false) => {
+      const fp = path.join(ARGS.previewDir, `p${String(pgNo).padStart(2, '0')}.png`);
+      if (!fs.existsSync(fp)) throw new Error(`Missing look-inside preview PNG: ${fp}`);
+      let pipe = sharp(fp);
+      if (rotateMap) {
+        const m = await pipe.metadata();
+        const left = Math.round(m.width * 0.122);
+        const top = Math.round(m.height * 0.052);
+        const width = Math.min(Math.round(m.width * 0.760), m.width - left);
+        const height = Math.min(Math.round(m.height * 0.879), m.height - top);
+        const cropped = await pipe.extract({ left, top, width, height }).png().toBuffer();
+        pipe = sharp(cropped).rotate(90);
+      }
+      const jpg = await pipe.resize({ width: 720, fit: 'inside', withoutEnlargement: true }).jpeg({ quality: 90 }).toBuffer();
+      return `data:image/jpeg;base64,${jpg.toString('base64')}`;
+    };
+    const lookInsideUris = {
+      v1: await readLookUri(LOOK_INSIDE_PGS.v1, false),
+      map: await readLookUri(LOOK_INSIDE_PGS.map, Boolean(CFG.lookInsideRotateMap)),
+      blurt: await readLookUri(LOOK_INSIDE_PGS.blurt, false),
+    };
+    const coverUri = await prepareCoverPlateUri(CFG.coverImage, {
+      cropBox: CFG.coverCropBox || null,
+      photoPos: CFG.coverPhotoPos || 'centre',
+      brighten: Boolean(CFG.coverBrighten),
+    });
+    const wrapQr = await makeQrSvg(`https://historystep.co.uk/?unit=${CFG.unitId}`, P.navy, 'wrap-hub', false);
+    const wrap = buildWrapCoverHtml({ coverUri, hubQrSvg: wrapQr, lookInsideUris });
+    const dims = wrap.dimensions;
+
+    const browser = await puppeteer.launch({
+      headless: 'new',
+      executablePath: fs.existsSync('C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe')
+        ? 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe'
+        : undefined,
+      args: ['--no-sandbox', '--disable-setuid-sandbox'],
+    });
+    try {
+      const cPage = await browser.newPage();
+      await cPage.setViewport({ width: Math.round(dims.coverWIn * 96), height: Math.round(dims.coverHIn * 96), deviceScaleFactor: 2 });
+      await cPage.setContent(wrap.html, { waitUntil: 'load' });
+      await cPage.evaluate(() => document.fonts.ready);
+
+      const covAudit = await cPage.evaluate((bleedMm) => {
+        const wrapRect = document.querySelector('.wrap').getBoundingClientRect();
+        const bc = document.querySelector('.kdp-barcode-reserve');
+        const disclaim = document.querySelector('.bk-disclaim');
+        const frFoot = document.querySelector('.a-foot-l');
+        const hero = document.querySelector('.a-hero');
+        const spine = document.querySelector('.spine-panel');
+        const spineEl = spine.querySelector('.spine-txt');
+        const spineRect = spine.getBoundingClientRect();
+        const spineTxtRect = spineEl ? spineEl.getBoundingClientRect() : null;
+        const spineMarginLMm = spineTxtRect ? Number((((spineTxtRect.left - spineRect.left) * 25.4) / 96).toFixed(2)) : null;
+        const spineMarginRMm = spineTxtRect ? Number((((spineRect.right - spineTxtRect.right) * 25.4) / 96).toFixed(2)) : null;
+        const spineFontPt = spineEl ? Number(((parseFloat(getComputedStyle(spineEl).fontSize) * 72) / 96).toFixed(2)) : 0;
+        const frImg = document.querySelector('.a-frame img');
+        const imgRect = frImg.getBoundingClientRect();
+        const natDiff = Math.abs(frImg.naturalWidth / frImg.naturalHeight - imgRect.width / imgRect.height);
+        const covTxt = document.body.innerText || '';
+        const frontTxt = document.querySelector('.front-panel')?.innerText || '';
+        return {
+          ovX: Math.max(0, document.documentElement.scrollWidth - window.innerWidth),
+          ovY: Math.max(0, document.documentElement.scrollHeight - window.innerHeight),
+          bcBg: getComputedStyle(bc).backgroundColor,
+          bcTxt: (bc.innerText || '').trim(),
+          spineTxt: (spine.innerText || '').trim(),
+          spineMarginLMm,
+          spineMarginRMm,
+          spineFontPt,
+          bcBotMm: Number((((wrapRect.bottom - bc.getBoundingClientRect().bottom) * 25.4) / 96 - bleedMm).toFixed(2)),
+          disBotMm: Number((((wrapRect.bottom - disclaim.getBoundingClientRect().bottom) * 25.4) / 96 - bleedMm).toFixed(2)),
+          frBotMm: Number((((wrapRect.bottom - frFoot.getBoundingClientRect().bottom) * 25.4) / 96 - bleedMm).toFixed(2)),
+          upperToPhotoGapPx: Math.round(imgRect.top - hero.getBoundingClientRect().bottom),
+          frImgDiff: Number(natDiff.toFixed(4)),
+          strayBlurt: /\bblurt/i.test(covTxt),
+          hasKT: /\bKT\s*\d/i.test(covTxt),
+          hasCompleteCourse: /complete\s+course/i.test(covTxt),
+          hasBirthSuez: /birth of israel|suez/i.test(covTxt),
+          hasFrontBalancedImpartial: /balanced|impartial/i.test(frontTxt),
+        };
+      }, dims.bleedIn * 25.4);
+
+      const spineOk = CFG.spineText
+        ? (covAudit.spineTxt !== '' && covAudit.spineFontPt >= 7.5 && covAudit.spineMarginLMm >= 1.6 && covAudit.spineMarginRMm >= 1.6)
+        : (covAudit.spineTxt === '');
+      const covPass =
+        covAudit.ovX <= 1 && covAudit.ovY <= 1 &&
+        covAudit.bcBg === 'rgb(255, 255, 255)' && covAudit.bcTxt === '' &&
+        spineOk &&
+        covAudit.bcBotMm >= 6.35 && covAudit.disBotMm >= 6.35 && covAudit.frBotMm >= 6.35 &&
+        covAudit.upperToPhotoGapPx >= 0 && covAudit.frImgDiff <= 0.04 &&
+        !covAudit.strayBlurt && !covAudit.hasKT && !covAudit.hasCompleteCourse &&
+        !covAudit.hasBirthSuez && !covAudit.hasFrontBalancedImpartial;
+
+      console.log(`  8. Wrap Cover Gate:         ${covPass ? 'PASS' : 'FAIL'}`, JSON.stringify(covAudit));
+      await cPage.screenshot({ path: path.join(ARGS.previewDir, 'kdp_wrap_cover.png') });
+      if (!covPass) {
+        process.exitCode = 1;
+        throw new Error(`Wrap cover gate failed: ${JSON.stringify(covAudit)}`);
+      }
+      fs.mkdirSync(ARGS.outDir, { recursive: true });
+      const covFile = `${CFG.fileBase}-Wrap-Cover-${TOTAL_PAGES}p-${VERSION_LABEL}-8.5x11.pdf`;
+      const covPath = path.join(ARGS.outDir, covFile);
+      const covBuf = await cPage.pdf({
+        width: `${dims.coverWIn}in`,
+        height: `${dims.coverHIn}in`,
+        printBackground: true,
+        preferCSSPageSize: true,
+        timeout: 120000,
+        margin: { top: '0in', right: '0in', bottom: '0in', left: '0in' },
+      });
+      fs.writeFileSync(covPath, covBuf);
+      const covParsed = await pdfParse(Buffer.from(covBuf));
+      if (covParsed.numpages !== 1) throw new Error(`Cover pdf-parse mismatch: ${covParsed.numpages}`);
+      console.log(`✅ WRAP COVER ONLY (0 interior PDF changes): ${covPath} | ${(covBuf.length / (1024 * 1024)).toFixed(2)} MB | ${dims.coverWIn}×${dims.coverHIn} in (spine ${dims.spineMm} mm)`);
+      await cPage.close();
+
+      const intFile = `${CFG.fileBase}-Interior-${TOTAL_PAGES}p-${VERSION_LABEL}-8.5x11.pdf`;
+      const auditPath = path.join(ARGS.outDir, 'COMMERCIAL_RIGHTS_AUDIT.json');
+      let assetCount = 0;
+      if (fs.existsSync(auditPath)) {
+        const auditJson = JSON.parse(fs.readFileSync(auditPath, 'utf8'));
+        assetCount = Array.isArray(auditJson.images) ? auditJson.images.length : 0;
+      }
+      const sheetFile = CFG.uploadSheetFile || (CFG.unitId === 'cme_new' ? 'KDP_UPLOAD_SHEET_CME_COLOUR_80P_V7.md' : `KDP_UPLOAD_SHEET_${CFG.unitId.toUpperCase()}_COLOUR_${TOTAL_PAGES}P_${VERSION_LABEL.toUpperCase()}.md`);
+      const sheetPath = path.join(ARGS.outDir, sheetFile);
+      fs.writeFileSync(sheetPath, buildUploadSheetMd(dims, intFile, covFile, assetCount), 'utf8');
+      console.log(`✅ UPLOAD SHEET: ${sheetPath}`);
+    } finally {
+      await browser.close();
+    }
     return;
   }
 
@@ -4994,16 +5145,26 @@ async function main() {
     }
 
     // Capture 3 sharp "Look Inside" miniatures
-    const snapLookInside = async (pgNo) => {
+    const snapLookInside = async (pgNo, rotateMap = false) => {
       const el = await page.$(`.page[data-page="${pgNo}"]`);
       const png = await el.screenshot({ type: 'png' });
-      const jpg = await sharp(png).resize({ width: 640 }).jpeg({ quality: 90 }).toBuffer();
+      let pipe = sharp(png);
+      if (rotateMap) {
+        const m = await pipe.metadata();
+        const left = Math.round(m.width * 0.122);
+        const top = Math.round(m.height * 0.052);
+        const width = Math.min(Math.round(m.width * 0.760), m.width - left);
+        const height = Math.min(Math.round(m.height * 0.879), m.height - top);
+        const cropped = await pipe.extract({ left, top, width, height }).png().toBuffer();
+        pipe = sharp(cropped).rotate(90);
+      }
+      const jpg = await pipe.resize({ width: 720, fit: 'inside', withoutEnlargement: true }).jpeg({ quality: 90 }).toBuffer();
       return `data:image/jpeg;base64,${jpg.toString('base64')}`;
     };
     const lookInsideUris = {
-      v1: await snapLookInside(LOOK_INSIDE_PGS.v1),
-      map: await snapLookInside(LOOK_INSIDE_PGS.map),
-      blurt: await snapLookInside(LOOK_INSIDE_PGS.blurt),
+      v1: await snapLookInside(LOOK_INSIDE_PGS.v1, false),
+      map: await snapLookInside(LOOK_INSIDE_PGS.map, Boolean(CFG.lookInsideRotateMap)),
+      blurt: await snapLookInside(LOOK_INSIDE_PGS.blurt, false),
     };
 
     // Emit Interior PDF (8.5×11 in No-Bleed, or 8.625×11.25 in KDP Bleed)
@@ -5024,7 +5185,12 @@ async function main() {
     console.log(`\n✅ INTERIOR PDF: ${intPath} | ${(intBuf.length / (1024 * 1024)).toFixed(2)} MB | pdf-parse pages: ${intParsed.numpages}`);
 
     // Build & Audit Full-Bleed Wraparound Cover PDF
-    const { uri: coverUri } = await loadImageUri(CFG.coverImage, { maxWidth: 2600, maxHeight: 1800, quality: 92, pageNo: 1, role: 'Wrap Front Plate', cropBox: CFG.coverCropBox || null });
+    registerAsset(CFG.coverImage, 1, 'Wrap Front Plate', { cropped: true });
+    const coverUri = await prepareCoverPlateUri(CFG.coverImage, {
+      cropBox: CFG.coverCropBox || null,
+      photoPos: CFG.coverPhotoPos || 'centre',
+      brighten: Boolean(CFG.coverBrighten),
+    });
     const wrapQr = await makeQrSvg(`https://historystep.co.uk/?unit=${CFG.unitId}`, P.navy, 'wrap-hub', false);
     const wrap = buildWrapCoverHtml({ coverUri, hubQrSvg: wrapQr, lookInsideUris });
     const dims = wrap.dimensions;
