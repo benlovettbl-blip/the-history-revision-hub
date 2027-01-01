@@ -1,0 +1,27 @@
+# KS2 Print Vision Proofread — Crime & Punishment Pupil Workbook
+
+- **Slug:** `ks2_crime_and_punishment_pupil_workbook`
+- **Stage:** KS2 (Upper, Y4–6)
+- **Kind:** `ks2_workbook`
+- **Pages Audited:** 16 pp.
+- **Totals:** **3 HIGH** · **5 MED** · **3 LOW** (11 total)
+- **Tokens:** In `17,617` · Out `1,708` · Thoughts `9,741`
+
+## Summary
+Overall layout and KS2 scaffolding are strong, but all three lessons in this slice suffer from major Source A image-to-question mismatches in Task 1, alongside one chronology error, one minor factual slip, and one diagram text overflow. Overall clean, age-appropriate KS2 workbook slice with a few minor-to-moderate defects: one US spelling, one diagram text overflow, one source-lettering mismatch, one minor instruction mismatch, and one imprecise historical date label.
+
+## Findings (11)
+
+| Sev | Page | Category | Finding | Suggested Fix |
+| :--- | :--- | :--- | :--- | :--- |
+| **HIGH** | 3 | `image_crop_or_mismatch` | Task 1 Source A displays and captions a 'Roman Bronze Steelyard Balance Beam for Market Trade', but Question 1 and the Sentence Starter direct pupils to 'Inspect Source A' and 'Looking closely at Source A, robbed bathers at Aquae Sulis scratched curses onto folded lead sheets because...', which does not match the image. | Replace Source A with a photograph of a Roman lead curse tablet from Aquae Sulis (Bath), or rewrite Task 1 to focus on Roman market weights and trade fairness. |
+| **HIGH** | 5 | `image_crop_or_mismatch` | Task 1 Source A displays a 'Medieval Bestiary Illumination of a Hunter Sounding a Horn (c. 1270)' (200 years after the Anglo-Saxon period and unrelated to written fines), yet Question 1, the Sentence Starter, and the Word Bank ('Textus Roffensis') treat Source A as an Old English law book showing wergild shilling fines. | Replace Source A with an image of the Textus Roffensis (or another Anglo-Saxon law manuscript) so pupils can inspect a real Old English law code. |
+| **HIGH** | 7 | `image_crop_or_mismatch` | Task 1 Source A displays and captions the 'Original 1215 Sheepskin Exemplar of Magna Carta (British Library)', but Question 1 and the Sentence Starter instruct pupils: 'Inspect Source A. What happened when a medieval fugitive grasped Durham Cathedral’s Sanctuary Knocker?' and 'Looking closely at Source A, when a medieval fugitive struck the bronze Sanctuary Knocker...'. | Replace Source A with a photograph of Durham Cathedral's bronze Sanctuary Knocker, or rewrite Task 1 to examine Magna Carta. |
+| **MED** | 5 | `historical_fact_error` | Task 2 dates 'Anglo-Saxon farming villages form local Hundred Courts and ten-person tithings' to '(c. AD 550)', which is anachronistic by roughly 400 years—hundreds and tithings developed in the 10th century (c. AD 900s), after King Aethelberht (c. AD 600) and King Alfred (c. AD 890). | Update the event date to c. AD 950 (e.g. under King Edgar / 10th-century Anglo-Saxon kings) or replace the c. AD 550 entry with an authentic early Anglo-Saxon settlement/custom event. |
+| **MED** | 8 | `layout_overflow` | In the Task 3 Diagram Clue ('1066: STAYED SAME vs CHANGED'), the text 'Henry II later added Royal Judges & 12-man Juries' overflows and touches/crosses the left and right edges of its light-blue rounded pill box. | Reduce the font size slightly, wrap the text onto two centred lines, or widen the inner pill box so there is clear horizontal padding. |
+| **MED** | 9 | `house_style_or_typo` | Task 1, Question 1 uses the US spelling 'toward': "How does this 1567 woodcut show Tudor attitudes toward 'sturdy beggars'?" | Change "toward" to the UK spelling "towards". |
+| **MED** | 14 | `layout_overflow` | In the Task 3 diagram ('PENTONVILLE 1842 vs MODERN'), the bottom line inside the 'MODERN UK' box ("DNA proof clears/catches") lacks a bullet and overflows/clips against the right-hand green border. | Shorten the label (e.g., "• DNA clears or catches") or reduce the font size/widen the box slightly so the text fits cleanly inside the border. |
+| **MED** | 16 | `historical_fact_error` | The certificate subtitle lists "1215 Juries", conflating the 1215 Magna Carta with Henry II's twelve-person jury reforms (introduced in 1166, as correctly distinguished in the body text below). | Change "1215 Juries" to "1215 Magna Carta" or "Henry II's Juries". |
+| **LOW** | 4 | `historical_fact_error` | The Task 3 Diagram Clue refers to the Twelve Tables as 'Public stone rules' and Task 4 refers to 'Carving public Twelve Tables', whereas the Roman Twelve Tables were inscribed on bronze tablets rather than stone. | Update 'Public stone rules' to 'Public bronze rules' (or 'Public bronze tablets') and adjust 'Carving' to 'Engraving' or 'Displaying'. |
+| **LOW** | 11 | `house_style_or_typo` | Task 1 labels its sole source "Source C" (in the caption, question 1, and sentence starter), whereas Lessons 4 and 6 label their Task 1 source "Source A" and no Sources A or B appear in Lesson 5. | Relabel "Source C" to "Source A" in the caption, Question 1, and Sentence Starter for consistency. |
+| **LOW** | 15 | `house_style_or_typo` | Finale A instructs pupils to "Match Each Clue Pair to Its Theme", but items 2 ("Ten-Man Tithings, Hue & Cry & Wergild") and 4 ("1829 Peelers, 1901 Fingerprints & 1984 DNA") list three clues rather than a pair. | Change the heading to "Match Each Clue Set to Its Theme" (or "Match Each Group of Clues to Its Theme"). |

@@ -1,0 +1,28 @@
+# KS1 Print Vision Proofread — Nurses Who Changed History — Class Storybook
+
+- **Slug:** `ks1_nurses_who_changed_history_storybook`
+- **Stage:** KS1 (Ages 5–7)
+- **Kind:** `ks1_storybook`
+- **Pages Audited:** 16 pp.
+- **Totals:** **1 HIGH** · **10 MED** · **1 LOW** (12 total)
+- **Tokens:** In `13,975` · Out `1,655` · Thoughts `10,930`
+
+## Summary
+Clean KS1 layout and age-appropriate text with no anonymity or safeguarding leaks, but several pages suffer from mismatched modern/stock imagery, a repeated obscured barracks photo, a minor timeline inaccuracy, and a visible photo watermark. Generally clean and age-appropriate KS1 storybook slice with one high-severity Picture Word Bank image mismatch, a US spelling error, a chronological caption-photo mismatch, and a large blank void on the back cover.
+
+## Findings (12)
+
+| Sev | Page | Category | Finding | Suggested Fix |
+| :--- | :--- | :--- | :--- | :--- |
+| **HIGH** | 15 | `image_crop_or_mismatch` | Picture Word Bank entry for 'clean' ('Free from dirt, dust, and mess so people stay healthy.') uses Florence Nightingale's 1858 mortality rose diagram, which does not literally depict 'clean' for ages 5–7. | Replace the statistical chart with a clear colour photograph literally showing cleanliness (e.g. soap, clean water, or a bright, tidy hospital ward). |
+| **MED** | 1 | `caption_photo_conflict` | The caption inside the cover image frame reads 'Two brave healers who helped sick soldiers in different ways in the 1850s.' beneath Jerry Barrett's Scutari painting, which depicts only Florence Nightingale and does not show Mary Seacole. | Move the subtitle outside the image card or pair the Scutari painting with a portrait of Mary Seacole so the cover visual matches the 'Two brave healers' caption. |
+| **MED** | 2 | `historical_fact_error` | The '1840s — Learning to Care' timeline card states 'Mary learns herbal care; Florence trains to be a nurse.' Mary Seacole (born 1805) learned herbal care in her youth in the 1810s–1820s, and Florence Nightingale formally trained at Kaiserswerth in 1850–1851. | Broaden the date label (e.g. '1820s–1851' or 'Growing Up') or adjust the text to 'Mary practises herbal care; Florence studies to become a nurse.' |
+| **MED** | 3 | `image_crop_or_mismatch` | The photo captioned 'This giant stone barracks at Scutari became a crowded hospital in 1854.' is dominated in the foreground by a large modern monument of three silhouetted soldiers holding rifles, obscuring the Selimiye Barracks behind it. | Replace with an unobstructed archival engraving or clear photograph of the Selimiye Barracks hospital building. |
+| **MED** | 6 | `image_crop_or_mismatch` | The top image duplicates the exact same armed-soldiers monument photo from Page 3 to illustrate 'Florence and her nurses arrived at this huge barracks in November 1854.' Additionally, the 'Talk Together' thumbnail at the bottom shows an uncropped book/newspaper scan with a black border and clipped unreadable text above Florence Nightingale's head. | Replace the top photo with a distinct, unobstructed view of Scutari Barracks or a period ship/harbour illustration, and tightly crop the 'Talk Together' thumbnail to remove the outer print border and header text. |
+| **MED** | 7 | `image_crop_or_mismatch` | The top image captioned 'Soap, fresh air, and clean sheets helped sick soldiers recover.' is a modern spa-style stock photo of a bar of soap next to a decorative seashell on wet pebbles, clashing with the 1854 hospital setting and the Page 1 'Verified Museum Archives' claim. | Replace with an authentic museum-archive image of Victorian hospital supplies, clean ward beds, or a historic Scutari ward illustration. |
+| **MED** | 8 | `image_crop_or_mismatch` | The bottom photo of St Thomas' Hospital shows a modern 1970s concrete building across a busy road (mismatched to the 1860 founding text) and contains a faint watermark/credit line along the bottom-right tarmac edge. | Replace with a clean, watermark-free archival photograph or engraving of the Victorian St Thomas' Hospital / Nightingale Training School. |
+| **MED** | 12 | `house_style_or_typo` | US spelling 'toward' appears in the second image caption: 'Florence and Mary worked in different places toward one kind goal.' | Change 'toward' to UK English 'towards'. |
+| **MED** | 14 | `caption_photo_conflict` | Top card pairs a 1948 black-and-white archival photograph (Aneurin Bevan and a 1940s matron) with the present-day caption 'Clean wards and trained nurses keep patients safe today.' | Replace with a warm colour photograph of a modern NHS ward/nurse, or update the caption to identify it as an early NHS hospital ward. |
+| **MED** | 15 | `image_crop_or_mismatch` | Picture Word Bank entry for 'healer' ('Someone who cares for sick or hurt people.') depicts an empty stone mortar and pestle on sand rather than a person caring for someone. | Replace with a clear image of a nurse or healer caring for a patient so the picture literally matches 'Someone who cares for sick or hurt people.' |
+| **MED** | 16 | `layout_overflow` | Back Cover has an unintended ~40% empty void below the 'Gentle Hospital Note' box down to the footer. | Rebalance the Back Cover layout by adding a small heritage image/colophon or increasing vertical spacing and card padding to eliminate the >30% empty void. |
+| **LOW** | 8 | `house_style_or_typo` | The 'Talk Together' prompt uses an awkward double colon: 'Talk Together: Tell your partner: What did Florence’s rose chart prove?' (unlike Pages 4 and 6). | Change to 'Talk Together: Tell your partner what Florence’s rose chart proved.' |
