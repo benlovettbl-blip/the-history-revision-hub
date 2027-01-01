@@ -8487,8 +8487,8 @@ export default {
             2
           ],
           "tier": "schema",
-          "question": "How did the three secret 1942 Polish killing centres differ from Nazi prison camps?",
-          "q": "How did the three secret 1942 Polish killing centres differ from Nazi prison camps?",
+          "question": "How did the three secret 1942 Nazi killing centres in occupied Poland differ from Nazi prison camps?",
+          "q": "How did the three secret 1942 Nazi killing centres in occupied Poland differ from Nazi prison camps?",
           "options": [
             "They held zero slave-labour selection and existed solely for immediate murder by gas",
             "They trained deported families for factory work before sending survivors west",
@@ -10085,27 +10085,27 @@ export default {
           "tariff": "Primary Source Enquiry • Content, Context & Provenance (2 Paragraphs • 12 mins)",
           "title": "Primary Source Enquiry • Content, Context & Provenance (2 Paragraphs • 12 mins)",
           "badge": "FORENSIC SOURCE EVALUATION",
-          "question": "Study Sources C and D. How useful are Sources C and D for an enquiry into the responses of ordinary people and authorities to Nazi persecution and deportations? Explain your answer using Sources C and D and your knowledge of the historical context.",
+          "question": "Study Sources C and E. How useful are Sources C and E for an enquiry into the responses of ordinary people and authorities to Nazi persecution and deportations? Explain your answer using Sources C and E and your knowledge of the historical context.",
           "hints": [
-            "Source C (Danish Rescuer Eyewitness): Analyse what the testimony reveals about the October 1943 civilian boatlift across the Øresund to neutral Sweden, saving 7,200 Jews.",
-            "Source D (Paris Police Circular No. 173-42): Analyse what the administrative circular proves about French police carrying out the Vél' d'Hiv roundup of 13,000 Jews without German SS involvement.",
-            "Comparative Synthesis: Weigh how the sources contrast active rescue with foreign bureaucratic collaboration across occupied Europe."
+            "Source C (Danish Pastoral Protest & Boatlift Context, Oct 1943): Analyse what Bishop Hans Fuglsang-Damgaard’s public church protest reveals about moral solidarity alongside citizens ferrying 7,220 of 7,800 Danish Jews to neutral Sweden.",
+            "Source E (Paris Police Order, July 1942): Analyse what the official order proves about 9,000 Parisian municipal police officers carrying out the Vél’ d’Hiv roundup of 13,152 Jews without German SS troops on the streets.",
+            "Comparative Synthesis: Weigh how the sources contrast active civic and church rescue in Denmark with foreign bureaucratic collaboration in occupied France."
           ],
           "scaffolding": {
             "structure_strip": [
               {
-                "col": "Paragraph 1: Source C (Danish Rescue Boatlift, Oct 1943)",
-                "prompt": "Explain what the Danish fisherman’s eyewitness testimony reveals about citizens ferrying 7,200 Jewish neighbours across the Øresund to neutral Sweden."
+                "col": "Paragraph 1: Source C (Danish Church Protest & Rescue, Oct 1943)",
+                "prompt": "Explain what Bishop Hans Fuglsang-Damgaard’s pastoral protest reveals about Danish moral solidarity as citizens ferried 7,220 Jewish neighbours across the Øresund to neutral Sweden."
               },
               {
-                "col": "Paragraph 2: Source D (Paris Police Circular, July 1942) & Contrast",
-                "prompt": "Explain what the official French police order proves about 4,500 French officers rounding up 13,152 Jews at Vél’ d’Hiv without SS troops, showing the stark contrast between rescue and collaboration."
+                "col": "Paragraph 2: Source E (Paris Police Order, July 1942) & Contrast",
+                "prompt": "Explain what the official French police order proves about 9,000 French officers rounding up 13,152 Jews at Vél’ d’Hiv without SS troops, contrasting rescue and collaboration."
               }
             ],
             "sentence_starters": [
               "Source C is useful because it shows...",
               "This matches what we know about occupied Denmark, when...",
-              "Source D is also useful because...",
+              "Source E is also useful because...",
               "Taken together, both sources reveal..."
             ],
             "connective_bank": [
@@ -10129,25 +10129,25 @@ export default {
             ],
             "oracy_prompt": "Quiet partner check: contrast one example of rescue in Denmark with one example of complicity in Paris."
           },
-          "model_answer": "Source C is highly useful for showing active rescue by ordinary citizens: this firsthand account describes how Danish fishermen, doctors, and neighbours hid families after Gestapo plans leaked in October 1943 and ferried over 7,200 Jews across the Øresund to neutral Sweden, saving over 99% of Denmark’s Jewish community. Its personal perspective reveals ordinary courage, though it covers only one local rescue network.\n\nConversely, Source D, an official Paris Prefecture of Police order from July 1942, provides reliable administrative proof of state collaboration. It records French police carrying out Opération Vent Printanier to arrest 13,152 Jews—including 4,115 children—at the Vélodrome d’Hiver before deportation through Drancy, proving how Nazi genocide depended on European authorities as well as German squads.",
+          "model_answer": "Source C is highly useful for showing active civic and church rescue: Bishop Hans Fuglsang-Damgaard’s 3 October 1943 pastoral protest openly condemned persecution as Danish fishermen, doctors, and neighbours ferried 7,220 of 7,800 Jews across the Øresund to neutral Sweden. Written publicly under occupation, it captures remarkable solidarity, though it shows Denmark’s unusual local conditions rather than all of Europe. Conversely, Source E, an official Paris Prefecture of Police order from July 1942, provides reliable administrative proof of state collaboration. It records 9,000 Parisian municipal police officers carrying out Opération Vent Printanier to arrest 13,152 Jews—including 4,115 children—at the Vélodrome d’Hiver before deportation through Drancy, proving how Nazi genocide depended on European authorities as well as German squads.",
           "topic": "Primary Source Enquiry • Content, Context & Provenance (2 Paragraphs • 12 mins)",
           "model_tiers": {
             "tier_building": {
               "title": "Building",
               "level": "Partial Understanding",
-              "text": "Source C is useful because it shows ordinary Danish people using fishing boats to save over 7,200 Jews by taking them to Sweden in October 1943. Source D is also useful because French police arrested over 13,000 Jewish people in Paris for the Nazis.",
+              "text": "Source C is useful because Danish church leaders stood up for Jews while ordinary neighbours used fishing boats to take over 7,200 people to Sweden in October 1943. Source E is also useful because 9,000 French police arrested 13,152 Jewish people in Paris for the Nazis.",
               "verdict": "Identifies key facts from both sources, but needs exact provenance comments explaining why a witness account and an official police record are valuable."
             },
             "tier_developing": {
               "title": "Developing",
               "level": "Clear Understanding",
-              "text": "Source C is useful because a Danish eyewitness shows how ordinary neighbours and fishermen risked their lives in October 1943 to ferry over 7,200 Jews across to neutral Sweden, saving nearly the whole community. In contrast, Source D is an official Paris police record from July 1942 showing French authorities arrested 13,152 Jewish men, women, and children during the Vél’ d’Hiv roundup, though each source shows only one country’s response.",
+              "text": "Source C is useful because Bishop Hans Fuglsang-Damgaard’s pastoral protest shows open moral courage in occupied Denmark, matched by citizens ferrying over 7,200 Jews to neutral Sweden in October 1943. In contrast, Source E is an official Paris police order from July 1942 showing 9,000 French officers arrested 13,152 Jewish men, women, and children during the Vél’ d’Hiv roundup, though each source captures only one country’s response.",
               "verdict": "Covers both rescue and collaboration with accurate numbers. Adding how Source C’s personal view contrasts with Source D’s official bureaucracy (Vichy France, Drancy) reaches Top Model."
             },
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "Source C is highly useful for showing active rescue by ordinary citizens: this firsthand account describes how Danish fishermen, doctors, and neighbours hid families after Gestapo plans leaked in October 1943 and ferried over 7,200 Jews across the Øresund to neutral Sweden, saving over 99% of Denmark’s Jewish community. Its personal perspective reveals ordinary courage, though it covers only one local rescue network. Conversely, Source D, an official Paris Prefecture of Police order from July 1942, provides reliable administrative proof of state collaboration. It records French police carrying out Opération Vent Printanier to arrest 13,152 Jews—including 4,115 children—at the Vélodrome d’Hiver before deportation through Drancy, proving how Nazi genocide depended on European authorities as well as German squads.",
+              "text": "Source C is highly useful for showing active civic and church rescue: Bishop Hans Fuglsang-Damgaard’s 3 October 1943 pastoral protest openly condemned persecution as Danish fishermen, doctors, and neighbours ferried 7,220 of 7,800 Jews across the Øresund to neutral Sweden. Written publicly under occupation, it captures remarkable solidarity, though it shows Denmark’s unusual local conditions rather than all of Europe. Conversely, Source E, an official Paris Prefecture of Police order from July 1942, provides reliable administrative proof of state collaboration. It records 9,000 Parisian municipal police officers carrying out Opération Vent Printanier to arrest 13,152 Jews—including 4,115 children—at the Vélodrome d’Hiver before deportation through Drancy, proving how Nazi genocide depended on European authorities as well as German squads.",
               "verdict": "Weighs content, provenance, and limits of both sources cleanly, contrasting Danish civic rescue (7,200 saved) with Vichy French police collaboration (13,152 arrested)."
             }
           },

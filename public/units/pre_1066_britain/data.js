@@ -503,7 +503,7 @@ window.UNIT_DATA = {
           "id": "pre1066_l1_task",
           "type": "extended_writing",
           "disciplinary_focus": "evidence",
-          "tariff": "Enquiry Writing • Evidential Enquiry (2 Paragraphs • KS3)",
+          "tariff": "Enquiry Writing • Evidential Enquiry (1 Analytical Paragraph • KS3)",
           "title": "Using Evidence • Iron Age & Roman Voices",
           "question": "What can buried Iron Age treasures, curse tablets, and Roman histories reveal about Britain before AD 410 — and what do they leave out?",
           "topic": "Iron Age Power & Roman Voices (c. 400 BC – AD 410)",
@@ -534,7 +534,21 @@ window.UNIT_DATA = {
             ],
             "model_answer": "Buried metal objects reveal rich skills and everyday voices that Roman writers skipped. The Battersea Shield shows Iron Age Britons crafted gleaming bronze and red glass for sacred river offerings rather than fighting wildly. Centuries later, thin lead tablets dropped into Bath’s spring preserved ordinary anger over stolen cloaks and coins. Meanwhile, the Hoxne Hoard of over 15,000 coins and spice pots proved Britain remained wealthy until panic struck near AD 408.\n\nRoman histories still matter, as long as we test their provenance. Caesar wrote to impress Rome, so he painted inland Britons as skin-clad outsiders who painted themselves blue. Tacitus later claimed Roman baths and togas helped soften British resistance into “enslavement.” Those books reveal Roman aims and fears, even where they exaggerate. Reading Roman ink beside buried finds gives a fuller, fairer picture of Britain before AD 410."
           },
-          "model_answer": "Buried metal objects reveal rich skills and everyday voices that Roman writers skipped. The Battersea Shield shows Iron Age Britons crafted gleaming bronze and red glass for sacred river offerings rather than fighting wildly. Centuries later, thin lead tablets dropped into Bath’s spring preserved ordinary anger over stolen cloaks and coins. Meanwhile, the Hoxne Hoard of over 15,000 coins and spice pots proved Britain remained wealthy until panic struck near AD 408.\n\nRoman histories still matter, as long as we test their provenance. Caesar wrote to impress Rome, so he painted inland Britons as skin-clad outsiders who painted themselves blue. Tacitus later claimed Roman baths and togas helped soften British resistance into “enslavement.” Those books reveal Roman aims and fears, even where they exaggerate. Reading Roman ink beside buried finds gives a fuller, fairer picture of Britain before AD 410."
+          "model_answer": "Buried objects reveal skilled lives and ordinary voices that Roman writers skipped. The Battersea Shield proves Iron Age Britons crafted fine bronze and red glass, Bath’s lead curse tablets preserve anger over stolen cloaks, and the Hoxne Hoard of 15,000 coins shows Britain stayed rich near AD 408. By contrast, Caesar wrote to impress Rome, exaggerating wildness, while Tacitus warned that baths softened Britons. Therefore, reading Roman books beside buried finds gives a fairer picture of Britain before AD 410.",
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "text": "Buried metal objects like the Battersea Shield show Iron Age Britons made skilled craftwork. Bath curse tablets share ordinary people’s complaints, while Roman writers like Caesar exaggerated British savagery to impress readers back in Rome."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "text": "Buried finds reveal everyday life that Roman books left out. The Battersea Shield shows Iron Age Britons crafted bronze and red glass, Bath’s lead tablets record stolen cloaks and coins, and the Hoxne Hoard reveals Roman wealth. However, Roman histories like Caesar’s exaggerated wildness to praise Rome’s conquest, so historians must compare both types of evidence."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "text": "Buried objects reveal skilled lives and ordinary voices that Roman writers skipped. The Battersea Shield proves Iron Age Britons crafted fine bronze and red glass, Bath’s lead curse tablets preserve anger over stolen cloaks, and the Hoxne Hoard of 15,000 coins shows Britain stayed rich near AD 408. By contrast, Caesar wrote to impress Rome, exaggerating wildness, while Tacitus warned that baths softened Britons. Therefore, reading Roman books beside buried finds gives a fairer picture of Britain before AD 410."
+            }
+          }
         }
       ],
       "workbook_recto": {
@@ -1529,7 +1543,21 @@ window.UNIT_DATA = {
             ],
             "model_answer": "Political life in Britain changed sharply after Roman troops departed around AD 410. Large Roman towns emptied, central taxes faded, and the island split into rival realms including the Anglo-Saxon Heptarchy, Welsh kingdoms such as Powys, and Pictland in the north. Borders mattered fiercely, shown by Offa’s 82-mile border bank and Wales’s Pillar of Eliseg.\n\nYet learning, art, and long-distance trade never vanished. Abbess Hild at Whitby and Bede at Jarrow kept Latin reading and history alive across monasteries. Buried treasure at Sutton Hoo held Byzantine silver from Constantinople, while King Offa later struck a gold dinar copying Caliph al-Mansur’s coin from Abbasid Baghdad.\n\nOverall, Britain transformed from one Roman province into competing kingdoms, yet rebuilding grew strongly by AD 796. Dismissing these centuries as the “Dark Ages” hides both real loss after Rome and impressive global links across four nations."
           },
-          "model_answer": "Political life in Britain changed sharply after Roman troops departed around AD 410. Large Roman towns emptied, central taxes faded, and the island split into rival realms including the Anglo-Saxon Heptarchy, Welsh kingdoms such as Powys, and Pictland in the north. Borders mattered fiercely, shown by Offa’s 82-mile border bank and Wales’s Pillar of Eliseg.\n\nYet learning, art, and long-distance trade never vanished. Abbess Hild at Whitby and Bede at Jarrow kept Latin reading and history alive across monasteries. Buried treasure at Sutton Hoo held Byzantine silver from Constantinople, while King Offa later struck a gold dinar copying Caliph al-Mansur’s coin from Abbasid Baghdad.\n\nOverall, Britain transformed from one Roman province into competing kingdoms, yet rebuilding grew strongly by AD 796. Dismissing these centuries as the “Dark Ages” hides both real loss after Rome and impressive global links across four nations."
+          "model_answer": "Political life in Britain changed sharply after Roman troops departed around AD 410. Large Roman towns emptied, central taxes faded, and the island split into rival realms including the Anglo-Saxon Heptarchy, Welsh kingdoms such as Powys, and Pictland in the north. Borders mattered fiercely, shown by Offa’s 82-mile border bank and Wales’s Pillar of Eliseg.\n\nYet learning, art, and long-distance trade never vanished. Abbess Hild at Whitby and Bede at Jarrow kept Latin reading and history alive across thriving monasteries. Buried treasure at Sutton Hoo held Byzantine silver from Constantinople and garnets from far away, while King Offa later struck a gold dinar copying Caliph al-Mansur’s coin from Abbasid Baghdad.\n\nOverall, Britain transformed from one united Roman province into competing kingdoms, yet rebuilding and trade grew strongly by AD 796. Dismissing these centuries as the “Dark Ages” hides both real disruption after Rome and impressive global links across all four nations.",
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "text": "Britain changed a lot after Roman soldiers left around AD 410 because big Roman towns emptied and the island split into rival Anglo-Saxon, Welsh, and Pictish kingdoms. Kings built borders like Offa’s Dyke to mark their lands. However, trade and learning did not vanish completely. Monks like Bede kept writing history, and rich treasure at Sutton Hoo held silver from Constantinople, showing Britain still stayed linked to distant lands."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "text": "After Roman rule ended around AD 410, Britain changed sharply in politics and town life. Central Roman taxes faded, towns emptied, and rival kingdoms appeared across the Anglo-Saxon Heptarchy, Powys, and Pictland. King Offa even built an 82-mile border bank to mark Mercia’s edge.\n\nEven so, art, reading, and long-distance trade carried on strongly. Abbess Hild at Whitby and Bede at Jarrow kept Latin learning alive inside monasteries. Meanwhile, the Sutton Hoo ship burial held Byzantine silver from Constantinople, and King Offa struck a gold dinar copying Caliph al-Mansur’s coin.\n\nOverall, Britain changed from one Roman province into separate kingdoms, yet it was never a cut-off Dark Age because faith and global trade stayed alive."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "text": "Political life in Britain changed sharply after Roman troops departed around AD 410. Large Roman towns emptied, central taxes faded, and the island split into rival realms including the Anglo-Saxon Heptarchy, Welsh kingdoms such as Powys, and Pictland in the north. Borders mattered fiercely, shown by Offa’s 82-mile border bank and Wales’s Pillar of Eliseg.\n\nYet learning, art, and long-distance trade never vanished. Abbess Hild at Whitby and Bede at Jarrow kept Latin reading and history alive across thriving monasteries. Buried treasure at Sutton Hoo held Byzantine silver from Constantinople and garnets from far away, while King Offa later struck a gold dinar copying Caliph al-Mansur’s coin from Abbasid Baghdad.\n\nOverall, Britain transformed from one united Roman province into competing kingdoms, yet rebuilding and trade grew strongly by AD 796. Dismissing these centuries as the “Dark Ages” hides both real disruption after Rome and impressive global links across all four nations."
+            }
+          }
         }
       ],
       "workbook_recto": {
@@ -2493,7 +2521,7 @@ window.UNIT_DATA = {
           "id": "pre1066_l3_task",
           "type": "extended_writing",
           "disciplinary_focus": "causation",
-          "tariff": "Enquiry Writing • Causation (3 Short Paragraphs • KS3)",
+          "tariff": "Enquiry Writing • Causation (1 Analytical Paragraph • KS3)",
           "title": "Explaining Causes • Surviving & Forging England",
           "question": "Why did Wessex and Mercia survive the Viking wars and forge one Kingdom of England?",
           "topic": "Alfred, Æthelflæd & Making England (AD 871–954)",
@@ -2527,7 +2555,21 @@ window.UNIT_DATA = {
             ],
             "model_answer": "Wessex survived first because King Alfred turned survival into a strict system. After winning at Edington in AD 878, he built over thirty fortified burhs within a day’s march of most villages. The Burghal Hidage tax list assigned farm hides to repair and guard every wall, while half the fyrd stood watch and half worked the land. Fast Viking raiders could no longer seize towns easily.\n\nDefence worked even better alongside shared books and strong Mercian leadership. Alfred translated key texts into Old English and mailed jewelled aestel pointers to bishops so leaders shared language and laws. North of Wessex, his daughter Æthelflæd ruled Mercia from AD 911 to 918, rebuilding Chester’s stone walls and raising fortresses at Stafford and Tamworth. Without the Mercian Register, later readers would miss her vital role.\n\nTogether, those walls, taxes, and family alliances let Alfred’s grandson Æthelstan turn survival into union. He took York in AD 927 and defeated Alba, Strathclyde, and Norse Dublin at Brunanburh in AD 937. Military organisation started survival, yet teamwork between Wessex and Mercia forged one lasting kingdom by AD 954."
           },
-          "model_answer": "Wessex survived first because King Alfred turned survival into a strict system. After winning at Edington in AD 878, he built over thirty fortified burhs within a day’s march of most villages. The Burghal Hidage tax list assigned farm hides to repair and guard every wall, while half the fyrd stood watch and half worked the land. Fast Viking raiders could no longer seize towns easily.\n\nDefence worked even better alongside shared books and strong Mercian leadership. Alfred translated key texts into Old English and mailed jewelled aestel pointers to bishops so leaders shared language and laws. North of Wessex, his daughter Æthelflæd ruled Mercia from AD 911 to 918, rebuilding Chester’s stone walls and raising fortresses at Stafford and Tamworth. Without the Mercian Register, later readers would miss her vital role.\n\nTogether, those walls, taxes, and family alliances let Alfred’s grandson Æthelstan turn survival into union. He took York in AD 927 and defeated Alba, Strathclyde, and Norse Dublin at Brunanburh in AD 937. Military organisation started survival, yet teamwork between Wessex and Mercia forged one lasting kingdom by AD 954."
+          "model_answer": "Wessex and Mercia survived the Vikings because smart defence met family teamwork. After victory at Edington in AD 878, King Alfred built over thirty fortified burhs maintained through the Burghal Hidage tax list, stopping sudden raids. His daughter Æthelflæd then guarded Mercia from AD 911 to 918, rebuilding Chester’s stone walls and raising forts at Stafford and Tamworth. Together, these linked defences let Alfred’s grandson Æthelstan capture York in AD 927 and defeat rivals at Brunanburh in AD 937, forging one lasting Kingdom of England by AD 954.",
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "text": "Wessex survived the Vikings because King Alfred built fortified burh towns after beating Guthrum at Edington in AD 878. Later, his daughter Æthelflæd defended Mercia, helping Alfred’s grandson Æthelstan unite England in AD 927."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "text": "After winning at Edington in AD 878, King Alfred protected Wessex by building over thirty fortified burhs tracked by the Burghal Hidage tax list. He also strengthened Mercia’s defence alongside his daughter Æthelflæd, who rebuilt Chester’s walls and raised forts at Tamworth and Stafford. This teamwork let Æthelstan take York in AD 927 and win at Brunanburh."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "text": "Wessex and Mercia survived the Vikings because smart defence met family teamwork. After victory at Edington in AD 878, King Alfred built over thirty fortified burhs maintained through the Burghal Hidage tax list, stopping sudden raids. His daughter Æthelflæd then guarded Mercia from AD 911 to 918, rebuilding Chester’s stone walls and raising forts at Stafford and Tamworth. Together, these linked defences let Alfred’s grandson Æthelstan capture York in AD 927 and defeat rivals at Brunanburh in AD 937, forging one lasting Kingdom of England by AD 954."
+            }
+          }
         }
       ],
       "workbook_recto": {
@@ -3486,7 +3528,7 @@ window.UNIT_DATA = {
           "id": "pre1066_l4_task",
           "type": "extended_writing",
           "disciplinary_focus": "interpretations",
-          "tariff": "Enquiry Writing • Historical Interpretations (3 Short Steps • KS3)",
+          "tariff": "Enquiry Writing • Historical Interpretations (2 Short Steps • KS3)",
           "title": "Weighing Interpretations • Violent Age or Golden Age?",
           "question": "Why do historians disagree about whether pre-1066 Britain was a violent \"Dark Age\" or a connected golden age?",
           "topic": "Raiders, Traders & the \"Dark Ages\" Myth (c. AD 866–1035)",
@@ -3520,7 +3562,21 @@ window.UNIT_DATA = {
             ],
             "model_answer": "The Traditional View paints Viking-age Britain as a violent “Dark Age” ruled by bloodshed and terror. Writers holding this view focus on burning towns, heavy Danegeld taxes, and Archbishop Wulfstan’s grim AD 1014 sermon warning of raids and defeat. Later Victorian prints also locked fierce images of coastal attacks into popular memory.\n\nBy contrast, the Modern View describes a lively, connected northern age. Scholars leaning on archaeology point to Cuerdale’s 8,600 silver pieces linking England, Ireland, and Islamic trade, Tynwald’s Norse law meetings, and Cumbria’s Gosforth Cross blending Norse and Christian art. King Cnut’s AD 1027 letter also presents a ruler governing England, Denmark, and Norway under Christian law.\n\nHistorians disagree because both sides happened across the same century — choosing wartime sermons versus trade hoards flips the final verdict. The Modern View gives the fuller picture, especially once later legends like Cnut ordering the tide back (c. 1129) are set aside as moral storytelling rather than fact."
           },
-          "model_answer": "The Traditional View paints Viking-age Britain as a violent “Dark Age” ruled by bloodshed and terror. Writers holding this view focus on burning towns, heavy Danegeld taxes, and Archbishop Wulfstan’s grim AD 1014 sermon warning of raids and defeat. Later Victorian prints also locked fierce images of coastal attacks into popular memory.\n\nBy contrast, the Modern View describes a lively, connected northern age. Scholars leaning on archaeology point to Cuerdale’s 8,600 silver pieces linking England, Ireland, and Islamic trade, Tynwald’s Norse law meetings, and Cumbria’s Gosforth Cross blending Norse and Christian art. King Cnut’s AD 1027 letter also presents a ruler governing England, Denmark, and Norway under Christian law.\n\nHistorians disagree because both sides happened across the same century — choosing wartime sermons versus trade hoards flips the final verdict. The Modern View gives the fuller picture, especially once later legends like Cnut ordering the tide back (c. 1129) are set aside as moral storytelling rather than fact."
+          "model_answer": "Historians disagree because they weigh different kinds of evidence from the same century. The Traditional View relies on wartime sermons such as Archbishop Wulfstan’s grim AD 1014 text, alongside burning towns and heavy Danegeld taxes, to portray a violent Dark Age.\n\nBy contrast, the Modern View turns to archaeological clues and royal letters. Cuerdale’s 8,600 silver pieces link England, Ireland, and Islamic trade, while Tynwald, Cumbria’s Gosforth Cross, and King Cnut’s AD 1027 letter show shared law, art, and Christian rule. Therefore, once later tales like Cnut ordering the tide back around 1129 are set aside, the Modern View offers a fairer picture of a connected northern world.",
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "text": "The Traditional View calls this a violent Dark Age because writers read grim sermons about Viking raids and heavy Danegeld taxes. Modern historians disagree because hoards like Cuerdale and Norse crosses show busy trade and peaceful mixing too."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "text": "Historians disagree because they pick different clues. The Traditional View trusts wartime sermons like Archbishop Wulfstan’s AD 1014 warning, which highlight burning towns and Danegeld taxes. By contrast, the Modern View studies archaeology such as Cuerdale’s 8,600 silver pieces, Tynwald’s law assembly, and Cumbria’s Gosforth Cross.\n\nTogether, these finds reveal trade, shared laws, and Christian faith alongside raids, showing the period was far more than mindless bloodshed."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "text": "Historians disagree because they weigh different kinds of evidence from the same century. The Traditional View relies on wartime sermons such as Archbishop Wulfstan’s grim AD 1014 text, alongside burning towns and heavy Danegeld taxes, to portray a violent Dark Age.\n\nBy contrast, the Modern View turns to archaeological clues and royal letters. Cuerdale’s 8,600 silver pieces link England, Ireland, and Islamic trade, while Tynwald, Cumbria’s Gosforth Cross, and King Cnut’s AD 1027 letter show shared law, art, and Christian rule. Therefore, once later tales like Cnut ordering the tide back around 1129 are set aside, the Modern View offers a fairer picture of a connected northern world."
+            }
+          }
         }
       ],
       "workbook_recto": {
@@ -4509,7 +4565,21 @@ window.UNIT_DATA = {
             ],
             "model_answer": "England’s royal system was hugely significant because it created a kingdom worth conquering. Around seventy licensed mints struck pure silver pennies, while sheriffs ran taxed shires and obeyed short wax-sealed writs sent from Westminster in Old English. Beneath that treasury stood hardworking village farmers ploughing grain and rearing sheep. Foreign leaders did not eye a weak island; they coveted northern Europe’s best-organised realm.\n\nQueen Emma of Normandy’s cross-Channel ties mattered just as deeply by linking Normandy directly to that throne. Married first to Æthelred and then to Cnut, she paid writers to craft the Encomium Emmae Reginae, smoothing over rivalries to protect her sons. When her son Edward later exiled Earl Godwin in AD 1051, Duke William claimed he had been promised the crown during the quarrel.\n\nAbove all, wealth and diplomacy collided because Edward died childless on 5 January 1066. Had Edward left a strong adult son, rivals would have struggled to claim Westminster. Instead, England’s rich treasury met an empty throne, turning decades of clever state-building into an irresistible prize."
           },
-          "model_answer": "England’s royal system was hugely significant because it created a kingdom worth conquering. Around seventy licensed mints struck pure silver pennies, while sheriffs ran taxed shires and obeyed short wax-sealed writs sent from Westminster in Old English. Beneath that treasury stood hardworking village farmers ploughing grain and rearing sheep. Foreign leaders did not eye a weak island; they coveted northern Europe’s best-organised realm.\n\nQueen Emma of Normandy’s cross-Channel ties mattered just as deeply by linking Normandy directly to that throne. Married first to Æthelred and then to Cnut, she paid writers to craft the Encomium Emmae Reginae, smoothing over rivalries to protect her sons. When her son Edward later exiled Earl Godwin in AD 1051, Duke William claimed he had been promised the crown during the quarrel.\n\nAbove all, wealth and diplomacy collided because Edward died childless on 5 January 1066. Had Edward left a strong adult son, rivals would have struggled to claim Westminster. Instead, England’s rich treasury met an empty throne, turning decades of clever state-building into an irresistible prize."
+          "model_answer": "England’s royal system was hugely significant because it created a kingdom worth conquering. Around seventy licensed mints struck pure silver pennies, while sheriffs ran taxed shires and obeyed short wax-sealed writs sent from Westminster in Old English. Beneath that treasury stood hardworking village farmers ploughing grain and rearing sheep. Foreign leaders did not eye a weak island; they coveted northern Europe’s best-organised realm.\n\nQueen Emma of Normandy’s cross-Channel ties mattered just as deeply by linking Normandy directly to that throne. Married first to Æthelred and then to Cnut, she paid writers to craft the Encomium Emmae Reginae, smoothing over rivalries to protect her sons. When her son Edward later exiled Earl Godwin in AD 1051, Duke William claimed he had been promised the crown during the quarrel.\n\nAbove all, wealth and diplomacy collided because Edward died childless on 5 January 1066. Had Edward left a strong adult son, rivals would have struggled to claim Westminster. Instead, England’s rich treasury met an empty throne, turning decades of clever state-building into an irresistible prize.",
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "text": "England’s royal system mattered a lot in 1066 because the country was very rich and well run. Sheriffs collected taxes, and around seventy mints made good silver pennies, which made foreign rulers want the throne. Emma of Normandy also tied England to Normandy through her marriages. When King Edward died with no child in January 1066, rivals saw a wealthy kingdom with an empty throne worth fighting to win."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "text": "England’s strong royal system made it a huge prize for invaders in 1066. Roughly seventy mints produced pure silver pennies, while sheriffs ran shires using short wax-sealed writs sent from Westminster. That steady tax wealth came from hardworking village farmers, making northern Europe’s best-run realm attractive to foreign lords.\n\nAt the same time, Emma of Normandy’s cross-Channel family ties pulled Normandy straight into English politics. Married to Æthelred and later Cnut, she protected her sons’ claims through the Encomium Emmae Reginae, and Edward’s quarrel with Earl Godwin in AD 1051 gave Duke William a rival claim.\n\nOverall, wealth and Emma’s links collided decisively when Edward died childless in January 1066, creating a rich crown worth fighting for."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "text": "England’s royal system was hugely significant because it created a kingdom worth conquering. Around seventy licensed mints struck pure silver pennies, while sheriffs ran taxed shires and obeyed short wax-sealed writs sent from Westminster in Old English. Beneath that treasury stood hardworking village farmers ploughing grain and rearing sheep. Foreign leaders did not eye a weak island; they coveted northern Europe’s best-organised realm.\n\nQueen Emma of Normandy’s cross-Channel ties mattered just as deeply by linking Normandy directly to that throne. Married first to Æthelred and then to Cnut, she paid writers to craft the Encomium Emmae Reginae, smoothing over rivalries to protect her sons. When her son Edward later exiled Earl Godwin in AD 1051, Duke William claimed he had been promised the crown during the quarrel.\n\nAbove all, wealth and diplomacy collided because Edward died childless on 5 January 1066. Had Edward left a strong adult son, rivals would have struggled to claim Westminster. Instead, England’s rich treasury met an empty throne, turning decades of clever state-building into an irresistible prize."
+            }
+          }
         }
       ],
       "workbook_recto": {

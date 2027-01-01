@@ -308,15 +308,15 @@ const ENQUIRY_EDITORIAL = [
   {
     num: 2,
     ktId: 'KT1',
-    shortTitle: 'Paramilitary Insurrection & Hyperinflation Cataclysm',
+    shortTitle: '1920–1925: Crisis, Hyperinflation & Stresemann’s Recovery',
     versoSubtitle:
-      'Part I: Left and Right Insurrections: Spartacists, Freikorps & The Kapp Putsch (1919–1922)',
+      'Part I: Kapp Putsch, Political Murders, Ruhr Occupation & Hyperinflation (1920–1923)',
     rectoSubtitle:
-      'Part II: The French Occupation of the Ruhr & The Complete Collapse of the Mark (1923)',
+      'Part II: Stresemann’s Rentenmark, The Dawes Plan & Locarno Treaties (1923–1925)',
     enquiryQuestion:
-      'Why did ideological political violence and economic collapse bring the fledgling Weimar Republic to the brink of dissolution in 1923?',
+      'How did the Weimar Republic survive 1923 hyperinflation and stabilise Germany through Stresemann’s economic and foreign policies?',
     decisiveMechanism:
-      'Socio-Economic Dissolution &bull; Ruhr Occupation and the Ruin of Middle-Class Savings',
+      'Crisis to Stabilisation &bull; Ending Passive Resistance, Rentenmark Reform, and US Dawes Loans',
     lessonSourceA: 1, // lesson_1_2 (Early Challenges)
     lessonSourceB: 2, // lesson_1_3 (Crisis & Recovery)
     isPaired: true,
@@ -420,15 +420,15 @@ const ENQUIRY_EDITORIAL = [
   {
     num: 8,
     ktId: 'KT3',
-    shortTitle: 'The Machinery of Terror & The War on the Churches',
+    shortTitle: 'The Police State, Churches & Goebbels’s Propaganda',
     versoSubtitle:
-      "Part I: Heinrich Himmler's SS Empire, Gestapo Denunciations & The People's Court (1933–1939)",
+      'Part I: Gestapo Informers, People’s Court & The 1933 Catholic Concordat',
     rectoSubtitle:
-      'Part II: The Vatican Concordat, "Mit Brennender Sorge" & The Confessing Church Struggle',
+      'Part II: Reich Church, Goebbels’s Culture Chamber, Radio, Press & Rallies',
     enquiryQuestion:
       'Did the Nazi police state maintain totalitarian dominance primarily through omnipotent terror or civilian complicity and church compromise?',
     decisiveMechanism:
-      'Pervasive Surveillance & Repression &bull; Systematic Terror, Informers, and Religious Subversion',
+      'Terror & Persuasion &bull; Surveillance, Subverted Churches, Censorship, and Mass Spectacle',
     lessonSourceA: 9, // lesson_3_2 (Police State & Religion)
     lessonSourceB: 9,
     isPaired: false,
@@ -476,15 +476,15 @@ const ENQUIRY_EDITORIAL = [
   {
     num: 11,
     ktId: 'KT4',
-    shortTitle: 'The Economic Illusion: Labour, Living Standards & Rearmament',
+    shortTitle: 'Nazi Schools, Youth Control & The Economic Illusion',
     versoSubtitle:
-      'Part I: Conquering Joblessness: The RAD, Autobahnen, Rearmament & Invisible Unemployment',
+      'Part I: Compulsory Youth, Nazified Schools, Curriculum & The Labour Front (DAF)',
     rectoSubtitle:
-      'Part II: The DAF Labour Front, Strength Through Joy (KdF), The Volkswagen & Real Working Realities',
+      'Part II: RAD Public Works, Rearmament, Invisible Unemployment & KdF',
     enquiryQuestion:
-      'Was the Nazi economic recovery a genuine triumph of social welfare or a predatory illusion sustained by rearmament and statistical manipulation?',
+      'How did the Nazis combine ideological control of schools and labour with rearmament to manufacture an economic recovery?',
     decisiveMechanism:
-      'Militarised Economic Mobilisation &bull; Suppressing Free Labour and Subordinating Living Standards to Total War',
+      'Total Mobilisation &bull; Nazified Education, Crushed Trade Unions, and Militarised Employment',
     lessonSourceA: 14, // lesson_4_3 (Employment & Living Standards)
     lessonSourceB: 14,
     isPaired: false,
@@ -1963,7 +1963,7 @@ function generateTextbookHtml(unitData) {
     <div class="page-inner quiz-inner">
       <header class="quiz-header">
         <h2 class="quiz-title">MASTER KNOWLEDGE RETRIEVAL QUIZ &bull; 60 RECALL CHECKS</h2>
-        <span class="masthead-badge">Cumulative GCSE Retrieval</span>
+        <span class="masthead-badge" style="background:#1e3a5f;color:#ffffff;">Cumulative GCSE Retrieval</span>
       </header>
 
       <div class="quiz-notice-banner">

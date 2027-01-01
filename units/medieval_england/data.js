@@ -8083,7 +8083,7 @@ export default {
             "question": "Why did the Poll Tax of 1381 spark an armed rebellion in Essex?",
             "para_ref": "[5.4]",
             "paraRef": "[5.4]",
-            "prose_hash": "c1a86baa8e"
+            "prose_hash": "50b437b447"
           },
           {
             "step": 5,
@@ -8455,7 +8455,7 @@ export default {
             "placement": "post_stage_5",
             "eyebrow": "Causation Chain · 1348–1381",
             "title": "From Plague to Rebellion: Four Links to 1381",
-            "prose_hash": "4518bc9b68e8",
+            "prose_hash": "43b194a815de",
             "nodes": [
               {
                 "date": "1348–1350",
@@ -8478,7 +8478,7 @@ export default {
               {
                 "date": "1377–1381",
                 "title": "Poll Tax Revolt",
-                "detail": "Three flat 12-pence taxes ignited Brentwood and the march on London."
+                "detail": "Earlier 1377–79 levies and the flat 12-pence 1381 Poll Tax ignited Brentwood and the march on London."
               }
             ],
             "discussion_prompt": "Which single link in this chain turned quiet resentment into armed rebellion?"
@@ -8488,7 +8488,7 @@ export default {
           "id": "block_4",
           "decimal": "[5.4]",
           "title": "The Regressive Poll Taxes and Brentwood Spark (1377–1381)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> Thirty years of resentment boiled over when the costly **Hundred Years’ War** in France emptied the royal treasury. Between 1377 and 1381, the government collected three unfair **Poll Taxes**. Each flat head-tax charged every adult over fifteen **twelve pence (one shilling)**, whether rich duke or poor farmhand.</p><p class=\"prose-p\">Thousands of poor families hid from royal tax collectors across southern England. On 30 May 1381, official John Bampton rode into **Brentwood** in Essex to arrest evaders. Angry villagers chased him out with bows and pitchforks, sparking open revolt.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> Thirty years of resentment boiled over when the costly **Hundred Years’ War** in France emptied the royal treasury. Between 1377 and 1381, the government collected three unfair **Poll Taxes**. After earlier levies in 1377 and 1379, the **1381 Poll Tax** charged every adult over fifteen a flat **twelve pence (one shilling)**, whether rich duke or poor farmhand.</p><p class=\"prose-p\">Thousands of poor families hid from royal tax collectors across southern England. On 30 May 1381, official John Bampton rode into **Brentwood** in Essex to arrest evaders. Angry villagers chased him out with bows and pitchforks, sparking open revolt.</p>",
           "image": "/images/upgraded/ks3-early/med_l5_b3_froissart_peasants_revolt_f172.jpg",
           "image_alt": "Fifteenth-century illuminated manuscript miniature from Jean Froissart’s Chroniques (BnF MS Fr. 2644 f. 172r) showing armed rebels with drawn swords seizing royal church and tax officials during the June 1381 Peasants’ Revolt",
           "caption": "Jean Froissart, Chroniques (15th century, Bibliothèque nationale de France MS Fr. 2644, f. 172r): Armed rebels confront royal ministers after the hated 1381 Poll Tax of twelve pence per head sparked uprising across Essex and Kent.",
@@ -8518,7 +8518,7 @@ export default {
               "story_bridge": "Once the Brentwood tax clash in Stage 4 sparked open revolt, Kentish rebels freed priest John Ball, pictured here rallying armed peasants under banners."
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> Thirty years of resentment boiled over when the costly **Hundred Years’ War** in France emptied the royal treasury. Between 1377 and 1381, the government collected three unfair **Poll Taxes**. Each flat head-tax charged every adult over fifteen **twelve pence (one shilling)**, whether rich duke or poor farmhand.</p><p class=\"prose-p\">Thousands of poor families hid from royal tax collectors across southern England. On 30 May 1381, official John Bampton rode into **Brentwood** in Essex to arrest evaders. Angry villagers chased him out with bows and pitchforks, sparking open revolt.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> Thirty years of resentment boiled over when the costly **Hundred Years’ War** in France emptied the royal treasury. Between 1377 and 1381, the government collected three unfair **Poll Taxes**. After earlier levies in 1377 and 1379, the **1381 Poll Tax** charged every adult over fifteen a flat **twelve pence (one shilling)**, whether rich duke or poor farmhand.</p><p class=\"prose-p\">Thousands of poor families hid from royal tax collectors across southern England. On 30 May 1381, official John Bampton rode into **Brentwood** in Essex to arrest evaders. Angry villagers chased him out with bows and pitchforks, sparking open revolt.</p>",
           "plate_tabs": [
             {
               "label": "Froissart MS",
@@ -9661,7 +9661,7 @@ export default {
           "model_sentence": "To finance costly French wars, Parliament levied the hated 1381 Poll Tax demanding twelve pence from every adult, sparking armed rebellion when a tax collector was driven out at Brentwood.",
           "modelSentence": "To finance costly French wars, Parliament levied the hated 1381 Poll Tax demanding twelve pence from every adult, sparking armed rebellion when a tax collector was driven out at Brentwood.",
           "question": "Why did the Poll Tax of 1381 spark an armed rebellion in Essex?",
-          "prose_hash": "c1a86baa8e"
+          "prose_hash": "50b437b447"
         },
         {
           "stage": 5,

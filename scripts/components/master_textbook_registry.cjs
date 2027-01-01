@@ -155,7 +155,7 @@ const TEXTBOOK_UNIT_REGISTRY = {
       { date: '15 Jun 1215', stage: 'Enquiry 4', title: 'Sealing of Magna Carta at Runnymede', desc: 'Rebel barons compel King John to seal the Great Charter, establishing that even the monarch is subject to the law (Clauses 39 & 40).' },
       { date: '1348–1350', stage: 'Enquiry 5', title: 'Arrival of the Black Death in England', desc: 'Bubonic and pneumonic plague enters via Melcombe Regis, killing roughly 40–50% of England’s population and creating an acute labour shortage.' },
       { date: '1351', stage: 'Enquiry 5', title: 'Statute of Labourers Freezes Peasant Wages', desc: 'Terrified landowners pass laws forcing surviving peasants to work for pre-plague wages and forbidding villeins from leaving their manors.' },
-      { date: 'Jun 1381', stage: 'Enquiry 5', title: 'The Peasants’ Revolt Marches on London', desc: 'Triggered by three Poll Taxes, rebels led by Wat Tyler and John Ball storm London demanding the abolition of serfdom under fifteen-year-old Richard II.' },
+      { date: 'Jun 1381', stage: 'Enquiry 5', title: 'The Peasants’ Revolt Marches on London', desc: 'Triggered by three Poll Taxes, rebels led by Wat Tyler and John Ball storm London demanding the abolition of serfdom under fourteen-year-old Richard II.' },
     ],
   },
 

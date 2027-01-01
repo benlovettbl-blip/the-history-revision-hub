@@ -6706,7 +6706,7 @@ export default {
             "connective": "The invasion provoked intense fury from the superpowers, bringing immediate international pressure...",
             "exam_link": "Q2 Narrative Account: Showed how the imperial conspiracy collapsed under diplomatic and financial pressure from the superpowers.",
             "question": "How did Israel, Britain, and France collude in the secret Sèvres invasion?",
-            "prose_hash": "b71751e20f"
+            "prose_hash": "46f3ded009"
           },
           {
             "step": 5,
@@ -6890,7 +6890,7 @@ export default {
           "act": 4,
           "act_title": "Stage 4: The Secret Sèvres Plot & Invasion — How did Israel, Britain, and France collude in the secret Sèvres invasion?",
           "theme_heading": "The Secret Sèvres Plot & Invasion",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> In late October 1956, British Prime Minister **Sir Anthony Eden** and French ministers met David Ben-Gurion secretly at a villa outside Paris. Together they signed the **secret Sèvres agreement** at the heart of the **Suez Crisis**. Under their plot, Israel would attack across Sinai in 1956 so Britain and France could step in as \"peacekeepers\" and seize the canal.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> On 29 October 1956, Israel launched **Operation Kadesh**, the Israeli military invasion of the **Sinai** Peninsula. Paratroopers dropped near the Mitla Pass as columns advanced rapidly toward the Suez Canal. Right on cue, London and Paris ordered both armies back; when Nasser refused, Anglo-French bombers struck Egyptian airfields and paratroopers landed at **Port Said**.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> In late October 1956, British Foreign Secretary **Selwyn Lloyd**—acting for Prime Minister **Sir Anthony Eden**—and French ministers met David Ben-Gurion secretly at a villa outside Paris. Together they signed the **secret Sèvres agreement** at the heart of the **Suez Crisis**. Under their plot, Israel would attack across Sinai in 1956 so Britain and France could step in as \"peacekeepers\" and seize the canal.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> On 29 October 1956, Israel launched **Operation Kadesh**, the Israeli military invasion of the **Sinai** Peninsula. Paratroopers dropped near the Mitla Pass as columns advanced rapidly toward the Suez Canal. Right on cue, London and Paris ordered both armies back; when Nasser refused, Anglo-French bombers struck Egyptian airfields and paratroopers landed at **Port Said**.</p>",
           "sources": [
             {
               "id": "cme_l4_source_d",
@@ -6920,14 +6920,14 @@ export default {
             }
           ],
           "isReversed": true,
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> In late October 1956, British Prime Minister **Sir Anthony Eden** and French ministers met David Ben-Gurion secretly at a villa outside Paris. Together they signed the **secret Sèvres agreement** at the heart of the **Suez Crisis**. Under their plot, Israel would attack across Sinai in 1956 so Britain and France could step in as \"peacekeepers\" and seize the canal.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> On 29 October 1956, Israel launched **Operation Kadesh**, the Israeli military invasion of the **Sinai** Peninsula. Paratroopers dropped near the Mitla Pass as columns advanced rapidly toward the Suez Canal. Right on cue, London and Paris ordered both armies back; when Nasser refused, Anglo-French bombers struck Egyptian airfields and paratroopers landed at **Port Said**.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> In late October 1956, British Foreign Secretary **Selwyn Lloyd**—acting for Prime Minister **Sir Anthony Eden**—and French ministers met David Ben-Gurion secretly at a villa outside Paris. Together they signed the **secret Sèvres agreement** at the heart of the **Suez Crisis**. Under their plot, Israel would attack across Sinai in 1956 so Britain and France could step in as \"peacekeepers\" and seize the canal.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> On 29 October 1956, Israel launched **Operation Kadesh**, the Israeli military invasion of the **Sinai** Peninsula. Paratroopers dropped near the Mitla Pass as columns advanced rapidly toward the Suez Canal. Right on cue, London and Paris ordered both armies back; when Nasser refused, Anglo-French bombers struck Egyptian airfields and paratroopers landed at **Port Said**.</p>",
           "concept_widget": {
             "discussion_prompt": "Why did Britain and France disguise their invasion as peacekeeping instead of attacking Egypt openly?",
             "nodes": [
               {
                 "date": "Late Oct 1956",
                 "title": "Secret Sèvres Agreement",
-                "detail": "Anthony Eden, French ministers, and David Ben-Gurion secretly agreed outside Paris to seize the Suez Canal.",
+                "detail": "Foreign Secretary Selwyn Lloyd (for Anthony Eden), French ministers, and David Ben-Gurion secretly agreed outside Paris to seize the Suez Canal.",
                 "hinge": "Israel needed to strike first so Britain and France could pose as peacekeepers."
               },
               {
@@ -6946,7 +6946,7 @@ export default {
             "eyebrow": "Secret Collusion • Oct–Nov 1956",
             "title": "How the Secret Sèvres Plot Triggered Invasion",
             "placement": "stage",
-            "prose_hash": "1670c5eaae26"
+            "prose_hash": "2c62aef5a633"
           },
           "stage_hook_map": {
             "id": "cme-l3-suez-map",
@@ -8063,7 +8063,7 @@ export default {
           "questionHeading": "How did Israel, Britain, and France collude in the secret Sèvres invasion?",
           "para_ref": "[4.5]",
           "paraRef": "[4.5]",
-          "prose_hash": "b71751e20f"
+          "prose_hash": "46f3ded009"
         },
         {
           "step": 5,

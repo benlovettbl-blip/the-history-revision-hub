@@ -97,7 +97,7 @@ export const EEE_TEXTBOOK_CONFIG = {
       whyItMatters:
         'Placing an English Bible in every parish sat at the heart of Elizabeth’s middle way — giving Protestants God’s word in English while keeping dignified royal ceremony.',
       inFigures: [
-        ['26 of 27', 'Catholic bishops refused the Oath of Supremacy and lost office'],
+        ['All but one', 'Surviving Catholic bishops refused the Oath of Supremacy and lost office'],
         ['~8,000', 'Parish priests swore the Oath, keeping familiar village vicars'],
         ['1 shilling', 'Weekly recusancy fine (12 pence) for missing Sunday church'],
         ['~400', 'Clergy resigned or were dismissed across all of England and Wales'],
@@ -113,7 +113,7 @@ export const EEE_TEXTBOOK_CONFIG = {
         devNoteTitle: 'Why It Caps at 4 / 12',
         devNote: 'Identifies valid motives (avoiding civil war and invasion), but stays descriptive — no exact dates, statutes, or figures to prove causal links.',
         topNotes: [
-          ['Aspect 1 · Exact Proof', 'Pairs regional divisions with <em>26 Catholic bishops</em>, <em>Supreme Governor</em>, communion wording, and <em>1 shilling</em> fines to show <em>how</em> compromise calmed parishes.'],
+          ['Aspect 1 · Exact Proof', 'Pairs regional divisions with <em>surviving Catholic bishops</em>, <em>Supreme Governor</em>, communion wording, and <em>1 shilling</em> fines to show <em>how</em> compromise calmed parishes.'],
           ['Aspect 2 · Foreign Pressure', 'Connects lost <em>Calais</em> and <em>Cateau-Cambrésis (April 1559)</em> directly to keeping bishops, the white surplice, and ornaments to reassure Philip II.'],
         ],
         yourTurnSteps: [
@@ -136,7 +136,7 @@ export const EEE_TEXTBOOK_CONFIG = {
         ['1566', 'Year Pope Pius V banned Catholics from attending Anglican services'],
       ],
       sequence: [
-        ['1562', 'Puritan bishops pressure Elizabeth during the Crucifix Controversy; French civil war begins.'],
+        ['1559–60', 'Puritan bishops pressure Elizabeth during the Crucifix Controversy; she keeps her chapel crucifix.'],
         ['1566', 'Parker enforces dress rules (37 ministers lose jobs); Pope Pius V hardens Catholic stance.'],
         ['1567', 'Philip II sends the Duke of Alba and 10,000 veteran soldiers into Flanders.'],
         ['Nov 1568', 'Elizabeth seizes the £85,000 Genoese loan, triggering Alba’s Antwerp trade embargo.'],
@@ -307,7 +307,7 @@ export const EEE_TEXTBOOK_CONFIG = {
       workshop: {
         meta: 'Edexcel Paper 2B · Q2 Explain Why · 12 Marks · 18 Mins',
         devNoteTitle: 'Why It Caps at 4 / 12',
-        devNote: 'Lists fireships and storms correctly, but skips exact numbers, gun-carriage differences, and Parma’s lack of a deep-water port.',
+        devNote: 'Mentions faster ships, Parma’s army, and storms correctly, but skips exact numbers, gun-carriage differences, and Parma’s lack of a deep-water port.',
         topNotes: [
           ['Aspect 1 · Flawed Spanish Plan', 'Connects <em>130 ships</em> and <em>Parma’s 27,000 troops</em> directly to missing deep-water ports and Dutch blockaders at Calais.'],
           ['Aspect 2 · Ships & Tactics', 'Pairs <em>four-wheeled gun carriages</em> and <em>eight fireships (7 Aug)</em> with <em>Gravelines broadsides (8 Aug)</em> to show cause and effect.'],

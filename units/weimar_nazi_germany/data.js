@@ -1,4 +1,4 @@
-const unitData = {
+export default {
   "specification_file": "/data/weimar_nazi_germany_spec.json",
   "title": "Paper 3: Weimar and Nazi Germany, 1918-39",
   "enquiry_question": "From Democracy to Dictatorship: How did Hitler destroy the Weimar Republic?",
@@ -8711,8 +8711,8 @@ const unitData = {
         {
           "title": "Formation of the Sturmabteilung (SA)",
           "act": 5,
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> To guard Munich beer halls for the **National Socialist German Workers’ Party** (NSDAP), Hitler formed a storm squad in August 1921. Named the **Sturmabteilung** (**SA**), it drew jobless ex-soldiers, students, and ex-Freikorps fighters. Stormtroopers wore cheap surplus brown shirts, earning the nickname Brownshirts, with heavy leather boots.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Led by scarred war officer Captain **Ernst Röhm**, the **SA** protected Nazi speakers and handed out leaflets. Carrying clubs and brass knuckles, stormtroopers also smashed rival socialist and communist meetings across Munich. By autumn 1923, Röhm’s private army reached roughly 15,000 men, linked with wider nationalist militias, tempting Hitler to seize power by force.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> To guard Munich beer halls for the **National Socialist German Workers’ Party** (NSDAP), Hitler formed a storm squad in August 1921. Named the **Sturmabteilung** (**SA**), it drew jobless ex-soldiers, students, and ex-Freikorps fighters. Stormtroopers wore cheap surplus brown shirts, earning the nickname Brownshirts, with heavy leather boots.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Led by scarred war officer Captain **Ernst Röhm**, the **SA** protected Nazi speakers and handed out leaflets. Carrying clubs and brass knuckles, stormtroopers also smashed rival socialist and communist meetings across Munich. By autumn 1923, Röhm’s private army reached roughly 15,000 men, linked with wider nationalist militias, tempting Hitler to seize power by force.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> To guard Munich beer halls for the **National Socialist German Workers’ Party** (NSDAP), Hitler formed a storm squad in August 1921. Named the **Sturmabteilung** (**SA**), it drew jobless ex-soldiers, students, and ex-Freikorps fighters. Stormtroopers wore cheap surplus brown shirts, earning the nickname Brownshirts, with heavy leather boots.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Helped and armed by war officer Captain **Ernst Röhm**, the **SA** protected Nazi speakers and handed out leaflets. Carrying clubs and brass knuckles, stormtroopers also smashed rival socialist and communist meetings across Munich. By autumn 1923, the SA numbered a few thousand armed men, linked with wider nationalist militias, tempting Hitler to seize power by force.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> To guard Munich beer halls for the **National Socialist German Workers’ Party** (NSDAP), Hitler formed a storm squad in August 1921. Named the **Sturmabteilung** (**SA**), it drew jobless ex-soldiers, students, and ex-Freikorps fighters. Stormtroopers wore cheap surplus brown shirts, earning the nickname Brownshirts, with heavy leather boots.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Helped and armed by war officer Captain **Ernst Röhm**, the **SA** protected Nazi speakers and handed out leaflets. Carrying clubs and brass knuckles, stormtroopers also smashed rival socialist and communist meetings across Munich. By autumn 1923, the SA numbered a few thousand armed men, linked with wider nationalist militias, tempting Hitler to seize power by force.</p>",
           "sources": [
             {
               "id": "weimar_l5_source_d",
@@ -9048,8 +9048,8 @@ const unitData = {
         },
         {
           "stage": 5,
-          "question": "Who was the hardline First World War captain appointed to lead the SA in 1921?",
-          "q": "Who was the hardline First World War captain appointed to lead the SA in 1921?",
+          "question": "Who was the hardline First World War captain who helped arm and organise the early SA before later commanding it?",
+          "q": "Who was the hardline First World War captain who helped arm and organise the early SA before later commanding it?",
           "options": [
             "Heinrich Himmler",
             "Joseph Goebbels",
@@ -9058,7 +9058,7 @@ const unitData = {
           ],
           "answer": "Ernst Röhm",
           "a": "Ernst Röhm",
-          "explanation": "Former army captain Ernst Röhm transformed the SA into a disciplined, violent paramilitary street organisation."
+          "explanation": "Former army captain Ernst Röhm helped arm and organise the early SA alongside wider militias in Munich, and later became its full commander in 1931."
         },
         {
           "stage": 5,
@@ -9582,7 +9582,7 @@ const unitData = {
           "step": 5,
           "question": "What role did organised paramilitary violence play in protecting meetings?",
           "questionHeading": "What role did organised paramilitary violence play in protecting meetings?",
-          "prose_hash": "03ae9fb688"
+          "prose_hash": "d723c33163"
         }
       ],
       "causal_domino_spine": {
@@ -9652,7 +9652,7 @@ const unitData = {
             "desc": "Hitler established the SA under Captain Ernst Röhm, dressing ex-soldiers in brown shirts to protect meetings and assault left-wing opponents.",
             "connective": "Institutionalised political violence on the streets, turning the NSDAP into a feared regional paramilitary force ready for armed insurrection.",
             "question": "What role did organised paramilitary violence play in protecting meetings?",
-            "prose_hash": "03ae9fb688"
+            "prose_hash": "d723c33163"
           }
         ]
       },

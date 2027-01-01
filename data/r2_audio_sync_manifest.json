@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-31T18:30:42.416Z",
+  "updatedAt": "2027-01-01T03:22:39.150Z",
   "files": {
     "audio/aqa_historic_environments/aqa_he_elizabeth_2027_spanish_armada/master_guide.mp3": {
       "sha256": "d28257c0eb78d058eacf3d79b49df08e5b6d71073884d35408408daa83080728",
@@ -151673,11 +151673,11 @@
       "uploadedAt": "2026-12-30T15:57:45.218Z"
     },
     "audio/lessons/aqa_cold_war/lesson_7_b5.mp3": {
-      "sha256": "cc4daaf899068b5435df850c836054057bbbd0702c7aa1ee708689867586a8d8",
-      "md5": "35b8abbc7df2c0761af4ca1def677813",
-      "bytes": 195596,
-      "mtimeMs": 1796474146472,
-      "uploadedAt": "2026-12-05T12:39:19.879Z"
+      "sha256": "bff77e912c90c38cfe18c8fd7db5974b9b0383d4c9b2959e01e3382d04257718",
+      "md5": "c3bd114f63204738a76d1568cb158c5f",
+      "bytes": 212013,
+      "mtimeMs": 1798773677072,
+      "uploadedAt": "2027-01-01T03:22:37.923Z"
     },
     "audio/lessons/aqa_cold_war/lesson_7_prologue.mp3": {
       "sha256": "409fb554b3d13449adde29630ebe472de22efedfc1112c62858f5657961166d4",
@@ -151771,11 +151771,11 @@
       "uploadedAt": "2026-12-15T10:52:31.211Z"
     },
     "audio/lessons/aqa_cold_war/timings.json": {
-      "sha256": "ccf47936e2b7d8e4f8573e7567d7ead19ab51cf13b45e65b94e6df83414b7523",
-      "md5": "d47b27d1ee011118d6420ed0a14196d5",
-      "bytes": 24421,
-      "mtimeMs": 1798663693227,
-      "uploadedAt": "2026-12-31T01:55:17.796Z"
+      "sha256": "1647340368bfa2e92816911b913b1866108d0b7cf9830e977c7241960861b132",
+      "md5": "1c8c3883a36a6274602d6e451db3c650",
+      "bytes": 22497,
+      "mtimeMs": 1798773677188,
+      "uploadedAt": "2027-01-01T03:22:37.864Z"
     },
     "audio/lessons/aqa_conflict_asia/lesson_10_b1.mp3": {
       "sha256": "1b468d3a9300d30d84362dd95ea17fb1a59555a0c436e1b6f7cbe773b7a071f8",
@@ -160689,11 +160689,11 @@
       "uploadedAt": "2026-12-31T13:40:24.006Z"
     },
     "audio/lessons/cme_new/lesson_3_b4.mp3": {
-      "sha256": "f75c2705c305aaf561fb5d03b4f40d96b237dadde61ed0f69345203e85e0a532",
-      "md5": "39fff4901884adbf722a77a94059f890",
-      "bytes": 208268,
-      "mtimeMs": 1795993286884,
-      "uploadedAt": "2026-11-30T09:23:33.837Z"
+      "sha256": "5def31594cd3bbda83644e2bfb2e001551ee2841465a2a991637253f96ec1d1b",
+      "md5": "fdca2acff7f2837bdad622d8f659b3f3",
+      "bytes": 230349,
+      "mtimeMs": 1798773669755,
+      "uploadedAt": "2027-01-01T03:22:37.315Z"
     },
     "audio/lessons/cme_new/lesson_3_b5.mp3": {
       "sha256": "674671d9ec6af9e419bf4cddfbcc3552f09dde29e59ba40d0753772362f0c6b9",
@@ -160962,11 +160962,11 @@
       "uploadedAt": "2026-12-27T10:21:22.030Z"
     },
     "audio/lessons/cme_new/timings.json": {
-      "sha256": "7ec2b936bbc9195993f2ebac0c1621f3915e8d704946251772f2c0f692abd69c",
-      "md5": "7d938a79b14c37eb4afa92e5777812a7",
-      "bytes": 25589,
-      "mtimeMs": 1798724407273,
-      "uploadedAt": "2026-12-31T13:40:24.047Z"
+      "sha256": "cf49d5d1ef61f567c4d5b5375c258392927f89d2f6f803049f7194ab5f56fe87",
+      "md5": "33fdc5a0d9baf4d8004983b2f59d62be",
+      "bytes": 25588,
+      "mtimeMs": 1798773669871,
+      "uploadedAt": "2027-01-01T03:22:37.299Z"
     },
     "audio/lessons/cold_war/lesson_1_b1.mp3": {
       "sha256": "e716d9c544ac4fd984e21f7ecd072a8990cdbe6133e5c71534d0e9c368287388",
@@ -161606,11 +161606,11 @@
       "uploadedAt": "2026-12-15T10:52:33.099Z"
     },
     "audio/lessons/crime_punishment/lesson_3_1_b1.mp3": {
-      "sha256": "d9460f9c4e928329ad694cfd4f9a49a73a79cd5147b3451dd3c859c6636b7435",
-      "md5": "7a39e385f891ecaa8c47fd36fe86281c",
-      "bytes": 202700,
-      "mtimeMs": 1795993266554,
-      "uploadedAt": "2026-11-30T09:23:34.760Z"
+      "sha256": "b011d158e6cf74991f31662532149ee3fc0cd55b24e19ce79407384886598857",
+      "md5": "c6f22532d856ae92bc24f37b24ff8c84",
+      "bytes": 224493,
+      "mtimeMs": 1798773644853,
+      "uploadedAt": "2027-01-01T03:22:36.178Z"
     },
     "audio/lessons/crime_punishment/lesson_3_1_b2.mp3": {
       "sha256": "510dfbc1234e859581f83e7b3f5addd06fdbddb51e565c30d1e4d9f1a44d87dd",
@@ -161802,11 +161802,11 @@
       "uploadedAt": "2026-11-30T09:23:34.973Z"
     },
     "audio/lessons/crime_punishment/lesson_4_1_b5.mp3": {
-      "sha256": "e0a922fc1368cbbbe7dfeffe3382f5ac5631b320386587028984196868242c1d",
-      "md5": "85b89b0c9ea3a27aac6903a77192bba2",
-      "bytes": 268364,
-      "mtimeMs": 1795993276887,
-      "uploadedAt": "2026-11-30T09:23:34.968Z"
+      "sha256": "799bb864d229e85a0841f85e5d1eccaf3240d48ff27f82bfb4d89b602b3045d0",
+      "md5": "caa681ec41458b4872e082b99e1edd75",
+      "bytes": 285069,
+      "mtimeMs": 1798773653887,
+      "uploadedAt": "2027-01-01T03:22:36.178Z"
     },
     "audio/lessons/crime_punishment/lesson_4_1_prologue.mp3": {
       "sha256": "1fe7deb46e004678e2bc1fb15c8dd01e9a755fb649e31144ed5a7ff7abbd8756",
@@ -162110,11 +162110,11 @@
       "uploadedAt": "2026-12-15T10:52:33.185Z"
     },
     "audio/lessons/crime_punishment/timings.json": {
-      "sha256": "f6791aa58b9fca136a10fac667babcdccc808b1e30e7eb00828d7c833ae09b5f",
-      "md5": "28f12707badd0cdd783cea91b9eb88a0",
-      "bytes": 37279,
-      "mtimeMs": 1798631618931,
-      "uploadedAt": "2026-12-31T01:55:19.200Z"
+      "sha256": "d5c469e8831993c760d5f7e0ba9827ab21bea961860d3929fbd50b1d50cb5bd2",
+      "md5": "3bc0a696200fe103e00919c548778733",
+      "bytes": 37281,
+      "mtimeMs": 1798773654109,
+      "uploadedAt": "2027-01-01T03:22:36.177Z"
     },
     "audio/lessons/early_modern_empires/l1_ottoman_empire_suleiman_b1.mp3": {
       "sha256": "206388698227fc9a521a1ed510796e8cfa195e2eb03251d73c001ea4ee73d365",
@@ -169152,11 +169152,11 @@
       "uploadedAt": "2026-12-15T11:43:28.118Z"
     },
     "audio/lessons/interwar_ww2/l3_1940_survival_and_blitz_b1.mp3": {
-      "sha256": "2de15a88ed429fe96b343e85ab53e985457299141044934f9b4b00550acee629",
-      "md5": "3a5cc40b62270cd79205e805c0a82aaa",
-      "bytes": 165932,
-      "mtimeMs": 1797259309015,
-      "uploadedAt": "2026-12-14T14:45:00.929Z"
+      "sha256": "23f9506d74d436003ba358d2e4dd247a2baff0d46f0ba12496f350f700aa2ac0",
+      "md5": "78655186b782d4299c87578e59cd3f22",
+      "bytes": 195789,
+      "mtimeMs": 1798773684049,
+      "uploadedAt": "2027-01-01T03:22:38.432Z"
     },
     "audio/lessons/interwar_ww2/l3_1940_survival_and_blitz_b2.mp3": {
       "sha256": "15c8cf29c412c144c9cc8501e7f79908f54a6fb9acbc8fe02684dd98533b9c71",
@@ -169236,11 +169236,11 @@
       "uploadedAt": "2026-12-15T11:43:28.072Z"
     },
     "audio/lessons/interwar_ww2/l5_empire_commonwealth_victory_b1.mp3": {
-      "sha256": "87209372816501087ad0e88dd0f4af6d56e3718c93fb004538112a6a73fe1f2b",
-      "md5": "74348a299782da62ebda9e391ea15ff9",
-      "bytes": 179276,
-      "mtimeMs": 1797259312849,
-      "uploadedAt": "2026-12-14T14:45:01.061Z"
+      "sha256": "dd6941a0a26701b86c4cfb3c57bcad7b78ecae5eb04f1a3aafd120611f5e6f78",
+      "md5": "8240fa5c534c15e5bf621ec0eef8cbf8",
+      "bytes": 197037,
+      "mtimeMs": 1798773690479,
+      "uploadedAt": "2027-01-01T03:22:38.495Z"
     },
     "audio/lessons/interwar_ww2/l5_empire_commonwealth_victory_b2.mp3": {
       "sha256": "448b4f587e2d074611fb2c36b6c2d7c751f450bd12c7a729f98d68c01969c7fa",
@@ -169320,11 +169320,11 @@
       "uploadedAt": "2026-12-15T11:43:28.151Z"
     },
     "audio/lessons/interwar_ww2/timings.json": {
-      "sha256": "15de8229a55a35fa8b4f06865d7ff91010692ad09cb03f9bf7b546e4831d426d",
-      "md5": "dfb5093d04a4223ba2c3e5f437dbdca8",
-      "bytes": 11765,
-      "mtimeMs": 1798500658651,
-      "uploadedAt": "2026-12-31T01:55:19.328Z"
+      "sha256": "c764d0a42bd8279d2d2e768af89bd47be81acfb2412ad4db885c4369d901955b",
+      "md5": "cb161b3e7023ae29558f509320734921",
+      "bytes": 11717,
+      "mtimeMs": 1798773690684,
+      "uploadedAt": "2027-01-01T03:22:38.474Z"
     },
     "audio/lessons/ks1_castles_and_monarchs/cm_l01_b1.mp3": {
       "sha256": "ef1f2b207efb65c366cb82102c89ad18e5b0386177b61eec9598fa73227ae077",
@@ -174717,11 +174717,11 @@
       "uploadedAt": "2026-11-30T09:23:41.720Z"
     },
     "audio/lessons/medieval_england/lesson_5_b4.mp3": {
-      "sha256": "ad51c3c77b81b13584545832a687e2c8b5e58e048de64ef28161001359d3f953",
-      "md5": "295a1d5f67ace6f440e0357844db7c45",
-      "bytes": 190988,
-      "mtimeMs": 1795995876792,
-      "uploadedAt": "2026-11-30T09:23:41.693Z"
+      "sha256": "43f7cb872085ee2cd47cc3ef7d896c214affe185b5c9b71de12b791c94454fed",
+      "md5": "f9aa248cf6b20bc00abb6fa61025c1e2",
+      "bytes": 204525,
+      "mtimeMs": 1798773724954,
+      "uploadedAt": "2027-01-01T03:22:39.150Z"
     },
     "audio/lessons/medieval_england/lesson_5_b5.mp3": {
       "sha256": "64bb703fc82109ee24c612cda3bf653c5dae9b4618786a8986759c276de3b96e",
@@ -174738,11 +174738,11 @@
       "uploadedAt": "2026-12-15T11:43:28.234Z"
     },
     "audio/lessons/medieval_england/timings.json": {
-      "sha256": "1534f925eaf8def15d76f1c17feea5d77d3dac13e35d032ddcc6a9ff1e250ad7",
-      "md5": "b76158cb4dff1a74ca5f76f39ba56c44",
-      "bytes": 8478,
-      "mtimeMs": 1798501173728,
-      "uploadedAt": "2026-12-31T01:55:21.841Z"
+      "sha256": "23605cb91d5f18787cd583d17b1541722e6283209b299c407d767f46ef5c3d92",
+      "md5": "c4afd975f9c7f4a1874de3fd87d6b919",
+      "bytes": 8479,
+      "mtimeMs": 1798773725085,
+      "uploadedAt": "2027-01-01T03:22:39.024Z"
     },
     "audio/lessons/medieval_lives_and_wars/l1_parish_faith_calendars_b1.mp3": {
       "sha256": "3b5d8fc7e1503df37d0d656f8c9477146eabda577af3f7b8cf6633d56b00b063",
@@ -184034,11 +184034,11 @@
       "uploadedAt": "2026-12-15T08:23:46.840Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_2_1_b5.mp3": {
-      "sha256": "c9a42cb1b1122d2597d3176fbea79656b51ba5868b6daf16f750a0cf6029f8b8",
-      "md5": "fccf4f8ebe33d4a140b8722104419954",
-      "bytes": 205965,
-      "mtimeMs": 1798567612449,
-      "uploadedAt": "2026-12-29T18:16:10.124Z"
+      "sha256": "e65413fd6c07797022418a58ae067f191113c3e11e21aa0e973c29ed4f80d63c",
+      "md5": "ad6d8357f2cbe17d8b4084a077f954f9",
+      "bytes": 236877,
+      "mtimeMs": 1798773662055,
+      "uploadedAt": "2027-01-01T03:22:36.770Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_2_1_prologue.mp3": {
       "sha256": "419a10956306696632ade83cd0f4619bf097e248d5521e44b48b6968a265720f",
@@ -184510,11 +184510,11 @@
       "uploadedAt": "2026-12-15T09:31:46.992Z"
     },
     "audio/lessons/weimar_nazi_germany/timings.json": {
-      "sha256": "e1d06421d32a4df0ef44fa2a8068937a29edbbeaf4d2108dc35545e7a07ba564",
-      "md5": "0e4b48d8da4b23302e23ce2ef360ee12",
+      "sha256": "9f143a348b0328102361b3ecd1bd66db06e504ede8c59e0878bcbd14f79d8eaf",
+      "md5": "2bbea1a0c54d6cc3a666a860af4f592d",
       "bytes": 29087,
-      "mtimeMs": 1798567630227,
-      "uploadedAt": "2026-12-31T01:55:22.080Z"
+      "mtimeMs": 1798773662175,
+      "uploadedAt": "2027-01-01T03:22:36.757Z"
     },
     "audio/museum_tours/aca_01.mp3": {
       "sha256": "b3603912da22197c41847d55660d5c05ab649171ea441346b4f44a50e40ee23c",

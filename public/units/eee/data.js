@@ -2657,7 +2657,7 @@ export default {
             "eyebrow": "Religious Compromise • May 1559",
             "rows": [
               {
-                "a": "Backed the Pope; 26 of 27 bishops refused the Oath of Supremacy.",
+                "a": "Backed the Pope; all but one surviving bishop refused the Oath of Supremacy.",
                 "b": "Rejected Rome, though critics doubted a woman could head the Church.",
                 "criterion": "Church Leadership"
               },
@@ -2896,11 +2896,11 @@ export default {
           "options": [
             "Only three northern Catholic bishops resigned",
             "None, as all of Queen Mary I's bishops swore the oath",
-            "All Catholic bishops except one (26 of 27 bishops)",
+            "All but one of the surviving Catholic bishops",
             "Roughly half of the bishops (14 resigned seats)"
           ],
-          "answer": "All Catholic bishops except one (26 of 27 bishops)",
-          "a": "All Catholic bishops except one (26 of 27 bishops)",
+          "answer": "All but one of the surviving Catholic bishops",
+          "a": "All but one of the surviving Catholic bishops",
           "explanation": "Twenty-six of the twenty-seven Catholic bishops—all except the Bishop of Llandaff—refused the oath and were dismissed from office."
         },
         {

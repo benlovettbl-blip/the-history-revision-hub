@@ -472,7 +472,7 @@
         "passage": [
           {
             "hint": "Blitzkrieg coastal trap",
-            "bullet": "In May 1940 German tanks trapped Allies on the coast → France fell; Churchill refused surrender."
+            "bullet": "In May 1940 German tanks trapped Allies on the coast → Britain rescued troops before France surrendered."
           },
           {
             "hint": "Operation Dynamo rescue",
@@ -509,9 +509,9 @@
         ],
         "watch_out": "Dunkirk was a retreat, not a victory — rescuing 338,000 trained soldiers stopped Britain negotiating peace.",
         "curated": true,
-        "prose_hash": "8f82d9c6bd",
-        "prose_fp": "e4211a47",
-        "question_hash": "ed09870668"
+        "prose_hash": "84c98630ac",
+        "prose_fp": "b51cfc21",
+        "question_hash": "c5489c0c07"
       },
       {
         "stage": 2,
@@ -973,8 +973,8 @@
         ],
         "watch_out": "Britain never stood alone in 1940–1941 — Empire and Commonwealth supplied millions of troops, ships, and materials.",
         "curated": true,
-        "prose_hash": "52e6fc5d38",
-        "prose_fp": "ee2570a9",
+        "prose_hash": "5e886d696f",
+        "prose_fp": "e18c8728",
         "question_hash": "a60f5b6f73"
       },
       {

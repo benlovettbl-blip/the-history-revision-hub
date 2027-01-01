@@ -88,6 +88,8 @@ const KS3_Y7_UNITS = new Set([
   'water_and_sanitation',
   'first_british_empire',
   'industrialisation_and_empire',
+  'pre_1066_britain',
+  'medieval_lives_and_wars',
 ]);
 
 const KS3_Y8_UNITS = new Set([
@@ -97,6 +99,8 @@ const KS3_Y8_UNITS = new Set([
   'australia',
   'great_war',
   'great_war_part2',
+  'early_modern_empires',
+  'ks3_local_history_detective',
 ]);
 
 const KS3_Y9_UNITS = new Set([
@@ -105,6 +109,7 @@ const KS3_Y9_UNITS = new Set([
   'cold_war',
   'us_civil_rights',
   'post_war_britain',
+  'russia_china_revolutions',
 ]);
 
 const KS3_UNITS = [

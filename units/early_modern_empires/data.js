@@ -566,7 +566,7 @@ export default {
           "id": "eme_l1_task",
           "type": "extended_writing",
           "disciplinary_focus": "causation",
-          "tariff": "Enquiry Writing • Causation (2 Paragraphs • KS3)",
+          "tariff": "Enquiry Writing • Causation (1 Analytical Paragraph • KS3)",
           "title": "Causation • Why Ottoman Rule Expanded and Endured (1453–1566)",
           "question": "Why did Ottoman rule expand across three continents and endure for centuries?",
           "topic": "The Ottoman Empire & Suleiman the Magnificent (1453–1566)",
@@ -602,25 +602,19 @@ export default {
             ],
             "model_answer": "Ottoman rule expanded swiftly across Europe, Asia, and North Africa because sultans combined heavy gunpowder weapons with disciplined organisation. In 1453, Mehmed II’s bronze cannons broke Constantinople’s walls and secured the vital trade strait of Istanbul. Under Suleiman I, salaried Janissary infantry won the Battle of Mohács in 1526 while Admiral Barbarossa commanded Mediterranean sea lanes.\n\nJust as importantly, smart governance made that empire last for centuries. Rather than crushing rival faiths, the millet system let Christian and Jewish communities run local courts in return for taxes, and Bayezid II welcomed Jewish refugees expelled from Spain in 1492. Paired with Suleiman’s written Kanun laws, Hurrem Sultan’s palace counsel, and promotion by skill, this system kept Ottoman rule stable for generations."
           },
-          "model_answer": "Ottoman rule expanded swiftly across Europe, Asia, and North Africa because sultans combined heavy gunpowder weapons with disciplined organisation. In 1453, Mehmed II’s bronze cannons broke Constantinople’s walls and secured the vital trade strait of Istanbul. Under Suleiman I, salaried Janissary infantry won the Battle of Mohács in 1526 while Admiral Barbarossa commanded Mediterranean sea lanes.\n\nJust as importantly, smart governance made that empire last for centuries. Rather than crushing rival faiths, the millet system let Christian and Jewish communities run local courts in return for taxes, and Bayezid II welcomed Jewish refugees expelled from Spain in 1492. Paired with Suleiman’s written Kanun laws, Hurrem Sultan’s palace counsel, and promotion by skill, this system kept Ottoman rule stable for generations.",
+          "model_answer": "Ottoman rule expanded across three continents because sultans paired gunpowder power with disciplined rule. Mehmed II’s bronze cannons broke Constantinople in 1453, Suleiman’s paid Janissaries won Mohács in 1526, and Admiral Barbarossa guarded Mediterranean sea lanes. Crucially, smart government made those gains endure for centuries: the millet system let Christian and Jewish groups run local courts for taxes, Bayezid II welcomed 1492 refugees expelled from Spain, and Suleiman’s Kanun laws plus Hurrem Sultan’s counsel promoted talent over birth, keeping the empire stable.",
           "model_tiers": {
             "tier_building": {
               "title": "Building",
-              "text": "Mehmed II used giant bronze cannons to capture Constantinople in 1453, and Janissaries helped Suleiman win battles like Mohács in 1526. Ottoman rule also lasted because the millet system let Christians and Jews worship peacefully.",
-              "level": "Building · Emerging",
-              "verdict": "Names one or two Ottoman strengths (such as cannons or Janissaries) descriptively without linking military conquest to stable multi-faith governance."
+              "text": "Mehmed II used giant bronze cannons to capture Constantinople in 1453, and Janissaries helped Suleiman win battles like Mohács in 1526. Ottoman rule also lasted because the millet system let Christians and Jews worship peacefully."
             },
             "tier_developing": {
               "title": "Developing",
-              "text": "Ottoman armies expanded fast using bronze cannons in 1453, paid Janissary musketeers at Mohács in 1526, and Barbarossa’s fleets. To hold three continents together, sultans used the millet system for different faiths, welcomed 1492 refugees, and enforced Suleiman’s Kanun laws.",
-              "level": "Developing · Expected",
-              "verdict": "Explains how artillery victories, the devshirme levy, and millet toleration worked together, supported by dated facts like 1453 and 1526."
+              "text": "Ottoman armies expanded fast using bronze cannons in 1453, paid Janissary musketeers at Mohács in 1526, and Barbarossa’s fleets across the Mediterranean. To hold three continents together, sultans used the millet system for different faiths, welcomed 1492 Jewish refugees from Spain, and enforced Suleiman’s written Kanun laws fairly."
             },
             "tier_top": {
               "title": "Top Model ★",
-              "text": "Ottoman rule expanded swiftly across Europe, Asia, and North Africa because sultans combined heavy gunpowder weapons with disciplined organisation. In 1453, Mehmed II’s bronze cannons broke Constantinople’s walls and secured the vital trade strait of Istanbul. Under Suleiman I, salaried Janissary infantry won the Battle of Mohács in 1526 while Admiral Barbarossa commanded Mediterranean sea lanes.\n\nJust as importantly, smart governance made that empire last for centuries. Rather than crushing rival faiths, the millet system let Christian and Jewish communities run local courts in return for taxes, and Bayezid II welcomed Jewish refugees expelled from Spain in 1492. Paired with Suleiman’s written Kanun laws, Hurrem Sultan’s palace counsel, and promotion by skill, this system kept Ottoman rule stable for generations.",
-              "level": "Mastery · Greater Depth",
-              "verdict": "Weighs military expansion against Kanun law, Hurrem Sultan’s diplomacy, and millet stability to reach a sustained judgement on why Ottoman rule endured for centuries."
+              "text": "Ottoman rule expanded across three continents because sultans paired gunpowder power with disciplined rule. Mehmed II’s bronze cannons broke Constantinople in 1453, Suleiman’s paid Janissaries won Mohács in 1526, and Admiral Barbarossa guarded Mediterranean sea lanes. Crucially, smart government made those gains endure for centuries: the millet system let Christian and Jewish groups run local courts for taxes, Bayezid II welcomed 1492 refugees expelled from Spain, and Suleiman’s Kanun laws plus Hurrem Sultan’s counsel promoted talent over birth, keeping the empire stable."
             }
           }
         }
@@ -1631,7 +1625,7 @@ export default {
           "id": "eme_l2_task",
           "type": "extended_writing",
           "disciplinary_focus": "significance",
-          "tariff": "Enquiry Writing • Significance (2 Paragraphs • KS3)",
+          "tariff": "Enquiry Writing • Significance (1 Analytical Paragraph • KS3)",
           "title": "Significance • Why Mughal India Was a Global Powerhouse (1526–1658)",
           "question": "What made Mughal India one of the wealthiest and most significant empires of the early modern world?",
           "topic": "Mughal India: Babur, Akbar & Nur Jahan (1526–1658)",
@@ -1667,25 +1661,19 @@ export default {
             ],
             "model_answer": "Mughal India became one of the most significant early modern empires because its rulers matched gunpowder strength with inclusive governance. After Babur’s 1526 cannon victory at Panipat, Emperor Akbar abolished the jizya tax in 1564, promoted Hindu mansabdar commanders, and welcomed interfaith debate at Fatehpur Sikri under Sulh-i-kul. Later, Empress Nur Jahan broke gender boundaries by issuing sealed farmans and minting silver rupees in her own name.\n\nThis stable rule powered extraordinary global wealth. With Raja Todar Mal’s fair land taxes and peaceful roads, over one hundred million subjects produced roughly a quarter of the world’s output. Fine muslin from Dhaka and printed cottons from Surat drew foreign silver into India, funding masterpieces like Shah Jahan’s Taj Mahal long before European companies held power there."
           },
-          "model_answer": "Mughal India became one of the most significant early modern empires because its rulers matched gunpowder strength with inclusive governance. After Babur’s 1526 cannon victory at Panipat, Emperor Akbar abolished the jizya tax in 1564, promoted Hindu mansabdar commanders, and welcomed interfaith debate at Fatehpur Sikri under Sulh-i-kul. Later, Empress Nur Jahan broke gender boundaries by issuing sealed farmans and minting silver rupees in her own name.\n\nThis stable rule powered extraordinary global wealth. With Raja Todar Mal’s fair land taxes and peaceful roads, over one hundred million subjects produced roughly a quarter of the world’s output. Fine muslin from Dhaka and printed cottons from Surat drew foreign silver into India, funding masterpieces like Shah Jahan’s Taj Mahal long before European companies held power there.",
+          "model_answer": "Mughal India was one of the early modern world’s wealthiest empires because inclusive government powered massive trade. After Babur’s 1526 victory at Panipat, Akbar ended the jizya tax in 1564, promoted Hindu mansabdar commanders, and championed debate at Fatehpur Sikri under Sulh-i-kul, while Empress Nur Jahan issued sealed farmans and silver rupees. Combined with Raja Todar Mal’s fair land taxes, over one hundred million subjects produced roughly a quarter of world output, drawing foreign silver for Dhaka muslin and Surat cottons that funded the Taj Mahal.",
           "model_tiers": {
             "tier_building": {
               "title": "Building",
-              "text": "Akbar ended the jizya tax in 1564 and encouraged religious debate at Fatehpur Sikri, while Nur Jahan minted coins in her own name. Mughal India also made fine muslin cloth and built the Taj Mahal.",
-              "level": "Building · Emerging",
-              "verdict": "Describes Mughal wealth or a famous ruler such as Akbar or Shah Jahan with limited explanation of global significance."
+              "text": "Akbar ended the jizya tax in 1564 and encouraged religious debate at Fatehpur Sikri, while Nur Jahan minted coins in her own name. Mughal India also made fine muslin cloth and built the Taj Mahal."
             },
             "tier_developing": {
               "title": "Developing",
-              "text": "Mughal India was significant because Akbar used Sulh-i-kul and Todar Mal’s taxes to unite Hindus and Muslims, and Nur Jahan ruled through farmans and coins. Across its cities and workshops such as Dhaka and Surat, the empire produced roughly a quarter of world output and funded the Taj Mahal.",
-              "level": "Developing · Expected",
-              "verdict": "Explains Mughal significance using dated proof—Sulh-i-kul, jizya abolition (1564), Nur Jahan’s coins, and Indian textile exports."
+              "text": "Mughal India was significant because Akbar used Sulh-i-kul and Todar Mal’s fair taxes to unite Hindus and Muslims, and Empress Nur Jahan ruled through farmans and silver rupees. Across workshops in Dhaka and Surat, the empire produced roughly a quarter of world output and funded Shah Jahan’s Taj Mahal."
             },
             "tier_top": {
               "title": "Top Model ★",
-              "text": "Mughal India became one of the most significant early modern empires because its rulers matched gunpowder strength with inclusive governance. After Babur’s 1526 cannon victory at Panipat, Emperor Akbar abolished the jizya tax in 1564, promoted Hindu mansabdar commanders, and welcomed interfaith debate at Fatehpur Sikri under Sulh-i-kul. Later, Empress Nur Jahan broke gender boundaries by issuing sealed farmans and minting silver rupees in her own name.\n\nThis stable rule powered extraordinary global wealth. With Raja Todar Mal’s fair land taxes and peaceful roads, over one hundred million subjects produced roughly a quarter of the world’s output. Fine muslin from Dhaka and printed cottons from Surat drew foreign silver into India, funding masterpieces like Shah Jahan’s Taj Mahal long before European companies held power there.",
-              "level": "Mastery · Greater Depth",
-              "verdict": "Connects inclusive multi-faith rule, Nur Jahan’s co-sovereignty, and ~25% of world output into a sharp global judgement before British rule."
+              "text": "Mughal India was one of the early modern world’s wealthiest empires because inclusive government powered massive trade. After Babur’s 1526 victory at Panipat, Akbar ended the jizya tax in 1564, promoted Hindu mansabdar commanders, and championed debate at Fatehpur Sikri under Sulh-i-kul, while Empress Nur Jahan issued sealed farmans and silver rupees. Combined with Raja Todar Mal’s fair land taxes, over one hundred million subjects produced roughly a quarter of world output, drawing foreign silver for Dhaka muslin and Surat cottons that funded the Taj Mahal."
             }
           }
         }
@@ -2679,7 +2667,7 @@ export default {
           "id": "eme_l3_task",
           "type": "extended_writing",
           "disciplinary_focus": "change_continuity",
-          "tariff": "Enquiry Writing • Change & Continuity (2 Paragraphs • KS3)",
+          "tariff": "Enquiry Writing • Change & Continuity (3 Short Paragraphs • KS3)",
           "title": "Change & Continuity • China’s Shift From Sea Fleets to Land Empire (1405–1750)",
           "question": "How far did China shift from outward sea voyages to a closed land empire between 1405 and 1750?",
           "topic": "Ming & Qing China: Zheng He, Forbidden City & Silver (1405–1750)",
@@ -2715,25 +2703,19 @@ export default {
             ],
             "model_answer": "Between 1405 and 1750, China made a clear shift away from state-funded ocean voyages toward continental security. Under the Yongle Emperor, Admiral Zheng He led seven huge treasure fleets to Calicut and Malindi. After 1433, however, building Beijing’s Forbidden City and guarding northern borders against Mongol raids led Ming officials to scrap the fleets, while later Manchu Qing emperors focused on expanding across Mongolia, Tibet, and Xinjiang and steering Western ships to Guangzhou.\n\nYet China never became an isolated hermit kingdom. In the 1580s, the Single Whip Reform required taxes in silver, turning China into the magnet for Japanese and Peruvian silver via Manila. Jingdezhen’s blue-and-white porcelain, silk, and tea remained the world’s most sought-after exports, while Emperor Kangxi welcomed Jesuit astronomy. Overall, China stopped sailing state armadas, yet still shaped global trade on its own confident terms."
           },
-          "model_answer": "Between 1405 and 1750, China made a clear shift away from state-funded ocean voyages toward continental security. Under the Yongle Emperor, Admiral Zheng He led seven huge treasure fleets to Calicut and Malindi. After 1433, however, building Beijing’s Forbidden City and guarding northern borders against Mongol raids led Ming officials to scrap the fleets, while later Manchu Qing emperors focused on expanding across Mongolia, Tibet, and Xinjiang and steering Western ships to Guangzhou.\n\nYet China never became an isolated hermit kingdom. In the 1580s, the Single Whip Reform required taxes in silver, turning China into the magnet for Japanese and Peruvian silver via Manila. Jingdezhen’s blue-and-white porcelain, silk, and tea remained the world’s most sought-after exports, while Emperor Kangxi welcomed Jesuit astronomy. Overall, China stopped sailing state armadas, yet still shaped global trade on its own confident terms.",
+          "model_answer": "Between 1405 and 1750, China made a clear shift away from state-funded ocean voyages toward continental security. Under the Yongle Emperor, Admiral Zheng He led seven huge treasure fleets to Calicut and Malindi. After 1433, however, building Beijing’s Forbidden City and guarding northern borders against Mongol raids led Ming officials to scrap the fleets, while later Manchu Qing emperors focused on expanding across Mongolia, Tibet, and Xinjiang and steering Western ships to Guangzhou.\n\nYet China never became an isolated hermit kingdom. In the 1580s, the Single Whip Reform required taxes in silver, turning China into a magnet for Japanese and Peruvian silver via Manila. Jingdezhen’s blue-and-white porcelain, silk, and tea remained the world’s most sought-after exports, while Emperor Kangxi welcomed Jesuit astronomy at court.\n\nOverall, the court ended state sea armadas, yet Chinese goods and silver demand continued to drive world trade firmly on China’s own confident terms.",
           "model_tiers": {
             "tier_building": {
               "title": "Building",
-              "text": "China stopped Zheng He’s sea voyages after 1433 to save silver for the Forbidden City and northern border. However, China still traded porcelain, tea, and silk for foreign silver.",
-              "level": "Building · Emerging",
-              "verdict": "Describes Zheng He’s voyages stopping after 1433 and assumes China simply closed itself off from the world."
+              "text": "China changed its sea policy after 1433 because Ming rulers stopped Admiral Zheng He’s huge treasure voyages to save money for building the Forbidden City and defending the northern border against Mongol raids. Later Qing rulers kept foreign ships limited to Guangzhou. However, China never cut itself off from the world completely, because European and Asian merchants still sailed to trade silver for Chinese porcelain, tea, and silk."
             },
             "tier_developing": {
               "title": "Developing",
-              "text": "State sea policy changed sharply after 1433 when Ming officials ended Zheng He’s fleets to guard northern borders, and Qing rulers expanded inland while regulating trade at Guangzhou. Still, the Single Whip silver tax and Jingdezhen porcelain kept China central to global trade.",
-              "level": "Developing · Expected",
-              "verdict": "Balances the end of Ming sea fleets and Great Wall rebuilding against continuing silver, porcelain, and tea trade."
+              "text": "Between 1405 and 1750, China shifted clearly away from state ocean voyages toward land security. Under the Yongle Emperor, Zheng He sailed seven huge treasure fleets to Calicut and Malindi. After 1433, however, building Beijing’s Forbidden City and guarding against northern Mongol raids convinced Ming officials to scrap the fleets. Later Qing emperors focused inland across Mongolia, Tibet, and Xinjiang while steering Western traders into Guangzhou.\n\nYet China never became a closed hermit kingdom. The 1580s Single Whip Reform collected taxes in silver, drawing Japanese and Peruvian silver straight into China via Manila. Meanwhile, Jingdezhen porcelain, silk, and tea remained prized worldwide, and Emperor Kangxi welcomed Jesuit astronomers.\n\nOverall, state armadas stopped, yet China still shaped global trade on its own confident terms."
             },
             "tier_top": {
               "title": "Top Model ★",
-              "text": "Between 1405 and 1750, China made a clear shift away from state-funded ocean voyages toward continental security. Under the Yongle Emperor, Admiral Zheng He led seven huge treasure fleets to Calicut and Malindi. After 1433, however, building Beijing’s Forbidden City and guarding northern borders against Mongol raids led Ming officials to scrap the fleets, while later Manchu Qing emperors focused on expanding across Mongolia, Tibet, and Xinjiang and steering Western ships to Guangzhou.\n\nYet China never became an isolated hermit kingdom. In the 1580s, the Single Whip Reform required taxes in silver, turning China into the magnet for Japanese and Peruvian silver via Manila. Jingdezhen’s blue-and-white porcelain, silk, and tea remained the world’s most sought-after exports, while Emperor Kangxi welcomed Jesuit astronomy. Overall, China stopped sailing state armadas, yet still shaped global trade on its own confident terms.",
-              "level": "Mastery · Greater Depth",
-              "verdict": "Evaluates both change and continuity across Ming and Qing rule, proving that Single Whip silver demand and Kangxi’s expansion kept China central to world trade."
+              "text": "Between 1405 and 1750, China made a clear shift away from state-funded ocean voyages toward continental security. Under the Yongle Emperor, Admiral Zheng He led seven huge treasure fleets to Calicut and Malindi. After 1433, however, building Beijing’s Forbidden City and guarding northern borders against Mongol raids led Ming officials to scrap the fleets, while later Manchu Qing emperors focused on expanding across Mongolia, Tibet, and Xinjiang and steering Western ships to Guangzhou.\n\nYet China never became an isolated hermit kingdom. In the 1580s, the Single Whip Reform required taxes in silver, turning China into a magnet for Japanese and Peruvian silver via Manila. Jingdezhen’s blue-and-white porcelain, silk, and tea remained the world’s most sought-after exports, while Emperor Kangxi welcomed Jesuit astronomy at court.\n\nOverall, the court ended state sea armadas, yet Chinese goods and silver demand continued to drive world trade firmly on China’s own confident terms."
             }
           }
         }
@@ -3754,7 +3736,7 @@ export default {
           "id": "eme_l4_task",
           "type": "extended_writing",
           "disciplinary_focus": "consequence",
-          "tariff": "Enquiry Writing • Consequence (2 Paragraphs • KS3)",
+          "tariff": "Enquiry Writing • Consequence (1 Analytical Paragraph • KS3)",
           "title": "Consequence • How Printing and Shared Scholarship Reshaped Knowledge (1450–1705)",
           "question": "What were the most far-reaching consequences of the printing press and shared global scholarship for European knowledge?",
           "topic": "Printing Press, Renaissance & Scientific Revolution (1450–1705)",
@@ -3790,25 +3772,19 @@ export default {
             ],
             "model_answer": "One immediate consequence of Gutenberg’s movable type press was a dramatic explosion in shared knowledge across Europe. By 1500, printers had produced roughly twenty million affordable books, spreading Greek manuscripts and Islamic breakthroughs such as Ibn al-Haytham’s Book of Optics (printed 1572). Because identical woodcuts and star charts crossed borders rapidly, Vesalius could disprove ancient anatomy and Copernicus could print his heliocentric model in 1543, followed by Galileo’s 1610 Moon sketches.\n\nIn the long term, this print network permanently established the empirical method. Even when the Roman Inquisition placed Galileo under house arrest in 1633, smuggled editions kept debate alive in Holland and England. By 1660, London’s Royal Society promoted repeatable experiments, backing Isaac Newton’s 1687 Principia on universal gravity while Maria Sibylla Merian’s 1705 Suriname engravings proved direct observation mattered more than blindly trusting old books."
           },
-          "model_answer": "One immediate consequence of Gutenberg’s movable type press was a dramatic explosion in shared knowledge across Europe. By 1500, printers had produced roughly twenty million affordable books, spreading Greek manuscripts and Islamic breakthroughs such as Ibn al-Haytham’s Book of Optics (printed 1572). Because identical woodcuts and star charts crossed borders rapidly, Vesalius could disprove ancient anatomy and Copernicus could print his heliocentric model in 1543, followed by Galileo’s 1610 Moon sketches.\n\nIn the long term, this print network permanently established the empirical method. Even when the Roman Inquisition placed Galileo under house arrest in 1633, smuggled editions kept debate alive in Holland and England. By 1660, London’s Royal Society promoted repeatable experiments, backing Isaac Newton’s 1687 Principia on universal gravity while Maria Sibylla Merian’s 1705 Suriname engravings proved direct observation mattered more than blindly trusting old books.",
+          "model_answer": "Gutenberg’s printing press transformed European knowledge by turning rare manuscripts into twenty million affordable books by 1500. Exact woodcuts and star charts spread Islamic breakthroughs like Ibn al-Haytham’s Book of Optics, printed in 1572, letting Vesalius correct anatomy, Copernicus publish heliocentrism in 1543, and Galileo share 1610 Moon sketches. Even after Galileo’s 1633 house arrest, smuggled editions sustained debate in Holland and England. Consequently, London’s 1660 Royal Society backed repeatable experiments, Newton’s 1687 Principia, and Maria Sibylla Merian’s 1705 Suriname engravings rooted in direct observation.",
           "model_tiers": {
             "tier_building": {
               "title": "Building",
-              "text": "Gutenberg’s printing press made books cheap so ideas by Ibn al-Haytham, Copernicus, and Galileo spread fast. Later, the Royal Society published Isaac Newton’s book on gravity and Maria Sibylla Merian drew real insects.",
-              "level": "Building · Emerging",
-              "verdict": "Lists Gutenberg’s printing press or Galileo’s telescope without tracing how print and shared learning changed scientific proof."
+              "text": "Gutenberg’s printing press made books cheap so ideas by Ibn al-Haytham, Copernicus, and Galileo spread fast. Later, the Royal Society published Isaac Newton’s book on gravity and Maria Sibylla Merian drew real insects."
             },
             "tier_developing": {
               "title": "Developing",
-              "text": "Printing twenty million books by 1500 spread Arabic optics and let Vesalius, Copernicus, and Galileo challenge ancient errors with exact diagrams. Even after Galileo’s 1633 trial, printed books survived and helped the Royal Society, Newton, and Merian build experiment-based science.",
-              "level": "Developing · Expected",
-              "verdict": "Explains how cheap printed books spread Greek and Arabic texts and helped Vesalius, Copernicus, and Galileo challenge older claims."
+              "text": "Printing twenty million books by 1500 spread Greek texts and Arabic optics, letting Vesalius, Copernicus, and Galileo challenge ancient mistakes using exact woodcuts. Even after Galileo’s 1633 trial, smuggled books survived across Holland and England, helping the Royal Society, Isaac Newton, and Maria Sibylla Merian build experiment-based science."
             },
             "tier_top": {
               "title": "Top Model ★",
-              "text": "One immediate consequence of Gutenberg’s movable type press was a dramatic explosion in shared knowledge across Europe. By 1500, printers had produced roughly twenty million affordable books, spreading Greek manuscripts and Islamic breakthroughs such as Ibn al-Haytham’s Book of Optics (printed 1572). Because identical woodcuts and star charts crossed borders rapidly, Vesalius could disprove ancient anatomy and Copernicus could print his heliocentric model in 1543, followed by Galileo’s 1610 Moon sketches.\n\nIn the long term, this print network permanently established the empirical method. Even when the Roman Inquisition placed Galileo under house arrest in 1633, smuggled editions kept debate alive in Holland and England. By 1660, London’s Royal Society promoted repeatable experiments, backing Isaac Newton’s 1687 Principia on universal gravity while Maria Sibylla Merian’s 1705 Suriname engravings proved direct observation mattered more than blindly trusting old books.",
-              "level": "Mastery · Greater Depth",
-              "verdict": "Weighs mass printing against the empirical method (Royal Society, Newton 1687, Merian 1705) while crediting Islamic and Asian foundations."
+              "text": "Gutenberg’s printing press transformed European knowledge by turning rare manuscripts into twenty million affordable books by 1500. Exact woodcuts and star charts spread Islamic breakthroughs like Ibn al-Haytham’s Book of Optics, printed in 1572, letting Vesalius correct anatomy, Copernicus publish heliocentrism in 1543, and Galileo share 1610 Moon sketches. Even after Galileo’s 1633 house arrest, smuggled editions sustained debate in Holland and England. Consequently, London’s 1660 Royal Society backed repeatable experiments, Newton’s 1687 Principia, and Maria Sibylla Merian’s 1705 Suriname engravings rooted in direct observation."
             }
           }
         }
@@ -4828,7 +4804,7 @@ export default {
           "id": "eme_l5_task",
           "type": "extended_writing",
           "disciplinary_focus": "evidence",
-          "tariff": "Enquiry Writing • Evidential Enquiry (2 Paragraphs • KS3)",
+          "tariff": "Enquiry Writing • Evidential Enquiry (2 Short Paragraphs • KS3)",
           "title": "Evidential Enquiry • What Indigenous & Spanish Sources Reveal (1492–1615)",
           "question": "What can Indigenous codices, khipu cords, and Spanish letters reveal about why Aztec and Inca empires fell and what survived?",
           "topic": "Aztec & Inca Worlds and Spanish Conquest (1492–1615)",
@@ -4864,25 +4840,19 @@ export default {
             ],
             "model_answer": "Comparing Indigenous codices with Spanish letters reveals why the old myth of a few hundred Spanish soldiers conquering Mexico and Peru alone is false. Bernal Díaz’s own awe confirms Tenochtitlán’s vast urban planning and chinampas before 1519. Crucially, the Lienzo de Tlaxcala highlights Malintzin’s skilled diplomacy and tens of thousands of Tlaxcalan allies, while Book XII of the Florentine Codex documents how smallpox devastated Tenochtitlán in 1520—just as the same epidemic sparked the Inca civil war before Cajamarca in 1532.\n\nAt the same time, surviving Andean objects and protest letters prove Indigenous identity and criticism endured after conquest. Knotted khipu cords and Guaman Poma’s 1615 drawing defended Inca administrative skill directly before Spain’s king, while Manco Inca’s resistance held out for decades. Alongside Friar Santo Tomás’s 1550 condemnation of Potosí’s forced mita mines as “a mouth of hell,” these combined sources reveal both the tragedy of conquest and the resilience of Indigenous voices."
           },
-          "model_answer": "Comparing Indigenous codices with Spanish letters reveals why the old myth of a few hundred Spanish soldiers conquering Mexico and Peru alone is false. Bernal Díaz’s own awe confirms Tenochtitlán’s vast urban planning and chinampas before 1519. Crucially, the Lienzo de Tlaxcala highlights Malintzin’s skilled diplomacy and tens of thousands of Tlaxcalan allies, while Book XII of the Florentine Codex documents how smallpox devastated Tenochtitlán in 1520—just as the same epidemic sparked the Inca civil war before Cajamarca in 1532.\n\nAt the same time, surviving Andean objects and protest letters prove Indigenous identity and criticism endured after conquest. Knotted khipu cords and Guaman Poma’s 1615 drawing defended Inca administrative skill directly before Spain’s king, while Manco Inca’s resistance held out for decades. Alongside Friar Santo Tomás’s 1550 condemnation of Potosí’s forced mita mines as “a mouth of hell,” these combined sources reveal both the tragedy of conquest and the resilience of Indigenous voices.",
+          "model_answer": "Indigenous codices beside Spanish letters disprove the myth that a few hundred Spaniards conquered Mexico and Peru alone. Bernal Díaz marvelled at Tenochtitlán’s chinampas, the Lienzo de Tlaxcala foregrounds Malintzin’s diplomacy and tens of thousands of Tlaxcalan allies, and Book XII of the Florentine Codex records smallpox shattering Tenochtitlán in 1520 before sparking the Inca civil war.\n\nMeanwhile, knotted khipu cords and Guaman Poma’s 1615 drawing defended Inca skill before Spain’s king, while Manco Inca resisted for decades and Friar Santo Tomás condemned Potosí’s forced mita mines in 1550. Together, these sources reveal both conquest’s tragedy and lasting Indigenous voices.",
           "model_tiers": {
             "tier_building": {
               "title": "Building",
-              "text": "The Lienzo de Tlaxcala shows Malintzin and Tlaxcalan allies helping Cortés, and the Florentine Codex shows smallpox hurting Tenochtitlán. Khipu cords and Guaman Poma’s drawings show Inca knowledge survived even under harsh Potosí mining.",
-              "level": "Building · Emerging",
-              "verdict": "Repeats Spanish claims about guns or horses without testing Indigenous visual records or weighing smallpox and alliances."
+              "text": "The Lienzo de Tlaxcala shows Malintzin and Tlaxcalan allies helping Cortés, and the Florentine Codex shows smallpox hurting Tenochtitlán. Khipu cords and Guaman Poma’s drawings show Inca knowledge survived even under harsh Potosí mining."
             },
             "tier_developing": {
               "title": "Developing",
-              "text": "Indigenous sources disprove the myth of Spanish conquest alone: the Lienzo de Tlaxcala shows Tlaxcalan armies and Malintzin’s diplomacy, while the Florentine Codex records smallpox in 1520. Meanwhile, khipu cords, Guaman Poma’s 1615 drawing, and Santo Tomás’s Potosí letter reveal Indigenous survival and the brutality of forced mita silver.",
-              "level": "Developing · Expected",
-              "verdict": "Combines Indigenous codices (Lienzo de Tlaxcala, Florentine Codex) and khipu evidence with Spanish letters to explain both conquest and survival."
+              "text": "Indigenous sources disprove the myth of Spanish conquest alone. The Lienzo de Tlaxcala shows thousands of Tlaxcalan allies and Malintzin’s diplomacy, while the Florentine Codex records smallpox devastating Tenochtitlán in 1520 before weakening the Incas.\n\nMeanwhile, knotted khipu cords, Guaman Poma’s 1615 drawing, and Friar Santo Tomás’s Potosí letter reveal both Indigenous survival and the brutality of forced mita silver mining."
             },
             "tier_top": {
               "title": "Top Model ★",
-              "text": "Comparing Indigenous codices with Spanish letters reveals why the old myth of a few hundred Spanish soldiers conquering Mexico and Peru alone is false. Bernal Díaz’s own awe confirms Tenochtitlán’s vast urban planning and chinampas before 1519. Crucially, the Lienzo de Tlaxcala highlights Malintzin’s skilled diplomacy and tens of thousands of Tlaxcalan allies, while Book XII of the Florentine Codex documents how smallpox devastated Tenochtitlán in 1520—just as the same epidemic sparked the Inca civil war before Cajamarca in 1532.\n\nAt the same time, surviving Andean objects and protest letters prove Indigenous identity and criticism endured after conquest. Knotted khipu cords and Guaman Poma’s 1615 drawing defended Inca administrative skill directly before Spain’s king, while Manco Inca’s resistance held out for decades. Alongside Friar Santo Tomás’s 1550 condemnation of Potosí’s forced mita mines as “a mouth of hell,” these combined sources reveal both the tragedy of conquest and the resilience of Indigenous voices.",
-              "level": "Mastery · Greater Depth",
-              "verdict": "Cross-examines provenance and perspective across Malintzin’s diplomacy, Tlaxcalan allies, smallpox, Potosí mita labour, and Guaman Poma’s 1615 protest."
+              "text": "Indigenous codices beside Spanish letters disprove the myth that a few hundred Spaniards conquered Mexico and Peru alone. Bernal Díaz marvelled at Tenochtitlán’s chinampas, the Lienzo de Tlaxcala foregrounds Malintzin’s diplomacy and tens of thousands of Tlaxcalan allies, and Book XII of the Florentine Codex records smallpox shattering Tenochtitlán in 1520 before sparking the Inca civil war.\n\nMeanwhile, knotted khipu cords and Guaman Poma’s 1615 drawing defended Inca skill before Spain’s king, while Manco Inca resisted for decades and Friar Santo Tomás condemned Potosí’s forced mita mines in 1550. Together, these sources reveal both conquest’s tragedy and lasting Indigenous voices."
             }
           }
         }
@@ -5889,7 +5859,7 @@ export default {
           "id": "eme_l6_task",
           "type": "extended_writing",
           "disciplinary_focus": "interpretations",
-          "tariff": "Enquiry Writing • Historical Interpretations (2 Paragraphs • KS3)",
+          "tariff": "Enquiry Writing • Historical Interpretations (2 Short Paragraphs • KS3)",
           "title": "Historical Interpretations • Why Historians Reject Eurocentrism for 1700",
           "question": "Why do modern historians reject the traditional view that Europe already dominated world wealth and power by 1700?",
           "topic": "Ruling Diverse Worlds: Synoptic Global Comparison (1450–1750)",
@@ -5925,25 +5895,19 @@ export default {
             ],
             "model_answer": "Supporters of the Traditional Eurocentric View argued Europe already dominated the globe after 1492 because they focused narrowly on European ocean voyages, American silver mines, Gutenberg’s printing press, and Newton’s science. Just as Abraham Ortelius placed crowned Europe atop his 1570 world atlas, nineteenth-century writers read Britain’s later 1850 empire backwards into 1700, overlooking how Ottoman millets, Mughal Sulh-i-kul, and Qing governance held giant Asian realms together.\n\nModern global historians reject that claim because economic evidence for 1700 tells a far different story. In The Great Divergence (2000), Kenneth Pomeranz proved that Qing China and Mughal India together still produced over half of total world output, forcing European merchants to ship Potosí pieces of eight aboard Manila galleons just to buy Indian muslin, Chinese tea, and Jingdezhen porcelain. Alongside Sanjay Subrahmanyam’s Connected Histories—showing how Europe relied on Arabic optics and Asian paper—modern scholarship proves Europe was not yet number one in 1700."
           },
-          "model_answer": "Supporters of the Traditional Eurocentric View argued Europe already dominated the globe after 1492 because they focused narrowly on European ocean voyages, American silver mines, Gutenberg’s printing press, and Newton’s science. Just as Abraham Ortelius placed crowned Europe atop his 1570 world atlas, nineteenth-century writers read Britain’s later 1850 empire backwards into 1700, overlooking how Ottoman millets, Mughal Sulh-i-kul, and Qing governance held giant Asian realms together.\n\nModern global historians reject that claim because economic evidence for 1700 tells a far different story. In The Great Divergence (2000), Kenneth Pomeranz proved that Qing China and Mughal India together still produced over half of total world output, forcing European merchants to ship Potosí pieces of eight aboard Manila galleons just to buy Indian muslin, Chinese tea, and Jingdezhen porcelain. Alongside Sanjay Subrahmanyam’s Connected Histories—showing how Europe relied on Arabic optics and Asian paper—modern scholarship proves Europe was not yet number one in 1700.",
+          "model_answer": "Supporters of the Traditional Eurocentric View focused narrowly on European voyages, American silver, Gutenberg’s press, and Newton’s science. Just as Abraham Ortelius placed crowned Europe atop his 1570 atlas, nineteenth-century writers read Britain’s later 1850 empire backwards into 1700, ignoring giant Ottoman, Mughal, and Qing states.\n\nModern global historians reject that story using economic evidence. In his 2000 book The Great Divergence, Kenneth Pomeranz proved Qing China and Mughal India still produced over half of world output in 1700, drawing Potosí silver for muslin, tea, and porcelain. Alongside Sanjay Subrahmanyam’s Connected Histories showing Europe’s debt to Arabic optics and Asian paper, Europe was not yet dominant in 1700.",
           "model_tiers": {
             "tier_building": {
               "title": "Building",
-              "text": "The Traditional View looked mainly at European ships, printing, and science, just like Ortelius’s atlas. Modern historians like Kenneth Pomeranz disagree because China and Mughal India still made over half of world output in 1700.",
-              "level": "Building · Emerging",
-              "verdict": "Summarises one side of the 1700 debate without explaining why historians disagree or testing evidence from multiple empires."
+              "text": "The Traditional View looked mainly at European ships, printing, and science, just like Ortelius’s atlas. Modern historians like Kenneth Pomeranz disagree because China and Mughal India still made over half of world output in 1700."
             },
             "tier_developing": {
               "title": "Developing",
-              "text": "Older Eurocentric historians focused on Atlantic voyages, print, and Newton while forgetting later 1850 empires did not exist in 1700. Kenneth Pomeranz showed China and India held over half of global output in 1700, absorbing Spanish silver for silk and muslin, while Sanjay Subrahmanyam highlighted connected global borrowing.",
-              "level": "Developing · Expected",
-              "verdict": "Compares Traditional Eurocentric claims against Modern Global evidence (Qing China, Mughal India, silver flows) with clear examples."
+              "text": "Older Eurocentric writers focused on Atlantic voyages, print, and Newton, reading Britain’s later 1850 empire backwards into 1700 like Ortelius’s 1570 atlas. Modern historians disagree because Kenneth Pomeranz proved China and Mughal India held over half of global output in 1700, absorbing Spanish silver for silk and muslin, while Sanjay Subrahmanyam showed Europe borrowed Arabic optics and Asian paper."
             },
             "tier_top": {
               "title": "Top Model ★",
-              "text": "Supporters of the Traditional Eurocentric View argued Europe already dominated the globe after 1492 because they focused narrowly on European ocean voyages, American silver mines, Gutenberg’s printing press, and Newton’s science. Just as Abraham Ortelius placed crowned Europe atop his 1570 world atlas, nineteenth-century writers read Britain’s later 1850 empire backwards into 1700, overlooking how Ottoman millets, Mughal Sulh-i-kul, and Qing governance held giant Asian realms together.\n\nModern global historians reject that claim because economic evidence for 1700 tells a far different story. In The Great Divergence (2000), Kenneth Pomeranz proved that Qing China and Mughal India together still produced over half of total world output, forcing European merchants to ship Potosí pieces of eight aboard Manila galleons just to buy Indian muslin, Chinese tea, and Jingdezhen porcelain. Alongside Sanjay Subrahmanyam’s Connected Histories—showing how Europe relied on Arabic optics and Asian paper—modern scholarship proves Europe was not yet number one in 1700.",
-              "level": "Mastery · Greater Depth",
-              "verdict": "Critiques hindsight (reading 1850 backwards into 1700), weighing European shipping links against Asian manufacturing leadership (>50% world output)."
+              "text": "Supporters of the Traditional Eurocentric View focused narrowly on European voyages, American silver, Gutenberg’s press, and Newton’s science. Just as Abraham Ortelius placed crowned Europe atop his 1570 atlas, nineteenth-century writers read Britain’s later 1850 empire backwards into 1700, ignoring giant Ottoman, Mughal, and Qing states.\n\nModern global historians reject that story using economic evidence. In his 2000 book The Great Divergence, Kenneth Pomeranz proved Qing China and Mughal India still produced over half of world output in 1700, drawing Potosí silver for muslin, tea, and porcelain. Alongside Sanjay Subrahmanyam’s Connected Histories showing Europe’s debt to Arabic optics and Asian paper, Europe was not yet dominant in 1700."
             }
           }
         }

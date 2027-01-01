@@ -3,7 +3,7 @@
 - **Generated:** 2027-01-01
 - **Model:** `gemini-4-neon` (50%-off Batch mode, strictly double-blind — all tier keys, titles, word counts, and HistoryStep labels stripped prior to marking)
 - **Scope:** **20 tiered KS3 units** (`120` stratified scripts: `2` Building, `2` Developing, `2` Top Model ★ per unit across Years 7, 8, and 9)
-- **Plain-Only KS3 Units Logged (Not Yet Tiered):** `pre_1066_britain` (5 tasks), `medieval_lives_and_wars` (5 tasks), `ks3_local_history_detective` (5 tasks)
+- **Plain-Only KS3 Units Logged (Not Yet Tiered):** None — **completed 1 Jan 2027** (`pre_1066_britain`, `medieval_lives_and_wars`, `ks3_local_history_detective` all authored to 3-tier parity; `early_modern_empires` & `russia_china_revolutions` calibrated & onboarded → **`23/23` units / `135/135` tasks PASS** `audit_model_calibration.cjs --ks3 --strict`).
 - **Batch Usage:** `115,878` input · `24,214` output · `190,207` thought tokens (~`£0.95` Batch)
 - **TTS Spend:** **`£0.00`** (`0` `narrative_blocks` edited)
 
@@ -73,5 +73,8 @@ All edits strictly updated `lesson.tasks[].model_tiers` (plus root `model`/`mode
 
 ---
 
-## 4. Follow-Up Backlog Note
-- **3 plain-only KS3 units** (`pre_1066_britain`, `medieval_lives_and_wars`, `ks3_local_history_detective`, 15 tasks total) do not yet have 3-tier `model_tiers` (`Building` / `Developing` / `Top Model ★`). Candidate for a future parity pass alongside onboarding `early_modern_empires` and `russia_china_revolutions` into `KS3_UNIT_SET` in `scripts/audit_model_calibration.cjs`.
+## 4. Tier Parity Closeout (Completed 1 Jan 2027 — `£0.00` TTS)
+- **All 23/23 (100%) KS3 units onboarded into `scripts/audit_model_calibration.cjs` and passing `--ks3 --strict` (`135/135` tasks, `0` fails, `0` warnings, `0` parentheses, `0` AI/expanded sheen):**
+  - Authored 3-tier `model_tiers` (`Building` / `Developing` / `Top Model ★`) for all 15 previously plain-only tasks across **`pre_1066_britain`** (5, Y7), **`medieval_lives_and_wars`** (5, Y7), and **`ks3_local_history_detective`** (5, Y8).
+  - Calibrated all 12 existing tasks across **`early_modern_empires`** (6, Y8) and **`russia_china_revolutions`** (6, Y9) into locked `ks3_stems` word/paragraph envelopes and stripped all parentheses.
+  - Zero `narrative_blocks` modified (`£0.00` TTS). All 18 previously calibrated KS3 units (`108/108` tasks) remained 100% passing.

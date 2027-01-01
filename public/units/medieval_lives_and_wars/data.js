@@ -488,7 +488,7 @@ export default {
           "id": "mlw_l1_task",
           "type": "extended_writing",
           "disciplinary_focus": "evidence",
-          "tariff": "Enquiry Writing • Evidential Enquiry (2 Paragraphs • KS3)",
+          "tariff": "Enquiry Writing • Evidential Enquiry (3 Short Paragraphs • KS3)",
           "title": "Using Evidence • Parish Faith Beyond Fear",
           "question": "How far did the parish church shape everyday medieval life beyond fear of Hell?",
           "topic": "Parish Faith, Calendars & Lived Belief (c. 1150–1485)",
@@ -522,7 +522,21 @@ export default {
             ],
             "model_answer": "Visual evidence such as Salisbury’s Doom painting shows that warning about sin certainly shaped medieval faith. Because church services were spoken in Latin, bright murals painted above the chancel arch taught non-readers about Heaven and Hell, placing both kings and ordinary villagers on the side facing judgement. Belief in purgatory also mattered deeply, encouraging families to pray for dead relatives.\n\nHowever, parish accounts, calendars, and surviving objects reveal that the church shaped daily life far beyond fear. Bells and saints’ days marked time and gave villagers roughly eighty rest days each year outside harvest crunch. Churchwardens’ records and Whitsun church-ales prove neighbours worked together to mend bells, paint screens, and buy guild candles, while witty oak misericords and stained glass brought beauty and humour inside. Taken together, these clues show medieval parish churches acted as both spiritual warning posts and the busy, colourful heart of village life."
           },
-          "model_answer": "Visual evidence such as Salisbury’s Doom painting shows that warning about sin certainly shaped medieval faith. Because church services were spoken in Latin, bright murals painted above the chancel arch taught non-readers about Heaven and Hell, placing both kings and ordinary villagers on the side facing judgement. Belief in purgatory also mattered deeply, encouraging families to pray for dead relatives.\n\nHowever, parish accounts, calendars, and surviving objects reveal that the church shaped daily life far beyond fear. Bells and saints’ days marked time and gave villagers roughly eighty rest days each year outside harvest crunch. Churchwardens’ records and Whitsun church-ales prove neighbours worked together to mend bells, paint screens, and buy guild candles, while witty oak misericords and stained glass brought beauty and humour inside. Taken together, these clues show medieval parish churches acted as both spiritual warning posts and the busy, colourful heart of village life."
+          "model_answer": "Visual evidence such as Salisbury’s Doom painting shows that warning about sin certainly shaped medieval faith. Because church services were spoken in Latin, bright murals painted above the chancel arch taught non-readers about Heaven and Hell, placing both kings and ordinary villagers on the side facing judgement. Belief in purgatory also mattered deeply, encouraging families to pray for dead relatives.\n\nHowever, parish accounts, calendars, and surviving objects reveal that the church shaped daily life far beyond fear. Bells and saints’ days marked time and gave villagers roughly eighty rest days each year outside harvest crunch. Churchwardens’ records and Whitsun church-ales prove neighbours worked together to mend bells, paint screens, and buy guild candles, while witty oak misericords and stained glass brought beauty and humour inside.\n\nOverall, medieval parish churches acted both as warning posts against Hell and as the busy, colourful heart of village community life.",
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "text": "The parish church definitely taught people to fear Hell. Salisbury’s Doom painting showed bright pictures of judgement so people who could not read Latin still understood sin and purgatory. However, church life was also about community and fun. Saints’ days gave villagers time off work to rest, and neighbours raised money at Whitsun church-ales to mend bells and decorate the building together."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "text": "Pictures inside parish churches prove warning about sin shaped everyday faith. Salisbury’s Doom mural hung above the arch in bright colour so non-readers feared Judgement and prayed for dead family members in purgatory, since services were spoken in Latin.\n\nStill, parish records show the church meant far more than fear. Bells and saints’ days marked the year and brought roughly eighty rest days outside harvest time. Churchwardens’ accounts and Whitsun church-ales show neighbours fixing bells, buying candles, and enjoying witty wooden misericords and stained glass.\n\nOverall, medieval churches warned sinners about Hell, yet they mattered even more as the cheerful social centre holding every village together."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "text": "Visual evidence such as Salisbury’s Doom painting shows that warning about sin certainly shaped medieval faith. Because church services were spoken in Latin, bright murals painted above the chancel arch taught non-readers about Heaven and Hell, placing both kings and ordinary villagers on the side facing judgement. Belief in purgatory also mattered deeply, encouraging families to pray for dead relatives.\n\nHowever, parish accounts, calendars, and surviving objects reveal that the church shaped daily life far beyond fear. Bells and saints’ days marked time and gave villagers roughly eighty rest days each year outside harvest crunch. Churchwardens’ records and Whitsun church-ales prove neighbours worked together to mend bells, paint screens, and buy guild candles, while witty oak misericords and stained glass brought beauty and humour inside.\n\nOverall, medieval parish churches acted both as warning posts against Hell and as the busy, colourful heart of village community life."
+            }
+          }
         }
       ],
       "workbook_recto": {
@@ -1497,7 +1511,7 @@ export default {
           "id": "mlw_l2_task",
           "type": "extended_writing",
           "disciplinary_focus": "similarity_difference",
-          "tariff": "Enquiry Writing • Similarity & Difference (2 Paragraphs • KS3)",
+          "tariff": "Enquiry Writing • Similarity & Difference (1 Analytical Paragraph • KS3)",
           "title": "Comparing Power • Medieval Women Across Three Ranks",
           "question": "How similar were the ways Eleanor of Aquitaine, Margery Kempe, and Margaret Paston exercised power in a man’s world?",
           "topic": "Medieval Women: Agency, Power & Voice (c. 1150–1450)",
@@ -1531,7 +1545,21 @@ export default {
             ],
             "model_answer": "Across royal, urban, and gentry life, these three women exercised very different kinds of power. Eleanor of Aquitaine held direct crown authority as Duchess of Aquitaine and later regent for Richard I, raising taxes and steering castles across two realms. By contrast, Margery Kempe held no land or noble title, claiming influence through pilgrimage, mystical visions, and bold public answers before York’s archbishop. Meanwhile, Margaret Paston commanded gentry estate defence and household budgets at Gresham, ordering crossbows, poleaxes, almonds, and children’s cloth in one letter.\n\nYet strong similarities linked all three women inside a society where men still ran official courts and titles. Both Margery and Margaret depended on hired scribes to turn their spoken orders and life stories into lasting ink, while Eleanor used fine royal books and seals to stamp her authority. None could escape male legal limits completely, but every one of them showed sharp agency through courage, wit, faith, and determined action rather than passive silence."
           },
-          "model_answer": "Across royal, urban, and gentry life, these three women exercised very different kinds of power. Eleanor of Aquitaine held direct crown authority as Duchess of Aquitaine and later regent for Richard I, raising taxes and steering castles across two realms. By contrast, Margery Kempe held no land or noble title, claiming influence through pilgrimage, mystical visions, and bold public answers before York’s archbishop. Meanwhile, Margaret Paston commanded gentry estate defence and household budgets at Gresham, ordering crossbows, poleaxes, almonds, and children’s cloth in one letter.\n\nYet strong similarities linked all three women inside a society where men still ran official courts and titles. Both Margery and Margaret depended on hired scribes to turn their spoken orders and life stories into lasting ink, while Eleanor used fine royal books and seals to stamp her authority. None could escape male legal limits completely, but every one of them showed sharp agency through courage, wit, faith, and determined action rather than passive silence."
+          "model_answer": "Across royal, urban, and gentry life, Eleanor of Aquitaine, Margery Kempe, and Margaret Paston exercised very different forms of power. Eleanor held direct crown authority as Duchess of Aquitaine and regent for Richard I, Margery claimed spiritual influence through pilgrimage and bold answers before York’s archbishop, and Margaret directed gentry defence and household spending at Gresham. Yet strong similarities linked all three inside a male-dominated legal world: Margery and Margaret worked through hired scribes, while Eleanor used royal seals to record lasting authority with courage and wit.",
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "text": "Eleanor of Aquitaine held real royal power as queen and regent, while Margaret Paston ran a family manor house. Margery Kempe had no land or title, yet she still spoke boldly to church leaders about her religious visions."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "text": "These three women used different kinds of power because of their rank. Eleanor of Aquitaine governed lands and ruled as regent for Richard I, Margaret Paston managed gentry estate defence at Gresham, and Margery Kempe relied on pilgrimage and bold speech before York’s archbishop. Yet all three used scribes or seals to make their voices last inside a man’s world."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "text": "Across royal, urban, and gentry life, Eleanor of Aquitaine, Margery Kempe, and Margaret Paston exercised very different forms of power. Eleanor held direct crown authority as Duchess of Aquitaine and regent for Richard I, Margery claimed spiritual influence through pilgrimage and bold answers before York’s archbishop, and Margaret directed gentry defence and household spending at Gresham. Yet strong similarities linked all three inside a male-dominated legal world: Margery and Margaret worked through hired scribes, while Eleanor used royal seals to record lasting authority with courage and wit."
+            }
+          }
         }
       ],
       "workbook_recto": {
@@ -2513,7 +2541,7 @@ export default {
           "id": "mlw_l3_task",
           "type": "extended_writing",
           "disciplinary_focus": "causation",
-          "tariff": "Enquiry Writing • Causation (2 Paragraphs • KS3)",
+          "tariff": "Enquiry Writing • Causation (1 Analytical Paragraph • KS3)",
           "title": "Explaining Causes • Wales vs Scotland",
           "question": "Why did England’s kings conquer Wales yet fail to keep control of Scotland?",
           "topic": "Four Nations: Edward I, Wales & Scotland (1277–1406)",
@@ -2547,7 +2575,21 @@ export default {
             ],
             "model_answer": "England’s kings succeeded in conquering Wales largely because local divisions weakened resistance right beside England’s border. Although Welsh communities shared proud laws under Cyfraith Hywel, rival princes split loyalties before Llywelyn ap Gruffudd died at Cilmeri in 1282. Edward I then locked northern Wales down using both English law under the Statute of Rhuddlan (1284) and his costly Iron Ring of sea-supplied stone castles such as Conwy, Caernarfon, and Rhuddlan.\n\nIn contrast, Scotland resisted English control far more effectively because geography, unity, and battlefield skill worked together. Scotland already operated as one united kingdom far further north, stretching English supply roads dangerously thin. At Bannockburn in 1314, Robert the Bruce used tight schiltron spear rings on wet ground to break Edward II’s heavy horses, while the 1320 Declaration of Arbroath and French ties backed Scottish sovereignty across Europe. Geography and political unity mattered most, making Edward’s castle policy impossible to repeat across all of Scotland."
           },
-          "model_answer": "England’s kings succeeded in conquering Wales largely because local divisions weakened resistance right beside England’s border. Although Welsh communities shared proud laws under Cyfraith Hywel, rival princes split loyalties before Llywelyn ap Gruffudd died at Cilmeri in 1282. Edward I then locked northern Wales down using both English law under the Statute of Rhuddlan (1284) and his costly Iron Ring of sea-supplied stone castles such as Conwy, Caernarfon, and Rhuddlan.\n\nIn contrast, Scotland resisted English control far more effectively because geography, unity, and battlefield skill worked together. Scotland already operated as one united kingdom far further north, stretching English supply roads dangerously thin. At Bannockburn in 1314, Robert the Bruce used tight schiltron spear rings on wet ground to break Edward II’s heavy horses, while the 1320 Declaration of Arbroath and French ties backed Scottish sovereignty across Europe. Geography and political unity mattered most, making Edward’s castle policy impossible to repeat across all of Scotland."
+          "model_answer": "England’s kings conquered Wales because rival princes weakened border resistance, letting Edward I finish his campaign after Llywelyn ap Gruffudd died at Cilmeri in 1282. He then secured northern Wales through the Statute of Rhuddlan of 1284 and his sea-supplied Iron Ring of stone castles at Conwy and Caernarfon. Scotland, by contrast, stayed independent because unity and geography worked together: long supply lines weakened English armies, Robert the Bruce broke heavy horses with schiltron spear rings at Bannockburn in 1314, and the 1320 Declaration of Arbroath rallied Scottish sovereignty.",
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "text": "Edward I conquered Wales because rival Welsh princes fought each other, and he built huge stone castles to lock down the land. Scotland stayed free because it was more united further north and beat Edward II at Bannockburn in 1314."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "text": "England conquered Wales largely because rival princes divided resistance near the border. After Llywelyn ap Gruffudd died in 1282, Edward I imposed the Statute of Rhuddlan in 1284 and built his sea-supplied Iron Ring of castles. Scotland resisted better because distance stretched English supplies, Robert the Bruce won Bannockburn in 1314, and the Declaration of Arbroath backed unity."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "text": "England’s kings conquered Wales because rival princes weakened border resistance, letting Edward I finish his campaign after Llywelyn ap Gruffudd died at Cilmeri in 1282. He then secured northern Wales through the Statute of Rhuddlan of 1284 and his sea-supplied Iron Ring of stone castles at Conwy and Caernarfon. Scotland, by contrast, stayed independent because unity and geography worked together: long supply lines weakened English armies, Robert the Bruce broke heavy horses with schiltron spear rings at Bannockburn in 1314, and the 1320 Declaration of Arbroath rallied Scottish sovereignty."
+            }
+          }
         }
       ],
       "workbook_recto": {
@@ -3497,7 +3539,7 @@ export default {
           "id": "mlw_l4_task",
           "type": "extended_writing",
           "disciplinary_focus": "significance",
-          "tariff": "Enquiry Writing • Historical Significance (2 Paragraphs • KS3)",
+          "tariff": "Enquiry Writing • Historical Significance (1 Analytical Paragraph • KS3)",
           "title": "Weighing Significance • Agincourt, Logistics & Joan",
           "question": "How significant were ordinary archers, siege logistics, and Joan of Arc in deciding the Hundred Years’ War?",
           "topic": "The Hundred Years’ War, Agincourt & Joan of Arc (1337–1453)",
@@ -3531,7 +3573,21 @@ export default {
             ],
             "model_answer": "In the short term, ordinary archers and careful logistics were hugely significant in delivering England’s dramatic win at Agincourt in 1415. Although songs like the Agincourt Carol thanked God and King Henry V alone, surviving muster rolls prove paid clerks organised ships, food, and sixpence-a-day longbowmen who stopped French knights cold in wet mud. That planning briefly pushed England close to ruling northern France after 1420.\n\nIn the long term, however, Joan of Arc and new siege cannons decided who actually won the war. By lifting Orléans and leading Charles VII to Reims in 1429, Joan sparked the decisive turning point that restored French morale — and condemning her for heresy at Rouen in 1431 only strengthened her legend. Soon after, paid French artillery smashed stone castles and ended English rule at Castillon in 1453. Those lost lands and crushing war debts rolled straight back across the Channel, fuelling the crisis that ignited England’s Wars of the Roses."
           },
-          "model_answer": "In the short term, ordinary archers and careful logistics were hugely significant in delivering England’s dramatic win at Agincourt in 1415. Although songs like the Agincourt Carol thanked God and King Henry V alone, surviving muster rolls prove paid clerks organised ships, food, and sixpence-a-day longbowmen who stopped French knights cold in wet mud. That planning briefly pushed England close to ruling northern France after 1420.\n\nIn the long term, however, Joan of Arc and new siege cannons decided who actually won the war. By lifting Orléans and leading Charles VII to Reims in 1429, Joan sparked the decisive turning point that restored French morale — and condemning her for heresy at Rouen in 1431 only strengthened her legend. Soon after, paid French artillery smashed stone castles and ended English rule at Castillon in 1453. Those lost lands and crushing war debts rolled straight back across the Channel, fuelling the crisis that ignited England’s Wars of the Roses."
+          "model_answer": "In the short term, ordinary archers and careful planning were crucial at Agincourt in 1415. Surviving muster rolls prove paid clerks organised ships, food, and sixpence-a-day longbowmen who stopped French knights in wet mud. In the long term, however, Joan of Arc and siege cannons proved decisive. Lifting Orléans and guiding Charles VII to Reims in 1429 revived French morale, and executing her at Rouen in 1431 only grew her legend. Soon after, French artillery ended English rule at Castillon in 1453, sparking the crisis behind England’s Wars of the Roses.",
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "text": "Paid English longbowmen and careful planning helped Henry V win Agincourt in 1415. However, Joan of Arc lifted French spirit in 1429, and new French cannons finally won the Hundred Years’ War at Castillon in 1453."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "text": "In the short term, muster rolls show paid clerks, ships, and sixpence-a-day archers gave Henry V his famous Agincourt victory in 1415. In the long term, however, Joan of Arc mattered more for turning French morale at Orléans and Reims in 1429, before French siege cannons smashed castles and ended English rule at Castillon in 1453."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "text": "In the short term, ordinary archers and careful planning were crucial at Agincourt in 1415. Surviving muster rolls prove paid clerks organised ships, food, and sixpence-a-day longbowmen who stopped French knights in wet mud. In the long term, however, Joan of Arc and siege cannons proved decisive. Lifting Orléans and guiding Charles VII to Reims in 1429 revived French morale, and executing her at Rouen in 1431 only grew her legend. Soon after, French artillery ended English rule at Castillon in 1453, sparking the crisis behind England’s Wars of the Roses."
+            }
+          }
         }
       ],
       "workbook_recto": {
@@ -4508,7 +4564,7 @@ export default {
           "id": "mlw_l5_task",
           "type": "extended_writing",
           "disciplinary_focus": "interpretations",
-          "tariff": "Enquiry Writing • Historical Interpretations (2 Paragraphs • KS3)",
+          "tariff": "Enquiry Writing • Historical Interpretations (2 Paragraphs + Verdict • KS3)",
           "title": "Weighing Interpretations • Richard III & 1485",
           "question": "Why do historians disagree about Richard III — and how far did Bosworth 1485 end medieval England?",
           "topic": "The Wars of the Roses & Bosworth 1485 (1453–1485)",
@@ -4542,7 +4598,21 @@ export default {
             ],
             "model_answer": "Historians disagree sharply about Richard III because the Traditional Tudor View and the Modern View draw on very different evidence and motives. Writing under the winning Tudor dynasty, Thomas More used hostile stories and political propaganda to describe Richard as a cruel usurper with a withered arm and crooked back, making Henry VII appear a rightful rescuer. In contrast, modern archaeologists corrected guidebooks using cannon shot and a silver-gilt boar badge found two miles from Ambion Hill, while the 2012 Leicester dig proved Richard had scoliosis yet normal arms — revealing a tough medieval king shaped by violent times rather than a cartoon monster.\n\nBosworth in 1485 also changed England less instantly than Tudor stories claimed. Ordinary village parishes, calendars, women’s work, and Four Nations tensions carried straight on across the morning of 23 August. Yet Henry VII did mark a lasting shift between 1485 and 1509 by marrying Elizabeth of York, displaying the Tudor Rose, curbing private noble armies, and saving royal cash — creating the calm, secure throne Henry VIII inherited by 1517."
           },
-          "model_answer": "Historians disagree sharply about Richard III because the Traditional Tudor View and the Modern View draw on very different evidence and motives. Writing under the winning Tudor dynasty, Thomas More used hostile stories and political propaganda to describe Richard as a cruel usurper with a withered arm and crooked back, making Henry VII appear a rightful rescuer. In contrast, modern archaeologists corrected guidebooks using cannon shot and a silver-gilt boar badge found two miles from Ambion Hill, while the 2012 Leicester dig proved Richard had scoliosis yet normal arms — revealing a tough medieval king shaped by violent times rather than a cartoon monster.\n\nBosworth in 1485 also changed England less instantly than Tudor stories claimed. Ordinary village parishes, calendars, women’s work, and Four Nations tensions carried straight on across the morning of 23 August. Yet Henry VII did mark a lasting shift between 1485 and 1509 by marrying Elizabeth of York, displaying the Tudor Rose, curbing private noble armies, and saving royal cash — creating the calm, secure throne Henry VIII inherited by 1517."
+          "model_answer": "Historians disagree sharply about Richard III because the Traditional Tudor View and the Modern View draw on very different evidence and motives. Writing under the winning Tudor dynasty, Thomas More used hostile stories and political propaganda to describe Richard as a cruel usurper with a withered arm and crooked back, making Henry VII appear a rightful rescuer. In contrast, modern archaeologists corrected guidebooks using cannon shot and a silver-gilt boar badge found two miles from Ambion Hill, while the 2012 Leicester dig proved Richard had scoliosis yet normal arms, revealing a tough medieval king.\n\nBosworth in 1485 also changed England less instantly than Tudor stories claimed. Ordinary village parishes, calendars, women’s work, and Four Nations tensions carried straight on across the morning of 23 August. Yet Henry VII marked a lasting shift by marrying Elizabeth of York, displaying the Tudor Rose, curbing private noble armies, and saving royal cash.\n\nOverall, Tudor bias distorted Richard III’s reputation, while Bosworth began slow political stability rather than ending medieval life overnight.",
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "text": "Historians disagree about Richard III because Tudor writers like Thomas More wanted to make Henry VII look like a hero, so they called Richard a cruel villain. Later archaeologists found Richard’s bones in Leicester in 2012 and proved he did not have a withered arm. Also, Bosworth in 1485 did not change everyday village life straight away, even though Henry VII slowly made the English throne safer and richer."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "text": "Historians argue over Richard III because Tudor propaganda clashes with modern evidence. Writing under the winning Tudors, Thomas More portrayed Richard as a crooked usurper to boost Henry VII’s rightful claim. Yet archaeologists found a silver-gilt boar badge near Ambion Hill, and the 2012 Leicester dig showed scoliosis without a withered arm, suggesting a fierce medieval king rather than a cartoon monster.\n\nBosworth in 1485 also brought less instant change than stories suggest. Village parishes, work, and Four Nations tensions carried on across 23 August.\n\nOverall, Tudor bias distorted Richard III’s image, while Henry VII’s marriage, calm finances, and curbs on noble armies slowly created the secure Tudor crown."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "text": "Historians disagree sharply about Richard III because the Traditional Tudor View and the Modern View draw on very different evidence and motives. Writing under the winning Tudor dynasty, Thomas More used hostile stories and political propaganda to describe Richard as a cruel usurper with a withered arm and crooked back, making Henry VII appear a rightful rescuer. In contrast, modern archaeologists corrected guidebooks using cannon shot and a silver-gilt boar badge found two miles from Ambion Hill, while the 2012 Leicester dig proved Richard had scoliosis yet normal arms, revealing a tough medieval king.\n\nBosworth in 1485 also changed England less instantly than Tudor stories claimed. Ordinary village parishes, calendars, women’s work, and Four Nations tensions carried straight on across the morning of 23 August. Yet Henry VII marked a lasting shift by marrying Elizabeth of York, displaying the Tudor Rose, curbing private noble armies, and saving royal cash.\n\nOverall, Tudor bias distorted Richard III’s reputation, while Bosworth began slow political stability rather than ending medieval life overnight."
+            }
+          }
         }
       ],
       "workbook_recto": {

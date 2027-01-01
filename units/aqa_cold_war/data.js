@@ -1,4 +1,3 @@
-// Auto-generated unit module for aqa_cold_war (AQA Paper 1 Sec B: 8145/1B/C)
 export default {
   "id": "aqa_cold_war",
   "title": "Conflict and Tension between East and West, 1945–1972",
@@ -9425,8 +9424,8 @@ export default {
           "question": "How did the Apollo programme reverse Soviet space prestige by July 1969?",
           "questionHeading": "How did the Apollo programme reverse Soviet space prestige by July 1969?",
           "para_ref": "[5.1–5.2]",
-          "text": "<p><span class=\"para-ref\">[5.1]</span> Gagarin’s flight humiliated Washington just weeks after the Bay of Pigs disaster. In May 1961, President John F. Kennedy announced a bold Cold War race: landing a human on the Moon before 1970. Congress poured twenty-five billion dollars into NASA’s <strong>Apollo programme</strong>, aided by mathematicians like Katherine Johnson.</p>\n<p><span class=\"para-ref\">[5.2]</span> Both sides suffered tragic setbacks, including the 1966 death of Soviet designer Korolev. Even so, Apollo 11 landed Neil Armstrong and Buzz Aldrin on the Moon on 20 July 1969 before 600 million viewers. Both the Arms Race and Space Race cost tens of billions of dollars, straining superpower budgets.</p>",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Gagarin’s flight humiliated Washington just weeks after the Bay of Pigs disaster. In May 1961, President John F. Kennedy announced a bold Cold War race: landing a human on the Moon before 1970. Congress poured twenty-five billion dollars into NASA’s <strong>Apollo programme</strong>, aided by mathematicians like Katherine Johnson.</p>\n<p><span class=\"para-ref\">[5.2]</span> Both sides suffered tragic setbacks, including the 1966 death of Soviet designer Korolev. Even so, Apollo 11 landed Neil Armstrong and Buzz Aldrin on the Moon on 20 July 1969 before 600 million viewers. Both the Arms Race and Space Race cost tens of billions of dollars, straining superpower budgets.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> Gagarin’s flight humiliated Washington, and five days later the Bay of Pigs disaster deepened the blow. In May 1961, President John F. Kennedy announced a bold Cold War race: landing a human on the Moon before 1970. Congress poured twenty-five billion dollars into NASA’s <strong>Apollo programme</strong>, aided by mathematicians like Katherine Johnson.</p>\n<p><span class=\"para-ref\">[5.2]</span> Both sides suffered tragic setbacks, including the 1966 death of Soviet designer Korolev. Even so, Apollo 11 landed Neil Armstrong and Buzz Aldrin on the Moon on 20 July 1969 before 600 million viewers. Both the Arms Race and Space Race cost tens of billions of dollars, straining superpower budgets.</p>",
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Gagarin’s flight humiliated Washington, and five days later the Bay of Pigs disaster deepened the blow. In May 1961, President John F. Kennedy announced a bold Cold War race: landing a human on the Moon before 1970. Congress poured twenty-five billion dollars into NASA’s <strong>Apollo programme</strong>, aided by mathematicians like Katherine Johnson.</p>\n<p><span class=\"para-ref\">[5.2]</span> Both sides suffered tragic setbacks, including the 1966 death of Soviet designer Korolev. Even so, Apollo 11 landed Neil Armstrong and Buzz Aldrin on the Moon on 20 July 1969 before 600 million viewers. Both the Arms Race and Space Race cost tens of billions of dollars, straining superpower budgets.</p>",
           "level_4": "Stung by Gagarin, Kennedy committed NASA’s Apollo programme to landing Americans on the Moon before 1970; aided by mathematicians like Katherine Johnson, Apollo 11 landed Neil Armstrong and Buzz Aldrin in July 1969.",
           "prose_hash": "2e89dec91d",
           "image": "/images/aqa_cold_war/l07_b5_apollo_11_moon_1969.jpg",
@@ -9529,7 +9528,7 @@ export default {
           "trigger": "To beat Moscow, Kennedy launched the Apollo programme culminating in 1969.",
           "desc": "Apollo programme • 1969 Moon landing • Katherine Johnson • technological prestige",
           "connective": "Reclaimed American technological prestige while costing both sides staggering sums.",
-          "prose_hash": "2e89dec91d",
+          "prose_hash": "c2c3084ed6",
           "heading": "How did the Apollo programme reverse Soviet space prestige by July 1969?"
         }
       ],
@@ -9600,7 +9599,7 @@ export default {
             "desc": "Apollo programme • 1969 Moon landing • Katherine Johnson • technological prestige",
             "connective": "Reclaimed American technological prestige while costing both sides staggering sums.",
             "question": "How did the Apollo programme reverse Soviet space prestige by July 1969?",
-            "prose_hash": "2e89dec91d"
+            "prose_hash": "c2c3084ed6"
           }
         ]
       },

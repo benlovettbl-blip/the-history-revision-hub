@@ -109,6 +109,10 @@ function formatProseHtml(raw, addDropCap = false) {
     .replace(/<span class="para-ref">\[[^\]]+\]<\/span>\s*/gi, '')
     .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
     .replace(/\*([^*]+)\*/g, '<em>$1</em>')
+    .replace(/twenty-six <strong>Catholic bishops appointed by Mary<\/strong>/gi, 'the <strong>surviving Catholic bishops appointed by Mary</strong>')
+    .replace(/twenty-six Catholic bishops appointed by Mary/gi, 'the surviving Catholic bishops appointed by Mary')
+    .replace(/All Catholic bishops except one<\/strong>—twenty-six of the twenty-seven bishops—refused/gi, 'All but one of the surviving Catholic bishops<\/strong> refused')
+    .replace(/All Catholic bishops except one—twenty-six of the twenty-seven bishops—refused/gi, 'All but one of the surviving Catholic bishops refused')
     .trim();
   if (!s.includes('<p>')) {
     s = s
@@ -658,11 +662,13 @@ async function renderSourceBand(src, chNum, sourceQNum = 1, compactBand = false)
     // Size image cleanly by natural ratio so image height sits nicely (~210–255px visual, ZERO distortion!)
     const colW = meta.ratio >= 1.2 ? 255 : (meta.ratio >= 0.9 ? 205 : (meta.ratio >= 0.6 ? 168 : 138));
     const cap = cleanInlinePdFromCaption(src.caption || '');
+    const isLaterPainting = /1796|de Loutherbourg|later historical/i.test(`${titleClean} ${cap}`);
+    const kickerSub = isLaterPainting ? 'Later Historical Painting (1796)' : 'Contemporary Visual Record';
     return `
     <section class="source-band ${compactBand ? 'sb-compact' : ''}" data-source-letter="${esc(letter)}" data-chapter="${chNum}" style="grid-template-columns:${colW}px 1fr;">
       <img src="${uri}" alt="${esc(src.image_alt || titleClean)}" />
       <div class="sb-right">
-        <div class="src-kicker">Source ${esc(letter)} &middot; Contemporary Visual Record</div>
+        <div class="src-kicker">Source ${esc(letter)} &middot; ${kickerSub}</div>
         <h3 class="src-title">${esc(titleClean)}</h3>
         ${cap ? `<p class="src-cap">${esc(cap)}</p>` : ''}
         <div class="src-prov">${prov}</div>
@@ -872,7 +878,7 @@ async function renderFrontMatter() {
     ['Apr 1559', 'Treaty of Cateau-Cambrésis', 'Ends war with France; England confirms loss of Calais.', 'KT 1.1'],
     ['May 1559', 'Religious Settlement', 'Acts of Supremacy & Uniformity + 57 Royal Injunctions.', 'KT 1.2'],
     ['Jul 1560', 'Treaty of Edinburgh', 'English aid helps expel French troops from Scotland.', 'KT 1.1'],
-    ['1562', 'Crucifix Controversy', 'Puritan bishops pressure Elizabeth over her chapel crucifix.', 'KT 1.3'],
+    ['1559–60', 'Crucifix Controversy', 'Puritan bishops oppose crucifixes; Elizabeth keeps hers in her Royal Chapel.', 'KT 1.3'],
     ['1566', 'Vestments Crisis', 'Parker’s Book of Advertisements; 37 London ministers suspended.', 'KT 1.3'],
     ['1567', 'Duke of Alba in Flanders', '10,000 Spanish troops reach the Netherlands across the Channel.', 'KT 1.3'],
     ['May 1568', 'Mary Flees to England', 'Defeated at Langside; Elizabeth opens the York inquiry.', 'KT 1.4'],

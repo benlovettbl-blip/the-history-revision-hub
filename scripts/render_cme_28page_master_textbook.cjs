@@ -350,7 +350,7 @@ const ENQUIRY_EDITORIAL = [
     title: 'The Outbreak of the Six-Day War (1964–1967)',
     shortTitle: 'Outbreak of the Six-Day War',
     enquiryQuestion:
-      'How did water disputes, border raids, and escalating rhetoric make a second Arab-Israeli war inevitable?',
+      'How did water disputes, border raids, and escalating rhetoric make a third Arab-Israeli war inevitable?',
     versoSubtitle: 'Part I: The Arab Summit, Water Conflicts & Syrian Frontier Skirmishes',
     rectoSubtitle: 'Part II: Escalation, The Samu Raid & The Path to War',
     rectoAnchor:

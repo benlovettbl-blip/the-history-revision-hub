@@ -517,7 +517,7 @@
           "id": "lhd_l1_t1",
           "type": "evaluative_essay",
           "disciplinary_focus": "change_continuity",
-          "tariff": "",
+          "tariff": "Enquiry Writing • Change & Continuity (3 Short Paragraphs • KS3)",
           "title": "Extended Analytical Writing",
           "question": "How far did modern planning transform Milton Keynes’s earlier landscape between 1800 and 1967?",
           "topic": "Change & Continuity: Map Regression & Landscape Palimpsest",
@@ -560,7 +560,21 @@
             ],
             "model_answer": "Modern planning and earlier industry transformed northern Buckinghamshire dramatically between 1800 and 1967. The 1811 Iron Trunk Aqueduct and 1838 Wolverton Railway Works turned quiet fields into a transport corridor ringed with red-brick cottages. From 1967, the new city laid wide boulevards, shopping squares, and estates across nearly 22,000 acres to house families moving from London.\n\nHowever, map regression proves that older layers survived directly beneath that modern grid. Roman Watling Street continued diagonally as the A5 trunk road, while 1840s tithe maps and the 1086 Domesday Book confirm thirteen older villages inside the city boundary. Crucially, planners kept Bradwell Abbey’s medieval chapel inside parkland and wrapped modern routes around Wolverton’s Victorian streets.\n\nOverall, modern planning transformed the surface dramatically without erasing the landscape palimpsest beneath. As W. G. Hoskins observed, reading the ground carefully shows how even a 1967 new town grew atop earlier Roman, medieval, and Victorian choices."
           },
-          "model_answer": "Modern planning and earlier industry transformed northern Buckinghamshire dramatically between 1800 and 1967. The 1811 Iron Trunk Aqueduct and 1838 Wolverton Railway Works turned quiet fields into a transport corridor ringed with red-brick cottages. From 1967, the new city laid wide boulevards, shopping squares, and estates across nearly 22,000 acres to house families moving from London.\n\nHowever, map regression proves that older layers survived directly beneath that modern grid. Roman Watling Street continued diagonally as the A5 trunk road, while 1840s tithe maps and the 1086 Domesday Book confirm thirteen older villages inside the city boundary. Crucially, planners kept Bradwell Abbey’s medieval chapel inside parkland and wrapped modern routes around Wolverton’s Victorian streets.\n\nOverall, modern planning transformed the surface dramatically without erasing the landscape palimpsest beneath. As W. G. Hoskins observed, reading the ground carefully shows how even a 1967 new town grew atop earlier Roman, medieval, and Victorian choices."
+          "model_answer": "Modern planning and earlier industry transformed northern Buckinghamshire dramatically between 1800 and 1967. The 1811 Iron Trunk Aqueduct and 1838 Wolverton Railway Works turned quiet fields into a busy transport corridor ringed with red-brick cottages. From 1967, the new city laid wide boulevards, shopping squares, and estates across nearly 22,000 acres to house families moving from London.\n\nHowever, map regression proves that older layers survived directly beneath that modern grid. Roman Watling Street continued diagonally as the A5 trunk road, while 1840s tithe maps and the 1086 Domesday Book confirm thirteen older villages inside the city boundary. Crucially, planners kept Bradwell Abbey’s medieval chapel inside parkland and wrapped modern routes around Wolverton’s Victorian streets.\n\nOverall, modern planning transformed the surface dramatically without erasing the older landscape underneath. As W. G. Hoskins observed, reading the ground carefully shows how even a bold 1967 new town grew atop earlier Roman, medieval, and Victorian choices.",
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "text": "Modern planning changed Milton Keynes hugely after 1967 by building wide roads, shopping centres, and new housing estates across farmland for families moving from London. Earlier changes like the 1838 Wolverton Railway Works had also turned quiet fields into brick streets. Yet older history did not disappear, because Roman Watling Street became the A5 road and medieval villages like Bradwell Abbey stayed inside the new city boundaries."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "text": "Between 1800 and 1967, industry and town planning transformed northern Buckinghamshire sharply. The 1811 Iron Trunk Aqueduct and 1838 Wolverton Railway Works created busy transport lines and worker housing. After 1967, Milton Keynes added wide boulevards, shopping squares, and estates across nearly 22,000 acres.\n\nHowever, map regression proves older layers survived directly underneath. Roman Watling Street still ran diagonally as the A5 road, while 1840s tithe maps and the 1086 Domesday Book trace thirteen older villages. Planners even kept Bradwell Abbey’s chapel inside parkland.\n\nOverall, modern planning transformed the surface dramatically, yet it built directly on top of Roman, medieval, and Victorian layers instead of wiping the landscape clean."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "text": "Modern planning and earlier industry transformed northern Buckinghamshire dramatically between 1800 and 1967. The 1811 Iron Trunk Aqueduct and 1838 Wolverton Railway Works turned quiet fields into a busy transport corridor ringed with red-brick cottages. From 1967, the new city laid wide boulevards, shopping squares, and estates across nearly 22,000 acres to house families moving from London.\n\nHowever, map regression proves that older layers survived directly beneath that modern grid. Roman Watling Street continued diagonally as the A5 trunk road, while 1840s tithe maps and the 1086 Domesday Book confirm thirteen older villages inside the city boundary. Crucially, planners kept Bradwell Abbey’s medieval chapel inside parkland and wrapped modern routes around Wolverton’s Victorian streets.\n\nOverall, modern planning transformed the surface dramatically without erasing the older landscape underneath. As W. G. Hoskins observed, reading the ground carefully shows how even a bold 1967 new town grew atop earlier Roman, medieval, and Victorian choices."
+            }
+          }
         }
       ],
       "local_workbench": {
@@ -1551,7 +1565,7 @@
           "id": "lhd_l2_t1",
           "type": "source_clues",
           "disciplinary_focus": "evidence",
-          "tariff": "",
+          "tariff": "Enquiry Writing • Evidential Enquiry (2 Short Paragraphs • KS3)",
           "title": "Extended Analytical Writing",
           "question": "What can census returns and school logbooks reveal — and what do they leave out — about working-class families in Victorian Dundee?",
           "topic": "Evidence: Record Linkage & Archival Silences",
@@ -1594,7 +1608,21 @@
             ],
             "model_answer": "Census returns and school logbooks reveal vital facts about Victorian Dundee’s working families. Lochee’s 1901 schedules uncover widespread Irish migration from counties like Donegal and Monaghan and overturn the myth of the single male breadwinner by showing women leading household income in the jute mills. Meanwhile, school logbooks after Scotland’s 1872 Education Act reveal how half-timer children balanced factory shifts and lessons alongside regular outbreaks of fever.\n\nHowever, both official sources hide major parts of daily life. Enumerators recorded only one Sunday night every ten years, missing travelling workers, and frequently left unpaid housework, childcare, and laundry blank. Similarly, headteacher logbooks reflected middle-class inspectors’ worries about attendance passes and sometimes blamed “wilful truancy” without recording how badly families needed a child’s weekly shillings.\n\nOverall, linking both archives together turns dry ink into reliable evidence while exposing each source’s blind spots. By testing Lochee census rows against Dundee school logbooks and mill-worker descriptions, historians avoid being misled by blank columns or official judgement."
           },
-          "model_answer": "Census returns and school logbooks reveal vital facts about Victorian Dundee’s working families. Lochee’s 1901 schedules uncover widespread Irish migration from counties like Donegal and Monaghan and overturn the myth of the single male breadwinner by showing women leading household income in the jute mills. Meanwhile, school logbooks after Scotland’s 1872 Education Act reveal how half-timer children balanced factory shifts and lessons alongside regular outbreaks of fever.\n\nHowever, both official sources hide major parts of daily life. Enumerators recorded only one Sunday night every ten years, missing travelling workers, and frequently left unpaid housework, childcare, and laundry blank. Similarly, headteacher logbooks reflected middle-class inspectors’ worries about attendance passes and sometimes blamed “wilful truancy” without recording how badly families needed a child’s weekly shillings.\n\nOverall, linking both archives together turns dry ink into reliable evidence while exposing each source’s blind spots. By testing Lochee census rows against Dundee school logbooks and mill-worker descriptions, historians avoid being misled by blank columns or official judgement."
+          "model_answer": "Census returns and school logbooks reveal vital facts about Victorian Dundee’s working families. Lochee’s 1901 schedules uncover Irish migration from counties like Donegal and Monaghan and prove women often led household income in the jute mills. After Scotland’s 1872 Education Act, school logbooks show how half-timer children balanced factory shifts, lessons, and fever outbreaks.\n\nHowever, both official sources hide major parts of daily life. Enumerators recorded only one Sunday night every ten years and left unpaid housework, childcare, and laundry blank. Likewise, headteacher logbooks blamed truancy without recording how badly families needed a child’s wages. Testing both archives together exposes each blind spot and gives a fairer picture.",
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "text": "Census returns show where Dundee families lived and that many women worked in jute mills, while school logbooks record children missing lessons for shifts or sickness. However, both leave out unpaid home chores and often judge poor families harshly."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "text": "Lochee’s 1901 census reveals Irish migration from Donegal and Monaghan and proves women led jute-mill household incomes. After Scotland’s 1872 Education Act, school logbooks track half-timer shifts and regular fevers.\n\nYet censuses only capture one Sunday night every ten years and miss unpaid housework, while inspectors worried about attendance passes. Combining both archives reveals real working lives while exposing each record’s blind spots."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "text": "Census returns and school logbooks reveal vital facts about Victorian Dundee’s working families. Lochee’s 1901 schedules uncover Irish migration from counties like Donegal and Monaghan and prove women often led household income in the jute mills. After Scotland’s 1872 Education Act, school logbooks show how half-timer children balanced factory shifts, lessons, and fever outbreaks.\n\nHowever, both official sources hide major parts of daily life. Enumerators recorded only one Sunday night every ten years and left unpaid housework, childcare, and laundry blank. Likewise, headteacher logbooks blamed truancy without recording how badly families needed a child’s wages. Testing both archives together exposes each blind spot and gives a fairer picture."
+            }
+          }
         }
       ],
       "local_workbench": {
@@ -2558,7 +2586,7 @@
           "id": "lhd_l3_t1",
           "type": "extended_writing",
           "disciplinary_focus": "consequence",
-          "tariff": "",
+          "tariff": "Enquiry Writing • Consequence (1 Analytical Paragraph • KS3)",
           "title": "Extended Analytical Writing",
           "question": "Explain the main consequences of the First and Second World Wars for ordinary families and streets in Belfast.",
           "topic": "Consequence: Total War on One City’s Doorstep",
@@ -2601,7 +2629,21 @@
             ],
             "model_answer": "During the First World War, Belfast experienced heavy loss of young men across both political traditions. Thousands joined the 36th (Ulster) Division or the 10th and 16th (Irish) Divisions, leaving empty terraced doorways after 1 July 1916 on the Somme. Because the Imperial War Graves Commission buried the fallen overseas under uniform stone headstones, communities built street tablets, church plaques, and Belfast’s cenotaph so grieving relatives had a local place to mourn.\n\nBy contrast, the Second World War brought total war directly onto Belfast’s own roofs. On Easter Tuesday, 15–16 April 1941, poorly defended streets suffered over 700 civilian deaths and damage to half the city’s housing stock. Nightly displacement turned thousands into “ditchers” sleeping up on Cavehill, while May fire raids slowed Harland & Wolff’s shipyards until autumn and drew thirteen emergency fire crews north from neutral Ireland.\n\nOver the long term, comparing both wars reveals sharply different scars on the same streets. Linking Harland & Wolff’s damaged slipways, the Northern Ireland War Memorial, and CWGC records back to 1911 census returns helps historians see grief, displacement, industrial disruption, and cross-border solidarity side by side."
           },
-          "model_answer": "During the First World War, Belfast experienced heavy loss of young men across both political traditions. Thousands joined the 36th (Ulster) Division or the 10th and 16th (Irish) Divisions, leaving empty terraced doorways after 1 July 1916 on the Somme. Because the Imperial War Graves Commission buried the fallen overseas under uniform stone headstones, communities built street tablets, church plaques, and Belfast’s cenotaph so grieving relatives had a local place to mourn.\n\nBy contrast, the Second World War brought total war directly onto Belfast’s own roofs. On Easter Tuesday, 15–16 April 1941, poorly defended streets suffered over 700 civilian deaths and damage to half the city’s housing stock. Nightly displacement turned thousands into “ditchers” sleeping up on Cavehill, while May fire raids slowed Harland & Wolff’s shipyards until autumn and drew thirteen emergency fire crews north from neutral Ireland.\n\nOver the long term, comparing both wars reveals sharply different scars on the same streets. Linking Harland & Wolff’s damaged slipways, the Northern Ireland War Memorial, and CWGC records back to 1911 census returns helps historians see grief, displacement, industrial disruption, and cross-border solidarity side by side."
+          "model_answer": "Both world wars left deep but different scars on Belfast families. In the First World War, heavy losses among the 36th Ulster Division and the 10th and 16th Irish Divisions at the Somme emptied terraced streets, prompting local plaques and a cenotaph because soldiers lay buried overseas. By contrast, Easter Tuesday’s 1941 Belfast Blitz struck homes directly, killing over 700 civilians, damaging half the city’s housing, turning families into Cavehill ditchers, slowing Harland & Wolff’s shipyards, and bringing thirteen emergency fire crews north from neutral Ireland.",
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "text": "The First World War killed thousands of Belfast soldiers overseas, so families built local memorials to grieve. The Second World War hit Belfast’s streets directly in April 1941, killing over 700 civilians and damaging half the city’s homes."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "text": "During the First World War, Belfast lost young men in the 36th Ulster and 10th and 16th Irish Divisions at the Somme, leading communities to build local memorials since burials lay overseas. During the Second World War, Easter Tuesday’s 1941 Belfast Blitz killed over 700 civilians, damaged half the homes, slowed Harland & Wolff, and brought fire crews from Dublin."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "text": "Both world wars left deep but different scars on Belfast families. In the First World War, heavy losses among the 36th Ulster Division and the 10th and 16th Irish Divisions at the Somme emptied terraced streets, prompting local plaques and a cenotaph because soldiers lay buried overseas. By contrast, Easter Tuesday’s 1941 Belfast Blitz struck homes directly, killing over 700 civilians, damaging half the city’s housing, turning families into Cavehill ditchers, slowing Harland & Wolff’s shipyards, and bringing thirteen emergency fire crews north from neutral Ireland."
+            }
+          }
         }
       ],
       "local_workbench": {
@@ -3590,7 +3632,7 @@
           "id": "lhd_l4_t1",
           "type": "extended_writing",
           "disciplinary_focus": "similarity_difference",
-          "tariff": "",
+          "tariff": "Enquiry Writing • Similarity & Difference (1 Analytical Paragraph • KS3)",
           "title": "Extended Analytical Writing",
           "question": "Compare how official council records and residents’ oral histories differed in their accounts of Butetown’s Tiger Bay and its 1960s redevelopment.",
           "topic": "Similarity & Difference: Official Minutes vs Oral History",
@@ -3633,7 +3675,21 @@
             ],
             "model_answer": "Both official Cardiff council records and residents’ oral histories agreed on core facts about Butetown’s history. Both recognised that the docklands housed an ageing Victorian street network beside Bute Docks, built up around a busy international coal port where families from dozens of countries lived around Loudoun Square. Both also recorded that 1960s redevelopment replaced those terraces with concrete flats featuring indoor plumbing.\n\nHowever, the two accounts differed sharply in how they judged the place and its demolition. Official minutes and outside newspapers often portrayed Tiger Bay as damp, overcrowded, or rough, framing slum clearance in calm technical language as necessary modernisation. By contrast, oral histories collected by Dr Glenn Jordan and the Butetown History and Arts Centre remembered unlocked doors, shared childcare, and grief at seeing longtime neighbours scattered across outer estates.\n\nAlessandro Portelli’s rule explains why this divergence strengthens history rather than weakening it. Nostalgia may soften cold pipes, while bureaucratic files ignore emotional loss. By cross-checking Loudoun Square’s official minutes beside the BHAC tape archive, historians recover both measurable housing change and what demolition felt like for real communities."
           },
-          "model_answer": "Both official Cardiff council records and residents’ oral histories agreed on core facts about Butetown’s history. Both recognised that the docklands housed an ageing Victorian street network beside Bute Docks, built up around a busy international coal port where families from dozens of countries lived around Loudoun Square. Both also recorded that 1960s redevelopment replaced those terraces with concrete flats featuring indoor plumbing.\n\nHowever, the two accounts differed sharply in how they judged the place and its demolition. Official minutes and outside newspapers often portrayed Tiger Bay as damp, overcrowded, or rough, framing slum clearance in calm technical language as necessary modernisation. By contrast, oral histories collected by Dr Glenn Jordan and the Butetown History and Arts Centre remembered unlocked doors, shared childcare, and grief at seeing longtime neighbours scattered across outer estates.\n\nAlessandro Portelli’s rule explains why this divergence strengthens history rather than weakening it. Nostalgia may soften cold pipes, while bureaucratic files ignore emotional loss. By cross-checking Loudoun Square’s official minutes beside the BHAC tape archive, historians recover both measurable housing change and what demolition felt like for real communities."
+          "model_answer": "Both Cardiff council records and residents’ oral histories agreed that Butetown’s ageing Victorian terraces beside Bute Docks housed a global port community replaced by concrete flats in the 1960s. Yet they judged demolition very differently. Official minutes and newspapers painted Tiger Bay as damp and rough, describing clearance in calm technical language as necessary modernisation. By contrast, oral histories gathered by Dr Glenn Jordan and the Butetown History and Arts Centre recalled unlocked doors, shared childcare, and grief over split neighbours. As Alessandro Portelli argues, comparing both reveals both housing change and emotional loss.",
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "text": "Cardiff council records called Tiger Bay damp and overcrowded, presenting 1960s demolition as sensible modernisation. Residents’ oral histories remembered friendly streets, unlocked doors, and sadness when longtime neighbours were split apart."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "text": "Both Cardiff council files and oral histories agreed that Butetown held ageing Victorian terraces beside Bute Docks replaced by concrete flats in the 1960s. However, official minutes framed demolition calmly as modern slum clearance, while residents interviewed by Dr Glenn Jordan and the BHAC remembered unlocked doors, shared childcare, and deep grief at losing their close community."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "text": "Both Cardiff council records and residents’ oral histories agreed that Butetown’s ageing Victorian terraces beside Bute Docks housed a global port community replaced by concrete flats in the 1960s. Yet they judged demolition very differently. Official minutes and newspapers painted Tiger Bay as damp and rough, describing clearance in calm technical language as necessary modernisation. By contrast, oral histories gathered by Dr Glenn Jordan and the Butetown History and Arts Centre recalled unlocked doors, shared childcare, and grief over split neighbours. As Alessandro Portelli argues, comparing both reveals both housing change and emotional loss."
+            }
+          }
         }
       ],
       "local_workbench": {
@@ -4616,7 +4672,7 @@
           "id": "lhd_l5_t1",
           "type": "extended_writing",
           "disciplinary_focus": "interpretations",
-          "tariff": "",
+          "tariff": "Enquiry Writing • Historical Interpretations (1 Analytical Paragraph • KS3)",
           "title": "Extended Analytical Writing",
           "question": "Why do historians and communities disagree about how contested monuments like Bristol’s Colston statue and Edinburgh’s Melville Monument should be interpreted today?",
           "topic": "Interpretations: Public Memory & Contested Heritage",
@@ -4659,7 +4715,21 @@
             ],
             "model_answer": "Supporters of moving contested monuments into museums argue that public plinths confer civic honour rather than neutral education. In Bristol, Colston’s 1895 pedestal praised philanthropy while omitting his senior role in the Royal African Company. After years of stalled plaque debates culminated in June 2020’s toppling, the We Are Bristol History Commission found that 80 percent of Bristol respondents wanted the paint-marked statue preserved indoors at M Shed, teaching both transatlantic slavery and modern protest honestly.\n\nOn the other hand, advocates of retain and explain argue that removing monuments risks obscuring uncomfortable layers of the historic environment. Historic England encourages adding explanatory plaques beside listed stonework so citizens can trace changing values directly on the street. Even then, Edinburgh’s 1827 Melville Monument proved how bitterly experts can disagree over exact plaque wording: while Sir Geoff Palmer’s review condemned Henry Dundas’s 1792 delay to abolition, historians including Tom Devine, Angela McCarthy, and Stephen Mullen warned against oversimplifying complex parliamentary motives.\n\nOverall, disagreement endures because communities separate history from public memory differently. Even when everyone unequivocally condemns slavery, cities must weigh whether a towering stone pedestal honours a figure unfairly or offers a chance for honest context. Grounding decisions in careful archival evidence — whether inside M Shed, beside St Andrew Square, or through Missing Pieces records — keeps debate rigorous and democratic."
           },
-          "model_answer": "Supporters of moving contested monuments into museums argue that public plinths confer civic honour rather than neutral education. In Bristol, Colston’s 1895 pedestal praised philanthropy while omitting his senior role in the Royal African Company. After years of stalled plaque debates culminated in June 2020’s toppling, the We Are Bristol History Commission found that 80 percent of Bristol respondents wanted the paint-marked statue preserved indoors at M Shed, teaching both transatlantic slavery and modern protest honestly.\n\nOn the other hand, advocates of retain and explain argue that removing monuments risks obscuring uncomfortable layers of the historic environment. Historic England encourages adding explanatory plaques beside listed stonework so citizens can trace changing values directly on the street. Even then, Edinburgh’s 1827 Melville Monument proved how bitterly experts can disagree over exact plaque wording: while Sir Geoff Palmer’s review condemned Henry Dundas’s 1792 delay to abolition, historians including Tom Devine, Angela McCarthy, and Stephen Mullen warned against oversimplifying complex parliamentary motives.\n\nOverall, disagreement endures because communities separate history from public memory differently. Even when everyone unequivocally condemns slavery, cities must weigh whether a towering stone pedestal honours a figure unfairly or offers a chance for honest context. Grounding decisions in careful archival evidence — whether inside M Shed, beside St Andrew Square, or through Missing Pieces records — keeps debate rigorous and democratic."
+          "model_answer": "Communities disagree because public plinths blur history and honour differently. Critics of keeping Bristol’s Colston statue outdoors note its 1895 pedestal praised charity while hiding his Royal African Company slavery role; after it fell in June 2020, 80 percent of respondents backed showing it inside M Shed with honest context. Conversely, Historic England favours adding explanatory plaques to listed streets so changing values stay visible. Even then, Edinburgh’s 1827 Melville Monument shows experts such as Sir Geoff Palmer and Tom Devine still dispute wording over Henry Dundas’s 1792 abolition delay.",
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "text": "Some people want statues like Edward Colston’s moved into museums so streets stop honouring slave traders. Others prefer keeping them standing with clear plaques explaining the full history so nobody forgets how values change over time."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "text": "Disagreement grows over whether public statues educate or honour. After Bristol’s Colston statue fell in June 2020, 80 percent of respondents favoured displaying it at M Shed to teach slavery and protest honestly. Yet Historic England backs keeping listed monuments with added plaques, though Edinburgh’s Melville Monument debate showed experts still argue sharply over plaque wording."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "text": "Communities disagree because public plinths blur history and honour differently. Critics of keeping Bristol’s Colston statue outdoors note its 1895 pedestal praised charity while hiding his Royal African Company slavery role; after it fell in June 2020, 80 percent of respondents backed showing it inside M Shed with honest context. Conversely, Historic England favours adding explanatory plaques to listed streets so changing values stay visible. Even then, Edinburgh’s 1827 Melville Monument shows experts such as Sir Geoff Palmer and Tom Devine still dispute wording over Henry Dundas’s 1792 abolition delay."
+            }
+          }
         }
       ],
       "local_workbench": {

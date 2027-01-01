@@ -3781,7 +3781,7 @@ export default {
           "act": 1,
           "title": "Blitzkrieg & The Dunkirk Evacuation (May–June 1940)",
           "theme_heading": "Blitzkrieg & The Dunkirk Evacuation (May–June 1940)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> After months of quiet “Phoney War”, German <strong>Blitzkrieg</strong> struck western Europe in May 1940. Fast tank columns punched through the Ardennes forest, trapping Allied armies on the coast. France surrendered in June. New Prime Minister <strong>Winston Churchill</strong> vowed Britain would “never surrender.”</p><p class=\"prose-p\">In Operation Dynamo, Royal Navy destroyers and civilian <strong>Little Ships</strong> crossed shell-swept waters off <strong>Dunkirk</strong>. Under Luftwaffe attack, crews rescued <strong>338,000 British and French soldiers</strong>, leaving heavy guns and trucks behind. Britain’s core army lived to fight on.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> After months of quiet “Phoney War”, German <strong>Blitzkrieg</strong> struck western Europe in May 1940. Fast tank columns punched through the Ardennes forest, trapping Allied armies on the coast.</p><p class=\"prose-p\">In Operation Dynamo, Royal Navy destroyers and civilian <strong>Little Ships</strong> crossed shell-swept waters off <strong>Dunkirk</strong>. Under Luftwaffe attack, crews rescued <strong>338,000 British and French soldiers</strong>, leaving heavy guns and trucks behind. Weeks later, France surrendered in late June. New Prime Minister <strong>Winston Churchill</strong> vowed Britain would “never surrender,” and Britain’s core army lived to fight on.</p>",
           "isReversed": false,
           "sources": [
             {
@@ -3812,7 +3812,7 @@ export default {
           "image": "/images/interwar_ww2/l03_b1_dunkirk_beaches_1940.jpg",
           "image_alt": "Long queues of British and Allied soldiers waiting on the beach at Dunkirk for evacuation ships in May 1940",
           "caption": "Dunkirk beach, May 1940: Navy crews and civilian boats rescued 338,000 troops, though heavy weapons and vehicles were abandoned across France.",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> After months of quiet “Phoney War”, German <strong>Blitzkrieg</strong> struck western Europe in May 1940. Fast tank columns punched through the Ardennes forest, trapping Allied armies on the coast. France surrendered in June. New Prime Minister <strong>Winston Churchill</strong> vowed Britain would “never surrender.”</p><p class=\"prose-p\">In Operation Dynamo, Royal Navy destroyers and civilian <strong>Little Ships</strong> crossed shell-swept waters off <strong>Dunkirk</strong>. Under Luftwaffe attack, crews rescued <strong>338,000 British and French soldiers</strong>, leaving heavy guns and trucks behind. Britain’s core army lived to fight on.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> After months of quiet “Phoney War”, German <strong>Blitzkrieg</strong> struck western Europe in May 1940. Fast tank columns punched through the Ardennes forest, trapping Allied armies on the coast.</p><p class=\"prose-p\">In Operation Dynamo, Royal Navy destroyers and civilian <strong>Little Ships</strong> crossed shell-swept waters off <strong>Dunkirk</strong>. Under Luftwaffe attack, crews rescued <strong>338,000 British and French soldiers</strong>, leaving heavy guns and trucks behind. Weeks later, France surrendered in late June. New Prime Minister <strong>Winston Churchill</strong> vowed Britain would “never surrender,” and Britain’s core army lived to fight on.</p>",
           "stage_hook_map": {
             "id": "iww2-l3-1940-survival-blitz-map",
             "image": "/images/interwar_ww2/maps/iww2_map_l3_1940_survival_blitz.svg",
@@ -4092,7 +4092,7 @@ export default {
             ],
             "outcome": "Ordinary grit was genuine, even though wartime burdens fell unevenly across classes and districts.",
             "discussion_prompt": "Why did wartime posters stress cheerful unity while East End Londoners protested for safer Tube shelters?",
-            "prose_hash": "2b563b096c1b"
+            "prose_hash": "693392cc540a"
           }
         }
       ],
@@ -4713,13 +4713,13 @@ export default {
           "step": 1,
           "title": "Blitzkrieg & Dunkirk Rescue",
           "dates": "May–June 1940",
-          "question": "How did Dunkirk rescue Britain’s army after France surrendered?",
-          "questionHeading": "How did Dunkirk rescue Britain’s army after France surrendered?",
-          "focusClue": "How did Dunkirk rescue Britain’s army after France surrendered?",
+          "question": "How did Dunkirk rescue Britain’s army before France surrendered?",
+          "questionHeading": "How did Dunkirk rescue Britain’s army before France surrendered?",
+          "focusClue": "How did Dunkirk rescue Britain’s army before France surrendered?",
           "para_ref": "[3.1]",
           "paraRef": "[3.1]",
-          "prose_hash": "8b0d1c6c44",
-          "heading": "How did Dunkirk rescue Britain’s army after France surrendered?",
+          "prose_hash": "8ab61b2582",
+          "heading": "How did Dunkirk rescue Britain’s army before France surrendered?",
           "date": "May–June 1940"
         },
         {
@@ -4787,8 +4787,8 @@ export default {
             "trigger": "German Blitzkrieg tanks split Allied armies in May 1940, yet 338,000 British and French troops escaped Dunkirk aboard warships and Little Ships.",
             "desc": "German Blitzkrieg tanks split Allied armies in May 1940, yet 338,000 British and French troops escaped Dunkirk aboard warships and Little Ships.",
             "connective": "Churchill warned wars are not won by evacuations, yet saving trained soldiers meant Britain could still resist.",
-            "question": "How did Dunkirk rescue Britain’s army after France surrendered?",
-            "prose_hash": "8b0d1c6c44"
+            "question": "How did Dunkirk rescue Britain’s army before France surrendered?",
+            "prose_hash": "8ab61b2582"
           },
           {
             "step": 2,
@@ -6697,7 +6697,7 @@ export default {
           "act": 1,
           "title": "The 2.5 Million Indian Army: North Africa, Italy & Burma (1939–1945)",
           "theme_heading": "The 2.5 Million Indian Army: North Africa, Italy & Burma (1939–1945)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Britain never truly stood “alone.” Between 1939 and 1945, <strong>2.5 million Indian volunteers</strong> built the largest volunteer army in world history. Hindu, Muslim, Sikh, and Gurkha troops fought beside British units at El Alamein and Monte Cassino in Italy. They also held vital fronts across Asia.</p><p class=\"prose-p\">In 1944, General Slim’s <strong>Fourteenth Army</strong> united Indian, African, and British troops. They halted Japan’s drive into India at <strong>Kohima and Imphal</strong>. Fighting through monsoon mud and steep jungle ridges, heroes like Subedar Lalbahadur Thapa VC pushed Japanese forces back across Burma.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Britain never truly stood “alone.” Between 1939 and 1945, <strong>2.5 million Indian volunteers</strong> built the largest volunteer army in world history. Hindu, Muslim, Sikh, and Gurkha troops fought beside British units at El Alamein and Monte Cassino in Italy. They also held vital fronts across Asia.</p><p class=\"prose-p\">In 1944, General Slim’s <strong>Fourteenth Army</strong> united Indian, African, and British troops. They halted Japan’s drive into India at <strong>Kohima and Imphal</strong>. Fighting through monsoon mud and steep jungle ridges, heroes like Havildar Gaje Ghale VC pushed Japanese forces back across Burma.</p>",
           "isReversed": false,
           "sources": [
             {
@@ -6725,7 +6725,7 @@ export default {
               "story_bridge": "Caught in censored correspondence, these letters from Sikh troops show both battlefield pride and growing tension over India’s denied independence."
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Britain never truly stood “alone.” Between 1939 and 1945, <strong>2.5 million Indian volunteers</strong> built the largest volunteer army in world history. Hindu, Muslim, Sikh, and Gurkha troops fought beside British units at El Alamein and Monte Cassino in Italy. They also held vital fronts across Asia.</p><p class=\"prose-p\">In 1944, General Slim’s <strong>Fourteenth Army</strong> united Indian, African, and British troops. They halted Japan’s drive into India at <strong>Kohima and Imphal</strong>. Fighting through monsoon mud and steep jungle ridges, heroes like Subedar Lalbahadur Thapa VC pushed Japanese forces back across Burma.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Britain never truly stood “alone.” Between 1939 and 1945, <strong>2.5 million Indian volunteers</strong> built the largest volunteer army in world history. Hindu, Muslim, Sikh, and Gurkha troops fought beside British units at El Alamein and Monte Cassino in Italy. They also held vital fronts across Asia.</p><p class=\"prose-p\">In 1944, General Slim’s <strong>Fourteenth Army</strong> united Indian, African, and British troops. They halted Japan’s drive into India at <strong>Kohima and Imphal</strong>. Fighting through monsoon mud and steep jungle ridges, heroes like Havildar Gaje Ghale VC pushed Japanese forces back across Burma.</p>",
           "stage_hook_map": {
             "id": "iww2-l5-empire-commonwealth-map",
             "image": "/images/interwar_ww2/maps/iww2_map_l5_empire_commonwealth_1939_1945.svg",
@@ -6991,7 +6991,7 @@ export default {
               }
             ],
             "discussion_prompt": "Why did returning Indian, African, and Caribbean veterans challenge colonial rule immediately after 1945?",
-            "prose_hash": "7b02e4fae37f"
+            "prose_hash": "df891cafffdb"
           }
         }
       ],
@@ -7613,7 +7613,7 @@ export default {
           "focusClue": "Why was the Indian Army central to Allied victories across three continents?",
           "para_ref": "[5.1]",
           "paraRef": "[5.1]",
-          "prose_hash": "2d107fa5a5",
+          "prose_hash": "6817afcdef",
           "heading": "Why was the Indian Army central to Allied victories across three continents?",
           "date": "1939–1945"
         },
@@ -7683,7 +7683,7 @@ export default {
             "desc": "Two and a half million Indian volunteers fought across North Africa, Italy, and Burma, winning decisive mountain battles at Kohima and Imphal in 1944.",
             "connective": "Indian troops earned over thirty Victoria Crosses while Indian factories supplied millions of uniforms, shells, and boots.",
             "question": "Why was the Indian Army central to Allied victories across three continents?",
-            "prose_hash": "2d107fa5a5"
+            "prose_hash": "6817afcdef"
           },
           {
             "step": 2,

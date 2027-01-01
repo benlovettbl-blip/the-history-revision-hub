@@ -186,7 +186,7 @@ function extractTemplateParts() {
     .quiz-instructions-banner { padding: 1.5mm 3mm !important; line-height: 1.24 !important; margin-bottom: 1.6mm !important; }
     .quiz-grid { gap: 2.2mm 10px !important; }
     .quiz-card { padding: 1.8mm 2.8mm !important; }
-    .quiz-card-head { margin-bottom: 1mm !important; padding-bottom: 0.6mm !important; }
+    .quiz-card-head { margin-bottom: 1mm !important; padding-bottom: 0.6mm !important; gap: 6px !important; }
     .quiz-q-item { line-height: 1.14 !important; }
     .quiz-card-title { white-space: nowrap !important; }
     .quiz-card-range { white-space: nowrap !important; flex-shrink: 0 !important; }
@@ -319,7 +319,7 @@ function buildAqaGermanyTextbookHtml() {
     { num: 3, range: 'pp. 12–15 • Enq 05–06', title: 'DEPRESSION & HITLER’S APPEAL', qKey: 'card3' },
     { num: 4, range: 'pp. 16–19 • Enq 07–08', title: 'ENABLING ACT & LONG KNIVES', qKey: 'card4' },
     { num: 5, range: 'pp. 20–23 • Enq 09–10', title: 'ECONOMY, WOMEN, YOUTH & CHURCH', qKey: 'card5' },
-    { num: 6, range: 'pp. 24–27 • Enq 11–12', title: 'PERSECUTION, TERROR & RESIST', qKey: 'card6' },
+    { num: 6, range: 'pp. 24–27 • Enq 11–12', title: 'TERROR & RESISTANCE', qKey: 'card6' },
   ];
 
   const quizCardsHtml = quizCardsConfig
