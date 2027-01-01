@@ -475,7 +475,7 @@ function buildMap2() {
 
     <!-- Key Versailles & Ruhr Callouts (huge, clean, spaced) -->
     <line x1="${pt(9.35, 55.1)[0]}" y1="${pt(9.35, 55.1)[1]}" x2="${pt(10.8, 55.45)[0]}" y2="${pt(10.8, 55.45)[1]}" stroke="#991B1B" stroke-width="1.5"/>
-    <text data-check-box="1" x="${pt(10.9, 55.45)[0]}" y="${pt(10.9, 55.45)[1] + 4}" class="pin-lbl halo-sea" style="font-size:12.6px;fill:#991B1B;">N. Schleswig (to Denmark)</text>
+    <text data-check-box="1" x="${pt(10.9, 55.45)[0]}" y="${pt(10.9, 55.45)[1] + 4}" class="pin-lbl halo-sea" style="font-size:12.6px;fill:#991B1B;">North Schleswig (to Denmark)</text>
 
     <line x1="${pt(18.1, 53.7)[0]}" y1="${pt(18.1, 53.7)[1]}" x2="${pt(18.7, 52.55)[0]}" y2="${pt(18.7, 52.55)[1]}" stroke="#991B1B" stroke-width="1.5"/>
     <text data-check-box="1" x="${pt(18.8, 52.55)[0]}" y="${pt(18.8, 52.55)[1]}" class="pin-lbl halo" style="font-size:12.8px;fill:#991B1B;">Polish Corridor</text>
@@ -495,7 +495,7 @@ function buildMap2() {
     <text data-check-box="1" x="${pt(7.35, 49.9)[0]}" y="${pt(7.35, 49.9)[1] + 13}" class="halo" style="font-size:10.5px;font-weight:700;fill:#92400E;">(50 km zone)</text>
 
     <line x1="${pt(6.95, 49.35)[0]}" y1="${pt(6.95, 49.35)[1]}" x2="${pt(5.55, 49.65)[0]}" y2="${pt(5.55, 49.65)[1]}" stroke="#5B21B6" stroke-width="1.5"/>
-    <text data-check-box="1" x="${pt(5.45, 49.65)[0]}" y="${pt(5.45, 49.65)[1] + 3}" text-anchor="end" class="pin-lbl halo-soft" style="font-size:12px;fill:#5B21B6;">Saar (League, 15 yrs)</text>
+    <text data-check-box="1" x="${pt(5.45, 49.65)[0]}" y="${pt(5.45, 49.65)[1] + 3}" text-anchor="end" class="pin-lbl halo-soft" style="font-size:12px;fill:#5B21B6;">Saar (League, 15 years)</text>
 
     <line x1="${pt(7.2, 48.45)[0]}" y1="${pt(7.2, 48.45)[1]}" x2="${pt(5.6, 48.55)[0]}" y2="${pt(5.6, 48.55)[1]}" stroke="#991B1B" stroke-width="1.5"/>
     <text data-check-box="1" x="${pt(5.5, 48.55)[0]}" y="${pt(5.5, 48.55)[1] + 1}" text-anchor="end" class="pin-lbl halo-soft" style="font-size:12.6px;fill:#991B1B;">Alsace-Lorraine</text>

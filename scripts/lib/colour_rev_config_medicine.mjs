@@ -1057,8 +1057,8 @@ async function renderMedicineCustomPage(slot, pgNo, { esc, loadImageUri, makeSou
 export const MEDICINE_COLOUR_CONFIG = {
   unitId: 'edexcel_medicine',
   slug: 'edexcel-medicine',
-  editionId: 'HS-CRB-MED-COLOUR-118P-V8',
-  versionLabel: 'v8',
+  editionId: 'HS-CRB-MED-COLOUR-118P-V9',
+  versionLabel: 'v9',
   designTheme: 'C',
   interiorBleed: true,
   allowHistoricalPdMaps: ['images/snow_cholera_map.jpg'],
@@ -1067,7 +1067,7 @@ export const MEDICINE_COLOUR_CONFIG = {
   expectedQuizQs: 80,
   quizPageCount: 8,
   answerKeyPageCount: 2,
-  uploadSheetFile: 'KDP_UPLOAD_SHEET_MEDICINE_COLOUR_118P_V8.md',
+  uploadSheetFile: 'KDP_UPLOAD_SHEET_MEDICINE_COLOUR_118P_V9.md',
   fileBase: 'HistoryStep-Medicine-Colour-Active-Recall-KDP',
   coverCropBox: [0.015, 0.018, 0.970, 0.945],
   uploadPrices: [

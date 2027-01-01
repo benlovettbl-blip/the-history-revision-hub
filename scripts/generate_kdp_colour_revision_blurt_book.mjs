@@ -93,25 +93,25 @@ const UNIT_REGISTRY = {
   cme_new: {
     cfg: CME_COLOUR_CONFIG,
     meta: CME_META,
-    defaultOutDir: path.join('G:\\My Drive\\HistoryStep Exports\\kdp', 'cme_colour_80p_v12'),
+    defaultOutDir: path.join('G:\\My Drive\\HistoryStep Exports\\kdp', 'cme_colour_80p_v13'),
     buildQuiz: () => buildCmeQuizSections(ROOT, selectLessonRetrievalQuestions),
   },
   gcse_cold_war: {
     cfg: COLD_WAR_COLOUR_CONFIG,
     meta: COLD_WAR_META,
-    defaultOutDir: path.join('G:\\My Drive\\HistoryStep Exports\\kdp', 'cold_war_colour_80p_v5'),
+    defaultOutDir: path.join('G:\\My Drive\\HistoryStep Exports\\kdp', 'cold_war_colour_80p_v6'),
     buildQuiz: () => buildColdWarQuizSections(ROOT, selectLessonRetrievalQuestions),
   },
   edexcel_medicine: {
     cfg: MEDICINE_COLOUR_CONFIG,
     meta: { unitId: 'edexcel_medicine', specCode: '1HI0/11', examPaper: 'Paper 1' },
-    defaultOutDir: path.join('G:\\My Drive\\HistoryStep Exports\\kdp', 'medicine_colour_118p_v8'),
+    defaultOutDir: path.join('G:\\My Drive\\HistoryStep Exports\\kdp', 'medicine_colour_118p_v9'),
     buildQuiz: () => MEDICINE_COLOUR_CONFIG.buildQuizSections(),
   },
   weimar_nazi_germany: {
     cfg: WEIMAR_COLOUR_CONFIG,
     meta: WEIMAR_META,
-    defaultOutDir: path.join('G:\\My Drive\\HistoryStep Exports\\kdp', 'weimar_colour_v2'),
+    defaultOutDir: path.join('G:\\My Drive\\HistoryStep Exports\\kdp', 'weimar_colour_v3'),
     buildQuiz: () => buildWeimarQuizSections(ROOT, selectLessonRetrievalQuestions, () => '').slice(0, 4),
   },
 };
@@ -3665,9 +3665,9 @@ function renderPage79DigitalHub(hubQr) {
             <p>${esc(CFG.p79SeriesList || 'Medicine in Britain (1HI0/11) · Superpower Relations & the Cold War (1HI0/P4) · Weimar & Nazi Germany (1HI0/31) · Early Elizabethan England (1HI0/B4) · Crime & Punishment (1HI0/10).')}</p>
           </div>
           <div class="hub-school-card">
-            <span class="k">For Schools &amp; Departments</span>
-            <h4>Ordering Bulk Class Sets?</h4>
-            <p>Direct department pricing is available on bulk class orders (30+ copies). Email <b>contact@historystep.co.uk</b> quoting edition <b>${esc(CFG.editionId)}</b>.</p>
+            <span class="k">For Parents &amp; Carers</span>
+            <h4>How to Help in 5 Minutes</h4>
+            <p>No history degree needed: hold the left-hand <b>1-Min Recall Key</b> while your teenager speaks the three pillars aloud, then tick off their quiz answers at the back.</p>
           </div>
         </div>
         ${c.ftr}
@@ -3677,6 +3677,9 @@ function renderPage79DigitalHub(hubQr) {
 }
 
 function renderPage80BackGuide(assetCount) {
+  if (typeof CFG.renderBackGuide === 'function') {
+    return CFG.renderBackGuide({ assetCount, L, P, CFG, PAPER_PRESET, TOTAL_PAGES, EXAMINED_TOPICS, EXPECTED_QUIZ_QS, esc, runningChrome, edgeStripHtml });
+  }
   const c = runningChrome(L.backPg, '<b>Command Words &amp; Edition Details</b>', 'Inside Back Cover');
   const cwRows = (CFG.commandWords || PAPER_PRESET.commandWords).map((row, idx) => `
         <div class="cw-card" style="--c:var(--kt${(idx % 3) + 1});--w:var(--kt${(idx % 3) + 1}-w);--b:var(--kt${(idx % 3) + 1}-b);">
@@ -3924,7 +3927,7 @@ html, body { margin: 0; padding: 0; background: #fff; font-family: 'Inter', Aria
             `<b>3. 80 Quiz Questions, Answers &amp; Fillable Timeline:</b> Rapid non-MCQ retrieval questions with a compact 2-page Answer Key, 9 exam-style prompts for your exercise book, a 4-page fillable visual timeline, and a 55-minute exam clock.`,
           ]).map((b, i) => `<div class="bk-ben" style="--c:${P.kt[i + 1].main};">${b}</div>`).join('')}
         </div>
-        <div class="bk-series"><b>Also in the HistoryStep series:</b> ${esc(CFG.backCoverSeriesText || 'Full-Colour GCSE Visual Revision & Active Recall Guides across Edexcel Papers 1, 2 & 3')} &middot; School orders: <b>contact@historystep.co.uk</b></div>
+        <div class="bk-series"><b>Also in the HistoryStep series:</b> ${esc(CFG.backCoverSeriesText || 'Full-Colour GCSE Visual Revision & Active Recall Guides across Edexcel Papers 1, 2 & 3')}.</div>
       </div>
 
       <div class="bk-zone4">

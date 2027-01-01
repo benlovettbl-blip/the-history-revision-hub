@@ -159,7 +159,7 @@
 
     <!-- Key Versailles & Ruhr Callouts (huge, clean, spaced) -->
     <line x1="365.2" y1="130.4" x2="415.3" y2="112" stroke="#991B1B" stroke-width="1.5"/>
-    <text data-check-box="1" x="418.7" y="116.1" class="pin-lbl halo-sea" style="font-size:12.6px;fill:#991B1B;">N. Schleswig (to Denmark)</text>
+    <text data-check-box="1" x="418.7" y="116.1" class="pin-lbl halo-sea" style="font-size:12.6px;fill:#991B1B;">North Schleswig (to Denmark)</text>
 
     <line x1="668.3" y1="213.1" x2="694.1" y2="280" stroke="#991B1B" stroke-width="1.5"/>
     <text data-check-box="1" x="697.7" y="279.8" class="pin-lbl halo" style="font-size:12.8px;fill:#991B1B;">Polish Corridor</text>
@@ -179,7 +179,7 @@
     <text data-check-box="1" x="270.8" y="447.2" class="halo" style="font-size:10.5px;font-weight:700;fill:#92400E;">(50 km zone)</text>
 
     <line x1="252.6" y1="465.4" x2="200.6" y2="442.3" stroke="#5B21B6" stroke-width="1.5"/>
-    <text data-check-box="1" x="196.8" y="444.8" text-anchor="end" class="pin-lbl halo-soft" style="font-size:12px;fill:#5B21B6;">Saar (League, 15 yrs)</text>
+    <text data-check-box="1" x="196.8" y="444.8" text-anchor="end" class="pin-lbl halo-soft" style="font-size:12px;fill:#5B21B6;">Saar (League, 15 years)</text>
 
     <line x1="257.6" y1="519.7" x2="195.4" y2="507.6" stroke="#991B1B" stroke-width="1.5"/>
     <text data-check-box="1" x="191.5" y="508.1" text-anchor="end" class="pin-lbl halo-soft" style="font-size:12.6px;fill:#991B1B;">Alsace-Lorraine</text>
