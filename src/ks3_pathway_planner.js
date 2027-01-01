@@ -32,7 +32,7 @@ export function renderTeacherHubSubnav(activeKey = 'schools') {
   const items = [
     {
       key: 'schools',
-      label: 'Overview & Guides',
+      label: 'Overview',
       href: '/schools/',
       icon: 'fa-chalkboard-user',
       onclick: "if(window.switchView){event.preventDefault();window.switchView('schools', null, false, { forceSchoolsPath: true });}",
@@ -45,15 +45,22 @@ export function renderTeacherHubSubnav(activeKey = 'schools') {
       onclick: "if(window.switchView){event.preventDefault();window.switchView('planner');}",
     },
     {
+      key: 'recaps',
+      label: '1-Min Recaps',
+      href: '/recaps/',
+      icon: 'fa-headphones',
+      onclick: "if(window.switchView){event.preventDefault();window.switchView('recaps');}",
+    },
+    {
       key: 'postcards',
-      label: 'Praise Postcards',
+      label: 'Postcards',
       href: '/praise-postcards/',
       icon: 'fa-award',
       onclick: '',
     },
     {
       key: 'international',
-      label: 'International (IGCSE)',
+      label: 'International',
       href: '/international/',
       icon: 'fa-globe',
       onclick:
@@ -61,14 +68,14 @@ export function renderTeacherHubSubnav(activeKey = 'schools') {
     },
     {
       key: 'home-ed',
-      label: 'Home Education',
+      label: 'Home Ed',
       href: '/home-ed/',
       icon: 'fa-house-user',
       onclick: '',
     },
     {
       key: 'courses',
-      label: `All ${dirCounts.total} Courses`,
+      label: `${dirCounts.total} Courses`,
       href: '/',
       icon: 'fa-compass',
       onclick:

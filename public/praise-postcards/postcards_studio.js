@@ -354,18 +354,25 @@
 
   function collectMyTeachingPacks() {
     const grouped = new Map();
-    const bookmarks = safeReadJson(typeof localStorage !== 'undefined' ? localStorage : null, CLASS_BOOKMARKS_KEY);
-    if (Array.isArray(bookmarks)) {
-      for (const b of bookmarks) {
-        if (!b || !b.unitId) continue;
-        const pid = resolvePackIdForUnit(b.unitId);
+    const addSourceList = (items, codeKey) => {
+      if (!Array.isArray(items)) return;
+      for (const item of items) {
+        if (!item || !item.unitId) continue;
+        const pid = resolvePackIdForUnit(item.unitId);
         if (!pid) continue;
         if (!grouped.has(pid)) grouped.set(pid, { packId: pid, classCodes: [], source: 'class' });
-        const code = String(b.classCode || '').trim();
+        const code = String(item[codeKey] || '').trim();
         const entry = grouped.get(pid);
-        if (code && !entry.classCodes.includes(code)) entry.classCodes.push(code);
+        if (code && !entry.classCodes.some((c) => c.toLowerCase() === code.toLowerCase())) {
+          entry.classCodes.push(code);
+        }
       }
-    }
+    };
+
+    const bookmarks = safeReadJson(typeof localStorage !== 'undefined' ? localStorage : null, CLASS_BOOKMARKS_KEY);
+    addSourceList(bookmarks, 'classCode');
+    const hwRoster = safeReadJson(typeof localStorage !== 'undefined' ? localStorage : null, 'hh_hw_class_roster_v1');
+    addSourceList(hwRoster, 'name');
 
     if (
       grouped.size === 0 &&

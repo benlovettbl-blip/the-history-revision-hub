@@ -5,6 +5,7 @@ import {
   SEO_UNIT_ROUTES,
   SCHOOLS_SEO_PAGE,
   PLANNER_SEO_PAGE,
+  RECAPS_SEO_PAGE,
   INTERNATIONAL_SEO_PAGE,
   LIBRARY_HUB_SEO,
   ESCAPE_ROOMS_GALLERY_SEO,
@@ -1332,11 +1333,15 @@ function seoCoursePagesPlugin() {
       fs.mkdirSync(libraryOutDir, { recursive: true });
       fs.writeFileSync(path.join(libraryOutDir, 'index.html'), libraryHubHtml, 'utf8');
 
-      // 3e. Generate static SEO hubs for /schools/, /international/ & /planner/ (100% Free Sharing)
+      // 3e. Generate static SEO hubs for /schools/, /international/, /planner/ & /recaps/ (100% Free Sharing)
       const schoolsCanonical = `${SITE_ORIGIN}/${SCHOOLS_SEO_PAGE.slug}/`;
       const intlCanonical = `${SITE_ORIGIN}/${INTERNATIONAL_SEO_PAGE.slug}/`;
       const plannerCanonical = `${SITE_ORIGIN}/${PLANNER_SEO_PAGE.slug}/`;
+      const recapsCanonical = `${SITE_ORIGIN}/${RECAPS_SEO_PAGE.slug}/`;
       const ks3SeoRoutes = SEO_UNIT_ROUTES.filter((r) => r.keyStage.startsWith('Key Stage 3'));
+      const gcseIgcseSeoRoutes = SEO_UNIT_ROUTES.filter(
+        (r) => r.keyStage.startsWith('GCSE') || r.keyStage.startsWith('IGCSE'),
+      );
 
       const buildStaticHubHtml = (seoMeta, canonicalUrl, schemaObj, bodyHtml) =>
         baseHtml
@@ -1461,12 +1466,48 @@ function seoCoursePagesPlugin() {
         'utf8',
       );
 
-      // 4. Auto-generate dist/sitemap.xml directly from SEO_UNIT_ROUTES + /schools/ + /international/ + /planner/ + /library/ + /research-labs/ + /escape-rooms/ (Zero Drift)
+      const recapsSchema = {
+        '@context': 'https://schema.org',
+        '@type': 'CollectionPage',
+        name: RECAPS_SEO_PAGE.heading,
+        description: RECAPS_SEO_PAGE.metaDescription,
+        url: recapsCanonical,
+        inLanguage: 'en-GB',
+        isAccessibleForFree: true,
+      };
+      const recapsBodyHtml = `
+          <article class="seo-recaps-prerender" style="max-width: 960px; margin: 24px auto; padding: 20px;">
+            <h1 style="font-size: 1.85rem; margin-bottom: 10px;">${escapeHtml(RECAPS_SEO_PAGE.heading)}</h1>
+            <p style="line-height: 1.65; margin-bottom: 16px;">${escapeHtml(RECAPS_SEO_PAGE.metaDescription)}</p>
+            <h2 style="font-size: 1.2rem; margin-bottom: 8px;">All ${gcseIgcseSeoRoutes.length} GCSE &amp; IGCSE Courses</h2>
+            <ul style="line-height: 1.8; padding-left: 22px; margin-bottom: 18px;">
+              ${gcseIgcseSeoRoutes
+                .map(
+                  (r) =>
+                    `<li><a href="/${escapeHtml(r.slug)}/"><strong>${escapeHtml(r.heading)}</strong></a></li>`,
+                )
+                .join('\n              ')}
+            </ul>
+            <nav aria-label="Teacher Hub Links" style="font-size: 0.92rem; line-height: 1.9;">
+              <a href="/schools/" style="font-weight: 700; margin-right: 14px;">&larr; Teachers &amp; Schools Hub</a>
+              <a href="/praise-postcards/" style="margin-right: 14px;">Praise Postcards</a>
+              <a href="/">Browse All ${SEO_UNIT_ROUTES.length} Courses</a>
+            </nav>
+          </article>`;
+      fs.mkdirSync(path.join(distDir, RECAPS_SEO_PAGE.slug), { recursive: true });
+      fs.writeFileSync(
+        path.join(distDir, RECAPS_SEO_PAGE.slug, 'index.html'),
+        buildStaticHubHtml(RECAPS_SEO_PAGE, recapsCanonical, recapsSchema, recapsBodyHtml),
+        'utf8',
+      );
+
+      // 4. Auto-generate dist/sitemap.xml directly from SEO_UNIT_ROUTES + /schools/ + /international/ + /planner/ + /recaps/ + /library/ + /research-labs/ + /escape-rooms/ (Zero Drift)
       const buildDateIso = new Date().toISOString().slice(0, 10);
       const sitemapEntries = [
         `  <url>\n    <loc>${SITE_ORIGIN}/</loc>\n    <lastmod>${buildDateIso}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>1.0</priority>\n  </url>`,
         `  <url>\n    <loc>${schoolsCanonical}</loc>\n    <lastmod>${buildDateIso}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>${escapeHtml(SCHOOLS_SEO_PAGE.priority)}</priority>\n  </url>`,
         `  <url>\n    <loc>${plannerCanonical}</loc>\n    <lastmod>${buildDateIso}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>${escapeHtml(PLANNER_SEO_PAGE.priority)}</priority>\n  </url>`,
+        `  <url>\n    <loc>${recapsCanonical}</loc>\n    <lastmod>${buildDateIso}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>${escapeHtml(RECAPS_SEO_PAGE.priority)}</priority>\n  </url>`,
         `  <url>\n    <loc>${intlCanonical}</loc>\n    <lastmod>${buildDateIso}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>${escapeHtml(INTERNATIONAL_SEO_PAGE.priority)}</priority>\n  </url>`,
         `  <url>\n    <loc>${libraryHubCanonical}</loc>\n    <lastmod>${buildDateIso}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>${escapeHtml(LIBRARY_HUB_SEO.priority)}</priority>\n  </url>`,
         `  <url>\n    <loc>${SITE_ORIGIN}/home-ed/</loc>\n    <lastmod>${buildDateIso}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.88</priority>\n  </url>`,

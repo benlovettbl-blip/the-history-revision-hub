@@ -27,6 +27,11 @@ import { getLessonTextbookLocator } from './digital_textbook_reader.js';
 import { resolvePdfUrl } from './engine/assets.js';
 import { isExerciseBookMode } from './engine/school_config.js';
 import { loadClassRoster, loadTeacherHomeworkDiary } from './homework_studio.js';
+import {
+  getUnifiedTeacherClasses,
+  getSharedTimetableDaySlotsForIsoDate,
+  exportDashboardTimetableToCoverFormat,
+} from './engine/teacher_roster_sync.js';
 import { hasVerifiedStaffSession, verifyStaffPasskeyAsync } from './engine/staff_auth.js';
 import { showShareToast } from './engine/share_utils.js';
 
@@ -356,8 +361,39 @@ function getLessonsForUnit(unitId) {
   return Array.isArray(rawList) ? rawList : [];
 }
 
-function getGroupedUnitsHtml(selectedUnitId) {
+function getMergedCoverRoster() {
+  const unified = getUnifiedTeacherClasses();
+  const hw = loadClassRoster();
+  const map = new Map();
+  for (const c of hw) {
+    if (!c?.name) continue;
+    map.set(c.name.toLowerCase(), {
+      name: c.name,
+      unitId: c.unitId || '',
+      lessonIndex: Number.isFinite(c.lessonIndex) ? c.lessonIndex : 0,
+    });
+  }
+  for (const u of unified) {
+    if (!u?.name) continue;
+    const key = u.name.toLowerCase();
+    const prev = map.get(key);
+    if (prev) {
+      if (!prev.unitId && u.unitId) prev.unitId = u.unitId;
+      if (Number.isFinite(u.lessonIndex) && u.lessonIndex > 0) prev.lessonIndex = u.lessonIndex;
+    } else {
+      map.set(key, {
+        name: u.name,
+        unitId: u.unitId || '',
+        lessonIndex: Number.isFinite(u.lessonIndex) ? u.lessonIndex : 0,
+      });
+    }
+  }
+  return Array.from(map.values());
+}
+
+function getGroupedUnitsHtml(selectedUnitId, filterText = '') {
   const canonSelected = resolveCanonicalUnitId(selectedUnitId);
+  const q = String(filterText || '').trim().toLowerCase();
   const groups = [
     { key: 'gcse', label: 'Edexcel GCSE (1HI0)', items: [] },
     { key: 'aqa-gcse', label: 'AQA GCSE (8145)', items: [] },
@@ -370,11 +406,12 @@ function getGroupedUnitsHtml(selectedUnitId) {
   const groupMap = new Map(groups.map((g) => [g.key, g]));
 
   for (const [id, meta] of Object.entries(UNIT_TITLE_REGISTRY)) {
+    const label = getBoardQualifiedUnitTitle(id, meta.title);
+    if (q && id !== canonSelected && !label.toLowerCase().includes(q) && !id.toLowerCase().includes(q)) {
+      continue;
+    }
     const bucket = groupMap.get(meta.stage) || groupMap.get('ks3');
-    bucket.items.push({
-      id,
-      label: getBoardQualifiedUnitTitle(id, meta.title),
-    });
+    bucket.items.push({ id, label });
   }
 
   return groups
@@ -843,7 +880,7 @@ function renderPeriodCardHtml(period, index, total, roster, defaults) {
           ${roster
             .map((c) => {
               const isAct = period.className?.trim().toLowerCase() === c.name.toLowerCase();
-              return `<button type="button" class="hh-cover-class-chip ${isAct ? 'is-active' : ''}" data-action="pick-class" data-pid="${escHtml(period.id)}" data-class="${escHtml(c.name)}" data-unit="${escHtml(c.unitId || '')}">${escHtml(c.name)}</button>`;
+              return `<button type="button" class="hh-cover-class-chip ${isAct ? 'is-active' : ''}" data-action="pick-class" data-pid="${escHtml(period.id)}" data-class="${escHtml(c.name)}" data-unit="${escHtml(c.unitId || '')}" data-lesson="${Number.isFinite(c.lessonIndex) ? c.lessonIndex : 0}">${escHtml(c.name)}</button>`;
             })
             .join('')}
         </div>`
@@ -912,7 +949,10 @@ function renderPeriodCardHtml(period, index, total, roster, defaults) {
                   ${escHtml(details.pack.summary)}
                 </div>
               </div>`
-            : `<div class="hh-cover-pickers-grid">
+            : `<div class="hh-cover-unit-filter-wrap" style="margin-bottom:6px;">
+                <input type="search" class="hh-cover-input hh-cover-unit-filter" placeholder="Filter 84 units..." aria-label="Filter curriculum units" data-unit-filter-pid="${escHtml(period.id)}" style="padding:6px 10px;font-size:0.84rem;" />
+              </div>
+              <div class="hh-cover-pickers-grid">
                 <select class="hh-cover-select" aria-label="Curriculum unit" data-field="unitId" data-pid="${escHtml(period.id)}">
                   ${getGroupedUnitsHtml(period.unitId)}
                 </select>
@@ -1183,7 +1223,18 @@ function renderTimetableDialogInner(selectedDay, selectedWeek) {
     : [];
   const dutyVal = store.defaults.dutiesByDay?.[selectedDay] || '';
 
+  const exportedSharedTt = exportDashboardTimetableToCoverFormat();
   return `
+    ${
+      exportedSharedTt
+        ? `<div style="display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 12px;background:#eff6ff;border:1px solid #bfdbfe;border-radius:8px;flex-wrap:wrap;">
+            <span style="font-size:0.79rem;font-weight:700;color:#1e3a8a;">Dashboard <strong>My Timetable</strong> detected (${exportedSharedTt.twoWeek ? '2-week Week A/B' : '1-week'})</span>
+            <button type="button" id="hh-tt-import-shared" class="hh-cover-pill-btn is-active" style="padding:5px 11px;font-size:0.76rem;">
+              <i class="fa-solid fa-file-import" aria-hidden="true"></i> Import from Dashboard My Timetable
+            </button>
+          </div>`
+        : ''
+    }
     <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;">
       <label style="display:inline-flex;align-items:center;gap:8px;font-size:0.84rem;font-weight:700;cursor:pointer;">
         <input type="checkbox" id="hh-tt-twoweek" ${tt.twoWeek ? 'checked' : ''} style="accent-color:#b45309;" />
@@ -1285,6 +1336,32 @@ function openTimetableDialog() {
     const store = coverState.store;
     const wk = store.timetable.twoWeek ? ttWeek : 'Week A';
 
+    body.querySelector('#hh-tt-import-shared')?.addEventListener('click', () => {
+      const imp = exportDashboardTimetableToCoverFormat();
+      if (!imp) return;
+      const roomMemo = new Map();
+      for (const wk of ['Week A', 'Week B']) {
+        for (const d of WEEKDAYS) {
+          for (const slot of store.timetable.days[wk]?.[d] || []) {
+            if (slot.className && slot.room) {
+              roomMemo.set(slot.className.trim().toLowerCase(), slot.room);
+            }
+          }
+        }
+      }
+      for (const wk of ['Week A', 'Week B']) {
+        for (const d of WEEKDAYS) {
+          imp.days[wk][d] = (imp.days[wk][d] || []).map((slot) => ({
+            ...slot,
+            room: roomMemo.get(slot.className.trim().toLowerCase()) || slot.room || '',
+          }));
+        }
+      }
+      store.timetable = imp;
+      saveStore(store);
+      showShareToast('Imported schedule from Dashboard My Timetable (rooms preserved).');
+      paint();
+    });
     body.querySelector('#hh-tt-twoweek')?.addEventListener('change', (e) => {
       store.timetable.twoWeek = Boolean(e.target.checked);
       saveStore(store);
@@ -1347,7 +1424,7 @@ function renderStudioDom() {
 
   const store = coverState.store;
   const defs = store.defaults;
-  const roster = loadClassRoster();
+  const roster = getMergedCoverRoster();
   const weekday = getWeekdayName(coverState.dateIso);
   const dateStr = formatUkDate(coverState.dateIso);
   const todayIso = toIsoDate(new Date());
@@ -1359,6 +1436,9 @@ function renderStudioDom() {
   const savedDaySlots = WEEKDAYS.includes(weekday)
     ? store.timetable.days[ttWeekKey]?.[weekday] || []
     : [];
+  const sharedDay =
+    savedDaySlots.length === 0 ? getSharedTimetableDaySlotsForIsoDate(coverState.dateIso) : null;
+  const sharedDaySlots = sharedDay?.slots || [];
 
   const returnUnitId =
     studioOptions?.unitId ||
@@ -1428,7 +1508,12 @@ function renderStudioDom() {
                       <i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i>
                       Load My ${escHtml(weekday)} (${savedDaySlots.length})
                     </button>`
-                  : ''
+                  : sharedDaySlots.length > 0
+                    ? `<button type="button" id="hh-cover-load-shared-day-btn" class="hh-cover-pill-btn is-active" style="padding:5px 11px;font-size:0.76rem;">
+                        <i class="fa-solid fa-calendar-check" aria-hidden="true"></i>
+                        Load My Timetable (${sharedDaySlots.length} period${sharedDaySlots.length === 1 ? '' : 's'} &bull; ${escHtml(sharedDay.weekKey)})
+                      </button>`
+                    : ''
               }
             </div>
           </div>
@@ -1658,7 +1743,7 @@ function bindStudioEvents(rootEl) {
     const wk = store.timetable.twoWeek ? coverState.week : 'Week A';
     const slots = store.timetable.days[wk]?.[weekday] || [];
     if (!slots.length) return;
-    const roster = loadClassRoster();
+    const roster = getMergedCoverRoster();
     coverState.periods = slots.map((s) => {
       const matched = roster.find(
         (c) => s.className && c.name.toLowerCase() === s.className.trim().toLowerCase(),
@@ -1669,11 +1754,29 @@ function bindStudioEvents(rootEl) {
         room: s.room || '',
         mode: s.mode || 'workbook',
         unitId: matched?.unitId || 'edexcel_medicine',
-        lessonIndex: 0,
+        lessonIndex: Number.isFinite(matched?.lessonIndex) ? matched.lessonIndex : 0,
       });
     });
     renderStudioDom();
     showShareToast(`Loaded ${slots.length} periods for ${weekday}.`);
+  });
+
+  rootEl.querySelector('#hh-cover-load-shared-day-btn')?.addEventListener('click', () => {
+    const shared = getSharedTimetableDaySlotsForIsoDate(coverState.dateIso);
+    if (!shared?.slots?.length) return;
+    coverState.periods = shared.slots.map((s) =>
+      createPeriodItem({
+        period: s.period || 'Period 1',
+        className: s.className || '',
+        room: s.room || '',
+        mode: s.mode || 'workbook',
+        unitId: s.unitId || 'edexcel_medicine',
+        lessonIndex: Number.isFinite(s.lessonIndex) ? s.lessonIndex : 0,
+      }),
+    );
+    coverState.week = shared.weekKey;
+    renderStudioDom();
+    showShareToast(`Loaded ${shared.slots.length} periods from Dashboard My Timetable (${shared.weekKey}).`);
   });
 
   // Defaults controls
@@ -1706,6 +1809,18 @@ function bindStudioEvents(rootEl) {
   });
   syncDefInput('#hh-def-general-note', (el) => {
     store.defaults.generalNote = el.value;
+  });
+
+  // Inline live unit filter (updates only matching <select> options so focus never drops)
+  rootEl.querySelectorAll('[data-unit-filter-pid]').forEach((inputEl) => {
+    inputEl.addEventListener('input', (e) => {
+      const pid = inputEl.getAttribute('data-unit-filter-pid');
+      const p = coverState.periods.find((item) => item.id === pid);
+      const sel = rootEl.querySelector(`select[data-field="unitId"][data-pid="${CSS.escape(pid)}"]`);
+      if (p && sel) {
+        sel.innerHTML = getGroupedUnitsHtml(p.unitId, e.target.value || '');
+      }
+    });
   });
 
   // Period fields & actions
@@ -1742,10 +1857,11 @@ function bindStudioEvents(rootEl) {
       if (action === 'pick-class' && idx >= 0) {
         const cls = btn.getAttribute('data-class') || '';
         const unit = btn.getAttribute('data-unit') || '';
+        const lessonIdx = parseInt(btn.getAttribute('data-lesson'), 10);
         coverState.periods[idx].className = cls;
         if (unit) {
           coverState.periods[idx].unitId = resolveCanonicalUnitId(unit);
-          coverState.periods[idx].lessonIndex = 0;
+          coverState.periods[idx].lessonIndex = Number.isFinite(lessonIdx) && lessonIdx >= 0 ? lessonIdx : 0;
         }
         renderStudioDom();
       } else if (action === 'set-mode' && idx >= 0) {
@@ -1858,7 +1974,7 @@ function bindStudioEvents(rootEl) {
     const wk = store.timetable.twoWeek ? coverState.week : 'Week A';
     const slots = WEEKDAYS.includes(weekday) ? store.timetable.days[wk]?.[weekday] || [] : [];
     if (slots.length > 0) {
-      const roster = loadClassRoster();
+      const roster = getMergedCoverRoster();
       coverState.periods = slots.map((s) => {
         const matched = roster.find(
           (c) => s.className && c.name.toLowerCase() === s.className.trim().toLowerCase(),
@@ -1869,7 +1985,7 @@ function bindStudioEvents(rootEl) {
           room: s.room || '',
           mode: s.mode || 'workbook',
           unitId: matched?.unitId || 'edexcel_medicine',
-          lessonIndex: 0,
+          lessonIndex: Number.isFinite(matched?.lessonIndex) ? matched.lessonIndex : 0,
         });
       });
     }

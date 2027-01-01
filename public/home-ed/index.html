@@ -344,7 +344,80 @@
         font-weight: 600;
       }
 
+      .stage-pills {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin: 10px 0 14px;
+      }
+
+      .stage-pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 7px;
+        min-height: 40px;
+        padding: 7px 13px;
+        border-radius: 999px;
+        background: var(--slate-50);
+        border: 1.5px solid #cbd5e1;
+        color: var(--navy-900);
+        text-decoration: none;
+        font-size: 0.85rem;
+        font-weight: 700;
+      }
+
+      .stage-pill:hover {
+        border-color: var(--blue-700);
+        background: #eff6ff;
+      }
+
+      .stage-count {
+        font-size: 0.74rem;
+        font-weight: 800;
+        padding: 1px 7px;
+        border-radius: 999px;
+        background: #dbeafe;
+        color: #1e3a8a;
+      }
+
+      .extras-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 10px;
+      }
+
+      .extra-card {
+        display: flex;
+        flex-direction: column;
+        gap: 3px;
+        padding: 12px 13px;
+        border-radius: 10px;
+        background: var(--slate-50);
+        border: 1px solid var(--slate-200);
+        text-decoration: none;
+        color: var(--navy-900);
+      }
+
+      .extra-card:hover {
+        border-color: var(--blue-700);
+        background: #eff6ff;
+      }
+
+      .extra-card strong {
+        font-size: 0.9rem;
+        color: var(--navy-900);
+      }
+
+      .extra-card span {
+        font-size: 0.8rem;
+        color: var(--slate-600);
+        font-weight: 400;
+      }
+
       @media (max-width: 680px) {
+        .extras-grid {
+          grid-template-columns: 1fr;
+        }
         .preview-grid {
           grid-template-columns: 1fr;
         }
@@ -370,8 +443,10 @@
             <span>HistoryStep</span>
           </a>
           <div class="nav-actions">
+            <a class="back-pill" href="/recaps/">1-Min Recaps</a>
+            <a class="back-pill" href="/praise-postcards/">Praise Postcards</a>
             <a class="back-pill" href="/schools/">For Schools</a>
-            <a class="back-pill" href="/">&larr; Browse All 84 Courses</a>
+            <a class="back-pill" href="/">&larr; All 84 Courses</a>
           </div>
         </div>
         <span class="eyebrow">UK Home Education Guide &bull; Zero Student Logins</span>
@@ -389,6 +464,34 @@
     </header>
 
     <main>
+      <section class="card" aria-labelledby="home-ed-jump-heading">
+        <h2 id="home-ed-jump-heading">Jump Straight to Your Child&rsquo;s Stage</h2>
+        <p>Pick an age group or exam board below to open its complete courses immediately — zero student accounts, zero ads, zero timers.</p>
+        <nav class="stage-pills" aria-label="Jump to courses by Key Stage or exam board">
+          <a class="stage-pill" href="/#ks1-section">KS1 &middot; Ages 5&ndash;7 <span class="stage-count">6</span></a>
+          <a class="stage-pill" href="/#ks2-section">KS2 &middot; Ages 7&ndash;11 <span class="stage-count">12</span></a>
+          <a class="stage-pill" href="/#ks3-section">KS3 &middot; Ages 11&ndash;14 <span class="stage-count">23</span></a>
+          <a class="stage-pill" href="/#gcse-section">Edexcel GCSE <span class="stage-count">17</span></a>
+          <a class="stage-pill" href="/#aqa-gcse-section">AQA GCSE <span class="stage-count">11</span></a>
+          <a class="stage-pill" href="/#ocr-ancient-section">OCR Ancient <span class="stage-count">4</span></a>
+          <a class="stage-pill" href="/international/">IGCSE <span class="stage-count">11</span></a>
+        </nav>
+        <div class="extras-grid" aria-label="Free home-learning extras">
+          <a class="extra-card" href="/library/">
+            <strong>The Library (212 Stories)</strong>
+            <span>British-voiced read-aloud stories &amp; eyewitness accounts.</span>
+          </a>
+          <a class="extra-card" href="/recaps/">
+            <strong>1-Min Hide &amp; Blurt (43 Units)</strong>
+            <span>Sixty-second GCSE &amp; IGCSE audio recall cards by exam board.</span>
+          </a>
+          <a class="extra-card" href="/praise-postcards/">
+            <strong>Free Praise Postcards (296 Plates)</strong>
+            <span>Print museum-grade A4 duplex reward cards at home.</span>
+          </a>
+        </div>
+      </section>
+
       <section class="card" aria-labelledby="no-ai-heading">
         <span class="trust-badge">100% Verified Museum &amp; Archive Collections</span>
         <h2 id="no-ai-heading">1. Real Historical Sources from National Collections</h2>

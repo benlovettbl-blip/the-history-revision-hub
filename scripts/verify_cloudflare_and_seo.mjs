@@ -4,6 +4,7 @@ import {
   SEO_UNIT_ROUTES,
   SCHOOLS_SEO_PAGE,
   PLANNER_SEO_PAGE,
+  RECAPS_SEO_PAGE,
   INTERNATIONAL_SEO_PAGE,
   LIBRARY_HUB_SEO,
   ESCAPE_ROOMS_GALLERY_SEO,
@@ -143,8 +144,11 @@ if (!sitemap.includes(`<loc>${praiseLandingCanonical}</loc>`)) {
 if (!hasHeaderRule('praise-postcards')) {
   seoErrors.push('Missing edge cache rule in _headers for /praise-postcards*');
 }
-// Verify /schools/, /international/, and /planner/ static SEO pages (100% free sharing)
-for (const hubMeta of [SCHOOLS_SEO_PAGE, INTERNATIONAL_SEO_PAGE, PLANNER_SEO_PAGE]) {
+if (!hasHeaderRule('recaps')) {
+  seoErrors.push('Missing edge cache rule in _headers for /recaps*');
+}
+// Verify /schools/, /international/, /planner/, and /recaps/ static SEO pages (100% free sharing)
+for (const hubMeta of [SCHOOLS_SEO_PAGE, INTERNATIONAL_SEO_PAGE, PLANNER_SEO_PAGE, RECAPS_SEO_PAGE]) {
   const hubPath = path.join(distDir, hubMeta.slug, 'index.html');
   const hubCanonical = `${SITE_ORIGIN}/${hubMeta.slug}/`;
   if (!fs.existsSync(hubPath)) {

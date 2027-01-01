@@ -398,8 +398,9 @@ export function renderSchoolsShowcase(options = {}) {
       title: '1-Min Hide & Blurt',
       count: `${VERIFIED_STATS.trioUnits} units`,
       icon: 'fa-headphones',
-      desc: `${VERIFIED_STATS.trioCards} sixty-second British audio recall cards across Edexcel, AQA, OCR, Cambridge 0470 & Edexcel 4HI1 (opens live Weimar sample).`,
-      href: '/weimar-nazi-germany/?recap=lesson_1_1',
+      desc: `${VERIFIED_STATS.trioCards} sixty-second British audio recall cards across Edexcel, AQA, OCR, Cambridge 0470 & Edexcel 4HI1 — pick any unit in one click.`,
+      href: '/recaps/',
+      onclick: "if(window.switchView){event.preventDefault();window.switchView('recaps');}",
     },
     {
       title: 'Praise Postcards',

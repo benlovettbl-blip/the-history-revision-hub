@@ -14,6 +14,7 @@
 
 import { getCanonicalUnitTitle } from '../data/unit_titles.js';
 import { isUnitAllowedForSchool } from './school_config.js';
+import { syncBookmarkIntoHwRoster } from './teacher_roster_sync.js';
 
 export const TEACHER_CLASSES_STORAGE_KEY = 'hh_teacher_class_bookmarks_v1';
 export const TEACHER_TIMETABLE_STORAGE_KEY = 'hh_teacher_timetable_v1';
@@ -224,6 +225,12 @@ export function upsertTeacherClassBookmark({ classCode, unitId, unitTitle = '', 
   }
 
   saveTeacherClassBookmarks(list);
+  syncBookmarkIntoHwRoster({ classCode: code, unitId: uid });
+  if (typeof window !== 'undefined' && typeof window.__hhPushHomeworkRosterToCloud === 'function') {
+    try {
+      window.__hhPushHomeworkRosterToCloud();
+    } catch (_) {}
+  }
   refreshTeacherClassesStrip();
   return entry;
 }

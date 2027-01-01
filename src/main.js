@@ -40,6 +40,7 @@ import {
   resolveUnlistedPathname,
   isSchoolsPathname,
   isPlannerPathname,
+  isRecapsPathname,
   isLibraryPathname,
   getLessonSeoSlugList,
 } from './data/seo_routes.js';
@@ -470,7 +471,7 @@ export function syncStaffUiState() {
   }
   applySchoolBrandingAndNavGuards();
   const activeUnitCtx =
-    (typeof state !== 'undefined' && state?.currentView && !['dashboard', 'profile', 'schools', 'planner', 'escape-rooms', 'research-labs', 'department-portal', 'curriculum', 'library', 'museum', 'masterpiece', 'step-into', 'competitions'].includes(state.currentView)
+    (typeof state !== 'undefined' && state?.currentView && !['dashboard', 'profile', 'schools', 'planner', 'recaps', 'escape-rooms', 'research-labs', 'department-portal', 'curriculum', 'library', 'museum', 'masterpiece', 'step-into', 'competitions'].includes(state.currentView)
       ? state.selectedUnitId || window.currentUnitId
       : null);
   syncContextualPostcardsLinks(activeUnitCtx || null);
@@ -752,6 +753,7 @@ const bootHistoryHubApp = async () => {
       : null;
   const pathIsSchools = isSchoolsPathname(window.location.pathname);
   const pathIsPlanner = isPlannerPathname(window.location.pathname);
+  const pathIsRecaps = isRecapsPathname(window.location.pathname);
   const pathIsLibrary = !pathReadingRoute && isLibraryPathname(window.location.pathname);
   const pathStepIntoMatch = String(window.location.pathname || '').match(/^\/step-into(?:\/([^/]+))?\/?$/i);
   const pathStepIntoPlace = pathStepIntoMatch ? (pathStepIntoMatch[1] || '').trim().toLowerCase() : null;
@@ -772,9 +774,11 @@ const bootHistoryHubApp = async () => {
               ? 'step-into'
               : pathIsPlanner
                 ? 'planner'
-                : pathIsSchools
-                  ? 'schools'
-                  : pathUnlistedView || null);
+                : pathIsRecaps
+                  ? 'recaps'
+                  : pathIsSchools
+                    ? 'schools'
+                    : pathUnlistedView || null);
   let unit = urlParams.get('unit') || pathUnit;
   const initialArcadeGame = urlParams.get('game') || (pathEscapeRoute?.item ? pathEscapeRoute.item.id : null);
   const initialLesson = urlParams.get('lesson') ?? pathLessonSlug;
@@ -800,6 +804,14 @@ const bootHistoryHubApp = async () => {
       normView === 'ks3-gcse-planner'
     ) {
       normView = 'planner';
+      normUnit = null;
+    } else if (
+      normView === 'recaps' ||
+      normView === '1-min-recaps' ||
+      normView === 'hide-and-blurt' ||
+      normView === 'rapid-recaps'
+    ) {
+      normView = 'recaps';
       normUnit = null;
     } else if (
       normView === 'escape-rooms' ||
@@ -1599,6 +1611,18 @@ const bootHistoryHubApp = async () => {
   }
 
   if (window.location.hash && /^#[A-Za-z][\w-]*$/.test(window.location.hash)) {
+    const hashStageMap = {
+      '#ks1-section': 'ks1',
+      '#ks2-section': 'ks2',
+      '#ks3-section': 'ks3',
+      '#gcse-section': 'gcse',
+      '#aqa-gcse-section': 'aqa-gcse',
+      '#ocr-ancient-section': 'ocr-ancient',
+    };
+    const stageJump = hashStageMap[window.location.hash.toLowerCase()];
+    if (stageJump && typeof window.__hhApplyDashboardStageFilter === 'function') {
+      setTimeout(() => window.__hhApplyDashboardStageFilter(stageJump), 80);
+    }
     setTimeout(() => {
       const target = document.getElementById(window.location.hash.slice(1));
       if (target) {
@@ -1633,6 +1657,7 @@ const bootHistoryHubApp = async () => {
         : resolveUnitIdFromPathname(window.location.pathname);
     const pathIsSchools = isSchoolsPathname(window.location.pathname);
     const pathIsPlanner = isPlannerPathname(window.location.pathname);
+    const pathIsRecaps = isRecapsPathname(window.location.pathname);
     const pathIsLibrary = isLibraryPathname(window.location.pathname);
     const popStepIntoMatch = String(window.location.pathname || '').match(
       /^\/step-into(?:\/([^/]+))?\/?$/i,
@@ -1652,9 +1677,11 @@ const bootHistoryHubApp = async () => {
               ? 'step-into'
               : pathIsPlanner
                 ? 'planner'
-                : pathIsSchools
-                  ? 'schools'
-                  : pathUnlisted || null);
+                : pathIsRecaps
+                  ? 'recaps'
+                  : pathIsSchools
+                    ? 'schools'
+                    : pathUnlisted || null);
     const urlUnit = currentUrlParams.get('unit') || pathUnit;
     const urlLesson = currentUrlParams.get('lesson') ?? (popRoute ? popRoute.lessonSlug : null);
     const targetScrollY = e.state && typeof e.state.scrollY === 'number' ? e.state.scrollY : 0;
