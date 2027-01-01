@@ -15904,12 +15904,25 @@ details.archival-drawer[open] > summary .hh-evidential-move-pill {
   border-bottom: 1px solid #e7dec8 !important;
 }
 
+.standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid > details.cme-source-drawer > summary > div.hh-source-summary-left,
+.standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid > details.archival-drawer > summary > div.hh-source-summary-left {
+  align-items: flex-start !important;
+  gap: 6px 8px !important;
+}
+
 .hh-paired-sources-grid.is-side-by-side {
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 12px;
   padding: 12px 14px;
   background: #f8f4ea;
   align-items: start;
+}
+
+.hh-paired-sources-grid.is-side-by-side.has-wide-perspective-source,
+.hh-paired-sources-grid.is-side-by-side:has(> details.has-perspective-pair) {
+  grid-template-columns: 1fr;
+  gap: 12px;
+  padding: 12px 14px;
 }
 
 .standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid.is-side-by-side > details.cme-source-drawer,
@@ -15936,6 +15949,12 @@ details.archival-drawer[open] > summary .hh-evidential-move-pill {
   margin-right: 0 !important;
 }
 
+.standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid.is-side-by-side > details.cme-source-drawer > summary .hh-source-summary-body,
+.standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid.is-side-by-side > details.archival-drawer > summary .hh-source-summary-body {
+  flex: 1 1 200px !important;
+  min-width: 0 !important;
+}
+
 .standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid.is-side-by-side > details.cme-source-drawer > summary .archival-drawer-title,
 .standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid.is-side-by-side > details.archival-drawer > summary .archival-drawer-title {
   flex: 1 1 180px !important;
@@ -15946,6 +15965,11 @@ details.archival-drawer[open] > summary .hh-evidential-move-pill {
 
 .hh-paired-sources-grid.is-side-by-side .archival-image {
   max-height: 260px !important;
+}
+
+.hh-paired-sources-grid.is-side-by-side.has-wide-perspective-source .archival-image,
+.hh-paired-sources-grid.is-side-by-side:has(> details.has-perspective-pair) .archival-image {
+  max-height: 280px !important;
 }
 
 /* 6. KS2 Touch Target Ergonomics & Narrow-Viewport Single-Column Adaptation */
@@ -15991,6 +16015,18 @@ body.ks2-mode-active .hh-sq-stretch-btn {
     grid-template-columns: 1fr !important;
     padding: 8px 10px;
     gap: 8px;
+  }
+
+  .standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid.is-side-by-side > details.cme-source-drawer > summary > div.hh-source-summary-left,
+  .standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid.is-side-by-side > details.archival-drawer > summary > div.hh-source-summary-left,
+  .standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid.is-side-by-side > details.cme-source-drawer > summary .hh-source-summary-body,
+  .standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid.is-side-by-side > details.archival-drawer > summary .hh-source-summary-body {
+    flex: 1 1 auto !important;
+  }
+
+  .standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid.is-side-by-side > details.cme-source-drawer > summary .archival-drawer-title,
+  .standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid.is-side-by-side > details.archival-drawer > summary .archival-drawer-title {
+    flex: 0 1 auto !important;
   }
 
   .hh-evidential-move-pill {
@@ -17727,6 +17763,7 @@ details.cme-source-drawer .archival-meta-tag.is-competing-perspectives {
 }
 
 .perspective-pair-container {
+  container: perspective-pair / inline-size;
   display: flex;
   flex-direction: column;
   gap: 12px;
@@ -17744,10 +17781,23 @@ details.cme-source-drawer .archival-meta-tag.is-competing-perspectives {
 }
 
 .perspective-shared-img-wrap {
-  flex: 0 1 280px;
+  position: relative;
+  flex: 0 1 320px;
   display: flex;
+  flex-direction: column;
+  align-items: center;
   justify-content: center;
+  gap: 10px;
   margin: 0 auto;
+  text-align: center;
+}
+
+.perspective-shared-img-wrap:only-child {
+  flex: 1 1 100%;
+}
+
+.perspective-shared-tour-btn {
+  white-space: nowrap;
 }
 
 .perspective-shared-img {
@@ -17816,6 +17866,12 @@ details.cme-source-drawer .archival-meta-tag.is-competing-perspectives {
 }
 
 @media (max-width: 759.98px) {
+  .perspective-pair-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@container perspective-pair (max-width: 600px) {
   .perspective-pair-grid {
     grid-template-columns: 1fr;
   }
@@ -19144,6 +19200,10 @@ dialog.sc-map-dialog .sc-lightbox-header {
   .slide-compare-range,
   .slide-compare-enlarge-btn {
     display: none !important;
+  }
+
+  .perspective-pair-container {
+    container-type: normal !important;
   }
 
   details.cme-source-drawer.has-perspective-pair {
