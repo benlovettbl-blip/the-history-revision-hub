@@ -1435,6 +1435,8 @@ function buildWebRegisterHtml(meta) {
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Master Rights Register — ${escapeHtml(meta.platform)}</title>
   <meta name="description" content="Searchable Master Rights Register and archival provenance directory for ${escapeHtml(meta.platform)} (${meta.totalSources.toLocaleString('en-GB')} documented historical assets across ${meta.totalUnits} units).">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://historystep.co.uk/master_rights_register">
   <link rel="stylesheet" href="/fonts/editorial-fonts.css">
   <link rel="stylesheet" href="/fonts/app-fonts.css">
   <style>

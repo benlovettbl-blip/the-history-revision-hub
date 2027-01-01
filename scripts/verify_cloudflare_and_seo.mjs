@@ -120,6 +120,18 @@ if (!fs.existsSync(path.join(distDir, 'privacy.html'))) {
 if (!fs.existsSync(path.join(distDir, 'terms.html'))) {
   seoErrors.push('Missing legal page: dist/terms.html');
 }
+const rightsRegPath = path.join(distDir, 'master_rights_register.html');
+if (fs.existsSync(rightsRegPath)) {
+  const rrHtml = fs.readFileSync(rightsRegPath, 'utf8');
+  if (!rrHtml.includes(`rel="canonical" href="${SITE_ORIGIN}/master_rights_register"`)) {
+    seoErrors.push(
+      `Missing canonical link on dist/master_rights_register.html (expected ${SITE_ORIGIN}/master_rights_register)`,
+    );
+  }
+}
+if (!/\/data\/\*[\s\S]*?X-Robots-Tag:\s*noindex/i.test(headersTxt)) {
+  seoErrors.push('Missing X-Robots-Tag: noindex on /data/* in dist/_headers');
+}
 if (!fs.existsSync(path.join(distDir, 'postcards.html'))) {
   seoErrors.push('Missing Praise Postcards page: dist/postcards.html');
 }

@@ -72,6 +72,56 @@
 /pdfs/med_mastery_pack_FULL.pdf                                                     https://media.historystep.co.uk/pdfs/edexcel_medicine_mastery_pack_FULL.pdf 301
 /pdfs/*                                                                               https://media.historystep.co.uk/pdfs/:splat 301
 
+# Renamed Lesson & Reading Slug Redirects (Prevent Soft-404 Homepage Fallbacks)
+/second-british-empire/the-imperial-verdict-workshop-of-the-world-or-exploitation/ /second-british-empire/workshop-of-the-world-or-age-of-extraction-1851-1914/ 301
+/second-british-empire/the-imperial-verdict-workshop-of-the-world-or-exploitation  /second-british-empire/workshop-of-the-world-or-age-of-extraction-1851-1914/ 301
+/second-british-empire/engines-of-empire-mercantilism-naval-supremacy-and-portsmouth-dockyard/ /second-british-empire/engines-of-empire-mercantilism-naval-supremacy-and-royal-dockyards/ 301
+/second-british-empire/engines-of-empire-mercantilism-naval-supremacy-and-portsmouth-dockyard  /second-british-empire/engines-of-empire-mercantilism-naval-supremacy-and-royal-dockyards/ 301
+/history-of-australia/the-gold-rush-eureka-stockade-and-the-legacy-of-colonisation-1851-1901/ /history-of-australia/the-gold-rush-eureka-stockade-and-the-legacy-of-colonisation-1851-present/ 301
+/history-of-australia/the-gold-rush-eureka-stockade-and-the-legacy-of-colonisation-1851-1901  /history-of-australia/the-gold-rush-eureka-stockade-and-the-legacy-of-colonisation-1851-present/ 301
+/ks3-local-history-detective/enquiry-5-who-owns-the-plinth-statues-street-names-and-contested-public/ /ks3-local-history-detective/enquiry-5-contested-plinths-statues-street-names-and-public-memory/ 301
+/ks3-local-history-detective/enquiry-5-who-owns-the-plinth-statues-street-names-and-contested-public  /ks3-local-history-detective/enquiry-5-contested-plinths-statues-street-names-and-public-memory/ 301
+/migration-to-britain-through-time-ad-43-1905/enquiry-6-welcoming-or-hostile-the-big-debate-c-ad-43-1905/ /migration-to-britain-through-time-ad-43-1905/enquiry-6-welcome-and-hostility-the-big-debate-c-ad-43-1905/ 301
+/migration-to-britain-through-time-ad-43-1905/enquiry-6-welcoming-or-hostile-the-big-debate-c-ad-43-1905  /migration-to-britain-through-time-ad-43-1905/enquiry-6-welcome-and-hostility-the-big-debate-c-ad-43-1905/ 301
+/stuarts-civil-war-witchcraft-1603-1689/enquiry-6-plague-fire-and-1689-how-far-did-britain-change-1660-1689/ /stuarts-civil-war-witchcraft-1603-1689/enquiry-6-plague-fire-and-the-1689-settlement-1660-1689/ 301
+/stuarts-civil-war-witchcraft-1603-1689/enquiry-6-plague-fire-and-1689-how-far-did-britain-change-1660-1689  /stuarts-civil-war-witchcraft-1603-1689/enquiry-6-plague-fire-and-the-1689-settlement-1660-1689/ 301
+/reading/richard-dimbleby-at-bergen-belsen-april-1945/ /reading/liberation-at-bergen-belsen-and-justice/ 301
+/reading/richard-dimbleby-at-bergen-belsen-april-1945  /reading/liberation-at-bergen-belsen-and-justice/ 301
+/reading/president-harry-s-trumans-private-potsdam-diary/ /cold-war-1945-1991/from-yalta-to-potsdam-end-of-the-grand-alliance-1945/ 301
+/reading/president-harry-s-trumans-private-potsdam-diary  /cold-war-1945-1991/from-yalta-to-potsdam-end-of-the-grand-alliance-1945/ 301
+/russia-and-the-soviet-union/growth-of-opposition-to-the-tsar-in-early-1917/ /russia-and-the-soviet-union/kt-1-1-growth-of-opposition-to-the-tsar-in-early-1917/ 301
+/russia-and-the-soviet-union/growth-of-opposition-to-the-tsar-in-early-1917  /russia-and-the-soviet-union/kt-1-1-growth-of-opposition-to-the-tsar-in-early-1917/ 301
+/russia-and-the-soviet-union/the-february-revolution-1917/ /russia-and-the-soviet-union/kt-1-2-the-february-revolution-1917/ 301
+/russia-and-the-soviet-union/the-february-revolution-1917  /russia-and-the-soviet-union/kt-1-2-the-february-revolution-1917/ 301
+/russia-and-the-soviet-union/the-provisional-government-dual-control-and-kornilov/ /russia-and-the-soviet-union/kt-1-3-the-provisional-government-dual-control-and-kornilov/ 301
+/russia-and-the-soviet-union/the-provisional-government-dual-control-and-kornilov  /russia-and-the-soviet-union/kt-1-3-the-provisional-government-dual-control-and-kornilov/ 301
+/russia-and-the-soviet-union/lenins-return-and-the-bolshevik-seizure-of-power/ /russia-and-the-soviet-union/kt-1-4-lenins-return-and-the-bolshevik-seizure-of-power/ 301
+/russia-and-the-soviet-union/lenins-return-and-the-bolshevik-seizure-of-power  /russia-and-the-soviet-union/kt-1-4-lenins-return-and-the-bolshevik-seizure-of-power/ 301
+/russia-and-the-soviet-union/early-bolshevik-rule-and-brest-litovsk/ /russia-and-the-soviet-union/kt-2-1-early-bolshevik-rule-and-brest-litovsk/ 301
+/russia-and-the-soviet-union/early-bolshevik-rule-and-brest-litovsk  /russia-and-the-soviet-union/kt-2-1-early-bolshevik-rule-and-brest-litovsk/ 301
+/russia-and-the-soviet-union/the-civil-war-and-bolshevik-victory/ /russia-and-the-soviet-union/kt-2-2-the-civil-war-and-bolshevik-victory/ 301
+/russia-and-the-soviet-union/the-civil-war-and-bolshevik-victory  /russia-and-the-soviet-union/kt-2-2-the-civil-war-and-bolshevik-victory/ 301
+/russia-and-the-soviet-union/red-terror-war-communism-and-kronstadt/ /russia-and-the-soviet-union/kt-2-3-red-terror-war-communism-and-kronstadt/ 301
+/russia-and-the-soviet-union/red-terror-war-communism-and-kronstadt  /russia-and-the-soviet-union/kt-2-3-red-terror-war-communism-and-kronstadt/ 301
+/russia-and-the-soviet-union/the-nep-and-bolshevik-social-change/ /russia-and-the-soviet-union/kt-2-4-the-nep-and-bolshevik-social-change/ 301
+/russia-and-the-soviet-union/the-nep-and-bolshevik-social-change  /russia-and-the-soviet-union/kt-2-4-the-nep-and-bolshevik-social-change/ 301
+/russia-and-the-soviet-union/the-struggle-for-power-and-stalins-rise/ /russia-and-the-soviet-union/kt-3-1-the-struggle-for-power-and-stalins-rise/ 301
+/russia-and-the-soviet-union/the-struggle-for-power-and-stalins-rise  /russia-and-the-soviet-union/kt-3-1-the-struggle-for-power-and-stalins-rise/ 301
+/russia-and-the-soviet-union/purges-show-trials-and-the-nkvd-police-state/ /russia-and-the-soviet-union/kt-3-2-purges-show-trials-and-the-nkvd-police-state/ 301
+/russia-and-the-soviet-union/purges-show-trials-and-the-nkvd-police-state  /russia-and-the-soviet-union/kt-3-2-purges-show-trials-and-the-nkvd-police-state/ 301
+/russia-and-the-soviet-union/propaganda-official-culture-and-the-1936-constitution/ /russia-and-the-soviet-union/kt-3-3-propaganda-official-culture-and-the-1936-constitution/ 301
+/russia-and-the-soviet-union/propaganda-official-culture-and-the-1936-constitution  /russia-and-the-soviet-union/kt-3-3-propaganda-official-culture-and-the-1936-constitution/ 301
+/russia-and-the-soviet-union/education-youth-and-rewriting-the-past/ /russia-and-the-soviet-union/kt-3-4-education-youth-and-rewriting-the-past/ 301
+/russia-and-the-soviet-union/education-youth-and-rewriting-the-past  /russia-and-the-soviet-union/kt-3-4-education-youth-and-rewriting-the-past/ 301
+/russia-and-the-soviet-union/collectivisation-kulaks-and-the-famine-in-ukraine/ /russia-and-the-soviet-union/kt-4-1-collectivisation-kulaks-and-the-famine-in-ukraine/ 301
+/russia-and-the-soviet-union/collectivisation-kulaks-and-the-famine-in-ukraine  /russia-and-the-soviet-union/kt-4-1-collectivisation-kulaks-and-the-famine-in-ukraine/ 301
+/russia-and-the-soviet-union/industrialisation-five-year-plans-and-stakhanovites/ /russia-and-the-soviet-union/kt-4-2-industrialisation-five-year-plans-and-stakhanovites/ 301
+/russia-and-the-soviet-union/industrialisation-five-year-plans-and-stakhanovites  /russia-and-the-soviet-union/kt-4-2-industrialisation-five-year-plans-and-stakhanovites/ 301
+/russia-and-the-soviet-union/living-and-working-conditions-towns-vs-countryside/ /russia-and-the-soviet-union/kt-4-3-living-and-working-conditions-towns-vs-countryside/ 301
+/russia-and-the-soviet-union/living-and-working-conditions-towns-vs-countryside  /russia-and-the-soviet-union/kt-4-3-living-and-working-conditions-towns-vs-countryside/ 301
+/russia-and-the-soviet-union/women-family-life-and-ethnic-persecution/ /russia-and-the-soviet-union/kt-4-4-women-family-life-and-ethnic-persecution/ 301
+/russia-and-the-soviet-union/women-family-life-and-ethnic-persecution  /russia-and-the-soviet-union/kt-4-4-women-family-life-and-ethnic-persecution/ 301
+
 # Legacy retired routes — redirect old bookmarks/QR codes to homepage
 /chess                          /                              301
 /chess/                         /                              301

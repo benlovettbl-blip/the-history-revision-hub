@@ -483,30 +483,84 @@ function seoCoursePagesPlugin() {
             ? rawLessonHero
             : `${SITE_ORIGIN}${rawLessonHero.startsWith('/') ? '' : '/'}${rawLessonHero}`;
 
+          const MAX_SEO_TITLE = 65;
+          const cleanDanglingText = (str) => {
+            let out = String(str || '').trim();
+            let prev = '';
+            while (out !== prev) {
+              prev = out;
+              out = out.replace(/\s*\([^)]*$/, '');
+              out = out.replace(/\s*[‘“][^’”]*$/, '');
+              if ((out.match(/'/g) || []).length % 2 === 1) {
+                out = out.replace(/\s*'[^']*$/, '');
+              }
+              out = out.replace(/[,:;\-–—&\s]+$/, '');
+              const sepFrag = out.match(/^(.*?)(\s*(?::|—|–|,)\s+)(\S+)$/);
+              if (sepFrag && sepFrag[1].trim().length >= 14) {
+                out = sepFrag[1].trim();
+              }
+              out = out.replace(
+                /\s+(?:the|a|an|of|and|or|in|on|to|for|with|by|at|from|into|vs\.?|versus|&)+$/i,
+                '',
+              );
+              out = out.replace(/[,:;\-–—&\s]+$/, '');
+            }
+            return out.trim();
+          };
+          const trimCleanClause = (str, maxLen) => {
+            const raw = String(str || '').trim();
+            if (raw.length <= maxLen) return raw;
+            const head = raw.slice(0, maxLen);
+            const minKeep = Math.min(24, Math.floor(maxLen * 0.45));
+            const boundaryRe = /(?:,\s+|\s+&\s+|\s+and\s+|;\s+|\s+[—–]\s+|:\s+)/gi;
+            let bestCut = -1;
+            let m;
+            while ((m = boundaryRe.exec(head)) !== null) {
+              const cand = head.slice(0, m.index).trim();
+              const openParens = (cand.match(/\(/g) || []).length;
+              const closeParens = (cand.match(/\)/g) || []).length;
+              const openSmart = (cand.match(/[‘“]/g) || []).length;
+              const closeSmart = (cand.match(/[’”]/g) || []).length;
+              if (cand.length >= minKeep && openParens === closeParens && openSmart === closeSmart) {
+                bestCut = m.index;
+              }
+            }
+            if (bestCut > 0) {
+              const clause = cleanDanglingText(head.slice(0, bestCut));
+              if (clause.length >= 14) return clause;
+            }
+            const lastSpace = head.lastIndexOf(' ');
+            const sliced = lastSpace > 14 ? head.slice(0, lastSpace) : head;
+            return cleanDanglingText(sliced) || raw.slice(0, maxLen).trim();
+          };
+
           const titleCandidate1 = `${cleanLessonTitle} | Free ${compactStageLabel} Notes & Quiz | HistoryStep`;
           const titleCandidate2 = `${cleanLessonTitle} | ${compactStageLabel} Notes & Audio | HistoryStep`;
           const titleCandidate3 = `${cleanLessonTitle} | ${compactStageLabel} | HistoryStep`;
+          const titleCandidate4 = `${cleanLessonTitle} | HistoryStep`;
           let lessonSeoTitle = titleCandidate1;
-          if (titleCandidate1.length > 62) {
-            if (titleCandidate2.length <= 62) {
+          if (titleCandidate1.length > MAX_SEO_TITLE) {
+            if (titleCandidate2.length <= MAX_SEO_TITLE) {
               lessonSeoTitle = titleCandidate2;
-            } else if (titleCandidate3.length <= 62) {
+            } else if (titleCandidate3.length <= MAX_SEO_TITLE) {
               lessonSeoTitle = titleCandidate3;
+            } else if (titleCandidate4.length <= MAX_SEO_TITLE) {
+              lessonSeoTitle = titleCandidate4;
             } else {
-              const suffix = ` | ${compactStageLabel} | HistoryStep`;
-              const maxTopicLen = Math.max(18, 62 - suffix.length);
-              const slice = cleanLessonTitle.slice(0, maxTopicLen);
-              const lastSpace = slice.lastIndexOf(' ');
-              let trimmedTopic = lastSpace > 14 ? slice.slice(0, lastSpace) : slice;
-              let prevTopic = '';
-              while (trimmedTopic !== prevTopic) {
-                prevTopic = trimmedTopic;
-                trimmedTopic = trimmedTopic
-                  .replace(/[,:;\-–—&\s]+$/, '')
-                  .replace(/\s+(?:the|a|an|of|and|or|in|on|to|for|with|by|at|&)+$/i, '')
-                  .replace(/[,:;\-–—&\s]+$/, '');
+              const stageSuffix = ` | ${compactStageLabel} | HistoryStep`;
+              const brandSuffix = ' | HistoryStep';
+              const maxWithStage = Math.max(18, MAX_SEO_TITLE - stageSuffix.length);
+              const maxWithBrand = Math.max(24, MAX_SEO_TITLE - brandSuffix.length);
+              const stageTrimmed = trimCleanClause(cleanLessonTitle, maxWithStage);
+              const brandTrimmed = trimCleanClause(cleanLessonTitle, maxWithBrand);
+              // Prefer keeping the richer topic phrase when brand-only suffix preserves a full key entity/subtitle
+              if (brandTrimmed.length >= stageTrimmed.length + 8 && brandTrimmed.length <= maxWithBrand) {
+                lessonSeoTitle = `${brandTrimmed}${brandSuffix}`;
+              } else if (stageTrimmed.length >= 16 && `${stageTrimmed}${stageSuffix}`.length <= MAX_SEO_TITLE) {
+                lessonSeoTitle = `${stageTrimmed}${stageSuffix}`;
+              } else {
+                lessonSeoTitle = `${brandTrimmed}${brandSuffix}`;
               }
-              lessonSeoTitle = `${trimmedTopic}${suffix}`;
             }
           }
 
@@ -522,17 +576,23 @@ function seoCoursePagesPlugin() {
             } else {
               const prefix = `Free ${compactStageLabel} notes on ${cleanLessonTitle}: `;
               const fallback = `${prefix}${ctaTail}`;
-              lessonMetaDesc =
-                fallback.length <= 158
-                  ? fallback
-                  : `Free ${compactStageLabel} revision: ${cleanLessonTitle.slice(0, Math.max(24, 154 - compactStageLabel.length - ctaTail.length - 25)).replace(/\s+\S*$/, '').replace(/[,:;\-–—\s]+$/, '')}. ${ctaTail}`;
+              if (fallback.length <= 158) {
+                lessonMetaDesc = fallback;
+              } else {
+                const maxDescTopic = Math.max(24, 154 - `Free ${compactStageLabel} revision: . ${ctaTail}`.length);
+                const cleanDescTopic = trimCleanClause(cleanLessonTitle, maxDescTopic);
+                lessonMetaDesc = `Free ${compactStageLabel} revision: ${cleanDescTopic}. ${ctaTail}`;
+              }
             }
           } else {
             const base = `Free ${compactStageLabel} revision for ${cleanLessonTitle}: ${ctaTail}`;
-            lessonMetaDesc =
-              base.length <= 158
-                ? base
-                : `Free ${compactStageLabel} revision: ${cleanLessonTitle.slice(0, Math.max(24, 154 - compactStageLabel.length - ctaTail.length - 25)).replace(/\s+\S*$/, '').replace(/[,:;\-–—\s]+$/, '')}. ${ctaTail}`;
+            if (base.length <= 158) {
+              lessonMetaDesc = base;
+            } else {
+              const maxDescTopic = Math.max(24, 154 - `Free ${compactStageLabel} revision: . ${ctaTail}`.length);
+              const cleanDescTopic = trimCleanClause(cleanLessonTitle, maxDescTopic);
+              lessonMetaDesc = `Free ${compactStageLabel} revision: ${cleanDescTopic}. ${ctaTail}`;
+            }
           }
 
           const lessonSchemaGraph = [
@@ -1748,6 +1808,44 @@ function cloudflarePagesAssetGuardPlugin() {
       console.log(
         `[cloudflare-pages-guard] Tagged ${taggedVisualSheets.toLocaleString()} visual story sheet(s) (noindex, follow + canonical) and ${taggedUnitHtml.toLocaleString()} print/unit HTML file(s) (noindex, follow).`,
       );
+
+      // 2b. Tag internal QA/audit galleries & non-canonical department print sheets in dist/ root as noindex, nofollow
+      const internalNoindexFiles = [
+        'assembly_beyond_the_single_story.html',
+        'audit_gallery.html',
+        'curriculum_overview.html',
+        'curriculum_overview_tabular.html',
+        'ks3_curriculum_and_progress_categories.html',
+        'kt5_visual_audit_gallery.html',
+        'marking_policy.html',
+        'marking_policy_v2.html',
+        'open_evening_display.html',
+        'scheme_of_work.html',
+        'source_visual_verification_gallery.html',
+        'visual_audit_gallery.html',
+        'visual_qa_gallery.html',
+      ];
+      let taggedInternalRootHtml = 0;
+      for (const relName of internalNoindexFiles) {
+        const fp = path.join(distDir, relName);
+        if (!fs.existsSync(fp)) continue;
+        let html = fs.readFileSync(fp, 'utf8');
+        if (/<meta[^>]+name=["']robots["']/i.test(html)) continue;
+        if (/<\/head>/i.test(html)) {
+          html = html.replace(/<\/head>/i, '  <meta name="robots" content="noindex, nofollow" />\n</head>');
+        } else if (/<html[^>]*>/i.test(html)) {
+          html = html.replace(/<html[^>]*>/i, '$&<head><meta name="robots" content="noindex, nofollow" /></head>');
+        } else {
+          continue;
+        }
+        fs.writeFileSync(fp, html, 'utf8');
+        taggedInternalRootHtml++;
+      }
+      if (taggedInternalRootHtml > 0) {
+        console.log(
+          `[cloudflare-pages-guard] Tagged ${taggedInternalRootHtml} internal QA/print root HTML file(s) (noindex, nofollow).`,
+        );
+      }
 
       // 3. Exclude dist/audio/ and dist/pdfs/ from Cloudflare Pages output (served from Cloudflare R2 at media.historystep.co.uk)
       const distAudioDir = path.join(distDir, 'audio');

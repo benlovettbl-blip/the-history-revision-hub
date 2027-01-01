@@ -172,12 +172,15 @@
 
 /units/*
   Cache-Control: no-cache, must-revalidate, max-age=0
+  X-Robots-Tag: noindex, follow
 
 /database.json
   Cache-Control: public, max-age=0, must-revalidate
+  X-Robots-Tag: noindex, nofollow
 
 /data/*
   Cache-Control: public, max-age=0, must-revalidate
+  X-Robots-Tag: noindex, nofollow
 
 /images/*
   Cache-Control: public, max-age=2592000, stale-while-revalidate=86400
