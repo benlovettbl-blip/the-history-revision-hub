@@ -35,7 +35,7 @@ const sharp = require('sharp');
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
 
-const UNIT_ORDER = ['weimar_nazi_germany', 'cme_new', 'gcse_cold_war', 'edexcel_medicine'];
+const UNIT_ORDER = ['weimar_nazi_germany', 'cme_new', 'gcse_cold_war', 'edexcel_medicine', 'eee'];
 const MAX_CHUNK_REQUESTS = 10;
 const MAX_CHUNK_BYTES = 12 * 1024 * 1024; // 12 MB safety cap (under 20 MB inline limit)
 const POLL_INTERVAL_MS = 20_000;
@@ -148,6 +148,31 @@ const BOOK_SPECS = {
     writeInCheck: 'Note Active Recall right-hand sheets (pp. 45,47,...97) and Fillable Timeline boxes (pp. 120–124, including 2 writing lines per causal link) are INTENTIONALLY ruled write-in space.',
     domainChecks: `Check UK English spelling ("anaesthetic", "haemorrhage", "organisation", "per cent", "favour", etc.), accurate c1250–present & 1914–18 Western Front dates (Great Plague 1665, Vesalius 1543, Harvey 1628, Jenner 1796, Simpson 1847, Snow 1854, Pasteur 1861, Lister 1865, Public Health Act 1875, Salvarsan 606 1909, Penicillin 1928–44, NHS 1948, DNA 1953, Cushing 54%→29%), Paper 1 marks (1 hr 20 mins, 52 marks = 48 + 4 SPaG on Q5/Q6 ONLY; Section A Q1a/b [2+2] + Q2a [8] + Q2b [4]; Section B Q3 [4] + Q4 [12] + Q5 OR Q6 [16+4]), ZERO banned off-spec clinical jargon ("Clostridium", "Bartonella quintana", "hypovolaemic shock", "femoral artery", "brachial artery", "Pyrexia of Unknown Origin", "manganese steel", "steam autoclaves"), ZERO parentheses "(...)" inside worked model prose (pp. 111–119), ZERO stale page cross-references ("118p", "of 118", "pp. 110–114", "p. 115" except Q4 ref on p. 114, "p. 117" except Q5 ref on p. 116; p. 40 MUST point to p. 125!), ZERO "Education Act 1996" boilerplate, ZERO school/bulk-order copy, ZERO school names/emails, and ZERO "Hinge" labels.`,
     coverChecks: `barcode box on lower-right back is PURE EMPTY WHITE, LETTERED 7.322 mm navy spine ("HISTORYSTEP · MEDICINE IN BRITAIN (c1250–PRESENT) · 1HI0/11" with italic lowercase c and clean >= 1.59 mm safe margins each side!), "For Edexcel GCSE" nominative phrasing, says "128 Full-Colour Pages" (zero stale "118 Full-Colour Pages"!), mentions Mock Paper / 7 Colour Models accurately, ZERO bulk/school-order box, symmetric Scutari cover photo, balanced back-cover spacing.`,
+  },
+  eee: {
+    reportTitle: 'Early Elizabethan England 86p v1 Full-Colour Visual Revision Guide — Gemini 4 Neon Batch Vision Proofread',
+    role: 'senior Edexcel GCSE History Paper 2B (Option B4: Early Elizabethan England, 1558–88, 1HI0/B4, 2026+) examiner',
+    defaultDir: path.join(ROOT, 'temp_backups', 'kdp_previews_eee_colour_v1'),
+    defaultCover: path.join(ROOT, 'temp_backups', 'kdp_previews_eee_colour_v1', 'kdp_wrap_cover.png'),
+    defaultOut: path.join(ROOT, 'audits', 'kdp_prelaunch_qa', 'eee_colour_86p_v1_vision_audit.md'),
+    totalPages: 86,
+    mapPages: [8, 12, 14, 16, 22, 29, 31],
+    rotatedMap: false,
+    creditsPg: 84,
+    pageMap: `- pp. 1–5: Title, How to Use, Single Contents & R·A·G Spec Checklist (26 verbatim points), Master Timeline, 12-Stop Winding Story Route & Quiz Scoreboard
+- pp. 6–32: Part 1 (p. 6 is non-examined 1533–58 Tudor Inheritance setup; 12 examined topic pages; 7 portrait full-page GIS maps on pp. 8, 12, 14, 16, 22, 29, 31; 7 visual focus/deep dives on pp. 10, 17, 20, 23, 25, 27, 32)
+- pp. 33–37: Reference Dossier (14 Laws, Treaties & Documents p. 33, 30-Year Threat Wave & Killer Numbers p. 34, Paper 2B Trap Buster & 1558–88 Firewall p. 35, Who's Who 1–8 p. 36 & 9–16 p. 37)
+- pp. 38–61: 12 facing Active Recall spreads (Left Recall Key / Right 8.5mm ruled write-in sheet — INTENTIONAL write-in space!)
+- pp. 62–71: 80-Question Quiz (pp. 62–69) & Compact 2-page Answer Key (pp. 70–71)
+- pp. 72–79: Paper 2B Exam Masterclass (72 Quick-Map, 73 Clean Mock Exam Paper: Paper 2B, 74 Model Q1a+b, 75 Model Q2 12m, 76 Model Q3 16m, 77 Model Q4 16m, 78 Grade 5→9 Upgrade Clinic, 79 6 Fresh Bonus Stems)
+- pp. 80–83: 4-page Fillable Visual Knowledge Organiser Timeline (2 full-width writing lines per causal link — INTENTIONAL write-in space!) + 55-Min Paper 2B Exam Clock on p. 83
+- p. 84: 58-row Picture Credits & Provenance (compact font INTENTIONAL — balanced 29/29!)
+- p. 85: Free Digital Audio Hub & For Parents & Carers (ZERO school/bulk-order copy!)
+- p. 86: Inside Back Cover (Exam-Day Checklist & Edition Details)`,
+    mapCheck: 'Check portrait full-page GIS maps (pp. 8, 12, 14, 16, 22, 29, 31) have large sharp labels with zero overlaps/clipping, clean coastlines/borders, crisp native HTML legends, and zero "EDEXCEL" header strings inside SVGs.',
+    writeInCheck: 'Note Active Recall right-hand sheets (pp. 39,41,...61) and Fillable Timeline boxes (pp. 80–83, including 2 writing lines per causal link) are INTENTIONALLY ruled write-in space.',
+    domainChecks: `Check UK English spelling ("per cent", "organisation", "favour", "honour", "colonisation", etc.), strict 1558–1588 examined window (p. 6 is explicitly non-examined 1533–58 context; 1590 Roanoke relief coda is fine as conclusion to 1587 colony; strictly ZERO 1601 Poor Law, ZERO 1599 Globe, ZERO Essex Rebellion), exact Marian bishops fact (all surviving Marian bishops except Anthony Kitchin of Llandaff refused the 1559 Oath and were deprived — NEVER "twenty-six Catholic bishops" or "26 of 27"), exact titles ("Supreme Governor", not "Supreme Head" for Elizabeth), Paper 2B marks (55 mins, 32 marks = Q1a [2] + Q1b [2] + Q2 [12] + EITHER Q3 OR Q4 [16], ZERO SPaG, ZERO sources), ZERO parentheses "(...)" inside >=8-mark model answer essays (pp. 75–77), ZERO stale page cross-references, ZERO "Education Act 1996" boilerplate, ZERO school/bulk-order copy, ZERO school names/emails, ZERO "Hinge" labels, ZERO literal HTML tags (like "<b>"), and ZERO "..." truncations on p. 84.`,
+    coverChecks: `barcode box on lower-right back is PURE EMPTY WHITE, unlettered 4.919 mm navy spine is cleanly centered (NO text on spine!), "For Edexcel GCSE" nominative phrasing, says "86 Full-Colour Pages", "7 Full Maps", "12 Write-In Recall Spreads", "80 Qs + 4 Colour Models", full uncropped Armada Portrait (crown + both Armada windows + globe visible), ZERO bulk/school-order box, ZERO "KT" or "Blurt" on cover, balanced back-cover spacing.`,
   },
 };
 

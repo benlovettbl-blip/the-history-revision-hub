@@ -2286,7 +2286,7 @@ function renderPage4Timeline() {
   });
   const half = Math.ceil(CFG.timeline.length / 2);
   const renderCol = (arr) => arr.map(([y, e, ktOverride]) => {
-    const k = P.kt[ktOverride || ktOfYr(y)];
+    const k = P.kt[ktOverride || ktOfYr(y, e)];
     return `<div class="tl-ev" style="--c:${k.main};"><span class="y">${esc(y)}</span><span class="e">${esc(e)}</span></div>`;
   }).join('');
   const legend = CFG.p4Legend || [
@@ -3122,7 +3122,8 @@ async function renderRefSectionPages() {
   return out;
 }
 
-function lensPromptFor(lens) {
+function lensPromptFor(lens, topicId) {
+  if (topicId && CFG.customLensPick?.[topicId]) return { colR: 'IMPACT → WHY IT MATTERED', pick: CFG.customLensPick[topicId] };
   if (lens === 'narrative') return { colR: 'LINK → WHAT IT LED TO', pick: 'Key turning point' };
   if (lens === 'consequence') return { colR: 'IMPACT → WHY IT MATTERED', pick: 'Biggest impact' };
   return { colR: 'WHY IT MATTERED / DIFFERENCE MADE', pick: 'Biggest shift' };
@@ -3144,7 +3145,7 @@ async function renderPart2FacingSpreads() {
     const k = P.kt[t.ktNum];
     const qrUrl = `https://historystep.co.uk/${CFG.slug}/?recap=${encodeURIComponent(t.id)}`;
     const qrSvg = await makeQrSvg(qrUrl, P.navy, `blurt-${t.id}`);
-    const lp = lensPromptFor(recap.lens);
+    const lp = lensPromptFor(recap.lens, t.id);
     const jd = recap.judgement || {};
     const winIdx = Number(jd.winningNodeIndex ?? 0);
 
@@ -3235,7 +3236,7 @@ async function renderPart2FacingSpreads() {
             <div>${quickDates}</div>
           </div>
           <div>
-            <h4>${i === EXAMINED_TOPICS.length - 1 ? 'Final Link (End of Exam Scope)' : 'Forward Link to Next Event'}</h4>
+            <h4>${CFG.recallForwardHeading?.[t.id] || (i === EXAMINED_TOPICS.length - 1 ? 'Final Link (End of Exam Scope)' : 'Forward Link to Next Event')}</h4>
             <div>${CFG.recallForwardLinks?.[t.id] ? CFG.recallForwardLinks[t.id] : esc(nextLinkTxt)}</div>
           </div>
         </div>
@@ -3334,13 +3335,13 @@ async function renderPart2FacingSpreads() {
           <div class="bl-ptitle">QUICK EXAM-LINK RECALL</div>
           <div class="bl-link-grid">
             <div>
-              <div class="bl-col-lbl">${esc(CFG.recallDatesLabel || '3 MUST-KNOW DATES / NAMES FROM THIS TOPIC')}</div>
+              <div class="bl-col-lbl">${esc(CFG.recallDatesLabelByTopic?.[t.id] || CFG.recallDatesLabel || '3 MUST-KNOW DATES / NAMES FROM THIS TOPIC')}</div>
               <div class="bline"><span class="ln-n">1.</span></div>
               <div class="bline"><span class="ln-n">2.</span></div>
               <div class="bline"><span class="ln-n">3.</span></div>
             </div>
             <div>
-              <div class="bl-col-lbl">${i === EXAMINED_TOPICS.length - 1 ? esc(CFG.finalRecallColLabel || `FINAL 1-SENTENCE JUDGEMENT (${CFG.coverYears})`) : '1-SENTENCE LINK TO THE NEXT EVENT'}</div>
+              <div class="bl-col-lbl">${esc(CFG.recallLinkLabelByTopic?.[t.id] || '') || (i === EXAMINED_TOPICS.length - 1 ? esc(CFG.finalRecallColLabel || `FINAL 1-SENTENCE JUDGEMENT (${CFG.coverYears})`) : '1-SENTENCE LINK TO THE NEXT EVENT')}</div>
               <div class="bline"></div>
               <div class="bline"></div>
               <div class="bline"></div>
@@ -3620,7 +3621,7 @@ function renderFillableTimelineOrganiserPages() {
 
       const wbHtml = r.wordBank
         .map((w) => `<span class="wb-item"><span class="wb-sq"></span>${esc(w)}</span>`)
-        .join(' &nbsp;&middot;&nbsp; ');
+        .join('&nbsp;&middot; ');
 
       return `
       <div class="fto-band" style="--c:${k.main};--w:${k.wash};--b:${k.border};">
@@ -3720,6 +3721,8 @@ function cleanRepo(rawRepo, rawCreator, assetPath) {
 }
 
 function cleanLic(rawLic, assetPath) {
+  const key = String(assetPath || '').replace(/\\/g, '/').toLowerCase();
+  if (CFG.licOverrides?.[key]) return CFG.licOverrides[key];
   if (String(assetPath || '').toLowerCase().endsWith('.svg')) return 'Hub GIS IP';
   const s = String(rawLic || '').trim();
   if (/US Federal/i.test(s)) return 'US Gov PD';
@@ -4156,6 +4159,7 @@ html, body { margin: 0; padding: 0; background: #fff; font-family: 'Inter', Aria
 .bk-qr-card span { font-size: 7.1pt; color: #334155; line-height: 1.3; }
 .bk-disclaim { font-size: 6.7pt; line-height: 1.34; color: #475569; }
 .kdp-barcode-reserve { width: 56mm; height: 34mm; background: #FFFFFF; justify-self: end; }
+${CFG.extraCoverCss || ''}
 </style></head><body>
 <div class="wrap">
   <div class="back-panel">
@@ -4174,7 +4178,7 @@ html, body { margin: 0; padding: 0; background: #fff; font-family: 'Inter', Aria
       </div>
 
       <div>
-        <div class="bk-peek-lbl">Look Inside &mdash; Full-Colour Notes, Giant Maps &amp; Grade 8&ndash;9 Models</div>
+        <div class="bk-peek-lbl">${esc(CFG.lookInsideHeading || 'Look Inside — Full-Colour Notes, Giant Maps & Grade 8–9 Models')}</div>
         <div class="bk-peeks">
           <div class="bk-peek"><img src="${lookInsideUris.v1}" alt="${esc(LOOK_INSIDE_LABELS[0])}"><span>${esc(LOOK_INSIDE_LABELS[0])}</span></div>
           <div class="bk-peek"><img src="${lookInsideUris.map}" alt="${esc(LOOK_INSIDE_LABELS[1])}"><span>${esc(LOOK_INSIDE_LABELS[1])}</span></div>

@@ -47,7 +47,7 @@ const THREAT_WAVE_1558_88_SVG = `<svg viewBox="0 0 720 206" xmlns="http://www.w3
     <circle cx="268" cy="96" r="3.8" fill="#1B4D3E"/><text x="262" y="85" text-anchor="end">1568 · Mary</text>
     <circle cx="300" cy="56" r="4.1" fill="#92400E"/><text x="300" y="45" text-anchor="middle">1569–70 · Earls &amp; Bull</text>
     <circle cx="342" cy="68" r="3.6" fill="#92400E"/><text x="342" y="92" text-anchor="middle">71 Ridolfi</text>
-    <circle cx="488" cy="78" r="3.6" fill="#92400E"/><text x="492" y="96" text-anchor="middle">83 Throckmorton</text>
+    <circle cx="488" cy="78" r="3.6" fill="#92400E"/><text x="504" y="102" text-anchor="middle">83 Throckmorton</text>
     <circle cx="544" cy="50" r="3.9" fill="#1E3A5F"/><text x="536" y="38" text-anchor="middle">85 Nonsuch</text>
     <circle cx="586" cy="38" r="3.9" fill="#1E3A5F"/><text x="580" y="24" text-anchor="middle">86–87 Mary</text>
     <circle cx="628" cy="48" r="3.6" fill="#1E3A5F"/><text x="628" y="66" text-anchor="middle">87 Cadiz</text>
@@ -192,7 +192,7 @@ async function renderEeeCustomPage(slot, pgNo, h) {
             <thead><tr><th style="width:22%;">Part of Settlement</th><th style="width:39%;background:var(--kt1);">Protestant Gains</th><th style="width:39%;background:#475569;">Catholic / Traditional Comforts</th></tr></thead>
             <tbody>
               <tr><td><b>Act of Supremacy</b><br><small>May 1559</small></td><td>Broke legal ties with Rome; required the <b>Oath of Supremacy</b> from clergy &amp; Crown officers; set up Ecclesiastical High Commission.</td><td>Used <b>&ldquo;Supreme Governor&rdquo;</b> rather than &ldquo;Supreme Head&rdquo; &mdash; calming both moderate Catholics and critics of female church rule.</td></tr>
-              <tr><td><b>Act of Uniformity</b><br><small>May 1559</small></td><td>Single English <b>Book of Common Prayer</b> across every parish; fined non-attenders <b>1 shilling (12p)</b> weekly for poor relief.</td><td>Blended communion words let worshippers treat bread and wine as Christ&rsquo;s real presence or a symbol; <b>Ornaments Rubric</b> kept robes &amp; plate.</td></tr>
+              <tr><td><b>Act of Uniformity</b><br><small>May 1559</small></td><td>Single English <b>Book of Common Prayer</b> across every parish; fined non-attenders <b>1 shilling (12d)</b> weekly for poor relief.</td><td>Blended communion words let worshippers treat bread and wine as Christ&rsquo;s real presence or a symbol; <b>Ornaments Rubric</b> kept robes &amp; plate.</td></tr>
               <tr><td><b>57 Royal Injunctions</b><br><small>Summer 1559</small></td><td>English Bible in every church; four pro-Elizabeth sermons yearly; pilgrimages, shrines &amp; fake miracles banned; clergy could wed.</td><td>Kept traditional hymns, white linen surplices, plain altars &amp; familiar village church calendars so Sunday life felt steady.</td></tr>
             </tbody>
           </table>
@@ -203,7 +203,7 @@ async function renderEeeCustomPage(slot, pgNo, h) {
               <ul>
                 <li><b>Exact bishop fact:</b> All surviving Marian bishops <b>except Anthony Kitchin of Llandaff</b> refused the Oath of Supremacy and were deprived of office.</li>
                 <li><b>Peaceful swap:</b> Elizabeth appointed returning Protestant scholars (e.g. <b>Matthew Parker</b>) instead of burning dissenters.</li>
-                <li><b>125 royal visitations:</b> Commissioners toured England &amp; Wales enforcing the Oath; only ~<b>400</b> of 8,000+ parish priests quit or lost posts.</li>
+                <li><b>125 royal commissioners:</b> Commissioners toured England &amp; Wales enforcing the Oath; only ~<b>400</b> of 8,000+ parish priests quit or lost posts.</li>
               </ul>
             </div>
             <div class="cw-c-blk" style="--c:var(--navy);--bg:#F8FAFC;">
@@ -220,7 +220,7 @@ async function renderEeeCustomPage(slot, pgNo, h) {
             <div class="cw-nc-k">&#9733; EXAM PRECISION: &ldquo;VIA MEDIA&rdquo; (MIDDLE WAY)</div>
             <div class="cw-nc-b">Describe 1559 as <b>legally Protestant, visibly cautious</b>: the Pope lost all English authority in May 1559, yet carefully blended Prayer Book wording and gentle 1s fines kept moderate parishes inside one national Church.</div>
           </div>
-          ${eeeCfFoot(pgNo, 'Visual Focus 1 &middot; &larr; Notes: KT 1.2 (p. 9)', k.main, TOTAL_PAGES)}
+          ${eeeCfFoot(pgNo, 'Visual Focus 1 &middot; Notes: KT 1.2 (p. 9)', k.main, TOTAL_PAGES)}
         </div>
       </div>
     </section>`;
@@ -314,7 +314,7 @@ async function renderEeeCustomPage(slot, pgNo, h) {
           </div>
 
           <div class="cw-day-ladder cw-ladder-p20">
-            <div class="cw-day" style="--c:#1E3A5F;"><b>Aug 1585</b><span><b>Treaty of Nonsuch:</b> After Antwerp fell to Parma, Elizabeth promised 7,400 soldiers &amp; money directly to Dutch rebels. Philip seized English merchant ships &mdash; treating Nonsuch as a declaration of war.</span></div>
+            <div class="cw-day" style="--c:#1E3A5F;"><b>Aug 1585</b><span><b>Treaty of Nonsuch:</b> After Antwerp fell to Parma and Philip seized English merchant ships (May 1585), Elizabeth promised 7,400 soldiers &amp; money directly to Dutch rebels &mdash; which Philip treated as open war.</span></div>
             <div class="cw-day" style="--c:#92400E;"><b>Jan 1586</b><span><b>Robert Dudley&rsquo;s gamble:</b> Without Elizabeth&rsquo;s permission, Dudley accepted the title <b>Governor-General of the Netherlands</b>. Elizabeth raged (she wanted peace talks), while Philip saw a rival crown grab.</span></div>
             <div class="cw-day" style="--c:#92400E;"><b>1586–87</b><span><b>Poorly funded stalemate:</b> Elizabeth starved troops of pay and powder; Anglo-Dutch rows grew; yet garrisons held the deep-water port of <b>Ostend</b>, denying Parma a key invasion harbour before Dudley resigned (1587).</span></div>
             <div class="cw-day" style="--c:#1B4D3E;"><b>Apr 1587</b><span><b>Cadiz Raid (&ldquo;Singeing the King&rsquo;s Beard&rdquo;):</b> Drake destroyed ~30 ships, ropes &amp; seasoned oak <b>barrel wood</b> inside Spain&rsquo;s home port, then seized rich treasure carracks off Portugal.</span></div>
@@ -365,7 +365,7 @@ async function renderEeeCustomPage(slot, pgNo, h) {
         <div class="c-inner cw-cf-inner" style="gap:11px;">
           <div class="cw-duo-photos cw-duo-aligned cw-duo-compact">
             <figure class="cw-c-fig"><div class="cw-fig-slot"><img src="${u1}" alt="Burning English fireships approaching Spanish Armada off Calais"></div><figcaption><b>Midnight Fireships, Calais (7 Aug 1588):</b> Eight blazing vessels forced panicked Spanish crews to cut anchor cables and break crescent formation.</figcaption></figure>
-            <figure class="cw-c-fig"><div class="cw-fig-slot"><img src="${u2}" alt="Portrait of Sir Martin Frobisher by Cornelis Ketel 1577"></div><figcaption${qr2 ? ' class="has-qr"' : ''}><div><b>Sir Martin Frobisher (1577):</b> Squadron commander beside Howard, Drake &amp; Hawkins &mdash; knighted after Gravelines.</div>${qr2}</figcaption></figure>
+            <figure class="cw-c-fig"><div class="cw-fig-slot"><img src="${u2}" alt="Portrait of Sir Martin Frobisher by Cornelis Ketel 1577"></div><figcaption${qr2 ? ' class="has-qr"' : ''}><div><b>Sir Martin Frobisher (1577):</b> Squadron commander beside Howard, Drake &amp; Hawkins &mdash; knighted during the Armada campaign.</div>${qr2}</figcaption></figure>
           </div>
 
           <table class="cw-cmp-tbl cw-tbl-tight">
@@ -416,7 +416,7 @@ async function renderEeeCustomPage(slot, pgNo, h) {
         ${eeeEdge(k.main)}
         <div class="c-inner cw-cf-inner" style="gap:11px;">
           <div class="cw-duo-photos cw-duo-aligned cw-duo-compact">
-            <figure class="cw-c-fig"><div class="cw-fig-slot"><img src="${u1}" alt="Johannes de Witt drawing of the Swan Theatre"></div><figcaption${qr1 ? ' class="has-qr"' : ''}><div><b>Swan Theatre Sketch (1596 copy):</b> Shows the open pit (1p groundlings) &amp; roofed galleries mirroring Tudor rank inside early London stages.</div>${qr1}</figcaption></figure>
+            <figure class="cw-c-fig"><div class="cw-fig-slot"><img src="${u1}" alt="Johannes de Witt drawing of the Swan Theatre"></div><figcaption${qr1 ? ' class="has-qr"' : ''}><div><b>Swan Theatre Sketch (1596, visual model only &mdash; do not name in exam):</b> Shows the open pit (1p groundlings) &amp; roofed galleries mirroring Tudor rank inside early London stages.</div>${qr1}</figcaption></figure>
             <figure class="cw-c-fig"><div class="cw-fig-slot"><img src="${u2}" alt="Early Southwark Bankside panorama"></div><figcaption><b>Southwark Bankside:</b> Built outside City of London council control &mdash; beside taverns and bear-baiting arenas.</figcaption></figure>
           </div>
 
@@ -500,7 +500,7 @@ async function renderEeeCustomPage(slot, pgNo, h) {
             <div class="cw-c-blk" style="--c:var(--kt1);--bg:#EEF6F3;">
               <h3>Strict 1558–88 Exam Rule</h3>
               <ul>
-                <li><b>STOP at 1576 / 1588:</b> Cite <b>1563, 1572 &amp; 1576</b> only &mdash; NEVER mention later Stuart/post-1588 poor-law codification.</li>
+                <li><b>STOP at 1576 / 1588:</b> Cite <b>1563, 1572 &amp; 1576</b> only &mdash; NEVER mention later Elizabethan (post-1588) poor-law codification.</li>
                 <li><b>Local limit:</b> No single national system yet; town schemes (e.g. Norwich/Ipswich) led before Parliament copied them.</li>
               </ul>
             </div>
@@ -516,7 +516,7 @@ async function renderEeeCustomPage(slot, pgNo, h) {
     const lessonQrHtml = await makeLessonQrHtml('lesson_3_4', { idSuffix: 'eee-cf7-l12' });
     const imgSec = 'images/john_white_village_secotan.jpg';
     const imgMeal = 'images/john_white_sitting_at_meat.jpg';
-    const { uri: u1 } = await loadImageUri(imgSec, { maxWidth: 850, maxHeight: 580, pageNo: pgNo, role: 'Focus 7: John White Village of Secotan', cropBox: [0.10, 0.0, 0.90, 1.0] });
+    const { uri: u1 } = await loadImageUri(imgSec, { maxWidth: 900, maxHeight: 720, pageNo: pgNo, role: 'Focus 7: John White Village of Secotan', cropBox: [0.060, 0.028, 0.862, 0.930] });
     const { uri: u2 } = await loadImageUri(imgMeal, { maxWidth: 850, maxHeight: 580, pageNo: pgNo, role: 'Focus 7: Algonquian Meal by John White' });
     const qr2 = await makeSourceQrHtml(imgMeal, { topicId: 'lesson_3_4', idSuffix: 'eee-cf7-meal', label: 'AUDIO', compact: true });
     return `
@@ -525,8 +525,8 @@ async function renderEeeCustomPage(slot, pgNo, h) {
       <div class="c-body-wrap">
         ${eeeEdge(k.main)}
         <div class="c-inner cw-cf-inner" style="gap:11px;">
-          <div class="cw-duo-photos cw-duo-aligned cw-duo-compact">
-            <figure class="cw-c-fig"><div class="cw-fig-slot"><img src="${u1}" alt="John White watercolour of the Algonquian village of Secotan"></div><figcaption><b>Village of Secotan (John White, 1585):</b> Shows planned maize fields, pumpkins, tobacco &amp; timber lodges &mdash; thriving farms the colonists failed to copy.</figcaption></figure>
+          <div class="cw-duo-photos cw-duo-aligned cw-duo-compact" style="grid-template-columns: 1.06fr 0.94fr;">
+            <figure class="cw-c-fig eee-secotan-side"><div class="cw-fig-slot"><img src="${u1}" alt="John White watercolour of the Algonquian village of Secotan"></div><figcaption><b>Village of Secotan (John White, 1585):</b> Shows planned maize fields, pumpkins, tobacco &amp; timber lodges &mdash; thriving farms the colonists failed to copy.</figcaption></figure>
             <figure class="cw-c-fig"><div class="cw-fig-slot"><img src="${u2}" alt="John White watercolour of an Algonquian man and woman sharing maize"></div><figcaption${qr2 ? ' class="has-qr"' : ''}><div><b>Secotan Meal (1585):</b> Algonquian maize &amp; fish kept hungry Englishmen alive until violence broke trade in 1586.</div>${qr2}</figcaption></figure>
           </div>
 
@@ -534,7 +534,7 @@ async function renderEeeCustomPage(slot, pgNo, h) {
             <div><b>1584</b><span>Raleigh patent; Manteo &amp; Wanchese</span></div>
             <div><b>108 Men</b><span>1585 colony (few farmers)</span></div>
             <div><b>1 Jun 1586</b><span>Chief Wingina killed by Lane</span></div>
-            <div><b>115 Settlers</b><span>1587 families; CROATOAN 1590</span></div>
+            <div><b>115 Settlers</b><span>1587 colonists (incl. families)</span></div>
           </div>
 
           <table class="cw-cmp-tbl cw-tbl-tight">
@@ -543,7 +543,7 @@ async function renderEeeCustomPage(slot, pgNo, h) {
               <tr><td><b>Supply &amp; Timing</b></td><td>Sailed late (April 1585), missing spring sowing; flagship <b><i>The Tiger</i></b> hit a sandbar, soaking seed corn &amp; salt.</td><td>Expected reciprocal gifts &amp; steady trade, yet armed newcomers demanded food during <b>spring 1586 drought</b>.</td></tr>
               <tr><td><b>Wrong Recruits</b></td><td><b>108 men</b> (mostly soldiers chasing gold &amp; Spanish raids) &mdash; too few farmers, builders or families; Grenville &amp; Lane feuded.</td><td>Secotan villages produced abundant maize, beans &amp; fish; skilled English women &amp; farmers were absent in 1585.</td></tr>
               <tr><td><b>Violence &amp; Disease</b></td><td>Grenville burned <b>Aquascogoc village</b> (Jul 1585) over one silver cup; Lane ambushed &amp; killed <b>Chief Wingina</b> (1 Jun 1586).</td><td>Old-World germs devastated local families; distrust hardened until Wingina halted corn sales to protect his people.</td></tr>
-              <tr><td><b>1587–90 Coda</b></td><td>Raleigh sent <b>115 families</b> under <b>John White</b> (Virginia Dare born 18 Aug 1587); Elizabeth kept ships home for the <b>1588 Armada</b>.</td><td>Returning August 1590, White found empty huts and <b>&ldquo;CROATOAN&rdquo;</b> carved on a post &mdash; pointing to Manteo&rsquo;s island kin.</td></tr>
+              <tr><td><b>1587–90 Coda</b></td><td>Raleigh sent <b>115 settlers (incl. families)</b> under <b>John White</b> (Virginia Dare born 18 Aug 1587); Elizabeth kept ships home for the <b>1588 Armada</b>.</td><td>Returning August 1590, White found empty huts and <b>&ldquo;CROATOAN&rdquo;</b> carved on a post &mdash; pointing to Manteo&rsquo;s island kin.</td></tr>
             </tbody>
           </table>
 
@@ -555,7 +555,7 @@ async function renderEeeCustomPage(slot, pgNo, h) {
           ${renderEeeStudio(esc, [
             ['1 · Sketch', '5-Spoke Failure Wheel', 'Draw <i>Roanoke 1585–86</i> in the centre. Branch 5 spokes: <b>Timing · <i>The Tiger</i> · Recruits · Drought/Germs · Violence</b>.', '<b>Link:</b> Which hurt most?'],
             ['2 · Speak Aloud', 'Wingina’s Perspective', 'Explain aloud in 25 seconds why <b>Chief Wingina (Pemisapan)</b> stopped supplying maize after Aquascogoc was burned.', '<b>Include:</b> 1 Jun 1586'],
-            ['3 · Contrast', '1585 vs 1587 Colony', 'List <b>2 lessons Raleigh fixed</b> in 1587 (families + artist White) and <b>1 war problem</b> he could not stop (1588 Armada).', '<b>Result:</b> CROATOAN (1590)'],
+            ['3 · Contrast', '1585 vs 1587 Colony', 'List <b>2 lessons Raleigh fixed</b> in 1587 (families + Governor White) and <b>1 war problem</b> he could not stop (1588 Armada).', '<b>Result:</b> CROATOAN (1590)'],
           ], k.main)}
           ${eeeCfFoot(pgNo, 'Visual Focus 4 &middot; &larr; Notes: KT 3.4 (p. 30) &amp; Map 7 (p. 31)', k.main, TOTAL_PAGES)}
         </div>
@@ -591,7 +591,7 @@ async function renderEeeCustomPage(slot, pgNo, h) {
             <thead><tr><th style="width:19%;">Key Topic</th><th style="width:30%;">Must-Quote Exact Figures</th><th style="width:27%;">Core Exam Turning Point</th><th>Link to Next Topic</th></tr></thead>
             <tbody>
               <tr><td><b>KT 1 · 1558–69</b><br><small>Queen &amp; Faith</small></td><td><b>£300k</b> debt vs <b>£286k</b> income · <b>14%</b> Antwerp loans · <b>1s</b> weekly fine · <b>~8,000</b> priests stayed · <b>37</b> Puritans cut · <b>£85k</b> Genoese loan</td><td>May 1559 Religious Settlement + Mary Stuart arriving in Cumbria (May 1568)</td><td>Created northern Catholic grievance &amp; rivalry over Mary&rsquo;s Tudor claim.</td></tr>
-              <tr><td><b>KT 2 · 1569–88</b><br><small>Plots &amp; Armada</small></td><td><b>4,600</b> Durham rebels (<b>450</b> hanged) · <b>£20/m</b> 1581 fines · <b>£400k</b> Drake silver · <b>7,400</b> Nonsuch troops · <b>~30</b> Cadiz ships · <b>130 vs ~67</b> Armada</td><td>Babington Plot (1586) &rarr; execution (Feb 1587) &amp; Gravelines / fireships (Aug 1588)</td><td>War with Spain starved 1587 Roanoke of relief &amp; drove global pride.</td></tr>
+              <tr><td><b>KT 2 · 1569–88</b><br><small>Plots &amp; Armada</small></td><td><b>4,600</b> Durham rebels (<b>450</b> hanged) · <b>£20/m</b> 1581 fines · <b>£400k</b> Drake silver · <b>7,400</b> Nonsuch troops · <b>~30</b> Cadiz ships · <b>130 Armada &rarr; ~67 returned</b></td><td>Babington Plot (1586) &rarr; execution (Feb 1587) &amp; Gravelines / fireships (Aug 1588)</td><td>War with Spain starved 1587 Roanoke of relief &amp; drove global pride.</td></tr>
               <tr><td><b>KT 3 · 1558–88</b><br><small>Society &amp; Voyages</small></td><td><b>70+</b> grammar schools · <b>30% M / 10% W</b> literate · pop. <b>3m &rarr; 4m</b> · <b>80%+</b> wool exports · <b>4,700%</b> Drake return · <b>108</b> / <b>115</b> Roanoke settlers</td><td>1572/1576 Poor Laws + Drake (1577–80) + <i>The Theatre</i> (1576)</td><td>Global sea power &amp; trade ideas endured even after Roanoke vanished.</td></tr>
             </tbody>
           </table>
@@ -715,11 +715,11 @@ async function renderEeeExamPages(h) {
       ${edgeStripHtml(P.navy)}
       <div class="c-inner wng-ex-inner" style="gap:11px;">
         <div class="cw-time-bar">
-          <div style="width:6%;background:#475569;">Plan 3m</div>
+          <div style="width:8%;background:#475569;">Plan 3m</div>
           <div style="width:13%;background:${P.kt[1].main};">Q1a+b &middot; 7m</div>
-          <div style="width:33%;background:${P.kt[2].main};">Q2 Explain Why &middot; 18m</div>
-          <div style="width:43%;background:${P.kt[3].main};">EITHER Q3 OR Q4 Essay &middot; 25m</div>
-          <div style="width:5%;background:${P.gold};">2m</div>
+          <div style="width:31%;background:${P.kt[2].main};">Q2 Explain Why &middot; 18m</div>
+          <div style="width:40%;background:${P.kt[3].main};">EITHER Q3 OR Q4 Essay &middot; 25m</div>
+          <div style="width:8%;background:${P.gold};">Check 2m</div>
         </div>
 
         <table class="cw-cmp-tbl">
@@ -753,6 +753,19 @@ async function renderEeeExamPages(h) {
               <li><b>Verdict:</b> <i>&ldquo;Ultimately, judging by [scale/speed/impact], I agree only partially because&hellip;&rdquo;</i></li>
             </ul>
           </div>
+        </div>
+
+        <div class="cw-contrast-box" style="border-top-color:${P.kt[3].main};background:#F8FAFC;">
+          <div class="cw-cb-hd" style="color:${P.kt[3].main};">PAPER 2B LEVEL 1–4 MARK-BAND QUICK REFERENCE (Q2 12m &amp; Q3/Q4 16m)</div>
+          <table class="cw-ex-tbl">
+            <thead><tr><th style="width:13%;">Band</th><th style="width:16%;">Q2 (12m)</th><th style="width:16%;">Q3 / Q4 (16m)</th><th style="width:27%;">AO1 &middot; Knowledge &amp; Detail</th><th>AO2 &middot; Analysis &amp; Judgement</th></tr></thead>
+            <tbody>
+              <tr><td><b>Level 4</b></td><td><b>10–12 marks</b></td><td><b>13–16 marks</b></td><td>Wide, exact Tudor facts across <b>3+ aspects</b> (beats 2-bullet cap).</td><td>Sustained causal links; clear criteria &amp; weighed verdict throughout.</td></tr>
+              <tr><td><b>Level 3</b></td><td><b>7–9 marks</b></td><td><b>9–12 marks</b></td><td>Good specific detail; may still rely mostly on 2 bullets if capped at 8/12.</td><td>Clear explanations linking back to the stem; judgement stated.</td></tr>
+              <tr><td><b>Level 2</b></td><td><b>4–6 marks</b></td><td><b>5–8 marks</b></td><td>Relevant facts, sometimes general or mixed dates.</td><td>Some explanation mixed with narrative storytelling; limited weighing.</td></tr>
+              <tr><td><b>Level 1</b></td><td><b>1–3 marks</b></td><td><b>1–4 marks</b></td><td>Simple or limited knowledge with brief points.</td><td>Describes events with little direct answer to the question stem.</td></tr>
+            </tbody>
+          </table>
         </div>
 
         <div class="cw-navy-callout">
@@ -813,6 +826,7 @@ async function renderEeeExamPages(h) {
           <div class="wng-stem-top"><span class="wng-qpill" style="background:${P.kt[3].main};">Q3</span><span class="wng-qmeta">EITHER &middot; 16 marks &middot; Model on p. ${pQ3}</span></div>
           <p class="wng-stem-txt">&lsquo;The actions of Robert Dudley in the Netherlands were the main cause of deteriorating relations with Spain in the years 1585–88.&rsquo; How far do you agree? Explain your answer.</p>
           <div class="wng-bul-box" style="margin:6px 0 9px;">
+            <span>You may use the following in your answer:</span>
             <ul>
               <li>Robert Dudley&rsquo;s appointment as Governor-General (1586)</li>
               <li>Drake&rsquo;s raid on Cadiz (1587)</li>
@@ -825,6 +839,7 @@ async function renderEeeExamPages(h) {
           <div class="wng-stem-top"><span class="wng-qpill" style="background:${P.kt[3].main};">Q4</span><span class="wng-qmeta">OR &middot; 16 marks &middot; Model on p. ${pQ4}</span></div>
           <p class="wng-stem-txt">&lsquo;The desire to expand English trade was the main factor prompting English exploration in the years 1558–88.&rsquo; How far do you agree? Explain your answer.</p>
           <div class="wng-bul-box" style="margin-top:6px;">
+            <span>You may use the following in your answer:</span>
             <ul>
               <li>new technology in ships and sailing</li>
               <li>expanding English trade</li>
@@ -834,12 +849,13 @@ async function renderEeeExamPages(h) {
         </div>
 
         <div class="wng-plan-strip">
-          <div class="cw-ps-hd">55-MINUTE EXERCISE-BOOK TIMING &amp; PRE-MARK CHECKLIST</div>
-          <div class="cw-ps-grid">
-            <div><b>1 &middot; Plan (3 min)</b><span>Pick Q3 OR Q4 immediately; jot 3 aspects + judgement.</span></div>
-            <div><b>2 &middot; Q1a+b (7 min)</b><span>1 sharp feature + 1 exact detail in each answer.</span></div>
-            <div><b>3 &middot; Q2 (18 min)</b><span>3 PEEL paragraphs; add a 3rd aspect past bullets.</span></div>
-            <div><b>4 &middot; Q3 OR Q4 (25 min)</b><span>Balanced thesis, 3 aspects &amp; weighed verdict.</span></div>
+          <div class="cw-ps-hd">55-MINUTE EXERCISE-BOOK TIMING &amp; PRE-MARK CHECKLIST (TOTAL: 55 MINS)</div>
+          <div class="cw-ps-grid" style="grid-template-columns:repeat(5, 1fr);">
+            <div><b>1 &middot; Plan (3m)</b><span>Pick Q3 OR Q4; jot 3 aspects + judgement.</span></div>
+            <div><b>2 &middot; Q1a+b (7m)</b><span>1 feature + 1 exact detail in each box.</span></div>
+            <div><b>3 &middot; Q2 (18m)</b><span>3 PEEL paras; add 3rd aspect past bullets.</span></div>
+            <div><b>4 &middot; Q3/Q4 (25m)</b><span>Thesis, 3 aspects &amp; weighed verdict.</span></div>
+            <div><b>5 &middot; Check (2m)</b><span>Confirm 1558–88 dates &amp; Supreme Governor.</span></div>
           </div>
         </div>
         ${c73.ftr}
@@ -913,7 +929,7 @@ async function renderEeeExamPages(h) {
             <h3>Alternative Full-Mark Q1(a) Features</h3>
             <ul>
               <li><b>Book of Common Prayer (1559):</b> Set one English service whose blended communion wording welcomed both moderate Catholics &amp; Protestants.</li>
-              <li><b>1s weekly recusant fine:</b> Skipping Sunday church cost 12p per week, paid directly into parish poor relief without sparking revolt.</li>
+              <li><b>1s weekly recusant fine:</b> Skipping Sunday church cost 12d per week, paid directly into parish poor relief without sparking revolt.</li>
               <li><b>57 Royal Injunctions (Summer 1559):</b> Required an English Bible in every church and four loyal sermons yearly, while keeping traditional hymns &amp; robes.</li>
             </ul>
           </div>
@@ -1027,7 +1043,7 @@ async function renderEeeExamPages(h) {
 
             <p><mark class="hl-b">Drake&rsquo;s raid on Cadiz in April 1587 also drove hostility dramatically higher.</mark> <mark class="hl-y">Sailing straight into Spain&rsquo;s heavily fortified home harbour, Drake burned roughly thirty warships, destroyed huge stocks of seasoned oak barrel wood, and seized rich merchant vessels returning from the Americas. Singeing the King of Spain&rsquo;s beard delayed the Armada by twelve months and humiliated Philip personally before Catholic Europe.</mark> <mark class="hl-g">Yet Cadiz was an aggressive counter-strike designed to disrupt an invasion fleet Philip had already begun assembling in 1586, rather than the original spark of breakdown.</mark></p>
 
-            <p><mark class="hl-p">Ultimately, the decisive cause was Elizabeth&rsquo;s direct intervention through the Treaty of Nonsuch in August 1585, reinforced by the execution of Mary, Queen of Scots in February 1587.</mark> <mark class="hl-y">By promising open military aid to Dutch Protestant rebels after Antwerp fell to Parma, Nonsuch ended years of indirect loans and prompted Philip immediately to seize English merchant ships in Spanish ports. Once Mary left her English claim to Philip in 1587, diplomacy ended completely.</mark> <mark class="hl-g">Overall, Dudley poured fuel onto an existing fire, but Nonsuch in 1585 remained the primary turning point towards full war in 1588.</mark></p>
+            <p><mark class="hl-p">Ultimately, the decisive cause was Elizabeth&rsquo;s direct intervention through the Treaty of Nonsuch in August 1585, reinforced by the execution of Mary, Queen of Scots in February 1587.</mark> <mark class="hl-y">By promising open military aid to Dutch Protestant rebels after Antwerp fell to Parma, Nonsuch ended years of indirect loans and confirmed open war following Philip&rsquo;s May 1585 seizure of English merchant ships in Spanish ports, prompting full Armada preparations. Once Mary left her English claim to Philip in 1587, diplomacy ended completely.</mark> <mark class="hl-g">Overall, Dudley poured fuel onto an existing fire, but Nonsuch in 1585 remained the primary turning point towards full war in 1588.</mark></p>
           </div>
 
           <aside class="wm-rail">
@@ -1041,7 +1057,7 @@ async function renderEeeExamPages(h) {
             </div>
             <div class="wm-call" style="--cc:#6B21A8;--cw:#FAF5FF;">
               <b>3rd Aspect Unlocked</b>
-              <p>Nonsuch (Aug 1585), seized ships &amp; Mary&rsquo;s 1587 claim push analysis comfortably into Level 4.</p>
+              <p>Nonsuch (Aug 1585), May 1585 ship seizures &amp; Mary&rsquo;s 1587 claim push analysis comfortably into Level 4.</p>
             </div>
             <div class="wm-call" style="--cc:#166534;--cw:#F0FDF4;">
               <b>Decisive Verdict</b>
@@ -1050,8 +1066,16 @@ async function renderEeeExamPages(h) {
           </aside>
         </div>
 
+        <div class="cw-chain-strip" style="--c:${P.kt[3].main};--w:${P.kt[3].wash};">
+          <div><b>PARA 1 · THESIS</b><span>Nonsuch (Aug 1585) crossed Philip&rsquo;s red line first</span></div>
+          <div class="cw-cs-arr">&rarr;</div>
+          <div><b>PARAS 2–3 · ESCALATION</b><span>Dudley (1586) &amp; Cadiz (Apr 1587) deepened existing war</span></div>
+          <div class="cw-cs-arr">&rarr;</div>
+          <div><b>PARA 4 · VERDICT</b><span>May 1585 seizures, Nonsuch &amp; Mary (1587) ended diplomacy</span></div>
+        </div>
+
         <div class="wng-ex-note wng-ex-note-lt" style="background:${P.kt[3].wash};border-left-color:${P.kt[3].main};color:#14233C;">
-          <b style="color:${P.kt[3].main};">Word-Count &amp; Style Check:</b> ~350 words, zero parentheses, zero AI-sheen words. Note how every paragraph tests <i>&ldquo;main cause of deteriorating relations&rdquo;</i> directly.
+          <b style="color:${P.kt[3].main};">Word-Count &amp; Style Check:</b> ~360 words, zero parentheses, formal, concise exam tone. Note how every paragraph tests <i>&ldquo;main cause of deteriorating relations&rdquo;</i> directly.
         </div>
         ${c76.ftr}
       </div>
@@ -1108,8 +1132,16 @@ async function renderEeeExamPages(h) {
           </aside>
         </div>
 
+        <div class="cw-chain-strip" style="--c:${P.kt[3].main};--w:${P.kt[3].wash};">
+          <div><b>PARA 1–2 · TRADE MOTIVE</b><span>Antwerp embargoes forced investors into joint-stock voyages</span></div>
+          <div class="cw-cs-arr">&rarr;</div>
+          <div><b>PARA 3 · TECH ENABLER</b><span>Astrolabes, Mercator (1569) &amp; galleons made oceans crossable</span></div>
+          <div class="cw-cs-arr">&rarr;</div>
+          <div><b>PARA 4 · RIVALRY &amp; VERDICT</b><span>Drake (4,700%) &amp; Raleigh accelerated trade-led demand</span></div>
+        </div>
+
         <div class="wng-ex-note wng-ex-note-lt" style="background:${P.kt[3].wash};border-left-color:${P.kt[3].main};color:#14233C;">
-          <b style="color:${P.kt[3].main};">Word-Count &amp; Style Check:</b> ~325 words, zero parentheses, zero AI-sheen words. In your real exam, remember to write <b>Q3 OR Q4 only</b>!
+          <b style="color:${P.kt[3].main};">Word-Count &amp; Style Check:</b> ~325 words, clear exam-hall English, no brackets, and weighed judgement throughout. In your real exam, remember to write <b>Q3 OR Q4 only</b>!
         </div>
         ${c77.ftr}
       </div>
@@ -1146,7 +1178,8 @@ async function renderEeeExamPages(h) {
               </div>
               <div class="cw-cr-good">
                 <span class="cw-badge-good">GRADE 8–9 &middot; 2 / 2 MARKS (PRECISE)</span>
-                <p>&ldquo;<mark class="hl-b">One feature of the 1559 Religious Settlement was recusancy fines</mark> under <mark class="hl-y">the Act of Uniformity.</mark> People who skipped Sunday service paid <mark class="hl-y">one shilling (12p) weekly to help the parish poor</mark> &mdash; <mark class="hl-g">encouraging conformity without sparking revolt.</mark>&rdquo;</p>
+                <p><mark class="hl-b">&ldquo;One feature of the 1559 Religious Settlement was recusancy fines</mark> under <mark class="hl-y">the Act of Uniformity.</mark> People who skipped Sunday service paid <mark class="hl-y">one shilling (12d) weekly to help the parish poor</mark> &mdash; <mark class="hl-g">encouraging conformity without sparking revolt.&rdquo;</mark></p>
+                <small class="cw-good-why"><b>Why it scores 2 / 2:</b> Names the exact law, pre-decimal coin amount (12d) &amp; purpose inside two crisp sentences.</small>
               </div>
             </div>
           </div>
@@ -1161,7 +1194,8 @@ async function renderEeeExamPages(h) {
               </div>
               <div class="cw-cr-good">
                 <span class="cw-badge-good">GRADE 8–9 &middot; LEVEL 4 PARAGRAPH</span>
-                <p>&ldquo;When <mark class="hl-y">Thomas Phelippes cracked Mary&rsquo;s 17 July 1586 reply</mark> approving Elizabeth&rsquo;s murder, <mark class="hl-g">Walsingham gained direct legal proof under the</mark> <mark class="hl-y">1585 Act for the Queen&rsquo;s Safety.</mark> <mark class="hl-b">This left thirty-six judges able to convict Mary, making execution in 1587 unavoidable.</mark>&rdquo;</p>
+                <p>&ldquo;When <mark class="hl-y">Thomas Phelippes cracked Mary&rsquo;s 17 July 1586 reply</mark> approving Elizabeth&rsquo;s murder, <mark class="hl-g">Walsingham gained direct legal proof under the</mark> <mark class="hl-y">1585 Act for the Queen&rsquo;s Safety.</mark> <mark class="hl-b">This left thirty-six judges able to convict Mary, making execution in 1587 unavoidable.&rdquo;</mark></p>
+                <small class="cw-good-why"><b>Why it scores Level 4:</b> Links exact date &amp; statute straight back to the stem (<i>&ldquo;execution in 1587&rdquo;</i>) with zero narrative drift.</small>
               </div>
             </div>
           </div>
@@ -1177,6 +1211,7 @@ async function renderEeeExamPages(h) {
               <div class="cw-cr-good">
                 <span class="cw-badge-good">GRADE 8–9 &middot; WEIGHED VERDICT</span>
                 <p>&ldquo;While <mark class="hl-y">Hawkins&rsquo;s race-built galleons and Mercator&rsquo;s 1569 map</mark> <mark class="hl-g">enabled ocean crossings,</mark> <mark class="hl-b">expanding trade ranks highest because</mark> <mark class="hl-y">Alba&rsquo;s 1568 Antwerp embargo</mark> <mark class="hl-g">created the urgent economic demand that funded ships and sailors alike.</mark>&rdquo;</p>
+                <small class="cw-good-why"><b>Why it scores Level 4:</b> Uses a clear criterion (<i>motive vs enabler</i>) to weigh both factors instead of fence-sitting.</small>
               </div>
             </div>
           </div>
@@ -1228,23 +1263,24 @@ async function renderEeeExamPages(h) {
     </header>
     <div class="c-body-wrap">
       ${edgeStripHtml(P.kt[1].main)}
-      <div class="c-inner wng-ex-inner" style="gap:12px;">
-        ${bonusGroups.map(([grpTitle, col, rows]) => `
-          <div class="wng-stem-box" style="--c:${col};padding:12px 15px;">
-            <div class="wng-q2-rule" style="background:${col};color:#FFFFFF;margin-bottom:9px;">${esc(grpTitle)}</div>
+      <div class="c-inner wng-ex-inner" style="gap:15px;">
+        ${bonusGroups.map(([grpTitle, col, rows], gi) => `
+          <div class="wng-stem-box" style="--c:${col};padding:14px 16px;">
+            <div class="wng-q2-rule" style="background:${col};color:#FFFFFF;margin-bottom:11px;">${esc(grpTitle)}</div>
             ${rows.map(([tag, stem, meta], idx) => `
-              ${idx > 0 ? '<div class="wm-divider" style="margin:9px 0;"></div>' : ''}
+              ${idx > 0 ? '<div class="wm-divider" style="margin:11px 0;"></div>' : ''}
               <div class="wng-stem-top"><span class="wng-qpill" style="background:${col};">${esc(tag)}</span><span class="wng-qmeta">${esc(meta)}</span></div>
-              <p class="wng-stem-txt" style="font-size:11.8px;line-height:1.42;margin-top:4px;">${esc(stem)}</p>
+              <p class="wng-stem-txt" style="font-size:12.4px;line-height:1.46;margin-top:5px;">${esc(stem)}</p>
             `).join('')}
+            <div style="margin-top:10px;padding-top:7px;border-top:0.8px dashed #CBD5E1;font-size:8.9px;line-height:1.36;color:#475569;"><b style="color:${col};">Plan Tip:</b> ${gi === 0 ? 'Write 2 crisp sentences per box (~40–50 words) naming one distinct feature plus one exact Tudor law, venue, date or pastime.' : gi === 1 ? 'Beat the 2-bullet cap with a 3rd aspect: e.g. <i>1584/85 Bond &amp; Queen’s Safety Act</i> (Q2 #1) or <i>navigation charts &amp; Anglo-Spanish tension</i> (Q2 #2).' : 'Circle one clear line of argument before writing, then add a 3rd aspect: e.g. <i>1570 Papal Bull / Mary Stuart</i> (KT 1.3) or <i>late sailing, The Tiger &amp; Wingina</i> (KT 3.4).'}</div>
           </div>`).join('')}
 
-        <div class="cw-navy-callout">
+        <div class="cw-navy-callout" style="padding:12px 15px;">
           <div class="cw-nc-k">&#9733; HOW TO SELF-MARK ANY BONUS STEM IN 3 MINUTES</div>
           <div class="cw-nc-b">Scan the QR on <b>p.&nbsp;85</b> for free online self-check feedback at <b>historystep.co.uk</b>, or tick three essentials in green pen: <b>(1)</b> exact Tudor dates/figures, <b>(2)</b> a 3rd aspect past the two bullets, and <b>(3)</b> a decisive weighed judgement tied to the stem words.</div>
         </div>
 
-        <div class="wng-ex-note" style="padding:10px 14px;font-size:9.5px;">
+        <div class="wng-ex-note" style="padding:11px 14px;font-size:9.6px;">
           <b>Next Section &rarr; 4-Page Fillable Visual Knowledge Organiser Timeline (pp.&nbsp;${L.orgStart}–${L.orgEnd}):</b> Rebuild all 12 Elizabethan topics from memory using the tick-off Word Banks and finish with the <b>55-Minute Paper 2B Exam Clock</b> on <b>p.&nbsp;${L.orgEnd}</b>.
         </div>
         ${c79.ftr}
@@ -1368,8 +1404,9 @@ export const EEE_COLOUR_CONFIG = {
     'gcse history revision guide 2027 2028 exams',
   ],
 
-  // Read-only in-memory SVG cleanup (source SVGs stay untouched!)
-  svgTransform: (svg) => {
+  // Read-only in-memory SVG cleanup & cartographic polish (source SVGs stay untouched!)
+  svgTransform: (svg, srcPath = '') => {
+    const p = String(srcPath || '').toLowerCase();
     let out = svg
       .replace(/EDEXCEL GCSE HISTORY\s*(?:•|·)\s*PAPER 2 \(OPTION B4\):\s*EARLY ELIZABETHAN ENGLAND/gi, 'HISTORYSTEP · EARLY ELIZABETHAN ENGLAND')
       .replace(/EDEXCEL GCSE HISTORY\s*(?:•|·)\s*PAPER 2 \(OPTION B4\):/gi, 'HISTORYSTEP · EARLY ELIZABETHAN ENGLAND:')
@@ -1387,6 +1424,109 @@ export const EEE_COLOUR_CONFIG = {
         .slice(0, legIdx) +
         '<rect x="0.75" y="0.75" width="1078.5" height="664.5" fill="none" stroke="#0f172a" stroke-width="1.5" />\n</svg>';
     }
+
+    // M1 (p. 8): England -> Tudor green (#d1fae5 / #1b4d3e), Scotland -> pink Auld Alliance (#fecdd3 / #be123c), bigger crisp sublabels + nudges
+    if (p.includes('l1_england_foreign_threats') || out.includes('Foreign Threats in 1558–60')) {
+      out = out
+        .replace(/fill="#dbeafe" stroke="#dbeafe"/g, 'fill="#d1fae5" stroke="#d1fae5"')
+        .replace(/fill="#dbeafe" stroke="#1d4ed8"/g, 'fill="#d1fae5" stroke="#1b4d3e"')
+        .replace(/fill="#fde68a" stroke="#b45309"/g, 'fill="#fecdd3" stroke="#be123c"')
+        .replace(/\.lbl-eng \{[^}]*\}/, ".lbl-eng { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 11.2px; font-weight: 900; fill: #064e3b; letter-spacing: 1.1px; paint-order: stroke fill; stroke: rgba(255,255,255,0.96); stroke-width: 3.6px; stroke-linejoin: round; }")
+        .replace(/\.lbl-sct \{[^}]*\}/, ".lbl-sct { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 10.6px; font-weight: 900; fill: #881337; letter-spacing: 1.0px; paint-order: stroke fill; stroke: rgba(255,255,255,0.96); stroke-width: 3.6px; stroke-linejoin: round; }")
+        .replace(/\.ev-sub \{[^}]*\}/, ".ev-sub { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 8.9px; font-weight: 700; fill: #1e293b; paint-order: stroke fill; stroke: rgba(255,255,255,0.96); stroke-width: 3.2px; stroke-linejoin: round; }")
+        .replace(/\.lbl-sub \{[^}]*\}/, ".lbl-sub { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 8.8px; font-weight: 700; fill: #1e293b; letter-spacing: 0.1px; paint-order: stroke fill; stroke: rgba(255,255,255,0.96); stroke-width: 3.1px; stroke-linejoin: round; }")
+        .replace(/x="490\.6" y="72"/, 'x="490.6" y="64"')
+        .replace(/x="432" y="114"/g, 'x="412" y="106"')
+        .replace(/x="403" y="261\.3"/g, 'x="368" y="261.3"')
+        .replace(/x="688" y="344"/g, 'x="708" y="352"')
+        .replace(/x="606\.6" y="466\.4"/g, 'x="602" y="476"');
+    }
+
+    // M2 (p. 12): Fix SCOTS'S, bump font legibility + white halos, nudge labels clear of coasts/borders
+    if (p.includes('l3_catholic_strongholds') || out.includes('NORTHERN CATHOLIC STRONGHOLDS')) {
+      out = out
+        .replace(/SCOTS(?:’|')S CAPTIVITY/g, 'SCOTS’ CAPTIVITY')
+        .replace(/\.zone-title-n \{[^}]*\}/, '.zone-title-n { font: 800 11.4px "Segoe UI", system-ui, sans-serif; fill: #9f1239; letter-spacing: 0.4px; paint-order: stroke fill; stroke: rgba(255,255,255,0.96); stroke-width: 3.2px; stroke-linejoin: round; }')
+        .replace(/\.zone-sub-n \{[^}]*\}/, '.zone-sub-n { font: 700 10.1px "Segoe UI", system-ui, sans-serif; fill: #881337; paint-order: stroke fill; stroke: rgba(255,255,255,0.96); stroke-width: 3.0px; stroke-linejoin: round; }')
+        .replace(/\.zone-title-s \{[^}]*\}/, '.zone-title-s { font: 800 11.4px "Segoe UI", system-ui, sans-serif; fill: #1d4ed8; letter-spacing: 0.4px; paint-order: stroke fill; stroke: rgba(255,255,255,0.96); stroke-width: 3.2px; stroke-linejoin: round; }')
+        .replace(/\.zone-sub-s \{[^}]*\}/, '.zone-sub-s { font: 700 10.1px "Segoe UI", system-ui, sans-serif; fill: #1e40af; paint-order: stroke fill; stroke: rgba(255,255,255,0.96); stroke-width: 3.0px; stroke-linejoin: round; }')
+        .replace(/\.site-bold \{[^}]*\}/, '.site-bold { font: 800 11.0px "Segoe UI", system-ui, sans-serif; fill: #0f172a; paint-order: stroke fill; stroke: rgba(255,255,255,0.97); stroke-width: 3.4px; stroke-linejoin: round; }')
+        .replace(/\.site-mary \{[^}]*\}/, '.site-mary { font: 800 11.0px "Segoe UI", system-ui, sans-serif; fill: #581c87; paint-order: stroke fill; stroke: rgba(255,255,255,0.97); stroke-width: 3.4px; stroke-linejoin: round; }')
+        .replace(/\.site-rebel \{[^}]*\}/, '.site-rebel { font: 800 11.0px "Segoe UI", system-ui, sans-serif; fill: #991b1b; paint-order: stroke fill; stroke: rgba(255,255,255,0.97); stroke-width: 3.4px; stroke-linejoin: round; }')
+        .replace(/\.site-sub \{[^}]*\}/, '.site-sub { font: 600 9.9px "Segoe UI", system-ui, sans-serif; fill: #334155; paint-order: stroke fill; stroke: rgba(255,255,255,0.97); stroke-width: 3.1px; stroke-linejoin: round; }')
+        .replace(/\.polity-lbl \{[^}]*\}/, '.polity-lbl { font: 800 11.8px "Segoe UI", system-ui, sans-serif; fill: #334155; letter-spacing: 1.0px; paint-order: stroke fill; stroke: rgba(255,255,255,0.96); stroke-width: 3.6px; stroke-linejoin: round; }')
+        .replace(/\.grat-lbl \{[^}]*\}/, '.grat-lbl { font: 700 9.6px "Segoe UI", system-ui, sans-serif; fill: #475569; paint-order: stroke fill; stroke: rgba(255,255,255,0.96); stroke-width: 3.2px; stroke-linejoin: round; }')
+        // Move PROTESTANT SOUTH-EAST below Dutch/Frisian coast into open blue sea + add crisp card backdrop
+        .replace(/x="748\.9" y="451\.7"/, 'x="752" y="492"')
+        .replace(/<tspan x="748\.9" dy="0">/g, '<tspan x="752" dy="0">')
+        .replace(/<tspan x="748\.9" dy="11\.5"/g, '<tspan x="752" dy="12.5"')
+        .replace(/x="335\.1" y="71"/, 'x="335.1" y="64"')
+        .replace(/x="426\.8" y="105\.4"/, 'x="412" y="96"')
+        .replace(/x="292\.2" y="339\.5"/, 'x="266" y="339.5"')
+        .replace(/x="440\.2" y="421\.1"/, 'x="456" y="421.1"')
+        .replace(/x="629\.5" y="484\.7"/, 'x="612" y="484.7"')
+        .replace(/<tspan x="629\.5"/g, '<tspan x="612"')
+        .replace(/x="586\.3" y="573\.5"/, 'x="592" y="582"')
+        .replace(/<tspan x="586\.3"/g, '<tspan x="592"')
+        .replace(/x="421\.2" y="609\.5"/, 'x="429" y="612"')
+        .replace(/<tspan x="421\.2"/g, '<tspan x="429"');
+    }
+
+    // M3 (p. 14): Bump sublabel/river sizes, nudge Solway Firth & longitude ticks clear of coast
+    if (p.includes('l4_mary_stuart_scotland_flight') || out.includes('Abdication, Escape')) {
+      out = out
+        .replace(/\.ev-sub \{[^}]*\}/, ".ev-sub { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 9.0px; font-weight: 700; fill: #1e293b; paint-order: stroke fill; stroke: rgba(255,255,255,0.97); stroke-width: 3.3px; stroke-linejoin: round; }")
+        .replace(/\.lbl-sub \{[^}]*\}/, ".lbl-sub { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 8.8px; font-weight: 700; fill: #1e293b; paint-order: stroke fill; stroke: rgba(255,255,255,0.97); stroke-width: 3.1px; stroke-linejoin: round; }")
+        .replace(/\.riv-lbl \{[^}]*\}/, ".riv-lbl { font-family: Georgia, 'Times New Roman', serif; font-size: 9.6px; font-style: italic; font-weight: 700; fill: #0369a1; paint-order: stroke fill; stroke: rgba(255,255,255,0.96); stroke-width: 3.0px; stroke-linejoin: round; }")
+        .replace(/x="453\.8" y="381\.9" text-anchor="middle" class="sea-lbl-xs" transform="rotate\(-15 453\.8 381\.9\)"/, 'x="416" y="401" text-anchor="middle" class="sea-lbl-xs"')
+        .replace(/y="72" text-anchor="middle">6°W/, 'y="65" text-anchor="middle">6°W')
+        .replace(/y="72" text-anchor="middle">4°W/, 'y="65" text-anchor="middle">4°W')
+        .replace(/y="72" text-anchor="middle">2°W/, 'y="65" text-anchor="middle">2°W');
+    }
+
+    // M4 (p. 16): Bump sublabel/contextual sizes, nudge R. Tyne & Brancepeth clear of routes
+    if (p.includes('l5_northern_earls_revolt') || out.includes('Revolt of the Northern Earls')) {
+      out = out
+        .replace(/\.ev-sub \{[^}]*\}/, ".ev-sub { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 9.2px; font-weight: 700; fill: #1e293b; paint-order: stroke fill; stroke: rgba(255,255,255,0.97); stroke-width: 3.4px; stroke-linejoin: round; }")
+        .replace(/\.lbl-sub \{[^}]*\}/, ".lbl-sub { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 8.9px; font-weight: 700; fill: #1e293b; paint-order: stroke fill; stroke: rgba(255,255,255,0.97); stroke-width: 3.1px; stroke-linejoin: round; }")
+        .replace(/\.riv-lbl \{[^}]*\}/, ".riv-lbl { font-family: Georgia, 'Times New Roman', serif; font-size: 9.5px; font-style: italic; font-weight: 700; fill: #0369a1; paint-order: stroke fill; stroke: rgba(255,255,255,0.96); stroke-width: 3.0px; stroke-linejoin: round; }")
+        .replace(/x="509\.5" y="224\.5"/, 'x="484" y="228"')
+        .replace(/x="556\.1" y="279\.4"/, 'x="540" y="279.4"');
+    }
+
+    // M5 (p. 22): Nudge North Sea, English Channel, Edinburgh, Queen Elizabeth I + bump sublabel sizes
+    if (p.includes('l8_spanish_armada_campaign') || out.includes('Defeat of the Spanish Armada')) {
+      out = out
+        .replace(/\.ev-sub \{[^}]*\}/, ".ev-sub { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 9.2px; font-weight: 700; fill: #1e293b; paint-order: stroke fill; stroke: rgba(255,255,255,0.97); stroke-width: 3.4px; stroke-linejoin: round; }")
+        .replace(/\.lbl-sub \{[^}]*\}/, ".lbl-sub { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 8.9px; font-weight: 700; fill: #1e293b; paint-order: stroke fill; stroke: rgba(255,255,255,0.97); stroke-width: 3.1px; stroke-linejoin: round; }")
+        .replace(/x="608" y="246"/, 'x="644" y="228"')
+        .replace(/x="530\.9" y="421\.3" text-anchor="middle" class="sea-lbl-sm" transform="rotate\(-12 530\.9 421\.3\)"/, 'x="492" y="427" text-anchor="middle" class="sea-lbl-sm" transform="rotate(-12 492 427)"')
+        .replace(/x="529\.8" y="239\.5"/, 'x="518" y="236"')
+        .replace(/x="558" y="294"/, 'x="542" y="292"')
+        .replace(/<tspan x="558"/g, '<tspan x="542"');
+    }
+
+    // M6 (p. 29): Nudge Plymouth, Lisbon, BRAZIL clear of track + bump pin-sub/city-lbl + stronger halo
+    if (p.includes('l11_drake_circumnavigation') || out.includes('Circumnavigation of the Globe')) {
+      out = out
+        .replace(/\.pin-sub \{[^}]*\}/, ".pin-sub { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 9.0px; font-weight: 700; fill: #1e293b; paint-order: stroke fill; stroke: rgba(255,255,255,0.98); stroke-width: 3.4px; stroke-linejoin: round; }")
+        .replace(/\.city-lbl \{[^}]*\}/, ".city-lbl { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 9.2px; font-weight: 800; fill: #0f172a; paint-order: stroke fill; stroke: rgba(255,255,255,0.98); stroke-width: 3.3px; stroke-linejoin: round; }")
+        .replace(/\.route-lbl-amber \{[^}]*\}/, ".route-lbl-amber { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 8.9px; font-weight: 800; fill: #92400e; paint-order: stroke fill; stroke: rgba(255,255,255,0.97); stroke-width: 3.2px; stroke-linejoin: round; }")
+        .replace(/x="452\.5" y="221\.3"/, 'x="426" y="200"')
+        .replace(/<tspan x="452\.5"/g, '<tspan x="426"')
+        .replace(/x="507\.29999999999995" y="243\.3"/, 'x="493" y="250"')
+        .replace(/x="404\.1" y="407\.5"/, 'x="421" y="422"')
+        .replace(/<tspan x="404\.1"/g, '<tspan x="421"');
+    }
+
+    // M7 (p. 31): Standardise 'Algonquin' -> 'Algonquian' + bump pin-sub/city-lbl
+    if (p.includes('l12_raleigh_roanoke_virginia') || out.includes('Colonisation of Virginia')) {
+      out = out
+        .replace(/Algonquin/g, 'Algonquian')
+        .replace(/\.pin-sub \{[^}]*\}/, ".pin-sub { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 9.0px; font-weight: 700; fill: #1e293b; paint-order: stroke fill; stroke: rgba(255,255,255,0.98); stroke-width: 3.4px; stroke-linejoin: round; }")
+        .replace(/\.city-lbl \{[^}]*\}/, ".city-lbl { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 9.1px; font-weight: 800; fill: #0f172a; paint-order: stroke fill; stroke: rgba(255,255,255,0.98); stroke-width: 3.2px; stroke-linejoin: round; }");
+    }
+
     return out;
   },
 
@@ -1423,7 +1563,48 @@ export const EEE_COLOUR_CONFIG = {
 .cw-c-fig { background: #F8FAFC; border-radius: 7px; padding: 8px; margin: 0; display: flex; flex-direction: column; }
 .cw-c-fig figcaption { width: 100%; font-size: 9.4px; line-height: 1.34; color: #475569; padding-top: 6px; }
 .cw-c-fig figcaption b { color: var(--navy); }
-.cw-c-fig figcaption.has-qr { display: grid; grid-template-columns: 1fr 38px; gap: 6px; align-items: center; }
+.cw-c-fig figcaption.has-qr { display: grid; grid-template-columns: 1fr 62px; gap: 8px; align-items: center; }
+.cw-c-fig .src-qr.compact svg { width: 54px; height: 54px; padding: 2px; border: 0.75px solid #cbd5e1; border-radius: 3px; background: #fff; }
+/* Atlas companions: top-align notes column on pp. 8/12/16, larger framed QR on p. 8, wider date cols on pp. 14/29 */
+.page[data-page="8"] .atlas-comp,
+.page[data-page="12"] .atlas-comp,
+.page[data-page="16"] .atlas-key { grid-template-columns: repeat(4, 1fr) !important; gap: 6px !important; padding: 6px 8px !important; }
+.page[data-page="16"] .atlas-comp { align-items: start !important; margin-top: 12px !important; }
+.page[data-page="8"] .atlas-photo figcaption.has-qr { grid-template-columns: 1fr 74px !important; gap: 10px !important; }
+.page[data-page="8"] .atlas-photo .src-qr svg { width: 64px !important; height: 64px !important; padding: 3px; border: 0.8px solid #cbd5e1; border-radius: 4px; background: #fff; }
+.page[data-page="12"] .atlas-photo { align-items: flex-start !important; background: #F8FAFC; border: 0.8px solid #CBD5E1; border-top: 2.5px solid var(--c); border-radius: 0 0 6px 6px; padding: 8px; }
+.page[data-page="12"] .atlas-photo img { max-height: 256px !important; margin: 0 auto !important; }
+.page[data-page="12"] .atlas-photo figcaption { border-bottom: none !important; padding-bottom: 1px !important; }
+.page[data-page="14"] .atlas-step,
+.page[data-page="29"] .atlas-step { grid-template-columns: 88px 1fr !important; }
+.page[data-page="14"] .atlas-step b,
+.page[data-page="29"] .atlas-step b { white-space: nowrap !important; }
+/* Side-by-side tall Secotan watercolour on p. 32 */
+.eee-secotan-side { display: grid !important; grid-template-columns: 1.05fr 0.95fr !important; gap: 10px !important; align-items: center !important; }
+.eee-secotan-side .cw-fig-slot { height: 244px !important; padding: 4px !important; }
+.eee-secotan-side .cw-fig-slot img { max-height: 236px !important; max-width: 100% !important; width: auto !important; }
+.eee-secotan-side figcaption { padding-top: 0 !important; font-size: 9.25px !important; line-height: 1.38 !important; }
+/* Who's Who pp. 36-37 slightly larger portraits & tighter vertical corridors */
+.page[data-page="36"] .ww-grid,
+.page[data-page="37"] .ww-grid { gap: 9px 18px !important; margin-top: 6px !important; }
+.page[data-page="36"] .ww-card,
+.page[data-page="37"] .ww-card { grid-template-columns: 122px 1fr !important; padding: 8px 0 !important; }
+.page[data-page="36"] .ww-card img,
+.page[data-page="37"] .ww-card img { width: 122px !important; height: 158px !important; }
+/* p. 39 inline verdict checkbox breathing room & pp. 80-83 Word Bank checkbox gap */
+.bl-picks { gap: 11px !important; margin: 0 6px !important; }
+.bl-conf { gap: 12px !important; }
+.bl-picks .chk-sq, .bl-conf .chk-sq { margin-right: 4.5px !important; }
+.fto-wb .wb-sq { margin-right: 3.5px !important; }
+/* Pin footers on p. 72 & p. 79 and prevent stretched callout deserts on pp. 75-77 */
+.page[data-page="72"] .run-foot,
+.page[data-page="79"] .run-foot { margin-top: auto !important; }
+.page[data-kind="exam-model"] .wm-rail { justify-content: flex-start !important; gap: 11px !important; }
+.page[data-page="78"] .cw-cr-bad,
+.page[data-page="78"] .cw-cr-good { justify-content: flex-start !important; gap: 7px !important; }
+.page[data-page="78"] .cw-cr-bad p { font-size: 12.1px !important; line-height: 1.48 !important; }
+.page[data-page="78"] .cw-cr-good p { font-size: 12.4px !important; line-height: 1.48 !important; }
+.page[data-page="78"] .cw-good-why { font-size: 9px; line-height: 1.36; color: #166534; margin-top: auto; }
 .cw-stat-strip { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; text-align: center; }
 .cw-stat-c > div { background: #FFFFFF; border: 1px solid #CBD5E1; border-top: 2.5px solid var(--c); border-radius: 0 0 6px 6px; padding: 8px 6px; }
 .cw-stat-strip b { display: block; font-family: 'Lora', serif; font-size: 16.5px; color: var(--c); line-height: 1.1; }
@@ -1550,7 +1731,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
   p2Steps: [
     [
       'Part 1 — Visual Pages, 7 Full Maps & Deep Dives (Pages 6–37)',
-      'Start with the <b>1533–1558 Tudor Inheritance</b> setup (p. 6), then master all <b>12 examined colour topic pages</b> — each with a top-right <b>Open Lesson QR</b>, <b>6 Key Terms</b>, <b>Active Revision Studio</b> tasks, and <b>Source Audio QRs on voiced plates</b> — plus <b>7 full-colour GIS maps</b>, <b>7 visual focus pages</b>, 14 Acts/Plots (p. 33), Threat Wave (p. 34), Trap Buster (p. 35) &amp; 16 portraits (pp. 36–37).',
+      'Start with the <b>1533–1558 Tudor Inheritance</b> setup (p. 6), then master all <b>12 examined colour topic pages</b> — each with a top-right <b>Open Lesson QR</b>, <b>6 Key Terms</b>, <b>Active Revision Studio</b> tasks, and <b>Source Audio QRs on voiced plates</b> — plus <b>7 full-colour GIS maps</b>, <b>7 visual focus pages</b>, 14 Laws &amp; Treaties (p. 33), Threat Wave (p. 34), Trap Buster (p. 35) &amp; 16 portraits (pp. 36–37).',
     ],
     [
       'Part 2 — 12 Facing Active Recall Spreads (Pages 38–61)',
@@ -1595,7 +1776,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
             code: '1.1', label: 'Elizabeth’s accession (1558)', alt: false,
             rows: [
               { text: 'Elizabethan England in 1558: society & government', topicIds: ['lesson_1_1'] },
-              { text: 'The Virgin Queen: the problem of her legitimacy, gender, marriage; Her character & strengths', topicIds: ['lesson_1_1'] },
+              { text: 'The Virgin Queen: the problem of her legitimacy, gender, marriage; her character & strengths', topicIds: ['lesson_1_1'] },
               { text: 'Challenges at home & from abroad: financial weaknesses, religious divisions, the French threat', topicIds: ['lesson_1_1'], extraRef: 'Map p. 8' },
             ],
           },
@@ -1631,9 +1812,9 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
           {
             code: '2.1', label: 'Plots & revolts at home', alt: false,
             rows: [
-              { text: 'Reasons for & significance of, the Revolt of the Northern Earls, 1569–70', topicIds: ['lesson_2_1'], extraRef: 'Map p. 16' },
+              { text: 'Reasons for & significance of the Revolt of the Northern Earls, 1569–70', topicIds: ['lesson_2_1'], extraRef: 'Map p. 16' },
               { text: 'Features & significance of the Ridolfi, Throckmorton & Babington plots; Walsingham & the use of spies', topicIds: ['lesson_2_1'], extraRef: 'DD p. 17' },
-              { text: 'Reasons for & significance of, Mary Queen of Scots’ execution in 1587', topicIds: ['lesson_2_1'] },
+              { text: 'Reasons for & significance of Mary Queen of Scots’ execution in 1587', topicIds: ['lesson_2_1'] },
             ],
           },
           {
@@ -1683,13 +1864,13 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
             code: '3.3', label: 'Exploration & voyages', alt: false,
             rows: [
               { text: 'Factors prompting exploration (incl. new technology on ships & sailing & the drive to expand trade)', topicIds: ['lesson_3_3'] },
-              { text: 'Reasons for & significance of, Drake’s circumnavigation of the globe', topicIds: ['lesson_3_3'], extraRef: 'Map p. 29' },
+              { text: 'Reasons for & significance of Drake’s circumnavigation of the globe', topicIds: ['lesson_3_3'], extraRef: 'Map p. 29' },
             ],
           },
           {
             code: '3.4', label: 'Colonisation of Virginia', alt: true,
             rows: [
-              { text: 'Causes of attempted colonisation of Virginia (incl. Raleigh)', topicIds: ['lesson_3_4'] },
+              { text: 'Causes of attempted colonisation of Virginia (incl. Raleigh)', topicIds: ['lesson_3_4'], extraRef: 'Map p. 31' },
               { text: 'Causes of failure of the first settlement in Virginia', topicIds: ['lesson_3_4'], extraRef: 'VF p. 32' },
             ],
           },
@@ -1698,14 +1879,15 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
     ],
   },
 
-  p4RunTitle: 'Master Timeline (1533–1590)',
+  p4RunTitle: 'Master Timeline (1533–1588)',
   p4Kicker: 'Chronological Spine · Tudor Roots to Armada Victory',
   p4Title: 'Master Timeline, 1533–1588',
   p4Legend: ['KT 1 · 1558–69 (incl. 1533–58 roots)', 'KT 2 · 1569–88 (Plots & War)', 'KT 3 · 1558–88 (Society & Voyages)'],
-  p4KtOfYear: (d) => {
-    const s = String(d);
-    if (/playhouse|theatre|poor|artificers|vagabond|roanoke|virginia|astrolabe|mercator|circumnav|hawkins slave|drake\s+returns|grammar/i.test(s)) return 3;
-    const m = s.match(/\d{4}/);
+  p4KtOfYear: (d, ev = '') => {
+    const s = `${d} ${ev}`;
+    if (/\(KT\s*3\)|playhouse|theatre|poor|artificers|vagabond|roanoke|virginia|astrolabe|mercator|art of navigation|hawkins.*slave|grammar/i.test(s)) return 3;
+    if (/northern earls/i.test(s)) return 2;
+    const m = String(d).match(/\d{4}/);
     const yr = m ? parseInt(m[0], 10) : 1558;
     return yr <= 1569 ? 1 : 2;
   },
@@ -1742,7 +1924,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
       ['1558–88', 'Schools & Stage', ['70+ grammar schools', 'The Theatre (1576), 1p pit']],
       ['1563–76', 'Poor Laws', ['Pop 3→4m; enclosure', '1572 rate; 1576 work']],
       ['1577–80', 'Drake’s Globe', ['Mercator & race galleons', '£400k silver; 4,700%']],
-      ['1584–88', 'Virginia Fails', ['108 men; Wingina killed', '115 families; 1588 delay']],
+      ['1584–88', 'Virginia Fails', ['108 men; Wingina killed', '115 colonists; 1588 delay']],
     ],
   },
 
@@ -1754,7 +1936,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
     ['Jan 1558', 'England loses Calais to France during Spanish war'],
     ['17 Nov 58', 'Elizabeth I becomes Queen; £300,000 Crown debt'],
     ['May 1559', 'Acts of Supremacy & Uniformity pass Parliament'],
-    ['Sum 1559', '57 Royal Injunctions & 125 visitations issued'],
+    ['Sum 1559', '57 Royal Injunctions & 125 commissioners sent'],
     ['1560', 'Treaty of Edinburgh drives French troops from Scotland'],
     ['1561', 'The Art of Navigation translated for English pilots'],
     ['1562–64', 'Council of Trent (62); France civil war intervention'],
@@ -1793,7 +1975,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
     ['1536 Succession Act', '1536', 'Declared Elizabeth illegitimate after Anne Boleyn’s fall', 'Catholics used it to back Mary Stuart in 1558', 1],
     ['Act of Supremacy', 'May 1559', 'Broke with Rome; Elizabeth named Supreme Governor', 'All surviving Marian bishops except Kitchin deprived', 1],
     ['Act of Uniformity', 'May 1559', 'Blended English Prayer Book; 1s weekly recusant fine', 'Kept moderate parishes calm inside one Church', 1],
-    ['57 Royal Injunctions', 'Sum 1559', 'English Bible required; banned shrines & pilgrimages', 'Kept hymns & robes; backed by 125 visitations', 1],
+    ['57 Royal Injunctions', 'Sum 1559', 'English Bible required; banned shrines & pilgrimages', 'Kept hymns & robes; backed by 125 commissioners', 1],
     ['Treaty of Edinburgh', '1560', 'Ended French troop garrison inside Scotland', 'Lifted immediate northern Auld Alliance invasion risk', 1],
     ['Papal Bull (Pius V)', 'Feb 1570', 'Excommunicated Elizabeth; urged Catholic disobedience', 'Turned English Catholics into suspected traitors', 2],
     ['Treasons Act', '1571', 'Calling Queen a heretic or bringing bulls became treason', 'Response to Papal Bull & Ridolfi Plot danger', 2],
@@ -1820,8 +2002,8 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
       backLabel: 'KT 1.1 (p. 7)',
       htmlLegend: [
         ['<svg viewBox="0 0 22 18"><rect x="1" y="2" width="20" height="14" rx="2" fill="#d1fae5" stroke="#1b4d3e" stroke-width="1.4"/></svg>', 'Elizabethan England', '£300k debt; no standing army'],
-        ['<svg viewBox="0 0 22 18"><rect x="1" y="2" width="20" height="14" rx="2" fill="#fee2e2" stroke="#991b1b" stroke-width="1.4"/></svg>', 'France & Auld Alliance', 'Calais lost Jan 1558; Scots troops'],
-        ['<svg viewBox="0 0 22 18"><rect x="1" y="2" width="20" height="14" rx="2" fill="#fef3c7" stroke="#92400e" stroke-width="1.4"/></svg>', 'Spanish Netherlands', 'Antwerp wool trade hub'],
+        ['<svg viewBox="0 0 22 18"><rect x="1" y="2" width="20" height="14" rx="2" fill="#fecdd3" stroke="#be123c" stroke-width="1.4"/></svg>', 'France & Auld Alliance', 'Calais lost Jan 1558; Scots troops'],
+        ['<svg viewBox="0 0 22 18"><rect x="1" y="2" width="20" height="14" rx="2" fill="#fed7aa" stroke="#c2410c" stroke-width="1.4"/></svg>', 'Spain & Spanish Netherlands', 'Antwerp wool hub; Catholic rival'],
       ],
       takeaway: 'In 1558 England sat sandwiched between French-held Calais and Scottish garrisons to the north, while wool exports depended wholly on Philip II’s Antwerp.',
       companion: {
@@ -1847,13 +2029,13 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
       backPg: 11,
       backLabel: 'KT 1.3 (p. 11)',
       htmlLegend: [
-        ['<svg viewBox="0 0 22 18"><rect x="1" y="2" width="20" height="14" rx="2" fill="#e0f2fe" stroke="#1e3a5f" stroke-width="1.4"/></svg>', 'Protestant South-East', 'London, East Anglia & Kent'],
-        ['<svg viewBox="0 0 22 18"><rect x="1" y="2" width="20" height="14" rx="2" fill="#fed7aa" stroke="#92400e" stroke-width="1.4"/></svg>', 'Northern Strongholds', 'Lancashire, Durham & Yorkshire'],
-        ['<svg viewBox="0 0 22 18"><line x1="1" y1="9" x2="21" y2="9" stroke="#7c2d12" stroke-width="2.6" stroke-dasharray="4,2"/></svg>', 'Mary’s Transfers', 'Moved south from Carlisle to Fotheringhay'],
+        ['<svg viewBox="0 0 22 18"><rect x="1" y="2" width="20" height="14" rx="2" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.4"/></svg>', 'Protestant South-East', 'London, East Anglia & Kent'],
+        ['<svg viewBox="0 0 22 18"><rect x="1" y="2" width="20" height="14" rx="2" fill="#fecdd3" stroke="#be123c" stroke-width="1.4"/></svg>', 'Northern Strongholds', 'Lancashire, Durham & Yorkshire'],
+        ['<svg viewBox="0 0 22 18"><line x1="1" y1="9" x2="21" y2="9" stroke="#6b21a8" stroke-width="2.6" stroke-dasharray="4,2"/></svg>', 'Mary’s Transfers', 'Pins 1–5: Carlisle to Fotheringhay'],
       ],
       takeaway: 'Distance from London shaped religious loyalty: Protestant reform thrived near European ports in the South-East, while northern counties clung tightly to the Latin Mass.',
       companion: {
-        photo: { src: 'images/eee/kt1/cameo_l3_pope_pius_iv_pulzone.jpg', cap: '**Pope Pius IV (1559–65):** Waited patiently before Pius V took a hard line in 1570.' },
+        photo: { src: 'images/eee/kt1/cameo_l3_pope_pius_iv_pulzone.jpg', cap: '**Pope Pius IV (1559–65):** Waited before Pius V issued the 1570 Papal Bull.' },
         steps: [
           ['1559–65', 'Early **Church papists** attended Sunday service to avoid 1s fines.'],
           ['1562', '**Council of Trent** forbade Catholics attending Protestant English churches.'],
@@ -1870,14 +2052,14 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
       pageNo: 14,
       topicId: 'lesson_1_4',
       badge: 'ATLAS MAP 3 · 1567–69',
-      title: 'Mary, Queen of Scots’s Flight From Scotland (1567–69)',
+      title: 'Mary, Queen of Scots’ Flight From Scotland (1567–69)',
       src: 'images/eee/kt1/eee_map_l4_mary_stuart_scotland_flight_1567_69.svg',
       backPg: 13,
       backLabel: 'KT 1.4 (p. 13)',
       htmlLegend: [
-        ['<svg viewBox="0 0 22 18"><line x1="1" y1="9" x2="21" y2="9" stroke="#92400e" stroke-width="2.8"/></svg>', 'Flight Route (1567–68)', 'Lochleven → Langside → Solway Firth'],
-        ['<svg viewBox="0 0 22 18"><circle cx="11" cy="9" r="5" fill="#1b4d3e"/></svg>', 'English Detention Sites', 'Carlisle → Bolton → Tutbury'],
-        ['<svg viewBox="0 0 22 18"><rect x="1" y="2" width="20" height="14" rx="2" fill="#e2e8f0" stroke="#334155" stroke-width="1.3"/></svg>', 'Inquiry Sites (1568–69)', 'York & Westminster hearings'],
+        ['<svg viewBox="0 0 22 18"><line x1="1" y1="9" x2="21" y2="9" stroke="#be123c" stroke-width="2.8"/></svg>', 'Flight Route (1567–68)', 'Lochleven → Langside → Solway Firth'],
+        ['<svg viewBox="0 0 22 18"><circle cx="11" cy="9" r="5" fill="#6b21a8"/></svg>', 'English Detention Sites', 'Pins 4–6: Carlisle → Bolton → Tutbury'],
+        ['<svg viewBox="0 0 22 18"><circle cx="11" cy="9" r="3.5" fill="#1e293b"/></svg>', 'Inquiry Hearing', 'York (Westminster lies off-map south)'],
       ],
       takeaway: 'Landing in Cumbria in May 1568 trapped Elizabeth between four dangerous options — leaving Mary under house arrest in English castles for nineteen perilous years.',
       companion: {
@@ -1903,9 +2085,10 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
       backPg: 15,
       backLabel: 'KT 2.1 (p. 15)',
       htmlLegend: [
-        ['<svg viewBox="0 0 22 18"><line x1="1" y1="9" x2="21" y2="9" stroke="#92400e" stroke-width="3"/></svg>', 'Rebel March (Nov 1569)', 'Durham → Topcliffe → Tutbury bid'],
-        ['<svg viewBox="0 0 22 18"><rect x="1" y="2" width="20" height="14" rx="2" fill="#fee2e2" stroke="#991b1b" stroke-width="1.3"/></svg>', 'Captured Port', 'Hartlepool (awaited Spanish troops)'],
-        ['<svg viewBox="0 0 22 18"><line x1="1" y1="9" x2="21" y2="9" stroke="#1b4d3e" stroke-width="2.6" stroke-dasharray="4,2"/></svg>', 'Mary Moved South', 'Tutbury → Coventry out of reach'],
+        ['<svg viewBox="0 0 22 18"><line x1="1" y1="9" x2="17" y2="9" stroke="#b45309" stroke-width="3"/><polygon points="15,5 21,9 15,13" fill="#b45309"/></svg>', 'Rebel March', 'Durham → Bramham Moor'],
+        ['<svg viewBox="0 0 22 18"><line x1="1" y1="9" x2="17" y2="9" stroke="#1d4ed8" stroke-width="3"/><polygon points="15,5 21,9 15,13" fill="#1d4ed8"/></svg>', 'Royal Counter-March', 'Sussex north from York'],
+        ['<svg viewBox="0 0 22 18"><line x1="1" y1="9" x2="17" y2="9" stroke="#6b21a8" stroke-width="2.8"/><polygon points="15,5 21,9 15,13" fill="#6b21a8"/></svg>', 'Mary Moved South', 'Tutbury → Coventry'],
+        ['<svg viewBox="0 0 22 18"><circle cx="11" cy="9" r="4.5" fill="#be123c"/></svg>', 'Captured Port', 'Hartlepool (no Spain aid)'],
       ],
       takeaway: 'Although 4,600 rebels heard Latin Mass in Durham Cathedral and seized Hartlepool, zero Spanish troops landed — and 450 executions smashed northern feudal defiance.',
       companion: {
@@ -1931,7 +2114,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
       backPg: 21,
       backLabel: 'KT 2.4 (p. 21)',
       htmlLegend: [
-        ['<svg viewBox="0 0 22 18"><line x1="1" y1="9" x2="21" y2="9" stroke="#92400e" stroke-width="3"/></svg>', 'Armada Advance (Jul–Aug)', 'Lisbon → Crescent past Plymouth'],
+        ['<svg viewBox="0 0 22 18"><line x1="1" y1="9" x2="21" y2="9" stroke="#92400e" stroke-width="3"/></svg>', 'Armada Advance (Jul–Aug)', 'Corunna (Jul) → Crescent past Plymouth'],
         ['<svg viewBox="0 0 22 18"><circle cx="11" cy="9" r="5" fill="#d97706"/></svg>', 'Key Clashes', 'Calais fireships (7 Aug) & Gravelines (8th)'],
         ['<svg viewBox="0 0 22 18"><line x1="1" y1="9" x2="21" y2="9" stroke="#1e3a5f" stroke-width="2.6" stroke-dasharray="5,2.5"/></svg>', 'Atlantic Retreat', '25+ wrecked off Ireland; ~67 home'],
       ],
@@ -1973,7 +2156,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
         ],
         pinsTitle: 'Key Map Locations',
         pins: ['**Strait of Magellan:** Brutal southern tip gateway into Spain’s Pacific.', '**Nova Albion (California):** First English territorial claim on Pacific coast.', '**Ternate (Moluccas):** Direct Asian spice deal bypassing Portuguese/Spanish lanes.'],
-        quickCheck: ['Quote both plunder (£400k) AND investors’ return (4,700%) from memory.', 'Link Deptford 1581 knighthood directly to Philip II’s fury in KT 2.2.'],
+        quickCheck: ['Quote both plunder (£400k) AND investors’ return (4,700%) from memory.', 'Link Deptford 1581 knighthood directly to Philip II’s fury in KT\u00A02.2.'],
       },
     },
     {
@@ -1993,11 +2176,11 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
       ],
       takeaway: 'The Outer Banks hid Roanoke from Spanish patrols — yet shallow sandbars damaged supply ships like The Tiger and isolated colonists from deep-water trade.',
       companion: {
-        photo: { src: 'images/john_white_roanoke_map_1585_authentic.jpg', cap: '**John White’s Roanoke Map (1585):** Detailed Algonquian towns along sheltered sounds.' },
+        photo: { src: 'images/john_white_roanoke_map_1585_authentic.jpg', cropBox: [0.015, 0.015, 0.970, 0.935], cap: '**John White’s Roanoke Map (1585):** Detailed Algonquian towns along sheltered sounds.' },
         steps: [
           ['1584', 'Scouts reached **Roanoke**; **Manteo & Wanchese** sailed to London.'],
           ['1585–86', '***The Tiger*** soaked seed; **Wingina** killed (Jun 86); **Drake** rescued survivors.'],
-          ['1587–90', '**115 families**; Armada halted ships; **“CROATOAN”** found Aug 1590.'],
+          ['1587–90', '**115 settlers (incl. families)**; Armada halted ships; **“CROATOAN”** found Aug 1590.'],
         ],
         pinsTitle: 'Key Map Locations',
         pins: ['**Outer Banks / Hatteras:** Shielded against Spain, deadly sandbar hazard.', '**Aquascogoc:** Village burned (Jul 1585) over missing silver cup.', '**Croatoan Island:** Home of Manteo’s kin — clue carved in 1590.'],
@@ -2010,24 +2193,24 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
   whosWhoKicker: '16 Key Individuals Across 1558–1588',
   whosWhoRunLeft: '<b>Who&rsquo;s Who Portrait Gallery</b>',
   whosWhoRunSub: ['Tudor Court & Plots (1–8)', 'Spain, Sea Dogs & Roanoke (9–16)'],
-  whosWhoTitles: ['Who’s Who: Court, Church & Plots (1558–87)', 'Who’s Who: Spain, Armada & Exploration (1558–88)'],
+  whosWhoTitles: ['Who’s Who: Court, Church & Plots (1558–88)', 'Who’s Who: Spain, Armada & Exploration (1558–88)'],
   whosWhoPortraits: [
     // p. 36 (indices 0..7 matching whos_who_audio/eee.json!)
     { name: 'Queen Elizabeth I', dates: 'Reigned 1558–1603', ktNum: 1, role: 'Queen of England', img: 'images/queen_elizabeth_i.jpg', crop: 'top', facts: ['1559 Religious Settlement', 'Refused marriage; kept power', 'Defeated 1588 Spanish Armada'] },
     { name: 'Queen Mary I', dates: 'Reigned 1553–58', ktNum: 1, role: 'Older Half-Sister', img: 'images/queen_mary_i_mary_tudor.jpg', crop: 'top', facts: ['Restored Rome; burned ~300', 'Wed Philip II of Spain', 'Lost Calais & left £300k debt'] },
     { name: 'Sir William Cecil', dates: '1520–1598', ktNum: 1, role: 'Lord Burghley · Chief Minister', img: 'images/sir_william_cecil_lord_burghley.jpg', crop: 'top', facts: ['Shaped 1559 Injunctions', 'Served Elizabeth 40 years', 'Drafted 1584 Bond of Association'] },
     { name: 'Robert Dudley', dates: '1532–1588', ktNum: 2, role: 'Earl of Leicester', img: 'images/robert_dudley_earl_of_leicester.jpg', crop: 'top', facts: ['Court favourite; exposed 1569 plot', '1586 Dutch Governor-General', 'Held Ostend; resigned 1587'] },
-    { name: 'Mary, Queen of Scots', dates: '1542–1587', ktNum: 1, role: 'Rival Catholic Heir', img: 'images/mary_queen_of_scots_mary_stuart.jpg', crop: 'top', facts: ['Fled Scotland to Cumbria (68)', 'Focus of 1569–86 plots', 'Beheaded 8 Feb 1587'] },
-    { name: 'Duke of Norfolk', dates: '1538–1572', ktNum: 1, role: 'Thomas Howard', img: 'images/the_duke_of_norfolk_thomas_howard.jpg', crop: 'top', facts: ['England’s senior nobleman', 'Sought to wed Mary Stuart (69)', 'Executed for Ridolfi Plot (72)'] },
+    { name: 'Mary, Queen of Scots', dates: '1542–1587', ktNum: 1, role: 'Rival Catholic Heir', img: 'images/mary_queen_of_scots_mary_stuart.jpg', crop: 'top', facts: ['Fled Scotland to Cumbria (1568)', 'Focus of 1569–86 plots', 'Beheaded 8 Feb 1587'] },
+    { name: 'Duke of Norfolk', dates: '1538–1572', ktNum: 1, role: 'Thomas Howard', img: 'images/the_duke_of_norfolk_thomas_howard.jpg', crop: 'top', facts: ['England’s senior nobleman', 'Sought to wed Mary Stuart (1569)', 'Executed for Ridolfi Plot (1572)'] },
     { name: 'Sir Francis Walsingham', dates: 'c.1532–1590', ktNum: 2, role: 'Secretary & Spymaster', img: 'images/sir_francis_walsingham.jpg', crop: 'top', facts: ['Ran paid spy rings across Europe', 'Exposed Throckmorton (1583)', 'Sprang 1586 Babington trap'] },
-    { name: 'Anthony Babington', dates: '1561–1586', ktNum: 2, role: 'Catholic Conspirator', img: 'images/anthony_babington.jpg', crop: 'top', facts: ['Led 1586 plot to kill Queen', 'Used smuggled beer-barrel mail', 'Executed; sealed Mary’s doom'] },
+    { name: 'Anthony Babington', dates: '1561–1586', ktNum: 2, role: 'Catholic Conspirator', img: 'images/upgraded/gcse-med-eee/eee_anthony_babington_portrait.jpg', crop: 'top', facts: ['Led 1586 plot to kill Queen', 'Used smuggled beer-barrel mail', 'Executed; sealed Mary’s doom'] },
     // p. 37 (indices 8..15 matching whos_who_audio/eee.json!)
-    { name: 'King Philip II of Spain', dates: 'Reigned 1556–98', ktNum: 2, role: 'Ruler of Spain & Empire', img: 'images/king_philip_ii_of_spain.jpg', crop: 'top', facts: ['Ruled Antwerp & Americas', 'Backed plots & seized Portugal (80)', 'Launched 1588 Spanish Armada'] },
-    { name: 'The Duke of Alba', dates: '1507–1582', ktNum: 1, role: 'Spanish General', img: 'images/the_duke_of_alba.jpg', crop: 'top', facts: ['Led 10,000 troops (1567)', 'Shut Antwerp cloth market (68)', 'Sent zero help in 1569 revolt'] },
-    { name: 'The Duke of Parma', dates: '1545–1592', ktNum: 2, role: 'Flanders Commander', img: 'images/the_duke_of_parma.png', crop: 'top', facts: ['Captured Antwerp (1585)', 'Led 27,000 Armada army', 'Trapped without deep port (88)'] },
+    { name: 'King Philip II of Spain', dates: 'Reigned 1556–98', ktNum: 2, role: 'Ruler of Spain & Empire', img: 'images/king_philip_ii_of_spain.jpg', crop: 'top', facts: ['Ruled Antwerp & Americas', 'Backed plots & seized Portugal (1580)', 'Launched 1588 Spanish Armada'] },
+    { name: 'The Duke of Alba', dates: '1507–1582', ktNum: 1, role: 'Spanish General', img: 'images/the_duke_of_alba.jpg', crop: 'top', facts: ['Led 10,000 troops (1567)', 'Shut Antwerp cloth market (1568)', 'Sent zero help in 1569 revolt'] },
+    { name: 'The Duke of Parma', dates: '1545–1592', ktNum: 2, role: 'Flanders Commander', img: 'images/the_duke_of_parma.png', crop: 'top', facts: ['Captured Antwerp (1585)', 'Led 27,000 Armada army', 'Trapped without deep port (1588)'] },
     { name: 'Medina Sidonia', dates: '1550–1615', ktNum: 2, role: 'Armada Commander', img: 'images/the_duke_of_medina_sidonia.jpg', crop: 'top', facts: ['Seasick; zero naval battle skill', 'Bound by Philip’s rigid orders', 'Led 1588 Channel & retreat'] },
     { name: 'Sir John Hawkins', dates: '1532–1595', ktNum: 3, role: 'Navy Designer & Slaver', img: 'images/sir_john_hawkins.JPG', crop: 'top', facts: ['1560s slave-trade voyages', 'Built sleek race-built galleons', 'Armada rear-admiral (1588)'] },
-    { name: 'Sir Francis Drake', dates: 'c.1540–1596', ktNum: 3, role: 'Privateer & Vice-Admiral', img: 'images/sir_francis_drake.jpg', crop: 'top', facts: ['Globe 1577–80 (£400k silver)', 'Raided Cadiz (Apr 1587)', 'Vice-Admiral vs Armada (88)'] },
+    { name: 'Sir Francis Drake', dates: 'c.1540–1596', ktNum: 3, role: 'Privateer & Vice-Admiral', img: 'images/sir_francis_drake.jpg', crop: 'top', facts: ['Globe 1577–80 (£400k silver)', 'Raided Cadiz (Apr 1587)', 'Vice-Admiral vs Armada (1588)'] },
     { name: 'Sir Walter Raleigh', dates: 'c.1552–1618', ktNum: 3, role: 'Courtier & Coloniser', img: 'images/sir_walter_raleigh.jpg', crop: 'top', facts: ['1584 Virginia royal patent', 'Organised 1585 & 1587 colonies', 'Never sailed to Roanoke himself'] },
     { name: 'Chief Wingina', dates: 'Died 1 Jun 1586', ktNum: 3, role: 'Secotan Leader (Pemisapan)', img: 'images/chief_wingina.jpg', crop: 'top', facts: ['Initially aided hungry colonists', 'Halted corn after village burned', 'Killed by Ralph Lane (1586)'] },
   ],
@@ -2190,7 +2373,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
         { k: 'Law', t: '**Act of Supremacy**: **Supreme Governor** & Oath' },
         { k: 'Worship', t: '**Act of Uniformity**: Prayer Book & **1s fine**' },
         { k: 'Rules', t: '**57 Royal Injunctions**: Bibles, sermons & robes' },
-        { k: 'Shires', t: '**125 visitations**; **~8,000 priests** kept posts' },
+        { k: 'Shires', t: '**125 commissioners**; **~8,000 priests** kept posts' },
       ],
       sections: [
         {
@@ -2205,7 +2388,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
           h: '2 · MAY–SUMMER 1559 — Uniformity & 57 Injunctions',
           b: [
             '**Act of Uniformity:** Set one English **Book of Common Prayer** — communion wording worked as real presence OR Protestant symbol.',
-            '**1s fine & robes:** Skipping Sunday service brought a **1 shilling (12p)** fine for the poor; **Ornaments Rubric** kept familiar robes.',
+            '**1s fine & robes:** Skipping Sunday service brought a **1 shilling (12d)** fine for the poor; **Ornaments Rubric** kept familiar robes.',
             '**57 Royal Injunctions:** Required an English Bible & four royal sermons yearly; banned pilgrimages/statues, yet kept hymns & surplices.',
           ],
         },
@@ -2218,7 +2401,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
           ],
         },
       ],
-      chron: [['Jan 1559', 'Parliament opens'], ['Apr 1559', 'Lords pass bill by 3'], ['May 1559', 'Supremacy & Uniformity'], ['Sum 1559', '57 Royal Injunctions'], ['Aut 1559', '125 royal visitations'], ['1559–60', 'Parker made Archbishop']],
+      chron: [['Jan 1559', 'Parliament opens'], ['Apr 1559', 'Lords pass bill by 3'], ['May 1559', 'Supremacy & Uniformity'], ['Sum 1559', '57 Royal Injunctions'], ['Aut 1559', '125 royal commissioners'], ['1559–60', 'Parker made Archbishop']],
       pov: [
         ['Secured Protestant law permanently while keeping village parishes peaceful without Mary-style burnings.', 'Blended worship drew moderate English subjects into one united national Church.'],
         ['Refusing the Oath ended papal authority; strict Catholics saw Protestant worship as unlawful.', 'Yet soft 1s fines and familiar vestments let many attend outwardly without revolt.'],
@@ -2232,7 +2415,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
       stats: [['1s', 'weekly recusant fine'], ['~8,000', 'priests stayed on'], ['125', 'royal commissioners']],
       studio: [
         ['1 · Sketch', 'pencil', '3-Pillar Settlement Box', 'Draw **Supremacy | Uniformity | 57 Injunctions** with 2 exact terms inside each column.', '**Check:** Kitchin exception'],
-        ['2 · Speak Aloud', 'speech', 'Why Only 400 Quit', 'Explain aloud why **~8,000 village priests** stayed while Marian bishops were deprived.', '**Include:** 125 visitations'],
+        ['2 · Speak Aloud', 'speech', 'Why Only 400 Quit', 'Explain aloud why **~8,000 village priests** stayed while Marian bishops were deprived.', '**Include:** 125 commissioners'],
         ['3 · Judge', 'scale', 'Clever or Too Soft?', 'Write 2 sentences judging whether Elizabeth’s **Middle Way** kept peace successfully in 1559.', '**Next:** VF 1 (p. 10)'],
       ],
       imgs: [{ src: 'images/eee/kt1/banner_l2_kings_college_chapel_tudor.jpg', cap: '**King’s College Chapel:** Magnificent Tudor worship caught between two faiths in 1559.' }],
@@ -2501,7 +2684,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
           b: [
             '**End of shadow war:** After Antwerp fell to Parma, Elizabeth signed the **Treaty of Nonsuch (Aug 1585)** directly backing Dutch rebels.',
             '**7,400 soldiers:** Paid for an open English army led by court favourite **Robert Dudley, Earl of Leicester**.',
-            '**Philip’s response:** Treated Nonsuch as war — immediately seizing English merchant ships sitting inside Spanish ports.',
+            '**Philip’s response:** Following his May 1585 seizure of English merchant ships, Philip treated Nonsuch as open war and began preparing the Armada.',
           ],
         },
         {
@@ -2652,7 +2835,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
         'Strictly cite **1576, 1577 & 1587 theatres** — never post-1588 Bankside buildings (→ VF 3 p. 25).',
       ],
       figures: [['Roger Ascham', 'Elizabeth’s home tutor'], ['James Burbage', 'Built The Theatre (1576)'], ['Bess of Hardwick', 'Tudor noble patron']],
-      terms: [['Hornbook', 'Wooden letter slate'], ['Grammar school', '6am–5pm boys’ school'], ['Inns of Court', 'London law colleges'], ['Groundlings', '1p pit spectators'], ['Real tennis', 'Indoor noble sport'], ['Bear-baiting', 'Shared blood pastime']],
+      terms: [['Hornbook', 'Horn-covered letter board'], ['Grammar school', '6am–5pm boys’ school'], ['Inns of Court', 'London law colleges'], ['Groundlings', '1p pit spectators'], ['Real tennis', 'Indoor noble sport'], ['Bear-baiting', 'Shared blood pastime']],
       stats: [['70+', 'new grammar schools'], ['30%/10%', 'male / female literacy'], ['2,000', 'playhouse capacity']],
       studio: [
         ['1 · Sketch', 'pencil', 'Change vs Continuity T', 'Left: **70+ schools · The Theatre (76) · 1p pit**. Right: **30%/10% · field work · hunting**.', '**Check:** Rank stayed'],
@@ -2711,7 +2894,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
         'Proves attitudes moved from **pure charity & punishment** towards **compulsory local taxation & work relief**.',
         'Stop strictly at **1563, 1572 & 1576** — **zero post-1588 Poor Law drift** (→ DD 3 p. 27).',
       ],
-      figures: [['Unpaid JPs', 'Kept registers & tax'], ['“Upright Men”', 'Feared beggar stereotype'], ['Town Councils', 'Norwich / Ipswich trials']],
+      figures: [['Unpaid JPs', 'Kept registers & tax'], ['Upright Men', 'Feared beggar stereotype'], ['Town Councils', 'Norwich / Ipswich trials']],
       terms: [['Enclosure', 'Fencing fields for sheep'], ['Rack-renting', 'Steeply hiking rents'], ['Vagabondage', 'Roving unlicensed begging'], ['Impotent poor', 'Sick/elderly deserving'], ['Poor rate', 'Weekly local tax (1572)'], ['Bridewell', 'House of Correction']],
       stats: [['3m→4m', 'English population rise'], ['80%+', 'wool cloth exports'], ['1576', 'work-relief law passed']],
       studio: [
@@ -2746,7 +2929,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
           ],
         },
         {
-          h: '2 · TRADE, INVESTORS & THE SLAVE TRADE',
+          h: '2 · MOTIVES & FINANCE — Trade, Investors & the Slave Trade',
           b: [
             '**Blocked wool sales:** Spanish embargoes shutting **Antwerp** forced merchants to seek new Asian spices, silks & American buyers.',
             '**Joint-stock companies:** Investors pooled cash to share high voyage costs and cut personal loss if ships sank.',
@@ -2795,7 +2978,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
         { k: '1584', t: '**Raleigh patent**; **Manteo & Wanchese** → London' },
         { k: '1585', t: '**108 men**, **few farmers**; ***The Tiger*** **ruins seed**' },
         { k: '1585–86', t: '**Aquascogoc burned**, **Wingina killed** → **Drake rescue**' },
-        { k: '1587–90', t: '**115 families**; **Armada delay** → **“CROATOAN”**' },
+        { k: '1587–90', t: '**115 settlers (incl. families)**; **Armada delay** → **“CROATOAN”**' },
       ],
       sections: [
         {
@@ -2817,13 +3000,13 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
         {
           h: '3 · 1587–1590 — Lost Colony & Armada Delay',
           b: [
-            '**Second bid (May 1587):** Raleigh sent **115 families** under **John White**; **Virginia Dare** (first English child in Americas) born **18 Aug 1587**.',
+            '**Second bid (May 1587):** Raleigh sent **115 settlers (incl. families)** under **John White**; **Virginia Dare** (first English child in Americas) born **18 Aug 1587**.',
             '**Armada block:** White returned to England for supplies, trapped three years as **every ship defended against 1588 Spain**.',
             '**1590 coda:** Empty huts left only **“CROATOAN”** carved on a post — England built zero lasting colony until after Elizabeth’s reign.',
           ],
         },
       ],
-      chron: [['Mar 1584', 'Raleigh royal patent'], ['Apr 1585', '108 men sail late'], ['Jul 1585', 'Aquascogoc burned'], ['1 Jun 86', 'Chief Wingina killed'], ['May 1587', '115 families land'], ['Aug 1590', 'CROATOAN found']],
+      chron: [['Mar 1584', 'Raleigh royal patent'], ['Apr 1585', '108 men sail late'], ['Jul 1585', 'Aquascogoc burned'], ['1 Jun 86', 'Chief Wingina killed'], ['May 1587', '115 settlers land'], ['Aug 1590', 'CROATOAN found']],
       pov: [
         ['Raleigh’s backers hoped privateering bases and raw materials would rival Spain’s empire cheaply.', 'Colonists blamed storms, sandbars & hostile hosts while ignoring their own late sailing and raids.'],
         ['Secotan villages farmed rich maize & fish; they welcomed trade until violence & germs broke trust.', 'Chief Wingina halted food sales to defend his people during the harsh 1586 drought.'],
@@ -2834,7 +3017,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
       ],
       figures: [['Walter Raleigh', '1584 Virginia patent'], ['Chief Wingina', 'Secotan leader killed 86'], ['John White', 'Artist; 1587 governor']],
       terms: [['Patent', 'Royal colonising licence'], ['The Tiger', '1585 supply flagship'], ['Outer Banks', 'Shallow sandbar coast'], ['Algonquian', 'Secotan / Croatoan hosts'], ['Virginia Dare', 'Born 18 Aug 1587'], ['CROATOAN', '1590 carved post clue']],
-      stats: [['108', '1585 men (few farmers)'], ['115', '1587 family settlers'], ['3 yrs', 'Armada supply delay']],
+      stats: [['108', '1585 men (few farmers)'], ['115', '1587 settlers (incl. families)'], ['3 yrs', 'Armada supply delay']],
       studio: [
         ['1 · Sketch', 'pencil', '4 Failure Columns', 'Write **Seed/Timing · Wrong Recruits · Violence · 1588 Armada** with 1 exact fact in each.', '**Check:** The Tiger 1585'],
         ['2 · Speak Aloud', 'speech', 'Explain 1585 vs 1587', 'Compare aloud how **Raleigh fixed family recruits in 1587** yet lost ships to **Philip’s Armada**.', '**Include:** Wingina 1586'],
@@ -2900,6 +3083,87 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
     'KT 3 · Society & Voyages (1558–88)',
     'Synoptic Mixed Challenge (1558–1588)',
   ],
+  customLensPick: {
+    lesson_2_4: 'Biggest cause',
+  },
+  recallForwardHeading: {
+    lesson_3_1: 'Exam-Window / Forward Link',
+    lesson_3_2: 'Exam-Window / Forward Link',
+  },
+  recallDatesLabelByTopic: {
+    lesson_3_1: '3 MUST-KNOW FIGURES / FACTS FROM THIS TOPIC',
+  },
+  recallLinkLabelByTopic: {
+    lesson_3_1: 'EXAM-WINDOW / FORWARD LINK',
+    lesson_3_2: 'EXAM-WINDOW / FORWARD LINK',
+  },
+  patchRecapObject: (recap, topicId) => {
+    const pairsByTopic = {
+      lesson_1_2: [
+        ['125 royal visitations', '125 royal commissioners'],
+        ['one shilling (12p)', 'one shilling (12d)'],
+        ['(12p)', '(12d)'],
+      ],
+      lesson_1_3: [
+        ['Crucifix Controversy (Royal Chapel)', 'Crucifix Controversy (Parish Churches)'],
+        ['Royal Chapel crucifix', 'Parish church crucifixes'],
+        ['When Puritan bishops threatened to quit over the silver crucifix in Elizabeth\'s chapel, she quietly removed it.', 'When Puritan bishops threatened to quit over crucifixes in parish churches, she backed down there while keeping one in her own Royal Chapel.'],
+        ['She gave way on one chapel item to keep Protestant bishops, while refusing bigger changes.', 'She backed down over crucifixes in parish churches to keep Protestant bishops, while keeping one in her own Royal Chapel.'],
+        ['kept secret Masses, and built hidden priest holes.', 'kept quiet recusancy and secret manor Masses.'],
+        ['Hidden priest holes', 'Secret manor Masses'],
+        ['Church papists & holes', 'Church papists & Masses'],
+        ['Church Papists & Priest Holes', 'Church Papists & Quiet Recusancy'],
+      ],
+      lesson_2_1: [
+        ['pass the Bond of Association before 1586', 'pass the 1585 Act for the Queen’s Safety (enacting the 1584 Bond of Association) before 1586'],
+      ],
+      lesson_2_3: [
+        ['Burned Wood & American Ships', 'Burned Wood & Supply Ships'],
+        ['American ships seized', 'Supply ships seized'],
+        ['so Philip seized merchant ships in Spain, treating it as open war.', 'confirming open war after Philip’s May 1585 seizure of English ships.'],
+        ['Merchant ships seized', 'May 1585 ship seizures'],
+        ['He ordered Spanish ports to seize English merchant ships at once. Years of secret raiding turned into open war.', 'Following his May 1585 ship seizures, Philip treated Nonsuch as open war. Years of secret raiding ended.'],
+        ['Taking that title angered both Elizabeth and Philip', 'Accepting the Governor-General title angered both Elizabeth and Philip'],
+        ['Cadiz delayed Spain — Nonsuch started open conflict', 'Cadiz delayed Spain, but Nonsuch started open conflict'],
+      ],
+      lesson_3_2: [
+        ['Second offence: death', 'Third offence: death'],
+        ['death for a second offence', 'prison for a second offence and death for a third'],
+        ['Punishments lingered — 1572 and 1576 built national care', 'Punishments lingered, yet 1572 and 1576 built national care'],
+      ],
+      lesson_3_3: [
+        ['seizing the silver galleon Cacafuego in 1579 for £400,000 in plunder and a 4,700% return for backers.', 'seizing the silver galleon Cacafuego in 1579 and returning in 1580 with £400,000 in total plunder and a 4,700% return for backers.'],
+      ],
+    };
+    const pairs = pairsByTopic[topicId];
+    if (!pairs) return recap;
+    const apply = (val) => {
+      if (typeof val === 'string') {
+        let out = val;
+        for (const [from, to] of pairs) out = out.split(from).join(to);
+        return out;
+      }
+      if (Array.isArray(val)) return val.map(apply);
+      if (val && typeof val === 'object') {
+        for (const key of Object.keys(val)) val[key] = apply(val[key]);
+      }
+      return val;
+    };
+    return apply(recap);
+  },
+  quizPatches: {
+    5: { q: 'Roughly how much annual ordinary income did Elizabeth’s Crown earn in 1558 to set against £300,000 of inherited debt?', a: 'Around £286,000 a year' },
+    6: { q: 'Which piece of legislation passed in 1559 re-established royal supremacy, naming the monarch Supreme Governor of the Church of England?', a: 'The Act of Supremacy' },
+    9: { q: 'How did the surviving Marian bishops react to the 1559 Oath of Supremacy, and who was the sole exception?', a: 'All refused and were deprived except Anthony Kitchin of Llandaff.' },
+    11: { q: 'Which 1566 rulebook by Archbishop Matthew Parker enforced standard clerical dress (vestments) across English parishes?', a: 'The Book of Advertisements (1566)' },
+    12: { q: 'During the 1580s anti-Catholic clampdown, what hidden spaces were built inside wealthy Catholic manor houses to conceal secret priests from searchers?', a: 'Priest holes' },
+    14: { q: 'Why did Elizabeth back down over crucifixes in parish churches (keeping one in her Royal Chapel) yet refuse compromise on clerical vestments?', a: 'She kept Protestant bishops in 1559–60, whereas by 1566 she ordered Parker to enforce uniform dress.' },
+    18: { q: 'Which 1560 treaty ended French troop garrisons inside Scotland, easing the immediate northern Auld Alliance threat?', a: 'The Treaty of Edinburgh (1560)' },
+    24: { q: 'In which Northamptonshire fortress was Mary, Queen of Scots, put on trial in October 1586 and executed in February 1587?', a: 'Fotheringhay Castle' },
+    37: { q: 'Why did English victory over the Spanish Armada owe more than bad weather alone?', a: 'Nimble ships, rapid gunnery, fireships, and flawed plans drove Spain into fatal Atlantic storms.' },
+    72: { q: 'How did King Philip II treat England’s August 1585 Treaty of Nonsuch following his May 1585 seizure of English merchant ships?', a: 'He treated it as open war and accelerated Armada invasion plans.' },
+    78: { q: 'Which more stable navigational instrument, alongside the brass astrolabe, helped mariners measure latitude at sea?', a: 'Marine quadrants' },
+  },
   patchQuizSections: (quizSections4) => {
     const curl = (str) => String(str || '').replace(/"([^"]+)"/g, '“$1”');
     for (const sec of (quizSections4 || [])) {
@@ -2977,7 +3241,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
           stages: [
             { tag: 'STAGE 1 · LAW', prompt: 'Act of Supremacy', cue: 'Supreme Governor & Oath' },
             { tag: 'STAGE 2 · WORSHIP', prompt: 'Uniformity & Rules', cue: '1s fine, Prayer Book, 57' },
-            { tag: 'STAGE 3 · PARISH', prompt: 'Enforcement & Role', cue: '125 visitations & courts' },
+            { tag: 'STAGE 3 · PARISH', prompt: 'Enforcement & Role', cue: '125 commissioners & courts' },
           ],
           linkPrompt: 'Link → Why did ~8,000 parish priests swear while Marian bishops refused?',
           wordBank: ['Supreme Governor', 'Anthony Kitchin', '1s weekly fine', 'Ornaments Rubric', '57 Injunctions', 'Book of Homilies'],
@@ -2986,7 +3250,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
           ktNum: 1, code: '1.3', dates: '1559–69', title: 'Puritan & Catholic Challenges', checkPages: 'Check: pp. 11–12',
           stages: [
             { tag: 'STAGE 1 · PURITANS', prompt: 'Crucifix & Vestments', cue: 'Parker rules & 37 cut' },
-            { tag: 'STAGE 2 · HOME', prompt: 'Church Papists & North', cue: 'Priest holes & Trent (62)' },
+            { tag: 'STAGE 2 · HOME', prompt: 'Church Papists & North', cue: 'Recusants & Trent (1563)' },
             { tag: 'STAGE 3 · ABROAD', prompt: 'Alba & Genoese Loan', cue: '10k troops & £85k seized' },
           ],
           linkPrompt: 'Link → Why did foreign Catholic armies alarm Cecil more than vestments?',
@@ -3036,7 +3300,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
     },
     {
       pageNum: 82,
-      ktBadge: 'PART 3 OF 4 · KT 2B–3A · 1585–1588',
+      ktBadge: 'PART 3 OF 4 · KT 2B–3A · 1558–1588',
       heading: 'Fillable Visual Knowledge Organiser: War, Armada & Society',
       range: 'Nonsuch, Cadiz, Armada (1588) & Education / Leisure',
       accentKt: 2,
@@ -3045,7 +3309,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
         {
           ktNum: 2, code: '2.3', dates: '1585–88', title: 'Outbreak of War & Cadiz', checkPages: 'Check: pp. 19–20',
           stages: [
-            { tag: 'STAGE 1 · AUG 1585', prompt: 'Treaty of Nonsuch', cue: '7,400 men; ships seized' },
+            { tag: 'STAGE 1 · AUG 1585', prompt: 'Treaty of Nonsuch', cue: 'May 1585 seizures; 7,400 men' },
             { tag: 'STAGE 2 · 1586–87', prompt: 'Robert Dudley', cue: 'Governor-General; Ostend held' },
             { tag: 'STAGE 3 · APR 1587', prompt: 'Cadiz Raid', cue: '~30 ships; oak barrels' },
           ],
@@ -3109,8 +3373,8 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
             { tag: 'STAGE 2 · 1585–86', prompt: 'Food & Violence', cue: 'The Tiger; Wingina killed' },
             { tag: 'STAGE 3 · 1587–90', prompt: 'Families & Armada', cue: '115 settlers; CROATOAN' },
           ],
-          linkPrompt: 'Check scope ends strictly at 1588 (1590 relief coda only) — name 3 causes:',
-          wordBank: ['Raleigh patent (84)', '108 men (few farms)', 'The Tiger (1585)', 'Aquascogoc / Wingina', 'Virginia Dare (87)', 'CROATOAN (1590)'],
+          linkPrompt: 'Link → Name 3 causes of Roanoke’s failure (stay strictly within 1584–88; 1590 relief coda only):',
+          wordBank: ['Raleigh patent (84)', '108 men (few farmers)', 'The Tiger (1585)', 'Aquascogoc / Wingina', 'Virginia Dare (87)', 'CROATOAN (1590)'],
         },
       ],
     },
@@ -3130,7 +3394,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
   backCoverSpec: 'FOR EDEXCEL GCSE (9–1) HISTORY · 1558–1588',
   backCoverSub: 'A clear, structured 86-page full-colour revision guide designed so every Elizabethan topic is easy to understand, test from memory, and master with colour-annotated Paper 2B models.',
   backCoverBenefits: [
-    `<b>1. Visual Revision Guide + 7 Full-Page Maps:</b> 12 colour topic pages (+ 1533–58 setup) with Open Lesson QRs, 6 Key Terms, Active Revision Studio tasks, 7 giant Natural Earth maps, 7 deep-dive spreads, 14 laws &amp; 16 colour portraits.`,
+    `<b>1. Visual Revision Guide + 7 Full-Page Maps:</b> 12 colour topic pages (+ 1533–58 setup) with Open Lesson QRs, 6 Key Terms, Active Revision Studio tasks, 7 giant Natural Earth maps, 7 deep-dive pages, 14 laws &amp; 16 colour portraits.`,
     `<b>2. 12 Facing Write-In Recall Spreads:</b> Every left-hand 1-minute recall key sits opposite a spacious 8.5&nbsp;mm write-in sheet. Cover the left page, write or say facts aloud using free audio QRs, then check and fix gaps in green pen.`,
     `<b>3. 80 Quiz Qs, Mock Paper, 4 Models &amp; Timeline:</b> Rapid non-MCQ questions with bolded Answer Key, clean Paper 2B Mock Exam Paper, 4 colour-annotated Grade 8–9 models, Upgrade Clinic, 6 bonus stems &amp; 4-page Fillable Timeline.`,
   ],
@@ -3138,8 +3402,10 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
   backCoverQrText: 'Scan to hear all 12 British two-voice 1-minute recaps and explore guided source tours free at',
   backCoverDisclaimer: 'Independent publication by HistoryStep. Not endorsed by, sponsored by, or affiliated with Pearson Education Ltd or Edexcel.',
 
-  lookInsideLabels: ['Visual Revision Notes (p. 7)', 'Armada Map (p. 22)', 'Active Recall Spread (p. 39)'],
+  lookInsideHeading: 'Look Inside — Full-Colour Notes, Giant Maps & Active Recall',
+  lookInsideLabels: ['Visual Revision Notes (p. 7)', 'Armada Map (p. 22)', 'Active Recall Sheet (p. 39)'],
   lookInsidePages: { v1: 7, map: 22, blurt: 39 },
+  extraCoverCss: `.bk-peek img { max-height: 2.38in; } .bk-bens { gap: 7px; margin-bottom: 10px; } .bk-ben { padding: 7.5px 0 3px; } .bk-value { margin-bottom: 7px; }`,
 
   p79AudioText: 'Stream all 12 British two-voice revision recaps — ideal for recalling Elizabethan facts out loud without looking at the page.',
   p79Card3Title: 'Guided Visual Tours',
@@ -3207,6 +3473,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
     'images/eee/kt3/eee_l12_banner_outer_banks_hatteras_coast.jpg': 'US National Park Service',
     'images/upgraded/gcse-med-eee/eee_drake_1591_rmg_bhc2662.jpg': 'Royal Museums Greenwich',
     'images/anthony_babington.jpg': 'The National Archives (UK)',
+    'images/upgraded/gcse-med-eee/eee_anthony_babington_portrait.jpg': 'Wikimedia Commons (PD)',
     'images/king_philip_ii_of_spain.jpg': 'Museo del Prado, Madrid',
     'images/the_duke_of_medina_sidonia.jpg': 'Archivo General, Simancas',
     'images/the_duke_of_parma.png': 'Rijksmuseum, Amsterdam',
@@ -3265,6 +3532,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
     'images/the_duke_of_norfolk_thomas_howard.jpg': 'Portrait of Thomas Howard, Duke of Norfolk',
     'images/sir_francis_walsingham.jpg': 'Portrait of Sir Francis Walsingham',
     'images/anthony_babington.jpg': 'Anthony Babington (1586 Conspiracy)',
+    'images/upgraded/gcse-med-eee/eee_anthony_babington_portrait.jpg': 'Portrait Traditioned as Anthony Babington',
     'images/king_philip_ii_of_spain.jpg': 'Portrait of King Philip II of Spain',
     'images/the_duke_of_alba.jpg': 'Portrait of the Duke of Alba',
     'images/the_duke_of_parma.png': 'Portrait of the Duke of Parma',
@@ -3274,6 +3542,12 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
     'images/sir_francis_drake.jpg': 'Portrait of Sir Francis Drake (c. 1581)',
     'images/sir_walter_raleigh.jpg': 'Portrait of Sir Walter Raleigh',
     'images/chief_wingina.jpg': 'Chief Wingina (John White, 1585)',
+  },
+
+  licOverrides: {
+    'images/mariners_astrolabe_1603.jpg': 'Public Domain',
+    'images/john_white_village_secotan.jpg': 'Public Domain',
+    'images/king_philip_ii_of_spain.jpg': 'Public Domain',
   },
 
   bannedExtra: [
