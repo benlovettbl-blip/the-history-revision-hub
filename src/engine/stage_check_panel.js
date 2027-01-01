@@ -16,7 +16,8 @@ import { buildQuestionGroundedStarters } from './writing_workspace.js';
 const stageAnswersCache = {};
 const stageAnswersInflight = {};
 
-const GENERIC_HINT_RX = /^(?:Key point \d+|Key outcome)$/i;
+const GENERIC_HINT_RX =
+  /^(?:Key point \d+|Key outcome|Opening fact|Key detail|Why it mattered|Key link|Point \d+|Fact \d+|Main point|Opening detail|Key reason)$/i;
 const BOILERPLATE_WATCHOUT_RX = /^Link facts directly to the question:/i;
 
 function escHtml(str) {
@@ -1108,6 +1109,8 @@ export async function openStageQuestionsBoard(opts = {}) {
     opts,
   );
   const unitId = meta.unitId || bars[0].getAttribute('data-unit-id') || '';
+  const boardLessonIndex =
+    Number(meta.lessonIndex ?? bars[0].getAttribute('data-lesson-index') ?? 0) || 0;
   const bank = await fetchUnitStageAnswers(unitId);
 
   const items = bars.map((barEl, idx) => {
@@ -1171,7 +1174,7 @@ export async function openStageQuestionsBoard(opts = {}) {
   const textbookLocator =
     meta.textbookLocator ||
     (unitId && typeof window !== 'undefined' && typeof window.getLessonTextbookLocator === 'function'
-      ? window.getLessonTextbookLocator(unitId, lessonIndex)
+      ? window.getLessonTextbookLocator(unitId, boardLessonIndex)
       : null);
   const textbookPill = normalizeTextbookPillLabel(
     meta.textbookLabel || textbookLocator?.fullLabel || '',

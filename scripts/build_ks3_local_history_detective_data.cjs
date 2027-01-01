@@ -448,45 +448,27 @@ fs.writeFileSync(path.join(ROOT, 'public', 'data', 'mindmaps', 'ks3_local_histor
 
 // =========================================================================
 // SIDECAR 6: public/data/stage_answers/ks3_local_history_detective.json
-// Hand-authored plain-English Spotlights — zero () parentheses!
+// Preserve curated historian-grade Spotlights on disk and only refresh hashes;
+// never overwrite curated answers with generic placeholder hints.
 // =========================================================================
-const handSpotlights = {
-  l1_milton_keynes_map_regression: [
-    ['In January 1967, the government designated nearly 22,000 acres in Buckinghamshire for Milton Keynes.', 'Wide boulevards and roundabouts made outsiders assume the new city lacked a past.', 'W. G. Hoskins warned that landscapes only look blank when people stop looking closely at the ground.'],
-    ['Working backwards through maps reveals Wolverton Railway Works built in 1838 beside red-brick workers’ rows.', 'The cast-iron Iron Trunk Aqueduct of 1811 carried canal boats above the River Great Ouse.', 'Victorian 1880s town maps prove heavy transport crossed these fields a century before 1967.'],
-    ['Detailed 1840s tithe maps named hedges, orchards, and tenants so churches could collect cash instead of grain.', 'Thirteen older villages and hamlets, including Bletchley and Loughton, sat inside the later city border.', 'Norman scribes listed Milton, Bradwell, and Wolverton inside the 1086 Domesday Book.'],
-    ['Roman Watling Street, laid after AD 43, still slices diagonally across Milton Keynes as the A5.', 'Coaching towns such as Stony Stratford grew along that ancient straight road.', 'Hoskins compared England’s landscape to a palimpsest where older ink still shows beneath modern tarmac.'],
-    ['Planners preserved Bradwell Abbey’s medieval chapel and grounds inside parkland wrapped by new grid roads.', 'Milton Keynes now protects both ancient barns and the 1978 Concrete Cows on its heritage register.', 'Even a young planned city mixes rapid surface transformation with real layered continuity.'],
-  ],
-  l2_dundee_adopt_a_house: [
-    ['Dundee earned the nickname Juteopolis as steam mills spun Bengal plant fibre into sacks and rope.', 'Camperdown Works in Lochee employed roughly 5,000 people beneath Cox’s Stack.', 'Unlike heavy coal towns, Dundee relied largely on women and girls as its main wage-earners.'],
-    ['Tracking one pre-1921 front door across ten-year censuses lets historians see real working families.', 'Irish migrants from Donegal, Monaghan, and Tyrone helped earn Lochee the nickname Little Tipperary.', 'Many 1901 census returns show women heading households, overturning the single male-breadwinner myth.'],
-    ['Enumerators knocked on just one Sunday night every decade, missing travelling sailors and seasonal workers.', 'Unpaid housework, cleaning, laundry, and childcare were routinely left blank beside occupation.', 'Blank lines create an archival silence that careless readers mistake for doing no work.'],
-    ['Scotland’s 1872 Education Act introduced weekly headteacher logbooks checked by school inspectors.', 'Dundee logbooks capture exhausted half-timers splitting each weekday between mill shifts and lessons.', 'Inspectors often blamed wilful truancy even when families desperately needed a child’s weekly shillings.'],
-    ['Linking Lochee census rows to Dundee headteacher logbooks turns dry ink into one child’s real week.', 'The census catches migration and women earners while logbooks record epidemics and school pressure.', 'Questioning both sources together exposes blank columns and official perspective bias.'],
-  ],
-  l3_belfast_total_war: [
-    ['Free 1911 Irish census forms capture crowded Belfast terraces packed with linen and Harland and Wolff workers.', 'Unionist and nationalist politics divided the city deeply over Irish Home Rule.', 'On those doorstep sheets, neighbours shared hard factory shifts and growing pre-war tension.'],
-    ['Thousands volunteered for the 36th Ulster Division and the 10th and 16th Irish Divisions.', 'Heavy losses on 1 July 1916 at the Somme emptied terraced doorways across Belfast.', 'Because fallen soldiers were buried abroad under equal stone headstones, towns raised local stone memorials.'],
-    ['Twenty-three years after 1918, German bombers struck Belfast’s shipyards and packed northern terraces.', 'Weak anti-aircraft defences and too few shelters left civilians badly exposed on Easter Tuesday 1941.', 'More than 700 civilians died that night and over half of Belfast’s housing stock suffered damage.'],
-    ['Residents nicknamed ditchers walked out nightly to sleep beneath Cavehill hedges and farm barns.', 'Neutral Ireland sent thirteen fire crews north from Dublin, Drogheda, and Dundalk to fight the flames.', 'May fire raids slowed full warship production at Harland and Wolff until late autumn 1941.'],
-    ['The First World War took young soldiers overseas, leaving carved stone tablets and bronze plaques at home.', 'The Second World War brought bombs directly onto Belfast’s own roofs, forcing mass nightly flight.', 'Linking Harland and Wolff slipways, memorials, and CWGC records exposes grief, displacement, and cross-border aid.'],
-  ],
-  l4_cardiff_butetown_oral_history: [
-    ['Welsh steam coal turned Cardiff’s Bute Docks into a global port from the 1880s onward.', 'Behind the Pierhead Building, Butetown housed families from more than fifty nations around Loudoun Square.', 'Outside press painted Tiger Bay as rough, whereas residents remembered a tight-knit, welcoming home.'],
-    ['During the 1960s, Cardiff City Council pursued national slum-clearance rebuilding programmes.', 'Official minutes accurately noted damp walls, outside toilets, ageing pipes, and crowded rooms.', 'Tidy technical planning files rarely recorded how demolition would affect everyday neighbourhood trust.'],
-    ['Bulldozers flattened Loudoun Square’s Victorian terraces, boarding houses, and independent corner shops.', 'New concrete flats gave families indoor plumbing, modern heating, and dry roofs.', 'Scattering lifelong neighbours broke informal childcare and shared street support networks.'],
-    ['In 1988, Dr Glenn Jordan joined Butetown volunteers to save family photographs and taped life stories.', 'Weekly community classes grew into the Butetown History and Arts Centre archive.', 'Alessandro Portelli argued that subjective memory reveals feelings and meaning even if exact years blur.'],
-    ['Council reports proved real housing defects while framing demolition as neat technical progress.', 'BHAC oral histories preserved community warmth and grief, though memory sometimes softened leaky roofs.', 'Cross-checking Loudoun Square’s minutes beside the tape archive gives fuller, fairer local history.'],
-  ],
-  l5_bristol_edinburgh_public_memory: [
-    ['In 1895, Victorian Bristol citizens raised a bronze statue honouring merchant Edward Colston.', 'Its plinth praised civic charity funded long before while omitting his Royal African Company role.', 'Public monuments reveal more about the values of the generation that built them than the whole past.'],
-    ['Campaigners spent decades pressing Bristol to add wording explaining Colston’s link to transatlantic slavery.', 'A 2018 draft plaque stalled after heated arguments over how blunt its wording should be.', 'On 7 June 2020, demonstrators pulled the statue down into Bristol Harbour, sparking a nationwide debate.'],
-    ['Bristol formed the independent We Are Bristol History Commission, collecting nearly 14,000 public responses.', 'In February 2022, 80 percent of Bristol respondents backed displaying the statue indoors inside M Shed.', 'Keeping June 2020 protest paint preserved both the 1895 monument and the modern protest as evidence.'],
-    ['Historic England backed retain and explain, leaving listed stonework in place with added context plaques.', 'Edinburgh debated Henry Dundas’s 1827 Melville Monument and his 1792 gradual abolition amendment.', 'Historians including Tom Devine, Angela McCarthy, and Stephen Mullen warned against oversimplified plaque slogans.'],
-    ['Both cities condemned transatlantic slavery yet disagreed on whether pedestals honour figures unfairly.', 'History tests archival evidence carefully, whereas public memory decides whom a city visibly honours.', 'Bristol’s M Shed, Edinburgh’s St Andrew Square pillar, and Missing Pieces invite evidence-led local choices.'],
-  ],
-};
+const stageAnswersPath = path.join(ROOT, 'public', 'data', 'stage_answers', 'ks3_local_history_detective.json');
+const PLACEHOLDER_HINT_RE = /^(?:Opening fact|Key detail|Why it mattered|Key link|Key outcome|Key point \d+)$/i;
+
+function hasValidCuratedStage(entry) {
+  if (!entry || !Array.isArray(entry.passage) || entry.passage.length < 2) return false;
+  if (!Array.isArray(entry.stems) || entry.stems.length < 2) return false;
+  const badHint = [...entry.passage, ...(entry.context || [])].some(
+    (item) => !item || !item.hint || PLACEHOLDER_HINT_RE.test(String(item.hint).trim())
+  );
+  const badBadge = entry.stems.some(
+    (item) => !item || !item.badge || /^KEY CLUE$/i.test(String(item.badge).trim())
+  );
+  return !badHint && !badBadge;
+}
+
+const existingStageAnswers = fs.existsSync(stageAnswersPath)
+  ? JSON.parse(fs.readFileSync(stageAnswersPath, 'utf8'))
+  : null;
 
 const stageAnswers = {
   unit_id: 'ks3_local_history_detective',
@@ -495,24 +477,27 @@ const stageAnswers = {
 };
 
 lessons.forEach((lesson) => {
-  const rows = handSpotlights[lesson.id];
+  const existingRows =
+    existingStageAnswers &&
+    existingStageAnswers.lessons &&
+    Array.isArray(existingStageAnswers.lessons[lesson.id])
+      ? existingStageAnswers.lessons[lesson.id]
+      : [];
+
   stageAnswers.lessons[lesson.id] = lesson.narrative_blocks.map((blk, i) => {
-    const [b1, b2, b3] = rows[i];
+    const stageNum = i + 1;
     const stageQ = lesson.workbook_stages[i].question;
+    const existing = existingRows.find((row) => Number(row.stage) === stageNum) || existingRows[i];
+
+    if (!hasValidCuratedStage(existing)) {
+      throw new Error(
+        `Missing curated Spotlight stage entry for ${lesson.id} Stage ${stageNum} in ${stageAnswersPath}. Author historian-grade passage/context/stems directly in public/data/stage_answers/ks3_local_history_detective.json instead of emitting placeholder hints.`
+      );
+    }
+
     return {
-      stage: i + 1,
-      passage: [
-        { hint: 'Opening fact', bullet: b1 },
-        { hint: 'Key detail', bullet: b2 },
-        { hint: 'Why it mattered', bullet: b3 },
-      ],
-      context: [
-        { hint: 'Key link', bullet: lesson.causal_domino_spine.stages[i].link },
-      ],
-      stems: [
-        { badge: 'KEY CLUE', stem: `${lesson.workbook_stages[i].title} mattered in this enquiry because...` },
-      ],
-      watch_out: '',
+      ...existing,
+      stage: stageNum,
       curated: true,
       prose_hash: computeHash10(blk.text),
       prose_fp: quickFingerprint(blk.text),
@@ -521,7 +506,7 @@ lessons.forEach((lesson) => {
   });
 });
 
-fs.writeFileSync(path.join(ROOT, 'public', 'data', 'stage_answers', 'ks3_local_history_detective.json'), JSON.stringify(stageAnswers, null, 2), 'utf8');
+fs.writeFileSync(stageAnswersPath, `${JSON.stringify(stageAnswers, null, 2)}\n`, 'utf8');
 console.log('✅ Wrote all 6 sidecars (scaffolding, glossary, teacher_guidance x2, timelines, mindmaps, stage_answers)');
 
 // =========================================================================

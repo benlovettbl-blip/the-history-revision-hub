@@ -729,22 +729,27 @@ export function initLessonExamPractice(unitId, lesson) {
             mode: 'projector',
           });
 
-    const projectorScaffoldHtml =
-      q.starterHtml || (Array.isArray(q.wordBank) && q.wordBank.length > 0)
-        ? `
-          <div style="background: #f8fafc; border: 1.5px solid #cbd5e1; border-left: 5px solid #0284c7; border-radius: 10px; padding: 12px 18px; margin: 10px 0 14px 0; display: flex; flex-direction: column; gap: 8px;">
-            ${q.starterHtml ? `<div style="font-size: 1.02rem; color: #1e293b; line-height: 1.45;">${q.starterHtml}</div>` : ''}
+    const hasProjectorScaffolds = Boolean(
+      q.starterHtml || (Array.isArray(q.wordBank) && q.wordBank.length > 0),
+    );
+    const projectorScaffoldsBtnHtml = hasProjectorScaffolds
+      ? `<button type="button" id="projector-scaffolds-toggle-btn" onclick="window.toggleProjectorScaffolds && window.toggleProjectorScaffolds(this)" style="background: #eff6ff; color: #1d4ed8; border: 1.5px solid #93c5fd; padding: 7px 13px; border-radius: 8px; font-weight: 800; font-size: 0.86rem; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;"><i class="fa-solid fa-eye-slash" style="color: #2563eb;"></i> Hide Scaffolds</button>`
+      : '';
+    const projectorScaffoldHtml = hasProjectorScaffolds
+      ? `
+          <div id="projector-scaffolds-panel" style="background: #f8fafc; border: 1.5px solid #cbd5e1; border-left: 5px solid #0284c7; border-radius: 10px; padding: 14px 20px; margin: 12px 0 16px 0; display: flex; flex-direction: column; gap: 12px;">
+            ${q.starterHtml ? `<div style="font-size: 1.02rem; color: #1e293b; line-height: 1.5; display: flex; flex-direction: column; gap: 10px;">${q.starterHtml}</div>` : ''}
             ${
               Array.isArray(q.wordBank) && q.wordBank.length > 0
-                ? `<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 7px;">
+                ? `<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 7px; padding-top: ${q.starterHtml ? '8px' : '0'}; border-top: ${q.starterHtml ? '1px dashed #cbd5e1' : 'none'};">
                     <span style="font-size: 0.78rem; font-weight: 800; color: #0f766e; text-transform: uppercase; letter-spacing: 0.04em;">Word Bank:</span>
-                    ${q.wordBank.map((w) => `<span style="background: #f0fdfa; color: #0f766e; border: 1px solid #99f6e4; border-radius: 999px; padding: 3px 10px; font-size: 0.9rem; font-weight: 700;">${escapeCapHtml(w)}</span>`).join('')}
+                    ${q.wordBank.map((w) => `<span style="background: #f0fdfa; color: #0f766e; border: 1px solid #99f6e4; border-radius: 999px; padding: 3px 11px; font-size: 0.92rem; font-weight: 700;">${escapeCapHtml(w)}</span>`).join('')}
                   </div>`
                 : ''
             }
           </div>
         `
-        : '';
+      : '';
 
     const rawProjectorModelHtml = q.modelAnswerHtml
       ? String(q.modelAnswerHtml)
@@ -755,12 +760,17 @@ export function initLessonExamPractice(unitId, lesson) {
     const projectorModelBtnHtml = hasProjectorModel
       ? `<button type="button" id="projector-model-toggle-btn" onclick="window.toggleProjectorModelAnswer && window.toggleProjectorModelAnswer(this)" style="background: #f0fdf4; color: #166534; border: 1.5px solid #86efac; padding: 7px 14px; border-radius: 8px; font-weight: 800; font-size: 0.88rem; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;"><i class="fa-solid fa-eye" style="color: #16a34a;"></i> Reveal Model Answer</button>`
       : '';
+    const modelHasOwnHeader = /model-tier-container|Model Answer \(WAGOLL\)|Model Ladder/i.test(rawProjectorModelHtml);
     const projectorModelPanelHtml = hasProjectorModel
       ? `
         <div id="projector-model-answer-panel" style="display: none; margin-top: 16px; background: #f0fdf4; border: 2px solid #86efac; border-left: 6px solid #16a34a; border-radius: 10px; padding: 16px 20px; font-size: clamp(1.05rem, 1.6vw, 1.3rem); line-height: 1.55; color: #14532d;">
-          <div style="font-family: 'Inter', sans-serif; font-size: 0.8rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; color: #15803d; margin-bottom: 8px; display: flex; align-items: center; gap: 6px;">
+          ${
+            modelHasOwnHeader
+              ? ''
+              : `<div style="font-family: 'Inter', sans-serif; font-size: 0.8rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; color: #15803d; margin-bottom: 8px; display: flex; align-items: center; gap: 6px;">
             <i class="fa-solid fa-circle-check"></i> Model Answer &bull; Green-Pen Check
-          </div>
+          </div>`
+          }
           ${rawProjectorModelHtml}
         </div>
       `
@@ -984,6 +994,7 @@ export function initLessonExamPractice(unitId, lesson) {
               </button>
             </div>
 
+            ${projectorScaffoldsBtnHtml}
             ${projectorModelBtnHtml}
             <button type="button" onclick="window.closeExamCardProjector()" style="background: #f1f5f9; color: #0f172a; border: 1.5px solid #cbd5e1; padding: 7px 14px; border-radius: 8px; font-weight: 700; font-size: 0.88rem; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">
               <i class="fa-solid fa-xmark"></i> Exit (Esc)
@@ -1078,6 +1089,18 @@ export function initLessonExamPractice(unitId, lesson) {
       if (!mat) return;
       const hidden = mat.classList.toggle('proj-bottom-hidden');
       btn.textContent = hidden ? 'Show Sources B & C ▾' : 'Hide Sources B & C ▴';
+    };
+
+    window.toggleProjectorScaffolds = function (btn) {
+      const panel = document.getElementById('projector-scaffolds-panel');
+      if (!panel) return;
+      const isHidden = panel.style.display === 'none';
+      panel.style.display = isHidden ? 'flex' : 'none';
+      if (btn) {
+        btn.innerHTML = isHidden
+          ? '<i class="fa-solid fa-eye-slash" style="color: #2563eb;"></i> Hide Scaffolds'
+          : '<i class="fa-solid fa-wand-magic-sparkles" style="color: #2563eb;"></i> Show Scaffolds';
+      }
     };
 
     window.toggleProjectorModelAnswer = function (btn) {

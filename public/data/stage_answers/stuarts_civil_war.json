@@ -5,166 +5,190 @@
     "l1_james_vi_gunpowder_plot": [
       {
         "stage": 1,
+        "curated": true,
         "passage": [
           {
-            "hint": "Opening fact",
-            "bullet": "James soon urged English MPs to unite Scottish and English laws into one kingdom called Great Britain"
+            "hint": "Union of the Crowns",
+            "bullet": "James VI inherited England and Ireland in 1603 → urged MPs to merge Scottish and English laws into Great Britain"
           },
           {
-            "hint": "Key detail",
-            "bullet": "Lawmakers firmly refused, fearing northern courtiers would take royal jobs and weaken old English customs"
+            "hint": "Fear of northern courtiers",
+            "bullet": "MPs feared Scottish courtiers would take royal jobs and weaken English customs → firmly rejected legal union"
           },
           {
-            "hint": "Why it mattered",
-            "bullet": "Scottish nobles resented losing their king’s daily court in Edinburgh, leaving three proud, wary realms sharing one crown"
+            "hint": "Three wary realms",
+            "bullet": "Scottish nobles resented losing James’s court in Edinburgh → left three proud, wary realms under one crown"
           }
         ],
         "context": [
           {
-            "hint": "Key link",
-            "bullet": "James VI ruled Scotland, England, and Ireland without shared laws."
+            "hint": "Personal union only",
+            "bullet": "One king ruled three separate parliaments and churches → every policy risked clashing with local traditions"
           }
         ],
         "stems": [
           {
-            "badge": "KEY CLUE",
-            "stem": "One King, Separate Kingdoms mattered in this enquiry because..."
+            "badge": "ENGLISH FEARS",
+            "stem": "English MPs refused James I’s plan to unite Scottish and English laws because they feared..."
+          },
+          {
+            "badge": "SEPARATE REALMS",
+            "stem": "Keeping separate laws and churches after 1603 created lasting tension across Britain because..."
           }
         ],
-        "watch_out": "",
-        "curated": true,
+        "watch_out": "The 1603 Union joined the crowns under one king, not the parliaments — Scotland and England kept separate parliaments until 1707.",
         "prose_hash": "122a82dca1",
         "prose_fp": "6443a263",
-        "question_hash": "dd06325583"
+        "question_hash": "37154fc079"
       },
       {
         "stage": 2,
+        "curated": true,
         "passage": [
           {
-            "hint": "Opening fact",
-            "bullet": "Across English manor houses, Catholic families quietly hoped James would soften the harsh rules passed under Queen Elizabeth"
+            "hint": "Broken Catholic hopes",
+            "bullet": "Catholics hoped James would soften Elizabeth’s harsh rules → hopes snapped when he expelled priests in February 1604"
           },
           {
-            "hint": "Key detail",
-            "bullet": "Losing ancestral land sowed bitter anger across Ulster"
+            "hint": "1604 recusant fines",
+            "bullet": "James restored heavy recusant fines on families skipping Protestant church → drained Catholic gentry wealth and bred anger"
+          },
+          {
+            "hint": "1609 Ulster plantation",
+            "bullet": "The 1609 Ulster plantation seized Catholic Irish estates for Protestant settlers → sowed deep anger across Ulster"
           }
         ],
         "context": [
           {
-            "hint": "Key link",
-            "bullet": "Recusant fines returned and Ulster land was seized for Protestant settlers."
+            "hint": "Long-term Irish spark",
+            "bullet": "Losing family land in 1609 created grievances that exploded into the October 1641 Ulster uprising"
           }
         ],
         "stems": [
           {
-            "badge": "KEY CLUE",
-            "stem": "Broken Hopes and Ulster Land mattered in this enquiry because..."
+            "badge": "BROKEN HOPES",
+            "stem": "English Catholics felt sharply disappointed by February 1604 because James I..."
+          },
+          {
+            "badge": "ULSTER LAND",
+            "stem": "In northern Ireland, the 1609 Ulster plantation deepened Catholic resentment by..."
           }
         ],
         "watch_out": "",
-        "curated": true,
         "prose_hash": "0fb6ef4fce",
         "prose_fp": "9317a35b",
         "question_hash": "aff7bd760a"
       },
       {
         "stage": 3,
+        "curated": true,
         "passage": [
           {
-            "hint": "Opening fact",
-            "bullet": "Robert Catesby, a Warwickshire gentleman drained by fines, gambled his life on destroying King and Parliament together"
+            "hint": "Catesby’s cellar barrels",
+            "bullet": "Robert Catesby hid thirty-six gunpowder barrels under the House of Lords → aimed to destroy King and Parliament"
           },
           {
-            "hint": "Key detail",
-            "bullet": "Late in October 1605, an anonymous letter to Lord Monteagle warned that Parliament would “receive a terrible blow” unseen"
+            "hint": "Monteagle warning letter",
+            "bullet": "An October 1605 letter warned Lord Monteagle Parliament faced a terrible blow → alerted royal guards in time"
           },
           {
-            "hint": "Why it mattered",
-            "bullet": "That narrow escape saved James’s life, yet left Protestant England terrified of Catholic plots"
+            "hint": "4 November vault search",
+            "bullet": "Guards searched the vault on 4 November and seized Guy Fawkes with fuses → stopped the plot before opening"
           }
         ],
         "context": [
           {
-            "hint": "Key link",
-            "bullet": "Monteagle’s letter exposed Fawkes and thirty-six gunpowder barrels."
+            "hint": "Lasting anti-Catholic fear",
+            "bullet": "Escaping the blast saved James yet left Protestant England deeply afraid of Catholic plots for generations"
           }
         ],
         "stems": [
           {
-            "badge": "KEY CLUE",
-            "stem": "Barrels Beneath the Lords mattered in this enquiry because..."
+            "badge": "MONTEAGLE LETTER",
+            "stem": "The Gunpowder Plot was exposed before Parliament opened when an anonymous letter warned Lord Monteagle..."
+          },
+          {
+            "badge": "VAULT ARREST",
+            "stem": "Searching the cellar on 4 November 1605 uncovered Guy Fawkes with..."
           }
         ],
-        "watch_out": "",
-        "curated": true,
+        "watch_out": "Guy Fawkes guarded the gunpowder barrels, but Warwickshire gentleman Robert Catesby planned and led the plot.",
         "prose_hash": "3c8f1b40f7",
         "prose_fp": "335f0e2f",
         "question_hash": "fef70b6592"
       },
       {
         "stage": 4,
+        "curated": true,
         "passage": [
           {
-            "hint": "Opening fact",
-            "bullet": "“The state of monarchy is the supremest thing upon earth,” King James warned English MPs in March 1610"
+            "hint": "1610 Divine Right speech",
+            "bullet": "In March 1610 James claimed monarchy stood above judges, laws, and MPs → alarmed Commons landowners"
           },
           {
-            "hint": "Key detail",
-            "bullet": "At the heart of Stuart rule stood the Divine Right of kings"
+            "hint": "Spending & Spanish match",
+            "bullet": "MPs disliked lavish court spending and James’s Spanish Catholic marriage plan → resisted granting blank-cheque taxes"
           },
           {
-            "hint": "Why it mattered",
-            "bullet": "He claimed God placed rulers above judges, laws, and elected chambers"
+            "hint": "Parliament’s tax control",
+            "bullet": "MPs guarded ancient control over taxes → talks failed and James ruled seven years with almost no Parliament"
           }
         ],
         "context": [
           {
-            "hint": "Key link",
-            "bullet": "God-given royal claims clashed with MPs guarding tax rights."
+            "hint": "Clashing traditions",
+            "bullet": "James left Scotland’s quieter parliament for England’s assertive Commons → sharpened every clash over money and law"
           }
         ],
         "stems": [
           {
-            "badge": "KEY CLUE",
-            "stem": "Divine Right Meets Angry MPs mattered in this enquiry because..."
+            "badge": "DIVINE RIGHT",
+            "stem": "James I’s March 1610 claim to Divine Right alarmed English MPs because it placed royal power above..."
+          },
+          {
+            "badge": "TAX DISPUTES",
+            "stem": "Landowners in the Commons pushed back against James by guarding..."
           }
         ],
         "watch_out": "",
-        "curated": true,
         "prose_hash": "4482a10700",
         "prose_fp": "dbeb0728",
         "question_hash": "c5d4c715fb"
       },
       {
         "stage": 5,
+        "curated": true,
         "passage": [
           {
-            "hint": "Opening fact",
-            "bullet": "In January 1606, Parliament answered the failed cellar plot by passing the Observance of 5 November Act"
+            "hint": "5 November 1606 Act",
+            "bullet": "The 1606 Observance Act ordered annual bells while fining Catholics and barring them from voting → hardened divisions"
           },
           {
-            "hint": "Key detail",
-            "bullet": "Parish churches across England were ordered to ring thanksgiving bells every autumn to recall their narrow escape"
+            "hint": "1621 Commons Protestation",
+            "bullet": "In December 1621 MPs wrote a Protestation claiming free debate as their birthright → defied royal limits"
           },
           {
-            "hint": "Why it mattered",
-            "bullet": "Sweeping new laws also fined Catholics heavily and barred them from voting, public office, and many professions"
+            "hint": "Torn Journal page",
+            "bullet": "James tore that page from the Commons Journal → passed deep Crown-Parliament mistrust to Charles I in 1625"
           }
         ],
         "context": [
           {
-            "hint": "Key link",
-            "bullet": "Penal laws and the torn 1621 Protestation passed mistrust to Charles I."
+            "hint": "Fragile inheritance",
+            "bullet": "Unresolved rows over free speech, taxes, and faith meant Charles I inherited three tense realms in 1625"
           }
         ],
         "stems": [
           {
-            "badge": "KEY CLUE",
-            "stem": "Harsh Laws and the 1621 Protestation mattered in this enquiry because..."
+            "badge": "1606 LAWS",
+            "stem": "After the failed plot, Parliament’s 1606 laws deepened religious suspicion by..."
+          },
+          {
+            "badge": "1621 PROTESTATION",
+            "stem": "James I’s decision to tear the 1621 Protestation from the Commons Journal showed that..."
           }
         ],
         "watch_out": "",
-        "curated": true,
         "prose_hash": "b317f99031",
         "prose_fp": "321b9f12",
         "question_hash": "222c2aca1f"
@@ -173,170 +197,190 @@
     "l2_wars_of_three_kingdoms": [
       {
         "stage": 1,
+        "curated": true,
         "passage": [
           {
-            "hint": "Opening fact",
-            "bullet": "Meanwhile, Archbishop William Laud sparked Puritan fury by moving communion tables to the east end behind wooden rails"
+            "hint": "Inland Ship Money",
+            "bullet": "During eleven-year Personal Rule, Charles stretched coastal Ship Money onto inland towns → taxed England without MPs’ votes"
           },
           {
-            "hint": "Key detail",
-            "bullet": "In 1637, Buckinghamshire landowner John Hampden risked prison by refusing twenty shillings of Ship Money"
+            "hint": "Laud’s railed tables",
+            "bullet": "Archbishop William Laud moved communion tables east behind wooden rails → sparked Puritan fury over Catholic-style worship"
           },
           {
-            "hint": "Why it mattered",
-            "bullet": "Seven judges backed the King while five opposed him, turning English taxpayers fiercely against Charles"
+            "hint": "Hampden’s 1637 trial",
+            "bullet": "John Hampden refused twenty shillings of Ship Money and lost 7 judges to 5 → turned taxpayers against Charles"
           }
         ],
         "context": [
           {
-            "hint": "Key link",
-            "bullet": "Eleven years without MPs plus Ship Money bred English resentment."
+            "hint": "Eleven-year Personal Rule",
+            "bullet": "Governing eleven years without Parliament made every royal tax or church rule feel like unchecked power"
           }
         ],
         "stems": [
           {
-            "badge": "KEY CLUE",
-            "stem": "Personal Rule and Ship Money mattered in this enquiry because..."
+            "badge": "TAX WITHOUT MPS",
+            "stem": "Stretching Ship Money to inland counties during Personal Rule angered English taxpayers because..."
+          },
+          {
+            "badge": "LAUD’S CHURCH RULES",
+            "stem": "Archbishop William Laud’s changes to communion tables alarmed Puritans because..."
           }
         ],
-        "watch_out": "",
-        "curated": true,
+        "watch_out": "Ship Money was an old coastal tax — what outraged England was Charles stretching it inland without Parliament’s consent.",
         "prose_hash": "30c844e13a",
         "prose_fp": "b78377c3",
         "question_hash": "172ab258e1"
       },
       {
         "stage": 2,
+        "curated": true,
         "passage": [
           {
-            "hint": "Opening fact",
-            "bullet": "Later tradition credited market trader Jenny Geddes with hurling the first wooden seat"
+            "hint": "1637 St Giles’ riot",
+            "bullet": "Charles forced an English-style prayer book onto Scotland’s Presbyterian kirk in July 1637 → sparked St Giles’ Cathedral riots"
           },
           {
-            "hint": "Key detail",
-            "bullet": "Disciplined Scottish Covenanters beat Charles’s troops in the Bishops’ Wars of 1639 and 1640"
+            "hint": "1638 National Covenant",
+            "bullet": "Thousands signed the February 1638 National Covenant at Greyfriars Kirkyard → united Scotland behind disciplined Covenanter armies"
           },
           {
-            "hint": "Why it mattered",
-            "bullet": "Crushing war debt broke his Personal Rule and forced him back to Parliament"
+            "hint": "Bishops’ Wars debt",
+            "bullet": "Scottish Covenanters beat Charles’s troops in the 1639–1640 Bishops’ Wars → crushing war debt forced him back to Parliament"
           }
         ],
         "context": [
           {
-            "hint": "Key link",
-            "bullet": "Scots resisted Laud’s prayer book and won the Bishops’ Wars."
+            "hint": "Spark outside England",
+            "bullet": "Personal Rule collapsed not from an English riot first, but because defeat by Scotland left Charles broke"
           }
         ],
         "stems": [
           {
-            "badge": "KEY CLUE",
-            "stem": "Scotland: Prayer Books and Covenant mattered in this enquiry because..."
+            "badge": "NATIONAL COVENANT",
+            "stem": "Scottish resistance grew into an organised movement in February 1638 when thousands signed..."
+          },
+          {
+            "badge": "BISHOPS’ WARS DEBT",
+            "stem": "Defeat in the Bishops’ Wars of 1639 and 1640 forced Charles I back to Parliament because..."
           }
         ],
-        "watch_out": "",
-        "curated": true,
+        "watch_out": "Scotland’s revolt was not a small church protest — disciplined Covenanter armies beat royal troops and broke Personal Rule.",
         "prose_hash": "e610a157e9",
         "prose_fp": "33f6a686",
         "question_hash": "8ae874ba9a"
       },
       {
         "stage": 3,
+        "curated": true,
         "passage": [
           {
-            "hint": "Opening fact",
-            "bullet": "Long-running anger over seized farmland soon flared across the Irish Sea"
+            "hint": "1641 Ulster rising",
+            "bullet": "Sir Phelim O’Neill’s Gaelic Irish rebels rose in October 1641 → fought for lost 1609 estates and Catholic worship"
           },
           {
-            "hint": "Key detail",
-            "bullet": "Rebels fought to reclaim family estates, equal rights, and safe Catholic worship"
+            "hint": "Exaggerated London pamphlets",
+            "bullet": "Cheap London pamphlets inflated losses in the thousands into hundreds of thousands dead → spread anti-Catholic terror"
           },
           {
-            "hint": "Why it mattered",
-            "bullet": "As terrified refugees reached Dublin and English ports, cheap London pamphlets multiplied the bloodshed far beyond reality"
+            "hint": "Fear of royal army",
+            "bullet": "Panicked English MPs dared not trust Charles with a fresh army → feared he would turn troops on Parliament"
           }
         ],
         "context": [
           {
-            "hint": "Key link",
-            "bullet": "Sir Phelim O’Neill’s Ulster rising sparked panicked pamphlets in London."
+            "hint": "Roots in 1609 Ulster",
+            "bullet": "The 1641 rising grew out of James I’s 1609 Ulster plantation → linked Enquiry 1 directly to civil war"
           }
         ],
         "stems": [
           {
-            "badge": "KEY CLUE",
-            "stem": "Ireland: Ulster Uprising and Panic mattered in this enquiry because..."
+            "badge": "PAMPHLET PANIC",
+            "stem": "Cheap London pamphlets deepened fear of the October 1641 Ulster uprising by..."
+          },
+          {
+            "badge": "ARMY CONTROL",
+            "stem": "The Irish crisis broke trust at Westminster because English MPs feared that giving Charles an army..."
           }
         ],
-        "watch_out": "",
-        "curated": true,
+        "watch_out": "Real Ulster losses numbered in the thousands from fighting and winter cold — London pamphlets multiplied the figures wildly.",
         "prose_hash": "2f6bce8ea0",
         "prose_fp": "4316e03f",
         "question_hash": "71b5270183"
       },
       {
         "stage": 4,
+        "curated": true,
         "passage": [
           {
-            "hint": "Opening fact",
-            "bullet": "By late 1641, the House of Commons split down the middle"
+            "hint": "Grand Remonstrance split",
+            "bullet": "John Pym’s supporters passed the Grand Remonstrance by eleven votes → split the Commons over English laws and faith"
           },
           {
-            "hint": "Key detail",
-            "bullet": "In a midnight row where MPs nearly drew swords, John Pym’s supporters passed the Grand Remonstrance by eleven votes"
+            "hint": "Five Members raid",
+            "bullet": "On 4 January 1642 Charles marched soldiers into the Commons to arrest five MPs → found they fled by boat"
           },
           {
-            "hint": "Why it mattered",
-            "bullet": "It blamed “a malignant and pernicious design” for harming English laws and faith"
+            "hint": "Lenthall’s defiance",
+            "bullet": "Speaker William Lenthall knelt and refused to obey Charles → defeated in his capital, Charles abandoned London"
           }
         ],
         "context": [
           {
-            "hint": "Key link",
-            "bullet": "Grand Remonstrance and failed 1642 arrest shattered London trust."
+            "hint": "Broken privilege",
+            "bullet": "Bringing armed troops onto the Commons floor broke ancient privilege → turned moderate MPs and London against Charles"
           }
         ],
         "stems": [
           {
-            "badge": "KEY CLUE",
-            "stem": "England: Five Members and Crisis mattered in this enquiry because..."
+            "badge": "FAILED ARREST",
+            "stem": "When Charles I marched soldiers into the Commons on 4 January 1642, his raid backfired because..."
+          },
+          {
+            "badge": "SPEAKER LENTHALL",
+            "stem": "Speaker William Lenthall’s refusal to hand over the Five Members showed that..."
           }
         ],
         "watch_out": "",
-        "curated": true,
         "prose_hash": "54350d170e",
         "prose_fp": "48f6126a",
         "question_hash": "42d630f4c9"
       },
       {
         "stage": 5,
+        "curated": true,
         "passage": [
           {
-            "hint": "Opening fact",
-            "bullet": "Gale winds blew the banner flat that night, leaving uneasy soldiers fearing bad omens"
+            "hint": "Shared religious distrust",
+            "bullet": "Subjects across all three realms resisted a distant king altering religion without consent → cracked the 1603 union"
           },
           {
-            "hint": "Key detail",
-            "bullet": "Looking across all Three Kingdoms shows why the 1603 union had finally cracked"
+            "hint": "Distinct kingdom goals",
+            "bullet": "Scots guarded their kirk, Irish rebels fought for lost Ulster land, and English MPs defended laws and tax rights"
           },
           {
-            "hint": "Why it mattered",
-            "bullet": "In every realm, subjects resisted a distant king who altered religion without local consent and leaned on distrusted advisers"
+            "hint": "Nottingham August 1642",
+            "bullet": "After Scotland and Ireland acted first, Charles raised his standard at Nottingham on 22 August 1642 → opened civil war"
           }
         ],
         "context": [
           {
-            "hint": "Key link",
-            "bullet": "Nottingham turned three connected crises into open civil war."
+            "hint": "Three Kingdoms crisis",
+            "bullet": "Linking Scotland, Ireland, and England shows England did not slide into civil war on its own"
           }
         ],
         "stems": [
           {
-            "badge": "KEY CLUE",
-            "stem": "Nottingham Standard and Three Kingdoms mattered in this enquiry because..."
+            "badge": "SHARED SPARK",
+            "stem": "Across Scotland, Ireland, and England, the rebellions against Charles I were alike because..."
+          },
+          {
+            "badge": "DISTINCT GOALS",
+            "stem": "However, each kingdom fought for different urgent goals, since Scots defended their kirk while..."
           }
         ],
-        "watch_out": "",
-        "curated": true,
+        "watch_out": "England entered open war last — Scottish resistance in 1637–1640 and Ireland’s 1641 rising triggered the English breakdown.",
         "prose_hash": "3fb59f8339",
         "prose_fp": "a8bff5f1",
         "question_hash": "1d2c01449b"
@@ -345,170 +389,190 @@
     "l3_world_turned_upside_down": [
       {
         "stage": 1,
+        "curated": true,
         "passage": [
           {
-            "hint": "Opening fact",
-            "bullet": "Civil war tore neighbours, market towns, and even brothers apart across England, Wales, Scotland, and Ireland after 1642"
+            "hint": "Full-time paid force",
+            "bullet": "Parliament built a full-time New Model Army in 1645 with regular pay → kept red-coated soldiers disciplined"
           },
           {
-            "hint": "Key detail",
-            "bullet": "Bloody battles dragged on until Parliament built a full-time force in 1645"
+            "hint": "Skill over noble birth",
+            "bullet": "Fairfax and Cromwell promoted officers on skill rather than noble birth → beat divided Royalist commanders"
           },
           {
-            "hint": "Why it mattered",
-            "bullet": "Clad in matching red coats, its psalm-singing soldiers shattered Charles’s main army at Naseby on 14 June 1645"
+            "hint": "14 June 1645 Naseby",
+            "bullet": "Psalm-singing soldiers shattered Charles’s main army at Naseby on 14 June 1645 → won the war for Parliament"
           }
         ],
         "context": [
           {
-            "hint": "Key link",
-            "bullet": "Fairfax and Cromwell’s trained army crushed Royalists at Naseby ."
+            "hint": "Four-nation conflict",
+            "bullet": "Scottish Covenanters aided Parliament in 1643 while Welsh soldiers backed Charles → fighting engulfed all of Britain"
           }
         ],
         "stems": [
           {
-            "badge": "KEY CLUE",
-            "stem": "The New Model Army and Naseby mattered in this enquiry because..."
+            "badge": "DISCIPLINE & PAY",
+            "stem": "The New Model Army proved stronger than earlier forces because Parliament..."
+          },
+          {
+            "badge": "MERIT PROMOTION",
+            "stem": "Promoting officers on skill rather than noble birth helped Fairfax and Cromwell win at Naseby by..."
           }
         ],
         "watch_out": "",
-        "curated": true,
         "prose_hash": "1f9115ed4b",
         "prose_fp": "e9a8a5af",
         "question_hash": "ff02533ef3"
       },
       {
         "stage": 2,
+        "curated": true,
         "passage": [
           {
-            "hint": "Opening fact",
-            "bullet": "Mud-stained soldiers who had risked death to beat the King now demanded a say in England’s future"
+            "hint": "1647 Putney Debates",
+            "bullet": "At the October 1647 Putney Debates, Leveller soldiers pressed generals for voting rights → demanded a say in laws"
           },
           {
-            "hint": "Key detail",
-            "bullet": "At the Putney Debates in October 1647, radical Levellers confronted army generals inside a Thames-side church"
+            "hint": "Rainsborough vs Ireton",
+            "bullet": "Colonel Rainsborough defended the poorest man’s rights → General Ireton warned landless votes endangered private estates"
           },
           {
-            "hint": "Why it mattered",
-            "bullet": "General Henry Ireton warned that giving landless men the vote would endanger private estates"
+            "hint": "St George’s Hill Diggers",
+            "bullet": "In April 1649 Gerrard Winstanley’s Diggers farmed common land in Surrey → pushed land equality before landlords drove them off"
           }
         ],
         "context": [
           {
-            "hint": "Key link",
-            "bullet": "Soldiers demanded voting rights; Diggers ploughed shared common land."
+            "hint": "Political awakening",
+            "bullet": "Wartime pamphlets and army debates let ordinary soldiers question inherited power openly for the first time"
           }
         ],
         "stems": [
           {
-            "badge": "KEY CLUE",
-            "stem": "Putney Debates and Digger Fields mattered in this enquiry because..."
+            "badge": "LEVELLER DEMANDS",
+            "stem": "During the 1647 Putney Debates, Levellers like Colonel Rainsborough argued that..."
+          },
+          {
+            "badge": "DIGGER EQUALITY",
+            "stem": "Gerrard Winstanley’s Diggers went even further than Levellers in April 1649 by..."
           }
         ],
-        "watch_out": "",
-        "curated": true,
+        "watch_out": "Levellers pushed for wider male voting and fair laws, whereas Diggers challenged private land ownership by farming common land.",
         "prose_hash": "bea0ad9048",
         "prose_fp": "abd555a7",
         "question_hash": "5175b98b60"
       },
       {
         "stage": 3,
+        "curated": true,
         "passage": [
           {
-            "hint": "Opening fact",
-            "bullet": "Ordinary women stepped just as boldly into wartime politics, turning old ideas of obedience upside down"
+            "hint": "Wartime print & work",
+            "bullet": "With husbands away or jailed, women ran farms, defended towns, and printed pamphlets → stepped boldly into public politics"
           },
           {
-            "hint": "Key detail",
-            "bullet": "They demanded freedom for jailed leaders and equal legal protection"
+            "hint": "May 1649 Women’s Petition",
+            "bullet": "Katherine Chidley and Elizabeth Lilburne led women to Westminster → demanded freed leaders and equal legal protection"
           },
           {
-            "hint": "Why it mattered",
-            "bullet": "MPs scoffed and told them to go home and wash dishes"
+            "hint": "Equal interest in Christ",
+            "bullet": "Told by mocking MPs to wash dishes, women claimed equal interest in Christ → forced voices onto Parliament’s record"
           }
         ],
         "context": [
           {
-            "hint": "Key link",
-            "bullet": "Women petitioners argued for equal freedoms before God and Parliament."
+            "hint": "Challenging obedience",
+            "bullet": "Although women did not win the vote in 1649, organised petitioning broke old rules silencing women in politics"
           }
         ],
         "stems": [
           {
-            "badge": "KEY CLUE",
-            "stem": "Women Enter the Streets and Print mattered in this enquiry because..."
+            "badge": "PUBLIC PETITIONING",
+            "stem": "In May 1649, London women led by Katherine Chidley and Elizabeth Lilburne claimed a political voice by..."
+          },
+          {
+            "badge": "DEFYING MPS",
+            "stem": "When MPs dismissed their petition, the women refused to leave and insisted..."
           }
         ],
         "watch_out": "",
-        "curated": true,
         "prose_hash": "2da829c42f",
         "prose_fp": "797e571a",
         "question_hash": "907a1510e5"
       },
       {
         "stage": 4,
+        "curated": true,
         "passage": [
           {
-            "hint": "Opening fact",
-            "bullet": "From captivity in 1648, he secretly backed a Scottish invasion to ignite a second civil war across Britain"
+            "hint": "1648 second civil war",
+            "bullet": "Charles backed a 1648 Scottish invasion from captivity → army leaders called him a man of blood who broke peace"
           },
           {
-            "hint": "Key detail",
-            "bullet": "Bitter army chiefs now called him “that man of blood,” convinced the King would never keep peace"
+            "hint": "Colonel Pride’s Purge",
+            "bullet": "In December 1648 Colonel Thomas Pride barred moderate MPs → left a small Rump Parliament willing to try Charles"
           },
           {
-            "hint": "Why it mattered",
-            "bullet": "Wasting no time, soldiers seized control of Parliament itself"
+            "hint": "Westminster Hall trial",
+            "bullet": "In January 1649 Charles rejected the court’s authority → judges convicted him and fifty-nine men signed his death warrant"
           }
         ],
         "context": [
           {
-            "hint": "Key link",
-            "bullet": "Soldiers purged moderate MPs; fifty-nine signed the death warrant."
+            "hint": "Why MPs were purged",
+            "bullet": "Most MPs still wanted a peace deal with Charles → army chiefs removed moderates so a trial could pass"
           }
         ],
         "stems": [
           {
-            "badge": "KEY CLUE",
-            "stem": "Pride’s Purge and a King on Trial mattered in this enquiry because..."
+            "badge": "SECOND CIVIL WAR",
+            "stem": "Army commanders lost all patience with Charles I in 1648 after he..."
+          },
+          {
+            "badge": "PRIDE’S PURGE",
+            "stem": "Soldiers carried out Pride’s Purge in December 1648 so that..."
           }
         ],
-        "watch_out": "",
-        "curated": true,
+        "watch_out": "Parliament did not all vote to try Charles — soldiers first barred moderate MPs in Pride’s Purge to create the Rump.",
         "prose_hash": "349c3776f8",
         "prose_fp": "e4c56f97",
         "question_hash": "f851d888a5"
       },
       {
         "stage": 5,
+        "curated": true,
         "passage": [
           {
-            "hint": "Opening fact",
-            "bullet": "A stunned groan rolled across the packed crowd"
+            "hint": "30 January 1649 regicide",
+            "bullet": "Charles I died by regicide outside Whitehall on 30 January 1649 → stunned crowds and shocked European royal courts"
           },
           {
-            "hint": "Key detail",
-            "bullet": "Shockwaves raced across Britain and royal courts in Europe, where killing an anointed king seemed unthinkable"
+            "hint": "Commonwealth republic",
+            "bullet": "Parliament abolished monarchy and the House of Lords → proclaimed England a Commonwealth republic without a king"
           },
           {
-            "hint": "Why it mattered",
-            "bullet": "Parliament abolished both the monarchy and the House of Lords, proclaiming England a Commonwealth republic ruled without a king"
+            "hint": "Scotland crowns Charles II",
+            "bullet": "Scotland quickly crowned Charles’s son as Charles II → pulled all three kingdoms straight back into war"
           }
         ],
         "context": [
           {
-            "hint": "Key link",
-            "bullet": "Regicide created the Commonwealth and angered Scotland and Ireland."
+            "hint": "Unfinished revolution",
+            "bullet": "Executing the King settled one war yet sparked fresh battles over who should rule Britain next"
           }
         ],
         "stems": [
           {
-            "badge": "KEY CLUE",
-            "stem": "Whitehall Execution and Republic mattered in this enquiry because..."
+            "badge": "COMMONWEALTH REPUBLIC",
+            "stem": "Immediately after Charles I’s execution on 30 January 1649, Parliament transformed England’s government by..."
+          },
+          {
+            "badge": "SCOTTISH BACKLASH",
+            "stem": "Regicide also triggered fresh conflict across Britain because Scotland..."
           }
         ],
         "watch_out": "",
-        "curated": true,
         "prose_hash": "b2855e73a9",
         "prose_fp": "c9339174",
         "question_hash": "925cb4fdab"
@@ -517,170 +581,190 @@
     "l4_witchcraft_craze_1645_1647": [
       {
         "stage": 1,
+        "curated": true,
         "passage": [
           {
-            "hint": "Opening fact",
-            "bullet": "Frightened villagers searched close to home for invisible enemies and tried to shield their cottages quietly"
+            "hint": "Shattered village courts",
+            "bullet": "Civil war broke regular courts and parish routines in East Anglia → left local quarrels unchecked"
           },
           {
-            "hint": "Key detail",
-            "bullet": "Many buried brown glazed “witch bottles” packed with bent pins and hair beneath hearths to block bad luck"
+            "hint": "Taxes, sickness & harvests",
+            "bullet": "Villagers suffered heavy war taxes, marching soldiers, failed harvests, and sickness → hunted invisible enemies nearby"
           },
           {
-            "hint": "Why it mattered",
-            "bullet": "As fiery preachers warned that the Devil walked free in wartime, old neighbourly grudges turned into deadly fear"
+            "hint": "Witch bottles & sermons",
+            "bullet": "Families buried pin-filled witch bottles while preachers warned of the Devil → turned old grudges into deadly fear"
           }
         ],
         "context": [
           {
-            "hint": "Key link",
-            "bullet": "War disrupted parish courts while hardship stoked village suspicion."
+            "hint": "Wartime breakdown",
+            "bullet": "East Anglia paid heavy Parliament war taxes → proved civilian panic flared even far from front-line battles"
           }
         ],
         "stems": [
           {
-            "badge": "KEY CLUE",
-            "stem": "Wartime Fear in Eastern Villages mattered in this enquiry because..."
+            "badge": "WARTIME HARDSHIP",
+            "stem": "Civil war made East Anglian villages quick to suspect witches in 1645 because..."
+          },
+          {
+            "badge": "BROKEN COURTS",
+            "stem": "Without steady peacetime courts and parish routines, old village grudges..."
           }
         ],
         "watch_out": "",
-        "curated": true,
         "prose_hash": "024d5d9604",
         "prose_fp": "a779a792",
         "question_hash": "6685530f1f"
       },
       {
         "stage": 2,
+        "curated": true,
         "passage": [
           {
-            "hint": "Opening fact",
-            "bullet": "Long before East Anglia panicked in 1645, fear of witchcraft carried powerful backing straight from the throne"
+            "hint": "1590 North Berwick storms",
+            "bullet": "Storms near James VI’s ship from Denmark in 1590 sparked Scotland’s North Berwick trials → backed hunts from the throne"
           },
           {
-            "hint": "Key detail",
-            "bullet": "When James inherited England in 1603, London printers quickly reprinted his book"
+            "hint": "1597 Daemonologie book",
+            "bullet": "James printed Daemonologie in 1597 calling witches slaves of the Devil → spread royal backing for witch trials"
           },
           {
-            "hint": "Why it mattered",
-            "bullet": "Parliament followed in 1604 with a stricter Witchcraft Act making pacts with evil spirits a hanging crime"
+            "hint": "1604 Witchcraft Act",
+            "bullet": "London reprinted Daemonologie in 1603 and Parliament passed the 1604 Witchcraft Act → made spirit pacts a hanging crime"
           }
         ],
         "context": [
           {
-            "hint": "Key link",
-            "bullet": "James VI’s Daemonologie and the 1604 Act backed harsh trials."
+            "hint": "Scottish vs English courts",
+            "bullet": "Scottish courts tortured suspects more freely and executed far more people than English juries"
           }
         ],
         "stems": [
           {
-            "badge": "KEY CLUE",
-            "stem": "A King’s Book Across Two Nations mattered in this enquiry because..."
+            "badge": "ROYAL AUTHORITY",
+            "stem": "King James VI’s 1597 book Daemonologie fuelled witch trials in Scotland and England by..."
+          },
+          {
+            "badge": "1604 STATUTE",
+            "stem": "Once James took the English throne, Parliament hardened the law in 1604 by..."
           }
         ],
-        "watch_out": "",
-        "curated": true,
+        "watch_out": "Witch beliefs were not just village gossip — a sitting king wrote Daemonologie and backed England’s 1604 hanging law.",
         "prose_hash": "9b2ae8d0bd",
         "prose_fp": "9ef12bfb",
         "question_hash": "4688759e62"
       },
       {
         "stage": 3,
+        "curated": true,
         "passage": [
           {
-            "hint": "Opening fact",
-            "bullet": "Calling themselves expert witchfinders , they took cash fees plus food and lodgings from frightened town councils"
+            "hint": "Hopkins & Stearne fees",
+            "bullet": "Matthew Hopkins and John Stearne took cash fees, food, and lodgings from towns → profit fed the panic"
           },
           {
-            "hint": "Key detail",
-            "bullet": "Their hunts targeted poor, elderly, single women lacking money or family defenders"
+            "hint": "Vulnerable elderly widows",
+            "bullet": "Hunters targeted poor, elderly, single women like one-legged widow Elizabeth Clarke → victims lacked money or defenders"
           },
           {
-            "hint": "Why it mattered",
-            "bullet": "Cold, hungry, and broken, Clarke named animal familiars and local neighbours, spreading fresh panic down nearby roads"
+            "hint": "Sleepless watching & ponds",
+            "bullet": "Days of sleepless watching, mark searches, and pond tests broke Clarke → pushed her to name animal familiars"
           }
         ],
         "context": [
           {
-            "hint": "Key link",
-            "bullet": "Self-styled Witchfinder Hopkins used sleepless watching on poor elderly women."
+            "hint": "Exhaustion as torture",
+            "bullet": "English law barred formal rack torture, so witchfinders broke suspects using sleep loss, hunger, and cold"
           }
         ],
         "stems": [
           {
-            "badge": "KEY CLUE",
-            "stem": "Hopkins, Stearne, and Elizabeth Clarke mattered in this enquiry because..."
+            "badge": "SLEEPLESS WATCHING",
+            "stem": "Elizabeth Clarke was pushed into naming animal imps in Manningtree because searchers..."
+          },
+          {
+            "badge": "PROFIT & TARGETING",
+            "stem": "Matthew Hopkins and John Stearne mainly targeted poor elderly women like Clarke because..."
           }
         ],
         "watch_out": "",
-        "curated": true,
         "prose_hash": "be7885774e",
         "prose_fp": "e95f3978",
         "question_hash": "8acf51292f"
       },
       {
         "stage": 4,
+        "curated": true,
         "passage": [
           {
-            "hint": "Opening fact",
-            "bullet": "Cheap printed pamphlets quickly turned local village gossip into dramatic national pictures"
+            "hint": "1647 Discovery of Witches",
+            "bullet": "Hopkins printed The Discovery of Witches in May 1647 to defend fees → turned gossip into national propaganda"
           },
           {
-            "hint": "Key detail",
-            "bullet": "Its woodcut showed horned imps named “Vinegar Tom” and “Pyewackett” beside seated women to convince doubtful readers"
+            "hint": "Named animal woodcuts",
+            "bullet": "Woodcuts pictured horned imps like Vinegar Tom and Pyewackett beside women → convinced doubtful readers familiars existed"
           },
           {
-            "hint": "Why it mattered",
-            "bullet": "Even after Hopkins died of illness in August 1647, paid hunts did not disappear across Britain"
+            "hint": "1650 Newcastle pricker",
+            "bullet": "Newcastle paid a Scottish pricker twenty shillings per guilty verdict in 1650 → led to sixteen hangings"
           }
         ],
         "context": [
           {
-            "hint": "Key link",
-            "bullet": "1647 woodcuts and Newcastle’s paid pricker kept panic spreading."
+            "hint": "Cross-border panic",
+            "bullet": "Hiring a Scottish pricker in northern England proved profit-driven witch hunts crossed borders easily"
           }
         ],
         "stems": [
           {
-            "badge": "KEY CLUE",
-            "stem": "Woodcuts, Imps, and Newcastle mattered in this enquiry because..."
+            "badge": "CHEAP PRINT",
+            "stem": "Cheap pamphlets and woodcuts like Hopkins’s 1647 Discovery of Witches spread witch panics by..."
+          },
+          {
+            "badge": "PAID VERDICTS",
+            "stem": "The 1650 Newcastle trials show that cash incentives kept hunts alive after Hopkins’s death because..."
           }
         ],
         "watch_out": "",
-        "curated": true,
         "prose_hash": "51834216bc",
         "prose_fp": "4f744672",
         "question_hash": "02cf34de47"
       },
       {
         "stage": 5,
+        "curated": true,
         "passage": [
           {
-            "hint": "Opening fact",
-            "bullet": "Across 1645 to 1647, over one hundred people died in England’s worst witchcraft panic, far beyond normal peacetime trials"
+            "hint": "Bury St Edmunds hangings",
+            "bullet": "Eighteen hanged at Bury St Edmunds and over one hundred died across 1645–1647 → pamphlets reveal wartime panic"
           },
           {
-            "hint": "Key detail",
-            "bullet": "Surviving pamphlets show wartime fear, cheap print, and paid hunters across England and Scotland"
+            "hint": "Vicar John Gaule’s protest",
+            "bullet": "In 1646 vicar John Gaule preached sleepless watching left old women weary of life → exposed hidden cruelty"
           },
           {
-            "hint": "Why it mattered",
-            "bullet": "Yet forced words still silence the true voices of frightened, innocent villagers who never wrote their own story"
+            "hint": "Silenced innocent voices",
+            "bullet": "Forced confession tracts reflected interrogators’ words → hide the true voices of frightened, innocent villagers"
           }
         ],
         "context": [
           {
-            "hint": "Key link",
-            "bullet": "Gaule exposed cruelty; pamphlets show fear yet silence victims."
+            "hint": "Courts restored order",
+            "bullet": "Once regular assize judges resumed control after civil war ended, mass witch hunts faded rapidly"
           }
         ],
         "stems": [
           {
-            "badge": "KEY CLUE",
-            "stem": "Bury St Edmunds and Gaule’s Protest mattered in this enquiry because..."
+            "badge": "WHAT PAMPHLETS REVEAL",
+            "stem": "Surviving 1645–1647 pamphlets reveal how wartime fear and paid hunters worked by showing..."
+          },
+          {
+            "badge": "WHAT PAMPHLETS HIDE",
+            "stem": "However, trial pamphlets hide the truth about accused villagers because..."
           }
         ],
-        "watch_out": "",
-        "curated": true,
+        "watch_out": "Never read a 1645 confession as willing truth — interrogators shaped questions and broke suspects through days without sleep.",
         "prose_hash": "460fa55069",
         "prose_fp": "8b2d28dd",
         "question_hash": "87236b287f"
@@ -689,166 +773,190 @@
     "l5_cromwell_ireland_and_republic": [
       {
         "stage": 1,
+        "curated": true,
         "passage": [
           {
-            "hint": "Opening fact",
-            "bullet": "Weeks after Charles I’s execution in January 1649, England’s young republic stood ringed by hostile armies"
+            "hint": "Hostile royalist ring",
+            "bullet": "Scotland crowned Charles II while Irish Royalists joined Catholic Confederates → Parliament feared invasion from Ireland"
           },
           {
-            "hint": "Key detail",
-            "bullet": "Scotland proclaimed his son Charles II king, while Irish Royalists joined Catholic Confederate troops across the Irish Sea"
+            "hint": "1641 massacre fears",
+            "bullet": "MPs recalled wild 1641 pamphlets blaming Irish Catholics for mass killings → drove Puritan zeal for revenge"
           },
           {
-            "hint": "Why it mattered",
-            "bullet": "Parliament feared a royalist army pouring out of Ireland back into England"
+            "hint": "Back pay & Irish land",
+            "bullet": "London owed troops back pay and promised Irish estates → Cromwell sailed to Dublin in August 1649 with 12,000 men"
           }
         ],
         "context": [
           {
-            "hint": "Key link",
-            "bullet": "Scotland crowned Charles II and Irish Royalists threatened invasion."
+            "hint": "Protecting the republic",
+            "bullet": "Months after regicide, England’s young republic felt ringed by enemies and saw Ireland as an urgent threat"
           }
         ],
         "stems": [
           {
-            "badge": "KEY CLUE",
-            "stem": "Threat Across the Seas mattered in this enquiry because..."
+            "badge": "MILITARY THREAT",
+            "stem": "Parliament sent Oliver Cromwell to Ireland in August 1649 because MPs feared..."
+          },
+          {
+            "badge": "RELIGION & PAY",
+            "stem": "Alongside military fear, Cromwell’s expedition was driven by..."
           }
         ],
         "watch_out": "",
-        "curated": true,
         "prose_hash": "98a250b4e2",
         "prose_fp": "0dd00d45",
         "question_hash": "8a253428c3"
       },
       {
         "stage": 2,
+        "curated": true,
         "passage": [
           {
-            "hint": "Opening fact",
-            "bullet": "Heavy siege cannons battered Ireland’s eastern towns through autumn 1649"
+            "hint": "September 1649 Drogheda",
+            "bullet": "On 11 September 1649 Cromwell stormed Drogheda with no quarter → roughly three thousand troops, priests, and townsfolk died"
           },
           {
-            "hint": "Key detail",
-            "bullet": "On 11 September, Cromwell stormed Drogheda and ordered no quarter once its walls fell"
+            "hint": "Wexford & terror strategy",
+            "bullet": "Wexford suffered a bloody sack in October → Cromwell claimed terror would force other towns to surrender fast"
           },
           {
-            "hint": "Why it mattered",
-            "bullet": "Roughly three thousand garrison troops, surrendering men, priests, and townsfolk died"
+            "hint": "1652 Irish Settlement Act",
+            "bullet": "The 1652 Settlement Act stripped Catholic estates and drove families west to Connaught → scarred Ireland for generations"
           }
         ],
         "context": [
           {
-            "hint": "Key link",
-            "bullet": "No-quarter storming of Drogheda and 1652 land seizures left deep Irish bitterness."
+            "hint": "Lasting land loss",
+            "bullet": "Handing fertile estates to English soldiers and investors reshaped Irish society far longer than the siege itself"
           }
         ],
         "stems": [
           {
-            "badge": "KEY CLUE",
-            "stem": "Drogheda, Wexford, and Lost Irish Land mattered in this enquiry because..."
+            "badge": "DROGHEDA & WEXFORD",
+            "stem": "During autumn 1649, Cromwell’s sieges at Drogheda and Wexford shocked Ireland because..."
+          },
+          {
+            "badge": "1652 SETTLEMENT ACT",
+            "stem": "After fighting ended, the 1652 Irish Settlement Act reshaped Ireland for generations by..."
           }
         ],
-        "watch_out": "",
-        "curated": true,
+        "watch_out": "Both Drogheda’s bloodshed and the 1652 land seizures explain why Cromwell remains so bitterly remembered in Ireland.",
         "prose_hash": "ed0210cc33",
         "prose_fp": "f4f0d634",
         "question_hash": "e8e540565a"
       },
       {
         "stage": 3,
+        "curated": true,
         "passage": [
           {
-            "hint": "Opening fact",
-            "bullet": "Cromwell marched north in summer 1650 to stop Charles II invading England"
+            "hint": "September 1650 Dunbar",
+            "bullet": "Outnumbered at Dunbar on 3 September 1650, Cromwell struck at dawn in rain → broke Scotland’s Covenanter army"
           },
           {
-            "hint": "Key detail",
-            "bullet": "By the sword, London achieved the union James I had failed to win peacefully in 1603"
+            "hint": "September 1651 Worcester",
+            "bullet": "At Worcester on 3 September 1651, Cromwell shattered Charles II’s Scottish army → ended major field battles"
+          },
+          {
+            "hint": "Forced union by garrisons",
+            "bullet": "Victory brought England, Wales, Scotland, and Ireland under one London rule backed by garrisons → forced union by sword"
           }
         ],
         "context": [
           {
-            "hint": "Key link",
-            "bullet": "Victories in 1650–51 forcibly joined England, Scotland, and Ireland."
+            "hint": "Union by the sword",
+            "bullet": "Unlike 1603’s shared king with separate parliaments, the 1650s Commonwealth enforced direct rule from London"
           }
         ],
         "stems": [
           {
-            "badge": "KEY CLUE",
-            "stem": "Dunbar, Worcester, and Forced Union mattered in this enquiry because..."
+            "badge": "DUNBAR & WORCESTER",
+            "stem": "Cromwell’s victories at Dunbar in 1650 and Worcester in 1651 ended royalist resistance by..."
+          },
+          {
+            "badge": "FORCED UNION",
+            "stem": "By 1651, these military wins united all Three Kingdoms under London’s control because..."
           }
         ],
         "watch_out": "",
-        "curated": true,
         "prose_hash": "1675d4dd1b",
         "prose_fp": "6c72fc12",
         "question_hash": "e8a491e0b3"
       },
       {
         "stage": 4,
+        "curated": true,
         "passage": [
           {
-            "hint": "Opening fact",
-            "bullet": "Back in London, angry army chiefs lost patience with the slow Rump Parliament"
+            "hint": "1653 Rump dismissed",
+            "bullet": "Cromwell cleared the Rump Parliament with soldiers in April 1653 → became Lord Protector under a written plan"
           },
           {
-            "hint": "Key detail",
-            "bullet": "His Protectorate later policed England’s counties through strict army Major-Generals"
+            "hint": "County Major-Generals",
+            "bullet": "Army Major-Generals policed counties and enforced bans on theatres, maypoles, and Christmas feasts → made rule strict"
           },
           {
-            "hint": "Why it mattered",
-            "bullet": "Yet Cromwell refused the crown in 1657 and widened toleration for Baptists and Quakers"
+            "hint": "Crown refused & toleration",
+            "bullet": "Yet Cromwell refused the crown in 1657, tolerated Baptists and Quakers, and allowed Jewish worship in London in 1656"
           }
         ],
         "context": [
           {
-            "hint": "Key link",
-            "bullet": "Major-Generals enforced Puritan bans yet widened Protestant and Jewish toleration."
+            "hint": "Earlier Puritan bans",
+            "bullet": "Parliament passed theatre and Christmas bans in the 1640s before Cromwell’s Major-Generals enforced them strictly"
           }
         ],
         "stems": [
           {
-            "badge": "KEY CLUE",
-            "stem": "Lord Protector and Religious Liberty mattered in this enquiry because..."
+            "badge": "MILITARY CONTROL",
+            "stem": "As Lord Protector after 1653, Cromwell relied on army power by..."
+          },
+          {
+            "badge": "RELIGIOUS TOLERATION",
+            "stem": "However, Cromwell’s rule was not purely repressive because he..."
           }
         ],
-        "watch_out": "",
-        "curated": true,
+        "watch_out": "Parliament passed theatre and Christmas bans in the 1640s — Cromwell did not invent them, though Major-Generals enforced them.",
         "prose_hash": "78e8b9db6f",
         "prose_fp": "51c3259e",
         "question_hash": "ca43ac6ae6"
       },
       {
         "stage": 5,
+        "curated": true,
         "passage": [
           {
-            "hint": "Opening fact",
-            "bullet": "Days after a fierce storm battered London, Cromwell died on 3 September 1658, the anniversary of Dunbar and Worcester"
+            "hint": "1658 death & collapse",
+            "bullet": "Cromwell died on 3 September 1658 and Richard’s Protectorate fell in eight months → showed rule rested on Cromwell"
           },
           {
-            "hint": "Key detail",
-            "bullet": "Power passed to his son Richard, whose weak Protectorate fell apart by May 1659"
+            "hint": "Tyrant verdict",
+            "bullet": "Irish memory and Royalist books highlight Drogheda, 1652 land seizures, and military force → brand him a harsh tyrant"
           },
           {
-            "hint": "Why it mattered",
-            "bullet": "Watching England’s republic collapse in eight months helps explain why every later interpretation splits so sharply"
+            "hint": "Reluctant reformer verdict",
+            "bullet": "Warmer accounts highlight ending civil war, refusing the crown in 1657, and widening Protestant and Jewish worship"
           }
         ],
         "context": [
           {
-            "hint": "Key link",
-            "bullet": "1659 collapse exposed two clashing verdicts on tyrant vs reformer."
+            "hint": "Dublin vs London",
+            "bullet": "Writers reach opposite verdicts depending on whether they focus on Irish devastation or English constitutional debates"
           }
         ],
         "stems": [
           {
-            "badge": "KEY CLUE",
-            "stem": "Death in 1658 and Two Bitter Verdicts mattered in this enquiry because..."
+            "badge": "CRITICAL VIEW",
+            "stem": "Accounts shaped by Irish and Royalist memory judge Cromwell harshly because they focus on..."
+          },
+          {
+            "badge": "SYMPATHETIC VIEW",
+            "stem": "By contrast, warmer accounts defend Cromwell’s record by pointing to..."
           }
         ],
-        "watch_out": "",
-        "curated": true,
+        "watch_out": "Accounts split because writers weigh Ireland’s devastation against England’s order and religious toleration differently.",
         "prose_hash": "7c23e79bf6",
         "prose_fp": "4d2bc7da",
         "question_hash": "1b61a5dc1f"
@@ -857,170 +965,190 @@
     "l6_restoration_plague_fire_1689": [
       {
         "stage": 1,
+        "curated": true,
         "passage": [
           {
-            "hint": "Opening fact",
-            "bullet": "Tired of army rule after Richard Cromwell’s weak government collapsed, General George Monck helped arrange the Restoration "
+            "hint": "1660 Declaration of Breda",
+            "bullet": "General Monck helped restore Charles II in May 1660 → Charles promised broad pardons in the Declaration of Breda"
           },
           {
-            "hint": "Key detail",
-            "bullet": "Inside his Declaration of Breda, Charles promised generous pardon to most former enemies"
+            "hint": "Lords, bishops & playhouses",
+            "bullet": "Parliament restored the House of Lords, bishops, and playhouses → executed surviving men who signed Charles I’s death warrant"
           },
           {
-            "hint": "Why it mattered",
-            "bullet": "Parliament restored the House of Lords, bishops, and lively playhouses shut since the 1640s"
+            "hint": "MPs kept tax control",
+            "bullet": "MPs guarded regular royal taxes tightly → Charles II never regained his father’s unchecked royal power"
           }
         ],
         "context": [
           {
-            "hint": "Key link",
-            "bullet": "Monarchy and theatres returned in 1660, yet MPs guarded tax power."
+            "hint": "Shared settlement",
+            "bullet": "Parliament invited Charles II home rather than losing a war → Crown and Commons had to share power"
           }
         ],
         "stems": [
           {
-            "badge": "KEY CLUE",
-            "stem": "The Restoration of Charles II mattered in this enquiry because..."
+            "badge": "WHAT RETURNED",
+            "stem": "During the May 1660 Restoration, old institutions returned when Parliament brought back..."
+          },
+          {
+            "badge": "PARLIAMENT’S POWER",
+            "stem": "However, Charles II’s monarchy was no longer unchecked because MPs kept..."
           }
         ],
         "watch_out": "",
-        "curated": true,
         "prose_hash": "041ddf5017",
         "prose_fp": "0908676d",
         "question_hash": "b63a4a7323"
       },
       {
         "stage": 2,
+        "curated": true,
         "passage": [
           {
-            "hint": "Opening fact",
-            "bullet": "Bold red crosses and the words “Lord have mercy upon us” warned Londoners past locked doors in summer 1665"
+            "hint": "Rich fled to Oxford",
+            "bullet": "Wealthy nobles fled west to Oxford during summer 1665 → escaped London’s worst crowded plague lanes"
           },
           {
-            "hint": "Key detail",
-            "bullet": "Plague swept through cramped, warm lanes across the city"
+            "hint": "Poor locked inside",
+            "bullet": "Poor families stayed inside city walls where watchmen bolted sick homes shut forty days → suffered heaviest deaths"
           },
           {
-            "hint": "Why it mattered",
-            "bullet": "Rich nobles fled west to Oxford, while poor families stayed trapped inside London’s walls"
+            "hint": "68,596 Bills of Mortality",
+            "bullet": "Bills of Mortality hit 7,165 deaths in one September week and 68,596 across 1665 → Pepys recorded empty streets"
           }
         ],
         "context": [
           {
-            "hint": "Key link",
-            "bullet": "1665 plague killed 68,596 officially while rich court fled."
+            "hint": "Wealth and survival",
+            "bullet": "Country estates and travel funds decided who escaped London and who remained trapped in quarantined parishes"
           }
         ],
         "stems": [
           {
-            "badge": "KEY CLUE",
-            "stem": "The Great Plague of London mattered in this enquiry because..."
+            "badge": "CLASS DIVIDE",
+            "stem": "Wealth sharply shaped survival during the 1665 Great Plague because rich nobles..."
+          },
+          {
+            "badge": "QUARANTINE & TOLL",
+            "stem": "By contrast, poorer Londoners suffered far heavier losses when..."
           }
         ],
         "watch_out": "",
-        "curated": true,
         "prose_hash": "f98b8a8010",
         "prose_fp": "12cecef5",
         "question_hash": "0052914b10"
       },
       {
         "stage": 3,
+        "curated": true,
         "passage": [
           {
-            "hint": "Opening fact",
-            "bullet": "Before dawn on 2 September 1666, sparks leapt from Thomas Farriner’s bakery in Pudding Lane"
+            "hint": "Pudding Lane fire",
+            "bullet": "Fire from Thomas Farriner’s bakery on 2 September 1666 burnt 13,200 homes and 87 churches → exposed timber risks"
           },
           {
-            "hint": "Key detail",
-            "bullet": "Dry wood, stored tar, and a fierce east wind drove flames across London for four days"
+            "hint": "Wren’s avenues rejected",
+            "bullet": "MPs rejected Christopher Wren’s grand street grid to protect private land plots → kept medieval street lines"
           },
           {
-            "hint": "Why it mattered",
-            "bullet": "When smoke cleared, 13,200 houses and 87 churches lay in ruins, including Old St Paul’s Cathedral"
+            "hint": "1667 brick & stone law",
+            "bullet": "The 1667 Rebuilding Act banned wooden fronts and required brick and stone → built a safer, fire-resistant city"
           }
         ],
         "context": [
           {
-            "hint": "Key link",
-            "bullet": "1666 fire destroyed 13,200 homes; 1667 Act required brick and stone."
+            "hint": "Limits of rebuilding",
+            "bullet": "Protecting property plots kept London’s old street layout while transforming its walls from wood to brick"
           }
         ],
         "stems": [
           {
-            "badge": "KEY CLUE",
-            "stem": "The Great Fire and Brick Streets mattered in this enquiry because..."
+            "badge": "SAFER MATERIALS",
+            "stem": "After the 1666 Great Fire, the 1667 Rebuilding Act changed London’s streets by..."
+          },
+          {
+            "badge": "PROTECTED PLOTS",
+            "stem": "However, MPs limited Christopher Wren’s redesign because they wanted to protect..."
           }
         ],
-        "watch_out": "",
-        "curated": true,
+        "watch_out": "Christopher Wren rebuilt St Paul’s and churches, but MPs rejected his wider plan to redraw all of London’s street plots.",
         "prose_hash": "216114a086",
         "prose_fp": "400d4449",
         "question_hash": "9e5a472293"
       },
       {
         "stage": 4,
+        "curated": true,
         "passage": [
           {
-            "hint": "Opening fact",
-            "bullet": "When Charles II died, his Catholic brother James II kept a peacetime army and appointed Catholic officers"
+            "hint": "James II bypasses laws",
+            "bullet": "Catholic king James II kept a peacetime army and bypassed anti-Catholic laws → alarmed Protestants across Britain"
           },
           {
-            "hint": "Key detail",
-            "bullet": "He used royal declarations to bypass Parliament’s anti-Catholic laws, alarming Protestants across Britain"
+            "hint": "June 1688 Catholic heir",
+            "bullet": "In June 1688 James’s queen bore a Catholic son → threatened a lasting Catholic royal line"
           },
           {
-            "hint": "Why it mattered",
-            "bullet": "First, his queen bore a Catholic son, threatening a lasting Catholic line"
+            "hint": "Seven Bishops & Brixham",
+            "bullet": "Juries freed the Seven Bishops → nobles invited William of Orange, who landed at Brixham on 5 November 1688"
           }
         ],
         "context": [
           {
-            "hint": "Key link",
-            "bullet": "Seven Bishops trial and Catholic heir led nobles to invite William."
+            "hint": "Symbolic 5 November",
+            "bullet": "Landing on Gunpowder Plot anniversary day linked William directly to defending Protestant parliamentary rule"
           }
         ],
         "stems": [
           {
-            "badge": "KEY CLUE",
-            "stem": "James II and the Dutch Fleet mattered in this enquiry because..."
+            "badge": "SUSPENDING LAWS",
+            "stem": "English nobles grew alarmed under James II after 1685 because he..."
+          },
+          {
+            "badge": "JUNE 1688 SHOCKS",
+            "stem": "Two June 1688 events pushed nobles to invite William of Orange when..."
           }
         ],
         "watch_out": "",
-        "curated": true,
         "prose_hash": "de0d32b6ce",
         "prose_fp": "909443c9",
         "question_hash": "97452884a1"
       },
       {
         "stage": 5,
+        "curated": true,
         "passage": [
           {
-            "hint": "Opening fact",
-            "bullet": "Eight months earlier, Scotland passed its own Claim of Right in April 1689, ending royal bishops there"
+            "hint": "1689 Bill of Rights",
+            "bullet": "England’s Bill of Rights and Scotland’s Claim of Right barred unchecked taxing, armies, and bishops → limited royal power"
           },
           {
-            "hint": "Key detail",
-            "bullet": "Outside Westminster, however, bloody fighting struck Highland Scotland and Ireland at the Boyne in 1690"
+            "hint": "Highland & Boyne violence",
+            "bullet": "Bloody fighting struck Highland Scotland and Ireland at the Boyne in 1690 → shift was not bloodless across realms"
           },
           {
-            "hint": "Why it mattered",
-            "bullet": "Weighing 1660 against 1689 reveals major change standing beside deep continuity"
+            "hint": "Elite control remained",
+            "bullet": "Wealthy landowners still ran Parliament while ordinary people lacked votes → signed royal limits stood beside social limits"
           }
         ],
         "context": [
           {
-            "hint": "Key link",
-            "bullet": "1689 laws ended Divine Right, while war hit Ireland and Highland Scotland."
+            "hint": "From 1603 to 1689",
+            "bullet": "Between James I’s 1603 Divine Right and 1689’s signed limits, unchecked royal power ended before the 1707 Union"
           }
         ],
         "stems": [
           {
-            "badge": "KEY CLUE",
-            "stem": "Bill of Rights, Three Kingdoms, and 1689 mattered in this enquiry because..."
+            "badge": "ROYAL LIMITS",
+            "stem": "Between 1660 and December 1689, royal power changed permanently because the Bill of Rights and Claim of Right..."
+          },
+          {
+            "badge": "WHAT STAYED THE SAME",
+            "stem": "Yet much remained unchanged for ordinary people across Britain and Ireland because..."
           }
         ],
-        "watch_out": "",
-        "curated": true,
+        "watch_out": "Calling 1688–1689 bloodless fits Westminster only — fierce fighting struck Highland Scotland and Ireland at the Boyne in 1690.",
         "prose_hash": "2c4d4fb08e",
         "prose_fp": "4c61c247",
         "question_hash": "8063a380c1"

@@ -1430,8 +1430,19 @@ function renderCustomDecolonisationMatrixPreview(r) {
 }
 
 function renderRegimeComparisonMatrixPreview(r) {
-  const cols = Array.isArray(r.columns) ? r.columns : ['Dimension', 'Regime 1', 'Regime 2', 'Regime 3'];
   const rows = Array.isArray(r.rows) ? r.rows : [];
+  const rawCols = Array.isArray(r.columns) ? r.columns : ['Dimension', 'Regime 1', 'Regime 2', 'Regime 3'];
+  const hasThreeEntityColsOnly =
+    rawCols.length === 3 &&
+    rows.some(
+      (row) =>
+        (Array.isArray(row?.cells) && row.cells.length >= 3) ||
+        row?.c3 !== undefined,
+    );
+  const cols = hasThreeEntityColsOnly
+    ? [r.rowColumnLabel || 'Question', ...rawCols]
+    : rawCols;
+  const dataColCount = Math.max(2, cols.length - 1);
   return `
     <div>
       ${r.step1Heading ? `<div style="font-size: 0.76rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.03em; color: #9a3412; margin-bottom: 6px;">${esc(r.step1Heading)}</div>` : ''}
@@ -1451,7 +1462,7 @@ function renderRegimeComparisonMatrixPreview(r) {
                 <td class="ks3-tlab-rowhead" data-label="${esc(cols[0])}">${esc(row.label)}</td>
                 ${buildMatrixCellMarkup(`r${idx}_c1`, row.c1 || '', cols[1] || 'Column 1')}
                 ${buildMatrixCellMarkup(`r${idx}_c2`, row.c2 || '', cols[2] || 'Column 2')}
-                ${cols.length >= 4 ? buildMatrixCellMarkup(`r${idx}_c3`, row.c3 || '', cols[3] || 'Column 3') : ''}
+                ${dataColCount >= 3 ? buildMatrixCellMarkup(`r${idx}_c3`, row.c3 || '', cols[3] || 'Column 3') : ''}
               </tr>`,
               )
               .join('')}

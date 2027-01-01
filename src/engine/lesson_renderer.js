@@ -5649,6 +5649,11 @@ export function renderLesson(lesson) {
           const matchedExamMp =
             rawMatchedExamMp && (!isKs2 || rawMatchedExamMp.ks2Safe) ? rawMatchedExamMp : null;
           const isExamSrcArtwork = isPaintingSource(rawSource, sourceTitle);
+          const rawSourceTourPrecheck = getSourceTourForAsset(rawSourceImgUrl, rawSource?.id);
+          const hasBespokeSourceTour = Boolean(
+            rawSourceTourPrecheck &&
+            !((rawSourceTourPrecheck.mode === 'portrait_audio' || rawSourceTourPrecheck.mode === 'cameo_intro') && matchedExamMp),
+          );
           const examSpotlightBtn = matchedExamMp
             ? `
                 <div style="display: flex; justify-content: center; margin-top: 8px;">
@@ -5658,7 +5663,7 @@ export function renderLesson(lesson) {
                   </button>
                 </div>
             `
-            : isExamSrcArtwork
+            : isExamSrcArtwork && !hasBespokeSourceTour
               ? `
                 <div style="display: flex; justify-content: center; margin-top: 8px;">
                   <button class="btn-source-spotlight-launch btn-art-spotlight-launch" data-action="open-masterpiece" data-src="${rawSourceImgUrl}" data-title="${sourceTitle || 'Historical Artwork'}" data-caption="${rawSource.caption || ''}" title="Launch Art Spotlight">
@@ -5795,7 +5800,7 @@ export function renderLesson(lesson) {
               ? rawDrawerTourLookup
               : null;
           const rawDrawerTourPill = rawDrawerTourMatch
-            ? `<span style="font-size: 0.67rem; font-weight: 800; color: #92400e; background: #fef3c7; border: 1px solid #f59e0b; padding: 2px 7px; border-radius: 999px; white-space: nowrap; display: inline-flex; align-items: center; gap: 4px;"><i class="fas fa-headphones" style="font-size: 0.62rem;"></i> Audio Tour</span>`
+            ? `<button type="button" class="no-print hh-source-tour-pill-btn" data-action="open-source-tour" data-tour-id="${escAttrSafe(rawDrawerTourMatch.id)}" onclick="event.preventDefault();" title="Launch Guided Source Tour (Audio &amp; Pan)" style="font-size: 0.67rem; font-weight: 800; color: #92400e; background: #fef3c7; border: 1px solid #f59e0b; padding: 2px 8px; border-radius: 999px; white-space: nowrap; display: inline-flex; align-items: center; gap: 4px; cursor: pointer;"><i class="fas fa-headphones" style="font-size: 0.62rem;"></i> Audio Tour</button>`
             : '';
           const isSummaryFuntleyC =
             rawSource?.id === 'iae_l1_src_c' ||
@@ -5805,7 +5810,7 @@ export function renderLesson(lesson) {
             : '';
 
           return `
-            <details class="cme-source-drawer medicine-source-drawer eee-source-drawer weimar-source-drawer usa-source-drawer cold-war-source-drawer gcse-source-drawer archival-drawer gcse-source-container archival-source-box${hasPerspectivePair ? ' has-perspective-pair' : ''}" ${bCardIdAttr}${studioSrcAudioAttr} style="margin: 5px 0 0 0; border: 1px solid #cbd5e1; border-radius: 8px; background: #f8fafc; overflow: hidden; box-shadow: 0 1px 3px rgba(0,0,0,0.02); transition: all 0.25s ease;">
+            <details class="cme-source-drawer medicine-source-drawer eee-source-drawer weimar-source-drawer usa-source-drawer cold-war-source-drawer gcse-source-drawer archival-drawer gcse-source-container archival-source-box${hasPerspectivePair ? ' has-perspective-pair' : ''}" ${bCardIdAttr}${studioSrcAudioAttr} style="margin: 5px 0 0 0; border: 1px solid #cbd5e1; border-radius: 8px; background: #f8fafc; overflow: hidden; box-shadow: 0 1px 3px rgba(0,0,0,0.02); transition: box-shadow 0.2s ease, border-color 0.2s ease;">
               <summary style="padding: 5px 12px; min-height: 32px; font-weight: 700; cursor: pointer; display: flex; align-items: center; justify-content: space-between; background: #f1f5f9; color: #0f172a; list-style: none; user-select: none; transition: background 0.15s ease;">
                 <div class="hh-source-summary-left" style="display: flex; align-items: flex-start; gap: 8px; flex: 1; min-width: 0; margin-right: 10px; flex-wrap: nowrap;">
                   <span class="archival-meta-tag${hasPerspectivePair ? ' is-competing-perspectives' : ''}" style="background: #1e40af; color: #ffffff; padding: 2px 7px; border-radius: 4px; font-size: 0.65rem; font-weight: 800; letter-spacing: 0.4px; line-height: 1.2; white-space: nowrap; flex-shrink: 0; margin-top: 2px;">${drawerPillLabel}</span>
@@ -7376,12 +7381,18 @@ export function renderLesson(lesson) {
                 ${scaf.guidance ? `<p style="font-size: 0.95rem; color: #334155; margin-top: 0; margin-bottom: 16px; line-height: 1.5;">${scaf.guidance}</p>` : ''}
 
                 ${isLocalKs3 && scaf.oracy_prompt
-                ? `
+                ? (() => {
+                  const rawOracy = String(scaf.oracy_prompt || '').trim();
+                  const om = rawOracy.match(/^Partner\s+Talk\s*(?:\(([^)]+)\))?\s*[:—–-]\s*([\s\S]+)$/i);
+                  const oLabel = om && om[1] ? `Partner Talk (${om[1].trim()}) — Rehearse Aloud:` : 'Partner Talk (Rehearse Aloud):';
+                  const oBody = om ? om[2].trim() : rawOracy;
+                  return `
                   <div class="ks3-oracy-rehearsal-bar" style="background: #f0fdf4; border: 1px solid #bbf7d0; border-left: 4px solid #15803d; border-radius: 6px; padding: 8px 12px; margin-bottom: 14px; font-size: 0.85rem; color: #14532d; line-height: 1.45; display: flex; align-items: flex-start; gap: 8px;">
                     <i class="fa-solid fa-comments" style="color: #15803d; margin-top: 2px; flex-shrink: 0;"></i>
-                    <div><strong>Partner Talk (Rehearse Aloud):</strong> ${window.formatBold ? window.formatBold(scaf.oracy_prompt) : scaf.oracy_prompt}</div>
+                    <div><strong>${oLabel}</strong> ${window.formatBold ? window.formatBold(oBody) : oBody}</div>
                   </div>
-                `
+                `;
+                })()
                 : ''
               }
 
@@ -8162,6 +8173,14 @@ export function renderLesson(lesson) {
               : Array.isArray(lesson?.vocab)
                 ? lesson.vocab.map((v) => (typeof v === 'object' ? v.term : v)).filter(Boolean)
                 : [];
+            const tfStarterHtml = [f1.starter, f2.starter]
+              .filter(Boolean)
+              .map((s, i) => `<div><strong>Feature ${i + 1} Starter:</strong> &ldquo;${formatBold ? formatBold(s) : s}&rdquo;</div>`)
+              .join('');
+            const tfModelHtml = [f1.model, f2.model]
+              .filter(Boolean)
+              .map((m, i) => `<p style="margin: 0 0 8px 0;"><strong>Feature ${i + 1}:</strong> ${formatBold ? formatBold(m) : m}</p>`)
+              .join('');
             registerUnifiedExamQuestion(tfUid, {
               id: tfUid,
               qCode: `Task ${tIdx + 1}`,
@@ -8173,6 +8192,9 @@ export function renderLesson(lesson) {
               mockTitle: exerciseBookOn ? 'Exercise Book Task' : 'In Printed Workbook',
               questionText: tfStem,
               stimulus: [f1.prompt, f2.prompt].filter(Boolean),
+              starterHtml: tfStarterHtml,
+              wordBank: tfWords,
+              modelAnswerHtml: tfModelHtml,
               sourceExtract: '',
               projectorFooter: 'Key Stage 3 History &bull; Two Key Features &bull; HistoryStep',
             });
@@ -8660,6 +8682,27 @@ export function renderLesson(lesson) {
               }
             }
 
+            const projOracyHtml =
+              isLocalKs3 && taskScaf.oracy_prompt
+                ? (() => {
+                    const rawOracy = String(taskScaf.oracy_prompt || '').trim();
+                    const om = rawOracy.match(/^Partner\s+Talk\s*(?:\(([^)]+)\))?\s*[:—–-]\s*([\s\S]+)$/i);
+                    const oLabel = om && om[1] ? `Partner Talk (${om[1].trim()}) — Rehearse Aloud:` : 'Partner Talk (Rehearse Aloud):';
+                    const oBody = om ? om[2].trim() : rawOracy;
+                    return `<div style="background: #f0fdf4; border: 1px solid #bbf7d0; border-left: 4px solid #15803d; border-radius: 6px; padding: 8px 12px; font-size: 0.94rem; color: #14532d; line-height: 1.45; display: flex; align-items: flex-start; gap: 8px;"><i class="fa-solid fa-comments" style="color: #15803d; margin-top: 3px; flex-shrink: 0;"></i><div><strong>${oLabel}</strong> ${formatBold ? formatBold(oBody) : oBody}</div></div>`;
+                  })()
+                : '';
+            const projStarterHtml = `${projOracyHtml}${scaffoldingItemsHtml}`;
+            const rawProjModelBox = buildKs3ModelBoxHtml(
+              `ks3-proj-model-${ks3TaskUid}`,
+              task,
+              modelAnswer,
+              isLocalKs3,
+            );
+            const projModelHtml = rawProjModelBox
+              ? rawProjModelBox.replace('display: none; margin-top: 8px;', 'display: block; margin-top: 0; border: none; padding: 0; background: transparent;')
+              : '';
+
             registerUnifiedExamQuestion(ks3TaskUid, {
               id: ks3TaskUid,
               qCode: `Task ${tIdx + 1}`,
@@ -8671,6 +8714,9 @@ export function renderLesson(lesson) {
               mockTitle: exerciseBookOn ? 'Exercise Book Task' : (isKs2 ? 'In Pupil Workbook' : 'In Printed Workbook'),
               questionText: questionPrompt || taskTitle,
               stimulus: stimulusList || [],
+              starterHtml: projStarterHtml,
+              wordBank: wordBank || [],
+              modelAnswerHtml: projModelHtml,
               sourceExtract: rectoProjectorExtract,
               projectorFooter: isKs2
                 ? 'Key Stage 2 History &bull; Historian Writing Challenge &bull; HistoryStep'
@@ -8731,10 +8777,16 @@ export function renderLesson(lesson) {
 
             const ks3OracyBarHtml =
               isLocalKs3 && taskScaf.oracy_prompt
-                ? `<div class="ks3-oracy-rehearsal-bar" style="background: #f0fdf4; border: 1px solid #bbf7d0; border-left: 4px solid #15803d; border-radius: 6px; padding: 8px 12px; margin-bottom: 10px; font-size: 0.85rem; color: #14532d; line-height: 1.45; display: flex; align-items: flex-start; gap: 8px;">
+                ? (() => {
+                    const rawOracy = String(taskScaf.oracy_prompt || '').trim();
+                    const om = rawOracy.match(/^Partner\s+Talk\s*(?:\(([^)]+)\))?\s*[:—–-]\s*([\s\S]+)$/i);
+                    const oLabel = om && om[1] ? `Partner Talk (${om[1].trim()}) — Rehearse Aloud:` : 'Partner Talk (Rehearse Aloud):';
+                    const oBody = om ? om[2].trim() : rawOracy;
+                    return `<div class="ks3-oracy-rehearsal-bar" style="background: #f0fdf4; border: 1px solid #bbf7d0; border-left: 4px solid #15803d; border-radius: 6px; padding: 8px 12px; margin-bottom: 10px; font-size: 0.85rem; color: #14532d; line-height: 1.45; display: flex; align-items: flex-start; gap: 8px;">
                     <i class="fa-solid fa-comments" style="color: #15803d; margin-top: 2px; flex-shrink: 0;"></i>
-                    <div><strong>Partner Talk (Rehearse Aloud):</strong> ${formatBold ? formatBold(taskScaf.oracy_prompt) : taskScaf.oracy_prompt}</div>
-                  </div>`
+                    <div><strong>${oLabel}</strong> ${formatBold ? formatBold(oBody) : oBody}</div>
+                  </div>`;
+                  })()
                 : '';
 
             htmlTasks += `
@@ -8772,6 +8824,17 @@ export function renderLesson(lesson) {
           }
           const fallbackUid = `fb_task_${String(lesson.id || currentIndex).replace(/[^a-zA-Z0-9_-]/g, '_')}_${tIdx}`;
           const fallbackMins = 5;
+          const fbStarterParts = [
+            task.starter ? `<div><strong>Sentence Starter:</strong> &ldquo;${formatBold ? formatBold(task.starter) : task.starter}&rdquo;</div>` : '',
+            task.clue ? `<div><strong>Clue:</strong> ${formatBold ? formatBold(task.clue) : task.clue}</div>` : '',
+          ].filter(Boolean).join('');
+          const fbRawModel = task.model || task.model_answer || task.answer || '';
+          const fbProjModelBox = fbRawModel
+            ? buildKs3ModelBoxHtml(`fb-proj-model-${fallbackUid}`, task, fbRawModel, isKs3).replace(
+                'display: none; margin-top: 8px;',
+                'display: block; margin-top: 0; border: none; padding: 0; background: transparent;',
+              )
+            : '';
           registerUnifiedExamQuestion(fallbackUid, {
             id: fallbackUid,
             qCode: `Task ${tIdx + 1}`,
@@ -8783,6 +8846,8 @@ export function renderLesson(lesson) {
             mockTitle: exerciseBookOn ? 'Exercise Book Task' : 'In Printed Workbook',
             questionText: cleaned || `Task ${tIdx + 1}`,
             stimulus: [],
+            starterHtml: fbStarterParts,
+            modelAnswerHtml: fbProjModelBox,
             sourceExtract: '',
             projectorFooter: isKs2
               ? 'Key Stage 2 History &bull; Historian Task &bull; HistoryStep'
@@ -8869,6 +8934,12 @@ export function renderLesson(lesson) {
           const minsPillHtml = resolvedMins
             ? `<span class="wb-mins-pill"><i class="fa-regular fa-clock"></i> ${resolvedMins}m</span>`
             : '';
+          const isBackOpenWritingPage = Boolean(
+            taskAnchor &&
+              wbPageNum &&
+              taskAnchor.endPage &&
+              Number(wbPageNum) > Number(taskAnchor.endPage),
+          );
           const originShort = isKs2
             ? `Enquiry ${currentIndex + 1}${wbPageNum ? ` • p. ${wbPageNum}` : ''}`
             : exerciseBookOn
@@ -8877,9 +8948,11 @@ export function renderLesson(lesson) {
                 : 'Exercise Book'
               : isOptionalV2WriteUp
                 ? `Optional Write-Up${wbPageNum ? ` • Open Notes p. ${wbPageNum}` : ''}`
-                : wbPageNum
-                  ? `Workbook • p. ${wbPageNum}`
-                  : 'Workbook';
+                : isBackOpenWritingPage
+                  ? `Open Page • p. ${wbPageNum}`
+                  : wbPageNum
+                    ? `Workbook • p. ${wbPageNum}`
+                    : 'Workbook';
           const stemPreview = cleanStemForStripSummary(
             task.question ||
               task.stem ||
@@ -8896,7 +8969,7 @@ export function renderLesson(lesson) {
             <details class="wb-question-strip wb-thin-strip wb-strip-green"${openAttr}>
               <summary>
                 <div class="wb-strip-left">
-                  <span class="wb-origin-pill wb-origin-green" title="${exerciseBookOn ? 'Complete in exercise book' : isWorkbookTask ? 'Printed in Pupil Workbook' : 'Workbook Activity'}">
+                  <span class="wb-origin-pill wb-origin-green" title="${exerciseBookOn ? 'Complete in exercise book' : isBackOpenWritingPage ? `Write on Open Response Page ${wbPageNum} at the back of the Pupil Workbook (or in your exercise book)` : isWorkbookTask ? 'Printed in Pupil Workbook' : 'Workbook Activity'}">
                     <i class="fa-solid fa-book-open"></i> ${originShort}
                   </span>
                   <span class="wb-tariff-pill">${tariffTag}</span>

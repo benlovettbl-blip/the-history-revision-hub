@@ -253,7 +253,7 @@
           },
           "target_stage": 3,
           "evidential_move": "Analyses secret phrasing inside a surviving intelligence letter",
-          "story_bridge": "Pairs with Stage 3’s discovery of the gunpowder barrels.",
+          "story_bridge": "Inspect the cryptic phrasing of this October 1605 warning letter to see how royal guards were alerted just before Parliament opened.",
           "studio_audio": "/audio/sources/stuarts_civil_war/l1_james_vi_gunpowder_plot_sA.mp3",
           "studio_voice_label": "The Monteagle Letter"
         },
@@ -278,7 +278,7 @@
           },
           "target_stage": 3,
           "evidential_move": "Uses physical handwriting change to prove state coercion",
-          "story_bridge": "Shows how fear of treason drove harsh royal action in Stage 3.",
+          "story_bridge": "Compare Guy Fawkes’s steady signature before arrest against his trembling marks after interrogation inside the Tower of London.",
           "studio_audio": "/audio/sources/stuarts_civil_war/l1_james_vi_gunpowder_plot_sB.mp3",
           "studio_voice_label": "Guy Fawkes’s Signature Before an…"
         },
@@ -301,7 +301,7 @@
           },
           "target_stage": 4,
           "evidential_move": "Connects Divine Right wording to the 1610 tax dispute",
-          "story_bridge": "Directly matches James’s claim in Stage 4.",
+          "story_bridge": "Read King James I’s own March 1610 words to Parliament to grasp why his claim to Divine Right alarmed English MPs.",
           "studio_audio": "/audio/sources/stuarts_civil_war/l1_james_vi_gunpowder_plot_sC.mp3",
           "studio_voice_label": "King James I Addresses Parliamen…"
         },
@@ -324,7 +324,7 @@
           },
           "target_stage": 5,
           "evidential_move": "Contrasts Parliamentary birthright against royal prerogative",
-          "story_bridge": "Grounds the 1621 clash in Stage 5.",
+          "story_bridge": "Examine Parliament’s 1621 Protestation—the very page James I tore from the Commons Journal in anger over free speech.",
           "studio_audio": "/audio/sources/stuarts_civil_war/l1_james_vi_gunpowder_plot_sD.mp3",
           "studio_voice_label": "The Commons Protestation"
         },
@@ -347,7 +347,7 @@
           },
           "target_stage": 2,
           "evidential_move": "Connects 1609 Ulster land seizure to 1641 crisis",
-          "story_bridge": "Bridges Stage 2 straight into Enquiry 2.",
+          "story_bridge": "Read how the 1609 Ulster plantation orders redistributed northern Irish Catholic estates, planting grievances that erupted in 1641.",
           "studio_audio": "/audio/sources/stuarts_civil_war/l1_james_vi_gunpowder_plot_sE.mp3",
           "studio_voice_label": "Summary of the 1609 Ulster Plant…"
         }
@@ -1333,7 +1333,7 @@
           },
           "target_stage": 1,
           "evidential_move": "Connects court image-making to Personal Rule suspicion",
-          "story_bridge": "Illustrates Charles’s rule in Stage 1.",
+          "story_bridge": "Examine van Dyck’s triple portrait alongside Charles I’s eleven-year Personal Rule to see how royal art projected untouchable majesty.",
           "studio_audio": "/audio/sources/stuarts_civil_war/l2_wars_of_three_kingdoms_sA.mp3",
           "studio_voice_label": "Charles I in Three Positions by…"
         },
@@ -1358,7 +1358,7 @@
           },
           "target_stage": 1,
           "evidential_move": "Connects one test case to wider English constitutional anger",
-          "story_bridge": "Anchors Ship Money resistance in Stage 1.",
+          "story_bridge": "Meet Buckinghamshire MP John Hampden, whose refusal to pay twenty shillings of Ship Money turned one courtroom test into nationwide defiance.",
           "studio_audio": "/audio/sources/stuarts_civil_war/l2_wars_of_three_kingdoms_sB.mp3",
           "studio_voice_label": "John Hampden (1637)"
         },
@@ -1381,7 +1381,7 @@
           },
           "target_stage": 2,
           "evidential_move": "Shows religious oath mobilising broad Scottish resistance",
-          "story_bridge": "Matches Stage 2’s Greyfriars scene.",
+          "story_bridge": "Read the solemn pledge signed at Greyfriars Kirkyard in February 1638 to see how faith and political defiance united Scottish Covenanters.",
           "studio_audio": "/audio/sources/stuarts_civil_war/l2_wars_of_three_kingdoms_sC.mp3",
           "studio_voice_label": "The National Covenant"
         },
@@ -1404,7 +1404,7 @@
           },
           "target_stage": 3,
           "evidential_move": "Balances Irish rebel claims against English panic pamphlets",
-          "story_bridge": "Deepens the Ireland comparison in Stage 3.",
+          "story_bridge": "Compare Irish rebel grievances over lost 1609 plantation land against the lurid London pamphlets that panicked English MPs.",
           "studio_audio": "/audio/sources/stuarts_civil_war/l2_wars_of_three_kingdoms_sD.mp3",
           "studio_voice_label": "Grievances of the Ulster Rebelli…"
         },
@@ -1427,7 +1427,7 @@
           },
           "target_stage": 4,
           "evidential_move": "Explains why moderate MPs split sharply by December 1641",
-          "story_bridge": "Leads directly into the Five Members attempt in Stage 4.",
+          "story_bridge": "Read Parliament’s December 1641 list of grievances to see why an eleven-vote split pushed Charles I toward the Five Members raid.",
           "studio_audio": "/audio/sources/stuarts_civil_war/l2_wars_of_three_kingdoms_sE.mp3",
           "studio_voice_label": "The Grand Remonstrance"
         }
@@ -2369,7 +2369,7 @@
           },
           "target_stage": 2,
           "evidential_move": "Connects printed manifesto to democratic pressure inside the army",
-          "story_bridge": "Sets up the Putney clash in Stage 2.",
+          "story_bridge": "Read the Levellers’ printed manifesto to see how rank-and-file soldiers demanded fair laws and accountability after winning the war.",
           "studio_audio": "/audio/sources/stuarts_civil_war/l3_world_turned_upside_down_sA.mp3",
           "studio_voice_label": "An Agreement of the People (1647)"
         },
@@ -2392,7 +2392,7 @@
           },
           "target_stage": 2,
           "evidential_move": "Evaluates both radical reach and gender limits of 1647 debate",
-          "story_bridge": "Core quote inside Stage 2.",
+          "story_bridge": "Study Colonel Rainsborough’s famous Putney speech to weigh how boldly ordinary soldiers challenged wealthy officers over voting rights.",
           "studio_audio": "/audio/sources/stuarts_civil_war/l3_world_turned_upside_down_sB.mp3",
           "studio_voice_label": "Colonel Thomas Rainsborough at P…"
         },
@@ -2415,7 +2415,7 @@
           },
           "target_stage": 3,
           "evidential_move": "Highlights working women’s agency using religious equality arguments",
-          "story_bridge": "Directly anchors Stage 3.",
+          "story_bridge": "Read the May 1649 Women’s Petition to see how London women used religious equality to force their political voices onto Parliament’s record.",
           "studio_audio": "/audio/sources/stuarts_civil_war/l3_world_turned_upside_down_sC.mp3",
           "studio_voice_label": "The Leveller Women’s Petition (M…"
         },
@@ -2440,7 +2440,7 @@
           },
           "target_stage": 4,
           "evidential_move": "Reads legal parchment as evidence of unprecedented regicide",
-          "story_bridge": "Links Stage 4’s trial to Stage 5’s scaffold.",
+          "story_bridge": "Inspect the signed 1649 death warrant—fifty-nine commissioners putting their names and seals to an unprecedented act of regicide.",
           "studio_audio": "/audio/sources/stuarts_civil_war/l3_world_turned_upside_down_sD.mp3",
           "studio_voice_label": "Death Warrant of King Charles I…"
         },
@@ -2463,7 +2463,7 @@
           },
           "target_stage": 5,
           "evidential_move": "Distinguishes Leveller voting reforms from Digger land equality",
-          "story_bridge": "Extends Stage 2’s radical ideas.",
+          "story_bridge": "Read Gerrard Winstanley’s April 1649 tract to see how the Diggers pushed beyond voting reform to demand shared common land.",
           "studio_audio": "/audio/sources/stuarts_civil_war/l3_world_turned_upside_down_sE.mp3",
           "studio_voice_label": "Gerrard Winstanley"
         }
@@ -3394,7 +3394,7 @@
           },
           "target_stage": 2,
           "evidential_move": "Links royal authorship to public acceptance of witch beliefs",
-          "story_bridge": "Anchors Stage 2’s cross-border link.",
+          "story_bridge": "Read King James VI’s 1597 treatise Daemonologie to see how royal authority backed fear of witches across both Scotland and England.",
           "studio_audio": "/audio/sources/stuarts_civil_war/l4_witchcraft_craze_1645_1647_sA.mp3",
           "studio_voice_label": "James VI & I"
         },
@@ -3417,7 +3417,7 @@
           },
           "target_stage": 3,
           "evidential_move": "Identifies physical exhaustion and vulnerability undermining confession validity",
-          "story_bridge": "Grounds Stage 3’s Manningtree case.",
+          "story_bridge": "Examine the 1645 Manningtree record closely to spot how sleepless watching and exhaustion shaped Elizabeth Clarke’s confession.",
           "studio_audio": "/audio/sources/stuarts_civil_war/l4_witchcraft_craze_1645_1647_sB.mp3",
           "studio_voice_label": "Examination of Elizabeth Clarke…"
         },
@@ -3442,7 +3442,7 @@
           },
           "target_stage": 4,
           "evidential_move": "Analyses visual propaganda and biblical authority side by side",
-          "story_bridge": "Mirrors the Thinking Lab halo exactly.",
+          "story_bridge": "Inspect Matthew Hopkins’s 1647 frontispiece woodcut—visual propaganda designed to justify his witchfinder fees to doubtful readers.",
           "studio_audio": "/audio/sources/stuarts_civil_war/l4_witchcraft_craze_1645_1647_sC.mp3",
           "studio_voice_label": "Matthew Hopkins (1647)"
         },
@@ -3465,7 +3465,7 @@
           },
           "target_stage": 5,
           "evidential_move": "Cross-checks Hopkins’s propaganda against a contemporary critic",
-          "story_bridge": "Balances Stage 5’s final judgement.",
+          "story_bridge": "Weigh vicar John Gaule’s 1646 protest directly against Hopkins’s claims to see how contemporaries exposed cruelty toward elderly women.",
           "studio_audio": "/audio/sources/stuarts_civil_war/l4_witchcraft_craze_1645_1647_sD.mp3",
           "studio_voice_label": "Rev. John Gaule (1646)"
         },
@@ -3488,7 +3488,7 @@
           },
           "target_stage": 4,
           "evidential_move": "Exposes financial conflict of interest inside trial testimony",
-          "story_bridge": "Extends Stage 4’s Newcastle link.",
+          "story_bridge": "Read Ralph Gardiner’s 1655 testimony from Newcastle to uncover how twenty-shilling bounties kept paid witch-hunts going after 1647.",
           "studio_audio": "/audio/sources/stuarts_civil_war/l4_witchcraft_craze_1645_1647_sE.mp3",
           "studio_voice_label": "Ralph Gardiner on Newcastle’s Wi…"
         }
@@ -4467,7 +4467,7 @@
           },
           "target_stage": 2,
           "evidential_move": "Tests Cromwell’s own justification against military and civilian reality",
-          "story_bridge": "Directly anchors Stage 2’s siege.",
+          "story_bridge": "Read Cromwell’s own September 1649 report from Drogheda to test his religious justification against the heavy military and civilian toll.",
           "studio_audio": "/audio/sources/stuarts_civil_war/l5_cromwell_ireland_and_republic_sA.mp3",
           "studio_voice_label": "Oliver Cromwell on Drogheda"
         },
@@ -4490,7 +4490,7 @@
           },
           "target_stage": 2,
           "evidential_move": "Traces long-term economic dispossession in Ireland",
-          "story_bridge": "Extends Stage 2 into lasting Irish memory.",
+          "story_bridge": "Trace the terms of the 1652 Irish Settlement Act to see how post-war land seizures scarred Catholic families across Ireland for generations.",
           "studio_audio": "/audio/sources/stuarts_civil_war/l5_cromwell_ireland_and_republic_sB.mp3",
           "studio_voice_label": "Summary of the 1652 Act for the…"
         },
@@ -4515,7 +4515,7 @@
           },
           "target_stage": 3,
           "evidential_move": "Connects visual political theory to war-weary support for strong rule",
-          "story_bridge": "Illuminates Stage 4’s Protectorate appeal.",
+          "story_bridge": "Inspect the 1651 frontispiece of Hobbes’s Leviathan to understand why war-weary readers welcomed a strong ruler who promised order.",
           "studio_audio": "/audio/sources/stuarts_civil_war/l5_cromwell_ireland_and_republic_sC.mp3",
           "studio_voice_label": "Frontispiece of Thomas Hobbes’s…"
         },
@@ -4538,7 +4538,7 @@
           },
           "target_stage": 4,
           "evidential_move": "Tests one-sided stereotypes with contradicting evidence",
-          "story_bridge": "Complicates Stage 4’s verdict.",
+          "story_bridge": "Examine the 1655–1656 Jewish resettlement petition to test one-sided stereotypes of Cromwell’s Protectorate against wider religious toleration.",
           "studio_audio": "/audio/sources/stuarts_civil_war/l5_cromwell_ireland_and_republic_sD.mp3",
           "studio_voice_label": "Jewish Resettlement Petition"
         },
@@ -4561,7 +4561,7 @@
           },
           "target_stage": 5,
           "evidential_move": "Explains how evidence selection creates clashing interpretations",
-          "story_bridge": "Mirrors Stage 5 and the Thinking Lab.",
+          "story_bridge": "Weigh these two competing summaries of Cromwell side by side to see how selecting Dublin or London evidence creates opposite verdicts.",
           "studio_audio": "/audio/sources/stuarts_civil_war/l5_cromwell_ireland_and_republic_sE.mp3",
           "studio_voice_label": "Two Summarised Verdicts on Olive…"
         }
@@ -5510,7 +5510,7 @@
           },
           "target_stage": 2,
           "evidential_move": "Extracts quantitative impact directly from a 1665 printed table",
-          "story_bridge": "Directly proves Stage 2’s peak figure.",
+          "story_bridge": "Study London’s weekly Bill of Mortality from September 1665 to measure the terrifying human scale of the Great Plague.",
           "studio_audio": "/audio/sources/stuarts_civil_war/l6_restoration_plague_fire_1689_sA.mp3",
           "studio_voice_label": "London Bill of Mortality"
         },
@@ -5533,7 +5533,7 @@
           },
           "target_stage": 3,
           "evidential_move": "Reads class inequality inside a private eyewitness diary",
-          "story_bridge": "Pairs directly with Stage 3’s fire scene.",
+          "story_bridge": "Read Samuel Pepys’s eyewitness diary from 2 September 1666 to trace how Londoners scrambled to escape the spreading flames.",
           "studio_audio": "/audio/sources/stuarts_civil_war/l6_restoration_plague_fire_1689_sB.mp3",
           "studio_voice_label": "Samuel Pepys Watches the Great F…"
         },
@@ -5558,7 +5558,7 @@
           },
           "target_stage": 4,
           "evidential_move": "Connects courtroom defiance to elite invitation of William",
-          "story_bridge": "Marks the tipping point inside Stage 4.",
+          "story_bridge": "Inspect the courtroom scene of the Seven Bishops’ trial in June 1688—the verdict that emboldened nobles to challenge James II.",
           "studio_audio": "/audio/sources/stuarts_civil_war/l6_restoration_plague_fire_1689_sC.mp3",
           "studio_voice_label": "The Trial of the Seven Bishops (…"
         },
@@ -5583,7 +5583,7 @@
           },
           "target_stage": 5,
           "evidential_move": "Verifies exact statutory shift from Divine Right to parliamentary law",
-          "story_bridge": "Anchors Stage 5’s final turning point.",
+          "story_bridge": "Read the clauses of the December 1689 Bill of Rights to pinpoint the exact royal powers Parliament permanently restricted.",
           "studio_audio": "/audio/sources/stuarts_civil_war/l6_restoration_plague_fire_1689_sD.mp3",
           "studio_voice_label": "The Bill of Rights"
         },
@@ -5608,7 +5608,7 @@
           },
           "target_stage": 5,
           "evidential_move": "Uses Irish battlefield painting to challenge English-only label",
-          "story_bridge": "Balances Stage 5 across all three kingdoms.",
+          "story_bridge": "Examine this depiction of the 1690 Battle of the Boyne to see why the 1688–1689 settlement brought fierce conflict outside Westminster.",
           "studio_audio": "/audio/sources/stuarts_civil_war/l6_restoration_plague_fire_1689_sE.mp3",
           "studio_voice_label": "The Battle of the Boyne (July 1690)"
         }
