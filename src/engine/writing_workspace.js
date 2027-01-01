@@ -19,6 +19,8 @@ import {
 } from './coach_lens.js';
 import { cancelSpeech, getBestVoice, getSpeechRate } from './speech.js';
 import { isKs2ActiveContext } from '../utils/ks2_mode.js';
+import { OCR_REDUCTIVE_TRAPS } from './stage5_board_configs.js';
+import { detectExamBoardId } from './exam_practice_adapter.js';
 
 const PLACEHOLDER_RX = /_{2,}|\.{3,}|\[[^\]]*\]/;
 const DANGLING_ENDING_RX =
@@ -920,6 +922,8 @@ export function createWritingWorkspaceController({
           <span id="hh-guardrail-msg">Type your answer in your own words above.</span>
         </div>
 
+        <div class="hh-ocr-trap-alert" id="hh-ocr-trap-alert" role="alert" hidden></div>
+
         <div class="hh-selfcheck-panel" id="hh-selfcheck-panel" hidden></div>
         <div class="hh-dock-mode-footer">
           <button type="button" class="hh-dock-disable-typing-btn" id="hh-dock-disable-typing-btn">
@@ -1084,6 +1088,28 @@ export function createWritingWorkspaceController({
       if (analysis.tone === 'amber') railEl.classList.add('is-amber');
       else if (analysis.tone === 'green') railEl.classList.add('is-green');
       railMsgEl.textContent = analysis.message;
+    }
+
+    const trapEl = dockEl.querySelector('#hh-ocr-trap-alert');
+    if (trapEl) {
+      const ctx = getContext?.() || {};
+      const isOcr = detectExamBoardId(ctx.unitId, ctx.unitData) === 'OCR_J198';
+      const combinedText = isOcr
+        ? composeFinalAnswerText(savedFields.lockedPrefix, savedFields.pupilText)
+        : '';
+      const hits = isOcr ? OCR_REDUCTIVE_TRAPS.filter((t) => t.rx.test(combinedText)) : [];
+      if (hits.length === 0) {
+        trapEl.hidden = true;
+        trapEl.innerHTML = '';
+      } else {
+        trapEl.hidden = false;
+        trapEl.innerHTML = hits
+          .map(
+            (h) =>
+              `<div class="hh-ocr-trap-item"><strong><i class="fa-solid fa-triangle-exclamation" aria-hidden="true"></i> OCR Examiner Trap (${escHtml(h.bad)}):</strong> ${escHtml(h.fix)}</div>`,
+          )
+          .join('');
+      }
     }
 
     const prefixChip = dockEl.querySelector('#hh-locked-prefix-chip');
@@ -1634,11 +1660,24 @@ export function createWritingWorkspaceController({
       selfPanel.hidden = true;
       selfPanel.innerHTML = '';
     }
+    const trapEl = dock.querySelector('#hh-ocr-trap-alert');
+    if (trapEl) {
+      trapEl.hidden = true;
+      trapEl.innerHTML = '';
+    }
 
     // Synchronously restore BOTH textarea & locked starter BEFORE async scaffold fetch so old state never leaks
+    const ctx = getContext?.() || {};
+    const isOcr = detectExamBoardId(ctx.unitId, ctx.unitData) === 'OCR_J198';
     const saved = readSavedFieldsForQ(qMeta);
     const ta = dock.querySelector('#hh-dock-textarea');
-    if (ta) ta.value = saved.pupilText;
+    if (ta) {
+      ta.value = saved.pupilText;
+      ta.placeholder =
+        isOcr && qMeta.questionType === 'exam'
+          ? 'Draft your answer here — place short direct quotes from the ancient source inside "quotation marks"...'
+          : 'Write your answer in your own words...';
+    }
     const prefixChip = dock.querySelector('#hh-locked-prefix-chip');
     const prefixTxt = dock.querySelector('#hh-locked-prefix-text');
     if (prefixChip && prefixTxt) {
@@ -1651,7 +1690,6 @@ export function createWritingWorkspaceController({
       }
     }
 
-    const ctx = getContext?.() || {};
     const isKs2 = isKs2ActiveContext(ctx.unitId, ctx.unitData);
     activeScaffold = await buildStageScaffoldData(qMeta, ctx, isKs2);
     if (seq !== openSeq) return;

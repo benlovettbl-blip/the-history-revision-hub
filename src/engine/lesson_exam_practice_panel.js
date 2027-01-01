@@ -436,15 +436,17 @@ export function initLessonExamPractice(unitId, lesson) {
     if (!drawer) return;
 
     const isOpen = drawer.style.display !== 'none' && window.getComputedStyle(drawer).display !== 'none';
+    const showLabel = btn?.dataset?.labelShow || 'Model Answer &amp; Mark Scheme';
+    const hideLabel = btn?.dataset?.labelHide || 'Hide Model Answer';
     if (isOpen) {
       drawer.style.display = 'none';
       if (btn) {
-        btn.innerHTML = '<i class="fa-regular fa-eye" style="color: #16a34a;"></i> Model Answer &amp; Mark Scheme';
+        btn.innerHTML = `<i class="fa-regular fa-eye" style="color: #059669;" aria-hidden="true"></i> <span>${showLabel}</span>`;
       }
     } else {
       drawer.style.display = 'block';
       if (btn) {
-        btn.innerHTML = '<i class="fa-regular fa-eye-slash" style="color: #16a34a;"></i> Hide Model Answer';
+        btn.innerHTML = `<i class="fa-regular fa-eye-slash" style="color: #059669;" aria-hidden="true"></i> <span>${hideLabel}</span>`;
       }
     }
   };

@@ -14,13 +14,61 @@ import { isVerifiedPdf } from './verified_pdf_manifest.js';
 import { isKs2ActiveContext, isKs2UnitId } from './utils/ks2_mode.js';
 import { isKs1ActiveContext, isKs1UnitId } from './utils/ks1_mode.js';
 import { getCanonicalUnitTitle } from './data/unit_titles.js';
-import {
-  getNormalizedExamQuestions,
-  hasLessonExamPractice,
-} from './engine/exam_practice_adapter.js';
 import { resolvePdfUrl } from './engine/assets.js';
 import { hasVerifiedStaffSession } from './engine/staff_auth.js';
 import { ensureUnitLoaded } from './storage.js';
+
+let _examAdapterMod = null;
+let _examAdapterPromise = null;
+function ensureExamAdapterLoaded() {
+  if (_examAdapterMod) return Promise.resolve(_examAdapterMod);
+  if (!_examAdapterPromise) {
+    _examAdapterPromise = import('./engine/exam_practice_adapter.js')
+      .then((mod) => {
+        _examAdapterMod = mod;
+        return mod;
+      })
+      .catch(() => null);
+  }
+  return _examAdapterPromise;
+}
+
+function hasLessonExamPracticeFast(lesson) {
+  if (_examAdapterMod && typeof _examAdapterMod.hasLessonExamPractice === 'function') {
+    return _examAdapterMod.hasLessonExamPractice(lesson);
+  }
+  const ep = lesson?.exam_practice;
+  if (!ep) return false;
+  if (Array.isArray(ep)) return ep.length > 0;
+  return Boolean(
+    (Array.isArray(ep.questions) && ep.questions.length > 0) ||
+      ep.question ||
+      ep.part_a?.question ||
+      ep.part_b?.question,
+  );
+}
+
+function getNormalizedExamQuestionsFast(lesson, unitId, opts) {
+  if (_examAdapterMod && typeof _examAdapterMod.getNormalizedExamQuestions === 'function') {
+    return _examAdapterMod.getNormalizedExamQuestions(lesson, unitId, opts);
+  }
+  const ep = lesson?.exam_practice;
+  if (!ep) return [];
+  const rawList = Array.isArray(ep)
+    ? ep
+    : Array.isArray(ep.questions)
+      ? ep.questions
+      : ep.question
+        ? [ep]
+        : [ep.part_a, ep.part_b].filter(Boolean);
+  return rawList
+    .filter((q) => q && (q.question || q.prompt))
+    .map((q) => ({
+      question: q.question || q.prompt || '',
+      marks: q.marks || '',
+      projectorMarksLabel: q.marks ? `${q.marks} Marks` : 'Exam Question',
+    }));
+}
 
 let searchIndex = [];
 let isInitialized = false;
@@ -833,7 +881,7 @@ export function buildKeywordSearchIndex(db) {
       });
 
       // Index task-embedded sources (skip legacy tasks on GCSE lessons that use canonical exam_practice)
-      if (Array.isArray(l.tasks) && !hasLessonExamPractice(l)) {
+      if (Array.isArray(l.tasks) && !hasLessonExamPracticeFast(l)) {
         l.tasks.forEach((t) => {
           if (t.source && typeof t.source === 'object') {
             const title = (
@@ -864,7 +912,7 @@ export function buildKeywordSearchIndex(db) {
       }
 
       // Index All GCSE Exam Questions (lesson.exam_practice across both ARRAY and OBJECT units)
-      const normalizedExamQs = getNormalizedExamQuestions(l, unitId, {
+      const normalizedExamQs = getNormalizedExamQuestionsFast(l, unitId, {
         lessonIndex: idx,
         excludeNonExaminedBackground: true,
       });
@@ -2463,7 +2511,7 @@ export function openKeywordSearch(initialQuery = '') {
       ].slice(0, 4);
       if (targetUnits.length > 0) {
         setHydrationStatus(true);
-        Promise.allSettled(targetUnits.map((uId) => ensureUnitLoaded(uId)))
+        Promise.allSettled([ensureExamAdapterLoaded(), ...targetUnits.map((uId) => ensureUnitLoaded(uId))])
           .then(() => {
             const partialDb = (window.state && window.state.db) || window.db || {};
             searchIndex = buildKeywordSearchIndex(partialDb);
@@ -2475,14 +2523,16 @@ export function openKeywordSearch(initialQuery = '') {
             }
           });
       } else {
-        const currentDb = (window.state && window.state.db) || window.db || {};
-        searchIndex = buildKeywordSearchIndex(currentDb);
+        ensureExamAdapterLoaded().then(() => {
+          const currentDb = (window.state && window.state.db) || window.db || {};
+          searchIndex = buildKeywordSearchIndex(currentDb);
+          if (modal.open) renderSearchResults(input.value);
+        });
       }
     } else if (typeof window.ensureFullDatabaseLoaded === 'function') {
       setHydrationStatus(true);
-      window
-        .ensureFullDatabaseLoaded()
-        .then((fullDb) => {
+      Promise.all([ensureExamAdapterLoaded(), window.ensureFullDatabaseLoaded()])
+        .then(([, fullDb]) => {
           searchIndex = buildKeywordSearchIndex(fullDb);
         })
         .finally(() => {
@@ -2492,6 +2542,14 @@ export function openKeywordSearch(initialQuery = '') {
           }
         });
     }
+  } else if (!_examAdapterMod) {
+    ensureExamAdapterLoaded().then(() => {
+      const currentDb = (window.state && window.state.db) || window.db || {};
+      if (Object.keys(currentDb).length > 0) {
+        searchIndex = buildKeywordSearchIndex(currentDb);
+        if (modal.open) renderSearchResults(input.value);
+      }
+    });
   }
 
   // Lazy-load zero-cost semantic concept index once on first modal open
@@ -2543,7 +2601,14 @@ export function initKeywordSearch(db = null, { deferIndex = false } = {}) {
   if (typeof window !== 'undefined') {
     window.__refreshKeywordSearchIndex = (hydratedDb) => {
       const nextDb = hydratedDb || window.db || (window.state && window.state.db);
-      if (nextDb) searchIndex = buildKeywordSearchIndex(nextDb);
+      if (!nextDb) return;
+      if (_examAdapterMod) {
+        searchIndex = buildKeywordSearchIndex(nextDb);
+      } else {
+        ensureExamAdapterLoaded().then(() => {
+          searchIndex = buildKeywordSearchIndex(nextDb);
+        });
+      }
     };
   }
 
@@ -2595,7 +2660,10 @@ export function initKeywordSearch(db = null, { deferIndex = false } = {}) {
       btnEl.innerHTML =
         '<i class="fa-solid fa-spinner fa-spin"></i> <span>Loading all 26 courses...</span>';
     }
-    const fullDb = await window.ensureFullDatabaseLoaded();
+    const [, fullDb] = await Promise.all([
+      ensureExamAdapterLoaded(),
+      window.ensureFullDatabaseLoaded(),
+    ]);
     searchIndex = buildKeywordSearchIndex(fullDb);
     const input = document.getElementById('keyword-search-input');
     renderSearchResults(input ? input.value : '');

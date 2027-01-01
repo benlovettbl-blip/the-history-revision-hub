@@ -1136,6 +1136,16 @@ export const PLANNER_SEO_PAGE = {
   priority: '0.9',
 };
 
+export const RECAPS_SEO_PAGE = {
+  slug: 'recaps',
+  aliases: ['1-min-recaps', 'hide-and-blurt', 'rapid-recaps'],
+  heading: '1-Min Hide & Blurt Recaps Hub (GCSE & IGCSE)',
+  seoTitle: '1-Min Hide & Blurt History Recaps Hub | 43 GCSE & IGCSE Units | HistoryStep',
+  metaDescription:
+    '621 sixty-second British studio audio recall cards across Edexcel 1HI0, AQA 8145, OCR J198, Cambridge 0470 & Edexcel 4HI1 — pick any exam board or unit in one click.',
+  priority: '0.89',
+};
+
 export const INTERNATIONAL_SEO_PAGE = {
   slug: 'international',
   aliases: ['international-schools', 'igcse-schools'],
@@ -1149,6 +1159,7 @@ export const INTERNATIONAL_SEO_PAGE = {
 
 const SCHOOLS_SLUGS = new Set([SCHOOLS_SEO_PAGE.slug, ...SCHOOLS_SEO_PAGE.aliases]);
 const PLANNER_SLUGS = new Set([PLANNER_SEO_PAGE.slug, ...PLANNER_SEO_PAGE.aliases]);
+const RECAPS_SLUGS = new Set([RECAPS_SEO_PAGE.slug, ...RECAPS_SEO_PAGE.aliases]);
 const INTERNATIONAL_SLUGS = new Set([
   INTERNATIONAL_SEO_PAGE.slug,
   ...INTERNATIONAL_SEO_PAGE.aliases,
@@ -1158,6 +1169,12 @@ export function isPlannerPathname(pathname) {
   if (!pathname || typeof pathname !== 'string') return false;
   const cleaned = pathname.replace(/^\/+|\/+$/g, '').toLowerCase();
   return PLANNER_SLUGS.has(cleaned);
+}
+
+export function isRecapsPathname(pathname) {
+  if (!pathname || typeof pathname !== 'string') return false;
+  const cleaned = pathname.replace(/^\/+|\/+$/g, '').toLowerCase();
+  return RECAPS_SLUGS.has(cleaned);
 }
 
 export function isInternationalPathname(pathname) {

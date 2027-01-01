@@ -1304,7 +1304,8 @@ function ensureLaptopModeStyles() {
   st.id = 'hh-laptop-mode-styles';
   st.textContent = `
     /* Invisible by default: pen-and-paper pupils see zero clutter */
-    .hh-laptop-only {
+    .hh-laptop-only,
+    .hh-laptop-only-flex {
       display: none !important;
     }
     body.hh-laptop-mode-active .hh-laptop-only {

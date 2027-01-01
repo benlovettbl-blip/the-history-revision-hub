@@ -2583,6 +2583,14 @@ body.sen-mode .narrative-block span[style*="font-family: 'Playfair Display'"] {
   pointer-events: none;
 }
 
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+  }
+}
+
 .modal-overlay[style*="opacity: 0"],
 .modal-overlay[style*="opacity:0"] {
   pointer-events: none !important;
@@ -5212,14 +5220,57 @@ details.cme-source-drawer > summary .source-audio-bar {
 
 details.archival-drawer > summary .source-audio-bar .read-aloud-btn,
 details.cme-source-drawer > summary .source-audio-bar .read-aloud-btn {
-  width: 26px !important;
-  height: 26px !important;
-  min-width: 26px !important;
-  min-height: 26px !important;
+  width: auto !important;
+  height: 30px !important;
+  min-width: 30px !important;
+  min-height: 30px !important;
+  padding: 0 10px !important;
+  border-radius: 999px !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 5px !important;
   font-size: 0.74rem !important;
-  background: #ffffff !important;
-  border: 1px solid #cbd5e1 !important;
-  color: #1e40af !important;
+  font-weight: 700 !important;
+  white-space: nowrap !important;
+  background: #eff6ff !important;
+  border: 1px solid #93c5fd !important;
+  color: #1d4ed8 !important;
+}
+
+@media (min-width: 481px) {
+  details.archival-drawer > summary .source-audio-bar .read-aloud-btn::after,
+  details.cme-source-drawer > summary .source-audio-bar .read-aloud-btn::after {
+    content: 'Listen';
+    position: static !important;
+    min-width: 0 !important;
+    min-height: 0 !important;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.73rem;
+    font-weight: 700;
+    line-height: 1;
+  }
+  details.archival-drawer > summary .source-audio-bar .read-aloud-btn.reading-active::after,
+  details.cme-source-drawer > summary .source-audio-bar .read-aloud-btn.reading-active::after {
+    content: 'Pause';
+  }
+  details.archival-drawer > summary .source-audio-bar .read-aloud-btn.reading-paused::after,
+  details.cme-source-drawer > summary .source-audio-bar .read-aloud-btn.reading-paused::after {
+    content: 'Resume';
+  }
+}
+
+@media (max-width: 480px) {
+  details.archival-drawer > summary .source-audio-bar .read-aloud-btn,
+  details.cme-source-drawer > summary .source-audio-bar .read-aloud-btn {
+    width: 30px !important;
+    padding: 0 !important;
+  }
+
+  details.archival-drawer > summary .source-audio-bar .read-aloud-btn::after,
+  details.cme-source-drawer > summary .source-audio-bar .read-aloud-btn::after {
+    content: none !important;
+  }
 }
 
 details.archival-drawer > summary .source-audio-bar .read-aloud-btn:hover,
@@ -5322,6 +5373,104 @@ details.cme-source-drawer > summary .source-audio-bar .read-aloud-btn:hover {
   color: #ffffff;
   border-color: #0284c7 !important;
   transform: scale(1.06);
+}
+
+.read-aloud-playback-bar .read-aloud-btn:focus-visible {
+  outline: 3px solid #0284c7;
+  outline-offset: 2px;
+}
+
+/* Studio Listen Pills on Cold-Open & Non-Unified Narrative Block Headers */
+.prologue-audio-bar .read-aloud-btn,
+.narrative-chunk-header .read-aloud-btn {
+  width: auto !important;
+  min-width: 32px !important;
+  height: auto !important;
+  min-height: 32px !important;
+  padding: 5px 12px !important;
+  border-radius: 999px !important;
+  background: #0f172a !important;
+  border: 1px solid #0f172a !important;
+  color: #fef3c7 !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 6px !important;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.75rem !important;
+  font-weight: 700 !important;
+  line-height: 1 !important;
+  white-space: nowrap !important;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.14);
+}
+
+.prologue-audio-bar .read-aloud-btn i,
+.narrative-chunk-header .read-aloud-btn i {
+  color: #fbbf24;
+}
+
+body.dark-mode .prologue-audio-bar .read-aloud-btn,
+body.dark-mode .narrative-chunk-header .read-aloud-btn {
+  border-color: rgba(251, 191, 36, 0.52) !important;
+}
+
+.prologue-audio-bar .read-aloud-btn::after,
+.narrative-chunk-header .read-aloud-btn::after {
+  content: 'Listen';
+  position: static !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.75rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.prologue-audio-bar .read-aloud-btn.reading-active,
+.narrative-chunk-header .read-aloud-btn.reading-active {
+  background: #0284c7 !important;
+  border-color: #0284c7 !important;
+  color: #ffffff !important;
+}
+
+.prologue-audio-bar .read-aloud-btn.reading-active i,
+.narrative-chunk-header .read-aloud-btn.reading-active i {
+  color: #ffffff;
+}
+
+.prologue-audio-bar .read-aloud-btn.reading-active::after,
+.narrative-chunk-header .read-aloud-btn.reading-active::after {
+  content: 'Pause';
+}
+
+.prologue-audio-bar .read-aloud-btn.reading-paused::after,
+.narrative-chunk-header .read-aloud-btn.reading-paused::after {
+  content: 'Resume';
+}
+
+/* Gentle Narrative Focus Dim while Continuous/Stage Audio Plays */
+body.hh-narrative-audio-focus .standard-narrative-container:not(.hh-reading-focus-block),
+body.hh-narrative-audio-focus .historical-editorial-lede:not(.hh-reading-focus-block) {
+  opacity: 0.54;
+}
+
+body.hh-narrative-audio-focus .standard-narrative-container:not(.hh-reading-focus-block):is(:hover, :focus-within),
+body.hh-narrative-audio-focus .historical-editorial-lede:not(.hh-reading-focus-block):is(:hover, :focus-within) {
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .standard-narrative-container,
+  .historical-editorial-lede {
+    transition: opacity 0.26s ease;
+  }
+}
+
+@media print {
+  body.hh-narrative-audio-focus .standard-narrative-container,
+  body.hh-narrative-audio-focus .historical-editorial-lede {
+    opacity: 1 !important;
+  }
 }
 
 .read-aloud-playback-bar .read-aloud-btn.reading-active {
@@ -5440,6 +5589,31 @@ details.cme-source-drawer > summary .source-audio-bar .read-aloud-btn:hover {
     right: -6px;
     min-width: 44px;
     min-height: 44px;
+  }
+
+  .prologue-audio-bar .read-aloud-btn,
+  .narrative-chunk-header .read-aloud-btn {
+    width: auto !important;
+    min-width: 32px !important;
+    padding: 5px 11px !important;
+  }
+
+  .prologue-audio-bar .read-aloud-btn::after,
+  .narrative-chunk-header .read-aloud-btn::after {
+    content: 'Listen' !important;
+    position: static !important;
+    min-width: 0 !important;
+    min-height: 0 !important;
+  }
+
+  .prologue-audio-bar .read-aloud-btn.reading-active::after,
+  .narrative-chunk-header .read-aloud-btn.reading-active::after {
+    content: 'Pause' !important;
+  }
+
+  .prologue-audio-bar .read-aloud-btn.reading-paused::after,
+  .narrative-chunk-header .read-aloud-btn.reading-paused::after {
+    content: 'Resume' !important;
   }
 
   .read-aloud-playback-bar .read-aloud-stop-btn {
@@ -7186,7 +7360,7 @@ body.staff-mode-active .teacher-only-guidance-drawer {
 }
 
 /* Suppress decorative/colored FontAwesome icons in academic historical source boxes and teacher commentary */
-.archival-source-box i.fa-solid:not(.fa-print):not(.fa-volume-high):not(.fa-stop):not(.fa-pause):not(.fa-play),
+.archival-source-box i.fa-solid:not(.fa-print):not(.fa-volume-high):not(.fa-headphones):not(.fa-stop):not(.fa-pause):not(.fa-play):not(.fa-expand):not(.fa-compass):not(.fa-palette):not(.fa-newspaper):not(.fa-landmark),
 .gcse-source-container i.fa-file-lines,
 .gcse-source-container i.fa-quote-left,
 .teacher-note i.fa-bullseye,
@@ -7985,26 +8159,97 @@ html[data-theme='primary'] body.sen-mode .app-sidebar .sidebar-unit-group-label 
 
 /* Primary Source Box Read-Aloud Button */
 .archival-source-box .read-aloud-btn {
-  background: #f8fafc;
-  border: 1px solid #cbd5e1;
-  color: #475569;
-  border-radius: 5px;
-  padding: 5px 8px;
-  font-size: 0.78rem;
+  width: auto !important;
+  min-width: 30px !important;
+  height: auto !important;
+  min-height: 30px !important;
+  padding: 5px 12px !important;
+  border-radius: 999px !important;
+  background: #0f172a !important;
+  border: 1px solid #0f172a !important;
+  color: #fef3c7 !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 6px !important;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.75rem !important;
+  font-weight: 700 !important;
+  line-height: 1 !important;
+  white-space: nowrap !important;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.14);
   transition: all 0.2s ease;
 }
 
-.archival-source-box .read-aloud-btn:hover {
-  background: #eff6ff;
-  border-color: #3b82f6;
-  color: #1e3a8a;
+.archival-source-box .read-aloud-btn i {
+  color: #fbbf24;
+}
+
+.archival-source-box .read-aloud-btn::after {
+  content: 'Listen';
+  position: static !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.75rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.archival-source-box .read-aloud-btn:not(.reading-active):hover {
+  background: #1e293b !important;
+  border-color: #1e293b !important;
+  color: #fef3c7 !important;
+  transform: none;
+}
+
+.archival-source-box .read-aloud-btn:focus-visible {
+  outline: 3px solid #0284c7;
+  outline-offset: 2px;
 }
 
 .archival-source-box .read-aloud-btn.reading-active {
-  background: #ef4444 !important;
-  border-color: #dc2626 !important;
+  background: #0284c7 !important;
+  border-color: #0284c7 !important;
   color: #ffffff !important;
-  box-shadow: 0 0 0 2px rgba(239, 68, 68, 0.3) !important;
+  box-shadow: 0 0 0 2px rgba(2, 132, 199, 0.28) !important;
+}
+
+.archival-source-box .read-aloud-btn.reading-active i {
+  color: #ffffff;
+}
+
+.archival-source-box .read-aloud-btn.reading-active::after {
+  content: 'Pause';
+}
+
+.archival-source-box .read-aloud-btn.reading-paused::after {
+  content: 'Resume';
+}
+
+body.ks2-mode-active .archival-source-box .read-aloud-btn {
+  background: #0f766e !important;
+  border-color: #0f766e !important;
+  color: #ffffff !important;
+  font-family: 'Lexend', 'Inter', sans-serif;
+}
+
+body.ks2-mode-active .archival-source-box .read-aloud-btn i {
+  color: #ffffff !important;
+}
+
+body.ks2-mode-active .archival-source-box .read-aloud-btn::after {
+  font-family: 'Lexend', 'Inter', sans-serif;
+}
+
+body.ks2-mode-active .archival-source-box .read-aloud-btn:not(.reading-active):hover {
+  background: #115e59 !important;
+  border-color: #115e59 !important;
+  color: #ffffff !important;
+}
+
+body.dark-mode .archival-source-box .read-aloud-btn {
+  border-color: rgba(251, 191, 36, 0.52) !important;
 }
 
 .archival-source-box.reading-highlight {
@@ -10928,6 +11173,58 @@ details.spotlight-drawer[open] summary i.fa-chevron-down {
 @media (max-width: 1120px) {
   #btn-copy-class-link .btn-text {
     display: none;
+  }
+}
+
+/* Medium desktop / split-screen laptop (933px–1260px): prevent header back button & breadcrumbs clipping */
+@media (min-width: 933px) and (max-width: 1260px) {
+  .app-header {
+    padding: 0 14px;
+    gap: 8px;
+  }
+
+  .header-left {
+    gap: 8px;
+    margin-right: 6px;
+  }
+
+  .app-header .back-btn {
+    padding: 5px 10px;
+    font-size: 0.78rem;
+    gap: 6px;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+
+  .header-search-bar {
+    min-width: 130px;
+    max-width: 175px;
+    padding: 5px 9px;
+  }
+}
+
+@media (min-width: 933px) and (max-width: 1140px) {
+  .app-header.has-back-btn #header-breadcrumbs {
+    display: none !important;
+  }
+
+  #btn-display-access .hh-da-desktop-lbl,
+  #btn-display-access .hh-da-desktop-icon {
+    display: none !important;
+  }
+
+  #btn-display-access .hh-da-mobile-lbl {
+    display: inline !important;
+    font-weight: 800;
+    font-size: 0.82rem;
+  }
+
+  #btn-header-teacher-tools .btn-text {
+    font-size: 0.75rem;
+  }
+
+  #btn-header-staff-toggle .btn-text {
+    font-size: 0.75rem;
   }
 }
 
@@ -15019,12 +15316,12 @@ body.ks2-mode-active #app-global-footer {
   min-width: 0 !important;
   max-width: none !important;
   height: auto !important;
-  min-height: 30px !important;
-  padding: 5px 12px !important;
+  min-height: 32px !important;
+  padding: 6px 13px !important;
   border-radius: 999px !important;
   background: #0f172a !important;
   border: 1px solid #0f172a !important;
-  color: #ffffff !important;
+  color: #fef3c7 !important;
   display: inline-flex !important;
   flex-direction: row !important;
   align-items: center !important;
@@ -15034,9 +15331,13 @@ body.ks2-mode-active #app-global-footer {
   overflow: visible !important;
   line-height: 1 !important;
   font-family: 'Inter', sans-serif;
-  font-size: 0.74rem !important;
+  font-size: 0.75rem !important;
   font-weight: 700;
-  box-shadow: none !important;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.14) !important;
+}
+
+.standard-narrative-container.is-unified-stage-card .stage-header-listen-bar .read-aloud-btn i {
+  color: #fbbf24;
 }
 
 .standard-narrative-container.is-unified-stage-card .stage-header-listen-bar .read-aloud-btn::after {
@@ -15049,7 +15350,7 @@ body.ks2-mode-active #app-global-footer {
   min-width: 0 !important;
   min-height: 0 !important;
   font-family: 'Inter', sans-serif;
-  font-size: 0.74rem;
+  font-size: 0.75rem;
   font-weight: 700;
   line-height: 1;
 }
@@ -15057,14 +15358,28 @@ body.ks2-mode-active #app-global-footer {
 .standard-narrative-container.is-unified-stage-card .stage-header-listen-bar .read-aloud-btn.reading-active {
   background: #0284c7 !important;
   border-color: #0284c7 !important;
+  color: #ffffff !important;
+}
+
+.standard-narrative-container.is-unified-stage-card .stage-header-listen-bar .read-aloud-btn.reading-active i {
+  color: #ffffff;
 }
 
 .standard-narrative-container.is-unified-stage-card .stage-header-listen-bar .read-aloud-btn.reading-active::after {
   content: 'Pause';
 }
 
+.standard-narrative-container.is-unified-stage-card .stage-header-listen-bar .read-aloud-btn.reading-paused::after {
+  content: 'Resume';
+}
+
 .standard-narrative-container.is-unified-stage-card .stage-header-listen-bar .read-aloud-btn:hover {
   background: #1e293b !important;
+}
+
+.standard-narrative-container.is-unified-stage-card .stage-header-listen-bar .read-aloud-btn:focus-visible {
+  outline: 3px solid #0284c7;
+  outline-offset: 2px;
 }
 
 /* 1. Pure Archival Photo / SVG Plate Spread (~55% Prose / ~45% Gallery Panel) */
@@ -15831,12 +16146,25 @@ details.archival-drawer[open] > summary .hh-evidential-move-pill {
   border-bottom: 1px solid #e7dec8 !important;
 }
 
+.standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid > details.cme-source-drawer > summary > div.hh-source-summary-left,
+.standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid > details.archival-drawer > summary > div.hh-source-summary-left {
+  align-items: flex-start !important;
+  gap: 6px 8px !important;
+}
+
 .hh-paired-sources-grid.is-side-by-side {
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 12px;
   padding: 12px 14px;
   background: #f8f4ea;
   align-items: start;
+}
+
+.hh-paired-sources-grid.is-side-by-side.has-wide-perspective-source,
+.hh-paired-sources-grid.is-side-by-side:has(> details.has-perspective-pair) {
+  grid-template-columns: 1fr;
+  gap: 12px;
+  padding: 12px 14px;
 }
 
 .standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid.is-side-by-side > details.cme-source-drawer,
@@ -15863,6 +16191,12 @@ details.archival-drawer[open] > summary .hh-evidential-move-pill {
   margin-right: 0 !important;
 }
 
+.standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid.is-side-by-side > details.cme-source-drawer > summary .hh-source-summary-body,
+.standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid.is-side-by-side > details.archival-drawer > summary .hh-source-summary-body {
+  flex: 1 1 200px !important;
+  min-width: 0 !important;
+}
+
 .standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid.is-side-by-side > details.cme-source-drawer > summary .archival-drawer-title,
 .standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid.is-side-by-side > details.archival-drawer > summary .archival-drawer-title {
   flex: 1 1 180px !important;
@@ -15873,6 +16207,11 @@ details.archival-drawer[open] > summary .hh-evidential-move-pill {
 
 .hh-paired-sources-grid.is-side-by-side .archival-image {
   max-height: 260px !important;
+}
+
+.hh-paired-sources-grid.is-side-by-side.has-wide-perspective-source .archival-image,
+.hh-paired-sources-grid.is-side-by-side:has(> details.has-perspective-pair) .archival-image {
+  max-height: 280px !important;
 }
 
 /* 6. KS2 Touch Target Ergonomics & Narrow-Viewport Single-Column Adaptation */
@@ -15918,6 +16257,18 @@ body.ks2-mode-active .hh-sq-stretch-btn {
     grid-template-columns: 1fr !important;
     padding: 8px 10px;
     gap: 8px;
+  }
+
+  .standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid.is-side-by-side > details.cme-source-drawer > summary > div.hh-source-summary-left,
+  .standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid.is-side-by-side > details.archival-drawer > summary > div.hh-source-summary-left,
+  .standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid.is-side-by-side > details.cme-source-drawer > summary .hh-source-summary-body,
+  .standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid.is-side-by-side > details.archival-drawer > summary .hh-source-summary-body {
+    flex: 1 1 auto !important;
+  }
+
+  .standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid.is-side-by-side > details.cme-source-drawer > summary .archival-drawer-title,
+  .standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid.is-side-by-side > details.archival-drawer > summary .archival-drawer-title {
+    flex: 0 1 auto !important;
   }
 
   .hh-evidential-move-pill {
@@ -17654,6 +18005,7 @@ details.cme-source-drawer .archival-meta-tag.is-competing-perspectives {
 }
 
 .perspective-pair-container {
+  container: perspective-pair / inline-size;
   display: flex;
   flex-direction: column;
   gap: 12px;
@@ -17671,10 +18023,23 @@ details.cme-source-drawer .archival-meta-tag.is-competing-perspectives {
 }
 
 .perspective-shared-img-wrap {
-  flex: 0 1 280px;
+  position: relative;
+  flex: 0 1 320px;
   display: flex;
+  flex-direction: column;
+  align-items: center;
   justify-content: center;
+  gap: 10px;
   margin: 0 auto;
+  text-align: center;
+}
+
+.perspective-shared-img-wrap:only-child {
+  flex: 1 1 100%;
+}
+
+.perspective-shared-tour-btn {
+  white-space: nowrap;
 }
 
 .perspective-shared-img {
@@ -17743,6 +18108,12 @@ details.cme-source-drawer .archival-meta-tag.is-competing-perspectives {
 }
 
 @media (max-width: 759.98px) {
+  .perspective-pair-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@container perspective-pair (max-width: 600px) {
   .perspective-pair-grid {
     grid-template-columns: 1fr;
   }
@@ -19071,6 +19442,10 @@ dialog.sc-map-dialog .sc-lightbox-header {
   .slide-compare-range,
   .slide-compare-enlarge-btn {
     display: none !important;
+  }
+
+  .perspective-pair-container {
+    container-type: normal !important;
   }
 
   details.cme-source-drawer.has-perspective-pair {
@@ -21299,36 +21674,43 @@ blockquote {
   color: #cbd5e1;
 }
 
-/* Quiet glass-pill Listen button tucked into photo corner */
+/* Prominent Studio Listen button anchored cleanly in photo corner */
 .btn-banner-listen {
-  background: rgba(15, 23, 42, 0.78);
-  color: #f8fafc;
-  border: 1px solid rgba(255, 255, 255, 0.28);
+  background: rgba(15, 23, 42, 0.9);
+  color: #fef3c7;
+  border: 1.5px solid rgba(251, 191, 36, 0.65);
   border-radius: 999px;
-  padding: 5px 11px;
+  padding: 7px 14px;
+  min-height: 36px;
   font-family: 'Inter', sans-serif;
-  font-size: 0.76rem;
+  font-size: 0.82rem;
   font-weight: 700;
   letter-spacing: 0.01em;
   cursor: pointer;
   display: inline-flex;
   align-items: center;
-  gap: 6px;
-  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.35);
+  gap: 7px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.42);
   backdrop-filter: blur(6px);
   -webkit-backdrop-filter: blur(6px);
   transition: background 0.16s ease, border-color 0.16s ease, transform 0.14s ease;
 }
 
 .btn-banner-listen i {
-  color: #e2e8f0;
-  font-size: 0.72rem;
+  color: #fbbf24;
+  font-size: 0.8rem;
 }
 
 .btn-banner-listen:hover {
-  background: rgba(15, 23, 42, 0.94);
-  border-color: rgba(255, 255, 255, 0.58);
+  background: rgba(15, 23, 42, 0.98);
+  border-color: #fde68a;
+  color: #ffffff;
   transform: translateY(-1px);
+}
+
+.btn-banner-listen:focus-visible {
+  outline: 3px solid #fde68a;
+  outline-offset: 2px;
 }
 
 /* Stacked mobile card (Photo cleanly on top, title card underneath) */
@@ -28261,6 +28643,11 @@ body.ks2-mode-active .ks2-prologue-audio-bar .read-aloud-btn {
   text-transform: none !important;
   letter-spacing: 0 !important;
   box-shadow: 0 2px 6px rgba(15, 118, 110, 0.2) !important;
+}
+
+body.ks2-mode-active .ks2-prologue-audio-bar .read-aloud-btn i,
+body.ks2-mode-active .stage-header-listen-bar .read-aloud-btn i {
+  color: #ffffff !important;
 }
 
 body.ks2-mode-active .ks2-prologue-audio-bar .read-aloud-btn:hover {

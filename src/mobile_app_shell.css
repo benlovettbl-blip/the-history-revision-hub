@@ -271,6 +271,12 @@
     padding-bottom: calc(96px + env(safe-area-inset-bottom, 0px)) !important;
   }
 
+  body.hh-has-bottom-nav .hh-filter-bar,
+  body.hh-has-bottom-nav .course-filter-pill,
+  body.hh-has-bottom-nav .module-card {
+    scroll-margin-bottom: calc(92px + env(safe-area-inset-bottom, 0px));
+  }
+
   body.hh-schools-view .app-body,
   body.hh-schools-view #main-content {
     padding-bottom: calc(28px + env(safe-area-inset-bottom, 0px)) !important;

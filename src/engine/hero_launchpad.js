@@ -1,6 +1,7 @@
 import { isVerifiedPdf } from '../verified_pdf_manifest.js';
 import { resolvePdfUrl } from './assets.js';
 import { hasVerifiedStaffSession } from './staff_auth.js';
+import { resolvePostcardsForUnit } from '../data/postcards_helper.js';
 import {
   UNIT_RESOURCES_CATALOG,
   getUnitCatalogEntry,
@@ -308,6 +309,43 @@ function renderBookletCard(unitId, bucketKey, bucket, accentColor, badgeClass, s
   `;
 }
 
+function renderPostcardsBookletCard(unitId) {
+  const pc = resolvePostcardsForUnit(unitId);
+  const badgeText = pc.isDirectUnitPack
+    ? 'FREE · 8 PLATES'
+    : pc.isSisterMatch
+      ? 'FREE · MATCHED (8)'
+      : 'FREE · SERIES I (16)';
+  const pagesLabel = pc.cardCount === 8 ? '4p A4 Duplex' : '8p A4 Duplex';
+  const desc = pc.isDirectUnitPack
+    ? 'Museum-grade Public Domain praise postcards for this unit with scannable audio-story QR codes.'
+    : pc.isSisterMatch
+      ? 'Topic-matched Public Domain praise postcards ready for A4 duplex printing.'
+      : 'Universal Series I Historian’s Collection — 16 museum-grade praise postcards.';
+  return `
+    <div class="urb-booklet-card" style="background: #ffffff; border: 1.5px solid #fde68a; border-top: 3.5px solid #d97706; border-radius: 10px; padding: 14px; display: flex; flex-direction: column; justify-content: space-between; gap: 10px; box-shadow: 0 2px 6px rgba(15,23,42,0.03);">
+      <div>
+        <div style="display: flex; align-items: center; justify-content: space-between; gap: 6px; margin-bottom: 7px;">
+          <span style="font-size: 0.65rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; padding: 2px 7px; border-radius: 4px; background: #fffbeb; color: #92400e; border: 1px solid #fcd34d;">
+            ${badgeText}
+          </span>
+          <span class="urb-pages-badge" style="font-size: 0.69rem; font-weight: 700; color: #475569; background: #f8fafc; border: 1px solid #e2e8f0; padding: 2px 7px; border-radius: 4px;">${pagesLabel}</span>
+        </div>
+        <h4 style="margin: 0 0 4px 0; font-size: 0.92rem; font-weight: 800; color: #0f172a; line-height: 1.25;">Praise Postcards</h4>
+        <p style="margin: 0; font-size: 0.76rem; line-height: 1.42; color: #475569;">${desc}</p>
+      </div>
+      <div style="display: flex; align-items: center; gap: 6px; padding-top: 8px; border-top: 1px solid #f1f5f9; flex-wrap: wrap;">
+        <a href="${pc.studioUrl}" target="_blank" rel="noopener" style="flex: 1.15; padding: 7px 10px; border-radius: 6px; font-size: 0.76rem; font-weight: 700; background: #b45309; color: #ffffff; text-decoration: none; display: inline-flex; align-items: center; justify-content: center; gap: 5px;" title="${pc.label}">
+          <i class="fa-solid fa-award"></i> <span>Open &amp; Print</span>
+        </a>
+        <a href="${pc.directPdfUrl}" target="_blank" rel="noopener" style="flex: 1; padding: 7px 10px; border-radius: 6px; font-size: 0.76rem; font-weight: 700; background: #ffffff; color: #0f172a; border: 1px solid #cbd5e1; text-decoration: none; display: inline-flex; align-items: center; justify-content: center; gap: 5px;" title="Download ready-to-print A4 duplex PDF">
+          <i class="fa-solid fa-file-pdf" style="color: #dc2626;"></i> <span>PDF ↓</span>
+        </a>
+      </div>
+    </div>
+  `;
+}
+
 function renderWorksheetsCard(unitId, worksheets) {
   if (!Array.isArray(worksheets) || worksheets.length === 0) return '';
   const first = worksheets[0];
@@ -458,6 +496,7 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
     renderBookletCard(unitId, 'revisionGuide', cfg.revisionGuide, '#0d9488', 'background:#f0fdfa;color:#0f766e;border:1px solid #99f6e4;', staffActive),
     renderWorksheetsCard(unitId, cfg.worksheets),
     renderBookletCard(unitId, 'schemeOfWork', cfg.schemeOfWork, '#be185d', 'background:#fdf2f8;color:#9d174d;border:1px solid #fbcfe8;', staffActive),
+    renderPostcardsBookletCard(unitId),
     cfg.sourceBibliography && cfg.sourceBibliography.pdfUrl && isVerifiedPdf(cfg.sourceBibliography.pdfUrl)
       ? renderBookletCard(
           unitId,
@@ -1073,6 +1112,15 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
                 <span>Atlas</span>
               </button>`
                       : ''
+            }
+            ${
+              (() => {
+                const pc = resolvePostcardsForUnit(unitId);
+                return `<a href="${pc.studioUrl}" target="_blank" rel="noopener" class="hh-staff-only-sticky-btn" style="display: ${staffActive ? 'inline-flex' : 'none'}; background: #78350f; color: #fef3c7; border: 1px solid #f59e0b; border-radius: 7px; padding: 6px 11px; font-size: 0.78rem; font-weight: 700; text-decoration: none; align-items: center; gap: 6px;" title="${pc.label}">
+                  <i class="fa-solid fa-award" style="color: #fbbf24;"></i>
+                  <span>Postcards</span>
+                </a>`;
+              })()
             }
             ${
               !isKs1

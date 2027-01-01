@@ -43,6 +43,10 @@ import {
   verifyStaffPasskeyAsync,
   getStaffSyncAuthHeader,
 } from './engine/staff_auth.js';
+import {
+  getUnifiedTeacherClasses,
+  syncHwRosterIntoBookmarks,
+} from './engine/teacher_roster_sync.js';
 
 const DIARY_STORAGE_KEY = 'hh_teacher_homework_diary_v1';
 const CLASSES_STORAGE_KEY = 'hh_hw_saved_classes_v1';
@@ -207,11 +211,12 @@ function normalizeRevisionPool(rawPool) {
 
 export function loadClassRoster() {
   try {
+    let base = [];
     const raw = localStorage.getItem(CLASS_ROSTER_STORAGE_KEY);
     if (raw) {
       const parsed = JSON.parse(raw);
       if (Array.isArray(parsed)) {
-        return parsed
+        base = parsed
           .map((item) =>
             typeof item === 'string'
               ? { name: item.trim().slice(0, 24), unitId: '', revisionPool: [] }
@@ -223,15 +228,40 @@ export function loadClassRoster() {
           )
           .filter((x) => x.name);
       }
+    } else {
+      // Migrate legacy string list if present
+      const legacyRaw = localStorage.getItem(CLASSES_STORAGE_KEY);
+      const legacy = legacyRaw ? JSON.parse(legacyRaw) : [];
+      if (Array.isArray(legacy) && legacy.length > 0) {
+        base = legacy
+          .filter((x) => typeof x === 'string' && x.trim())
+          .map((name) => ({ name: name.trim().slice(0, 24), unitId: '', revisionPool: [] }));
+      }
     }
-    // Migrate legacy string list if present
-    const legacyRaw = localStorage.getItem(CLASSES_STORAGE_KEY);
-    const legacy = legacyRaw ? JSON.parse(legacyRaw) : [];
-    if (Array.isArray(legacy) && legacy.length > 0) {
-      return legacy
-        .filter((x) => typeof x === 'string' && x.trim())
-        .map((name) => ({ name: name.trim().slice(0, 24), unitId: '', revisionPool: [] }));
-    }
+
+    // Merge unified Dashboard `My Classes` entries non-destructively
+    const unified = getUnifiedTeacherClasses();
+    const map = new Map();
+    base.forEach((c) => {
+      map.set(c.name.toLowerCase(), { ...c, lessonIndex: 0 });
+    });
+    unified.forEach((u) => {
+      const key = u.name.toLowerCase();
+      const prev = map.get(key);
+      if (prev) {
+        if (!prev.unitId && u.unitId) prev.unitId = u.unitId;
+        prev.revisionPool = normalizeRevisionPool([...prev.revisionPool, ...(u.revisionPool || [])]);
+        prev.lessonIndex = Number.isFinite(u.lessonIndex) ? u.lessonIndex : 0;
+      } else {
+        map.set(key, {
+          name: u.name,
+          unitId: u.unitId || '',
+          revisionPool: normalizeRevisionPool(u.revisionPool),
+          lessonIndex: Number.isFinite(u.lessonIndex) ? u.lessonIndex : 0,
+        });
+      }
+    });
+    return Array.from(map.values()).slice(0, 24);
   } catch (_) {}
   return [];
 }
@@ -256,6 +286,7 @@ function saveClassRoster(roster, { skipCloud = false } = {}) {
     localStorage.setItem(CLASS_ROSTER_STORAGE_KEY, JSON.stringify(clean));
     localStorage.setItem(CLASSES_STORAGE_KEY, JSON.stringify(clean.map((c) => c.name)));
   } catch (_) {}
+  syncHwRosterIntoBookmarks(clean, (uid) => getCompactUnitTitle(uid, uid));
   if (!skipCloud) {
     pushDiaryToCloud();
   }
@@ -460,6 +491,10 @@ export async function syncTeacherHomeworkCloudOnLogin() {
   return syncDiaryFromCloud({ silent: true });
 }
 
+if (typeof window !== 'undefined') {
+  window.__hhPushHomeworkRosterToCloud = () => pushDiaryToCloud();
+}
+
 async function pushDiaryToCloud() {
   if (typeof window === 'undefined' || typeof fetch !== 'function' || !hasVerifiedStaffSession()) {
     return false;
@@ -474,7 +509,11 @@ async function pushDiaryToCloud() {
         'X-Staff-Auth': authHeader,
       },
       body: JSON.stringify({
-        classes: loadClassRoster(),
+        classes: loadClassRoster().map((c) => ({
+          name: c.name,
+          unitId: c.unitId || '',
+          revisionPool: normalizeRevisionPool(c.revisionPool),
+        })),
         entries: loadTeacherHomeworkDiary(),
       }),
     });

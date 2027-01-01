@@ -209,12 +209,12 @@ function sharedAtlasCss(extraCss = '') {
       .sea-lbl-xs { font-family: Georgia, 'Times New Roman', serif; font-size: 9px; font-style: italic; font-weight: 700; fill: #0369a1; opacity: 0.92; paint-order: stroke fill; stroke: rgba(255,255,255,0.85); stroke-width: 2.2px; stroke-linejoin: round; }
       .riv-lbl { font-family: Georgia, 'Times New Roman', serif; font-size: 8.8px; font-style: italic; font-weight: 700; fill: #0284c7; paint-order: stroke fill; stroke: rgba(255,255,255,0.9); stroke-width: 2.4px; stroke-linejoin: round; }
       .lbl-ctx { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 9.6px; font-weight: 800; fill: #64748b; letter-spacing: 1.5px; paint-order: stroke fill; stroke: rgba(255,255,255,0.88); stroke-width: 3px; stroke-linejoin: round; }
-      .lbl-ctx-sm { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 8.3px; font-weight: 800; fill: #64748b; letter-spacing: 0.9px; paint-order: stroke fill; stroke: rgba(255,255,255,0.88); stroke-width: 2.6px; stroke-linejoin: round; }
+      .lbl-ctx-sm { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 8.8px; font-weight: 800; fill: #64748b; letter-spacing: 0.85px; paint-order: stroke fill; stroke: #ffffff; stroke-width: 3.0px; stroke-linejoin: round; }
       .lbl-west { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 9.4px; font-weight: 800; fill: #1e40af; letter-spacing: 1px; paint-order: stroke fill; stroke: rgba(255,255,255,0.92); stroke-width: 3px; stroke-linejoin: round; }
       .lbl-west-sm { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 8.2px; font-weight: 800; fill: #1e40af; letter-spacing: 0.6px; paint-order: stroke fill; stroke: rgba(255,255,255,0.92); stroke-width: 2.8px; stroke-linejoin: round; }
       .lbl-truman { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 9.5px; font-weight: 800; fill: #0f766e; letter-spacing: 1px; paint-order: stroke fill; stroke: rgba(255,255,255,0.92); stroke-width: 3px; stroke-linejoin: round; }
       .lbl-sat { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 9.8px; font-weight: 800; fill: #78350f; letter-spacing: 0.9px; paint-order: stroke fill; stroke: rgba(255,255,255,0.92); stroke-width: 3.1px; stroke-linejoin: round; }
-      .lbl-sat-sm { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 8.3px; font-weight: 800; fill: #78350f; letter-spacing: 0.45px; paint-order: stroke fill; stroke: rgba(255,255,255,0.92); stroke-width: 2.8px; stroke-linejoin: round; }
+      .lbl-sat-sm { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 8.5px; font-weight: 800; fill: #78350f; letter-spacing: 0.45px; paint-order: stroke fill; stroke: #ffffff; stroke-width: 3.4px; stroke-linejoin: round; }
       .lbl-ussr { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 13.5px; font-weight: 900; fill: #881337; letter-spacing: 2.2px; paint-order: stroke fill; stroke: rgba(255,255,255,0.94); stroke-width: 3.8px; stroke-linejoin: round; }
       .lbl-pact { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 9.5px; font-weight: 800; fill: #881337; letter-spacing: 0.85px; paint-order: stroke fill; stroke: rgba(255,255,255,0.92); stroke-width: 3px; stroke-linejoin: round; }
       .lbl-pact-sm { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 8.2px; font-weight: 800; fill: #881337; letter-spacing: 0.4px; paint-order: stroke fill; stroke: rgba(255,255,255,0.92); stroke-width: 2.8px; stroke-linejoin: round; }
@@ -462,7 +462,7 @@ function buildMap1() {
       .zone-lbl-uk { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 11px; font-weight: 900; fill: #1e3a8a; letter-spacing: 1.2px; paint-order: stroke fill; stroke: rgba(255,255,255,0.94); stroke-width: 3.4px; stroke-linejoin: round; }
       .zone-lbl-us { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 11px; font-weight: 900; fill: #0c4a6e; letter-spacing: 1.2px; paint-order: stroke fill; stroke: rgba(255,255,255,0.94); stroke-width: 3.4px; stroke-linejoin: round; }
       .zone-lbl-fr { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 9.8px; font-weight: 900; fill: #312e81; letter-spacing: 0.9px; paint-order: stroke fill; stroke: rgba(255,255,255,0.94); stroke-width: 3.2px; stroke-linejoin: round; }
-      .zone-lbl-su { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 11px; font-weight: 900; fill: #881337; letter-spacing: 1.1px; paint-order: stroke fill; stroke: rgba(255,255,255,0.94); stroke-width: 3.4px; stroke-linejoin: round; }
+      .zone-lbl-su { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 11px; font-weight: 900; fill: #881337; letter-spacing: 1.1px; paint-order: stroke fill; stroke: #ffffff; stroke-width: 4.6px; stroke-linejoin: round; }
       .pol-lbl { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 11px; font-weight: 900; fill: #92400e; letter-spacing: 1.4px; paint-order: stroke fill; stroke: rgba(255,255,255,0.94); stroke-width: 3.4px; stroke-linejoin: round; }
       .inset-hdr { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 9.5px; font-weight: 800; fill: #f8fafc; letter-spacing: 1.1px; }
       .sec-lbl { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 9.2px; font-weight: 800; letter-spacing: 0.5px; paint-order: stroke fill; stroke: rgba(255,255,255,0.95); stroke-width: 3.2px; stroke-linejoin: round; }
@@ -659,7 +659,7 @@ function buildMap1() {
     const [fx2, fy2] = pt(9.18, 47.88);
     parts.push(`    <text data-check-box="1" x="${fx2}" y="${fy2}" text-anchor="middle" class="lbl-west-sm">FRENCH ZONE (S)</text>`);
 
-    const [sx, sy] = pt(12.35, 51.82);
+    const [sx, sy] = pt(12.35, 51.72);
     parts.push(`    <text data-check-box="1" x="${sx}" y="${sy}" text-anchor="middle" class="zone-lbl-su"><tspan x="${sx}" dy="0">SOVIET ZONE</tspan><tspan x="${sx}" dy="10" class="lbl-sub">(SBZ • Eastern Germany)</tspan></text>`);
   }
 
@@ -706,14 +706,14 @@ function buildMap1() {
     <rect x="${INSET_X}" y="${INSET_MAP_Y}" width="${INSET_W}" height="${INSET_MAP_H}" fill="#fee2e2" />
     <g clip-path="url(#berlin-inset-clip)">
       <!-- Surrounding Soviet Zone (Brandenburg) -->
-      <rect x="${INSET_X}" y="${INSET_MAP_Y}" width="${INSET_W}" height="${INSET_MAP_H}" fill="#ffe4e6" />
+      <rect x="${INSET_X}" y="${INSET_MAP_Y}" width="${INSET_W}" height="${INSET_MAP_H}" fill="#fff1f2" />
 `);
-  // 4 Berlin Sectors from 97 ALKIS Ortsteile
+  // 4 Berlin Sectors from 97 ALKIS Ortsteile — EXACT colour parity with Main Map & Legend!
   const secConfigs = [
-    { list: berlinSectors.french, outer: frSecOuter, fill: '#c7d2fe', stroke: '#4338ca' },
-    { list: berlinSectors.british, outer: brSecOuter, fill: '#bae6fd', stroke: '#0284c7' },
-    { list: berlinSectors.american, outer: usSecOuter, fill: '#93c5fd', stroke: '#1d4ed8' },
-    { list: berlinSectors.soviet, outer: svSecOuter, fill: '#fda4af', stroke: '#be123c' },
+    { list: berlinSectors.french, outer: frSecOuter, fill: '#e0e7ff', stroke: '#4338ca' },
+    { list: berlinSectors.british, outer: brSecOuter, fill: '#bfdbfe', stroke: '#1d4ed8' },
+    { list: berlinSectors.american, outer: usSecOuter, fill: '#dbeafe', stroke: '#0369a1' },
+    { list: berlinSectors.soviet, outer: svSecOuter, fill: '#fecdd3', stroke: '#be123c' },
   ];
   for (const sc of secConfigs) {
     for (const f of sc.list) {
@@ -730,12 +730,12 @@ function buildMap1() {
   }
   parts.push(`      <path d="${cleanPath(berlinInsetPath(spreeGeo), 0.8)}" fill="none" stroke="#0284c7" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" />`);
 
-  // Berlin Inset Labels (0 overlaps!)
+  // Berlin Inset Labels (0 overlaps — pulled cleanly inside sector boundaries!)
   const insetSecLabels = [
     { lon: 13.315, lat: 52.605, text: 'FRENCH SECTOR', fill: '#312e81' },
-    { lon: 13.222, lat: 52.512, text: 'BRITISH SECTOR', fill: '#0c4a6e' },
-    { lon: 13.325, lat: 52.426, text: 'AMERICAN SECTOR', fill: '#1e3a8a' },
-    { lon: 13.578, lat: 52.565, text: 'SOVIET SECTOR', sub: '(East Berlin)', fill: '#881337' },
+    { lon: 13.218, lat: 52.515, text: 'BRITISH SECTOR', fill: '#1e3a8a' },
+    { lon: 13.325, lat: 52.426, text: 'AMERICAN SECTOR', fill: '#0c4a6e' },
+    { lon: 13.545, lat: 52.562, text: 'SOVIET SECTOR', sub: '(East Berlin)', fill: '#881337' },
   ];
   for (const s of insetSecLabels) {
     const [sx, sy] = bPt(s.lon, s.lat);
@@ -1237,12 +1237,12 @@ function buildMap2() {
     { lon: 9.3, lat: 56.1, text: 'DENMARK', cls: 'lbl-west-sm' },
     // Neutral / Excluded
     { lon: -3.6, lat: 40.2, text: 'SPAIN', sub: 'Excluded', cls: 'lbl-ctx' },
-    { lon: 25.4, lat: 60.55, text: 'FINLAND', cls: 'lbl-ctx' },
+    { lon: 24.9, lat: 60.95, text: 'FINLAND', sub: 'Excluded', cls: 'lbl-ctx' },
     // Truman Doctrine (Mar 1947)
     { lon: 21.55, lat: 39.65, text: 'GREECE', sub: 'Mar 1947', cls: 'lbl-truman' },
     { lon: 34.5, lat: 39.0, text: 'TURKEY', sub: 'Truman Doctrine • $400m', cls: 'lbl-truman' },
     // Soviet Satellite States (Cominform & Comecon)
-    { lon: 12.3, lat: 51.6, text: 'SBZ / GDR', cls: 'lbl-sat-sm' },
+    { lon: 12.82, lat: 51.55, text: 'SBZ / GDR', cls: 'lbl-sat-sm' },
     { lon: 18.0, lat: 51.75, text: 'POLAND', sub: '1947 Rigged Vote', cls: 'lbl-sat' },
     { lon: 17.8, lat: 49.25, text: 'CZECHOSLOVAKIA', sub: 'Feb 1948 Coup', cls: 'lbl-sat-sm', angle: 16 },
     { lon: 19.65, lat: 46.52, text: 'HUNGARY', sub: '1947–49', cls: 'lbl-sat-sm' },
@@ -1285,7 +1285,7 @@ function buildMap2() {
     { lon: 13.78, lat: 45.65, name: 'Trieste', dx: -5, dy: 5, anchor: 'end', highlight: true },
     { lon: 21.01, lat: 52.23, name: 'Warsaw', dx: 5, dy: -4, anchor: 'start' },
     { lon: 14.42, lat: 50.08, name: 'Prague', dx: 5, dy: -3, anchor: 'start', major: true },
-    { lon: 19.04, lat: 47.50, name: 'Budapest', dx: 4, dy: 10, anchor: 'start' },
+    { lon: 19.04, lat: 47.50, name: 'Budapest', dx: 3, dy: 12, anchor: 'start' },
     { lon: 26.10, lat: 44.43, name: 'Bucharest', dx: 5, dy: 4, anchor: 'start' },
     { lon: 20.46, lat: 44.81, name: 'Belgrade', dx: 5, dy: 3, anchor: 'start' },
     { lon: 23.73, lat: 37.98, name: 'Athens', dx: 7, dy: 8, anchor: 'start', major: true },
@@ -1559,7 +1559,7 @@ function buildMap3() {
       ${sharedAtlasCss(`
       .atl-badge-txt { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 9px; font-weight: 800; fill: #1e3a8a; letter-spacing: 0.4px; }
       .atl-badge-sub { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 8px; font-weight: 700; fill: #334155; }
-      .lbl-frg { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 9.2px; font-weight: 900; fill: #1e3a8a; letter-spacing: 0.7px; paint-order: stroke fill; stroke: rgba(255,255,255,0.96); stroke-width: 3.4px; stroke-linejoin: round; }
+      .lbl-frg { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 9.2px; font-weight: 900; fill: #1e3a8a; letter-spacing: 0.7px; paint-order: stroke fill; stroke: #ffffff; stroke-width: 5.0px; stroke-linejoin: round; }
       `)}
     ]]></style>
     <clipPath id="map-viewport">
@@ -1690,7 +1690,7 @@ function buildMap3() {
     // NATO
     { lon: -1.9, lat: 52.9, text: 'UNITED', text2: 'KINGDOM', cls: 'lbl-west' },
     { lon: 2.2, lat: 46.2, text: 'FRANCE', sub: 'NATO 1949', cls: 'lbl-west' },
-    { lon: 4.15, lat: 50.85, text: 'BELG.', cls: 'lbl-west-sm' },
+    { lon: 3.92, lat: 50.85, text: 'BELG.', cls: 'lbl-west-sm' },
     { lon: 5.5, lat: 52.4, text: 'NETH.', cls: 'lbl-west-sm' },
     { lon: -8.1, lat: 39.7, text: 'PORTUGAL', cls: 'lbl-west-sm', angle: -78 },
     { lon: 8.9, lat: 60.25, text: 'NORWAY', sub: 'NATO 1949', cls: 'lbl-west-sm' },
@@ -1713,7 +1713,7 @@ function buildMap3() {
     { lon: -8.1, lat: 53.3, text: 'IRELAND', cls: 'lbl-ctx-sm' },
     { lon: -3.6, lat: 40.2, text: 'SPAIN', sub: 'Non-NATO', cls: 'lbl-ctx' },
     { lon: 8.2, lat: 46.8, text: 'SWITZ.', cls: 'lbl-ctx-sm' },
-    { lon: 13.55, lat: 47.35, text: 'AUSTRIA', sub: 'Neutral 1955', cls: 'lbl-ctx-sm' },
+    { lon: 13.82, lat: 47.48, text: 'AUSTRIA', sub: 'Neutral 1955', cls: 'lbl-ctx-sm' },
     { lon: 15.0, lat: 59.2, text: 'SWEDEN', sub: 'Neutral', cls: 'lbl-ctx-sm' },
     { lon: 25.4, lat: 60.55, text: 'FINLAND', sub: 'Neutral', cls: 'lbl-ctx-sm' },
     { lon: 18.2, lat: 44.1, text: 'YUGOSLAVIA', sub: 'Non-Aligned', cls: 'lbl-ctx-sm' },
@@ -1731,6 +1731,9 @@ function buildMap3() {
     const [cx, cy] = pt(c.lon, c.lat);
     const tr = c.angle ? ` transform="rotate(${c.angle} ${cx} ${cy})"` : '';
     if (c.text2 && c.sub2) {
+      if (c.cls === 'lbl-frg') {
+        parts.push(`    <rect x="${cx - 38}" y="${cy - 9.5}" width="76" height="31.5" rx="5" fill="rgba(255,255,255,0.88)" stroke="#93c5fd" stroke-width="0.9" />`);
+      }
       parts.push(`    <text data-check-box="1" x="${cx}" y="${cy}" text-anchor="middle" class="${c.cls}"${tr}><tspan x="${cx}" dy="0">${esc(c.text)}</tspan><tspan x="${cx}" dy="9.5">${esc(c.text2)}</tspan><tspan x="${cx}" dy="9.2" class="lbl-sub">(${esc(c.sub2)})</tspan></text>`);
     } else if (c.text2) {
       parts.push(`    <text data-check-box="1" x="${cx}" y="${cy}" text-anchor="middle" class="${c.cls}"${tr}><tspan x="${cx}" dy="0">${esc(c.text)}</tspan><tspan x="${cx}" dy="10">${esc(c.text2)}</tspan></text>`);
@@ -2002,7 +2005,7 @@ function buildMap4() {
   parts.push(`<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="cw5-title cw5-desc">
   <title id="cw5-title">Divided Berlin, The Refugee Brain Drain and Construction of the Berlin Wall (1958–61)</title>
-  <desc id="cw5-desc">High-resolution ALKIS Ortsteile GIS map of Greater Berlin surrounded by East Germany (GDR), showing the French, British, American, and Soviet sectors, the exact 155 km Berlin Wall ring (112 km outer encirclement and 43 km inner-city sector wall built from 13 August 1961), Checkpoint Charlie, Brandenburg Gate, Bernauer Strasse, Potsdamer Platz, Schöneberg Rathaus, and West Berlin's three airfields (Tegel, Gatow, Tempelhof).</desc>
+  <desc id="cw5-desc">High-resolution ALKIS Ortsteile GIS map of Greater Berlin surrounded by East Germany (GDR), showing the French, British, American, and Soviet sectors, the exact 155 km Berlin Wall ring (112 km outer encirclement and 43 km inner-city sector wall built from 13 August 1961), Checkpoint Charlie, Brandenburg Gate, Bernauer Strasse, Potsdamer Platz, and Schöneberg Rathaus.</desc>
   <defs>
     <style type="text/css"><![CDATA[
       ${sharedAtlasCss(`
@@ -2070,20 +2073,6 @@ function buildMap4() {
     if (d) parts.push(`    <path d="${d}" fill="#7dd3fc" stroke="#0284c7" stroke-width="0.95" stroke-linejoin="round" />`);
   }
 
-  // Western Air Corridor Approach Vectors from West Germany into Tegel, Gatow & Tempelhof
-  const airApproaches = [
-    { from: [12.82, 52.615], to: [13.275, 52.562], label: '← Hamburg Air Corridor', lx: 12.97, ly: 52.606, angle: 7 },
-    { from: [12.82, 52.474], to: [13.128, 52.474], label: '← Hanover Air Corridor', lx: 12.94, ly: 52.485, angle: 0 },
-    { from: [12.88, 52.345], to: [13.388, 52.470], label: '← Frankfurt Air Corridor', lx: 12.98, ly: 52.362, angle: -22 },
-  ];
-  for (const aa of airApproaches) {
-    const d = cleanPath(geoPath({ type: 'LineString', coordinates: [aa.from, aa.to] }), 0.4);
-    parts.push(`    <path d="${d}" fill="none" stroke="#ffffff" stroke-width="3.6" opacity="0.82" />`);
-    parts.push(`    <path d="${d}" fill="none" stroke="#1d4ed8" stroke-width="2.0" stroke-dasharray="6,4" />`);
-    const [lx, ly] = pt(aa.lx, aa.ly);
-    parts.push(`    <text data-check-box="1" x="${lx}" y="${ly}" text-anchor="middle" class="lbl-sub" transform="rotate(${aa.angle} ${lx} ${ly})">${esc(aa.label)}</text>`);
-  }
-
   // Pre-Aug 1961 Refugee "Brain Drain" Escape Arrow crossing the sector border INTO West Berlin (later sealed by Wall)
   const drainArrow = {
     from: [13.458, 52.582],
@@ -2137,7 +2126,7 @@ function buildMap4() {
   const waterLabels = [
     { lon: 13.152, lat: 52.425, text: 'Wannsee / Havel', angle: -54 },
     { lon: 13.655, lat: 52.442, text: 'Müggelsee', angle: 0 },
-    { lon: 13.495, lat: 52.487, text: 'R. Spree', angle: -28 },
+    { lon: 13.567, lat: 52.456, text: 'R. Spree', angle: 20 },
   ];
   for (const w of waterLabels) {
     const [wx, wy] = pt(w.lon, w.lat);
@@ -2156,8 +2145,8 @@ function buildMap4() {
   // Four Allied Sector Titles
   const secLabels = [
     { lon: 13.298, lat: 52.612, text: 'FRENCH SECTOR', sub: 'West Berlin • NW', fill: '#312e81' },
-    { lon: 13.184, lat: 52.532, text: 'BRITISH SECTOR', sub: 'West Berlin • West', fill: '#0c4a6e' },
-    { lon: 13.305, lat: 52.412, text: 'AMERICAN SECTOR', sub: 'West Berlin • South', fill: '#1e3a8a' },
+    { lon: 13.214, lat: 52.521, text: 'BRITISH SECTOR', sub: 'West Berlin • West', fill: '#0c4a6e' },
+    { lon: 13.280, lat: 52.435, text: 'AMERICAN SECTOR', sub: 'West Berlin • South', fill: '#1e3a8a' },
     { lon: 13.595, lat: 52.555, text: 'SOVIET SECTOR', sub: 'East Berlin • GDR Capital', fill: '#881337' },
   ];
   for (const s of secLabels) {
@@ -2169,18 +2158,6 @@ function buildMap4() {
   {
     const [wx, wy] = pt(13.395, 52.375);
     parts.push(`    <text data-check-box="1" x="${wx}" y="${wy}" text-anchor="middle" class="curtain-lbl">155 KM BERLIN WALL ENCIRCLEMENT RING (13 AUG 1961)</text>`);
-  }
-
-  // Three West Berlin Airfields (Tegel, Gatow, Tempelhof — all subtitles strictly inside West Berlin!)
-  const airfields = [
-    { lon: 13.288, lat: 52.560, name: 'Tegel Airfield', sub: 'French Sector', dx: 8, dy: -4, anchor: 'start' },
-    { lon: 13.139, lat: 52.474, name: 'Gatow Airfield', sub: 'British Sector', dx: -9, dy: 14, anchor: 'end' },
-    { lon: 13.402, lat: 52.473, name: 'Tempelhof Airport', sub: 'US Sector • Refugee Flights', dx: -4, dy: 15, anchor: 'end' },
-  ];
-  for (const af of airfields) {
-    const [ax, ay] = pt(af.lon, af.lat);
-    parts.push(`    <rect x="${ax - 4.2}" y="${ay - 4.2}" width="8.4" height="8.4" rx="1.5" transform="rotate(45 ${ax} ${ay})" fill="#1d4ed8" stroke="#ffffff" stroke-width="1.4" />`);
-    parts.push(`    <text data-check-box="1" x="${ax + af.dx}" y="${ay + af.dy}" text-anchor="${af.anchor}" class="poi-air"><tspan x="${ax + af.dx}" dy="0">${esc(af.name)}</tspan><tspan x="${ax + af.dx}" dy="9.5" class="lbl-sub">(${esc(af.sub)})</tspan></text>`);
   }
 
   // Central Inner-City Wall Flashpoints & Historic Sites (fanned with crisp leader lines for 0px overlap!)
@@ -2195,7 +2172,7 @@ function buildMap4() {
     },
     {
       lon: 13.3777, lat: 52.5163,
-      labelLon: 13.356, labelLat: 52.529,
+      labelLon: 13.340, labelLat: 52.544,
       anchor: 'end',
       title: 'Brandenburg Gate',
       sub: 'Sealed 13 Aug 1961',
@@ -2283,7 +2260,7 @@ function buildMap4() {
     <rect x="12" y="0" width="6" height="14" fill="#93c5fd" />
     <rect x="0" y="0" width="18" height="14" rx="2" fill="none" stroke="#1d4ed8" stroke-width="1.2" />
     <text x="24" y="10.5" class="leg-title">West Berlin (Fr. / Br. / US)</text>
-    <text x="24" y="24" class="leg-sub">Capitalist "Window" &amp; 3 Allied airfields</text>
+    <text x="24" y="24" class="leg-sub">Capitalist "Window" inside GDR</text>
   </g>
   <g transform="translate(668, ${MAP_BOT + 20})">
     <rect x="0" y="0" width="18" height="14" rx="2" fill="#fecdd3" stroke="#be123c" stroke-width="1.2" />

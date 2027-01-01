@@ -424,9 +424,13 @@ body.hh-lesson-route-active .lesson-hero-inline-pills {
 }
 
 .hh-hero-listen-pill {
-  background: #ffffff;
-  color: #0f172a;
-  border: 1px solid rgba(255, 255, 255, 0.85);
+  background: #ffffff !important;
+  color: #0f172a !important;
+  border: 1.5px solid rgba(255, 255, 255, 0.96) !important;
+  min-height: 36px;
+  padding: 6px 15px !important;
+  font-weight: 800 !important;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3) !important;
 }
 
 .hh-hero-listen-pill i {
@@ -436,7 +440,12 @@ body.hh-lesson-route-active .lesson-hero-inline-pills {
 .hh-hero-listen-pill:hover {
   background: #f0f9ff !important;
   border-color: #7dd3fc !important;
-  color: #0c4a6e;
+  color: #0c4a6e !important;
+}
+
+.hh-hero-listen-pill:focus-visible {
+  outline: 3px solid #38bdf8;
+  outline-offset: 2px;
 }
 
 /* Inline Quiet Desk-Locator inside Hero (full PDFs live in Resources menu) */
@@ -597,6 +606,64 @@ body.hh-lesson-route-active .lesson-launchpad-container .launchpad-tab-btn {
   flex-shrink: 0;
 }
 
+/* Medium desktop / split-screen laptop (933px–1240px): fit all stage links & study tool tabs cleanly without clipping */
+@media (min-width: 933px) and (max-width: 1240px) {
+  .sticky-lesson-header.hh-lesson-bar-v2 {
+    padding: 5px 10px 7px 10px;
+    gap: 6px;
+  }
+
+  .sticky-lesson-header.hh-lesson-bar-v2 .hh-bar-left .sticky-lesson-enquiry-count {
+    display: none;
+  }
+
+  .sticky-lesson-header.hh-lesson-bar-v2 .hh-stage-link {
+    padding: 4px 6px;
+    font-size: 0.73rem;
+  }
+
+  .sticky-lesson-header.hh-lesson-bar-v2 .hh-bar-btn {
+    padding: 4px 7px;
+    font-size: 0.73rem;
+    gap: 4px;
+  }
+
+  body.hh-lesson-route-active .lesson-launchpad-container .launchpad-bar {
+    padding: 4px 8px;
+    gap: 5px;
+  }
+
+  body.hh-lesson-route-active .lesson-launchpad-container .launchpad-tabs-group {
+    gap: 3px;
+  }
+
+  body.hh-lesson-route-active .lesson-launchpad-container .launchpad-tab-btn {
+    padding: 4px 7px;
+    font-size: 0.72rem;
+    gap: 4px;
+  }
+
+  body.hh-lesson-route-active .lesson-launchpad-container .hh-sq-board-launch-btn {
+    padding: 4px 8px !important;
+    font-size: 0.72rem !important;
+    white-space: nowrap;
+  }
+
+  body.hh-lesson-route-active .lesson-launchpad-container .hh-sq-board-launch-btn .lp-sq-lbl-full {
+    display: none !important;
+  }
+
+  body.hh-lesson-route-active .lesson-launchpad-container .hh-sq-board-launch-btn .lp-sq-lbl-short {
+    display: inline !important;
+  }
+}
+
+@media (min-width: 933px) and (max-width: 1120px) {
+  .sticky-lesson-header.hh-lesson-bar-v2 .hh-bar-left {
+    display: none;
+  }
+}
+
 /* ==========================================================================
    4. BDA-Aligned Reading Canvas & Quiet Visual Hierarchy
    ========================================================================== */
@@ -624,25 +691,36 @@ body.hh-lesson-route-active .key-individual-inline-link.dossier-chip-org {
   color: #0f766e;
 }
 
-/* Subordinated tertiary source tour / cross-archive / Catch-the-AI controls */
+/* Studio source tour control — prominent dark pill alongside secondary source tools */
 .hh-source-tour-btn-v2 {
-  background: #ffffff !important;
-  color: #1e3a8a !important;
-  border: 1px solid #cbd5e1 !important;
+  background: #0f172a !important;
+  color: #fef3c7 !important;
+  border: 1px solid #334155 !important;
   border-radius: 999px !important;
-  padding: 5px 13px !important;
-  font-size: 0.78rem !important;
+  padding: 6px 14px !important;
+  min-height: 34px;
+  font-size: 0.8rem !important;
   font-weight: 700 !important;
-  box-shadow: none !important;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.16) !important;
   cursor: pointer;
   display: inline-flex;
   align-items: center;
   gap: 6px;
 }
 
+.hh-source-tour-btn-v2 i {
+  color: #fbbf24;
+}
+
 .hh-source-tour-btn-v2:hover {
-  background: #f8fafc !important;
-  border-color: #93c5fd !important;
+  background: #1e293b !important;
+  border-color: #f59e0b !important;
+  color: #ffffff !important;
+}
+
+.hh-source-tour-btn-v2:focus-visible {
+  outline: 3px solid #0284c7;
+  outline-offset: 2px;
 }
 
 .hh-find-similar-btn-v2 {

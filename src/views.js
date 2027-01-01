@@ -458,7 +458,7 @@ export function renderDashboard() {
     const rawTitle = unit.title || unit.id;
     const rawImageUrl = unit.homepage_background || unit.cover_image || '';
     const imageUrl = rawImageUrl ? getAssetUrl(rawImageUrl, unit.id) : '';
-    const thumbUrl = imageUrl ? getAssetUrl(`/images/thumbs/${unit.id}.webp`, unit.id) : '';
+    const thumbUrl = imageUrl ? getAssetUrl(`/images/thumbs/${unit.id}.webp?v=2`, unit.id) : '';
 
     const displayTitle = getCanonicalUnitTitle(unit.id, rawTitle);
 
@@ -785,7 +785,7 @@ export function renderDashboard() {
       html += renderUnitCard(u, idx, meta);
     });
     if (units.some((u) => u.id === 'ks2_local_history_detective') && !ks3Units.some((u) => u.id === 'ks3_local_history_detective')) {
-      const lhThumb = getAssetUrl('/images/thumbs/ks2_local_history_detective.webp', 'ks2_local_history_detective');
+      const lhThumb = getAssetUrl('/images/thumbs/ks2_local_history_detective.webp?v=2', 'ks2_local_history_detective');
       const lhHero = getAssetUrl('/units/ks2_local_history_detective/assets/banner_unit_hero.jpg', 'ks2_local_history_detective');
       html += `
         <div class="module-card" data-year="7" data-era="ks3-early" data-bridge-local="true" data-stage="ks3" style="animation-delay: ${ks3Units.length * 0.04}s; cursor: pointer; position: relative; border-top: 3.5px solid #0f766e;" data-action="launch-subapp" data-unit="ks2_local_history_detective">
@@ -2569,7 +2569,7 @@ export async function renderIndividualsView(options = {}) {
   initKeyIndividualsTask(container, agents);
 }
 
-export async function renderLessonsView() {
+export async function renderLessonsView(options = {}) {
   const container = document.getElementById('main-content');
   const unitId = state.selectedUnitId || 'gcse_usa_1954_1975';
   const data = state.activeUnitData;
@@ -2868,6 +2868,17 @@ export async function renderLessonsView() {
 
   const floatingBtn = document.getElementById('floating-stop-navigator-btn');
   if (floatingBtn) floatingBtn.remove();
+
+  // Direct lesson index passed by router/boot: skip painting Unit Overview to avoid double-render flash
+  if (
+    options &&
+    typeof options.initialLessonIndex === 'number' &&
+    options.initialLessonIndex >= 0 &&
+    options.initialLessonIndex < lessonsList.length
+  ) {
+    await window.viewLessonDetail(options.initialLessonIndex, null, true);
+    return;
+  }
 
   // Check if a specific lesson was requested via URL query params (e.g. from QR code ?lesson=1)
   const urlParams = new URLSearchParams(window.location.search);

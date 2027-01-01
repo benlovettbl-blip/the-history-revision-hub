@@ -97,6 +97,9 @@
         });
     </script>
     <style>
+      body {
+        margin: 0;
+      }
       .hh-js-boot .seo-prerender-directory,
       .hh-js-boot [class*='seo-'][class*='prerender'] {
         display: none !important;
@@ -115,6 +118,37 @@
         color: #0f172a;
         opacity: 1;
         visibility: visible;
+        transition:
+          opacity 0.22s ease-out,
+          visibility 0.22s ease-out;
+      }
+      [data-theme='space'] #page-curtain {
+        background-color: #0f172a;
+        color: #f8fafc;
+      }
+      [data-theme='desert'] #page-curtain {
+        background-color: #fefae0;
+        color: #292524;
+      }
+      [data-theme='coral'] #page-curtain {
+        background-color: #fff1f2;
+        color: #1e293b;
+      }
+      #page-curtain .curtain-logo {
+        margin-bottom: 20px;
+      }
+      #page-curtain .curtain-text {
+        font-family:
+          'Inter',
+          system-ui,
+          -apple-system,
+          BlinkMacSystemFont,
+          'Segoe UI',
+          sans-serif;
+        font-weight: 700;
+        font-size: 1.15rem;
+        letter-spacing: 2px;
+        text-transform: uppercase;
       }
       #page-curtain.hidden {
         opacity: 0;
@@ -211,9 +245,18 @@
         }
       })();
 
-      // Immediate Reading Overlay Restoration (eliminates flash of white for visual-stress readers)
+      // Immediate Theme & Reading Overlay Restoration (eliminates flash of white for dark-theme & visual-stress readers)
       (function () {
         try {
+          var savedTheme = localStorage.getItem('history_theme');
+          if (
+            savedTheme === 'space' ||
+            savedTheme === 'desert' ||
+            savedTheme === 'coral' ||
+            savedTheme === 'primary'
+          ) {
+            document.documentElement.setAttribute('data-theme', savedTheme);
+          }
           var saved = localStorage.getItem('reading_overlay');
           if (saved && saved !== 'none') {
             document.documentElement.classList.add('overlay-' + saved);
@@ -245,7 +288,7 @@
               return null;
             });
           var qUnit = new URLSearchParams(window.location.search || '').get('unit');
-          if (qUnit && /^[a-z0-9_]+$/i.test(qUnit)) {
+          if (qUnit && qUnit.toLowerCase() !== 'all' && /^[a-z0-9_]+$/i.test(qUnit)) {
             window.__initialUnitBootMap = window.__initialUnitBootMap || {};
             if (!window.__initialUnitBootMap[qUnit]) {
               window.__initialUnitBootMap[qUnit] = fetch(
@@ -413,11 +456,12 @@
         }
       };
 
-      // Emergency Curtain Failsafe: Recover automatically or show retry card if boot never ran
+      // Emergency Curtain Failsafe: Only trigger cache-clearing reload if the JS module graph genuinely failed to evaluate;
+      // never force-reload an already-booted session on a slow connection (avoids double-load glitch).
       setTimeout(function () {
         var c = document.getElementById('page-curtain');
         if (c && !c.classList.contains('hidden')) {
-          if (!window.__hhMainAppBooted) {
+          if (!window.__hhMainAppBooted && !window.__hhModuleBundleEvaluated) {
             var triggered =
               window.__hhTriggerBootRecovery && window.__hhTriggerBootRecovery('boot-timeout');
             if (!triggered && window.__hhShowBootFallbackUI) {
@@ -430,7 +474,7 @@
             c.style.display = 'none';
           }, 400);
         }
-      }, 4000);
+      }, 12000);
     </script>
 
     <!-- Coloured Reading Overlay Acetate Screen for Visual Stress / Dyslexia -->
@@ -1169,6 +1213,14 @@
                     >
                       <i class="fa-solid fa-route" style="color: #059669" aria-hidden="true"></i>
                       <span class="btn-text">KS3&ndash;GCSE Planner</span>
+                    </a>
+                    <a
+                      href="/recaps/"
+                      class="header-tool-btn hh-da-row-btn hh-tt-link"
+                      onclick="if(window.switchView){event.preventDefault();window.switchView('recaps');}"
+                    >
+                      <i class="fa-solid fa-headphones" style="color: #047857" aria-hidden="true"></i>
+                      <span class="btn-text">1-Min Recaps Hub</span>
                     </a>
                     <button
                       type="button"

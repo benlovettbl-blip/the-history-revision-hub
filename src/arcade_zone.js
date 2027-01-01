@@ -23,6 +23,7 @@ import { mountRedPen } from './arcade/games/red_pen.js';
 import { mountDominoChain } from './arcade/games/domino_chain.js';
 import { mountLexiconForge } from './arcade/games/lexicon_forge.js';
 import { isStaffModeActive } from './data/unit_resources_catalog.js';
+import { getUnifiedTeacherClasses } from './engine/teacher_roster_sync.js';
 import {
   isUnitAllowedForSchool,
   isGamesHubEnabledForSchool,
@@ -774,6 +775,61 @@ export async function renderArcadeView(options = {}) {
         ? `${escHtml(pools.unitTitle)} · ${pools.lessonsList.length} Enquiries · ${totalUnitPts.toLocaleString()} pts`
         : `${escHtml(pools.unitTitle)} · ${pools.lessonsList.length} Enquiries`;
 
+    const enforceKs1Fence = Boolean(isKs1Context || isKs1ActiveContext(unitId, unitData));
+    const enforceKs2Fence = !enforceKs1Fence && Boolean(isKs2Context || isKs2ActiveContext(unitId, unitData));
+    const allowedQuickGroups = enforceKs1Fence ? ['KS1'] : enforceKs2Fence ? ['KS2'] : ['GCSE', 'KS3', 'KS2'];
+    const fastPickerCourses = ARCADE_COURSE_DIRECTORY.filter(
+      (c) => isUnitAllowedForSchool(c.id) && allowedQuickGroups.includes(c.group),
+    );
+    const fastMyClasses = isStaffModeActive()
+      ? getUnifiedTeacherClasses().filter((c) => {
+          if (!c.unitId || !isUnitAllowedForSchool(c.unitId)) return false;
+          const low = c.unitId.toLowerCase();
+          if (enforceKs1Fence) return low.startsWith('ks1_');
+          if (enforceKs2Fence) return low.startsWith('ks2_');
+          return true;
+        })
+      : [];
+    const fastPickerHtml = `
+      <div class="gh-fast-picker" aria-label="Quick course switcher">
+        ${
+          fastMyClasses.length > 0
+            ? `<div class="gh-fast-my-row">
+                <span class="gh-fast-label"><i class="fa-solid fa-chalkboard-user" aria-hidden="true"></i> My Classes:</span>
+                ${fastMyClasses
+                  .map(
+                    (c) =>
+                      `<button type="button" class="gh-fast-chip is-class${c.unitId === unitId ? ' is-active' : ''}" data-gh-quick-unit="${escHtml(c.unitId)}">
+                        <span class="gh-fast-code">${escHtml(c.classCode)}</span>
+                        <span>${escHtml(getCourseDisplayTitle(c.unitId))}</span>
+                      </button>`,
+                  )
+                  .join('')}
+              </div>`
+            : ''
+        }
+        <div class="gh-fast-filter-row">
+          ${
+            !enforceKs1Fence && !enforceKs2Fence
+              ? `<div class="gh-fast-stage-pills" role="group" aria-label="Filter courses by Key Stage">
+                  ${['all', 'GCSE', 'KS3', 'KS2']
+                    .map(
+                      (stg) =>
+                        `<button type="button" class="gh-fast-stage-pill" data-gh-stage-pill="${stg}" aria-pressed="${stg === 'all' ? 'true' : 'false'}">${stg === 'all' ? 'All' : stg}</button>`,
+                    )
+                    .join('')}
+                </div>`
+              : ''
+          }
+          <div class="gh-fast-search-wrap">
+            <label for="arcade-course-search" class="visually-hidden">Search courses</label>
+            <input type="search" id="arcade-course-search" class="gh-fast-search" placeholder="Filter ${fastPickerCourses.length} ${isKs2Context ? 'topics' : 'courses'}..." autocomplete="off" autocorrect="off" autocapitalize="none" spellcheck="false" />
+          </div>
+        </div>
+        <div id="arcade-quick-courses" class="gh-fast-courses-tray" hidden></div>
+      </div>
+    `;
+
     const lobbyMastheadHtml = `
       <header class="gh-masthead">
         <div class="gh-masthead-top">
@@ -798,6 +854,8 @@ export async function renderArcadeView(options = {}) {
             </button>
           </div>
         </div>
+
+        ${fastPickerHtml}
 
         <div class="gh-controls-row">
           <div class="gh-field">
@@ -1019,6 +1077,85 @@ export async function renderArcadeView(options = {}) {
 
     container.querySelector('#arcade-course-select')?.addEventListener('change', (e) => {
       const nextUnitId = e.target.value;
+      if (!nextUnitId || nextUnitId === unitId) return;
+      arcadeAudio.move();
+      renderArcadeView({
+        unitId: nextUnitId,
+        lessonScope: 'all',
+        game: 'lobby',
+        fromGlobal: Boolean(options?.fromGlobal),
+      });
+    });
+
+    // Fast Course Picker (My Classes chips + stage pills + live search)
+    const fastSearchEl = container.querySelector('#arcade-course-search');
+    const quickTrayEl = container.querySelector('#arcade-quick-courses');
+    let ghStageFilter = 'all';
+    const enforceKs1Nav = Boolean(isKs1Context || isKs1ActiveContext(unitId, unitData));
+    const enforceKs2Nav = !enforceKs1Nav && Boolean(isKs2Context || isKs2ActiveContext(unitId, unitData));
+    const allowedNavGroups = enforceKs1Nav ? ['KS1'] : enforceKs2Nav ? ['KS2'] : ['GCSE', 'KS3', 'KS2'];
+    const allNavCourses = ARCADE_COURSE_DIRECTORY.filter(
+      (c) => isUnitAllowedForSchool(c.id) && allowedNavGroups.includes(c.group),
+    );
+    const paintQuickCourseTray = () => {
+      if (!quickTrayEl) return;
+      const q = (fastSearchEl?.value || '').trim().toLowerCase();
+      if (!q && ghStageFilter === 'all') {
+        quickTrayEl.hidden = true;
+        quickTrayEl.innerHTML = '';
+        return;
+      }
+      const list = allNavCourses.filter((c) => {
+        if (ghStageFilter !== 'all' && c.group !== ghStageFilter) return false;
+        if (!q) return true;
+        return `${c.title} ${c.id} ${c.group}`.toLowerCase().includes(q);
+      });
+      quickTrayEl.hidden = false;
+      if (!list.length) {
+        quickTrayEl.innerHTML = `<span class="gh-fast-empty">No matching ${isKs2Context ? 'topics' : 'courses'}.</span>`;
+        return;
+      }
+      quickTrayEl.innerHTML = list
+        .slice(0, 18)
+        .map(
+          (c) =>
+            `<button type="button" class="gh-fast-chip${c.id === unitId ? ' is-active' : ''}" data-gh-quick-unit="${escHtml(c.id)}">
+              <span class="gh-fast-group">${escHtml(c.group)}</span>
+              <span>${escHtml(c.title)}</span>
+            </button>`,
+        )
+        .join('');
+    };
+
+    container.querySelectorAll('[data-gh-stage-pill]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        ghStageFilter = btn.getAttribute('data-gh-stage-pill') || 'all';
+        container.querySelectorAll('[data-gh-stage-pill]').forEach((b) => {
+          b.setAttribute('aria-pressed', b.getAttribute('data-gh-stage-pill') === ghStageFilter ? 'true' : 'false');
+        });
+        paintQuickCourseTray();
+      });
+    });
+    if (fastSearchEl) {
+      fastSearchEl.addEventListener('input', paintQuickCourseTray);
+    }
+    container.querySelectorAll('[data-gh-quick-unit]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const nextUnitId = btn.getAttribute('data-gh-quick-unit');
+        if (!nextUnitId || nextUnitId === unitId) return;
+        arcadeAudio.move();
+        renderArcadeView({
+          unitId: nextUnitId,
+          lessonScope: 'all',
+          game: 'lobby',
+          fromGlobal: Boolean(options?.fromGlobal),
+        });
+      });
+    });
+    quickTrayEl?.addEventListener('click', (e) => {
+      const btn = e.target.closest('[data-gh-quick-unit]');
+      if (!btn) return;
+      const nextUnitId = btn.getAttribute('data-gh-quick-unit');
       if (!nextUnitId || nextUnitId === unitId) return;
       arcadeAudio.move();
       renderArcadeView({

@@ -18,7 +18,7 @@
     />
     <meta
       property="og:description"
-      content="Print-ready A4 4-up duplex History praise postcards across Series I &amp; 35 KS1–GCSE curriculum packs — 100% Public Domain &amp; CC0 museum plates, zero logins, zero student PII."
+      content="Pick any KS1–GCSE History pack and print A4 4-up duplex praise postcards in seconds — 296 Public Domain &amp; CC0 museum plates, zero student logins, zero PII."
     />
     <meta property="og:url" content="https://historystep.co.uk/praise-postcards/" />
     <meta
@@ -32,7 +32,7 @@
     />
     <meta
       name="twitter:description"
-      content="296 free museum-grade UK History praise postcards across KS1, KS2, KS3 &amp; GCSE — A4 4-up duplex PDFs &amp; local-only custom sheet builder."
+      content="296 free museum-grade UK History praise postcards across KS1, KS2, KS3 &amp; GCSE — instant A4 4-up duplex print &amp; PDF downloads."
     />
     <meta
       name="twitter:image"
@@ -43,6 +43,7 @@
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
     <meta name="theme-color" content="#1b365d" />
     <link rel="stylesheet" href="/fonts/editorial-fonts.css" />
+    <link rel="stylesheet" href="/praise-postcards/postcards_studio.css" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -67,7 +68,7 @@
           {
             "@type": "LearningResource",
             "name": "HistoryStep Free Printable History Praise Postcards",
-            "description": "296 museum-grade UK History classroom praise postcards across Series I (16 cards) and 35 KS1, KS2, KS3 & GCSE curriculum unit packs, with A4 4-up duplex PDFs and a local-only custom sheet builder.",
+            "description": "296 museum-grade UK History classroom praise postcards across Series I (16 cards) and 35 KS1, KS2, KS3 & GCSE curriculum unit packs, with instant A4 4-up duplex printing and downloadable PDFs.",
             "url": "https://historystep.co.uk/praise-postcards/",
             "inLanguage": "en-GB",
             "isAccessibleForFree": true,
@@ -82,586 +83,279 @@
         ]
       }
     </script>
-    <style>
-      :root {
-        --navy-950: #0f172a;
-        --navy-900: #1b365d;
-        --gold-500: #b45309;
-        --gold-400: #fbbf24;
-        --paper: #f7f4ee;
-        --card: #ffffff;
-        --ink: #0f172a;
-        --muted: #475569;
-        --border: #d8d2c5;
-        --green-bg: #eef4f1;
-        --green-border: #b9d1c5;
-        --green-ink: #1b4332;
-      }
-
-      *,
-      *::before,
-      *::after {
-        box-sizing: border-box;
-      }
-
-      html {
-        -webkit-text-size-adjust: 100%;
-        overflow-x: hidden;
-      }
-
-      body {
-        margin: 0;
-        padding: 0 0 calc(48px + env(safe-area-inset-bottom, 0px));
-        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
-        background: var(--paper);
-        color: var(--ink);
-        line-height: 1.58;
-        overflow-x: hidden;
-      }
-
-      .skip-link {
-        position: absolute;
-        left: -9999px;
-        top: 8px;
-        background: var(--navy-900);
-        color: #ffffff;
-        padding: 10px 16px;
-        border-radius: 6px;
-        font-weight: 700;
-        text-decoration: none;
-        z-index: 9999;
-      }
-      .skip-link:focus {
-        left: 12px;
-      }
-
-      a:focus-visible,
-      button:focus-visible {
-        outline: 3px solid var(--gold-500);
-        outline-offset: 2px;
-      }
-
-      .hero {
-        background: linear-gradient(135deg, #1b365d 0%, #0f172a 100%);
-        color: #ffffff;
-        padding: calc(18px + env(safe-area-inset-top, 0px)) 20px 36px;
-        border-bottom: 4px solid var(--gold-400);
-      }
-
-      .hero-inner {
-        max-width: 1040px;
-        margin: 0 auto;
-      }
-
-      .top-nav {
-        display: flex;
-        flex-wrap: wrap;
-        align-items: center;
-        justify-content: space-between;
-        gap: 12px;
-        margin-bottom: 22px;
-      }
-
-      .brand-link {
-        display: inline-flex;
-        align-items: center;
-        gap: 10px;
-        color: #ffffff;
-        text-decoration: none;
-        font-weight: 800;
-        font-size: 1rem;
-      }
-
-      .brand-link img {
-        width: 34px;
-        height: 34px;
-        border-radius: 8px;
-        display: block;
-      }
-
-      .nav-links {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 8px;
-      }
-
-      .nav-pill {
-        display: inline-flex;
-        align-items: center;
-        gap: 6px;
-        padding: 7px 14px;
-        border-radius: 999px;
-        background: rgba(255, 255, 255, 0.12);
-        border: 1px solid rgba(255, 255, 255, 0.25);
-        color: #ffffff;
-        text-decoration: none;
-        font-size: 0.85rem;
-        font-weight: 600;
-      }
-
-      .nav-pill:hover {
-        background: rgba(255, 255, 255, 0.22);
-      }
-
-      .eyebrow {
-        font-family: 'Cinzel', Georgia, serif;
-        font-size: 0.78rem;
-        font-weight: 700;
-        letter-spacing: 0.12em;
-        text-transform: uppercase;
-        color: var(--gold-400);
-        margin-bottom: 8px;
-      }
-
-      h1 {
-        font-family: 'Playfair Display', Georgia, serif;
-        font-size: clamp(1.75rem, 4.2vw, 2.55rem);
-        line-height: 1.16;
-        margin: 0 0 12px;
-        max-width: 24ch;
-      }
-
-      .hero-lead {
-        font-family: 'Lora', Georgia, serif;
-        font-size: 1.03rem;
-        color: #e2e8f0;
-        max-width: 66ch;
-        margin: 0 0 22px;
-      }
-
-      .cta-row {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 10px;
-        align-items: center;
-      }
-
-      .btn {
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        gap: 8px;
-        padding: 11px 18px;
-        border-radius: 8px;
-        font-size: 0.93rem;
-        font-weight: 700;
-        text-decoration: none;
-        border: 1px solid transparent;
-        transition: background-color 0.15s ease, transform 0.12s ease;
-      }
-
-      .btn-gold {
-        background: var(--gold-400);
-        color: var(--navy-950);
-      }
-
-      .btn-gold:hover {
-        background: #f59e0b;
-      }
-
-      .btn-ghost-light {
-        background: rgba(255, 255, 255, 0.1);
-        border-color: rgba(255, 255, 255, 0.32);
-        color: #ffffff;
-      }
-
-      .btn-ghost-light:hover {
-        background: rgba(255, 255, 255, 0.2);
-      }
-
-      .btn-navy {
-        background: var(--navy-900);
-        color: #ffffff;
-      }
-
-      .btn-navy:hover {
-        background: #132847;
-      }
-
-      .wrap {
-        max-width: 1040px;
-        margin: 0 auto;
-        padding: 24px 20px 0;
-      }
-
-      .privacy-banner {
-        background: var(--green-bg);
-        border: 1px solid var(--green-border);
-        color: var(--green-ink);
-        border-radius: 10px;
-        padding: 14px 18px;
-        font-size: 0.92rem;
-        margin-bottom: 22px;
-      }
-
-      .privacy-banner strong {
-        color: #143627;
-      }
-
-      .section-card {
-        background: var(--card);
-        border: 1px solid var(--border);
-        border-radius: 12px;
-        padding: 22px 24px;
-        margin-bottom: 20px;
-      }
-
-      .section-card h2 {
-        font-family: 'Playfair Display', Georgia, serif;
-        font-size: 1.38rem;
-        margin: 0 0 8px;
-        color: var(--navy-950);
-      }
-
-      .section-intro {
-        color: var(--muted);
-        font-size: 0.94rem;
-        margin: 0 0 18px;
-        max-width: 72ch;
-      }
-
-      .plate-grid {
-        display: grid;
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-        gap: 16px;
-      }
-
-      .plate-card {
-        border: 1px solid var(--border);
-        border-radius: 8px;
-        background: #ffffff;
-        padding: 10px 10px 12px;
-        display: flex;
-        flex-direction: column;
-        box-shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
-      }
-
-      .plate-frame {
-        aspect-ratio: 148.5 / 96;
-        border: 1px solid #d4cfc3;
-        background: #f5f2eb;
-        overflow: hidden;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-      }
-
-      .plate-frame img {
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-        display: block;
-      }
-
-      .plate-frame.is-portrait img {
-        object-fit: cover;
-        object-position: center 18%;
-      }
-
-      .plate-plinth {
-        margin-top: 8px;
-        padding-top: 7px;
-        border-top: 2px solid var(--navy-900);
-        display: flex;
-        justify-content: space-between;
-        align-items: flex-start;
-        gap: 8px;
-      }
-
-      .plate-title {
-        font-family: 'Playfair Display', Georgia, serif;
-        font-size: 0.95rem;
-        font-weight: 700;
-        color: var(--ink);
-        line-height: 1.2;
-      }
-
-      .plate-meta {
-        font-size: 0.72rem;
-        text-transform: uppercase;
-        letter-spacing: 0.05em;
-        color: var(--muted);
-        margin-top: 2px;
-      }
-
-      .plate-num {
-        font-family: 'JetBrains Mono', monospace;
-        font-size: 0.7rem;
-        color: var(--muted);
-        white-space: nowrap;
-      }
-
-      .feature-grid {
-        display: grid;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 14px;
-      }
-
-      .feature-box {
-        background: #fcfbf8;
-        border: 1px solid #e6e0d4;
-        border-radius: 9px;
-        padding: 15px 16px;
-      }
-
-      .feature-box h3 {
-        margin: 0 0 6px;
-        font-size: 0.98rem;
-        color: var(--navy-900);
-      }
-
-      .feature-box p {
-        margin: 0;
-        font-size: 0.89rem;
-        color: var(--muted);
-      }
-
-      .schools-strip {
-        background: #f5f2eb;
-        border: 1px solid var(--border);
-        border-radius: 10px;
-        padding: 16px 20px;
-        display: flex;
-        flex-wrap: wrap;
-        align-items: center;
-        justify-content: space-between;
-        gap: 14px;
-        font-size: 0.91rem;
-        color: #334155;
-      }
-
-      .schools-strip a {
-        color: var(--navy-900);
-        font-weight: 700;
-      }
-
-      footer {
-        max-width: 1040px;
-        margin: 26px auto 0;
-        padding: 16px 20px 0;
-        border-top: 1px solid var(--border);
-        font-size: 0.83rem;
-        color: var(--muted);
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: space-between;
-        gap: 10px;
-      }
-
-      footer a {
-        color: var(--navy-900);
-        font-weight: 600;
-        text-decoration: none;
-      }
-
-      footer a:hover {
-        text-decoration: underline;
-      }
-
-      @media (max-width: 820px) {
-        .plate-grid {
-          grid-template-columns: 1fr;
-        }
-        .feature-grid {
-          grid-template-columns: 1fr;
-        }
-      }
-
-      @media (max-width: 560px) {
-        .hero {
-          padding-left: 16px;
-          padding-right: 16px;
-        }
-        .wrap {
-          padding: 18px 14px 0;
-        }
-        .section-card {
-          padding: 16px 15px;
-        }
-        .cta-row .btn {
-          width: 100%;
-        }
-      }
-    </style>
   </head>
   <body>
-    <a href="#main-content" class="skip-link">Skip to main content</a>
+    <div class="screen-only">
+      <a href="#main-studio" class="skip-link">Skip to main content</a>
 
-    <header class="hero">
-      <div class="hero-inner">
-        <nav class="top-nav" aria-label="Primary">
-          <a class="brand-link" href="/">
-            <img src="/icon-192.png" alt="" width="34" height="34" />
-            <span>HistoryStep</span>
-          </a>
-          <div class="nav-links">
-            <a class="nav-pill" href="/postcards.html">Open Postcards Studio</a>
-            <a class="nav-pill" href="/schools/">For Teachers &amp; Schools</a>
-            <a class="nav-pill" href="/">&larr; All Courses</a>
+      <header class="studio-hero">
+        <div class="studio-hero-inner">
+          <nav class="top-nav" aria-label="Primary">
+            <a class="brand-link" href="/">
+              <img src="/icon-192.png" alt="" width="30" height="30" />
+              <span>HistoryStep</span>
+            </a>
+            <div class="nav-links">
+              <a class="nav-pill" href="/schools/">For Teachers &amp; Schools</a>
+              <a class="nav-pill" href="/planner/">KS3&ndash;GCSE Planner</a>
+              <a class="nav-pill" href="/">&larr; All Courses</a>
+            </div>
+          </nav>
+
+          <div class="hero-headline-row">
+            <h1>Free Printable History Praise Postcards</h1>
+            <p class="hero-subtitle">
+              296 Public Domain &amp; CC0 museum plates &middot; Pick a pack &amp; print A4 4-up duplex in seconds.
+            </p>
           </div>
-        </nav>
-
-        <div class="eyebrow">HistoryStep &middot; Free UK History Classroom Resources</div>
-        <h1>Free Printable History Praise Postcards</h1>
-        <p class="hero-lead">
-          Send home museum-grade praise postcards pupils genuinely keep. Choose from
-          <strong>296 verified Public Domain &amp; CC0 historical plates</strong> across Series I
-          (16 universal cards) and 35 KS1, KS2, KS3 &amp; GCSE curriculum packs &mdash; ready to print on
-          standard A4 4-up duplex card with crisp crop marks and optional monochrome fronts.
-        </p>
-        <div class="cta-row">
-          <a class="btn btn-gold" href="/postcards.html">Launch Praise Postcards Studio &rarr;</a>
-          <a
-            class="btn btn-ghost-light"
-            href="https://media.historystep.co.uk/pdfs/history_praise_postcards_series1.pdf"
-            target="_blank"
-            rel="noopener"
-            >Download Series I PDF (16 Cards)</a
-          >
-          <a
-            class="btn btn-ghost-light"
-            href="https://media.historystep.co.uk/pdfs/history_praise_postcards_series1_guide.pdf"
-            target="_blank"
-            rel="noopener"
-            >Print &amp; Cutting Guide</a
-          >
         </div>
-      </div>
-    </header>
+      </header>
 
-    <main id="main-content" class="wrap" tabindex="-1">
-      <div class="privacy-banner" role="note" aria-label="Privacy and zero-login reassurance">
-        <strong>Zero logins, zero tracking, 100% local-only privacy:</strong> Praise Postcards runs
-        purely in your browser with zero accounts, zero server uploads, and zero student data ever
-        typed or stored online. Every postcard prints with crisp blank writing lines and praise
-        checkboxes ready for your handwritten note.
-      </div>
+      <main class="wrap" id="main-studio" tabindex="-1">
+        <section
+          id="my-units-bar"
+          class="my-units-bar"
+          hidden
+          aria-label="Your teaching units quick print"
+        ></section>
 
-      <section class="section-card" aria-labelledby="preview-heading">
-        <h2 id="preview-heading">Museum-Grade Artworks Pupils Actually Keep</h2>
-        <p class="section-intro">
-          Every plate is drawn from authentic, verified museum and archive collections (Public Domain,
-          CC0, expired Crown Copyright, or OGL v3.0) with a curator&rsquo;s note and evergreen
-          HistoryStep audio-story QR code on the reverse.
-        </p>
+        <details id="pack-browser-details" class="pack-browser-details" open>
+          <summary class="disclosure-summary">
+            <span class="disclosure-summary-main">
+              <span id="pack-browser-summary-text">Browse &amp; Filter All 36 Postcard Packs</span>
+            </span>
+            <span class="disclosure-summary-meta">
+              <span>KS1 &middot; KS2 &middot; KS3 &middot; GCSE</span>
+              <svg class="disclosure-caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                <path d="M6 9l6 6 6-6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </span>
+          </summary>
 
-        <div class="plate-grid">
-          <article class="plate-card">
-            <div class="plate-frame">
-              <img
-                src="/images/postcards/scutari_ward_loc_1856.jpg"
-                alt="Florence Nightingale tending patients inside the Barrack Hospital ward at Scutari, 1856 colour lithograph"
-                loading="lazy"
+          <div class="pack-browser-body">
+            <search aria-label="Filter postcard packs">
+              <div class="finder-top-row">
+                <div
+                  id="stage-filter-row"
+                  class="stage-filter-row"
+                  role="group"
+                  aria-label="Filter packs by Key Stage or exam board"
+                ></div>
+                <div class="search-field">
+                  <label for="pack-search-input">Search topic, unit, or plate</label>
+                  <input
+                    type="search"
+                    id="pack-search-input"
+                    name="pack_search"
+                    placeholder="e.g. Weimar, Egypt, Medicine"
+                    autocorrect="off"
+                    autocapitalize="none"
+                    spellcheck="false"
+                  />
+                </div>
+              </div>
+            </search>
+
+            <div class="pack-grid-meta">
+              <span id="pack-results-count">Loading postcard packs&hellip;</span>
+              <span>Click any pack to preview &amp; print immediately.</span>
+            </div>
+
+            <div id="pack-grid" class="pack-grid" aria-label="Available postcard packs"></div>
+          </div>
+        </details>
+
+        <section id="active-pack-bar" class="panel command-panel" aria-labelledby="active-pack-title">
+          <div class="command-top">
+            <div class="command-title-wrap">
+              <div id="active-pack-kicker" class="command-kicker">Universal &middot; 16-Card Pack</div>
+              <h2 id="active-pack-title">Series I: The Historian&rsquo;s Collection</h2>
+              <div id="active-pack-meta" class="command-meta">
+                16 verified Public Domain / CC0 plates &middot; 8 pages A4 landscape duplex
+              </div>
+            </div>
+
+            <div class="command-actions">
+              <button type="button" class="btn btn-primary" id="btn-print-all">
+                Print All 16 Cards (8p Duplex)
+              </button>
+              <a
+                class="btn"
+                id="btn-download-pack"
+                href="https://media.historystep.co.uk/pdfs/history_praise_postcards_series1.pdf"
+                target="_blank"
+                rel="noopener"
+              >
+                Download Ready PDF (8p)
+              </a>
+              <button type="button" class="btn btn-sm" id="btn-copy-pack-link">
+                Copy Pack Link
+              </button>
+              <a
+                class="btn btn-sm"
+                id="btn-download-guide"
+                href="https://media.historystep.co.uk/pdfs/history_praise_postcards_series1_guide.pdf"
+                target="_blank"
+                rel="noopener"
+              >
+                Print &amp; Cut Guide
+              </a>
+            </div>
+          </div>
+
+          <div class="settings-row">
+            <div class="setting-field">
+              <span class="setting-label" id="lbl-back-mode" style="font-size:0.7rem;font-weight:800;text-transform:uppercase;letter-spacing:0.055em;color:var(--muted);">Back Layout</span>
+              <div class="seg-group" role="group" aria-labelledby="lbl-back-mode">
+                <button type="button" class="seg-btn" data-mode-btn="postal" aria-pressed="true">Postal (Royal Mail)</button>
+                <button type="button" class="seg-btn" data-mode-btn="hand" aria-pressed="false">Hand-Delivery (Seal)</button>
+              </div>
+            </div>
+
+            <div class="setting-field">
+              <span class="setting-label" id="lbl-duplex-edge" style="font-size:0.7rem;font-weight:800;text-transform:uppercase;letter-spacing:0.055em;color:var(--muted);">Duplex Flip</span>
+              <div class="seg-group" role="group" aria-labelledby="lbl-duplex-edge">
+                <button type="button" class="seg-btn" data-duplex-btn="short" aria-pressed="true">Short Edge</button>
+                <button type="button" class="seg-btn" data-duplex-btn="long" aria-pressed="false">Long Edge (180&deg;)</button>
+              </div>
+            </div>
+
+            <label class="toggle-row">
+              <input type="checkbox" id="chk-mono" />
+              <span>Mono fronts (ink-saver)</span>
+            </label>
+
+            <div class="setting-field setting-field-dept">
+              <label for="input-dept-name">Department Header (Local Only)</label>
+              <input
+                type="text"
+                id="input-dept-name"
+                maxlength="48"
+                placeholder="The History Department"
+                autocomplete="organization"
               />
             </div>
-            <div class="plate-plinth">
-              <div>
-                <div class="plate-title">Florence Nightingale at Scutari</div>
-                <div class="plate-meta">Crimean War, 1856 &middot; Evidence &amp; Reform</div>
+
+            <div class="setting-field setting-field-logo">
+              <span class="setting-label" id="lbl-school-logo">School Logo (Back, Local Only)</span>
+              <div class="logo-control-row">
+                <input
+                  type="file"
+                  id="input-school-logo"
+                  accept="image/png,image/jpeg,image/webp"
+                  class="visually-hidden"
+                  aria-labelledby="lbl-school-logo"
+                />
+                <button type="button" class="btn btn-sm" id="btn-upload-logo">
+                  + School Logo
+                </button>
+                <div class="logo-preview-chip" id="logo-preview-chip" hidden>
+                  <img id="logo-preview-img" src="" alt="School logo preview" />
+                  <button type="button" class="btn btn-xs" id="btn-change-logo">Change</button>
+                  <button
+                    type="button"
+                    class="btn btn-xs btn-danger-ghost"
+                    id="btn-remove-logo"
+                    aria-label="Remove school logo"
+                  >
+                    Remove
+                  </button>
+                </div>
               </div>
-              <span class="plate-num">SERIES I</span>
             </div>
-          </article>
-
-          <article class="plate-card">
-            <div class="plate-frame is-portrait">
-              <img
-                src="/images/postcards/pasteur_edelfelt_1885.jpg"
-                alt="Albert Edelfelt's 1885 portrait of Louis Pasteur examining a glass flask in his laboratory"
-                loading="lazy"
-              />
-            </div>
-            <div class="plate-plinth">
-              <div>
-                <div class="plate-title">Louis Pasteur in His Laboratory</div>
-                <div class="plate-meta">Germ Theory, 1885 &middot; Rigorous Enquiry</div>
-              </div>
-              <span class="plate-num">SERIES I</span>
-            </div>
-          </article>
-
-          <article class="plate-card">
-            <div class="plate-frame">
-              <img
-                src="/images/postcards/jenner_phipps_board.jpg"
-                alt="Ernest Board's historical painting of Edward Jenner vaccinating James Phipps against smallpox"
-                loading="lazy"
-              />
-            </div>
-            <div class="plate-plinth">
-              <div>
-                <div class="plate-title">Edward Jenner &amp; Vaccination</div>
-                <div class="plate-meta">1796 Breakthrough &middot; Historical Courage</div>
-              </div>
-              <span class="plate-num">SERIES I</span>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section class="section-card" aria-labelledby="features-heading">
-        <h2 id="features-heading">Built for School Reprographics &amp; Busy History Departments</h2>
-        <p class="section-intro">
-          Download ready-to-print duplex PDF decks in one click, or mix any four plates onto a custom
-          A4 sheet inside the browser studio.
-        </p>
-
-        <div class="feature-grid">
-          <div class="feature-box">
-            <h3>A4 4-Up Duplex + Guillotine Guides</h3>
-            <p>
-              Exact 148.5 &times; 105&nbsp;mm A6 postcards arranged 4-up on A4 landscape with hairline
-              cut guides, edge ticks, and both Short-Edge and Long-Edge duplex flip modes.
-            </p>
           </div>
-          <div class="feature-box">
-            <h3>Postal &amp; Hand-Delivery Backs</h3>
-            <p>
-              Switch between a Royal Mail-compliant postal reverse (with clear optical zone) and a
-              hand-delivery &ldquo;Awarded To&rdquo; seal layout for form time and parents&rsquo;
-              evening.
-            </p>
+
+          <div class="mode-print-hint" id="mode-print-hint" role="note"></div>
+
+          <div class="status-bar-row">
+            <span class="status-toast" id="status-toast" role="status" aria-live="polite"></span>
+            <span id="qr-target-note">QR links to: <strong>historystep.co.uk</strong></span>
           </div>
-          <div class="feature-box">
-            <h3>Ink-Saver Monochrome Photocopier Mode</h3>
-            <p>
-              All card backs print in crisp pure black-and-white, and a one-click mono toggle converts
-              postcard fronts cleanly for school photocopiers.
-            </p>
+        </section>
+
+        <details id="custom-sheet-builder" class="mixer-details">
+          <summary class="disclosure-summary">
+            <span class="disclosure-summary-main">
+              <span id="mixer-summary-text">Mix a Custom 4-Card A4 Sheet (Optional)</span>
+            </span>
+            <span class="disclosure-summary-meta">
+              <span>Click + Mix or &times;4 on any plate</span>
+              <svg class="disclosure-caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                <path d="M6 9l6 6 6-6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </span>
+          </summary>
+
+          <div class="mixer-body">
+            <div class="preset-bar" id="preset-bar" style="display: none"></div>
+            <div class="slots-grid" id="slots-grid"></div>
+            <div class="mixer-foot">
+              <span class="mixer-foot-hint">Prints just these 4 selected plates onto a single 2-page A4 duplex sheet.</span>
+              <button type="button" class="btn btn-amber" id="btn-print-custom">
+                Print Custom 4-Card Sheet (2p)
+              </button>
+            </div>
           </div>
-          <div class="feature-box">
-            <h3>Series I + 35 KS1, KS2, KS3 &amp; GCSE Packs</h3>
-            <p>
-              Includes the 16-card Historian&rsquo;s Collection plus 35 topic-matched 8-card decks
-              across KS1, KS2, KS3, Edexcel, AQA, and OCR &mdash; all free for non-commercial school use.
-            </p>
+        </details>
+
+        <section class="panel" aria-labelledby="gallery-heading">
+          <div class="panel-head">
+            <h2 class="panel-title" id="gallery-heading">Series I Catalogue</h2>
+            <div style="display: flex; gap: 7px; flex-wrap: wrap">
+              <button class="btn btn-sm" type="button" id="btn-view-front" aria-pressed="true">
+                Preview Fronts
+              </button>
+              <button class="btn btn-sm" type="button" id="btn-view-back" aria-pressed="false">
+                Preview Backs
+              </button>
+            </div>
           </div>
+          <div class="gallery-grid" id="gallery-grid"></div>
+        </section>
+
+        <div class="rights-notice" role="note" aria-label="Privacy and rights summary">
+          <strong>Zero student logins, zero tracking, 100% local-only privacy:</strong> your printer
+          settings, optional department header, and optional school logo stay purely in your browser
+          (never uploaded or stored online). All 296 plates are verified Public Domain, CC0, expired
+          Crown Copyright, or OGL v3.0 for free non-commercial school use &mdash; see the
+          <a href="/master_rights_register.html">Master Rights Register</a>. Rights queries?
+          <a href="mailto:contact@historystep.co.uk">contact@historystep.co.uk</a>.
         </div>
 
-        <div style="margin-top: 18px">
-          <a class="btn btn-navy" href="/postcards.html">Build Your 4-Card Sheet Now &rarr;</a>
-        </div>
-      </section>
+        <noscript>
+          <div class="noscript-fallback">
+            <h2>Direct PDF Downloads (JavaScript Disabled)</h2>
+            <p>
+              <a href="https://media.historystep.co.uk/pdfs/history_praise_postcards_series1.pdf"
+                >Download Series I Praise Postcards PDF (16 Cards, A4 Duplex)</a
+              >
+              &middot;
+              <a
+                href="https://media.historystep.co.uk/pdfs/history_praise_postcards_series1_guide.pdf"
+                >Download Print &amp; Cutting Guide</a
+              >
+            </p>
+          </div>
+        </noscript>
+      </main>
 
-      <aside class="schools-strip" aria-label="More free resources for History departments">
+      <footer class="studio-footer">
         <span>
-          <strong>Teaching across KS1, KS2, KS3, GCSE or IGCSE?</strong> Explore free Teacher Guides,
-          printable Pupil Workbooks, and our KS3&ndash;GCSE Spiral Mastery Planner on the
-          <a href="/schools/">Teachers &amp; Schools Hub</a>, or verify every plate&rsquo;s archival
-          licence in the <a href="/master_rights_register.html">Master Rights Register</a>.
+          &copy; HistoryStep &middot; Free Classroom Praise Postcards &middot;
+          <a href="/schools/">For Schools</a> &middot;
+          <a href="/privacy">Privacy</a> &middot;
+          <a href="/terms">Terms</a> &middot;
+          <a href="/copyright">Copyright</a>
         </span>
-      </aside>
-    </main>
+        <span>
+          Printing tip: <strong>A4 Landscape</strong> &middot;
+          <strong>100% Actual Size</strong> &middot;
+          <strong>Flip Short Edge</strong> &middot; Colour Front / B&amp;W Back
+        </span>
+      </footer>
+    </div>
 
-    <footer>
-      <span>&copy; HistoryStep &middot; Free UK History Classroom Praise Postcards</span>
-      <span>
-        <a href="/postcards.html">Postcards Studio</a> &middot;
-        <a href="/schools/">For Schools</a> &middot;
-        <a href="/privacy">Privacy &amp; Cookies</a> &middot;
-        <a href="/terms">Terms</a> &middot;
-        <a href="/copyright">Copyright</a>
-      </span>
-    </footer>
+    <div id="print-root" aria-hidden="true"></div>
+    <script src="/praise-postcards/postcards_studio.js" defer></script>
   </body>
 </html>

@@ -92,6 +92,8 @@
 
     <!-- 10-Mile Ultimatum Halt Line East of Suez Canal -->
     <line x1="284.6" y1="254.0" x2="323.6" y2="473.6" stroke="#1e40af" stroke-width="1.8" stroke-dasharray="5 4"/>
+    <line x1="289.5" y1="278.0" x2="296.0" y2="278.0" stroke="#1e40af" stroke-width="1.2"/>
+    <text x="298.5" y="281.0" text-anchor="start" class="sans halo" font-size="8.6" font-weight="700" fill="#1e40af">10-mile halt line</text>
 
     <!-- Straits of Tiran Blockade/Reopening Bar -->
     <line x1="595.6" y1="849.7" x2="622.6" y2="835.7" stroke="#dc2626" stroke-width="4.2" stroke-linecap="round"/>
@@ -312,34 +314,38 @@
 
     <!-- GCSE Legend, Scale Bar & North Arrow Card (Lower-Left Empty Egyptian Desert) -->
     <g id="gcse-legend-1956">
-      <rect x="20" y="726" width="302" height="196" rx="7" fill="#0f172a" fill-opacity="0.14"/>
-      <rect x="18" y="723" width="302" height="196" rx="7" fill="#ffffff" fill-opacity="0.96" stroke="#94a3b8" stroke-width="1.5"/>
-      <rect x="18" y="723" width="302" height="24" rx="7" fill="#1e293b"/>
-      <rect x="18" y="738" width="302" height="9" fill="#1e293b"/>
-      <text x="30" y="739" class="sans" font-size="10" font-weight="800" letter-spacing="1" fill="#f8fafc">KEY · 1956 SUEZ-SINAI CAMPAIGN</text>
+      <rect x="20" y="704" width="302" height="218" rx="7" fill="#0f172a" fill-opacity="0.14"/>
+      <rect x="18" y="701" width="302" height="218" rx="7" fill="#ffffff" fill-opacity="0.96" stroke="#94a3b8" stroke-width="1.5"/>
+      <rect x="18" y="701" width="302" height="24" rx="7" fill="#1e293b"/>
+      <rect x="18" y="716" width="302" height="9" fill="#1e293b"/>
+      <text x="30" y="717" class="sans" font-size="10" font-weight="800" letter-spacing="1" fill="#f8fafc">KEY · 1956 SUEZ-SINAI CAMPAIGN</text>
 
       <!-- Swatch 1: Suez Canal -->
-      <line x1="30" y1="763" x2="58" y2="763" stroke="#f59e0b" stroke-width="8" stroke-opacity="0.6" stroke-linecap="round"/>
-      <line x1="30" y1="763" x2="58" y2="763" stroke="#0284c7" stroke-width="2.4" stroke-linecap="round"/>
-      <text x="68" y="767" class="sans" font-size="10.2" font-weight="600" fill="#1e293b">Nationalised Suez Canal (26 July 1956)</text>
+      <line x1="30" y1="741" x2="58" y2="741" stroke="#f59e0b" stroke-width="8" stroke-opacity="0.6" stroke-linecap="round"/>
+      <line x1="30" y1="741" x2="58" y2="741" stroke="#0284c7" stroke-width="2.4" stroke-linecap="round"/>
+      <text x="68" y="745" class="sans" font-size="10.2" font-weight="600" fill="#1e293b">Nationalised Suez Canal (26 July 1956)</text>
 
       <!-- Swatch 2: Israeli Thrusts -->
-      <line x1="30" y1="786" x2="54" y2="786" stroke="#2563eb" stroke-width="3.8" stroke-linecap="round"/>
-      <polygon points="60,786 51,781.5 53,786 51,790.5" fill="#2563eb"/>
-      <text x="68" y="790" class="sans" font-size="10.2" font-weight="600" fill="#1e293b">Israeli Sinai Offensive &amp; Paratroop Drop</text>
+      <line x1="30" y1="763" x2="54" y2="763" stroke="#2563eb" stroke-width="3.8" stroke-linecap="round"/>
+      <polygon points="60,763 51,758.5 53,763 51,767.5" fill="#2563eb"/>
+      <text x="68" y="767" class="sans" font-size="10.2" font-weight="600" fill="#1e293b">Israeli Sinai Offensive &amp; Paratroop Drop</text>
 
       <!-- Swatch 3: Anglo-French -->
-      <line x1="30" y1="809" x2="54" y2="809" stroke="#dc2626" stroke-width="3.8" stroke-linecap="round"/>
-      <polygon points="60,809 51,804.5 53,809 51,813.5" fill="#dc2626"/>
-      <text x="68" y="813" class="sans" font-size="10.2" font-weight="600" fill="#1e293b">Anglo-French Invasion (5–6 Nov 1956)</text>
+      <line x1="30" y1="785" x2="54" y2="785" stroke="#dc2626" stroke-width="3.8" stroke-linecap="round"/>
+      <polygon points="60,785 51,780.5 53,785 51,789.5" fill="#dc2626"/>
+      <text x="68" y="789" class="sans" font-size="10.2" font-weight="600" fill="#1e293b">Anglo-French Invasion (5–6 Nov 1956)</text>
 
       <!-- Swatch 4: Gaza Strip -->
-      <rect x="31" y="825" width="24" height="12" rx="2" fill="#fecaca" stroke="#dc2626" stroke-width="1.4"/>
-      <text x="68" y="835" class="sans" font-size="10.2" font-weight="600" fill="#1e293b">Gaza Strip (Egyptian-held Raid Zone)</text>
+      <rect x="31" y="801" width="24" height="12" rx="2" fill="#fecaca" stroke="#dc2626" stroke-width="1.4"/>
+      <text x="68" y="811" class="sans" font-size="10.2" font-weight="600" fill="#1e293b">Gaza Strip (Egyptian-held Raid Zone)</text>
 
       <!-- Swatch 5: Israel 1949 -->
-      <rect x="31" y="847" width="24" height="12" rx="2" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.4"/>
-      <text x="68" y="857" class="sans" font-size="10.2" font-weight="600" fill="#1e293b">State of Israel (1949 Armistice Line)</text>
+      <rect x="31" y="823" width="24" height="12" rx="2" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.4"/>
+      <text x="68" y="833" class="sans" font-size="10.2" font-weight="600" fill="#1e293b">State of Israel (1949 Armistice Line)</text>
+
+      <!-- Swatch 6: 10-Mile Ultimatum Halt Line -->
+      <line x1="30" y1="853" x2="56" y2="853" stroke="#1e40af" stroke-width="2" stroke-dasharray="5 3.5"/>
+      <text x="68" y="857" class="sans" font-size="10.2" font-weight="600" fill="#1e293b">10-Mile Ultimatum Halt Line (30 Oct)</text>
 
       <line x1="30" y1="871" x2="306" y2="871" stroke="#e2e8f0" stroke-width="1"/>
       

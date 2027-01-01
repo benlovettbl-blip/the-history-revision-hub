@@ -1,13 +1,8 @@
 import { appStore } from './store.js';
 import { isVerifiedPdf } from '../verified_pdf_manifest.js';
 import { getAssetUrl, resolvePdfUrl } from './assets.js';
-import { WORKBOOK_PAGE_MAP, getWorkbookPageAnchor } from './workbook_page_map.js';
 import { resolveCanonicalPdfUrl, isStaffModeActive, canAccessUnitPdfs } from '../data/unit_resources_catalog.js';
-import { getNormalizedExamQuestions, hasLessonExamPractice } from './exam_practice_adapter.js';
 import { notifyLessonProgressUpdated } from './lesson_progress.js';
-
-window.WORKBOOK_PAGE_MAP = WORKBOOK_PAGE_MAP;
-window.getWorkbookPageAnchor = getWorkbookPageAnchor;
 
 let glossaryPopover = null;
 let activeVocabElement = null;
@@ -78,9 +73,12 @@ export function openCurriculumModal() {
 }
 
 export async function openTaskWhiteboard() {
-  if (typeof window.assignQuestionNumbers !== 'function') {
-    await import('./lesson_renderer_helpers.js');
-  }
+  const [{ getNormalizedExamQuestions, hasLessonExamPractice }] = await Promise.all([
+    import('./exam_practice_adapter.js'),
+    typeof window.assignQuestionNumbers !== 'function'
+      ? import('./lesson_renderer_helpers.js')
+      : Promise.resolve(),
+  ]);
   let modal = document.getElementById('task-whiteboard-modal');
   if (!modal) {
     modal = document.createElement('div');
@@ -407,9 +405,14 @@ let _mwbTimerSeconds = 120;
 let _mwbTimerRunning = false;
 
 export async function openVocabWhiteboardModal(customLesson) {
-  if (typeof window.getGoldenSentenceExemplar !== 'function') {
-    await import('./lesson_renderer_helpers.js');
-  }
+  const [{ WORKBOOK_PAGE_MAP, getWorkbookPageAnchor }] = await Promise.all([
+    import('./workbook_page_map.js'),
+    typeof window.getGoldenSentenceExemplar !== 'function'
+      ? import('./lesson_renderer_helpers.js')
+      : Promise.resolve(),
+  ]);
+  window.WORKBOOK_PAGE_MAP = WORKBOOK_PAGE_MAP;
+  window.getWorkbookPageAnchor = getWorkbookPageAnchor;
   let modal = document.getElementById('vocab-whiteboard-modal');
   if (!modal) {
     modal = document.createElement('div');

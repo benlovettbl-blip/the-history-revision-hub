@@ -566,6 +566,7 @@ export function initEventDelegation() {
               target.style.background = '#eff6ff';
               target.style.borderColor = '#3b82f6';
               target.style.color = '#1d4ed8';
+              target.setAttribute('aria-expanded', 'true');
               const chev = target.querySelector('.wb-dd-chevron');
               if (chev) chev.className = 'fa-solid fa-chevron-up wb-dd-chevron';
             }
@@ -616,9 +617,16 @@ export function initEventDelegation() {
                 String(targetId),
               )
             ) {
-              target.style.background = '#f1f5f9';
-              target.style.borderColor = '#cbd5e1';
-              target.style.color = '#1e3a8a';
+              if (target.classList?.contains('hh-s5-pill-btn')) {
+                target.style.background = '';
+                target.style.borderColor = '';
+                target.style.color = '';
+              } else {
+                target.style.background = '#f1f5f9';
+                target.style.borderColor = '#cbd5e1';
+                target.style.color = '#1e3a8a';
+              }
+              target.setAttribute('aria-expanded', 'false');
               const chev = target.querySelector('.wb-dd-chevron');
               if (chev) chev.className = 'fa-solid fa-chevron-down wb-dd-chevron';
             }
@@ -1232,9 +1240,11 @@ export function initEventDelegation() {
         });
 
         cardContainer.querySelectorAll('[id^="exam-model-btn-"]').forEach((mBtn) => {
+          const showLabel = mBtn.dataset?.labelShow || 'Model Answer &amp; Mark Scheme';
+          const hideLabel = mBtn.dataset?.labelHide || 'Hide Model Answer';
           mBtn.innerHTML = anyHidden
-            ? '<i class="fa-regular fa-eye-slash" style="color: #16a34a;"></i> Hide Model Answer'
-            : '<i class="fa-regular fa-eye" style="color: #16a34a;"></i> Model Answer &amp; Mark Scheme';
+            ? `<i class="fa-regular fa-eye-slash" style="color: #059669;" aria-hidden="true"></i> <span>${hideLabel}</span>`
+            : `<i class="fa-regular fa-eye" style="color: #059669;" aria-hidden="true"></i> <span>${showLabel}</span>`;
         });
 
         cardContainer.querySelectorAll('.btn-pedagogy-model').forEach((mBtn) => {

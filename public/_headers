@@ -45,6 +45,9 @@
 /planner*
   Cache-Control: no-cache, must-revalidate, max-age=0
 
+/recaps*
+  Cache-Control: no-cache, must-revalidate, max-age=0
+
 /home-ed*
   Cache-Control: no-cache, must-revalidate, max-age=0
 

@@ -8,30 +8,30 @@
       .hdr-eyebrow { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 10.5px; font-weight: 800; fill: #fbbf24; letter-spacing: 2px; }
       .hdr-title { font-family: Georgia, 'Times New Roman', serif; font-size: 20px; font-weight: 700; fill: #ffffff; }
       .hdr-pill { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 11px; font-weight: 800; fill: #e0f2fe; letter-spacing: 1.1px; }
-      .grat-lbl { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 8.6px; font-weight: 700; fill: #475569; paint-order: stroke fill; stroke: rgba(255,255,255,0.92); stroke-width: 3px; stroke-linejoin: round; }
+      .grat-lbl, .grat-lbl text { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 8.6px; font-weight: 700; fill: #475569; paint-order: stroke fill; stroke: #ffffff; stroke-width: 4.4px; stroke-linejoin: round; }
       .sea-lbl { font-family: Georgia, 'Times New Roman', serif; font-size: 13px; font-style: italic; font-weight: 700; fill: #0369a1; opacity: 0.88; letter-spacing: 0.9px; paint-order: stroke fill; stroke: rgba(203,231,249,0.78); stroke-width: 2.5px; }
       .sea-lbl-sm { font-family: Georgia, 'Times New Roman', serif; font-size: 10.8px; font-style: italic; font-weight: 700; fill: #0369a1; opacity: 0.88; letter-spacing: 0.5px; paint-order: stroke fill; stroke: rgba(203,231,249,0.82); stroke-width: 2.4px; }
       .river-lbl { font-family: Georgia, 'Times New Roman', serif; font-size: 8.8px; font-style: italic; font-weight: 700; fill: #0284c7; paint-order: stroke fill; stroke: rgba(255,255,255,0.88); stroke-width: 2.5px; }
       .lbl-ctx { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 9.8px; font-weight: 800; fill: #64748b; letter-spacing: 1.6px; paint-order: stroke fill; stroke: rgba(255,255,255,0.88); stroke-width: 3px; stroke-linejoin: round; }
-      .lbl-ctx-sm { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 8.4px; font-weight: 800; fill: #64748b; letter-spacing: 1px; paint-order: stroke fill; stroke: rgba(255,255,255,0.88); stroke-width: 2.8px; stroke-linejoin: round; }
+      .lbl-ctx-sm { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 9.0px; font-weight: 800; fill: #64748b; letter-spacing: 0.9px; paint-order: stroke fill; stroke: #ffffff; stroke-width: 3.2px; stroke-linejoin: round; }
       .lbl-nato { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 10.2px; font-weight: 800; fill: #1e40af; letter-spacing: 1.4px; paint-order: stroke fill; stroke: rgba(255,255,255,0.94); stroke-width: 3.4px; stroke-linejoin: round; }
       .lbl-nato-sm { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 8.8px; font-weight: 800; fill: #1e40af; letter-spacing: 0.9px; paint-order: stroke fill; stroke: rgba(255,255,255,0.92); stroke-width: 3px; stroke-linejoin: round; }
       .lbl-amber { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 10.8px; font-weight: 900; fill: #78350f; letter-spacing: 1.2px; paint-order: stroke fill; stroke: rgba(255,255,255,0.94); stroke-width: 3.4px; stroke-linejoin: round; }
       .lbl-amber-sm { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 9px; font-weight: 800; fill: #78350f; letter-spacing: 0.8px; paint-order: stroke fill; stroke: rgba(255,255,255,0.92); stroke-width: 3px; stroke-linejoin: round; }
-      .lbl-ussr-lg { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 12.2px; font-weight: 900; fill: #881337; letter-spacing: 1.9px; paint-order: stroke fill; stroke: rgba(255,255,255,0.94); stroke-width: 3.8px; stroke-linejoin: round; }
-      .lbl-ussr { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 10.2px; font-weight: 800; fill: #881337; letter-spacing: 1.1px; paint-order: stroke fill; stroke: rgba(255,255,255,0.92); stroke-width: 3.2px; stroke-linejoin: round; }
-      .lbl-ussr-sm { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 8.7px; font-weight: 800; fill: #881337; letter-spacing: 0.6px; paint-order: stroke fill; stroke: rgba(255,255,255,0.95); stroke-width: 3.4px; stroke-linejoin: round; }
-      .lbl-purple { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 9.8px; font-weight: 800; fill: #581c87; letter-spacing: 1.1px; paint-order: stroke fill; stroke: rgba(255,255,255,0.92); stroke-width: 3.2px; stroke-linejoin: round; }
-      .lbl-purple-sm { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 8.4px; font-weight: 800; fill: #581c87; letter-spacing: 0.6px; paint-order: stroke fill; stroke: rgba(255,255,255,0.92); stroke-width: 2.8px; stroke-linejoin: round; }
-      .lbl-green { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 9.6px; font-weight: 800; fill: #065f46; letter-spacing: 1.0px; paint-order: stroke fill; stroke: rgba(255,255,255,0.94); stroke-width: 3.2px; stroke-linejoin: round; }
-      .lbl-green-xs { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 8.2px; font-weight: 800; fill: #065f46; letter-spacing: 0.6px; paint-order: stroke fill; stroke: rgba(255,255,255,0.95); stroke-width: 3px; stroke-linejoin: round; }
-      .lbl-sub { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 7.8px; font-weight: 700; fill: #334155; letter-spacing: 0.2px; paint-order: stroke fill; stroke: rgba(255,255,255,0.94); stroke-width: 2.6px; stroke-linejoin: round; }
+      .lbl-ussr-lg { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 12.2px; font-weight: 900; fill: #881337; letter-spacing: 1.9px; paint-order: stroke fill; stroke: #ffffff; stroke-width: 5.0px; stroke-linejoin: round; }
+      .lbl-ussr { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 10.2px; font-weight: 800; fill: #881337; letter-spacing: 1.1px; paint-order: stroke fill; stroke: #ffffff; stroke-width: 3.6px; stroke-linejoin: round; }
+      .lbl-ussr-sm { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 9.2px; font-weight: 800; fill: #881337; letter-spacing: 0.55px; paint-order: stroke fill; stroke: #ffffff; stroke-width: 3.6px; stroke-linejoin: round; }
+      .lbl-purple { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 9.8px; font-weight: 800; fill: #581c87; letter-spacing: 1.1px; paint-order: stroke fill; stroke: #ffffff; stroke-width: 3.4px; stroke-linejoin: round; }
+      .lbl-purple-sm { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 9.0px; font-weight: 800; fill: #581c87; letter-spacing: 0.55px; paint-order: stroke fill; stroke: #ffffff; stroke-width: 3.2px; stroke-linejoin: round; }
+      .lbl-green { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 9.6px; font-weight: 800; fill: #065f46; letter-spacing: 1.0px; paint-order: stroke fill; stroke: #ffffff; stroke-width: 3.4px; stroke-linejoin: round; }
+      .lbl-green-xs { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 8.6px; font-weight: 800; fill: #065f46; letter-spacing: 0.55px; paint-order: stroke fill; stroke: #ffffff; stroke-width: 3.2px; stroke-linejoin: round; }
+      .lbl-sub { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 8.5px; font-weight: 700; fill: #334155; letter-spacing: 0.15px; paint-order: stroke fill; stroke: #ffffff; stroke-width: 3.2px; stroke-linejoin: round; }
       .city-lbl { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 8.9px; font-weight: 700; fill: #0f172a; paint-order: stroke fill; stroke: rgba(255,255,255,0.95); stroke-width: 3px; stroke-linejoin: round; }
       .city-lbl-maj { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 9.7px; font-weight: 800; fill: #0f172a; paint-order: stroke fill; stroke: rgba(255,255,255,0.96); stroke-width: 3.4px; stroke-linejoin: round; }
-      .act-red { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 9px; font-weight: 800; fill: #991b1b; paint-order: stroke fill; stroke: rgba(255,255,255,0.95); stroke-width: 3.2px; stroke-linejoin: round; }
-      .act-blue { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 9px; font-weight: 800; fill: #1e3a8a; paint-order: stroke fill; stroke: rgba(255,255,255,0.95); stroke-width: 3.2px; stroke-linejoin: round; }
-      .act-green { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 8.8px; font-weight: 800; fill: #065f46; paint-order: stroke fill; stroke: rgba(255,255,255,0.95); stroke-width: 3.2px; stroke-linejoin: round; }
-      .act-amber { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 9px; font-weight: 800; fill: #92400e; paint-order: stroke fill; stroke: rgba(255,255,255,0.95); stroke-width: 3.2px; stroke-linejoin: round; }
+      .act-red { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 9.5px; font-weight: 800; fill: #991b1b; paint-order: stroke fill; stroke: #ffffff; stroke-width: 3.8px; stroke-linejoin: round; }
+      .act-blue { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 9.5px; font-weight: 800; fill: #1e3a8a; paint-order: stroke fill; stroke: #ffffff; stroke-width: 3.8px; stroke-linejoin: round; }
+      .act-green { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 9.2px; font-weight: 800; fill: #065f46; paint-order: stroke fill; stroke: #ffffff; stroke-width: 3.6px; stroke-linejoin: round; }
+      .act-amber { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 9.5px; font-weight: 800; fill: #92400e; paint-order: stroke fill; stroke: #ffffff; stroke-width: 3.8px; stroke-linejoin: round; }
       .leg-title { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 10.2px; font-weight: 700; fill: #0f172a; }
       .leg-sub { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 8.9px; font-weight: 500; fill: #475569; }
       
@@ -147,6 +147,7 @@
     <path d="M684.5,451.4 Q694.5,475.4 758.5,465.9" fill="none" stroke="#be123c" stroke-width="2.4" stroke-dasharray="5,3" stroke-linecap="round" marker-end="url(#arr-red-l6)" />
     <circle cx="684.5" cy="451.4" r="4.2" fill="#be123c" stroke="#ffffff" stroke-width="1.5" />
     <g class="grat-lbl">
+      <rect x="196.8" y="62" width="32" height="13" rx="3" fill="rgba(255,255,255,0.92)" stroke="none" />
       <text x="212.8" y="72" text-anchor="middle">110°W</text>
       <text x="315.9" y="72" text-anchor="middle">100°W</text>
       <text x="416" y="72" text-anchor="middle">90°W</text>
@@ -154,6 +155,7 @@
       <text x="613.8" y="72" text-anchor="middle">70°W</text>
       <text x="714.7" y="72" text-anchor="middle">60°W</text>
       <text x="8" y="471" text-anchor="start">20°N</text>
+      <rect x="5" y="305.4" width="27" height="13" rx="3" fill="rgba(255,255,255,0.92)" stroke="none" />
       <text x="8" y="315.4" text-anchor="start">30°N</text>
       <text x="8" y="157.8" text-anchor="start">40°N</text>
     </g>
@@ -165,14 +167,14 @@
     <g class="layer-countries">
       <text data-check-box="1" x="211.5" y="278.8" text-anchor="middle" class="lbl-nato"><tspan x="211.5" dy="0">UNITED STATES OF AMERICA</tspan><tspan x="211.5" dy="11.5" class="lbl-sub">DEFCON 2 Strategic Alert (Oct 1962)</tspan></text>
       <text data-check-box="1" x="494.8" y="123.2" text-anchor="middle" class="lbl-nato-sm">CANADA (NATO)</text>
-      <text data-check-box="1" x="208.5" y="458.4" text-anchor="middle" class="lbl-ctx">MEXICO</text>
+      <text data-check-box="1" x="197" y="447.1" text-anchor="middle" class="lbl-ctx">MEXICO</text>
       <text data-check-box="1" x="549.1" y="521.8" text-anchor="middle" class="lbl-cuba">CUBA</text>
       <line x1="655.3" y1="550.1" x2="682.8" y2="570.9" stroke="#64748b" stroke-width="0.9" />
       <text data-check-box="1" x="682.8" y="578.9" text-anchor="middle" class="lbl-ctx-sm">DOMINICAN REP.</text>
     </g>
     <g class="layer-callouts">
-      <text data-check-box="1" x="710.4" y="338.1" text-anchor="start" class="act-red"><tspan x="710.4" dy="0">SS-4 (R-12) MRBM RANGE (~1,100 NM)</tspan><tspan x="710.4" dy="10.5" class="lbl-sub">1,100 NM · Strikes East Coast in ~15 mins</tspan></text>
-      <text data-check-box="1" x="789" y="176.5" text-anchor="end" class="act-amber"><tspan x="789" dy="0">SS-5 (R-14) IRBM RANGE (~2,200 NM)</tspan><tspan x="789" dy="10.5" class="lbl-sub">2,200 NM · Covers Nearly All Mainland USA</tspan></text>
+      <text data-check-box="1" x="710.4" y="338.1" text-anchor="start" class="act-red"><tspan x="710.4" dy="0">SS-4 (R-12) MRBM RANGE (~1,100 NM)</tspan><tspan x="710.4" dy="10.5" class="lbl-sub">Encompasses Miami, Atlanta &amp; Washington, D.C.</tspan></text>
+      <text data-check-box="1" x="789" y="176.5" text-anchor="end" class="act-amber"><tspan x="789" dy="0">SS-5 (R-14) IRBM RANGE (~2,200 NM)</tspan><tspan x="789" dy="10.5" class="lbl-sub">Sweeps New York, Chicago, Omaha SAC &amp; Canada</tspan></text>
       <text data-check-box="1" x="587" y="380.7" text-anchor="middle" class="act-blue"><tspan x="587" dy="0">US Naval Quarantine Line</tspan><tspan x="587" dy="10.5" class="lbl-sub">(24 Oct 1962 • 500 Nautical Miles)</tspan></text>
       <text data-check-box="1" x="796" y="412.4" text-anchor="start" class="act-red"><tspan x="796" dy="0">Soviet Ships Turn Back</tspan><tspan x="796" dy="10.5" class="lbl-sub">(24 Oct 1962 • Khrushchev Halts Convoy)</tspan></text>
     </g>
@@ -217,7 +219,7 @@
 
   <rect x="0" y="0" width="1080" height="58" fill="#0f172a" />
   <line x1="0" y1="58" x2="1080" y2="58" stroke="#f59e0b" stroke-width="2.5" />
-  <text x="22" y="21" class="hdr-eyebrow">HISTORYSTEP • FOR EDEXCEL PAPER 2 (P4): COLD WAR CRISES, 1958–70</text>
+  <text x="22" y="21" class="hdr-eyebrow">EDEXCEL GCSE HISTORY • OPTION P4: COLD WAR CRISES, 1958–70</text>
   <text x="22" y="45" class="hdr-title">The Cuban Missile Crisis: Missile Strike Ranges &amp; US Naval Quarantine (Oct 1962)</text>
   <rect x="914" y="14" width="146" height="30" rx="6" fill="#1e293b" stroke="#475569" stroke-width="1" />
   <text x="987" y="33" text-anchor="middle" class="hdr-pill">14 – 28 OCT 1962</text>
@@ -247,7 +249,7 @@
   <g transform="translate(874, 686)">
         <line x1="0" y1="7" x2="18" y2="7" stroke="#be123c" stroke-width="2.6" />
         <text x="24" y="10.5" class="leg-title">Soviet Ships Turn Back</text>
-        <text x="24" y="24" class="leg-sub">28 Oct pledge &amp; secret Turkey deal</text>
+        <text x="24" y="24" class="leg-sub">24 Oct convoy halt at quarantine line</text>
       </g>
   <rect x="0.75" y="0.75" width="1078.5" height="738.5" fill="none" stroke="#0f172a" stroke-width="1.5" />
 </svg>

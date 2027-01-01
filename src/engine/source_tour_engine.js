@@ -782,6 +782,119 @@ function ensureTourStyles() {
     .hrh-tour-visual-hud {
       display: none;
     }
+    .hrh-tour-dialog.is-visual-only .hrh-tour-visual-hud {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+      bottom: 18px;
+      width: min(760px, calc(100% - 36px));
+      z-index: 20;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: rgba(7, 11, 20, 0.86);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      box-shadow: 0 12px 32px rgba(2, 6, 23, 0.52);
+      transition: opacity 0.28s ease;
+      box-sizing: border-box;
+    }
+    .hrh-tour-dialog.is-visual-only.is-chrome-idle .hrh-tour-visual-hud:not(:focus-within) {
+      opacity: 0;
+      pointer-events: none;
+    }
+    .hrh-tour-dialog.is-visual-only.is-watch-hold-open .hrh-tour-visual-hud,
+    .hrh-tour-dialog.is-visual-only.is-overture .hrh-tour-visual-hud {
+      display: none;
+    }
+    .hrh-tour-visual-hud-play {
+      background: linear-gradient(135deg, #e5b83b 0%, #c89820 100%);
+      color: #0b1120;
+      border: none;
+      border-radius: 999px;
+      width: 36px;
+      height: 36px;
+      flex-shrink: 0;
+      font-size: 0.86rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 12px rgba(212, 175, 55, 0.35);
+    }
+    .hrh-tour-dialog.is-solemn .hrh-tour-visual-hud-play {
+      background: #f1f5f9;
+      color: #0f172a;
+      box-shadow: none;
+    }
+    .hrh-tour-hud-progress {
+      flex: 1 1 auto;
+      min-width: 0;
+      height: 22px;
+      accent-color: #d4af37;
+    }
+    .hrh-tour-hud-time {
+      min-width: 68px;
+      font-size: 0.74rem;
+      color: #e2e8f0;
+      flex-shrink: 0;
+      font-variant-numeric: tabular-nums;
+    }
+    .hrh-tour-hud-cc-btn {
+      background: rgba(255, 255, 255, 0.1);
+      color: #f8fafc;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: 999px;
+      padding: 5px 11px;
+      min-height: 30px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .hrh-tour-hud-cc-btn:hover {
+      background: rgba(255, 255, 255, 0.2);
+    }
+    .hrh-tour-stage-play-pill {
+      display: none;
+      position: absolute;
+      left: 50%;
+      bottom: 86px;
+      transform: translateX(-50%);
+      z-index: 18;
+      min-height: 48px;
+      padding: 0 24px;
+      border-radius: 999px;
+      border: 1.5px solid #fef3c7;
+      background: linear-gradient(135deg, #e5b83b 0%, #c89820 100%);
+      color: #0b1120;
+      font-size: 0.94rem;
+      font-weight: 800;
+      cursor: pointer;
+      align-items: center;
+      gap: 8px;
+      white-space: nowrap;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.56), 0 0 0 4px rgba(212, 175, 55, 0.24);
+    }
+    .hrh-tour-dialog.is-visual-only:not(.is-overture) .hrh-tour-stage-play-pill:not(.is-hidden) {
+      display: inline-flex;
+    }
+    .hrh-tour-dialog.is-solemn .hrh-tour-stage-play-pill {
+      background: #f1f5f9;
+      border-color: #cbd5e1;
+      color: #0f172a;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.52);
+    }
+    .hrh-tour-visual-hud-play:focus-visible,
+    .hrh-tour-hud-cc-btn:focus-visible,
+    .hrh-tour-stage-play-pill:focus-visible {
+      outline: 3px solid #fde68a;
+      outline-offset: 2px;
+    }
     .hrh-tour-credit-toggle {
       display: none;
       align-items: center;
@@ -1867,51 +1980,34 @@ function ensureTourStyles() {
         margin-top: 10px;
       }
       .hrh-tour-dialog.is-visual-only .hrh-tour-visual-hud {
-        display: flex;
-        align-items: center;
-        gap: 10px;
-        position: absolute;
         left: 0;
         right: 0;
         bottom: 0;
-        z-index: 20;
-        padding: 22px 12px max(12px, env(safe-area-inset-bottom, 0px));
-        background: linear-gradient(0deg, rgba(2, 6, 23, 0.9) 0%, rgba(2, 6, 23, 0.56) 65%, rgba(2, 6, 23, 0) 100%);
-        transition: opacity 0.3s ease;
-        box-sizing: border-box;
-      }
-      .hrh-tour-dialog.is-visual-only.is-chrome-idle .hrh-tour-visual-hud {
-        opacity: 0;
-        pointer-events: none;
+        transform: none;
+        width: 100%;
+        border-radius: 0;
+        border-left: none;
+        border-right: none;
+        border-bottom: none;
+        padding: 18px 12px max(12px, env(safe-area-inset-bottom, 0px));
+        background: linear-gradient(0deg, rgba(2, 6, 23, 0.92) 0%, rgba(2, 6, 23, 0.62) 68%, rgba(2, 6, 23, 0) 100%);
       }
       .hrh-tour-dialog.is-visual-only.is-watch-hold-open .hrh-tour-visual-hud {
         display: none;
       }
       .hrh-tour-visual-hud-play {
-        background: #2563eb;
-        color: #ffffff;
-        border: none;
-        border-radius: 999px;
         width: 38px;
         height: 38px;
-        flex-shrink: 0;
         font-size: 0.9rem;
-        cursor: pointer;
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        box-shadow: 0 4px 12px rgba(37, 99, 235, 0.45);
-      }
-      .hrh-tour-hud-progress {
-        flex: 1 1 auto;
-        min-width: 0;
-        height: 22px;
       }
       .hrh-tour-hud-time {
         min-width: 64px;
-        font-size: 0.74rem;
-        color: #e2e8f0;
-        flex-shrink: 0;
+      }
+      .hrh-tour-stage-play-pill {
+        bottom: 84px;
+        min-height: 44px;
+        padding: 0 18px;
+        font-size: 0.86rem;
       }
       .hrh-tour-watch-strip {
         padding: 7px 12px;
@@ -2119,10 +2215,9 @@ const TOUR_VIEW_MODE_STORAGE_KEY = 'hrh_source_tour_view_mode';
 function getSavedTourViewMode() {
   try {
     const saved = window.localStorage.getItem(TOUR_VIEW_MODE_STORAGE_KEY);
-    return saved === 'visual' ? 'visual' : 'full';
-  } catch (_) {
-    return 'full';
-  }
+    if (saved === 'full' || saved === 'visual') return saved;
+  } catch (_) {}
+  return 'visual';
 }
 
 function escTourHtml(str) {
@@ -2508,12 +2603,21 @@ export function openSourceTour(tourId) {
         ${dilemmaHtml}
         ${watchHoldHtml}
         ${cameoEndBarHtml}
+        ${
+          !isOverture
+            ? `<button type="button" class="hrh-tour-stage-play-pill" data-tour-stage-play>
+                <i class="fa-solid fa-play" aria-hidden="true"></i>
+                <span>Play &middot; ${fmtTime(tour.durationSec)}</span>
+              </button>`
+            : ''
+        }
         <div class="hrh-tour-visual-hud" data-tour-visual-hud>
           <button type="button" class="hrh-tour-visual-hud-play" data-tour-hud-play aria-label="Play or pause">
             <i class="fa-solid fa-play"></i>
           </button>
           <input type="range" class="hrh-tour-progress hrh-tour-hud-progress" data-tour-hud-progress min="0" max="${tour.durationSec}" step="0.1" value="0" aria-label="Tour playback progress" />
           <div class="hrh-tour-time hrh-tour-hud-time" data-tour-hud-time>0:00 / ${fmtTime(tour.durationSec)}</div>
+          <button type="button" class="hrh-tour-hud-cc-btn" data-tour-hud-cc title="Show captions and chapter controls (V)">CC &amp; Words</button>
         </div>
       </div>
       <div class="hrh-tour-subtitle-bar is-idle" aria-live="polite">${isOverture ? (solemn ? 'Press Play or Space to begin the Archival Context&hellip;' : 'Press Play or Space to launch the Unit Trailer&hellip;') : isCameoTour ? (solemn ? 'Press Play or Space to begin the Archival Context&hellip;' : 'Press Play or Space to begin the Closer Look Audio&hellip;') : 'Press Play or Space to begin the Guided Source Tour&hellip;'}</div>
@@ -2604,6 +2708,8 @@ export function openSourceTour(tourId) {
   const creditToggleBtn = modal.querySelector('[data-tour-credit-toggle]');
   const visualHudEl = modal.querySelector('[data-tour-visual-hud]');
   const hudPlayBtn = modal.querySelector('[data-tour-hud-play]');
+  const hudCcBtn = modal.querySelector('[data-tour-hud-cc]');
+  const stagePlayPillBtn = modal.querySelector('[data-tour-stage-play]');
   const hudProgressEl = modal.querySelector('[data-tour-hud-progress]');
   const hudTimeEl = modal.querySelector('[data-tour-hud-time]');
   const progressEl = modal.querySelector('.hrh-tour-transport .hrh-tour-progress');
@@ -4132,6 +4238,9 @@ export function openSourceTour(tourId) {
         : '<i class="fa-solid fa-pause"></i>';
       hudPlayBtn.setAttribute('aria-label', audio.paused ? 'Play' : 'Pause');
     }
+    if (stagePlayPillBtn) {
+      stagePlayPillBtn.classList.toggle('is-hidden', Boolean(hasStartedPlayback || !audio.paused));
+    }
     wakeVisualChrome();
   };
 
@@ -4359,9 +4468,21 @@ export function openSourceTour(tourId) {
       togglePlayPause();
     });
   }
+  if (stagePlayPillBtn) {
+    stagePlayPillBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      togglePlayPause();
+    });
+  }
+  if (hudCcBtn) {
+    hudCcBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      setViewMode('full');
+    });
+  }
   if (stageEl) {
     stageEl.addEventListener('click', (e) => {
-      if (e.target?.closest?.('.hrh-tour-cameo-endpill, .hrh-tour-visual-hud')) return;
+      if (e.target?.closest?.('.hrh-tour-cameo-endpill, .hrh-tour-visual-hud, .hrh-tour-stage-play-pill')) return;
       if (
         viewMode === 'visual' &&
         (!dilemmaEl || !dilemmaEl.classList.contains('is-visible')) &&

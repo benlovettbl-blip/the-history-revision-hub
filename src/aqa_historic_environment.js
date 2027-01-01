@@ -669,7 +669,7 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
               <span id="aqa-he-master-time" class="aqa-he-master-time">
                 ${formatAudioTime(studioState.masterCurrentTime)} / ${studioState.masterDuration > 0 ? formatAudioTime(studioState.masterDuration) : esc(guide.durationHint || '3–4m')}
               </span>
-              <button type="button" class="aqa-he-speed-btn" data-he-action="cycle-master-rate" title="Cycle playback speed" aria-label="Playback speed ${studioState.masterRate}x">
+              <button type="button" class="aqa-he-speed-btn" data-he-action="cycle-master-rate" title="Cycle playback speed" aria-label="${studioState.masterRate}× playback speed">
                 ${studioState.masterRate}×
               </button>
               ${
@@ -856,7 +856,7 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
 
         <div class="aqa-he-chapters-wrap">
           <div class="aqa-he-chapters-label">Tour Chapters (Click any stop to view photo &amp; listen):</div>
-          <div class="aqa-he-chapter-strip" role="tablist" aria-label="Tour Chapters">
+          <div class="aqa-he-chapter-strip" role="group" aria-label="Tour Chapters">
             ${chaptersHtml}
           </div>
         </div>
@@ -1163,7 +1163,7 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
           </button>
         </div>
 
-        <div class="aqa-he-recall-sets" role="tablist" aria-label="Recall Question Sets">
+        <div class="aqa-he-recall-sets" role="group" aria-label="Recall Question Sets">
           ${sets
             .map((s, idx) => {
               const sGot = (s.questions || []).filter((q) => studioState.recallGotIds.includes(q.id)).length;
@@ -1254,7 +1254,7 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
       <div class="aqa-he-workbench">
         <div class="aqa-he-statement-head">
           <span class="aqa-he-statement-label">16-Mark Q4 Statement</span>
-          <div class="aqa-he-statement-pills" role="tablist" aria-label="Choose Q4 Statement">
+          <div class="aqa-he-statement-pills" role="group" aria-label="Choose Q4 Statement">
             ${statements
               .map(
                 (s, i) => `
@@ -1418,7 +1418,7 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
       );
       const modeBarHtml = `
         <div class="aqa-he-mode-bar">
-          <div class="aqa-he-mode-switch" role="tablist" aria-label="Studio Mode">
+          <div class="aqa-he-mode-switch" role="group" aria-label="Studio Mode">
             <button type="button" class="aqa-he-mode-btn ${studioState.mode === 'tour' ? 'is-active' : ''}" data-he-action="set-mode" data-mode="tour">
               <i class="fa-solid fa-film" aria-hidden="true"></i> <span>Site Tour</span>
             </button>
@@ -1481,7 +1481,7 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
           : 0;
         const quizSubBarHtml = hasRecallSets
           ? `
-            <div class="aqa-he-quiz-subbar" role="tablist" aria-label="Quiz Mode">
+            <div class="aqa-he-quiz-subbar" role="group" aria-label="Quiz Mode">
               <button type="button" class="aqa-he-quiz-subbtn ${studioState.quizSubMode === 'inspector' ? 'is-active' : ''}" data-he-action="set-quiz-submode" data-submode="inspector">
                 <i class="fa-solid fa-map-pin" aria-hidden="true"></i> Map Inspector (${studioState.unlockedSeals.length}/${(data.inspector_missions || []).length})
               </button>
@@ -1568,8 +1568,26 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
 
       const teacherMode = isTeacherStudioMode();
       const showAllToggleBtn = teacherMode || studioState.showAllLessonYears || !studioState.cohortLocked;
+      const audioInviteHtml =
+        hasMasterAudio && !studioState.masterOpen && !studioState.masterPlaying
+          ? `<div class="aqa-he-audio-invite-bar" role="region" aria-label="Full Site Audio Guide">
+               <div class="aqa-he-audio-invite-copy">
+                 <span class="aqa-he-audio-invite-icon" aria-hidden="true"><i class="fa-solid fa-headphones"></i></span>
+                 <div>
+                   <strong>Prefer to listen? Stream the Full Site Audio Guide (${esc(data.masterAudioGuide?.durationHint || '3–4 min')})</strong>
+                   <span>All 7 AQA Historic Environment criteria narrated by our British Historian.</span>
+                 </div>
+               </div>
+               <button type="button" class="aqa-he-audio-invite-btn" data-he-action="toggle-master-guide">
+                 <i class="fa-solid fa-play" aria-hidden="true"></i>
+                 <span>Play Audio Guide</span>
+               </button>
+             </div>`
+          : '';
+
       mainBodyHtml = `
         ${modeBarHtml}
+        ${audioInviteHtml}
         ${renderMasterAudioStickyBar(data)}
         ${viewHtml}
         <div class="aqa-he-scope-strip">
@@ -1627,7 +1645,7 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
         yearSwitcherHtml = `
           <div class="aqa-he-year-picker-wrap">
             ${promptRowHtml}
-            <div class="aqa-he-year-pills" role="tablist" aria-label="Exam Year Selector">${yearPillsHtml}</div>
+            <div class="aqa-he-year-pills" role="group" aria-label="Exam Year Selector">${yearPillsHtml}</div>
           </div>
         `;
       }

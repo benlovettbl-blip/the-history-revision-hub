@@ -21,9 +21,8 @@ import {
 } from './views.js'; // Trigger HMR
 import { isStaffModeActive, getUnitCatalogEntry } from './data/unit_resources_catalog.js';
 import { hasVerifiedStaffSession } from './engine/staff_auth.js';
-import { getUnitRelicCollection, isMuseumExcludedUnit } from './data/unit_relics.js';
+import { MUSEUM_UNIT_EXHIBIT_IDS } from './data/museum_v2/spotlight_meta.js';
 import { getStepIntoForUnit } from './data/step_into_catalog.js';
-import { getUnitCabinetProgress } from './engine/museum_archive.js';
 import { isPeopleStudioV2Unit, isSolemnPeopleUnit } from './people_v2_data.js';
 import { isKs2PortalSession, hasOnlyKs2PinnedUnits } from './utils/ks2_mode.js';
 import { isKs1UnitId, isKs1PortalSession, hasOnlyKs1PinnedUnits } from './utils/ks1_mode.js';
@@ -34,6 +33,7 @@ import {
   applySchoolBrandingAndNavGuards,
 } from './engine/school_config.js';
 import { getCanonicalUnitTitle, getSidebarUnitTitle, UNIT_TITLE_REGISTRY } from './data/unit_titles.js';
+import { syncContextualPostcardsLinks } from './data/postcards_helper.js';
 import {
   getCleanPathForUnit,
   getCleanPathForLesson,
@@ -46,11 +46,13 @@ import {
   resolveUnlistedPathname,
   isSchoolsPathname,
   isPlannerPathname,
+  isRecapsPathname,
   isInternationalPathname,
   isLibraryPathname,
   LIBRARY_HUB_SEO,
   SCHOOLS_SEO_PAGE,
   PLANNER_SEO_PAGE,
+  RECAPS_SEO_PAGE,
   INTERNATIONAL_SEO_PAGE,
   ESCAPE_ROOMS_GALLERY_SEO,
   resolveEscapeRoomPathname,
@@ -126,6 +128,7 @@ function syncDynamicSeoMetadata(viewName, unitId, options = {}) {
   if (typeof document === 'undefined') return;
   const isSchools = viewName === 'schools';
   const isPlanner = viewName === 'planner';
+  const isRecaps = viewName === 'recaps';
   const isInternational =
     isSchools &&
     Boolean(
@@ -146,6 +149,7 @@ function syncDynamicSeoMetadata(viewName, unitId, options = {}) {
   const route =
     !isSchools &&
     !isPlanner &&
+    !isRecaps &&
     !isEscapeGallery &&
     !isResearchLabs &&
     !activeEscape &&
@@ -155,7 +159,9 @@ function syncDynamicSeoMetadata(viewName, unitId, options = {}) {
       : null;
   const nextTitle = isPlanner
     ? PLANNER_SEO_PAGE.seoTitle
-    : isInternational
+    : isRecaps
+      ? RECAPS_SEO_PAGE.seoTitle
+      : isInternational
     ? INTERNATIONAL_SEO_PAGE.seoTitle
     : isSchools
       ? SCHOOLS_SEO_PAGE.seoTitle
@@ -172,7 +178,9 @@ function syncDynamicSeoMetadata(viewName, unitId, options = {}) {
             : DEFAULT_DOCUMENT_TITLE;
   const nextDesc = isPlanner
     ? PLANNER_SEO_PAGE.metaDescription
-    : isInternational
+    : isRecaps
+      ? RECAPS_SEO_PAGE.metaDescription
+      : isInternational
     ? INTERNATIONAL_SEO_PAGE.metaDescription
     : isSchools
       ? SCHOOLS_SEO_PAGE.metaDescription
@@ -189,7 +197,9 @@ function syncDynamicSeoMetadata(viewName, unitId, options = {}) {
             : DEFAULT_META_DESCRIPTION;
   const nextCanonical = isPlanner
     ? `${SITE_ORIGIN}/${PLANNER_SEO_PAGE.slug}/`
-    : isInternational
+    : isRecaps
+      ? `${SITE_ORIGIN}/${RECAPS_SEO_PAGE.slug}/`
+      : isInternational
     ? `${SITE_ORIGIN}/${INTERNATIONAL_SEO_PAGE.slug}/`
     : isSchools
       ? `${SITE_ORIGIN}/schools/`
@@ -248,6 +258,7 @@ export function syncKs2PortalState(unitId = null, unitData = null, viewName = nu
     activeView === 'dashboard' ||
     activeView === 'schools' ||
     activeView === 'planner' ||
+    activeView === 'recaps' ||
     activeView === 'curriculum' ||
     activeView === 'department-portal' ||
     activeView === 'competitions' ||
@@ -944,6 +955,7 @@ export function initNavigationUI() {
             : resolveUnitIdFromPathname(window.location.pathname);
       const pathIsSchools = isSchoolsPathname(window.location.pathname);
       const pathIsPlanner = isPlannerPathname(window.location.pathname);
+      const pathIsRecaps = isRecapsPathname(window.location.pathname);
       const pathIsLibrary = !popReading && isLibraryPathname(window.location.pathname);
       const pathUnlisted = resolveUnlistedPathname(window.location.pathname);
       const urlView =
@@ -960,9 +972,11 @@ export function initNavigationUI() {
                 ? 'library'
                 : pathIsPlanner
                   ? 'planner'
-                  : pathIsSchools
-                    ? 'schools'
-                    : pathUnlisted || null);
+                  : pathIsRecaps
+                    ? 'recaps'
+                    : pathIsSchools
+                      ? 'schools'
+                      : pathUnlisted || null);
       const urlUnit = currentUrlParams.get('unit') || pathUnit;
       const urlLesson = currentUrlParams.get('lesson') ?? (popRoute ? popRoute.lessonSlug : null);
       const targetScrollY = typeof poppedState.scrollY === 'number' ? poppedState.scrollY : 0;
@@ -1290,6 +1304,7 @@ export function updateBreadcrumbs(customTrail = null) {
     else if (viewName === 'curriculum') currentSectionLabel = 'Curriculum Map';
     else if (viewName === 'schools') currentSectionLabel = 'For Teachers & Schools';
     else if (viewName === 'planner') currentSectionLabel = 'KS3–GCSE Planner';
+    else if (viewName === 'recaps') currentSectionLabel = '1-Min Recaps';
     else if (viewName === 'escape-rooms')
       currentSectionLabel = 'Escape Rooms';
     else if (viewName === 'research-labs')
@@ -1505,6 +1520,86 @@ function routeFocusToMainContent() {
   }
 }
 
+function getLightweightUnitMuseumProgress(unitId) {
+  const exhibitIds = unitId && unitId !== 'the_shoah' ? MUSEUM_UNIT_EXHIBIT_IDS[unitId] : null;
+  if (!Array.isArray(exhibitIds) || exhibitIds.length === 0) {
+    return { hasCollection: false, unlockedCount: 0, total: 0 };
+  }
+  let unlockedCount = 0;
+  try {
+    const raw = JSON.parse(localStorage.getItem('hh_unit_museum_v1') || 'null');
+    if (raw && typeof raw === 'object') {
+      const unlockedSet = new Set([
+        ...(Array.isArray(raw.cloudIds) ? raw.cloudIds : []),
+        ...(Array.isArray(raw.byUnit?.[unitId]?.unlockedIds) ? raw.byUnit[unitId].unlockedIds : []),
+      ]);
+      for (const id of exhibitIds) {
+        if (unlockedSet.has(id)) unlockedCount++;
+      }
+    }
+  } catch (_) {}
+  return { hasCollection: true, unlockedCount, total: exhibitIds.length };
+}
+
+async function prewarmSwitchViewDependencies(viewName, param = null, options = {}) {
+  const rawView = (viewName || '').toLowerCase().trim();
+  const baseUnit =
+    typeof param === 'string' && param.includes(':') ? param.split(':')[0] : param;
+  const targetUnit =
+    (baseUnit && baseUnit !== 'all' && baseUnit !== 'ALL' ? baseUnit : null) ||
+    state.selectedUnitId ||
+    (typeof window !== 'undefined' ? window.currentUnitId : null) ||
+    null;
+
+  const tasks = [];
+  if (rawView === 'schools' || rawView === 'for-schools' || rawView === 'departments') {
+    tasks.push(import('./schools_showcase.js'));
+  } else if (rawView === 'planner' || rawView === 'ks3-planner' || rawView === 'ks3-gcse-planner') {
+    tasks.push(import('./ks3_pathway_planner.js'));
+  } else if (rawView === 'recaps' || rawView === '1-min-recaps' || rawView === 'rapid-recaps') {
+    tasks.push(import('./rapid_recaps_hub.js'));
+  } else if (rawView === 'escape-rooms' || rawView === 'escape-room') {
+    tasks.push(import('./escape_rooms_gallery.js'));
+  } else if (
+    rawView === 'research-labs' ||
+    rawView === 'evidence-audit' ||
+    rawView === 'historians-cut' ||
+    rawView === 'cross-archive'
+  ) {
+    tasks.push(import('./research_labs_gallery.js'));
+  } else if (rawView === 'library' || rawView === 'reading-room') {
+    tasks.push(import('./library_hub.js'));
+  } else if (rawView === 'step-into' || rawView === 'stepinto') {
+    tasks.push(import('./step_into_gallery.js'));
+  } else if (rawView === 'museum' || rawView === 'artifacts' || rawView === 'artefacts') {
+    tasks.push(import('./engine/museum_v2.js'));
+    if (baseUnit && baseUnit !== 'ALL' && baseUnit !== 'all') {
+      tasks.push(ensureUnitLoaded(baseUnit));
+    }
+  } else if (rawView === 'arcade') {
+    tasks.push(import('./arcade_zone.js'));
+    tasks.push(ensureUnitLoaded(targetUnit || 'edexcel_medicine'));
+  } else if (rawView === 'exam-trainer' || rawView === 'exam' || rawView === 'gcse-tracker' || rawView === 'spec-tracker') {
+    tasks.push(import('./gcse_exam_spec_hub.js'));
+    tasks.push(ensureUnitLoaded(targetUnit || 'cme_new'));
+  } else if (rawView === 'lessons' || rawView === 'lesson' || rawView === 'unit') {
+    const u = targetUnit || 'edexcel_medicine';
+    tasks.push(ensureUnitLoaded(u));
+    if (options && (typeof options.lessonIndex === 'number' || options.lessonId)) {
+      tasks.push(import('./engine/lesson_renderer.js'));
+    }
+  } else if (
+    targetUnit &&
+    ['interactive', 'quiz', 'timeline', 'mindmap', 'individuals', 'mock-exams', 'exam-practice', 'reading', 'guided-reading', 'marking', 'answers', 'reader', 'textbook-reader'].includes(rawView)
+  ) {
+    tasks.push(ensureUnitLoaded(targetUnit));
+  }
+
+  if (tasks.length > 0) {
+    await Promise.allSettled(tasks);
+  }
+}
+
 export async function switchView(viewName, param = null, skipHistory = false, options = {}) {
   // Gracefully handle calls passing options object as 3rd parameter
   if (typeof skipHistory === 'object' && skipHistory !== null) {
@@ -1513,7 +1608,10 @@ export async function switchView(viewName, param = null, skipHistory = false, op
   }
 
   const curtain = typeof document !== 'undefined' ? document.getElementById('page-curtain') : null;
-  const isInitialCurtainUp = Boolean(curtain && !curtain.classList.contains('hidden'));
+  const isInitialCurtainUp = Boolean(
+    (curtain && !curtain.classList.contains('hidden')) ||
+      (typeof window !== 'undefined' && !window.__hhInitialRenderComplete),
+  );
   const prefersReducedMotion =
     typeof window !== 'undefined' &&
     typeof window.matchMedia === 'function' &&
@@ -1532,6 +1630,10 @@ export async function switchView(viewName, param = null, skipHistory = false, op
     }
     return;
   }
+
+  // Pre-warm lazy route chunks and unit JSON before snapshotting so View Transitions
+  // never freeze the old view on screen across network I/O.
+  await prewarmSwitchViewDependencies(viewName, param, options);
 
   if (document.activeViewTransition && typeof document.activeViewTransition.skipTransition === 'function') {
     try {
@@ -1578,6 +1680,14 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
     rawView === 'ks3-gcse-planner'
   ) {
     viewName = 'planner';
+    param = null;
+  } else if (
+    rawView === 'recaps' ||
+    rawView === '1-min-recaps' ||
+    rawView === 'hide-and-blurt' ||
+    rawView === 'rapid-recaps'
+  ) {
+    viewName = 'recaps';
     param = null;
   } else if (
     rawView === 'escape-rooms' ||
@@ -1778,6 +1888,7 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
       'dashboard',
       'schools',
       'planner',
+      'recaps',
       'profile',
       'curriculum',
       'department-portal',
@@ -1947,9 +2058,9 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
         m.style.display = 'none';
       }
     });
-    // Keep the initial loading curtain up while an async view (e.g. Department Portal) replaces the SEO shell;
-    // main.js lifts #page-curtain on the next paint frame right after await switchView() finishes.
-    if (!document.querySelector('#main-content .seo-prerender-directory')) {
+    // Keep the initial loading curtain up across all routes until main.js finishes the initial view render;
+    // on subsequent post-boot navigations (__hhInitialRenderComplete === true), ensure it stays hidden.
+    if (typeof window !== 'undefined' && window.__hhInitialRenderComplete) {
       document.getElementById('page-curtain')?.classList.add('hidden');
     }
     document.querySelector('.sidebar-overlay')?.classList.remove('active');
@@ -1968,7 +2079,7 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
       if (viewName !== 'arcade') {
         document.body.classList.remove('hh-arcade-playing', 'cc-fullscreen-body-lock');
       }
-      document.body.classList.toggle('hh-schools-view', viewName === 'schools' || viewName === 'planner');
+      document.body.classList.toggle('hh-schools-view', viewName === 'schools' || viewName === 'planner' || viewName === 'recaps');
       document.body.classList.toggle('hh-planner-view', viewName === 'planner');
     }
   }
@@ -2114,6 +2225,7 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
     const isPureDashboard = viewName === 'dashboard' && !effectiveTargetUnit && !isLockedSession;
     const isPureSchools = viewName === 'schools' && !isLockedSession;
     const isPurePlanner = viewName === 'planner' && !isLockedSession;
+    const isPureRecaps = viewName === 'recaps' && !isLockedSession;
     const isPureLibrary = viewName === 'library' && !isLockedSession;
     const isPureEscapeRooms = viewName === 'escape-rooms' && !isLockedSession;
     const isPureResearchLabs = viewName === 'research-labs' && !isLockedSession;
@@ -2154,6 +2266,15 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
         if (v) kept.set(k, v);
       });
       url.pathname = '/planner/';
+      url.search = kept.toString() ? `?${kept.toString()}` : '';
+    } else if (isPureRecaps) {
+      const keepKeys = ['board', 'unit', 'play'];
+      const kept = new URLSearchParams();
+      keepKeys.forEach((k) => {
+        const v = url.searchParams.get(k);
+        if (v) kept.set(k, v);
+      });
+      url.pathname = '/recaps/';
       url.search = kept.toString() ? `?${kept.toString()}` : '';
     } else if (isPureLibrary) {
       const keepPortal = url.searchParams.get('portal') || url.searchParams.get('stage') || '';
@@ -2362,6 +2483,7 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
     viewName === 'dashboard' ||
     viewName === 'schools' ||
     viewName === 'planner' ||
+    viewName === 'recaps' ||
     viewName === 'escape-rooms' ||
     viewName === 'research-labs' ||
     viewName === 'profile' ||
@@ -2526,6 +2648,7 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
     if (typeof window.highlightActiveSidebarUnit === 'function') {
       window.highlightActiveSidebarUnit(null);
     }
+    syncContextualPostcardsLinks(null);
   }
 
   // Handle view rendering
@@ -2546,6 +2669,9 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
   } else if (viewName === 'planner') {
     const { renderKs3PathwayPlanner } = await import('./ks3_pathway_planner.js');
     renderKs3PathwayPlanner(options || {});
+  } else if (viewName === 'recaps') {
+    const { renderRapidRecapsHub } = await import('./rapid_recaps_hub.js');
+    renderRapidRecapsHub(options || {});
   } else if (viewName === 'escape-rooms') {
     const { renderEscapeRoomsGallery } = await import('./escape_rooms_gallery.js');
     renderEscapeRoomsGallery(options || {});
@@ -2663,7 +2789,6 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
     if (options?.openCinemaDrawer && typeof window.getInfographicsManifest === 'function') {
       await window.getInfographicsManifest();
     }
-    await renderLessonsView();
     let targetLessonIdx =
       options && typeof options.lessonIndex === 'number' ? options.lessonIndex : null;
     if (targetLessonIdx === null && options?.lessonId) {
@@ -2673,11 +2798,18 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
       const foundIdx = uLessons.findIndex((l) => l && l.id === options.lessonId);
       if (foundIdx >= 0) targetLessonIdx = foundIdx;
     }
+    await renderLessonsView(
+      targetLessonIdx !== null && targetLessonIdx >= 0
+        ? { initialLessonIndex: targetLessonIdx }
+        : {},
+    );
     if (targetLessonIdx !== null && targetLessonIdx >= 0) {
-      if (typeof window.viewLessonDetail === 'function') {
-        await window.viewLessonDetail(targetLessonIdx, null, true);
-      } else if (typeof window.renderLessonByIndex === 'function') {
-        await window.renderLessonByIndex(targetLessonIdx, true);
+      if (window.currentLessonIndex !== targetLessonIdx) {
+        if (typeof window.viewLessonDetail === 'function') {
+          await window.viewLessonDetail(targetLessonIdx, null, true);
+        } else if (typeof window.renderLessonByIndex === 'function') {
+          await window.renderLessonByIndex(targetLessonIdx, true);
+        }
       }
       window.hhRecordLastLesson?.({
         unitId: targetUnit,
@@ -2873,6 +3005,8 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
         document.title = isIntlRoute ? INTERNATIONAL_SEO_PAGE.seoTitle : SCHOOLS_SEO_PAGE.seoTitle;
       } else if (viewName === 'planner') {
         document.title = PLANNER_SEO_PAGE.seoTitle;
+      } else if (viewName === 'recaps') {
+        document.title = RECAPS_SEO_PAGE.seoTitle;
       } else if (viewName === 'library') {
         document.title =
           isKs2PortalSession() || hasOnlyKs2PinnedUnits()
@@ -3304,6 +3438,7 @@ function updateSidebarForUnit(unitId, unitData = {}) {
     const rawTitle = unitData.title || (unitData.meta && unitData.meta.title) || 'Unit Scheme of Work';
     unitTitleEl.textContent = getSidebarUnitTitle(unitId, rawTitle);
   }
+  syncContextualPostcardsLinks(unitId);
 
   // Wire Unit Card click handler (Always returns to Unit Overview)
   // Keep role="button"/tabindex on #sidebar-unit-title so #sidebar-unit-save-btn is never nested inside a button
@@ -3567,12 +3702,12 @@ function updateSidebarForUnit(unitId, unitData = {}) {
   const urlParamsMuseum =
     typeof window !== 'undefined' ? new URLSearchParams(window.location.search) : null;
   const isClassicMuseumV1 = urlParamsMuseum?.get('museum') === 'v1';
+  const mProg = unitId ? getLightweightUnitMuseumProgress(unitId) : { hasCollection: false, unlockedCount: 0, total: 0 };
   const showUnitMuseum = Boolean(
     !isLocked &&
       !isKs1UnitNav &&
       unitId &&
-      ((!isClassicMuseumV1 && unitId === 'the_shoah') ||
-        (!isMuseumExcludedUnit(unitId) && getUnitRelicCollection(unitId))),
+      ((!isClassicMuseumV1 && unitId === 'the_shoah') || mProg.hasCollection),
   );
   if (navUnitMuseum) {
     if (showUnitMuseum) {
@@ -3582,14 +3717,11 @@ function updateSidebarForUnit(unitId, unitData = {}) {
           countEl.setAttribute('data-museum-unit', 'the_shoah');
           countEl.textContent = '';
         }
-      } else {
-        const mProg = getUnitCabinetProgress(unitId);
-        if (countEl && mProg.collection) {
-          countEl.setAttribute('data-museum-unit', unitId);
-          countEl.textContent = isClassicMuseumV1
-            ? `(${mProg.unlockedCount}/${mProg.total})`
-            : `(${mProg.total})`;
-        }
+      } else if (countEl && mProg.hasCollection) {
+        countEl.setAttribute('data-museum-unit', unitId);
+        countEl.textContent = isClassicMuseumV1
+          ? `(${mProg.unlockedCount}/${mProg.total})`
+          : `(${mProg.total})`;
       }
       navUnitMuseum.style.display = 'flex';
       navUnitMuseum.onclick = (e) => {

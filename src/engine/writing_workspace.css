@@ -890,6 +890,23 @@ body.hh-writing-dock-open details.wb-thin-strip > summary .wb-strip-stem {
   color: #065f46;
 }
 
+.hh-ocr-trap-alert {
+  border-radius: 8px;
+  padding: 8px 11px;
+  font-size: 0.8rem;
+  line-height: 1.46;
+  background: #fef2f2;
+  border: 1.5px solid #f87171;
+  color: #991b1b;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.hh-ocr-trap-alert[hidden] {
+  display: none !important;
+}
+
 .hh-dock-action-row {
   display: flex;
   align-items: center;

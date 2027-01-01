@@ -324,7 +324,7 @@ export async function loadDatabaseIndex() {
 }
 
 export async function ensureUnitLoaded(unitId, options = {}) {
-  if (!unitId || unitId === 'all') return null;
+  if (!unitId || String(unitId).toLowerCase() === 'all') return null;
 
   const existing = state.db && state.db[unitId];
   if (existing && !existing._isIndexStub) {

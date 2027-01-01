@@ -14,6 +14,7 @@
 
 import { getCanonicalUnitTitle } from '../data/unit_titles.js';
 import { isUnitAllowedForSchool } from './school_config.js';
+import { syncBookmarkIntoHwRoster } from './teacher_roster_sync.js';
 
 export const TEACHER_CLASSES_STORAGE_KEY = 'hh_teacher_class_bookmarks_v1';
 export const TEACHER_TIMETABLE_STORAGE_KEY = 'hh_teacher_timetable_v1';
@@ -224,6 +225,12 @@ export function upsertTeacherClassBookmark({ classCode, unitId, unitTitle = '', 
   }
 
   saveTeacherClassBookmarks(list);
+  syncBookmarkIntoHwRoster({ classCode: code, unitId: uid });
+  if (typeof window !== 'undefined' && typeof window.__hhPushHomeworkRosterToCloud === 'function') {
+    try {
+      window.__hhPushHomeworkRosterToCloud();
+    } catch (_) {}
+  }
   refreshTeacherClassesStrip();
   return entry;
 }
@@ -459,6 +466,35 @@ export function ensureTeacherClassesStyles() {
     .hh-tc-tt-btn:hover {
       background: #eff6ff;
       border-color: #2563eb;
+    }
+    .hh-tc-pc-btn {
+      background: #fffbeb;
+      color: #92400e;
+      border: 1.2px solid #f59e0b;
+      border-radius: 7px;
+      padding: 5px 10px;
+      font-size: 0.76rem;
+      font-weight: 800;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      white-space: nowrap;
+      font-family: inherit;
+    }
+    .hh-tc-pc-btn:hover {
+      background: #fef3c7;
+      border-color: #d97706;
+      color: #78350f;
+    }
+    [data-theme='space'] .hh-tc-pc-btn {
+      background: rgba(180, 83, 9, 0.25);
+      color: #fde68a;
+      border-color: rgba(251, 191, 36, 0.55);
+    }
+    [data-theme='space'] .hh-tc-pc-btn:hover {
+      background: rgba(180, 83, 9, 0.4);
+      color: #fef3c7;
     }
     .hh-tc-add-btn {
       background: #1e40af;
@@ -891,6 +927,14 @@ function buildStripInnerHTML() {
       </div>
       <div class="hh-tc-right">
         ${modeSegHtml}
+        ${
+          bookmarks.length > 0
+            ? `<a href="/praise-postcards/#my-units" target="_blank" rel="noopener" class="hh-tc-pc-btn" title="Open Praise Postcards pre-filtered to your pinned classes">
+                 <i class="fa-solid fa-award" aria-hidden="true"></i>
+                 <span>Postcards</span>
+               </a>`
+            : ''
+        }
         <button type="button" class="hh-tc-tt-btn" data-tc-timetable="1" title="Set up optional 1-week or 2-week (Week A / B) timetable with custom daily periods">
           <i class="fa-regular fa-calendar" aria-hidden="true"></i>
           <span>My Timetable</span>

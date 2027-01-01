@@ -39,6 +39,7 @@ import {
   renderBlockVideoMicroPillHTML,
 } from './video_utils.js';
 import { isStaffModeActive, canAccessUnitPdfs, UNIT_RESOURCES_CATALOG } from '../data/unit_resources_catalog.js';
+import { resolvePostcardsForUnit } from '../data/postcards_helper.js';
 import { renderConsolidateStationHTML, initConsolidateStation } from './lesson_consolidate_station.js';
 import { getLessonCompletionInfo, toggleLessonManualDone } from './lesson_progress.js';
 import {
@@ -1122,6 +1123,12 @@ export function renderLesson(lesson) {
         <button type="button" class="hh-menu-item btn-teacher-guidance-launcher" style="display: ${staffNow ? 'inline-flex' : 'none'};" onclick="window.openUnifiedTeacherGuidance && window.openUnifiedTeacherGuidance('${lesson.id}', ${currentIndex}, '${unitId}')">
           <i class="fa-solid fa-chalkboard-user" style="color: #be185d;"></i> <span>Teacher Guidance</span>
         </button>
+        ${(() => {
+          const pc = resolvePostcardsForUnit(unitId);
+          return `<a href="${pc.studioUrl}" target="_blank" rel="noopener" class="hh-menu-item" title="${pc.label}">
+            <i class="fa-solid fa-award" style="color: #d97706;"></i> <span>${pc.isDirectUnitPack || pc.isSisterMatch ? 'Unit Praise Postcards (8)' : 'Praise Postcards (Series I)'}</span>
+          </a>`;
+        })()}
         <button type="button" class="hh-menu-item teacher-only-plenary-btn" style="display: ${staffNow ? 'inline-flex' : 'none'};" onclick="window.openTeacherPlenaryProjector && window.openTeacherPlenaryProjector('${lesson.id}')">
           <i class="fa-solid fa-tv" style="color: #ea580c;"></i> <span>Plenary Projector</span>
         </button>
@@ -5595,9 +5602,9 @@ export function renderLesson(lesson) {
           const sharedMediaHtml = hasDistinctSharedImg
             ? `
               <div class="perspective-shared-media">
-                <div class="perspective-shared-img-wrap" style="position: relative; text-align: center;">
+                <div class="perspective-shared-img-wrap">
                   <img src="${rawSourceImgUrl}" alt="${escAttrSafe(rawSource.image_alt || sourceTitle || 'Historical Source')}" loading="lazy" fetchpriority="low" decoding="async" class="archival-image perspective-shared-img" data-action="${sharedMediaTour ? 'open-source-tour' : 'open-modal'}" ${sharedMediaTour ? `data-tour-id="${sharedMediaTour.id}"` : ''} data-src="${rawSourceImgUrl}" />
-                  ${sharedMediaTour ? `<div style="margin-top: 8px;"><button type="button" data-action="open-source-tour" data-tour-id="${sharedMediaTour.id}" style="background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%); color: #fef3c7; border: 1px solid #f59e0b; border-radius: 999px; padding: 6px 14px; font-size: 0.8rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;"><i class="fas fa-headphones"></i> Watch Guided Source Tour</button></div>` : ''}
+                  ${sharedMediaTour ? `<button type="button" class="hh-source-tour-btn-v2 perspective-shared-tour-btn" data-action="open-source-tour" data-tour-id="${sharedMediaTour.id}"><i class="fas fa-headphones" aria-hidden="true"></i> <span>Watch Guided Source Tour</span></button>` : ''}
                 </div>
               </div>
             `
@@ -5963,20 +5970,33 @@ export function renderLesson(lesson) {
         const safePairLessonId = String((lesson && lesson.id) || 'lesson').replace(/[^a-zA-Z0-9_-]/g, '-');
         const pairGroupId = `hh-paired-sources-${safePairLessonId}-${index}`;
         const pairBridgeText = String(block.pair_bridge || '').trim();
+        const hasWidePerspectiveSource = rawSourcesList.some(
+          (s) =>
+            s &&
+            s.perspective_pair &&
+            typeof s.perspective_pair === 'object' &&
+            s.perspective_pair.side_a &&
+            s.perspective_pair.side_b,
+        );
+        const widePerspectiveClass = hasWidePerspectiveSource ? ' has-wide-perspective-source' : '';
+        const pairBtnIcon = hasWidePerspectiveSource ? 'fa-layer-group' : 'fa-table-columns';
+        const pairBtnDesktopLabel = hasWidePerspectiveSource
+          ? 'Open Both Sources'
+          : 'Compare Side-by-Side';
         blockSourceHtml = `
-          <div class="hh-paired-sources-group" id="${pairGroupId}" data-source-count="2">
+          <div class="hh-paired-sources-group${widePerspectiveClass}" id="${pairGroupId}" data-source-count="2">
             <div class="hh-paired-sources-bar no-print">
               <div class="hh-paired-sources-bar-left">
                 <span class="hh-paired-kicker"><i class="fa-solid fa-columns" aria-hidden="true"></i> 2 Sources on Stage ${stageNum}</span>
                 ${pairBridgeText ? `<span class="hh-paired-bridge-text">${escHtmlSafe(pairBridgeText)}</span>` : ''}
               </div>
               <button type="button" class="hh-pair-compare-btn" aria-pressed="false">
-                <i class="fa-solid fa-table-columns" aria-hidden="true"></i>
-                <span class="hh-pair-btn-desktop">Compare Side-by-Side</span>
+                <i class="fa-solid ${pairBtnIcon}" aria-hidden="true"></i>
+                <span class="hh-pair-btn-desktop">${pairBtnDesktopLabel}</span>
                 <span class="hh-pair-btn-mobile">Open Both Sources</span>
               </button>
             </div>
-            <div class="hh-paired-sources-grid">
+            <div class="hh-paired-sources-grid${widePerspectiveClass}">
               ${rawSourcesList.map((s) => renderSingleArchivalSource(s)).join('')}
             </div>
           </div>
@@ -5998,7 +6018,13 @@ export function renderLesson(lesson) {
             btn.classList.toggle('is-active', active);
             btn.setAttribute('aria-pressed', active ? 'true' : 'false');
             if (btnDesktop) {
-              btnDesktop.textContent = active ? 'Close Comparison' : 'Compare Side-by-Side';
+              btnDesktop.textContent = hasWidePerspectiveSource
+                ? active
+                  ? 'Close Both'
+                  : 'Open Both Sources'
+                : active
+                  ? 'Close Comparison'
+                  : 'Compare Side-by-Side';
             }
             if (btnMobile) {
               btnMobile.textContent = active ? 'Close Both' : 'Open Both Sources';
@@ -9900,7 +9926,7 @@ function openArchivalSourceProjector(drawerEl) {
     alt: im.getAttribute('alt') || titleText,
   })).filter((im) => im.src);
 
-  const pairGrid = drawerEl.querySelector('.hh-perspective-pair-grid');
+  const pairGrid = drawerEl.querySelector('.perspective-pair-grid, .hh-perspective-pair-grid');
   const extractNode =
     drawerEl.querySelector('.archival-source-body') ||
     drawerEl.querySelector('.archival-verse-body') ||

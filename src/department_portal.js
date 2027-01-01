@@ -20,12 +20,16 @@ import { UNIT_RESOURCES_CATALOG, isStaffModeActive } from './data/unit_resources
 import { getCanonicalUnitTitle } from './data/unit_titles.js';
 import { SEO_UNIT_ROUTES } from './data/seo_routes.js';
 import { renderSequenceView } from './curriculum_map.js';
+import { getUnifiedTeacherClasses } from './engine/teacher_roster_sync.js';
+import { resolvePostcardsForUnit } from './data/postcards_helper.js';
 
 let activePortalTab = 'tracker';
 let selectedSowUnit = 'medieval_england';
 let guidanceSearchQuery = '';
 let pedagogyCategoryFilter = 'all';
 let pedagogySearchQuery = '';
+let trackerStageFilter = 'all';
+let trackerSearchQuery = '';
 
 const FIELD_MANUALS = [
   {
@@ -1206,6 +1210,83 @@ const UNIT_HEALTH_DATA = [
     workbookPdf: '/pdfs/ocr_cleopatra_pupil_workbook_KT1.pdf',
     textbookPdf: '/pdfs/ocr_cleopatra_textbook.pdf',
   },
+  {
+    year: 'Year 7',
+    ks: 'Key Stage 3',
+    uid: 'pre_1066_britain',
+    name: 'Before 1066: Thinking Like a Historian & Early Britain',
+    enquiries: '5 Enquiries',
+    hours: '8 Hours',
+    workbookText: 'Consumable Pupil Workbook',
+    textbookText: 'Classroom Textbook',
+    mapText: 'Pre-1066 Britain Atlas',
+  },
+  {
+    year: 'Year 7',
+    ks: 'Key Stage 3',
+    uid: 'medieval_lives_and_wars',
+    name: 'Medieval Lives, Faith, Women & Divided Kingdoms (1100–1485)',
+    enquiries: '5 Enquiries',
+    hours: '8 Hours',
+    workbookText: 'Consumable Pupil Workbook',
+    textbookText: 'Classroom Textbook',
+    mapText: 'Medieval Kingdoms Atlas',
+  },
+  {
+    year: 'Year 7',
+    ks: 'Key Stage 3',
+    uid: 'ks3_migration_britain',
+    name: 'Migration to Britain Through Time (c. AD 43–1905)',
+    enquiries: '6 Enquiries',
+    hours: '9 Hours',
+    workbookText: 'Consumable Pupil Workbook',
+    textbookText: 'Classroom Textbook',
+    mapText: 'Migration Routes Atlas',
+  },
+  {
+    year: 'Year 8',
+    ks: 'Key Stage 3',
+    uid: 'stuarts_civil_war',
+    name: 'A World Turned Upside Down: Stuarts, Civil War, Witchcraft & 1689 (1603–1689)',
+    enquiries: '6 Enquiries',
+    hours: '9 Hours',
+    workbookText: 'Consumable Pupil Workbook',
+    textbookText: 'Classroom Textbook',
+    mapText: 'Civil War Britain Atlas',
+  },
+  {
+    year: 'Year 8',
+    ks: 'Key Stage 3',
+    uid: 'early_modern_empires',
+    name: 'Gunpowder & Oceanic Empires (c. 1450–1750)',
+    enquiries: '6 Enquiries',
+    hours: '9 Hours',
+    workbookText: 'Consumable Pupil Workbook',
+    textbookText: 'Classroom Textbook',
+    mapText: 'Global Empires Atlas',
+  },
+  {
+    year: 'Years 7–9',
+    ks: 'Key Stage 3',
+    uid: 'ks3_local_history_detective',
+    name: 'Local History Detective Toolkit: Landscapes, Archives & Public Memory',
+    enquiries: '5 Enquiries',
+    hours: '8 Hours',
+    workbookText: 'Consumable Pupil Workbook',
+    textbookText: 'Classroom Textbook',
+    mapText: 'Local Archive Fieldwork Atlas',
+  },
+  {
+    year: 'Year 9',
+    ks: 'Key Stage 3',
+    uid: 'russia_china_revolutions',
+    name: 'Revolutions of the East: Russia & China (1900–1976)',
+    enquiries: '6 Enquiries',
+    hours: '9 Hours',
+    workbookText: 'Consumable Pupil Workbook',
+    textbookText: 'Classroom Textbook',
+    mapText: 'Russia & China Atlas',
+  },
 ].map((row) => ({ ...row, name: getCanonicalUnitTitle(row.uid, row.name) }));
 
 export async function renderDepartmentPortal(targetTab = 'tracker') {
@@ -1275,10 +1356,10 @@ export async function renderDepartmentPortal(targetTab = 'tracker') {
           <button type="button" onclick="window.switchPortalTab('sequence')" class="btn btn-outline-primary" style="display: inline-flex; align-items: center; gap: 6px; padding: 7px 14px; border-radius: 6px; font-size: 0.82rem; font-weight: 700; border: 1.5px solid #1e3a8a; color: #1e3a8a; background: #fff; cursor: pointer; transition: all 0.15s ease;" onmouseover="this.style.background='#eff6ff'" onmouseout="this.style.background='#fff'">
             <i class="fa-solid fa-table-columns"></i> All-Through Sequence (KS2–Y11)
           </button>
-          <a href="${resolvePdfUrl('/pdfs/history_marking_and_feedback_policy_v2.pdf')}" target="_blank" class="btn btn-outline-primary" style="display: inline-flex; align-items: center; gap: 6px; padding: 7px 14px; border-radius: 6px; font-size: 0.82rem; font-weight: 700; text-decoration: none; border: 1.5px solid #0284c7; color: #0284c7; background: #fff; transition: all 0.15s ease;" onmouseover="this.style.background='#f0f9ff'" onmouseout="this.style.background='#fff'">
+          <a href="${resolvePdfUrl('/pdfs/history_marking_and_feedback_policy_v2.pdf')}" target="_blank" class="btn btn-outline-primary" style="display: inline-flex; align-items: center; gap: 6px; padding: 7px 14px; border-radius: 6px; font-size: 0.82rem; font-weight: 700; text-decoration: none; border: 1.5px solid #0369a1; color: #0369a1; background: #fff; transition: all 0.15s ease;" onmouseover="this.style.background='#f0f9ff'" onmouseout="this.style.background='#fff'">
             <i class="fa-solid fa-file-signature"></i> Marking Policy (PDF)
           </a>
-          <a href="/history_revision_hub_guidance/Guide_03_Reprographics_and_Print_Handbook.pdf" target="_blank" class="btn btn-outline-primary" style="display: inline-flex; align-items: center; gap: 6px; padding: 7px 14px; border-radius: 6px; font-size: 0.82rem; font-weight: 700; text-decoration: none; border: 1.5px solid #059669; color: #059669; background: #fff; transition: all 0.15s ease;" onmouseover="this.style.background='#ecfdf5'" onmouseout="this.style.background='#fff'">
+          <a href="/history_revision_hub_guidance/Guide_03_Reprographics_and_Print_Handbook.pdf" target="_blank" class="btn btn-outline-primary" style="display: inline-flex; align-items: center; gap: 6px; padding: 7px 14px; border-radius: 6px; font-size: 0.82rem; font-weight: 700; text-decoration: none; border: 1.5px solid #047857; color: #047857; background: #fff; transition: all 0.15s ease;" onmouseover="this.style.background='#ecfdf5'" onmouseout="this.style.background='#fff'">
             <i class="fa-solid fa-print"></i> Reprographics Guide (PDF)
           </a>
           <button type="button" onclick="window.openCoverStudio && window.openCoverStudio()" class="btn btn-primary" style="display: inline-flex; align-items: center; gap: 6px; padding: 7px 14px; border-radius: 6px; font-size: 0.82rem; font-weight: 700; background: #b45309; color: #fff; border: 1.5px solid #b45309; cursor: pointer; box-shadow: 0 2px 5px rgba(180, 83, 9, 0.25);">
@@ -1296,7 +1377,7 @@ export async function renderDepartmentPortal(targetTab = 'tracker') {
           <div style="font-size: 1.85rem; font-weight: 900; color: #0f172a; font-family: 'Inter', sans-serif;">
             30 Units <span style="font-size: 0.88rem; font-weight: 600; color: #1e3a8a;">(KS2 &bull; KS3 &bull; GCSE)</span>
           </div>
-          <div style="font-size: 0.82rem; color: #10b981; margin-top: 4px; font-weight: 700;">
+          <div style="font-size: 0.82rem; color: #047857; margin-top: 4px; font-weight: 700;">
             <i class="fa-solid fa-check-circle"></i> Chronological Breadth Prehistory–Present
           </div>
         </div>
@@ -1308,7 +1389,7 @@ export async function renderDepartmentPortal(targetTab = 'tracker') {
           <div style="font-size: 1.85rem; font-weight: 900; color: #0f172a; font-family: 'Inter', sans-serif;">
             237 Enquiries
           </div>
-          <div style="font-size: 0.82rem; color: #10b981; margin-top: 4px; font-weight: 700;">
+          <div style="font-size: 0.82rem; color: #047857; margin-top: 4px; font-weight: 700;">
             <i class="fa-solid fa-check-circle"></i> Story-First Disciplinary Model
           </div>
         </div>
@@ -1320,7 +1401,7 @@ export async function renderDepartmentPortal(targetTab = 'tracker') {
           <div style="font-size: 1.85rem; font-weight: 900; color: #0f172a; font-family: 'Inter', sans-serif;">
             1,380+ Terms
           </div>
-          <div style="font-size: 0.82rem; color: #10b981; margin-top: 4px; font-weight: 700;">
+          <div style="font-size: 0.82rem; color: #047857; margin-top: 4px; font-weight: 700;">
             <i class="fa-solid fa-spell-check"></i> Tier 2 &amp; Tier 3 Historical Lexicon
           </div>
         </div>
@@ -1329,10 +1410,10 @@ export async function renderDepartmentPortal(targetTab = 'tracker') {
           <div style="font-size: 0.75rem; font-weight: 800; color: #64748b; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 6px;">
             Learning Publications
           </div>
-          <div style="font-size: 1.45rem; font-weight: 900; color: #059669; font-family: 'Inter', sans-serif; line-height: 1.25; margin-top: 4px;">
+          <div style="font-size: 1.45rem; font-weight: 900; color: #047857; font-family: 'Inter', sans-serif; line-height: 1.25; margin-top: 4px;">
             Dual Anthologies
           </div>
-          <div style="font-size: 0.82rem; color: #059669; margin-top: 4px; font-weight: 700;">
+          <div style="font-size: 0.82rem; color: #047857; margin-top: 4px; font-weight: 700;">
             <i class="fa-solid fa-book-bookmark"></i> Saddle-Stitch Workbooks &amp; Textbooks
           </div>
         </div>
@@ -1401,12 +1482,165 @@ function renderTrackerTab(container) {
     return `<a href="${resolvedHref}" target="_blank" title="${cleanTitle}" style="display:inline-flex;align-items:center;gap:4px;font-size:0.74rem;font-weight:700;padding:3px 8px;border-radius:5px;text-decoration:none;background:${bg};color:${color};border:1px solid ${border};white-space:nowrap;">${label}</a>`;
   };
 
+  const classifyTrackerStage = (u) => {
+    const uid = String(u.uid || '');
+    const ks = String(u.ks || '');
+    const yr = String(u.year || '');
+    if (uid.startsWith('ks1_') || yr.includes('Key Stage 1') || ks.includes('KS1')) return 'ks1';
+    if (uid.startsWith('ks2_') || yr.includes('Key Stage 2') || ks.includes('KS2')) return 'ks2';
+    if (uid.startsWith('cie_') || uid.startsWith('igcse_')) return 'igcse';
+    if (uid.startsWith('aqa_') || ks.includes('AQA')) return 'aqa';
+    if (uid.startsWith('ocr_') || ks.includes('OCR')) return 'ocr';
+    if (yr.includes('GCSE') || ks.includes('Edexcel')) return 'edexcel';
+    return 'ks3';
+  };
+
+  const pinnedBookmarks = getUnifiedTeacherClasses();
+  const pinnedUnitIds = new Set(pinnedBookmarks.map((b) => String(b.unitId || '').trim()).filter(Boolean));
+  const myCount = UNIT_HEALTH_DATA.filter((u) => pinnedUnitIds.has(u.uid)).length;
+  if (trackerStageFilter === 'my' && myCount === 0) trackerStageFilter = 'all';
+
+  const getFilteredTrackerUnits = () => {
+    const q = trackerSearchQuery.trim().toLowerCase();
+    return UNIT_HEALTH_DATA.filter((u) => {
+      if (trackerStageFilter === 'my' && !pinnedUnitIds.has(u.uid)) return false;
+      if (trackerStageFilter !== 'all' && trackerStageFilter !== 'my' && classifyTrackerStage(u) !== trackerStageFilter) {
+        return false;
+      }
+      if (!q) return true;
+      const hay = `${u.name} ${u.uid} ${u.year} ${u.ks}`.toLowerCase();
+      return q.split(/\s+/).filter(Boolean).every((tok) => hay.includes(tok));
+    });
+  };
+
+  const buildRowsHtml = (rows) => {
+    if (!rows.length) {
+      return `<tr><td colspan="6" style="padding: 24px; text-align: center; color: #64748b; font-weight: 600;">No curriculum units match your current filter or search.</td></tr>`;
+    }
+    return rows.map((u, idx) => {
+      const bg = idx % 2 === 0 ? '#ffffff' : '#f8fafc';
+      const cat = UNIT_RESOURCES_CATALOG[u.uid] || {};
+
+      const wbPills = [];
+      if (cat.workbook && Array.isArray(cat.workbook.editions) && cat.workbook.editions.length > 0) {
+        cat.workbook.editions.forEach((ed) => {
+          const shortCode = ed.id === 'western_front' ? 'WF' : ed.id === '18th_19th' ? 'Era 3' : ed.id === 'medieval' ? 'Era 1' : ed.id === 'renaissance' ? 'Era 2' : ed.id === 'modern' ? 'Era 4' : ed.id;
+          const href = ed.pdfUrl && isVerifiedPdf(ed.pdfUrl) ? ed.pdfUrl : ed.htmlUrl;
+          wbPills.push(pillLink(href, `<i class="fa-solid fa-file-pen"></i> ${shortCode} WB`, '#eff6ff', '#1e3a8a', '#bfdbfe', ed.label));
+          if (ed.msPdfUrl || ed.msHtmlUrl) {
+            const msHref = ed.msPdfUrl && isVerifiedPdf(ed.msPdfUrl) ? ed.msPdfUrl : ed.msHtmlUrl;
+            wbPills.push(pillLink(msHref, `<i class="fa-solid fa-key"></i> ${shortCode} MS`, '#ecfdf5', '#065f46', '#a7f3d0', `${ed.label} — Mark Scheme`));
+          }
+        });
+      } else if (cat.workbook) {
+        const href = cat.workbook.pdfUrl && isVerifiedPdf(cat.workbook.pdfUrl) ? cat.workbook.pdfUrl : cat.workbook.htmlUrl;
+        wbPills.push(pillLink(href, `<i class="fa-solid fa-file-pen"></i> Workbook (${cat.workbook.pages || 'PDF'})`, '#eff6ff', '#1e3a8a', '#bfdbfe'));
+        if (cat.workbook.markSchemePdfUrl || cat.workbook.markSchemeHtmlUrl) {
+          const msHref = cat.workbook.markSchemePdfUrl && isVerifiedPdf(cat.workbook.markSchemePdfUrl) ? cat.workbook.markSchemePdfUrl : cat.workbook.markSchemeHtmlUrl;
+          wbPills.push(pillLink(msHref, `<i class="fa-solid fa-key"></i> Mark Scheme`, '#ecfdf5', '#065f46', '#a7f3d0'));
+        }
+      }
+
+      const tbPills = [];
+      if (cat.textbook && Array.isArray(cat.textbook.editions) && cat.textbook.editions.length > 0) {
+        const firstKt = cat.textbook.editions[0].id || 'KT1';
+        tbPills.push(`<button type="button" onclick="if(window.openDigitalTextbookReader){window.openDigitalTextbookReader('${u.uid}', '${firstKt}', 0);}else if(window.switchView){window.switchView('reader', '${u.uid}:${firstKt}:0');}" title="Launch Interactive 2-Page Flipbook Reader" style="display: inline-flex; align-items: center; gap: 4px; padding: 4px 8px; border-radius: 5px; font-size: 0.72rem; font-weight: 800; background: #e0f2fe; color: #0369a1; border: 1px solid #7dd3fc; cursor: pointer; white-space: nowrap;"><i class="fa-solid fa-book-open-reader"></i> Flipbook</button>`);
+        cat.textbook.editions.forEach((ed) => {
+          const shortCode = ed.id === 'western_front' ? 'WF' : ed.id === '18th_19th' ? 'Era 3' : ed.id === 'medieval' ? 'Era 1' : ed.id === 'renaissance' ? 'Era 2' : ed.id === 'modern' ? 'Era 4' : ed.id;
+          const href = ed.pdfUrl && isVerifiedPdf(ed.pdfUrl) ? ed.pdfUrl : ed.htmlUrl;
+          tbPills.push(pillLink(href, `<i class="fa-solid fa-book-open"></i> ${shortCode}`, '#f8fafc', '#0f172a', '#cbd5e1', ed.label));
+        });
+      } else if (cat.textbook) {
+        tbPills.push(`<button type="button" onclick="if(window.openDigitalTextbookReader){window.openDigitalTextbookReader('${u.uid}', 'MAIN', 0);}else if(window.switchView){window.switchView('reader', '${u.uid}:MAIN:0');}" title="Launch Interactive 2-Page Flipbook Reader" style="display: inline-flex; align-items: center; gap: 4px; padding: 4px 8px; border-radius: 5px; font-size: 0.72rem; font-weight: 800; background: #e0f2fe; color: #0369a1; border: 1px solid #7dd3fc; cursor: pointer; white-space: nowrap;"><i class="fa-solid fa-book-open-reader"></i> Flipbook</button>`);
+        const href = cat.textbook.pdfUrl && isVerifiedPdf(cat.textbook.pdfUrl) ? cat.textbook.pdfUrl : cat.textbook.htmlUrl;
+        tbPills.push(pillLink(href, `<i class="fa-solid fa-book-open"></i> Textbook (${cat.textbook.pages || 'PDF'})`, '#f8fafc', '#0f172a', '#cbd5e1'));
+      }
+
+      const extraPills = [];
+      if (cat.retrieval && Array.isArray(cat.retrieval.editions) && cat.retrieval.editions.length > 0) {
+        cat.retrieval.editions.forEach((ed) => {
+          const rcHref = ed.pdfUrl && isVerifiedPdf(ed.pdfUrl) ? ed.pdfUrl : ed.htmlUrl;
+          extraPills.push(pillLink(rcHref, `<i class="fa-solid fa-list-check"></i> ${ed.id === 'western_front' ? 'WF' : 'Thematic'} RC`, '#f5f3ff', '#5b21b6', '#ddd6fe', ed.label));
+        });
+      } else if (cat.retrieval) {
+        const rcHref = cat.retrieval.pdfUrl && isVerifiedPdf(cat.retrieval.pdfUrl) ? cat.retrieval.pdfUrl : cat.retrieval.htmlUrl;
+        extraPills.push(pillLink(rcHref, `<i class="fa-solid fa-list-check"></i> Retrieval (${cat.retrieval.pages || ''})`, '#f5f3ff', '#5b21b6', '#ddd6fe', cat.retrieval.title));
+      }
+      if (cat.revisionGuide) {
+        const rgHref = cat.revisionGuide.pdfUrl && isVerifiedPdf(cat.revisionGuide.pdfUrl) ? cat.revisionGuide.pdfUrl : cat.revisionGuide.htmlUrl;
+        extraPills.push(pillLink(rgHref, `<i class="fa-solid fa-bolt"></i> Revision Guide`, '#fffbeb', '#92400e', '#fde68a', cat.revisionGuide.title));
+      }
+      if (cat.schemeOfWork) {
+        const sowHref = cat.schemeOfWork.pdfUrl && isVerifiedPdf(cat.schemeOfWork.pdfUrl) ? cat.schemeOfWork.pdfUrl : cat.schemeOfWork.htmlUrl;
+        extraPills.push(pillLink(sowHref, `<i class="fa-solid fa-clipboard-list"></i> SOW`, '#f0fdfa', '#0f766e', '#99f6e4', cat.schemeOfWork.title));
+      }
+      const postcardPdf = `/pdfs/postcards/${u.uid}_praise_postcards.pdf`;
+      if (isVerifiedPdf(postcardPdf)) {
+        const pc = resolvePostcardsForUnit(u.uid);
+        extraPills.push(
+          pillLink(
+            postcardPdf,
+            `<i class="fa-solid fa-award"></i> Postcards (8)`,
+            '#fffbeb',
+            '#92400e',
+            '#fcd34d',
+            `${u.name} — 8-Card Unit Praise Postcards (4p A4 Duplex PDF)`
+          )
+        );
+        extraPills.push(
+          `<a href="${pc.studioUrl}" target="_blank" rel="noopener" title="Open ${u.name} in Praise Postcards Studio (Hand-Delivery, Mono &amp; Custom Header)" style="display:inline-flex;align-items:center;gap:4px;font-size:0.74rem;font-weight:700;padding:3px 8px;border-radius:5px;text-decoration:none;background:#ffffff;color:#92400e;border:1px solid #fcd34d;white-space:nowrap;">Studio</a>`
+        );
+      }
+
+      return `
+        <tr style="background: ${bg}; border-bottom: 1px solid #e2e8f0;">
+          <td style="padding: 12px 14px; font-weight: 700; color: #1e3a8a; white-space: nowrap; vertical-align: top;">
+            ${u.year}
+            <span style="font-size: 0.72rem; font-weight: 600; color: #64748b; display: block;">${u.ks}</span>
+          </td>
+          <td style="padding: 12px 14px; vertical-align: top;">
+            <div style="font-weight: 800; color: #0f172a;">${u.name}</div>
+            <div style="font-size: 0.74rem; color: #64748b; margin-top: 2px;">${u.enquiries} &bull; ${u.hours}</div>
+          </td>
+          <td style="padding: 12px 14px; vertical-align: top;">
+            <div style="display: flex; flex-wrap: wrap; gap: 5px;">${wbPills.join('')}</div>
+          </td>
+          <td style="padding: 12px 14px; vertical-align: top;">
+            <div style="display: flex; flex-wrap: wrap; gap: 5px;">${tbPills.join('')}</div>
+          </td>
+          <td style="padding: 12px 14px; vertical-align: top;">
+            <div style="display: flex; flex-wrap: wrap; gap: 5px;">${extraPills.join('')}</div>
+          </td>
+          <td style="padding: 12px 14px; text-align: right; white-space: nowrap; vertical-align: top;">
+            <button type="button" onclick="window.switchView('lessons', '${u.uid}')" title="Open Unit Lessons" style="padding: 6px 10px; background: #047857; color: #fff; border: none; border-radius: 6px; cursor: pointer; font-size: 0.75rem; font-weight: 700;">
+              <i class="fa-solid fa-play"></i> Open
+            </button>
+          </td>
+        </tr>
+      `;
+    }).join('');
+  };
+
+  const stageFilterDefs = [
+    { id: 'all', label: 'All Units', count: UNIT_HEALTH_DATA.length },
+    ...(myCount > 0 ? [{ id: 'my', label: 'My Pinned Classes', count: myCount, isAmber: true }] : []),
+    { id: 'ks1', label: 'KS1', count: UNIT_HEALTH_DATA.filter((u) => classifyTrackerStage(u) === 'ks1').length },
+    { id: 'ks2', label: 'KS2', count: UNIT_HEALTH_DATA.filter((u) => classifyTrackerStage(u) === 'ks2').length },
+    { id: 'ks3', label: 'KS3', count: UNIT_HEALTH_DATA.filter((u) => classifyTrackerStage(u) === 'ks3').length },
+    { id: 'edexcel', label: 'Edexcel GCSE', count: UNIT_HEALTH_DATA.filter((u) => classifyTrackerStage(u) === 'edexcel').length },
+    { id: 'aqa', label: 'AQA GCSE', count: UNIT_HEALTH_DATA.filter((u) => classifyTrackerStage(u) === 'aqa').length },
+    { id: 'ocr', label: 'OCR Ancient', count: UNIT_HEALTH_DATA.filter((u) => classifyTrackerStage(u) === 'ocr').length },
+    { id: 'igcse', label: 'IGCSE', count: UNIT_HEALTH_DATA.filter((u) => classifyTrackerStage(u) === 'igcse').length },
+  ];
+
+  const initialRows = getFilteredTrackerUnits();
+
   container.innerHTML = `
     <div style="background: #ffffff; border: 1.5px solid #e2e8f0; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.04);">
       <div style="padding: 18px 24px; background: #f8fafc; border-bottom: 1.5px solid #e2e8f0; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;">
         <div>
           <h3 style="margin: 0; font-size: 1.25rem; font-weight: 800; color: #0f172a; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);">
-            Print-Room Directory: Every Booklet, Mark Scheme &amp; Copy Spec
+            Print-Room Directory: Every Booklet, Mark Scheme &amp; Copy Spec (${UNIT_HEALTH_DATA.length} Courses)
           </h3>
           <p style="margin: 4px 0 0 0; font-size: 0.86rem; color: #64748b;">
             Default Print-Room Instruction for all Textbooks, Workbooks &amp; Retrieval Companions: <strong>A3 Landscape &bull; 2-Up Booklet &bull; Flip on Short Edge &bull; Saddle-Stitch</strong> (Revision Guides &amp; Mark Schemes: <strong>A4 Portrait &bull; Flip Long Edge</strong>).
@@ -1435,11 +1669,35 @@ function renderTrackerTab(container) {
           Series I (16 universal museum cards) + 35 KS1–GCSE curriculum packs with evergreen HistoryStep QR codes. Print <strong>A4 Landscape &bull; 100% Actual Size &bull; Flip Short Edge</strong>.
         </div>
         <div style="display: flex; flex-wrap: wrap; gap: 6px; align-items: center;">
-          <a href="/postcards.html" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:5px;font-size:0.74rem;font-weight:800;padding:4px 10px;border-radius:5px;text-decoration:none;background:#b45309;color:#ffffff;border:1px solid #92400e;white-space:nowrap;"><i class="fa-solid fa-arrow-up-right-from-square"></i> Launch Postcards Studio</a>
+          <a href="/praise-postcards/" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:5px;font-size:0.74rem;font-weight:800;padding:4px 10px;border-radius:5px;text-decoration:none;background:#b45309;color:#ffffff;border:1px solid #92400e;white-space:nowrap;"><i class="fa-solid fa-award"></i> Launch Postcards Studio</a>
           ${pillLink('/pdfs/history_praise_postcards_series1.pdf', '<i class="fa-solid fa-file-pdf"></i> Series I Deck (16 Cards)', '#ffffff', '#92400e', '#fcd34d', 'Series I: The Historian’s Collection — 16 Praise Postcards (8p A4 Duplex PDF)')}
           ${pillLink('/pdfs/history_praise_postcards_series1_guide.pdf', '<i class="fa-solid fa-scissors"></i> Print &amp; Cut Guide', '#ffffff', '#78350f', '#fde68a', '1-Page Reprographics & Guillotine Print Guide')}
         </div>
       </div>
+
+      <search aria-label="Filter Print-Room Directory" style="display: block; padding: 12px 24px; background: #f8fafc; border-bottom: 1.5px solid #e2e8f0;">
+        <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px;">
+          <div style="display: flex; flex-wrap: wrap; gap: 6px; align-items: center;" role="group" aria-label="Filter units by stage or exam board">
+            ${stageFilterDefs
+              .map((f) => {
+                const isAct = trackerStageFilter === f.id;
+                const bg = isAct ? (f.isAmber ? '#b45309' : '#0f172a') : (f.isAmber ? '#fffbeb' : '#ffffff');
+                const col = isAct ? '#ffffff' : (f.isAmber ? '#92400e' : '#334155');
+                const brd = isAct ? (f.isAmber ? '#92400e' : '#0f172a') : (f.isAmber ? '#fcd34d' : '#cbd5e1');
+                return `<button type="button" class="dp-stage-pill" data-dp-stage="${f.id}" aria-pressed="${isAct ? 'true' : 'false'}" style="padding: 4px 8.5px; border-radius: 999px; font-size: 0.72rem; font-weight: 700; cursor: pointer; border: 1px solid ${brd}; background: ${bg}; color: ${col}; white-space: nowrap;">${f.label} <span style="opacity:0.8;font-variant-numeric:tabular-nums;">(${f.count})</span></button>`;
+              })
+              .join('')}
+          </div>
+          <div style="display: flex; align-items: center; gap: 8px; flex: 0 1 280px; min-width: min(230px, 100%);">
+            <label for="dp-tracker-search" style="position:absolute;clip-path:inset(50%);overflow:hidden;width:1px;height:1px;white-space:nowrap;">Search Print-Room units</label>
+            <input type="search" id="dp-tracker-search" value="${String(trackerSearchQuery).replace(/"/g, '&quot;')}" placeholder="Search all ${UNIT_HEALTH_DATA.length} units..." autocomplete="off" style="width: 100%; padding: 7px 11px; border: 1.5px solid #cbd5e1; border-radius: 8px; font-size: max(1rem, 0.88rem); color: #0f172a; background: #ffffff;" />
+          </div>
+        </div>
+        <div style="display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin-top: 8px; font-size: 0.76rem; color: #475569; font-weight: 600;">
+          <span id="dp-tracker-count">Showing ${initialRows.length} of ${UNIT_HEALTH_DATA.length} courses</span>
+          ${myCount > 0 ? `<a href="/praise-postcards/#my-units" target="_blank" rel="noopener" style="color: #92400e; font-weight: 700; text-decoration: none;"><i class="fa-solid fa-award"></i> Open My Classes Postcards &rarr;</a>` : ''}
+        </div>
+      </search>
 
       <div style="overflow-x: auto;">
         <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 0.85rem;">
@@ -1453,113 +1711,36 @@ function renderTrackerTab(container) {
               <th style="padding: 11px 14px; text-align: right;">Unit</th>
             </tr>
           </thead>
-          <tbody>
-            ${UNIT_HEALTH_DATA.map((u, idx) => {
-              const bg = idx % 2 === 0 ? '#ffffff' : '#f8fafc';
-              const cat = UNIT_RESOURCES_CATALOG[u.uid] || {};
-
-              // Build Workbook + Mark Scheme links across all Editions / Key Topics or single unit
-              const wbPills = [];
-              if (cat.workbook && Array.isArray(cat.workbook.editions) && cat.workbook.editions.length > 0) {
-                cat.workbook.editions.forEach((ed) => {
-                  const shortCode = ed.id === 'western_front' ? 'WF' : ed.id === '18th_19th' ? 'Era 3' : ed.id === 'medieval' ? 'Era 1' : ed.id === 'renaissance' ? 'Era 2' : ed.id === 'modern' ? 'Era 4' : ed.id;
-                  const href = ed.pdfUrl && isVerifiedPdf(ed.pdfUrl) ? ed.pdfUrl : ed.htmlUrl;
-                  wbPills.push(pillLink(href, `<i class="fa-solid fa-file-pen"></i> ${shortCode} WB`, '#eff6ff', '#1e3a8a', '#bfdbfe', ed.label));
-                  if (ed.msPdfUrl || ed.msHtmlUrl) {
-                    const msHref = ed.msPdfUrl && isVerifiedPdf(ed.msPdfUrl) ? ed.msPdfUrl : ed.msHtmlUrl;
-                    wbPills.push(pillLink(msHref, `<i class="fa-solid fa-key"></i> ${shortCode} MS`, '#ecfdf5', '#065f46', '#a7f3d0', `${ed.label} — Mark Scheme`));
-                  }
-                });
-              } else if (cat.workbook) {
-                const href = cat.workbook.pdfUrl && isVerifiedPdf(cat.workbook.pdfUrl) ? cat.workbook.pdfUrl : cat.workbook.htmlUrl;
-                wbPills.push(pillLink(href, `<i class="fa-solid fa-file-pen"></i> Workbook (${cat.workbook.pages || 'PDF'})`, '#eff6ff', '#1e3a8a', '#bfdbfe'));
-                if (cat.workbook.markSchemePdfUrl || cat.workbook.markSchemeHtmlUrl) {
-                  const msHref = cat.workbook.markSchemePdfUrl && isVerifiedPdf(cat.workbook.markSchemePdfUrl) ? cat.workbook.markSchemePdfUrl : cat.workbook.markSchemeHtmlUrl;
-                  wbPills.push(pillLink(msHref, `<i class="fa-solid fa-key"></i> Mark Scheme`, '#ecfdf5', '#065f46', '#a7f3d0'));
-                }
-              }
-
-              // Build Textbook links across all Editions / Key Topics or single unit + 2-Page Flipbook Reader launcher
-              const tbPills = [];
-              if (cat.textbook && Array.isArray(cat.textbook.editions) && cat.textbook.editions.length > 0) {
-                const firstKt = cat.textbook.editions[0].id || 'KT1';
-                tbPills.push(`<button type="button" onclick="if(window.openDigitalTextbookReader){window.openDigitalTextbookReader('${u.uid}', '${firstKt}', 0);}else if(window.switchView){window.switchView('reader', '${u.uid}:${firstKt}:0');}" title="Launch Interactive 2-Page Flipbook Reader" style="display: inline-flex; align-items: center; gap: 4px; padding: 4px 8px; border-radius: 5px; font-size: 0.72rem; font-weight: 800; background: #e0f2fe; color: #0369a1; border: 1px solid #7dd3fc; cursor: pointer; white-space: nowrap;"><i class="fa-solid fa-book-open-reader"></i> Flipbook</button>`);
-                cat.textbook.editions.forEach((ed) => {
-                  const shortCode = ed.id === 'western_front' ? 'WF' : ed.id === '18th_19th' ? 'Era 3' : ed.id === 'medieval' ? 'Era 1' : ed.id === 'renaissance' ? 'Era 2' : ed.id === 'modern' ? 'Era 4' : ed.id;
-                  const href = ed.pdfUrl && isVerifiedPdf(ed.pdfUrl) ? ed.pdfUrl : ed.htmlUrl;
-                  tbPills.push(pillLink(href, `<i class="fa-solid fa-book-open"></i> ${shortCode}`, '#f8fafc', '#0f172a', '#cbd5e1', ed.label));
-                });
-              } else if (cat.textbook) {
-                tbPills.push(`<button type="button" onclick="if(window.openDigitalTextbookReader){window.openDigitalTextbookReader('${u.uid}', 'MAIN', 0);}else if(window.switchView){window.switchView('reader', '${u.uid}:MAIN:0');}" title="Launch Interactive 2-Page Flipbook Reader" style="display: inline-flex; align-items: center; gap: 4px; padding: 4px 8px; border-radius: 5px; font-size: 0.72rem; font-weight: 800; background: #e0f2fe; color: #0369a1; border: 1px solid #7dd3fc; cursor: pointer; white-space: nowrap;"><i class="fa-solid fa-book-open-reader"></i> Flipbook</button>`);
-                const href = cat.textbook.pdfUrl && isVerifiedPdf(cat.textbook.pdfUrl) ? cat.textbook.pdfUrl : cat.textbook.htmlUrl;
-                tbPills.push(pillLink(href, `<i class="fa-solid fa-book-open"></i> Textbook (${cat.textbook.pages || 'PDF'})`, '#f8fafc', '#0f172a', '#cbd5e1'));
-              }
-
-              // Build Retrieval Companion + Revision Guide + SOW links
-              const extraPills = [];
-              if (cat.retrieval && Array.isArray(cat.retrieval.editions) && cat.retrieval.editions.length > 0) {
-                cat.retrieval.editions.forEach((ed) => {
-                  const rcHref = ed.pdfUrl && isVerifiedPdf(ed.pdfUrl) ? ed.pdfUrl : ed.htmlUrl;
-                  extraPills.push(pillLink(rcHref, `<i class="fa-solid fa-list-check"></i> ${ed.id === 'western_front' ? 'WF' : 'Thematic'} RC`, '#f5f3ff', '#5b21b6', '#ddd6fe', ed.label));
-                });
-              } else if (cat.retrieval) {
-                const rcHref = cat.retrieval.pdfUrl && isVerifiedPdf(cat.retrieval.pdfUrl) ? cat.retrieval.pdfUrl : cat.retrieval.htmlUrl;
-                extraPills.push(pillLink(rcHref, `<i class="fa-solid fa-list-check"></i> Retrieval (${cat.retrieval.pages || ''})`, '#f5f3ff', '#5b21b6', '#ddd6fe', cat.retrieval.title));
-              }
-              if (cat.revisionGuide) {
-                const rgHref = cat.revisionGuide.pdfUrl && isVerifiedPdf(cat.revisionGuide.pdfUrl) ? cat.revisionGuide.pdfUrl : cat.revisionGuide.htmlUrl;
-                extraPills.push(pillLink(rgHref, `<i class="fa-solid fa-bolt"></i> Revision Guide`, '#fffbeb', '#92400e', '#fde68a', cat.revisionGuide.title));
-              }
-              if (cat.schemeOfWork) {
-                const sowHref = cat.schemeOfWork.pdfUrl && isVerifiedPdf(cat.schemeOfWork.pdfUrl) ? cat.schemeOfWork.pdfUrl : cat.schemeOfWork.htmlUrl;
-                extraPills.push(pillLink(sowHref, `<i class="fa-solid fa-clipboard-list"></i> SOW`, '#f0fdfa', '#0f766e', '#99f6e4', cat.schemeOfWork.title));
-              }
-              const postcardPdf = `/pdfs/postcards/${u.uid}_praise_postcards.pdf`;
-              if (isVerifiedPdf(postcardPdf)) {
-                extraPills.push(
-                  pillLink(
-                    postcardPdf,
-                    `<i class="fa-solid fa-award"></i> Postcards (8)`,
-                    '#fffbeb',
-                    '#92400e',
-                    '#fcd34d',
-                    `${u.name} — 8-Card Unit Praise Postcards (4p A4 Duplex PDF)`
-                  )
-                );
-              }
-
-              return `
-                <tr style="background: ${bg}; border-bottom: 1px solid #e2e8f0;">
-                  <td style="padding: 12px 14px; font-weight: 700; color: #1e3a8a; white-space: nowrap; vertical-align: top;">
-                    ${u.year}
-                    <span style="font-size: 0.72rem; font-weight: 600; color: #64748b; display: block;">${u.ks}</span>
-                  </td>
-                  <td style="padding: 12px 14px; vertical-align: top;">
-                    <div style="font-weight: 800; color: #0f172a;">${u.name}</div>
-                    <div style="font-size: 0.74rem; color: #64748b; margin-top: 2px;">${u.enquiries} &bull; ${u.hours}</div>
-                  </td>
-                  <td style="padding: 12px 14px; vertical-align: top;">
-                    <div style="display: flex; flex-wrap: wrap; gap: 5px;">${wbPills.join('')}</div>
-                  </td>
-                  <td style="padding: 12px 14px; vertical-align: top;">
-                    <div style="display: flex; flex-wrap: wrap; gap: 5px;">${tbPills.join('')}</div>
-                  </td>
-                  <td style="padding: 12px 14px; vertical-align: top;">
-                    <div style="display: flex; flex-wrap: wrap; gap: 5px;">${extraPills.join('')}</div>
-                  </td>
-                  <td style="padding: 12px 14px; text-align: right; white-space: nowrap; vertical-align: top;">
-                    <button type="button" onclick="window.switchView('lessons', '${u.uid}')" title="Open Unit Lessons" style="padding: 6px 10px; background: #059669; color: #fff; border: none; border-radius: 6px; cursor: pointer; font-size: 0.75rem; font-weight: 700;">
-                      <i class="fa-solid fa-play"></i> Open
-                    </button>
-                  </td>
-                </tr>
-              `;
-            }).join('')}
+          <tbody id="dp-tracker-tbody">
+            ${buildRowsHtml(initialRows)}
           </tbody>
         </table>
       </div>
     </div>
   `;
+
+  const syncTableOnly = () => {
+    const rows = getFilteredTrackerUnits();
+    const tbody = container.querySelector('#dp-tracker-tbody');
+    if (tbody) tbody.innerHTML = buildRowsHtml(rows);
+    const cnt = container.querySelector('#dp-tracker-count');
+    if (cnt) cnt.textContent = `Showing ${rows.length} of ${UNIT_HEALTH_DATA.length} courses`;
+  };
+
+  container.querySelectorAll('[data-dp-stage]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      trackerStageFilter = btn.getAttribute('data-dp-stage') || 'all';
+      renderTrackerTab(container);
+    });
+  });
+
+  const searchInp = container.querySelector('#dp-tracker-search');
+  if (searchInp) {
+    searchInp.addEventListener('input', (e) => {
+      trackerSearchQuery = e.target.value || '';
+      syncTableOnly();
+    });
+  }
 }
 
 // -------------------------------------------------------------
@@ -1652,7 +1833,7 @@ function renderGovernanceTab(container) {
               Full-screen visual verification studio to audit authentic archival plates, image alt text, and captions.
             </p>
           </div>
-          <a href="/source_visual_verification_gallery.html" target="_blank" style="width: 100%; padding: 8px 12px; background: #0284c7; color: #ffffff; text-decoration: none; border-radius: 6px; font-size: 0.82rem; font-weight: 700; display: inline-flex; align-items: center; justify-content: center; gap: 6px; box-sizing: border-box;">
+          <a href="/source_visual_verification_gallery.html" target="_blank" style="width: 100%; padding: 8px 12px; background: #0369a1; color: #ffffff; text-decoration: none; border-radius: 6px; font-size: 0.82rem; font-weight: 700; display: inline-flex; align-items: center; justify-content: center; gap: 6px; box-sizing: border-box;">
             <i class="fa-solid fa-arrow-up-right-from-square"></i> Launch Visual Studio
           </a>
         </div>
@@ -1670,7 +1851,7 @@ function renderGovernanceTab(container) {
               Master repository database linking archival accession numbers (IWM, Yad Vashem, TNA) and legal rights tiers.
             </p>
           </div>
-          <a href="/master_rights_register.html" target="_blank" style="width: 100%; padding: 8px 12px; background: #059669; color: #ffffff; text-decoration: none; border-radius: 6px; font-size: 0.82rem; font-weight: 700; display: inline-flex; align-items: center; justify-content: center; gap: 6px; box-sizing: border-box;">
+          <a href="/master_rights_register.html" target="_blank" style="width: 100%; padding: 8px 12px; background: #047857; color: #ffffff; text-decoration: none; border-radius: 6px; font-size: 0.82rem; font-weight: 700; display: inline-flex; align-items: center; justify-content: center; gap: 6px; box-sizing: border-box;">
             <i class="fa-solid fa-arrow-up-right-from-square"></i> Open Rights Register
           </a>
         </div>

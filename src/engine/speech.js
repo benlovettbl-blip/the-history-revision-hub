@@ -768,10 +768,10 @@ export function renderAudioPlaybackBar(buttonTitle = 'Read Aloud', customClass =
   return `
     <div class="read-aloud-playback-bar no-print ${customClass}" role="region" aria-label="Audio Controls">
       <button type="button" class="btn read-aloud-btn" data-action="read-aloud" title="${buttonTitle}" aria-label="${buttonTitle}">
-        <i class="fa-solid fa-volume-high"></i>
+        <i class="fa-solid fa-headphones" aria-hidden="true"></i>
       </button>
       <button type="button" class="read-aloud-stop-btn" data-action="stop-speech" title="Stop Reading" aria-label="Stop Reading" style="display: none;">
-        <i class="fa-solid fa-stop"></i>
+        <i class="fa-solid fa-stop" aria-hidden="true"></i>
       </button>
     </div>
   `;
@@ -1164,7 +1164,7 @@ export function resetActiveSpeech() {
   } else {
     if (activeButton) {
       activeButton.classList.remove('reading-active', 'reading-paused');
-      activeButton.innerHTML = '<i class="fa-solid fa-volume-high"></i>';
+      activeButton.innerHTML = '<i class="fa-solid fa-headphones" aria-hidden="true"></i>';
       activeButton.title = 'Read Aloud';
       activeButton = null;
     }
@@ -1181,13 +1181,20 @@ export function resetActiveSpeech() {
     activeChunk = null;
   }
 
+  if (typeof document !== 'undefined') {
+    document.body?.classList?.remove('hh-narrative-audio-focus');
+    document.querySelectorAll('.hh-reading-focus-block').forEach((el) => {
+      el.classList.remove('hh-reading-focus-block');
+    });
+  }
+
   activeUtterance = null;
   window._activeSpeechUtterance = null;
 
   // Cleanup any orphaned buttons or highlights in the DOM (skip custom reading studio buttons)
   document.querySelectorAll('.btn[data-action="read-aloud"].reading-active, .btn[data-action="read-aloud"].reading-paused').forEach((b) => {
     b.classList.remove('reading-active', 'reading-paused');
-    b.innerHTML = '<i class="fa-solid fa-volume-high"></i>';
+    b.innerHTML = '<i class="fa-solid fa-headphones" aria-hidden="true"></i>';
     b.title = 'Read Aloud';
   });
   document.querySelectorAll('.read-aloud-playback-bar .read-aloud-stop-btn').forEach((sb) => {
@@ -1795,6 +1802,20 @@ export function readAloudText(btnElement) {
   btnElement.title = 'Pause Reading';
   if (stopBtn) stopBtn.style.display = 'inline-flex';
   chunk.classList.add('reading-highlight');
+
+  if (typeof document !== 'undefined') {
+    document.querySelectorAll('.hh-reading-focus-block').forEach((el) => {
+      el.classList.remove('hh-reading-focus-block');
+    });
+    if (activeStartedInNarrativeFlow) {
+      const focusHost =
+        btnElement.closest('.standard-narrative-container, .historical-editorial-lede') || chunk;
+      document.body?.classList?.add('hh-narrative-audio-focus');
+      focusHost?.classList?.add('hh-reading-focus-block');
+    } else {
+      document.body?.classList?.remove('hh-narrative-audio-focus');
+    }
+  }
 
   // Check if this is a Studio-voiced Source (`data-studio-source-audio`) or Narrative/Prologue (`data-studio-audio`)
   const isSourceOrL4 = Boolean(

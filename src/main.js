@@ -23,8 +23,10 @@ import {
   highlightTargetKeywordInLesson,
 } from './keyword_search.js';
 import { isStaffModeActive } from './data/unit_resources_catalog.js';
+import { syncContextualPostcardsLinks } from './data/postcards_helper.js';
 import {
   initSchoolConfig,
+  getActiveSchoolSlug,
   applySchoolBrandingAndNavGuards,
   ensureSchoolAccessGate,
   openSchoolCodeModal,
@@ -39,6 +41,7 @@ import {
   resolveUnlistedPathname,
   isSchoolsPathname,
   isPlannerPathname,
+  isRecapsPathname,
   isLibraryPathname,
   getLessonSeoSlugList,
 } from './data/seo_routes.js';
@@ -54,6 +57,9 @@ import './engine/device_privacy_portability.css';
 import { initDevicePrivacyPortability } from './engine/device_privacy_portability.js';
 import './rapid_map_player.js';
 initShareUtilsGlobals();
+if (typeof window !== 'undefined') {
+  window.__hhModuleBundleEvaluated = true;
+}
 
 // Silent one-time cleanup of retired Callsign, PIN, Rankings & online-chess localStorage keys
 (function scrubLegacyCallsignStorage() {
@@ -152,26 +158,6 @@ if (typeof window !== 'undefined') {
     const mod = await import('./aqa_historic_environment.js');
     return mod.openAqaHistoricEnvironmentModal(config);
   };
-  // Auto-recover stale Safari/PWA tabs if a deploy rotates lazy Vite chunk hashes (never reload while offline!)
-  window.addEventListener('vite:preloadError', (event) => {
-    try {
-      if (typeof navigator !== 'undefined' && navigator.onLine === false) {
-        event.preventDefault?.();
-        return;
-      }
-      if (typeof window.__hhTriggerBootRecovery === 'function') {
-        event.preventDefault?.();
-        window.__hhTriggerBootRecovery('vite-preload');
-        return;
-      }
-      const lastReload = Number(sessionStorage.getItem('hh_preload_reload_ts') || 0);
-      if (Date.now() - lastReload > 15000) {
-        event.preventDefault?.();
-        sessionStorage.setItem('hh_preload_reload_ts', String(Date.now()));
-        window.location.reload();
-      }
-    } catch (e) {}
-  });
 }
 
 function purgeGDPRHistoricalCache() {
@@ -468,6 +454,11 @@ export function syncStaffUiState() {
     });
   }
   applySchoolBrandingAndNavGuards();
+  const activeUnitCtx =
+    (typeof state !== 'undefined' && state?.currentView && !['dashboard', 'profile', 'schools', 'planner', 'recaps', 'escape-rooms', 'research-labs', 'department-portal', 'curriculum', 'library', 'museum', 'masterpiece', 'step-into', 'competitions'].includes(state.currentView)
+      ? state.selectedUnitId || window.currentUnitId
+      : null);
+  syncContextualPostcardsLinks(activeUnitCtx || null);
 }
 
 if (typeof window !== 'undefined' && !window.__hhStaffResizeBound) {
@@ -659,10 +650,26 @@ const bootHistoryHubApp = async () => {
     bootUrlParams.get('unit') ||
     (preseededReadingRoute && preseededReadingRoute.unitId) ||
     resolveUnitIdFromPathname(window.location.pathname);
-  const bootTargetUnit = rawBootUnit ? String(rawBootUnit).split(':')[0] : null;
+  const rawBootUnitBase = rawBootUnit ? String(rawBootUnit).split(':')[0] : null;
+  const bootTargetUnit =
+    rawBootUnitBase && rawBootUnitBase.toLowerCase() !== 'all' ? rawBootUnitBase : null;
+
+  const activeBootSchoolSlug = getActiveSchoolSlug();
+  const shouldBlockOnSchoolConfig = activeBootSchoolSlug && activeBootSchoolSlug !== 'default';
+  if (!shouldBlockOnSchoolConfig) {
+    initSchoolConfig('default')
+      .then((cfg) => {
+        applySchoolBrandingAndNavGuards();
+        ensureSchoolAccessGate();
+        if (Array.isArray(cfg?.enabledUnits) && state.currentView === 'dashboard') {
+          switchView('dashboard', null, true, { skipTransition: true });
+        }
+      })
+      .catch(() => {});
+  }
 
   await Promise.all([
-    initSchoolConfig(),
+    shouldBlockOnSchoolConfig ? initSchoolConfig(activeBootSchoolSlug) : Promise.resolve(),
     loadDatabaseIndex(),
     bootTargetUnit ? ensureUnitLoaded(bootTargetUnit) : Promise.resolve(),
     bootTargetUnit ? import('./engine/lesson_renderer.js') : Promise.resolve(),
@@ -746,6 +753,7 @@ const bootHistoryHubApp = async () => {
       : null;
   const pathIsSchools = isSchoolsPathname(window.location.pathname);
   const pathIsPlanner = isPlannerPathname(window.location.pathname);
+  const pathIsRecaps = isRecapsPathname(window.location.pathname);
   const pathIsLibrary = !pathReadingRoute && isLibraryPathname(window.location.pathname);
   const pathStepIntoMatch = String(window.location.pathname || '').match(/^\/step-into(?:\/([^/]+))?\/?$/i);
   const pathStepIntoPlace = pathStepIntoMatch ? (pathStepIntoMatch[1] || '').trim().toLowerCase() : null;
@@ -766,9 +774,11 @@ const bootHistoryHubApp = async () => {
               ? 'step-into'
               : pathIsPlanner
                 ? 'planner'
-                : pathIsSchools
-                  ? 'schools'
-                  : pathUnlistedView || null);
+                : pathIsRecaps
+                  ? 'recaps'
+                  : pathIsSchools
+                    ? 'schools'
+                    : pathUnlistedView || null);
   let unit = urlParams.get('unit') || pathUnit;
   const initialArcadeGame = urlParams.get('game') || (pathEscapeRoute?.item ? pathEscapeRoute.item.id : null);
   const initialLesson = urlParams.get('lesson') ?? pathLessonSlug;
@@ -794,6 +804,14 @@ const bootHistoryHubApp = async () => {
       normView === 'ks3-gcse-planner'
     ) {
       normView = 'planner';
+      normUnit = null;
+    } else if (
+      normView === 'recaps' ||
+      normView === '1-min-recaps' ||
+      normView === 'hide-and-blurt' ||
+      normView === 'rapid-recaps'
+    ) {
+      normView = 'recaps';
       normUnit = null;
     } else if (
       normView === 'escape-rooms' ||
@@ -1177,6 +1195,17 @@ const bootHistoryHubApp = async () => {
     });
   } else if (['mock-review', 'mock_review', 'mock-feedback'].includes(initialRawView)) {
     await switchView(view, unit, true, { initialTab: 'review' });
+  } else if (view === 'lessons' && initialLesson !== null && !eqParam) {
+    const preloadedUnitData =
+      (unit && state.db && state.db[unit] && (state.db[unit].data || state.db[unit])) ||
+      window.currentUnitData ||
+      (window.appStore && window.appStore.state && window.appStore.state.activeUnitData) ||
+      null;
+    const preResolved = resolveLessonTarget(initialLesson, preloadedUnitData);
+    await switchView('lessons', unit, true, {
+      ...(wantsCinemaDrawer ? { openCinemaDrawer: true } : {}),
+      ...(preResolved.index >= 0 ? { lessonIndex: preResolved.index } : {}),
+    });
   } else if (wantsCinemaDrawer && view === 'lessons' && unit) {
     await switchView(view, unit, true, { openCinemaDrawer: true });
   } else {
@@ -1593,6 +1622,18 @@ const bootHistoryHubApp = async () => {
   }
 
   if (window.location.hash && /^#[A-Za-z][\w-]*$/.test(window.location.hash)) {
+    const hashStageMap = {
+      '#ks1-section': 'ks1',
+      '#ks2-section': 'ks2',
+      '#ks3-section': 'ks3',
+      '#gcse-section': 'gcse',
+      '#aqa-gcse-section': 'aqa-gcse',
+      '#ocr-ancient-section': 'ocr-ancient',
+    };
+    const stageJump = hashStageMap[window.location.hash.toLowerCase()];
+    if (stageJump && typeof window.__hhApplyDashboardStageFilter === 'function') {
+      setTimeout(() => window.__hhApplyDashboardStageFilter(stageJump), 80);
+    }
     setTimeout(() => {
       const target = document.getElementById(window.location.hash.slice(1));
       if (target) {
@@ -1627,6 +1668,7 @@ const bootHistoryHubApp = async () => {
         : resolveUnitIdFromPathname(window.location.pathname);
     const pathIsSchools = isSchoolsPathname(window.location.pathname);
     const pathIsPlanner = isPlannerPathname(window.location.pathname);
+    const pathIsRecaps = isRecapsPathname(window.location.pathname);
     const pathIsLibrary = isLibraryPathname(window.location.pathname);
     const popStepIntoMatch = String(window.location.pathname || '').match(
       /^\/step-into(?:\/([^/]+))?\/?$/i,
@@ -1646,9 +1688,11 @@ const bootHistoryHubApp = async () => {
               ? 'step-into'
               : pathIsPlanner
                 ? 'planner'
-                : pathIsSchools
-                  ? 'schools'
-                  : pathUnlisted || null);
+                : pathIsRecaps
+                  ? 'recaps'
+                  : pathIsSchools
+                    ? 'schools'
+                    : pathUnlisted || null);
     const urlUnit = currentUrlParams.get('unit') || pathUnit;
     const urlLesson = currentUrlParams.get('lesson') ?? (popRoute ? popRoute.lessonSlug : null);
     const targetScrollY = e.state && typeof e.state.scrollY === 'number' ? e.state.scrollY : 0;
@@ -1809,6 +1853,7 @@ const bootHistoryHubApp = async () => {
 
   // Lift the loading curtain on the very next paint frame once initial view is rendered
   requestAnimationFrame(() => {
+    window.__hhInitialRenderComplete = true;
     const curtain = document.getElementById('page-curtain');
     if (curtain) {
       curtain.classList.add('hidden');

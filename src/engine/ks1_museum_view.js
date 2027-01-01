@@ -118,7 +118,7 @@ function ensureKs1MuseumDialog() {
     dlg.innerHTML = `
       <div class="ks1m-dlg-top">
         <div class="ks1m-dlg-actions">
-          <button type="button" class="ks1m-dlg-nav-btn" id="ks1m-btn-prev" aria-label="Previous object">&larr; Back</button>
+          <button type="button" class="ks1m-dlg-nav-btn" id="ks1m-btn-prev" aria-label="Back to previous object">&larr; Back</button>
           <span id="ks1m-nav-counter" style="font-weight:700;font-size:0.94rem;color:#7c2d12;padding:0 6px;"></span>
           <button type="button" class="ks1m-dlg-nav-btn" id="ks1m-btn-next" aria-label="Next object">Next &rarr;</button>
         </div>
@@ -157,10 +157,9 @@ function ensureKs1MuseumDialog() {
 
     dlg.querySelector('#ks1m-btn-hidelabel')?.addEventListener('click', () => {
       playKs1Tap();
-      stopKs1MuseumAudio();
       ks1State.hideLabelMode = !ks1State.hideLabelMode;
       const ex = getMuseumV2ExhibitById(ks1State.activeObjectId, { ks1Only: true });
-      if (ex) renderKs1DialogContent(ex);
+      if (ex) renderKs1DialogContent(ex, { preserveAudioStage: true });
     });
 
     document.addEventListener('keydown', (e) => {
@@ -205,7 +204,9 @@ function applyKs1BeatVisual(ex, beatIdx) {
 
   const capEl = document.getElementById('ks1m-beat-caption');
   if (capEl) {
-    capEl.textContent = `${clamped + 1} / ${tour.beats.length} · ${beat.label}`;
+    capEl.textContent = ks1State.hideLabelMode
+      ? `Part ${clamped + 1} of ${tour.beats.length}`
+      : `${clamped + 1} / ${tour.beats.length} · ${beat.label}`;
     capEl.classList.add('is-visible');
   }
 
@@ -222,7 +223,11 @@ function applyKs1BeatVisual(ex, beatIdx) {
 function updateKs1PlayUi(ex) {
   const playBtn = document.getElementById('ks1m-play-btn');
   const timeEl = document.getElementById('ks1m-time');
+  const stageEl = document.querySelector('#hh-ks1-museum-dialog .ks1m-dlg-stage');
   const tour = ex?.storyTour;
+  if (stageEl) {
+    stageEl.classList.toggle('is-listening-focus', Boolean(ks1State.tourPlaying));
+  }
   if (playBtn) {
     playBtn.classList.toggle('is-playing', ks1State.tourPlaying);
     playBtn.innerHTML = ks1State.tourPlaying
@@ -239,7 +244,7 @@ function renderKs1LeftStage(ex) {
   const leftEl = document.getElementById('ks1m-dlg-left');
   if (!leftEl) return;
 
-  const tour = ex.storyTour && Array.isArray(ex.storyTour.beats) && ex.storyTour.beats.length > 0 && !ks1State.hideLabelMode
+  const tour = ex.storyTour && Array.isArray(ex.storyTour.beats) && ex.storyTour.beats.length > 0
     ? ex.storyTour
     : null;
   const imgUrl = esc(getAssetUrl(ex.image));
@@ -263,7 +268,7 @@ function renderKs1LeftStage(ex) {
         <span id="ks1m-spotlight" class="ks1m-spotlight" aria-hidden="true"></span>
       </div>
       <div id="ks1m-beat-caption" class="ks1m-beat-caption ${ks1State.tourHasStarted ? 'is-visible' : ''}" aria-live="polite">
-        ${ks1State.tourHasStarted ? `${ks1State.tourBeatIdx + 1} / ${tour.beats.length} · ${esc(beat0.label)}` : ''}
+        ${ks1State.tourHasStarted ? (ks1State.hideLabelMode ? `Part ${ks1State.tourBeatIdx + 1} of ${tour.beats.length}` : `${ks1State.tourBeatIdx + 1} / ${tour.beats.length} · ${esc(beat0.label)}`) : ''}
       </div>
     </div>
     <div class="ks1m-audio-bar">
@@ -366,7 +371,7 @@ function renderKs1LeftStage(ex) {
   updateKs1PlayUi(ex);
 }
 
-function renderKs1DialogContent(ex) {
+function renderKs1DialogContent(ex, options = {}) {
   const items = getActiveKs1Objects();
   const idx = Math.max(0, items.findIndex((x) => x.id === ex.id));
 
@@ -379,7 +384,24 @@ function renderKs1DialogContent(ex) {
     hideBtn.setAttribute('aria-pressed', String(ks1State.hideLabelMode));
   }
 
-  renderKs1LeftStage(ex);
+  const hasMountedStage = Boolean(document.getElementById('ks1m-zoom-target'));
+  if (options.preserveAudioStage && hasMountedStage) {
+    const imgEl = document.querySelector('#ks1m-zoom-target img');
+    if (imgEl) {
+      imgEl.alt = ks1State.hideLabelMode ? 'Mystery museum object' : ex.alt || ex.title;
+    }
+    const tour = ex.storyTour;
+    const capEl = document.getElementById('ks1m-beat-caption');
+    if (capEl && tour?.beats?.length && ks1State.tourHasStarted) {
+      const beat = tour.beats[ks1State.tourBeatIdx] || tour.beats[0];
+      capEl.textContent = ks1State.hideLabelMode
+        ? `Part ${ks1State.tourBeatIdx + 1} of ${tour.beats.length}`
+        : `${ks1State.tourBeatIdx + 1} / ${tour.beats.length} · ${beat.label}`;
+    }
+    updateKs1PlayUi(ex);
+  } else {
+    renderKs1LeftStage(ex);
+  }
 
   const rightEl = document.getElementById('ks1m-dlg-right');
   if (!rightEl) return;

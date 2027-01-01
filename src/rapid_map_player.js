@@ -280,6 +280,23 @@ function writeSessionSpeed(speed) {
   }
 }
 
+const RAPID_MAP_CAPTIONS_KEY = 'hh_rapid_map_captions';
+
+function loadSavedRapidCaptions() {
+  try {
+    const saved = window.localStorage.getItem(RAPID_MAP_CAPTIONS_KEY);
+    if (saved === '0') return false;
+    if (saved === '1') return true;
+  } catch (_) {}
+  return true;
+}
+
+function saveRapidCaptions(val) {
+  try {
+    window.localStorage.setItem(RAPID_MAP_CAPTIONS_KEY, val ? '1' : '0');
+  } catch (_) {}
+}
+
 const manifestCache = new Map();
 let activeState = {
   unitId: '',
@@ -292,7 +309,7 @@ let activeState = {
   recallCoach: true,
   recallPauseMsg: '',
   recallPausedBeats: new Set(),
-  captionsOn: true,
+  captionsOn: loadSavedRapidCaptions(),
   theme: 'light',
   speed: 1.0,
   lastSpoken: '',
@@ -2183,6 +2200,7 @@ function ensureModal() {
   });
   modalEl.querySelector('#hrm-captions-btn').addEventListener('click', () => {
     activeState.captionsOn = !activeState.captionsOn;
+    saveRapidCaptions(activeState.captionsOn);
     updateCaptionsUi();
   });
   modalEl.querySelector('#hrm-track').addEventListener('click', (e) => {
@@ -2795,7 +2813,9 @@ export async function openRapidMapModal(unitId, lessonId = null, options = {}) {
   activeState.autoNext = options.autoNext !== false;
   activeState.ktFilter = 'ALL';
   activeState.speed = readSessionSpeed();
+  activeState.captionsOn = loadSavedRapidCaptions();
   updateSpeedUi();
+  updateCaptionsUi();
   const allowPdfs = canAccessUnitPdfs(unitId);
   const printPackBtn = modal.querySelector('#hrm-btn-print-pack');
   if (printPackBtn) {

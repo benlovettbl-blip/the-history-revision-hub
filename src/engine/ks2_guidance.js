@@ -13,6 +13,7 @@
 import { resolvePdfUrl } from './assets.js';
 import { canAccessUnitPdfs } from '../data/unit_resources_catalog.js';
 import { isVerifiedPdf } from '../verified_pdf_manifest.js';
+import { resolvePostcardsForUnit } from '../data/postcards_helper.js';
 import {
   KS2_STONE_AGE_WORKSHEETS_MAP,
   KS2_STONE_AGE_TEACHER_GUIDANCE,
@@ -1207,14 +1208,11 @@ export function openKs2TeacherGuidanceModal(lessonId, lessonIndex) {
   const guide = activeGuideMap[targetId] || activeGuideMap.lesson_1;
   let liveLesson = resolveLiveKs2Lesson(sheet, cfg.unitId);
 
-  const hasUnitPostcards = isVerifiedPdf(`/pdfs/postcards/${cfg.unitId}_praise_postcards.pdf`);
-  const postcardsStudioUrl = hasUnitPostcards
-    ? `/postcards.html?pack=${encodeURIComponent(cfg.unitId)}`
-    : '/postcards.html';
-  const postcardsBtnLabel = hasUnitPostcards
-    ? 'Open 8-Card Unit Postcards'
-    : 'Open Universal Museum Postcards (16)';
-  const postcardsCopy = hasUnitPostcards
+  const pc = resolvePostcardsForUnit(cfg.unitId);
+  const postcardsStudioUrl = pc.studioUrl;
+  const postcardsPdfUrl = pc.directPdfUrl;
+  const postcardsBtnLabel = `Open & Print (${pc.cardCount})`;
+  const postcardsCopy = pc.isDirectUnitPack
     ? '8 free Public Domain / CC0 museum plates for this KS2 topic with evergreen HistoryStep QR codes (zero student data).'
     : '16 free Series I museum praise postcards with evergreen HistoryStep QR codes (zero student data).';
 
@@ -1381,9 +1379,14 @@ export function openKs2TeacherGuidanceModal(lessonId, lessonIndex) {
               </span>
               <span style="font-size: 0.78rem; color: #78350f; line-height: 1.4;">${postcardsCopy}</span>
             </div>
-            <a href="${postcardsStudioUrl}" target="_blank" rel="noopener" style="background: #b45309; color: #ffffff; border: 1px solid #92400e; font-size: 0.78rem; font-weight: 700; padding: 6px 12px; border-radius: 6px; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; white-space: nowrap;">
-              <i class="fa-solid fa-arrow-up-right-from-square"></i> ${postcardsBtnLabel}
-            </a>
+            <div style="display: flex; flex-wrap: wrap; gap: 7px; align-items: center;">
+              <a href="${postcardsStudioUrl}" target="_blank" rel="noopener" style="background: #b45309; color: #ffffff; border: 1px solid #92400e; font-size: 0.78rem; font-weight: 700; padding: 6px 12px; border-radius: 6px; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; white-space: nowrap;">
+                <i class="fa-solid fa-award"></i> ${postcardsBtnLabel}
+              </a>
+              <a href="${postcardsPdfUrl}" target="_blank" rel="noopener" style="background: #ffffff; color: #92400e; border: 1px solid #fcd34d; font-size: 0.78rem; font-weight: 700; padding: 6px 11px; border-radius: 6px; text-decoration: none; display: inline-flex; align-items: center; gap: 5px; white-space: nowrap;">
+                <i class="fa-solid fa-file-pdf"></i> PDF ↓
+              </a>
+            </div>
           </div>
 
         </div>

@@ -10,9 +10,10 @@
  *    100%-width untruncated verbatim question stem below (zero headings or buttons inside `<summary>`).
  *  - Flat, consistent opened interior across all 28 GCSE units (zero `<details>`-inside-`<details>`):
  *      1. Stimulus Zone (Sources, Interpretations, OCR Passage A, Stimulus Bullets, or Follow-Up Sheet)
- *      2. Single horizontal Action Toolbar (Word Bank, Planning & Tips, Draft on Screen, Timer, Projector, Model Answer)
+ *      2. Single horizontal Action Toolbar (Plan & Word Bank, compact timer, icon-only Projector, Model Answer)
  *      3. On-demand flat panel slot beneath the toolbar (including 3-tier Mark Scheme tabs, AQA mark_scheme notes,
- *         OCR Green Direct-Quote highlighting, AO1/AO2/AO3 breakdown toggle, and Live Reductive-Trap Detector).
+ *         OCR Green Direct-Quote highlighting, and AO1/AO2/AO3 breakdown toggle; Live Reductive-Trap Detector
+ *         runs in `writing_workspace.js`).
  *  - Core Workbook/Lesson questions shown immediately; Extra Unseen Mock Bank questions tucked cleanly
  *    under a lightweight "Extra Unseen Exam Practice (+N)" toggle divider.
  */
@@ -39,7 +40,6 @@ import {
 } from './lesson_renderer_helpers.js';
 import { normalizeLessonExamPractice } from './exam_practice_adapter.js';
 import {
-  OCR_REDUCTIVE_TRAPS,
   getStage5BoardConfig,
   resolveBoardStructureGuide,
 } from './stage5_board_configs.js';
@@ -93,39 +93,7 @@ export function ensureStage5WindowControllers() {
     }
   };
 
-  window.hhUpdateStage5DraftMeta = function (qId, checkOcrTraps = false) {
-    const inp = document.getElementById(`${qId}_input`);
-    const countEl = document.getElementById(`${qId}_wordcount`);
-    if (!inp) return;
-    const val = String(inp.value || '');
-    const words = val.trim() ? val.trim().split(/\s+/).filter(Boolean).length : 0;
-    if (countEl) {
-      countEl.textContent = `${words} ${words === 1 ? 'word' : 'words'}`;
-    }
-    if (checkOcrTraps) {
-      const alertEl = document.getElementById(`${qId}_trap_alert`);
-      if (!alertEl) return;
-      const hits = OCR_REDUCTIVE_TRAPS.filter((t) => t.rx.test(val));
-      if (hits.length === 0) {
-        alertEl.style.display = 'none';
-        alertEl.innerHTML = '';
-      } else {
-        alertEl.style.display = 'block';
-        alertEl.innerHTML = hits
-          .map(
-            (h) =>
-              `<div style="margin-bottom:4px;"><strong>⚠️ OCR Examiner Trap Detected (${escHtml(h.bad)}):</strong> ${escHtml(h.fix)}</div>`,
-          )
-          .join('');
-      }
-    }
-  };
-
-  // Backwards-compatible alias for OCR trap checking & AO colour breakdown toggle
-  window.ocrCheckExaminerTraps = function (qId) {
-    window.hhUpdateStage5DraftMeta(qId, true);
-  };
-
+  // AO colour breakdown toggle for OCR Ancient History (J198)
   window.ocrToggleAoBreakdown = function (btnEl) {
     const st =
       (btnEl && btnEl.closest && btnEl.closest('.wb-unified-station')) ||
@@ -181,7 +149,7 @@ export function ensureStage5WindowControllers() {
   }
 }
 
-function renderStage5WordBankDrawer(q, qUid, lesson, embeddedStim, isKs3) {
+function buildStage5WordBankBody(q, lesson, embeddedStim, isKs3) {
   const sc = q.scaffolding || {};
   const explicitBank =
     Array.isArray(sc.vocab_bank) && sc.vocab_bank.length > 0
@@ -199,12 +167,11 @@ function renderStage5WordBankDrawer(q, qUid, lesson, embeddedStim, isKs3) {
 
   const resolvedVocabBank = explicitBank.length > 0 ? explicitBank : fallbackLessonVocab;
   if (resolvedVocabBank.length === 0) {
-    return { btnHtml: '', drawerHtml: '' };
+    return '';
   }
 
   const hasStimulusForVocab = Boolean(embeddedStim && embeddedStim.html);
   const heading = isKs3 ? 'Core Vocabulary Bank' : 'Specification Word Bank';
-  let innerHtml = '';
 
   if (hasStimulusForVocab) {
     const classified = resolvedVocabBank.map((term) => ({
@@ -218,7 +185,7 @@ function renderStage5WordBankDrawer(q, qUid, lesson, embeddedStim, isKs3) {
     const legendHtml = hasBoth
       ? `<span class="hh-s5-drawer-hint"><span style="color:#0f766e;font-weight:700;">&#9679; Own Knowledge</span> &bull; <span style="color:#1d4ed8;font-weight:700;">&#9679; In Source</span> &bull; Tap to cross off</span>`
       : `<span class="hh-s5-drawer-hint">Tap term to cross off &bull; <i class="fa-solid fa-volume-high" aria-hidden="true"></i> to hear</span>`;
-    innerHtml = `
+    return `
       <div class="hh-s5-drawer-head">
         <span class="hh-s5-drawer-kicker">${heading}</span>
         ${legendHtml}
@@ -233,35 +200,20 @@ function renderStage5WordBankDrawer(q, qUid, lesson, embeddedStim, isKs3) {
           .join('')}
       </div>
     `;
-  } else {
-    innerHtml = `
-      <div class="hh-s5-drawer-head">
-        <span class="hh-s5-drawer-kicker">${heading}</span>
-        <span class="hh-s5-drawer-hint">Tap term to cross off &bull; <i class="fa-solid fa-volume-high" aria-hidden="true"></i> to hear</span>
-      </div>
-      <div class="hh-s5-chip-wrap">
-        ${resolvedVocabBank.map((term) => renderSpeakableVocabChipHTML(term, lesson)).join('')}
-      </div>
-    `;
   }
 
-  return {
-    btnHtml: `
-      <button type="button" class="hh-s5-pill-btn" data-action="toggle-element" data-target-id="ep-wordbank-${qUid}">
-        <i class="fa-solid fa-tags" style="color:#0d9488;" aria-hidden="true"></i>
-        <span>Word Bank</span>
-        <i class="fa-solid fa-chevron-down wb-dd-chevron" aria-hidden="true"></i>
-      </button>
-    `,
-    drawerHtml: `
-      <div id="ep-wordbank-${qUid}" class="scaffold-box hh-s5-panel no-print" style="display:none;">
-        ${innerHtml}
-      </div>
-    `,
-  };
+  return `
+    <div class="hh-s5-drawer-head">
+      <span class="hh-s5-drawer-kicker">${heading}</span>
+      <span class="hh-s5-drawer-hint">Tap term to cross off &bull; <i class="fa-solid fa-volume-high" aria-hidden="true"></i> to hear</span>
+    </div>
+    <div class="hh-s5-chip-wrap">
+      ${resolvedVocabBank.map((term) => renderSpeakableVocabChipHTML(term, lesson)).join('')}
+    </div>
+  `;
 }
 
-function renderStage5PlanningDrawer(q, qUid, unitId, boardConfig) {
+function buildStage5PlanningBody(q, unitId, boardConfig) {
   const sc = q.scaffolding || {};
   const customSteps = Array.isArray(sc.steps) && sc.steps.length > 0 ? sc.steps : null;
   const fallbackGuide = !customSteps ? resolveBoardStructureGuide(q, unitId, boardConfig) : null;
@@ -378,7 +330,7 @@ function renderStage5PlanningDrawer(q, qUid, unitId, boardConfig) {
       </div>`
     : '';
 
-  const bodyPieces = [
+  return [
     tipHtml,
     provHtml,
     cleanGuidance ? `<p class="hh-s5-guidance-line">${cleanGuidance}</p>` : '',
@@ -390,55 +342,31 @@ function renderStage5PlanningDrawer(q, qUid, unitId, boardConfig) {
   ]
     .filter(Boolean)
     .join('');
+}
 
-  if (!bodyPieces) return { btnHtml: '', drawerHtml: '' };
+function renderStage5SupportDrawer(q, qUid, unitId, lesson, embeddedStim, boardConfig, isKs3) {
+  const wbHtml = buildStage5WordBankBody(q, lesson, embeddedStim, isKs3);
+  const planHtml = buildStage5PlanningBody(q, unitId, boardConfig);
+  if (!wbHtml && !planHtml) return { btnHtml: '', drawerHtml: '' };
+
+  const hasBoth = Boolean(wbHtml && planHtml);
+  const btnIcon = hasBoth || planHtml
+    ? '<i class="fa-solid fa-compass-drafting" style="color:#2563eb;" aria-hidden="true"></i>'
+    : '<i class="fa-solid fa-tags" style="color:#0d9488;" aria-hidden="true"></i>';
+  const btnLabel = hasBoth ? 'Plan &amp; Word Bank' : planHtml ? 'Plan &amp; Tips' : 'Word Bank';
 
   return {
     btnHtml: `
-      <button type="button" class="hh-s5-pill-btn" data-action="toggle-element" data-target-id="ep-scaffold-${qUid}">
-        <i class="fa-solid fa-compass-drafting" style="color:#2563eb;" aria-hidden="true"></i>
-        <span>Planning &amp; Tips</span>
+      <button type="button" class="hh-s5-pill-btn" data-action="toggle-element" data-target-id="ep-scaffold-${qUid}" aria-expanded="false">
+        ${btnIcon}
+        <span>${btnLabel}</span>
         <i class="fa-solid fa-chevron-down wb-dd-chevron" aria-hidden="true"></i>
       </button>
     `,
     drawerHtml: `
       <div id="ep-scaffold-${qUid}" class="scaffold-box hh-s5-panel no-print" style="display:none;">
-        ${bodyPieces}
-      </div>
-    `,
-  };
-}
-
-function renderStage5DraftDrawer(q, qUid, boardConfig) {
-  const checkOcr = Boolean(boardConfig?.features?.reductiveTrapDetector);
-  const placeholder = boardConfig?.isOcr
-    ? 'Draft your answer here — place short direct quotes from the ancient source inside "quotation marks"...'
-    : 'Optional on-screen scratchpad for drafting or planning your response...';
-
-  return {
-    btnHtml: `
-      <button type="button" class="hh-s5-pill-btn hh-s5-draft-btn hh-laptop-only-flex" data-action="toggle-element" data-target-id="ep-draft-${qUid}">
-        <i class="fa-solid fa-pen-to-square" style="color:#475569;" aria-hidden="true"></i>
-        <span>Draft on Screen</span>
-        <i class="fa-solid fa-chevron-down wb-dd-chevron" aria-hidden="true"></i>
-      </button>
-    `,
-    drawerHtml: `
-      <div class="laptop-only-response-box">
-        <div id="ep-draft-${qUid}" class="scaffold-box hh-s5-panel hh-s5-draft-panel no-print" style="display:none;">
-          <div class="hh-s5-drawer-head">
-            <label for="${escStimAttr(qUid)}_input" class="hh-s5-drawer-kicker">On-Screen Practice Scratchpad</label>
-            <span id="${escStimAttr(qUid)}_wordcount" class="hh-s5-wordcount-pill">0 words</span>
-          </div>
-          <textarea
-            id="${escStimAttr(qUid)}_input"
-            class="hh-s5-draft-textarea"
-            rows="5"
-            placeholder="${escStimAttr(placeholder)}"
-            oninput="window.hhUpdateStage5DraftMeta && window.hhUpdateStage5DraftMeta('${escStimAttr(qUid)}', ${checkOcr ? 'true' : 'false'})"
-          ></textarea>
-          <div id="${escStimAttr(qUid)}_trap_alert" class="hh-s5-trap-alert" style="display:none;"></div>
-        </div>
+        ${wbHtml ? `<div class="hh-s5-help-section hh-s5-help-vocab">${wbHtml}</div>` : ''}
+        ${planHtml ? `<div class="hh-s5-help-section hh-s5-help-plan">${planHtml}</div>` : ''}
       </div>
     `,
   };
@@ -737,46 +665,48 @@ function renderSingleQuestionStrip({
   }
 
   const stemSummaryHtml = cleanStemForStripSummary(q.question);
-  const wordBankUi = renderStage5WordBankDrawer(q, qUid, lesson, embeddedStim, isKs3);
-  const planningUi = renderStage5PlanningDrawer(q, qUid, unitId, boardConfig);
-  const draftUi = renderStage5DraftDrawer(q, qUid, boardConfig);
+  const supportUi = renderStage5SupportDrawer(
+    q,
+    qUid,
+    unitId,
+    lesson,
+    embeddedStim,
+    boardConfig,
+    isKs3,
+  );
   const modelBoxHtml = renderStage5ModelDrawer(q, qUid, unitId, boardConfig, formatBoldFn);
   const hasAnyModel = Boolean(modelBoxHtml);
   const timerBarHtml = isGCSE ? renderInlineTaskTimerBarHTML(qUid, q.targetMins) : '';
 
   const mockPdfLinkHtml =
     q._isExtraMock && q.pdfUrl && String(q.pdfUrl).includes('/mocks/')
-      ? `<a href="${getAssetUrl(q.pdfUrl)}" target="_blank" rel="noopener noreferrer" class="hh-s5-pill-btn">
+      ? `<a href="${getAssetUrl(q.pdfUrl)}" target="_blank" rel="noopener noreferrer" class="hh-s5-ghost-btn" title="Open Mock Paper PDF">
           <i class="fa-regular fa-file-pdf" style="color:#dc2626;" aria-hidden="true"></i>
-          <span>Mock PDF</span>
+          <span>PDF</span>
         </a>`
       : '';
 
-  const leftTools = [wordBankUi.btnHtml, planningUi.btnHtml, draftUi.btnHtml]
-    .filter(Boolean)
-    .join('');
-
   const actionBarHtml = `
     <div class="wb-unified-control-bar hh-s5-toolbar no-print">
-      ${leftTools ? `<div class="hh-s5-toolbar-group">${leftTools}</div>` : ''}
+      ${supportUi.btnHtml ? `<div class="hh-s5-toolbar-group">${supportUi.btnHtml}</div>` : ''}
       <div class="hh-s5-toolbar-group hh-s5-toolbar-right">
         ${
           isGCSE
-            ? `<button type="button" class="hh-s5-pill-btn" onclick="window.toggleExamCardTimer('${qUid}', ${q.targetMins})">
+            ? `<button type="button" class="hh-s5-ghost-btn" onclick="window.toggleExamCardTimer('${qUid}', ${q.targetMins})" title="Start ${q.targetMins}-minute countdown timer" aria-label="Start ${q.targetMins}-minute countdown timer">
                 <i class="fa-regular fa-clock" style="color:#2563eb;" aria-hidden="true"></i>
-                <span>Timer (${q.targetMins}m)</span>
+                <span>${q.targetMins}m</span>
               </button>
-              <button type="button" class="hh-s5-pill-btn" onclick="window.openExamCardProjector('${qUid}')">
-                <i class="fa-solid fa-expand" style="color:#475569;" aria-hidden="true"></i>
-                <span>Projector</span>
+              <button type="button" class="hh-s5-ghost-btn hh-s5-icon-btn" onclick="window.openExamCardProjector('${qUid}')" title="Open in Classroom Projector" aria-label="Open in Classroom Projector">
+                <i class="fa-solid fa-expand" aria-hidden="true"></i>
               </button>`
             : ''
         }
+        ${isGCSE && hasAnyModel ? `<span class="hh-s5-toolbar-sep" aria-hidden="true"></span>` : ''}
         ${
           hasAnyModel
-            ? `<button type="button" id="exam-model-btn-${qUid}" class="hh-s5-pill-btn hh-s5-pill-btn-model" onclick="window.toggleExamCardModelAnswer('${qUid}')">
+            ? `<button type="button" id="exam-model-btn-${qUid}" class="hh-s5-pill-btn hh-s5-pill-btn-model" data-label-show="Model Answer" data-label-hide="Hide Model" onclick="window.toggleExamCardModelAnswer('${qUid}')">
                 <i class="fa-regular fa-eye" style="color:#059669;" aria-hidden="true"></i>
-                <span>Model Answer &amp; Mark Scheme</span>
+                <span>Model Answer</span>
               </button>`
             : ''
         }
@@ -798,14 +728,12 @@ function renderSingleQuestionStrip({
             <span class="hh-s5-chevron" aria-hidden="true"><i class="fa-solid fa-chevron-right"></i></span>
             <span class="wb-tariff-pill">${escHtml(q.pillLabel)}</span>
             <span class="wb-origin-pill ${legacyPillHook}" title="${escStimAttr(isCoreWorkbook && exerciseBookOn ? 'Core Lesson Exam Question' : q.workbook_badge || '')}">
-              <i class="fa-solid ${originIcon}" aria-hidden="true"></i> ${escHtml(isCoreWorkbook && exerciseBookOn ? 'Core Question' : q.originShort)}
+              <i class="fa-solid ${originIcon}" aria-hidden="true"></i> ${escHtml(isCoreWorkbook && exerciseBookOn ? 'Core Question' : q.originShort)}${isGCSE && q.targetMins ? ` <span class="hh-s5-meta-dot" aria-hidden="true">&middot;</span> ${q.targetMins} min` : ''}
             </span>
           </div>
           <span class="wb-stem-preview wb-strip-stem">${stemSummaryHtml}</span>
         </div>
-        <div class="wb-strip-right">
-          <span class="wb-mins-pill"><i class="fa-regular fa-clock" aria-hidden="true"></i> ${q.targetMins}m</span>
-        </div>
+        <div class="wb-strip-right"></div>
       </summary>
       <div class="wb-strip-body">
         ${embeddedStim.html}
@@ -813,9 +741,7 @@ function renderSingleQuestionStrip({
           ${bulletHtml}
           ${followUpTemplateHtml}
           ${actionBarHtml}
-          ${wordBankUi.drawerHtml}
-          ${planningUi.drawerHtml}
-          ${draftUi.drawerHtml}
+          ${supportUi.drawerHtml}
           ${timerBarHtml}
           ${modelBoxHtml}
         </div>
