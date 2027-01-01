@@ -14,13 +14,13 @@
       .sea-lbl-xs { font-family: Georgia, 'Times New Roman', serif; font-size: 9px; font-style: italic; font-weight: 700; fill: #0369a1; opacity: 0.92; paint-order: stroke fill; stroke: rgba(255,255,255,0.88); stroke-width: 2.2px; stroke-linejoin: round; }
       .riv-lbl { font-family: Georgia, 'Times New Roman', serif; font-size: 8.8px; font-style: italic; font-weight: 700; fill: #0284c7; paint-order: stroke fill; stroke: rgba(255,255,255,0.92); stroke-width: 2.5px; stroke-linejoin: round; }
       .lbl-eng { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 10.8px; font-weight: 900; fill: #1e3a8a; letter-spacing: 1.3px; paint-order: stroke fill; stroke: rgba(255,255,255,0.94); stroke-width: 3.4px; stroke-linejoin: round; }
-      .lbl-sct { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 10.4px; font-weight: 900; fill: #92400e; letter-spacing: 1.2px; paint-order: stroke fill; stroke: rgba(255,255,255,0.94); stroke-width: 3.4px; stroke-linejoin: round; }
+      .lbl-sct { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 10.4px; font-weight: 900; fill: #92400e; letter-spacing: 1.2px; paint-order: stroke fill; stroke: #ffffff; stroke-width: 4px; stroke-linejoin: round; }
       .lbl-fra { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 11.4px; font-weight: 900; fill: #881337; letter-spacing: 1.6px; paint-order: stroke fill; stroke: rgba(255,255,255,0.94); stroke-width: 3.5px; stroke-linejoin: round; }
       .lbl-esp { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 10.4px; font-weight: 900; fill: #9a3412; letter-spacing: 1.3px; paint-order: stroke fill; stroke: rgba(255,255,255,0.94); stroke-width: 3.4px; stroke-linejoin: round; }
       .lbl-irl { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 9.8px; font-weight: 800; fill: #0c4a6e; letter-spacing: 1.1px; paint-order: stroke fill; stroke: rgba(255,255,255,0.94); stroke-width: 3.2px; stroke-linejoin: round; }
       .lbl-ctx { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 9.6px; font-weight: 800; fill: #64748b; letter-spacing: 1.4px; paint-order: stroke fill; stroke: rgba(255,255,255,0.9); stroke-width: 3px; stroke-linejoin: round; }
       .lbl-ctx-sm { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 8.4px; font-weight: 800; fill: #64748b; letter-spacing: 0.9px; paint-order: stroke fill; stroke: rgba(255,255,255,0.9); stroke-width: 2.8px; stroke-linejoin: round; }
-      .lbl-sub { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 7.7px; font-weight: 700; fill: #334155; letter-spacing: 0.15px; paint-order: stroke fill; stroke: rgba(255,255,255,0.94); stroke-width: 2.6px; stroke-linejoin: round; }
+      .lbl-sub { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 7.7px; font-weight: 700; fill: #334155; letter-spacing: 0.15px; paint-order: stroke fill; stroke: #ffffff; stroke-width: 3.6px; stroke-linejoin: round; }
       .city-lbl { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 8.8px; font-weight: 700; fill: #0f172a; paint-order: stroke fill; stroke: rgba(255,255,255,0.96); stroke-width: 3px; stroke-linejoin: round; }
       .city-lbl-maj { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 9.6px; font-weight: 800; fill: #0f172a; paint-order: stroke fill; stroke: rgba(255,255,255,0.96); stroke-width: 3.4px; stroke-linejoin: round; }
       .ev-red { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 9.0px; font-weight: 800; fill: #9f1239; paint-order: stroke fill; stroke: rgba(255,255,255,0.96); stroke-width: 3.2px; stroke-linejoin: round; }
@@ -148,7 +148,7 @@
     <g class="grat-lbl">
       <text data-check-box="1" x="361.8" y="72" text-anchor="middle">12°W</text>
       <text data-check-box="1" x="426.5" y="72" text-anchor="middle">8°W</text>
-      <text data-check-box="1" x="490.6" y="72" text-anchor="middle">4°W</text>
+      <text data-check-box="1" x="505" y="70" text-anchor="middle">4°W</text>
       <text data-check-box="1" x="554.4" y="72" text-anchor="middle">0°</text>
       <text data-check-box="1" x="618.4" y="72" text-anchor="middle">4°E</text>
       <text data-check-box="1" x="682.8" y="72" text-anchor="middle">8°E</text>
@@ -167,7 +167,8 @@
     <text data-check-box="1" x="726.6" y="397.6" text-anchor="middle" class="riv-lbl" transform="rotate(72 726.6 397.6)">R. Rhine</text>
     <text data-check-box="1" x="635.1" y="196.3" text-anchor="middle" class="ev-red"><tspan x="635.1" dy="0">‘AULD ALLIANCE’</tspan><tspan x="635.1" dy="10" class="ev-sub">French Sea Link to Scotland</tspan></text>
     <text data-check-box="1" x="526.3" y="269.4" text-anchor="middle" class="lbl-eng"><tspan x="526.3" dy="0">KINGDOM OF</tspan><tspan x="526.3" dy="11">ENGLAND &amp; WALES</tspan><tspan x="526.3" dy="10" class="lbl-sub">(Elizabeth I, Acc. Nov 1558)</tspan></text>
-    <text data-check-box="1" x="432" y="114" text-anchor="middle" class="lbl-sct"><tspan x="432" dy="0">KINGDOM OF SCOTLAND</tspan><tspan x="432" dy="10.8" class="lbl-sub">(Mary of Guise)</tspan></text>
+    <line x1="418" y1="115" x2="454" y2="122" stroke="#b45309" stroke-width="1.2" stroke-dasharray="3,2" />
+    <text data-check-box="1" x="358" y="112" text-anchor="middle" class="lbl-sct"><tspan x="358" dy="0">KINGDOM OF SCOTLAND</tspan><tspan x="358" dy="10.8" class="lbl-sub">(Mary of Guise)</tspan></text>
     <text data-check-box="1" x="403" y="261.3" text-anchor="middle" class="lbl-irl"><tspan x="403" dy="0">IRELAND</tspan><tspan x="403" dy="10.2" class="lbl-sub">(Lordship / Gaelic Lords)</tspan></text>
     <text data-check-box="1" x="606.6" y="466.4" text-anchor="middle" class="lbl-fra"><tspan x="606.6" dy="0">KINGDOM OF FRANCE</tspan><tspan x="606.6" dy="10.2" class="lbl-sub">(Henry II / Francis II &amp; Guise Faction)</tspan></text>
     <text data-check-box="1" x="474.2" y="596.5" text-anchor="middle" class="lbl-esp"><tspan x="474.2" dy="0">KINGDOM OF SPAIN</tspan><tspan x="474.2" dy="10.2" class="lbl-sub">(King Philip II • Catholic Superpower)</tspan></text>

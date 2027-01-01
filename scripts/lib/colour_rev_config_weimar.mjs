@@ -398,7 +398,7 @@ async function renderWeimarCustomPage(slot, pgNo, h) {
               <ul>
                 <li><b>Ebert–Groener Pact (Nov 1918):</b> Army backed the Republic against the Spartacists.</li>
                 <li><b>Workers&rsquo; general strike (Mar 1920):</b> Cut power and water to defeat the Kapp Putsch.</li>
-                <li><b>Stresemann&rsquo;s Rentenmark (Nov 1923):</b> Halted hyperinflation and ended Ruhr resistance.</li>
+                <li><b>Stresemann (Sep–Nov 1923):</b> Called off Ruhr resistance and launched the Rentenmark to halt hyperinflation.</li>
               </ul>
             </div>
             <div class="wng-c-blk" style="--c:#5B2349;--bg:#FAF0F6;">
@@ -1109,7 +1109,7 @@ async function renderWeimarExamPages({ esc, runningChrome, P, CFG, L, edgeStripH
 
             <p><mark class="hl-b">A second reason the Weimar Constitution created weaknesses was Article 48.</mark> This clause allowed the Reich President to suspend civil rights and pass emergency decrees without asking the Reichstag in times of crisis. Although intended as a safety valve, <mark class="hl-y">President Ebert used Article 48 136 times between 1919 and 1925 to handle strikes, uprisings, and hyperinflation.</mark> <mark class="hl-g">Each emergency decree taught voters that parliamentary debate could be bypassed whenever trouble struck. Therefore, Article 48 weakened the Republic because it created a legal shortcut for authoritarian rule that later politicians could exploit.</mark></p>
 
-            <p><mark class="hl-p">A third reason the Constitution weakened the Republic was that it left conservative Kaiser-era elites untouched inside the courts, civil service, and army.</mark> Following the <mark class="hl-y">Ebert–Groener Pact of November 1918, army officers kept their posts in return for loyalty against left-wing revolt, while imperial judges and civil servants also remained untouched.</mark> <mark class="hl-g">When right-wing plotters struck during the Kapp Putsch or Hitler&rsquo;s Munich Putsch in 1923, judges often handed down lenient sentences, whereas left-wing rebels faced harsh punishment. Therefore, protecting these undemocratic institutions weakened faith in equal justice across the Weimar Republic.</mark></p>
+            <p><mark class="hl-p">A third reason the Constitution weakened the Republic was that it left conservative Kaiser-era elites untouched inside the courts, civil service, and army.</mark> Following the <mark class="hl-y">Ebert–Groener Pact of November 1918, army officers kept their posts in return for loyalty against left-wing revolt, while imperial judges and civil servants also remained untouched.</mark> <mark class="hl-g">When right-wing plotters struck during the Kapp Putsch of 1920 or Hitler&rsquo;s Munich Putsch in 1923, judges often handed down lenient sentences, whereas left-wing rebels faced harsh punishment. Therefore, protecting these undemocratic institutions weakened faith in equal justice across the Weimar Republic.</mark></p>
           </div>
 
           <aside class="wm-rail">
@@ -2132,9 +2132,10 @@ export const WEIMAR_COLOUR_CONFIG = {
     33: { q: 'Why did the Depression-era KPD Communist surge indirectly drive middle-class Germans towards the Nazis?', keywords: ['communist takeover'] },
     41: { keywords: ['public panic', 'left'] },
     62: { keywords: ['Law for the Encouragement of Marriage'] },
-    69: { q: 'What was the name of the Nazi teachers’ organisation that 97% of teachers had joined by 1939?', keywords: ['National Socialist Teachers’ League', 'NSLB'] },
+    68: { q: 'What was the name of the Nazi teachers’ organisation that 97% of teachers had joined by 1939?', a: 'The National Socialist Teachers’ League (NSLB)', keywords: ['National Socialist Teachers’ League', 'NSLB'] },
+    69: { keywords: ['Sacked democratic teachers', 'rewrote textbooks', 'race and war'] },
     72: { a: 'Autobahn motorway construction', keywords: ['Autobahn', 'motorway'] },
-    78: { keywords: ['Kristallnacht', 'Night of Broken Glass'] },
+    78: { keywords: ['30,000'] },
   },
   patchQuizSections: (secs) => {
     if (secs?.[0]) {
@@ -3040,7 +3041,7 @@ export const WEIMAR_COLOUR_CONFIG = {
     { name: 'Friedrich Ebert', role: 'SPD President', dates: '1871–1925', ktNum: 1, img: 'images/weimar_nazi_germany/kt1/wng_l01_cameo_friedrich_ebert.jpg', crop: 'top', facts: ['Led 1918 republic & Armistice', 'Ebert–Groener Pact (Nov 1918)', 'Used Article 48 136 times'] },
     { name: 'Marie Juchacz', role: 'SPD Deputy', dates: '1879–1956', ktNum: 1, img: 'images/aqa_germany/ki_marie_juchacz.jpg', crop: 'top', cropBox: [0.06, 0.04, 0.44, 0.42], facts: ['First woman to address parliament', 'Spoke in Weimar (Feb 1919)', 'Symbol of 1919 women’s vote'] },
     { name: 'Walther Rathenau', role: 'Foreign Minister', dates: '1867–1922', ktNum: 1, img: 'images/weimar_nazi_germany/kt1/wng_l02_cameo_walther_rathenau.jpg', crop: 'top', facts: ['Signed Rapallo Treaty (1922)', 'Targeted as Jewish republican', 'Murdered by far-right gunmen'] },
-    { name: 'Gustav Stresemann', role: 'Chancellor & Foreign Minister', dates: '1878–1929', ktNum: 1, img: 'images/weimar_nazi_germany/kt1/wng_l03_b4_stresemann_kellogg_briand_1928.jpg', crop: 'top', cropBox: [0.24, 0.16, 0.25, 0.38], facts: ['Rentenmark (23) & Dawes (24)', 'Locarno (25) & League (26)', 'Died weeks before 1929 Crash'] },
+    { name: 'Gustav Stresemann', role: 'Chancellor & Foreign Min.', dates: '1878–1929', ktNum: 1, img: 'images/weimar_nazi_germany/kt1/wng_l03_b4_stresemann_kellogg_briand_1928.jpg', crop: 'top', cropBox: [0.24, 0.16, 0.25, 0.38], facts: ['Rentenmark (23) & Dawes (24)', 'Locarno (25) & League (26)', 'Died weeks before 1929 Crash'] },
     { name: 'Walter Gropius', role: 'Bauhaus Founder', dates: '1883–1969', ktNum: 1, img: 'images/weimar_nazi_germany/kt1/wng_l04_cameo_walter_gropius_1919.jpg', crop: 'top', facts: ['Led modernist design school', 'Steel/glass Dessau campus (25)', 'Condemned by Nazi critics'] },
     { name: 'Heinrich Brüning', role: 'Chancellor', dates: '1885–1970', ktNum: 2, img: 'images/weimar_nazi_germany/kt2/wng_l2_3_cameo_heinrich_bruning_1931.jpg', crop: 'top', facts: ['Cut benefits; raised taxes', 'Ruled via Article 48 decrees', 'Nicknamed “Hunger Chancellor”'] },
     { name: 'Kurt von Schleicher', role: 'General & Chancellor', dates: '1882–1934', ktNum: 2, img: 'images/upgraded/gcse-p3/weimar_l08_s1_kurt_von_schleicher_1932.jpg', crop: 'top', facts: ['Last Weimar Chancellor (Dec 32)', 'Failed to split Nazi Party', 'Murdered in Long Knives (34)'] },

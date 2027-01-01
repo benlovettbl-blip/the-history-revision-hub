@@ -393,7 +393,7 @@ async function renderEeeCustomPage(slot, pgNo, h) {
           ${renderEeeStudio(esc, [
             ['1 · Sketch', '4-Wheel vs 2-Wheel', 'Draw a tiny side-view of both gun carriages. Label why <b>4 wheels</b> reloaded far faster at Gravelines.', '<b>Link:</b> Broadside fire'],
             ['2 · Speak Aloud', 'Chain of 1588 Defeat', 'Say aloud in 30 seconds: <b>Cadiz (87) &rarr; No Port &rarr; Fireships (7 Aug) &rarr; Gravelines (8 Aug) &rarr; Irish Gales</b>.', '<b>Include:</b> Parma’s 27k'],
-            ['3 · Note', 'Tilbury Speech (18 Aug)', 'Why did Elizabeth ride before 4,000 troops at Tilbury <b>after</b> Gravelines? (Hint: Parma still waited in Flanders.)', '<b>Quote:</b> Heart of a king'],
+            ['3 · Note', 'Tilbury Speech (19 Aug)', 'Why did Elizabeth ride before 4,000 troops at Tilbury <b>after</b> Gravelines? (Hint: Parma still waited in Flanders.)', '<b>Quote:</b> Heart of a king'],
           ], k.main)}
           ${eeeCfFoot(pgNo, 'Deep Dive 2 &middot; &larr; Notes: KT 2.4 (p. 21) &amp; Map 5 (p. 22)', k.main, TOTAL_PAGES)}
         </div>
@@ -416,7 +416,7 @@ async function renderEeeCustomPage(slot, pgNo, h) {
         ${eeeEdge(k.main)}
         <div class="c-inner cw-cf-inner" style="gap:11px;">
           <div class="cw-duo-photos cw-duo-aligned cw-duo-compact">
-            <figure class="cw-c-fig"><div class="cw-fig-slot"><img src="${u1}" alt="Johannes de Witt drawing of the Swan Theatre"></div><figcaption${qr1 ? ' class="has-qr"' : ''}><div><b>Swan Theatre Sketch (1596, visual model only &mdash; do not name in exam):</b> Shows the open pit (1p groundlings) &amp; roofed galleries mirroring Tudor rank inside early London stages.</div>${qr1}</figcaption></figure>
+            <figure class="cw-c-fig"><div class="cw-fig-slot"><img src="${u1}" alt="Johannes de Witt drawing of the Swan Theatre"></div><figcaption${qr1 ? ' class="has-qr"' : ''}><div><b>Swan Theatre Sketch (1596, visual model only &mdash; do not name in exam):</b> Shows the open pit (1d groundlings) &amp; roofed galleries mirroring Tudor rank inside early London stages.</div>${qr1}</figcaption></figure>
             <figure class="cw-c-fig"><div class="cw-fig-slot"><img src="${u2}" alt="Early Southwark Bankside panorama"></div><figcaption><b>Southwark Bankside:</b> Built outside City of London council control &mdash; beside taverns and bear-baiting arenas.</figcaption></figure>
           </div>
 
@@ -425,7 +425,7 @@ async function renderEeeCustomPage(slot, pgNo, h) {
             <tbody>
               <tr><td><b>Noble Home Tutors</b></td><td>Ages 5–14+<br><small>Private</small></td><td>Nobles &amp; gentry (like Elizabeth under <b>Roger Ascham</b>). Boys: Latin, fencing, riding. Girls: music, estates, needlework.</td><td><b>Continuity:</b> Ruling families educated privately apart from commoners.</td></tr>
               <tr><td><b>Petty &amp; Dame Schools</b></td><td>Ages 4–7<br><small>Small fee</small></td><td>Yeomen/merchant boys (petty) &amp; middling girls (dame). Wooden <b>hornbooks</b>, basic reading, writing &amp; simple sums.</td><td><b>Modest change:</b> Protestant Bible reading boosted town literacy slightly.</td></tr>
-              <tr><td><b>Grammar Schools</b></td><td>Ages 10–14<br><small>Fee / rare free</small></td><td>Merchants&rsquo; &amp; craftsmen&rsquo;s sons; <b>6am–5pm</b> Latin, Greek, Scripture &amp; archery. <b>70+ opened</b> in 1560s–70s.</td><td><b>Big urban change:</b> Replaced Church monopoly, though poor boys stayed rare.</td></tr>
+              <tr><td><b>Grammar Schools</b></td><td>Ages 7–14<br><small>Fee / rare free</small></td><td>Merchants&rsquo; &amp; craftsmen&rsquo;s sons; <b>6am–5pm</b> Latin, Greek, Scripture &amp; archery. <b>70+ opened</b> in 1560s–70s.</td><td><b>Big urban change:</b> Replaced Church monopoly, though poor boys stayed rare.</td></tr>
               <tr><td><b>Universities &amp; Inns</b></td><td>Ages 14+<br><small>Wealthy</small></td><td>Oxford, Cambridge (<b>Emmanuel College, 1584</b> for preachers) &amp; London&rsquo;s <b>Inns of Court</b> (law for gentry).</td><td><b>Continuity:</b> Trained elites only; women &amp; labourers excluded.</td></tr>
             </tbody>
           </table>
@@ -436,7 +436,7 @@ async function renderEeeCustomPage(slot, pgNo, h) {
               <ul>
                 <li><b>1572 law:</b> Actors needed a nobleman&rsquo;s licence (e.g. Leicester&rsquo;s Men), pushing troupes into fixed venues.</li>
                 <li><b>Early theatres only:</b> James Burbage built <b>The Theatre (1576)</b>, followed by <b>The Curtain (1577)</b> &amp; Philip Henslowe&rsquo;s <b>The Rose (1587)</b>.</li>
-                <li><b>Mixed crowds (~2,000):</b> Standing pit <b>1p</b>; galleries higher prices; Puritans blamed plague, sin &amp; disorder.</li>
+                <li><b>Mixed crowds (~2,000):</b> Standing pit <b>1d</b>; galleries higher prices; Puritans blamed plague, sin &amp; disorder.</li>
               </ul>
             </div>
             <div class="cw-c-blk" style="--c:var(--kt1);--bg:#EEF6F3;">
@@ -614,7 +614,7 @@ async function renderEeeCustomPage(slot, pgNo, h) {
       ['3 · Ridolfi vs Throckmorton vs Babington', 'Lock years tightly: <b>Ridolfi (1571)</b> = Norfolk/banker; <b>Throckmorton (1583)</b> = French Guise/Mendoza; <b>Babington (1586)</b> = 6 killers &amp; beer-barrel code crack.'],
       ['4 · Cadiz vs Armada Date Mix-Up', '<b>Cadiz was April 1587</b> (“singeing the King’s beard”, ~30 ships). The <b>Armada sailed July–August 1588</b> (fireships 7 Aug, Gravelines 8 Aug).'],
       ['5 · Only Blaming the Wind in 1588', 'Atlantic gales wrecked ~25+ ships off Ireland <i>after</i> fireships broke the crescent and English culverins outgunned Spain at Gravelines.'],
-      ['6 · Calling Theatre “All Rich” or “All Poor”', 'Early playhouses (<i>The Theatre</i> 1576, <i>Curtain</i> 1577, <i>Rose</i> 1587) held <b>2,000 mixed Londoners</b> &mdash; yet 1p pit vs dear galleries still mirrored rank.'],
+      ['6 · Calling Theatre “All Rich” or “All Poor”', 'Early playhouses (<i>The Theatre</i> 1576, <i>Curtain</i> 1577, <i>Rose</i> 1587) held <b>2,000 mixed Londoners</b> &mdash; yet 1d pit vs dear galleries still mirrored rank.'],
     ];
     return `
     <section class="page ${sideCls} cf-page" data-page="${pgNo}" data-kind="custom-focus" style="--c:${k.main};--w:${k.wash};--b:${k.border};">
@@ -735,7 +735,7 @@ async function renderEeeExamPages(h) {
           <div class="cw-c-blk" style="--c:${P.kt[1].main};--bg:${P.kt[1].wash};">
             <h3>6 Classic Mark Caps to Avoid</h3>
             <ul>
-              <li><b>1. Only using 2 bullets:</b> Always add your own 3rd aspect in Q2 &amp; Q3/Q4 to pass Level 3/4.</li>
+              <li><b>1. Only using 2 bullets:</b> Always add your own 3rd aspect in Q2 &amp; Q3/Q4 to reach Level 4.</li>
               <li><b>2. Narrative storytelling:</b> Explaining <i>why</i> beats listing events chronologically.</li>
               <li><b>3. Fence-sitting conclusions:</b> Weigh the decisive factor instead of saying &ldquo;both mattered equally&rdquo;.</li>
               <li><b>4. Answering both Q3 &amp; Q4:</b> Circle ONE question letter before starting.</li>
@@ -915,7 +915,7 @@ async function renderEeeExamPages(h) {
             <thead><tr><th style="width:15%;">Score</th><th style="width:42%;">Weak Answer (1 / 2 or 0 / 2)</th><th>Why Our Model Scores 2 / 2</th></tr></thead>
             <tbody>
               <tr><td><b style="color:#92400E;">1 / 2</b></td><td>&ldquo;Elizabeth passed the Act of Supremacy so she was Head of the Church.&rdquo; <i>(Wrong title &ldquo;Head&rdquo;; thin detail.)</i></td><td>Correctly names <b>Supreme Governor</b>, May 1559, and the <b>Oath of Supremacy</b> penalty.</td></tr>
-              <tr><td><b style="color:#92400E;">1 / 2</b></td><td>&ldquo;Theatre became popular because both rich and poor people liked watching plays.&rdquo; <i>(Vague &mdash; zero named playhouse or price.)</i></td><td>Names <b>James Burbage</b>, <b>The Theatre (1576)</b>, <b>Shoreditch</b>, <b>1p pit</b> &amp; covered galleries.</td></tr>
+              <tr><td><b style="color:#92400E;">1 / 2</b></td><td>&ldquo;Theatre became popular because both rich and poor people liked watching plays.&rdquo; <i>(Vague &mdash; zero named playhouse or price.)</i></td><td>Names <b>James Burbage</b>, <b>The Theatre (1576)</b>, <b>Shoreditch</b>, <b>1d pit</b> &amp; covered galleries.</td></tr>
             </tbody>
           </table>
         </div>
@@ -937,7 +937,7 @@ async function renderEeeExamPages(h) {
             <h3>Alternative Full-Mark Q1(b) Features</h3>
             <ul>
               <li><b>1572 licensing law:</b> Forced acting troupes to gain a nobleman&rsquo;s patronage (such as Leicester&rsquo;s Men), separating legal actors from vagabonds.</li>
-              <li><b>Mixed ~2,000 London audiences:</b> Workers stood in the open yard for 1p alongside gentry seated in covered galleries &mdash; mirroring Tudor rank.</li>
+              <li><b>Mixed ~2,000 London audiences:</b> Workers stood in the open yard for 1d alongside gentry seated in covered galleries &mdash; mirroring Tudor rank.</li>
               <li><b>Puritan &amp; City opposition:</b> Aldermen and Puritans warned playhouses encouraged crime, laziness &amp; plague, yet Elizabeth&rsquo;s support kept stages open.</li>
             </ul>
           </div>
@@ -1953,7 +1953,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
       ['1571–87', '3 Plots & Death', ['Ridolfi, Throckmorton & Babington', 'Beheaded 8 Feb 1587']],
       ['1585–87', 'War & Cadiz', ['Nonsuch (7,400); Dudley', '~30 ships burned at Cadiz']],
       ['AUG 1588', 'Armada Victory', ['Fireships & Gravelines', 'Gales wreck 25+ off Ireland']],
-      ['1558–88', 'Schools & Stage', ['70+ grammar schools', 'The Theatre (1576), 1p pit']],
+      ['1558–88', 'Schools & Stage', ['70+ grammar schools', 'The Theatre (1576), 1d pit']],
       ['1563–76', 'Poor Laws', ['Pop 3→4m; enclosure', '1572 rate; 1576 work']],
       ['1577–80', 'Drake’s Globe', ['Mercator & race galleons', '£400k silver; 4,700%']],
       ['1584–88', 'Virginia Fails', ['108 men; Wingina killed', '115 colonists; 1588 delay']],
@@ -1995,7 +1995,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
     ['Sep 1580', 'Drake returns with £400k silver; Philip takes Portugal'],
     ['1581', 'Recusancy fines hit £20/month; Drake knighted'],
     ['1583', 'Throckmorton Plot caught; envoy Mendoza expelled'],
-    ['1584', 'Raleigh Virginia patent; Bond of Association (KT 3)'],
+    ['1584', 'Raleigh Virginia patent (KT 3); Bond of Association (KT 2)'],
     ['Apr 1585', '108 men sail to Roanoke; The Tiger spoils seed (KT 3)'],
     ['Aug 1585', 'Treaty of Nonsuch sends 7,400 men after Antwerp falls'],
     ['1586', 'Dudley Governor-General; Babington cipher cracked (Jul)'],
@@ -2233,21 +2233,21 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
     // p. 36 (indices 0..7 matching whos_who_audio/eee.json!)
     { name: 'Queen Elizabeth I', dates: 'Reigned 1558–1603', ktNum: 1, role: 'Queen of England', img: 'images/queen_elizabeth_i.jpg', crop: 'top', facts: ['1559 Religious Settlement', 'Refused marriage; kept power', 'Defeated 1588 Spanish Armada'] },
     { name: 'Queen Mary I', dates: 'Reigned 1553–58', ktNum: 1, role: 'Older Half-Sister', img: 'images/queen_mary_i_mary_tudor.jpg', crop: 'top', facts: ['Restored Rome; burned ~300', 'Wed Philip II of Spain', 'Lost Calais & left £300k debt'] },
-    { name: 'Sir William Cecil', dates: '1520–1598', ktNum: 1, role: 'Lord Burghley · Chief Minister', img: 'images/sir_william_cecil_lord_burghley.jpg', crop: 'top', facts: ['Shaped 1559 Injunctions', 'Served Elizabeth 40 years', 'Drafted 1584 Bond of Association'] },
+    { name: 'Sir William Cecil', dates: '1520–1598', ktNum: 1, role: 'Lord Burghley', img: 'images/sir_william_cecil_lord_burghley.jpg', crop: 'top', facts: ['Shaped 1559 Injunctions', 'Served Elizabeth 40 years', 'Drafted 1584 Bond of Association'] },
     { name: 'Robert Dudley', dates: '1532–1588', ktNum: 2, role: 'Earl of Leicester', img: 'images/robert_dudley_earl_of_leicester.jpg', crop: 'top', facts: ['Court favourite; exposed 1569 plot', '1586 Dutch Governor-General', 'Held Ostend; resigned 1587'] },
     { name: 'Mary, Queen of Scots', dates: '1542–1587', ktNum: 1, role: 'Rival Catholic Heir', img: 'images/mary_queen_of_scots_mary_stuart.jpg', crop: 'top', facts: ['Fled Scotland to Cumbria (1568)', 'Focus of 1569–86 plots', 'Beheaded 8 Feb 1587'] },
-    { name: 'Duke of Norfolk', dates: '1538–1572', ktNum: 1, role: 'Thomas Howard', img: 'images/the_duke_of_norfolk_thomas_howard.jpg', crop: 'top', facts: ['England’s senior nobleman', 'Sought to wed Mary Stuart (1569)', 'Executed for Ridolfi Plot (1572)'] },
+    { name: 'Duke of Norfolk', dates: '1536–1572', ktNum: 1, role: 'Thomas Howard', img: 'images/the_duke_of_norfolk_thomas_howard.jpg', crop: 'top', facts: ['England’s senior nobleman', 'Sought to wed Mary Stuart (1569)', 'Executed for Ridolfi Plot (1572)'] },
     { name: 'Sir Francis Walsingham', dates: 'c.1532–1590', ktNum: 2, role: 'Secretary & Spymaster', img: 'images/sir_francis_walsingham.jpg', crop: 'top', facts: ['Ran paid spy rings across Europe', 'Exposed Throckmorton (1583)', 'Sprang 1586 Babington trap'] },
     { name: 'Anthony Babington', dates: '1561–1586', ktNum: 2, role: 'Catholic Conspirator', img: 'images/upgraded/gcse-med-eee/eee_anthony_babington_portrait.jpg', crop: 'top', facts: ['Led 1586 plot to kill Queen', 'Used smuggled beer-barrel mail', 'Executed; sealed Mary’s doom'] },
     // p. 37 (indices 8..15 matching whos_who_audio/eee.json!)
-    { name: 'King Philip II of Spain', dates: 'Reigned 1556–98', ktNum: 2, role: 'Ruler of Spain & Empire', img: 'images/king_philip_ii_of_spain.jpg', crop: 'top', facts: ['Ruled Antwerp & Americas', 'Backed plots & seized Portugal (1580)', 'Launched 1588 Spanish Armada'] },
+    { name: 'King Philip II of Spain', dates: '1556–98', ktNum: 2, role: 'Ruler of Spain & Empire', img: 'images/king_philip_ii_of_spain.jpg', crop: 'top', facts: ['Ruled Antwerp & Americas', 'Backed plots & seized Portugal (1580)', 'Launched 1588 Spanish Armada'] },
     { name: 'The Duke of Alba', dates: '1507–1582', ktNum: 1, role: 'Spanish General', img: 'images/the_duke_of_alba.jpg', crop: 'top', facts: ['Led 10,000 troops (1567)', 'Shut Antwerp cloth market (1568)', 'Sent zero help in 1569 revolt'] },
     { name: 'The Duke of Parma', dates: '1545–1592', ktNum: 2, role: 'Flanders Commander', img: 'images/the_duke_of_parma.png', crop: 'top', facts: ['Captured Antwerp (1585)', 'Led 27,000 Armada army', 'Trapped without deep port (1588)'] },
     { name: 'Medina Sidonia', dates: '1550–1615', ktNum: 2, role: 'Armada Commander', img: 'images/the_duke_of_medina_sidonia.jpg', crop: 'top', facts: ['Seasick; zero naval battle skill', 'Bound by Philip’s rigid orders', 'Led 1588 Channel & retreat'] },
     { name: 'Sir John Hawkins', dates: '1532–1595', ktNum: 3, role: 'Navy Designer & Slaver', img: 'images/sir_john_hawkins.JPG', crop: 'top', facts: ['1560s slave-trade voyages', 'Built sleek race-built galleons', 'Armada rear-admiral (1588)'] },
     { name: 'Sir Francis Drake', dates: 'c.1540–1596', ktNum: 3, role: 'Privateer & Vice-Admiral', img: 'images/sir_francis_drake.jpg', crop: 'top', facts: ['Globe 1577–80 (£400k silver)', 'Raided Cadiz (Apr 1587)', 'Vice-Admiral vs Armada (1588)'] },
     { name: 'Sir Walter Raleigh', dates: 'c.1552–1618', ktNum: 3, role: 'Courtier & Coloniser', img: 'images/sir_walter_raleigh.jpg', crop: 'top', facts: ['1584 Virginia royal patent', 'Organised 1585 & 1587 colonies', 'Never sailed to Roanoke himself'] },
-    { name: 'Chief Wingina', dates: 'Died 1 Jun 1586', ktNum: 3, role: 'Secotan Leader (Pemisapan)', img: 'images/chief_wingina.jpg', crop: 'top', facts: ['Initially aided hungry colonists', 'Halted corn after village burned', 'Killed by Ralph Lane (1586)'] },
+    { name: 'Chief Wingina', dates: 'Died Jun 1586', ktNum: 3, role: 'Secotan Leader', img: 'images/chief_wingina.jpg', crop: 'top', facts: ['Initially aided hungry colonists', 'Halted corn after village burned', 'Killed by Ralph Lane (1586)'] },
   ],
 
   perspectiveLabels: {
@@ -2795,11 +2795,11 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
           b: [
             '**No way back:** South-west gales blocked the Channel; short of food (rotten green-oak casks) & anchors, Spain fled round **Scotland & Ireland**.',
             '**Heavy wrecks:** Wild storms smashed **25+ ships off Ireland**; barely **67 ships** limped back to Spain.',
-            '**Tilbury (18 Aug):** Elizabeth rallied 4,000 soldiers (*“heart and stomach of a king”*); medals declared *“God blew, and they were scattered”*.',
+            '**Tilbury (19 Aug):** Elizabeth rallied 4,000 soldiers (*“heart and stomach of a king”*); medals declared *“God blew, and they were scattered”*.',
           ],
         },
       ],
-      chron: [['May 1588', 'Leaves Lisbon (130)'], ['29 Jul 88', 'Spotted off Lizard'], ['7 Aug 88', '8 Calais fireships'], ['8 Aug 88', 'Gravelines (8-hr fight)'], ['18 Aug 88', 'Tilbury speech'], ['Sep 1588', '~67 ships reach Spain']],
+      chron: [['May 1588', 'Leaves Lisbon (130)'], ['29 Jul 88', 'Spotted off Lizard'], ['7 Aug 88', '8 Calais fireships'], ['8 Aug 88', 'Gravelines (8-hr fight)'], ['19 Aug 88', 'Tilbury speech'], ['Sep 1588', '~67 ships reach Spain']],
       pov: [
         ['Elizabeth’s propaganda credited divine favour (“Protestant Wind”) while praising Howard, Drake & Hawkins.', 'Naval victory proved England’s race-built ships and flexible captains outperformed rigid royal orders.'],
         ['Spanish commanders blamed Atlantic gales, poor charts, rotten Cadiz barrels & impossible Flemish timing.', 'Medina Sidonia stressed he had warned Philip II beforehand that he lacked naval experience.'],
@@ -2831,7 +2831,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
       flow: [
         { k: 'Home', t: '**Noble tutors (Ascham)**; **hornbooks** in petty/dame' },
         { k: 'Schools', t: '**70+ grammar schools** + **Emmanuel College (1584)**' },
-        { k: 'Stages', t: '**1572 licence** → **The Theatre (1576)**, **1p pit**' },
+        { k: 'Stages', t: '**1572 licence** → **The Theatre (1576)**, **1d pit**' },
         { k: 'Limits', t: '**30% M / 10% W** literate; **rank-divided sports**' },
       ],
       sections: [
@@ -2862,7 +2862,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
       ],
       chron: [['1560s–70s', '70+ grammar schools'], ['1572', 'Actor licensing Act'], ['1576', 'The Theatre opened'], ['1577', 'The Curtain opened'], ['1584', 'Emmanuel College'], ['1587', 'The Rose opened']],
       pov: [
-        ['Elizabeth & merchants saw new grammar schools and theatres as proud signs of English learning & trade.', 'Workers gained cheap 1p afternoon entertainment alongside nobles watching from galleries.'],
+        ['Elizabeth & merchants saw new grammar schools and theatres as proud signs of English learning & trade.', 'Workers gained cheap 1d afternoon entertainment alongside nobles watching from galleries.'],
         ['Puritans condemned theatres for spreading plague, pickpocketing, swearing & Sunday laziness.', 'Farm labourers’ children worked fields from age six — rarely seeing schools or London stages.'],
       ],
       sig: [
@@ -2870,10 +2870,10 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
         'Strictly cite **1576, 1577 & 1587 theatres** — never post-1588 Bankside buildings (→ VF 3 p. 25).',
       ],
       figures: [['Roger Ascham', 'Elizabeth’s home tutor'], ['James Burbage', 'Built The Theatre (1576)'], ['Bess of Hardwick', 'Tudor noble patron']],
-      terms: [['Hornbook', 'Horn-covered letter board'], ['Grammar school', '6am–5pm boys’ school'], ['Inns of Court', 'London law colleges'], ['Groundlings', '1p pit spectators'], ['Real tennis', 'Indoor noble sport'], ['Bear-baiting', 'Shared blood pastime']],
+      terms: [['Hornbook', 'Horn-covered letter board'], ['Grammar school', '6am–5pm boys’ school'], ['Inns of Court', 'London law colleges'], ['Groundlings', '1d pit spectators'], ['Real tennis', 'Indoor noble sport'], ['Bear-baiting', 'Shared blood pastime']],
       stats: [['70+', 'new grammar schools'], ['30%/10%', 'male / female literacy'], ['2,000', 'playhouse capacity']],
       studio: [
-        ['1 · Sketch', 'pencil', 'Change vs Continuity T', 'Left: **70+ schools · The Theatre (76) · 1p pit**. Right: **30%/10% · field work · hunting**.', '**Check:** Rank stayed'],
+        ['1 · Sketch', 'pencil', 'Change vs Continuity T', 'Left: **70+ schools · The Theatre (76) · 1d pit**. Right: **30%/10% · field work · hunting**.', '**Check:** Rank stayed'],
         ['2 · Speak Aloud', 'speech', 'Puritans vs Queen', 'Give 2 reasons aloud why **Puritans hated playhouses** and 1 reason **they stayed open**.', '**Include:** Plague & patron'],
         ['3 · Judge', 'scale', 'Did Most Lives Change?', 'Write 2 balanced sentences judging whether **townsfolk** or **rural poor** felt change.', '**Next:** VF 3 (p. 25)'],
       ],
@@ -3050,7 +3050,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
         'Proves failure came from **planning flaws, ruined seed, wrong recruits & violence** — not barren land.',
         'Shows how the **1588 Spanish Armada** directly doomed the 1587 family settlement (→ Map 7 p. 31 · VF 4 p. 32).',
       ],
-      figures: [['Walter Raleigh', '1584 Virginia patent'], ['Chief Wingina', 'Secotan leader killed 86'], ['John White', 'Artist; 1587 governor']],
+      figures: [['Walter Raleigh', '1584 Virginia patent'], ['Chief Wingina', 'Secotan leader killed 1586'], ['John White', 'Artist; 1587 governor']],
       terms: [['Patent', 'Royal colonising licence'], ['The Tiger', '1585 supply flagship'], ['Outer Banks', 'Shallow sandbar coast'], ['Algonquian', 'Secotan / Croatoan hosts'], ['Virginia Dare', 'Born 18 Aug 1587'], ['CROATOAN', '1590 carved post clue']],
       stats: [['108', '1585 men (few farmers)'], ['115', '1587 settlers (incl. families)'], ['3 yrs', 'Armada supply delay']],
       studio: [
@@ -3134,6 +3134,10 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
     lesson_3_1: 'EXAM-WINDOW / FORWARD LINK',
     lesson_3_2: 'EXAM-WINDOW / FORWARD LINK',
   },
+  applyRecapPatchesToVerdict: true,
+  recapPatches: [
+    [/built national care/gi, 'built compulsory parish care'],
+  ],
   patchRecapObject: (recap, topicId) => {
     const pairsByTopic = {
       lesson_1_2: [
@@ -3167,7 +3171,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
         ['Second offence: death', 'Third offence: death'],
         ['death for a second offence', 'prison for a second offence and death for a third'],
         ['Bridewells Replaced the Rope', 'Bridewells Alongside 1572 Penalties'],
-        ['Punishments lingered — 1572 and 1576 built national care', 'Punishments lingered, yet 1572 and 1576 built national care'],
+        ['Punishments lingered — 1572 and 1576 built national care', 'Punishments lingered, yet 1572 and 1576 built compulsory parish care'],
       ],
       lesson_3_3: [
         ['seizing the silver galleon Cacafuego in 1579 for £400,000 in plunder and a 4,700% return for backers.', 'seizing the silver galleon Cacafuego in 1579 and returning in 1580 with £400,000 in total plunder and a 4,700% return for backers.'],
@@ -3202,7 +3206,9 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
     15: { q: 'How did the Duke of Alba retaliate in the Netherlands after Elizabeth impounded Spanish silver ships in 1568?', a: 'He imposed a total trade embargo shutting Antwerp to English cloth.' },
     18: { q: 'Which 1560 treaty ended French troop garrisons inside Scotland, easing the immediate northern Auld Alliance threat?', a: 'The Treaty of Edinburgh (1560)' },
     24: { q: 'In which Northamptonshire fortress was Mary, Queen of Scots, put on trial in October 1586 and executed in February 1587?', a: 'Fotheringhay Castle' },
-    37: { q: 'Why did English victory over the Spanish Armada owe more than bad weather alone?', a: 'Nimble ships, rapid gunnery, fireships, and flawed plans drove Spain into fatal Atlantic storms.' },
+    37: { q: 'Why was English victory over the Spanish Armada due to more than bad weather alone?', a: 'Nimble ships, rapid gunnery, fireships, and flawed plans drove Spain into fatal Atlantic storms.' },
+    52: { q: 'What lucrative transatlantic trade did John Hawkins enter in the 1560s, sparking early clashes with Spain?' },
+    53: { q: 'Which single ship from Drake’s five-vessel expedition survived the Pacific storms to complete the circumnavigation in 1580?' },
     72: { q: 'How did King Philip II treat England’s August 1585 Treaty of Nonsuch following his May 1585 seizure of English merchant ships?', a: 'He treated it as open war and accelerated Armada invasion plans.' },
     78: { q: 'Which more stable navigational instrument, alongside the brass astrolabe, helped mariners measure latitude at sea?', a: 'Marine quadrants' },
   },
@@ -3376,7 +3382,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
             { tag: 'STAGE 3 · LIMITS', prompt: 'Literacy & Rank', cue: '30% M / 10% W; sports' },
           ],
           linkPrompt: 'Link → How did playhouses bring change yet still preserve Tudor rank?',
-          wordBank: ['Roger Ascham', '70+ grammar schools', '30% M / 10% W', '1572 licence Act', 'The Theatre (1576)', '1p pit / galleries'],
+          wordBank: ['Roger Ascham', '70+ grammar schools', '30% M / 10% W', '1572 licence Act', 'The Theatre (1576)', '1d pit / galleries'],
         },
       ],
     },

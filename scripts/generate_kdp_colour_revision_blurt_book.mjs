@@ -1303,7 +1303,7 @@ body.theme-c .run-foot .rf-pg { background: var(--navy); color: #FFFFFF; padding
 .akx-page .ak2-grid { gap: 16px; margin-top: 0; }
 .akx-page .ak2-col { border-top: none; border: 1px solid var(--b); border-radius: 8px; overflow: hidden; background: #FFFFFF; }
 .akx-page .ak2-hdr { display: flex; justify-content: space-between; align-items: center; gap: 8px; background: linear-gradient(125deg, var(--c) 0%, color-mix(in srgb, var(--c) 70%, #0F172A) 100%); border-bottom: none; padding: 7px 10px; margin-bottom: 0; }
-.akx-page .ak2-hdr b { color: #FFFFFF; font-size: 10px; letter-spacing: 0.05em; }
+.akx-page .ak2-hdr b { color: #FFFFFF; font-size: 9.1px; letter-spacing: 0.02em; }
 .akx-page .ak2-hdr span { color: #FDE68A; font-size: 9.2px; font-weight: 700; white-space: nowrap; }
 .akx-page .ak2-list { justify-content: stretch; }
 .akx-page .ak2-row { flex: 1 1 auto; align-items: center; grid-template-columns: 24px 1fr; padding: 2px 8px 2px 6px; font-size: 10.2px; line-height: 1.24; border-bottom: 0.6px solid #EDF1F6; }
@@ -1636,8 +1636,8 @@ body.theme-c .run-foot .rf-pg { background: var(--navy); color: #FFFFFF; padding
 .atlas-key-badge b { font-size: 9.6px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--c); display: block; margin-bottom: 1px; }
 .atlas-comp { flex: 1 1 auto; min-height: 0; display: grid; grid-template-columns: 1.05fr 1fr; gap: 18px; margin-top: 10px; align-items: center; }
 .atlas-photo { display: flex; flex-direction: column; align-items: center; }
-.atlas-photo img { width: auto; max-width: 100%; height: auto; max-height: 266px; display: block; margin: 0 auto; background: #fff; border: 0.75px solid #cbd5e1; }
-.atlas-photo figcaption { width: 100%; font-size: 9.8px; line-height: 1.34; color: #475569; padding-top: 5px; border-bottom: 1px solid #e2e8f0; padding-bottom: 5px; }
+.atlas-photo img { width: auto; max-width: 100%; height: auto; max-height: 236px; display: block; margin: 0 auto; background: #fff; border: 0.75px solid #cbd5e1; }
+.atlas-photo figcaption { width: 100%; font-size: 9.8px; line-height: 1.34; color: #475569; padding-top: 5px; border-bottom: 1px solid #e2e8f0; padding-bottom: 7px; }
 .atlas-photo figcaption b { color: var(--c); }
 .atlas-notes { display: flex; flex-direction: column; gap: 10px; }
 .atlas-steps { display: flex; flex-direction: column; gap: 7px; border-top: 1.5px solid var(--c); padding-top: 7px; }
@@ -1655,7 +1655,7 @@ body.theme-c .run-foot .rf-pg { background: var(--navy); color: #FFFFFF; padding
 .atlas-strip-item { background: #fff; border: 0.9px solid #cbd5e1; border-top: 2.5px solid var(--c); padding: 6px 8px; display: flex; flex-direction: column; gap: 2px; }
 .atlas-strip-item b { font-size: 10.2px; font-weight: 800; color: var(--c); line-height: 1.2; }
 .atlas-strip-item span { font-size: 10.0px; line-height: 1.28; color: #1e293b; }
-.atlas-has-strip .atlas-photo img { max-height: 204px; }
+.atlas-has-strip .atlas-photo img { max-height: 192px; }
 .atlas-tbl-wrap { border-top: 1.8px solid var(--c); }
 .atlas-tbl-title { font-size: 9.8px; font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase; color: var(--navy); padding: 5px 0 4px; }
 .atlas-tbl { width: 100%; border-collapse: collapse; font-size: 10.0px; }
@@ -2193,7 +2193,7 @@ mark.hl-g { background: #DCFCE7; }
 
 /* ---- Inside Back Cover (engine hs-ibc + Weimar wng-ibc) ---- */
 .hs-ibc-inner, .wng-ibc-inner { gap: 12px !important; }
-.hs-ibc-rems, .wng-ibc-rems { flex: 1 1 auto; display: grid !important; grid-template-columns: repeat(3, 1fr); gap: 0 !important; align-items: center; background: linear-gradient(125deg, #14233C 0%, #0D1B30 100%); border-left: 5px solid #E5B246; border-radius: 0 12px 12px 0; padding: 14px 16px; }
+.hs-ibc-rems, .wng-ibc-rems { flex: 1 1 auto; display: grid !important; grid-template-columns: repeat(3, 1fr); gap: 0 !important; align-items: start; background: linear-gradient(125deg, #14233C 0%, #0D1B30 100%); border-left: 5px solid #E5B246; border-radius: 0 12px 12px 0; padding: 16px 16px; }
 .hs-ibc-rem, .wng-ibc-rem { background: transparent !important; border: none !important; border-left: 1px solid rgba(255,255,255,0.18) !important; border-radius: 0 !important; padding: 2px 14px !important; }
 .hs-ibc-rem:first-child, .wng-ibc-rem:first-child { border-left: none !important; padding-left: 2px !important; }
 .hs-ibc-rem b, .wng-ibc-rem b { color: #F6CF78 !important; font-size: 17px !important; line-height: 1.22; margin-bottom: 6px !important; }
@@ -3116,7 +3116,7 @@ async function renderVisualTopicPage(t, pgNo, opts = {}) {
     <div class="vj-v">
       <div class="vv-k">&#9733; ${esc(jd.badge || 'Verdict')}</div>
       <div class="vv-h">${esc(CFG.applyRecapPatchesToVerdict && Array.isArray(CFG.recapPatches) ? CFG.recapPatches.reduce((a, [re, rep]) => a.replace(re, rep), String(jd.headline || recap.hookQuestion)) : (jd.headline || recap.hookQuestion))}</div>
-      ${jd.sub ? `<div class="vv-s">${esc(jd.sub)}</div>` : ''}
+      ${jd.sub ? `<div class="vv-s">${esc(CFG.applyRecapPatchesToVerdict && Array.isArray(CFG.recapPatches) ? CFG.recapPatches.reduce((a, [re, rep]) => a.replace(re, rep), String(jd.sub)) : jd.sub)}</div>` : ''}
       ${jd.counter ? `<div class="vv-c"><b>Or argue:</b> ${esc(jd.counter)}</div>` : ''}
     </div>
   </section>`;
@@ -3167,7 +3167,7 @@ async function renderVisualTopicPage(t, pgNo, opts = {}) {
     <div class="vj-v">
       <div class="vv-k">&#9733; EXAM VERDICT &bull; ${esc(String(jd.badge || 'Verdict').replace(/^Verdict\s*[•·]\s*/i, ''))}</div>
       <div class="vv-h">${esc(CFG.applyRecapPatchesToVerdict && Array.isArray(CFG.recapPatches) ? CFG.recapPatches.reduce((a, [re, rep]) => a.replace(re, rep), String(jd.headline || recap.hookQuestion)) : (jd.headline || recap.hookQuestion))}</div>
-      ${jd.sub ? `<div class="vv-s">${esc(jd.sub)}</div>` : ''}
+      ${jd.sub ? `<div class="vv-s">${esc(CFG.applyRecapPatchesToVerdict && Array.isArray(CFG.recapPatches) ? CFG.recapPatches.reduce((a, [re, rep]) => a.replace(re, rep), String(jd.sub)) : jd.sub)}</div>` : ''}
       ${jd.counter ? `<div class="vv-c"><b>Or argue:</b> ${esc(jd.counter)}</div>` : ''}
     </div>
   </section>`;
@@ -3794,7 +3794,7 @@ function renderQuizAndCompactKeys(quizSections4) {
     const k = ktColorForBadge(sec.badge === 'MIXED A' ? 'MIXED' : sec.badge);
     return `
     <div class="ak2-col" style="--c:${k.main};--w:${k.wash};--b:${k.border};">
-      <div class="ak2-hdr"><b>${esc(label)}</b><span>${esc(pgRange)} &middot; ___ / 20</span></div>
+      <div class="ak2-hdr"><b>${esc(label).replace(/\((Q[\d]+[–-][\d]+)\)/g, '<em style="font-style:normal;white-space:nowrap;">($1)</em>')}</b><span>${esc(pgRange)} &middot; ___ / 20</span></div>
       <div class="ak2-list">
         ${sec.questions.map((q) => `<div class="ak2-row"><b class="n">${q.num}</b><div>${boldAnswerKeywords(q.a, q.keywords)}</div></div>`).join('')}
       </div>

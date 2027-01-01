@@ -404,8 +404,8 @@ async function renderMedicineExamPages({ esc, runningChrome, P, CFG, L, edgeStri
           <table class="med-tbl">
             <thead><tr><th style="width:14%;">Slot &amp; Mark</th><th style="width:42%;">Weak Answer (0–1 / 2 Marks — Too Vague)</th><th>Full-Mark Model (2 / 2 Marks — Precise Detail)</th></tr></thead>
             <tbody>
-              <tr><td><b style="color:#991B1B;">Q1(a) · 1/2</b></td><td>&ldquo;Wounded men were carried back to a dressing station by soldiers because it was muddy.&rdquo; <i>(No specific unit, distance, or RAP role.)</i></td><td>Names <b>battalion stretcher bearers</b>, <b>16 per battalion</b>, <b>200 yards</b>, and <b>one Medical Officer</b> giving first aid only.</td></tr>
-              <tr><td><b style="color:#991B1B;">Q1(b) · 1/2</b></td><td>&ldquo;The hospital at Arras was underground so soldiers were safe from bombs.&rdquo; <i>(Valid feature, zero specific historical facts.)</i></td><td>Names <b>dry chalk quarries</b>, <b>Thompson&rsquo;s Cave</b>, <b>April 1917</b>, <b>700 beds</b>, piped water, electricity, and operating rooms.</td></tr>
+              <tr><td><b style="color:#991B1B;">Q1(a) · 2m</b></td><td>&ldquo;Wounded men were carried back to a dressing station by soldiers because it was muddy.&rdquo; <i>(No specific unit, distance, or RAP role.)</i></td><td>Names <b>battalion stretcher bearers</b>, <b>16 per battalion</b>, <b>200 yards</b>, and <b>one Medical Officer</b> giving first aid only.</td></tr>
+              <tr><td><b style="color:#991B1B;">Q1(b) · 2m</b></td><td>&ldquo;The hospital at Arras was underground so soldiers were safe from bombs.&rdquo; <i>(Valid feature, zero specific historical facts.)</i></td><td>Names <b>dry chalk quarries</b>, <b>Thompson&rsquo;s Cave</b>, <b>April 1917</b>, <b>700 beds</b>, piped water, electricity, and operating theatres.</td></tr>
               <tr><td><b style="color:#991B1B;">0 / 2 Trap</b></td><td>Writes about Ypres clay mud or Casualty Clearing Stations instead of the exact named feature in the question stem.</td><td>Stays 100% locked onto <b>RAP evacuation</b> in Q1(a) and the <b>Arras underground hospital</b> in Q1(b).</td></tr>
             </tbody>
           </table>
@@ -732,7 +732,7 @@ async function renderMedicineExamPages({ esc, runningChrome, P, CFG, L, edgeStri
             <div class="wm-divider"></div>
 
             <div class="wm-sec-tag" style="color:${P.kt[3].main};">FACTOR 1 &nbsp;&middot;&nbsp; JOHN SNOW &amp; THE BROAD STREET PUMP (FOR STATEMENT)</div>
-            <p>On the one hand, John Snow shattered the belief that cholera spread through bad air. <mark class="hl-y">During Soho&rsquo;s outbreak in August and September 1854, when over five hundred people died in ten days, Snow mapped every death around the Broad Street pump. Lion Brewery workers drinking beer suffered zero deaths and St James Workhouse residents escaped lightly; removing the pump handle on 8 September 1854 exposed a leaking cesspit three feet away.</mark> <mark class="hl-g">Yet because Snow could not yet explain what poisoned the water, the General Board of Health rejected his proof for a decade, showing individual detective work alone could not overhaul national health.</mark></p>
+            <p>On the one hand, John Snow shattered the belief that cholera spread through bad air. <mark class="hl-y">During Soho&rsquo;s outbreak in August and September 1854, when over five hundred people died in ten days, Snow mapped every death around the Broad Street pump. Lion Brewery workers drinking beer suffered zero deaths and St James Workhouse residents escaped lightly; removing the pump handle on 8 September 1854 exposed a leaking cesspit three feet away.</mark> <mark class="hl-g">Yet because Snow could not yet explain what poisoned the water, the General Board of Health rejected his findings in 1855 and the medical establishment dismissed his proof for over a decade, showing individual detective work alone could not overhaul national health.</mark></p>
 
             <div class="wm-divider"></div>
 
@@ -751,7 +751,7 @@ async function renderMedicineExamPages({ esc, runningChrome, P, CFG, L, edgeStri
             </div>
             <div class="wm-call" style="--cc:#1E3A8A;--cw:#EFF6FF;">
               <b>Tests Snow&rsquo;s Limit</b>
-              <p>Showing the General Board of Health dismissed Snow for 10+ years proves balanced evaluation rather than one-sided praise.</p>
+              <p>Showing the Board of Health rejected Snow in 1855 and officials dismissed his proof for 10+ years proves balanced evaluation rather than one-sided praise.</p>
             </div>
             <div class="wm-call" style="--cc:#6D28D9;--cw:#F5F3FF;">
               <b>3rd Aspect Beyond Bullets</b>
@@ -764,7 +764,7 @@ async function renderMedicineExamPages({ esc, runningChrome, P, CFG, L, edgeStri
           <div class="med-l4-hd">Q5 AO1 / AO2 PART 1 CHECKPOINT &mdash; HOW PAGE 116 SETS UP TOP LEVEL 4</div>
           <div class="med-l4-row">
             <span><b>1. Criteria Set Early:</b> Weighs Snow&rsquo;s individual spark against nationwide compulsory delivery right from sentence one.</span>
-            <span><b>2. Limits Tested Fairly:</b> Notes the General Board of Health dismissed Snow for 10+ years instead of giving one-sided praise.</span>
+            <span><b>2. Limits Tested Fairly:</b> Notes the Board of Health rejected Snow in 1855 and officials dismissed his proof for 10+ years instead of giving one-sided praise.</span>
             <span><b>3. 3rd Aspect Unlocked:</b> Introduces <b>Pasteur (1861) &amp; Koch (1883)</b> beyond the 2 printed bullets before Factor 3 on p.&nbsp;${pQ5b}.</span>
             <span><b>4. Strict Era Lock:</b> Every date stays inside <b>c1700–c1900</b> — zero drift into 1665 plague orders or the 1948 NHS.</span>
           </div>
@@ -2010,6 +2010,10 @@ export const MEDICINE_COLOUR_CONFIG = {
     if (id === 'lesson_1_1' && recap.judgement) {
       recap.judgement.sub = 'Faith shaped fear; censorship blocked alternatives';
     }
+    if (id === 'lesson_1_5' && recap.nodes?.[2]?.boostDetails?.[2]) {
+      recap.nodes[2].boostDetails[2].title = 'Public Fast Days & Prayer Orders';
+      recap.nodes[2].boostDetails[2].link = 'Communities sought divine mercy through fasting and prayer alongside quarantine, showing religious belief still shaped medieval prevention.';
+    }
     if (id === 'lesson_4_1' && recap.nodes?.[0]?.boostDetails?.[0]) {
       recap.nodes[0].boostDetails[0].title = 'The Protein Mistake (1866–1940s)';
       recap.nodes[0].boostDetails[0].link = 'After Mendel’s 1866 work, scientists mistakenly assumed proteins—not DNA—carried heredity, hiding DNA’s true role for decades beyond Pasteur’s Germ Theory.';
@@ -2784,7 +2788,7 @@ section.page[data-page="118"] .wm-call p { font-size: 10.25px; line-height: 1.39
   p2StepBullets: [
     ['<b>20</b> thematic pages across 4 eras', '<b>7</b> Western Front pages + Ypres map (p. 33)', 'QR codes for lessons &amp; source audio', 'Key Laws (p. 41) &amp; 16 portraits (pp. 42–43)'],
     ['Cover the left-hand <b>Recall Key</b>', 'Write <b>3 facts</b> per pillar from memory', 'Or scan the <b>Audio QR</b> &amp; say it aloud', 'Uncover, then fix gaps in <b>green pen</b>'],
-    ['<b>80</b> quiz questions + Answer Key', 'Paper 1 mock with Sources A &amp; B (pp. 108–110)', '<b>7</b> colour-annotated Grade 8–9 models', '5-page visual timeline (pp. 120–124)'],
+    ['<b>80</b> quiz questions + Answer Key', 'Paper 1 mock with Sources A &amp; B (pp. 109–110)', '<b>7</b> colour-annotated Grade 8–9 models', '5-page visual timeline (pp. 120–124)'],
   ],
   p2Steps: [
     [
@@ -3007,7 +3011,7 @@ section.page[data-page="118"] .wm-call p { font-size: 10.25px; line-height: 1.39
     '<b>MEMORY HOOK — DON&rsquo;T MIX THESE ACTS:</b> <b>1848 Public Health Act</b> = voluntary &amp; weak (boards optional). &nbsp;&middot;&nbsp; <b>1875 Public Health Act</b> = compulsory nationwide (clean water, sewers, officers). &nbsp;&middot;&nbsp; <b>1911 National Insurance</b> = workers only. &nbsp;&middot;&nbsp; <b>1948 NHS</b> = free for every citizen.',
   treaties: [
     ['Church Censorship & Galen', 'c1250–1500', 'Scriptoria & heresy courts locked Galen’s texts', 'Blocked direct testing & froze medical theory', 1],
-    ['1349 Close Roll / 1371', '1349 / 1371', 'Royal dung-clearance & London nuisance orders', 'Early street hygiene against perceived miasma', 1],
+    ['1349 Close Roll & 1371 Orders', '1349 / 1371', 'Royal dung-clearance & London nuisance orders', 'Early street hygiene against perceived miasma', 1],
     ['Statute of Labourers', '1351', 'Froze peasant wages after Black Death losses', 'Showed plague reshaped English society & power', 1],
     ['Printing Press & Caxton', 'c1440 / 1476', 'Movable metal type ended monk hand-copying', 'Sped identical diagrams & challenged Galen', 2],
     ['Dissolution of Monasteries', '1536–40', 'Henry VIII closed abbeys & 1,100+ care houses', 'Pushed care towards town & secular charity', 2],
@@ -3021,7 +3025,7 @@ section.page[data-page="118"] .wm-call p { font-size: 10.25px; line-height: 1.39
     ['Salvarsan 606 & Prontosil', '1909 / 1932', 'Ehrlich’s magic bullet; Domagk’s red dye', 'Targeted microbes safely inside living bodies', 4],
     ['Penicillin Mass Output', '1941–44', 'Oxford + Peoria deep tanks + $80m US aid', '2.3m D-Day doses slashed wound deaths', 4],
     ['National Health Service', '5 Jul 1948', 'Free GP, hospital & dental care (Bevan)', 'Universal access regardless of income', 4],
-    ['Smoking & Genome Laws', '2003 / 2007', 'Human Genome map; public smoking ban', 'High-tech genetics + modern prevention laws', 4],
+    ['Human Genome & Smoking Ban', '2003 / 2007', 'Human Genome map; public smoking ban', 'High-tech genetics + modern prevention laws', 4],
   ],
 
   // 16 Balanced Colour Who's Who Portraits (pp. 40–41) — EVERY SINGLE PORTRAIT Eyes-First Inspected & PASS!
@@ -3039,10 +3043,10 @@ section.page[data-page="118"] .wm-call p { font-size: 10.25px; line-height: 1.39
     { name: 'John Snow', dates: '1813–1858', ktNum: 3, role: 'Doctor & Anaesthetist', img: 'images/edexcel_medicine/kt3/med_kt3_l5_cameo_john_snow_1856.jpg', crop: 'top', facts: ['Mapped Broad St cholera deaths (1854)', 'Removed pump handle (8 Sep 1854)', 'Also built safer chloroform inhaler'] },
     { name: 'James Young Simpson', dates: '1811–1870', ktNum: 3, role: 'Edinburgh Professor', img: 'images/james_young_simpson_portrait.jpg', crop: 'top', facts: ['Discovered chloroform anaesthetic (1847)', 'Queen Victoria used it in birth (1853)', 'Beat pain — opened “Black Period” risk'] },
     // p. 41 (8)
+    { name: 'Louis Pasteur', dates: '1822–1895', ktNum: 3, role: 'French Chemist', img: 'images/edexcel_medicine/kt3/med_kt3_l1_cameo_louis_pasteur.jpg', crop: 'top', facts: ['Published Germ Theory (1861)', 'Swan-neck flasks ended spontaneous generation', 'Created chicken cholera & rabies vaccines'] },
     { name: 'Joseph Lister', dates: '1827–1912', ktNum: 3, role: 'Glasgow Surgeon', img: 'images/edexcel_medicine/kt3/med_kt3_l4_cameo_joseph_lister.jpg', crop: 'top', facts: ['Linked Pasteur’s germs to wound sepsis', 'Used carbolic acid spray & dressings (1865)', 'Cut amputation deaths from 46% to 15%'] },
-    { name: 'Louis Pasteur', dates: '1822–1895', ktNum: 3, role: 'French Chemist', img: 'images/edexcel_medicine/kt3/med_kt3_l1_cameo_louis_pasteur.jpg', crop: 'top', facts: ['Published Germ Theory (1861)', 'Swan-neck flasks killed spontaneous gen.', 'Created chicken cholera & rabies vaccines'] },
     { name: 'Robert Koch', dates: '1843–1910', ktNum: 3, role: 'German Bacteriologist', img: 'images/med_person_koch.jpg', crop: 'top', facts: ['Isolated anthrax (1876) & TB (1882)', 'Stained germs with purple dye + agar', 'Identified cholera microbe (1883)'] },
-    { name: 'Paul Ehrlich', dates: '1854–1915', ktNum: 4, role: 'German Scientist (with Hata)', img: 'images/edexcel_medicine/kt4/med_kt4_3_b0_ehrlich_hata_salvarsan_wellcome.jpg', cropBox: [0.00, 0.00, 0.62, 0.96], facts: ['Coined “magic bullet” targeted drug idea', 'Tested 605 compounds before success', 'Salvarsan 606 cured syphilis (1909)'] },
+    { name: 'Paul Ehrlich', dates: '1854–1915', ktNum: 4, role: 'German Scientist', img: 'images/edexcel_medicine/kt4/med_kt4_3_b0_ehrlich_hata_salvarsan_wellcome.jpg', cropBox: [0.00, 0.00, 0.62, 0.96], facts: ['Coined “magic bullet” targeted drug idea', 'Tested 605 compounds before success', 'Salvarsan 606 (with Hata) cured syphilis (1909)'] },
     { name: 'Alexander Fleming', dates: '1881–1955', ktNum: 4, role: 'St Mary’s Bacteriologist', img: 'images/med_person_fleming.jpg', crop: 'top', facts: ['Spotted Penicillium mould halo (Sep 1928)', 'Could not purify bulk penicillin alone', 'Florey, Chain & Heatley unlocked drug'] },
     { name: 'Rosalind Franklin', dates: '1920–1958', ktNum: 4, role: 'King’s College Chemist', img: 'images/rosalind_franklin_portrait.jpg', crop: 'top', facts: ['Took X-ray Photograph 51 (May 1952)', 'Proved DNA’s helical spiral shape', 'Guided Crick & Watson’s 1953 model'] },
     { name: 'Aneurin Bevan', dates: '1897–1960', ktNum: 4, role: 'Minister of Health', img: 'images/med_person_bevan.jpg', crop: 'top', facts: ['Launched the free NHS (5 July 1948)', 'Overcame BMA doctors’ strike threats', 'Brought care free at point of need'] },
@@ -3308,7 +3312,7 @@ section.page[data-page="118"] .wm-call p { font-size: 10.25px; line-height: 1.39
         ['Quarantine', 'Locking sick homes'], ['Close Roll', '1349 street-clean order'],
         ['East Smithfield', 'London mass plague pits'], ['Statute of Labourers', '1351 wage-freeze law'],
       ],
-      stats: [['33–50%', 'England’s dead (1348–50)'], ['3 days', 'pneumonic death speed'], ['1351', 'Statute of Labourers']],
+      stats: [['33–50%', 'England’s dead (1348–50)'], ['3 days', 'pneumonic death speed'], ['1349', 'Edward III dung ban']],
       tocNote: '(Visual p. 11)',
       studio: [
         ['1 · Sketch', 'pencil', 'Two Strains Diagram', 'Split scrap paper in two: **Bubonic (flea bites → buboes)** vs **Pneumonic (coughing → 3 days)**.', '**Check:** 33–50% English toll'],
@@ -3448,7 +3452,7 @@ section.page[data-page="118"] .wm-call p { font-size: 10.25px; line-height: 1.39
       ],
       stats: [['1543', 'Fabrica published'], ['300+', 'Galen errors corrected'], ['1 bone', 'true human lower jaw']],
       studio: [
-        ['1 · Sketch', 'pencil', 'Vesalius vs Galen Bones', 'Quickly sketch **3 organs** and note Galen’s error beside Vesalius’s fix: **jaw, breastbone & heart septum**.', '**Check:** 1, 3 & zero holes'],
+        ['1 · Sketch', 'pencil', 'Vesalius vs Galen Anatomy', 'Quickly sketch **3 body parts** and note Galen’s error beside Vesalius’s fix: **jaw, breastbone & heart septum**.', '**Check:** 1, 3 & zero holes'],
         ['2 · Speak Aloud', 'speech', 'Why Padua Mattered', 'Explain aloud how **Judge Contarini**, **Titian’s workshop** & **printing** spread *Fabrica* (1543) quickly.', '**Include:** Geminus (1545)'],
         ['3 · Judge', 'scale', 'Did He Save Lives?', 'Write 2 sentences explaining why Vesalius was a **huge training breakthrough** yet cured zero diseases in 1543.', '**Check:** Backlash & Charles V'],
       ],
@@ -3458,7 +3462,7 @@ section.page[data-page="118"] .wm-call p { font-size: 10.25px; line-height: 1.39
       id: 'lesson_2_4', ktNum: 2, ktCode: 'KT 2.4', dates: '1628',
       title: 'Case Study: William Harvey & Blood Circulation',
       flow: [
-        { k: 'Old Idea', t: 'Galen: liver **burned blood** constantly' },
+        { k: 'Old Idea', t: 'Galen: liver **made blood** constantly' },
         { k: 'Tests', t: '**Lizards, one-way valves** & tourniquet maths' },
         { k: 'Proof', t: '**De Motu Cordis (1628):** closed pump' },
         { k: 'Impact', t: '50-year **backlash**; zero safe transfusions' },
@@ -3570,7 +3574,7 @@ section.page[data-page="118"] .wm-call p { font-size: 10.25px; line-height: 1.39
         ]},
         { h: '3 · Uptake — Slow Adoption in Britain', b: [
           '**Early backlash:** Many British doctors clung to miasma & spontaneous generation (Henry Bastian) through the 1870s — saying harmless germs lived inside healthy mouths.',
-          '**Tyndall & vaccines (1879–85):** **John Tyndall’s** dust-free tests convinced British scientists; Pasteur’s **chicken cholera & rabies** vaccines proved power.',
+          '**Tyndall & vaccines (1876–85):** **John Tyndall’s** dust-free tests convinced British scientists; Pasteur’s **chicken cholera & rabies** vaccines proved power.',
           '**1880s tipping point:** Only after Koch photographed TB & cholera did Germ Theory reshape hospitals, surgery & public health laws.',
         ]},
       ],
@@ -4321,7 +4325,7 @@ section.page[data-page="118"] .wm-call p { font-size: 10.25px; line-height: 1.39
       stats: [['12 / 16', 'Section A source marks'], ['4 + 4', 'national + local types'], ['4 steps', 'Q2(b) follow-up recipe']],
       studio: [
         ['1 · Sketch', 'pencil', '4 National + 4 Local T-Chart', 'Draw a T-chart sorting **War Diaries, Press, Government, BMJ** vs **Diaries, Photos, CCS Logs, Statistics**.', '**Check:** Pair both types'],
-        ['2 · Speak Aloud', 'speech', 'Say the 4-Step Q2(b)', 'Cover the page and run a **4-step Q2(b) answer** aloud for **gas masks** naming one real archive.', '**Include:** Detail → Q → Archive'],
+        ['2 · Speak Aloud', 'speech', 'Say the 4-Step Q2(b)', 'Cover the page and run a **4-step Q2(b) answer** aloud for **gas masks** naming one real archive.', '**Include:** Detail → Q → Archive → Help'],
         ['3 · Judge', 'scale', 'Fix a Bad Q2(a) Line', 'Rewrite *“This newspaper is biased so it is useless”* into **1 balanced utility sentence** noting purpose.', '**Check:** Shows morale message'],
       ],
       imgs: [{ src: 'images/edexcel_medicine/museum/museum_04_ww1_army_book_wound_tags.jpg', cap: 'British **Army Book 166 red-bordered field wound tags** (primary record)' }],
@@ -4347,11 +4351,11 @@ section.page[data-page="118"] .wm-call p { font-size: 10.25px; line-height: 1.39
     'Section 1 · Medieval & Renaissance (Q1–20)',
     'Section 2 · 18th–19th Century (Q21–40)',
     'Section 3 · Modern Britain (Q41–60)',
-    'Section 4 · Western Front & Mixed (Q61–80)',
+    'Section 4 · Western Front (Q61–80)',
   ],
   quizKeySub: ['Medieval, Renaissance & 18th–19th Century (40)', 'Modern, Western Front & Mixed (40)'],
   quizKeyHeadings: [
-    'Answer Key: Medieval–Renaissance & 18th–19th Century (Q1–40)',
+    'Answer Key: Medieval–19th Century (Q1–40)',
     'Answer Key: Modern Britain & Western Front (Q41–80)',
   ],
   buildQuizSections: () => [
@@ -4390,7 +4394,7 @@ section.page[data-page="118"] .wm-call p { font-size: 10.25px; line-height: 1.39
         { num: 21, q: 'In what year did Louis Pasteur publish his Germ Theory?', a: '1861', keywords: ['1861'] },
         { num: 22, q: 'Which glass apparatus did Pasteur use to disprove spontaneous generation?', a: 'Swan-neck flasks', keywords: ['Swan-neck flasks'] },
         { num: 23, q: 'Which German scientist stained anthrax (1876) and TB (1882) on agar jelly?', a: 'Robert Koch', keywords: ['Robert Koch'] },
-        { num: 24, q: 'What specific microbe did Robert Koch identify in 1883?', a: 'Cholera', keywords: ['Cholera'] },
+        { num: 24, q: 'Which deadly waterborne microbe was identified in Germany in 1883?', a: 'Cholera', keywords: ['Cholera'] },
         { num: 25, q: 'Which 1721 practice scratched live smallpox matter into healthy skin?', a: 'Variolation (introduced by Lady Mary Montagu)', keywords: ['Variolation', 'Montagu'] },
         { num: 26, q: 'Which mild cattle disease inspired Edward Jenner’s 1796 vaccine?', a: 'Cowpox', keywords: ['Cowpox'] },
         { num: 27, q: 'Give two reasons why Jenner’s vaccine faced fierce opposition after 1798.', a: 'No germ explanation yet, plus inoculators feared losing fees', keywords: ['No germ explanation', 'losing fees'] },
@@ -4701,7 +4705,7 @@ section.page[data-page="118"] .wm-call p { font-size: 10.25px; line-height: 1.39
 
   // Back matter (pp. 126–128)
   provLegalNote:
-    '<b>Cartographic &amp; Legal Note:</b> The 90&deg;-rotated Western Front Atlas (p. 33) and Four Humours vector diagram (p. 11) are original HistoryStep IP generated from Natural Earth public-domain coastlines. John Snow&rsquo;s 1854 Broad Street lithograph (p. 23) is a pre-1900 public-domain primary historical document. 2D faithful archival scans are verified under <i>THJ Systems Ltd v Sheridan</i> [2023] EWCA Civ 1354 &amp; applicable UK/US public-domain terms. Complete accession IDs &amp; URLs are held at <b>historystep.co.uk</b>.',
+    '<b>Cartographic &amp; Legal Note:</b> The 90&deg;-rotated Western Front Atlas (p. 33) is original HistoryStep IP generated from Natural Earth public-domain coastlines; the Four Humours vector diagram (p. 11) is original HistoryStep vector artwork. John Snow&rsquo;s 1854 Broad Street lithograph (p. 23) is a pre-1900 public-domain primary historical document. 2D faithful archival scans are verified under <i>THJ Systems Ltd v Sheridan</i> [2023] EWCA Civ 1354 &amp; applicable UK/US public-domain terms. Complete accession IDs &amp; URLs are held at <b>historystep.co.uk</b>.',
   p79AudioText: 'Stream all 27 British two-voice revision recaps plus every visual source tour — ideal for recalling key facts out loud without looking at the page.',
   p79Card6Text: 'Hear tricky medical, pioneer, and Western Front place names spoken clearly alongside all 134 glossary terms.',
   p79SeriesList: 'Conflict in the Middle East (1HI0/P5) · Superpower Relations & the Cold War (1HI0/P4) · Weimar & Nazi Germany (1HI0/31) · Early Elizabethan England (1HI0/B4) · Crime & Punishment (1HI0/10).',

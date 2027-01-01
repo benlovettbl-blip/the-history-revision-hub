@@ -844,6 +844,8 @@ body.theme-c .exam-bar > span { white-space: nowrap !important; }
     [/7\.45 am/g, '7:45 am'],
     [/Khartoum Three Noes/g, 'Khartoum Three Nos'],
     [/Created core conflict issues still open/g, 'Created core disputes unresolved by 1995'],
+    [/Handed to UN \(1947\)/g, 'Referred to UN (Feb 1947)'],
+    [/Third, Britain handed Palestine to the UN in 1947, where Resolution 181/g, 'Third, following Britain’s February 1947 UN referral, Resolution 181'],
     [/Air power won fast — occupation lasted/g, 'Air power won fast, but occupation lasted'],
     [/the missing word the let/gi, "the missing word 'the' let"],
     [/Popular Front PFLP airplane hijacks/gi, 'Popular Front (PFLP) aircraft hijackings'],
@@ -1470,12 +1472,12 @@ body.theme-c .exam-bar > span { white-space: nowrap !important; }
   // 14 Key Treaties, Resolutions & Agreements (p. 29)
   treaties: [
     ['Balfour Declaration', '2 Nov 1917', 'UK backs a Jewish “national home” in Palestine', 'Clashed with McMahon pledges; root of tension', 1],
-    ['1939 White Paper', 'May 1939', 'Caps Jewish entry at 75,000 over five years', 'Angered Zionists & still denied Arab statehood', 1],
+    ['1939 White Paper', 'May 1939', 'Caps Jewish entry at 75,000 over five years', 'Angered Zionists & delayed Arab statehood', 1],
     ['UN Resolution 181', '29 Nov 1947', 'Partition: 56% Jewish, 43% Arab, international Jerusalem', 'Accepted by Jewish Agency; Arab rejection & war', 1],
     ['UN Resolution 194', 'Dec 1948', 'Refugees wishing peace may return or be compensated', 'Basis of Palestinian “Right of Return” claims', 1],
     ['1949 Armistices', 'Feb–Jul 1949', 'Ceasefire lines (“Green Line”) across 4 borders', 'Ended fighting; no permanent peace treaties', 1],
     ['Sèvres Protocol', 'Oct 1956', 'Secret UK–France–Israel plan to retake Suez', 'Triggered US backlash & UK imperial decline', 1],
-    ['Khartoum Resolution', 'Sept 1967', 'Arab League “Three Nos”: peace, recognition, talks', 'Blocked diplomacy after June 1967 defeat', 2],
+    ['Khartoum Resolution', 'Sep 1967', 'Arab League “Three Nos”: peace, recognition, talks', 'Blocked diplomacy after June 1967 defeat', 2],
     ['UN Resolution 242', '22 Nov 1967', '“Land for peace”; omitted “the” before “territories”', 'Framework for later talks; rival wording claims', 2],
     ['UN Resolution 338', '22 Oct 1973', 'Yom Kippur War ceasefire; implement Resolution 242', 'Opened direct military & shuttle diplomacy', 2],
     ['Sinai I & II Deals', '1974–1975', 'Kissinger-brokered pullbacks & UN buffer zones', 'Reopened Suez Canal; drew Egypt to the USA', 3],
@@ -1492,19 +1494,19 @@ body.theme-c .exam-bar > span { white-space: nowrap !important; }
     { name: 'Harry S. Truman', dates: '1945–53', ktNum: 1, role: 'President of the USA', img: 'images/ks3_cold_war/cw_l2_cameo_truman_portrait_1945.jpg', crop: 'top', facts: ['Urged Britain to admit 100,000 survivors', 'Backed UN Resolution 181 partition (1947)', 'First leader to recognise Israel (1948)'] },
     { name: 'David Ben-Gurion', dates: '1948–54, 1955–63', ktNum: 1, role: 'Israel’s 1st PM', img: 'units/cme_new/assets/cme_david_ben_gurion__d597_087_.jpg', crop: 'top', facts: ['Declared Israel independent (14 May 1948)', 'Merged militias into one IDF', 'Passed 1950 Law of Return'] },
     { name: 'King Abdullah I', dates: '1946–51', ktNum: 1, role: 'King of Jordan', img: 'images/cme_king_abdullah_i_beaton_1942.jpg', facts: ['Arab Legion took Old City (1948)', 'Annexed West Bank (April 1950)', 'Assassinated in Jerusalem (July 1951)'] },
-    { name: 'Gamal Abdel Nasser', dates: '1954–70', ktNum: 1, role: 'Leader & President of Egypt', img: 'images/cme_new/kt1/cme_l3_iconic_nasser_cairo_1956.jpg', cropBox: [0.47, 0.27, 0.30, 0.50], facts: ['Nationalised Suez Canal (July 1956)', 'Led UAR union with Syria (1958–61)', 'Closed Straits of Tiran (May 1967)'] },
+    { name: 'Gamal Abdel Nasser', dates: '1954–70', ktNum: 1, role: 'President of Egypt', img: 'images/cme_new/kt1/cme_l3_iconic_nasser_cairo_1956.jpg', cropBox: [0.47, 0.27, 0.30, 0.50], facts: ['Nationalised Suez Canal (July 1956)', 'Led UAR union with Syria (1958–61)', 'Closed Straits of Tiran (May 1967)'] },
     { name: 'Levi Eshkol', dates: '1963–69', ktNum: 2, role: 'Prime Minister of Israel', img: 'units/cme_new/assets/card_eshkol.png', crop: 'top', facts: ['Opened National Water Carrier (1964)', 'Formed unity cabinet before June 1967', 'Oversaw Six-Day War victory'] },
     { name: 'Hafez al-Assad', dates: '1971–2000', ktNum: 2, role: 'President of Syria', img: 'images/cme_new/hafez_al_assad_1977_nara.jpg', crop: 'top', facts: ['Seized power in Syria (Nov 1970)', 'Co-launched 1973 Yom Kippur Golan attack', 'Opposed Camp David; key force in Lebanon'] },
     { name: 'Moshe Dayan', dates: 'Chief 1953–58 · Min. 1967–74', ktNum: 2, role: 'IDF Chief & Defence Minister', img: 'units/cme_new/assets/dayan_rabin_lions_gate_1967.jpg', cropBox: [0.38, 0.31, 0.33, 0.27], facts: ['Led Sinai campaign in 1956', 'Defence Minister in June 1967 War', 'Helped negotiate Camp David (1978)'] },
     { name: 'King Hussein', dates: '1952–99', ktNum: 2, role: 'King of Jordan', img: 'images/cme_nixon_hussein_dec1970_nara.jpg', cropBox: [0.00, 0.32, 0.39, 0.32], facts: ['Lost West Bank in June 1967', 'Expelled PLO in Black September (1970)', 'Signed 1994 Israel–Jordan treaty'] },
     // Page 31 (KT 2–3)
     { name: 'Golda Meir', dates: '1969–74', ktNum: 2, role: 'Prime Minister of Israel', img: 'images/cme_golda_meir_knesset_oct_1972.jpg', cropBox: [0.08, 0.02, 0.48, 0.88], facts: ['Rejected Sadat’s 1971 peace feeler', 'Ordered reprisals after Munich (1972)', 'Resigned after 1974 Agranat report'] },
-    { name: 'Edward Said', dates: '1935–2003', ktNum: 3, role: 'Palestinian Scholar & Critic', img: 'images/cme_edward_said_2002.jpg', cropBox: [0.00, 0.00, 0.86, 0.90], facts: ['Prominent independent Palestinian voice', 'Criticised Oslo I & II interim terms', 'Warned deferred issues blocked peace'] },
+    { name: 'Edward Said', dates: '1935–2003', ktNum: 3, role: 'Palestinian Critic', img: 'images/cme_edward_said_2002.jpg', cropBox: [0.00, 0.00, 0.86, 0.90], facts: ['Prominent independent Palestinian voice', 'Criticised Oslo I & II interim terms', 'Warned deferred issues blocked peace'] },
     { name: 'Anwar Sadat', dates: '1970–81', ktNum: 3, role: 'President of Egypt', img: 'units/cme_new/assets/anwar_sadat.jpg', crop: 'top', facts: ['Expelled 15,000 Soviets (July 1972)', 'Launched 1973 war; flew to Jerusalem (1977)', 'Signed 1979 treaty; killed Oct 1981'] },
     { name: 'Henry Kissinger', dates: '1973–77', ktNum: 3, role: 'US Secretary of State', img: 'units/cme_new/assets/henry_kissinger.jpg', facts: ['Ran 1973 US arms airlift to Israel', 'Led Sinai I & II shuttle diplomacy', 'Drew Egypt away from Soviet influence'] },
     { name: 'Menachem Begin', dates: '1977–83', ktNum: 3, role: 'Irgun Leader & Likud PM', img: 'units/cme_new/assets/menachem_begin.jpeg', facts: ['Irgun commander in 1946 bombing', 'Signed Camp David (1978) & returned Sinai', 'Ordered 1982 Lebanon invasion'] },
     { name: 'Jimmy Carter', dates: '1977–81', ktNum: 3, role: 'President of the USA', img: 'units/cme_new/assets/carter_congress_camp_david_1978.jpg', facts: ['Hosted 13 days at Camp David (1978)', 'Mediated between Sadat & Begin', 'Oversaw 1979 Treaty of Washington'] },
-    { name: 'Yasser Arafat', dates: 'Chair 1969–2004', ktNum: 3, role: 'Fatah & PLO Chairman', img: 'images/cme_oslo_handshake_1993.jpg', cropBox: [0.54, 0.18, 0.31, 0.58], facts: ['UN “olive branch” speech (Nov 1974)', 'Accepted Res. 242; renounced terror (1988)', 'Signed Oslo I (1993) & led PNA'] },
+    { name: 'Yasser Arafat', dates: '1969–2004', ktNum: 3, role: 'Fatah & PLO Chairman', img: 'images/cme_oslo_handshake_1993.jpg', cropBox: [0.54, 0.18, 0.31, 0.58], facts: ['UN “olive branch” speech (Nov 1974)', 'Accepted Res. 242; renounced terror (1988)', 'Signed Oslo I (1993) & led PNA'] },
     { name: 'Yitzhak Rabin', dates: 'PM 1974–77, 1992–95', ktNum: 3, role: 'IDF Chief & PM', img: 'units/cme_new/assets/cme_rabin_oslo2_sep1995_hadani.jpg', facts: ['IDF Chief in Six-Day War (1967)', 'Used “Iron Fist” in First Intifada', 'Signed Oslo I & II; shot 4 Nov 1995'] },
   ],
 
@@ -2134,7 +2136,7 @@ body.theme-c .exam-bar > span { white-space: nowrap !important; }
           h: '3 · 1968 ONWARDS — Consolidation & Settlements',
           b: [
             '**Jordan Valley buffers:** The **Allon Plan** proposed keeping key strategic strips; **Kfar Etzion (Sept 1967)** became the first West Bank settlement.',
-            '**West Bank settlements:** Religious-nationalist group **Gush Emunim** pushed civilian building in “Judea & Samaria”, altering facts on the ground.',
+            '**West Bank settlements:** Religious-nationalist group **Gush Emunim (from 1974)** pushed civilian building in “Judea & Samaria”, altering facts on the ground.',
             '**Bar-Lev Line along Suez:** Israel fortified the canal’s east bank with a **20-metre sand rampart** and concrete bunkers while the **USA sold Phantom jets (1968)**.',
           ],
         },
@@ -2156,7 +2158,7 @@ body.theme-c .exam-bar > span { white-space: nowrap !important; }
         '**Settlements** steadily shrank the land left for any future Palestinian state (→ pp. 26–27).',
       ],
       figures: [['Levi Eshkol', 'Israeli PM; East Jerusalem'], ['Yigal Allon', 'Security settlement plan'], ['Gamal Abdel Nasser', 'Khartoum “Three Nos”']],
-      terms: [['Land for peace', 'Core Resolution 242 principle'], ['Settlement', 'Civilian town in OT'], ['Bar-Lev Line', 'Suez concrete/sand forts'], ['Khartoum “3 Nos”', 'No peace/recog./talks (67)'], ['Allon Plan', 'Jordan Valley buffer map'], ['Gush Emunim', 'Religious settler movement']],
+      terms: [['Land for peace', 'Core Resolution 242 principle'], ['Settlement', 'Civilian town in occupied land'], ['Bar-Lev Line', 'Suez concrete/sand forts'], ['Khartoum “3 Nos”', 'No peace/recog./talks (67)'], ['Allon Plan', 'Jordan Valley buffer map'], ['Gush Emunim', 'Religious settler movement']],
       stats: [['242', 'Nov 1967 UN Resolution'], ['20 m', 'Bar-Lev sand rampart'], ['1968', 'US Phantom jet sales']],
       studio: [
         ['1 · Sketch', 'pencil', 'Missing “The” Split Box', 'Draw 2 boxes side by side: **English (“from territories”)** vs **French (“des territoires”)** — note how each side read it.', '**Check:** 22 Nov 1967'],
@@ -2264,7 +2266,7 @@ body.theme-c .exam-bar > span { white-space: nowrap !important; }
           h: '2 · SEPT 1970–1971 — Meir Rejected Sadat’s Peace Bid',
           b: [
             '**Nasser died (28 Sep 1970):** **Anwar Sadat** took power over an economy drained by endless war spending and lost Suez Canal tolls.',
-            '**Offered Suez reopen (1971):** Sadat secretly proposed a partial Israeli pullback so Egypt could reopen the canal towards full peace.',
+            '**Offered Suez reopen (1971):** Sadat proposed a partial Israeli pullback so Egypt could reopen the canal towards full peace.',
             '**Israel refused pullback:** Buoyed by **post-1967 overconfidence**, **Golda Meir** demanded direct talks with no pre-set withdrawal — closing diplomacy.',
           ],
         },
@@ -2295,7 +2297,7 @@ body.theme-c .exam-bar > span { white-space: nowrap !important; }
       ],
       figures: [['Anwar Sadat', 'Egypt President from Sept 1970'], ['Golda Meir', 'Rejected 1971 pullback bid'], ['Leonid Brezhnev', 'Sent SAMs; urged caution']],
       terms: [['Attrition', 'Wearing down an enemy'], ['SAM', 'Surface-to-air missile'], ['Détente', 'US–USSR tension easing'], ['Rogers Plan', '1970 US 90-day truce'], ['Bar-Lev Line', 'Suez sand/bunker forts'], ['Khartoum aid', 'Gulf funds backing Egypt']],
-      stats: [['17 mo', 'War of Attrition (69–70)'], ['15,000', 'Soviets expelled (1972)'], ['1971', 'rejected peace feeler']],
+      stats: [['17 mths', 'War of Attrition (69–70)'], ['15,000', 'Soviets expelled (1972)'], ['1971', 'Rejected peace feeler']],
       studio: [
         ['1 · Sketch', 'pencil', 'Sadat’s 3-Step Pivot', 'Sketch 3 boxes: **1971 peace offer rejected → Jul 72 Soviets out → 1972–73 Arab pact**, adding one motive beneath each.', '**Check:** Limited war goal'],
         ['2 · Speak Aloud', 'speech', 'Why Expel Moscow?', 'Cover the page and explain aloud why **Sadat sent 15,000 Soviet advisers home** before launching war in 1973.', '**Include:** Détente caution'],
@@ -2641,7 +2643,7 @@ body.theme-c .exam-bar > span { white-space: nowrap !important; }
         'Extremists on **both sides** destroyed trust, culminating in **Rabin’s murder** just weeks after Oslo II.',
       ],
       figures: [['Yitzhak Rabin', 'Signed Oslo; shot Nov 95'], ['Shimon Peres', 'Oslo architect (Nobel 94)'], ['Bill Clinton', 'Hosted 1993 & 1995 signings']],
-      terms: [['Mutual recog.', 'Each accepts the other’s right'], ['PNA', 'Palestinian Authority (1994)'], ['Final status', '4 deferred core issues'], ['Areas A, B & C', 'Oslo II West Bank split'], ['Wadi Araba', '1994 Israel–Jordan treaty'], ['Madrid (1991)', 'First public peace talks']],
+      terms: [['Mutual recog.', 'PLO & Israel recognise each other'], ['PNA', 'Palestinian Authority (1994)'], ['Final status', '4 deferred core issues'], ['Areas A, B & C', 'Oslo II West Bank split'], ['Wadi Araba', '1994 Israel–Jordan treaty'], ['Madrid (1991)', 'First public peace talks']],
       stats: [['14', 'secret Oslo rounds'], ['~60%', 'West Bank in Area C'], ['4 Nov 95', 'Rabin assassinated']],
       studio: [
         ['1 · Sketch', 'pencil', 'Areas A, B & C Diagram', 'Draw 3 quick boxes for **Area A (PA), B (shared) & C (~60% Israel)**, then list the **4 deferred final-status issues**.', '**Check:** Sep 1995 Oslo II'],
@@ -2778,11 +2780,17 @@ body.theme-c .exam-bar > span { white-space: nowrap !important; }
     13: {
       keywords: ['unified military command'],
     },
+    14: {
+      keywords: ['Harry S. Truman', 'Soviet Union'],
+    },
     30: {
       q: 'What immediate legal step did Israel take regarding East Jerusalem after the Six-Day War?',
     },
+    33: {
+      q: 'Which radical Palestinian organisation pioneered international aircraft hijackings in the late 1960s?',
+    },
     37: {
-      keywords: ['surface-to-air (SAM) missile batteries', 'wire-guided anti-tank missiles'],
+      keywords: ['SAM batteries', 'wire-guided anti-tank missiles'],
     },
     38: {
       q: 'Which organisation of Arab oil-exporting nations enacted the October 1973 oil embargo?',
@@ -2792,10 +2800,25 @@ body.theme-c .exam-bar > span { white-space: nowrap !important; }
     40: {
       keywords: ['Superpower détente', 'mobile missiles', 'limited war'],
     },
+    46: {
+      keywords: ['denied Israel’s existence'],
+    },
     53: {
       q: 'What key commitments did Arafat announce at the United Nations in December 1988?',
       a: 'He renounced terrorism and recognised Israel’s right to exist (accepting UN Resolution 242).',
       keywords: ['renounced terrorism', 'recognised Israel', 'Resolution 242'],
+    },
+    71: {
+      keywords: ['flew low over the Mediterranean', 'strict radio silence'],
+    },
+    75: {
+      keywords: ['phased withdrawal', 'autonomy without sovereign statehood'],
+    },
+    76: {
+      keywords: ['removed Egypt from any future Arab military coalition'],
+    },
+    80: {
+      keywords: ['mutual recognition'],
     },
     61: {
       q: 'Which Arab country annexed the West Bank and East Jerusalem in April 1950?',

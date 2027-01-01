@@ -1431,7 +1431,7 @@ export const COLD_WAR_COLOUR_CONFIG = {
     boardLine: 'Aligned Nominatively to Edexcel 1HI0/P4 (2026+)',
     subtitle: 'Circle R (re-read), A (practise), or G (exam-ready) — every point links directly to Part 1 and its Part 2 Recall spread (R).',
     startHereHtml: '<b>Start Here:</b> Master Timeline (<b>p.&nbsp;4</b>) &middot; Big Picture &amp; Quiz Scoreboard (<b>p.&nbsp;5</b>) &middot; 1917–41 Ideology &amp; Roots (<b>p.&nbsp;6</b>).',
-    mapBarRight: 'Maps: pp. 8, 10, 12, 17, 19, 23, 27, 31 &middot; Deep Dives: pp. 13, 15, 20, 25, 29 &middot; Reference: pp. 32–37 &middot; Recall: pp. 38–61 &middot; Quiz: pp. 62–71 &middot; Mock &amp; Models: pp.&nbsp;72–79 &middot; Timeline: pp.&nbsp;80–83 &middot; Back: pp.&nbsp;84–86',
+    mapBarRight: 'Maps: pp. 8, 10, 12, 17, 19, 23, 27, 31 &middot; Deep Dives &amp; Focus: pp. 13, 15, 20, 25, 29 &middot; Reference: pp. 32–37 &middot; Recall: pp. 38–61 &middot; Quiz: pp. 62–71 &middot; Mock &amp; Models: pp.&nbsp;72–79 &middot; Timeline: pp.&nbsp;80–83 &middot; Back: pp.&nbsp;84–86',
     groups: [
       {
         ktNum: 1,
@@ -1893,7 +1893,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
 .cw-l3-hd { font-size: 8.3px; font-weight: 800; letter-spacing: 0.06em; color: #0F766E; margin-bottom: 5px; }
 .cw-l3-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3.5px 14px; font-size: 9.4px; line-height: 1.34; color: #14233C; }
 /* Soviet crimson-red accent for Joseph Stalin card on p. 36 (matching Khrushchev) */
-.page[data-page="36"] .ww-card:nth-child(3) { --c: #991B1B !important; }
+.page[data-page="36"] .ww-card:nth-child(3) { --c: #991B1B !important; --w: #FDF2F2 !important; --b: #F2B8B5 !important; }
 `,
 
   // Title page / p.2 / p.3 / p.4 / p.5 / ref / p.84-86 copy overrides
@@ -1904,7 +1904,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
   ],
   // p. 2 v2 Illustrated Journey: short, scannable checklist bullets (<= ~48 chars each)
   p2StepBullets: [
-    ['<b>12</b> colour topic pages + Key Terms', '<b>8</b> full-colour maps &amp; 3 crisis deep dives', 'QR codes for lessons &amp; source audio', 'Treaties (p. 32), Trap Buster (p. 35) &amp; 16 portraits'],
+    ['<b>12</b> colour topic pages + Key Terms', '<b>8</b> maps, 3 deep dives &amp; 2 focus pages', 'QR codes for audio lessons &amp; recaps', 'Treaties (p. 32), Trap Buster (p. 35) &amp; 16 portraits'],
     ['Cover the left-hand <b>Recall Key</b>', 'Write <b>3 facts</b> per pillar from memory', 'Or scan the <b>Audio QR</b> &amp; say it aloud', 'Uncover, then fix gaps in <b>green pen</b>'],
     ['<b>80</b> quiz questions + Answer Key', 'Full Paper 2P mock paper (p. 73)', '<b>5</b> colour-annotated Grade 8–9 models', '4-page fillable timeline (pp. 80–83)'],
   ],
@@ -2953,7 +2953,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
         'Destroyed Khrushchev’s standing inside the Kremlin, ushering in **hardline Brezhnev** (→ Map p. 19 & Deep Dive p. 20).',
       ],
       figures: [['Fidel Castro', 'Cuban leader (1959+)'], ['John F. Kennedy', 'Ordered naval quarantine'], ['Vasili Arkhipov', 'Stopped sub B-59 launch']],
-      terms: [['Quarantine', '500-mile naval blockade'], ['ExComm', 'JFK crisis advisers'], ['DEFCON 2', 'Near-war US alert'], ['NPT (1968)', 'Curbed nuclear spread'], ['Hotline (1963)', 'Direct US–USSR link'], ['Test Ban (1963)', 'No air/sea/space nukes']],
+      terms: [['Quarantine', '500-mile naval cordon (not “blockade”)'], ['ExComm', 'JFK crisis advisers'], ['DEFCON 2', 'Near-war US alert'], ['NPT (1968)', 'Curbed nuclear spread'], ['Hotline (1963)', 'Direct US–USSR link'], ['Test Ban (1963)', 'No air/sea/space nukes']],
       stats: [['90 mi', 'Cuba–Florida'], ['13 days', 'Oct 1962 crisis'], ['1963', 'Hotline & LTBT']],
       studio: [
         ['1 · Sketch', 'pencil', 'Public vs Secret Deal', 'Draw a 2-row box: top = **Public (No Cuba invasion)**, bottom = **Secret (US Jupiters out of Turkey)**.', '**Check:** 28 Oct 1962'],
@@ -3264,7 +3264,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
         ['2 · Speak Aloud', 'speech', 'Home Crisis → Peace', 'Cover the page and explain aloud why **25% GDP arms**, **shortages & Chernobyl** pushed Gorbachev to negotiate.', '**Include:** Perestroika/Glasnost'],
         ['3 · Judge', 'scale', 'INF vs UN Speech (1988)', 'Write 2 sentences judging whether **destroying missiles (INF)** or **scrapping force (UN 88)** mattered more.', '**Check:** Feb 89 Afghan exit'],
       ],
-      imgs: [{ src: 'images/gcse_cold_war/kt3/cw_l11_b2_reagan_gorbachev_hofdi_steps_1986.jpg', cap: '**Reagan & Gorbachev** at Höfði House, **Reykjavik (Oct 1986)**' }],
+      imgs: [{ src: 'images/upgraded/gcse-cw-cme/cw_l11_reagan_gorbachev_reykjavik_1986.jpg', cap: '**Reagan & Gorbachev** at Höfði House, **Reykjavik (Oct 1986)**' }],
     },
 
     // 12. KT 3.4 (p. 30 <-> Recall pp. 60–61)
@@ -3624,7 +3624,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
     'images/gcse_cold_war/truman_signing_nato_1949.jpg': 'Dean Acheson Signing NATO Treaty (1949)',
     'images/gcse_cold_war/reagan_sdi_speech_1983.jpg': 'Reagan SDI Oval Office Address (1983)',
     'images/gcse_cold_war/kt3/cw_l10_banner_salang_pass_snow.jpg': 'Salang Pass, Hindu Kush, Afghanistan',
-    'images/gcse_cold_war/kt3/cw_l11_b2_reagan_gorbachev_hofdi_steps_1986.jpg': 'Reagan & Gorbachev at Höfði House (1986)',
+    'images/upgraded/gcse-cw-cme/cw_l11_reagan_gorbachev_reykjavik_1986.jpg': 'Reagan & Gorbachev at Höfði House (1986)',
     'images/gcse_cold_war/kt3/cw_l9_b4_ss20_mobile_launcher_dia.jpg': 'Soviet SS-20 Mobile Launcher Concept (1985)',
     'images/gcse_cold_war/kt3/cw_l10_b4_sdi_laser_satellite_1984.jpg': 'US DoD SDI Laser Satellite Concept (1984)',
     'images/gcse_cold_war/kt3/cw_l11_b4_bush_gorbachev_malta_1989.jpg': 'Gorbachev & Bush, Malta Summit (1989)',

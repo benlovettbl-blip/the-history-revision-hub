@@ -193,6 +193,8 @@ function parseArgs(argv) {
     concurrency: 4,
     model: 'gemini-4-neon',
     tier: 'batch',
+    dirTemplate: null,
+    outSuffix: '',
     stateFile: path.join(ROOT, 'temp_backups', unit === 'all' ? 'kdp_vision_batch_state.json' : `kdp_vision_batch_${unit}.json`),
     fresh: false,
   };
@@ -213,6 +215,8 @@ function parseArgs(argv) {
     else if (a.startsWith('--concurrency=')) out.concurrency = Math.max(1, Math.min(5, Number(a.slice('--concurrency='.length)) || 4));
     else if (a.startsWith('--model=')) out.model = a.slice('--model='.length).trim();
     else if (a.startsWith('--tier=')) out.tier = a.slice('--tier='.length).trim().toLowerCase();
+    else if (a.startsWith('--dir-template=')) out.dirTemplate = a.slice('--dir-template='.length).trim();
+    else if (a.startsWith('--out-suffix=')) out.outSuffix = a.slice('--out-suffix='.length).trim();
     else if (a.startsWith('--state-file=')) out.stateFile = path.resolve(a.slice('--state-file='.length).trim());
     else if (a === '--fresh') out.fresh = true;
   }
@@ -321,6 +325,8 @@ INTENTIONAL DESIGN CHOICES (do NOT flag these as defects):
 - Picture Credits page (p. ${spec.creditsPg}) is intentionally compact (~7.5–8.0pt) to keep all rights rows on 1 clean page.
 - ${spec.writeInCheck}
 - ${spec.rotatedMap ? 'Rotated 90° clockwise maps ("turn book 90° clockwise") are intentionally sideways.' : 'Portrait full-page maps are upright.'}
+- Part 3 Quick-Fire Quiz pages intentionally contain white framed write-in answer boxes and ✓/✗ tick boxes.
+- Named author attribution ("Written by ...") on the front cover, title page, copyright imprint, and inside back cover is intentional.
 
 Inspect EVERY attached image carefully:
 ${labels}
@@ -858,14 +864,18 @@ async function main() {
   const unitList = args.unit === 'all' ? UNIT_ORDER : [args.unit];
   const targets = unitList.map((u) => {
     const spec = BOOK_SPECS[u];
+    const resolvedDir = args.dir || (args.dirTemplate ? path.resolve(args.dirTemplate.replace(/\{unit\}/g, u)) : spec.defaultDir);
+    const resolvedCover = args.cover || (args.dirTemplate ? path.join(resolvedDir, 'kdp_wrap_cover.png') : spec.defaultCover);
+    const baseOut = args.out || spec.defaultOut;
+    const resolvedOut = args.outSuffix ? baseOut.replace(/\.md$/i, `${args.outSuffix}.md`) : baseOut;
     return {
       unit: u,
       spec,
-      dir: args.dir || spec.defaultDir,
-      cover: args.cover || spec.defaultCover,
+      dir: resolvedDir,
+      cover: resolvedCover,
       pages: args.pages,
       includeCover: args.includeCover,
-      outPath: args.out || spec.defaultOut,
+      outPath: resolvedOut,
     };
   });
 
