@@ -4,18 +4,20 @@
 - **Stage:** KS2 (Upper, Y4–6)
 - **Kind:** `ks2_textbook`
 - **Pages Audited:** 16 pp.
-- **Totals:** **0 HIGH** · **3 MED** · **2 LOW** (5 total)
-- **Tokens:** In `18,197` · Out `765` · Thoughts `14,683`
+- **Totals:** **0 HIGH** · **2 MED** · **5 LOW** (7 total)
+- **Tokens:** In `18,205` · Out `1,099` · Thoughts `13,086`
 
 ## Summary
-High-quality, age-appropriate UK KS2 reading anthology slice with clean typography and accurate history, marred only by a Lesson 1 date-range contradiction and a few image-framing/diagram issues. This KS2 Maya Civilisation textbook slice (pages 9–16) is well-designed, historically accurate, and free of leaks or layout overflows, with only one image defect on page 13.
+Clean, age-appropriate KS2 textbook slice with strong historical accuracy and compliant Lexend layout, marred only by a heavily pillarboxed image on page 6 and minor caption/crop/terminology issues on pages 3 and 7. High-quality, age-appropriate KS2 textbook slice with clean UK typography and accurate Maya history, containing only one monochrome heritage photo mismatch on p. 13 and minor Picture Word Bank cross-reference gaps on pp. 10 and 12.
 
-## Findings (5)
+## Findings (7)
 
 | Sev | Page | Category | Finding | Suggested Fix |
 | :--- | :--- | :--- | :--- | :--- |
-| **MED** | 2 | `historical_fact_error` | Internal chronology contradiction: the Lesson 1 date pill reads 'c. 2000 BC–AD 600' (also on Page 1 Contents), contradicting both the Page 2 subtitle ('Contrast With Britain c. AD 900') and Page 3 Part 3 ('c. AD 600–900'). | Update the Lesson 1 date pill on Pages 1 and 2 to 'c. 2000 BC–AD 900'. |
-| **MED** | 6 | `image_crop_or_mismatch` | The portrait photo of Royal Stela M and the Hieroglyphic Stairway at Copán sits inside a wide landscape frame, leaving roughly 60% of the image box as empty grey pillarbox margins. | Replace with a landscape photograph of the Copán Hieroglyphic Stairway or re-layout Part 1 with a side-by-side portrait image container. |
-| **MED** | 13 | `image_crop_or_mismatch` | The Part 2 photograph ('Temple II on Tikal’s Great Plaza') is a monochrome infrared black-and-white image with white foliage, clashing with the textbook's full-colour heritage plate standard. | Replace the infrared monochrome photo with a full-colour heritage photograph of a northern Yucatán Postclassic site (such as Uxmal or a cenote) or a full-colour photo of Tikal Temple II. |
-| **LOW** | 3 | `image_crop_or_mismatch` | The narrow panoramic crop of the Pyramid of the Magician at Uxmal clips the top edge of the summit temple. | Reframe the crop upward or use a wider-angle shot to give clear sky headroom above the temple roof. |
-| **LOW** | 7 | `caption_photo_conflict` | The caption describes a 'diagram of Maya shell-dot-bar base-20 numbers ... and the interlocking 260-day Tzolk'in and 365-day Haab' calendars', but the calendars are shown only as a plain text box with no visual diagram. | Add an interlocking cogwheel graphic for the two calendars or adjust the caption to refer to the base-20 diagram and calendar summary. |
+| **MED** | 6 | `image_crop_or_mismatch` | The portrait photograph of Royal Stela M and the 63-step Hieroglyphic Stairway at Copán is centred inside a wide landscape container, leaving large empty grey pillarbox margins across roughly two-thirds of the image box. | Replace with a landscape photograph of the Hieroglyphic Stairway or switch to a side-by-side portrait image and text layout to eliminate the wide grey voids. |
+| **MED** | 13 | `image_crop_or_mismatch` | Part 2 ('Rival Warfare & Thriving Northern Sea Cities') uses a monochrome/infrared black-and-white photo of Temple II at Tikal (with white foliage), clashing with the textbook's full-colour heritage plates and showing a southern city in a section about thriving northern cities. | Replace with a full-colour heritage photograph of a northern Postclassic/Yucatán city mentioned in the text (such as Uxmal or a Yucatán cenote) or a full-colour photo of Tikal. |
+| **LOW** | 3 | `historical_fact_error` | Part 2 states that Tikal engineers built reservoirs and chultuns "to store monsoon rain", whereas the Petén rainforest of Mesoamerica experiences a tropical wet/dry rainy season rather than a monsoon. | Replace "monsoon rain" with "rainy-season downpours" or "seasonal rain". |
+| **LOW** | 3 | `image_crop_or_mismatch` | The narrow letterbox crop of the Pyramid of the Magician at Uxmal clips the top edge of the upper summit temple. | Adjust the image crop or slightly increase the frame height so the top of the temple is fully visible. |
+| **LOW** | 7 | `caption_photo_conflict` | The caption states "Key Stage 2 diagram of Maya shell-dot-bar base-20 numbers (shell = 0, dot = 1, bar = 5) and the interlocking 260-day Tzolk'in and 365-day Haab' calendars", but only the base-20 numbers are shown visually; the calendars appear solely as a text callout. | Add a visual cogwheel diagram for the Tzolk'in and Haab' calendars or revise the caption to state that the calendars are summarised alongside the base-20 diagram. |
+| **LOW** | 10 | `house_style_or_typo` | The 'Words to Spot' bar directs pupils to 'Picture Word Bank • Page 15', but four of the five listed terms ('Popol Vuh', 'Xibalba', 'Kukulkan', 'Equinox') do not appear on Page 15. | Reword the signpost to clarify that selected key words appear on Page 15 (e.g. 'See key terms on p. 15') or align the highlighted terms with the Picture Word Bank. |
+| **LOW** | 12 | `house_style_or_typo` | The 'Words to Spot' bar directs pupils to 'Picture Word Bank • Page 15', but four of the five listed terms ('Drought', 'Deforestation', 'Multi-causal', 'Postclassic') do not appear on Page 15. | Reword the signpost to clarify that selected key words appear on Page 15 (e.g. 'See key terms on p. 15') or align the highlighted terms with the Picture Word Bank. |

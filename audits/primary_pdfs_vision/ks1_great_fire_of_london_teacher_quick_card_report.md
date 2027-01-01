@@ -4,16 +4,15 @@
 - **Stage:** KS1 (Ages 5–7)
 - **Kind:** `ks1_quick_card`
 - **Pages Audited:** 2 pp.
-- **Totals:** **0 HIGH** · **1 MED** · **2 LOW** (3 total)
-- **Tokens:** In `3,522` · Out `443` · Thoughts `3,395`
+- **Totals:** **0 HIGH** · **2 MED** · **0 LOW** (2 total)
+- **Tokens:** In `3,526` · Out `360` · Thoughts `3,201`
 
 ## Summary
-High-quality, well-laid-out double-sided Teacher Quick-Card with strong safeguarding reassurance and clear assessment look-fors, requiring minor factual tightening on straw/fire engines and one possessive apostrophe fix.
+Clean, well-structured KS1 Teacher Quick-Card with strong layout and safeguarding, marred only by a minor internal contradiction on straw roofs between pages 1 and 2 and an over-simplification about 1666 fire engines.
 
-## Findings (3)
+## Findings (2)
 
 | Sev | Page | Category | Finding | Suggested Fix |
 | :--- | :--- | :--- | :--- | :--- |
-| **MED** | 2 | `historical_fact_error` | Under 'Pairs Well With…', the Science link states '(wood & straw vs brick & stone)', which contradicts Page 1's Myth 2 explicitly busting the straw-thatch myth ('Straw thatch was banned in 1212') and does not match the Page 2 Object Box ('dry wood & 1 real clay brick'). | Change '(wood & straw vs brick & stone)' to '(wood vs brick & stone)' or '(wood & dry hay vs brick & stone)' to stay consistent with Page 1's myth-busting. |
-| **LOW** | 1 | `historical_fact_error` | Core Fact 2 states 'there were no fire engines', which is slightly inaccurate historically as 1666 London parishes did have rudimentary hand-pumped fire engines, though no organised fire brigade or modern motorised engines. | Revise to 'there were no modern fire engines or fire brigade'. |
-| **LOW** | 2 | `house_style_or_typo` | Under 'Continuous Provision, Tuff Tray & Role-Play Ideas', 'Samuel Pepys desk' is missing a possessive apostrophe, inconsistent with 'Pepys’s' used three times elsewhere on the same page. | Change 'Samuel Pepys desk' to 'Samuel Pepys’s desk'. |
+| **MED** | 1 | `historical_fact_error` | Under '3 Core Facts Every Child Should Keep' (point 2), the text states 'and there were no fire engines.' Small manual hand-pumped fire engines did exist in 1666 London, though they were few and struggled in narrow streets. | Revise to 'and there were no modern fire engines' (or 'no fast fire engines', matching the Gentle Reassurance Script). |
+| **MED** | 2 | `historical_fact_error` | Under 'Pairs Well With…', the Science link states 'KS1 Science: Uses of Everyday Materials (wood & straw vs brick & stone)', which contradicts the Page 1 myth-buster ('Straw thatch was banned in 1212; houses had overhanging timber frames, tarred roofs, and sheds packed with dry hay') and risks reinforcing the thatch-roof myth. | Change '(wood & straw vs brick & stone)' to '(wood & hay vs brick & stone)' or '(timber vs brick & stone)' to align with the Page 1 myth-buster. |

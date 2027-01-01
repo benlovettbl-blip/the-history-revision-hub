@@ -4,16 +4,15 @@
 - **Stage:** KS1 (Ages 5–7)
 - **Kind:** `ks1_table_cards`
 - **Pages Audited:** 4 pp.
-- **Totals:** **1 HIGH** · **1 MED** · **1 LOW** (3 total)
-- **Tokens:** In `3,754` · Out `473` · Thoughts `2,804`
+- **Totals:** **0 HIGH** · **2 MED** · **0 LOW** (2 total)
+- **Tokens:** In `3,761` · Out `336` · Thoughts `3,805`
 
 ## Summary
-Mostly clean KS1 table cards pack, with one sorting-instruction logic error on page 3 and two image-selection issues on pages 1 and 2.
+Generally clean and print-ready 4-page KS1 table cards pack with two minor visual defects: an obscured aircraft photo on page 1 and an inconsistent italicised caption on page 2.
 
-## Findings (3)
+## Findings (2)
 
 | Sev | Page | Category | Finding | Suggested Fix |
 | :--- | :--- | :--- | :--- | :--- |
-| **HIGH** | 3 | `primary_desk_or_giveaway_defect` | Top-right instruction says "Cut out and place inside 2 overlapping PE hoops", but the three cards below ("LONG AGO", "BOLD PILOTS", "SPACE AGE") are sequential historical eras rather than a 2-circle Venn diagram; placing "BOLD PILOTS" in the overlap implies 1920s–30s pilots belong to both "Long Ago" and "Space Age". | Change the header instruction to "Cut out and place inside 3 PE hoops" (or "3 PE hoops in a timeline row"). |
-| **MED** | 1 | `image_crop_or_mismatch` | The "1930s Plane" sorting card depicts a crowd of people walking towards the camera (Amelia Earhart and spectators) with the aircraft mostly hidden behind them in the upper-left corner, rather than clearly showing a 1930s plane for KS1 pupils sorting machines. | Replace with a clear, unobstructed photograph of a 1930s aeroplane (such as Amelia Earhart's Lockheed Vega or Amy Johnson's Gypsy Moth). |
-| **LOW** | 2 | `image_crop_or_mismatch` | The "1783 Balloon" sequence card uses an uncropped archival French broadside with dense, tiny foreign text and grey scan borders, reducing the balloon's visibility for KS1 readers. | Crop tightly to the balloon illustration or reuse the clean isolated Montgolfier balloon graphic from page 1. |
+| **MED** | 1 | `image_crop_or_mismatch` | On the '1930s Plane' sorting card (bottom-left), the photograph is dominated by a crowd of people walking in the foreground, obscuring most of the aircraft behind them so the machine itself is hard for KS1 pupils to identify and sort. | Replace with a clear, unobstructed photograph showing a full 1930s aircraft (e.g. Amelia Earhart's Lockheed Vega or a 1930s biplane/monoplane in full view). |
+| **MED** | 2 | `layout_overflow` | On the '1783 Balloon' sequence card (top-left), the caption 'Hot air lifts a fancy French balloon.' is set in italics, contradicting the upright regular typography used on the other three cards and leaking italics into the KS1 Lexend primary layout. | Change the '1783 Balloon' caption to upright regular text to match the other three sequence cards. |

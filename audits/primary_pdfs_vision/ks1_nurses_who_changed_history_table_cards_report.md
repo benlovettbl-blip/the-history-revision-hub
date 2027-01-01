@@ -4,18 +4,18 @@
 - **Stage:** KS1 (Ages 5–7)
 - **Kind:** `ks1_table_cards`
 - **Pages Audited:** 4 pp.
-- **Totals:** **2 HIGH** · **3 MED** · **0 LOW** (5 total)
-- **Tokens:** In `3,753` · Out `790` · Thoughts `3,367`
+- **Totals:** **1 HIGH** · **2 MED** · **2 LOW** (5 total)
+- **Tokens:** In `3,747` · Out `724` · Thoughts `3,655`
 
 ## Summary
-Clean layout and age-appropriate KS1 design, but two major pedagogical defects undermine the sorting and sequencing tasks: a monochrome 1948 photo is used to represent a modern 'Today' NHS ward on page 1, and all four sequencing cards on page 2 are pre-numbered 1–4.
+Overall clean, print-ready KS1 layout with good cut lines and typography, but contains an anachronistic modern night photo for 1854 Scutari Barracks, a caption-image mismatch on the Scutari sequence card, sorting giveaways on the PE-hoop labels, and an untrimmed museum photo on the Rose Chart clue card.
 
 ## Findings (5)
 
 | Sev | Page | Category | Finding | Suggested Fix |
 | :--- | :--- | :--- | :--- | :--- |
-| **HIGH** | 1 | `caption_photo_conflict` | On the 'Sort Old (1854) & Today' sheet, the 'Clean NHS Ward' card uses a monochrome/sepia 1948 photograph of Aneurin Bevan and nurses in 1940s uniforms, which contradicts the 'Today' category and will cause KS1 pupils to sort it into 'Old'. | Replace the 1948 monochrome photo with a bright, full-colour contemporary photograph of a modern NHS hospital ward. |
-| **HIGH** | 2 | `primary_desk_or_giveaway_defect` | The activity instructs pupils to 'Shuffle & put these 4 events in order!', but all four cut-out cards are explicitly numbered '1. Growing Up', '2. 1854 Scutari', '3. 1855 British Hotel', and '4. Remembered Today', giving away the sequence. | Remove the leading numbers ('1.', '2.', '3.', '4.') from the card headings so pupils must sequence the events using historical clues rather than matching numbers. |
-| **MED** | 1 | `image_crop_or_mismatch` | The '1854 Scutari Barracks' card shows a modern colour photograph dominated by a large contemporary monument of three soldiers and a Turkish flag in the foreground, obscuring the barracks building and visually clashing with the 'Old (1854)' sorting category. | Replace with a clear 1850s historical print or painting of Scutari Barracks Hospital. |
-| **MED** | 1 | `primary_desk_or_giveaway_defect` | On the 'Sort Old (1854) & Today' cards, the labels '1854 Scutari Barracks' and 'St Thomas’ Today' explicitly include the sorting category words ('1854' and 'Today'), giving away the answers. | Change the labels to 'Scutari Barracks' and 'St Thomas’ Hospital' so pupils must use visual and historical clues to sort them. |
-| **MED** | 2 | `caption_photo_conflict` | Card '2. 1854 Scutari' is captioned 'Florence cleans dark hospital wards.', but the painting (Jerry Barrett's 'The Mission of Mercy') shows Florence Nightingale standing outdoors/in a bright courtyard greeting arriving soldiers rather than cleaning a dark ward. | Either update the caption to match the painting (e.g. 'Florence helps wounded soldiers at Scutari.') or swap the image for an interior illustration of Scutari Hospital ward. |
+| **HIGH** | 1 | `caption_photo_conflict` | The '1854 Scutari Barracks' card uses a modern night-time photograph of Selimiye Barracks lit by modern electric floodlights, which is anachronistic and contradicts the 'Sort Old (1854) & Today' activity. | Replace the modern night photo with a contemporary 1850s engraving, watercolour, or period photograph of Scutari Barracks. |
+| **MED** | 2 | `caption_photo_conflict` | The '1854 Scutari' card caption reads 'Florence cleans dark hospital wards.' but the image (Jerry Barrett's 'The Mission of Mercy') shows Florence standing in a sunlit archway/courtyard receiving soldiers rather than cleaning wards. | Replace the image with a period illustration of Florence inside a Scutari hospital ward, or update the caption to match the scene (e.g., 'Florence welcomes wounded soldiers at Scutari.'). |
+| **MED** | 3 | `primary_desk_or_giveaway_defect` | The PE-Hoop Sorting Labels print explicit sorting keywords directly on the hoop cards ('Scutari Hospital, lamp rounds, rose chart & nursing school!' under FLORENCE and 'Jamaica, herbs, hot soup & the British Hotel!' under MARY), giving away where the table cards belong during sorting. | Remove the keyword lists from the pupil hoop labels (keeping just 'FLORENCE', 'BOTH', and 'MARY', optionally with small portraits) and move the fact summaries to teacher notes. |
+| **LOW** | 2 | `caption_photo_conflict` | The 'Remembered Today' card caption reads 'Statues honour both brave women in London.' but the photograph depicts only Mary Seacole's statue. | Display side-by-side photos of both Mary Seacole's and Florence Nightingale's London statues, or update the caption to reference Mary's statue specifically. |
+| **LOW** | 4 | `image_crop_or_mismatch` | The 'Clue 1: Rose Chart' image is untrimmed, showing a grey background margin on the left and dark book/table edges along the top and bottom. | Crop the Rose Chart image tightly to the clean edges of the printed diagram page. |

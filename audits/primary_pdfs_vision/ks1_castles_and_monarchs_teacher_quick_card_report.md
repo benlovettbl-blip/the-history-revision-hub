@@ -4,16 +4,16 @@
 - **Stage:** KS1 (Ages 5–7)
 - **Kind:** `ks1_quick_card`
 - **Pages Audited:** 2 pp.
-- **Totals:** **0 HIGH** · **2 MED** · **1 LOW** (3 total)
-- **Tokens:** In `3,252` · Out `464` · Thoughts `5,533`
+- **Totals:** **0 HIGH** · **1 MED** · **2 LOW** (3 total)
+- **Tokens:** In `3,266` · Out `537` · Thoughts `3,401`
 
 ## Summary
-Clean, well-structured KS1 Teacher Quick-Card with one US spelling error, one 1066 stone-castle factual contradiction, and a minor carpet-time inconsistency between pages.
+Clean, well-structured KS1 Teacher Quick-Card with strong safeguarding tone and clear layout, needing minor historical precision fixes and a carpet-time consistency tweak.
 
 ## Findings (3)
 
 | Sev | Page | Category | Finding | Suggested Fix |
 | :--- | :--- | :--- | :--- | :--- |
-| **MED** | 1 | `house_style_or_typo` | Gentle Safeguarding Note uses the US spelling "cozy fireplaces" instead of UK English. | Change "cozy fireplaces" to "cosy fireplaces". |
-| **MED** | 2 | `historical_fact_error` | GDS (Greater Depth) Look-For states "Compares stone castles (1066) with bright modern palaces (Windsor/Buckingham) across 900 years." Early 1066 Norman castles were wooden motte-and-bailey forts rather than stone castles, which also contradicts Page 1 Core Fact 1 ("Early castles stood on grassy hills called mottes; later builders made strong stone castles"). | Revise to "Compares early castles (1066) and stone castles with bright modern palaces (Windsor/Buckingham) over 900 years." |
-| **LOW** | 2 | `house_style_or_typo` | Standard 40-Minute Lesson Rhythm lists "8–10 mins MAX" for Carpet Story Mode, contradicting both Page 1 ("8m carpet max") and the Page 2 heading's "“Age + 2” Carpet Cap" for Year 1 (Ages 5–6, i.e. 7–8 mins). | Change "8–10 mins MAX" to "7–8 mins MAX" (or "8 mins MAX") so both sides match. |
+| **MED** | 2 | `historical_fact_error` | In the GDS row of the Observation Tick-Sheet, 'Compares early wooden & stone castles (1066–1070s) with bright modern palaces (Windsor/Buckingham) across 900 years' contrasts Windsor with 1066–1070s castles, even though Windsor Castle was itself founded by William the Conqueror in the 1070s as a motte-and-bailey castle. | Change '(Windsor/Buckingham)' to '(e.g. Buckingham/Kensington Palace)' or note that Windsor began as a 1070s castle later remodelled into a grand royal residence. |
+| **LOW** | 1 | `historical_fact_error` | Core Fact 3 states 'British monarchs changed from Elizabeth I and Victoria to Elizabeth II and King Charles III', anachronistically labelling Elizabeth I (Queen of England and Ireland, 1558–1603, prior to the 1707 Act of Union) as a British monarch. | Reword 'British monarchs' to 'Monarchs in Britain' or 'English and British monarchs'. |
+| **LOW** | 2 | `house_style_or_typo` | Under 'Standard 40-Minute Lesson Rhythm (“Age + 2” Carpet Cap)' for Year 1 (Ages 5–6), the Carpet Story Mode column states '8–10 mins MAX', contradicting both the 'Age + 2' cap (7–8 mins for ages 5–6) and Page 1's pacing line ('8m carpet max'). | Update '8–10 mins MAX' to '7–8 mins MAX' (or '8 mins MAX') so it aligns with Page 1 and the 'Age + 2' rule. |

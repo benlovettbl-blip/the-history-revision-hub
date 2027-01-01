@@ -4,17 +4,16 @@
 - **Stage:** KS1 (Ages 5–7)
 - **Kind:** `ks1_floorbook`
 - **Pages Audited:** 8 pp.
-- **Totals:** **2 HIGH** · **2 MED** · **0 LOW** (4 total)
-- **Tokens:** In `6,695` · Out `711` · Thoughts `5,520`
+- **Totals:** **0 HIGH** · **2 MED** · **1 LOW** (3 total)
+- **Tokens:** In `6,692` · Out `480` · Thoughts `5,812`
 
 ## Summary
-Generally clean and age-appropriate KS1 Floorbook pack, but marred by a decapitated portrait crop and oversized cut-out cards on page 5, mismatched Q2 matching photographs on page 1, and a Lesson 5 title mismatch on page 7.
+Overall clean, well-structured KS1 Floorbook Topic Pack with three minor-to-moderate defects: a Lesson 5 title/enquiry mismatch between the glue-in sheet and Floorbook header, a cramped matching-line gap on Page 1, and US 'Report Card' wording on Page 8.
 
-## Findings (4)
+## Findings (3)
 
 | Sev | Page | Category | Finding | Suggested Fix |
 | :--- | :--- | :--- | :--- | :--- |
-| **HIGH** | 1 | `image_crop_or_mismatch` | In Q2 ('Draw a line'), the bottom picture intended to match 'stone barracks' depicts a war memorial statue of three figures on a plinth in the foreground rather than stone barracks; in addition, the top picture for 'clean NHS ward' is a 1948 black-and-white archival photo that looks 'old' to ages 5–7 in an 'Old & New Hospitals' lesson. | Replace the bottom photo with a clear exterior photograph of Scutari (Selimiye) stone barracks, and replace the top photo with a bright, modern full-colour photograph of a clean NHS hospital ward. |
-| **HIGH** | 5 | `image_crop_or_mismatch` | The thumbnail portrait next to the 'Florence' column header is centre-cropped so Florence Nightingale's entire head and face are severed, showing only her black dress and hands. | Re-crop the 1858 photograph using top/face-centred framing (object-position: center top) so Florence Nightingale's head and face are clearly visible. |
-| **MED** | 5 | `primary_desk_or_giveaway_defect` | The instruction states '(3 fit in each column above!)', but each dashed cut-out card is ~10% of the page height (~30% for 3 stacked) while the available column space below the header divider is only ~27.4% tall, and cards (~28% page width) cannot sit side-by-side in the ~43%-wide columns. | Reduce the height of the 6 cut-out cards by ~15–20% (or increase the height of the two target column boxes) so 3 trimmed cards comfortably stack inside each column with glue margin. |
-| **MED** | 7 | `house_style_or_typo` | The Lesson 5 Floorbook Enquiry Header reads 'Lesson 5: The British Hotel — How did Mary Seacole help soldiers in her own way?', which contradicts the Lesson 5 Loose Glue-In Sheet on page 5 titled 'Florence & Mary' (a comparison sort of both women). | Align the Lesson 5 title and enquiry question across pages 5 and 7 (e.g. update the page 7 header to 'Lesson 5: Florence & Mary — How were Florence Nightingale and Mary Seacole similar and different?'). |
+| **MED** | 1 | `primary_desk_or_giveaway_defect` | In Q2 ('Draw a line from each picture dot (●) to the matching word dot (●)'), the horizontal channel between the two dot columns is very narrow (~5% of page width) while the word boxes have excessive internal padding, leaving cramped space for KS1 pupils to draw crossing lines. | Narrow the right-hand word boxes and widen the horizontal gap between the picture dots and word dots to give ages 5–7 clear space for diagonal matching lines. |
+| **MED** | 7 | `house_style_or_typo` | The Floorbook Enquiry Header for Lesson 5 reads 'Lesson 5: The British Hotel — How did Mary Seacole help soldiers in her own way?', which conflicts with the actual Lesson 5 Loose Glue-In Sheet on page 5 ('Florence & Mary', a comparison sort of both women). | Align the Lesson 5 Floorbook header on page 7 with page 5 (e.g. 'Lesson 5: Florence & Mary — How were Florence Nightingale and Mary Seacole similar and different?'). |
+| **LOW** | 8 | `house_style_or_typo` | The footer uses US school terminology: 'Scribe initials + date on each bubble for Report Card evidence!' | Replace 'Report Card evidence!' with UK primary terminology such as 'assessment evidence!' or 'Floorbook evidence!'. |
