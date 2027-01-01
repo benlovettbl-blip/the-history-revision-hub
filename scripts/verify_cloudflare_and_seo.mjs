@@ -68,12 +68,23 @@ const redirectsPath = path.join(distDir, '_redirects');
 const sitemap = fs.existsSync(sitemapPath) ? fs.readFileSync(sitemapPath, 'utf8') : '';
 const headersTxt = fs.existsSync(headersPath) ? fs.readFileSync(headersPath, 'utf8') : '';
 const redirectsTxt = fs.existsSync(redirectsPath) ? fs.readFileSync(redirectsPath, 'utf8') : '';
+let staticRedirectCount = 0;
+let dynamicRedirectCount = 0;
+let seenDynamicRedirect = false;
 for (const line of redirectsTxt.split(/\r?\n/)) {
   const trimmed = line.trim();
   if (!trimmed || trimmed.startsWith('#')) continue;
   const parts = trimmed.split(/\s+/);
   const src = parts[0] || '';
   const dst = parts[1] || '';
+  const status = parts[2] || '302';
+  const isDynamic = seenDynamicRedirect || src.includes('*') || src.includes(':') || status === '200';
+  if (isDynamic) {
+    seenDynamicRedirect = true;
+    dynamicRedirectCount++;
+  } else {
+    staticRedirectCount++;
+  }
   if (
     /^\/(?:schools|international|planner)(?:\/\*|\/)?$/i.test(src) &&
     dst === '/'
@@ -82,6 +93,16 @@ for (const line of redirectsTxt.split(/\r?\n/)) {
       `Forbidden redirect in dist/_redirects blocks free hub route: "${trimmed}"`,
     );
   }
+}
+if (staticRedirectCount > 2000) {
+  seoErrors.push(
+    `dist/_redirects has ${staticRedirectCount} static rules — exceeds Cloudflare 2,000-static-rule limit [code 100324]!`,
+  );
+}
+if (dynamicRedirectCount > 100) {
+  seoErrors.push(
+    `dist/_redirects has ${dynamicRedirectCount} dynamic rules (every rule after the first * wildcard counts as dynamic) — exceeds Cloudflare 100-dynamic-rule limit [code 100324]! Move all exact-path 301s above the first wildcard.`,
+  );
 }
 const headerPatterns = headersTxt
   .split(/\r?\n/)
@@ -350,5 +371,5 @@ if (overAsset.length || overJs.length || seoErrors.length) {
 }
 
 console.log(
-  `✅ Cloudflare Edge (${totalFiles.toLocaleString()} / 20,000 files, ${headerPatterns.length} / 100 _headers rules + security headers, <25 MiB assets, <500 kB JS) & ${SEO_UNIT_ROUTES.length} courses + ${verifiedLessonRoutes} lesson SEO pages + /library/ + privacy/terms + ${RESEARCH_LABS_SEO_PAGES.length + 1} research-labs + ${ESCAPE_ROOMS_CATALOG.length + 1} escape-rooms + /schools/, /international/ & /planner/ free hubs + sitemap.xml verified!`,
+  `✅ Cloudflare Edge (${totalFiles.toLocaleString()} / 20,000 files, ${headerPatterns.length} / 100 _headers rules, ${staticRedirectCount}/2000 static & ${dynamicRedirectCount}/100 dynamic _redirects + security headers, <25 MiB assets, <500 kB JS) & ${SEO_UNIT_ROUTES.length} courses + ${verifiedLessonRoutes} lesson SEO pages + /library/ + privacy/terms + ${RESEARCH_LABS_SEO_PAGES.length + 1} research-labs + ${ESCAPE_ROOMS_CATALOG.length + 1} escape-rooms + /schools/, /international/ & /planner/ free hubs + sitemap.xml verified!`,
 );

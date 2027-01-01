@@ -1,16 +1,21 @@
-# Dual-Compatible Clean Course Redirects (Cloudflare Pages & Netlify)
+# ==============================================================================
+# Cloudflare Workers Static Assets & Netlify Redirects
+# IMPORTANT: Keep ALL exact-path static 301 rules ABOVE the first wildcard (*)
+# rule at the bottom! Cloudflare classifies every rule after the first dynamic
+# (*) rule as dynamic (100-rule max, code 100324), whereas static rules above
+# the first wildcard have a 2,000-rule limit.
+# ==============================================================================
+
+# 1. Clean Course & Hub Vanity Redirects (Static 301)
 /for-schools                    /schools/                      301
 /departments                    /schools/                      301
 /for-departments                /schools/                      301
 /ks3-planner                    /planner/                      301
 /curriculum-planner             /planner/                      301
-/usa/*                          /usa-1954-1975/                301
 /usa                            /usa-1954-1975/                301
 /usa-conflict-home-and-abroad   /usa-1954-1975/                301
-/cme/*                          /conflict-in-the-middle-east/  301
 /cme                            /conflict-in-the-middle-east/  301
 /middle-east-1945-1995          /conflict-in-the-middle-east/  301
-/eee/*                          /early-elizabethan-england/    301
 /eee                            /early-elizabethan-england/    301
 /elizabethan-england            /early-elizabethan-england/    301
 /edexcel-cold-war               /gcse-cold-war-1941-1991/      301
@@ -35,44 +40,12 @@
 /superpower-relations-cold-war  /cold-war-1945-1991/           301
 /primary-ww2-home-front         /ks2-world-war-2/              301
 
-# Canonical PDF Redirects (Served from Cloudflare R2: media.historystep.co.uk)
-/pdfs/KS2_World_War_II_Master_Knowledge_Retrieval_Companion.pdf                     https://media.historystep.co.uk/pdfs/ks2_ww2_retrieval_companion.pdf 301
-/pdfs/ks2_ww2/KS2_World_War_II_Master_Knowledge_Retrieval_Companion.pdf             https://media.historystep.co.uk/pdfs/ks2_ww2_retrieval_companion.pdf 301
-/pdfs/ks2_ww2/ks2_ww2_pupil_workbook.pdf                                            https://media.historystep.co.uk/pdfs/ks2_ww2_pupil_workbook.pdf 301
-/pdfs/ks2_ww2/ks2_ww2_scheme_of_work.pdf                                            https://media.historystep.co.uk/pdfs/ks2_ww2_scheme_of_work.pdf 301
-/pdfs/ks2_ww2/ks2_ww2_textbook.pdf                                                  https://media.historystep.co.uk/pdfs/ks2_ww2_textbook.pdf 301
-/pdfs/Medieval_England_Master_Knowledge_Retrieval_Companion.pdf                     https://media.historystep.co.uk/pdfs/medieval_england_retrieval_companion.pdf 301
-/pdfs/Crown_Church_or_Parliament_Master_Knowledge_Retrieval_Companion.pdf           https://media.historystep.co.uk/pdfs/monarchy_religion_power_retrieval_companion.pdf 301
-/pdfs/The_First_British_Empire_Master_Knowledge_Retrieval_Companion.pdf             https://media.historystep.co.uk/pdfs/first_british_empire_retrieval_companion.pdf 301
-/pdfs/first_british_empire_quiz_pack.pdf                                            https://media.historystep.co.uk/pdfs/first_british_empire_retrieval_companion.pdf 301
-/pdfs/The_Second_British_Empire_Master_Knowledge_Retrieval_Companion.pdf            https://media.historystep.co.uk/pdfs/second_british_empire_retrieval_companion.pdf 301
-/pdfs/Industrialisation_Power_and_Protest_Master_Knowledge_Retrieval_Companion.pdf  https://media.historystep.co.uk/pdfs/industrialisation_and_empire_retrieval_companion.pdf 301
-/pdfs/Causes_of_the_Great_War_Master_Knowledge_Retrieval_Companion.pdf              https://media.historystep.co.uk/pdfs/great_war_retrieval_companion.pdf 301
-/pdfs/The_Course_of_the_Great_War_Master_Knowledge_Retrieval_Companion.pdf          https://media.historystep.co.uk/pdfs/great_war_part2_retrieval_companion.pdf 301
-/pdfs/The_Course_of_the_Great_War_Master_Retrieval_and_Literary_Companion.pdf       https://media.historystep.co.uk/pdfs/great_war_part2_retrieval_companion.pdf 301
-/pdfs/The_Course_of_the_Great_War_Combined_Master_Scholar_Workbook.pdf              https://media.historystep.co.uk/pdfs/great_war_part2_combined_workbook.pdf 301
-/pdfs/Water_and_Sanitation_Master_Knowledge_Retrieval_Companion.pdf                 https://media.historystep.co.uk/pdfs/water_and_sanitation_retrieval_companion.pdf 301
-/pdfs/The_Shoah_Master_Knowledge_Retrieval_Companion.pdf                            https://media.historystep.co.uk/pdfs/the_shoah_retrieval_companion.pdf 301
-/pdfs/Post_War_Britain_Master_Knowledge_Retrieval_Companion.pdf                     https://media.historystep.co.uk/pdfs/post_war_britain_retrieval_companion.pdf 301
-/pdfs/History_of_Australia_Master_Knowledge_Retrieval_Companion.pdf                 https://media.historystep.co.uk/pdfs/australia_retrieval_companion.pdf 301
-/pdfs/Superpower_Relations_and_Cold_War_Master_Knowledge_Retrieval_Companion.pdf    https://media.historystep.co.uk/pdfs/cold_war_retrieval_companion.pdf 301
-/pdfs/Conflict_in_the_Middle_East_Master_Knowledge_Retrieval_Companion.pdf          https://media.historystep.co.uk/pdfs/cme_new_retrieval_companion.pdf 301
-/pdfs/Medicine_Through_Time_Master_Knowledge_Retrieval_Companion.pdf                https://media.historystep.co.uk/pdfs/edexcel_medicine_retrieval_companion.pdf 301
-/pdfs/Medicine_Thematic_Study_Master_Knowledge_Retrieval_Companion.pdf              https://media.historystep.co.uk/pdfs/edexcel_medicine_retrieval_companion.pdf 301
-/pdfs/Western_Front_Master_Knowledge_Retrieval_Companion.pdf                        https://media.historystep.co.uk/pdfs/edexcel_medicine_western_front_retrieval_companion.pdf 301
-/pdfs/Crime_and_Punishment_Master_Knowledge_Retrieval_Companion.pdf                 https://media.historystep.co.uk/pdfs/crime_punishment_retrieval_companion.pdf 301
-/pdfs/Whitechapel_Master_Knowledge_Retrieval_Companion.pdf                          https://media.historystep.co.uk/pdfs/crime_punishment_whitechapel_retrieval_companion.pdf 301
-/pdfs/USA_1954_1975_Master_Knowledge_Retrieval_Companion.pdf                        https://media.historystep.co.uk/pdfs/usa_retrieval_companion.pdf 301
-/pdfs/Early_Elizabethan_England_Master_Knowledge_Retrieval_Companion.pdf            https://media.historystep.co.uk/pdfs/eee_retrieval_companion.pdf 301
-/pdfs/Richard_I_and_King_John_Master_Knowledge_Retrieval_Companion.pdf              https://media.historystep.co.uk/pdfs/richard_and_john_retrieval_companion.pdf 301
-/pdfs/Weimar_and_Nazi_Germany_Master_Knowledge_Retrieval_Companion.pdf              https://media.historystep.co.uk/pdfs/weimar_nazi_germany_retrieval_companion.pdf 301
-/pdfs/Russia_and_the_Soviet_Union_Master_Knowledge_Retrieval_Companion.pdf          https://media.historystep.co.uk/pdfs/russia_soviet_union_retrieval_companion.pdf 301
-/pdfs/cme_revision_guide.pdf                                                        https://media.historystep.co.uk/pdfs/cme_new_revision_guide.pdf 301
-/pdfs/cme_mastery_pack_FULL.pdf                                                     https://media.historystep.co.uk/pdfs/cme_new_mastery_pack_FULL.pdf 301
-/pdfs/med_mastery_pack_FULL.pdf                                                     https://media.historystep.co.uk/pdfs/edexcel_medicine_mastery_pack_FULL.pdf 301
-/pdfs/*                                                                               https://media.historystep.co.uk/pdfs/:splat 301
+# 2. Legacy Retired Routes (Static 301)
+/chess                          /                              301
+/chess/                         /                              301
+/chess-club                     /                              301
 
-# Renamed Lesson & Reading Slug Redirects (Prevent Soft-404 Homepage Fallbacks)
+# 3. Renamed Lesson & Reading Slugs (Static 301 — Prevent Soft-404 Homepage Fallbacks)
 /second-british-empire/the-imperial-verdict-workshop-of-the-world-or-exploitation/ /second-british-empire/workshop-of-the-world-or-age-of-extraction-1851-1914/ 301
 /second-british-empire/the-imperial-verdict-workshop-of-the-world-or-exploitation  /second-british-empire/workshop-of-the-world-or-age-of-extraction-1851-1914/ 301
 /second-british-empire/engines-of-empire-mercantilism-naval-supremacy-and-portsmouth-dockyard/ /second-british-empire/engines-of-empire-mercantilism-naval-supremacy-and-royal-dockyards/ 301
@@ -122,10 +95,47 @@
 /russia-and-the-soviet-union/women-family-life-and-ethnic-persecution/ /russia-and-the-soviet-union/kt-4-4-women-family-life-and-ethnic-persecution/ 301
 /russia-and-the-soviet-union/women-family-life-and-ethnic-persecution  /russia-and-the-soviet-union/kt-4-4-women-family-life-and-ethnic-persecution/ 301
 
-# Legacy retired routes — redirect old bookmarks/QR codes to homepage
-/chess                          /                              301
-/chess/                         /                              301
-/chess-club                     /                              301
+# 4. Canonical Exact PDF Redirects (Static 301 — Served from Cloudflare R2: media.historystep.co.uk)
+/pdfs/KS2_World_War_II_Master_Knowledge_Retrieval_Companion.pdf                     https://media.historystep.co.uk/pdfs/ks2_ww2_retrieval_companion.pdf 301
+/pdfs/ks2_ww2/KS2_World_War_II_Master_Knowledge_Retrieval_Companion.pdf             https://media.historystep.co.uk/pdfs/ks2_ww2_retrieval_companion.pdf 301
+/pdfs/ks2_ww2/ks2_ww2_pupil_workbook.pdf                                            https://media.historystep.co.uk/pdfs/ks2_ww2_pupil_workbook.pdf 301
+/pdfs/ks2_ww2/ks2_ww2_scheme_of_work.pdf                                            https://media.historystep.co.uk/pdfs/ks2_ww2_scheme_of_work.pdf 301
+/pdfs/ks2_ww2/ks2_ww2_textbook.pdf                                                  https://media.historystep.co.uk/pdfs/ks2_ww2_textbook.pdf 301
+/pdfs/Medieval_England_Master_Knowledge_Retrieval_Companion.pdf                     https://media.historystep.co.uk/pdfs/medieval_england_retrieval_companion.pdf 301
+/pdfs/Crown_Church_or_Parliament_Master_Knowledge_Retrieval_Companion.pdf           https://media.historystep.co.uk/pdfs/monarchy_religion_power_retrieval_companion.pdf 301
+/pdfs/The_First_British_Empire_Master_Knowledge_Retrieval_Companion.pdf             https://media.historystep.co.uk/pdfs/first_british_empire_retrieval_companion.pdf 301
+/pdfs/first_british_empire_quiz_pack.pdf                                            https://media.historystep.co.uk/pdfs/first_british_empire_retrieval_companion.pdf 301
+/pdfs/The_Second_British_Empire_Master_Knowledge_Retrieval_Companion.pdf            https://media.historystep.co.uk/pdfs/second_british_empire_retrieval_companion.pdf 301
+/pdfs/Industrialisation_Power_and_Protest_Master_Knowledge_Retrieval_Companion.pdf  https://media.historystep.co.uk/pdfs/industrialisation_and_empire_retrieval_companion.pdf 301
+/pdfs/Causes_of_the_Great_War_Master_Knowledge_Retrieval_Companion.pdf              https://media.historystep.co.uk/pdfs/great_war_retrieval_companion.pdf 301
+/pdfs/The_Course_of_the_Great_War_Master_Knowledge_Retrieval_Companion.pdf          https://media.historystep.co.uk/pdfs/great_war_part2_retrieval_companion.pdf 301
+/pdfs/The_Course_of_the_Great_War_Master_Retrieval_and_Literary_Companion.pdf       https://media.historystep.co.uk/pdfs/great_war_part2_retrieval_companion.pdf 301
+/pdfs/The_Course_of_the_Great_War_Combined_Master_Scholar_Workbook.pdf              https://media.historystep.co.uk/pdfs/great_war_part2_combined_workbook.pdf 301
+/pdfs/Water_and_Sanitation_Master_Knowledge_Retrieval_Companion.pdf                 https://media.historystep.co.uk/pdfs/water_and_sanitation_retrieval_companion.pdf 301
+/pdfs/The_Shoah_Master_Knowledge_Retrieval_Companion.pdf                            https://media.historystep.co.uk/pdfs/the_shoah_retrieval_companion.pdf 301
+/pdfs/Post_War_Britain_Master_Knowledge_Retrieval_Companion.pdf                     https://media.historystep.co.uk/pdfs/post_war_britain_retrieval_companion.pdf 301
+/pdfs/History_of_Australia_Master_Knowledge_Retrieval_Companion.pdf                 https://media.historystep.co.uk/pdfs/australia_retrieval_companion.pdf 301
+/pdfs/Superpower_Relations_and_Cold_War_Master_Knowledge_Retrieval_Companion.pdf    https://media.historystep.co.uk/pdfs/cold_war_retrieval_companion.pdf 301
+/pdfs/Conflict_in_the_Middle_East_Master_Knowledge_Retrieval_Companion.pdf          https://media.historystep.co.uk/pdfs/cme_new_retrieval_companion.pdf 301
+/pdfs/Medicine_Through_Time_Master_Knowledge_Retrieval_Companion.pdf                https://media.historystep.co.uk/pdfs/edexcel_medicine_retrieval_companion.pdf 301
+/pdfs/Medicine_Thematic_Study_Master_Knowledge_Retrieval_Companion.pdf              https://media.historystep.co.uk/pdfs/edexcel_medicine_retrieval_companion.pdf 301
+/pdfs/Western_Front_Master_Knowledge_Retrieval_Companion.pdf                        https://media.historystep.co.uk/pdfs/edexcel_medicine_western_front_retrieval_companion.pdf 301
+/pdfs/Crime_and_Punishment_Master_Knowledge_Retrieval_Companion.pdf                 https://media.historystep.co.uk/pdfs/crime_punishment_retrieval_companion.pdf 301
+/pdfs/Whitechapel_Master_Knowledge_Retrieval_Companion.pdf                          https://media.historystep.co.uk/pdfs/crime_punishment_whitechapel_retrieval_companion.pdf 301
+/pdfs/USA_1954_1975_Master_Knowledge_Retrieval_Companion.pdf                        https://media.historystep.co.uk/pdfs/usa_retrieval_companion.pdf 301
+/pdfs/Early_Elizabethan_England_Master_Knowledge_Retrieval_Companion.pdf            https://media.historystep.co.uk/pdfs/eee_retrieval_companion.pdf 301
+/pdfs/Richard_I_and_King_John_Master_Knowledge_Retrieval_Companion.pdf              https://media.historystep.co.uk/pdfs/richard_and_john_retrieval_companion.pdf 301
+/pdfs/Weimar_and_Nazi_Germany_Master_Knowledge_Retrieval_Companion.pdf              https://media.historystep.co.uk/pdfs/weimar_nazi_germany_retrieval_companion.pdf 301
+/pdfs/Russia_and_the_Soviet_Union_Master_Knowledge_Retrieval_Companion.pdf          https://media.historystep.co.uk/pdfs/russia_soviet_union_retrieval_companion.pdf 301
+/pdfs/cme_revision_guide.pdf                                                        https://media.historystep.co.uk/pdfs/cme_new_revision_guide.pdf 301
+/pdfs/cme_mastery_pack_FULL.pdf                                                     https://media.historystep.co.uk/pdfs/cme_new_mastery_pack_FULL.pdf 301
+/pdfs/med_mastery_pack_FULL.pdf                                                     https://media.historystep.co.uk/pdfs/edexcel_medicine_mastery_pack_FULL.pdf 301
+
+# 5. Dynamic Wildcard Redirects & SPA Rewrites (MUST STAY AT BOTTOM — max 100 dynamic rules)
+/usa/*                          /usa-1954-1975/                301
+/cme/*                          /conflict-in-the-middle-east/  301
+/eee/*                          /early-elizabethan-england/    301
+/pdfs/*                         https://media.historystep.co.uk/pdfs/:splat 301
 /competitions                   /?view=competitions            200
 /competitions/                  /?view=competitions            200
 /awards                         /?view=competitions            200
