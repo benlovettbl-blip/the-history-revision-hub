@@ -109,7 +109,7 @@
         {
           "step": 1,
           "date": "Aug 1914",
-          "para_ref": "[1.1–1.2]",
+          "para_ref": "[1.1]",
           "heading": "Why did Lord Kitchener call for 500,000 volunteers in August 1914?",
           "bullets": [
             "Small Regular Army",
@@ -142,7 +142,7 @@
         {
           "step": 2,
           "date": "Aug–Sept 1914",
-          "para_ref": "[2.1–2.2]",
+          "para_ref": "[1.2]",
           "heading": "How did German actions in Belgium outrage the British public in 1914?",
           "bullets": [
             "1839 Treaty of London",
@@ -175,7 +175,7 @@
         {
           "step": 3,
           "date": "Sept 1914",
-          "para_ref": "[3.1–3.2]",
+          "para_ref": "[1.3]",
           "heading": "What were the strengths and dangers of joining a local Pals Battalion?",
           "bullets": [
             "Pals Battalions Formed",
@@ -208,7 +208,7 @@
         {
           "step": 4,
           "date": "Autumn 1914",
-          "para_ref": "[4.1–4.2]",
+          "para_ref": "[1.4]",
           "heading": "Why did taking the \"King’s shilling\" appeal to poor working-class men?",
           "bullets": [
             "Regular Pay & Food",
@@ -241,7 +241,7 @@
         {
           "step": 5,
           "date": "Late 1914",
-          "para_ref": "[5.1–5.2]",
+          "para_ref": "[1.5]",
           "heading": "How did posters and the White Feather Movement pressure men to enlist?",
           "bullets": [
             "Kitchener Finger Poster",
@@ -1474,7 +1474,7 @@
         "counterfactual": "What If Check: Suppose Britain had already introduced peacetime conscription before 1914—how would recruitment and Pals Battalions have differed?",
         "verdictPrompt": "My Verdict: Did young Britons volunteer mainly for noble duty over Belgium, or because of poverty, mates, and social pressure?",
         "bottomSource": {
-          "heading": "Source D • Private Arthur Savage, 20th King’s Royal Rifle Corps",
+          "heading": "Private Arthur Savage, 20th King’s Royal Rifle Corps",
           "accessNote": "Inspect the 1914 ‘Scrap of Paper’ poster on Whiteboard or scan QR at home",
           "tourId": "gw2_l1_src",
           "qrLabel": "Scrap of Paper",
@@ -1552,7 +1552,7 @@
         {
           "step": 1,
           "date": "Autumn 1914",
-          "para_ref": "[1.1–1.2]",
+          "para_ref": "[2.1]",
           "heading": "Why did machine guns and artillery force armies to dig 400 miles of trenches?",
           "bullets": [
             "Race to the Sea",
@@ -1585,7 +1585,7 @@
         {
           "step": 2,
           "date": "1915",
-          "para_ref": "[2.1–2.2]",
+          "para_ref": "[2.2]",
           "heading": "How were Western Front trenches built in zig-zags and three defensive lines?",
           "bullets": [
             "Zig-Zag Trench Lines",
@@ -1618,7 +1618,7 @@
         {
           "step": 3,
           "date": "1915–1916",
-          "para_ref": "[3.1–3.2]",
+          "para_ref": "[2.3]",
           "heading": "What physical and mental trauma did soldiers suffer in flooded trenches?",
           "bullets": [
             "Trench Foot & Amputations",
@@ -1651,7 +1651,7 @@
         {
           "step": 4,
           "date": "1 July 1916",
-          "para_ref": "[4.1–4.2]",
+          "para_ref": "[2.4]",
           "heading": "Why did the British army suffer 57,470 casualties on 1 July 1916?",
           "bullets": [
             "Seven-Day Bombardment",
@@ -1684,7 +1684,7 @@
         {
           "step": 5,
           "date": "1916–1918",
-          "para_ref": "[5.1–5.2]",
+          "para_ref": "[2.5]",
           "heading": "How did British tactics evolve from the Somme mud to win in 1918?",
           "bullets": [
             "Mark I Tanks (Sept 1916)",
@@ -3144,7 +3144,7 @@
         ],
         "verdictPrompt": "My Verdict: Which historian offers the fairer judgement on Haig—Taylor, Sheffield, or a blend of both?",
         "bottomSource": {
-          "heading": "Source C • Private George Coppard, Machine Gun Corps (1 July 1916)",
+          "heading": "Private George Coppard, Machine Gun Corps (1 July 1916)",
           "accessNote": "Inspect the 1914 Fire-Trench diagram on Whiteboard or scan QR at home",
           "tourId": "gw2_l2_src",
           "qrLabel": "Trench Diagram",
@@ -3214,7 +3214,7 @@
             "trigger": "Imperial officials and the IWGC left over 100,000 fallen African carriers in East Africa—and many Indian labourers in Mesopotamia—without individual named headstones, leaving wartime mass graves unmarked.",
             "connective": "Whitewashed the multicultural reality of the war from British national memory, leaving colonial contributions marginalised for nearly a century.",
             "question": "How were African and Asian war dead treated unfairly after the war?",
-            "prose_hash": "fda7ab20c5"
+            "prose_hash": "00c2459f8a"
           }
         ]
       },
@@ -3222,7 +3222,7 @@
         {
           "step": 1,
           "date": "1914",
-          "para_ref": "[1.1–1.2]",
+          "para_ref": "[3.1]",
           "heading": "Why did Britain’s war effort depend heavily on four million colonial troops?",
           "bullets": [
             "4 Million Imperial Troops",
@@ -3255,7 +3255,7 @@
         {
           "step": 2,
           "date": "1914–1915",
-          "para_ref": "[2.1–2.2]",
+          "para_ref": "[3.2]",
           "heading": "How did the Indian Expeditionary Force help hold Flanders in 1914?",
           "bullets": [
             "First Ypres Defence",
@@ -3288,7 +3288,7 @@
         {
           "step": 3,
           "date": "1915–1916",
-          "para_ref": "[3.1–3.2]",
+          "para_ref": "[3.3]",
           "heading": "Why did the bloody 1915 Gallipoli campaign shape ANZAC national pride?",
           "bullets": [
             "Anzac Cove’s Steep Cliffs",
@@ -3321,7 +3321,7 @@
         {
           "step": 4,
           "date": "1916–1918",
-          "para_ref": "[4.1–4.2]",
+          "para_ref": "[3.4]",
           "heading": "How were 140,000 Chinese Labour Corps workers treated behind the lines?",
           "bullets": [
             "140,000 Chinese Labourers",
@@ -3354,7 +3354,7 @@
         {
           "step": 5,
           "date": "Post-1918",
-          "para_ref": "[5.1–5.2]",
+          "para_ref": "[3.5]",
           "heading": "How were African and Asian war dead treated unfairly after the war?",
           "bullets": [
             "100,000+ African Porters Died",
@@ -3382,7 +3382,7 @@
           "question": "How were African and Asian war dead treated unfairly after the war?",
           "questionHeading": "How were African and Asian war dead treated unfairly after the war?",
           "focusClue": "How were African and Asian war dead treated unfairly after the war?",
-          "prose_hash": "fda7ab20c5"
+          "prose_hash": "00c2459f8a"
         }
       ],
       "learning_objectives": {
@@ -3973,9 +3973,9 @@
             "Unfair treatment did not end when the guns fell silent. Over one million African porters had carried food and shells in East Africa, and more than 100,000 died. While white British soldiers received named headstones, most African dead were buried in unmarked field graves and mass pits.",
             "Many South Asian labourers in Mesopotamia were also left without named markers. Worse still, officials barred non-white troops from London’s 1919 Victory Parade and denied many colonial veterans equal pensions. For decades, their service faded from Britain’s public memory."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Unfair treatment did not end when the guns fell silent. Over one million <strong>African porters</strong> had carried food and shells in <strong>East Africa</strong>, and more than 100,000 died. While white British soldiers received named headstones, most African dead were buried in unmarked field graves and mass pits.</p><p class=\"prose-p\">Many South Asian labourers in Mesopotamia were also left without named markers. Worse still, officials barred non-white troops from London’s <strong>1919 Victory Parade</strong> and denied many colonial veterans <strong>equal pensions</strong>. For decades, their service faded from Britain’s public memory.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Unfair treatment did not end when the guns fell silent. Over one million <strong>African porters</strong> had carried food and shells in <strong>East Africa</strong>, and more than 100,000 died. While white British soldiers received named headstones, most African dead were buried in unmarked field graves and mass pits.</p><p class=\"prose-p\">Many South Asian labourers in Mesopotamia were also left without named markers. Worse still, officials barred Black African and Caribbean troops from London’s <strong>1919 Victory Parade</strong> and denied many colonial veterans <strong>equal pensions</strong>. For decades, their service faded from Britain’s public memory.</p>",
           "heading": "Post-War Injustice, Denied Pensions & Unmarked Graves",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Unfair treatment did not end when the guns fell silent. Over one million <strong>African porters</strong> had carried food and shells in <strong>East Africa</strong>, and more than 100,000 died. While white British soldiers received named headstones, most African dead were buried in unmarked field graves and mass pits.</p><p class=\"prose-p\">Many South Asian labourers in Mesopotamia were also left without named markers. Worse still, officials barred non-white troops from London’s <strong>1919 Victory Parade</strong> and denied many colonial veterans <strong>equal pensions</strong>. For decades, their service faded from Britain’s public memory.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Unfair treatment did not end when the guns fell silent. Over one million <strong>African porters</strong> had carried food and shells in <strong>East Africa</strong>, and more than 100,000 died. While white British soldiers received named headstones, most African dead were buried in unmarked field graves and mass pits.</p><p class=\"prose-p\">Many South Asian labourers in Mesopotamia were also left without named markers. Worse still, officials barred Black African and Caribbean troops from London’s <strong>1919 Victory Parade</strong> and denied many colonial veterans <strong>equal pensions</strong>. For decades, their service faded from Britain’s public memory.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Unfair treatment did not end when the guns fell silent. Over one million <strong>African porters</strong> had carried food and shells in <strong>East Africa</strong>, and more than 100,000 died. While white British soldiers received named headstones, most African dead were buried in unmarked field graves and mass pits.</p><p class=\"prose-p\">Many South Asian labourers in Mesopotamia were also left without named markers. Worse still, officials barred non-white troops from London’s <strong>1919 Victory Parade</strong> and denied many colonial veterans <strong>equal pensions</strong>. For decades, their service faded from Britain’s public memory.</p>",
           "image": "/images/great_war_part2/gw2_l3_b4_memorial_plaque_dead_mans_penny.jpg",
           "caption": "Bronze Next of Kin Memorial Plaque (\"Dead Man’s Penny\", 1919): While fallen white British soldiers received individual headstones and commemorative plaques, hundreds of thousands of African carriers and colonial labourers were left in unmarked graves and barred from the July 1919 London Victory Parade.",
@@ -4004,11 +4004,11 @@
               {
                 "badge": "Aftermath",
                 "title": "Unmarked Graves & Erasure",
-                "summary": "Over 100,000 African dead lacked named headstones, and non-white troops were barred from London’s 1919 Victory Parade."
+                "summary": "Over 100,000 African dead lacked named headstones, and Black African and Caribbean troops were barred from London’s 1919 Victory Parade."
               }
             ],
             "discussion_prompt": "Why did Britain rely on over four million imperial personnel during wartime yet exclude many from post-war remembrance?",
-            "prose_hash": "fda7ab20c5ef"
+            "prose_hash": "00c2459f8a03"
           }
         }
       ],
@@ -4836,7 +4836,7 @@
         {
           "step": 1,
           "date": "Aug 1914",
-          "para_ref": "[1.1–1.2]",
+          "para_ref": "[4.1]",
           "heading": "How did the 1914 Defence of the Realm Act control British daily life?",
           "bullets": [
             "DORA Emergency Powers",
@@ -4869,7 +4869,7 @@
         {
           "step": 2,
           "date": "May 1915",
-          "para_ref": "[2.1–2.2]",
+          "para_ref": "[4.2]",
           "heading": "Why did the 1915 shell famine force Lloyd George to take over factories?",
           "bullets": [
             "1915 Shell Famine",
@@ -4902,7 +4902,7 @@
         {
           "step": 3,
           "date": "Jan 1916",
-          "para_ref": "[3.1–3.2]",
+          "para_ref": "[4.3]",
           "heading": "Why did Parliament introduce compulsory conscription in January 1916?",
           "bullets": [
             "Military Service Act",
@@ -4935,7 +4935,7 @@
         {
           "step": 4,
           "date": "1916–1918",
-          "para_ref": "[4.1–4.2]",
+          "para_ref": "[4.4]",
           "heading": "What dangers did female \"Canary Girls\" face while making 80% of shells?",
           "bullets": [
             "Toxic TNT Jaundice",
@@ -4968,7 +4968,7 @@
         {
           "step": 5,
           "date": "1917–1918",
-          "para_ref": "[5.1–5.2]",
+          "para_ref": "[4.5]",
           "heading": "How did Britain defeat the starvation threat of German U-boats by 1918?",
           "bullets": [
             "1917 U-Boat Blockade",
@@ -6227,7 +6227,7 @@
           "accessNote": "Inspect the 1918 Ration Book on Whiteboard or scan QR at home",
           "tourId": "gw2_l4_src",
           "qrLabel": "Ration Book",
-          "extract": "“Within three weeks, my hair turned a greenish yellow, my face turned the colour of a lemon, and my teeth began to crumble. That is why they call us ‘Canary Girls’. We taste TNT in our bread, in our tea, in our spit. Last month, a girl in shed 4 dropped a primer; there was a roar like judgment day and three women were blown to atoms.”",
+          "extract": "“Within three weeks, my hair turned a greenish yellow, my face turned the colour of a lemon, and my teeth began to crumble. That is why they call us ‘Canary Girls’. We taste TNT in our bread, in our tea, in our spit. Last month, a girl in shed 4 dropped a primer; there was a roar like judgement day and three women were blown to atoms.”",
           "attribution": "Lilian Miles, munitionette at Chilwell National Shell Factory (1917)",
           "q1Title": "Women’s Role & Risk",
           "q1Text": "How does Miles’s diary prove women transformed wartime industry—and what deadly dangers did they face?",
@@ -6304,7 +6304,7 @@
         {
           "step": 1,
           "date": "11 Nov 1918",
-          "para_ref": "[1.1–1.2]",
+          "para_ref": "[5.1]",
           "heading": "Why did naval mutinies force Germany to sign the Armistice in 1918?",
           "bullets": [
             "Kiel Sailors Mutinied",
@@ -6337,7 +6337,7 @@
         {
           "step": 2,
           "date": "Jan–June 1919",
-          "para_ref": "[2.1–2.2]",
+          "para_ref": "[5.2]",
           "heading": "How did Wilson, Clemenceau, and Lloyd George disagree in Paris in 1919?",
           "bullets": [
             "Wilson’s Fourteen Points",
@@ -6370,7 +6370,7 @@
         {
           "step": 3,
           "date": "28 June 1919",
-          "para_ref": "[3.1–3.2]",
+          "para_ref": "[5.3]",
           "heading": "Why did Germans across all parties hate Article 231 and the Diktat?",
           "bullets": [
             "Article 231 War Guilt",
@@ -6402,8 +6402,8 @@
         },
         {
           "step": 4,
-          "date": "July–Oct 1919",
-          "para_ref": "[4.1–4.2]",
+          "date": "May–Oct 1919",
+          "para_ref": "[5.4]",
           "heading": "Why did John Maynard Keynes and Will Dyson warn the peace would fail?",
           "bullets": [
             "Keynes’ Carthaginian Peace",
@@ -6436,7 +6436,7 @@
         {
           "step": 5,
           "date": "July–Nov 1919",
-          "para_ref": "[5.1–5.2]",
+          "para_ref": "[5.5]",
           "heading": "Why did the 1919 peace spark German fury and Allied doubts?",
           "bullets": [
             "Berlin Reichstag Protests",

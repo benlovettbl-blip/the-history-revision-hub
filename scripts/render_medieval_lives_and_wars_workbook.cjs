@@ -342,7 +342,7 @@ const MLW_CONFIG = {
       { date: '1314 & 1320', event: 'Bannockburn schiltrons & Declaration of Arbroath defend Scotland' },
       { date: '1406', event: 'Owain Glyndŵr writes his Pennal Letter imagining two Welsh universities' },
       { date: '1415 & 1429', event: 'Agincourt paid archers; Joan of Arc lifts Orléans & crowns Charles VII' },
-      { date: '1485–1517', event: 'Bosworth crowns Henry VII, building the calm throne before Henry VIII' },
+      { date: '1485–1509', event: 'Bosworth crowns Henry VII, building the calm throne before Henry VIII' },
     ],
   },
 };

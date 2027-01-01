@@ -911,8 +911,8 @@
             2
           ],
           "tier": "schema",
-          "question": "How did Prussian victories in 1864–1871 unite 39 German states into one powerful empire?",
-          "q": "How did Prussian victories in 1864–1871 unite 39 German states into one powerful empire?",
+          "question": "How did Prussian victories in 1864–1871 unite the German states into one powerful empire?",
+          "q": "How did Prussian victories in 1864–1871 unite the German states into one powerful empire?",
           "options": [
             "Krupp steel guns defeated rivals and southern kings joined Prussia at Versailles",
             "European powers signed a peaceful treaty at Frankfurt uniting northern customs towns",
@@ -1297,7 +1297,7 @@
         },
         {
           "step": 2,
-          "date": "September 1870",
+          "date": "1870–1871",
           "heading": "How did defeat at Sedan lead to the 1871 German Empire at Versailles?",
           "focus_clue": "How did defeat at Sedan lead to the 1871 German Empire at Versailles?",
           "words": [
@@ -2995,7 +2995,7 @@
         },
         {
           "step": 4,
-          "date": "January–April 1906",
+          "date": "Jan–Apr 1906",
           "heading": "How did the 1906 Algeciras Conference backfire on German diplomacy?",
           "focus_clue": "How did the 1906 Algeciras Conference backfire on German diplomacy?",
           "words": [
@@ -4091,8 +4091,8 @@
         },
         {
           "stage": 2,
-          "question": "What laws were passed in Germany to fund their massive naval buildup?",
-          "q": "What laws were passed in Germany to fund their massive naval buildup?",
+          "question": "What laws were passed in Germany to fund their massive naval build-up?",
+          "q": "What laws were passed in Germany to fund their massive naval build-up?",
           "options": [
             "The Tirpitz Decrees of 1895 and 1897",
             "The Imperial Fleet Bills of 1902",
@@ -7186,17 +7186,17 @@
         },
         {
           "stage": 1,
-          "question": "Who was the heir to the Austro-Hungarian throne that visited Sarajevo?",
-          "q": "Who was the heir to the Austro-Hungarian throne that visited Sarajevo?",
+          "question": "On what date in 1914 was Archduke Franz Ferdinand assassinated in Sarajevo?",
+          "q": "On what date in 1914 was Archduke Franz Ferdinand assassinated in Sarajevo?",
           "options": [
-            "Archduke Franz Ferdinand",
-            "Tsar Nicholas II",
-            "Emperor Franz Joseph",
-            "Kaiser Wilhelm II"
+            "28 June 1914",
+            "4 August 1914",
+            "11 November 1918",
+            "18 January 1871"
           ],
-          "answer": "Archduke Franz Ferdinand",
-          "a": "Archduke Franz Ferdinand",
-          "explanation": "On 28 June 1914, Archduke Franz Ferdinand, heir to the Austro-Hungarian throne, toured Sarajevo."
+          "answer": "28 June 1914",
+          "a": "28 June 1914",
+          "explanation": "Gavrilo Princip assassinated Archduke Franz Ferdinand and Sophie in Sarajevo on 28 June 1914."
         },
         {
           "stage": 1,
@@ -7957,7 +7957,7 @@
           },
           {
             "label": "3. Corner Kerb Distance",
-            "hint": "Why could a lone gunman strike at point-blank pace by Moritz Schiller?"
+            "hint": "Why could a lone gunman strike at point-blank range by Moritz Schiller?"
           }
         ],
         "accessNote": "Inspect full-size on Class Whiteboard or scan QR right to hear the Sarajevo Map Audio Tour.",
@@ -7966,7 +7966,7 @@
         "pairedExtract": {
           "heading": "Paired July Crisis Dispatch • Germany’s “Blank Cheque” (6 July 1914)",
           "text": "“Austria-Hungary may rely upon Germany’s full support... Even if matters should develop into a serious European war between Austria-Hungary and Russia, Vienna may feel assured that Germany will stand at her side.”",
-          "attribution": "Chancellor Bethmann-Hollweg telegram to the Austro-Hungarian ambassador, Berlin (6 July 1914)"
+          "attribution": "Chancellor Bethmann-Hollweg telegram to the German ambassador in Vienna (6 July 1914)"
         },
         "closingStepHeading": "Step 2 • Verdict: Deep Rivalries (1871–1913) vs Fatal Choices (July 1914)",
         "closingQuestion": "Weighing the Sarajevo map, Berlin’s “blank cheque”, Russian rail timetables, and Belgium (4 August): did long-term alliances or July 1914 choices cause war?",

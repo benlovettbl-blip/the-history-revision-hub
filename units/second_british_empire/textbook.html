@@ -349,7 +349,8 @@
       margin-bottom: 6px;
     }
     .subpage-num {
-      width: 60px;
+      min-width: 76px;
+      width: auto;
       background: var(--acc);
       color: #ffffff;
       border-radius: 6px;
@@ -357,25 +358,29 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 3px 2px;
+      padding: 3px 8px;
       flex-shrink: 0;
     }
-    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.08em; opacity: 0.92; }
+    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.05em; opacity: 0.92; white-space: nowrap; }
     .subpage-num span { font-size: 16.5pt; font-weight: 900; line-height: 1.1; }
     .subpage-tt {
       flex: 1;
+      min-width: 0;
       border-bottom: 3px solid var(--acc);
       padding-bottom: 3px;
     }
     .subpage-kicker {
-      font-size: 7.1pt;
+      font-size: 6.7pt;
       font-weight: 800;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.05em;
       color: var(--acc-dark);
       text-transform: uppercase;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .subpage-tt h2 {
-      font-size: 13.8pt;
+      font-size: 12.8pt;
       font-weight: 900;
       color: var(--navy);
       line-height: 1.18;
@@ -565,7 +570,7 @@
       font-weight: 900;
       letter-spacing: 0.03em;
       color: var(--acc-dark);
-      text-transform: uppercase;
+      text-transform: none;
       line-height: 1.18;
     }
     .flow-lbl {
@@ -886,7 +891,9 @@
       justify-content: flex-start;
       gap: 9px;
     }
-    .quiz-grid.quiz-grid-2col {
+    .quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) .quiz-ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; row-gap: 5px; }
+.quiz-grid.quiz-grid-2col {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
@@ -956,6 +963,7 @@
     .page-cover .dir-sub-note,
     .page-cover .dir-table th,
     .page-cover .ftr,
+    .page:last-of-type .subpage-num small { letter-spacing: 0.02em !important; white-space: nowrap !important; }
     .page:last-of-type .subpage-kicker,
     .page:last-of-type .subpage-num small,
     .page:last-of-type .quiz-e-pill,
@@ -974,7 +982,7 @@
     <div class="cover-body-wrap" style="flex: 1 1 0%; padding-bottom: 12px;">
       <div class="cover-top-bar">
         <span>HISTORYSTEP · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
-        <span>PURE NARRATIVE CLASSROOM TEXTBOOK · STAGE 1–5 EDITION</span>
+        <span>KEY STAGE 3 CLASSROOM TEXTBOOK</span>
       </div>
 
       
@@ -987,8 +995,8 @@
             <p class="cover-sub">Naval Mastery, India 1857, Scramble for Africa &amp; Decolonisation</p>
           </div>
           <div class="cover-meta-pills">
-            <span class="meta-chip">6 Canonical Enquiries</span>
-            <span class="meta-chip">Stage 1–5 Aligned</span>
+            <span class="meta-chip">6 Historical Enquiries</span>
+            <span class="meta-chip">Classroom Reader</span>
             <span class="meta-chip">30 Recall Qs</span>
           </div>
         </div>
@@ -1004,7 +1012,7 @@
       <div class="cover-synopsis-card" style="">
         <div class="syn-head">
           <span class="syn-kicker">THE BIG STORY · 1783–1965</span>
-          <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
+          <span class="syn-tag">Curriculum Overview</span>
         </div>
         <p class="syn-body" style="font-size: 10.45pt;">After losing the Thirteen American Colonies in 1783, Britain pivoted eastward and southward to rule nearly a quarter of the globe—before mass anti-colonial resistance and post-1945 war debt dismantled that empire within twenty years. Trace naval dominance, Indian de-industrialisation, 1857, the Scramble for Africa, Indian independence in 1947, Suez 1956, and Africa’s Wind of Change.</p>
       </div>
@@ -1012,8 +1020,8 @@
       
       <div class="cover-dir-wrap">
         <div class="dir-banner">
-          <span>CANONICAL ENQUIRY TABLE OF CONTENTS</span>
-          <span class="dir-sub-note">Two-Page Spreads · Stage 1–5 Narrative Architecture</span>
+          <span>ENQUIRY TABLE OF CONTENTS</span>
+          <span class="dir-sub-note">Two-Page Spreads · 6 Historical Enquiries</span>
         </div>
         <table class="dir-table dir-table-dense">
           <thead>
@@ -1480,7 +1488,7 @@
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
         
         <div class="flow-st">
-          <div class="flow-kicker">1783–1805</div>
+          <div class="flow-kicker">1783–1815</div>
           <div class="flow-lbl">Mercantilism &amp; The Closed Imperial Economy</div>
         </div>
 
@@ -1490,7 +1498,7 @@
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">1815–1850</div>
+          <div class="flow-kicker">1800–1850</div>
           <div class="flow-lbl">Portsmouth Royal Dockyard: Industrial Engine of Empire</div>
         </div>
 
@@ -1567,9 +1575,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">YEAR 8 HISTORY · THE SECOND BRITISH EMPIRE &amp; DECOLONISATION (1783–1965)</div>
-          <h2 class="hdr-h2">Engines of Empire: Mercantilism, Naval Supremacy &amp; Royal Dockyards — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Engines of Empire: Mercantilism, Naval Supremacy &amp; Royal Dockyards — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1815–1889</div>
+        <div class="hdr-dt" style="background: var(--navy);">1800–1889</div>
       </div>
     </div>
 
@@ -1644,7 +1652,7 @@
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
         
         <div class="flow-st">
-          <div class="flow-kicker">1650–1700</div>
+          <div class="flow-kicker">1650–1750</div>
           <div class="flow-lbl">Mughal India: The World’s Textile Workshop</div>
         </div>
 
@@ -1659,7 +1667,7 @@
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">1813–1835</div>
+          <div class="flow-kicker">1800–1835</div>
           <div class="flow-lbl">Lancashire Steam Mills &amp; Unequal Tariffs</div>
         </div>
 
@@ -1731,7 +1739,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">YEAR 8 HISTORY · THE SECOND BRITISH EMPIRE &amp; DECOLONISATION (1783–1965)</div>
-          <h2 class="hdr-h2">The De-industrialisation of India: The Company &amp; Handloom Crisis — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">The De-industrialisation of India: The Company &amp; Handloom Crisis — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1765–1850</div>
       </div>
@@ -1762,7 +1770,7 @@
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.75pt; line-height: 1.7; margin-bottom: 9.1px;">Steam power tipped trade even further toward Britain after 1800. Mills across <strong>Lancashire</strong> in northern England spun millions of yards of cheap cotton cloth. Westminster placed a seventy percent import tariff on Indian cottons entering Britain, pricing weavers out of Europe.</p>
+              <p class="prose-p" style="font-size: 13.75pt; line-height: 1.7; margin-bottom: 9.1px;">Steam power tipped trade even further towards Britain after 1800. Mills across <strong>Lancashire</strong> in northern England spun millions of yards of cheap cotton cloth. Westminster placed a seventy per cent import tariff on Indian cottons entering Britain, pricing weavers out of Europe.</p>
 <p class="prose-p" style="font-size: 13.75pt; line-height: 1.7; margin-bottom: 0px;">Rules swung the opposite way inside India. From 1800 to 1835, British factory cloth entered Indian ports almost tariff-free. Cheap machine cloth flooded village bazaars, undercutting skilled spinners and handloom towns.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.75pt;"><strong>4.</strong> How did Lancashire mills and 70% border taxes ruin Indian weavers?</div>
@@ -1895,7 +1903,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">YEAR 8 HISTORY · THE SECOND BRITISH EMPIRE &amp; DECOLONISATION (1783–1965)</div>
-          <h2 class="hdr-h2">The 1857 Indian Rebellion: Sepoy Grievance, Rani Lakshmibai &amp; The Raj — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">The 1857 Indian Rebellion: Sepoy Grievance, Rani Lakshmibai &amp; The Raj — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1857–1858</div>
       </div>
@@ -2005,7 +2013,7 @@
       
       <div class="lesson-prologue">
         <span class="prologue-kicker">THE BIG PICTURE</span>
-        <p class="prologue-txt">By 1870, foreign flags held only scraps of Africa's coast while strong kingdoms ruled inland. Soon, fierce greed drove rival states into a frantic race to seize those lands at huge human cost.</p>
+        <p class="prologue-txt">By 1870, foreign flags held only scraps of Africa’s coast while strong kingdoms ruled inland. Soon, fierce greed drove rival states into a frantic race to seize those lands at huge human cost.</p>
       </div>
     </div>
 
@@ -2023,7 +2031,7 @@
               <p class="prose-p" style="font-size: 15pt; line-height: 1.8; margin-bottom: 15.9px;">Fourteen Western envoys gathered around a giant wall map of Africa in November 1884. German Chancellor <strong>Otto von Bismarck</strong> called the <strong>Berlin Conference</strong> to settle Congo River trade clashes. He wanted rivals to split Africa peacefully rather than fight a war in Europe.</p>
 <p class="prose-p" style="font-size: 15pt; line-height: 1.8; margin-bottom: 0px;">Using straight rulers, diplomats drew neat border lines across African kingdoms, trade routes, and shared languages. Most revealing of all, zero Africans sat at the table. Not one African king, elder, or envoy was invited to speak for their own continent.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 15pt;"><strong>1.</strong> Why did fourteen Western nations meet in Berlin in 1884 with no Africans?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 15pt;"><strong>1.</strong> Why did fourteen foreign powers meet in Berlin in 1884 with no Africans?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
@@ -2059,7 +2067,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">YEAR 8 HISTORY · THE SECOND BRITISH EMPIRE &amp; DECOLONISATION (1783–1965)</div>
-          <h2 class="hdr-h2">The Scramble for Africa &amp; Imperial Ideology: Maxim Guns &amp; Plunder — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">The Scramble for Africa &amp; Imperial Ideology: Maxim Guns &amp; Plunder — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1885–1908</div>
       </div>
@@ -2090,7 +2098,7 @@
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.25pt; line-height: 1.65; margin-bottom: 8px;">“Take up the White Man’s burden,” urged poet <strong>Rudyard Kipling</strong> in <em>The Times</em> in February 1899. Conquering foreign lands with machine guns needed a soothing excuse for voters back home. Kipling told the United States and Britain that ruling non-white peoples was a patient, selfless duty.</p>
+              <p class="prose-p" style="font-size: 13.25pt; line-height: 1.65; margin-bottom: 8px;">“Take up the White Man’s burden”, urged poet <strong>Rudyard Kipling</strong> in <em>The Times</em> in February 1899. Conquering foreign lands with machine guns needed a soothing excuse for voters back home. Kipling told the United States and Britain that ruling non-white peoples was a patient, selfless duty.</p>
 <p class="prose-p" style="font-size: 13.25pt; line-height: 1.65; margin-bottom: 0px;">His verses used the racist slur “half-devil and half-child” to insult proud societies. Later scholar <strong>Edward Said</strong> named this habit <strong>Orientalism</strong>. He showed how empires painted colonised peoples as backward to mask violent land theft and diamond monopolies as charity.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.25pt;"><strong>4.</strong> How did Rudyard Kipling’s 1899 poem try to justify overseas conquest?</div>
@@ -2141,7 +2149,7 @@
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">1870–1900</div>
+          <div class="flow-kicker">1853–1900</div>
           <div class="flow-lbl">Colonial Infrastructure: Railways, Canals &amp; Telegraphs</div>
         </div>
 
@@ -2223,9 +2231,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">YEAR 8 HISTORY · THE SECOND BRITISH EMPIRE &amp; DECOLONISATION (1783–1965)</div>
-          <h2 class="hdr-h2">Workshop of the World or Age of Extraction — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Workshop of the World or Age of Extraction — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1876–1914</div>
+        <div class="hdr-dt" style="background: var(--navy);">1867–1914</div>
       </div>
     </div>
 
@@ -2240,7 +2248,7 @@
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.5pt; line-height: 1.67; margin-bottom: 8.5px;">Wheat trains rolled straight past starving villages toward British cargo ships when monsoon rains failed in 1876–1878. While hosting a lavish royal feast in Delhi, <strong>Viceroy Lytton</strong> followed strict free-market dogma. He refused to cap soaring food prices or halt grain exports to Europe.</p>
+              <p class="prose-p" style="font-size: 13.5pt; line-height: 1.67; margin-bottom: 8.5px;">Wheat trains rolled straight past starving villages towards British cargo ships when monsoon rains failed in 1876–1878. While hosting a lavish royal feast in Delhi, <strong>Viceroy Lytton</strong> followed strict free-market dogma. He refused to cap soaring food prices or halt grain exports to Europe.</p>
 <p class="prose-p" style="font-size: 13.5pt; line-height: 1.67; margin-bottom: 0px;">Hungry families walked miles to break stones in harsh <strong>hard labour</strong> relief camps for tiny bowls of grain. Weakened by hunger and camp disease, exhausted workers collapsed beside roads. Around ten million starved during late-Victorian famines while London stores held Indian wheat.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.5pt;"><strong>3.</strong> Why did ten million Indians starve while grain was shipped to Britain?</div>
@@ -2254,10 +2262,10 @@
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.5pt; line-height: 1.67; margin-bottom: 8.5px;">Indian scholar <strong>Dadabhai Naoroji</strong> turned Britain’s own tax records against the Raj. From 1867 onward, the Bombay teacher proved his <strong>Drain of Wealth</strong> thesis in books and speeches. He showed that Britain shifted millions of pounds in Indian taxes to London each year without fair return.</p>
+              <p class="prose-p" style="font-size: 13.5pt; line-height: 1.67; margin-bottom: 8.5px;">Indian scholar <strong>Dadabhai Naoroji</strong> turned Britain’s own tax records against the Raj. From 1867 onwards, the Bombay teacher proved his <strong>Drain of Wealth</strong> thesis in books and speeches. He showed that Britain shifted millions of pounds in Indian taxes to London each year without fair return.</p>
 <p class="prose-p" style="font-size: 13.5pt; line-height: 1.67; margin-bottom: 0px;">Peasant taxes even paid for British imperial wars and pensions spent by retired officials in England. That steady drain starved India of money for schools and local trade. In 1892, Finsbury voters in London elected Naoroji as Britain’s first Indian MP.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.5pt;"><strong>4.</strong> What did Dadabhai Naoroji’s "Drain of Wealth" argument prove in 1867?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.5pt;"><strong>4.</strong> What did Dadabhai Naoroji’s “Drain of Wealth” argument prove in 1867?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
@@ -2387,9 +2395,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">YEAR 8 HISTORY · THE SECOND BRITISH EMPIRE &amp; DECOLONISATION (1783–1965)</div>
-          <h2 class="hdr-h2">Decolonisation: India 1947 &amp; Africa’s ‘Wind of Change’ — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Decolonisation: India 1947 &amp; Africa’s ‘Wind of Change’ — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1956–1965</div>
+        <div class="hdr-dt" style="background: var(--navy);">1948–1965</div>
       </div>
     </div>
 
@@ -2455,7 +2463,7 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">YEAR 8 HISTORY · THE SECOND BRITISH EMPIRE &amp; DECOLONISATION (1783–1965) · ACTIVE RECALL</div>
-          <h2>Master Knowledge Retrieval Quiz (Questions 1–30)</h2>
+          <h2>Master Knowledge Retrieval Quiz <span style="white-space:nowrap;">(Questions 1–30)</span></h2>
         </div>
         <div class="subpage-pill">Partner / Solo</div>
       </div>
@@ -2525,6 +2533,7 @@
             <li style="margin-bottom: 2.7px;">Where did Mahatma Gandhi bend down to scoop natural sea salt in April 1930?</li><li style="margin-bottom: 2.7px;">Roughly how many Indian troops fought for the British Crown during the Second World War?</li><li style="margin-bottom: 2.7px;">Which British Prime Minister formed a Labour government in 1945 facing severe war debt?</li><li style="margin-bottom: 2.7px;">How did Gandhi’s protests combine with WWII to accelerate Indian independence?</li><li style="margin-bottom: 0px;">How quickly did British lawyer Cyril Radcliffe draw the 1947 Partition border?</li>
           </ol>
         </div>
+        
       </div>
     </div>
 

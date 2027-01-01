@@ -485,13 +485,13 @@ function renderKs3MuseumDebatePage({
       .join('');
 
   const auditItemsHtml = col.exhibits
-    .map((ex) => {
+    .map((ex, idx) => {
       const refTag = ex.lessonLink
         ? ex.lessonLink.split('·')[0].trim()
-        : `Find #${ex.tier}`;
+        : `Object #${idx + 1}`;
       return `
         <div class="kmd-audit-item">
-          <span>&#9744; <strong>Find #${ex.tier}</strong> (${esc(refTag)}):</span>
+          <span>&#9744; <strong>Object #${idx + 1}</strong> (${esc(refTag)}):</span>
           <span class="kmd-audit-blank"></span>
         </div>
       `;

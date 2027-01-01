@@ -463,7 +463,7 @@ const RCR_CONFIG = {
       { date: '1919 & 1928', event: 'China’s May Fourth student protests (1919); Stalin launches First Five-Year Plan (1928)' },
       { date: '1932–1939', event: 'Ukrainian Holodomor famine (1932–33), Long March (1934–35) & Soviet Great Terror' },
       { date: '1949 & 1950', event: 'Mao proclaims the PRC (1 Oct 1949); Land Reform & Marriage Laws reshape rural China' },
-      { date: '1958–1976', event: 'Great Leap Famine (1959–62), Cultural Revolution (1966) & Mao’s death (1976)' },
+      { date: '1958–1976', event: 'Great Leap Forward & Famine (1958–62), Cultural Revolution (1966) & Mao’s death (1976)' },
     ],
   },
 };

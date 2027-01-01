@@ -349,7 +349,8 @@
       margin-bottom: 6px;
     }
     .subpage-num {
-      width: 60px;
+      min-width: 76px;
+      width: auto;
       background: var(--acc);
       color: #ffffff;
       border-radius: 6px;
@@ -357,25 +358,29 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 3px 2px;
+      padding: 3px 8px;
       flex-shrink: 0;
     }
-    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.08em; opacity: 0.92; }
+    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.05em; opacity: 0.92; white-space: nowrap; }
     .subpage-num span { font-size: 16.5pt; font-weight: 900; line-height: 1.1; }
     .subpage-tt {
       flex: 1;
+      min-width: 0;
       border-bottom: 3px solid var(--acc);
       padding-bottom: 3px;
     }
     .subpage-kicker {
-      font-size: 7.1pt;
+      font-size: 6.7pt;
       font-weight: 800;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.05em;
       color: var(--acc-dark);
       text-transform: uppercase;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .subpage-tt h2 {
-      font-size: 13.8pt;
+      font-size: 12.8pt;
       font-weight: 900;
       color: var(--navy);
       line-height: 1.18;
@@ -565,7 +570,7 @@
       font-weight: 900;
       letter-spacing: 0.03em;
       color: var(--acc-dark);
-      text-transform: uppercase;
+      text-transform: none;
       line-height: 1.18;
     }
     .flow-lbl {
@@ -886,7 +891,9 @@
       justify-content: flex-start;
       gap: 9px;
     }
-    .quiz-grid.quiz-grid-2col {
+    .quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) .quiz-ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; row-gap: 5px; }
+.quiz-grid.quiz-grid-2col {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
@@ -956,6 +963,7 @@
     .page-cover .dir-sub-note,
     .page-cover .dir-table th,
     .page-cover .ftr,
+    .page:last-of-type .subpage-num small { letter-spacing: 0.02em !important; white-space: nowrap !important; }
     .page:last-of-type .subpage-kicker,
     .page:last-of-type .subpage-num small,
     .page:last-of-type .quiz-e-pill,
@@ -974,7 +982,7 @@
     <div class="cover-body-wrap" style="flex: 1 1 0%; padding-bottom: 12px;">
       <div class="cover-top-bar">
         <span>HISTORYSTEP · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
-        <span>PURE NARRATIVE CLASSROOM TEXTBOOK · STAGE 1–5 EDITION</span>
+        <span>KEY STAGE 3 CLASSROOM TEXTBOOK</span>
       </div>
 
       
@@ -987,8 +995,8 @@
             <p class="cover-sub">Steam, Iron, Factory Discipline, Urban Slums &amp; The Fight for Democracy</p>
           </div>
           <div class="cover-meta-pills">
-            <span class="meta-chip">5 Canonical Enquiries</span>
-            <span class="meta-chip">Stage 1–5 Aligned</span>
+            <span class="meta-chip">5 Historical Enquiries</span>
+            <span class="meta-chip">Classroom Reader</span>
             <span class="meta-chip">30 Recall Qs</span>
           </div>
         </div>
@@ -1004,7 +1012,7 @@
       <div class="cover-synopsis-card" style="">
         <div class="syn-head">
           <span class="syn-kicker">THE BIG STORY · 1750–1872</span>
-          <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
+          <span class="syn-tag">Curriculum Overview</span>
         </div>
         <p class="syn-body" style="font-size: 11.25pt;">Between 1750 and 1872, coal-fired steam engines, wrought-iron puddling furnaces, and mechanised cotton mills transformed Britain from a rural society into the "Workshop of the World". Yet vast industrial wealth came alongside child labour, cholera-ridden tenements, and political exclusion—driving Luddites, Peterloo reformers, Chartists, and trade unions to fight for factory reform, clean water, and the secret ballot.</p>
       </div>
@@ -1012,8 +1020,8 @@
       
       <div class="cover-dir-wrap">
         <div class="dir-banner">
-          <span>CANONICAL ENQUIRY TABLE OF CONTENTS</span>
-          <span class="dir-sub-note">Two-Page Spreads · Stage 1–5 Narrative Architecture</span>
+          <span>ENQUIRY TABLE OF CONTENTS</span>
+          <span class="dir-sub-note">Two-Page Spreads · 5 Historical Enquiries</span>
         </div>
         <table class="dir-table ">
           <thead>
@@ -1050,7 +1058,7 @@
             <td class="dir-code" style="padding: 10.9px 10px;"><span class="code-pill">ENQUIRY 03</span></td>
             <td class="dir-main" style="padding: 10.9px 10px;">
               <div class="dir-title" style="font-size: 12.27pt;">Industrial Boomtowns, Cholera &amp; Sanitary Reform</div>
-              <div class="dir-eq" style="font-size: 10.72pt;">Did rapid industrial growth make Victorian cities unlivable—and how did they change?</div>
+              <div class="dir-eq" style="font-size: 10.72pt;">Did rapid industrial growth make Victorian cities unliveable—and how did they change?</div>
             </td>
             <td class="dir-date" style="padding: 10.9px 10px; font-size: 8.91pt;">1800–1865</td>
             <td class="dir-pg" style="text-align: right; padding: 10.9px 10px; font-size: 9.71pt;">pp. 8–9</td>
@@ -1124,7 +1132,7 @@
           <span class="ref-fig-name">Lord Shaftesbury &amp; Matthew Crabtree</span>
           <span class="ref-fig-role">Factory Reformers (1832–33)</span>
         </div>
-        <p class="ref-fig-desc" style="font-size: 10.6pt; line-height: 1.48;">Crabtree’s testimony on 14-hour beatings helped Shaftesbury pass the 1833 Factory Act banning mill work under nine.</p>
+        <p class="ref-fig-desc" style="font-size: 10.6pt; line-height: 1.48;">Crabtree’s testimony on 14- to 16-hour shifts and beatings helped Lord Ashley (later Shaftesbury) pass the 1833 Factory Act banning mill work under nine.</p>
       </div>
 
       <div class="ref-fig-card" style="padding: 12px 10px;">
@@ -1145,7 +1153,7 @@
 
       <div class="ref-fig-card" style="padding: 12px 10px;">
         <div class="ref-fig-top">
-          <span class="ref-fig-name">William Lovett &amp; Fergus O’Connor</span>
+          <span class="ref-fig-name">William Lovett &amp; Feargus O’Connor</span>
           <span class="ref-fig-role">Chartist Leaders (1838–1848)</span>
         </div>
         <p class="ref-fig-desc" style="font-size: 10.6pt; line-height: 1.48;">Drafted the People’s Charter and led giant petitions demanding six democratic reforms after 1832 excluded working men.</p>
@@ -1326,7 +1334,7 @@
         </div>
         <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title" style="font-size: 7.8pt;">First Cholera Pandemic &amp; Great Reform Act</span>
+            <span class="ms-title" style="font-size: 7.8pt;">First British Cholera Epidemic &amp; Great Reform Act</span>
             <span class="ms-stage-tag">Enquiry 3 &amp; 5</span>
           </div>
           <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Asiatic cholera strikes British towns while Bristol riots and the "Days of May" bank run force passage of the 1832 Great Reform Act.</p>
@@ -1393,7 +1401,7 @@
             <span class="ms-title" style="font-size: 7.8pt;">Chadwick’s Report, Great Stink &amp; Bazalgette</span>
             <span class="ms-stage-tag">Enquiry 3</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Chadwick exposes Manchester’s 19-year labourer lifespan, and the 1858 Great Stink pushes MPs to fund Bazalgette’s 82 miles of brick sewers.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Chadwick exposes Manchester’s 17-year labourer lifespan, and the 1858 Great Stink pushes MPs to fund Bazalgette’s 82 miles of brick sewers.</p>
         </div>
       </div>
 
@@ -1525,7 +1533,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">YEAR 8 HISTORY · INDUSTRIALISATION, POWER &amp; PROTEST (1750–1872)</div>
-          <h2 class="hdr-h2">Steam, Coal &amp; Henry Cort’s Iron Revolution — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Steam, Coal &amp; Henry Cort’s Iron Revolution — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1775–1787</div>
       </div>
@@ -1689,7 +1697,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">YEAR 8 HISTORY · INDUSTRIALISATION, POWER &amp; PROTEST (1750–1872)</div>
-          <h2 class="hdr-h2">Factory Mills, Child Labour &amp; The 1833 Factory Act — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Factory Mills, Child Labour &amp; The 1833 Factory Act — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1810–1833</div>
       </div>
@@ -1794,7 +1802,7 @@
       
       <div class="eq-bar">
         <span class="eq-pill">KEY ENQUIRY</span>
-        <span class="eq-txt">“Did rapid industrial growth make Victorian cities unlivable—and how did they change?”</span>
+        <span class="eq-txt">“Did rapid industrial growth make Victorian cities unliveable—and how did they change?”</span>
       </div>
       
       <div class="lesson-prologue">
@@ -1853,7 +1861,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">YEAR 8 HISTORY · INDUSTRIALISATION, POWER &amp; PROTEST (1750–1872)</div>
-          <h2 class="hdr-h2">Industrial Boomtowns, Cholera &amp; Sanitary Reform — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Industrial Boomtowns, Cholera &amp; Sanitary Reform — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1831–1865</div>
       </div>
@@ -1981,7 +1989,7 @@
               <p class="prose-p" style="font-size: 14.6pt; line-height: 1.75; margin-bottom: 14.2px;">Warning notes signed by a mythical leader, <strong>General Ned Ludd</strong>, chilled mill owners across Nottingham and Yorkshire from 1811 to 1816. New <strong>powerlooms</strong> had cut skilled weavers’ pay from twenty-five shillings down to five shillings a week.</p>
 <p class="prose-p" style="font-size: 14.6pt; line-height: 1.75; margin-bottom: 0px;">Barred from forming legal unions, masked craftsmen called <strong>Luddites</strong> raided workshops at night with heavy sledgehammers. They smashed only the frames of bosses who cut fair pay. Alarmed ministers passed the <strong>1812 Frame-Breaking Act</strong>, making loom-breaking a hanging crime. Westminster sent <strong>12,000 troops</strong> north—more soldiers than Wellington led in Spain.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.6pt;"><strong>1.</strong> Why did northern weavers smash steam looms under "General Ned Ludd"?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.6pt;"><strong>1.</strong> Why did northern weavers smash steam looms under “General Ned Ludd”?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
@@ -2017,7 +2025,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">YEAR 8 HISTORY · INDUSTRIALISATION, POWER &amp; PROTEST (1750–1872)</div>
-          <h2 class="hdr-h2">Luddites, Peterloo, Swing Riots &amp; Tolpuddle — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Luddites, Peterloo, Swing Riots &amp; Tolpuddle — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1830–1834</div>
       </div>
@@ -2037,7 +2045,7 @@
               <p class="prose-p" style="font-size: 13.35pt; line-height: 1.68; margin-bottom: 8.7px;">Hunger swept southern farm villages across Hampshire, Berkshire, and Wiltshire in autumn 1830. Winter hand-flail threshing had kept rural families fed until landlords bought iron <strong>threshing machines</strong> that wiped out winter jobs.</p>
 <p class="prose-p" style="font-size: 13.35pt; line-height: 1.68; margin-bottom: 0px;">Forced onto tiny parish relief, desperate farmhands nailed warning letters signed <strong>Captain Swing</strong> onto manor gates. By night, disguised gangs used sledgehammers to wreck threshing machines and set fire to landlords’ hayricks. Far from plotting bloody revolt, starving farmworkers demanded a fair living wage of <strong>two shillings a day</strong>.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.35pt;"><strong>3.</strong> Why did "Captain Swing" farmworkers burn hayricks and smash machines?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.35pt;"><strong>3.</strong> Why did “Captain Swing” farmworkers burn hayricks and smash machines?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 14.8px;">
@@ -2142,7 +2150,7 @@
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 15.2pt; line-height: 1.8; margin-bottom: 16px;">Quiet sheep pastures held more power at Westminster in 1830 than Britain’s greatest factory cities. Elections still followed a medieval map that left under <strong>five percent</strong> of adults able to vote.</p>
+              <p class="prose-p" style="font-size: 15.2pt; line-height: 1.8; margin-bottom: 16px;">Quiet sheep pastures held more power at Westminster in 1830 than Britain’s greatest factory cities. Elections still followed a medieval map that left under <strong>five per cent</strong> of adults able to vote.</p>
 <p class="prose-p" style="font-size: 15.2pt; line-height: 1.8; margin-bottom: 0px;">Wealthy lords controlled Parliament through empty <strong>rotten boroughs</strong> that still returned two MPs each. Deserted <strong>Old Sarum</strong> in Wiltshire and <strong>Newtown</strong> on the Isle of Wight sent two MPs apiece with almost no voters. Meanwhile, booming mill cities like <strong>Manchester, Birmingham, and Leeds</strong> had zero MPs, shutting out both mill owners and workers alike.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 15.2pt;"><strong>1.</strong> Why was Britain’s 1830 voting system unfair to big industrial cities?</div>
@@ -2181,7 +2189,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">YEAR 8 HISTORY · INDUSTRIALISATION, POWER &amp; PROTEST (1750–1872)</div>
-          <h2 class="hdr-h2">Rotten Boroughs, Chartism &amp; Winning the Vote — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Rotten Boroughs, Chartism &amp; Winning the Vote — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1832–1872</div>
       </div>
@@ -2250,13 +2258,13 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">YEAR 8 HISTORY · INDUSTRIALISATION, POWER &amp; PROTEST (1750–1872) · ESSENTIAL VOCABULARY BANK</div>
-          <h2>Specification Terminology &amp; Core Concepts Bank</h2>
+          <h2>Key Historical Vocabulary &amp; Core Concepts</h2>
         </div>
         <div class="subpage-pill">1750–1872</div>
       </div>
 
       <div class="quiz-inst">
-        <b>Precision Exam Vocabulary:</b> Deploy these 14 high-tariff historical concepts accurately in classroom discussion and extended analytical writing.
+        <b>Key Historical Vocabulary:</b> Use these 14 historical terms accurately in class discussion and extended analytical writing.
       </div>
 
       <div class="vocab-grid">
@@ -2390,7 +2398,7 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">YEAR 8 HISTORY · INDUSTRIALISATION, POWER &amp; PROTEST (1750–1872) · ACTIVE RECALL</div>
-          <h2>Master Knowledge Retrieval Quiz · Part I (Questions 1–18)</h2>
+          <h2>Master Knowledge Retrieval Quiz · Part I <span style="white-space:nowrap;">(Questions 1–18)</span></h2>
         </div>
         <div class="subpage-pill">Partner / Solo</div>
       </div>
@@ -2430,6 +2438,7 @@
             <li style="margin-bottom: 5px;">Which three northern industrial towns are cited as being overwhelmed by rural migration between 1800 and 1850?</li><li style="margin-bottom: 5px;">What cramped, unventilated houses did speculative landlords pack along narrow, sunless courts?</li><li style="margin-bottom: 5px;">What structural feature of back-to-back slum houses prevented fresh air ventilation?</li><li style="margin-bottom: 5px;">How did rapid urban building turn cramped northern courts into breeding grounds for filth?</li><li style="margin-bottom: 5px;">What single overflowing toilet facility did dozens of slum families share in crowded courtyards?</li><li style="margin-bottom: 0px;">Into what foul heaps did uncollected human waste accumulate beside front doors for months?</li>
           </ol>
         </div>
+        
       </div>
     </div>
 
@@ -2448,7 +2457,7 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">YEAR 8 HISTORY · INDUSTRIALISATION, POWER &amp; PROTEST (1750–1872) · ACTIVE RECALL</div>
-          <h2>Knowledge Retrieval Quiz · Part II (Questions 19–30)</h2>
+          <h2>Master Knowledge Retrieval Quiz · Part II <span style="white-space:nowrap;">(Questions 19–30)</span></h2>
         </div>
         <div class="subpage-pill">Partner / Solo</div>
       </div>
@@ -2457,27 +2466,41 @@
         <b>Classroom &amp; Homework Retrieval Protocol:</b> Test your partner aloud or write full-sentence answers in your exercise book using the page references shown. Zero answers are printed so this classroom textbook remains reusable all year.
       </div>
 
-      <div class="quiz-grid " style="gap: 11.9px;">
+      <div class="quiz-grid " style="gap: 9.6px;">
         
-        <div class="quiz-card" style="padding: 12.9px 12px;">
+        <div class="quiz-card" style="padding: 10.3px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.98pt;"><span class="quiz-e-pill">E4</span> Enquiry 04: Luddites, Peterloo, Swing Riots &amp; Tolpuddle</span>
+            <span class="quiz-card-tt" style="font-size: 9.46pt;"><span class="quiz-e-pill">E4</span> Enquiry 04: Luddites, Peterloo, Swing Riots &amp; Tolpuddle</span>
             <span class="quiz-card-loc">pp. 10–11</span>
           </div>
-          <ol class="quiz-ol" start="19" style="font-size: 12.15pt; line-height: 1.54;">
-            <li style="margin-bottom: 5.9px;">Under what mythical leader’s name did northern textile craftsmen smash mechanised frames between 1811 and 1816?</li><li style="margin-bottom: 5.9px;">What heavy tool did Luddite raiders use during midnight attacks to smash industrial weaving frames?</li><li style="margin-bottom: 5.9px;">Which 1812 parliamentary law made smashing textile machinery a capital offence punishable by hanging?</li><li style="margin-bottom: 5.9px;">How did British protest tactics shift between the 1811 Luddite raids and the 1819 Manchester rally?</li><li style="margin-bottom: 5.9px;">On 16 August 1819, how many peaceful working-class citizens gathered at St Peter’s Field in Manchester?</li><li style="margin-bottom: 0px;">Which armed force charged with drawn sabres into the peaceful crowd during the 1819 Peterloo Massacre?</li>
+          <ol class="quiz-ol" start="19" style="font-size: 10.85pt; line-height: 1.46;">
+            <li style="margin-bottom: 4.5px;">Under what mythical leader’s name did northern textile craftsmen smash mechanised frames between 1811 and 1816?</li><li style="margin-bottom: 4.5px;">What heavy tool did Luddite raiders use during midnight attacks to smash industrial weaving frames?</li><li style="margin-bottom: 4.5px;">Which 1812 parliamentary law made smashing textile machinery a capital offence punishable by hanging?</li><li style="margin-bottom: 4.5px;">How did British protest tactics shift between the 1811 Luddite raids and the 1819 Manchester rally?</li><li style="margin-bottom: 4.5px;">On 16 August 1819, how many peaceful working-class citizens gathered at St Peter’s Field in Manchester?</li><li style="margin-bottom: 0px;">Which armed force charged with drawn sabres into the peaceful crowd during the 1819 Peterloo Massacre?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 12.9px 12px;">
+        <div class="quiz-card" style="padding: 10.3px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.98pt;"><span class="quiz-e-pill">E5</span> Enquiry 05: Rotten Boroughs, Chartism &amp; Winning the Vote</span>
+            <span class="quiz-card-tt" style="font-size: 9.46pt;"><span class="quiz-e-pill">E5</span> Enquiry 05: Rotten Boroughs, Chartism &amp; Winning the Vote</span>
             <span class="quiz-card-loc">pp. 12–13</span>
           </div>
-          <ol class="quiz-ol" start="25" style="font-size: 12.15pt; line-height: 1.54;">
-            <li style="margin-bottom: 5.9px;">What tiny share of the population held the parliamentary vote in Britain’s aristocratic electorate in 1830?</li><li style="margin-bottom: 5.9px;">Which two deserted medieval sites are named as notorious rotten boroughs that still sent MPs to Westminster?</li><li style="margin-bottom: 5.9px;">How many MPs did a deserted rotten borough like Old Sarum send to Westminster despite having almost no voters?</li><li style="margin-bottom: 5.9px;">Which three major industrial cities had zero parliamentary representation prior to 1832?</li><li style="margin-bottom: 5.9px;">Which parliamentary chamber triggered nationwide riots in October 1831 by rejecting the Whig Reform Bill?</li><li style="margin-bottom: 0px;">In which city did October 1831 reform rioters burn the Bishop’s Palace and free imprisoned radicals?</li>
+          <ol class="quiz-ol" start="25" style="font-size: 10.85pt; line-height: 1.46;">
+            <li style="margin-bottom: 4.5px;">What tiny share of the population held the parliamentary vote in Britain’s aristocratic electorate in 1830?</li><li style="margin-bottom: 4.5px;">Which two deserted medieval sites are named as notorious rotten boroughs that still sent MPs to Westminster?</li><li style="margin-bottom: 4.5px;">How many MPs did a deserted rotten borough like Old Sarum send to Westminster despite having almost no voters?</li><li style="margin-bottom: 4.5px;">Which three major industrial cities had zero parliamentary representation prior to 1832?</li><li style="margin-bottom: 4.5px;">Which parliamentary chamber triggered nationwide riots in October 1831 by rejecting the Whig Reform Bill?</li><li style="margin-bottom: 0px;">In which city did October 1831 reform rioters burn the Bishop’s Palace and free imprisoned radicals?</li>
           </ol>
         </div>
+        
+      <div class="quiz-card" style="background: rgb(255, 251, 235); border-color: rgb(217, 119, 6) rgb(217, 119, 6) rgb(217, 119, 6) rgb(180, 83, 9); border-left-width: 4px; border-left-style: solid; padding: 10.3px 12px;">
+        <div class="quiz-card-hdr" style="border-bottom-color: #fde68a;">
+          <span class="quiz-card-tt" style="font-size: 9.46pt;"><span class="quiz-e-pill" style="background: #b45309;">SYN</span> Big-Picture Unit Review &amp; Partner Challenge</span>
+          <span class="quiz-card-loc" style="color: #92400e;">pp. 4–13 · Oral / Book</span>
+        </div>
+        <ol class="quiz-ol" style="list-style-type: upper-alpha; font-size: 10.85pt; line-height: 1.46;">
+          <li style="margin-bottom: 4.5px;">Compare Enquiry 01 (Steam, Coal &amp; Henry Cort’s Iron Revolution) with Enquiry 05 (Rotten Boroughs, Chartism &amp; Winning the Vote): what changed most, and what stayed surprisingly similar?</li><li style="margin-bottom: 4.5px;">Which single turning point across pp. 4–13 did most to shape what happened next? Defend your choice aloud using two specific pieces of evidence from this textbook.</li><li style="margin-bottom: 4.5px;">Pick one person, group, or place that challenged the usual story in this unit. Explain how adding their viewpoint changes our judgement of the period.</li><li style="margin-bottom: 0px;">Test yourself without looking back: name one key date, one turning point, and one key historical term from each of the five enquiries (pp. 4–13).</li>
+        </ol>
+        <div style="margin-top: 8px; padding-top: 6px; border-top: 1px dashed #d97706; font-family: 'Inter', sans-serif; font-size: 7.9pt; font-weight: 700; color: #78350f; display: flex; justify-content: space-between; align-items: center; gap: 10px;">
+          <span>Self-Check Target: Aim for 24+ / 30 before your end-of-unit write-up.</span>
+          <span style="white-space: nowrap;">Review enquiries: &nbsp;E1 · E2 · E3 · E4 · E5</span>
+        </div>
+      </div>
       </div>
     </div>
 

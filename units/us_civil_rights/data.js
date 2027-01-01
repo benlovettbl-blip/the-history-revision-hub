@@ -18,7 +18,7 @@ window.UNIT_DATA = {
   "category": "Modern World & Transatlantic Rights",
   "edition": "Core KS3 Edition v2",
   "prototype_ancient_polish": true,
-  "synopsis": "Between 1954 and 1968, Black Americans dismantled written Jim Crow segregation through courtroom breakthroughs, 381-day boycotts, student sit-ins, Freedom Rides, and urban movements. Alongside Malcolm X and Black Power, those tactics echoed across the Atlantic in Britain’s 1963 Bristol Bus Boycott and global 1968 protest.",
+  "synopsis": "Between 1954 and 1968, Black Americans dismantled written Jim Crow segregation through courtroom breakthroughs, a 381-day boycott, student sit-ins, Freedom Rides, and urban movements. Alongside Malcolm X and Black Power, those tactics echoed across the Atlantic in Britain’s 1963 Bristol Bus Boycott and global 1968 protest.",
   "synopsis_tags": [
     "KS3 Year 9",
     "1954–1968",
@@ -3423,7 +3423,7 @@ window.UNIT_DATA = {
           "step": 4,
           "paraRef": "[2.4]",
           "para_ref": "[2.4]",
-          "date": "24–25 Sept 57",
+          "date": "24–25 Sept 1957",
           "dates": "24–25 Sept 57",
           "title": "101st Airborne Intervention",
           "questionHeading": "Why did President Eisenhower send the 101st Airborne to Central High?",
@@ -6352,7 +6352,7 @@ window.UNIT_DATA = {
           "step": 3,
           "paraRef": "[4.3]",
           "para_ref": "[4.3]",
-          "date": "11–12 Jun 63",
+          "date": "11–12 June 1963",
           "dates": "11–12 Jun 63",
           "title": "JFK’s Civil Rights Bill",
           "questionHeading": "Why did President Kennedy finally propose a strong Civil Rights Bill in June 1963?",
@@ -6380,7 +6380,7 @@ window.UNIT_DATA = {
           "step": 5,
           "paraRef": "[4.5]",
           "para_ref": "[4.5]",
-          "date": "1963–July 64",
+          "date": "1963–July 1964",
           "dates": "1963–July 64",
           "title": "1963 Tragedy & 1964 Law",
           "questionHeading": "How did 1963 tragedy and Johnson turn a bill into law?",
@@ -8754,8 +8754,8 @@ window.UNIT_DATA = {
           "title": "Malcolm X & the Challenge to Non-Violence (1964–1965)",
           "theme_heading": "Malcolm X & the Challenge to Non-Violence (1964–1965)",
           "heading": "Malcolm X & the Challenge to Non-Violence (1964–1965)",
-          "text": "<p><span class=\"para-ref\">[6.1]</span> While King campaigned in the South, former Nation of Islam speaker <strong>Malcolm X</strong> spoke fiercely in northern cities. He grew up facing racist terror in Michigan. Asking victims to stay peaceful while bombs hit churches left Black families unsafe, he argued.</p>\n<p>In his April 1964 speech \"The Ballot or the Bullet\", Malcolm X urged Black pride, Black-owned shops, and self-defence \"by any means\". Later, he broke with the Nation of Islam and visited Mecca to widen his message. Gunmen killed him in New York in February 1965.</p>",
-          "content": "<p><span class=\"para-ref\">[6.1]</span> While King campaigned in the South, former Nation of Islam speaker <strong>Malcolm X</strong> spoke fiercely in northern cities. He grew up facing racist terror in Michigan. Asking victims to stay peaceful while bombs hit churches left Black families unsafe, he argued.</p>\n<p>In his April 1964 speech \"The Ballot or the Bullet\", Malcolm X urged Black pride, Black-owned shops, and self-defence \"by any means\". Later, he broke with the Nation of Islam and visited Mecca to widen his message. Gunmen killed him in New York in February 1965.</p>",
+          "text": "<p><span class=\"para-ref\">[6.1]</span> While King campaigned in the South, former Nation of Islam speaker <strong>Malcolm X</strong> spoke fiercely in northern cities. He grew up facing racist terror in Michigan. Asking victims to stay peaceful while bombs hit churches left Black families unsafe, he argued.</p>\n<p>In his April 1964 speech \"The Ballot or the Bullet\", Malcolm X urged Black pride, Black-owned shops, and self-defence \"by any means\". In March 1964, he broke with the Nation of Islam, before giving his April speech and visiting Mecca to widen his message. Gunmen killed him in New York in February 1965.</p>",
+          "content": "<p><span class=\"para-ref\">[6.1]</span> While King campaigned in the South, former Nation of Islam speaker <strong>Malcolm X</strong> spoke fiercely in northern cities. He grew up facing racist terror in Michigan. Asking victims to stay peaceful while bombs hit churches left Black families unsafe, he argued.</p>\n<p>In his April 1964 speech \"The Ballot or the Bullet\", Malcolm X urged Black pride, Black-owned shops, and self-defence \"by any means\". In March 1964, he broke with the Nation of Islam, before giving his April speech and visiting Mecca to widen his message. Gunmen killed him in New York in February 1965.</p>",
           "body": "<p><span class=\"para-ref\">[6.1]</span> While King campaigned in the South, former Nation of Islam speaker <strong>Malcolm X</strong> spoke fiercely in northern cities. He grew up facing racist terror in Michigan. Asking victims to stay peaceful while bombs hit churches left Black families unsafe, he argued.</p>\n<p>In his April 1964 speech \"The Ballot or the Bullet\", Malcolm X urged Black pride, Black-owned shops, and self-defence \"by any means\". Later, he broke with the Nation of Islam and visited Mecca to widen his message. Gunmen killed him in New York in February 1965.</p>",
           "sources": [
             {
@@ -8965,8 +8965,8 @@ window.UNIT_DATA = {
           "title": "The Black Panther Party: Patrols & Survival (1966–1968)",
           "theme_heading": "The Black Panther Party: Patrols & Survival (1966–1968)",
           "heading": "The Black Panther Party: Patrols & Survival (1966–1968)",
-          "text": "<p><span class=\"para-ref\">[6.4]</span> In October 1966 in Oakland, students <strong>Huey Newton</strong> and <strong>Bobby Seale</strong> set up the <strong>Black Panther Party</strong> for Self-Defense. In black berets and leather coats, Panthers carried law books and legal unloaded guns to follow police patrols and deter harsh treatment.</p>\n<p>Their Ten-Point Program called for far more than patrols: decent homes, full jobs, fair trials, and Black history in schools. Panthers ran Free Breakfast for Children clubs and health clinics in dozens of cities, while FBI chief J. Edgar Hoover targeted them closely.</p>",
-          "content": "<p><span class=\"para-ref\">[6.4]</span> In October 1966 in Oakland, students <strong>Huey Newton</strong> and <strong>Bobby Seale</strong> set up the <strong>Black Panther Party</strong> for Self-Defense. In black berets and leather coats, Panthers carried law books and legal unloaded guns to follow police patrols and deter harsh treatment.</p>\n<p>Their Ten-Point Program called for far more than patrols: decent homes, full jobs, fair trials, and Black history in schools. Panthers ran Free Breakfast for Children clubs and health clinics in dozens of cities, while FBI chief J. Edgar Hoover targeted them closely.</p>",
+          "text": "<p><span class=\"para-ref\">[6.4]</span> In October 1966 in Oakland, students <strong>Huey Newton</strong> and <strong>Bobby Seale</strong> set up the <strong>Black Panther Party</strong> for Self-Defense. In black berets and leather coats, Panthers carried law books and legally carried loaded guns to follow police patrols and deter harsh treatment.</p>\n<p>Their Ten-Point Program called for far more than patrols: decent homes, full jobs, fair trials, and Black history in schools. Panthers ran Free Breakfast for Children clubs and health clinics in dozens of cities, while FBI chief J. Edgar Hoover targeted them closely.</p>",
+          "content": "<p><span class=\"para-ref\">[6.4]</span> In October 1966 in Oakland, students <strong>Huey Newton</strong> and <strong>Bobby Seale</strong> set up the <strong>Black Panther Party</strong> for Self-Defense. In black berets and leather coats, Panthers carried law books and legally carried loaded guns to follow police patrols and deter harsh treatment.</p>\n<p>Their Ten-Point Program called for far more than patrols: decent homes, full jobs, fair trials, and Black history in schools. Panthers ran Free Breakfast for Children clubs and health clinics in dozens of cities, while FBI chief J. Edgar Hoover targeted them closely.</p>",
           "body": "<p><span class=\"para-ref\">[6.4]</span> In October 1966 in Oakland, students <strong>Huey Newton</strong> and <strong>Bobby Seale</strong> set up the <strong>Black Panther Party</strong> for Self-Defense. In black berets and leather coats, Panthers carried law books and legal unloaded guns to follow police patrols and deter harsh treatment.</p>\n<p>Their Ten-Point Program called for far more than patrols: decent homes, full jobs, fair trials, and Black history in schools. Panthers ran Free Breakfast for Children clubs and health clinics in dozens of cities, while FBI chief J. Edgar Hoover targeted them closely.</p>",
           "sources": [
             {
@@ -9061,7 +9061,7 @@ window.UNIT_DATA = {
               }
             ],
             "discussion_prompt": "Did Black Power reject Martin Luther King Jr.’s goals completely, or push into areas non-violence had struggled to reach?",
-            "prose_hash": "fa844d71bfa1"
+            "prose_hash": "e2ac6f02a7be"
           }
         }
       ],
@@ -9283,7 +9283,7 @@ window.UNIT_DATA = {
           "heading": "Why did Malcolm X argue that non-violence failed Black citizens?",
           "focusClue": "Why did Malcolm X argue that non-violence failed Black citizens?",
           "focus_clue": "Why did Malcolm X argue that non-violence failed Black citizens?",
-          "prose_hash": "685115fb92"
+          "prose_hash": "455b8d3690"
         },
         {
           "step": 2,
@@ -9306,9 +9306,9 @@ window.UNIT_DATA = {
           "date": "June 1966",
           "dates": "June 1966",
           "title": "Carmichael & Black Power",
-          "questionHeading": "Why did SNCC chief Stokely Carmichael turn toward Black Power in 1966?",
-          "question": "Why did SNCC chief Stokely Carmichael turn toward Black Power in 1966?",
-          "heading": "Why did SNCC chief Stokely Carmichael turn toward Black Power in 1966?",
+          "questionHeading": "Why did SNCC chief Stokely Carmichael turn towards Black Power in 1966?",
+          "question": "Why did SNCC chief Stokely Carmichael turn towards Black Power in 1966?",
+          "heading": "Why did SNCC chief Stokely Carmichael turn towards Black Power in 1966?",
           "focusClue": "Why did SNCC chief Stokely Carmichael turn toward Black Power in 1966?",
           "focus_clue": "Why did SNCC chief Stokely Carmichael turn toward Black Power in 1966?",
           "prose_hash": "86f02e2470"
@@ -9325,7 +9325,7 @@ window.UNIT_DATA = {
           "heading": "How did the Black Panthers combine armed patrols with community help?",
           "focusClue": "How did the Black Panthers combine armed patrols with community help?",
           "focus_clue": "How did the Black Panthers combine armed patrols with community help?",
-          "prose_hash": "f98fecbf49"
+          "prose_hash": "0957891fc2"
         },
         {
           "step": 5,
@@ -9355,7 +9355,7 @@ window.UNIT_DATA = {
             "connective": "Meanwhile up North",
             "question": "Why did Malcolm X argue that non-violence failed Black citizens?",
             "para_ref": "[6.1]",
-            "prose_hash": "685115fb92"
+            "prose_hash": "455b8d3690"
           },
           {
             "step": 2,
@@ -9375,7 +9375,7 @@ window.UNIT_DATA = {
             "actor": "James Meredith & Stokely Carmichael",
             "trigger": "Meredith ambush sparked Carmichael’s \"Black Power\" cry",
             "connective": "In summer 1966",
-            "question": "Why did SNCC chief Stokely Carmichael turn toward Black Power in 1966?",
+            "question": "Why did SNCC chief Stokely Carmichael turn towards Black Power in 1966?",
             "para_ref": "[6.3]",
             "prose_hash": "86f02e2470"
           },
@@ -9388,7 +9388,7 @@ window.UNIT_DATA = {
             "connective": "Later in 1966",
             "question": "How did the Black Panthers combine armed patrols with community help?",
             "para_ref": "[6.4]",
-            "prose_hash": "f98fecbf49"
+            "prose_hash": "0957891fc2"
           },
           {
             "step": 5,
@@ -10969,8 +10969,8 @@ window.UNIT_DATA = {
         },
         {
           "stage": 1,
-          "q": "Which Trinidad-born activist founded London’s West Indian Gazette and 1959 Carnival?",
-          "question": "Which Trinidad-born activist founded London’s West Indian Gazette and 1959 Carnival?",
+          "q": "Which Trinidad-born activist founded London’s West Indian Gazette and its first indoor Caribbean Carnival?",
+          "question": "Which Trinidad-born activist founded London’s West Indian Gazette and its first indoor Caribbean Carnival?",
           "options": [
             "Claudia Jones",
             "Rosa Parks",
@@ -10999,18 +10999,18 @@ window.UNIT_DATA = {
         },
         {
           "stage": 1,
-          "q": "In what year did Claudia Jones launch London’s first indoor Caribbean Carnival?",
-          "question": "In what year did Claudia Jones launch London’s first indoor Caribbean Carnival?",
+          "q": "Which 1965 British law outlawed racial discrimination in public places?",
+          "question": "Which 1965 British law outlawed racial discrimination in public places?",
           "options": [
-            "1959",
-            "1948",
-            "1965",
-            "1968"
+            "Race Relations Act 1965",
+            "British Nationality Act 1948",
+            "Commonwealth Immigrants Act 1962",
+            "Equal Pay Act 1970"
           ],
-          "a": "1959",
-          "answer": "1959",
-          "exp": "Jones staged the first indoor carnival at St Pancras Town Hall in January 1959.",
-          "explanation": "Jones staged the first indoor carnival at St Pancras Town Hall in January 1959."
+          "a": "Race Relations Act 1965",
+          "answer": "Race Relations Act 1965",
+          "exp": "Harold Wilson’s government passed Britain’s first Race Relations Act in 1965.",
+          "explanation": "Harold Wilson’s government passed Britain’s first Race Relations Act in 1965."
         },
         {
           "stage": 2,

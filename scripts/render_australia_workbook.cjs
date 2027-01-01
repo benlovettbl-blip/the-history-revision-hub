@@ -152,7 +152,7 @@ const AUS_CONFIG = {
       contextHtml:
         'Transported convict artist <strong>Joseph Lycett</strong> painted wealthy Merino wool-grower estates to promote New South Wales back in Britain.',
       prompt1: 'Step 2 Notes (Artwork A • c. 1824): Record three visual choices that make this Parramatta wool estate look peaceful:',
-      prompt2: 'Step 3A • What Is Painted Out?: Using your notes on Page 6 and Enquiry 4, what realities on Dharug rivers are missing here?',
+      prompt2: 'Step 3A • What Is Painted Out?: Using your notes on Page 6 (revisit after Enquiry 4, pp. 10–11), what realities on Dharug rivers are missing here?',
       footerQuip: 'Physical Centrefold (Left) • Compare directly with Benjamin Duterrau’s 1840 painting on Page 9.',
     },
     right: {
@@ -165,7 +165,7 @@ const AUS_CONFIG = {
       captionHtml:
         '<strong>Benjamin Duterrau</strong>, <em>The Conciliation</em> (1840, Tasmanian Museum &amp; Art Gallery, PD)',
       clues: [
-        { title: 'Clue 1 (The Centre Figure)', detail: 'Compare missionary Robinson’s coat and raised hand with the Palawa group.' },
+        { title: 'Clue 1 (The Centre Figure)', detail: 'Compare Conciliator Robinson’s coat and raised hand with the Palawa group.' },
         { title: 'Clue 2 (The Spears)', detail: 'Look closely at how the warriors hold their hunting spears across the canvas.' },
         { title: 'Clue 3 (Quiet Gestures)', detail: 'How do Truganini and Woureddy face one another beside the central handshake?' },
       ],

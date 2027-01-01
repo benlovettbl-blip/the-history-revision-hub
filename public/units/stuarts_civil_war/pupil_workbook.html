@@ -548,16 +548,21 @@
     .kc-rm-ref {
       font-weight: 900;
       color: #000000;
-      width: 24px;
+      min-width: 26px;
+      width: auto;
       flex-shrink: 0;
+      white-space: nowrap;
     }
     .kc-rm-date {
       font-weight: 800;
       font-size: 7.1pt;
       color: #000000;
-      width: 74px;
+      min-width: 74px;
+      width: auto;
+      max-width: 155px;
       flex-shrink: 0;
       white-space: nowrap;
+      padding-right: 6px;
     }
     .kc-rm-q {
       font-weight: 700;
@@ -676,11 +681,13 @@
     }
     .kc-vocab-item {
       display: flex;
-      align-items: center;
+      align-items: flex-start;
       gap: 4px;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
+      white-space: normal;
+      overflow: visible;
+      text-overflow: clip;
+      min-width: 0;
+      overflow-wrap: break-word;
     }
     .kc-vocab-box {
       display: inline-block;
@@ -1407,13 +1414,16 @@
     /* v2 Readability Lift Overrides for Shared Lesson Notes & Write-Up Components */
     .kc-enquiry { font-size: 9.1pt !important; line-height: 1.22 !important; }
     .kc-roadmap-row { font-size: 9.0pt !important; line-height: 1.22 !important; padding: 2.2px 0 !important; }
-    .kc-rm-date { font-size: 8.2pt !important; width: 88px !important; white-space: nowrap; flex-shrink: 0; }
-    .kc-rm-ref { font-size: 8.4pt !important; width: 32px !important; }
-    .kc-vocab-item { font-size: 9.0pt !important; }
+    .kc-rm-date { font-size: 8.0pt !important; min-width: 82px !important; width: auto !important; max-width: 155px !important; white-space: nowrap; flex-shrink: 0; padding-right: 6px; }
+    .kc-rm-ref { font-size: 8.2pt !important; min-width: 30px !important; width: auto !important; white-space: nowrap; flex-shrink: 0; padding-right: 3px; }
+    .kc-roadmap-row { gap: 4px !important; }
+    .kc-vocab-grid { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; gap: 3px 8px !important; }
+    .kc-vocab-item { font-size: 8.4pt !important; line-height: 1.16 !important; white-space: normal !important; overflow: visible !important; text-overflow: clip !important; align-items: flex-start !important; min-width: 0; overflow-wrap: break-word; }
+    .kc-vocab-box { margin-top: 2px; }
     .kc-model-cue { font-size: 8.2pt !important; font-weight: 800; }
     .kc-model-note { font-size: 8.9pt !important; }
     .kew-connectives { font-size: 9.0pt !important; line-height: 1.32 !important; padding: 4.5px 8px !important; }
-    .kew-selfcheck { font-size: 9.0pt !important; padding-top: 4px !important; border-top: none !important; }
+    .kew-selfcheck { font-size: 9.0pt !important; padding-top: 4px !important; border-top: none !important; display: flex !important; flex-wrap: wrap !important; gap: 4px 14px !important; }
   
   </style>
 </head>
@@ -1609,7 +1619,7 @@
               <span class="kc-badge">Enquiry 01</span>
               <span class="kc-kicker-meta">Key Stage 3 History • Stuarts, Civil War, Witchcraft &amp; 1689 (1603–1689)</span>
             </div>
-            <h2 class="kc-title">Two Crowns &amp; The Gunpowder Plot (1603–1625)</h2>
+            <h2 class="kc-title">Two Crowns &amp; The Gunpowder Plot <span style="white-space:nowrap;">(1603–1625)</span></h2>
             <div class="kc-enquiry" data-pupil-text="true">Why did the 1603 union fail to prevent the Gunpowder Plot and Stuart mistrust?</div>
           </div>
           
@@ -1633,7 +1643,7 @@
       <div class="kc-roadmap-row" data-pupil-text="true">
         <span class="kc-rm-ref">[1.1]</span>
         <span class="kc-rm-date"></span>
-        <span class="kc-rm-q">Why did English MPs refuse to unite laws with Scotland in 1603?</span>
+        <span class="kc-rm-q">Why did English MPs refuse to unite laws with Scotland after 1603?</span>
       </div>
       <div class="kc-roadmap-row" data-pupil-text="true">
         <span class="kc-rm-ref">[1.2]</span>
@@ -1866,7 +1876,7 @@
               <span class="kc-badge">Enquiry 02</span>
               <span class="kc-kicker-meta">Key Stage 3 History • Stuarts, Civil War, Witchcraft &amp; 1689 (1603–1689)</span>
             </div>
-            <h2 class="kc-title">One King, Three Kingdoms: The Slide to Civil War (1625–1642)</h2>
+            <h2 class="kc-title">One King, Three Kingdoms: The Slide to Civil War <span style="white-space:nowrap;">(1625–1642)</span></h2>
             <div class="kc-enquiry" data-pupil-text="true">How similar were rebellions across Scotland, Ireland, and England (1637–1642)?</div>
           </div>
           
@@ -2123,7 +2133,7 @@
               <span class="kc-badge">Enquiry 03</span>
               <span class="kc-kicker-meta">Key Stage 3 History • Stuarts, Civil War, Witchcraft &amp; 1689 (1603–1689)</span>
             </div>
-            <h2 class="kc-title">Civil War, Levellers &amp; Regicide (1642–1649)</h2>
+            <h2 class="kc-title">Civil War, Levellers &amp; Regicide <span style="white-space:nowrap;">(1642–1649)</span></h2>
             <div class="kc-enquiry" data-pupil-text="true">What were the key consequences of Parliament’s Civil War victory for soldiers, women, and Charles?</div>
           </div>
           
@@ -2336,13 +2346,13 @@
           </div>
           <div style="text-align: center; font-size: 10pt; font-weight: 900; line-height: 1.05; margin: 1px 0;">&darr;</div>
           <div style="border: 1.2px solid #000000; padding: 4px 8px; margin-bottom: 3px;">
-            <div style="font-size: 9.1pt; font-weight: 900; margin-bottom: 1px;">Ring 2 • 1647–1649: Putney, Diggers &amp; Women’s Petition</div>
+            <div style="font-size: 9.1pt; font-weight: 900; margin-bottom: 1px;">Ring 2 • 1647–1649 (Pre- &amp; Post-Regicide): Putney, Diggers &amp; Women’s Petition</div>
             <div data-pupil-text="true" style="font-size: 9.0pt; margin-bottom: 2px;">Ordinary soldiers, poor farmers, and women claim public rights.</div>
             <div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div>
           </div>
           <div style="text-align: center; font-size: 10pt; font-weight: 900; line-height: 1.05; margin: 1px 0;">&darr;</div>
           <div style="border: 1.2px solid #000000; padding: 4px 8px; margin-bottom: 0;">
-            <div style="font-size: 9.1pt; font-weight: 900; margin-bottom: 1px;">Ring 3 • Jan 1649: Regicide &amp; Commonwealth Republic</div>
+            <div style="font-size: 9.1pt; font-weight: 900; margin-bottom: 1px;">Ring 3 • Jan–May 1649: Regicide &amp; Commonwealth Republic</div>
             <div data-pupil-text="true" style="font-size: 9.0pt; margin-bottom: 2px;">King executed; monarchy and Lords abolished; fresh Scottish crisis.</div>
             <div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div>
           </div>
@@ -2381,7 +2391,7 @@
               <span class="kc-badge">Enquiry 04</span>
               <span class="kc-kicker-meta">Key Stage 3 History • Stuarts, Civil War, Witchcraft &amp; 1689 (1603–1689)</span>
             </div>
-            <h2 class="kc-title">Fear in the Villages: Witchcraft Trials (1645–1647)</h2>
+            <h2 class="kc-title">Fear in the Villages: Witchcraft Trials <span style="white-space:nowrap;">(1645–1647)</span></h2>
             <div class="kc-enquiry" data-pupil-text="true">What do pamphlets, woodcuts, and James VI reveal about the 1645–1647 witch panic?</div>
           </div>
           
@@ -2644,7 +2654,7 @@
               <span class="kc-badge">Enquiry 05</span>
               <span class="kc-kicker-meta">Key Stage 3 History • Stuarts, Civil War, Witchcraft &amp; 1689 (1603–1689)</span>
             </div>
-            <h2 class="kc-title">Cromwell, Ireland &amp; The Republic (1649–1660)</h2>
+            <h2 class="kc-title">Cromwell, Ireland &amp; The Republic <span style="white-space:nowrap;">(1649–1660)</span></h2>
             <div class="kc-enquiry" data-pupil-text="true">Why do historians disagree so sharply about Oliver Cromwell’s rule across England, Scotland, and Ireland?</div>
           </div>
           
@@ -2925,7 +2935,7 @@
               <span class="kc-badge">Enquiry 06</span>
               <span class="kc-kicker-meta">Key Stage 3 History • Stuarts, Civil War, Witchcraft &amp; 1689 (1603–1689)</span>
             </div>
-            <h2 class="kc-title">Plague, Fire &amp; the 1689 Settlement (1660–1689)</h2>
+            <h2 class="kc-title">Plague, Fire &amp; the 1689 Settlement <span style="white-space:nowrap;">(1660–1689)</span></h2>
             <div class="kc-enquiry" data-pupil-text="true">How far did Britain’s monarchy and daily life change between 1660 and 1689?</div>
           </div>
           
@@ -2968,7 +2978,7 @@
       </div>
       <div class="kc-roadmap-row" data-pupil-text="true">
         <span class="kc-rm-ref">[6.5]</span>
-        <span class="kc-rm-date"></span>
+        <span class="kc-rm-date">1689</span>
         <span class="kc-rm-q">How far did Britain change between 1660 and December 1689?</span>
       </div>
           </div>
@@ -3207,27 +3217,27 @@
           <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 4px 12px;">
             
         <div data-pupil-text="true" style="display: flex; align-items: baseline; gap: 5px; font-size: 9.0pt; line-height: 1.28; color: #000000;">
-          <span style="white-space: nowrap;">&#9744; <strong>Find #1</strong> (Enquiry 1):</span>
+          <span style="white-space: nowrap;">&#9744; <strong>Object #1</strong> (Enquiry 1):</span>
           <span style="flex: 1; border-bottom: 0.85px solid #000000; min-width: 24mm; height: 3.4mm;"></span>
         </div>
         <div data-pupil-text="true" style="display: flex; align-items: baseline; gap: 5px; font-size: 9.0pt; line-height: 1.28; color: #000000;">
-          <span style="white-space: nowrap;">&#9744; <strong>Find #1</strong> (Enquiry 2):</span>
+          <span style="white-space: nowrap;">&#9744; <strong>Object #2</strong> (Enquiry 2):</span>
           <span style="flex: 1; border-bottom: 0.85px solid #000000; min-width: 24mm; height: 3.4mm;"></span>
         </div>
         <div data-pupil-text="true" style="display: flex; align-items: baseline; gap: 5px; font-size: 9.0pt; line-height: 1.28; color: #000000;">
-          <span style="white-space: nowrap;">&#9744; <strong>Find #2</strong> (Enquiry 3):</span>
+          <span style="white-space: nowrap;">&#9744; <strong>Object #3</strong> (Enquiry 3):</span>
           <span style="flex: 1; border-bottom: 0.85px solid #000000; min-width: 24mm; height: 3.4mm;"></span>
         </div>
         <div data-pupil-text="true" style="display: flex; align-items: baseline; gap: 5px; font-size: 9.0pt; line-height: 1.28; color: #000000;">
-          <span style="white-space: nowrap;">&#9744; <strong>Find #2</strong> (Enquiry 4):</span>
+          <span style="white-space: nowrap;">&#9744; <strong>Object #4</strong> (Enquiry 4):</span>
           <span style="flex: 1; border-bottom: 0.85px solid #000000; min-width: 24mm; height: 3.4mm;"></span>
         </div>
         <div data-pupil-text="true" style="display: flex; align-items: baseline; gap: 5px; font-size: 9.0pt; line-height: 1.28; color: #000000;">
-          <span style="white-space: nowrap;">&#9744; <strong>Find #2</strong> (Enquiry 5):</span>
+          <span style="white-space: nowrap;">&#9744; <strong>Object #5</strong> (Enquiry 5):</span>
           <span style="flex: 1; border-bottom: 0.85px solid #000000; min-width: 24mm; height: 3.4mm;"></span>
         </div>
         <div data-pupil-text="true" style="display: flex; align-items: baseline; gap: 5px; font-size: 9.0pt; line-height: 1.28; color: #000000;">
-          <span style="white-space: nowrap;">&#9744; <strong>Find #3</strong> (Enquiry 6):</span>
+          <span style="white-space: nowrap;">&#9744; <strong>Object #6</strong> (Enquiry 6):</span>
           <span style="flex: 1; border-bottom: 0.85px solid #000000; min-width: 24mm; height: 3.4mm;"></span>
         </div>
           </div>
@@ -3238,7 +3248,7 @@
           <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px;">
             <div style="border-right: 1.1px solid #000000; padding-right: 12px;">
               <div data-pupil-text="true" style="font-size: 9.1pt; font-weight: 900; text-transform: uppercase; margin-bottom: 2px;">Claim A · Faith, Force &amp; Fragile Order</div>
-              <div data-pupil-text="true" class="core-extract-lora" style="font-size: 9.0pt; font-style: italic; line-height: 1.3; margin-bottom: 3px;">&ldquo;Across 1603–1689, fear of betrayal, weapons, and rival churches drove Britain repeatedly toward brutal civil conflict.&rdquo;</div>
+              <div data-pupil-text="true" class="core-extract-lora" style="font-size: 9.0pt; font-style: italic; line-height: 1.3; margin-bottom: 3px;">&ldquo;Across 1603–1689, fear of betrayal, weapons, and rival churches drove Britain repeatedly towards brutal civil conflict.&rdquo;</div>
               <div data-pupil-text="true" style="display: flex; align-items: baseline; gap: 5px; font-size: 9.0pt; font-weight: 800; margin-bottom: 1px;">
                 <span>Object # &amp; Name:</span>
                 <span style="flex: 1; border-bottom: 0.9px solid #000000; height: 3.4mm;"></span>
@@ -3379,7 +3389,7 @@
             </div>
             <div class="kbc-enq-q">Why did the 1603 union fail to prevent the Gunpowder Plot and Stuart mistrust?</div>
             <div class="kbc-signoff">
-              <span class="kbc-story-tag">&#9744; Story: <em>The Dark Cellar</em></span>
+              <span class="kbc-story-tag">&#9744; Story: <em>&ldquo;The Dark Cellar&rdquo;</em></span>
               <span class="kbc-sep">|</span>
               <span class="kbc-quiz-cell">Quiz: <strong>&nbsp;&nbsp;&nbsp;/3</strong></span>
               <span class="kbc-sep">|</span>
@@ -3428,7 +3438,7 @@
             </div>
             <div class="kbc-enq-q">How similar were rebellions across Scotland, Ireland, and England (1637–1642)?</div>
             <div class="kbc-signoff">
-              <span class="kbc-story-tag">&#9744; Story: <em>Bibles, Stools, and Ink</em></span>
+              <span class="kbc-story-tag">&#9744; Story: <em>&ldquo;Bibles, Stools, and Ink&rdquo;</em></span>
               <span class="kbc-sep">|</span>
               <span class="kbc-quiz-cell">Quiz: <strong>&nbsp;&nbsp;&nbsp;/3</strong></span>
               <span class="kbc-sep">|</span>
@@ -3477,7 +3487,7 @@
             </div>
             <div class="kbc-enq-q">What were the key consequences of Parliament’s Civil War victory for soldiers, women, and Charles?</div>
             <div class="kbc-signoff">
-              <span class="kbc-story-tag">&#9744; Story: <em>The Poorest He</em></span>
+              <span class="kbc-story-tag">&#9744; Story: <em>&ldquo;The Poorest He&rdquo;</em></span>
               <span class="kbc-sep">|</span>
               <span class="kbc-quiz-cell">Quiz: <strong>&nbsp;&nbsp;&nbsp;/3</strong></span>
               <span class="kbc-sep">|</span>
@@ -3526,7 +3536,7 @@
             </div>
             <div class="kbc-enq-q">What do pamphlets, woodcuts, and James VI reveal about the 1645–1647 witch panic?</div>
             <div class="kbc-signoff">
-              <span class="kbc-story-tag">&#9744; Story: <em>A Brave Vicar’s Warning</em></span>
+              <span class="kbc-story-tag">&#9744; Story: <em>&ldquo;A Brave Vicar’s Warning&rdquo;</em></span>
               <span class="kbc-sep">|</span>
               <span class="kbc-quiz-cell">Quiz: <strong>&nbsp;&nbsp;&nbsp;/3</strong></span>
               <span class="kbc-sep">|</span>
@@ -3575,7 +3585,7 @@
             </div>
             <div class="kbc-enq-q">Why do historians disagree so sharply about Oliver Cromwell’s rule across England, Scotland, and Ireland?</div>
             <div class="kbc-signoff">
-              <span class="kbc-story-tag">&#9744; Story: <em>To the Lord General Cromwell</em></span>
+              <span class="kbc-story-tag">&#9744; Story: <em>&ldquo;To the Lord General Cromwell&rdquo;</em></span>
               <span class="kbc-sep">|</span>
               <span class="kbc-quiz-cell">Quiz: <strong>&nbsp;&nbsp;&nbsp;/3</strong></span>
               <span class="kbc-sep">|</span>
@@ -3624,7 +3634,7 @@
             </div>
             <div class="kbc-enq-q">How far did Britain’s monarchy and daily life change between 1660 and 1689?</div>
             <div class="kbc-signoff">
-              <span class="kbc-story-tag">&#9744; Story: <em>One Entire Arch of Fire</em></span>
+              <span class="kbc-story-tag">&#9744; Story: <em>&ldquo;One Entire Arch of Fire&rdquo;</em></span>
               <span class="kbc-sep">|</span>
               <span class="kbc-quiz-cell">Quiz: <strong>&nbsp;&nbsp;&nbsp;/3</strong></span>
               <span class="kbc-sep">|</span>

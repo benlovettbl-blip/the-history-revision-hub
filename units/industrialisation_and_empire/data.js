@@ -1788,8 +1788,8 @@ export default {
         "bottomSource": {
           "heading": "Primary Source • Henry Cort Patent Specification (1783–84)",
           "accessNote": "Inspect Cort furnace cross-section on Whiteboard or scan QR",
-          "extract": "“In case thick bars, or squares, or round bolts are intended to be welded through the rollers, grooves of the shape and dimensions required for any of these uses are made in the under roller and collars in the upper roller to work exactly within such grooves, the surface of such collars being either plane for squares and flats, or concave for bolts and the like, as the case may require.",
-          "attribution": "Henry Cort, Patent Specification No. 1351 (1783) • Source D • Pair with Funtley Furnace Diagram (QR)",
+          "extract": "“In case thick bars, or squares, or round bolts are intended to be welded through the rollers, grooves of the shape and dimensions required for any of these uses are made in the under roller and collars in the upper roller to work exactly within such grooves, the surface of such collars being either plane for squares and flats, or concave for bolts and the like, as the case may require.”",
+          "attribution": "Henry Cort, Patent Specification No. 1351 (1783) • Source C • Pair with Funtley Furnace Diagram (QR)",
           "tourId": "iae_l1_src",
           "qrLabel": "Puddling Tour",
           "prompt": "How did Henry Cort’s Funtley puddling furnace and grooved rollers turn brittle coal-smelted pig iron into strong bar iron without dirty coal smoke touching the metal?",
@@ -3545,7 +3545,7 @@ export default {
           "question": "What did Edwin Chadwick’s 1842 Report prove about Manchester life spans?",
           "questionHeading": "What did Edwin Chadwick’s 1842 Report prove about Manchester life spans?",
           "focusClue": "What did Edwin Chadwick’s 1842 Report prove about Manchester life spans?",
-          "prose_hash": "de6ebabe2e"
+          "prose_hash": "5e7b74aa95"
         },
         {
           "step": 5,
@@ -3643,7 +3643,7 @@ export default {
             "connective": "Proved that preventative public health and glazed sewers would cost taxpayers less than funding widows and orphans under the Poor Law.",
             "because": "Detailed mortality surveys revealed rural labourers lived twice as long as factory workers breathing slum air and drinking pump water.",
             "therefore": "Parliament passed the landmark Public Health Act 1848, establishing the first General Board of Health.",
-            "prose_hash": "de6ebabe2e"
+            "prose_hash": "5e7b74aa95"
           },
           {
             "step": 5,
@@ -3663,7 +3663,7 @@ export default {
         ]
       },
       "learning_objectives": {
-        "overarching": "Did industrialisation make 19th-century British towns unlivable death traps?",
+        "overarching": "Did industrialisation make 19th-century British towns unliveable death traps?",
         "scaffolded": [
           "Explain how rapid urbanisation, back-to-back housing, and cesspools created lethal conditions in industrial cities.",
           "Analyse how King Cholera and the 1858 Great Stink shattered laissez-faire ideology, leading to Bazalgette’s sewer network.",
@@ -3887,7 +3887,7 @@ export default {
               }
             ],
             "discussion_prompt": "Why did Parliament finally vote money for London’s sewers in 1858 after ignoring worker slums for decades?",
-            "prose_hash": "7c22117b308d"
+            "prose_hash": "db920d9b2e87"
           }
         },
         {
@@ -3927,7 +3927,7 @@ export default {
           "act": 4,
           "title": "Edwin Chadwick & The 1842 Sanitary Report (1842)",
           "theme_heading": "Edwin Chadwick & The 1842 Sanitary Report (1842)",
-          "text": "<p><span class=\"para-ref\">[3.4]</span> Hard-headed London official <strong>Edwin Chadwick</strong> used street-by-street grave maps to prove open filth bred fatal epidemics. His landmark <strong>1842 Sanitary Report</strong> showed sickness came from foul streets and bad water rather than poor morals.</p><p>Chadwick’s figures shocked Britain: a working labourer in smoky <strong>Manchester</strong> lived just <strong>nineteen years</strong> on average, against <strong>thirty-eight years</strong> in rural Rutland. Aiming straight at ratepayers’ pockets, Chadwick showed how epidemic deaths drained parish <strong>Poor Law taxes</strong>. Paying for covered drains and clean town water would save public wealth.</p>",
+          "text": "<p><span class=\"para-ref\">[3.4]</span> Hard-headed London official <strong>Edwin Chadwick</strong> used street-by-street grave maps to prove open filth bred fatal epidemics. His landmark <strong>1842 Sanitary Report</strong> showed sickness came from foul streets and bad water rather than poor morals.</p><p>Chadwick’s figures shocked Britain: a working labourer in smoky <strong>Manchester</strong> lived just <strong>seventeen years</strong> on average, against <strong>thirty-eight years</strong> in rural Rutland. Aiming straight at ratepayers’ pockets, Chadwick showed how epidemic deaths drained parish <strong>Poor Law taxes</strong>. Paying for covered drains and clean town water would save public wealth.</p>",
           "image": "/images/ks3_ind/ind_l3_b3_edwin_chadwick_portrait.jpg",
           "image_alt": "Three-quarter-length portrait photograph of sanitary reformer Sir Edwin Chadwick in dark frock coat and bow tie",
           "caption": "Sir Edwin Chadwick (1800–1890, Wellcome Collection M0010963): Secretary to the Poor Law Commission whose 1842 Sanitary Report proved that Manchester labourers died at an average age of nineteen compared with thirty-eight in rural Rutland, paving the way for the 1848 Public Health Act.",
@@ -3958,7 +3958,7 @@ export default {
             }
           ],
           "heading": "Edwin Chadwick & The 1842 Sanitary Report (1842)",
-          "content": "<p><span class=\"para-ref\">[3.4]</span> Hard-headed London official <strong>Edwin Chadwick</strong> used street-by-street grave maps to prove open filth bred fatal epidemics. His landmark <strong>1842 Sanitary Report</strong> showed sickness came from foul streets and bad water rather than poor morals.</p><p>Chadwick’s figures shocked Britain: a working labourer in smoky <strong>Manchester</strong> lived just <strong>nineteen years</strong> on average, against <strong>thirty-eight years</strong> in rural Rutland. Aiming straight at ratepayers’ pockets, Chadwick showed how epidemic deaths drained parish <strong>Poor Law taxes</strong>. Paying for covered drains and clean town water would save public wealth.</p>",
+          "content": "<p><span class=\"para-ref\">[3.4]</span> Hard-headed London official <strong>Edwin Chadwick</strong> used street-by-street grave maps to prove open filth bred fatal epidemics. His landmark <strong>1842 Sanitary Report</strong> showed sickness came from foul streets and bad water rather than poor morals.</p><p>Chadwick’s figures shocked Britain: a working labourer in smoky <strong>Manchester</strong> lived just <strong>seventeen years</strong> on average, against <strong>thirty-eight years</strong> in rural Rutland. Aiming straight at ratepayers’ pockets, Chadwick showed how epidemic deaths drained parish <strong>Poor Law taxes</strong>. Paying for covered drains and clean town water would save public wealth.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> Tireless London civil servant Edwin Chadwick used pioneering statistical data to prove that uncollected street filth caused epidemic disease. In his landmark 1842 Sanitary Report on the labouring population, Chadwick mapped graves street by street across industrial towns. He proved sickness came from open waste rather than personal laziness.</p>\n<p class=\"prose-p\">His lifespan figures revealed that working-class average life expectancy in Manchester stood at nineteen years, compared with thirty-eight years in rural Rutland. Appealing shrewdly to ratepayers’ wallets, Chadwick calculated the heavy cost of epidemics on Poor Law taxes. Investing in covered sewers and clean municipal water would save national wealth and prevent poverty.</p>"
         },
         {
@@ -4593,8 +4593,8 @@ export default {
         "ktBadge": "Year 8 • Enquiry 3",
         "datesBadge": "1800–1865",
         "topicLabel": "Slums, Cholera & Public Health",
-        "title": "Did Rapid Industrialisation Make British Towns Unlivable?",
-        "spokenTitle": "Did rapid industrialisation make British towns unlivable?",
+        "title": "Did Rapid Industrialisation Make British Towns Unliveable?",
+        "spokenTitle": "Did rapid industrialisation make British towns unliveable?",
         "thumbUrl": "/images/bazalgette_sewer.jpg",
         "provenanceNote": "Verified prints, cholera maps, and photographs from the Wellcome Collection, British Museum, and London Metropolitan Archives.",
         "bridges": [
@@ -4613,9 +4613,9 @@ export default {
             "mode": "contain-light",
             "stat": "Airless Brick Courts & Sewage-Soaked Cellars",
             "html": "Millions moved to factory towns like <strong>Manchester</strong>. Landlords crammed families into airless <strong>back-to-back houses</strong> and damp <strong>cellars</strong> soaked with sewage.",
-            "spoken": "Did rapid industrialisation make British towns unlivable? <short pause> Millions moved to factory towns like Manchester . Landlords crammed families into airless back-to-back houses and damp cellars soaked with sewage.",
+            "spoken": "Did rapid industrialisation make British towns unliveable? <short pause> Millions moved to factory towns like Manchester . Landlords crammed families into airless back-to-back houses and damp cellars soaked with sewage.",
             "paired_prose_hash": "63d278c77a",
-            "connective": "Did rapid industrialisation make British towns unlivable?",
+            "connective": "Did rapid industrialisation make British towns unliveable?",
             "prose_hash": "c59b7a15c8"
           },
           {
@@ -4791,9 +4791,9 @@ export default {
       "hero_image": "/images/upgraded/ks3-empire-gw/ind_l3_banner_manchester_cottonopolis_1852.jpg",
       "banner_position": "centre 55%",
       "card_image": "/images/ks3_ind/ind_l3_card_abbey_mills_pumping_station.jpg",
-      "enquiry": "Did rapid industrial growth make Victorian cities unlivable—and how did they change?",
-      "enquiry_question": "Did rapid industrial growth make Victorian cities unlivable—and how did they change?",
-      "enquiryQuestion": "Did rapid industrial growth make Victorian cities unlivable—and how did they change?",
+      "enquiry": "Did rapid industrial growth make Victorian cities unliveable—and how did they change?",
+      "enquiry_question": "Did rapid industrial growth make Victorian cities unliveable—and how did they change?",
+      "enquiryQuestion": "Did rapid industrial growth make Victorian cities unliveable—and how did they change?",
       "banner_caption": "William Wyld’s Manchester from Kersal Moor (1852), showing scores of coal-fired cotton-mill chimneys smoking across 'Cottonopolis' as rapid industrial urbanisation transformed northern England.",
       "prologue_audio": "/audio/lessons/industrialisation_and_empire/lesson_3_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian",
@@ -4801,7 +4801,7 @@ export default {
         "archetype": "living_graph",
         "live_lab": false,
         "kicker": "Living Crisis Graph & Primary Voices",
-        "title": "Did Industrial Growth Make Victorian Towns Unlivable Before 1858?",
+        "title": "Did Industrial Growth Make Victorian Towns Unliveable Before 1858?",
         "cornellBridge": "Plot urban health danger (0–10) from your notes on Page 6 to judge why 1858 finally broke laissez-faire.",
         "stepHint": "health danger (0–10)",
         "pinStepLabel": "Circle the 1858 Turning Point",
@@ -4844,7 +4844,7 @@ export default {
           "extract": "“We live in muck and filth. We aint got no priviz, no dust bins, no drains, no water-splies, and no drain or suer in the hole place. The Suer Company, in Greek St., Soho Square, all great, rich and powerfool men, take no notice watsomdever of our complaints.”",
           "attribution": "“A Sanitary Remonstrance”, signed by 54 working residents of St Giles, London (5 July 1849)",
           "q1Title": "Slum Courts & Wells",
-          "q1Text": "How did shared outdoor privies, unpaid waste pits, and rain drainage combine to poison drinking water?",
+          "q1Text": "How did shared outdoor privies, unpaved waste pits, and rain drainage combine to poison drinking water?",
           "q2Title": "1849 Ignored vs 1858 Action",
           "q2Text": "Why did wealthy leaders ignore 54 St Giles residents in 1849 yet vote £3 million in eighteen days during July 1858?"
         }

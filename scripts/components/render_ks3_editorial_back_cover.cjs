@@ -101,20 +101,24 @@ function deriveShortStoryTitle(comp) {
   if (!comp || typeof comp !== 'object') return 'Home Read-Aloud Story';
   const rawBook = String(comp.book_title || comp.short_tab_title || 'Home Read-Aloud Story').trim();
   const shortTab = String(comp.short_tab_title || '').replace(/^\d+\.\s*/, '').trim();
-  // Prefer English parenthetical translation if title starts with Latin ("De ...")
+  const stripOuterQ = (t) => String(t || '').trim().replace(/^["“‘']+|["”’']+$/g, '').trim();
   const parenMatch = rawBook.match(/\(([^)]+)\)/);
   let derived = '';
   if (parenMatch && /^[A-Za-z]/.test(parenMatch[1]) && /^De\s+/i.test(rawBook)) {
     derived = parenMatch[1].trim();
-  } else if (rawBook.includes(':')) {
-    derived = rawBook.split(':')[0].trim();
   } else {
-    derived = rawBook.replace(/\s*\([^)]*\)\s*/g, '').trim();
+    const colonParts = rawBook.split(/:(?!\d)/);
+    if (colonParts.length > 1) {
+      derived = colonParts[0].trim();
+    } else {
+      derived = rawBook.replace(/\s*\([^)]*\)\s*/g, '').trim();
+    }
   }
-  if (derived.length > 28 && shortTab && shortTab.length <= 32) {
-    return shortTab;
+  derived = stripOuterQ(derived);
+  if ((derived.length < 4 || derived.length > 28) && shortTab && shortTab.length <= 34) {
+    return stripOuterQ(shortTab);
   }
-  return derived;
+  return derived || stripOuterQ(shortTab) || 'Home Read-Aloud Story';
 }
 
 function loadLiteraryCompanionsSync(unitId) {
@@ -775,7 +779,7 @@ function renderKs3EditorialBackCover({
             </div>
             <div class="kbc-enq-q">${esc(resolvedEnquiry)}</div>
             <div class="kbc-signoff">
-              <span class="kbc-story-tag">&#9744; ${esc(storyPrefix)} <em>${esc(resolvedStory)}</em></span>
+              <span class="kbc-story-tag">&#9744; ${esc(storyPrefix)} <em>&ldquo;${esc(String(resolvedStory || '').replace(/^["“‘']+|["”’']+$/g, '').trim())}&rdquo;</em></span>
               <span class="kbc-sep">|</span>
               ${quizScoreSuffix ? `<span class="kbc-quiz-cell">Quiz: <strong>&nbsp;&nbsp;&nbsp;${esc(quizScoreSuffix)}</strong></span>` : `<span class="kbc-quiz-cell">Quiz:<span class="kbc-sig-line" style="display:inline-block;width:9.5mm;margin:0 2px 0 3px;"></span></span>`}
               <span class="kbc-sep">|</span>
@@ -832,7 +836,7 @@ function renderKs3EditorialBackCover({
       <div>
         <div class="kbc-masthead">
           <div>
-            <div class="kbc-kicker">${kickerOverride ? kickerOverride : `${esc(yearLabel)} &bull; ENQUIRY PROGRESS, HOME READ-ALOUD &amp; FEEDBACK`}</div>
+            <div class="kbc-kicker">${kickerOverride ? kickerOverride : /PROGRESS|READ-ALOUD/i.test(String(yearLabel || '')) ? `${esc(String(yearLabel).replace(/\s*[•·]\s*PROGRESS\s*&\s*HOME\s*READ-ALOUD/i, '').trim())} &bull; ENQUIRY PROGRESS, HOME READ-ALOUD &amp; FEEDBACK` : `${esc(yearLabel)} &bull; ENQUIRY PROGRESS, HOME READ-ALOUD &amp; FEEDBACK`}</div>
             <h1 class="kbc-unit-title">${esc(unitTitle)}</h1>
           </div>
           <div class="kbc-dept-block" data-department-name="The History Department">

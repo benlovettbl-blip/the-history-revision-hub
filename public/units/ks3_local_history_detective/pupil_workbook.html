@@ -548,16 +548,21 @@
     .kc-rm-ref {
       font-weight: 900;
       color: #000000;
-      width: 24px;
+      min-width: 26px;
+      width: auto;
       flex-shrink: 0;
+      white-space: nowrap;
     }
     .kc-rm-date {
       font-weight: 800;
       font-size: 7.1pt;
       color: #000000;
-      width: 74px;
+      min-width: 74px;
+      width: auto;
+      max-width: 155px;
       flex-shrink: 0;
       white-space: nowrap;
+      padding-right: 6px;
     }
     .kc-rm-q {
       font-weight: 700;
@@ -676,11 +681,13 @@
     }
     .kc-vocab-item {
       display: flex;
-      align-items: center;
+      align-items: flex-start;
       gap: 4px;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
+      white-space: normal;
+      overflow: visible;
+      text-overflow: clip;
+      min-width: 0;
+      overflow-wrap: break-word;
     }
     .kc-vocab-box {
       display: inline-block;
@@ -1407,13 +1414,16 @@
     /* v2 Readability Lift Overrides for Shared Lesson Notes & Write-Up Components */
     .kc-enquiry { font-size: 9.1pt !important; line-height: 1.22 !important; }
     .kc-roadmap-row { font-size: 9.0pt !important; line-height: 1.22 !important; padding: 2.2px 0 !important; }
-    .kc-rm-date { font-size: 8.2pt !important; width: 88px !important; white-space: nowrap; flex-shrink: 0; }
-    .kc-rm-ref { font-size: 8.4pt !important; width: 32px !important; }
-    .kc-vocab-item { font-size: 9.0pt !important; }
+    .kc-rm-date { font-size: 8.0pt !important; min-width: 82px !important; width: auto !important; max-width: 155px !important; white-space: nowrap; flex-shrink: 0; padding-right: 6px; }
+    .kc-rm-ref { font-size: 8.2pt !important; min-width: 30px !important; width: auto !important; white-space: nowrap; flex-shrink: 0; padding-right: 3px; }
+    .kc-roadmap-row { gap: 4px !important; }
+    .kc-vocab-grid { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; gap: 3px 8px !important; }
+    .kc-vocab-item { font-size: 8.4pt !important; line-height: 1.16 !important; white-space: normal !important; overflow: visible !important; text-overflow: clip !important; align-items: flex-start !important; min-width: 0; overflow-wrap: break-word; }
+    .kc-vocab-box { margin-top: 2px; }
     .kc-model-cue { font-size: 8.2pt !important; font-weight: 800; }
     .kc-model-note { font-size: 8.9pt !important; }
     .kew-connectives { font-size: 9.0pt !important; line-height: 1.32 !important; padding: 4.5px 8px !important; }
-    .kew-selfcheck { font-size: 9.0pt !important; padding-top: 4px !important; border-top: none !important; }
+    .kew-selfcheck { font-size: 9.0pt !important; padding-top: 4px !important; border-top: none !important; display: flex !important; flex-wrap: wrap !important; gap: 4px 14px !important; }
   
   </style>
 </head>
@@ -1835,7 +1845,7 @@
       <div style="flex: 1; min-height: 0; display: flex; flex-direction: column; padding-bottom: 5px;">
         <div class="core-step-head">Step 2 &bull; Testing the Grid-City Myth</div>
         <div data-pupil-text="true" class="core-pupil-copy" style="font-weight: 800; margin-bottom: 2px;">
-          Using your Living Graph and Lesson Notes, explain how far 1967 planning transformed Milton Keynes’s landscape — and give two specific examples of pre-1967 continuity (AD 43–1886) that survived beneath the new grid.
+          Using your Living Graph and Lesson Notes, explain how far 1967 planning transformed Milton Keynes’s landscape — and give two specific examples of pre-1967 continuity (AD 43–1966) that survived beneath the new grid.
         </div>
         <div class="wb-ruled-stack" data-auto-fill-lines="true"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div>
       </div>
@@ -2986,7 +2996,7 @@
         <div style="flex: 1; min-width: 0;">
           <div class="wb-kicker">The Unexpected Museum &bull; Material Culture Finale (AD 43 – Present)</div>
           <h2 class="wb-h1" style="font-size: 12.6pt;">Settle the Historian’s Debate: What Reveals a Place Best — Official Records or Everyday Traces?</h2>
-          <div data-pupil-text="true" class="core-pupil-copy" style="margin-top: 2px;">Using the six places and archival photographs below, pair one official or planned trace with one lived everyday record—then write your own Curator’s Plaque.</div>
+          <div data-pupil-text="true" class="core-pupil-copy" style="margin-top: 2px;">Using the six places and archival photographs from the Full Gallery QR (or class whiteboard), pair one official or planned trace with one lived everyday record—then write your own Curator’s Plaque.</div>
         </div>
         <div style="width: 15mm; flex-shrink: 0; display: flex; flex-direction: column; align-items: center; gap: 1.5px;">
           <div style="width: 14.5mm; height: 14.5mm; border: 1px solid #000000; padding: 1px; background: #ffffff;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 37 37" shape-rendering="crispEdges" style="width: 100%; height: 100%;"><path fill="#ffffff" d="M0,0h37v37H0z"/><path fill="#000000" d="M0,0h1v1h-1z M1,0h1v1h-1z M2,0h1v1h-1z M3,0h1v1h-1z M4,0h1v1h-1z M5,0h1v1h-1z M6,0h1v1h-1z M9,0h1v1h-1z M10,0h1v1h-1z M11,0h1v1h-1z M13,0h1v1h-1z M14,0h1v1h-1z M15,0h1v1h-1z M18,0h1v1h-1z M20,0h1v1h-1z M22,0h1v1h-1z M23,0h1v1h-1z M28,0h1v1h-1z M30,0h1v1h-1z M31,0h1v1h-1z M32,0h1v1h-1z M33,0h1v1h-1z M34,0h1v1h-1z M35,0h1v1h-1z M36,0h1v1h-1z M0,1h1v1h-1z M6,1h1v1h-1z M9,1h1v1h-1z M10,1h1v1h-1z M13,1h1v1h-1z M14,1h1v1h-1z M15,1h1v1h-1z M19,1h1v1h-1z M25,1h1v1h-1z M27,1h1v1h-1z M30,1h1v1h-1z M36,1h1v1h-1z M0,2h1v1h-1z M2,2h1v1h-1z M3,2h1v1h-1z M4,2h1v1h-1z M6,2h1v1h-1z M8,2h1v1h-1z M9,2h1v1h-1z M11,2h1v1h-1z M14,2h1v1h-1z M19,2h1v1h-1z M20,2h1v1h-1z M21,2h1v1h-1z M22,2h1v1h-1z M23,2h1v1h-1z M24,2h1v1h-1z M26,2h1v1h-1z M27,2h1v1h-1z M28,2h1v1h-1z M30,2h1v1h-1z M32,2h1v1h-1z M33,2h1v1h-1z M34,2h1v1h-1z M36,2h1v1h-1z M0,3h1v1h-1z M2,3h1v1h-1z M3,3h1v1h-1z M4,3h1v1h-1z M6,3h1v1h-1z M8,3h1v1h-1z M9,3h1v1h-1z M11,3h1v1h-1z M13,3h1v1h-1z M15,3h1v1h-1z M16,3h1v1h-1z M17,3h1v1h-1z M19,3h1v1h-1z M20,3h1v1h-1z M24,3h1v1h-1z M25,3h1v1h-1z M26,3h1v1h-1z M27,3h1v1h-1z M28,3h1v1h-1z M30,3h1v1h-1z M32,3h1v1h-1z M33,3h1v1h-1z M34,3h1v1h-1z M36,3h1v1h-1z M0,4h1v1h-1z M2,4h1v1h-1z M3,4h1v1h-1z M4,4h1v1h-1z M6,4h1v1h-1z M8,4h1v1h-1z M9,4h1v1h-1z M10,4h1v1h-1z M11,4h1v1h-1z M13,4h1v1h-1z M14,4h1v1h-1z M15,4h1v1h-1z M19,4h1v1h-1z M20,4h1v1h-1z M21,4h1v1h-1z M23,4h1v1h-1z M25,4h1v1h-1z M26,4h1v1h-1z M28,4h1v1h-1z M30,4h1v1h-1z M32,4h1v1h-1z M33,4h1v1h-1z M34,4h1v1h-1z M36,4h1v1h-1z M0,5h1v1h-1z M6,5h1v1h-1z M8,5h1v1h-1z M9,5h1v1h-1z M13,5h1v1h-1z M18,5h1v1h-1z M20,5h1v1h-1z M21,5h1v1h-1z M22,5h1v1h-1z M25,5h1v1h-1z M26,5h1v1h-1z M27,5h1v1h-1z M28,5h1v1h-1z M30,5h1v1h-1z M36,5h1v1h-1z M0,6h1v1h-1z M1,6h1v1h-1z M2,6h1v1h-1z M3,6h1v1h-1z M4,6h1v1h-1z M5,6h1v1h-1z M6,6h1v1h-1z M8,6h1v1h-1z M10,6h1v1h-1z M12,6h1v1h-1z M14,6h1v1h-1z M16,6h1v1h-1z M18,6h1v1h-1z M20,6h1v1h-1z M22,6h1v1h-1z M24,6h1v1h-1z M26,6h1v1h-1z M28,6h1v1h-1z M30,6h1v1h-1z M31,6h1v1h-1z M32,6h1v1h-1z M33,6h1v1h-1z M34,6h1v1h-1z M35,6h1v1h-1z M36,6h1v1h-1z M8,7h1v1h-1z M10,7h1v1h-1z M11,7h1v1h-1z M15,7h1v1h-1z M16,7h1v1h-1z M20,7h1v1h-1z M21,7h1v1h-1z M26,7h1v1h-1z M27,7h1v1h-1z M0,8h1v1h-1z M2,8h1v1h-1z M3,8h1v1h-1z M4,8h1v1h-1z M5,8h1v1h-1z M6,8h1v1h-1z M9,8h1v1h-1z M12,8h1v1h-1z M14,8h1v1h-1z M18,8h1v1h-1z M19,8h1v1h-1z M20,8h1v1h-1z M22,8h1v1h-1z M24,8h1v1h-1z M25,8h1v1h-1z M26,8h1v1h-1z M28,8h1v1h-1z M30,8h1v1h-1z M31,8h1v1h-1z M32,8h1v1h-1z M33,8h1v1h-1z M34,8h1v1h-1z M0,9h1v1h-1z M4,9h1v1h-1z M7,9h1v1h-1z M9,9h1v1h-1z M10,9h1v1h-1z M11,9h1v1h-1z M15,9h1v1h-1z M16,9h1v1h-1z M23,9h1v1h-1z M26,9h1v1h-1z M28,9h1v1h-1z M31,9h1v1h-1z M33,9h1v1h-1z M34,9h1v1h-1z M35,9h1v1h-1z M0,10h1v1h-1z M1,10h1v1h-1z M4,10h1v1h-1z M6,10h1v1h-1z M7,10h1v1h-1z M10,10h1v1h-1z M13,10h1v1h-1z M17,10h1v1h-1z M18,10h1v1h-1z M20,10h1v1h-1z M22,10h1v1h-1z M26,10h1v1h-1z M27,10h1v1h-1z M28,10h1v1h-1z M31,10h1v1h-1z M32,10h1v1h-1z M34,10h1v1h-1z M35,10h1v1h-1z M36,10h1v1h-1z M2,11h1v1h-1z M3,11h1v1h-1z M4,11h1v1h-1z M11,11h1v1h-1z M12,11h1v1h-1z M14,11h1v1h-1z M16,11h1v1h-1z M21,11h1v1h-1z M22,11h1v1h-1z M30,11h1v1h-1z M36,11h1v1h-1z M2,12h1v1h-1z M3,12h1v1h-1z M4,12h1v1h-1z M5,12h1v1h-1z M6,12h1v1h-1z M7,12h1v1h-1z M8,12h1v1h-1z M9,12h1v1h-1z M11,12h1v1h-1z M14,12h1v1h-1z M17,12h1v1h-1z M25,12h1v1h-1z M26,12h1v1h-1z M27,12h1v1h-1z M28,12h1v1h-1z M29,12h1v1h-1z M30,12h1v1h-1z M32,12h1v1h-1z M34,12h1v1h-1z M35,12h1v1h-1z M36,12h1v1h-1z M1,13h1v1h-1z M2,13h1v1h-1z M3,13h1v1h-1z M4,13h1v1h-1z M7,13h1v1h-1z M8,13h1v1h-1z M9,13h1v1h-1z M10,13h1v1h-1z M12,13h1v1h-1z M16,13h1v1h-1z M17,13h1v1h-1z M18,13h1v1h-1z M19,13h1v1h-1z M20,13h1v1h-1z M22,13h1v1h-1z M23,13h1v1h-1z M28,13h1v1h-1z M31,13h1v1h-1z M0,14h1v1h-1z M1,14h1v1h-1z M2,14h1v1h-1z M3,14h1v1h-1z M6,14h1v1h-1z M7,14h1v1h-1z M8,14h1v1h-1z M9,14h1v1h-1z M10,14h1v1h-1z M14,14h1v1h-1z M15,14h1v1h-1z M17,14h1v1h-1z M20,14h1v1h-1z M21,14h1v1h-1z M24,14h1v1h-1z M25,14h1v1h-1z M27,14h1v1h-1z M30,14h1v1h-1z M31,14h1v1h-1z M32,14h1v1h-1z M33,14h1v1h-1z M35,14h1v1h-1z M36,14h1v1h-1z M2,15h1v1h-1z M5,15h1v1h-1z M9,15h1v1h-1z M10,15h1v1h-1z M13,15h1v1h-1z M16,15h1v1h-1z M17,15h1v1h-1z M18,15h1v1h-1z M20,15h1v1h-1z M21,15h1v1h-1z M22,15h1v1h-1z M23,15h1v1h-1z M29,15h1v1h-1z M30,15h1v1h-1z M31,15h1v1h-1z M32,15h1v1h-1z M35,15h1v1h-1z M36,15h1v1h-1z M2,16h1v1h-1z M4,16h1v1h-1z M6,16h1v1h-1z M9,16h1v1h-1z M11,16h1v1h-1z M12,16h1v1h-1z M16,16h1v1h-1z M19,16h1v1h-1z M22,16h1v1h-1z M23,16h1v1h-1z M24,16h1v1h-1z M25,16h1v1h-1z M26,16h1v1h-1z M27,16h1v1h-1z M28,16h1v1h-1z M29,16h1v1h-1z M30,16h1v1h-1z M32,16h1v1h-1z M34,16h1v1h-1z M35,16h1v1h-1z M0,17h1v1h-1z M1,17h1v1h-1z M9,17h1v1h-1z M12,17h1v1h-1z M15,17h1v1h-1z M18,17h1v1h-1z M20,17h1v1h-1z M22,17h1v1h-1z M23,17h1v1h-1z M26,17h1v1h-1z M28,17h1v1h-1z M31,17h1v1h-1z M33,17h1v1h-1z M35,17h1v1h-1z M2,18h1v1h-1z M4,18h1v1h-1z M5,18h1v1h-1z M6,18h1v1h-1z M7,18h1v1h-1z M9,18h1v1h-1z M13,18h1v1h-1z M15,18h1v1h-1z M16,18h1v1h-1z M19,18h1v1h-1z M22,18h1v1h-1z M24,18h1v1h-1z M26,18h1v1h-1z M27,18h1v1h-1z M28,18h1v1h-1z M31,18h1v1h-1z M32,18h1v1h-1z M34,18h1v1h-1z M35,18h1v1h-1z M36,18h1v1h-1z M0,19h1v1h-1z M1,19h1v1h-1z M2,19h1v1h-1z M3,19h1v1h-1z M4,19h1v1h-1z M5,19h1v1h-1z M9,19h1v1h-1z M11,19h1v1h-1z M12,19h1v1h-1z M14,19h1v1h-1z M15,19h1v1h-1z M19,19h1v1h-1z M20,19h1v1h-1z M21,19h1v1h-1z M22,19h1v1h-1z M26,19h1v1h-1z M27,19h1v1h-1z M29,19h1v1h-1z M30,19h1v1h-1z M31,19h1v1h-1z M32,19h1v1h-1z M33,19h1v1h-1z M36,19h1v1h-1z M0,20h1v1h-1z M2,20h1v1h-1z M6,20h1v1h-1z M7,20h1v1h-1z M8,20h1v1h-1z M9,20h1v1h-1z M10,20h1v1h-1z M13,20h1v1h-1z M15,20h1v1h-1z M17,20h1v1h-1z M19,20h1v1h-1z M20,20h1v1h-1z M22,20h1v1h-1z M24,20h1v1h-1z M25,20h1v1h-1z M26,20h1v1h-1z M28,20h1v1h-1z M29,20h1v1h-1z M30,20h1v1h-1z M32,20h1v1h-1z M34,20h1v1h-1z M0,21h1v1h-1z M7,21h1v1h-1z M8,21h1v1h-1z M10,21h1v1h-1z M12,21h1v1h-1z M14,21h1v1h-1z M16,21h1v1h-1z M19,21h1v1h-1z M21,21h1v1h-1z M22,21h1v1h-1z M23,21h1v1h-1z M24,21h1v1h-1z M25,21h1v1h-1z M26,21h1v1h-1z M28,21h1v1h-1z M29,21h1v1h-1z M33,21h1v1h-1z M35,21h1v1h-1z M0,22h1v1h-1z M2,22h1v1h-1z M3,22h1v1h-1z M4,22h1v1h-1z M5,22h1v1h-1z M6,22h1v1h-1z M7,22h1v1h-1z M8,22h1v1h-1z M11,22h1v1h-1z M12,22h1v1h-1z M13,22h1v1h-1z M14,22h1v1h-1z M15,22h1v1h-1z M16,22h1v1h-1z M18,22h1v1h-1z M20,22h1v1h-1z M22,22h1v1h-1z M27,22h1v1h-1z M28,22h1v1h-1z M29,22h1v1h-1z M31,22h1v1h-1z M32,22h1v1h-1z M33,22h1v1h-1z M36,22h1v1h-1z M0,23h1v1h-1z M2,23h1v1h-1z M3,23h1v1h-1z M4,23h1v1h-1z M5,23h1v1h-1z M7,23h1v1h-1z M8,23h1v1h-1z M13,23h1v1h-1z M15,23h1v1h-1z M16,23h1v1h-1z M19,23h1v1h-1z M20,23h1v1h-1z M21,23h1v1h-1z M23,23h1v1h-1z M26,23h1v1h-1z M28,23h1v1h-1z M30,23h1v1h-1z M31,23h1v1h-1z M32,23h1v1h-1z M36,23h1v1h-1z M0,24h1v1h-1z M2,24h1v1h-1z M4,24h1v1h-1z M5,24h1v1h-1z M6,24h1v1h-1z M8,24h1v1h-1z M9,24h1v1h-1z M12,24h1v1h-1z M13,24h1v1h-1z M14,24h1v1h-1z M15,24h1v1h-1z M18,24h1v1h-1z M20,24h1v1h-1z M22,24h1v1h-1z M23,24h1v1h-1z M26,24h1v1h-1z M29,24h1v1h-1z M30,24h1v1h-1z M32,24h1v1h-1z M34,24h1v1h-1z M35,24h1v1h-1z M36,24h1v1h-1z M0,25h1v1h-1z M1,25h1v1h-1z M5,25h1v1h-1z M7,25h1v1h-1z M13,25h1v1h-1z M14,25h1v1h-1z M15,25h1v1h-1z M16,25h1v1h-1z M21,25h1v1h-1z M23,25h1v1h-1z M26,25h1v1h-1z M28,25h1v1h-1z M29,25h1v1h-1z M30,25h1v1h-1z M31,25h1v1h-1z M33,25h1v1h-1z M0,26h1v1h-1z M2,26h1v1h-1z M3,26h1v1h-1z M4,26h1v1h-1z M5,26h1v1h-1z M6,26h1v1h-1z M10,26h1v1h-1z M12,26h1v1h-1z M13,26h1v1h-1z M20,26h1v1h-1z M22,26h1v1h-1z M27,26h1v1h-1z M30,26h1v1h-1z M34,26h1v1h-1z M35,26h1v1h-1z M36,26h1v1h-1z M0,27h1v1h-1z M2,27h1v1h-1z M3,27h1v1h-1z M5,27h1v1h-1z M7,27h1v1h-1z M11,27h1v1h-1z M12,27h1v1h-1z M16,27h1v1h-1z M21,27h1v1h-1z M27,27h1v1h-1z M29,27h1v1h-1z M31,27h1v1h-1z M32,27h1v1h-1z M35,27h1v1h-1z M0,28h1v1h-1z M2,28h1v1h-1z M3,28h1v1h-1z M4,28h1v1h-1z M6,28h1v1h-1z M7,28h1v1h-1z M10,28h1v1h-1z M11,28h1v1h-1z M16,28h1v1h-1z M17,28h1v1h-1z M20,28h1v1h-1z M22,28h1v1h-1z M24,28h1v1h-1z M25,28h1v1h-1z M28,28h1v1h-1z M29,28h1v1h-1z M30,28h1v1h-1z M31,28h1v1h-1z M32,28h1v1h-1z M35,28h1v1h-1z M36,28h1v1h-1z M8,29h1v1h-1z M9,29h1v1h-1z M10,29h1v1h-1z M12,29h1v1h-1z M13,29h1v1h-1z M16,29h1v1h-1z M17,29h1v1h-1z M18,29h1v1h-1z M19,29h1v1h-1z M20,29h1v1h-1z M21,29h1v1h-1z M23,29h1v1h-1z M25,29h1v1h-1z M27,29h1v1h-1z M28,29h1v1h-1z M32,29h1v1h-1z M33,29h1v1h-1z M35,29h1v1h-1z M0,30h1v1h-1z M1,30h1v1h-1z M2,30h1v1h-1z M3,30h1v1h-1z M4,30h1v1h-1z M5,30h1v1h-1z M6,30h1v1h-1z M9,30h1v1h-1z M12,30h1v1h-1z M15,30h1v1h-1z M17,30h1v1h-1z M20,30h1v1h-1z M21,30h1v1h-1z M22,30h1v1h-1z M25,30h1v1h-1z M26,30h1v1h-1z M28,30h1v1h-1z M30,30h1v1h-1z M32,30h1v1h-1z M34,30h1v1h-1z M35,30h1v1h-1z M36,30h1v1h-1z M0,31h1v1h-1z M6,31h1v1h-1z M8,31h1v1h-1z M10,31h1v1h-1z M11,31h1v1h-1z M13,31h1v1h-1z M16,31h1v1h-1z M17,31h1v1h-1z M18,31h1v1h-1z M20,31h1v1h-1z M21,31h1v1h-1z M22,31h1v1h-1z M23,31h1v1h-1z M24,31h1v1h-1z M26,31h1v1h-1z M28,31h1v1h-1z M32,31h1v1h-1z M33,31h1v1h-1z M35,31h1v1h-1z M36,31h1v1h-1z M0,32h1v1h-1z M2,32h1v1h-1z M3,32h1v1h-1z M4,32h1v1h-1z M6,32h1v1h-1z M8,32h1v1h-1z M9,32h1v1h-1z M13,32h1v1h-1z M15,32h1v1h-1z M16,32h1v1h-1z M21,32h1v1h-1z M24,32h1v1h-1z M25,32h1v1h-1z M26,32h1v1h-1z M27,32h1v1h-1z M28,32h1v1h-1z M29,32h1v1h-1z M30,32h1v1h-1z M31,32h1v1h-1z M32,32h1v1h-1z M34,32h1v1h-1z M0,33h1v1h-1z M2,33h1v1h-1z M3,33h1v1h-1z M4,33h1v1h-1z M6,33h1v1h-1z M8,33h1v1h-1z M10,33h1v1h-1z M11,33h1v1h-1z M15,33h1v1h-1z M17,33h1v1h-1z M18,33h1v1h-1z M20,33h1v1h-1z M23,33h1v1h-1z M25,33h1v1h-1z M27,33h1v1h-1z M29,33h1v1h-1z M30,33h1v1h-1z M32,33h1v1h-1z M34,33h1v1h-1z M36,33h1v1h-1z M0,34h1v1h-1z M2,34h1v1h-1z M3,34h1v1h-1z M4,34h1v1h-1z M6,34h1v1h-1z M8,34h1v1h-1z M9,34h1v1h-1z M10,34h1v1h-1z M11,34h1v1h-1z M12,34h1v1h-1z M14,34h1v1h-1z M15,34h1v1h-1z M16,34h1v1h-1z M19,34h1v1h-1z M21,34h1v1h-1z M24,34h1v1h-1z M25,34h1v1h-1z M26,34h1v1h-1z M29,34h1v1h-1z M34,34h1v1h-1z M35,34h1v1h-1z M36,34h1v1h-1z M0,35h1v1h-1z M6,35h1v1h-1z M9,35h1v1h-1z M11,35h1v1h-1z M12,35h1v1h-1z M13,35h1v1h-1z M14,35h1v1h-1z M15,35h1v1h-1z M19,35h1v1h-1z M20,35h1v1h-1z M21,35h1v1h-1z M22,35h1v1h-1z M27,35h1v1h-1z M28,35h1v1h-1z M29,35h1v1h-1z M32,35h1v1h-1z M36,35h1v1h-1z M0,36h1v1h-1z M1,36h1v1h-1z M2,36h1v1h-1z M3,36h1v1h-1z M4,36h1v1h-1z M5,36h1v1h-1z M6,36h1v1h-1z M8,36h1v1h-1z M10,36h1v1h-1z M11,36h1v1h-1z M12,36h1v1h-1z M13,36h1v1h-1z M14,36h1v1h-1z M15,36h1v1h-1z M17,36h1v1h-1z M18,36h1v1h-1z M19,36h1v1h-1z M22,36h1v1h-1z M24,36h1v1h-1z M25,36h1v1h-1z M26,36h1v1h-1z M29,36h1v1h-1z M32,36h1v1h-1z M33,36h1v1h-1z M34,36h1v1h-1z M35,36h1v1h-1z M36,36h1v1h-1z"/></svg></div>
@@ -3019,27 +3029,27 @@
           <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 4px 12px;">
             
         <div data-pupil-text="true" style="display: flex; align-items: baseline; gap: 5px; font-size: 9.0pt; line-height: 1.28; color: #000000;">
-          <span style="white-space: nowrap;">&#9744; <strong>Find #1</strong> (Enquiry 1):</span>
+          <span style="white-space: nowrap;">&#9744; <strong>Object #1</strong> (Enquiry 1):</span>
           <span style="flex: 1; border-bottom: 0.85px solid #000000; min-width: 24mm; height: 3.4mm;"></span>
         </div>
         <div data-pupil-text="true" style="display: flex; align-items: baseline; gap: 5px; font-size: 9.0pt; line-height: 1.28; color: #000000;">
-          <span style="white-space: nowrap;">&#9744; <strong>Find #2</strong> (Enquiry 2):</span>
+          <span style="white-space: nowrap;">&#9744; <strong>Object #2</strong> (Enquiry 2):</span>
           <span style="flex: 1; border-bottom: 0.85px solid #000000; min-width: 24mm; height: 3.4mm;"></span>
         </div>
         <div data-pupil-text="true" style="display: flex; align-items: baseline; gap: 5px; font-size: 9.0pt; line-height: 1.28; color: #000000;">
-          <span style="white-space: nowrap;">&#9744; <strong>Find #3</strong> (Enquiry 3):</span>
+          <span style="white-space: nowrap;">&#9744; <strong>Object #3</strong> (Enquiry 3):</span>
           <span style="flex: 1; border-bottom: 0.85px solid #000000; min-width: 24mm; height: 3.4mm;"></span>
         </div>
         <div data-pupil-text="true" style="display: flex; align-items: baseline; gap: 5px; font-size: 9.0pt; line-height: 1.28; color: #000000;">
-          <span style="white-space: nowrap;">&#9744; <strong>Find #4</strong> (Enquiry 4):</span>
+          <span style="white-space: nowrap;">&#9744; <strong>Object #4</strong> (Enquiry 4):</span>
           <span style="flex: 1; border-bottom: 0.85px solid #000000; min-width: 24mm; height: 3.4mm;"></span>
         </div>
         <div data-pupil-text="true" style="display: flex; align-items: baseline; gap: 5px; font-size: 9.0pt; line-height: 1.28; color: #000000;">
-          <span style="white-space: nowrap;">&#9744; <strong>Find #5</strong> (Enquiry 5):</span>
+          <span style="white-space: nowrap;">&#9744; <strong>Object #5</strong> (Enquiry 5):</span>
           <span style="flex: 1; border-bottom: 0.85px solid #000000; min-width: 24mm; height: 3.4mm;"></span>
         </div>
         <div data-pupil-text="true" style="display: flex; align-items: baseline; gap: 5px; font-size: 9.0pt; line-height: 1.28; color: #000000;">
-          <span style="white-space: nowrap;">&#9744; <strong>Find #6</strong> (Hidden History):</span>
+          <span style="white-space: nowrap;">&#9744; <strong>Object #6</strong> (Hidden History):</span>
           <span style="flex: 1; border-bottom: 0.85px solid #000000; min-width: 24mm; height: 3.4mm;"></span>
         </div>
           </div>
@@ -3191,7 +3201,7 @@
             </div>
             <div class="kbc-enq-q">How far did modern planning transform Milton Keynes’s earlier landscape, and what continuity survived beneath?</div>
             <div class="kbc-signoff">
-              <span class="kbc-story-tag">&#9744; Story: <em>Beneath the Grid</em></span>
+              <span class="kbc-story-tag">&#9744; Story: <em>&ldquo;Beneath the Grid&rdquo;</em></span>
               <span class="kbc-sep">|</span>
               <span class="kbc-quiz-cell">Quiz: <strong>&nbsp;&nbsp;&nbsp;/3</strong></span>
               <span class="kbc-sep">|</span>
@@ -3240,7 +3250,7 @@
             </div>
             <div class="kbc-enq-q">What do Dundee census returns and school logbooks reveal — and hide — about working families?</div>
             <div class="kbc-signoff">
-              <span class="kbc-story-tag">&#9744; Story: <em>Whistle &amp; Logbook</em></span>
+              <span class="kbc-story-tag">&#9744; Story: <em>&ldquo;Whistle &amp; Logbook&rdquo;</em></span>
               <span class="kbc-sep">|</span>
               <span class="kbc-quiz-cell">Quiz: <strong>&nbsp;&nbsp;&nbsp;/3</strong></span>
               <span class="kbc-sep">|</span>
@@ -3289,7 +3299,7 @@
             </div>
             <div class="kbc-enq-q">What were the lasting consequences of both World Wars for Belfast’s streets and families?</div>
             <div class="kbc-signoff">
-              <span class="kbc-story-tag">&#9744; Story: <em>Thirteen Engines North</em></span>
+              <span class="kbc-story-tag">&#9744; Story: <em>&ldquo;Thirteen Engines North&rdquo;</em></span>
               <span class="kbc-sep">|</span>
               <span class="kbc-quiz-cell">Quiz: <strong>&nbsp;&nbsp;&nbsp;/3</strong></span>
               <span class="kbc-sep">|</span>
@@ -3338,7 +3348,7 @@
             </div>
             <div class="kbc-enq-q">How differently did council records and oral histories portray Tiger Bay’s 1960s demolition?</div>
             <div class="kbc-signoff">
-              <span class="kbc-story-tag">&#9744; Story: <em>Tapes on the Table</em></span>
+              <span class="kbc-story-tag">&#9744; Story: <em>&ldquo;Tapes on the Table&rdquo;</em></span>
               <span class="kbc-sep">|</span>
               <span class="kbc-quiz-cell">Quiz: <strong>&nbsp;&nbsp;&nbsp;/3</strong></span>
               <span class="kbc-sep">|</span>
@@ -3387,7 +3397,7 @@
             </div>
             <div class="kbc-enq-q">Why do historians and local communities disagree so sharply about what should happen to contested monuments?</div>
             <div class="kbc-signoff">
-              <span class="kbc-story-tag">&#9744; Story: <em>Two Cities, Two Plinths</em></span>
+              <span class="kbc-story-tag">&#9744; Story: <em>&ldquo;Two Cities, Two Plinths&rdquo;</em></span>
               <span class="kbc-sep">|</span>
               <span class="kbc-quiz-cell">Quiz: <strong>&nbsp;&nbsp;&nbsp;/3</strong></span>
               <span class="kbc-sep">|</span>

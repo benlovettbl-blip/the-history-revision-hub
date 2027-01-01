@@ -548,16 +548,21 @@
     .kc-rm-ref {
       font-weight: 900;
       color: #000000;
-      width: 24px;
+      min-width: 26px;
+      width: auto;
       flex-shrink: 0;
+      white-space: nowrap;
     }
     .kc-rm-date {
       font-weight: 800;
       font-size: 7.1pt;
       color: #000000;
-      width: 74px;
+      min-width: 74px;
+      width: auto;
+      max-width: 155px;
       flex-shrink: 0;
       white-space: nowrap;
+      padding-right: 6px;
     }
     .kc-rm-q {
       font-weight: 700;
@@ -676,11 +681,13 @@
     }
     .kc-vocab-item {
       display: flex;
-      align-items: center;
+      align-items: flex-start;
       gap: 4px;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
+      white-space: normal;
+      overflow: visible;
+      text-overflow: clip;
+      min-width: 0;
+      overflow-wrap: break-word;
     }
     .kc-vocab-box {
       display: inline-block;
@@ -1407,13 +1414,16 @@
     /* v2 Readability Lift Overrides for Shared Lesson Notes & Write-Up Components */
     .kc-enquiry { font-size: 9.1pt !important; line-height: 1.22 !important; }
     .kc-roadmap-row { font-size: 9.0pt !important; line-height: 1.22 !important; padding: 2.2px 0 !important; }
-    .kc-rm-date { font-size: 8.2pt !important; width: 88px !important; white-space: nowrap; flex-shrink: 0; }
-    .kc-rm-ref { font-size: 8.4pt !important; width: 32px !important; }
-    .kc-vocab-item { font-size: 9.0pt !important; }
+    .kc-rm-date { font-size: 8.0pt !important; min-width: 82px !important; width: auto !important; max-width: 155px !important; white-space: nowrap; flex-shrink: 0; padding-right: 6px; }
+    .kc-rm-ref { font-size: 8.2pt !important; min-width: 30px !important; width: auto !important; white-space: nowrap; flex-shrink: 0; padding-right: 3px; }
+    .kc-roadmap-row { gap: 4px !important; }
+    .kc-vocab-grid { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; gap: 3px 8px !important; }
+    .kc-vocab-item { font-size: 8.4pt !important; line-height: 1.16 !important; white-space: normal !important; overflow: visible !important; text-overflow: clip !important; align-items: flex-start !important; min-width: 0; overflow-wrap: break-word; }
+    .kc-vocab-box { margin-top: 2px; }
     .kc-model-cue { font-size: 8.2pt !important; font-weight: 800; }
     .kc-model-note { font-size: 8.9pt !important; }
     .kew-connectives { font-size: 9.0pt !important; line-height: 1.32 !important; padding: 4.5px 8px !important; }
-    .kew-selfcheck { font-size: 9.0pt !important; padding-top: 4px !important; border-top: none !important; }
+    .kew-selfcheck { font-size: 9.0pt !important; padding-top: 4px !important; border-top: none !important; display: flex !important; flex-wrap: wrap !important; gap: 4px 14px !important; }
   
   </style>
 </head>
@@ -1509,7 +1519,7 @@
       <tr style="border-bottom: 0.9px solid #cbd5e1;">
         <td data-cover-enq-cell style="padding: 2.8px 7px; border-right: 1px solid #cbd5e1;">
           <div data-cover-enq-title style="font-size: 8.5pt; font-weight: 900; color: #0f284e; line-height: 1.15;">
-            Enquiry 1: Claiming Australia: Captain Cook, Tupaia &amp; The Myth of Terra Nullius (1768–1770)
+            Enquiry 1: Claiming Australia: Captain Cook, Tupaia &amp; The Myth of Terra Nullius (1768–1788)
           </div>
           <div data-cover-enq-q style="font-size: 7.6pt; font-weight: 600; color: #334155; line-height: 1.16; margin-top: 0.5px;">
             Why did Britain claim eastern Australia and declare the land ‘terra nullius’?
@@ -1609,7 +1619,7 @@
               <span class="kc-badge">Enquiry 01</span>
               <span class="kc-kicker-meta">Key Stage 3 History • Australia: Country &amp; Empire (1770–1901)</span>
             </div>
-            <h2 class="kc-title">Claiming Australia: Captain Cook, Tupaia &amp; The Myth of Terra Nullius (1768–1770)</h2>
+            <h2 class="kc-title">Claiming Australia: Captain Cook, Tupaia &amp; The Myth of Terra Nullius <span style="white-space:nowrap;">(1768–1788)</span></h2>
             <div class="kc-enquiry" data-pupil-text="true">Why did Britain claim eastern Australia and declare the land ‘terra nullius’?</div>
           </div>
           
@@ -1902,7 +1912,7 @@
               <span class="kc-badge">Enquiry 02</span>
               <span class="kc-kicker-meta">Key Stage 3 History • Australia: Country &amp; Empire (1770–1901)</span>
             </div>
-            <h2 class="kc-title">The First Fleet &amp; The Convict Penal Colony (1783–1792)</h2>
+            <h2 class="kc-title">The First Fleet &amp; The Convict Penal Colony <span style="white-space:nowrap;">(1783–1792)</span></h2>
             <div class="kc-enquiry" data-pupil-text="true">Whose story do we tell about the founding of the first British penal colony in Australia?</div>
           </div>
           
@@ -2213,7 +2223,7 @@
               <span class="kc-badge">Enquiry 03</span>
               <span class="kc-kicker-meta">Key Stage 3 History • Australia: Country &amp; Empire (1770–1901)</span>
             </div>
-            <h2 class="kc-title">Frontier Warfare: Smallpox, Bennelong &amp; Pemulwuy’s Resistance (1788–1802)</h2>
+            <h2 class="kc-title">Frontier Warfare: Smallpox, Bennelong &amp; Pemulwuy’s Resistance <span style="white-space:nowrap;">(1788–1802)</span></h2>
             <div class="kc-enquiry" data-pupil-text="true">Was the colonisation of Australia a story of ‘amity and kindness’ or violent frontier resistance?</div>
           </div>
           
@@ -2237,7 +2247,7 @@
       <div class="kc-roadmap-row" data-pupil-text="true">
         <span class="kc-rm-ref">[3.1]</span>
         <span class="kc-rm-date">Pre-1788</span>
-        <span class="kc-rm-q">How did First Nations peoples care for country for over 65,000 years?</span>
+        <span class="kc-rm-q">How did First Nations peoples care for Country for over 65,000 years?</span>
       </div>
       <div class="kc-roadmap-row" data-pupil-text="true">
         <span class="kc-rm-ref">[3.2]</span>
@@ -2515,7 +2525,7 @@
           <div style="flex: 1; min-height: 0; display: flex; flex-direction: column;">
             <div data-pupil-text="true" style="font-size: 9.2pt; font-weight: 900; margin-bottom: 1px;">Step 2 Notes (Artwork A • c. 1824): Record three visual choices that make this Parramatta wool estate look peaceful:</div>
             <div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div>
-            <div data-pupil-text="true" style="font-size: 9.2pt; font-weight: 900; margin: 5px 0 1px 0;">Step 3A • What Is Painted Out?: Using your notes on Page 6 and Enquiry 4, what realities on Dharug rivers are missing here?</div>
+            <div data-pupil-text="true" style="font-size: 9.2pt; font-weight: 900; margin: 5px 0 1px 0;">Step 3A • What Is Painted Out?: Using your notes on Page 6 (revisit after Enquiry 4, pp. 10–11), what realities on Dharug rivers are missing here?</div>
             
             <div class="wb-ruled-stack" data-auto-fill-lines="true"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div>
           </div>
@@ -2551,7 +2561,7 @@
                   1. LOOK &bull; Circle &amp; Label 3 Clues
                 </div>
                 <div data-pupil-text="true" class="core-pupil-copy" style="font-size: 9.0pt; line-height: 1.32;">
-                  <div style="margin-bottom: 3px;">&#9711; <strong>Clue 1 (The Centre Figure):</strong> Compare missionary Robinson’s coat and raised hand with the Palawa group.</div><div style="margin-bottom: 3px;">&#9711; <strong>Clue 2 (The Spears):</strong> Look closely at how the warriors hold their hunting spears across the canvas.</div><div style="margin-bottom: 3px;">&#9711; <strong>Clue 3 (Quiet Gestures):</strong> How do Truganini and Woureddy face one another beside the central handshake?</div>
+                  <div style="margin-bottom: 3px;">&#9711; <strong>Clue 1 (The Centre Figure):</strong> Compare Conciliator Robinson’s coat and raised hand with the Palawa group.</div><div style="margin-bottom: 3px;">&#9711; <strong>Clue 2 (The Spears):</strong> Look closely at how the warriors hold their hunting spears across the canvas.</div><div style="margin-bottom: 3px;">&#9711; <strong>Clue 3 (Quiet Gestures):</strong> How do Truganini and Woureddy face one another beside the central handshake?</div>
                 </div>
               </div>
 
@@ -2594,7 +2604,7 @@
               <span class="kc-badge">Enquiry 04</span>
               <span class="kc-kicker-meta">Key Stage 3 History • Australia: Country &amp; Empire (1770–1901)</span>
             </div>
-            <h2 class="kc-title">The Frontier Wars, Pastoral Expansion &amp; The Black War (1803–1840)</h2>
+            <h2 class="kc-title">The Frontier Wars, Pastoral Expansion &amp; The Black War <span style="white-space:nowrap;">(1803–1840)</span></h2>
             <div class="kc-enquiry" data-pupil-text="true">How did pastoral expansion and frontier conflict transform colonial Australia?</div>
           </div>
           
@@ -2917,7 +2927,7 @@
               <span class="kc-badge">Enquiry 05</span>
               <span class="kc-kicker-meta">Key Stage 3 History • Australia: Country &amp; Empire (1770–1901)</span>
             </div>
-            <h2 class="kc-title">The Gold Rush, Eureka Stockade &amp; The Legacy of Colonisation (1851–Present)</h2>
+            <h2 class="kc-title">The Gold Rush, Eureka Stockade &amp; The Legacy of Colonisation <span style="white-space:nowrap;">(1851–Present)</span></h2>
             <div class="kc-enquiry" data-pupil-text="true">How did the 1851 Gold Rush and the Eureka Stockade transform Australian society and democracy?</div>
           </div>
           
@@ -3176,7 +3186,7 @@
         <span class="open-prompt-tag">Q2</span><strong>Sharp Racial Limits of 1901:</strong> Why does adding 1861 Lambing Flat and 1901 change how we judge Australian democracy?
       </div>
       <div data-pupil-text="true" class="core-pupil-copy" style="font-size: 9.0pt; line-height: 1.3; margin-bottom: 3px;">
-        <span class="open-prompt-tag">Q3</span><strong>Day of Mourning Protest, Sydney (26 January 1938):</strong> How did Eddie Mabo’s 1992 High Court victory challenge both 1770 and 1901?
+        <span class="open-prompt-tag">Q3</span><strong>Day of Mourning Protest, Sydney (26 January 1938):</strong> How did the 1938 Day of Mourning protest and Eddie Mabo’s 1992 High Court victory challenge both 1770 and 1901?
       </div></div>
          
     <div class="core-qr-badge" style="width: 16.5mm;">
@@ -3257,27 +3267,27 @@
           <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 4px 12px;">
             
         <div data-pupil-text="true" style="display: flex; align-items: baseline; gap: 5px; font-size: 9.0pt; line-height: 1.28; color: #000000;">
-          <span style="white-space: nowrap;">&#9744; <strong>Find #1</strong> (Enquiry 1):</span>
+          <span style="white-space: nowrap;">&#9744; <strong>Object #1</strong> (Enquiry 1):</span>
           <span style="flex: 1; border-bottom: 0.85px solid #000000; min-width: 24mm; height: 3.4mm;"></span>
         </div>
         <div data-pupil-text="true" style="display: flex; align-items: baseline; gap: 5px; font-size: 9.0pt; line-height: 1.28; color: #000000;">
-          <span style="white-space: nowrap;">&#9744; <strong>Find #2</strong> (Enquiry 2):</span>
+          <span style="white-space: nowrap;">&#9744; <strong>Object #2</strong> (Enquiry 2):</span>
           <span style="flex: 1; border-bottom: 0.85px solid #000000; min-width: 24mm; height: 3.4mm;"></span>
         </div>
         <div data-pupil-text="true" style="display: flex; align-items: baseline; gap: 5px; font-size: 9.0pt; line-height: 1.28; color: #000000;">
-          <span style="white-space: nowrap;">&#9744; <strong>Find #3</strong> (Enquiry 2–3):</span>
+          <span style="white-space: nowrap;">&#9744; <strong>Object #3</strong> (Enquiry 2–3):</span>
           <span style="flex: 1; border-bottom: 0.85px solid #000000; min-width: 24mm; height: 3.4mm;"></span>
         </div>
         <div data-pupil-text="true" style="display: flex; align-items: baseline; gap: 5px; font-size: 9.0pt; line-height: 1.28; color: #000000;">
-          <span style="white-space: nowrap;">&#9744; <strong>Find #4</strong> (Enquiry 4):</span>
+          <span style="white-space: nowrap;">&#9744; <strong>Object #4</strong> (Enquiry 4):</span>
           <span style="flex: 1; border-bottom: 0.85px solid #000000; min-width: 24mm; height: 3.4mm;"></span>
         </div>
         <div data-pupil-text="true" style="display: flex; align-items: baseline; gap: 5px; font-size: 9.0pt; line-height: 1.28; color: #000000;">
-          <span style="white-space: nowrap;">&#9744; <strong>Find #5</strong> (Enquiry 5):</span>
+          <span style="white-space: nowrap;">&#9744; <strong>Object #5</strong> (Enquiry 5):</span>
           <span style="flex: 1; border-bottom: 0.85px solid #000000; min-width: 24mm; height: 3.4mm;"></span>
         </div>
         <div data-pupil-text="true" style="display: flex; align-items: baseline; gap: 5px; font-size: 9.0pt; line-height: 1.28; color: #000000;">
-          <span style="white-space: nowrap;">&#9744; <strong>Find #6</strong> (Enquiry 5):</span>
+          <span style="white-space: nowrap;">&#9744; <strong>Object #6</strong> (Enquiry 5):</span>
           <span style="flex: 1; border-bottom: 0.85px solid #000000; min-width: 24mm; height: 3.4mm;"></span>
         </div>
           </div>
@@ -3322,7 +3332,7 @@
           <span>&#9744; Explained what official colonial records miss</span>
           <span>&#9744; Noted 1 evidence limit</span>
         </div>
-        <div class="page-footer-strip"><span class="footer-page-num">Page 14 of 16 &bull; HistoryStep</span><span class="footer-quip">The Unexpected Museum: Six Objects of Country &amp; Empire • The Unexpected Museum: Material Culture Finale.</span></div>
+        <div class="page-footer-strip"><span class="footer-page-num">Page 14 of 16 &bull; HistoryStep</span><span class="footer-quip">The Unexpected Museum: Six Objects of Country &amp; Empire • Material Culture Finale.</span></div>
       </div>
     </div>
   </div>
@@ -3424,12 +3434,12 @@
           <div class="kbc-left">
             <div class="kbc-top">
               <span class="kbc-enq-pill">ENQ 1</span>
-              <span class="kbc-enq-title" style="white-space: normal; overflow: visible; text-overflow: clip; font-size: 7.75pt; line-height: 1.12;">Claiming Australia: Captain Cook, Tupaia &amp; The Myth of Terra Nullius (1768–1770)</span>
+              <span class="kbc-enq-title" style="white-space: normal; overflow: visible; text-overflow: clip; font-size: 7.75pt; line-height: 1.12;">Claiming Australia: Captain Cook, Tupaia &amp; The Myth of Terra Nullius (1768–1788)</span>
               <span class="kbc-page-chip">pp. 2–3</span>
             </div>
             <div class="kbc-enq-q">Why did Britain claim eastern Australia and declare the land ‘terra nullius’?</div>
             <div class="kbc-signoff">
-              <span class="kbc-story-tag">&#9744; Story: <em>Banks: Kamay (1770)</em></span>
+              <span class="kbc-story-tag">&#9744; Story: <em>&ldquo;Banks: Kamay (1770)&rdquo;</em></span>
               <span class="kbc-sep">|</span>
               <span class="kbc-quiz-cell">Quiz: <strong>&nbsp;&nbsp;&nbsp;/3</strong></span>
               <span class="kbc-sep">|</span>
@@ -3478,7 +3488,7 @@
             </div>
             <div class="kbc-enq-q">Whose story do we tell about the founding of the first British penal colony in Australia?</div>
             <div class="kbc-signoff">
-              <span class="kbc-story-tag">&#9744; Story: <em>Hulks &amp; First Fleet</em></span>
+              <span class="kbc-story-tag">&#9744; Story: <em>&ldquo;Hulks &amp; First Fleet&rdquo;</em></span>
               <span class="kbc-sep">|</span>
               <span class="kbc-quiz-cell">Quiz: <strong>&nbsp;&nbsp;&nbsp;/3</strong></span>
               <span class="kbc-sep">|</span>
@@ -3527,7 +3537,7 @@
             </div>
             <div class="kbc-enq-q">Was the colonisation of Australia a story of ‘amity and kindness’ or violent frontier resistance?</div>
             <div class="kbc-signoff">
-              <span class="kbc-story-tag">&#9744; Story: <em>Pemulwuy’s Resistance</em></span>
+              <span class="kbc-story-tag">&#9744; Story: <em>&ldquo;Pemulwuy’s Resistance&rdquo;</em></span>
               <span class="kbc-sep">|</span>
               <span class="kbc-quiz-cell">Quiz: <strong>&nbsp;&nbsp;&nbsp;/3</strong></span>
               <span class="kbc-sep">|</span>
@@ -3576,7 +3586,7 @@
             </div>
             <div class="kbc-enq-q">How did pastoral expansion and frontier conflict transform colonial Australia?</div>
             <div class="kbc-signoff">
-              <span class="kbc-story-tag">&#9744; Story: <em>Paterson: Bush Ballads</em></span>
+              <span class="kbc-story-tag">&#9744; Story: <em>&ldquo;Paterson: Bush Ballads&rdquo;</em></span>
               <span class="kbc-sep">|</span>
               <span class="kbc-quiz-cell">Quiz: <strong>&nbsp;&nbsp;&nbsp;/3</strong></span>
               <span class="kbc-sep">|</span>
@@ -3625,7 +3635,7 @@
             </div>
             <div class="kbc-enq-q">How did the 1851 Gold Rush and the Eureka Stockade transform Australian society and democracy?</div>
             <div class="kbc-signoff">
-              <span class="kbc-story-tag">&#9744; Story: <em>The Eureka Stockade</em></span>
+              <span class="kbc-story-tag">&#9744; Story: <em>&ldquo;The Eureka Stockade&rdquo;</em></span>
               <span class="kbc-sep">|</span>
               <span class="kbc-quiz-cell">Quiz: <strong>&nbsp;&nbsp;&nbsp;/3</strong></span>
               <span class="kbc-sep">|</span>

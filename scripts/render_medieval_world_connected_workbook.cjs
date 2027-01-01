@@ -225,7 +225,7 @@ const MWC_CONFIG = {
       alt: 'Mortarless granite stone enclosure walls at Great Zimbabwe, c. 1250–1450',
       pos: 'center 42%',
     },
-    creditLine: 'Arabian Sea Dhow (BnF MS Arabe 5847, 1237, PD) • Great Zimbabwe Conical Tower (CC BY-SA 4.0)',
+    creditLine: 'Arabian Sea Dhow (BnF MS Arabe 5847, 1237, PD) • Great Zimbabwe Stone Enclosure (CC BY-SA 4.0)',
   },
 
   workedStage1Model: [

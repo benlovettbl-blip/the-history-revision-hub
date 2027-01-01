@@ -2533,7 +2533,7 @@
         {
           "step": 5,
           "title": "Knowledge & Black Death Cargo",
-          "dates": "1224–1350",
+          "dates": "1334–1350",
           "question": "What unintended cargo spread along trade routes by 1348?",
           "questionHeading": "What unintended cargo spread along trade routes by 1348?",
           "focusClue": "What unintended cargo spread along trade routes by 1348?",
@@ -2541,7 +2541,7 @@
           "paraRef": "[2.5]",
           "prose_hash": "88b6f9e243",
           "heading": "What unintended cargo spread along trade routes by 1348?",
-          "date": "1224–1350"
+          "date": "1334–1350"
         }
       ],
       "causal_domino_spine": {
@@ -4340,7 +4340,7 @@
             "prompt": "How did Byzantine rulers react to the arriving Franks, and why did trust break down between them?"
           },
           {
-            "band": "3 · 15 July 1099 Jerusalem & Ascalon",
+            "band": "3 · July–Aug 1099 Jerusalem & Ascalon",
             "prompt": "Why did different eyewitnesses remember July 1099 in sharply opposing ways?"
           }
         ],
@@ -6169,7 +6169,7 @@
           "act": 3,
           "title": "Mansa Musa’s 1324–25 Hajj",
           "theme_heading": "Mansa Musa’s 1324–25 Hajj",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> In 1324–1325, Mali’s ruler <strong>Mansa Musa</strong>, king from roughly 1312 to 1337, led a royal caravan to Cairo. He was crossing the Sahara on his Muslim <strong>Hajj</strong> to Mecca. Modern dollar guesses have no tax records behind them, yet writer <strong>al-Umari</strong> captured his true pride.</p><p class=\"prose-p\">Before Cairo’s Sultan, Musa refused to kiss the ground, stating cleanly: “I came for the Pilgrimage.” His gold gifts pushed silver prices down. Even so, Musa borrowed silver back from Cairo lenders for his trip home.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> In 1324–1325, Mali’s ruler <strong>Mansa Musa</strong>, king from roughly 1312 to 1337, led a royal caravan to Cairo. He was crossing the Sahara on his Muslim <strong>Hajj</strong> to Mecca. Modern dollar guesses have no tax records behind them, yet writer <strong>al-Umari</strong> captured his true pride.</p><p class=\"prose-p\">Before Cairo’s Sultan, Musa refused to kiss the ground, stating cleanly: “I came for the Pilgrimage.” His gold gifts pushed gold prices down. Even so, Musa borrowed silver back from Cairo lenders for his trip home.</p>",
           "isReversed": false,
           "sources": [
             {
@@ -6197,7 +6197,7 @@
               "story_bridge": "Matching Stage 3’s 1324 Hajj diplomacy, Cairo scholar al-Umari records Mansa Musa refusing to kiss the ground while showing he later borrowed silver for his return."
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> In 1324–1325, Mali’s ruler <strong>Mansa Musa</strong>, king from roughly 1312 to 1337, led a royal caravan to Cairo. He was crossing the Sahara on his Muslim <strong>Hajj</strong> to Mecca. Modern dollar guesses have no tax records behind them, yet writer <strong>al-Umari</strong> captured his true pride.</p><p class=\"prose-p\">Before Cairo’s Sultan, Musa refused to kiss the ground, stating cleanly: “I came for the Pilgrimage.” His gold gifts pushed silver prices down. Even so, Musa borrowed silver back from Cairo lenders for his trip home.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> In 1324–1325, Mali’s ruler <strong>Mansa Musa</strong>, king from roughly 1312 to 1337, led a royal caravan to Cairo. He was crossing the Sahara on his Muslim <strong>Hajj</strong> to Mecca. Modern dollar guesses have no tax records behind them, yet writer <strong>al-Umari</strong> captured his true pride.</p><p class=\"prose-p\">Before Cairo’s Sultan, Musa refused to kiss the ground, stating cleanly: “I came for the Pilgrimage.” His gold gifts pushed gold prices down. Even so, Musa borrowed silver back from Cairo lenders for his trip home.</p>"
         },
         {
           "act": 4,
@@ -6326,7 +6326,7 @@
               }
             ],
             "discussion_prompt": "Why do modern archaeologists reject the myth that an Andalusian poet invented Timbuktu’s mud-brick architecture?",
-            "prose_hash": "835947b08a66"
+            "prose_hash": "8eaf0d20506b"
           }
         }
       ],
@@ -6947,7 +6947,7 @@
           "focusClue": "What happened during Mansa Musa’s 1324–1325 Hajj—and what is myth?",
           "para_ref": "[5.3]",
           "paraRef": "[5.3]",
-          "prose_hash": "bb9ea53f87",
+          "prose_hash": "b092780eae",
           "heading": "What happened during Mansa Musa’s 1324–1325 Hajj—and what is myth?",
           "date": "1324–1325"
         },
@@ -7017,7 +7017,7 @@
             "desc": "Ruling c. 1312–1337, Mansa Musa travelled to Mecca in 1324–25, firmly refused to bow as an inferior to Cairo’s Sultan, and spent enough gold to shift Egypt’s exchange rate without collapsing its economy.",
             "connective": "Returning home, Musa poured trade ties and wealth into the Saharan crossroads of Timbuktu.",
             "question": "What happened during Mansa Musa’s 1324–1325 Hajj—and what is myth?",
-            "prose_hash": "bb9ea53f87"
+            "prose_hash": "b092780eae"
           },
           {
             "step": 4,
@@ -7307,10 +7307,10 @@
           }
         ],
         "accessNote": "Inspect detail on Class Whiteboard or scan QR at home to view Mali sources.",
-        "image": "/images/medieval_world_connected/l05_src_e_catalan_musa_detail.jpg",
+        "image": "/images/medieval_world_connected/l05_banner_catalan_atlas_mansa_musa.jpg",
         "imageAlt": "Detail from the Catalan Atlas of c. 1375 showing Mansa Musa enthroned holding a golden orb",
-        "caption": "Catalan Atlas Detail (c. 1375): Mansa Musa drawn in Mallorca over 35 years after his death (BnF, Public Domain).",
-        "centerWidthMm": 96,
+        "caption": "Catalan Atlas Panel (c. 1375): Mansa Musa, domed cities, and trade inscriptions drawn in Mallorca (BnF, Public Domain).",
+        "centerWidthMm": 112,
         "haloHeightMm": 66,
         "imageMaxHeightMm": 60,
         "sourceLetter": "B",
@@ -7606,10 +7606,10 @@
         },
         {
           "act": 2,
-          "title": "Kilwa Kisiwani: Gold Coins on the Monsoon Ocean (c. 1310–1450)",
-          "theme_heading": "Kilwa Kisiwani: Gold Coins on the Monsoon Ocean (c. 1310–1450)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.2]</span> Inland gold travelled east down trade routes to coral-stone ports beside the <strong>Indian Ocean</strong>. Catching seasonal <strong>monsoon winds</strong>, wooden dhows crowded Tanzania’s island port of <strong>Kilwa Kisiwani</strong>. Between 1310 and 1333, Sultan <strong>al-Hasan ibn Sulaiman</strong> built his cliffside palace, Husuni Kubwa, and struck gold and copper coins.</p><p class=\"prose-p\">Kilwa merchants bought ivory and Zimbabwe gold from inland traders. They swapped them for Indian glass beads and green Chinese <strong>celadon</strong> bowls. East Africa traded across Asian seas long before European ships arrived.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.2]</span> Inland gold travelled east down trade routes to coral-stone ports beside the <strong>Indian Ocean</strong>. Catching seasonal <strong>monsoon winds</strong>, wooden dhows crowded Tanzania’s island port of <strong>Kilwa Kisiwani</strong>. Between 1310 and 1333, Sultan <strong>al-Hasan ibn Sulaiman</strong> built his cliffside palace, Husuni Kubwa, and struck gold and copper coins.</p><p class=\"prose-p\">Kilwa merchants bought ivory and Zimbabwe gold from inland traders. They swapped them for Indian glass beads and green Chinese <strong>celadon</strong> bowls. East Africa traded across Asian seas long before European ships arrived.</p>",
+          "title": "Kilwa Kisiwani: Copper Coins on the Monsoon Ocean (c. 1310–1450)",
+          "theme_heading": "Kilwa Kisiwani: Copper Coins on the Monsoon Ocean (c. 1310–1450)",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.2]</span> Inland gold travelled east down trade routes to coral-stone ports beside the <strong>Indian Ocean</strong>. Catching seasonal <strong>monsoon winds</strong>, wooden dhows crowded Tanzania’s island port of <strong>Kilwa Kisiwani</strong>. Between 1310 and 1333, Sultan <strong>al-Hasan ibn Sulaiman</strong> built his cliffside palace, Husuni Kubwa, and struck copper coins.</p><p class=\"prose-p\">Kilwa merchants bought ivory and Zimbabwe gold from inland traders. They swapped them for Indian glass beads and green Chinese <strong>celadon</strong> bowls. East Africa traded across Asian seas long before European ships arrived.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.2]</span> Inland gold travelled east down trade routes to coral-stone ports beside the <strong>Indian Ocean</strong>. Catching seasonal <strong>monsoon winds</strong>, wooden dhows crowded Tanzania’s island port of <strong>Kilwa Kisiwani</strong>. Between 1310 and 1333, Sultan <strong>al-Hasan ibn Sulaiman</strong> built his cliffside palace, Husuni Kubwa, and struck copper coins.</p><p class=\"prose-p\">Kilwa merchants bought ivory and Zimbabwe gold from inland traders. They swapped them for Indian glass beads and green Chinese <strong>celadon</strong> bowls. East Africa traded across Asian seas long before European ships arrived.</p>",
           "isReversed": true,
           "sources": [
             {
@@ -7785,7 +7785,7 @@
               }
             ],
             "discussion_prompt": "What changes in our picture of 1450 when we look at Fra Mauro’s South-up map beside Great Zimbabwe, Kilwa, and Benin?",
-            "prose_hash": "7e2050bf1f93"
+            "prose_hash": "b646609b9500"
           }
         }
       ],
@@ -8093,8 +8093,8 @@
         },
         {
           "stage": 2,
-          "question": "Which Swahili Coast sultan minted Arabic gold coins at Kilwa around 1310–1333?",
-          "q": "Which Swahili Coast sultan minted Arabic gold coins at Kilwa around 1310–1333?",
+          "question": "Which Swahili Coast sultan minted Arabic copper coins at Kilwa around 1310–1333?",
+          "q": "Which Swahili Coast sultan minted Arabic copper coins at Kilwa around 1310–1333?",
           "options": [
             "Sultan al-Hasan ibn Sulaiman",
             "Caliph al-Hakam of Córdoba",
@@ -8103,7 +8103,7 @@
           ],
           "answer": "Sultan al-Hasan ibn Sulaiman",
           "a": "Sultan al-Hasan ibn Sulaiman",
-          "explanation": "Al-Hasan ibn Sulaiman built Husuni Kubwa and minted Kilwa’s gold coins."
+          "explanation": "Al-Hasan ibn Sulaiman built Husuni Kubwa and minted Kilwa’s copper coins."
         },
         {
           "stage": 2,
@@ -8397,7 +8397,7 @@
           "focusClue": "How did Kilwa link inland gold to the Indian Ocean?",
           "para_ref": "[6.2]",
           "paraRef": "[6.2]",
-          "prose_hash": "efc653f3eb",
+          "prose_hash": "785e56d5c0",
           "heading": "How did Kilwa link inland gold to the Indian Ocean?",
           "date": "c. 1310–1450"
         },
@@ -8467,7 +8467,7 @@
             "desc": "Kilwa’s Sultan al-Hasan ibn Sulaiman (c. 1310–1333) struck gold and copper coins as monsoon dhows exchanged inland Zimbabwe gold and ivory for Indian glass beads and Chinese celadon.",
             "connective": "Across the continent along West Africa’s Niger River, a new giant rose as Mali shrank.",
             "question": "How did Kilwa link inland gold to the Indian Ocean?",
-            "prose_hash": "efc653f3eb"
+            "prose_hash": "785e56d5c0"
           },
           {
             "step": 3,

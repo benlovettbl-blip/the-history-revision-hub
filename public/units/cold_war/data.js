@@ -2238,7 +2238,7 @@ export default {
           "tourId": "cw_l1_src",
           "sourceLetter": "A",
           "qrLabel": "1920 Tour",
-          "extract": "“The USSR lives in a state of fierce hostility toward capitalist states... Soviet power cannot be relied upon to co-operate peacefully with Western democracy.”",
+          "extract": "“The USSR lives in a state of fierce hostility towards capitalist states... Soviet power cannot be relied upon to co-operate peacefully with Western democracy.”",
           "attribution": "Paraphrased from George Kennan’s “Long Telegram” from Moscow (February 1946)",
           "prompt": "How do Kennan’s words explain why defeating Nazi Germany in 1945 immediately exposed deep ideological mistrust?"
         }
@@ -6392,13 +6392,13 @@ export default {
         {
           "act": 4,
           "title": "Secret Diplomacy: Submarine B-59, Turkey, and Khrushchev’s Deal",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> Tension snapped on 27 October 1962, Black Saturday, when Cuban fire shot down an American U-2 plane. Beneath the waves, US ships dropped depth blasts around Soviet sub <strong>B-59</strong> as its captain armed a nuclear torpedo. Officer <strong>Vasili Arkhipov</strong> refused consent, saving the world from war.</p><p class=\"prose-p\">That night, Robert Kennedy and Soviet envoy Anatoly Dobrynin struck a secret deal. Khrushchev pulled missiles out under UN checks; Washington vowed not to invade Cuba and quietly pulled US rockets from <strong>Turkey</strong>.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> Tension snapped on 27 October 1962, Black Saturday, when a Soviet surface-to-air missile in Cuba shot down an American U-2 plane. Beneath the waves, US ships dropped depth blasts around Soviet sub <strong>B-59</strong> as its captain armed a nuclear torpedo. Officer <strong>Vasili Arkhipov</strong> refused consent, saving the world from war.</p><p class=\"prose-p\">That night, Robert Kennedy and Soviet envoy Anatoly Dobrynin struck a secret deal. Khrushchev pulled missiles out under US monitoring; Washington vowed not to invade Cuba and quietly pulled US rockets from <strong>Turkey</strong>.</p>",
           "image": "/images/cold_war/adlai_stevenson_un_cuba_1962.jpg",
           "image_alt": "United Nations Security Council photograph from 25 October 1962 showing U.S. Ambassador Adlai Stevenson seated at the curved council table while enlarged U-2 aerial reconnaissance photographs of Cuban missile sites stand displayed on easels",
           "caption": "Confrontation at the UN & Secret Back-Channels — U.S. Ambassador Adlai Stevenson Displaying U-2 Missile Photos to the Security Council (25 October 1962): After \"Black Saturday\" (27 October) and Vasili Arkhipov’s submarine veto, Robert Kennedy and Ambassador Dobrynin sealed the quiet Cuba–Turkey missile deal.",
           "act_title": "Stage 4: Black Saturday and Secret Diplomacy — How did secret talks over missiles in Turkey resolve the October crisis?",
           "date_badge": "26–27 Oct 1962",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> Tension snapped on 27 October 1962, Black Saturday, when Cuban fire shot down an American U-2 plane. Beneath the waves, US ships dropped depth blasts around Soviet sub <strong>B-59</strong> as its captain armed a nuclear torpedo. Officer <strong>Vasili Arkhipov</strong> refused consent, saving the world from war.</p><p class=\"prose-p\">That night, Robert Kennedy and Soviet envoy Anatoly Dobrynin struck a secret deal. Khrushchev pulled missiles out under UN checks; Washington vowed not to invade Cuba and quietly pulled US rockets from <strong>Turkey</strong>.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> Tension snapped on 27 October 1962, Black Saturday, when a Soviet surface-to-air missile in Cuba shot down an American U-2 plane. Beneath the waves, US ships dropped depth blasts around Soviet sub <strong>B-59</strong> as its captain armed a nuclear torpedo. Officer <strong>Vasili Arkhipov</strong> refused consent, saving the world from war.</p><p class=\"prose-p\">That night, Robert Kennedy and Soviet envoy Anatoly Dobrynin struck a secret deal. Khrushchev pulled missiles out under US monitoring; Washington vowed not to invade Cuba and quietly pulled US rockets from <strong>Turkey</strong>.</p>",
           "sources": [
             {
               "id": "cw_l4_src_d",
@@ -6677,7 +6677,7 @@ export default {
             "trigger": "Castro seized US farms, oil plants, and phone firms in Cuba, Washington cut trade, and the 1961 Bay of Pigs raid failed.",
             "desc": "Castro seized US farms, oil plants, and phone firms in Cuba, Washington cut trade, and the 1961 Bay of Pigs raid failed.",
             "connective": "Pushed Havana straight toward Khrushchev, swapping Cuban sugar for Soviet oil and weapons.",
-            "question": "How did US embargoes and the Bay of Pigs push Castro toward Khrushchev?",
+            "question": "How did US embargoes and the Bay of Pigs push Castro towards Khrushchev?",
             "prose_hash": "cc07c3d100"
           },
           {
@@ -6717,7 +6717,7 @@ export default {
             "desc": "When Cuban fire downed a U-2 on Black Saturday, Vasili Arkhipov blocked a sub torpedo while secret talks traded Cuban missiles for US rockets in Turkey.",
             "connective": "Pulled both sides back from war through UN inspections and a hidden missile swap.",
             "question": "How did secret talks over missiles in Turkey resolve the October crisis?",
-            "prose_hash": "b634f86d05"
+            "prose_hash": "94689d1979"
           },
           {
             "step": 5,
@@ -6751,8 +6751,8 @@ export default {
         },
         {
           "stage": 1,
-          "question": "What American-owned assets did Castro nationalise that prompted US economic sanctions?",
-          "q": "What American-owned assets did Castro nationalise that prompted US economic sanctions?",
+          "question": "What American-owned assets did the new Cuban government nationalise that prompted US economic sanctions?",
+          "q": "What American-owned assets did the new Cuban government nationalise that prompted US economic sanctions?",
           "options": [
             "American naval harbours, shipyards, and military airfields",
             "US sugar farms, oil plants, and phone firms",
@@ -7328,7 +7328,7 @@ export default {
         {
           "step": 1,
           "date": "1959–1961",
-          "heading": "How did US embargoes and the Bay of Pigs push Castro toward Khrushchev?",
+          "heading": "How did US embargoes and the Bay of Pigs push Castro towards Khrushchev?",
           "focus_clue": "How did the failed Bay of Pigs invasion push revolutionary Cuba into Soviet military dependence?",
           "words": [
             {
@@ -7347,8 +7347,8 @@ export default {
           "model_sentence": "Amid escalating tensions surrounding <strong>Fidel Castro</strong>, the development of <strong>Nikita Khrushchev</strong> directly triggered <strong>John F. Kennedy</strong>, accelerating the bipolar division between the superpowers.",
           "title": "The Cuban Revolution: Castro, Nationalisation, and Soviet Alliance (1959)",
           "dates": "1959–1961",
-          "question": "How did US embargoes and the Bay of Pigs push Castro toward Khrushchev?",
-          "questionHeading": "How did US embargoes and the Bay of Pigs push Castro toward Khrushchev?",
+          "question": "How did US embargoes and the Bay of Pigs push Castro towards Khrushchev?",
+          "questionHeading": "How did US embargoes and the Bay of Pigs push Castro towards Khrushchev?",
           "para_ref": "[4.1]",
           "paraRef": "[4.1]",
           "prose_hash": "cc07c3d100"
@@ -7435,7 +7435,7 @@ export default {
           "questionHeading": "How did secret talks over missiles in Turkey resolve the October crisis?",
           "para_ref": "[4.4]",
           "paraRef": "[4.4]",
-          "prose_hash": "b634f86d05"
+          "prose_hash": "94689d1979"
         },
         {
           "step": 5,
@@ -8081,10 +8081,10 @@ export default {
         {
           "act": 1,
           "title": "Cold War Globalisation: The Asian Domino Theory and NSC-68",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Two shocks late in 1949 broke America’s calm and spread Cold War strife to Asia. Soviet teams tested their first atomic bomb in August, ending the US nuclear lead. Weeks later in October, Mao Zedong defeated Chiang Kai-shek to found the communist <strong>People’s Republic of China</strong>.</p><p class=\"prose-p\">Early in 1950, top-secret report <strong>NSC-68</strong> urged four times higher US arms spending. Leaders followed the <strong>Domino Theory</strong>, warning that if one Asian nation fell red, neighbours would tip next like falling dominoes.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Two shocks late in 1949 broke America’s calm and spread Cold War strife to Asia. Soviet teams tested their first atomic bomb in August, ending the US nuclear monopoly. Weeks later in October, Mao Zedong defeated Chiang Kai-shek to found the communist <strong>People’s Republic of China</strong>.</p><p class=\"prose-p\">Early in 1950, top-secret report <strong>NSC-68</strong> urged four times higher US arms spending. Leaders followed the <strong>Domino Theory</strong>, warning that if one Asian nation fell red, neighbours would tip next like falling dominoes.</p>",
           "act_title": "Stage 1: Asian Cold War and NSC-68 — Why did Mao’s 1949 victory inspire NSC-68 and the US Domino Theory?",
           "date_badge": "1949–1950",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Two shocks late in 1949 broke America’s calm and spread Cold War strife to Asia. Soviet teams tested their first atomic bomb in August, ending the US nuclear lead. Weeks later in October, Mao Zedong defeated Chiang Kai-shek to found the communist <strong>People’s Republic of China</strong>.</p><p class=\"prose-p\">Early in 1950, top-secret report <strong>NSC-68</strong> urged four times higher US arms spending. Leaders followed the <strong>Domino Theory</strong>, warning that if one Asian nation fell red, neighbours would tip next like falling dominoes.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Two shocks late in 1949 broke America’s calm and spread Cold War strife to Asia. Soviet teams tested their first atomic bomb in August, ending the US nuclear monopoly. Weeks later in October, Mao Zedong defeated Chiang Kai-shek to found the communist <strong>People’s Republic of China</strong>.</p><p class=\"prose-p\">Early in 1950, top-secret report <strong>NSC-68</strong> urged four times higher US arms spending. Leaders followed the <strong>Domino Theory</strong>, warning that if one Asian nation fell red, neighbours would tip next like falling dominoes.</p>",
           "image": "/units/usa/assets/sources/portraits/truman.jpg",
           "image_alt": "Archival colour portrait photograph of United States President Harry S. Truman wearing rimless glasses and a dark suit, c. 1947",
           "caption": "President Harry S. Truman (c. 1947, Truman Library / NARA): Following the 1949 Soviet atomic test and China’s communist revolution, Truman approved NSC-68 to triple US defence spending and extend containment across Asia.",
@@ -8644,7 +8644,7 @@ export default {
             "desc": "A 1949 Soviet atom bomb and Mao Zedong’s victory in China prompted NSC-68 and America’s Domino Theory.",
             "connective": "Turned US policy toward four times higher arms spending across Asia.",
             "question": "Why did Mao’s 1949 victory inspire NSC-68 and the US Domino Theory?",
-            "prose_hash": "6f32029726"
+            "prose_hash": "f39d14d01b"
           },
           {
             "step": 2,
@@ -9309,7 +9309,7 @@ export default {
           "questionHeading": "Why did Mao’s 1949 victory inspire NSC-68 and the US Domino Theory?",
           "para_ref": "[5.1]",
           "paraRef": "[5.1]",
-          "prose_hash": "6f32029726"
+          "prose_hash": "f39d14d01b"
         },
         {
           "step": 2,
@@ -9397,7 +9397,7 @@ export default {
         },
         {
           "step": 5,
-          "date": "1973–1975",
+          "date": "1968–1975",
           "heading": "Why did the Tet Offensive and Saigon’s 1975 fall expose US limits?",
           "focus_clue": "Why did the fall of Saigon establish profound domestic limits on American Cold War foreign interventions?",
           "words": [
@@ -11682,7 +11682,7 @@ export default {
         "live_lab": false,
         "kicker": "Open Three-Force Collapse Matrix & Leipzig March Voice",
         "title": "Did Outside Pressure or Inside Decay Break the Soviet Union?",
-        "cornellBridge": "Record concrete proof from your p. 14 notes across all three empty columns before weighing how peaceful protests tore down the Wall.",
+        "cornellBridge": "Record concrete proof from your p. 14 notes across all three rows before weighing how peaceful protests tore down the Wall.",
         "step1Heading": "Step 1 • Three Forces Behind Soviet Collapse (Complete From Your p. 14 Notes)",
         "columns": [
           "Force at Work",
@@ -12368,23 +12368,23 @@ export default {
         },
         {
           "stage": 1,
-          "question": "Why have modern global historians criticised the idea of a Cold War 'Long Peace'?",
-          "q": "Why have modern global historians criticised the idea of a Cold War 'Long Peace'?",
+          "question": "What nuclear doctrine held that neither superpower dared strike first because both would be destroyed?",
+          "q": "What nuclear doctrine held that neither superpower dared strike first because both would be destroyed?",
           "options": [
-            "Europe fought three continental world wars after 1950",
-            "A Eurocentric label ignoring the wider world",
-            "NATO and Warsaw Pact armies clashed annually in Berlin",
-            "Nuclear weapons were used repeatedly across Western Europe"
+            "Mutually Assured Destruction (MAD)",
+            "Containment Doctrine",
+            "Ostpolitik Treaty",
+            "Domino Theory"
           ],
-          "answer": "A Eurocentric label ignoring the wider world",
-          "a": "A Eurocentric label ignoring the wider world",
-          "explanation": "Global writers reject Gaddis’s Eurocentric Long Peace label because it ignores twenty million dead across the Global South.",
-          "d": "Global writers reject Gaddis’s Eurocentric Long Peace label because it ignores twenty million dead across the Global South."
+          "answer": "Mutually Assured Destruction (MAD)",
+          "a": "Mutually Assured Destruction (MAD)",
+          "explanation": "MAD meant any nuclear first strike guaranteed devastating retaliation against the attacker.",
+          "d": "MAD meant any nuclear first strike guaranteed devastating retaliation against the attacker."
         },
         {
           "stage": 1,
-          "question": "What kind of devastating conventional wars did the superpowers fuel across Asia, Africa, and Latin America?",
-          "q": "What kind of devastating conventional wars did the superpowers fuel across Asia, Africa, and Latin America?",
+          "question": "What kind of devastating conventional wars did the superpowers fuel across the wider world?",
+          "q": "What kind of devastating conventional wars did the superpowers fuel across the wider world?",
           "options": [
             "Brutal proxy wars in the Global South",
             "Maritime colonial tariff disputes",

@@ -46,8 +46,8 @@ const config = {
     right: {
       badge: '1911 • LONDON STREETS',
       imagePath: '/images/age_of_revolutions/l06_banner_coronation_procession_1911.jpg',
-      alt: 'Women’s Coronation Procession passing Trafalgar Square on 17 June 1911',
-      caption: '<strong>1911 • Trafalgar Square:</strong> Forty thousand women marched calmly for equal votes.',
+      alt: 'Women’s Coronation Procession marching through central London on 17 June 1911',
+      caption: '<strong>1911 • London Procession:</strong> Forty thousand women marched calmly for equal votes.',
       objectPosition: 'center 35%',
     },
     creditLine:
@@ -69,11 +69,11 @@ const config = {
       imagePath: '/images/age_of_revolutions/l01_b5_womens_march_versailles_1789.jpg',
       imageAlt: 'Armed Paris market women dragging brass cannon along the road to Versailles on 5 October 1789',
       captionHtml:
-        'Contemporary French etching (1789, Public Domain). Hungry Paris market sellers marched twelve miles in rain to force Louis XVI into Paris.',
+        'Valentine Cameron Prinsep, To Versailles, an Incident in the French Revolution (c. 1895, Sheffield Museums, Public Domain). Hungry Paris market women marched twelve miles in rain on 5 October 1789 to force Louis XVI into Paris.',
       clues: [
-        { title: 'Left & Front', detail: 'Spot the weapons and drum carried at the head of the crowd.' },
-        { title: 'Centre Ropes', detail: 'Look at what the market women are hauling along the road.' },
-        { title: 'On Horseback', detail: 'Notice the plumed rider — who controls the march?' },
+        { title: 'Raised Blades', detail: 'Spot the farm scythes and red banner lifted above the crowd.' },
+        { title: 'Centre Child', detail: 'Notice the woman lifting a child high above the marchers—what mood does this show?' },
+        { title: 'Right Drum & Banner', detail: 'Spot the drummer leading on the right—how did music and flags keep crowds moving?' },
       ],
       lessonNum: 1,
       tourId: 'aor_cf_versailles_1789',
@@ -93,13 +93,13 @@ const config = {
       kicker: 'Enquiry Contrast • Suffrage London, 1911',
       heading: 'Women’s Coronation Procession (17 June 1911)',
       imagePath: '/images/age_of_revolutions/l06_banner_coronation_procession_1911.jpg',
-      imageAlt: 'Over forty thousand women marching in clean white columns through Trafalgar Square in June 1911',
+      imageAlt: 'Over forty thousand women marching in clean white columns through central London in June 1911',
       captionHtml:
-        'Trafalgar Square photograph (LSE Women’s Library, Public Domain). Days before King George V’s coronation, over 40,000 women marched seven miles.',
+        'London street procession photograph (LSE Women’s Library, Public Domain). Days before King George V’s coronation, over 40,000 women marched seven miles.',
       clues: [
         { title: 'Uniform Ranks', detail: 'Spot how the marchers dress and line up down Whitehall.' },
         { title: 'Banners & Flags', detail: 'Look closely for different suffrage groups marching together.' },
-        { title: 'Crowded Pavements', detail: 'Notice the onlookers gathered beneath Nelson’s Column.' },
+        { title: 'Crowded Pavements', detail: 'Notice the crowds lining the pavements and police watching the procession.' },
       ],
       lessonNum: 6,
       tourId: 'aor_cf_coronation_1911',

@@ -349,7 +349,8 @@
       margin-bottom: 6px;
     }
     .subpage-num {
-      width: 60px;
+      min-width: 76px;
+      width: auto;
       background: var(--acc);
       color: #ffffff;
       border-radius: 6px;
@@ -357,25 +358,29 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 3px 2px;
+      padding: 3px 8px;
       flex-shrink: 0;
     }
-    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.08em; opacity: 0.92; }
+    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.05em; opacity: 0.92; white-space: nowrap; }
     .subpage-num span { font-size: 16.5pt; font-weight: 900; line-height: 1.1; }
     .subpage-tt {
       flex: 1;
+      min-width: 0;
       border-bottom: 3px solid var(--acc);
       padding-bottom: 3px;
     }
     .subpage-kicker {
-      font-size: 7.1pt;
+      font-size: 6.7pt;
       font-weight: 800;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.05em;
       color: var(--acc-dark);
       text-transform: uppercase;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .subpage-tt h2 {
-      font-size: 13.8pt;
+      font-size: 12.8pt;
       font-weight: 900;
       color: var(--navy);
       line-height: 1.18;
@@ -565,7 +570,7 @@
       font-weight: 900;
       letter-spacing: 0.03em;
       color: var(--acc-dark);
-      text-transform: uppercase;
+      text-transform: none;
       line-height: 1.18;
     }
     .flow-lbl {
@@ -886,7 +891,9 @@
       justify-content: flex-start;
       gap: 9px;
     }
-    .quiz-grid.quiz-grid-2col {
+    .quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) .quiz-ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; row-gap: 5px; }
+.quiz-grid.quiz-grid-2col {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
@@ -956,6 +963,7 @@
     .page-cover .dir-sub-note,
     .page-cover .dir-table th,
     .page-cover .ftr,
+    .page:last-of-type .subpage-num small { letter-spacing: 0.02em !important; white-space: nowrap !important; }
     .page:last-of-type .subpage-kicker,
     .page:last-of-type .subpage-num small,
     .page:last-of-type .quiz-e-pill,
@@ -974,7 +982,7 @@
     <div class="cover-body-wrap" style="flex: 1 1 0%; padding-bottom: 12px;">
       <div class="cover-top-bar">
         <span>HISTORYSTEP · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
-        <span>PURE NARRATIVE CLASSROOM TEXTBOOK · STAGE 1–5 EDITION</span>
+        <span>KEY STAGE 3 CLASSROOM TEXTBOOK</span>
       </div>
 
       
@@ -985,7 +993,7 @@
           <p class="cover-sub" style="margin-top:3px;">Reformation, Armada, Civil War, Regicide &amp; Constitutional Monarchy</p>
         </div>
         <div class="cover-meta-pills" style="flex-direction:column; align-items:flex-end; margin-top:0;">
-          <span class="meta-chip">5 Canonical Enquiries</span>
+          <span class="meta-chip">5 Historical Enquiries</span>
           <span class="meta-chip">25 Recall Questions</span>
         </div>
       </div>
@@ -999,7 +1007,7 @@
       <div class="cover-synopsis-card" style="">
         <div class="syn-head">
           <span class="syn-kicker">THE BIG STORY · 1517–1689</span>
-          <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
+          <span class="syn-tag">Curriculum Overview</span>
         </div>
         <p class="syn-body" style="font-size: 10.92pt;">In 1517, England was a loyal Catholic kingdom ruled by powerful Tudor monarchs; by 1689, one king had been executed for treason, another overthrown, and Parliament stood supreme. Explore how Henry VIII’s Break with Rome, Elizabeth I’s Middle Way and defeat of the Spanish Armada, the bloody English Civil Wars, and the 1689 Bill of Rights transformed who held ultimate power in Britain.</p>
       </div>
@@ -1007,8 +1015,8 @@
       
       <div class="cover-dir-wrap">
         <div class="dir-banner">
-          <span>CANONICAL ENQUIRY TABLE OF CONTENTS</span>
-          <span class="dir-sub-note">Pages 3–7 · Stage 1–5 Narrative Architecture</span>
+          <span>ENQUIRY TABLE OF CONTENTS</span>
+          <span class="dir-sub-note">Pages 3–7 · 5 Historical Enquiries</span>
         </div>
         <table class="dir-table ">
           <thead>
@@ -1127,7 +1135,7 @@
             <span class="ms-title" style="font-size: 7.8pt;">Act of Supremacy &amp; Break with Rome</span>
             <span class="ms-stage-tag">Enquiry 1</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Denied an annulment from Catherine of Aragon, Henry VIII declares himself Supreme Head of the Church of England to wed Anne Boleyn.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Denied an annulment from Catherine of Aragon, Following his 1533 marriage to Anne Boleyn, Parliament passes the Act of Supremacy making Henry VIII Supreme Head of the Church of England.</p>
         </div>
       </div>
 
@@ -1336,7 +1344,7 @@
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">1534</div>
+          <div class="flow-kicker">1534–1540</div>
           <div class="flow-lbl">Royal Supremacy &amp; Monastic Meltdown</div>
         </div>
       </div>
@@ -1676,7 +1684,7 @@
           </div>
           
           <div class="block-prose">
-            <p class="prose-p" style="font-size: 10.65pt; line-height: 1.48; margin-bottom: 6.1px;">On 7 August 1588, the Armada anchored off the exposed port of Calais to meet the Duke of Parma’s army from the Netherlands. Parma’s troops were delayed inland, leaving Spanish ships waiting in open water. At midnight, Francis Drake and English captains steered eight blazing <strong>fireships</strong> packed with pitch and gunpowder toward Calais.</p>
+            <p class="prose-p" style="font-size: 10.65pt; line-height: 1.48; margin-bottom: 6.1px;">On 7 August 1588, the Armada anchored off the exposed port of Calais to meet the Duke of Parma’s army from the Netherlands. Parma’s troops were delayed inland, leaving Spanish ships waiting in open water. At midnight, Francis Drake and English captains steered eight blazing <strong>fireships</strong> packed with pitch and gunpowder towards Calais.</p>
 <p class="prose-p" style="font-size: 10.65pt; line-height: 1.48; margin-bottom: 0px;">Fearing giant floating bombs, the Spanish crews were <strong>terrorised</strong> in the dark. Captains cut their anchor ropes in panic and scattered into the North Sea. In a single night, Spain’s protective crescent formation was broken forever.</p>
           </div>
           <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 3px; margin-bottom: 0; padding-top: 2px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> How did burning fireships at Calais break the Spanish fleet’s shape?</div>
@@ -1731,7 +1739,7 @@
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">1645–1648</div>
+          <div class="flow-kicker">1642–1648</div>
           <div class="flow-lbl">War &amp; The New Model Army</div>
         </div>
 
@@ -1856,12 +1864,12 @@
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
         
         <div class="flow-st">
-          <div class="flow-kicker">1517–1534</div>
+          <div class="flow-kicker">1517–1547</div>
           <div class="flow-lbl">Henry VIII &amp; Sovereign Statehood</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">1559–1588</div>
+          <div class="flow-kicker">1558–1603</div>
           <div class="flow-lbl">Elizabethan Protestant Identity</div>
         </div>
 
@@ -1876,7 +1884,7 @@
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">1660–1689</div>
+          <div class="flow-kicker">1689</div>
           <div class="flow-lbl">1689 Bill of Rights: Parliamentary Supremacy</div>
         </div>
       </div>
@@ -1983,7 +1991,7 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">YEAR 8 HISTORY · CROWN, CHURCH &amp; PARLIAMENT (1517–1689) · ACTIVE RECALL</div>
-          <h2>Master Knowledge Retrieval Quiz (Questions 1–25)</h2>
+          <h2>Master Knowledge Retrieval Quiz <span style="white-space:nowrap;">(Questions 1–25)</span></h2>
         </div>
         <div class="subpage-pill">Partner / Solo</div>
       </div>
@@ -1994,55 +2002,56 @@
 
       <div class="quiz-grid " style="gap: 8.2px;">
         
-        <div class="quiz-card" style="padding: 8.6px 12px;">
+        <div class="quiz-card" style="padding: 8.7px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.12pt;"><span class="quiz-e-pill">E1</span> Enquiry 01: The Reformation &amp; The Break with Rome</span>
+            <span class="quiz-card-tt" style="font-size: 9.14pt;"><span class="quiz-e-pill">E1</span> Enquiry 01: The Reformation &amp; The Break with Rome</span>
             <span class="quiz-card-loc">Page 3 · Stages 1–5</span>
           </div>
-          <ol class="quiz-ol" start="1" style="font-size: 10pt; line-height: 1.41;">
-            <li style="margin-bottom: 3.5px;">In what year did Martin Luther nail his 95 Theses to the church door in Wittenberg?</li><li style="margin-bottom: 3.5px;">What corrupt certificate sold by Catholic friars promised that deceased souls would escape Purgatory for cash?</li><li style="margin-bottom: 3.5px;">What title did Pope Leo X award Henry VIII in 1521 for defending Catholic sacraments against Luther?</li><li style="margin-bottom: 3.5px;">Why did King Henry VIII's attitude toward the Pope reverse dramatically between 1521 and 1527?</li><li style="margin-bottom: 0px;">Which Spanish queen failed to give Henry VIII a surviving male heir, triggering his "Great Matter"?</li>
+          <ol class="quiz-ol" start="1" style="font-size: 10.05pt; line-height: 1.41;">
+            <li style="margin-bottom: 3.6px;">In what year did Martin Luther nail his 95 Theses to the church door in Wittenberg?</li><li style="margin-bottom: 3.6px;">Which Spanish queen failed to give Henry VIII a surviving male heir, triggering his “Great Matter”?</li><li style="margin-bottom: 3.6px;">Which imperial ruler held Pope Clement VII captive in Rome in 1527, blocking Henry’s annulment?</li><li style="margin-bottom: 3.6px;">What 1534 law officially made King Henry VIII the Supreme Head of the Church of England?</li><li style="margin-bottom: 0px;">Which former Lord Chancellor was executed in 1535 for refusing to swear the Oath of Supremacy?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 8.6px 12px;">
+        <div class="quiz-card" style="padding: 8.7px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.12pt;"><span class="quiz-e-pill">E2</span> Enquiry 02: Elizabeth I &amp; The Middle Way</span>
+            <span class="quiz-card-tt" style="font-size: 9.14pt;"><span class="quiz-e-pill">E2</span> Enquiry 02: Elizabeth I &amp; The Middle Way</span>
             <span class="quiz-card-loc">Page 4 · Stages 1–5</span>
           </div>
-          <ol class="quiz-ol" start="6" style="font-size: 10pt; line-height: 1.41;">
-            <li style="margin-bottom: 3.5px;">Why did Elizabeth I urgently need a careful religious compromise when taking the throne in 1558?</li><li style="margin-bottom: 3.5px;">How old was Elizabeth Tudor when she inherited the English throne in November 1558?</li><li style="margin-bottom: 3.5px;">How did Elizabeth I's religious settlement balance royal authority with leniency toward ordinary subjects?</li><li style="margin-bottom: 3.5px;">Which parliamentary law of early 1559 restored royal authority over the English Church under Elizabeth I?</li><li style="margin-bottom: 0px;">Why did Elizabeth I choose the title Supreme Governor rather than Henry VIII's title Supreme Head in 1559?</li>
+          <ol class="quiz-ol" start="6" style="font-size: 10.05pt; line-height: 1.41;">
+            <li style="margin-bottom: 3.6px;">Why did Elizabeth I urgently need a careful religious compromise when taking the throne in 1558?</li><li style="margin-bottom: 3.6px;">Which parliamentary law of early 1559 restored royal authority over the English Church under Elizabeth I?</li><li style="margin-bottom: 3.6px;">How did Elizabeth I’s religious settlement balance royal authority with leniency towards ordinary subjects?</li><li style="margin-bottom: 3.6px;">In what year did Pope Pius V issue the Papal Bull Regnans in Excelsis excommunicating Elizabeth?</li><li style="margin-bottom: 0px;">Who served as Elizabeth I’s ruthless Principal Secretary and spymaster, uncovering the Babington Plot?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 8.6px 12px;">
+        <div class="quiz-card" style="padding: 8.7px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.12pt;"><span class="quiz-e-pill">E3</span> Enquiry 03: The Spanish Armada &amp; Naval Warfare</span>
+            <span class="quiz-card-tt" style="font-size: 9.14pt;"><span class="quiz-e-pill">E3</span> Enquiry 03: The Spanish Armada &amp; Naval Warfare</span>
             <span class="quiz-card-loc">Page 5 · Stages 1–5</span>
           </div>
-          <ol class="quiz-ol" start="11" style="font-size: 10pt; line-height: 1.41;">
-            <li style="margin-bottom: 3.5px;">In what year did Sir Francis Drake carry out his raid on Cadiz, "singeing the King of Spain’s beard"?</li><li style="margin-bottom: 3.5px;">What was an officially licensed English sea-captain authorised to raid enemy treasure ships called?</li><li style="margin-bottom: 3.5px;">Which Catholic King of Spain launched the Armada crusade to overthrow Protestant England in 1588?</li><li style="margin-bottom: 3.5px;">In which Spanish naval port did Sir Francis Drake attack and destroy over thirty transports in April 1587?</li><li style="margin-bottom: 0px;">How did Francis Drake's surprise port raid weaken Spain's fleet long before battle?</li>
+          <ol class="quiz-ol" start="11" style="font-size: 10.05pt; line-height: 1.41;">
+            <li style="margin-bottom: 3.6px;">In what year did Sir Francis Drake carry out his raid on Cadiz, “singeing the King of Spain’s beard”?</li><li style="margin-bottom: 3.6px;">In which Spanish naval port did Sir Francis Drake attack and destroy over thirty transports in April 1587?</li><li style="margin-bottom: 3.6px;">What defensive formation did the 130 ships of the Spanish Armada sail in up the English Channel?</li><li style="margin-bottom: 3.6px;">How did midnight panic off the French coast turn into total disaster for the Armada?</li><li style="margin-bottom: 0px;">What decisive naval battle took place on 8 August 1588 after the fireships scattered the Armada?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 8.6px 12px;">
+        <div class="quiz-card" style="padding: 8.7px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.12pt;"><span class="quiz-e-pill">E4</span> Enquiry 04: The Civil War, Regicide &amp; The Bill of Rights</span>
+            <span class="quiz-card-tt" style="font-size: 9.14pt;"><span class="quiz-e-pill">E4</span> Enquiry 04: The Civil War, Regicide &amp; The Bill of Rights</span>
             <span class="quiz-card-loc">Page 6 · Stages 1–5</span>
           </div>
-          <ol class="quiz-ol" start="16" style="font-size: 10pt; line-height: 1.41;">
-            <li style="margin-bottom: 3.5px;">What belief held that kings were appointed directly by God and could not be questioned by Parliament?</li><li style="margin-bottom: 3.5px;">What ancient coastal tax did Charles I illegally force inland towns to pay during his Personal Rule?</li><li style="margin-bottom: 3.5px;">In what year did King Charles I dismiss Parliament, beginning eleven years of Personal Rule?</li><li style="margin-bottom: 3.5px;">Why did King Charles I's eleven-year rule without Parliament collapse in 1640?</li><li style="margin-bottom: 0px;">Where did King Charles I raise his Royal Standard in August 1642, officially beginning the Civil War?</li>
+          <ol class="quiz-ol" start="16" style="font-size: 10.05pt; line-height: 1.41;">
+            <li style="margin-bottom: 3.6px;">What belief held that kings were appointed directly by God and could not be questioned by Parliament?</li><li style="margin-bottom: 3.6px;">Where did King Charles I raise his Royal Standard in August 1642, officially beginning the Civil War?</li><li style="margin-bottom: 3.6px;">In what year did Oliver Cromwell form the disciplined, merit-based New Model Army?</li><li style="margin-bottom: 3.6px;">For what unprecedented crime was King Charles I put on trial and found guilty by the High Court of Justice in January 1649?</li><li style="margin-bottom: 0px;">Which Protestant leader was invited by seven leading nobles in 1688 to invade England in the Glorious Revolution?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 8.6px 12px;">
+        <div class="quiz-card" style="padding: 8.7px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.12pt;"><span class="quiz-e-pill">E5</span> Enquiry 05: Shifting Power: Crown, Church &amp; Parliament</span>
+            <span class="quiz-card-tt" style="font-size: 9.14pt;"><span class="quiz-e-pill">E5</span> Enquiry 05: Shifting Power: Crown, Church &amp; Parliament</span>
             <span class="quiz-card-loc">Page 7 · Stages 1–5</span>
           </div>
-          <ol class="quiz-ol" start="21" style="font-size: 10pt; line-height: 1.41;">
-            <li style="margin-bottom: 3.5px;">In 1517, to which foreign spiritual leader did the English Church and King legally answer?</li><li style="margin-bottom: 3.5px;">How did Henry VIII's break with Rome strengthen Parliament's long-term role in government?</li><li style="margin-bottom: 3.5px;">Which assembly passed the revolutionary statute laws that broke England's legal ties with Rome under Henry VIII?</li><li style="margin-bottom: 3.5px;">What term describes the system where British laws are enacted jointly by the monarch, Lords, and Commons?</li><li style="margin-bottom: 0px;">Under Elizabeth I, what delicate partnership formed the unshakeable core of English national identity?</li>
+          <ol class="quiz-ol" start="21" style="font-size: 10.05pt; line-height: 1.41;">
+            <li style="margin-bottom: 3.6px;">In 1517, to which foreign spiritual leader did the English Church and King legally answer?</li><li style="margin-bottom: 3.6px;">What term describes the system where British laws are enacted jointly by the monarch, Lords, and Commons?</li><li style="margin-bottom: 3.6px;">Why did Stuart harmony with Parliament collapse after 1603 compared with Elizabeth I’s reign?</li><li style="margin-bottom: 3.6px;">What radical principle was established by the public trial and execution of King Charles I in 1649?</li><li style="margin-bottom: 0px;">What form of government was permanently established in Britain following the 1689 Bill of Rights?</li>
           </ol>
         </div>
+        
       </div>
     </div>
 

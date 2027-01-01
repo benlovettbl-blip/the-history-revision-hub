@@ -763,7 +763,7 @@ export const UNIT_RELIC_COLLECTIONS = {
       writtenRecordsTerm: 'royal speeches',
       claimA: {
         label: 'Claim A · Faith, Force & Fragile Order',
-        text: 'Across 1603–1689, fear of betrayal, weapons, and rival churches drove Britain repeatedly toward brutal civil conflict.',
+        text: 'Across 1603–1689, fear of betrayal, weapons, and rival churches drove Britain repeatedly towards brutal civil conflict.',
       },
       claimB: {
         label: 'Claim B · New Limits on the Crown',
@@ -9486,7 +9486,7 @@ export const UNIT_RELIC_COLLECTIONS = {
     curatorDebate: {
       title: 'Settle the Historian’s Debate: What Reveals a Place Best — Official Records or Everyday Traces?',
       prompt:
-        'Using the six places and archival photographs below, pair one official or planned trace with one lived everyday record—then write your own Curator’s Plaque.',
+        'Using the six places and archival photographs from the Full Gallery QR (or class whiteboard), pair one official or planned trace with one lived everyday record—then write your own Curator’s Plaque.',
       writtenRecordsTerm: 'council minutes',
       claimA: {
         label: 'Claim A · Planned Layers & Civic Records',
@@ -10060,7 +10060,7 @@ export const UNIT_RELIC_COLLECTIONS = {
       },
       claimB: {
         label: 'Claim B · Colour, Agency, Identity & Archaeology',
-        text: 'Painted alabasters, Books of Hours, Welsh diplomacy, iron bodkin points, loyal boar badges, and the Middleham Jewel prove lively skill, agency, and complexity.',
+        text: 'Carved religious art, personal prayer books, diplomatic letters, battlefield finds, and royal jewellery prove lively skill, agency, and complexity.',
       },
       synthesis:
         'Late medieval Britain mixed real fear and brutal wars with colourful parish care, bold women, proud Four Nations identities, and evidence-led surprises beneath the soil.',

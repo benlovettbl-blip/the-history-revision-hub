@@ -349,7 +349,8 @@
       margin-bottom: 6px;
     }
     .subpage-num {
-      width: 60px;
+      min-width: 76px;
+      width: auto;
       background: var(--acc);
       color: #ffffff;
       border-radius: 6px;
@@ -357,25 +358,29 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 3px 2px;
+      padding: 3px 8px;
       flex-shrink: 0;
     }
-    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.08em; opacity: 0.92; }
+    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.05em; opacity: 0.92; white-space: nowrap; }
     .subpage-num span { font-size: 16.5pt; font-weight: 900; line-height: 1.1; }
     .subpage-tt {
       flex: 1;
+      min-width: 0;
       border-bottom: 3px solid var(--acc);
       padding-bottom: 3px;
     }
     .subpage-kicker {
-      font-size: 7.1pt;
+      font-size: 6.7pt;
       font-weight: 800;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.05em;
       color: var(--acc-dark);
       text-transform: uppercase;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .subpage-tt h2 {
-      font-size: 13.8pt;
+      font-size: 12.8pt;
       font-weight: 900;
       color: var(--navy);
       line-height: 1.18;
@@ -565,7 +570,7 @@
       font-weight: 900;
       letter-spacing: 0.03em;
       color: var(--acc-dark);
-      text-transform: uppercase;
+      text-transform: none;
       line-height: 1.18;
     }
     .flow-lbl {
@@ -886,7 +891,9 @@
       justify-content: flex-start;
       gap: 9px;
     }
-    .quiz-grid.quiz-grid-2col {
+    .quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) .quiz-ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; row-gap: 5px; }
+.quiz-grid.quiz-grid-2col {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
@@ -956,6 +963,7 @@
     .page-cover .dir-sub-note,
     .page-cover .dir-table th,
     .page-cover .ftr,
+    .page:last-of-type .subpage-num small { letter-spacing: 0.02em !important; white-space: nowrap !important; }
     .page:last-of-type .subpage-kicker,
     .page:last-of-type .subpage-num small,
     .page:last-of-type .quiz-e-pill,
@@ -974,7 +982,7 @@
     <div class="cover-body-wrap" style="flex: 1 1 0%; padding-bottom: 12px;">
       <div class="cover-top-bar">
         <span>HISTORYSTEP · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
-        <span>PURE NARRATIVE CLASSROOM TEXTBOOK · STAGE 1–5 EDITION</span>
+        <span>KEY STAGE 3 CLASSROOM TEXTBOOK</span>
       </div>
 
       
@@ -987,8 +995,8 @@
             <p class="cover-sub">Imperial Ambition, Naval Rivalry &amp; The Collapse of European Peace</p>
           </div>
           <div class="cover-meta-pills">
-            <span class="meta-chip">5 Canonical Enquiries</span>
-            <span class="meta-chip">Stage 1–5 Aligned</span>
+            <span class="meta-chip">5 Historical Enquiries</span>
+            <span class="meta-chip">Classroom Reader</span>
             <span class="meta-chip">30 Recall Qs</span>
           </div>
         </div>
@@ -1004,7 +1012,7 @@
       <div class="cover-synopsis-card" style="">
         <div class="syn-head">
           <span class="syn-kicker">THE BIG STORY · 1871–1914</span>
-          <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
+          <span class="syn-tag">Curriculum Overview</span>
         </div>
         <p class="syn-body" style="font-size: 11.03pt;">Decades of imperial rivalry, rigid alliance blocs, and dreadnought arms races wound the clockwork of European catastrophe. When nineteen-year-old Gavrilo Princip fired two fatal shots in Sarajevo on 28 June 1914, thirty-seven days of diplomatic brinkmanship and unstoppable railway timetables plunged an entire continent into industrialised total war.</p>
       </div>
@@ -1012,8 +1020,8 @@
       
       <div class="cover-dir-wrap">
         <div class="dir-banner">
-          <span>CANONICAL ENQUIRY TABLE OF CONTENTS</span>
-          <span class="dir-sub-note">Two-Page Spreads · Stage 1–5 Narrative Architecture</span>
+          <span>ENQUIRY TABLE OF CONTENTS</span>
+          <span class="dir-sub-note">Two-Page Spreads · 5 Historical Enquiries</span>
         </div>
         <table class="dir-table ">
           <thead>
@@ -1132,7 +1140,7 @@
           <span class="ref-fig-name">Admiral Sir John Fisher (1841–1920)</span>
           <span class="ref-fig-role">British First Sea Lord</span>
         </div>
-        <p class="ref-fig-desc" style="font-size: 10.6pt; line-height: 1.48;">Modernised the Royal Navy and launched HMS Dreadnought in 1906, rendering all earlier wooden and iron battleships obsolete.</p>
+        <p class="ref-fig-desc" style="font-size: 10.6pt; line-height: 1.48;">Modernised the Royal Navy and launched HMS Dreadnought in 1906, rendering all earlier pre-dreadnought steel battleships obsolete.</p>
       </div>
 
       <div class="ref-fig-card" style="padding: 12px 10px;">
@@ -1233,7 +1241,7 @@
             <span class="ms-title" style="font-size: 7.8pt;">Bismarck’s Wars &amp; German Unification</span>
             <span class="ms-stage-tag">Enquiry 1</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Through "blood and iron" wars against Denmark, Austria, and France, Prussia unifies 39 German states and overturns the European balance of power.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Through "blood and iron" wars against Denmark, Austria, and France, Prussia unifies 25 German states (excluding Austria) into the German Empire and overturns the European balance of power.</p>
         </div>
       </div>
 
@@ -1443,7 +1451,7 @@
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">Sept 1870</div>
+          <div class="flow-kicker">1870–1871</div>
           <div class="flow-lbl">Sedan Debacle &amp; Proclamation at Versailles</div>
         </div>
 
@@ -1471,7 +1479,7 @@
       
       <div class="lesson-prologue">
         <span class="prologue-kicker">THE BIG PICTURE</span>
-        <p class="prologue-txt">In the early 1860s, German lands formed a loose patchwork of small realms under rival kings. A bold plan to bind them under one flag risked breaking Europe's uneasy peace.</p>
+        <p class="prologue-txt">In the early 1860s, German lands formed a loose patchwork of small realms under rival kings. A bold plan to bind them under one flag risked breaking Europe’s uneasy peace.</p>
       </div>
     </div>
 
@@ -1489,7 +1497,7 @@
               <p class="prose-p" style="font-size: 14.75pt; line-height: 1.76; margin-bottom: 14.7px;">Thirty-nine scattered German states once shared trade through Prussia’s 1834 <em>Zollverein</em> customs union, yet stayed deeply divided. Taking charge in Berlin in September 1862, Prussia’s tough chief minister <strong>Otto von Bismarck</strong> faced a deadlocked parliament. He warned lawmakers that "iron and blood", not speeches, would settle Germany’s fate.</p>
 <p class="prose-p" style="font-size: 14.75pt; line-height: 1.76; margin-bottom: 0px;">Overruling parliament, Bismarck used fast rail lines and <strong>Krupp steel guns</strong> from Essen to win brief, decisive campaigns. Prussian armies crushed Denmark in 1864 and rival Austria in 1866. Now one proud kingdom led northern Germany, with only France barring full union.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.75pt;"><strong>1.</strong> How did Bismarck’s "Blood and Iron" policy make Prussia dominant?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.75pt;"><strong>1.</strong> How did Bismarck’s “Blood and Iron” policy make Prussia dominant?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
@@ -1525,7 +1533,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">YEAR 9 HISTORY · CAUSES OF THE GREAT WAR, 1871–1914</div>
-          <h2 class="hdr-h2">German Unification, Franco-Prussian War &amp; Bismarck — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">German Unification, Franco-Prussian War &amp; Bismarck — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1871–1890</div>
       </div>
@@ -1652,7 +1660,7 @@
               <p class="prose-p" style="font-size: 14.35pt; line-height: 1.73; margin-bottom: 13.5px;">Crowding beneath a giant map of Africa in November 1884, European envoys drew borders without asking a single African ruler. Industrial powers wanted African <strong>rubber</strong>, copper, palm oil, and cotton for booming mills at home. Clashing claims along rivers and coasts threatened to spark war inside Europe itself.</p>
 <p class="prose-p" style="font-size: 14.35pt; line-height: 1.73; margin-bottom: 0px;">Bismarck hosted the <strong>1884 Berlin Conference</strong> to set shared rules for seizing African land. Envoys agreed on <strong>"effective occupation"</strong>, forcing any power claiming territory to station real soldiers and officials there. Foreign troops soon pushed inland while Britain and France took the richest zones.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.35pt;"><strong>1.</strong> Why did European empires agree "effective occupation" rules in 1884?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.35pt;"><strong>1.</strong> Why did European empires agree “effective occupation” rules in 1884?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
@@ -1688,7 +1696,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">YEAR 9 HISTORY · CAUSES OF THE GREAT WAR, 1871–1914</div>
-          <h2 class="hdr-h2">Imperial Rivalry, the Scramble for Africa &amp; the Moroccan Crises — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Imperial Rivalry, the Scramble for Africa &amp; the Moroccan Crises — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1905–1911</div>
       </div>
@@ -1812,7 +1820,7 @@
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.85pt; line-height: 1.77; margin-bottom: 15px;">Every loaf of bread on a London dinner table depended on safe merchant shipping lanes. Island Britain imported over sixty percent of its daily food by sea and relied wholly on its navy to stay alive. Enemy warships blocking British ports could starve millions within weeks.</p>
+              <p class="prose-p" style="font-size: 14.85pt; line-height: 1.77; margin-bottom: 15px;">Every loaf of bread on a London dinner table depended on safe merchant shipping lanes. Island Britain imported over sixty per cent of its daily food by sea and relied wholly on its navy to stay alive. Enemy warships blocking British ports could starve millions within weeks.</p>
 <p class="prose-p" style="font-size: 14.85pt; line-height: 1.77; margin-bottom: 0px;">To shield those lifelines, Parliament passed the 1889 Naval Defence Act, setting the <strong>Two-Power Standard</strong> in law. By this strict rule, Britain’s Royal Navy had to match the next two largest fleets, France and Russia, combined. Sea mastery kept Britain safe without European war pacts.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.85pt;"><strong>1.</strong> Why did island Britain pass the Two-Power Standard naval law in 1889?</div>
@@ -1829,7 +1837,7 @@
               <p class="prose-p" style="font-size: 14.85pt; line-height: 1.77; margin-bottom: 15px;">Inside German schools during the late 1890s, Naval Chief <strong>Admiral Alfred von Tirpitz</strong> set out model cruisers to win public backing for sea power. He steered the bold <strong>Naval Laws of 1898 and 1900</strong> through Berlin’s parliament, funding a vast new High Seas Fleet.</p>
 <p class="prose-p" style="font-size: 14.85pt; line-height: 1.77; margin-bottom: 0px;">Tirpitz based this fleet on his cunning <strong>"Risk Theory"</strong>. Germany did not need to outnumber the Royal Navy ship for ship. A fierce North Sea battlefleet able to deal heavy losses would scare London into staying neutral, Tirpitz hoped. Instead, Britain saw a mortal knife pointed straight at home shores.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.85pt;"><strong>2.</strong> How did Admiral von Tirpitz’s 1898 "Risk Theory" threaten Britain?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.85pt;"><strong>2.</strong> How did Admiral von Tirpitz’s 1898 “Risk Theory” threaten Britain?</div>
           </div>
       </div>
     </div>
@@ -1851,7 +1859,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">YEAR 9 HISTORY · CAUSES OF THE GREAT WAR, 1871–1914</div>
-          <h2 class="hdr-h2">The Anglo-German Naval Arms Race &amp; HMS Dreadnought — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">The Anglo-German Naval Arms Race &amp; HMS Dreadnought — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1906–1914</div>
       </div>
@@ -1885,7 +1893,7 @@
               <p class="prose-p" style="font-size: 13.65pt; line-height: 1.69; margin-bottom: 8.9px;">Alarming spy notes and invasion tales threw British voters into a fierce 1909 naval scare. Fresh reports warned that German yards were stacking hull plates at breakneck speed. Worried townspeople feared hidden docks along Baltic shores were racing to outbuild the Royal Navy by stealth.</p>
 <p class="prose-p" style="font-size: 13.65pt; line-height: 1.69; margin-bottom: 0px;">Packed crowds rallied behind <strong>Navy League</strong> banners chanting, "We want eight and we won’t wait!" Liberal ministers had budgeted for just four new dreadnoughts that spring. Bowing to public fury, Parliament voted in 1909 to lay down all eight giant ships.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.65pt;"><strong>4.</strong> Why did British crowds chant "We want eight and we won’t wait" in 1909?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.65pt;"><strong>4.</strong> Why did British crowds chant “We want eight and we won’t wait” in 1909?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
@@ -2014,7 +2022,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">YEAR 9 HISTORY · CAUSES OF THE GREAT WAR, 1871–1914</div>
-          <h2 class="hdr-h2">The Alliance Systems &amp; the Balkan Powder Keg — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">The Alliance Systems &amp; the Balkan Powder Keg — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1900–1913</div>
       </div>
@@ -2034,7 +2042,7 @@
               <p class="prose-p" style="font-size: 13.4pt; line-height: 1.68; margin-bottom: 8.8px;">Mountainous south-east Europe grew so tense before 1914 that envoys called the Balkans the <strong>"powder keg of Europe"</strong>. For centuries, Turkish Ottoman sultans had ruled those valleys, yet Ottoman grip was rotting fast. Rising Balkan states scrambled fiercely to seize newly freed territory.</p>
 <p class="prose-p" style="font-size: 13.4pt; line-height: 1.68; margin-bottom: 0px;">Millions of Slavic peoples backed <strong>Pan-Slavism</strong>, the shared belief that all Slavs formed one nation. Tiny Serbia aimed to unite nearby Slavs with help from Slavic Russia. Because Slav pride threatened to crack Austria-Hungary’s mixed empire apart, Vienna and Moscow locked horns over Balkan control.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.4pt;"><strong>3.</strong> Why did Ottoman decline turn the Balkans into Europe’s "powder keg"?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.4pt;"><strong>3.</strong> Why did Ottoman decline turn the Balkans into Europe’s “powder keg”?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 15px;">
@@ -2123,7 +2131,7 @@
       
       <div class="lesson-prologue">
         <span class="prologue-kicker">THE BIG PICTURE</span>
-        <p class="prologue-txt">By summer 1914, years of fear and rival pacts had left Europe's great powers armed and tense. One deadly shock in a Balkan city soon tested whether that fragile peace could hold.</p>
+        <p class="prologue-txt">By summer 1914, years of fear and rival pacts had left Europe’s great powers armed and tense. One deadly shock in a Balkan city soon tested whether that fragile peace could hold.</p>
       </div>
     </div>
 
@@ -2155,7 +2163,7 @@
               <p class="prose-p" style="font-size: 14.85pt; line-height: 1.77; margin-bottom: 15px;">Leaders in Vienna quickly blamed Serbia for the Sarajevo murders and wanted to crush Belgrade by force. Yet Austrian ministers held back at first. They feared invading Serbia would drag giant Russia straight into battle to shield its fellow Slavs.</p>
 <p class="prose-p" style="font-size: 14.85pt; line-height: 1.77; margin-bottom: 0px;">To win backing, Vienna sent a top envoy to Potsdam Palace on 5 July 1914 to meet Kaiser Wilhelm II. Wilhelm gave Berlin’s <strong>"blank cheque"</strong>, promising total German backing to Austria-Hungary and old Emperor Franz Joseph against Serbia. That reckless pledge emboldened Vienna’s hawks to risk general war.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.85pt;"><strong>2.</strong> How did the Kaiser’s 5 July "blank cheque" embolden Austria-Hungary?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.85pt;"><strong>2.</strong> How did the Kaiser’s 5 July “blank cheque” embolden Austria-Hungary?</div>
           </div>
       </div>
     </div>
@@ -2177,9 +2185,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">YEAR 9 HISTORY · CAUSES OF THE GREAT WAR, 1871–1914</div>
-          <h2 class="hdr-h2">The July Crisis: Sarajevo to the Outbreak of War — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">The July Crisis: Sarajevo to the Outbreak of War — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">23–28 July 1914</div>
+        <div class="hdr-dt" style="background: var(--navy);">28 July–4 Aug 1914</div>
       </div>
     </div>
 
@@ -2209,7 +2217,7 @@
             
             <div class="block-prose">
               <p class="prose-p" style="font-size: 13.7pt; line-height: 1.69; margin-bottom: 9px;">Urgent telegrams clicked between palaces all night, yet diplomats quickly lost command to generals and pocket watches. Haunted by Russia’s 1908 shame, Tsar Nicholas II felt duty-bound to shield Slavic Serbia. As July closed, he ordered <strong>full Russian army call-up</strong>.</p>
-<p class="prose-p" style="font-size: 13.7pt; line-height: 1.69; margin-bottom: 0px;">Shipping millions of troops toward borders depended on rigid <strong>railway war timetables</strong>. Generals warned rulers that troop trains could never halt mid-journey. Stopping halfway meant empty border forts and certain defeat, pressing every capital to move first.</p>
+<p class="prose-p" style="font-size: 13.7pt; line-height: 1.69; margin-bottom: 0px;">Shipping millions of troops towards borders depended on rigid <strong>railway war timetables</strong>. Generals warned rulers that troop trains could never halt mid-journey. Stopping halfway meant empty border forts and certain defeat, pressing every capital to move first.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.7pt;"><strong>4.</strong> Why did Russian mobilisation and railway timetables make war hard to stop?</div>
           </div>
@@ -2223,7 +2231,7 @@
             
             <div class="block-prose">
               <p class="prose-p" style="font-size: 13.7pt; line-height: 1.69; margin-bottom: 9px;">Facing enemies on both fronts, Berlin triggered the <strong>Schlieffen Plan</strong>, aiming to smash France fast before slow Russian armies massed east. At dawn on <strong>4 August 1914</strong>, German columns crossed neutral Belgium to swing around French border forts.</p>
-<p class="prose-p" style="font-size: 13.7pt; line-height: 1.69; margin-bottom: 0px;">Invading Belgium broke the <strong>1839 Treaty of London</strong>, which German Chancellor Bethmann-Hollweg sneered at as a mere "scrap of paper". Ignoring London’s midnight halt deadline, Germany pressed forward, forcing Britain to declare war on 4 August 1914. Across Europe’s capitals, streetlamps dimmed over millions marching toward industrialised slaughter.</p>
+<p class="prose-p" style="font-size: 13.7pt; line-height: 1.69; margin-bottom: 0px;">Invading Belgium broke the <strong>1839 Treaty of London</strong>, which German Chancellor Bethmann-Hollweg sneered at as a mere "scrap of paper". Ignoring London’s midnight halt deadline, Germany pressed forward, forcing Britain to declare war on 4 August 1914. Across Europe’s capitals, streetlamps dimmed over millions marching towards industrialised slaughter.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.7pt;"><strong>5.</strong> Why did Germany’s invasion of Belgium bring Britain into the war?</div>
           </div>
@@ -2245,13 +2253,13 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">YEAR 9 HISTORY · CAUSES OF THE GREAT WAR, 1871–1914 · ESSENTIAL VOCABULARY BANK</div>
-          <h2>Specification Terminology &amp; Core Concepts Bank</h2>
+          <h2>Key Historical Vocabulary &amp; Core Concepts</h2>
         </div>
         <div class="subpage-pill">1871–1914</div>
       </div>
 
       <div class="quiz-inst">
-        <b>Precision Exam Vocabulary:</b> Deploy these 14 high-tariff historical concepts accurately in classroom discussion and extended analytical writing.
+        <b>Key Historical Vocabulary:</b> Use these 14 historical terms accurately in class discussion and extended analytical writing.
       </div>
 
       <div class="vocab-grid">
@@ -2385,7 +2393,7 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">YEAR 9 HISTORY · CAUSES OF THE GREAT WAR, 1871–1914 · ACTIVE RECALL</div>
-          <h2>Master Knowledge Retrieval Quiz · Part I (Questions 1–18)</h2>
+          <h2>Master Knowledge Retrieval Quiz · Part I <span style="white-space:nowrap;">(Questions 1–18)</span></h2>
         </div>
         <div class="subpage-pill">Partner / Solo</div>
       </div>
@@ -2402,7 +2410,7 @@
             <span class="quiz-card-loc">pp. 4–5</span>
           </div>
           <ol class="quiz-ol" start="1" style="font-size: 11.95pt; line-height: 1.53;">
-            <li style="margin-bottom: 5.7px;">How many independent states existed in Central Europe before 1871?</li><li style="margin-bottom: 5.7px;">What did Bismarck declare would decide the great questions of the day instead of speeches and votes?</li><li style="margin-bottom: 5.7px;">Which three countries did Prussia defeat to unify Germany?</li><li style="margin-bottom: 5.7px;">What was the economic union created by Prussia in 1834 called?</li><li style="margin-bottom: 5.7px;">How did Prussian victories in 1864–1871 unite 39 German states into one powerful empire?</li><li style="margin-bottom: 0px;">In what year did the Franco-Prussian War begin?</li>
+            <li style="margin-bottom: 5.7px;">How many independent states existed in Central Europe before 1871?</li><li style="margin-bottom: 5.7px;">What did Bismarck declare would decide the great questions of the day instead of speeches and votes?</li><li style="margin-bottom: 5.7px;">Which three countries did Prussia defeat to unify Germany?</li><li style="margin-bottom: 5.7px;">What was the economic union created by Prussia in 1834 called?</li><li style="margin-bottom: 5.7px;">How did Prussian victories in 1864–1871 unite the German states into one powerful empire?</li><li style="margin-bottom: 0px;">In what year did the Franco-Prussian War begin?</li>
           </ol>
         </div>
 
@@ -2412,7 +2420,7 @@
             <span class="quiz-card-loc">pp. 6–7</span>
           </div>
           <ol class="quiz-ol" start="7" style="font-size: 11.95pt; line-height: 1.53;">
-            <li style="margin-bottom: 5.7px;">What term describes the rapid colonisation of Africa by European powers in the late 19th century?</li><li style="margin-bottom: 5.7px;">What was the purpose of the 1884 Berlin Conference?</li><li style="margin-bottom: 5.7px;">Which valuable African raw materials are named as prizes sought by industrial European empires?</li><li style="margin-bottom: 5.7px;">Why did Germany’s foreign policy turn sharply more aggressive under its young emperor?</li><li style="margin-bottom: 5.7px;">Why did Kaiser Wilhelm II demand a 'place in the sun'?</li><li style="margin-bottom: 0px;">In what year did young Kaiser Wilhelm II force veteran Chancellor Otto von Bismarck to resign?</li>
+            <li style="margin-bottom: 5.7px;">What term describes the rapid colonisation of Africa by European powers in the late 19th century?</li><li style="margin-bottom: 5.7px;">What was the purpose of the 1884 Berlin Conference?</li><li style="margin-bottom: 5.7px;">Which valuable African raw materials are named as prizes sought by industrial European empires?</li><li style="margin-bottom: 5.7px;">Why did Germany’s foreign policy turn sharply more aggressive under its young emperor?</li><li style="margin-bottom: 5.7px;">Why did Kaiser Wilhelm II demand a ‘place in the sun’?</li><li style="margin-bottom: 0px;">In what year did young Kaiser Wilhelm II force veteran Chancellor Otto von Bismarck to resign?</li>
           </ol>
         </div>
 
@@ -2422,9 +2430,10 @@
             <span class="quiz-card-loc">pp. 8–9</span>
           </div>
           <ol class="quiz-ol" start="13" style="font-size: 11.95pt; line-height: 1.53;">
-            <li style="margin-bottom: 5.7px;">What policy dictated that the British Royal Navy must be as large as the next two largest navies combined?</li><li style="margin-bottom: 5.7px;">Why did Britain feel so threatened by the German naval expansion?</li><li style="margin-bottom: 5.7px;">Above what percentage of essential food did island Britain bring in by merchant ship before 1914?</li><li style="margin-bottom: 5.7px;">Why did Germany’s North Sea fleet alarm London far more than Berlin’s naval planners expected?</li><li style="margin-bottom: 5.7px;">Which German Admiral was in charge of expanding the German Navy?</li><li style="margin-bottom: 0px;">What laws were passed in Germany to fund their massive naval buildup?</li>
+            <li style="margin-bottom: 5.7px;">What policy dictated that the British Royal Navy must be as large as the next two largest navies combined?</li><li style="margin-bottom: 5.7px;">Why did Britain feel so threatened by the German naval expansion?</li><li style="margin-bottom: 5.7px;">Above what percentage of essential food did island Britain bring in by merchant ship before 1914?</li><li style="margin-bottom: 5.7px;">Why did Germany’s North Sea fleet alarm London far more than Berlin’s naval planners expected?</li><li style="margin-bottom: 5.7px;">Which German Admiral was in charge of expanding the German Navy?</li><li style="margin-bottom: 0px;">What laws were passed in Germany to fund their massive naval build-up?</li>
           </ol>
         </div>
+        
       </div>
     </div>
 
@@ -2443,7 +2452,7 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">YEAR 9 HISTORY · CAUSES OF THE GREAT WAR, 1871–1914 · ACTIVE RECALL</div>
-          <h2>Knowledge Retrieval Quiz · Part II (Questions 19–30)</h2>
+          <h2>Master Knowledge Retrieval Quiz · Part II <span style="white-space:nowrap;">(Questions 19–30)</span></h2>
         </div>
         <div class="subpage-pill">Partner / Solo</div>
       </div>
@@ -2460,7 +2469,7 @@
             <span class="quiz-card-loc">pp. 10–11</span>
           </div>
           <ol class="quiz-ol" start="19" style="font-size: 12.15pt; line-height: 1.54;">
-            <li style="margin-bottom: 5.9px;">Which two empires signed the secret Dual Alliance in October 1879?</li><li style="margin-bottom: 5.9px;">Which country left the Triple Alliance and joined the Entente in 1915?</li><li style="margin-bottom: 5.9px;">How did European diplomacy split into two rival armed blocs between 1879 and 1907?</li><li style="margin-bottom: 5.9px;">What was Britain's traditional foreign policy before forming alliances?</li><li style="margin-bottom: 5.9px;">How did French financial loans help strengthen Russia near Germany's eastern frontier after 1894?</li><li style="margin-bottom: 0px;">Which 1904 agreement settled colonial disputes between Great Britain and France?</li>
+            <li style="margin-bottom: 5.9px;">Which two empires signed the secret Dual Alliance in October 1879?</li><li style="margin-bottom: 5.9px;">Which country left the Triple Alliance and joined the Entente in 1915?</li><li style="margin-bottom: 5.9px;">How did European diplomacy split into two rival armed blocs between 1879 and 1907?</li><li style="margin-bottom: 5.9px;">What was Britain’s traditional foreign policy before forming alliances?</li><li style="margin-bottom: 5.9px;">How did French financial loans help strengthen Russia near Germany’s eastern frontier after 1894?</li><li style="margin-bottom: 0px;">Which 1904 agreement settled colonial disputes between Great Britain and France?</li>
           </ol>
         </div>
 
@@ -2470,9 +2479,23 @@
             <span class="quiz-card-loc">pp. 12–13</span>
           </div>
           <ol class="quiz-ol" start="25" style="font-size: 12.15pt; line-height: 1.54;">
-            <li style="margin-bottom: 5.9px;">Who assassinated Archduke Franz Ferdinand?</li><li style="margin-bottom: 5.9px;">Who was the heir to the Austro-Hungarian throne that visited Sarajevo?</li><li style="margin-bottom: 5.9px;">Which underground Serbian secret society supplied the assassins with weapons and bombs?</li><li style="margin-bottom: 5.9px;">Why did two pistol shots in Sarajevo trigger a continent-wide war within weeks?</li><li style="margin-bottom: 5.9px;">How did Vienna’s 23 July ultimatum ensure peaceful diplomacy could not stop an invasion?</li><li style="margin-bottom: 0px;">What was the 'Blank Cheque'?</li>
+            <li style="margin-bottom: 5.9px;">Who assassinated Archduke Franz Ferdinand?</li><li style="margin-bottom: 5.9px;">Which underground Serbian secret society supplied the assassins with weapons and bombs?</li><li style="margin-bottom: 5.9px;">Why did two pistol shots in Sarajevo trigger a continent-wide war within weeks?</li><li style="margin-bottom: 5.9px;">How did Vienna’s 23 July ultimatum ensure peaceful diplomacy could not stop an invasion?</li><li style="margin-bottom: 5.9px;">What was the ‘Blank Cheque’?</li><li style="margin-bottom: 0px;">Which elderly Austro-Hungarian monarch received Kaiser Wilhelm II’s promise of total support on 5 July 1914?</li>
           </ol>
         </div>
+        
+      <div class="quiz-card" style="background: rgb(255, 251, 235); border-color: rgb(217, 119, 6) rgb(217, 119, 6) rgb(217, 119, 6) rgb(180, 83, 9); border-left-width: 4px; border-left-style: solid; padding: 12.9px 12px;">
+        <div class="quiz-card-hdr" style="border-bottom-color: #fde68a;">
+          <span class="quiz-card-tt" style="font-size: 9.98pt;"><span class="quiz-e-pill" style="background: #b45309;">SYN</span> Big-Picture Unit Review &amp; Partner Challenge</span>
+          <span class="quiz-card-loc" style="color: #92400e;">pp. 4–13 · Oral / Book</span>
+        </div>
+        <ol class="quiz-ol" style="list-style-type: upper-alpha; font-size: 12.15pt; line-height: 1.54;">
+          <li style="margin-bottom: 5.9px;">Compare Enquiry 01 (German Unification, Franco-Prussian War &amp; Bismarck) with Enquiry 05 (The July Crisis: Sarajevo to the Outbreak of War): what changed most, and what stayed surprisingly similar?</li><li style="margin-bottom: 5.9px;">Which single turning point across pp. 4–13 did most to shape what happened next? Defend your choice aloud using two specific pieces of evidence from this textbook.</li><li style="margin-bottom: 5.9px;">Pick one person, group, or place that challenged the usual story in this unit. Explain how adding their viewpoint changes our judgement of the period.</li><li style="margin-bottom: 0px;">Test yourself without looking back: name one key date, one turning point, and one key historical term from each of the five enquiries (pp. 4–13).</li>
+        </ol>
+        <div style="margin-top: 8px; padding-top: 6px; border-top: 1px dashed #d97706; font-family: 'Inter', sans-serif; font-size: 7.9pt; font-weight: 700; color: #78350f; display: flex; justify-content: space-between; align-items: center; gap: 10px;">
+          <span>Self-Check Target: Aim for 24+ / 30 before your end-of-unit write-up.</span>
+          <span style="white-space: nowrap;">Review enquiries: &nbsp;E1 · E2 · E3 · E4 · E5</span>
+        </div>
+      </div>
       </div>
     </div>
 

@@ -349,7 +349,8 @@
       margin-bottom: 6px;
     }
     .subpage-num {
-      width: 60px;
+      min-width: 76px;
+      width: auto;
       background: var(--acc);
       color: #ffffff;
       border-radius: 6px;
@@ -357,25 +358,29 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 3px 2px;
+      padding: 3px 8px;
       flex-shrink: 0;
     }
-    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.08em; opacity: 0.92; }
+    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.05em; opacity: 0.92; white-space: nowrap; }
     .subpage-num span { font-size: 16.5pt; font-weight: 900; line-height: 1.1; }
     .subpage-tt {
       flex: 1;
+      min-width: 0;
       border-bottom: 3px solid var(--acc);
       padding-bottom: 3px;
     }
     .subpage-kicker {
-      font-size: 7.1pt;
+      font-size: 6.7pt;
       font-weight: 800;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.05em;
       color: var(--acc-dark);
       text-transform: uppercase;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .subpage-tt h2 {
-      font-size: 13.8pt;
+      font-size: 12.8pt;
       font-weight: 900;
       color: var(--navy);
       line-height: 1.18;
@@ -565,7 +570,7 @@
       font-weight: 900;
       letter-spacing: 0.03em;
       color: var(--acc-dark);
-      text-transform: uppercase;
+      text-transform: none;
       line-height: 1.18;
     }
     .flow-lbl {
@@ -886,7 +891,9 @@
       justify-content: flex-start;
       gap: 9px;
     }
-    .quiz-grid.quiz-grid-2col {
+    .quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) .quiz-ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; row-gap: 5px; }
+.quiz-grid.quiz-grid-2col {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
@@ -956,6 +963,7 @@
     .page-cover .dir-sub-note,
     .page-cover .dir-table th,
     .page-cover .ftr,
+    .page:last-of-type .subpage-num small { letter-spacing: 0.02em !important; white-space: nowrap !important; }
     .page:last-of-type .subpage-kicker,
     .page:last-of-type .subpage-num small,
     .page:last-of-type .quiz-e-pill,
@@ -988,7 +996,7 @@
           <p class="cover-sub" style="margin-top: 3px; font-size: 9.2pt; color: #e2e8f0;">From the Bastille &amp; Haitian Emancipation to 1848 Barricades &amp; Equal Ballots</p>
         </div>
         <div style="display: flex; flex-direction: column; align-items: flex-end; gap: 4px; flex-shrink: 0;">
-          <span class="meta-chip" style="background: rgba(255,255,255,0.14); border-color: rgba(255,255,255,0.3); font-size: 7.0pt;">7 Canonical Enquiries</span>
+          <span class="meta-chip" style="background: rgba(255,255,255,0.14); border-color: rgba(255,255,255,0.3); font-size: 7.0pt;">7 Historical Enquiries</span>
           <span class="meta-chip" style="background: rgba(251,191,36,0.18); border-color: rgba(251,191,36,0.5); color: #fde68a; font-size: 7.0pt;">35 Retrieval Questions</span>
         </div>
       </div>
@@ -1037,14 +1045,14 @@
           <span class="syn-kicker">THE BIG STORY · 1789–1928</span>
           <span class="syn-tag">7 Enquiries Across France, Haiti, Europe &amp; Britain</span>
         </div>
-        <p class="syn-body" style="font-size: 9.93pt; line-height: 1.42;">Between 1789 and 1928, excluded citizens challenged kings, planters, and all-male parliaments to build modern democracy. Trace how tax debt and hunger sparked the French Revolution, how Saint-Domingue forced France’s 1794 abolition decree, how Napoleon’s Code Civil remade Europe before Waterloo, why Britain passed cautious compromises after Peterloo while Europe exploded in 1830 and 1848, and how Suffragists and Suffragettes fought until the 1928 Equal Franchise Act.</p>
+        <p class="syn-body" style="font-size: 10.04pt; line-height: 1.42;">Between 1789 and 1928, excluded citizens challenged kings, planters, and all-male parliaments to build modern democracy. Trace how tax debt and hunger sparked the French Revolution, how Saint-Domingue forced France’s 1794 abolition decree, how Napoleon’s Code Civil remade Europe before Waterloo, why Britain passed cautious compromises after Peterloo while Europe exploded in 1830 and 1848, and how Suffragists and Suffragettes fought until the 1928 Equal Franchise Act.</p>
       </div>
 
       
       <div class="cover-dir-wrap">
         <div class="dir-banner">
-          <span>CANONICAL ENQUIRY TABLE OF CONTENTS</span>
-          <span class="dir-sub-note">Two-Page Spreads · Stage 1–5 Narrative Architecture</span>
+          <span>ENQUIRY TABLE OF CONTENTS</span>
+          <span class="dir-sub-note">Two-Page Spreads · 7 Historical Enquiries</span>
         </div>
         <table class="dir-table dir-table-dense">
           <thead>
@@ -1058,73 +1066,73 @@
           <tbody>
             
           <tr>
-            <td class="dir-code" style="padding: 5.8px 10px;"><span class="code-pill">ENQUIRY 01</span></td>
-            <td class="dir-main" style="padding: 5.8px 10px;">
-              <div class="dir-title" style="font-size: 10.17pt;">The Fall of the Old Regime</div>
-              <div class="dir-eq" style="font-size: 9.1pt;">Why did France explode into revolution in 1789?</div>
+            <td class="dir-code" style="padding: 6.3px 10px;"><span class="code-pill">ENQUIRY 01</span></td>
+            <td class="dir-main" style="padding: 6.3px 10px;">
+              <div class="dir-title" style="font-size: 10.34pt;">The Fall of the Old Regime</div>
+              <div class="dir-eq" style="font-size: 9.23pt;">Why did France explode into revolution in 1789?</div>
             </td>
-            <td class="dir-date" style="padding: 5.8px 10px; font-size: 8.07pt;">1789</td>
-            <td class="dir-pg" style="text-align: right; padding: 5.8px 10px; font-size: 8.87pt;">pp. 4–5</td>
+            <td class="dir-date" style="padding: 6.3px 10px; font-size: 8.14pt;">1789</td>
+            <td class="dir-pg" style="text-align: right; padding: 6.3px 10px; font-size: 8.94pt;">pp. 4–5</td>
           </tr>
 
           <tr>
-            <td class="dir-code" style="padding: 5.8px 10px;"><span class="code-pill">ENQUIRY 02</span></td>
-            <td class="dir-main" style="padding: 5.8px 10px;">
-              <div class="dir-title" style="font-size: 10.17pt;">Liberty, Equality and the Terror</div>
-              <div class="dir-eq" style="font-size: 9.1pt;">Why did the French Revolution turn radical and violent?</div>
+            <td class="dir-code" style="padding: 6.3px 10px;"><span class="code-pill">ENQUIRY 02</span></td>
+            <td class="dir-main" style="padding: 6.3px 10px;">
+              <div class="dir-title" style="font-size: 10.34pt;">Liberty, Equality and the Terror</div>
+              <div class="dir-eq" style="font-size: 9.23pt;">Why did the French Revolution turn radical and violent?</div>
             </td>
-            <td class="dir-date" style="padding: 5.8px 10px; font-size: 8.07pt;">1791–1794</td>
-            <td class="dir-pg" style="text-align: right; padding: 5.8px 10px; font-size: 8.87pt;">pp. 6–7</td>
+            <td class="dir-date" style="padding: 6.3px 10px; font-size: 8.14pt;">1791–1794</td>
+            <td class="dir-pg" style="text-align: right; padding: 6.3px 10px; font-size: 8.94pt;">pp. 6–7</td>
           </tr>
 
           <tr>
-            <td class="dir-code" style="padding: 5.8px 10px;"><span class="code-pill">ENQUIRY 03</span></td>
-            <td class="dir-main" style="padding: 5.8px 10px;">
-              <div class="dir-title" style="font-size: 10.17pt;">Napoleon Bonaparte</div>
-              <div class="dir-eq" style="font-size: 9.1pt;">Was Napoleon the heir to the French Revolution or a new European tyrant?</div>
+            <td class="dir-code" style="padding: 6.3px 10px;"><span class="code-pill">ENQUIRY 03</span></td>
+            <td class="dir-main" style="padding: 6.3px 10px;">
+              <div class="dir-title" style="font-size: 10.34pt;">Napoleon Bonaparte</div>
+              <div class="dir-eq" style="font-size: 9.23pt;">Was Napoleon the heir to the French Revolution or a new European tyrant?</div>
             </td>
-            <td class="dir-date" style="padding: 5.8px 10px; font-size: 8.07pt;">1799–1815</td>
-            <td class="dir-pg" style="text-align: right; padding: 5.8px 10px; font-size: 8.87pt;">pp. 8–9</td>
+            <td class="dir-date" style="padding: 6.3px 10px; font-size: 8.14pt;">1799–1815</td>
+            <td class="dir-pg" style="text-align: right; padding: 6.3px 10px; font-size: 8.94pt;">pp. 8–9</td>
           </tr>
 
           <tr>
-            <td class="dir-code" style="padding: 5.8px 10px;"><span class="code-pill">ENQUIRY 04</span></td>
-            <td class="dir-main" style="padding: 5.8px 10px;">
-              <div class="dir-title" style="font-size: 10.17pt;">Revolution Abroad and Reform at Home</div>
-              <div class="dir-eq" style="font-size: 9.1pt;">Why did revolutions shake Europe (1830 &amp; 1848) while Britain chose gradual reform?</div>
+            <td class="dir-code" style="padding: 6.3px 10px;"><span class="code-pill">ENQUIRY 04</span></td>
+            <td class="dir-main" style="padding: 6.3px 10px;">
+              <div class="dir-title" style="font-size: 10.34pt;">Revolution Abroad and Reform at Home</div>
+              <div class="dir-eq" style="font-size: 9.23pt;">Why did revolutions shake Europe (1830 &amp; 1848) while Britain chose gradual reform?</div>
             </td>
-            <td class="dir-date" style="padding: 5.8px 10px; font-size: 8.07pt;">1792–1848</td>
-            <td class="dir-pg" style="text-align: right; padding: 5.8px 10px; font-size: 8.87pt;">pp. 10–11</td>
+            <td class="dir-date" style="padding: 6.3px 10px; font-size: 8.14pt;">1792–1884</td>
+            <td class="dir-pg" style="text-align: right; padding: 6.3px 10px; font-size: 8.94pt;">pp. 10–11</td>
           </tr>
 
           <tr>
-            <td class="dir-code" style="padding: 5.8px 10px;"><span class="code-pill">ENQUIRY 05</span></td>
-            <td class="dir-main" style="padding: 5.8px 10px;">
-              <div class="dir-title" style="font-size: 10.17pt;">From Petitions to “Deeds, Not Words”</div>
-              <div class="dir-eq" style="font-size: 9.1pt;">Why did the Votes for Women movement split into Suffragists and Suffragettes?</div>
+            <td class="dir-code" style="padding: 6.3px 10px;"><span class="code-pill">ENQUIRY 05</span></td>
+            <td class="dir-main" style="padding: 6.3px 10px;">
+              <div class="dir-title" style="font-size: 10.34pt;">From Petitions to “Deeds, Not Words”</div>
+              <div class="dir-eq" style="font-size: 9.23pt;">Why did the Votes for Women movement split into Suffragists and Suffragettes?</div>
             </td>
-            <td class="dir-date" style="padding: 5.8px 10px; font-size: 8.07pt;">1866–1910</td>
-            <td class="dir-pg" style="text-align: right; padding: 5.8px 10px; font-size: 8.87pt;">pp. 12–13</td>
+            <td class="dir-date" style="padding: 6.3px 10px; font-size: 8.14pt;">1866–1910</td>
+            <td class="dir-pg" style="text-align: right; padding: 6.3px 10px; font-size: 8.94pt;">pp. 12–13</td>
           </tr>
 
           <tr>
-            <td class="dir-code" style="padding: 5.8px 10px;"><span class="code-pill">ENQUIRY 06</span></td>
-            <td class="dir-main" style="padding: 5.8px 10px;">
-              <div class="dir-title" style="font-size: 10.17pt;">Militancy, Martyrdom &amp; Backlash</div>
-              <div class="dir-eq" style="font-size: 9.1pt;">Did Suffragette militancy help or harm the fight for the vote?</div>
+            <td class="dir-code" style="padding: 6.3px 10px;"><span class="code-pill">ENQUIRY 06</span></td>
+            <td class="dir-main" style="padding: 6.3px 10px;">
+              <div class="dir-title" style="font-size: 10.34pt;">Militancy, Martyrdom &amp; Backlash</div>
+              <div class="dir-eq" style="font-size: 9.23pt;">Did Suffragette militancy help or harm the fight for the vote?</div>
             </td>
-            <td class="dir-date" style="padding: 5.8px 10px; font-size: 8.07pt;">1909–1914</td>
-            <td class="dir-pg" style="text-align: right; padding: 5.8px 10px; font-size: 8.87pt;">pp. 14–15</td>
+            <td class="dir-date" style="padding: 6.3px 10px; font-size: 8.14pt;">1909–1914</td>
+            <td class="dir-pg" style="text-align: right; padding: 6.3px 10px; font-size: 8.94pt;">pp. 14–15</td>
           </tr>
 
           <tr>
-            <td class="dir-code" style="padding: 5.8px 10px;"><span class="code-pill">ENQUIRY 07</span></td>
-            <td class="dir-main" style="padding: 5.8px 10px;">
-              <div class="dir-title" style="font-size: 10.17pt;">War, 1918 &amp; the Ten-Year Wait</div>
-              <div class="dir-eq" style="font-size: 9.1pt;">Why did women win partial votes in 1918 before gaining equal votes in 1928?</div>
+            <td class="dir-code" style="padding: 6.3px 10px;"><span class="code-pill">ENQUIRY 07</span></td>
+            <td class="dir-main" style="padding: 6.3px 10px;">
+              <div class="dir-title" style="font-size: 10.34pt;">War, 1918 &amp; the Ten-Year Wait</div>
+              <div class="dir-eq" style="font-size: 9.23pt;">Why did women win partial votes in 1918 before gaining equal votes in 1928?</div>
             </td>
-            <td class="dir-date" style="padding: 5.8px 10px; font-size: 8.07pt;">1914–1928</td>
-            <td class="dir-pg" style="text-align: right; padding: 5.8px 10px; font-size: 8.87pt;">pp. 16–17</td>
+            <td class="dir-date" style="padding: 6.3px 10px; font-size: 8.14pt;">1914–1928</td>
+            <td class="dir-pg" style="text-align: right; padding: 6.3px 10px; font-size: 8.94pt;">pp. 16–17</td>
           </tr>
           </tbody>
         </table>
@@ -1208,7 +1216,7 @@
         
       <div class="ref-term-row" style="padding: 12px 10px;">
         <span class="ref-term-k">Ancien Régime &amp; Third Estate</span>
-        <span class="ref-term-v" style="font-size: 10.6pt; line-height: 1.48;">France’s pre-1789 society in which 98% of commoners carried royal, church, and noble tax burdens.</span>
+        <span class="ref-term-v" style="font-size: 10.6pt; line-height: 1.48;">France’s pre-1789 society in which commoners (98% of the population) carried royal, church, and noble tax burdens.</span>
       </div>
 
       <div class="ref-term-row" style="padding: 12px 10px;">
@@ -1223,7 +1231,7 @@
 
       <div class="ref-term-row" style="padding: 12px 10px;">
         <span class="ref-term-k">Great Reform Act (1832)</span>
-        <span class="ref-term-v" style="font-size: 10.6pt; line-height: 1.48;">Scraped rotten boroughs for wealthy men while inserting “male person” into British law, banning women nationally.</span>
+        <span class="ref-term-v" style="font-size: 10.6pt; line-height: 1.48;">Scrapped rotten boroughs for wealthy men while inserting “male person” into British law, banning women nationally.</span>
       </div>
 
       <div class="ref-term-row" style="padding: 12px 10px;">
@@ -1576,9 +1584,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">KEY STAGE 3 HISTORY · AGE OF REVOLUTIONS &amp; VOTES FOR WOMEN (1789–1928)</div>
-          <h2 class="hdr-h2">The Fall of the Old Regime — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">The Fall of the Old Regime — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">20 June 1789</div>
+        <div class="hdr-dt" style="background: var(--navy);">20 June–5 Oct 1789</div>
       </div>
     </div>
 
@@ -1740,7 +1748,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">KEY STAGE 3 HISTORY · AGE OF REVOLUTIONS &amp; VOTES FOR WOMEN (1789–1928)</div>
-          <h2 class="hdr-h2">Liberty, Equality and the Terror — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Liberty, Equality and the Terror — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1793–1794</div>
       </div>
@@ -1774,7 +1782,7 @@
               <p class="prose-p" style="font-size: 13.9pt; line-height: 1.71; margin-bottom: 9.4px;">Charlotte Corday slipped beside fiery writer <strong>Jean-Paul Marat</strong> in his bath on 13 July 1793, stabbing him to stop the bloodshed. Artist Jacques-Louis David quickly painted Marat like a calm saint, sparking wild fury across Paris.</p>
 <p class="prose-p" style="font-size: 13.9pt; line-height: 1.71; margin-bottom: 0px;">Over twelve dark months, Paris courts sent around seventeen thousand people to the blade. Queen Marie Antoinette, feminist <strong>Olympe de Gouges</strong>, and rival Jacobins all died. Fearful deputies finally turned and executed <strong>Robespierre</strong> himself in <strong>July 1794</strong>.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.9pt;"><strong>4.</strong> Why did Paris courts turn against Marat, feminists, and Robespierre?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.9pt;"><strong>4.</strong> Why did revolutionary violence claim Marat, feminists, and Robespierre?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
@@ -1904,7 +1912,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">KEY STAGE 3 HISTORY · AGE OF REVOLUTIONS &amp; VOTES FOR WOMEN (1789–1928)</div>
-          <h2 class="hdr-h2">Napoleon Bonaparte — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Napoleon Bonaparte — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1805–1815</div>
       </div>
@@ -1975,7 +1983,7 @@
           <div class="hdr-kt">KEY STAGE 3 HISTORY · AGE OF REVOLUTIONS &amp; VOTES FOR WOMEN (1789–1928)</div>
           <h2 class="hdr-h2">Revolution Abroad and Reform at Home</h2>
         </div>
-        <div class="hdr-dt">1792–1848</div>
+        <div class="hdr-dt">1792–1884</div>
       </div>
 
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
@@ -2068,9 +2076,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">KEY STAGE 3 HISTORY · AGE OF REVOLUTIONS &amp; VOTES FOR WOMEN (1789–1928)</div>
-          <h2 class="hdr-h2">Revolution Abroad and Reform at Home — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Revolution Abroad and Reform at Home — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1838–1884</div>
+        <div class="hdr-dt" style="background: var(--navy);">1832–1884</div>
       </div>
     </div>
 
@@ -2232,7 +2240,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">KEY STAGE 3 HISTORY · AGE OF REVOLUTIONS &amp; VOTES FOR WOMEN (1789–1928)</div>
-          <h2 class="hdr-h2">From Petitions to “Deeds, Not Words” — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">From Petitions to “Deeds, Not Words” — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1903–1910</div>
       </div>
@@ -2279,7 +2287,7 @@
             <div class="block-prose">
               <p class="prose-p" style="font-size: 13.7pt; line-height: 1.71; margin-bottom: 9.4px;">Suffragettes paused protests through 1910, hoping cross-party MPs would pass a compromise <strong>Conciliation Bill</strong>. Instead, Prime Minister <strong>Herbert Asquith</strong> dropped the bill and called an election, crushing hopes in one afternoon.</p>
 <p class="prose-p" style="font-size: 13.7pt; line-height: 1.71; margin-bottom: 9.4px;">On <strong>18 November 1910</strong>, three hundred angry women marched to Parliament on <strong>Black Friday</strong>. Police and hostile men battered marchers for six brutal hours. Trust snapped that night, driving militants to attack property next.</p>
-<p class="prose-p" style="font-size: 13.7pt; line-height: 1.71; margin-bottom: 0px;">Forty years of unanswered petitions had already split lawful Suffragists from impatient Suffragettes. Now, after Asquith’s broken promise and Black Friday’s police blows, militants turned toward smashed windows, prison fasts, and fiercer clashes ahead.</p>
+<p class="prose-p" style="font-size: 13.7pt; line-height: 1.71; margin-bottom: 0px;">Forty years of unanswered petitions had already split lawful Suffragists from impatient Suffragettes. Now, after Asquith’s broken promise and Black Friday’s police blows, militants turned towards smashed windows, prison fasts, and fiercer clashes ahead.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.7pt;"><strong>5.</strong> Why did Black Friday and the failed 1910 Conciliation Bill end trust?</div>
           </div>
@@ -2372,7 +2380,7 @@
             
             <div class="block-prose">
               <p class="prose-p" style="font-size: 15.2pt; line-height: 1.93; margin-bottom: 18px;">Behind locked iron doors in Holloway Jail, artist Marion Wallace Dunlop refused food in July 1909. She began the Suffragette <strong>hunger strike</strong> after warders denied her political-prisoner status and kept her with common thieves.</p>
-<p class="prose-p" style="font-size: 15.2pt; line-height: 1.93; margin-bottom: 0px;">Ministers hit back with brutal <strong>force-feeding</strong>. Guards pinned fasting women down while doctors forced rubber tubes into throats or noses. Noblewoman <strong>Constance Lytton</strong> disguised herself as poor seamstress “Jane Warton,” exposing cruel treatment inside cells.</p>
+<p class="prose-p" style="font-size: 15.2pt; line-height: 1.93; margin-bottom: 0px;">Ministers hit back with brutal <strong>force-feeding</strong>. Guards pinned fasting women down while doctors forced rubber tubes into throats or noses. Noblewoman <strong>Constance Lytton</strong> disguised herself as poor seamstress “Jane Warton”, exposing cruel treatment inside cells.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 15.2pt;"><strong>2.</strong> What did force-feeding and Constance Lytton expose inside jails?</div>
           </div>
@@ -2396,9 +2404,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">KEY STAGE 3 HISTORY · AGE OF REVOLUTIONS &amp; VOTES FOR WOMEN (1789–1928)</div>
-          <h2 class="hdr-h2">Militancy, Martyrdom &amp; Backlash — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Militancy, Martyrdom &amp; Backlash — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1913–1914</div>
+        <div class="hdr-dt" style="background: var(--navy);">1912–1914</div>
       </div>
     </div>
 
@@ -2538,7 +2546,7 @@
               <p class="prose-p" style="font-size: 15.2pt; line-height: 1.96; margin-bottom: 26px;">Older books called 1918 a simple thank-you gift for war work, yet modern scholars point to harder practical causes. Old voting laws blocked returning troops who left home to fight, forcing MPs to pass a Soldier Bill.</p>
 <p class="prose-p" style="font-size: 15.2pt; line-height: 1.96; margin-bottom: 0px;">At the same time, <strong>Sylvia Pankhurst</strong> split from her mother to lead East London working mothers. Watching dock strikes and Russia’s 1917 revolt, anxious ministers judged calm reform much safer than post-war unrest.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 15.2pt;"><strong>2.</strong> What other forces besides war work pushed MPs toward reform in 1917?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 15.2pt;"><strong>2.</strong> What other forces besides war work pushed MPs towards reform in 1917?</div>
           </div>
       </div>
     </div>
@@ -2560,7 +2568,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">KEY STAGE 3 HISTORY · AGE OF REVOLUTIONS &amp; VOTES FOR WOMEN (1789–1928)</div>
-          <h2 class="hdr-h2">War, 1918 &amp; the Ten-Year Wait — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">War, 1918 &amp; the Ten-Year Wait — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1918–1928</div>
       </div>
@@ -2629,13 +2637,13 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">KEY STAGE 3 HISTORY · AGE OF REVOLUTIONS &amp; VOTES FOR WOMEN (1789–1928) · ESSENTIAL VOCABULARY BANK</div>
-          <h2>Specification Terminology &amp; Core Concepts Bank</h2>
+          <h2>Key Historical Vocabulary &amp; Core Concepts</h2>
         </div>
         <div class="subpage-pill">1789–1928</div>
       </div>
 
       <div class="quiz-inst">
-        <b>Precision Exam Vocabulary:</b> Deploy these 14 high-tariff historical concepts accurately in classroom discussion and extended analytical writing.
+        <b>Key Historical Vocabulary:</b> Use these 14 historical terms accurately in class discussion and extended analytical writing.
       </div>
 
       <div class="vocab-grid">
@@ -2685,7 +2693,7 @@
           <span class="vocab-word">Census Boycott</span>
           <span class="vocab-loc">Enquiry 6</span>
         </div>
-        <p class="vocab-def" style="font-size: 10.6pt; line-height: 1.48;">April 1911 protest when thousands of women stayed out all night or refused census forms: “No vote, no count.”</p>
+        <p class="vocab-def" style="font-size: 10.6pt; line-height: 1.48;">April 1911 protest when thousands of women stayed out all night or refused census forms: “No vote, no census.”</p>
       </div>
 
       <div class="vocab-card" style="padding: 12px 10px;">
@@ -2749,7 +2757,7 @@
           <span class="vocab-word">Sylvia Pankhurst</span>
           <span class="vocab-loc">Enquiry 7</span>
         </div>
-        <p class="vocab-def" style="font-size: 10.6pt; line-height: 1.48;">Emmeline’s youngest daughter, who broke with WSPU truce to campaign tirelessly for working-class East London mothers.</p>
+        <p class="vocab-def" style="font-size: 10.6pt; line-height: 1.48;">Emmeline’s second daughter, who broke with WSPU truce to campaign tirelessly for working-class East London mothers.</p>
       </div>
       </div>
     </div>
@@ -2769,7 +2777,7 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">KEY STAGE 3 HISTORY · AGE OF REVOLUTIONS &amp; VOTES FOR WOMEN (1789–1928) · ACTIVE RECALL</div>
-          <h2>Master Knowledge Retrieval Quiz · Part I (Questions 1–20)</h2>
+          <h2>Master Knowledge Retrieval Quiz · Part I <span style="white-space:nowrap;">(Questions 1–20)</span></h2>
         </div>
         <div class="subpage-pill">Partner / Solo</div>
       </div>
@@ -2796,7 +2804,7 @@
             <span class="quiz-card-loc">pp. 6–7</span>
           </div>
           <ol class="quiz-ol" start="6" style="font-size: 11.35pt; line-height: 1.54;">
-            <li style="margin-bottom: 5.9px;">Where was Louis XVI captured trying to flee France in June 1791?</li><li style="margin-bottom: 5.9px;">Who wrote the Declaration of the Rights of Woman in September 1791?</li><li style="margin-bottom: 5.9px;">With which two monarchs did France go to war in April 1792?</li><li style="margin-bottom: 5.9px;">How did the flight to Varennes alter ordinary townsfolk’s view of Louis XVI?</li><li style="margin-bottom: 0px;">Why were Parisian working rebels nicknamed “sans-culottes”?</li>
+            <li style="margin-bottom: 5.9px;">Where was Louis XVI captured trying to flee France in June 1791?</li><li style="margin-bottom: 5.9px;">Who wrote the Declaration of the Rights of Woman in September 1791?</li><li style="margin-bottom: 5.9px;">With which two monarchs did France go to war in April 1792?</li><li style="margin-bottom: 5.9px;">How did the June 1791 escape attempt alter ordinary townsfolk’s view of Louis XVI?</li><li style="margin-bottom: 0px;">Why were Parisian working rebels nicknamed “sans-culottes”?</li>
           </ol>
         </div>
 
@@ -2816,9 +2824,10 @@
             <span class="quiz-card-loc">pp. 10–11</span>
           </div>
           <ol class="quiz-ol" start="16" style="font-size: 11.35pt; line-height: 1.54;">
-            <li style="margin-bottom: 5.9px;">Who wrote Rights of Woman in 1792 backing girls’ schooling and women’s rights?</li><li style="margin-bottom: 5.9px;">Which king sparked Paris’s July 1830 revolution by shutting newspapers and stripping votes?</li><li style="margin-bottom: 5.9px;">Which groups united behind Paris street barricades to drive Charles X abroad in July 1830?</li><li style="margin-bottom: 5.9px;">Under which banned national symbol did Paris street fighters pile barricades in July 1830?</li><li style="margin-bottom: 0px;">What happened at Peterloo in Manchester on 16 August 1819?</li>
+            <li style="margin-bottom: 5.9px;">Who wrote Rights of Woman in 1792 backing girls’ schooling and women’s rights?</li><li style="margin-bottom: 5.9px;">Which king sparked Paris’s July 1830 revolution by shutting newspapers and stripping votes?</li><li style="margin-bottom: 5.9px;">Which groups united behind Paris street barricades to drive the king abroad in July 1830?</li><li style="margin-bottom: 5.9px;">Under which banned national symbol did Paris street fighters pile barricades in July 1830?</li><li style="margin-bottom: 0px;">What happened at Peterloo in Manchester on 16 August 1819?</li>
           </ol>
         </div>
+        
       </div>
     </div>
 
@@ -2837,7 +2846,7 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">KEY STAGE 3 HISTORY · AGE OF REVOLUTIONS &amp; VOTES FOR WOMEN (1789–1928) · ACTIVE RECALL</div>
-          <h2>Master Knowledge Retrieval Quiz · Part II (Questions 21–35)</h2>
+          <h2>Master Knowledge Retrieval Quiz · Part II <span style="white-space:nowrap;">(Q21–35)</span></h2>
         </div>
         <div class="subpage-pill">Partner / Solo</div>
       </div>
@@ -2864,7 +2873,7 @@
             <span class="quiz-card-loc">pp. 14–15</span>
           </div>
           <ol class="quiz-ol" start="26" style="font-size: 11.35pt; line-height: 1.54;">
-            <li style="margin-bottom: 5.9px;">What protest did thousands of suffragettes stage on night of 2 April 1911?</li><li style="margin-bottom: 5.9px;">On which date did thousands launch the “No vote, no census” Census Boycott?</li><li style="margin-bottom: 5.9px;">Who taught thirty women jiu-jitsu to shield Emmeline Pankhurst from police?</li><li style="margin-bottom: 5.9px;">What targets did secret WSPU teams strike when another bill failed in 1912?</li><li style="margin-bottom: 0px;">Where did women walk all night on 2 April 1911 during the Census Boycott?</li>
+            <li style="margin-bottom: 5.9px;">What night-time protest did thousands of suffragettes stage against the government count in April 1911?</li><li style="margin-bottom: 5.9px;">On which date in 1911 did suffragettes stage their overnight “No vote, no census” protest?</li><li style="margin-bottom: 5.9px;">Who taught thirty women jiu-jitsu to shield Emmeline Pankhurst from police?</li><li style="margin-bottom: 5.9px;">What targets did secret WSPU teams strike when another bill failed in 1912?</li><li style="margin-bottom: 0px;">Where in London did suffragettes gather overnight to avoid being counted at home in April 1911?</li>
           </ol>
         </div>
 
@@ -2877,6 +2886,7 @@
             <li style="margin-bottom: 5.9px;">How did the NUWSS and WSPU react when war broke out in August 1914?</li><li style="margin-bottom: 5.9px;">Why were wartime shell workers nicknamed “Canary Girls”?</li><li style="margin-bottom: 5.9px;">Roughly how many women ran buses, banks, farms, and shell plants during WWI?</li><li style="margin-bottom: 5.9px;">What old excuse against women’s votes did wartime factory and farm work shatter?</li><li style="margin-bottom: 0px;">Why did old British voting rules force MPs to pass a new law around 1917?</li>
           </ol>
         </div>
+        
       </div>
     </div>
 

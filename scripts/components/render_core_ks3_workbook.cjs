@@ -453,13 +453,16 @@ function getCoreKs3Css(localFontsCss) {
     /* v2 Readability Lift Overrides for Shared Lesson Notes & Write-Up Components */
     .kc-enquiry { font-size: 9.1pt !important; line-height: 1.22 !important; }
     .kc-roadmap-row { font-size: 9.0pt !important; line-height: 1.22 !important; padding: 2.2px 0 !important; }
-    .kc-rm-date { font-size: 8.2pt !important; width: 88px !important; white-space: nowrap; flex-shrink: 0; }
-    .kc-rm-ref { font-size: 8.4pt !important; width: 32px !important; }
-    .kc-vocab-item { font-size: 9.0pt !important; }
+    .kc-rm-date { font-size: 8.0pt !important; min-width: 82px !important; width: auto !important; max-width: 155px !important; white-space: nowrap; flex-shrink: 0; padding-right: 6px; }
+    .kc-rm-ref { font-size: 8.2pt !important; min-width: 30px !important; width: auto !important; white-space: nowrap; flex-shrink: 0; padding-right: 3px; }
+    .kc-roadmap-row { gap: 4px !important; }
+    .kc-vocab-grid { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; gap: 3px 8px !important; }
+    .kc-vocab-item { font-size: 8.4pt !important; line-height: 1.16 !important; white-space: normal !important; overflow: visible !important; text-overflow: clip !important; align-items: flex-start !important; min-width: 0; overflow-wrap: break-word; }
+    .kc-vocab-box { margin-top: 2px; }
     .kc-model-cue { font-size: 8.2pt !important; font-weight: 800; }
     .kc-model-note { font-size: 8.9pt !important; }
     .kew-connectives { font-size: 9.0pt !important; line-height: 1.32 !important; padding: 4.5px 8px !important; }
-    .kew-selfcheck { font-size: 9.0pt !important; padding-top: 4px !important; border-top: none !important; }
+    .kew-selfcheck { font-size: 9.0pt !important; padding-top: 4px !important; border-top: none !important; display: flex !important; flex-wrap: wrap !important; gap: 4px 14px !important; }
   `;
 }
 
@@ -635,7 +638,7 @@ function renderCoreLessonNotesVerso(cfg, unitConfig) {
               <span class="kc-badge">Enquiry ${numPad}</span>
               <span class="kc-kicker-meta">${esc(unitConfig.versoKickerMeta)}</span>
             </div>
-            <h2 class="kc-title">${esc(cfg.title)}</h2>
+            <h2 class="kc-title">${esc(cfg.title).replace(/(\((?:c\.\s*)?(?:AD\s*)?\d{1,4}[–\-](?:\d{1,4}|Present)\))/gi, '<span style="white-space:nowrap;">$1</span>')}</h2>
             <div class="kc-enquiry" data-pupil-text="true">${esc(cfg.enquiry)}</div>
           </div>
           ${renderVersoLessonQr({
@@ -756,7 +759,7 @@ function renderCentrepieceSourceHalo(haloCfg, cfg, unitConfig) {
                <tr>
                  <td style="width: 62mm; font-weight: 900; font-size: 9.0pt;">
                    <div>${esc(rw.clue)}</div>
-                   <div style="font-weight: 600; font-size: 9.0pt; line-height: 1.2;">${esc(rw.prompt)}</div>
+                   <div style="font-weight: 600; font-size: 9.0pt; line-height: 1.2;">${esc(rw.prompt || "")}</div>
                  </td>
                  <td class="line-cell">${renderRuledLines(Number(rw.lines) || 2, false)}</td>
                </tr>`,
@@ -1178,7 +1181,7 @@ function renderCoreTaskBody(cfg, unitConfig) {
             (item) => `
           <div style="border-top: 2.5px solid #000000; padding-top: 4px;">
             <div data-pupil-text="true" style="font-size: 9.0pt; font-weight: 900; text-transform: uppercase;">${esc(item.label)}</div>
-            <div data-pupil-text="true" style="font-size: 9.0pt; font-weight: 700; border-bottom: 0.9px solid #000000; padding-bottom: 2px; margin-bottom: 4px;">${esc(item.author)}</div>
+            <div data-pupil-text="true" style="font-size: 9.0pt; font-weight: 700; border-bottom: 0.9px solid #000000; padding-bottom: 2px; margin-bottom: 4px;">${esc(item.author || item.citation || "")}</div>
             <div data-pupil-text="true" class="core-extract-lora" style="font-size: 9.5pt; line-height: 1.38;">${esc(item.text || item.quote || '')}</div>
           </div>`,
           )
@@ -1200,7 +1203,7 @@ function renderCoreTaskBody(cfg, unitConfig) {
                 (rw) => `
               <tr>
                 <td>
-                  <div style="font-weight: 900; font-size: 9.1pt;">${esc(rw.dim)}</div>
+                  <div style="font-weight: 900; font-size: 9.1pt;">${esc(rw.dim || rw.label || rw.criterion || "")}</div>
                   <div style="font-size: 8.6pt; font-weight: 600; line-height: 1.22;">${esc(rw.prompt)}</div>
                 </td>
                 <td class="line-cell">${renderRuledLines(Number(rw.lines || r.auditLineRows) || (!r.bottomSource && !hasFactorBar ? 3 : 2), false)}</td>
@@ -1716,11 +1719,11 @@ function renderCoreMuseumFinalePage(col, pageNum, totalPages, unitId) {
     : '';
 
   const auditItemsHtml = col.exhibits
-    .map((ex) => {
-      const refTag = ex.lessonLink ? ex.lessonLink.split('·')[0].trim() : `Find #${ex.tier}`;
+    .map((ex, idx) => {
+      const refTag = ex.lessonLink ? ex.lessonLink.split('·')[0].trim() : `Object #${idx + 1}`;
       return `
         <div data-pupil-text="true" style="display: flex; align-items: baseline; gap: 5px; font-size: 9.0pt; line-height: 1.28; color: #000000;">
-          <span style="white-space: nowrap;">&#9744; <strong>Find #${ex.tier}</strong> (${esc(refTag)}):</span>
+          <span style="white-space: nowrap;">&#9744; <strong>Object #${idx + 1}</strong> (${esc(refTag)}):</span>
           <span style="flex: 1; border-bottom: 0.85px solid #000000; min-width: 24mm; height: 3.4mm;"></span>
         </div>`;
     })
@@ -1809,7 +1812,7 @@ function renderCoreMuseumFinalePage(col, pageNum, totalPages, unitId) {
           <span>&#9744; Explained what ${esc((deb && deb.writtenRecordsTerm) || (unitId === 'first_british_empire' ? 'charters' : 'official records'))} miss</span>
           <span>&#9744; Noted 1 evidence limit</span>
         </div>
-        ${renderCoreFooterStrip(pageNum, `${col.title} • The Unexpected Museum: Material Culture Finale.`, totalPages)}
+        ${renderCoreFooterStrip(pageNum, /^The Unexpected Museum/i.test(String(col.title || '')) ? `${col.title} • Material Culture Finale.` : `${col.title} • The Unexpected Museum: Material Culture Finale.`, totalPages)}
       </div>
     </div>
   </div>`;
@@ -2124,7 +2127,7 @@ function buildCoreKs3Html(unitConfig) {
       stage: sIdx + 1,
       dates: st.date || st.dates || '',
       title: st.title || `Stage ${sIdx + 1}`,
-      paraRef: st.paraRef || st.para_ref || `[${num}.${sIdx + 1}]`,
+      paraRef: `[${num}.${sIdx + 1}]`,
       question: st.questionHeading || st.question || st.heading || '',
     }));
     const task0 = (lesson.tasks || [])[0] || {};

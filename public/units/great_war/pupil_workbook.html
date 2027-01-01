@@ -548,16 +548,21 @@
     .kc-rm-ref {
       font-weight: 900;
       color: #000000;
-      width: 24px;
+      min-width: 26px;
+      width: auto;
       flex-shrink: 0;
+      white-space: nowrap;
     }
     .kc-rm-date {
       font-weight: 800;
       font-size: 7.1pt;
       color: #000000;
-      width: 74px;
+      min-width: 74px;
+      width: auto;
+      max-width: 155px;
       flex-shrink: 0;
       white-space: nowrap;
+      padding-right: 6px;
     }
     .kc-rm-q {
       font-weight: 700;
@@ -676,11 +681,13 @@
     }
     .kc-vocab-item {
       display: flex;
-      align-items: center;
+      align-items: flex-start;
       gap: 4px;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
+      white-space: normal;
+      overflow: visible;
+      text-overflow: clip;
+      min-width: 0;
+      overflow-wrap: break-word;
     }
     .kc-vocab-box {
       display: inline-block;
@@ -1407,13 +1414,16 @@
     /* v2 Readability Lift Overrides for Shared Lesson Notes & Write-Up Components */
     .kc-enquiry { font-size: 9.1pt !important; line-height: 1.22 !important; }
     .kc-roadmap-row { font-size: 9.0pt !important; line-height: 1.22 !important; padding: 2.2px 0 !important; }
-    .kc-rm-date { font-size: 8.2pt !important; width: 88px !important; white-space: nowrap; flex-shrink: 0; }
-    .kc-rm-ref { font-size: 8.4pt !important; width: 32px !important; }
-    .kc-vocab-item { font-size: 9.0pt !important; }
+    .kc-rm-date { font-size: 8.0pt !important; min-width: 82px !important; width: auto !important; max-width: 155px !important; white-space: nowrap; flex-shrink: 0; padding-right: 6px; }
+    .kc-rm-ref { font-size: 8.2pt !important; min-width: 30px !important; width: auto !important; white-space: nowrap; flex-shrink: 0; padding-right: 3px; }
+    .kc-roadmap-row { gap: 4px !important; }
+    .kc-vocab-grid { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; gap: 3px 8px !important; }
+    .kc-vocab-item { font-size: 8.4pt !important; line-height: 1.16 !important; white-space: normal !important; overflow: visible !important; text-overflow: clip !important; align-items: flex-start !important; min-width: 0; overflow-wrap: break-word; }
+    .kc-vocab-box { margin-top: 2px; }
     .kc-model-cue { font-size: 8.2pt !important; font-weight: 800; }
     .kc-model-note { font-size: 8.9pt !important; }
     .kew-connectives { font-size: 9.0pt !important; line-height: 1.32 !important; padding: 4.5px 8px !important; }
-    .kew-selfcheck { font-size: 9.0pt !important; padding-top: 4px !important; border-top: none !important; }
+    .kew-selfcheck { font-size: 9.0pt !important; padding-top: 4px !important; border-top: none !important; display: flex !important; flex-wrap: wrap !important; gap: 4px 14px !important; }
   
   </style>
 </head>
@@ -1609,7 +1619,7 @@
               <span class="kc-badge">Enquiry 01</span>
               <span class="kc-kicker-meta">Key Stage 3 History • Causes of the Great War (1871–1914)</span>
             </div>
-            <h2 class="kc-title">German Unification, Franco-Prussian War &amp; Bismarck (1871–1890)</h2>
+            <h2 class="kc-title">German Unification, Franco-Prussian War &amp; Bismarck <span style="white-space:nowrap;">(1871–1890)</span></h2>
             <div class="kc-enquiry" data-pupil-text="true">How did German unification in 1871 unsettle the balance of power in Europe?</div>
           </div>
           
@@ -1898,7 +1908,7 @@
               <span class="kc-badge">Enquiry 02</span>
               <span class="kc-kicker-meta">Key Stage 3 History • Causes of the Great War (1871–1914)</span>
             </div>
-            <h2 class="kc-title">Imperial Rivalry, the Scramble for Africa &amp; the Moroccan Crises (1884–1911)</h2>
+            <h2 class="kc-title">Imperial Rivalry, the Scramble for Africa &amp; the Moroccan Crises <span style="white-space:nowrap;">(1884–1911)</span></h2>
             <div class="kc-enquiry" data-pupil-text="true">How did colonial rivalry in Africa and Kaiser Wilhelm’s ambitions fuel tension?</div>
           </div>
           
@@ -2219,7 +2229,7 @@
               <span class="kc-badge">Enquiry 03</span>
               <span class="kc-kicker-meta">Key Stage 3 History • Causes of the Great War (1871–1914)</span>
             </div>
-            <h2 class="kc-title">The Anglo-German Naval Arms Race &amp; HMS Dreadnought (1898–1914)</h2>
+            <h2 class="kc-title">The Anglo-German Naval Arms Race &amp; HMS Dreadnought <span style="white-space:nowrap;">(1898–1914)</span></h2>
             <div class="kc-enquiry" data-pupil-text="true">Why did the Dreadnought battleship race poison relations between Britain and Germany?</div>
           </div>
           
@@ -2548,7 +2558,7 @@
                   1. LOOK &bull; Circle &amp; Label 3 Clues
                 </div>
                 <div data-pupil-text="true" class="core-pupil-copy" style="font-size: 9.0pt; line-height: 1.32;">
-                  <div style="margin-bottom: 3px;">&#9711; <strong>Clue 1 (White Jacket):</strong> Who stands near the centre step holding a document above tall black boots?</div><div style="margin-bottom: 3px;">&#9711; <strong>Clue 2 (Surroundings):</strong> What do the gilded arches, mirrors, and raised swords reveal about the setting?</div><div style="margin-bottom: 3px;">&#9711; <strong>Clue 3 (Left Dais):</strong> Notice how tall the crowned figure stands above the cheering princes below him.</div>
+                  <div style="margin-bottom: 3px;">&#9711; <strong>Clue 1 (White Jacket):</strong> Who stands near the centre step holding a document above tall black boots?</div><div style="margin-bottom: 3px;">&#9711; <strong>Clue 2 (Surroundings):</strong> What do the gilded arches, mirrors, and raised swords reveal about the setting?</div><div style="margin-bottom: 3px;">&#9711; <strong>Clue 3 (Left Dais):</strong> Notice how tall the bearded Emperor in dark uniform stands above the cheering princes below him.</div>
                 </div>
               </div>
 
@@ -2571,7 +2581,7 @@
           <div style="flex: 1; min-height: 0; display: flex; flex-direction: column;">
             <div data-pupil-text="true" style="font-size: 9.2pt; font-weight: 900; margin-bottom: 1px;">Step 2 Notes (Artwork A • 1871): Which visual choices celebrate Prussian power while humiliating France?</div>
             <div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div>
-            <div data-pupil-text="true" style="font-size: 9.2pt; font-weight: 900; margin: 5px 0 1px 0;">Step 3A • Hidden Tension: Using your notes on Page 2, why did staging this crowning in Versailles create lasting danger?</div>
+            <div data-pupil-text="true" style="font-size: 9.2pt; font-weight: 900; margin: 5px 0 1px 0;">Step 3A • Hidden Tension: Using your notes on Page 2, why did staging this proclamation in Versailles create lasting danger?</div>
             
             <div class="wb-ruled-stack" data-auto-fill-lines="true"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div>
           </div>
@@ -2650,7 +2660,7 @@
               <span class="kc-badge">Enquiry 04</span>
               <span class="kc-kicker-meta">Key Stage 3 History • Causes of the Great War (1871–1914)</span>
             </div>
-            <h2 class="kc-title">The Alliance Systems &amp; the Balkan Powder Keg (1879–1913)</h2>
+            <h2 class="kc-title">The Alliance Systems &amp; the Balkan Powder Keg <span style="white-space:nowrap;">(1879–1913)</span></h2>
             <div class="kc-enquiry" data-pupil-text="true">Did rival European alliances protect peace or make a wider war more likely?</div>
           </div>
           
@@ -3204,7 +3214,7 @@
             Circle 3 details on the Sarajevo street map below and draw arrows outward explaining what each reveals:
           </div>
           <div data-pupil-text="true" class="core-pupil-copy" style="margin-top: 3px; display: flex; flex-wrap: wrap; gap: 4px 12px;">
-         <span>&#9711; <strong>1. Quay vs Side Street:</strong> Trace the riverfront road turning right by Latinski most (Latin Bridge)</span><span>&#9711; <strong>2. Clustered Markers 1–2 vs 6–8:</strong> Compare the morning bomb site left vs the stalled car spot right</span><span>&#9711; <strong>3. Corner Kerb Distance:</strong> Why could a lone gunman strike at point-blank pace by Moritz Schiller?</span>
+         <span>&#9711; <strong>1. Quay vs Side Street:</strong> Trace the riverfront road turning right by Latinski most (Latin Bridge)</span><span>&#9711; <strong>2. Clustered Markers 1–2 vs 6–8:</strong> Compare the morning bomb site left vs the stalled car spot right</span><span>&#9711; <strong>3. Corner Kerb Distance:</strong> Why could a lone gunman strike at point-blank range by Moritz Schiller?</span>
        </div>
           <div data-pupil-text="true" style="font-size: 9.0pt; font-style: italic; line-height: 1.25; margin-top: 2px; color: #000000;">
             Inspect full-size on Class Whiteboard or scan QR right to hear the Sarajevo Map Audio Tour.
@@ -3229,7 +3239,7 @@
       <div style="border-left: 3px solid #000000; padding: 1px 0 1px 9px; margin: 2px 0 6px 0;">
            <div data-pupil-text="true" style="font-size: 9.0pt; font-weight: 900; text-transform: uppercase; margin-bottom: 1.5px; color: #000000;">Paired July Crisis Dispatch • Germany’s “Blank Cheque” (6 July 1914)</div>
            <div data-pupil-text="true" class="core-extract-lora" style="font-size: 9.5pt; line-height: 1.38;">“Austria-Hungary may rely upon Germany’s full support... Even if matters should develop into a serious European war between Austria-Hungary and Russia, Vienna may feel assured that Germany will stand at her side.”</div>
-           <div data-caption="true" style="font-size: 8.4pt; font-weight: 700; font-style: italic; margin-top: 2px; color: #000000;">Chancellor Bethmann-Hollweg telegram to the Austro-Hungarian ambassador, Berlin (6 July 1914)</div>
+           <div data-caption="true" style="font-size: 8.4pt; font-weight: 700; font-style: italic; margin-top: 2px; color: #000000;">Chancellor Bethmann-Hollweg telegram to the German ambassador in Vienna (6 July 1914)</div>
          </div>
       
       
@@ -3286,27 +3296,27 @@
           <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 4px 12px;">
             
         <div data-pupil-text="true" style="display: flex; align-items: baseline; gap: 5px; font-size: 9.0pt; line-height: 1.28; color: #000000;">
-          <span style="white-space: nowrap;">&#9744; <strong>Find #1</strong> (Enquiry 1):</span>
+          <span style="white-space: nowrap;">&#9744; <strong>Object #1</strong> (Enquiry 1):</span>
           <span style="flex: 1; border-bottom: 0.85px solid #000000; min-width: 24mm; height: 3.4mm;"></span>
         </div>
         <div data-pupil-text="true" style="display: flex; align-items: baseline; gap: 5px; font-size: 9.0pt; line-height: 1.28; color: #000000;">
-          <span style="white-space: nowrap;">&#9744; <strong>Find #2</strong> (Enquiry 2):</span>
+          <span style="white-space: nowrap;">&#9744; <strong>Object #2</strong> (Enquiry 2):</span>
           <span style="flex: 1; border-bottom: 0.85px solid #000000; min-width: 24mm; height: 3.4mm;"></span>
         </div>
         <div data-pupil-text="true" style="display: flex; align-items: baseline; gap: 5px; font-size: 9.0pt; line-height: 1.28; color: #000000;">
-          <span style="white-space: nowrap;">&#9744; <strong>Find #3</strong> (Enquiry 3):</span>
+          <span style="white-space: nowrap;">&#9744; <strong>Object #3</strong> (Enquiry 3):</span>
           <span style="flex: 1; border-bottom: 0.85px solid #000000; min-width: 24mm; height: 3.4mm;"></span>
         </div>
         <div data-pupil-text="true" style="display: flex; align-items: baseline; gap: 5px; font-size: 9.0pt; line-height: 1.28; color: #000000;">
-          <span style="white-space: nowrap;">&#9744; <strong>Find #4</strong> (Enquiry 4):</span>
+          <span style="white-space: nowrap;">&#9744; <strong>Object #4</strong> (Enquiry 4):</span>
           <span style="flex: 1; border-bottom: 0.85px solid #000000; min-width: 24mm; height: 3.4mm;"></span>
         </div>
         <div data-pupil-text="true" style="display: flex; align-items: baseline; gap: 5px; font-size: 9.0pt; line-height: 1.28; color: #000000;">
-          <span style="white-space: nowrap;">&#9744; <strong>Find #5</strong> (Enquiry 5):</span>
+          <span style="white-space: nowrap;">&#9744; <strong>Object #5</strong> (Enquiry 5):</span>
           <span style="flex: 1; border-bottom: 0.85px solid #000000; min-width: 24mm; height: 3.4mm;"></span>
         </div>
         <div data-pupil-text="true" style="display: flex; align-items: baseline; gap: 5px; font-size: 9.0pt; line-height: 1.28; color: #000000;">
-          <span style="white-space: nowrap;">&#9744; <strong>Find #6</strong> (Enquiry 5):</span>
+          <span style="white-space: nowrap;">&#9744; <strong>Object #6</strong> (Enquiry 5):</span>
           <span style="flex: 1; border-bottom: 0.85px solid #000000; min-width: 24mm; height: 3.4mm;"></span>
         </div>
           </div>
@@ -3351,7 +3361,7 @@
           <span>&#9744; Explained what official diplomatic telegrams miss</span>
           <span>&#9744; Noted 1 evidence limit</span>
         </div>
-        <div class="page-footer-strip"><span class="footer-page-num">Page 14 of 16 &bull; HistoryStep</span><span class="footer-quip">The Unexpected Museum: Six Objects of Peace &amp; Peril • The Unexpected Museum: Material Culture Finale.</span></div>
+        <div class="page-footer-strip"><span class="footer-page-num">Page 14 of 16 &bull; HistoryStep</span><span class="footer-quip">The Unexpected Museum: Six Objects of Peace &amp; Peril • Material Culture Finale.</span></div>
       </div>
     </div>
   </div>
@@ -3458,7 +3468,7 @@
             </div>
             <div class="kbc-enq-q">How did German unification in 1871 unsettle the balance of power in Europe?</div>
             <div class="kbc-signoff">
-              <span class="kbc-story-tag">&#9744; Story: <em>The Sleepwalkers</em></span>
+              <span class="kbc-story-tag">&#9744; Story: <em>&ldquo;The Sleepwalkers&rdquo;</em></span>
               <span class="kbc-sep">|</span>
               <span class="kbc-quiz-cell">Quiz: <strong>&nbsp;&nbsp;&nbsp;/3</strong></span>
               <span class="kbc-sep">|</span>
@@ -3507,7 +3517,7 @@
             </div>
             <div class="kbc-enq-q">How did colonial rivalry in Africa and Kaiser Wilhelm’s ambitions fuel tension?</div>
             <div class="kbc-signoff">
-              <span class="kbc-story-tag">&#9744; Story: <em>Heart of Darkness</em></span>
+              <span class="kbc-story-tag">&#9744; Story: <em>&ldquo;Heart of Darkness&rdquo;</em></span>
               <span class="kbc-sep">|</span>
               <span class="kbc-quiz-cell">Quiz: <strong>&nbsp;&nbsp;&nbsp;/3</strong></span>
               <span class="kbc-sep">|</span>
@@ -3556,7 +3566,7 @@
             </div>
             <div class="kbc-enq-q">Why did the Dreadnought battleship race poison relations between Britain and Germany?</div>
             <div class="kbc-signoff">
-              <span class="kbc-story-tag">&#9744; Story: <em>The Riddle of the Sands</em></span>
+              <span class="kbc-story-tag">&#9744; Story: <em>&ldquo;The Riddle of the Sands&rdquo;</em></span>
               <span class="kbc-sep">|</span>
               <span class="kbc-quiz-cell">Quiz: <strong>&nbsp;&nbsp;&nbsp;/3</strong></span>
               <span class="kbc-sep">|</span>
@@ -3605,7 +3615,7 @@
             </div>
             <div class="kbc-enq-q">Did rival European alliances protect peace or make a wider war more likely?</div>
             <div class="kbc-signoff">
-              <span class="kbc-story-tag">&#9744; Story: <em>Wrong Turn in Sarajevo</em></span>
+              <span class="kbc-story-tag">&#9744; Story: <em>&ldquo;Wrong Turn in Sarajevo&rdquo;</em></span>
               <span class="kbc-sep">|</span>
               <span class="kbc-quiz-cell">Quiz: <strong>&nbsp;&nbsp;&nbsp;/3</strong></span>
               <span class="kbc-sep">|</span>
@@ -3654,7 +3664,7 @@
             </div>
             <div class="kbc-enq-q">Why did one assassination in Sarajevo trigger a world war within five weeks?</div>
             <div class="kbc-signoff">
-              <span class="kbc-story-tag">&#9744; Story: <em>Brooke vs Sassoon</em></span>
+              <span class="kbc-story-tag">&#9744; Story: <em>&ldquo;Brooke vs Sassoon&rdquo;</em></span>
               <span class="kbc-sep">|</span>
               <span class="kbc-quiz-cell">Quiz: <strong>&nbsp;&nbsp;&nbsp;/3</strong></span>
               <span class="kbc-sep">|</span>

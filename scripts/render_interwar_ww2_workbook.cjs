@@ -159,7 +159,7 @@ const IWW2_CONFIG = {
   versoKickerMeta: 'Key Stage 3 History • Interwar Dictatorships & WWII (1919–1945)',
   overviewHeading: 'Why Did Europe’s Peace Collapse Into Global War?',
   secondOverviewPara:
-    'Connecting 1919 Paris to 1945’s Cold War, these six enquiries ask how ordinary civilians, codebreakers, and 2.5 million Commonwealth volunteers shaped victory.',
+    'Connecting 1919 Paris to 1945’s Cold War, these six enquiries ask how ordinary civilians, codebreakers, and 2.5 million Indian volunteers and millions more from across the Commonwealth shaped victory.',
   versoNoteRows: 23,
   showSharedWriteUpSpread: false,
   showRightPageWriteUpStrip: false,

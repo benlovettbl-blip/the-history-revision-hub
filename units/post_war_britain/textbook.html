@@ -349,7 +349,8 @@
       margin-bottom: 6px;
     }
     .subpage-num {
-      width: 60px;
+      min-width: 76px;
+      width: auto;
       background: var(--acc);
       color: #ffffff;
       border-radius: 6px;
@@ -357,25 +358,29 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 3px 2px;
+      padding: 3px 8px;
       flex-shrink: 0;
     }
-    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.08em; opacity: 0.92; }
+    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.05em; opacity: 0.92; white-space: nowrap; }
     .subpage-num span { font-size: 16.5pt; font-weight: 900; line-height: 1.1; }
     .subpage-tt {
       flex: 1;
+      min-width: 0;
       border-bottom: 3px solid var(--acc);
       padding-bottom: 3px;
     }
     .subpage-kicker {
-      font-size: 7.1pt;
+      font-size: 6.7pt;
       font-weight: 800;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.05em;
       color: var(--acc-dark);
       text-transform: uppercase;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .subpage-tt h2 {
-      font-size: 13.8pt;
+      font-size: 12.8pt;
       font-weight: 900;
       color: var(--navy);
       line-height: 1.18;
@@ -565,7 +570,7 @@
       font-weight: 900;
       letter-spacing: 0.03em;
       color: var(--acc-dark);
-      text-transform: uppercase;
+      text-transform: none;
       line-height: 1.18;
     }
     .flow-lbl {
@@ -886,7 +891,9 @@
       justify-content: flex-start;
       gap: 9px;
     }
-    .quiz-grid.quiz-grid-2col {
+    .quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) .quiz-ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; row-gap: 5px; }
+.quiz-grid.quiz-grid-2col {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
@@ -956,6 +963,7 @@
     .page-cover .dir-sub-note,
     .page-cover .dir-table th,
     .page-cover .ftr,
+    .page:last-of-type .subpage-num small { letter-spacing: 0.02em !important; white-space: nowrap !important; }
     .page:last-of-type .subpage-kicker,
     .page:last-of-type .subpage-num small,
     .page:last-of-type .quiz-e-pill,
@@ -974,7 +982,7 @@
     <div class="cover-body-wrap" style="flex: 1 1 0%; padding-bottom: 12px;">
       <div class="cover-top-bar">
         <span>HISTORYSTEP · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
-        <span>PURE NARRATIVE CLASSROOM TEXTBOOK · STAGE 1–5 EDITION</span>
+        <span>KEY STAGE 3 CLASSROOM TEXTBOOK</span>
       </div>
 
       
@@ -987,8 +995,8 @@
             <p class="cover-sub">Suffrage, The Welfare State, Windrush, Civil Rights, CND &amp; Equality Struggles</p>
           </div>
           <div class="cover-meta-pills">
-            <span class="meta-chip">6 Canonical Enquiries</span>
-            <span class="meta-chip">Stage 1–5 Aligned</span>
+            <span class="meta-chip">6 Historical Enquiries</span>
+            <span class="meta-chip">Classroom Reader</span>
             <span class="meta-chip">30 Recall Qs</span>
           </div>
         </div>
@@ -1004,7 +1012,7 @@
       <div class="cover-synopsis-card" style="">
         <div class="syn-head">
           <span class="syn-kicker">THE BIG STORY · 1897–1995</span>
-          <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
+          <span class="syn-tag">Curriculum Overview</span>
         </div>
         <p class="syn-body" style="font-size: 10.81pt;">Across the twentieth century, ordinary campaigners, wartime sacrifice, and Commonwealth migration reshaped what it meant to be a British citizen. Trace how Suffragists and Suffragettes won the vote, why 1945 voters built the NHS "from cradle to grave", how the Windrush Generation and 1963 Bristol Bus Boycott fought racial discrimination, how Cold War nuclear fear gripped British homes, and how Dagenham, Pride, Grunwick, and DAN drove equality laws from 1967 to 1995.</p>
       </div>
@@ -1012,8 +1020,8 @@
       
       <div class="cover-dir-wrap">
         <div class="dir-banner">
-          <span>CANONICAL ENQUIRY TABLE OF CONTENTS</span>
-          <span class="dir-sub-note">Two-Page Spreads · Stage 1–5 Narrative Architecture</span>
+          <span>ENQUIRY TABLE OF CONTENTS</span>
+          <span class="dir-sub-note">Two-Page Spreads · 6 Historical Enquiries</span>
         </div>
         <table class="dir-table dir-table-dense">
           <thead>
@@ -1062,7 +1070,7 @@
               <div class="dir-title" style="font-size: 11.57pt;">The 1963 Bristol Bus Boycott &amp; Race Relations Laws</div>
               <div class="dir-eq" style="font-size: 10.18pt;">How did the 1963 Bristol Bus Boycott help win Britain’s first Race Relations laws?</div>
             </td>
-            <td class="dir-date" style="padding: 9.2px 10px; font-size: 8.63pt;">1950–1968</td>
+            <td class="dir-date" style="padding: 9.2px 10px; font-size: 8.63pt;">1950s–1968</td>
             <td class="dir-pg" style="text-align: right; padding: 9.2px 10px; font-size: 9.43pt;">pp. 10–11</td>
           </tr>
 
@@ -1105,7 +1113,7 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">REFERENCE DOSSIER · KEY CAMPAIGNERS, LAWS &amp; PROTEST MOVEMENTS</div>
-          <h2>Key Figures &amp; Landmark Statutes of Modern Britain (1897–1995)</h2>
+          <h2>Key Figures &amp; Landmark Statutes of Modern Britain</h2>
         </div>
         <div class="subpage-pill">1897–1995</div>
       </div>
@@ -1177,7 +1185,7 @@
 
       <div class="ref-term-row" style="padding: 12px 10px;">
         <span class="ref-term-k">British Nationality Act 1948</span>
-        <span class="ref-term-v" style="font-size: 10.6pt; line-height: 1.48;">Recognised 800m Commonwealth subjects as Citizens of the UK and Colonies (CUKC) with free entry and votes.</span>
+        <span class="ref-term-v" style="font-size: 10.6pt; line-height: 1.48;">Created CUKC for the UK and its colonies while recognising 800m Commonwealth citizens as British subjects with free entry and votes.</span>
       </div>
 
       <div class="ref-term-row" style="padding: 12px 10px;">
@@ -1307,7 +1315,7 @@
             <span class="ms-title" style="font-size: 7.8pt;">HMT Empire Windrush Docks at Tilbury</span>
             <span class="ms-stage-tag">Enquiry 3</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Under the 1948 British Nationality Act, 492 Caribbean citizens—including RAF veterans—arrive to help rebuild Britain’s NHS, rail, and buses.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Arriving as British subjects—whose rights were confirmed by the July 1948 British Nationality Act—492 Caribbean citizens, including RAF veterans, arrive to help rebuild Britain’s NHS, rail, and buses.</p>
         </div>
       </div>
 
@@ -1393,7 +1401,7 @@
 
       <div class="ms-row">
         <div class="ms-date-col">
-          <span class="ms-date-pill">1972–1988</span>
+          <span class="ms-date-pill">1972–1985</span>
         </div>
         <div class="ms-dot-col">
           <span class="ms-dot">11</span>
@@ -1481,7 +1489,7 @@
       
       <div class="lesson-prologue">
         <span class="prologue-kicker">THE BIG PICTURE</span>
-        <p class="prologue-txt">As Victoria's reign neared its end, women in Britain paid taxes yet held no vote at all. When polite requests failed to move MPs, campaigners had to choose how far they would go.</p>
+        <p class="prologue-txt">As Victoria’s reign neared its end, women in Britain paid taxes yet held no vote at all. When polite requests failed to move MPs, campaigners had to choose how far they would go.</p>
       </div>
     </div>
 
@@ -1513,7 +1521,7 @@
               <p class="prose-p" style="font-size: 14.8pt; line-height: 1.77; margin-bottom: 14.8px;">Widow <strong>Emmeline Pankhurst</strong> met her daughters in Manchester in October 1903 to start a bolder fight. MPs had ignored polite petitions for forty years. At 62 Nelson Street, they formed the <strong>Women’s Social and Political Union</strong>, or WSPU, under the motto <strong>“Deeds, not words”</strong>.</p>
 <p class="prose-p" style="font-size: 14.8pt; line-height: 1.77; margin-bottom: 0px;">When a London paper mocked them as <strong>Suffragettes</strong>, members took the name with pride. Like a tight army, they heckled Liberal ministers, chained themselves to railings, and broke up political halls. Bold direct action kept votes for women on front pages across Britain.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.8pt;"><strong>2.</strong> Why did Emmeline Pankhurst’s WSPU adopt "Deeds, not words" in 1903?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.8pt;"><strong>2.</strong> Why did Emmeline Pankhurst’s WSPU adopt “Deeds, not words” in 1903?</div>
           </div>
       </div>
     </div>
@@ -1535,7 +1543,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">YEAR 9 HISTORY · RIGHTS, PROTEST &amp; POST-WAR BRITAIN (1897–1995)</div>
-          <h2 class="hdr-h2">Votes for Women: Suffragists, Suffragettes &amp; 1918 — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Votes for Women: Suffragists, Suffragettes &amp; 1918 — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1909–1918</div>
       </div>
@@ -1677,7 +1685,7 @@
               <p class="prose-p" style="font-size: 14.6pt; line-height: 1.75; margin-bottom: 14.2px;">Londoners queued in winter fog outside the state bookshop on Kingsway in December 1942 to buy a thick white report. Economist <strong>Sir William Beveridge</strong> had written <em>Social Insurance and Allied Services</em>. Known as the <strong>Beveridge Report</strong>, it sold over 630,000 copies to hopeful families within weeks.</p>
 <p class="prose-p" style="font-size: 14.6pt; line-height: 1.75; margin-bottom: 0px;">Beveridge urged Britain to slay <strong>five giants</strong> blocking progress: Want or poverty, Disease, Ignorance, Squalor in slum homes, and Idleness from joblessness. Paid through weekly shared insurance, his plan promised <strong>cradle to grave</strong> care for all citizens. Illness, old age, or lost work would no longer ruin families.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.6pt;"><strong>2.</strong> Which five social "giants" did Beveridge’s 1942 Report aim to defeat?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.6pt;"><strong>2.</strong> Which five social “giants” did Beveridge’s 1942 Report aim to defeat?</div>
           </div>
       </div>
     </div>
@@ -1699,7 +1707,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">YEAR 9 HISTORY · RIGHTS, PROTEST &amp; POST-WAR BRITAIN (1897–1995)</div>
-          <h2 class="hdr-h2">1945: Building the Welfare State &amp; The NHS — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">1945: Building the Welfare State &amp; The NHS — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1945–1948</div>
       </div>
@@ -1863,7 +1871,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">YEAR 9 HISTORY · RIGHTS, PROTEST &amp; POST-WAR BRITAIN (1897–1995)</div>
-          <h2 class="hdr-h2">The Empire Windrush &amp; Caribbean Pioneers — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">The Empire Windrush &amp; Caribbean Pioneers — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1948–1959</div>
       </div>
@@ -1897,7 +1905,7 @@
               <p class="prose-p" style="font-size: 13.35pt; line-height: 1.66; margin-bottom: 8.2px;">“No Blacks, No Dogs, No Irish.” Handwritten window cards bearing those words greeted Caribbean workers even though Britain badly needed their skills. With no race-bias laws in force, private landlords pushed families into cramped, damp inner-city rooms at steep rents.</p>
 <p class="prose-p" style="font-size: 13.35pt; line-height: 1.66; margin-bottom: 0px;">High-street banks also turned away Black homebuyers asking for house loans. Fighting back with local teamwork, Caribbean neighbours ran trusted <strong>pardner</strong> savings clubs. Members paid part of their weekly pay into a shared pot so one household after another could buy a home in cash.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.35pt;"><strong>4.</strong> How did Caribbean families use "pardner" schemes to beat housing bans?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.35pt;"><strong>4.</strong> How did Caribbean families use “pardner” schemes to beat housing bans?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
@@ -1934,7 +1942,7 @@
           <div class="hdr-kt">YEAR 9 HISTORY · RIGHTS, PROTEST &amp; POST-WAR BRITAIN (1897–1995)</div>
           <h2 class="hdr-h2">The 1963 Bristol Bus Boycott &amp; Race Relations Laws</h2>
         </div>
-        <div class="hdr-dt">1950–1968</div>
+        <div class="hdr-dt">1950s–1968</div>
       </div>
 
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
@@ -2027,7 +2035,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">YEAR 9 HISTORY · RIGHTS, PROTEST &amp; POST-WAR BRITAIN (1897–1995)</div>
-          <h2 class="hdr-h2">The 1963 Bristol Bus Boycott &amp; Race Relations Laws — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">The 1963 Bristol Bus Boycott &amp; Race Relations Laws — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1963–1968</div>
       </div>
@@ -2191,7 +2199,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">YEAR 9 HISTORY · RIGHTS, PROTEST &amp; POST-WAR BRITAIN (1897–1995)</div>
-          <h2 class="hdr-h2">Nuclear Fear, CND &amp; Cold War Culture in Britain — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Nuclear Fear, CND &amp; Cold War Culture in Britain — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1958–1983</div>
       </div>
@@ -2355,7 +2363,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">YEAR 9 HISTORY · RIGHTS, PROTEST &amp; POST-WAR BRITAIN (1897–1995)</div>
-          <h2 class="hdr-h2">Equal Pay, LGBTQ+, Unions &amp; Disability — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Equal Pay, LGBTQ+, Unions &amp; Disability — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1976–1995</div>
       </div>
@@ -2424,7 +2432,7 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">YEAR 9 HISTORY · RIGHTS, PROTEST &amp; POST-WAR BRITAIN (1897–1995) · ACTIVE RECALL</div>
-          <h2>Master Knowledge Retrieval Quiz (Questions 1–30)</h2>
+          <h2>Master Knowledge Retrieval Quiz <span style="white-space:nowrap;">(Questions 1–30)</span></h2>
         </div>
         <div class="subpage-pill">Partner / Solo</div>
       </div>
@@ -2433,67 +2441,68 @@
         <b>Classroom &amp; Homework Retrieval Protocol:</b> Test your partner aloud or write full-sentence answers in your exercise book using the page references shown. Zero answers are printed so this classroom textbook remains reusable all year.
       </div>
 
-      <div class="quiz-grid quiz-grid-2col" style="gap: 7.2px;">
+      <div class="quiz-grid quiz-grid-2col" style="gap: 7.4px;">
         
-        <div class="quiz-card" style="padding: 7.5px 12px;">
+        <div class="quiz-card" style="padding: 7.8px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 8.9pt;"><span class="quiz-e-pill">E1</span> Enquiry 01: Votes for Women: Suffragists, Suffragettes &amp; 1918</span>
+            <span class="quiz-card-tt" style="font-size: 8.95pt;"><span class="quiz-e-pill">E1</span> Enquiry 01: Votes for Women: Suffragists, Suffragettes &amp; 1918</span>
             <span class="quiz-card-loc">pp. 4–5</span>
           </div>
-          <ol class="quiz-ol" start="1" style="font-size: 9.2pt; line-height: 1.38;">
-            <li style="margin-bottom: 2.9px;">By what name were members of the peaceful, democratic NUWSS known?</li><li style="margin-bottom: 2.9px;">To over how many peaceful members across Great Britain did the NUWSS grow?</li><li style="margin-bottom: 2.9px;">What peaceful strategy of petitions and parliamentary lobbying did Millicent Fawcett champion?</li><li style="margin-bottom: 2.9px;">Who founded the militant Women’s Social and Political Union (WSPU) with her daughters in October 1903?</li><li style="margin-bottom: 0px;">What militant motto did members of the WSPU adopt?</li>
+          <ol class="quiz-ol" start="1" style="font-size: 9.3pt; line-height: 1.38;">
+            <li style="margin-bottom: 3px;">By what name were members of the peaceful, democratic NUWSS known?</li><li style="margin-bottom: 3px;">To over how many peaceful members across Great Britain did the NUWSS grow?</li><li style="margin-bottom: 3px;">What peaceful strategy of petitions and parliamentary lobbying did Millicent Fawcett champion?</li><li style="margin-bottom: 3px;">Who founded the militant Women’s Social and Political Union (WSPU) with her daughters in October 1903?</li><li style="margin-bottom: 0px;">What militant motto did members of the WSPU adopt?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 7.5px 12px;">
+        <div class="quiz-card" style="padding: 7.8px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 8.9pt;"><span class="quiz-e-pill">E2</span> Enquiry 02: 1945: Building the Welfare State &amp; The NHS</span>
+            <span class="quiz-card-tt" style="font-size: 8.95pt;"><span class="quiz-e-pill">E2</span> Enquiry 02: 1945: Building the Welfare State &amp; The NHS</span>
             <span class="quiz-card-loc">pp. 6–7</span>
           </div>
-          <ol class="quiz-ol" start="6" style="font-size: 9.2pt; line-height: 1.38;">
-            <li style="margin-bottom: 2.9px;">What was the codename of the September 1939 evacuation of urban children and mothers to rural areas?</li><li style="margin-bottom: 2.9px;">How many city children and mothers were evacuated to the countryside in September 1939?</li><li style="margin-bottom: 2.9px;">What signs of urban child poverty shocked affluent rural host families during the 1939 evacuation?</li><li style="margin-bottom: 2.9px;">How did Second World War home-front experiences build support for a fairer post-war welfare system?</li><li style="margin-bottom: 0px;">Which civil servant published the landmark report Social Insurance and Allied Services in December 1942?</li>
+          <ol class="quiz-ol" start="6" style="font-size: 9.3pt; line-height: 1.38;">
+            <li style="margin-bottom: 3px;">What was the codename of the September 1939 evacuation of urban children and mothers to rural areas?</li><li style="margin-bottom: 3px;">How many city children and mothers were evacuated to the countryside in September 1939?</li><li style="margin-bottom: 3px;">What signs of urban child poverty shocked affluent rural host families during the 1939 evacuation?</li><li style="margin-bottom: 3px;">How did Second World War home-front experiences build support for a fairer post-war welfare system?</li><li style="margin-bottom: 0px;">Which civil servant published the landmark report Social Insurance and Allied Services in December 1942?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 7.5px 12px;">
+        <div class="quiz-card" style="padding: 7.8px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 8.9pt;"><span class="quiz-e-pill">E3</span> Enquiry 03: The Empire Windrush &amp; Caribbean Pioneers</span>
+            <span class="quiz-card-tt" style="font-size: 8.95pt;"><span class="quiz-e-pill">E3</span> Enquiry 03: The Empire Windrush &amp; Caribbean Pioneers</span>
             <span class="quiz-card-loc">pp. 8–9</span>
           </div>
-          <ol class="quiz-ol" start="11" style="font-size: 9.2pt; line-height: 1.38;">
-            <li style="margin-bottom: 2.9px;">Why did Britain face severe domestic worker shortages across vital industries after 1945?</li><li style="margin-bottom: 2.9px;">Why did British public employers actively recruit Commonwealth workers in 1948?</li><li style="margin-bottom: 2.9px;">What physical wartime destruction across British cities required millions of workers to clear and rebuild?</li><li style="margin-bottom: 2.9px;">What sharp gap existed between Commonwealth newcomers’ legal status in 1948 and their treatment in 1950s Britain?</li><li style="margin-bottom: 0px;">What shared legal citizenship status did the British Nationality Act 1948 create?</li>
+          <ol class="quiz-ol" start="11" style="font-size: 9.3pt; line-height: 1.38;">
+            <li style="margin-bottom: 3px;">Why did Britain face severe domestic worker shortages across vital industries after 1945?</li><li style="margin-bottom: 3px;">Why did British public employers actively recruit Commonwealth workers in 1948?</li><li style="margin-bottom: 3px;">What physical wartime destruction across British cities required millions of workers to clear and rebuild?</li><li style="margin-bottom: 3px;">What sharp gap existed between Commonwealth newcomers’ legal status in 1948 and their treatment in 1950s Britain?</li><li style="margin-bottom: 0px;">What shared legal citizenship status did the British Nationality Act 1948 create?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 7.5px 12px;">
+        <div class="quiz-card" style="padding: 7.8px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 8.9pt;"><span class="quiz-e-pill">E4</span> Enquiry 04: The 1963 Bristol Bus Boycott &amp; Race Relations Laws</span>
+            <span class="quiz-card-tt" style="font-size: 8.95pt;"><span class="quiz-e-pill">E4</span> Enquiry 04: The 1963 Bristol Bus Boycott &amp; Race Relations Laws</span>
             <span class="quiz-card-loc">pp. 10–11</span>
           </div>
-          <ol class="quiz-ol" start="16" style="font-size: 9.2pt; line-height: 1.38;">
-            <li style="margin-bottom: 2.9px;">Why was the 1963 Bristol bus ban clearly driven by racism rather than a lack of qualified staff?</li><li style="margin-bottom: 2.9px;">From which passenger-facing jobs were Black and Asian staff excluded by the Bristol Omnibus Company?</li><li style="margin-bottom: 2.9px;">A shortage of how many bus staff was causing daily cancellations in Bristol even as Black applicants were rejected?</li><li style="margin-bottom: 2.9px;">Which trade union passed a secret resolution refusing to work alongside non-white bus crews in Bristol?</li><li style="margin-bottom: 0px;">How did Bristol’s community turn a single cancelled interview into an effective citywide campaign in spring 1963?</li>
+          <ol class="quiz-ol" start="16" style="font-size: 9.3pt; line-height: 1.38;">
+            <li style="margin-bottom: 3px;">Why was the 1963 Bristol bus ban clearly driven by racism rather than a lack of qualified staff?</li><li style="margin-bottom: 3px;">From which passenger-facing jobs were Black and Asian staff excluded by the Bristol Omnibus Company?</li><li style="margin-bottom: 3px;">A shortage of how many bus staff was causing daily cancellations in Bristol even as Black applicants were rejected?</li><li style="margin-bottom: 3px;">Which trade union passed a secret resolution refusing to work alongside non-white bus crews in Bristol?</li><li style="margin-bottom: 0px;">How did Bristol’s community turn a single cancelled interview into an effective citywide campaign in spring 1963?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 7.5px 12px;">
+        <div class="quiz-card" style="padding: 7.8px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 8.9pt;"><span class="quiz-e-pill">E5</span> Enquiry 05: Nuclear Fear, CND &amp; Cold War Culture in Britain</span>
+            <span class="quiz-card-tt" style="font-size: 8.95pt;"><span class="quiz-e-pill">E5</span> Enquiry 05: Nuclear Fear, CND &amp; Cold War Culture in Britain</span>
             <span class="quiz-card-loc">pp. 12–13</span>
           </div>
-          <ol class="quiz-ol" start="21" style="font-size: 9.2pt; line-height: 1.38;">
-            <li style="margin-bottom: 2.9px;">What was the codename of Britain’s October 1952 atomic bomb test that made it the world’s third nuclear power?</li><li style="margin-bottom: 2.9px;">Why did British prime ministers fund costly nuclear weapons in the 1950s despite post-war shortages?</li><li style="margin-bottom: 2.9px;">What was the codename of Britain’s May 1957 megaton hydrogen bomb test over Malden Island in the Pacific?</li><li style="margin-bottom: 2.9px;">Which major anti-nuclear organisation was founded in London in February 1958?</li><li style="margin-bottom: 0px;">Which philosopher and cathedral canon led CND’s campaign for unilateral nuclear disarmament?</li>
+          <ol class="quiz-ol" start="21" style="font-size: 9.3pt; line-height: 1.38;">
+            <li style="margin-bottom: 3px;">What was the codename of Britain’s October 1952 atomic bomb test that made it the world’s third nuclear power?</li><li style="margin-bottom: 3px;">Why did British prime ministers fund costly nuclear weapons in the 1950s despite post-war shortages?</li><li style="margin-bottom: 3px;">What was the codename of Britain’s May 1957 hydrogen bomb test over Malden Island in the Pacific?</li><li style="margin-bottom: 3px;">Which major anti-nuclear organisation was founded in London in February 1958?</li><li style="margin-bottom: 0px;">Which philosopher and cathedral canon led CND’s campaign for unilateral nuclear disarmament?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 7.5px 12px;">
+        <div class="quiz-card" style="padding: 7.8px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 8.9pt;"><span class="quiz-e-pill">E6</span> Enquiry 06: Equal Pay, LGBTQ+, Unions &amp; Disability</span>
+            <span class="quiz-card-tt" style="font-size: 8.95pt;"><span class="quiz-e-pill">E6</span> Enquiry 06: Equal Pay, LGBTQ+, Unions &amp; Disability</span>
             <span class="quiz-card-loc">pp. 14–15</span>
           </div>
-          <ol class="quiz-ol" start="26" style="font-size: 9.2pt; line-height: 1.38;">
-            <li style="margin-bottom: 2.9px;">How many female sewing machinists went on strike at Ford Dagenham in June 1968?</li><li style="margin-bottom: 2.9px;">How much less were Ford Dagenham sewing machinists paid compared with unskilled men in 1968?</li><li style="margin-bottom: 2.9px;">Which Labour Employment Secretary invited the Dagenham strikers to tea in Whitehall?</li><li style="margin-bottom: 2.9px;">Which landmark 1970 law made unequal pay for equal work unlawful in Britain?</li><li style="margin-bottom: 0px;">In which part of the UK did the Sexual Offences Act 1967 apply?</li>
+          <ol class="quiz-ol" start="26" style="font-size: 9.3pt; line-height: 1.38;">
+            <li style="margin-bottom: 3px;">How many female sewing machinists went on strike at Ford Dagenham in June 1968?</li><li style="margin-bottom: 3px;">How much less were Ford Dagenham sewing machinists paid compared with unskilled men in 1968?</li><li style="margin-bottom: 3px;">Which Labour Employment Secretary invited the Dagenham strikers to tea in Whitehall?</li><li style="margin-bottom: 3px;">Which landmark 1970 law made unequal pay for equal work unlawful in Britain?</li><li style="margin-bottom: 0px;">In which part of the UK did the Sexual Offences Act 1967 apply?</li>
           </ol>
         </div>
+        
       </div>
     </div>
 

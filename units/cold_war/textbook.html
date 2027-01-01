@@ -349,7 +349,8 @@
       margin-bottom: 6px;
     }
     .subpage-num {
-      width: 60px;
+      min-width: 76px;
+      width: auto;
       background: var(--acc);
       color: #ffffff;
       border-radius: 6px;
@@ -357,25 +358,29 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 3px 2px;
+      padding: 3px 8px;
       flex-shrink: 0;
     }
-    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.08em; opacity: 0.92; }
+    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.05em; opacity: 0.92; white-space: nowrap; }
     .subpage-num span { font-size: 16.5pt; font-weight: 900; line-height: 1.1; }
     .subpage-tt {
       flex: 1;
+      min-width: 0;
       border-bottom: 3px solid var(--acc);
       padding-bottom: 3px;
     }
     .subpage-kicker {
-      font-size: 7.1pt;
+      font-size: 6.7pt;
       font-weight: 800;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.05em;
       color: var(--acc-dark);
       text-transform: uppercase;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .subpage-tt h2 {
-      font-size: 13.8pt;
+      font-size: 12.8pt;
       font-weight: 900;
       color: var(--navy);
       line-height: 1.18;
@@ -565,7 +570,7 @@
       font-weight: 900;
       letter-spacing: 0.03em;
       color: var(--acc-dark);
-      text-transform: uppercase;
+      text-transform: none;
       line-height: 1.18;
     }
     .flow-lbl {
@@ -886,7 +891,9 @@
       justify-content: flex-start;
       gap: 9px;
     }
-    .quiz-grid.quiz-grid-2col {
+    .quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) .quiz-ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; row-gap: 5px; }
+.quiz-grid.quiz-grid-2col {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
@@ -956,6 +963,7 @@
     .page-cover .dir-sub-note,
     .page-cover .dir-table th,
     .page-cover .ftr,
+    .page:last-of-type .subpage-num small { letter-spacing: 0.02em !important; white-space: nowrap !important; }
     .page:last-of-type .subpage-kicker,
     .page:last-of-type .subpage-num small,
     .page:last-of-type .quiz-e-pill,
@@ -974,7 +982,7 @@
     <div class="cover-body-wrap" style="flex: 1 1 0%; padding-bottom: 12px;">
       <div class="cover-top-bar">
         <span>HISTORYSTEP · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
-        <span>PURE NARRATIVE CLASSROOM TEXTBOOK · STAGE 1–5 EDITION</span>
+        <span>KEY STAGE 3 CLASSROOM TEXTBOOK</span>
       </div>
 
       
@@ -987,8 +995,8 @@
             <p class="cover-sub">Ideological Clash, Iron Curtain, Cuban Brinkmanship, Proxy Wars, Soviet Collapse &amp; Synoptic Verdict</p>
           </div>
           <div class="cover-meta-pills">
-            <span class="meta-chip">7 Canonical Enquiries</span>
-            <span class="meta-chip">Stage 1–5 Aligned</span>
+            <span class="meta-chip">7 Historical Enquiries</span>
+            <span class="meta-chip">Classroom Reader</span>
             <span class="meta-chip">35 Recall Qs</span>
           </div>
         </div>
@@ -1004,16 +1012,16 @@
       <div class="cover-synopsis-card" style="">
         <div class="syn-head">
           <span class="syn-kicker">THE BIG STORY · 1945–1991</span>
-          <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
+          <span class="syn-tag">Curriculum Overview</span>
         </div>
-        <p class="syn-body" style="font-size: 10.45pt;">Emerging from the ruins of the Second World War, two nuclear-armed superpowers—the capitalist United States and communist Soviet Union—locked the globe in a forty-six-year confrontation. Across spacious two-page enquiry spreads, trace how wartime alliance fractured at Yalta and Potsdam, why Berlin was blockaded and walled, how thirteen days over Cuba brought humanity to the brink of nuclear annihilation, why proxy wars raged in Korea and Vietnam, and how 1989 shattered the Iron Curtain.</p>
+        <p class="syn-body" style="font-size: 10.48pt;">Emerging from the ruins of the Second World War, two rival superpowers—the capitalist United States and communist Soviet Union (both nuclear-armed by 1949)—locked the globe in a forty-six-year confrontation. Across spacious two-page enquiry spreads, trace how wartime alliance fractured at Yalta and Potsdam, why Berlin was blockaded and walled, how thirteen days over Cuba brought humanity to the brink of nuclear annihilation, why proxy wars raged in Korea and Vietnam, and how 1989 shattered the Iron Curtain.</p>
       </div>
 
       
       <div class="cover-dir-wrap">
         <div class="dir-banner">
-          <span>CANONICAL ENQUIRY TABLE OF CONTENTS</span>
-          <span class="dir-sub-note">Two-Page Spreads · Stage 1–5 Narrative Architecture</span>
+          <span>ENQUIRY TABLE OF CONTENTS</span>
+          <span class="dir-sub-note">Two-Page Spreads · 7 Historical Enquiries</span>
         </div>
         <table class="dir-table dir-table-dense">
           <thead>
@@ -1027,73 +1035,73 @@
           <tbody>
             
           <tr>
-            <td class="dir-code" style="padding: 7.8px 10px;"><span class="code-pill">ENQUIRY 01</span></td>
-            <td class="dir-main" style="padding: 7.8px 10px;">
-              <div class="dir-title" style="font-size: 10.98pt;">Ideological Clash: Capitalism vs Communism</div>
-              <div class="dir-eq" style="font-size: 9.73pt;">Why did rival ideas turn the USA and USSR into enemies after 1945?</div>
+            <td class="dir-code" style="padding: 8px 10px;"><span class="code-pill">ENQUIRY 01</span></td>
+            <td class="dir-main" style="padding: 8px 10px;">
+              <div class="dir-title" style="font-size: 11.04pt;">Ideological Clash: Capitalism vs Communism</div>
+              <div class="dir-eq" style="font-size: 9.77pt;">Why did rival ideas turn the USA and USSR into enemies after 1945?</div>
             </td>
-            <td class="dir-date" style="padding: 7.8px 10px; font-size: 8.39pt;">1945</td>
-            <td class="dir-pg" style="text-align: right; padding: 7.8px 10px; font-size: 9.19pt;">pp. 4–5</td>
+            <td class="dir-date" style="padding: 8px 10px; font-size: 8.42pt;">1945</td>
+            <td class="dir-pg" style="text-align: right; padding: 8px 10px; font-size: 9.22pt;">pp. 4–5</td>
           </tr>
 
           <tr>
-            <td class="dir-code" style="padding: 7.8px 10px;"><span class="code-pill">ENQUIRY 02</span></td>
-            <td class="dir-main" style="padding: 7.8px 10px;">
-              <div class="dir-title" style="font-size: 10.98pt;">From Yalta to Potsdam: End of the Grand Alliance</div>
-              <div class="dir-eq" style="font-size: 9.73pt;">Why did wartime allies turn into bitter rivals between Yalta and Potsdam?</div>
+            <td class="dir-code" style="padding: 8px 10px;"><span class="code-pill">ENQUIRY 02</span></td>
+            <td class="dir-main" style="padding: 8px 10px;">
+              <div class="dir-title" style="font-size: 11.04pt;">From Yalta to Potsdam: End of the Grand Alliance</div>
+              <div class="dir-eq" style="font-size: 9.77pt;">Why did wartime allies turn into bitter rivals between Yalta and Potsdam?</div>
             </td>
-            <td class="dir-date" style="padding: 7.8px 10px; font-size: 8.39pt;">1945</td>
-            <td class="dir-pg" style="text-align: right; padding: 7.8px 10px; font-size: 9.19pt;">pp. 6–7</td>
+            <td class="dir-date" style="padding: 8px 10px; font-size: 8.42pt;">1945</td>
+            <td class="dir-pg" style="text-align: right; padding: 8px 10px; font-size: 9.22pt;">pp. 6–7</td>
           </tr>
 
           <tr>
-            <td class="dir-code" style="padding: 7.8px 10px;"><span class="code-pill">ENQUIRY 03</span></td>
-            <td class="dir-main" style="padding: 7.8px 10px;">
-              <div class="dir-title" style="font-size: 10.98pt;">The Iron Curtain &amp; The Berlin Blockade</div>
-              <div class="dir-eq" style="font-size: 9.73pt;">How did containment and the Berlin Blockade divide Europe into rival blocs?</div>
+            <td class="dir-code" style="padding: 8px 10px;"><span class="code-pill">ENQUIRY 03</span></td>
+            <td class="dir-main" style="padding: 8px 10px;">
+              <div class="dir-title" style="font-size: 11.04pt;">The Iron Curtain &amp; The Berlin Blockade</div>
+              <div class="dir-eq" style="font-size: 9.77pt;">How did containment and the Berlin Blockade divide Europe into rival blocs?</div>
             </td>
-            <td class="dir-date" style="padding: 7.8px 10px; font-size: 8.39pt;">1946–1949</td>
-            <td class="dir-pg" style="text-align: right; padding: 7.8px 10px; font-size: 9.19pt;">pp. 8–9</td>
+            <td class="dir-date" style="padding: 8px 10px; font-size: 8.42pt;">1946–1949</td>
+            <td class="dir-pg" style="text-align: right; padding: 8px 10px; font-size: 9.22pt;">pp. 8–9</td>
           </tr>
 
           <tr>
-            <td class="dir-code" style="padding: 7.8px 10px;"><span class="code-pill">ENQUIRY 04</span></td>
-            <td class="dir-main" style="padding: 7.8px 10px;">
-              <div class="dir-title" style="font-size: 10.98pt;">Nuclear Brinkmanship: The Cuban Missile Crisis</div>
-              <div class="dir-eq" style="font-size: 9.73pt;">How close did Cuba bring nuclear war in 1962—and how was it avoided?</div>
+            <td class="dir-code" style="padding: 8px 10px;"><span class="code-pill">ENQUIRY 04</span></td>
+            <td class="dir-main" style="padding: 8px 10px;">
+              <div class="dir-title" style="font-size: 11.04pt;">Nuclear Brinkmanship: The Cuban Missile Crisis</div>
+              <div class="dir-eq" style="font-size: 9.77pt;">How close did Cuba bring nuclear war in 1962—and how was it avoided?</div>
             </td>
-            <td class="dir-date" style="padding: 7.8px 10px; font-size: 8.39pt;">1962</td>
-            <td class="dir-pg" style="text-align: right; padding: 7.8px 10px; font-size: 9.19pt;">pp. 10–11</td>
+            <td class="dir-date" style="padding: 8px 10px; font-size: 8.42pt;">1962</td>
+            <td class="dir-pg" style="text-align: right; padding: 8px 10px; font-size: 9.22pt;">pp. 10–11</td>
           </tr>
 
           <tr>
-            <td class="dir-code" style="padding: 7.8px 10px;"><span class="code-pill">ENQUIRY 05</span></td>
-            <td class="dir-main" style="padding: 7.8px 10px;">
-              <div class="dir-title" style="font-size: 10.98pt;">Cold War Proxy Wars in Asia: Korea &amp; Vietnam</div>
-              <div class="dir-eq" style="font-size: 9.73pt;">Why did the Cold War turn into deadly wars in Korea and Vietnam?</div>
+            <td class="dir-code" style="padding: 8px 10px;"><span class="code-pill">ENQUIRY 05</span></td>
+            <td class="dir-main" style="padding: 8px 10px;">
+              <div class="dir-title" style="font-size: 11.04pt;">Cold War Proxy Wars in Asia: Korea &amp; Vietnam</div>
+              <div class="dir-eq" style="font-size: 9.77pt;">Why did the Cold War turn into deadly wars in Korea and Vietnam?</div>
             </td>
-            <td class="dir-date" style="padding: 7.8px 10px; font-size: 8.39pt;">1950–1975</td>
-            <td class="dir-pg" style="text-align: right; padding: 7.8px 10px; font-size: 9.19pt;">pp. 12–13</td>
+            <td class="dir-date" style="padding: 8px 10px; font-size: 8.42pt;">1950–1975</td>
+            <td class="dir-pg" style="text-align: right; padding: 8px 10px; font-size: 9.22pt;">pp. 12–13</td>
           </tr>
 
           <tr>
-            <td class="dir-code" style="padding: 7.8px 10px;"><span class="code-pill">ENQUIRY 06</span></td>
-            <td class="dir-main" style="padding: 7.8px 10px;">
-              <div class="dir-title" style="font-size: 10.98pt;">Fall of the Berlin Wall &amp; Collapse of the USSR</div>
-              <div class="dir-eq" style="font-size: 9.73pt;">Why did Soviet rule in Eastern Europe—and the USSR itself—collapse by 1991?</div>
+            <td class="dir-code" style="padding: 8px 10px;"><span class="code-pill">ENQUIRY 06</span></td>
+            <td class="dir-main" style="padding: 8px 10px;">
+              <div class="dir-title" style="font-size: 11.04pt;">Fall of the Berlin Wall &amp; Collapse of the USSR</div>
+              <div class="dir-eq" style="font-size: 9.77pt;">Why did Soviet rule in Eastern Europe—and the USSR itself—collapse by 1991?</div>
             </td>
-            <td class="dir-date" style="padding: 7.8px 10px; font-size: 8.39pt;">1989–1991</td>
-            <td class="dir-pg" style="text-align: right; padding: 7.8px 10px; font-size: 9.19pt;">pp. 14–15</td>
+            <td class="dir-date" style="padding: 8px 10px; font-size: 8.42pt;">1989–1991</td>
+            <td class="dir-pg" style="text-align: right; padding: 8px 10px; font-size: 9.22pt;">pp. 14–15</td>
           </tr>
 
           <tr>
-            <td class="dir-code" style="padding: 7.8px 10px;"><span class="code-pill">ENQUIRY 07</span></td>
-            <td class="dir-main" style="padding: 7.8px 10px;">
-              <div class="dir-title" style="font-size: 10.98pt;">Synoptic Assessment: Reassessing the ‘Cold’ War</div>
-              <div class="dir-eq" style="font-size: 9.73pt;">Why do historians argue the ‘Cold War’ was never truly cold outside Europe?</div>
+            <td class="dir-code" style="padding: 8px 10px;"><span class="code-pill">ENQUIRY 07</span></td>
+            <td class="dir-main" style="padding: 8px 10px;">
+              <div class="dir-title" style="font-size: 11.04pt;">Synoptic Assessment: Reassessing the ‘Cold’ War</div>
+              <div class="dir-eq" style="font-size: 9.77pt;">Why do historians argue the ‘Cold War’ was never truly cold outside Europe?</div>
             </td>
-            <td class="dir-date" style="padding: 7.8px 10px; font-size: 8.39pt;">1945–1991</td>
-            <td class="dir-pg" style="text-align: right; padding: 7.8px 10px; font-size: 9.19pt;">pp. 16–17</td>
+            <td class="dir-date" style="padding: 8px 10px; font-size: 8.42pt;">1945–1991</td>
+            <td class="dir-pg" style="text-align: right; padding: 8px 10px; font-size: 9.22pt;">pp. 16–17</td>
           </tr>
           </tbody>
         </table>
@@ -1545,7 +1553,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">YEAR 9 HISTORY · SUPERPOWER RELATIONS &amp; THE COLD WAR (1945–1991)</div>
-          <h2 class="hdr-h2">Ideological Clash: Capitalism vs Communism — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Ideological Clash: Capitalism vs Communism — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1938–1946</div>
       </div>
@@ -1708,9 +1716,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">YEAR 9 HISTORY · SUPERPOWER RELATIONS &amp; THE COLD WAR (1945–1991)</div>
-          <h2 class="hdr-h2">From Yalta to Potsdam: End of the Grand Alliance — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">From Yalta to Potsdam: End of the Grand Alliance — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">July 1945</div>
+        <div class="hdr-dt" style="background: var(--navy);">July–Aug 1945</div>
       </div>
     </div>
 
@@ -1871,7 +1879,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">YEAR 9 HISTORY · SUPERPOWER RELATIONS &amp; THE COLD WAR (1945–1991)</div>
-          <h2 class="hdr-h2">The Iron Curtain &amp; The Berlin Blockade — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">The Iron Curtain &amp; The Berlin Blockade — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1947–1955</div>
       </div>
@@ -1996,9 +2004,9 @@
             
             <div class="block-prose">
               <p class="prose-p" style="font-size: 15.2pt; line-height: 1.93; margin-bottom: 18px;">Fidel Castro’s rebels drove out US-backed ruler Fulgencio Batista in January 1959, bringing Marxist rule ninety miles off Florida. When Castro seized US sugar farms, oil plants, and phone firms, Washington blocked Cuban trade.</p>
-<p class="prose-p" style="font-size: 15.2pt; line-height: 1.93; margin-bottom: 0px;">Castro turned to Soviet chief <strong>Nikita Khrushchev</strong>, trading sugar for Soviet oil and weapons. In April 1961, US President <strong>John F. Kennedy</strong> backed an exile landing at the <strong>Bay of Pigs</strong>. Cuban troops crushed the failed raid in three days, pushing Havana straight toward Moscow.</p>
+<p class="prose-p" style="font-size: 15.2pt; line-height: 1.93; margin-bottom: 0px;">Castro turned to Soviet chief <strong>Nikita Khrushchev</strong>, trading sugar for Soviet oil and weapons. In April 1961, US President <strong>John F. Kennedy</strong> backed an exile landing at the <strong>Bay of Pigs</strong>. Cuban troops crushed the failed raid in three days, pushing Havana straight towards Moscow.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 15.2pt;"><strong>1.</strong> How did US embargoes and the Bay of Pigs push Castro toward Khrushchev?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 15.2pt;"><strong>1.</strong> How did US embargoes and the Bay of Pigs push Castro towards Khrushchev?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
@@ -2034,7 +2042,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">YEAR 9 HISTORY · SUPERPOWER RELATIONS &amp; THE COLD WAR (1945–1991)</div>
-          <h2 class="hdr-h2">Nuclear Brinkmanship: The Cuban Missile Crisis — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Nuclear Brinkmanship: The Cuban Missile Crisis — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1962–1963</div>
       </div>
@@ -2130,7 +2138,7 @@
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">1973–1975</div>
+          <div class="flow-kicker">1968–1975</div>
           <div class="flow-lbl">Lessons of Asia: The Limits of Superpower Dominance</div>
         </div>
       </div>
@@ -2173,7 +2181,7 @@
             
             <div class="block-prose">
               <p class="prose-p" style="font-size: 15.2pt; line-height: 1.9; margin-bottom: 16.8px;">Split since 1945 at the <strong>38th Parallel</strong>, Korea burst into war on 25 June 1950. North Korean chief Kim Il-sung sent Soviet tanks south, taking Seoul and pinning troops near Pusan.</p>
-<p class="prose-p" style="font-size: 15.2pt; line-height: 1.9; margin-bottom: 0px;">Leading UN forces, US General Douglas MacArthur struck back with a bold sea landing at <strong>Inchon</strong>. Yet pushing UN troops north toward China’s border drew a huge Chinese counter-attack across Korea. War froze in a July 1953 truce along the guarded <strong>Demilitarised Zone</strong> after three million deaths.</p>
+<p class="prose-p" style="font-size: 15.2pt; line-height: 1.9; margin-bottom: 0px;">Leading UN forces, US General Douglas MacArthur struck back with a bold sea landing at <strong>Inchon</strong>. Yet pushing UN troops north towards China’s border drew a huge Chinese counter-attack across Korea. War froze in a July 1953 truce along the guarded <strong>Demilitarised Zone</strong> after three million deaths.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 15.2pt;"><strong>2.</strong> How did the 1950–53 Korean War end in stalemate at the 38th Parallel?</div>
           </div>
@@ -2197,7 +2205,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">YEAR 9 HISTORY · SUPERPOWER RELATIONS &amp; THE COLD WAR (1945–1991)</div>
-          <h2 class="hdr-h2">Cold War Proxy Wars in Asia: Korea &amp; Vietnam — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Cold War Proxy Wars in Asia: Korea &amp; Vietnam — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1954–1975</div>
       </div>
@@ -2206,46 +2214,46 @@
     <div class="prose-wrap">
       <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 18.1px;">
+          <div class="block-section spread-block" style="margin-bottom: 18.5px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title" style="font-size: 10.6pt;">The Indochina Crucible: From Dien Bien Phu to the Gulf of Tonkin</span>
+              <span class="block-title" style="font-size: 10.58pt;">The Indochina Crucible: From Dien Bien Phu to the Gulf of Tonkin</span>
               <span class="block-date">1954–1964</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.2pt; line-height: 1.76; margin-bottom: 10.5px;">Across French-ruled Vietnam, communist leader <strong>Ho Chi Minh</strong> fought colonial armies for freedom. Pushing heavy guns up steep hills on bikes, his Viet Minh troops beat France at <strong>Dien Bien Phu</strong> in May 1954. Peace talks split Vietnam briefly at the 17th parallel.</p>
-<p class="prose-p" style="font-size: 14.2pt; line-height: 1.76; margin-bottom: 0px;">Fearing Ho would win free polls, Washington backed anti-communist South Vietnam. After sea clashes in August 1964’s <strong>Gulf of Tonkin</strong> crisis, Congress gave Lyndon B. Johnson wide war powers, sending over 500,000 US troops.</p>
+              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.78; margin-bottom: 10.8px;">Across French-ruled Vietnam, communist leader <strong>Ho Chi Minh</strong> fought colonial armies for freedom. Pushing heavy guns up steep hills on bikes, his Viet Minh troops beat France at <strong>Dien Bien Phu</strong> in May 1954. Peace talks split Vietnam briefly at the 17th parallel.</p>
+<p class="prose-p" style="font-size: 14.15pt; line-height: 1.78; margin-bottom: 0px;">Fearing Ho would win free polls, Washington backed anti-communist South Vietnam. After sea clashes in August 1964’s <strong>Gulf of Tonkin</strong> crisis, Congress gave Lyndon B. Johnson wide war powers, sending over 500,000 US troops.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.2pt;"><strong>3.</strong> Why did the 1964 Gulf of Tonkin incident escalate US war in Vietnam?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.15pt;"><strong>3.</strong> Why did the 1964 Gulf of Tonkin incident escalate US war in Vietnam?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 18.1px;">
+          <div class="block-section spread-block" style="margin-bottom: 18.5px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title" style="font-size: 10.6pt;">Asymmetric Warfare: Cu Chi Tunnels vs Air Mobility and Chemical Weapons</span>
+              <span class="block-title" style="font-size: 10.58pt;">Asymmetric Warfare: Cu Chi Tunnels vs Air Mobility and Chemical Weapons</span>
               <span class="block-date">1965–1968</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.2pt; line-height: 1.76; margin-bottom: 10.5px;">Supplied along hidden forest paths called the Ho Chi Minh Trail, southern <strong>Vietcong</strong> fighters waged a war of traps and night raids. Near Saigon at <strong>Cu Chi</strong>, fighters slipped inside 250km of hand-dug tunnels.</p>
-<p class="prose-p" style="font-size: 14.2pt; line-height: 1.76; margin-bottom: 0px;">US troops hit back with choppers, fiery <strong>napalm</strong> bombs, and Agent Orange poison to strip jungle leaves. Burning villages drove angry farmers toward the rebels instead of breaking them, while nightly TV shots of body bags turned Americans against war.</p>
+              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.78; margin-bottom: 10.8px;">Supplied along hidden forest paths called the Ho Chi Minh Trail, southern <strong>Vietcong</strong> fighters waged a war of traps and night raids. Near Saigon at <strong>Cu Chi</strong>, fighters slipped inside 250km of hand-dug tunnels.</p>
+<p class="prose-p" style="font-size: 14.15pt; line-height: 1.78; margin-bottom: 0px;">US troops hit back with choppers, fiery <strong>napalm</strong> bombs, and Agent Orange poison to strip jungle leaves. Burning villages drove angry farmers towards the rebels instead of breaking them, while nightly TV shots of body bags turned Americans against war.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.2pt;"><strong>4.</strong> How did Vietcong tunnels and guerrilla tactics blunt US firepower?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.15pt;"><strong>4.</strong> How did Vietcong tunnels and guerrilla tactics blunt US firepower?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title" style="font-size: 10.6pt;">The Lessons of Asia: The Limits of Superpower Dominance</span>
-              <span class="block-date">1973–1975</span>
+              <span class="block-title" style="font-size: 10.58pt;">The Lessons of Asia: The Limits of Superpower Dominance</span>
+              <span class="block-date">1968–1975</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.2pt; line-height: 1.76; margin-bottom: 10.5px;">On Lunar New Year in January 1968, Vietcong bands struck over a hundred towns in the shock <strong>Tet Offensive</strong>. US troops retook every city, yet TV scenes inside America’s Saigon embassy broke backing at home.</p>
-<p class="prose-p" style="font-size: 14.2pt; line-height: 1.76; margin-bottom: 0px;">President Richard Nixon turned to <strong>Vietnamisation</strong>, pulling out US forces after the 1973 Paris peace deal. In April 1975, North Vietnamese tanks rolled into <strong>Saigon</strong>, uniting Vietnam under red rule. Even vast nuclear arms failed to break tough local nationalism.</p>
+              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.78; margin-bottom: 10.8px;">On Lunar New Year in January 1968, Vietcong bands struck over a hundred towns in the shock <strong>Tet Offensive</strong>. US troops retook every city, yet TV scenes inside America’s Saigon embassy broke backing at home.</p>
+<p class="prose-p" style="font-size: 14.15pt; line-height: 1.78; margin-bottom: 0px;">President Richard Nixon turned to <strong>Vietnamisation</strong>, pulling out US forces after the 1973 Paris peace deal. In April 1975, North Vietnamese tanks rolled into <strong>Saigon</strong>, uniting Vietnam under red rule. Even vast nuclear arms failed to break tough local nationalism.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.2pt;"><strong>5.</strong> Why did the Tet Offensive and Saigon’s 1975 fall expose US limits?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.15pt;"><strong>5.</strong> Why did the Tet Offensive and Saigon’s 1975 fall expose US limits?</div>
           </div>
       </div>
     </div>
@@ -2321,8 +2329,8 @@
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 15.1pt; line-height: 1.88; margin-bottom: 16px;">Before dawn on 13 August 1961, East German troops stretched barbed wire across Berlin streets, tearing families apart overnight. Since 1949, over 2.7 million East Germans had fled west. To stop losing doctors, teachers, and skilled staff, East German boss Walter Ulbricht urged Khrushchev to shut West Berlin behind the <strong>Berlin Wall</strong>.</p>
-<p class="prose-p" style="font-size: 15.1pt; line-height: 1.88; margin-bottom: 0px;">After 1968, Moscow backed concrete with the <strong>Brezhnev Doctrine</strong>, warning Soviet tanks would crush any Bloc state leaving Moscow’s rule.</p>
+              <p class="prose-p" style="font-size: 15.1pt; line-height: 1.81; margin-bottom: 16px;">Before dawn on 13 August 1961, East German troops stretched barbed wire across Berlin streets, tearing families apart overnight. Since 1949, over 2.7 million East Germans had fled west. To stop losing doctors, teachers, and skilled staff, East German boss Walter Ulbricht urged Khrushchev to shut West Berlin behind the <strong>Berlin Wall</strong>.</p>
+<p class="prose-p" style="font-size: 15.1pt; line-height: 1.81; margin-bottom: 0px;">After 1968, Moscow backed concrete with the <strong>Brezhnev Doctrine</strong>, warning Soviet tanks would crush any Bloc state leaving Moscow’s rule.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 15.1pt;"><strong>1.</strong> Why did East Germany build the Berlin Wall in August 1961?</div>
           </div>
@@ -2335,10 +2343,10 @@
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 15.1pt; line-height: 1.88; margin-bottom: 16px;">Tired Moscow shoppers stood in long lines outside bare stores by 1982 after eighteen stagnant years under Leonid Brezhnev. State farms missed grain goals, factories trailed Western tech, and arms spending ate a quarter of Soviet wealth.</p>
-<p class="prose-p" style="font-size: 15.1pt; line-height: 1.88; margin-bottom: 0px;">Troubles worsened after Moscow invaded <strong>Afghanistan</strong> in December 1979, bogging down in a ten-year war against US-armed <strong>mujahideen</strong> rebels. In 1983, US President Ronald Reagan pitched his space missile shield, nicknamed <strong>Star Wars</strong>, pushing Soviet funds past breaking point.</p>
+              <p class="prose-p" style="font-size: 15.1pt; line-height: 1.81; margin-bottom: 16px;">Tired Moscow shoppers stood in long lines outside bare stores by 1982 after eighteen stagnant years under Leonid Brezhnev. State farms missed grain goals, factories trailed Western tech, and arms spending ate a quarter of Soviet wealth.</p>
+<p class="prose-p" style="font-size: 15.1pt; line-height: 1.81; margin-bottom: 0px;">Troubles worsened after Moscow invaded <strong>Afghanistan</strong> in December 1979, bogging down in a ten-year war against US-armed <strong>mujahideen</strong> rebels. In 1983, US President Ronald Reagan pitched his space missile shield, nicknamed <strong>Star Wars</strong>, pushing Soviet funds past breaking point.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 15.1pt;"><strong>2.</strong> How did stagnation, Afghanistan, and "Star Wars" exhaust Soviet power?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 15.1pt;"><strong>2.</strong> How did stagnation, Afghanistan, and “Star Wars” exhaust Soviet power?</div>
           </div>
       </div>
     </div>
@@ -2360,7 +2368,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">YEAR 9 HISTORY · SUPERPOWER RELATIONS &amp; THE COLD WAR (1945–1991)</div>
-          <h2 class="hdr-h2">Fall of the Berlin Wall &amp; Collapse of the USSR — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Fall of the Berlin Wall &amp; Collapse of the USSR — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1985–1991</div>
       </div>
@@ -2487,7 +2495,7 @@
               <p class="prose-p" style="font-size: 15.2pt; line-height: 1.93; margin-bottom: 18px;">For forty-six years in Berlin, US and Soviet tank crews faced each other without firing a shot. Nuclear fear stopped another world war in Europe. US writer John Lewis Gaddis therefore called this era the <strong>Long Peace</strong>.</p>
 <p class="prose-p" style="font-size: 15.2pt; line-height: 1.93; margin-bottom: 0px;">Under the modern view, global writers reject that <strong>Eurocentric</strong> label for ignoring wider continents. Looking past calm European borders exposes brutal <strong>proxy wars</strong> across Asia, Africa, and Latin America.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 15.2pt;"><strong>1.</strong> Why do global historians challenge the Eurocentric "Long Peace" view?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 15.2pt;"><strong>1.</strong> Why do global historians challenge the Eurocentric “Long Peace” view?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
@@ -2523,7 +2531,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">YEAR 9 HISTORY · SUPERPOWER RELATIONS &amp; THE COLD WAR (1945–1991)</div>
-          <h2 class="hdr-h2">Synoptic Assessment: Reassessing the ‘Cold’ War — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Synoptic Assessment: Reassessing the ‘Cold’ War — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1945–1991</div>
       </div>
@@ -2591,13 +2599,13 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">YEAR 9 HISTORY · SUPERPOWER RELATIONS &amp; THE COLD WAR (1945–1991) · ESSENTIAL VOCABULARY BANK</div>
-          <h2>Specification Terminology &amp; Core Concepts Bank</h2>
+          <h2>Key Historical Vocabulary &amp; Core Concepts</h2>
         </div>
         <div class="subpage-pill">1945–1991</div>
       </div>
 
       <div class="quiz-inst">
-        <b>Precision Exam Vocabulary:</b> Deploy these 14 high-tariff historical concepts accurately in classroom discussion and extended analytical writing.
+        <b>Key Historical Vocabulary:</b> Use these 14 historical terms accurately in class discussion and extended analytical writing.
       </div>
 
       <div class="vocab-grid">
@@ -2731,7 +2739,7 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">YEAR 9 HISTORY · SUPERPOWER RELATIONS &amp; THE COLD WAR (1945–1991) · ACTIVE RECALL</div>
-          <h2>Master Knowledge Retrieval Quiz · Part I (Questions 1–20)</h2>
+          <h2>Master Knowledge Retrieval Quiz · Part I <span style="white-space:nowrap;">(Questions 1–20)</span></h2>
         </div>
         <div class="subpage-pill">Partner / Solo</div>
       </div>
@@ -2778,9 +2786,10 @@
             <span class="quiz-card-loc">pp. 10–11</span>
           </div>
           <ol class="quiz-ol" start="16" style="font-size: 11.35pt; line-height: 1.54;">
-            <li style="margin-bottom: 5.9px;">Which revolutionary guerrilla leader overthrew the dictatorship of Fulgencio Batista in Cuba in January 1959?</li><li style="margin-bottom: 5.9px;">What American-owned assets did Castro nationalise that prompted US economic sanctions?</li><li style="margin-bottom: 5.9px;">Why did Cuba’s 1959 revolution turn into a Soviet missile threat near Florida by 1962?</li><li style="margin-bottom: 5.9px;">Which newly inaugurated US President authorised the failed CIA-backed Bay of Pigs invasion in April 1961?</li><li style="margin-bottom: 0px;">Which Soviet premier agreed to purchase Cuban sugar and supply Havana with crude oil and military equipment?</li>
+            <li style="margin-bottom: 5.9px;">Which revolutionary guerrilla leader overthrew the dictatorship of Fulgencio Batista in Cuba in January 1959?</li><li style="margin-bottom: 5.9px;">What American-owned assets did the new Cuban government nationalise that prompted US economic sanctions?</li><li style="margin-bottom: 5.9px;">Why did Cuba’s 1959 revolution turn into a Soviet missile threat near Florida by 1962?</li><li style="margin-bottom: 5.9px;">Which newly inaugurated US President authorised the failed CIA-backed Bay of Pigs invasion in April 1961?</li><li style="margin-bottom: 0px;">Which Soviet premier agreed to purchase Cuban sugar and supply Havana with crude oil and military equipment?</li>
           </ol>
         </div>
+        
       </div>
     </div>
 
@@ -2799,7 +2808,7 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">YEAR 9 HISTORY · SUPERPOWER RELATIONS &amp; THE COLD WAR (1945–1991) · ACTIVE RECALL</div>
-          <h2>Master Knowledge Retrieval Quiz · Part II (Questions 21–35)</h2>
+          <h2>Master Knowledge Retrieval Quiz · Part II <span style="white-space:nowrap;">(Q21–35)</span></h2>
         </div>
         <div class="subpage-pill">Partner / Solo</div>
       </div>
@@ -2816,7 +2825,7 @@
             <span class="quiz-card-loc">pp. 12–13</span>
           </div>
           <ol class="quiz-ol" start="21" style="font-size: 11.35pt; line-height: 1.54;">
-            <li style="margin-bottom: 5.9px;">What two seismic shocks in late 1949 permanently globalised the Cold War?</li><li style="margin-bottom: 5.9px;">What theory held that if one Asian nation fell to communism, neighbouring countries would inevitably follow?</li><li style="margin-bottom: 5.9px;">Which nationalist leader was defeated by Mao Zedong's communists in China in 1949?</li><li style="margin-bottom: 5.9px;">What state did Mao Zedong establish in October 1949 after winning the Chinese Civil War?</li><li style="margin-bottom: 0px;">Along which geographic line was the Korean peninsula partitioned in 1945?</li>
+            <li style="margin-bottom: 5.9px;">What two seismic shocks in late 1949 permanently globalised the Cold War?</li><li style="margin-bottom: 5.9px;">What theory held that if one Asian nation fell to communism, neighbouring countries would inevitably follow?</li><li style="margin-bottom: 5.9px;">Which nationalist leader was defeated by Mao Zedong’s communists in China in 1949?</li><li style="margin-bottom: 5.9px;">What state did Mao Zedong establish in October 1949 after winning the Chinese Civil War?</li><li style="margin-bottom: 0px;">Along which geographic line was the Korean peninsula partitioned in 1945?</li>
           </ol>
         </div>
 
@@ -2836,9 +2845,10 @@
             <span class="quiz-card-loc">pp. 16–17</span>
           </div>
           <ol class="quiz-ol" start="31" style="font-size: 11.35pt; line-height: 1.54;">
-            <li style="margin-bottom: 5.9px;">Why do modern global historians reject calling 1945–1991 simply a bloodless ‘Long Peace’?</li><li style="margin-bottom: 5.9px;">Why have modern global historians criticised the idea of a Cold War 'Long Peace'?</li><li style="margin-bottom: 5.9px;">What kind of devastating conventional wars did the superpowers fuel across Asia, Africa, and Latin America?</li><li style="margin-bottom: 5.9px;">Into which global regions was the destructive conventional fighting of the Cold War shifted?</li><li style="margin-bottom: 0px;">How did superpower involvement damage newly independent nations even without direct US–Soviet battle?</li>
+            <li style="margin-bottom: 5.9px;">Why do modern global historians reject calling 1945–1991 simply a bloodless ‘Long Peace’?</li><li style="margin-bottom: 5.9px;">What nuclear doctrine held that neither superpower dared strike first because both would be destroyed?</li><li style="margin-bottom: 5.9px;">What kind of devastating conventional wars did the superpowers fuel across the wider world?</li><li style="margin-bottom: 5.9px;">Into which global regions was the destructive conventional fighting of the Cold War shifted?</li><li style="margin-bottom: 0px;">How did superpower involvement damage newly independent nations even without direct US–Soviet battle?</li>
           </ol>
         </div>
+        
       </div>
     </div>
 

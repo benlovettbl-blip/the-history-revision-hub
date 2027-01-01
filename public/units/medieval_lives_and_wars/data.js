@@ -391,7 +391,7 @@ export default {
         {
           "stage": 1,
           "title": "Doom Paintings & Purgatory",
-          "para_ref": "[1.1–1.2]",
+          "para_ref": "[1.1]",
           "question": "Why did churches paint Doom scenes above the stone arch?",
           "questionHeading": "Why did churches paint Doom scenes above the stone arch?",
           "step": 1,
@@ -401,7 +401,7 @@ export default {
         {
           "stage": 2,
           "title": "Holy Days & Church Light",
-          "para_ref": "[1.3–1.4]",
+          "para_ref": "[1.2]",
           "question": "How did the church calendar shape work and rest across the year?",
           "questionHeading": "How did the church calendar shape work and rest across the year?",
           "step": 2,
@@ -411,7 +411,7 @@ export default {
         {
           "stage": 3,
           "title": "Churchwardens & Ales",
-          "para_ref": "[1.5–1.6]",
+          "para_ref": "[1.3]",
           "question": "How did ordinary villagers pay for roofs, bells, and candles?",
           "questionHeading": "How did ordinary villagers pay for roofs, bells, and candles?",
           "step": 3,
@@ -421,7 +421,7 @@ export default {
         {
           "stage": 4,
           "title": "Colour, Craft & Shrines",
-          "para_ref": "[1.7–1.8]",
+          "para_ref": "[1.4]",
           "question": "Why did medieval churches feel bright and lively rather than grey?",
           "questionHeading": "Why did medieval churches feel bright and lively rather than grey?",
           "step": 4,
@@ -431,7 +431,7 @@ export default {
         {
           "stage": 5,
           "title": "Fear Beside Belonging",
-          "para_ref": "[1.9–1.10]",
+          "para_ref": "[1.5]",
           "question": "What do visual and parish clues show beyond simple fear of Hell?",
           "questionHeading": "What do visual and parish clues show beyond simple fear of Hell?",
           "step": 5,
@@ -1414,7 +1414,7 @@ export default {
         {
           "stage": 1,
           "title": "Eleanor’s Royal Power",
-          "para_ref": "[2.1–2.2]",
+          "para_ref": "[2.1]",
           "question": "How did Eleanor of Aquitaine stay powerful into her late sixties?",
           "questionHeading": "How did Eleanor of Aquitaine stay powerful into her late sixties?",
           "step": 1,
@@ -1424,7 +1424,7 @@ export default {
         {
           "stage": 2,
           "title": "Margery Kempe’s Voice",
-          "para_ref": "[2.3–2.4]",
+          "para_ref": "[2.2]",
           "question": "How did Margery Kempe challenge bishops without writing a word herself?",
           "questionHeading": "How did Margery Kempe challenge bishops without writing a word herself?",
           "step": 2,
@@ -1434,7 +1434,7 @@ export default {
         {
           "stage": 3,
           "title": "Margaret Paston’s Manor",
-          "para_ref": "[2.5–2.6]",
+          "para_ref": "[2.3]",
           "question": "What does Margaret Paston’s 1448 letter show about gentry wives?",
           "questionHeading": "What does Margaret Paston’s 1448 letter show about gentry wives?",
           "step": 3,
@@ -1444,7 +1444,7 @@ export default {
         {
           "stage": 4,
           "title": "Ordinary Work & Survival",
-          "para_ref": "[2.7–2.8]",
+          "para_ref": "[2.4]",
           "question": "Why do royal and gentry women survive more clearly in written records?",
           "questionHeading": "Why do royal and gentry women survive more clearly in written records?",
           "step": 4,
@@ -1454,7 +1454,7 @@ export default {
         {
           "stage": 5,
           "title": "Comparing Female Agency",
-          "para_ref": "[2.9–2.10]",
+          "para_ref": "[2.5]",
           "question": "What linked all three women despite their very different social ranks?",
           "questionHeading": "What linked all three women despite their very different social ranks?",
           "step": 5,
@@ -2444,7 +2444,7 @@ export default {
         {
           "stage": 1,
           "title": "Welsh Law & Cilmeri 1282",
-          "para_ref": "[3.1–3.2]",
+          "para_ref": "[3.1]",
           "question": "Why did Welsh divisions make Gwynedd harder to defend in 1282?",
           "questionHeading": "Why did Welsh divisions make Gwynedd harder to defend in 1282?",
           "step": 1,
@@ -2454,7 +2454,7 @@ export default {
         {
           "stage": 2,
           "title": "Statute & Iron Ring Castles",
-          "para_ref": "[3.3–3.4]",
+          "para_ref": "[3.2]",
           "question": "How did castles and law help Edward I lock down northern Wales?",
           "questionHeading": "How did castles and law help Edward I lock down northern Wales?",
           "step": 2,
@@ -2464,7 +2464,7 @@ export default {
         {
           "stage": 3,
           "title": "Bruce & Bannockburn 1314",
-          "para_ref": "[3.5–3.6]",
+          "para_ref": "[3.3]",
           "question": "How did terrain and schiltrons defeat Edward II at Bannockburn?",
           "questionHeading": "How did terrain and schiltrons defeat Edward II at Bannockburn?",
           "step": 3,
@@ -2474,7 +2474,7 @@ export default {
         {
           "stage": 4,
           "title": "Arbroath 1320 & Pennal 1406",
-          "para_ref": "[3.7–3.8]",
+          "para_ref": "[3.4]",
           "question": "How did written letters express Welsh and Scottish independence?",
           "questionHeading": "How did written letters express Welsh and Scottish independence?",
           "step": 4,
@@ -2484,7 +2484,7 @@ export default {
         {
           "stage": 5,
           "title": "Weighing Causes of Freedom",
-          "para_ref": "[3.9–3.10]",
+          "para_ref": "[3.5]",
           "question": "Why did Wales fall under English rule while Scotland stayed free?",
           "questionHeading": "Why did Wales fall under English rule while Scotland stayed free?",
           "step": 5,
@@ -2621,7 +2621,7 @@ export default {
       ],
       "quiz": [
         {
-          "question": "Why is studying Wales, Scotland, and England separately called Four Nations?",
+          "question": "Why is studying England, Wales, Scotland, and Ireland together called Four Nations?",
           "options": [
             "Clashes over law, pride, and sovereignty",
             "It joins all kings into one single London family",
@@ -2631,7 +2631,7 @@ export default {
           "answer": "Clashes over law, pride, and sovereignty",
           "explanation": "Medieval Britain contained distinct nations, laws, and identities.",
           "correct": 0,
-          "q": "Why is studying Wales, Scotland, and England separately called Four Nations?",
+          "q": "Why is studying England, Wales, Scotland, and Ireland together called Four Nations?",
           "a": "Clashes over law, pride, and sovereignty",
           "stage": 5,
           "tier": "causal"
@@ -3442,52 +3442,57 @@ export default {
         {
           "stage": 1,
           "title": "Muster Rolls & Archers 1415",
-          "para_ref": "[4.1–4.2]",
+          "para_ref": "[4.1]",
           "question": "How did written plans and ordinary archers help win Agincourt?",
           "questionHeading": "How did written plans and ordinary archers help win Agincourt?",
           "step": 1,
           "heading": "How did written plans and ordinary archers help win Agincourt?",
-          "prose_hash": "e6b49dca79"
+          "prose_hash": "e6b49dca79",
+          "date": "1337–1360"
         },
         {
           "stage": 2,
           "title": "Victory Songs & War Cost",
-          "para_ref": "[4.3–4.4]",
+          "para_ref": "[4.2]",
           "question": "What did English victory songs hide about ordinary wartime lives?",
           "questionHeading": "What did English victory songs hide about ordinary wartime lives?",
           "step": 2,
           "heading": "What did English victory songs hide about ordinary wartime lives?",
-          "prose_hash": "78e171994a"
+          "prose_hash": "78e171994a",
+          "date": "1360–1415"
         },
         {
           "stage": 3,
           "title": "Joan of Arc & Orléans 1429",
-          "para_ref": "[4.5–4.6]",
+          "para_ref": "[4.3]",
           "question": "Why was Joan of Arc lifting Orléans in 1429 a turning point?",
           "questionHeading": "Why was Joan of Arc lifting Orléans in 1429 a turning point?",
           "step": 3,
           "heading": "Why was Joan of Arc lifting Orléans in 1429 a turning point?",
-          "prose_hash": "e63e765dbe"
+          "prose_hash": "e63e765dbe",
+          "date": "1429–1431"
         },
         {
           "stage": 4,
           "title": "Rouen Trial & Cannons 1453",
-          "para_ref": "[4.7–4.8]",
+          "para_ref": "[4.4]",
           "question": "How did Joan’s trial and French cannons shape the war’s ending?",
           "questionHeading": "How did Joan’s trial and French cannons shape the war’s ending?",
           "step": 4,
           "heading": "How did Joan’s trial and French cannons shape the war’s ending?",
-          "prose_hash": "cf8f31c77e"
+          "prose_hash": "cf8f31c77e",
+          "date": "1431–1453"
         },
         {
           "stage": 5,
           "title": "Significance Past 1453",
-          "para_ref": "[4.9–4.10]",
+          "para_ref": "[4.5]",
           "question": "Why did 1453 defeat ripple straight into crisis back inside England?",
           "questionHeading": "Why did 1453 defeat ripple straight into crisis back inside England?",
           "step": 5,
           "heading": "Why did 1453 defeat ripple straight into crisis back inside England?",
-          "prose_hash": "928d7cbba7"
+          "prose_hash": "928d7cbba7",
+          "date": "1453"
         }
       ],
       "causal_domino_spine": {
@@ -4248,10 +4253,10 @@ export default {
         },
         {
           "act": 4,
-          "title": "Leicester Car Park and the 1485–1517 Bridge",
-          "theme_heading": "Leicester Car Park and the 1485–1517 Bridge",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.7]</span> In 2012, Leicester archaeologists uncovered Richard’s skeleton beneath Greyfriars car park. Bone tests revealed real curved spine <strong>scoliosis</strong> plus fatal skull wounds — yet zero withered arm. The <strong>Modern View</strong> sees neither pure monster nor innocent saint, just a ruthless medieval king trapped in brutal times.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.8]</span> Did Bosworth end medieval life overnight? Villages kept praying in parish churches and ploughing fields on 23 August 1485. Yet Henry VII wed Elizabeth of York and boosted the <strong>Tudor Rose</strong> emblem. He also curbed private armies and saved cash — building the calm throne Henry VIII gained by 1517.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.7]</span> In 2012, Leicester archaeologists uncovered Richard’s skeleton beneath Greyfriars car park. Bone tests revealed real curved spine <strong>scoliosis</strong> plus fatal skull wounds — yet zero withered arm. The <strong>Modern View</strong> sees neither pure monster nor innocent saint, just a ruthless medieval king trapped in brutal times.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.8]</span> Did Bosworth end medieval life overnight? Villages kept praying in parish churches and ploughing fields on 23 August 1485. Yet Henry VII wed Elizabeth of York and boosted the <strong>Tudor Rose</strong> emblem. He also curbed private armies and saved cash — building the calm throne Henry VIII gained by 1517.</p>",
+          "title": "Leicester Car Park and the 1485–1509 Bridge",
+          "theme_heading": "Leicester Car Park and the 1485–1509 Bridge",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.7]</span> In 2012, Leicester archaeologists uncovered Richard’s skeleton beneath Greyfriars car park. Bone tests revealed real curved spine <strong>scoliosis</strong> plus fatal skull wounds — yet zero withered arm. The <strong>Modern View</strong> sees neither pure monster nor innocent saint, just a ruthless medieval king trapped in brutal times.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.8]</span> Did Bosworth end medieval life overnight? Villages kept praying in parish churches and ploughing fields on 23 August 1485. Yet Henry VII wed Elizabeth of York and boosted the <strong>Tudor Rose</strong> emblem. He also curbed private armies and saved cash — building the calm throne Henry VIII inherited in 1509.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.7]</span> In 2012, Leicester archaeologists uncovered Richard’s skeleton beneath Greyfriars car park. Bone tests revealed real curved spine <strong>scoliosis</strong> plus fatal skull wounds — yet zero withered arm. The <strong>Modern View</strong> sees neither pure monster nor innocent saint, just a ruthless medieval king trapped in brutal times.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.8]</span> Did Bosworth end medieval life overnight? Villages kept praying in parish churches and ploughing fields on 23 August 1485. Yet Henry VII wed Elizabeth of York and boosted the <strong>Tudor Rose</strong> emblem. He also curbed private armies and saved cash — building the calm throne Henry VIII inherited in 1509.</p>",
           "image": "/images/medieval_lives_and_wars/mlw_l5_plate_tudor_rose.jpg",
           "image_alt": "Close-up detail of a painted golden and red-and-white Tudor Rose pendant from Hans Holbein’s portrait of Thomas More",
           "caption": "Henry VII’s red-and-white Tudor Rose united York and Lancaster badges as smart royal propaganda after 1486.",
@@ -4312,7 +4317,7 @@ export default {
                 "b": "Daily parish life stayed medieval while Henry VII rebuilt stability."
               }
             ],
-            "prose_hash": "d8066d948bbf"
+            "prose_hash": "d250d7728e4e"
           }
         }
       ],
@@ -4443,7 +4448,7 @@ export default {
         }
       ],
       "teacher_notes": {
-        "primer": "Follows Ofsted 2023 guidance: cuts tangled Plantagenet family trees to ONE structural rule (capable adult king holding noble trust) and pivots into a gripping Interpretations enquiry contrasting Tudor propaganda (More) against live archaeology (Foard 2009, Leicester 2012). Closes with a clean 1485–1517 handoff to Year 8 Monarchy, Religion & Power L1.",
+        "primer": "Follows Ofsted 2023 guidance: cuts tangled Plantagenet family trees to ONE structural rule (capable adult king holding noble trust) and pivots into a gripping Interpretations enquiry contrasting Tudor propaganda (More) against live archaeology (Foard 2009, Leicester 2012). Closes with a clean 1485–1509 handoff to Year 8 Monarchy, Religion & Power L1.",
         "objectives": [
           {
             "objective": "Explain why weak royal leadership after 1453 opened civil war without memorising endless battles.",
@@ -4456,7 +4461,7 @@ export default {
             "question": "Why do historians disagree when looking at the same king?"
           },
           {
-            "objective": "Evaluate continuity and change across 1485–1517 into the Tudor unit.",
+            "objective": "Evaluate continuity and change across 1485–1509 into the Tudor unit.",
             "primer": "Link Source E (Henry VII) back to L1 parish life and forward to 1517.",
             "question": "Did a village ploughman wake up in a totally new world on 23 August 1485?"
           }
@@ -4467,7 +4472,7 @@ export default {
         {
           "stage": 1,
           "title": "Weak Rule & Towton 1461",
-          "para_ref": "[5.1–5.2]",
+          "para_ref": "[5.1]",
           "question": "Why did Henry VI’s collapse after 1453 spark civil war among nobles?",
           "questionHeading": "Why did Henry VI’s collapse after 1453 spark civil war among nobles?",
           "step": 1,
@@ -4477,7 +4482,7 @@ export default {
         {
           "stage": 2,
           "title": "Tudor Tale of Richard III",
-          "para_ref": "[5.3–5.4]",
+          "para_ref": "[5.2]",
           "question": "Why did Tudor writers like Thomas More paint Richard III as a monster?",
           "questionHeading": "Why did Tudor writers like Thomas More paint Richard III as a monster?",
           "step": 2,
@@ -4487,7 +4492,7 @@ export default {
         {
           "stage": 3,
           "title": "Bosworth Metal-Detector Dig",
-          "para_ref": "[5.5–5.6]",
+          "para_ref": "[5.3]",
           "question": "How did the 2005–2009 survey change where historians put Bosworth?",
           "questionHeading": "How did the 2005–2009 survey change where historians put Bosworth?",
           "step": 3,
@@ -4496,18 +4501,18 @@ export default {
         },
         {
           "stage": 4,
-          "title": "Leicester Dig & 1485–1517",
-          "para_ref": "[5.7–5.8]",
+          "title": "Leicester Dig & 1485–1509",
+          "para_ref": "[5.4]",
           "question": "What changed after 1485 — and what stayed medieval for villagers?",
           "questionHeading": "What changed after 1485 — and what stayed medieval for villagers?",
           "step": 4,
           "heading": "What changed after 1485 — and what stayed medieval for villagers?",
-          "prose_hash": "0e9fc176be"
+          "prose_hash": "9b44fdfeef"
         },
         {
           "stage": 5,
           "title": "Weighing Both Views",
-          "para_ref": "[5.9–5.10]",
+          "para_ref": "[5.5]",
           "question": "Why do Tudor books and modern digs judge Richard III so differently?",
           "questionHeading": "Why do Tudor books and modern digs judge Richard III so differently?",
           "step": 5,
@@ -4543,11 +4548,11 @@ export default {
           },
           {
             "stage": 4,
-            "title": "Leicester Dig & 1485–1517",
+            "title": "Leicester Dig & 1485–1509",
             "link": "Bone tests refined myth while Henry VII quietly restored Tudor stability.",
             "question": "What changed after 1485 — and what stayed medieval for villagers?",
             "step": 4,
-            "prose_hash": "0e9fc176be"
+            "prose_hash": "9b44fdfeef"
           },
           {
             "stage": 5,
@@ -4651,7 +4656,7 @@ export default {
             "prompt": "Why did each writer reach such a different conclusion?"
           }
         ],
-        "verdictPrompt": "Why did daily parish life stay medieval across 1485–1517 even as Henry VII transformed royal stability and wealth?"
+        "verdictPrompt": "Why did daily parish life stay medieval across 1485–1509 even as Henry VII transformed royal stability and wealth?"
       },
       "quick_quiz": [
         {
@@ -4717,7 +4722,7 @@ export default {
           "tier": "recall"
         },
         {
-          "question": "Which bloody 1461 battle is marked today by Dacre’s Cross?",
+          "question": "Which bloody 1461 battle saw snowy slaughter that killed thousands?",
           "options": [
             "The muddy Battle of Agincourt in France",
             "The boggy Battle of Bannockburn in Scotland",
@@ -4725,9 +4730,9 @@ export default {
             "Snowy slaughter at Towton"
           ],
           "answer": "Snowy slaughter at Towton",
-          "explanation": "Towton on Palm Sunday 1461 brought huge battlefield losses.",
+          "explanation": "Towton on Palm Sunday 1461 brought huge battlefield losses in driving snow.",
           "correct": 3,
-          "q": "Which bloody 1461 battle is marked today by Dacre’s Cross?",
+          "q": "Which bloody 1461 battle saw snowy slaughter that killed thousands?",
           "a": "Snowy slaughter at Towton",
           "stage": 1,
           "tier": "recall"
@@ -5070,7 +5075,7 @@ export default {
           {
             "badge": "Outcome",
             "heading": "Uniting Both Roses",
-            "date": "1485–1517",
+            "date": "1485–1509",
             "img": "/images/medieval_lives_and_wars/mlw_l5_plate_tudor_rose.jpg",
             "mode": "cover",
             "stat": "Uniting Both Roses",
@@ -5087,7 +5092,7 @@ export default {
           "Weak Rule & Towton 1461",
           "Tudor Tale of Richard III",
           "Bosworth Metal-Detector Dig",
-          "Leicester Dig & 1485–1517",
+          "Leicester Dig & 1485–1509",
           "Weighing Both Views"
         ]
       },

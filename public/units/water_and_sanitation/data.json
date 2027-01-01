@@ -1,5 +1,5 @@
 {
-  "synopsis": "Two thousand years of human filth, deadly waterborne pestilence, and the desperate struggle for pure water. From Roman military engineers carving mountain aqueducts and baths to medieval monks engineering lead conduits against the Black Death, Britain's crowded cities were recurring death-traps. Follow the fearless visionaries—from John Snow mapping the Broad Street pump to Joseph Bazalgette blasting three hundred million bricks into the London subsoil to defeat the Great Stink—who conquered miasma theory and rebuilt public health from the sewers up.",
+  "synopsis": "Two thousand years of human filth, deadly waterborne pestilence, and the desperate struggle for pure water. From Roman military engineers carving mountain aqueducts and baths to medieval monks engineering lead conduits to keep their abbeys clean, Britain's crowded cities were recurring death-traps. Follow the fearless visionaries—from John Snow mapping the Broad Street pump to Joseph Bazalgette blasting three hundred million bricks into the London subsoil to defeat the Great Stink—who conquered miasma theory and rebuilt public health from the sewers up.",
   "synopsis_tags": [
     "Roman Aqueducts & Baths",
     "Medieval Lead Conduits",
@@ -2155,7 +2155,8 @@
           "caption": "Architectural cutaway of a Roman public bathhouse (thermae) showing the underground furnace, copper boilers, and hot-to-cold pools.",
           "prompt": "Explain how the underground furnace and tiered pools shown in Source D made bathing enjoyable yet hid invisible health dangers:"
         }
-      }
+      },
+      "period": "AD 43–410"
     },
     {
       "id": "lesson_2",
@@ -4109,7 +4110,7 @@
             "trigger": "In 1665, the Great Plague killed nearly 100,000 Londoners, while authorities relied on medieval measures like red crosses, locked quarantines, and smoking tobacco.",
             "connective": "Revealed that despite the 17th-century Scientific Revolution, epidemic medicine remained trapped in medieval miasma theory and humoral dogma.",
             "question": "Why did London’s actions in the 1665 Great Plague fail to stop fleas?",
-            "prose_hash": "7257c297bc"
+            "prose_hash": "11be8c69fe"
           }
         ]
       },
@@ -4118,7 +4119,7 @@
           "step": 1,
           "para_ref": "[3.1]",
           "paraRef": "[3.1]",
-          "date": "1500–1600",
+          "date": "1500–1700",
           "heading": "How did London’s fast population growth overwhelm Tudor waste systems?",
           "questionHeading": "How did London’s fast population growth overwhelm Tudor waste systems?",
           "bullets": [
@@ -4282,7 +4283,7 @@
           "title": "The Great Plague of 1665 & The Miasma Trap",
           "dates": "1665",
           "question": "Why did London’s actions in the 1665 Great Plague fail to stop fleas?",
-          "prose_hash": "7257c297bc"
+          "prose_hash": "11be8c69fe"
         }
       ],
       "did_you_know": "Sir John Harington named his satirical book about his flush toilet \"The Metamorphosis of Ajax\". This was a cheeky Elizabethan pun: in 1596, a toilet was commonly known as a \"jakes\", so \"a Jakes\" sounded exactly like the Greek mythological hero Ajax! Queen Elizabeth was amused by the invention, but banned Harington from court for his crude jokes.",
@@ -4578,7 +4579,7 @@
           "image_alt": "John Dunstall’s 1665 nine-panel pictorial broadside London’s Dreadful Visitation showing plague sickrooms, red-crossed quarantined houses, fleeing barges on the Thames, dead-carts, and mass burial pits",
           "caption": "John Dunstall, London’s Dreadful Visitation (1665–1666 Pictorial Broadside): Contemporary nine-panel woodcut documenting quarantined houses, Searchers of the Dead, smoking miasma fires, and overflowing parish burial pits during the Great Plague of 1665.",
           "isReversed": true,
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> English scientists such as William Harvey and Robert Hooke studied blood flow and lenses in the 1660s. Yet epidemic medicine stayed trapped inside medieval <strong>miasma</strong> beliefs. When the <strong>Great Plague</strong> killed nearly 100,000 Londoners in 1665, officials still blamed poisoned night air.</p><p class=\"prose-p\">Watchmen locked sick families indoors behind painted red crosses reading <em>\"Lord Have Mercy Upon Us\"</em>. Boys at Eton College were even forced to smoke tobacco to block bad air. Killing stray cats and dogs let plague-carrying rat fleas thrive, showing bright minds still missed the real killer.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> English scientists such as William Harvey, who explained blood circulation in 1628, and Robert Hooke, who studied lenses in the 1660s, broke new ground. Yet epidemic medicine stayed trapped inside medieval <strong>miasma</strong> beliefs. When the <strong>Great Plague</strong> killed nearly 100,000 Londoners in 1665, officials still blamed poisoned night air.</p><p class=\"prose-p\">Watchmen locked sick families indoors behind painted red crosses reading <em>\"Lord Have Mercy Upon Us\"</em>. Boys at Eton College were even forced to smoke tobacco to block bad air. Killing stray cats and dogs let plague-carrying rat fleas thrive, showing bright minds still missed the real killer.</p>",
           "sources": [
             {
               "id": "water_l3_src_d",
@@ -4638,7 +4639,7 @@
               "story_bridge": "The Lord Mayor's 1665 orders reveal the poor sworn women searchers whose bedside inspections produced those weekly plague totals."
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> English scientists such as William Harvey and Robert Hooke studied blood flow and lenses in the 1660s. Yet epidemic medicine stayed trapped inside medieval <strong>miasma</strong> beliefs. When the <strong>Great Plague</strong> killed nearly 100,000 Londoners in 1665, officials still blamed poisoned night air.</p><p class=\"prose-p\">Watchmen locked sick families indoors behind painted red crosses reading <em>\"Lord Have Mercy Upon Us\"</em>. Boys at Eton College were even forced to smoke tobacco to block bad air. Killing stray cats and dogs let plague-carrying rat fleas thrive, showing bright minds still missed the real killer.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> English scientists such as William Harvey, who explained blood circulation in 1628, and Robert Hooke, who studied lenses in the 1660s, broke new ground. Yet epidemic medicine stayed trapped inside medieval <strong>miasma</strong> beliefs. When the <strong>Great Plague</strong> killed nearly 100,000 Londoners in 1665, officials still blamed poisoned night air.</p><p class=\"prose-p\">Watchmen locked sick families indoors behind painted red crosses reading <em>\"Lord Have Mercy Upon Us\"</em>. Boys at Eton College were even forced to smoke tobacco to block bad air. Killing stray cats and dogs let plague-carrying rat fleas thrive, showing bright minds still missed the real killer.</p>",
           "concept_widget": {
             "layout": "matrix",
             "placement": "post_stage_5",
@@ -4667,7 +4668,7 @@
               }
             ],
             "discussion_prompt": "Why did clever inventions like Harington’s toilet and the New River leave ordinary Stuart Londoners just as exposed to disease?",
-            "prose_hash": "59270026655d"
+            "prose_hash": "65d315843267"
           },
           "pair_bridge": "Weekly death bill vs sworn women searchers",
           "plate_tabs": [
@@ -5824,7 +5825,7 @@
         "imageMaxHeightMm": 78,
         "pairedExtract": {
           "heading": "Step 2 • Paired Eyewitness Record — Samuel Pepys’s Cellar (20 October 1660)",
-          "text": "“Going down to my cellar this morning, I put my foot into a great heap of turds, by which I find that Sir Luke Crew’s house of office is fallen into my cellar, which do trouble me, but for this day I could do no more... tomorrow we must get people to dig and carry it away.”",
+          "text": "“Going down into my cellar to look I stepped into a great heap of [filth], by which I found that Mr. Turner’s house of office is full and comes into my cellar, which do trouble me, but I shall have it helped.” — Samuel Pepys, Diary (20 October 1660).",
           "attribution": "Samuel Pepys, Navy Office clerk, secret shorthand diary (London, 20 October 1660)"
         },
         "closingStepHeading": "Step 3 • Synthesis Verdict",
@@ -5945,7 +5946,7 @@
         },
         {
           "term": "Cholera",
-          "definition": "A lethal, waterborne bacterial disease causing rapid dehydration, diarrhea, and death within hours.",
+          "definition": "A lethal, waterborne bacterial disease causing rapid dehydration, diarrhoea, and death within hours.",
           "syllables": "chol-er-a",
           "phonetic": "kol-er-uh",
           "tier": "Tier 3"
@@ -6933,7 +6934,7 @@
           "step": 5,
           "para_ref": "[4.5]",
           "paraRef": "[4.5]",
-          "date": "1858–1865",
+          "date": "1858–1875",
           "heading": "How did Joseph Bazalgette’s 82 miles of sewers clean up the Thames?",
           "questionHeading": "How did Joseph Bazalgette’s 82 miles of sewers clean up the Thames?",
           "bullets": [
@@ -7512,7 +7513,7 @@
           "extract": "“On looking over the edge of the ditch... the water is literally the colour of strong green tea... yet in this ditch, which is a common sewer, I saw a woman lowering a bucket to draw water for drinking.”",
           "attribution": "Henry Mayhew, Jacob’s Island, Bermondsey (The Morning Chronicle, 24 September 1849)",
           "q1Title": "1848 Ignored vs 1858 Action",
-          "q1Text": "Why did MPs leave Chadwick’s 1848 Act optional, yet vote £3 million for Joseph Bazalgette in eighteen days during June 1858?",
+          "q1Text": "Why did MPs leave Chadwick’s 1848 Act optional, yet vote £3 million for Joseph Bazalgette in eighteen days during July–August 1858?",
           "q2Title": "Mayhew (1849) & King Cholera (1852)",
           "q2Text": "How does Mayhew’s eyewitness report explain why burning tar barrels and flushing closets into the Thames worsened cholera?"
         }
@@ -7730,7 +7731,7 @@
             "tag": "⚖️ COMPULSORY 1875 ACT",
             "trigger": "Benjamin Disraeli’s government replaced laissez-faire permissive rules with Britain's first compulsory public health statute.",
             "connective": "Forced all local councils to appoint Medical Officers of Health, supply clean piped water, and maintain sewers, conquering waterborne disease.",
-            "question": "Why did the 1875 Public Health Act succeed across all of Great Britain?",
+            "question": "Why did Disraeli’s 1875 Public Health Act finally compel local councils?",
             "workbook_question": "Why did the 1875 Public Health Act mark the final death of laissez-faire in Britain?",
             "prose_hash": "8715833bdf"
           }
@@ -8740,8 +8741,8 @@
           "para_ref": "[5.5]",
           "paraRef": "[5.5]",
           "date": "1875",
-          "heading": "Why did the 1875 Public Health Act succeed across all of Great Britain?",
-          "questionHeading": "Why did the 1875 Public Health Act succeed across all of Great Britain?",
+          "heading": "Why did Disraeli’s 1875 Public Health Act finally compel local councils?",
+          "questionHeading": "Why did Disraeli’s 1875 Public Health Act finally compel local councils?",
           "bullets": [
             "Public Health Act 1875",
             "Compulsory Municipal Officers & Water",
@@ -8766,7 +8767,7 @@
           "model_sentence": "Replacing optional guidelines with mandatory health duties, the <strong>Public Health Act 1875</strong> required <strong>Compulsory Municipal Officers & Water</strong>, cementing the definitive <strong>End of Laissez-Faire Ideology</strong>.",
           "title": "The Public Health Act of 1875: The Compulsory Sanitary State",
           "dates": "1875",
-          "question": "Why did the 1875 Public Health Act succeed across all of Great Britain?",
+          "question": "Why did Disraeli’s 1875 Public Health Act finally compel local councils?",
           "prose_hash": "8715833bdf"
         }
       ],
@@ -9289,7 +9290,7 @@
           "q1Title": "Snow & Whitehead Detective Chain (1854)",
           "q1Text": "How did the Lion Brewery clue and Baby Frances Lewis at 40 Broad Street prove cholera travelled in water rather than air?",
           "q2Title": "Lab Proof & 1867 Votes (1861–1875)",
-          "q2Text": "Why did it take Pasteur’s 1861 flasks, the 1867 vote, and Koch’s 1884 microscope before clean water became compulsory under Disraeli’s 1875 Act?",
+          "q2Text": "How did Pasteur’s 1861 flasks and the 1867 vote enable Disraeli’s 1875 Act—before Koch later proved the cholera bacterium in 1884?",
           "q3Title": "Spot Map Evidence (1854)",
           "q3Text": "Using John Snow’s Spot Map (Source A), explain why removing the pump handle on 8 September ended Soho’s outbreak:"
         }

@@ -349,7 +349,8 @@
       margin-bottom: 6px;
     }
     .subpage-num {
-      width: 60px;
+      min-width: 76px;
+      width: auto;
       background: var(--acc);
       color: #ffffff;
       border-radius: 6px;
@@ -357,25 +358,29 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 3px 2px;
+      padding: 3px 8px;
       flex-shrink: 0;
     }
-    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.08em; opacity: 0.92; }
+    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.05em; opacity: 0.92; white-space: nowrap; }
     .subpage-num span { font-size: 16.5pt; font-weight: 900; line-height: 1.1; }
     .subpage-tt {
       flex: 1;
+      min-width: 0;
       border-bottom: 3px solid var(--acc);
       padding-bottom: 3px;
     }
     .subpage-kicker {
-      font-size: 7.1pt;
+      font-size: 6.7pt;
       font-weight: 800;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.05em;
       color: var(--acc-dark);
       text-transform: uppercase;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .subpage-tt h2 {
-      font-size: 13.8pt;
+      font-size: 12.8pt;
       font-weight: 900;
       color: var(--navy);
       line-height: 1.18;
@@ -565,7 +570,7 @@
       font-weight: 900;
       letter-spacing: 0.03em;
       color: var(--acc-dark);
-      text-transform: uppercase;
+      text-transform: none;
       line-height: 1.18;
     }
     .flow-lbl {
@@ -886,7 +891,9 @@
       justify-content: flex-start;
       gap: 9px;
     }
-    .quiz-grid.quiz-grid-2col {
+    .quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) .quiz-ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; row-gap: 5px; }
+.quiz-grid.quiz-grid-2col {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
@@ -956,6 +963,7 @@
     .page-cover .dir-sub-note,
     .page-cover .dir-table th,
     .page-cover .ftr,
+    .page:last-of-type .subpage-num small { letter-spacing: 0.02em !important; white-space: nowrap !important; }
     .page:last-of-type .subpage-kicker,
     .page:last-of-type .subpage-num small,
     .page:last-of-type .quiz-e-pill,
@@ -974,7 +982,7 @@
     <div class="cover-body-wrap" style="flex: 1 1 0%; padding-bottom: 12px;">
       <div class="cover-top-bar">
         <span>HISTORYSTEP · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
-        <span>PURE NARRATIVE CLASSROOM TEXTBOOK · STAGE 1–5 EDITION</span>
+        <span>KEY STAGE 3 CLASSROOM TEXTBOOK</span>
       </div>
 
       
@@ -987,8 +995,8 @@
             <p class="cover-sub">Stuarts, Three Kingdoms, Levellers, Witchcraft Trials, Cromwell, Fire &amp; the 1689 Bill of Rights</p>
           </div>
           <div class="cover-meta-pills">
-            <span class="meta-chip">6 Canonical Enquiries</span>
-            <span class="meta-chip">Stage 1–5 Aligned</span>
+            <span class="meta-chip">6 Historical Enquiries</span>
+            <span class="meta-chip">Classroom Reader</span>
             <span class="meta-chip">30 Recall Qs</span>
           </div>
         </div>
@@ -1004,7 +1012,7 @@
       <div class="cover-synopsis-card" style="">
         <div class="syn-head">
           <span class="syn-kicker">THE BIG STORY · 1603–1689</span>
-          <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
+          <span class="syn-tag">Curriculum Overview</span>
         </div>
         <p class="syn-body" style="font-size: 10.81pt;">Between 1603 and 1689, one royal line ruled England, Scotland, and Ireland—yet separate laws, rival churches, and fierce arguments over royal power broke the union apart. Trace how gunpowder fears and Divine Right hardened mistrust under James I, why prayer-book riots in Edinburgh and rebellion in Ulster plunged all Three Kingdoms into civil war, how soldiers, women, and witchfinders turned everyday life upside down, and why plague, fire, and 1688 finally placed lasting limits on the British Crown.</p>
       </div>
@@ -1012,8 +1020,8 @@
       
       <div class="cover-dir-wrap">
         <div class="dir-banner">
-          <span>CANONICAL ENQUIRY TABLE OF CONTENTS</span>
-          <span class="dir-sub-note">Two-Page Spreads · Stage 1–5 Narrative Architecture</span>
+          <span>ENQUIRY TABLE OF CONTENTS</span>
+          <span class="dir-sub-note">Two-Page Spreads · 6 Historical Enquiries</span>
         </div>
         <table class="dir-table dir-table-dense">
           <thead>
@@ -1499,7 +1507,7 @@
               <p class="prose-p" style="font-size: 14.4pt; line-height: 1.8; margin-bottom: 15px;">When Queen Elizabeth died childless in spring 1603, cheering crowds watched King James VI of Scotland ride south along muddy English roads. His peaceful arrival ended Tudor rule and created the <strong>Union of the Crowns</strong>, placing Scotland, England, and Ireland under one Stuart king.</p>
 <p class="prose-p" style="font-size: 14.4pt; line-height: 1.8; margin-bottom: 0px;">James soon urged English MPs to unite Scottish and English laws into one kingdom called Great Britain. Lawmakers firmly refused, fearing northern courtiers would take royal jobs and weaken old English customs. Scottish nobles resented losing their king’s daily court in Edinburgh, leaving three proud, wary realms sharing one crown.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.4pt;"><strong>1.</strong> Why did English MPs refuse to unite laws with Scotland in 1603?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.4pt;"><strong>1.</strong> Why did English MPs refuse to unite laws with Scotland after 1603?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
@@ -1535,7 +1543,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">KEY STAGE 3 HISTORY · STUARTS, CIVIL WAR, WITCHCRAFT &amp; 1689 (1603–1689)</div>
-          <h2 class="hdr-h2">Two Crowns &amp; The Gunpowder Plot — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Two Crowns &amp; The Gunpowder Plot — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1603–1625</div>
       </div>
@@ -1566,7 +1574,7 @@
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.25pt; line-height: 1.67; margin-bottom: 8.5px;">“The state of monarchy is the supremest thing upon earth,” King James warned English MPs in March 1610. At the heart of Stuart rule stood the <strong>Divine Right</strong> of kings. He claimed God placed rulers above judges, laws, and elected chambers.</p>
+              <p class="prose-p" style="font-size: 13.25pt; line-height: 1.67; margin-bottom: 8.5px;">“The state of monarchy is the supremest thing upon earth”, King James warned English MPs in March 1610. At the heart of Stuart rule stood the <strong>Divine Right</strong> of kings. He claimed God placed rulers above judges, laws, and elected chambers.</p>
 <p class="prose-p" style="font-size: 13.25pt; line-height: 1.67; margin-bottom: 0px;">Landowners packed into the Commons pushed back hard against that sweeping claim. They grumbled at lavish royal court spending, feared James’s plan for a Spanish Catholic marriage, and fiercely guarded Parliament’s ancient control over taxes. When talks failed in 1610, an angry James ruled for seven years with almost no Parliament.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.25pt;"><strong>4.</strong> Why did Divine Right cause fierce rows with MPs from 1610?</div>
@@ -1698,7 +1706,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">KEY STAGE 3 HISTORY · STUARTS, CIVIL WAR, WITCHCRAFT &amp; 1689 (1603–1689)</div>
-          <h2 class="hdr-h2">One King, Three Kingdoms: The Slide to Civil War — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">One King, Three Kingdoms: The Slide to Civil War — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1625–1642</div>
       </div>
@@ -1861,7 +1869,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">KEY STAGE 3 HISTORY · STUARTS, CIVIL WAR, WITCHCRAFT &amp; 1689 (1603–1689)</div>
-          <h2 class="hdr-h2">Civil War, Levellers &amp; Regicide — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Civil War, Levellers &amp; Regicide — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1642–1649</div>
       </div>
@@ -1892,7 +1900,7 @@
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.25pt; line-height: 1.65; margin-bottom: 8px;">Charles refused to accept defeat. From captivity in 1648, he secretly backed a Scottish invasion to ignite a second civil war across Britain. Bitter army chiefs now called him “that man of blood,” convinced the King would never keep peace.</p>
+              <p class="prose-p" style="font-size: 13.25pt; line-height: 1.65; margin-bottom: 8px;">Charles refused to accept defeat. From captivity in 1648, he secretly backed a Scottish invasion to ignite a second civil war across Britain. Bitter army chiefs now called him “that man of blood”, convinced the King would never keep peace.</p>
 <p class="prose-p" style="font-size: 13.25pt; line-height: 1.65; margin-bottom: 0px;">Wasting no time, soldiers seized control of Parliament itself. In December 1648, Colonel Thomas Pride barred moderate MPs from Westminster, leaving a small “Rump” willing to act. On trial in Westminster Hall in January 1649, Charles kept his hat on and demanded “by what power I am called hither.” Judges still convicted him, and fifty-nine men signed his death warrant.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.25pt;"><strong>4.</strong> Why did soldiers purge Parliament and put Charles I on trial?</div>
@@ -2024,7 +2032,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">KEY STAGE 3 HISTORY · STUARTS, CIVIL WAR, WITCHCRAFT &amp; 1689 (1603–1689)</div>
-          <h2 class="hdr-h2">Fear in the Villages: Witchcraft Trials — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Fear in the Villages: Witchcraft Trials — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1645–1647</div>
       </div>
@@ -2163,7 +2171,7 @@
             
             <div class="block-prose">
               <p class="prose-p" style="font-size: 14pt; line-height: 1.71; margin-bottom: 12.5px;">Heavy siege cannons battered Ireland’s eastern towns through autumn 1649. On 11 September, Cromwell stormed <strong>Drogheda</strong> and ordered no quarter once its walls fell. Roughly three thousand <strong>garrison</strong> troops, surrendering men, priests, and townsfolk died. Wexford suffered a similar bloody sack in October.</p>
-<p class="prose-p" style="font-size: 14pt; line-height: 1.71; margin-bottom: 0px;">Brutality scarred Ireland for centuries. Cromwell reported Drogheda as “a righteous judgement of God,” claiming terror would force other towns to surrender fast. Worse followed once fighting ended. The 1652 Irish Settlement Act stripped Catholic landowners of fertile estates, driving families west to Connaught’s rocky soil in harsh <strong>resettlement</strong> that scarred generations.</p>
+<p class="prose-p" style="font-size: 14pt; line-height: 1.71; margin-bottom: 0px;">Brutality scarred Ireland for centuries. Cromwell reported Drogheda as “a righteous judgement of God”, claiming terror would force other towns to surrender fast. Worse followed once fighting ended. The 1652 Irish Settlement Act stripped Catholic landowners of fertile estates, driving families west to Connaught’s rocky soil in harsh <strong>resettlement</strong> that scarred generations.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14pt;"><strong>2.</strong> What happened at Drogheda and under the 1652 Irish Settlement Act?</div>
           </div>
@@ -2187,7 +2195,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">KEY STAGE 3 HISTORY · STUARTS, CIVIL WAR, WITCHCRAFT &amp; 1689 (1603–1689)</div>
-          <h2 class="hdr-h2">Cromwell, Ireland &amp; The Republic — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Cromwell, Ireland &amp; The Republic — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1649–1660</div>
       </div>
@@ -2283,7 +2291,7 @@
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">5</div>
+          <div class="flow-kicker">1689</div>
           <div class="flow-lbl">Bill of Rights, Three Kingdoms, and 1689</div>
         </div>
       </div>
@@ -2350,55 +2358,55 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">KEY STAGE 3 HISTORY · STUARTS, CIVIL WAR, WITCHCRAFT &amp; 1689 (1603–1689)</div>
-          <h2 class="hdr-h2">Plague, Fire &amp; the 1689 Settlement — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Plague, Fire &amp; the 1689 Settlement — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1660–1689</div>
+        <div class="hdr-dt" style="background: var(--navy);">1689</div>
       </div>
     </div>
 
     <div class="prose-wrap">
       <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 13.8px;">
+          <div class="block-section spread-block" style="margin-bottom: 14px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title" style="font-size: 10.13pt;">The Great Fire and Brick Streets</span>
+              <span class="block-title" style="font-size: 10.15pt;">The Great Fire and Brick Streets</span>
               <span class="block-date">1666–1667</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.25pt; line-height: 1.65; margin-bottom: 8px;">Before dawn on 2 September 1666, sparks leapt from Thomas Farriner’s bakery in Pudding Lane. Dry wood, stored tar, and a fierce east wind drove flames across London for four days. Families fled onto Thames boats while Samuel Pepys buried his wine and cheese before crews blew up gaps to halt the Great Fire.</p>
-<p class="prose-p" style="font-size: 13.25pt; line-height: 1.65; margin-bottom: 0px;">When smoke cleared, 13,200 houses and 87 churches lay in ruins, including Old St Paul’s Cathedral. Architect Christopher Wren sketched grand avenues, yet MPs rejected his plan to protect old land plots. Still, the 1667 <strong>Rebuilding Act</strong> banned wooden fronts and ordered safer brick and stone walls.</p>
+              <p class="prose-p" style="font-size: 13.3pt; line-height: 1.66; margin-bottom: 8.1px;">Before dawn on 2 September 1666, sparks leapt from Thomas Farriner’s bakery in Pudding Lane. Dry wood, stored tar, and a fierce east wind drove flames across London for four days. Families fled onto Thames boats while Samuel Pepys buried his wine and cheese before crews blew up gaps to halt the Great Fire.</p>
+<p class="prose-p" style="font-size: 13.3pt; line-height: 1.66; margin-bottom: 0px;">When smoke cleared, 13,200 houses and 87 churches lay in ruins, including Old St Paul’s Cathedral. Architect Christopher Wren sketched grand avenues, yet MPs rejected his plan to protect old land plots. Still, the 1667 <strong>Rebuilding Act</strong> banned wooden fronts and ordered safer brick and stone walls.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.25pt;"><strong>3.</strong> How did the 1667 Rebuilding Act change London after the Fire?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.3pt;"><strong>3.</strong> How did the 1667 Rebuilding Act change London after the Fire?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 13.8px;">
+          <div class="block-section spread-block" style="margin-bottom: 14px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title" style="font-size: 10.13pt;">James II and the Dutch Fleet</span>
+              <span class="block-title" style="font-size: 10.15pt;">James II and the Dutch Fleet</span>
               <span class="block-date">1685–1688</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.25pt; line-height: 1.65; margin-bottom: 8px;">Old Stuart fears roared back in 1685. When Charles II died, his Catholic brother James II kept a peacetime army and appointed Catholic officers. He used royal declarations to bypass Parliament’s anti-Catholic laws, alarming Protestants across Britain.</p>
-<p class="prose-p" style="font-size: 13.25pt; line-height: 1.65; margin-bottom: 0px;">Two June 1688 shocks broke James’s reign. First, his queen bore a Catholic son, threatening a lasting Catholic line. Weeks later, London crowds roared as juries freed the <strong>Seven Bishops</strong> who had refused his Declaration of Indulgence. English nobles invited Protestant Dutch prince William of Orange, who landed at Brixham on 5 November 1688, Gunpowder Plot day, as James fled.</p>
+              <p class="prose-p" style="font-size: 13.3pt; line-height: 1.66; margin-bottom: 8.1px;">Old Stuart fears roared back in 1685. When Charles II died, his Catholic brother James II kept a peacetime army and appointed Catholic officers. He used royal declarations to bypass Parliament’s anti-Catholic laws, alarming Protestants across Britain.</p>
+<p class="prose-p" style="font-size: 13.3pt; line-height: 1.66; margin-bottom: 0px;">Two June 1688 shocks broke James’s reign. First, his queen bore a Catholic son, threatening a lasting Catholic line. Weeks later, London crowds roared as juries freed the <strong>Seven Bishops</strong> who had refused his Declaration of Indulgence. English nobles invited Protestant Dutch prince William of Orange, who landed at Brixham on 5 November 1688, Gunpowder Plot day, as James fled.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.25pt;"><strong>4.</strong> Why did English nobles invite William of Orange in 1688?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.3pt;"><strong>4.</strong> Why did English nobles invite William of Orange in 1688?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title" style="font-size: 10.13pt;">Bill of Rights, Three Kingdoms, and 1689</span>
-              
+              <span class="block-title" style="font-size: 10.15pt;">Bill of Rights, Three Kingdoms, and 1689</span>
+              <span class="block-date">1689</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.25pt; line-height: 1.65; margin-bottom: 8px;">On 16 December 1689, William and Mary accepted England’s <strong>Bill of Rights</strong>, barring monarchs from taxing, suspending laws, or keeping peacetime armies without Parliament. Eight months earlier, Scotland passed its own <strong>Claim of Right</strong> in April 1689, ending royal bishops there. Outside Westminster, however, bloody fighting struck Highland Scotland and Ireland at the Boyne in 1690.</p>
-<p class="prose-p" style="font-size: 13.25pt; line-height: 1.65; margin-bottom: 0px;">Weighing 1660 against 1689 reveals major change standing beside deep continuity. Wealthy landowners still ran government, ordinary men and women still lacked votes, and Irish conflict stayed bitter. Yet between James I’s 1603 Divine Right and 1689’s signed limits, unchecked royal power ended for good before the 1707 Union.</p>
+              <p class="prose-p" style="font-size: 13.3pt; line-height: 1.66; margin-bottom: 8.1px;">On 16 December 1689, William and Mary accepted England’s <strong>Bill of Rights</strong>, barring monarchs from taxing, suspending laws, or keeping peacetime armies without Parliament. Eight months earlier, Scotland passed its own <strong>Claim of Right</strong> in April 1689, ending royal bishops there. Outside Westminster, however, bloody fighting struck Highland Scotland and Ireland at the Boyne in 1690.</p>
+<p class="prose-p" style="font-size: 13.3pt; line-height: 1.66; margin-bottom: 0px;">Weighing 1660 against 1689 reveals major change standing beside deep continuity. Wealthy landowners still ran government, ordinary men and women still lacked votes, and Irish conflict stayed bitter. Yet between James I’s 1603 Divine Right and 1689’s signed limits, unchecked royal power ended for good before the 1707 Union.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.25pt;"><strong>5.</strong> How far did Britain change between 1660 and December 1689?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.3pt;"><strong>5.</strong> How far did Britain change between 1660 and December 1689?</div>
           </div>
       </div>
     </div>
@@ -2418,7 +2426,7 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">KEY STAGE 3 HISTORY · STUARTS, CIVIL WAR, WITCHCRAFT &amp; 1689 (1603–1689) · ACTIVE RECALL</div>
-          <h2>Master Knowledge Retrieval Quiz (Questions 1–30)</h2>
+          <h2>Master Knowledge Retrieval Quiz <span style="white-space:nowrap;">(Questions 1–30)</span></h2>
         </div>
         <div class="subpage-pill">Partner / Solo</div>
       </div>
@@ -2427,67 +2435,68 @@
         <b>Classroom &amp; Homework Retrieval Protocol:</b> Test your partner aloud or write full-sentence answers in your exercise book using the page references shown. Zero answers are printed so this classroom textbook remains reusable all year.
       </div>
 
-      <div class="quiz-grid quiz-grid-2col" style="gap: 9.7px;">
+      <div class="quiz-grid quiz-grid-2col" style="gap: 9.9px;">
         
-        <div class="quiz-card" style="padding: 10.4px 12px;">
+        <div class="quiz-card" style="padding: 10.6px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.48pt;"><span class="quiz-e-pill">E1</span> Enquiry 01: Two Crowns &amp; The Gunpowder Plot</span>
+            <span class="quiz-card-tt" style="font-size: 9.53pt;"><span class="quiz-e-pill">E1</span> Enquiry 01: Two Crowns &amp; The Gunpowder Plot</span>
             <span class="quiz-card-loc">pp. 4–5</span>
           </div>
-          <ol class="quiz-ol" start="1" style="font-size: 10.35pt; line-height: 1.46;">
-            <li style="margin-bottom: 4.5px;">Which two kingdoms joined under one king during the 1603 Union of the Crowns?</li><li style="margin-bottom: 4.5px;">Why did English MPs refuse James’s plan for one united Great Britain parliament?</li><li style="margin-bottom: 4.5px;">Which third kingdom did James also rule alongside Scotland and England?</li><li style="margin-bottom: 4.5px;">What peace treaty did James sign in 1604 that initially raised Catholic hopes?</li><li style="margin-bottom: 0px;">What were recusant fines used to punish in early Stuart England?</li>
+          <ol class="quiz-ol" start="1" style="font-size: 10.45pt; line-height: 1.47;">
+            <li style="margin-bottom: 4.7px;">Which two kingdoms joined under one king during the 1603 Union of the Crowns?</li><li style="margin-bottom: 4.7px;">Why did English MPs refuse James’s plan for one united Great Britain parliament?</li><li style="margin-bottom: 4.7px;">Which third kingdom did James also rule alongside Scotland and England?</li><li style="margin-bottom: 4.7px;">What peace treaty did James sign in 1604 that initially raised Catholic hopes?</li><li style="margin-bottom: 0px;">What were recusant fines used to punish in early Stuart England?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 10.4px 12px;">
+        <div class="quiz-card" style="padding: 10.6px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.48pt;"><span class="quiz-e-pill">E2</span> Enquiry 02: One King, Three Kingdoms: The Slide to Civil War</span>
+            <span class="quiz-card-tt" style="font-size: 9.53pt;"><span class="quiz-e-pill">E2</span> Enquiry 02: One King, Three Kingdoms: The Slide to Civil War</span>
             <span class="quiz-card-loc">pp. 6–7</span>
           </div>
-          <ol class="quiz-ol" start="6" style="font-size: 10.35pt; line-height: 1.46;">
-            <li style="margin-bottom: 4.5px;">How long did Charles I govern England during his Personal Rule without Parliament?</li><li style="margin-bottom: 4.5px;">What old coastal tax did Charles stretch across inland counties?</li><li style="margin-bottom: 4.5px;">Who led Charles’s controversial religious changes inside the Church of England?</li><li style="margin-bottom: 4.5px;">Which landowner was put on trial in 1637 for refusing twenty shillings of Ship Money?</li><li style="margin-bottom: 0px;">In which Edinburgh cathedral did the 1637 prayer-book riot break out?</li>
+          <ol class="quiz-ol" start="6" style="font-size: 10.45pt; line-height: 1.47;">
+            <li style="margin-bottom: 4.7px;">How long did Charles I govern England during his Personal Rule without Parliament?</li><li style="margin-bottom: 4.7px;">What old coastal tax did Charles stretch across inland counties?</li><li style="margin-bottom: 4.7px;">Who led Charles’s controversial religious changes inside the Church of England?</li><li style="margin-bottom: 4.7px;">Which landowner was put on trial in 1637 for refusing twenty shillings of Ship Money?</li><li style="margin-bottom: 0px;">In which Edinburgh cathedral did the 1637 prayer-book riot break out?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 10.4px 12px;">
+        <div class="quiz-card" style="padding: 10.6px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.48pt;"><span class="quiz-e-pill">E3</span> Enquiry 03: Civil War, Levellers &amp; Regicide</span>
+            <span class="quiz-card-tt" style="font-size: 9.53pt;"><span class="quiz-e-pill">E3</span> Enquiry 03: Civil War, Levellers &amp; Regicide</span>
             <span class="quiz-card-loc">pp. 8–9</span>
           </div>
-          <ol class="quiz-ol" start="11" style="font-size: 10.35pt; line-height: 1.46;">
-            <li style="margin-bottom: 4.5px;">Which side formed an alliance with Scottish Covenanters during the war in 1643?</li><li style="margin-bottom: 4.5px;">Who served as commander-in-chief of Parliament’s New Model Army?</li><li style="margin-bottom: 4.5px;">How did the New Model Army choose its officers differently from older armies?</li><li style="margin-bottom: 4.5px;">On what date did Parliament defeat Charles I decisively at the Battle of Naseby?</li><li style="margin-bottom: 0px;">Where did army officers and ordinary soldiers debate voting rights in October 1647?</li>
+          <ol class="quiz-ol" start="11" style="font-size: 10.45pt; line-height: 1.47;">
+            <li style="margin-bottom: 4.7px;">Which side formed an alliance with Scottish Covenanters during the war in 1643?</li><li style="margin-bottom: 4.7px;">Who served as commander-in-chief of Parliament’s New Model Army?</li><li style="margin-bottom: 4.7px;">How did the New Model Army choose its officers differently from older armies?</li><li style="margin-bottom: 4.7px;">On what date did Parliament defeat Charles I decisively at the Battle of Naseby?</li><li style="margin-bottom: 0px;">Where did army officers and ordinary soldiers debate voting rights in October 1647?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 10.4px 12px;">
+        <div class="quiz-card" style="padding: 10.6px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.48pt;"><span class="quiz-e-pill">E4</span> Enquiry 04: Fear in the Villages: Witchcraft Trials</span>
+            <span class="quiz-card-tt" style="font-size: 9.53pt;"><span class="quiz-e-pill">E4</span> Enquiry 04: Fear in the Villages: Witchcraft Trials</span>
             <span class="quiz-card-loc">pp. 10–11</span>
           </div>
-          <ol class="quiz-ol" start="16" style="font-size: 10.35pt; line-height: 1.46;">
-            <li style="margin-bottom: 4.5px;">Which English region saw the largest wave of witch trials in 1645–1647?</li><li style="margin-bottom: 4.5px;">What object did some villagers bury under hearths to block bad luck?</li><li style="margin-bottom: 4.5px;">What 1590–1591 Scottish trials fuelled King James VI’s fear of witchcraft?</li><li style="margin-bottom: 4.5px;">Where and when was James VI’s Daemonologie first published?</li><li style="margin-bottom: 0px;">Which law made making a pact with evil spirits a hanging crime in England?</li>
+          <ol class="quiz-ol" start="16" style="font-size: 10.45pt; line-height: 1.47;">
+            <li style="margin-bottom: 4.7px;">Which English region saw the largest wave of witch trials in 1645–1647?</li><li style="margin-bottom: 4.7px;">What object did some villagers bury under hearths to block bad luck?</li><li style="margin-bottom: 4.7px;">What 1590–1591 Scottish trials fuelled King James VI’s fear of witchcraft?</li><li style="margin-bottom: 4.7px;">Where and when was James VI’s Daemonologie first published?</li><li style="margin-bottom: 0px;">Which law made making a pact with evil spirits a hanging crime in England?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 10.4px 12px;">
+        <div class="quiz-card" style="padding: 10.6px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.48pt;"><span class="quiz-e-pill">E5</span> Enquiry 05: Cromwell, Ireland &amp; The Republic</span>
+            <span class="quiz-card-tt" style="font-size: 9.53pt;"><span class="quiz-e-pill">E5</span> Enquiry 05: Cromwell, Ireland &amp; The Republic</span>
             <span class="quiz-card-loc">pp. 12–13</span>
           </div>
-          <ol class="quiz-ol" start="21" style="font-size: 10.35pt; line-height: 1.46;">
-            <li style="margin-bottom: 4.5px;">Why did Parliament fear Ireland and Scotland right after Charles I died in 1649?</li><li style="margin-bottom: 4.5px;">In what month and year did Oliver Cromwell land in Dublin?</li><li style="margin-bottom: 4.5px;">Which walled Irish town did Cromwell storm brutally on 11 September 1649?</li><li style="margin-bottom: 4.5px;">Which second Irish port fell violently to Cromwell’s army in October 1649?</li><li style="margin-bottom: 0px;">How did Cromwell describe Drogheda in his letter to Speaker Lenthall?</li>
+          <ol class="quiz-ol" start="21" style="font-size: 10.45pt; line-height: 1.47;">
+            <li style="margin-bottom: 4.7px;">Why did Parliament fear Ireland and Scotland right after Charles I died in 1649?</li><li style="margin-bottom: 4.7px;">In what month and year did Oliver Cromwell land in Dublin?</li><li style="margin-bottom: 4.7px;">Which walled Irish town did Cromwell storm brutally on 11 September 1649?</li><li style="margin-bottom: 4.7px;">Which second Irish port fell violently to Cromwell’s army in October 1649?</li><li style="margin-bottom: 0px;">How did Cromwell describe Drogheda in his letter to Speaker Lenthall?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 10.4px 12px;">
+        <div class="quiz-card" style="padding: 10.6px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.48pt;"><span class="quiz-e-pill">E6</span> Enquiry 06: Plague, Fire &amp; the 1689 Settlement</span>
+            <span class="quiz-card-tt" style="font-size: 9.53pt;"><span class="quiz-e-pill">E6</span> Enquiry 06: Plague, Fire &amp; the 1689 Settlement</span>
             <span class="quiz-card-loc">pp. 14–15</span>
           </div>
-          <ol class="quiz-ol" start="26" style="font-size: 10.35pt; line-height: 1.46;">
-            <li style="margin-bottom: 4.5px;">Which general helped arrange the Restoration of King Charles II in May 1660?</li><li style="margin-bottom: 4.5px;">What promise did Charles II make inside his 1660 Declaration of Breda?</li><li style="margin-bottom: 4.5px;">Which popular entertainment reopened after Charles II returned in 1660?</li><li style="margin-bottom: 4.5px;">Which power did Parliament firmly keep even after welcoming Charles II back?</li><li style="margin-bottom: 0px;">How did watchmen try to slow the 1665 Great Plague inside London?</li>
+          <ol class="quiz-ol" start="26" style="font-size: 10.45pt; line-height: 1.47;">
+            <li style="margin-bottom: 4.7px;">Which general helped arrange the Restoration of King Charles II in May 1660?</li><li style="margin-bottom: 4.7px;">What promise did Charles II make inside his 1660 Declaration of Breda?</li><li style="margin-bottom: 4.7px;">Which popular entertainment reopened after Charles II returned in 1660?</li><li style="margin-bottom: 4.7px;">Which power did Parliament firmly keep even after welcoming Charles II back?</li><li style="margin-bottom: 0px;">How did watchmen try to slow the 1665 Great Plague inside London?</li>
           </ol>
         </div>
+        
       </div>
     </div>
 

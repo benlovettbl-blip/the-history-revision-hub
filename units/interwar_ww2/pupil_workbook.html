@@ -548,16 +548,21 @@
     .kc-rm-ref {
       font-weight: 900;
       color: #000000;
-      width: 24px;
+      min-width: 26px;
+      width: auto;
       flex-shrink: 0;
+      white-space: nowrap;
     }
     .kc-rm-date {
       font-weight: 800;
       font-size: 7.1pt;
       color: #000000;
-      width: 74px;
+      min-width: 74px;
+      width: auto;
+      max-width: 155px;
       flex-shrink: 0;
       white-space: nowrap;
+      padding-right: 6px;
     }
     .kc-rm-q {
       font-weight: 700;
@@ -676,11 +681,13 @@
     }
     .kc-vocab-item {
       display: flex;
-      align-items: center;
+      align-items: flex-start;
       gap: 4px;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
+      white-space: normal;
+      overflow: visible;
+      text-overflow: clip;
+      min-width: 0;
+      overflow-wrap: break-word;
     }
     .kc-vocab-box {
       display: inline-block;
@@ -1407,13 +1414,16 @@
     /* v2 Readability Lift Overrides for Shared Lesson Notes & Write-Up Components */
     .kc-enquiry { font-size: 9.1pt !important; line-height: 1.22 !important; }
     .kc-roadmap-row { font-size: 9.0pt !important; line-height: 1.22 !important; padding: 2.2px 0 !important; }
-    .kc-rm-date { font-size: 8.2pt !important; width: 88px !important; white-space: nowrap; flex-shrink: 0; }
-    .kc-rm-ref { font-size: 8.4pt !important; width: 32px !important; }
-    .kc-vocab-item { font-size: 9.0pt !important; }
+    .kc-rm-date { font-size: 8.0pt !important; min-width: 82px !important; width: auto !important; max-width: 155px !important; white-space: nowrap; flex-shrink: 0; padding-right: 6px; }
+    .kc-rm-ref { font-size: 8.2pt !important; min-width: 30px !important; width: auto !important; white-space: nowrap; flex-shrink: 0; padding-right: 3px; }
+    .kc-roadmap-row { gap: 4px !important; }
+    .kc-vocab-grid { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; gap: 3px 8px !important; }
+    .kc-vocab-item { font-size: 8.4pt !important; line-height: 1.16 !important; white-space: normal !important; overflow: visible !important; text-overflow: clip !important; align-items: flex-start !important; min-width: 0; overflow-wrap: break-word; }
+    .kc-vocab-box { margin-top: 2px; }
     .kc-model-cue { font-size: 8.2pt !important; font-weight: 800; }
     .kc-model-note { font-size: 8.9pt !important; }
     .kew-connectives { font-size: 9.0pt !important; line-height: 1.32 !important; padding: 4.5px 8px !important; }
-    .kew-selfcheck { font-size: 9.0pt !important; padding-top: 4px !important; border-top: none !important; }
+    .kew-selfcheck { font-size: 9.0pt !important; padding-top: 4px !important; border-top: none !important; display: flex !important; flex-wrap: wrap !important; gap: 4px 14px !important; }
   
   </style>
 </head>
@@ -1476,10 +1486,10 @@
                 Why Did Europe’s Peace Collapse Into Global War?
               </h2>
               <p class="cover-blurb-p" style="font-family: 'Lora', Georgia, serif; font-size: 9.2pt; line-height: 1.32; color: #1e293b; margin: 0 0 4px 0;">
-                Traces the collapse of European democracy after 1919, the bitter debate over appeasement, Britain’s narrow 1940 survival behind radar, codebreakers, and flawed Home Front unity, the interlocking turning points of Stalingrad, El Alamein, and Normandy, the indispensable role of 2.5 million Indian, African, Caribbean, and Dominion forces, and the atomic end of the Pacific War leading into 1945’s Cold War.
+                Traces the collapse of European democracy after 1919, the bitter debate over appeasement, Britain’s narrow 1940 survival behind radar, codebreakers, and flawed Home Front unity, the interlocking turning points of Stalingrad, El Alamein, and Normandy, the indispensable role of over 5 million Empire and Commonwealth forces, including 2.5 million Indian volunteers, and the atomic end of the Pacific War leading into 1945’s Cold War.
               </p>
               <p class="cover-blurb-p" style="font-family: 'Lora', Georgia, serif; font-size: 9.2pt; line-height: 1.32; color: #1e293b; margin: 0;">
-                Connecting 1919 Paris to 1945’s Cold War, these six enquiries ask how ordinary civilians, codebreakers, and 2.5 million Commonwealth volunteers shaped victory.
+                Connecting 1919 Paris to 1945’s Cold War, these six enquiries ask how ordinary civilians, codebreakers, and 2.5 million Indian volunteers and millions more from across the Commonwealth shaped victory.
               </p>
             </div>
             <div data-cover-key-question style="border-left: 3.5px solid #9a3412; background: #f8fafc; padding: 3.5px 7px; font-size: 7.6pt; line-height: 1.22; color: #0f172a; margin-top: 3px; flex-shrink: 0;">
@@ -1509,7 +1519,7 @@
       <tr style="border-bottom: 0.9px solid #cbd5e1;">
         <td data-cover-enq-cell style="padding: 2.8px 7px; border-right: 1px solid #cbd5e1;">
           <div data-cover-enq-title style="font-size: 8.5pt; font-weight: 900; color: #0f284e; line-height: 1.15;">
-            Enquiry 1: Democracy vs Dictatorship in Interwar Europe (1919–1933)
+            Enquiry 1: Democracy vs Dictatorship in Interwar Europe (1919–1938)
           </div>
           <div data-cover-enq-q style="font-size: 7.6pt; font-weight: 600; color: #334155; line-height: 1.16; margin-top: 0.5px;">
             Why did dictatorships triumph—and tighten their grip—across interwar Europe?
@@ -1538,7 +1548,7 @@
             Enquiry 3: 1940 Survival, Battle of Britain &amp; The Blitz (1940–1941)
           </div>
           <div data-cover-enq-q style="font-size: 7.6pt; font-weight: 600; color: #334155; line-height: 1.16; margin-top: 0.5px;">
-            How did Britain survive 1940—and did the &quot;Blitz Spirit&quot; really unite the nation?
+            How did Britain survive 1940—and did the “Blitz Spirit” really unite the nation?
           </div>
         </td>
         <td data-cover-enq-pages class="spec-chk-item" style="text-align: center; font-size: 8.0pt; font-weight: 800; color: #0f284e; border-right: 1px solid #cbd5e1; white-space: nowrap; padding: 2px 6px;">pp. 6–7</td>
@@ -1548,7 +1558,7 @@
       <tr style="border-bottom: 0.9px solid #cbd5e1;">
         <td data-cover-enq-cell style="padding: 2.8px 7px; border-right: 1px solid #cbd5e1;">
           <div data-cover-enq-title style="font-size: 8.5pt; font-weight: 900; color: #0f284e; line-height: 1.15;">
-            Enquiry 4: Global Turning Points — Stalingrad, El Alamein &amp; D-Day (1941–1944)
+            Enquiry 4: Global Turning Points — Stalingrad, El Alamein &amp; D-Day (1941–1945)
           </div>
           <div data-cover-enq-q style="font-size: 7.6pt; font-weight: 600; color: #334155; line-height: 1.16; margin-top: 0.5px;">
             Why was the war decided at Stalingrad, El Alamein, and Normandy?
@@ -1609,7 +1619,7 @@
               <span class="kc-badge">Enquiry 01</span>
               <span class="kc-kicker-meta">Key Stage 3 History • Interwar Dictatorships &amp; WWII (1919–1945)</span>
             </div>
-            <h2 class="kc-title">Democracy vs Dictatorship in Interwar Europe (1919–1933)</h2>
+            <h2 class="kc-title">Democracy vs Dictatorship in Interwar Europe <span style="white-space:nowrap;">(1919–1938)</span></h2>
             <div class="kc-enquiry" data-pupil-text="true">Why did dictatorships triumph—and tighten their grip—across interwar Europe?</div>
           </div>
           
@@ -1882,7 +1892,7 @@
               <span class="kc-badge">Enquiry 02</span>
               <span class="kc-kicker-meta">Key Stage 3 History • Interwar Dictatorships &amp; WWII (1919–1945)</span>
             </div>
-            <h2 class="kc-title">Appeasement &amp; The Road to War (1933–1939)</h2>
+            <h2 class="kc-title">Appeasement &amp; The Road to War <span style="white-space:nowrap;">(1933–1939)</span></h2>
             <div class="kc-enquiry" data-pupil-text="true">Was appeasement a fatal mistake or a desperate gamble for time?</div>
           </div>
           
@@ -2093,8 +2103,8 @@
             <div data-pupil-text="true" class="core-extract-lora" style="font-size: 9.5pt; line-height: 1.38;">“By throwing away Czechoslovakia’s thirty-five divisions and mountain forts at Munich, Britain’s timid ministers fed Hitler’s appetite, humiliated loyal allies, and handed Germany one full year to arm its Panzer divisions even faster.”</div>
           </div>
           <div style="border-top: 2.5px solid #000000; padding-top: 4px;">
-            <div data-pupil-text="true" style="font-size: 9.0pt; font-weight: 900; text-transform: uppercase;">Interpretation B • Archival Revisionism (1993)</div>
-            <div data-pupil-text="true" style="font-size: 9.0pt; font-weight: 700; border-bottom: 0.9px solid #000000; padding-bottom: 2px; margin-bottom: 4px;">R. A. C. Parker, Chamberlain and Appeasement (1993)</div>
+            <div data-pupil-text="true" style="font-size: 9.0pt; font-weight: 900; text-transform: uppercase;">Interpretation B • Archival Revisionism (1970s)</div>
+            <div data-pupil-text="true" style="font-size: 9.0pt; font-weight: 700; border-bottom: 0.9px solid #000000; padding-bottom: 2px; margin-bottom: 4px;">David Dilks, “Appeasement Revisited” (1972)</div>
             <div data-pupil-text="true" class="core-extract-lora" style="font-size: 9.5pt; line-height: 1.38;">“Cabinet files from 1938 reveal that Britain’s Dominions refused to fight over Prague and Fighter Command still lacked radar-guided Spitfires; however flawed morally, Munich bought eleven vital months for air defence.”</div>
           </div>
       </div>
@@ -2105,7 +2115,7 @@
             <tr>
               <th style="width: 32mm;">Audit Lens</th>
               <th>“Cato” / Traditional (1940)</th>
-              <th>R. A. C. Parker (1993)</th>
+              <th>David Dilks (1972)</th>
             </tr>
           </thead>
           <tbody>
@@ -2205,8 +2215,8 @@
               <span class="kc-badge">Enquiry 03</span>
               <span class="kc-kicker-meta">Key Stage 3 History • Interwar Dictatorships &amp; WWII (1919–1945)</span>
             </div>
-            <h2 class="kc-title">1940 Survival, Battle of Britain &amp; The Blitz (1940–1941)</h2>
-            <div class="kc-enquiry" data-pupil-text="true">How did Britain survive 1940—and did the &quot;Blitz Spirit&quot; really unite the nation?</div>
+            <h2 class="kc-title">1940 Survival, Battle of Britain &amp; The Blitz <span style="white-space:nowrap;">(1940–1941)</span></h2>
+            <div class="kc-enquiry" data-pupil-text="true">How did Britain survive 1940—and did the “Blitz Spirit” really unite the nation?</div>
           </div>
           
     <div class="verso-lesson-qr" style="display: flex; flex-direction: column; align-items: center; justify-content: center; width: 14mm; flex-shrink: 0; margin-left: 8px;">
@@ -2468,7 +2478,7 @@
               <span class="kc-badge">Enquiry 04</span>
               <span class="kc-kicker-meta">Key Stage 3 History • Interwar Dictatorships &amp; WWII (1919–1945)</span>
             </div>
-            <h2 class="kc-title">Global Turning Points — Stalingrad, El Alamein &amp; D-Day (1941–1944)</h2>
+            <h2 class="kc-title">Global Turning Points — Stalingrad, El Alamein &amp; D-Day <span style="white-space:nowrap;">(1941–1945)</span></h2>
             <div class="kc-enquiry" data-pupil-text="true">Why was the war decided at Stalingrad, El Alamein, and Normandy?</div>
           </div>
           
@@ -2761,7 +2771,7 @@
               <span class="kc-badge">Enquiry 05</span>
               <span class="kc-kicker-meta">Key Stage 3 History • Interwar Dictatorships &amp; WWII (1919–1945)</span>
             </div>
-            <h2 class="kc-title">Global Empire &amp; Commonwealth Forces in WWII (1939–1945)</h2>
+            <h2 class="kc-title">Global Empire &amp; Commonwealth Forces in WWII <span style="white-space:nowrap;">(1939–1945)</span></h2>
             <div class="kc-enquiry" data-pupil-text="true">Why could Britain not have won without the Empire and Commonwealth?</div>
           </div>
           
@@ -3049,7 +3059,7 @@
               <span class="kc-badge">Enquiry 06</span>
               <span class="kc-kicker-meta">Key Stage 3 History • Interwar Dictatorships &amp; WWII (1919–1945)</span>
             </div>
-            <h2 class="kc-title">The Pacific War, Hiroshima &amp; 1945 Aftermath (1941–1945)</h2>
+            <h2 class="kc-title">The Pacific War, Hiroshima &amp; 1945 Aftermath <span style="white-space:nowrap;">(1941–1945)</span></h2>
             <div class="kc-enquiry" data-pupil-text="true">Did the atomic bomb end the Second World War—or trigger the Cold War?</div>
           </div>
           
@@ -3291,13 +3301,13 @@
     <div data-bottom-source-block="true" class="core-bottom-source" style="flex: 1; min-height: 0;">
       
     <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 8px; margin-bottom: 3px;">
-      <span style="font-size: 9.2pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.25px; color: #000000;">Step 2 • Hiroshima Survivor Voice &amp; Potsdam (July–Aug 1945)</span>
-      <span data-pupil-text="true" style="font-size: 9.0pt; font-weight: 700; font-style: italic; color: #000000;">Inspect Potsdam balcony photo on Whiteboard or scan QR</span>
+      <span style="font-size: 9.2pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.25px; color: #000000;">Step 2 • Hiroshima &amp; Potsdam (July–Aug 1945)</span>
+      <span data-pupil-text="true" style="font-size: 9.0pt; font-weight: 700; font-style: italic; color: #000000;">Inspect Potsdam photo on Whiteboard or scan QR</span>
     </div>
       <div style="display: grid; grid-template-columns: 1fr 18mm; gap: 9px; align-items: start; margin-bottom: 3px;">
         <div>
           <div style="border-left: 3px solid #000000; padding: 1px 0 1px 9px; margin-bottom: 3px;">
-                   <div data-pupil-text="true" class="core-extract-lora" style="font-size: 9.4pt; line-height: 1.38;">“I was thirteen years old at school when a bluish-white flash filled the window… Crawling out past blackened, silent figures, I saw a city erased in one second.” — Setsuko Thurlow, Hiroshima survivor (1945). “We have a new weapon of unusual destructive force.” — President Harry Truman to Stalin at Potsdam (24 July 1945).</div>
+                   <div data-pupil-text="true" class="core-extract-lora" style="font-size: 9.4pt; line-height: 1.38;">“I was thirteen years old, decoding messages at the army headquarters, when a bluish-white flash filled the window… Crawling out past silent, burned figures, I saw my city erased.” — Setsuko Thurlow, adapted testimony (2017 Nobel lecture). “We have a new weapon of unusual destructive force.” — President Harry Truman to Stalin at Potsdam (24 July 1945).</div>
                    <div data-caption="true" style="font-size: 8.4pt; font-weight: 700; font-style: italic; margin-top: 2px; color: #000000;">Paired Voices: Hibakusha survivor testimony (Aug 1945) &amp; Potsdam Conference record (July 1945)</div>
                  </div>
           <div data-pupil-text="true" class="core-pupil-copy" style="font-weight: 800; margin-bottom: 1px;">Weighing Setsuko Thurlow’s eyewitness account of Hiroshima against Truman’s remark to Stalin at Potsdam, how far did the atomic bomb end one war while opening the Cold War?</div>
@@ -3353,27 +3363,27 @@
           <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 4px 12px;">
             
         <div data-pupil-text="true" style="display: flex; align-items: baseline; gap: 5px; font-size: 9.0pt; line-height: 1.28; color: #000000;">
-          <span style="white-space: nowrap;">&#9744; <strong>Find #1</strong> (Enquiry 1):</span>
+          <span style="white-space: nowrap;">&#9744; <strong>Object #1</strong> (Enquiry 1):</span>
           <span style="flex: 1; border-bottom: 0.85px solid #000000; min-width: 24mm; height: 3.4mm;"></span>
         </div>
         <div data-pupil-text="true" style="display: flex; align-items: baseline; gap: 5px; font-size: 9.0pt; line-height: 1.28; color: #000000;">
-          <span style="white-space: nowrap;">&#9744; <strong>Find #2</strong> (Enquiry 2):</span>
+          <span style="white-space: nowrap;">&#9744; <strong>Object #2</strong> (Enquiry 2):</span>
           <span style="flex: 1; border-bottom: 0.85px solid #000000; min-width: 24mm; height: 3.4mm;"></span>
         </div>
         <div data-pupil-text="true" style="display: flex; align-items: baseline; gap: 5px; font-size: 9.0pt; line-height: 1.28; color: #000000;">
-          <span style="white-space: nowrap;">&#9744; <strong>Find #3</strong> (Enquiry 3):</span>
+          <span style="white-space: nowrap;">&#9744; <strong>Object #3</strong> (Enquiry 3):</span>
           <span style="flex: 1; border-bottom: 0.85px solid #000000; min-width: 24mm; height: 3.4mm;"></span>
         </div>
         <div data-pupil-text="true" style="display: flex; align-items: baseline; gap: 5px; font-size: 9.0pt; line-height: 1.28; color: #000000;">
-          <span style="white-space: nowrap;">&#9744; <strong>Find #4</strong> (Enquiry 4):</span>
+          <span style="white-space: nowrap;">&#9744; <strong>Object #4</strong> (Enquiry 4):</span>
           <span style="flex: 1; border-bottom: 0.85px solid #000000; min-width: 24mm; height: 3.4mm;"></span>
         </div>
         <div data-pupil-text="true" style="display: flex; align-items: baseline; gap: 5px; font-size: 9.0pt; line-height: 1.28; color: #000000;">
-          <span style="white-space: nowrap;">&#9744; <strong>Find #5</strong> (Enquiry 5):</span>
+          <span style="white-space: nowrap;">&#9744; <strong>Object #5</strong> (Enquiry 5):</span>
           <span style="flex: 1; border-bottom: 0.85px solid #000000; min-width: 24mm; height: 3.4mm;"></span>
         </div>
         <div data-pupil-text="true" style="display: flex; align-items: baseline; gap: 5px; font-size: 9.0pt; line-height: 1.28; color: #000000;">
-          <span style="white-space: nowrap;">&#9744; <strong>Find #6</strong> (Enquiry 6):</span>
+          <span style="white-space: nowrap;">&#9744; <strong>Object #6</strong> (Enquiry 6):</span>
           <span style="flex: 1; border-bottom: 0.85px solid #000000; min-width: 24mm; height: 3.4mm;"></span>
         </div>
           </div>
@@ -3520,12 +3530,12 @@
           <div class="kbc-left">
             <div class="kbc-top">
               <span class="kbc-enq-pill">ENQ 1</span>
-              <span class="kbc-enq-title">Democracy vs Dictatorship in Interwar Europe (1919–1933)</span>
+              <span class="kbc-enq-title">Democracy vs Dictatorship in Interwar Europe (1919–1938)</span>
               <span class="kbc-page-chip">pp. 2–3</span>
             </div>
             <div class="kbc-enq-q">Why did dictatorships triumph—and tighten their grip—across interwar Europe?</div>
             <div class="kbc-signoff">
-              <span class="kbc-story-tag">&#9744; Story: <em>Ten Hours at the Palace</em></span>
+              <span class="kbc-story-tag">&#9744; Story: <em>&ldquo;Ten Hours at the Palace&rdquo;</em></span>
               <span class="kbc-sep">|</span>
               <span class="kbc-quiz-cell">Quiz: <strong>&nbsp;&nbsp;&nbsp;/3</strong></span>
               <span class="kbc-sep">|</span>
@@ -3574,7 +3584,7 @@
             </div>
             <div class="kbc-enq-q">Was appeasement a fatal mistake or a desperate gamble for time?</div>
             <div class="kbc-signoff">
-              <span class="kbc-story-tag">&#9744; Story: <em>“It Is Us Today”</em></span>
+              <span class="kbc-story-tag">&#9744; Story: <em>&ldquo;It Is Us Today&rdquo;</em></span>
               <span class="kbc-sep">|</span>
               <span class="kbc-quiz-cell">Quiz: <strong>&nbsp;&nbsp;&nbsp;/3</strong></span>
               <span class="kbc-sep">|</span>
@@ -3621,9 +3631,9 @@
               <span class="kbc-enq-title">1940 Survival, Battle of Britain &amp; The Blitz (1940–1941)</span>
               <span class="kbc-page-chip">pp. 6–7</span>
             </div>
-            <div class="kbc-enq-q">How did Britain survive 1940—and did the &quot;Blitz Spirit&quot; really unite the nation?</div>
+            <div class="kbc-enq-q">How did Britain survive 1940—and did the “Blitz Spirit” really unite the nation?</div>
             <div class="kbc-signoff">
-              <span class="kbc-story-tag">&#9744; Story: <em>“This Is London”</em></span>
+              <span class="kbc-story-tag">&#9744; Story: <em>&ldquo;This Is London&rdquo;</em></span>
               <span class="kbc-sep">|</span>
               <span class="kbc-quiz-cell">Quiz: <strong>&nbsp;&nbsp;&nbsp;/3</strong></span>
               <span class="kbc-sep">|</span>
@@ -3667,12 +3677,12 @@
           <div class="kbc-left">
             <div class="kbc-top">
               <span class="kbc-enq-pill">ENQ 4</span>
-              <span class="kbc-enq-title" style="white-space: normal; overflow: visible; text-overflow: clip; font-size: 7.75pt; line-height: 1.12;">Global Turning Points — Stalingrad, El Alamein &amp; D-Day (1941–1944)</span>
+              <span class="kbc-enq-title" style="white-space: normal; overflow: visible; text-overflow: clip; font-size: 7.75pt; line-height: 1.12;">Global Turning Points — Stalingrad, El Alamein &amp; D-Day (1941–1945)</span>
               <span class="kbc-page-chip">pp. 8–9</span>
             </div>
             <div class="kbc-enq-q">Why was the war decided at Stalingrad, El Alamein, and Normandy?</div>
             <div class="kbc-signoff">
-              <span class="kbc-story-tag">&#9744; Story: <em>“Once More Unto the Breach”</em></span>
+              <span class="kbc-story-tag">&#9744; Story: <em>&ldquo;Once More Unto the Breach&rdquo;</em></span>
               <span class="kbc-sep">|</span>
               <span class="kbc-quiz-cell">Quiz: <strong>&nbsp;&nbsp;&nbsp;/3</strong></span>
               <span class="kbc-sep">|</span>
@@ -3721,7 +3731,7 @@
             </div>
             <div class="kbc-enq-q">Why could Britain not have won without the Empire and Commonwealth?</div>
             <div class="kbc-signoff">
-              <span class="kbc-story-tag">&#9744; Story: <em>Monsoon Ridge &amp; Night Wings</em></span>
+              <span class="kbc-story-tag">&#9744; Story: <em>&ldquo;Monsoon Ridge &amp; Night Wings&rdquo;</em></span>
               <span class="kbc-sep">|</span>
               <span class="kbc-quiz-cell">Quiz: <strong>&nbsp;&nbsp;&nbsp;/3</strong></span>
               <span class="kbc-sep">|</span>
@@ -3770,7 +3780,7 @@
             </div>
             <div class="kbc-enq-q">Did the atomic bomb end the Second World War—or trigger the Cold War?</div>
             <div class="kbc-signoff">
-              <span class="kbc-story-tag">&#9744; Story: <em>A Flash Over the Rooftops</em></span>
+              <span class="kbc-story-tag">&#9744; Story: <em>&ldquo;A Flash Over the Rooftops&rdquo;</em></span>
               <span class="kbc-sep">|</span>
               <span class="kbc-quiz-cell">Quiz: <strong>&nbsp;&nbsp;&nbsp;/3</strong></span>
               <span class="kbc-sep">|</span>

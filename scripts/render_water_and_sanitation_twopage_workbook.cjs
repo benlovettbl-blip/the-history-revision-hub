@@ -216,7 +216,7 @@ const WAS_CONFIG = {
       captionHtml:
         '<strong>Albert Edelfelt</strong>, <em>Louis Pasteur in His Laboratory</em> (1885, Musée d’Orsay, Paris, Public Domain)',
       clues: [
-        { title: 'Clue 1 (Centre Hands)', detail: 'What is Louis Pasteur lifting toward the window light, and what sits in his other hand?' },
+        { title: 'Clue 1 (Centre Hands)', detail: 'What is Louis Pasteur lifting towards the window light, and what sits in his other hand?' },
         { title: 'Clue 2 (Right Bench)', detail: 'What kinds of scientific tools and containers line the wooden workbench and shelf?' },
         { title: 'Clue 3 (Room & Mood)', detail: 'How do the lighting, clothing, and calm setting differ from the crowded street on Page 8?' },
       ],

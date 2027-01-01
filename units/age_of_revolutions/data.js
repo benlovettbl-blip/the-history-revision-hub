@@ -12,7 +12,7 @@ export default {
   "homepage_background": "/images/age_of_revolutions/l01_banner_bastille_1789.jpg",
   "cover_image_position": "center 35%",
   "cover_caption": "The Storming of the Bastille (Prise de la Bastille), watercolour by Jean-Pierre Houël showing the fortress towers and arrest of Governor de Launay on 14 July 1789 (Bibliothèque nationale de France, Public Domain).",
-  "synopsis": "From the Storming of the Bastille and Haiti’s 1794 emancipation decree through Napoleon’s Code Civil, 1830–1848 European barricades, British Chartism, and the fierce 1866–1928 Votes for Women campaign, trace how excluded citizens forged modern democracy.",
+  "synopsis": "From the Storming of the Bastille and France’s 1794 abolition decree through Napoleon’s Code Civil, 1830–1848 European barricades, British Chartism, and the fierce 1866–1928 Votes for Women campaign, trace how excluded citizens forged modern democracy.",
   "era_atlas": {
     "title": "Age of Revolutions & Suffrage Atlas (1789–1928)",
     "subtitle": "Paris Barricades, Haitian Emancipation, European Uprisings & Britain’s Franchise Campaigns",
@@ -1767,7 +1767,7 @@ export default {
           "act": 4,
           "title": "Marat’s Murder & Mass Trials (1793–July 1794)",
           "theme_heading": "Marat’s Murder & Mass Trials (1793–July 1794)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> Charlotte Corday slipped beside fiery writer <strong>Jean-Paul Marat</strong> in his bath on 13 July 1793, stabbing him to stop the bloodshed. Artist Jacques-Louis David quickly painted Marat like a calm saint, sparking wild fury across Paris.</p><p class=\"prose-p\">Over twelve dark months, Paris courts sent around seventeen thousand people to the blade. Queen Marie Antoinette, feminist <strong>Olympe de Gouges</strong>, and rival Jacobins all died. Fearful deputies finally turned and executed <strong>Robespierre</strong> himself in <strong>July 1794</strong>.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> Charlotte Corday slipped beside fiery writer <strong>Jean-Paul Marat</strong> in his bath on 13 July 1793, stabbing him to stop the bloodshed. Artist Jacques-Louis David quickly painted Marat like a calm saint, sparking wild fury across Paris.</p><p class=\"prose-p\">Over twelve dark months, French revolutionary courts sent around seventeen thousand people to the blade. Queen Marie Antoinette, feminist <strong>Olympe de Gouges</strong>, and rival Jacobins all died. Fearful deputies finally turned and executed <strong>Robespierre</strong> himself in <strong>July 1794</strong>.</p>",
           "isReversed": true,
           "sources": [
             {
@@ -1798,7 +1798,7 @@ export default {
           "image": "/images/age_of_revolutions/l02_b4_death_of_marat_1793.jpg",
           "image_alt": "Jacques-Louis David 1793 oil painting The Death of Marat showing Marat slumped in his draped wooden bath",
           "caption": "Jacques-Louis David, The Death of Marat (1793, oil on canvas, Royal Museums of Fine Arts of Belgium, Brussels, Public Domain).",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> Charlotte Corday slipped beside fiery writer <strong>Jean-Paul Marat</strong> in his bath on 13 July 1793, stabbing him to stop the bloodshed. Artist Jacques-Louis David quickly painted Marat like a calm saint, sparking wild fury across Paris.</p><p class=\"prose-p\">Over twelve dark months, Paris courts sent around seventeen thousand people to the blade. Queen Marie Antoinette, feminist <strong>Olympe de Gouges</strong>, and rival Jacobins all died. Fearful deputies finally turned and executed <strong>Robespierre</strong> himself in <strong>July 1794</strong>.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> Charlotte Corday slipped beside fiery writer <strong>Jean-Paul Marat</strong> in his bath on 13 July 1793, stabbing him to stop the bloodshed. Artist Jacques-Louis David quickly painted Marat like a calm saint, sparking wild fury across Paris.</p><p class=\"prose-p\">Over twelve dark months, French revolutionary courts sent around seventeen thousand people to the blade. Queen Marie Antoinette, feminist <strong>Olympe de Gouges</strong>, and rival Jacobins all died. Fearful deputies finally turned and executed <strong>Robespierre</strong> himself in <strong>July 1794</strong>.</p>",
           "plate_tabs": [
             {
               "label": "Death of Marat",
@@ -1887,7 +1887,7 @@ export default {
               }
             ],
             "discussion_prompt": "Could the French Republic have survived foreign invasion in 1793 without turning to the Terror?",
-            "prose_hash": "010d620915a3"
+            "prose_hash": "ec0d82bc1fc8"
           }
         }
       ],
@@ -2186,8 +2186,8 @@ export default {
         },
         {
           "stage": 1,
-          "question": "How did the flight to Varennes alter ordinary townsfolk’s view of Louis XVI?",
-          "q": "How did the flight to Varennes alter ordinary townsfolk’s view of Louis XVI?",
+          "question": "How did the June 1791 escape attempt alter ordinary townsfolk’s view of Louis XVI?",
+          "q": "How did the June 1791 escape attempt alter ordinary townsfolk’s view of Louis XVI?",
           "options": [
             "Many admired him for dodging rioting crowds safely",
             "To many townsfolk, the king looked like a traitor",
@@ -2539,13 +2539,13 @@ export default {
           "step": 4,
           "title": "Marat & Guillotine",
           "dates": "1793–1794",
-          "question": "Why did Paris courts turn against Marat, feminists, and Robespierre?",
-          "questionHeading": "Why did Paris courts turn against Marat, feminists, and Robespierre?",
+          "question": "Why did revolutionary violence claim Marat, feminists, and Robespierre?",
+          "questionHeading": "Why did revolutionary violence claim Marat, feminists, and Robespierre?",
           "focusClue": "Why did Paris courts turn against Marat, feminists, and Robespierre?",
           "para_ref": "[2.4]",
           "paraRef": "[2.4]",
-          "prose_hash": "7a3cb379ea",
-          "heading": "Why did Paris courts turn against Marat, feminists, and Robespierre?",
+          "prose_hash": "03db5eb4a8",
+          "heading": "Why did revolutionary violence claim Marat, feminists, and Robespierre?",
           "date": "1793–1794"
         },
         {
@@ -2613,8 +2613,8 @@ export default {
             "trigger": "After Charlotte Corday stabbed Marat in July 1793, mass trials killed Queen Marie Antoinette, Olympe de Gouges, and fellow Jacobins until lawmakers arrested Robespierre in July 1794.",
             "desc": "After Charlotte Corday stabbed Marat in July 1793, mass trials killed Queen Marie Antoinette, Olympe de Gouges, and fellow Jacobins until lawmakers arrested Robespierre in July 1794.",
             "connective": "Yet even amidst the Terror, radical delegates in Paris passed one breathtaking law of freedom.",
-            "question": "Why did Paris courts turn against Marat, feminists, and Robespierre?",
-            "prose_hash": "7a3cb379ea"
+            "question": "Why did revolutionary violence claim Marat, feminists, and Robespierre?",
+            "prose_hash": "03db5eb4a8"
           },
           {
             "step": 5,
@@ -4254,7 +4254,7 @@ export default {
         "archetype": "paradox_comparison_matrix",
         "kicker": "Enquiry 3 • Paradox Matrix & Goya Audio Tour",
         "title": "Heir to 1789 or European Tyrant? Measuring the Napoleon Paradox",
-        "cornellBridge": "Weigh Napoleon’s reforms against imperial rule from your Lesson Notes, then examine Goya’s 1808 eyewitness art.",
+        "cornellBridge": "Weigh Napoleon’s reforms against imperial rule from your Lesson Notes, then examine Goya’s 1814 painting of the 1808 uprising.",
         "step1Heading": "Step 1 • The Napoleon Paradox Matrix (Compare Claims vs Reality)",
         "columns": [
           "Theme",
@@ -4286,7 +4286,7 @@ export default {
           }
         ],
         "bottomSource": {
-          "heading": "Primary Statute & Goya (1808) • Code Civil (1804) & Prado Tour (QR)",
+          "heading": "Primary Statute & Goya (1814) • Code Civil (1804) & Prado Tour (QR)",
           "accessNote": "Inspect Goya painting on Whiteboard or scan QR",
           "extract": "“Article 8: Every Frenchman shall enjoy civil rights... Article 213: The husband owes protection to his wife; the wife owes obedience to her husband. Article 217: A wife cannot give, pledge, or acquire property without her husband’s written consent.”",
           "attribution": "Napoleon’s Code Civil (1804) • Source B • Pair with Goya’s The Third of May 1808 (QR)",
@@ -4319,7 +4319,7 @@ export default {
     },
     {
       "id": "l4_revolution_abroad_reform_home",
-      "title": "Enquiry 4: Revolution Abroad and Reform at Home (1792–1848)",
+      "title": "Enquiry 4: Revolution Abroad and Reform at Home (1792–1884)",
       "card_image": "/images/age_of_revolutions/l04_b1_delacroix_liberty_1830.jpg",
       "card_position": "center 25%",
       "prologue": "From the 1790s, news from France carried bold ideas into British workshops, parlours, and town halls. As calls for change grew louder, rulers faced a tense choice between slow reform and open revolt.",
@@ -5003,8 +5003,8 @@ export default {
         },
         {
           "stage": 1,
-          "question": "Which groups united behind Paris street barricades to drive Charles X abroad in July 1830?",
-          "q": "Which groups united behind Paris street barricades to drive Charles X abroad in July 1830?",
+          "question": "Which groups united behind Paris street barricades to drive the king abroad in July 1830?",
+          "q": "Which groups united behind Paris street barricades to drive the king abroad in July 1830?",
           "options": [
             "Country bishops and generals",
             "Paris workers and shopkeepers",
@@ -7256,7 +7256,7 @@ export default {
       "vocab": [
         {
           "term": "Census Boycott",
-          "definition": "April 1911 protest when thousands of women stayed out all night or refused census forms: “No vote, no count.”",
+          "definition": "April 1911 protest when thousands of women stayed out all night or refused census forms: “No vote, no census.”",
           "syllables": "cen-sus boy-cott",
           "phonetic": "ˈsɛnsəs ˈbɔɪkɒt",
           "tier": "3"
@@ -7866,8 +7866,8 @@ export default {
       "quiz": [
         {
           "stage": 1,
-          "question": "What protest did thousands of suffragettes stage on night of 2 April 1911?",
-          "q": "What protest did thousands of suffragettes stage on night of 2 April 1911?",
+          "question": "What night-time protest did thousands of suffragettes stage against the government count in April 1911?",
+          "q": "What night-time protest did thousands of suffragettes stage against the government count in April 1911?",
           "options": [
             "The Tax Strike (“No vote, no income tax”)",
             "The Census Boycott (“No vote, no census”)",
@@ -7880,8 +7880,8 @@ export default {
         },
         {
           "stage": 1,
-          "question": "On which date did thousands launch the “No vote, no census” Census Boycott?",
-          "q": "On which date did thousands launch the “No vote, no census” Census Boycott?",
+          "question": "On which date in 1911 did suffragettes stage their overnight “No vote, no census” protest?",
+          "q": "On which date in 1911 did suffragettes stage their overnight “No vote, no census” protest?",
           "options": [
             "20 June 1789",
             "2 April 1911",
@@ -7922,8 +7922,8 @@ export default {
         },
         {
           "stage": 1,
-          "question": "Where did women walk all night on 2 April 1911 during the Census Boycott?",
-          "q": "Where did women walk all night on 2 April 1911 during the Census Boycott?",
+          "question": "Where in London did suffragettes gather overnight to avoid being counted at home in April 1911?",
+          "q": "Where in London did suffragettes gather overnight to avoid being counted at home in April 1911?",
           "options": [
             "Trafalgar Square",
             "Versailles",
@@ -8506,7 +8506,7 @@ export default {
         "vocab": [
           {
             "term": "Census Boycott",
-            "definition": "April 1911 protest when thousands of women stayed out all night or refused census forms: “No vote, no count.”"
+            "definition": "April 1911 protest when thousands of women stayed out all night or refused census forms: “No vote, no census.”"
           },
           {
             "term": "Hunger Strike",
@@ -8580,7 +8580,7 @@ export default {
             },
             {
               "clue": "2 · Flags & Newsreel Frame",
-              "prompt": "Reached toward Anmer’s bridle rather than falling — what does film prove?",
+              "prompt": "Reached towards Anmer’s bridle rather than falling — what does film prove?",
               "lines": 1
             },
             {
@@ -8703,7 +8703,7 @@ export default {
         },
         {
           "term": "Sylvia Pankhurst",
-          "definition": "Emmeline’s youngest daughter, who broke with WSPU truce to campaign tirelessly for working-class East London mothers.",
+          "definition": "Emmeline’s second daughter, who broke with WSPU truce to campaign tirelessly for working-class East London mothers.",
           "syllables": "syl-vi-a",
           "phonetic": "ˈsɪlviə ˈpæŋkhɜːst",
           "tier": "3"
@@ -8965,7 +8965,7 @@ export default {
           "act": 5,
           "title": "1928: The Equal Franchise Act Completes the Journey (1928)",
           "theme_heading": "1928: The Equal Franchise Act Completes the Journey (1928)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[7.5]</span> Ten calm years of female ballots silenced old claims that young women would ruin British politics. On <strong>2 July 1928</strong>, Prime Minister <strong>Stanley Baldwin</strong> finally signed the <strong>Equal Franchise Act</strong> into law.</p><p class=\"prose-p\">Every woman aged twenty-one gained equal voting rights with men, adding <strong>5.2 million new voters</strong> at last. Emmeline Pankhurst had died eighteen days earlier. Aged eighty-one, <strong>Millicent Fawcett</strong> sat in the Lords gallery watching final victory pass.</p><p class=\"prose-p\">War needs and fear of unrest unlocked partial votes in 1918, yet ten steady years finally broke the age-thirty bar. Almost a century after 1832 shut women out, every adult citizen could now vote on equal terms.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[7.5]</span> Ten calm years of female ballots silenced old claims that young women would ruin British politics. On <strong>2 July 1928</strong>, under Prime Minister <strong>Stanley Baldwin</strong>, the <strong>Equal Franchise Act</strong> received Royal Assent and became law.</p><p class=\"prose-p\">Every woman aged twenty-one gained equal voting rights with men, adding <strong>5.2 million new voters</strong> at last. Emmeline Pankhurst had died eighteen days earlier. Aged eighty-one, <strong>Millicent Fawcett</strong> sat in the Lords gallery watching final victory pass.</p><p class=\"prose-p\">War needs and fear of unrest unlocked partial votes in 1918, yet ten steady years finally broke the age-thirty bar. Almost a century after 1832 shut women out, every adult citizen could now vote on equal terms.</p>",
           "isReversed": false,
           "sources": [
             {
@@ -8996,7 +8996,7 @@ export default {
           "image": "/images/age_of_revolutions/l07_b5_equal_franchise_postcard_1928.jpg",
           "image_alt": "Suffrage illustration showing a woman reaching the summit inscribed Votes for Women and 1928 Victory",
           "caption": "Equal Franchise victory postcard celebrating Votes for Women achieved on equal terms with men in 1928 (LSE Women’s Library).",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[7.5]</span> Ten calm years of female ballots silenced old claims that young women would ruin British politics. On <strong>2 July 1928</strong>, Prime Minister <strong>Stanley Baldwin</strong> finally signed the <strong>Equal Franchise Act</strong> into law.</p><p class=\"prose-p\">Every woman aged twenty-one gained equal voting rights with men, adding <strong>5.2 million new voters</strong> at last. Emmeline Pankhurst had died eighteen days earlier. Aged eighty-one, <strong>Millicent Fawcett</strong> sat in the Lords gallery watching final victory pass.</p><p class=\"prose-p\">War needs and fear of unrest unlocked partial votes in 1918, yet ten steady years finally broke the age-thirty bar. Almost a century after 1832 shut women out, every adult citizen could now vote on equal terms.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[7.5]</span> Ten calm years of female ballots silenced old claims that young women would ruin British politics. On <strong>2 July 1928</strong>, under Prime Minister <strong>Stanley Baldwin</strong>, the <strong>Equal Franchise Act</strong> received Royal Assent and became law.</p><p class=\"prose-p\">Every woman aged twenty-one gained equal voting rights with men, adding <strong>5.2 million new voters</strong> at last. Emmeline Pankhurst had died eighteen days earlier. Aged eighty-one, <strong>Millicent Fawcett</strong> sat in the Lords gallery watching final victory pass.</p><p class=\"prose-p\">War needs and fear of unrest unlocked partial votes in 1918, yet ten steady years finally broke the age-thirty bar. Almost a century after 1832 shut women out, every adult citizen could now vote on equal terms.</p>",
           "concept_widget": {
             "layout": "scale",
             "placement": "post_stage_5",
@@ -9026,7 +9026,7 @@ export default {
               }
             ],
             "discussion_prompt": "Why did Parliament stop at age 30 with property limits in 1918 instead of granting equal votes straight away?",
-            "prose_hash": "b73dd7747739"
+            "prose_hash": "19393958f9f7"
           }
         }
       ],
@@ -9651,13 +9651,13 @@ export default {
           "step": 2,
           "title": "Sylvia & Soldiers’ Franchise",
           "dates": "1916–1917",
-          "question": "What other forces besides war work pushed MPs toward reform in 1917?",
-          "questionHeading": "What other forces besides war work pushed MPs toward reform in 1917?",
+          "question": "What other forces besides war work pushed MPs towards reform in 1917?",
+          "questionHeading": "What other forces besides war work pushed MPs towards reform in 1917?",
           "focusClue": "What other forces besides war work pushed MPs toward reform in 1917?",
           "para_ref": "[7.2]",
           "paraRef": "[7.2]",
           "prose_hash": "2823acaab4",
-          "heading": "What other forces besides war work pushed MPs toward reform in 1917?",
+          "heading": "What other forces besides war work pushed MPs towards reform in 1917?",
           "date": "1916–1917"
         },
         {
@@ -9695,7 +9695,7 @@ export default {
           "focusClue": "How did the July 1928 Equal Franchise Act give women equal ballots?",
           "para_ref": "[7.5]",
           "paraRef": "[7.5]",
-          "prose_hash": "b9a40b5e75",
+          "prose_hash": "8f45a01ec6",
           "heading": "How did the July 1928 Equal Franchise Act give women equal ballots?",
           "date": "2 July 1928"
         }
@@ -9725,7 +9725,7 @@ export default {
             "trigger": "Working-class organiser Sylvia Pankhurst pressed East London demands and warned of unrest like 1917 Russia, while Parliament urgently had to rewrite residence rules so returning soldiers could vote.",
             "desc": "Working-class organiser Sylvia Pankhurst pressed East London demands and warned of unrest like 1917 Russia, while Parliament urgently had to rewrite residence rules so returning soldiers could vote.",
             "connective": "Reopening Britain’s voting rules for soldiers created an unstoppable opening for women too.",
-            "question": "What other forces besides war work pushed MPs toward reform in 1917?",
+            "question": "What other forces besides war work pushed MPs towards reform in 1917?",
             "prose_hash": "2823acaab4"
           },
           {
@@ -9765,7 +9765,7 @@ export default {
             "desc": "Signed into law on 2 July 1928 weeks after Emmeline Pankhurst’s death, Stanley Baldwin’s government lowered women’s voting age to 21 without property tests—adding 5.2 million more women as full equal citizens.",
             "connective": "One hundred and thirty-nine years after 1789, ordinary men and women stood legally equal at the British ballot box.",
             "question": "How did the July 1928 Equal Franchise Act give women equal ballots?",
-            "prose_hash": "b9a40b5e75"
+            "prose_hash": "8f45a01ec6"
           }
         ]
       },
@@ -9938,7 +9938,7 @@ export default {
           },
           {
             "term": "Sylvia Pankhurst",
-            "definition": "Emmeline’s youngest daughter, who broke with WSPU truce to campaign tirelessly for working-class East London mothers."
+            "definition": "Emmeline’s second daughter, who broke with WSPU truce to campaign tirelessly for working-class East London mothers."
           },
           {
             "term": "Equal Franchise Act (1928)",
@@ -10007,10 +10007,10 @@ export default {
           "heading": "Primary Record • Why Parliament Set the Bar at Age 30 (1918)",
           "accessNote": "Inspect 1918 Act archive document on Whiteboard or scan QR",
           "extract": "Walter Long MP explained to the Commons: “Because men’s lives have been lost in the war, giving votes to all women at twenty-one would leave females outnumbering male voters by over a million. Thirty gives a fair trial.”",
-          "attribution": "Walter Long MP in House of Commons Hansard Debate (1918) • Source C • Pair with 1918 Act (QR)",
+          "attribution": "Walter Long MP in House of Commons Hansard Debate (1917) • Source C • Pair with 1918 Act (QR)",
           "tourId": "aor_enq7_1918_act",
           "qrLabel": "1918 Act",
-          "prompt": "Compare the Traditional “War Reward” story with Walter Long’s 1918 defence of the age-30 bar: why does excluding young munitions workers support the Modern View?"
+          "prompt": "Compare the Traditional “War Reward” story with Walter Long’s 1917 defence of the age-30 bar: why does excluding young munitions workers support the Modern View?"
         },
         "question": "Which force weighed heaviest in unlocking 1918—and why did full equality still take until 1928?"
       },

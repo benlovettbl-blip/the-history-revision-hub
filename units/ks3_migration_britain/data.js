@@ -489,7 +489,8 @@ export default {
           "questionHeading": "Where did soldiers guarding Hadrian’s Wall come from?",
           "step": 1,
           "heading": "Where did soldiers guarding Hadrian’s Wall come from?",
-          "prose_hash": "232929a07e"
+          "prose_hash": "232929a07e",
+          "date": "AD 43–410"
         },
         {
           "stage": 2,
@@ -499,7 +500,8 @@ export default {
           "questionHeading": "What do frontier graves at Arbeia and York show about families?",
           "step": 2,
           "heading": "What do frontier graves at Arbeia and York show about families?",
-          "prose_hash": "c6dec69d5f"
+          "prose_hash": "c6dec69d5f",
+          "date": "AD 410–793"
         },
         {
           "stage": 3,
@@ -509,7 +511,8 @@ export default {
           "questionHeading": "Why did Anglo-Saxons cross the North Sea after Roman troops left?",
           "step": 3,
           "heading": "Why did Anglo-Saxons cross the North Sea after Roman troops left?",
-          "prose_hash": "c20feb953f"
+          "prose_hash": "c20feb953f",
+          "date": "AD 793–1066"
         },
         {
           "stage": 4,
@@ -519,7 +522,8 @@ export default {
           "questionHeading": "How did Viking life in Jorvik differ from the 793 Lindisfarne raid?",
           "step": 4,
           "heading": "How did Viking life in Jorvik differ from the 793 Lindisfarne raid?",
-          "prose_hash": "9d8e4b901f"
+          "prose_hash": "9d8e4b901f",
+          "date": "1066"
         },
         {
           "stage": 5,
@@ -529,7 +533,8 @@ export default {
           "questionHeading": "Why must we read old objects beside written books?",
           "step": 5,
           "heading": "Why must we read old objects beside written books?",
-          "prose_hash": "0ef99be642"
+          "prose_hash": "0ef99be642",
+          "date": "c. AD 43–1066"
         }
       ],
       "causal_domino_spine": {
@@ -1486,7 +1491,8 @@ export default {
           "questionHeading": "How did Norman settlers gain land and power after 1066?",
           "step": 1,
           "heading": "How did Norman settlers gain land and power after 1066?",
-          "prose_hash": "f035aaae13"
+          "prose_hash": "f035aaae13",
+          "date": "1066–1150"
         },
         {
           "stage": 2,
@@ -1496,7 +1502,8 @@ export default {
           "questionHeading": "Why were Jewish families invited, and what hit York in 1190?",
           "step": 2,
           "heading": "Why were Jewish families invited, and what hit York in 1190?",
-          "prose_hash": "ab32f42128"
+          "prose_hash": "ab32f42128",
+          "date": "1150–1250"
         },
         {
           "stage": 3,
@@ -1506,7 +1513,8 @@ export default {
           "questionHeading": "What forced England’s Jewish community to leave in 1290?",
           "step": 3,
           "heading": "What forced England’s Jewish community to leave in 1290?",
-          "prose_hash": "4c44fed688"
+          "prose_hash": "4c44fed688",
+          "date": "1190–1290"
         },
         {
           "stage": 4,
@@ -1516,7 +1524,8 @@ export default {
           "questionHeading": "Why did kings welcome Flemish weavers and German traders?",
           "step": 4,
           "heading": "Why did kings welcome Flemish weavers and German traders?",
-          "prose_hash": "7b58f3bbc8"
+          "prose_hash": "7b58f3bbc8",
+          "date": "1290–1492"
         },
         {
           "stage": 5,
@@ -1526,7 +1535,8 @@ export default {
           "questionHeading": "What decided whether a medieval group stayed safe or lost support?",
           "step": 5,
           "heading": "What decided whether a medieval group stayed safe or lost support?",
-          "prose_hash": "21f05326e8"
+          "prose_hash": "21f05326e8",
+          "date": "1066–1492"
         }
       ],
       "causal_domino_spine": {
@@ -2485,7 +2495,8 @@ export default {
           "questionHeading": "What jobs and rights did John Blanke and Reasonable Blackman hold?",
           "step": 1,
           "heading": "What jobs and rights did John Blanke and Reasonable Blackman hold?",
-          "prose_hash": "0cf7cf11ee"
+          "prose_hash": "0cf7cf11ee",
+          "date": "1507–1592"
         },
         {
           "stage": 2,
@@ -2495,7 +2506,8 @@ export default {
           "questionHeading": "What dangers pushed Protestant families to cross to England?",
           "step": 2,
           "heading": "What dangers pushed Protestant families to cross to England?",
-          "prose_hash": "503b372151"
+          "prose_hash": "503b372151",
+          "date": "1565"
         },
         {
           "stage": 3,
@@ -2505,7 +2517,8 @@ export default {
           "questionHeading": "Why did Elizabeth I welcome Dutch and Walloon Strangers to Norwich?",
           "step": 3,
           "heading": "Why did Elizabeth I welcome Dutch and Walloon Strangers to Norwich?",
-          "prose_hash": "52bcce6e42"
+          "prose_hash": "52bcce6e42",
+          "date": "1560s–1600"
         },
         {
           "stage": 4,
@@ -2515,7 +2528,8 @@ export default {
           "questionHeading": "Why did French Huguenots flee in 1685 and reshape Spitalfields?",
           "step": 4,
           "heading": "Why did French Huguenots flee in 1685 and reshape Spitalfields?",
-          "prose_hash": "591cb1d86a"
+          "prose_hash": "591cb1d86a",
+          "date": "1685–1700"
         },
         {
           "stage": 5,
@@ -2525,7 +2539,8 @@ export default {
           "questionHeading": "How did push factors and royal pull factors combine by 1700?",
           "step": 5,
           "heading": "How did push factors and royal pull factors combine by 1700?",
-          "prose_hash": "873e6106bf"
+          "prose_hash": "873e6106bf",
+          "date": "1500–1700"
         }
       ],
       "causal_domino_spine": {
@@ -2650,8 +2665,8 @@ export default {
         "kicker": "Causal Web • Push Meets Pull",
         "title": "Tracing Causes of Early Modern Migration (1500–1700)",
         "cornellBridge": "Link three key steps [3.1–3.5] showing how trade, danger abroad, and royal need worked together.",
-        "step1Heading": "Step 1 • Connect the Three Causal Steps",
-        "canvasPrompt": "Write one clear cause inside each box and label the arrow linking each step to the next:",
+        "step1Heading": "Step 1 • Compare Three Early Modern Case Studies",
+        "canvasPrompt": "Write push and pull factors inside each box to compare the three groups (they overlapped in time rather than causing one another):",
         "milestones": [
           {
             "date": "1507–1592",
@@ -4945,18 +4960,18 @@ export default {
           "a": "Belonged to the United Kingdom"
         },
         {
-          "question": "What tough job was an Irish navvy famous for in Victorian Britain?",
+          "question": "Which 1905 law introduced Britain’s first peacetime immigration controls on poorer migrants?",
           "options": [
-            "Sliced deep railway cuttings",
-            "Weaving fine silk",
-            "Painting oil portraits",
-            "Printing royal maps"
+            "Aliens Act 1905",
+            "British Nationality Act 1948",
+            "Race Relations Act 1965",
+            "Magna Carta 1215"
           ],
-          "answer": "Sliced deep railway cuttings",
-          "explanation": "Navvies dug canals, deep railway cuttings, tunnels, and city docks across Britain.",
+          "answer": "Aliens Act 1905",
+          "explanation": "Passed after debates over Jewish refugees in London’s East End, the 1905 Aliens Act allowed officials to refuse entry.",
           "stage": 2,
-          "q": "What tough job was an Irish navvy famous for in Victorian Britain?",
-          "a": "Sliced deep railway cuttings"
+          "q": "Which 1905 law introduced Britain’s first peacetime immigration controls on poorer migrants?",
+          "a": "Aliens Act 1905"
         },
         {
           "question": "Who wrote to London in 1847 saying humanity forbade shutting Liverpool’s door?",
@@ -5963,7 +5978,7 @@ export default {
           "a": "Which evidence a writer puts first"
         },
         {
-          "question": "Which viewpoint does Robert Winder emphasise in Bloody Foreigners?",
+          "question": "Which viewpoint does Robert Winder emphasise in *Bloody Foreigners*?",
           "options": [
             "Shared towns, marriages, and tolerance",
             "Total border closure ever since 1066",
@@ -5973,7 +5988,7 @@ export default {
           "answer": "Shared towns, marriages, and tolerance",
           "explanation": "Winder highlights how waves of newcomers enriched British culture and towns over time.",
           "stage": 2,
-          "q": "Which viewpoint does Robert Winder emphasise in Bloody Foreigners?",
+          "q": "Which viewpoint does Robert Winder emphasise in *Bloody Foreigners*?",
           "a": "Shared towns, marriages, and tolerance"
         },
         {

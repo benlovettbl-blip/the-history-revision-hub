@@ -484,10 +484,10 @@ window.UNIT_DATA = {
           "stage": 2,
           "title": "War Breaks the Tsar’s Regime",
           "para_ref": "[1.2]",
-          "question": "How did the First World War push Russia’s army and cities toward collapse?",
-          "questionHeading": "How did the First World War push Russia’s army and cities toward collapse?",
+          "question": "How did the First World War push Russia’s army and cities towards collapse?",
+          "questionHeading": "How did the First World War push Russia’s army and cities towards collapse?",
           "step": 2,
-          "heading": "How did the First World War push Russia’s army and cities toward collapse?",
+          "heading": "How did the First World War push Russia’s army and cities towards collapse?",
           "prose_hash": "27a28433e5"
         },
         {
@@ -536,7 +536,7 @@ window.UNIT_DATA = {
             "stage": 2,
             "title": "Wartime Breakdown",
             "link": "Five million casualties, bread queues, and Rasputin rumours crippled Tsarist authority.",
-            "question": "How did the First World War push Russia’s army and cities toward collapse?",
+            "question": "How did the First World War push Russia’s army and cities towards collapse?",
             "step": 2,
             "prose_hash": "27a28433e5"
           },
@@ -4830,10 +4830,10 @@ window.UNIT_DATA = {
           "stage": 4,
           "title": "Sent-Down Youth and Xiaxiang",
           "para_ref": "[5.4]",
-          "question": "Why did Mao send seventeen million city teens to remote farms in 1968?",
-          "questionHeading": "Why did Mao send seventeen million city teens to remote farms in 1968?",
+          "question": "Why did Mao send seventeen million city teens to remote farms from 1968?",
+          "questionHeading": "Why did Mao send seventeen million city teens to remote farms from 1968?",
           "step": 4,
-          "heading": "Why did Mao send seventeen million city teens to remote farms in 1968?",
+          "heading": "Why did Mao send seventeen million city teens to remote farms from 1968?",
           "prose_hash": "19f3a6cb5a"
         },
         {
@@ -4877,7 +4877,7 @@ window.UNIT_DATA = {
             "stage": 4,
             "title": "Xiaxiang Relocation",
             "link": "Seventeen million urban teens sent to remote farms saw rural poverty firsthand.",
-            "question": "Why did Mao send seventeen million city teens to remote farms in 1968?",
+            "question": "Why did Mao send seventeen million city teens to remote farms from 1968?",
             "step": 4,
             "prose_hash": "19f3a6cb5a"
           },
@@ -5935,7 +5935,8 @@ window.UNIT_DATA = {
           "questionHeading": "Why do Traditional historians argue both revolutions were driven from above?",
           "step": 3,
           "heading": "Why do Traditional historians argue both revolutions were driven from above?",
-          "prose_hash": "e7ad97d0eb"
+          "prose_hash": "e7ad97d0eb",
+          "date": "Interpretations"
         },
         {
           "stage": 4,
@@ -5945,7 +5946,8 @@ window.UNIT_DATA = {
           "questionHeading": "How do Modern social historians challenge a purely top-down explanation?",
           "step": 4,
           "heading": "How do Modern social historians challenge a purely top-down explanation?",
-          "prose_hash": "d5e3f37d9b"
+          "prose_hash": "d5e3f37d9b",
+          "date": "Historiography"
         },
         {
           "stage": 5,

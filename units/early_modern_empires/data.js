@@ -3183,7 +3183,7 @@ export default {
       "enquiry_question": "What were the key consequences of print and shared scholarship for European knowledge?",
       "enquiryQuestion": "What were the key consequences of print and shared scholarship for European knowledge?",
       "disciplinary_focus": "consequence",
-      "prologue": "Around 1450, a metal screw press in Mainz began turning out identical pages faster than fifty monks with quills. Linked to Islamic and classical learning from across the Mediterranean, cheap printed books soon shook Europe’s churches, skies, and scientific ideas.",
+      "prologue": "Around 1450, a wooden screw press in Mainz began turning out identical pages faster than fifty monks with quills. Linked to Islamic and classical learning from across the Mediterranean, cheap printed books soon shook Europe’s churches, skies, and scientific ideas.",
       "oracy_prompt": "Partner Talk (60s): Trace one clear chain from Gutenberg’s printing press or Islamic texts to a major breakthrough by Copernicus, Galileo, Merian, or Newton.",
       "pair_share": "Why did printing identical diagrams and maps change science more dramatically than hand-copying books ever could?",
       "video": null,
@@ -4718,10 +4718,10 @@ export default {
           "stage": 2,
           "title": "Malintzin, Tlaxcalan Allies, and Smallpox",
           "para_ref": "[5.2]",
-          "question": "Why did Tenochtitlán fall in 1521 rather than to Spanish troops alone?",
-          "questionHeading": "Why did Tenochtitlán fall in 1521 rather than to Spanish troops alone?",
+          "question": "Why did Tenochtitlán fall in 1521 to more than Spanish troops alone?",
+          "questionHeading": "Why did Tenochtitlán fall in 1521 to more than Spanish troops alone?",
           "step": 2,
-          "heading": "Why did Tenochtitlán fall in 1521 rather than to Spanish troops alone?",
+          "heading": "Why did Tenochtitlán fall in 1521 to more than Spanish troops alone?",
           "prose_hash": "49ee1c746f"
         },
         {
@@ -4769,7 +4769,7 @@ export default {
             "stage": 2,
             "title": "Malintzin, Tlaxcala & Smallpox",
             "link": "Indigenous allies, Malintzin’s diplomacy, and smallpox broke Tenochtitlán.",
-            "question": "Why did Tenochtitlán fall in 1521 rather than to Spanish troops alone?",
+            "question": "Why did Tenochtitlán fall in 1521 to more than Spanish troops alone?",
             "step": 2,
             "prose_hash": "49ee1c746f"
           },
@@ -5926,7 +5926,7 @@ export default {
           {
             "label": "View 2 • Modern Global View",
             "author": "Summary of Kenneth Pomeranz (2000) & Sanjay Subrahmanyam",
-            "text": "In 1700, Qing China and Mughal India still produced over half of global output, drawing American silver through deeply connected empires until after 1750."
+            "text": "In 1700, Qing China and Mughal India still produced nearly half of global GDP (and over half of global manufacturing), drawing American silver through deeply connected empires until after 1750."
           }
         ],
         "step1Heading": "Step 1 • Audit Evidence Selected & Left Out",

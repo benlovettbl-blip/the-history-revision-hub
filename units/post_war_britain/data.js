@@ -2095,7 +2095,7 @@ export default {
         "title": "What Most Caused British Women to Win the Vote in 1918?",
         "cornellBridge": "Link constitutional campaigning, militancy, and First World War service to the February 1918 Act.",
         "step1Heading": "Step 1 • Open Causation Web (Annotate Around Each Anchor & Link With Your Own Arrows)",
-        "canvasPrompt": "Add concrete dates, names, and tactics around these four turning points, then draw labelled arrows showing how each pushed Parliament toward 1918:",
+        "canvasPrompt": "Add concrete dates, names, and tactics around these four turning points, then draw labelled arrows showing how each pushed Parliament towards 1918:",
         "milestones": [
           "1897–1903 • NUWSS Constitutional Campaigns",
           "1903–1913 • WSPU Militant Protests",
@@ -2107,7 +2107,7 @@ export default {
         "bottomSource": {
           "heading": "Step 2 • Tax Resistance (1913) & Hunger Strike Medal (1912)",
           "accessNote": "Inspect Helen MacRae’s medal on Class Whiteboard or scan QR",
-          "extract": "“When the women of England are enfranchised and the State acknowledges me as a citizen, I shall, of course, pay my share willingly towards its upkeep, if I am not a fit person for the purposes of representation, why should I be a fit person for taxation?”.",
+          "extract": "“When the women of England are enfranchised and the State acknowledges me as a citizen, I shall, of course, pay my share willingly towards its upkeep, if I am not a fit person for the purposes of representation, why should I be a fit person for taxation?”",
           "attribution": "Princess Sophia Duleep Singh (30 December 1913) • Source D • Pair with 1912 Medal (QR)",
           "prompt": "How do tax resistance and Helen MacRae’s silver hunger-strike medal show why WSPU militancy kept suffrage on Britain’s front pages?",
           "tourId": "pwb_l1_src",
@@ -7849,11 +7849,11 @@ export default {
           "heading": "Step 2 • Written Questions (Paul Stephenson & May 1963 March)",
           "accessNote": "Inspect the May 1963 student march photo on Whiteboard or scan QR",
           "extract": "“We are not asking for charity or special privilege. We are demanding the simple, fundamental right of every British citizen to apply for a job without being turned away because of the colour of his skin... We will refuse to ride their buses until every Bristolian is judged on merit alone.”",
-          "attribution": "Paul Stephenson, Bristol press conference launching the Bus Boycott (1 May 1963)",
+          "attribution": "Paul Stephenson, Bristol press conference launching the Bus Boycott (29 April 1963)",
           "q1Title": "Stephenson’s Argument",
           "q1Text": "Why did Stephenson frame the boycott around British citizenship and public money rather than asking for “charity”?",
           "q2Title": "From Boycott to Statute",
-          "q2Text": "How did the May 1963 student march and August victory expose the limits of the 1965 Act and push Parliament to pass the 1968 Act?",
+          "q2Text": "How did the 1963 Bristol campaign inspire the 1965 Race Relations Act, and why did excluding jobs and housing push Parliament to pass the 1968 Act?",
           "tourId": "pwb_l4_src",
           "qrLabel": "Bristol 1963"
         }
@@ -8769,8 +8769,8 @@ export default {
         },
         {
           "stage": 1,
-          "question": "What was the codename of Britain’s May 1957 megaton hydrogen bomb test over Malden Island in the Pacific?",
-          "q": "What was the codename of Britain’s May 1957 megaton hydrogen bomb test over Malden Island in the Pacific?",
+          "question": "What was the codename of Britain’s May 1957 hydrogen bomb test over Malden Island in the Pacific?",
+          "q": "What was the codename of Britain’s May 1957 hydrogen bomb test over Malden Island in the Pacific?",
           "options": [
             "Operation Hurricane",
             "Operation Pied Piper",
@@ -8779,7 +8779,7 @@ export default {
           ],
           "answer": "Operation Grapple",
           "a": "Operation Grapple",
-          "explanation": "In May 1957, Britain tested its first megaton thermonuclear hydrogen bomb in Operation Grapple."
+          "explanation": "In May 1957, Britain tested Operation Grapple over Malden Island, followed by the megaton Grapple X test in November 1957."
         },
         {
           "stage": 1,
@@ -10336,7 +10336,7 @@ export default {
       "workbook_recto": {
         "archetype": "myth_refutation",
         "kicker": "Unit Capstone • Myth Refutation & Agency",
-        "title": "Busting Four Big Myths About British Rights & Protest (1900–1995)",
+        "title": "Busting Four Big Myths About British Rights & Protest (1897–1995)",
         "cornellBridge": "Draw evidence from Ford Dagenham, Pride, Grunwick, LGSM, and DAN to challenge sweeping myths.",
         "step1Heading": "Step 1 • Refute Four Myths With Concrete Dates, Names & Laws From Your Notes",
         "mythLines": 2,
@@ -10377,7 +10377,7 @@ export default {
           "heading": "Step 3 • Jayaben Desai (1976) & Islington Rally (1984)",
           "accessNote": "Inspect the 1984 solidarity rally photo on Whiteboard or scan QR",
           "extract": "“What you are running here is not a factory, it is a zoo. In a zoo, there are many types of animals. Some are monkeys who dance on your fingertips, others are lions who can bite your head off. We are those lions, Mr Manager!”",
-          "attribution": "Jayaben Desai, Grunwick Strike Leader (August 1976) • Source C • Pair with 1984 Rally (QR)",
+          "attribution": "Jayaben Desai, Grunwick Strike Leader (August 1976) • Pair with 1984 Rally (QR)",
           "prompt": "How do voices like Jayaben Desai (1976) and alliances such as LGSM (1984–85) prove solidarity widened British civil rights?",
           "tourId": "pwb_l6_src_d",
           "qrLabel": "1984 Rally"

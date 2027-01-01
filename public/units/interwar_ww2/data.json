@@ -4,7 +4,7 @@
   "short_title": "Interwar Dictatorships & WWII",
   "enquiry": "Why did democracy give way to global war—and how did the Allies win and reshape the world by 1945?",
   "period": "1919 – 1945",
-  "synopsis": "Traces the collapse of European democracy after 1919, the bitter debate over appeasement, Britain’s narrow 1940 survival behind radar, codebreakers, and flawed Home Front unity, the interlocking turning points of Stalingrad, El Alamein, and Normandy, the indispensable role of 2.5 million Indian, African, Caribbean, and Dominion forces, and the atomic end of the Pacific War leading into 1945’s Cold War.",
+  "synopsis": "Traces the collapse of European democracy after 1919, the bitter debate over appeasement, Britain’s narrow 1940 survival behind radar, codebreakers, and flawed Home Front unity, the interlocking turning points of Stalingrad, El Alamein, and Normandy, the indispensable role of over 5 million Empire and Commonwealth forces, including 2.5 million Indian volunteers, and the atomic end of the Pacific War leading into 1945’s Cold War.",
   "synopsis_tags": [
     "Fascist Italy, Stalin’s USSR & Nazi Germany (1919–1933)",
     "Appeasement & Road to War (1933–1939)",
@@ -3616,7 +3616,7 @@
         "colHeaders": [
           "Audit Lens",
           "“Cato” / Traditional (1940)",
-          "R. A. C. Parker (1993)"
+          "David Dilks (1972)"
         ],
         "extracts": [
           {
@@ -3625,8 +3625,8 @@
             "quote": "“By throwing away Czechoslovakia’s thirty-five divisions and mountain forts at Munich, Britain’s timid ministers fed Hitler’s appetite, humiliated loyal allies, and handed Germany one full year to arm its Panzer divisions even faster.”"
           },
           {
-            "label": "Interpretation B • Archival Revisionism (1993)",
-            "author": "R. A. C. Parker, Chamberlain and Appeasement (1993)",
+            "label": "Interpretation B • Archival Revisionism (1970s)",
+            "author": "David Dilks, “Appeasement Revisited” (1972)",
             "quote": "“Cabinet files from 1938 reveal that Britain’s Dominions refused to fight over Prague and Fighter Command still lacked radar-guided Spitfires; however flawed morally, Munich bought eleven vital months for air defence.”"
           }
         ],
@@ -4850,8 +4850,8 @@
         "ktBadge": "Year 9 • Enquiry 3",
         "datesBadge": "1940–1941",
         "topicLabel": "Enquiry 03: 1940 Survival & The Blitz (1940–1941)",
-        "title": "How did Britain survive 1940—and did the \"Blitz Spirit\" really unite the nation?",
-        "spokenTitle": "How did Britain survive 1940—and did the \"Blitz Spirit\" really unite the nation?",
+        "title": "How did Britain survive 1940—and did the “Blitz Spirit” really unite the nation?",
+        "spokenTitle": "How did Britain survive 1940—and did the “Blitz Spirit” really unite the nation?",
         "thumbUrl": "/images/interwar_ww2/l03_b3_spitfire_raf.jpg",
         "provenanceNote": "Imperial War Museums, UK National Archives, US NARA, AWM & Wikimedia Commons (Zero AI Imagery)",
         "bridges": [
@@ -5086,9 +5086,9 @@
       "banner_image": "/images/interwar_ww2/l03_banner_tube_shelter_1940.jpg",
       "hero_image": "/images/interwar_ww2/l03_banner_tube_shelter_1940.jpg",
       "banner_position": "center 25%",
-      "enquiry": "How did Britain survive 1940—and did the \"Blitz Spirit\" really unite the nation?",
-      "enquiry_question": "How did Britain survive 1940—and did the \"Blitz Spirit\" really unite the nation?",
-      "enquiryQuestion": "How did Britain survive 1940—and did the \"Blitz Spirit\" really unite the nation?",
+      "enquiry": "How did Britain survive 1940—and did the “Blitz Spirit” really unite the nation?",
+      "enquiry_question": "How did Britain survive 1940—and did the “Blitz Spirit” really unite the nation?",
+      "enquiryQuestion": "How did Britain survive 1940—and did the “Blitz Spirit” really unite the nation?",
       "banner_caption": "Londoners sleeping along the platform of Aldwych Underground station during the 1940–1941 Blitz.",
       "workbook_recto": {
         "archetype": "centrepiece_source_halo",
@@ -5136,7 +5136,7 @@
     },
     {
       "id": "l4_global_turning_points",
-      "title": "Enquiry 4: Global Turning Points — Stalingrad, El Alamein & D-Day (1941–1944)",
+      "title": "Enquiry 4: Global Turning Points — Stalingrad, El Alamein & D-Day (1941–1945)",
       "card_image": "/images/interwar_ww2/l04_b4_dday_normandy_1944.jpg",
       "card_position": "center 25%",
       "prologue": "By the spring of 1941, German forces held mainland Europe from the Arctic coast to Greece. Soon the conflict spread across the globe, testing whether the Allies could ever turn the tide.",
@@ -5262,9 +5262,9 @@
           "stage_hook_map": {
             "id": "iww2-l4-turning-points-map",
             "image": "/images/interwar_ww2/maps/iww2_map_l4_global_turning_points_1941_1944.svg",
-            "alt": "KS3 historical map of the European, Atlantic, North African, and Soviet theatres (1941–1944) marking Atlantic convoys, D-Day Normandy, El Alamein, Moscow, and Stalingrad.",
-            "caption": "Reference Map: Global Turning Points: Atlantic, Africa, USSR & D-Day (1941–1944) — Closing the mid-Atlantic air gap, Montgomery at El Alamein, Stalingrad’s encirclement, and Normandy’s two-front vice.",
-            "title": "Global Turning Points: Atlantic, Africa, USSR & D-Day (1941–1944)",
+            "alt": "KS3 historical map of the European, Atlantic, North African, and Soviet theatres (1941–1945) marking Atlantic convoys, D-Day Normandy, El Alamein, Moscow, and Stalingrad.",
+            "caption": "Reference Map: Global Turning Points: Atlantic, Africa, USSR & D-Day (1941–1945) — Closing the mid-Atlantic air gap, Montgomery at El Alamein, Stalingrad’s encirclement, and Normandy’s two-front vice.",
+            "title": "Global Turning Points: Atlantic, Africa, USSR & D-Day (1941–1945)",
             "subtitle": "Closing the mid-Atlantic air gap, Montgomery at El Alamein, Stalingrad’s encirclement, and Normandy’s two-front vice · Tap pins 1–5",
             "hotspots": [
               {
@@ -5747,7 +5747,7 @@
           "tariff": "Enquiry Writing • Causal Weighing (2 Paragraphs • Year 9)",
           "title": "Causal Weighing (Claim → Evidence → Weighing)",
           "question": "Explain why Stalingrad, El Alamein, and D-Day worked together to defeat Nazi Germany between 1942 and 1945.",
-          "topic": "Global Turning Points (1941–1944)",
+          "topic": "Global Turning Points (1941–1945)",
           "scaffolding": {
             "structure_strip": [
               {
@@ -6314,7 +6314,7 @@
         "slug": "interwar_ww2_l04_visual_story_sheet",
         "ktBadge": "Year 9 • Enquiry 4",
         "datesBadge": "1941–1944",
-        "topicLabel": "Enquiry 04: Turning Points (1941–1944) (1941–1944)",
+        "topicLabel": "Enquiry 04: Turning Points (1941–1945) (1941–1945)",
         "title": "Why was the war decided at Stalingrad, El Alamein, and Normandy?",
         "spokenTitle": "Why was the war decided at Stalingrad, El Alamein, and Normandy?",
         "thumbUrl": "/images/interwar_ww2/l04_b4_dday_normandy_1944.jpg",
@@ -6703,7 +6703,7 @@
             {
               "id": "l5_empire_commonwealth_victory_src_a",
               "letter": "A",
-              "title": "Source A (Letter & Photograph): Indian Sikh Troops Serving in North Africa & Europe (1941–1944)",
+              "title": "Source A (Letter & Photograph): Indian Sikh Troops Serving in North Africa & Europe (1941–1945)",
               "text": "“We marched through sandstorms and barbed wire alongside Englishmen and Australians, sharing our last water bottle before the barrage opened. Tell Mother I am proud of my regiment’s name, yet many of us wonder why London praises our bravery while denying India self-rule.” — Indian soldier’s censored letter home, Western Desert (1941–1942).",
               "citation": "IWM photograph E 4667 (Sikh Bren gunners in the Western Desert, 6 August 1941) paired with Indian Army censored mail extract.",
               "question_badge": "Source Inference",
@@ -6999,7 +6999,7 @@
         {
           "id": "l5_empire_commonwealth_victory_src_a",
           "letter": "A",
-          "title": "Source A (Letter & Photograph): Indian Sikh Troops Serving in North Africa & Europe (1941–1944)",
+          "title": "Source A (Letter & Photograph): Indian Sikh Troops Serving in North Africa & Europe (1941–1945)",
           "text": "“We marched through sandstorms and barbed wire alongside Englishmen and Australians, sharing our last water bottle before the barrage opened. Tell Mother I am proud of my regiment’s name, yet many of us wonder why London praises our bravery while denying India self-rule.” — Indian soldier’s censored letter home, Western Desert (1941–1942).",
           "citation": "IWM photograph E 4667 (Sikh Bren gunners in the Western Desert, 6 August 1941) paired with Indian Army censored mail extract.",
           "question_badge": "Source Inference",
@@ -9476,11 +9476,11 @@
         "partnerCheck": "",
         "verdictPrompt": "",
         "bottomSource": {
-          "heading": "Step 2 • Hiroshima Survivor Voice & Potsdam (July–Aug 1945)",
-          "accessNote": "Inspect Potsdam balcony photo on Whiteboard or scan QR",
+          "heading": "Step 2 • Hiroshima & Potsdam (July–Aug 1945)",
+          "accessNote": "Inspect Potsdam photo on Whiteboard or scan QR",
           "tourId": "iww2_l6_src",
           "qrLabel": "Potsdam Tour",
-          "extract": "“I was thirteen years old at school when a bluish-white flash filled the window… Crawling out past blackened, silent figures, I saw a city erased in one second.” — Setsuko Thurlow, Hiroshima survivor (1945). “We have a new weapon of unusual destructive force.” — President Harry Truman to Stalin at Potsdam (24 July 1945).",
+          "extract": "“I was thirteen years old, decoding messages at the army headquarters, when a bluish-white flash filled the window… Crawling out past silent, burned figures, I saw my city erased.” — Setsuko Thurlow, adapted testimony (2017 Nobel lecture). “We have a new weapon of unusual destructive force.” — President Harry Truman to Stalin at Potsdam (24 July 1945).",
           "attribution": "Paired Voices: Hibakusha survivor testimony (Aug 1945) & Potsdam Conference record (July 1945)",
           "prompt": "Weighing Setsuko Thurlow’s eyewitness account of Hiroshima against Truman’s remark to Stalin at Potsdam, how far did the atomic bomb end one war while opening the Cold War?",
           "lines": 4,

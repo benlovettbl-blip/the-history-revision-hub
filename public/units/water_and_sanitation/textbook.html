@@ -349,7 +349,8 @@
       margin-bottom: 6px;
     }
     .subpage-num {
-      width: 60px;
+      min-width: 76px;
+      width: auto;
       background: var(--acc);
       color: #ffffff;
       border-radius: 6px;
@@ -357,25 +358,29 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 3px 2px;
+      padding: 3px 8px;
       flex-shrink: 0;
     }
-    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.08em; opacity: 0.92; }
+    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.05em; opacity: 0.92; white-space: nowrap; }
     .subpage-num span { font-size: 16.5pt; font-weight: 900; line-height: 1.1; }
     .subpage-tt {
       flex: 1;
+      min-width: 0;
       border-bottom: 3px solid var(--acc);
       padding-bottom: 3px;
     }
     .subpage-kicker {
-      font-size: 7.1pt;
+      font-size: 6.7pt;
       font-weight: 800;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.05em;
       color: var(--acc-dark);
       text-transform: uppercase;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .subpage-tt h2 {
-      font-size: 13.8pt;
+      font-size: 12.8pt;
       font-weight: 900;
       color: var(--navy);
       line-height: 1.18;
@@ -565,7 +570,7 @@
       font-weight: 900;
       letter-spacing: 0.03em;
       color: var(--acc-dark);
-      text-transform: uppercase;
+      text-transform: none;
       line-height: 1.18;
     }
     .flow-lbl {
@@ -886,7 +891,9 @@
       justify-content: flex-start;
       gap: 9px;
     }
-    .quiz-grid.quiz-grid-2col {
+    .quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) .quiz-ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; row-gap: 5px; }
+.quiz-grid.quiz-grid-2col {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
@@ -956,6 +963,7 @@
     .page-cover .dir-sub-note,
     .page-cover .dir-table th,
     .page-cover .ftr,
+    .page:last-of-type .subpage-num small { letter-spacing: 0.02em !important; white-space: nowrap !important; }
     .page:last-of-type .subpage-kicker,
     .page:last-of-type .subpage-num small,
     .page:last-of-type .quiz-e-pill,
@@ -974,11 +982,11 @@
     <div class="cover-body-wrap" style="flex: 1 1 0%; padding-bottom: 12px;">
       <div class="cover-top-bar">
         <span>HISTORYSTEP · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
-        <span>PURE NARRATIVE CLASSROOM TEXTBOOK · STAGE 1–5 EDITION</span>
+        <span>KEY STAGE 3 CLASSROOM TEXTBOOK</span>
       </div>
 
       
-      <div class="cover-hero-grid" style="height: 86mm;">
+      <div class="cover-hero-grid" style="height: 87mm;">
         <div class="cover-title-card">
           <div>
             <div class="cover-kicker">KEY STAGE 3 · YEAR 7 THEMATIC CLASSROOM TEXTBOOK</div>
@@ -987,8 +995,8 @@
             <p class="cover-sub">From Roman Aqueducts &amp; Medieval Miasma to the Victorian Sewer Revolution</p>
           </div>
           <div class="cover-meta-pills">
-            <span class="meta-chip">5 Canonical Enquiries</span>
-            <span class="meta-chip">Stage 1–5 Aligned</span>
+            <span class="meta-chip">5 Historical Enquiries</span>
+            <span class="meta-chip">Classroom Reader</span>
             <span class="meta-chip">30 Recall Qs</span>
           </div>
         </div>
@@ -1004,16 +1012,16 @@
       <div class="cover-synopsis-card" style="">
         <div class="syn-head">
           <span class="syn-kicker">THE BIG STORY · AD 43–1900</span>
-          <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
+          <span class="syn-tag">Curriculum Overview</span>
         </div>
-        <p class="syn-body" style="font-size: 11.07pt;">For nearly two thousand years, human survival in British towns depended on securing clean water and removing deadly waste. Trace the dramatic arc of public health across four eras: from monumental Roman aqueducts and bathhouses, through medieval cesspits and early-modern plague orders, to industrial cholera epidemics, the 1858 Great Stink, Dr John Snow’s epidemiology, and Joseph Bazalgette’s Victorian sewer network.</p>
+        <p class="syn-body" style="font-size: 11.11pt;">For nearly two thousand years, human survival in British towns depended on securing clean water and removing deadly waste. Trace the dramatic arc of public health across four eras: from monumental Roman aqueducts and bathhouses, through medieval cesspits and early-modern plague orders, to industrial cholera epidemics, the 1858 Great Stink, Dr John Snow’s epidemiology, and Joseph Bazalgette’s Victorian sewer network.</p>
       </div>
 
       
       <div class="cover-dir-wrap">
         <div class="dir-banner">
-          <span>CANONICAL ENQUIRY TABLE OF CONTENTS</span>
-          <span class="dir-sub-note">Two-Page Spreads · Stage 1–5 Narrative Architecture</span>
+          <span>ENQUIRY TABLE OF CONTENTS</span>
+          <span class="dir-sub-note">Two-Page Spreads · 5 Historical Enquiries</span>
         </div>
         <table class="dir-table ">
           <thead>
@@ -1027,53 +1035,53 @@
           <tbody>
             
           <tr>
-            <td class="dir-code" style="padding: 10.2px 10px;"><span class="code-pill">ENQUIRY 01</span></td>
-            <td class="dir-main" style="padding: 10.2px 10px;">
-              <div class="dir-title" style="font-size: 11.97pt;">Roman Water Engineering: Aqueducts, Baths &amp; Sewers</div>
-              <div class="dir-eq" style="font-size: 10.49pt;">Did Roman water engineering protect ordinary Britons or showcase imperial luxury?</div>
+            <td class="dir-code" style="padding: 10.4px 10px;"><span class="code-pill">ENQUIRY 01</span></td>
+            <td class="dir-main" style="padding: 10.4px 10px;">
+              <div class="dir-title" style="font-size: 12.03pt;">Roman Water Engineering: Aqueducts, Baths &amp; Sewers</div>
+              <div class="dir-eq" style="font-size: 10.54pt;">Did Roman water engineering protect ordinary Britons or showcase imperial luxury?</div>
             </td>
-            <td class="dir-date" style="padding: 10.2px 10px; font-size: 8.79pt;">AD 43–1900</td>
-            <td class="dir-pg" style="text-align: right; padding: 10.2px 10px; font-size: 9.59pt;">pp. 4–5</td>
+            <td class="dir-date" style="padding: 10.4px 10px; font-size: 8.81pt;">AD 43–410</td>
+            <td class="dir-pg" style="text-align: right; padding: 10.4px 10px; font-size: 9.61pt;">pp. 4–5</td>
           </tr>
 
           <tr>
-            <td class="dir-code" style="padding: 10.2px 10px;"><span class="code-pill">ENQUIRY 02</span></td>
-            <td class="dir-main" style="padding: 10.2px 10px;">
-              <div class="dir-title" style="font-size: 11.97pt;">Medieval Towns, Monasteries &amp; Public Health</div>
-              <div class="dir-eq" style="font-size: 10.49pt;">Why did medieval towns struggle so badly to keep streets and water clean?</div>
+            <td class="dir-code" style="padding: 10.4px 10px;"><span class="code-pill">ENQUIRY 02</span></td>
+            <td class="dir-main" style="padding: 10.4px 10px;">
+              <div class="dir-title" style="font-size: 12.03pt;">Medieval Towns, Monasteries &amp; Public Health</div>
+              <div class="dir-eq" style="font-size: 10.54pt;">Why did medieval towns struggle so badly to keep streets and water clean?</div>
             </td>
-            <td class="dir-date" style="padding: 10.2px 10px; font-size: 8.79pt;">1100–1388</td>
-            <td class="dir-pg" style="text-align: right; padding: 10.2px 10px; font-size: 9.59pt;">pp. 6–7</td>
+            <td class="dir-date" style="padding: 10.4px 10px; font-size: 8.81pt;">c. 1100–1388</td>
+            <td class="dir-pg" style="text-align: right; padding: 10.4px 10px; font-size: 9.61pt;">pp. 6–7</td>
           </tr>
 
           <tr>
-            <td class="dir-code" style="padding: 10.2px 10px;"><span class="code-pill">ENQUIRY 03</span></td>
-            <td class="dir-main" style="padding: 10.2px 10px;">
-              <div class="dir-title" style="font-size: 11.97pt;">Early Modern London, Cesspits &amp; Plague</div>
-              <div class="dir-eq" style="font-size: 10.49pt;">Why did rapid growth make Tudor and Stuart London filthier and deadlier?</div>
+            <td class="dir-code" style="padding: 10.4px 10px;"><span class="code-pill">ENQUIRY 03</span></td>
+            <td class="dir-main" style="padding: 10.4px 10px;">
+              <div class="dir-title" style="font-size: 12.03pt;">Early Modern London, Cesspits &amp; Plague</div>
+              <div class="dir-eq" style="font-size: 10.54pt;">Why did rapid growth make Tudor and Stuart London filthier and deadlier?</div>
             </td>
-            <td class="dir-date" style="padding: 10.2px 10px; font-size: 8.79pt;">1500–1665</td>
-            <td class="dir-pg" style="text-align: right; padding: 10.2px 10px; font-size: 9.59pt;">pp. 8–9</td>
+            <td class="dir-date" style="padding: 10.4px 10px; font-size: 8.81pt;">1500–1665</td>
+            <td class="dir-pg" style="text-align: right; padding: 10.4px 10px; font-size: 9.61pt;">pp. 8–9</td>
           </tr>
 
           <tr>
-            <td class="dir-code" style="padding: 10.2px 10px;"><span class="code-pill">ENQUIRY 04</span></td>
-            <td class="dir-main" style="padding: 10.2px 10px;">
-              <div class="dir-title" style="font-size: 11.97pt;">Industrial Slums, Cholera &amp; The Great Stink</div>
-              <div class="dir-eq" style="font-size: 10.49pt;">How did cholera and the 1858 ‘Great Stink’ force London to build sewers?</div>
+            <td class="dir-code" style="padding: 10.4px 10px;"><span class="code-pill">ENQUIRY 04</span></td>
+            <td class="dir-main" style="padding: 10.4px 10px;">
+              <div class="dir-title" style="font-size: 12.03pt;">Industrial Slums, Cholera &amp; The Great Stink</div>
+              <div class="dir-eq" style="font-size: 10.54pt;">How did cholera and the 1858 ‘Great Stink’ force London to build sewers?</div>
             </td>
-            <td class="dir-date" style="padding: 10.2px 10px; font-size: 8.79pt;">1800–1865</td>
-            <td class="dir-pg" style="text-align: right; padding: 10.2px 10px; font-size: 9.59pt;">pp. 10–11</td>
+            <td class="dir-date" style="padding: 10.4px 10px; font-size: 8.81pt;">1750–1858</td>
+            <td class="dir-pg" style="text-align: right; padding: 10.4px 10px; font-size: 9.61pt;">pp. 10–11</td>
           </tr>
 
           <tr>
-            <td class="dir-code" style="padding: 10.2px 10px;"><span class="code-pill">ENQUIRY 05</span></td>
-            <td class="dir-main" style="padding: 10.2px 10px;">
-              <div class="dir-title" style="font-size: 11.97pt;">John Snow, Germ Theory &amp; The 1875 Public Health Act</div>
-              <div class="dir-eq" style="font-size: 10.49pt;">How did science and government laws finally defeat water-borne cholera?</div>
+            <td class="dir-code" style="padding: 10.4px 10px;"><span class="code-pill">ENQUIRY 05</span></td>
+            <td class="dir-main" style="padding: 10.4px 10px;">
+              <div class="dir-title" style="font-size: 12.03pt;">John Snow, Germ Theory &amp; The 1875 Public Health Act</div>
+              <div class="dir-eq" style="font-size: 10.54pt;">How did science and government laws finally defeat water-borne cholera?</div>
             </td>
-            <td class="dir-date" style="padding: 10.2px 10px; font-size: 8.79pt;">1854–1875</td>
-            <td class="dir-pg" style="text-align: right; padding: 10.2px 10px; font-size: 9.59pt;">pp. 12–13</td>
+            <td class="dir-date" style="padding: 10.4px 10px; font-size: 8.81pt;">1854–1900</td>
+            <td class="dir-pg" style="text-align: right; padding: 10.4px 10px; font-size: 9.61pt;">pp. 12–13</td>
           </tr>
           </tbody>
         </table>
@@ -1108,7 +1116,7 @@
           <span class="ref-fig-name">Hugh Myddelton (1560–1631)</span>
           <span class="ref-fig-role">Jacobean Water Engineer</span>
         </div>
-        <p class="ref-fig-desc" style="font-size: 10.6pt; line-height: 1.48;">Engineered the 38-mile New River channel in 1609–1613 bringing fresh Hertfordshire spring water to fee-paying London homes.</p>
+        <p class="ref-fig-desc" style="font-size: 10.6pt; line-height: 1.48;">Engineered the nearly 40-mile New River channel in 1609–1613 bringing fresh Hertfordshire spring water to fee-paying London homes.</p>
       </div>
 
       <div class="ref-fig-card" style="padding: 12px 10px;">
@@ -1166,7 +1174,7 @@
       </div>
 
       <div class="ref-term-row" style="padding: 12px 10px;">
-        <span class="ref-term-k">Rakers &amp; Gong Fermors</span>
+        <span class="ref-term-k">Rakers &amp; Gong Farmers</span>
         <span class="ref-term-v" style="font-size: 10.6pt; line-height: 1.48;">Medieval street cleaners and night-soil carters paid to clear dung and empty overflowing town cesspits.</span>
       </div>
 
@@ -1432,14 +1440,14 @@
           <div class="hdr-kt">YEAR 7 HISTORY · WATER, SANITATION &amp; PUBLIC HEALTH (AD 43–1900)</div>
           <h2 class="hdr-h2">Roman Water Engineering: Aqueducts, Baths &amp; Sewers</h2>
         </div>
-        <div class="hdr-dt">AD 43–1900</div>
+        <div class="hdr-dt">AD 43–410</div>
       </div>
 
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
         
         <div class="flow-st">
           <div class="flow-kicker">AD 43</div>
-          <div class="flow-lbl">Celtic Settlement and the Roman Conquest (AD 43)</div>
+          <div class="flow-lbl">Celtic Settlement and the Roman Conquest</div>
         </div>
 
         <div class="flow-st">
@@ -1481,7 +1489,7 @@
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title" style="font-size: 10.56pt;">Celtic Settlement and the Roman Conquest (AD 43)</span>
+              <span class="block-title" style="font-size: 10.56pt;">Celtic Settlement and the Roman Conquest</span>
               <span class="block-date">AD 43</span>
             </div>
             
@@ -1501,7 +1509,7 @@
             
             <div class="block-prose">
               <p class="prose-p" style="font-size: 15.1pt; line-height: 1.82; margin-bottom: 16.4px;">Inside these growing Roman towns, local rivers soon turned brown with city filth. Roman army builders marched into clean hills to tap pure distant springs. Without steam engines, engineers at <strong>Lindum</strong> in Lincoln relied on steady <strong>gravity</strong> instead.</p>
-<p class="prose-p" style="font-size: 15.1pt; line-height: 1.82; margin-bottom: 0px;">They laid stone <strong>aqueducts</strong> along a gentle downward slope toward each town. Arched channels poured fresh spring water into high distribution towers called <strong>castella</strong>. From there, clay and <strong>lead pipes</strong> fed street fountains, public baths, and rich villas.</p>
+<p class="prose-p" style="font-size: 15.1pt; line-height: 1.82; margin-bottom: 0px;">They laid stone <strong>aqueducts</strong> along a gentle downward slope towards each town. Arched channels poured fresh spring water into high distribution towers called <strong>castella</strong>. From there, clay and <strong>lead pipes</strong> fed street fountains, public baths, and rich villas.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 15.1pt;"><strong>2.</strong> How did Roman engineers use aqueducts and pipes to bring clean water?</div>
           </div>
@@ -1525,9 +1533,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">YEAR 7 HISTORY · WATER, SANITATION &amp; PUBLIC HEALTH (AD 43–1900)</div>
-          <h2 class="hdr-h2">Roman Water Engineering: Aqueducts, Baths &amp; Sewers — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Roman Water Engineering: Aqueducts, Baths &amp; Sewers — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">AD 43–1900</div>
+        <div class="hdr-dt" style="background: var(--navy);">c. AD 100–410</div>
       </div>
     </div>
 
@@ -1571,7 +1579,7 @@
             
             <div class="block-prose">
               <p class="prose-p" style="font-size: 14.05pt; line-height: 1.75; margin-bottom: 10.1px;">Roman governors did not build marble baths to fight unseen germs. They built them to display imperial power and civilised pride, an ideal called <strong>Romanitas</strong>. Every stone channel across Britain relied on Roman army skills and steady central taxes.</p>
-<p class="prose-p" style="font-size: 14.05pt; line-height: 1.75; margin-bottom: 0px;">When the legions pulled out in AD 410, trained builders and tax money vanished overnight. Scavengers pried up lead pipes, while weeds split the dry aqueduct arches. Britain’s ruined towns went without piped water for a thousand years, leaving future cities to rebuild from scratch.</p>
+<p class="prose-p" style="font-size: 14.05pt; line-height: 1.75; margin-bottom: 0px;">When the legions pulled out in AD 410, trained builders and tax money vanished overnight. Scavengers prised up lead pipes, while weeds split the dry aqueduct arches. Britain’s ruined towns went without piped water for a thousand years, leaving future cities to rebuild from scratch.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.05pt;"><strong>5.</strong> Why did Roman water systems decay after the legions left in AD 410?</div>
           </div>
@@ -1595,7 +1603,7 @@
           <div class="hdr-kt">YEAR 7 HISTORY · WATER, SANITATION &amp; PUBLIC HEALTH (AD 43–1900)</div>
           <h2 class="hdr-h2">Medieval Towns, Monasteries &amp; Public Health</h2>
         </div>
-        <div class="hdr-dt">1100–1388</div>
+        <div class="hdr-dt">c. 1100–1388</div>
       </div>
 
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
@@ -1663,7 +1671,7 @@
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 15.2pt; line-height: 1.96; margin-bottom: 20px;">Behind packed homes in London, York, and Coventry, families used wooden privies built over a deep pit called a <strong>cesspit</strong>. After curfew, hired night-workers called <strong>gong farmers</strong> climbed down by lantern light. They shoveled out raw filth and hauled dripping carts out to nearby fields.</p>
+              <p class="prose-p" style="font-size: 15.2pt; line-height: 1.96; margin-bottom: 20px;">Behind packed homes in London, York, and Coventry, families used wooden privies built over a deep pit called a <strong>cesspit</strong>. After curfew, hired night-workers called <strong>gong farmers</strong> climbed down by lantern light. They shovelled out raw filth and hauled dripping carts out to nearby fields.</p>
 <p class="prose-p" style="font-size: 15.2pt; line-height: 1.96; margin-bottom: 0px;">By daylight, town bailiffs paid street sweepers called <strong>rakers</strong> to clear horse dung from busy lanes. Local judges at the <strong>Court Leet</strong> also fined butchers and landlords caught tipping waste into gutters.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 15.2pt;"><strong>2.</strong> How did medieval towns try to clear human waste and street rubbish?</div>
@@ -1688,9 +1696,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">YEAR 7 HISTORY · WATER, SANITATION &amp; PUBLIC HEALTH (AD 43–1900)</div>
-          <h2 class="hdr-h2">Medieval Towns, Monasteries &amp; Public Health — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Medieval Towns, Monasteries &amp; Public Health — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1165–1388</div>
+        <div class="hdr-dt" style="background: var(--navy);">c. 1165–1388</div>
       </div>
     </div>
 
@@ -1764,7 +1772,7 @@
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
         
         <div class="flow-st">
-          <div class="flow-kicker">1500–1600</div>
+          <div class="flow-kicker">1500–1700</div>
           <div class="flow-lbl">Tudor &amp; Stuart London’s Population Boom</div>
         </div>
 
@@ -1808,7 +1816,7 @@
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
               <span class="block-title" style="font-size: 10.54pt;">Tudor &amp; Stuart London’s Population Boom</span>
-              <span class="block-date">1500–1600</span>
+              <span class="block-date">1500–1700</span>
             </div>
             
             <div class="block-prose">
@@ -1851,7 +1859,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">YEAR 7 HISTORY · WATER, SANITATION &amp; PUBLIC HEALTH (AD 43–1900)</div>
-          <h2 class="hdr-h2">Early Modern London, Cesspits &amp; Plague — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Early Modern London, Cesspits &amp; Plague — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1609–1665</div>
       </div>
@@ -1860,46 +1868,46 @@
     <div class="prose-wrap">
       <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 18.1px;">
+          <div class="block-section spread-block" style="margin-bottom: 16.7px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title" style="font-size: 10.53pt;">Hugh Myddelton &amp; The New River</span>
+              <span class="block-title" style="font-size: 10.5pt;">Hugh Myddelton &amp; The New River</span>
               <span class="block-date">1609–1613</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.05pt; line-height: 1.77; margin-bottom: 10.6px;">Shallow city wells tasted foul by 1609, so goldsmith <strong>Sir Hugh Myddelton</strong> launched a bold rescue plan. Backed by King James I, workers dug the <strong>New River</strong> by hand for thirty-eight miles. Opened in 1613, the canal carried fresh spring water from Hertfordshire straight into Islington.</p>
-<p class="prose-p" style="font-size: 14.05pt; line-height: 1.77; margin-bottom: 0px;">Hollowed elm pipes then fed clean water under busy London streets. Yet only wealthy households paying yearly fees received a piped tap. Poorer streets still paid water carriers by the bucket or dipped from muddy rivers.</p>
+              <p class="prose-p" style="font-size: 14pt; line-height: 1.72; margin-bottom: 9.6px;">Shallow city wells tasted foul by 1609, so goldsmith <strong>Sir Hugh Myddelton</strong> launched a bold rescue plan. Backed by King James I, workers dug the <strong>New River</strong> by hand for thirty-eight miles. Opened in 1613, the canal carried fresh spring water from Hertfordshire straight into Islington.</p>
+<p class="prose-p" style="font-size: 14pt; line-height: 1.72; margin-bottom: 0px;">Hollowed elm pipes then fed clean water under busy London streets. Yet only wealthy households paying yearly fees received a piped tap. Poorer streets still paid water carriers by the bucket or dipped from muddy rivers.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.05pt;"><strong>3.</strong> How did Sir Hugh Myddelton’s New River bring fresh water to London?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14pt;"><strong>3.</strong> How did Sir Hugh Myddelton’s New River bring fresh water to London?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 18.1px;">
+          <div class="block-section spread-block" style="margin-bottom: 16.7px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title" style="font-size: 10.53pt;">Nightsoil and Leaking Vaults: Samuel Pepys's Cellar</span>
+              <span class="block-title" style="font-size: 10.5pt;">Nightsoil and Leaking Vaults: Samuel Pepys's Cellar</span>
               <span class="block-date">1660</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.05pt; line-height: 1.77; margin-bottom: 10.6px;">Even rich Stuart streets hid nasty shocks below ground. On the morning of 20 October 1660, navy clerk <strong>Samuel Pepys</strong> carried a candle down into his basement. His boot sank straight into raw sewage after his neighbour’s brick <strong>cesspit</strong> cracked through the wall.</p>
-<p class="prose-p" style="font-size: 14.05pt; line-height: 1.77; margin-bottom: 0px;">Across the city, split brick vaults leaked human waste straight into food cellars and shallow drinking wells. Rich and poor families alike still hired midnight <strong>nightsoil men</strong> with filth carts to dig out overflowing pits by hand.</p>
+              <p class="prose-p" style="font-size: 14pt; line-height: 1.72; margin-bottom: 9.6px;">Even rich Stuart streets hid nasty shocks below ground. On the morning of 20 October 1660, navy clerk <strong>Samuel Pepys</strong> carried a candle down into his basement. His boot sank straight into raw sewage after his neighbour’s brick <strong>cesspit</strong> cracked through the wall.</p>
+<p class="prose-p" style="font-size: 14pt; line-height: 1.72; margin-bottom: 0px;">Across the city, split brick vaults leaked human waste straight into food cellars and shallow drinking wells. Rich and poor families alike still hired midnight <strong>nightsoil men</strong> with filth carts to dig out overflowing pits by hand.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.05pt;"><strong>4.</strong> What did Samuel Pepys’s 1660 diary reveal about leaking town cellars?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14pt;"><strong>4.</strong> What did Samuel Pepys’s 1660 diary reveal about leaking town cellars?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title" style="font-size: 10.53pt;">The 1665 Great Plague and Red Plague Crosses</span>
+              <span class="block-title" style="font-size: 10.5pt;">The 1665 Great Plague and Red Plague Crosses</span>
               <span class="block-date">1665</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.05pt; line-height: 1.77; margin-bottom: 10.6px;">English scientists such as William Harvey and Robert Hooke studied blood flow and lenses in the 1660s. Yet epidemic medicine stayed trapped inside medieval <strong>miasma</strong> beliefs. When the <strong>Great Plague</strong> killed nearly 100,000 Londoners in 1665, officials still blamed poisoned night air.</p>
-<p class="prose-p" style="font-size: 14.05pt; line-height: 1.77; margin-bottom: 0px;">Watchmen locked sick families indoors behind painted red crosses reading <em>"Lord Have Mercy Upon Us"</em>. Boys at Eton College were even forced to smoke tobacco to block bad air. Killing stray cats and dogs let plague-carrying rat fleas thrive, showing bright minds still missed the real killer.</p>
+              <p class="prose-p" style="font-size: 14pt; line-height: 1.72; margin-bottom: 9.6px;">English scientists such as William Harvey, who explained blood circulation in 1628, and Robert Hooke, who studied lenses in the 1660s, broke new ground. Yet epidemic medicine stayed trapped inside medieval <strong>miasma</strong> beliefs. When the <strong>Great Plague</strong> killed nearly 100,000 Londoners in 1665, officials still blamed poisoned night air.</p>
+<p class="prose-p" style="font-size: 14pt; line-height: 1.72; margin-bottom: 0px;">Watchmen locked sick families indoors behind painted red crosses reading <em>"Lord Have Mercy Upon Us"</em>. Boys at Eton College were even forced to smoke tobacco to block bad air. Killing stray cats and dogs let plague-carrying rat fleas thrive, showing bright minds still missed the real killer.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.05pt;"><strong>5.</strong> Why did London’s actions in the 1665 Great Plague fail to stop fleas?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14pt;"><strong>5.</strong> Why did London’s actions in the 1665 Great Plague fail to stop fleas?</div>
           </div>
       </div>
     </div>
@@ -1921,7 +1929,7 @@
           <div class="hdr-kt">YEAR 7 HISTORY · WATER, SANITATION &amp; PUBLIC HEALTH (AD 43–1900)</div>
           <h2 class="hdr-h2">Industrial Slums, Cholera &amp; The Great Stink</h2>
         </div>
-        <div class="hdr-dt">1800–1865</div>
+        <div class="hdr-dt">1750–1858</div>
       </div>
 
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
@@ -1947,7 +1955,7 @@
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">1858–1865</div>
+          <div class="flow-kicker">1858–1875</div>
           <div class="flow-lbl">Joseph Bazalgette's 318 Million Bricks and Intercepting Sewers</div>
         </div>
       </div>
@@ -1960,7 +1968,7 @@
       
       <div class="lesson-prologue">
         <span class="prologue-kicker">THE BIG PICTURE</span>
-        <p class="prologue-txt">By 1800, surging coal and iron trade packed Britain's northern towns well past safe limits. Leaders refused to meddle with private drains, leaving foul streets open to a sudden, deadly crisis.</p>
+        <p class="prologue-txt">By 1800, surging coal and iron trade packed Britain’s northern towns well past safe limits. Leaders refused to meddle with private drains, leaving foul streets open to a sudden, deadly crisis.</p>
       </div>
     </div>
 
@@ -2014,9 +2022,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">YEAR 7 HISTORY · WATER, SANITATION &amp; PUBLIC HEALTH (AD 43–1900)</div>
-          <h2 class="hdr-h2">Industrial Slums, Cholera &amp; The Great Stink — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Industrial Slums, Cholera &amp; The Great Stink — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1842–1865</div>
+        <div class="hdr-dt" style="background: var(--navy);">1842–1875</div>
       </div>
     </div>
 
@@ -2055,12 +2063,12 @@
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
               <span class="block-title" style="font-size: 10.45pt;">Joseph Bazalgette's 318 Million Bricks and Intercepting Sewers</span>
-              <span class="block-date">1858–1865</span>
+              <span class="block-date">1858–1875</span>
             </div>
             
             <div class="block-prose">
               <p class="prose-p" style="font-size: 13.9pt; line-height: 1.71; margin-bottom: 9.4px;">Armed with Parliament’s money, chief engineer <strong>Joseph Bazalgette</strong> spent sixteen years rebuilding London underground. Navvies laid 318 million bricks and waterproof Portland cement into 82 miles of giant <strong>intercepting sewers</strong> beneath new stone embankments.</p>
-<p class="prose-p" style="font-size: 13.9pt; line-height: 1.71; margin-bottom: 0px;">Gently sloped tunnels caught waste before it hit the <strong>River Thames</strong>. Huge steam engines at <strong>Abbey Mills</strong> and <strong>Crossness</strong> then lifted sewage out toward the falling tide. Built to stop a smell, Bazalgette’s brick tunnels ended London cholera—yet doctors still needed proof of why dirty water killed.</p>
+<p class="prose-p" style="font-size: 13.9pt; line-height: 1.71; margin-bottom: 0px;">Gently sloped tunnels caught waste before it hit the <strong>River Thames</strong>. Huge steam engines at <strong>Abbey Mills</strong> and <strong>Crossness</strong> then lifted sewage out towards the falling tide. Built to stop a smell, Bazalgette’s brick tunnels ended London cholera—yet doctors still needed proof of why dirty water killed.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.9pt;"><strong>5.</strong> How did Joseph Bazalgette’s 82 miles of sewers clean up the Thames?</div>
           </div>
@@ -2084,7 +2092,7 @@
           <div class="hdr-kt">YEAR 7 HISTORY · WATER, SANITATION &amp; PUBLIC HEALTH (AD 43–1900)</div>
           <h2 class="hdr-h2">John Snow, Germ Theory &amp; The 1875 Public Health Act</h2>
         </div>
-        <div class="hdr-dt">1854–1875</div>
+        <div class="hdr-dt">1854–1900</div>
       </div>
 
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
@@ -2123,7 +2131,7 @@
       
       <div class="lesson-prologue">
         <span class="prologue-kicker">THE BIG PICTURE</span>
-        <p class="prologue-txt">By 1854, Britain's rich capital led world trade, yet a swift killer struck Soho. Most doctors blamed foul air for the panic, while the real cause stayed hidden in plain sight.</p>
+        <p class="prologue-txt">By 1854, Britain’s rich capital led world trade, yet a swift killer struck Soho. Most doctors blamed foul air for the panic, while the real cause stayed hidden in plain sight.</p>
       </div>
     </div>
 
@@ -2177,9 +2185,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">YEAR 7 HISTORY · WATER, SANITATION &amp; PUBLIC HEALTH (AD 43–1900)</div>
-          <h2 class="hdr-h2">John Snow, Germ Theory &amp; The 1875 Public Health Act — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">John Snow, Germ Theory &amp; The 1875 Public Health Act — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1854–1875</div>
+        <div class="hdr-dt" style="background: var(--navy);">1854–1884</div>
       </div>
     </div>
 
@@ -2225,7 +2233,7 @@
               <p class="prose-p" style="font-size: 14.2pt; line-height: 1.74; margin-bottom: 10px;">Science alone did not clean British streets until working-class town men won the parliamentary vote in 1867. Suddenly, MPs needed ordinary voters who lived beside open drains. In 1875, Prime Minister <strong>Benjamin Disraeli</strong> steered the compulsory <strong>Public Health Act</strong> into law.</p>
 <p class="prose-p" style="font-size: 14.2pt; line-height: 1.74; margin-bottom: 0px;">Unlike Chadwick’s weak 1848 Act, every council now had to supply clean piped water, paved lanes, refuse carts, and a trained <strong>Medical Officer of Health</strong>. Nearly two thousand years after Roman aqueducts fell silent, pure water finally became a legal right across Britain.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.2pt;"><strong>5.</strong> Why did the 1875 Public Health Act succeed across all of Great Britain?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.2pt;"><strong>5.</strong> Why did Disraeli’s 1875 Public Health Act finally compel local councils?</div>
           </div>
       </div>
     </div>
@@ -2245,13 +2253,13 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">YEAR 7 HISTORY · WATER, SANITATION &amp; PUBLIC HEALTH (AD 43–1900) · ESSENTIAL VOCABULARY BANK</div>
-          <h2>Specification Terminology &amp; Core Concepts Bank</h2>
+          <h2>Key Historical Vocabulary &amp; Core Concepts</h2>
         </div>
         <div class="subpage-pill">AD 43–1900</div>
       </div>
 
       <div class="quiz-inst">
-        <b>Precision Exam Vocabulary:</b> Deploy these 14 high-tariff historical concepts accurately in classroom discussion and extended analytical writing.
+        <b>Key Historical Vocabulary:</b> Use these 14 historical terms accurately in class discussion and extended analytical writing.
       </div>
 
       <div class="vocab-grid">
@@ -2365,7 +2373,7 @@
           <span class="vocab-word">Cholera</span>
           <span class="vocab-loc">Enquiry 4</span>
         </div>
-        <p class="vocab-def" style="font-size: 10.6pt; line-height: 1.48;">A lethal, waterborne bacterial disease causing rapid dehydration, diarrhea, and death within hours.</p>
+        <p class="vocab-def" style="font-size: 10.6pt; line-height: 1.48;">A lethal, waterborne bacterial disease causing rapid dehydration, diarrhoea, and death within hours.</p>
       </div>
       </div>
     </div>
@@ -2385,7 +2393,7 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">YEAR 7 HISTORY · WATER, SANITATION &amp; PUBLIC HEALTH (AD 43–1900) · ACTIVE RECALL</div>
-          <h2>Master Knowledge Retrieval Quiz · Part I (Questions 1–18)</h2>
+          <h2>Master Knowledge Retrieval Quiz · Part I <span style="white-space:nowrap;">(Questions 1–18)</span></h2>
         </div>
         <div class="subpage-pill">Partner / Solo</div>
       </div>
@@ -2425,6 +2433,7 @@
             <li style="margin-bottom: 5.9px;">What happened to England’s national population between 1500 and 1700?</li><li style="margin-bottom: 5.9px;">What was London’s approximate population by 1700?</li><li style="margin-bottom: 5.9px;">What material was used to make the underground pipes distributing New River water across London?</li><li style="margin-bottom: 5.9px;">What great disaster in September 1666 destroyed much of London’s overcrowded timber housing?</li><li style="margin-bottom: 5.9px;">Why did Sir John Harington’s 1596 flush toilet fail to change everyday London life for two centuries?</li><li style="margin-bottom: 0px;">What monarch was Sir John Harington godson to?</li>
           </ol>
         </div>
+        
       </div>
     </div>
 
@@ -2443,7 +2452,7 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">YEAR 7 HISTORY · WATER, SANITATION &amp; PUBLIC HEALTH (AD 43–1900) · ACTIVE RECALL</div>
-          <h2>Knowledge Retrieval Quiz · Part II (Questions 19–30)</h2>
+          <h2>Master Knowledge Retrieval Quiz · Part II <span style="white-space:nowrap;">(Questions 19–30)</span></h2>
         </div>
         <div class="subpage-pill">Partner / Solo</div>
       </div>
@@ -2452,27 +2461,41 @@
         <b>Classroom &amp; Homework Retrieval Protocol:</b> Test your partner aloud or write full-sentence answers in your exercise book using the page references shown. Zero answers are printed so this classroom textbook remains reusable all year.
       </div>
 
-      <div class="quiz-grid " style="gap: 11.9px;">
+      <div class="quiz-grid " style="gap: 9.9px;">
         
-        <div class="quiz-card" style="padding: 12.9px 12px;">
+        <div class="quiz-card" style="padding: 10.6px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.98pt;"><span class="quiz-e-pill">E4</span> Enquiry 04: Industrial Slums, Cholera &amp; The Great Stink</span>
+            <span class="quiz-card-tt" style="font-size: 9.52pt;"><span class="quiz-e-pill">E4</span> Enquiry 04: Industrial Slums, Cholera &amp; The Great Stink</span>
             <span class="quiz-card-loc">pp. 10–11</span>
           </div>
-          <ol class="quiz-ol" start="19" style="font-size: 12.15pt; line-height: 1.54;">
-            <li style="margin-bottom: 5.9px;">Why did laissez-faire governments initially refuse to fund clean water and sewers in industrial towns?</li><li style="margin-bottom: 5.9px;">Which water-borne epidemic disease first struck Britain in 1831–1832, killing tens of thousands in crowded slums?</li><li style="margin-bottom: 5.9px;">Whose 1842 sanitary report proved that industrial labourers had far lower life expectancy than rural workers?</li><li style="margin-bottom: 5.9px;">Why was Edwin Chadwick’s 1848 Public Health Act ineffective in forcing town councils to build sewers?</li><li style="margin-bottom: 5.9px;">What summer 1858 crisis along the River Thames finally forced Parliament to fund London’s modern sewer system?</li><li style="margin-bottom: 0px;">Why did the "Dirty Party" of local ratepayers block early clean-water projects?</li>
+          <ol class="quiz-ol" start="19" style="font-size: 11pt; line-height: 1.47;">
+            <li style="margin-bottom: 4.7px;">Why did laissez-faire governments initially refuse to fund clean water and sewers in industrial towns?</li><li style="margin-bottom: 4.7px;">Which water-borne epidemic disease first struck Britain in 1831–1832, killing tens of thousands in crowded slums?</li><li style="margin-bottom: 4.7px;">Whose 1842 sanitary report proved that industrial labourers had far lower life expectancy than rural workers?</li><li style="margin-bottom: 4.7px;">Why was Edwin Chadwick’s 1848 Public Health Act ineffective in forcing town councils to build sewers?</li><li style="margin-bottom: 4.7px;">What summer 1858 crisis along the River Thames finally forced Parliament to fund London’s modern sewer system?</li><li style="margin-bottom: 0px;">Why did the “Dirty Party” of local ratepayers block early clean-water projects?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 12.9px 12px;">
+        <div class="quiz-card" style="padding: 10.6px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.98pt;"><span class="quiz-e-pill">E5</span> Enquiry 05: John Snow, Germ Theory &amp; The 1875 Public Health Act</span>
+            <span class="quiz-card-tt" style="font-size: 9.52pt;"><span class="quiz-e-pill">E5</span> Enquiry 05: John Snow, Germ Theory &amp; The 1875 Public Health Act</span>
             <span class="quiz-card-loc">pp. 12–13</span>
           </div>
-          <ol class="quiz-ol" start="25" style="font-size: 12.15pt; line-height: 1.54;">
-            <li style="margin-bottom: 5.9px;">Which Soho street pump handle did Dr John Snow remove in September 1854 after mapping local cholera deaths?</li><li style="margin-bottom: 5.9px;">Why did many doctors and officials initially reject John Snow’s water-borne explanation for cholera?</li><li style="margin-bottom: 5.9px;">Which French scientist published Germ Theory in 1861, disproving miasma and spontaneous generation?</li><li style="margin-bottom: 5.9px;">Which German scientist identified the comma-shaped cholera microbe under a microscope in 1884?</li><li style="margin-bottom: 5.9px;">Which chief engineer designed brick intercepting sewers and embankments across London after 1858?</li><li style="margin-bottom: 0px;">How did the 1875 Public Health Act differ decisively from the earlier 1848 Public Health Act?</li>
+          <ol class="quiz-ol" start="25" style="font-size: 11pt; line-height: 1.47;">
+            <li style="margin-bottom: 4.7px;">Which Soho street pump handle did Dr John Snow remove in September 1854 after mapping local cholera deaths?</li><li style="margin-bottom: 4.7px;">Why did many doctors and officials initially reject John Snow’s water-borne explanation for cholera?</li><li style="margin-bottom: 4.7px;">Which French scientist published Germ Theory in 1861, disproving miasma and spontaneous generation?</li><li style="margin-bottom: 4.7px;">Which German scientist identified the comma-shaped cholera microbe under a microscope in 1884?</li><li style="margin-bottom: 4.7px;">Which chief engineer designed brick intercepting sewers and embankments across London after 1858?</li><li style="margin-bottom: 0px;">How did the 1875 Public Health Act differ decisively from the earlier 1848 Public Health Act?</li>
           </ol>
         </div>
+        
+      <div class="quiz-card" style="background: rgb(255, 251, 235); border-color: rgb(217, 119, 6) rgb(217, 119, 6) rgb(217, 119, 6) rgb(180, 83, 9); border-left-width: 4px; border-left-style: solid; padding: 10.6px 12px;">
+        <div class="quiz-card-hdr" style="border-bottom-color: #fde68a;">
+          <span class="quiz-card-tt" style="font-size: 9.52pt;"><span class="quiz-e-pill" style="background: #b45309;">SYN</span> Big-Picture Unit Review &amp; Partner Challenge</span>
+          <span class="quiz-card-loc" style="color: #92400e;">pp. 4–13 · Oral / Book</span>
+        </div>
+        <ol class="quiz-ol" style="list-style-type: upper-alpha; font-size: 11pt; line-height: 1.47;">
+          <li style="margin-bottom: 4.7px;">Compare Enquiry 01 (Roman Water Engineering: Aqueducts, Baths &amp; Sewers) with Enquiry 05 (John Snow, Germ Theory &amp; The 1875 Public Health Act): what changed most, and what stayed surprisingly similar?</li><li style="margin-bottom: 4.7px;">Which single turning point across pp. 4–13 did most to shape what happened next? Defend your choice aloud using two specific pieces of evidence from this textbook.</li><li style="margin-bottom: 4.7px;">Pick one person, group, or place that challenged the usual story in this unit. Explain how adding their viewpoint changes our judgement of the period.</li><li style="margin-bottom: 0px;">Test yourself without looking back: name one key date, one turning point, and one key historical term from each of the five enquiries (pp. 4–13).</li>
+        </ol>
+        <div style="margin-top: 8px; padding-top: 6px; border-top: 1px dashed #d97706; font-family: 'Inter', sans-serif; font-size: 7.9pt; font-weight: 700; color: #78350f; display: flex; justify-content: space-between; align-items: center; gap: 10px;">
+          <span>Self-Check Target: Aim for 24+ / 30 before your end-of-unit write-up.</span>
+          <span style="white-space: nowrap;">Review enquiries: &nbsp;E1 · E2 · E3 · E4 · E5</span>
+        </div>
+      </div>
       </div>
     </div>
 

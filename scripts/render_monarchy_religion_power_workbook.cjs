@@ -200,7 +200,7 @@ const MRP_CONFIG = {
       clues: [
         { title: 'Clue 1 (Top Centre)', detail: 'Who sits directly beneath God in the clouds handing out thick blue books?' },
         { title: 'Clue 2 (Left & Right)', detail: 'Why do bishops on the left and nobles on the right both bow to receive books?' },
-        { title: 'Clue 3 (Bottom Crowd)', detail: 'What latin shout fills the white ribbons fluttering around ordinary townsfolk below?' },
+        { title: 'Clue 3 (Bottom Crowd)', detail: 'What Latin shout fills the white ribbons fluttering around ordinary townsfolk below?' },
       ],
       tourId: 'mrp_l1_src',
       tourLabel: 'A',
@@ -224,7 +224,7 @@ const MRP_CONFIG = {
         '<strong>High Court of Justice</strong>, <em>Death Warrant of King Charles I</em> (29 Jan 1649, Parliamentary Archives, PD)',
       clues: [
         { title: 'Clue 1 (Red Columns)', detail: 'Why are fifty-nine separate wax seals stamped in vertical columns beneath the ink?' },
-        { title: 'Clue 2 (Top Left Seal)', detail: 'Look closely along the top text for erased words—why did clerks scrape and rewrite names?' },
+        { title: 'Clue 2 (Top Text Erasures)', detail: 'Look closely along the top text for erased words—why did clerks scrape and rewrite names?' },
         { title: 'Clue 3 (First Line)', detail: 'Notice how the warrant refers to “Charles Stuart” instead of “His Royal Majesty”—why?' },
       ],
       tourId: 'mrp_l4_src',

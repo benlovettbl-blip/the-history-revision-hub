@@ -349,7 +349,8 @@
       margin-bottom: 6px;
     }
     .subpage-num {
-      width: 60px;
+      min-width: 76px;
+      width: auto;
       background: var(--acc);
       color: #ffffff;
       border-radius: 6px;
@@ -357,25 +358,29 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 3px 2px;
+      padding: 3px 8px;
       flex-shrink: 0;
     }
-    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.08em; opacity: 0.92; }
+    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.05em; opacity: 0.92; white-space: nowrap; }
     .subpage-num span { font-size: 16.5pt; font-weight: 900; line-height: 1.1; }
     .subpage-tt {
       flex: 1;
+      min-width: 0;
       border-bottom: 3px solid var(--acc);
       padding-bottom: 3px;
     }
     .subpage-kicker {
-      font-size: 7.1pt;
+      font-size: 6.7pt;
       font-weight: 800;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.05em;
       color: var(--acc-dark);
       text-transform: uppercase;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .subpage-tt h2 {
-      font-size: 13.8pt;
+      font-size: 12.8pt;
       font-weight: 900;
       color: var(--navy);
       line-height: 1.18;
@@ -565,7 +570,7 @@
       font-weight: 900;
       letter-spacing: 0.03em;
       color: var(--acc-dark);
-      text-transform: uppercase;
+      text-transform: none;
       line-height: 1.18;
     }
     .flow-lbl {
@@ -886,7 +891,9 @@
       justify-content: flex-start;
       gap: 9px;
     }
-    .quiz-grid.quiz-grid-2col {
+    .quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) .quiz-ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; row-gap: 5px; }
+.quiz-grid.quiz-grid-2col {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
@@ -956,6 +963,7 @@
     .page-cover .dir-sub-note,
     .page-cover .dir-table th,
     .page-cover .ftr,
+    .page:last-of-type .subpage-num small { letter-spacing: 0.02em !important; white-space: nowrap !important; }
     .page:last-of-type .subpage-kicker,
     .page:last-of-type .subpage-num small,
     .page:last-of-type .quiz-e-pill,
@@ -974,11 +982,11 @@
     <div class="cover-body-wrap" style="flex: 1 1 0%; padding-bottom: 12px;">
       <div class="cover-top-bar">
         <span>HISTORYSTEP · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
-        <span>PURE NARRATIVE CLASSROOM TEXTBOOK · STAGE 1–5 EDITION</span>
+        <span>KEY STAGE 3 CLASSROOM TEXTBOOK</span>
       </div>
 
       
-      <div class="cover-hero-grid" style="height: 84mm;">
+      <div class="cover-hero-grid" style="height: 88mm;">
         <div class="cover-title-card">
           <div>
             <div class="cover-kicker">KEY STAGE 3 · YEAR 7 CLASSROOM TEXTBOOK</div>
@@ -987,8 +995,8 @@
             <p class="cover-sub">Iron Age Power, Roman Voices, Anglo-Saxon Kingdoms, Vikings &amp; the Prize of 1066</p>
           </div>
           <div class="cover-meta-pills">
-            <span class="meta-chip">5 Canonical Enquiries</span>
-            <span class="meta-chip">Stage 1–5 Aligned</span>
+            <span class="meta-chip">5 Historical Enquiries</span>
+            <span class="meta-chip">Classroom Reader</span>
             <span class="meta-chip">30 Recall Qs</span>
           </div>
         </div>
@@ -1004,16 +1012,16 @@
       <div class="cover-synopsis-card" style="">
         <div class="syn-head">
           <span class="syn-kicker">THE BIG STORY · c. 400 BC – Jan 1066</span>
-          <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
+          <span class="syn-tag">Curriculum Overview</span>
         </div>
-        <p class="syn-body" style="font-size: 10.92pt;">How do historians unlock fifteen centuries before the Norman Conquest? Starting inside Iron Age hillforts and Roman Bath’s steaming spring, these five enquiries build real Year 7 historical skills inside vivid stories: testing written boasts against archaeology, tracing global trade from Sutton Hoo to Baghdad coins, following Alfred and Æthelflæd as England took shape, exposing the “Dark Ages” myth across Viking York and Cnut’s North Sea Empire, and arriving at January 1066 with a wealthy kingdom suddenly missing an heir.</p>
+        <p class="syn-body" style="font-size: 11.25pt;">How do historians unlock fifteen centuries before the Norman Conquest? Starting inside Iron Age hillforts and Roman Bath’s steaming spring, these five enquiries build real Year 7 historical skills inside vivid stories: testing written boasts against archaeology, tracing global trade from Sutton Hoo to Baghdad coins, following Alfred and Æthelflæd as England took shape, exposing the “Dark Ages” myth across Viking York and Cnut’s North Sea Empire, and arriving at January 1066 with a wealthy kingdom suddenly missing an heir.</p>
       </div>
 
       
       <div class="cover-dir-wrap">
         <div class="dir-banner">
-          <span>CANONICAL ENQUIRY TABLE OF CONTENTS</span>
-          <span class="dir-sub-note">Two-Page Spreads · Stage 1–5 Narrative Architecture</span>
+          <span>ENQUIRY TABLE OF CONTENTS</span>
+          <span class="dir-sub-note">Two-Page Spreads · 5 Historical Enquiries</span>
         </div>
         <table class="dir-table ">
           <thead>
@@ -1027,53 +1035,53 @@
           <tbody>
             
           <tr>
-            <td class="dir-code" style="padding: 9.7px 10px;"><span class="code-pill">ENQUIRY 01</span></td>
-            <td class="dir-main" style="padding: 9.7px 10px;">
-              <div class="dir-title" style="font-size: 11.74pt;">Iron Age Power &amp; Roman Voices (c. 400 BC – AD 410)</div>
-              <div class="dir-eq" style="font-size: 10.31pt;">What do buried treasures, curse tablets, and Roman histories reveal about Britain before AD 410?</div>
+            <td class="dir-code" style="padding: 10.9px 10px;"><span class="code-pill">ENQUIRY 01</span></td>
+            <td class="dir-main" style="padding: 10.9px 10px;">
+              <div class="dir-title" style="font-size: 12.27pt;">Iron Age Power &amp; Roman Voices</div>
+              <div class="dir-eq" style="font-size: 10.72pt;">What do buried treasures, curse tablets, and Roman histories reveal about Britain before AD 410?</div>
             </td>
-            <td class="dir-date" style="padding: 9.7px 10px; font-size: 8.7pt;">c. 400 BC – Jan 1066</td>
-            <td class="dir-pg" style="text-align: right; padding: 9.7px 10px; font-size: 9.5pt;">pp. 4–5</td>
+            <td class="dir-date" style="padding: 10.9px 10px; font-size: 8.91pt;">c. 400 BC – Jan 1066</td>
+            <td class="dir-pg" style="text-align: right; padding: 10.9px 10px; font-size: 9.71pt;">pp. 4–5</td>
           </tr>
 
           <tr>
-            <td class="dir-code" style="padding: 9.7px 10px;"><span class="code-pill">ENQUIRY 02</span></td>
-            <td class="dir-main" style="padding: 9.7px 10px;">
-              <div class="dir-title" style="font-size: 11.74pt;">Kingdoms, Faith &amp; Global Links (c. AD 410 – 796)</div>
-              <div class="dir-eq" style="font-size: 10.31pt;">How far did Britain change between Roman exit and King Offa (AD 410–796)?</div>
+            <td class="dir-code" style="padding: 10.9px 10px;"><span class="code-pill">ENQUIRY 02</span></td>
+            <td class="dir-main" style="padding: 10.9px 10px;">
+              <div class="dir-title" style="font-size: 12.27pt;">Kingdoms, Faith &amp; Global Links</div>
+              <div class="dir-eq" style="font-size: 10.72pt;">How far did Britain change between Roman exit and King Offa (AD 410–796)?</div>
             </td>
-            <td class="dir-date" style="padding: 9.7px 10px; font-size: 8.7pt;">c. 400 BC – Jan 1066</td>
-            <td class="dir-pg" style="text-align: right; padding: 9.7px 10px; font-size: 9.5pt;">pp. 6–7</td>
+            <td class="dir-date" style="padding: 10.9px 10px; font-size: 8.91pt;">c. 400 BC – Jan 1066</td>
+            <td class="dir-pg" style="text-align: right; padding: 10.9px 10px; font-size: 9.71pt;">pp. 6–7</td>
           </tr>
 
           <tr>
-            <td class="dir-code" style="padding: 9.7px 10px;"><span class="code-pill">ENQUIRY 03</span></td>
-            <td class="dir-main" style="padding: 9.7px 10px;">
-              <div class="dir-title" style="font-size: 11.74pt;">Alfred, Æthelflæd &amp; Making England (AD 871 – 954)</div>
-              <div class="dir-eq" style="font-size: 10.31pt;">Why did Wessex and Mercia survive the Viking wars and forge one Kingdom of England?</div>
+            <td class="dir-code" style="padding: 10.9px 10px;"><span class="code-pill">ENQUIRY 03</span></td>
+            <td class="dir-main" style="padding: 10.9px 10px;">
+              <div class="dir-title" style="font-size: 12.27pt;">Alfred, Æthelflæd &amp; Making England</div>
+              <div class="dir-eq" style="font-size: 10.72pt;">Why did Wessex and Mercia survive the Viking wars and forge one Kingdom of England?</div>
             </td>
-            <td class="dir-date" style="padding: 9.7px 10px; font-size: 8.7pt;">c. 400 BC – Jan 1066</td>
-            <td class="dir-pg" style="text-align: right; padding: 9.7px 10px; font-size: 9.5pt;">pp. 8–9</td>
+            <td class="dir-date" style="padding: 10.9px 10px; font-size: 8.91pt;">c. 400 BC – Jan 1066</td>
+            <td class="dir-pg" style="text-align: right; padding: 10.9px 10px; font-size: 9.71pt;">pp. 8–9</td>
           </tr>
 
           <tr>
-            <td class="dir-code" style="padding: 9.7px 10px;"><span class="code-pill">ENQUIRY 04</span></td>
-            <td class="dir-main" style="padding: 9.7px 10px;">
-              <div class="dir-title" style="font-size: 11.74pt;">Raiders, Traders &amp; the "Dark Ages" Myth</div>
-              <div class="dir-eq" style="font-size: 10.31pt;">Why do historians disagree on whether pre-1066 Britain was a “Dark Age” or connected?</div>
+            <td class="dir-code" style="padding: 10.9px 10px;"><span class="code-pill">ENQUIRY 04</span></td>
+            <td class="dir-main" style="padding: 10.9px 10px;">
+              <div class="dir-title" style="font-size: 12.27pt;">Raiders, Traders &amp; the "Dark Ages" Myth</div>
+              <div class="dir-eq" style="font-size: 10.72pt;">Why do historians disagree on whether pre-1066 Britain was a “Dark Age” or connected?</div>
             </td>
-            <td class="dir-date" style="padding: 9.7px 10px; font-size: 8.7pt;">c. AD 866 – 1035</td>
-            <td class="dir-pg" style="text-align: right; padding: 9.7px 10px; font-size: 9.5pt;">pp. 10–11</td>
+            <td class="dir-date" style="padding: 10.9px 10px; font-size: 8.91pt;">c. AD 866 – 1035</td>
+            <td class="dir-pg" style="text-align: right; padding: 10.9px 10px; font-size: 9.71pt;">pp. 10–11</td>
           </tr>
 
           <tr>
-            <td class="dir-code" style="padding: 9.7px 10px;"><span class="code-pill">ENQUIRY 05</span></td>
-            <td class="dir-main" style="padding: 9.7px 10px;">
-              <div class="dir-title" style="font-size: 11.74pt;">Emma, Godwin &amp; the Prize of 1066</div>
-              <div class="dir-eq" style="font-size: 10.31pt;">How significant were royal systems and Emma’s ties in making 1066 a prized crown?</div>
+            <td class="dir-code" style="padding: 10.9px 10px;"><span class="code-pill">ENQUIRY 05</span></td>
+            <td class="dir-main" style="padding: 10.9px 10px;">
+              <div class="dir-title" style="font-size: 12.27pt;">Emma, Godwin &amp; the Prize of 1066</div>
+              <div class="dir-eq" style="font-size: 10.72pt;">How significant were royal systems and Emma’s ties in making 1066 a prized crown?</div>
             </td>
-            <td class="dir-date" style="padding: 9.7px 10px; font-size: 8.7pt;">c. 1002 – Jan 1066</td>
-            <td class="dir-pg" style="text-align: right; padding: 9.7px 10px; font-size: 9.5pt;">pp. 12–13</td>
+            <td class="dir-date" style="padding: 10.9px 10px; font-size: 8.91pt;">c. 1002 – Jan 1066</td>
+            <td class="dir-pg" style="text-align: right; padding: 10.9px 10px; font-size: 9.71pt;">pp. 12–13</td>
           </tr>
           </tbody>
         </table>
@@ -1124,7 +1132,7 @@
           <span class="ref-fig-name">King Offa &amp; King Cyngen</span>
           <span class="ref-fig-role">Mercia &amp; Powys · 8th–9th C.</span>
         </div>
-        <p class="ref-fig-desc" style="font-size: 10.6pt; line-height: 1.48;">Rivals across the Welsh border remembered in Offa’s Dyke, Baghdad-copied gold, and Eliseg’s Pillar.</p>
+        <p class="ref-fig-desc" style="font-size: 10.6pt; line-height: 1.48;">Rival Mercian and Welsh kings remembered in Offa’s Dyke, Baghdad-copied gold, and Eliseg’s Pillar.</p>
       </div>
 
       <div class="ref-fig-card" style="padding: 12px 10px;">
@@ -1132,7 +1140,7 @@
           <span class="ref-fig-name">King Alfred &amp; Lady Æthelflæd</span>
           <span class="ref-fig-role">Wessex &amp; Mercia · AD 871–918</span>
         </div>
-        <p class="ref-fig-desc" style="font-size: 10.6pt; line-height: 1.48;">Brother and sister whose burhs, armies, and books saved English kingdoms from Viking conquest.</p>
+        <p class="ref-fig-desc" style="font-size: 10.6pt; line-height: 1.48;">Father and daughter whose burhs, armies, and books saved English kingdoms from Viking conquest.</p>
       </div>
 
       <div class="ref-fig-card" style="padding: 12px 10px;">
@@ -1309,26 +1317,10 @@
 
       <div class="ms-row">
         <div class="ms-date-col">
-          <span class="ms-date-pill">AD 910–937</span>
-        </div>
-        <div class="ms-dot-col">
-          <span class="ms-dot">7</span>
-        </div>
-        <div class="ms-card" style="padding: 3.2px 8px;">
-          <div class="ms-card-top">
-            <span class="ms-title" style="font-size: 7.8pt;">Æthelflæd &amp; Æthelstan Forge England</span>
-            <span class="ms-stage-tag">Enquiry 3</span>
-          </div>
-          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Mercian fortress building and victory at Brunanburh push royal authority north toward one Kingdom of England.</p>
-        </div>
-      </div>
-
-      <div class="ms-row">
-        <div class="ms-date-col">
           <span class="ms-date-pill">c. AD 905</span>
         </div>
         <div class="ms-dot-col">
-          <span class="ms-dot">8</span>
+          <span class="ms-dot">7</span>
         </div>
         <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
@@ -1336,6 +1328,22 @@
             <span class="ms-stage-tag">Enquiry 4</span>
           </div>
           <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Massive Viking silver hoards and mixed Christian-Norse sandstone crosses challenge the myth of a chaotic “Dark Age”.</p>
+        </div>
+      </div>
+
+      <div class="ms-row">
+        <div class="ms-date-col">
+          <span class="ms-date-pill">AD 910–937</span>
+        </div>
+        <div class="ms-dot-col">
+          <span class="ms-dot">8</span>
+        </div>
+        <div class="ms-card" style="padding: 3.2px 8px;">
+          <div class="ms-card-top">
+            <span class="ms-title" style="font-size: 7.8pt;">Æthelflæd &amp; Æthelstan Forge England</span>
+            <span class="ms-stage-tag">Enquiry 3</span>
+          </div>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Mercian fortress building and victory at Brunanburh push royal authority north towards one Kingdom of England.</p>
         </div>
       </div>
 
@@ -1388,7 +1396,7 @@
         </div>
         <div class="hdr-tt">
           <div class="hdr-kt">KEY STAGE 3 HISTORY · BEFORE 1066: EARLY BRITAIN (c. 400 BC – JAN 1066)</div>
-          <h2 class="hdr-h2">Iron Age Power &amp; Roman Voices (c. 400 BC – AD 410)</h2>
+          <h2 class="hdr-h2">Iron Age Power &amp; Roman Voices</h2>
         </div>
         <div class="hdr-dt">c. 400 BC – Jan 1066</div>
       </div>
@@ -1469,7 +1477,7 @@
     <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 5 (PART II)</span><span class="bridge-text">Stage 3: 2nd–4th Century AD: Voices From the Bath Spring · Stage 4: AD 407–410: Silver Buried in Panic · Stage 5: Weighing Bias and Buried Clues</span></div>
 
     <footer class="ftr">
-      <span>HistoryStep · Enquiry 01: Iron Age Power &amp; Roman Voices (c. 400 BC – AD 410)</span>
+      <span>HistoryStep · Enquiry 01: Iron Age Power &amp; Roman Voices</span>
       <span class="pg">Page 4 / 16</span>
     </footer>
   </section>
@@ -1483,7 +1491,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">KEY STAGE 3 HISTORY · BEFORE 1066: EARLY BRITAIN (c. 400 BC – JAN 1066)</div>
-          <h2 class="hdr-h2">Iron Age Power &amp; Roman Voices (c. 400 BC – AD 410) — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Iron Age Power &amp; Roman Voices — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">c. 400 BC – Jan 1066</div>
       </div>
@@ -1537,7 +1545,7 @@
     </div>
 
     <footer class="ftr">
-      <span>HistoryStep · Enquiry 01: Iron Age Power &amp; Roman Voices (c. 400 BC – AD 410)</span>
+      <span>HistoryStep · Enquiry 01: Iron Age Power &amp; Roman Voices</span>
       <span class="pg">Page 5 / 16</span>
     </footer>
   </section>
@@ -1551,7 +1559,7 @@
         </div>
         <div class="hdr-tt">
           <div class="hdr-kt">KEY STAGE 3 HISTORY · BEFORE 1066: EARLY BRITAIN (c. 400 BC – JAN 1066)</div>
-          <h2 class="hdr-h2">Kingdoms, Faith &amp; Global Links (c. AD 410 – 796)</h2>
+          <h2 class="hdr-h2">Kingdoms, Faith &amp; Global Links</h2>
         </div>
         <div class="hdr-dt">c. 400 BC – Jan 1066</div>
       </div>
@@ -1592,7 +1600,7 @@
       
       <div class="lesson-prologue">
         <span class="prologue-kicker">THE BIG PICTURE</span>
-        <p class="prologue-txt">Older books labelled the centuries after Rome left the “Dark Ages,” until archaeologists opened a Suffolk ship mound gleaming with eastern silver. Across Mercia, Wales, and Pictland, rulers wrote in gold, stone, and Latin.</p>
+        <p class="prologue-txt">Older books labelled the centuries after Rome left the “Dark Ages”, until archaeologists opened a Suffolk ship mound gleaming with eastern silver. Across Mercia, Wales, and Pictland, rulers wrote in gold, stone, and Latin.</p>
       </div>
     </div>
 
@@ -1632,7 +1640,7 @@
     <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 7 (PART II)</span><span class="bridge-text">Stage 3: 7th–9th Century: Wales, Pictland, and Proud Stones · Stage 4: AD 757–796: Offa’s Gold Dinar and Great Dyke · Stage 5: Rethinking the “Dark Ages”</span></div>
 
     <footer class="ftr">
-      <span>HistoryStep · Enquiry 02: Kingdoms, Faith &amp; Global Links (c. AD 410 – 796)</span>
+      <span>HistoryStep · Enquiry 02: Kingdoms, Faith &amp; Global Links</span>
       <span class="pg">Page 6 / 16</span>
     </footer>
   </section>
@@ -1646,7 +1654,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">KEY STAGE 3 HISTORY · BEFORE 1066: EARLY BRITAIN (c. 400 BC – JAN 1066)</div>
-          <h2 class="hdr-h2">Kingdoms, Faith &amp; Global Links (c. AD 410 – 796) — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Kingdoms, Faith &amp; Global Links — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">c. 400 BC – Jan 1066</div>
       </div>
@@ -1700,7 +1708,7 @@
     </div>
 
     <footer class="ftr">
-      <span>HistoryStep · Enquiry 02: Kingdoms, Faith &amp; Global Links (c. AD 410 – 796)</span>
+      <span>HistoryStep · Enquiry 02: Kingdoms, Faith &amp; Global Links</span>
       <span class="pg">Page 7 / 16</span>
     </footer>
   </section>
@@ -1714,7 +1722,7 @@
         </div>
         <div class="hdr-tt">
           <div class="hdr-kt">KEY STAGE 3 HISTORY · BEFORE 1066: EARLY BRITAIN (c. 400 BC – JAN 1066)</div>
-          <h2 class="hdr-h2">Alfred, Æthelflæd &amp; Making England (AD 871 – 954)</h2>
+          <h2 class="hdr-h2">Alfred, Æthelflæd &amp; Making England</h2>
         </div>
         <div class="hdr-dt">c. 400 BC – Jan 1066</div>
       </div>
@@ -1795,7 +1803,7 @@
     <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 9 (PART II)</span><span class="bridge-text">Stage 3: AD 911–918: Æthelflæd and the Missing Pages · Stage 4: AD 924–954: Brunanburh and One Crown · Stage 5: Why One Kingdom Was Forged</span></div>
 
     <footer class="ftr">
-      <span>HistoryStep · Enquiry 03: Alfred, Æthelflæd &amp; Making England (AD 871 – 954)</span>
+      <span>HistoryStep · Enquiry 03: Alfred, Æthelflæd &amp; Making England</span>
       <span class="pg">Page 8 / 16</span>
     </footer>
   </section>
@@ -1809,7 +1817,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">KEY STAGE 3 HISTORY · BEFORE 1066: EARLY BRITAIN (c. 400 BC – JAN 1066)</div>
-          <h2 class="hdr-h2">Alfred, Æthelflæd &amp; Making England (AD 871 – 954) — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Alfred, Æthelflæd &amp; Making England — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">c. 400 BC – Jan 1066</div>
       </div>
@@ -1863,7 +1871,7 @@
     </div>
 
     <footer class="ftr">
-      <span>HistoryStep · Enquiry 03: Alfred, Æthelflæd &amp; Making England (AD 871 – 954)</span>
+      <span>HistoryStep · Enquiry 03: Alfred, Æthelflæd &amp; Making England</span>
       <span class="pg">Page 9 / 16</span>
     </footer>
   </section>
@@ -1972,7 +1980,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">KEY STAGE 3 HISTORY · BEFORE 1066: EARLY BRITAIN (c. 400 BC – JAN 1066)</div>
-          <h2 class="hdr-h2">Raiders, Traders &amp; the "Dark Ages" Myth — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Raiders, Traders &amp; the "Dark Ages" Myth — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">c. AD 866 – 1035</div>
       </div>
@@ -2135,7 +2143,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">KEY STAGE 3 HISTORY · BEFORE 1066: EARLY BRITAIN (c. 400 BC – JAN 1066)</div>
-          <h2 class="hdr-h2">Emma, Godwin &amp; the Prize of 1066 — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Emma, Godwin &amp; the Prize of 1066 — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">c. 1002 – Jan 1066</div>
       </div>
@@ -2343,7 +2351,7 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">KEY STAGE 3 HISTORY · BEFORE 1066: EARLY BRITAIN (c. 400 BC – JAN 1066) · ACTIVE RECALL</div>
-          <h2>Master Knowledge Retrieval Quiz · Part I (Questions 1–18)</h2>
+          <h2>Master Knowledge Retrieval Quiz · Part I <span style="white-space:nowrap;">(Questions 1–18)</span></h2>
         </div>
         <div class="subpage-pill">Partner / Solo</div>
       </div>
@@ -2356,17 +2364,17 @@
         
         <div class="quiz-card" style="padding: 12.9px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.98pt;"><span class="quiz-e-pill">E1</span> Enquiry 01: Iron Age Power &amp; Roman Voices (c. 400 BC – AD 410)</span>
+            <span class="quiz-card-tt" style="font-size: 9.98pt;"><span class="quiz-e-pill">E1</span> Enquiry 01: Iron Age Power &amp; Roman Voices</span>
             <span class="quiz-card-loc">pp. 4–5</span>
           </div>
           <ol class="quiz-ol" start="1" style="font-size: 12.15pt; line-height: 1.54;">
-            <li style="margin-bottom: 5.9px;">Which date happened earliest?</li><li style="margin-bottom: 5.9px;">What modern label matches the exact same years as BC?</li><li style="margin-bottom: 5.9px;">In which modern river was the Battersea Shield discovered?</li><li style="margin-bottom: 5.9px;">Where did British Iron Age tribes sink fine bronze goods?</li><li style="margin-bottom: 5.9px;">What colour did Julius Caesar claim Britons painted themselves for battle?</li><li style="margin-bottom: 0px;">Why did Julius Caesar’s account exaggerate how fierce Britons looked?</li>
+            <li style="margin-bottom: 5.9px;">Which date happened earliest: 400 BC, 54 BC, AD 43, or AD 408?</li><li style="margin-bottom: 5.9px;">What modern label matches the exact same years as BC?</li><li style="margin-bottom: 5.9px;">In which modern river was the Battersea Shield discovered?</li><li style="margin-bottom: 5.9px;">Where did British Iron Age tribes sink fine bronze goods?</li><li style="margin-bottom: 5.9px;">What colour did Julius Caesar claim Britons painted themselves for battle?</li><li style="margin-bottom: 0px;">Why did Julius Caesar’s account exaggerate how fierce Britons looked?</li>
           </ol>
         </div>
 
         <div class="quiz-card" style="padding: 12.9px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.98pt;"><span class="quiz-e-pill">E2</span> Enquiry 02: Kingdoms, Faith &amp; Global Links (c. AD 410 – 796)</span>
+            <span class="quiz-card-tt" style="font-size: 9.98pt;"><span class="quiz-e-pill">E2</span> Enquiry 02: Kingdoms, Faith &amp; Global Links</span>
             <span class="quiz-card-loc">pp. 6–7</span>
           </div>
           <ol class="quiz-ol" start="7" style="font-size: 12.15pt; line-height: 1.54;">
@@ -2376,13 +2384,14 @@
 
         <div class="quiz-card" style="padding: 12.9px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.98pt;"><span class="quiz-e-pill">E3</span> Enquiry 03: Alfred, Æthelflæd &amp; Making England (AD 871 – 954)</span>
+            <span class="quiz-card-tt" style="font-size: 9.98pt;"><span class="quiz-e-pill">E3</span> Enquiry 03: Alfred, Æthelflæd &amp; Making England</span>
             <span class="quiz-card-loc">pp. 8–9</span>
           </div>
           <ol class="quiz-ol" start="13" style="font-size: 12.15pt; line-height: 1.54;">
-            <li style="margin-bottom: 5.9px;">Where did King Alfred hide during winter AD 878?</li><li style="margin-bottom: 5.9px;">Which victory won Alfred peace and time in AD 878?</li><li style="margin-bottom: 5.9px;">What was an Anglo-Saxon “burh”?</li><li style="margin-bottom: 5.9px;">Roughly how many burhs protected Wessex under Alfred?</li><li style="margin-bottom: 5.9px;">How did Alfred keep the fyrd farming AND defending at once?</li><li style="margin-bottom: 0px;">Where did King Alfred hide in January AD 878 after Viking armies broke neighbouring kingdoms?</li>
+            <li style="margin-bottom: 5.9px;">Where did King Alfred hide during winter AD 878?</li><li style="margin-bottom: 5.9px;">Which victory won Alfred peace and time in AD 878?</li><li style="margin-bottom: 5.9px;">What was an Anglo-Saxon “burh”?</li><li style="margin-bottom: 5.9px;">Roughly how many burhs protected Wessex under Alfred?</li><li style="margin-bottom: 5.9px;">How did Alfred keep the fyrd farming AND defending at once?</li><li style="margin-bottom: 0px;">Which decisive battle did King Æthelstan win in AD 937?</li>
           </ol>
         </div>
+        
       </div>
     </div>
 
@@ -2401,7 +2410,7 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">KEY STAGE 3 HISTORY · BEFORE 1066: EARLY BRITAIN (c. 400 BC – JAN 1066) · ACTIVE RECALL</div>
-          <h2>Knowledge Retrieval Quiz · Part II (Questions 19–30)</h2>
+          <h2>Master Knowledge Retrieval Quiz · Part II <span style="white-space:nowrap;">(Questions 19–30)</span></h2>
         </div>
         <div class="subpage-pill">Partner / Solo</div>
       </div>
@@ -2418,7 +2427,7 @@
             <span class="quiz-card-loc">pp. 10–11</span>
           </div>
           <ol class="quiz-ol" start="19" style="font-size: 12.15pt; line-height: 1.54;">
-            <li style="margin-bottom: 5.9px;">What is a historical “interpretation”?</li><li style="margin-bottom: 5.9px;">Which modern site preserves the Norse tradition of an open-air thing?</li><li style="margin-bottom: 5.9px;">In which county was the Cuerdale Hoard found in 1840?</li><li style="margin-bottom: 5.9px;">Roughly how many silver items lay inside the Cuerdale Hoard?</li><li style="margin-bottom: 5.9px;">What is “hacksilver”?</li><li style="margin-bottom: 0px;">What two traditions are carved together on Cumbria’s Gosforth Cross?</li>
+            <li style="margin-bottom: 5.9px;">What is a historical “interpretation”?</li><li style="margin-bottom: 5.9px;">Which modern site preserves the Norse tradition of an open-air thing?</li><li style="margin-bottom: 5.9px;">Beside which river was the Viking Cuerdale Hoard discovered?</li><li style="margin-bottom: 5.9px;">Roughly how many silver items lay inside the Cuerdale Hoard?</li><li style="margin-bottom: 5.9px;">What is “hacksilver”?</li><li style="margin-bottom: 0px;">What two traditions are carved together on Cumbria’s Gosforth Cross?</li>
           </ol>
         </div>
 
@@ -2428,9 +2437,23 @@
             <span class="quiz-card-loc">pp. 12–13</span>
           </div>
           <ol class="quiz-ol" start="25" style="font-size: 12.15pt; line-height: 1.54;">
-            <li style="margin-bottom: 5.9px;">Roughly how many licensed towns struck silver pennies in late Anglo-Saxon England?</li><li style="margin-bottom: 5.9px;">What was an Anglo-Saxon county area called?</li><li style="margin-bottom: 5.9px;">Which royal officer ran local courts and obeyed writs inside each shire?</li><li style="margin-bottom: 5.9px;">What was a royal “writ”?</li><li style="margin-bottom: 5.9px;">In what language were Edward the Confessor’s sealed writs written?</li><li style="margin-bottom: 0px;">What did the Cotton Tiberius calendar scene (c. 1050) remind historians of?</li>
+            <li style="margin-bottom: 5.9px;">Roughly how many licensed towns struck silver pennies in late Anglo-Saxon England?</li><li style="margin-bottom: 5.9px;">What was an Anglo-Saxon county area called?</li><li style="margin-bottom: 5.9px;">Which royal officer ran local courts and obeyed writs inside each shire?</li><li style="margin-bottom: 5.9px;">What was a royal “writ”?</li><li style="margin-bottom: 5.9px;">In what language were Edward the Confessor’s sealed writs written?</li><li style="margin-bottom: 0px;">What was the name of England’s council of powerful lords in 1066?</li>
           </ol>
         </div>
+        
+      <div class="quiz-card" style="background: rgb(255, 251, 235); border-color: rgb(217, 119, 6) rgb(217, 119, 6) rgb(217, 119, 6) rgb(180, 83, 9); border-left-width: 4px; border-left-style: solid; padding: 12.9px 12px;">
+        <div class="quiz-card-hdr" style="border-bottom-color: #fde68a;">
+          <span class="quiz-card-tt" style="font-size: 9.98pt;"><span class="quiz-e-pill" style="background: #b45309;">SYN</span> Big-Picture Unit Review &amp; Partner Challenge</span>
+          <span class="quiz-card-loc" style="color: #92400e;">pp. 4–13 · Oral / Book</span>
+        </div>
+        <ol class="quiz-ol" style="list-style-type: upper-alpha; font-size: 12.15pt; line-height: 1.54;">
+          <li style="margin-bottom: 5.9px;">Compare Enquiry 01 (Iron Age Power &amp; Roman Voices) with Enquiry 05 (Emma, Godwin &amp; the Prize of 1066): what changed most, and what stayed surprisingly similar?</li><li style="margin-bottom: 5.9px;">Which single turning point across pp. 4–13 did most to shape what happened next? Defend your choice aloud using two specific pieces of evidence from this textbook.</li><li style="margin-bottom: 5.9px;">Pick one person, group, or place that challenged the usual story in this unit. Explain how adding their viewpoint changes our judgement of the period.</li><li style="margin-bottom: 0px;">Test yourself without looking back: name one key date, one turning point, and one key historical term from each of the five enquiries (pp. 4–13).</li>
+        </ol>
+        <div style="margin-top: 8px; padding-top: 6px; border-top: 1px dashed #d97706; font-family: 'Inter', sans-serif; font-size: 7.9pt; font-weight: 700; color: #78350f; display: flex; justify-content: space-between; align-items: center; gap: 10px;">
+          <span>Self-Check Target: Aim for 24+ / 30 before your end-of-unit write-up.</span>
+          <span style="white-space: nowrap;">Review enquiries: &nbsp;E1 · E2 · E3 · E4 · E5</span>
+        </div>
+      </div>
       </div>
     </div>
 

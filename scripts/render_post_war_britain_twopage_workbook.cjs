@@ -333,7 +333,7 @@ const PWB_CONFIG = {
   backCover: {
     yearLabel: 'KEY STAGE 3 DEPTH STUDY • 1897–1995',
     anchorDates: [
-      { date: 'Feb 1918', event: '8.4m women aged over 30 win the parliamentary vote after WWI' },
+      { date: 'Feb 1918', event: '8.4m women aged over 30 win the parliamentary vote in the final year of WWI' },
       { date: '5 July 1948', event: 'Bevan opens the free NHS two weeks after Empire Windrush docks' },
       { date: 'Apr–Aug 1963', event: 'Bristol Bus Boycott breaks colour bar; sparks 1965 & 1968 Acts' },
       { date: '1968–1970', event: '187 Ford Dagenham women strike, winning Castle’s Equal Pay Act' },

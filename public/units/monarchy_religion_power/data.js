@@ -1,5 +1,5 @@
 export default {
-  "synopsis": "Crowns shattered, royal heads rolling from the executioner's block, and an island kingdom consumed by religious fury and civil war. From the spark of Henry VIII’s seismic Break with Rome and the deadly religious pendulum of the Tudor monarchs to the gunpowder treason of 1605 and the fiery sea battle against the Spanish Armada. Witness Charles I claim absolute Divine Right, triggering a bloody clash between Royalist Cavaliers and Cromwell's New Model Army that culminated in public regicide, the puritan Republic, and the revolutionary birth of constitutional monarchy in the Glorious Revolution of 1689.",
+  "synopsis": "Crowns shattered, royal heads rolling from the executioner's block, and an island kingdom consumed by religious fury and civil war. From the spark of Henry VIII’s seismic Break with Rome and the deadly religious pendulum of the Tudor monarchs to the fiery sea battle against the Spanish Armada (1588) and the gunpowder treason of 1605. Witness Charles I claim absolute Divine Right, triggering a bloody clash between Royalist Cavaliers and Cromwell's New Model Army that culminated in public regicide, the Puritan Republic, and the revolutionary birth of constitutional monarchy in the Glorious Revolution of 1688–89.",
   "synopsis_tags": [
     "Break with Rome & Dissolution",
     "The Spanish Armada (1588)",
@@ -1055,8 +1055,8 @@ export default {
             2
           ],
           "tier": "schema",
-          "question": "Why did King Henry VIII's attitude toward the Pope reverse dramatically between 1521 and 1527?",
-          "q": "Why did King Henry VIII's attitude toward the Pope reverse dramatically between 1521 and 1527?",
+          "question": "Why did King Henry VIII's attitude towards the Pope reverse dramatically between 1521 and 1527?",
+          "q": "Why did King Henry VIII's attitude towards the Pope reverse dramatically between 1521 and 1527?",
           "options": [
             "Fearing civil war without a male heir, Henry demanded a royal annulment",
             "Martin Luther persuaded English priests to abolish Catholic sacraments across London",
@@ -1798,7 +1798,7 @@ export default {
         },
         {
           "step": 5,
-          "date": "1534",
+          "date": "1534–1540",
           "heading": "How did the 1534 Act of Supremacy increase King Henry’s power and wealth?",
           "focus_clue": "How did the 1534 Act of Supremacy increase King Henry’s power and wealth?",
           "words": [
@@ -2064,7 +2064,7 @@ export default {
         "counterfactual": "What If Check: Suppose Pope Clement VII had not been trapped by Charles V’s troops in 1527—would Henry VIII still have broken with Rome?",
         "verdictPrompt": "My Verdict: Was the English Break with Rome driven more by Henry’s desperate hunt for a male heir or by Protestant religious belief?",
         "bottomSource": {
-          "heading": "Source B • The Pilgrimage of Grace Oath (October 1536)",
+          "heading": "The Pilgrimage of Grace Oath (October 1536)",
           "accessNote": "Inspect the 1539 Great Bible title page on Whiteboard or scan QR at home",
           "tourId": "mrp_l1_src",
           "qrLabel": "Great Bible",
@@ -3847,7 +3847,7 @@ export default {
           "q1Title": "1559 Compromise vs Defiance",
           "q1Text": "How did the 1559 Act of Supremacy (‘Supreme Governor’) and Via Media try to calm tension compared to Mary I’s burnings?",
           "q2Title": "Turning Point (1568–1587)",
-          "q2Text": "Explain how Mary’s arrival (1568) and the 1570 Papal Bull pushed Elizabeth from quiet compromise toward Walsingham’s spies and Fotheringhay (1587):"
+          "q2Text": "Explain how Mary’s arrival (1568) and the 1570 Papal Bull pushed Elizabeth from quiet compromise towards Walsingham’s spies and Fotheringhay (1587):"
         }
       }
     },
@@ -7214,7 +7214,7 @@ export default {
         },
         {
           "step": 3,
-          "date": "1645–1648",
+          "date": "1642–1648",
           "heading": "How did the New Model Army defeat Charles I at Naseby in 1645?",
           "focus_clue": "How did the New Model Army defeat Charles I at Naseby in 1645?",
           "words": [
@@ -7523,7 +7523,7 @@ export default {
           {
             "label": "Interpretation B • War of Religion",
             "author": "John Morrill, The Nature of the English Revolution (1993)",
-            "text": "Argues that England’s civil war was driven above all by bitter religious fear—ignited by Scottish prayer-book rebellion, hatred of Archbishop Laud’s reforms, and lasting dread of Catholic monarchs from Charles I to James II."
+            "text": "Argues that England’s civil war was driven above all by bitter religious fear—ignited by Scottish prayer-book rebellion, hatred of Archbishop Laud’s reforms, and lasting dread of Catholic influence and Catholic influence and Catholic monarchs from Charles I to James II."
           }
         ],
         "step1Heading": "Step 1 • Audit Both Historians Against Your Notes",
@@ -7551,7 +7551,7 @@ export default {
         ],
         "verdictPrompt": "My Verdict: Which historian captures the stronger driver across 1629–1689—Hill, Morrill, or a blend of both?",
         "bottomSource": {
-          "heading": "Source B • Colonel Thomas Rainsborough, Putney Debates (29 Oct 1647)",
+          "heading": "Colonel Thomas Rainsborough, Putney Debates (29 Oct 1647)",
           "accessNote": "Inspect Charles I’s 1649 Death Warrant on Whiteboard or scan QR at home",
           "tourId": "mrp_l4_src",
           "qrLabel": "Death Warrant",
@@ -7635,7 +7635,7 @@ export default {
             "trigger": "Stuart monarchs asserted absolute Divine Right authority, ruling without Parliament and extracting arbitrary taxes like Ship Money without voter consent.",
             "connective": "Radically alienated the landed gentry and urban merchants, turning constitutional debates over taxation into an ideological struggle over sovereignty.",
             "question": "Why did Stuart Divine Right claims cause a clash with MPs by 1640?",
-            "prose_hash": "0d6daa21c8"
+            "prose_hash": "3e2f8825f0"
           },
           {
             "step": 4,
@@ -7785,7 +7785,7 @@ export default {
         {
           "act": 3,
           "title": "The Stuart Rupture: Divine Right (1603–1640)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> Tudor harmony broke down when the Stuart kings, James I and Charles I, reached London in 1603. Both men believed firmly in royal <strong>absolutism</strong> and the Divine Right of kings, claiming they answered only to God. From 1629, Charles ruled for eleven years without MPs and taxed inland towns with <strong>Ship Money</strong>.</p><p class=\"prose-p\">That Personal Rule collapsed when Scottish Protestants fought back against new prayer books and drained royal funds. Forced to recall angry MPs in 1640, Charles sparked a conflict that led straight to the Bill of Rights.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> Tudor harmony broke down when the Stuart dynasty took the English throne under James I in 1603, followed by his son Charles I in 1625. Both men believed firmly in royal <strong>absolutism</strong> and the Divine Right of kings, claiming they answered only to God. From 1629, Charles ruled for eleven years without MPs and taxed inland towns with <strong>Ship Money</strong>.</p><p class=\"prose-p\">That Personal Rule collapsed when Scottish Protestants fought back against new prayer books and drained royal funds. Forced to recall angry MPs in 1640, Charles sparked a conflict that led straight to the Bill of Rights.</p>",
           "image": "/images/ks3_mrp/mrp_l5_b2_king_james_i_decritz_npg.jpg",
           "image_alt": "c. 1606 oil portrait by John de Critz the Elder showing King James I of England and VI of Scotland in a plumed jewelled hat, white silk doublet, fur-lined cloak, and Great George collar of the Order of the Garter.",
           "caption": "King James I of England and VI of Scotland (1566–1625), painted by John de Critz the Elder (c. 1606): First Stuart king of England, who proclaimed the Divine Right of Kings and clashed repeatedly with MPs over royal prerogative and taxation.",
@@ -7817,7 +7817,7 @@ export default {
               "story_bridge": "Addressing Westminster MPs in 1610, King James I stated the Stuart belief in Divine Right so bluntly that disputes over royal taxes turned into constitutional collision."
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> Tudor harmony broke down when the Stuart kings, James I and Charles I, reached London in 1603. Both men believed firmly in royal <strong>absolutism</strong> and the Divine Right of kings, claiming they answered only to God. From 1629, Charles ruled for eleven years without MPs and taxed inland towns with <strong>Ship Money</strong>.</p><p class=\"prose-p\">That Personal Rule collapsed when Scottish Protestants fought back against new prayer books and drained royal funds. Forced to recall angry MPs in 1640, Charles sparked a conflict that led straight to the Bill of Rights.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> Tudor harmony broke down when the Stuart dynasty took the English throne under James I in 1603, followed by his son Charles I in 1625. Both men believed firmly in royal <strong>absolutism</strong> and the Divine Right of kings, claiming they answered only to God. From 1629, Charles ruled for eleven years without MPs and taxed inland towns with <strong>Ship Money</strong>.</p><p class=\"prose-p\">That Personal Rule collapsed when Scottish Protestants fought back against new prayer books and drained royal funds. Forced to recall angry MPs in 1640, Charles sparked a conflict that led straight to the Bill of Rights.</p>"
         },
         {
           "act": 4,
@@ -7943,7 +7943,7 @@ export default {
             "placement": "post_stage_5",
             "eyebrow": "Constitutional Shift (1517–1689)",
             "title": "Who Ruled? Crown, Church and Parliament",
-            "prose_hash": "52c2d7a009a1"
+            "prose_hash": "8285555df3ab"
           },
           "pair_bridge": "Astell’s feminist critique vs conditional 1689 throne"
         }
@@ -8910,7 +8910,7 @@ export default {
       "workbook_stages": [
         {
           "step": 1,
-          "date": "1517–1534",
+          "date": "1517–1547",
           "heading": "How did Henry VIII’s Break with Rome strengthen Parliament’s role?",
           "focus_clue": "How did Henry VIII’s Break with Rome strengthen Parliament’s role?",
           "words": [
@@ -8939,7 +8939,7 @@ export default {
         },
         {
           "step": 2,
-          "date": "1559–1588",
+          "date": "1558–1603",
           "heading": "How did Elizabeth’s settlement and the Armada unite Protestant England?",
           "focus_clue": "How did Elizabeth’s settlement and the Armada unite Protestant England?",
           "words": [
@@ -8993,7 +8993,7 @@ export default {
           "focusClue": "Why did Stuart Divine Right claims cause a clash with MPs by 1640?",
           "para_ref": "[5.3]",
           "paraRef": "[5.3]",
-          "prose_hash": "0d6daa21c8"
+          "prose_hash": "3e2f8825f0"
         },
         {
           "step": 4,
@@ -9026,7 +9026,7 @@ export default {
         },
         {
           "step": 5,
-          "date": "1660–1689",
+          "date": "1689",
           "heading": "How did the 1689 Bill of Rights shift power from Crown to Parliament?",
           "focus_clue": "How did the 1689 Bill of Rights shift power from Crown to Parliament?",
           "words": [
@@ -9267,7 +9267,7 @@ export default {
       "workbook_recto": {
         "archetype": "centrepiece_source_halo",
         "live_lab": false,
-        "kicker": "Centrepiece Engraving Halo & Mary Astell Critique",
+        "kicker": "Hobbes’s Leviathan & Mary Astell Critique",
         "title": "What Do 1534–1700 Sources Reveal About Shifting Power & Freedom?",
         "cornellBridge": "Cross-reference your Lesson Notes on p. 12 with Abraham Bosse’s 1651 Leviathan engraving and Mary Astell’s 1700 critique.",
         "stepHeading": "Step 1 • Annotate Hobbes’s 1651 Leviathan Frontispiece in the Open Margins",

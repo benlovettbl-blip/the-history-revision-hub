@@ -14,7 +14,7 @@
   "homepage_background": "/images/pre_1066_britain/pre1066_cover_hero.jpg",
   "cover_image_position": "center 48%",
   "cover_caption": "The stone-lined Great Bath at Aquae Sulis (Bath) — where ordinary Britons dropped scratched lead curse tablets long before written English chronicles began.",
-  "synopsis": "Step inside September Year 7 history by learning chronology, provenance, inference, interpretations, and significance directly through Iron Age shields, Bath curse tablets, Sutton Hoo silver, Offa’s gold dinar, Alfred and Æthelflæd, Cnut’s North Sea Empire, and Emma of Normandy’s England on 5 January 1066.",
+  "synopsis": "Step inside September Year 7 history by learning chronology, provenance, inference, interpretations, and significance directly through Iron Age shields, Bath curse tablets, Sutton Hoo silver, Offa’s gold dinar, Alfred and Æthelflæd, Cnut’s North Sea Empire, and Emma of Normandy’s cross-Channel ties and Edward the Confessor’s England on 5 January 1066.",
   "era_atlas": {
     "title": "Britain Inside a Connected World Atlas (c. 400 BC – Jan 1066)",
     "subtitle": "Natural Earth 1:50m map linking early Britain to Ireland, Scandinavia, Rome, Byzantium, and Abbasid Baghdad",
@@ -582,7 +582,7 @@
       "quick_quiz": [],
       "quiz": [
         {
-          "question": "Which date happened earliest?",
+          "question": "Which date happened earliest: 400 BC, 54 BC, AD 43, or AD 408?",
           "options": [
             "400 BC",
             "54 BC",
@@ -590,9 +590,9 @@
             "AD 408"
           ],
           "answer": "400 BC",
-          "explanation": "BC (BCE) years count down backwards toward AD 1.",
+          "explanation": "BC (BCE) years count down backwards towards AD 1, so 400 BC happened earliest.",
           "correct": 0,
-          "q": "Which date happened earliest?",
+          "q": "Which date happened earliest: 400 BC, 54 BC, AD 43, or AD 408?",
           "a": "400 BC",
           "stage": 1,
           "tier": "recall"
@@ -1412,7 +1412,7 @@
         {
           "stage": 1,
           "title": "Rival Kingdoms & Distant Silver",
-          "para_ref": "[1.1]",
+          "para_ref": "[2.1]",
           "question": "Where did the silver buried at Sutton Hoo come from?",
           "questionHeading": "Where did the silver buried at Sutton Hoo come from?",
           "step": 1,
@@ -1422,7 +1422,7 @@
         {
           "stage": 2,
           "title": "Hild, Bede & Latin Learning",
-          "para_ref": "[1.2]",
+          "para_ref": "[2.2]",
           "question": "How did Hild and Bede keep Latin learning alive?",
           "questionHeading": "How did Hild and Bede keep Latin learning alive?",
           "step": 2,
@@ -1432,7 +1432,7 @@
         {
           "stage": 3,
           "title": "Wales, Pictland & Proud Stones",
-          "para_ref": "[1.3]",
+          "para_ref": "[2.3]",
           "question": "What did the Aberlemno and Eliseg stones celebrate?",
           "questionHeading": "What did the Aberlemno and Eliseg stones celebrate?",
           "step": 3,
@@ -1442,7 +1442,7 @@
         {
           "stage": 4,
           "title": "Offa’s Gold Dinar & Dyke",
-          "para_ref": "[1.4]",
+          "para_ref": "[2.4]",
           "question": "Which distant coin did King Offa copy in gold?",
           "questionHeading": "Which distant coin did King Offa copy in gold?",
           "step": 4,
@@ -1452,7 +1452,7 @@
         {
           "stage": 5,
           "title": "Rethinking the Dark Ages",
-          "para_ref": "[1.5]",
+          "para_ref": "[2.5]",
           "question": "Why do modern historians reject the “Dark Ages” label?",
           "questionHeading": "Why do modern historians reject the “Dark Ages” label?",
           "step": 5,
@@ -1579,14 +1579,14 @@
             "stageRef": "Stage 1"
           },
           {
+            "label": "c. AD 685–730",
+            "title": "Aberlemno & Pictish stones",
+            "stageRef": "Stage 3"
+          },
+          {
             "label": "AD 731",
             "title": "Hild & Bede Latin learning",
             "stageRef": "Stage 2"
-          },
-          {
-            "label": "c. AD 685–820",
-            "title": "Aberlemno & Eliseg stones",
-            "stageRef": "Stage 3"
           },
           {
             "label": "c. AD 774",
@@ -2424,7 +2424,7 @@
         {
           "stage": 1,
           "title": "One Kingdom Left Standing",
-          "para_ref": "[1.1]",
+          "para_ref": "[3.1]",
           "question": "Where did Alfred shelter before fighting back in AD 878?",
           "questionHeading": "Where did Alfred shelter before fighting back in AD 878?",
           "step": 1,
@@ -2434,7 +2434,7 @@
         {
           "stage": 2,
           "title": "Town Walls & English Books",
-          "para_ref": "[1.2]",
+          "para_ref": "[3.2]",
           "question": "How did burhs and English books protect Alfred’s kingdom?",
           "questionHeading": "How did burhs and English books protect Alfred’s kingdom?",
           "step": 2,
@@ -2444,7 +2444,7 @@
         {
           "stage": 3,
           "title": "Æthelflæd & Missing Pages",
-          "para_ref": "[1.3]",
+          "para_ref": "[3.3]",
           "question": "Which source preserved Æthelflæd’s Mercian victories?",
           "questionHeading": "Which source preserved Æthelflæd’s Mercian victories?",
           "step": 3,
@@ -2454,7 +2454,7 @@
         {
           "stage": 4,
           "title": "Brunanburh & One Crown",
-          "para_ref": "[1.4]",
+          "para_ref": "[3.4]",
           "question": "Which rival rulers united against Æthelstan in AD 937?",
           "questionHeading": "Which rival rulers united against Æthelstan in AD 937?",
           "step": 4,
@@ -2464,7 +2464,7 @@
         {
           "stage": 5,
           "title": "Forging One Kingdom",
-          "para_ref": "[1.5]",
+          "para_ref": "[3.5]",
           "question": "Why did Wessex and Mercia survive the Viking wars?",
           "questionHeading": "Why did Wessex and Mercia survive the Viking wars?",
           "step": 5,
@@ -2685,18 +2685,18 @@
           "tier": "recall"
         },
         {
-          "question": "Where did King Alfred hide in January AD 878 after Viking armies broke neighbouring kingdoms?",
+          "question": "Which decisive battle did King Æthelstan win in AD 937?",
           "options": [
-            "Somerset marshes at Athelney",
-            "Roman walls at Chester",
-            "Abbey halls at Whitby",
-            "Stone hills at Aberlemno"
+            "Battle of Brunanburh",
+            "Battle of Hastings",
+            "Battle of Stamford Bridge",
+            "Battle of Maldon"
           ],
-          "answer": "Somerset marshes at Athelney",
-          "explanation": "Driven from his royal estate in January AD 878, King Alfred hid inside the Somerset marshes at Athelney.",
+          "answer": "Battle of Brunanburh",
+          "explanation": "Æthelstan defeated a combined northern and Viking coalition at Brunanburh in AD 937.",
           "correct": 0,
-          "q": "Where did King Alfred hide in January AD 878 after Viking armies broke neighbouring kingdoms?",
-          "a": "Somerset marshes at Athelney",
+          "q": "Which decisive battle did King Æthelstan win in AD 937?",
+          "a": "Battle of Brunanburh",
           "stage": 1,
           "tier": "recall"
         },
@@ -3431,7 +3431,7 @@
         {
           "stage": 1,
           "title": "Blood, Silver & Law Assemblies",
-          "para_ref": "[1.1]",
+          "para_ref": "[4.1]",
           "question": "What did Cuerdale’s silver and Gosforth’s cross show?",
           "questionHeading": "What did Cuerdale’s silver and Gosforth’s cross show?",
           "step": 1,
@@ -3441,7 +3441,7 @@
         {
           "stage": 2,
           "title": "Danegeld & Wulfstan’s Fear",
-          "para_ref": "[1.2]",
+          "para_ref": "[4.2]",
           "question": "Why did Archbishop Wulfstan write his grim 1014 sermon?",
           "questionHeading": "Why did Archbishop Wulfstan write his grim 1014 sermon?",
           "step": 2,
@@ -3451,7 +3451,7 @@
         {
           "stage": 3,
           "title": "Cnut’s North Sea Empire",
-          "para_ref": "[1.3]",
+          "para_ref": "[4.3]",
           "question": "Which three kingdoms belonged to Cnut’s North Sea Empire?",
           "questionHeading": "Which three kingdoms belonged to Cnut’s North Sea Empire?",
           "step": 3,
@@ -3461,7 +3461,7 @@
         {
           "stage": 4,
           "title": "Victorian Tales vs Modern Finds",
-          "para_ref": "[1.4]",
+          "para_ref": "[4.4]",
           "question": "Why do Victorian and modern views of Vikings disagree?",
           "questionHeading": "Why do Victorian and modern views of Vikings disagree?",
           "step": 4,
@@ -3471,7 +3471,7 @@
         {
           "stage": 5,
           "title": "Why Historians Disagree",
-          "para_ref": "[1.5]",
+          "para_ref": "[4.5]",
           "question": "Why can two historians reach opposite views of one era?",
           "questionHeading": "Why can two historians reach opposite views of one era?",
           "step": 5,
@@ -3644,7 +3644,7 @@
           "tier": "recall"
         },
         {
-          "question": "In which county was the Cuerdale Hoard found in 1840?",
+          "question": "Beside which river was the Viking Cuerdale Hoard discovered?",
           "options": [
             "Beside the River Avon",
             "Beside the River Exe",
@@ -3654,7 +3654,7 @@
           "answer": "Beside the River Ribble",
           "explanation": "It was buried beside the River Ribble around AD 905.",
           "correct": 2,
-          "q": "In which county was the Cuerdale Hoard found in 1840?",
+          "q": "Beside which river was the Viking Cuerdale Hoard discovered?",
           "a": "Beside the River Ribble",
           "stage": 1,
           "tier": "recall"
@@ -4434,7 +4434,7 @@
         {
           "stage": 1,
           "title": "Shires, Silver & Stone Wealth",
-          "para_ref": "[1.1]",
+          "para_ref": "[5.1]",
           "question": "How did kings control money and orders across each shire?",
           "questionHeading": "How did kings control money and orders across each shire?",
           "step": 1,
@@ -4444,7 +4444,7 @@
         {
           "stage": 2,
           "title": "Emma of Normandy’s Two Crowns",
-          "para_ref": "[1.2]",
+          "para_ref": "[5.2]",
           "question": "Why did Queen Emma pay for her own Latin history book?",
           "questionHeading": "Why did Queen Emma pay for her own Latin history book?",
           "step": 2,
@@ -4454,7 +4454,7 @@
         {
           "stage": 3,
           "title": "Earl Godwin & Royal Tension",
-          "para_ref": "[1.3]",
+          "para_ref": "[5.3]",
           "question": "What happened during the clash between Edward and Godwin?",
           "questionHeading": "What happened during the clash between Edward and Godwin?",
           "step": 3,
@@ -4464,7 +4464,7 @@
         {
           "stage": 4,
           "title": "Queen Edith & Empty Cradle",
-          "para_ref": "[1.4]",
+          "para_ref": "[5.4]",
           "question": "Why did Edward leaving no child worry English nobles?",
           "questionHeading": "Why did Edward leaving no child worry English nobles?",
           "step": 4,
@@ -4474,7 +4474,7 @@
         {
           "stage": 5,
           "title": "Threshold of a Storm",
-          "para_ref": "[1.5]",
+          "para_ref": "[5.5]",
           "question": "Why was England in January 1066 such a prize?",
           "questionHeading": "Why was England in January 1066 such a prize?",
           "step": 5,
@@ -4684,18 +4684,18 @@
           "tier": "recall"
         },
         {
-          "question": "What did the Cotton Tiberius calendar scene (c. 1050) remind historians of?",
+          "question": "What was the name of England’s council of powerful lords in 1066?",
           "options": [
-            "Vikings burned oak carts",
-            "Farming villages fed busy markets",
-            "Normans built stone towns",
-            "Kings refused barley bread"
+            "The Danelaw",
+            "The Witan",
+            "The Fyrd",
+            "The Thing"
           ],
-          "answer": "Farming villages fed busy markets",
-          "explanation": "Ox teams and village labour supported royal taxes and churches.",
+          "answer": "The Witan",
+          "explanation": "The Witan advised the English king and helped decide the royal succession in January 1066.",
           "correct": 1,
-          "q": "What did the Cotton Tiberius calendar scene (c. 1050) remind historians of?",
-          "a": "Farming villages fed busy markets",
+          "q": "What was the name of England’s council of powerful lords in 1066?",
+          "a": "The Witan",
           "stage": 1,
           "tier": "recall"
         },

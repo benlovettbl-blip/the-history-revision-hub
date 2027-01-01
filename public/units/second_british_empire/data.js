@@ -1400,7 +1400,7 @@ export default {
           "tourId": "sbe_l1_src",
           "qrLabel": "Crane 1886 Map",
           "extract": "“...whenever a youth resorts to a receiving ship for shelter and hospitality, he, from that moment, must take leave of the liberty to speak, or to act; he may think, but he must confine his thoughts to the hold of his mind...”",
-          "attribution": "William Robinson (“Jack Nastyface”), Nautical Economy (1836) • Source E",
+          "attribution": "William Robinson (“Jack Nastyface”), Nautical Economy (1836)",
           "prompt": "How does Robinson’s lower-deck memoir challenge triumphant empire maps like Walter Crane’s 1886 pink world chart (Audio Tour)?",
           "lines": 3
         }
@@ -1410,7 +1410,7 @@ export default {
         {
           "step": 1,
           "paraRef": "[1.1]",
-          "date": "1783–1805",
+          "date": "1783–1815",
           "questionHeading": "How did Navigation Acts enrich British ports through colonial trade?",
           "bullets": [
             "Raw Sugar and Cotton",
@@ -1478,7 +1478,7 @@ export default {
         {
           "step": 3,
           "paraRef": "[1.3]",
-          "date": "1815–1850",
+          "date": "1800–1850",
           "questionHeading": "Why was Portsmouth Royal Dockyard vital to Britain’s naval power?",
           "bullets": [
             "Ten Thousand Dockyard Smiths",
@@ -2983,7 +2983,7 @@ export default {
           "tourId": "sbe_l2_src",
           "qrLabel": "1765 Diwani Oil",
           "extract": "“...Mr. Day and Bikkrum Takoor forcibly took from us and for every Rupee worth wanted to give us 8, 9, or 10 annas. ... peons were placed over us and we were forced to take advances... and obligations were demanded from us that we would furnish no other merchants with goods.”",
-          "attribution": "Bengali weavers of Dacca & Santipore, 1775 • Pair with Benjamin West’s 1765 Diwani painting (Audio Tour)",
+          "attribution": "Bengali weavers of Dacca & Santipore, 1775 • Pair with Benjamin West’s c. 1818 painting of the 1765 Diwani (Audio Tour)",
           "prompt": "Machines vs Laws Check: Using this 1775 petition alongside tariff and city-population evidence from your notes, explain why steam looms alone did not destroy Bengal’s weavers:",
           "lines": 3
         }
@@ -2993,7 +2993,7 @@ export default {
         {
           "step": 1,
           "paraRef": "[2.1]",
-          "date": "1650–1700",
+          "date": "1650–1750",
           "questionHeading": "How did Mughal India become the world’s leading cloth workshop?",
           "bullets": [
             "Quarter of World Output",
@@ -3095,7 +3095,7 @@ export default {
         {
           "step": 4,
           "paraRef": "[2.4]",
-          "date": "1813–1835",
+          "date": "1800–1835",
           "questionHeading": "How did Lancashire mills and 70% border taxes ruin Indian weavers?",
           "bullets": [
             "Lancashire Factory Mills",
@@ -5328,7 +5328,7 @@ export default {
             "tag": "🗺️ BERLIN CONFERENCE",
             "trigger": "Fourteen European nations met in Berlin to carve up the African continent into colonial spheres of influence without a single African ruler or representative invited.",
             "connective": "Legitimised the colonial partition of Africa under European international law and eliminated diplomatic friction between European imperial rivals.",
-            "question": "Why did fourteen Western nations meet in Berlin in 1884 with no Africans?",
+            "question": "Why did fourteen foreign powers meet in Berlin in 1884 with no Africans?",
             "para_ref": "[4.1]",
             "prose_hash": "d4ca3aa940"
           },
@@ -6348,7 +6348,7 @@ export default {
       ],
       "workbook_recto": {
         "archetype": "d3_geo_significance_matrix",
-        "kicker": "d3-geo Partition Map, Paired Voices & Berlin Tour • 1879–1914",
+        "kicker": "Partition Map, Paired Voices & Berlin Tour • 1879–1914",
         "title": "Partition on Paper vs Sovereignty & Resistance (1879–1914)",
         "cornellBridge": "Use your Lesson Notes on p. 8 ([4.1]–[4.5]) to link European military/medical advantages with African resistance.",
         "svg_url": "/images/second_british_empire/maps/sbe_enq4_africa_partition_mono.svg",
@@ -6364,7 +6364,7 @@ export default {
             "quote": "“Take up the White Man’s burden— / Send forth the best ye breed— / To wait in heavy harness, / On fluttered folk and wild— / Your new-caught, sullen peoples, / Half-devil and half-child.”"
           },
           {
-            "label": "Voice B • King Lobengula (Nov 1888)",
+            "label": "Voice B • King Lobengula (April 1889)",
             "attribution": "Letter of Protest to Queen Victoria",
             "quote": "“I asked what it contained, and was told that in it were my words... I now write to you that you may know that you have been deceived... Did you ever see a chameleon catch a fly? ... England is the chameleon and my country is that fly.”"
           }
@@ -6394,7 +6394,7 @@ export default {
           "step": 1,
           "paraRef": "[4.1]",
           "date": "1884–1885",
-          "questionHeading": "Why did fourteen Western nations meet in Berlin in 1884 with no Africans?",
+          "questionHeading": "Why did fourteen foreign powers meet in Berlin in 1884 with no Africans?",
           "bullets": [
             "Chancellor Otto von Bismarck",
             "Drawing Lines Across Maps",
@@ -6418,8 +6418,8 @@ export default {
           "model_sentence": "Presided over by German <strong>Chancellor Otto von Bismarck</strong>, European diplomats sat <strong>Drawing Lines Across Maps</strong> at the 1884 Berlin Conference with <strong>Zero Africans Invited</strong>.",
           "title": "The Berlin West Africa Conference",
           "dates": "1884–1885",
-          "question": "Why did fourteen Western nations meet in Berlin in 1884 with no Africans?",
-          "heading": "Why did fourteen Western nations meet in Berlin in 1884 with no Africans?",
+          "question": "Why did fourteen foreign powers meet in Berlin in 1884 with no Africans?",
+          "heading": "Why did fourteen foreign powers meet in Berlin in 1884 with no Africans?",
           "focus_clue": "Why did fourteen Western nations meet in Berlin in 1884 with no Africans?",
           "prose_hash": "d4ca3aa940",
           "para_ref": "[4.1]"
@@ -7031,7 +7031,7 @@ export default {
             "connective": "Proclaimed Britain as the undisputed \"Workshop of the World\", showcasing steam engines, textiles, and colonial wealth as emblems of providential progress.",
             "question": "What did the 1851 Great Exhibition and Koh-i-Noor diamond show?",
             "para_ref": "[5.1]",
-            "prose_hash": "a63a3ef5b8"
+            "prose_hash": "92e2d1e6bb"
           },
           {
             "step": 2,
@@ -7108,10 +7108,10 @@ export default {
       "narrative_blocks": [
         {
           "theme_heading": "The 1851 Great Exhibition: Workshop of the World (1851)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Six million visitors streamed beneath Hyde Park’s glass <strong>Crystal Palace</strong> for the May 1851 <strong>Great Exhibition</strong>. Designer Joseph Paxton built the iron hall so Queen Victoria and Prince Albert could show 100,000 exhibits celebrating Britain as the “Workshop of the World”.</p>\n<p class=\"prose-p\">Beside roaring Lancashire looms gleamed a gilded cage holding the <strong>Koh-i-Noor diamond</strong>. East India Company officials had seized the gem from twelve-year-old Punjabi ruler Maharaja Duleep Singh after taking Punjab. Under one roof stood British factory pride beside looted colonial treasure.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Six million visitors streamed beneath Hyde Park’s glass <strong>Crystal Palace</strong> for the May 1851 <strong>Great Exhibition</strong>. Designer Joseph Paxton built the iron hall so Queen Victoria and Prince Albert could show 100,000 exhibits celebrating Britain as the “Workshop of the World”.</p>\n<p class=\"prose-p\">Beside roaring Lancashire looms gleamed a gilded cage holding the <strong>Koh-i-Noor diamond</strong>. East India Company officials had seized the gem from ten-year-old Punjabi ruler Maharaja Duleep Singh after taking Punjab. Under one roof stood British factory pride beside looted colonial treasure.</p>",
           "title": "The 1851 Great Exhibition: Workshop of the World (1851)",
           "heading": "The 1851 Great Exhibition: Workshop of the World (1851)",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Six million visitors streamed beneath Hyde Park’s glass <strong>Crystal Palace</strong> for the May 1851 <strong>Great Exhibition</strong>. Designer Joseph Paxton built the iron hall so Queen Victoria and Prince Albert could show 100,000 exhibits celebrating Britain as the “Workshop of the World”.</p>\n<p class=\"prose-p\">Beside roaring Lancashire looms gleamed a gilded cage holding the <strong>Koh-i-Noor diamond</strong>. East India Company officials had seized the gem from twelve-year-old Punjabi ruler Maharaja Duleep Singh after taking Punjab. Under one roof stood British factory pride beside looted colonial treasure.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Six million visitors streamed beneath Hyde Park’s glass <strong>Crystal Palace</strong> for the May 1851 <strong>Great Exhibition</strong>. Designer Joseph Paxton built the iron hall so Queen Victoria and Prince Albert could show 100,000 exhibits celebrating Britain as the “Workshop of the World”.</p>\n<p class=\"prose-p\">Beside roaring Lancashire looms gleamed a gilded cage holding the <strong>Koh-i-Noor diamond</strong>. East India Company officials had seized the gem from ten-year-old Punjabi ruler Maharaja Duleep Singh after taking Punjab. Under one roof stood British factory pride beside looted colonial treasure.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Six million visitors streamed beneath Hyde Park’s glass <strong>Crystal Palace</strong> for the May 1851 <strong>Great Exhibition</strong>. Designer Joseph Paxton built the iron hall so Queen Victoria and Prince Albert could show 100,000 exhibits celebrating Britain as the “Workshop of the World”.</p>\n<p class=\"prose-p\">Beside roaring Lancashire looms gleamed a gilded cage holding the <strong>Koh-i-Noor diamond</strong>. East India Company officials had seized the gem from twelve-year-old Punjabi ruler Maharaja Duleep Singh after taking Punjab. Under one roof stood British factory pride beside looted colonial treasure.</p>",
           "image": "/images/great_exhibition_1851.jpg",
           "caption": "'The Crystal Palace in Hyde Park for Grand International Exhibition of 1851' (Read & Co., London, 1851): Visited by six million people, the Great Exhibition showcased British steam machinery alongside colonial treasures including the confiscated Koh-i-Noor diamond.",
@@ -7871,13 +7871,13 @@ export default {
           "question": "What did the 1851 Great Exhibition and Koh-i-Noor diamond show?",
           "heading": "What did the 1851 Great Exhibition and Koh-i-Noor diamond show?",
           "focus_clue": "What did the 1851 Great Exhibition and Koh-i-Noor diamond show?",
-          "prose_hash": "a63a3ef5b8",
+          "prose_hash": "92e2d1e6bb",
           "para_ref": "[5.1]"
         },
         {
           "step": 2,
           "paraRef": "[5.2]",
-          "date": "1870–1900",
+          "date": "1853–1900",
           "questionHeading": "Why did British engineers build 25,000 miles of railways across India?",
           "bullets": [
             "Twenty-Five Thousand Rail Miles",

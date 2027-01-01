@@ -510,7 +510,7 @@
             "label": "New Town\nGrid"
           }
         ],
-        "bottomSource": "Using your Living Graph and Lesson Notes, explain how far 1967 planning transformed Milton Keynes’s landscape — and give two specific examples of pre-1967 continuity (AD 43–1886) that survived beneath the new grid."
+        "bottomSource": "Using your Living Graph and Lesson Notes, explain how far 1967 planning transformed Milton Keynes’s landscape — and give two specific examples of pre-1967 continuity (AD 43–1966) that survived beneath the new grid."
       },
       "tasks": [
         {
@@ -2082,7 +2082,8 @@
           "Inside Dundee School Logbooks",
           "Linking Two Archives, Testing Silences"
         ]
-      }
+      },
+      "period": "1851–1901"
     },
     {
       "id": "l3_belfast_total_war",
@@ -3103,7 +3104,8 @@
           "Ditchers and Cross-Border Aid",
           "Reading Two Wars on One Street"
         ]
-      }
+      },
+      "period": "1911–Present"
     },
     {
       "id": "l4_cardiff_butetown_oral_history",
@@ -4149,7 +4151,8 @@
           "Saving Voices Before They Vanished",
           "Memory Beside Official Records"
         ]
-      }
+      },
+      "period": "1880s–Present"
     },
     {
       "id": "l5_bristol_edinburgh_public_memory",
@@ -4311,8 +4314,8 @@
         },
         {
           "act": 2,
-          "title": "2018–2020: Stalled Plaques and June 7",
-          "theme_heading": "2018–2020: Stalled Plaques and June 7",
+          "title": "2018–2020: Stalled Plaques and 7 June",
+          "theme_heading": "2018–2020: Stalled Plaques and 7 June",
           "text": "<p>The row boiled over on 7 June 2020. For years, Bristol groups asked the council to add clear words on Colston’s link to the slave trade. In 2018, a draft plaque stalled during fights over its wording.</p><p>During June 2020 protests, crowds pulled the bronze figure down and rolled it into Bristol Harbour. Overnight, one stalled local row turned into a nationwide debate. Towns asked who gets to stand in public squares.</p>",
           "content": "<p>The row boiled over on 7 June 2020. For years, Bristol groups asked the council to add clear words on Colston’s link to the slave trade. In 2018, a draft plaque stalled during fights over its wording.</p><p>During June 2020 protests, crowds pulled the bronze figure down and rolled it into Bristol Harbour. Overnight, one stalled local row turned into a nationwide debate. Towns asked who gets to stand in public squares.</p>",
           "image": "/images/ks3_local_history_detective/lhd_l5_melville_monument.jpg",
@@ -4545,7 +4548,7 @@
         },
         {
           "stage": 2,
-          "title": "Stalled Plaques and June 7",
+          "title": "Stalled Plaques and 7 June",
           "para_ref": "[5.2]",
           "question": "Why did Bristol’s statue debate boil over into direct action in 2020?",
           "questionHeading": "Why did Bristol’s statue debate boil over into direct action in 2020?",
@@ -4596,7 +4599,7 @@
           },
           {
             "stage": 2,
-            "title": "Stalled Plaques and June 7",
+            "title": "Stalled Plaques and 7 June",
             "link": "Years of stalled plaque talks boiled over on 7 June 2020.",
             "question": "Why did Bristol’s statue debate boil over into direct action in 2020?",
             "step": 2,
@@ -5184,12 +5187,13 @@
         "vocab": [],
         "stages": [
           "Bronze Honour and Hidden Cargo",
-          "Stalled Plaques and June 7",
+          "Stalled Plaques and 7 June",
           "Bristol’s Museum Relocation Choice",
           "Edinburgh’s Retain-and-Explain Row",
           "History Versus Public Memory"
         ]
-      }
+      },
+      "period": "1895–2023"
     }
   ],
   "guided_reading": [

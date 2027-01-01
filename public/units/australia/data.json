@@ -347,7 +347,7 @@
   "lessons": [
     {
       "id": "lesson_1",
-      "title": "Claiming Australia: Captain Cook, Tupaia & The Myth of Terra Nullius (1768–1770)",
+      "title": "Claiming Australia: Captain Cook, Tupaia & The Myth of Terra Nullius (1768–1788)",
       "enquiry": "Why did Britain claim eastern Australia and declare the land ‘terra nullius’?",
       "subtitle": "From Polynesian Star Navigation to the Imperial Fiction of ‘Nobody’s Land’",
       "skill": "Causation & Motive",
@@ -4174,7 +4174,7 @@
             "tag": "🌿 65,000 YEARS",
             "trigger": "Before British arrival, over 500,000 First Nations people lived across Australia in 250 distinct language nations, managing the land through fire-stick burning and governed by complex spiritual Songlines.",
             "connective": "Disproved colonial assumptions of nomadic wandering by revealing sophisticated environmental stewardship, territorial boundaries, and deep spiritual law that had thrived for over 65,000 years.",
-            "question": "How did First Nations peoples care for country for over 65,000 years?",
+            "question": "How did First Nations peoples care for Country for over 65,000 years?",
             "prose_hash": "ce8411353e",
             "para_ref": "[3.1]"
           },
@@ -4233,7 +4233,7 @@
           "step": 1,
           "para_ref": "[3.1]",
           "date": "Pre-1788",
-          "heading": "How did First Nations peoples care for country for over 65,000 years?",
+          "heading": "How did First Nations peoples care for Country for over 65,000 years?",
           "bullets": [
             "250 Language Nations",
             "Fire-Stick Farming",
@@ -4258,8 +4258,8 @@
           "modelSentence": "Across <strong>250 language nations</strong>, First Nations peoples practised <strong>fire-stick farming</strong> and preserved <strong>songlines & custodianship</strong> without destructive exploitation.",
           "title": "First Nations Custodianship: 65,000 Years of Sovereignty",
           "dates": "Pre-1788",
-          "question": "How did First Nations peoples care for country for over 65,000 years?",
-          "questionHeading": "How did First Nations peoples care for country for over 65,000 years?",
+          "question": "How did First Nations peoples care for Country for over 65,000 years?",
+          "questionHeading": "How did First Nations peoples care for Country for over 65,000 years?",
           "focusClue": "How did First Nations peoples care for country for over 65,000 years?",
           "prose_hash": "ce8411353e"
         },
@@ -9717,7 +9717,7 @@
           "heading": "Day of Mourning Protest, Sydney (26 January 1938)",
           "accessNote": "Inspect 1938 Australian Hall photo on Whiteboard or scan QR at home",
           "caption": "Delegates holding placards reading “ABORIGINES CLAIM CITIZEN RIGHTS!” on 26 January 1938.",
-          "prompt": "How did Eddie Mabo’s 1992 High Court victory challenge both 1770 and 1901?",
+          "prompt": "How did the 1938 Day of Mourning protest and Eddie Mabo’s 1992 High Court victory challenge both 1770 and 1901?",
           "tourId": "aus_l5_src",
           "qrLabel": "1938 Protest"
         }

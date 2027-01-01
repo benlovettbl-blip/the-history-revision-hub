@@ -105,7 +105,7 @@ function renderKmbCustomTaskBody(cfg, r, helpers) {
             <div data-pupil-text="true" style="font-size: 8.9pt; margin-bottom: 2px;">${esc(ms.prompt)}</div>
             ${renderRuledLines(2, false)}
           </div>
-          ${i < milestones.length - 1 ? '<div style="text-align: center; font-size: 10pt; font-weight: 900; line-height: 1.1; margin: 1px 0;">&darr;</div>' : ''}`,
+          ${i < milestones.length - 1 ? '<div style="text-align: center; font-size: 10pt; font-weight: 900; line-height: 1.1; margin: 1px 0;">&bull;</div>' : ''}`,
           )
           .join('')}
       </div>
@@ -280,7 +280,7 @@ const KMB_CONFIG = {
       { date: 'AD 43–410', event: 'Roman conquest & mixed frontier garrisons; legions withdraw (AD 410)' },
       { date: '793 & 866', event: 'Viking raid on Lindisfarne (793); Danish capture of York / Jorvik (866)' },
       { date: '1066–1290', event: 'Norman Conquest (1066), York attack (1190) & 1290 Jewish expulsion' },
-      { date: '1509 & 1685', event: 'John Blanke’s pay petition (1509); 50,000 Huguenots flee France (1685)' },
+      { date: '1509 & 1685', event: 'John Blanke’s pay petition (1509); c. 50,000 Huguenots settle in Britain (1685)' },
       { date: '1772–1789', event: 'Somerset ruling (1772), Sancho votes (1774) & Equiano’s book (1789)' },
       { date: '1847 & 1905', event: '300,000 famine arrivals in Liverpool (1847) & 1905 Aliens Act' },
     ],

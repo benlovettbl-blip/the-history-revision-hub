@@ -191,7 +191,7 @@ const GW_CONFIG = {
       clues: [
         { title: 'Clue 1 (White Jacket)', detail: 'Who stands near the centre step holding a document above tall black boots?' },
         { title: 'Clue 2 (Surroundings)', detail: 'What do the gilded arches, mirrors, and raised swords reveal about the setting?' },
-        { title: 'Clue 3 (Left Dais)', detail: 'Notice how tall the crowned figure stands above the cheering princes below him.' },
+        { title: 'Clue 3 (Left Dais)', detail: 'Notice how tall the bearded Emperor in dark uniform stands above the cheering princes below him.' },
       ],
       tourId: 'gw1_cf_versailles_1871',
       tourLabel: 'A',
@@ -201,7 +201,7 @@ const GW_CONFIG = {
       contextHtml:
         'Prussian court artist <strong>Anton von Werner</strong> witnessed 18 January 1871 inside France’s royal <strong>Palace of Versailles</strong>.',
       prompt1: 'Step 2 Notes (Artwork A • 1871): Which visual choices celebrate Prussian power while humiliating France?',
-      prompt2: 'Step 3A • Hidden Tension: Using your notes on Page 2, why did staging this crowning in Versailles create lasting danger?',
+      prompt2: 'Step 3A • Hidden Tension: Using your notes on Page 2, why did staging this proclamation in Versailles create lasting danger?',
       footerQuip: 'Physical Centrefold (Left) • Compare directly with Albert Bettannier’s 1887 classroom painting on Page 9.',
     },
     right: {

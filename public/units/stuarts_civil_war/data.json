@@ -392,10 +392,10 @@
           "stage": 1,
           "title": "One King, Separate Kingdoms",
           "para_ref": "[1.1]",
-          "question": "Why did English MPs refuse to unite laws with Scotland in 1603?",
-          "questionHeading": "Why did English MPs refuse to unite laws with Scotland in 1603?",
+          "question": "Why did English MPs refuse to unite laws with Scotland after 1603?",
+          "questionHeading": "Why did English MPs refuse to unite laws with Scotland after 1603?",
           "step": 1,
-          "heading": "Why did English MPs refuse to unite laws with Scotland in 1603?",
+          "heading": "Why did English MPs refuse to unite laws with Scotland after 1603?",
           "prose_hash": "dac1218d12"
         },
         {
@@ -445,7 +445,7 @@
             "stage": 1,
             "title": "One King, Separate Kingdoms",
             "link": "James VI ruled Scotland, England, and Ireland without shared laws.",
-            "question": "Why did English MPs refuse to unite laws with Scotland in 1603?",
+            "question": "Why did English MPs refuse to unite laws with Scotland after 1603?",
             "step": 1,
             "prose_hash": "dac1218d12"
           },
@@ -2680,11 +2680,11 @@
             "prompt": "Paid, skill-based army defeats Royalist forces."
           },
           {
-            "ring": "Ring 2 • 1647–1649: Putney, Diggers & Women’s Petition",
+            "ring": "Ring 2 • 1647–1649 (Pre- & Post-Regicide): Putney, Diggers & Women’s Petition",
             "prompt": "Ordinary soldiers, poor farmers, and women claim public rights."
           },
           {
-            "ring": "Ring 3 • Jan 1649: Regicide & Commonwealth Republic",
+            "ring": "Ring 3 • Jan–May 1649: Regicide & Commonwealth Republic",
             "prompt": "King executed; monarchy and Lords abolished; fresh Scottish crisis."
           }
         ],
@@ -5697,7 +5697,8 @@
           "questionHeading": "How far did Britain change between 1660 and December 1689?",
           "step": 5,
           "heading": "How far did Britain change between 1660 and December 1689?",
-          "prose_hash": "ec850670b9"
+          "prose_hash": "ec850670b9",
+          "date": "1689"
         }
       ],
       "causal_domino_spine": {

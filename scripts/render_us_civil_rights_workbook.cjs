@@ -85,7 +85,7 @@ const USCR_CONFIG = {
       captionHtml: '<strong>US National Archives (NARA)</strong>, <em>101st Airborne escorting the Little Rock Nine</em> (Sept 1957, PD)',
       clues: [
         { title: 'Clue 1 (Foreground)', detail: 'Inspect the uniforms, helmets, and equipment carried by the men on both sides.' },
-        { title: 'Clue 2 (Centre)', detail: 'Look at the convoy cars and the teenagers walking beside them toward the school.' },
+        { title: 'Clue 2 (Centre)', detail: 'Look at the convoy cars and the teenagers walking beside them towards the school.' },
         { title: 'Clue 3 (Setting)', detail: 'Notice the quiet residential street and school entrance—not a battlefield, yet under guard.' },
       ],
       tourId: 'uscr_cf_little_rock_1957',
@@ -108,7 +108,7 @@ const USCR_CONFIG = {
       captionHtml: '<strong>Library of Congress (LOC)</strong>, <em>Selma to Montgomery March Front Line</em> (March 1965, PD)',
       clues: [
         { title: 'Clue 1 (Front Row)', detail: 'Inspect who is walking together at the front and how they hold their arms.' },
-        { title: 'Clue 2 (Background)', detail: 'Look behind the leaders down the highway to judge the size and mix of the crowd.' },
+        { title: 'Clue 2 (Background)', detail: 'Look closely at the marchers standing side by side across the front row and behind them—who joined this march together?' },
         { title: 'Clue 3 (Contrast)', detail: 'Compare the faces and atmosphere here against Little Rock on Page 10.' },
       ],
       tourId: 'uscr_cf_selma_frontline_1965',
@@ -132,7 +132,7 @@ const USCR_CONFIG = {
       { date: '1960–1961', event: 'Greensboro sit-ins, SNCC founded & Freedom Rides win 1961 ICC terminal ban' },
       { date: '1963–1964', event: 'Birmingham Children’s Crusade, 250,000 March on Washington & Civil Rights Act' },
       { date: '1964–1965', event: 'Freedom Summer, Selma Bloody Sunday & 1965 Voting Rights Act' },
-      { date: '1963–1968', event: 'Bristol Bus Boycott (28 Aug 1963), Black Power, UK Race Acts & Mexico 1968' },
+      { date: '1963–1968', event: 'Bristol Bus Boycott won (28 Aug 1963), Black Power, UK Race Acts & Mexico 1968' },
     ],
   },
 };

@@ -548,16 +548,21 @@
     .kc-rm-ref {
       font-weight: 900;
       color: #000000;
-      width: 24px;
+      min-width: 26px;
+      width: auto;
       flex-shrink: 0;
+      white-space: nowrap;
     }
     .kc-rm-date {
       font-weight: 800;
       font-size: 7.1pt;
       color: #000000;
-      width: 74px;
+      min-width: 74px;
+      width: auto;
+      max-width: 155px;
       flex-shrink: 0;
       white-space: nowrap;
+      padding-right: 6px;
     }
     .kc-rm-q {
       font-weight: 700;
@@ -676,11 +681,13 @@
     }
     .kc-vocab-item {
       display: flex;
-      align-items: center;
+      align-items: flex-start;
       gap: 4px;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
+      white-space: normal;
+      overflow: visible;
+      text-overflow: clip;
+      min-width: 0;
+      overflow-wrap: break-word;
     }
     .kc-vocab-box {
       display: inline-block;
@@ -1407,13 +1414,16 @@
     /* v2 Readability Lift Overrides for Shared Lesson Notes & Write-Up Components */
     .kc-enquiry { font-size: 9.1pt !important; line-height: 1.22 !important; }
     .kc-roadmap-row { font-size: 9.0pt !important; line-height: 1.22 !important; padding: 2.2px 0 !important; }
-    .kc-rm-date { font-size: 8.2pt !important; width: 88px !important; white-space: nowrap; flex-shrink: 0; }
-    .kc-rm-ref { font-size: 8.4pt !important; width: 32px !important; }
-    .kc-vocab-item { font-size: 9.0pt !important; }
+    .kc-rm-date { font-size: 8.0pt !important; min-width: 82px !important; width: auto !important; max-width: 155px !important; white-space: nowrap; flex-shrink: 0; padding-right: 6px; }
+    .kc-rm-ref { font-size: 8.2pt !important; min-width: 30px !important; width: auto !important; white-space: nowrap; flex-shrink: 0; padding-right: 3px; }
+    .kc-roadmap-row { gap: 4px !important; }
+    .kc-vocab-grid { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; gap: 3px 8px !important; }
+    .kc-vocab-item { font-size: 8.4pt !important; line-height: 1.16 !important; white-space: normal !important; overflow: visible !important; text-overflow: clip !important; align-items: flex-start !important; min-width: 0; overflow-wrap: break-word; }
+    .kc-vocab-box { margin-top: 2px; }
     .kc-model-cue { font-size: 8.2pt !important; font-weight: 800; }
     .kc-model-note { font-size: 8.9pt !important; }
     .kew-connectives { font-size: 9.0pt !important; line-height: 1.32 !important; padding: 4.5px 8px !important; }
-    .kew-selfcheck { font-size: 9.0pt !important; padding-top: 4px !important; border-top: none !important; }
+    .kew-selfcheck { font-size: 9.0pt !important; padding-top: 4px !important; border-top: none !important; display: flex !important; flex-wrap: wrap !important; gap: 4px 14px !important; }
   
   </style>
 </head>
@@ -1609,7 +1619,7 @@
               <span class="kc-badge">Enquiry 01</span>
               <span class="kc-kicker-meta">Key Stage 3 History • Revolutions of the East: Russia &amp; China (1900–1976)</span>
             </div>
-            <h2 class="kc-title">Tsarist Collapse &amp; the Two Russian Revolutions (1900–1917)</h2>
+            <h2 class="kc-title">Tsarist Collapse &amp; the Two Russian Revolutions <span style="white-space:nowrap;">(1900–1917)</span></h2>
             <div class="kc-enquiry" data-pupil-text="true">Why did Tsarist rule collapse in 1917 and allow the Bolsheviks to seize power?</div>
           </div>
           
@@ -1638,7 +1648,7 @@
       <div class="kc-roadmap-row" data-pupil-text="true">
         <span class="kc-rm-ref">[1.2]</span>
         <span class="kc-rm-date"></span>
-        <span class="kc-rm-q">How did the First World War push Russia’s army and cities toward collapse?</span>
+        <span class="kc-rm-q">How did the First World War push Russia’s army and cities towards collapse?</span>
       </div>
       <div class="kc-roadmap-row" data-pupil-text="true">
         <span class="kc-rm-ref">[1.3]</span>
@@ -1917,7 +1927,7 @@
               <span class="kc-badge">Enquiry 02</span>
               <span class="kc-kicker-meta">Key Stage 3 History • Revolutions of the East: Russia &amp; China (1900–1976)</span>
             </div>
-            <h2 class="kc-title">Civil War, Stalin’s Terror &amp; Collectivisation (1918–1939)</h2>
+            <h2 class="kc-title">Civil War, Stalin’s Terror &amp; Collectivisation <span style="white-space:nowrap;">(1918–1939)</span></h2>
             <div class="kc-enquiry" data-pupil-text="true">What were the human and industrial consequences of Stalin’s drive to transform the Soviet Union?</div>
           </div>
           
@@ -2174,7 +2184,7 @@
               <span class="kc-badge">Enquiry 03</span>
               <span class="kc-kicker-meta">Key Stage 3 History • Revolutions of the East: Russia &amp; China (1900–1976)</span>
             </div>
-            <h2 class="kc-title">Fall of the Qing, Warlords &amp; Mao’s 1949 Revolution (1900–1949)</h2>
+            <h2 class="kc-title">Fall of the Qing, Warlords &amp; Mao’s 1949 Revolution <span style="white-space:nowrap;">(1900–1949)</span></h2>
             <div class="kc-enquiry" data-pupil-text="true">How far did China change from imperial dynasty to Communist republic between 1900 and 1949?</div>
           </div>
           
@@ -2481,7 +2491,7 @@
               <span class="kc-badge">Enquiry 04</span>
               <span class="kc-kicker-meta">Key Stage 3 History • Revolutions of the East: Russia &amp; China (1900–1976)</span>
             </div>
-            <h2 class="kc-title">Building Red China: Reform, Women’s Rights &amp; the Great Leap Forward (1949–1962)</h2>
+            <h2 class="kc-title">Building Red China: Reform, Women’s Rights &amp; the Great Leap Forward <span style="white-space:nowrap;">(1949–1962)</span></h2>
             <div class="kc-enquiry" data-pupil-text="true">What made 1949–1962 a significant turning point for social reform and human cost in China?</div>
           </div>
           
@@ -2691,6 +2701,7 @@
         </div>
         <div style="width: 100%; margin: 2px 0;">
           <svg style="width:100%;height:auto;max-height:66mm;display:block;border:0;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 265" width="680" height="265" preserveAspectRatio="xMidYMid meet">
+  <style>svg g { opacity: 1 !important; }</style>
   <rect x="0" y="0" width="680" height="265" fill="#ffffff"/>
   <defs><clipPath id="rcr-map-clip"><rect x="0" y="0" width="680" height="265"/></clipPath></defs>
   <g clip-path="url(#rcr-map-clip)">
@@ -2799,7 +2810,7 @@
               <span class="kc-badge">Enquiry 05</span>
               <span class="kc-kicker-meta">Key Stage 3 History • Revolutions of the East: Russia &amp; China (1900–1976)</span>
             </div>
-            <h2 class="kc-title">The Cultural Revolution: Red Guards, Propaganda &amp; Youth (1966–1976)</h2>
+            <h2 class="kc-title">The Cultural Revolution: Red Guards, Propaganda &amp; Youth <span style="white-space:nowrap;">(1966–1976)</span></h2>
             <div class="kc-enquiry" data-pupil-text="true">What can state posters, wall newspapers, and eyewitness accounts reveal about the Cultural Revolution?</div>
           </div>
           
@@ -2838,7 +2849,7 @@
       <div class="kc-roadmap-row" data-pupil-text="true">
         <span class="kc-rm-ref">[5.4]</span>
         <span class="kc-rm-date"></span>
-        <span class="kc-rm-q">Why did Mao send seventeen million city teens to remote farms in 1968?</span>
+        <span class="kc-rm-q">Why did Mao send seventeen million city teens to remote farms from 1968?</span>
       </div>
       <div class="kc-roadmap-row" data-pupil-text="true">
         <span class="kc-rm-ref">[5.5]</span>
@@ -3060,7 +3071,7 @@
               <span class="kc-badge">Enquiry 06</span>
               <span class="kc-kicker-meta">Key Stage 3 History • Revolutions of the East: Russia &amp; China (1900–1976)</span>
             </div>
-            <h2 class="kc-title">Comparing Revolutions: Russia &amp; China in the Twentieth Century (1900–1976)</h2>
+            <h2 class="kc-title">Comparing Revolutions: Russia &amp; China in the Twentieth Century <span style="white-space:nowrap;">(1900–1976)</span></h2>
             <div class="kc-enquiry" data-pupil-text="true">Why do historians disagree over whether Russia and China’s revolutions came from above or below?</div>
           </div>
           
@@ -3093,12 +3104,12 @@
       </div>
       <div class="kc-roadmap-row" data-pupil-text="true">
         <span class="kc-rm-ref">[6.3]</span>
-        <span class="kc-rm-date"></span>
+        <span class="kc-rm-date">Interpretations</span>
         <span class="kc-rm-q">Why do Traditional historians argue both revolutions were driven from above?</span>
       </div>
       <div class="kc-roadmap-row" data-pupil-text="true">
         <span class="kc-rm-ref">[6.4]</span>
-        <span class="kc-rm-date"></span>
+        <span class="kc-rm-date">Historiography</span>
         <span class="kc-rm-q">How do Modern social historians challenge a purely top-down explanation?</span>
       </div>
       <div class="kc-roadmap-row" data-pupil-text="true">
@@ -3357,27 +3368,27 @@
           <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 4px 12px;">
             
         <div data-pupil-text="true" style="display: flex; align-items: baseline; gap: 5px; font-size: 9.0pt; line-height: 1.28; color: #000000;">
-          <span style="white-space: nowrap;">&#9744; <strong>Find #1</strong> (Enquiry 1):</span>
+          <span style="white-space: nowrap;">&#9744; <strong>Object #1</strong> (Enquiry 1):</span>
           <span style="flex: 1; border-bottom: 0.85px solid #000000; min-width: 24mm; height: 3.4mm;"></span>
         </div>
         <div data-pupil-text="true" style="display: flex; align-items: baseline; gap: 5px; font-size: 9.0pt; line-height: 1.28; color: #000000;">
-          <span style="white-space: nowrap;">&#9744; <strong>Find #2</strong> (Enquiry 2):</span>
+          <span style="white-space: nowrap;">&#9744; <strong>Object #2</strong> (Enquiry 2):</span>
           <span style="flex: 1; border-bottom: 0.85px solid #000000; min-width: 24mm; height: 3.4mm;"></span>
         </div>
         <div data-pupil-text="true" style="display: flex; align-items: baseline; gap: 5px; font-size: 9.0pt; line-height: 1.28; color: #000000;">
-          <span style="white-space: nowrap;">&#9744; <strong>Find #3</strong> (Enquiry 3):</span>
+          <span style="white-space: nowrap;">&#9744; <strong>Object #3</strong> (Enquiry 3):</span>
           <span style="flex: 1; border-bottom: 0.85px solid #000000; min-width: 24mm; height: 3.4mm;"></span>
         </div>
         <div data-pupil-text="true" style="display: flex; align-items: baseline; gap: 5px; font-size: 9.0pt; line-height: 1.28; color: #000000;">
-          <span style="white-space: nowrap;">&#9744; <strong>Find #4</strong> (Enquiry 4):</span>
+          <span style="white-space: nowrap;">&#9744; <strong>Object #4</strong> (Enquiry 4):</span>
           <span style="flex: 1; border-bottom: 0.85px solid #000000; min-width: 24mm; height: 3.4mm;"></span>
         </div>
         <div data-pupil-text="true" style="display: flex; align-items: baseline; gap: 5px; font-size: 9.0pt; line-height: 1.28; color: #000000;">
-          <span style="white-space: nowrap;">&#9744; <strong>Find #5</strong> (Enquiry 5):</span>
+          <span style="white-space: nowrap;">&#9744; <strong>Object #5</strong> (Enquiry 5):</span>
           <span style="flex: 1; border-bottom: 0.85px solid #000000; min-width: 24mm; height: 3.4mm;"></span>
         </div>
         <div data-pupil-text="true" style="display: flex; align-items: baseline; gap: 5px; font-size: 9.0pt; line-height: 1.28; color: #000000;">
-          <span style="white-space: nowrap;">&#9744; <strong>Find #6</strong> (Enquiry 6):</span>
+          <span style="white-space: nowrap;">&#9744; <strong>Object #6</strong> (Enquiry 6):</span>
           <span style="flex: 1; border-bottom: 0.85px solid #000000; min-width: 24mm; height: 3.4mm;"></span>
         </div>
           </div>
@@ -3529,7 +3540,7 @@
             </div>
             <div class="kbc-enq-q">Why did Tsarist rule collapse in 1917 and allow the Bolsheviks to seize power?</div>
             <div class="kbc-signoff">
-              <span class="kbc-story-tag">&#9744; Story: <em>Snowy Petition</em></span>
+              <span class="kbc-story-tag">&#9744; Story: <em>&ldquo;Snowy Petition&rdquo;</em></span>
               <span class="kbc-sep">|</span>
               <span class="kbc-quiz-cell">Quiz: <strong>&nbsp;&nbsp;&nbsp;/3</strong></span>
               <span class="kbc-sep">|</span>
@@ -3578,7 +3589,7 @@
             </div>
             <div class="kbc-enq-q">What were the human and industrial consequences of Stalin’s drive to transform the Soviet Union?</div>
             <div class="kbc-signoff">
-              <span class="kbc-story-tag">&#9744; Story: <em>Prison Queue</em></span>
+              <span class="kbc-story-tag">&#9744; Story: <em>&ldquo;Prison Queue&rdquo;</em></span>
               <span class="kbc-sep">|</span>
               <span class="kbc-quiz-cell">Quiz: <strong>&nbsp;&nbsp;&nbsp;/3</strong></span>
               <span class="kbc-sep">|</span>
@@ -3627,7 +3638,7 @@
             </div>
             <div class="kbc-enq-q">How far did China change from imperial dynasty to Communist republic between 1900 and 1949?</div>
             <div class="kbc-signoff">
-              <span class="kbc-story-tag">&#9744; Story: <em>“An Incident”</em></span>
+              <span class="kbc-story-tag">&#9744; Story: <em>&ldquo;An Incident&rdquo;</em></span>
               <span class="kbc-sep">|</span>
               <span class="kbc-quiz-cell">Quiz: <strong>&nbsp;&nbsp;&nbsp;/3</strong></span>
               <span class="kbc-sep">|</span>
@@ -3676,7 +3687,7 @@
             </div>
             <div class="kbc-enq-q">What made 1949–1962 a significant turning point for social reform and human cost in China?</div>
             <div class="kbc-signoff">
-              <span class="kbc-story-tag">&#9744; Story: <em>Chalk on the Wooden Door</em></span>
+              <span class="kbc-story-tag">&#9744; Story: <em>&ldquo;Chalk on the Wooden Door&rdquo;</em></span>
               <span class="kbc-sep">|</span>
               <span class="kbc-quiz-cell">Quiz: <strong>&nbsp;&nbsp;&nbsp;/3</strong></span>
               <span class="kbc-sep">|</span>
@@ -3725,7 +3736,7 @@
             </div>
             <div class="kbc-enq-q">What can state posters, wall newspapers, and eyewitness accounts reveal about the Cultural Revolution?</div>
             <div class="kbc-signoff">
-              <span class="kbc-story-tag">&#9744; Story: <em>Books in the Tin Trunk</em></span>
+              <span class="kbc-story-tag">&#9744; Story: <em>&ldquo;Books in the Tin Trunk&rdquo;</em></span>
               <span class="kbc-sep">|</span>
               <span class="kbc-quiz-cell">Quiz: <strong>&nbsp;&nbsp;&nbsp;/3</strong></span>
               <span class="kbc-sep">|</span>
@@ -3774,7 +3785,7 @@
             </div>
             <div class="kbc-enq-q">Why do historians disagree over whether Russia and China’s revolutions came from above or below?</div>
             <div class="kbc-signoff">
-              <span class="kbc-story-tag">&#9744; Story: <em>Petrograd Awakes</em></span>
+              <span class="kbc-story-tag">&#9744; Story: <em>&ldquo;Petrograd Awakes&rdquo;</em></span>
               <span class="kbc-sep">|</span>
               <span class="kbc-quiz-cell">Quiz: <strong>&nbsp;&nbsp;&nbsp;/3</strong></span>
               <span class="kbc-sep">|</span>
@@ -3909,7 +3920,7 @@
       </div>
       <div class="kbc-date-item">
         <span class="kbc-date-pill">1958–1976</span>
-        <span>Great Leap Famine (1959–62), Cultural Revolution (1966) &amp; Mao’s death (1976)</span>
+        <span>Great Leap Forward &amp; Famine (1958–62), Cultural Revolution (1966) &amp; Mao’s death (1976)</span>
       </div>
         </div>
       </div>

@@ -247,7 +247,7 @@ const GW2_CONFIG = {
     yearLabel: 'YEAR 9 DEPTH STUDY • 1914–1919',
     anchorDates: [
       { date: 'Aug–Sept 1914', event: 'Kitchener’s Call, Belgium & Pals Battalions' },
-      { date: 'Apr 1915', event: 'Gallipoli Landings & Shell Crisis Exposed' },
+      { date: 'Apr–May 1915', event: 'Gallipoli Landings & Shell Crisis Exposed' },
       { date: 'Jan 1916', event: 'Conscription & Conscientious Objector Tribunals' },
       { date: '1 July 1916', event: 'Battle of the Somme (57,470 British Casualties)' },
       { date: '1917–1918', event: 'Canary Girls, Labour Corps & Ration Books' },

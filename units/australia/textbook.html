@@ -349,7 +349,8 @@
       margin-bottom: 6px;
     }
     .subpage-num {
-      width: 60px;
+      min-width: 76px;
+      width: auto;
       background: var(--acc);
       color: #ffffff;
       border-radius: 6px;
@@ -357,25 +358,29 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 3px 2px;
+      padding: 3px 8px;
       flex-shrink: 0;
     }
-    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.08em; opacity: 0.92; }
+    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.05em; opacity: 0.92; white-space: nowrap; }
     .subpage-num span { font-size: 16.5pt; font-weight: 900; line-height: 1.1; }
     .subpage-tt {
       flex: 1;
+      min-width: 0;
       border-bottom: 3px solid var(--acc);
       padding-bottom: 3px;
     }
     .subpage-kicker {
-      font-size: 7.1pt;
+      font-size: 6.7pt;
       font-weight: 800;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.05em;
       color: var(--acc-dark);
       text-transform: uppercase;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .subpage-tt h2 {
-      font-size: 13.8pt;
+      font-size: 12.8pt;
       font-weight: 900;
       color: var(--navy);
       line-height: 1.18;
@@ -565,7 +570,7 @@
       font-weight: 900;
       letter-spacing: 0.03em;
       color: var(--acc-dark);
-      text-transform: uppercase;
+      text-transform: none;
       line-height: 1.18;
     }
     .flow-lbl {
@@ -886,7 +891,9 @@
       justify-content: flex-start;
       gap: 9px;
     }
-    .quiz-grid.quiz-grid-2col {
+    .quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) .quiz-ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; row-gap: 5px; }
+.quiz-grid.quiz-grid-2col {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
@@ -956,6 +963,7 @@
     .page-cover .dir-sub-note,
     .page-cover .dir-table th,
     .page-cover .ftr,
+    .page:last-of-type .subpage-num small { letter-spacing: 0.02em !important; white-space: nowrap !important; }
     .page:last-of-type .subpage-kicker,
     .page:last-of-type .subpage-num small,
     .page:last-of-type .quiz-e-pill,
@@ -974,7 +982,7 @@
     <div class="cover-body-wrap" style="flex: 1 1 0%; padding-bottom: 12px;">
       <div class="cover-top-bar">
         <span>HISTORYSTEP · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
-        <span>PURE NARRATIVE CLASSROOM TEXTBOOK · STAGE 1–5 EDITION</span>
+        <span>KEY STAGE 3 CLASSROOM TEXTBOOK</span>
       </div>
 
       
@@ -985,7 +993,7 @@
           <p class="cover-sub" style="margin-top:3px;">First Nations Sovereignty, Convict Hulks, Frontier Wars &amp; Federation</p>
         </div>
         <div class="cover-meta-pills" style="flex-direction:column; align-items:flex-end; margin-top:0;">
-          <span class="meta-chip">5 Canonical Enquiries</span>
+          <span class="meta-chip">5 Historical Enquiries</span>
           <span class="meta-chip">30 Recall Questions</span>
         </div>
       </div>
@@ -999,16 +1007,16 @@
       <div class="cover-synopsis-card" style="">
         <div class="syn-head">
           <span class="syn-kicker">THE BIG STORY · 1768–1901</span>
-          <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
+          <span class="syn-tag">Curriculum Overview</span>
         </div>
-        <p class="syn-body" style="font-size: 10.56pt;">For over 65,000 years, Aboriginal and Torres Strait Islander peoples cared for Country across Australia through sophisticated law, agriculture, and kinship. Trace what happened after 1770 when Britain falsely claimed the continent under Terra Nullius, shipped 162,000 convicts to build a penal colony, waged devastating Frontier Wars against First Nations resistance leaders like Pemulwuy, and federated in 1901.</p>
+        <p class="syn-body" style="font-size: 10.59pt;">For over 65,000 years, Aboriginal and Torres Strait Islander peoples cared for Country across Australia through sophisticated law, agriculture, and kinship. Trace what happened after 1770 when Britain falsely claimed the continent under Terra Nullius, shipped 162,000 convicts to build a penal colony, waged devastating Frontier Wars against First Nations resistance leaders like Pemulwuy, and federated in 1901.</p>
       </div>
 
       
       <div class="cover-dir-wrap">
         <div class="dir-banner">
-          <span>CANONICAL ENQUIRY TABLE OF CONTENTS</span>
-          <span class="dir-sub-note">Two-Page Spreads · Stage 1–5 Narrative Architecture</span>
+          <span>ENQUIRY TABLE OF CONTENTS</span>
+          <span class="dir-sub-note">Two-Page Spreads · 5 Historical Enquiries</span>
         </div>
         <table class="dir-table ">
           <thead>
@@ -1022,53 +1030,53 @@
           <tbody>
             
           <tr>
-            <td class="dir-code" style="padding: 8.2px 10px;"><span class="code-pill">ENQUIRY 01</span></td>
-            <td class="dir-main" style="padding: 8.2px 10px;">
-              <div class="dir-title" style="font-size: 11.16pt;">Claiming Australia: Captain Cook, Tupaia &amp; The Myth of Terra Nullius</div>
-              <div class="dir-eq" style="font-size: 9.87pt;">Why did Britain claim eastern Australia and declare the land ‘terra nullius’?</div>
+            <td class="dir-code" style="padding: 8.4px 10px;"><span class="code-pill">ENQUIRY 01</span></td>
+            <td class="dir-main" style="padding: 8.4px 10px;">
+              <div class="dir-title" style="font-size: 11.22pt;">Claiming Australia: Captain Cook, Tupaia &amp; The Myth of Terra Nullius</div>
+              <div class="dir-eq" style="font-size: 9.91pt;">Why did Britain claim eastern Australia and declare the land ‘terra nullius’?</div>
             </td>
-            <td class="dir-date" style="padding: 8.2px 10px; font-size: 8.46pt;">1768–1770</td>
-            <td class="dir-pg" style="text-align: right; padding: 8.2px 10px; font-size: 9.26pt;">pp. 4–5</td>
+            <td class="dir-date" style="padding: 8.4px 10px; font-size: 8.49pt;">1768–1788</td>
+            <td class="dir-pg" style="text-align: right; padding: 8.4px 10px; font-size: 9.29pt;">pp. 4–5</td>
           </tr>
 
           <tr>
-            <td class="dir-code" style="padding: 8.2px 10px;"><span class="code-pill">ENQUIRY 02</span></td>
-            <td class="dir-main" style="padding: 8.2px 10px;">
-              <div class="dir-title" style="font-size: 11.16pt;">The First Fleet &amp; The Convict Penal Colony</div>
-              <div class="dir-eq" style="font-size: 9.87pt;">Whose story do we tell about the founding of the first British penal colony in Australia?</div>
+            <td class="dir-code" style="padding: 8.4px 10px;"><span class="code-pill">ENQUIRY 02</span></td>
+            <td class="dir-main" style="padding: 8.4px 10px;">
+              <div class="dir-title" style="font-size: 11.22pt;">The First Fleet &amp; The Convict Penal Colony</div>
+              <div class="dir-eq" style="font-size: 9.91pt;">Whose story do we tell about the founding of the first British penal colony in Australia?</div>
             </td>
-            <td class="dir-date" style="padding: 8.2px 10px; font-size: 8.46pt;">1783–1792</td>
-            <td class="dir-pg" style="text-align: right; padding: 8.2px 10px; font-size: 9.26pt;">pp. 6–7</td>
+            <td class="dir-date" style="padding: 8.4px 10px; font-size: 8.49pt;">1783–1792</td>
+            <td class="dir-pg" style="text-align: right; padding: 8.4px 10px; font-size: 9.29pt;">pp. 6–7</td>
           </tr>
 
           <tr>
-            <td class="dir-code" style="padding: 8.2px 10px;"><span class="code-pill">ENQUIRY 03</span></td>
-            <td class="dir-main" style="padding: 8.2px 10px;">
-              <div class="dir-title" style="font-size: 11.16pt;">Frontier Warfare: Smallpox, Bennelong &amp; Pemulwuy’s Resistance</div>
-              <div class="dir-eq" style="font-size: 9.87pt;">Was the colonisation of Australia a story of ‘amity and kindness’ or violent frontier resistance?</div>
+            <td class="dir-code" style="padding: 8.4px 10px;"><span class="code-pill">ENQUIRY 03</span></td>
+            <td class="dir-main" style="padding: 8.4px 10px;">
+              <div class="dir-title" style="font-size: 11.22pt;">Frontier Warfare: Smallpox, Bennelong &amp; Pemulwuy’s Resistance</div>
+              <div class="dir-eq" style="font-size: 9.91pt;">Was the colonisation of Australia a story of ‘amity and kindness’ or violent frontier resistance?</div>
             </td>
-            <td class="dir-date" style="padding: 8.2px 10px; font-size: 8.46pt;">1788–1802</td>
-            <td class="dir-pg" style="text-align: right; padding: 8.2px 10px; font-size: 9.26pt;">pp. 8–9</td>
+            <td class="dir-date" style="padding: 8.4px 10px; font-size: 8.49pt;">1788–1802</td>
+            <td class="dir-pg" style="text-align: right; padding: 8.4px 10px; font-size: 9.29pt;">pp. 8–9</td>
           </tr>
 
           <tr>
-            <td class="dir-code" style="padding: 8.2px 10px;"><span class="code-pill">ENQUIRY 04</span></td>
-            <td class="dir-main" style="padding: 8.2px 10px;">
-              <div class="dir-title" style="font-size: 11.16pt;">The Frontier Wars, Pastoral Expansion &amp; The Black War</div>
-              <div class="dir-eq" style="font-size: 9.87pt;">How did pastoral expansion and frontier conflict transform colonial Australia?</div>
+            <td class="dir-code" style="padding: 8.4px 10px;"><span class="code-pill">ENQUIRY 04</span></td>
+            <td class="dir-main" style="padding: 8.4px 10px;">
+              <div class="dir-title" style="font-size: 11.22pt;">The Frontier Wars, Pastoral Expansion &amp; The Black War</div>
+              <div class="dir-eq" style="font-size: 9.91pt;">How did pastoral expansion and frontier conflict transform colonial Australia?</div>
             </td>
-            <td class="dir-date" style="padding: 8.2px 10px; font-size: 8.46pt;">1803–1840</td>
-            <td class="dir-pg" style="text-align: right; padding: 8.2px 10px; font-size: 9.26pt;">pp. 10–11</td>
+            <td class="dir-date" style="padding: 8.4px 10px; font-size: 8.49pt;">1803–1840</td>
+            <td class="dir-pg" style="text-align: right; padding: 8.4px 10px; font-size: 9.29pt;">pp. 10–11</td>
           </tr>
 
           <tr>
-            <td class="dir-code" style="padding: 8.2px 10px;"><span class="code-pill">ENQUIRY 05</span></td>
-            <td class="dir-main" style="padding: 8.2px 10px;">
-              <div class="dir-title" style="font-size: 11.16pt;">The Gold Rush, Eureka Stockade &amp; The Legacy of Colonisation</div>
-              <div class="dir-eq" style="font-size: 9.87pt;">How did the 1851 Gold Rush and the Eureka Stockade transform Australian society and democracy?</div>
+            <td class="dir-code" style="padding: 8.4px 10px;"><span class="code-pill">ENQUIRY 05</span></td>
+            <td class="dir-main" style="padding: 8.4px 10px;">
+              <div class="dir-title" style="font-size: 11.22pt;">The Gold Rush, Eureka Stockade &amp; The Legacy of Colonisation</div>
+              <div class="dir-eq" style="font-size: 9.91pt;">How did the 1851 Gold Rush and the Eureka Stockade transform Australian society and democracy?</div>
             </td>
-            <td class="dir-date" style="padding: 8.2px 10px; font-size: 8.46pt;">1851–Present</td>
-            <td class="dir-pg" style="text-align: right; padding: 8.2px 10px; font-size: 9.26pt;">pp. 12–13</td>
+            <td class="dir-date" style="padding: 8.4px 10px; font-size: 8.49pt;">1851–Present</td>
+            <td class="dir-pg" style="text-align: right; padding: 8.4px 10px; font-size: 9.29pt;">pp. 12–13</td>
           </tr>
           </tbody>
         </table>
@@ -1103,7 +1111,7 @@
           <span class="ref-fig-name">Tupaia (c. 1725–1770)</span>
           <span class="ref-fig-role">Ra’iatean Navigator &amp; Translator</span>
         </div>
-        <p class="ref-fig-desc" style="font-size: 10.6pt; line-height: 1.48;">Guided HMS Endeavour across 4,000 miles of Pacific Ocean and drew a landmark chart of 74 Polynesian islands.</p>
+        <p class="ref-fig-desc" style="font-size: 10.6pt; line-height: 1.48;">Guided HMS Endeavour across 3,000 miles of Pacific Ocean; he knew over 130 Polynesian islands and plotted 74 on his landmark chart.</p>
       </div>
 
       <div class="ref-fig-card" style="padding: 12px 10px;">
@@ -1394,14 +1402,14 @@
 
       <div class="ms-row">
         <div class="ms-date-col">
-          <span class="ms-date-pill">1 Jan 1901</span>
+          <span class="ms-date-pill">1901</span>
         </div>
         <div class="ms-dot-col">
           <span class="ms-dot">12</span>
         </div>
         <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title" style="font-size: 7.8pt;">Federation &amp; Immigration Restriction Act</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Federation (Jan) &amp; Immigration Restriction Act (Dec)</span>
             <span class="ms-stage-tag">Enquiry 5</span>
           </div>
           <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Six colonies unite as the Commonwealth of Australia, enacting the "White Australia Policy" while excluding First Nations people from the census.</p>
@@ -1427,7 +1435,7 @@
           <div class="hdr-kt">YEAR 8 HISTORY · INVASION &amp; SURVIVAL IN AUSTRALIA (1768–1901)</div>
           <h2 class="hdr-h2">Claiming Australia: Captain Cook, Tupaia &amp; The Myth of Terra Nullius</h2>
         </div>
-        <div class="hdr-dt">1768–1770</div>
+        <div class="hdr-dt">1768–1788</div>
       </div>
 
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
@@ -1520,7 +1528,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">YEAR 8 HISTORY · INVASION &amp; SURVIVAL IN AUSTRALIA (1768–1901)</div>
-          <h2 class="hdr-h2">Claiming Australia: Captain Cook, Tupaia &amp; The Myth of Terra Nullius — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Claiming Australia: Captain Cook, Tupaia &amp; The Myth of Terra Nullius — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1770–1788</div>
       </div>
@@ -1683,7 +1691,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">YEAR 8 HISTORY · INVASION &amp; SURVIVAL IN AUSTRALIA (1768–1901)</div>
-          <h2 class="hdr-h2">The First Fleet &amp; The Convict Penal Colony — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">The First Fleet &amp; The Convict Penal Colony — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1788–1792</div>
       </div>
@@ -1729,7 +1737,7 @@
             
             <div class="block-prose">
               <p class="prose-p" style="font-size: 14.2pt; line-height: 1.74; margin-bottom: 10px;">No stone prison wall ringed Sydney Cove, so raw force kept order out in the open. Convicts hewed sandstone and cleared scrub from dawn till dusk while guards used the <strong>cat-o’-nine-tails lash</strong> to whip theft, drink, or insolence.</p>
-<p class="prose-p" style="font-size: 14.2pt; line-height: 1.74; margin-bottom: 0px;">Yet Phillip balanced the lash with rewards for <strong>emancipists</strong>, the freed prisoners who served out their time. Hard-working ex-convicts earned <strong>thirty-acre land grants</strong>, tools, and seed corn. At <strong>Rose Hill</strong> in 1791, pardoned convict James Ruse harvested wheat, nudging Sydney toward full food supplies while fences crept onto Dharug land.</p>
+<p class="prose-p" style="font-size: 14.2pt; line-height: 1.74; margin-bottom: 0px;">Yet Phillip balanced the lash with rewards for <strong>emancipists</strong>, the freed prisoners who served out their time. Hard-working ex-convicts earned <strong>thirty-acre land grants</strong>, tools, and seed corn. At <strong>Rose Hill</strong> in 1791, pardoned convict James Ruse harvested wheat, nudging Sydney towards full food supplies while fences crept onto Dharug land.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.2pt;"><strong>5.</strong> How did Phillip combine harsh punishments with land grants for convicts?</div>
           </div>
@@ -1810,7 +1818,7 @@
               <p class="prose-p" style="font-size: 15.2pt; line-height: 1.91; margin-bottom: 17.2px;">British officers strolling past Sydney Cove thought wide grassy glades looked like wild English parkland. In truth, skilled hands had shaped them over <strong>65,000 years</strong>. More than <strong>250 First Nations</strong> lived on cared-for homelands from coastal <strong>Eora</strong> bays to desert sands.</p>
 <p class="prose-p" style="font-size: 15.2pt; line-height: 1.91; margin-bottom: 0px;">Using <strong>fire-stick farming</strong>, elders set cool seasonal grass fires that halted fierce bushfires and grew fresh shoots for kangaroos. Sacred <strong>Songlines</strong> ran across hills and rivers, binding Dreaming stories, tribal law, and living food maps into lasting care for Country.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 15.2pt;"><strong>1.</strong> How did First Nations peoples care for country for over 65,000 years?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 15.2pt;"><strong>1.</strong> How did First Nations peoples care for Country for over 65,000 years?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
@@ -1846,7 +1854,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">YEAR 8 HISTORY · INVASION &amp; SURVIVAL IN AUSTRALIA (1768–1901)</div>
-          <h2 class="hdr-h2">Frontier Warfare: Smallpox, Bennelong &amp; Pemulwuy’s Resistance — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Frontier Warfare: Smallpox, Bennelong &amp; Pemulwuy’s Resistance — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1789–1802</div>
       </div>
@@ -1985,7 +1993,7 @@
             
             <div class="block-prose">
               <p class="prose-p" style="font-size: 14.6pt; line-height: 1.75; margin-bottom: 14.2px;">As the <strong>Black War</strong> grew fiercer in November 1828, <strong>Governor George Arthur</strong> declared <strong>martial law</strong>. His order let British soldiers shoot Palawa people on sight across settled districts. Painted proclamation boards nailed to gum trees promised equal justice for killings by either side, yet troops used open force.</p>
-<p class="prose-p" style="font-size: 14.6pt; line-height: 1.75; margin-bottom: 0px;">In October 1830, Arthur mobilised <strong>2,200 armed men</strong> in a giant <strong>Black Line</strong> sweep south toward the Tasman Peninsula. Rugged forests and thick scrub broke marching ranks apart over seven weeks. Palawa warriors slipped through gaps, leaving the £30,000 sweep with just two captives.</p>
+<p class="prose-p" style="font-size: 14.6pt; line-height: 1.75; margin-bottom: 0px;">In October 1830, Arthur mobilised <strong>2,200 armed men</strong> in a giant <strong>Black Line</strong> sweep south towards the Tasman Peninsula. Rugged forests and thick scrub broke marching ranks apart over seven weeks. Palawa warriors slipped through gaps, leaving the £30,000 sweep with just two captives.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.6pt;"><strong>2.</strong> Why did Governor Arthur’s 1830 Black Line fail to capture Palawa warriors?</div>
           </div>
@@ -2009,7 +2017,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">YEAR 8 HISTORY · INVASION &amp; SURVIVAL IN AUSTRALIA (1768–1901)</div>
-          <h2 class="hdr-h2">The Frontier Wars, Pastoral Expansion &amp; The Black War — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">The Frontier Wars, Pastoral Expansion &amp; The Black War — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1830–1838</div>
       </div>
@@ -2172,9 +2180,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">YEAR 8 HISTORY · INVASION &amp; SURVIVAL IN AUSTRALIA (1768–1901)</div>
-          <h2 class="hdr-h2">The Gold Rush, Eureka Stockade &amp; The Legacy of Colonisation — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">The Gold Rush, Eureka Stockade &amp; The Legacy of Colonisation — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1854–1901</div>
+        <div class="hdr-dt" style="background: var(--navy);">1854–Present</div>
       </div>
     </div>
 
@@ -2240,13 +2248,13 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">YEAR 8 HISTORY · INVASION &amp; SURVIVAL IN AUSTRALIA (1768–1901) · ESSENTIAL VOCABULARY BANK</div>
-          <h2>Specification Terminology &amp; Core Concepts Bank</h2>
+          <h2>Key Historical Vocabulary &amp; Core Concepts</h2>
         </div>
         <div class="subpage-pill">1768–1901</div>
       </div>
 
       <div class="quiz-inst">
-        <b>Precision Exam Vocabulary:</b> Deploy these 14 high-tariff historical concepts accurately in classroom discussion and extended analytical writing.
+        <b>Key Historical Vocabulary:</b> Use these 14 historical terms accurately in class discussion and extended analytical writing.
       </div>
 
       <div class="vocab-grid">
@@ -2380,7 +2388,7 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">YEAR 8 HISTORY · INVASION &amp; SURVIVAL IN AUSTRALIA (1768–1901) · ACTIVE RECALL</div>
-          <h2>Master Knowledge Retrieval Quiz · Part I (Questions 1–18)</h2>
+          <h2>Master Knowledge Retrieval Quiz · Part I <span style="white-space:nowrap;">(Questions 1–18)</span></h2>
         </div>
         <div class="subpage-pill">Partner / Solo</div>
       </div>
@@ -2420,6 +2428,7 @@
             <li style="margin-bottom: 4.8px;">For at least how many years had First Nations peoples lived continuously in Australia before European arrival?</li><li style="margin-bottom: 4.8px;">More than how many distinct First Nations existed across the Australian continent prior to 1788?</li><li style="margin-bottom: 4.8px;">What seasonal burning method did First Nations clans use to prevent bushfires and regenerate grazing grasslands?</li><li style="margin-bottom: 4.8px;">What ancient spiritual tracks encoded customary law, moral duty, and navigational maps across country?</li><li style="margin-bottom: 4.8px;">Why did the April 1789 epidemic damage First Nations societies far beyond the immediate death toll?</li><li style="margin-bottom: 0px;">By what Indigenous name was the 1789 smallpox epidemic known among the Eora clans?</li>
           </ol>
         </div>
+        
       </div>
     </div>
 
@@ -2438,7 +2447,7 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">YEAR 8 HISTORY · INVASION &amp; SURVIVAL IN AUSTRALIA (1768–1901) · ACTIVE RECALL</div>
-          <h2>Knowledge Retrieval Quiz · Part II (Questions 19–30)</h2>
+          <h2>Master Knowledge Retrieval Quiz · Part II <span style="white-space:nowrap;">(Questions 19–30)</span></h2>
         </div>
         <div class="subpage-pill">Partner / Solo</div>
       </div>
@@ -2447,27 +2456,41 @@
         <b>Classroom &amp; Homework Retrieval Protocol:</b> Test your partner aloud or write full-sentence answers in your exercise book using the page references shown. Zero answers are printed so this classroom textbook remains reusable all year.
       </div>
 
-      <div class="quiz-grid " style="gap: 11.9px;">
+      <div class="quiz-grid " style="gap: 10.3px;">
         
-        <div class="quiz-card" style="padding: 12.9px 12px;">
+        <div class="quiz-card" style="padding: 11.1px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.98pt;"><span class="quiz-e-pill">E4</span> Enquiry 04: The Frontier Wars, Pastoral Expansion &amp; The Black War</span>
+            <span class="quiz-card-tt" style="font-size: 9.62pt;"><span class="quiz-e-pill">E4</span> Enquiry 04: The Frontier Wars, Pastoral Expansion &amp; The Black War</span>
             <span class="quiz-card-loc">pp. 10–11</span>
           </div>
-          <ol class="quiz-ol" start="19" style="font-size: 12.15pt; line-height: 1.54;">
-            <li style="margin-bottom: 5.9px;">What colonial name was given to Tasmania when Britain established a secondary penal colony there in 1803?</li><li style="margin-bottom: 5.9px;">Why did guerrilla war break out across Tasmania after Britain founded its second penal colony in 1803?</li><li style="margin-bottom: 5.9px;">Which pastoral settlers invaded sacred Palawa hunting grounds across the fertile Tasmanian Midlands?</li><li style="margin-bottom: 5.9px;">How many armed men did Governor Arthur mobilise in October 1830 to form a human cordon across Tasmania?</li><li style="margin-bottom: 5.9px;">By what name was the seven-week October 1830 military sweep across Tasmania known?</li><li style="margin-bottom: 0px;">Why did Governor Arthur’s massive seven-week cordon fail to trap Tasmania’s Palawa clans in 1830?</li>
+          <ol class="quiz-ol" start="19" style="font-size: 11.25pt; line-height: 1.48;">
+            <li style="margin-bottom: 4.9px;">What colonial name was given to Tasmania when Britain established a secondary penal colony there in 1803?</li><li style="margin-bottom: 4.9px;">Why did guerrilla war break out across Tasmania after Britain founded its second penal colony in 1803?</li><li style="margin-bottom: 4.9px;">Which pastoral settlers invaded sacred Palawa hunting grounds across the fertile Tasmanian Midlands?</li><li style="margin-bottom: 4.9px;">How many armed men did Governor Arthur mobilise in October 1830 to form a human cordon across Tasmania?</li><li style="margin-bottom: 4.9px;">By what name was the seven-week October 1830 military sweep across Tasmania known?</li><li style="margin-bottom: 0px;">Why did Governor Arthur’s massive seven-week cordon fail to trap Tasmania’s Palawa clans in 1830?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 12.9px 12px;">
+        <div class="quiz-card" style="padding: 11.1px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.98pt;"><span class="quiz-e-pill">E5</span> Enquiry 05: The Gold Rush, Eureka Stockade &amp; The Legacy of Colonisation</span>
+            <span class="quiz-card-tt" style="font-size: 9.62pt;"><span class="quiz-e-pill">E5</span> Enquiry 05: The Gold Rush, Eureka Stockade &amp; The Legacy of Colonisation</span>
             <span class="quiz-card-loc">pp. 12–13</span>
           </div>
-          <ol class="quiz-ol" start="25" style="font-size: 12.15pt; line-height: 1.54;">
-            <li style="margin-bottom: 5.9px;">Which prospector sparked the Australian Gold Rush by discovering payable gold near Bathurst in February 1851?</li><li style="margin-bottom: 5.9px;">Why did Victoria’s 1851 gold discoveries end British convict shipments to eastern Australia?</li><li style="margin-bottom: 5.9px;">To what total did Australia’s population triple within a decade of the 1851 gold rush?</li><li style="margin-bottom: 5.9px;">Which Victorian city grew into one of the richest, grandest metropolises of the British Empire through gold wealth?</li><li style="margin-bottom: 5.9px;">By what name were the armed police raids checking miners’ licences on the goldfields known?</li><li style="margin-bottom: 0px;">What democratic slogan did gold miners invoke because they paid heavy licence fees while having no right to vote?</li>
+          <ol class="quiz-ol" start="25" style="font-size: 11.25pt; line-height: 1.48;">
+            <li style="margin-bottom: 4.9px;">Which prospector sparked the Australian Gold Rush by discovering payable gold near Bathurst in February 1851?</li><li style="margin-bottom: 4.9px;">Why did Victoria’s 1851 gold discoveries end British convict shipments to eastern Australia?</li><li style="margin-bottom: 4.9px;">To what total did Australia’s population triple within a decade of the 1851 gold rush?</li><li style="margin-bottom: 4.9px;">Which Victorian city grew into one of the richest, grandest metropolises of the British Empire through gold wealth?</li><li style="margin-bottom: 4.9px;">By what name were the armed police raids checking miners’ licences on the goldfields known?</li><li style="margin-bottom: 0px;">What democratic slogan did gold miners invoke because they paid heavy licence fees while having no right to vote?</li>
           </ol>
         </div>
+        
+      <div class="quiz-card" style="background: rgb(255, 251, 235); border-color: rgb(217, 119, 6) rgb(217, 119, 6) rgb(217, 119, 6) rgb(180, 83, 9); border-left-width: 4px; border-left-style: solid; padding: 11.1px 12px;">
+        <div class="quiz-card-hdr" style="border-bottom-color: #fde68a;">
+          <span class="quiz-card-tt" style="font-size: 9.62pt;"><span class="quiz-e-pill" style="background: #b45309;">SYN</span> Big-Picture Unit Review &amp; Partner Challenge</span>
+          <span class="quiz-card-loc" style="color: #92400e;">pp. 4–13 · Oral / Book</span>
+        </div>
+        <ol class="quiz-ol" style="list-style-type: upper-alpha; font-size: 11.25pt; line-height: 1.48;">
+          <li style="margin-bottom: 4.9px;">Compare Enquiry 01 (Claiming Australia: Captain Cook, Tupaia &amp; The Myth of Terra Nullius) with Enquiry 05 (The Gold Rush, Eureka Stockade &amp; The Legacy of Colonisation): what changed most, and what stayed surprisingly similar?</li><li style="margin-bottom: 4.9px;">Which single turning point across pp. 4–13 did most to shape what happened next? Defend your choice aloud using two specific pieces of evidence from this textbook.</li><li style="margin-bottom: 4.9px;">Pick one person, group, or place that challenged the usual story in this unit. Explain how adding their viewpoint changes our judgement of the period.</li><li style="margin-bottom: 0px;">Test yourself without looking back: name one key date, one turning point, and one key historical term from each of the five enquiries (pp. 4–13).</li>
+        </ol>
+        <div style="margin-top: 8px; padding-top: 6px; border-top: 1px dashed #d97706; font-family: 'Inter', sans-serif; font-size: 7.9pt; font-weight: 700; color: #78350f; display: flex; justify-content: space-between; align-items: center; gap: 10px;">
+          <span>Self-Check Target: Aim for 24+ / 30 before your end-of-unit write-up.</span>
+          <span style="white-space: nowrap;">Review enquiries: &nbsp;E1 · E2 · E3 · E4 · E5</span>
+        </div>
+      </div>
       </div>
     </div>
 

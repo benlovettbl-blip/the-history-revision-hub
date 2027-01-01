@@ -349,7 +349,8 @@
       margin-bottom: 6px;
     }
     .subpage-num {
-      width: 60px;
+      min-width: 76px;
+      width: auto;
       background: var(--acc);
       color: #ffffff;
       border-radius: 6px;
@@ -357,25 +358,29 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 3px 2px;
+      padding: 3px 8px;
       flex-shrink: 0;
     }
-    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.08em; opacity: 0.92; }
+    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.05em; opacity: 0.92; white-space: nowrap; }
     .subpage-num span { font-size: 16.5pt; font-weight: 900; line-height: 1.1; }
     .subpage-tt {
       flex: 1;
+      min-width: 0;
       border-bottom: 3px solid var(--acc);
       padding-bottom: 3px;
     }
     .subpage-kicker {
-      font-size: 7.1pt;
+      font-size: 6.7pt;
       font-weight: 800;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.05em;
       color: var(--acc-dark);
       text-transform: uppercase;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .subpage-tt h2 {
-      font-size: 13.8pt;
+      font-size: 12.8pt;
       font-weight: 900;
       color: var(--navy);
       line-height: 1.18;
@@ -565,7 +570,7 @@
       font-weight: 900;
       letter-spacing: 0.03em;
       color: var(--acc-dark);
-      text-transform: uppercase;
+      text-transform: none;
       line-height: 1.18;
     }
     .flow-lbl {
@@ -886,7 +891,9 @@
       justify-content: flex-start;
       gap: 9px;
     }
-    .quiz-grid.quiz-grid-2col {
+    .quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) .quiz-ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; row-gap: 5px; }
+.quiz-grid.quiz-grid-2col {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
@@ -956,6 +963,7 @@
     .page-cover .dir-sub-note,
     .page-cover .dir-table th,
     .page-cover .ftr,
+    .page:last-of-type .subpage-num small { letter-spacing: 0.02em !important; white-space: nowrap !important; }
     .page:last-of-type .subpage-kicker,
     .page:last-of-type .subpage-num small,
     .page:last-of-type .quiz-e-pill,
@@ -974,7 +982,7 @@
     <div class="cover-body-wrap" style="flex: 1 1 0%; padding-bottom: 12px;">
       <div class="cover-top-bar">
         <span>HISTORYSTEP · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
-        <span>PURE NARRATIVE CLASSROOM TEXTBOOK · STAGE 1–5 EDITION</span>
+        <span>KEY STAGE 3 CLASSROOM TEXTBOOK</span>
       </div>
 
       
@@ -987,8 +995,8 @@
             <p class="cover-sub">Parish Belief, Female Agency, Wales &amp; Scotland, Agincourt, Joan of Arc &amp; Bosworth 1485</p>
           </div>
           <div class="cover-meta-pills">
-            <span class="meta-chip">5 Canonical Enquiries</span>
-            <span class="meta-chip">Stage 1–5 Aligned</span>
+            <span class="meta-chip">5 Historical Enquiries</span>
+            <span class="meta-chip">Classroom Reader</span>
             <span class="meta-chip">30 Recall Qs</span>
           </div>
         </div>
@@ -1004,16 +1012,16 @@
       <div class="cover-synopsis-card" style="">
         <div class="syn-head">
           <span class="syn-kicker">THE BIG STORY · 1100 – 1485</span>
-          <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
+          <span class="syn-tag">Curriculum Overview</span>
         </div>
-        <p class="syn-body" style="font-size: 11.22pt;">What happened between the Black Death and the Tudors? Too many school histories leap straight from 1381 to Henry VIII, skipping a century packed with colour, courage, and contested kingdoms. These five enquiries step inside village church-ales and painted Doom arches, follow Eleanor of Aquitaine, Margery Kempe, and Margaret Paston as they claimed real voice, compare Edward I’s conquest of Wales against Scotland’s triumph at Bannockburn, track ordinary archers and Joan of Arc across France, and watch metal detectors and a Leicester dig test Tudor myths about Richard III at Bosworth 1485.</p>
+        <p class="syn-body" style="font-size: 11.25pt;">What happened between the Black Death and the Tudors? Too many school histories leap straight from 1381 to Henry VIII, skipping a century packed with colour, courage, and contested kingdoms. These five enquiries step inside village church-ales and painted Doom arches, follow Eleanor of Aquitaine, Margery Kempe, and Margaret Paston as they claimed real voice, compare Edward I’s conquest of Wales against Scotland’s triumph at Bannockburn, track ordinary archers and Joan of Arc across France, and watch metal detectors and a Leicester dig test Tudor myths about Richard III at Bosworth 1485.</p>
       </div>
 
       
       <div class="cover-dir-wrap">
         <div class="dir-banner">
-          <span>CANONICAL ENQUIRY TABLE OF CONTENTS</span>
-          <span class="dir-sub-note">Two-Page Spreads · Stage 1–5 Narrative Architecture</span>
+          <span>ENQUIRY TABLE OF CONTENTS</span>
+          <span class="dir-sub-note">Two-Page Spreads · 5 Historical Enquiries</span>
         </div>
         <table class="dir-table ">
           <thead>
@@ -1027,53 +1035,53 @@
           <tbody>
             
           <tr>
-            <td class="dir-code" style="padding: 10.8px 10px;"><span class="code-pill">ENQUIRY 01</span></td>
-            <td class="dir-main" style="padding: 10.8px 10px;">
-              <div class="dir-title" style="font-size: 12.21pt;">Parish Faith, Calendars &amp; Lived Belief</div>
-              <div class="dir-eq" style="font-size: 10.67pt;">How far did the parish church shape everyday medieval life beyond fear of Hell?</div>
+            <td class="dir-code" style="padding: 10.9px 10px;"><span class="code-pill">ENQUIRY 01</span></td>
+            <td class="dir-main" style="padding: 10.9px 10px;">
+              <div class="dir-title" style="font-size: 12.27pt;">Parish Faith, Calendars &amp; Lived Belief</div>
+              <div class="dir-eq" style="font-size: 10.72pt;">How far did the parish church shape everyday medieval life beyond fear of Hell?</div>
             </td>
-            <td class="dir-date" style="padding: 10.8px 10px; font-size: 8.88pt;">c. 1150–1485</td>
-            <td class="dir-pg" style="text-align: right; padding: 10.8px 10px; font-size: 9.68pt;">pp. 4–5</td>
+            <td class="dir-date" style="padding: 10.9px 10px; font-size: 8.91pt;">c. 1150–1485</td>
+            <td class="dir-pg" style="text-align: right; padding: 10.9px 10px; font-size: 9.71pt;">pp. 4–5</td>
           </tr>
 
           <tr>
-            <td class="dir-code" style="padding: 10.8px 10px;"><span class="code-pill">ENQUIRY 02</span></td>
-            <td class="dir-main" style="padding: 10.8px 10px;">
-              <div class="dir-title" style="font-size: 12.21pt;">Medieval Women: Agency, Power &amp; Voice</div>
-              <div class="dir-eq" style="font-size: 10.67pt;">How similarly did Eleanor, Margery Kempe, and Margaret Paston exercise power in a man’s world?</div>
+            <td class="dir-code" style="padding: 10.9px 10px;"><span class="code-pill">ENQUIRY 02</span></td>
+            <td class="dir-main" style="padding: 10.9px 10px;">
+              <div class="dir-title" style="font-size: 12.27pt;">Medieval Women: Agency, Power &amp; Voice</div>
+              <div class="dir-eq" style="font-size: 10.72pt;">How similarly did Eleanor, Margery Kempe, and Margaret Paston exercise power in a man’s world?</div>
             </td>
-            <td class="dir-date" style="padding: 10.8px 10px; font-size: 8.88pt;">c. 1150–1450</td>
-            <td class="dir-pg" style="text-align: right; padding: 10.8px 10px; font-size: 9.68pt;">pp. 6–7</td>
+            <td class="dir-date" style="padding: 10.9px 10px; font-size: 8.91pt;">c. 1150–1450</td>
+            <td class="dir-pg" style="text-align: right; padding: 10.9px 10px; font-size: 9.71pt;">pp. 6–7</td>
           </tr>
 
           <tr>
-            <td class="dir-code" style="padding: 10.8px 10px;"><span class="code-pill">ENQUIRY 03</span></td>
-            <td class="dir-main" style="padding: 10.8px 10px;">
-              <div class="dir-title" style="font-size: 12.21pt;">Four Nations: Edward I, Wales &amp; Scotland</div>
-              <div class="dir-eq" style="font-size: 10.67pt;">Why did England’s kings conquer Wales yet fail to keep control of Scotland?</div>
+            <td class="dir-code" style="padding: 10.9px 10px;"><span class="code-pill">ENQUIRY 03</span></td>
+            <td class="dir-main" style="padding: 10.9px 10px;">
+              <div class="dir-title" style="font-size: 12.27pt;">Four Nations: Edward I, Wales &amp; Scotland</div>
+              <div class="dir-eq" style="font-size: 10.72pt;">Why did England’s kings conquer Wales yet fail to keep control of Scotland?</div>
             </td>
-            <td class="dir-date" style="padding: 10.8px 10px; font-size: 8.88pt;">1277–1406</td>
-            <td class="dir-pg" style="text-align: right; padding: 10.8px 10px; font-size: 9.68pt;">pp. 8–9</td>
+            <td class="dir-date" style="padding: 10.9px 10px; font-size: 8.91pt;">1277–1406</td>
+            <td class="dir-pg" style="text-align: right; padding: 10.9px 10px; font-size: 9.71pt;">pp. 8–9</td>
           </tr>
 
           <tr>
-            <td class="dir-code" style="padding: 10.8px 10px;"><span class="code-pill">ENQUIRY 04</span></td>
-            <td class="dir-main" style="padding: 10.8px 10px;">
-              <div class="dir-title" style="font-size: 12.21pt;">The Hundred Years’ War, Agincourt &amp; Joan of Arc</div>
-              <div class="dir-eq" style="font-size: 10.67pt;">How significant were archers, logistics, and Joan of Arc in the Hundred Years’ War?</div>
+            <td class="dir-code" style="padding: 10.9px 10px;"><span class="code-pill">ENQUIRY 04</span></td>
+            <td class="dir-main" style="padding: 10.9px 10px;">
+              <div class="dir-title" style="font-size: 12.27pt;">The Hundred Years’ War, Agincourt &amp; Joan of Arc</div>
+              <div class="dir-eq" style="font-size: 10.72pt;">How significant were archers, logistics, and Joan of Arc in the Hundred Years’ War?</div>
             </td>
-            <td class="dir-date" style="padding: 10.8px 10px; font-size: 8.88pt;">1337–1453</td>
-            <td class="dir-pg" style="text-align: right; padding: 10.8px 10px; font-size: 9.68pt;">pp. 10–11</td>
+            <td class="dir-date" style="padding: 10.9px 10px; font-size: 8.91pt;">1337–1453</td>
+            <td class="dir-pg" style="text-align: right; padding: 10.9px 10px; font-size: 9.71pt;">pp. 10–11</td>
           </tr>
 
           <tr>
-            <td class="dir-code" style="padding: 10.8px 10px;"><span class="code-pill">ENQUIRY 05</span></td>
-            <td class="dir-main" style="padding: 10.8px 10px;">
-              <div class="dir-title" style="font-size: 12.21pt;">The Wars of the Roses &amp; Bosworth 1485</div>
-              <div class="dir-eq" style="font-size: 10.67pt;">Why do historians disagree on Richard III and how far Bosworth ended medieval England?</div>
+            <td class="dir-code" style="padding: 10.9px 10px;"><span class="code-pill">ENQUIRY 05</span></td>
+            <td class="dir-main" style="padding: 10.9px 10px;">
+              <div class="dir-title" style="font-size: 12.27pt;">The Wars of the Roses &amp; Bosworth 1485</div>
+              <div class="dir-eq" style="font-size: 10.72pt;">Why do historians disagree on Richard III and how far Bosworth ended medieval England?</div>
             </td>
-            <td class="dir-date" style="padding: 10.8px 10px; font-size: 8.88pt;">1453–1485</td>
-            <td class="dir-pg" style="text-align: right; padding: 10.8px 10px; font-size: 9.68pt;">pp. 12–13</td>
+            <td class="dir-date" style="padding: 10.9px 10px; font-size: 8.91pt;">1453–1485</td>
+            <td class="dir-pg" style="text-align: right; padding: 10.9px 10px; font-size: 9.71pt;">pp. 12–13</td>
           </tr>
           </tbody>
         </table>
@@ -1202,7 +1210,7 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">KEY STAGE 3 HISTORY · MEDIEVAL LIVES, FAITH, WOMEN &amp; DIVIDED KINGDOMS (1100–1485)</div>
-          <h2>Ten Key Moments Across Late Medieval Britain &amp;amp; France</h2>
+          <h2>Ten Key Moments Across Late Medieval Britain &amp; France</h2>
         </div>
         <div class="subpage-pill">1100 – 1485</div>
       </div>
@@ -1319,7 +1327,7 @@
             <span class="ms-title" style="font-size: 7.8pt;">Joan of Arc at Orléans, Reims &amp; Rouen</span>
             <span class="ms-stage-tag">Enquiry 4</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Teenage Joan lifts the siege of Orléans and crowns Charles VII before her heresy trial and execution in 1431.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Teenage Joan lifts the siege of Orléans and escorts Charles VII to his coronation at Reims before her heresy trial and execution in 1431.</p>
         </div>
       </div>
 
@@ -1367,7 +1375,7 @@
             <span class="ms-title" style="font-size: 7.8pt;">Bosworth Field &amp; the Tudor Bridge</span>
             <span class="ms-stage-tag">Enquiry 5</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Henry Tudor beats Richard III; modern surveys and the 2012 Leicester dig test Tudor myths leading toward Henry VIII.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Henry Tudor beats Richard III; modern surveys and the 2012 Leicester dig test Tudor myths leading towards Henry VIII.</p>
         </div>
       </div>
       </div>
@@ -1445,7 +1453,7 @@
             
             <div class="block-prose">
               <p class="prose-p" style="font-size: 15.2pt; line-height: 1.96; margin-bottom: 26px;">Villagers looked up and saw flames. Services sounded in Latin, which few farmers understood. So painters covered plaster walls with bold scenes called a <strong>Doom painting</strong> above the stone arch.</p>
-<p class="prose-p" style="font-size: 15.2pt; line-height: 1.96; margin-bottom: 0px;">At Salisbury, Christ sat on a rainbow while angels led saved souls toward golden towers. Across the right side, demons pulled rich and poor alike down into a roaring beast’s mouth. Belief in <strong>purgatory</strong> taught people that prayers on Earth could shorten a soul’s time in pain.</p>
+<p class="prose-p" style="font-size: 15.2pt; line-height: 1.96; margin-bottom: 0px;">At Salisbury, Christ sat on a rainbow while angels led saved souls towards golden towers. Across the right side, demons pulled rich and poor alike down into a roaring beast’s mouth. Belief in <strong>purgatory</strong> taught people that prayers on Earth could shorten a soul’s time in pain.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 15.2pt;"><strong>1.</strong> Why did churches paint Doom scenes above the stone arch?</div>
           </div>
@@ -1483,7 +1491,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">KEY STAGE 3 HISTORY · MEDIEVAL LIVES, FAITH, WOMEN &amp; DIVIDED KINGDOMS (1100–1485)</div>
-          <h2 class="hdr-h2">Parish Faith, Calendars &amp; Lived Belief — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Parish Faith, Calendars &amp; Lived Belief — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">c. 1150–1485</div>
       </div>
@@ -1646,7 +1654,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">KEY STAGE 3 HISTORY · MEDIEVAL LIVES, FAITH, WOMEN &amp; DIVIDED KINGDOMS (1100–1485)</div>
-          <h2 class="hdr-h2">Medieval Women: Agency, Power &amp; Voice — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Medieval Women: Agency, Power &amp; Voice — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">c. 1150–1450</div>
       </div>
@@ -1809,7 +1817,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">KEY STAGE 3 HISTORY · MEDIEVAL LIVES, FAITH, WOMEN &amp; DIVIDED KINGDOMS (1100–1485)</div>
-          <h2 class="hdr-h2">Four Nations: Edward I, Wales &amp; Scotland — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Four Nations: Edward I, Wales &amp; Scotland — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1277–1406</div>
       </div>
@@ -1885,27 +1893,27 @@
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
         
         <div class="flow-st">
-          <div class="flow-kicker">1</div>
+          <div class="flow-kicker">1337–1360</div>
           <div class="flow-lbl">Paid Archers Behind the Crown</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">2</div>
+          <div class="flow-kicker">1360–1415</div>
           <div class="flow-lbl">Victory Songs and Heavy Prices</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">1429</div>
+          <div class="flow-kicker">1429–1431</div>
           <div class="flow-lbl">Joan of Arc Turns the Tide</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">4</div>
+          <div class="flow-kicker">1431–1453</div>
           <div class="flow-lbl">Rouen Trial and Castillon Cannons</div>
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">5</div>
+          <div class="flow-kicker">1453</div>
           <div class="flow-lbl">Significance Beyond One Battle</div>
         </div>
       </div>
@@ -1923,18 +1931,18 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns" style="column-gap: 8mm;">
+      <div class="prose-columns" style="column-gap: 8.15mm; padding-top: 0.6px;">
         
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
               <span class="block-title" style="font-size: 10.6pt;">Paid Archers Behind the Crown</span>
-              
+              <span class="block-date">1337–1360</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 15.2pt; line-height: 1.86; margin-bottom: 16px;">No army crossed the sea on bravery alone. In 1415, English clerks built neat <strong>muster rolls</strong> listing every paid knight and archer leaving Southampton. Careful <strong>logistics</strong> packed flour, horseshoes, ships, and thousands of steel-tipped arrows.</p>
-<p class="prose-p" style="font-size: 15.2pt; line-height: 1.86; margin-bottom: 0px;">At <strong>Agincourt</strong> on 25 October 1415, heavy French knights rode into wet ploughed mud. Ordinary English and Welsh archers earning sixpence a day loosed swarms from each tall <strong>longbow</strong> behind sharpened wooden stakes. Paper planning and foot soldiers won a fight long remembered as a king’s triumph.</p>
+              <p class="prose-p" style="font-size: 15.2pt; line-height: 1.81; margin-bottom: 16.4px;">No army crossed the sea on bravery alone. In 1415, English clerks built neat <strong>muster rolls</strong> listing every paid knight and archer leaving Southampton. Careful <strong>logistics</strong> packed flour, horseshoes, ships, and thousands of steel-tipped arrows.</p>
+<p class="prose-p" style="font-size: 15.2pt; line-height: 1.81; margin-bottom: 0px;">At <strong>Agincourt</strong> on 25 October 1415, heavy French knights rode into wet ploughed mud. Ordinary English and Welsh archers earning sixpence a day loosed swarms from each tall <strong>longbow</strong> behind sharpened wooden stakes. Paper planning and foot soldiers won a fight long remembered as a king’s triumph.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 15.2pt;"><strong>1.</strong> How did written plans and ordinary archers help win Agincourt?</div>
           </div>
@@ -1943,12 +1951,12 @@
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
               <span class="block-title" style="font-size: 10.6pt;">Victory Songs and Heavy Prices</span>
-              
+              <span class="block-date">1360–1415</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 15.2pt; line-height: 1.86; margin-bottom: 16px;">London cheered loudly when Henry V sailed home. Soon singers performed the <strong>Agincourt Carol</strong> thanking God for victory over France, turning the clash into royal glory. Henry’s Treaty of Troyes in 1420 even named him heir to the French throne.</p>
-<p class="prose-p" style="font-size: 15.2pt; line-height: 1.86; margin-bottom: 0px;">Yet France did not sit defeated for long. War drained English farms through steep taxes while French towns starved inside long sieges. One Paris writer cried out that bread cost a fortune and wolves crept close to city walls. Famous battles hid terrible misery for ordinary folk.</p>
+              <p class="prose-p" style="font-size: 15.2pt; line-height: 1.81; margin-bottom: 16.4px;">London cheered loudly when Henry V sailed home. Soon singers performed the <strong>Agincourt Carol</strong> thanking God for victory over France, turning the clash into royal glory. Henry’s Treaty of Troyes in 1420 even named him heir to the French throne.</p>
+<p class="prose-p" style="font-size: 15.2pt; line-height: 1.81; margin-bottom: 0px;">Yet France did not sit defeated for long. War drained English farms through steep taxes while French towns starved inside long sieges. One Paris writer cried out that bread cost a fortune and wolves crept close to city walls. Famous battles hid terrible misery for ordinary folk.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 15.2pt;"><strong>2.</strong> What did English victory songs hide about ordinary wartime lives?</div>
           </div>
@@ -1972,16 +1980,16 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">KEY STAGE 3 HISTORY · MEDIEVAL LIVES, FAITH, WOMEN &amp; DIVIDED KINGDOMS (1100–1485)</div>
-          <h2 class="hdr-h2">The Hundred Years’ War, Agincourt &amp; Joan of Arc — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">The Hundred Years’ War, Agincourt &amp; Joan of Arc — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1337–1453</div>
+        <div class="hdr-dt" style="background: var(--navy);">1429–1453</div>
       </div>
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns" style="column-gap: 8mm;">
+      <div class="prose-columns" style="column-gap: 8.15mm; padding-top: 0.6px;">
         
-          <div class="block-section spread-block" style="margin-bottom: 20.5px;">
+          <div class="block-section spread-block" style="margin-bottom: 19.9px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
               <span class="block-title" style="font-size: 10.6pt;">Joan of Arc Turns the Tide</span>
@@ -1989,22 +1997,22 @@
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.2pt; line-height: 1.84; margin-bottom: 12.3px;">Then a teenage peasant changed the story. Seventeen-year-old <strong>Joan of Arc</strong> rode from eastern France claiming God ordered her to save her king. Wearing male armour and carrying a painted banner, she helped lift the siege of <strong>Orléans</strong> in May 1429.</p>
-<p class="prose-p" style="font-size: 14.2pt; line-height: 1.84; margin-bottom: 0px;">Her message terrified English captains. Two months later, she led the French dauphin through enemy land to be crowned Charles VII at Reims. That bold march became the war’s great <strong>turning point</strong>, giving weary French troops fresh faith that English rule could be broken.</p>
+              <p class="prose-p" style="font-size: 14.2pt; line-height: 1.81; margin-bottom: 11.8px;">Then a teenage peasant changed the story. Seventeen-year-old <strong>Joan of Arc</strong> rode from eastern France claiming God ordered her to save her king. Wearing male armour and carrying a painted banner, she helped lift the siege of <strong>Orléans</strong> in May 1429.</p>
+<p class="prose-p" style="font-size: 14.2pt; line-height: 1.81; margin-bottom: 0px;">Her message terrified English captains. Two months later, she led the French dauphin through enemy land to be crowned Charles VII at Reims. That bold march became the war’s great <strong>turning point</strong>, giving weary French troops fresh faith that English rule could be broken.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.2pt;"><strong>3.</strong> Why was Joan of Arc lifting Orléans in 1429 a turning point?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 20.5px;">
+          <div class="block-section spread-block" style="margin-bottom: 19.9px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
               <span class="block-title" style="font-size: 10.6pt;">Rouen Trial and Castillon Cannons</span>
-              
+              <span class="block-date">1431–1453</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.2pt; line-height: 1.84; margin-bottom: 12.3px;">English allies captured Joan in 1430 and put her on trial in Rouen. Judges charged her with <strong>heresy</strong> for wearing men’s clothes and insisting she spoke directly to God without priests in between. Burned at the stake in 1431 at nineteen, she became a lasting French symbol.</p>
-<p class="prose-p" style="font-size: 14.2pt; line-height: 1.84; margin-bottom: 0px;">Meanwhile, gunpowder transformed medieval war. French leaders reformed royal taxes to build permanent paid units packed with bronze <strong>artillery</strong>. At <strong>Castillon</strong> in 1453, French cannons smashed the last English army in Gascony, ending English dreams of ruling France.</p>
+              <p class="prose-p" style="font-size: 14.2pt; line-height: 1.81; margin-bottom: 11.8px;">English allies captured Joan in 1430 and put her on trial in Rouen. Judges charged her with <strong>heresy</strong> for wearing men’s clothes and insisting she spoke directly to God without priests in between. Burned at the stake in 1431 at nineteen, she became a lasting French symbol.</p>
+<p class="prose-p" style="font-size: 14.2pt; line-height: 1.81; margin-bottom: 0px;">Meanwhile, gunpowder transformed medieval war. French leaders reformed royal taxes to build permanent paid units packed with bronze <strong>artillery</strong>. At <strong>Castillon</strong> in 1453, French cannons smashed the last English army in Gascony, ending English dreams of ruling France.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.2pt;"><strong>4.</strong> How did Joan’s trial and French cannons shape the war’s ending?</div>
           </div>
@@ -2013,12 +2021,12 @@
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
               <span class="block-title" style="font-size: 10.6pt;">Significance Beyond One Battle</span>
-              
+              <span class="block-date">1453</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.2pt; line-height: 1.84; margin-bottom: 12.3px;">Judged by short-term glory alone, Agincourt looked unbeatable in 1415. Yet historians measure <strong>significance</strong> by lasting change across decades. Ordinary archers and clerks showed kings already depended on paid planning rather than chivalry alone.</p>
-<p class="prose-p" style="font-size: 14.2pt; line-height: 1.84; margin-bottom: 0px;">Joan of Arc revived French unity, while bronze cannons weakened castles and pushed England out by 1453. Worse still for London, years of war debt and defeat rolled home. That crisis sparked England’s turmoil in the 1450s.</p>
+              <p class="prose-p" style="font-size: 14.2pt; line-height: 1.81; margin-bottom: 11.8px;">Judged by short-term glory alone, Agincourt looked unbeatable in 1415. Yet historians measure <strong>significance</strong> by lasting change across decades. Ordinary archers and clerks showed kings already depended on paid planning rather than chivalry alone.</p>
+<p class="prose-p" style="font-size: 14.2pt; line-height: 1.81; margin-bottom: 0px;">Joan of Arc revived French unity, while bronze cannons weakened castles and pushed England out by 1453. Worse still for London, years of war debt and defeat rolled home. That crisis sparked England’s turmoil in the 1450s.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.2pt;"><strong>5.</strong> Why did 1453 defeat ripple straight into crisis back inside England?</div>
           </div>
@@ -2064,7 +2072,7 @@
 
         <div class="flow-st">
           <div class="flow-kicker">4</div>
-          <div class="flow-lbl">Leicester Car Park and the 1485–1517 Bridge</div>
+          <div class="flow-lbl">Leicester Car Park and the 1485–1509 Bridge</div>
         </div>
 
         <div class="flow-st">
@@ -2111,14 +2119,14 @@
             
             <div class="block-prose">
               <p class="prose-p" style="font-size: 15.2pt; line-height: 1.85; margin-bottom: 16.4px;">Winners write loudest after civil wars. On 22 August 1485, <strong>Henry Tudor</strong> beat <strong>Richard III</strong> at Bosworth when the Stanley family turned late in the fight. Soon Tudor writers like Thomas More shaped the <strong>Traditional View</strong> calling Richard a cruel usurper.</p>
-<p class="prose-p" style="font-size: 15.2pt; line-height: 1.85; margin-bottom: 0px;">More claimed Richard had “a withered arm,” hunched back, and plotted cold murders to grab power. Later plays locked that monster image into memory. Tudor writers had a clear motive for that dark tale: painting Richard as evil made Henry VII look like England’s noble rescuer.</p>
+<p class="prose-p" style="font-size: 15.2pt; line-height: 1.85; margin-bottom: 0px;">More claimed Richard had “a withered arm”, hunched back, and plotted cold murders to grab power. Later plays locked that monster image into memory. Tudor writers had a clear motive for that dark tale: painting Richard as evil made Henry VII look like England’s noble rescuer.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 15.2pt;"><strong>2.</strong> Why did Tudor writers like Thomas More paint Richard III as a monster?</div>
           </div>
       </div>
     </div>
 
-    <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 13 (PART II)</span><span class="bridge-text">Stage 3: Metal Detectors Move a Battlefield · Stage 4: Leicester Car Park and the 1485–1517 Bridge · Stage 5: Why Past Stories Always Keep Changing</span></div>
+    <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 13 (PART II)</span><span class="bridge-text">Stage 3: Metal Detectors Move a Battlefield · Stage 4: Leicester Car Park and the 1485–1509 Bridge · Stage 5: Why Past Stories Always Keep Changing</span></div>
 
     <footer class="ftr">
       <span>HistoryStep · Enquiry 05: The Wars of the Roses &amp; Bosworth 1485</span>
@@ -2135,7 +2143,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">KEY STAGE 3 HISTORY · MEDIEVAL LIVES, FAITH, WOMEN &amp; DIVIDED KINGDOMS (1100–1485)</div>
-          <h2 class="hdr-h2">The Wars of the Roses &amp; Bosworth 1485 — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">The Wars of the Roses &amp; Bosworth 1485 — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1453–1485</div>
       </div>
@@ -2161,7 +2169,7 @@
           <div class="block-section spread-block" style="margin-bottom: 15.2px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title" style="font-size: 10.3pt;">Leicester Car Park and the 1485–1517 Bridge</span>
+              <span class="block-title" style="font-size: 10.3pt;">Leicester Car Park and the 1485–1509 Bridge</span>
               
             </div>
             
@@ -2343,7 +2351,7 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">KEY STAGE 3 HISTORY · MEDIEVAL LIVES, FAITH, WOMEN &amp; DIVIDED KINGDOMS (1100–1485) · ACTIVE RECALL</div>
-          <h2>Master Knowledge Retrieval Quiz · Part I (Questions 1–18)</h2>
+          <h2>Master Knowledge Retrieval Quiz · Part I <span style="white-space:nowrap;">(Questions 1–18)</span></h2>
         </div>
         <div class="subpage-pill">Partner / Solo</div>
       </div>
@@ -2380,9 +2388,10 @@
             <span class="quiz-card-loc">pp. 8–9</span>
           </div>
           <ol class="quiz-ol" start="13" style="font-size: 12.15pt; line-height: 1.54;">
-            <li style="margin-bottom: 5.9px;">Why is studying Wales, Scotland, and England separately called Four Nations?</li><li style="margin-bottom: 5.9px;">What was Cyfraith Hywel before Edward I conquered Wales?</li><li style="margin-bottom: 5.9px;">What happened to Prince Llywelyn ap Gruffudd in December 1282?</li><li style="margin-bottom: 5.9px;">Which internal weakness made northern Wales harder to defend in 1282?</li><li style="margin-bottom: 5.9px;">What did Edward I’s Statute of Rhuddlan impose in 1284?</li><li style="margin-bottom: 0px;">Why did Edward I redirect the River Clwyd beside Rhuddlan Castle?</li>
+            <li style="margin-bottom: 5.9px;">Why is studying England, Wales, Scotland, and Ireland together called Four Nations?</li><li style="margin-bottom: 5.9px;">What was Cyfraith Hywel before Edward I conquered Wales?</li><li style="margin-bottom: 5.9px;">What happened to Prince Llywelyn ap Gruffudd in December 1282?</li><li style="margin-bottom: 5.9px;">Which internal weakness made northern Wales harder to defend in 1282?</li><li style="margin-bottom: 5.9px;">What did Edward I’s Statute of Rhuddlan impose in 1284?</li><li style="margin-bottom: 0px;">Why did Edward I redirect the River Clwyd beside Rhuddlan Castle?</li>
           </ol>
         </div>
+        
       </div>
     </div>
 
@@ -2401,7 +2410,7 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">KEY STAGE 3 HISTORY · MEDIEVAL LIVES, FAITH, WOMEN &amp; DIVIDED KINGDOMS (1100–1485) · ACTIVE RECALL</div>
-          <h2>Knowledge Retrieval Quiz · Part II (Questions 19–30)</h2>
+          <h2>Master Knowledge Retrieval Quiz · Part II <span style="white-space:nowrap;">(Questions 19–30)</span></h2>
         </div>
         <div class="subpage-pill">Partner / Solo</div>
       </div>
@@ -2428,9 +2437,23 @@
             <span class="quiz-card-loc">pp. 12–13</span>
           </div>
           <ol class="quiz-ol" start="25" style="font-size: 12.15pt; line-height: 1.54;">
-            <li style="margin-bottom: 5.9px;">What plain political rule kept peace across medieval England?</li><li style="margin-bottom: 5.9px;">What event in 1453 weakened Henry VI’s authority even further?</li><li style="margin-bottom: 5.9px;">What happened to King Henry VI during the early 1450s?</li><li style="margin-bottom: 5.9px;">Which bloody 1461 battle is marked today by Dacre’s Cross?</li><li style="margin-bottom: 5.9px;">Who disappeared inside the Tower of London after Edward IV died in 1483?</li><li style="margin-bottom: 0px;">Who defeated King Richard III at Bosworth on 22 August 1485?</li>
+            <li style="margin-bottom: 5.9px;">What plain political rule kept peace across medieval England?</li><li style="margin-bottom: 5.9px;">What event in 1453 weakened Henry VI’s authority even further?</li><li style="margin-bottom: 5.9px;">What happened to King Henry VI during the early 1450s?</li><li style="margin-bottom: 5.9px;">Which bloody 1461 battle saw snowy slaughter that killed thousands?</li><li style="margin-bottom: 5.9px;">Who disappeared inside the Tower of London after Edward IV died in 1483?</li><li style="margin-bottom: 0px;">Who defeated King Richard III at Bosworth on 22 August 1485?</li>
           </ol>
         </div>
+        
+      <div class="quiz-card" style="background: rgb(255, 251, 235); border-color: rgb(217, 119, 6) rgb(217, 119, 6) rgb(217, 119, 6) rgb(180, 83, 9); border-left-width: 4px; border-left-style: solid; padding: 12.9px 12px;">
+        <div class="quiz-card-hdr" style="border-bottom-color: #fde68a;">
+          <span class="quiz-card-tt" style="font-size: 9.98pt;"><span class="quiz-e-pill" style="background: #b45309;">SYN</span> Big-Picture Unit Review &amp; Partner Challenge</span>
+          <span class="quiz-card-loc" style="color: #92400e;">pp. 4–13 · Oral / Book</span>
+        </div>
+        <ol class="quiz-ol" style="list-style-type: upper-alpha; font-size: 12.15pt; line-height: 1.54;">
+          <li style="margin-bottom: 5.9px;">Compare Enquiry 01 (Parish Faith, Calendars &amp; Lived Belief) with Enquiry 05 (The Wars of the Roses &amp; Bosworth 1485): what changed most, and what stayed surprisingly similar?</li><li style="margin-bottom: 5.9px;">Which single turning point across pp. 4–13 did most to shape what happened next? Defend your choice aloud using two specific pieces of evidence from this textbook.</li><li style="margin-bottom: 5.9px;">Pick one person, group, or place that challenged the usual story in this unit. Explain how adding their viewpoint changes our judgement of the period.</li><li style="margin-bottom: 0px;">Test yourself without looking back: name one key date, one turning point, and one key historical term from each of the five enquiries (pp. 4–13).</li>
+        </ol>
+        <div style="margin-top: 8px; padding-top: 6px; border-top: 1px dashed #d97706; font-family: 'Inter', sans-serif; font-size: 7.9pt; font-weight: 700; color: #78350f; display: flex; justify-content: space-between; align-items: center; gap: 10px;">
+          <span>Self-Check Target: Aim for 24+ / 30 before your end-of-unit write-up.</span>
+          <span style="white-space: nowrap;">Review enquiries: &nbsp;E1 · E2 · E3 · E4 · E5</span>
+        </div>
+      </div>
       </div>
     </div>
 

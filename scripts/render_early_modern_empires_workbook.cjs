@@ -407,7 +407,7 @@ const EME_CONFIG = {
       { date: '1492 & 1521', event: 'Ottoman welcome to Spanish Jews (1492) & fall of Tenochtitlán (1521)' },
       { date: '1526 & 1545', event: 'Battles of Panipat & Mohács (1526) & silver rush at Potosí begins (1545)' },
       { date: '1564–1627', event: 'Akbar abolishes jizya (1564), Galileo’s moons (1610) & Nur Jahan co-rules' },
-      { date: '1687–1700', event: 'Newton’s Principia (1687); Asian manufacturing >50% (~47% of global GDP)' },
+      { date: '1687–1700', event: 'Newton’s Principia (1687); Asian manufacturing >50% (China & India ~47% of global GDP)' },
     ],
   },
 };

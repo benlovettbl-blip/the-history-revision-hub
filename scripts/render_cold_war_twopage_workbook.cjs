@@ -103,7 +103,7 @@ const config = {
       tourShortTitle: 'Stalin 1946 Poster Tour',
       contextHeading: 'Historical Context',
       contextHtml:
-        'Weeks after declaring capitalism and war linked in February 1946, Stalin’s <strong>CPSU one-party state</strong> ran single-name elections under poster smiles.',
+        'The day after declaring capitalism and war linked in February 1946, Stalin’s <strong>CPSU one-party state</strong> ran single-name elections under poster smiles.',
       prompt1: '1. Inspect Stalin’s uniform, gentle smile, and red banner. How did Moscow persuade Soviet voters to trust one-party rule?',
       prompt2: '2. Why would seeing posters like this beside rigged Eastern European ballots confirm Churchill’s March 1946 “Iron Curtain” warning?',
       prompt2Hint: 'Link p. 2 one-party rule with p. 6 satellite states.',
@@ -330,7 +330,7 @@ const config = {
       { date: '1948–49', event: 'Berlin Airlift & Two Germanys' },
       { date: '1950–75', event: 'Korea DMZ & Vietnam War' },
       { date: '1962', event: 'Cuban Crisis & B-59 Brink' },
-      { date: '1985', event: 'Glasnost & Sinatra Doctrine' },
+      { date: '1985', event: 'Gorbachev, Glasnost & Perestroika' },
       { date: '1989–91', event: 'Berlin Wall Falls & USSR Ends' },
     ],
   },
