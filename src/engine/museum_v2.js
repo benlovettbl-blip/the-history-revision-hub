@@ -471,20 +471,22 @@ function updateTourPlayUi(ex) {
 
   if (playBtn) {
     if (state.tourPlaying) {
-      playBtn.innerHTML = '&#10074;&#10074; Pause';
-      playBtn.setAttribute('aria-label', 'Pause audio close-look');
+      playBtn.innerHTML = '<span aria-hidden="true">&#10074;&#10074;</span> Pause';
+      playBtn.removeAttribute('aria-label');
       playBtn.classList.add('is-playing');
     } else if (state.tourEnded) {
-      playBtn.innerHTML = '&#8634; Replay';
-      playBtn.setAttribute('aria-label', 'Replay audio close-look');
+      playBtn.innerHTML = '<span aria-hidden="true">&#8634;</span> Replay';
+      playBtn.removeAttribute('aria-label');
       playBtn.classList.remove('is-playing');
     } else if (state.tourHasStarted && state.tourAudio && state.tourAudio.currentTime > 0) {
-      playBtn.innerHTML = '&#9654; Resume';
-      playBtn.setAttribute('aria-label', 'Resume audio close-look');
+      playBtn.innerHTML = '<span aria-hidden="true">&#9654;</span> Resume';
+      playBtn.removeAttribute('aria-label');
       playBtn.classList.remove('is-playing');
     } else {
-      playBtn.innerHTML = isSolemn ? '&#9654; Listen' : '&#9654; Close-Look';
-      playBtn.setAttribute('aria-label', isSolemn ? 'Play archival context audio' : 'Play audio close-look');
+      playBtn.innerHTML = isSolemn
+        ? '<span aria-hidden="true">&#9654;</span> Listen'
+        : '<span aria-hidden="true">&#9654;</span> Close-Look';
+      playBtn.removeAttribute('aria-label');
       playBtn.classList.remove('is-playing');
     }
   }
@@ -577,8 +579,8 @@ function renderLeftStage(ex) {
     const notesBadgeHtml = noteCount > 0 ? `<span class="mv2-notes-count">${noteCount}</span>` : '';
     const firstLesson = ex.lessons && ex.lessons.length ? ex.lessons[0] : null;
     const heroLabel = isSolemn
-      ? `&#9654; Archival Context &middot; ${formatTimeSec(tour.durationSec)}`
-      : `&#9654; Listen &middot; ${formatTimeSec(tour.durationSec)} Close-Look`;
+      ? `<span aria-hidden="true">&#9654;</span> Archival Context &middot; ${formatTimeSec(tour.durationSec)}`
+      : `<span aria-hidden="true">&#9654;</span> Listen &middot; ${formatTimeSec(tour.durationSec)} Close-Look`;
 
     leftContent.innerHTML = `
       <div class="mv2-tour-shell ${isSolemn ? 'is-solemn' : ''}">
@@ -590,7 +592,7 @@ function renderLeftStage(ex) {
           <div id="mv2-tour-caption-bar" class="mv2-tour-caption-bar ${isStarted ? 'is-visible' : ''}" aria-live="polite">
             <span id="mv2-tour-beat-label">${isStarted ? (state.hideLabelMode ? `Beat ${state.tourBeatIdx + 1} / ${tour.beats.length}` : `${state.tourBeatIdx + 1} / ${tour.beats.length} &middot; ${escapeHtml(beat0.label)}`) : ''}</span>
           </div>
-          <button type="button" class="mv2-tour-hero-play ${isSolemn ? 'is-solemn' : ''} ${isStarted || state.tourPlaying ? 'is-hidden' : ''}" id="mv2-tour-hero-play" aria-label="${isSolemn ? `Play archival context (${formatTimeSec(tour.durationSec)})` : `Listen to ${formatTimeSec(tour.durationSec)} audio close-look`}">
+          <button type="button" class="mv2-tour-hero-play ${isSolemn ? 'is-solemn' : ''} ${isStarted || state.tourPlaying ? 'is-hidden' : ''}" id="mv2-tour-hero-play">
             ${heroLabel}
           </button>
           <div class="mv2-tour-end-bar ${state.tourEnded && !state.hideLabelMode ? 'is-visible' : ''}" id="mv2-tour-end-bar" role="region" aria-label="Close-look finished">
@@ -996,7 +998,7 @@ function renderLightboxContent(ex, options = {}) {
   stackEl.innerHTML = `
     <div class="mv2-drawer-close-row">
       <span class="mv2-drawer-close-kicker">Object Notes &amp; Lesson Links</span>
-      <button type="button" class="mv2-ghost-btn mv2-drawer-close-btn" id="mv2-drawer-close" aria-label="Close object notes drawer">Close Notes &times;</button>
+      <button type="button" class="mv2-ghost-btn mv2-drawer-close-btn" id="mv2-drawer-close">Close Notes <span aria-hidden="true">&times;</span></button>
     </div>
     ${provenanceHeader}
     <p class="mv2-wall-label">${escapeHtml(ex.wallLabel)}</p>

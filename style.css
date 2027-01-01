@@ -5396,6 +5396,11 @@ details.cme-source-drawer > summary .source-audio-bar .read-aloud-btn:hover {
   color: #fbbf24;
 }
 
+body.dark-mode .prologue-audio-bar .read-aloud-btn,
+body.dark-mode .narrative-chunk-header .read-aloud-btn {
+  border-color: rgba(251, 191, 36, 0.52) !important;
+}
+
 .prologue-audio-bar .read-aloud-btn::after,
 .narrative-chunk-header .read-aloud-btn::after {
   content: 'Listen';

@@ -118,7 +118,7 @@ function ensureKs1MuseumDialog() {
     dlg.innerHTML = `
       <div class="ks1m-dlg-top">
         <div class="ks1m-dlg-actions">
-          <button type="button" class="ks1m-dlg-nav-btn" id="ks1m-btn-prev" aria-label="Previous object">&larr; Back</button>
+          <button type="button" class="ks1m-dlg-nav-btn" id="ks1m-btn-prev" aria-label="Back to previous object">&larr; Back</button>
           <span id="ks1m-nav-counter" style="font-weight:700;font-size:0.94rem;color:#7c2d12;padding:0 6px;"></span>
           <button type="button" class="ks1m-dlg-nav-btn" id="ks1m-btn-next" aria-label="Next object">Next &rarr;</button>
         </div>

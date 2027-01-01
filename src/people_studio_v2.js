@@ -580,7 +580,7 @@ export function renderPeopleStudioV2(container, unitData, unitId, options = {}) 
     const solemn = isSolemn || isSolemnTour(tour, unitId);
     const dur = formatTourDurShort(tour);
     const label = solemn ? 'Context' : compact ? (dur ? `Listen · ${dur}` : 'Listen') : (dur ? `Portrait Audio · ${dur}` : 'Portrait Audio');
-    const title = `Listen to ${esc(item.peek.shortName)} (${label})`;
+    const title = `${label} — ${esc(item.peek.shortName)}`;
     return `<button type="button" class="ps2-listen-pill${solemn ? ' is-solemn' : ''} no-print" data-action="open-source-tour" data-tour-id="${esc(tour.id || '')}" title="${title}" aria-label="${title}"><i class="fa-solid fa-headphones" aria-hidden="true"></i><span>${label}</span></button>`;
   };
 

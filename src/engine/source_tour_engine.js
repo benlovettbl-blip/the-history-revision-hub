@@ -2605,7 +2605,7 @@ export function openSourceTour(tourId) {
         ${cameoEndBarHtml}
         ${
           !isOverture
-            ? `<button type="button" class="hrh-tour-stage-play-pill" data-tour-stage-play aria-label="Play audio tour (${fmtTime(tour.durationSec)})">
+            ? `<button type="button" class="hrh-tour-stage-play-pill" data-tour-stage-play>
                 <i class="fa-solid fa-play" aria-hidden="true"></i>
                 <span>Play &middot; ${fmtTime(tour.durationSec)}</span>
               </button>`

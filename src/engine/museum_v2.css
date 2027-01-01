@@ -1777,6 +1777,26 @@ dialog.mv2-dialog::backdrop {
   margin-inline: auto;
 }
 
+.mv2-dialog:has(.mv2-tour-shell.is-solemn) .mv2-notes-toggle-btn,
+.mv2-tour-shell.is-solemn .mv2-tour-notes-btn {
+  border-color: rgba(148, 163, 184, 0.36);
+  background: rgba(148, 163, 184, 0.1);
+  color: #e2e8f0;
+}
+
+.mv2-dialog:has(.mv2-tour-shell.is-solemn) .mv2-notes-toggle-btn:hover,
+.mv2-tour-shell.is-solemn .mv2-tour-notes-btn:hover,
+.mv2-tour-shell.is-solemn .mv2-tour-notes-btn.is-active {
+  border-color: #cbd5e1;
+  background: rgba(148, 163, 184, 0.22);
+  color: #ffffff;
+}
+
+.mv2-tour-shell.is-solemn .mv2-notes-count {
+  background: rgba(148, 163, 184, 0.24);
+  color: #f1f5f9;
+}
+
 .mv2-tour-end-bar {
   position: absolute;
   left: 50%;
