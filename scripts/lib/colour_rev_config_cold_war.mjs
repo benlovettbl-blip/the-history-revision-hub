@@ -935,6 +935,20 @@ export const COLD_WAR_COLOUR_CONFIG = {
   companionMockTitle: 'HistoryStep Full-Colour GCSE Visual Revision & Active Recall Series',
   companionMockNote:
     'Scan the free QR code on p. 79 — or visit historystep.co.uk/?unit=gcse_cold_war — for timed Paper 2P practice, extra primary sources, and browser-private Grade 8–9 model feedback with zero logins.',
+  p80Subtitle: 'Three calm final checks before opening your Paper 2P booklet (55 minutes · 32 marks · 0 SPaG · 0 sources).',
+  p80Reminders: [
+    ['1 · Keep Strictly Within 1941–1991', 'Focus every examined answer on superpower relations in Europe, Cuba, and Afghanistan. Do not drift into Korean War or Vietnam War essays or post-1991 Russian politics.'],
+    ['2 · Match Every Paper 2P Command Word', 'Question 1 scores consequences AFTER the event (never causes). Question 2 needs 3+ linked chronological stages using causal phrasing. On Question 3, pick 2 of 3 options and explain WHAT DIFFERENCE each made.'],
+    ['3 · Keep Leaders, Treaties &amp; Decades Exact', 'Never confuse Stalin (died 1953) with Hungary 1956, Nagy (1956) with Dubček (1968), or Cominform (1947, political) with Comecon (1949, economic). Tie every treaty to its exact year.'],
+  ],
+  p80IndexCols: [
+    ['Part 1 · Visual Notes &amp; Maps', 'pp. 6–31', '12 topic pages, 8 GIS maps &amp; 5 Crisis Deep Dives'],
+    ['Reference Dossier', 'pp. 32–37', 'Key treaties, leaders comparison &amp; 16 colour portraits'],
+    ['Part 2 · Active Recall', 'pp. 38–61', '12 facing Recall Keys &amp; 8.5 mm write-in sheets'],
+    ['80-Question Quiz &amp; Key', 'pp. 62–71', 'Non-MCQ retrieval check across Key Topics 1–3'],
+    ['Paper 2P Exam Section', 'pp. 72–73', 'Quick-Map, starters, traps &amp; 9 practice stems'],
+    ['Fillable Timeline &amp; Clock', 'pp. 74–77', '4 organiser pages (2-line links) &amp; 55-minute clock'],
+  ],
   p80HallCheck: [
     ['1 · Strictly 1941–1991', 'Focus on Europe, Cuba, and Afghanistan. Skip Korean War, Vietnam War essays, and post-1991 news.'],
     ['2 · Match Every Command', 'Q1 = consequence AFTER. Q2 = 3+ linked stages. Q3 = pick 2 of 3 and explain difference made.'],
@@ -1085,6 +1099,10 @@ export const COLD_WAR_COLOUR_CONFIG = {
   },
 
   extraCss: `
+.page[data-page="6"] .vr-fig img.hero-wide,
+.page[data-page="6"] .vr-fig img.hero-tall { max-height: calc(176px * var(--rs)) !important; }
+.page[data-page="34"] .cw-cf-inner { gap: 11px !important; }
+.page[data-page="34"] .cw-duo-photos img { max-height: 178px !important; }
 .cw-duo-photos { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
 .cw-duo-photos figure { display: flex; flex-direction: column; align-items: center; }
 .cw-duo-photos img { width: auto; max-width: 100%; height: auto; max-height: 204px; background: #fff; border-top: 2px solid var(--c); border-bottom: 1px solid #cbd5e1; display: block; margin: 0 auto; }

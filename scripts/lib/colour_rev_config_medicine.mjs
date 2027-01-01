@@ -1305,6 +1305,20 @@ export const MEDICINE_COLOUR_CONFIG = {
   companionMockTitle: 'HistoryStep Full-Colour GCSE Visual Revision & Active Recall Series',
   companionMockNote:
     'Scan the free QR code on p. 117 — or visit historystep.co.uk/?unit=edexcel_medicine — for timed Paper 1 practice, Western Front source tours, and browser-private Grade 8–9 model feedback with zero logins.',
+  p80Subtitle: 'Three calm final checks before opening your Paper 1 booklet (1 hour 20 minutes · 52 marks including 4 SPaG).',
+  p80Reminders: [
+    ['1 · Lock Exact Historical Periods', 'Keep Medieval (c1250–c1500), Renaissance (c1500–c1700), 18th–19th Century (c1700–c1900), and Modern (c1900–present) sharply separated so every example matches the question dates.'],
+    ['2 · Follow Section A Source Discipline', 'On Question 2(a), judge BOTH sources’ utility and limits using content, own knowledge, and provenance (NOP). On Question 2(b), name a specific real Western Front archive (never “Google” or vague “diaries”).'],
+    ['3 · Weigh 3+ Aspects &amp; Proofread SPaG', 'Answer ONE essay only (Question 5 OR Question 6), push past 2 bullet prompts on Questions 4–6, and spend your final 5 minutes checking specialist spellings and punctuation for the 4 SPaG marks.'],
+  ],
+  p80IndexCols: [
+    ['Part 1 · Visual Notes &amp; Atlas', 'pp. 6–40', '27 topic pages, 7 visual guides &amp; Western Front Atlas'],
+    ['Reference Dossier', 'pp. 41–43', '16 Key Laws &amp; Milestones + 16 colour portraits'],
+    ['Part 2 · Active Recall', 'pp. 44–97', '27 facing Recall Keys &amp; 8.5 mm write-in sheets'],
+    ['80-Question Quiz &amp; Key', 'pp. 98–107', 'Non-MCQ retrieval check across all 5 topics'],
+    ['Paper 1 Exam Section', 'pp. 108–109', 'Quick-Map, formulas, traps &amp; 8 practice stems'],
+    ['Fillable Timeline &amp; Archives', 'pp. 110–115', '5 organiser pages (80-min clock) &amp; Q2(b) Archive Bank'],
+  ],
   customTocLabels: {
     medieval_mind: 'Medieval Mind',
     plague_1348_vs_1665: '1348 vs 1665 Plague',

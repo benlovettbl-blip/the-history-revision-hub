@@ -275,6 +275,20 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
   companionMockNote:
     'Scan the free QR code on p. 79 — or visit historystep.co.uk/?unit=cme_new — for timed exam practice, extra primary sources, and browser-private Grade 8–9 model feedback with zero logins.',
   p79SeriesList: 'Medicine in Britain (1HI0/11) · Superpower Relations & the Cold War (1HI0/P4) · Weimar & Nazi Germany (1HI0/31) · Early Elizabethan England (1HI0/B4) · Crime & Punishment (1HI0/10).',
+  p80Subtitle: 'Three calm final checks before opening your Paper 2P booklet (55 minutes · 32 marks · 0 SPaG · 0 sources).',
+  p80Reminders: [
+    ['1 · Keep Strictly Within 1945–1995', 'Start every examined answer in 1945 and stop at Oslo II and Rabin’s assassination (November 1995). Leave out 1915–39 context unless setting up a single background line, and skip current news.'],
+    ['2 · Match Every Paper 2P Command Word', 'Question 1 scores consequences AFTER the event (never causes). Question 2 needs 3+ linked chronological stages. On Question 3, pick your strongest 2 of 3 options and explain WHAT DIFFERENCE each made.'],
+    ['3 · Name Exact Actors &amp; Stay Balanced', 'Replace vague labels with named actors (Irgun, IDF, PLO, PFLP, Likud, Hamas, UNEF). Attribute competing perspectives calmly and support every paragraph with dated facts and treaties.'],
+  ],
+  p80IndexCols: [
+    ['Part 1 · Visual Notes &amp; Maps', 'pp. 6–28', 'Mandate context, 15 topic pages &amp; 7 full-page Atlas maps'],
+    ['Reference Dossier', 'pp. 29–31', '14 Treaties &amp; UN Resolutions + 16 colour portraits'],
+    ['Part 2 · Active Recall', 'pp. 32–61', '15 facing Recall Keys &amp; 8.5 mm write-in sheets'],
+    ['80-Question Quiz &amp; Key', 'pp. 62–71', 'Non-MCQ retrieval check across Key Topics 1–3'],
+    ['Paper 2P Exam Section', 'pp. 72–73', 'Quick-Map, starters, traps &amp; 9 practice stems'],
+    ['Fillable Timeline &amp; Clock', 'pp. 74–77', '4 organiser pages (2-line links) &amp; 55-minute clock'],
+  ],
   p80HallCheck: [
     ['1 · Strictly 1945–1995', 'Start examined answers in 1945 and stop at Oslo II / Rabin’s death (Nov 1995). Skip current news.'],
     ['2 · Match Every Command', 'Q1 = consequence AFTER. Q2 = 3+ linked stages. Q3 = pick 2 of 3 and explain difference made.'],
@@ -857,6 +871,13 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
         ['2 · Speak Aloud', 'speech', 'Why Both Sides Clashed', 'Cover the page and explain aloud in 45 seconds why **1939’s White Paper** left both Zionist and Arab leaders angry.', '**Include:** 75,000 entry cap'],
         ['3 · Judge', 'scale', 'Root of the Conflict', 'Write 2 sentences explaining how competing **wartime promises** made Britain’s post-1945 exit hard to resolve peacefully.', '**Check:** Peel Plan (1937)'],
       ],
+      docCard: {
+        tag: 'PRIMARY SOURCE · BALFOUR DECLARATION (2 NOV 1917)',
+        quoteHtml: '&ldquo;His Majesty&rsquo;s Government view with favour the establishment in Palestine of a <b>national home for the Jewish people</b>, and will use their best endeavours to facilitate the achievement of this object, it being clearly understood that <b>nothing shall be done which may prejudice the civil and religious rights of existing non-Jewish communities</b> in Palestine.&rdquo;',
+        footer: 'Foreign Secretary Arthur Balfour to Lord Rothschild, 2 November 1917.',
+        qrAssetSrc: 'images/cme_balfour_declaration_1917.jpg',
+        cap: 'Balfour Declaration, **2 Nov 1917** (verbatim extract)',
+      },
       imgs: [
         { src: 'images/cme_balfour_declaration_1917.jpg', cap: 'Balfour Declaration, **2 Nov 1917** (full original text)' },
       ],

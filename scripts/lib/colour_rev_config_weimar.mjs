@@ -3328,19 +3328,7 @@ export const WEIMAR_COLOUR_CONFIG = {
 .wng-dc-q b { font-style: normal; color: #14233C; }
 .wng-dc-foot { font-family: 'Inter', sans-serif; font-size: 8.9px; line-height: 1.35; color: #475569; border-top: 0.8px solid rgba(20,35,60,0.14); padding-top: 5px; }
 
-/* Scan-safe enlarged QR codes (Weimar-scoped — zero impact on locked books) */
-.src-qr svg { width: 46px !important; height: 46px !important; }
-.src-qr.compact svg { width: 44px !important; height: 44px !important; }
-.src-qr span { font-size: 7.0px !important; margin-top: 2px; }
-.vh-qr { width: 70px !important; padding: 5px 5px 4px !important; }
-.vh-qr-svg svg { width: 54px !important; height: 54px !important; }
-.vh-qr span { font-size: 7.0px !important; }
-.ww-head { grid-template-columns: 1fr 70px !important; }
-.ww-qr svg { width: 56px !important; height: 56px !important; }
-.ww-qr span { font-size: 7.1px !important; }
-.bl-qr svg { width: 60px !important; height: 60px !important; }
-.bl-qr span { font-size: 7.5px !important; }
-.vr-fig figcaption.has-qr, .atlas-photo figcaption.has-qr { grid-template-columns: 1fr 50px !important; }
+/* ---- Weimar-specific hero & card polish (QRs now inherited from shared engine) ---- */
 .vr-fig img.hero-wide { max-height: calc(182px * var(--rs)) !important; }
 .vr-fig img.hero-tall { max-height: calc(186px * var(--rs)) !important; }
 .page[data-page="27"] .vr-fig img.hero-wide,
@@ -3422,18 +3410,9 @@ export const WEIMAR_COLOUR_CONFIG = {
 .vb-terms.v5c-kt .kt-grid2 div,
 body.theme-c .vb-terms.v5c-kt .kt-grid2 div { font-size: 9.8px !important; line-height: 1.28 !important; }
 .st-mode-b .st-body { font-size: 9.75px !important; line-height: 1.28 !important; }
-.q-stem { font-size: 11.7px !important; line-height: 1.36 !important; }
-.ak2-row { font-size: 10.0px !important; line-height: 1.29 !important; }
-.ak2-row b.n { font-size: 9.8px !important; }
-.fto-prompt { font-size: 9.5px !important; line-height: 1.28 !important; }
-.fto-cue { font-size: 8.6px !important; color: #334155 !important; line-height: 1.26 !important; }
-.fto-wb { font-size: 8.95px !important; line-height: 1.38 !important; }
-.fto-wb b { font-size: 8.15px !important; }
 .sc-rpill { font-size: 7.4px !important; padding: 1.5px 5.5px !important; }
 .rag-dot { width: 15px !important; height: 15px !important; font-size: 7.6px !important; line-height: 14px !important; }
 .bl-gap-head { margin-top: 8px !important; }
-.ww-tx .dt { font-size: 8.3px !important; }
-.ww-tx ul li { font-size: 9.8px !important; line-height: 1.36 !important; }
 .tr-tbl td { padding: 4.8px 7px !important; font-size: 9.3px !important; }
 .tr-hook { font-size: 9.4px !important; line-height: 1.44 !important; }
 
