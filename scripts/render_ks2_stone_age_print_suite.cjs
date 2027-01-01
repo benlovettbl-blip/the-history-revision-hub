@@ -196,7 +196,7 @@ const SOURCE_A_CLUE_NOTES = [
   'Orkney Storm Clue (1850): Buried under sand dunes for over 4,000 years, Skara Brae’s flat sandstone cupboards, beds, and drains survived completely intact.',
   'Engineering Clue: Without cranes, wheels, or metal tools, Neolithic masons pounded stone mortise holes and tenon pegs to lock 7-tonne lintels safely overhead!',
   'Science Clue (2002): Oxygen-isotope tests on the Amesbury Archer’s tooth enamel proved he drank icy mountain water near the Alps in central Europe as a boy!',
-  'Fenland Mud Clue: Wet, oxygen-free river silt beneath Must Farm stopped rot bacteria—saving wooden handles, Britain’s oldest wheel, woven cloth, and porridge!',
+  'Bronze Shape Clue: Watch the designs move left to right—from flat early blades and ridged palstaves to a deep hollow socket with a side loop for tight leather cords!',
   'Scale Clue: Maiden Castle’s triple chalk ramparts in Dorset enclosed space for 47 football pitches—protecting Celtic roundhouses, workshops, and winter grain.',
 ];
 

@@ -2199,7 +2199,7 @@ const UNIT_CONFIGS = {
       'nile_black_red_land_luxor.jpg': 'center 48%',
       'sennedjem_tomb_mural_deir.jpg': 'center 42%',
       'step_pyramid_djoser_saqqara.jpg': 'center 55%',
-      'khufu_great_pyramid_temple.jpg': 'center 52%',
+      'khufu_great_pyramid_giza_verified.jpg': 'center 52%',
       'deir_el_medina_workers_village.jpg': 'center 54%',
       'karnak_carved_hieroglyphs.jpg': 'center 35%',
       'gilded_wooden_mummy_coffin.jpg': 'center 40%',

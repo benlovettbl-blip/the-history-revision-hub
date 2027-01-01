@@ -1,4 +1,4 @@
-window.UNIT_DATA = {
+window.ks2_crime_and_punishment_data = {
   "id": "ks2_crime_and_punishment",
   "title": "KS2: Crime and Punishment Through Time — Roman Courts to Modern Forensics (AD 43–Present)",
   "shortTitle": "Crime and Punishment",
@@ -4838,8 +4838,8 @@ window.UNIT_DATA = {
             "Mention overcrowded Thames prison hulks holding convicts before the eight-month ocean voyage.",
             "Describe the hard-labour work convicts performed building roads and farms in Australia."
           ],
-          "model_answer": "Looking closely at Source C, British courts shipped over 160,000 convicts in chains to Australia between 1787 and 1868 because juries hated hanging petty thieves under the Bloody Code. Held first on damp Thames prison hulks, convicts endured an eight-month voyage of transportation to build colonial roads and farms in Australia, banishing offenders far from Britain!",
-          "source_id": "ks2_crime_and_punishment_l5_src_a"
+          "model_answer": "Looking closely at Source A, British courts shipped over 160,000 convicts in chains to Australia between 1787 and 1868 because juries hated hanging petty thieves under the Bloody Code. Held first on damp Thames prison hulks, convicts endured an eight-month voyage of transportation to build colonial roads and farms in Australia, banishing offenders far from Britain!",
+          "source_id": "ks2_crime_and_punishment_l5_src_c"
         },
         {
           "id": "ks2_crime_and_punishment_l5_t2",

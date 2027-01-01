@@ -90,7 +90,7 @@ window.ks1_nurses_who_changed_history_data = {
       "sort_cards": [
         [
           "1854 Scutari Barracks",
-          "selimiye_barracks_clean.jpg"
+          "scutari_barracks_simpson_1856.jpg"
         ],
         [
           "Lady With the Lamp",
@@ -195,7 +195,7 @@ window.ks1_nurses_who_changed_history_data = {
             "label": "clean NHS ward"
           },
           {
-            "image": "selimiye_barracks_clean.jpg",
+            "image": "scutari_barracks_simpson_1856.jpg",
             "alt": "Scutari barracks",
             "label": "stethoscope"
           }

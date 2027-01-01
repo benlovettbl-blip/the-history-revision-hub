@@ -3138,7 +3138,7 @@ window.ks1_pioneers_flight_exploration_data = {
       "syllables": "in · ven · tor",
       "phonetic": "in-VEN-ter",
       "tier": "2",
-      "image": "/units/ks1_pioneers_flight_exploration/assets/wright_glider_1902.jpg",
+      "image": "/units/ks1_pioneers_flight_exploration/assets/wilbur_wright_workshop_1897.jpg",
       "studio_audio": "/audio/vocab/ks1_pioneers_flight_exploration/vocab_inventor.mp3"
     },
     {

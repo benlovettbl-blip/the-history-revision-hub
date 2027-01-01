@@ -1310,7 +1310,7 @@
           "title": "c. 2560 BC: Copper Chisels, Nile Barges & Wet-Sand Sledges",
           "text": "<span class=\"para-ref\">[2.3]</span> Egyptians built giant pyramids without iron tools, tall cranes, or wheeled trucks! Inside a rocky quarry, masons tapped **copper chisels** with wooden mallets and soaked wood wedges to split rock. Smooth white **Tura limestone** sailed across the flooded Nile on wooden barges.<br><br><span class=\"para-ref\">[2.4]</span> At Giza's dock, teams tied heavy two-tonne blocks onto wooden **sledges**. Men poured jars of water onto the sand right ahead of the runners! Wet sand halved rubbing drag so crews could pull blocks smoothly up sloping **ramps**.",
           "content": "<span class=\"para-ref\">[2.3]</span> Egyptians built giant pyramids without iron tools, tall cranes, or wheeled trucks! Inside a rocky quarry, masons tapped **copper chisels** with wooden mallets and soaked wood wedges to split rock. Smooth white **Tura limestone** sailed across the flooded Nile on wooden barges.<br><br><span class=\"para-ref\">[2.4]</span> At Giza's dock, teams tied heavy two-tonne blocks onto wooden **sledges**. Men poured jars of water onto the sand right ahead of the runners! Wet sand halved rubbing drag so crews could pull blocks smoothly up sloping **ramps**.",
-          "image": "/units/ks2_ancient_egypt/assets/khufu_great_pyramid_temple.jpg",
+          "image": "/units/ks2_ancient_egypt/assets/khufu_great_pyramid_giza_verified.jpg",
           "image_alt": "Pharaoh Khufu’s towering Great Pyramid at Giza rising behind stone temple ruins under a bright blue Egyptian sky",
           "caption": "Pharaoh Khufu’s Great Pyramid at Giza (c. 2560 BC), originally 146 metres tall and built from 2.3 million limestone blocks.",
           "image_caption": "Pharaoh Khufu’s Great Pyramid at Giza (c. 2560 BC), originally 146 metres tall and built from 2.3 million limestone blocks.",
@@ -1345,7 +1345,7 @@
           "plate_tabs": [
             {
               "label": "Great Pyramid",
-              "image": "/units/ks2_ancient_egypt/assets/khufu_great_pyramid_temple.jpg",
+              "image": "/units/ks2_ancient_egypt/assets/khufu_great_pyramid_giza_verified.jpg",
               "image_alt": "Pharaoh Khufu’s towering Great Pyramid at Giza rising behind stone temple ruins under a bright blue Egyptian sky",
               "caption": "Pharaoh Khufu’s Great Pyramid at Giza (c. 2560 BC), originally 146 metres tall and built from 2.3 million limestone blocks."
             },
@@ -2004,7 +2004,7 @@
             "badge": "Stage 2",
             "heading": "Barges & Wet-Sand Sledges",
             "date": "c. 2560 BC",
-            "img": "/units/ks2_ancient_egypt/assets/khufu_great_pyramid_temple.jpg",
+            "img": "/units/ks2_ancient_egypt/assets/khufu_great_pyramid_giza_verified.jpg",
             "mode": "landscape",
             "stat": "Water Poured Ahead of Wooden Sledges",
             "connective": "Without iron tools or wheeled trucks, masons used smart physics.",
@@ -3786,7 +3786,7 @@
           "title": "1. Primary Evidence Detective",
           "topic": "1. Primary Evidence Detective",
           "question": "Using Source A and what you learned about Egyptian beliefs, explain why jackal-headed Anubis was so important inside royal tombs.",
-          "starter": "Looking closely at Source A, the black-and-gold jackal shrine of Anubis was placed inside royal tombs because...",
+          "starter": "Looking closely at Source A, the bronze-and-gold-leaf statue of jackal-headed Anubis was so important to Egyptian beliefs because...",
           "word_bank": [
             "Anubis",
             "desert jackal",
@@ -3800,11 +3800,11 @@
             "tomb guardian"
           ],
           "hints": [
-            "Notice the alert black jackal body and tall golden ears resting atop the portable tomb chest.",
+            "Notice the standing jackal-headed figure of Anubis in bronze and gold leaf facing a kneeling worshipper.",
             "Explain why Egyptians linked wild desert jackals prowling cemeteries with guarding the dead.",
             "Describe Anubis’s sacred jobs watching over mummification and keeping grave robbers away."
           ],
-          "model_answer": "Looking closely at Source A, the black-and-gold jackal shrine of Anubis was placed inside royal tombs because Egyptians saw sharp-eared jackals prowling desert graves and honoured Anubis as protector of the dead. Inside the tomb, Anubis guarded mummified rulers against robbers and guided souls to the Weighing of the Heart."
+          "model_answer": "Looking closely at Source A, the bronze-and-gold-leaf statue of jackal-headed Anubis was so important to Egyptian beliefs because Egyptians saw sharp-eared jackals prowling desert graves and honoured Anubis as protector of the dead. Inside the tomb, Anubis guarded mummified rulers against robbers and guided souls to the Weighing of the Heart."
         },
         {
           "id": "ks2_ancient_egypt_l4_t2",

@@ -118,3 +118,41 @@ Because `narrative_blocks[].text` / `content` across all 18 primary units are al
 - **Cloudflare R2 PDF Sync (`scripts/sync_pdfs_to_r2.mjs`):** **`241` uploaded, `243` unchanged/skipped, `0` failed, `0` deletions** (`15.2s`).
 - **Paid External Gemini Vision Re-Check:** **NOT run automatically** (per `AGENTS.md §6.3`). Optionally run a paid 50%-off Batch re-proofread on revised PDFs only if you want a second automated visual pass before external school printing.
 
+
+
+---
+
+## Round-2 Fix Sweep (`15 / 15` Remaining `HIGH`s Cleared — 2027-01-01)
+
+- **Studio TTS Spend:** **`£0.00`** (zero edits to voiced `narrative_blocks[].text` / `content` or `lesson.sources[]` order)
+- **Total Cumulative Primary Fix Result:** `80/80` Round-1 `HIGH`s + `15/15` Round-2 `HIGH`s cleared across all `12` affected units (`4` KS2 Textbooks, `6` KS2 Workbooks + `41` loose worksheets, `4` KS1 suites = `24` deliverables).
+
+### Summary of All 15 Fixed Items (100% Eyes-First Verified on Compiled PDFs)
+
+| # | Unit / Deliverable | Page | Fix Applied |
+| ---: | :--- | ---: | :--- |
+| 1 | `ks2_stone_to_iron_age_pupil_workbook` | 11 | Cropped bottom Peterborough Museum text label off `flag_fen_bronze_axes_spearhead.jpg` (`1280×469`, orig backed up); aligned `tasks[0]` Q1/Starter/Word Bank (`flat blade`, `palstave`, `hollow socket`, `side loop`)/Hints/Model Answer + `Bronze Shape Clue` to Flag Fen axe evolution (rejected duplicate `Cmglee Must Farm axes.jpg`). |
+| 2 | `ks2_ancient_egypt_textbook` | 5 | Replaced Khafre smooth-cap photo with verified Pharaoh **Khufu’s Great Pyramid** (`khufu_great_pyramid_giza_verified.jpg`, CC BY-SA 3.0, flat stepped apex); synced all 3 refs + `ks2_illustrated_textbook_engine.cjs`. |
+| 3 | `ks2_ancient_egypt_pupil_workbook` | 9 | Updated L4 `tasks[0]` Starter, `hints[0]`, and `model_answer` from `"black-and-gold jackal shrine"` → `"bronze-and-gold-leaf statue of jackal-headed Anubis"`. |
+| 4 | `ks2_ancient_greece_textbook` | 6 | Replaced pillarboxed vertical photo with full-bleed landscape Doric marble columns (`parthenon_doric_columns_landscape.jpg`, CC BY 2.0, `1280×853`); removed `'parthenon_doric_marble_columns.jpg'` from `containBgColors` & switched VSS card `mode` to `landscape`. |
+| 5 | `ks2_ancient_greece_pupil_workbook` | 7 | Added `artemision_bronze_full_statue.jpg` (CC BY-SA 4.0) cropped cleanly to head+torso+both outstretched arms (`957×538`, safeguarding-clean, **full raised empty right hand visible**) on L3 `sources[1]`. |
+| 6 | `ks2_early_islamic_baghdad_pupil_workbook` | 2 | Backed up `baghdad_round_city_silk_road_map_ks2.png` and composited **`Basra Gate`** (`#793610`) over the duplicate left `"Damascus"` label in the Round City inset. |
+| 7 | `ks2_crime_and_punishment_pupil_workbook` | 11 | Switched L5 `tasks[0].source_id` → `ks2_crime_and_punishment_l5_src_c` (`convict_leg_irons_transportation.jpg`, Bill Thompson in leg irons) and updated `model_answer` opening to `"Source A,"`. |
+| 8 | `ks2_kingdom_of_benin_textbook` | 11 | Cropped left black-and-white scale bar and bottom `0–13` cm ruler out of `west_african_brass_manillas_ring.jpg` (`1370×780` with clean white margin, orig backed up). |
+| 9 | `ks2_local_history_detective_textbook` | 15 | Replaced `Trig Pillar` Word Bank thumbnail with iconic white/stone UK OS column (`trig_pillar_closeup_uk.jpg`, CC BY-SA 2.0). |
+| 10 | `ks2_local_history_detective_textbook` | 15 | Replaced `Parish Register` Word Bank thumbnail with `l3_src_b_parish_register_baptisms_marriages.jpg` (`left center` crop, handwritten `1863 Nov. 1` register). |
+| 11 | `ks2_ww2_pupil_workbook` | 27 | Stripped explicit date giveaways in Part A Vocab Match (`NHS (1948)` → `NHS`, Defs B/C/F/H/I/L/N scrubbed of exact years/months) so Part B Chronology Challenge is unspoiled. |
+| 12 | `ks1_local_history_doorstep_ko_and_working_wall` | 1 | Added `contain: true` to `cypher` glossary entry so the full **`EIIR`** cypher and crown display uncropped. |
+| 13 | `ks1_nurses_who_changed_history_table_cards` & `_floorbook` | 1 | Replaced modern night floodlit Selimiye Barracks with authentic 1856 daylight coloured lithograph (`scutari_barracks_simpson_1856.jpg`, CC BY 4.0) on Table Cards p. 1 & Floorbook p. 1. |
+| 14 | `ks1_pioneers_flight_exploration_storybook` | 15 | Replaced duplicate distant glider on `inventor` with Wilbur Wright at the lathe (`wilbur_wright_workshop_1897.jpg`, Public domain). |
+| 15 | `ks1_toys_homes_seaside_storybook` | 3 | Replaced wooden spinning top on `When We Were Babies` (`L1 nb[0]`) with warm, fully clothed c. 1900 archival baby portrait (`vintage_baby_mother_1900.jpg`, Public domain; safeguarding verified). |
+
+### Verification & Release Gates
+- **KS2 Illustrated Textbooks (`4/4`):** `ks2_ancient_egypt`, `ks2_ancient_greece`, `ks2_kingdom_of_benin`, `ks2_local_history_detective` — **ALL 5 v4 gates PASS (`0px` overflow, `16/16` unique pp. 14–15 thumbs)**.
+- **KS2 Pupil Workbooks (`6/6` + `41` worksheets):** **`0px` overflow**; `build_ks2_workbook_tasks_data.cjs` (`77/77`); `audit_ks2_workbook_tasks.cjs` (`12/12` units, `77/77` lessons PASS); `audit_ks2_worksheets.cjs` (`77/77 PASS`).
+- **KS1 Suites (`4/4` = `24` deliverables):** **`0px` overflow**, exact page counts; **`0 / 0 / 0 / 0` non-audio strict violations** (`audit_ks1_unit.cjs --strict`).
+- **Eyes-First Visual QA:** **15/15 fixed PDF pages** inspected via `read_file` + **4 showcase PNGs** captured over HTTP (`qa_primary_r2_greece_tb_p6.png`, `qa_primary_r2_greece_wb_p7.png`, `qa_primary_r2_baghdad_wb_p2.png`, `qa_primary_r2_local_history_tb_p15.png`).
+- **`npm run audit:provenance`:** **100% PASS** (`7,524` assets audited, `0` 404s, `0` missing DB entries, `0` AI/synthetic artifacts, `0` IP violations).
+- **Cloudflare R2 PDF Sync (`sync_pdfs_to_r2.mjs`):** **`88` uploaded, `396` skipped, `0` failed, `0` deletions (`6.4s`)**.
+- **`npm run audit:pre-push` (`13/13` gates):** **EXIT `0`** (`verify:sanitization` `0` / `21,835` files, `audit:freshness` `100% FRESH` / `84` units, `vite build` `32.35s`, `14,529 / 20,000` Cloudflare files, `audit:seo` `1,157` sitemap URLs).
+- **Optional Paid Vision Re-Check:** **NOT run automatically** (per `AGENTS.md §6.3`).

@@ -356,7 +356,6 @@ module.exports = function createAncientGreeceBundle({
         'salamis_narrow_sea_strait_1910.jpg': '#f3ead4',
         'death_of_socrates_david_painting.jpg': '#1c1917',
         'erechtheion_caryatid_porch.jpg': '#e7dfd3',
-        'parthenon_doric_marble_columns.jpg': '#292524',
         'delphi_mountain_tholos_sanctuary.jpg': '#e2e8f0',
       },
       imagePositions: {

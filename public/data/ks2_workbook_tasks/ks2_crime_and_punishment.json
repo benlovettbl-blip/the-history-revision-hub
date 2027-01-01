@@ -508,14 +508,14 @@
             "type": "source_detective",
             "badge": "Source Detective",
             "title": "Source Detective — Inspect the Clue",
-            "sourceImage": "/units/ks2_crime_and_punishment/assets/flintlock_highwayman_pistol.jpg",
-            "sourceAlt": "Source A: Eighteenth-Century Flintlock Horse Pistol (Metropolitan Museum of Art) (c. AD 1740–1760)",
-            "sourceCaption": "Source A: Eighteenth-Century Flintlock Horse Pistol (Metropolitan Museum of Art) (c. AD 1740–1760)",
+            "sourceImage": "/units/ks2_crime_and_punishment/assets/convict_leg_irons_transportation.jpg",
+            "sourceAlt": "Source A: Transported Tasmanian Convict Bill Thompson Wearing Heavy Leg Irons (19th Century, Port Arthur / Tasmania Era)",
+            "sourceCaption": "Source A: Transported Tasmanian Convict Bill Thompson Wearing Heavy Leg Irons (19th Century, Port Arthur / Tasmania Era)",
             "sourceClue": "Australia Clue (1787–1868): Sympathetic juries hated hanging petty thieves under the Bloody Code, so judges used eight-month convict voyages!",
             "prompt": "Study Source A. Why did British judges transport over 160,000 convicts to Australia between 1787 and 1868?",
             "starter": "Looking closely at Source A, British courts shipped over 160,000 convicts in chains to Australia between 1787 and 1868 because...",
             "wordBank": [],
-            "modelAnswer": "Looking closely at Source C, British courts shipped over 160,000 convicts in chains to Australia between 1787 and 1868 because juries hated hanging petty thieves under the Bloody Code. Held first on damp Thames prison hulks, convicts endured an eight-month voyage of transportation to build colonial roads and farms in Australia, banishing offenders far from Britain!"
+            "modelAnswer": "Looking closely at Source A, British courts shipped over 160,000 convicts in chains to Australia between 1787 and 1868 because juries hated hanging petty thieves under the Bloody Code. Held first on damp Thames prison hulks, convicts endured an eight-month voyage of transportation to build colonial roads and farms in Australia, banishing offenders far from Britain!"
           },
           {
             "taskNum": 2,

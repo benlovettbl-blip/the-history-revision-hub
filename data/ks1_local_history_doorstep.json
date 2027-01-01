@@ -3123,7 +3123,8 @@
       "phonetic": "SY-fer",
       "tier": "3",
       "image": "/units/ks1_local_history_doorstep/assets/postbox_cypher_closeup.jpg",
-      "studio_audio": "/audio/vocab/ks1_local_history_doorstep/vocab_cypher.mp3"
+      "studio_audio": "/audio/vocab/ks1_local_history_doorstep/vocab_cypher.mp3",
+      "contain": true
     },
     {
       "term": "map",

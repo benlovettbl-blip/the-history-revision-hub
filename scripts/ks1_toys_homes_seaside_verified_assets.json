@@ -686,7 +686,22 @@
       "height": 637,
       "source_title": "tablet_hands_real.jpg",
       "bytes": 106612
+    },
+    {
+      "file": "vintage_baby_mother_1900.jpg",
+      "asset_path": "/units/ks1_toys_homes_seaside/assets/vintage_baby_mother_1900.jpg",
+      "wikimedia_title": "File:Hidden Mother - Baby.jpg",
+      "source_title": "Hidden Mother - Baby",
+      "creator": "Unknown Victorian Photography, Vincent Kelly",
+      "repository": "Wikimedia Commons",
+      "license": "Public domain",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AHidden_Mother_-_Baby.jpg",
+      "width": 804,
+      "height": 1280,
+      "verified_era": "c. 1900",
+      "verified_visual_notes": "Warm sepia c. 1900 archival portrait of a fully clothed baby in a long white Victorian gown seated safely on a patterned draped chair (safeguarding verified)."
     }
   ],
-  "count": 33
+  "count": 38
 }

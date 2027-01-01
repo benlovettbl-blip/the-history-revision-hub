@@ -511,11 +511,11 @@
             "sourceImage": "/units/ks2_stone_to_iron_age/assets/flag_fen_bronze_axes_spearhead.jpg",
             "sourceAlt": "Source A: Bronze Age Axes and Spearhead from Flag Fen Basin (c. 2000–800 BC)",
             "sourceCaption": "Source A: Bronze Age Axes and Spearhead from Flag Fen Basin (c. 2000–800 BC)",
-            "sourceClue": "Fenland Mud Clue: Wet, oxygen-free river silt beneath Must Farm stopped rot bacteria—saving wooden handles, Britain’s oldest wheel, woven cloth, and porridge!",
-            "prompt": "Look closely at the museum label and bronze shapes in Source A. How did axe blades change across the Bronze Age?",
-            "starter": "Looking closely at Source A, finding wooden handles still attached to Must Farm’s bronze axes was exciting because...",
+            "sourceClue": "Bronze Shape Clue: Watch the designs move left to right—from flat early blades and ridged palstaves to a deep hollow socket with a side loop for tight leather cords!",
+            "prompt": "Look closely at the bronze shapes in Source A. How did axe blades change across the Bronze Age?",
+            "starter": "Looking closely at Source A, comparing early flat bronze blades with later looped socketed axes shows Bronze Age craftworkers...",
             "wordBank": [],
-            "modelAnswer": "Looking closely at Source A, finding wooden handles still attached to Must Farm’s bronze axes was exciting because wood normally rots away completely on dry sites. Beneath Cambridgeshire’s thick, airless river mud, complete ash and oak handles stayed slotted inside their bronze sockets for 3,000 years, showing exactly how Bronze Age carpenters swung their tools!"
+            "modelAnswer": "Looking closely at Source A, comparing early flat bronze blades with later looped socketed axes shows Bronze Age craftworkers invented stronger ways to fix metal heads onto wooden handles. Early flat blades were followed by ridged palstave axes (2), and later hollow socketed axes (4) with a tiny side loop so leather cords tied them tightly in place!"
           },
           {
             "taskNum": 2,

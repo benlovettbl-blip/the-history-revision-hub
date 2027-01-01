@@ -1,4 +1,4 @@
-window.UNIT_DATA = {
+window.ks2_stone_to_iron_age_data = {
   "id": "ks2_stone_to_iron_age",
   "title": "KS2: Stone Age to Iron Age Britain — Hunter-Gatherers to Hillforts (c. 800,000 BC–AD 43)",
   "shortTitle": "Stone Age to Iron Age",
@@ -4390,7 +4390,7 @@ window.UNIT_DATA = {
           "provenance": "Early, Middle, and Late Bronze Age bronze axes and spearhead from the Flag Fen Basin, Peterborough Museum.",
           "studio_audio": "/audio/sources/ks2_stone_to_iron_age/lesson_5_sA.mp3",
           "studio_voice_label": "Bronze Age Axes and Spearhead fr…",
-          "image_alt": "Four dark bronze axe heads and a spearhead on an orange museum shelf above a Flag Fen Basin label at Peterborough Museum.",
+          "image_alt": "Four dark bronze axe heads and a spearhead displayed side by side on an orange museum shelf: flat axe, palstave axe, socketed spearhead, and looped socketed axe.",
           "target_stage": 2,
           "evidential_move": "Explains Missing Dry-Land Handles",
           "story_bridge": "While Must Farm's river mud saved wooden handles, these bare Flag Fen blades show how smiths fitted sockets."
@@ -4590,26 +4590,26 @@ window.UNIT_DATA = {
           "type": "source_clues",
           "title": "1. Primary Evidence Detective",
           "topic": "1. Primary Evidence Detective",
-          "question": "Look closely at the museum label and bronze shapes in Source A. How did axe blades change across the Bronze Age?",
-          "starter": "Looking closely at Source A, finding wooden handles still attached to Must Farm’s bronze axes was exciting because...",
+          "question": "Look closely at the bronze shapes in Source A. How did axe blades change across the Bronze Age?",
+          "starter": "Looking closely at Source A, comparing early flat bronze blades with later looped socketed axes shows Bronze Age craftworkers...",
           "word_bank": [
-            "wooden handles",
-            "bronze sockets",
-            "airless river mud",
-            "Must Farm"
+            "flat blade",
+            "palstave",
+            "hollow socket",
+            "side loop"
           ],
           "key_terms": [
-            "wooden handles",
-            "bronze sockets",
-            "airless river mud",
-            "Must Farm"
+            "flat blade",
+            "palstave",
+            "hollow socket",
+            "side loop"
           ],
           "hints": [
-            "Explain what normally happens to wooden axe handles buried in dry soil over thousands of years.",
-            "Describe how Must Farm’s thick, airless Fenland river mud stopped bacteria rotting the wood.",
-            "Explain what intact ash and oak handles show archaeologists about Bronze Age carpentry."
+            "Start with the simple flat axe blade on the far left and look at how the shapes get thicker and more clever.",
+            "Point out the raised ridge on the palstave axe (2) and the deep hollow socket on the Late Bronze Age axe (4).",
+            "Explain how the tiny side loop let leather cords tie the bronze head tightly onto its wooden handle."
           ],
-          "model_answer": "Looking closely at Source A, finding wooden handles still attached to Must Farm’s bronze axes was exciting because wood normally rots away completely on dry sites. Beneath Cambridgeshire’s thick, airless river mud, complete ash and oak handles stayed slotted inside their bronze sockets for 3,000 years, showing exactly how Bronze Age carpenters swung their tools!"
+          "model_answer": "Looking closely at Source A, comparing early flat bronze blades with later looped socketed axes shows Bronze Age craftworkers invented stronger ways to fix metal heads onto wooden handles. Early flat blades were followed by ridged palstave axes (2), and later hollow socketed axes (4) with a tiny side loop so leather cords tied them tightly in place!"
         },
         {
           "id": "ks2_stone_to_iron_age_l5_t2",

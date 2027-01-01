@@ -961,13 +961,13 @@
       "num": 2,
       "term": "ARP Warden",
       "letter": "B",
-      "def": "Rescue of nearly 10,000 unaccompanied refugee children to Britain in 1938–39."
+      "def": "Rescue of nearly 10,000 unaccompanied refugee children to Britain before the war."
     },
     {
       "num": 3,
       "term": "Evacuation",
       "letter": "C",
-      "def": "Unfair 1935 Nazi laws that took away German citizenship from Jewish people."
+      "def": "Unfair Nazi laws that took away German citizenship from Jewish people."
     },
     {
       "num": 4,
@@ -985,7 +985,7 @@
       "num": 6,
       "term": "Kindertransport",
       "letter": "F",
-      "def": "Coupon system from January 1940 giving rich and poor families fair shares of food."
+      "def": "Wartime coupon system giving rich and poor families fair shares of food."
     },
     {
       "num": 7,
@@ -997,13 +997,13 @@
       "num": 8,
       "term": "Upstander",
       "letter": "H",
-      "def": "Heavy night-time bombing of British cities between September 1940 and May 1941."
+      "def": "Heavy night-time bombing of London and other British cities."
     },
     {
       "num": 9,
       "term": "The Blitz",
       "letter": "I",
-      "def": "300 young camp survivors brought to the Lake District in August 1945 to recover."
+      "def": "300 young camp survivors brought to the Lake District after the war to recover."
     },
     {
       "num": 10,
@@ -1021,11 +1021,11 @@
       "num": 12,
       "term": "Enigma",
       "letter": "L",
-      "def": "£50 promised per refugee child by British charities or foster sponsors in 1938–39."
+      "def": "£50 promised per refugee child by British charities or foster sponsors."
     },
     {
       "num": 13,
-      "term": "NHS (1948)",
+      "term": "NHS",
       "letter": "M",
       "def": "Over 80,000 women in the Women’s Land Army who ploughed fields and harvested food."
     },
@@ -1033,7 +1033,7 @@
       "num": 14,
       "term": "Windermere Children",
       "letter": "N",
-      "def": "Free National Health Service opened in July 1948 as Britain rebuilt after the war."
+      "def": "Free National Health Service opened as Britain rebuilt after the war."
     }
   ],
   "chronologyReview": [

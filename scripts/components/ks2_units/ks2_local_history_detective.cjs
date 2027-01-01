@@ -210,8 +210,8 @@ module.exports = function createLocalHistoryBundle({
       term: 'Trig Pillar',
       helper: 'Trig Pil-lar',
       def: 'White concrete hilltop column used from 1936 to triangulate UK maps.',
-      image: '/units/ks2_local_history_detective/assets/l1_p3_os_trig_pillar_hilltop.jpg',
-      imgStyle: 'object-fit: cover; object-position: center 48%;',
+      image: '/units/ks2_local_history_detective/assets/trig_pillar_closeup_uk.jpg',
+      imgStyle: 'object-fit: cover; object-position: center 45%;',
     },
     {
       term: 'Jetty',
@@ -245,8 +245,8 @@ module.exports = function createLocalHistoryBundle({
       term: 'Parish Register',
       helper: 'Par-ish Reg-is-ter',
       def: 'Church book recording baptisms, weddings & burials from 1538 onwards.',
-      image: '/units/ks2_local_history_detective/assets/l3_p2_parish_church_font_interior.jpg',
-      imgStyle: 'object-fit: cover; object-position: center 40%;',
+      image: '/units/ks2_local_history_detective/assets/l3_src_b_parish_register_baptisms_marriages.jpg',
+      imgStyle: 'object-fit: cover; object-position: left center;',
     },
     {
       term: 'Turnpike',

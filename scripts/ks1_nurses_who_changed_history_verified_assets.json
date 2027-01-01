@@ -597,7 +597,22 @@
       "height": 1280,
       "source_title": "modern_hospital_ward_clean.jpg",
       "bytes": 185466
+    },
+    {
+      "file": "scutari_barracks_simpson_1856.jpg",
+      "asset_path": "/units/ks1_nurses_who_changed_history/assets/scutari_barracks_simpson_1856.jpg",
+      "wikimedia_title": "File:Crimean War, Scutari; hospital and cemetery. Coloured lithog Wellcome V0015445.jpg",
+      "source_title": "Crimean War, Scutari; hospital and cemetery. Coloured lithog Wellcome V0015445",
+      "creator": "Unknown",
+      "repository": "Wikimedia Commons",
+      "license": "CC BY 4.0",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ACrimean_War%2C_Scutari%3B_hospital_and_cemetery._Coloured_lithog_Wellcome_V0015445.jpg",
+      "width": 1280,
+      "height": 925,
+      "verified_era": "1856",
+      "verified_visual_notes": "Coloured 1856 daylight lithograph by William Simpson showing Scutari Barracks Hospital across the hillside overlooking the Bosphorus and cemetery."
     }
   ],
-  "count": 30
+  "count": 33
 }
