@@ -12,15 +12,13 @@ import { isUnitAllowedForSchool, isGamesHubEnabledForSchool } from './engine/sch
 import { isKs2ActiveContext } from './utils/ks2_mode.js';
 import { isKs1ActiveContext } from './utils/ks1_mode.js';
 import { getCanonicalUnitTitle, getShortUnitTitle } from './data/unit_titles.js';
-import { MUSEUM_SPOTLIGHT_META } from './data/museum_v2/spotlight_meta.js';
-import { getAssetUrl } from './engine/assets.js';
-import { getGalleryCuratorStamps } from './engine/museum_archive.js';
 import {
-  ALL_PILOT_UNIT_IDS,
-  getAllExhibitIds,
-  getUnitRelicCollection,
-  isMuseumExcludedUnit,
-} from './data/unit_relics.js';
+  MUSEUM_SPOTLIGHT_META,
+  MUSEUM_SPOTLIGHT_UNITS,
+  MUSEUM_TOTAL_EXHIBIT_COUNT,
+  MUSEUM_TOTAL_UNIT_COUNT,
+} from './data/museum_v2/spotlight_meta.js';
+import { getAssetUrl } from './engine/assets.js';
 import { isLessonDone, getManualDoneMap } from './engine/lesson_progress.js';
 
 const STORAGE_PINNED_UNITS = 'hh_pinned_units';
@@ -437,7 +435,7 @@ function attachDialogLightDismissFallback(dialogEl) {
 function getCourseThumbMeta(uId, liveUnit = {}) {
   const rawThumb = liveUnit.homepage_background || liveUnit.cover_image || '';
   const fullThumbUrl = rawThumb ? getAssetUrl(rawThumb, uId) : '';
-  const thumbUrl = fullThumbUrl ? getAssetUrl(`/images/thumbs/${uId}.webp`, uId) : '';
+  const thumbUrl = fullThumbUrl ? getAssetUrl(`/images/thumbs/${uId}.webp?v=2`, uId) : '';
   const posFallbacks = {
     the_shoah: 'center 20%',
     monarchy_religion_power: 'center 12%',
@@ -1212,17 +1210,17 @@ const museumSpotlightIdxByScope = { std: null, ks2: null };
 
 function getMuseumSpotlightPool(ks2Only = false) {
   const unitCols = [];
-  for (const uid of ALL_PILOT_UNIT_IDS) {
-    if (isMuseumExcludedUnit(uid)) continue;
+  for (const col of MUSEUM_SPOTLIGHT_UNITS) {
+    const uid = col.unitId;
+    if (!uid) continue;
     if (ks2Only && !String(uid).startsWith('ks2_')) continue;
     if (!isUnitAllowedForSchool(uid)) continue;
-    const col = getUnitRelicCollection(uid);
-    if (!col || !Array.isArray(col.exhibits) || col.exhibits.length === 0) continue;
+    if (!Array.isArray(col.exhibits) || col.exhibits.length === 0) continue;
     const eligible = col.exhibits.filter(
       (ex) => ex && ex.id && ex.image && !SOLEMN_MUSEUM_SPOTLIGHT_IDS.has(ex.id),
     );
     if (eligible.length > 0) {
-      unitCols.push({ unitId: uid, unitTitle: col.title || uid, exhibits: eligible });
+      unitCols.push({ unitId: uid, title: col.title || uid, unitTitle: col.title || uid, exhibits: eligible });
     }
   }
   // Round-robin interleave across units so consecutive clicks span eras and themes
@@ -1239,7 +1237,7 @@ function getMuseumSpotlightPool(ks2Only = false) {
         name: ex.name || 'Historical Object',
         date: ex.date || '',
         image: ex.image,
-        hook: String(MUSEUM_SPOTLIGHT_META[ex.id]?.hook || ex.whyItMatters || ex.mysteryPrompt || '').trim(),
+        hook: String(MUSEUM_SPOTLIGHT_META[ex.id]?.hook || ex.hook || '').trim(),
       });
     }
   }
@@ -1250,8 +1248,8 @@ export function renderHomepageMuseumSpotlightHtml({ ks2Only = false } = {}) {
   const scopeKey = ks2Only ? 'ks2' : 'std';
   const { pool, unitCount } = getMuseumSpotlightPool(ks2Only);
   if (!pool.length) {
-    const museumTotalObjects = getAllExhibitIds().length;
-    const museumTotalUnits = ALL_PILOT_UNIT_IDS.length;
+    const museumTotalObjects = MUSEUM_TOTAL_EXHIBIT_COUNT;
+    const museumTotalUnits = MUSEUM_TOTAL_UNIT_COUNT;
     return `
       <div class="hh-rail-card hh-rail-progress" id="hh-rail-progress" data-ks2-only="${ks2Only ? '1' : '0'}">
         <div class="hh-rail-card-head">

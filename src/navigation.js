@@ -21,9 +21,8 @@ import {
 } from './views.js'; // Trigger HMR
 import { isStaffModeActive, getUnitCatalogEntry } from './data/unit_resources_catalog.js';
 import { hasVerifiedStaffSession } from './engine/staff_auth.js';
-import { getUnitRelicCollection, isMuseumExcludedUnit } from './data/unit_relics.js';
+import { MUSEUM_UNIT_EXHIBIT_IDS } from './data/museum_v2/spotlight_meta.js';
 import { getStepIntoForUnit } from './data/step_into_catalog.js';
-import { getUnitCabinetProgress } from './engine/museum_archive.js';
 import { isPeopleStudioV2Unit, isSolemnPeopleUnit } from './people_v2_data.js';
 import { isKs2PortalSession, hasOnlyKs2PinnedUnits } from './utils/ks2_mode.js';
 import { isKs1UnitId, isKs1PortalSession, hasOnlyKs1PinnedUnits } from './utils/ks1_mode.js';
@@ -1521,6 +1520,86 @@ function routeFocusToMainContent() {
   }
 }
 
+function getLightweightUnitMuseumProgress(unitId) {
+  const exhibitIds = unitId && unitId !== 'the_shoah' ? MUSEUM_UNIT_EXHIBIT_IDS[unitId] : null;
+  if (!Array.isArray(exhibitIds) || exhibitIds.length === 0) {
+    return { hasCollection: false, unlockedCount: 0, total: 0 };
+  }
+  let unlockedCount = 0;
+  try {
+    const raw = JSON.parse(localStorage.getItem('hh_unit_museum_v1') || 'null');
+    if (raw && typeof raw === 'object') {
+      const unlockedSet = new Set([
+        ...(Array.isArray(raw.cloudIds) ? raw.cloudIds : []),
+        ...(Array.isArray(raw.byUnit?.[unitId]?.unlockedIds) ? raw.byUnit[unitId].unlockedIds : []),
+      ]);
+      for (const id of exhibitIds) {
+        if (unlockedSet.has(id)) unlockedCount++;
+      }
+    }
+  } catch (_) {}
+  return { hasCollection: true, unlockedCount, total: exhibitIds.length };
+}
+
+async function prewarmSwitchViewDependencies(viewName, param = null, options = {}) {
+  const rawView = (viewName || '').toLowerCase().trim();
+  const baseUnit =
+    typeof param === 'string' && param.includes(':') ? param.split(':')[0] : param;
+  const targetUnit =
+    (baseUnit && baseUnit !== 'all' && baseUnit !== 'ALL' ? baseUnit : null) ||
+    state.selectedUnitId ||
+    (typeof window !== 'undefined' ? window.currentUnitId : null) ||
+    null;
+
+  const tasks = [];
+  if (rawView === 'schools' || rawView === 'for-schools' || rawView === 'departments') {
+    tasks.push(import('./schools_showcase.js'));
+  } else if (rawView === 'planner' || rawView === 'ks3-planner' || rawView === 'ks3-gcse-planner') {
+    tasks.push(import('./ks3_pathway_planner.js'));
+  } else if (rawView === 'recaps' || rawView === '1-min-recaps' || rawView === 'rapid-recaps') {
+    tasks.push(import('./rapid_recaps_hub.js'));
+  } else if (rawView === 'escape-rooms' || rawView === 'escape-room') {
+    tasks.push(import('./escape_rooms_gallery.js'));
+  } else if (
+    rawView === 'research-labs' ||
+    rawView === 'evidence-audit' ||
+    rawView === 'historians-cut' ||
+    rawView === 'cross-archive'
+  ) {
+    tasks.push(import('./research_labs_gallery.js'));
+  } else if (rawView === 'library' || rawView === 'reading-room') {
+    tasks.push(import('./library_hub.js'));
+  } else if (rawView === 'step-into' || rawView === 'stepinto') {
+    tasks.push(import('./step_into_gallery.js'));
+  } else if (rawView === 'museum' || rawView === 'artifacts' || rawView === 'artefacts') {
+    tasks.push(import('./engine/museum_v2.js'));
+    if (baseUnit && baseUnit !== 'ALL' && baseUnit !== 'all') {
+      tasks.push(ensureUnitLoaded(baseUnit));
+    }
+  } else if (rawView === 'arcade') {
+    tasks.push(import('./arcade_zone.js'));
+    tasks.push(ensureUnitLoaded(targetUnit || 'edexcel_medicine'));
+  } else if (rawView === 'exam-trainer' || rawView === 'exam' || rawView === 'gcse-tracker' || rawView === 'spec-tracker') {
+    tasks.push(import('./gcse_exam_spec_hub.js'));
+    tasks.push(ensureUnitLoaded(targetUnit || 'cme_new'));
+  } else if (rawView === 'lessons' || rawView === 'lesson' || rawView === 'unit') {
+    const u = targetUnit || 'edexcel_medicine';
+    tasks.push(ensureUnitLoaded(u));
+    if (options && (typeof options.lessonIndex === 'number' || options.lessonId)) {
+      tasks.push(import('./engine/lesson_renderer.js'));
+    }
+  } else if (
+    targetUnit &&
+    ['interactive', 'quiz', 'timeline', 'mindmap', 'individuals', 'mock-exams', 'exam-practice', 'reading', 'guided-reading', 'marking', 'answers', 'reader', 'textbook-reader'].includes(rawView)
+  ) {
+    tasks.push(ensureUnitLoaded(targetUnit));
+  }
+
+  if (tasks.length > 0) {
+    await Promise.allSettled(tasks);
+  }
+}
+
 export async function switchView(viewName, param = null, skipHistory = false, options = {}) {
   // Gracefully handle calls passing options object as 3rd parameter
   if (typeof skipHistory === 'object' && skipHistory !== null) {
@@ -1529,7 +1608,10 @@ export async function switchView(viewName, param = null, skipHistory = false, op
   }
 
   const curtain = typeof document !== 'undefined' ? document.getElementById('page-curtain') : null;
-  const isInitialCurtainUp = Boolean(curtain && !curtain.classList.contains('hidden'));
+  const isInitialCurtainUp = Boolean(
+    (curtain && !curtain.classList.contains('hidden')) ||
+      (typeof window !== 'undefined' && !window.__hhInitialRenderComplete),
+  );
   const prefersReducedMotion =
     typeof window !== 'undefined' &&
     typeof window.matchMedia === 'function' &&
@@ -1548,6 +1630,10 @@ export async function switchView(viewName, param = null, skipHistory = false, op
     }
     return;
   }
+
+  // Pre-warm lazy route chunks and unit JSON before snapshotting so View Transitions
+  // never freeze the old view on screen across network I/O.
+  await prewarmSwitchViewDependencies(viewName, param, options);
 
   if (document.activeViewTransition && typeof document.activeViewTransition.skipTransition === 'function') {
     try {
@@ -1972,9 +2058,9 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
         m.style.display = 'none';
       }
     });
-    // Keep the initial loading curtain up while an async view (e.g. Department Portal) replaces the SEO shell;
-    // main.js lifts #page-curtain on the next paint frame right after await switchView() finishes.
-    if (!document.querySelector('#main-content .seo-prerender-directory')) {
+    // Keep the initial loading curtain up across all routes until main.js finishes the initial view render;
+    // on subsequent post-boot navigations (__hhInitialRenderComplete === true), ensure it stays hidden.
+    if (typeof window !== 'undefined' && window.__hhInitialRenderComplete) {
       document.getElementById('page-curtain')?.classList.add('hidden');
     }
     document.querySelector('.sidebar-overlay')?.classList.remove('active');
@@ -2703,7 +2789,6 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
     if (options?.openCinemaDrawer && typeof window.getInfographicsManifest === 'function') {
       await window.getInfographicsManifest();
     }
-    await renderLessonsView();
     let targetLessonIdx =
       options && typeof options.lessonIndex === 'number' ? options.lessonIndex : null;
     if (targetLessonIdx === null && options?.lessonId) {
@@ -2713,11 +2798,18 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
       const foundIdx = uLessons.findIndex((l) => l && l.id === options.lessonId);
       if (foundIdx >= 0) targetLessonIdx = foundIdx;
     }
+    await renderLessonsView(
+      targetLessonIdx !== null && targetLessonIdx >= 0
+        ? { initialLessonIndex: targetLessonIdx }
+        : {},
+    );
     if (targetLessonIdx !== null && targetLessonIdx >= 0) {
-      if (typeof window.viewLessonDetail === 'function') {
-        await window.viewLessonDetail(targetLessonIdx, null, true);
-      } else if (typeof window.renderLessonByIndex === 'function') {
-        await window.renderLessonByIndex(targetLessonIdx, true);
+      if (window.currentLessonIndex !== targetLessonIdx) {
+        if (typeof window.viewLessonDetail === 'function') {
+          await window.viewLessonDetail(targetLessonIdx, null, true);
+        } else if (typeof window.renderLessonByIndex === 'function') {
+          await window.renderLessonByIndex(targetLessonIdx, true);
+        }
       }
       window.hhRecordLastLesson?.({
         unitId: targetUnit,
@@ -3610,12 +3702,12 @@ function updateSidebarForUnit(unitId, unitData = {}) {
   const urlParamsMuseum =
     typeof window !== 'undefined' ? new URLSearchParams(window.location.search) : null;
   const isClassicMuseumV1 = urlParamsMuseum?.get('museum') === 'v1';
+  const mProg = unitId ? getLightweightUnitMuseumProgress(unitId) : { hasCollection: false, unlockedCount: 0, total: 0 };
   const showUnitMuseum = Boolean(
     !isLocked &&
       !isKs1UnitNav &&
       unitId &&
-      ((!isClassicMuseumV1 && unitId === 'the_shoah') ||
-        (!isMuseumExcludedUnit(unitId) && getUnitRelicCollection(unitId))),
+      ((!isClassicMuseumV1 && unitId === 'the_shoah') || mProg.hasCollection),
   );
   if (navUnitMuseum) {
     if (showUnitMuseum) {
@@ -3625,14 +3717,11 @@ function updateSidebarForUnit(unitId, unitData = {}) {
           countEl.setAttribute('data-museum-unit', 'the_shoah');
           countEl.textContent = '';
         }
-      } else {
-        const mProg = getUnitCabinetProgress(unitId);
-        if (countEl && mProg.collection) {
-          countEl.setAttribute('data-museum-unit', unitId);
-          countEl.textContent = isClassicMuseumV1
-            ? `(${mProg.unlockedCount}/${mProg.total})`
-            : `(${mProg.total})`;
-        }
+      } else if (countEl && mProg.hasCollection) {
+        countEl.setAttribute('data-museum-unit', unitId);
+        countEl.textContent = isClassicMuseumV1
+          ? `(${mProg.unlockedCount}/${mProg.total})`
+          : `(${mProg.total})`;
       }
       navUnitMuseum.style.display = 'flex';
       navUnitMuseum.onclick = (e) => {

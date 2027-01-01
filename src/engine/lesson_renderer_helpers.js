@@ -4878,7 +4878,8 @@ export function renderLessonLaunchpad({
                   onclick="window.openStageQuestionsBoard && window.openStageQuestionsBoard()"
                   title="Project all ${stageQuestionCount} narrative questions on one calm smartboard screen with Hints, Sentence Starters &amp; Answers">
                   <i class="fa-solid fa-list-ol" aria-hidden="true"></i>
-                  <span>Project ${stageQuestionCount} Questions</span>
+                  <span class="lp-sq-lbl-full">Project ${stageQuestionCount} Questions</span>
+                  <span class="lp-sq-lbl-short" style="display: none">${stageQuestionCount} Qs</span>
                 </button>`
               : ''
           }

@@ -2583,6 +2583,14 @@ body.sen-mode .narrative-block span[style*="font-family: 'Playfair Display'"] {
   pointer-events: none;
 }
 
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+  }
+}
+
 .modal-overlay[style*="opacity: 0"],
 .modal-overlay[style*="opacity:0"] {
   pointer-events: none !important;
@@ -11165,6 +11173,58 @@ details.spotlight-drawer[open] summary i.fa-chevron-down {
 @media (max-width: 1120px) {
   #btn-copy-class-link .btn-text {
     display: none;
+  }
+}
+
+/* Medium desktop / split-screen laptop (933px–1260px): prevent header back button & breadcrumbs clipping */
+@media (min-width: 933px) and (max-width: 1260px) {
+  .app-header {
+    padding: 0 14px;
+    gap: 8px;
+  }
+
+  .header-left {
+    gap: 8px;
+    margin-right: 6px;
+  }
+
+  .app-header .back-btn {
+    padding: 5px 10px;
+    font-size: 0.78rem;
+    gap: 6px;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+
+  .header-search-bar {
+    min-width: 130px;
+    max-width: 175px;
+    padding: 5px 9px;
+  }
+}
+
+@media (min-width: 933px) and (max-width: 1140px) {
+  .app-header.has-back-btn #header-breadcrumbs {
+    display: none !important;
+  }
+
+  #btn-display-access .hh-da-desktop-lbl,
+  #btn-display-access .hh-da-desktop-icon {
+    display: none !important;
+  }
+
+  #btn-display-access .hh-da-mobile-lbl {
+    display: inline !important;
+    font-weight: 800;
+    font-size: 0.82rem;
+  }
+
+  #btn-header-teacher-tools .btn-text {
+    font-size: 0.75rem;
+  }
+
+  #btn-header-staff-toggle .btn-text {
+    font-size: 0.75rem;
   }
 }
 

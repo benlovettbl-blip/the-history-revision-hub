@@ -26,6 +26,7 @@ import { isStaffModeActive } from './data/unit_resources_catalog.js';
 import { syncContextualPostcardsLinks } from './data/postcards_helper.js';
 import {
   initSchoolConfig,
+  getActiveSchoolSlug,
   applySchoolBrandingAndNavGuards,
   ensureSchoolAccessGate,
   openSchoolCodeModal,
@@ -56,6 +57,9 @@ import './engine/device_privacy_portability.css';
 import { initDevicePrivacyPortability } from './engine/device_privacy_portability.js';
 import './rapid_map_player.js';
 initShareUtilsGlobals();
+if (typeof window !== 'undefined') {
+  window.__hhModuleBundleEvaluated = true;
+}
 
 // Silent one-time cleanup of retired Callsign, PIN, Rankings & online-chess localStorage keys
 (function scrubLegacyCallsignStorage() {
@@ -154,26 +158,6 @@ if (typeof window !== 'undefined') {
     const mod = await import('./aqa_historic_environment.js');
     return mod.openAqaHistoricEnvironmentModal(config);
   };
-  // Auto-recover stale Safari/PWA tabs if a deploy rotates lazy Vite chunk hashes (never reload while offline!)
-  window.addEventListener('vite:preloadError', (event) => {
-    try {
-      if (typeof navigator !== 'undefined' && navigator.onLine === false) {
-        event.preventDefault?.();
-        return;
-      }
-      if (typeof window.__hhTriggerBootRecovery === 'function') {
-        event.preventDefault?.();
-        window.__hhTriggerBootRecovery('vite-preload');
-        return;
-      }
-      const lastReload = Number(sessionStorage.getItem('hh_preload_reload_ts') || 0);
-      if (Date.now() - lastReload > 15000) {
-        event.preventDefault?.();
-        sessionStorage.setItem('hh_preload_reload_ts', String(Date.now()));
-        window.location.reload();
-      }
-    } catch (e) {}
-  });
 }
 
 function purgeGDPRHistoricalCache() {
@@ -666,10 +650,26 @@ const bootHistoryHubApp = async () => {
     bootUrlParams.get('unit') ||
     (preseededReadingRoute && preseededReadingRoute.unitId) ||
     resolveUnitIdFromPathname(window.location.pathname);
-  const bootTargetUnit = rawBootUnit ? String(rawBootUnit).split(':')[0] : null;
+  const rawBootUnitBase = rawBootUnit ? String(rawBootUnit).split(':')[0] : null;
+  const bootTargetUnit =
+    rawBootUnitBase && rawBootUnitBase.toLowerCase() !== 'all' ? rawBootUnitBase : null;
+
+  const activeBootSchoolSlug = getActiveSchoolSlug();
+  const shouldBlockOnSchoolConfig = activeBootSchoolSlug && activeBootSchoolSlug !== 'default';
+  if (!shouldBlockOnSchoolConfig) {
+    initSchoolConfig('default')
+      .then((cfg) => {
+        applySchoolBrandingAndNavGuards();
+        ensureSchoolAccessGate();
+        if (Array.isArray(cfg?.enabledUnits) && state.currentView === 'dashboard') {
+          switchView('dashboard', null, true, { skipTransition: true });
+        }
+      })
+      .catch(() => {});
+  }
 
   await Promise.all([
-    initSchoolConfig(),
+    shouldBlockOnSchoolConfig ? initSchoolConfig(activeBootSchoolSlug) : Promise.resolve(),
     loadDatabaseIndex(),
     bootTargetUnit ? ensureUnitLoaded(bootTargetUnit) : Promise.resolve(),
     bootTargetUnit ? import('./engine/lesson_renderer.js') : Promise.resolve(),
@@ -1195,6 +1195,17 @@ const bootHistoryHubApp = async () => {
     });
   } else if (['mock-review', 'mock_review', 'mock-feedback'].includes(initialRawView)) {
     await switchView(view, unit, true, { initialTab: 'review' });
+  } else if (view === 'lessons' && initialLesson !== null && !eqParam) {
+    const preloadedUnitData =
+      (unit && state.db && state.db[unit] && (state.db[unit].data || state.db[unit])) ||
+      window.currentUnitData ||
+      (window.appStore && window.appStore.state && window.appStore.state.activeUnitData) ||
+      null;
+    const preResolved = resolveLessonTarget(initialLesson, preloadedUnitData);
+    await switchView('lessons', unit, true, {
+      ...(wantsCinemaDrawer ? { openCinemaDrawer: true } : {}),
+      ...(preResolved.index >= 0 ? { lessonIndex: preResolved.index } : {}),
+    });
   } else if (wantsCinemaDrawer && view === 'lessons' && unit) {
     await switchView(view, unit, true, { openCinemaDrawer: true });
   } else {
@@ -1842,6 +1853,7 @@ const bootHistoryHubApp = async () => {
 
   // Lift the loading curtain on the very next paint frame once initial view is rendered
   requestAnimationFrame(() => {
+    window.__hhInitialRenderComplete = true;
     const curtain = document.getElementById('page-curtain');
     if (curtain) {
       curtain.classList.add('hidden');
