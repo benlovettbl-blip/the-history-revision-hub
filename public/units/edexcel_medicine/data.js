@@ -22313,7 +22313,7 @@ export default {
           "dates": "1853–1871",
           "question": "Why did making vaccination compulsory spark fierce public protests?",
           "questionHeading": "Why did making vaccination compulsory spark fierce public protests?",
-          "prose_hash": "21a8c7b241"
+          "prose_hash": "1f771b3f9a"
         }
       ],
       "causal_domino_spine": {
@@ -22383,7 +22383,7 @@ export default {
             "desc": "Parliament made infant vaccination compulsory in 1853 and introduced strict fines for non-compliance in 1867, sparking the mass Anti-Vaccination League in Leicester and London.",
             "connective": "Despite fierce civil liberties protests, enforced infant vaccination crushed national smallpox death rates from over 40,000 per decade to virtually zero, proving the power of preventive state health policy.",
             "question": "Why did making vaccination compulsory spark fierce public protests?",
-            "prose_hash": "21a8c7b241"
+            "prose_hash": "1f771b3f9a"
           }
         ]
       },
@@ -33609,7 +33609,7 @@ export default {
           "dates": "1945–1948",
           "question": "How did Bevan compromise to persuade resistant doctors?",
           "questionHeading": "How did Bevan compromise to persuade resistant doctors?",
-          "prose_hash": "c21a375877"
+          "prose_hash": "636fb6f73d"
         },
         {
           "step": 5,
@@ -33699,7 +33699,7 @@ export default {
             "desc": "Minister of Health Aneurin Bevan overcame fierce resistance from the British Medical Association by famously \"stuffing their mouths with gold\"—allowing senior hospital consultants to maintain private practice beds.",
             "connective": "Launched the National Health Service on 5 July 1948 at Park Hospital Manchester, nationalising 2,688 hospitals and guaranteeing healthcare free at the point of clinical delivery funded by direct taxation.",
             "question": "How did Bevan compromise to persuade resistant doctors?",
-            "prose_hash": "c21a375877"
+            "prose_hash": "636fb6f73d"
           },
           {
             "step": 5,
@@ -49456,7 +49456,7 @@ export default {
           "questionHeading": "How did the tubed pedicle technique prevent skin grafts from rotting and dying?",
           "para_ref": "[5.1–5.2]",
           "paraRef": "[5.1–5.2]",
-          "prose_hash": "5ad659c690"
+          "prose_hash": "1d6ace56cf"
         }
       ],
       "causal_domino_spine": {
@@ -49526,7 +49526,7 @@ export default {
             "desc": "New Zealand surgeon Harold Gillies established a specialised facial reconstruction hospital at Queen’s Hospital, Sidcup, in 1917 to rebuild jaws and faces destroyed by bullet fire and shrapnel.",
             "connective": "Invented the \"tubed pedicle\" graft, rolling skin into living tubes connected to the chest to preserve blood supply until the new facial graft established its own circulation, completing over 11,000 pioneering plastic operations.",
             "question": "How did the tubed pedicle technique prevent skin grafts from rotting and dying?",
-            "prose_hash": "5ad659c690"
+            "prose_hash": "1d6ace56cf"
           }
         ]
       },

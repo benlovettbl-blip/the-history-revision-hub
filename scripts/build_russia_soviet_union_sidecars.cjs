@@ -409,52 +409,149 @@ function buildTimeline() {
   };
 }
 
-function buildStageAnswers() {
+function deriveFallbackHint(text, usedSet, fallbackLabel) {
+  const STOP_START = new Set(['the', 'a', 'an', 'in', 'on', 'at', 'by', 'as', 'to', 'of', 'for', 'with', 'from', 'and', 'or', 'yet', 'while', 'when', 'after', 'before', 'across', 'under', 'during', 'between', 'through', 'following']);
+  const STOP_END = new Set(['the', 'a', 'an', 'and', 'or', 'of', 'to', 'with', 'by', 'toward', 'towards', 'into', 'from', 'for', 'in', 'on', 'at', 'as']);
+  const cleaned = stripParens(stripHtmlNormalized(text))
+    .replace(/[“”"'`]/g, '')
+    .replace(/[—–]/g, ' ')
+    .replace(/&/g, 'and');
+  const rawWords = cleaned
+    .split(/\s+/)
+    .map((w) => w.replace(/^[^A-Za-z0-9]+|[^A-Za-z0-9%]+$/g, ''))
+    .filter(Boolean);
+  let words = rawWords.slice();
+  while (words.length > 3 && STOP_START.has(words[0].toLowerCase())) {
+    words.shift();
+  }
+  const buildCandidate = (slice) => {
+    const out = slice.slice(0, 4);
+    while (out.length > 2 && STOP_END.has(out[out.length - 1].toLowerCase())) {
+      out.pop();
+    }
+    if (out.length === 0) return '';
+    const joined = out.join(' ');
+    return joined.charAt(0).toUpperCase() + joined.slice(1);
+  };
+  let cand = buildCandidate(words);
+  if (!cand || /^\d{3,4}(\s*[–-]\s*\d{2,4})?$/.test(cand) || usedSet.has(cand.toLowerCase())) {
+    for (let offset = 1; offset + 2 <= rawWords.length; offset++) {
+      const alt = buildCandidate(rawWords.slice(offset));
+      if (alt && !/^\d{3,4}(\s*[–-]\s*\d{2,4})?$/.test(alt) && !usedSet.has(alt.toLowerCase())) {
+        cand = alt;
+        break;
+      }
+    }
+  }
+  if (!cand || usedSet.has(cand.toLowerCase())) {
+    const fb = stripParens(fallbackLabel || 'Key historical shift').split(/\s+/).slice(0, 4).join(' ');
+    cand = fb;
+  }
+  usedSet.add(cand.toLowerCase());
+  return cand;
+}
+
+function buildStageAnswers(existingPath) {
+  let existingBank = null;
+  if (existingPath && fs.existsSync(existingPath)) {
+    try {
+      existingBank = JSON.parse(fs.readFileSync(existingPath, 'utf8'));
+    } catch (_) {
+      existingBank = null;
+    }
+  }
+
   const stemPatterns = [
-    (st, terms) => [
+    (st) => [
       { badge: 'CAUSAL TRIGGER', stem: `In ${stripParens(st.date)}, __________ helped trigger __________.` },
-      { badge: 'CORE MECHANISM', stem: `Authorities or rivals responded via __________ rather than __________.` },
-      { badge: 'HISTORICAL SIGNIFICANCE', stem: `Ultimately, __________ altered Russia because __________.` },
+      { badge: 'HOW IT WORKED', stem: `Authorities or rivals responded via __________ rather than __________.` },
+      { badge: 'WHY IT MATTERED', stem: `Ultimately, __________ altered Russia because __________.` },
     ],
-    (st, terms) => [
+    (st) => [
       { badge: 'KEY ACTOR MOVE', stem: `${stripParens(st.actor)} drove events forward by __________.` },
       { badge: 'PRESSURE POINT', stem: `Ordinary citizens reacted sharply when __________ threatened __________.` },
       { badge: 'CONSEQUENCE', stem: `By closing this stage, __________ left opponents __________.` },
     ],
-    (st, terms) => [
+    () => [
       { badge: 'EVIDENCE CHECK', stem: `Concrete proof from this stage shows __________ reaching __________.` },
       { badge: 'CONTRASTING VIEW', stem: `Unlike earlier promises of __________, state actions enforced __________.` },
       { badge: 'NEXT LINK', stem: `As a result, tensions pushed Russia directly toward __________.` },
     ],
   ];
 
+  const isGenericHint = (h) => /^(?:period context|causal bridge|key point \d+|key outcome)$/i.test(String(h || '').trim());
+
   const lessonsOut = {};
   UNIT.lessons.forEach((l, lIdx) => {
     const raw = ALL_RAW[lIdx];
+    const existingStages = (existingBank && existingBank.lessons && existingBank.lessons[l.id]) || [];
     lessonsOut[l.id] = l.stages_data
       ? l.stages_data
       : l.workbook_stages.map((ws, sIdx) => {
           const st = raw.stages[sIdx];
           const nb = l.narrative_blocks[sIdx];
+          const liveProseHash = computeHash(nb.text);
+          const liveProseFp = quickFingerprint(nb.text);
+          const liveQHash = computeHash(ws.question);
+          const prev = existingStages.find((x) => Number(x.stage) === sIdx + 1) || existingStages[sIdx];
+
+          // Preserve curated stage entries whenever prose and question hashes still match
+          if (
+            prev &&
+            prev.prose_hash === liveProseHash &&
+            prev.question_hash === liveQHash &&
+            Array.isArray(prev.passage) &&
+            prev.passage.length > 0 &&
+            Array.isArray(prev.context) &&
+            prev.context.every((c) => c && c.hint && !isGenericHint(c.hint))
+          ) {
+            return {
+              ...prev,
+              stage: sIdx + 1,
+              prose_hash: liveProseHash,
+              prose_fp: liveProseFp,
+              question_hash: liveQHash,
+            };
+          }
+
+          const usedHints = new Set();
           const sents = stripHtmlNormalized(nb.text)
             .split(/(?<=[.!?])\s+/)
             .filter(Boolean);
-          const cleanBullets = sents.slice(0, 4).map((sent, bi) => ({
-            hint: stripParens(ws.bullets[bi % Math.max(1, ws.bullets.length)] || st.title),
-            bullet: stripParens(sent),
-          }));
-          const ctxBullets = [
-            {
-              hint: 'Period Context',
-              bullet: stripParens(st.trigger),
-            },
-            {
-              hint: 'Causal Bridge',
-              bullet: stripParens(st.connective),
-            },
+          const cleanBullets = sents.slice(0, 4).map((sent, bi) => {
+            const prevItem = prev && Array.isArray(prev.passage) ? prev.passage[bi] : null;
+            const prevHint = prevItem && prevItem.hint && !isGenericHint(prevItem.hint) ? stripParens(prevItem.hint) : '';
+            const candidate =
+              prevHint && prevHint.split(/\s+/).length <= 4 && !usedHints.has(prevHint.toLowerCase())
+                ? prevHint
+                : deriveFallbackHint(sent, usedHints, st.title);
+            usedHints.add(candidate.toLowerCase());
+            return {
+              hint: candidate,
+              bullet: stripParens(sent),
+            };
+          });
+
+          const rawContextPairs = [
+            { bullet: stripParens(st.trigger), fallback: st.title },
+            { bullet: stripParens(st.connective), fallback: `${st.title} impact` },
           ];
+          const ctxBullets = rawContextPairs.map((pair, ci) => {
+            const prevCtx = prev && Array.isArray(prev.context) ? prev.context[ci] : null;
+            const prevHint = prevCtx && prevCtx.hint && !isGenericHint(prevCtx.hint) ? stripParens(prevCtx.hint) : '';
+            const candidate =
+              prevHint && prevHint.split(/\s+/).length <= 4 && !usedHints.has(prevHint.toLowerCase())
+                ? prevHint
+                : deriveFallbackHint(pair.bullet, usedHints, pair.fallback);
+            usedHints.add(candidate.toLowerCase());
+            return {
+              hint: candidate,
+              bullet: pair.bullet,
+            };
+          });
+
           const pat = stemPatterns[(lIdx + sIdx) % stemPatterns.length];
-          const stems = pat(st, ws.bullets).map((x) => ({
+          const stems = pat(st).map((x) => ({
             badge: stripParens(x.badge),
             stem: stripParens(x.stem),
           }));
@@ -464,17 +561,21 @@ function buildStageAnswers() {
             context: ctxBullets,
             stems,
             watch_out: stripParens(st.level_4),
-            prose_hash: computeHash(nb.text),
-            prose_fp: quickFingerprint(nb.text),
-            question_hash: computeHash(ws.question),
+            prose_hash: liveProseHash,
+            prose_fp: liveProseFp,
+            question_hash: liveQHash,
           };
         });
   });
 
-  return {
+  const out = {
     unit_id: 'russia_soviet_union',
     lessons: lessonsOut,
   };
+  if (existingBank && existingBank.plain_english_verified) {
+    out.plain_english_verified = true;
+  }
+  return out;
 }
 
 function buildTeacherGuidance() {
@@ -744,8 +845,8 @@ function main() {
   writeDualJson('teacher_guidance/russia_soviet_union.json', buildTeacherGuidance());
   writeDualJson('glossary/russia_soviet_union.json', buildGlossary());
 
-  const sa = buildStageAnswers();
   const saPath = path.join(ROOT, 'public', 'data', 'stage_answers', 'russia_soviet_union.json');
+  const sa = buildStageAnswers(saPath);
   fs.mkdirSync(path.dirname(saPath), { recursive: true });
   fs.writeFileSync(saPath, JSON.stringify(sa, null, 2) + '\n', 'utf8');
 

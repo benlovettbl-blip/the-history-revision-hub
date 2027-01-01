@@ -638,7 +638,7 @@
       },
       {
         "stage": 5,
-        "prose_hash": "15516adcc9",
+        "prose_hash": "0f4ccc3328",
         "question_hash": "29d6ff2039",
         "passage": [
           {
@@ -679,7 +679,7 @@
           }
         ],
         "watch_out": "Despite breakthroughs by Harvey and Hooke, 1665 doctors still blamed bad air—killing cats and dogs actually made rat-flea plague worse.",
-        "prose_fp": "2ac4ba71"
+        "prose_fp": "73ba41fd"
       }
     ],
     "lesson_4": [
@@ -1093,7 +1093,7 @@
       {
         "stage": 5,
         "prose_hash": "5a792659ec",
-        "question_hash": "431deb9e83",
+        "question_hash": "21ecae00db",
         "passage": [
           {
             "hint": "1867 vote and germ proof",

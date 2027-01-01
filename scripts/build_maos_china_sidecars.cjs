@@ -387,11 +387,21 @@ function buildTimeline() {
 }
 
 function buildStageAnswers() {
+  const existingPath = path.join(ROOT, 'public', 'data', 'stage_answers', 'maos_china.json');
+  let existingBank = null;
+  if (fs.existsSync(existingPath)) {
+    try {
+      existingBank = JSON.parse(fs.readFileSync(existingPath, 'utf8'));
+    } catch (_) {
+      existingBank = null;
+    }
+  }
+
   const stemPatterns = [
     (st) => [
       { badge: 'CAUSAL TRIGGER', stem: `During ${stripParens(st.date)}, __________ triggered __________.` },
-      { badge: 'CORE MECHANISM', stem: `Party leaders enforced __________ rather than __________.` },
-      { badge: 'HISTORICAL SIGNIFICANCE', stem: `Ultimately, __________ reshaped China because __________.` },
+      { badge: 'HOW IT WORKED', stem: `Party leaders enforced __________ rather than __________.` },
+      { badge: 'WHY IT MATTERED', stem: `Ultimately, __________ reshaped China because __________.` },
     ],
     (st) => [
       { badge: 'KEY ACTOR MOVE', stem: `${stripParens(st.actor || 'Mao and the CCP')} drove events forward by __________.` },
@@ -405,34 +415,110 @@ function buildStageAnswers() {
     ],
   ];
 
+  const badHintEndRx = /\s+(?:&|the|a|an|and|or|of|to|with|by|toward|towards|into|from)$/i;
+  const capHint = (raw, fallback) => {
+    let clean = stripParens(raw).replace(/^&\s*/, '').replace(/[.,;:!?]+$/, '').trim();
+    let words = clean.split(/\s+/).filter(Boolean).slice(0, 4);
+    let out = words.join(' ');
+    while (badHintEndRx.test(out) && words.length > 2) {
+      words = words.slice(0, -1);
+      out = words.join(' ');
+    }
+    if (!out || /^\d{3,4}(\s*[–-]\s*\d{2,4})?$/.test(out)) {
+      return stripParens(fallback || 'Key stage point').split(/\s+/).filter(Boolean).slice(0, 4).join(' ');
+    }
+    return out;
+  };
+
+  const deriveSentenceHint = (sent, fallback, usedSet) => {
+    const clean = stripParens(sent).replace(/["“”‘’]/g, '');
+    const stop = new Set(['the', 'and', 'for', 'that', 'with', 'from', 'this', 'were', 'was', 'into', 'over', 'after', 'before', 'while', 'which', 'their', 'they', 'when', 'also', 'more', 'most', 'only', 'very', 'could', 'would', 'instead', 'however', 'across', 'between', 'during', 'through', 'against', 'within', 'without', 'alongside', 'meanwhile']);
+    const tokens = clean.split(/\s+/).map((w) => w.replace(/^[^a-zA-Z0-9£$]+|[^a-zA-Z0-9%]+$/g, '')).filter(Boolean);
+    const keyWords = tokens.filter((w) => w.length >= 3 && !stop.has(w.toLowerCase()));
+    const candidates = [
+      capHint(keyWords.slice(0, 3).join(' '), fallback),
+      capHint(keyWords.slice(1, 4).join(' '), fallback),
+      capHint(keyWords.slice(-3).join(' '), fallback),
+      capHint(`${fallback} ${usedSet.size + 1}`, fallback),
+    ];
+    for (const cand of candidates) {
+      const k = cand.toLowerCase();
+      if (cand && !usedSet.has(k)) {
+        usedSet.add(k);
+        return cand;
+      }
+    }
+    const last = capHint(fallback, 'Historical clue');
+    usedSet.add(last.toLowerCase());
+    return last;
+  };
+
   const lessonsOut = {};
   UNIT.lessons.forEach((l, lIdx) => {
+    const existingLesson = existingBank && existingBank.lessons && existingBank.lessons[l.id];
     lessonsOut[l.id] = l.workbook_stages.map((ws, sIdx) => {
       const nb = l.narrative_blocks[sIdx];
+      const liveProseHash = computeHash(nb.text);
+      const liveProseFp = quickFingerprint(nb.text);
+      const liveQuestionHash = computeHash(ws.question);
+      const existingStage = Array.isArray(existingLesson)
+        ? existingLesson.find((st) => Number(st.stage) === sIdx + 1) || existingLesson[sIdx]
+        : null;
+
+      // Preserve curated plain-English stage answers when present
+      if (
+        existingStage &&
+        (existingBank.plain_english_verified || existingStage.curated) &&
+        Array.isArray(existingStage.passage) &&
+        existingStage.passage.length > 0 &&
+        Array.isArray(existingStage.context) &&
+        existingStage.context.length > 0
+      ) {
+        return {
+          ...existingStage,
+          stage: sIdx + 1,
+          prose_hash: liveProseHash,
+          prose_fp: liveProseFp,
+          question_hash: liveQuestionHash,
+        };
+      }
+
       const sents = stripHtmlNormalized(nb.text)
         .split(/(?<=[.!?])\s+/)
         .filter(Boolean);
       const triggerChunks = String(ws.trigger || '')
-        .split(/[,;&•]/)
+        .split(/(?<!\d),(?!\d)|[;&•]/)
         .map((s) => s.trim())
         .filter(Boolean);
-      const capHint = (raw) => {
-        const clean = stripParens(raw);
-        const words = clean.split(/\s+/).filter(Boolean);
-        return words.length <= 7 ? clean : words.slice(0, 6).join(' ');
-      };
-      const cleanBullets = sents.slice(0, 4).map((sent, bi) => ({
-        hint: capHint(triggerChunks[bi % Math.max(1, triggerChunks.length)] || ws.title),
-        bullet: stripParens(sent),
-      }));
+      const usedHints = new Set();
+      const cleanBullets = sents.slice(0, 4).map((sent, bi) => {
+        const rawChunk = bi < triggerChunks.length ? capHint(triggerChunks[bi], ws.title) : '';
+        let hint;
+        if (rawChunk && !usedHints.has(rawChunk.toLowerCase())) {
+          usedHints.add(rawChunk.toLowerCase());
+          hint = rawChunk;
+        } else {
+          hint = deriveSentenceHint(sent, ws.title, usedHints);
+        }
+        return {
+          hint,
+          bullet: stripParens(sent),
+        };
+      });
+
+      const triggerBullet = stripParens(ws.trigger);
+      const connectiveBullet = stripParens(ws.connective);
+      const ctx0Hint = deriveSentenceHint(ws.title || triggerBullet, 'Stage context', usedHints);
+      const nextStageTitle = (l.workbook_stages[sIdx + 1] && l.workbook_stages[sIdx + 1].title) || ws.title;
+      const ctx1Hint = deriveSentenceHint(connectiveBullet || nextStageTitle, nextStageTitle, usedHints);
       const ctxBullets = [
         {
-          hint: 'Period Context',
-          bullet: stripParens(ws.trigger),
+          hint: ctx0Hint,
+          bullet: triggerBullet,
         },
         {
-          hint: 'Causal Bridge',
-          bullet: stripParens(ws.connective),
+          hint: ctx1Hint,
+          bullet: connectiveBullet,
         },
       ];
       const pat = stemPatterns[(lIdx + sIdx) % stemPatterns.length];
@@ -447,17 +533,21 @@ function buildStageAnswers() {
         context: ctxBullets,
         stems,
         watch_out: stripParens(ws.level_4),
-        prose_hash: computeHash(nb.text),
-        prose_fp: quickFingerprint(nb.text),
-        question_hash: computeHash(ws.question),
+        prose_hash: liveProseHash,
+        prose_fp: liveProseFp,
+        question_hash: liveQuestionHash,
       };
     });
   });
 
-  return {
+  const out = {
     unit_id: 'maos_china',
     lessons: lessonsOut,
   };
+  if (existingBank && existingBank.plain_english_verified) {
+    out.plain_english_verified = true;
+  }
+  return out;
 }
 
 function buildTeacherGuidance() {

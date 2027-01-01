@@ -686,7 +686,7 @@
       {
         "stage": 1,
         "prose_hash": "aec98623e4",
-        "question_hash": "a5c7cc9064",
+        "question_hash": "0f7df8455f",
         "passage": [
           {
             "hint": "Stopping European war",
@@ -912,7 +912,7 @@
     "lesson_5": [
       {
         "stage": 1,
-        "prose_hash": "36245dfef6",
+        "prose_hash": "473fc5bdfa",
         "question_hash": "99ae0960a8",
         "passage": [
           {
@@ -953,7 +953,7 @@
           }
         ],
         "watch_out": "The Great Exhibition did not just display peaceful British inventions—its prized Koh-i-Noor diamond was taken by force after conquering Punjab.",
-        "prose_fp": "f59c8974"
+        "prose_fp": "401b9d24"
       },
       {
         "stage": 2,

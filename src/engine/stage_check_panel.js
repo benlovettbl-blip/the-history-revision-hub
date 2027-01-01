@@ -17,7 +17,7 @@ const stageAnswersCache = {};
 const stageAnswersInflight = {};
 
 const GENERIC_HINT_RX =
-  /^(?:Key point \d+|Key outcome|Opening fact|Key detail|Why it mattered|Key link|Point \d+|Fact \d+|Main point|Opening detail|Key reason)$/i;
+  /^(?:Key point \d+|Key outcome|Opening fact|Key detail|Why it mattered|Key link|Wider link|Period Context|Causal Bridge|Point \d+|Fact \d+|Main point|Opening detail|Key reason)$/i;
 const BOILERPLATE_WATCHOUT_RX = /^Link facts directly to the question:/i;
 
 function escHtml(str) {

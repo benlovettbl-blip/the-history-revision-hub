@@ -754,22 +754,95 @@ const handHints = {
   ],
 };
 
+const handContextHints = {
+  l1_iron_age_roman_voices: [
+    'Hillforts before Caesar’s tales',
+    'Local deals, Roman luxury',
+    'Lead curse tablets',
+    'Hiding wealth after 400',
+    'Texts beside buried metal',
+  ],
+  l2_kingdoms_faith_global_links: [
+    'Sutton Hoo reached Byzantium',
+    'Monastery Latin learning',
+    'Welsh and Pictish stones',
+    'Border bank, Baghdad coin',
+    'Breakup beside global trade',
+  ],
+  l3_alfred_aethelflaed_england: [
+    'Edington saved Wessex',
+    'Burghal Hidage and literacy',
+    'Wessex skipped Æthelflæd',
+    'Æthelstan’s northern victories',
+    'Walls, taxes, and alliances',
+  ],
+  l4_vikings_cnut_dark_ages_myth: [
+    'Tynwald and cultural mixing',
+    'Silver taxes and raids',
+    'Three realms, Christian law',
+    'Blood vs modern digs',
+    'Clues flip the verdict',
+  ],
+  l5_emma_godwin_prize_1066: [
+    'Mints built royal control',
+    'Emma’s Norman throne tie',
+    'Quarrel and rival promises',
+    'Edith’s book, childless king',
+    'Rich realm, empty throne',
+  ],
+};
+
+const stageAnswersPath = path.join(ROOT, 'public', 'data', 'stage_answers', 'pre_1066_britain.json');
+const PLACEHOLDER_HINT_RE = /^(?:Opening fact|Key detail|Why it mattered|Key link|Wider link|Key outcome|Key point \d+)$/i;
+const forceStageAnswers = process.argv.includes('--force-stage-answers');
+const existingStageAnswers =
+  !forceStageAnswers && fs.existsSync(stageAnswersPath)
+    ? JSON.parse(fs.readFileSync(stageAnswersPath, 'utf8'))
+    : null;
+
+function hasValidCuratedStage(entry) {
+  if (!entry || !Array.isArray(entry.passage) || entry.passage.length < 2) return false;
+  if (!Array.isArray(entry.stems) || entry.stems.length < 1) return false;
+  return ![...entry.passage, ...(entry.context || [])].some(
+    (item) => !item || !item.hint || PLACEHOLDER_HINT_RE.test(String(item.hint).trim())
+  );
+}
+
 lessons.forEach((lesson) => {
   const rows = handSpotlights[lesson.id];
   const hintRows = handHints[lesson.id];
+  const contextHints = handContextHints[lesson.id];
+  const existingRows =
+    existingStageAnswers &&
+    existingStageAnswers.lessons &&
+    Array.isArray(existingStageAnswers.lessons[lesson.id])
+      ? existingStageAnswers.lessons[lesson.id]
+      : [];
   stageAnswers.lessons[lesson.id] = lesson.narrative_blocks.map((blk, i) => {
+    const stageNum = i + 1;
+    const stageQ = lesson.workbook_stages[i].question;
+    const existing = existingRows.find((row) => Number(row.stage) === stageNum) || existingRows[i];
+    if (hasValidCuratedStage(existing)) {
+      return {
+        ...existing,
+        stage: stageNum,
+        curated: true,
+        prose_hash: computeHash10(blk.text),
+        prose_fp: quickFingerprint(blk.text),
+        question_hash: computeHash10(stageQ),
+      };
+    }
     const [b1, b2, b3] = rows[i];
     const [h1, h2, h3] = hintRows[i];
-    const stageQ = lesson.workbook_stages[i].question;
     return {
-      stage: i + 1,
+      stage: stageNum,
       passage: [
         { hint: h1, bullet: b1 },
         { hint: h2, bullet: b2 },
         { hint: h3, bullet: b3 },
       ],
       context: [
-        { hint: 'Key link', bullet: lesson.causal_domino_spine.stages[i].link },
+        { hint: contextHints[i], bullet: lesson.causal_domino_spine.stages[i].link },
       ],
       stems: [
         { badge: 'KEY CLUE', stem: `${lesson.workbook_stages[i].title} mattered in this enquiry because...` },
@@ -783,7 +856,7 @@ lessons.forEach((lesson) => {
   });
 });
 
-fs.writeFileSync(path.join(ROOT, 'public', 'data', 'stage_answers', 'pre_1066_britain.json'), JSON.stringify(stageAnswers, null, 2), 'utf8');
+fs.writeFileSync(stageAnswersPath, `${JSON.stringify(stageAnswers, null, 2)}\n`, 'utf8');
 console.log('✅ Wrote all 6 sidecars (scaffolding, glossary, teacher_guidance x2, timelines, mindmaps, stage_answers)');
 
 // =========================================================================

@@ -686,7 +686,7 @@
       {
         "stage": 1,
         "prose_hash": "1c705b334e",
-        "question_hash": "0b6270874e",
+        "question_hash": "f4cf27a816",
         "passage": [
           {
             "hint": "Seizing US property",
@@ -859,8 +859,8 @@
           }
         ],
         "watch_out": "The crisis did not end in a one-sided Soviet surrender. Kennedy secretly traded US Jupiter missiles in Turkey to secure peace.",
-        "prose_hash": "78f07ab741",
-        "prose_fp": "527497eb",
+        "prose_hash": "c3905af146",
+        "prose_fp": "f2d3ce1b",
         "question_hash": "f45df32f23"
       },
       {
@@ -912,7 +912,7 @@
     "lesson_5": [
       {
         "stage": 1,
-        "prose_hash": "b3d201d158",
+        "prose_hash": "32e1267748",
         "question_hash": "3b367eebc3",
         "passage": [
           {
@@ -953,7 +953,7 @@
           }
         ],
         "watch_out": "NSC-68 was a secret US strategy paper, not a treaty. It pushed America from European aid to huge global military spending.",
-        "prose_fp": "5b596f32"
+        "prose_fp": "da66ead9"
       },
       {
         "stage": 2,

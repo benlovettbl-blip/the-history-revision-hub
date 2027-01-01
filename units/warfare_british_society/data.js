@@ -732,7 +732,7 @@ window.unitData = {
           "trigger": "Infantry Dominance Over Cavalry, reshaping army ratios permanently.",
           "desc": "continuity & change • infantry • archers • cannon • social command",
           "connective": "Left infantry and archers numbering nearly four to one over nobles while social rank still ruled command.",
-          "prose_hash": "aa45c5584c"
+          "prose_hash": "fe56a276e6"
         }
       ],
       "causal_domino_spine": {
@@ -802,7 +802,7 @@ window.unitData = {
             "desc": "continuity & change • infantry • archers • cannon • social command",
             "connective": "Left infantry and archers numbering nearly four to one over nobles while social rank still ruled command.",
             "question": "How far had English warfare genuinely changed between 1250 and 1500?",
-            "prose_hash": "aa45c5584c"
+            "prose_hash": "fe56a276e6"
           }
         ]
       },
@@ -12640,7 +12640,7 @@ window.unitData = {
           "trigger": "Crimean Humiliation & Indian Mutiny, exposing poorly run amateur command.",
           "desc": "pre-Cardwell recruitment • purchase of commissions • flogging • 21-year service",
           "connective": "Kept redcoat conditions miserable while letting wealthy dukes buy officer ranks outright.",
-          "prose_hash": "df5a91565d"
+          "prose_hash": "db01d81bbe"
         },
         {
           "stage": 2,
@@ -12722,7 +12722,7 @@ window.unitData = {
             "desc": "pre-Cardwell recruitment • purchase of commissions • flogging • 21-year service",
             "connective": "Kept redcoat conditions miserable while letting wealthy dukes buy officer ranks outright.",
             "question": "Why did British recruitment and leadership face criticism before 1870?",
-            "prose_hash": "df5a91565d"
+            "prose_hash": "db01d81bbe"
           },
           {
             "step": 2,
