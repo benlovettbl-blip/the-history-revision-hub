@@ -435,7 +435,7 @@ async function renderEeeCustomPage(slot, pgNo, h) {
               <h3>First Permanent Playhouses (1576–87)</h3>
               <ul>
                 <li><b>1572 law:</b> Actors needed a nobleman&rsquo;s licence (e.g. Leicester&rsquo;s Men), pushing troupes into fixed venues.</li>
-                <li><b>Early theatres only:</b> James Burbage built <b>The Theatre (1576)</b>, then <b>The Curtain (1577)</b> &amp; <b>The Rose (1587)</b>.</li>
+                <li><b>Early theatres only:</b> James Burbage built <b>The Theatre (1576)</b>, followed by <b>The Curtain (1577)</b> &amp; Philip Henslowe&rsquo;s <b>The Rose (1587)</b>.</li>
                 <li><b>Mixed crowds (~2,000):</b> Standing pit <b>1p</b>; galleries higher prices; Puritans blamed plague, sin &amp; disorder.</li>
               </ul>
             </div>
@@ -663,7 +663,7 @@ async function renderEeeCustomPage(slot, pgNo, h) {
             <div class="cw-nc-b" style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:3px;">
               <div><b>&ldquo;Windows into men&rsquo;s souls&rdquo;</b><br><span style="color:#CBD5E1;font-size:8.9px;">Elizabeth I &mdash; avoiding harsh early Catholic hunts in the 1560s.</span></div>
               <div><b>&ldquo;Singeing the King&rsquo;s beard&rdquo;</b><br><span style="color:#CBD5E1;font-size:8.9px;">Drake (Apr 1587) &mdash; Cadiz raid burning ~30 ships &amp; barrel wood.</span></div>
-              <div><b>&ldquo;Heart and stomach of a king&rdquo;</b><br><span style="color:#CBD5E1;font-size:8.9px;">Tilbury (18 Aug 1588) &mdash; rallying 4,000 troops against Parma.</span></div>
+              <div><b>&ldquo;Heart and stomach of a king&rdquo;</b><br><span style="color:#CBD5E1;font-size:8.9px;">Tilbury (Aug 1588) &mdash; rallying 4,000 troops against Parma.</span></div>
             </div>
           </div>
 
@@ -997,6 +997,10 @@ async function renderEeeExamPages(h) {
               <b>Exact Names &amp; Dates</b>
               <p><i>17 July 1586</i>, <i>Gilbert Gifford</i>, <i>Thomas Phelippes</i>, <i>1585 Act</i> &amp; <i>Antwerp 1585</i>.</p>
             </div>
+            <div class="wm-call" style="--cc:${P.navy};--cw:#F8FAFC;">
+              <b>Level 3 vs Level 4</b>
+              <p>Stopping at <i>Babington + Foreign Threat</i> caps Q2 at <b>8/12</b>; Para 3 unlocks <b>11–12/12</b>.</p>
+            </div>
           </aside>
         </div>
 
@@ -1062,6 +1066,10 @@ async function renderEeeExamPages(h) {
             <div class="wm-call" style="--cc:#166534;--cw:#F0FDF4;">
               <b>Decisive Verdict</b>
               <p>Judges cause vs escalation (<i>&ldquo;fuel onto an existing fire&rdquo;</i>) instead of lazy &ldquo;all equal&rdquo; summary.</p>
+            </div>
+            <div class="wm-call" style="--cc:${P.navy};--cw:#F8FAFC;">
+              <b>Chronology Locked</b>
+              <p>May 1585 ship seizures came before Aug 1585 Nonsuch, Apr 1587 Cadiz &amp; Aug 1588 Armada.</p>
             </div>
           </aside>
         </div>
@@ -1272,7 +1280,7 @@ async function renderEeeExamPages(h) {
               <div class="wng-stem-top"><span class="wng-qpill" style="background:${col};">${esc(tag)}</span><span class="wng-qmeta">${esc(meta)}</span></div>
               <p class="wng-stem-txt" style="font-size:12.4px;line-height:1.46;margin-top:5px;">${esc(stem)}</p>
             `).join('')}
-            <div style="margin-top:10px;padding-top:7px;border-top:0.8px dashed #CBD5E1;font-size:8.9px;line-height:1.36;color:#475569;"><b style="color:${col};">Plan Tip:</b> ${gi === 0 ? 'Write 2 crisp sentences per box (~40–50 words) naming one distinct feature plus one exact Tudor law, venue, date or pastime.' : gi === 1 ? 'Beat the 2-bullet cap with a 3rd aspect: e.g. <i>1584/85 Bond &amp; Queen’s Safety Act</i> (Q2 #1) or <i>navigation charts &amp; Anglo-Spanish tension</i> (Q2 #2).' : 'Circle one clear line of argument before writing, then add a 3rd aspect: e.g. <i>1570 Papal Bull / Mary Stuart</i> (KT 1.3) or <i>late sailing, The Tiger &amp; Wingina</i> (KT 3.4).'}</div>
+            <div style="margin-top:10px;padding-top:7px;border-top:0.8px dashed #CBD5E1;font-size:8.9px;line-height:1.36;color:#475569;"><b style="color:${col};">Plan Tip:</b> ${gi === 0 ? 'Write 2 crisp sentences per box (~40–50 words) naming one distinct feature plus one exact Tudor law, venue, date or pastime.' : gi === 1 ? 'Beat the 2-bullet cap with a 3rd aspect: e.g. <i>1584/85 Bond &amp; Queen’s Safety Act</i> (Q2 #1) or <i>navigation charts &amp; Anglo-Spanish tension</i> (Q2 #2).' : 'Circle one clear line of argument before writing, then add a 3rd aspect: e.g. <i>Crucifix controversy or foreign Catholic powers, 1563–68</i> (KT 1.3) or <i>English prestige, poverty relief &amp; trade rivals</i> (KT 3.4).'}</div>
           </div>`).join('')}
 
         <div class="cw-navy-callout" style="padding:12px 15px;">
@@ -1472,9 +1480,10 @@ export const EEE_COLOUR_CONFIG = {
         .replace(/<tspan x="421\.2"/g, '<tspan x="429"');
     }
 
-    // M3 (p. 14): Bump sublabel/river sizes, nudge Solway Firth & longitude ticks clear of coast
+    // M3 (p. 14): Bump sublabel/river sizes, nudge Solway Firth & longitude ticks clear of coast, clarify Oct 68–Jan 69 inquiry
     if (p.includes('l4_mary_stuart_scotland_flight') || out.includes('Abdication, Escape')) {
       out = out
+        .replace(/5\. BOLTON CASTLE &amp; YORK INQUIRY \(OCT 1568\)/, '5. BOLTON CASTLE &amp; INQUIRY (OCT 68–JAN 69)')
         .replace(/\.ev-sub \{[^}]*\}/, ".ev-sub { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 9.0px; font-weight: 700; fill: #1e293b; paint-order: stroke fill; stroke: rgba(255,255,255,0.97); stroke-width: 3.3px; stroke-linejoin: round; }")
         .replace(/\.lbl-sub \{[^}]*\}/, ".lbl-sub { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 8.8px; font-weight: 700; fill: #1e293b; paint-order: stroke fill; stroke: rgba(255,255,255,0.97); stroke-width: 3.1px; stroke-linejoin: round; }")
         .replace(/\.riv-lbl \{[^}]*\}/, ".riv-lbl { font-family: Georgia, 'Times New Roman', serif; font-size: 9.6px; font-style: italic; font-weight: 700; fill: #0369a1; paint-order: stroke fill; stroke: rgba(255,255,255,0.96); stroke-width: 3.0px; stroke-linejoin: round; }")
@@ -1484,36 +1493,45 @@ export const EEE_COLOUR_CONFIG = {
         .replace(/y="72" text-anchor="middle">2°W/, 'y="65" text-anchor="middle">2°W');
     }
 
-    // M4 (p. 16): Bump sublabel/contextual sizes, nudge R. Tyne & Brancepeth clear of routes
+    // M4 (p. 16): Bump sublabel/contextual sizes, nudge R. Tyne, Brancepeth, Scotland & England clear of routes
     if (p.includes('l5_northern_earls_revolt') || out.includes('Revolt of the Northern Earls')) {
       out = out
         .replace(/\.ev-sub \{[^}]*\}/, ".ev-sub { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 9.2px; font-weight: 700; fill: #1e293b; paint-order: stroke fill; stroke: rgba(255,255,255,0.97); stroke-width: 3.4px; stroke-linejoin: round; }")
         .replace(/\.lbl-sub \{[^}]*\}/, ".lbl-sub { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 8.9px; font-weight: 700; fill: #1e293b; paint-order: stroke fill; stroke: rgba(255,255,255,0.97); stroke-width: 3.1px; stroke-linejoin: round; }")
         .replace(/\.riv-lbl \{[^}]*\}/, ".riv-lbl { font-family: Georgia, 'Times New Roman', serif; font-size: 9.5px; font-style: italic; font-weight: 700; fill: #0369a1; paint-order: stroke fill; stroke: rgba(255,255,255,0.96); stroke-width: 3.0px; stroke-linejoin: round; }")
+        .replace(/x="377\.1" y="128\.7"/, 'x="355" y="124"')
+        .replace(/<tspan x="377\.1"/g, '<tspan x="355"')
+        .replace(/x="540\.9" y="513\.8"/, 'x="480" y="516"')
+        .replace(/<tspan x="540\.9"/g, '<tspan x="480"')
         .replace(/x="509\.5" y="224\.5"/, 'x="484" y="228"')
-        .replace(/x="556\.1" y="279\.4"/, 'x="540" y="279.4"');
+        .replace(/x="556\.1" y="279\.4"/, 'x="536" y="279.4"');
     }
 
-    // M5 (p. 22): Nudge North Sea, English Channel, Edinburgh, Queen Elizabeth I + bump sublabel sizes
+    // M5 (p. 22): Nudge North Sea, English Channel, Edinburgh, Queen Elizabeth I, Sea Beggars, Santander + fix tautology
     if (p.includes('l8_spanish_armada_campaign') || out.includes('Defeat of the Spanish Armada')) {
       out = out
+        .replace(/Race-Built Broadsides Shatter Scattered Fleet/, 'Race-Built Broadsides Shatter Spanish Fleet')
         .replace(/\.ev-sub \{[^}]*\}/, ".ev-sub { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 9.2px; font-weight: 700; fill: #1e293b; paint-order: stroke fill; stroke: rgba(255,255,255,0.97); stroke-width: 3.4px; stroke-linejoin: round; }")
         .replace(/\.lbl-sub \{[^}]*\}/, ".lbl-sub { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 8.9px; font-weight: 700; fill: #1e293b; paint-order: stroke fill; stroke: rgba(255,255,255,0.97); stroke-width: 3.1px; stroke-linejoin: round; }")
         .replace(/x="608" y="246"/, 'x="644" y="228"')
         .replace(/x="530\.9" y="421\.3" text-anchor="middle" class="sea-lbl-sm" transform="rotate\(-12 530\.9 421\.3\)"/, 'x="492" y="427" text-anchor="middle" class="sea-lbl-sm" transform="rotate(-12 492 427)"')
         .replace(/x="529\.8" y="239\.5"/, 'x="518" y="236"')
         .replace(/x="558" y="294"/, 'x="542" y="292"')
-        .replace(/<tspan x="558"/g, '<tspan x="542"');
+        .replace(/<tspan x="558"/g, '<tspan x="542"')
+        .replace(/x="748" y="316"/, 'x="778" y="312"')
+        .replace(/<tspan x="748"/g, '<tspan x="778"')
+        .replace(/x="528\.5" y="597\.9"/, 'x="545" y="599"');
     }
 
-    // M6 (p. 29): Nudge Plymouth, Lisbon, BRAZIL clear of track + bump pin-sub/city-lbl + stronger halo
+    // M6 (p. 29): Nudge Plymouth, Lisbon, BRAZIL clear of track, sync Nova Albion red dot + bump pin-sub/city-lbl
     if (p.includes('l11_drake_circumnavigation') || out.includes('Circumnavigation of the Globe')) {
       out = out
+        .replace(/<circle cx="181\.9" cy="245\.8" r="4\.6" fill="#7c3aed"/, '<circle cx="181.9" cy="245.8" r="4.6" fill="#be123c"')
         .replace(/\.pin-sub \{[^}]*\}/, ".pin-sub { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 9.0px; font-weight: 700; fill: #1e293b; paint-order: stroke fill; stroke: rgba(255,255,255,0.98); stroke-width: 3.4px; stroke-linejoin: round; }")
         .replace(/\.city-lbl \{[^}]*\}/, ".city-lbl { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 9.2px; font-weight: 800; fill: #0f172a; paint-order: stroke fill; stroke: rgba(255,255,255,0.98); stroke-width: 3.3px; stroke-linejoin: round; }")
         .replace(/\.route-lbl-amber \{[^}]*\}/, ".route-lbl-amber { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 8.9px; font-weight: 800; fill: #92400e; paint-order: stroke fill; stroke: rgba(255,255,255,0.97); stroke-width: 3.2px; stroke-linejoin: round; }")
-        .replace(/x="452\.5" y="221\.3"/, 'x="426" y="200"')
-        .replace(/<tspan x="452\.5"/g, '<tspan x="426"')
+        .replace(/x="452\.5" y="221\.3"/, 'x="420" y="196"')
+        .replace(/<tspan x="452\.5"/g, '<tspan x="420"')
         .replace(/x="507\.29999999999995" y="243\.3"/, 'x="493" y="250"')
         .replace(/x="404\.1" y="407\.5"/, 'x="421" y="422"')
         .replace(/<tspan x="404\.1"/g, '<tspan x="421"');
@@ -1565,13 +1583,16 @@ export const EEE_COLOUR_CONFIG = {
 .cw-c-fig figcaption b { color: var(--navy); }
 .cw-c-fig figcaption.has-qr { display: grid; grid-template-columns: 1fr 62px; gap: 8px; align-items: center; }
 .cw-c-fig .src-qr.compact svg { width: 54px; height: 54px; padding: 2px; border: 0.75px solid #cbd5e1; border-radius: 3px; background: #fff; }
-/* Atlas companions: top-align notes column on pp. 8/12/16, larger framed QR on p. 8, wider date cols on pp. 14/29 */
+/* Atlas companions: top-align notes column on pp. 8/12/16 (KEEP 2-col 1.05fr 1fr!), 4-col key on pp. 16/22, larger framed QR on pp. 8/34 */
 .page[data-page="8"] .atlas-comp,
 .page[data-page="12"] .atlas-comp,
-.page[data-page="16"] .atlas-key { grid-template-columns: repeat(4, 1fr) !important; gap: 6px !important; padding: 6px 8px !important; }
-.page[data-page="16"] .atlas-comp { align-items: start !important; margin-top: 12px !important; }
+.page[data-page="16"] .atlas-comp { align-items: start !important; margin-top: 12px !important; grid-template-columns: 1.05fr 1fr !important; }
+.page[data-page="16"] .atlas-key,
+.page[data-page="22"] .atlas-key { grid-template-columns: repeat(4, 1fr) !important; gap: 6px !important; padding: 6px 8px !important; }
 .page[data-page="8"] .atlas-photo figcaption.has-qr { grid-template-columns: 1fr 74px !important; gap: 10px !important; }
 .page[data-page="8"] .atlas-photo .src-qr svg { width: 64px !important; height: 64px !important; padding: 3px; border: 0.8px solid #cbd5e1; border-radius: 4px; background: #fff; }
+.page[data-page="34"] .cw-c-fig figcaption.has-qr { grid-template-columns: 1fr 68px !important; }
+.page[data-page="34"] .cw-c-fig .src-qr.compact svg { width: 60px !important; height: 60px !important; }
 .page[data-page="12"] .atlas-photo { align-items: flex-start !important; background: #F8FAFC; border: 0.8px solid #CBD5E1; border-top: 2.5px solid var(--c); border-radius: 0 0 6px 6px; padding: 8px; }
 .page[data-page="12"] .atlas-photo img { max-height: 256px !important; margin: 0 auto !important; }
 .page[data-page="12"] .atlas-photo figcaption { border-bottom: none !important; padding-bottom: 1px !important; }
@@ -1596,15 +1617,20 @@ export const EEE_COLOUR_CONFIG = {
 .bl-conf { gap: 12px !important; }
 .bl-picks .chk-sq, .bl-conf .chk-sq { margin-right: 4.5px !important; }
 .fto-wb .wb-sq { margin-right: 3.5px !important; }
-/* Pin footers on p. 72 & p. 79 and prevent stretched callout deserts on pp. 75-77 */
+/* Pin footers on pp. 72, 79, 85, 86 and balance callout rails on pp. 75-77 */
 .page[data-page="72"] .run-foot,
-.page[data-page="79"] .run-foot { margin-top: auto !important; }
+.page[data-page="79"] .run-foot,
+.page[data-page="85"] .run-foot,
+.page[data-page="86"] .run-foot { margin-top: auto !important; }
 .page[data-kind="exam-model"] .wm-rail { justify-content: flex-start !important; gap: 11px !important; }
+.page[data-page="77"] .wm-rail { justify-content: space-between !important; gap: 13px !important; }
 .page[data-page="78"] .cw-cr-bad,
-.page[data-page="78"] .cw-cr-good { justify-content: flex-start !important; gap: 7px !important; }
-.page[data-page="78"] .cw-cr-bad p { font-size: 12.1px !important; line-height: 1.48 !important; }
-.page[data-page="78"] .cw-cr-good p { font-size: 12.4px !important; line-height: 1.48 !important; }
-.page[data-page="78"] .cw-good-why { font-size: 9px; line-height: 1.36; color: #166534; margin-top: auto; }
+.page[data-page="78"] .cw-cr-good { justify-content: flex-start !important; gap: 8px !important; padding: 11px 13px !important; }
+.page[data-page="78"] .cw-cr-bad p { font-size: 12.6px !important; line-height: 1.5 !important; }
+.page[data-page="78"] .cw-cr-good p { font-size: 12.8px !important; line-height: 1.5 !important; }
+.page[data-page="78"] .cw-cr-bad small { background: #FEF3C7; padding: 6px 9px; border-radius: 4px; margin-top: auto; color: #78350F !important; }
+.page[data-page="78"] .cw-good-why { font-size: 9px; line-height: 1.36; color: #166534; background: #DCFCE7; padding: 6px 9px; border-radius: 4px; margin-top: auto; }
+.page[data-page="78"] .cw-l3-check { padding: 12px 15px !important; }
 .cw-stat-strip { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; text-align: center; }
 .cw-stat-c > div { background: #FFFFFF; border: 1px solid #CBD5E1; border-top: 2.5px solid var(--c); border-radius: 0 0 6px 6px; padding: 8px 6px; }
 .cw-stat-strip b { display: block; font-family: 'Lora', serif; font-size: 16.5px; color: var(--c); line-height: 1.1; }
@@ -1886,7 +1912,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
   p4KtOfYear: (d, ev = '') => {
     const s = `${d} ${ev}`;
     if (/\(KT\s*3\)|playhouse|theatre|poor|artificers|vagabond|roanoke|virginia|astrolabe|mercator|art of navigation|hawkins.*slave|grammar/i.test(s)) return 3;
-    if (/northern earls/i.test(s)) return 2;
+    if (/northern earls|fotheringhay|mary,?\s*queen\s*of\s*scots\s*executed/i.test(s)) return 2;
     const m = String(d).match(/\d{4}/);
     const yr = m ? parseInt(m[0], 10) : 1558;
     return yr <= 1569 ? 1 : 2;
@@ -1938,7 +1964,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
     ['May 1559', 'Acts of Supremacy & Uniformity pass Parliament'],
     ['Sum 1559', '57 Royal Injunctions & 125 commissioners sent'],
     ['1560', 'Treaty of Edinburgh drives French troops from Scotland'],
-    ['1561', 'The Art of Navigation translated for English pilots'],
+    ['1561', 'The Art of Navigation translated for English pilots (KT 3)'],
     ['1562–64', 'Council of Trent (62); France civil war intervention'],
     ['1562–67', 'Hawkins begins transatlantic slave voyages (KT 3)'],
     ['1563', 'Statute of Artificers caps wages & backs poor tax (KT 3)'],
@@ -2114,9 +2140,10 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
       backPg: 21,
       backLabel: 'KT 2.4 (p. 21)',
       htmlLegend: [
-        ['<svg viewBox="0 0 22 18"><line x1="1" y1="9" x2="21" y2="9" stroke="#92400e" stroke-width="3"/></svg>', 'Armada Advance (Jul–Aug)', 'Corunna (Jul) → Crescent past Plymouth'],
-        ['<svg viewBox="0 0 22 18"><circle cx="11" cy="9" r="5" fill="#d97706"/></svg>', 'Key Clashes', 'Calais fireships (7 Aug) & Gravelines (8th)'],
-        ['<svg viewBox="0 0 22 18"><line x1="1" y1="9" x2="21" y2="9" stroke="#1e3a5f" stroke-width="2.6" stroke-dasharray="5,2.5"/></svg>', 'Atlantic Retreat', '25+ wrecked off Ireland; ~67 home'],
+        ['<svg viewBox="0 0 22 18"><line x1="1" y1="9" x2="21" y2="9" stroke="#be123c" stroke-width="3"/></svg>', 'Armada Advance', 'Corunna (Jul) → Channel'],
+        ['<svg viewBox="0 0 22 18"><line x1="1" y1="9" x2="21" y2="9" stroke="#1d4ed8" stroke-width="2.4" stroke-dasharray="3,2.5"/></svg>', 'English Fleet', 'Channel pursuit'],
+        ['<svg viewBox="0 0 22 18"><circle cx="11" cy="9" r="4.5" fill="#d97706"/></svg>', 'Key Clashes', 'Fireships (7th) & Gravelines (8th)'],
+        ['<svg viewBox="0 0 22 18"><line x1="1" y1="9" x2="21" y2="9" stroke="#9f1239" stroke-width="2.6" stroke-dasharray="5,2.5"/></svg>', 'Atlantic Retreat', '25+ wrecks; ~67 home'],
       ],
       takeaway: 'Unable to link with Parma’s 27,000 troops in Flanders after fireships and Gravelines, Spain’s anchorless fleet faced violent gales along Scotland and western Ireland.',
       companion: {
@@ -2170,7 +2197,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
       backPg: 30,
       backLabel: 'KT 3.4 (p. 30)',
       htmlLegend: [
-        ['<svg viewBox="0 0 22 18"><rect x="1" y="2" width="20" height="14" rx="2" fill="#d1fae5" stroke="#1b4d3e" stroke-width="1.4"/></svg>', 'Algonquian Homelands', 'Roanoke, Secotan & Croatoan'],
+        ['<svg viewBox="0 0 22 18"><rect x="1" y="2" width="20" height="14" rx="2" fill="#d1fae5" stroke="#1b4d3e" stroke-width="1.4"/></svg>', 'Outer Banks & Roanoke Zone', 'Barrier islands & Roanoke Island'],
         ['<svg viewBox="0 0 22 18"><line x1="1" y1="9" x2="21" y2="9" stroke="#1e3a5f" stroke-width="2.6"/></svg>', '1585–87 Voyages', 'Grenville, Lane (108) & White (115)'],
         ['<svg viewBox="0 0 22 18"><circle cx="11" cy="9" r="5" fill="#92400e"/></svg>', 'Shallow Outer Banks', 'Sandbar trap wrecked The Tiger'],
       ],
@@ -2222,7 +2249,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
     lesson_1_3: ['Puritan Reformer Views', 'Catholic & Spanish Views'],
     lesson_1_4: ['Elizabeth & Cecil Views', 'Mary Stuart & Catholic Views'],
     lesson_2_1: ['English Crown & Parliament Views', 'Catholic Rebel & Papal Views'],
-    lesson_2_2: ['English Merchant & Sea-Dog Views', 'Spanish Crown Views'],
+    lesson_2_2: ['English Crown & Sea-Dog Views', 'Spanish Crown Views'],
     lesson_2_3: ['English & Dutch Protestant Views', 'Spanish / Philip II Views'],
     lesson_2_4: ['English Naval & Court Views', 'Spanish Strategic Views'],
     lesson_3_1: ['Urban & Royal Stage Views', 'Puritan & Rural Views'],
@@ -2289,7 +2316,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
       studio: [
         ['1 · Sketch', 'pencil', 'Pendulum Diagram', 'Draw 3 stops: **Edward (Protestant) → Mary (Catholic) → Elizabeth (Middle Way)**.', '**Check:** 1547 / 1553 / 1558'],
         ['2 · Speak Aloud', 'speech', 'Why Caution Won', 'Explain aloud in 30 seconds why **four faith changes in 25 years** pushed Elizabeth towards compromise.', '**Include:** ~300 burned'],
-        ['3 · Check', 'scale', 'Start at 1558!', 'Remember: treat 1533–57 purely as background — start Paper 2B answers on **17 Nov 1558**.', '**Next:** KT 1.1 (p. 7)'],
+        ['3 · Check', 'scale', 'Start at 1558!', 'Remember: treat 1533–Nov 1558 purely as pre-accession background — start Paper 2B answers on **17 Nov 1558**.', '**Next:** KT 1.1 (p. 7)'],
       ],
       judgement: {
         badge: 'Setup · Core Inheritance',
@@ -2439,7 +2466,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
         {
           h: '1 · PURITAN CHALLENGE — Crucifixes & Vestments',
           b: [
-            '**Crucifix dispute:** Returning Geneva exiles demanded stark churches; Elizabeth backed down on **one silver crucifix** in her chapel.',
+            '**Crucifix dispute:** Returning Geneva exiles demanded stark churches; Elizabeth backed down on **parish crucifixes**, keeping **one silver crucifix** only in her Royal Chapel.',
             '**Vestments (1566):** Critics called white surplices “popish rags”; Archbishop **Parker’s Book of Advertisements** tested 110 London clergy.',
             '**Limited impact:** **37 priests lost licences**; rural parishes disliked extreme change, and Puritans had **no rival queen** to back.',
           ],
@@ -2698,7 +2725,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
         {
           h: '3 · APR 1587 — Drake’s Raid on Cadiz',
           b: [
-            '**“Singeing the King’s beard”:** Drake hit Spain’s home port for **three days**, sinking/burning **~30 ships** before seizing American treasure ships.',
+            '**“Singeing the King’s beard”:** Drake hit Spain’s home port for **three days**, sinking/burning **~30 ships** before seizing the rich Portuguese carrack ***São Filipe***.',
             '**Barrel wood lost:** Burned seasoned oak staves, forcing Spain to use **green oak barrels** that leaked and rotted Armada food at sea.',
             '**Bought 12 months:** Pushed the Armada from 1587 into July 1588 while England built fast ships and manned coastal forts.',
           ],
@@ -2812,7 +2839,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
           h: '2 · THEATRE — London’s First Commercial Playhouses',
           b: [
             '**1572 licensing:** Actors needed noble patrons (e.g. Leicester’s Men), pushing troupes from inn yards into fixed venues.',
-            '**Playhouses (1576–87):** James Burbage opened ***The Theatre* (1576)** outside City control, followed by ***The Curtain* (1577)** & ***The Rose* (1587)**.',
+            '**Playhouses (1576–87):** James Burbage opened ***The Theatre* (1576)** outside City control, followed by ***The Curtain* (1577)** & Philip Henslowe’s ***The Rose* (1587)**.',
             '**Mixed ~2,000 crowds:** Groundlings stood in the open pit for **1p**; wealthy paid extra for roofed galleries. Puritans feared plague & sin, yet Elizabeth backed plays.',
           ],
         },
@@ -3084,7 +3111,9 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
     'Synoptic Mixed Challenge (1558–1588)',
   ],
   customLensPick: {
+    lesson_1_1: 'Biggest factor',
     lesson_2_4: 'Biggest cause',
+    lesson_3_1: 'Main verdict',
   },
   recallForwardHeading: {
     lesson_3_1: 'Exam-Window / Forward Link',
@@ -3129,10 +3158,14 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
       lesson_3_2: [
         ['Second offence: death', 'Third offence: death'],
         ['death for a second offence', 'prison for a second offence and death for a third'],
+        ['Bridewells Replaced the Rope', 'Bridewells Alongside 1572 Penalties'],
         ['Punishments lingered — 1572 and 1576 built national care', 'Punishments lingered, yet 1572 and 1576 built national care'],
       ],
       lesson_3_3: [
         ['seizing the silver galleon Cacafuego in 1579 for £400,000 in plunder and a 4,700% return for backers.', 'seizing the silver galleon Cacafuego in 1579 and returning in 1580 with £400,000 in total plunder and a 4,700% return for backers.'],
+      ],
+      lesson_3_4: [
+        ['Wrong recruitment of 108 soldiers without farmers', 'Wrong recruitment of 108 men with too few farmers'],
       ],
     };
     const pairs = pairsByTopic[topicId];
@@ -3152,12 +3185,13 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
     return apply(recap);
   },
   quizPatches: {
-    5: { q: 'Roughly how much annual ordinary income did Elizabeth’s Crown earn in 1558 to set against £300,000 of inherited debt?', a: 'Around £286,000 a year' },
+    5: { q: 'Roughly how much annual ordinary income did Elizabeth’s Crown earn in 1558 to set against the inherited Crown debt?', a: 'Around £286,000 a year' },
     6: { q: 'Which piece of legislation passed in 1559 re-established royal supremacy, naming the monarch Supreme Governor of the Church of England?', a: 'The Act of Supremacy' },
     9: { q: 'How did the surviving Marian bishops react to the 1559 Oath of Supremacy, and who was the sole exception?', a: 'All refused and were deprived except Anthony Kitchin of Llandaff.' },
     11: { q: 'Which 1566 rulebook by Archbishop Matthew Parker enforced standard clerical dress (vestments) across English parishes?', a: 'The Book of Advertisements (1566)' },
-    12: { q: 'During the 1580s anti-Catholic clampdown, what hidden spaces were built inside wealthy Catholic manor houses to conceal secret priests from searchers?', a: 'Priest holes' },
+    12: { q: 'What 1559 weekly fine discouraged Catholics from skipping Sunday Protestant church services without sparking immediate revolt?', a: 'One shilling (12d) a week' },
     14: { q: 'Why did Elizabeth back down over crucifixes in parish churches (keeping one in her Royal Chapel) yet refuse compromise on clerical vestments?', a: 'She kept Protestant bishops in 1559–60, whereas by 1566 she ordered Parker to enforce uniform dress.' },
+    15: { q: 'How did the Duke of Alba retaliate in the Netherlands after Elizabeth impounded Spanish silver ships in 1568?', a: 'He imposed a total trade embargo shutting Antwerp to English cloth.' },
     18: { q: 'Which 1560 treaty ended French troop garrisons inside Scotland, easing the immediate northern Auld Alliance threat?', a: 'The Treaty of Edinburgh (1560)' },
     24: { q: 'In which Northamptonshire fortress was Mary, Queen of Scots, put on trial in October 1586 and executed in February 1587?', a: 'Fotheringhay Castle' },
     37: { q: 'Why did English victory over the Spanish Armada owe more than bad weather alone?', a: 'Nimble ships, rapid gunnery, fireships, and flawed plans drove Spain into fatal Atlantic storms.' },
@@ -3532,7 +3566,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
     'images/the_duke_of_norfolk_thomas_howard.jpg': 'Portrait of Thomas Howard, Duke of Norfolk',
     'images/sir_francis_walsingham.jpg': 'Portrait of Sir Francis Walsingham',
     'images/anthony_babington.jpg': 'Anthony Babington (1586 Conspiracy)',
-    'images/upgraded/gcse-med-eee/eee_anthony_babington_portrait.jpg': 'Portrait Traditioned as Anthony Babington',
+    'images/upgraded/gcse-med-eee/eee_anthony_babington_portrait.jpg': 'Anthony Babington (Traditional Portrait)',
     'images/king_philip_ii_of_spain.jpg': 'Portrait of King Philip II of Spain',
     'images/the_duke_of_alba.jpg': 'Portrait of the Duke of Alba',
     'images/the_duke_of_parma.png': 'Portrait of the Duke of Parma',
