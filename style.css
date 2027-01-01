@@ -5258,6 +5258,11 @@ details.cme-source-drawer > summary .source-audio-bar .read-aloud-btn {
     width: 30px !important;
     padding: 0 !important;
   }
+
+  details.archival-drawer > summary .source-audio-bar .read-aloud-btn::after,
+  details.cme-source-drawer > summary .source-audio-bar .read-aloud-btn::after {
+    content: none !important;
+  }
 }
 
 details.archival-drawer > summary .source-audio-bar .read-aloud-btn:hover,
@@ -7347,7 +7352,7 @@ body.staff-mode-active .teacher-only-guidance-drawer {
 }
 
 /* Suppress decorative/colored FontAwesome icons in academic historical source boxes and teacher commentary */
-.archival-source-box i.fa-solid:not(.fa-print):not(.fa-volume-high):not(.fa-stop):not(.fa-pause):not(.fa-play),
+.archival-source-box i.fa-solid:not(.fa-print):not(.fa-volume-high):not(.fa-headphones):not(.fa-stop):not(.fa-pause):not(.fa-play):not(.fa-expand):not(.fa-compass):not(.fa-palette):not(.fa-newspaper):not(.fa-landmark),
 .gcse-source-container i.fa-file-lines,
 .gcse-source-container i.fa-quote-left,
 .teacher-note i.fa-bullseye,
@@ -8146,26 +8151,97 @@ html[data-theme='primary'] body.sen-mode .app-sidebar .sidebar-unit-group-label 
 
 /* Primary Source Box Read-Aloud Button */
 .archival-source-box .read-aloud-btn {
-  background: #f8fafc;
-  border: 1px solid #cbd5e1;
-  color: #475569;
-  border-radius: 5px;
-  padding: 5px 8px;
-  font-size: 0.78rem;
+  width: auto !important;
+  min-width: 30px !important;
+  height: auto !important;
+  min-height: 30px !important;
+  padding: 5px 12px !important;
+  border-radius: 999px !important;
+  background: #0f172a !important;
+  border: 1px solid #0f172a !important;
+  color: #fef3c7 !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 6px !important;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.75rem !important;
+  font-weight: 700 !important;
+  line-height: 1 !important;
+  white-space: nowrap !important;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.14);
   transition: all 0.2s ease;
 }
 
-.archival-source-box .read-aloud-btn:hover {
-  background: #eff6ff;
-  border-color: #3b82f6;
-  color: #1e3a8a;
+.archival-source-box .read-aloud-btn i {
+  color: #fbbf24;
+}
+
+.archival-source-box .read-aloud-btn::after {
+  content: 'Listen';
+  position: static !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.75rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.archival-source-box .read-aloud-btn:not(.reading-active):hover {
+  background: #1e293b !important;
+  border-color: #1e293b !important;
+  color: #fef3c7 !important;
+  transform: none;
+}
+
+.archival-source-box .read-aloud-btn:focus-visible {
+  outline: 3px solid #0284c7;
+  outline-offset: 2px;
 }
 
 .archival-source-box .read-aloud-btn.reading-active {
-  background: #ef4444 !important;
-  border-color: #dc2626 !important;
+  background: #0284c7 !important;
+  border-color: #0284c7 !important;
   color: #ffffff !important;
-  box-shadow: 0 0 0 2px rgba(239, 68, 68, 0.3) !important;
+  box-shadow: 0 0 0 2px rgba(2, 132, 199, 0.28) !important;
+}
+
+.archival-source-box .read-aloud-btn.reading-active i {
+  color: #ffffff;
+}
+
+.archival-source-box .read-aloud-btn.reading-active::after {
+  content: 'Pause';
+}
+
+.archival-source-box .read-aloud-btn.reading-paused::after {
+  content: 'Resume';
+}
+
+body.ks2-mode-active .archival-source-box .read-aloud-btn {
+  background: #0f766e !important;
+  border-color: #0f766e !important;
+  color: #ffffff !important;
+  font-family: 'Lexend', 'Inter', sans-serif;
+}
+
+body.ks2-mode-active .archival-source-box .read-aloud-btn i {
+  color: #ffffff !important;
+}
+
+body.ks2-mode-active .archival-source-box .read-aloud-btn::after {
+  font-family: 'Lexend', 'Inter', sans-serif;
+}
+
+body.ks2-mode-active .archival-source-box .read-aloud-btn:not(.reading-active):hover {
+  background: #115e59 !important;
+  border-color: #115e59 !important;
+  color: #ffffff !important;
+}
+
+body.dark-mode .archival-source-box .read-aloud-btn {
+  border-color: rgba(251, 191, 36, 0.52) !important;
 }
 
 .archival-source-box.reading-highlight {
