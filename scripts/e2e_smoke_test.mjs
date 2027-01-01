@@ -365,6 +365,7 @@ async function runSuite() {
       await page.evaluate(() => localStorage.removeItem('hh_teacher_view_v1'));
 
       // Desktop Weimar Lesson 1 (public) -> individual lesson PDF visible, full Textbook & Full Unit Workbook PDFs hidden
+      await page.waitForFunction(() => typeof window.viewLessonDetail === 'function', { timeout: 15000 });
       await page.evaluate(() => window.viewLessonDetail && window.viewLessonDetail(0));
       await page.waitForFunction(() => Boolean(document.querySelector('#hh-lesson-resources-popover')), { timeout: 15000 });
       const weimarLessonCheck = await page.evaluate(() => {
@@ -378,7 +379,7 @@ async function runSuite() {
 
       // Desktop KS3 Lesson (medieval_england L1, public) -> Thinking Lab lesson PDF visible, full unit booklet hidden
       await page.goto(`${origin}/medieval-england/`, { waitUntil: 'networkidle2', timeout: 30000 });
-      await new Promise((r) => setTimeout(r, 500));
+      await page.waitForFunction(() => typeof window.viewLessonDetail === 'function', { timeout: 15000 });
       await page.evaluate(() => window.viewLessonDetail && window.viewLessonDetail(0));
       await page.waitForFunction(() => Boolean(document.querySelector('.ks3-tlab-card')), { timeout: 15000 });
       const ks3LessonCheck = await page.evaluate(() => {
@@ -391,7 +392,7 @@ async function runSuite() {
 
       // Desktop non-allowlisted KS2 Lesson (ks2_ancient_egypt L1, public) -> Loose Lesson PDF visible, Full Illustrated PDF hidden
       await page.goto(`${origin}/ks2-ancient-egypt/`, { waitUntil: 'networkidle2', timeout: 30000 });
-      await new Promise((r) => setTimeout(r, 500));
+      await page.waitForFunction(() => typeof window.viewLessonDetail === 'function', { timeout: 15000 });
       await page.evaluate(() => window.viewLessonDetail && window.viewLessonDetail(0));
       await page.waitForFunction(() => Boolean(document.querySelector('.ks2-wb-subbar')), { timeout: 15000 });
       const ks2EgyptLessonCheck = await page.evaluate(() => {

@@ -160,6 +160,13 @@ self.addEventListener('fetch', (event) => {
   // Skip Chrome extensions and non-http schemes
   if (!url.protocol.startsWith('http')) return;
 
+  // Never intercept cross-origin requests (e.g. Cloudflare Web Analytics beacon.min.js, Cloudflare R2 media CDN,
+  // or click-to-load embeds): prevents duplicate Service Worker Stale-While-Revalidate fetches, CacheStorage pollution,
+  // SRI hash mismatches, and HTTP 206 byte-range interference.
+  if (url.origin !== self.location.origin) {
+    return;
+  }
+
   // Never intercept /pdfs/*, /audio/*, /units/*, or HTTP Range requests so iOS Safari WebKit <audio>, PDF viewers, and standalone visual story sheets always fetch fresh from network
   if (
     url.pathname.startsWith('/pdfs/') ||
