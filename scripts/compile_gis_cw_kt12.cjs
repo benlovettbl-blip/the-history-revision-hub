@@ -2137,7 +2137,7 @@ function buildMap4() {
   const waterLabels = [
     { lon: 13.152, lat: 52.425, text: 'Wannsee / Havel', angle: -54 },
     { lon: 13.655, lat: 52.442, text: 'Müggelsee', angle: 0 },
-    { lon: 13.495, lat: 52.487, text: 'R. Spree', angle: -28 },
+    { lon: 13.567, lat: 52.456, text: 'R. Spree', angle: 20 },
   ];
   for (const w of waterLabels) {
     const [wx, wy] = pt(w.lon, w.lat);
@@ -2171,16 +2171,22 @@ function buildMap4() {
     parts.push(`    <text data-check-box="1" x="${wx}" y="${wy}" text-anchor="middle" class="curtain-lbl">155 KM BERLIN WALL ENCIRCLEMENT RING (13 AUG 1961)</text>`);
   }
 
-  // Three West Berlin Airfields (Tegel, Gatow, Tempelhof — all subtitles strictly inside West Berlin!)
+  // Three West Berlin Airfields (Tegel, Gatow, Tempelhof — zero overlap with Wall or air corridors!)
   const airfields = [
     { lon: 13.288, lat: 52.560, name: 'Tegel Airfield', sub: 'French Sector', dx: 8, dy: -4, anchor: 'start' },
-    { lon: 13.139, lat: 52.474, name: 'Gatow Airfield', sub: 'British Sector', dx: -9, dy: 14, anchor: 'end' },
-    { lon: 13.402, lat: 52.473, name: 'Tempelhof Airport', sub: 'US Sector • Refugee Flights', dx: -4, dy: 15, anchor: 'end' },
+    { lon: 13.139, lat: 52.474, name: 'Gatow Airfield', sub: 'British Sector', labelLon: 13.095, labelLat: 52.496, anchor: 'end' },
+    { lon: 13.402, lat: 52.473, name: 'Tempelhof Airport', sub: 'US Sector • Refugee Flights', dx: 10, dy: 4, anchor: 'start' },
   ];
   for (const af of airfields) {
     const [ax, ay] = pt(af.lon, af.lat);
     parts.push(`    <rect x="${ax - 4.2}" y="${ay - 4.2}" width="8.4" height="8.4" rx="1.5" transform="rotate(45 ${ax} ${ay})" fill="#1d4ed8" stroke="#ffffff" stroke-width="1.4" />`);
-    parts.push(`    <text data-check-box="1" x="${ax + af.dx}" y="${ay + af.dy}" text-anchor="${af.anchor}" class="poi-air"><tspan x="${ax + af.dx}" dy="0">${esc(af.name)}</tspan><tspan x="${ax + af.dx}" dy="9.5" class="lbl-sub">(${esc(af.sub)})</tspan></text>`);
+    if (af.labelLon != null && af.labelLat != null) {
+      const [lx, ly] = pt(af.labelLon, af.labelLat);
+      parts.push(`    <line x1="${ax}" y1="${ay}" x2="${lx + 4}" y2="${ly + 2}" stroke="#1d4ed8" stroke-width="1.1" />`);
+      parts.push(`    <text data-check-box="1" x="${lx}" y="${ly}" text-anchor="${af.anchor}" class="poi-air"><tspan x="${lx}" dy="0">${esc(af.name)}</tspan><tspan x="${lx}" dy="9.5" class="lbl-sub">(${esc(af.sub)})</tspan></text>`);
+    } else {
+      parts.push(`    <text data-check-box="1" x="${ax + af.dx}" y="${ay + af.dy}" text-anchor="${af.anchor}" class="poi-air"><tspan x="${ax + af.dx}" dy="0">${esc(af.name)}</tspan><tspan x="${ax + af.dx}" dy="9.5" class="lbl-sub">(${esc(af.sub)})</tspan></text>`);
+    }
   }
 
   // Central Inner-City Wall Flashpoints & Historic Sites (fanned with crisp leader lines for 0px overlap!)
@@ -2195,7 +2201,7 @@ function buildMap4() {
     },
     {
       lon: 13.3777, lat: 52.5163,
-      labelLon: 13.356, labelLat: 52.529,
+      labelLon: 13.340, labelLat: 52.532,
       anchor: 'end',
       title: 'Brandenburg Gate',
       sub: 'Sealed 13 Aug 1961',

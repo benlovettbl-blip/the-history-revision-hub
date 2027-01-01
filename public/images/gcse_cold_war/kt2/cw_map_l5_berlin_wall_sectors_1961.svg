@@ -187,7 +187,7 @@
     </g>
     <text data-check-box="1" x="297.3" y="493.9" text-anchor="middle" class="sea-lbl-xs" transform="rotate(-54 297.3 493.9)">Wannsee / Havel</text>
     <text data-check-box="1" x="770.5" y="467.6" text-anchor="middle" class="sea-lbl-xs">Müggelsee</text>
-    <text data-check-box="1" x="620" y="398.1" text-anchor="middle" class="sea-lbl-xs" transform="rotate(-28 620 398.1)">R. Spree</text>
+    <text data-check-box="1" x="688" y="446" text-anchor="middle" class="sea-lbl-xs" transform="rotate(20 688 446)">R. Spree</text>
     <text data-check-box="1" x="775.2" y="122.6" text-anchor="middle" class="gdr-surround-lbl">SURROUNDING EAST GERMANY (GDR)</text>
     <!-- Duplicate left EAST GERMANY (GDR) label removed -->
     <text data-check-box="1" x="434.6" y="204.7" text-anchor="middle" class="sec-maj" fill="#312e81"><tspan x="434.6" dy="0">FRENCH SECTOR</tspan><tspan x="434.6" dy="11.5" class="lbl-sub">(West Berlin • NW)</tspan></text>
@@ -198,15 +198,16 @@
     <rect x="421" y="281.1" width="8.4" height="8.4" rx="1.5" transform="rotate(45 425.2 285.3)" fill="#1d4ed8" stroke="#ffffff" stroke-width="1.4" />
     <text data-check-box="1" x="433.2" y="281.3" text-anchor="start" class="poi-air"><tspan x="433.2" dy="0">Tegel Airfield</tspan><tspan x="433.2" dy="9.5" class="lbl-sub">(French Sector)</tspan></text>
     <rect x="280.8" y="414" width="8.4" height="8.4" rx="1.5" transform="rotate(45 285 418.2)" fill="#1d4ed8" stroke="#ffffff" stroke-width="1.4" />
-    <text data-check-box="1" x="276" y="432.2" text-anchor="end" class="poi-air"><tspan x="276" dy="0">Gatow Airfield</tspan><tspan x="276" dy="9.5" class="lbl-sub">(British Sector)</tspan></text>
+    <line x1="285" y1="418.2" x2="247.6" y2="386.2" stroke="#1d4ed8" stroke-width="1.1" />
+    <text data-check-box="1" x="243.6" y="384.2" text-anchor="end" class="poi-air"><tspan x="243.6" dy="0">Gatow Airfield</tspan><tspan x="243.6" dy="9.5" class="lbl-sub">(British Sector)</tspan></text>
     <rect x="528.3" y="415.6" width="8.4" height="8.4" rx="1.5" transform="rotate(45 532.5 419.8)" fill="#1d4ed8" stroke="#ffffff" stroke-width="1.4" />
-    <text data-check-box="1" x="528.5" y="434.8" text-anchor="end" class="poi-air"><tspan x="528.5" dy="0">Tempelhof Airport</tspan><tspan x="528.5" dy="9.5" class="lbl-sub">(US Sector • Refugee Flights)</tspan></text>
+    <text data-check-box="1" x="542.5" y="423.8" text-anchor="start" class="poi-air"><tspan x="542.5" dy="0">Tempelhof Airport</tspan><tspan x="542.5" dy="9.5" class="lbl-sub">(US Sector • Refugee Flights)</tspan></text>
     <line x1="522.1" y1="322.4" x2="552.9" y2="311.1" stroke="#991b1b" stroke-width="1.25" />
     <circle cx="522.1" cy="322.4" r="4.0" fill="#991b1b" stroke="#ffffff" stroke-width="1.5" />
     <text data-check-box="1" x="556.9" y="313.1" text-anchor="start" class="poi-flash"><tspan x="556.9" dy="0">Bernauer Straße</tspan><tspan x="556.9" dy="9.5" class="lbl-sub">Window jumps &amp; tunnels</tspan></text>
-    <line x1="509.6" y1="352.9" x2="493.2" y2="331.2" stroke="#dc2626" stroke-width="1.25" />
+    <line x1="509.6" y1="352.9" x2="478.1" y2="326.7" stroke="#dc2626" stroke-width="1.25" />
     <circle cx="509.6" cy="352.9" r="4.0" fill="#dc2626" stroke="#ffffff" stroke-width="1.5" />
-    <text data-check-box="1" x="489.2" y="333.2" text-anchor="end" class="poi-flash"><tspan x="489.2" dy="0">Brandenburg Gate</tspan><tspan x="489.2" dy="9.5" class="lbl-sub">Sealed 13 Aug 1961</tspan></text>
+    <text data-check-box="1" x="474.1" y="328.7" text-anchor="end" class="poi-flash"><tspan x="474.1" dy="0">Brandenburg Gate</tspan><tspan x="474.1" dy="9.5" class="lbl-sub">Sealed 13 Aug 1961</tspan></text>
     <line x1="507.9" y1="363.2" x2="493.2" y2="373" stroke="#991b1b" stroke-width="1.25" />
     <circle cx="507.9" cy="363.2" r="4.0" fill="#991b1b" stroke="#ffffff" stroke-width="1.5" />
     <text data-check-box="1" x="489.2" y="375" text-anchor="end" class="poi-flash"><tspan x="489.2" dy="0">Potsdamer Platz</tspan><tspan x="489.2" dy="9.5" class="lbl-sub">Divided square &amp; Death Strip</tspan></text>

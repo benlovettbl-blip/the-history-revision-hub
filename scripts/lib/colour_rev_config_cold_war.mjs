@@ -654,7 +654,7 @@ async function renderColdWarCustomPage(slot, pgNo, h) {
             <div class="cw-fw-head">SPECIFICATION FIREWALL — WHAT IS <u>NOT</u> IN EDEXCEL 1HI0/P4</div>
             <div class="cw-fw-grid">
               <div><b>Zero Korean War (1950–53)</b><span>Tested in AQA &amp; iGCSE papers — <i>not</i> an Edexcel 1HI0/P4 bullet. Keep revision time on Europe, Cuba &amp; Afghanistan.</span></div>
-              <div><b>Zero Vietnam War (1954–75)</b><span>Only note briefly as background pressure pushing the USA toward 1970s Détente (and 1968 restraint).</span></div>
+              <div><b>Zero Vietnam War (1954–75)</b><span>Only note briefly as background pressure pushing the USA towards 1970s Détente (and 1968 restraint).</span></div>
               <div><b>Zero Post-1991 Politics</b><span>Exam scope ends strictly with the Warsaw Pact &amp; Soviet collapse on <b>25 December 1991</b>. Skip modern Russia/NATO news.</span></div>
             </div>
           </div>
@@ -704,12 +704,12 @@ async function renderColdWarCustomPage(slot, pgNo, h) {
 export const COLD_WAR_COLOUR_CONFIG = {
   unitId: 'gcse_cold_war',
   slug: 'gcse-cold-war',
-  editionId: 'HS-CRB-CW-COLOUR-80P-V4',
-  versionLabel: 'v4',
+  editionId: 'HS-CRB-CW-COLOUR-80P-V5',
+  versionLabel: 'v5',
   designTheme: 'C',
   interiorBleed: true,
   fileBase: 'HistoryStep-Cold-War-Colour-Active-Recall-KDP',
-  uploadSheetFile: 'KDP_UPLOAD_SHEET_COLD_WAR_COLOUR_80P_V4.md',
+  uploadSheetFile: 'KDP_UPLOAD_SHEET_COLD_WAR_COLOUR_80P_V5.md',
   pageCount: 80,
   paperType: 'p2p',
   expectedQuizQs: 80,
@@ -771,8 +771,42 @@ export const COLD_WAR_COLOUR_CONFIG = {
       ],
     },
   ],
-  p5Title: '50 Years at a Glance: Turning Points & Continuity',
-  p5Subtitle: 'Trace how wartime allies became rivals, pulled back from nuclear war, and ended the Cold War peacefully — then log your quiz scores below.',
+  p5Title: 'The Cold War Story Map (1941–1991)',
+  p5Subtitle: 'Ride the three colour lines from the 1941 Grand Alliance to the fall of the USSR — tracing how each crisis sparked the next.',
+  p5StoryRoute: {
+    kicker: 'Big-Picture Story Route · 12 Stops From 1941 to 1991',
+    legend: ['KT 1: Origins of Cold War (1941–58)', 'KT 2: Cold War Crises (1958–70)', 'KT 3: End of Cold War (1970–91)'],
+    tracks: ['TRACK 1 · LEFT → RIGHT (pp. 7–15)', 'TRACK 2 · RIGHT → LEFT (pp. 16–23)', 'TRACK 3 · LEFT → RIGHT (pp. 24–31)'],
+    startLabel: '1941',
+    endTop: 'DEC 1991',
+    endSub: 'EXAM STOP',
+    interchange1: 'TENSION CARRIED OVER: Divided blocs & nuclear race ↓',
+    interchange2: '↓ TENSION CARRIED OVER: Brezhnev Doctrine & arms limits',
+    footnote: 'Follow the route from 1941 to 25 December 1991: every Paper 2P question tests how one turning point caused the next.',
+    stops: [
+      ['1941–45', 'Wartime Summits', ['Tehran, Yalta & Potsdam', '4 zones & US A-bomb']],
+      ['1946–48', 'Telegrams & Aid', ['Iron Curtain; satellite states', 'Truman & Marshall ($13bn+)']],
+      ['1948–55', 'Berlin & Blocs', ['Airlift defeats blockade', 'NATO (49) & Warsaw Pact (55)']],
+      ['OCT–NOV 56', 'Hungary Crushed', ['Nagy quits Pact; 1,000+ tanks', 'No US rescue; Suez splits West']],
+      ['1958–61', 'Berlin Wall Built', ['2.7–3m fled; Vienna clash', '13 Aug 1961 Wall; JFK (63)']],
+      ['OCT 1962', 'Cuba Missile Crisis', ['13 days near nuclear war', 'Hotline & Turkey swap']],
+      ['JAN–AUG 68', 'Prague Spring', ['Dubček ends censorship', '500k Pact troops invade']],
+      ['SEP 1968', 'Brezhnev Doctrine', ['One-party rule forced', 'China & Eurocommunists split']],
+      ['1972–79', '1970s Détente', ['SALT 1 (72) & Helsinki (75)', 'SALT 2 left unratified']],
+      ['1979–84', 'Second Cold War', ['Kabul invasion & boycotts', 'Reagan $1tn & SDI (83)']],
+      ['1985–88', 'New Thinking & INF', ['Geneva, Reykjavik & INF (87)', '500k UN troop cut (Dec 88)']],
+      ['1989–91', 'Collapse & USSR End', ['Berlin Wall falls (9 Nov 89)', 'USSR dissolved (25 Dec 91)']],
+    ],
+  },
+  recapPatches: [
+    [/Clashing Attitudes of Stalin, Truman and Churchill/gi, 'Clashing Attitudes of Stalin, Roosevelt and Churchill'],
+    [/That pledge ended US peacetime isolationism/gi, 'Triggered the Truman Doctrine, ending US peacetime isolationism'],
+    [/Kádár & Nagy executed/gi, 'Kádár installed; Nagy executed'],
+    [/only United Nations protests, aid, and Olympic boycotts\./gi, 'only United Nations protests and aid, while some European nations boycotted the Olympics.'],
+    [/120,000 Crowds Greeted Kennedy \(1963\)/gi, 'Crowds of 120,000 Greeted Kennedy (1963)'],
+    [/US refusal to recognise Fidel Castro's government/gi, "US severance of ties with Fidel Castro's government"],
+    [/SDI Forced Moscow Toward Reform/gi, 'SDI Forced Moscow Towards Reform'],
+  ],
   p5BarLeft: '<b>PAPER 2P AT A GLANCE (2026+):</b> 55 mins &middot; 32 marks &middot; 20% of GCSE &middot; <b style="color:#fff;">Zero Sources &middot; Zero SPaG</b>',
   p5BarRight: 'Q1a/b (4+4 marks) &middot; Q2 Narrative (8 marks) &middot; Q3 Importance (2&times;8 marks)',
   quizScoreboard: [
@@ -1228,7 +1262,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
   whosWhoKicker: '16 Key Individuals Across 1941–1991',
   whosWhoRunSub: ['KT 1–2 Key Figures (1–8)', 'KT 2–3 Key Figures (9–16)'],
   whosWhoTitles: ['Who’s Who: Origins, Containment & Crises (1941–63)', 'Who’s Who: Cuba, Prague, Détente & Collapse (1959–91)'],
-  finalRecallColLabel: 'FINAL 1-SENTENCE JUDGMENT (1941–91)',
+  finalRecallColLabel: 'FINAL 1-SENTENCE JUDGEMENT (1941–91)',
   quizMixedTitle: 'Synoptic Mixed Challenge (1941–1991)',
   quizKeyLabels: [
     'KT 1 · Origins of Cold War (1941–58)',
@@ -1237,6 +1271,51 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
     'Synoptic Mixed Challenge (1941–91)',
   ],
   quizPatches: {
+    14: {
+      q: 'How did Western economic zone mergers between 1947 and 1949 deepen Germany’s political division?',
+      a: 'Merging Western zones into Bizonia and Trizonia provoked the Berlin Blockade and led to the creation of separate states (FRG and GDR).',
+      keywords: ['Bizonia', 'Trizonia', 'Berlin Blockade', 'FRG', 'GDR'],
+    },
+    31: {
+      q: 'Which political right was restored in spring 1968 that alarmed Moscow most?',
+      a: 'Ending press, radio, and TV censorship.',
+      keywords: ['censorship'],
+    },
+    32: {
+      q: 'What famous slogan summed up Czechoslovakia’s 1968 Prague Spring reform goal?',
+      a: '“Socialism with a human face.”',
+      keywords: ['Socialism with a human face'],
+    },
+    33: {
+      q: 'Why did Dubček promise in 1968 that Czechoslovakia would NOT leave the Warsaw Pact?',
+      a: 'He remembered Soviet tanks crushing Imre Nagy in Hungary in 1956.',
+      keywords: ['Imre Nagy', 'Hungary', '1956'],
+    },
+    35: {
+      q: 'How did Dubček’s domestic media freedoms unintentionally undermine his efforts to reassure Kremlin leaders?',
+      a: 'Live TV shows and radical calls for change alarmed Moscow despite Dubček’s alliance promises.',
+      keywords: ['Live TV', 'radical calls', 'alarmed Moscow'],
+    },
+    37: {
+      q: 'Why did Soviet leaders decide to invade Czechoslovakia in August 1968 despite Dubček’s promise to stay in the Warsaw Pact?',
+      a: 'Dubček would never restore press bans or quiet anti-Soviet critics.',
+      keywords: ['press bans', 'critics'],
+    },
+    38: {
+      q: 'How did ordinary Czechoslovaks respond to Dubček’s call for peaceful passive resistance in August 1968?',
+      a: 'Painting out road signs, spinning arrows back towards Moscow, and running secret radio.',
+      keywords: ['road signs', 'arrows', 'secret radio'],
+    },
+    44: {
+      q: 'Which strategic fear since the 1962 Cuban Missile Crisis pushed both superpowers towards Détente in the early 1970s?',
+      a: 'Mutually Assured Destruction (MAD).',
+      keywords: ['Mutually Assured Destruction', 'MAD'],
+    },
+    58: {
+      q: 'On what date did Mikhail Gorbachev resign, signalling the end of the Soviet Union?',
+      a: '25 December 1991 (USSR formally dissolved on 26 December 1991).',
+      keywords: ['25 December 1991'],
+    },
     61: {
       q: 'How did the Soviet economic system differ fundamentally from American capitalism?',
       a: 'US capitalism relied on private business; Soviet communism used state-owned farms and factories.',
@@ -1244,19 +1323,19 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
     },
     66: {
       q: 'What vital supplies did Allied transport planes fly into West Berlin around the clock in 1948–49?',
-      a: 'Coal, food, flour, and medicine (up to 13,000 tonnes daily)',
+      a: 'Coal, food, flour, and medicine (up to 13,000 tonnes daily).',
       keywords: ['Coal', 'food', 'medicine', '13,000 tonnes'],
     },
     73: {
       q: 'Which five Warsaw Pact states backed the August 1968 invasion of Czechoslovakia (Operation Danube)?',
-      a: 'USSR, Poland, Hungary, Bulgaria, and East Germany (GDR)',
+      a: 'USSR, Poland, Hungary, Bulgaria, and East Germany (GDR).',
       keywords: ['USSR', 'Poland', 'Hungary', 'Bulgaria', 'East Germany'],
     },
   },
   examHeaderRight: 'For Edexcel 1HI0/P4 (2026+)',
   examSelfCheckScope: '1941–91 only (0 Korea/Vietnam)',
   examUpgradeHtml:
-    '<b>KT 3.2:</b> <i>Basic:</i> &ldquo;Reagan announced Star Wars in 1983.&rdquo; &rarr; <b>Grade 8–9:</b> &ldquo;Announcing SDI in March 1983 bypassed the 1972 ABM Treaty with proposed orbital lasers. <b>This meant that</b> the USSR, already spending 25% of GDP on defence and lagging in microchips, faced economic exhaustion that pushed Gorbachev toward arms cuts.&rdquo;',
+    '<b>KT 3.2:</b> <i>Basic:</i> &ldquo;Reagan announced Star Wars in 1983.&rdquo; &rarr; <b>Grade 8–9:</b> &ldquo;Announcing SDI in March 1983 bypassed the 1972 ABM Treaty with proposed orbital lasers. <b>This meant that</b> the USSR, already spending 25% of GDP on defence and lagging in microchips, faced economic exhaustion that pushed Gorbachev towards arms cuts.&rdquo;',
   examClockTitle: '55-Minute Paper 2P Exam Clock',
   examClockSub: 'Then switch straight to your British Depth paper (55 mins) · Stop at Dec 1991',
   provLegalNote:
@@ -1418,8 +1497,8 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
           ['Aug 1945', 'US **atomic monopoly** deepened mistrust — setting up Cold War rivalry after WW2 ended.'],
         ],
         pinsTitle: 'Key Map Locations',
-        pins: ['**Berlin inset:** Four Allied sectors governed jointly inside East Germany.', '**Oder–Neisse Line:** Germany lost land east of the river to Poland.', '**Ruhr (British Zone):** Industrial heartland fueling Western recovery fears.'],
-        quickCheck: ['Locate West Berlin 100 miles inside the Soviet Zone — linked by written rights (see Airlift p. 13).', 'Do not say Berlin was split into two states in 1945 — FRG & GDR came in 1949.'],
+        pins: ['**Berlin inset:** Four Allied sectors governed jointly inside East Germany.', '**Oder–Neisse Line:** Germany lost land east of the river to Poland.', '**Ruhr (British Zone):** Industrial heartland fuelling Western recovery fears.'],
+        quickCheck: ['Locate West Berlin 100 miles inside the Soviet Zone — with written rights only for air corridors (not road/rail).', 'Do not say Berlin was split into two states in 1945 — FRG & GDR came in 1949.'],
       },
     },
     {
@@ -1469,9 +1548,9 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
         ['<svg viewBox="0 0 22 18"><rect x="1" y="2" width="20" height="14" rx="2" fill="#fecdd3" stroke="#9f1239" stroke-width="1.3"/></svg>', 'Soviet Union (USSR)', 'Unified Warsaw Pact command'],
         ['<svg viewBox="0 0 22 18"><line x1="1" y1="5" x2="21" y2="5" stroke="#dc2626" stroke-width="2.6" stroke-dasharray="5,2.5"/><rect x="1" y="10" width="20" height="7" rx="1.5" fill="#ece7dc" stroke="#94a3b8" stroke-width="1"/></svg>', 'Bloc Frontline / Iron Curtain', 'Neutral states (Austria, Swed., Yugo.)'],
       ],
-      takeaway: 'After the Berlin Blockade ended in May 1949, NATO (April 1949) and the Warsaw Pact (May 1955) turned Europe’s political divide into two rival armed alliances facing each other in Germany.',
+      takeaway: 'Following the Berlin Blockade (1948–49), NATO (April 1949) and the Warsaw Pact (May 1955) turned Europe’s political divide into two rival armed alliances facing each other in Germany.',
       companion: {
-        photo: { src: 'images/gcse_cold_war/truman_signing_nato_1949.jpg', cap: '**NATO Signed (4 Apr 1949):** President Truman signs the collective-defence pact in Washington.' },
+        photo: { src: 'images/gcse_cold_war/truman_signing_nato_1949.jpg', cap: '**NATO Signed (4 Apr 1949):** US Secretary of State Dean Acheson signs the collective-defence pact in Washington as President Truman looks on.' },
         steps: [
           ['Apr 1949', '12 Western nations formed **NATO** under Article 5 collective defence.'],
           ['May/Oct 49', '**FRG (West)** & **GDR (East)** locked Germany into two rival sovereign states.'],
@@ -1617,7 +1696,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
         ['<svg viewBox="0 0 22 18"><defs><pattern id="leg-gdr-h" width="6" height="6" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="#fde68a"/><line x1="0" y1="0" x2="0" y2="6" stroke="#60a5fa" stroke-width="1.8" stroke-opacity="0.5"/></pattern></defs><rect x="1" y="2" width="20" height="14" rx="2" fill="url(#leg-gdr-h)" stroke="#b45309" stroke-width="1.3"/></svg>', 'German Reunification (3 Oct 1990)', 'GDR joins West Germany inside NATO'],
         ['<svg viewBox="0 0 22 18"><rect x="1" y="2" width="20" height="14" rx="2" fill="#fbbf24" stroke="#92400e" stroke-width="1.3"/></svg>', 'Baltic Independence (1990–91)', 'Lithuania (Mar 90), Latvia & Estonia'],
         ['<svg viewBox="0 0 22 18"><rect x="1" y="2" width="20" height="14" rx="2" fill="#fecdd3" stroke="#9f1239" stroke-width="1.5" stroke-dasharray="4,2"/></svg>', 'Dissolved USSR · 15 States (Dec 91)', 'Belavezha Accords, CIS & Gorbachev resigns'],
-        ['<svg viewBox="0 0 22 18"><line x1="1" y1="5" x2="21" y2="5" stroke="#dc2626" stroke-width="2.6" stroke-dasharray="5,2.5"/><rect x="1" y="10" width="20" height="7" rx="1.5" fill="#dbeafe" stroke="#64748b" stroke-width="1"/></svg>', 'Iron Curtain (1989)', 'NATO Western Europe'],
+        ['<svg viewBox="0 0 22 18"><line x1="1" y1="5" x2="21" y2="5" stroke="#dc2626" stroke-width="2.6" stroke-dasharray="5,2.5"/><rect x="1" y="10" width="20" height="7" rx="1.5" fill="#dbeafe" stroke="#64748b" stroke-width="1"/></svg>', 'Iron Curtain (1989)', 'Western & Non-Aligned Europe (NATO & neutral)'],
       ],
       takeaway: 'Between 1989 and Christmas Day 1991, six Eastern Bloc states turned non-Communist, Germany reunited inside NATO, the Warsaw Pact ended, and the Soviet Union broke into 15 independent republics.',
       companion: {
@@ -1628,7 +1707,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
           ['Jul–Dec 91', 'Warsaw Pact ended (Jul); Belavezha/Alma-Ata formed **CIS**; USSR ended **25 Dec 91**.'],
         ],
         pinsTitle: 'Key Map Locations',
-        pins: ['**Baltics (orange):** Lithuania (Mar 90), Latvia & Estonia broke away first.', '**Belavezha & Alma-Ata:** Dec 1991 accords formally dissolving the USSR.', '**15 pink republics:** Replaced one superpower from Ukraine to Kazakhstan.'],
+        pins: ['**Baltics (orange):** Lithuania (Mar 90), Latvia & Estonia broke away first.', '**Belavezha & Alma-Ata:** Dec 1991 accords formally dissolving the USSR.', '**15 former republics:** 12 pink (+ 3 orange Baltics) became independent states.'],
         quickCheck: ['Count the 6 amber 1989 revolution states along Russia’s former western buffer.', 'Do not say the Berlin Wall fall alone ended the USSR — that took two more years (Dec 1991).'],
       },
     },
@@ -1659,9 +1738,9 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
     { name: 'Winston Churchill', dates: 'UK PM 40–45, 51–55', ktNum: 1, role: 'British Prime Minister', img: 'images/warfare_british_society/ki_winston_churchill.jpg', cropBox: [0.43, 0.08, 0.30, 0.62], facts: ['Distrusted Stalin over Poland (45)', 'Replaced by Attlee mid-Potsdam', '1946 Fulton “Iron Curtain” speech'] },
     { name: 'Joseph Stalin', dates: '1924–53', ktNum: 1, role: 'Leader of the Soviet Union', img: 'images/ks3_cold_war/cw_l1_cameo_stalin_portrait_1942.jpg', crop: 'top', facts: ['Built Eastern Bloc satellite buffer', 'Ordered 1948–49 Berlin Blockade', 'Died March 1953 (not 1956/61!)'] },
     { name: 'Harry S. Truman', dates: 'US President 1945–53', ktNum: 1, role: 'President of the USA', img: 'images/ks3_cold_war/cw_l2_cameo_truman_portrait_1945.jpg', crop: 'top', facts: ['Clashed with Stalin at Potsdam', 'Issued 1947 Truman Doctrine', 'Backed Airlift & NATO (1949)'] },
-    { name: 'George Kennan', dates: '1946–47', ktNum: 1, role: 'US Diplomat in Moscow', img: 'images/cold_war/george_kennan_portrait_1947.jpg', crop: 'top', facts: ['Wrote 8,000-word Long Telegram', 'Warned USSR feared West yet retreated', 'Shaped US containment policy'] },
+    { name: 'George Kennan', dates: '1944–46', ktNum: 1, role: 'US Diplomat in Moscow', img: 'images/cold_war/george_kennan_portrait_1947.jpg', crop: 'top', facts: ['Wrote 8,000-word Long Telegram', 'Warned USSR feared West yet retreated', 'Shaped US containment policy'] },
     { name: 'Dwight Eisenhower', dates: 'US President 1953–61', ktNum: 1, role: 'President of the USA', img: 'images/aqa_cold_war/ki_dwight_eisenhower.jpg', crop: 'top', facts: ['No US troops to Hungary (1956)', 'Met Khrushchev at Camp David (59)', 'U-2 flight wrecked 1960 Paris'] },
-    { name: 'Nikita Khrushchev', dates: '1953–64', ktNum: 2, role: 'Soviet Premier', img: 'images/gcse_cold_war/kt2/cw_l5_b2_jfk_khrushchev_vienna_1961.jpg', cropBox: [0.06, 0.06, 0.33, 0.56], facts: ['Crushed Hungary (56); built Wall (61)', 'Placed nuclear missiles in Cuba (62)', 'Ousted in October 1964'] },
+    { name: 'Nikita Khrushchev', dates: '1953–64', ktNum: 2, role: 'Soviet Leader', img: 'images/gcse_cold_war/kt2/cw_l5_b2_jfk_khrushchev_vienna_1961.jpg', cropBox: [0.06, 0.06, 0.33, 0.56], facts: ['Crushed Hungary (56); built Wall (61)', 'Placed nuclear missiles in Cuba (62)', 'Ousted in October 1964'] },
     { name: 'Imre Nagy', dates: 'Oct–Nov 1956', ktNum: 1, role: 'Hungarian Reformer PM', img: 'images/gcse_cold_war/imre_nagy_portrait.jpg', crop: 'top', facts: ['Promised free multi-party elections', 'Declared Warsaw Pact exit (1 Nov)', 'Seized & executed in June 1958'] },
     // Page 37 (KT 2–3)
     { name: 'John F. Kennedy', dates: 'US President 1961–63', ktNum: 2, role: 'President of the USA', img: 'images/ks3_cold_war/cw_l4_cameo_jfk_white_house_portrait_1963.jpg', crop: 'top', facts: ['Faced Bay of Pigs & Vienna (61)', 'Quarantine + Turkey swap in Cuba (62)', '1963 Berlin speech & Test Ban'] },
@@ -1685,7 +1764,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
     lesson_6: ['US Perspectives', 'Soviet & Cuban Perspectives'],
     lesson_7: ['Czech Reformer Perspectives', 'Soviet & Allied Perspectives'],
     lesson_8: ['Western & Dissident Perspectives', 'Soviet & Hardline Perspectives'],
-    lesson_9: ['US / Western Perspectives', 'Soviet & Dissident Perspectives'],
+    lesson_9: ['US / Western Perspectives', 'Soviet Kremlin Perspectives'],
     lesson_10: ['US / Western Perspectives', 'Soviet Perspectives'],
     lesson_11: ['US / Reagan Perspectives', 'Soviet / Gorbachev Perspectives'],
     lesson_12: ['Western & Citizen Perspectives', 'Soviet Hardliner Perspectives'],
@@ -1737,7 +1816,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
       chron: [['1917', 'Bolshevik Revolution'], ['1918–20', 'Allies back Whites'], ['1938', 'Munich Pact'], ['Aug 1939', 'Nazi–Soviet Pact'], ['Jun 1941', 'Hitler invades USSR'], ['Dec 1941', 'USA joins war']],
       pov: [
         ['Believed one-party Communist dictatorship threatened free speech, religion, and democratic choice worldwide.', 'Distrusted Stalin bitterly after the 1939 Nazi–Soviet Pact enabled Hitler’s attack on Poland.'],
-        ['Remembered 1918–20 Western intervention as proof capitalist powers wanted to destroy the USSR.', 'Saw Munich (1938) as Western leaders pushing Hitler eastward toward Soviet borders.'],
+        ['Remembered 1918–20 Western intervention as proof capitalist powers wanted to destroy the USSR.', 'Saw Munich (1938) as Western leaders pushing Hitler eastwards towards Soviet borders.'],
       ],
       sig: [
         'Proves the Cold War started from **deep 1917–41 ideological clash**, not just one 1945 argument.',
@@ -1848,7 +1927,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
           h: '2 · 1947 — Truman Doctrine & Marshall Plan',
           b: [
             '**Greece & Turkey (Mar 1947):** Exhausted Britain quit funding anti-Communist forces; Truman pledged **$400m** to help “free peoples” resist subjugation.',
-            '**Marshall Plan (Jun 1947):** Offered **$13bn+** (rising toward $17bn) to rebuild war-torn Europe — **16 Western nations** accepted.',
+            '**Marshall Plan (Jun 1947):** Offered **$13bn+** (rising towards $17bn) to rebuild war-torn Europe — **16 Western nations** accepted.',
             '**Economic iron border:** Stalin refused open accounts, branding US grants **“dollar imperialism”** aimed at splitting his bloc.',
           ],
         },
@@ -1857,7 +1936,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
           b: [
             '**Cominform (Sep 1947):** Linked European Communist parties under Moscow orders; triggered strikes against US aid in France & Italy.',
             '**Tito expelled (1948):** Independent Yugoslav leader **Josip Broz Tito** refused Soviet control — showing Stalin punished dissent.',
-            '**Comecon (Jan 1949):** Directed Eastern Bloc trade toward Soviet needs while barring Marshall Plan links.',
+            '**Comecon (Jan 1949):** Directed Eastern Bloc trade towards Soviet needs while barring Marshall Plan links.',
           ],
         },
       ],
@@ -2015,7 +2094,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
         { k: '1958', t: '**2.7m refugees** trigger **Berlin Ultimatum**' },
         { k: '1959–61', t: 'Geneva, Camp David, **U-2 crash**, Paris & **Vienna**' },
         { k: 'Aug 1961', t: '**Berlin Wall** built; **Checkpoint Charlie** tanks' },
-        { k: 'Jun 1963', t: 'Ultimatum dropped; **JFK “Ich bin ein Berliner”**' },
+        { k: '1961–63', t: 'Ultimatum dropped (Oct 61); **JFK visit (Jun 63)**' },
       ],
       sections: [
         {
@@ -2082,8 +2161,8 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
         {
           h: '1 · 1959–1961 — Castro, Embargo & Bay of Pigs',
           b: [
-            '**Cuban Revolution (Jan 1959):** **Fidel Castro** ousted US-backed Batista and seized US-owned firms; Washington cut sugar buys & refused recognition.',
-            '**Shift toward Moscow:** Trading sugar for **Soviet oil**, Castro sought protection right **90 miles** off Florida.',
+            '**Cuban Revolution (Jan 1959):** **Fidel Castro** ousted US-backed Batista and seized US-owned firms; Washington cut sugar buys & severed ties (Jan 1961).',
+            '**Shift towards Moscow:** Trading sugar for **Soviet oil**, Castro sought protection just **90 miles** off Florida.',
             '**Bay of Pigs (17 Apr 1961):** 1,400 CIA-trained exiles crushed in **72 hours** without US air cover — pushing Castro to accept Soviet missiles (May 62).',
           ],
         },
@@ -2145,7 +2224,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
           b: [
             '**Rising opposition:** Economy stalled under hardliner **Antonín Novotný**; student protests in 1967 pushed him out for **Alexander Dubček (Jan 68)**.',
             '**“Socialism with a human face”:** Dubček kept communism yet wanted popular consent, ending **StB secret-police terror** and freeing travel.',
-            '**Ota Šik’s reforms:** Loosened state quotas so factories built consumer goods — alarming Moscow about drift toward Western trade.',
+            '**Ota Šik’s reforms:** Loosened state quotas so factories built consumer goods — alarming Moscow about drift towards Western trade.',
           ],
         },
         {
@@ -2411,7 +2490,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
       chron: [['Mar 1985', 'Gorbachev leads USSR'], ['Nov 1985', 'Geneva Summit'], ['Apr 1986', 'Chernobyl disaster'], ['Oct 1986', 'Reykjavik Summit'], ['8 Dec 87', 'INF Treaty signed'], ['Dec 1988', '500k UN troop cut']],
       pov: [
         ['Credited Reagan’s firm spending and SDI with bringing Gorbachev to the negotiating table.', 'Celebrated live INF missile destruction as proof trust could be verified.'],
-        ['Saw Gorbachev’s bold new thinking and honesty about economic crisis as the real driver of peace.', 'Argues dropping the Brezhnev Doctrine mattered even more than treaties for freeing Europe.'],
+        ['Saw Gorbachev’s bold new thinking and honesty about economic crisis as the real driver of peace.', 'Argued dropping the Brezhnev Doctrine mattered even more than treaties for freeing Europe.'],
       ],
       sig: [
         'Achieved the **first treaty ever to destroy live nuclear missiles** — ending arms-race panic.',
@@ -2439,7 +2518,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
       flow: [
         { k: 'May–Nov 89', t: '**Sinatra Doctrine**: Hungary, Poland & **Berlin Wall (9 Nov)**' },
         { k: 'Nov 89–90', t: '**Velvet Revolution**, Romania & **Reunification (Oct 90)**' },
-        { k: 'Jul 1991', t: 'Warsaw Pact dissolved; **Baltics** declare exit' },
+        { k: '1990–91', t: 'Warsaw Pact ends (Jul 91); **Baltics** break away' },
         { k: 'Dec 1991', t: '**Aug coup fails** → **CIS** → **USSR ends (25 Dec)**' },
       ],
       sections: [
@@ -2541,7 +2620,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
       ],
     },
     {
-      group: 'Question 2 — Analytical Narrative (8 marks each · ~12 mins · 3+ linked stages)',
+      group: 'Question 2 — Analytical Narrative (8 marks each · ~15 mins · 3+ linked stages)',
       items: [
         {
           q: 'Q2 · KT 1',
@@ -2577,8 +2656,8 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
   fillableTimelineOrganiser: [
     {
       pageNum: 74,
-      ktBadge: 'PART 1 OF 4 · KT 1A · 1941–1949',
-      heading: 'Fillable Visual Knowledge Organiser: 1941–1949',
+      ktBadge: 'PART 1 OF 4 · KT 1A · 1941–1955',
+      heading: 'Fillable Visual Knowledge Organiser: 1941–1955',
       range: 'Grand Alliance, Containment & Berlin Blockade',
       accentKt: 1,
       hasExamClock: false,
@@ -2617,8 +2696,8 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
     },
     {
       pageNum: 75,
-      ktBadge: 'PART 2 OF 4 · KT 1B–2A · 1956–1963',
-      heading: 'Fillable Visual Knowledge Organiser: 1956–1963',
+      ktBadge: 'PART 2 OF 4 · KT 1B–2A · 1956–1968',
+      heading: 'Fillable Visual Knowledge Organiser: 1956–1968',
       range: 'Hungary 1956, Berlin Wall & Cuban Missile Crisis',
       accentKt: 2,
       hasExamClock: false,
@@ -2765,7 +2844,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
     'images/gcse_cold_war/soviet_tank_budapest_1956.jpg': 'Soviet Tank in Budapest Square (1956)',
     'images/gcse_cold_war/nixon_brezhnev_salt1_1972.jpg': 'Nixon & Brezhnev Signing SALT 1 (1972)',
     'images/gcse_cold_war/prague_invasion_cia_photo_1968.jpg': 'Prague Invasion Aerial/Street Photo (1968)',
-    'images/gcse_cold_war/truman_signing_nato_1949.jpg': 'Truman Signing North Atlantic Treaty (1949)',
+    'images/gcse_cold_war/truman_signing_nato_1949.jpg': 'Dean Acheson Signing NATO Treaty (1949)',
     'images/gcse_cold_war/reagan_sdi_speech_1983.jpg': 'Reagan SDI Oval Office Address (1983)',
     'images/gcse_cold_war/kt3/cw_l12_banner_brandenburg_gate_wall_1989.jpg': 'Brandenburg Gate Wall Opening (1989)',
     'images/cold_war/candy_bomber_gail_halvorsen_1948.jpg': 'Lt. Gail Halvorsen, Berlin Airlift (1948)',

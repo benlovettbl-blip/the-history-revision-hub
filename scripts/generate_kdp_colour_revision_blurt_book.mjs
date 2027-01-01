@@ -86,19 +86,19 @@ const UNIT_REGISTRY = {
   cme_new: {
     cfg: CME_COLOUR_CONFIG,
     meta: CME_META,
-    defaultOutDir: path.join('G:\\My Drive\\HistoryStep Exports\\kdp', 'cme_colour_80p_v11'),
+    defaultOutDir: path.join('G:\\My Drive\\HistoryStep Exports\\kdp', 'cme_colour_80p_v12'),
     buildQuiz: () => buildCmeQuizSections(ROOT, selectLessonRetrievalQuestions),
   },
   gcse_cold_war: {
     cfg: COLD_WAR_COLOUR_CONFIG,
     meta: COLD_WAR_META,
-    defaultOutDir: path.join('G:\\My Drive\\HistoryStep Exports\\kdp', 'cold_war_colour_80p_v4'),
+    defaultOutDir: path.join('G:\\My Drive\\HistoryStep Exports\\kdp', 'cold_war_colour_80p_v5'),
     buildQuiz: () => buildColdWarQuizSections(ROOT, selectLessonRetrievalQuestions),
   },
   edexcel_medicine: {
     cfg: MEDICINE_COLOUR_CONFIG,
     meta: { unitId: 'edexcel_medicine', specCode: '1HI0/11', examPaper: 'Paper 1' },
-    defaultOutDir: path.join('G:\\My Drive\\HistoryStep Exports\\kdp', 'medicine_colour_118p_v7'),
+    defaultOutDir: path.join('G:\\My Drive\\HistoryStep Exports\\kdp', 'medicine_colour_118p_v8'),
     buildQuiz: () => MEDICINE_COLOUR_CONFIG.buildQuizSections(),
   },
 };
@@ -198,7 +198,7 @@ const PAPER_PRESETS = {
   },
   p1: {
     label: 'Paper 1',
-    commandIntro: 'Check Paper 1 Thematic Study & Historic Environment timings (1 hr 20 mins, 52 marks + 4 SPaG on Q5/Q6).',
+    commandIntro: 'Check Paper 1 Thematic Study & Historic Environment timings (1 hr 20 mins, 52 marks including 4 SPaG on Q5/Q6).',
     commandWords: [
       { badge: 'Q1–Q2b', sub: '2+2+8+4 = 16m', html: '<b>Historic Environment:</b> Two features (Q1a+b), source utility (Q2a), and 4-step follow-up enquiry naming a real archive (Q2b).', watchOut: 'Name a specific real archive in Q2b — never “Google” or generic “diaries”.' },
       { badge: 'Q3 & Q4', sub: '4 + 12 = 16 marks', html: '<b>Comparison &amp; Explain:</b> Q3 one explained similarity/difference across both periods; Q4 three PEEL paragraphs (3+ aspects).', watchOut: 'Q3 needs explicit comparison across BOTH periods; Q4 needs 3+ aspects past 8/12.' },
@@ -352,6 +352,10 @@ function esc(s) {
     .replace(/"/g, '&quot;');
 }
 
+function formatCircaHtml(str) {
+  return esc(str).replace(/\bc(\d{4})/g, '<span class="circa-c">c</span>$1');
+}
+
 function md(s) {
   return esc(s)
     .replace(/\*\*\*([^*\n]+)\*\*\*/g, '<strong><em>$1</em></strong>')
@@ -444,7 +448,16 @@ async function loadImageUri(
       .jpeg({ quality: 88 })
       .toBuffer();
   } else {
-    buf = await sharp(full)
+    let pipe = sharp(full);
+    if (Array.isArray(cropBox) && cropBox.length === 4) {
+      const m = await pipe.metadata();
+      const left = Math.max(0, Math.min(m.width - 10, Math.round(cropBox[0] * m.width)));
+      const top = Math.max(0, Math.min(m.height - 10, Math.round(cropBox[1] * m.height)));
+      const width = Math.max(10, Math.min(m.width - left, Math.round(cropBox[2] * m.width)));
+      const height = Math.max(10, Math.min(m.height - top, Math.round(cropBox[3] * m.height)));
+      pipe = pipe.extract({ left, top, width, height });
+    }
+    buf = await pipe
       .resize({ width: maxWidth, height: maxHeight, fit: 'inside', withoutEnlargement: true })
       .flatten({ background: '#ffffff' })
       .jpeg({ quality })
@@ -544,10 +557,13 @@ function figureInitials(rawName) {
   // Keep crisp acronyms (e.g. RAMC, FANY, BMJ) compact (2–3 uppercase letters)
   const firstTok = clean.split(/[\s,/&]+/)[0] || '';
   if (/^[A-Z]{2,3}$/.test(firstTok)) return firstTok;
-  // Handle Roman numerals (e.g. Edward III -> E3, Charles II -> C2)
+  // Handle Roman numerals (e.g. Edward III -> E3, Charles II -> C2; King Abdullah I -> KA)
   const parts = clean.split(/[\s,&]+/).filter((w) => w && !/^(?:of|the|and|vs|de|di|van|von|li|al)$/i.test(w));
   if (parts.length >= 2) {
     const roman = { I: '1', II: '2', III: '3', IV: '4', V: '5', VI: '6', VII: '7', VIII: '8' };
+    if (parts[parts.length - 1] === 'I' && /^(?:King|Queen|Emperor)\s+/i.test(base)) {
+      return (base[0] + parts[0][0]).toUpperCase();
+    }
     if (roman[parts[parts.length - 1]]) return (parts[0][0] + roman[parts[parts.length - 1]]).toUpperCase();
     return (parts[0][0] + parts[parts.length - 1][0]).toUpperCase();
   }
@@ -576,7 +592,8 @@ function trimClean(s, maxLen) {
 }
 
 function boldAnswerKeywords(answerText, keywords) {
-  const raw = trimClean(answerText, 108).replace(/"([^"]+)"/g, '“$1”');
+  let raw = trimClean(answerText, 128).replace(/"([^"]+)"/g, '“$1”').replace(/'/g, '’');
+  if (raw && !/[.!?’”)]$/.test(raw) && raw.split(/\s+/).length >= 6) raw += '.';
   const safe = esc(raw);
   if (Array.isArray(keywords) && keywords.length) {
     let out = safe;
@@ -1186,8 +1203,20 @@ body.theme-c .run-foot .rf-pg { background: var(--navy); color: #FFFFFF; padding
 .med-rag .rag-c { width: 10.8px; height: 10.8px; font-size: 5.75px; }
 .med-rag .book-map-bar { padding: 5.5px 10px; font-size: 7.15px; }
 
-/* ---- p. 5 BIG-PICTURE TURNING POINTS, CONTINUITY & SCOREBOARD ---- */
-.bp-inner { gap: 9px !important; padding: 10px 46px 28px 52px !important; }
+/* ---- p. 5 BIG-PICTURE VISUAL MAPS & SCOREBOARD ---- */
+.circa-c { font-family: 'Lora', serif; font-style: italic; font-weight: 700; text-transform: none; font-size: 0.88em; letter-spacing: 0; margin-right: 1px; }
+.bp-inner { gap: 8px !important; padding: 9px 46px 32px 52px !important; }
+.viz-stage {
+  flex: 1 1 auto; min-height: 0;
+  background-color: #FAF7F0;
+  background-image: radial-gradient(#CBD5E1 0.85px, transparent 0.85px);
+  background-size: 14px 14px;
+  border: 1.2px solid #DFD5C0;
+  border-radius: 7px;
+  overflow: hidden;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  padding: 5px;
+}
 .bp-list { flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; gap: 10px; }
 .bp-list.dense-5 { gap: 6.5px; }
 .bp-card { flex: 1 1 auto; min-height: 0; border: 1.2px solid var(--b); border-radius: 6px; overflow: hidden; background: #FFFFFF; display: flex; flex-direction: column; }
@@ -1214,7 +1243,7 @@ body.theme-c .run-foot .rf-pg { background: var(--navy); color: #FFFFFF; padding
 .toc2-sb {
   margin-top: 0 !important; flex: 0 0 auto; background: var(--ivory); border: 1px solid #DFD5C0;
   border-left: 4px solid var(--gold-bright); border-radius: 0 6px 6px 0;
-  padding: 9px 12px;
+  padding: 7.5px 11px;
 }
 .toc2-sb-hd { display: flex; justify-content: space-between; align-items: center; margin-bottom: 5.5px; }
 .toc2-sb-hd b { font-size: 8.4px; font-weight: 800; letter-spacing: 0.085em; text-transform: uppercase; color: var(--navy); }
@@ -1788,7 +1817,7 @@ const audioSealHtml = (navyHex = '#112038', goldHex = '#F2C15A', sizeMm = '43mm'
 </div>`;
 
 async function renderPage1Title() {
-  const { uri } = await loadImageUri(CFG.coverImage, { maxWidth: 2600, maxHeight: 1800, quality: 92, pageNo: 1, role: 'Title Page Plate' });
+  const { uri } = await loadImageUri(CFG.coverImage, { maxWidth: 2600, maxHeight: 1800, quality: 92, pageNo: 1, role: 'Title Page Plate', cropBox: CFG.coverCropBox || null });
   const richCards = Array.isArray(CFG.p1EraCards) && CFG.p1EraCards.length ? CFG.p1EraCards : null;
   const eraCount = richCards ? richCards.length : (CFG.coverEras?.length || 3);
   const eraChips = richCards
@@ -1818,7 +1847,7 @@ async function renderPage1Title() {
     <div class="tp-head">
       <div class="tp-eyebrow">${esc(CFG.boardEyebrow)}</div>
       <h1 class="tp-title">${balancedTitleHtml(CFG.coverTitle)}</h1>
-      <div class="tp-years">${esc(CFG.coverYears)}</div>
+      <div class="tp-years">${formatCircaHtml(CFG.coverYears)}</div>
       <div class="tp-sub">${esc(CFG.coverStrap)}</div>
       ${ARGS.author ? `<div class="tp-by">By <b>${esc(ARGS.author)}</b></div>` : ''}
     </div>
@@ -1922,7 +1951,7 @@ function renderPage2CopyrightMethod() {
         </div>
 
         <div class="imprint-box">
-          <p><b>Published by HistoryStep</b> (historystep.co.uk &middot; contact@historystep.co.uk). First Full-Colour Edition, 2027. Edition ID: <b>${esc(CFG.editionId)}</b>. Format: 8.5 &times; 11 in (215.9 &times; 279.4 mm), Standard Color, ${TOTAL_PAGES} pages.</p>
+          <p><b>Published by HistoryStep</b> (historystep.co.uk &middot; contact@historystep.co.uk). First Full-Colour Edition, 2027. Edition ID: <b>${esc(CFG.editionId)}</b>. Format: 8.5 &times; 11 in (215.9 &times; 279.4 mm), Standard Colour, ${TOTAL_PAGES} pages.</p>
           <p>${CFG.p2ImprintBoard || '<b>Independent Publication Notice (UK TMA 1994 s.11(2)(c)):</b> Aligned to Pearson Edexcel GCSE (9–1) History Paper 2 Period Study, Option P5 (1HI0/P5), 2026+ revised specification (55 mins, 32 marks, split Q1a/b 4+4m, 0 SPaG). Independent study guide; not endorsed by, sponsored by, or affiliated with Pearson Education Ltd or Edexcel.'}</p>
           ${CFG.p2ImprintImpartial === false || CFG.p2ImprintImpartial === '' ? '' : `<p>${CFG.p2ImprintImpartial || '<b>Statutory Impartiality Notice:</b> Written in strict compliance with Sections 406 and 407 of the Education Act 1996 and DfE <i>Political impartiality in schools</i> guidance (updated March 2025). Israeli, Palestinian, Arab state, British, US, and UN perspectives are presented factually and calmly.'}</p>`}
           <div class="imprint-note-row">
@@ -2077,29 +2106,239 @@ function renderPage4Timeline() {
   </section>`;
 }
 
+function buildStoryRouteSvg(rc, P) {
+  const k1 = P.kt[1], k2 = P.kt[2], k3 = P.kt[3];
+  const cardShDef = `<defs>
+    <filter id="p5CardSh" x="-6%" y="-6%" width="112%" height="118%">
+      <feDropShadow dx="0" dy="1.8" stdDeviation="2.2" flood-color="#0F172A" flood-opacity="0.10"/>
+    </filter>
+  </defs>`;
+  const stopCard = (cx, y, above, color, border, date, title, sub) => {
+    const w = 136, h = 68;
+    const x = Math.max(10, Math.min(718 - w - 10, cx - w / 2));
+    const cardY = above ? y - 22 - h : y + 22;
+    const stemY1 = above ? y - 9 : y + 9;
+    const stemY2 = above ? cardY + h : cardY;
+    return `
+    <line x1="${cx}" y1="${stemY1}" x2="${cx}" y2="${stemY2}" stroke="${color}" stroke-width="2"/>
+    <g filter="url(#p5CardSh)">
+      <rect x="${x}" y="${cardY}" width="${w}" height="${h}" rx="6" fill="#FFFFFF" stroke="${border}" stroke-width="1.25"/>
+      <rect x="${x}" y="${cardY}" width="${w}" height="18" rx="5" fill="${color}"/>
+      <rect x="${x}" y="${cardY + 12}" width="${w}" height="6" fill="${color}"/>
+      <text x="${x + w / 2}" y="${cardY + 12.2}" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="7.3" font-weight="800" fill="#FDE68A" letter-spacing="0.04em">${esc(date)}</text>
+      <text x="${x + w / 2}" y="${cardY + 34}" text-anchor="middle" font-family="Lora,serif" font-size="9.5" font-weight="700" fill="#14233C">${esc(title)}</text>
+      <text x="${x + w / 2}" y="${cardY + 47.5}" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="7.25" fill="#475569">${esc(sub[0] || '')}</text>
+      <text x="${x + w / 2}" y="${cardY + 58.5}" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="7.25" fill="#475569">${esc(sub[1] || '')}</text>
+    </g>
+    <circle cx="${cx}" cy="${y}" r="9.5" fill="#FFFFFF" stroke="${color}" stroke-width="3.6"/>
+    <circle cx="${cx}" cy="${y}" r="3.4" fill="${color}"/>`;
+  };
+  const xs1 = [118, 272, 426, 580];
+  const xs2 = [580, 426, 272, 118];
+  const xs3 = [118, 272, 426, 574];
+  const trackStops = (arr, xs, y, k) => arr.map((s, idx) => stopCard(xs[idx], y, idx % 2 === 0, k.main, k.border, s[0], s[1], s[2])).join('');
+
+  return `<svg viewBox="0 0 718 716" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;display:block;">
+    ${cardShDef}
+    <rect x="12" y="8" width="694" height="24" rx="5" fill="#14233C"/>
+    <text x="24" y="23.5" font-family="Inter,Arial,sans-serif" font-size="7.4" font-weight="800" fill="#FDE68A" letter-spacing="0.08em">STORY ROUTE:</text>
+    <circle cx="112" cy="20" r="4.5" fill="${k1.main}" stroke="#fff" stroke-width="1.2"/><text x="122" y="23.5" font-family="Inter,Arial,sans-serif" font-size="7.15" font-weight="700" fill="#FFFFFF">${esc(rc.legend[0])}</text>
+    <circle cx="294" cy="20" r="4.5" fill="${k2.main}" stroke="#fff" stroke-width="1.2"/><text x="304" y="23.5" font-family="Inter,Arial,sans-serif" font-size="7.15" font-weight="700" fill="#FFFFFF">${esc(rc.legend[1])}</text>
+    <circle cx="486" cy="20" r="4.5" fill="${k3.main}" stroke="#fff" stroke-width="1.2"/><text x="496" y="23.5" font-family="Inter,Arial,sans-serif" font-size="7.15" font-weight="700" fill="#FFFFFF">${esc(rc.legend[2])}</text>
+
+    <rect x="12" y="42" width="694" height="202" rx="8" fill="${k1.wash}" opacity="0.62"/>
+    <rect x="12" y="264" width="694" height="202" rx="8" fill="${k2.wash}" opacity="0.62"/>
+    <rect x="12" y="486" width="694" height="202" rx="8" fill="${k3.wash}" opacity="0.62"/>
+
+    <rect x="514" y="50" width="180" height="16" rx="8" fill="${k1.main}" opacity="0.14"/>
+    <text x="604" y="60.8" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="6.7" font-weight="800" fill="${k1.main}" letter-spacing="0.055em">${esc(rc.tracks[0])}</text>
+    <rect x="24" y="272" width="184" height="16" rx="8" fill="${k2.main}" opacity="0.14"/>
+    <text x="116" y="282.8" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="6.7" font-weight="800" fill="${k2.main}" letter-spacing="0.055em">${esc(rc.tracks[1])}</text>
+    <rect x="514" y="494" width="180" height="16" rx="8" fill="${k3.main}" opacity="0.14"/>
+    <text x="604" y="504.8" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="6.7" font-weight="800" fill="${k3.main}" letter-spacing="0.055em">${esc(rc.tracks[2])}</text>
+
+    <path d="M 38,144 L 642,144 A 42,42 0 0 1 684,186 L 684,324 A 42,42 0 0 1 642,366 L 76,366 A 42,42 0 0 0 34,408 L 34,546 A 42,42 0 0 0 76,588 L 654,588" fill="none" stroke="#CBD5E1" stroke-width="15" stroke-linecap="round"/>
+    <path d="M 38,144 L 642,144 A 42,42 0 0 1 684,186 L 684,254" fill="none" stroke="${k1.main}" stroke-width="11" stroke-linecap="round"/>
+    <path d="M 684,254 L 684,324 A 42,42 0 0 1 642,366 L 76,366 A 42,42 0 0 0 34,408 L 34,476" fill="none" stroke="${k2.main}" stroke-width="11" stroke-linecap="round"/>
+    <path d="M 34,476 L 34,546 A 42,42 0 0 0 76,588 L 654,588" fill="none" stroke="${k3.main}" stroke-width="11" stroke-linecap="round"/>
+    <path d="M 38,144 L 642,144 A 42,42 0 0 1 684,186 L 684,324 A 42,42 0 0 1 642,366 L 76,366 A 42,42 0 0 0 34,408 L 34,546 A 42,42 0 0 0 76,588 L 654,588" fill="none" stroke="#FFFFFF" stroke-width="2" opacity="0.5"/>
+
+    <g filter="url(#p5CardSh)">
+      <rect x="16" y="131" width="44" height="26" rx="13" fill="#14233C" stroke="#C9932F" stroke-width="2"/>
+      <text x="38" y="146.5" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="6.8" font-weight="800" fill="#FDE68A">${esc(rc.startLabel)}</text>
+    </g>
+    <g filter="url(#p5CardSh)">
+      <rect x="638" y="572" width="66" height="32" rx="16" fill="#14233C" stroke="#C9932F" stroke-width="2.4"/>
+      <text x="671" y="586" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="7.1" font-weight="800" fill="#FDE68A">${esc(rc.endTop)}</text>
+      <text x="671" y="596.5" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="6.0" font-weight="700" fill="#FFFFFF">${esc(rc.endSub)}</text>
+    </g>
+
+    <g filter="url(#p5CardSh)">
+      <rect x="442" y="242" width="266" height="24" rx="12" fill="#FFFBEB" stroke="#C9932F" stroke-width="1.4"/>
+      <text x="575" y="256.8" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="6.95" font-weight="800" fill="#92400E">${esc(rc.interchange1)}</text>
+    </g>
+    <g filter="url(#p5CardSh)">
+      <rect x="10" y="464" width="290" height="24" rx="12" fill="#FFFBEB" stroke="#C9932F" stroke-width="1.4"/>
+      <text x="155" y="478.8" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="6.95" font-weight="800" fill="#92400E">${esc(rc.interchange2)}</text>
+    </g>
+
+    ${trackStops(rc.stops.slice(0, 4), xs1, 144, k1)}
+    ${trackStops(rc.stops.slice(4, 8), xs2, 366, k2)}
+    ${trackStops(rc.stops.slice(8, 12), xs3, 588, k3)}
+
+    <text x="359" y="705" text-anchor="middle" font-family="Lora,serif" font-style="italic" font-size="8.0" fill="#475569">${esc(rc.footnote)}</text>
+  </svg>`;
+}
+
+function buildFiveEraMindMapSvg(mm, P) {
+  const eraPetal = (x, y, w, h, { color, wash, border, title, dates, pages, change, limit }) => `
+  <g filter="url(#p5MmSh)">
+    <rect x="${x}" y="${y}" width="${w}" height="${h}" rx="7" fill="#FFFFFF" stroke="${border}" stroke-width="1.3"/>
+    <path d="M${x},${y + 7} Q${x},${y} ${x + 7},${y} L${x + w - 7},${y} Q${x + w},${y} ${x + w},${y + 7} L${x + w},${y + 26} L${x},${y + 26} Z" fill="${color}"/>
+    <text x="${x + 10}" y="${y + 16.5}" font-family="Inter,Arial,sans-serif" font-size="8.0" font-weight="800" fill="#FFFFFF" letter-spacing="0.03em">${esc(title)}</text>
+    <text x="${x + w - 9}" y="${y + 16.5}" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="6.9" font-weight="700" fill="#FDE68A">${esc(dates)} · ${esc(pages)}</text>
+
+    <rect x="${x + 8}" y="${y + 34}" width="${w > 280 ? (w - 22) * 0.56 : w - 16}" height="${w > 280 ? h - 42 : Math.round((h - 48) * 0.58)}" rx="5" fill="${wash}" stroke="${border}" stroke-width="0.9"/>
+    <text x="${x + 16}" y="${y + 46.5}" font-family="Inter,Arial,sans-serif" font-size="6.8" font-weight="800" fill="${color}" letter-spacing="0.06em">KEY CHANGES &amp; FEATURES</text>
+    ${change.map((ln, i) => `
+      <circle cx="${x + 17}" cy="${y + (w > 280 ? 59 : 55.0) + i * (w > 280 ? 17.5 : 11.4)}" r="1.9" fill="${color}"/>
+      <text x="${x + 23}" y="${y + (w > 280 ? 61.8 : 57.8) + i * (w > 280 ? 17.5 : 11.4)}" font-family="Inter,Arial,sans-serif" font-size="${w > 280 ? '7.55' : '7.25'}" font-weight="500" fill="#1E293B">${esc(ln)}</text>`).join('')}
+
+    ${(() => {
+      const lx = w > 280 ? x + 8 + (w - 22) * 0.56 + 6 : x + 8;
+      const ly = w > 280 ? y + 34 : y + 34 + Math.round((h - 48) * 0.58) + 5;
+      const lw = w > 280 ? (w - 22) * 0.44 : w - 16;
+      const lh = w > 280 ? h - 42 : Math.round((h - 48) * 0.42);
+      return `
+      <rect x="${lx}" y="${ly}" width="${lw}" height="${lh}" rx="5" fill="#FFFBEB" stroke="#D97706" stroke-width="1.15" stroke-dasharray="4,2.5"/>
+      <text x="${lx + 8}" y="${ly + 13}" font-family="Inter,Arial,sans-serif" font-size="6.7" font-weight="800" fill="#B45309" letter-spacing="0.06em">LIMITS &amp; CONTINUITY</text>
+      ${limit.map((ln, i) => `
+        <circle cx="${lx + 9}" cy="${ly + 23.0 + i * (w > 280 ? 17 : 12.2)}" r="1.8" fill="#D97706"/>
+        <text x="${lx + 15}" y="${ly + 25.8 + i * (w > 280 ? 17 : 12.2)}" font-family="Inter,Arial,sans-serif" font-size="7.2" fill="#334155">${esc(ln)}</text>`).join('')}`;
+    })()}
+  </g>`;
+
+  const e1 = mm.eras[0], e2 = mm.eras[1], e3 = mm.eras[2], e4 = mm.eras[3];
+  const wf = mm.bottomAnchor;
+  return `<svg viewBox="0 0 718 716" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;display:block;">
+    <defs>
+      <filter id="p5MmSh" x="-6%" y="-6%" width="112%" height="118%">
+        <feDropShadow dx="0" dy="1.8" stdDeviation="2.2" flood-color="#0F172A" flood-opacity="0.10"/>
+      </filter>
+      <filter id="p5HubSh" x="-12%" y="-12%" width="124%" height="130%">
+        <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0F172A" flood-opacity="0.22"/>
+      </filter>
+      <marker id="p5GoldArr" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+        <path d="M0 1.2 L8.8 5 L0 8.8 Z" fill="#C9932F"/>
+      </marker>
+    </defs>
+
+    <path d="M 284,284 C 245,235 205,212 178,180" fill="none" stroke="${P.kt[1].main}" stroke-width="6" stroke-linecap="round"/>
+    <path d="M 434,284 C 473,235 513,212 540,180" fill="none" stroke="${P.kt[2].main}" stroke-width="6" stroke-linecap="round"/>
+    <path d="M 263,324 L 238,324" fill="none" stroke="${P.kt[3].main}" stroke-width="6" stroke-linecap="round"/>
+    <path d="M 455,324 L 480,324" fill="none" stroke="${P.kt[4].main}" stroke-width="6" stroke-linecap="round"/>
+    <path d="M 359,372 C 359,412 359,438 359,468" fill="none" stroke="${P.kt[5].main}" stroke-width="6.5" stroke-linecap="round"/>
+
+    <path d="M 346,96 L 372,96" fill="none" stroke="#C9932F" stroke-width="2.6" marker-end="url(#p5GoldArr)"/>
+    <path d="M 540,182 L 540,218" fill="none" stroke="#C9932F" stroke-width="2.4" marker-end="url(#p5GoldArr)"/>
+    <path d="M 178,220 L 178,184" fill="none" stroke="#C9932F" stroke-width="2" stroke-dasharray="4,2.5"/>
+    <g filter="url(#p5MmSh)">
+      <rect x="255" y="206" width="208" height="22" rx="11" fill="#FFFBEB" stroke="#C9932F" stroke-width="1.25"/>
+      <text x="359" y="220.2" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="7.1" font-weight="800" fill="#92400E">${esc(mm.topLink)}</text>
+    </g>
+    <g filter="url(#p5MmSh)">
+      <rect x="236" y="422" width="246" height="22" rx="11" fill="#FFFBEB" stroke="#C9932F" stroke-width="1.25"/>
+      <text x="359" y="436.2" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="7.1" font-weight="800" fill="#92400E">${esc(mm.bottomLink)}</text>
+    </g>
+
+    ${eraPetal(10, 10, 332, 168, { color: P.kt[1].main, wash: P.kt[1].wash, border: P.kt[1].border, ...e1 })}
+    ${eraPetal(376, 10, 332, 168, { color: P.kt[2].main, wash: P.kt[2].wash, border: P.kt[2].border, ...e2 })}
+    ${eraPetal(10, 224, 228, 200, { color: P.kt[3].main, wash: P.kt[3].wash, border: P.kt[3].border, ...e3 })}
+    ${eraPetal(480, 224, 228, 200, { color: P.kt[4].main, wash: P.kt[4].wash, border: P.kt[4].border, ...e4 })}
+
+    <g filter="url(#p5HubSh)">
+      <rect x="263" y="276" width="192" height="96" rx="48" fill="#14233C" stroke="#C9932F" stroke-width="3"/>
+      <rect x="270" y="283" width="178" height="82" rx="41" fill="none" stroke="#F6CF78" stroke-width="1" stroke-dasharray="3.5,2.5" opacity="0.75"/>
+      <text x="359" y="303" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="7.2" font-weight="800" fill="#F6CF78" letter-spacing="0.14em">BIG-PICTURE MIND MAP</text>
+      <text x="359" y="324" text-anchor="middle" font-family="Lora,serif" font-size="15.0" font-weight="700" fill="#FFFFFF">${esc(mm.hubTitle)}</text>
+      <text x="359" y="342" text-anchor="middle" font-family="Cinzel,serif" font-size="11.2" font-weight="700" fill="#FDE68A" letter-spacing="0.06em">${formatCircaHtml(mm.hubDates).replace('<span class="circa-c">c</span>', '<tspan font-family="Lora,serif" font-style="italic" font-size="10.2" letter-spacing="0">c</tspan>')}</text>
+      <text x="359" y="356" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="6.9" font-weight="600" fill="#CBD5E1">${esc(mm.hubSub)}</text>
+    </g>
+
+    <g filter="url(#p5MmSh)">
+      <rect x="10" y="468" width="698" height="148" rx="7" fill="#FFFFFF" stroke="${P.kt[5].border}" stroke-width="1.35"/>
+      <path d="M10,475 Q10,468 17,468 L701,468 Q708,468 708,475 L708,494 L10,494 Z" fill="${P.kt[5].main}"/>
+      <text x="22" y="484.5" font-family="Inter,Arial,sans-serif" font-size="8.2" font-weight="800" fill="#FFFFFF" letter-spacing="0.04em">${esc(wf.header)}</text>
+      <text x="696" y="484.5" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="7.4" font-weight="700" fill="#FDE68A">${esc(wf.pages)}</text>
+      ${wf.boxes.map((bx, i) => {
+        const bxX = [20, 195, 370, 545][i];
+        const bxW = i === 3 ? 153 : 166;
+        const isWarn = i === 3;
+        return `
+      <rect x="${bxX}" y="504" width="${bxW}" height="101" rx="5" fill="${isWarn ? '#FFFBEB' : P.kt[5].wash}" stroke="${isWarn ? '#D97706' : P.kt[5].border}"${isWarn ? ' stroke-width="1.2" stroke-dasharray="4,2.5"' : ''}/>
+      <text x="${bxX + 10}" y="519" font-family="Inter,Arial,sans-serif" font-size="7.25" font-weight="800" fill="${isWarn ? '#B45309' : P.kt[5].main}">${esc(bx.title)}</text>
+      ${bx.bullets.map((ln, j) => `<text x="${bxX + 10}" y="${535 + j * 15}" font-family="Inter,Arial,sans-serif" font-size="7.35" fill="${isWarn ? '#334155' : '#1E293B'}">▸ ${esc(ln)}</text>`).join('')}
+      <text x="${bxX + 10}" y="596" font-family="Inter,Arial,sans-serif" font-size="6.9" font-weight="700" fill="${isWarn ? '#B45309' : P.kt[5].main}">${esc(bx.foot)}</text>`;
+      }).join('')}
+    </g>
+
+    <g filter="url(#p5MmSh)">
+      <rect x="10" y="630" width="698" height="74" rx="7" fill="#14233C"/>
+      <rect x="10" y="630" width="5" height="74" rx="2" fill="#C9932F"/>
+      <text x="28" y="647" font-family="Inter,Arial,sans-serif" font-size="7.35" font-weight="800" fill="#FDE68A" letter-spacing="0.095em">${esc(mm.factorsHeader)}</text>
+      ${mm.factors.map((fc, i) => {
+        const fx = [28, 198, 368, 538][i];
+        const fw = i === 3 ? 154 : 160;
+        return `
+      <rect x="${fx}" y="656" width="${fw}" height="36" rx="5" fill="${fc.color}"/>
+      <text x="${fx + fw / 2}" y="671.5" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="7.4" font-weight="800" fill="#FFFFFF">${esc(fc.title)}</text>
+      <text x="${fx + fw / 2}" y="683.5" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="6.6" fill="${fc.subColor}">${esc(fc.sub)}</text>`;
+      }).join('')}
+    </g>
+  </svg>`;
+}
+
 function renderPage5Roadmap() {
   const ktNums = [...new Set(EXAMINED_TOPICS.map((t) => t.ktNum))].sort((a, b) => a - b);
   const isDense = ktNums.length > 3;
-  const topicIndexMap = new Map(EXAMINED_TOPICS.map((t, idx) => [t.id, idx]));
-  const c = runningChrome(5, '<b>Big Picture &amp; Quiz Scoreboard</b>', `${ktNums.length} ${isDense ? 'Eras' : 'Key Topics'}`);
+  const hasStoryRoute = Boolean(CFG.p5StoryRoute);
+  const hasMindMap = Boolean(CFG.p5MindMap);
+  const hdrAccent = hasMindMap ? COVER_ACCENT : P.navy;
+  const c = runningChrome(5, '<b>Big Picture &amp; Quiz Scoreboard</b>', hasStoryRoute ? '12 Key Stops' : (hasMindMap ? '5 Eras · 1 Map' : `${ktNums.length} ${isDense ? 'Eras' : 'Key Topics'}`), hdrAccent);
 
-  const cardsHtml = ktNums.map((n) => {
-    const k = P.kt[n];
-    const list = EXAMINED_TOPICS.filter((t) => t.ktNum === n);
-    const revPgs = list.map((t) => TOPIC_REV_PG.get(t.id));
-    const minRev = Math.min(...revPgs);
-    const maxRev = Math.max(...revPgs);
-    const firstIdx = topicIndexMap.get(list[0].id);
-    const lastIdx = topicIndexMap.get(list[list.length - 1].id);
-    const blL = L.part2Start + firstIdx * 2;
-    const blR = L.part2Start + lastIdx * 2 + 1;
-    const rangeMeta = `Part 1 pp. ${minRev}–${maxRev} · Recall pp. ${blL}–${blR}`;
-    const leftLbl = isDense ? 'Key Turning Points &amp; Breakthroughs' : 'Key Turning Points';
-    const rightLbl = isDense ? 'Continuity &amp; Limits' : 'Persisting Tensions &amp; Continuity';
-    const takeawayHtml = !isDense && k.takeaway
-      ? `<div class="bp-takeaway"><b>Big-Picture Takeaway:</b>${esc(k.takeaway)}</div>`
-      : '';
-    return `
+  let stageHtml = '';
+  let kickerTxt = 'Big-Picture Overview · Turning Points, Continuity & Score Tracker';
+  let pillBig = String(ktNums.length);
+  let pillSub = isDense ? 'ERAS' : 'KEY TOPICS';
+  if (hasStoryRoute) {
+    stageHtml = `<div class="viz-stage">${buildStoryRouteSvg(CFG.p5StoryRoute, P)}</div>`;
+    kickerTxt = CFG.p5StoryRoute.kicker || 'Big-Picture Story Route · 12 Key Stops';
+    pillBig = '12';
+    pillSub = 'KEY STOPS';
+  } else if (hasMindMap) {
+    stageHtml = `<div class="viz-stage">${buildFiveEraMindMapSvg(CFG.p5MindMap, P)}</div>`;
+    kickerTxt = CFG.p5MindMap.kicker || 'Big-Picture Mind Map · 5 Connected Eras & 4 Factors';
+    pillBig = '5';
+    pillSub = 'ERAS · 1 MAP';
+  } else {
+    const topicIndexMap = new Map(EXAMINED_TOPICS.map((t, idx) => [t.id, idx]));
+    const cardsHtml = ktNums.map((n) => {
+      const k = P.kt[n];
+      const list = EXAMINED_TOPICS.filter((t) => t.ktNum === n);
+      const revPgs = list.map((t) => TOPIC_REV_PG.get(t.id));
+      const minRev = Math.min(...revPgs);
+      const maxRev = Math.max(...revPgs);
+      const firstIdx = topicIndexMap.get(list[0].id);
+      const lastIdx = topicIndexMap.get(list[list.length - 1].id);
+      const blL = L.part2Start + firstIdx * 2;
+      const blR = L.part2Start + lastIdx * 2 + 1;
+      const rangeMeta = `Part 1 pp. ${minRev}–${maxRev} · Recall pp. ${blL}–${blR}`;
+      const leftLbl = isDense ? 'Key Turning Points &amp; Breakthroughs' : 'Key Turning Points';
+      const rightLbl = isDense ? 'Continuity &amp; Limits' : 'Persisting Tensions &amp; Continuity';
+      const takeawayHtml = !isDense && k.takeaway
+        ? `<div class="bp-takeaway"><b>Big-Picture Takeaway:</b>${esc(k.takeaway)}</div>`
+        : '';
+      return `
       <div class="bp-card" style="--c:${k.main};--w:${k.wash};--b:${k.border};">
         <div class="bp-hd">
           <div class="bp-hd-l"><b>${esc(k.title)}</b></div>
@@ -2117,7 +2356,9 @@ function renderPage5Roadmap() {
         </div>
         ${takeawayHtml}
       </div>`;
-  }).join('');
+    }).join('');
+    stageHtml = `<div class="bp-list${isDense ? ' dense-5' : ''}">${cardsHtml}</div>`;
+  }
 
   const sbHtml = Array.isArray(CFG.quizScoreboard) && CFG.quizScoreboard.length === 4
     ? CFG.quizScoreboard.map(([lbl, col]) => `<div class="score-cell" style="--c:${col};"><span>${esc(lbl)}</span><b>___ / 20</b></div>`).join('')
@@ -2131,21 +2372,21 @@ function renderPage5Roadmap() {
   const barRight = CFG.p5BarRight || 'Q1a/b (4+4m) &middot; Q2 (8m) &middot; Q3 (2&times;8m)';
 
   return `
-  <section class="page recto cf-page" data-page="5" data-kind="roadmap" style="--c:${P.navy};">
-    <header class="vh" style="--c:${P.navy};">
+  <section class="page recto cf-page" data-page="5" data-kind="roadmap" style="--c:${hdrAccent};">
+    <header class="vh" style="--c:${hdrAccent};">
       <div class="vh-main">
-        <div class="vh-kt">Big-Picture Overview &middot; Turning Points, Continuity &amp; Score Tracker</div>
+        <div class="vh-kt">${esc(kickerTxt)}</div>
         <h1>${esc(CFG.p5Title || '50 Years at a Glance: Turning Points & Continuity')}</h1>
         <div class="vh-q">${esc(CFG.p5Subtitle || 'See the whole story before zooming into individual pages — then log your 80-question quiz scores below.')}</div>
       </div>
       <div class="vh-hub">
-        <div class="vh-num-pill"><b>${ktNums.length}</b><span>${isDense ? 'ERAS' : 'KEY TOPICS'}</span></div>
+        <div class="vh-num-pill"><b>${pillBig}</b><span>${esc(pillSub)}</span></div>
       </div>
     </header>
     <div class="c-body-wrap">
-      ${edgeStripHtml(P.navy)}
+      ${edgeStripHtml(hdrAccent)}
       <div class="c-inner bp-inner">
-        <div class="bp-list${isDense ? ' dense-5' : ''}">${cardsHtml}</div>
+        ${stageHtml}
         <div class="exam-bar">
           <span>${barLeft}</span>
           <span class="right">${barRight}</span>
@@ -2551,7 +2792,7 @@ async function renderWhosWhoSinglePage(pIdx, pgNo) {
         <div>
           <div class="kicker" style="--c:var(--gold);">${esc(CFG.whosWhoKicker || '16 Key Individuals Across 1945–1995')}</div>
           <h1 class="h-serif" style="font-size:19px;margin-bottom:2px;">${esc(heading)}</h1>
-          <p style="font-size:9px;color:var(--muted);">Cover the bullet points beneath each portrait to test yourself aloud${wwQrSvg ? ', or scan the audio QR to hear all 8 spoken bios' : ' before attempting Part 3 quizzes'}.</p>
+          <p style="font-size:9px;color:var(--muted);">Cover the bullet points beside each portrait to test yourself aloud${wwQrSvg ? ', or scan the audio QR to hear all 8 spoken bios' : ' before attempting Part 3 quizzes'}.</p>
         </div>
         ${wwQrSvg ? `<div class="ww-qr">${wwQrSvg}<span>AUDIO BIOS</span></div>` : ''}
       </div>
@@ -2598,12 +2839,27 @@ async function renderPart2FacingSpreads() {
     const jd = recap.judgement || {};
     const winIdx = Number(jd.winningNodeIndex ?? 0);
 
-    const expandRecapDisplay = (s) => String(s || '')
-      .replace(/60–73%/g, '~60%')
-      .replace(/60 to 73%/g, 'about 60%')
-      .replace(/\bPop\./g, 'Population')
-      .replace(/\b(\d+)\s+wks\b/g, '$1 weeks')
-      .replace(/\b(\d+)\s+yrs\b/g, '$1 years');
+    const expandRecapDisplay = (s) => {
+      let out = String(s || '')
+        .replace(/60–73%/g, '~60%')
+        .replace(/60 to 73%/g, 'about 60%')
+        .replace(/\bPop\./g, 'Population')
+        .replace(/\b(\d+)\s+wks\b/g, '$1 weeks')
+        .replace(/\b(\d+)\s+yrs\b/g, '$1 years');
+      if (Array.isArray(CFG.recapPatches)) {
+        for (const [re, rep] of CFG.recapPatches) out = out.replace(re, rep);
+      }
+      out = out
+        .replace(/\btoward\b/g, 'towards')
+        .replace(/\bToward\b/g, 'Towards')
+        .replace(/\bpercent\b/g, 'per cent')
+        .replace(/\bfueling\b/g, 'fuelling')
+        .replace(/\beastward\b/g, 'eastwards')
+        .replace(/\bairplane\b/g, 'aircraft')
+        .replace(/\bAirplane\b/g, 'Aircraft')
+        .replace(/\bshrunk\b/g, 'shrank');
+      return out;
+    };
     // --- LEFT PAGE: 1-Min Recall Key (v5 editorial: numbered rows on white, hairline rules, zero stretched boxes) ---
     const rkRows = recap.nodes.map((n, j) => {
       const boosts = (n.boostDetails || []).slice(1, 3).map((b) => expandRecapDisplay(b?.title)).filter(Boolean);
@@ -2611,7 +2867,7 @@ async function renderPart2FacingSpreads() {
       <div class="rk-row">
         <div class="rk-n">${j + 1}</div>
         <div class="rk-main">
-          <div class="rk-h"><span class="rk-tag">${esc(n.tag)}</span><h2>${esc(n.headline)}</h2></div>
+          <div class="rk-h"><span class="rk-tag">${esc(n.tag)}</span><h2>${esc(expandRecapDisplay(n.headline))}</h2></div>
           <div class="rk-g">
             <div>
               <div class="rk-lbl">Key Facts</div>
@@ -2620,7 +2876,7 @@ async function renderPart2FacingSpreads() {
             </div>
             <div class="rk-link">
               <div class="rk-lbl">${esc(lp.colR)}</div>
-              <p class="rk-jl">${esc(n.judgementLine || '')}</p>
+              <p class="rk-jl">${esc(expandRecapDisplay(n.judgementLine || ''))}</p>
               ${boosts.length ? `<div class="rk-lbl rk-lbl2">Grade 8–9 Detail</div><ul class="rk-boost">${boosts.map((b) => `<li>${esc(b)}</li>`).join('')}</ul>` : ''}
             </div>
           </div>
@@ -2654,13 +2910,13 @@ async function renderPart2FacingSpreads() {
         <div class="rk-bottom">
           <div class="rk-panel">
             <h3>&#9733; Model Verdict (Pillar ${winIdx + 1})</h3>
-            <p><b>${esc(jd.headline || '')}</b> &mdash; ${esc(jd.sub || '')}</p>
-            <p class="rk-or"><b>Or argue:</b> ${esc(jd.counter || '')}</p>
+            <p><b>${esc(expandRecapDisplay(jd.headline || ''))}</b> &mdash; ${esc(expandRecapDisplay(jd.sub || ''))}</p>
+            <p class="rk-or"><b>Or argue:</b> ${esc(expandRecapDisplay(jd.counter || ''))}</p>
           </div>
           <div class="rk-panel gold">
             <h3>Going Deeper &mdash; 2 Stretch Answers</h3>
-            <p><b>1. ${esc(stretchA.title || '')}:</b> ${esc(stretchA.link || stretchA.detail || '')}</p>
-            <p><b>2. ${esc(stretchB.title || '')}:</b> ${esc(stretchB.link || stretchB.detail || '')}</p>
+            <p><b>1. ${esc(expandRecapDisplay(stretchA.title || ''))}:</b> ${esc(expandRecapDisplay(stretchA.link || stretchA.detail || ''))}</p>
+            <p><b>2. ${esc(expandRecapDisplay(stretchB.title || ''))}:</b> ${esc(expandRecapDisplay(stretchB.link || stretchB.detail || ''))}</p>
           </div>
         </div>
 
@@ -2720,7 +2976,7 @@ async function renderPart2FacingSpreads() {
       </header>
       <div class="bl-eq">
         <div>
-          <div class="bl-eq-k">${esc(CFG.coverTitle)} (${esc(t.dates)}) &middot; Check opposite on p. ${leftPg}</div>
+          <div class="bl-eq-k">${esc(t.recallHeaderTitle || CFG.coverTitle)} (${esc(t.dates)}) &middot; Check opposite on p. ${leftPg}</div>
           <h1>${esc(recap.hookQuestion)}</h1>
           <div class="rt">Cover p. ${leftPg}, recall 3 facts per pillar + link (or scan QR &amp; say aloud), then green-pen.</div>
         </div>
@@ -2756,9 +3012,9 @@ async function renderPart2FacingSpreads() {
           <div class="bl-panel gold">
             <div class="bl-ptitle">GOING DEEPER &mdash; 2 STRETCH FACTS</div>
             <div class="bl-prompt">Extra dates, names, or figures to push past Grade 6:</div>
-            <div class="bl-prompt" style="margin-top:2px;font-weight:700;color:var(--navy);">Clue 1:</div>
+            <div class="bl-prompt" style="margin-top:2px;font-weight:700;color:var(--navy);">Stretch fact 1:</div>
             <div class="bline"></div>
-            <div class="bl-prompt" style="margin-top:4px;font-weight:700;color:var(--navy);">Clue 2:</div>
+            <div class="bl-prompt" style="margin-top:4px;font-weight:700;color:var(--navy);">Stretch fact 2:</div>
             <div class="bline"></div>
             <div class="bl-gap-head">TOP GREEN-PEN GAP TO RE-TEST NEXT TIME</div>
             <div class="bline"></div>
@@ -2775,7 +3031,7 @@ async function renderPart2FacingSpreads() {
               <div class="bline"><span class="ln-n">3.</span></div>
             </div>
             <div>
-              <div class="bl-col-lbl">${i === EXAMINED_TOPICS.length - 1 ? esc(CFG.finalRecallColLabel || 'FINAL 1-SENTENCE JUDGMENT (1945–95)') : '1-SENTENCE LINK TO THE NEXT EVENT'}</div>
+              <div class="bl-col-lbl">${i === EXAMINED_TOPICS.length - 1 ? esc(CFG.finalRecallColLabel || `FINAL 1-SENTENCE JUDGEMENT (${CFG.coverYears})`) : '1-SENTENCE LINK TO THE NEXT EVENT'}</div>
               <div class="bline"></div>
               <div class="bline"></div>
               <div class="bline"></div>
@@ -2815,10 +3071,12 @@ function renderQuizAndCompactKeys(quizSections4) {
     for (let h = 0; h < 2; h++) {
       const pgNo = L.quizStart + sIdx * 2 + h;
       const chunk = qs.slice(h * 10, h * 10 + 10);
-      const c = runningChrome(pgNo, `<b>Part 3 · Quick-Fire Quiz &middot; ${esc(displayBadge)}</b>`, h === 0 ? 'Questions 1–10' : 'Questions 11–20', k.main);
+      const qStartNum = chunk[0]?.num ?? (sIdx * 20 + h * 10 + 1);
+      const qEndNum = chunk[chunk.length - 1]?.num ?? (qStartNum + chunk.length - 1);
+      const c = runningChrome(pgNo, `<b>Part 3 · Quick-Fire Quiz &middot; ${esc(displayBadge)}</b>`, `Questions ${qStartNum}–${qEndNum}`, k.main);
       const itemsHtml = chunk.map((q) => `
       <div class="q-item">
-        <div class="q-stem"><b class="qn">${q.num}.</b><span>${esc(q.q)}</span></div>
+        <div class="q-stem"><b class="qn">${q.num}.</b><span>${esc(String(q.q || '').replace(/'/g, '’'))}</span></div>
         <div class="q-ans-line${h === 1 ? '' : ' tall'}"></div>
         <div class="q-ans-line"></div>
       </div>`).join('');
@@ -2833,7 +3091,7 @@ function renderQuizAndCompactKeys(quizSections4) {
               <h2>${esc(displayBadge)} &middot; ${esc(displayTitle)}</h2>
               <p>${esc(sec.subtitle)}</p>
             </div>
-            <div style="text-align:right;font-size:8.6px;font-weight:800;color:${k.main};white-space:nowrap;">${h === 0 ? 'Q1–10' : 'Q11–20 · Score ___/20'}</div>
+            <div style="text-align:right;font-size:8.6px;font-weight:800;color:${k.main};white-space:nowrap;">${h === 0 ? `Q${qStartNum}–${qEndNum}` : `Q${qStartNum}–${qEndNum} · Score ___/20`}</div>
           </div>
           <div class="q-list">${itemsHtml}</div>
         </div>
@@ -2872,7 +3130,7 @@ function renderQuizAndCompactKeys(quizSections4) {
     <div class="page-body">
       <div class="kicker" style="--c:var(--kt1);">Fast Green-Pen Checking · Zero Repeated Question Text</div>
       <h1 class="h-serif" style="font-size:18.5px;margin-bottom:2px;">${esc(CFG.quizKeyHeadings?.[0] || 'Answer Key: KT 1 & KT 2 (Questions 1–40)')}</h1>
-      <p style="font-size:8.6px;color:var(--muted);margin-bottom:7px;">Bolded dates, names, and terms mark the exact facts needed for full credit. Copy your scores onto <b>p. 3</b>.</p>
+      <p style="font-size:8.6px;color:var(--muted);margin-bottom:7px;">Bolded dates, names, and terms mark the exact facts needed for full credit. Copy your scores onto <b>p. 5</b>.</p>
       <div class="ak2-grid">
         ${renderKeyCol(quizSections4[0], kl[0], `pp. ${L.quizStart}–${L.quizStart + 1}`)}
         ${renderKeyCol(quizSections4[1], kl[1], `pp. ${L.quizStart + 2}–${L.quizStart + 3}`)}
@@ -2889,7 +3147,7 @@ function renderQuizAndCompactKeys(quizSections4) {
     <div class="page-body">
       <div class="kicker" style="--c:${P.kt[4] ? 'var(--kt4)' : 'var(--kt3)'};">Fast Green-Pen Checking · Zero Repeated Question Text</div>
       <h1 class="h-serif" style="font-size:18.5px;margin-bottom:2px;">${esc(CFG.quizKeyHeadings?.[1] || 'Answer Key: KT 3 & Synoptic Mixed (Questions 41–80)')}</h1>
-      <p style="font-size:8.6px;color:var(--muted);margin-bottom:7px;">Bolded dates, names, and terms mark the exact facts needed for full credit. Log your total <b>/ ${EXPECTED_QUIZ_QS}</b> score on <b>p. 3</b>.</p>
+      <p style="font-size:8.6px;color:var(--muted);margin-bottom:7px;">Bolded dates, names, and terms mark the exact facts needed for full credit. Log your total <b>/ ${EXPECTED_QUIZ_QS}</b> score on <b>p. 5</b>.</p>
       <div class="ak2-grid">
         ${renderKeyCol(quizSections4[2], kl[2], `pp. ${L.quizStart + 4}–${L.quizStart + 5}`)}
         ${renderKeyCol(quizSections4[3], kl[3], `pp. ${L.quizStart + 6}–${L.quizEnd}`)}
@@ -3366,7 +3624,7 @@ function renderPage80BackGuide(assetCount) {
           <p><b>Title:</b> ${esc(CFG.title)} &mdash; <i>${esc(CFG.subtitle)}</i></p>
           <p><b>Publisher:</b> HistoryStep &middot; historystep.co.uk &middot; contact@historystep.co.uk</p>
           <p><b>Free Audio &amp; Revision Hub:</b> historystep.co.uk/?unit=${esc(CFG.unitId)} (scan the QR code on <b>p. ${L.hubPg}</b>)</p>
-          <p><b>Edition:</b> ${esc(CFG.editionId)} (First Full-Colour Edition, 2027) &middot; ${TOTAL_PAGES} pages &middot; 8.5 &times; 11 in (215.9 &times; 279.4 mm) Standard Color, white paper, matte finish.</p>
+          <p><b>Edition:</b> ${esc(CFG.editionId)} (First Full-Colour Edition, 2027) &middot; ${TOTAL_PAGES} pages &middot; 8.5 &times; 11 in (215.9 &times; 279.4 mm) Standard Colour, white paper, matte finish.</p>
           <p><b>Typography:</b> Set in <i>Cinzel</i> (headings), <i>Lora</i> (editorial reading notes), and <i>Inter</i> (tables, labels, and quiz keys).</p>
           <p style="margin-top:6px;">${CFG.p80Disclaimer || '<b>Board Disclaimer:</b> Aligned nominatively to Pearson Edexcel GCSE (9–1) History Paper 2, Option P5 (1HI0/P5), 2026+ revised assessment model. Independent publication; not endorsed by or affiliated with Pearson Education Ltd.'}</p>
           <p style="margin-top:4px;">${typeof CFG.p80RightsNote === 'function' ? CFG.p80RightsNote(assetCount, L.provPg) : (CFG.p80RightsNote || `<b>Impartiality &amp; Rights:</b> Education Act 1996 ss.406–407 compliant. Zero AI-generated artwork; zero external raster maps; ${assetCount} verified archive assets listed on p.&nbsp;${L.provPg}.`)}</p>
@@ -3454,6 +3712,7 @@ html, body { margin: 0; padding: 0; background: #fff; font-family: 'Inter', Aria
 .a-years-row { display: flex; align-items: center; gap: 0.16in; margin-top: 2px; }
 .a-years-row i { display: block; width: 0.72in; height: 2px; background: #D9A441; }
 .a-years { font-family: 'Cinzel', serif; font-size: 24pt; font-weight: 800; color: #F6CF78; letter-spacing: 0.13em; line-height: 1; }
+.circa-c { font-family: 'Lora', serif; font-style: italic; font-weight: 700; text-transform: none; font-size: 0.88em; letter-spacing: 0; margin-right: 1px; }
 .a-author { font-family: 'Inter', sans-serif; font-size: 9.2pt; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #E2EBF5; margin-top: 1px; }
 .a-author b { color: #F6CF78; font-weight: 800; }
 
@@ -3534,7 +3793,7 @@ html, body { margin: 0; padding: 0; background: #fff; font-family: 'Inter', Aria
         ${stepLogoSvg(20, '#F6CF78', '#FFFFFF')}
         <b>HISTORY<em>STEP</em></b>
       </div>
-      <span>${esc(CFG.backCoverSpec)}</span>
+      <span>${formatCircaHtml(CFG.backCoverSpec)}</span>
     </div>
     <div class="bk-inner">
       <div>
@@ -3572,7 +3831,7 @@ html, body { margin: 0; padding: 0; background: #fff; font-family: 'Inter', Aria
       </div>
     </div>
   </div>
-  <div class="spine-panel">${CFG.spineText ? `<span class="spine-txt">${esc(CFG.spineText)}</span>` : ''}</div>
+  <div class="spine-panel">${CFG.spineText ? `<span class="spine-txt">${formatCircaHtml(CFG.spineText)}</span>` : ''}</div>
   <div class="front-panel">
     <div class="a-board-bar">
       <div class="a-board-lbl">${esc(CFG.coverBoardBar)}</div>
@@ -3587,7 +3846,7 @@ html, body { margin: 0; padding: 0; background: #fff; font-family: 'Inter', Aria
           </div>
           <div class="a-type-badge">${esc(CFG.coverTypeBadge)}</div>
           <h1 class="a-title">${balancedTitleHtml(CFG.coverTitle)}</h1>
-          <div class="a-years-row"><div class="a-years">${esc(CFG.coverYears)}</div><i></i></div>
+          <div class="a-years-row"><div class="a-years">${formatCircaHtml(CFG.coverYears)}</div><i></i></div>
           ${ARGS.author && ARGS.authorOnFront ? `<div class="a-author">Written by <b>${esc(ARGS.author)}</b></div>` : ''}
         </div>
         ${audioSealHtml('#112038', '#F2C15A', '43mm')}
@@ -4372,7 +4631,7 @@ async function main() {
     console.log(`\n✅ INTERIOR PDF: ${intPath} | ${(intBuf.length / (1024 * 1024)).toFixed(2)} MB | pdf-parse pages: ${intParsed.numpages}`);
 
     // Build & Audit Full-Bleed Wraparound Cover PDF
-    const { uri: coverUri } = await loadImageUri(CFG.coverImage, { maxWidth: 2600, maxHeight: 1800, quality: 92, pageNo: 1, role: 'Wrap Front Plate' });
+    const { uri: coverUri } = await loadImageUri(CFG.coverImage, { maxWidth: 2600, maxHeight: 1800, quality: 92, pageNo: 1, role: 'Wrap Front Plate', cropBox: CFG.coverCropBox || null });
     const wrapQr = await makeQrSvg(`https://historystep.co.uk/?unit=${CFG.unitId}`, P.navy, 'wrap-hub', false);
     const wrap = buildWrapCoverHtml({ coverUri, hubQrSvg: wrapQr, lookInsideUris });
     const dims = wrap.dimensions;

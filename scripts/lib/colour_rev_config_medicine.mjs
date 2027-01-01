@@ -100,7 +100,7 @@ function renderMedicinePage5Roadmap({ esc, runningChrome, P, CFG, edgeStripHtml 
       </div>
 
       <div class="med-p1-bar">
-        <div><b>PAPER 1 AT A GLANCE (2026+):</b> 1 hr 20 mins &middot; 52 marks (+4 SPaG on Q5/Q6) &middot; 30% of GCSE</div>
+        <div><b>PAPER 1 AT A GLANCE (2026+):</b> 1 hr 20 mins &middot; 52 marks (48 + 4 SPaG on Q5/Q6 only) &middot; 30% of GCSE</div>
         <div>Section A: Q1a/b (2+2) &middot; Q2a (8) &middot; Q2b (4) &nbsp;|&nbsp; Section B: Q3 (4) &middot; Q4 (12) &middot; Q5 OR Q6 (16+4)</div>
       </div>
     </div>
@@ -129,7 +129,7 @@ async function renderMedicineExamPages({ esc, runningChrome, P, CFG, L, edgeStri
       <div class="vh-main">
         <div class="vh-kt">2026+ Revised Specification Snapshot &middot; Section A + Section B</div>
         <h1>Paper 1 Quick-Map, Formulas &amp; Top Traps</h1>
-        <div class="vh-q">1 hr 20 mins (80 mins) &middot; 52 marks + 4 SPaG on Q5/Q6 only &middot; Western Front (16m) + Thematic (36m)</div>
+        <div class="vh-q">1 hr 20 mins (80 mins) &middot; 52 marks total (48 + 4 SPaG on Q5/Q6 only) &middot; Western Front (16 marks) + Thematic (32 marks + 4 SPaG)</div>
       </div>
       <div class="vh-hub">
         <div class="vh-num-pill"><b>P1</b><span>80 MINS</span></div>
@@ -321,7 +321,7 @@ const PUBLIC_HEALTH_FLOW_SVG = `<svg viewBox="0 0 724 146" xmlns="http://www.w3.
     <text x="656" y="76" text-anchor="middle" font-size="10.5" font-weight="600" fill="#334155">Clean water,</text>
     <text x="656" y="92" text-anchor="middle" font-size="10.5" font-weight="600" fill="#334155">sewers &amp; Medical</text>
     <text x="656" y="108" text-anchor="middle" font-size="10.5" font-weight="600" fill="#334155">Officers required</text>
-    <text x="656" y="128" text-anchor="middle" font-size="9.7" font-weight="800" fill="#14233C">ALL UK towns</text>
+    <text x="656" y="128" text-anchor="middle" font-size="9.7" font-weight="800" fill="#14233C">All England &amp; Wales</text>
   </g>
 </svg>`;
 
@@ -338,7 +338,7 @@ const EVAC_CHAIN_FLOW_SVG = `<svg viewBox="0 0 724 166" xmlns="http://www.w3.org
     <text x="84.5" y="58" text-anchor="middle" font-size="12.8" font-weight="800" fill="#14233C">Regimental Aid Post</text>
     <text x="84.5" y="81" text-anchor="middle" font-size="10.7" font-weight="600" fill="#334155">Cellar or dugout behind</text>
     <text x="84.5" y="98" text-anchor="middle" font-size="10.7" font-weight="600" fill="#334155">frontline trench. 1 MO</text>
-    <text x="84.5" y="115" text-anchor="middle" font-size="10.7" font-weight="600" fill="#334155">bands &amp; tags wounds.</text>
+    <text x="84.5" y="115" text-anchor="middle" font-size="10.7" font-weight="600" fill="#334155">bandages &amp; tags.</text>
     <text x="84.5" y="143" text-anchor="middle" font-size="9.9" font-weight="800" fill="#991B1B">FIRST AID ONLY (NO OPS)</text>
 
     <line x1="169" y1="83" x2="185" y2="83" stroke="#3F5230" stroke-width="2.6" marker-end="url(#evArr5)"/>
@@ -569,7 +569,7 @@ async function renderMedicineCustomPage(slot, pgNo, { esc, loadImageUri, makeSou
     const tournaiQr = await makeSourceQrHtml(tournaiImg, { topicId: 'lesson_1_5', idSuffix: 'vf2-tournai-1349', label: 'AUDIO', compact: true });
     const streetQr = await makeSourceQrHtml(streetImg, { topicId: 'lesson_2_5', idSuffix: 'vf2-plague-street', label: 'AUDIO', compact: true });
     const cmpRows = [
-      ['Believed Causes', 'God, 1345 stars, miasma &amp; Four Humours.', '<strong>SAME:</strong> God, miasma &amp; humours &mdash; slight shift toward crowding/dirt.'],
+      ['Believed Causes', 'God, 1345 stars, miasma &amp; Four Humours.', '<strong>SAME:</strong> God, miasma &amp; humours &mdash; slight shift towards crowding/dirt.'],
       ['Treatments Tried', 'Prayer, flagellants, bleeding, hens &amp; jewels.', '<strong>SAME:</strong> Prayer, bleeding, tobacco smoke &amp; live chickens on buboes.'],
       ['Civic Control', 'Weak 1349 dung ban; no full lockdown.', '<strong>CHANGE:</strong> Strict <strong>40-day red-cross lockdowns</strong>, watchmen &amp; banned plays.'],
       ['Tracking &amp; Errors', 'No weekly lists; mass pits (East Smithfield).', '<strong>CHANGE:</strong> Printed <strong>Bills of Mortality</strong>, searchers &amp; 5 pest houses &mdash; <em>yet</em> 240k pets culled!'],
@@ -643,7 +643,7 @@ async function renderMedicineCustomPage(slot, pgNo, { esc, loadImageUri, makeSou
             </figure>
             <figure class="med-c-fig">
               <div class="med-fig-slot-ph v5-ph-slot"><img src="${drainageUri}" alt="Cutaway engraving of Bazalgette's Thames Embankment and intercepting sewer"></div>
-              <figcaption${drainageQr ? ' class="has-qr"' : ''}><div><b>Bazalgette&rsquo;s Embankment Cutaway:</b> Pipe (2) carried sewage past London beside the rail tunnel (3). Scan for tour!</div>${drainageQr}</figcaption>
+              <figcaption${drainageQr ? ' class="has-qr"' : ''}><div><b>Bazalgette&rsquo;s Embankment Cutaway:</b> Main sewer pipe carried sewage past London beside the Underground rail tunnel. Scan for tour!</div>${drainageQr}</figcaption>
             </figure>
           </div>
 
@@ -700,7 +700,7 @@ async function renderMedicineCustomPage(slot, pgNo, { esc, loadImageUri, makeSou
       {
         num: '2', label: 'INFECTION', col: '#0F766E', bg: '#EEF7F6', bdr: '#99D5CE',
         steps: [
-          ['1861 · Germs', 'Pasteur proved microbes cause sepsis'],
+          ['1861 · Germs', 'Pasteur proved decay (Lister linked to sepsis)'],
           ['1865 · Antiseptic', 'Lister&rsquo;s carbolic acid: 46% &rarr; 15%'],
           ['1890s · Aseptic', 'Boiled tools, gowns &amp; rubber gloves (&lt;5%)'],
         ],
@@ -745,7 +745,7 @@ async function renderMedicineCustomPage(slot, pgNo, { esc, loadImageUri, makeSou
           <div class="v5-svg-card">${SURGERY_MORTALITY_SVG}</div>
 
           <div class="med-navy-callout">
-            <div class="v5-nc-k">&#9733; EXAM TRAP &middot; THE &ldquo;BLACK PERIOD&rdquo; (1847&#8211;1865)</div>
+            <div class="v5-nc-k">&#9733; EXAM TRAP &middot; THE &ldquo;BLACK PERIOD&rdquo; (1847&#8211;1870)</div>
             <div class="v5-nc-b"><span>Chloroform solved pain <em>before</em> Germ Theory (1861) explained infection. Surgeons tried longer, deeper cuts with dirty tools &amp; coats &mdash; so deaths <strong>briefly spiked</strong> until Lister&rsquo;s carbolic acid (1865).</span></div>
             <div class="v5-starter v5-starter-dark"><b>Model Sentence Starter:</b> <i>&ldquo;Although chloroform ended pain in 1847, truly safe surgery only arrived once Joseph Lister&rsquo;s antiseptics and aseptic theatres cut&hellip;&rdquo;</i></div>
           </div>
@@ -781,7 +781,7 @@ async function renderMedicineCustomPage(slot, pgNo, { esc, loadImageUri, makeSou
           </div>
 
           <div class="v5-ms-strip">
-            <div class="v5-ms-tile" style="--c:#7C2D12;"><b>10 years</b><span>Fleming&rsquo;s 1928 discovery to Oxford&rsquo;s 1938 trial</span></div>
+            <div class="v5-ms-tile" style="--c:#7C2D12;"><b>10 years</b><span>Fleming&rsquo;s 1928 discovery to Oxford&rsquo;s 1938 revival</span></div>
             <div class="v5-ms-tile" style="--c:#0F766E;"><b>200&times;</b><span>Output jump via Peoria deep-tank fermenters</span></div>
             <div class="v5-ms-tile" style="--c:#1D4ED8;"><b>$80m</b><span>US wartime government grants &amp; firm contracts</span></div>
             <div class="v5-ms-tile" style="--c:#B45309;"><b>2.3m</b><span>Mass-produced doses ready for D-Day (Jun 1944)</span></div>
@@ -813,7 +813,7 @@ async function renderMedicineCustomPage(slot, pgNo, { esc, loadImageUri, makeSou
           <div class="med-c-callout v5-firewall">
             <div class="med-sec-lbl" style="color:var(--kt4);margin-bottom:6px;">16-Mark Essay Firewall &mdash; Link 2 Factors &amp; Keep It British</div>
             <div class="v5-fw-grid">
-              <div class="v5-fw-bad"><b>Weak (Max 8/12)</b><span>&ldquo;Fleming found mould, then Peoria made lots in corn juice for D-Day.&rdquo; <em>(Tells a story &amp; forgets Britain!)</em></span></div>
+              <div class="v5-fw-bad"><b>Weak (Max 8/16)</b><span>&ldquo;Fleming found mould, then Peoria made lots in corn juice for D-Day.&rdquo; <em>(Tells a story &amp; forgets Britain!)</em></span></div>
               <div class="v5-fw-good"><b>Grade 8&ndash;9 Chain</b><span>&ldquo;British individuals discovered it, WWII &amp; $80m US aid scaled it, and the <strong>1948 NHS</strong> freed UK access.&rdquo;</span></div>
             </div>
             <div class="v5-starter">
@@ -1057,8 +1057,8 @@ async function renderMedicineCustomPage(slot, pgNo, { esc, loadImageUri, makeSou
 export const MEDICINE_COLOUR_CONFIG = {
   unitId: 'edexcel_medicine',
   slug: 'edexcel-medicine',
-  editionId: 'HS-CRB-MED-COLOUR-118P-V7',
-  versionLabel: 'v7',
+  editionId: 'HS-CRB-MED-COLOUR-118P-V8',
+  versionLabel: 'v8',
   designTheme: 'C',
   interiorBleed: true,
   allowHistoricalPdMaps: ['images/snow_cholera_map.jpg'],
@@ -1067,8 +1067,9 @@ export const MEDICINE_COLOUR_CONFIG = {
   expectedQuizQs: 80,
   quizPageCount: 8,
   answerKeyPageCount: 2,
-  uploadSheetFile: 'KDP_UPLOAD_SHEET_MEDICINE_COLOUR_118P_V7.md',
+  uploadSheetFile: 'KDP_UPLOAD_SHEET_MEDICINE_COLOUR_118P_V8.md',
   fileBase: 'HistoryStep-Medicine-Colour-Active-Recall-KDP',
+  coverCropBox: [0.015, 0.018, 0.970, 0.945],
   uploadPrices: [
     [9.99, ''],
     [10.99, ' *(Recommended)*'],
@@ -1132,9 +1133,70 @@ export const MEDICINE_COLOUR_CONFIG = {
       bullets: ['Terrain & trench illness', 'Chain of evacuation', 'Splint, X-rays & blood'],
     },
   ],
-  p5Title: '775 Years at a Glance: Turning Points & Continuity',
-  p5Subtitle: 'Compare what changed and what stayed the same across all 4 Thematic eras and the Western Front — then log your quiz scores below.',
-  p5BarLeft: '<b>PAPER 1 (2026+):</b> 80 mins &middot; 52 marks (+4 SPaG) &middot; 30% of GCSE &middot; <b style="color:#fff;">Section&nbsp;A 16m + Section&nbsp;B 36m</b>',
+  p5Title: '775 Years at a Glance: Visual Mind Map',
+  p5Subtitle: 'Every era orbits Britain’s medical story — compare Key Changes against Limits & Continuity, then log your quiz scores below.',
+  p5MindMap: {
+    kicker: '5-Era Radial Mind Map · Thematic Study + Western Front Anchor',
+    hubTitle: '775 Years of Medicine',
+    hubDates: 'c1250–present',
+    hubSub: '4 Thematic Eras · Western Front',
+    topLink: 'Print & Humanism challenged Galen (c1476–1543) →',
+    bottomLink: 'Pre-1914 science & war drove rapid NHS breakthroughs ↓',
+    eras: [
+      {
+        title: '1 · MEDIEVAL BRITAIN', dates: 'c1250–c1500', pages: 'pp. 6–11',
+        change: ['God, stars & Four Humours', '1,100+ hospitals (care, not cure)', 'Miasma & 1349 dung clearance', '1348 Black Death hits ~1/3–1/2'],
+        limit: ['Church jailed Roger Bacon', 'Galen unchallenged 1,500 yrs', 'Zero germ science / cures'],
+      },
+      {
+        title: '2 · MEDICAL RENAISSANCE', dates: 'c1500–c1700', pages: 'pp. 12–17',
+        change: ['Caxton press (1476) & Humanism', 'Vesalius (1543) fixed anatomy', 'Harvey (1628) closed blood loop', 'Royal Society (1662) & Sydenham'],
+        limit: ['1536 Dissolution shut abbeys', 'Zero new cures in daily care', '1665 Plague: same bad-air fear'],
+      },
+      {
+        title: '3 · 18TH–19TH CENTURY', dates: 'c1700–c1900', pages: 'pp. 18–24',
+        change: ['Jenner cowpox vaccine (1796)', 'Snow Broad St (54); 1875 Act', 'Pasteur (1861) & Koch (1876–83)', 'Chloroform (47) & Lister (65)', 'Nightingale: Scutari 42% → 2%'],
+        limit: ['Laissez-faire stalled 1848 Act', 'Black Period sepsis spike', 'Still lacked antibiotics & ABO'],
+      },
+      {
+        title: '4 · MODERN BRITAIN', dates: 'c1900–present', pages: 'pp. 25–31',
+        change: ['Salvarsan (09) & Prontosil (32)', 'Penicillin (2.3m D-Day, 1944)', 'Free NHS launched (5 Jul 1948)', 'DNA (53) & Genome (2003)', 'CT/MRI, keyhole & smoke ban'],
+        limit: ['MRSA superbug resistance', 'Costly drugs & waiting lists', 'Lifestyle cancers caught late'],
+      },
+    ],
+    bottomAnchor: {
+      header: 'SECTION A HISTORIC ENVIRONMENT · BRITISH SECTOR OF THE WESTERN FRONT (1914–1918)',
+      pages: 'pp. 32–40 · 16 Marks',
+      boxes: [
+        { title: 'TERRAIN & TRENCHES', bullets: ['Ypres mud vs Arras chalk', 'Trench foot & fever (lice)', 'Shell shock (80,000+ cases)', 'Shrapnel (58%) & 3 gases'], foot: 'pp. 32–35 · Atlas p. 33' },
+        { title: 'EVACUATION & KITS', bullets: ['RAMC, FANY & VAD nurses', 'RAP → ADS → CCS → Base', 'Brodie helmet & gas masks', 'Trains & smooth canal barges'], foot: 'pp. 36–37 · Focus p. 37' },
+        { title: 'SURGICAL BREAKTHROUGHS', bullets: ['Debridement & Carrel–Dakin', 'Thomas splint (80% → 20%)', '6 mobile X-ray vans at CCS', 'Cambrai blood & Gillies grafts'], foot: 'pp. 38–39 · Q2b p. 115' },
+        { title: 'EXAMINER TIPS (Q1–Q2)', bullets: ['No antibiotics yet in 1914–18', 'Q2a: weigh content + NOP', 'Q2b: name real archive (WO 95)', '16 marks (~25 mins total)'], foot: 'pp. 40, 108 & 115' },
+      ],
+    },
+    factorsHeader: 'CHAIN TWO PAPER 1 FACTORS IN Q4 & Q5/Q6 ESSAYS (c1250–present)',
+    factors: [
+      { title: 'Individuals & Ideas', sub: 'Vesalius · Snow · Lister · Fleming', color: '#7C2D12', subColor: '#FED7AA' },
+      { title: 'Government & Law', sub: '1853 Jab · 1875 Act · 1948 NHS', color: '#0F766E', subColor: '#CCFBF1' },
+      { title: 'Science & Tech', sub: 'Press · Microscopes · X-rays · DNA', color: '#1D4ED8', subColor: '#DBEAFE' },
+      { title: 'War & Attitudes', sub: 'Crimea · WWI · WWII · 1867 Vote', color: '#3F5230', subColor: '#E2E8C8' },
+    ],
+  },
+  finalRecallColLabel: 'FINAL 1-SENTENCE JUDGEMENT (1914–18)',
+  recapPatches: [
+    [/Galen's Theory of the Four Humours/gi, "Hippocrates' and Galen's Theory of the Four Humours"],
+    [/over eleven hundred monastic hospitals/gi, 'over 1,100 hospitals (~30% Church-run)'],
+    [/over 1,100 monastic hospitals/gi, 'over 1,100 hospitals (~30% Church-run)'],
+    [/Resignation & Court Life in Madrid \(1544\)/gi, 'Resignation & Imperial Court Life (1544)'],
+    [/Emperor Charles V in Madrid/gi, 'Emperor Charles V’s imperial court'],
+    [/killed two hundred thousand dogs and cats/gi, 'killed around 240,000 dogs and cats (40k dogs, 200k cats)'],
+    [/in 1861 Pasteur studied sour Lille beetroot drink/gi, 'after his 1856–57 Lille brewery work, in 1861 Pasteur published Germ Theory in Paris'],
+    [/Betsy Prig/g, 'Betsey Prig'],
+    [/cut fatal head injuries eighty percent/gi, 'cut fatal head injuries by around 80 per cent'],
+    [/Found steel — invisible to cloth & mud/gi, 'Found steel — blind to cloth & mud'],
+    [/seven to twelve miles/gi, '7–10 miles'],
+  ],
+  p5BarLeft: '<b>PAPER 1 (2026+):</b> 80 mins &middot; 52 marks (48 + 4 SPaG on Q5/Q6) &middot; 30% of GCSE &middot; <b style="color:#fff;">Section&nbsp;A 16m + Section&nbsp;B 32m+4</b>',
   p5BarRight: 'Q1 (4m) &middot; Q2a (8m) &middot; Q2b (4m) &middot; Q3 (4m) &middot; Q4 (12m) &middot; Q5/Q6 (16+4)',
   specChecklist: {
     totalPts: 29,
@@ -1657,7 +1719,7 @@ export const MEDICINE_COLOUR_CONFIG = {
     ['3. Real Archives in Q2b', 'Always name a specific existing record (e.g. <i>RAMC War Diaries</i>), never generic websites or vague “diaries”.'],
   ],
   p2ImprintBoard:
-    '<b>Independent Publication Notice (UK TMA 1994 s.11(2)(c)):</b> Aligned nominatively to Pearson Edexcel GCSE (9–1) History Paper 1 Thematic Study &amp; Historic Environment, Option 11 (1HI0/11), 2026+ revised specification (1 hr 20 mins, 52 marks + 4 SPaG on Q5/Q6 only, Q1a+Q1b 2+2m). Independent study guide; not endorsed by, sponsored by, or affiliated with Pearson Education Ltd or Edexcel.',
+    '<b>Independent Publication Notice (UK TMA 1994 s.11(2)(c)):</b> Aligned nominatively to Pearson Edexcel GCSE (9–1) History Paper 1 Thematic Study &amp; Historic Environment, Option 11 (1HI0/11), 2026+ revised specification (1 hr 20 mins, 52 marks total: 48 + 4 SPaG on Q5/Q6 only, Q1a+Q1b 2+2m). Independent study guide; not endorsed by, sponsored by, or affiliated with Pearson Education Ltd or Edexcel.',
   p2ImprintImpartial: false,
   omitStatutoryImpartiality: true,
 
@@ -1717,7 +1779,7 @@ export const MEDICINE_COLOUR_CONFIG = {
     ['1858', 'Great Stink; Bazalgette sewers funded', 3],
     ['1859', 'Nightingale publishes Notes on Nursing', 3],
     ['1861', 'Louis Pasteur publishes Germ Theory', 3],
-    ['1865', 'Lister uses carbolic acid antiseptic spray', 3],
+    ['1865', 'Lister uses carbolic acid antiseptic dressings', 3],
     ['1867', 'Working-class men gain the vote', 3],
     ['1875', 'Compulsory Public Health Act ends laissez-faire', 3],
     ['1876–83', 'Koch identifies anthrax, TB & cholera microbes', 3],
@@ -1858,7 +1920,7 @@ export const MEDICINE_COLOUR_CONFIG = {
     ['1349 Close Roll / 1371', '1349 / 1371', 'Royal dung-clearance & London nuisance orders', 'Early street hygiene against perceived miasma', 1],
     ['Statute of Labourers', '1351', 'Froze peasant wages after Black Death losses', 'Showed plague reshaped English society & power', 1],
     ['Printing Press & Caxton', 'c1440 / 1476', 'Movable metal type ended monk hand-copying', 'Sped identical diagrams & challenged Galen', 2],
-    ['Dissolution of Monasteries', '1536–40', 'Henry VIII closed abbeys & 1,100+ care houses', 'Pushed care toward town & secular charity', 2],
+    ['Dissolution of Monasteries', '1536–40', 'Henry VIII closed abbeys & 1,100+ care houses', 'Pushed care towards town & secular charity', 2],
     ['Fabrica & De Motu Cordis', '1543 / 1628', 'Vesalius (anatomy) & Harvey (blood flow)', 'Overturned 300+ Roman animal errors', 2],
     ['Royal Society Charter', '1660–65', 'Nullius in Verba; Philosophical Transactions', 'Built witnessed testing & rapid peer sharing', 2],
     ['1665 Plague Orders', '1665', '40-day lockdowns, watchmen, pest houses', 'Stronger control, same wrong miasma cause', 2],
@@ -1975,7 +2037,7 @@ export const MEDICINE_COLOUR_CONFIG = {
         ['Zodiac Man', 'Star-sign body chart'], ['Purgatory', 'Afterlife penance realm'],
         ['Astrology', 'Planetary health beliefs'], ['Flagellants', 'Whipped selves for mercy'],
       ],
-      stats: [['1345', 'planet alignment'], ['~1277', 'Roger Bacon jailed'], ['0', 'printing presses (UK)']],
+      stats: [['1345', 'planet alignment'], ['~1277', 'Roger Bacon jailed'], ['0', 'presses in England (pre-1476)']],
       studio: [
         ['1 · Sketch', 'pencil', 'Church Scriptorium Sketch', 'Sketch a monk copying **Latin books** in a scriptorium. Add 2 labels showing how **heresy fear** protected Galen.', '**Check:** Roger Bacon (~1277)'],
         ['2 · Speak Aloud', 'speech', 'Why Nobody Tested Galen', 'Cover the page and explain aloud in 45 seconds why **religion, stars & copying** kept medieval beliefs unchanged.', '**Include:** 1345 alignment'],
@@ -2026,7 +2088,7 @@ export const MEDICINE_COLOUR_CONFIG = {
         ['2 · Speak Aloud', 'speech', 'Humours vs Miasma', 'Explain aloud why ordinary people felt **bad air & humours** were obviously right every winter and summer.', '**Include:** 1371 Assize order'],
         ['3 · Judge', 'scale', 'Why 1,500 Years?', 'Write 2 sentences naming the **main reason** Galen’s 300+ animal errors stayed unchallenged in English universities.', '**Check:** Fees & Roman law'],
       ],
-      imgs: [{ src: 'images/medieval_urine_chart.jpg', cap: 'Medieval **20-colour urine wheel** used in humoral uroscopy diagnosis' }],
+      imgs: [{ src: 'images/medieval_urine_chart.jpg', cap: '1493 woodcut: **Petrus de Montagnana** at lectern with patients bringing matula urine flasks' }],
     },
     {
       id: 'lesson_1_3', ktNum: 1, ktCode: 'KT 1.3', dates: 'c1250–c1500',
@@ -2095,7 +2157,7 @@ export const MEDICINE_COLOUR_CONFIG = {
           '**High street reach:** Urban guilds broke elite physician scarcity, giving ordinary townsfolk weekly access to practical remedies.',
         ]},
         { h: '3 · Community — Hospitals & Wise Women', b: [
-          '**“Care not cure”:** **1,100+ monastic hospitals** (e.g. St Bartholomew’s, St Thomas’) washed sheets, served broth & faced beds toward chapel altars — barring plague & leprosy.',
+          '**“Care not cure”:** **1,100+ monastic hospitals** (e.g. St Bartholomew’s, St Thomas’) washed sheets, served broth & faced beds towards chapel altars — barring plague & leprosy.',
           '**Home nursing:** Over 90% of care stayed with **mothers & wise women** using domestic leechbooks; female healers faced witchcraft accusations if patients died.',
           '**Quiet comfort:** Regular meals, rest and clean linen genuinely helped exhausted pilgrims and poor travellers recover.',
         ]},
@@ -2163,7 +2225,7 @@ export const MEDICINE_COLOUR_CONFIG = {
         ['2 · Speak Aloud', 'speech', '3 Failed Responses', 'Cover the page and explain aloud **3 treatments or orders** tried in 1348–49 — and why none stopped plague.', '**Include:** Dirty knives & 1349'],
         ['3 · Judge', 'scale', 'Belief → Action Link', 'Write 2 sentences explaining why **locking families indoors** failed, linking back to medieval ideas of cause.', '**Check:** Rats trapped inside'],
       ],
-      imgs: [{ src: 'images/upgraded/gcse-med-eee/med_banner_kt1_5_florence_plague_1348.jpg', cap: '**Black Death in Florence (1348):** Contemporary depiction of plague terror' }],
+      imgs: [{ src: 'images/upgraded/gcse-med-eee/med_banner_kt1_5_florence_plague_1348.jpg', cap: '**Black Death in Florence (1348):** 19th-century etching by Luigi Sabatelli (1801)' }],
     },
 
     // ---- KT 2: RENAISSANCE (c1500–c1700) ----
@@ -2185,11 +2247,11 @@ export const MEDICINE_COLOUR_CONFIG = {
         { h: '2 · Testing — Royal Society (1660–62)', b: [
           '**Royal Charter (1662):** Charles II backed **Boyle, Wren & Wilkins**, lending scientific testing royal prestige and safety from Church censure.',
           '***Nullius in Verba*:** Latin motto meaning “take nobody’s word for it” — claims required **live, repeatable experiments** before witnesses.',
-          '**New prestige:** Official backing shifted status away from dusty Latin lectures toward practical laboratory investigation.',
+          '**New prestige:** Official backing shifted status away from dusty Latin lectures towards practical laboratory investigation.',
         ]},
         { h: '3 · Sharing — First Scientific Journal (1665)', b: [
           '**Philosophical Transactions:** Launched March 1665 in English & Latin with **peer review** — spreading microscopy, transfusion & air-pump tests rapidly.',
-          '**Slow daily impact:** Ordinary villagers still lacked germs, antibiotics, or trained doctors until after 1800.',
+          '**Slow daily impact:** Ordinary villagers still lacked germ theory, effective cures, or trained doctors until after 1800.',
           '**Faster transmission:** Monthly printed issues spread repeatable results across Europe far quicker than slow private letters.',
         ]},
       ],
@@ -2197,7 +2259,7 @@ export const MEDICINE_COLOUR_CONFIG = {
         ['Broke Church book monopoly and built **repeatable scientific testing** across Europe.', 'Fast print spread Vesalius & Harvey’s plates accurately within months.'],
         ['**Elite gap:** Scholars debated ideas in London while village remedies stayed humoral.', 'Still lacked knowledge of bacteria causing infectious disease.'],
       ],
-      sig: ['**Transformed HOW ideas spread** (transmission of ideas) — paving the way for 19th-century science.', 'Backed Harvey, Hooke (*Micrographia*, 1665) & Boyle.'],
+      sig: ['**Transformed HOW ideas spread** (transmission of ideas) — paving the way for 19th-century science.', 'Built on Harvey’s work; backed Hooke (*Micrographia*, 1665) & Boyle.'],
       figures: [['Johannes Gutenberg', 'Movable type (~1440)'], ['Robert Boyle', 'Royal Society pioneer'], ['Henry Oldenburg', '1665 journal editor']],
       terms: [
         ['Humanism', 'Testing Greek originals'], ['Nullius in Verba', 'Take nobody’s word'],
@@ -2320,7 +2382,7 @@ export const MEDICINE_COLOUR_CONFIG = {
         ]},
         { h: '2 · Proof — *De Motu Cordis* (1628)', b: [
           '**Heart = pump:** Dissecting slow-beating **cold-blooded lizards**, Harvey proved the heart pushed blood **around one closed circuit**.',
-          '**Tourniquet & maths:** Tight bands made arm veins swell *only* toward the heart; measuring pumping proved **far too much blood** exited hourly to be newly made.',
+          '**Tourniquet & maths:** Tight bands made arm veins swell *only* towards the heart; measuring pumping proved **far too much blood** exited hourly to be newly made.',
           '**Royal backing:** Serving as **King Charles I’s** physician shielded Harvey and brought live demonstrations to court.',
         ]},
         { h: '3 · Limits — Missing Capillaries & Resistance', b: [
@@ -2333,7 +2395,7 @@ export const MEDICINE_COLOUR_CONFIG = {
         ['**Gold-standard scientific proof:** combined dissection, maths & live repeatable tests.', 'Destroyed the logic behind endless bloodletting — long term.'],
         ['**Zero practical cure in 1628:** surgeons still lacked blood groups & sterile tubes.', 'Doctors clung to bleeding patients for another **200 years**.'],
       ],
-      sig: ['**Major turning point in physiology** — backed by King Charles I & Royal Society.', 'Shows why **Science & Tech** (microscope 1661) was needed to confirm proof.'],
+      sig: ['**Major turning point in physiology** — backed by King Charles I; later championed by the Royal Society.', 'Shows why **Science & Tech** (microscope 1661) was needed to confirm proof.'],
       figures: [['William Harvey', 'De Motu Cordis (1628)'], ['Fabricius', 'Discovered vein valves'], ['Marcello Malpighi', 'Spotted capillaries (1661)']],
       terms: [
         ['De Motu Cordis', '1628 circulation book'], ['Tourniquet', 'Arm band testing flow'],
@@ -2471,7 +2533,7 @@ export const MEDICINE_COLOUR_CONFIG = {
         ['**Saved millions of lives** — led directly to smallpox’s total eradication (1980).', 'Showed careful observation worked even before germ science existed.'],
         ['**Limited impact on OTHER diseases** — Jenner could not make new vaccines without Pasteur.', 'Compulsory laws sparked fierce anti-jab & working-class liberty protests.'],
       ],
-      sig: ['**Major turning point in prevention** — first step from guesswork to safe immunity.', 'Remember **why it was a dead-end for 80 years** until Germ Theory (1861).'],
+      sig: ['**Major turning point in prevention** — first step from guesswork to safe immunity.', 'Dead-end for **65 years** until Germ Theory (1861) and ~80 years until Pasteur’s vaccines.'],
       figures: [['Edward Jenner', '1796 smallpox vaccine'], ['Lady Mary Montagu', '1721 variolation'], ['James Phipps', 'First vaccinated boy']],
       terms: [
         ['Variolation', 'Risky live smallpox'], ['Cowpox', 'Mild cattle immunity'],
@@ -2492,7 +2554,7 @@ export const MEDICINE_COLOUR_CONFIG = {
       flow: [
         { k: 'Before', t: 'Dirty pauper wards; **42% died** at Scutari' },
         { k: 'Crimea', t: '**38 nurses** + scrub, laundry & drains' },
-        { k: 'Data', t: '**Coxcomb charts** cut deaths **42%\u00A0→\u00A02%**' },
+        { k: 'Data', t: '**Coxcomb charts** proved deaths fell **42%\u00A0→\u00A02%**' },
         { k: 'Legacy', t: '***Notes on Nursing*** & **pavilion wards**' },
       ],
       sections: [
@@ -2635,7 +2697,7 @@ export const MEDICINE_COLOUR_CONFIG = {
       sections: [
         { h: '1 · 1953 — Discovering the Double Helix', b: [
           '**Beyond germs:** Inherited disorders like **haemophilia & cystic fibrosis** proved some illness sat inside body cells, not microbes.',
-          '**Franklin, Crick & Watson:** **Rosalind Franklin & Maurice Wilkins** took X-ray **Photograph 51 (May 1952)** at King’s College; **Crick & Watson** built the **1953 double-helix model** in Cambridge.',
+          '**Franklin, Crick & Watson:** **Rosalind Franklin** (with **Raymond Gosling**) took X-ray **Photograph 51 (May 1952)** at King’s College (later shown by **Wilkins**); **Crick & Watson** built the **1953 double-helix model** in Cambridge.',
           '**Missing credit:** Photo 51 was shown to Watson without Franklin’s knowledge — she died in 1958 before the 1962 Nobel Prize.',
         ]},
         { h: '2 · 1990–2003 — Human Genome Project', b: [
@@ -2650,10 +2712,10 @@ export const MEDICINE_COLOUR_CONFIG = {
         ]},
       ],
       pov: [
-        ['Transformed **understanding the causes of disease** — predicting inherited risk directly.', 'Unlocked personalised cancer drugs & rapid genetic testing globally.'],
+        ['Transformed **understanding of the causes of disease** — predicting inherited risk directly.', 'Unlocked personalised cancer drugs & rapid genetic testing globally.'],
         ['Knowing a faulty gene **still cannot cure every disorder** cheaply today.', 'Raised tough privacy & insurance questions around DNA records.'],
       ],
-      sig: ['Shows **global teamwork + Science & Tech** (X-rays, computers) transforming modern medicine.', 'Directly satisfies **1HI0/11 KT 4.1 genetics bullet**.'],
+      sig: ['Shows **global teamwork + Science & Tech** (X-rays, computers) transforming modern medicine.', 'Pair **DNA (1953)** with **high-tech scans (→ p. 26)** for modern cause & diagnosis essays.'],
       figures: [['Rosalind Franklin', 'X-ray Photograph 51 (1952)'], ['Crick & Watson', '1953 double-helix model']],
       terms: [
         ['Double helix', 'Twisted DNA ladder'], ['Genome', 'Full genetic blueprint'],
@@ -2779,7 +2841,7 @@ export const MEDICINE_COLOUR_CONFIG = {
           '**Risky escape:** Spores were rubbed into coats in June 1941 so Blitz bombing could not destroy Oxford’s breakthrough.',
         ]},
         { h: '3 · 1941–44 — US Industry & D-Day Mass Output', b: [
-          '**Peoria breakthrough (1941):** **Corn-steep liquor** + a stronger mould from a market **cantaloupe melon** multiplied yield **200×**.',
+          '**Peoria breakthrough (1941–43):** **Corn-steep liquor** + a stronger mould from a market **cantaloupe melon** multiplied yield **200×**.',
           '**$80m US government cash:** Pfizer, Merck & Squibb built deep-tank factories — shipping **2.3 million doses** ready for **D-Day (June 1944)**.',
           '**Global impact:** Unlocked mass antibiotics post-war, slashing pneumonia, childbirth & surgical sepsis deaths.',
         ]},
@@ -2788,7 +2850,7 @@ export const MEDICINE_COLOUR_CONFIG = {
         ['**Fleming, Florey, Chain & Heatley** turned a chance mould into medicine’s greatest antibiotic.', 'Cut post-surgery, pneumonia & D-Day wound deaths dramatically.'],
         ['**Individuals alone failed in 1929 & 1941** — only WWII & $80m US funding made mass output real.', 'Modern overuse has created **drug-resistant bacteria** (e.g. MRSA).'],
       ],
-      sig: ['**Best multi-factor case study in GCSE:** Individuals + Science + War + Government.', 'Trace the full 4-Factor Breakthrough Chain opposite (→ **p. 29**).'],
+      sig: ['**Best multi-factor case study in GCSE:** Individuals + Science + War + Government.', 'Trace the full 4-Factor Breakthrough Chain (→ **p. 29**).'],
       figures: [['Alexander Fleming', 'Spotted mould (1928)'], ['Florey & Chain', 'Oxford purification'], ['Norman Heatley', 'Built brewing rig']],
       terms: [
         ['Antibiotic', 'Kills living bacteria'], ['Corn-steep liquor', 'Peoria growth booster'],
@@ -2802,7 +2864,7 @@ export const MEDICINE_COLOUR_CONFIG = {
         ['2 · Speak Aloud', 'speech', 'Why Wait 10 Years?', 'Explain aloud in 45 seconds why **Fleming stopped in 1929** — and how **Florey, Chain & Heatley** revived it.', '**Include:** Albert Alexander'],
         ['3 · Judge', 'scale', 'Most Crucial Factor?', 'Write 2 sentences arguing whether **Individuals**, **WWII** or **US funding** mattered most for Britain.', '**Check:** NHS (1948) link'],
       ],
-      imgs: [{ src: 'images/fleming_petri_dish.jpg', cap: '**Fleming’s original 1928 Petri dish** showing the *Penicillium* mould halo' }],
+      imgs: [{ src: 'images/fleming_petri_dish.jpg', cap: '**Laboratory *Penicillium* dish** replicating Fleming’s 1928 observation of mould halo' }],
     },
     {
       id: 'lesson_4_5', ktNum: 4, ktCode: 'KT 4.5', dates: 'c1950–present',
@@ -2827,7 +2889,7 @@ export const MEDICINE_COLOUR_CONFIG = {
           '**Personalised pills:** DNA tumour checks let doctors match drugs directly to each patient’s exact cancer cells.',
         ]},
         { h: '3 · Laws — Government Action & Prevention Laws', b: [
-          '**Ad & tax steps:** **1965** TV ad ban, **1984** graphic pack warnings, heavy **tobacco duty** & free NHS **Stop Smoking** clinics.',
+          '**Ad & tax steps:** **1965** TV ad ban, **2008** graphic pack warnings, heavy **tobacco duty** & free NHS **Stop Smoking** clinics.',
           '**2007 & 2016 laws:** **Indoor public smoking ban (2007)**, raising buy age to 18 & **plain packaging (2016)** slashed smoking sharply.',
           '**Biggest lesson:** High-tech care saves lives, yet **law + prevention** stop millions from falling ill in the first place.',
         ]},
@@ -2836,7 +2898,7 @@ export const MEDICINE_COLOUR_CONFIG = {
         ['**Precision CT, immunotherapy & keyhole ops** save lives that were untreatable in 1960.', '2007 ban cut second-hand smoke and dropped youth uptake fast.'],
         ['**Still Britain’s deadliest cancer** — late diagnosis keeps 5-year survival low.', 'Tech alone cannot beat smoking without prevention laws & early screening.'],
       ],
-      sig: ['Directly ticks **1HI0/11 KT 4.5** — pairs high-tech medicine with modern **government action**.', 'Ideal fresh example for **c1900–present Q6 essays**.'],
+      sig: ['Directly ticks **1HI0/11 KT 4.3 (Case Studies)** — pairs high-tech medicine with modern **government action**.', 'Ideal fresh example for **c1900–present Q6 essays**.'],
       figures: [['Sir Richard Doll', '1950 smoking link study'], ['Austin Bradford Hill', '1950 lung-cancer statistics'], ['UK Government (2007)', 'Public smoking ban']],
       terms: [
         ['Bronchoscopy', 'Lung airway camera'], ['Immunotherapy', 'Boosts immune attack'],
@@ -2854,7 +2916,7 @@ export const MEDICINE_COLOUR_CONFIG = {
 
     // ---- KT 5: WESTERN FRONT (1914–1918) ----
     {
-      id: 'lesson_5_1', ktNum: 5, ktCode: 'KT 5.1', dates: '1914–1918',
+      id: 'lesson_5_1', ktNum: 5, ktCode: 'KT 5.1', dates: '1914–1918', recallHeaderTitle: 'Western Front',
       title: 'British Sector, Terrain & Trench System',
       flow: [
         { k: 'Sector', t: '**Ypres, Somme, Arras & Cambrai** (France/Belgium)' },
@@ -2900,7 +2962,7 @@ export const MEDICINE_COLOUR_CONFIG = {
       imgs: [{ src: 'images/edexcel_medicine/kt5/med_kt5_l51_banner_menin_road_ypres_1917.jpg', cap: '**Menin Road, Ypres (1917):** Shell-shattered roads & mud blocking evacuation' }],
     },
     {
-      id: 'lesson_5_2', ktNum: 5, ktCode: 'KT 5.2', dates: '1914–1918',
+      id: 'lesson_5_2', ktNum: 5, ktCode: 'KT 5.2', dates: '1914–1918', recallHeaderTitle: 'Western Front',
       title: 'Mud, Vermin & Trench Illnesses',
       flow: [
         { k: 'Water', t: 'Flooded boots → **trench foot** & amputation' },
@@ -2927,7 +2989,7 @@ export const MEDICINE_COLOUR_CONFIG = {
         ]},
       ],
       pov: [
-        ['**Rapid army adaptation:** whale oil, sock pumps & duckboards slashed trench foot after 1915.', 'Delousing & chlorinated drinking water prevented major cholera/typhoid epidemics.'],
+        ['**Rapid army adaptation:** whale oil, dry socks, trench pumps & duckboards slashed trench foot after 1915.', 'Delousing & chlorinated drinking water prevented major cholera/typhoid epidemics.'],
         ['Flooded rotation duties meant men **kept falling ill** in bad winters regardless of rules.', 'Stigma around shell shock left early sufferers punished instead of treated.'],
       ],
       sig: ['**High-frequency Q1(a)/Q1(b) topic:** know exact *cause + symptom + army fix* for all 3!', 'Shows how **preventing illness** kept army strength intact.'],
@@ -2946,7 +3008,7 @@ export const MEDICINE_COLOUR_CONFIG = {
       imgs: [{ src: 'images/edexcel_medicine/kt5/med_kt5_l52_s0_trench_feet_wellcome_l0025834.jpg', cap: 'Clinical photograph of **severe trench foot**, Nov 1916 (Wellcome)' }],
     },
     {
-      id: 'lesson_5_3', ktNum: 5, ktCode: 'KT 5.3', dates: '1914–1918',
+      id: 'lesson_5_3', ktNum: 5, ktCode: 'KT 5.3', dates: '1914–1918', recallHeaderTitle: 'Western Front',
       title: 'Battlefield Trauma: Shrapnel, Infection & Gas',
       flow: [
         { k: 'Blasts', t: '**58% shrapnel**, rifles & **head injuries**' },
@@ -2992,7 +3054,7 @@ export const MEDICINE_COLOUR_CONFIG = {
       imgs: [{ src: 'images/edexcel_medicine/kt5/med_kt5_l53_banner_sargent_gassed_1919.jpg', cap: '**John Singer Sargent,** *Gassed* **(1919):** Mustard-gas casualties led to a dressing station' }],
     },
     {
-      id: 'lesson_5_4', ktNum: 5, ktCode: 'KT 5.4', dates: '1914–1918',
+      id: 'lesson_5_4', ktNum: 5, ktCode: 'KT 5.4', dates: '1914–1918', recallHeaderTitle: 'Western Front',
       title: 'The Chain of Evacuation & Personnel',
       flow: [
         { k: 'Stage 1', t: '**Bearers → RAP** (cellar, 200 yds — basic aid)' },
@@ -3020,7 +3082,7 @@ export const MEDICINE_COLOUR_CONFIG = {
         ['**Moving surgery forward to CCS hubs** slashed fatal delays before gas gangrene set in.', 'Triage + canal barges matched transport cleanly to each injury type.'],
         ['**Muddy shellfire** broke down motor vans and overwhelmed Somme triage tents.', 'RAP cellars shook under fire — zero major operations could happen there.'],
       ],
-      sig: ['**Guaranteed Paper 1 exam core!** Trace all 4 stages opposite on **Visual Focus 7 (→ p. 37)**.', 'Know the **exact role of FANY vs RAMC vs VAD**!'],
+      sig: ['**Guaranteed Paper 1 exam core!** Trace all 4 stages on **Visual Focus 7 (→ p. 37)**.', 'Know the **exact role of FANY vs RAMC vs VAD**!'],
       figures: [['RAMC', 'Army doctors & bearers'], ['FANY', 'Volunteer motor drivers'], ['VAD / QAIMNS', 'Wards & nursing care']],
       terms: [
         ['Triage', 'Sorting by urgency'], ['RAP', 'Frontline cellar aid post'],
@@ -3036,7 +3098,7 @@ export const MEDICINE_COLOUR_CONFIG = {
       imgs: [{ src: 'images/edexcel_medicine/kt5/med_kt5_l54_s0_passchendaele_bearers_q5935.jpg', cap: 'RAMC **stretcher bearers** wading through Passchendaele mud (IWM Q5935)' }],
     },
     {
-      id: 'lesson_5_5', ktNum: 5, ktCode: 'KT 5.5', dates: '1914–1918',
+      id: 'lesson_5_5', ktNum: 5, ktCode: 'KT 5.5', dates: '1914–1918', recallHeaderTitle: 'Western Front',
       title: 'Surgical Breakthroughs: Splints, Sepsis & X-Rays',
       flow: [
         { k: 'Sepsis', t: '**Wound debridement** + **Carrel–Dakin** tubes' },
@@ -3054,7 +3116,7 @@ export const MEDICINE_COLOUR_CONFIG = {
         { h: '2 · Fractures — The Thomas Splint', b: [
           '**80% killer (1914):** Broken thigh bones rubbed jagged ends inside bumpy ambulances — causing lethal bleeding & shock.',
           '**Hugh Owen Thomas’s splint:** Iron ring & traction pulled leg bones straight — **slashing death rates from 80% down to ~20%** by 1916–18!',
-          '**Fast frontline roll-out:** Robert Jones helped train RAMC teams so stretchers fitted splints minutes after injury.',
+          '**Fast frontline roll-out:** Robert Jones helped train RAMC teams so stretcher bearers fitted splints minutes after injury.',
         ]},
         { h: '3 · X-Rays — Pre-1914 Base & Mobile X-Ray Units', b: [
           '**Built on 1895–1900 tech:** Pre-war **aseptic surgery** & **Röntgen’s X-rays** gave surgeons a vital head start — war turned lab ideas portable.',
@@ -3066,7 +3128,7 @@ export const MEDICINE_COLOUR_CONFIG = {
         ['**Huge survival leap:** Thomas splint alone cut broken-thigh mortality by three-quarters.', 'Mobile X-rays prevented blind probing that carried dirt deeper into flesh.'],
         ['**Carrel–Dakin needed clean piped water & beds** — impossible inside flooded cellars.', 'Only **6 mobile X-ray vans** served hundreds of miles of British trenches initially.'],
       ],
-      sig: ['**Classic Paper 1 essay pair:** *Early 20th-century context* + *Western Front experiments*.', 'Quote exact **80% → 20%** jump whenever mentioning the Thomas splint!'],
+      sig: ['**Classic Paper 1 essay pair:** *Early 20th-century context* + *Western Front experiments*.', 'Quote exact **80% → 20% death-rate drop** whenever mentioning the Thomas splint!'],
       figures: [['Hugh Owen Thomas', 'Orthopaedic leg splint'], ['Carrel & Dakin', '1915 antiseptic tubes'], ['Marie Curie', 'Pioneered mobile X-rays']],
       terms: [
         ['Debridement', 'Cutting dead tissue out'], ['Carrel–Dakin', 'Tube bleach-wash'],
@@ -3082,7 +3144,7 @@ export const MEDICINE_COLOUR_CONFIG = {
       imgs: [{ src: 'images/thomas_splint_authentic.jpg', cap: 'Original WW1 **iron-and-canvas Thomas splint** traction frame' }],
     },
     {
-      id: 'lesson_5_6', ktNum: 5, ktCode: 'KT 5.6', dates: '1914–1918',
+      id: 'lesson_5_6', ktNum: 5, ktCode: 'KT 5.6', dates: '1914–1918', recallHeaderTitle: 'Western Front',
       title: 'Blood Storage, Cambrai & Specialist Surgery',
       flow: [
         { k: '1901–14', t: '**ABO groups** + clotting blocked field use' },
@@ -3102,7 +3164,7 @@ export const MEDICINE_COLOUR_CONFIG = {
           '**Blueprint for later:** Proved pre-stored blood banks worked during huge wartime casualty surges.',
         ]},
         { h: '3 · Surgery — Specialist Brain & Facial Surgery', b: [
-          '**Harvey Cushing (brain):** Used **magnets** to lift shrapnel cleanly from skulls & **local anaesthetic** — cutting brain-wound deaths **~80% → ~25%**.',
+          '**Harvey Cushing (brain):** Used **magnets** to lift shrapnel cleanly from skulls & **local anaesthetic** — cutting brain-wound deaths **~54% → ~29%**.',
           '**Harold Gillies (Sidcup):** Opened **Queen’s Hospital (1917)**; invented **tubed-pedicle skin grafts** to rebuild faces for 5,000+ soldiers.',
           '**Rebuilding lives:** Teams of dentists, artists & surgeons restored both function and confidence to wounded veterans.',
         ]},
@@ -3121,13 +3183,13 @@ export const MEDICINE_COLOUR_CONFIG = {
       stats: [['4 weeks', 'citrate-glucose storage'], ['22 units', 'Cambrai Type O store'], ['5,000+', 'Gillies facial cases']],
       studio: [
         ['1 · Sketch', 'pencil', 'Blood-Storage Ladder', 'Draw 4 steps: **1901 ABO → 1915 citrate (2d) → 1916 glucose (4w) → Nov 1917 Cambrai depot**.', '**Check:** 22 Type O units'],
-        ['2 · Speak Aloud', 'speech', 'Cushing & Gillies Duo', 'Say aloud **1 innovation and 1 result** for **Harvey Cushing (brain)** and **Harold Gillies (Sidcup face)**.', '**Include:** ~80%→25% · 5k+'],
+        ['2 · Speak Aloud', 'speech', 'Cushing & Gillies Duo', 'Say aloud **1 innovation and 1 result** for **Harvey Cushing (brain)** and **Harold Gillies (Sidcup face)**.', '**Include:** ~54%→29% · 5k+'],
         ['3 · Judge', 'scale', 'Greatest WWI Legacy?', 'Write 2 sentences judging whether **blood banks** or **facial plastic surgery** helped NHS care most.', '**Check:** No penicillin yet'],
       ],
       imgs: [{ src: 'images/robertson_blood_depot_1917.jpg', cap: 'Capt. **Oswald Robertson’s** portable WW1 **blood transfusion kit** (1917)' }],
     },
     {
-      id: 'lesson_5_7', ktNum: 5, ktCode: 'KT 5.7', dates: '1914–1918',
+      id: 'lesson_5_7', ktNum: 5, ktCode: 'KT 5.7', dates: '1914–1918', recallHeaderTitle: 'Western Front',
       title: 'Archival Sources & Follow-Up Enquiries',
       flow: [
         { k: 'National', t: '**Army logs, press, state & medical articles**' },
@@ -3303,7 +3365,7 @@ export const MEDICINE_COLOUR_CONFIG = {
         { num: 74, q: 'Which chemical stopped clotting (1915), and what fed cells for 4 weeks?', a: 'Sodium citrate (clotting) and glucose/sugar (4 weeks)', keywords: ['Sodium citrate', 'glucose'] },
         { num: 75, q: 'Where and when did Capt. Oswald Robertson run the first stored blood bank?', a: 'Battle of Cambrai, November 1917 (22 Type O units)', keywords: ['Cambrai', 'November 1917'] },
         { num: 76, q: 'Who ran Queen’s Hospital, Sidcup, pioneering tubed-pedicle facial grafts?', a: 'Sir Harold Gillies (1917, 5,000+ cases)', keywords: ['Harold Gillies', 'Sidcup'] },
-        { num: 77, q: 'Which brain surgeon cut skull-wound deaths using magnets and local painkillers?', a: 'Harvey Cushing (~80% down to ~25%)', keywords: ['Harvey Cushing', 'magnets'] },
+        { num: 77, q: 'Which brain surgeon cut skull-wound deaths using magnets and local painkillers?', a: 'Harvey Cushing (~54% down to ~29%)', keywords: ['Harvey Cushing', 'magnets'] },
         { num: 78, q: 'In Q2(b), give one real archival source to verify trench-foot totals.', a: 'RAMC War Diaries (WO 95) or hospital admission logs', keywords: ['RAMC War Diaries', 'WO 95', 'hospital'] },
         { num: 79, q: 'SYNOPTIC: Give one continuity linking 1348 Black Death and 1665 Plague.', a: 'Both blamed miasma & God, using fires and lockdowns', keywords: ['miasma', 'God', 'lockdowns'] },
         { num: 80, q: 'SYNOPTIC: Name one difference between the 1848 and 1875 Public Health Acts.', a: '1848 was voluntary/weak; 1875 was compulsory nationwide', keywords: ['voluntary', 'compulsory'] },
@@ -3323,10 +3385,10 @@ export const MEDICINE_COLOUR_CONFIG = {
       ],
     },
     {
-      group: 'Section B — Thematic Study: Medicine in Britain (36 marks + 4 SPaG · ~55 mins)',
+      group: 'Section B — Thematic Study: Medicine in Britain (32 marks + 4 SPaG · ~55 mins)',
       items: [
         { q: 'Q3 · Compare', ktNum: 1, stem: 'Explain one way in which ideas about the causes of disease in the period c1500–c1700 were similar to ideas about the causes of disease in the period c1250–c1500.', marks: '4m' },
-        { q: 'Q4 · Explain', ktNum: 4, stem: 'Explain why there was rapid change in the treatment of disease in the period c1900–present.', bullets: ['magic bullets', 'the National Health Service (NHS)'], marks: '12m' },
+        { q: 'Q4 · Explain', ktNum: 3, stem: 'Explain why there were rapid improvements in surgery in the period c1700–c1900.', bullets: ['chloroform (1847)', 'carbolic acid (1865)'], marks: '12m' },
         { q: 'Q5 · Essay', ktNum: 3, stem: '‘The work of John Snow was the most important factor in improving public health in the period c1700–c1900.’ How far do you agree?', bullets: ['the Broad Street pump', 'the Public Health Act (1875)'], marks: '16+4 SPaG' },
         { q: 'OR Q6', ktNum: 4, stem: '‘Government action has been the main reason for improvements in the prevention of disease in Britain in the period c1900–present.’ How far do you agree?', bullets: ['mass vaccinations', 'the fight against lung cancer'], marks: '16+4 SPaG' },
       ],
@@ -3335,18 +3397,18 @@ export const MEDICINE_COLOUR_CONFIG = {
 
   // 5-PAGE FILLABLE VISUAL KNOWLEDGE ORGANISER TIMELINE (pp. 108–112 + Paper 1 80-min Clock on p. 112!)
   examClockTitle: '80-Minute Paper 1 Exam Clock (1 hr 20 mins)',
-  examClockSub: '52 marks + 4 SPaG (Q5/Q6 only) · Section A first (25 mins) → Section B (55 mins)',
+  examClockSub: '52 marks total (48 + 4 SPaG on Q5/Q6 only) · Section A first (25 mins) → Section B (55 mins)',
   examClockGridCols: '1.15fr 1.15fr 1.6fr 0.7fr',
   examClockBars: [
-    { w: '31%', bg: '#3F5230', txt: 'Section A: Q1–2b · 25m' },
-    { w: '30%', bg: '#0F766E', txt: 'Section B: Q3–4 · 24m' },
-    { w: '33%', bg: '#1D4ED8', txt: 'Q5 OR Q6 Essay · 26m' },
-    { w: '6%', bg: '#B45309', txt: '5m' },
+    { w: '31%', bg: '#3F5230', txt: 'Section A: Q1–2b · 25 min' },
+    { w: '30%', bg: '#0F766E', txt: 'Section B: Q3–4 · 24 min' },
+    { w: '33%', bg: '#1D4ED8', txt: 'Q5 OR Q6 Essay · 26 min' },
+    { w: '6%', bg: '#B45309', txt: '5 min' },
   ],
   examClock: [
-    ['0–25 min', 'Section A (16m)', 'Q1a+b (5m) · Q2a Utility (12m) · Q2b 4-step Archive (6–8m).'],
-    ['25–49 min', 'Q3 & Q4 (16m)', 'Q3 comparison (6m, both periods) · Q4 3-PEEL (18m).'],
-    ['49–75 min', 'Q5 OR Q6 (20m)', 'Pick ONE only! Intro verdict, 3 aspects, weighed conclusion.'],
+    ['0–25 min', 'Section A (16 marks)', 'Q1a+b (5 min) · Q2a Utility (12 min) · Q2b 4-step Archive (6–8 min).'],
+    ['25–49 min', 'Q3 & Q4 (16 marks)', 'Q3 comparison (6 min, both periods) · Q4 3-PEEL (18 min).'],
+    ['49–75 min', 'Q5 OR Q6 (16 + 4 SPaG)', 'Pick ONE only! Intro verdict, 3 aspects, weighed conclusion.'],
     ['75–80 min', 'SPaG Check', 'Check dates, terms & spelling on Q5/Q6 (+4 marks).'],
   ],
 
@@ -3546,7 +3608,7 @@ export const MEDICINE_COLOUR_CONFIG = {
     '<b>Cartographic &amp; Legal Note:</b> The 90&deg;-rotated Western Front Atlas (p. 33) and Four Humours vector diagram (p. 11) are original HistoryStep IP generated from Natural Earth public-domain coastlines. John Snow&rsquo;s 1854 Broad Street lithograph (p. 23) is a pre-1900 public-domain primary historical document. 2D faithful archival scans are verified under <i>THJ Systems Ltd v Sheridan</i> [2023] EWCA Civ 1354 &amp; applicable UK/US public-domain terms. Complete accession IDs &amp; URLs are held at <b>historystep.co.uk</b>.',
   p79AudioText: 'Stream all 27 British two-voice revision recaps plus every visual source tour — ideal for recalling key facts out loud without looking at the page.',
   p79SeriesList: 'Conflict in the Middle East (1HI0/P5) · Superpower Relations & the Cold War (1HI0/P4) · Weimar & Nazi Germany (1HI0/31) · Early Elizabethan England (1HI0/B4) · Crime & Punishment (1HI0/10).',
-  p80CommandIntro: 'Check Paper 1 Thematic Study & Historic Environment timings before entering the exam hall (1 hr 20 mins, 52 marks + 4 SPaG on Q5/Q6 only).',
+  p80CommandIntro: 'Check Paper 1 Thematic Study & Historic Environment timings before entering the exam hall (1 hr 20 mins, 52 marks total: 48 + 4 SPaG on Q5/Q6 only).',
   p80Tiles: [
     ['27', 'Full-Colour Visual Pages'],
     ['1+7', 'Rotated Atlas & Visuals'],
