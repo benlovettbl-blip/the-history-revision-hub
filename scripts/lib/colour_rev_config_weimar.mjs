@@ -47,7 +47,7 @@ const WEIMAR_CONSTITUTION_SVG = `<svg viewBox="0 0 760 198" xmlns="http://www.w3
   <rect x="212" y="34" width="188" height="72" rx="6" fill="#FDF5EC" stroke="#E8C69F" stroke-width="1.2"/>
   <rect x="212" y="34" width="188" height="25" rx="5" fill="#8C5319"/>
   <text x="306" y="50.5" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10.4" font-weight="800" fill="#FFFFFF">PRESIDENT (7-YR TERM)</text>
-  <text x="306" y="76" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10.6" fill="#1E293B">Chose Chancellor &amp; army.</text>
+  <text x="306" y="76" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10.6" fill="#1E293B">Chose Chancellor; led army.</text>
   <text x="306" y="95" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10.2" font-weight="800" fill="#8C5319">ARTICLE 48 DECREES</text>
 
   <rect x="212" y="114" width="188" height="72" rx="6" fill="#FDF5EC" stroke="#E8C69F" stroke-width="1.2"/>
@@ -380,7 +380,7 @@ async function renderWeimarCustomPage(slot, pgNo, h) {
             </figure>
           </div>
 
-          ${WEIMAR_CONSTITUTION_SVG}
+          <div class="wng-const-svg-wrap">${WEIMAR_CONSTITUTION_SVG}</div>
 
           <table class="wng-tbl">
             <thead><tr><th style="width:14%;">Date</th><th style="width:24%;">Challenge / Event</th><th style="width:28%;">Who Led It &amp; Aim</th><th>How Survived &amp; Political Cost</th></tr></thead>
@@ -413,7 +413,7 @@ async function renderWeimarCustomPage(slot, pgNo, h) {
 
           <div class="wng-navy-callout">
             <div class="wng-nc-k">&#9733; PAPER 3 Q2(a) LINK &middot; CONNECT RULES TO REAL CRISES</div>
-            <div class="wng-nc-b">Strongest answers link <b>proportional representation</b> directly to nine fragile coalitions in 1919–23, <b>Article 48</b> to bypassing parliament (136 times under Ebert), and <b>old elites</b> to lenient right-wing court verdicts (e.g., Hitler&rsquo;s 1924 treason trial). Compare with the full Q2(a) worked model on <b>p.&nbsp;80</b>.</div>
+            <div class="wng-nc-b">Strongest answers link <b>proportional representation</b> directly to nine fragile coalitions in 1919–23, <b>Article 48</b> to bypassing parliament (136 times under Ebert), and <b>old elites</b> to lenient right-wing court verdicts (e.g., Hitler&rsquo;s 1924 treason trial). See the Q2(a) worked model on <b>p.&nbsp;80</b>.</div>
           </div>
           ${wngCfFoot(pgNo, 'Visual Focus 1 &middot; &larr; Notes: KT 1.1–1.2 (pp. 6–9)', k.main)}
         </div>
@@ -508,10 +508,10 @@ async function renderWeimarCustomPage(slot, pgNo, h) {
           </div>
 
           <table class="wng-tbl wng-tbl-airy">
-            <thead><tr><th style="width:18%;">Institution</th><th style="width:30%;">Nazi Policy &amp; Aim (KT 3.3 Erratum)</th><th style="width:27%;">Opposition / Limit</th><th>Overall Control Result</th></tr></thead>
+            <thead><tr><th style="width:18%;">Institution</th><th style="width:30%;">Nazi Policy &amp; Aim</th><th style="width:27%;">Opposition / Limit</th><th>Overall Control Result</th></tr></thead>
             <tbody>
-              <tr><td><b>Catholic Church</b></td><td><b>July 1933 Concordat:</b> promised freedom of worship if clergy stayed out of politics.</td><td><b>1937:</b> Pope Pius XI issued <i>With Burning Anxiety</i> condemning Nazi racism.</td><td>Youth groups &amp; schools closed; priests intimidated, yet mass faith endured.</td></tr>
-              <tr><td><b>Protestant Churches</b></td><td><b>Reich Church (1933):</b> led by Ludwig M&uuml;ller; promoted &ldquo;German Christians&rdquo; &amp; barred Jewish converts.</td><td><b>Confessing Church (1934):</b> ~6,000 pastors joined Niem&ouml;ller; 800 arrested by 1937.</td><td>Church independence weakened, though Niem&ouml;ller&rsquo;s stand inspired dissent.</td></tr>
+              <tr><td><b>Catholic Church</b><br><span style="font-size:8.1px;font-weight:700;color:#5B2349;">(KT 3.3 Erratum)</span></td><td><b>July 1933 Concordat:</b> promised freedom of worship if clergy stayed out of politics.</td><td><b>1937:</b> Pope Pius XI issued <i>With Burning Anxiety</i> condemning Nazi racism.</td><td>Youth groups &amp; schools closed; priests intimidated, yet mass faith endured.</td></tr>
+              <tr><td><b>Protestant Churches</b><br><span style="font-size:8.1px;font-weight:700;color:#5B2349;">(KT 3.3 Erratum)</span></td><td><b>Reich Church (1933):</b> led by Ludwig M&uuml;ller; promoted &ldquo;German Christians&rdquo; &amp; barred Jewish converts.</td><td><b>Confessing Church (1934):</b> ~6,000 pastors joined Niem&ouml;ller; 800 arrested by 1937.</td><td>Church independence weakened, though Niem&ouml;ller&rsquo;s stand inspired dissent.</td></tr>
               <tr><td><b>Terror vs Persuasion</b></td><td><b>SS (240k), Gestapo (~30k–32k), Camps</b> + <b>Goebbels</b> (radio, film, rallies, 1936 Olympics).</td><td>Edelweiss Pirates mocked patrols; Swing Youth favoured banned jazz; quiet grumbling.</td><td><b>Terror set the limits</b>; propaganda built everyday consent inside them.</td></tr>
             </tbody>
           </table>
@@ -821,7 +821,7 @@ async function renderWeimarExamPages({ esc, runningChrome, P, CFG, L, edgeStripH
     ['Q3(a) · Utility', 'Section B · 8 marks · ~14 min', 3, 'How useful are Sources B and C for an enquiry into…?', 'Two separate paragraphs: Content quote + Own Knowledge + 1 specific NOP point.', 'Comparing B vs C, or dismissing propaganda as “biased/useless”.', '“Source B is useful for showing… However, its purpose as…”'],
     ['Q3(b) · Difference', 'Section B · 4 marks · ~6 min', 1, 'What is the main difference between Interpretations 1 & 2?', 'Name the overarching clash first + 1 short quote from EACH interpretation.', 'Adding own knowledge or quoting Sources B & C.', '“The main difference is whether… Interpretation 1 argues… whereas Interpretation 2…”'],
     ['Q3(c) · Why Differ', 'Section B · 4 marks · ~8 min', 3, 'Suggest one reason why Interpretations 1 & 2 differ…', 'Link Interpretation 1 ↔ a concrete detail in Source B/C, and Interpretation 2 ↔ the other source.', 'Guessing author nationality, date, or vague “bias”.', '“One reason they differ is weight given to different evidence…”'],
-    ['Q3(d) · Verdict', 'Section B · 16+4 SPaG · ~30 min', 4, 'How far do you agree with Interpretation 2 about…?', 'Opening verdict + weigh BOTH interpretations + HOW tone/selection conveys each + final criteria.', 'Forgetting Interpretation 1, ignoring tone/emphasis, or parenthetical dates.', '“While Interpretation 2’s upbeat phrasing highlights…, Interpretation 1 is stronger on…”'],
+    ['Q3(d) · Verdict', 'Section B · 16+4 SPaG · ~30 min', 4, 'How far do you agree with Interpretation 2 about…?', 'Opening verdict + weigh BOTH interpretations + HOW tone/selection conveys each + final criteria.', 'Forgetting Interpretation 1, ignoring tone/emphasis, or omitting own contextual knowledge.', '“While Interpretation 2’s upbeat phrasing highlights…, Interpretation 1 is stronger on…”'],
   ];
   pages.push(`
   <section class="page ${c78.sideCls} cf-page" data-page="${pQuick}" data-kind="exam-quick-map" style="--c:${P.kt[3].main};">
@@ -1000,7 +1000,7 @@ async function renderWeimarExamPages({ esc, runningChrome, P, CFG, L, edgeStripH
           <div class="wng-q3-row"><b>Q3(d)</b><div><span><b>How far do you agree with Interpretation 2</b> about Nazi policies towards the young in the years 1933–39? Explain using both interpretations and your own knowledge.</span></div><em>16+4 SPaG &middot; ~30 min<br>pp. ${pQ3d1}–${pQ3d2}</em></div>
         </div>
 
-        <div class="wng-ex-note" style="padding:8px 12px;font-size:8.6px;">
+        <div class="wng-ex-note" style="padding:12px 15px;font-size:10.3px;line-height:1.44;">
           <b>Free Online Practice Bonus:</b> ${esc(CFG.companionMockNote)}
         </div>
         ${c80.ftr}
@@ -1488,9 +1488,9 @@ export const WEIMAR_COLOUR_CONFIG = {
   provSpacePages: true,
   recallDatesLabel: '3 MUST-KNOW FIGURES & FACTS FROM THIS TOPIC',
   p79RoutineMidHighlight: 'No peeking at the left page!',
-  quizScoreHalfRight: ({ displayBadge, qStartNum, qEndNum }) => `Q${qStartNum}–${qEndNum} · ${displayBadge} Score ___/20`,
+  quizScoreHalfRight: ({ displayBadge, qStartNum, qEndNum }) => `Q${Math.max(1, qStartNum - 10)}–${qEndNum} · ${displayBadge} Score ___/20`,
   lookInsidePages: { v1: 6, map: 9, blurt: 35 },
-  lookInsideLabels: ['Full-Colour Topic Page', '1919–23 Giant Atlas Map', 'Active Recall Spread'],
+  lookInsideLabels: ['Full-Colour Topic Page', '1919–23 Giant Atlas Map', 'Active Recall Sheet'],
   previewShotPages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 20, 23, 25, 27, 28, 29, 30, 31, 32, 33, 34, 35, 66, 74, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 89, 90, 91, 92],
 
   // Combined Title + ": " + Subtitle = 63 + 2 + 73 = 138 chars (strictly <= 148!)
@@ -1588,7 +1588,7 @@ export const WEIMAR_COLOUR_CONFIG = {
   backCoverBenefits: [
     '<b>1. Visual Revision Guide + 3 Giant GIS Maps:</b> 16 full-colour topic pages with Open Lesson QRs, 6 Key Terms, Source Audio QRs, 3 rotated full-page historical atlas maps, 4 Visual Focus pages, Election Data, Treaties, German Terms (including June 2026 Issue 6 Erratum) &amp; 16 portraits.',
     '<b>2. 16 Facing Write-In Recall Spreads:</b> Every left-hand 1-minute recall summary sits opposite a spacious 8.5&nbsp;mm write-in sheet. Cover the left page, recall facts written or aloud using free British Studio Audio QRs, then fix gaps in green pen.',
-    '<b>3. Paper 3 Exam Masterclass &amp; 7 Colour-Annotated Models:</b> Quick-Map with Q3(b) vs Q3(c) Bridge, full Paper 3 Mock Exam Paper (zero blank lines), 7 full Grade 8–9 model answers (Q1, Q2a, Q2b, Q3a–d), 80 quiz Qs + Key &amp; 4-page Fillable Timeline.',
+    '<b>3. Paper 3 Exam Masterclass &amp; 7 Colour-Annotated Models:</b> Quick-Map with Q3(b) vs Q3(c) Bridge, full Paper 3 Mock Exam Paper (full sources &amp; questions), 7 full Grade 8–9 model answers (Q1, Q2a, Q2b, Q3a–d), 80 quiz Qs + Key &amp; 4-page Fillable Timeline.',
   ],
   backCoverQrText: 'Scan to hear all 16 two-voice 1-minute audio recaps and explore extra free practice at',
   backCoverSeriesText: 'More Full-Colour GCSE Visual Revision & Active Recall Guides (Medicine · Cold War · Middle East)',
@@ -1884,6 +1884,8 @@ export const WEIMAR_COLOUR_CONFIG = {
   recapPatches: [
     [/Concordat & Reich Church/gi, 'Concordat & Reich Church (June 2026: KT 3.3)'],
     [/Enabling Act Was the Legal Hinge/gi, 'Enabling Act Was the Legal Turning Point'],
+    [/\bGoebbels['’](?!s\b)/g, 'Goebbels’s'],
+    [/\bcouldn['’]t\b/g, 'could not'],
     [/\bU\.S\./g, 'US'],
     [/\b6M\b/g, '6 million'],
     [/\b300k\b/g, '300,000'],
@@ -1892,6 +1894,11 @@ export const WEIMAR_COLOUR_CONFIG = {
 
   // Weimar-scoped Recall corrections ($0.00 TTS cost, zero edits to data/rapid_recap/)
   patchRecapObject: (recap, id) => {
+    if (id === 'lesson_1_1') {
+      if (recap.judgement) {
+        recap.judgement.sub = 'Flawed rules weakened Weimar; defeat tainted it.';
+      }
+    }
     if (id === 'lesson_1_2') {
       if (recap.nodes?.[0]) {
         recap.nodes[0].spoken = 'First, the Treaty of Versailles sparked unpopularity, imposing the war guilt clause, £6.6 billion in reparations, and costing Germany 13 per cent of its land.';
@@ -1909,6 +1916,9 @@ export const WEIMAR_COLOUR_CONFIG = {
       }
     }
     if (id === 'lesson_2_1') {
+      if (recap.nodes?.[0]) {
+        recap.nodes[0].spoken = 'First, reshaping the German Workers’ Party, Hitler used the 1920 Twenty-Five Point Programme to attack Versailles and add an anti-Jewish point, while adopting a party newspaper and swastika.';
+      }
       if (recap.nodes?.[0]?.boostDetails?.[0]) {
         recap.nodes[0].boostDetails.push({
           title: 'Rebranding the DAP as the NSDAP (Feb 1920)',
@@ -1924,22 +1934,24 @@ export const WEIMAR_COLOUR_CONFIG = {
         };
       }
       if (recap.judgement) {
-        recap.judgement.sub = 'Programme gave slogans, but sole control drove growth';
+        recap.judgement.sub = 'Programme gave slogans, but sole control drove growth.';
       }
     }
-    if (id === 'lesson_2_2' && recap.nodes?.[1]) {
-      recap.nodes[1].tag = '1924–1926';
-      if (recap.nodes[1].chips?.[0]) recap.nodes[1].chips[0] = 'Published Mein Kampf (1925)';
-      if (Array.isArray(recap.nodes[1].boostDetails)) {
-        recap.nodes[1].boostDetails = recap.nodes[1].boostDetails.map((b) => ({
-          ...b,
-          title: String(b.title || '').replace(/\b(Sentence|Groups)\b/g, (m) => m.toLowerCase()),
-        }));
+    if (id === 'lesson_2_2') {
+      if (recap.nodes?.[0]?.boostDetails?.[2]) {
+        recap.nodes[0].boostDetails[2].title = 'Nine months of a five-year sentence';
+      }
+      if (recap.nodes?.[1]) {
+        recap.nodes[1].tag = '1924–1926';
+        if (recap.nodes[1].chips?.[0]) recap.nodes[1].chips[0] = 'Published Mein Kampf (1925)';
+      }
+      if (recap.nodes?.[2]?.boostDetails?.[1]) {
+        recap.nodes[2].boostDetails[1].title = 'Hitler Youth (1926) and specialist groups';
       }
     }
     if (id === 'lesson_2_3') {
       if (recap.nodes?.[0]) recap.nodes[0].headline = 'Wall Street Crash & Mass Unemployment';
-      if (recap.judgement) recap.judgement.sub = 'Propaganda amplified crisis: it did not create it';
+      if (recap.judgement) recap.judgement.sub = 'Propaganda amplified crisis: it did not create it.';
       if (recap.judgement) recap.judgement.counter = 'Fear of Communism pushed rich elites and farmers towards the Nazis.';
     }
     if (id === 'lesson_2_4') {
@@ -1978,7 +1990,7 @@ export const WEIMAR_COLOUR_CONFIG = {
           judgementLine: 'Won wide pride — Churches stayed divided',
           boostDetails: [
             { title: 'Concordat & Reich Church (June 2026: KT 3.3)', detail: 'Hitler signed the July 1933 Concordat with Rome and backed Ludwig Müller’s Protestant Reich Church.', link: 'Both aimed to silence Church politics and bring faith under Nazi influence.' },
-            { title: '1936 Berlin Olympics showcase', detail: 'Anti-Jewish signs temporarily hidden; Jesse Owens won 4 golds.' },
+            { title: '1936 Berlin Olympics Showcase', detail: 'Anti-Jewish signs temporarily hidden; Jesse Owens won 4 golds.' },
             { title: 'Reich Chamber of Culture (1933)', detail: 'Artists had to register; modern Bauhaus art labelled degenerate.' },
           ],
         };
@@ -1986,17 +1998,17 @@ export const WEIMAR_COLOUR_CONFIG = {
       if (recap.nodes?.[0]?.boostDetails) {
         recap.nodes[0].boostDetails = recap.nodes[0].boostDetails.map((b) => ({
           ...b,
-          title: String(b.title || '').replace(/\bGoebbels['’](?!s)\b/g, 'Goebbels’s'),
-          detail: String(b.detail || '').replace(/\bGoebbels['’](?!s)\b/g, 'Goebbels’s'),
-          link: String(b.link || '').replace(/\bGoebbels['’](?!s)\b/g, 'Goebbels’s'),
+          title: String(b.title || '').replace(/\bGoebbels['’](?!s\b)/g, 'Goebbels’s'),
+          detail: String(b.detail || '').replace(/\bGoebbels['’](?!s\b)/g, 'Goebbels’s'),
+          link: String(b.link || '').replace(/\bGoebbels['’](?!s\b)/g, 'Goebbels’s'),
         }));
       }
       if (recap.nodes?.[1]?.boostDetails) {
         recap.nodes[1].boostDetails = recap.nodes[1].boostDetails.map((b) => ({
           ...b,
-          title: String(b.title || '').replace(/\bGoebbels['’](?!s)\b/g, 'Goebbels’s'),
-          detail: String(b.detail || '').replace(/\bGoebbels['’](?!s)\b/g, 'Goebbels’s'),
-          link: String(b.link || '').replace(/\bGoebbels['’](?!s)\b/g, 'Goebbels’s'),
+          title: String(b.title || '').replace(/\bGoebbels['’](?!s\b)/g, 'Goebbels’s'),
+          detail: String(b.detail || '').replace(/\bGoebbels['’](?!s\b)/g, 'Goebbels’s'),
+          link: String(b.link || '').replace(/\bGoebbels['’](?!s\b)/g, 'Goebbels’s'),
         }));
       }
     }
@@ -2008,6 +2020,12 @@ export const WEIMAR_COLOUR_CONFIG = {
       if (recap.nodes?.[0]?.boostDetails?.[0]) {
         recap.nodes[0].boostDetails[0].link = 'This 1,000 RM non-cash voucher loan (25% cancelled per child) encouraged larger families while freeing jobs for men.';
       }
+      if (recap.nodes?.[0]?.boostDetails?.[1]) {
+        recap.nodes[0].boostDetails[1].title = 'A quarter forgiven per child';
+      }
+      if (recap.nodes?.[0]?.boostDetails?.[2]) {
+        recap.nodes[0].boostDetails[2].title = 'Births rose from 970,000 to 1.4 million';
+      }
       if (recap.nodes?.[1]?.boostDetails?.[1]) {
         recap.nodes[1].boostDetails[1].title = 'Over 300,000 forced sterilisations by 1939';
         recap.nodes[1].boostDetails[1].detail = 'Between 1934 and 1939, courts ordered over 300,000 forced sterilisations under the 1933 Hereditary Health Law.';
@@ -2015,16 +2033,43 @@ export const WEIMAR_COLOUR_CONFIG = {
       if (recap.nodes?.[1]?.boostDetails?.[2]) {
         recap.nodes[1].boostDetails[2].title = 'Loans restricted by racial screening';
       }
+      if (recap.nodes?.[2]?.boostDetails?.[1]) {
+        recap.nodes[2].boostDetails[1].title = 'Work bans eased and Duty Year added';
+      }
+      if (recap.nodes?.[2]?.boostDetails?.[2]) {
+        recap.nodes[2].boostDetails[2].title = 'Women’s jobs hit 14.6 million by 1939';
+      }
       if (recap.judgement) {
         recap.judgement.sub = 'Births edged up briefly, but policy reversed fast.';
       }
     }
-    if (id === 'lesson_4_2' && recap.nodes?.[1]) {
-      recap.nodes[1].chips = ['Critics sacked', 'Nazi curriculum', 'Doubled PE hours'];
-      if (Array.isArray(recap.nodes[1].boostDetails)) {
-        recap.nodes[1].boostDetails = recap.nodes[1].boostDetails.map((b) =>
-          /Bombs and Care/i.test(b.title || '') ? { ...b, title: 'Maths problems on bombs & disability care costs' } : b,
-        );
+    if (id === 'lesson_4_2') {
+      if (recap.nodes?.[0]?.boostDetails?.[1]) {
+        recap.nodes[0].boostDetails[1].title = '5.4 million members by the 1936 law';
+      }
+      if (recap.nodes?.[0]?.boostDetails?.[2]) {
+        recap.nodes[0].boostDetails[2].title = 'Fieldcraft, marching and rifle drill';
+      }
+      if (recap.nodes?.[1]) {
+        recap.nodes[1].chips = ['Critics sacked', 'Nazi curriculum', 'Doubled PE hours'];
+        if (recap.nodes[1].boostDetails?.[1]) {
+          recap.nodes[1].boostDetails[1].title = 'Racial biology and eugenics lessons';
+        }
+        if (Array.isArray(recap.nodes[1].boostDetails)) {
+          recap.nodes[1].boostDetails = recap.nodes[1].boostDetails.map((b) =>
+            /Bombs and Care/i.test(b.title || '') ? { ...b, title: 'Maths problems on bombs & disability care costs' } : b,
+          );
+        }
+      }
+      if (recap.nodes?.[2]?.boostDetails?.[1]) {
+        recap.nodes[2].boostDetails[1].title = 'Handpicked boys for Nazi training';
+      }
+      if (recap.nodes?.[2]?.boostDetails?.[2]) {
+        recap.nodes[2].boostDetails[2].title = 'Training future army and party leaders';
+      }
+      if (recap.judgement) {
+        recap.judgement.sub = 'It controlled free time, though boredom grew by 1939.';
+        recap.judgement.counter = 'Nazi classrooms ran deeper because children could not skip school like evening clubs.';
       }
     }
     if (id === 'lesson_4_4' && recap.nodes?.[1]) {
@@ -2531,7 +2576,7 @@ export const WEIMAR_COLOUR_CONFIG = {
       ],
       sections: [
         { h: '1 · 1932 — Presidential & Reichstag Elections', b: [
-          '**Presidential run-off (Apr 1932):** **Paul von Hindenburg (84)** beat Hitler (**53% to 37%**) — yet Hitler proved unstoppable force.',
+          '**Presidential run-off (Apr 1932):** **Paul von Hindenburg (84)** beat Hitler (**53% to 37%**) — yet Hitler proved an unstoppable force.',
           '**July 1932:** Nazis won **230 seats (37.3%)**; Hindenburg refused Hitler as Chancellor (*“Bohemian corporal”*).',
           '**November 1932:** Nazi vote **dropped 2 million** to **196 seats (33.1%)**; morale & party funds ran dangerously low.',
         ] },
@@ -2558,7 +2603,7 @@ export const WEIMAR_COLOUR_CONFIG = {
       terms: [['Cabinet of Barons', 'Papen’s noble 1932 cabinet'], ['Backstairs intrigue', 'Secret Jan 1933 elite deal'], ['Vice-Chancellor', 'Papen’s 1933 control post'], ['11 Cabinet posts', 'Only 3 held by Nazis (Jan 33)'], ['Article 48 deadlock', 'Decrees without Reichstag'], ['Bohemian corporal', 'Hindenburg’s scorn for Hitler']],
       stats: [['33.1%', 'Nazi dip in Nov 1932'], ['3 / 11', 'Nazis in Jan 1933 cabinet'], ['30 Jan 33', 'Hitler sworn in legally']],
       studio: [
-        ['1 · Sketch', 'pencil', '3-Chancellor Dominoes', 'Draw 3 tiles: **Brüning (30–32) → Papen (May 32) → Schleicher (Dec 32) → Hitler (Jan 33)**.', '**Check:** Who held Article 48?'],
+        ['1 · Sketch', 'pencil', '4-Chancellor Dominoes', 'Draw 4 tiles: **Brüning (30–32) → Papen (May 32) → Schleicher (Dec 32) → Hitler (Jan 33)**.', '**Check:** Who held Article 48?'],
         ['2 · Speak Aloud', 'speech', 'Explain Papen’s Error', 'Cover the page and explain aloud why **Papen boasted he had “hired” Hitler** in January 1933.', '**Include:** 3 of 11 posts'],
         ['3 · Judge', 'scale', 'Votes vs Elites?', 'Write 2 sentences judging whether **voters** or **Papen/Hindenburg** mattered more in Jan 1933.', '**Link:** VF 2 p. 17'],
       ],
@@ -2826,7 +2871,7 @@ export const WEIMAR_COLOUR_CONFIG = {
         'Always cover **both** youth groups (*outside school*) AND **curriculum/teachers** (*inside school*).',
       ],
       figures: [['Baldur von Schirach', 'Reich Youth Leader, 1933'], ['Bernhard Rust', 'Minister of Education (1934)'], ['Edelweiss Pirates', 'Rejected compulsory drills']],
-      terms: [['Hitler Youth (HJ)', 'Boys’ Nazi group (14&#8209;18)'], ['BDM', 'League of German Maidens'], ['Nazi Teachers’ League', '~97% of teachers enrolled'], ['Dec 1936 Law', 'State claim over all youth'], ['Napolas', 'Elite Nazi boarding schools'], ['Eugenics', 'False racial biology lessons']],
+      terms: [['Hitler Youth (HJ)', 'Boys’ Nazi group (14–18)'], ['BDM', 'League of German Maidens'], ['Nazi Teachers’ League', '~97% of teachers enrolled'], ['Dec 1936 Law', 'State claim over all youth'], ['Napolas', 'Elite Nazi boarding schools'], ['Eugenics', 'False racial biology lessons']],
       stats: [['3.5m', 'Youth members by late 1934'], ['~8.0m', 'Members after Mar 1939 law'], ['~97%', 'Teachers in Nazi League']],
       studio: [
         ['1 · Sketch', 'pencil', 'Boys vs Girls Youth Grid', 'Compare **Ages 10–18**, **Key Activities** & **Future Role** for Hitler Youth vs BDM.', '**Check:** PE 15%'],
@@ -3512,10 +3557,6 @@ mark.hl-g { background: #DCFCE7; }
 .tp-plate img { max-height: 410px; }
 .vj-head span { padding-right: 6px; }
 .ww-card { border-left-width: 3.5px; }
-.hub-fcard { justify-content: flex-start !important; padding: 16px 15px !important; }
-.hub-fcard h3 { font-size: 13.8px !important; }
-.hub-fcard p { font-size: 11.2px !important; line-height: 1.56 !important; }
-.hub-feat-grid { flex: 1 1 auto; }
 .wng-q1-contrast .wng-tbl { font-size: 10.6px !important; }
 .wng-q1-contrast .wng-tbl th { font-size: 9.0px !important; padding: 6.5px 10px !important; }
 .wng-q1-contrast .wng-tbl td { padding: 14px 11px !important; line-height: 1.46 !important; }
@@ -3555,16 +3596,28 @@ mark.hl-g { background: #DCFCE7; }
 .page[data-page="77"] .wng-bul-box { padding: 10px 15px !important; font-size: 10.6px !important; }
 .page[data-page="77"] .wng-ex-note { padding: 16px 18px !important; font-size: 11.2px !important; }
 .page[data-page="78"] .wng-q3-row { padding: 14px 14px !important; }
+/* ---- Phase 5 Vision-Fix targeted polish (p. 8, 10, 12, 76, 78) ---- */
+.page[data-page="8"] .vr-fig .im-box { overflow: hidden; border-radius: 4px; width: fit-content; margin: 0 auto; }
+.page[data-page="8"] .vr-fig img.hero-wide { transform: scale(1.09); transform-origin: center 52%; border-radius: 0 !important; }
+.page[data-page="10"] .vr-sec li em { padding-right: 2.5px; }
+.wng-const-svg-wrap { width: 100%; flex: 0 0 auto; }
+.wng-const-svg-wrap svg { width: 100%; height: auto; display: block; }
+.page[data-page="12"] .wng-cf-inner { gap: 9px !important; }
+.page[data-page="12"] .wng-fig-slot { height: 192px; }
+.page[data-page="12"] .wng-fig-slot img { max-height: 182px; }
+.page[data-page="12"] .wng-doc-card { padding: 10px 13px; gap: 6px; }
+.page[data-page="12"] .wng-tbl td { padding: 5.8px 7px; }
+.page[data-page="12"] .wng-c-blk { padding: 8px 11px; }
+.page[data-page="12"] .wng-navy-callout { padding: 8.5px 13px; }
+.page[data-page="76"] .vh-qr-svg svg { width: 56px; height: 56px; }
+.page[data-page="78"] .wng-ex-inner { gap: 13px !important; }
+.page[data-page="78"] .wng-stim-img-wrap { height: 214px; }
+.page[data-page="78"] .wng-stim-img-wrap img { max-height: 204px; }
+.page[data-page="78"] .wng-int-card { padding: 12px 14px; }
+.page[data-page="78"] .wng-q3-list { flex: 0 0 auto; gap: 11px; }
+.page[data-page="78"] .wng-q3-row { padding: 16px 14px !important; font-size: 11.0px; }
 .page[data-page="90"] .prov2-tbl { font-size: 7.8px !important; }
 .page[data-page="90"] .prov2-tbl td { padding: 4.3px 4px !important; line-height: 1.25 !important; }
-.page[data-page="91"] .hub-inner { gap: 18px !important; }
-.page[data-page="91"] .hub-feat-wrap { flex: 0 0 auto !important; }
-.page[data-page="91"] .hub-feat-grid { flex: 0 0 auto !important; gap: 14px !important; }
-.page[data-page="91"] .hub-fcard { padding: 20px 16px 22px !important; min-height: 170px; justify-content: flex-start !important; gap: 8px !important; }
-.page[data-page="91"] .hub-fcard h3 { font-size: 14.5px !important; }
-.page[data-page="91"] .hub-fcard p { font-size: 11.7px !important; line-height: 1.54 !important; }
-.page[data-page="91"] .hub-qr-card { padding: 24px 24px !important; }
-.page[data-page="91"] .hub-series-card, .page[data-page="91"] .hub-school-card { padding: 24px 20px !important; }
 .wng-ibc-inner { flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; gap: 18px; }
 .wng-ibc-rems { display: flex; flex-direction: column; gap: 13px; }
 .wng-ibc-rem { background: var(--w); border: 1px solid #CBD5E1; border-left: 4.5px solid var(--c); border-radius: 0 7px 7px 0; padding: 17px 20px; }

@@ -263,30 +263,30 @@ function sharedStyles(extraCss = '') {
       .hdr-eyebrow { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 10.5px; font-weight: 800; fill: #fbbf24; letter-spacing: 2px; }
       .hdr-title { font-family: Georgia, 'Times New Roman', serif; font-size: 20px; font-weight: 700; fill: #ffffff; }
       .hdr-pill { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 11px; font-weight: 800; fill: #e0f2fe; letter-spacing: 1.1px; }
-      .grat-lbl { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 8.6px; font-weight: 700; fill: #475569; paint-order: stroke fill; stroke: rgba(255,255,255,0.92); stroke-width: 3px; stroke-linejoin: round; }
+      .grat-lbl, .grat-lbl text { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 8.6px; font-weight: 700; fill: #475569; paint-order: stroke fill; stroke: #ffffff; stroke-width: 4.4px; stroke-linejoin: round; }
       .sea-lbl { font-family: Georgia, 'Times New Roman', serif; font-size: 13px; font-style: italic; font-weight: 700; fill: #0369a1; opacity: 0.88; letter-spacing: 0.9px; paint-order: stroke fill; stroke: rgba(203,231,249,0.78); stroke-width: 2.5px; }
       .sea-lbl-sm { font-family: Georgia, 'Times New Roman', serif; font-size: 10.8px; font-style: italic; font-weight: 700; fill: #0369a1; opacity: 0.88; letter-spacing: 0.5px; paint-order: stroke fill; stroke: rgba(203,231,249,0.82); stroke-width: 2.4px; }
       .river-lbl { font-family: Georgia, 'Times New Roman', serif; font-size: 8.8px; font-style: italic; font-weight: 700; fill: #0284c7; paint-order: stroke fill; stroke: rgba(255,255,255,0.88); stroke-width: 2.5px; }
       .lbl-ctx { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 9.8px; font-weight: 800; fill: #64748b; letter-spacing: 1.6px; paint-order: stroke fill; stroke: rgba(255,255,255,0.88); stroke-width: 3px; stroke-linejoin: round; }
-      .lbl-ctx-sm { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 8.4px; font-weight: 800; fill: #64748b; letter-spacing: 1px; paint-order: stroke fill; stroke: rgba(255,255,255,0.88); stroke-width: 2.8px; stroke-linejoin: round; }
+      .lbl-ctx-sm { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 9.0px; font-weight: 800; fill: #64748b; letter-spacing: 0.9px; paint-order: stroke fill; stroke: #ffffff; stroke-width: 3.2px; stroke-linejoin: round; }
       .lbl-nato { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 10.2px; font-weight: 800; fill: #1e40af; letter-spacing: 1.4px; paint-order: stroke fill; stroke: rgba(255,255,255,0.94); stroke-width: 3.4px; stroke-linejoin: round; }
       .lbl-nato-sm { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 8.8px; font-weight: 800; fill: #1e40af; letter-spacing: 0.9px; paint-order: stroke fill; stroke: rgba(255,255,255,0.92); stroke-width: 3px; stroke-linejoin: round; }
       .lbl-amber { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 10.8px; font-weight: 900; fill: #78350f; letter-spacing: 1.2px; paint-order: stroke fill; stroke: rgba(255,255,255,0.94); stroke-width: 3.4px; stroke-linejoin: round; }
       .lbl-amber-sm { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 9px; font-weight: 800; fill: #78350f; letter-spacing: 0.8px; paint-order: stroke fill; stroke: rgba(255,255,255,0.92); stroke-width: 3px; stroke-linejoin: round; }
-      .lbl-ussr-lg { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 12.2px; font-weight: 900; fill: #881337; letter-spacing: 1.9px; paint-order: stroke fill; stroke: rgba(255,255,255,0.94); stroke-width: 3.8px; stroke-linejoin: round; }
-      .lbl-ussr { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 10.2px; font-weight: 800; fill: #881337; letter-spacing: 1.1px; paint-order: stroke fill; stroke: rgba(255,255,255,0.92); stroke-width: 3.2px; stroke-linejoin: round; }
-      .lbl-ussr-sm { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 8.7px; font-weight: 800; fill: #881337; letter-spacing: 0.6px; paint-order: stroke fill; stroke: rgba(255,255,255,0.95); stroke-width: 3.4px; stroke-linejoin: round; }
-      .lbl-purple { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 9.8px; font-weight: 800; fill: #581c87; letter-spacing: 1.1px; paint-order: stroke fill; stroke: rgba(255,255,255,0.92); stroke-width: 3.2px; stroke-linejoin: round; }
-      .lbl-purple-sm { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 8.4px; font-weight: 800; fill: #581c87; letter-spacing: 0.6px; paint-order: stroke fill; stroke: rgba(255,255,255,0.92); stroke-width: 2.8px; stroke-linejoin: round; }
-      .lbl-green { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 9.6px; font-weight: 800; fill: #065f46; letter-spacing: 1.0px; paint-order: stroke fill; stroke: rgba(255,255,255,0.94); stroke-width: 3.2px; stroke-linejoin: round; }
-      .lbl-green-xs { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 8.2px; font-weight: 800; fill: #065f46; letter-spacing: 0.6px; paint-order: stroke fill; stroke: rgba(255,255,255,0.95); stroke-width: 3px; stroke-linejoin: round; }
-      .lbl-sub { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 7.8px; font-weight: 700; fill: #334155; letter-spacing: 0.2px; paint-order: stroke fill; stroke: rgba(255,255,255,0.94); stroke-width: 2.6px; stroke-linejoin: round; }
+      .lbl-ussr-lg { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 12.2px; font-weight: 900; fill: #881337; letter-spacing: 1.9px; paint-order: stroke fill; stroke: #ffffff; stroke-width: 5.0px; stroke-linejoin: round; }
+      .lbl-ussr { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 10.2px; font-weight: 800; fill: #881337; letter-spacing: 1.1px; paint-order: stroke fill; stroke: #ffffff; stroke-width: 3.6px; stroke-linejoin: round; }
+      .lbl-ussr-sm { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 9.2px; font-weight: 800; fill: #881337; letter-spacing: 0.55px; paint-order: stroke fill; stroke: #ffffff; stroke-width: 3.6px; stroke-linejoin: round; }
+      .lbl-purple { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 9.8px; font-weight: 800; fill: #581c87; letter-spacing: 1.1px; paint-order: stroke fill; stroke: #ffffff; stroke-width: 3.4px; stroke-linejoin: round; }
+      .lbl-purple-sm { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 9.0px; font-weight: 800; fill: #581c87; letter-spacing: 0.55px; paint-order: stroke fill; stroke: #ffffff; stroke-width: 3.2px; stroke-linejoin: round; }
+      .lbl-green { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 9.6px; font-weight: 800; fill: #065f46; letter-spacing: 1.0px; paint-order: stroke fill; stroke: #ffffff; stroke-width: 3.4px; stroke-linejoin: round; }
+      .lbl-green-xs { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 8.6px; font-weight: 800; fill: #065f46; letter-spacing: 0.55px; paint-order: stroke fill; stroke: #ffffff; stroke-width: 3.2px; stroke-linejoin: round; }
+      .lbl-sub { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 8.5px; font-weight: 700; fill: #334155; letter-spacing: 0.15px; paint-order: stroke fill; stroke: #ffffff; stroke-width: 3.2px; stroke-linejoin: round; }
       .city-lbl { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 8.9px; font-weight: 700; fill: #0f172a; paint-order: stroke fill; stroke: rgba(255,255,255,0.95); stroke-width: 3px; stroke-linejoin: round; }
       .city-lbl-maj { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 9.7px; font-weight: 800; fill: #0f172a; paint-order: stroke fill; stroke: rgba(255,255,255,0.96); stroke-width: 3.4px; stroke-linejoin: round; }
-      .act-red { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 9px; font-weight: 800; fill: #991b1b; paint-order: stroke fill; stroke: rgba(255,255,255,0.95); stroke-width: 3.2px; stroke-linejoin: round; }
-      .act-blue { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 9px; font-weight: 800; fill: #1e3a8a; paint-order: stroke fill; stroke: rgba(255,255,255,0.95); stroke-width: 3.2px; stroke-linejoin: round; }
-      .act-green { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 8.8px; font-weight: 800; fill: #065f46; paint-order: stroke fill; stroke: rgba(255,255,255,0.95); stroke-width: 3.2px; stroke-linejoin: round; }
-      .act-amber { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 9px; font-weight: 800; fill: #92400e; paint-order: stroke fill; stroke: rgba(255,255,255,0.95); stroke-width: 3.2px; stroke-linejoin: round; }
+      .act-red { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 9.5px; font-weight: 800; fill: #991b1b; paint-order: stroke fill; stroke: #ffffff; stroke-width: 3.8px; stroke-linejoin: round; }
+      .act-blue { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 9.5px; font-weight: 800; fill: #1e3a8a; paint-order: stroke fill; stroke: #ffffff; stroke-width: 3.8px; stroke-linejoin: round; }
+      .act-green { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 9.2px; font-weight: 800; fill: #065f46; paint-order: stroke fill; stroke: #ffffff; stroke-width: 3.6px; stroke-linejoin: round; }
+      .act-amber { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 9.5px; font-weight: 800; fill: #92400e; paint-order: stroke fill; stroke: #ffffff; stroke-width: 3.8px; stroke-linejoin: round; }
       .leg-title { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 10.2px; font-weight: 700; fill: #0f172a; }
       .leg-sub { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 8.9px; font-weight: 500; fill: #475569; }
       ${extraCss}
@@ -495,15 +495,21 @@ function buildMapL6() {
   out.push(`    <path d="${convoyTurnBackD}" fill="none" stroke="#be123c" stroke-width="2.4" stroke-dasharray="5,3" stroke-linecap="round" marker-end="url(#arr-red-l6)" />`);
   out.push(`    <circle cx="${convTurn[0]}" cy="${convTurn[1]}" r="4.2" fill="#be123c" stroke="#ffffff" stroke-width="1.5" />`);
 
-  // Graticule coordinate labels
+  // Graticule coordinate labels (with crisp opaque pills on 110°W / 30°N clear of SS-5 arc!)
   out.push(`    <g class="grat-lbl">`);
   for (const lon of [-110, -100, -90, -80, -70, -60]) {
     const x = findXAtTopEdge(rawProj, lon, MAP_TOP + 13, 25, 58);
-    if (x > 40 && x < W - 40) out.push(`      <text x="${x}" y="${MAP_TOP + 14}" text-anchor="middle">${Math.abs(lon)}°W</text>`);
+    if (x > 40 && x < W - 40) {
+      if (lon === -110) out.push(`      <rect x="${(x - 16).toFixed(1)}" y="${MAP_TOP + 4}" width="32" height="13" rx="3" fill="rgba(255,255,255,0.92)" stroke="none" />`);
+      out.push(`      <text x="${x}" y="${MAP_TOP + 14}" text-anchor="middle">${Math.abs(lon)}°W</text>`);
+    }
   }
   for (const lat of [20, 30, 40]) {
     const y = findYAtLeftEdge(rawProj, lat, 18, -135, -75);
-    if (y > MAP_TOP + 24 && y < MAP_BOT - 18) out.push(`      <text x="8" y="${y + 3}" text-anchor="start">${lat}°N</text>`);
+    if (y > MAP_TOP + 24 && y < MAP_BOT - 18) {
+      if (lat === 30) out.push(`      <rect x="5" y="${(y - 7).toFixed(1)}" width="27" height="13" rx="3" fill="rgba(255,255,255,0.92)" stroke="none" />`);
+      out.push(`      <text x="8" y="${y + 3}" text-anchor="start">${lat}°N</text>`);
+    }
   }
   out.push(`    </g>`);
 
@@ -524,7 +530,7 @@ function buildMapL6() {
   const countries = [
     { lon: -105.8, lat: 35.8, text: 'UNITED STATES OF AMERICA', sub: 'DEFCON 2 Strategic Alert (Oct 1962)', cls: 'lbl-nato' },
     { lon: -82.0, lat: 48.2, text: 'CANADA (NATO)', cls: 'lbl-nato-sm' },
-    { lon: -103.2, lat: 23.8, text: 'MEXICO', cls: 'lbl-ctx' },
+    { lon: -104.2, lat: 24.4, text: 'MEXICO', cls: 'lbl-ctx' },
     { lon: -77.95, lat: 21.35, text: 'CUBA', cls: 'lbl-cuba' },
     { lon: -70.4, lat: 19.1, text: 'DOMINICAN REP.', cls: 'lbl-ctx-sm', leaderFrom: [-70.5, 19.0], labelAt: [-68.8, 16.9], anchor: 'middle' },
   ];
@@ -549,8 +555,8 @@ function buildMapL6() {
   // Strategic Range, Quarantine & Convoy Callout Labels
   // US Naval Quarantine Line placed cleanly inside the quarantine/SS-4 zone well away from SS-4 ring & Cape Canaveral!
   const callouts = [
-    { lon: -64.4, lat: 32.8, text: 'SS-4 (R-12) MRBM RANGE (~1,100 NM)', sub: 'Encompasses Miami, Atlanta & Washington, D.C.', cls: 'act-red', anchor: 'start' },
-    { lon: -55.2, lat: 42.5, text: 'SS-5 (R-14) IRBM RANGE (~2,200 NM)', sub: 'Sweeps New York, Chicago, Omaha SAC & Canada', cls: 'act-amber', anchor: 'end' },
+    { lon: -64.4, lat: 32.8, text: 'SS-4 (R-12) MRBM RANGE (~1,100 NM)', sub: 'Encompasses Miami, Atlanta &amp; Washington, D.C.', cls: 'act-red', anchor: 'start' },
+    { lon: -55.2, lat: 42.5, text: 'SS-5 (R-14) IRBM RANGE (~2,200 NM)', sub: 'Sweeps New York, Chicago, Omaha SAC &amp; Canada', cls: 'act-amber', anchor: 'end' },
     { lon: -74.6, lat: 30.8, text: 'US Naval Quarantine Line', sub: '(24 Oct 1962 • 500 Nautical Miles)', cls: 'act-blue', anchor: 'middle' },
     { lon: -58.8, lat: 26.8, text: 'Soviet Ships Turn Back', sub: '(24 Oct 1962 • Khrushchev Halts Convoy)', cls: 'act-red', anchor: 'start' },
   ];
@@ -635,7 +641,7 @@ function buildMapL6() {
       `<g transform="translate(874, ${MAP_BOT + 20})">
         <line x1="0" y1="7" x2="18" y2="7" stroke="#be123c" stroke-width="2.6" />
         <text x="24" y="10.5" class="leg-title">Soviet Ships Turn Back</text>
-        <text x="24" y="24" class="leg-sub">28 Oct pledge &amp; secret Turkey deal</text>
+        <text x="24" y="24" class="leg-sub">24 Oct convoy halt at quarantine line</text>
       </g>`,
     ],
   }));
@@ -932,7 +938,7 @@ function buildMapL8() {
     { lon: 27.6, lat: 50.45, text: 'SOVIET UNION (USSR)', sub: 'Brezhnev Doctrine • ~500,000 Pact Troops', cls: 'lbl-ussr-lg' },
     { lon: 19.65, lat: 46.75, text: 'HUNGARY', sub: '(WP Invader)', cls: 'lbl-ussr-sm' },
     { lon: 26.15, lat: 42.85, text: 'BULGARIA', sub: '(WP Invader)', cls: 'lbl-ussr-sm' },
-    { lon: 24.85, lat: 45.95, text: 'ROMANIA', sub: 'Ceaușescu Refuses & Condemns', cls: 'lbl-purple' },
+    { lon: 24.85, lat: 45.95, text: 'ROMANIA', sub: 'Ceaușescu Refuses &amp; Condemns', cls: 'lbl-purple' },
     { lon: 17.85, lat: 44.15, text: 'YUGOSLAVIA', sub: 'Tito Condemns Invasion', cls: 'lbl-purple' },
     { lon: 20.05, lat: 41.45, text: 'ALBANIA', sub: '(Quits WP Sep 68)', cls: 'lbl-purple-sm', leaderFrom: [20.0, 41.5], labelAt: [18.3, 41.55], anchor: 'end' },
     { lon: 9.4, lat: 49.8, text: 'WEST GERMANY (FRG)', sub: 'NATO', cls: 'lbl-nato' },
@@ -970,7 +976,7 @@ function buildMapL8() {
     { lon: 18.28, lat: 49.82, name: 'Ostrava', dx: 7, dy: -2, anchor: 'start' },
     { lon: 21.26, lat: 48.72, name: 'Košice', dx: -6, dy: -5, anchor: 'end' },
     { lon: 22.09, lat: 48.42, name: 'Čierna nad Tisou (Jul 68)', dx: 6, dy: 8, anchor: 'start' },
-    { lon: 13.40, lat: 52.52, name: 'Berlin', dx: 6, dy: 3, anchor: 'start', major: true },
+    { lon: 13.40, lat: 52.52, name: 'Berlin', dx: 8, dy: -3, anchor: 'start', major: true },
     { lon: 21.01, lat: 52.23, name: 'Warsaw', dx: 6, dy: 3, anchor: 'start', major: true },
     { lon: 19.04, lat: 47.50, name: 'Budapest', dx: 6, dy: 4, anchor: 'start', major: true },
     { lon: 16.37, lat: 48.21, name: 'Vienna', dx: -6, dy: 8, anchor: 'end' },
@@ -1329,10 +1335,10 @@ function buildMapL9() {
 
   // Country / Bloc Labels (FINLAND inside green Finland!)
   const blocLabels = [
-    { lon: -99.5, lat: 39.8, text: 'UNITED STATES', sub: 'Vietnam Drain & Arms Control', cls: 'lbl-nato' },
+    { lon: -99.5, lat: 39.8, text: 'UNITED STATES', sub: 'Vietnam Drain &amp; Arms Control', cls: 'lbl-nato' },
     { lon: -102.0, lat: 56.5, text: 'CANADA (NATO)', cls: 'lbl-nato-sm' },
-    { lon: 88.5, lat: 63.2, text: 'SOVIET UNION (USSR)', sub: 'Nuclear Parity • Seeks Western Grain & Technology', cls: 'lbl-ussr-lg' },
-    { lon: 98.5, lat: 35.0, text: "PEOPLE'S REPUBLIC OF CHINA", sub: 'Sino-Soviet Split & US Thaw', cls: 'lbl-amber-sm' },
+    { lon: 88.5, lat: 63.2, text: 'SOVIET UNION (USSR)', sub: 'Nuclear Parity • Seeks Western Grain &amp; Technology', cls: 'lbl-ussr-lg' },
+    { lon: 98.5, lat: 35.0, text: "PEOPLE'S REPUBLIC OF CHINA", sub: 'Sino-Soviet Split &amp; US Thaw', cls: 'lbl-amber-sm' },
     { lon: 20.5, lat: 50.8, text: 'WARSAW PACT', cls: 'lbl-ussr-sm' },
     { lon: -1.5, lat: 46.2, text: 'WESTERN NATO', cls: 'lbl-nato-sm' },
     { lon: 26.5, lat: 63.2, text: 'FINLAND', cls: 'lbl-green-xs' },
@@ -1350,7 +1356,7 @@ function buildMapL9() {
 
   // Arc Route Labels (clean, zero duplicate mid-Siberia Vladivostok label, zero out-of-scope 1979 Vienna!)
   const arcLabels = [
-    { lon: -36.0, lat: 52.2, text: 'SALT 1 & Summit Diplomacy (1972–75)', cls: 'act-blue' },
+    { lon: -36.0, lat: 52.2, text: 'SALT 1 &amp; Summit Diplomacy (1972–75)', cls: 'act-blue' },
     { lon: -112.0, lat: 25.0, text: '1. Nixon → Beijing (Pacific, Feb 1972)', cls: 'act-amber', anchor: 'start' },
   ];
   out.push(`    <g class="layer-arc-labels">`);
@@ -1371,25 +1377,25 @@ function buildMapL9() {
     {
       lon: 37.62, lat: 55.75,
       title: '2. Moscow (May 1972)',
-      sub: 'SALT 1: ABM & Launcher Freeze',
+      sub: 'SALT 1: ABM &amp; Launcher Freeze',
       leaderTo: [45.0, 48.0], anchor: 'start', color: '#be123c',
     },
     {
       lon: -77.04, lat: 38.91,
       title: '3. Washington, D.C. (Jun 1973)',
-      sub: 'Brezhnev Trade & Peace Visit',
+      sub: 'Brezhnev Trade &amp; Peace Visit',
       leaderTo: [-71.0, 32.5], anchor: 'start', color: '#1d4ed8',
     },
     {
       lon: 131.89, lat: 43.12,
       title: '4. Vladivostok (Nov 1974)',
       sub: 'Ford–Brezhnev SALT 2 Framework',
-      leaderTo: [116.0, 50.8], anchor: 'end', color: '#7c3aed',
+      leaderTo: [125.0, 51.8], anchor: 'end', color: '#7c3aed',
     },
     {
       lon: 24.94, lat: 60.17,
       title: '5. Helsinki (Aug 1975 ★)',
-      sub: '35 Nations: Borders, Trade & Rights',
+      sub: '35 Nations: Borders, Trade &amp; Rights',
       leaderTo: [-4.0, 64.5], anchor: 'end', color: '#047857', isHelsinkiStar: true,
     },
   ];
@@ -1690,13 +1696,13 @@ function buildMapL10() {
 
   // Country & SSR Labels
   const countries = [
-    { lon: 58.8, lat: 41.5, text: 'SOVIET UNION (USSR)', sub: '40th Army Invasion • Fears Central Asian Islamism', cls: 'lbl-ussr-lg' },
+    { lon: 57.6, lat: 42.1, text: 'SOVIET UNION (USSR)', sub: '40th Army Invasion • Fears Central Asian Islamism', cls: 'lbl-ussr-lg' },
     { lon: 57.6, lat: 38.6, text: 'TURKMEN SSR', cls: 'lbl-ussr-sm' },
     { lon: 65.8, lat: 40.5, text: 'UZBEK SSR', cls: 'lbl-ussr-sm' },
     { lon: 71.8, lat: 38.6, text: 'TAJIK SSR', cls: 'lbl-ussr-sm' },
     { lon: 65.65, lat: 33.95, text: 'AFGHANISTAN', sub: 'PDPA Crisis • Karmal Installed', cls: 'lbl-amber' },
     { lon: 54.2, lat: 32.6, text: 'IRAN', sub: '1979 Islamic Revolution', cls: 'lbl-purple' },
-    { lon: 72.5, lat: 29.5, text: 'PAKISTAN', sub: 'Mujahideen Bases & CIA Supply', cls: 'lbl-green' },
+    { lon: 72.5, lat: 29.5, text: 'PAKISTAN', sub: 'Mujahideen Bases &amp; CIA Supply', cls: 'lbl-green' },
     { lon: 43.8, lat: 32.2, text: 'IRAQ', cls: 'lbl-ctx' },
     { lon: 46.8, lat: 25.8, text: 'SAUDI ARABIA', cls: 'lbl-ctx' },
     { lon: 57.5, lat: 22.9, text: 'OMAN', cls: 'lbl-ctx-sm' },
@@ -1715,9 +1721,9 @@ function buildMapL10() {
   }
   out.push(`    </g>`);
 
-  // Strategic Callout Labels (Strait of Hormuz / Carter Doctrine cleanly over Gulf of Oman / Arabian Sea!)
+  // Strategic Callout Labels (Strait of Hormuz / Carter Doctrine cleanly east of blue dashed arrow!)
   const callouts = [
-    { lon: 59.8, lat: 24.1, text: 'Strait of Hormuz', sub: 'Carter Doctrine (Jan 1980 • US Gulf Force)', cls: 'act-blue', anchor: 'start' },
+    { lon: 60.8, lat: 24.3, text: 'Strait of Hormuz', sub: 'Carter Doctrine (Jan 1980 • US Gulf Force)', cls: 'act-blue', anchor: 'start' },
     { lon: 70.9, lat: 40.3, text: 'Soviet Airlift', sub: '(24–27 Dec 1979)', cls: 'act-red', anchor: 'start' },
   ];
   out.push(`    <g class="layer-callouts">`);
@@ -2184,11 +2190,11 @@ function buildStageHookMapsPatch({ projL6, projL8, projL9, projL10 }) {
     const brainPng = path.join(BRAIN_DIR, `${t.key}.png`);
     try {
       await verifyAndScreenshotSvg(t.svgPath, renderPng, W);
-      fs.copyFileSync(renderPng, brainPng);
+      if (BRAIN_DIR && fs.existsSync(BRAIN_DIR)) fs.copyFileSync(renderPng, brainPng);
       const kb = Math.round(fs.statSync(t.svgPath).size / 1024);
       console.log(`✅ VERIFIED 0 OVERLAPS & 0 CLIPS: ${path.basename(t.svgPath)} (${kb} KB) -> ${renderPng}`);
     } catch (e) {
-      if (fs.existsSync(renderPng)) fs.copyFileSync(renderPng, brainPng);
+      if (fs.existsSync(renderPng) && BRAIN_DIR && fs.existsSync(BRAIN_DIR)) fs.copyFileSync(renderPng, brainPng);
       console.error(`❌ ${t.key}:`, e.message);
       allErrors.push(e.message);
     }

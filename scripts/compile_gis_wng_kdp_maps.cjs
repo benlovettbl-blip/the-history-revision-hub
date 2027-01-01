@@ -110,7 +110,7 @@ function makeConicProj(centerLon, parallels, bbox, padL = 16, padR = 16, padT = 
 function sharedCss() {
   return `
     text { font-family: 'Inter', Arial, sans-serif; }
-    .halo { paint-order: stroke; stroke: #FFFFFF; stroke-width: 4.2px; stroke-linejoin: round; stroke-linecap: round; }
+    .halo { paint-order: stroke; stroke: #FFFFFF; stroke-width: 5.0px; stroke-linejoin: round; stroke-linecap: round; }
     .halo-soft { paint-order: stroke; stroke: #F4F1E8; stroke-width: 3.4px; stroke-linejoin: round; }
     .halo-sea { paint-order: stroke; stroke: #DCEBF5; stroke-width: 3.6px; stroke-linejoin: round; }
     .hdr-eye { font-size: 11px; font-weight: 800; fill: #FDE68A; letter-spacing: 1.25px; }
@@ -338,11 +338,11 @@ function buildMap1() {
 
     <!-- Single clean exile & assembly arcs -->
     <path d="M${pSpa[0]},${pSpa[1]} Q${pSpa[0] - 26},${(pSpa[1] + pAmer[1]) / 2} ${pAmer[0]},${pAmer[1]}" fill="none" stroke="#1E4D6B" stroke-width="2.8" stroke-dasharray="6,4" marker-end="url(#m1arr)"/>
-    <path d="M${pBerlin[0] - 8},${pBerlin[1] + 6} Q${(pBerlin[0] + pWeimar[0]) / 2 - 22},${(pBerlin[1] + pWeimar[1]) / 2 - 12} ${pWeimar[0] + 10},${pWeimar[1] - 7}" fill="none" stroke="#3F4D36" stroke-width="2.8" marker-end="url(#m1arrG)"/>
+    <path d="M${pBerlin[0] - 8},${pBerlin[1] + 8} Q${(pBerlin[0] + pWeimar[0]) / 2 - 4},${(pBerlin[1] + pWeimar[1]) / 2 + 4} ${pWeimar[0] + 10},${pWeimar[1] - 7}" fill="none" stroke="#3F4D36" stroke-width="2.8" marker-end="url(#m1arrG)"/>
 
     <!-- Calm Sea & Neighbour Labels -->
     <text x="${pt(5.1, 53.55)[0]}" y="${pt(5.1, 53.55)[1]}" text-anchor="middle" class="sea-lbl">North Sea</text>
-    <text x="${pt(16.1, 55.0)[0]}" y="${pt(16.1, 55.0)[1]}" text-anchor="middle" class="sea-lbl">Baltic Sea</text>
+    <text data-check-box="1" x="${pt(18.5, 55.6)[0]}" y="${pt(18.5, 55.6)[1]}" text-anchor="middle" class="sea-lbl">Baltic Sea</text>
     <text x="${pt(8.6, 51.4)[0]}" y="${pt(8.6, 51.4)[1]}" text-anchor="middle" style="font-size:13px;font-weight:800;fill:#7C5832;letter-spacing:2px;opacity:0.38;">GERMANY</text>
     <text data-check-box="1" x="${pt(19.6, 51.3)[0]}" y="${pt(19.6, 51.3)[1]}" text-anchor="middle" class="ctry-lbl">POLAND</text>
     <text data-check-box="1" x="${pt(20.9, 53.95)[0]}" y="${pt(20.9, 53.95)[1]}" text-anchor="middle" class="halo" style="font-size:10.6px;font-weight:800;fill:#7C5832;">EAST PRUSSIA</text>
@@ -351,14 +351,15 @@ function buildMap1() {
     <text data-check-box="1" x="${pt(16.2, 47.6)[0]}" y="${pt(16.2, 47.6)[1]}" text-anchor="middle" class="ctry-lbl">AUSTRIA</text>
 
     <!-- 6 Clean Numbered Stops (wrapped onto short lines clear of dark borders!) -->
+    <line x1="${pKiel[0] + 10}" y1="${pKiel[1] - 7}" x2="${pKiel[0] + 80}" y2="${pKiel[1] - 43}" stroke="#B91C1C" stroke-width="1.6"/>
     ${numBadge(pKiel[0], pKiel[1], 1, '#B91C1C')}
-    <text data-check-box="1" x="${pKiel[0] + 17}" y="${pKiel[1] - 4}" text-anchor="start" class="pin-lbl halo-sea">1. Kiel Naval Mutiny</text>
-    <text data-check-box="1" x="${pKiel[0] + 17}" y="${pKiel[1] + 12}" text-anchor="start" class="pin-sub halo-sea">29 Oct – 3 Nov 1918</text>
+    <text data-check-box="1" x="${pKiel[0] + 86}" y="${pKiel[1] - 45}" text-anchor="start" class="pin-lbl halo">1. Kiel Naval Mutiny</text>
+    <text data-check-box="1" x="${pKiel[0] + 86}" y="${pKiel[1] - 29}" text-anchor="start" class="pin-sub halo">29 Oct – 3 Nov 1918</text>
 
     ${numBadge(pBerlin[0], pBerlin[1], 2, '#14233C')}
-    <text data-check-box="1" x="${pBerlin[0] - 16}" y="${pBerlin[1] - 18}" text-anchor="end" class="pin-lbl halo">2. Berlin</text>
-    <text data-check-box="1" x="${pBerlin[0] - 16}" y="${pBerlin[1] - 2}" text-anchor="end" class="pin-sub halo">Republic 9 Nov · Spartacists</text>
-    <text data-check-box="1" x="${pBerlin[0] - 16}" y="${pBerlin[1] + 12}" text-anchor="end" class="pin-sub halo">crushed (Jan 1919)</text>
+    <text data-check-box="1" x="${pBerlin[0] - 26}" y="${pBerlin[1] - 34}" text-anchor="end" class="pin-lbl halo">2. Berlin</text>
+    <text data-check-box="1" x="${pBerlin[0] - 26}" y="${pBerlin[1] - 18}" text-anchor="end" class="pin-sub halo">Republic 9 Nov · Spartacists</text>
+    <text data-check-box="1" x="${pBerlin[0] - 26}" y="${pBerlin[1] - 4}" text-anchor="end" class="pin-sub halo">crushed (Jan 1919)</text>
 
     ${numBadge(pWeimar[0], pWeimar[1], 3, '#3F4D36')}
     <text data-check-box="1" x="${pWeimar[0] - 16}" y="${pWeimar[1] - 2}" text-anchor="end" class="pin-lbl halo">3. Weimar</text>
@@ -529,12 +530,12 @@ function buildMap2() {
 function buildMap3() {
   const { geoPath, pt } = makeConicProj(12.2, [48.2, 54.0], [5.2, 47.0, 22.8, 55.4], 20, 20, 10, 10);
   const camps = [
-    { name: 'Esterwegen', sub: '1933–36 · Emsland', lon: 7.64, lat: 53.01, dx: -18, dy: 4, anc: 'end', subDy: 20 },
+    { name: 'Esterwegen', sub: '1933–36 · Emsland', lon: 7.64, lat: 53.01, dx: -56, dy: -16, anc: 'end', subDy: 0, leader: true },
     { name: 'Ravensbrück', sub: 'May 1939 · Women’s camp', lon: 13.17, lat: 53.19, dx: -16, dy: -6, anc: 'end', subDy: 11 },
-    { name: 'Sachsenhausen', sub: '1936 · North of Berlin', lon: 13.26, lat: 52.77, dx: 64, dy: -16, anc: 'start', subDy: -1, leader: true },
+    { name: 'Sachsenhausen', sub: '1936 · North of Berlin', lon: 13.26, lat: 52.77, dx: 136, dy: -14, anc: 'start', subDy: 3, leader: true },
     { name: 'Buchenwald', sub: '1937 · Near Weimar', lon: 11.25, lat: 51.02, dx: -16, dy: -1, anc: 'end', subDy: 16 },
     { name: 'Flossenbürg', sub: '1938 · Quarry forced labour', lon: 12.34, lat: 49.74, dx: 17, dy: -2, anc: 'start', subDy: 15 },
-    { name: 'Dachau', sub: 'Mar 1933 · First SS camp', lon: 11.47, lat: 48.27, dx: -16, dy: -2, anc: 'end', subDy: 15 },
+    { name: 'Dachau', sub: 'Mar 1933 · First SS camp', lon: 11.47, lat: 48.27, dx: -12, dy: -33, anc: 'middle', subDy: -16 },
   ];
   const pBer = pt(13.40, 52.52);
   const sbPx = Math.round(pt(14.5, 48.0)[0] - pt(11.7, 48.0)[0]);
@@ -569,7 +570,11 @@ function buildMap3() {
     <!-- 6 Pre-War Concentration Camps ONLY -->
     ${camps.map((c) => {
       const [x, y] = pt(c.lon, c.lat);
-      const lLine = c.leader ? `<line x1="${x + 8}" y1="${y - 4}" x2="${x + c.dx - 5}" y2="${y + c.dy - 4}" stroke="#7F1D1D" stroke-width="1.4"/>` : '';
+      const lLine = c.leader
+        ? (c.anc === 'end'
+          ? `<line x1="${x - 8}" y1="${y - 4}" x2="${x + c.dx + 6}" y2="${y + (c.dy + c.subDy) / 2 - 2}" stroke="#7F1D1D" stroke-width="1.4"/>`
+          : `<line x1="${x + 8}" y1="${y - 4}" x2="${x + c.dx - 6}" y2="${y + (c.dy + c.subDy) / 2 - 2}" stroke="#7F1D1D" stroke-width="1.4"/>`)
+        : '';
       return `
       ${lLine}
       ${campTri(x, y, 10.5)}

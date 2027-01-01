@@ -2,23 +2,26 @@
 /**
  * scripts/audit_kdp_colour_vision.mjs
  *
- * Independent external AI visual & editorial proofreader for HistoryStep KDP
- * Full-Colour Visual Revision Guide & Active Recall Books (Theme C, 8.5×11 in).
- * Sends every rendered interior page (p01..pN) + wraparound cover in batches of 4 to
- * Google Gemini 4 Neon Vision (Interactions API v1beta, store: false) to catch:
- *   1. Small/cramped fonts or pages with generous space to enlarge text
- *   2. Map clarity, font size, rotation, label collisions, or over-clutter
- *   3. Unreadable scanned documents, watermarks, cropped heads, or tiny QR codes
- *   4. Awkward gaps, bottom voids, overlaps, clipping, spine/barcode defects
- *   5. Historical facts, UK English, 1918–39 window, Issue 6 Erratum, Paper 3 marks,
- *      stale page cross-references (1–94), 0 parens in >=8m models, sober academic tone
+ * Independent multi-book external AI visual & editorial proofreader for HistoryStep
+ * KDP Full-Colour Visual Revision Guide & Active Recall Books (Theme C, 8.5×11 in).
+ *
+ * Supports all 4 flagship Theme C guides via `--unit=` (or `--unit=all`):
+ *   - weimar_nazi_germany (92p v3, Paper 3 1HI0/31)
+ *   - cme_new             (86p v14, Paper 2P 1HI0/P5)
+ *   - gcse_cold_war       (86p v7, Paper 2P 1HI0/P4)
+ *   - edexcel_medicine    (128p v10, Paper 1 1HI0/11)
+ *
+ * Defaults to 50%-off **Async Batch API** (`models/gemini-4-neon:batchGenerateContent`,
+ * $1.50 / 1M uncached input, $0.075 / 1M cached input, $7.50 / 1M output incl. thinking).
+ * Resumable via `--state-file` so already-submitted batch jobs are NEVER double-submitted.
+ * Also supports `--tier=flex` and `--tier=standard` (never silently upgrades tier).
  *
  * Usage:
+ *   node scripts/audit_kdp_colour_vision.mjs --unit=all --tier=batch --fresh
  *   node scripts/audit_kdp_colour_vision.mjs \
- *     --dir="temp_backups/kdp_previews_weimar_colour_v2" \
- *     --cover="temp_backups/kdp_previews_weimar_colour_v2/kdp_wrap_cover.png" \
- *     [--pages="7,12,80"] [--include-cover] [--no-cover] \
- *     [--out="audits/kdp_prelaunch_qa/weimar_colour_94p_v2_vision_audit.md"]
+ *     --unit=weimar_nazi_germany --tier=batch --fresh \
+ *     --pages="7,12,80" [--include-cover] \
+ *     --out="audits/kdp_prelaunch_qa/weimar_colour_92p_v3_vision_recheck.md"
  */
 
 import fs from 'node:fs';
@@ -32,16 +35,141 @@ const sharp = require('sharp');
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
 
+const UNIT_ORDER = ['weimar_nazi_germany', 'cme_new', 'gcse_cold_war', 'edexcel_medicine'];
+const MAX_CHUNK_REQUESTS = 10;
+const MAX_CHUNK_BYTES = 12 * 1024 * 1024; // 12 MB safety cap (under 20 MB inline limit)
+const POLL_INTERVAL_MS = 20_000;
+const MAX_POLLS = 270; // 90 minutes
+
+const PRICING_PER_1M = {
+  batch: { input: 1.50, cached: 0.075, output: 7.50 },
+  flex: { input: 1.50, cached: 0.075, output: 7.50 },
+  standard: { input: 3.00, cached: 0.15, output: 15.00 },
+};
+
+const BOOK_SPECS = {
+  weimar_nazi_germany: {
+    reportTitle: 'Weimar & Nazi Germany 92p v3 Full-Colour Visual Revision Guide — Gemini 4 Neon Batch Vision Proofread',
+    role: 'senior Edexcel GCSE History Paper 3 (Option 31: Weimar & Nazi Germany, 1918–39, 1HI0/31, 2026+ Issue 6) examiner',
+    defaultDir: path.join(ROOT, 'temp_backups', 'kdp_previews_weimar_v3_final'),
+    defaultCover: path.join(ROOT, 'temp_backups', 'kdp_previews_weimar_v3_final', 'kdp_wrap_cover.png'),
+    defaultOut: path.join(ROOT, 'audits', 'kdp_prelaunch_qa', 'weimar_colour_92p_v3_vision_audit.md'),
+    totalPages: 92,
+    mapPages: [7, 9, 20],
+    rotatedMap: true,
+    creditsPg: 90,
+    pageMap: `- pp. 1–5: Title, How to Use, Single Contents & R·A·G Spec Checklist, Master Timeline, Story Map & Quiz Scoreboard
+- pp. 6–28: Part 1 (16 topic pages + 3 rotated 90° full-page GIS maps on pp. 7, 9, 20 + 4 Visual Focus pages on pp. 12, 17, 23, 28) — NOTE: Map 4 (Kristallnacht/Kindertransport) was intentionally dropped!
+- pp. 29–33: Reference Dossier (Elections Data p. 29, Treaties p. 30, German Terms & Issue 6 Erratum p. 31, Who's Who 1–8 p. 32 & 9–16 p. 33)
+- pp. 34–65: 16 facing Active Recall spreads (Left Recall Key / Right 8.5mm ruled write-in sheet — INTENTIONAL write-in space!)
+- pp. 66–75: 80-Question Quiz (pp. 66–73) & Compact 2-page Answer Key (pp. 74–75)
+- pp. 76–85: Paper 3 Exam Masterclass (76 Quick-Map, 77 Mock Exam Paper: Section A, 78 Mock Exam Paper: Section B, 79 Q1, 80 Q2a, 81 Q2b, 82 Q3a, 83 Q3b+c, 84–85 Q3d)
+- pp. 86–89: 4-page Fillable Visual Knowledge Organiser Timeline (2 full-width writing lines per causal link — INTENTIONAL write-in space!) + 90-Min Exam Clock on p. 89
+- p. 90: Picture Credits & Provenance (compact font INTENTIONAL)
+- p. 91: Free Digital Audio Hub & For Parents & Carers (ZERO school/bulk-order copy!)
+- p. 92: Inside Back Cover (Exam-Day Checklist & Edition Details)`,
+    mapCheck: 'Check rotated full-page maps (pp. 7, 9, 20) are cleanly rotated sideways (turn book 90° clockwise), labels are large and sharp with zero overlaps/clipping, borders look clean (no spikes/bowties), and Map 3 (p. 20) shows concentration camps + Berlin HQ cleanly without clutter.',
+    writeInCheck: 'Note Active Recall right-hand sheets (pp. 35,37,...65) and Fillable Timeline boxes (pp. 86–89, including 2 writing lines per causal link) are INTENTIONALLY ruled write-in space.',
+    domainChecks: `Check UK English spelling ("reorganisation", "favour", "honour", "per cent", etc.), accurate 1918–39 dates (strictly ZERO post-1939 WW2 drift such as Auschwitz, Stalingrad, D-Day), June 2026 Issue 6 Erratum (Concordat & Reich Church placed inside KT 3.3), Paper 3 marks (1 hr 30 mins, 52 marks = 48 + 4 SPaG on Q3d ONLY; mandatory Q2a OR Q2b choice), ZERO parentheses "(...)" inside >=8-mark model answer essays (pp. 80–85), ZERO stale page cross-references (e.g. 94p/96p, p. 93/94/95/96, or wrong map/focus/model page), strictly sober academic tone (ZERO playful jokes or stamps), ZERO school/bulk-order copy ("Ordering Bulk Class Sets", "30+ copies"), ZERO school names/emails, and ZERO "Hinge" labels.`,
+    coverChecks: `barcode box on lower-right back is PURE EMPTY WHITE, unlettered 5.262 mm navy spine is cleanly centered (NO text on spine!), "For Edexcel GCSE" nominative phrasing, says "92 Full-Colour Pages" and "3 Giant Maps" / "3 Rotated Maps" (zero stale "94p"/"96p"/"4 Maps"/"6 Maps" text), ZERO bulk/school-order box, crisp cover photo, balanced back-cover spacing.`,
+  },
+  cme_new: {
+    reportTitle: 'Conflict in the Middle East 86p v14 Full-Colour Visual Revision Guide — Gemini 4 Neon Batch Vision Proofread',
+    role: 'senior Edexcel GCSE History Paper 2P (Option P5: Conflict in the Middle East, 1945–95, 1HI0/P5, 2026+) examiner',
+    defaultDir: path.join(ROOT, 'temp_backups', 'kdp_previews_cme_v14'),
+    defaultCover: path.join(ROOT, 'temp_backups', 'kdp_previews_cme_v14', 'kdp_wrap_cover.png'),
+    defaultOut: path.join(ROOT, 'audits', 'kdp_prelaunch_qa', 'cme_colour_86p_v14_vision_audit.md'),
+    totalPages: 86,
+    mapPages: [8, 11, 13, 17, 22, 25, 28],
+    rotatedMap: false,
+    creditsPg: 84,
+    pageMap: `- pp. 1–5: Title, How to Use, Single Contents & R·A·G Spec Checklist, Master Timeline, 12-Stop Winding Story Route & Quiz Scoreboard
+- pp. 6–28: Part 1 (p. 6 is non-examined 1915–39 Background Context w/ Balfour Declaration verbatim extract card + EXACTLY 2 QRs: OPEN LESSON top-right + AUDIO under Balfour card; 15 examined topic pages + 7 portrait full-page GIS maps on pp. 8, 11, 13, 17, 22, 25, 28)
+- pp. 29–31: Reference Dossier (14 Treaties & UN Resolutions p. 29, Who's Who 1–8 p. 30 & 9–16 p. 31)
+- pp. 32–61: 15 facing Active Recall spreads (Left Recall Key / Right 8.5mm ruled write-in sheet — INTENTIONAL write-in space!)
+- pp. 62–71: 80-Question Quiz (pp. 62–69) & Compact 2-page Answer Key (pp. 70–71)
+- pp. 72–79: Paper 2P Exam Masterclass (72 Quick-Map, 73 Mock Exam Paper: Paper 2P, 74 Model Q1a+b, 75 Model Q2 Narrative, 76–78 Models Q3 Opt 1–3, 79 Grade 5→9 Upgrade Clinic)
+- pp. 80–83: 4-page Fillable Visual Knowledge Organiser Timeline (2 full-width writing lines per causal link — INTENTIONAL write-in space!) + 55-Min Exam Clock on p. 83
+- p. 84: Picture Credits & Provenance (compact font INTENTIONAL)
+- p. 85: Free Digital Audio Hub & For Parents & Carers (ZERO school/bulk-order copy!)
+- p. 86: Inside Back Cover (Exam-Day Checklist & Edition Details)`,
+    mapCheck: 'Check portrait full-page GIS maps (pp. 8, 11, 13, 17, 22, 25, 28) have large sharp labels with zero overlaps/clipping, clean coastlines/borders (no spikes/bowties), and balanced legends.',
+    writeInCheck: 'Note Active Recall right-hand sheets (pp. 33,35,...61) and Fillable Timeline boxes (pp. 80–83, including 2 writing lines per causal link) are INTENTIONALLY ruled write-in space.',
+    domainChecks: `Check UK English spelling ("per cent", "organisation", "favour", "honour", etc.), strict 1945–95 examined window (p. 6 is explicitly non-examined 1915–39 context; strictly ZERO post-1995 drift beyond Nov 1995 / Rabin assassination / Oslo II), Education Act 1996 ss.406–407 statutory impartiality (balanced Israeli, Palestinian, Arab state, British, US, USSR, UN perspectives; ZERO "Israeli/Zionist" slash labels, ZERO singular "Israeli view" / "Arab view" / "Palestinian view"), Paper 2P marks (55 mins, 32 marks = Q1a [4] + Q1b [4] + Q2 [8] + Q3 Pick 2 of 3 [8+8], ZERO SPaG, ZERO sources), p. 6 has EXACTLY 2 QR codes (no middle banner QR!), ZERO parentheses "(...)" inside worked model prose & Upgrade Clinic rewrites (pp. 74–79), ZERO stale page cross-references (80p, p. 74–77 for timeline, p. 78–80 for back matter, "9 practice stems"), ZERO school/bulk-order copy, ZERO school names/emails, and ZERO "Hinge" labels.`,
+    coverChecks: `barcode box on lower-right back is PURE EMPTY WHITE, unlettered 4.919 mm navy spine is cleanly centered (NO text on spine!), "For Edexcel GCSE" nominative phrasing, says "86 Full-Colour Pages" (zero stale "80 Full-Colour Pages"!), mentions Mock Paper / Colour Models accurately, ZERO bulk/school-order box, crisp Camp David cover photo, balanced back-cover spacing.`,
+  },
+  gcse_cold_war: {
+    reportTitle: 'Superpower Relations & the Cold War 86p v7 Full-Colour Visual Revision Guide — Gemini 4 Neon Batch Vision Proofread',
+    role: 'senior Edexcel GCSE History Paper 2P (Option P4: Superpower Relations & the Cold War, 1941–91, 1HI0/P4, 2026+) examiner',
+    defaultDir: path.join(ROOT, 'temp_backups', 'kdp_previews_cw_v7'),
+    defaultCover: path.join(ROOT, 'temp_backups', 'kdp_previews_cw_v7', 'kdp_wrap_cover.png'),
+    defaultOut: path.join(ROOT, 'audits', 'kdp_prelaunch_qa', 'cold_war_colour_86p_v7_vision_audit.md'),
+    totalPages: 86,
+    mapPages: [8, 10, 12, 17, 19, 23, 27, 31],
+    rotatedMap: false,
+    creditsPg: 84,
+    pageMap: `- pp. 1–5: Title, How to Use, Single Contents & R·A·G Spec Checklist, Master Timeline, 12-Stop Winding Story Route & Quiz Scoreboard
+- pp. 6–31: Part 1 (12 topic pages + 8 portrait full-page GIS maps on pp. 8, 10, 12, 17, 19, 23, 27, 31 + 5 Crisis Deep Dives on pp. 13, 15, 20, 25, 29)
+- pp. 32–37: Reference Dossier (Treaties p. 32, Leaders Matrix p. 33, 1989–91 Domino Collapse p. 34, Examiner Trap Buster p. 35, Who's Who 1–8 p. 36 & 9–16 p. 37)
+- pp. 38–61: 12 facing Active Recall spreads (Left Recall Key / Right 8.5mm ruled write-in sheet — INTENTIONAL write-in space!)
+- pp. 62–71: 80-Question Quiz (pp. 62–69) & Compact 2-page Answer Key (pp. 70–71)
+- pp. 72–79: Paper 2P Exam Masterclass (72 Quick-Map, 73 Mock Exam Paper: Paper 2P, 74 Model Q1a+b, 75 Model Q2 Détente, 76–78 Models Q3 Opt 1–3, 79 Grade 5→9 Upgrade Clinic)
+- pp. 80–83: 4-page Fillable Visual Knowledge Organiser Timeline (2 full-width writing lines per causal link — INTENTIONAL write-in space!) + 55-Min Exam Clock on p. 83
+- p. 84: Picture Credits & Provenance (compact font INTENTIONAL)
+- p. 85: Free Digital Audio Hub & For Parents & Carers (ZERO school/bulk-order copy!)
+- p. 86: Inside Back Cover (Exam-Day Checklist & Edition Details)`,
+    mapCheck: 'Check portrait full-page GIS maps (pp. 8, 10, 12, 17, 19, 23, 27, 31) have large sharp labels with zero overlaps/clipping (especially Map 4 Berlin Wall p. 17!), clean coastlines/borders, and balanced legends.',
+    writeInCheck: 'Note Active Recall right-hand sheets (pp. 39,41,...61) and Fillable Timeline boxes (pp. 80–83, including 2 writing lines per causal link) are INTENTIONALLY ruled write-in space.',
+    domainChecks: `Check UK English spelling ("per cent", "organisation", "favour", "honour", etc.), strict 1941–91 window (ZERO Korean War or Vietnam War essay drift — brief 1-line 1968 US distraction context or firewall warning is fine), Paper 2P marks (55 mins, 32 marks = Q1a [4] + Q1b [4] + Q2 [8] + Q3 Pick 2 of 3 [8+8], ZERO SPaG, ZERO sources), ZERO parentheses "(...)" inside worked model prose & Upgrade Clinic rewrites (pp. 74–79), ZERO stale page cross-references ("80p", "of 80", "pp. 74–77" for timeline, "p. 78/79/80" for back matter), ZERO "Education Act 1996" boilerplate (non-CME unit!), ZERO school/bulk-order copy, ZERO school names/emails, and ZERO "Hinge" labels.`,
+    coverChecks: `barcode box on lower-right back is PURE EMPTY WHITE, unlettered 4.919 mm navy spine is cleanly centered (NO text on spine!), "For Edexcel GCSE" nominative phrasing, says "86 Full-Colour Pages" (zero stale "80 Full-Colour Pages"!), mentions Mock Paper / Colour Models accurately, ZERO bulk/school-order box, crisp cover photo, balanced back-cover spacing.`,
+  },
+  edexcel_medicine: {
+    reportTitle: 'Medicine in Britain 128p v10 Full-Colour Visual Revision Guide — Gemini 4 Neon Batch Vision Proofread',
+    role: 'senior Edexcel GCSE History Paper 1 (Option 11: Medicine in Britain, c1250–present & British sector of the Western Front, 1914–18, 1HI0/11, 2026+) examiner',
+    defaultDir: path.join(ROOT, 'temp_backups', 'kdp_previews_med_v10'),
+    defaultCover: path.join(ROOT, 'temp_backups', 'kdp_previews_med_v10', 'kdp_wrap_cover.png'),
+    defaultOut: path.join(ROOT, 'audits', 'kdp_prelaunch_qa', 'medicine_colour_128p_v10_vision_audit.md'),
+    totalPages: 128,
+    mapPages: [33],
+    rotatedMap: true,
+    creditsPg: 126,
+    pageMap: `- pp. 1–5: Title, How to Use, Single Contents & R·A·G Spec Checklist (Bank p. 125), Master Timeline, 5-Era Radial Visual Mind Map & Quiz Scoreboard
+- pp. 6–40: Part 1 (27 topic pages + 7 Visual Focus pages on pp. 11, 17, 23, 24, 29, 31, 37 + 1 rotated 90° full-page Western Front Atlas on p. 33; p. 40 cross-refs Archive Bank on p. 125!)
+- pp. 41–43: Reference Dossier (16 Key Laws & Milestones p. 41, Who's Who 1–8 p. 42 & 9–16 p. 43)
+- pp. 44–97: 27 facing Active Recall spreads (Left Recall Key / Right 8.5mm ruled write-in sheet — INTENTIONAL write-in space!)
+- pp. 98–107: 80-Question Quiz (pp. 98–105) & Compact 2-page Answer Key (pp. 106–107)
+- pp. 108–119: Paper 1 Exam Masterclass (108 Quick-Map, 109 Mock Exam Paper: Section A w/ Source A Cheshire Regt photo + verbatim Source B 1915 Standing Orders, 110 Mock Exam Paper: Section B, 111 Q1a+b, 112 Q2a, 113 Q2b, 114 Q3, 115 Q4, 116–117 Q5 Facing Spread 16+4 SPaG, 118–119 Q6 Facing Spread 16+4 SPaG)
+- pp. 120–124: 5-page Fillable Visual Knowledge Organiser Timeline (2 full-width writing lines per causal link — INTENTIONAL write-in space!) + 80-Min Exam Clock on p. 124
+- p. 125: Q2(b) Western Front Archive Cheat-Sheet & 7 Factors
+- p. 126: 56-row Picture Credits & Provenance (compact font INTENTIONAL — balanced 28/28!)
+- p. 127: Free Digital Audio Hub & For Parents & Carers (ZERO school/bulk-order copy!)
+- p. 128: Inside Back Cover (Exam-Day Checklist & Edition Details)`,
+    mapCheck: 'Check rotated 90° full-page Western Front & Ypres Atlas (p. 33) is cleanly rotated sideways (turn book 90° clockwise), labels are large and sharp with zero overlaps/clipping, and Ypres inset is crisp.',
+    writeInCheck: 'Note Active Recall right-hand sheets (pp. 45,47,...97) and Fillable Timeline boxes (pp. 120–124, including 2 writing lines per causal link) are INTENTIONALLY ruled write-in space.',
+    domainChecks: `Check UK English spelling ("anaesthetic", "haemorrhage", "organisation", "per cent", "favour", etc.), accurate c1250–present & 1914–18 Western Front dates (Great Plague 1665, Vesalius 1543, Harvey 1628, Jenner 1796, Simpson 1847, Snow 1854, Pasteur 1861, Lister 1865, Public Health Act 1875, Salvarsan 606 1909, Penicillin 1928–44, NHS 1948, DNA 1953, Cushing 54%→29%), Paper 1 marks (1 hr 20 mins, 52 marks = 48 + 4 SPaG on Q5/Q6 ONLY; Section A Q1a/b [2+2] + Q2a [8] + Q2b [4]; Section B Q3 [4] + Q4 [12] + Q5 OR Q6 [16+4]), ZERO banned off-spec clinical jargon ("Clostridium", "Bartonella quintana", "hypovolaemic shock", "femoral artery", "brachial artery", "Pyrexia of Unknown Origin", "manganese steel", "steam autoclaves"), ZERO parentheses "(...)" inside worked model prose (pp. 111–119), ZERO stale page cross-references ("118p", "of 118", "pp. 110–114", "p. 115" except Q4 ref on p. 114, "p. 117" except Q5 ref on p. 116; p. 40 MUST point to p. 125!), ZERO "Education Act 1996" boilerplate, ZERO school/bulk-order copy, ZERO school names/emails, and ZERO "Hinge" labels.`,
+    coverChecks: `barcode box on lower-right back is PURE EMPTY WHITE, LETTERED 7.322 mm navy spine ("HISTORYSTEP · MEDICINE IN BRITAIN (c1250–PRESENT) · 1HI0/11" with italic lowercase c and clean >= 1.59 mm safe margins each side!), "For Edexcel GCSE" nominative phrasing, says "128 Full-Colour Pages" (zero stale "118 Full-Colour Pages"!), mentions Mock Paper / 7 Colour Models accurately, ZERO bulk/school-order box, symmetric Scutari cover photo, balanced back-cover spacing.`,
+  },
+};
+
 function parseArgs(argv) {
+  const unitArg = argv.find((a) => a.startsWith('--unit='));
+  const unit = unitArg ? unitArg.slice('--unit='.length).trim() : 'weimar_nazi_germany';
+  if (unit !== 'all' && !BOOK_SPECS[unit]) {
+    throw new Error(`Unknown --unit="${unit}". Available: all, ${UNIT_ORDER.join(', ')}`);
+  }
   const out = {
-    dir: path.join(ROOT, 'temp_backups', 'kdp_previews_weimar_colour_v2'),
-    cover: path.join(ROOT, 'temp_backups', 'kdp_previews_weimar_colour_v2', 'kdp_wrap_cover.png'),
+    unit,
+    dir: null,
+    cover: null,
     pages: null,
     includeCover: true,
-    out: path.join(ROOT, 'audits', 'kdp_prelaunch_qa', 'weimar_colour_94p_v2_vision_audit.md'),
+    out: null,
     batchSize: 4,
-    concurrency: 3,
+    concurrency: 4,
     model: 'gemini-4-neon',
+    tier: 'batch',
+    stateFile: path.join(ROOT, 'temp_backups', unit === 'all' ? 'kdp_vision_batch_state.json' : `kdp_vision_batch_${unit}.json`),
+    fresh: false,
   };
   for (const a of argv) {
     if (a.startsWith('--dir=')) out.dir = path.resolve(a.slice('--dir='.length).trim());
@@ -57,8 +185,17 @@ function parseArgs(argv) {
     else if (a === '--no-cover') out.includeCover = false;
     else if (a.startsWith('--out=')) out.out = path.resolve(a.slice('--out='.length).trim());
     else if (a.startsWith('--batch-size=')) out.batchSize = Math.max(1, Math.min(6, Number(a.slice('--batch-size='.length)) || 4));
-    else if (a.startsWith('--concurrency=')) out.concurrency = Math.max(1, Math.min(5, Number(a.slice('--concurrency='.length)) || 3));
+    else if (a.startsWith('--concurrency=')) out.concurrency = Math.max(1, Math.min(5, Number(a.slice('--concurrency='.length)) || 4));
     else if (a.startsWith('--model=')) out.model = a.slice('--model='.length).trim();
+    else if (a.startsWith('--tier=')) out.tier = a.slice('--tier='.length).trim().toLowerCase();
+    else if (a.startsWith('--state-file=')) out.stateFile = path.resolve(a.slice('--state-file='.length).trim());
+    else if (a === '--fresh') out.fresh = true;
+  }
+  if (!['batch', 'flex', 'standard'].includes(out.tier)) {
+    throw new Error(`Invalid --tier="${out.tier}". Use batch, flex, or standard.`);
+  }
+  if (unit === 'all' && (out.pages || out.dir || out.cover || out.out)) {
+    throw new Error('--unit=all uses built-in per-book paths; omit --dir/--cover/--pages/--out.');
   }
   return out;
 }
@@ -90,6 +227,15 @@ function extractModelText(json) {
   return '';
 }
 
+function extractCandidateText(candidateResp) {
+  const parts = candidateResp?.candidates?.[0]?.content?.parts || [];
+  return parts
+    .filter((p) => !p.thought && typeof p.text === 'string')
+    .map((p) => p.text)
+    .join('\n')
+    .trim();
+}
+
 function parseJsonLoose(txt) {
   const cleaned = String(txt || '').trim();
   try {
@@ -111,6 +257,24 @@ function parseJsonLoose(txt) {
   return null;
 }
 
+function normalizeInteractionsUsage(u) {
+  if (!u || typeof u !== 'object') return { input: 0, cached: 0, output: 0, thoughts: 0 };
+  const input = Number(u.total_input_tokens ?? u.input_tokens ?? u.prompt_token_count ?? 0) || 0;
+  const cached = Number(u.total_cached_tokens ?? u.cached_tokens ?? u.cached_content_token_count ?? 0) || 0;
+  const output = Number(u.total_output_tokens ?? u.output_tokens ?? u.candidates_token_count ?? 0) || 0;
+  const thoughts = Number(u.total_thought_tokens ?? u.thought_tokens ?? u.thoughts_token_count ?? 0) || 0;
+  return { input, cached, output, thoughts };
+}
+
+function normalizeGenerateContentUsage(u) {
+  if (!u || typeof u !== 'object') return { input: 0, cached: 0, output: 0, thoughts: 0 };
+  const input = Number(u.promptTokenCount ?? 0) || 0;
+  const cached = Number(u.cachedContentTokenCount ?? 0) || 0;
+  const candidates = Number(u.candidatesTokenCount ?? 0) || 0;
+  const thoughts = Number(u.thoughtsTokenCount ?? 0) || 0;
+  return { input, cached, output: candidates + thoughts, thoughts };
+}
+
 async function prepareJpegBase64(filePath, maxW = 1080) {
   const buf = await sharp(filePath)
     .resize({ width: maxW, fit: 'inside', withoutEnlargement: true })
@@ -119,39 +283,36 @@ async function prepareJpegBase64(filePath, maxW = 1080) {
   return buf.toString('base64');
 }
 
-function buildBatchPrompt(items) {
+function buildBatchPrompt(spec, items) {
   const labels = items.map((it, idx) => `Image ${idx + 1}: ${it.label}`).join('\n');
   const isCover = items.some((it) => it.isCover);
-  const hasMap = items.some((it) => [7, 9, 20, 28].includes(it.pageNo));
-  return `You are an independent senior UK print book designer (Oxford / Hodder / Pearson Revise standard) and senior Edexcel GCSE History Paper 3 (Option 31: Weimar & Nazi Germany, 1918–39, 1HI0/31, 2026+ Issue 6) examiner performing a strict visual & editorial QA proofread of a 94-page full-colour 8.5×11 in Visual Revision Guide & Active Recall Book (paired with a matte wraparound cover).
+  const hasMap = items.some((it) => spec.mapPages.includes(it.pageNo));
+  return `You are an independent senior UK print book designer (Oxford / Hodder / Pearson Revise standard) and ${spec.role} performing a strict final pre-Amazon visual & editorial QA proofread of a ${spec.totalPages}-page full-colour 8.5×11 in Visual Revision Guide & Active Recall Book (paired with a matte wraparound cover).
 
-Book architecture (for stale-page-reference checking — pages MUST fall within 1–94):
-- pp. 1–5: Title, How to Use, Contents & Spec Checklist, Master Timeline, Story Map & Quiz Scoreboard
-- pp. 6–29: Part 1 (16 lesson pages + 4 rotated full-page GIS maps on pp. 7, 9, 20, 28 + 4 Visual Focus pages on pp. 12, 17, 23, 29)
-- pp. 30–33: Treaties (30), German Terms & Issue 6 Erratum (31), Who's Who 1–8 (32) & 9–16 (33)
-- pp. 34–65: 16 facing Active Recall spreads (Left summary / Right 8.5mm write-in sheet — note write-in lines ARE intentional!)
-- pp. 66–73: 80-Question Quiz · pp. 74–75: Answer Key
-- pp. 76–85: Paper 3 Exam Masterclass (76 Quick-Map, 77 Sec A, 78 Sec B, 79 Q1, 80 Q2a, 81 Q2b, 82 Q3a, 83 Q3b+c, 84–85 Q3d)
-- pp. 86–89: 4-page Fillable Visual Knowledge Organiser Timeline (+ 90-Min Exam Clock on p. 89)
-- pp. 90–91: Elections Data (90) & Self-Check/SPaG (91)
-- p. 92: Provenance & Image Credits · p. 93: Digital Audio Hub · p. 94: Inside Back Cover
+Book architecture (for stale-page-reference checking — pages MUST fall within 1–${spec.totalPages}):
+${spec.pageMap}
+
+INTENTIONAL DESIGN CHOICES (do NOT flag these as defects):
+- Picture Credits page (p. ${spec.creditsPg}) is intentionally compact (~7.5–8.0pt) to keep all rights rows on 1 clean page.
+- ${spec.writeInCheck}
+- ${spec.rotatedMap ? 'Rotated 90° clockwise maps ("turn book 90° clockwise") are intentionally sideways.' : 'Portrait full-page maps are upright.'}
 
 Inspect EVERY attached image carefully:
 ${labels}
 
 Check EVERY image strictly for these 5 pillars:
-1. READABILITY / FONT_SIZE: Any text that looks visibly small, cramped, faint, or hard for a 14–16-year-old to read in print — OR any page (especially Model Answers pp. 79–85, Visual Focus pages, Reference tables) with enough spare vertical room that body text/bottom callout boxes could easily be enlarged slightly more.
-2. MAP_QUALITY${hasMap ? ' (CRITICAL ON THIS BATCH — rotated 90° maps on pp. 7, 9, 20, 28)' : ''}: Check rotated full-page maps are cleanly rotated (turn book 90° clockwise), labels are large and sharp with zero overlaps/clipping, coastline/border geometry looks clean (no spikes/bowties), Map 3 shows ONLY concentration camps + Berlin HQ (no clutter), and Map 4 shows simple Kristallnacht cities + 3 camps + 1 clean Kindertransport arrow.
+1. READABILITY / FONT_SIZE: Any text that looks genuinely small, cramped, faint, or hard for a 14–16-year-old to read in print (outside intentional p. ${spec.creditsPg} credits) — OR any content page (especially Model Answers, Quick-Map, Visual Focus pages) with obvious wasted space that could look awkward.
+2. MAP_QUALITY${hasMap ? ' (CRITICAL ON THIS BATCH)' : ''}: ${spec.mapCheck}
 3. SOURCES / QR / IMAGES: Flag ANY unreadable photographed document/form, corner copyright watermark (e.g. "© Staatsarchiv"), cropped heads/faces, blurry/muddy archival photo, duplicate photo on same page, or visibly tiny/cramped QR code that might struggle to scan on uncoated KDP paper.
-4. LAYOUT / GAP / BOTTOM_VOID / CLIP: Flag awkward vertical gaps between boxes, excessive empty space above the footer (more than ~18mm on non-write-in content pages; note Active Recall write-in sheets pp. 35,37,...65 and Fillable Timeline boxes pp. 86–89 are intentionally ruled write-in space), overlapping text, clipped descenders, bleed/trim issues, or broken alignment.
-5. FACTS / UK_ENGLISH / SPEC / CROSS_REFS / TONE: Check UK English spelling ("reorganisation", "favour", "honour", "per cent", etc.), accurate 1918–39 dates (strictly ZERO post-1939 WW2 drift like Auschwitz/D-Day/Stalingrad), June 2026 Issue 6 Erratum (Concordat & Reich Church placed in KT 3.3), Paper 3 marks (1 hr 30 mins, 52 marks = 48 + 4 SPaG on Q3d ONLY; mandatory Q2a OR Q2b choice), ZERO parentheses "(...)" inside >=8-mark model answer essays (pp. 80–85), ZERO stale page cross-references (e.g. referencing p. 95/96 or wrong map/focus/model page), ZERO playful jokes/stamps (strictly sober academic tone), ZERO school-specific names, emails, or domains, and ZERO "Hinge" labels.${isCover ? '\nFor the WRAPAROUND COVER, also check: barcode box on lower-right back is PURE EMPTY WHITE, unlettered navy spine is cleanly centered (no clipped text — 94p = 5.38 mm spine must stay unlettered!), "For Edexcel GCSE" nominative phrasing, zero "6 GIS Maps" / "96p" stale text (must say 4 Giant/Rotated Maps and 94 Full-Colour Pages), balanced back-cover spacing, crisp cover photo.' : ''}
+4. LAYOUT / GAP / BOTTOM_VOID / CLIP: Flag awkward vertical gaps between boxes, excessive empty space above the footer (more than ~18mm on non-write-in content pages), overlapping text, clipped descenders, bleed/trim issues, or broken alignment.
+5. FACTS / UK_ENGLISH / SPEC / CROSS_REFS / TONE: ${spec.domainChecks}${isCover ? `\nFor the WRAPAROUND COVER, also check: ${spec.coverChecks}` : ''}
 
 SEVERITY RULES:
-- HIGH: Must fix before printing (overlap, clip, illegible scan/watermark, wrong date/fact/mark/stale page ref, post-1939 drift, parentheses in >=8m model essay, barcode/spine violation, school name, map clutter/spike/collision, major empty void > 24mm on non-write-in page).
-- MED: Should fix for commercial polish (noticeably small/cramped font, bottom void ~18–24mm where model font or bottom box could grow, slightly small QR code, minor spacing/alignment issue, weak contrast, awkward phrasing).
+- HIGH: Must fix before printing (overlap, clip, illegible scan/watermark, wrong date/fact/mark/stale page ref, out-of-window drift, parentheses in >=8m model essay, barcode/spine violation, school/bulk-order copy, map clutter/spike/collision, major empty void > 24mm on non-write-in page).
+- MED: Should fix for commercial polish (noticeably small/cramped font, bottom void ~18–24mm on non-write-in page, slightly small QR code, minor spacing/alignment issue, weak contrast, awkward phrasing).
 - LOW: Optional micro-polish (minor aesthetic suggestion only).
 
-Do NOT invent issues where a page looks balanced, accurate, and Oxford/Hodder print-ready. Note that "turn book 90° clockwise" maps are intentionally rotated sideways. Mark clean pages as "PASS" with empty "issues": [].
+Do NOT invent issues where a page looks balanced, accurate, and Oxford/Hodder print-ready. Mark clean pages as "PASS" with empty "issues": [].
 Return ONLY valid JSON matching this exact schema (no prose outside JSON):
 {
   "pages": [
@@ -171,126 +332,53 @@ Return ONLY valid JSON matching this exact schema (no prose outside JSON):
 }`;
 }
 
-async function callGeminiBatch({ apiKey, model, items }) {
-  const content = [{ type: 'text', text: buildBatchPrompt(items) }];
-  for (const it of items) {
-    const maxW = it.isCover ? 1500 : ([7, 9, 20, 28].includes(it.pageNo) ? 1300 : 1080);
-    const data = await prepareJpegBase64(it.filePath, maxW);
-    content.push({ type: 'image', data, mime_type: 'image/jpeg' });
+function collectBookBatches(spec, dir, cover, pagesFilter, includeCover, batchSize) {
+  if (!fs.existsSync(dir)) throw new Error(`Previews directory not found: ${dir}`);
+  const items = [];
+  const files = fs
+    .readdirSync(dir)
+    .filter((f) => /^p\d+\.png$/i.test(f))
+    .sort((a, b) => Number(a.match(/\d+/)[0]) - Number(b.match(/\d+/)[0]));
+  for (const f of files) {
+    const pNo = Number(f.match(/\d+/)[0]);
+    if (pagesFilter && !pagesFilter.includes(pNo)) continue;
+    items.push({ label: `Page ${pNo}`, pageNo: pNo, isCover: false, filePath: path.join(dir, f) });
   }
-
-  const candidateModels = model === 'gemini-4-neon' ? ['gemini-4-neon', 'gemini-helium'] : [model];
-  let lastErr = null;
-
-  for (const m of candidateModels) {
-    for (let attempt = 1; attempt <= 3; attempt++) {
-      try {
-        const res = await fetch('https://generativelanguage.googleapis.com/v1beta/interactions', {
-          method: 'POST',
-          signal: AbortSignal.timeout(110000),
-          headers: {
-            'x-goog-api-key': apiKey,
-            'Content-Type': 'application/json',
-            'Api-Revision': '2026-05-20',
-          },
-          body: JSON.stringify({
-            model: m,
-            store: false,
-            input: [{ type: 'user_input', content }],
-          }),
-        });
-        if (!res.ok) {
-          const bodyTxt = await res.text().catch(() => '');
-          lastErr = new Error(`HTTP ${res.status} (${m}): ${bodyTxt.slice(0, 260)}`);
-          if (res.status === 404 || res.status === 400) break;
-          await new Promise((r) => setTimeout(r, 1500 * attempt));
-          continue;
-        }
-        const json = await res.json();
-        const text = extractModelText(json);
-        const parsed = parseJsonLoose(text);
-        if (parsed && Array.isArray(parsed.pages)) {
-          return { modelUsed: m, pages: parsed.pages, usage: json.usage || null };
-        }
-        lastErr = new Error(`Unparseable JSON from ${m}: ${text.slice(0, 240)}`);
-      } catch (err) {
-        lastErr = err;
-        await new Promise((r) => setTimeout(r, 1500 * attempt));
-      }
-    }
+  const batches = [];
+  if (includeCover && cover && fs.existsSync(cover)) {
+    batches.push([{ label: 'WRAPAROUND COVER (Back + Spine + Front)', pageNo: 0, isCover: true, filePath: cover }]);
   }
-  throw lastErr || new Error(`Vision audit failed for batch: ${items.map((x) => x.label).join(', ')}`);
+  for (let i = 0; i < items.length; i += batchSize) {
+    batches.push(items.slice(i, i + batchSize));
+  }
+  return { itemCount: items.length, batches };
 }
 
-async function main() {
-  const args = parseArgs(process.argv.slice(2));
-  const apiKey = loadGeminiApiKey();
+function writeReport({ spec, unit, outPath, model, tier, itemCount, includeCover, totals, allPages, errorCount }) {
+  const rates = PRICING_PER_1M[tier];
+  const uncachedInput = Math.max(0, totals.input - totals.cached);
+  const estUsd = (uncachedInput * rates.input + totals.cached * rates.cached + totals.output * rates.output) / 1_000_000;
 
-  const items = [];
-  if (fs.existsSync(args.dir)) {
-    const files = fs
-      .readdirSync(args.dir)
-      .filter((f) => /^p\d+\.png$/i.test(f))
-      .sort((a, b) => Number(a.match(/\d+/)[0]) - Number(b.match(/\d+/)[0]));
-    for (const f of files) {
-      const pNo = Number(f.match(/\d+/)[0]);
-      if (args.pages && !args.pages.includes(pNo)) continue;
-      items.push({ label: `Page ${pNo}`, pageNo: pNo, isCover: false, filePath: path.join(args.dir, f) });
-    }
-  } else {
-    throw new Error(`Previews directory not found: ${args.dir}`);
-  }
-
-  const batches = [];
-  if (args.includeCover && fs.existsSync(args.cover)) {
-    batches.push([{ label: 'WRAPAROUND COVER (Back + Spine + Front)', pageNo: 0, isCover: true, filePath: args.cover }]);
-  }
-  for (let i = 0; i < items.length; i += args.batchSize) {
-    batches.push(items.slice(i, i + args.batchSize));
-  }
-
-  console.log(`[COLOUR-VISION] Auditing ${items.length} interior page(s)${args.includeCover ? ' + cover' : ''} across ${batches.length} batch(es) using ${args.model} (concurrency=${args.concurrency})...`);
-
-  const results = new Array(batches.length);
-  let nextIdx = 0;
-  const modelsUsed = new Set();
-
-  async function worker() {
-    while (true) {
-      const idx = nextIdx++;
-      if (idx >= batches.length) return;
-      const batch = batches[idx];
-      const lbl = batch.map((x) => x.label).join(', ');
-      const res = await callGeminiBatch({ apiKey, model: args.model, items: batch });
-      modelsUsed.add(res.modelUsed);
-      results[idx] = res;
-      const issuesCount = res.pages.reduce((n, p) => n + (p.issues?.length || 0), 0);
-      const hiMedCount = res.pages.reduce((n, p) => n + (p.issues || []).filter((i) => i.severity === 'HIGH' || i.severity === 'MED').length, 0);
-      console.log(`[COLOUR-VISION] Batch ${idx + 1}/${batches.length} (${lbl}) -> ${res.modelUsed}: ${issuesCount} issue(s) (${hiMedCount} HIGH/MED)`);
-    }
-  }
-
-  await Promise.all(Array.from({ length: Math.min(args.concurrency, batches.length) }, () => worker()));
-
-  const allPages = results.flatMap((r) => r.pages);
   const allIssues = [];
   for (const p of allPages) {
     for (const iss of p.issues || []) {
       allIssues.push({ page: p.page, ...iss });
     }
   }
-
   const high = allIssues.filter((i) => i.severity === 'HIGH');
   const med = allIssues.filter((i) => i.severity === 'MED');
   const low = allIssues.filter((i) => i.severity === 'LOW');
+  const cleanCount = allPages.filter((p) => (p.issues || []).length === 0).length;
 
   const lines = [
-    '# Weimar & Nazi Germany 94p v2 Full-Colour Visual Revision Guide — External Gemini Vision Proofread',
+    `# ${spec.reportTitle}`,
     '',
+    `- **Unit:** \`${unit}\` (${spec.totalPages}p)`,
     `- **Audited:** ${new Date().toISOString()}`,
-    `- **Model(s) Used:** ${[...modelsUsed].join(', ')}`,
-    `- **Scope:** ${items.length} interior page(s)${args.includeCover ? ' + Wraparound Cover' : ''}`,
-    `- **Summary:** **${high.length} HIGH** · **${med.length} MED** · **${low.length} LOW** (${allPages.filter((p) => (p.issues || []).length === 0).length}/${allPages.length} pages clean PASS)`,
+    `- **Model & Service Tier:** \`${model}\` · **\`${tier}\`** (${tier === 'standard' ? 'standard rate' : '50%-off discount'})`,
+    `- **Scope:** ${itemCount} interior page(s)${includeCover ? ' + Wraparound Cover' : ''}${errorCount ? ` (**${errorCount} API/parse error item(s)**)` : ''}`,
+    `- **Token Usage & Est. Cost:** input=\`${totals.input.toLocaleString()}\` (cached=\`${totals.cached.toLocaleString()}\`, uncached=\`${uncachedInput.toLocaleString()}\`) · output=\`${totals.output.toLocaleString()}\` (thoughts=\`${totals.thoughts.toLocaleString()}\`) · **est. \`$${estUsd.toFixed(4)}\` USD**`,
+    `- **Summary:** **${high.length} HIGH** · **${med.length} MED** · **${low.length} LOW** (${cleanCount}/${allPages.length} pages clean PASS)`,
     '',
     '## Findings (Sorted by Severity)',
     '',
@@ -309,15 +397,457 @@ async function main() {
     }
   }
 
-  fs.mkdirSync(path.dirname(args.out), { recursive: true });
-  fs.writeFileSync(args.out, lines.join('\n') + '\n', 'utf8');
+  fs.mkdirSync(path.dirname(outPath), { recursive: true });
+  fs.writeFileSync(outPath, lines.join('\n') + '\n', 'utf8');
+  return { high: high.length, med: med.length, low: low.length, estUsd };
+}
 
-  console.log(`\n[COLOUR-VISION] DONE — ${high.length} HIGH · ${med.length} MED · ${low.length} LOW | Report: ${args.out}`);
-  if (high.length || med.length) {
-    console.log('\n--- HIGH & MED ISSUES ---');
-    for (const it of [...high, ...med]) {
-      console.log(`[${it.severity}] ${it.page} (${it.category}): ${it.detail} -> ${it.fix}`);
+function saveState(stateFile, state) {
+  fs.mkdirSync(path.dirname(stateFile), { recursive: true });
+  fs.writeFileSync(stateFile, JSON.stringify(state, null, 2), 'utf8');
+}
+
+// =========================================================================
+// ASYNC 50%-OFF BATCH API MODE (`models/<model>:batchGenerateContent`)
+// =========================================================================
+async function runBatchApiMode({ args, apiKey, targets }) {
+  let state;
+  if (!args.fresh && fs.existsSync(args.stateFile)) {
+    state = JSON.parse(fs.readFileSync(args.stateFile, 'utf8'));
+    console.log(`[BATCH-VISION] Resuming state from ${args.stateFile} (${Object.keys(state.books || {}).length} book(s))`);
+  } else {
+    state = { model: args.model, tier: 'batch', createdAt: new Date().toISOString(), books: {} };
+    if (args.fresh && fs.existsSync(args.stateFile)) {
+      fs.unlinkSync(args.stateFile);
     }
+  }
+
+  // Phase A: Submit chunks (strictly <= 10 requests and <= 12 MB JSON per chunk)
+  // First chunk POST acts as a fail-fast schema/auth probe before submitting anything else.
+  let probeDone = Object.values(state.books).some((b) => (b.chunks || []).length > 0);
+  for (const t of targets) {
+    if (state.books[t.unit]?.status === 'done') {
+      console.log(`[BATCH-VISION] ${t.unit}: already done (${state.books[t.unit].outPath})`);
+      continue;
+    }
+    const { itemCount, batches } = collectBookBatches(t.spec, t.dir, t.cover, t.pages, t.includeCover, args.batchSize);
+    if (!state.books[t.unit]) {
+      state.books[t.unit] = {
+        unit: t.unit,
+        outPath: t.outPath,
+        itemCount,
+        includeCover: t.includeCover,
+        status: 'submitting',
+        totalRequests: batches.length,
+        chunks: [],
+      };
+      saveState(args.stateFile, state);
+    }
+    const bookState = state.books[t.unit];
+    if (bookState.chunks.length > 0) {
+      const submittedCount = bookState.chunks.reduce((n, c) => n + c.requests.length, 0);
+      if (submittedCount >= batches.length) {
+        console.log(`[BATCH-VISION] ${t.unit}: all ${batches.length} request(s) already submitted across ${bookState.chunks.length} chunk(s).`);
+        continue;
+      }
+      // Resume submitting remaining batches after submittedCount
+      console.log(`[BATCH-VISION] ${t.unit}: resuming submission from batch ${submittedCount}/${batches.length}...`);
+    }
+
+    const startIdx = bookState.chunks.reduce((n, c) => n + c.requests.length, 0);
+    let currentChunk = [];
+    let currentBytes = 0;
+
+    const flushChunk = async () => {
+      if (!currentChunk.length) return;
+      const chunkNum = bookState.chunks.length + 1;
+      const displayName = `hs-vision-${t.unit.slice(0, 12)}-c${chunkNum}-${Date.now()}`;
+      const bodyStr = JSON.stringify({
+        batch: {
+          display_name: displayName,
+          input_config: {
+            requests: {
+              requests: currentChunk.map((c) => c.payload),
+            },
+          },
+        },
+      });
+      const mb = (Buffer.byteLength(bodyStr, 'utf8') / 1048576).toFixed(2);
+
+      let batchName = null;
+      const maxAttempts = probeDone ? 4 : 1;
+      for (let attempt = 1; attempt <= maxAttempts; attempt++) {
+        try {
+          const res = await fetch(
+            `https://generativelanguage.googleapis.com/v1beta/models/${args.model}:batchGenerateContent`,
+            {
+              method: 'POST',
+              signal: AbortSignal.timeout(120000),
+              headers: { 'x-goog-api-key': apiKey, 'Content-Type': 'application/json' },
+              body: bodyStr,
+            }
+          );
+          if (!res.ok) {
+            const errTxt = (await res.text().catch(() => '')).slice(0, 400);
+            if ([400, 401, 403, 404].includes(res.status) || attempt === maxAttempts) {
+              throw Object.assign(new Error(`Batch create failed (${res.status}) for ${t.unit} chunk ${chunkNum}: ${errTxt}`), { fatal: true });
+            }
+            console.warn(`  [SUBMIT RETRY ${attempt}/${maxAttempts}] HTTP ${res.status} — waiting ${attempt * 5}s`);
+            await new Promise((r) => setTimeout(r, attempt * 5000));
+            continue;
+          }
+          const created = await res.json();
+          batchName = created.name;
+          if (!batchName) throw new Error(`Batch create returned no name for ${t.unit} chunk ${chunkNum}`);
+          probeDone = true;
+          break;
+        } catch (err) {
+          if (err && err.fatal) throw err;
+          if (attempt === maxAttempts) throw err;
+          await new Promise((r) => setTimeout(r, attempt * 5000));
+        }
+      }
+
+      bookState.chunks.push({
+        chunkNum,
+        batchName,
+        state: 'BATCH_STATE_PENDING',
+        bytes: Buffer.byteLength(bodyStr, 'utf8'),
+        requests: currentChunk.map((c) => ({ key: c.key, labels: c.labels })),
+        done: false,
+        pages: [],
+        usage: { input: 0, cached: 0, output: 0, thoughts: 0 },
+        errors: 0,
+      });
+      saveState(args.stateFile, state);
+      console.log(`[BATCH-VISION] Submitted ${t.unit} chunk ${chunkNum} -> ${batchName} (${currentChunk.length} reqs, ${mb} MB)`);
+      currentChunk = [];
+      currentBytes = 0;
+    };
+
+    for (let bi = startIdx; bi < batches.length; bi++) {
+      const batch = batches[bi];
+      const key = `${t.unit}-req-${bi}`;
+      const parts = [{ text: buildBatchPrompt(t.spec, batch) }];
+      for (const it of batch) {
+        const isMap = t.spec.mapPages.includes(it.pageNo);
+        const maxW = it.isCover ? 1500 : (isMap ? 1300 : 1080);
+        const data = await prepareJpegBase64(it.filePath, maxW);
+        parts.push({ inlineData: { mimeType: 'image/jpeg', data } });
+      }
+      const payload = {
+        metadata: { key },
+        request: {
+          contents: [{ role: 'user', parts }],
+          generationConfig: { responseMimeType: 'application/json' },
+        },
+      };
+      const reqBytes = Buffer.byteLength(JSON.stringify(payload), 'utf8');
+      if (currentChunk.length > 0 && (currentChunk.length >= MAX_CHUNK_REQUESTS || currentBytes + reqBytes > MAX_CHUNK_BYTES)) {
+        await flushChunk();
+      }
+      currentChunk.push({ key, labels: batch.map((x) => x.label), payload });
+      currentBytes += reqBytes;
+    }
+    await flushChunk();
+    bookState.status = 'polling';
+    saveState(args.stateFile, state);
+  }
+
+  // Phase B: Unified Polling Loop across all active chunks
+  const finalizeBookIfReady = (t) => {
+    const bookState = state.books[t.unit];
+    if (!bookState || bookState.status === 'done') return;
+    if (!bookState.chunks.every((c) => c.done)) return;
+
+    const allPages = bookState.chunks.flatMap((c) => c.pages || []);
+    const totals = bookState.chunks.reduce(
+      (acc, c) => ({
+        input: acc.input + (c.usage?.input || 0),
+        cached: acc.cached + (c.usage?.cached || 0),
+        output: acc.output + (c.usage?.output || 0),
+        thoughts: acc.thoughts + (c.usage?.thoughts || 0),
+      }),
+      { input: 0, cached: 0, output: 0, thoughts: 0 }
+    );
+    const errorCount = bookState.chunks.reduce((n, c) => n + (c.errors || 0), 0);
+    const summary = writeReport({
+      spec: t.spec,
+      unit: t.unit,
+      outPath: bookState.outPath,
+      model: args.model,
+      tier: 'batch',
+      itemCount: bookState.itemCount,
+      includeCover: bookState.includeCover,
+      totals,
+      allPages,
+      errorCount,
+    });
+    bookState.status = 'done';
+    bookState.summary = { ...summary, totals, errorCount };
+    saveState(args.stateFile, state);
+    console.log(`\n[BATCH-VISION] ✅ ${t.unit} REPORT WRITTEN -> ${bookState.outPath} (${summary.high} HIGH · ${summary.med} MED · ${summary.low} LOW | est. $${summary.estUsd.toFixed(4)} | errors=${errorCount})`);
+  };
+
+  // Finalize any books already done from resumed chunks
+  for (const t of targets) finalizeBookIfReady(t);
+
+  for (let poll = 1; poll <= MAX_POLLS; poll++) {
+    const pending = [];
+    for (const t of targets) {
+      const bs = state.books[t.unit];
+      if (!bs || bs.status === 'done') continue;
+      for (const ch of bs.chunks) {
+        if (!ch.done) pending.push({ target: t, bookState: bs, chunk: ch });
+      }
+    }
+    if (pending.length === 0) break;
+
+    if (poll > 1) await new Promise((r) => setTimeout(r, POLL_INTERVAL_MS));
+
+    let failedCount = 0;
+    let changed = false;
+    for (const item of pending) {
+      const { target, chunk } = item;
+      const pollRes = await fetch(`https://generativelanguage.googleapis.com/v1beta/${chunk.batchName}`, {
+        signal: AbortSignal.timeout(90000),
+        headers: { 'x-goog-api-key': apiKey },
+      }).catch((e) => ({ ok: false, status: 'NET', text: async () => String(e) }));
+
+      if (!pollRes || !pollRes.ok) {
+        console.warn(`  [POLL ${poll}] ${target.unit} c${chunk.chunkNum}: transient fetch issue (${pollRes?.status})`);
+        continue;
+      }
+      const pollJson = await pollRes.json();
+      const newState = pollJson.metadata?.state || pollJson.state || 'UNKNOWN';
+      if (newState !== chunk.state) {
+        console.log(`  [POLL ${poll}] ${target.unit} c${chunk.chunkNum} (${chunk.batchName}): ${chunk.state} -> ${newState}`);
+        chunk.state = newState;
+        changed = true;
+      }
+
+      if (newState === 'BATCH_STATE_SUCCEEDED') {
+        const entries =
+          pollJson.response?.inlinedResponses?.inlinedResponses ||
+          pollJson.response?.inlinedResponses ||
+          [];
+        const reqByKey = new Map(chunk.requests.map((r) => [r.key, r]));
+        const matchedKeys = new Set();
+        const chunkPages = [];
+        const chunkUsage = { input: 0, cached: 0, output: 0, thoughts: 0 };
+        let chunkErrors = 0;
+
+        entries.forEach((entry, idx) => {
+          const k = entry?.metadata?.key;
+          const reqMeta = (k && reqByKey.get(k)) || chunk.requests[idx];
+          if (reqMeta) matchedKeys.add(reqMeta.key);
+
+          if (entry?.error) {
+            chunkErrors++;
+            const lbl = reqMeta ? reqMeta.labels.join(', ') : `req#${idx}`;
+            chunkPages.push({
+              page: lbl,
+              status: 'ERROR',
+              issues: [{ severity: 'HIGH', category: 'API_ERROR', detail: `Batch request error: ${JSON.stringify(entry.error).slice(0, 260)}`, fix: 'Re-run targeted --pages audit.' }],
+            });
+            return;
+          }
+          const resp = entry?.response;
+          const u = normalizeGenerateContentUsage(resp?.usageMetadata);
+          chunkUsage.input += u.input;
+          chunkUsage.cached += u.cached;
+          chunkUsage.output += u.output;
+          chunkUsage.thoughts += u.thoughts;
+
+          const text = extractCandidateText(resp);
+          const parsed = parseJsonLoose(text);
+          if (parsed && Array.isArray(parsed.pages)) {
+            chunkPages.push(...parsed.pages);
+          } else {
+            chunkErrors++;
+            const lbl = reqMeta ? reqMeta.labels.join(', ') : `req#${idx}`;
+            chunkPages.push({
+              page: lbl,
+              status: 'ERROR',
+              issues: [{ severity: 'HIGH', category: 'PARSE_ERROR', detail: `Unparseable JSON response: ${text.slice(0, 220)}`, fix: 'Re-run targeted --pages audit.' }],
+            });
+          }
+        });
+
+        for (const r of chunk.requests) {
+          if (!matchedKeys.has(r.key)) {
+            chunkErrors++;
+            chunkPages.push({
+              page: r.labels.join(', '),
+              status: 'ERROR',
+              issues: [{ severity: 'HIGH', category: 'MISSING_RESPONSE', detail: `No batch response returned for key ${r.key}`, fix: 'Re-run targeted --pages audit.' }],
+            });
+          }
+        }
+
+        chunk.pages = chunkPages;
+        chunk.usage = chunkUsage;
+        chunk.errors = chunkErrors;
+        chunk.done = true;
+        changed = true;
+        console.log(`  [DONE] ${target.unit} c${chunk.chunkNum}: ${chunkPages.length} page(s), errors=${chunkErrors}, in=${chunkUsage.input}, cached=${chunkUsage.cached}, out=${chunkUsage.output} (think=${chunkUsage.thoughts})`);
+        finalizeBookIfReady(target);
+      } else if (['BATCH_STATE_FAILED', 'BATCH_STATE_CANCELLED', 'BATCH_STATE_EXPIRED'].includes(newState)) {
+        failedCount++;
+        const errMsg = JSON.stringify(pollJson.error || pollJson.metadata?.error || {}).slice(0, 320);
+        throw new Error(`Batch chunk failed (${target.unit} c${chunk.chunkNum} / ${chunk.batchName}): ${newState} ${errMsg}`);
+      }
+    }
+
+    if (changed) saveState(args.stateFile, state);
+    if (poll % 3 === 0) {
+      const left = targets.flatMap((t) => (state.books[t.unit]?.chunks || []).filter((c) => !c.done)).length;
+      if (left > 0) console.log(`  [HEARTBEAT poll ${poll}/${MAX_POLLS}] ${left} chunk(s) still running...`);
+    }
+    if (failedCount > 0) throw new Error(`${failedCount} batch chunk(s) failed.`);
+  }
+
+  const stillPending = targets.flatMap((t) => (state.books[t.unit]?.chunks || []).filter((c) => !c.done));
+  if (stillPending.length > 0) {
+    throw new Error(`Timed out waiting for ${stillPending.length} chunk(s). State saved to ${args.stateFile} — re-run without --fresh to resume polling.`);
+  }
+
+  // Grand summary
+  let grandUsd = 0;
+  let grandHi = 0;
+  let grandMed = 0;
+  let grandLow = 0;
+  let grandErr = 0;
+  console.log('\n=== PHASE 5 BATCH VISION PROOFREAD GRAND SUMMARY ===');
+  for (const t of targets) {
+    const s = state.books[t.unit]?.summary;
+    if (!s) continue;
+    grandUsd += s.estUsd;
+    grandHi += s.high;
+    grandMed += s.med;
+    grandLow += s.low;
+    grandErr += s.errorCount;
+    console.log(`  ${t.unit.padEnd(21)} ${String(s.high).padStart(3)} HIGH · ${String(s.med).padStart(3)} MED · ${String(s.low).padStart(3)} LOW | err=${s.errorCount} | est. $${s.estUsd.toFixed(4)}`);
+  }
+  console.log(`  TOTAL                 ${String(grandHi).padStart(3)} HIGH · ${String(grandMed).padStart(3)} MED · ${String(grandLow).padStart(3)} LOW | err=${grandErr} | est. $${grandUsd.toFixed(4)} USD`);
+}
+
+// =========================================================================
+// SYNCHRONOUS INTERACTIONS API MODE (`--tier=flex` or `--tier=standard`)
+// =========================================================================
+async function callInteractionsBatch({ apiKey, model, tier, spec, items }) {
+  const content = [{ type: 'text', text: buildBatchPrompt(spec, items) }];
+  for (const it of items) {
+    const isMap = spec.mapPages.includes(it.pageNo);
+    const maxW = it.isCover ? 1500 : (isMap ? 1300 : 1080);
+    const data = await prepareJpegBase64(it.filePath, maxW);
+    content.push({ type: 'image', data, mime_type: 'image/jpeg' });
+  }
+  const reqBody = { model, store: false, input: [{ type: 'user_input', content }] };
+  if (tier === 'flex') reqBody.service_tier = 'flex';
+
+  const backoffMs = [3000, 8000, 15000, 25000, 35000];
+  let lastErr = null;
+  for (let attempt = 1; attempt <= 5; attempt++) {
+    try {
+      const res = await fetch('https://generativelanguage.googleapis.com/v1beta/interactions', {
+        method: 'POST',
+        signal: AbortSignal.timeout(480000),
+        headers: {
+          'x-goog-api-key': apiKey,
+          'Content-Type': 'application/json',
+          'Api-Revision': '2026-05-20',
+        },
+        body: JSON.stringify(reqBody),
+      });
+      if (!res.ok) {
+        const bodyTxt = await res.text().catch(() => '');
+        const msg = `HTTP ${res.status} (${model}/${tier}): ${bodyTxt.slice(0, 360)}`;
+        if ([400, 401, 403, 404].includes(res.status)) {
+          throw Object.assign(new Error(msg), { fatal: true });
+        }
+        lastErr = new Error(msg);
+        await new Promise((r) => setTimeout(r, backoffMs[attempt - 1] + Math.round(Math.random() * 1500)));
+        continue;
+      }
+      const json = await res.json();
+      const text = extractModelText(json);
+      const parsed = parseJsonLoose(text);
+      if (parsed && Array.isArray(parsed.pages)) {
+        return { pages: parsed.pages, usage: normalizeInteractionsUsage(json.usage) };
+      }
+      lastErr = new Error(`Unparseable JSON from ${model}/${tier}: ${text.slice(0, 260)}`);
+      await new Promise((r) => setTimeout(r, backoffMs[attempt - 1]));
+    } catch (err) {
+      if (err && err.fatal) throw err;
+      lastErr = err;
+      if (attempt < 5) await new Promise((r) => setTimeout(r, backoffMs[attempt - 1] + Math.round(Math.random() * 1500)));
+    }
+  }
+  throw lastErr || new Error(`Vision audit failed for batch: ${items.map((x) => x.label).join(', ')}`);
+}
+
+async function runSyncInteractionsMode({ args, apiKey, targets }) {
+  for (const t of targets) {
+    const { itemCount, batches } = collectBookBatches(t.spec, t.dir, t.cover, t.pages, t.includeCover, args.batchSize);
+    console.log(`[COLOUR-VISION] Unit=${t.unit} | Tier=${args.tier.toUpperCase()} | Model=${args.model} | ${itemCount} page(s)${t.includeCover ? ' + cover' : ''} across ${batches.length} batch(es)...`);
+    const results = new Array(batches.length);
+    let nextIdx = 0;
+    async function worker() {
+      while (true) {
+        const idx = nextIdx++;
+        if (idx >= batches.length) return;
+        results[idx] = await callInteractionsBatch({ apiKey, model: args.model, tier: args.tier, spec: t.spec, items: batches[idx] });
+      }
+    }
+    await Promise.all(Array.from({ length: Math.min(args.concurrency, batches.length) }, () => worker()));
+    const totals = results.reduce(
+      (acc, r) => ({
+        input: acc.input + (r.usage?.input || 0),
+        cached: acc.cached + (r.usage?.cached || 0),
+        output: acc.output + (r.usage?.output || 0),
+        thoughts: acc.thoughts + (r.usage?.thoughts || 0),
+      }),
+      { input: 0, cached: 0, output: 0, thoughts: 0 }
+    );
+    const s = writeReport({
+      spec: t.spec,
+      unit: t.unit,
+      outPath: t.outPath,
+      model: args.model,
+      tier: args.tier,
+      itemCount,
+      includeCover: t.includeCover,
+      totals,
+      allPages: results.flatMap((r) => r.pages),
+      errorCount: 0,
+    });
+    console.log(`[COLOUR-VISION] DONE (${t.unit}) — ${s.high} HIGH · ${s.med} MED · ${s.low} LOW | est. $${s.estUsd.toFixed(4)} -> ${t.outPath}`);
+  }
+}
+
+async function main() {
+  const args = parseArgs(process.argv.slice(2));
+  const apiKey = loadGeminiApiKey();
+
+  const unitList = args.unit === 'all' ? UNIT_ORDER : [args.unit];
+  const targets = unitList.map((u) => {
+    const spec = BOOK_SPECS[u];
+    return {
+      unit: u,
+      spec,
+      dir: args.dir || spec.defaultDir,
+      cover: args.cover || spec.defaultCover,
+      pages: args.pages,
+      includeCover: args.includeCover,
+      outPath: args.out || spec.defaultOut,
+    };
+  });
+
+  if (args.tier === 'batch') {
+    await runBatchApiMode({ args, apiKey, targets });
+  } else {
+    await runSyncInteractionsMode({ args, apiKey, targets });
   }
 }
 

@@ -3,7 +3,7 @@
   <defs>
     <style type="text/css"><![CDATA[
     text { font-family: 'Inter', Arial, sans-serif; }
-    .halo { paint-order: stroke; stroke: #FFFFFF; stroke-width: 4.2px; stroke-linejoin: round; stroke-linecap: round; }
+    .halo { paint-order: stroke; stroke: #FFFFFF; stroke-width: 5.0px; stroke-linejoin: round; stroke-linecap: round; }
     .halo-soft { paint-order: stroke; stroke: #F4F1E8; stroke-width: 3.4px; stroke-linejoin: round; }
     .halo-sea { paint-order: stroke; stroke: #DCEBF5; stroke-width: 3.6px; stroke-linejoin: round; }
     .hdr-eye { font-size: 11px; font-weight: 800; fill: #FDE68A; letter-spacing: 1.25px; }
@@ -125,20 +125,20 @@
 
     <!-- 6 Pre-War Concentration Camps ONLY -->
     
-      
+      <line x1="273.7" y1="234.7" x2="231.7" y2="228.7" stroke="#7F1D1D" stroke-width="1.4"/>
       <polygon points="281.7,226.6 271.2,246.3 292.2,246.3" fill="#B91C1C" stroke="#FFFFFF" stroke-width="2.0" stroke-linejoin="round"/>
-      <text data-check-box="1" x="263.7" y="242.7" text-anchor="end" class="camp-lbl halo">Esterwegen</text>
-      <text data-check-box="1" x="263.7" y="258.7" text-anchor="end" class="camp-sub halo">1933–36 · Emsland</text>
+      <text data-check-box="1" x="225.7" y="222.7" text-anchor="end" class="camp-lbl halo">Esterwegen</text>
+      <text data-check-box="1" x="225.7" y="238.7" text-anchor="end" class="camp-sub halo">1933–36 · Emsland</text>
     
       
       <polygon points="481.5,220.6 471.0,240.3 492.0,240.3" fill="#B91C1C" stroke="#FFFFFF" stroke-width="2.0" stroke-linejoin="round"/>
       <text data-check-box="1" x="465.5" y="226.7" text-anchor="end" class="camp-lbl halo">Ravensbrück</text>
       <text data-check-box="1" x="465.5" y="243.7" text-anchor="end" class="camp-sub halo">May 1939 · Women’s camp</text>
     
-      <line x1="493.1" y1="254" x2="544.1" y2="238" stroke="#7F1D1D" stroke-width="1.4"/>
+      <line x1="493.1" y1="254" x2="615.1" y2="250.5" stroke="#7F1D1D" stroke-width="1.4"/>
       <polygon points="485.1,245.9 474.6,265.6 495.6,265.6" fill="#B91C1C" stroke="#FFFFFF" stroke-width="2.0" stroke-linejoin="round"/>
-      <text data-check-box="1" x="549.1" y="242" text-anchor="start" class="camp-lbl halo">Sachsenhausen</text>
-      <text data-check-box="1" x="549.1" y="257" text-anchor="start" class="camp-sub halo">1936 · North of Berlin</text>
+      <text data-check-box="1" x="621.1" y="244" text-anchor="start" class="camp-lbl halo">Sachsenhausen</text>
+      <text data-check-box="1" x="621.1" y="261" text-anchor="start" class="camp-sub halo">1936 · North of Berlin</text>
     
       
       <polygon points="410.7,351.3 400.2,371.0 421.2,371.0" fill="#B91C1C" stroke="#FFFFFF" stroke-width="2.0" stroke-linejoin="round"/>
@@ -152,8 +152,8 @@
     
       
       <polygon points="417.4,517.0 406.9,536.7 427.9,536.7" fill="#B91C1C" stroke="#FFFFFF" stroke-width="2.0" stroke-linejoin="round"/>
-      <text data-check-box="1" x="401.4" y="527.1" text-anchor="end" class="camp-lbl halo">Dachau</text>
-      <text data-check-box="1" x="401.4" y="544.1" text-anchor="end" class="camp-sub halo">Mar 1933 · First SS camp</text>
+      <text data-check-box="1" x="405.4" y="496.1" text-anchor="middle" class="camp-lbl halo">Dachau</text>
+      <text data-check-box="1" x="405.4" y="513.1" text-anchor="middle" class="camp-sub halo">Mar 1933 · First SS camp</text>
 
     <!-- Clean Minimal Legend (Bottom-Right) -->
     <g transform="translate(722, 466)">

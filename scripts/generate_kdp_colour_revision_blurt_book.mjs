@@ -1764,32 +1764,36 @@ ${CFG.extraCss || ''}
 }
 .hub-ticks { display: flex; flex-wrap: wrap; gap: 5px 14px; margin-top: 9px; font-size: 8.7px; font-weight: 700; color: #334155; }
 .hub-ticks span b { color: var(--kt1); margin-right: 3px; }
-.hub-feat-wrap { flex: 1 1 auto; display: flex; flex-direction: column; min-height: 0; }
-.hub-feat-grid { flex: 1 1 auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 13px; }
+.hub-feat-wrap { flex: 0 0 auto; display: flex; flex-direction: column; min-height: 0; }
+.hub-feat-grid { flex: 0 0 auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
 .hub-fcard {
   background: #F8FAFC; border: 1px solid #CBD5E1; border-top: 3px solid var(--c);
-  border-radius: 0 0 6px 6px; padding: 18px 15px 19px; display: flex; flex-direction: column; justify-content: center; gap: 6px;
+  border-radius: 0 0 6px 6px; padding: 15px 15px 13px; min-height: 162px; display: flex; flex-direction: column; justify-content: flex-start; gap: 6px;
 }
-.hub-inner .st-mode-b .st-card { padding: 10px 11px; gap: 4.5px; }
-.hub-inner .st-mode-b .st-grid { padding: 9px 10px 10px; gap: 10px; }
-.hub-inner .st-mode-b .st-hdr { padding: 6px 11px; }
+.hub-ftag {
+  margin-top: auto; padding-top: 6px; border-top: 0.75px solid #E2E8F0;
+  font-size: 8.6px; font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase; color: var(--c);
+}
+.hub-inner .st-mode-b .st-card { padding: 12px 13px; gap: 5.5px; }
+.hub-inner .st-mode-b .st-grid { padding: 11px 11px 12px; gap: 11px; }
+.hub-inner .st-mode-b .st-hdr { padding: 6.5px 12px; }
 .hub-fnum {
   display: inline-flex; align-items: center; justify-content: center; width: 24px; height: 19px;
   border-radius: 4px; background: var(--c); color: #FFFFFF; font-size: 8.3px; font-weight: 800; letter-spacing: 0.04em;
 }
-.hub-fcard h3 { font-family: 'Lora', serif; font-size: 13.0px; font-weight: 700; color: var(--navy); line-height: 1.18; }
-.hub-fcard p { font-size: 9.8px; line-height: 1.46; color: #334155; }
+.hub-fcard h3 { font-family: 'Lora', serif; font-size: 14.0px; font-weight: 700; color: var(--navy); line-height: 1.18; }
+.hub-fcard p { font-size: 10.9px; line-height: 1.48; color: #334155; }
 .hub-bot-grid { display: grid; grid-template-columns: 1.18fr 1fr; gap: 13px; margin-top: 0; }
 .hub-series-card {
   background: var(--ivory); border: 1px solid #DFD5C0; border-left: 4px solid var(--kt1);
-  border-radius: 0 7px 7px 0; padding: 20px 19px;
+  border-radius: 0 7px 7px 0; padding: 19px 20px;
 }
 .hub-series-card .k { font-size: 8.2px; font-weight: 800; letter-spacing: 0.09em; text-transform: uppercase; color: var(--kt1); margin-bottom: 4px; display: block; }
 .hub-series-card h4 { font-family: 'Lora', serif; font-size: 12.8px; color: var(--navy); margin-bottom: 5px; }
-.hub-series-card p { font-size: 9.65px; line-height: 1.48; color: #334155; }
+.hub-series-card p { font-size: 9.65px; line-height: 1.46; color: #334155; }
 .hub-school-card {
   background: #14233C; border-left: 4px solid #E5B246;
-  border-radius: 0 7px 7px 0; padding: 20px 19px; color: #E2E8F0;
+  border-radius: 0 7px 7px 0; padding: 19px 20px; color: #E2E8F0;
 }
 .hub-school-card .k { font-size: 8.2px; font-weight: 800; letter-spacing: 0.09em; text-transform: uppercase; color: #FDE68A; margin-bottom: 4px; display: block; }
 .hub-school-card h4 { font-family: 'Lora', serif; font-size: 12.8px; color: #FFFFFF; margin-bottom: 5px; }
@@ -3327,7 +3331,7 @@ function renderQuizAndCompactKeys(quizSections4) {
               <h2>${esc(displayBadge)} &middot; ${esc(displayTitle)}</h2>
               <p>${esc(sec.subtitle)}</p>
             </div>
-            <div style="text-align:right;font-size:8.6px;font-weight:800;color:${k.main};white-space:nowrap;">${h === 0 ? `Q${qStartNum}–${qEndNum}` : (typeof CFG.quizScoreHalfRight === 'function' ? CFG.quizScoreHalfRight({ displayBadge, qStartNum, qEndNum, h }) : `Q${qStartNum}–${qEndNum} · Score ___/20`)}</div>
+            <div style="text-align:right;font-size:8.6px;font-weight:800;color:${k.main};white-space:nowrap;">${h === 0 ? `Q${qStartNum}–${qEndNum}` : (typeof CFG.quizScoreHalfRight === 'function' ? CFG.quizScoreHalfRight({ displayBadge, qStartNum, qEndNum, h }) : `Q${Math.max(1, qStartNum - 10)}–${qEndNum} · Score ___/20`)}</div>
           </div>
           <div class="q-list">${itemsHtml}</div>
         </div>
@@ -3602,9 +3606,16 @@ function renderFillableTimelineOrganiserPages() {
 function wordTrim(str, max) {
   const s = String(str || '').replace(/\s+/g, ' ').trim();
   if (s.length <= max) return s;
-  const cut = s.slice(0, max - 1);
+  let cut = s.slice(0, max - 1);
   const sp = cut.lastIndexOf(' ');
-  return `${(sp > max * 0.5 ? cut.slice(0, sp) : cut).replace(/[,;:—–-]+$/, '')}…`;
+  cut = (sp > max * 0.5 ? cut.slice(0, sp) : cut).replace(/[,;:—–\-/]+$/, '').trim();
+  const opens = (cut.match(/\(/g) || []).length;
+  const closes = (cut.match(/\)/g) || []).length;
+  if (opens > closes) {
+    const idx = cut.lastIndexOf('(');
+    if (idx > 12) cut = cut.slice(0, idx).replace(/[,;:—–\-/]+$/, '').trim();
+  }
+  return `${cut}…`;
 }
 
 function cleanRepo(rawRepo, rawCreator, assetPath) {
@@ -3613,8 +3624,11 @@ function cleanRepo(rawRepo, rawCreator, assetPath) {
   const p = String(assetPath || '').toLowerCase();
   const comb = `${rawRepo || ''} ${rawCreator || ''}`;
   if (p.endsWith('.svg')) return 'HistoryStep GIS';
+  if (/wellcome/i.test(comb)) return 'Wellcome Collection';
+  if (/british library/i.test(comb)) return 'British Library';
+  if (/national portrait gallery|\bnpg\b/i.test(comb)) return 'National Portrait Gallery';
   if (/national library of israel|dan hadani/i.test(comb)) return 'National Library of Israel';
-  if (/nixon|lyndon|lbj|clinton|carter|national archives|nara|white house/i.test(comb)) return 'U.S. National Archives';
+  if (/nixon|lyndon|lbj|clinton|carter|reagan|national archives|nara|white house/i.test(comb)) return 'U.S. National Archives';
   if (/10648\/|nationaal archief|dutch national/i.test(comb)) return 'Nationaal Archief (NL)';
   if (/imperial war museum|\biwm\b/i.test(comb)) return 'Imperial War Museum';
   if (/library of congress/i.test(comb)) return 'Library of Congress';
@@ -3633,7 +3647,7 @@ function cleanRepo(rawRepo, rawCreator, assetPath) {
     .trim();
   if (/^wikimedia commons/i.test(s)) return 'Wikimedia Commons';
   if (!s || s.length < 4) s = 'Wikimedia Commons';
-  return wordTrim(s, 26);
+  return wordTrim(s, 30);
 }
 
 function cleanLic(rawLic, assetPath) {
@@ -3671,7 +3685,7 @@ function cleanTitle(rawTitle, rawDate, assetPath) {
     .replace(/^(source [a-e]:|side [ab]:|photo:|interactive gcse reference map:)\s*/i, '')
     .replace(/\s+/g, ' ')
     .trim();
-  t = wordTrim(t, 44);
+  t = wordTrim(t, 58);
   const yrMatch = String(rawDate || '').match(/\b(19\d\d|20\d\d)\b/);
   if (yrMatch && !t.includes(yrMatch[1])) t = `${t} (${yrMatch[1]})`;
   return t;
@@ -3722,12 +3736,12 @@ function renderPage78Provenance(verifiedImages) {
 function renderPage79DigitalHub(hubQr) {
   const c = runningChrome(L.hubPg, '<b>Free Digital Companion Hub</b>', 'historystep.co.uk');
   const features = [
-    ['01', P.kt[1].main, '1-Min Studio Audio', CFG.p79AudioText || `Stream all ${EXAMINED_TOPICS.length} British two-voice revision recaps — ideal for recalling key facts out loud without looking at the page.`],
-    ['02', P.kt[2].main, 'Hide & Recall Player', 'Hide cards one pillar at a time in Cued or Full Blank mode, plus tappable Going Deeper stretch notes.'],
-    ['03', P.kt[3].main, 'Guided Source Tours', 'Listen to British historians walk through primary photographs, speeches, maps, and archival museum plates.'],
-    ['04', P.navy, '5-Ring Mind Maps', 'Toggle layers to connect cause, key event, consequence, and historical debate visually across every topic.'],
-    ['05', P.gold, 'Online Mock Review', 'Practise exam stems, explore extra primary sources, and check browser-private Grade 8–9 model feedback.'],
-    ['06', P.kt[4]?.main || P.kt[1].main, 'Audio Pronunciation', `Hear tricky treaty, place, and leader names spoken clearly alongside all ${glossaryRaw.length} glossary terms.`],
+    ['01', P.kt[1].main, '1-Min Studio Audio', CFG.p79AudioText || `Stream all ${EXAMINED_TOPICS.length} British two-voice revision recaps — ideal for recalling key facts out loud without looking at the page.`, 'British 2-Voice Audio'],
+    ['02', P.kt[2].main, 'Hide & Recall Player', 'Hide cards one pillar at a time in Cued or Full Blank mode, plus tappable Going Deeper stretch notes.', 'Self-Test Mode'],
+    ['03', P.kt[3].main, CFG.p79Card3Title || 'Guided Source Tours', CFG.p79Card3Text || 'Listen to British historians walk through primary photographs, speeches, maps, and archival museum plates.', 'Archival Audio Guides'],
+    ['04', P.navy, '5-Ring Mind Maps', 'Toggle layers to connect cause, key event, consequence, and historical debate visually across every topic.', 'Interactive Links'],
+    ['05', P.gold, 'Online Mock Review', CFG.p79Card5Text || 'Practise exam stems, explore extra primary sources, and check browser-private Grade 8–9 model feedback.', 'Zero-Login Practice'],
+    ['06', P.kt[4]?.main || P.kt[1].main, 'Audio Pronunciation', CFG.p79Card6Text || `Hear tricky treaty, place, and leader names spoken clearly alongside all ${glossaryRaw.length} glossary terms.`, `${glossaryRaw.length} Glossary Terms`],
   ];
   return `
   <section class="page ${c.sideCls} cf-page" data-page="${L.hubPg}" data-kind="digital-hub" style="--c:${P.navy};">
@@ -3761,7 +3775,7 @@ function renderPage79DigitalHub(hubQr) {
         <div class="hub-feat-wrap">
           <div class="p2-sec-lbl"><span>Six Free Digital Tools Included With This Book</span><small>Open directly in your browser</small></div>
           <div class="hub-feat-grid">
-            ${features.map(([num, col, h, body]) => `<div class="hub-fcard" style="--c:${col};"><span class="hub-fnum">${num}</span><h3>${esc(h)}</h3><p>${esc(body)}</p></div>`).join('')}
+            ${features.map(([num, col, h, body, tag]) => `<div class="hub-fcard" style="--c:${col};"><span class="hub-fnum">${num}</span><h3>${esc(h)}</h3><p>${esc(body)}</p><div class="hub-ftag">${esc(tag)}</div></div>`).join('')}
           </div>
         </div>
 
@@ -3781,7 +3795,7 @@ function renderPage79DigitalHub(hubQr) {
               <div class="st-top-b"><span class="st-ico">${THEME_C_ICONS.speech}</span><span class="st-tag-b">Min 4&ndash;7 &middot; Recall</span></div>
               <div class="st-title">Audio + Active Recall</div>
               <div class="st-body">Flip to the Part 2 Recall spread, scan the 1-Min Audio QR, say key facts aloud, then write from memory.</div>
-              <div class="st-cue"><strong>${esc(CFG.p79RoutineMidHighlight || 'No peeking left page!')}</strong></div>
+              <div class="st-cue"><strong>${esc(CFG.p79RoutineMidHighlight || 'No peeking at the left page!')}</strong></div>
             </div>
             <div class="st-card" style="--sc:${P.kt[3].main};">
               <div class="st-top-b"><span class="st-ico">${THEME_C_ICONS.scale}</span><span class="st-tag-b">Min 8&ndash;10 &middot; Fix</span></div>
@@ -3863,7 +3877,7 @@ function renderPage80BackGuide(assetCount) {
           <p><b>Publisher:</b> HistoryStep &middot; historystep.co.uk &middot; contact@historystep.co.uk</p>
           <p><b>Free Audio &amp; Revision Hub:</b> historystep.co.uk/?unit=${esc(CFG.unitId)} (scan the QR code on <b>p. ${L.hubPg}</b>)</p>
           <p><b>Edition:</b> ${esc(CFG.editionId)} (First Full-Colour Edition, 2027) &middot; ${TOTAL_PAGES} pages &middot; 8.5 &times; 11 in (215.9 &times; 279.4 mm) Standard Colour, white paper, matte finish.</p>
-          <p><b>Typography:</b> Set in <i>Cinzel</i> (headings), <i>Lora</i> (editorial reading notes), and <i>Inter</i> (tables, labels, and quiz keys).</p>
+          <p><b>Typography:</b> Set in <i>Lora</i> (headings &amp; editorial reading notes), <i>Inter</i> (tables, labels, and quiz keys), and <i>Cinzel</i> (display accents).</p>
           <p style="margin-top:6px;">${CFG.p80Disclaimer || '<b>Board Disclaimer:</b> Aligned nominatively to Pearson Edexcel GCSE (9–1) History Paper 2, Option P5 (1HI0/P5), 2026+ revised assessment model. Independent publication; not endorsed by or affiliated with Pearson Education Ltd.'}</p>
           <p style="margin-top:4px;">${typeof CFG.p80RightsNote === 'function' ? CFG.p80RightsNote(assetCount, L.provPg) : (CFG.p80RightsNote || `<b>Impartiality &amp; Rights:</b> Education Act 1996 ss.406–407 compliant. Zero AI-generated artwork; zero external raster maps; ${assetCount} verified archive assets listed on p.&nbsp;${L.provPg}.`)}</p>
         </div>
@@ -3925,7 +3939,7 @@ function renderPage80BackGuide(assetCount) {
           <p><b>Publisher:</b> HistoryStep &middot; historystep.co.uk &middot; contact@historystep.co.uk</p>
           <p><b>Free Audio &amp; Revision Hub:</b> historystep.co.uk/?unit=${esc(CFG.unitId)} (scan the QR code on <b>p. ${L.hubPg}</b>)</p>
           <p><b>Edition:</b> ${esc(CFG.editionId)} (First Full-Colour Edition, 2027) &middot; ${TOTAL_PAGES} pages &middot; 8.5 &times; 11 in (215.9 &times; 279.4 mm) Standard Colour, white paper, matte finish.</p>
-          <p><b>Typography:</b> Set in <i>Cinzel</i> (headings), <i>Lora</i> (editorial reading notes), and <i>Inter</i> (tables, labels, and quiz keys).</p>
+          <p><b>Typography:</b> Set in <i>Lora</i> (headings &amp; editorial reading notes), <i>Inter</i> (tables, labels, and quiz keys), and <i>Cinzel</i> (display accents).</p>
           <p style="margin-top:6px;">${CFG.p80Disclaimer || '<b>Board Disclaimer:</b> Aligned nominatively to Pearson Edexcel GCSE (9–1) History Paper 2, Option P5 (1HI0/P5), 2026+ revised assessment model. Independent publication; not endorsed by or affiliated with Pearson Education Ltd.'}</p>
           <p style="margin-top:4px;">${typeof CFG.p80RightsNote === 'function' ? CFG.p80RightsNote(assetCount, L.provPg) : (CFG.p80RightsNote || `<b>Impartiality &amp; Rights:</b> Education Act 1996 ss.406–407 compliant. Zero AI-generated artwork; zero external raster maps; ${assetCount} verified archive assets listed on p.&nbsp;${L.provPg}.`)}</p>
         </div>

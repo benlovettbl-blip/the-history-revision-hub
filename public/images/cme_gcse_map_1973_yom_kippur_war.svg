@@ -147,7 +147,7 @@
     <text x="741.6" y="533.1" text-anchor="middle" class="country-lbl" font-size="14.5">JORDAN</text>
     <text x="741.6" y="569.0" text-anchor="middle" class="sans halo" font-size="9.8" font-weight="700" fill="#64748b">(Did not open 3rd front)</text>
     <text x="806.3" y="214.9" text-anchor="middle" class="country-lbl" font-size="14.5">SYRIA</text>
-    <text x="656.5" y="117.1" text-anchor="middle" class="country-lbl" font-size="12">LEBANON</text>
+    <text x="644" y="117.1" text-anchor="middle" class="country-lbl" font-size="12">LEBANON</text>
 
     <text x="340" y="278" text-anchor="middle" class="water-lbl" font-size="13.5">Mediterranean Sea</text>
     <text x="639.4" y="529.1" text-anchor="middle" transform="rotate(-78 639.4 529.1)" class="water-lbl" font-size="9.8">Dead Sea</text>
@@ -185,13 +185,13 @@
     <g class="city-label">
       <circle cx="594.1" cy="475.5" r="5.8" fill="#ffffff" stroke="#0f172a" stroke-width="1.6"/>
        <circle cx="594.1" cy="475.5" r="3.0" fill="#0f172a"/>
-      <text x="602.1" y="479.5" text-anchor="start" class="sans halo" font-size="11.2" font-weight="700" fill="#0f172a">Jerusalem</text>
+      <text x="577" y="479.5" text-anchor="end" class="sans halo" font-size="11.2" font-weight="700" fill="#0f172a">Jerusalem</text>
     </g>
     
     <g class="city-label">
       <circle cx="716.1" cy="438.6" r="5.8" fill="#ffffff" stroke="#0f172a" stroke-width="1.6"/>
        <circle cx="716.1" cy="438.6" r="3.0" fill="#0f172a"/>
-      <text x="724.1" y="442.6" text-anchor="start" class="sans halo" font-size="11.2" font-weight="700" fill="#0f172a">Amman</text>
+      <text x="728.0" y="442.6" text-anchor="start" class="sans halo" font-size="11.2" font-weight="700" fill="#0f172a">Amman</text>
     </g>
     
     <g class="city-label">
