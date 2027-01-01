@@ -1309,7 +1309,7 @@ body.theme-c .exam-bar > span { white-space: nowrap !important; }
             { tag: 'STAGE 3 · NOV 1966', prompt: 'Israeli Raid on Samu', cue: 'West Bank toll & impact on Jordan’s king' },
           ],
           linkPrompt: 'Link → How did border raids and Samu raise pressure on Arab governments before 1967?',
-          wordBank: ['National Water Carrier', 'Cairo Conference', 'PLO (Shukeiri)', 'Fatah (Jan 1965)', 'Ba’athist coup (1966)', 'Samu Raid'],
+          wordBank: ['National Water Carrier', 'Cairo Conference', 'PLO (Shukeiri)', 'Fatah (Jan 1965)', 'Ba’ath coup (1966)', 'Samu Raid'],
         },
         {
           ktNum: 2,
@@ -1361,7 +1361,7 @@ body.theme-c .exam-bar > span { white-space: nowrap !important; }
             { tag: 'STAGE 3 · SEPT 1972', prompt: 'Munich Olympics Attack', cue: '11 killed, TV reach & Israeli reprisals' },
           ],
           linkPrompt: 'Link → How did Black September reshape both Lebanon and the world’s view of the PLO?',
-          wordBank: ['Karameh (1968)', 'Arafat / PFLP', 'Aircraft hijacks', 'Expulsion of the PLO from Jordan', 'Fatahland', 'Munich (900M TV)'],
+          wordBank: ['Karameh (1968)', 'Arafat / PFLP', 'Aircraft hijackings', 'PLO expelled from Jordan', 'Fatahland', 'Munich (900M TV)'],
         },
         {
           ktNum: 2,
@@ -2734,6 +2734,7 @@ body.theme-c .exam-bar > span { white-space: nowrap !important; }
     2: {
       q: 'Which United Nations committee investigated Palestine in 1947 and recommended partitioning the land into two states?',
       a: 'UNSCOP (UN Special Committee on Palestine)',
+      keywords: ['UNSCOP (UN Special Committee on Palestine)'],
     },
     3: {
       q: 'What percentage of former Mandatory Palestine did Israel control after the 1949 Armistice Agreements?',
@@ -2746,14 +2747,30 @@ body.theme-c .exam-bar > span { white-space: nowrap !important; }
     5: {
       q: 'Which secret October 1956 agreement between Britain, France, and Israel planned the invasion of Egypt?',
       a: 'The Sèvres Protocol',
+      keywords: ['Sèvres Protocol'],
+    },
+    6: {
+      keywords: ['King David Hotel', 'Jerusalem'],
+    },
+    7: {
+      keywords: ['Arab and Jewish states', 'Jerusalem', 'international control'],
+    },
+    13: {
+      keywords: ['unified military command'],
     },
     30: {
       q: 'What immediate legal step did Israel take regarding East Jerusalem after the Six-Day War?',
+    },
+    37: {
+      keywords: ['surface-to-air (SAM) missile batteries', 'wire-guided anti-tank missiles'],
     },
     38: {
       q: 'Which organisation of Arab oil-exporting nations enacted the October 1973 oil embargo?',
       a: 'OAPEC (Organisation of Arab Petroleum Exporting Countries).',
       keywords: ['OAPEC'],
+    },
+    40: {
+      keywords: ['Superpower détente', 'mobile missiles', 'limited war'],
     },
     53: {
       q: 'What key commitments did Arafat announce at the United Nations in December 1988?',

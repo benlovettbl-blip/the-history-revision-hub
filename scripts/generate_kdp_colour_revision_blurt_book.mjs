@@ -74,6 +74,7 @@ function parseArgs(argv) {
     keepHtml: null,
     author: '',
     authorOnFront: false,
+    dumpQrs: '',
   };
   for (const a of argv.slice(2)) {
     if (a.startsWith('--unit=')) args.unit = a.slice(7).trim();
@@ -81,6 +82,7 @@ function parseArgs(argv) {
     else if (a.startsWith('--preview-dir=')) args.previewDir = a.slice(14).trim();
     else if (a.startsWith('--keep-html=')) args.keepHtml = a.slice(12).trim();
     else if (a.startsWith('--author=')) args.author = a.slice(9).trim();
+    else if (a.startsWith('--dump-qrs=')) args.dumpQrs = a.slice(11).trim();
     else if (a === '--author-on-front') args.authorOnFront = true;
     else if (a === '--all-previews') args.allPreviews = true;
   }
@@ -543,7 +545,7 @@ async function makeSourceQrHtml(imgSrc, opts = {}) {
   const targetUnit = hit.unitId || CFG.unitId;
   // Map split KDP topics (e.g. lesson_2a -> lesson_2) to their web lesson ID
   const webLessonId = opts.topicId ? String(opts.topicId).replace(/([0-9])[a-z]$/i, '$1') : '';
-  const lessonQS = !CFG.compactSourceQrUrl && targetUnit === CFG.unitId && webLessonId && webLessonId !== 'lesson_0'
+  const lessonQS = CFG.compactSourceQrUrl === false && targetUnit === CFG.unitId && webLessonId && webLessonId !== 'lesson_0'
     ? `&lesson=${encodeURIComponent(webLessonId)}`
     : '';
   const url = `https://historystep.co.uk/?unit=${encodeURIComponent(targetUnit)}${lessonQS}&tour=${encodeURIComponent(hit.tourId)}`;
@@ -614,21 +616,47 @@ function boldAnswerKeywords(answerText, keywords) {
     let out = safe;
     const sorted = [...keywords].map((k) => String(k || '').trim()).filter((k) => k.length >= 2).sort((a, b) => b.length - a.length);
     for (const kw of sorted) {
-      const re = new RegExp(`(${kw.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')})`, 'i');
-      if (re.test(out) && !out.includes(`<strong>${kw}</strong>`)) {
+      const escKw = esc(kw).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      const re = new RegExp(`(?![^<]*>)(${escKw})`, 'i');
+      if (re.test(out)) {
         out = out.replace(re, '<strong>$1</strong>');
       }
     }
     return out;
   }
-  const hasDateNum = /\b(\d{4}(?:[–-]\d{2,4})?|\d+%|\$?\d+[kmb]?|Res(?:olution|\.)\s*\d+|Areas?\s+[A-C])\b/i;
   if (raw.length <= 36) return `<strong>${safe}</strong>`;
-  if (hasDateNum.test(raw)) {
-    return safe.replace(/\b(\d{1,2}\s+[A-Z][a-z]+\s+\d{4}|\d{4}(?:[–-]\d{2,4})?|\d+%|\$?\d+[,.]?\d*[kmb]?|Resolution\s+\d+|Res\.\s*\d+|Areas?\s+A(?:,\s*B)?(?:\s*(?:&|and)\s*C)?)\b/g, '<strong>$1</strong>');
+  // Smart highlight: bold key quoted phrases, acronym+gloss definitions, dates/numbers/resolutions, and proper nouns without splitting parens or quotes.
+  const tokenRe = /(“[^”]+”|\b[A-Z]{2,}\s*\([^)]+\)|\b\d{1,2}\s+[A-Z][a-z]+\s+\d{4}\b|\b\d{4}(?:[–-]\d{2,4})?\b|\b\d+%|\$\d+[,.]?\d*[kmb]?\b|\bResolution\s+\d+\b|\bRes\.\s*\d+\b|\bAreas?\s+A(?:,\s*B)?(?:\s*(?:&amp;|and)\s*C)?\b)/g;
+  if (tokenRe.test(safe)) {
+    return safe.replace(tokenRe, '<strong>$1</strong>');
   }
-  const m = safe.match(/^([^,;:.—–]+?)(?=[,;:.—–]|$)/);
-  if (m && m[1].split(/\s+/).length <= 5) return `<strong>${m[1]}</strong>${safe.slice(m[1].length)}`;
-  return `<strong>${safe.split(/\s+/).slice(0, 4).join(' ')}</strong> ${safe.split(/\s+/).slice(4).join(' ')}`;
+  // Fallback: bold first clean phrase (never leaving unclosed "(" or "“", skipping leading stop words when long)
+  const clauseMatch = safe.match(/^([^,;:.—–]+?)(?=[,;:.—–]|$)/);
+  if (clauseMatch) {
+    const words = clauseMatch[1].trim().split(/\s+/);
+    const opens = (clauseMatch[1].match(/\(/g) || []).length;
+    const closes = (clauseMatch[1].match(/\)/g) || []).length;
+    if (words.length <= 6 && opens === closes) {
+      return `<strong>${clauseMatch[1]}</strong>${safe.slice(clauseMatch[1].length)}`;
+    }
+  }
+  const allWords = safe.split(/\s+/);
+  let start = /^(the|a|an|he|she|it|they|to|by|that|this)$/i.test(allWords[0]) && allWords.length > 5 ? 1 : 0;
+  // Prefer a consecutive multi-word proper-noun span inside the answer
+  const pnMatch = safe.slice(start > 0 ? allWords[0].length + 1 : 0).match(/\b([A-Z][a-zA-Z’]+(?:\s+(?:of|the|and|for|de|al)?\s*[A-Z][a-zA-Z’]+)+)\b/);
+  if (pnMatch && pnMatch[1].split(/\s+/).length <= 5) {
+    return safe.replace(pnMatch[1], `<strong>${pnMatch[1]}</strong>`);
+  }
+  let end = Math.min(allWords.length, start + 4);
+  while (end < allWords.length) {
+    const seg = allWords.slice(start, end).join(' ');
+    if ((seg.match(/\(/g) || []).length === (seg.match(/\)/g) || []).length && (seg.match(/“/g) || []).length === (seg.match(/”/g) || []).length) break;
+    end++;
+  }
+  const pre = start > 0 ? `${allWords.slice(0, start).join(' ')} ` : '';
+  const mid = allWords.slice(start, end).join(' ');
+  const post = end < allWords.length ? ` ${allWords.slice(end).join(' ')}` : '';
+  return `${pre}<strong>${mid}</strong>${post}`;
 }
 
 // Balanced 2-line display title (never orphans a single word, never splits a capitalised proper noun
@@ -1369,11 +1397,11 @@ body.theme-c .run-foot .rf-pg { background: var(--navy); color: #FFFFFF; padding
 .vr-fig img.hero-wide { width: 100%; height: auto; display: block; }
 .vr-fig img.hero-tall { width: auto; max-width: 100%; height: auto; max-height: 330px; display: block; margin: 0 auto; }
 .vr-fig figcaption { font-size: 8.5px; line-height: 1.36; color: #475569; padding: 5px 0; border-bottom: 1px solid #e2e8f0; }
-.vr-fig figcaption.has-qr, .atlas-photo figcaption.has-qr { display: grid; grid-template-columns: 1fr 50px; gap: 7px; align-items: center; }
+.vr-fig figcaption.has-qr, .atlas-photo figcaption.has-qr { display: grid; grid-template-columns: 1fr 60px; gap: 7px; align-items: center; }
 .src-qr { text-align: center; flex: 0 0 auto; }
-.src-qr svg { width: 46px; height: 46px; display: block; margin: 0 auto 1px; background: #fff; }
+.src-qr svg { width: 56px; height: 56px; display: block; margin: 0 auto 1px; background: #fff; }
 .src-qr span { display: block; font-size: 7.0px; font-weight: 800; letter-spacing: 0.03em; color: var(--c, var(--navy)); line-height: 1.05; text-transform: uppercase; white-space: nowrap; margin-top: 2px; }
-.src-qr.compact svg { width: 44px; height: 44px; }
+.src-qr.compact svg { width: 52px; height: 52px; }
 .vr-fig figcaption strong { color: var(--c); font-weight: 700; }
 
 .vr-stats { flex: 0 0 auto; display: grid; grid-template-columns: repeat(3, 1fr); }
@@ -2252,21 +2280,21 @@ function buildStoryRouteSvg(rc, P) {
     </filter>
   </defs>`;
   const stopCard = (cx, y, above, color, border, date, title, sub) => {
-    const w = 136, h = 68;
-    const x = Math.max(10, Math.min(718 - w - 10, cx - w / 2));
-    const cardY = above ? y - 22 - h : y + 22;
+    const w = 146, h = 72;
+    const x = Math.max(8, Math.min(718 - w - 8, cx - w / 2));
+    const cardY = above ? y - 20 - h : y + 20;
     const stemY1 = above ? y - 9 : y + 9;
     const stemY2 = above ? cardY + h : cardY;
     return `
     <line x1="${cx}" y1="${stemY1}" x2="${cx}" y2="${stemY2}" stroke="${color}" stroke-width="2"/>
     <g filter="url(#p5CardSh)">
       <rect x="${x}" y="${cardY}" width="${w}" height="${h}" rx="6" fill="#FFFFFF" stroke="${border}" stroke-width="1.25"/>
-      <rect x="${x}" y="${cardY}" width="${w}" height="18" rx="5" fill="${color}"/>
-      <rect x="${x}" y="${cardY + 12}" width="${w}" height="6" fill="${color}"/>
-      <text x="${x + w / 2}" y="${cardY + 12.2}" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="7.3" font-weight="800" fill="#FDE68A" letter-spacing="0.04em">${esc(date)}</text>
-      <text x="${x + w / 2}" y="${cardY + 34}" text-anchor="middle" font-family="Lora,serif" font-size="9.5" font-weight="700" fill="#14233C">${esc(title)}</text>
-      <text x="${x + w / 2}" y="${cardY + 47.5}" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="7.25" fill="#475569">${esc(sub[0] || '')}</text>
-      <text x="${x + w / 2}" y="${cardY + 58.5}" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="7.25" fill="#475569">${esc(sub[1] || '')}</text>
+      <rect x="${x}" y="${cardY}" width="${w}" height="18.5" rx="5" fill="${color}"/>
+      <rect x="${x}" y="${cardY + 12.5}" width="${w}" height="6" fill="${color}"/>
+      <text x="${x + w / 2}" y="${cardY + 12.8}" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="7.6" font-weight="800" fill="#FDE68A" letter-spacing="0.04em">${esc(date)}</text>
+      <text x="${x + w / 2}" y="${cardY + 35}" text-anchor="middle" font-family="Lora,serif" font-size="9.8" font-weight="700" fill="#14233C">${esc(title)}</text>
+      <text x="${x + w / 2}" y="${cardY + 49.5}" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="8.0" fill="#1E293B">${esc(sub[0] || '')}</text>
+      <text x="${x + w / 2}" y="${cardY + 61.5}" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="8.0" fill="#1E293B">${esc(sub[1] || '')}</text>
     </g>
     <circle cx="${cx}" cy="${y}" r="9.5" fill="#FFFFFF" stroke="${color}" stroke-width="3.6"/>
     <circle cx="${cx}" cy="${y}" r="3.4" fill="${color}"/>`;
@@ -2324,7 +2352,7 @@ function buildStoryRouteSvg(rc, P) {
     ${trackStops(rc.stops.slice(4, 8), xs2, 366, k2)}
     ${trackStops(rc.stops.slice(8, 12), xs3, 588, k3)}
 
-    <text x="359" y="705" text-anchor="middle" font-family="Lora,serif" font-style="italic" font-size="8.0" fill="#475569">${esc(rc.footnote)}</text>
+    <text x="359" y="705" text-anchor="middle" font-family="Lora,serif" font-style="italic" font-size="8.9" fill="#1E293B">${esc(rc.footnote)}</text>
   </svg>`;
 }
 
@@ -2718,7 +2746,7 @@ async function renderVisualTopicPage(t, pgNo, opts = {}) {
   }
 
   if (IS_THEME_C) {
-    const lessonQrHtml = await makeLessonQrHtml(t.id, { idSuffix: t.id });
+    const lessonQrHtml = await makeLessonQrHtml(Object.prototype.hasOwnProperty.call(t, 'webLessonId') ? t.webLessonId : t.id, { idSuffix: t.id, label: t.webLessonId === '' ? 'UNIT HUB' : undefined });
     const useWarmStep3 = t.ktNum > 2 || /^#(?:1[dDeE]4|1[eE]3)/i.test(String(k.main || ''));
     const stepThemes = [
       { cap: '#64748B', capTxt: '#FFFFFF', bg: '#F8FAFC', bdr: '#CBD5E1' },
@@ -2882,6 +2910,7 @@ async function renderAtlasMapPage(m, pgNo) {
       maxHeight: 700,
       pageNo: pgNo,
       role: `Atlas Map ${m.num} Companion Photo`,
+      cropBox: comp.photo.cropBox || null,
     });
     const compQr = await makeSourceQrHtml(comp.photo.src, { topicId: m.topicId, idSuffix: `map-${m.num}`, label: 'AUDIO' });
     const stepsHtml = (comp.steps || []).map(([dt, txt]) => `<div class="atlas-step"><b>${esc(dt)}</b><span>${md(txt)}</span></div>`).join('');
@@ -3328,7 +3357,7 @@ function renderQuizAndCompactKeys(quizSections4) {
         <div class="page-body">
           <div class="q-head-band">
             <div>
-              <h2>${esc(displayBadge)} &middot; ${esc(displayTitle)}</h2>
+              <h2>${esc(displayTitle.toLowerCase().startsWith(displayBadge.toLowerCase().split(/[&·]/)[0].trim()) ? displayTitle : `${displayBadge} · ${displayTitle}`)}</h2>
               <p>${esc(sec.subtitle)}</p>
             </div>
             <div style="text-align:right;font-size:8.6px;font-weight:800;color:${k.main};white-space:nowrap;">${h === 0 ? `Q${qStartNum}–${qEndNum}` : (typeof CFG.quizScoreHalfRight === 'function' ? CFG.quizScoreHalfRight({ displayBadge, qStartNum, qEndNum, h }) : `Q${Math.max(1, qStartNum - 10)}–${qEndNum} · Score ___/20`)}</div>
@@ -4201,7 +4230,7 @@ function buildUploadSheetMd(dims, interiorFile, coverFile, assetCount) {
 
 ---
 
-## 1. Paperback Metadata (Tab 1 in KDP — Distinct from B&W Companion Edition)
+## 1. Paperback Metadata (Tab 1 in KDP)
 | Field | Value to Paste |
 | :--- | :--- |
 | **Language** | English |
@@ -4252,11 +4281,12 @@ ${(CFG.uploadPrices || [[8.99, ''], [9.99, ' *(Recommended)*'], [10.99, '']]).ma
 ---
 
 ## 4. Physical Proof Copy Checklist (Order Before Publishing!)
-1. **Standard Color paper test:** Write on a Part 2 Recall sheet (p. ${L.part2Start + 1}) using a biro **and** a fineliner — check ghosting/bleed-through on 80 gsm matte paper.
-2. **Interleaved map spreads:** Open the Atlas map pages beside their topic notes flat — verify both read effortlessly side by side.
-3. **Facing Recall spreads:** Open \`pp. ${L.part2Start}–${L.part2Start + 1}\` — confirm covering the left-hand 1-Min Recall Key lets you recall on the right and instantly uncover to green-pen.
-4. **Compact Answer Key & Fillable Timeline:** Check legibility of \`pp. ${L.quizStart}–${L.ansEnd}\` (larger quiz stems + 40 answers/page) and \`pp. ${L.orgStart}–${L.orgEnd}\` (${L.orgCount}-page Fillable Visual Knowledge Organiser Timeline + Exam Clock) in indoor light.
-5. **QR scans:** Scan \`p. 6\` (\`CTX\` audio QR if present), \`p. ${L.part2Start + 1}\` (\`KT 1.1\` audio QR), and \`p. ${L.hubPg}\` (Digital Hub QR).
+1. **Standard Color paper & bleed-through test:** Write on a Part 2 Recall sheet (p. ${L.part2Start + 1}) using a biro **and** a fineliner — check ghosting/bleed-through on 80 gsm matte paper.
+2. **Real phone-camera QR scan test:** Scan the smallest Part 1 \`AUDIO\` QR (e.g., p. 7 or map companion), a Part 2 Recall QR (p. ${L.part2Start + 1}), a Who's Who Audio QR, and the Digital Hub QR (p. ${L.hubPg}) on uncoated paper under normal indoor light.
+3. **Pale map fills & pastel diagrams:** Check Atlas maps, charts, and diagrams (e.g., pastel zone fills, Coxcomb wedges, data bars) to ensure labels and borders print cleanly without washing out.
+4. **Grade 8–9 model highlight contrast:** Open the colour-annotated model answers and confirm yellow, blue, purple, and green highlights keep serif text razor-sharp and legible.
+5. **Spine & cover alignment:** Verify trim centring, ${CFG.spineText ? `centred lettered spine (${dims.spineMm} mm)` : `unlettered navy spine (${dims.spineMm} mm)`}, and pure empty white barcode reserve.
+6. **Facing Recall spreads & Answer Key:** Open \`pp. ${L.part2Start}–${L.part2Start + 1}\` flat and check \`pp. ${L.quizStart}–${L.ansEnd}\` quiz stems + 40 answers/page + \`pp. ${L.orgStart}–${L.orgEnd}\` Fillable Timeline writing lines.
 `;
 }
 
@@ -4519,11 +4549,11 @@ async function main() {
           // Anchor ONLY the bottom reference card when residual <= 55px (sections stay uniformly spaced!)
           if (termsEl && bestC.sL > 6 && bestC.sL <= 55) termsEl.style.marginTop = 'auto';
           const lastR = R.lastElementChild;
-          if (bestC.sR > 60) {
+          if (bestC.sR > 38) {
             // Wide landscape photo pages: gently expand right-column spacing & card padding (never leave an awkward middle gap!)
-            const rGap = Math.min(20, 7.5 + (bestC.sR - 40) / 5);
+            const rGap = Math.min(20, 7.5 + (bestC.sR - 30) / 4.5);
             R.style.gap = `${rGap.toFixed(1)}px`;
-            const padBoost = Math.min(6, Math.floor((bestC.sR - 50) / 14));
+            const padBoost = Math.min(6, Math.floor((bestC.sR - 38) / 13));
             if (padBoost > 0) {
               R.querySelectorAll('.vr-stat, .vb-sig.v5d-sig, .vb-figs.v5d-figs').forEach((el) => {
                 const cs = getComputedStyle(el);
@@ -4531,7 +4561,7 @@ async function main() {
                 el.style.paddingBottom = `${parseFloat(cs.paddingBottom) + padBoost}px`;
               });
             }
-          } else if (lastR && (lastR.classList.contains('vb') || lastR.classList.contains('vr-maplink')) && bestC.sR > 6 && bestC.sR <= 55) {
+          } else if (lastR && (lastR.classList.contains('vb') || lastR.classList.contains('vr-maplink')) && bestC.sR > 6 && bestC.sR <= 38) {
             lastR.style.marginTop = 'auto';
           }
           const finalSR = Math.round(R.clientHeight - used(R));
@@ -5048,6 +5078,11 @@ async function main() {
     const sheetPath = path.join(ARGS.outDir, sheetFile);
     fs.writeFileSync(sheetPath, buildUploadSheetMd(dims, intFile, covFile, rightsReport.images.length), 'utf8');
     fs.writeFileSync(path.join(ARGS.outDir, 'COMMERCIAL_RIGHTS_AUDIT.json'), JSON.stringify({ ...rightsReport, creditsHtml: undefined }, null, 2), 'utf8');
+    if (ARGS.dumpQrs) {
+      fs.mkdirSync(path.dirname(path.resolve(ARGS.dumpQrs)), { recursive: true });
+      fs.writeFileSync(path.resolve(ARGS.dumpQrs), JSON.stringify({ unitId: CFG.unitId, totalPages: TOTAL_PAGES, count: GENERATED_QR_URLS.length, qrs: GENERATED_QR_URLS }, null, 2), 'utf8');
+      console.log(`✅ QR MANIFEST (${GENERATED_QR_URLS.length} QRs): ${ARGS.dumpQrs}`);
+    }
     console.log(`✅ UPLOAD SHEET: ${sheetPath}`);
   } finally {
     await browser.close();

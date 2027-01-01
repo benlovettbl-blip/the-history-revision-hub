@@ -1945,12 +1945,22 @@ export const WEIMAR_COLOUR_CONFIG = {
         recap.nodes[1].tag = '1924–1926';
         if (recap.nodes[1].chips?.[0]) recap.nodes[1].chips[0] = 'Published Mein Kampf (1925)';
       }
+      if (recap.judgement) {
+        recap.judgement.sub = 'Built the party network waiting for crisis.';
+      }
       if (recap.nodes?.[2]?.boostDetails?.[1]) {
         recap.nodes[2].boostDetails[1].title = 'Hitler Youth (1926) and specialist groups';
       }
     }
     if (id === 'lesson_2_3') {
       if (recap.nodes?.[0]) recap.nodes[0].headline = 'Wall Street Crash & Mass Unemployment';
+      if (Array.isArray(recap.nodes)) {
+        recap.nodes.forEach((nd) => {
+          (nd.boostDetails || []).forEach((bd) => {
+            if (bd?.title) bd.title = bd.title.replace(/neared 100 seats/gi, 'reached 100 seats');
+          });
+        });
+      }
       if (recap.judgement) recap.judgement.sub = 'Propaganda amplified crisis: it did not create it.';
       if (recap.judgement) recap.judgement.counter = 'Fear of Communism pushed rich elites and farmers towards the Nazis.';
     }
@@ -2848,7 +2858,7 @@ export const WEIMAR_COLOUR_CONFIG = {
       sections: [
         { h: '1 · Hitler Youth & League of German Maidens', b: [
           '**Boys (Baldur von Schirach):** *Pimpfe* (6–10) → *Jungvolk* (10–14) → **Hitler Youth (14–18)**; marching, camping, shooting & obedience.',
-          '**Girls:** *Jungmädel* (10–14) → **League of German Maidens (BDM, 14–18)**; gymnastics, cooking, sewing & racial motherhood.',
+          '**Girls:** *Jungmädel* (10–14) → **League of German Maidens (BDM, 14\u201118)**; gymnastics, cooking, sewing & racial motherhood.',
           '**Expansion laws:** Membership grew **3.5m (1934) → ~8m (1939)** via **Dec 1936 Law** & **Mar 1939 compulsory decree**.',
         ] },
         { h: '2 · Control Through Schools & Teachers', b: [
@@ -2859,7 +2869,7 @@ export const WEIMAR_COLOUR_CONFIG = {
         { h: '3 · Appeal Versus Compulsion (Paper 3 Debate)', b: [
           '**Why many joined early:** Uniforms, campfires, hiking, sports & belonging offered fun away from strict parents.',
           '**Growing resentment:** Late-1930s military drills bored older teens; rival clubs (e.g., Catholic youth) were shut down.',
-          '**Evidence link:** Directly underpins **Paper 3 Exam Masterclass Q3(a–d) (pp. 78 & 82–85)**.',
+          '**Evidence link:** Directly underpins **Paper 3 Exam Masterclass Q3(a\u2011d) (pp. 78 & 82–85)**.',
         ] },
       ],
       pov: [
@@ -2871,7 +2881,7 @@ export const WEIMAR_COLOUR_CONFIG = {
         'Always cover **both** youth groups (*outside school*) AND **curriculum/teachers** (*inside school*).',
       ],
       figures: [['Baldur von Schirach', 'Reich Youth Leader, 1933'], ['Bernhard Rust', 'Minister of Education (1934)'], ['Edelweiss Pirates', 'Rejected compulsory drills']],
-      terms: [['Hitler Youth (HJ)', 'Boys’ Nazi group (14–18)'], ['BDM', 'League of German Maidens'], ['Nazi Teachers’ League', '~97% of teachers enrolled'], ['Dec 1936 Law', 'State claim over all youth'], ['Napolas', 'Elite Nazi boarding schools'], ['Eugenics', 'False racial biology lessons']],
+      terms: [['Hitler Youth (HJ)', 'Boys’ Nazi group (14\u201118)'], ['BDM', 'League of German Maidens'], ['Nazi Teachers’ League', '~97% of teachers enrolled'], ['Dec 1936 Law', 'State claim over all youth'], ['Napolas', 'Elite Nazi boarding schools'], ['Eugenics', 'False racial biology lessons']],
       stats: [['3.5m', 'Youth members by late 1934'], ['~8.0m', 'Members after Mar 1939 law'], ['~97%', 'Teachers in Nazi League']],
       studio: [
         ['1 · Sketch', 'pencil', 'Boys vs Girls Youth Grid', 'Compare **Ages 10–18**, **Key Activities** & **Future Role** for Hitler Youth vs BDM.', '**Check:** PE 15%'],

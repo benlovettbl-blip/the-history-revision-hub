@@ -313,7 +313,8 @@ async function renderColdWarCustomPage(slot, pgNo, h) {
       ${cwCfHead(k, 'HIGH-VALUE EXAM COMPARISON · 1956 VS 1968', 'Hungary (1956) vs Czechoslovakia (1968)', 'Why Moscow invaded even when Dubček stayed loyal to the Warsaw Pact.', 'CMP', '1956 vs 68', lessonQrHtml)}
       <div class="c-body-wrap">
         ${cwCfEdge(k.main)}
-        <div class="c-inner cw-cf-inner" style="gap:19px;">
+        <div class="c-inner cw-cf-inner" style="gap:14px;">
+          <div style="background:#FAF7F0;border:1px solid #DFD5C0;border-left:4px solid var(--kt2);border-radius:0 5px 5px 0;padding:5.5px 11px;font-size:9.1px;line-height:1.3;color:#1E293B;flex:0 0 auto;"><b style="color:var(--kt2);text-transform:uppercase;letter-spacing:0.05em;">Early Comparison Signpost:</b> Compare Hungary (p.&nbsp;14) with 1968 now, or revisit this page after reading the full Prague Spring &amp; Brezhnev Doctrine notes on <b>pp.&nbsp;21–23</b>.</div>
           <div class="cw-duo-photos cw-duo-aligned">
             <figure class="cw-c-fig"><div class="cw-fig-slot"><img src="${u1}" alt="Soviet tank in smoke-shrouded Budapest square 1956"></div><figcaption><b>Budapest, Nov 1956:</b> Two weeks of street fighting left c. 2,500 Hungarians dead &amp; 200,000 refugees.</figcaption></figure>
             <figure class="cw-c-fig"><div class="cw-fig-slot"><img src="${u2}" alt="Declassified Prague 1968 invasion photograph"></div><figcaption><b>Prague, Aug 1968:</b> Dubček urged passive defiance — keeping invasion deaths below 100.</figcaption></figure>
@@ -1294,7 +1295,7 @@ async function renderColdWarExamPages({ esc, runningChrome, P, CFG, L, PAPER_PRE
 
 export const COLD_WAR_COLOUR_CONFIG = {
   unitId: 'gcse_cold_war',
-  slug: 'gcse-cold-war',
+  slug: 'gcse-cold-war-1941-1991',
   editionId: 'HS-CRB-CW-COLOUR-86P-V7',
   versionLabel: 'v7',
   designTheme: 'C',
@@ -1735,8 +1736,12 @@ export const COLD_WAR_COLOUR_CONFIG = {
   extraCss: `
 .page[data-page="6"] .vr-fig img.hero-wide,
 .page[data-page="6"] .vr-fig img.hero-tall { max-height: calc(176px * var(--rs)) !important; }
-.page[data-page="34"] .cw-cf-inner { gap: 11px !important; }
-.page[data-page="34"] .cw-duo-photos img { max-height: 178px !important; }
+.page[data-page="15"] .cw-fig-slot { height: 214px !important; }
+.page[data-page="15"] .cw-fig-slot img { max-height: 206px !important; }
+.page[data-page="15"] .cw-tbl-p15 td { padding: 9.2px 8px !important; line-height: 1.38 !important; }
+.page[data-page="34"] .cw-cf-inner { gap: 10px !important; }
+.page[data-page="34"] .cw-fig-slot { height: auto !important; padding: 0 !important; background: #F8FAFC; }
+.page[data-page="34"] .cw-duo-photos img { width: 100% !important; height: auto !important; max-height: 222px !important; object-fit: contain !important; }
 .cw-duo-photos { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
 .cw-duo-photos figure { display: flex; flex-direction: column; align-items: center; }
 .cw-duo-photos img { width: auto; max-width: 100%; height: auto; max-height: 204px; background: #fff; border-top: 2px solid var(--c); border-bottom: 1px solid #cbd5e1; display: block; margin: 0 auto; }
@@ -1977,10 +1982,31 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
     }
   },
   quizPatches: {
+    4: {
+      keywords: ['Eastern European buffer zone', 'Soviet atomic bomb'],
+    },
     14: {
       q: 'How did Western economic zone mergers between 1947 and 1949 deepen Germany’s political division?',
       a: 'Merging zones into Bizonia and Trizonia sparked the Berlin Blockade and led to separate states (FRG and GDR).',
       keywords: ['Bizonia', 'Trizonia', 'Berlin Blockade', 'FRG', 'GDR'],
+    },
+    16: {
+      keywords: ['ÁVH', 'one-party rule', 'free elections'],
+    },
+    18: {
+      keywords: ['sawed it down', 'empty boots'],
+    },
+    19: {
+      keywords: ['Kremlin hawks', 'Mao Zedong'],
+    },
+    20: {
+      keywords: ['Warsaw Pact', 'defensive shield'],
+    },
+    22: {
+      keywords: ['refugee', '“brain drain”'],
+    },
+    29: {
+      keywords: ['US Jupiter missiles from Turkey'],
     },
     31: {
       q: 'Which political right was restored in spring 1968 that alarmed Moscow most?',
@@ -1997,15 +2023,23 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
       a: 'He remembered Soviet tanks crushing Imre Nagy in Hungary in 1956.',
       keywords: ['Imre Nagy', 'Hungary', '1956'],
     },
+    34: {
+      q: 'Why did Soviet leaders initially tolerate a change of Communist leadership in Prague in January 1968?',
+      a: 'Brezhnev hoped a gentle face would calm the streets while staying loyal to communism.',
+      keywords: ['gentle face', 'calm the streets', 'loyal to communism'],
+    },
     35: {
       q: 'How did Dubček’s domestic media freedoms unintentionally undermine his efforts to reassure Kremlin leaders?',
       a: 'Live TV shows and radical calls for change alarmed Moscow despite Dubček’s alliance promises.',
       keywords: ['Live TV', 'radical calls', 'alarmed Moscow'],
     },
+    36: {
+      keywords: ['Brezhnev Doctrine', 'invading China'],
+    },
     37: {
       q: 'Why did Soviet leaders decide to invade Czechoslovakia in August 1968 despite Dubček’s promise to stay in the Warsaw Pact?',
-      a: 'Dubček would never restore press bans or quiet anti-Soviet critics.',
-      keywords: ['press bans', 'critics'],
+      a: 'Dubček would never restore press bans or silence anti-Soviet critics.',
+      keywords: ['press bans', 'silence anti-Soviet critics'],
     },
     38: {
       q: 'How did ordinary Czechoslovaks respond to Dubček’s call for peaceful passive resistance in August 1968?',
@@ -2324,7 +2358,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
       ],
       takeaway: 'Medium- and intermediate-range Soviet missiles placed just 90 miles from Florida threatened major US cities in minutes — sparking a 500-mile US naval quarantine and secret Turkey swap.',
       companion: {
-        photo: { src: 'images/cold_war/u2_cuba_missile_site_1962.jpg', cap: '**U-2 Aerial Photo (14 Oct 1962):** Declassified spy image exposing San Cristóbal missile pads.' },
+        photo: { src: 'images/cold_war/u2_cuba_missile_site_1962.jpg', cropBox: [0, 0, 0.91, 1], cap: '**U-2 Aerial Photo (14 Oct 1962):** Declassified spy image exposing San Cristóbal missile pads.' },
         steps: [
           ['14–17 Oct', 'U-2 flights discovered **SS-4** (1,100 NM) & **SS-5** (2,200 NM) launch sites.'],
           ['22–24 Oct', 'JFK ordered **500-mile naval quarantine**; Soviet ships turned back.'],

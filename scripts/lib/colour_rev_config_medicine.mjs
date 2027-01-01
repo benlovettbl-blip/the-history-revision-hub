@@ -1422,7 +1422,7 @@ async function renderMedicineCustomPage(slot, pgNo, { esc, loadImageUri, makeSou
       ${cfHead(k, 'VISUAL FOCUS 3 · PRIMARY EVIDENCE & DATA (1848–75)', 'Public Health Breakthrough: Snow to the 1875 Act', 'Real 1854 primary evidence proved cholera spread via water — yet law waited for 1858, 1861 &amp; 1867.', 'VF 3', '1848–1875', lessonQrHtml)}
       <div class="c-body-wrap">
         ${cfEdge(k.main)}
-        <div class="c-inner v5-cf-inner" style="gap:15px;">
+        <div class="c-inner v5-cf-inner" style="gap:13px;">
           <div class="med-duo-equal">
             <figure class="med-c-fig">
               <div class="med-fig-slot-ph v5-ph-slot"><img src="${snowUri}" alt="John Snow's original 1854 Broad Street cholera spot map lithograph"></div>
@@ -1561,7 +1561,7 @@ async function renderMedicineCustomPage(slot, pgNo, { esc, loadImageUri, makeSou
       ${cfHead(k, 'VISUAL FOCUS 5 · MULTI-FACTOR CAUSATION (1861–1948)', 'From Germ Theory to Penicillin: 4 Factors', 'Never write “Fleming got lucky” — chain Individuals + War + Government + Tech back to Britain.', 'VF 5', '1861–1948', lessonQrHtml)}
       <div class="c-body-wrap">
         ${cfEdge(k.main)}
-        <div class="c-inner v5-cf-inner" style="gap:15px;">
+        <div class="c-inner v5-cf-inner" style="gap:13px;">
           <div>
             <div class="med-sec-lbl" style="color:var(--kt4);margin-bottom:5px;">5-Step Breakthrough Chain: Theory &rarr; Targeted Drugs &rarr; Free British Access</div>
             ${PENICILLIN_FLOW_SVG}
@@ -1582,7 +1582,7 @@ async function renderMedicineCustomPage(slot, pgNo, { esc, loadImageUri, makeSou
             <div class="med-pen-side v5-pen-side">
               <div class="v5-poster-wrap">
                 <figure class="med-c-fig">
-                  <img src="${posterUri}" alt="WWII Penicillin Saves Soldiers Lives poster" style="width:auto;max-width:100%;max-height:284px;display:block;margin:0 auto;border-radius:4px;">
+                  <img src="${posterUri}" alt="WWII Penicillin Saves Soldiers Lives poster" style="width:auto;max-width:100%;max-height:262px;display:block;margin:0 auto;border-radius:4px;">
                   <figcaption${posterQr ? ' class="has-qr"' : ''}><div><b>WWII Poster:</b> State urgency scaled mould into an Allied lifeline by June 1944.</div>${posterQr}</figcaption>
                 </figure>
               </div>
@@ -1775,7 +1775,7 @@ async function renderMedicineCustomPage(slot, pgNo, { esc, loadImageUri, makeSou
 
   // Default custom slot: wf_q2b_factors (p. 125)
   const k = P.kt[5];
-  const lessonQrHtml = await makeLessonQrHtml('lesson_5_7', { idSuffix: 'p125-57' });
+  const lessonQrHtml = await makeLessonQrHtml('', { label: 'UNIT HUB', idSuffix: 'p125-57' });
   const archives = [
     ['TNA / Army Museum', 'RAMC War Diaries (WO 95) &amp; Unit Sick Returns', 'Daily wound totals, mud delays &amp; trench-foot rates.'],
     ['Army Medical Statistics', 'Field Medical Cards &amp; Official Medical History', 'Admission counts, gas tolls &amp; Thomas-splint survival.'],
@@ -2346,6 +2346,7 @@ export const MEDICINE_COLOUR_CONFIG = {
 
   extraCss: `
 .med-rm-list { display: flex; flex-direction: column; gap: 0; border-top: 2px solid var(--navy); }
+.page[data-page="20"] .vr-fig img { filter: contrast(1.16) saturate(1.22); }
 .med-rm-row { display: grid; grid-template-columns: 92px 1fr; gap: 12px; padding: 13px 0; border-bottom: 0.9px solid #cbd5e1; align-items: start; }
 .med-rm-id { border-left: 3.5px solid var(--c); padding-left: 7px; }
 .med-rm-id b { display: block; font-family: 'Lora', serif; font-size: 13px; color: var(--c); line-height: 1.1; }
@@ -3190,7 +3191,7 @@ section.page[data-page="118"] .wm-call p { font-size: 10.25px; line-height: 1.39
           '**Dangerous mistake:** Repeated blood loss and forced vomiting looked like healing, yet drained strength from bodies fighting real infection.',
         ]},
         { h: '3 · Relief — Herbal Remedies & Clean Air', b: [
-          '**Herbal remedies:** Families brewed mint, chamomile & sage from plant guides (*Materia Medica*); willow bark & opium **eased mild pain**.',
+          '**Herbal remedies:** Families brewed mint, chamomile & sage (*Materia Medica*), willow bark eased pain, and English surgeon **John Arderne** used herbal ointments.',
           '**Purifying air:** Rich citizens held **silver pomanders** stuffed with cloves; councils burned sweet herbs & smoking tar barrels against miasma.',
           '**Costly placebo:** Wealthy nobles bought 70-ingredient **Great Theriac** mixed with spices and roots — easing mild pain without killing germs.',
         ]},
@@ -3586,7 +3587,7 @@ section.page[data-page="118"] .wm-call p { font-size: 10.25px; line-height: 1.39
       id: 'lesson_3_2', ktNum: 3, ktCode: 'KT 3.2', dates: '1796–1853',
       title: 'Edward Jenner & Smallpox Vaccination',
       flow: [
-        { k: 'Before', t: '**Variolation**: risky live smallpox (2–3% died)' },
+        { k: 'Before', t: '**Variolation**: risky live smallpox (2\u20113% died)' },
         { k: '1796', t: '**Cowpox → James Phipps** (*vacca* = cow)' },
         { k: 'Backlash', t: 'No germ proof, lost income & **cow cartoons**' },
         { k: 'Laws', t: '**1840 free · 1853 compulsory** vaccine' },
@@ -3621,7 +3622,7 @@ section.page[data-page="118"] .wm-call p { font-size: 10.25px; line-height: 1.39
       ],
       stats: [['1796', 'first vaccination'], ['2–3%', 'variolation death rate'], ['1853', 'compulsory vaccine Act']],
       studio: [
-        ['1 · Sketch', 'pencil', 'Variolation vs Cowpox', 'Split scrap paper: **1721 variolation (2–3% died)** vs **1796 cowpox (James Phipps → safe immunity)**.', '**Check:** Sarah Nelmes'],
+        ['1 · Sketch', 'pencil', 'Variolation vs Cowpox', 'Split scrap paper: **1721 variolation (2\u20113% died)** vs **1796 cowpox (James Phipps → safe immunity)**.', '**Check:** Sarah Nelmes'],
         ['2 · Speak Aloud', 'speech', '3 Reasons for Backlash', 'Say aloud **3 reasons Britons opposed Jenner** after 1798 — including income, cow cartoons & science.', '**Include:** No Germ Theory'],
         ['3 · Judge', 'scale', 'Dead-End or Breakthrough?', 'Write 2 sentences explaining why Jenner saved millions yet **could not copy his method** for cholera.', '**Check:** Wait for 1861'],
       ],
@@ -4270,7 +4271,7 @@ section.page[data-page="118"] .wm-call p { font-size: 10.25px; line-height: 1.39
       imgs: [{ src: 'images/robertson_blood_depot_1917.jpg', cap: 'Capt. **Oswald Robertson’s** portable WW1 **blood transfusion kit** (1917)' }],
     },
     {
-      id: 'lesson_5_7', ktNum: 5, ktCode: 'KT 5.7', dates: '1914–1918', recallHeaderTitle: 'Western Front',
+      id: 'lesson_5_7', webLessonId: '', ktNum: 5, ktCode: 'KT 5.7', dates: '1914–1918', recallHeaderTitle: 'Western Front',
       title: 'Archival Sources & Follow-Up Enquiries',
       flow: [
         { k: 'National', t: '**Army logs, press, state & medical articles**' },
