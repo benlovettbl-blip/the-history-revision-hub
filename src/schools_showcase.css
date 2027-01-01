@@ -549,7 +549,7 @@
   padding: 2px 7px;
   border-radius: 999px;
   background: rgba(16, 185, 129, 0.13);
-  color: #047857;
+  color: #065f46;
   white-space: nowrap;
 }
 
@@ -857,12 +857,12 @@
 .schools-doc-pill-share.is-copied {
   border-color: #059669;
   background: rgba(5, 150, 105, 0.11);
-  color: #047857;
+  color: #065f46;
 }
 
 .schools-copy-email-btn.is-copied i,
 .schools-doc-pill-share.is-copied i {
-  color: #047857;
+  color: #065f46;
 }
 
 [data-theme='space'] .schools-copy-email-btn.is-copied,

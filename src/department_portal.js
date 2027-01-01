@@ -1356,10 +1356,10 @@ export async function renderDepartmentPortal(targetTab = 'tracker') {
           <button type="button" onclick="window.switchPortalTab('sequence')" class="btn btn-outline-primary" style="display: inline-flex; align-items: center; gap: 6px; padding: 7px 14px; border-radius: 6px; font-size: 0.82rem; font-weight: 700; border: 1.5px solid #1e3a8a; color: #1e3a8a; background: #fff; cursor: pointer; transition: all 0.15s ease;" onmouseover="this.style.background='#eff6ff'" onmouseout="this.style.background='#fff'">
             <i class="fa-solid fa-table-columns"></i> All-Through Sequence (KS2–Y11)
           </button>
-          <a href="${resolvePdfUrl('/pdfs/history_marking_and_feedback_policy_v2.pdf')}" target="_blank" class="btn btn-outline-primary" style="display: inline-flex; align-items: center; gap: 6px; padding: 7px 14px; border-radius: 6px; font-size: 0.82rem; font-weight: 700; text-decoration: none; border: 1.5px solid #0284c7; color: #0284c7; background: #fff; transition: all 0.15s ease;" onmouseover="this.style.background='#f0f9ff'" onmouseout="this.style.background='#fff'">
+          <a href="${resolvePdfUrl('/pdfs/history_marking_and_feedback_policy_v2.pdf')}" target="_blank" class="btn btn-outline-primary" style="display: inline-flex; align-items: center; gap: 6px; padding: 7px 14px; border-radius: 6px; font-size: 0.82rem; font-weight: 700; text-decoration: none; border: 1.5px solid #0369a1; color: #0369a1; background: #fff; transition: all 0.15s ease;" onmouseover="this.style.background='#f0f9ff'" onmouseout="this.style.background='#fff'">
             <i class="fa-solid fa-file-signature"></i> Marking Policy (PDF)
           </a>
-          <a href="/history_revision_hub_guidance/Guide_03_Reprographics_and_Print_Handbook.pdf" target="_blank" class="btn btn-outline-primary" style="display: inline-flex; align-items: center; gap: 6px; padding: 7px 14px; border-radius: 6px; font-size: 0.82rem; font-weight: 700; text-decoration: none; border: 1.5px solid #059669; color: #059669; background: #fff; transition: all 0.15s ease;" onmouseover="this.style.background='#ecfdf5'" onmouseout="this.style.background='#fff'">
+          <a href="/history_revision_hub_guidance/Guide_03_Reprographics_and_Print_Handbook.pdf" target="_blank" class="btn btn-outline-primary" style="display: inline-flex; align-items: center; gap: 6px; padding: 7px 14px; border-radius: 6px; font-size: 0.82rem; font-weight: 700; text-decoration: none; border: 1.5px solid #047857; color: #047857; background: #fff; transition: all 0.15s ease;" onmouseover="this.style.background='#ecfdf5'" onmouseout="this.style.background='#fff'">
             <i class="fa-solid fa-print"></i> Reprographics Guide (PDF)
           </a>
           <button type="button" onclick="window.openCoverStudio && window.openCoverStudio()" class="btn btn-primary" style="display: inline-flex; align-items: center; gap: 6px; padding: 7px 14px; border-radius: 6px; font-size: 0.82rem; font-weight: 700; background: #b45309; color: #fff; border: 1.5px solid #b45309; cursor: pointer; box-shadow: 0 2px 5px rgba(180, 83, 9, 0.25);">
@@ -1377,7 +1377,7 @@ export async function renderDepartmentPortal(targetTab = 'tracker') {
           <div style="font-size: 1.85rem; font-weight: 900; color: #0f172a; font-family: 'Inter', sans-serif;">
             30 Units <span style="font-size: 0.88rem; font-weight: 600; color: #1e3a8a;">(KS2 &bull; KS3 &bull; GCSE)</span>
           </div>
-          <div style="font-size: 0.82rem; color: #10b981; margin-top: 4px; font-weight: 700;">
+          <div style="font-size: 0.82rem; color: #047857; margin-top: 4px; font-weight: 700;">
             <i class="fa-solid fa-check-circle"></i> Chronological Breadth Prehistory–Present
           </div>
         </div>
@@ -1389,7 +1389,7 @@ export async function renderDepartmentPortal(targetTab = 'tracker') {
           <div style="font-size: 1.85rem; font-weight: 900; color: #0f172a; font-family: 'Inter', sans-serif;">
             237 Enquiries
           </div>
-          <div style="font-size: 0.82rem; color: #10b981; margin-top: 4px; font-weight: 700;">
+          <div style="font-size: 0.82rem; color: #047857; margin-top: 4px; font-weight: 700;">
             <i class="fa-solid fa-check-circle"></i> Story-First Disciplinary Model
           </div>
         </div>
@@ -1401,7 +1401,7 @@ export async function renderDepartmentPortal(targetTab = 'tracker') {
           <div style="font-size: 1.85rem; font-weight: 900; color: #0f172a; font-family: 'Inter', sans-serif;">
             1,380+ Terms
           </div>
-          <div style="font-size: 0.82rem; color: #10b981; margin-top: 4px; font-weight: 700;">
+          <div style="font-size: 0.82rem; color: #047857; margin-top: 4px; font-weight: 700;">
             <i class="fa-solid fa-spell-check"></i> Tier 2 &amp; Tier 3 Historical Lexicon
           </div>
         </div>
@@ -1410,10 +1410,10 @@ export async function renderDepartmentPortal(targetTab = 'tracker') {
           <div style="font-size: 0.75rem; font-weight: 800; color: #64748b; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 6px;">
             Learning Publications
           </div>
-          <div style="font-size: 1.45rem; font-weight: 900; color: #059669; font-family: 'Inter', sans-serif; line-height: 1.25; margin-top: 4px;">
+          <div style="font-size: 1.45rem; font-weight: 900; color: #047857; font-family: 'Inter', sans-serif; line-height: 1.25; margin-top: 4px;">
             Dual Anthologies
           </div>
-          <div style="font-size: 0.82rem; color: #059669; margin-top: 4px; font-weight: 700;">
+          <div style="font-size: 0.82rem; color: #047857; margin-top: 4px; font-weight: 700;">
             <i class="fa-solid fa-book-bookmark"></i> Saddle-Stitch Workbooks &amp; Textbooks
           </div>
         </div>
@@ -1612,7 +1612,7 @@ function renderTrackerTab(container) {
             <div style="display: flex; flex-wrap: wrap; gap: 5px;">${extraPills.join('')}</div>
           </td>
           <td style="padding: 12px 14px; text-align: right; white-space: nowrap; vertical-align: top;">
-            <button type="button" onclick="window.switchView('lessons', '${u.uid}')" title="Open Unit Lessons" style="padding: 6px 10px; background: #059669; color: #fff; border: none; border-radius: 6px; cursor: pointer; font-size: 0.75rem; font-weight: 700;">
+            <button type="button" onclick="window.switchView('lessons', '${u.uid}')" title="Open Unit Lessons" style="padding: 6px 10px; background: #047857; color: #fff; border: none; border-radius: 6px; cursor: pointer; font-size: 0.75rem; font-weight: 700;">
               <i class="fa-solid fa-play"></i> Open
             </button>
           </td>
@@ -1833,7 +1833,7 @@ function renderGovernanceTab(container) {
               Full-screen visual verification studio to audit authentic archival plates, image alt text, and captions.
             </p>
           </div>
-          <a href="/source_visual_verification_gallery.html" target="_blank" style="width: 100%; padding: 8px 12px; background: #0284c7; color: #ffffff; text-decoration: none; border-radius: 6px; font-size: 0.82rem; font-weight: 700; display: inline-flex; align-items: center; justify-content: center; gap: 6px; box-sizing: border-box;">
+          <a href="/source_visual_verification_gallery.html" target="_blank" style="width: 100%; padding: 8px 12px; background: #0369a1; color: #ffffff; text-decoration: none; border-radius: 6px; font-size: 0.82rem; font-weight: 700; display: inline-flex; align-items: center; justify-content: center; gap: 6px; box-sizing: border-box;">
             <i class="fa-solid fa-arrow-up-right-from-square"></i> Launch Visual Studio
           </a>
         </div>
@@ -1851,7 +1851,7 @@ function renderGovernanceTab(container) {
               Master repository database linking archival accession numbers (IWM, Yad Vashem, TNA) and legal rights tiers.
             </p>
           </div>
-          <a href="/master_rights_register.html" target="_blank" style="width: 100%; padding: 8px 12px; background: #059669; color: #ffffff; text-decoration: none; border-radius: 6px; font-size: 0.82rem; font-weight: 700; display: inline-flex; align-items: center; justify-content: center; gap: 6px; box-sizing: border-box;">
+          <a href="/master_rights_register.html" target="_blank" style="width: 100%; padding: 8px 12px; background: #047857; color: #ffffff; text-decoration: none; border-radius: 6px; font-size: 0.82rem; font-weight: 700; display: inline-flex; align-items: center; justify-content: center; gap: 6px; box-sizing: border-box;">
             <i class="fa-solid fa-arrow-up-right-from-square"></i> Open Rights Register
           </a>
         </div>

@@ -502,7 +502,7 @@ export function renderSchoolsShowcase(options = {}) {
                 type="button"
                 class="schools-btn schools-btn-glass schools-copy-share-btn"
                 data-copy-share="true"
-                aria-label="Copy link and short summary to share with colleagues"
+                aria-label="Copy Link for Colleagues — link and short summary"
               >
                 <i class="fa-solid fa-share-nodes" aria-hidden="true"></i>
                 <span>Copy Link for Colleagues</span>
@@ -815,7 +815,7 @@ export function renderSchoolsShowcase(options = {}) {
             type="button"
             class="schools-doc-pill schools-doc-pill-share schools-copy-share-btn"
             data-copy-share="true"
-            aria-label="Copy shareable link and short summary for Teams or email"
+            aria-label="Copy link for Teams / Email — link and short summary"
           >
             <i class="fa-solid fa-share-nodes" aria-hidden="true"></i>
             <span>Copy link for Teams / Email</span>

@@ -808,15 +808,16 @@
           : '';
 
       el.innerHTML = `
-        <button type="button" class="gcard-face-btn" aria-label="Add Card ${esc(card.num)} (${esc(card.title)}) to custom 4-card sheet">
+        <button type="button" class="gcard-face-btn">
           <div class="gcard-face">${faceHtml}</div>
+          <span style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;"> — Add Card ${esc(card.num)} to custom 4-card sheet</span>
         </button>
         <div class="gcard-foot">
           <span style="font-weight:600; color:#334155; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;">${esc(card.motto)}</span>
           <span class="gcard-foot-right">
             ${qrTestHtml}
-            <button type="button" class="btn btn-xs btn-fill4" aria-label="Fill all 4 custom slots with Card ${esc(card.num)}: ${esc(card.title)}" title="Fill all 4 custom slots with this plate">×4</button>
-            <button type="button" class="gcard-slot-pill btn-add-slot" aria-label="${selected ? 'Card ' + esc(card.num) + ' in Slot ' + (slotIdx + 1) + ', click to assign next slot' : 'Add Card ' + esc(card.num) + ' to custom 4-card sheet'}">${selected ? 'SLOT ' + (slotIdx + 1) : '+ Mix'}</button>
+            <button type="button" class="btn btn-xs btn-fill4" aria-label="×4 — Fill all 4 custom slots with Card ${esc(card.num)}: ${esc(card.title)}" title="Fill all 4 custom slots with this plate">×4</button>
+            <button type="button" class="gcard-slot-pill btn-add-slot" aria-label="${selected ? 'Slot ' + (slotIdx + 1) + ' — Card ' + esc(card.num) + ', click to assign next slot' : 'Mix — add Card ' + esc(card.num) + ' to custom 4-card sheet'}">${selected ? 'SLOT ' + (slotIdx + 1) : '+ Mix'}</button>
           </span>
         </div>
       `;

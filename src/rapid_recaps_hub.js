@@ -352,7 +352,7 @@ export function renderRapidRecapsHub(options = {}) {
               >
                 Course
               </a>
-              <button type="button" class="recaps-btn" data-recap-copy="${esc(d.unitId)}" aria-label="Copy share link for ${esc(d.title)}">
+              <button type="button" class="recaps-btn" data-recap-copy="${esc(d.unitId)}" aria-label="Copy Link for ${esc(d.title)}">
                 <i class="fa-solid fa-link" aria-hidden="true"></i> <span>Copy Link</span>
               </button>
               ${pdfPills.join('')}
