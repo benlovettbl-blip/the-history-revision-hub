@@ -178,7 +178,7 @@ function buildCoverPrompt(meta) {
 Inspect the ENTIRE wrap cover visually (left = back cover, centre = spine, right = front cover) and report ONLY genuine defects. Do NOT praise or pad.
 
 Check strictly for:
-1. Front cover: crisp title/subtitle alignment, zero clipped text/badges, nominative "For Edexcel..." phrasing (never "Official Edexcel"), zero forbidden strings ("Meoncross", "Blurt", "KT1/KT2/KT3", "The History Department").
+1. Front cover: crisp title/subtitle alignment, zero clipped text/badges, nominative "For Edexcel..." phrasing (never "Official Edexcel"), zero forbidden strings (any specific real-world school name, "Blurt", "KT1/KT2/KT3", "The History Department").
 2. Spine: if unlettered, confirm clean centred colour strip; if lettered, confirm legible text with safe margins inside the spine fold guides.
 3. Back cover: typo/grammar errors, clean readable bullets, pure white empty ISBN barcode box free of overlapping text/borders, disclaimer cleanly above bottom trim margin.
 4. Images & colours: no stretched/pixelated/severely cropped faces, zero watermarks, consistent palette.
@@ -214,7 +214,7 @@ Flag ONLY genuine defects across:
 3. caption_photo_conflict: caption describes a different person, event, location, or year than what the photograph/map visibly shows.
 4. typo_or_grammar: genuine spelling typos, British English errors (e.g. US -ize/-or), duplicated words, punctuation errors, broken characters/mojibake, wrong page cross-references (e.g. "see p. 99").
 5. historical_fact_error: wrong dates, wrong names, events outside ${meta.dateWindow} mislabelled, wrong treaty/resolution numbers, factual errors in captions/bullets/timelines.
-6. school_brand_leak: ANY mention of "Meoncross", "The History Department", teacher surnames, "@meoncross", or "Official Edexcel".
+6. school_brand_leak: ANY mention of a specific real-world school name, "The History Department", teacher surnames, private school email domains, or "Official Edexcel".
 7. qr_or_margin: blurry/tiny/cropped QR codes, missing captions, illegible tiny font (<6.5pt), misaligned fore-edge strips.
 
 Return ONLY valid JSON matching this schema:

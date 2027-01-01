@@ -30,6 +30,227 @@ let currentResults = [];
 let selectedResultIndex = -1;
 let searchDebounceTimer = null;
 let isHydratingFullDb = false;
+let semanticConceptData = null;
+let semanticConceptPromise = null;
+let currentSemanticItems = [];
+
+function loadSemanticConceptIndex() {
+  if (semanticConceptData) return Promise.resolve(semanticConceptData);
+  if (semanticConceptPromise) return semanticConceptPromise;
+  semanticConceptPromise = fetch('/data/semantic_search_concepts.json', { credentials: 'same-origin' })
+    .then((res) => (res.ok ? res.json() : null))
+    .then((json) => {
+      if (json && Array.isArray(json.concepts)) {
+        semanticConceptData = json;
+      }
+      return semanticConceptData;
+    })
+    .catch(() => null);
+  return semanticConceptPromise;
+}
+
+function getSearchSafeguardContext() {
+  const activeUnit = getActiveUnitId();
+  const unlockAllStages =
+    typeof window !== 'undefined' && window.__hhSearchUnlockAllStages === true;
+  const urlParams =
+    typeof window !== 'undefined' ? new URLSearchParams(window.location.search) : null;
+  let hasKs1SessionPortal = false;
+  let hasKs2SessionPortal = false;
+  try {
+    hasKs1SessionPortal =
+      typeof sessionStorage !== 'undefined' && sessionStorage.getItem('hh_portal') === 'ks1';
+    hasKs2SessionPortal =
+      typeof sessionStorage !== 'undefined' && sessionStorage.getItem('hh_portal') === 'ks2';
+  } catch (_) {}
+  const isKs1Portal =
+    !unlockAllStages &&
+    (hasKs1SessionPortal || Boolean(urlParams && urlParams.get('portal') === 'ks1'));
+  const isKs2Portal =
+    !isKs1Portal &&
+    !unlockAllStages &&
+    (hasKs2SessionPortal || Boolean(urlParams && urlParams.get('portal') === 'ks2'));
+  const isKs1 = !unlockAllStages && (isKs1ActiveContext(activeUnit) || isKs1Portal);
+  const isKs2 = !isKs1 && !unlockAllStages && (isKs2ActiveContext(activeUnit) || isKs2Portal);
+  const isLocked = Boolean(
+    urlParams &&
+      (urlParams.get('locked') === 'true' ||
+        urlParams.get('mode') === 'pupil' ||
+        urlParams.get('safeguard') === 'true'),
+  );
+  return { activeUnit, isKs1, isKs2, isLocked };
+}
+
+function itemPassesSemanticFences(hit, { activeUnit, isKs1, isKs2, isLocked }, stageFilter = 'all') {
+  if (!hit || isKs1) return false;
+  if (hit.u && !isUnitAllowedForSchool(hit.u)) return false;
+  if (isLocked && activeUnit && hit.u && hit.u !== activeUnit) return false;
+  if (isKs2) {
+    const okSrc = (hit.k === 'src' || hit.k === 'les') && isKs2UnitId(hit.u);
+    const okGal = hit.k === 'gal' && hit.ks2Safe === true && (!hit.u || isKs2UnitId(hit.u));
+    if (!okSrc && !okGal) return false;
+  }
+  if (stageFilter === 'this_unit') {
+    if (!activeUnit || hit.u !== activeUnit) return false;
+  } else if (stageFilter && stageFilter !== 'all') {
+    const ksMap = { 'Key Stage 2': 'KS2', 'Key Stage 3': 'KS3', GCSE: 'GCSE' };
+    const want = ksMap[stageFilter];
+    if (want && hit.ks && hit.ks !== want) return false;
+    if (want && !hit.ks && hit.k !== 'gal' && hit.k !== 'mus' && hit.k !== 'ww') return false;
+  }
+  return true;
+}
+
+function matchSemanticConcepts(query, ctx, stageFilter = 'all', maxItems = 6) {
+  if (!semanticConceptData || !Array.isArray(semanticConceptData.concepts)) return { label: '', items: [] };
+  if (ctx.isKs1 || !query || query.trim().length < 3) return { label: '', items: [] };
+
+  const q = normalizeSearchText(query).trim();
+  const qTokens = q
+    .split(/\s+/)
+    .filter((t) => t.length >= 3 && !SEARCH_STOPWORDS.has(t));
+
+  const scoredConcepts = [];
+  for (const c of semanticConceptData.concepts) {
+    const pool = ctx.isKs2 ? c.ks2Hits || [] : c.allHits || [];
+    if (!pool.length) continue;
+
+    let bestScore = 0;
+    const labelNorm = normalizeSearchText(c.label || '');
+    const candidates = [labelNorm, ...(c.aliases || []).map((a) => normalizeSearchText(a))];
+
+    for (const alias of candidates) {
+      if (!alias) continue;
+      if (q === alias) {
+        bestScore = Math.max(bestScore, 100);
+      } else if (alias.length >= 4 && q.includes(alias)) {
+        bestScore = Math.max(bestScore, 84);
+      } else if (q.length >= 4 && alias.includes(q)) {
+        bestScore = Math.max(bestScore, 72);
+      } else {
+        for (const tok of qTokens) {
+          if (tok.length >= 4 && alias.includes(tok)) {
+            bestScore = Math.max(bestScore, 52);
+          } else if (tok.length >= 5 && alias.length >= 5 && !alias.includes(' ')) {
+            if (
+              Math.abs(tok.length - alias.length) <= 1 &&
+              (tok[0] === alias[0] || (tok[0] === alias[1] && tok[1] === alias[0])) &&
+              damerauLevenshtein(tok, alias) === 1
+            ) {
+              bestScore = Math.max(bestScore, 64);
+            }
+          }
+        }
+      }
+    }
+
+    if (bestScore > 0) {
+      scoredConcepts.push({ c, bestScore, pool });
+    }
+  }
+
+  scoredConcepts.sort((a, b) => b.bestScore - a.bestScore);
+  const topConcepts = scoredConcepts.slice(0, 2);
+  if (!topConcepts.length) return { label: '', items: [], bestScore: 0 };
+
+  const seen = new Set();
+  const items = [];
+  for (const tc of topConcepts) {
+    for (const hit of tc.pool) {
+      if (items.length >= maxItems) break;
+      if (!itemPassesSemanticFences(hit, ctx, stageFilter)) continue;
+      const key = `${hit.k}:${hit.u || ''}:${hit.li ?? ''}:${hit.t}`;
+      if (seen.has(key)) continue;
+      seen.add(key);
+      items.push({ ...hit, conceptLabel: tc.c.label });
+    }
+  }
+  return { label: topConcepts[0].c.label, items, bestScore: topConcepts[0].bestScore };
+}
+
+function getSemanticNeighborsForLexicalHits(results, ctx, maxItems = 3) {
+  if (!semanticConceptData || !semanticConceptData.lessonRelated || ctx.isKs1 || !results.length) {
+    return [];
+  }
+  const seen = new Set();
+  const out = [];
+  const topLessons = results
+    .filter((r) => r.unitId && typeof r.lessonIndex === 'number')
+    .slice(0, 3);
+  for (const r of topLessons) {
+    const bucket = semanticConceptData.lessonRelated[`${r.unitId}::${r.lessonIndex}`];
+    if (!bucket) continue;
+    const list = ctx.isKs2 ? bucket.ks2 || [] : bucket.all || [];
+    for (const hit of list) {
+      if (out.length >= maxItems) break;
+      if (!itemPassesSemanticFences(hit, ctx, 'all')) continue;
+      const key = `${hit.k}:${hit.href || hit.t}`;
+      if (seen.has(key)) continue;
+      seen.add(key);
+      out.push({ ...hit });
+    }
+  }
+  return out;
+}
+
+function renderSemanticItemHTML(item, idx) {
+  const metaMap = {
+    les: { label: 'Lesson', icon: 'fa-book-open', cls: 'is-lesson' },
+    src: { label: 'Source', icon: 'fa-scroll', cls: 'is-source' },
+    gal: { label: 'Gallery', icon: 'fa-palette', cls: 'is-gallery' },
+    mus: { label: 'Museum', icon: 'fa-landmark', cls: 'is-museum' },
+    ww: { label: "Who's Who", icon: 'fa-headphones', cls: 'is-whoswho' },
+  };
+  const m = metaMap[item.k] || metaMap.src;
+  const sub = item.sub || (item.conceptLabel ? `Related to ${item.conceptLabel}` : '');
+  return `
+    <button type="button" class="search-semantic-item ${m.cls}" data-semantic-index="${idx}">
+      <span class="search-semantic-icon"><i class="fa-solid ${m.icon}"></i></span>
+      <span class="search-semantic-body">
+        <span class="search-semantic-title">${escapeHtml(item.t)}</span>
+        ${sub ? `<span class="search-semantic-sub">${escapeHtml(sub)}</span>` : ''}
+      </span>
+      <span class="search-type-tag ${m.cls}">${escapeHtml(m.label)}</span>
+    </button>
+  `;
+}
+
+function renderSemanticSectionHTML(heading, badgeText, items) {
+  if (!items || !items.length) return '';
+  currentSemanticItems = items;
+  return `
+    <div class="search-semantic-section">
+      <div class="search-semantic-header">
+        <span><i class="fa-solid fa-diagram-project"></i> ${escapeHtml(heading)}</span>
+        ${badgeText ? `<span class="search-concept-pill">${escapeHtml(badgeText)}</span>` : ''}
+      </div>
+      <div class="search-semantic-list">
+        ${items.map((it, idx) => renderSemanticItemHTML(it, idx)).join('')}
+      </div>
+    </div>
+  `;
+}
+
+function selectSemanticItem(item) {
+  if (!item) return;
+  closeKeywordSearch();
+  const input = document.getElementById('keyword-search-input');
+  const termToSave = (input?.value || item.t || '').trim();
+  if (termToSave) saveRecentSearch(termToSave);
+
+  if (item.k === 'les' || item.k === 'src') {
+    if (typeof window.switchView === 'function' && item.u) {
+      window.switchView('lessons', item.u, false, { lessonIndex: item.li || 0 });
+      if (item.t && item.k === 'src') {
+        highlightTargetKeywordInLesson(item.t);
+      }
+    }
+    return;
+  }
+  if (item.href) {
+    window.location.assign(item.href);
+  }
+}
 
 const RECENT_SEARCHES_KEY = 'hh_recent_searches_v1';
 
@@ -1520,6 +1741,16 @@ function ensureModalDOM() {
       return;
     }
 
+    // 4b. Semantic Concept / Related Archive Item Click
+    const semItemEl = e.target.closest('.search-semantic-item');
+    if (semItemEl) {
+      const idx = parseInt(semItemEl.getAttribute('data-semantic-index'), 10);
+      if (!isNaN(idx) && currentSemanticItems[idx]) {
+        selectSemanticItem(currentSemanticItems[idx]);
+      }
+      return;
+    }
+
     // 5. Quick tag clicks from default discovery state
     const quickTag = e.target.closest('.search-quick-tag');
     if (quickTag) {
@@ -1599,6 +1830,7 @@ function renderSearchResults(query = '') {
     applyFilterCounts(null);
     selectedResultIndex = -1;
     currentResults = [];
+    currentSemanticItems = [];
     container.innerHTML = getDiscoverySuggestionsHTML();
     return;
   }
@@ -1613,9 +1845,34 @@ function renderSearchResults(query = '') {
 
   applyFilterCounts(counts);
 
+  const semCtx = getSearchSafeguardContext();
+  const conceptMatch = matchSemanticConcepts(trimmed, semCtx, activeStageFilter, 6);
+  const semanticItems =
+    conceptMatch.items.length > 0
+      ? conceptMatch.items
+      : results.length > 0 && activeFilter === 'all'
+        ? getSemanticNeighborsForLexicalHits(results, semCtx, 3)
+        : [];
+  const semanticHeading =
+    conceptMatch.items.length > 0 ? `Concept: ${conceptMatch.label}` : 'Related Archive & Audio';
+  const semanticBadge = conceptMatch.items.length > 0 ? 'Semantic Match' : '';
+  const showSemanticFirst = conceptMatch.items.length > 0 && (conceptMatch.bestScore || 0) >= 80;
+  currentSemanticItems = [];
+
   if (results.length === 0) {
     currentResults = [];
     selectedResultIndex = -1;
+    if (semanticItems.length > 0 && activeFilter === 'all') {
+      container.innerHTML = `
+        <div class="search-semantic-rescue">
+          <div class="search-semantic-rescue-note">
+            No exact keyword match for “<strong>${escapeHtml(trimmed)}</strong>” — showing conceptual matches across HistoryStep.
+          </div>
+          ${renderSemanticSectionHTML(semanticHeading, semanticBadge, semanticItems)}
+        </div>
+      `;
+      return;
+    }
     if (isHydratingFullDb) {
       container.innerHTML = `
         <div class="search-empty-state">
@@ -1631,6 +1888,7 @@ function renderSearchResults(query = '') {
     const isKs2SafeEmpty = isKs2ActiveContext(getActiveUnitId());
     const canExpandAll =
       !isKs2SafeEmpty &&
+      !semCtx.isKs1 &&
       typeof window !== 'undefined' &&
       !window.__isFullDbHydrated &&
       typeof window.ensureFullDatabaseLoaded === 'function';
@@ -1668,17 +1926,40 @@ function renderSearchResults(query = '') {
       ? `Top ${results.length}${totalMatching > results.length ? ` of ${totalMatching}` : ''} matches`
       : `${totalMatching} match${totalMatching === 1 ? '' : 'es'}`;
 
-  container.innerHTML = `
-    <div class="search-results-group">
-      <div class="search-group-header">
-        <span>${headerLabel}</span>
-        ${activeStageFilter === 'this_unit' ? '<span class="search-group-scope">This Unit only</span>' : ''}
+  const semanticSectionHtml =
+    activeFilter === 'all' && semanticItems.length > 0
+      ? renderSemanticSectionHTML(
+          semanticHeading,
+          semanticBadge,
+          showSemanticFirst ? semanticItems.slice(0, 4) : semanticItems,
+        )
+      : '';
+
+  container.innerHTML = showSemanticFirst
+    ? `
+      ${semanticSectionHtml}
+      <div class="search-results-group search-results-group-after-semantic">
+        <div class="search-group-header">
+          <span>${headerLabel}</span>
+          ${activeStageFilter === 'this_unit' ? '<span class="search-group-scope">This Unit only</span>' : ''}
+        </div>
+        <div class="search-group-list">
+          ${results.map((item, idx) => renderResultItemHTML(item, idx, trimmed)).join('')}
+        </div>
       </div>
-      <div class="search-group-list">
-        ${results.map((item, idx) => renderResultItemHTML(item, idx, trimmed)).join('')}
+    `
+    : `
+      <div class="search-results-group">
+        <div class="search-group-header">
+          <span>${headerLabel}</span>
+          ${activeStageFilter === 'this_unit' ? '<span class="search-group-scope">This Unit only</span>' : ''}
+        </div>
+        <div class="search-group-list">
+          ${results.map((item, idx) => renderResultItemHTML(item, idx, trimmed)).join('')}
+        </div>
       </div>
-    </div>
-  `;
+      ${semanticSectionHtml}
+    `;
 
   const firstItem = container.querySelector('.search-result-item');
   if (firstItem) {
@@ -1864,6 +2145,32 @@ function getDiscoverySuggestionsHTML() {
     `;
   }
 
+  const semCtxDisc = getSearchSafeguardContext();
+  const conceptTerms = semCtxDisc.isKs1
+    ? []
+    : semCtxDisc.isKs2
+      ? ['Daily Life', 'Rulers & Pharaohs', 'Inventions', 'Invaders & Settlers']
+      : ['Propaganda', 'Resistance', 'Public Health', 'Turning Points'];
+  const conceptsHtml = conceptTerms.length
+    ? `
+      <div class="search-discovery-title search-discovery-concepts-title">
+        <i class="fa-solid fa-diagram-project"></i> Explore by Concept
+      </div>
+      <div class="search-concept-chips">
+        ${conceptTerms
+          .map(
+            (term) => `
+          <button type="button" class="search-quick-tag search-concept-chip" data-term="${escapeHtml(term)}">
+            <i class="fa-solid fa-wand-magic-sparkles"></i>
+            <span class="quick-tag-term">${escapeHtml(term)}</span>
+          </button>
+        `,
+          )
+          .join('')}
+      </div>
+    `
+    : '';
+
   return `
     <div class="search-discovery-box">
       ${recentHtml}
@@ -1882,6 +2189,7 @@ function getDiscoverySuggestionsHTML() {
           )
           .join('')}
       </div>
+      ${conceptsHtml}
     </div>
   `;
 }
@@ -2184,6 +2492,15 @@ export function openKeywordSearch(initialQuery = '') {
           }
         });
     }
+  }
+
+  // Lazy-load zero-cost semantic concept index once on first modal open
+  if (!semanticConceptData && !ks1Safeguard) {
+    loadSemanticConceptIndex().then((loaded) => {
+      if (loaded && modal.open && input.value.trim()) {
+        renderSearchResults(input.value);
+      }
+    });
   }
 
   renderSearchResults(input.value);

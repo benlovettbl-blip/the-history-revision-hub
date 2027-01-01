@@ -4531,31 +4531,31 @@ export default {
           "tariff": "Primary Source Enquiry • Content, Context & Provenance (2 Paragraphs • 12 mins)",
           "title": "Primary Source Enquiry • Content, Context & Provenance (2 Paragraphs • 12 mins)",
           "badge": "FORENSIC SOURCE EVALUATION",
-          "question": "Study Sources A and B. How useful are Sources A and B for an enquiry into living conditions and physical confinement in the Warsaw Ghetto? Explain your answer using Sources A and B and your knowledge of the historical context.",
+          "question": "Study Sources D and E. How useful are Sources D and E for an enquiry into living conditions and physical confinement in the Warsaw Ghetto? Explain your answer using Sources D and E and your knowledge of the historical context.",
           "hints": [
-            "Source A (Mary Berg Diary): Analyse evidence of starvation rations (180 calories/day), claustrophobic brick boundary walls, and secret underground classes.",
-            "Source B (Emanuel Ringelblum Oneg Shabbat Archive): Examine the underground reports buried in aluminium milk cans documenting typhus mortality and child food smugglers.",
-            "Synthesis: Explain how together they provide both visceral personal experience and systematic secret historical evidence free from Nazi censorship."
+            "Source D (1941 Forced Labour & Diary Extract): Analyse evidence of starvation rations (180 calories/day), newspaper-wrapped corpses, and child food smugglers under German fire.",
+            "Source E (Oneg Shabbat Aluminium Milk Can & David Graber’s Testament, 1942): Examine why Emanuel Ringelblum’s underground archive buried secretly in Warsaw is vital evidence free from Nazi censorship.",
+            "Synthesis: Explain how together they combine immediate eyewitness suffering with systematic secret historical records."
           ],
           "scaffolding": {
             "structure_strip": [
               {
-                "col": "Paragraph 1: Source A (Mary Berg’s Secret Diary)",
-                "prompt": "Explain what sixteen-year-old Mary Berg’s diary reveals about brick walls, 180-calorie starvation rations, and secret cellar classes inside the Warsaw Ghetto [3.1, 3.2]."
+                "col": "Paragraph 1: Source D (1941 Ghetto Diary Extract)",
+                "prompt": "Explain what the 1941 Warsaw Ghetto diary extract reveals about 180-calorie starvation rations, forced labour, and child food smugglers [3.1, 3.2]."
               },
               {
-                "col": "Paragraph 2: Source B (Oneg Shabbat Archive) & Combined Value",
-                "prompt": "Explain why Emanuel Ringelblum’s secret Oneg Shabbat archive buried in milk cans is so reliable on typhus and smuggling, and sum up both sources’ value [3.4, 3.5]."
+                "col": "Paragraph 2: Source E (Oneg Shabbat Archive) & Combined Value",
+                "prompt": "Explain why Emanuel Ringelblum’s secret Oneg Shabbat archive (buried in 1942–43 in tin boxes and aluminium milk cans) is reliable evidence, and sum up both sources’ value [3.4, 3.5]."
               }
             ],
             "sentence_starters": [
-              "Source A is useful because it shows...",
+              "Source D is useful because it shows...",
               "This matches what we know about the time, when...",
-              "Source B is also useful because...",
+              "Source E is also useful because...",
               "Taken together, both sources show..."
             ],
             "connective_bank": [
-              "Source A shows...",
+              "Source D shows...",
               "From my knowledge...",
               "In contrast...",
               "Because of its origin...",
@@ -4573,27 +4573,27 @@ export default {
               "aluminium milk cans",
               "spiritual resistance"
             ],
-            "oracy_prompt": "Quiet partner check: note one detail from Mary Berg’s diary and one from the Oneg Shabbat archive."
+            "oracy_prompt": "Quiet partner check: note one detail from Source D’s diary extract and one from Source E’s Oneg Shabbat archive."
           },
-          "model_answer": "Mary Berg’s secret diary (Source A) is very useful because, as a young eyewitness inside Warsaw, she records the daily terror of \"180 calories a day\" of sawdust bread and children slipping through wall cracks to survive. This matches wider conditions in the 1.3-square-mile walled ghetto, where over 450,000 people were crowded behind a 3-metre brick wall and over 80,000 died of starvation and typhus, though her diary only covers what she personally witnessed.\n\nEmanuel Ringelblum’s Oneg Shabbat archive (Source B) is even stronger because his team systematically collected diaries, ration cards, and death reports, burying them in sealed milk cans in August 1942 free from Nazi censorship to preserve the full truth of ghetto life.",
+          "model_answer": "The 1941 Warsaw Ghetto diary extract (Source D) is very useful because, as an eyewitness record inside Warsaw, it captures the daily terror of \"180 calories a day\" of sawdust bread and children slipping through wall cracks to survive. This matches wider conditions in the 1.3-square-mile walled ghetto, where over 450,000 people were crowded behind a 3-metre brick wall and over 80,000 died of starvation and typhus, though one diary only covers what its writer personally witnessed. Emanuel Ringelblum’s Oneg Shabbat archive (Source E) is even stronger because his team systematically gathered diaries, ration cards, and death reports, burying caches in tin boxes (August 1942) and aluminium milk cans (February 1943) free from Nazi censorship to preserve the full truth of ghetto life.",
           "topic": "Primary Source Enquiry • Content, Context & Provenance (2 Paragraphs • 12 mins)",
           "model_tiers": {
             "tier_building": {
               "title": "Building",
               "level": "Partial Understanding",
-              "text": "Source A is useful because Mary Berg writes that Jewish families only got 180 calories a day and children had to smuggle potatoes through cracks in the wall. Source B is also useful because Ringelblum’s group buried diaries and reports in milk cans to show the truth.",
+              "text": "Source D is useful because the 1941 diary extract shows Jewish families only got 180 calories a day and children had to smuggle potatoes through cracks in the wall. Source E is also useful because Emanuel Ringelblum’s group buried diaries and reports in sealed milk cans to preserve the truth.",
               "verdict": "Picks out accurate details from both sources, but needs contextual facts on the Warsaw Ghetto and comments on each source’s strengths and limits."
             },
             "tier_developing": {
               "title": "Developing",
               "level": "Clear Understanding",
-              "text": "Mary Berg’s diary (Source A) is useful because it describes life inside the Warsaw Ghetto at the time, such as tiny 180-calorie rations of sawdust bread and young children risking German gunfire to smuggle food through drainpipes. The Oneg Shabbat archive (Source B) is also useful because Emanuel Ringelblum’s team hid records in milk cans without Nazi censorship, though Mary Berg only saw what happened around her own street.",
+              "text": "The 1941 diary extract (Source D) is useful because it describes life inside the Warsaw Ghetto at the time, such as tiny 180-calorie rations of sawdust bread and young children risking German gunfire to smuggle food through drainpipes. The Oneg Shabbat archive (Source E) is also useful because Emanuel Ringelblum’s team hid records in sealed containers without Nazi censorship, though the diary only shows what one writer saw nearby.",
               "verdict": "Explains what both sources show and begins to weigh reliability and scope. Adding exact ghetto figures (450,000 people, 1.3 square miles, 80,000 dead) elevates it to Top Model."
             },
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "Mary Berg’s secret diary (Source A) is very useful because, as a young eyewitness inside Warsaw, she records the daily terror of \"180 calories a day\" of sawdust bread and children slipping through wall cracks to survive. This matches wider conditions in the 1.3-square-mile walled ghetto, where over 450,000 people were crowded behind a 3-metre brick wall and over 80,000 died of starvation and typhus, though her diary only covers what she personally witnessed. Emanuel Ringelblum’s Oneg Shabbat archive (Source B) is even stronger because his team systematically collected diaries, ration cards, and death reports, burying them in sealed milk cans in August 1942 free from Nazi censorship to preserve the full truth of ghetto life.",
+              "text": "The 1941 Warsaw Ghetto diary extract (Source D) is very useful because, as an eyewitness record inside Warsaw, it captures the daily terror of \"180 calories a day\" of sawdust bread and children slipping through wall cracks to survive. This matches wider conditions in the 1.3-square-mile walled ghetto, where over 450,000 people were crowded behind a 3-metre brick wall and over 80,000 died of starvation and typhus, though one diary only covers what its writer personally witnessed. Emanuel Ringelblum’s Oneg Shabbat archive (Source E) is even stronger because his team systematically gathered diaries, ration cards, and death reports, burying caches in tin boxes (August 1942) and aluminium milk cans (February 1943) free from Nazi censorship to preserve the full truth of ghetto life.",
               "verdict": "Balances source details, provenance strengths and limits, and exact contextual figures (450,000 trapped, 1.3 square miles, 80,000 deaths) in two concise paragraphs."
             }
           },

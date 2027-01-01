@@ -11484,6 +11484,188 @@ dialog.search-modal-backdrop::backdrop {
   color: #0369a1;
 }
 
+.search-type-tag.is-gallery {
+  background: #fdf2f8;
+  color: #be185d;
+}
+
+.search-type-tag.is-museum {
+  background: #ecfeff;
+  color: #0e7490;
+}
+
+.search-type-tag.is-whoswho {
+  background: #eef2ff;
+  color: #4338ca;
+}
+
+/* Semantic Concept Matches & Related Archive Strip */
+.search-semantic-section {
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px dashed var(--border-glass, #cbd5e1);
+}
+
+.search-semantic-rescue .search-semantic-section,
+.search-semantic-section:first-child {
+  margin-top: 0;
+  padding-top: 2px;
+  border-top: none;
+  margin-bottom: 12px;
+  padding-bottom: 10px;
+  border-bottom: 1px dashed var(--border-glass, #cbd5e1);
+}
+
+.search-semantic-rescue-note {
+  font-size: 0.8rem;
+  color: var(--text-muted, #475569);
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 9px;
+  padding: 8px 12px;
+  margin-bottom: 10px;
+}
+
+.search-semantic-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 0.7rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #1e3a5f;
+  padding: 2px 6px 6px 6px;
+}
+
+.search-concept-pill {
+  font-size: 0.63rem;
+  font-weight: 700;
+  text-transform: none;
+  letter-spacing: 0.01em;
+  color: #0f766e;
+  background: #ccfbf1;
+  border: 1px solid #99f6e4;
+  padding: 1px 7px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.search-semantic-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.search-semantic-item {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 11px;
+  border-radius: 10px;
+  border: 1px solid #e2e8f0;
+  background: #f8fafc;
+  cursor: pointer;
+  text-align: left;
+  font-family: inherit;
+  transition: background 0.12s ease, border-color 0.12s ease;
+}
+
+.search-semantic-item:hover {
+  background: #eff6ff;
+  border-color: #93c5fd;
+}
+
+.search-semantic-icon {
+  width: 28px;
+  height: 28px;
+  border-radius: 7px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.78rem;
+  flex-shrink: 0;
+  background: #e2e8f0;
+  color: #1e293b;
+}
+
+.search-semantic-item.is-lesson .search-semantic-icon { background: #eff6ff; color: #1d4ed8; }
+.search-semantic-item.is-source .search-semantic-icon { background: #ffedd5; color: #c2410c; }
+.search-semantic-item.is-gallery .search-semantic-icon { background: #fdf2f8; color: #be185d; }
+.search-semantic-item.is-museum .search-semantic-icon { background: #ecfeff; color: #0e7490; }
+.search-semantic-item.is-whoswho .search-semantic-icon { background: #eef2ff; color: #4338ca; }
+
+.search-semantic-body {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.search-semantic-title {
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--text-main, #0f172a);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.search-semantic-sub {
+  font-size: 0.72rem;
+  color: var(--text-muted, #64748b);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.search-discovery-concepts-title {
+  margin-top: 12px;
+}
+
+.search-concept-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.search-concept-chip {
+  background: #f0fdfa;
+  border-color: #99f6e4;
+}
+
+.search-concept-chip i {
+  color: #0f766e;
+}
+
+.search-concept-chip:hover {
+  background: #ccfbf1;
+  border-color: #14b8a6;
+}
+
+@media (max-width: 640px) {
+  .search-semantic-header {
+    flex-wrap: wrap;
+    gap: 4px;
+  }
+  .search-semantic-item {
+    padding: 8px 9px;
+    gap: 8px;
+  }
+  .search-semantic-title {
+    white-space: normal;
+    line-height: 1.25;
+  }
+  .search-semantic-sub {
+    white-space: normal;
+    line-height: 1.25;
+  }
+}
+
 .search-result-snippet {
   font-size: 0.78rem;
   color: var(--text-muted, #475569);

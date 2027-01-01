@@ -44,6 +44,9 @@
 | Compile Wide Kindle EPUB3 & A+ Packs | `node scripts/generate_kdp_ebook.mjs` & `node scripts/generate_kdp_ebook_aplus_pack.mjs` |
 | KDP Exam Authenticity & Commercial Rights Gates | `node scripts/audit_kdp_exam_authenticity.cjs --all` & `node scripts/audit_kdp_commercial_rights.cjs --scan-all-kdp` |
 | KDP Vision PDF Proofreader (read-only pre-upload) | `node scripts/audit_kdp_book_vision.mjs --book=<cme|cold_war|medicine|all>` |
+| School-Print PDF Vision Proofreader (read-only batch) | `node scripts/audit_school_pdfs_vision.mjs [--group=all|textbooks|workbooks|mocks]` |
+| Semantic Concept Search Index (`£0.00` cached vectors) | `node scripts/build_semantic_search_concepts.mjs` |
+| KS3 Double-Blind Model Standardisation | `node scripts/run_ks3_blind_standardisation.mjs` |
 | YouTube Analytics & Scheduled Uploads | `node scripts/upload_youtube_api.mjs --analytics` *(always `--dry-run` before upload)* |
 
 ## 5. Quality, Pre-Commit, Release & Parallel Workflow

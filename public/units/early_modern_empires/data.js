@@ -1677,7 +1677,7 @@ export default {
             },
             "tier_developing": {
               "title": "Developing",
-              "text": "Mughal India was significant because Akbar used Sulh-i-kul and Todar Mal’s taxes to unite Hindus and Muslims, and Nur Jahan ruled through farmans and coins. Its workshops in Dhaka and Surat produced a quarter of world output and funded the Taj Mahal.",
+              "text": "Mughal India was significant because Akbar used Sulh-i-kul and Todar Mal’s taxes to unite Hindus and Muslims, and Nur Jahan ruled through farmans and coins. Across its cities and workshops such as Dhaka and Surat, the empire produced roughly a quarter of world output and funded the Taj Mahal.",
               "level": "Developing · Expected",
               "verdict": "Explains Mughal significance using dated proof—Sulh-i-kul, jizya abolition (1564), Nur Jahan’s coins, and Indian textile exports."
             },
