@@ -235,6 +235,34 @@
                 autocomplete="organization"
               />
             </div>
+
+            <div class="setting-field setting-field-logo">
+              <span class="setting-label" id="lbl-school-logo">School Logo (Back, Local Only)</span>
+              <div class="logo-control-row">
+                <input
+                  type="file"
+                  id="input-school-logo"
+                  accept="image/png,image/jpeg,image/webp"
+                  class="visually-hidden"
+                  aria-labelledby="lbl-school-logo"
+                />
+                <button type="button" class="btn btn-sm" id="btn-upload-logo">
+                  + School Logo
+                </button>
+                <div class="logo-preview-chip" id="logo-preview-chip" hidden>
+                  <img id="logo-preview-img" src="" alt="School logo preview" />
+                  <button type="button" class="btn btn-xs" id="btn-change-logo">Change</button>
+                  <button
+                    type="button"
+                    class="btn btn-xs btn-danger-ghost"
+                    id="btn-remove-logo"
+                    aria-label="Remove school logo"
+                  >
+                    Remove
+                  </button>
+                </div>
+              </div>
+            </div>
           </div>
 
           <div class="mode-print-hint" id="mode-print-hint" role="note"></div>
@@ -287,9 +315,9 @@
 
         <div class="rights-notice" role="note" aria-label="Privacy and rights summary">
           <strong>Zero student logins, zero tracking, 100% local-only privacy:</strong> your printer
-          settings and optional department header stay purely in your browser (never uploaded or
-          stored online). All 296 plates are verified Public Domain, CC0, expired Crown Copyright,
-          or OGL v3.0 for free non-commercial school use &mdash; see the
+          settings, optional department header, and optional school logo stay purely in your browser
+          (never uploaded or stored online). All 296 plates are verified Public Domain, CC0, expired
+          Crown Copyright, or OGL v3.0 for free non-commercial school use &mdash; see the
           <a href="/master_rights_register.html">Master Rights Register</a>. Rights queries?
           <a href="mailto:contact@historystep.co.uk">contact@historystep.co.uk</a>.
         </div>

@@ -695,6 +695,69 @@ details[open] > .disclosure-summary .disclosure-caret {
   max-width: 300px;
 }
 
+.setting-label {
+  font-size: 0.7rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.055em;
+  color: var(--muted);
+}
+
+.setting-field-logo {
+  flex: 0 0 auto;
+}
+
+.logo-control-row {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 40px;
+}
+
+.btn[hidden] {
+  display: none;
+}
+
+.logo-preview-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 40px;
+  padding: 3px 6px 3px 5px;
+  border: 1px solid var(--border-strong);
+  border-radius: 7px;
+  background: #fcfbf8;
+}
+
+.logo-preview-chip[hidden] {
+  display: none;
+}
+
+.logo-preview-chip img {
+  max-width: 36px;
+  max-height: 28px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  display: block;
+  border-radius: 3px;
+  background: #ffffff;
+  padding: 1px;
+  border: 1px solid #e2e8f0;
+  filter: grayscale(100%) contrast(1.12);
+}
+
+.btn-danger-ghost {
+  color: #991b1b;
+  border-color: #fca5a5;
+  background: #fff5f5;
+}
+
+.btn-danger-ghost:hover {
+  background: #fee2e2;
+  border-color: #f87171;
+}
+
 .seg-group {
   display: inline-flex;
   border: 1px solid #cbd5e1;
@@ -994,6 +1057,30 @@ details[open] > .disclosure-summary .disclosure-caret {
   color: #111111;
 }
 
+.gcard-back-header {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  min-width: 0;
+  margin-bottom: 1px;
+}
+
+.gcard-back-header-text {
+  min-width: 0;
+  flex: 1;
+}
+
+.gcard-back-logo {
+  max-width: 24px;
+  max-height: 16px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  filter: grayscale(100%) contrast(1.12);
+  flex-shrink: 0;
+  display: block;
+}
+
 .gcard-back-note {
   font-family: 'Lora', Georgia, serif;
   font-size: 6.1px;
@@ -1148,7 +1235,8 @@ details[open] > .disclosure-summary .disclosure-caret {
     white-space: normal;
     text-align: center;
   }
-  .setting-field-dept {
+  .setting-field-dept,
+  .setting-field-logo {
     max-width: none;
     flex-basis: 100%;
   }
@@ -1398,6 +1486,16 @@ details[open] > .disclosure-summary .disclosure-caret {
   display: flex;
   align-items: center;
   gap: 2.2mm;
+}
+.pb-logo {
+  max-width: 14mm;
+  max-height: 8.5mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  filter: grayscale(100%) contrast(1.12);
+  flex-shrink: 0;
+  display: block;
 }
 .pb-header-text {
   min-width: 0;

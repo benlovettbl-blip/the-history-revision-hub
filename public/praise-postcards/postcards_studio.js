@@ -1,6 +1,11 @@
 (() => {
   const DEFAULT_DEPARTMENT_NAME = 'The History Department';
   const PREFS_STORAGE_KEY = 'hh_postcards_prefs_v1';
+  const LOGO_STORAGE_KEY = 'hh_postcards_logo_v1';
+  const ALLOWED_LOGO_TYPES = new Set(['image/png', 'image/jpeg', 'image/webp']);
+  const MAX_LOGO_FILE_BYTES = 10 * 1024 * 1024;
+  const MAX_LOGO_DIM_PX = 240;
+  const MAX_LOGO_DATAURL_CHARS = 250000;
   const CLASS_BOOKMARKS_KEY = 'hh_teacher_class_bookmarks_v1';
   const SCHOOL_CACHE_PREFIX = 'hh_school_cfg_cache_v1:';
   const ACTIVE_SLUG_KEY = 'hh_active_school_slug';
@@ -104,6 +109,105 @@
     }
   }
 
+  function isValidLogoDataUrl(val) {
+    return (
+      typeof val === 'string' &&
+      val.length > 32 &&
+      val.length <= MAX_LOGO_DATAURL_CHARS &&
+      /^data:image\/(png|jpeg|webp);base64,[A-Za-z0-9+/=]+$/.test(val)
+    );
+  }
+
+  function readSavedLogo() {
+    try {
+      if (typeof localStorage === 'undefined') return '';
+      const raw = localStorage.getItem(LOGO_STORAGE_KEY) || '';
+      return isValidLogoDataUrl(raw) ? raw : '';
+    } catch {
+      return '';
+    }
+  }
+
+  function saveLogo(dataUrl) {
+    try {
+      if (typeof localStorage === 'undefined') return true;
+      if (!dataUrl) {
+        localStorage.removeItem(LOGO_STORAGE_KEY);
+        return true;
+      }
+      localStorage.setItem(LOGO_STORAGE_KEY, dataUrl);
+      return true;
+    } catch {
+      return false;
+    }
+  }
+
+  function rasterizeLogoFile(file) {
+    return new Promise((resolve, reject) => {
+      if (!file) {
+        reject(new Error('No file selected.'));
+        return;
+      }
+      const mime = String(file.type || '').toLowerCase();
+      if (!ALLOWED_LOGO_TYPES.has(mime)) {
+        reject(new Error('Please choose a PNG, JPG, or WebP logo file (SVG files are not supported).'));
+        return;
+      }
+      if (file.size > MAX_LOGO_FILE_BYTES) {
+        reject(new Error('Logo file is too large (max 10 MB).'));
+        return;
+      }
+
+      const objectUrl = URL.createObjectURL(file);
+      const img = new Image();
+      img.onload = () => {
+        try {
+          const srcW = img.naturalWidth || img.width;
+          const srcH = img.naturalHeight || img.height;
+          if (!srcW || !srcH) {
+            reject(new Error('Could not read image dimensions.'));
+            return;
+          }
+          const scale = Math.min(1, MAX_LOGO_DIM_PX / Math.max(srcW, srcH));
+          const dstW = Math.max(1, Math.round(srcW * scale));
+          const dstH = Math.max(1, Math.round(srcH * scale));
+          const canvas = document.createElement('canvas');
+          canvas.width = dstW;
+          canvas.height = dstH;
+          const ctx = canvas.getContext('2d');
+          if (!ctx) {
+            reject(new Error('Canvas is unavailable in this browser.'));
+            return;
+          }
+          ctx.imageSmoothingEnabled = true;
+          ctx.imageSmoothingQuality = 'high';
+          ctx.clearRect(0, 0, dstW, dstH);
+          ctx.drawImage(img, 0, 0, dstW, dstH);
+
+          let out = canvas.toDataURL('image/png');
+          if (out.length > 160000) {
+            const webp = canvas.toDataURL('image/webp', 0.9);
+            if (isValidLogoDataUrl(webp) && webp.length < out.length) out = webp;
+          }
+          if (!isValidLogoDataUrl(out)) {
+            reject(new Error('Could not optimise logo image for local printing.'));
+            return;
+          }
+          resolve(out);
+        } catch (err) {
+          reject(err);
+        } finally {
+          URL.revokeObjectURL(objectUrl);
+        }
+      };
+      img.onerror = () => {
+        URL.revokeObjectURL(objectUrl);
+        reject(new Error('Could not decode that image file. Try a standard PNG or JPG.'));
+      };
+      img.src = objectUrl;
+    });
+  }
+
   function readActiveSchoolCache() {
     try {
       const params = new URLSearchParams(window.location.search || '');
@@ -178,6 +282,7 @@
       savedPrefs.deptName ||
       cachedDeptName ||
       DEFAULT_DEPARTMENT_NAME,
+    schoolLogo: readSavedLogo(),
     slots: ['01', '02', '03', '04'],
     nextSlotIdx: 0,
   };
@@ -554,8 +659,22 @@
       state.mode === 'hand' ||
       state.duplex === 'long' ||
       state.mono ||
-      getDeptName() !== DEFAULT_DEPARTMENT_NAME
+      getDeptName() !== DEFAULT_DEPARTMENT_NAME ||
+      Boolean(state.schoolLogo)
     );
+  }
+
+  function renderLogoControl() {
+    const uploadBtn = document.getElementById('btn-upload-logo');
+    const chip = document.getElementById('logo-preview-chip');
+    const previewImg = document.getElementById('logo-preview-img');
+    const hasLogo = Boolean(state.schoolLogo);
+    if (uploadBtn) uploadBtn.hidden = hasLogo;
+    if (chip) chip.hidden = !hasLogo;
+    if (previewImg) {
+      if (hasLogo) previewImg.src = state.schoolLogo;
+      else previewImg.removeAttribute('src');
+    }
   }
 
   function renderCommandBar() {
@@ -610,8 +729,9 @@
         if (state.duplex === 'long') mods.push('Long-Edge Flip');
         if (state.mono) mods.push('Mono Fronts');
         if (getDeptName() !== DEFAULT_DEPARTMENT_NAME) mods.push('Custom Header');
+        if (state.schoolLogo) mods.push('School Logo');
         hint.style.display = 'block';
-        hint.innerHTML = `<strong>Custom print settings saved locally (${esc(mods.join(' · '))}):</strong> click <strong>Print All ${pack.cards.length} Cards</strong> to print with these settings. Ready PDFs download in standard Postal Short-Edge colour.`;
+        hint.innerHTML = `<strong>Custom print settings saved locally (${esc(mods.join(' · '))}):</strong> click <strong>Print All ${pack.cards.length} Cards</strong> to print with these settings (or choose <strong>Save as PDF</strong> in your print dialog to email to reprographics). Ready PDFs download in standard Postal Short-Edge colour.`;
       } else {
         hint.style.display = 'none';
         hint.innerHTML = '';
@@ -765,8 +885,13 @@
             </div>`
           : `<div class="gcard-back-pad">
               <div style="display:flex; flex-direction:column;">
-                <div style="font-family:'JetBrains Mono',monospace; font-size:5.1px; font-weight:700; color:#444;">HISTORYSTEP · NO. ${esc(card.num)}</div>
-                <div style="font-family:'Playfair Display',serif; font-size:8.4px; font-weight:700; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;">${esc(getDeptName())}</div>
+                <div class="gcard-back-header">
+                  ${state.schoolLogo ? `<img class="gcard-back-logo" src="${esc(state.schoolLogo)}" alt="" />` : ''}
+                  <div class="gcard-back-header-text">
+                    <div style="font-family:'JetBrains Mono',monospace; font-size:5.1px; font-weight:700; color:#444; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;">HISTORYSTEP · NO. ${esc(card.num)}</div>
+                    <div style="font-family:'Playfair Display',serif; font-size:8.4px; font-weight:700; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;">${esc(getDeptName())}</div>
+                  </div>
+                </div>
                 <div class="gcard-back-line"></div>
                 <div class="gcard-back-line"></div>
                 <div class="gcard-back-line"></div>
@@ -959,6 +1084,7 @@
         <div class="pb-inner">
           <div class="pb-left">
             <div class="pb-header-row">
+              ${state.schoolLogo ? `<img class="pb-logo" src="${esc(state.schoolLogo)}" alt="" />` : ''}
               <div class="pb-header-text">
                 <div class="pb-eyebrow">${esc(eyebrow)}</div>
                 <div class="pb-dept" data-department-name="${esc(getDeptName())}"><span class="school-brand-target">${esc(getDeptName())}</span></div>
@@ -1114,6 +1240,53 @@
       });
     }
 
+    const logoInput = document.getElementById('input-school-logo');
+    const btnUploadLogo = document.getElementById('btn-upload-logo');
+    const btnChangeLogo = document.getElementById('btn-change-logo');
+    const btnRemoveLogo = document.getElementById('btn-remove-logo');
+    const openLogoPicker = () => {
+      if (!logoInput) return;
+      logoInput.value = '';
+      logoInput.click();
+    };
+    if (btnUploadLogo) btnUploadLogo.addEventListener('click', openLogoPicker);
+    if (btnChangeLogo) btnChangeLogo.addEventListener('click', openLogoPicker);
+    if (logoInput) {
+      logoInput.addEventListener('change', async (e) => {
+        const file = e.target.files && e.target.files[0];
+        if (!file) return;
+        try {
+          const dataUrl = await rasterizeLogoFile(file);
+          state.schoolLogo = dataUrl;
+          const stored = saveLogo(dataUrl);
+          renderLogoControl();
+          renderCommandBar();
+          renderGallery();
+          renderPrintSheets('all');
+          toast(
+            stored
+              ? 'School logo added locally for back-card printing. Click Preview Backs to inspect.'
+              : 'School logo added for this session (browser storage full). Click Preview Backs to inspect.',
+          );
+        } catch (err) {
+          toast(err && err.message ? err.message : 'Could not load logo image.');
+        } finally {
+          logoInput.value = '';
+        }
+      });
+    }
+    if (btnRemoveLogo) {
+      btnRemoveLogo.addEventListener('click', () => {
+        state.schoolLogo = '';
+        saveLogo('');
+        renderLogoControl();
+        renderCommandBar();
+        renderGallery();
+        renderPrintSheets('all');
+        toast('School logo removed.');
+      });
+    }
+
     const btnPrintAll = document.getElementById('btn-print-all');
     if (btnPrintAll) {
       btnPrintAll.addEventListener('click', () => {
@@ -1182,6 +1355,7 @@
     }
 
     wireControls();
+    renderLogoControl();
     renderMyUnitsBar();
     renderPackFinder();
     renderCommandBar();
