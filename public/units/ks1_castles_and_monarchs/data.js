@@ -49,7 +49,7 @@ window.ks1_castles_and_monarchs_data = {
       "Myth: \"Kings and queens wear heavy gold crowns all day.\" → Reality: Crowns are worn only on very special state occasions!"
     ],
     "reassurance_title": "Gentle Safeguarding Note (Everyday Castle Life — Zero Gore):",
-    "reassurance_script": "In Year 1 we focus warmly on how real families, cooks, bakers, and children lived inside castles — cozy fireplaces, feasts, music, and shiny crowns!",
+    "reassurance_script": "In Year 1 we focus warmly on how real families, cooks, bakers, and children lived inside castles — cosy fireplaces, feasts, music, and shiny crowns!",
     "object_box_checklist": [
       "1 paper or cardboard crown prop",
       "1 wooden bowl & spoon (castle kitchen hearth)",
@@ -71,7 +71,7 @@ window.ks1_castles_and_monarchs_data = {
     "observation_checks": {
       "WT": "Names one castle part (moat, tower, gatehouse) and spots a king or queen.",
       "EXS": "Explains how castles kept families safe and warm, and compares Elizabeth I/Victoria with today.",
-      "GDS": "Compares stone castles (1066) with bright modern palaces (Windsor/Buckingham) across 900 years."
+      "GDS": "Compares early wooden & stone castles (1066–1070s) with bright modern palaces (Windsor/Buckingham) across 900 years."
     }
   },
   "ks1_print_spec": {
@@ -89,7 +89,7 @@ window.ks1_castles_and_monarchs_data = {
       "pack1_sub": "Print once • Laminate • Cut on dashed lines",
       "sort_cards": [
         [
-          "1066 White Tower",
+          "1070s White Tower",
           "white_tower_london.jpg"
         ],
         [
@@ -117,22 +117,22 @@ window.ks1_castles_and_monarchs_data = {
       "pack2_sub": "Shuffle & put these 4 rulers in order!",
       "sequence_cards": [
         [
-          "1. Edward I (1272)",
+          "Edward I (1272)",
           "Built Conwy stone castle.",
           "edward_i_king.jpg"
         ],
         [
-          "2. Elizabeth I (1558)",
+          "Elizabeth I (1558)",
           "Tudor Queen in pearls.",
           "elizabeth_i_armada.jpg"
         ],
         [
-          "3. Victoria (1837)",
+          "Victoria (1837)",
           "Steam trains & VR postboxes.",
           "queen_victoria_1843.jpg"
         ],
         [
-          "4. Charles III (2022)",
+          "Charles III (2022)",
           "Our King today!",
           "king_charles_iii_portrait.jpg"
         ]
@@ -187,17 +187,17 @@ window.ks1_castles_and_monarchs_data = {
           {
             "image": "white_tower_london.jpg",
             "alt": "White Tower",
-            "label": "stone castle"
+            "label": "old wool embroidery"
           },
           {
             "image": "bayeux_tapestry_real.jpg",
             "alt": "Bayeux Tapestry",
-            "label": "old wool story"
+            "label": "tower guides"
           },
           {
             "image": "tower_of_london_yeoman.jpg",
-            "alt": "Beefeaters",
-            "label": "tower guides"
+            "alt": "Yeoman Warders",
+            "label": "stone castle"
           }
         ],
         "word_bank": [
@@ -1356,8 +1356,8 @@ window.ks1_castles_and_monarchs_data = {
           "title": "The Grand Great Hall",
           "stage_question": "Where did castle families eat and meet?",
           "talk_prompt": "Look high up at the giant wooden beams in this Great Hall!",
-          "text": "The biggest room was the **Great Hall**. Long wood desks sat in rows. Folks ate warm food by glow of wax.",
-          "content": "The biggest room was the **Great Hall**. Long wood desks sat in rows. Folks ate warm food by glow of wax.",
+          "text": "The biggest room was the **Great Hall**. Long wooden trestle tables stood in rows. Folks ate warm food by glow of wax.",
+          "content": "The biggest room was the **Great Hall**. Long wooden trestle tables stood in rows. Folks ate warm food by glow of wax.",
           "image": "/units/ks1_castles_and_monarchs/assets/castle_great_hall.jpg",
           "image_alt": "Winchester Castle Great Hall interior with high timber roof and round table",
           "caption": "Winchester Castle’s Great Hall still has its tall roof and huge Round Table.",
@@ -1394,8 +1394,8 @@ window.ks1_castles_and_monarchs_data = {
           "content": "On big days, guests came to a **feast**! They ate pies, fruit, and bread. Musicians played tunes and jesters told jokes.",
           "image": "/units/ks1_castles_and_monarchs/assets/medieval_feast.jpg",
           "image_alt": "Colourful 15th-century manuscript painting of guests enjoying a medieval feast with a jester",
-          "caption": "A real 500-year-old painting shows joyful music and food at a feast!",
-          "image_caption": "A real 500-year-old painting shows joyful music and food at a feast!",
+          "caption": "A real 500-year-old painting shows a lively royal banquet and feast at a feast!",
+          "image_caption": "A real 500-year-old painting shows a lively royal banquet and feast at a feast!",
           "wide_plate": false,
           "isReversed": false,
           "studio_audio": "/audio/lessons/ks1_castles_and_monarchs/cm_l03_b3.mp3",
@@ -1409,7 +1409,7 @@ window.ks1_castles_and_monarchs_data = {
           "talk_prompt": "Walk heavily on the spot like wearing heavy metal boots!",
           "text": "Guards wore strong suits of **metal armour**. Smiths made each shiny plate. It felt stiff and cold, not soft like socks!",
           "content": "Guards wore strong suits of **metal armour**. Smiths made each shiny plate. It felt stiff and cold, not soft like socks!",
-          "image": "/units/ks1_castles_and_monarchs/assets/medieval_armour.jpg",
+          "image": "/units/ks1_castles_and_monarchs/assets/european_plate_armour_alt.jpg",
           "image_alt": "Museum photograph of medieval mail and plate armour standing cleanly",
           "caption": "Museum armour shows how skilled medieval metalworkers were.",
           "image_caption": "Museum armour shows how skilled medieval metalworkers were.",
@@ -1657,7 +1657,7 @@ window.ks1_castles_and_monarchs_data = {
             "kind": "story",
             "step": 1,
             "heading": "1. The Grand Great Hall",
-            "text": "The biggest room was the **Great Hall**. Long wood desks sat in rows. Folks ate warm food by glow of wax.",
+            "text": "The biggest room was the **Great Hall**. Long wooden trestle tables stood in rows. Folks ate warm food by glow of wax.",
             "caption": "Winchester Castle’s Great Hall still has its tall roof and huge Round Table.",
             "image": "/units/ks1_castles_and_monarchs/assets/castle_great_hall.jpg",
             "wide_plate": false,
@@ -1680,7 +1680,7 @@ window.ks1_castles_and_monarchs_data = {
             "step": 3,
             "heading": "3. Music & Happy Feasts",
             "text": "On big days, guests came to a **feast**! They ate pies, fruit, and bread. Musicians played tunes and jesters told jokes.",
-            "caption": "A real 500-year-old painting shows joyful music and food at a feast!",
+            "caption": "A real 500-year-old painting shows a lively royal banquet and feast at a feast!",
             "image": "/units/ks1_castles_and_monarchs/assets/medieval_feast.jpg",
             "wide_plate": false,
             "prompt": "Clap softly to imaginary cheerful castle flute music!",
@@ -1692,7 +1692,7 @@ window.ks1_castles_and_monarchs_data = {
             "heading": "4. Shiny Metal Armour",
             "text": "Guards wore strong suits of **metal armour**. Smiths made each shiny plate. It felt stiff and cold, not soft like socks!",
             "caption": "Museum armour shows how skilled medieval metalworkers were.",
-            "image": "/units/ks1_castles_and_monarchs/assets/medieval_armour.jpg",
+            "image": "/units/ks1_castles_and_monarchs/assets/european_plate_armour_alt.jpg",
             "wide_plate": false,
             "prompt": "Walk heavily on the spot like wearing heavy metal boots!",
             "audio": "/audio/lessons/ks1_castles_and_monarchs/cm_l03_b4.mp3"
@@ -2928,7 +2928,7 @@ window.ks1_castles_and_monarchs_data = {
       "ks1_pack": {
         "glue_in_family": "My Star Fact Plaque",
         "glue_in_prompt": "Design a **Castle or Crown** crest and write your Star Fact!",
-        "drama_activity": "Castle to Palace Tour: Step across 3 floor spots — 1066 White Tower → 1385 Bodiam Moat → Today Buckingham Palace!",
+        "drama_activity": "Castle to Palace Tour: Step across 3 floor spots — 1070s White Tower → 1385 Bodiam Moat → Today Buckingham Palace!",
         "floorbook_prompts": [
           "How is your dream home like a castle OR a palace?"
         ],
@@ -3016,7 +3016,7 @@ window.ks1_castles_and_monarchs_data = {
             "kind": "task",
             "heading": "My Star Fact Plaque",
             "text": "Design a **Castle or Crown** crest and write your Star Fact!",
-            "drama": "Castle to Palace Tour: Step across 3 floor spots — 1066 White Tower → 1385 Bodiam Moat → Today Buckingham Palace!",
+            "drama": "Castle to Palace Tour: Step across 3 floor spots — 1070s White Tower → 1385 Bodiam Moat → Today Buckingham Palace!",
             "image": "/units/ks1_castles_and_monarchs/assets/windsor_castle.jpg",
             "prompt": "Remember: Talk first, draw or sort carefully, and ask a grown-up to write your words (✎) if needed!",
             "audio": "/audio/lessons/ks1_castles_and_monarchs/cm_l06_task.mp3"
@@ -3128,7 +3128,7 @@ window.ks1_castles_and_monarchs_data = {
       "syllables": "cas · tle",
       "phonetic": "KAH-sul",
       "tier": "2",
-      "image": "/units/ks1_castles_and_monarchs/assets/bodiam_castle.jpg",
+      "image": "/units/ks1_castles_and_monarchs/assets/conwy_castle.jpg",
       "studio_audio": "/audio/vocab/ks1_castles_and_monarchs/vocab_castle.mp3"
     },
     {
@@ -3137,7 +3137,7 @@ window.ks1_castles_and_monarchs_data = {
       "syllables": "moat",
       "phonetic": "MOHT",
       "tier": "3",
-      "image": "/units/ks1_castles_and_monarchs/assets/conwy_castle.jpg",
+      "image": "/units/ks1_castles_and_monarchs/assets/bodiam_castle.jpg",
       "studio_audio": "/audio/vocab/ks1_castles_and_monarchs/vocab_moat.mp3"
     },
     {
@@ -3187,4 +3187,3 @@ window.ks1_castles_and_monarchs_data = {
     }
   ]
 };
-if (typeof window !== 'undefined') { window.db = window.db || {}; window.db['ks1_castles_and_monarchs'] = { data: window.ks1_castles_and_monarchs_data }; }

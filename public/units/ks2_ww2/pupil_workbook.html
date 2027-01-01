@@ -163,6 +163,8 @@
     .task-tag { background: #e2e8f0; color: #1e293b; font-size: 6.7pt; font-weight: 700; padding: 1px 6px; border-radius: 99px; flex-shrink: 0; }
 
     .artifact-detective-grid { display: grid; grid-template-columns: 48mm 1fr; gap: 2.4mm; align-items: stretch; }
+    .artifact-detective-grid.is-map { grid-template-columns: 74mm 1fr; }
+    .artifact-detective-grid.is-map .artifact-img { height: 42mm; }
     .artifact-container { border: 1px solid #cbd5e1; border-radius: 4px; padding: 1.1mm; background: #f8fafc; display: flex; flex-direction: column; justify-content: space-between; }
     .artifact-img { width: 100%; height: 26mm; object-fit: contain; background: #fff; border-radius: 3px; }
     .artifact-caption { font-size: 6.6pt; line-height: 1.18; color: var(--ink-muted); margin-top: 0.8mm; }
@@ -559,7 +561,7 @@
       <tr>
         <td class="trk-num">09</td>
         <td>
-          <div class="trk-title">Secret Codebreakers &amp; Bletchley Park (1941–1945)</div>
+          <div class="trk-title">Secret Codebreakers &amp; Bletchley Park (1939–1945)</div>
           <div class="trk-eq">How did secret codebreakers at Bletchley Park help win the war?</div>
         </td>
         <td class="trk-pp">pp. 19–20</td>
@@ -951,7 +953,7 @@
           <span class="task-num-title"><span>Task 1: Luggage Label &amp; Map Detective • Operation Pied Piper</span></span>
           <span class="task-tag">Dual Source Enquiry</span>
         </div>
-        <div class="artifact-detective-grid">
+        <div class="artifact-detective-grid is-map">
           <div class="artifact-container">
             <img src="assets/evacuation_map_ks2_pupil.svg" class="artifact-img" alt="Map of Great Britain showing crowded city danger zones and safer rural evacuation reception areas in 1939">
             <p class="artifact-caption"><strong>Source B (Map):</strong> City danger zones (ports and factories) and safer countryside reception areas in 1939.</p>
@@ -1193,7 +1195,7 @@
         </div>
         <div class="synthesis-container">
           <p class="synthesis-header">Postcard Home (What was it like for evacuated children to be sent away in 1939?): Write a short postcard to Mum and Dad describing your train ride, brown luggage label, and new countryside billet.</p>
-          <div class="wb-scaffold-strip"><strong>Starter:</strong> &ldquo;Evacuation under Operation Pied Piper changed city children's lives in 1939 because...&rdquo;<br><strong>Historian Word Bank:</strong> Operation Pied Piper &bull; luggage label &bull; Billeting Officer &bull; host family</div>
+          <div class="wb-scaffold-strip"><strong>Starter:</strong> &ldquo;Dear Mum and Dad, I arrived safely by train with my brown luggage label...&rdquo;<br><strong>Historian Word Bank:</strong> Operation Pied Piper &bull; luggage label &bull; Billeting Officer &bull; host family</div>
           <div class="ruled-lines-box">
             <div class="ruled-line"></div>
             <div class="ruled-line"></div>
@@ -1307,7 +1309,7 @@
 
           <div class="timeline-step-card">
             <div style="flex-shrink:0;">
-              <div class="step-badge">STAGE 2 • 1935–1938</div>
+              <div class="step-badge">STAGE 2 • 1933–1938</div>
               <div class="step-title">Unfair Laws Step by Step</div>
               <p class="step-desc">After 1933, Nazi laws ban Jewish families from parks, pools, and sports clubs, and the 1935 Nuremberg Laws strip citizenship.</p>
             </div>
@@ -1560,7 +1562,7 @@
           <span class="task-num-title"><span>Task 1: Identity Tag &amp; Route Map Detective • Crossing to Safety</span></span>
           <span class="task-tag">Dual Source Enquiry</span>
         </div>
-        <div class="artifact-detective-grid">
+        <div class="artifact-detective-grid is-map">
           <div class="artifact-container">
             <img src="assets/kindertransport_route_map.svg" class="artifact-img" alt="Map of the Kindertransport rescue route from Central Europe through the Netherlands and Hook of Holland to Harwich and London">
             <p class="artifact-caption"><strong>Source B (Map):</strong> Kindertransport trains across Europe via the Dutch border and Hook of Holland ferry to Harwich and London.</p>
@@ -1874,12 +1876,12 @@
         <div class="artifact-detective-grid">
           <div class="artifact-container">
             <img src="assets/kindertransport_girls_england_1938_ba.jpg" class="artifact-img" alt="Newspaper clipping and photograph of young refugee girls arriving in Britain in 1938 from Nicholas Winton's foster home appeal">
-            <p class="artifact-caption"><strong>Source B (Scrapbook Clipping, 1939):</strong> Stoke-on-Trent newspaper appeal (<em>"Among The Ladies — Refugee Children"</em>) pasted inside Nicholas Winton's scrapbook seeking British foster homes.</p>
+            <p class="artifact-caption"><strong>Source B (Arrival Photograph, 1938–1939):</strong> Young Jewish refugee girls arriving in Britain safely after leaving Central Europe on rescue trains.</p>
           </div>
           <div class="detective-questions">
             <div class="wb-scaffold-strip compact"><strong>Starter:</strong> &ldquo;Nicholas Winton placed photos in local British newspapers like Source B so that...&rdquo;<br><strong>Word Bank:</strong> foster homes &bull; £50 sponsor &bull; scrapbook &bull; 1988</div>
             <div class="q-block">
-              <p class="q-item">1. Look closely at Source B. Why did Nicholas Winton place appeals and children's photos in local British newspapers across towns like Stoke-on-Trent?</p>
+              <p class="q-item">1. Look closely at Source B. What clues tell you these young arrivals had travelled far from home, and why did British foster-family appeals matter?</p>
               <div class="ruled-lines-box">
                 <div class="ruled-line"></div>
                 <div class="ruled-line"></div>
@@ -1996,7 +1998,7 @@
       <!-- Link 1 -->
       <rect x="16" y="36" width="188" height="52" rx="5" fill="#ffffff" stroke="#15803d" stroke-width="1.5"/>
       <circle cx="34" cy="62" r="11" fill="#166534"/><text x="34" y="66" text-anchor="middle" font-size="9" font-weight="900" fill="#ffffff">1</text>
-      <text x="52" y="53" font-size="8" font-weight="900" fill="#14532d">HOTEL ALCRON DESK (PRAGUE)</text>
+      <text x="52" y="53" font-size="8" font-weight="900" fill="#14532d">HOTEL ŠROUBEK DESK (PRAGUE)</text>
       <text x="52" y="66" font-size="7.2" font-weight="600" fill="#334155">Dec 1938: Winton cancels ski trip;</text>
       <text x="52" y="77" font-size="7.2" font-weight="600" fill="#334155">lists endangered refugee children.</text>
       <line x1="110" y1="88" x2="110" y2="100" stroke="#166534" stroke-width="2.2"/>
@@ -2121,7 +2123,7 @@
         </div>
         <div class="synthesis-container">
           <p class="synthesis-header">Enquiry Answer: How did ordinary volunteers rescue 669 children from Prague before war began?</p>
-          <div class="wb-scaffold-strip"><strong>Starter:</strong> &ldquo;Ordinary volunteers like Nicholas Winton, Trevor Chadwick, and Doreen Warriner rescued 669 children from Prague by...&rdquo;<br><strong>Historian Word Bank:</strong> Hotel Alcron &bull; £50 guarantees &bull; Trevor Chadwick &bull; eight trains</div>
+          <div class="wb-scaffold-strip"><strong>Starter:</strong> &ldquo;Ordinary volunteers like Nicholas Winton, Trevor Chadwick, and Doreen Warriner rescued 669 children from Prague by...&rdquo;<br><strong>Historian Word Bank:</strong> Hotel Šroubek &bull; £50 guarantees &bull; Trevor Chadwick &bull; eight trains</div>
           <div class="ruled-lines-box">
             <div class="ruled-line"></div>
             <div class="ruled-line"></div>
@@ -2884,7 +2886,7 @@
             <div style="flex-shrink:0;">
               <div class="step-badge">THEME 3 • Canary Girls &amp; ATA Pilots</div>
               <div class="step-title">Canary Girls &amp; Spitfire Ferry Pilots</div>
-              <p class="step-desc">Nearly a million &quot;Canary Girls&quot; filled explosive TNT shells, and 168 ATA women pilots ferried Spitfires and bombers to airfields.</p>
+              <p class="step-desc">Nearly a million women built munitions and aircraft (including &quot;Canary Girls&quot; filling shells), and 168 ATA women pilots ferried Spitfires.</p>
             </div>
             <p class="step-prompt">What brave wartime jobs did Canary Girls and ATA women pilots do?</p>
             <div class="ruled-lines-box">
@@ -3102,7 +3104,7 @@
 
       <div class="enquiry-banner">
         <div class="mission-title-wrap">
-          <h2>Mission 09: Secret Codebreakers &amp; Bletchley Park (1941–1945)</h2>
+          <h2>Mission 09: Secret Codebreakers &amp; Bletchley Park (1939–1945)</h2>
           <div class="mission-eq">Enquiry Question: How did secret codebreakers at Bletchley Park help win the war?</div>
         </div>
         <div class="lesson-badge">MISSION 09<br><span style="font-size:6.5pt;font-weight:600;">PAGE 19</span></div>
@@ -3349,10 +3351,10 @@
             <div style="flex-shrink:0;">
               <div class="head-title-row">
                 <span class="head-badge">1</span>
-                <span class="head-name">Alan Turing Working Against the Clock in Hut 8</span>
+                <span class="head-name">Alan Turing Working Against the Clock at Bletchley</span>
               </div>
               <p class="thought-prompt">Why was testing Enigma settings fast each morning so urgent for merchant sailors crossing the Atlantic?</p>
-              <div class="head-starter-hint"><strong>Starter:</strong> &ldquo;In Hut 8, cracking the daily Enigma key before noon was vital because...&rdquo;</div>
+              <div class="head-starter-hint"><strong>Starter:</strong> &ldquo;Cracking the daily Enigma key before noon was vital because...&rdquo;</div>
             </div>
             <div class="ruled-lines-box">
               <div class="ruled-line"></div>
@@ -4063,7 +4065,7 @@
             </div>
           </div>
           <div class="kc-card">
-            <div class="kc-card-head">Mission 02: Operation Pied Piper &amp; British Evacuation</div>
+            <div class="kc-card-head">Mission 02: British Evacuation (1939)</div>
             
             <div class="kc-item">
               <div class="kc-q">5. What was the official code name for the September 1939 evacuation of 1.5 million children and mothers?</div>
@@ -4123,7 +4125,7 @@
             </div>
           </div>
           <div class="kc-card">
-            <div class="kc-card-head">Mission 05: Rescuing 669 Children from Prague (1938–1939)</div>
+            <div class="kc-card-head">Mission 05: Rescuing Children from Prague (1938–1939)</div>
             
             <div class="kc-item">
               <div class="kc-q">17. How many children were rescued from Prague on eight trains organised by Nicholas Winton and his team?</div>
@@ -4180,7 +4182,7 @@
       </div>
       <div class="kc-grid">
           <div class="kc-card">
-            <div class="kc-card-head">Mission 07: Dig for Victory &amp; Wartime Rationing (1940–1945)</div>
+            <div class="kc-card-head">Mission 07: Wartime Rationing &amp; Growing Food (1940–1945)</div>
             
             <div class="kc-item">
               <div class="kc-q">25. Why did German U-boat submarines in the Atlantic Ocean threaten Britain’s food supply?</div>
@@ -4220,7 +4222,7 @@
             </div>
           </div>
           <div class="kc-card">
-            <div class="kc-card-head">Mission 09: Secret Codebreakers &amp; Bletchley Park (1941–1945)</div>
+            <div class="kc-card-head">Mission 09: Secret Codebreakers (1939–1945)</div>
             
             <div class="kc-item">
               <div class="kc-q">33. Where in Buckinghamshire was Britain’s top-secret codebreaking centre (&quot;Station X&quot;)?</div>
@@ -4231,7 +4233,7 @@
               <div class="kc-ans-line"></div>
             </div>
             <div class="kc-item">
-              <div class="kc-q">35. What spinning-drum machine did Alan Turing and Gordon Welchman design to find daily Enigma settings?</div>
+              <div class="kc-q">35. What spinning-drum machine did Alan Turing and Gordon Welchman design to find daily cipher settings?</div>
               <div class="kc-ans-line"></div>
             </div>
             <div class="kc-item">
@@ -4271,7 +4273,7 @@
               <div class="kc-ans-line"></div>
             </div>
             <div class="kc-item">
-              <div class="kc-q">43. Why did newly arrived child survivors at Calgarth hide crusts of bread under their pillows at night?</div>
+              <div class="kc-q">43. Why did newly arrived child survivors at the estate hide crusts of bread under their pillows at night?</div>
               <div class="kc-ans-line"></div>
             </div>
             <div class="kc-item">

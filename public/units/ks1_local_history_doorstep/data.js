@@ -89,7 +89,7 @@ window.ks1_local_history_doorstep_data = {
       "pack1_sub": "Print once • Laminate • Cut on dashed lines",
       "sort_cards": [
         [
-          "VR Postbox (Oldest)",
+          "VR Postbox",
           "postbox_vr.jpg"
         ],
         [
@@ -101,12 +101,12 @@ window.ks1_local_history_doorstep_data = {
           "horse_cart_uk.jpg"
         ],
         [
-          "CIIIR Postbox (New)",
+          "CIIIR Postbox",
           "postbox_ciiir.jpg"
         ],
         [
           "Modern School",
-          "modern_uk_school.jpg"
+          "modern_primary_school_uk.jpg"
         ],
         [
           "Red Bus Today",
@@ -117,38 +117,38 @@ window.ks1_local_history_doorstep_data = {
       "pack2_sub": "Shuffle & put VR → GR → EIIR → CIIIR in order!",
       "sequence_cards": [
         [
-          "1. VR (Victoria)",
+          "VR (Victoria)",
           "Queen Victoria (1837–1901).",
           "postbox_vr.jpg"
         ],
         [
-          "2. GR (George)",
-          "King George (1910–1952).",
+          "GR (George V)",
+          "King George V (1910–1936).",
           "postbox_gr.jpg"
         ],
         [
-          "3. EIIR (Elizabeth II)",
+          "EIIR (Elizabeth II)",
           "Queen Elizabeth II (1952–2022).",
           "postbox_eiir.jpg"
         ],
         [
-          "4. CIIIR (Charles III)",
-          "King Charles III (2022–Today).",
+          "CIIIR (Charles III)",
+          "King Charles III (first boxes 2024).",
           "postbox_ciiir.jpg"
         ]
       ],
       "hoop_labels": [
         [
           "OLD CLUES",
-          "VR postboxes, horse carts, stone slates, 1909 datestones!"
+          "Things built or used long ago!"
         ],
         [
           "STILL HERE",
-          "Bridges, market halls, blue plaques & brick terraces!"
+          "Historic places we can still spot on our street!"
         ],
         [
           "NEW TODAY",
-          "CIIIR postboxes, red buses & bright modern schools!"
+          "New clues added in modern times!"
         ]
       ],
       "clue_cards": [
@@ -301,7 +301,7 @@ window.ks1_local_history_doorstep_data = {
             "label": "1829 Rocket"
           },
           {
-            "image": "modern_uk_school.jpg",
+            "image": "modern_primary_school_uk.jpg",
             "label": "Modern school"
           },
           {
@@ -359,8 +359,8 @@ window.ks1_local_history_doorstep_data = {
           "Datestones & GR/EIIR boxes"
         ],
         [
-          "2022–Now",
-          "CIIIR boxes & red buses"
+          "2024–Now",
+          "King Charles III & first CIIIR boxes (2024)"
         ]
       ],
       "key_people": [
@@ -412,7 +412,7 @@ window.ks1_local_history_doorstep_data = {
         ]
       ],
       "partner_checks": [
-        "Put VR, GR, EIIR, and CIIIR in order from oldest to newest.",
+        "Put EIIR, VR, CIIIR, and GR in order from oldest to newest.",
         "What did Victorian school pupils write on?",
         "Name two ways people travelled before red buses."
       ],
@@ -1394,7 +1394,7 @@ window.ks1_local_history_doorstep_data = {
           "talk_prompt": "Tell your partner your favourite thing in our classroom!",
           "text": "Schools saw huge **change**! Today we have cosy carpet spots, colourful books, playgrounds, and kindness rules. Learning is fun and bright!",
           "content": "Schools saw huge **change**! Today we have cosy carpet spots, colourful books, playgrounds, and kindness rules. Learning is fun and bright!",
-          "image": "/units/ks1_local_history_doorstep/assets/modern_uk_school.jpg",
+          "image": "/units/ks1_local_history_doorstep/assets/modern_primary_school_uk.jpg",
           "image_alt": "Exterior view of a welcoming British primary school today",
           "caption": "Modern British primary schools welcome every child warmly.",
           "image_caption": "Modern British primary schools welcome every child warmly.",
@@ -1677,7 +1677,7 @@ window.ks1_local_history_doorstep_data = {
             "heading": "4. Happy Schools Today!",
             "text": "Schools saw huge **change**! Today we have cosy carpet spots, colourful books, playgrounds, and kindness rules. Learning is fun and bright!",
             "caption": "Modern British primary schools welcome every child warmly.",
-            "image": "/units/ks1_local_history_doorstep/assets/modern_uk_school.jpg",
+            "image": "/units/ks1_local_history_doorstep/assets/modern_primary_school_uk.jpg",
             "wide_plate": false,
             "prompt": "Tell your partner your favourite thing in our classroom!",
             "audio": "/audio/lessons/ks1_local_history_doorstep/lh_l03_b4.mp3"
@@ -2699,7 +2699,7 @@ window.ks1_local_history_doorstep_data = {
           "talk_prompt": "Share your favourite clue from the whole unit aloud!",
           "text": "History is right here! It starts at **Our School** and **Our Town**. Tell a grown-up tonight what past clues you spotted!",
           "content": "History is right here! It starts at **Our School** and **Our Town**. Tell a grown-up tonight what past clues you spotted!",
-          "image": "/units/ks1_local_history_doorstep/assets/modern_uk_school.jpg",
+          "image": "/units/ks1_local_history_doorstep/assets/modern_primary_school_uk.jpg",
           "image_alt": "Welcoming British primary school building",
           "caption": "Every school and town adds its own chapter to Britain’s story.",
           "image_caption": "Every school and town adds its own chapter to Britain’s story.",
@@ -2982,7 +2982,7 @@ window.ks1_local_history_doorstep_data = {
             "heading": "4. Your Own Doorstep Clue!",
             "text": "History is right here! It starts at **Our School** and **Our Town**. Tell a grown-up tonight what you spotted!",
             "caption": "Every school and town adds its own chapter to Britain’s story.",
-            "image": "/units/ks1_local_history_doorstep/assets/modern_uk_school.jpg",
+            "image": "/units/ks1_local_history_doorstep/assets/modern_primary_school_uk.jpg",
             "wide_plate": false,
             "prompt": "Share your favourite clue from the whole unit aloud!",
             "audio": "/audio/lessons/ks1_local_history_doorstep/lh_l06_b4.mp3"
@@ -3122,7 +3122,7 @@ window.ks1_local_history_doorstep_data = {
       "syllables": "cy · pher",
       "phonetic": "SY-fer",
       "tier": "3",
-      "image": "/units/ks1_local_history_doorstep/assets/postbox_vr.jpg",
+      "image": "/units/ks1_local_history_doorstep/assets/postbox_cypher_closeup.jpg",
       "studio_audio": "/audio/vocab/ks1_local_history_doorstep/vocab_cypher.mp3"
     },
     {
@@ -3172,4 +3172,3 @@ window.ks1_local_history_doorstep_data = {
     }
   ]
 };
-if (typeof window !== 'undefined') { window.db = window.db || {}; window.db['ks1_local_history_doorstep'] = { data: window.ks1_local_history_doorstep_data }; }

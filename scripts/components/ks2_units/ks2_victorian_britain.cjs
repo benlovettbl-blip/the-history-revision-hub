@@ -140,7 +140,7 @@ module.exports = function createVictorianBundle({
       title: '1. Steam, Railways & Penny Post',
       dates: '1837–1860',
       color: '#312e81',
-      image: '/units/ks2_victorian_britain/assets/queen_victoria_coronation_1838_hayter.jpg',
+      image: '/units/ks2_victorian_britain/assets/brunel_clifton_suspension_bridge_bristol.jpg',
       imagePos: 'center 42%',
       bullets: [
         { label: 'Rail Mania', text: 'Over 20,000 miles of iron track linked London, Bristol, Manchester & Scotland.' },
@@ -166,7 +166,7 @@ module.exports = function createVictorianBundle({
       title: '3. Free Classrooms & Inventions',
       dates: '1851–1901',
       color: '#0f766e',
-      image: '/units/ks2_victorian_britain/assets/saltaire_model_village_yorkshire.jpg',
+      image: '/units/ks2_victorian_britain/assets/babbage_analytical_engine_science_museum.jpg',
       imagePos: 'center 48%',
       bullets: [
         { label: 'Schools Act', text: '1870 & 1880 laws put every child into Board Schools learning the Three Rs.' },
@@ -320,7 +320,7 @@ module.exports = function createVictorianBundle({
       date: '1897–1901',
       title: 'Diamond Jubilee & End of the Victorian Age',
       pages: 'pp. 12–13',
-      desc: 'After 63 years on the throne, Queen Victoria’s 1897 Diamond Jubilee celebrated a transformed nation of cities, railways, newspapers, and schools.',
+      desc: 'After 60 years on the throne, Queen Victoria’s 1897 Diamond Jubilee celebrated a transformed nation before her 63-year reign ended in 1901.',
     },
   ];
 

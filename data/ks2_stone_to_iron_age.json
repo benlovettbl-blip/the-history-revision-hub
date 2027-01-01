@@ -43,7 +43,7 @@
     {
       "id": "lesson_1",
       "skill": "Chronology & Change Over Time",
-      "title": "Enquiry 1: Ice Age Hunters & Sunken Doggerland (c. 800,000–4000 BC)",
+      "title": "Enquiry 1: Ice Age Hunters & Sunken Doggerland (c. 850,000–4000 BC)",
       "subtitle": "Happisburgh Footprints, Flint Knapping, Woolly Mammoths, Cheddar Man, Star Carr & the Flooding of Doggerland",
       "enquiryQuestion": "How did Stone Age hunters survive—and how did Britain become an island?",
       "enquiry_question": "How did Stone Age hunters survive—and how did Britain become an island?",
@@ -1640,7 +1640,8 @@
             "Explain how families made hard stone box beds soft and snug with heather and sheepskins.",
             "Mention burning peat and driftwood on the square central hearth against howling island winds."
           ],
-          "model_answer": "Looking closely at Source A, the stone dresser and walls inside Skara Brae show Neolithic families built permanent, well-organised homes from flat Orkney flagstones. Inside, villagers arranged stone box beds, storage shelves, and a square central hearth where burning peat and heaps of heather and sheepskins kept everyone warm."
+          "model_answer": "Looking closely at Source A, the stone dresser and walls inside Skara Brae show Neolithic families built permanent, well-organised homes from flat Orkney flagstones. Inside, villagers arranged stone box beds, storage shelves, and a square central hearth where burning peat and heaps of heather and sheepskins kept everyone warm.",
+          "source_id": "ks2_stone_to_iron_age_l2_src_c"
         },
         {
           "id": "ks2_stone_to_iron_age_l2_t2",
@@ -4270,10 +4271,10 @@
           "title": "Porridge Spoons, Cloth & Britain's Oldest Wheel",
           "text": "<span class=\"para-ref\">[5.3]</span> On dry land, ancient wood and cloth rotted away. Beneath Must Farm's wet river mud, diggers found everyday treasures. Clay bowls still held **charred porridge** with a wooden spoon resting inside. Villagers also wove wicker funnel **eel traps** from willow twigs.<br><br><span class=\"para-ref\">[5.4]</span> Families spun plant-fibre cloth from flax and bark, and slotted bronze axes into wooden handles. Diggers even found a complete **one-metre wooden wheel** made of ash planks around 900 BC. It remains the oldest complete wheel in Britain.",
           "content": "<span class=\"para-ref\">[5.3]</span> On dry land, ancient wood and cloth rotted away. Beneath Must Farm's wet river mud, diggers found everyday treasures. Clay bowls still held **charred porridge** with a wooden spoon resting inside. Villagers also wove wicker funnel **eel traps** from willow twigs.<br><br><span class=\"para-ref\">[5.4]</span> Families spun plant-fibre cloth from flax and bark, and slotted bronze axes into wooden handles. Diggers even found a complete **one-metre wooden wheel** made of ash planks around 900 BC. It remains the oldest complete wheel in Britain.",
-          "image": "/units/ks2_stone_to_iron_age/assets/flag_fen_wetland_causeway.jpg",
+          "image": "/units/ks2_stone_to_iron_age/assets/flag_fen_wooden_posts.jpg",
           "image_alt": "Preserved Bronze Age oak timber posts of the Flag Fen wetland causeway in Cambridgeshire",
-          "caption": "Ancient Bronze Age oak timbers of the Flag Fen causeway near Peterborough, built across marshy wetlands right beside Must Farm.",
-          "image_caption": "Ancient Bronze Age oak timbers of the Flag Fen causeway near Peterborough, built across marshy wetlands right beside Must Farm.",
+          "caption": "Modern timber marker posts tracing the buried Bronze Age Flag Fen causeway near Peterborough, built across marshy wetlands right beside Must Farm.",
+          "image_caption": "Modern timber marker posts tracing the buried Bronze Age Flag Fen causeway near Peterborough, built across marshy wetlands right beside Must Farm.",
           "isReversed": true,
           "sources": [
             {
@@ -4945,7 +4946,7 @@
             "badge": "Stage 2",
             "heading": "Porridge Spoons & Oldest Wheel",
             "date": "c. 900 BC",
-            "img": "/units/ks2_stone_to_iron_age/assets/flag_fen_wetland_causeway.jpg",
+            "img": "/units/ks2_stone_to_iron_age/assets/flag_fen_wooden_posts.jpg",
             "mode": "caviglioli_svg",
             "stat": "1-Metre Ash Wheel, Cloth & Wicker Eel Traps",
             "connective": "Deep wet mud stopped fragile wood, food, and cloth from rotting.",

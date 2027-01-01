@@ -620,7 +620,8 @@ window.UNIT_DATA = {
             "Explain how laying it next to today’s map highlights vanished mills, lost railways, or fields built over with houses.",
             "Point out what stayed the same too, such as main street lines or stone churches!"
           ],
-          "model_answer": "Looking closely at Source A, comparing an 1880s Ordnance Survey map with a modern street map reveals change because Victorian surveyors drew every building, benchmark, and vanished church site to exact scale. Placing an 1880s map beside today’s map shows where vanished mills, ponds, and green fields were built over while older main streets survived!"
+          "model_answer": "Looking closely at Source A, comparing an 1880s Ordnance Survey map with a modern street map reveals change because Victorian surveyors drew every building, benchmark, and vanished church site to exact scale. Placing an 1880s map beside today’s map shows where vanished mills, ponds, and green fields were built over while older main streets survived!",
+          "source_id": "ks2_local_history_detective_l1_src_b"
         },
         {
           "id": "ks2_local_history_detective_l1_t2",
@@ -1686,7 +1687,11 @@ window.UNIT_DATA = {
             "Show what two pieces of information the carved stone roundel in Source B (\"Mechanics Institute 1874\") gives us.",
             "Explain why these cast-iron and stone clues survive even when modern shops change downstairs!"
           ],
-          "model_answer": "Looking closely at Source A and Source B, postboxes and carved datestones help date a street because both carry permanent historical dates or royal initials. A \"V.R.\" Royal Cypher proves a postbox dates from Queen Victoria’s reign before 1901, while a carved datestone like \"Mechanics Institute 1874\" reveals the exact year and original job of the building!"
+          "model_answer": "Looking closely at Source A and Source B, postboxes and carved datestones help date a street because both carry permanent historical dates or royal initials. A \"V.R.\" Royal Cypher proves a postbox dates from Queen Victoria’s reign before 1901, while a carved datestone like \"Mechanics Institute 1874\" reveals the exact year and original job of the building!",
+          "source_ids": [
+            "ks2_local_history_detective_l2_src_b",
+            "ks2_local_history_detective_l2_src_a"
+          ]
         },
         {
           "id": "ks2_local_history_detective_l2_t2",
@@ -5824,8 +5829,8 @@ window.UNIT_DATA = {
           "type": "source_clues",
           "title": "1. Primary Evidence Detective",
           "topic": "1. Primary Evidence Detective",
-          "question": "Inspect Source B and Source C. Why do good local historians combine oral history interviews with old street photographs?",
-          "starter": "Good local historians combine recorded oral history interviews (Source C) with dated street photographs (Source B) because...",
+          "question": "Inspect Source A and Source B. Why do good local historians combine dated street photographs with oral history interviews?",
+          "starter": "Good local historians combine dated street photographs (Source A) with recorded oral history interviews (Source B) because...",
           "word_bank": [
             "Oral History",
             "open questions",
@@ -5843,7 +5848,11 @@ window.UNIT_DATA = {
             "Explain what a dated street photograph gives us that fifty-year-old human memories might mix up.",
             "Show how looking at an old photo together during an interview jogs vivid extra memories!"
           ],
-          "model_answer": "Good local historians combine recorded oral history interviews (Source C) with dated street photographs (Source B) because spoken interviews capture personal feelings, childhood games, and shop memories that silent photos cannot record! Meanwhile, cross-checking dated photographs confirms exact street layouts and shop names that human memory might muddle over decades."
+          "model_answer": "Good local historians combine recorded oral history interviews (Source C) with dated street photographs (Source B) because spoken interviews capture personal feelings, childhood games, and shop memories that silent photos cannot record! Meanwhile, cross-checking dated photographs confirms exact street layouts and shop names that human memory might muddle over decades.",
+          "source_ids": [
+            "ks2_local_history_detective_l6_src_a",
+            "ks2_local_history_detective_l6_src_b"
+          ]
         },
         {
           "id": "ks2_local_history_detective_l6_t2",

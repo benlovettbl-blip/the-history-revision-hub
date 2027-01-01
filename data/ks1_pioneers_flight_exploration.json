@@ -1,6 +1,6 @@
 {
   "id": "ks1_pioneers_flight_exploration",
-  "title": "KS1: Up, Up & Away! Pioneers of Flight & Exploration (1903–1969)",
+  "title": "KS1: Up, Up & Away! Pioneers of Flight & Exploration (1783–1969)",
   "shortTitle": "Pioneers of Flight",
   "yearGroup": "Year 2 (Ages 6–7)",
   "year_group": "Year 2",
@@ -13,7 +13,7 @@
   "is_ks2": false,
   "is_ks3": false,
   "isGCSE": false,
-  "period": "1903–1969",
+  "period": "1783–1969",
   "homepage_background": "/units/ks1_pioneers_flight_exploration/assets/apollo11_aldrin_moon.jpg",
   "cover_image": "/units/ks1_pioneers_flight_exploration/assets/apollo11_aldrin_moon.jpg",
   "cover_image_position": "center 30%",
@@ -172,7 +172,8 @@
           "apollo11_bootprint.jpg",
           "Why is this print still there today?"
         ]
-      ]
+      ],
+      "pack3_sub": "Cut out and place inside 3 PE hoops in a timeline row"
     },
     "glue_ins": [
       {
@@ -3137,7 +3138,7 @@
       "syllables": "in · ven · tor",
       "phonetic": "in-VEN-ter",
       "tier": "2",
-      "image": "/units/ks1_pioneers_flight_exploration/assets/wright_bicycle_shop.jpg",
+      "image": "/units/ks1_pioneers_flight_exploration/assets/wright_glider_1902.jpg",
       "studio_audio": "/audio/vocab/ks1_pioneers_flight_exploration/vocab_inventor.mp3"
     },
     {

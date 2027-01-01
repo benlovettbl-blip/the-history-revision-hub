@@ -33,8 +33,8 @@
             "title": "Put History in Order — Number 1 (Earliest) to 4 (Latest)",
             "prompt": "Number these four events in chronological order from 1 (Earliest) to 4 (Latest).",
             "events": [
-              "Suburbs, markets, and palaces around Baghdad grow toward nearly one million residents (c. AD 900)",
-              "The Abbasid Caliphate replaces Umayyad rule and looks east toward Mesopotamia (AD 750)",
+              "Suburbs, markets, and palaces around Baghdad grow towards nearly one million residents (c. AD 900)",
+              "The Abbasid Caliphate replaces Umayyad rule and looks east towards Mesopotamia (AD 750)",
               "King Alfred the Great defends small timber burhs in Anglo-Saxon Wessex (AD 878)",
               "Caliph al-Mansur lays out the geometric double-walled Round City of Baghdad (AD 762)"
             ],
@@ -48,7 +48,7 @@
             "chronoOrder": [
               {
                 "num": 1,
-                "text": "The Abbasid Caliphate replaces Umayyad rule and looks east toward Mesopotamia (AD 750)"
+                "text": "The Abbasid Caliphate replaces Umayyad rule and looks east towards Mesopotamia (AD 750)"
               },
               {
                 "num": 2,
@@ -60,11 +60,11 @@
               },
               {
                 "num": 4,
-                "text": "Suburbs, markets, and palaces around Baghdad grow toward nearly one million residents (c. AD 900)"
+                "text": "Suburbs, markets, and palaces around Baghdad grow towards nearly one million residents (c. AD 900)"
               }
             ],
-            "quickExplainAnswer": "Key turning point: Suburbs, markets, and palaces around Baghdad grow toward nearly one million residents (c. AD 900)—while earlier steps built towards this change over time.",
-            "modelAnswer": "1) The Abbasid Caliphate replaces Umayyad rule and looks east toward Mesopotamia (AD 750) 2) Caliph al-Mansur lays out the geometric double-walled Round City of Baghdad (AD 762) 3) King Alfred the Great defends small timber burhs in Anglo-Saxon Wessex (AD 878) 4) Suburbs, markets, and palaces around Baghdad grow toward nearly one million residents (c. AD 900)"
+            "quickExplainAnswer": "Key turning point: Suburbs, markets, and palaces around Baghdad grow towards nearly one million residents (c. AD 900)—while earlier steps built towards this change over time.",
+            "modelAnswer": "1) The Abbasid Caliphate replaces Umayyad rule and looks east towards Mesopotamia (AD 750) 2) Caliph al-Mansur lays out the geometric double-walled Round City of Baghdad (AD 762) 3) King Alfred the Great defends small timber burhs in Anglo-Saxon Wessex (AD 878) 4) Suburbs, markets, and palaces around Baghdad grow towards nearly one million residents (c. AD 900)"
           },
           {
             "taskNum": 3,

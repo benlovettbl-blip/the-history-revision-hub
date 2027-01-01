@@ -3785,7 +3785,8 @@
             "Trace the sea route from Iraq’s port of Basra across the Indian Ocean.",
             "Name prized cargoes swapped between Baghdad, India, and China (glass, dates, spices, porcelain)."
           ],
-          "model_answer": "Looking closely at Source A, wooden dhow ships with sails connected Baghdad and Basra to distant lands by riding Indian Ocean monsoon winds all the way to India, East Africa, and China. Guided by brass astrolabes, captains traded Iraqi glass and dates for tropical spices, pearls, and fine Chinese porcelain."
+          "model_answer": "Looking closely at Source A, wooden dhow ships with sails connected Baghdad and Basra to distant lands by riding Indian Ocean monsoon winds all the way to India, East Africa, and China. Guided by brass astrolabes, captains traded Iraqi glass and dates for tropical spices, pearls, and fine Chinese porcelain.",
+          "source_id": "ks2_early_islamic_baghdad_l4_src_b"
         },
         {
           "id": "ks2_early_islamic_baghdad_l4_t2",

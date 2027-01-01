@@ -100,7 +100,7 @@
     <text x="0" y="-25" text-anchor="middle" font-size="12" font-weight="800" fill="#0f172a">N</text>
   </g>
   
-    <text x="847" y="366.5" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="14" font-weight="700" fill="#3b6b8c" letter-spacing="2">NORTH SEA</text>
+    <text x="847" y="366.5" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="20" font-weight="700" fill="#3b6b8c" letter-spacing="2">NORTH SEA</text>
     <text x="545.3" y="488.2" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="12" font-weight="700" fill="#3b6b8c" letter-spacing="1.5">IRISH SEA</text>
     <text x="721.5" y="773.6" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="12.5" font-weight="700" fill="#3b6b8c" letter-spacing="1.5">ENGLISH CHANNEL</text>
     <text x="421.5" y="527.2" text-anchor="middle" font-size="12.5" font-weight="800" fill="#64748b" letter-spacing="0.8">IRELAND</text>
@@ -159,8 +159,8 @@
     <circle cx="791.5" cy="660.1" r="6.8" fill="#ffffff" stroke="#b91c1c" stroke-width="2.4"/>
     <circle cx="791.5" cy="660.1" r="3.4" fill="#b91c1c"/>
     <g data-check-box="1">
-      <text x="807.5" y="665.1" text-anchor="start" font-size="14" font-weight="800" fill="#0f172a" stroke="#ffffff" stroke-width="4" paint-order="stroke">LONDON</text>
-      <text x="807.5" y="680.1" text-anchor="start" font-size="11.6" font-weight="700" fill="#334155" stroke="#ffffff" stroke-width="3.5" paint-order="stroke">600,000+ evacuated</text>
+      <text x="807.5" y="665.1" text-anchor="start" font-size="20" font-weight="800" fill="#0f172a" stroke="#ffffff" stroke-width="4" paint-order="stroke">LONDON</text>
+      <text x="807.5" y="680.1" text-anchor="start" font-size="15.5" font-weight="700" fill="#334155" stroke="#ffffff" stroke-width="3.5" paint-order="stroke">600,000+ evacuated</text>
     </g>
   
 
@@ -168,8 +168,8 @@
     <circle cx="742.6" cy="714.7" r="6.8" fill="#ffffff" stroke="#b91c1c" stroke-width="2.4"/>
     <circle cx="742.6" cy="714.7" r="3.4" fill="#b91c1c"/>
     <g data-check-box="1">
-      <text x="757.6" y="726.7" text-anchor="start" font-size="14" font-weight="800" fill="#0f172a" stroke="#ffffff" stroke-width="4" paint-order="stroke">Portsmouth &amp; Southampton</text>
-      <text x="757.6" y="741.7" text-anchor="start" font-size="11.6" font-weight="700" fill="#334155" stroke="#ffffff" stroke-width="3.5" paint-order="stroke">Naval ports</text>
+      <text x="757.6" y="726.7" text-anchor="start" font-size="20" font-weight="800" fill="#0f172a" stroke="#ffffff" stroke-width="4" paint-order="stroke">Portsmouth &amp; Southampton</text>
+      <text x="757.6" y="741.7" text-anchor="start" font-size="15.5" font-weight="700" fill="#334155" stroke="#ffffff" stroke-width="3.5" paint-order="stroke">Naval ports</text>
     </g>
   
 
@@ -177,8 +177,8 @@
     <circle cx="703.4" cy="586.5" r="6.8" fill="#ffffff" stroke="#b91c1c" stroke-width="2.4"/>
     <circle cx="703.4" cy="586.5" r="3.4" fill="#b91c1c"/>
     <g data-check-box="1">
-      <text x="718.4" y="590.5" text-anchor="start" font-size="14" font-weight="800" fill="#0f172a" stroke="#ffffff" stroke-width="4" paint-order="stroke">Birmingham</text>
-      <text x="718.4" y="605.5" text-anchor="start" font-size="11.6" font-weight="700" fill="#334155" stroke="#ffffff" stroke-width="3.5" paint-order="stroke">Factory hub</text>
+      <text x="692" y="622" text-anchor="middle" font-size="19" font-weight="800" fill="#0f172a" stroke="#ffffff" stroke-width="4.5" paint-order="stroke">Birmingham</text>
+      <text x="692" y="638" text-anchor="middle" font-size="14.5" font-weight="700" fill="#334155" stroke="#ffffff" stroke-width="3.5" paint-order="stroke">Factory hub</text>
     </g>
   
 
@@ -186,7 +186,7 @@
     <circle cx="650.5" cy="513.9" r="6.8" fill="#ffffff" stroke="#b91c1c" stroke-width="2.4"/>
     <circle cx="650.5" cy="513.9" r="3.4" fill="#b91c1c"/>
     <g data-check-box="1">
-      <text x="635.5" y="509.9" text-anchor="end" font-size="14" font-weight="800" fill="#0f172a" stroke="#ffffff" stroke-width="4" paint-order="stroke">Liverpool</text>
+      <text x="635.5" y="509.9" text-anchor="end" font-size="20" font-weight="800" fill="#0f172a" stroke="#ffffff" stroke-width="4" paint-order="stroke">Liverpool</text>
       
     </g>
   
@@ -195,7 +195,7 @@
     <circle cx="685.6" cy="508.1" r="6.8" fill="#ffffff" stroke="#b91c1c" stroke-width="2.4"/>
     <circle cx="685.6" cy="508.1" r="3.4" fill="#b91c1c"/>
     <g data-check-box="1">
-      <text x="667.6" y="476.1" text-anchor="end" font-size="14" font-weight="800" fill="#0f172a" stroke="#ffffff" stroke-width="4" paint-order="stroke">Manchester</text>
+      <text x="667.6" y="476.1" text-anchor="end" font-size="20" font-weight="800" fill="#0f172a" stroke="#ffffff" stroke-width="4" paint-order="stroke">Manchester</text>
       
     </g>
   
@@ -204,7 +204,7 @@
     <circle cx="721.8" cy="515.3" r="6.8" fill="#ffffff" stroke="#b91c1c" stroke-width="2.4"/>
     <circle cx="721.8" cy="515.3" r="3.4" fill="#b91c1c"/>
     <g data-check-box="1">
-      <text x="717.8" y="545.3" text-anchor="end" font-size="14" font-weight="800" fill="#0f172a" stroke="#ffffff" stroke-width="4" paint-order="stroke">Sheffield</text>
+      <text x="706" y="548" text-anchor="end" font-size="20" font-weight="800" fill="#0f172a" stroke="#ffffff" stroke-width="4" paint-order="stroke">Sheffield</text>
       
     </g>
   
@@ -213,7 +213,7 @@
     <circle cx="774.1" cy="485.3" r="6.8" fill="#ffffff" stroke="#b91c1c" stroke-width="2.4"/>
     <circle cx="774.1" cy="485.3" r="3.4" fill="#b91c1c"/>
     <g data-check-box="1">
-      <text x="789.1" y="479.3" text-anchor="start" font-size="14" font-weight="800" fill="#0f172a" stroke="#ffffff" stroke-width="4" paint-order="stroke">Hull</text>
+      <text x="789.1" y="479.3" text-anchor="start" font-size="20" font-weight="800" fill="#0f172a" stroke="#ffffff" stroke-width="4" paint-order="stroke">Hull</text>
       
     </g>
   
@@ -222,7 +222,7 @@
     <circle cx="712.4" cy="389.7" r="6.8" fill="#ffffff" stroke="#b91c1c" stroke-width="2.4"/>
     <circle cx="712.4" cy="389.7" r="3.4" fill="#b91c1c"/>
     <g data-check-box="1">
-      <text x="727.4" y="393.7" text-anchor="start" font-size="14" font-weight="800" fill="#0f172a" stroke="#ffffff" stroke-width="4" paint-order="stroke">Newcastle</text>
+      <text x="727.4" y="393.7" text-anchor="start" font-size="20" font-weight="800" fill="#0f172a" stroke="#ffffff" stroke-width="4" paint-order="stroke">Newcastle</text>
       
     </g>
   
@@ -231,8 +231,8 @@
     <circle cx="591.2" cy="319.3" r="6.8" fill="#ffffff" stroke="#b91c1c" stroke-width="2.4"/>
     <circle cx="591.2" cy="319.3" r="3.4" fill="#b91c1c"/>
     <g data-check-box="1">
-      <text x="576.2" y="324.3" text-anchor="end" font-size="14" font-weight="800" fill="#0f172a" stroke="#ffffff" stroke-width="4" paint-order="stroke">Glasgow &amp; Clydebank</text>
-      <text x="576.2" y="339.3" text-anchor="end" font-size="11.6" font-weight="700" fill="#334155" stroke="#ffffff" stroke-width="3.5" paint-order="stroke">Shipyards</text>
+      <text x="576.2" y="324.3" text-anchor="end" font-size="20" font-weight="800" fill="#0f172a" stroke="#ffffff" stroke-width="4" paint-order="stroke">Glasgow &amp; Clydebank</text>
+      <text x="576.2" y="339.3" text-anchor="end" font-size="15.5" font-weight="700" fill="#334155" stroke="#ffffff" stroke-width="3.5" paint-order="stroke">Shipyards</text>
     </g>
   
 
@@ -240,7 +240,7 @@
     <circle cx="641.1" cy="314.2" r="6.8" fill="#ffffff" stroke="#b91c1c" stroke-width="2.4"/>
     <circle cx="641.1" cy="314.2" r="3.4" fill="#b91c1c"/>
     <g data-check-box="1">
-      <text x="656.1" y="318.2" text-anchor="start" font-size="14" font-weight="800" fill="#0f172a" stroke="#ffffff" stroke-width="4" paint-order="stroke">Edinburgh</text>
+      <text x="656.1" y="318.2" text-anchor="start" font-size="20" font-weight="800" fill="#0f172a" stroke="#ffffff" stroke-width="4" paint-order="stroke">Edinburgh</text>
       
     </g>
   
@@ -269,4 +269,7 @@
       <text x="44" y="782" font-size="11.1" font-weight="700" fill="#475569">teachers left cities in 3 days; pupils wore cardboard</text>
       <text x="44" y="798" font-size="11.1" font-weight="700" fill="#475569">luggage labels and carried gas mask boxes.</text>
     </g>
-  </svg>
+    <g data-check-box="1">
+    <text x="882" y="706" text-anchor="start" font-size="19" font-weight="800" fill="#15803d" stroke="#ffffff" stroke-width="4.5" paint-order="stroke">KENT</text>
+  </g>
+</svg>

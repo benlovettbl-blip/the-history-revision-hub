@@ -3,16 +3,16 @@
   "title": "Castles, Kings & Queens Story Timeline",
   "milestones": [
     {
-      "date": "1066",
-      "label": "Bayeux & White Tower",
-      "detail": "King William builds strong castles in London.",
+      "date": "1066–1078",
+      "label": "Hastings & White Tower",
+      "detail": "William I wins in 1066; the stone White Tower starts rising in the late 1070s.",
       "lesson": 1,
       "image": "/units/ks1_castles_and_monarchs/assets/white_tower_london.jpg"
     },
     {
       "date": "1280s",
       "label": "Conwy & Stone",
-      "detail": "Tall stone towers and moats keep homes safe.",
+      "detail": "Edward I builds tall stone walls and towers at Conwy Castle beside the river.",
       "lesson": 2,
       "image": "/units/ks1_castles_and_monarchs/assets/conwy_castle.jpg"
     },
@@ -47,7 +47,7 @@
     {
       "date": "2023",
       "label": "King Charles III",
-      "detail": "Crowned with the sparkling Imperial State Crown.",
+      "detail": "King Charles III: Crowned with St Edward’s Crown and wears the sparkling Imperial State Crown.",
       "lesson": 5,
       "image": "/units/ks1_castles_and_monarchs/assets/king_charles_iii_portrait.jpg"
     },

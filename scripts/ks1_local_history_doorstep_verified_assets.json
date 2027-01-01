@@ -455,6 +455,36 @@
       "bytes": 47363,
       "verified_era": "CC BY-SA 2.0",
       "verified_visual_notes": "Large Victorian terraced houses, North Farm Rd - geograph.org.uk - 1927399"
+    },
+    {
+      "file": "postbox_cypher_closeup.jpg",
+      "asset_path": "/units/ks1_local_history_doorstep/assets/postbox_cypher_closeup.jpg",
+      "description": "Postbox Royal Cypher-EIIR.jpg",
+      "creator": "Type_K_Pillar_Box.jpg: Kitmaster\nderivative work: Vclaw (talk)",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Postbox_Royal_Cypher-EIIR.jpg",
+      "commercial_use_permitted": true,
+      "verified_era": "2010-09-06 00:13",
+      "verified_visual_notes": "Eyes-First inspected via read_file on 2027-01-01 during primary Vision fix sweep.",
+      "width": 439,
+      "height": 597,
+      "source_title": "postbox_cypher_closeup.jpg",
+      "bytes": 46027
+    },
+    {
+      "file": "modern_primary_school_uk.jpg",
+      "asset_path": "/units/ks1_local_history_doorstep/assets/modern_primary_school_uk.jpg",
+      "description": "Whithorn Primary School (new) - geograph.org.uk - 1450764.jpg",
+      "creator": "Richard Law",
+      "license": "CC BY-SA 2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Whithorn_Primary_School_(new)_-_geograph.org.uk_-_1450764.jpg",
+      "commercial_use_permitted": true,
+      "verified_era": "2009-08-09",
+      "verified_visual_notes": "Eyes-First inspected via read_file on 2027-01-01 during primary Vision fix sweep.",
+      "width": 640,
+      "height": 480,
+      "source_title": "modern_primary_school_uk.jpg",
+      "bytes": 52493
     }
   ]
 }

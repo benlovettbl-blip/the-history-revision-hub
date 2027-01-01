@@ -293,7 +293,7 @@ module.exports = function createBaghdadBundle({
     },
     {
       term: 'Translation',
-      helper: 'Lesson 2',
+      helper: 'Trans-la-tion',
       isLessonTag: true,
       def: 'Baghdad’s scholars turned Greek, Persian & Sanskrit scrolls to Arabic.',
       image: '/units/ks2_early_islamic_baghdad/assets/hunayn_ibn_ishaq_galen_manuscript.jpg',
@@ -322,7 +322,7 @@ module.exports = function createBaghdadBundle({
     },
     {
       term: 'Dhow',
-      helper: 'Lesson 4',
+      helper: 'Dhow',
       isLessonTag: true,
       def: 'Stitched wooden ship with triangle sails crossing the Indian Ocean.',
       image: '/units/ks2_early_islamic_baghdad/assets/wasiti_indian_ocean_dhow_ship.jpg',

@@ -177,7 +177,7 @@ module.exports = function createCrimeAndPunishmentBundle({
       term: 'Wergild',
       helper: 'Wer-gild',
       def: 'Saxon "man-price" paid in silver pennies to settle harm fairly.',
-      image: '/units/ks2_crime_and_punishment/assets/anglo_saxon_silver_pennies_hoard.jpg',
+      image: '/units/ks2_crime_and_punishment/assets/alfred_silver_penny_wergild.jpg',
       imgStyle: 'object-fit: cover; object-position: center 15%;',
     },
     {
@@ -225,7 +225,7 @@ module.exports = function createCrimeAndPunishmentBundle({
     {
       term: 'Transportation',
       helper: 'Trans-por-ta-tion',
-      def: 'Shipping convicts across oceans on hulks to work in Australia.',
+      def: 'Shipping convicts across oceans on transport ships to work in Australia.',
       image: '/units/ks2_crime_and_punishment/assets/british_convict_prison_hulk_ship.jpg',
       imgStyle: 'object-fit: cover; object-position: center 50%;',
     },

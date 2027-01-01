@@ -372,16 +372,14 @@ module.exports = function createBeninBundle({
       periodLabel: 'c. AD 900 – 1897',
       coverImagePosition: 'center 25%',
       lessonDateFallbacks: {},
-      containImages: [
-        'ife_brass_royal_head_nigeria.jpg',
+      containImages: ['benin_coral_bead_crown_collar.jpg', 'ife_brass_royal_head_nigeria.jpg',
         'benin_brass_commemorative_oba_head.jpg',
         'benin_oba_mudfish_legs_plaque.jpg',
         'benin_portuguese_soldier_musket_plaque.jpg',
         'horniman_cambridge_benin_bronzes_museum.jpg',
         'west_african_brass_manillas_ring.jpg',
         'monetaria_moneta_cowrie_shells.jpg',
-        'british_punitive_expedition_1897_troops.jpg',
-      ],
+        'british_punitive_expedition_1897_troops.jpg',],
       containBgColors: {
         'ife_brass_royal_head_nigeria.jpg': '#f2f2b8',
         'benin_brass_commemorative_oba_head.jpg': '#d6d3d1',

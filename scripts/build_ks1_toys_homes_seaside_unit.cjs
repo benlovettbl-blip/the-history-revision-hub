@@ -217,8 +217,8 @@ const LESSONS = [
         question: 'Look at this old photo card. Why are there two baby pictures side by side?',
         model_answer: 'It was made for an old viewer so the baby popped out in 3D.',
         source_context: 'Before modern phone cameras, families used special cards to look at pictures. Class Discussion: How do families keep baby photos today?',
-        image: 'baby_stereograph.jpg',
-        image_alt: 'Antique double stereograph card showing a smiling baby',
+        image: 'baby_photo.jpg',
+        image_alt: 'Old museum photograph of a smiling clothed baby on a sheepskin rug',
         caption: 'An old picture card from a museum collection.',
       },
       {
@@ -892,8 +892,8 @@ const PRINT_SPEC = {
       family: 'circle_and_match',
       heading: 'How Have I Changed?',
       task_1: '**1. Circle** the baby picture on this old museum card.',
-      hero_image: 'baby_stereograph.jpg',
-      hero_alt: 'Old double baby picture card',
+      hero_image: 'baby_photo.jpg',
+      hero_alt: 'Old museum photograph of a baby from long ago',
       hero_caption: 'An old museum picture card from long ago',
       task_2: '**2. Draw a line** from each picture dot (●) to the matching word dot (●).',
       match_pairs: [

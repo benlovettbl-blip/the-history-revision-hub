@@ -442,10 +442,23 @@ function renderKs2TwoPageMissionHtml({
   const refMatches = [...t1Question.matchAll(/Source\s+([A-E])/gi)].map((m) => m[1].toUpperCase());
   const uniqRefs = [...new Set(refMatches)];
 
-  const primaryIdx = uniqRefs.length ? uniqRefs[0].charCodeAt(0) - 65 : 0;
-  const primarySrc = sources[primaryIdx] || sources[0] || {};
-  const secondaryIdx = uniqRefs.length > 1 ? uniqRefs[1].charCodeAt(0) - 65 : -1;
-  const secondarySrc = secondaryIdx >= 0 && sources[secondaryIdx] ? sources[secondaryIdx] : null;
+  let primarySrc = null;
+  let secondarySrc = null;
+  let primaryIdx = 0;
+  if (Array.isArray(task1.source_ids) && task1.source_ids.length) {
+    primarySrc = sources.find((x) => x.id === task1.source_ids[0]) || null;
+    if (task1.source_ids[1]) secondarySrc = sources.find((x) => x.id === task1.source_ids[1]) || null;
+    if (primarySrc) primaryIdx = sources.indexOf(primarySrc);
+  } else if (task1.source_id) {
+    primarySrc = sources.find((x) => x.id === task1.source_id) || null;
+    if (primarySrc) primaryIdx = sources.indexOf(primarySrc);
+  }
+  if (!primarySrc) {
+    primaryIdx = uniqRefs.length ? uniqRefs[0].charCodeAt(0) - 65 : 0;
+    primarySrc = sources[primaryIdx] || sources[0] || {};
+    const secondaryIdx = uniqRefs.length > 1 ? uniqRefs[1].charCodeAt(0) - 65 : -1;
+    secondarySrc = secondaryIdx >= 0 && sources[secondaryIdx] ? sources[secondaryIdx] : null;
+  }
 
   const getImg = (srcObj, fallback = '') => {
     const rel = srcObj?.image || srcObj?.src || '';
@@ -470,10 +483,14 @@ function renderKs2TwoPageMissionHtml({
   const task2Wb = renderTickableWordBank(task2.word_bank || task2.key_terms || []);
   const task3Wb = renderTickableWordBank(task3.word_bank || task3.key_terms || []);
 
-  const primaryLetter = uniqRefs[0] || 'A';
-  const primaryCap = formatSourceCaption(primarySrc, `Source ${primaryLetter}`);
+  const forceRelabel = Boolean((Array.isArray(task1.source_ids) && task1.source_ids.length) || task1.source_id);
+  const relabelCap = (cap, letter) => forceRelabel ? String(cap).replace(/^Source\s+[A-E]:\s*/i, `Source ${letter}: `) : cap;
+  const primaryLetter = forceRelabel ? 'A' : (uniqRefs[0] || 'A');
+  const primaryCap = relabelCap(formatSourceCaption(primarySrc, `Source ${primaryLetter}`), 'A');
+  const secondaryLetter = forceRelabel ? 'B' : (uniqRefs[1] || 'B');
+  const secondaryCap = secondarySrc ? relabelCap(formatSourceCaption(secondarySrc, `Source ${secondaryLetter}`), 'B') : '';
   const primaryText = primarySrc.text || primarySrc.extract || primarySrc.quote || primarySrc.content || '';
-  const sourceNoteHtml = formatSourceNoteHtml(primaryText, srcClueNote, primaryIdx === 0);
+  const sourceNoteHtml = formatSourceNoteHtml(primaryText, srcClueNote, forceRelabel || primaryIdx === 0);
 
   const sourceVisualBoxHtml =
     secondarySrc && secondaryImg
@@ -483,8 +500,8 @@ function renderKs2TwoPageMissionHtml({
             <div class="src-dual-cap">${primaryCap}</div>
           </div>
           <div class="src-dual-card">
-            <img src="${secondaryImg}" alt="${formatSourceCaption(secondarySrc, `Source ${uniqRefs[1]}`)}" />
-            <div class="src-dual-cap">${formatSourceCaption(secondarySrc, `Source ${uniqRefs[1]}`)}</div>
+            <img src="${secondaryImg}" alt="${secondaryCap}" />
+            <div class="src-dual-cap">${secondaryCap}</div>
           </div>
         </div>`
       : `<img src="${primaryImg}" alt="${primaryCap}" />

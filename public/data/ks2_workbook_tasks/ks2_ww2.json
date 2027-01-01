@@ -397,7 +397,7 @@
             "badge": "Extended Writing • WAGOLL",
             "title": "Historian Mission Challenge • Answering the Enquiry",
             "prompt": "Postcard Home (What was it like for evacuated children to be sent away in 1939?): Write a short postcard to Mum and Dad describing your train ride, brown luggage label, and new countryside billet.",
-            "starter": "Evacuation under Operation Pied Piper changed city children's lives in 1939 because...",
+            "starter": "Dear Mum and Dad, I arrived safely by train with my brown luggage label...",
             "wordBank": [
               "Operation Pied Piper",
               "luggage label",
@@ -471,7 +471,7 @@
               },
               {
                 "step": 2,
-                "badge": "STAGE 2 • 1935–1938",
+                "badge": "STAGE 2 • 1933–1938",
                 "title": "Unfair Laws Step by Step",
                 "desc": "After 1933, Nazi laws ban Jewish families from parks, pools, and sports clubs, and the 1935 Nuremberg Laws strip citizenship.",
                 "prompt": "How did Nazi laws take away Jewish rights step by step after 1933?"
@@ -830,15 +830,15 @@
             "title": "Scrapbook Detective • The 1939 Foster Home Appeal",
             "sourceImage": "/units/ks2_ww2/assets/kindertransport_girls_england_1938_ba.jpg",
             "sourceAlt": "Newspaper clipping and photograph of young refugee girls arriving in Britain in 1938 from Nicholas Winton's foster home appeal",
-            "sourceCaption": "Source B (Scrapbook Clipping, 1939): Stoke-on-Trent newspaper appeal ( \"Among The Ladies — Refugee Children\" ) pasted inside Nicholas Winton's scrapbook seeking British foster homes.",
+            "sourceCaption": "Source B (Arrival Photograph, 1938–1939): Young Jewish refugee girls arriving in Britain safely after leaving Central Europe on rescue trains.",
             "sourceImage2": "/units/ks2_ww2/assets/fuer_das_kind_winton_memorial_liverpool_st.jpg",
             "sourceAlt2": "Bronze Kindertransport memorial sculpture Für Das Kind unveiled at London Liverpool Street Station",
             "sourceCaption2": "Source A (Memorial, Liverpool Street Station): Bronze Kindertransport sculpture \"Für Das Kind\" (\"For the Child\"), unveiled by rescuer Sir Nicholas Winton in 2003 (CC BY-SA 2.0).",
             "subQuestions": [
-              "Look closely at Source B. Why did Nicholas Winton place appeals and children's photos in local British newspapers across towns like Stoke-on-Trent?",
+              "Look closely at Source B. What clues tell you these young arrivals had travelled far from home, and why did British foster-family appeals matter?",
               "Why was keeping accurate scrapbook records of every child and foster address so valuable both in 1939 and when survivors saw it in 1988?"
             ],
-            "prompt": "Look closely at Source B. Why did Nicholas Winton place appeals and children's photos in local British newspapers across towns like Stoke-on-Trent?",
+            "prompt": "Look closely at Source B. What clues tell you these young arrivals had travelled far from home, and why did British foster-family appeals matter?",
             "starter": "Nicholas Winton placed photos in local British newspapers like Source B so that...",
             "wordBank": [
               "foster homes",
@@ -1008,7 +1008,7 @@
             "prompt": "How did ordinary volunteers rescue 669 children from Prague before war began?",
             "starter": "Ordinary volunteers like Nicholas Winton, Trevor Chadwick, and Doreen Warriner rescued 669 children from Prague by...",
             "wordBank": [
-              "Hotel Alcron",
+              "Hotel Šroubek",
               "£50 guarantees",
               "Trevor Chadwick",
               "eight trains"
@@ -1495,7 +1495,7 @@
                 "step": 3,
                 "badge": "THEME 3 • Canary Girls & ATA Pilots",
                 "title": "Canary Girls & Spitfire Ferry Pilots",
-                "desc": "Nearly a million \"Canary Girls\" filled explosive TNT shells, and 168 ATA women pilots ferried Spitfires and bombers to airfields.",
+                "desc": "Nearly a million women built munitions and aircraft (including \"Canary Girls\" filling shells), and 168 ATA women pilots ferried Spitfires.",
                 "prompt": "What brave wartime jobs did Canary Girls and ATA women pilots do?"
               }
             ],
@@ -1789,9 +1789,9 @@
             "prompt": "Write from both historical viewpoints.",
             "personas": [
               {
-                "name": "Alan Turing Working Against the Clock in Hut 8",
+                "name": "Alan Turing Working Against the Clock at Bletchley",
                 "prompt": "Why was testing Enigma settings fast each morning so urgent for merchant sailors crossing the Atlantic?",
-                "starter": "In Hut 8, cracking the daily Enigma key before noon was vital because..."
+                "starter": "Cracking the daily Enigma key before noon was vital because..."
               },
               {
                 "name": "Young Wren Operating a Clattering Bombe Machine",

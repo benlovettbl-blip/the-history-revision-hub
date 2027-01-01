@@ -611,7 +611,7 @@
             "prompt": "What made Hatshepsut, Nefertiti, and Ramesses II such famous rulers?",
             "starter": "Both Pharaoh Hatshepsut and Pharaoh Ramesses II achieved remarkable things during the New Kingdom, however...",
             "wordBank": [
-              "Hatshepsut Deir el-Bahari Ramesses II Abu Simbel"
+              "Hatshepsut Deir el-Bahri Ramesses II Abu Simbel"
             ],
             "modelAnswer": "New Kingdom Egypt produced remarkable rulers who used both peaceful trade and diplomacy. Female Pharaoh Hatshepsut wore the sacred symbols of kingship, built her cliff temple at Deir el-Bahari, and sent Red Sea ships to Punt for gold and incense trees. Later, after Queen Nefertiti’s Amarna age, Ramesses II ruled for 66 years, carved giant cliff temples at Abu Simbel, and signed the world’s oldest surviving written peace treaty after the Battle of Kadesh."
           }
@@ -631,9 +631,9 @@
             "type": "source_detective",
             "badge": "Source Detective",
             "title": "Source Detective — Inspect the Clue",
-            "sourceImage": "/units/ks2_ancient_egypt/assets/howard_carter_opening_shrine_1923.jpg",
-            "sourceAlt": "Source A: 1923 Photograph of Howard Carter Inspecting Tutankhamun’s Golden Shrine (KV62)",
-            "sourceCaption": "Source A: 1923 Photograph of Howard Carter Inspecting Tutankhamun’s Golden Shrine (KV62)",
+            "sourceImage": "/units/ks2_ancient_egypt/assets/tutankhamun_golden_throne.jpg",
+            "sourceAlt": "Source A: Tutankhamun’s Gilded Wooden Throne from Tomb KV62 (c. 1330 BC)",
+            "sourceCaption": "Source A: Tutankhamun’s Gilded Wooden Throne from Tomb KV62 (c. 1330 BC)",
             "sourceClue": "KV62 Clue (1922): Hidden beneath later workmen’s huts, Tutankhamun’s small tomb held 5,398 fragile treasures needing careful conservation!",
             "prompt": "Using Source A and what you learned about KV62, explain why Howard Carter and his Egyptian team spent ten patient years recording Tutankhamun's tomb.",
             "starter": "Looking closely at Source A, Howard Carter and his team spent ten patient years cataloguing KV62 because...",

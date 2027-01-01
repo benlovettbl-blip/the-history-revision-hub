@@ -1675,7 +1675,8 @@ window.UNIT_DATA = {
             "Explain why the Maya prized green jade above gold (linking green to maize, water, and life breath).",
             "Connect this AD 683 funerary mask in Palenque to Pakal’s sacred status as a K’uhul Ajaw."
           ],
-          "model_answer": "Looking closely at Source A, the mosaic green jade tiles and shell-and-obsidian eyes on King Pakal’s mask show he was revered as a sacred K’uhul Ajaw (\"holy lord\"). Because green jade symbolised sprouting maize, water, and eternal breath, fitting over 200 jade pieces honoured Pakal’s journey into the afterlife beneath Palenque."
+          "model_answer": "Looking closely at Source A, the mosaic green jade tiles and shell-and-obsidian eyes on King Pakal’s mask show he was revered as a sacred K’uhul Ajaw (\"holy lord\"). Because green jade symbolised sprouting maize, water, and eternal breath, fitting over 200 jade pieces honoured Pakal’s journey into the afterlife beneath Palenque.",
+          "source_id": "ks2_maya_civilisation_l2_src_b"
         },
         {
           "id": "ks2_maya_civilisation_l2_t2",
@@ -2704,7 +2705,8 @@ window.UNIT_DATA = {
             "Point out the neat columns of hieroglyphs alongside the stacked base-20 numbers.",
             "Explain how Maya priest-astronomers used these tables to predict eclipses and track bright Venus."
           ],
-          "model_answer": "Looking closely at Source A, the Maya scribe painted dots, bars, and red shell zeros on fig-bark paper to calculate astonishingly accurate astronomical tables in the Dresden Codex. Stacking ones, fives, and place-value zeros in base-20 columns let Maya astronomers predict solar eclipses and track Venus across centuries!"
+          "model_answer": "Looking closely at Source A, the Maya scribe painted dots, bars, and red shell zeros on fig-bark paper to calculate astonishingly accurate astronomical tables in the Dresden Codex. Stacking ones, fives, and place-value zeros in base-20 columns let Maya astronomers predict solar eclipses and track Venus across centuries!",
+          "source_id": "ks2_maya_civilisation_l3_src_b"
         },
         {
           "id": "ks2_maya_civilisation_l3_t2",
@@ -4806,13 +4808,13 @@ window.UNIT_DATA = {
             "El Castillo",
             "365",
             "equinox",
-            "Kukulkan"
+            "Kukulcán"
           ],
           "key_terms": [
             "El Castillo",
             "365",
             "equinox",
-            "Kukulkan"
+            "Kukulcán"
           ],
           "hints": [
             "Show the step maths on El Castillo: four staircases of 91 steps plus one top platform equals 365 solar days!",
@@ -5846,7 +5848,8 @@ window.UNIT_DATA = {
             "Link piles of spearheads and hasty stone walls around AD 800 to escalating royal warfare.",
             "Explain how non-stop fighting blocked trade routes and drove farming families away from southern cities."
           ],
-          "model_answer": "Looking closely at Source A, razor-sharp volcanic obsidian spear points suggest that around AD 800 rival Maya cities fought fierce, frequent wars as food and water grew scarce. Alongside hastily built defensive walls, non-stop fighting blocked trade trails and pushed exhausted farming families to leave southern cities like Tikal."
+          "model_answer": "Looking closely at Source A, razor-sharp volcanic obsidian spear points suggest that around AD 800 rival Maya cities fought fierce, frequent wars as food and water grew scarce. Alongside hastily built defensive walls, non-stop fighting blocked trade trails and pushed exhausted farming families to leave southern cities like Tikal.",
+          "source_id": "ks2_maya_civilisation_l6_src_b"
         },
         {
           "id": "ks2_maya_civilisation_l6_t2",

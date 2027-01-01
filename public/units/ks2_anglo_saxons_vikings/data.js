@@ -3667,7 +3667,8 @@ window.UNIT_DATA = {
             "Explain what fitted into the bottom socket (a wooden aestel pointer for following manuscript lines).",
             "Show what sending pointers and translated books to bishops proves about King Alfred’s values."
           ],
-          "model_answer": "Looking closely at Source A, the gold inscription around the Alfred Jewel proves King Alfred cared deeply about reading, Christian scholarship, and education alongside defending Wessex. Fitted with a wooden pointer for following lines in translated Old English books, it shows Alfred rebuilt learning so wisdom would not be lost."
+          "model_answer": "Looking closely at Source A, the gold inscription around the Alfred Jewel proves King Alfred cared deeply about reading, Christian scholarship, and education alongside defending Wessex. Fitted with a wooden pointer for following lines in translated Old English books, it shows Alfred rebuilt learning so wisdom would not be lost.",
+          "source_id": "ks2_anglo_saxons_vikings_l4_src_c"
         },
         {
           "id": "ks2_anglo_saxons_vikings_l4_t2",
@@ -5375,9 +5376,9 @@ window.UNIT_DATA = {
           "text": "<span class=\"para-ref\">[6.1]</span> After King Alfred died in AD 899, his children pushed north into the Danelaw. From AD 911 to 918, his bold daughter **Aethelflaed** [ETH-el-fled] ruled as **Lady of the Mercians**. Building burhs at Tamworth and Warwick, she led Mercian troops to recapture Viking Derby and Leicester.<br><br><span class=\"para-ref\">[6.2]</span> Her nephew **Athelstan** [ATH-el-stan] took York in AD 927 and won the **Battle of Brunanburh** [BROO-nan-bur-uh] in AD 937. Uniting one Kingdom of England, Athelstan became the first King of All England.",
           "content": "<span class=\"para-ref\">[6.1]</span> After King Alfred died in AD 899, his children pushed north into the Danelaw. From AD 911 to 918, his bold daughter **Aethelflaed** [ETH-el-fled] ruled as **Lady of the Mercians**. Building burhs at Tamworth and Warwick, she led Mercian troops to recapture Viking Derby and Leicester.<br><br><span class=\"para-ref\">[6.2]</span> Her nephew **Athelstan** [ATH-el-stan] took York in AD 927 and won the **Battle of Brunanburh** [BROO-nan-bur-uh] in AD 937. Uniting one Kingdom of England, Athelstan became the first King of All England.",
           "image": "/units/ks2_anglo_saxons_vikings/assets/aethelflaed_statue_tamworth.jpg",
-          "image_alt": "Bronze statue outside Tamworth Castle showing Aethelflaed, Lady of the Mercians, shielding her young nephew Athelstan",
-          "caption": "Statue outside Tamworth Castle honouring warrior ruler Aethelflaed (\"Lady of the Mercians\") beside her young nephew Athelstan.",
-          "image_caption": "Statue outside Tamworth Castle honouring warrior ruler Aethelflaed (\"Lady of the Mercians\") beside her young nephew Athelstan.",
+          "image_alt": "Solo bronze statue outside Tamworth Castle (2018) honouring Aethelflaed, Lady of the Mercians",
+          "caption": "Solo bronze statue outside Tamworth Castle (2018) honouring warrior ruler Aethelflaed (\"Lady of the Mercians\").",
+          "image_caption": "Solo bronze statue outside Tamworth Castle (2018) honouring warrior ruler Aethelflaed (\"Lady of the Mercians\").",
           "isReversed": false,
           "sources": [
             {

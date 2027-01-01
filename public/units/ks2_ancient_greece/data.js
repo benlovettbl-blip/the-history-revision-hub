@@ -1679,7 +1679,8 @@ window.UNIT_DATA = {
             "Explain that citizens elected Pericles as an army general (strategos) and Assembly speaker.",
             "Show why a tilted hoplite helmet symbolised elected civic duty rather than royal power."
           ],
-          "model_answer": "Looking closely at Source A, Pericles wears a raised soldier’s helmet rather than a king’s crown because Athens was a democracy with zero kings! Citizens voted each year to elect Pericles as an army general (strategos) and listened to his speeches on the Pnyx hill, so the helmet showed civic service."
+          "model_answer": "Looking closely at Source A, Pericles wears a raised soldier’s helmet rather than a king’s crown because Athens was a democracy with zero kings! Citizens voted each year to elect Pericles as an army general (strategos) and listened to his speeches on the Pnyx hill, so the helmet showed civic service.",
+          "source_id": "ks2_ancient_greece_l2_src_b"
         },
         {
           "id": "ks2_ancient_greece_l2_t2",
@@ -2721,7 +2722,8 @@ window.UNIT_DATA = {
             "Look closely at the statue’s empty raised right hand poised to hurl something.",
             "Explain what missing bronze object vanished in the Cape Artemision shipwreck!"
           ],
-          "model_answer": "Looking closely at Source A, historians cannot be certain whether this bronze statue is Zeus or Poseidon because both Olympian brothers were sculpted as muscular, bearded rulers. Since the weapon once held in his raised right hand — either Zeus’s thunderbolt or Poseidon’s three-pronged trident — was lost under the sea, the mystery remains!"
+          "model_answer": "Looking closely at Source A, historians cannot be certain whether this bronze statue is Zeus or Poseidon because both Olympian brothers were sculpted as muscular, bearded rulers. Since the weapon once held in his raised right hand — either Zeus’s thunderbolt or Poseidon’s three-pronged trident — was lost under the sea, the mystery remains!",
+          "source_id": "ks2_ancient_greece_l3_src_b"
         },
         {
           "id": "ks2_ancient_greece_l3_t2",
@@ -5556,8 +5558,8 @@ window.UNIT_DATA = {
           "content": "<span class=\"para-ref\">[6.5]</span> Over two thousand years have passed, yet Ancient Greece's rich **legacy** still shapes our lives. When citizens vote in elections or sit on courtroom juries, they echo Athenian **democracy**. Everyday English words come straight from Greek, including school, dinosaur, planet, music, theatre, and history!<br><br><span class=\"para-ref\">[6.6]</span> Grand museums and town halls still copy Doric, Ionic, and leafy Corinthian stone columns. In 1896, athletes met inside Athens's white marble **Panathenaic** [pan-ath-uh-NAY-ik] Stadium. Fourteen nations launched the **Modern Olympic Games** there. Today, Greek curiosity still inspires classrooms worldwide!",
           "image": "/units/ks2_ancient_greece/assets/panathenaic_stadium_1896_athens.jpg",
           "image_alt": "Crowds filling the horseshoe-shaped white marble Panathenaic Stadium in Athens during the first Modern Olympic Games in April 1896",
-          "caption": "Opening day inside Athens’s white marble Panathenaic Stadium during the revival of the first Modern Olympic Games in April 1896.",
-          "image_caption": "Opening day inside Athens’s white marble Panathenaic Stadium during the revival of the first Modern Olympic Games in April 1896.",
+          "caption": "Modern view of Athens’s white marble Panathenaic Stadium, rebuilt for the first Modern Olympic Games in April 1896.",
+          "image_caption": "Modern view of Athens’s white marble Panathenaic Stadium, rebuilt for the first Modern Olympic Games in April 1896.",
           "isReversed": false,
           "sources": [
             {

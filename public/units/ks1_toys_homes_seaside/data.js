@@ -99,15 +99,15 @@ window.ks1_toys_homes_seaside_data = {
         ],
         [
           "Rotary Phone",
-          "rotary_telephone.jpg"
+          "rotary_phone_gpo_706.jpg"
         ],
         [
           "Plastic Bricks",
-          "colour_bricks.jpg"
+          "lego_interlocking_bricks.jpg"
         ],
         [
           "Flat Tablet",
-          "modern_tablet.jpg"
+          "tablet_hands_real.jpg"
         ],
         [
           "Modern Kitchen",
@@ -115,7 +115,7 @@ window.ks1_toys_homes_seaside_data = {
         ]
       ],
       "pack2_title": "Laminated Table Pack 2: Order Old to New",
-      "pack2_sub": "Shuffle & put these 4 pictures in order!",
+      "pack2_sub": "Order these from before living memory (1903) to today!",
       "sequence_cards": [
         [
           "1903 Teddy Bear",
@@ -170,7 +170,7 @@ window.ks1_toys_homes_seaside_data = {
         ],
         [
           "Clue 4: Washboard",
-          "washboard_wood.jpg",
+          "washboard_authentic_wood_metal.jpg",
           "How did people use this bumpy board?"
         ]
       ]
@@ -179,10 +179,10 @@ window.ks1_toys_homes_seaside_data = {
       {
         "family": "circle_and_match",
         "heading": "How Have I Changed?",
-        "task_1": "**1. Circle** the baby picture on this old museum card.",
-        "hero_image": "baby_stereograph.jpg",
-        "hero_alt": "Old double baby picture card",
-        "hero_caption": "An old museum picture card from long ago",
+        "task_1": "**1. Circle** the baby in this old museum photograph.",
+        "hero_image": "baby_photo.jpg",
+        "hero_alt": "Old black-and-white photograph of a baby in a white gown",
+        "hero_caption": "An old museum photograph of a baby from long ago",
         "task_2": "**2. Draw a line** from each picture dot (●) to the matching word dot (●).",
         "match_pairs": [
           {
@@ -238,8 +238,8 @@ window.ks1_toys_homes_seaside_data = {
       {
         "family": "draw_and_bubble",
         "heading": "Wood, Tin & Plastic",
-        "portrait_image": "teddy_bear_1903.jpg",
-        "portrait_alt": "Old teddy bear",
+        "portrait_image": "wooden_blocks.jpg",
+        "portrait_alt": "Wooden toy blocks",
         "task_1": "**Draw 1 toy** made of wood or plastic — then say how it feels!",
         "draw_hint": "Draw your toy here!",
         "bubble_prompt": "**My toy says:** “I am made of …”",
@@ -284,10 +284,10 @@ window.ks1_toys_homes_seaside_data = {
             "text": "Big curved horn speaker."
           },
           {
-            "image": "rotary_telephone.jpg",
+            "image": "rotary_phone_gpo_706.jpg",
             "alt": "Rotary phone",
-            "title": "Rotary Phone",
-            "text": "Spin the dial to call."
+            "title": "1960s Rotary Phone",
+            "text": "Spin the dial to ring."
           }
         ],
         "talk_check": "**Talk Check:** Which home thing is newest? Circle:   **HORN RADIO**  /  **MODERN KITCHEN**",
@@ -307,18 +307,16 @@ window.ks1_toys_homes_seaside_data = {
             "label": "Steam train"
           },
           {
-            "image": "old_blackpool_waves.jpg",
-            "label": "Old postcard",
-            "contain": true
+            "image": "donkey_rides_scarb.jpg",
+            "label": "Beach donkeys"
           },
           {
             "image": "bucket_spade_shop.jpg",
             "label": "Plastic buckets"
           },
           {
-            "image": "modern_tablet.jpg",
-            "label": "Tablet camera",
-            "contain": true
+            "image": "tablet_hands_real.jpg",
+            "label": "Modern tablet"
           },
           {
             "image": "seaside_old_uk.jpg",
@@ -326,8 +324,8 @@ window.ks1_toys_homes_seaside_data = {
             "contain": true
           },
           {
-            "image": "modern_kitchen.jpg",
-            "label": "Modern home"
+            "image": "beach_huts_uk.jpg",
+            "label": "Modern beach hut"
           }
         ],
         "sentence_prompt": "**2. Finish:** At the seaside I like",
@@ -387,8 +385,8 @@ window.ks1_toys_homes_seaside_data = {
       ],
       "home_prompt": "Ask an older grown-up: What was your favourite toy or game when you were six?",
       "era_card": [
-        "1950s–Now",
-        "Times inside **living memory** that older grown-ups still remember!"
+        "1903–Now",
+        "From **before** living memory (1903–40s) to **living memory** (1950s–Now)!"
       ],
       "oracy_stems": [
         "“This toy is from the past because …”",
@@ -489,7 +487,7 @@ window.ks1_toys_homes_seaside_data = {
           "talk_prompt": "Tell your partner: What did you need help with as a baby?",
           "text": "Everyone starts life as a tiny baby. Babies sleep a lot and drink milk. They cannot walk or ride a bike yet. That time is in your **past**.",
           "content": "Everyone starts life as a tiny baby. Babies sleep a lot and drink milk. They cannot walk or ride a bike yet. That time is in your **past**.",
-          "image": "/units/ks1_toys_homes_seaside/assets/baby_photo.jpg",
+          "image": "/units/ks1_toys_homes_seaside/assets/wooden_toys_set.jpg",
           "image_alt": "1912 archival black-and-white portrait photograph of a baby in a white gown seated on a fur cushion (Frank R. Snyder, Public Domain)",
           "caption": "All of us began life as tiny babies who needed lots of care.",
           "image_caption": "All of us began life as tiny babies who needed lots of care.",
@@ -557,8 +555,8 @@ window.ks1_toys_homes_seaside_data = {
           "letter": "A",
           "source_letter": "A",
           "type": "image",
-          "src": "/units/ks1_toys_homes_seaside/assets/baby_stereograph.jpg",
-          "image": "/units/ks1_toys_homes_seaside/assets/baby_stereograph.jpg",
+          "src": "/units/ks1_toys_homes_seaside/assets/baby_photo.jpg",
+          "image": "/units/ks1_toys_homes_seaside/assets/baby_photo.jpg",
           "title": "Old Baby Picture Card",
           "author": "Keystone View Company",
           "date": "Early 1900s",
@@ -828,7 +826,7 @@ window.ks1_toys_homes_seaside_data = {
             "text": "Look at this old photo card. Why are there two baby pictures side by side?",
             "answer": "It was made for an old viewer so the baby popped out in 3D.",
             "caption": "An old picture card from a museum collection.",
-            "image": "/units/ks1_toys_homes_seaside/assets/baby_stereograph.jpg",
+            "image": "/units/ks1_toys_homes_seaside/assets/baby_photo.jpg",
             "prompt": "Talk Together: What clue did you spot first?",
             "audio": "/audio/sources/ks1_toys_homes_seaside/th_l01_sA.mp3"
           },
@@ -1301,8 +1299,8 @@ window.ks1_toys_homes_seaside_data = {
       "subtitle": "How are new toys made differently from old toys?",
       "enquiryQuestion": "How are new toys made differently from old toys?",
       "skill": "Same & Different",
-      "hero_image": "/units/ks1_toys_homes_seaside/assets/colour_bricks.jpg",
-      "card_image": "/units/ks1_toys_homes_seaside/assets/colour_bricks.jpg",
+      "hero_image": "/units/ks1_toys_homes_seaside/assets/lego_interlocking_bricks.jpg",
+      "card_image": "/units/ks1_toys_homes_seaside/assets/lego_interlocking_bricks.jpg",
       "banner_image": "/units/ks1_toys_homes_seaside/assets/seaside_old_uk.jpg",
       "banner_caption": "Wooden letter blocks painted in bright red and blue.",
       "banner_position": "center 45%",
@@ -1381,7 +1379,7 @@ window.ks1_toys_homes_seaside_data = {
           "talk_prompt": "Tell your partner two colours you can spot in this picture!",
           "text": "After 1950, **plastic** toys filled shops. Plastic is light and smooth. It is easy to wash. Shops sold bright red, blue, and green toys.",
           "content": "After 1950, **plastic** toys filled shops. Plastic is light and smooth. It is easy to wash. Shops sold bright red, blue, and green toys.",
-          "image": "/units/ks1_toys_homes_seaside/assets/colour_bricks.jpg",
+          "image": "/units/ks1_toys_homes_seaside/assets/lego_interlocking_bricks.jpg",
           "image_alt": "Bright spiral tower of red, yellow, green, and blue plastic domino pieces",
           "caption": "Plastic lets makers mould bright, light, colourful shapes.",
           "image_caption": "Plastic lets makers mould bright, light, colourful shapes.",
@@ -1398,7 +1396,7 @@ window.ks1_toys_homes_seaside_data = {
           "talk_prompt": "How do modern screens get their power?",
           "text": "Many toys today use batteries or electric plugs. Children can play games on a flat **tablet** screen. Older grown-ups never had tablets when they were six!",
           "content": "Many toys today use batteries or electric plugs. Children can play games on a flat **tablet** screen. Older grown-ups never had tablets when they were six!",
-          "image": "/units/ks1_toys_homes_seaside/assets/modern_tablet.jpg",
+          "image": "/units/ks1_toys_homes_seaside/assets/tablet_hands_real.jpg",
           "image_alt": "Modern flat black touchscreen tablet on a light surface",
           "caption": "Touchscreen tablets were not in homes when grandparents were young.",
           "image_caption": "Touchscreen tablets were not in homes when grandparents were young.",
@@ -1632,7 +1630,7 @@ window.ks1_toys_homes_seaside_data = {
             "kind": "hook",
             "heading": "How are new toys made differently from old toys?",
             "text": "Feel a wooden block in one hand and a plastic brick in the other. How are they the same? How are they different? Let us investigate!",
-            "image": "/units/ks1_toys_homes_seaside/assets/colour_bricks.jpg",
+            "image": "/units/ks1_toys_homes_seaside/assets/lego_interlocking_bricks.jpg",
             "prompt": "Look & Remember: Point to our Knowledge Organiser before we start!",
             "audio": "/audio/lessons/ks1_toys_homes_seaside/th_l03_prologue.mp3"
           },
@@ -1664,7 +1662,7 @@ window.ks1_toys_homes_seaside_data = {
             "heading": "3. Smooth, Bright Plastic",
             "text": "After 1950, **plastic** toys filled shops. Plastic is light and smooth. It is easy to wash. Shops sold bright red, blue, and green toys.",
             "caption": "Plastic lets makers mould bright, light, colourful shapes.",
-            "image": "/units/ks1_toys_homes_seaside/assets/colour_bricks.jpg",
+            "image": "/units/ks1_toys_homes_seaside/assets/lego_interlocking_bricks.jpg",
             "wide_plate": false,
             "prompt": "Tell your partner two colours you can spot in this picture!",
             "audio": "/audio/lessons/ks1_toys_homes_seaside/th_l03_b3.mp3"
@@ -1675,7 +1673,7 @@ window.ks1_toys_homes_seaside_data = {
             "heading": "4. Toys With Screens",
             "text": "Many toys today use batteries or electric plugs. Children can play games on a flat **tablet** screen. Older grown-ups never had tablets when they were six!",
             "caption": "Touchscreen tablets were not in homes when grandparents were young.",
-            "image": "/units/ks1_toys_homes_seaside/assets/modern_tablet.jpg",
+            "image": "/units/ks1_toys_homes_seaside/assets/tablet_hands_real.jpg",
             "wide_plate": false,
             "prompt": "How do modern screens get their power?",
             "audio": "/audio/lessons/ks1_toys_homes_seaside/th_l03_b4.mp3"
@@ -1695,7 +1693,7 @@ window.ks1_toys_homes_seaside_data = {
             "heading": "Draw & Tell Speech Bubble",
             "text": "Draw your favourite wooden or plastic toy and finish the speech bubble!",
             "drama": "Feel-Bag Mystery: Hide 1 wooden block and 1 plastic brick inside a cloth bag. Children guess the material using touch alone!",
-            "image": "/units/ks1_toys_homes_seaside/assets/colour_bricks.jpg",
+            "image": "/units/ks1_toys_homes_seaside/assets/lego_interlocking_bricks.jpg",
             "prompt": "Remember: Talk first, draw or sort carefully, and ask a grown-up to write your words (✎) if needed!",
             "audio": "/audio/lessons/ks1_toys_homes_seaside/th_l03_task.mp3"
           },
@@ -1730,8 +1728,8 @@ window.ks1_toys_homes_seaside_data = {
       "subtitle": "How were homes in the past different from now?",
       "enquiryQuestion": "How were homes in the past different from now?",
       "skill": "Then & Now",
-      "hero_image": "/units/ks1_toys_homes_seaside/assets/rotary_telephone.jpg",
-      "card_image": "/units/ks1_toys_homes_seaside/assets/rotary_telephone.jpg",
+      "hero_image": "/units/ks1_toys_homes_seaside/assets/rotary_phone_gpo_706.jpg",
+      "card_image": "/units/ks1_toys_homes_seaside/assets/rotary_phone_gpo_706.jpg",
       "banner_image": "/units/ks1_toys_homes_seaside/assets/donkey_rides_scarb.jpg",
       "banner_caption": "A small black-and-white television from the early 1950s.",
       "banner_position": "center 45%",
@@ -1776,7 +1774,7 @@ window.ks1_toys_homes_seaside_data = {
           "talk_prompt": "Trace a big circle with your finger like a spinning dial!",
           "text": "Old phones sat on a table. You spun a round dial to call. **Alexander Bell** helped make the first phone.",
           "content": "Old phones sat on a table. You spun a round dial to call. **Alexander Bell** helped make the first phone.",
-          "image": "/units/ks1_toys_homes_seaside/assets/rotary_telephone.jpg",
+          "image": "/units/ks1_toys_homes_seaside/assets/rotary_phone_gpo_706.jpg",
           "image_alt": "Vintage wooden rotary dial telephone with brass receiver cradle",
           "caption": "You spun the round dial to call a friend.",
           "image_caption": "You spun the round dial to call a friend.",
@@ -1866,8 +1864,8 @@ window.ks1_toys_homes_seaside_data = {
           "letter": "B",
           "source_letter": "B",
           "type": "image",
-          "src": "/units/ks1_toys_homes_seaside/assets/washboard_wood.jpg",
-          "image": "/units/ks1_toys_homes_seaside/assets/washboard_wood.jpg",
+          "src": "/units/ks1_toys_homes_seaside/assets/washboard_authentic_wood_metal.jpg",
+          "image": "/units/ks1_toys_homes_seaside/assets/washboard_authentic_wood_metal.jpg",
           "title": "Hand Scrubbing Washboard",
           "author": "Public domain photo",
           "date": "Modern photo of old tool",
@@ -2040,7 +2038,7 @@ window.ks1_toys_homes_seaside_data = {
           "Which old home object surprised you most?"
         ],
         "turn_and_tell": [
-          "Tell your partner: How did kitchens save time today?"
+          "Tell your partner: How do modern kitchens save time today?"
         ],
         "plenary_checks": [
           {
@@ -2061,7 +2059,7 @@ window.ks1_toys_homes_seaside_data = {
             "kind": "hook",
             "heading": "How were homes in the past different from now?",
             "text": "Step inside an old living room and kitchen! No microwave, no big flat screen, and a phone tied to the wall with a curly wire.",
-            "image": "/units/ks1_toys_homes_seaside/assets/rotary_telephone.jpg",
+            "image": "/units/ks1_toys_homes_seaside/assets/rotary_phone_gpo_706.jpg",
             "prompt": "Look & Remember: Point to our Knowledge Organiser before we start!",
             "audio": "/audio/lessons/ks1_toys_homes_seaside/th_l04_prologue.mp3"
           },
@@ -2071,7 +2069,7 @@ window.ks1_toys_homes_seaside_data = {
             "heading": "1. Phones With Spinning Dials",
             "text": "Old phones sat on a table. You spun a round dial to call. **Alexander Bell** helped make the first phone.",
             "caption": "You spun the round dial to call a friend.",
-            "image": "/units/ks1_toys_homes_seaside/assets/rotary_telephone.jpg",
+            "image": "/units/ks1_toys_homes_seaside/assets/rotary_phone_gpo_706.jpg",
             "wide_plate": false,
             "prompt": "Trace a big circle with your finger like a spinning dial!",
             "audio": "/audio/lessons/ks1_toys_homes_seaside/th_l04_b1.mp3"
@@ -2124,7 +2122,7 @@ window.ks1_toys_homes_seaside_data = {
             "heading": "Cut & Order 4-Step Cards",
             "text": "Order 4 home clues from oldest to newest: horn radio, 1950s TV, rotary phone, modern kitchen.",
             "drama": "Wash-Day Mime: Act out scrubbing on a washboard, turning a phone dial, then pressing one button on a modern machine!",
-            "image": "/units/ks1_toys_homes_seaside/assets/rotary_telephone.jpg",
+            "image": "/units/ks1_toys_homes_seaside/assets/rotary_phone_gpo_706.jpg",
             "prompt": "Remember: Talk first, draw or sort carefully, and ask a grown-up to write your words (✎) if needed!",
             "audio": "/audio/lessons/ks1_toys_homes_seaside/th_l04_task.mp3"
           },
@@ -2145,7 +2143,7 @@ window.ks1_toys_homes_seaside_data = {
                 "a": "Fridge, washing machine, or electric hob!"
               }
             ],
-            "image": "/units/ks1_toys_homes_seaside/assets/rotary_telephone.jpg",
+            "image": "/units/ks1_toys_homes_seaside/assets/rotary_phone_gpo_706.jpg",
             "prompt": "Add today's card to our Working Wall!",
             "audio": "/audio/lessons/ks1_toys_homes_seaside/th_l04_plenary.mp3"
           }
@@ -3138,12 +3136,12 @@ window.ks1_toys_homes_seaside_data = {
       "syllables": "plas · tic",
       "phonetic": "PLAS-tik",
       "tier": "2",
-      "image": "/units/ks1_toys_homes_seaside/assets/colour_bricks.jpg",
+      "image": "/units/ks1_toys_homes_seaside/assets/lego_interlocking_bricks.jpg",
       "studio_audio": "/audio/vocab/ks1_toys_homes_seaside/vocab_plastic.mp3"
     },
     {
       "term": "seaside",
-      "definition": "The town and sandy beach beside the sea.",
+      "definition": "The town and beach beside the sea.",
       "syllables": "sea · side",
       "phonetic": "SEE-syde",
       "tier": "2",
@@ -3152,4 +3150,3 @@ window.ks1_toys_homes_seaside_data = {
     }
   ]
 };
-if (typeof window !== 'undefined') { window.db = window.db || {}; window.db['ks1_toys_homes_seaside'] = { data: window.ks1_toys_homes_seaside_data }; }

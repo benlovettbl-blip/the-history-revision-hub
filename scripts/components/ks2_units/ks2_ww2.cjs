@@ -416,7 +416,7 @@ module.exports = function createKs2Ww2Bundle({
     {
       num: 1,
       title: '1. Preparing & Leaving Cities',
-      dates: 'Sept 1939',
+      dates: 'Aug–Sept 1939',
       color: '#1e3a5f',
       image: '/units/ks2_ww2/assets/evacuees_devon_arrival.jpg',
       imagePos: 'center 42%',
@@ -429,7 +429,7 @@ module.exports = function createKs2Ww2Bundle({
     {
       num: 2,
       title: '2. Persecution & Child Rescue',
-      dates: '1933–1939',
+      dates: '1933–Aug 1939',
       color: '#991b1b',
       image: '/units/ks2_ww2/assets/kristallnacht_berlin_shopfront_1938.jpg',
       imagePos: 'center 35%',
@@ -487,7 +487,7 @@ module.exports = function createKs2Ww2Bundle({
       bullets: [
         { label: 'New Worlds', text: 'City pupils saw farm pigs, fresh milk, and quiet country lanes for the first time.' },
         { label: 'Hardship', text: 'Many missed Mum and Dad deeply; some host homes welcomed them warmly, others did not.' },
-        { label: 'Home Guard', text: 'ARP wardens, firefighters, and teachers kept blackout patrols and lessons running.' },
+        { label: 'Civil Defence', text: 'ARP wardens, firefighters, and teachers kept blackout patrols and lessons running.' },
       ],
     },
     {
@@ -499,7 +499,7 @@ module.exports = function createKs2Ww2Bundle({
       imagePos: 'center center',
       bullets: [
         { label: 'Moral Choice', text: 'Upstanders refused to stay silent bystanders when innocent families faced danger.' },
-        { label: 'Teamwork', text: 'Warriner, Blakeway, Chadwick, Barbican, and Winton forged permits and found hosts.' },
+        { label: 'Teamwork', text: 'Warriner, Martin Blake, Chadwick, Bill Barazetti, and Winton forged permits and found hosts.' },
         { label: 'Memorials', text: 'Statues in Prague and Liverpool Street honour both rescuers and brave children.' },
       ],
     },
@@ -544,8 +544,8 @@ module.exports = function createKs2Ww2Bundle({
       term: 'Air Raid Siren',
       helper: 'Air Raid Si-ren',
       def: 'Loud rooftop horn warning streets that enemy bombers were approaching.',
-      image: '/units/ks2_ww2/assets/neville_chamberlain_1939.jpg',
-      imgStyle: 'object-fit: contain; background: #1c1917;',
+      image: '/units/ks2_ww2/assets/ww2_air_raid_siren.jpg',
+      imgStyle: 'object-fit: contain; background: #f8fafc;',
     },
     {
       term: 'Gas Mask',
@@ -746,7 +746,7 @@ module.exports = function createKs2Ww2Bundle({
       desc: 'Night bombing battered British cities while families slept in shelters, queued with ration books, dug allotments, and relied on Atlantic convoys.',
     },
     {
-      date: '1941–1945',
+      date: '1939–1945',
       title: 'Women at War & Bletchley Park',
       pages: 'pp. 16–19',
       desc: 'Land Girls, ATA pilots, factory workers, Alan Turing, and Bletchley Park codebreakers kept food, planes, and life-saving Ultra intelligence moving.',
@@ -780,7 +780,7 @@ module.exports = function createKs2Ww2Bundle({
       periodLabel: '1933–1945',
       coverImageOverride: '/units/ks2_ww2/assets/st_pauls_blitz_damage_iwm_tr1693.jpg',
       coverImagePosition: 'center 15%',
-      coverCaptionOverride: 'Original wartime colour photograph of St Paul’s Cathedral standing intact above cleared Blitz rubble in London, 1944 (IWM TR 1693).',
+      coverCaptionOverride: 'Original wartime colour photograph of St Paul’s Cathedral standing intact above cleared Blitz rubble in London, 1944.',
       lessonDateFallbacks: {
         1: 'Sept 1939',
         2: '1–3 Sept 1939',
@@ -799,7 +799,8 @@ module.exports = function createKs2Ww2Bundle({
         11: 'After the War: Windermere Children',
       },
       containImages: [
-        'neville_chamberlain_1939.jpg',
+        'ww2_air_raid_siren.jpg',
+    'women_aircraft_workers_ww2.jpg',
         'l01_blk1_hitler_no_warning_poster_iwmpst13861.jpg',
         'blackout_kerb_precautions_london_1941.jpg',
         'evacuation_poster_inf3_87_1939.jpg',
@@ -813,7 +814,8 @@ module.exports = function createKs2Ww2Bundle({
         'alan_turing_portrait.jpg',
       ],
       containBgColors: {
-        'neville_chamberlain_1939.jpg': '#141414',
+        'ww2_air_raid_siren.jpg': '#f8fafc',
+    'women_aircraft_workers_ww2.jpg': '#fdf8ee',
         'l01_blk1_hitler_no_warning_poster_iwmpst13861.jpg': '#f5f0e1',
         'blackout_kerb_precautions_london_1941.jpg': '#e2e8f0',
         'evacuation_poster_inf3_87_1939.jpg': '#e7e5e4',
@@ -831,7 +833,7 @@ module.exports = function createKs2Ww2Bundle({
         1: { badge: 'Did You Know?', text: 'Britain also built 1.5 million baby gas-mask helmets with hand pumps and red-and-blue "Mickey Mouse" masks so toddlers felt less frightened.' },
         2: { badge: 'Read the Map:', text: 'Follow two green evacuation arrows from London and Liverpool. Why were rural counties in Wales, Devon, and Scotland chosen as safe zones?' },
         3: { badge: 'Look Closely:', text: 'Three generations of the Kracowski family smile outdoors in 1935 — showing the happy, everyday European Jewish life shattered by Nazi laws.' },
-        4: { badge: 'Read the Map:', text: 'Trace Vera’s route from Prague across Frankfurt and the Dutch border. Why did children need to cross into the Netherlands to reach Britain?' },
+        4: { badge: 'Read the Map:', text: 'Trace the train route from Prague across Frankfurt and the Dutch border. Why did children need to cross into the Netherlands to reach Britain?' },
         5: { badge: 'Look Closely:', text: 'Notice the single suitcase and the two children in bronze on Platform 1 — memorials now honour the Kindertransport in both Prague and London.' },
         6: { badge: 'Read the Map:', text: 'Spot six bombed towns outside London — from Clydebank and Belfast to Coventry and Plymouth. What wartime work did these cities share?' },
         7: { badge: 'Read the Map:', text: 'Look at the red dashed Mid-Atlantic Air Gap. How did Bletchley Park codebreakers help Allied supply ships cross that ocean danger zone?' },

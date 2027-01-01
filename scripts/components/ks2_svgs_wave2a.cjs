@@ -92,7 +92,7 @@ const SVGS = {
   <circle cx="52" cy="107" r="4" fill="#92400e"/><circle cx="71" cy="107" r="4" fill="#92400e"/><circle cx="90" cy="107" r="4" fill="#92400e"/>
   <text x="106" y="92" font-size="7" font-weight="800" fill="#0f172a">SLEDGES &amp; LOG ROLLERS</text>
   <text x="106" y="103" font-size="6.5" fill="#334155">Hauled with ox-hide ropes over</text>
-  <text x="106" y="112" font-size="6.5" fill="#334155">rolling timber logs without cranes</text>
+  <text x="104" y="112" font-size="6.1" fill="#334155">timber rollers (no cranes)</text>
   <!-- Step 3: Mortise and Tenon Joint -->
   <rect x="11" y="124" width="198" height="110" rx="5" fill="#f8fafc" stroke="#0f172a" stroke-width="1.2"/>
   <text x="110" y="137" text-anchor="middle" font-size="7.4" font-weight="800" fill="#78350f">3. MORTISE &amp; TENON STONE JOINT</text>
@@ -104,17 +104,18 @@ const SVGS = {
   <!-- Top Lintel hovering/locking -->
   <rect x="40" y="144" width="140" height="14" rx="2" fill="#e2e8f0" stroke="#0f172a" stroke-width="1.3"/>
   <text x="110" y="153" text-anchor="middle" font-size="6.7" font-weight="800" fill="#0f172a">TOP LINTEL LOCKS OVER PEGS</text>
-  <line x1="71" y1="163" x2="96" y2="176" stroke="#b45309" stroke-width="1.1"/>
-  <text x="110" y="185" text-anchor="middle" font-size="6.7" font-weight="700" fill="#b45309">Carved stone peg</text>
-  <text x="110" y="196" text-anchor="middle" font-size="6.4" fill="#334155">(fits hole under lintel)</text>
-  <text x="110" y="218" text-anchor="middle" font-size="6.5" font-weight="700" fill="#1e3a8a">Aligned to Midwinter Sunset!</text>
+  <line x1="71" y1="163" x2="92" y2="174" stroke="#b45309" stroke-width="1.1"/>
+  <text x="110" y="179" text-anchor="middle" font-size="5.8" font-weight="700" fill="#b45309">Stone peg</text>
+  <text x="110" y="189" text-anchor="middle" font-size="5.4" fill="#334155">fits hole</text>
+  <text x="110" y="197" text-anchor="middle" font-size="5.4" fill="#334155">under lintel</text>
+  <text x="110" y="231" text-anchor="middle" font-size="5.8" font-weight="700" fill="#1e3a8a">Aligned to Midwinter Sunset!</text>
 </svg>`,
     },
     {
       caption: 'Diagram Clue: Copper and tin came from regions 300 miles apart',
       svg: `<svg viewBox="0 0 220 245" width="100%" height="100%" font-family="Lexend, Segoe UI, Arial, sans-serif" xmlns="http://www.w3.org/2000/svg">
   <rect x="3" y="3" width="214" height="239" rx="7" fill="#fdfbf7" stroke="#78350f" stroke-width="1.5"/>
-  <text x="110" y="18" text-anchor="middle" font-size="8.3" font-weight="800" fill="#78350f">THE BRONZE TRADE RECIPE (~2300 BC)</text>
+  <text x="110" y="18" text-anchor="middle" font-size="8.3" font-weight="800" fill="#78350f">THE BRONZE TRADE RECIPE (c. 1900–1600 BC)</text>
   <!-- Copper box -->
   <rect x="12" y="30" width="88" height="52" rx="5" fill="#ecfdf5" stroke="#047857" stroke-width="1.3"/>
   <text x="56" y="45" text-anchor="middle" font-size="7.5" font-weight="800" fill="#065f46">COPPER ORE (90%)</text>
@@ -132,10 +133,10 @@ const SVGS = {
   <line x1="164" y1="82" x2="124" y2="104" stroke="#b45309" stroke-width="2"/>
   <text x="110" y="96" text-anchor="middle" font-size="9" font-weight="800" fill="#b45309">+</text>
   <!-- Crucible -->
-  <path d="M78,106 L142,106 L130,152 L90,152 Z" fill="#fef3c7" stroke="#b45309" stroke-width="1.6"/>
-  <path d="M95,120 Q110,112 125,120" fill="none" stroke="#dc2626" stroke-width="2"/>
-  <text x="110" y="135" text-anchor="middle" font-size="7.3" font-weight="800" fill="#78350f">1,100°C MELTING</text>
-  <text x="110" y="146" text-anchor="middle" font-size="6.4" font-weight="700" fill="#991b1b">Charcoal &amp; bellows</text>
+  <path d="M62,106 L158,106 L148,154 L72,154 Z" fill="#fef3c7" stroke="#b45309" stroke-width="1.6"/>
+  <path d="M84,119 Q110,111 136,119" fill="none" stroke="#dc2626" stroke-width="2"/>
+  <text x="110" y="134" text-anchor="middle" font-size="6.5" font-weight="800" fill="#78350f">1,100°C MELTING</text>
+  <text x="110" y="146" text-anchor="middle" font-size="5.9" font-weight="700" fill="#991b1b">Charcoal &amp; bellows</text>
   <!-- Output arrow -->
   <line x1="110" y1="152" x2="110" y2="171" stroke="#0f172a" stroke-width="2"/>
   <polygon points="105,168 115,168 110,175" fill="#0f172a"/>
@@ -156,24 +157,25 @@ const SVGS = {
   <rect x="12" y="28" width="196" height="54" rx="5" fill="#fff" stroke="#1e3a8a" stroke-width="1.2"/>
   <circle cx="36" cy="55" r="15" fill="#fef3c7" stroke="#b45309" stroke-width="1.6"/>
   <circle cx="36" cy="55" r="4" fill="#78350f"/>
-  <text x="60" y="43" font-size="7.4" font-weight="800" fill="#1e3a8a">1. BRITAIN'S OLDEST COMPLETE WHEEL</text>
-  <text x="60" y="55" font-size="6.5" fill="#334155">1-metre wooden cartwheel preserved in Must Farm</text>
-  <text x="60" y="66" font-size="6.5" font-weight="700" fill="#0f172a">Proves horse-drawn carts carried heavy goods inland</text>
+  <text x="58" y="42" font-size="6.4" font-weight="800" fill="#1e3a8a">1. OLDEST COMPLETE WHEEL</text>
+  <text x="58" y="54" font-size="5.9" fill="#334155">1-metre wooden cartwheel at Must Farm</text>
+  <text x="58" y="65" font-size="5.8" font-weight="700" fill="#0f172a">Carts carried heavy goods inland</text>
   <!-- Find 2 -->
   <rect x="12" y="88" width="196" height="54" rx="5" fill="#fff" stroke="#047857" stroke-width="1.2"/>
   <path d="M21,118 L51,118 L45,127 L27,127 Z" fill="#92400e"/>
-  <text x="60" y="103" font-size="7.4" font-weight="800" fill="#065f46">2. THE DOVER PLANK BOAT (c. 1550 BC)</text>
-  <text x="60" y="115" font-size="6.5" fill="#334155">Oak planks stitched with yew &amp; sealed with moss</text>
-  <text x="60" y="126" font-size="6.5" font-weight="700" fill="#0f172a">Proves brave sea crossings to mainland Europe</text>
+  <text x="58" y="102" font-size="6.4" font-weight="800" fill="#065f46">2. DOVER PLANK BOAT (c. 1550 BC)</text>
+  <text x="58" y="114" font-size="5.9" fill="#334155">Oak planks stitched with yew &amp; moss</text>
+  <text x="58" y="125" font-size="5.8" font-weight="700" fill="#0f172a">Brave sea trips to mainland Europe</text>
   <!-- Find 3 -->
   <rect x="12" y="148" width="196" height="54" rx="5" fill="#fff" stroke="#7c2d12" stroke-width="1.2"/>
   <circle cx="28" cy="174" r="5" fill="#2563eb"/><circle cx="38" cy="179" r="5" fill="#38bdf8"/><circle cx="46" cy="172" r="5" fill="#1d4ed8"/>
-  <text x="60" y="163" font-size="7.4" font-weight="800" fill="#7c2d12">3. MEDITERRANEAN GLASS BEADS</text>
-  <text x="60" y="175" font-size="6.5" fill="#334155">Blue glass necklaces found in Fenland stilt mud</text>
-  <text x="60" y="186" font-size="6.5" font-weight="700" fill="#0f172a">Proves trade links 2,000+ miles to the Mediterranean!</text>
+  <text x="58" y="162" font-size="6.4" font-weight="800" fill="#7c2d12">3. MEDITERRANEAN GLASS BEADS</text>
+  <text x="58" y="174" font-size="5.9" fill="#334155">Blue beads found in Fenland stilt mud</text>
+  <text x="58" y="185" font-size="5.8" font-weight="700" fill="#0f172a">Trade links 2,000+ miles away!</text>
   <!-- Summary -->
-  <rect x="12" y="209" width="196" height="25" rx="4" fill="#0f172a"/>
-  <text x="110" y="225" text-anchor="middle" font-size="6.8" font-weight="700" fill="#fde68a">Must Farm Mud (2016): Oxygen-free silt froze 3,000-year-old clues!</text>
+  <rect x="12" y="208" width="196" height="27" rx="4" fill="#0f172a"/>
+  <text x="110" y="219" text-anchor="middle" font-size="5.9" font-weight="700" fill="#fde68a">Must Farm Mud (2016):</text>
+  <text x="110" y="229" text-anchor="middle" font-size="5.8" font-weight="600" fill="#fef3c7">Oxygen-free silt saved 3,000-year-old clues!</text>
 </svg>`,
     },
     {
@@ -330,7 +332,7 @@ const SVGS = {
   <text x="157" y="70" text-anchor="middle" font-size="6.1" fill="#334155">Desert salt pulls out all</text>
   <text x="157" y="77" text-anchor="middle" font-size="6.1" fill="#334155">water so body never rots</text>
   <rect x="18" y="86" width="184" height="28" rx="4" fill="#f8fafc" stroke="#cbd5e1"/>
-  <text x="110" y="98" text-anchor="middle" font-size="6.5" font-weight="700" fill="#0f172a">Days 41–70: Linen bandages + protective amulets wrapped tight</text>
+  <text x="110" y="97" text-anchor="middle" font-size="5.7" font-weight="700" fill="#0f172a">Days 41–70: Linen bandages &amp; protective amulets</text>
   <text x="110" y="109" text-anchor="middle" font-size="6.3" fill="#b45309">Soul needed a recognisable body to live forever!</text>
   <!-- Scale Box -->
   <rect x="10" y="129" width="200" height="106" rx="5" fill="#fef3c7" fill-opacity="0.4" stroke="#b45309" stroke-width="1.3"/>
@@ -386,8 +388,9 @@ const SVGS = {
   <path d="M22,52 L54,52 L54,68 L74,68 L74,84 L196,84 L196,102 L22,102 Z" fill="#e2e8f0" stroke="#475569"/>
   <rect x="88" y="88" width="100" height="11" fill="#fde68a" stroke="#b45309"/>
   <text x="138" y="96" text-anchor="middle" font-size="6.2" font-weight="800" fill="#78350f">5,398 Untouched Treasures!</text>
-  <text x="130" y="61" font-size="6.4" font-weight="700" fill="#0f172a">Water Boy Hussein Abd el-Rassul</text>
-  <text x="130" y="72" font-size="6.4" fill="#334155">spotted first stone step under sand</text>
+  <text x="126" y="57" text-anchor="middle" font-size="5.6" font-weight="700" fill="#0f172a">Water boy Hussein Abd el-Rassul</text>
+  <text x="126" y="67" text-anchor="middle" font-size="5.6" fill="#334155">spotted the first stone step</text>
+  <text x="126" y="76" text-anchor="middle" font-size="5.6" fill="#334155">hidden under desert sand</text>
   <!-- Cleopatra Bottom -->
   <rect x="11" y="117" width="198" height="118" rx="5" fill="#eff6ff" stroke="#1e3a8a" stroke-width="1.2"/>
   <text x="110" y="130" text-anchor="middle" font-size="7.2" font-weight="800" fill="#1e3a8a">2. QUEEN CLEOPATRA VII &amp; ROME (30 BC)</text>

@@ -222,7 +222,7 @@ EXACT PAGE MAPPING (always cite Document page numbers!):
 ${mapping}
 
 Inspect EVERY page visually AND read ALL text carefully. Flag ONLY genuine defects (do NOT praise or pad):
-1. school_anonymity_leak (HIGH): ANY real-world school name (e.g. Meoncross), private school email domains, teacher surnames, school phone numbers, or school crest.
+1. school_anonymity_leak (HIGH): ANY real-world school name (a specific named school instead of generic white-label branding), private school email domains, teacher surnames, school phone numbers, or school crest.
 2. safeguarding_or_age_appropriateness (HIGH): ANY KS3/GCSE atrocity/exam leak (e.g. graphic violence, adult exam rubrics/AO codes), frightening/unsuitable imagery for ages 5–11, or stigma labels like "SEN" / "Overlay" (must use "Easy Read" / "Page Tint" / "grown-up can help").
 3. historical_fact_error (HIGH/MED): Wrong dates, anachronisms, chronology errors, myths stated as fact (e.g. 1666 thatch roof myth, enslaved pyramid builders myth), later engravings falsely labelled as contemporary eyewitnesses, or internal contradictions.
 4. caption_photo_conflict / image_crop_or_mismatch (HIGH/MED): Caption contradicting photo/engraving, broken/blank image boxes, severed heads/clipped portraits, watermarks, museum colour bars/rulers, distracting foreign background signage/modern exhibit boards, crude clip-art, Word Bank picture not depicting the word, colliding SVG/map labels, or dropped map polygons.

@@ -606,7 +606,8 @@
             "Describe how victims scratched Latin pleas onto soft lead sheets and folded them tight.",
             "Name goddess Sulis Minerva and what victims hoped she would make the guilty thief do."
           ],
-          "model_answer": "Looking closely at Source A, robbed bathers at Aquae Sulis scratched curses onto folded lead sheets because Roman Britain had no police force to track down unseen thieves. Folding their scratched Latin curse tablets into the steaming spring, victims begged goddess Sulis Minerva to make the thief sleepless until their stolen cloak or coins were returned!"
+          "model_answer": "Looking closely at Source A, robbed bathers at Aquae Sulis scratched curses onto folded lead sheets because Roman Britain had no police force to track down unseen thieves. Folding their scratched Latin curse tablets into the steaming spring, victims begged goddess Sulis Minerva to make the thief sleepless until their stolen cloak or coins were returned!",
+          "source_id": "ks2_crime_and_punishment_l1_src_c"
         },
         {
           "id": "ks2_crime_and_punishment_l1_t2",
@@ -1683,7 +1684,8 @@
             "Define wergild (\"person-price\") and how silver shillings compensated the victim’s family.",
             "Note whether every rank (noble thane vs ceorl farmer) had the same shilling value!"
           ],
-          "model_answer": "Looking at Source A, Anglo-Saxon kings wrote down exact shilling fines in Old English because clear wergild (\"person-price\") payments stopped angry families starting deadly blood feuds. Instead of taking violent revenge, wrongdoers paid silver shillings to the victim’s kin—although a noble thane’s 1,200-shilling wergild was worth six times a ceorl farmer’s 200 shillings!"
+          "model_answer": "Looking at Source A, Anglo-Saxon kings wrote down exact shilling fines in Old English because clear wergild (\"person-price\") payments stopped angry families starting deadly blood feuds. Instead of taking violent revenge, wrongdoers paid silver shillings to the victim’s kin—although a noble thane’s 1,200-shilling wergild was worth six times a ceorl farmer’s 200 shillings!",
+          "source_id": "ks2_crime_and_punishment_l2_src_b"
         },
         {
           "id": "ks2_crime_and_punishment_l2_t2",
@@ -2162,7 +2164,7 @@
         ],
         "source_context": {
           "Source B": "Unlike ankle stocks where offenders sat down, the tall wooden pillory locked your head and hands upright—though crowds sometimes cheered popular prisoners with flowers instead of rotten food! **Hinge Question:** How could public shaming in a market-square pillory backfire if local townspeople actually liked the prisoner?",
-          "Source A": "Clause 39 of Magna Carta declared that not even the King could lock up free people without lawful judgment by their peers or the law of the land! **Hinge Question:** Why do courts around the world still quote 1215 Magna Carta more than 800 years later?",
+          "Source A": "Clause 39 of Magna Carta declared that not even the King could lock up free people without lawful judgement by their peers or the law of the land! **Hinge Question:** Why do courts around the world still quote 1215 Magna Carta more than 800 years later?",
           "Source C": "Monks watched from a small chamber above Durham’s north door day and night to let breathless fugitives inside and ring the Galilee bell! **Hinge Question:** Why did medieval England allow churches to shelter fugitives for nearly forty days instead of letting angry crowds grab them?"
         },
         "delivery_plan": {
@@ -2374,8 +2376,8 @@
               "caption": "One of the four surviving original 1215 Latin parchment copies of Magna Carta sealed under King John at Runnymede.",
               "author": "Royal Chancery Scribes and English Barons at Runnymede",
               "date": "June 1215",
-              "context": "Clause 39 of Magna Carta declared that not even the King could lock up free people without lawful judgment by their peers or the law of the land! **Hinge Question:** Why do courts around the world still quote 1215 Magna Carta more than 800 years later?",
-              "source_context": "Clause 39 of Magna Carta declared that not even the King could lock up free people without lawful judgment by their peers or the law of the land! **Hinge Question:** Why do courts around the world still quote 1215 Magna Carta more than 800 years later?",
+              "context": "Clause 39 of Magna Carta declared that not even the King could lock up free people without lawful judgement by their peers or the law of the land! **Hinge Question:** Why do courts around the world still quote 1215 Magna Carta more than 800 years later?",
+              "source_context": "Clause 39 of Magna Carta declared that not even the King could lock up free people without lawful judgement by their peers or the law of the land! **Hinge Question:** Why do courts around the world still quote 1215 Magna Carta more than 800 years later?",
               "question_badge": "Historical Significance",
               "question": "Look closely at this worn 1215 parchment in Source A. Why do people still celebrate its written promises today?",
               "model_answer": "Magna Carta wrote down that even the King had to obey the law. It also promised free people a fair trial before being locked up.",
@@ -2487,8 +2489,8 @@
           "caption": "One of the four surviving original 1215 Latin parchment copies of Magna Carta sealed under King John at Runnymede.",
           "author": "Royal Chancery Scribes and English Barons at Runnymede",
           "date": "June 1215",
-          "context": "Clause 39 of Magna Carta declared that not even the King could lock up free people without lawful judgment by their peers or the law of the land! **Hinge Question:** Why do courts around the world still quote 1215 Magna Carta more than 800 years later?",
-          "source_context": "Clause 39 of Magna Carta declared that not even the King could lock up free people without lawful judgment by their peers or the law of the land! **Hinge Question:** Why do courts around the world still quote 1215 Magna Carta more than 800 years later?",
+          "context": "Clause 39 of Magna Carta declared that not even the King could lock up free people without lawful judgement by their peers or the law of the land! **Hinge Question:** Why do courts around the world still quote 1215 Magna Carta more than 800 years later?",
+          "source_context": "Clause 39 of Magna Carta declared that not even the King could lock up free people without lawful judgement by their peers or the law of the land! **Hinge Question:** Why do courts around the world still quote 1215 Magna Carta more than 800 years later?",
           "question_badge": "Historical Significance",
           "question": "Look closely at this worn 1215 parchment in Source A. Why do people still celebrate its written promises today?",
           "model_answer": "Magna Carta wrote down that even the King had to obey the law. It also promised free people a fair trial before being locked up.",
@@ -2727,7 +2729,8 @@
             "Explain how many days of safe sanctuary the fugitive received away from the king’s sheriff.",
             "State the two choices the fugitive faced when their sanctuary time ran out."
           ],
-          "model_answer": "Looking closely at Source A, when a medieval fugitive struck the bronze Sanctuary Knocker on Durham Cathedral, watching monks unlocked the oak door and granted 37 to 40 days of safe Church sanctuary. No royal sheriff or angry crowd could seize them inside church walls, giving the fugitive time to choose between standing lawful royal trial or walking to a port for lifelong exile abroad!"
+          "model_answer": "Looking closely at Source A, when a medieval fugitive struck the bronze Sanctuary Knocker on Durham Cathedral, watching monks unlocked the oak door and granted 37 to 40 days of safe Church sanctuary. No royal sheriff or angry crowd could seize them inside church walls, giving the fugitive time to choose between standing lawful royal trial or walking to a port for lifelong exile abroad!",
+          "source_id": "ks2_crime_and_punishment_l3_src_c"
         },
         {
           "id": "ks2_crime_and_punishment_l3_t2",
@@ -2914,14 +2917,14 @@
           "question": "What vital right did Clause 39 of 1215 Magna Carta promise free citizens?",
           "q": "What vital right did Clause 39 of 1215 Magna Carta promise free citizens?",
           "options": [
-            "No free person faced prison without lawful judgment by peers",
+            "No free person faced prison without lawful judgement by peers",
             "Every villager could hunt wild deer inside royal forests freely",
             "Priests would lead Trial by Combat inside every market square",
             "Local sheriffs could jail suspects without asking twelve jurors"
           ],
-          "answer": "No free person faced prison without lawful judgment by peers",
-          "a": "No free person faced prison without lawful judgment by peers",
-          "explanation": "At Runnymede in 1215, King John sealed Magna Carta promising that no free person could be imprisoned without lawful judgment by their peers."
+          "answer": "No free person faced prison without lawful judgement by peers",
+          "a": "No free person faced prison without lawful judgement by peers",
+          "explanation": "At Runnymede in 1215, King John sealed Magna Carta promising that no free person could be imprisoned without lawful judgement by their peers."
         },
         {
           "stage": 2,
@@ -3026,7 +3029,7 @@
           "duration": "Short Classroom Film",
           "pathway": "Enquiry Evidence",
           "teacher_guidance": "Full Short Clip | Lesson Phase: Act 2 Anchor | Trace why King John was forced to seal Magna Carta in 1215 and how Clause 39 shaped fair jury trials.",
-          "viewing_task": "Quick Check: Why were people across England so angry with King John before June 1215?\nClass Discussion: Why does Clause 39 (\"lawful judgment of peers\") still protect ordinary citizens today?",
+          "viewing_task": "Quick Check: Why were people across England so angry with King John before June 1215?\nClass Discussion: Why does Clause 39 (\"lawful judgement of peers\") still protect ordinary citizens today?",
           "model_answer": "Quick Check: King John demanded heavy taxes for failed wars and locked up rivals without fair trials.\nClass Discussion: It stops any leader locking people up unfairly and guarantees a proper trial before independent jurors and judges!",
           "channel": "British Library"
         }
@@ -3757,7 +3760,7 @@
           "type": "source_clues",
           "title": "1. Primary Evidence Detective",
           "topic": "1. Primary Evidence Detective",
-          "question": "Inspect Source A. How does this 1567 woodcut show Tudor attitudes toward \"sturdy beggars\"?",
+          "question": "Inspect Source A. How does this 1567 woodcut show Tudor attitudes towards \"sturdy beggars\"?",
           "starter": "Looking closely at Source A, Thomas Harman’s 1567 woodcut reveals that Tudor authorities treated healthy \"sturdy beggars\"...",
           "word_bank": [
             "vagrants",
@@ -4816,8 +4819,8 @@
           "type": "source_clues",
           "title": "1. Primary Evidence Detective",
           "topic": "1. Primary Evidence Detective",
-          "question": "Study Source C. Why did British judges transport over 160,000 convicts to Australia between 1787 and 1868?",
-          "starter": "Looking closely at Source C, British courts shipped over 160,000 convicts in chains to Australia between 1787 and 1868 because...",
+          "question": "Study Source A. Why did British judges transport over 160,000 convicts to Australia between 1787 and 1868?",
+          "starter": "Looking closely at Source A, British courts shipped over 160,000 convicts in chains to Australia between 1787 and 1868 because...",
           "word_bank": [
             "Bloody Code",
             "Thames prison hulks",
@@ -4835,7 +4838,8 @@
             "Mention overcrowded Thames prison hulks holding convicts before the eight-month ocean voyage.",
             "Describe the hard-labour work convicts performed building roads and farms in Australia."
           ],
-          "model_answer": "Looking closely at Source C, British courts shipped over 160,000 convicts in chains to Australia between 1787 and 1868 because juries hated hanging petty thieves under the Bloody Code. Held first on damp Thames prison hulks, convicts endured an eight-month voyage of transportation to build colonial roads and farms in Australia, banishing offenders far from Britain!"
+          "model_answer": "Looking closely at Source C, British courts shipped over 160,000 convicts in chains to Australia between 1787 and 1868 because juries hated hanging petty thieves under the Bloody Code. Held first on damp Thames prison hulks, convicts endured an eight-month voyage of transportation to build colonial roads and farms in Australia, banishing offenders far from Britain!",
+          "source_id": "ks2_crime_and_punishment_l5_src_a"
         },
         {
           "id": "ks2_crime_and_punishment_l5_t2",

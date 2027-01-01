@@ -18,7 +18,7 @@
       "key_stage": "Key Stage 2",
       "exam_board": "Key Stage 2 National Curriculum (History)",
       "total_lessons": 11,
-      "total_sources": 116,
+      "total_sources": 117,
       "sources": [
         {
           "lesson_num": 0,
@@ -1649,6 +1649,21 @@
           "commercial_use_permitted": true,
           "source_url": "https://www.naturalearthdata.com/about/terms-of-use/",
           "asset_path": "/units/ks2_ww2/assets/windermere_rescue_flight_map_1945.svg"
+        },
+        {
+          "lesson_num": 0,
+          "lesson_title": "Print Suite Visual Asset (Primary Vision Sweep)",
+          "source_id": "ks2_ww2_asset_ww2_air_raid_siren_jpg",
+          "artifact_title": "Air raid siren from Hillingdon House roof, RAF Uxbridge.jpg",
+          "date": "2011-05-31",
+          "creator": "Harrison49",
+          "repository": "Wikimedia Commons / Museum Open Access",
+          "accession_id": "ww2_air_raid_siren.jpg",
+          "rights_status": "CC BY-SA 3.0",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Air_raid_siren_from_Hillingdon_House_roof,_RAF_Uxbridge.jpg",
+          "asset_path": "/units/ks2_ww2/assets/ww2_air_raid_siren.jpg",
+          "verified_visual_notes": "Eyes-First inspected via read_file on 2027-01-01 during primary Vision fix sweep."
         }
       ]
     },
@@ -42652,9 +42667,24 @@
           "commercial_use_permitted": true,
           "source_url": "https://commons.wikimedia.org/wiki/File:Romano-Celtic_mirror_(Desborough).jpg",
           "asset_path": "/images/ks2_stone_to_iron_age/museum/museum_06_desborough_bronze_mirror.jpg"
+        },
+        {
+          "lesson_num": 0,
+          "lesson_title": "Print Suite Visual Asset (Primary Vision Sweep)",
+          "source_id": "ks2_stone_to_iron_age_asset_flag_fen_wooden_posts_jpg",
+          "artifact_title": "Flag Fen wooden posts.jpg",
+          "date": "21 July 2012 (original upload date)",
+          "creator": "User:Midnightblueowl",
+          "repository": "Wikimedia Commons / Museum Open Access",
+          "accession_id": "flag_fen_wooden_posts.jpg",
+          "rights_status": "CC BY-SA 3.0",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Flag_Fen_wooden_posts.jpg",
+          "asset_path": "/units/ks2_stone_to_iron_age/assets/flag_fen_wooden_posts.jpg",
+          "verified_visual_notes": "Eyes-First inspected via read_file on 2027-01-01 during primary Vision fix sweep."
         }
       ],
-      "total_sources": 57,
+      "total_sources": 58,
       "key_stage": "Key Stage 2"
     },
     "ks2_ancient_egypt": {
@@ -43506,9 +43536,24 @@
           "commercial_use_permitted": true,
           "source_url": "https://commons.wikimedia.org/wiki/File:Imhotep,_donated_by_Padisu_MET_DP164134_(cropped).jpg",
           "asset_path": "/images/callsigns/imhotep-of-memphis.jpg"
+        },
+        {
+          "lesson_num": 0,
+          "lesson_title": "Print Suite Visual Asset (Primary Vision Sweep)",
+          "source_id": "ks2_ancient_egypt_asset_sennedjem_fields_colour_met_jpg",
+          "artifact_title": "Sennedjem and Iineferti in the Fields of Iaru MET DT11771.jpg",
+          "date": "A.D. 1922; original ca. 1295–1213 B.C.\nPeriod: 20th century; original New Kingdom\nDynasty: Dynasty 19\nReign: reign of Ramesses I–Ramesses II",
+          "creator": "Charles K. Wilkinson",
+          "repository": "Wikimedia Commons / Museum Open Access",
+          "accession_id": "sennedjem_fields_colour_met.jpg",
+          "rights_status": "CC0",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Sennedjem_and_Iineferti_in_the_Fields_of_Iaru_MET_DT11771.jpg",
+          "asset_path": "/units/ks2_ancient_egypt/assets/sennedjem_fields_colour_met.jpg",
+          "verified_visual_notes": "Eyes-First inspected via read_file on 2027-01-01 during primary Vision fix sweep."
         }
       ],
-      "total_sources": 60,
+      "total_sources": 61,
       "key_stage": "Key Stage 2"
     },
     "ks2_ancient_greece": {
@@ -105547,7 +105592,7 @@
       "key_stage": "Key Stage 1",
       "exam_board": "UK National Curriculum Key Stage 1 Primary History",
       "total_lessons": 6,
-      "total_sources": 30,
+      "total_sources": 31,
       "sources": [
         {
           "lesson_num": 0,
@@ -105998,6 +106043,21 @@
           "source_url": "https://commons.wikimedia.org/wiki/File:Beardman_or_Bellarmine_jug_MET_SF08_56_1_img2.jpg",
           "asset_path": "/images/ks1_great_fire_of_london/museum/bartmann_stoneware_jug_17c.jpg",
           "verified_visual_notes": "Round speckled brown salt-glazed stoneware jug photographed against neutral grey, showing a moulded bearded face with blue glaze accents below the neck and a stamped portrait medallion on the belly."
+        },
+        {
+          "lesson_num": 0,
+          "lesson_title": "Print Suite Visual Asset (Primary Vision Sweep)",
+          "source_id": "ks1_great_fire_of_london_asset_firebreak_gap_plate_png",
+          "artifact_title": "HistoryStep Editorial Plate — Firebreak Gap",
+          "date": "2027 (illustrating 1666 firebreak)",
+          "creator": "HistoryStep Editorial Engine",
+          "repository": "Wikimedia Commons / Museum Open Access",
+          "accession_id": "firebreak_gap_plate.png",
+          "rights_status": "HistoryStep IP (composited from PD/CC verified unit plates)",
+          "commercial_use_permitted": true,
+          "source_url": "https://historystep.co.uk",
+          "asset_path": "/units/ks1_great_fire_of_london/assets/firebreak_gap_plate.png",
+          "verified_visual_notes": "Eyes-First inspected via read_file on 2027-01-01 during primary Vision fix sweep."
         }
       ]
     },
@@ -129009,7 +129069,7 @@
       "key_stage": "Key Stage 1",
       "exam_board": "UK National Curriculum Key Stage 1 Primary History",
       "total_lessons": 6,
-      "total_sources": 33,
+      "total_sources": 37,
       "sources": [
         {
           "lesson_num": 0,
@@ -129505,6 +129565,66 @@
           "source_url": "https://commons.wikimedia.org/wiki/File:GPO_332_Director_Telephone.JPG",
           "asset_path": "/images/ks1_toys_homes_seaside/museum/gpo_332_bakelite_telephone.jpg",
           "verified_visual_notes": "Glossy black British GPO 332 Bakelite rotary dial telephone with chrome finger wheel, central card reading ENTERPRISE 1193, coiled handset cord, and front GPO dialling instruction strip."
+        },
+        {
+          "lesson_num": 0,
+          "lesson_title": "Print Suite Visual Asset (Primary Vision Sweep)",
+          "source_id": "ks1_toys_homes_seaside_asset_lego_interlocking_bricks_jpg",
+          "artifact_title": "Lego Color Bricks.jpg",
+          "date": "2007-12-01 23:01",
+          "creator": "Alan Chia",
+          "repository": "Wikimedia Commons / Museum Open Access",
+          "accession_id": "lego_interlocking_bricks.jpg",
+          "rights_status": "CC BY-SA 2.0",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Lego_Color_Bricks.jpg",
+          "asset_path": "/units/ks1_toys_homes_seaside/assets/lego_interlocking_bricks.jpg",
+          "verified_visual_notes": "Eyes-First inspected via read_file on 2027-01-01 during primary Vision fix sweep."
+        },
+        {
+          "lesson_num": 0,
+          "lesson_title": "Print Suite Visual Asset (Primary Vision Sweep)",
+          "source_id": "ks1_toys_homes_seaside_asset_washboard_authentic_wood_metal_jpg",
+          "artifact_title": "Washboard, MCCC, Mentone 7-2012 (7557588766).jpg",
+          "date": "2012-07-12 12:24:00",
+          "creator": "inkknife_2000 (7.5 million views +)",
+          "repository": "Wikimedia Commons / Museum Open Access",
+          "accession_id": "washboard_authentic_wood_metal.jpg",
+          "rights_status": "CC BY-SA 2.0",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Washboard,_MCCC,_Mentone_7-2012_(7557588766).jpg",
+          "asset_path": "/units/ks1_toys_homes_seaside/assets/washboard_authentic_wood_metal.jpg",
+          "verified_visual_notes": "Eyes-First inspected via read_file on 2027-01-01 during primary Vision fix sweep."
+        },
+        {
+          "lesson_num": 0,
+          "lesson_title": "Print Suite Visual Asset (Primary Vision Sweep)",
+          "source_id": "ks1_toys_homes_seaside_asset_rotary_phone_gpo_706_jpg",
+          "artifact_title": "GPO 706 Green Telephone.JPG",
+          "date": "25 October 2007 (original upload date)",
+          "creator": "Deben Dave at English Wikipedia",
+          "repository": "Wikimedia Commons / Museum Open Access",
+          "accession_id": "rotary_phone_gpo_706.jpg",
+          "rights_status": "CC BY-SA 3.0",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:GPO_706_Green_Telephone.JPG",
+          "asset_path": "/units/ks1_toys_homes_seaside/assets/rotary_phone_gpo_706.jpg",
+          "verified_visual_notes": "Eyes-First inspected via read_file on 2027-01-01 during primary Vision fix sweep."
+        },
+        {
+          "lesson_num": 0,
+          "lesson_title": "Print Suite Visual Asset (Primary Vision Sweep)",
+          "source_id": "ks1_toys_homes_seaside_asset_tablet_hands_real_jpg",
+          "artifact_title": "Tablet hands.jpg",
+          "date": "2014-02-02 12:20:46",
+          "creator": "Geralt",
+          "repository": "Wikimedia Commons / Museum Open Access",
+          "accession_id": "tablet_hands_real.jpg",
+          "rights_status": "CC0",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Tablet_hands.jpg",
+          "asset_path": "/units/ks1_toys_homes_seaside/assets/tablet_hands_real.jpg",
+          "verified_visual_notes": "Eyes-First inspected via read_file on 2027-01-01 during primary Vision fix sweep."
         }
       ]
     },
@@ -129514,7 +129634,7 @@
       "key_stage": "Key Stage 1",
       "exam_board": "UK National Curriculum Key Stage 1 Primary History",
       "total_lessons": 6,
-      "total_sources": 30,
+      "total_sources": 32,
       "sources": [
         {
           "lesson_num": 0,
@@ -129965,6 +130085,36 @@
           "source_url": "https://commons.wikimedia.org/wiki/File:Bronze_mortar,_England,_1766-1788_Wellcome_L0057968.jpg",
           "asset_path": "/images/ks1_nurses_who_changed_history/museum/bronze_apothecary_mortar_pestle.jpg",
           "verified_visual_notes": "Studio photograph of a flared dark bronze mortar with an embossed floral and shell band around its waist, hammered inner bowl with small sticker 59, and a matching metal pestle resting inside."
+        },
+        {
+          "lesson_num": 0,
+          "lesson_title": "Print Suite Visual Asset (Primary Vision Sweep)",
+          "source_id": "ks1_nurses_who_changed_history_asset_selimiye_barracks_clean_jpg",
+          "artifact_title": "The Selimiye Barracks (8425276098).jpg",
+          "date": "2013-01-23 20:23",
+          "creator": "Grzegorz Jereczek from Gdańsk, Poland",
+          "repository": "Wikimedia Commons / Museum Open Access",
+          "accession_id": "selimiye_barracks_clean.jpg",
+          "rights_status": "CC BY-SA 2.0",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:The_Selimiye_Barracks_(8425276098).jpg",
+          "asset_path": "/units/ks1_nurses_who_changed_history/assets/selimiye_barracks_clean.jpg",
+          "verified_visual_notes": "Eyes-First inspected via read_file on 2027-01-01 during primary Vision fix sweep."
+        },
+        {
+          "lesson_num": 0,
+          "lesson_title": "Print Suite Visual Asset (Primary Vision Sweep)",
+          "source_id": "ks1_nurses_who_changed_history_asset_modern_hospital_ward_clean_jpg",
+          "artifact_title": "Patient room with hospital bed.jpg",
+          "date": "2004-11-15",
+          "creator": "Diane A. Reid (Photographer)",
+          "repository": "Wikimedia Commons / Museum Open Access",
+          "accession_id": "modern_hospital_ward_clean.jpg",
+          "rights_status": "Public domain",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Patient_room_with_hospital_bed.jpg",
+          "asset_path": "/units/ks1_nurses_who_changed_history/assets/modern_hospital_ward_clean.jpg",
+          "verified_visual_notes": "Eyes-First inspected via read_file on 2027-01-01 during primary Vision fix sweep."
         }
       ]
     },
@@ -130434,7 +130584,7 @@
       "key_stage": "Key Stage 1",
       "exam_board": "UK National Curriculum Key Stage 1 Primary History",
       "total_lessons": 6,
-      "total_sources": 25,
+      "total_sources": 27,
       "sources": [
         {
           "lesson_num": 0,
@@ -130810,6 +130960,36 @@
           "source_url": "https://commons.wikimedia.org/wiki/File:Large_Victorian_terraced_houses,_North_Farm_Rd_-_geograph.org.uk_-_1927399.jpg",
           "asset_path": "/units/ks1_local_history_doorstep/assets/victorian_terrace_uk.jpg",
           "verified_visual_notes": "Large Victorian terraced houses, North Farm Rd - geograph.org.uk - 1927399"
+        },
+        {
+          "lesson_num": 0,
+          "lesson_title": "Print Suite Visual Asset (Primary Vision Sweep)",
+          "source_id": "ks1_local_history_doorstep_asset_postbox_cypher_closeup_jpg",
+          "artifact_title": "Postbox Royal Cypher-EIIR.jpg",
+          "date": "2010-09-06 00:13",
+          "creator": "Type_K_Pillar_Box.jpg: Kitmaster\nderivative work: Vclaw (talk)",
+          "repository": "Wikimedia Commons / Museum Open Access",
+          "accession_id": "postbox_cypher_closeup.jpg",
+          "rights_status": "Public domain",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Postbox_Royal_Cypher-EIIR.jpg",
+          "asset_path": "/units/ks1_local_history_doorstep/assets/postbox_cypher_closeup.jpg",
+          "verified_visual_notes": "Eyes-First inspected via read_file on 2027-01-01 during primary Vision fix sweep."
+        },
+        {
+          "lesson_num": 0,
+          "lesson_title": "Print Suite Visual Asset (Primary Vision Sweep)",
+          "source_id": "ks1_local_history_doorstep_asset_modern_primary_school_uk_jpg",
+          "artifact_title": "Whithorn Primary School (new) - geograph.org.uk - 1450764.jpg",
+          "date": "2009-08-09",
+          "creator": "Richard Law",
+          "repository": "Wikimedia Commons / Museum Open Access",
+          "accession_id": "modern_primary_school_uk.jpg",
+          "rights_status": "CC BY-SA 2.0",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Whithorn_Primary_School_(new)_-_geograph.org.uk_-_1450764.jpg",
+          "asset_path": "/units/ks1_local_history_doorstep/assets/modern_primary_school_uk.jpg",
+          "verified_visual_notes": "Eyes-First inspected via read_file on 2027-01-01 during primary Vision fix sweep."
         }
       ]
     },
@@ -130819,7 +130999,7 @@
       "key_stage": "Key Stage 1",
       "exam_board": "UK National Curriculum Key Stage 1 Primary History",
       "total_lessons": 6,
-      "total_sources": 27,
+      "total_sources": 28,
       "sources": [
         {
           "lesson_num": 0,
@@ -131225,6 +131405,21 @@
           "source_url": "https://commons.wikimedia.org/wiki/File:A_Medieval_silver_penny_of_Edward_I_(AD._1272-1307),_dating_to_AD._1282-1289._(FindID_997816).jpg",
           "asset_path": "/images/ks1_castles_and_monarchs/museum/edward_i_silver_penny_pas.jpg",
           "verified_visual_notes": "Both sides of a tiny hammered silver penny of King Edward I photographed beside a 3 cm ruler scale: crowned facing head of the king on the left and a long cross with three tiny pellets in each quarter on the right."
+        },
+        {
+          "lesson_num": 0,
+          "lesson_title": "Print Suite Visual Asset (Primary Vision Sweep)",
+          "source_id": "ks1_castles_and_monarchs_asset_european_plate_armour_alt_jpg",
+          "artifact_title": "Field Armor of King Henry VIII of England (reigned 1509–47) MET DT205963.jpg",
+          "date": "circa 1544date QS:P571,+1544-00-00T00:00:00Z/9,P1480,Q5727902",
+          "creator": "Unknown authorUnknown author",
+          "repository": "Wikimedia Commons / Museum Open Access",
+          "accession_id": "european_plate_armour_alt.jpg",
+          "rights_status": "CC0",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Field_Armor_of_King_Henry_VIII_of_England_(reigned_1509%E2%80%9347)_MET_DT205963.jpg",
+          "asset_path": "/units/ks1_castles_and_monarchs/assets/european_plate_armour_alt.jpg",
+          "verified_visual_notes": "Eyes-First inspected via read_file on 2027-01-01 during primary Vision fix sweep."
         }
       ]
     },
@@ -141422,5 +141617,5 @@
   "last_audit": "2026-12-24",
   "total_verified_assets": 9726,
   "total_sources_documented": 9970,
-  "last_updated": "2026-12-26"
+  "last_updated": "2027-01-01"
 }

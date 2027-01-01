@@ -581,8 +581,8 @@ window.UNIT_DATA = {
           "type": "source_clues",
           "title": "1. Primary Evidence Detective",
           "topic": "1. Primary Evidence Detective",
-          "question": "Look closely at Source B. How did Rowland Hill’s 1840 Penny Black make posting letters fairer for poor families?",
-          "starter": "Looking closely at Source B, Rowland Hill’s 1840 Penny Black stamp transformed letter-writing for poor families because...",
+          "question": "Look closely at Source A. How did Rowland Hill’s 1840 Penny Black make posting letters fairer for poor families?",
+          "starter": "Looking closely at Source A, Rowland Hill’s 1840 Penny Black stamp transformed letter-writing for poor families because...",
           "word_bank": [
             "May 1840",
             "Penny Black",
@@ -600,7 +600,8 @@ window.UNIT_DATA = {
             "Describe how much the new sticky Penny Black stamp cost in May 1840.",
             "Mention how fast mail trains and red V.R. pillar boxes linked distant families!"
           ],
-          "model_answer": "Looking closely at Source B, Rowland Hill’s 1840 Penny Black stamp transformed letter-writing for poor families because receivers no longer had to pay costly mileage fees on the doorstep. From May 1840, anyone could stick on a one-penny Penny Black stamp, drop their letter into a red V.R. pillar box, and send news across Britain by fast mail train!"
+          "model_answer": "Looking closely at Source B, Rowland Hill’s 1840 Penny Black stamp transformed letter-writing for poor families because receivers no longer had to pay costly mileage fees on the doorstep. From May 1840, anyone could stick on a one-penny Penny Black stamp, drop their letter into a red V.R. pillar box, and send news across Britain by fast mail train!",
+          "source_id": "ks2_victorian_britain_l1_src_b"
         },
         {
           "id": "ks2_victorian_britain_l1_t2",
@@ -1626,8 +1627,8 @@ window.UNIT_DATA = {
           "type": "source_clues",
           "title": "1. Primary Evidence Detective",
           "topic": "1. Primary Evidence Detective",
-          "question": "Study Source B. What does this 1842 woodcut reveal about the work of child \"hurriers\" underground?",
-          "starter": "Looking closely at Source B, the 1842 Royal Commission woodcut reveals that child hurriers underground...",
+          "question": "Study Source A. What does this 1842 woodcut reveal about the work of child \"hurriers\" underground?",
+          "starter": "Looking closely at Source A, the 1842 Royal Commission woodcut reveals that child hurriers underground...",
           "word_bank": [
             "hurriers",
             "corves",
@@ -1645,7 +1646,8 @@ window.UNIT_DATA = {
             "Explain how the front child uses a leather belt and chain while two smaller children push.",
             "Mention why printed pictures like this shocked London MPs in 1842!"
           ],
-          "model_answer": "Looking closely at Source B, the 1842 Royal Commission woodcut reveals that child hurriers underground had to crawl bent double through a cramped, low coal seam. Wearing a tight leather belt and chain between the legs, the older child pulls heavy wooden coal corves uphill while two smaller children push from behind—shocking MPs who had never seen inside a pit!"
+          "model_answer": "Looking closely at Source B, the 1842 Royal Commission woodcut reveals that child hurriers underground had to crawl bent double through a cramped, low coal seam. Wearing a tight leather belt and chain between the legs, the older child pulls heavy wooden coal corves uphill while two smaller children push from behind—shocking MPs who had never seen inside a pit!",
+          "source_id": "ks2_victorian_britain_l2_src_c"
         },
         {
           "id": "ks2_victorian_britain_l2_t2",
@@ -5851,7 +5853,8 @@ window.UNIT_DATA = {
             "Explain what happened if the front wheel hit a rut or stone in the road!",
             "Show how John Kemp Starley’s 1885 equal-wheeled chain safety bicycle let women and men ride safely."
           ],
-          "model_answer": "Looking closely at Source A, the high-wheeled penny-farthing was soon replaced by the 1885 safety bicycle because sitting five feet high above the front axle made hitting any stone a dangerous headfirst crash! In 1885, John Kemp Starley’s chain-driven safety bicycle with two equal wheels made cycling far safer and gave Victorian women and men joyful outdoor freedom."
+          "model_answer": "Looking closely at Source A, the high-wheeled penny-farthing was soon replaced by the 1885 safety bicycle because sitting five feet high above the front axle made hitting any stone a dangerous headfirst crash! In 1885, John Kemp Starley’s chain-driven safety bicycle with two equal wheels made cycling far safer and gave Victorian women and men joyful outdoor freedom.",
+          "source_id": "ks2_victorian_britain_l6_src_b"
         },
         {
           "id": "ks2_victorian_britain_l6_t2",

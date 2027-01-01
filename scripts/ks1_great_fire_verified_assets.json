@@ -583,6 +583,20 @@
       "height": 1400,
       "bytes": 207435,
       "sha256": "627e69f0b7fff9195cf378ec23c1e170f2f29bdc8faf1f6c2f29552710c5bf41"
+    },
+    {
+      "file": "firebreak_gap_plate.png",
+      "asset_path": "/units/ks1_great_fire_of_london/assets/firebreak_gap_plate.png",
+      "creator": "HistoryStep Editorial Engine",
+      "license": "HistoryStep IP (composited from PD/CC verified unit plates)",
+      "source_url": "https://historystep.co.uk",
+      "commercial_use_permitted": true,
+      "verified_era": "2027 (illustrating 1666 firebreak)",
+      "verified_visual_notes": "Eyes-First inspected via read_file on 2027-01-01 during primary Vision fix sweep.",
+      "width": 1760,
+      "height": 1120,
+      "source_title": "firebreak_gap_plate.png",
+      "bytes": 1279581
     }
   ]
 }

@@ -1588,13 +1588,11 @@ window.UNIT_DATA = {
           "starter": "Looking closely at Source A, Emperor Claudius wanted Romans to see his marble statue as a mighty conqueror because...",
           "word_bank": [
             "Emperor Claudius",
-            "oak-leaf crown",
             "Roman senators",
             "AD 43 conquest"
           ],
           "key_terms": [
             "Emperor Claudius",
-            "oak-leaf crown",
             "Roman senators",
             "AD 43 conquest"
           ],
@@ -3521,7 +3519,8 @@ window.UNIT_DATA = {
             "Explain how height gave Roman sentries a clear view for miles north into Caledonia.",
             "Mention how guarded milecastle gates controlled travellers, stopped raids, and collected taxes."
           ],
-          "model_answer": "Looking closely at Source A, guarded stone Milecastles along the high crags helped Roman soldiers spot raiders for miles across the northern hills. Built every Roman mile along Hadrian’s Wall, strong gatehouses like Milecastle 39 forced travellers and merchants through controlled doorways where troops prevented raids and collected border taxes."
+          "model_answer": "Looking closely at Source A, guarded stone Milecastles along the high crags helped Roman soldiers spot raiders for miles across the northern hills. Built every Roman mile along Hadrian’s Wall, strong gatehouses like Milecastle 39 forced travellers and merchants through controlled doorways where troops prevented raids and collected border taxes.",
+          "source_id": "ks2_romans_l4_src_b"
         },
         {
           "id": "ks2_romans_l4_t2",

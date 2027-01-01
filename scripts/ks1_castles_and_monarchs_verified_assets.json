@@ -484,6 +484,19 @@
       "height": 1000,
       "bytes": 166806,
       "sha256": "67ed90d6a52c8034817737309c71d7d045b3af0fae7562132f12e694cfed7d47"
+    },
+    {
+      "file": "european_plate_armour_alt.jpg",
+      "asset_path": "/units/ks1_castles_and_monarchs/assets/european_plate_armour_alt.jpg",
+      "creator": "Unknown authorUnknown author",
+      "license": "CC0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Field_Armor_of_King_Henry_VIII_of_England_(reigned_1509%E2%80%9347)_MET_DT205963.jpg",
+      "commercial_use_permitted": true,
+      "verified_era": "circa 1544",
+      "verified_visual_notes": "Eyes-First inspected via read_file on 2027-01-01 during primary Vision fix sweep.",
+      "width": 998,
+      "height": 1280,
+      "source_title": "european_plate_armour_alt.jpg"
     }
   ],
   "count": 27

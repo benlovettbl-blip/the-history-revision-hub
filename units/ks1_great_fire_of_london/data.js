@@ -3699,8 +3699,9 @@ window.ks1_great_fire_of_london_data = {
       "syllables": "fire · break",
       "phonetic": "FY-er-brayk",
       "tier": "3",
-      "image": "/units/ks1_great_fire_of_london/assets/fire_hook_historic.jpg",
-      "studio_audio": "/audio/vocab/ks1_great_fire_of_london/vocab_firebreak.mp3"
+      "image": "/units/ks1_great_fire_of_london/assets/firebreak_gap_plate.png",
+      "studio_audio": "/audio/vocab/ks1_great_fire_of_london/vocab_firebreak.mp3",
+      "contain": true
     },
     {
       "term": "brick",
@@ -3722,4 +3723,3 @@ window.ks1_great_fire_of_london_data = {
     }
   ]
 };
-if (typeof window !== 'undefined') { window.db = window.db || {}; window.db['ks1_great_fire_of_london'] = { data: window.ks1_great_fire_of_london_data }; }

@@ -516,7 +516,7 @@ function buildTextbookHtml(unitData) {
 // ============================================================================
 const SOURCE_A_STARTERS = [
   'Looking closely at Source A, the steep earth banks and deep ditches helped protect a Celtic tribe because...',
-  'Looking closely at Source A, Emperor Claudius wore an oak-leaf crown on his marble statue so Romans would see him as...',
+  'Looking closely at Source A, Emperor Claudius’s serious marble portrait bust helped Romans see him as...',
   'Looking closely at Source A, Tacitus explains that the Iceni rose up in fury because Roman officials...',
   'Looking closely at Source A, guarded stone Milecastles along the high crags helped Roman soldiers...',
   'Looking closely at Source A, gently curved stone highways with side ditches helped armies and carts travel because...',

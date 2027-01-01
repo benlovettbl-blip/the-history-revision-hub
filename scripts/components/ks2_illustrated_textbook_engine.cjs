@@ -1083,7 +1083,7 @@ const NATIVE_PRINT_GRAPHICS = {
             <span class="ng-icon">${SVG_FLINT_AXE}</span>
             <div>
               <div class="ng-col-title">1. Stone Age</div>
-              <div class="ng-col-dates">c. 800,000–2500 BC</div>
+              <div class="ng-col-dates">c. 850,000–2500 BC</div>
             </div>
           </div>
           <div class="ng-rows">
@@ -1300,7 +1300,7 @@ const DEFAULT_STONE_AGE_PARTNER_CHECKS = [
   { q: "How did builders move Stonehenge's 25-tonne sarsens?", page: 'p. 7' },
   { q: 'Which two metals did smiths melt to cast bronze?', page: 'p. 9' },
   { q: "Why did wet mud save Must Farm's wood and cloth?", page: 'p. 11' },
-  { q: 'Why could more villages own iron tools than bronze?', page: 'p. 13' },
+  { q: 'Why could more villages own iron tools than bronze?', page: 'p. 12' },
 ];
 
 const DEFAULT_STONE_AGE_PICTURE_WORD_BANK = [
@@ -2057,8 +2057,8 @@ const UNIT_CONFIGS = {
     theme: DEFAULT_THEME,
     unitTitle: 'Stone Age to Iron Age Britain',
     unitHeaderTitle: 'Stone Age to Iron Age',
-    unitSubtitle: 'Hunter-Gatherers to Hillforts • c. 800,000 BC – AD 43',
-    periodLabel: 'c. 800,000 BC – AD 43',
+    unitSubtitle: 'Hunter-Gatherers to Hillforts • c. 850,000 BC – AD 43',
+    periodLabel: 'c. 850,000 BC – AD 43',
     coverImagePosition: 'center 76%',
     lessonDateFallbacks: {},
     containImages: [],
@@ -2068,7 +2068,7 @@ const UNIT_CONFIGS = {
       headLeft: 'The Big Picture • Four Ages',
       headRight: 'How Britain Changed',
       title: 'How Britain Changed',
-      subtitle: 'Compare homes, tools, and big breakthroughs across 800,000 years of prehistory.',
+      subtitle: 'Compare homes, tools, and big breakthroughs across 850,000 years of prehistory.',
       eras: DEFAULT_STONE_AGE_FOUR_AGES,
       partnerChecks: DEFAULT_STONE_AGE_PARTNER_CHECKS,
     },

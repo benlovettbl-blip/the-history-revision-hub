@@ -581,8 +581,8 @@ window.UNIT_DATA = {
           "type": "source_clues",
           "title": "1. Primary Evidence Detective",
           "topic": "1. Primary Evidence Detective",
-          "question": "Look at Source B. How can you tell these iron eben swords were made for royal ceremonies rather than battlefield fighting?",
-          "starter": "Looking closely at Source B, historians can tell these iron eben swords were ceremonial symbols of royal power because...",
+          "question": "Look at Source A. How can you tell these iron eben swords were made for royal ceremonies rather than battlefield fighting?",
+          "starter": "Looking closely at Source A, historians can tell these iron eben swords were ceremonial symbols of royal power because...",
           "word_bank": [
             "leaf-shaped",
             "iron blacksmiths",
@@ -600,7 +600,8 @@ window.UNIT_DATA = {
             "Notice the round loop handles designed for spinning in salute rather than stabbing.",
             "Explain what skilled iron forging shows about craftworkers under the Ogiso and Obas."
           ],
-          "model_answer": "Looking closely at Source B, historians can tell these iron eben swords were ceremonial symbols of royal power because their wide, flat leaf-shaped blades are pierced with neat decorative holes rather than thick battle edges. Forged by skilled iron blacksmiths with looped handles for spinning in salute, they honoured royal authority under Benin’s Ogiso and Oba rulers!"
+          "model_answer": "Looking closely at Source B, historians can tell these iron eben swords were ceremonial symbols of royal power because their wide, flat leaf-shaped blades are pierced with neat decorative holes rather than thick battle edges. Forged by skilled iron blacksmiths with looped handles for spinning in salute, they honoured royal authority under Benin’s Ogiso and Oba rulers!",
+          "source_id": "ks2_kingdom_of_benin_l1_src_c"
         },
         {
           "id": "ks2_kingdom_of_benin_l1_t2",
@@ -1635,7 +1636,8 @@ window.UNIT_DATA = {
             "Spot the leaf-shaped ceremonial eben sword and tall beaded headdress.",
             "Describe what the flanking shield-bearing guards and horn-blower are doing."
           ],
-          "model_answer": "Looking closely at Source A, the Benin sculptor showed who held the highest royal authority by casting the main leader right in the centre at the largest scale. Wearing a tall coral-and-leopard-tooth headdress and raising a ceremonial eben sword, he is protected on both sides by smaller shield-bearing guards and attendants!"
+          "model_answer": "Looking closely at Source A, the Benin sculptor showed who held the highest royal authority by casting the main leader right in the centre at the largest scale. Wearing a tall coral-and-leopard-tooth headdress and raising a ceremonial eben sword, he is protected on both sides by smaller shield-bearing guards and attendants!",
+          "source_id": "ks2_kingdom_of_benin_l2_src_b"
         },
         {
           "id": "ks2_kingdom_of_benin_l2_t2",
@@ -2704,7 +2706,8 @@ window.UNIT_DATA = {
             "Explain how over nine hundred plaques were fastened onto tall wooden courtyard pillars.",
             "Show how court scenes and symbols worked together as Benin’s visual history archive!"
           ],
-          "model_answer": "Looking closely at the corners of Source A, we can tell how this brass plaque was displayed because round nail holes were pierced right through the metal. Over nine hundred cast brass plaques were nailed onto tall wooden palace pillars around the Oba’s courtyards, creating a shining visual history archive of kings, officials, and ceremonies!"
+          "model_answer": "Looking closely at the corners of Source A, we can tell how this brass plaque was displayed because round nail holes were pierced right through the metal. Over nine hundred cast brass plaques were nailed onto tall wooden palace pillars around the Oba’s courtyards, creating a shining visual history archive of kings, officials, and ceremonies!",
+          "source_id": "ks2_kingdom_of_benin_l3_src_b"
         },
         {
           "id": "ks2_kingdom_of_benin_l3_t2",
@@ -3750,7 +3753,8 @@ window.UNIT_DATA = {
             "Define her new royal title Iyoba (Queen Mother) and explain where Esigie wore this mask (on his hip!).",
             "Point out the tiny bearded Portuguese sailors along her crown and why white ivory honoured sea-god Olokun."
           ],
-          "model_answer": "Looking closely at Source A, Oba Esigie ordered this pale carved ivory pendant mask to honour his mother Idia because her wise counsel helped him defeat rival armies from Idah. Naming her Benin’s first Iyoba (Queen Mother), Esigie wore her mask on his hip—carved from white ivory sacred to sea-god Olokun and topped with tiny bearded Portuguese sailors!"
+          "model_answer": "Looking closely at Source A, Oba Esigie ordered this pale carved ivory pendant mask to honour his mother Idia because her wise counsel helped him defeat rival armies from Idah. Naming her Benin’s first Iyoba (Queen Mother), Esigie wore her mask on his hip—carved from white ivory sacred to sea-god Olokun and topped with tiny bearded Portuguese sailors!",
+          "source_id": "ks2_kingdom_of_benin_l4_src_b"
         },
         {
           "id": "ks2_kingdom_of_benin_l4_t2",
@@ -4814,7 +4818,8 @@ window.UNIT_DATA = {
             "Name what Benin exported in return (spicy Benin pepper, woven cotton cloth, and carved ivory).",
             "Explain how Igun Street casters melted thousands of manillas down for lost-wax casting!"
           ],
-          "model_answer": "Looking closely at Source A, the two bearded Portuguese merchants are holding stacks of heavy horseshoe-shaped brass manillas. By trading fiery Benin pepper, cotton cloth, and ivory for tens of thousands of manillas, the Oba gave Igun Street furnaces huge supplies of metal to melt down for lost-wax casting—sparking a Golden Age of palace plaques!"
+          "model_answer": "Looking closely at Source A, the two bearded Portuguese merchants are holding stacks of heavy horseshoe-shaped brass manillas. By trading fiery Benin pepper, cotton cloth, and ivory for tens of thousands of manillas, the Oba gave Igun Street furnaces huge supplies of metal to melt down for lost-wax casting—sparking a Golden Age of palace plaques!",
+          "source_id": "ks2_kingdom_of_benin_l5_src_b"
         },
         {
           "id": "ks2_kingdom_of_benin_l5_t2",

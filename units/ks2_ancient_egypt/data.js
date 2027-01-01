@@ -268,7 +268,7 @@ window.UNIT_DATA = {
           "title": "c. 3500–3100 BC: Shaduf Levers, Papyrus Marshes & Nile Boats",
           "text": "<span class=\"para-ref\">[1.3]</span> As dark mud dried, farmers ploughed fields and dug **irrigation** ditches. They swung a wooden lever called a **shaduf** [shah-DOOF] to lift cool Nile water and water higher gardens easily! Damp Kemet soil grew golden wheat and barley that fed Nile towns.<br><br><span class=\"para-ref\">[1.4]</span> Families picked blue flax for linen and cut tall **papyrus** [puh-PY-rus] reeds in marshes. Wooden boats carried grain between towns. Boats drifted north on the river current, then raised square sails to catch the wind south!",
           "content": "<span class=\"para-ref\">[1.3]</span> As dark mud dried, farmers ploughed fields and dug **irrigation** ditches. They swung a wooden lever called a **shaduf** [shah-DOOF] to lift cool Nile water and water higher gardens easily! Damp Kemet soil grew golden wheat and barley that fed Nile towns.<br><br><span class=\"para-ref\">[1.4]</span> Families picked blue flax for linen and cut tall **papyrus** [puh-PY-rus] reeds in marshes. Wooden boats carried grain between towns. Boats drifted north on the river current, then raised square sails to catch the wind south!",
-          "image": "/units/ks2_ancient_egypt/assets/sennedjem_tomb_mural_deir.jpg",
+          "image": "/units/ks2_ancient_egypt/assets/sennedjem_fields_colour_met.jpg",
           "image_alt": "Vibrant Ancient Egyptian tomb mural from Sennedjem’s tomb at Deir el-Medina showing harvesting golden wheat, pulling flax, and canals lined with trees",
           "caption": "Painted tomb wall from Deir el-Medina showing golden wheat, green flax, and date palms growing beside blue water canals.",
           "image_caption": "Painted tomb wall from Deir el-Medina showing golden wheat, green flax, and date palms growing beside blue water canals.",
@@ -303,7 +303,7 @@ window.UNIT_DATA = {
           "plate_tabs": [
             {
               "label": "Nile Harvest",
-              "image": "/units/ks2_ancient_egypt/assets/sennedjem_tomb_mural_deir.jpg",
+              "image": "/units/ks2_ancient_egypt/assets/sennedjem_fields_colour_met.jpg",
               "image_alt": "Vibrant Ancient Egyptian tomb mural from Sennedjem’s tomb at Deir el-Medina showing harvesting golden wheat, pulling flax, and canals lined with trees",
               "caption": "Painted tomb wall from Deir el-Medina showing golden wheat, green flax, and date palms growing beside blue water canals."
             },
@@ -950,7 +950,7 @@ window.UNIT_DATA = {
             "badge": "Stage 2",
             "heading": "Shaduf Levers & Nile Boats",
             "date": "c. 3500–3100 BC",
-            "img": "/units/ks2_ancient_egypt/assets/sennedjem_tomb_mural_deir.jpg",
+            "img": "/units/ks2_ancient_egypt/assets/sennedjem_fields_colour_met.jpg",
             "mode": "contain",
             "stat": "Wheat, Flax, Papyrus Reeds & River Highway",
             "connective": "Clever farmers watered fields and turned the river into a busy highway.",
@@ -2721,7 +2721,8 @@ window.UNIT_DATA = {
             "Explain which of those three languages scholars in 1822 could already read fluently.",
             "Show how Jean-François Champollion matched Greek royal names like Ptolemy and Cleopatra to oval cartouches."
           ],
-          "model_answer": "Looking closely at Source A, the three different scripts carved onto the Rosetta Stone allowed Champollion to crack Egyptian hieroglyphs in 1822 because scholars could already read the Ancient Greek band at the bottom. Matching Greek royal names like Ptolemy and Cleopatra to oval hieroglyphic cartouches unlocked Egypt’s written voice!"
+          "model_answer": "Looking closely at Source A, the three different scripts carved onto the Rosetta Stone allowed Champollion to crack Egyptian hieroglyphs in 1822 because scholars could already read the Ancient Greek band at the bottom. Matching Greek royal names like Ptolemy and Cleopatra to oval hieroglyphic cartouches unlocked Egypt’s written voice!",
+          "source_id": "ks2_ancient_egypt_l3_src_c"
         },
         {
           "id": "ks2_ancient_egypt_l3_t2",
@@ -4876,7 +4877,7 @@ window.UNIT_DATA = {
           "starter": "Both Pharaoh Hatshepsut and Pharaoh Ramesses II achieved remarkable things during the New Kingdom, however...",
           "word_bank": [
             "Hatshepsut",
-            "Deir el-Bahari",
+            "Deir el-Bahri",
             "Ramesses II",
             "Abu Simbel"
           ],

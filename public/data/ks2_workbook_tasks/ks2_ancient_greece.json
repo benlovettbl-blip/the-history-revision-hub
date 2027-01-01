@@ -634,7 +634,7 @@
             "sourceImage": "/units/ks2_ancient_greece/assets/alexander_heracles_silver_coin.jpg",
             "sourceAlt": "Source A: Silver Coin of Alexander Wearing Heracles’s Lion Skin (c. 325 BC)",
             "sourceCaption": "Source A: Silver Coin of Alexander Wearing Heracles’s Lion Skin (c. 325 BC)",
-            "sourceClue": "Hellenistic Clue: Shared silver coinage and the Greek language linked cities from Greece and Egypt’s Alexandria all the way toward India.",
+            "sourceClue": "Hellenistic Clue: Shared silver coinage and the Greek language linked cities from Greece and Egypt’s Alexandria all the way towards India.",
             "prompt": "Look closely at Source A. Why did minting coins like this help unite Alexander’s vast empire?",
             "starter": "Looking closely at Source A, minting silver coins of Alexander wearing Heracles’s lion skin helped unite his empire by...",
             "wordBank": [],

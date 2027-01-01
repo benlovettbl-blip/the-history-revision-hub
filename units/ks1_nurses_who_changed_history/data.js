@@ -90,7 +90,7 @@ window.ks1_nurses_who_changed_history_data = {
       "sort_cards": [
         [
           "1854 Scutari Barracks",
-          "scutari_barracks_ext.jpg"
+          "selimiye_barracks_clean.jpg"
         ],
         [
           "Lady With the Lamp",
@@ -102,7 +102,7 @@ window.ks1_nurses_who_changed_history_data = {
         ],
         [
           "Clean NHS Ward",
-          "bevan_nhs_1948.jpg"
+          "modern_hospital_ward_clean.jpg"
         ],
         [
           "St Thomas’ Today",
@@ -117,22 +117,22 @@ window.ks1_nurses_who_changed_history_data = {
       "pack2_sub": "Shuffle & put these 4 events in order!",
       "sequence_cards": [
         [
-          "1. Growing Up",
+          "Growing Up",
           "Mary grows up in sunny Kingston, Jamaica.",
           "jamaica_old.jpg"
         ],
         [
-          "2. 1854 Scutari",
+          "1854 Scutari",
           "Florence cleans dark hospital wards.",
           "scutari_ward_barrett.jpg"
         ],
         [
-          "3. 1855 British Hotel",
+          "1855 British Hotel",
           "Mary helps soldiers with soup and herbs.",
           "seacole_1857_cover.jpg"
         ],
         [
-          "4. Remembered Today",
+          "Remembered Today",
           "Statues honour both brave women in London.",
           "mary_seacole_statue.jpg"
         ]
@@ -185,7 +185,7 @@ window.ks1_nurses_who_changed_history_data = {
         "task_2": "**2. Draw a line** from each picture dot (●) to the matching word dot (●).",
         "match_pairs": [
           {
-            "image": "bevan_nhs_1948.jpg",
+            "image": "modern_hospital_ward_clean.jpg",
             "alt": "First Day of the NHS ward",
             "label": "stone barracks"
           },
@@ -195,7 +195,7 @@ window.ks1_nurses_who_changed_history_data = {
             "label": "clean NHS ward"
           },
           {
-            "image": "scutari_barracks_ext.jpg",
+            "image": "selimiye_barracks_clean.jpg",
             "alt": "Scutari barracks",
             "label": "stethoscope"
           }
@@ -3092,7 +3092,7 @@ window.ks1_nurses_who_changed_history_data = {
       "syllables": "hos · pi · tal",
       "phonetic": "HOS-pi-tul",
       "tier": "2",
-      "image": "/units/ks1_nurses_who_changed_history/assets/bevan_nhs_1948.jpg",
+      "image": "/units/ks1_nurses_who_changed_history/assets/modern_hospital_ward_clean.jpg",
       "studio_audio": "/audio/vocab/ks1_nurses_who_changed_history/vocab_hospital.mp3"
     },
     {
@@ -3101,7 +3101,7 @@ window.ks1_nurses_who_changed_history_data = {
       "syllables": "clean",
       "phonetic": "KLEEN",
       "tier": "2",
-      "image": "/units/ks1_nurses_who_changed_history/assets/nightingale_rose_diagram.jpg",
+      "image": "/units/ks1_nurses_who_changed_history/assets/bar_of_soap_linen.jpg",
       "studio_audio": "/audio/vocab/ks1_nurses_who_changed_history/vocab_clean.mp3"
     },
     {
@@ -3128,7 +3128,7 @@ window.ks1_nurses_who_changed_history_data = {
       "syllables": "heal · er",
       "phonetic": "HEE-ler",
       "tier": "2",
-      "image": "/units/ks1_nurses_who_changed_history/assets/mortar_pestle.jpg",
+      "image": "/units/ks1_nurses_who_changed_history/assets/scutari_ward_barrett.jpg",
       "studio_audio": "/audio/vocab/ks1_nurses_who_changed_history/vocab_healer.mp3"
     },
     {
@@ -3151,4 +3151,3 @@ window.ks1_nurses_who_changed_history_data = {
     }
   ]
 };
-if (typeof window !== 'undefined') { window.db = window.db || {}; window.db['ks1_nurses_who_changed_history'] = { data: window.ks1_nurses_who_changed_history_data }; }

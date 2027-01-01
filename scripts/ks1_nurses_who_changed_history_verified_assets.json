@@ -567,6 +567,36 @@
       "height": 1400,
       "bytes": 168457,
       "sha256": "ea2894dc667c1a924f5335b97a68cb9a3ae6503c0b06729519ed3553bdae1d14"
+    },
+    {
+      "file": "selimiye_barracks_clean.jpg",
+      "asset_path": "/units/ks1_nurses_who_changed_history/assets/selimiye_barracks_clean.jpg",
+      "description": "The Selimiye Barracks (8425276098).jpg",
+      "creator": "Grzegorz Jereczek from Gdańsk, Poland",
+      "license": "CC BY-SA 2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Selimiye_Barracks_(8425276098).jpg",
+      "commercial_use_permitted": true,
+      "verified_era": "2013-01-23 20:23",
+      "verified_visual_notes": "Eyes-First inspected via read_file on 2027-01-01 during primary Vision fix sweep.",
+      "width": 1280,
+      "height": 853,
+      "source_title": "selimiye_barracks_clean.jpg",
+      "bytes": 98714
+    },
+    {
+      "file": "modern_hospital_ward_clean.jpg",
+      "asset_path": "/units/ks1_nurses_who_changed_history/assets/modern_hospital_ward_clean.jpg",
+      "description": "Patient room with hospital bed.jpg",
+      "creator": "Diane A. Reid (Photographer)",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Patient_room_with_hospital_bed.jpg",
+      "commercial_use_permitted": true,
+      "verified_era": "2004-11-15",
+      "verified_visual_notes": "Eyes-First inspected via read_file on 2027-01-01 during primary Vision fix sweep.",
+      "width": 851,
+      "height": 1280,
+      "source_title": "modern_hospital_ward_clean.jpg",
+      "bytes": 185466
     }
   ],
   "count": 30

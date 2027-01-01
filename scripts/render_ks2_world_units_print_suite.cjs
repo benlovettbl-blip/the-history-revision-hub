@@ -173,7 +173,7 @@ const WORLD_PRINT_SPECS = [
       'Looking closely at Source A, pressing wedge marks into soft river clay helped early cities in Sumer and Egypt...',
       'Looking closely at Source A, the giant stepped limestone blocks of Khufu’s Great Pyramid show Egyptian crews...',
       'Looking closely at Source A, the three different scripts carved onto the Rosetta Stone allowed Champollion to...',
-      'Looking closely at Source A, the black-and-gold jackal shrine of Anubis guarded royal tombs because...',
+      'Looking closely at Source A, the bronze-and-gold statue of jackal-headed Anubis shows Egyptians believed he guarded royal tombs because...',
       'Looking closely at Source A, carving female Pharaoh Hatshepsut as a royal granite sphinx with a beard shows...',
       'Looking closely at Source A, Howard Carter and his team spent ten patient years cataloguing KV62 because...',
     ],
@@ -313,7 +313,7 @@ const WORLD_PRINT_SPECS = [
       'Missing Weapon Clue: Raised empty right hand! Holding a thunderbolt would prove Zeus; holding a three-pronged trident would prove sea-god Poseidon!',
       'Phalanx Clue: Locking heavy round shields side by side protected each hoplite’s neighbour at Marathon (490 BC) and narrow Thermopylae (480 BC).',
       'Theatre Clue: Three masked actors could switch between many characters clearly visible to 14,000 spectators on hillside stone benches!',
-      'Hellenistic Clue: Shared silver coinage and the Greek language linked cities from Greece and Egypt’s Alexandria all the way toward India.',
+      'Hellenistic Clue: Shared silver coinage and the Greek language linked cities from Greece and Egypt’s Alexandria all the way towards India.',
     ],
     milestonesSpine: [
       { date: 'c. 1600–1200 BC', title: 'Minoans & Mycenaeans', desc: 'Bronze Age Knossos on Crete and Mycenaean citadels inspire myths of the Labyrinth and Troy.' },
@@ -377,8 +377,8 @@ const WORLD_PRINT_SPECS = [
     ],
     chronoTasks: [
       [
-        'Suburbs, markets, and palaces around Baghdad grow toward nearly one million residents (c. AD 900)',
-        'The Abbasid Caliphate replaces Umayyad rule and looks east toward Mesopotamia (AD 750)',
+        'Suburbs, markets, and palaces around Baghdad grow towards nearly one million residents (c. AD 900)',
+        'The Abbasid Caliphate replaces Umayyad rule and looks east towards Mesopotamia (AD 750)',
         'King Alfred the Great defends small timber burhs in Anglo-Saxon Wessex (AD 878)',
         'Caliph al-Mansur lays out the geometric double-walled Round City of Baghdad (AD 762)',
       ],
@@ -853,7 +853,7 @@ const WORLD_PRINT_SPECS = [
       }
     ],
     "sourceStarters": [
-      "Looking closely at Source A, this finely sculpted terracotta head from Benin’s brass-casters’ quarter proves...",
+      "Looking closely at Source A, these leaf-shaped ceremonial iron eben swords from Benin show...",
       "Looking closely at Source A, the two attendants holding up the Oba’s coral-laden arms show that...",
       "Looking closely at Source A, every tiny shield, spear, and leopard-tooth collar cast on this warrior plaque helped...",
       "Looking closely at Source A, carving miniature Portuguese traders and mudfish onto Queen Mother Idia’s ivory mask shows...",
@@ -861,7 +861,7 @@ const WORLD_PRINT_SPECS = [
       "Looking closely at Source A, British officers sitting among hundreds of seized plaques and tusks in February 1897 show..."
     ],
     "sourceClueNotes": [
-      "Rainforest Craft Clue: Long before European ships arrived, Edo sculptors modelled lifelike terracotta and metal heads for sacred altars!",
+      "Royal Blade Clue: Skilled Edo blacksmiths forged leaf-shaped iron eben swords spun upright by chiefs during palace ceremonies to honour the Oba!",
       "Coral Weight Clue: Polished red sea-coral crowns, collars, and tunics were so heavy and sacred that attendants supported the Oba’s arms!",
       "Visual Archive Clue: Over 900 cast brass plaques nailed onto palace pillars recorded kings, chiefs, armour, and court ceremonies!",
       "Symbolism Clue: Creamy white ivory represented purity and sea-god Olokun, honouring Iyoba Idia’s wisdom beside her son Oba Esigie!",

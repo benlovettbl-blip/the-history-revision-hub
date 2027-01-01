@@ -108,7 +108,7 @@ async function run() {
         <div class="card-body">
           <h2>Dry Timber &amp; Fuel</h2>
           <p>Houses had wooden frames and tarred roofs. A hot, dry summer left wood and hay ready to burn.</p>
-          <div class="credit">Source: The Shambles, York (CC BY-SA 4.0)</div>
+          <div class="credit">Source: The Shambles, York</div>
         </div>
       </div>
 
@@ -122,7 +122,7 @@ async function run() {
         <div class="card-body">
           <h2>Crowded Narrow Lanes</h2>
           <p>Packed streets leaned close together so glowing flames hopped straight from house to house.</p>
-          <div class="credit">Source: C. de Jongh, c. 1650 (Public Domain)</div>
+          <div class="credit">Source: C. de Jongh, c. 1650</div>
         </div>
       </div>
 

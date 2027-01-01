@@ -240,7 +240,7 @@ const TASK3_SVGS = {
       <!-- Link 1 -->
       <rect x="16" y="36" width="188" height="52" rx="5" fill="#ffffff" stroke="#15803d" stroke-width="1.5"/>
       <circle cx="34" cy="62" r="11" fill="#166534"/><text x="34" y="66" text-anchor="middle" font-size="9" font-weight="900" fill="#ffffff">1</text>
-      <text x="52" y="53" font-size="8" font-weight="900" fill="#14532d">HOTEL ALCRON DESK (PRAGUE)</text>
+      <text x="52" y="53" font-size="8" font-weight="900" fill="#14532d">HOTEL ŠROUBEK DESK (PRAGUE)</text>
       <text x="52" y="66" font-size="7.2" font-weight="600" fill="#334155">Dec 1938: Winton cancels ski trip;</text>
       <text x="52" y="77" font-size="7.2" font-weight="600" fill="#334155">lists endangered refugee children.</text>
       <line x1="110" y1="88" x2="110" y2="100" stroke="#166534" stroke-width="2.2"/>
@@ -539,7 +539,7 @@ const STAGE_SUMMARIES = {
   8: [
     'With millions of men away fighting, Parliament passed the Dec 1941 National Service Act calling up unmarried women aged 20–30.',
     'Over 80,000 Land Girls ploughed fields and milked cows, while Lumberjills in the Timber Corps felled pine trees for coal mines.',
-    'Nearly a million "Canary Girls" filled explosive TNT shells, and 168 ATA women pilots ferried Spitfires and bombers to airfields.',
+    'Nearly a million women built munitions and aircraft (including "Canary Girls" filling shells), and 168 ATA women pilots ferried Spitfires.',
   ],
   9: [
     'German forces scrambled radio signals on Enigma machines with 158 million million million settings that reset every midnight.',
@@ -1670,7 +1670,7 @@ function buildWorksheetHtml(ws, lesson) {
           <span class="task-num-title">${esc(ws.t1Title)}</span>
           <span class="task-tag">${esc(ws.t1Tag)}</span>
         </div>
-        <div class="artifact-detective-grid">
+        <div class="artifact-detective-grid${num === 2 || num === 4 ? ' is-map' : ''}">
           <div class="artifact-container">
             <img src="${srcBImg}" class="artifact-img" alt="${esc(ws.srcBAlt || 'Source B')}">
             <p class="artifact-caption">${srcBCap}</p>
@@ -2090,7 +2090,7 @@ function buildBoundWorkbookHtml(spec, unit) {
           <span class="task-num-title"><span>${esc(ws.t1Title)}</span></span>
           <span class="task-tag">${esc(ws.t1Tag)}</span>
         </div>
-        <div class="artifact-detective-grid">
+        <div class="artifact-detective-grid${num === 2 || num === 4 ? ' is-map' : ''}">
           <div class="artifact-container">
             <img src="${srcBImg}" class="artifact-img" alt="${esc(ws.srcBAlt || 'Source B')}">
             <p class="artifact-caption">${srcBCap}</p>
@@ -2657,6 +2657,8 @@ ${stageCardsHtml}
     .task-tag { background: #e2e8f0; color: #1e293b; font-size: 6.7pt; font-weight: 700; padding: 1px 6px; border-radius: 99px; flex-shrink: 0; }
 
     .artifact-detective-grid { display: grid; grid-template-columns: 48mm 1fr; gap: 2.4mm; align-items: stretch; }
+    .artifact-detective-grid.is-map { grid-template-columns: 74mm 1fr; }
+    .artifact-detective-grid.is-map .artifact-img { height: 42mm; }
     .artifact-container { border: 1px solid #cbd5e1; border-radius: 4px; padding: 1.1mm; background: #f8fafc; display: flex; flex-direction: column; justify-content: space-between; }
     .artifact-img { width: 100%; height: 26mm; object-fit: contain; background: #fff; border-radius: 3px; }
     .artifact-caption { font-size: 6.6pt; line-height: 1.18; color: var(--ink-muted); margin-top: 0.8mm; }

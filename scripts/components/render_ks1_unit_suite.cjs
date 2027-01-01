@@ -317,12 +317,15 @@ async function renderGlueInPage(g, l, imgDataUri, unitShortLabel, isY1) {
   }
 
   if (g.family === 'sort_mat') {
-    const leftThumb = await imgDataUri(g.left_image, 420);
-    const rightThumb = await imgDataUri(g.right_image, 420);
+    const chipImgs = new Set((g.chips || []).map((c) => path.basename(String(c.image || ''))));
+    const showLeftThumb = g.left_image && !chipImgs.has(path.basename(String(g.left_image)));
+    const showRightThumb = g.right_image && !chipImgs.has(path.basename(String(g.right_image)));
+    const leftThumb = showLeftThumb ? await imgDataUri(g.left_image, 420) : '';
+    const rightThumb = showRightThumb ? await imgDataUri(g.right_image, 420) : '';
     const chips = await Promise.all(
       (g.chips || []).map(async (c) => `
         <div class="sort-chip">
-          <img src="${await imgDataUri(c.image, 460)}" alt="${esc(c.label)}" style="object-fit:${c.contain ? 'contain' : 'cover'};background:#fdf8ee;" />
+          <img src="${await imgDataUri(c.image, 460)}" alt="${esc(c.label)}" style="object-fit:${c.contain ? 'contain' : 'cover'};object-position:center top;background:#fdf8ee;" />
           <span>${esc(c.label)}</span>
         </div>`),
     );
@@ -331,8 +334,8 @@ async function renderGlueInPage(g, l, imgDataUri, unitShortLabel, isY1) {
         ${header}
         <div class="task-box">${boldInline(g.task_1)}</div>
         <div class="sort-mat">
-          <div class="sort-col"><div class="sort-hdr"><img src="${leftThumb}" alt="${esc(g.left_label)}" /><span>${esc(g.left_label)}</span></div></div>
-          <div class="sort-col after"><div class="sort-hdr"><img src="${rightThumb}" alt="${esc(g.right_label)}" /><span>${esc(g.right_label)}</span></div></div>
+          <div class="sort-col"><div class="sort-hdr">${showLeftThumb ? `<img src="${leftThumb}" alt="${esc(g.left_label)}" />` : ''}<span>${esc(g.left_label)}</span></div></div>
+          <div class="sort-col after"><div class="sort-hdr">${showRightThumb ? `<img src="${rightThumb}" alt="${esc(g.right_label)}" />` : ''}<span>${esc(g.right_label)}</span></div></div>
         </div>
         <div style="font-size:10.8pt;font-weight:700;color:#0f766e;margin-bottom:2mm;">✂ Cut out these ${(g.chips || []).length} clues (3 fit in each column above!):</div>
         <div class="sort-cuts">${chips.join('')}</div>
@@ -776,22 +779,22 @@ async function renderKs1UnitSuite(unitId, options = {}) {
     .match-pic img { max-width: 100%; max-height: 24mm; object-fit: contain; border-radius: 4px; }
     .match-dots { display: flex; justify-content: space-between; align-items: center; font-size: 18pt; font-weight: 700; color: ${palette.primary}; padding: 0 1mm; }
     .match-word { background: #fff7ed; border: 2px solid ${palette.primary}; border-radius: 8px; padding: 3.5mm; font-size: 13.2pt; font-weight: 700; text-align: center; color: ${palette.dark}; }
-    .tl-targets { display: grid; grid-template-columns: repeat(2, 88mm); justify-content: space-between; gap: 3.5mm 0; margin-bottom: 4mm; }
-    .tl-slot { width: 88mm; height: 42mm; background: #fffbeb; border: 2.5px solid #d97706; border-radius: 10px; display: flex; align-items: flex-start; justify-content: flex-start; padding: 2mm 3mm; }
-    .tl-badge { background: ${palette.primary}; color: #fff; font-size: 12pt; font-weight: 700; padding: 0.8mm 3mm; border-radius: 999px; }
-    .tl-cuts { display: grid; grid-template-columns: repeat(2, 82mm); justify-content: space-between; gap: 3.5mm 0; }
-    .tl-card { width: 82mm; height: 38mm; background: #fff; border: 2px dashed ${palette.teal}; border-radius: 10px; padding: 2.2mm; display: grid; grid-template-columns: 34mm 1fr; gap: 2.8mm; align-items: center; font-size: 9.6pt; line-height: 1.26; color: #1e293b; }
-    .tl-card img { width: 34mm; height: 32mm; object-fit: cover; border-radius: 6px; border: 1px solid #cbd5e1; }
-    .tl-card strong { color: ${palette.dark}; font-size: 10.4pt; display: block; margin-bottom: 0.8mm; }
+    .tl-targets { display: grid; grid-template-columns: repeat(2, 88mm); justify-content: space-between; gap: 3.2mm 0; margin-bottom: 4mm; }
+    .tl-slot { width: 88mm; height: 45mm; background: #fffbeb; border: 2.5px solid #d97706; border-radius: 10px; display: flex; align-items: flex-start; justify-content: flex-start; padding: 1.6mm 2.5mm; }
+    .tl-badge { background: ${palette.primary}; color: #fff; font-size: 10.5pt; font-weight: 700; padding: 0.6mm 2.8mm; border-radius: 999px; }
+    .tl-cuts { display: grid; grid-template-columns: repeat(2, 82mm); justify-content: space-between; gap: 3.2mm 0; }
+    .tl-card { width: 82mm; height: 32mm; background: #fff; border: 2px dashed ${palette.teal}; border-radius: 10px; padding: 2mm; display: grid; grid-template-columns: 31mm 1fr; gap: 2.5mm; align-items: center; font-size: 9.4pt; line-height: 1.24; color: #1e293b; }
+    .tl-card img { width: 31mm; height: 27mm; object-fit: cover; object-position: center top; border-radius: 6px; border: 1px solid #cbd5e1; }
+    .tl-card strong { color: ${palette.dark}; font-size: 10pt; display: block; margin-bottom: 0.6mm; }
     .sort-mat { display: grid; grid-template-columns: 1fr 1fr; gap: 4.5mm; margin-bottom: 3.5mm; }
-    .sort-col { border: 2.5px solid ${palette.primary}; border-radius: 10px; height: 104mm; padding: 2.2mm; background: #fff7ed; }
+    .sort-col { border: 2.5px solid ${palette.primary}; border-radius: 10px; height: 112mm; padding: 2.2mm; background: #fff7ed; }
     .sort-col.after { border-color: ${palette.teal}; background: #f0fdfa; }
-    .sort-hdr { display: flex; align-items: center; justify-content: center; gap: 3mm; border-bottom: 2px solid ${palette.primary}; padding-bottom: 2mm; font-size: 13pt; font-weight: 700; color: ${palette.dark}; }
+    .sort-hdr { display: flex; align-items: center; justify-content: center; gap: 3mm; border-bottom: 2px solid ${palette.primary}; padding-bottom: 1.6mm; min-height: 11mm; font-size: 12.8pt; font-weight: 700; color: ${palette.dark}; }
     .sort-col.after .sort-hdr { border-bottom-color: ${palette.teal}; color: ${palette.tealDark}; }
-    .sort-hdr img { width: 22mm; height: 17mm; object-fit: cover; border: 1.5px solid #fff; border-radius: 5px; box-shadow: 0 1px 4px rgba(0,0,0,0.18); }
+    .sort-hdr img { width: 20mm; height: 14.5mm; object-fit: cover; object-position: center top; border: 1.5px solid #fff; border-radius: 5px; box-shadow: 0 1px 4px rgba(0,0,0,0.18); }
     .sort-cuts { display: grid; grid-template-columns: repeat(3, 60mm); justify-content: space-between; gap: 2.8mm; margin-bottom: 3.5mm; }
-    .sort-chip { background: #fff; border: 2px dashed #475569; border-radius: 9px; padding: 2mm; height: 30mm; display: flex; align-items: center; gap: 2.5mm; font-size: 10.4pt; font-weight: 700; line-height: 1.22; color: #1e293b; }
-    .sort-chip img { width: 25mm; height: 24mm; object-fit: cover; border-radius: 5px; flex-shrink: 0; border: 1px solid #cbd5e1; }
+    .sort-chip { background: #fff; border: 2px dashed #475569; border-radius: 9px; padding: 1.8mm; height: 26mm; display: flex; align-items: center; gap: 2.2mm; font-size: 10pt; font-weight: 700; line-height: 1.2; color: #1e293b; }
+    .sort-chip img { width: 22mm; height: 21mm; object-fit: cover; object-position: center top; border-radius: 5px; flex-shrink: 0; border: 1px solid #cbd5e1; }
     .fb-header { background: #fff; border: 3px solid ${palette.primary}; border-left: 10px solid ${palette.primary}; border-radius: 12px; padding: 5mm 6mm; margin-bottom: 5mm; font-size: 14.8pt; font-weight: 700; text-align: center; color: ${palette.dark}; }
     .fb-bubble { background: #fff; border: 2.5px dashed ${palette.teal}; border-radius: 24px; padding: 5mm 6mm; margin-bottom: 5mm; min-height: 36mm; font-size: 13.8pt; color: ${palette.tealDark}; }
     </style></head><body>
@@ -848,7 +851,7 @@ async function renderKs1UnitSuite(unitId, options = {}) {
     .wall-card img { max-width: 100%; max-height: 44mm; object-fit: contain; margin: 0 auto; border-radius: 6px; }
     .wall-word { font-size: 23pt; font-weight: 700; color: ${palette.dark}; }
     .wall-def { font-size: 11.8pt; color: #1e293b; line-height: 1.35; }
-    .stem-card { background: #fff; border: 3px solid ${palette.teal}; border-radius: 16px; padding: 8mm; margin-bottom: 6mm; font-size: 19.5pt; font-weight: 700; color: ${palette.tealDark}; text-align: center; }
+    .stem-card { background: #fff; border: 3px solid ${palette.teal}; border-radius: 16px; padding: 8mm 7mm; margin-bottom: 6mm; font-size: 20pt; font-weight: 700; color: ${palette.tealDark}; text-align: center; flex: 1; display: flex; align-items: center; justify-content: center; line-height: 1.3; }
     .ft { margin-top: auto; font-size: 8.5pt; color: #64748b; text-align: center; padding-top: 2mm; }
     </style></head><body>
     <div class="page">
@@ -1194,18 +1197,22 @@ async function renderKs1UnitSuite(unitId, options = {}) {
 
       <div class="page">
         <div class="spread-top"><span class="ch-pill" style="background:${palette.teal};">Back Cover</span><span class="run-title">How Did We Find Out?</span></div>
-        <h2 class="ch-q">${esc(sb.three_ways_heading || 'Three Ways Historians Know')}</h2>
-        <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:5mm;margin:5mm 0;">
-          ${(sb.three_ways || []).map((w, idx) => `<div style="background:#fff;border:2px solid #cbd5e1;border-radius:14px;padding:5mm;text-align:center;"><div style="font-size:15.5pt;font-weight:700;color:${idx === 0 ? palette.primary : idx === 1 ? palette.teal : palette.dark};margin-bottom:2mm;">${idx + 1}. ${esc(w[0])}</div><p style="font-size:11.6pt;margin:0;line-height:1.42;">${esc(w[1])}</p></div>`).join('')}
-        </div>
-        <div style="background:${palette.accentBg};border:2px solid ${palette.accentBorder};border-radius:14px;padding:5mm 6mm;margin-bottom:6mm;">
-          <h3 style="margin:0 0 3mm 0;font-size:15pt;color:#78350f;">3 Partner Checks (Talk Only!)</h3>
-          <ol style="margin:0;padding-left:6mm;font-size:12.8pt;line-height:1.62;color:#1e293b;">
-            ${(sb.partner_checks || []).map((c) => `<li>${esc(c)}</li>`).join('')}
-          </ol>
-        </div>
-        <div style="background:#ecfdf5;border:2px solid #059669;border-radius:14px;padding:5mm 6mm;font-size:11.8pt;color:#064e3b;line-height:1.48;">
-          <strong>${esc(sb.back_note_title || qc.reassurance_title || 'Stay Safe Note:')}</strong> ${esc(qc.reassurance_script || '')}
+        <div style="flex:1;display:flex;flex-direction:column;justify-content:space-evenly;gap:6mm;margin:2mm 0;">
+          <div>
+            <h2 class="ch-q" style="margin-bottom:6mm;">${esc(sb.three_ways_heading || 'Three Ways Historians Know')}</h2>
+            <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:5mm;">
+              ${(sb.three_ways || []).map((w, idx) => `<div style="background:#fff;border:2.5px solid #cbd5e1;border-radius:14px;padding:8mm 5mm;text-align:center;display:flex;flex-direction:column;justify-content:center;"><div style="font-size:16.5pt;font-weight:700;color:${idx === 0 ? palette.primary : idx === 1 ? palette.teal : palette.dark};margin-bottom:3mm;">${idx + 1}. ${esc(w[0])}</div><p style="font-size:12.4pt;margin:0;line-height:1.48;">${esc(w[1])}</p></div>`).join('')}
+            </div>
+          </div>
+          <div style="background:${palette.accentBg};border:2.5px solid ${palette.accentBorder};border-radius:14px;padding:8mm 7mm;">
+            <h3 style="margin:0 0 4.5mm 0;font-size:16.5pt;color:#78350f;">3 Partner Checks (Talk Only!)</h3>
+            <ol style="margin:0;padding-left:6.5mm;font-size:13.8pt;line-height:1.85;color:#1e293b;">
+              ${(sb.partner_checks || []).map((c) => `<li style="margin-bottom:2.5mm;">${esc(c)}</li>`).join('')}
+            </ol>
+          </div>
+          <div style="background:#ecfdf5;border:2.5px solid #059669;border-radius:14px;padding:7mm 7mm;font-size:12.6pt;color:#064e3b;line-height:1.58;">
+            <strong>${esc(sb.back_note_title || qc.reassurance_title || 'Stay Safe Note:')}</strong> ${esc(qc.reassurance_script || '')}
+          </div>
         </div>
         <div class="foot" style="margin-top:auto;">
           <span class="school-brand-target" data-department-name="HistoryStep" style="font-weight:700;">HistoryStep • historystep.co.uk</span>

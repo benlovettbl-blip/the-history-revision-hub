@@ -185,9 +185,9 @@ const MILESTONES_SPINE = [
 const SOURCE_A_STARTERS = [
   'Looking closely at Source A, Palaeolithic hunters chipped sharp teardrop flint handaxes like this so they could...',
   'Looking closely at Source A, the stone dresser and walls inside Skara Brae show Neolithic families...',
-  'Looking closely at Source A, Neolithic builders locked heavy horizontal lintels onto Stonehenge’s giant sarsens by...',
+  'Looking closely at Source A, I can spot the outer shape around Stonehenge’s central stones, which shows...',
   'Looking closely at Source A, the Beaker pots, knives, and arrowheads buried with the Amesbury Archer prove he was...',
-  'Looking closely at Source A, Must Farm’s socketed bronze axes and waterlogged finds reveal Bronze Age families...',
+  'Looking closely at Source A, comparing early flat bronze blades with later looped socketed axes shows Bronze Age craftworkers...',
   'Looking closely at Source A, the huge chalk ramparts and ditches at Maiden Castle helped Iron Age Celtic tribes...',
 ];
 
