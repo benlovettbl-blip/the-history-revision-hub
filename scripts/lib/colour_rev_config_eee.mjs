@@ -1961,6 +1961,8 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
   },
 
   // 38-Event Master Timeline (p. 4)
+  // p. 4 v2 Colour Spine: gold-star turning points (must match timeline dates exactly)
+  p4Stars: ['17 Nov 58', 'May 1559', 'May 1568', 'Nov 1569', 'Feb 1570', 'Aug 1585', '8 Feb 87', 'Aug 1588'],
   timeline: [
     ['1533–36', 'Henry VIII marries Anne Boleyn; 1536 Succession Act'],
     ['1547–53', 'Edward VI introduces staunch Protestant reforms'],

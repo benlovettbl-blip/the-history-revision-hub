@@ -1241,6 +1241,84 @@ body.theme-c .run-foot .rf-pg { background: var(--navy); color: #FFFFFF; padding
 .p2x-imprint b { color: var(--navy); }
 .p2x-imprint .full { grid-column: 1 / -1; }
 
+/* ---- p. 4 MASTER TIMELINE — v2 Colour Spine (Jan 2027) ---- */
+.p4x-inner { gap: 10px !important; }
+.p4x-legend { flex: 0 0 auto; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; padding: 7px 12px; background: #F8FAFC; border: 1px solid #E2E8F0; border-radius: 8px; }
+.p4x-legend span { display: inline-flex; align-items: center; gap: 6px; font-size: 10.4px; font-weight: 700; color: #1E293B; }
+.p4x-legend i { width: 12px; height: 12px; border-radius: 50%; border: 3px solid var(--c); background: #FFFFFF; flex: 0 0 auto; }
+.p4x-legend .st { margin-left: auto; color: #92400E; }
+.p4x-legend .st b { width: 17px; height: 17px; border-radius: 50%; background: #C9932F; color: #FFFFFF; font-size: 10px; display: inline-flex; align-items: center; justify-content: center; }
+.p4x-grid { flex: 1 1 auto; min-height: 0; display: grid; grid-template-columns: 1fr 1fr; column-gap: 22px; }
+.p4x-col { display: flex; flex-direction: column; min-height: 0; }
+.p4x-ev { position: relative; flex: 1 1 auto; display: grid; grid-template-columns: 102px 1fr; column-gap: 8px; align-items: center; padding: 3px 6px 3px 26px; }
+.p4x-ev::before { content: ''; position: absolute; left: 8px; top: 0; bottom: 0; width: 3.5px; background: var(--c); }
+.p4x-col .p4x-ev:first-child::before { top: 50%; }
+.p4x-col .p4x-ev:last-child::before { bottom: 50%; }
+.p4x-dot { position: absolute; left: 2.5px; top: 50%; transform: translateY(-50%); width: 14.5px; height: 14.5px; border-radius: 50%; background: #FFFFFF; border: 3.5px solid var(--c); box-sizing: border-box; z-index: 2; }
+.p4x-y { justify-self: start; background: var(--c); color: #FFFFFF; font-size: 10.3px; font-weight: 800; letter-spacing: 0.01em; padding: 3px 7px; border-radius: 4px; white-space: nowrap; line-height: 1.15; }
+.p4x-e { font-size: 11.9px; line-height: 1.27; color: #0F172A; text-wrap: pretty; }
+.p4x-ev:not(:last-child)::after { content: ''; position: absolute; left: 26px; right: 4px; bottom: 0; border-bottom: 0.7px solid #E8EDF3; }
+.p4x-ev.star { background: linear-gradient(90deg, rgba(229,178,70,0.0) 0px, rgba(229,178,70,0.0) 20px, #FBF3DF 20px); border-radius: 0 7px 7px 0; }
+.p4x-ev.star::after { display: none; }
+.p4x-ev.star .p4x-dot { width: 19px; height: 19px; left: 0.5px; border: 2px solid #FFFFFF; background: #C9932F; box-shadow: 0 0 0 1.5px #C9932F; display: flex; align-items: center; justify-content: center; color: #FFFFFF; font-size: 11px; line-height: 1; }
+.p4x-ev.star .p4x-e { font-weight: 700; color: #0B1324; }
+
+/* ---- PART 3 QUIZ — v2 Score-Header Quiz Pages (Jan 2027) ---- */
+.qx-inner { gap: 9px !important; }
+.qx-score { min-width: 92px !important; }
+.vh-num-pill.qx-score b em.qx-blank { display: inline-block; width: 30px; height: 2px; background: #FDE68A; margin: 0 5px 0 0; vertical-align: baseline; }
+.qx-prog { flex: 0 0 auto; display: flex; align-items: center; gap: 10px; }
+.qx-segs { display: flex; gap: 3.5px; flex: 0 0 auto; }
+.qx-segs i { width: 22px; height: 8px; border-radius: 3px; background: var(--s); opacity: 0.22; }
+.qx-segs i.done { opacity: 0.55; }
+.qx-segs i.on { opacity: 1; box-shadow: 0 0 0 1.5px #FFFFFF, 0 0 0 3px var(--s); }
+.qx-prog-t { flex: 1 1 auto; font-size: 10.4px; font-weight: 700; color: #334155; }
+.qx-prog-t b { color: var(--c); }
+.qx-prog-r { font-size: 10.4px; font-weight: 800; color: var(--c); white-space: nowrap; }
+.qx-list { flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; justify-content: space-between; gap: 6px; }
+.qx-item { flex: 1 1 auto; display: grid; grid-template-columns: 30px 1fr 50px; column-gap: 10px; align-items: stretch; padding: 7px 10px 8px 8px; background: var(--w); border: 1px solid var(--b); border-left: 4px solid var(--c); border-radius: 0 8px 8px 0; }
+.qx-num { width: 28px; height: 28px; border-radius: 50%; background: var(--c); color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-family: 'Lora', serif; font-weight: 700; font-size: 13.5px; line-height: 1; margin-top: 1px; }
+.qx-page .q-stem { display: block; font-size: 12px; line-height: 1.34; color: #0F172A; margin: 0 0 6px; font-weight: 500; }
+.qx-box { flex: 1 1 auto; min-height: 34px; background: #FFFFFF; border: 1px solid var(--b); border-radius: 6px; position: relative; }
+.qx-body { display: flex; flex-direction: column; min-height: 0; }
+.qx-num, .qx-ticks { align-self: start; }
+.qx-box::after { content: ''; position: absolute; left: 10px; right: 10px; bottom: 9px; border-bottom: 0.8px dashed #CBD5E1; }
+.qx-ticks { display: flex; flex-direction: column; gap: 5px; align-items: stretch; padding-top: 2px; }
+.qx-ticks span { display: flex; align-items: center; justify-content: flex-end; gap: 5px; font-size: 10.5px; font-weight: 800; }
+.qx-ticks span i { width: 15px; height: 15px; border: 1.4px solid #94A3B8; border-radius: 3px; background: #FFFFFF; }
+.qx-ticks .ok { color: #15803D; }
+.qx-ticks .no { color: #B91C1C; }
+
+/* ---- ANSWER KEY — v2 banded columns (Jan 2027) ---- */
+.akx-inner { gap: 8px !important; }
+.akx-note { flex: 0 0 auto; display: flex; justify-content: space-between; align-items: center; gap: 10px; font-size: 10.2px; color: #334155; background: #F8FAFC; border: 1px solid #E2E8F0; border-left: 4px solid #15803D; border-radius: 0 7px 7px 0; padding: 6px 10px; }
+.akx-note b { color: #15803D; }
+.akx-page .ak2-grid { gap: 16px; margin-top: 0; }
+.akx-page .ak2-col { border-top: none; border: 1px solid var(--b); border-radius: 8px; overflow: hidden; background: #FFFFFF; }
+.akx-page .ak2-hdr { display: flex; justify-content: space-between; align-items: center; gap: 8px; background: linear-gradient(125deg, var(--c) 0%, color-mix(in srgb, var(--c) 70%, #0F172A) 100%); border-bottom: none; padding: 7px 10px; margin-bottom: 0; }
+.akx-page .ak2-hdr b { color: #FFFFFF; font-size: 10px; letter-spacing: 0.05em; }
+.akx-page .ak2-hdr span { color: #FDE68A; font-size: 9.2px; font-weight: 700; white-space: nowrap; }
+.akx-page .ak2-list { justify-content: stretch; }
+.akx-page .ak2-row { flex: 1 1 auto; align-items: center; grid-template-columns: 24px 1fr; padding: 2px 8px 2px 6px; font-size: 10.2px; line-height: 1.24; border-bottom: 0.6px solid #EDF1F6; }
+.akx-page .ak2-row:nth-child(even) { background: var(--w); }
+.akx-page .ak2-row b.n { display: inline-flex; align-items: center; justify-content: center; width: 20px; height: 17px; border-radius: 4px; background: var(--c); color: #FFFFFF; font-size: 8.8px; }
+
+/* ---- LAWS, TREATIES & DOCUMENTS — v2 card grid (Jan 2027) ---- */
+.trx-inner { gap: 10px !important; }
+.trx-legend { flex: 0 0 auto; display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; font-size: 10.2px; font-weight: 700; color: #1E293B; }
+.trx-legend span { display: inline-flex; align-items: center; gap: 6px; }
+.trx-legend i { width: 11px; height: 11px; border-radius: 3px; background: var(--c); }
+.trx-grid { flex: 1 1 auto; min-height: 0; display: grid; grid-template-columns: 1fr 1fr; grid-auto-rows: 1fr; gap: 8px 12px; }
+.trx-card { display: flex; flex-direction: column; justify-content: center; gap: 5px; min-height: 0; padding: 8px 11px 8px 11px; background: #FFFFFF; border: 1px solid var(--b); border-left: 4.5px solid var(--c); border-radius: 0 8px 8px 0; box-shadow: 0 1px 2px rgba(15,23,42,0.06); }
+.trx-top { display: flex; align-items: center; gap: 8px; }
+.trx-date { flex: 0 0 auto; background: var(--c); color: #FFFFFF; font-size: 10.4px; font-weight: 800; padding: 2.5px 7px; border-radius: 4px; white-space: nowrap; }
+.trx-name { font-family: 'Lora', serif; font-size: 14px; font-weight: 700; color: var(--navy); line-height: 1.15; }
+.trx-row { display: grid; grid-template-columns: 60px 1fr; gap: 6px; font-size: 11.3px; line-height: 1.32; color: #1E293B; align-items: baseline; }
+.trx-row b { font-size: 8.4px; font-weight: 800; letter-spacing: 0.07em; text-transform: uppercase; color: color-mix(in srgb, var(--c) 85%, #0F172A); }
+.trx-row.imp { background: var(--w); border-radius: 5px; padding: 3px 5px; margin: 0 -5px; }
+.trx-hook { flex: 0 0 auto; background: linear-gradient(125deg, #14233C 0%, #0D1B30 100%); border-left: 5px solid #E5B246; border-radius: 0 10px 10px 0; padding: 9px 14px; font-size: 10.4px; line-height: 1.42; color: #E2E8F0; }
+.trx-hook b { color: #F6CF78; }
+
 /* ---- p. 3 SINGLE MASTER CONTENTS & SHADED R·A·G SPECIFICATION CHECKLIST ---- */
 .rag-inner { gap: 7px !important; padding: 8px 46px 28px 52px !important; }
 .rag-guide { display: flex; justify-content: space-between; align-items: center; gap: 10px; background: #FAF7F0; border: 1px solid #DFD5C0; border-left: 4px solid var(--gold-bright); border-radius: 0 6px 6px 0; padding: 5.5px 11px; font-size: 9.2px; line-height: 1.26; color: #334155; flex: 0 0 auto; }
@@ -2406,31 +2484,43 @@ function renderPage4Timeline() {
     const yr = parseInt(String(d).match(/\d{4}/)[0], 10);
     return yr <= 1963 ? 1 : yr <= 1973 ? 2 : 3;
   });
+  const stars = new Set(CFG.p4Stars || []);
   const half = Math.ceil(CFG.timeline.length / 2);
   const renderCol = (arr) => arr.map(([y, e, ktOverride]) => {
     const k = P.kt[ktOverride || ktOfYr(y, e)];
-    return `<div class="tl-ev" style="--c:${k.main};"><span class="y">${esc(y)}</span><span class="e">${esc(e)}</span></div>`;
+    const isStar = stars.has(y);
+    return `<div class="p4x-ev${isStar ? ' star' : ''}" style="--c:${k.main};"><span class="p4x-dot">${isStar ? '&#9733;' : ''}</span><span class="p4x-y">${esc(y)}</span><span class="p4x-e">${esc(e)}</span></div>`;
   }).join('');
   const legend = CFG.p4Legend || [
     'KT 1 · 1945–63 (including 1915–39 context)',
     'KT 2 · 1964–73',
     'KT 3 · 1974–95',
   ];
-  const legendHtml = legend.map((lbl, i) => `<span><span class="tl-dot" style="background:var(--kt${i + 1});"></span>${esc(lbl)}</span>`).join('');
+  const legendHtml = legend.map((lbl, i) => `<span style="--c:var(--kt${i + 1});"><i></i>${esc(lbl)}</span>`).join('')
+    + (stars.size ? '<span class="st"><b>&#9733;</b>Turning point</span>' : '');
   return `
-  <section class="page verso" data-page="4" data-kind="timeline">
-    ${edgeStripHtml(P.navy)}
-    ${c.hdr}
-    <div class="page-body">
-      <div class="kicker" style="--c:var(--navy);">${esc(CFG.p4Kicker || 'Chronological Spine · Background to Oslo II')}</div>
-      <h1 class="h-serif" style="font-size:20px;margin-bottom:5px;">${esc(CFG.p4Title || 'Master Timeline, 1915–1995')}</h1>
-      <div class="tl-legend" style="flex-wrap:wrap;row-gap:4px;">${legendHtml}</div>
-      <div class="tl-grid${half > 17 ? ' dense' : ''}">
-        <div class="tl-col">${renderCol(CFG.timeline.slice(0, half))}</div>
-        <div class="tl-col">${renderCol(CFG.timeline.slice(half))}</div>
+  <section class="page verso cf-page" data-page="4" data-kind="timeline" style="--c:${P.navy};">
+    <header class="vh" style="--c:${P.navy};">
+      <div class="vh-main">
+        <div class="vh-kt">${esc(CFG.p4Kicker || 'Chronological Spine · Background to Oslo II')}</div>
+        <h1>${esc(CFG.p4Title || 'Master Timeline, 1915–1995')}</h1>
+        <div class="vh-q">Follow the line down each column &mdash; the colour of each dot shows its Key Topic${stars.size ? ', and gold stars mark the big turning points' : ''}.</div>
+      </div>
+      <div class="vh-hub">
+        <div class="vh-num-pill"><b>${CFG.timeline.length}</b><span>KEY EVENTS</span></div>
+      </div>
+    </header>
+    <div class="c-body-wrap">
+      ${edgeStripHtml(P.navy)}
+      <div class="c-inner p4x-inner">
+        <div class="p4x-legend">${legendHtml}</div>
+        <div class="p4x-grid">
+          <div class="p4x-col">${renderCol(CFG.timeline.slice(0, half))}</div>
+          <div class="p4x-col">${renderCol(CFG.timeline.slice(half))}</div>
+        </div>
+        ${c.ftr}
       </div>
     </div>
-    ${c.ftr}
   </section>`;
 }
 
@@ -3150,32 +3240,39 @@ async function renderInterleavedPart1() {
 
 function renderTreatiesPage(pgNo) {
   const c = runningChrome(pgNo, `<b>${esc(CFG.treatiesRunTitle || 'Key Treaties & Resolutions')}</b>`, esc(CFG.treatiesRunSub || '1917–1995 Reference'));
-  const rows = CFG.treaties.map(([a, d, what, res, ktNum]) => {
+  const legend = CFG.p4Legend || ['KT 1 · 1945–63', 'KT 2 · 1964–73', 'KT 3 · 1974–95'];
+  const usedKts = [...new Set(CFG.treaties.map((t) => t[4]))].sort((a, b) => a - b);
+  const cards = CFG.treaties.map(([a, d, what, res, ktNum]) => {
     const k = P.kt[ktNum];
-    return `<tr>
-      <td class="ag" style="--c:${k.main};">${esc(a)}</td>
-      <td style="white-space:nowrap;font-weight:700;color:${k.main};">${esc(d)}</td>
-      <td>${esc(what)}</td>
-      <td>${esc(res)}</td>
-    </tr>`;
+    return `<div class="trx-card" style="--c:${k.main};--w:${k.wash};--b:${k.border};">
+      <div class="trx-top"><span class="trx-date">${esc(d)}</span><span class="trx-name">${esc(a)}</span></div>
+      <div class="trx-row"><b>Decided</b><span>${esc(what)}</span></div>
+      <div class="trx-row imp"><b>Impact</b><span>${esc(res)}</span></div>
+    </div>`;
   }).join('');
   return `
-  <section class="page ${c.sideCls}" data-page="${pgNo}" data-kind="treaties" style="--c:var(--navy);">
-    ${edgeStripHtml(P.navy)}
-    ${c.hdr}
-    <div class="page-body">
-      <div class="kicker" style="--c:var(--navy);">${esc(CFG.treatiesKicker || 'Whole-Course Diplomatic Reference')}</div>
-      <h1 class="h-serif" style="font-size:19.5px;margin-bottom:3px;">${esc(CFG.treatiesHeading || '14 Essential Agreements, Treaties & UN Resolutions')}</h1>
-      <p class="p-sub" style="margin-bottom:6px;">${esc(CFG.treatiesSub || 'Quote exact resolution numbers and years in Paper 2P answers to move straight into Grade 7–9 precision.')}</p>
-      <table class="ref-tbl">
-        <thead><tr><th style="width:22%;">${esc(CFG.treatiesCol1 || 'Agreement')}</th><th style="width:13%;">Date</th><th style="width:33%;">What It Decided</th><th>Historical Consequence</th></tr></thead>
-        <tbody>${rows}</tbody>
-      </table>
-      <div class="impartial-bar" style="margin-top:auto;">
-        ${CFG.treatiesHook || '<b>EXAM MEMORY HOOK — DON&rsquo;T MIX THESE UP:</b> <b>UN Resolution 181 (1947)</b> = Partition plan (56% / 43%). &nbsp;&middot;&nbsp; <b>UN Resolution 194 (1948)</b> = Refugee return / compensation. &nbsp;&middot;&nbsp; <b>UN Resolution 242 (1967)</b> = &ldquo;Land for peace&rdquo; (omits &ldquo;the&rdquo;). &nbsp;&middot;&nbsp; <b>UN Resolution 338 (1973)</b> = Yom Kippur ceasefire &amp; implement 242.'}
+  <section class="page ${c.sideCls} cf-page" data-page="${pgNo}" data-kind="treaties" style="--c:${P.navy};">
+    <header class="vh" style="--c:${P.navy};">
+      <div class="vh-main">
+        <div class="vh-kt">${esc(CFG.treatiesKicker || 'Whole-Course Diplomatic Reference')}</div>
+        <h1>${esc(CFG.treatiesHeading || '14 Essential Agreements, Treaties & UN Resolutions')}</h1>
+        <div class="vh-q">${esc(CFG.treatiesSub || 'Quote exact resolution numbers and years in Paper 2P answers to move straight into Grade 7–9 precision.')}</div>
+      </div>
+      <div class="vh-hub">
+        <div class="vh-num-pill"><b>${CFG.treaties.length}</b><span>TO QUOTE</span></div>
+      </div>
+    </header>
+    <div class="c-body-wrap">
+      ${edgeStripHtml(P.navy)}
+      <div class="c-inner trx-inner">
+        <div class="trx-legend">${usedKts.map((n) => `<span style="--c:var(--kt${n});"><i></i>${esc(legend[n - 1] || `KT ${n}`)}</span>`).join('')}</div>
+        <div class="trx-grid">${cards}</div>
+        <div class="trx-hook">
+          ${CFG.treatiesHook || '<b>EXAM MEMORY HOOK — DON&rsquo;T MIX THESE UP:</b> <b>UN Resolution 181 (1947)</b> = Partition plan (56% / 43%). &nbsp;&middot;&nbsp; <b>UN Resolution 194 (1948)</b> = Refugee return / compensation. &nbsp;&middot;&nbsp; <b>UN Resolution 242 (1967)</b> = &ldquo;Land for peace&rdquo; (omits &ldquo;the&rdquo;). &nbsp;&middot;&nbsp; <b>UN Resolution 338 (1973)</b> = Yom Kippur ceasefire &amp; implement 242.'}
+        </div>
+        ${c.ftr}
       </div>
     </div>
-    ${c.ftr}
   </section>`;
 }
 
@@ -3492,6 +3589,8 @@ function renderQuizAndCompactKeys(quizSections4) {
     if (b === 'KT 3') return P.kt[3];
     return { main: P.navy, wash: P.ivory, border: '#cbd5e1' };
   };
+  const totalQuizPages = quizSections4.length * 2;
+  const segColors = quizSections4.flatMap((s) => { const kk = ktColorForBadge(s.badge); return [kk.main, kk.main]; });
 
   quizSections4.forEach((sec, sIdx) => {
     const k = ktColorForBadge(sec.badge);
@@ -3499,39 +3598,56 @@ function renderQuizAndCompactKeys(quizSections4) {
     const qs = sec.questions;
     const displayBadge = (Array.isArray(CFG.quizDisplayBadges) && CFG.quizDisplayBadges[sIdx]) || (sIdx === 3 ? 'MIXED' : sec.badge);
     const displayTitle = (Array.isArray(CFG.quizDisplayTitles) && CFG.quizDisplayTitles[sIdx]) || (sIdx === 3 ? (CFG.quizMixedTitle || 'Synoptic Mixed Challenge (1945–1995)') : sec.title);
+    const heading = displayTitle.toLowerCase().startsWith(displayBadge.toLowerCase().split(/[&·]/)[0].trim()) ? displayTitle : `${displayBadge} · ${displayTitle}`;
 
     for (let h = 0; h < 2; h++) {
       const pgNo = L.quizStart + sIdx * 2 + h;
+      const pageIdx = sIdx * 2 + h;
       const chunk = qs.slice(h * 10, h * 10 + 10);
       const qStartNum = chunk[0]?.num ?? (sIdx * 20 + h * 10 + 1);
       const qEndNum = chunk[chunk.length - 1]?.num ?? (qStartNum + chunk.length - 1);
       const c = runningChrome(pgNo, `<b>Part 3 · Quick-Fire Quiz &middot; ${esc(displayBadge)}</b>`, `Questions ${qStartNum}–${qEndNum}`, k.main);
       const itemsHtml = chunk.map((q) => `
-      <div class="q-item">
-        <div class="q-stem"><b class="qn">${q.num}.</b><span>${esc(String(q.q || '').replace(/'/g, '’'))}</span></div>
-        <div class="q-ans-line${h === 1 ? '' : ' tall'}"></div>
-        <div class="q-ans-line"></div>
-      </div>`).join('');
+          <div class="qx-item q-item">
+            <div class="qx-num">${q.num}</div>
+            <div class="qx-body"><div class="q-stem">${esc(String(q.q || '').replace(/'/g, '’'))}</div><div class="qx-box"></div></div>
+            <div class="qx-ticks"><span class="ok">&#10003;<i></i></span><span class="no">&#10007;<i></i></span></div>
+          </div>`).join('');
+      const segs = segColors.map((col, i) => `<i class="${i === pageIdx ? 'on' : i < pageIdx ? 'done' : ''}" style="--s:${col};"></i>`).join('');
+      const rightTxt = h === 0
+        ? `Answers on p. ${ansPg}`
+        : (typeof CFG.quizScoreHalfRight === 'function'
+          ? CFG.quizScoreHalfRight({ displayBadge, qStartNum, qEndNum, h })
+          : `Q${Math.max(1, qStartNum - 10)}–${qEndNum} · Score ___/20`);
 
       quizPages.push(`
-      <section class="page ${c.sideCls}" data-page="${pgNo}" data-kind="quiz" style="--c:${k.main};--w:${k.wash};--b:${k.border};">
-        ${edgeStripHtml()}
-        ${c.hdr}
-        <div class="page-body">
-          <div class="q-head-band">
-            <div>
-              <h2>${esc(displayTitle.toLowerCase().startsWith(displayBadge.toLowerCase().split(/[&·]/)[0].trim()) ? displayTitle : `${displayBadge} · ${displayTitle}`)}</h2>
-              <p>${esc(sec.subtitle)}</p>
-            </div>
-            <div style="text-align:right;font-size:8.6px;font-weight:800;color:${k.main};white-space:nowrap;">${h === 0 ? `Q${qStartNum}–${qEndNum}` : (typeof CFG.quizScoreHalfRight === 'function' ? CFG.quizScoreHalfRight({ displayBadge, qStartNum, qEndNum, h }) : `Q${Math.max(1, qStartNum - 10)}–${qEndNum} · Score ___/20`)}</div>
+      <section class="page ${c.sideCls} cf-page qx-page" data-page="${pgNo}" data-kind="quiz" style="--c:${k.main};--w:${k.wash};--b:${k.border};">
+        <header class="vh" style="--c:${k.main};">
+          <div class="vh-main">
+            <div class="vh-kt">Part 3 &middot; Quick-Fire Quiz &middot; Page ${pageIdx + 1} of ${totalQuizPages}</div>
+            <h1>${esc(heading)}</h1>
+            <div class="vh-q">${esc(sec.subtitle)}</div>
           </div>
-          <div class="q-list">${itemsHtml}</div>
+          <div class="vh-hub">
+            <div class="vh-num-pill qx-score"><b><em class="qx-blank"></em>/10</b><span>MY SCORE</span></div>
+          </div>
+        </header>
+        <div class="c-body-wrap">
+          ${edgeStripHtml()}
+          <div class="c-inner qx-inner">
+            <div class="qx-prog">
+              <div class="qx-segs">${segs}</div>
+              <div class="qx-prog-t">Questions <b>${qStartNum}–${qEndNum}</b> &middot; answer from memory, then tick &#10003; or &#10007;</div>
+              <div class="qx-prog-r">${esc(rightTxt)}</div>
+            </div>
+            <div class="qx-list">${itemsHtml}</div>
+            <footer class="run-foot">
+              <span class="rf-link">Compact Answer Key on p. ${ansPg} &rarr;</span>
+              <span>${esc(CFG.coverTitle)} &middot; ${esc(displayBadge)}</span>
+              <span class="rf-pg">Page ${pgNo} of ${TOTAL_PAGES}</span>
+            </footer>
+          </div>
         </div>
-        <footer class="run-foot">
-          <span class="rf-link">Compact Answer Key on p. ${ansPg} &rarr;</span>
-          <span>${esc(CFG.coverTitle)} &middot; ${esc(displayBadge)}</span>
-          <span class="rf-pg">Page ${pgNo} of ${TOTAL_PAGES}</span>
-        </footer>
       </section>`);
     }
   });
@@ -3541,9 +3657,9 @@ function renderQuizAndCompactKeys(quizSections4) {
     const k = ktColorForBadge(sec.badge === 'MIXED A' ? 'MIXED' : sec.badge);
     return `
     <div class="ak2-col" style="--c:${k.main};--w:${k.wash};--b:${k.border};">
-      <div class="ak2-hdr"><b>${esc(label)}</b><span>Marks ${esc(pgRange)} &middot; Score: ___ / 20</span></div>
+      <div class="ak2-hdr"><b>${esc(label)}</b><span>${esc(pgRange)} &middot; ___ / 20</span></div>
       <div class="ak2-list">
-        ${sec.questions.map((q) => `<div class="ak2-row"><b class="n">${q.num}.</b><div>${boldAnswerKeywords(q.a, q.keywords)}</div></div>`).join('')}
+        ${sec.questions.map((q) => `<div class="ak2-row"><b class="n">${q.num}</b><div>${boldAnswerKeywords(q.a, q.keywords)}</div></div>`).join('')}
       </div>
     </div>`;
   };
@@ -3554,39 +3670,43 @@ function renderQuizAndCompactKeys(quizSections4) {
     'KT 3 · Attempts at a Solution (1974–95)',
     'Synoptic Mixed Challenge (1945–95)',
   ];
-  const c70 = runningChrome(L.ansStart, '<b>Compact Quiz Answer Key (1/2)</b>', CFG.quizKeySub?.[0] || 'KT 1 &amp; KT 2 (40 Answers)');
-  const p70 = `
-  <section class="page ${c70.sideCls}" data-page="${L.ansStart}" data-kind="answer-key">
-    ${edgeStripHtml(P.navy)}
-    ${c70.hdr}
-    <div class="page-body">
-      <div class="kicker" style="--c:var(--kt1);">Fast Green-Pen Checking · Zero Repeated Question Text</div>
-      <h1 class="h-serif" style="font-size:18.5px;margin-bottom:2px;">${esc(CFG.quizKeyHeadings?.[0] || 'Answer Key: KT 1 & KT 2 (Questions 1–40)')}</h1>
-      <p style="font-size:8.6px;color:var(--muted);margin-bottom:7px;">Bolded dates, names, and terms mark the exact facts needed for full credit. Copy your scores onto <b>p. 5</b>.</p>
-      <div class="ak2-grid">
-        ${renderKeyCol(quizSections4[0], kl[0], `pp. ${L.quizStart}–${L.quizStart + 1}`)}
-        ${renderKeyCol(quizSections4[1], kl[1], `pp. ${L.quizStart + 2}–${L.quizStart + 3}`)}
+  const keyPage = (pg, idx, runSub, heading, cols, note) => {
+    const cc = runningChrome(pg, `<b>Compact Quiz Answer Key (${idx}/2)</b>`, runSub);
+    return `
+  <section class="page ${cc.sideCls} cf-page akx-page" data-page="${pg}" data-kind="answer-key" style="--c:${P.navy};">
+    <header class="vh" style="--c:${P.navy};">
+      <div class="vh-main">
+        <div class="vh-kt">Answer Key ${idx} of 2 &middot; Green-Pen Checking</div>
+        <h1>${esc(heading)}</h1>
+        <div class="vh-q">Bold words are the exact facts you need for the mark.</div>
+      </div>
+      <div class="vh-hub">
+        <div class="vh-num-pill"><b>40</b><span>ANSWERS</span></div>
+      </div>
+    </header>
+    <div class="c-body-wrap">
+      ${edgeStripHtml(P.navy)}
+      <div class="c-inner akx-inner">
+        <div class="akx-note"><span><b>&#10003; Mark in green pen.</b> Tick each answer you got right, then write the correct fact beside any you missed.</span><span>${note}</span></div>
+        <div class="ak2-grid">${cols}</div>
+        ${cc.ftr}
       </div>
     </div>
-    ${c70.ftr}
   </section>`;
+  };
 
-  const c71 = runningChrome(L.ansStart + 1, '<b>Compact Quiz Answer Key (2/2)</b>', CFG.quizKeySub?.[1] || 'KT 3 &amp; Mixed (40 Answers)');
-  const p71 = `
-  <section class="page ${c71.sideCls}" data-page="${L.ansStart + 1}" data-kind="answer-key">
-    ${edgeStripHtml(P.navy)}
-    ${c71.hdr}
-    <div class="page-body">
-      <div class="kicker" style="--c:${P.kt[4] ? 'var(--kt4)' : 'var(--kt3)'};">Fast Green-Pen Checking · Zero Repeated Question Text</div>
-      <h1 class="h-serif" style="font-size:18.5px;margin-bottom:2px;">${esc(CFG.quizKeyHeadings?.[1] || 'Answer Key: KT 3 & Synoptic Mixed (Questions 41–80)')}</h1>
-      <p style="font-size:8.6px;color:var(--muted);margin-bottom:7px;">Bolded dates, names, and terms mark the exact facts needed for full credit. Log your total <b>/ ${EXPECTED_QUIZ_QS}</b> score on <b>p. 5</b>.</p>
-      <div class="ak2-grid">
-        ${renderKeyCol(quizSections4[2], kl[2], `pp. ${L.quizStart + 4}–${L.quizStart + 5}`)}
-        ${renderKeyCol(quizSections4[3], kl[3], `pp. ${L.quizStart + 6}–${L.quizEnd}`)}
-      </div>
-    </div>
-    ${c71.ftr}
-  </section>`;
+  const p70 = keyPage(
+    L.ansStart, 1, CFG.quizKeySub?.[0] || 'KT 1 &amp; KT 2 (40 Answers)',
+    CFG.quizKeyHeadings?.[0] || 'Answer Key: KT 1 & KT 2 (Questions 1–40)',
+    renderKeyCol(quizSections4[0], kl[0], `pp. ${L.quizStart}–${L.quizStart + 1}`) + renderKeyCol(quizSections4[1], kl[1], `pp. ${L.quizStart + 2}–${L.quizStart + 3}`),
+    'Copy scores onto <b>p. 5</b>',
+  );
+  const p71 = keyPage(
+    L.ansStart + 1, 2, CFG.quizKeySub?.[1] || 'KT 3 &amp; Mixed (40 Answers)',
+    CFG.quizKeyHeadings?.[1] || 'Answer Key: KT 3 & Synoptic Mixed (Questions 41–80)',
+    renderKeyCol(quizSections4[2], kl[2], `pp. ${L.quizStart + 4}–${L.quizStart + 5}`) + renderKeyCol(quizSections4[3], kl[3], `pp. ${L.quizStart + 6}–${L.quizEnd}`),
+    `Log your total <b>/ ${EXPECTED_QUIZ_QS}</b> on <b>p. 5</b>`,
+  );
 
   return { quizPages, answerPages: [p70, p71] };
 }

@@ -2156,6 +2156,8 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
   renderCustomPage: renderColdWarCustomPage,
 
   // 40-Event Colour Master Timeline (p. 4)
+  // p. 4 v2 Colour Spine: gold-star turning points (must match timeline dates exactly)
+  p4Stars: ['Mar 1947', 'Jun 1948', 'Oct–Nov 56', '13 Aug 61', 'Oct 1962', 'May 1972', 'Dec 1979', '1989–91'],
   timeline: [
     ['Nov 1917', 'Bolshevik Revolution creates Soviet state'],
     ['1918–20', 'Allies back anti-Bolshevik Whites in civil war'],

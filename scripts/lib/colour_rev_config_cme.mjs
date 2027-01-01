@@ -1101,6 +1101,8 @@ body.theme-c .exam-bar > span { white-space: nowrap !important; }
   ],
 
   // 40-Event Colour Master Timeline (p. 4)
+  // p. 4 v2 Colour Spine: gold-star turning points (must match timeline dates exactly)
+  p4Stars: ['Nov 1947', '14 May 1948', 'Oct–Nov 1956', '5–10 Jun 1967', '6 Oct 1973', 'Sep 1978', 'Dec 1987', '13 Sep 1993'],
   timeline: [
     ['1915–17', 'McMahon letters, Sykes–Picot & Balfour Declaration'],
     ['1920–22', 'League confirms British Mandate over Palestine'],

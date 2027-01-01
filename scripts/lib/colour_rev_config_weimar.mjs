@@ -1647,6 +1647,8 @@ export const WEIMAR_COLOUR_CONFIG = {
     const yr = m ? parseInt(m[0], 10) : 1918;
     return yr <= 1929 ? 1 : yr <= 1932 ? 2 : 3;
   },
+  // p. 4 v2 Colour Spine: gold-star turning points (must match timeline dates exactly)
+  p4Stars: ['28 Jun 1919', 'Aug–Nov 1923', 'Oct 1929', '30 Jan 1933', '23 Mar 1933', '30 Jun 1934', '15 Sep 1935', '9–10 Nov 1938'],
   timeline: [
     ['9 Nov 1918', 'Kaiser Wilhelm II abdicates; Republic proclaimed', 1],
     ['10–11 Nov 1918', 'Ebert–Groener Pact (10 Nov) & Armistice (11 Nov)', 1],

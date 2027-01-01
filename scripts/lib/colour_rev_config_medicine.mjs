@@ -2844,6 +2844,8 @@ section.page[data-page="118"] .wm-call p { font-size: 10.25px; line-height: 1.39
   renderCustomPage: renderMedicineCustomPage,
 
   // 42-Event 5-Era Master Timeline (p. 4) — 3rd tuple forces exact era band colour!
+  // p. 4 v2 Colour Spine: gold-star turning points (must match timeline dates exactly)
+  p4Stars: ['1348–49', '1543', '1628', '1796–98', '1861', '1865', '1928', '5 Jul 1948'],
   timeline: [
     ['c1267–77', 'Roger Bacon writes Opus Majus; jailed by Church', 1],
     ['1348–49', 'Black Death hits England (~1/3–1/2 die)', 1],
