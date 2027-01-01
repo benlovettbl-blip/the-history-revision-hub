@@ -1,0 +1,43 @@
+{
+  "unitId": "ks1_local_history_doorstep",
+  "voice": "en-GB-SoniaNeural",
+  "generatedCount": 6,
+  "terms": {
+    "local": {
+      "word_url": "/audio/arcade/lexicon_forge/ks1_local_history_doorstep/local_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks1_local_history_doorstep/local_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks1_local_history_doorstep/local_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks1_local_history_doorstep/local_def.mp3"
+    },
+    "change": {
+      "word_url": "/audio/arcade/lexicon_forge/ks1_local_history_doorstep/change_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks1_local_history_doorstep/change_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks1_local_history_doorstep/change_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks1_local_history_doorstep/change_def.mp3"
+    },
+    "cypher": {
+      "word_url": "/audio/arcade/lexicon_forge/ks1_local_history_doorstep/cypher_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks1_local_history_doorstep/cypher_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks1_local_history_doorstep/cypher_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks1_local_history_doorstep/cypher_def.mp3"
+    },
+    "slate": {
+      "word_url": "/audio/arcade/lexicon_forge/ks1_local_history_doorstep/slate_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks1_local_history_doorstep/slate_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks1_local_history_doorstep/slate_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks1_local_history_doorstep/slate_def.mp3"
+    },
+    "plaque": {
+      "word_url": "/audio/arcade/lexicon_forge/ks1_local_history_doorstep/plaque_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks1_local_history_doorstep/plaque_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks1_local_history_doorstep/plaque_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks1_local_history_doorstep/plaque_def.mp3"
+    },
+    "canal": {
+      "word_url": "/audio/arcade/lexicon_forge/ks1_local_history_doorstep/canal_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks1_local_history_doorstep/canal_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks1_local_history_doorstep/canal_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks1_local_history_doorstep/canal_def.mp3"
+    }
+  }
+}

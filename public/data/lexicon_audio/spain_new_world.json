@@ -1,0 +1,283 @@
+{
+  "unitId": "spain_new_world",
+  "voice": "en-GB-RyanNeural",
+  "generatedCount": 46,
+  "terms": {
+    "reconquista": {
+      "sentence_url": "/audio/arcade/lexicon_forge/spain_new_world/reconquista_sent.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/spain_new_world/reconquista_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/spain_new_world/reconquista_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/spain_new_world/reconquista_def.mp3"
+    },
+    "crusading": {
+      "slow_url": "/audio/arcade/lexicon_forge/spain_new_world/crusading_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/spain_new_world/crusading_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/spain_new_world/crusading_word.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/spain_new_world/crusading_sent.mp3"
+    },
+    "granada": {
+      "word_url": "/audio/arcade/lexicon_forge/spain_new_world/granada_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/spain_new_world/granada_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/spain_new_world/granada_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/spain_new_world/granada_def.mp3"
+    },
+    "isabella": {
+      "word_url": "/audio/arcade/lexicon_forge/spain_new_world/isabella_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/spain_new_world/isabella_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/spain_new_world/isabella_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/spain_new_world/isabella_def.mp3"
+    },
+    "caravel": {
+      "word_url": "/audio/arcade/lexicon_forge/spain_new_world/caravel_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/spain_new_world/caravel_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/spain_new_world/caravel_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/spain_new_world/caravel_def.mp3"
+    },
+    "mutiny": {
+      "word_url": "/audio/arcade/lexicon_forge/spain_new_world/mutiny_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/spain_new_world/mutiny_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/spain_new_world/mutiny_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/spain_new_world/mutiny_def.mp3"
+    },
+    "bahamas": {
+      "word_url": "/audio/arcade/lexicon_forge/spain_new_world/bahamas_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/spain_new_world/bahamas_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/spain_new_world/bahamas_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/spain_new_world/bahamas_def.mp3"
+    },
+    "hispaniola": {
+      "slow_url": "/audio/arcade/lexicon_forge/spain_new_world/hispaniola_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/spain_new_world/hispaniola_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/spain_new_world/hispaniola_word.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/spain_new_world/hispaniola_sent.mp3"
+    },
+    "tainos": {
+      "word_url": "/audio/arcade/lexicon_forge/spain_new_world/tainos_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/spain_new_world/tainos_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/spain_new_world/tainos_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/spain_new_world/tainos_def.mp3"
+    },
+    "caribs": {
+      "word_url": "/audio/arcade/lexicon_forge/spain_new_world/caribs_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/spain_new_world/caribs_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/spain_new_world/caribs_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/spain_new_world/caribs_def.mp3"
+    },
+    "league": {
+      "word_url": "/audio/arcade/lexicon_forge/spain_new_world/league_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/spain_new_world/league_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/spain_new_world/league_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/spain_new_world/league_def.mp3"
+    },
+    "domingo": {
+      "word_url": "/audio/arcade/lexicon_forge/spain_new_world/domingo_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/spain_new_world/domingo_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/spain_new_world/domingo_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/spain_new_world/domingo_def.mp3"
+    },
+    "smallpox": {
+      "word_url": "/audio/arcade/lexicon_forge/spain_new_world/smallpox_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/spain_new_world/smallpox_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/spain_new_world/smallpox_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/spain_new_world/smallpox_def.mp3"
+    },
+    "missionaries": {
+      "word_url": "/audio/arcade/lexicon_forge/spain_new_world/missionaries_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/spain_new_world/missionaries_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/spain_new_world/missionaries_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/spain_new_world/missionaries_def.mp3"
+    },
+    "hatuey": {
+      "word_url": "/audio/arcade/lexicon_forge/spain_new_world/hatuey_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/spain_new_world/hatuey_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/spain_new_world/hatuey_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/spain_new_world/hatuey_def.mp3"
+    },
+    "caonao": {
+      "word_url": "/audio/arcade/lexicon_forge/spain_new_world/caonao_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/spain_new_world/caonao_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/spain_new_world/caonao_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/spain_new_world/caonao_def.mp3"
+    },
+    "baracoa": {
+      "word_url": "/audio/arcade/lexicon_forge/spain_new_world/baracoa_word.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/spain_new_world/baracoa_def.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/spain_new_world/baracoa_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/spain_new_world/baracoa_sent.mp3"
+    },
+    "magellan": {
+      "word_url": "/audio/arcade/lexicon_forge/spain_new_world/magellan_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/spain_new_world/magellan_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/spain_new_world/magellan_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/spain_new_world/magellan_def.mp3"
+    },
+    "scurvy": {
+      "word_url": "/audio/arcade/lexicon_forge/spain_new_world/scurvy_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/spain_new_world/scurvy_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/spain_new_world/scurvy_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/spain_new_world/scurvy_def.mp3"
+    },
+    "philippines": {
+      "word_url": "/audio/arcade/lexicon_forge/spain_new_world/philippines_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/spain_new_world/philippines_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/spain_new_world/philippines_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/spain_new_world/philippines_def.mp3"
+    },
+    "lapulapu": {
+      "word_url": "/audio/arcade/lexicon_forge/spain_new_world/lapulapu_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/spain_new_world/lapulapu_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/spain_new_world/lapulapu_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/spain_new_world/lapulapu_def.mp3"
+    },
+    "circumnavigation": {
+      "word_url": "/audio/arcade/lexicon_forge/spain_new_world/circumnavigation_word.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/spain_new_world/circumnavigation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/spain_new_world/circumnavigation_def.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/spain_new_world/circumnavigation_slow.mp3"
+    },
+    "montezuma": {
+      "slow_url": "/audio/arcade/lexicon_forge/spain_new_world/montezuma_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/spain_new_world/montezuma_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/spain_new_world/montezuma_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/spain_new_world/montezuma_word.mp3"
+    },
+    "aztecs": {
+      "word_url": "/audio/arcade/lexicon_forge/spain_new_world/aztecs_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/spain_new_world/aztecs_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/spain_new_world/aztecs_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/spain_new_world/aztecs_def.mp3"
+    },
+    "tlaxcalans": {
+      "word_url": "/audio/arcade/lexicon_forge/spain_new_world/tlaxcalans_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/spain_new_world/tlaxcalans_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/spain_new_world/tlaxcalans_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/spain_new_world/tlaxcalans_def.mp3"
+    },
+    "malintzin": {
+      "slow_url": "/audio/arcade/lexicon_forge/spain_new_world/malintzin_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/spain_new_world/malintzin_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/spain_new_world/malintzin_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/spain_new_world/malintzin_word.mp3"
+    },
+    "tenochtitlan": {
+      "word_url": "/audio/arcade/lexicon_forge/spain_new_world/tenochtitlan_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/spain_new_world/tenochtitlan_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/spain_new_world/tenochtitlan_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/spain_new_world/tenochtitlan_def.mp3"
+    },
+    "brigantines": {
+      "word_url": "/audio/arcade/lexicon_forge/spain_new_world/brigantines_word.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/spain_new_world/brigantines_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/spain_new_world/brigantines_def.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/spain_new_world/brigantines_slow.mp3"
+    },
+    "aqueduct": {
+      "word_url": "/audio/arcade/lexicon_forge/spain_new_world/aqueduct_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/spain_new_world/aqueduct_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/spain_new_world/aqueduct_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/spain_new_world/aqueduct_def.mp3"
+    },
+    "mexico": {
+      "word_url": "/audio/arcade/lexicon_forge/spain_new_world/mexico_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/spain_new_world/mexico_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/spain_new_world/mexico_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/spain_new_world/mexico_def.mp3"
+    },
+    "panama": {
+      "word_url": "/audio/arcade/lexicon_forge/spain_new_world/panama_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/spain_new_world/panama_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/spain_new_world/panama_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/spain_new_world/panama_def.mp3"
+    },
+    "encomienda": {
+      "word_url": "/audio/arcade/lexicon_forge/spain_new_world/encomienda_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/spain_new_world/encomienda_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/spain_new_world/encomienda_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/spain_new_world/encomienda_def.mp3"
+    },
+    "incas": {
+      "word_url": "/audio/arcade/lexicon_forge/spain_new_world/incas_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/spain_new_world/incas_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/spain_new_world/incas_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/spain_new_world/incas_def.mp3"
+    },
+    "quipu": {
+      "word_url": "/audio/arcade/lexicon_forge/spain_new_world/quipu_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/spain_new_world/quipu_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/spain_new_world/quipu_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/spain_new_world/quipu_def.mp3"
+    },
+    "pizarro": {
+      "word_url": "/audio/arcade/lexicon_forge/spain_new_world/pizarro_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/spain_new_world/pizarro_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/spain_new_world/pizarro_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/spain_new_world/pizarro_def.mp3"
+    },
+    "huayna": {
+      "word_url": "/audio/arcade/lexicon_forge/spain_new_world/huayna_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/spain_new_world/huayna_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/spain_new_world/huayna_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/spain_new_world/huayna_def.mp3"
+    },
+    "atahuallpa": {
+      "word_url": "/audio/arcade/lexicon_forge/spain_new_world/atahuallpa_word.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/spain_new_world/atahuallpa_sent.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/spain_new_world/atahuallpa_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/spain_new_world/atahuallpa_def.mp3"
+    },
+    "huascar": {
+      "word_url": "/audio/arcade/lexicon_forge/spain_new_world/huascar_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/spain_new_world/huascar_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/spain_new_world/huascar_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/spain_new_world/huascar_def.mp3"
+    },
+    "ransom": {
+      "word_url": "/audio/arcade/lexicon_forge/spain_new_world/ransom_word.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/spain_new_world/ransom_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/spain_new_world/ransom_def.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/spain_new_world/ransom_slow.mp3"
+    },
+    "lima": {
+      "word_url": "/audio/arcade/lexicon_forge/spain_new_world/lima_word.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/spain_new_world/lima_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/spain_new_world/lima_sent.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/spain_new_world/lima_slow.mp3"
+    },
+    "viceroy": {
+      "slow_url": "/audio/arcade/lexicon_forge/spain_new_world/viceroy_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/spain_new_world/viceroy_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/spain_new_world/viceroy_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/spain_new_world/viceroy_word.mp3"
+    },
+    "audiencia": {
+      "word_url": "/audio/arcade/lexicon_forge/spain_new_world/audiencia_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/spain_new_world/audiencia_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/spain_new_world/audiencia_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/spain_new_world/audiencia_def.mp3"
+    },
+    "zacatecas": {
+      "word_url": "/audio/arcade/lexicon_forge/spain_new_world/zacatecas_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/spain_new_world/zacatecas_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/spain_new_world/zacatecas_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/spain_new_world/zacatecas_def.mp3"
+    },
+    "quinto": {
+      "word_url": "/audio/arcade/lexicon_forge/spain_new_world/quinto_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/spain_new_world/quinto_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/spain_new_world/quinto_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/spain_new_world/quinto_def.mp3"
+    },
+    "inflation": {
+      "word_url": "/audio/arcade/lexicon_forge/spain_new_world/inflation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/spain_new_world/inflation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/spain_new_world/inflation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/spain_new_world/inflation_def.mp3"
+    },
+    "asiento": {
+      "word_url": "/audio/arcade/lexicon_forge/spain_new_world/asiento_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/spain_new_world/asiento_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/spain_new_world/asiento_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/spain_new_world/asiento_def.mp3"
+    }
+  }
+}

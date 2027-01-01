@@ -1,0 +1,145 @@
+{
+  "unitId": "russia_china_revolutions",
+  "voice": "en-GB-RyanNeural",
+  "generatedCount": 23,
+  "terms": {
+    "tsar": {
+      "word_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/tsar_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/tsar_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/tsar_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/tsar_def.mp3"
+    },
+    "duma": {
+      "slow_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/duma_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/duma_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/duma_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/duma_word.mp3"
+    },
+    "soviet": {
+      "word_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/soviet_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/soviet_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/soviet_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/soviet_def.mp3"
+    },
+    "provisional": {
+      "word_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/provisional_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/provisional_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/provisional_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/provisional_def.mp3"
+    },
+    "bolsheviks": {
+      "word_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/bolsheviks_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/bolsheviks_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/bolsheviks_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/bolsheviks_def.mp3"
+    },
+    "five-year": {
+      "word_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/five_year_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/five_year_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/five_year_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/five_year_def.mp3"
+    },
+    "collectivisation": {
+      "slow_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/collectivisation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/collectivisation_sent.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/collectivisation_word.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/collectivisation_def.mp3"
+    },
+    "holodomor": {
+      "word_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/holodomor_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/holodomor_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/holodomor_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/holodomor_def.mp3"
+    },
+    "terror": {
+      "word_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/terror_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/terror_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/terror_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/terror_def.mp3"
+    },
+    "gulag": {
+      "word_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/gulag_word.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/gulag_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/gulag_def.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/gulag_slow.mp3"
+    },
+    "dynasty": {
+      "word_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/dynasty_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/dynasty_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/dynasty_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/dynasty_def.mp3"
+    },
+    "revolution": {
+      "word_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/revolution_word.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/revolution_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/revolution_def.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/revolution_slow.mp3"
+    },
+    "guomindang": {
+      "word_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/guomindang_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/guomindang_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/guomindang_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/guomindang_def.mp3"
+    },
+    "marriage": {
+      "word_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/marriage_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/marriage_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/marriage_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/marriage_def.mp3"
+    },
+    "backyard": {
+      "word_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/backyard_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/backyard_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/backyard_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/backyard_def.mp3"
+    },
+    "guards": {
+      "word_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/guards_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/guards_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/guards_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/guards_def.mp3"
+    },
+    "dazibao": {
+      "word_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/dazibao_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/dazibao_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/dazibao_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/dazibao_def.mp3"
+    },
+    "xiaxiang": {
+      "word_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/xiaxiang_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/xiaxiang_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/xiaxiang_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/xiaxiang_def.mp3"
+    },
+    "totalitarian": {
+      "word_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/totalitarian_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/totalitarian_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/totalitarian_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/totalitarian_sent.mp3"
+    },
+    "personality": {
+      "word_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/personality_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/personality_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/personality_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/personality_def.mp3"
+    },
+    "traditional": {
+      "word_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/traditional_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/traditional_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/traditional_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/traditional_sent.mp3"
+    },
+    "agency": {
+      "word_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/agency_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/agency_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/agency_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/agency_def.mp3"
+    },
+    "command": {
+      "word_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/command_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/command_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/command_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/russia_china_revolutions/command_def.mp3"
+    }
+  }
+}

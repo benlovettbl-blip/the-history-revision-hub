@@ -1,0 +1,187 @@
+{
+  "unitId": "stuarts_civil_war",
+  "voice": "en-GB-RyanNeural",
+  "generatedCount": 30,
+  "terms": {
+    "divine": {
+      "word_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/divine_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/divine_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/divine_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/divine_def.mp3"
+    },
+    "recusant": {
+      "word_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/recusant_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/recusant_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/recusant_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/recusant_def.mp3"
+    },
+    "conspiracy": {
+      "word_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/conspiracy_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/conspiracy_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/conspiracy_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/conspiracy_def.mp3"
+    },
+    "plantation": {
+      "word_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/plantation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/plantation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/plantation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/plantation_def.mp3"
+    },
+    "protestation": {
+      "word_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/protestation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/protestation_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/protestation_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/protestation_sent.mp3"
+    },
+    "personal": {
+      "word_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/personal_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/personal_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/personal_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/personal_def.mp3"
+    },
+    "covenant": {
+      "word_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/covenant_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/covenant_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/covenant_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/covenant_def.mp3"
+    },
+    "presbyterian": {
+      "word_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/presbyterian_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/presbyterian_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/presbyterian_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/presbyterian_def.mp3"
+    },
+    "remonstrance": {
+      "slow_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/remonstrance_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/remonstrance_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/remonstrance_word.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/remonstrance_sent.mp3"
+    },
+    "kingdoms": {
+      "word_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/kingdoms_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/kingdoms_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/kingdoms_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/kingdoms_def.mp3"
+    },
+    "levellers": {
+      "word_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/levellers_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/levellers_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/levellers_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/levellers_def.mp3"
+    },
+    "debates": {
+      "slow_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/debates_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/debates_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/debates_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/debates_word.mp3"
+    },
+    "diggers": {
+      "word_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/diggers_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/diggers_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/diggers_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/diggers_def.mp3"
+    },
+    "regicide": {
+      "word_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/regicide_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/regicide_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/regicide_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/regicide_def.mp3"
+    },
+    "commonwealth": {
+      "word_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/commonwealth_word.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/commonwealth_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/commonwealth_def.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/commonwealth_slow.mp3"
+    },
+    "daemonologie": {
+      "word_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/daemonologie_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/daemonologie_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/daemonologie_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/daemonologie_def.mp3"
+    },
+    "familiar": {
+      "word_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/familiar_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/familiar_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/familiar_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/familiar_def.mp3"
+    },
+    "witchfinder": {
+      "word_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/witchfinder_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/witchfinder_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/witchfinder_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/witchfinder_def.mp3"
+    },
+    "watching": {
+      "slow_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/watching_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/watching_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/watching_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/watching_word.mp3"
+    },
+    "pamphlet": {
+      "word_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/pamphlet_word.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/pamphlet_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/pamphlet_def.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/pamphlet_slow.mp3"
+    },
+    "assize": {
+      "word_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/assize_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/assize_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/assize_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/assize_def.mp3"
+    },
+    "protectorate": {
+      "word_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/protectorate_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/protectorate_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/protectorate_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/protectorate_def.mp3"
+    },
+    "protector": {
+      "word_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/protector_word.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/protector_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/protector_def.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/protector_slow.mp3"
+    },
+    "garrison": {
+      "word_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/garrison_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/garrison_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/garrison_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/garrison_def.mp3"
+    },
+    "resettlement": {
+      "word_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/resettlement_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/resettlement_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/resettlement_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/resettlement_def.mp3"
+    },
+    "toleration": {
+      "word_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/toleration_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/toleration_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/toleration_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/toleration_def.mp3"
+    },
+    "interpretation": {
+      "word_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/interpretation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/interpretation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/interpretation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/interpretation_def.mp3"
+    },
+    "restoration": {
+      "word_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/restoration_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/restoration_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/restoration_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/restoration_def.mp3"
+    },
+    "rebuilding": {
+      "word_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/rebuilding_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/rebuilding_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/rebuilding_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/rebuilding_def.mp3"
+    },
+    "bishops": {
+      "word_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/bishops_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/bishops_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/bishops_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/stuarts_civil_war/bishops_def.mp3"
+    }
+  }
+}

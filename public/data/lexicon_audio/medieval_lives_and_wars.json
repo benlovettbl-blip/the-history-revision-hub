@@ -1,0 +1,187 @@
+{
+  "unitId": "medieval_lives_and_wars",
+  "voice": "en-GB-RyanNeural",
+  "generatedCount": 30,
+  "terms": {
+    "parish": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/parish_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/parish_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/parish_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/parish_sent.mp3"
+    },
+    "painting": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/painting_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/painting_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/painting_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/painting_def.mp3"
+    },
+    "purgatory": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/purgatory_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/purgatory_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/purgatory_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/purgatory_def.mp3"
+    },
+    "churchwarden": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/churchwarden_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/churchwarden_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/churchwarden_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/churchwarden_def.mp3"
+    },
+    "church-ale": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/church_ale_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/church_ale_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/church_ale_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/church_ale_def.mp3"
+    },
+    "guild": {
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/guild_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/guild_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/guild_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/guild_word.mp3"
+    },
+    "pilgrimage": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/pilgrimage_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/pilgrimage_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/pilgrimage_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/pilgrimage_def.mp3"
+    },
+    "agency": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/agency_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/agency_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/agency_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/agency_def.mp3"
+    },
+    "regent": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/regent_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/regent_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/regent_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/regent_def.mp3"
+    },
+    "gentry": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/gentry_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/gentry_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/gentry_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/gentry_def.mp3"
+    },
+    "scribe": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/scribe_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/scribe_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/scribe_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/scribe_def.mp3"
+    },
+    "mystic": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/mystic_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/mystic_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/mystic_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/mystic_def.mp3"
+    },
+    "autobiography": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/autobiography_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/autobiography_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/autobiography_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/autobiography_sent.mp3"
+    },
+    "manor": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/manor_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/manor_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/manor_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/manor_def.mp3"
+    },
+    "nations": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/nations_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/nations_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/nations_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/nations_def.mp3"
+    },
+    "cyfraith": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/cyfraith_word.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/cyfraith_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/cyfraith_def.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/cyfraith_slow.mp3"
+    },
+    "schiltron": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/schiltron_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/schiltron_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/schiltron_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/schiltron_def.mp3"
+    },
+    "sovereignty": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/sovereignty_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/sovereignty_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/sovereignty_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/sovereignty_def.mp3"
+    },
+    "university": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/university_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/university_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/university_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/university_def.mp3"
+    },
+    "muster": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/muster_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/muster_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/muster_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/muster_def.mp3"
+    },
+    "longbow": {
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/longbow_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/longbow_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/longbow_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/longbow_word.mp3"
+    },
+    "logistics": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/logistics_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/logistics_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/logistics_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/logistics_def.mp3"
+    },
+    "artillery": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/artillery_word.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/artillery_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/artillery_def.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/artillery_slow.mp3"
+    },
+    "turning": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/turning_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/turning_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/turning_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/turning_def.mp3"
+    },
+    "heresy": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/heresy_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/heresy_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/heresy_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/heresy_def.mp3"
+    },
+    "usurper": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/usurper_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/usurper_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/usurper_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/usurper_def.mp3"
+    },
+    "propaganda": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/propaganda_word.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/propaganda_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/propaganda_def.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/propaganda_slow.mp3"
+    },
+    "livery": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/livery_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/livery_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/livery_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/livery_def.mp3"
+    },
+    "scoliosis": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/scoliosis_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/scoliosis_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/scoliosis_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/scoliosis_def.mp3"
+    },
+    "archaeology": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/archaeology_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/archaeology_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/archaeology_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_lives_and_wars/archaeology_def.mp3"
+    }
+  }
+}

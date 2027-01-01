@@ -1,0 +1,403 @@
+{
+  "unitId": "cie_ww1",
+  "voice": "en-GB-RyanNeural",
+  "generatedCount": 66,
+  "terms": {
+    "schlieffen": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_ww1/schlieffen_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_ww1/schlieffen_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_ww1/schlieffen_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_ww1/schlieffen_sent.mp3"
+    },
+    "two-front": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_ww1/two_front_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_ww1/two_front_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_ww1/two_front_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_ww1/two_front_def.mp3"
+    },
+    "belgian": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_ww1/belgian_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_ww1/belgian_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_ww1/belgian_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_ww1/belgian_def.mp3"
+    },
+    "mobilisation": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_ww1/mobilisation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_ww1/mobilisation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_ww1/mobilisation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_ww1/mobilisation_def.mp3"
+    },
+    "stalemate": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_ww1/stalemate_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_ww1/stalemate_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_ww1/stalemate_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_ww1/stalemate_def.mp3"
+    },
+    "trench": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_ww1/trench_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_ww1/trench_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_ww1/trench_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_ww1/trench_def.mp3"
+    },
+    "machine": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_ww1/machine_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_ww1/machine_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_ww1/machine_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_ww1/machine_def.mp3"
+    },
+    "artillery": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_ww1/artillery_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_ww1/artillery_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_ww1/artillery_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_ww1/artillery_def.mp3"
+    },
+    "poison": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_ww1/poison_word.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_ww1/poison_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_ww1/poison_def.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_ww1/poison_slow.mp3"
+    },
+    "flamethrower": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_ww1/flamethrower_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_ww1/flamethrower_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_ww1/flamethrower_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_ww1/flamethrower_def.mp3"
+    },
+    "tank": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_ww1/tank_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_ww1/tank_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_ww1/tank_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_ww1/tank_def.mp3"
+    },
+    "attrition": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_ww1/attrition_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_ww1/attrition_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_ww1/attrition_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_ww1/attrition_def.mp3"
+    },
+    "verdun": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_ww1/verdun_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_ww1/verdun_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_ww1/verdun_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_ww1/verdun_def.mp3"
+    },
+    "creeping": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_ww1/creeping_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_ww1/creeping_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_ww1/creeping_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_ww1/creeping_def.mp3"
+    },
+    "passchendaele": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_ww1/passchendaele_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_ww1/passchendaele_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_ww1/passchendaele_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_ww1/passchendaele_def.mp3"
+    },
+    "casualties": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_ww1/casualties_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_ww1/casualties_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_ww1/casualties_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_ww1/casualties_def.mp3"
+    },
+    "tannenberg": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_ww1/tannenberg_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_ww1/tannenberg_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_ww1/tannenberg_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_ww1/tannenberg_def.mp3"
+    },
+    "masurian": {
+      "slow_url": "/audio/arcade/lexicon_forge/cie_ww1/masurian_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_ww1/masurian_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_ww1/masurian_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/cie_ww1/masurian_word.mp3"
+    },
+    "offensive": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_ww1/offensive_word.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_ww1/offensive_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_ww1/offensive_def.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_ww1/offensive_slow.mp3"
+    },
+    "supply": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_ww1/supply_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_ww1/supply_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_ww1/supply_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_ww1/supply_def.mp3"
+    },
+    "tsarist": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_ww1/tsarist_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_ww1/tsarist_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_ww1/tsarist_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_ww1/tsarist_def.mp3"
+    },
+    "bolsheviks": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_ww1/bolsheviks_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_ww1/bolsheviks_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_ww1/bolsheviks_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_ww1/bolsheviks_def.mp3"
+    },
+    "dardanelles": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_ww1/dardanelles_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_ww1/dardanelles_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_ww1/dardanelles_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_ww1/dardanelles_def.mp3"
+    },
+    "gallipoli": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_ww1/gallipoli_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_ww1/gallipoli_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_ww1/gallipoli_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_ww1/gallipoli_sent.mp3"
+    },
+    "ottoman": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_ww1/ottoman_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_ww1/ottoman_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_ww1/ottoman_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_ww1/ottoman_def.mp3"
+    },
+    "colonies": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_ww1/colonies_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_ww1/colonies_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_ww1/colonies_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_ww1/colonies_def.mp3"
+    },
+    "imperial": {
+      "slow_url": "/audio/arcade/lexicon_forge/cie_ww1/imperial_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_ww1/imperial_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_ww1/imperial_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/cie_ww1/imperial_word.mp3"
+    },
+    "u-boats": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_ww1/u_boats_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_ww1/u_boats_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_ww1/u_boats_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_ww1/u_boats_def.mp3"
+    },
+    "lusitania": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_ww1/lusitania_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_ww1/lusitania_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_ww1/lusitania_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_ww1/lusitania_def.mp3"
+    },
+    "unrestricted": {
+      "slow_url": "/audio/arcade/lexicon_forge/cie_ww1/unrestricted_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_ww1/unrestricted_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/cie_ww1/unrestricted_word.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_ww1/unrestricted_sent.mp3"
+    },
+    "charges": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_ww1/charges_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_ww1/charges_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_ww1/charges_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_ww1/charges_def.mp3"
+    },
+    "censorship": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_ww1/censorship_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_ww1/censorship_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_ww1/censorship_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_ww1/censorship_def.mp3"
+    },
+    "zeppelin": {
+      "slow_url": "/audio/arcade/lexicon_forge/cie_ww1/zeppelin_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_ww1/zeppelin_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_ww1/zeppelin_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/cie_ww1/zeppelin_word.mp3"
+    },
+    "rationing": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_ww1/rationing_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_ww1/rationing_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_ww1/rationing_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_ww1/rationing_sent.mp3"
+    },
+    "battalions": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_ww1/battalions_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_ww1/battalions_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_ww1/battalions_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_ww1/battalions_def.mp3"
+    },
+    "conscription": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_ww1/conscription_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_ww1/conscription_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_ww1/conscription_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_ww1/conscription_def.mp3"
+    },
+    "munitions": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_ww1/munitions_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_ww1/munitions_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_ww1/munitions_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_ww1/munitions_def.mp3"
+    },
+    "turnip": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_ww1/turnip_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_ww1/turnip_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_ww1/turnip_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_ww1/turnip_def.mp3"
+    },
+    "ersatz": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_ww1/ersatz_word.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_ww1/ersatz_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_ww1/ersatz_def.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_ww1/ersatz_slow.mp3"
+    },
+    "shortages": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_ww1/shortages_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_ww1/shortages_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_ww1/shortages_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_ww1/shortages_sent.mp3"
+    },
+    "civilian": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_ww1/civilian_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_ww1/civilian_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_ww1/civilian_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_ww1/civilian_def.mp3"
+    },
+    "wartime": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_ww1/wartime_word.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_ww1/wartime_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_ww1/wartime_def.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_ww1/wartime_slow.mp3"
+    },
+    "spanish": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_ww1/spanish_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_ww1/spanish_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_ww1/spanish_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_ww1/spanish_def.mp3"
+    },
+    "propaganda": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_ww1/propaganda_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_ww1/propaganda_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_ww1/propaganda_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_ww1/propaganda_def.mp3"
+    },
+    "battlefield": {
+      "slow_url": "/audio/arcade/lexicon_forge/cie_ww1/battlefield_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_ww1/battlefield_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_ww1/battlefield_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/cie_ww1/battlefield_word.mp3"
+    },
+    "feathers": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_ww1/feathers_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_ww1/feathers_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_ww1/feathers_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_ww1/feathers_def.mp3"
+    },
+    "anti-german": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_ww1/anti_german_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_ww1/anti_german_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_ww1/anti_german_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_ww1/anti_german_def.mp3"
+    },
+    "conscientious": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_ww1/conscientious_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_ww1/conscientious_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_ww1/conscientious_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_ww1/conscientious_def.mp3"
+    },
+    "tribunals": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_ww1/tribunals_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_ww1/tribunals_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_ww1/tribunals_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_ww1/tribunals_def.mp3"
+    },
+    "absolutists": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_ww1/absolutists_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_ww1/absolutists_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_ww1/absolutists_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_ww1/absolutists_def.mp3"
+    },
+    "neutrality": {
+      "slow_url": "/audio/arcade/lexicon_forge/cie_ww1/neutrality_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_ww1/neutrality_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_ww1/neutrality_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/cie_ww1/neutrality_word.mp3"
+    },
+    "zimmermann": {
+      "slow_url": "/audio/arcade/lexicon_forge/cie_ww1/zimmermann_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_ww1/zimmermann_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_ww1/zimmermann_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/cie_ww1/zimmermann_word.mp3"
+    },
+    "woodrow": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_ww1/woodrow_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_ww1/woodrow_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_ww1/woodrow_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_ww1/woodrow_sent.mp3"
+    },
+    "doughboys": {
+      "slow_url": "/audio/arcade/lexicon_forge/cie_ww1/doughboys_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_ww1/doughboys_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_ww1/doughboys_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/cie_ww1/doughboys_word.mp3"
+    },
+    "allied": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_ww1/allied_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_ww1/allied_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_ww1/allied_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_ww1/allied_def.mp3"
+    },
+    "emergency": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_ww1/emergency_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_ww1/emergency_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_ww1/emergency_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_ww1/emergency_def.mp3"
+    },
+    "stormtroopers": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_ww1/stormtroopers_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_ww1/stormtroopers_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_ww1/stormtroopers_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_ww1/stormtroopers_def.mp3"
+    },
+    "operation": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_ww1/operation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_ww1/operation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_ww1/operation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_ww1/operation_def.mp3"
+    },
+    "ferdinand": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_ww1/ferdinand_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_ww1/ferdinand_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_ww1/ferdinand_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_ww1/ferdinand_def.mp3"
+    },
+    "hindenburg": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_ww1/hindenburg_word.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_ww1/hindenburg_def.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_ww1/hindenburg_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_ww1/hindenburg_sent.mp3"
+    },
+    "austria-hungary": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_ww1/austria_hungary_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_ww1/austria_hungary_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_ww1/austria_hungary_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_ww1/austria_hungary_def.mp3"
+    },
+    "mutiny": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_ww1/mutiny_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_ww1/mutiny_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_ww1/mutiny_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_ww1/mutiny_def.mp3"
+    },
+    "nationwide": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_ww1/nationwide_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_ww1/nationwide_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_ww1/nationwide_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_ww1/nationwide_def.mp3"
+    },
+    "abdication": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_ww1/abdication_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_ww1/abdication_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_ww1/abdication_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_ww1/abdication_def.mp3"
+    },
+    "scheidemann": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_ww1/scheidemann_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_ww1/scheidemann_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_ww1/scheidemann_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_ww1/scheidemann_def.mp3"
+    },
+    "armistice": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_ww1/armistice_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_ww1/armistice_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_ww1/armistice_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_ww1/armistice_sent.mp3"
+    }
+  }
+}

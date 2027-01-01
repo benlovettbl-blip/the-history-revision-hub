@@ -1,0 +1,421 @@
+{
+  "unitId": "british_america",
+  "voice": "en-GB-RyanNeural",
+  "generatedCount": 69,
+  "terms": {
+    "thirteen": {
+      "word_url": "/audio/arcade/lexicon_forge/british_america/thirteen_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/british_america/thirteen_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/british_america/thirteen_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/british_america/thirteen_def.mp3"
+    },
+    "backcountry": {
+      "word_url": "/audio/arcade/lexicon_forge/british_america/backcountry_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/british_america/backcountry_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/british_america/backcountry_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/british_america/backcountry_def.mp3"
+    },
+    "scots-irish": {
+      "word_url": "/audio/arcade/lexicon_forge/british_america/scots_irish_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/british_america/scots_irish_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/british_america/scots_irish_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/british_america/scots_irish_def.mp3"
+    },
+    "indentured": {
+      "word_url": "/audio/arcade/lexicon_forge/british_america/indentured_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/british_america/indentured_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/british_america/indentured_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/british_america/indentured_def.mp3"
+    },
+    "colonial": {
+      "slow_url": "/audio/arcade/lexicon_forge/british_america/colonial_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/british_america/colonial_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/british_america/colonial_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/british_america/colonial_word.mp3"
+    },
+    "indigenous": {
+      "word_url": "/audio/arcade/lexicon_forge/british_america/indigenous_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/british_america/indigenous_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/british_america/indigenous_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/british_america/indigenous_def.mp3"
+    },
+    "tobacco": {
+      "word_url": "/audio/arcade/lexicon_forge/british_america/tobacco_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/british_america/tobacco_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/british_america/tobacco_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/british_america/tobacco_sent.mp3"
+    },
+    "piracy": {
+      "word_url": "/audio/arcade/lexicon_forge/british_america/piracy_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/british_america/piracy_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/british_america/piracy_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/british_america/piracy_def.mp3"
+    },
+    "privateer": {
+      "word_url": "/audio/arcade/lexicon_forge/british_america/privateer_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/british_america/privateer_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/british_america/privateer_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/british_america/privateer_def.mp3"
+    },
+    "vice-admiralty": {
+      "word_url": "/audio/arcade/lexicon_forge/british_america/vice_admiralty_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/british_america/vice_admiralty_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/british_america/vice_admiralty_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/british_america/vice_admiralty_def.mp3"
+    },
+    "pardon": {
+      "word_url": "/audio/arcade/lexicon_forge/british_america/pardon_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/british_america/pardon_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/british_america/pardon_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/british_america/pardon_def.mp3"
+    },
+    "bounty": {
+      "word_url": "/audio/arcade/lexicon_forge/british_america/bounty_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/british_america/bounty_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/british_america/bounty_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/british_america/bounty_def.mp3"
+    },
+    "nassau": {
+      "word_url": "/audio/arcade/lexicon_forge/british_america/nassau_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/british_america/nassau_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/british_america/nassau_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/british_america/nassau_def.mp3"
+    },
+    "passage": {
+      "word_url": "/audio/arcade/lexicon_forge/british_america/passage_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/british_america/passage_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/british_america/passage_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/british_america/passage_def.mp3"
+    },
+    "chattel": {
+      "word_url": "/audio/arcade/lexicon_forge/british_america/chattel_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/british_america/chattel_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/british_america/chattel_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/british_america/chattel_def.mp3"
+    },
+    "fugitive": {
+      "word_url": "/audio/arcade/lexicon_forge/british_america/fugitive_word.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/british_america/fugitive_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/british_america/fugitive_def.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/british_america/fugitive_slow.mp3"
+    },
+    "malcontents": {
+      "word_url": "/audio/arcade/lexicon_forge/british_america/malcontents_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/british_america/malcontents_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/british_america/malcontents_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/british_america/malcontents_def.mp3"
+    },
+    "rebellion": {
+      "word_url": "/audio/arcade/lexicon_forge/british_america/rebellion_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/british_america/rebellion_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/british_america/rebellion_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/british_america/rebellion_def.mp3"
+    },
+    "burton": {
+      "word_url": "/audio/arcade/lexicon_forge/british_america/burton_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/british_america/burton_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/british_america/burton_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/british_america/burton_def.mp3"
+    },
+    "mercantilism": {
+      "word_url": "/audio/arcade/lexicon_forge/british_america/mercantilism_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/british_america/mercantilism_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/british_america/mercantilism_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/british_america/mercantilism_def.mp3"
+    },
+    "salutary": {
+      "word_url": "/audio/arcade/lexicon_forge/british_america/salutary_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/british_america/salutary_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/british_america/salutary_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/british_america/salutary_def.mp3"
+    },
+    "navigation": {
+      "word_url": "/audio/arcade/lexicon_forge/british_america/navigation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/british_america/navigation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/british_america/navigation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/british_america/navigation_def.mp3"
+    },
+    "molasses": {
+      "word_url": "/audio/arcade/lexicon_forge/british_america/molasses_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/british_america/molasses_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/british_america/molasses_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/british_america/molasses_def.mp3"
+    },
+    "smuggling": {
+      "word_url": "/audio/arcade/lexicon_forge/british_america/smuggling_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/british_america/smuggling_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/british_america/smuggling_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/british_america/smuggling_sent.mp3"
+    },
+    "customs": {
+      "word_url": "/audio/arcade/lexicon_forge/british_america/customs_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/british_america/customs_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/british_america/customs_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/british_america/customs_def.mp3"
+    },
+    "haudenosaunee": {
+      "word_url": "/audio/arcade/lexicon_forge/british_america/haudenosaunee_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/british_america/haudenosaunee_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/british_america/haudenosaunee_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/british_america/haudenosaunee_def.mp3"
+    },
+    "awakening": {
+      "word_url": "/audio/arcade/lexicon_forge/british_america/awakening_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/british_america/awakening_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/british_america/awakening_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/british_america/awakening_def.mp3"
+    },
+    "revivalist": {
+      "word_url": "/audio/arcade/lexicon_forge/british_america/revivalist_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/british_america/revivalist_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/british_america/revivalist_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/british_america/revivalist_sent.mp3"
+    },
+    "whitefield": {
+      "word_url": "/audio/arcade/lexicon_forge/british_america/whitefield_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/british_america/whitefield_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/british_america/whitefield_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/british_america/whitefield_def.mp3"
+    },
+    "jonathan": {
+      "word_url": "/audio/arcade/lexicon_forge/british_america/jonathan_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/british_america/jonathan_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/british_america/jonathan_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/british_america/jonathan_def.mp3"
+    },
+    "lights": {
+      "word_url": "/audio/arcade/lexicon_forge/british_america/lights_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/british_america/lights_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/british_america/lights_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/british_america/lights_sent.mp3"
+    },
+    "deference": {
+      "word_url": "/audio/arcade/lexicon_forge/british_america/deference_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/british_america/deference_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/british_america/deference_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/british_america/deference_def.mp3"
+    },
+    "enlightenment": {
+      "word_url": "/audio/arcade/lexicon_forge/british_america/enlightenment_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/british_america/enlightenment_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/british_america/enlightenment_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/british_america/enlightenment_def.mp3"
+    },
+    "libraries": {
+      "word_url": "/audio/arcade/lexicon_forge/british_america/libraries_word.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/british_america/libraries_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/british_america/libraries_def.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/british_america/libraries_slow.mp3"
+    },
+    "philanthropist": {
+      "word_url": "/audio/arcade/lexicon_forge/british_america/philanthropist_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/british_america/philanthropist_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/british_america/philanthropist_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/british_america/philanthropist_def.mp3"
+    },
+    "pennsylvania": {
+      "word_url": "/audio/arcade/lexicon_forge/british_america/pennsylvania_word.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/british_america/pennsylvania_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/british_america/pennsylvania_def.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/british_america/pennsylvania_slow.mp3"
+    },
+    "albany": {
+      "word_url": "/audio/arcade/lexicon_forge/british_america/albany_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/british_america/albany_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/british_america/albany_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/british_america/albany_sent.mp3"
+    },
+    "louisbourg": {
+      "word_url": "/audio/arcade/lexicon_forge/british_america/louisbourg_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/british_america/louisbourg_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/british_america/louisbourg_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/british_america/louisbourg_def.mp3"
+    },
+    "necessity": {
+      "word_url": "/audio/arcade/lexicon_forge/british_america/necessity_word.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/british_america/necessity_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/british_america/necessity_def.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/british_america/necessity_slow.mp3"
+    },
+    "redcoats": {
+      "word_url": "/audio/arcade/lexicon_forge/british_america/redcoats_word.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/british_america/redcoats_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/british_america/redcoats_def.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/british_america/redcoats_slow.mp3"
+    },
+    "william": {
+      "word_url": "/audio/arcade/lexicon_forge/british_america/william_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/british_america/william_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/british_america/william_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/british_america/william_def.mp3"
+    },
+    "montcalm": {
+      "word_url": "/audio/arcade/lexicon_forge/british_america/montcalm_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/british_america/montcalm_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/british_america/montcalm_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/british_america/montcalm_def.mp3"
+    },
+    "jeffery": {
+      "sentence_url": "/audio/arcade/lexicon_forge/british_america/jeffery_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/british_america/jeffery_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/british_america/jeffery_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/british_america/jeffery_slow.mp3"
+    },
+    "neolin": {
+      "word_url": "/audio/arcade/lexicon_forge/british_america/neolin_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/british_america/neolin_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/british_america/neolin_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/british_america/neolin_def.mp3"
+    },
+    "proclamation": {
+      "word_url": "/audio/arcade/lexicon_forge/british_america/proclamation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/british_america/proclamation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/british_america/proclamation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/british_america/proclamation_def.mp3"
+    },
+    "paxton": {
+      "word_url": "/audio/arcade/lexicon_forge/british_america/paxton_word.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/british_america/paxton_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/british_america/paxton_def.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/british_america/paxton_slow.mp3"
+    },
+    "conestoga": {
+      "word_url": "/audio/arcade/lexicon_forge/british_america/conestoga_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/british_america/conestoga_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/british_america/conestoga_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/british_america/conestoga_def.mp3"
+    },
+    "assembly": {
+      "word_url": "/audio/arcade/lexicon_forge/british_america/assembly_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/british_america/assembly_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/british_america/assembly_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/british_america/assembly_def.mp3"
+    },
+    "grenville": {
+      "word_url": "/audio/arcade/lexicon_forge/british_america/grenville_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/british_america/grenville_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/british_america/grenville_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/british_america/grenville_def.mp3"
+    },
+    "standing": {
+      "word_url": "/audio/arcade/lexicon_forge/british_america/standing_word.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/british_america/standing_sent.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/british_america/standing_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/british_america/standing_def.mp3"
+    },
+    "currency": {
+      "word_url": "/audio/arcade/lexicon_forge/british_america/currency_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/british_america/currency_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/british_america/currency_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/british_america/currency_sent.mp3"
+    },
+    "boston": {
+      "word_url": "/audio/arcade/lexicon_forge/british_america/boston_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/british_america/boston_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/british_america/boston_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/british_america/boston_def.mp3"
+    },
+    "declaratory": {
+      "word_url": "/audio/arcade/lexicon_forge/british_america/declaratory_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/british_america/declaratory_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/british_america/declaratory_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/british_america/declaratory_sent.mp3"
+    },
+    "townshend": {
+      "word_url": "/audio/arcade/lexicon_forge/british_america/townshend_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/british_america/townshend_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/british_america/townshend_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/british_america/townshend_def.mp3"
+    },
+    "massacre": {
+      "word_url": "/audio/arcade/lexicon_forge/british_america/massacre_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/british_america/massacre_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/british_america/massacre_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/british_america/massacre_def.mp3"
+    },
+    "attucks": {
+      "word_url": "/audio/arcade/lexicon_forge/british_america/attucks_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/british_america/attucks_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/british_america/attucks_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/british_america/attucks_def.mp3"
+    },
+    "intolerable": {
+      "slow_url": "/audio/arcade/lexicon_forge/british_america/intolerable_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/british_america/intolerable_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/british_america/intolerable_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/british_america/intolerable_word.mp3"
+    },
+    "quebec": {
+      "word_url": "/audio/arcade/lexicon_forge/british_america/quebec_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/british_america/quebec_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/british_america/quebec_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/british_america/quebec_def.mp3"
+    },
+    "trenton": {
+      "word_url": "/audio/arcade/lexicon_forge/british_america/trenton_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/british_america/trenton_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/british_america/trenton_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/british_america/trenton_def.mp3"
+    },
+    "saratoga": {
+      "word_url": "/audio/arcade/lexicon_forge/british_america/saratoga_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/british_america/saratoga_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/british_america/saratoga_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/british_america/saratoga_def.mp3"
+    },
+    "alliance": {
+      "slow_url": "/audio/arcade/lexicon_forge/british_america/alliance_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/british_america/alliance_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/british_america/alliance_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/british_america/alliance_word.mp3"
+    },
+    "mistakes": {
+      "word_url": "/audio/arcade/lexicon_forge/british_america/mistakes_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/british_america/mistakes_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/british_america/mistakes_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/british_america/mistakes_def.mp3"
+    },
+    "cornwallis": {
+      "word_url": "/audio/arcade/lexicon_forge/british_america/cornwallis_word.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/british_america/cornwallis_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/british_america/cornwallis_def.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/british_america/cornwallis_slow.mp3"
+    },
+    "yorktown": {
+      "word_url": "/audio/arcade/lexicon_forge/british_america/yorktown_word.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/british_america/yorktown_def.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/british_america/yorktown_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/british_america/yorktown_sent.mp3"
+    },
+    "rochambeau": {
+      "word_url": "/audio/arcade/lexicon_forge/british_america/rochambeau_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/british_america/rochambeau_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/british_america/rochambeau_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/british_america/rochambeau_def.mp3"
+    },
+    "birchtown": {
+      "word_url": "/audio/arcade/lexicon_forge/british_america/birchtown_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/british_america/birchtown_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/british_america/birchtown_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/british_america/birchtown_def.mp3"
+    },
+    "thayendanegea": {
+      "slow_url": "/audio/arcade/lexicon_forge/british_america/thayendanegea_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/british_america/thayendanegea_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/british_america/thayendanegea_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/british_america/thayendanegea_word.mp3"
+    },
+    "expedition": {
+      "word_url": "/audio/arcade/lexicon_forge/british_america/expedition_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/british_america/expedition_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/british_america/expedition_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/british_america/expedition_def.mp3"
+    },
+    "loyalists": {
+      "word_url": "/audio/arcade/lexicon_forge/british_america/loyalists_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/british_america/loyalists_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/british_america/loyalists_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/british_america/loyalists_def.mp3"
+    }
+  }
+}

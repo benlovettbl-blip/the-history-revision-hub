@@ -1,0 +1,211 @@
+{
+  "unitId": "ks3_migration_britain",
+  "voice": "en-GB-RyanNeural",
+  "generatedCount": 34,
+  "terms": {
+    "garrison": {
+      "word_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/garrison_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/garrison_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/garrison_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/garrison_def.mp3"
+    },
+    "auxiliary": {
+      "word_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/auxiliary_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/auxiliary_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/auxiliary_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/auxiliary_def.mp3"
+    },
+    "archaeology": {
+      "word_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/archaeology_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/archaeology_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/archaeology_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/archaeology_def.mp3"
+    },
+    "chronicle": {
+      "word_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/chronicle_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/chronicle_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/chronicle_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/chronicle_def.mp3"
+    },
+    "danelaw": {
+      "word_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/danelaw_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/danelaw_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/danelaw_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/danelaw_def.mp3"
+    },
+    "jorvik": {
+      "word_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/jorvik_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/jorvik_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/jorvik_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/jorvik_def.mp3"
+    },
+    "moneylender": {
+      "word_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/moneylender_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/moneylender_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/moneylender_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/moneylender_sent.mp3"
+    },
+    "charter": {
+      "slow_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/charter_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/charter_sent.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/charter_word.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/charter_def.mp3"
+    },
+    "expulsion": {
+      "word_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/expulsion_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/expulsion_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/expulsion_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/expulsion_sent.mp3"
+    },
+    "guild": {
+      "word_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/guild_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/guild_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/guild_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/guild_def.mp3"
+    },
+    "steelyard": {
+      "slow_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/steelyard_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/steelyard_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/steelyard_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/steelyard_word.mp3"
+    },
+    "tallage": {
+      "word_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/tallage_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/tallage_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/tallage_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/tallage_def.mp3"
+    },
+    "petition": {
+      "sentence_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/petition_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/petition_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/petition_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/petition_slow.mp3"
+    },
+    "strangers": {
+      "word_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/strangers_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/strangers_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/strangers_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/strangers_sent.mp3"
+    },
+    "huguenot": {
+      "word_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/huguenot_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/huguenot_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/huguenot_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/huguenot_def.mp3"
+    },
+    "refugee": {
+      "word_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/refugee_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/refugee_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/refugee_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/refugee_def.mp3"
+    },
+    "denizen": {
+      "slow_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/denizen_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/denizen_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/denizen_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/denizen_word.mp3"
+    },
+    "abolitionist": {
+      "word_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/abolitionist_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/abolitionist_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/abolitionist_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/abolitionist_def.mp3"
+    },
+    "ayah": {
+      "word_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/ayah_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/ayah_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/ayah_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/ayah_def.mp3"
+    },
+    "lascar": {
+      "word_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/lascar_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/lascar_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/lascar_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/lascar_sent.mp3"
+    },
+    "plantation": {
+      "slow_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/plantation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/plantation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/plantation_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/plantation_word.mp3"
+    },
+    "voter": {
+      "word_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/voter_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/voter_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/voter_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/voter_def.mp3"
+    },
+    "famine": {
+      "word_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/famine_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/famine_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/famine_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/famine_def.mp3"
+    },
+    "navvy": {
+      "word_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/navvy_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/navvy_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/navvy_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/navvy_def.mp3"
+    },
+    "pogrom": {
+      "word_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/pogrom_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/pogrom_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/pogrom_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/pogrom_def.mp3"
+    },
+    "sweatshop": {
+      "sentence_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/sweatshop_sent.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/sweatshop_word.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/sweatshop_def.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/sweatshop_slow.mp3"
+    },
+    "aliens": {
+      "word_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/aliens_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/aliens_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/aliens_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/aliens_def.mp3"
+    },
+    "asylum": {
+      "word_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/asylum_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/asylum_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/asylum_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/asylum_def.mp3"
+    },
+    "interpretation": {
+      "word_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/interpretation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/interpretation_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/interpretation_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/interpretation_sent.mp3"
+    },
+    "hostility": {
+      "word_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/hostility_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/hostility_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/hostility_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/hostility_def.mp3"
+    },
+    "integration": {
+      "word_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/integration_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/integration_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/integration_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/integration_def.mp3"
+    },
+    "tolerance": {
+      "slow_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/tolerance_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/tolerance_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/tolerance_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/tolerance_word.mp3"
+    },
+    "heritage": {
+      "word_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/heritage_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/heritage_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/heritage_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/heritage_def.mp3"
+    },
+    "melting": {
+      "word_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/melting_word.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/melting_sent.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/melting_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks3_migration_britain/melting_def.mp3"
+    }
+  }
+}

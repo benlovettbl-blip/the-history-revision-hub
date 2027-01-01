@@ -255,7 +255,7 @@
           },
           {
             "hint": "House of Lords",
-            "bullet": "26 Catholic bishops appointed by Queen Mary I sat in the Lords → blocked Protestant laws, risking civil war"
+            "bullet": "Surviving Catholic bishops appointed by Queen Mary I sat in the Lords → blocked Protestant laws, risking civil war"
           }
         ],
         "context": [
@@ -275,7 +275,7 @@
           },
           {
             "badge": "OPPOSING EXTREMES",
-            "stem": "Returning Protestant exiles from ____________ pressed for radical change, while twenty-six ____________ bishops opposed reform in the Lords."
+            "stem": "Returning Protestant exiles from ____________ pressed for radical change, while surviving ____________ bishops opposed reform in the Lords."
           },
           {
             "badge": "CROWN PRESSURES",
@@ -283,9 +283,9 @@
           }
         ],
         "watch_out": "Protestant exiles who fled Queen Mary I’s burnings returned as strict Calvinists—do not confuse them with English Catholics.",
-        "prose_hash": "031b955d49",
+        "prose_hash": "cbad789a2f",
         "question_hash": "8c4e1b17e9",
-        "prose_fp": "46b9b30c"
+        "prose_fp": "d9088c8e"
       },
       {
         "stage": 2,
@@ -300,7 +300,7 @@
           },
           {
             "hint": "Oath & clergy",
-            "bullet": "Mandatory Oath of Supremacy → 26 of Queen Mary I’s bishops lost posts, yet around 8,000 parish priests conformed"
+            "bullet": "Mandatory Oath of Supremacy → all but one surviving Catholic bishop lost posts, yet around 8,000 parish priests conformed"
           }
         ],
         "context": [
@@ -320,7 +320,7 @@
           },
           {
             "badge": "CLERICAL OATHS",
-            "stem": "Requiring officials and clergy to swear the ____________ led 26 Catholic bishops to refuse, yet around 8,000 ____________ conformed."
+            "stem": "Requiring officials and clergy to swear the ____________ led all but one surviving bishop to refuse, yet around 8,000 ____________ conformed."
           },
           {
             "badge": "TUDOR ATTITUDES",

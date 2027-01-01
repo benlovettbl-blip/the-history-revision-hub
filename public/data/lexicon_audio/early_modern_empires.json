@@ -1,0 +1,211 @@
+{
+  "unitId": "early_modern_empires",
+  "voice": "en-GB-RyanNeural",
+  "generatedCount": 34,
+  "terms": {
+    "sultan": {
+      "word_url": "/audio/arcade/lexicon_forge/early_modern_empires/sultan_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/early_modern_empires/sultan_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/early_modern_empires/sultan_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/early_modern_empires/sultan_def.mp3"
+    },
+    "devshirme": {
+      "word_url": "/audio/arcade/lexicon_forge/early_modern_empires/devshirme_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/early_modern_empires/devshirme_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/early_modern_empires/devshirme_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/early_modern_empires/devshirme_def.mp3"
+    },
+    "janissaries": {
+      "word_url": "/audio/arcade/lexicon_forge/early_modern_empires/janissaries_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/early_modern_empires/janissaries_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/early_modern_empires/janissaries_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/early_modern_empires/janissaries_def.mp3"
+    },
+    "millet": {
+      "word_url": "/audio/arcade/lexicon_forge/early_modern_empires/millet_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/early_modern_empires/millet_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/early_modern_empires/millet_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/early_modern_empires/millet_def.mp3"
+    },
+    "kanun": {
+      "word_url": "/audio/arcade/lexicon_forge/early_modern_empires/kanun_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/early_modern_empires/kanun_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/early_modern_empires/kanun_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/early_modern_empires/kanun_def.mp3"
+    },
+    "vizier": {
+      "word_url": "/audio/arcade/lexicon_forge/early_modern_empires/vizier_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/early_modern_empires/vizier_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/early_modern_empires/vizier_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/early_modern_empires/vizier_def.mp3"
+    },
+    "sulh-i-kul": {
+      "word_url": "/audio/arcade/lexicon_forge/early_modern_empires/sulh_i_kul_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/early_modern_empires/sulh_i_kul_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/early_modern_empires/sulh_i_kul_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/early_modern_empires/sulh_i_kul_def.mp3"
+    },
+    "jizya": {
+      "word_url": "/audio/arcade/lexicon_forge/early_modern_empires/jizya_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/early_modern_empires/jizya_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/early_modern_empires/jizya_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/early_modern_empires/jizya_def.mp3"
+    },
+    "ibadat": {
+      "word_url": "/audio/arcade/lexicon_forge/early_modern_empires/ibadat_word.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/early_modern_empires/ibadat_def.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/early_modern_empires/ibadat_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/early_modern_empires/ibadat_sent.mp3"
+    },
+    "mansabdar": {
+      "word_url": "/audio/arcade/lexicon_forge/early_modern_empires/mansabdar_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/early_modern_empires/mansabdar_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/early_modern_empires/mansabdar_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/early_modern_empires/mansabdar_sent.mp3"
+    },
+    "farman": {
+      "slow_url": "/audio/arcade/lexicon_forge/early_modern_empires/farman_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/early_modern_empires/farman_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/early_modern_empires/farman_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/early_modern_empires/farman_word.mp3"
+    },
+    "muslin": {
+      "word_url": "/audio/arcade/lexicon_forge/early_modern_empires/muslin_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/early_modern_empires/muslin_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/early_modern_empires/muslin_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/early_modern_empires/muslin_def.mp3"
+    },
+    "treasure": {
+      "word_url": "/audio/arcade/lexicon_forge/early_modern_empires/treasure_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/early_modern_empires/treasure_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/early_modern_empires/treasure_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/early_modern_empires/treasure_def.mp3"
+    },
+    "forbidden": {
+      "word_url": "/audio/arcade/lexicon_forge/early_modern_empires/forbidden_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/early_modern_empires/forbidden_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/early_modern_empires/forbidden_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/early_modern_empires/forbidden_def.mp3"
+    },
+    "porcelain": {
+      "word_url": "/audio/arcade/lexicon_forge/early_modern_empires/porcelain_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/early_modern_empires/porcelain_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/early_modern_empires/porcelain_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/early_modern_empires/porcelain_def.mp3"
+    },
+    "manchu": {
+      "word_url": "/audio/arcade/lexicon_forge/early_modern_empires/manchu_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/early_modern_empires/manchu_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/early_modern_empires/manchu_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/early_modern_empires/manchu_def.mp3"
+    },
+    "canton": {
+      "word_url": "/audio/arcade/lexicon_forge/early_modern_empires/canton_word.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/early_modern_empires/canton_sent.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/early_modern_empires/canton_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/early_modern_empires/canton_def.mp3"
+    },
+    "movable": {
+      "word_url": "/audio/arcade/lexicon_forge/early_modern_empires/movable_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/early_modern_empires/movable_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/early_modern_empires/movable_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/early_modern_empires/movable_def.mp3"
+    },
+    "renaissance": {
+      "word_url": "/audio/arcade/lexicon_forge/early_modern_empires/renaissance_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/early_modern_empires/renaissance_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/early_modern_empires/renaissance_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/early_modern_empires/renaissance_def.mp3"
+    },
+    "heliocentric": {
+      "word_url": "/audio/arcade/lexicon_forge/early_modern_empires/heliocentric_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/early_modern_empires/heliocentric_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/early_modern_empires/heliocentric_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/early_modern_empires/heliocentric_def.mp3"
+    },
+    "empirical": {
+      "word_url": "/audio/arcade/lexicon_forge/early_modern_empires/empirical_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/early_modern_empires/empirical_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/early_modern_empires/empirical_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/early_modern_empires/empirical_def.mp3"
+    },
+    "inquisition": {
+      "word_url": "/audio/arcade/lexicon_forge/early_modern_empires/inquisition_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/early_modern_empires/inquisition_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/early_modern_empires/inquisition_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/early_modern_empires/inquisition_def.mp3"
+    },
+    "society": {
+      "word_url": "/audio/arcade/lexicon_forge/early_modern_empires/society_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/early_modern_empires/society_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/early_modern_empires/society_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/early_modern_empires/society_def.mp3"
+    },
+    "chinampas": {
+      "word_url": "/audio/arcade/lexicon_forge/early_modern_empires/chinampas_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/early_modern_empires/chinampas_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/early_modern_empires/chinampas_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/early_modern_empires/chinampas_def.mp3"
+    },
+    "codex": {
+      "word_url": "/audio/arcade/lexicon_forge/early_modern_empires/codex_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/early_modern_empires/codex_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/early_modern_empires/codex_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/early_modern_empires/codex_def.mp3"
+    },
+    "khipu": {
+      "word_url": "/audio/arcade/lexicon_forge/early_modern_empires/khipu_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/early_modern_empires/khipu_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/early_modern_empires/khipu_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/early_modern_empires/khipu_sent.mp3"
+    },
+    "mita": {
+      "word_url": "/audio/arcade/lexicon_forge/early_modern_empires/mita_word.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/early_modern_empires/mita_sent.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/early_modern_empires/mita_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/early_modern_empires/mita_def.mp3"
+    },
+    "columbian": {
+      "word_url": "/audio/arcade/lexicon_forge/early_modern_empires/columbian_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/early_modern_empires/columbian_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/early_modern_empires/columbian_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/early_modern_empires/columbian_def.mp3"
+    },
+    "smallpox": {
+      "word_url": "/audio/arcade/lexicon_forge/early_modern_empires/smallpox_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/early_modern_empires/smallpox_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/early_modern_empires/smallpox_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/early_modern_empires/smallpox_def.mp3"
+    },
+    "eurocentrism": {
+      "word_url": "/audio/arcade/lexicon_forge/early_modern_empires/eurocentrism_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/early_modern_empires/eurocentrism_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/early_modern_empires/eurocentrism_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/early_modern_empires/eurocentrism_def.mp3"
+    },
+    "divergence": {
+      "word_url": "/audio/arcade/lexicon_forge/early_modern_empires/divergence_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/early_modern_empires/divergence_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/early_modern_empires/divergence_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/early_modern_empires/divergence_def.mp3"
+    },
+    "connected": {
+      "slow_url": "/audio/arcade/lexicon_forge/early_modern_empires/connected_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/early_modern_empires/connected_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/early_modern_empires/connected_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/early_modern_empires/connected_word.mp3"
+    },
+    "galleon": {
+      "word_url": "/audio/arcade/lexicon_forge/early_modern_empires/galleon_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/early_modern_empires/galleon_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/early_modern_empires/galleon_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/early_modern_empires/galleon_def.mp3"
+    },
+    "interpretation": {
+      "word_url": "/audio/arcade/lexicon_forge/early_modern_empires/interpretation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/early_modern_empires/interpretation_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/early_modern_empires/interpretation_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/early_modern_empires/interpretation_sent.mp3"
+    }
+  }
+}

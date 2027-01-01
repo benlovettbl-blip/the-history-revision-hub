@@ -1,0 +1,379 @@
+{
+  "unitId": "igcse_edexcel_ussr",
+  "voice": "en-GB-RyanNeural",
+  "generatedCount": 62,
+  "terms": {
+    "secretary": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/secretary_word.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/secretary_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/secretary_sent.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/secretary_slow.mp3"
+    },
+    "enrolment": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/enrolment_word.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/enrolment_def.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/enrolment_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/enrolment_sent.mp3"
+    },
+    "revolution": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/revolution_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/revolution_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/revolution_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/revolution_sent.mp3"
+    },
+    "politburo": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/politburo_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/politburo_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/politburo_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/politburo_def.mp3"
+    },
+    "opposition": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/opposition_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/opposition_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/opposition_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/opposition_sent.mp3"
+    },
+    "factionalism": {
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/factionalism_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/factionalism_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/factionalism_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/factionalism_word.mp3"
+    },
+    "emergence": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/emergence_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/emergence_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/emergence_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/emergence_def.mp3"
+    },
+    "troika": {
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/troika_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/troika_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/troika_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/troika_word.mp3"
+    },
+    "collectivisation": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/collectivisation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/collectivisation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/collectivisation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/collectivisation_def.mp3"
+    },
+    "kolkhoz": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/kolkhoz_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/kolkhoz_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/kolkhoz_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/kolkhoz_def.mp3"
+    },
+    "dekulakisation": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/dekulakisation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/dekulakisation_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/dekulakisation_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/dekulakisation_sent.mp3"
+    },
+    "holodomor": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/holodomor_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/holodomor_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/holodomor_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/holodomor_def.mp3"
+    },
+    "kazakhstan": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/kazakhstan_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/kazakhstan_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/kazakhstan_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/kazakhstan_def.mp3"
+    },
+    "industrialisation": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/industrialisation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/industrialisation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/industrialisation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/industrialisation_def.mp3"
+    },
+    "gosplan": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/gosplan_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/gosplan_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/gosplan_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/gosplan_def.mp3"
+    },
+    "five-year": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/five_year_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/five_year_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/five_year_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/five_year_def.mp3"
+    },
+    "stakhanovite": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/stakhanovite_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/stakhanovite_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/stakhanovite_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/stakhanovite_def.mp3"
+    },
+    "magnitogorsk": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/magnitogorsk_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/magnitogorsk_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/magnitogorsk_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/magnitogorsk_def.mp3"
+    },
+    "stakhanovites": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/stakhanovites_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/stakhanovites_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/stakhanovites_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/stakhanovites_def.mp3"
+    },
+    "sergei": {
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/sergei_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/sergei_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/sergei_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/sergei_word.mp3"
+    },
+    "purges": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/purges_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/purges_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/purges_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/purges_def.mp3"
+    },
+    "bolsheviks": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/bolsheviks_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/bolsheviks_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/bolsheviks_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/bolsheviks_def.mp3"
+    },
+    "tukhachevsky": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/tukhachevsky_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/tukhachevsky_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/tukhachevsky_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/tukhachevsky_def.mp3"
+    },
+    "nikolai": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/nikolai_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/nikolai_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/nikolai_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/nikolai_def.mp3"
+    },
+    "gulag": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/gulag_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/gulag_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/gulag_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/gulag_def.mp3"
+    },
+    "propaganda": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/propaganda_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/propaganda_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/propaganda_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/propaganda_def.mp3"
+    },
+    "censorship": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/censorship_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/censorship_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/censorship_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/censorship_sent.mp3"
+    },
+    "official": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/official_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/official_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/official_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/official_def.mp3"
+    },
+    "socialist": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/socialist_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/socialist_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/socialist_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/socialist_def.mp3"
+    },
+    "religion": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/religion_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/religion_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/religion_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/religion_def.mp3"
+    },
+    "living": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/living_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/living_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/living_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/living_def.mp3"
+    },
+    "conditions": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/conditions_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/conditions_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/conditions_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/conditions_def.mp3"
+    },
+    "towns": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/towns_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/towns_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/towns_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/towns_def.mp3"
+    },
+    "countryside": {
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/countryside_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/countryside_sent.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/countryside_word.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/countryside_def.mp3"
+    },
+    "social": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/social_word.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/social_sent.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/social_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/social_def.mp3"
+    },
+    "kommunalki": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/kommunalki_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/kommunalki_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/kommunalki_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/kommunalki_def.mp3"
+    },
+    "passport": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/passport_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/passport_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/passport_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/passport_def.mp3"
+    },
+    "pioneers": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/pioneers_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/pioneers_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/pioneers_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/pioneers_def.mp3"
+    },
+    "komsomol": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/komsomol_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/komsomol_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/komsomol_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/komsomol_def.mp3"
+    },
+    "morozov": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/morozov_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/morozov_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/morozov_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/morozov_def.mp3"
+    },
+    "course": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/course_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/course_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/course_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/course_sent.mp3"
+    },
+    "rewriting": {
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/rewriting_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/rewriting_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/rewriting_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/rewriting_word.mp3"
+    },
+    "family": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/family_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/family_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/family_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/family_def.mp3"
+    },
+    "employment": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/employment_word.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/employment_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/employment_def.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/employment_slow.mp3"
+    },
+    "double": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/double_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/double_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/double_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/double_def.mp3"
+    },
+    "koreans": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/koreans_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/koreans_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/koreans_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/koreans_def.mp3"
+    },
+    "retreat": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/retreat_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/retreat_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/retreat_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/retreat_def.mp3"
+    },
+    "russification": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/russification_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/russification_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/russification_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/russification_def.mp3"
+    },
+    "barbarossa": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/barbarossa_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/barbarossa_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/barbarossa_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/barbarossa_def.mp3"
+    },
+    "mountains": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/mountains_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/mountains_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/mountains_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/mountains_def.mp3"
+    },
+    "georgy": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/georgy_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/georgy_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/georgy_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/georgy_def.mp3"
+    },
+    "russia": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/russia_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/russia_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/russia_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/russia_def.mp3"
+    },
+    "stalingrad": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/stalingrad_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/stalingrad_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/stalingrad_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/stalingrad_def.mp3"
+    },
+    "operation": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/operation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/operation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/operation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/operation_def.mp3"
+    },
+    "lend-lease": {
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/lend_lease_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/lend_lease_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/lend_lease_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/lend_lease_word.mp3"
+    },
+    "kursk": {
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/kursk_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/kursk_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/kursk_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/kursk_word.mp3"
+    },
+    "d-day": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/d_day_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/d_day_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/d_day_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/d_day_def.mp3"
+    },
+    "reichstag": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/reichstag_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/reichstag_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/reichstag_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/reichstag_def.mp3"
+    },
+    "atomic": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/atomic_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/atomic_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/atomic_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/atomic_def.mp3"
+    },
+    "kurchatov": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/kurchatov_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/kurchatov_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/kurchatov_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/kurchatov_def.mp3"
+    },
+    "zhdanovshchina": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/zhdanovshchina_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/zhdanovshchina_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/zhdanovshchina_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/zhdanovshchina_def.mp3"
+    },
+    "affair": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/affair_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/affair_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/affair_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_ussr/affair_def.mp3"
+    }
+  }
+}

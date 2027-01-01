@@ -1,0 +1,49 @@
+{
+  "unitId": "ks1_great_fire_of_london",
+  "voice": "en-GB-SoniaNeural",
+  "generatedCount": 7,
+  "terms": {
+    "timber": {
+      "word_url": "/audio/arcade/lexicon_forge/ks1_great_fire_of_london/timber_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks1_great_fire_of_london/timber_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks1_great_fire_of_london/timber_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks1_great_fire_of_london/timber_def.mp3"
+    },
+    "spread": {
+      "word_url": "/audio/arcade/lexicon_forge/ks1_great_fire_of_london/spread_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks1_great_fire_of_london/spread_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks1_great_fire_of_london/spread_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks1_great_fire_of_london/spread_def.mp3"
+    },
+    "bakery": {
+      "slow_url": "/audio/arcade/lexicon_forge/ks1_great_fire_of_london/bakery_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks1_great_fire_of_london/bakery_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks1_great_fire_of_london/bakery_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/ks1_great_fire_of_london/bakery_word.mp3"
+    },
+    "diary": {
+      "word_url": "/audio/arcade/lexicon_forge/ks1_great_fire_of_london/diary_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks1_great_fire_of_london/diary_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks1_great_fire_of_london/diary_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks1_great_fire_of_london/diary_def.mp3"
+    },
+    "firebreak": {
+      "word_url": "/audio/arcade/lexicon_forge/ks1_great_fire_of_london/firebreak_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks1_great_fire_of_london/firebreak_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks1_great_fire_of_london/firebreak_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks1_great_fire_of_london/firebreak_def.mp3"
+    },
+    "brick": {
+      "word_url": "/audio/arcade/lexicon_forge/ks1_great_fire_of_london/brick_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks1_great_fire_of_london/brick_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks1_great_fire_of_london/brick_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks1_great_fire_of_london/brick_def.mp3"
+    },
+    "monument": {
+      "word_url": "/audio/arcade/lexicon_forge/ks1_great_fire_of_london/monument_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks1_great_fire_of_london/monument_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks1_great_fire_of_london/monument_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks1_great_fire_of_london/monument_def.mp3"
+    }
+  }
+}

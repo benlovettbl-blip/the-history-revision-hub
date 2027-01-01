@@ -1,0 +1,349 @@
+{
+  "unitId": "cie_usa",
+  "voice": "en-GB-RyanNeural",
+  "generatedCount": 57,
+  "terms": {
+    "laissez-faire": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_usa/laissez_faire_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_usa/laissez_faire_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_usa/laissez_faire_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_usa/laissez_faire_def.mp3"
+    },
+    "fordney-mccumber": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_usa/fordney_mccumber_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_usa/fordney_mccumber_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_usa/fordney_mccumber_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_usa/fordney_mccumber_def.mp3"
+    },
+    "rugged": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_usa/rugged_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_usa/rugged_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_usa/rugged_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_usa/rugged_def.mp3"
+    },
+    "advertising": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_usa/advertising_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_usa/advertising_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_usa/advertising_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_usa/advertising_sent.mp3"
+    },
+    "mail-order": {
+      "slow_url": "/audio/arcade/lexicon_forge/cie_usa/mail_order_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_usa/mail_order_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_usa/mail_order_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/cie_usa/mail_order_word.mp3"
+    },
+    "consumer": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_usa/consumer_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_usa/consumer_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_usa/consumer_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_usa/consumer_sent.mp3"
+    },
+    "materials": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_usa/materials_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_usa/materials_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_usa/materials_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_usa/materials_def.mp3"
+    },
+    "standardisation": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_usa/standardisation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_usa/standardisation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_usa/standardisation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_usa/standardisation_def.mp3"
+    },
+    "spin-off": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_usa/spin_off_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_usa/spin_off_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_usa/spin_off_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_usa/spin_off_def.mp3"
+    },
+    "building": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_usa/building_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_usa/building_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_usa/building_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_usa/building_def.mp3"
+    },
+    "suburbs": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_usa/suburbs_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_usa/suburbs_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_usa/suburbs_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_usa/suburbs_def.mp3"
+    },
+    "five-dollar": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_usa/five_dollar_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_usa/five_dollar_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_usa/five_dollar_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_usa/five_dollar_sent.mp3"
+    },
+    "anti-union": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_usa/anti_union_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_usa/anti_union_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_usa/anti_union_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_usa/anti_union_def.mp3"
+    },
+    "overproduction": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_usa/overproduction_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_usa/overproduction_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_usa/overproduction_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_usa/overproduction_def.mp3"
+    },
+    "european": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_usa/european_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_usa/european_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_usa/european_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_usa/european_def.mp3"
+    },
+    "bankruptcies": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_usa/bankruptcies_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_usa/bankruptcies_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_usa/bankruptcies_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_usa/bankruptcies_def.mp3"
+    },
+    "unequal": {
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_usa/unequal_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_usa/unequal_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/cie_usa/unequal_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_usa/unequal_slow.mp3"
+    },
+    "sharecroppers": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_usa/sharecroppers_word.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_usa/sharecroppers_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_usa/sharecroppers_def.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_usa/sharecroppers_slow.mp3"
+    },
+    "reservations": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_usa/reservations_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_usa/reservations_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_usa/reservations_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_usa/reservations_def.mp3"
+    },
+    "radio": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_usa/radio_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_usa/radio_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_usa/radio_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_usa/radio_sent.mp3"
+    },
+    "talkies": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_usa/talkies_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_usa/talkies_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_usa/talkies_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_usa/talkies_def.mp3"
+    },
+    "nineteenth": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_usa/nineteenth_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_usa/nineteenth_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_usa/nineteenth_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_usa/nineteenth_def.mp3"
+    },
+    "flappers": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_usa/flappers_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_usa/flappers_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_usa/flappers_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_usa/flappers_def.mp3"
+    },
+    "eighteenth": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_usa/eighteenth_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_usa/eighteenth_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_usa/eighteenth_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_usa/eighteenth_def.mp3"
+    },
+    "volstead": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_usa/volstead_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_usa/volstead_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_usa/volstead_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_usa/volstead_def.mp3"
+    },
+    "temperance": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_usa/temperance_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_usa/temperance_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_usa/temperance_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_usa/temperance_sent.mp3"
+    },
+    "bootleggers": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_usa/bootleggers_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_usa/bootleggers_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_usa/bootleggers_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_usa/bootleggers_def.mp3"
+    },
+    "speakeasies": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_usa/speakeasies_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_usa/speakeasies_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_usa/speakeasies_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_usa/speakeasies_def.mp3"
+    },
+    "moonshine": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_usa/moonshine_word.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_usa/moonshine_sent.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_usa/moonshine_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_usa/moonshine_def.mp3"
+    },
+    "palmer": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_usa/palmer_word.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_usa/palmer_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_usa/palmer_def.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_usa/palmer_slow.mp3"
+    },
+    "immigration": {
+      "slow_url": "/audio/arcade/lexicon_forge/cie_usa/immigration_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_usa/immigration_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_usa/immigration_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/cie_usa/immigration_word.mp3"
+    },
+    "lynching": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_usa/lynching_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_usa/lynching_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_usa/lynching_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_usa/lynching_def.mp3"
+    },
+    "monkey": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_usa/monkey_word.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_usa/monkey_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_usa/monkey_def.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_usa/monkey_slow.mp3"
+    },
+    "speculation": {
+      "slow_url": "/audio/arcade/lexicon_forge/cie_usa/speculation_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_usa/speculation_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/cie_usa/speculation_word.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_usa/speculation_sent.mp3"
+    },
+    "selling": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_usa/selling_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_usa/selling_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_usa/selling_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_usa/selling_def.mp3"
+    },
+    "collapses": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_usa/collapses_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_usa/collapses_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_usa/collapses_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_usa/collapses_def.mp3"
+    },
+    "breadlines": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_usa/breadlines_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_usa/breadlines_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_usa/breadlines_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_usa/breadlines_def.mp3"
+    },
+    "hoovervilles": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_usa/hoovervilles_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_usa/hoovervilles_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_usa/hoovervilles_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_usa/hoovervilles_def.mp3"
+    },
+    "hobos": {
+      "slow_url": "/audio/arcade/lexicon_forge/cie_usa/hobos_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_usa/hobos_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_usa/hobos_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/cie_usa/hobos_word.mp3"
+    },
+    "plains": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_usa/plains_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_usa/plains_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_usa/plains_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_usa/plains_def.mp3"
+    },
+    "migration": {
+      "slow_url": "/audio/arcade/lexicon_forge/cie_usa/migration_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_usa/migration_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/cie_usa/migration_word.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_usa/migration_sent.mp3"
+    },
+    "voluntary": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_usa/voluntary_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_usa/voluntary_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_usa/voluntary_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_usa/voluntary_def.mp3"
+    },
+    "too-little-too-late": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_usa/too_little_too_late_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_usa/too_little_too_late_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_usa/too_little_too_late_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_usa/too_little_too_late_def.mp3"
+    },
+    "hoover": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_usa/hoover_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_usa/hoover_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_usa/hoover_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_usa/hoover_def.mp3"
+    },
+    "smoot-hawley": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_usa/smoot_hawley_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_usa/smoot_hawley_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_usa/smoot_hawley_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_usa/smoot_hawley_def.mp3"
+    },
+    "macarthur": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_usa/macarthur_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_usa/macarthur_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_usa/macarthur_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_usa/macarthur_def.mp3"
+    },
+    "landslide": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_usa/landslide_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_usa/landslide_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_usa/landslide_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_usa/landslide_sent.mp3"
+    },
+    "fireside": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_usa/fireside_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_usa/fireside_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_usa/fireside_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_usa/fireside_def.mp3"
+    },
+    "holiday": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_usa/holiday_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_usa/holiday_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_usa/holiday_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_usa/holiday_sent.mp3"
+    },
+    "wagner": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_usa/wagner_word.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_usa/wagner_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_usa/wagner_def.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_usa/wagner_slow.mp3"
+    },
+    "coughlin": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_usa/coughlin_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_usa/coughlin_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_usa/coughlin_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_usa/coughlin_def.mp3"
+    },
+    "schechter": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_usa/schechter_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_usa/schechter_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_usa/schechter_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_usa/schechter_def.mp3"
+    },
+    "court-packing": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_usa/court_packing_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_usa/court_packing_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_usa/court_packing_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_usa/court_packing_def.mp3"
+    },
+    "sit-down": {
+      "slow_url": "/audio/arcade/lexicon_forge/cie_usa/sit_down_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_usa/sit_down_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_usa/sit_down_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/cie_usa/sit_down_word.mp3"
+    },
+    "industrial": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_usa/industrial_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_usa/industrial_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_usa/industrial_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_usa/industrial_def.mp3"
+    },
+    "lend-lease": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_usa/lend_lease_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_usa/lend_lease_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_usa/lend_lease_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_usa/lend_lease_def.mp3"
+    },
+    "production": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_usa/production_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_usa/production_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_usa/production_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_usa/production_sent.mp3"
+    }
+  }
+}

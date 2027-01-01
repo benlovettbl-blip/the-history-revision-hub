@@ -1,0 +1,49 @@
+{
+  "unitId": "ks1_nurses_who_changed_history",
+  "voice": "en-GB-SoniaNeural",
+  "generatedCount": 7,
+  "terms": {
+    "hospital": {
+      "word_url": "/audio/arcade/lexicon_forge/ks1_nurses_who_changed_history/hospital_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks1_nurses_who_changed_history/hospital_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks1_nurses_who_changed_history/hospital_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks1_nurses_who_changed_history/hospital_def.mp3"
+    },
+    "clean": {
+      "word_url": "/audio/arcade/lexicon_forge/ks1_nurses_who_changed_history/clean_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks1_nurses_who_changed_history/clean_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks1_nurses_who_changed_history/clean_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks1_nurses_who_changed_history/clean_def.mp3"
+    },
+    "healer": {
+      "word_url": "/audio/arcade/lexicon_forge/ks1_nurses_who_changed_history/healer_word.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks1_nurses_who_changed_history/healer_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks1_nurses_who_changed_history/healer_def.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks1_nurses_who_changed_history/healer_slow.mp3"
+    },
+    "lamp": {
+      "word_url": "/audio/arcade/lexicon_forge/ks1_nurses_who_changed_history/lamp_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks1_nurses_who_changed_history/lamp_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks1_nurses_who_changed_history/lamp_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks1_nurses_who_changed_history/lamp_def.mp3"
+    },
+    "doctress": {
+      "word_url": "/audio/arcade/lexicon_forge/ks1_nurses_who_changed_history/doctress_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks1_nurses_who_changed_history/doctress_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks1_nurses_who_changed_history/doctress_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks1_nurses_who_changed_history/doctress_def.mp3"
+    },
+    "statue": {
+      "word_url": "/audio/arcade/lexicon_forge/ks1_nurses_who_changed_history/statue_word.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks1_nurses_who_changed_history/statue_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks1_nurses_who_changed_history/statue_def.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks1_nurses_who_changed_history/statue_slow.mp3"
+    },
+    "remember": {
+      "word_url": "/audio/arcade/lexicon_forge/ks1_nurses_who_changed_history/remember_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks1_nurses_who_changed_history/remember_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks1_nurses_who_changed_history/remember_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks1_nurses_who_changed_history/remember_def.mp3"
+    }
+  }
+}

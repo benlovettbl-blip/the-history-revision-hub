@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2027-01-01T03:41:50.185Z",
+  "updatedAt": "2027-01-01T12:30:18.298Z",
   "files": {
     "pdfs/Classroom_Video_Architecture_and_Master_Rollout_Plan.pdf": {
       "sha256": "830487324c26f5781f0ad5bc0f5d00e4f6d7657b22c4fc7e0594fcc21c994ee1",
@@ -6241,11 +6241,11 @@
       "uploadedAt": "2027-01-01T03:33:31.888Z"
     },
     "pdfs/eee_textbook.pdf": {
-      "sha256": "a0da6b2a1fcd21af74fd12a977dd8d7579ff226ba3284c50ec6a556be167c1c4",
-      "md5": "2a4e5d9eb31334f816105ad9d7511f61",
-      "bytes": 3148543,
-      "mtimeMs": 1798321772548,
-      "uploadedAt": "2026-12-26T22:00:54.162Z"
+      "sha256": "e94942353ace22e3b0044284fbf5762e4e9378141abda21cb3b4bbb8fb9e6084",
+      "md5": "ed8e3b1264c003f15da8b5a2010a6eee",
+      "bytes": 3139054,
+      "mtimeMs": 1798806597438,
+      "uploadedAt": "2027-01-01T12:30:18.298Z"
     },
     "pdfs/eee_textbook_KT1.pdf": {
       "sha256": "e8462b86cbb89e89e3f0fec61de723dfc1ff7e07668c2f4c1ead085fea5949c5",
@@ -6290,11 +6290,11 @@
       "uploadedAt": "2026-12-23T15:14:46.093Z"
     },
     "pdfs/eee_textbook_UNIFIED.pdf": {
-      "sha256": "a0da6b2a1fcd21af74fd12a977dd8d7579ff226ba3284c50ec6a556be167c1c4",
-      "md5": "2a4e5d9eb31334f816105ad9d7511f61",
-      "bytes": 3148543,
-      "mtimeMs": 1798321772548,
-      "uploadedAt": "2026-12-26T22:00:54.213Z"
+      "sha256": "e94942353ace22e3b0044284fbf5762e4e9378141abda21cb3b4bbb8fb9e6084",
+      "md5": "ed8e3b1264c003f15da8b5a2010a6eee",
+      "bytes": 3139054,
+      "mtimeMs": 1798806597438,
+      "uploadedAt": "2027-01-01T12:30:18.285Z"
     },
     "pdfs/eee_visual_mindmap_atlas.pdf": {
       "sha256": "eff64427d9c36ae8277459f9a4f5648437708fc6b044415d02c2d8f85487f75d",

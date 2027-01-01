@@ -1,0 +1,313 @@
+{
+  "unitId": "igcse_edexcel_cold_war",
+  "voice": "en-GB-RyanNeural",
+  "generatedCount": 51,
+  "terms": {
+    "alliance": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/alliance_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/alliance_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/alliance_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/alliance_def.mp3"
+    },
+    "capitalism": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/capitalism_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/capitalism_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/capitalism_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/capitalism_def.mp3"
+    },
+    "communism": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/communism_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/communism_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/communism_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/communism_def.mp3"
+    },
+    "reparations": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/reparations_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/reparations_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/reparations_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/reparations_sent.mp3"
+    },
+    "conference": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/conference_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/conference_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/conference_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/conference_def.mp3"
+    },
+    "occupation": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/occupation_word.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/occupation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/occupation_def.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/occupation_slow.mp3"
+    },
+    "atomic": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/atomic_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/atomic_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/atomic_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/atomic_def.mp3"
+    },
+    "curtain": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/curtain_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/curtain_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/curtain_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/curtain_def.mp3"
+    },
+    "satellite": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/satellite_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/satellite_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/satellite_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/satellite_def.mp3"
+    },
+    "salami": {
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/salami_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/salami_sent.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/salami_word.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/salami_def.mp3"
+    },
+    "buffer": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/buffer_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/buffer_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/buffer_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/buffer_def.mp3"
+    },
+    "prague": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/prague_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/prague_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/prague_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/prague_def.mp3"
+    },
+    "titoism": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/titoism_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/titoism_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/titoism_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/titoism_def.mp3"
+    },
+    "coalition": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/coalition_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/coalition_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/coalition_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/coalition_def.mp3"
+    },
+    "purges": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/purges_word.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/purges_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/purges_def.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/purges_slow.mp3"
+    },
+    "containment": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/containment_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/containment_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/containment_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/containment_def.mp3"
+    },
+    "doctrine": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/doctrine_word.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/doctrine_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/doctrine_def.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/doctrine_slow.mp3"
+    },
+    "marshall": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/marshall_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/marshall_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/marshall_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/marshall_def.mp3"
+    },
+    "isolationism": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/isolationism_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/isolationism_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/isolationism_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/isolationism_def.mp3"
+    },
+    "imperialism": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/imperialism_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/imperialism_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/imperialism_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/imperialism_def.mp3"
+    },
+    "cominform": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/cominform_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/cominform_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/cominform_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/cominform_def.mp3"
+    },
+    "comecon": {
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/comecon_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/comecon_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/comecon_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/comecon_word.mp3"
+    },
+    "telegram": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/telegram_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/telegram_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/telegram_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/telegram_def.mp3"
+    },
+    "deutschmark": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/deutschmark_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/deutschmark_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/deutschmark_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/deutschmark_def.mp3"
+    },
+    "blockade": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/blockade_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/blockade_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/blockade_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/blockade_def.mp3"
+    },
+    "airlift": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/airlift_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/airlift_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/airlift_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/airlift_def.mp3"
+    },
+    "corridors": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/corridors_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/corridors_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/corridors_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/corridors_sent.mp3"
+    },
+    "hydrogen": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/hydrogen_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/hydrogen_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/hydrogen_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/hydrogen_def.mp3"
+    },
+    "warsaw": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/warsaw_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/warsaw_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/warsaw_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/warsaw_def.mp3"
+    },
+    "polaris": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/polaris_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/polaris_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/polaris_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/polaris_def.mp3"
+    },
+    "sputnik": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/sputnik_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/sputnik_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/sputnik_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/sputnik_def.mp3"
+    },
+    "apollo": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/apollo_word.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/apollo_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/apollo_def.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/apollo_slow.mp3"
+    },
+    "de-stalinisation": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/de_stalinisation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/de_stalinisation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/de_stalinisation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/de_stalinisation_def.mp3"
+    },
+    "operation": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/operation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/operation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/operation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/operation_def.mp3"
+    },
+    "ultimatum": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/ultimatum_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/ultimatum_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/ultimatum_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/ultimatum_def.mp3"
+    },
+    "vienna": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/vienna_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/vienna_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/vienna_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/vienna_def.mp3"
+    },
+    "berlin": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/berlin_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/berlin_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/berlin_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/berlin_def.mp3"
+    },
+    "checkpoint": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/checkpoint_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/checkpoint_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/checkpoint_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/checkpoint_def.mp3"
+    },
+    "revolution": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/revolution_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/revolution_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/revolution_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/revolution_def.mp3"
+    },
+    "excomm": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/excomm_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/excomm_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/excomm_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/excomm_def.mp3"
+    },
+    "quarantine": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/quarantine_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/quarantine_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/quarantine_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/quarantine_def.mp3"
+    },
+    "hotline": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/hotline_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/hotline_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/hotline_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/hotline_def.mp3"
+    },
+    "programme": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/programme_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/programme_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/programme_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/programme_def.mp3"
+    },
+    "brezhnev": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/brezhnev_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/brezhnev_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/brezhnev_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/brezhnev_def.mp3"
+    },
+    "normalisation": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/normalisation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/normalisation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/normalisation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/normalisation_def.mp3"
+    },
+    "dissidents": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/dissidents_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/dissidents_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/dissidents_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/dissidents_def.mp3"
+    },
+    "samizdat": {
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/samizdat_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/samizdat_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/samizdat_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/samizdat_word.mp3"
+    },
+    "sakharov": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/sakharov_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/sakharov_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/sakharov_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/sakharov_def.mp3"
+    },
+    "nuclear": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/nuclear_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/nuclear_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/nuclear_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/nuclear_def.mp3"
+    },
+    "ostpolitik": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/ostpolitik_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/ostpolitik_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/ostpolitik_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/ostpolitik_sent.mp3"
+    },
+    "treaty": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/treaty_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/treaty_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/treaty_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_cold_war/treaty_def.mp3"
+    }
+  }
+}

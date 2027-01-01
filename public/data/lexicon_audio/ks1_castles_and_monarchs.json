@@ -1,0 +1,49 @@
+{
+  "unitId": "ks1_castles_and_monarchs",
+  "voice": "en-GB-SoniaNeural",
+  "generatedCount": 7,
+  "terms": {
+    "castle": {
+      "word_url": "/audio/arcade/lexicon_forge/ks1_castles_and_monarchs/castle_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks1_castles_and_monarchs/castle_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks1_castles_and_monarchs/castle_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks1_castles_and_monarchs/castle_def.mp3"
+    },
+    "motte": {
+      "word_url": "/audio/arcade/lexicon_forge/ks1_castles_and_monarchs/motte_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks1_castles_and_monarchs/motte_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks1_castles_and_monarchs/motte_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks1_castles_and_monarchs/motte_def.mp3"
+    },
+    "moat": {
+      "word_url": "/audio/arcade/lexicon_forge/ks1_castles_and_monarchs/moat_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks1_castles_and_monarchs/moat_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks1_castles_and_monarchs/moat_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks1_castles_and_monarchs/moat_def.mp3"
+    },
+    "feast": {
+      "word_url": "/audio/arcade/lexicon_forge/ks1_castles_and_monarchs/feast_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks1_castles_and_monarchs/feast_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks1_castles_and_monarchs/feast_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks1_castles_and_monarchs/feast_def.mp3"
+    },
+    "monarch": {
+      "slow_url": "/audio/arcade/lexicon_forge/ks1_castles_and_monarchs/monarch_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks1_castles_and_monarchs/monarch_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/ks1_castles_and_monarchs/monarch_word.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks1_castles_and_monarchs/monarch_sent.mp3"
+    },
+    "crown": {
+      "word_url": "/audio/arcade/lexicon_forge/ks1_castles_and_monarchs/crown_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks1_castles_and_monarchs/crown_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks1_castles_and_monarchs/crown_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks1_castles_and_monarchs/crown_def.mp3"
+    },
+    "palace": {
+      "word_url": "/audio/arcade/lexicon_forge/ks1_castles_and_monarchs/palace_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks1_castles_and_monarchs/palace_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks1_castles_and_monarchs/palace_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks1_castles_and_monarchs/palace_def.mp3"
+    }
+  }
+}

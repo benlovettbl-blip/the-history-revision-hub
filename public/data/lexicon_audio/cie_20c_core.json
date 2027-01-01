@@ -1,0 +1,469 @@
+{
+  "unitId": "cie_20c_core",
+  "voice": "en-GB-RyanNeural",
+  "generatedCount": 77,
+  "terms": {
+    "fourteen": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/fourteen_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/fourteen_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/fourteen_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/fourteen_def.mp3"
+    },
+    "self-determination": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/self_determination_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/self_determination_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/self_determination_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/self_determination_def.mp3"
+    },
+    "compromise": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/compromise_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/compromise_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/compromise_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/compromise_def.mp3"
+    },
+    "demilitarised": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/demilitarised_word.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/demilitarised_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/demilitarised_def.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/demilitarised_slow.mp3"
+    },
+    "corridor": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/corridor_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/corridor_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/corridor_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/corridor_def.mp3"
+    },
+    "reparations": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/reparations_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/reparations_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/reparations_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/reparations_def.mp3"
+    },
+    "stab-in-the-back": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/stab_in_the_back_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/stab_in_the_back_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/stab_in_the_back_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/stab_in_the_back_def.mp3"
+    },
+    "putsch": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/putsch_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/putsch_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/putsch_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/putsch_def.mp3"
+    },
+    "ruhr": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/ruhr_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/ruhr_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/ruhr_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/ruhr_def.mp3"
+    },
+    "passive": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/passive_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/passive_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/passive_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/passive_def.mp3"
+    },
+    "hyperinflation": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/hyperinflation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/hyperinflation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/hyperinflation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/hyperinflation_def.mp3"
+    },
+    "rentenmark": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/rentenmark_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/rentenmark_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/rentenmark_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/rentenmark_def.mp3"
+    },
+    "brest-litovsk": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/brest_litovsk_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/brest_litovsk_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/brest_litovsk_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/brest_litovsk_sent.mp3"
+    },
+    "justified": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/justified_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/justified_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/justified_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/justified_def.mp3"
+    },
+    "collective": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/collective_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/collective_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/collective_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/collective_def.mp3"
+    },
+    "unanimity": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/unanimity_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/unanimity_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/unanimity_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/unanimity_def.mp3"
+    },
+    "vilna": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/vilna_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/vilna_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/vilna_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/vilna_def.mp3"
+    },
+    "aaland": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/aaland_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/aaland_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/aaland_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/aaland_def.mp3"
+    },
+    "corfu": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/corfu_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/corfu_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/corfu_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/corfu_def.mp3"
+    },
+    "bulgaria": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/bulgaria_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/bulgaria_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/bulgaria_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/bulgaria_def.mp3"
+    },
+    "passport": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/passport_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/passport_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/passport_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/passport_sent.mp3"
+    },
+    "depression": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/depression_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/depression_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/depression_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/depression_def.mp3"
+    },
+    "manchuria": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/manchuria_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/manchuria_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/manchuria_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/manchuria_def.mp3"
+    },
+    "incident": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/incident_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/incident_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/incident_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/incident_sent.mp3"
+    },
+    "lytton": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/lytton_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/lytton_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/lytton_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/lytton_sent.mp3"
+    },
+    "abyssinia": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/abyssinia_word.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/abyssinia_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/abyssinia_def.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/abyssinia_slow.mp3"
+    },
+    "hoare-laval": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/hoare_laval_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/hoare_laval_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/hoare_laval_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/hoare_laval_def.mp3"
+    },
+    "rome-berlin": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/rome_berlin_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/rome_berlin_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/rome_berlin_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/rome_berlin_def.mp3"
+    },
+    "lebensraum": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/lebensraum_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/lebensraum_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/lebensraum_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/lebensraum_def.mp3"
+    },
+    "rearmament": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/rearmament_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/rearmament_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/rearmament_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/rearmament_def.mp3"
+    },
+    "luftwaffe": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/luftwaffe_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/luftwaffe_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/luftwaffe_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/luftwaffe_def.mp3"
+    },
+    "plebiscite": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/plebiscite_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/plebiscite_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/plebiscite_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/plebiscite_def.mp3"
+    },
+    "remilitarisation": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/remilitarisation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/remilitarisation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/remilitarisation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/remilitarisation_def.mp3"
+    },
+    "anti-comintern": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/anti_comintern_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/anti_comintern_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/anti_comintern_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/anti_comintern_def.mp3"
+    },
+    "anschluss": {
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/anschluss_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/anschluss_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/anschluss_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/anschluss_word.mp3"
+    },
+    "guernica": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/guernica_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/guernica_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/guernica_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/guernica_def.mp3"
+    },
+    "appeasement": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/appeasement_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/appeasement_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/appeasement_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/appeasement_def.mp3"
+    },
+    "sudetenland": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/sudetenland_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/sudetenland_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/sudetenland_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/sudetenland_def.mp3"
+    },
+    "munich": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/munich_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/munich_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/munich_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/munich_def.mp3"
+    },
+    "prague": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/prague_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/prague_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/prague_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/prague_def.mp3"
+    },
+    "two-front": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/two_front_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/two_front_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/two_front_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/two_front_def.mp3"
+    },
+    "ultimatum": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/ultimatum_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/ultimatum_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/ultimatum_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/ultimatum_sent.mp3"
+    },
+    "tehran": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/tehran_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/tehran_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/tehran_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/tehran_def.mp3"
+    },
+    "yalta": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/yalta_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/yalta_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/yalta_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/yalta_def.mp3"
+    },
+    "potsdam": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/potsdam_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/potsdam_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/potsdam_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/potsdam_def.mp3"
+    },
+    "satellite": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/satellite_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/satellite_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/satellite_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/satellite_def.mp3"
+    },
+    "salami": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/salami_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/salami_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/salami_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/salami_def.mp3"
+    },
+    "curtain": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/curtain_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/curtain_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/curtain_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/curtain_def.mp3"
+    },
+    "telegram": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/telegram_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/telegram_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/telegram_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/telegram_def.mp3"
+    },
+    "cominform": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/cominform_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/cominform_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/cominform_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/cominform_def.mp3"
+    },
+    "doctrine": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/doctrine_word.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/doctrine_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/doctrine_def.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/doctrine_slow.mp3"
+    },
+    "containment": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/containment_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/containment_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/containment_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/containment_def.mp3"
+    },
+    "marshall": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/marshall_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/marshall_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/marshall_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/marshall_def.mp3"
+    },
+    "comecon": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/comecon_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/comecon_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/comecon_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/comecon_def.mp3"
+    },
+    "deutschmark": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/deutschmark_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/deutschmark_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/deutschmark_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/deutschmark_def.mp3"
+    },
+    "airlift": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/airlift_word.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/airlift_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/airlift_def.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/airlift_slow.mp3"
+    },
+    "warsaw": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/warsaw_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/warsaw_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/warsaw_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/warsaw_def.mp3"
+    },
+    "macarthur": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/macarthur_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/macarthur_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/macarthur_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/macarthur_def.mp3"
+    },
+    "castro": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/castro_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/castro_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/castro_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/castro_def.mp3"
+    },
+    "quarantine": {
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/quarantine_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/quarantine_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/quarantine_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/quarantine_slow.mp3"
+    },
+    "hotline": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/hotline_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/hotline_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/hotline_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/hotline_def.mp3"
+    },
+    "domino": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/domino_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/domino_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/domino_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/domino_sent.mp3"
+    },
+    "guerrilla": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/guerrilla_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/guerrilla_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/guerrilla_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/guerrilla_def.mp3"
+    },
+    "orange": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/orange_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/orange_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/orange_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/orange_def.mp3"
+    },
+    "offensive": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/offensive_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/offensive_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/offensive_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/offensive_def.mp3"
+    },
+    "draft": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/draft_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/draft_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/draft_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/draft_def.mp3"
+    },
+    "vietnamisation": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/vietnamisation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/vietnamisation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/vietnamisation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/vietnamisation_def.mp3"
+    },
+    "refugee": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/refugee_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/refugee_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/refugee_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/refugee_sent.mp3"
+    },
+    "berlin": {
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/berlin_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/berlin_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/berlin_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/berlin_word.mp3"
+    },
+    "brezhnev": {
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/brezhnev_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/brezhnev_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/brezhnev_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/brezhnev_word.mp3"
+    },
+    "solidarity": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/solidarity_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/solidarity_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/solidarity_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/solidarity_def.mp3"
+    },
+    "walesa": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/walesa_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/walesa_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/walesa_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/walesa_def.mp3"
+    },
+    "martial": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/martial_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/martial_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/martial_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/martial_def.mp3"
+    },
+    "perestroika": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/perestroika_word.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/perestroika_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/perestroika_def.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/perestroika_slow.mp3"
+    },
+    "glasnost": {
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/glasnost_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/glasnost_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/glasnost_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/glasnost_word.mp3"
+    },
+    "revolution": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/revolution_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/revolution_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/revolution_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/revolution_def.mp3"
+    },
+    "resurgence": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_20c_core/resurgence_word.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_20c_core/resurgence_def.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_20c_core/resurgence_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_20c_core/resurgence_sent.mp3"
+    }
+  }
+}

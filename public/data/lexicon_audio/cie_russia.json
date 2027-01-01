@@ -1,0 +1,421 @@
+{
+  "unitId": "cie_russia",
+  "voice": "en-GB-RyanNeural",
+  "generatedCount": 69,
+  "terms": {
+    "autocracy": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_russia/autocracy_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_russia/autocracy_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_russia/autocracy_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_russia/autocracy_def.mp3"
+    },
+    "okhrana": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_russia/okhrana_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_russia/okhrana_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_russia/okhrana_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_russia/okhrana_def.mp3"
+    },
+    "russification": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_russia/russification_word.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_russia/russification_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_russia/russification_def.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_russia/russification_slow.mp3"
+    },
+    "pogrom": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_russia/pogrom_word.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_russia/pogrom_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_russia/pogrom_def.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_russia/pogrom_slow.mp3"
+    },
+    "revolutionaries": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_russia/revolutionaries_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_russia/revolutionaries_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_russia/revolutionaries_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_russia/revolutionaries_def.mp3"
+    },
+    "bolsheviks": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_russia/bolsheviks_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_russia/bolsheviks_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_russia/bolsheviks_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_russia/bolsheviks_def.mp3"
+    },
+    "mensheviks": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_russia/mensheviks_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_russia/mensheviks_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_russia/mensheviks_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_russia/mensheviks_def.mp3"
+    },
+    "potemkin": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_russia/potemkin_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_russia/potemkin_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_russia/potemkin_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_russia/potemkin_def.mp3"
+    },
+    "manifesto": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_russia/manifesto_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_russia/manifesto_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_russia/manifesto_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_russia/manifesto_def.mp3"
+    },
+    "fundamental": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_russia/fundamental_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_russia/fundamental_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_russia/fundamental_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_russia/fundamental_def.mp3"
+    },
+    "kulaks": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_russia/kulaks_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_russia/kulaks_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_russia/kulaks_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_russia/kulaks_def.mp3"
+    },
+    "shortages": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_russia/shortages_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_russia/shortages_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_russia/shortages_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_russia/shortages_def.mp3"
+    },
+    "transport": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_russia/transport_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_russia/transport_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_russia/transport_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_russia/transport_def.mp3"
+    },
+    "inflation": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_russia/inflation_word.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_russia/inflation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_russia/inflation_def.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_russia/inflation_slow.mp3"
+    },
+    "alexandra": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_russia/alexandra_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_russia/alexandra_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_russia/alexandra_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_russia/alexandra_def.mp3"
+    },
+    "rasputin": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_russia/rasputin_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_russia/rasputin_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_russia/rasputin_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_russia/rasputin_def.mp3"
+    },
+    "ministerial": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_russia/ministerial_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_russia/ministerial_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_russia/ministerial_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_russia/ministerial_def.mp3"
+    },
+    "abdication": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_russia/abdication_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_russia/abdication_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_russia/abdication_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_russia/abdication_def.mp3"
+    },
+    "provisional": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_russia/provisional_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_russia/provisional_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_russia/provisional_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_russia/provisional_def.mp3"
+    },
+    "alexander": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_russia/alexander_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_russia/alexander_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_russia/alexander_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_russia/alexander_def.mp3"
+    },
+    "theses": {
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_russia/theses_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_russia/theses_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/cie_russia/theses_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_russia/theses_slow.mp3"
+    },
+    "affair": {
+      "slow_url": "/audio/arcade/lexicon_forge/cie_russia/affair_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_russia/affair_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_russia/affair_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/cie_russia/affair_word.mp3"
+    },
+    "guards": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_russia/guards_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_russia/guards_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_russia/guards_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_russia/guards_def.mp3"
+    },
+    "cruiser": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_russia/cruiser_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_russia/cruiser_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_russia/cruiser_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_russia/cruiser_def.mp3"
+    },
+    "sovnarkom": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_russia/sovnarkom_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_russia/sovnarkom_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_russia/sovnarkom_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_russia/sovnarkom_def.mp3"
+    },
+    "cheka": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_russia/cheka_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_russia/cheka_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_russia/cheka_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_russia/cheka_def.mp3"
+    },
+    "assembly": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_russia/assembly_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_russia/assembly_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_russia/assembly_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_russia/assembly_def.mp3"
+    },
+    "foreign": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_russia/foreign_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_russia/foreign_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_russia/foreign_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_russia/foreign_def.mp3"
+    },
+    "terror": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_russia/terror_word.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_russia/terror_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_russia/terror_def.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_russia/terror_slow.mp3"
+    },
+    "communism": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_russia/communism_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_russia/communism_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_russia/communism_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_russia/communism_def.mp3"
+    },
+    "requisitioning": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_russia/requisitioning_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_russia/requisitioning_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_russia/requisitioning_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_russia/requisitioning_def.mp3"
+    },
+    "kronstadt": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_russia/kronstadt_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_russia/kronstadt_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_russia/kronstadt_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_russia/kronstadt_def.mp3"
+    },
+    "nepmen": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_russia/nepmen_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_russia/nepmen_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_russia/nepmen_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_russia/nepmen_def.mp3"
+    },
+    "secretary": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_russia/secretary_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_russia/secretary_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_russia/secretary_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_russia/secretary_sent.mp3"
+    },
+    "enrolment": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_russia/enrolment_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_russia/enrolment_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_russia/enrolment_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_russia/enrolment_def.mp3"
+    },
+    "revolution": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_russia/revolution_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_russia/revolution_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_russia/revolution_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_russia/revolution_def.mp3"
+    },
+    "politburo": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_russia/politburo_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_russia/politburo_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_russia/politburo_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_russia/politburo_def.mp3"
+    },
+    "opposition": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_russia/opposition_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_russia/opposition_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_russia/opposition_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_russia/opposition_sent.mp3"
+    },
+    "factionalism": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_russia/factionalism_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_russia/factionalism_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_russia/factionalism_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_russia/factionalism_def.mp3"
+    },
+    "sergei": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_russia/sergei_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_russia/sergei_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_russia/sergei_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_russia/sergei_def.mp3"
+    },
+    "purges": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_russia/purges_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_russia/purges_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_russia/purges_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_russia/purges_def.mp3"
+    },
+    "tukhachevsky": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_russia/tukhachevsky_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_russia/tukhachevsky_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_russia/tukhachevsky_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_russia/tukhachevsky_def.mp3"
+    },
+    "nikolai": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_russia/nikolai_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_russia/nikolai_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_russia/nikolai_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_russia/nikolai_def.mp3"
+    },
+    "gulag": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_russia/gulag_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_russia/gulag_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_russia/gulag_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_russia/gulag_def.mp3"
+    },
+    "rewriting": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_russia/rewriting_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_russia/rewriting_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_russia/rewriting_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_russia/rewriting_def.mp3"
+    },
+    "socialist": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_russia/socialist_word.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_russia/socialist_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_russia/socialist_def.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_russia/socialist_slow.mp3"
+    },
+    "glavlit": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_russia/glavlit_word.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_russia/glavlit_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_russia/glavlit_def.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_russia/glavlit_slow.mp3"
+    },
+    "pioneers": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_russia/pioneers_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_russia/pioneers_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_russia/pioneers_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_russia/pioneers_sent.mp3"
+    },
+    "komsomol": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_russia/komsomol_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_russia/komsomol_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_russia/komsomol_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_russia/komsomol_def.mp3"
+    },
+    "collectivisation": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_russia/collectivisation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_russia/collectivisation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_russia/collectivisation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_russia/collectivisation_def.mp3"
+    },
+    "kolkhoz": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_russia/kolkhoz_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_russia/kolkhoz_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_russia/kolkhoz_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_russia/kolkhoz_def.mp3"
+    },
+    "dekulakisation": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_russia/dekulakisation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_russia/dekulakisation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_russia/dekulakisation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_russia/dekulakisation_def.mp3"
+    },
+    "holodomor": {
+      "slow_url": "/audio/arcade/lexicon_forge/cie_russia/holodomor_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_russia/holodomor_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_russia/holodomor_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/cie_russia/holodomor_word.mp3"
+    },
+    "kazakhstan": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_russia/kazakhstan_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_russia/kazakhstan_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_russia/kazakhstan_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_russia/kazakhstan_def.mp3"
+    },
+    "gosplan": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_russia/gosplan_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_russia/gosplan_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_russia/gosplan_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_russia/gosplan_def.mp3"
+    },
+    "industry": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_russia/industry_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_russia/industry_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_russia/industry_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_russia/industry_def.mp3"
+    },
+    "five-year": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_russia/five_year_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_russia/five_year_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_russia/five_year_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_russia/five_year_def.mp3"
+    },
+    "magnitogorsk": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_russia/magnitogorsk_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_russia/magnitogorsk_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_russia/magnitogorsk_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_russia/magnitogorsk_def.mp3"
+    },
+    "dnieproges": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_russia/dnieproges_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_russia/dnieproges_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_russia/dnieproges_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_russia/dnieproges_def.mp3"
+    },
+    "belomor": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_russia/belomor_word.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_russia/belomor_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_russia/belomor_def.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_russia/belomor_slow.mp3"
+    },
+    "stakhanov": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_russia/stakhanov_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_russia/stakhanov_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_russia/stakhanov_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_russia/stakhanov_def.mp3"
+    },
+    "shoddy": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_russia/shoddy_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_russia/shoddy_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_russia/shoddy_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_russia/shoddy_def.mp3"
+    },
+    "kommunalka": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_russia/kommunalka_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_russia/kommunalka_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_russia/kommunalka_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_russia/kommunalka_def.mp3"
+    },
+    "rationing": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_russia/rationing_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_russia/rationing_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_russia/rationing_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_russia/rationing_def.mp3"
+    },
+    "moscow": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_russia/moscow_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_russia/moscow_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_russia/moscow_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_russia/moscow_def.mp3"
+    },
+    "internal": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_russia/internal_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_russia/internal_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_russia/internal_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_russia/internal_def.mp3"
+    },
+    "retreat": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_russia/retreat_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_russia/retreat_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_russia/retreat_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_russia/retreat_def.mp3"
+    },
+    "double": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_russia/double_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_russia/double_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_russia/double_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_russia/double_def.mp3"
+    },
+    "forced": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_russia/forced_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_russia/forced_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_russia/forced_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_russia/forced_def.mp3"
+    }
+  }
+}

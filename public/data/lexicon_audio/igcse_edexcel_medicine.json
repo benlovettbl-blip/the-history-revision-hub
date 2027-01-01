@@ -1,0 +1,265 @@
+{
+  "unitId": "igcse_edexcel_medicine",
+  "voice": "en-GB-RyanNeural",
+  "generatedCount": 43,
+  "terms": {
+    "anaesthetics": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/anaesthetics_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/anaesthetics_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/anaesthetics_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/anaesthetics_def.mp3"
+    },
+    "chloroform": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/chloroform_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/chloroform_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/chloroform_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/chloroform_def.mp3"
+    },
+    "antiseptic": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/antiseptic_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/antiseptic_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/antiseptic_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/antiseptic_def.mp3"
+    },
+    "carbolic": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/carbolic_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/carbolic_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/carbolic_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/carbolic_sent.mp3"
+    },
+    "aseptic": {
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/aseptic_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/aseptic_sent.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/aseptic_word.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/aseptic_def.mp3"
+    },
+    "autoclave": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/autoclave_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/autoclave_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/autoclave_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/autoclave_def.mp3"
+    },
+    "hospitalism": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/hospitalism_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/hospitalism_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/hospitalism_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/hospitalism_def.mp3"
+    },
+    "coxcomb": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/coxcomb_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/coxcomb_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/coxcomb_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/coxcomb_def.mp3"
+    },
+    "back-to-back": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/back_to_back_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/back_to_back_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/back_to_back_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/back_to_back_def.mp3"
+    },
+    "cholera": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/cholera_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/cholera_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/cholera_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/cholera_def.mp3"
+    },
+    "laissez-faire": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/laissez_faire_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/laissez_faire_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/laissez_faire_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/laissez_faire_def.mp3"
+    },
+    "chadwick": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/chadwick_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/chadwick_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/chadwick_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/chadwick_def.mp3"
+    },
+    "generation": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/generation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/generation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/generation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/generation_def.mp3"
+    },
+    "theory": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/theory_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/theory_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/theory_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/theory_def.mp3"
+    },
+    "aniline": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/aniline_word.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/aniline_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/aniline_def.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/aniline_slow.mp3"
+    },
+    "steriliser": {
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/steriliser_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/steriliser_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/steriliser_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/steriliser_word.mp3"
+    },
+    "spontaneous": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/spontaneous_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/spontaneous_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/spontaneous_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/spontaneous_def.mp3"
+    },
+    "swan-neck": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/swan_neck_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/swan_neck_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/swan_neck_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/swan_neck_sent.mp3"
+    },
+    "robert": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/robert_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/robert_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/robert_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/robert_def.mp3"
+    },
+    "agar": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/agar_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/agar_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/agar_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/agar_def.mp3"
+    },
+    "ehrlich": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/ehrlich_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/ehrlich_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/ehrlich_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/ehrlich_sent.mp3"
+    },
+    "bullets": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/bullets_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/bullets_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/bullets_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/bullets_def.mp3"
+    },
+    "bazalgette": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/bazalgette_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/bazalgette_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/bazalgette_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/bazalgette_def.mp3"
+    },
+    "interceptor": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/interceptor_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/interceptor_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/interceptor_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/interceptor_def.mp3"
+    },
+    "charles": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/charles_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/charles_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/charles_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/charles_sent.mp3"
+    },
+    "rowntree": {
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/rowntree_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/rowntree_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/rowntree_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/rowntree_word.mp3"
+    },
+    "beveridge": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/beveridge_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/beveridge_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/beveridge_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/beveridge_def.mp3"
+    },
+    "compound": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/compound_word.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/compound_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/compound_def.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/compound_slow.mp3"
+    },
+    "thomas": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/thomas_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/thomas_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/thomas_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/thomas_def.mp3"
+    },
+    "traction": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/traction_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/traction_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/traction_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/traction_def.mp3"
+    },
+    "debridement": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/debridement_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/debridement_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/debridement_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/debridement_def.mp3"
+    },
+    "carrel-dakin": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/carrel_dakin_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/carrel_dakin_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/carrel_dakin_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/carrel_dakin_def.mp3"
+    },
+    "citrate": {
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/citrate_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/citrate_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/citrate_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/citrate_word.mp3"
+    },
+    "cushing": {
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/cushing_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/cushing_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/cushing_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/cushing_word.mp3"
+    },
+    "gillies": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/gillies_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/gillies_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/gillies_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/gillies_sent.mp3"
+    },
+    "pedicle": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/pedicle_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/pedicle_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/pedicle_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/pedicle_def.mp3"
+    },
+    "penicillin": {
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/penicillin_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/penicillin_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/penicillin_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/penicillin_word.mp3"
+    },
+    "antibiotic": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/antibiotic_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/antibiotic_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/antibiotic_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/antibiotic_def.mp3"
+    },
+    "freeze-drying": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/freeze_drying_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/freeze_drying_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/freeze_drying_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/freeze_drying_sent.mp3"
+    },
+    "deep-tank": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/deep_tank_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/deep_tank_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/deep_tank_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/deep_tank_sent.mp3"
+    },
+    "bullet": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/bullet_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/bullet_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/bullet_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/bullet_sent.mp3"
+    },
+    "prontosil": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/prontosil_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/prontosil_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/prontosil_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/prontosil_def.mp3"
+    },
+    "immunisation": {
+      "word_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/immunisation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/immunisation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/immunisation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/igcse_edexcel_medicine/immunisation_def.mp3"
+    }
+  }
+}

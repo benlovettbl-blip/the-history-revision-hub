@@ -1,0 +1,199 @@
+{
+  "unitId": "pre_1066_britain",
+  "voice": "en-GB-RyanNeural",
+  "generatedCount": 32,
+  "terms": {
+    "chronology": {
+      "word_url": "/audio/arcade/lexicon_forge/pre_1066_britain/chronology_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/pre_1066_britain/chronology_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/pre_1066_britain/chronology_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/pre_1066_britain/chronology_sent.mp3"
+    },
+    "hillfort": {
+      "slow_url": "/audio/arcade/lexicon_forge/pre_1066_britain/hillfort_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/pre_1066_britain/hillfort_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/pre_1066_britain/hillfort_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/pre_1066_britain/hillfort_word.mp3"
+    },
+    "provenance": {
+      "slow_url": "/audio/arcade/lexicon_forge/pre_1066_britain/provenance_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/pre_1066_britain/provenance_sent.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/pre_1066_britain/provenance_word.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/pre_1066_britain/provenance_def.mp3"
+    },
+    "inference": {
+      "word_url": "/audio/arcade/lexicon_forge/pre_1066_britain/inference_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/pre_1066_britain/inference_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/pre_1066_britain/inference_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/pre_1066_britain/inference_sent.mp3"
+    },
+    "client": {
+      "word_url": "/audio/arcade/lexicon_forge/pre_1066_britain/client_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/pre_1066_britain/client_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/pre_1066_britain/client_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/pre_1066_britain/client_def.mp3"
+    },
+    "hoard": {
+      "word_url": "/audio/arcade/lexicon_forge/pre_1066_britain/hoard_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/pre_1066_britain/hoard_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/pre_1066_britain/hoard_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/pre_1066_britain/hoard_def.mp3"
+    },
+    "heptarchy": {
+      "word_url": "/audio/arcade/lexicon_forge/pre_1066_britain/heptarchy_word.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/pre_1066_britain/heptarchy_def.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/pre_1066_britain/heptarchy_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/pre_1066_britain/heptarchy_sent.mp3"
+    },
+    "continuity": {
+      "word_url": "/audio/arcade/lexicon_forge/pre_1066_britain/continuity_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/pre_1066_britain/continuity_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/pre_1066_britain/continuity_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/pre_1066_britain/continuity_def.mp3"
+    },
+    "monastery": {
+      "word_url": "/audio/arcade/lexicon_forge/pre_1066_britain/monastery_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/pre_1066_britain/monastery_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/pre_1066_britain/monastery_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/pre_1066_britain/monastery_def.mp3"
+    },
+    "byzantine": {
+      "word_url": "/audio/arcade/lexicon_forge/pre_1066_britain/byzantine_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/pre_1066_britain/byzantine_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/pre_1066_britain/byzantine_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/pre_1066_britain/byzantine_def.mp3"
+    },
+    "dinar": {
+      "slow_url": "/audio/arcade/lexicon_forge/pre_1066_britain/dinar_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/pre_1066_britain/dinar_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/pre_1066_britain/dinar_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/pre_1066_britain/dinar_word.mp3"
+    },
+    "earthwork": {
+      "slow_url": "/audio/arcade/lexicon_forge/pre_1066_britain/earthwork_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/pre_1066_britain/earthwork_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/pre_1066_britain/earthwork_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/pre_1066_britain/earthwork_word.mp3"
+    },
+    "burh": {
+      "word_url": "/audio/arcade/lexicon_forge/pre_1066_britain/burh_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/pre_1066_britain/burh_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/pre_1066_britain/burh_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/pre_1066_britain/burh_def.mp3"
+    },
+    "fyrd": {
+      "word_url": "/audio/arcade/lexicon_forge/pre_1066_britain/fyrd_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/pre_1066_britain/fyrd_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/pre_1066_britain/fyrd_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/pre_1066_britain/fyrd_def.mp3"
+    },
+    "burghal": {
+      "word_url": "/audio/arcade/lexicon_forge/pre_1066_britain/burghal_word.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/pre_1066_britain/burghal_sent.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/pre_1066_britain/burghal_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/pre_1066_britain/burghal_def.mp3"
+    },
+    "register": {
+      "slow_url": "/audio/arcade/lexicon_forge/pre_1066_britain/register_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/pre_1066_britain/register_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/pre_1066_britain/register_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/pre_1066_britain/register_word.mp3"
+    },
+    "aestel": {
+      "word_url": "/audio/arcade/lexicon_forge/pre_1066_britain/aestel_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/pre_1066_britain/aestel_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/pre_1066_britain/aestel_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/pre_1066_britain/aestel_def.mp3"
+    },
+    "charter": {
+      "word_url": "/audio/arcade/lexicon_forge/pre_1066_britain/charter_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/pre_1066_britain/charter_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/pre_1066_britain/charter_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/pre_1066_britain/charter_def.mp3"
+    },
+    "omission": {
+      "word_url": "/audio/arcade/lexicon_forge/pre_1066_britain/omission_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/pre_1066_britain/omission_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/pre_1066_britain/omission_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/pre_1066_britain/omission_def.mp3"
+    },
+    "interpretation": {
+      "word_url": "/audio/arcade/lexicon_forge/pre_1066_britain/interpretation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/pre_1066_britain/interpretation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/pre_1066_britain/interpretation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/pre_1066_britain/interpretation_def.mp3"
+    },
+    "hacksilver": {
+      "word_url": "/audio/arcade/lexicon_forge/pre_1066_britain/hacksilver_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/pre_1066_britain/hacksilver_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/pre_1066_britain/hacksilver_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/pre_1066_britain/hacksilver_def.mp3"
+    },
+    "thing": {
+      "word_url": "/audio/arcade/lexicon_forge/pre_1066_britain/thing_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/pre_1066_britain/thing_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/pre_1066_britain/thing_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/pre_1066_britain/thing_def.mp3"
+    },
+    "danegeld": {
+      "word_url": "/audio/arcade/lexicon_forge/pre_1066_britain/danegeld_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/pre_1066_britain/danegeld_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/pre_1066_britain/danegeld_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/pre_1066_britain/danegeld_def.mp3"
+    },
+    "pilgrimage": {
+      "word_url": "/audio/arcade/lexicon_forge/pre_1066_britain/pilgrimage_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/pre_1066_britain/pilgrimage_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/pre_1066_britain/pilgrimage_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/pre_1066_britain/pilgrimage_def.mp3"
+    },
+    "legend": {
+      "word_url": "/audio/arcade/lexicon_forge/pre_1066_britain/legend_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/pre_1066_britain/legend_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/pre_1066_britain/legend_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/pre_1066_britain/legend_def.mp3"
+    },
+    "shire": {
+      "word_url": "/audio/arcade/lexicon_forge/pre_1066_britain/shire_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/pre_1066_britain/shire_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/pre_1066_britain/shire_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/pre_1066_britain/shire_def.mp3"
+    },
+    "sheriff": {
+      "word_url": "/audio/arcade/lexicon_forge/pre_1066_britain/sheriff_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/pre_1066_britain/sheriff_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/pre_1066_britain/sheriff_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/pre_1066_britain/sheriff_def.mp3"
+    },
+    "writ": {
+      "word_url": "/audio/arcade/lexicon_forge/pre_1066_britain/writ_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/pre_1066_britain/writ_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/pre_1066_britain/writ_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/pre_1066_britain/writ_def.mp3"
+    },
+    "mint": {
+      "word_url": "/audio/arcade/lexicon_forge/pre_1066_britain/mint_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/pre_1066_britain/mint_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/pre_1066_britain/mint_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/pre_1066_britain/mint_def.mp3"
+    },
+    "propaganda": {
+      "word_url": "/audio/arcade/lexicon_forge/pre_1066_britain/propaganda_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/pre_1066_britain/propaganda_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/pre_1066_britain/propaganda_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/pre_1066_britain/propaganda_def.mp3"
+    },
+    "witan": {
+      "word_url": "/audio/arcade/lexicon_forge/pre_1066_britain/witan_word.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/pre_1066_britain/witan_def.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/pre_1066_britain/witan_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/pre_1066_britain/witan_sent.mp3"
+    },
+    "succession": {
+      "word_url": "/audio/arcade/lexicon_forge/pre_1066_britain/succession_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/pre_1066_britain/succession_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/pre_1066_britain/succession_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/pre_1066_britain/succession_def.mp3"
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "unitId": "ks1_toys_homes_seaside",
+  "voice": "en-GB-SoniaNeural",
+  "generatedCount": 6,
+  "terms": {
+    "past": {
+      "word_url": "/audio/arcade/lexicon_forge/ks1_toys_homes_seaside/past_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks1_toys_homes_seaside/past_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks1_toys_homes_seaside/past_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks1_toys_homes_seaside/past_def.mp3"
+    },
+    "wooden": {
+      "word_url": "/audio/arcade/lexicon_forge/ks1_toys_homes_seaside/wooden_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks1_toys_homes_seaside/wooden_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks1_toys_homes_seaside/wooden_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks1_toys_homes_seaside/wooden_sent.mp3"
+    },
+    "material": {
+      "word_url": "/audio/arcade/lexicon_forge/ks1_toys_homes_seaside/material_word.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks1_toys_homes_seaside/material_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks1_toys_homes_seaside/material_def.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks1_toys_homes_seaside/material_slow.mp3"
+    },
+    "plastic": {
+      "word_url": "/audio/arcade/lexicon_forge/ks1_toys_homes_seaside/plastic_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks1_toys_homes_seaside/plastic_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks1_toys_homes_seaside/plastic_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks1_toys_homes_seaside/plastic_sent.mp3"
+    },
+    "living": {
+      "word_url": "/audio/arcade/lexicon_forge/ks1_toys_homes_seaside/living_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks1_toys_homes_seaside/living_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks1_toys_homes_seaside/living_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks1_toys_homes_seaside/living_def.mp3"
+    },
+    "seaside": {
+      "word_url": "/audio/arcade/lexicon_forge/ks1_toys_homes_seaside/seaside_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks1_toys_homes_seaside/seaside_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks1_toys_homes_seaside/seaside_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks1_toys_homes_seaside/seaside_def.mp3"
+    }
+  }
+}

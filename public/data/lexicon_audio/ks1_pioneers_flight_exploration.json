@@ -1,0 +1,49 @@
+{
+  "unitId": "ks1_pioneers_flight_exploration",
+  "voice": "en-GB-SoniaNeural",
+  "generatedCount": 7,
+  "terms": {
+    "flight": {
+      "word_url": "/audio/arcade/lexicon_forge/ks1_pioneers_flight_exploration/flight_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks1_pioneers_flight_exploration/flight_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks1_pioneers_flight_exploration/flight_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks1_pioneers_flight_exploration/flight_def.mp3"
+    },
+    "inventor": {
+      "word_url": "/audio/arcade/lexicon_forge/ks1_pioneers_flight_exploration/inventor_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks1_pioneers_flight_exploration/inventor_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks1_pioneers_flight_exploration/inventor_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks1_pioneers_flight_exploration/inventor_def.mp3"
+    },
+    "glider": {
+      "word_url": "/audio/arcade/lexicon_forge/ks1_pioneers_flight_exploration/glider_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks1_pioneers_flight_exploration/glider_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks1_pioneers_flight_exploration/glider_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks1_pioneers_flight_exploration/glider_def.mp3"
+    },
+    "aeroplane": {
+      "word_url": "/audio/arcade/lexicon_forge/ks1_pioneers_flight_exploration/aeroplane_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks1_pioneers_flight_exploration/aeroplane_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks1_pioneers_flight_exploration/aeroplane_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks1_pioneers_flight_exploration/aeroplane_def.mp3"
+    },
+    "pilot": {
+      "word_url": "/audio/arcade/lexicon_forge/ks1_pioneers_flight_exploration/pilot_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks1_pioneers_flight_exploration/pilot_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks1_pioneers_flight_exploration/pilot_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks1_pioneers_flight_exploration/pilot_sent.mp3"
+    },
+    "explore": {
+      "word_url": "/audio/arcade/lexicon_forge/ks1_pioneers_flight_exploration/explore_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks1_pioneers_flight_exploration/explore_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks1_pioneers_flight_exploration/explore_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks1_pioneers_flight_exploration/explore_def.mp3"
+    },
+    "astronaut": {
+      "word_url": "/audio/arcade/lexicon_forge/ks1_pioneers_flight_exploration/astronaut_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks1_pioneers_flight_exploration/astronaut_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks1_pioneers_flight_exploration/astronaut_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks1_pioneers_flight_exploration/astronaut_def.mp3"
+    }
+  }
+}

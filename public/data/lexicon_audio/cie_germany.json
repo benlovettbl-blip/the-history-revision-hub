@@ -1,0 +1,337 @@
+{
+  "unitId": "cie_germany",
+  "voice": "en-GB-RyanNeural",
+  "generatedCount": 55,
+  "terms": {
+    "blockade": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_germany/blockade_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_germany/blockade_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_germany/blockade_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_germany/blockade_def.mp3"
+    },
+    "mutiny": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_germany/mutiny_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_germany/mutiny_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_germany/mutiny_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_germany/mutiny_def.mp3"
+    },
+    "abdication": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_germany/abdication_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_germany/abdication_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_germany/abdication_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_germany/abdication_def.mp3"
+    },
+    "armistice": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_germany/armistice_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_germany/armistice_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_germany/armistice_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_germany/armistice_def.mp3"
+    },
+    "stab-in-the-back": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_germany/stab_in_the_back_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_germany/stab_in_the_back_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_germany/stab_in_the_back_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_germany/stab_in_the_back_def.mp3"
+    },
+    "reichstag": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_germany/reichstag_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_germany/reichstag_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_germany/reichstag_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_germany/reichstag_def.mp3"
+    },
+    "diktat": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_germany/diktat_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_germany/diktat_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_germany/diktat_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_germany/diktat_sent.mp3"
+    },
+    "reparations": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_germany/reparations_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_germany/reparations_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_germany/reparations_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_germany/reparations_def.mp3"
+    },
+    "spartacist": {
+      "slow_url": "/audio/arcade/lexicon_forge/cie_germany/spartacist_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_germany/spartacist_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_germany/spartacist_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/cie_germany/spartacist_word.mp3"
+    },
+    "freikorps": {
+      "slow_url": "/audio/arcade/lexicon_forge/cie_germany/freikorps_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_germany/freikorps_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_germany/freikorps_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/cie_germany/freikorps_word.mp3"
+    },
+    "putsch": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_germany/putsch_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_germany/putsch_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_germany/putsch_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_germany/putsch_def.mp3"
+    },
+    "passive": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_germany/passive_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_germany/passive_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_germany/passive_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_germany/passive_def.mp3"
+    },
+    "hyperinflation": {
+      "slow_url": "/audio/arcade/lexicon_forge/cie_germany/hyperinflation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_germany/hyperinflation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_germany/hyperinflation_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/cie_germany/hyperinflation_word.mp3"
+    },
+    "rentenmark": {
+      "slow_url": "/audio/arcade/lexicon_forge/cie_germany/rentenmark_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_germany/rentenmark_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_germany/rentenmark_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/cie_germany/rentenmark_word.mp3"
+    },
+    "locarno": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_germany/locarno_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_germany/locarno_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_germany/locarno_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_germany/locarno_def.mp3"
+    },
+    "kellogg-briand": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_germany/kellogg_briand_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_germany/kellogg_briand_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_germany/kellogg_briand_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_germany/kellogg_briand_def.mp3"
+    },
+    "bauhaus": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_germany/bauhaus_word.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_germany/bauhaus_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_germany/bauhaus_def.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_germany/bauhaus_slow.mp3"
+    },
+    "foreign": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_germany/foreign_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_germany/foreign_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_germany/foreign_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_germany/foreign_sent.mp3"
+    },
+    "conference": {
+      "slow_url": "/audio/arcade/lexicon_forge/cie_germany/conference_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_germany/conference_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_germany/conference_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/cie_germany/conference_word.mp3"
+    },
+    "goebbels": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_germany/goebbels_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_germany/goebbels_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_germany/goebbels_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_germany/goebbels_def.mp3"
+    },
+    "oratory": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_germany/oratory_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_germany/oratory_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_germany/oratory_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_germany/oratory_def.mp3"
+    },
+    "backstairs": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_germany/backstairs_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_germany/backstairs_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_germany/backstairs_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_germany/backstairs_def.mp3"
+    },
+    "emergency": {
+      "slow_url": "/audio/arcade/lexicon_forge/cie_germany/emergency_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_germany/emergency_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_germany/emergency_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/cie_germany/emergency_word.mp3"
+    },
+    "enabling": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_germany/enabling_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_germany/enabling_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_germany/enabling_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_germany/enabling_def.mp3"
+    },
+    "gleichschaltung": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_germany/gleichschaltung_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_germany/gleichschaltung_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_germany/gleichschaltung_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_germany/gleichschaltung_def.mp3"
+    },
+    "dachau": {
+      "slow_url": "/audio/arcade/lexicon_forge/cie_germany/dachau_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_germany/dachau_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_germany/dachau_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/cie_germany/dachau_word.mp3"
+    },
+    "himmler": {
+      "slow_url": "/audio/arcade/lexicon_forge/cie_germany/himmler_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_germany/himmler_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_germany/himmler_def.mp3",
+      "word_url": "/audio/arcade/lexicon_forge/cie_germany/himmler_word.mp3"
+    },
+    "gestapo": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_germany/gestapo_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_germany/gestapo_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_germany/gestapo_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_germany/gestapo_def.mp3"
+    },
+    "warden": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_germany/warden_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_germany/warden_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_germany/warden_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_germany/warden_sent.mp3"
+    },
+    "informer": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_germany/informer_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_germany/informer_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_germany/informer_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_germany/informer_sent.mp3"
+    },
+    "freisler": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_germany/freisler_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_germany/freisler_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_germany/freisler_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_germany/freisler_def.mp3"
+    },
+    "concordat": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_germany/concordat_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_germany/concordat_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_germany/concordat_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_germany/concordat_def.mp3"
+    },
+    "confessional": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_germany/confessional_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_germany/confessional_slow.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_germany/confessional_def.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_germany/confessional_sent.mp3"
+    },
+    "burnings": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_germany/burnings_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_germany/burnings_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_germany/burnings_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_germany/burnings_def.mp3"
+    },
+    "antisemitism": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_germany/antisemitism_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_germany/antisemitism_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_germany/antisemitism_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_germany/antisemitism_def.mp3"
+    },
+    "nuremberg": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_germany/nuremberg_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_germany/nuremberg_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_germany/nuremberg_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_germany/nuremberg_def.mp3"
+    },
+    "kristallnacht": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_germany/kristallnacht_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_germany/kristallnacht_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_germany/kristallnacht_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_germany/kristallnacht_def.mp3"
+    },
+    "wannsee": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_germany/wannsee_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_germany/wannsee_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_germany/wannsee_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_germany/wannsee_def.mp3"
+    },
+    "holocaust": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_germany/holocaust_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_germany/holocaust_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_germany/holocaust_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_germany/holocaust_def.mp3"
+    },
+    "edelweiss": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_germany/edelweiss_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_germany/edelweiss_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_germany/edelweiss_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_germany/edelweiss_def.mp3"
+    },
+    "bishop": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_germany/bishop_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_germany/bishop_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_germany/bishop_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_germany/bishop_def.mp3"
+    },
+    "bonhoeffer": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_germany/bonhoeffer_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_germany/bonhoeffer_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_germany/bonhoeffer_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_germany/bonhoeffer_def.mp3"
+    },
+    "kreisau": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_germany/kreisau_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_germany/kreisau_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_germany/kreisau_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_germany/kreisau_def.mp3"
+    },
+    "hitler": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_germany/hitler_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_germany/hitler_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_germany/hitler_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_germany/hitler_def.mp3"
+    },
+    "indoctrination": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_germany/indoctrination_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_germany/indoctrination_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_germany/indoctrination_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_germany/indoctrination_def.mp3"
+    },
+    "eugenics": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_germany/eugenics_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_germany/eugenics_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_germany/eugenics_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_germany/eugenics_def.mp3"
+    },
+    "curriculum": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_germany/curriculum_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_germany/curriculum_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_germany/curriculum_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_germany/curriculum_def.mp3"
+    },
+    "autobahns": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_germany/autobahns_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_germany/autobahns_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_germany/autobahns_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_germany/autobahns_def.mp3"
+    },
+    "rearmament": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_germany/rearmament_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_germany/rearmament_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_germany/rearmament_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_germany/rearmament_def.mp3"
+    },
+    "invisible": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_germany/invisible_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_germany/invisible_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_germany/invisible_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_germany/invisible_def.mp3"
+    },
+    "rationing": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_germany/rationing_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_germany/rationing_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_germany/rationing_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_germany/rationing_def.mp3"
+    },
+    "evacuations": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_germany/evacuations_word.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_germany/evacuations_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_germany/evacuations_def.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_germany/evacuations_slow.mp3"
+    },
+    "albert": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_germany/albert_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_germany/albert_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_germany/albert_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_germany/albert_def.mp3"
+    },
+    "bombing": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_germany/bombing_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_germany/bombing_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_germany/bombing_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_germany/bombing_def.mp3"
+    },
+    "volkssturm": {
+      "word_url": "/audio/arcade/lexicon_forge/cie_germany/volkssturm_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cie_germany/volkssturm_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cie_germany/volkssturm_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cie_germany/volkssturm_def.mp3"
+    }
+  }
+}
