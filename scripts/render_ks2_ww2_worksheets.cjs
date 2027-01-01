@@ -2657,8 +2657,8 @@ ${stageCardsHtml}
     .task-tag { background: #e2e8f0; color: #1e293b; font-size: 6.7pt; font-weight: 700; padding: 1px 6px; border-radius: 99px; flex-shrink: 0; }
 
     .artifact-detective-grid { display: grid; grid-template-columns: 48mm 1fr; gap: 2.4mm; align-items: stretch; }
-    .artifact-detective-grid.is-map { grid-template-columns: 74mm 1fr; }
-    .artifact-detective-grid.is-map .artifact-img { height: 42mm; }
+    .artifact-detective-grid.is-map { grid-template-columns: 82mm 1fr; }
+    .artifact-detective-grid.is-map .artifact-img { height: 48mm; }
     .artifact-container { border: 1px solid #cbd5e1; border-radius: 4px; padding: 1.1mm; background: #f8fafc; display: flex; flex-direction: column; justify-content: space-between; }
     .artifact-img { width: 100%; height: 26mm; object-fit: contain; background: #fff; border-radius: 3px; }
     .artifact-caption { font-size: 6.6pt; line-height: 1.18; color: var(--ink-muted); margin-top: 0.8mm; }

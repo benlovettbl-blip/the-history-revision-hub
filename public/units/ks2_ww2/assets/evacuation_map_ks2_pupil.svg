@@ -126,150 +126,84 @@
 <path d="M591.2,319.3 Q579.6,286.7 587.9,253.1" fill="none" stroke="#15803d" stroke-width="3.0" marker-end="url(#arr-green)"/>
 <path d="M641.1,314.2 Q639.5,277.8 615.6,250.3" fill="none" stroke="#15803d" stroke-width="3.0" marker-end="url(#arr-green)"/>
     
-      <g data-check-box="1">
-        <text x="588.1" y="742.6" text-anchor="middle" font-size="11.2" font-weight="900" fill="#14532d" stroke="#f0fdf4" stroke-width="3" paint-order="stroke">DEVON &amp; CORNWALL</text>
-      </g>
-
-      <g data-check-box="1">
-        <text x="661.4" y="693.3" text-anchor="middle" font-size="11.2" font-weight="900" fill="#14532d" stroke="#f0fdf4" stroke-width="3" paint-order="stroke">SOMERSET &amp; DORSET</text>
-      </g>
-
-      <g data-check-box="1">
-        <text x="609.4" y="603.5" text-anchor="middle" font-size="11.2" font-weight="900" fill="#14532d" stroke="#f0fdf4" stroke-width="3" paint-order="stroke">RURAL WALES</text>
-      </g>
-
-      <g data-check-box="1">
-        <text x="850.6" y="583.3" text-anchor="middle" font-size="10.8" font-weight="900" fill="#14532d" stroke="#f0fdf4" stroke-width="3" paint-order="stroke">NORFOLK &amp;</text>
-        <text x="850.6" y="595.8" text-anchor="middle" font-size="10.8" font-weight="900" fill="#14532d" stroke="#f0fdf4" stroke-width="3" paint-order="stroke">EAST ANGLIA</text>
-      </g>
-
-      <g data-check-box="1">
-        <text x="789.5" y="542.2" text-anchor="middle" font-size="11.2" font-weight="900" fill="#14532d" stroke="#f0fdf4" stroke-width="3" paint-order="stroke">LINCOLNSHIRE</text>
-      </g>
-
-      <g data-check-box="1">
-        <text x="646.1" y="429.1" text-anchor="middle" font-size="11.2" font-weight="900" fill="#14532d" stroke="#f0fdf4" stroke-width="3" paint-order="stroke">LAKE DISTRICT</text>
-      </g>
-
-      <g data-check-box="1">
-        <text x="587.1" y="228.8" text-anchor="middle" font-size="11.2" font-weight="900" fill="#14532d" stroke="#f0fdf4" stroke-width="3" paint-order="stroke">SCOTTISH HIGHLANDS</text>
-      </g>
-    
-    
-    <circle cx="791.5" cy="660.1" r="6.8" fill="#ffffff" stroke="#b91c1c" stroke-width="2.4"/>
-    <circle cx="791.5" cy="660.1" r="3.4" fill="#b91c1c"/>
-    <g data-check-box="1">
-      <text x="807.5" y="665.1" text-anchor="start" font-size="20" font-weight="800" fill="#0f172a" stroke="#ffffff" stroke-width="4" paint-order="stroke">LONDON</text>
-      <text x="807.5" y="680.1" text-anchor="start" font-size="15.5" font-weight="700" fill="#334155" stroke="#ffffff" stroke-width="3.5" paint-order="stroke">600,000+ evacuated</text>
-    </g>
-  
-
-    
-    <circle cx="742.6" cy="714.7" r="6.8" fill="#ffffff" stroke="#b91c1c" stroke-width="2.4"/>
-    <circle cx="742.6" cy="714.7" r="3.4" fill="#b91c1c"/>
-    <g data-check-box="1">
-      <text x="757.6" y="726.7" text-anchor="start" font-size="20" font-weight="800" fill="#0f172a" stroke="#ffffff" stroke-width="4" paint-order="stroke">Portsmouth &amp; Southampton</text>
-      <text x="757.6" y="741.7" text-anchor="start" font-size="15.5" font-weight="700" fill="#334155" stroke="#ffffff" stroke-width="3.5" paint-order="stroke">Naval ports</text>
-    </g>
-  
-
-    
-    <circle cx="703.4" cy="586.5" r="6.8" fill="#ffffff" stroke="#b91c1c" stroke-width="2.4"/>
-    <circle cx="703.4" cy="586.5" r="3.4" fill="#b91c1c"/>
-    <g data-check-box="1">
-      <text x="692" y="622" text-anchor="middle" font-size="19" font-weight="800" fill="#0f172a" stroke="#ffffff" stroke-width="4.5" paint-order="stroke">Birmingham</text>
-      <text x="692" y="638" text-anchor="middle" font-size="14.5" font-weight="700" fill="#334155" stroke="#ffffff" stroke-width="3.5" paint-order="stroke">Factory hub</text>
-    </g>
-  
-
-    
-    <circle cx="650.5" cy="513.9" r="6.8" fill="#ffffff" stroke="#b91c1c" stroke-width="2.4"/>
-    <circle cx="650.5" cy="513.9" r="3.4" fill="#b91c1c"/>
-    <g data-check-box="1">
-      <text x="635.5" y="509.9" text-anchor="end" font-size="20" font-weight="800" fill="#0f172a" stroke="#ffffff" stroke-width="4" paint-order="stroke">Liverpool</text>
       
-    </g>
-  
-
-    <line x1="685.6" y1="508.1" x2="671.6" y2="472.1" stroke="#334155" stroke-width="1.35" stroke-dasharray="2.5,2"/>
-    <circle cx="685.6" cy="508.1" r="6.8" fill="#ffffff" stroke="#b91c1c" stroke-width="2.4"/>
-    <circle cx="685.6" cy="508.1" r="3.4" fill="#b91c1c"/>
+    <!-- Crisp Enlarged Region Labels (22–26px, zero clutter) -->
     <g data-check-box="1">
-      <text x="667.6" y="476.1" text-anchor="end" font-size="20" font-weight="800" fill="#0f172a" stroke="#ffffff" stroke-width="4" paint-order="stroke">Manchester</text>
-      
+      <text x="580" y="772" text-anchor="middle" font-size="22" font-weight="900" fill="#14532d" stroke="#f0fdf4" stroke-width="5.5" paint-order="stroke">DEVON &amp;</text>
+      <text x="580" y="796" text-anchor="middle" font-size="22" font-weight="900" fill="#14532d" stroke="#f0fdf4" stroke-width="5.5" paint-order="stroke">CORNWALL</text>
+      <text x="582" y="594" text-anchor="end" font-size="26" font-weight="900" fill="#14532d" stroke="#f0fdf4" stroke-width="6" paint-order="stroke">WALES</text>
+      <text x="876" y="582" text-anchor="start" font-size="22" font-weight="900" fill="#14532d" stroke="#f0fdf4" stroke-width="5.5" paint-order="stroke">NORFOLK</text>
     </g>
-  
 
-    <line x1="721.8" y1="515.3" x2="721.8" y2="541.3" stroke="#334155" stroke-width="1.35" stroke-dasharray="2.5,2"/>
-    <circle cx="721.8" cy="515.3" r="6.8" fill="#ffffff" stroke="#b91c1c" stroke-width="2.4"/>
-    <circle cx="721.8" cy="515.3" r="3.4" fill="#b91c1c"/>
+    <!-- Crisp Enlarged City Dots & Labels (25–30px, zero collisions!) -->
     <g data-check-box="1">
-      <text x="706" y="548" text-anchor="end" font-size="20" font-weight="800" fill="#0f172a" stroke="#ffffff" stroke-width="4" paint-order="stroke">Sheffield</text>
-      
-    </g>
-  
+      <!-- LONDON -->
+      <circle cx="791.5" cy="660.1" r="8.5" fill="#ffffff" stroke="#b91c1c" stroke-width="3.2"/>
+      <circle cx="791.5" cy="660.1" r="4.2" fill="#b91c1c"/>
+      <text x="812" y="656" text-anchor="start" font-size="30" font-weight="900" fill="#b91c1c" stroke="#ffffff" stroke-width="6.5" paint-order="stroke">LONDON</text>
 
-    
-    <circle cx="774.1" cy="485.3" r="6.8" fill="#ffffff" stroke="#b91c1c" stroke-width="2.4"/>
-    <circle cx="774.1" cy="485.3" r="3.4" fill="#b91c1c"/>
-    <g data-check-box="1">
-      <text x="789.1" y="479.3" text-anchor="start" font-size="20" font-weight="800" fill="#0f172a" stroke="#ffffff" stroke-width="4" paint-order="stroke">Hull</text>
-      
-    </g>
-  
+      <!-- Portsmouth -->
+      <circle cx="742.6" cy="714.7" r="7.5" fill="#ffffff" stroke="#b91c1c" stroke-width="2.8"/>
+      <circle cx="742.6" cy="714.7" r="3.8" fill="#b91c1c"/>
+      <text x="758" y="742" text-anchor="start" font-size="24" font-weight="800" fill="#0f172a" stroke="#ffffff" stroke-width="6" paint-order="stroke">Portsmouth</text>
 
-    
-    <circle cx="712.4" cy="389.7" r="6.8" fill="#ffffff" stroke="#b91c1c" stroke-width="2.4"/>
-    <circle cx="712.4" cy="389.7" r="3.4" fill="#b91c1c"/>
-    <g data-check-box="1">
-      <text x="727.4" y="393.7" text-anchor="start" font-size="20" font-weight="800" fill="#0f172a" stroke="#ffffff" stroke-width="4" paint-order="stroke">Newcastle</text>
-      
-    </g>
-  
+      <!-- KENT -->
+      <text x="898" y="708" text-anchor="start" font-size="30" font-weight="900" fill="#15803d" stroke="#ffffff" stroke-width="6.5" paint-order="stroke">KENT</text>
 
-    
-    <circle cx="591.2" cy="319.3" r="6.8" fill="#ffffff" stroke="#b91c1c" stroke-width="2.4"/>
-    <circle cx="591.2" cy="319.3" r="3.4" fill="#b91c1c"/>
-    <g data-check-box="1">
-      <text x="576.2" y="324.3" text-anchor="end" font-size="20" font-weight="800" fill="#0f172a" stroke="#ffffff" stroke-width="4" paint-order="stroke">Glasgow &amp; Clydebank</text>
-      <text x="576.2" y="339.3" text-anchor="end" font-size="15.5" font-weight="700" fill="#334155" stroke="#ffffff" stroke-width="3.5" paint-order="stroke">Shipyards</text>
-    </g>
-  
+      <!-- Birmingham -->
+      <line x1="703.4" y1="586.5" x2="674" y2="622" stroke="#334155" stroke-width="1.8" stroke-dasharray="3,2"/>
+      <circle cx="703.4" cy="586.5" r="7.5" fill="#ffffff" stroke="#b91c1c" stroke-width="2.8"/>
+      <circle cx="703.4" cy="586.5" r="3.8" fill="#b91c1c"/>
+      <text x="674" y="646" text-anchor="middle" font-size="25" font-weight="800" fill="#0f172a" stroke="#ffffff" stroke-width="6" paint-order="stroke">Birmingham</text>
 
-    
-    <circle cx="641.1" cy="314.2" r="6.8" fill="#ffffff" stroke="#b91c1c" stroke-width="2.4"/>
-    <circle cx="641.1" cy="314.2" r="3.4" fill="#b91c1c"/>
-    <g data-check-box="1">
-      <text x="656.1" y="318.2" text-anchor="start" font-size="20" font-weight="800" fill="#0f172a" stroke="#ffffff" stroke-width="4" paint-order="stroke">Edinburgh</text>
-      
+      <!-- Liverpool -->
+      <circle cx="650.5" cy="513.9" r="7.5" fill="#ffffff" stroke="#b91c1c" stroke-width="2.8"/>
+      <circle cx="650.5" cy="513.9" r="3.8" fill="#b91c1c"/>
+      <text x="628" y="522" text-anchor="end" font-size="26" font-weight="800" fill="#0f172a" stroke="#ffffff" stroke-width="6" paint-order="stroke">Liverpool</text>
+
+      <!-- Manchester -->
+      <line x1="685.6" y1="508.1" x2="660" y2="452" stroke="#334155" stroke-width="1.8" stroke-dasharray="3,2"/>
+      <circle cx="685.6" cy="508.1" r="7.5" fill="#ffffff" stroke="#b91c1c" stroke-width="2.8"/>
+      <circle cx="685.6" cy="508.1" r="3.8" fill="#b91c1c"/>
+      <text x="654" y="452" text-anchor="end" font-size="25" font-weight="800" fill="#0f172a" stroke="#ffffff" stroke-width="6" paint-order="stroke">Manchester</text>
+
+      <!-- Sheffield -->
+      <line x1="721.8" y1="515.3" x2="764" y2="538" stroke="#334155" stroke-width="1.8" stroke-dasharray="3,2"/>
+      <circle cx="721.8" cy="515.3" r="7.5" fill="#ffffff" stroke="#b91c1c" stroke-width="2.8"/>
+      <circle cx="721.8" cy="515.3" r="3.8" fill="#b91c1c"/>
+      <text x="770" y="546" text-anchor="start" font-size="25" font-weight="800" fill="#0f172a" stroke="#ffffff" stroke-width="6" paint-order="stroke">Sheffield</text>
+
+      <!-- Hull -->
+      <circle cx="774.1" cy="485.3" r="7.5" fill="#ffffff" stroke="#b91c1c" stroke-width="2.8"/>
+      <circle cx="774.1" cy="485.3" r="3.8" fill="#b91c1c"/>
+      <text x="794" y="492" text-anchor="start" font-size="26" font-weight="800" fill="#0f172a" stroke="#ffffff" stroke-width="6" paint-order="stroke">Hull</text>
+
+      <!-- Newcastle -->
+      <circle cx="712.4" cy="389.7" r="7.5" fill="#ffffff" stroke="#b91c1c" stroke-width="2.8"/>
+      <circle cx="712.4" cy="389.7" r="3.8" fill="#b91c1c"/>
+      <text x="732" y="398" text-anchor="start" font-size="26" font-weight="800" fill="#0f172a" stroke="#ffffff" stroke-width="6" paint-order="stroke">Newcastle</text>
+
+      <!-- Glasgow -->
+      <circle cx="591.2" cy="319.3" r="7.5" fill="#ffffff" stroke="#b91c1c" stroke-width="2.8"/>
+      <circle cx="591.2" cy="319.3" r="3.8" fill="#b91c1c"/>
+      <text x="572" y="326" text-anchor="end" font-size="26" font-weight="800" fill="#0f172a" stroke="#ffffff" stroke-width="6" paint-order="stroke">Glasgow</text>
+
+      <!-- Edinburgh -->
+      <circle cx="641.1" cy="314.2" r="7.5" fill="#ffffff" stroke="#b91c1c" stroke-width="2.8"/>
+      <circle cx="641.1" cy="314.2" r="3.8" fill="#b91c1c"/>
+      <text x="662" y="322" text-anchor="start" font-size="26" font-weight="800" fill="#0f172a" stroke="#ffffff" stroke-width="6" paint-order="stroke">Edinburgh</text>
     </g>
-  
-    <!-- Top-Right Historical Note -->
+
+    <!-- Simplified Large-Print Bottom-Left Legend (no tiny sentences!) -->
     <g filter="url(#card-shadow)" data-check-box="1">
-      <rect x="810" y="90" width="305" height="96" rx="8" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
-      <rect x="810" y="90" width="6" height="96" rx="3" fill="#d97706"/>
-      <text x="826" y="112" font-size="13" font-weight="900" fill="#0f172a">Why Move to the Countryside?</text>
-      <text x="826" y="130" font-size="11.4" font-weight="600" fill="#334155">Crowded docks &amp; factories in London,</text>
-      <text x="826" y="146" font-size="11.4" font-weight="600" fill="#334155">Liverpool, Birmingham &amp; Glasgow faced</text>
-      <text x="826" y="162" font-size="11.4" font-weight="600" fill="#334155">air raids; quiet counties like Devon,</text>
-      <text x="826" y="178" font-size="11.4" font-weight="600" fill="#334155">Wales &amp; Norfolk were safer in Sept 1939.</text>
+      <rect x="24" y="655" width="380" height="162" rx="10" fill="#ffffff" stroke="#0f172a" stroke-width="2.5"/>
+      <text x="44" y="690" font-size="23" font-weight="900" fill="#0f172a" letter-spacing="0.5">MAP KEY (1939)</text>
+      <line x1="44" y1="702" x2="386" y2="702" stroke="#cbd5e1" stroke-width="2"/>
+      <circle cx="58" cy="728" r="8" fill="#ffffff" stroke="#b91c1c" stroke-width="3"/><circle cx="58" cy="728" r="4" fill="#b91c1c"/>
+      <text x="82" y="736" font-size="21" font-weight="700" fill="#1e293b">Evacuated cities</text>
+      <rect x="46" y="752" width="24" height="18" rx="4" fill="#bbf7d0" stroke="#15803d" stroke-width="2.2" stroke-dasharray="4,2"/>
+      <text x="82" y="768" font-size="21" font-weight="700" fill="#1e293b">Reception areas</text>
+      <line x1="44" y1="794" x2="72" y2="794" stroke="#15803d" stroke-width="4.5"/>
+      <text x="82" y="801" font-size="21" font-weight="700" fill="#1e293b">Train routes</text>
     </g>
-    <!-- Bottom-Left Legend -->
-    <g filter="url(#card-shadow)" data-check-box="1">
-      <rect x="28" y="640" width="366" height="174" rx="8" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
-      <text x="44" y="664" font-size="12.5" font-weight="900" fill="#0f172a" letter-spacing="0.4">MAP KEY • OPERATION PIED PIPER (1939)</text>
-      <line x1="44" y1="672" x2="378" y2="672" stroke="#cbd5e1" stroke-width="1.2"/>
-      <circle cx="54" cy="692" r="6" fill="#ffffff" stroke="#b91c1c" stroke-width="2.2"/><circle cx="54" cy="692" r="3" fill="#b91c1c"/>
-      <text x="69" y="696" font-size="11.8" font-weight="700" fill="#1e293b">British cities evacuated in September 1939</text>
-      <rect x="45" y="709" width="18" height="12" rx="4" fill="#bbf7d0" stroke="#15803d" stroke-width="1.6" stroke-dasharray="3,2"/>
-      <text x="69" y="719" font-size="11.8" font-weight="700" fill="#1e293b">Safer countryside "reception areas"</text>
-      <line x1="44" y1="738" x2="63" y2="738" stroke="#15803d" stroke-width="3.2"/>
-      <text x="69" y="742" font-size="11.8" font-weight="700" fill="#1e293b">Steam train &amp; bus evacuation routes</text>
-      <text x="44" y="766" font-size="11.1" font-weight="700" fill="#475569">Key Fact: Around 1.5 million children, mothers &amp;</text>
-      <text x="44" y="782" font-size="11.1" font-weight="700" fill="#475569">teachers left cities in 3 days; pupils wore cardboard</text>
-      <text x="44" y="798" font-size="11.1" font-weight="700" fill="#475569">luggage labels and carried gas mask boxes.</text>
-    </g>
-    <g data-check-box="1">
-    <text x="882" y="706" text-anchor="start" font-size="19" font-weight="800" fill="#15803d" stroke="#ffffff" stroke-width="4.5" paint-order="stroke">KENT</text>
-  </g>
 </svg>

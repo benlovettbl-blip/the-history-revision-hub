@@ -221,7 +221,7 @@ module.exports = function createBeninBundle({
     { q: 'How did Oba Ewuare the Great transform Benin City into a capital?', page: 'p. 5' },
     { q: 'Explain the three steps of lost-wax brass casting on Igun Street.', page: 'p. 7' },
     { q: 'Why did Queen Mother Idia earn her own ivory mask and high respect?', page: 'p. 9' },
-    { q: 'Why did Dutch writer Olfert Dapper compare Benin’s streets to Amsterdam?', page: 'p. 11' },
+    { q: 'Why did Dutch writer Olfert Dapper compare Benin’s palace to Haarlem and praise its streets?', page: 'p. 11' },
     { q: 'Why do people debate where looted 1897 Benin Bronzes belong today?', page: 'p. 13' },
   ];
 

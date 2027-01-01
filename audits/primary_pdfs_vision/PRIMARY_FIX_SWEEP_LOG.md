@@ -156,3 +156,39 @@ Because `narrative_blocks[].text` / `content` across all 18 primary units are al
 - **Cloudflare R2 PDF Sync (`sync_pdfs_to_r2.mjs`):** **`88` uploaded, `396` skipped, `0` failed, `0` deletions (`6.4s`)**.
 - **`npm run audit:pre-push` (`13/13` gates):** **EXIT `0`** (`verify:sanitization` `0` / `21,835` files, `audit:freshness` `100% FRESH` / `84` units, `vite build` `32.35s`, `14,529 / 20,000` Cloudflare files, `audit:seo` `1,157` sitemap URLs).
 - **Optional Paid Vision Re-Check:** **NOT run automatically** (per `AGENTS.md §6.3`).
+
+---
+
+## Round-3 Final 9-Item Micro-Fix Sweep (2027-01-01)
+
+- **Scope:** Strictly inside `C:\Projects\historystep-credit-upgrades` (`worktree/credit-upgrades`; `C:\Projects\historystep` `main` untouched).
+- **Audio Spend:** **`£0.00` Studio TTS** (`0` voiced `narrative_blocks[].text`/content changes; `0` `lesson.sources[]` reordering).
+- **New Commercial-Cleared Assets (`4`, registered in `scripts/master_rights_database.json` + `2` KS1 `verified_assets.json` manifests with `verified_era` & `verified_visual_notes`):**
+  1. `ks2_stone_to_iron_age/assets/rotary_quern_complete_clean.jpg` (`CC BY-SA 3.0`, P Jeganathan — ruler-free complete circular stone rotary quern)
+  2. `ks2_local_history_detective/assets/wymondham_market_cross_clean.jpg` (`CC BY-SA 2.0`, G Laird — clean 1618 Wymondham Market Cross, zero `CORAL` betting-shop sign)
+  3. `ks1_local_history_doorstep/assets/victorian_brick_houses_chimneys.jpg` (`CC BY-SA 2.0`, Row17 — red-brick Victorian terraced houses with chimneys)
+  4. `ks1_toys_homes_seaside/assets/grandparent_child_living_memory.jpg` (`CC BY 2.0`, Shixart1985 — grandfather holding hands with young girl in park, safeguarding verified)
+
+### Item-by-Item Resolution (`7` Genuine `HIGH` + `1` Genuine `MED` Safeguarding + `1` Vision False Positive Caught via Plaque Crop)
+
+| # | PDF | Page | Severity | Resolution |
+| :--- | :--- | ---: | :--- | :--- |
+| 1 | `ks2_stone_to_iron_age_pupil_workbook` | 13 | HIGH | Replaced broken three-view fragment with scale bars with `rotary_quern_complete_clean.jpg`; updated title/caption/provenance/question/alt honestly (`"Traditional Example"`), leaving voiced `text` untouched. |
+| 2 | `ks2_ancient_greece_textbook` | 16 | HIGH | Fixed Timeline item 3 in `scripts/components/ks2_units/ks2_ancient_greece.cjs:305`: `"with Parthenon temples,"` → `"with marble temples like the Parthenon,"`. |
+| 3 | `ks2_kingdom_of_benin_textbook` | 14 | HIGH | Fixed Quick Partner Check Q5 in `scripts/components/ks2_units/ks2_kingdom_of_benin.cjs:224` to match p. 11: `"Why did Dutch writer Olfert Dapper compare Benin’s palace to Haarlem and praise its streets?"`. |
+| 4 | `ks2_ww2_pupil_workbook` | 5 | HIGH | Rebuilt & re-rasterized `evacuation_map_ks2_pupil.svg/.png` (1200×840, stacked `DEVON &` / `CORNWALL`, narrowed `380px` `MAP KEY (1939)`, shifted `Portsmouth`, removed top-right callout box, enlarged `22–30px` labels with halos) and widened `.artifact-detective-grid.is-map` to `82mm 1fr` + `.artifact-img` `height: 48mm` (`0px` overflow on both p. 5 and p. 9). |
+| 5 | `ks2_ww2_pupil_workbook` | 11 | **False Positive** (+ LOW fix) | **Eyes-First bronze plaque crop (`winton_plaque_crop.png`) + `master_rights_database.json` proved Vision hallucinated the 2009 Prague statue.** `fuer_das_kind_winton_memorial_liverpool_st.jpg` genuinely depicts Flor Kent’s **2003 Liverpool Street Station `"Für Das Kind · Pro Dítě"`** memorial (`Unveiled 16 September 2003 by Sir Nicholas Winton`). Restored accurate 2003 London description in `scripts/ks2_ww2_worksheets_spec.json` and stripped the stray raw `(CC BY-SA 2.0)` licence tag (LOW fix). Left `data/ks2_ww2.json` accurate and untouched. |
+| 6 | `ks2_local_history_detective_textbook` | 8 | MED (Safeguarding) | Replaced both references to `l4_p1_historic_market_cross_hall.jpg` with `wymondham_market_cross_clean.jpg`, removing the prominent bright-blue **`CORAL`** betting-shop sign. |
+| 7 | `ks1_local_history_doorstep_storybook` | 3 | HIGH | Replaced wooden shopfront on `"Old Brick Houses"` (`L1 nb[1]` + `carpet_slides[2]`) with `victorian_brick_houses_chimneys.jpg` and matching caption/alt (leaving `L2 Source B` shopfront and voiced prose untouched). |
+| 8 | `ks1_nurses_who_changed_history_ko_and_working_wall` | 1 | HIGH | Added `"contain": true` on `glossary` `"lamp"` entry (`florence_litho_wellcome.jpg`) so Florence Nightingale’s full head, face, and glowing handheld lamp display uncropped. |
+| 9 | `ks1_toys_homes_seaside_storybook` | 4 | HIGH | Replaced Margarete Steiff portrait on `"Older Grown-Ups Remember"` (`L1 nb[2]` + `carpet_slides[3]` + `glue_ins[0].match_pairs[2]`) with `grandparent_child_living_memory.jpg` and matching caption/alt (kept `key_individuals[0]` Margarete Steiff authentic and voiced prose untouched). |
+
+### Verification & Release Gates
+- **KS2 Illustrated Textbooks (`3/3`):** `ks2_ancient_greece`, `ks2_kingdom_of_benin`, `ks2_local_history_detective` — **ALL 5 v4 gates PASS (`0px` overflow, `16/16` unique pp. 14–15 thumbs)**.
+- **KS2 Pupil Workbooks (`2/2` + `17` worksheets):** `ks2_stone_to_iron_age` (`6` WS + `16p` WB) & `ks2_ww2` (`11` WS + `28p` WB at `48mm` map height) — **`0px` overflow** across every page; `build_ks2_workbook_tasks_data.cjs` (`77/77`); `audit_ks2_workbook_tasks.cjs` (`12/12` units, `77/77` lessons PASS); `audit_ks2_worksheets.cjs` (`77/77 PASS`).
+- **KS1 Suites (`3/3` = `18` PDFs + `3` PPTXs):** `ks1_local_history_doorstep`, `ks1_nurses_who_changed_history`, `ks1_toys_homes_seaside` — **`0px` overflow**, **`0 / 0 / 0` non-Gate-4 strict violations** (audio MP3s live on R2, not in worktree).
+- **Eyes-First Visual QA:** **9/9 target pages (+ WW2 p. 9)** verified directly via `read_file` + **4 single-page showcase PNGs** captured over HTTP (`qa_primary_r3_ww2_wb_p5.png`, `qa_primary_r3_stone_age_wb_p13.png`, `qa_primary_r3_local_history_tb_p8.png`, `qa_primary_r3_ks1_toys_p4.png`).
+- **`npm run audit:provenance`:** **100% PASS** (`7,526` assets audited, `0` 404s, `0` missing DB entries, `0` AI/synthetic artifacts, `0` IP violations).
+- **Cloudflare R2 PDF Sync (`sync_pdfs_to_r2.mjs`):** **`47` uploaded (`122.1 MB`), `437` skipped, `0` failed, `0` deletions (`3.4s`)**.
+- **`npm run audit:pre-push` (`13/13` gates):** **EXIT `0`** (`verify:sanitization` `0` / `21,849` files, `audit:freshness` `100% FRESH` / `84` units, `vite build` `18.66s`, `14,533 / 20,000` Cloudflare files, `audit:seo` `1,157` sitemap URLs).
+- **Optional 4th Paid Vision Re-Check:** **NOT run automatically** (per `AGENTS.md §6.3`); all `9/9` target pages (+ WW2 p. 9) were verified directly via Eyes-First inspection.

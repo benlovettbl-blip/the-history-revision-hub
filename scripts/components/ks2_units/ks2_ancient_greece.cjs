@@ -302,7 +302,7 @@ module.exports = function createAncientGreeceBundle({
       date: '776–400 BC',
       title: 'Twelve Gods, Delphi & First Olympics',
       pages: 'pp. 6–7',
-      desc: 'Greeks crowned hilltops with Parthenon temples, consulted Apollo’s Oracle at Delphi, and paused wars under a Sacred Truce to race for olive wreaths.',
+      desc: 'Greeks crowned hilltops with marble temples like the Parthenon, consulted Apollo’s Oracle at Delphi, and paused wars under a Sacred Truce to race for olive wreaths.',
     },
     {
       date: '490–479 BC',

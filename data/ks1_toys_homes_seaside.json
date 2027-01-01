@@ -196,8 +196,8 @@
             "label": "older grown-up"
           },
           {
-            "image": "person_margarete_steiff.jpg",
-            "alt": "Older grown-up",
+            "image": "grandparent_child_living_memory.jpg",
+            "alt": "Grandfather holding hands with a young girl in a park",
             "label": "tiny baby"
           }
         ],
@@ -521,10 +521,10 @@
           "talk_prompt": "Who is an older grown-up you know well?",
           "text": "Older grown-ups were once six years old too! They remember their old toys, songs, and schools. Because they still remember it, we call that **living memory**.",
           "content": "Older grown-ups were once six years old too! They remember their old toys, songs, and schools. Because they still remember it, we call that **living memory**.",
-          "image": "/units/ks1_toys_homes_seaside/assets/person_margarete_steiff.jpg",
-          "image_alt": "Historic portrait of Margarete Steiff seated in her wheelchair",
-          "caption": "Grown-ups from earlier times worked, played, and helped children.",
-          "image_caption": "Grown-ups from earlier times worked, played, and helped children.",
+          "image": "/units/ks1_toys_homes_seaside/assets/grandparent_child_living_memory.jpg",
+          "image_alt": "A grandfather holding hands with a young girl as they walk together outdoors in a green park.",
+          "caption": "Older grown-ups can still remember their childhood toys, songs, and games.",
+          "image_caption": "Older grown-ups can still remember their childhood toys, songs, and games.",
           "wide_plate": false,
           "isReversed": false,
           "studio_audio": "/audio/lessons/ks1_toys_homes_seaside/th_l01_b3.mp3",
@@ -803,8 +803,8 @@
             "step": 3,
             "heading": "3. Older Grown-Ups Remember",
             "text": "Older grown-ups were once six years old too! They remember their old toys, songs, and schools. Because they still remember it, we call that **living memory**.",
-            "caption": "Grown-ups from earlier times worked, played, and helped children.",
-            "image": "/units/ks1_toys_homes_seaside/assets/person_margarete_steiff.jpg",
+            "caption": "Older grown-ups can still remember their childhood toys, songs, and games.",
+            "image": "/units/ks1_toys_homes_seaside/assets/grandparent_child_living_memory.jpg",
             "wide_plate": false,
             "prompt": "Who is an older grown-up you know well?",
             "audio": "/audio/lessons/ks1_toys_homes_seaside/th_l01_b3.mp3"

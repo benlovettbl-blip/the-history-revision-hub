@@ -701,7 +701,26 @@
       "height": 1280,
       "verified_era": "c. 1900",
       "verified_visual_notes": "Warm sepia c. 1900 archival portrait of a fully clothed baby in a long white Victorian gown seated safely on a patterned draped chair (safeguarding verified)."
+    },
+    {
+      "file": "grandparent_child_living_memory.jpg",
+      "asset_path": "/units/ks1_toys_homes_seaside/assets/grandparent_child_living_memory.jpg",
+      "wikimedia_title": "File:Little girl playing with grandfather outdoor in the park.jpg",
+      "source_title": "Grandfather and young girl walking together in a park",
+      "creator": "Shixart1985",
+      "repository": "Wikimedia Commons",
+      "license": "CC BY 2.0",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ALittle_girl_playing_with_grandfather_outdoor_in_the_park.jpg",
+      "description": "Full-colour photograph of a grandfather holding hands with a young girl outdoors in a park.",
+      "raw_date": "2020-05-27 18:47:48",
+      "width": 855,
+      "height": 1280,
+      "ratio": 0.67,
+      "bytes": 155669,
+      "verified_era": "Modern photograph representing living memory (2020, CC BY 2.0)",
+      "verified_visual_notes": "Warm full-colour rear-view photograph of a grandfather holding hands with a young girl walking together across a green park. Safeguarding verified for KS1."
     }
   ],
-  "count": 38
+  "count": 39
 }

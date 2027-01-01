@@ -117,3 +117,14 @@ Round-3 paid 50%-off Batch re-check (`gemini-4-neon`, strictly read-only) scanne
 
 **1 `MED` safeguarding finding**
 - `ks2_local_history_detective_textbook` p. 8 `[MED]` — Prominent bright-blue **`CORAL`** betting-shop sign dominates the upper-right foreground of the Wymondham Market Cross photograph.
+
+
+---
+
+## Round-3 Final Micro-Fix Sweep Resolution (2027-01-01)
+
+All remaining **7 genuine `HIGH` defects + 1 genuine `MED` safeguarding item (`CORAL` betting-shop sign)** from Round 3 were cleared at **`£0.00` Studio TTS** (`worktree/credit-upgrades`; main repo untouched), recompiled (`0px` overflow), R2-synced (`47` uploaded, `437` skipped, `0` failed), Eyes-First verified across **9/9 target pages (+ WW2 p. 9)**, and passed **`audit:provenance` (`7,526` assets, `0` issues)** + **`audit:pre-push` (`13/13` EXIT `0`, `21,849` files sanitized, `84/84` FRESH, `14,533 / 20,000` Cloudflare files, `1,157` sitemap URLs)**.
+
+- **Eyes-First False-Positive Save (`ks2_ww2_pupil_workbook` p. 11):** Cropping the bronze plaque directly on `fuer_das_kind_winton_memorial_liverpool_st.jpg` and cross-checking `master_rights_database.json` proved Round-3 Vision **hallucinated** the 2009 Prague statue — the photo genuinely IS Flor Kent’s **2003 Liverpool Street Station `"Für Das Kind · Pro Dítě"`** memorial (`Unveiled 16 September 2003 by Sir Nicholas Winton`). The accurate 2003 London description was restored and the stray raw `(CC BY-SA 2.0)` licence tag (LOW) was stripped.
+- **Full item-by-item log:** `audits/primary_pdfs_vision/PRIMARY_FIX_SWEEP_LOG.md`.
+- **Optional 4th Paid Vision Re-Check:** NOT run automatically (`AGENTS.md §6.3`); all changed pages were Eyes-First verified directly.

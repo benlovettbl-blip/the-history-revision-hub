@@ -485,6 +485,25 @@
       "height": 480,
       "source_title": "modern_primary_school_uk.jpg",
       "bytes": 52493
+    },
+    {
+      "file": "victorian_brick_houses_chimneys.jpg",
+      "asset_path": "/units/ks1_local_history_doorstep/assets/victorian_brick_houses_chimneys.jpg",
+      "wikimedia_title": "File:Victorian terraced houses - geograph.org.uk - 872774.jpg",
+      "source_title": "Victorian red-brick terraced houses with chimneys",
+      "creator": "Row17",
+      "repository": "Geograph Britain & Ireland / Wikimedia Commons",
+      "license": "CC BY-SA 2.0",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AVictorian_terraced_houses_-_geograph.org.uk_-_872774.jpg",
+      "description": "Traditional red-brick Victorian terraced houses with tall brick chimneys and front windows.",
+      "raw_date": "2008-07-04",
+      "width": 640,
+      "height": 480,
+      "ratio": 1.33,
+      "bytes": 66569,
+      "verified_era": "Late 19th-century Victorian housing (2008 photograph, CC BY-SA 2.0)",
+      "verified_visual_notes": "Row of warm red-brick Victorian terraced houses with tall brick chimneys, sash windows, and hanging flower basket. Eyes-First verified clean for KS1."
     }
   ]
 }

@@ -42682,6 +42682,21 @@
           "source_url": "https://commons.wikimedia.org/wiki/File:Flag_Fen_wooden_posts.jpg",
           "asset_path": "/units/ks2_stone_to_iron_age/assets/flag_fen_wooden_posts.jpg",
           "verified_visual_notes": "Eyes-First inspected via read_file on 2027-01-01 during primary Vision fix sweep."
+        },
+        {
+          "lesson_num": 6,
+          "lesson_title": "Enquiry 6: Iron Age Celts & Giant Hillforts (c. 800 BC–AD 43)",
+          "source_id": "Source A",
+          "artifact_title": "Traditional circular stone rotary quern showing central hopper hole, spindle peg, and side handle socket (Sathanur, Perambalur)",
+          "date": "Historical / Traditional Stone Quern",
+          "creator": "P Jeganathan",
+          "repository": "Wikimedia Commons",
+          "accession_id": "Commons: File:Rotary quern from Sathanur, Perambalur JEG2986 .jpg",
+          "rights_status": "CC BY-SA 3.0 (Commercial Use Permitted)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File%3ARotary_quern_from_Sathanur%2C_Perambalur_JEG2986_.jpg",
+          "asset_path": "/units/ks2_stone_to_iron_age/assets/rotary_quern_complete_clean.jpg",
+          "notes": "Round-3 Vision replacement: ruler-free complete circular rotary quern stone."
         }
       ],
       "total_sources": 58,
@@ -53369,6 +53384,21 @@
           "source_url": "https://commons.wikimedia.org/wiki/File%3ATriangulation_Pillar_-_geograph.org.uk_-_735483.jpg",
           "asset_path": "/units/ks2_local_history_detective/assets/trig_pillar_closeup_uk.jpg",
           "verified_visual_notes": "Eyes-First inspected via read_file on 2027-01-01 during Primary Vision Round-2 fix sweep."
+        },
+        {
+          "lesson_num": 4,
+          "lesson_title": "Enquiry 4: How Did Our High Street & Market Change?",
+          "source_id": "Stage 1 Plate",
+          "artifact_title": "Octagonal timber-framed 1618 Wymondham Market Cross, Norfolk (clean blue-sky framing, zero betting-shop signage)",
+          "date": "2017-10-25",
+          "creator": "G Laird",
+          "repository": "Wikimedia Commons",
+          "accession_id": "Commons: File:Wymondham Market Cross - geograph.org.uk - 5585703.jpg",
+          "rights_status": "CC BY-SA 2.0 (Commercial Use Permitted)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File%3AWymondham_Market_Cross_-_geograph.org.uk_-_5585703.jpg",
+          "asset_path": "/units/ks2_local_history_detective/assets/wymondham_market_cross_clean.jpg",
+          "notes": "Round-3 Vision safeguarding replacement: removes prominent CORAL betting-shop sign."
         }
       ]
     },
@@ -129700,6 +129730,21 @@
           "source_url": "https://commons.wikimedia.org/wiki/File%3AHidden_Mother_-_Baby.jpg",
           "asset_path": "/units/ks1_toys_homes_seaside/assets/vintage_baby_mother_1900.jpg",
           "verified_visual_notes": "Eyes-First inspected via read_file on 2027-01-01 during Primary Vision Round-2 fix sweep."
+        },
+        {
+          "lesson_num": 1,
+          "lesson_title": "Lesson 1: Within and Beyond Living Memory",
+          "source_id": "Story Block 3",
+          "artifact_title": "Full-colour photograph of a grandfather holding hands with a young girl outdoors in a green park",
+          "date": "2020-05-27 18:47:48",
+          "creator": "Shixart1985",
+          "repository": "Wikimedia Commons",
+          "accession_id": "Commons: File:Little girl playing with grandfather outdoor in the park.jpg",
+          "rights_status": "CC BY 2.0 (Commercial Use Permitted)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File%3ALittle_girl_playing_with_grandfather_outdoor_in_the_park.jpg",
+          "asset_path": "/units/ks1_toys_homes_seaside/assets/grandparent_child_living_memory.jpg",
+          "notes": "Round-3 Vision replacement: depicts living memory warmly and safely (safeguarding verified)."
         }
       ]
     },
@@ -131095,6 +131140,21 @@
           "source_url": "https://commons.wikimedia.org/wiki/File:Whithorn_Primary_School_(new)_-_geograph.org.uk_-_1450764.jpg",
           "asset_path": "/units/ks1_local_history_doorstep/assets/modern_primary_school_uk.jpg",
           "verified_visual_notes": "Eyes-First inspected via read_file on 2027-01-01 during primary Vision fix sweep."
+        },
+        {
+          "lesson_num": 1,
+          "lesson_title": "Lesson 1: Old and New on Our Street",
+          "source_id": "Story Block 2",
+          "artifact_title": "Row of traditional red-brick Victorian terraced houses with tall brick chimneys and front windows",
+          "date": "2008-07-04",
+          "creator": "Row17",
+          "repository": "Wikimedia Commons",
+          "accession_id": "Commons: File:Victorian terraced houses - geograph.org.uk - 872774.jpg",
+          "rights_status": "CC BY-SA 2.0 (Commercial Use Permitted)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File%3AVictorian_terraced_houses_-_geograph.org.uk_-_872774.jpg",
+          "asset_path": "/units/ks1_local_history_doorstep/assets/victorian_brick_houses_chimneys.jpg",
+          "notes": "Round-3 Vision replacement: replaces wooden shopfront on Old Brick Houses card."
         }
       ]
     },

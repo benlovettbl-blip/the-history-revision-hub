@@ -3111,7 +3111,8 @@ window.ks1_nurses_who_changed_history_data = {
       "phonetic": "LAMP",
       "tier": "2",
       "image": "/units/ks1_nurses_who_changed_history/assets/florence_litho_wellcome.jpg",
-      "studio_audio": "/audio/vocab/ks1_nurses_who_changed_history/vocab_lamp.mp3"
+      "studio_audio": "/audio/vocab/ks1_nurses_who_changed_history/vocab_lamp.mp3",
+      "contain": true
     },
     {
       "term": "doctress",
