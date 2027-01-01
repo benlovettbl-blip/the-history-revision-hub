@@ -40,6 +40,7 @@ import QRCode from 'qrcode';
 import { CME_COLOUR_CONFIG } from './lib/colour_rev_config_cme.mjs';
 import { COLD_WAR_COLOUR_CONFIG } from './lib/colour_rev_config_cold_war.mjs';
 import { MEDICINE_COLOUR_CONFIG } from './lib/colour_rev_config_medicine.mjs';
+import { WEIMAR_COLOUR_CONFIG } from './lib/colour_rev_config_weimar.mjs';
 import {
   CME_META,
   buildCmeQuizSections,
@@ -48,6 +49,10 @@ import {
   COLD_WAR_META,
   buildColdWarQuizSections,
 } from './lib/kdp_book_cold_war.mjs';
+import {
+  WEIMAR_META,
+  buildWeimarQuizSections,
+} from './lib/kdp_book_weimar.mjs';
 
 const require = createRequire(import.meta.url);
 const pdfParse = require('pdf-parse');
@@ -100,6 +105,12 @@ const UNIT_REGISTRY = {
     meta: { unitId: 'edexcel_medicine', specCode: '1HI0/11', examPaper: 'Paper 1' },
     defaultOutDir: path.join('G:\\My Drive\\HistoryStep Exports\\kdp', 'medicine_colour_118p_v8'),
     buildQuiz: () => MEDICINE_COLOUR_CONFIG.buildQuizSections(),
+  },
+  weimar_nazi_germany: {
+    cfg: WEIMAR_COLOUR_CONFIG,
+    meta: WEIMAR_META,
+    defaultOutDir: path.join('G:\\My Drive\\HistoryStep Exports\\kdp', 'weimar_colour_v1'),
+    buildQuiz: () => buildWeimarQuizSections(ROOT, selectLessonRetrievalQuestions, () => '').slice(0, 4),
   },
 };
 
@@ -277,9 +288,11 @@ const REF_SLOTS = [];
   const quizEnd = quizStart + QUIZ_PAGE_COUNT - 1;
   const ansStart = quizEnd + 1;
   const ansEnd = ansStart + ANS_PAGE_COUNT - 1;
+  const examPageCount = Number(CFG.examPageCount || 2);
   const examQuickMapPg = ansEnd + 1;
   const examPracticePg = examQuickMapPg + 1;
-  const orgStart = examPracticePg + 1;
+  const examEnd = examQuickMapPg + examPageCount - 1;
+  const orgStart = examEnd + 1;
   const orgCount = CFG.fillableTimelineOrganiser.length;
   const orgEnd = orgStart + orgCount - 1;
   const postOrgSpecs = Array.isArray(CFG.extraPostOrgPages) ? CFG.extraPostOrgPages : [];
@@ -292,7 +305,7 @@ const REF_SLOTS = [];
   if (backPg !== TOTAL_PAGES) {
     throw new Error(`Page budget mismatch: computed backPg=${backPg} !== TOTAL_PAGES=${TOTAL_PAGES}`);
   }
-  globalThis.__HS_LAYOUT__ = { part2Start, part2End, quizStart, quizEnd, ansStart, ansEnd, examQuickMapPg, examPracticePg, orgStart, orgEnd, orgCount, postOrgStart, postOrgEnd, postOrgCount: postOrgSpecs.length, provPg, hubPg, backPg };
+  globalThis.__HS_LAYOUT__ = { part2Start, part2End, quizStart, quizEnd, ansStart, ansEnd, examQuickMapPg, examPracticePg, examEnd, examPageCount, orgStart, orgEnd, orgCount, postOrgStart, postOrgEnd, postOrgCount: postOrgSpecs.length, provPg, hubPg, backPg };
 }
 const L = globalThis.__HS_LAYOUT__;
 const TOPIC_REV_PG = new Map(PART1_SLOTS.filter((s) => s.topic).map((s) => [s.topic.id, s.pgNo]));
@@ -2190,6 +2203,85 @@ function buildStoryRouteSvg(rc, P) {
   </svg>`;
 }
 
+function buildStoryRoute4Svg(rc, P) {
+  const k1 = P.kt[1], k2 = P.kt[2], k3 = P.kt[3], k4 = P.kt[4];
+  const cardW = 186;
+  const cardH = 82;
+  const xsL2R = [152, 359, 566];
+  const xsR2L = [566, 359, 152];
+  const stopCard = (cx, railY, cardY, color, border, date, title, sub) => {
+    const x = cx - cardW / 2;
+    return `
+    <line x1="${cx}" y1="${cardY + cardH}" x2="${cx}" y2="${railY - 8}" stroke="${color}" stroke-width="2"/>
+    <g filter="url(#p5CardSh4)">
+      <rect x="${x}" y="${cardY}" width="${cardW}" height="${cardH}" rx="6" fill="#FFFFFF" stroke="${border}" stroke-width="1.25"/>
+      <rect x="${x}" y="${cardY}" width="${cardW}" height="19" rx="5" fill="${color}"/>
+      <rect x="${x}" y="${cardY + 13}" width="${cardW}" height="6" fill="${color}"/>
+      <text x="${cx}" y="${cardY + 13}" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="7.5" font-weight="800" fill="#FDE68A" letter-spacing="0.045em">${esc(date)}</text>
+      <text x="${cx}" y="${cardY + 37}" text-anchor="middle" font-family="Lora,serif" font-size="10.2" font-weight="700" fill="#14233C">${esc(title)}</text>
+      <text x="${cx}" y="${cardY + 53}" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="7.65" fill="#334155">${esc(sub[0] || '')}</text>
+      <text x="${cx}" y="${cardY + 67}" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="7.65" fill="#334155">${esc(sub[1] || '')}</text>
+    </g>
+    <circle cx="${cx}" cy="${railY}" r="8.2" fill="#FFFFFF" stroke="${color}" stroke-width="3.2"/>
+    <circle cx="${cx}" cy="${railY}" r="2.9" fill="${color}"/>`;
+  };
+  const trackRow = (stops, xs, railY, cardY, k) => stops.map((s, i) => stopCard(xs[i], railY, cardY, k.main, k.border, s[0], s[1], s[2])).join('');
+  return `<svg viewBox="0 0 718 716" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;display:block;">
+    <defs>
+      <filter id="p5CardSh4" x="-6%" y="-6%" width="112%" height="118%">
+        <feDropShadow dx="0" dy="1.6" stdDeviation="2.0" flood-color="#0F172A" flood-opacity="0.10"/>
+      </filter>
+    </defs>
+    <rect x="12" y="6" width="694" height="24" rx="5" fill="#14233C"/>
+    <text x="24" y="21.5" font-family="Inter,Arial,sans-serif" font-size="7.2" font-weight="800" fill="#FDE68A" letter-spacing="0.07em">4 KEY TOPICS:</text>
+    <circle cx="116" cy="18" r="4.2" fill="${k1.main}" stroke="#fff" stroke-width="1"/><text x="124" y="21.5" font-family="Inter,Arial,sans-serif" font-size="6.95" font-weight="700" fill="#FFFFFF">${esc(rc.legend[0])}</text>
+    <circle cx="264" cy="18" r="4.2" fill="${k2.main}" stroke="#fff" stroke-width="1"/><text x="272" y="21.5" font-family="Inter,Arial,sans-serif" font-size="6.95" font-weight="700" fill="#FFFFFF">${esc(rc.legend[1])}</text>
+    <circle cx="408" cy="18" r="4.2" fill="${k3.main}" stroke="#fff" stroke-width="1"/><text x="416" y="21.5" font-family="Inter,Arial,sans-serif" font-size="6.95" font-weight="700" fill="#FFFFFF">${esc(rc.legend[2])}</text>
+    <circle cx="556" cy="18" r="4.2" fill="${k4.main}" stroke="#fff" stroke-width="1"/><text x="564" y="21.5" font-family="Inter,Arial,sans-serif" font-size="6.95" font-weight="700" fill="#FFFFFF">${esc(rc.legend[3])}</text>
+
+    <rect x="12" y="40" width="694" height="146" rx="8" fill="${k1.wash}" opacity="0.72"/>
+    <rect x="12" y="204" width="694" height="146" rx="8" fill="${k2.wash}" opacity="0.72"/>
+    <rect x="12" y="368" width="694" height="146" rx="8" fill="${k3.wash}" opacity="0.72"/>
+    <rect x="12" y="532" width="694" height="146" rx="8" fill="${k4.wash}" opacity="0.72"/>
+
+    <text x="64" y="50.5" font-family="Inter,Arial,sans-serif" font-size="6.5" font-weight="800" fill="${k1.main}" letter-spacing="0.06em">${esc(rc.tracks[0])}</text>
+    <text x="654" y="214.5" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="6.5" font-weight="800" fill="${k2.main}" letter-spacing="0.06em">${esc(rc.tracks[1])}</text>
+    <text x="64" y="378.5" font-family="Inter,Arial,sans-serif" font-size="6.5" font-weight="800" fill="${k3.main}" letter-spacing="0.06em">${esc(rc.tracks[2])}</text>
+    <text x="654" y="542.5" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="6.5" font-weight="800" fill="${k4.main}" letter-spacing="0.06em">${esc(rc.tracks[3])}</text>
+
+    <path d="M 38,158 L 652,158 A 34,34 0 0 1 686,192 L 686,288 A 34,34 0 0 1 652,322 L 66,322 A 34,34 0 0 0 32,356 L 32,452 A 34,34 0 0 0 66,486 L 652,486 A 34,34 0 0 1 686,520 L 686,616 A 34,34 0 0 1 652,650 L 42,650" fill="none" stroke="#CBD5E1" stroke-width="13" stroke-linecap="round"/>
+    <path d="M 38,158 L 652,158 A 34,34 0 0 1 686,192 L 686,238" fill="none" stroke="${k1.main}" stroke-width="9.5" stroke-linecap="round"/>
+    <path d="M 686,238 L 686,288 A 34,34 0 0 1 652,322 L 66,322 A 34,34 0 0 0 32,356 L 32,402" fill="none" stroke="${k2.main}" stroke-width="9.5" stroke-linecap="round"/>
+    <path d="M 32,402 L 32,452 A 34,34 0 0 0 66,486 L 652,486 A 34,34 0 0 1 686,520 L 686,566" fill="none" stroke="${k3.main}" stroke-width="9.5" stroke-linecap="round"/>
+    <path d="M 686,566 L 686,616 A 34,34 0 0 1 652,650 L 42,650" fill="none" stroke="${k4.main}" stroke-width="9.5" stroke-linecap="round"/>
+    <path d="M 38,158 L 652,158 A 34,34 0 0 1 686,192 L 686,288 A 34,34 0 0 1 652,322 L 66,322 A 34,34 0 0 0 32,356 L 32,452 A 34,34 0 0 0 66,486 L 652,486 A 34,34 0 0 1 686,520 L 686,616 A 34,34 0 0 1 652,650 L 42,650" fill="none" stroke="#FFFFFF" stroke-width="1.6" opacity="0.45"/>
+
+    <rect x="424" y="187" width="236" height="16" rx="8" fill="#FFFBEB" stroke="#C9932F" stroke-width="1.15"/>
+    <text x="542" y="197.6" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="6.4" font-weight="800" fill="#92400E">${esc(rc.interchanges[0])}</text>
+    <rect x="58" y="351" width="256" height="16" rx="8" fill="#FFFBEB" stroke="#C9932F" stroke-width="1.15"/>
+    <text x="186" y="361.6" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="6.4" font-weight="800" fill="#92400E">${esc(rc.interchanges[1])}</text>
+    <rect x="410" y="515" width="250" height="16" rx="8" fill="#FFFBEB" stroke="#C9932F" stroke-width="1.15"/>
+    <text x="535" y="525.6" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="6.4" font-weight="800" fill="#92400E">${esc(rc.interchanges[2])}</text>
+
+    <g filter="url(#p5CardSh4)">
+      <rect x="14" y="146" width="42" height="24" rx="12" fill="#14233C" stroke="#C9932F" stroke-width="1.8"/>
+      <text x="35" y="160.8" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="6.7" font-weight="800" fill="#FDE68A">${esc(rc.startLabel)}</text>
+    </g>
+    <g filter="url(#p5CardSh4)">
+      <rect x="14" y="635" width="58" height="30" rx="15" fill="#14233C" stroke="#C9932F" stroke-width="2.1"/>
+      <text x="43" y="648.4" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="6.8" font-weight="800" fill="#FDE68A">${esc(rc.endTop)}</text>
+      <text x="43" y="658.2" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="5.6" font-weight="700" fill="#FFFFFF">${esc(rc.endSub)}</text>
+    </g>
+
+    ${trackRow(rc.stops.slice(0, 3), xsL2R, 158, 56, k1)}
+    ${trackRow(rc.stops.slice(3, 6), xsR2L, 322, 220, k2)}
+    ${trackRow(rc.stops.slice(6, 9), xsL2R, 486, 384, k3)}
+    ${trackRow(rc.stops.slice(9, 12), xsR2L, 650, 548, k4)}
+
+    <text x="359" y="704" text-anchor="middle" font-family="Lora,serif" font-style="italic" font-size="8.0" fill="#475569">${esc(rc.footnote)}</text>
+  </svg>`;
+}
+
 function buildFiveEraMindMapSvg(mm, P) {
   const eraPetal = (x, y, w, h, { color, wash, border, title, dates, pages, change, limit }) => `
   <g filter="url(#p5MmSh)">
@@ -2302,9 +2394,10 @@ function renderPage5Roadmap() {
   const ktNums = [...new Set(EXAMINED_TOPICS.map((t) => t.ktNum))].sort((a, b) => a - b);
   const isDense = ktNums.length > 3;
   const hasStoryRoute = Boolean(CFG.p5StoryRoute);
+  const hasStoryRoute4 = Boolean(CFG.p5StoryRoute4);
   const hasMindMap = Boolean(CFG.p5MindMap);
-  const hdrAccent = hasMindMap ? COVER_ACCENT : P.navy;
-  const c = runningChrome(5, '<b>Big Picture &amp; Quiz Scoreboard</b>', hasStoryRoute ? '12 Key Stops' : (hasMindMap ? '5 Eras · 1 Map' : `${ktNums.length} ${isDense ? 'Eras' : 'Key Topics'}`), hdrAccent);
+  const hdrAccent = hasMindMap ? COVER_ACCENT : (hasStoryRoute4 ? COVER_ACCENT : P.navy);
+  const c = runningChrome(5, '<b>Big Picture &amp; Quiz Scoreboard</b>', (hasStoryRoute || hasStoryRoute4) ? '12 Key Stops' : (hasMindMap ? '5 Eras · 1 Map' : `${ktNums.length} ${isDense ? 'Eras' : 'Key Topics'}`), hdrAccent);
 
   let stageHtml = '';
   let kickerTxt = 'Big-Picture Overview · Turning Points, Continuity & Score Tracker';
@@ -2313,6 +2406,11 @@ function renderPage5Roadmap() {
   if (hasStoryRoute) {
     stageHtml = `<div class="viz-stage">${buildStoryRouteSvg(CFG.p5StoryRoute, P)}</div>`;
     kickerTxt = CFG.p5StoryRoute.kicker || 'Big-Picture Story Route · 12 Key Stops';
+    pillBig = '12';
+    pillSub = 'KEY STOPS';
+  } else if (hasStoryRoute4) {
+    stageHtml = `<div class="viz-stage">${buildStoryRoute4Svg(CFG.p5StoryRoute4, P)}</div>`;
+    kickerTxt = CFG.p5StoryRoute4.kicker || 'Big-Picture Story Route · 12 Key Stops';
     pillBig = '12';
     pillSub = 'KEY STOPS';
   } else if (hasMindMap) {
@@ -2464,7 +2562,7 @@ async function renderVisualTopicPage(t, pgNo, opts = {}) {
     <div class="vj-col b"><h4>${esc(povLabels[1])}</h4><ul>${t.pov[1].map((x) => `<li>${md(x)}</li>`).join('')}</ul></div>
     <div class="vj-v">
       <div class="vv-k">&#9733; ${esc(jd.badge || 'Verdict')}</div>
-      <div class="vv-h">${esc(jd.headline || recap.hookQuestion)}</div>
+      <div class="vv-h">${esc(CFG.applyRecapPatchesToVerdict && Array.isArray(CFG.recapPatches) ? CFG.recapPatches.reduce((a, [re, rep]) => a.replace(re, rep), String(jd.headline || recap.hookQuestion)) : (jd.headline || recap.hookQuestion))}</div>
       ${jd.sub ? `<div class="vv-s">${esc(jd.sub)}</div>` : ''}
       ${jd.counter ? `<div class="vv-c"><b>Or argue:</b> ${esc(jd.counter)}</div>` : ''}
     </div>
@@ -2515,7 +2613,7 @@ async function renderVisualTopicPage(t, pgNo, opts = {}) {
     <div class="vj-to-v" aria-hidden="true"><svg viewBox="0 0 10 14" width="8" height="11"><path d="M1.5 1.5 L8.5 7 L1.5 12.5 Z" fill="#14233C"/></svg></div>
     <div class="vj-v">
       <div class="vv-k">&#9733; EXAM VERDICT &bull; ${esc(String(jd.badge || 'Verdict').replace(/^Verdict\s*[•·]\s*/i, ''))}</div>
-      <div class="vv-h">${esc(jd.headline || recap.hookQuestion)}</div>
+      <div class="vv-h">${esc(CFG.applyRecapPatchesToVerdict && Array.isArray(CFG.recapPatches) ? CFG.recapPatches.reduce((a, [re, rep]) => a.replace(re, rep), String(jd.headline || recap.hookQuestion)) : (jd.headline || recap.hookQuestion))}</div>
       ${jd.sub ? `<div class="vv-s">${esc(jd.sub)}</div>` : ''}
       ${jd.counter ? `<div class="vv-c"><b>Or argue:</b> ${esc(jd.counter)}</div>` : ''}
     </div>
@@ -3161,7 +3259,7 @@ function renderQuizAndCompactKeys(quizSections4) {
 
 async function renderPages72And73Exam() {
   if (typeof CFG.renderExamPages === 'function') {
-    return await CFG.renderExamPages({ esc, md, runningChrome, P, CFG, TOTAL_PAGES, L, PAPER_PRESET, edgeStripHtml, makeLessonQrHtml });
+    return await CFG.renderExamPages({ esc, md, runningChrome, P, CFG, TOTAL_PAGES, L, PAPER_PRESET, edgeStripHtml, makeLessonQrHtml, loadImageUri, makeSourceQrHtml, makeQrSvg, TOPIC_REV_PG, MAP_PG_BY_NUM });
   }
   const eqm = CFG.examQuickMap;
   const startersByIdx = [
@@ -4332,9 +4430,9 @@ async function main() {
           if (!im.complete || im.naturalWidth === 0) brokenImgs.push({ pg, alt: im.alt });
         });
 
-        // Strict zero-crop check on Part 1 hero visuals & interleaved Atlas maps!
-        if (kind === 'visual-rev' || kind === 'atlas-map') {
-          s.querySelectorAll('.vr-fig img, .atlas-fig img, .atlas-land-fig img, .atlas-photo img').forEach((im) => {
+        // Strict zero-crop check on Part 1 hero visuals, interleaved Atlas maps & Exam stimulus/model plates!
+        if (['visual-rev', 'atlas-map', 'exam-stimulus', 'exam-model'].includes(kind)) {
+          s.querySelectorAll('.vr-fig img, .atlas-fig img, .atlas-land-fig img, .atlas-photo img, .ex-stim-fig img').forEach((im) => {
             const fit = getComputedStyle(im).objectFit;
             const r = im.getBoundingClientRect();
             const natRatio = im.naturalWidth / im.naturalHeight;
@@ -4365,7 +4463,7 @@ async function main() {
           if (lbl) blurtFontChecks.push({ pg, lblFs: parseFloat(getComputedStyle(lbl).fontSize), h2Fs: rh2 ? parseFloat(getComputedStyle(rh2).fontSize) : 0 });
         }
 
-        // Strict bottom gap check across ALL interior pages! (Tightened to <= 60px for .c-inner custom-focus pages)
+        // Strict bottom gap check across ALL interior pages! (Tightened to <= 60px for .c-inner custom-focus/exam pages)
         if (!['title', 'visual-rev'].includes(kind)) {
           const footer = s.querySelector('.run-foot');
           const body = s.querySelector('.page-body, .p2-body, .bl-body, .rk-body, .c-inner');
@@ -4377,12 +4475,12 @@ async function main() {
               if (r.height > 0 && r.bottom > maxBot) maxBot = r.bottom;
             }
             const gap = Math.round(footer.getBoundingClientRect().top - maxBot);
-            const maxAllowed = auditCfg.isThemeC && kind === 'custom-focus' ? 60 : 85;
+            const maxAllowed = auditCfg.isThemeC && ['custom-focus', 'exam-stimulus', 'exam-model'].includes(kind) ? 60 : 85;
             if (gap > maxAllowed) largeGaps.push({ pg, kind, gap });
           }
         }
         // Permanent hard-fail inter-child vertical gap lock (prevents hidden margin-top:auto canyons!)
-        if (['copyright', 'contents', 'roadmap', 'exam-quick-map', 'exam-practice-bank', 'digital-hub', 'edition-details', 'custom-focus'].includes(kind)) {
+        if (['copyright', 'contents', 'roadmap', 'exam-quick-map', 'exam-practice-bank', 'exam-stimulus', 'exam-model', 'digital-hub', 'edition-details', 'custom-focus'].includes(kind)) {
           const cont = s.querySelector('.c-inner, .page-body');
           if (cont) {
             const kids = [...cont.children].filter((ch) => {
@@ -4524,19 +4622,26 @@ async function main() {
       if (q.pips || /▸/.test(q.q) || /▸/.test(q.a)) pipHits++;
     }));
 
-    // Gate 6: Zero topic overlap between p.73 Knowledge Practice Stems & unseen mocks
+    // Gate 6: Zero topic overlap between Knowledge Practice Stems & unseen mocks
     const stripCmdPrefix = (str) => String(str || '')
       .toLowerCase()
       .replace(/^explain one consequence of (the )?/i, '')
       .replace(/^write a narrative account analysing the key events (leading to |of |in )?(the )?/i, '')
       .replace(/^explain the importance of (the )?/i, '')
       .replace(/^describe one feature of (the )?/i, '')
-      .replace(/^how useful are sources a and b for an enquiry into (the )?/i, '')
+      .replace(/^give two things you can infer from source [abc] about (the )?/i, '')
+      .replace(/^explain why (the )?/i, '')
+      .replace(/^how useful are sources [abc] and [abc] for an enquiry into (the )?/i, '')
+      .replace(/^study interpretations 1 and 2\.?\s*they give different views about (the )?/i, '')
+      .replace(/^suggest one reason why interpretations 1 and 2 give different views about (the )?/i, '')
+      .replace(/^how far do you agree with interpretation [12] about (the )?/i, '')
       .replace(/^how could you follow up source [ab] to find out more about (the )?/i, '')
+      .replace(/\s*what is the main difference between these views\??/i, '')
+      .replace(/\s*in the years\s*/gi, ' ')
       .replace(/[^\w\s]/g, ' ')
       .replace(/\s+/g, ' ')
       .trim();
-    const stopW = new Set(['the','of','to','in','for','and','a','an','from','leading','key','events','relations','between','israel','egypt','palestine','middle','east','conflict','war','years']);
+    const stopW = new Set(['the','of','to','in','for','and','a','an','from','leading','key','events','relations','between','israel','egypt','palestine','middle','east','conflict','war','years','policies','towards','germany','german']);
     const tokSet = (s) => new Set(stripCmdPrefix(s).split(' ').filter((w) => w.length >= 3 && !stopW.has(w)));
     const unitMocks = mockPresetsAll[CFG.unitId] || [];
     const mockStems = unitMocks.flatMap((m) => (m.questions || []).map((q) => String(q.stem || '')));
