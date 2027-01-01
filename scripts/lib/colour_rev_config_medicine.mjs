@@ -1,8 +1,8 @@
 /**
  * scripts/lib/colour_rev_config_medicine.mjs
  *
- * Per-unit editorial config (~15% data layer) for the HistoryStep 118-page
- * Full-Colour 8.5 × 11 in (Standard Color) Visual Revision Guide & Active Recall Book (v5 · Design C / Option B+):
+ * Per-unit editorial config (~15% data layer) for the HistoryStep 128-page
+ * Full-Colour 8.5 × 11 in (Standard Color) Visual Revision Guide & Active Recall Book (v10 · Design C / Option B+):
  *
  *   Medicine in Britain, c1250–present & The British sector of the Western Front, 1914–18
  *   (`edexcel_medicine`)
@@ -109,36 +109,61 @@ function renderMedicinePage5Roadmap({ esc, runningChrome, P, CFG, edgeStripHtml 
 }
 
 // =========================================================================
-// CUSTOM PAPER 1 EXAM QUICK-MAP (p. 106) & FRESH PRACTICE STEMS (p. 107)
+// PAPER 1 EXAM MASTERCLASS: QUICK-MAP, MOCK PAPER & 7 COLOUR MODELS (pp. 108–119)
 // =========================================================================
-async function renderMedicineExamPages({ esc, runningChrome, P, CFG, L, edgeStripHtml, makeLessonQrHtml }) {
-  const c106 = runningChrome(L.examQuickMapPg, '<b>Paper 1 Exam Quick-Map</b>', 'For Edexcel 1HI0/11 (2026+)', P.kt[3].main);
-  const p108Qr = makeLessonQrHtml ? await makeLessonQrHtml('', { label: 'EXAM HUB', idSuffix: `p${L.examQuickMapPg}-hub` }) : '';
+const MED_HL_LEGEND = (items) => `
+  <div class="wm-legend">
+    ${items.map(([cls, lbl]) => `<span class="wm-leg-item"><i class="wm-swatch ${cls}"></i>${lbl}</span>`).join('')}
+  </div>`;
+
+async function renderMedicineExamPages({ esc, runningChrome, P, CFG, L, edgeStripHtml, makeLessonQrHtml, loadImageUri }) {
+  const pages = [];
+  const pQuick = L.examQuickMapPg; // 108 (V)
+  const pSecA = pQuick + 1;        // 109 (R)
+  const pSecB = pSecA + 1;         // 110 (V)
+  const pQ1 = pSecB + 1;           // 111 (R)
+  const pQ2a = pQ1 + 1;            // 112 (V)
+  const pQ2b = pQ2a + 1;           // 113 (R)
+  const pQ3 = pQ2b + 1;            // 114 (V)
+  const pQ4 = pQ3 + 1;             // 115 (R)
+  const pQ5a = pQ4 + 1;            // 116 (V)
+  const pQ5b = pQ5a + 1;           // 117 (R)
+  const pQ6a = pQ5b + 1;           // 118 (V)
+  const pQ6b = pQ6a + 1;           // 119 (R)
+  const pOrgStart = L.orgStart;    // 120
+  const pOrgEnd = L.orgEnd;        // 124
+  const pArch = L.postOrgStart;    // 125
+
+  // -----------------------------------------------------------------------
+  // p. 108 (V): Paper 1 Exam Quick-Map, Formulas & Top Traps
+  // -----------------------------------------------------------------------
+  const c108 = runningChrome(pQuick, '<b>Paper 1 Exam Quick-Map</b>', 'For Edexcel 1HI0/11 (2026+)', P.kt[3].main);
+  const q108 = makeLessonQrHtml ? await makeLessonQrHtml('', { label: 'EXAM HUB', idSuffix: `p${pQuick}-hub` }) : '';
   const qRows = [
-    ['Q1(a) & Q1(b)', 'Section A · 2 + 2 = 4m · ~5m', 5, 'Describe one feature of [topic A]. / Describe one feature of [topic B].', '1 valid feature + 1 specific supporting detail (date/fact/place) per item. Two completely separate features!', 'Never blend Q1a and Q1b into one essay or copy vague generalities.', '“One feature of… was… For example, …”'],
-    ['Q2(a) Utility', 'Section A · 8 marks · ~12m', 5, 'How useful are Sources A and B for an enquiry into…?', 'Judge BOTH sources: content quote + accurate own knowledge + NOP provenance (nature, origin, purpose) — what it shows AND its limits.', 'Do not say “biased = useless”. Every source has some utility.', '“Source A is useful because… However, its purpose as…”'],
-    ['Q2(b) Follow-Up', 'Section A · 4 marks · ~6m', 5, 'How could you follow up Source A/B to find out more about…?', '4 sharp lines: (1) Detail from content, (2) Enquiry question linked to stem, (3) Specific real archive/record, (4) What data inside answers Q2.', 'Never write generic “RAMC records”, “diary”, or “Google/interview”.', '“I would check RAMC War Diaries at The National Archives…”'],
-    ['Q3 Comparison', 'Section B · 4 marks · ~6m', 1, 'Explain one way in which [X] in period 1 was similar to / different from period 2.', 'ONE explained similarity OR difference backed by exact facts from BOTH named periods.', 'Describing both periods separately with zero explicit link caps at 2/4.', '“One similarity was… In c1250–c1500… Similarly, in c1500–c1700…”'],
-    ['Q4 Explain Why', 'Section B · 12 marks · ~18m', 3, 'Explain why [change / continuity] in period… (2 bullets)', '3 developed PEEL paragraphs (3+ aspects required past 8/12) + exact dates + explicit link back to the exact stem words.', 'Sticking only to the 2 bullet prompts caps your mark at 8/12.', '“Another decisive reason was… This meant that…”'],
-    ['Q5 OR Q6', 'Section B · 16 + 4 SPaG · ~30m', 4, '[Statement.] How far do you agree? (Pick ONE)', 'Balanced intro verdict + 3 distinct aspects (for & against) + sustained criteria + weighed conclusion. Keep SPaG & specialist terms crisp (+4m).', 'Never answer both Q5 and Q6. Avoid sitting on the fence with zero judgement.', '“While X mattered greatly, Y was more decisive because…”'],
+    ['Q1(a) & Q1(b)', 'Section A · 2 + 2 = 4m · ~5m', 5, 'Describe one feature of [topic A]. / Describe one feature of [topic B].', '1 valid feature + 1 specific supporting detail (date/fact/place) per item. Two completely separate features!', 'Never blend Q1a and Q1b into one essay or write vague generalities.', '“One feature of… was… For example, …”'],
+    ['Q2(a) Utility', 'Section A · 8 marks · ~12m', 5, 'How useful are Sources A and B for an enquiry into…?', 'Judge BOTH sources separately: content quote + accurate own knowledge + NOP provenance (nature, origin, purpose) — strengths AND limits.', 'Do not say “biased = useless” or compare A vs B. Every source has utility.', '“Source A is useful for showing… However, its purpose as…”'],
+    ['Q2(b) Follow-Up', 'Section A · 4 marks · ~7m', 5, 'How could you follow up Source A/B to find out more about…?', '4 sharp lines: (1) Detail from content, (2) Enquiry question linked to stem, (3) Specific real archive/record, (4) What data inside answers Q2.', 'Never write generic “RAMC records”, “diary”, or “Google/interview”.', '“RAMC War Diaries at The National Archives (WO 95)…”'],
+    ['Q3 Comparison', 'Section B · 4 marks · ~6m', 1, 'Explain one way in which [X] in period 1 was similar to / different from period 2.', 'ONE explained similarity OR difference backed by exact dated facts from BOTH named periods.', 'Describing both periods separately with zero explicit link caps at 2/4.', '“One similarity was… In c1250–c1500… Similarly, in c1500–c1700…”'],
+    ['Q4 Explain Why', 'Section B · 12 marks · ~18m', 3, 'Explain why [change / continuity] in period… (2 bullets)', '3 developed PEEL paragraphs (3+ aspects required past 8/12) + exact dates + explicit link back to the exact stem words.', 'Sticking only to the 2 bullet prompts caps your mark at 8/12.', '“A third decisive reason was… Therefore, this caused…”'],
+    ['Q5 OR Q6', 'Section B · 16 + 4 SPaG · ~27m', 4, '[Statement.] How far do you agree? (Pick ONE only)', 'Balanced intro verdict + 3 distinct aspects (for & against) + sustained criteria + weighed conclusion. Keep SPaG & specialist terms crisp (+4m).', 'Never answer both Q5 and Q6. Avoid sitting on the fence with zero judgement.', '“While X mattered greatly, Y was more decisive overall because…”'],
   ];
 
-  const p106 = `
-  <section class="page ${c106.sideCls} cf-page" data-page="${L.examQuickMapPg}" data-kind="exam-quick-map" style="--c:${P.kt[3].main};">
+  pages.push(`
+  <section class="page ${c108.sideCls} cf-page" data-page="${pQuick}" data-kind="exam-quick-map" style="--c:${P.kt[3].main};">
     <header class="vh" style="--c:${P.kt[3].main};">
       <div class="vh-main">
-        <div class="vh-kt">2026+ Revised Specification Snapshot &middot; Section A + Section B</div>
+        <div class="vh-kt">Paper 1 Exam Masterclass &middot; 1 Hour 20 Minutes &middot; 52 Marks (48 + 4 SPaG)</div>
         <h1>Paper 1 Quick-Map, Formulas &amp; Top Traps</h1>
-        <div class="vh-q">1 hr 20 mins (80 mins) &middot; 52 marks total (48 + 4 SPaG on Q5/Q6 only) &middot; Western Front (16 marks) + Thematic (32 marks + 4 SPaG)</div>
+        <div class="vh-q">Section A Western Front (16 marks) + Section B Thematic Study (32 marks + 4 SPaG on Q5/Q6 only) &mdash; Mock Paper pp. ${pSecA}–${pSecB} &middot; Models pp. ${pQ1}–${pQ6b}.</div>
       </div>
       <div class="vh-hub">
         <div class="vh-num-pill"><b>P1</b><span>80 MINS</span></div>
-        ${p108Qr}
+        ${q108}
       </div>
     </header>
     <div class="c-body-wrap">
       ${edgeStripHtml ? edgeStripHtml(P.kt[3].main) : ''}
-      <div class="c-inner" style="gap:9px;">
+      <div class="c-inner wng-ex-inner" style="gap:7.5px;">
         <div class="med-qmap-list">
           ${qRows.map(([code, meta, ktN, stem, formula, trap, starter]) => {
             const k = P.kt[ktN];
@@ -155,70 +180,800 @@ async function renderMedicineExamPages({ esc, runningChrome, P, CFG, L, edgeStri
           }).join('')}
         </div>
 
-        <div class="c-navy-bar">
-          <div class="cnb-k">&#9733; Fast SPaG Check (+4 Marks on Q5 or Q6 Only)</div>
-          <div class="cnb-b">Punctuate sentences cleanly, spell specialist terms right (<i>miasma, variolation, anaesthetic, antiseptic, sulphonamide, debridement, Thomas splint, phosgene</i>), and name periods accurately: <b>c1250–c1500 &middot; c1500–c1700 &middot; c1700–c1900 &middot; c1900–present</b>.</div>
+        <div class="med-time-bar">
+          <div style="width:7%;background:#475569;">Q1 · 5m</div>
+          <div style="width:15%;background:${P.kt[5].main};">Q2a · 12m</div>
+          <div style="width:9%;background:#5A7247;">Q2b · 7m</div>
+          <div style="width:8%;background:${P.kt[1].main};">Q3 · 6m</div>
+          <div style="width:22%;background:${P.kt[3].main};">Q4 Explain Why · 18m</div>
+          <div style="width:33%;background:${P.kt[4].main};">Q5 OR Q6 (+4 SPaG) · 27m</div>
+          <div style="width:6%;background:#B45309;">5m</div>
         </div>
-        ${c106.ftr}
+
+        <div class="c-navy-bar" style="padding:8px 12px;">
+          <div class="cnb-k">&#9733; Next 11 Pages (pp. ${pSecA}–${pQ6b}) &amp; Fast SPaG Check (+4 Marks on Q5 or Q6 Only)</div>
+          <div class="cnb-b">Attempt our full <b>Paper 1 Mock Exam Paper</b> in your own exercise book (<b>pp. ${pSecA}–${pSecB}</b>), then study all <b>7 colour-annotated Grade 8–9 models</b> (<b>pp. ${pQ1}–${pQ6b}</b>). Proofread specialist spellings (<i>miasma, variolation, anaesthetic, antiseptic, sulphonamide, debridement, phosgene</i>) and exact eras: <b>c1250–c1500 &middot; c1500–c1700 &middot; c1700–c1900 &middot; c1900–present</b>.</div>
+        </div>
+        ${c108.ftr}
       </div>
     </div>
-  </section>`;
+  </section>`);
 
-  const c107 = runningChrome(L.examPracticePg, '<b>Fresh Paper 1 Practice Stems</b>', 'Try in Your Exercise Book', P.kt[4].main);
-  const p109Qr = makeLessonQrHtml ? await makeLessonQrHtml('', { label: 'MOCK REVIEW', idSuffix: `p${L.examPracticePg}-hub` }) : '';
-  const grps = CFG.examPracticeBank.map((g) => `
-    <div class="med-epb-grp">
-      <div class="med-epb-gh"><span>${esc(g.group)}</span><span>TIMED</span></div>
-      ${g.items.map((it, ii) => {
-        const k = P.kt[it.ktNum || ((ii % 5) + 1)];
-        return `
-        <div class="med-epb-row" style="--c:${k.main};">
-          <div class="epb-tag">${esc(it.q)}</div>
-          <div>
-            <div class="med-epb-stem">${esc(it.stem)}</div>
-            ${it.bullets ? `<ul class="med-epb-bul"><li>You may use the following in your answer: <b>${esc(it.bullets[0])}</b></li><li><b>${esc(it.bullets[1])}</b></li><li>You must also use information of your own.</li></ul>` : ''}
-          </div>
-          <div class="epb-mks">[${esc(it.marks)}]</div>
-        </div>`;
-      }).join('')}
-    </div>`).join('');
-
-  const p107 = `
-  <section class="page ${c107.sideCls} cf-page" data-page="${L.examPracticePg}" data-kind="exam-practice-bank" style="--c:${P.kt[4].main};">
-    <header class="vh" style="--c:${P.kt[4].main};">
+  // -----------------------------------------------------------------------
+  // p. 109 (R): Mock Exam Paper — Section A (Western Front, 1914–18) w/ Sources A & B
+  // -----------------------------------------------------------------------
+  const srcAPath = 'images/cheshire_regiment_trench_opt.jpg';
+  const { uri: srcAUri } = await loadImageUri(srcAPath, {
+    maxWidth: 1000, maxHeight: 720, pageNo: pSecA, role: 'Paper 1 Mock Exam Paper — Source A (July 1916)',
+  });
+  const c109 = runningChrome(pSecA, '<b>Paper 1 Mock Exam Paper</b>', 'Section A · Western Front', P.kt[5].main);
+  pages.push(`
+  <section class="page ${c109.sideCls} cf-page" data-page="${pSecA}" data-kind="exam-stimulus" style="--c:${P.kt[5].main};">
+    <header class="vh" style="--c:${P.kt[5].main};">
       <div class="vh-main">
-        <div class="vh-kt">8 Fresh Spec-Locked Stems &middot; Zero Blank Lines &middot; Zero Mock Repeats</div>
-        <h1>Try These in Your Exercise Book</h1>
-        <div class="vh-q">Write timed answers on lined paper without peeking at Part 1 — fresh stems with zero repeats of recent June 2024–26 papers.</div>
+        <div class="vh-kt">Full Paper 1 Mock Exam &middot; 1 Hour 20 Minutes &middot; 52 Marks (48 + 4 SPaG)</div>
+        <h1>Mock Exam Paper: Section A</h1>
+        <div class="vh-q">British Sector of the Western Front, 1914–18 &middot; Attempt Q1(a)–Q2(b) in your own exercise book (~25 mins) &middot; Models pp. ${pQ1}–${pQ2b}.</div>
       </div>
       <div class="vh-hub">
-        <div class="vh-num-pill"><b>8</b><span>STEMS</span></div>
-        ${p109Qr}
+        <div class="vh-num-pill" style="min-width:78px;"><b style="font-size:11.5px;letter-spacing:0.04em;">SECTION A</b><span>16 MARKS</span></div>
+      </div>
+    </header>
+    <div class="c-body-wrap">
+      ${edgeStripHtml ? edgeStripHtml(P.kt[5].main) : ''}
+      <div class="c-inner wng-ex-inner" style="gap:11px;">
+        <div class="med-sec-lbl" style="color:${P.kt[5].main};margin-bottom:-4px;">Sources A &amp; B &mdash; For Use With Questions 2(a) and 2(b)</div>
+        <div class="wng-duo-stim">
+          <figure class="wng-src-card ex-stim-fig" style="--c:${P.kt[5].main};margin:0;padding:10px 12px;display:flex;flex-direction:column;">
+            <div class="wng-src-tag">SOURCE A &middot; CONTEMPORARY PHOTOGRAPH</div>
+            <div class="wng-src-prov">Official British War Office photograph by Lt Ernest Brooks showing soldiers of the 1st Battalion, Cheshire Regiment in a captured trench at Ovillers-la-Boisselle, Battle of the Somme, July 1916.</div>
+            <div class="wng-stim-img-wrap" style="height:248px;"><img src="${srcAUri}" alt="Soldiers of the 1st Battalion Cheshire Regiment in a captured Somme trench with sentry and resting troops, July 1916" style="max-height:238px;"></div>
+            <div class="med-stim-cap">Notice the sentry in his Brodie steel helmet, timber-lined dugout wall, narrow duckboard walkway, and comrades resting in heavy coats.</div>
+          </figure>
+          <div class="wng-src-card" style="--c:${P.kt[3].main};padding:10px 13px;display:flex;flex-direction:column;justify-content:flex-start;">
+            <div class="wng-src-tag" style="color:${P.kt[3].main};">SOURCE B &middot; BATTALION STANDING ORDERS</div>
+            <div class="wng-src-prov">From 2nd Battalion Routine Standing Orders on the Prevention of Trench Foot, December 1915 (The National Archives, Kew).</div>
+            <blockquote class="med-srcb-quote">
+              <p>&ldquo;1. Every man before entering the frontline trenches must grease his feet thoroughly with whale oil provided at company stores.</p>
+              <p>2. Company commanders will ensure that every soldier carries two pairs of dry socks in his haversack. A dry pair must be put on every twelve hours, and the wet pair dried around the neck inside the tunic.</p>
+              <p>3. Platoon officers will hold a daily foot inspection in the firebays. Every soldier will remove his boots and puttees in the presence of an officer or NCO, rub his feet with oil, and rub his comrade&rsquo;s feet. Any officer whose platoon reports preventable cases of trench foot will be required to explain why disciplinary standing orders were neglected.&rdquo;</p>
+            </blockquote>
+          </div>
+        </div>
+
+        <div class="med-sec-lbl" style="color:${P.navy};margin-bottom:-4px;">Section A Questions &mdash; Answer ALL Four Questions in Your Exercise Book</div>
+        <div class="wng-q3-list med-seca-list">
+          <div class="wng-q3-row med-q-row" style="border-left-color:${P.kt[5].main};">
+            <b>Q1(a)</b>
+            <div><span>Describe one feature of <b>the evacuation of casualties from the frontline Regimental Aid Post</b>.</span><small>Give one clear feature plus one exact supporting historical detail.</small></div>
+            <em>2 marks &middot; ~2 min<br>Model p. ${pQ1}</em>
+          </div>
+          <div class="wng-q3-row med-q-row" style="border-left-color:${P.kt[5].main};">
+            <b>Q1(b)</b>
+            <div><span>Describe one feature of <b>the underground hospital at Arras</b>.</span><small>Keep this completely separate from Q1(a) &mdash; 1 feature + 1 specific detail.</small></div>
+            <em>2 marks &middot; ~3 min<br>Model p. ${pQ1}</em>
+          </div>
+          <div class="wng-q3-row med-q-row" style="border-left-color:${P.kt[3].main};">
+            <b>Q2(a)</b>
+            <div><span>How useful are Sources A and B for an enquiry into <b>the effects of the trench environment on soldiers&rsquo; health</b>? Explain your answer, using Sources A and B and your knowledge of the historical context.</span><small>Judge Source A and Source B separately on content, contextual knowledge, and NOP provenance.</small></div>
+            <em>8 marks &middot; ~12 min<br>Model p. ${pQ2a}</em>
+          </div>
+          <div class="wng-q3-row med-q-row" style="border-left-color:${P.kt[4].main};">
+            <b>Q2(b)</b>
+            <div><span>How could you follow up Source B to find out more about <b>methods used to prevent trench foot</b>? In your answer, give the detail you would follow up, the question you would ask, the type of source you could use, and how this might help.</span><small>Use the exact 4-step template and name a genuine Western Front archive (Archive Bank p. ${pArch}).</small></div>
+            <em>4 marks &middot; ~7 min<br>Model p. ${pQ2b}</em>
+          </div>
+        </div>
+
+        <div class="wng-ex-note" style="padding:10px 14px;font-size:10.0px;">
+          <b>Continue on Page ${pSecB} &rarr;</b> Turn over for Section B (Medicine in Britain, c1250–present: Q3, Q4, and EITHER Q5 OR Q6), then compare your timed exercise-book answers with our <b>7 colour-annotated Grade 8–9 models</b> on <b>pp. ${pQ1}–${pQ6b}</b>.
+        </div>
+        ${c109.ftr}
+      </div>
+    </div>
+  </section>`);
+
+  // -----------------------------------------------------------------------
+  // p. 110 (V): Mock Exam Paper — Section B (Medicine in Britain, c1250–present)
+  // -----------------------------------------------------------------------
+  const c110 = runningChrome(pSecB, '<b>Paper 1 Mock Exam Paper</b>', 'Section B · Medicine in Britain', P.kt[3].main);
+  pages.push(`
+  <section class="page ${c110.sideCls} cf-page" data-page="${pSecB}" data-kind="exam-stimulus" style="--c:${P.kt[3].main};">
+    <header class="vh" style="--c:${P.kt[3].main};">
+      <div class="vh-main">
+        <div class="vh-kt">Full Paper 1 Mock Exam (Continued) &middot; Thematic Study, c1250–present</div>
+        <h1>Mock Exam Paper: Section B</h1>
+        <div class="vh-q">Attempt Q3, Q4, and EITHER Q5 OR Q6 in your own exercise book (~55 mins; 80 mins / 52 marks full paper) &middot; Models pp. ${pQ3}–${pQ6b}.</div>
+      </div>
+      <div class="vh-hub">
+        <div class="vh-num-pill" style="min-width:78px;"><b style="font-size:11.5px;letter-spacing:0.04em;">SECTION B</b><span>32+4 MARKS</span></div>
+      </div>
+    </header>
+    <div class="c-body-wrap">
+      ${edgeStripHtml ? edgeStripHtml(P.kt[3].main) : ''}
+      <div class="c-inner wng-ex-inner med-secb-inner" style="gap:13px;">
+        <div class="wng-stem-box" style="--c:${P.kt[1].main};padding:13px 16px;">
+          <div class="wng-stem-top"><span class="wng-qpill" style="background:${P.kt[1].main};">Q3 · COMPARE</span><span class="wng-qmeta">4 marks &middot; ~6 mins &middot; Worked Model on p. ${pQ3}</span></div>
+          <p class="wng-stem-txt">Explain one way in which <b>ideas about the causes of disease in the period c1500–c1700</b> were similar to <b>ideas about the causes of disease in the period c1250–c1500</b>.</p>
+          <p class="wng-stem-sub">Write one clearly explained similarity backed by specific dated evidence from <b>both</b> named periods.</p>
+        </div>
+
+        <div class="wng-stem-box" style="--c:${P.kt[3].main};padding:13px 16px;">
+          <div class="wng-stem-top"><span class="wng-qpill" style="background:${P.kt[3].main};">Q4 · EXPLAIN WHY</span><span class="wng-qmeta">12 marks &middot; ~18 mins &middot; Worked Model on p. ${pQ4}</span></div>
+          <p class="wng-stem-txt">Explain why <b>there were rapid improvements in surgery in the period c1700–c1900</b>.</p>
+          <div class="wng-bul-box" style="margin-top:6px;">
+            <span>You may use the following in your answer:</span>
+            <ul>
+              <li>chloroform (1847)</li>
+              <li>carbolic acid (1865)</li>
+            </ul>
+            <small>You <b>must</b> also use information of your own.</small>
+          </div>
+        </div>
+
+        <div class="wng-stem-box wng-q2-wrap" style="--c:${P.kt[4].main};gap:11px;padding:13px 16px;flex:1 1 auto;justify-content:space-between;">
+          <div class="wng-q2-rule">ANSWER <b>EITHER</b> QUESTION 5 <b>OR</b> QUESTION 6 &mdash; NEVER BOTH! &middot; 16 + 4 SPaG MARKS &middot; ~27 MINS + 5 MIN CHECK</div>
+
+          <div class="wng-q2-opt">
+            <div class="wng-stem-top"><span class="wng-qpill" style="background:${P.kt[3].main};">Q5 · ESSAY</span><span class="wng-qmeta">16 + 4 SPaG &middot; Facing Model Spread on pp. ${pQ5a}–${pQ5b}</span></div>
+            <p class="wng-stem-txt">&lsquo;The work of John Snow was the most important factor in improving public health in the period c1700–c1900.&rsquo; How far do you agree? Explain your answer.</p>
+            <div class="wng-bul-box">
+              <span>You may use the following in your answer:</span>
+              <ul>
+                <li>the Broad Street pump (1854)</li>
+                <li>the Public Health Act (1875)</li>
+              </ul>
+              <small>You <b>must</b> also use information of your own. Spelling, punctuation, grammar and use of specialist terminology will be assessed (4 additional marks).</small>
+            </div>
+          </div>
+
+          <div class="wng-or-div"><span>&mdash;&mdash; &nbsp; OR &nbsp; &mdash;&mdash;</span></div>
+
+          <div class="wng-q2-opt">
+            <div class="wng-stem-top"><span class="wng-qpill" style="background:${P.kt[4].main};">Q6 · ESSAY</span><span class="wng-qmeta">16 + 4 SPaG &middot; Facing Model Spread on pp. ${pQ6a}–${pQ6b}</span></div>
+            <p class="wng-stem-txt">&lsquo;Government action has been the main reason for improvements in the prevention of disease in Britain in the period c1900–present.&rsquo; How far do you agree? Explain your answer.</p>
+            <div class="wng-bul-box">
+              <span>You may use the following in your answer:</span>
+              <ul>
+                <li>mass vaccinations</li>
+                <li>the fight against lung cancer</li>
+              </ul>
+              <small>You <b>must</b> also use information of your own. Spelling, punctuation, grammar and use of specialist terminology will be assessed (4 additional marks).</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="wng-ex-note" style="padding:10px 14px;font-size:9.8px;">
+          <b>Self-Marking &amp; Free Online Hub Bonus:</b> Study all <b>7 worked models</b> on <b>pp. ${pQ1}–${pQ6b}</b> right after attempting this paper in your exercise book. ${esc(CFG.companionMockNote)}
+        </div>
+        ${c110.ftr}
+      </div>
+    </div>
+  </section>`);
+
+  // -----------------------------------------------------------------------
+  // p. 111 (R): Colour-Annotated Model (1 of 7) — Q1(a) & Q1(b) [2 + 2 = 4m]
+  // -----------------------------------------------------------------------
+  const c111 = runningChrome(pQ1, '<b>Colour-Annotated Model (1 of 7)</b>', 'Q1(a) & Q1(b) · 2 + 2 Marks', P.kt[5].main);
+  pages.push(`
+  <section class="page ${c111.sideCls} cf-page" data-page="${pQ1}" data-kind="exam-model" style="--c:${P.kt[5].main};">
+    <header class="vh" style="--c:${P.kt[5].main};">
+      <div class="vh-main">
+        <div class="vh-kt">Paper 1 Section A &middot; Grade 8–9 Worked Models &middot; Q1(a) [2m] &amp; Q1(b) [2m]</div>
+        <h1>Model Answers: Q1(a) RAP Evacuation &amp; Q1(b) Arras</h1>
+        <div class="vh-q">“Describe one feature of the evacuation of casualties from the frontline Regimental Aid Post.” / “…of the underground hospital at Arras.”</div>
+      </div>
+      <div class="vh-hub">
+        <div class="vh-num-pill"><b>4/4</b><span>~5 MINS</span></div>
+      </div>
+    </header>
+    <div class="c-body-wrap">
+      ${edgeStripHtml ? edgeStripHtml(P.kt[5].main) : ''}
+      <div class="c-inner wng-mod-inner" style="gap:18px;">
+        ${MED_HL_LEGEND([['b', 'Named Valid Feature (1m)'], ['y', 'Specific Historical Detail (1m)']])}
+
+        <div class="wm-layout" style="flex:0 0 auto;">
+          <div class="wm-prose" style="gap:13px;padding:15px 6px 14px 2px;">
+            <div class="wm-sec-tag" style="color:${P.kt[5].main};">Q1(a) &nbsp;&middot;&nbsp; EVACUATION FROM THE REGIMENTAL AID POST &nbsp;&middot;&nbsp; 2 / 2 MARKS</div>
+            <p><mark class="hl-b">One feature of the evacuation of casualties from the frontline Regimental Aid Post was the reliance on battalion stretcher bearers carrying wounded men out of narrow trenches by hand.</mark> <mark class="hl-y">Working in teams of four to eight through liquid Flanders mud and heavy shellfire, sixteen bearers per battalion often took four to six hours to haul one soldier roughly two hundred yards back to the Aid Post, where a single Medical Officer applied field dressings and morphine before tagging serious wounds for the Dressing Station.</mark></p>
+
+            <div class="wm-divider"></div>
+
+            <div class="wm-sec-tag" style="color:${P.kt[5].main};">Q1(b) &nbsp;&middot;&nbsp; THE UNDERGROUND HOSPITAL AT ARRAS &nbsp;&middot;&nbsp; 2 / 2 MARKS</div>
+            <p><mark class="hl-b">One feature of the underground hospital at Arras was its well-equipped shelter carved deep inside dry chalk quarries beneath the town.</mark> <mark class="hl-y">Known as Thompson&rsquo;s Cave and prepared for the April 1917 Battle of Arras, the tunnel hospital held around seven hundred beds, piped running water, electric lighting, and operating theatres safely shielded from German artillery shells above.</mark></p>
+          </div>
+
+          <aside class="wm-rail" style="gap:13px;">
+            <div class="wm-call" style="--cc:${P.kt[5].main};--cw:${P.kt[5].wash};">
+              <b>2026+ Split Rule</b>
+              <p>Q1(a) and Q1(b) test <b>two completely separate topics</b> for 2 marks each. Never write one long blended paragraph.</p>
+            </div>
+            <div class="wm-call" style="--cc:#B45309;--cw:#FFFBEB;">
+              <b>1 Feature + 1 Detail</b>
+              <p>Each blue sentence names a precise feature; each yellow sentence locks in concrete detail such as <i>16 bearers</i>, <i>200 yards</i>, <i>Thompson&rsquo;s Cave</i>, and <i>700 beds</i>.</p>
+            </div>
+            <div class="wm-call" style="--cc:#1E3A8A;--cw:#EFF6FF;">
+              <b>Keep It Short (~5 Mins)</b>
+              <p>Two crisp sentences per box earn full 4/4 marks — leaving maximum time for Q2(a), Q4, and your 20-mark essay.</p>
+            </div>
+          </aside>
+        </div>
+
+        <div class="med-contrast" style="padding:10px 13px;">
+          <div class="med-contrast-hd">LEVEL 1 VS LEVEL 2 CONTRAST &mdash; HOW TO SECURE ALL 4 / 4 EASY MARKS</div>
+          <table class="med-tbl">
+            <thead><tr><th style="width:14%;">Slot &amp; Mark</th><th style="width:42%;">Weak Answer (0–1 / 2 Marks — Too Vague)</th><th>Full-Mark Model (2 / 2 Marks — Precise Detail)</th></tr></thead>
+            <tbody>
+              <tr><td><b style="color:#991B1B;">Q1(a) · 1/2</b></td><td>&ldquo;Wounded men were carried back to a dressing station by soldiers because it was muddy.&rdquo; <i>(No specific unit, distance, or RAP role.)</i></td><td>Names <b>battalion stretcher bearers</b>, <b>16 per battalion</b>, <b>200 yards</b>, and <b>one Medical Officer</b> giving first aid only.</td></tr>
+              <tr><td><b style="color:#991B1B;">Q1(b) · 1/2</b></td><td>&ldquo;The hospital at Arras was underground so soldiers were safe from bombs.&rdquo; <i>(Valid feature, zero specific historical facts.)</i></td><td>Names <b>dry chalk quarries</b>, <b>Thompson&rsquo;s Cave</b>, <b>April 1917</b>, <b>700 beds</b>, piped water, electricity, and operating rooms.</td></tr>
+              <tr><td><b style="color:#991B1B;">0 / 2 Trap</b></td><td>Writes about Ypres clay mud or Casualty Clearing Stations instead of the exact named feature in the question stem.</td><td>Stays 100% locked onto <b>RAP evacuation</b> in Q1(a) and the <b>Arras underground hospital</b> in Q1(b).</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="wng-ex-note wng-ex-note-lt" style="background:${P.kt[5].wash};border-left-color:${P.kt[5].main};color:#14233C;padding:12px 15px;">
+          <b style="color:${P.kt[5].main};">Examiner Check:</b> Total combined length is just <b>141 words</b> (zero parentheses) — clean, fast, and 100% anchored to the British Sector of the Western Front. Next: Q2(a) Source Utility on <b style="color:${P.kt[5].main};">p.&nbsp;${pQ2a}</b>.
+        </div>
+        ${c111.ftr}
+      </div>
+    </div>
+  </section>`);
+
+  // -----------------------------------------------------------------------
+  // p. 112 (V): Colour-Annotated Model (2 of 7) — Q2(a) Source Utility [8m]
+  // -----------------------------------------------------------------------
+  const c112 = runningChrome(pQ2a, '<b>Colour-Annotated Model (2 of 7)</b>', 'Q2(a) Source Utility · 8 Marks', P.kt[5].main);
+  pages.push(`
+  <section class="page ${c112.sideCls} cf-page" data-page="${pQ2a}" data-kind="exam-model" style="--c:${P.kt[5].main};">
+    <header class="vh" style="--c:${P.kt[5].main};">
+      <div class="vh-main">
+        <div class="vh-kt">Paper 1 Section A &middot; Grade 8–9 Worked Model &middot; Question 2(a) [8 marks]</div>
+        <h1>Model Answer: Q2(a) Source A &amp; B Utility</h1>
+        <div class="vh-q">“How useful are Sources A and B for an enquiry into the effects of the trench environment on soldiers’ health?”</div>
+      </div>
+      <div class="vh-hub">
+        <div class="vh-num-pill"><b>8/8</b><span>~12 MINS</span></div>
+      </div>
+    </header>
+    <div class="c-body-wrap">
+      ${edgeStripHtml ? edgeStripHtml(P.kt[5].main) : ''}
+      <div class="c-inner wng-mod-inner">
+        ${MED_HL_LEGEND([['b', 'Content Clue'], ['y', 'Own Knowledge Check'], ['p', 'NOP Provenance & Limit'], ['g', 'Judgement on Utility']])}
+
+        <div class="wm-layout">
+          <div class="wm-prose wm-prose-12">
+            <div class="wm-sec-tag" style="color:${P.kt[5].main};">SOURCE A &nbsp;&middot;&nbsp; CHESHIRE REGIMENT SOMME PHOTOGRAPH, JULY 1916</div>
+            <p><mark class="hl-g">Source A is very useful for showing how cramped frontline trenches exhausted British soldiers.</mark> <mark class="hl-b">It shows men packed beside timber dugouts on narrow duckboards, one sentry in a steel helmet watching the parapet while comrades sleep huddled under greatcoats on the ground.</mark> In reality, <mark class="hl-y">standing in waterlogged trenches caused widespread trench foot, lice in unwashed uniforms spread trench fever, and relentless shelling triggered over eighty thousand cases of shell shock.</mark> <mark class="hl-p">As an official War Office photo taken by Lieutenant Ernest Brooks in July 1916 to maintain home-front morale, it highlights alert, disciplined troops rather than rotting wounds or severely ill casualties.</mark> <mark class="hl-g">Even with that censored angle, it reliably captures the harsh surroundings that damaged soldiers&rsquo; health.</mark></p>
+
+            <div class="wm-divider"></div>
+
+            <div class="wm-sec-tag" style="color:${P.kt[3].main};">SOURCE B &nbsp;&middot;&nbsp; 2ND BATTALION ROUTINE STANDING ORDERS, DECEMBER 1915</div>
+            <p><mark class="hl-g">Source B is equally useful for showing how seriously British commanders treated trench foot as a preventable threat.</mark> <mark class="hl-b">It orders every soldier to grease his feet with whale oil, change into dry socks every twelve hours, and unlace his boots during daily firebay inspections under threat of officer discipline.</mark> From context, <mark class="hl-y">over twenty thousand British troops suffered trench foot during the bitter winter of 1914 to 1915, forcing the army to issue whale oil, duckboards, and dry socks to curb gangrene and amputation.</mark> <mark class="hl-p">As formal battalion orders from December 1915, its purpose was to enforce discipline rather than prove whether men pinned under shellfire actually received dry socks or could safely remove wet boots.</mark> <mark class="hl-g">Nevertheless, it proves the practical steps commanders demanded against trench ill health.</mark></p>
+          </div>
+
+          <aside class="wm-rail">
+            <div class="wm-call" style="--cc:${P.kt[5].main};--cw:${P.kt[5].wash};">
+              <b>Zero Comparison Needed</b>
+              <p>Q2(a) never asks which source is &ldquo;more useful&rdquo;. Judge Source A and Source B in two clean, balanced paragraphs — skip an overall comparison.</p>
+            </div>
+            <div class="wm-call" style="--cc:#B45309;--cw:#FFFBEB;">
+              <b>Test With Own Knowledge</b>
+              <p>Specific context checks whether each source is typical: <i>80,000+ shell shock cases</i>, <i>lice &amp; trench fever</i>, and <i>20,000+ trench foot cases (1914–15)</i>.</p>
+            </div>
+            <div class="wm-call" style="--cc:#6D28D9;--cw:#F5F3FF;">
+              <b>Active NOP Provenance</b>
+              <p>Tie Nature, Origin, and Purpose directly to the enquiry: <i>official morale photo</i> omits sick men; <i>standing orders</i> state rules, not frontline reality.</p>
+            </div>
+            <div class="wm-call" style="--cc:#0F766E;--cw:#EEF7F6;">
+              <b>Why This Earns 8/8</b>
+              <p>Both sources weigh content + accurate contextual knowledge + purposeful provenance without ever dismissing either source as &ldquo;useless&rdquo;.</p>
+            </div>
+          </aside>
+        </div>
+
+        <div class="wng-ex-note wng-ex-note-lt" style="background:#F5F3FF;border-left-color:#6D28D9;color:#14233C;">
+          <b style="color:#6D28D9;">Model Word Count: 242 words (Zero Parentheses) &middot; Avoid This Trap:</b> Never write <i>&ldquo;Source A is official propaganda so it is useless.&rdquo;</i> Even censored photographs prove real trench conditions and what Britain chose to show the public.
+        </div>
+        ${c112.ftr}
+      </div>
+    </div>
+  </section>`);
+
+  // -----------------------------------------------------------------------
+  // p. 113 (R): Colour-Annotated Model (3 of 7) — Q2(b) Historical Follow-Up [4m]
+  // -----------------------------------------------------------------------
+  const c113 = runningChrome(pQ2b, '<b>Colour-Annotated Model (3 of 7)</b>', 'Q2(b) Follow-Up · 4 Marks', P.kt[5].main);
+  pages.push(`
+  <section class="page ${c113.sideCls} cf-page" data-page="${pQ2b}" data-kind="exam-model" style="--c:${P.kt[5].main};">
+    <header class="vh" style="--c:${P.kt[5].main};">
+      <div class="vh-main">
+        <div class="vh-kt">Paper 1 Section A &middot; Grade 8–9 Worked Model &middot; Question 2(b) [4 marks]</div>
+        <h1>Model Answer: Q2(b) Historical Follow-Up on Source B</h1>
+        <div class="vh-q">“How could you follow up Source B to find out more about methods used to prevent trench foot?”</div>
+      </div>
+      <div class="vh-hub">
+        <div class="vh-num-pill"><b>4/4</b><span>~7 MINS</span></div>
+      </div>
+    </header>
+    <div class="c-body-wrap">
+      ${edgeStripHtml ? edgeStripHtml(P.kt[5].main) : ''}
+      <div class="c-inner wng-mod-inner" style="gap:15px;">
+        ${MED_HL_LEGEND([['b', '1. Exact Source B Detail'], ['y', '2. Linked Question'], ['p', '3. Specific Real Archive'], ['g', '4. Exact Data Link']])}
+
+        <div class="wng-src-mini" style="border-left-color:${P.kt[3].main};padding:10px 14px;">
+          <div class="wng-src-tag" style="color:${P.kt[3].main};">SOURCE B KEY EXTRACT (FROM P. ${pSecA}) &mdash; 2ND BATTALION STANDING ORDERS, DECEMBER 1915</div>
+          <p style="font-size:11.2px;line-height:1.45;">&ldquo;1. Every man before entering the frontline trenches must grease his feet thoroughly with whale oil&hellip; 2. Every soldier carries two pairs of dry socks&hellip; changed every twelve hours&hellip; 3. Platoon officers will hold a daily foot inspection in the firebays&hellip; Any officer whose platoon reports preventable cases of trench foot will be required to explain why disciplinary standing orders were neglected.&rdquo;</p>
+        </div>
+
+        <div class="wm-layout" style="flex:0 0 auto;">
+          <div class="wm-prose med-q2b-prose">
+            <div class="med-q2b-step">
+              <div class="wm-sec-tag" style="color:#1E4D6B;">1. DETAIL IN SOURCE B THAT I WOULD FOLLOW UP (1 MARK)</div>
+              <p><mark class="hl-b">&ldquo;Every man before entering the frontline trenches must grease his feet thoroughly with whale oil&rdquo; and officers must hold a &ldquo;daily foot inspection in the firebays&rdquo;.</mark></p>
+            </div>
+            <div class="med-q2b-step">
+              <div class="wm-sec-tag" style="color:#B45309;">2. QUESTION I WOULD ASK (1 MARK)</div>
+              <p><mark class="hl-y">How effective were whale oil greasing and daily officer foot inspections at reducing trench foot cases in the 2nd Battalion during the winter of 1915 to 1916?</mark></p>
+            </div>
+            <div class="med-q2b-step">
+              <div class="wm-sec-tag" style="color:#6D28D9;">3. WHAT TYPE OF SOURCE I COULD USE (1 MARK)</div>
+              <p><mark class="hl-p">RAMC War Diaries and 2nd Battalion War Diaries held at The National Archives under series WO 95, alongside weekly unit sick returns.</mark></p>
+            </div>
+            <div class="med-q2b-step">
+              <div class="wm-sec-tag" style="color:#0F766E;">4. HOW THIS MIGHT HELP ANSWER MY QUESTION (1 MARK)</div>
+              <p><mark class="hl-g">These official military logs record weekly numbers of soldiers evacuated with trench foot and note shortages of whale oil or dry socks, showing whether admissions fell once inspections were enforced.</mark></p>
+            </div>
+          </div>
+
+          <aside class="wm-rail" style="gap:11px;">
+            <div class="wm-call" style="--cc:#1E4D6B;--cw:#EEF5F9;">
+              <b>Step 1 = Content Only</b>
+              <p>Quote or select a specific fact from <b>inside Source B&rsquo;s text</b> — never pick the caption date or provenance line.</p>
+            </div>
+            <div class="wm-call" style="--cc:#B45309;--cw:#FFFBEB;">
+              <b>Chain All 4 Lines</b>
+              <p>Every step must lock tightly onto the previous line: whale oil &amp; inspections &rarr; did they cut cases? &rarr; War Diaries &amp; sick returns &rarr; weekly evacuation counts.</p>
+            </div>
+            <div class="wm-call" style="--cc:#6D28D9;--cw:#F5F3FF;">
+              <b>Name a Real Archive</b>
+              <p>Specific wartime records unlock marks 3 and 4 immediately. Learn all 5 real categories on <b>p.&nbsp;${pArch}</b>.</p>
+            </div>
+          </aside>
+        </div>
+
+        <div class="med-contrast">
+          <div class="med-contrast-hd">DO VS DON&rsquo;T ARCHIVE TRAP BOX &mdash; FULL CHEAT-SHEET ON PAGE ${pArch}</div>
+          <table class="med-tbl">
+            <thead><tr><th style="width:36%;">DON&rsquo;T Write (0 Marks — Too Vague / Unreal)</th><th>DO Write (Full Marks — Real Western Front Record + Data Inside)</th></tr></thead>
+            <tbody>
+              <tr><td><b style="color:#991B1B;">&ldquo;Look on Google / BBC Bitesize / a textbook&rdquo;</b></td><td><b>RAMC War Diaries &amp; Battalion War Diaries (WO 95)</b> &mdash; daily sick returns, mud conditions &amp; unit prevention notes.</td></tr>
+              <tr><td><b style="color:#991B1B;">&ldquo;Ask a soldier&rsquo;s diary&rdquo; (vague)</b></td><td><b>Casualty Clearing Station Admission Books / Base Hospital Logs</b> &mdash; exact counts of trench-foot admissions &amp; amputations.</td></tr>
+              <tr><td><b style="color:#991B1B;">&ldquo;Check RAMC records&rdquo; (no record type)</b></td><td><b>British Army Medical Statistics / Field Medical Cards</b> &mdash; sector-wide totals comparing winter 1914–15 against 1915–16.</td></tr>
+              <tr><td><b style="color:#991B1B;">&ldquo;Interview a WW1 soldier&rdquo; (impossible!)</b></td><td><b>Imperial War Museum Soldier Letters or BMJ / The Lancet Articles</b> &mdash; frontline accounts of sock supply &amp; doctor trials.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="wng-ex-note wng-ex-note-lt" style="background:${P.kt[5].wash};border-left-color:${P.kt[5].main};color:#14233C;">
+          <b style="color:${P.kt[5].main};">Quick Check:</b> Full 4/4 answers need just <b>105 words</b> (zero parentheses) in ~6–7 minutes. Revise all 5 Western Front archive categories on <b style="color:${P.kt[5].main};">p.&nbsp;${pArch}</b>.
+        </div>
+        ${c113.ftr}
+      </div>
+    </div>
+  </section>`);
+
+  // -----------------------------------------------------------------------
+  // p. 114 (V): Colour-Annotated Model (4 of 7) — Q3 Comparison [4m]
+  // -----------------------------------------------------------------------
+  const c114 = runningChrome(pQ3, '<b>Colour-Annotated Model (4 of 7)</b>', 'Q3 Comparison · 4 Marks', P.kt[1].main);
+  pages.push(`
+  <section class="page ${c114.sideCls} cf-page" data-page="${pQ3}" data-kind="exam-model" style="--c:${P.kt[1].main};">
+    <header class="vh" style="--c:${P.kt[1].main};">
+      <div class="vh-main">
+        <div class="vh-kt">Paper 1 Section B &middot; Grade 8–9 Worked Model &middot; Question 3 [4 marks]</div>
+        <h1>Model Answer: Q3 Ideas About Causes of Disease</h1>
+        <div class="vh-q">“Explain one way in which ideas about the causes of disease in the period c1500–c1700 were similar to ideas about the causes of disease in the period c1250–c1500.”</div>
+      </div>
+      <div class="vh-hub">
+        <div class="vh-num-pill"><b>4/4</b><span>~6 MINS</span></div>
+      </div>
+    </header>
+    <div class="c-body-wrap">
+      ${edgeStripHtml ? edgeStripHtml(P.kt[1].main) : ''}
+      <div class="c-inner wng-mod-inner" style="gap:13px;">
+        ${MED_HL_LEGEND([['b', 'Explicit Similarity Theme'], ['y', 'Medieval Fact (c1250–1500)'], ['p', 'Renaissance Fact (c1500–1700)'], ['g', 'Analysed Continuity']])}
+
+        <div class="wm-layout" style="flex:0 0 auto;">
+          <div class="wm-prose">
+            <div class="wm-sec-tag" style="color:${P.kt[1].main};">SINGLE DEVELOPED COMPARISON PARAGRAPH &nbsp;&middot;&nbsp; AWARDED 4 / 4 MARKS</div>
+            <p><mark class="hl-b">One major way in which ideas about the causes of disease were similar in both periods was the widespread belief that miasma, or foul bad air, poisoned the human body and caused deadly epidemics.</mark> <mark class="hl-y">In the medieval period from c1250 to c1500, people blamed rotting street waste, open cesspits, and swamp vapours for spreading sickness such as the Black Death of 1348 to 1349, leading King Edward III to order London dung cleared in 1349 and citizens to carry sweet-smelling pomanders.</mark> <mark class="hl-p">Similarly, during the Medical Renaissance from c1500 to c1700, ordinary Londoners and civic officials still blamed bad air for the Great Plague of 1665, burning pitch and coal fires in streets and smoking tobacco to drive away poisonous vapours.</mark> <mark class="hl-g">Because Louis Pasteur did not publish Germ Theory until 1861, discoveries in anatomy and circulation by Vesalius and Harvey could not explain infection, keeping miasma central across both eras.</mark></p>
+          </div>
+
+          <aside class="wm-rail" style="gap:11px;">
+            <div class="wm-call" style="--cc:${P.kt[1].main};--cw:${P.kt[1].wash};">
+              <b>One Sharp Theme Only</b>
+              <p>Q3 asks for <b>one way</b> — pick one strong similarity (like miasma) and develop it thoroughly across both eras rather than listing three vague points.</p>
+            </div>
+            <div class="wm-call" style="--cc:#6D28D9;--cw:#F5F3FF;">
+              <b>Both Periods Dated</b>
+              <p>Pairs <i>1348–49 Black Death &amp; 1349 dung order</i> directly against <i>1665 Great Plague pitch fires &amp; tobacco</i> using explicit glue (<i>&ldquo;Similarly&hellip;&rdquo;</i>).</p>
+            </div>
+            <div class="wm-call" style="--cc:#0F766E;--cw:#EEF7F6;">
+              <b>Alternative 4/4 Angle</b>
+              <p>You could equally choose <b>supernatural / religious belief in God&rsquo;s punishment</b> (flagellants &amp; prayer in 1348 vs fast days &amp; red-cross prayers in 1665).</p>
+            </div>
+          </aside>
+        </div>
+
+        <div class="med-q3-bonus">
+          <div class="med-q3b-hd">QUICK REVISION CHECK &mdash; OTHER VALID Q3 ANGLES (c1250–c1500 VS c1500–c1700)</div>
+          <div class="med-q3b-grid">
+            <div class="med-q3b-card" style="--c:${P.kt[1].main};"><b>Similarity 2 &middot; Religious Punishment:</b> Both eras blamed God&rsquo;s wrath for plague — 1348 flagellants &amp; parish masses matched 1665 fast days &amp; red-cross doors reading <i>&ldquo;Lord have mercy upon us&rdquo;</i>.</div>
+            <div class="med-q3b-card" style="--c:${P.kt[2].main};"><b>Bonus Difference Angle (If Stem Asks!):</b> By c1500–c1700, <b>Thomas Sydenham</b> &amp; the <b>Royal Society (1662)</b> began grouping illnesses by bedside symptoms rather than trusting Four Humours charts alone.</div>
+          </div>
+        </div>
+
+        <div class="med-contrast">
+          <div class="med-contrast-hd">LEVEL 1 VS LEVEL 2 TRAP TABLE &mdash; WHY STUDENTS DROP FROM 4/4 TO 2/4</div>
+          <table class="med-tbl">
+            <thead><tr><th style="width:15%;">Band</th><th style="width:43%;">Typical Exam Mistake</th><th>How Our Model Unlocks 4 / 4</th></tr></thead>
+            <tbody>
+              <tr><td><b style="color:#991B1B;">1–2 / 4 Marks</b></td><td>Describes medieval Four Humours and then describes Renaissance London separately with zero comparison words linking them.</td><td>Opens sentence 1 with an explicit shared criterion (<i>&ldquo;widespread belief that miasma poisoned the body&rdquo;</i>) and echoes <i>&ldquo;Similarly&rdquo;</i>.</td></tr>
+              <tr><td><b style="color:#991B1B;">1–2 / 4 Marks</b></td><td>Writes about <b>treatments</b> (bleeding) or <b>prevention</b> (lockdowns) instead of the stem focus: <b>ideas about causes</b>.</td><td>Ties every example strictly back to <i>what people blamed for causing disease</i> in both c1250–c1500 and c1500–c1700.</td></tr>
+              <tr><td><b style="color:#991B1B;">0–1 / 4 Marks</b></td><td>Drifts outside the named eras — e.g. claiming Renaissance doctors knew about germs or fleas on black rats.</td><td>Locks dates inside both windows and notes why continuity lasted until Pasteur&rsquo;s 1861 Germ Theory.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="wng-ex-note wng-ex-note-lt" style="background:${P.kt[1].wash};border-left-color:${P.kt[1].main};color:#14233C;">
+          <b style="color:${P.kt[1].main};">Word Count Check: 149 words (Zero Parentheses) &middot; Clock Target: ~6 Minutes.</b> Notice how a single focused paragraph earns full marks cleanly. Next: Q4 Explain Why (12 marks) on <b style="color:${P.kt[1].main};">p.&nbsp;${pQ4}</b>.
+        </div>
+        ${c114.ftr}
+      </div>
+    </div>
+  </section>`);
+
+  // -----------------------------------------------------------------------
+  // p. 115 (R): Colour-Annotated Model (5 of 7) — Q4 Explain Why [12m]
+  // -----------------------------------------------------------------------
+  const c115 = runningChrome(pQ4, '<b>Colour-Annotated Model (5 of 7)</b>', 'Q4 Explain Why · 12 Marks', P.kt[3].main);
+  pages.push(`
+  <section class="page ${c115.sideCls} cf-page" data-page="${pQ4}" data-kind="exam-model" style="--c:${P.kt[3].main};">
+    <header class="vh" style="--c:${P.kt[3].main};">
+      <div class="vh-main">
+        <div class="vh-kt">Paper 1 Section B &middot; Grade 8–9 Worked Model &middot; Question 4 [12 marks]</div>
+        <h1>Model Answer: Q4 Rapid Improvements in Surgery</h1>
+        <div class="vh-q">“Explain why there were rapid improvements in surgery in the period c1700–c1900.”</div>
+      </div>
+      <div class="vh-hub">
+        <div class="vh-num-pill"><b>12/12</b><span>~18 MINS</span></div>
+      </div>
+    </header>
+    <div class="c-body-wrap">
+      ${edgeStripHtml ? edgeStripHtml(P.kt[3].main) : ''}
+      <div class="c-inner wng-mod-inner">
+        ${MED_HL_LEGEND([['b', 'Point / Stem Echo'], ['y', 'Dated Own Knowledge'], ['p', '3rd Aspect Past 8/12'], ['g', 'Causal Bookend Link']])}
+
+        <div class="wm-layout">
+          <div class="wm-prose wm-prose-12">
+            <p><mark class="hl-b">One major reason there were rapid improvements in surgery between c1700 and c1900 was the discovery of chloroform as a reliable anaesthetic.</mark> Before 1846, surgeons like Robert Liston amputated legs in under thirty seconds to curb shock, while ether irritated throats and caught fire near gas lamps. <mark class="hl-y">In November 1847, James Young Simpson discovered smooth chloroform vapour, Queen Victoria&rsquo;s use in 1853 silenced critics, and John Snow built a measured inhaler to prevent overdoses.</mark> <mark class="hl-g">Because unconscious patients lay still, surgeons carried out slower, deeper operations without pain. Therefore, chloroform drove rapid surgical improvement by solving the barrier of pain.</mark></p>
+
+            <p><mark class="hl-b">A second key reason surgery improved rapidly was Joseph Lister&rsquo;s use of carbolic acid to beat wound infection.</mark> Painless surgery first triggered a Black Period between 1847 and 1870 as deeper operations with unwashed coats raised death rates. <mark class="hl-y">Applying Louis Pasteur&rsquo;s 1861 Germ Theory, Lister soaked dressings and tools in carbolic acid from 1865 and published his results in The Lancet in 1867, cutting amputation deaths from forty-six per cent down to fifteen per cent.</mark> <mark class="hl-g">By killing unseen germs inside wounds, Lister curbed gangrene and blood poisoning. Therefore, antiseptic surgery created rapid improvement by overcoming post-operative sepsis.</mark></p>
+
+            <p><mark class="hl-p">A third decisive reason for rapid surgical progress was the shift to aseptic theatres backed by Robert Koch&rsquo;s proof of specific bacteria.</mark> Although older surgeons disliked stinging carbolic spray, <mark class="hl-y">once Koch stained microbes on agar jelly between 1876 and 1882, hospitals replaced spraying with sterile rooms keeping germs out completely. By the 1890s, teams wore clean white gowns, boiled and heat-sterilised steel tools, scrubbed hands thoroughly, and wore rubber gloves pioneered by William Halsted in 1889.</mark> <mark class="hl-g">Removing germs across the theatre cut mortality below five per cent. Therefore, aseptic practice cemented rapid improvements in surgery by making operations clean as well as painless.</mark></p>
+          </div>
+
+          <aside class="wm-rail">
+            <div class="wm-call" style="--cc:${P.kt[3].main};--cw:${P.kt[3].wash};">
+              <b>Bookend Stem Echoes</b>
+              <p>Every paragraph opens and closes echoing <i>&ldquo;rapid improvements in surgery&rdquo;</i> — keeping AO2 causal analysis unmistakable.</p>
+            </div>
+            <div class="wm-call" style="--cc:#B45309;--cw:#FFFBEB;">
+              <b>Precise Victorian Figures</b>
+              <p><i>Under 30 seconds</i>, <i>Nov 1847</i>, <i>Queen Victoria 1853</i>, <i>46% &rarr; 15%</i>, and <i>&lt;5% by 1890s</i> prove top-band AO1 mastery.</p>
+            </div>
+            <div class="wm-call" style="--cc:#6D28D9;--cw:#F5F3FF;">
+              <b>Unlocks Level 4 (10–12)</b>
+              <p>Stopping at the 2 printed bullets (chloroform &amp; carbolic acid) caps you at <b>8/12</b>. Paragraph 3 adds a distinct own-knowledge aspect: <b>aseptic theatres &amp; Koch</b>.</p>
+            </div>
+            <div class="wm-call" style="--cc:#1E3A8A;--cw:#EFF6FF;">
+              <b>No Wasted Conclusion</b>
+              <p>Three crisp PEEL paragraphs earn full 12/12 on Q4. Save long conclusions for your 20-mark Q5 or Q6 essay.</p>
+            </div>
+          </aside>
+        </div>
+
+        <div class="wng-ex-note wng-ex-note-lt" style="background:${P.kt[3].wash};border-left-color:${P.kt[3].main};color:#14233C;">
+          <b style="color:${P.kt[3].main};">Word Count Check: 299 words (Zero Parentheses) &middot; Stay Inside c1700–c1900:</b> Keep blood loss as a quick mental note only — Landsteiner&rsquo;s ABO blood groups arrived in <b>1901</b> (Era 4). Next: Q5 Facing Spread on <b style="color:${P.kt[3].main};">pp.&nbsp;${pQ5a}–${pQ5b}</b>.
+        </div>
+        ${c115.ftr}
+      </div>
+    </div>
+  </section>`);
+
+  // -----------------------------------------------------------------------
+  // p. 116 (V): Colour-Annotated Model (6 of 7) — Q5 Part 1 of 2 [16 + 4 SPaG]
+  // -----------------------------------------------------------------------
+  const c116 = runningChrome(pQ5a, '<b>Colour-Annotated Model (6 of 7)</b>', 'Q5 Part 1 of 2 · 16+4 SPaG', P.kt[3].main);
+  pages.push(`
+  <section class="page ${c116.sideCls} cf-page" data-page="${pQ5a}" data-kind="exam-model" style="--c:${P.kt[3].main};">
+    <header class="vh" style="--c:${P.kt[3].main};">
+      <div class="vh-main">
+        <div class="vh-kt">Paper 1 Section B &middot; Grade 8–9 Worked Model (Facing Spread) &middot; Question 5 [16 + 4 SPaG]</div>
+        <h1>Model Answer: Q5 Part 1 &mdash; Verdict, Snow &amp; Germs</h1>
+        <div class="vh-q">&ldquo;The work of John Snow was the most important factor in improving public health in the period c1700–c1900.&rdquo; How far do you agree?</div>
+      </div>
+      <div class="vh-hub">
+        <div class="vh-num-pill"><b>20M</b><span>PART 1/2</span></div>
+      </div>
+    </header>
+    <div class="c-body-wrap">
+      ${edgeStripHtml ? edgeStripHtml(P.kt[3].main) : ''}
+      <div class="c-inner wng-mod-inner" style="gap:11px;">
+        ${MED_HL_LEGEND([['b', 'Thesis & Criteria'], ['y', 'Dated British Evidence'], ['p', '3rd Aspect (Germ Science)'], ['g', 'Weighed Judgement / Limit']])}
+
+        <div class="wm-layout">
+          <div class="wm-prose wm-prose-essay">
+            <div class="wm-sec-tag" style="color:${P.kt[3].main};">OPENING VERDICT &amp; SUSTAINED CRITERIA</div>
+            <p><mark class="hl-b">I partly agree that John Snow was vital to improving British public health between c1700 and c1900, because his 1854 work proved cholera spread through polluted water. However, compulsory government legislation backed by germ science and political reform mattered more overall, because Snow&rsquo;s proof alone could not force reluctant towns to build clean water and sealed sewers.</mark></p>
+
+            <div class="wm-divider"></div>
+
+            <div class="wm-sec-tag" style="color:${P.kt[3].main};">FACTOR 1 &nbsp;&middot;&nbsp; JOHN SNOW &amp; THE BROAD STREET PUMP (FOR STATEMENT)</div>
+            <p>On the one hand, John Snow shattered the belief that cholera spread through bad air. <mark class="hl-y">During Soho&rsquo;s outbreak in August and September 1854, when over five hundred people died in ten days, Snow mapped every death around the Broad Street pump. Lion Brewery workers drinking beer suffered zero deaths and St James Workhouse residents escaped lightly; removing the pump handle on 8 September 1854 exposed a leaking cesspit three feet away.</mark> <mark class="hl-g">Yet because Snow could not yet explain what poisoned the water, the General Board of Health rejected his proof for a decade, showing individual detective work alone could not overhaul national health.</mark></p>
+
+            <div class="wm-divider"></div>
+
+            <div class="wm-sec-tag" style="color:#6D28D9;">FACTOR 2 (3RD ASPECT) &nbsp;&middot;&nbsp; PASTEUR &amp; KOCH&rsquo;S GERM SCIENCE</div>
+            <p><mark class="hl-p">Microbiology finally supplied the proof Snow lacked.</mark> <mark class="hl-y">In 1861, Louis Pasteur published Germ Theory using swan-neck flasks to prove microbes caused decay, and in 1883 Robert Koch isolated the cholera microbe on solid agar jelly.</mark> <mark class="hl-g">Once British scientists like John Tyndall backed Germ Theory in the 1870s, ratepayers could no longer hide behind miasma excuses, strengthening the push for clean water laws.</mark></p>
+          </div>
+
+          <aside class="wm-rail">
+            <div class="wm-call" style="--cc:${P.kt[3].main};--cw:${P.kt[3].wash};">
+              <b>Clear Criteria First</b>
+              <p>Opens with an exact criterion: <i>pinpointing the cause (spark) vs enforcing nationwide delivery</i> — repeated cleanly in the conclusion.</p>
+            </div>
+            <div class="wm-call" style="--cc:#B45309;--cw:#FFFBEB;">
+              <b>Soho Precision</b>
+              <p><i>500+ deaths in 10 days</i>, <i>Lion Brewery (0)</i>, <i>8 September 1854</i>, and <i>3-foot cesspit leak</i> prove top-band AO1 accuracy.</p>
+            </div>
+            <div class="wm-call" style="--cc:#6D28D9;--cw:#F5F3FF;">
+              <b>3rd Aspect Beyond Bullets</b>
+              <p>Adding <b>Pasteur (1861) &amp; Koch (1883)</b> breaks past the two prompt bullets and connects science directly to British public health laws.</p>
+            </div>
+            <div class="wm-call" style="--cc:#1E3A8A;--cw:#EFF6FF;">
+              <b>Tests Snow&rsquo;s Limit</b>
+              <p>Showing the General Board of Health dismissed Snow for 10+ years proves balanced evaluation rather than one-sided praise.</p>
+            </div>
+          </aside>
+        </div>
+
+        <div class="wng-ex-note wng-ex-note-lt" style="background:${P.kt[3].wash};border-left-color:${P.kt[3].main};color:#14233C;">
+          <b style="color:${P.kt[3].main};">Continue Across Opposite Page (p.&nbsp;${pQ5b}) &rarr;</b> Read how the Great Stink, 1867 vote, and compulsory 1875 Public Health Act seal the weighed judgement, plus Level 4 and +4 SPaG checks.
+        </div>
+        ${c116.ftr}
+      </div>
+    </div>
+  </section>`);
+
+  // -----------------------------------------------------------------------
+  // p. 117 (R): Colour-Annotated Model (6 of 7) — Q5 Part 2 of 2 [16 + 4 SPaG]
+  // -----------------------------------------------------------------------
+  const c117 = runningChrome(pQ5b, '<b>Colour-Annotated Model (6 of 7)</b>', 'Q5 Part 2 of 2 · 16+4 SPaG', P.kt[3].main);
+  pages.push(`
+  <section class="page ${c117.sideCls} cf-page" data-page="${pQ5b}" data-kind="exam-model" style="--c:${P.kt[3].main};">
+    <header class="vh" style="--c:${P.kt[3].main};">
+      <div class="vh-main">
+        <div class="vh-kt">Paper 1 Section B &middot; Grade 8–9 Worked Model (Facing Spread) &middot; Q5 Continued</div>
+        <h1>Model Answer: Q5 Part 2 &mdash; 1875 Act, Verdict &amp; SPaG</h1>
+        <div class="vh-q">Watch how crisis, politics, and compulsory law combine to outweigh individual discovery — locking in Level 4 and +4 SPaG.</div>
+      </div>
+      <div class="vh-hub">
+        <div class="vh-num-pill"><b>4/4</b><span>SPaG</span></div>
+      </div>
+    </header>
+    <div class="c-body-wrap">
+      ${edgeStripHtml ? edgeStripHtml(P.kt[3].main) : ''}
+      <div class="c-inner wng-mod-inner" style="gap:10px;">
+        <div class="med-spread-grid">
+          <div class="wm-prose wm-prose-essay med-spread-cell">
+            <div class="wm-sec-tag" style="color:${P.kt[3].main};">FACTOR 3 &nbsp;&middot;&nbsp; GREAT STINK, BAZALGETTE &amp; ENDING LAISSEZ-FAIRE</div>
+            <p>Above all, decisive government legislation turned scientific clues into lasting national health improvements. Earlier voluntary laws such as the Public Health Act of 1848 failed because laissez-faire attitudes let rich ratepayers ignore Edwin Chadwick&rsquo;s 1842 report on slum filth. <mark class="hl-y">Only when the scorching Great Stink of summer 1858 drove Thames sewage fumes straight through Parliament did MPs grant three million pounds for Joseph Bazalgette to construct eighty-two miles of intercepting London sewers.</mark></p>
+          </div>
+          <div class="wm-call" style="--cc:#B45309;--cw:#FFFBEB;">
+            <b>1848 vs 1858 Contrast</b>
+            <p>Pinpoints why laissez-faire stalled the optional 1848 Act until the 1858 Great Stink jolted Parliament into funding Bazalgette&rsquo;s £3m sewers.</p>
+          </div>
+
+          <div class="wm-prose wm-prose-essay med-spread-cell">
+            <p><mark class="hl-y">Crucially, the Second Reform Act of 1867 gave working-class town men the vote, forcing political parties to compete for urban support. Consequently, Parliament passed the compulsory Public Health Act of 1875, legally requiring every council across England and Wales to provide clean drinking water, sealed sewers, waste clearance, and a salaried Medical Officer of Health.</mark> <mark class="hl-g">Because binding nationwide laws forced every industrial town to clean up rather than London alone, government action delivered permanent protection.</mark></p>
+          </div>
+          <div class="wm-call" style="--cc:#6D28D9;--cw:#F5F3FF;">
+            <b>Factor Chain (Politics + Law)</b>
+            <p>Connects the <b>1867 working-class vote</b> directly to the compulsory <b>1875 Public Health Act</b> — top-band multi-factor reasoning.</p>
+          </div>
+
+          <div class="wm-prose wm-prose-essay med-spread-cell med-spread-verdict" style="border-left-color:${P.kt[3].main};">
+            <div class="wm-sec-tag" style="color:${P.kt[3].main};">FINAL SUSTAINED VERDICT</div>
+            <p><mark class="hl-b">Overall, I disagree that John Snow was the single most important factor in Victorian public health. Snow&rsquo;s 1854 Broad Street investigation acted as the essential spark by proving water carried cholera, and Pasteur&rsquo;s Germ Theory later explained why. Yet British government action through Bazalgette&rsquo;s sewers and the compulsory 1875 Public Health Act mattered most overall, because only state power and public funding could rebuild entire cities and end laissez-faire permanently.</mark></p>
+          </div>
+          <div class="wm-call" style="--cc:${P.kt[3].main};--cw:${P.kt[3].wash};">
+            <b>Weighed Judgement</b>
+            <p>Ranks factors clearly (<i>essential spark vs permanent nationwide delivery</i>) and echoes the opening criterion right to the final word.</p>
+          </div>
+        </div>
+
+        <div class="med-l4-check" style="--c:${P.kt[3].main};--w:${P.kt[3].wash};--b:${P.kt[3].border};">
+          <div class="med-l4-hd">LEVEL 4 Q5 SELF-CHECK (13–16 / 16 CONTENT MARKS)</div>
+          <div class="med-l4-row">
+            <span>&#9745; Clear &ldquo;how far&rdquo; judgement stated first &amp; echoed last</span>
+            <span>&#9745; Weighs Snow + Germ Science + 1875 Act (3+ aspects)</span>
+            <span>&#9745; Links factors together (science + politics + law)</span>
+            <span>&#9745; Zero parentheses &amp; strictly inside c1700–c1900</span>
+          </div>
+        </div>
+
+        <div class="wng-spag-mini med-spag-mini">
+          <div class="med-spag-hd">+4 SPaG CHECKLIST &mdash; HOW THIS ESSAY (439 WORDS, ZERO PARENTHESES) SECURES 4/4</div>
+          <div class="wng-spag-mini-grid">
+            <div><b>1. Spelling:</b> <i>cholera, miasma, laissez-faire, Bazalgette, intercepting sewers, compulsory.</i></div>
+            <div><b>2. Capitals &amp; Grammar:</b> Clean past tense, crisp punctuation, capitals for <i>Public Health Act</i> &amp; <i>Medical Officer</i>.</div>
+            <div><b>3. Specialist Terms:</b> <i>spot map, ratepayers, Germ Theory, Second Reform Act, voluntary, nationwide.</i></div>
+          </div>
+        </div>
+
+        <div class="wng-ex-note wng-ex-note-lt" style="background:#FAF7F0;border-left-color:#14233C;color:#14233C;padding:9px 14px;font-size:10.0px;">
+          <b style="color:#14233C;">Remember: Pick EITHER Q5 OR Q6 in the Exam!</b> Turn over to <b style="color:#14233C;">pp.&nbsp;${pQ6a}–${pQ6b}</b> to compare the exact same Level 4 formula on Modern Britain Q6.
+        </div>
+        ${c117.ftr}
+      </div>
+    </div>
+  </section>`);
+
+  // -----------------------------------------------------------------------
+  // p. 118 (V): Colour-Annotated Model (7 of 7) — Q6 Part 1 of 2 [16 + 4 SPaG]
+  // -----------------------------------------------------------------------
+  const c118 = runningChrome(pQ6a, '<b>Colour-Annotated Model (7 of 7)</b>', 'Q6 Part 1 of 2 · 16+4 SPaG', P.kt[4].main);
+  pages.push(`
+  <section class="page ${c118.sideCls} cf-page" data-page="${pQ6a}" data-kind="exam-model" style="--c:${P.kt[4].main};">
+    <header class="vh" style="--c:${P.kt[4].main};">
+      <div class="vh-main">
+        <div class="vh-kt">Paper 1 Section B &middot; Grade 8–9 Worked Model (Facing Spread) &middot; Question 6 [16 + 4 SPaG]</div>
+        <h1>Model Answer: Q6 Part 1 &mdash; Verdict, Vaccines &amp; Laws</h1>
+        <div class="vh-q">&ldquo;Government action has been the main reason for improvements in the prevention of disease in Britain in the period c1900–present.&rdquo; How far do you agree?</div>
+      </div>
+      <div class="vh-hub">
+        <div class="vh-num-pill"><b>20M</b><span>PART 1/2</span></div>
       </div>
     </header>
     <div class="c-body-wrap">
       ${edgeStripHtml ? edgeStripHtml(P.kt[4].main) : ''}
-      <div class="c-inner" style="gap:11px;">
-        <div style="display:flex;flex-direction:column;gap:14px;flex:1 1 auto;">
-          ${grps}
+      <div class="c-inner wng-mod-inner" style="gap:11px;">
+        ${MED_HL_LEGEND([['b', 'Thesis & Criteria'], ['y', 'Dated British Evidence'], ['p', '3rd Aspect (Science / Choice)'], ['g', 'Weighed Judgement / Limit']])}
+
+        <div class="wm-layout">
+          <div class="wm-prose wm-prose-essay">
+            <div class="wm-sec-tag" style="color:${P.kt[4].main};">OPENING VERDICT &amp; SUSTAINED CRITERIA</div>
+            <p><mark class="hl-b">I strongly agree that government action has been the main reason for better disease prevention in Britain since c1900. Although medical research created vital vaccines and screening tools, only central funding, free National Health Service delivery, and binding public-health laws turned discoveries into nationwide protection.</mark></p>
+
+            <div class="wm-divider"></div>
+
+            <div class="wm-sec-tag" style="color:${P.kt[4].main};">FACTOR 1 &nbsp;&middot;&nbsp; MASS VACCINATION PROGRAMMES (FOR STATEMENT)</div>
+            <p>First, state-funded vaccination campaigns wiped out infectious killers that once claimed thousands of British children. <mark class="hl-y">Ministers launched a free national diphtheria vaccination drive from 1942, and after Aneurin Bevan opened the National Health Service in July 1948, British governments organised mass childhood immunisation against polio, tetanus, whooping cough, and measles, mumps, and rubella.</mark> <mark class="hl-g">Because central government funded clinics and gave injections free at the point of need, diphtheria and polio collapsed almost to zero. Therefore, state organisation transformed infectious prevention for rich and poor alike.</mark></p>
+
+            <div class="wm-divider"></div>
+
+            <div class="wm-sec-tag" style="color:${P.kt[3].main};">FACTOR 2 &nbsp;&middot;&nbsp; LUNG CANCER LAWS &amp; LIFESTYLE CAMPAIGNS (FOR STATEMENT)</div>
+            <p>Second, firm government laws and health campaigns have led prevention against modern non-infectious killers such as lung cancer. <mark class="hl-y">British governments banned television cigarette adverts in 1965, raised tobacco taxes repeatedly, funded free NHS Stop Smoking clinics, outlawed indoor public smoking in July 2007, raised the purchase age to eighteen, and enforced plain packaging in 2016.</mark> <mark class="hl-g">Unlike voluntary advice alone, binding smoke-free laws reshaped public habits rapidly and cut British adult smoking sharply.</mark></p>
+          </div>
+
+          <aside class="wm-rail">
+            <div class="wm-call" style="--cc:${P.kt[4].main};--cw:${P.kt[4].wash};">
+              <b>Prevention &ne; Treatment!</b>
+              <p>Stay 100% locked onto <b>prevention</b> (stopping illness before it starts: vaccines, smoke bans, screening) — never drift into penicillin cures or keyhole ops!</p>
+            </div>
+            <div class="wm-call" style="--cc:#B45309;--cw:#FFFBEB;">
+              <b>Dated British Evidence</b>
+              <p><i>Diphtheria 1942</i>, <i>NHS July 1948</i>, <i>1965 TV ad ban</i>, <i>July 2007 indoor smoking ban</i>, and <i>2016 plain packs</i> build authoritative AO1 depth.</p>
+            </div>
+            <div class="wm-call" style="--cc:#0F766E;--cw:#EEF7F6;">
+              <b>Explains HOW Law Works</b>
+              <p>Highlights why state reach mattered: free universal access for vaccines + binding legal enforcement for smoke-free spaces.</p>
+            </div>
+            <div class="wm-call" style="--cc:#6D28D9;--cw:#F5F3FF;">
+              <b>Criterion Held Steady</b>
+              <p>Sets up the balanced test for p.&nbsp;${pQ6b}: <i>scientific discovery vs nationwide state reach</i>.</p>
+            </div>
+          </aside>
         </div>
 
-        <div class="epb-chk" style="margin:0;border:1px solid #CBD5E1;border-radius:5px;padding:7px 12px;justify-content:space-between;background:#F8FAFC;font-size:8.6px;"><span><b>Self-check every essay:</b></span><span>&#9744; 3+ distinct aspects</span><span>&#9744; Exact date / name / figure</span><span>&#9744; Judgement tied to stem</span><span>&#9744; SPaG proofread</span></div>
-
-        <div class="epb-callout">
-          <b>&#9733; Self-Marking &amp; Free Online Mock Review</b><br>
-          ${esc(CFG.companionMockNote)}
+        <div class="wng-ex-note wng-ex-note-lt" style="background:${P.kt[4].wash};border-left-color:${P.kt[4].main};color:#14233C;">
+          <b style="color:${P.kt[4].main};">Continue Across Opposite Page (p.&nbsp;${pQ6b}) &rarr;</b> Read the balanced counter-paragraph weighing Science &amp; Technology and individual lifestyle choices, the final sustained verdict, and the +4 SPaG checklist.
         </div>
-        ${c107.ftr}
+        ${c118.ftr}
       </div>
     </div>
-  </section>`;
+  </section>`);
 
-  return [p106, p107];
+  // -----------------------------------------------------------------------
+  // p. 119 (R): Colour-Annotated Model (7 of 7) — Q6 Part 2 of 2 [16 + 4 SPaG]
+  // -----------------------------------------------------------------------
+  const c119 = runningChrome(pQ6b, '<b>Colour-Annotated Model (7 of 7)</b>', 'Q6 Part 2 of 2 · 16+4 SPaG', P.kt[4].main);
+  pages.push(`
+  <section class="page ${c119.sideCls} cf-page" data-page="${pQ6b}" data-kind="exam-model" style="--c:${P.kt[4].main};">
+    <header class="vh" style="--c:${P.kt[4].main};">
+      <div class="vh-main">
+        <div class="vh-kt">Paper 1 Section B &middot; Grade 8–9 Worked Model (Facing Spread) &middot; Q6 Continued</div>
+        <h1>Model Answer: Q6 Part 2 &mdash; Science, Verdict &amp; SPaG</h1>
+        <div class="vh-q">Notice how Science &amp; Technology and individual habits are weighed fairly before returning cleanly to the opening judgement.</div>
+      </div>
+      <div class="vh-hub">
+        <div class="vh-num-pill"><b>4/4</b><span>SPaG</span></div>
+      </div>
+    </header>
+    <div class="c-body-wrap">
+      ${edgeStripHtml ? edgeStripHtml(P.kt[4].main) : ''}
+      <div class="c-inner wng-mod-inner" style="gap:10px;">
+        <div class="med-spread-grid">
+          <div class="wm-prose wm-prose-essay med-spread-cell">
+            <div class="wm-sec-tag" style="color:#6D28D9;">FACTOR 3 (3RD ASPECT) &nbsp;&middot;&nbsp; SCIENCE, RESEARCH &amp; GENETIC SCREENING</div>
+            <p><mark class="hl-p">However, government action could never have succeeded without major breakthroughs in medical research, genetics, and diagnostic technology.</mark> <mark class="hl-y">In 1950, researchers Sir Richard Doll and Austin Bradford Hill proved the statistical link between smoking and lung cancer, giving ministers the solid evidence required to challenge tobacco firms. Soon afterwards, Rosalind Franklin&rsquo;s X-ray Photograph 51 in 1952 and Crick and Watson&rsquo;s 1953 double-helix model unlocked modern genetics, leading to the Human Genome Project of 2003.</mark></p>
+          </div>
+          <div class="wm-call" style="--cc:#6D28D9;--cw:#F5F3FF;">
+            <b>3rd Aspect Beyond Bullets</b>
+            <p>Weighs <b>Science &amp; Medical Research</b> (Doll &amp; Hill 1950, DNA 1953, Human Genome 2003) as an essential counter-factor.</p>
+          </div>
+
+          <div class="wm-prose wm-prose-essay med-spread-cell">
+            <p><mark class="hl-y">Today, genetic screening identifies inherited breast and ovarian cancer risks years before illness develops, while mobile NHS CT scans check high-risk older smokers early.</mark> <mark class="hl-g">Moreover, individual daily choices over diet, alcohol, and exercise still limit how far government campaigns such as Change4Life can prevent obesity, heart disease, and Type 2 diabetes.</mark></p>
+          </div>
+          <div class="wm-call" style="--cc:#0F766E;--cw:#EEF7F6;">
+            <b>Nuanced Limits</b>
+            <p>Shows balanced judgement by weighing high-tech screening AND individual lifestyle limits alongside state laws.</p>
+          </div>
+
+          <div class="wm-prose wm-prose-essay med-spread-cell med-spread-verdict" style="border-left-color:${P.kt[4].main};">
+            <div class="wm-sec-tag" style="color:${P.kt[4].main};">FINAL SUSTAINED VERDICT</div>
+            <p><mark class="hl-b">Overall, I strongly agree that government action has been the main reason for better disease prevention in Britain since c1900. Scientific breakthroughs by Doll, Hill, and geneticists uncovered hidden risks and built effective vaccines, while personal lifestyle habits remain vital. Nevertheless, without the British government funding free universal NHS vaccinations and enforcing binding anti-smoking laws from 1965 to 2016, scientific discoveries would never have protected millions of citizens evenly.</mark></p>
+          </div>
+          <div class="wm-call" style="--cc:${P.kt[4].main};--cw:${P.kt[4].wash};">
+            <b>Sustained Verdict</b>
+            <p>Echoes the opening criterion (<i>science uncovers; government funds &amp; scales evenly nationwide</i>) — securing top Level 4.</p>
+          </div>
+        </div>
+
+        <div class="med-l4-check" style="--c:${P.kt[4].main};--w:${P.kt[4].wash};--b:${P.kt[4].border};">
+          <div class="med-l4-hd">LEVEL 4 Q6 SELF-CHECK (13–16 / 16 CONTENT MARKS)</div>
+          <div class="med-l4-row">
+            <span>&#9745; Sustained &ldquo;how far&rdquo; verdict from intro to final line</span>
+            <span>&#9745; Stays 100% focused on <b>prevention</b> (zero cure drift)</span>
+            <span>&#9745; Weighs vaccines + cancer laws + science &amp; choice</span>
+            <span>&#9745; Zero parentheses &amp; strictly inside c1900–present</span>
+          </div>
+        </div>
+
+        <div class="wng-spag-mini med-spag-mini">
+          <div class="med-spag-hd">+4 SPaG CHECKLIST &mdash; HOW THIS ESSAY (395 WORDS, ZERO PARENTHESES) SECURES 4/4</div>
+          <div class="wng-spag-mini-grid">
+            <div><b>1. Spelling:</b> <i>diphtheria, immunisation, National Health Service, genetic screening, plain packaging.</i></div>
+            <div><b>2. Capitals &amp; Grammar:</b> Crisp tenses, accurate commas, capitals for <i>Human Genome Project</i> &amp; <i>Change4Life</i>.</div>
+            <div><b>3. Specialist Terms:</b> <i>non-infectious, universal access, statistical link, double-helix, compulsory.</i></div>
+          </div>
+        </div>
+
+        <div class="wng-ex-note wng-ex-note-lt" style="background:#FAF7F0;border-left-color:#14233C;color:#14233C;padding:9px 14px;font-size:10.0px;">
+          <b style="color:#14233C;">Next Section &rarr; 5-Page Fillable Visual Timeline (pp.&nbsp;${pOrgStart}–${pOrgEnd}) &amp; Archive Bank (p.&nbsp;${pArch}):</b> Rebuild all five eras chronologically from memory using the Word Banks on each page.
+        </div>
+        ${c119.ftr}
+      </div>
+    </div>
+  </section>`);
+
+  return pages;
 }
 
 // =========================================================================
-// CUSTOM BESPOKE VISUAL FOCUS PAGES (v5 Design C / Option B+: 7 Visual Guides + p. 115 Archive)
+// CUSTOM BESPOKE VISUAL FOCUS PAGES (v10 Design C / Option B+: 7 Visual Guides + p. 125 Archive)
 // =========================================================================
 const cfEdge = (hex) => `<div class="c-edge-strip" aria-hidden="true" style="background:${hex};"></div>`;
 
@@ -483,13 +1238,13 @@ const PENICILLIN_FLOW_SVG = `<svg viewBox="0 0 724 134" xmlns="http://www.w3.org
   </g>
 </svg>`;
 
-async function renderMedicineCustomPage(slot, pgNo, { esc, loadImageUri, makeSourceQrHtml, makeLessonQrHtml, P }) {
+async function renderMedicineCustomPage(slot, pgNo, { esc, loadImageUri, makeSourceQrHtml, makeLessonQrHtml, P, TOTAL_PAGES }) {
   const sideCls = pgNo % 2 === 1 ? 'recto' : 'verso';
   const cFoot = (leftTxt, accentHex) => `
     <footer class="run-foot" style="margin-top:auto;">
       <span>${leftTxt}</span>
       <span style="color:${accentHex};font-weight:700;">HistoryStep &middot; historystep.co.uk</span>
-      <span class="rf-pg">Page ${pgNo} of 118</span>
+      <span class="rf-pg">Page ${pgNo} of ${TOTAL_PAGES}</span>
     </footer>`;
 
   if (slot.key === 'medieval_mind') {
@@ -986,9 +1741,9 @@ async function renderMedicineCustomPage(slot, pgNo, { esc, loadImageUri, makeSou
     </section>`;
   }
 
-  // Default custom slot: wf_q2b_factors (p. 115)
+  // Default custom slot: wf_q2b_factors (p. 125)
   const k = P.kt[5];
-  const lessonQrHtml = await makeLessonQrHtml('lesson_5_7', { idSuffix: 'p115-57' });
+  const lessonQrHtml = await makeLessonQrHtml('lesson_5_7', { idSuffix: 'p125-57' });
   const archives = [
     ['TNA / Army Museum', 'RAMC War Diaries (WO 95) &amp; Unit Sick Returns', 'Daily wound totals, mud delays &amp; trench-foot rates.'],
     ['Army Medical Statistics', 'Field Medical Cards &amp; Official Medical History', 'Admission counts, gas tolls &amp; Thomas-splint survival.'],
@@ -1057,53 +1812,54 @@ async function renderMedicineCustomPage(slot, pgNo, { esc, loadImageUri, makeSou
 export const MEDICINE_COLOUR_CONFIG = {
   unitId: 'edexcel_medicine',
   slug: 'edexcel-medicine',
-  editionId: 'HS-CRB-MED-COLOUR-118P-V9',
-  versionLabel: 'v9',
+  editionId: 'HS-CRB-MED-COLOUR-128P-V10',
+  versionLabel: 'v10',
   designTheme: 'C',
   interiorBleed: true,
   allowHistoricalPdMaps: ['images/snow_cholera_map.jpg'],
-  pageCount: 118,
+  pageCount: 128,
+  examPageCount: 12,
   paperType: 'p1',
   expectedQuizQs: 80,
   quizPageCount: 8,
   answerKeyPageCount: 2,
-  uploadSheetFile: 'KDP_UPLOAD_SHEET_MEDICINE_COLOUR_118P_V9.md',
+  uploadSheetFile: 'KDP_UPLOAD_SHEET_MEDICINE_COLOUR_128P_V10.md',
   fileBase: 'HistoryStep-Medicine-Colour-Active-Recall-KDP',
   coverCropBox: [0.015, 0.018, 0.970, 0.945],
   uploadPrices: [
-    [9.99, ''],
-    [10.99, ' *(Recommended)*'],
-    [11.99, ''],
+    [10.99, ''],
+    [11.99, ' *(Recommended — £2.88 net)*'],
+    [12.99, ''],
   ],
 
-  // Spine text: 118p * 0.002252 in = 0.26574 in = 6.750 mm (KDP allows 79+ pages with >=1.59 mm each side)
+  // Spine text: 128p * 0.002252 in = 0.28826 in = 7.322 mm (KDP allows 79+ pages with >=1.59 mm each side)
   spineText: 'HISTORYSTEP · MEDICINE IN BRITAIN (c1250–PRESENT) · 1HI0/11',
   spineFontPt: 7.5,
 
-  // Combined Title + ": " + Subtitle = 63 + 2 + 73 = 138 chars (strictly <= 148 char desktop-safe target!)
+  // Combined Title + ": " + Subtitle = 63 + 2 + 74 = 139 chars (strictly <= 148 char desktop-safe target!)
   title: 'Medicine in Britain: Visual Revision Guide & Active Recall Book',
   coverTitle: 'Medicine in Britain',
   coverYears: 'c1250–present',
-  subtitle: 'For Edexcel GCSE Paper 1 (1HI0/11): c1250–present — Notes, Recall & 80 Qs',
+  subtitle: 'For Edexcel GCSE Paper 1 (1HI0/11): c1250–present — Notes, Recall & Models',
   seriesName: 'HistoryStep GCSE Visual Revision & Active Recall Series',
   boardPill: 'For Edexcel GCSE · Paper 1 (1HI0/11)',
   boardEyebrow: 'Independent GCSE History Visual Revision & Active Recall Book · For Edexcel 1HI0/11 (2026+)',
-  coverStrap: 'VISUAL REVISION GUIDE & ACTIVE RECALL BOOK',
+  coverStrap: 'VISUAL REVISION, ACTIVE RECALL & PAPER 1 MODELS',
   coverImage: 'images/med_banner_kt3_3_scutari_ward.jpg',
   frontCoverCaption: 'William Simpson — Ward at Scutari Hospital, Crimean War (1856)',
 
   // Option 1 Midnight Authority Retail Cover (Deep Clinical Sapphire #1E3A8A — distinct from Teal CME & Crimson CW!)
   coverBoardBar: 'For Edexcel GCSE (9–1) History',
   coverExamPill: '2026+ Exams',
-  coverTypeBadge: 'Full-Colour Revision Guide & Active Recall',
+  coverTypeBadge: 'Full-Colour Revision Guide & Exam Models',
   stepAccents: ['#93C5FD', '#F6CF78', '#5EEAD4'],
   coverSteps: [
-    ['1. Revise', '27 Topics · 7 Visuals · WF Atlas'],
+    ['1. Revise', '27 Topics · 7 Visuals · Atlas'],
     ['2. Recall', '27 Write-In Recall Spreads'],
-    ['3. Test', '80 Quiz Qs + Full Answers'],
+    ['3. Master', '80 Qs + 7 Colour Models'],
   ],
-  coverFootBold: 'Revise · Recall · Remember Every Fact',
-  coverFootSub: '118 Full-Colour Pages · Source Audio QRs · Paper 1 (1HI0/11)',
+  coverFootBold: 'Revise · Recall · Master Paper 1',
+  coverFootSub: '128 Full-Colour Pages · Active Recall & Grade 8–9 Models · Paper 1 (1HI0/11)',
   coverEras: [
     ['c1250–1500', 'Medieval'],
     ['c1500–1700', 'Renaissance'],
@@ -1170,8 +1926,8 @@ export const MEDICINE_COLOUR_CONFIG = {
       boxes: [
         { title: 'TERRAIN & TRENCHES', bullets: ['Ypres mud vs Arras chalk', 'Trench foot & fever (lice)', 'Shell shock (80,000+ cases)', 'Shrapnel (58%) & 3 gases'], foot: 'pp. 32–35 · Atlas p. 33' },
         { title: 'EVACUATION & KITS', bullets: ['RAMC, FANY & VAD nurses', 'RAP → ADS → CCS → Base', 'Brodie helmet & gas masks', 'Trains & smooth canal barges'], foot: 'pp. 36–37 · Focus p. 37' },
-        { title: 'SURGICAL BREAKTHROUGHS', bullets: ['Debridement & Carrel–Dakin', 'Thomas splint (80% → 20%)', '6 mobile X-ray vans at CCS', 'Cambrai blood & Gillies grafts'], foot: 'pp. 38–39 · Q2b p. 115' },
-        { title: 'EXAMINER TIPS (Q1–Q2)', bullets: ['No antibiotics yet in 1914–18', 'Q2a: weigh content + NOP', 'Q2b: name real archive (WO 95)', '16 marks (~25 mins total)'], foot: 'pp. 40, 108 & 115' },
+        { title: 'SURGICAL BREAKTHROUGHS', bullets: ['Debridement & Carrel–Dakin', 'Thomas splint (80% → 20%)', '6 mobile X-ray vans at CCS', 'Cambrai blood & Gillies grafts'], foot: 'pp. 38–39 · Q2b p. 125' },
+        { title: 'EXAMINER TIPS (Q1–Q2)', bullets: ['No antibiotics yet in 1914–18', 'Q2a: weigh content + NOP', 'Q2b: name real archive (WO 95)', '16 marks (~25 mins total)'], foot: 'pp. 40, 108 & 125' },
       ],
     },
     factorsHeader: 'CHAIN TWO PAPER 1 FACTORS IN Q4 & Q5/Q6 ESSAYS (c1250–present)',
@@ -1203,7 +1959,7 @@ export const MEDICINE_COLOUR_CONFIG = {
     boardLine: 'Aligned Nominatively to Edexcel 1HI0/11 (2026+)',
     subtitle: 'Circle R (re-read), A (practise), or G (exam-ready) across all 4 Thematic eras (Section B) and the Western Front (Section A).',
     startHereHtml: '<b>Start Here:</b> Master Timeline (<b>p.&nbsp;4</b>) &middot; Big Picture &amp; Quiz Scoreboard (<b>p.&nbsp;5</b>) &middot; Key Laws &amp; 16 Portraits (<b>pp.&nbsp;41–43</b>).',
-    mapBarRight: 'Visual Guides: pp. 11, 17, 23–24, 29, 31, 33, 37 &middot; Recall: pp. 44–97 &middot; Quiz: pp. 98–107 &middot; Exam: pp. 108–109 &middot; Timeline: pp. 110–114 &middot; Archives: p. 115',
+    mapBarRight: 'Visual Guides: pp. 11, 17, 23–24, 29, 31, 33, 37 &middot; Recall: pp. 44–97 &middot; Quiz: pp. 98–107 &middot; Exam &amp; Models: pp. 108–119 &middot; Timeline: pp. 120–124 &middot; Archives: p. 125',
     groups: [
       {
         ktNum: 1, heading: 'Era 1 · Medicine in Medieval England', years: 'c1250–c1500', rightMeta: '5 Spec Points · Section B',
@@ -1283,7 +2039,7 @@ export const MEDICINE_COLOUR_CONFIG = {
           { code: 'Sources Q2', label: 'Historical Enquiries', alt: true, rows: [
             { text: 'National & local sources: army, press, government, hospital, personal & statistics', topicIds: ['lesson_5_7'] },
             { text: 'Evaluating source strengths & limitations for enquiries (Q2a utility)', topicIds: ['lesson_5_7'] },
-            { text: 'Follow-up questions & selecting real archives (Q2b)', topicIds: ['lesson_5_7'], extraRef: 'Bank p. 115' },
+            { text: 'Follow-up questions & selecting real archives (Q2b)', topicIds: ['lesson_5_7'], extraRef: 'Bank p. 125' },
           ] },
         ],
       },
@@ -1292,11 +2048,11 @@ export const MEDICINE_COLOUR_CONFIG = {
   backCoverSpec: 'FOR EDEXCEL GCSE (9–1) HISTORY · c1250–PRESENT',
   backCoverHook: 'Revise visually. Recall from memory. Lock in every fact.',
   backCoverSub:
-    'A clear, structured 118-page full-colour revision guide covering Medicine in Britain (c1250–present) and the Western Front (1914–18) — built so every topic is easy to understand, test from memory, and review before exams.',
+    'A clear, structured 128-page full-colour revision guide covering Medicine in Britain (c1250–present) and the Western Front (1914–18) — built so every topic is easy to understand, recall from memory, and master with colour-annotated Grade 8–9 Paper 1 models.',
   backCoverBenefits: [
-    '<b>1. Full-Colour Visual Guide &amp; Giant Atlas:</b> 27 illustrated topic pages with key terms, active revision tasks, source audio QRs, 7 visual comparison guides, a full-page Western Front atlas &amp; 16 portraits.',
+    '<b>1. Full-Colour Visual Guide &amp; Giant Atlas:</b> 27 illustrated topic pages with Open Lesson QRs, 6 Key Terms, Active Revision Studio tasks, Source Audio QRs, 7 visual comparison guides, a rotated Western Front atlas &amp; 16 portraits.',
     '<b>2. 27 Facing Write-In Recall Spreads:</b> Cover the left-hand 1-minute summary, recall key facts on spacious 8.5&nbsp;mm lines (or aloud with free audio QRs), then green-pen gaps fast.',
-    '<b>3. 80 Quiz Questions, Exam Guide &amp; Timeline:</b> Rapid non-MCQ quiz with compact Answer Key, Paper 1 exam stems, 5-page fillable timeline, Western Front archives &amp; 80-min clock.',
+    '<b>3. Paper 1 Exam Masterclass &amp; 7 Colour-Annotated Models:</b> Full Paper 1 Mock Exam Paper (with Western Front Sources A &amp; B), 7 Grade 8–9 models (Q1–Q6), 80 quiz Qs + Key, 5-page fillable timeline &amp; Q2(b) Archive Bank.',
   ],
   backCoverQrText: 'Scan to hear all 27 British two-voice 1-minute audio recaps and explore extra quizzes free at',
   backCoverDisclaimer:
@@ -1304,7 +2060,7 @@ export const MEDICINE_COLOUR_CONFIG = {
   backCoverSeriesText: 'More Full-Colour GCSE Visual Revision & Active Recall Guides (Middle East · Cold War · Weimar · Elizabeth)',
   companionMockTitle: 'HistoryStep Full-Colour GCSE Visual Revision & Active Recall Series',
   companionMockNote:
-    'Scan the free QR code on p. 117 — or visit historystep.co.uk/?unit=edexcel_medicine — for timed Paper 1 practice, Western Front source tours, and browser-private Grade 8–9 model feedback with zero logins.',
+    'Scan the free QR code on p. 127 — or visit historystep.co.uk/?unit=edexcel_medicine — for timed Paper 1 practice, Western Front source tours, and browser-private Grade 8–9 model feedback with zero logins.',
   p80Subtitle: 'Three calm final checks before opening your Paper 1 booklet (1 hour 20 minutes · 52 marks including 4 SPaG).',
   p80Reminders: [
     ['1 · Lock Exact Historical Periods', 'Keep Medieval (c1250–c1500), Renaissance (c1500–c1700), 18th–19th Century (c1700–c1900), and Modern (c1900–present) sharply separated so every example matches the question dates.'],
@@ -1316,8 +2072,8 @@ export const MEDICINE_COLOUR_CONFIG = {
     ['Reference Dossier', 'pp. 41–43', '16 Key Laws &amp; Milestones + 16 colour portraits'],
     ['Part 2 · Active Recall', 'pp. 44–97', '27 facing Recall Keys &amp; 8.5 mm write-in sheets'],
     ['80-Question Quiz &amp; Key', 'pp. 98–107', 'Non-MCQ retrieval check across all 5 topics'],
-    ['Paper 1 Exam Section', 'pp. 108–109', 'Quick-Map, formulas, traps &amp; 8 practice stems'],
-    ['Fillable Timeline &amp; Archives', 'pp. 110–115', '5 organiser pages (80-min clock) &amp; Q2(b) Archive Bank'],
+    ['Paper 1 Exam &amp; Models', 'pp. 108–119', 'Quick-Map, Mock Paper (Sources A &amp; B) &amp; 7 Grade 8–9 models'],
+    ['Fillable Timeline &amp; Archives', 'pp. 120–125', '5 organiser pages (80-min clock) &amp; Q2(b) Archive Bank'],
   ],
   customTocLabels: {
     medieval_mind: 'Medieval Mind',
@@ -1419,6 +2175,7 @@ export const MEDICINE_COLOUR_CONFIG = {
     'images/edexcel_medicine/kt5/med_kt5_l54_banner_ccs_ambulance_bertrancourt_1918.jpg': 'Bertrancourt CCS Ambulance Loading (1918)',
     'images/edexcel_medicine/kt5/med_kt5_l54_b6_vad_ambulance_train_etaples_iwm3089.jpg': 'Olive Mudie-Cooke, Étaples Train (1919)',
     'images/edexcel_medicine/maps/med_map_kt5_western_front_rotated_atlas_1914_18.svg': 'Rotated Atlas: Western Front & Ypres Inset',
+    'images/cheshire_regiment_trench_opt.jpg': 'Cheshire Regt in Somme Trench, Jul 1916 (IWM Q 3990)',
   },
 
   // Read-only in-memory SVG cleanup: strip bottom y=676 dark takeaway bar & floating legend cards on legacy 1080×740 maps.
@@ -1704,13 +2461,86 @@ export const MEDICINE_COLOUR_CONFIG = {
 .v5-trap-roomy > b { font-size: 11.2px !important; margin-bottom: 3px !important; }
 .v5-q2b-model { background: #FFFFFF; border-left: 3.5px solid var(--kt5); border-radius: 0 5px 5px 0; padding: 8px 11px; font-size: 10.25px; line-height: 1.35; color: #1E293B; }
 .v5-q2b-model b { color: var(--kt5); margin-right: 4px; }
+
+/* ---- v10 Paper 1 Exam Masterclass (pp. 108–119) Scoped Helpers ---- */
+.med-time-bar { display: flex; height: 24px; border-radius: 4px; overflow: hidden; font-size: 8.4px; font-weight: 800; color: #FFFFFF; text-align: center; line-height: 24px; flex: 0 0 auto; }
+.med-stim-cap { font-size: 9.15px; line-height: 1.36; color: #475569; margin-top: 7px; font-style: italic; }
+.med-srcb-quote { font-size: 10.9px !important; line-height: 1.54 !important; display: flex; flex-direction: column; gap: 8px; margin-top: 5px; }
+.med-srcb-quote p { margin: 0; }
+.med-seca-list { gap: 11px; justify-content: space-between; }
+.med-q-row { flex: 1 1 auto; grid-template-columns: 54px 1fr 90px !important; padding: 12px 13px !important; font-size: 10.85px !important; }
+.med-q-row > b:first-child { font-size: 11.6px !important; }
+.med-contrast { background: #FAF7F0; border: 1px solid #DFD5C0; border-top: 2.5px solid var(--c, #14233C); border-radius: 0 0 6px 6px; padding: 10px 12px; flex: 0 0 auto; }
+.med-contrast-hd { font-family: 'Inter', sans-serif; font-size: 8.6px; font-weight: 800; letter-spacing: 0.06em; color: var(--c, #14233C); margin-bottom: 6px; }
+.med-tbl { width: 100%; border-collapse: collapse; font-size: 10.1px; background: #FFFFFF; }
+.med-tbl th { background: #14233C; color: #FFFFFF; padding: 5.5px 8px; text-align: left; font-size: 8.4px; letter-spacing: 0.04em; text-transform: uppercase; }
+.med-tbl td { padding: 8.5px 8px; border-bottom: 0.75px solid #E2E8F0; line-height: 1.38; color: #1E293B; vertical-align: top; }
+.med-tbl tr:nth-child(even) td { background: #F8FAFC; }
+.med-q2b-prose { gap: 10px !important; padding: 11px 6px 10px 2px !important; }
+.med-q2b-step { display: flex; flex-direction: column; gap: 4.5px; padding-bottom: 8px; border-bottom: 0.8px solid #E2E8F0; }
+.med-q2b-step:last-child { border-bottom: none; padding-bottom: 0; }
+.med-q2b-step p { font-size: 13.6px !important; line-height: 1.48 !important; }
+.med-q3-bonus { background: #F8FAFC; border: 1px solid #CBD5E1; border-top: 2.5px solid #6D28D9; border-radius: 0 0 6px 6px; padding: 8px 11px; flex: 0 0 auto; }
+.med-q3b-hd { font-size: 8.4px; font-weight: 800; letter-spacing: 0.06em; color: #6D28D9; margin-bottom: 5px; }
+.med-q3b-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.med-q3b-card { background: #FFFFFF; border-left: 3.5px solid var(--c, #7C2D12); border-radius: 0 5px 5px 0; padding: 6.5px 9px; font-size: 9.7px; line-height: 1.35; color: #1E293B; }
+.med-q3b-card > b { color: var(--c, #7C2D12); }
+.page[data-page="111"] .wm-prose p { font-size: 14.75px; line-height: 1.60; }
+.page[data-page="111"] .wm-call { padding: 12px 13px; }
+.page[data-page="111"] .med-tbl td { padding: 9.5px 9px; font-size: 10.2px; }
+.page[data-page="112"] .wm-prose { gap: 10px; padding: 11px 6px 10px 2px; }
+.page[data-page="112"] .wm-prose p { font-size: 13.7px; line-height: 1.51; }
+.page[data-page="112"] .wm-rail { gap: 10px; }
+.page[data-page="112"] .wm-call { padding: 11px 13px; }
+.page[data-page="112"] .wm-call p { font-size: 10.5px; line-height: 1.42; }
+.page[data-page="113"] .med-q2b-step { padding-bottom: 11px; }
+.page[data-page="113"] .med-tbl td { padding: 10.5px 8px; }
+.page[data-page="114"] .wm-prose { gap: 11px; padding: 13px 6px 12px 2px; }
+.page[data-page="114"] .wm-prose p { font-size: 14.35px; line-height: 1.56; }
+.page[data-page="114"] .wm-rail { gap: 10px; }
+.page[data-page="114"] .wm-call { padding: 10.5px 12px; }
+.page[data-page="114"] .wm-call p { font-size: 10.4px; line-height: 1.40; }
+.page[data-page="114"] .med-q3-bonus { padding: 9.5px 12px; }
+.page[data-page="114"] .med-q3b-card { padding: 8px 10px; font-size: 9.95px; line-height: 1.36; }
+.page[data-page="114"] .med-contrast { padding: 9.5px 12px; }
+.page[data-page="114"] .med-tbl td { padding: 8px 9px; font-size: 10.0px; line-height: 1.36; }
+.page[data-page="114"] .wng-ex-note { padding: 10px 14px; font-size: 10.2px; }
+.page[data-page="115"] .wm-prose { gap: 10px; padding: 11px 6px 10px 2px; }
+.page[data-page="115"] .wm-prose-12 p { font-size: 13.75px; line-height: 1.51; }
+.page[data-page="115"] .wm-rail { gap: 10px; }
+.page[data-page="115"] .wm-call { padding: 11px 13px; }
+.page[data-page="115"] .wm-call p { font-size: 10.5px; line-height: 1.42; }
+.page[data-page="116"] .wm-prose,
+.page[data-page="118"] .wm-prose { gap: 9px; padding: 11px 6px 10px 2px; }
+.page[data-page="116"] .wm-prose-essay p,
+.page[data-page="118"] .wm-prose-essay p { font-size: 14.0px; line-height: 1.50; }
+.page[data-page="116"] .wm-divider,
+.page[data-page="118"] .wm-divider { margin: 2px 0; }
+.page[data-page="116"] .wm-rail,
+.page[data-page="118"] .wm-rail { gap: 10px; }
+.page[data-page="116"] .wm-call,
+.page[data-page="118"] .wm-call { padding: 10.5px 12px; }
+.page[data-page="116"] .wm-call p,
+.page[data-page="118"] .wm-call p { font-size: 10.4px; line-height: 1.40; }
+.med-spread-grid { display: grid; grid-template-columns: 1.66fr 1fr; gap: 10px 16px; align-items: start; flex: 1 1 auto; }
+.med-spread-cell { padding: 10px 8px 9px 2px; border-top: none; border-bottom: 0.9px solid #E2E8F0; gap: 5px; }
+.med-spread-cell:first-child { border-top: 2.5px solid #14233C; padding-top: 12px; }
+.med-spread-verdict { border-bottom: 1.2px solid #CBD5E1; background: #FAFBFD; padding: 10px 11px 11px 11px; border-left: 3.5px solid var(--c, #0F766E); }
+.med-spread-cell p { font-size: 14.2px !important; line-height: 1.54 !important; }
+.med-spread-grid .wm-call { padding: 10px 12px; align-self: start; }
+.med-spread-grid .wm-call p { font-size: 10.4px; line-height: 1.42; }
+.med-l4-check { background: var(--w, #EEF7F6); border: 1px solid var(--b, #99D5CE); border-left: 4px solid var(--c, #0F766E); border-radius: 0 6px 6px 0; padding: 8px 12px; flex: 0 0 auto; }
+.med-l4-hd { font-size: 8.5px; font-weight: 800; letter-spacing: 0.06em; color: var(--c, #0F766E); margin-bottom: 4px; }
+.med-l4-row { display: grid; grid-template-columns: 1fr 1fr; gap: 3px 14px; font-size: 9.5px; color: #14233C; line-height: 1.34; }
+.med-spag-mini { padding: 9px 13px !important; margin-top: 0 !important; }
+.med-spag-hd { font-size: 8.6px; font-weight: 800; letter-spacing: 0.06em; color: #14233C; margin-bottom: 6px; }
 `,
 
   // Title, p.2, p.3, p.4, p.5 copy overrides
   p1Pillars: [
-    ['Part 1 · Full Colour', '27 Topics · 7 Visuals · WF Atlas'],
+    ['Part 1 · Full Colour', '27 Topics · 7 Visuals · Atlas'],
     ['Part 2 · Write-In Recall', '27 Recall Spreads + Audio QRs'],
-    ['Part 3 · Retrieval', '80 Quiz Qs + 5p Timeline'],
+    ['Part 3 · Exam Masterclass', '80 Qs + Mock & 7 Models'],
   ],
   p2Steps: [
     [
@@ -1722,8 +2552,8 @@ export const MEDICINE_COLOUR_CONFIG = {
       'Every spread pairs a <b>Left-Hand 1-Min Recall Key</b> with a matching <b>Right-Hand 1-Min Recall Sheet</b>. Cover the left page, write 3 facts per pillar on spacious 8.5&nbsp;mm lines — OR scan the top-right <b>1-MIN AUDIO QR</b> and <b>say them out loud</b> — then check and fix every gap in <b>green pen</b>.',
     ],
     [
-      'Part 3 — 80 Quiz Qs, Paper 1 Guide & 5-Era Timeline (Pages 98–115)',
-      'Test all <b>80 Quick-Fire Retrieval Questions</b> (pp. 98–105), mark fast with the compact 2-page Answer Key (pp. 106–107), learn every <b>Paper 1 stem &amp; trap</b> (pp. 108–109), fill the <b>5-page Visual Timeline Organiser</b> (pp. 110–114 + 80-min Clock), and master Q2(b) archives &amp; 7 Factors (p. 115).',
+      'Part 3 — 80 Quiz Qs, Paper 1 Masterclass & 5-Era Timeline (Pages 98–125)',
+      'Test all <b>80 Quick-Fire Retrieval Questions</b> (pp. 98–105), mark fast with the compact 2-page Answer Key (pp. 106–107), attempt our full <b>Paper 1 Mock Exam Paper</b> with Western Front Sources A &amp; B (pp. 108–110), study <b>7 colour-annotated Grade 8–9 models</b> (pp. 111–119), fill the <b>5-page Visual Timeline Organiser</b> (pp. 120–124 + 80-min Clock), and master Q2(b) archives &amp; 7 Factors (p. 125).',
     ],
   ],
   p2RulesHeading: 'Three Golden Rules for Top-Band Paper 1 Writing',
@@ -1746,10 +2576,10 @@ export const MEDICINE_COLOUR_CONFIG = {
     <tr class="kt-sep" style="--c:var(--navy);--w:#f1f5f9;--b:#cbd5e1;"><td colspan="7">Reference, Quizzes, Paper 1 Exam Guide &amp; 5-Era Fillable Timeline</td></tr>
     <tr class="meta-row"><td class="toc-code" style="--c:var(--navy);">REF</td><td>Key Laws &amp; Institutions (p. 41) &middot; Colour Who&rsquo;s Who — 16 Figures (pp. 42–43)</td><td class="toc-pg">pp. 41–43</td><td class="toc-pg">&mdash;</td><td class="c" style="--c:var(--navy);"><span class="chk-sq"></span></td><td class="c">&mdash;</td><td class="c">&mdash;</td></tr>
     <tr class="meta-row"><td class="toc-code" style="--c:var(--kt4);">QUIZ</td><td>80 Quick-Fire Quiz Qs (pp. 98–105) &amp; Compact Answer Key (pp. 106–107)</td><td class="toc-pg">pp. 98–107</td><td class="toc-pg">&mdash;</td><td class="c">&mdash;</td><td class="c">&mdash;</td><td class="c" style="--c:var(--kt4);"><span class="chk-sq"></span></td></tr>
-    <tr class="meta-row"><td class="toc-code" style="--c:var(--gold);">EXAM</td><td>Paper 1 Quick-Map (p. 108) &amp; 8 Fresh Exercise-Book Stems (p. 109)</td><td class="toc-pg">pp. 108–109</td><td class="toc-pg">&mdash;</td><td class="c" style="--c:var(--gold);"><span class="chk-sq"></span></td><td class="c">&mdash;</td><td class="c">&mdash;</td></tr>
-    <tr class="meta-row"><td class="toc-code" style="--c:var(--kt3);">ORG</td><td>5-Page Fillable Visual Timeline Organiser (pp. 110–114) + 80-Min Exam Clock</td><td class="toc-pg">pp. 110–114</td><td class="toc-pg">&mdash;</td><td class="c" style="--c:var(--kt3);"><span class="chk-sq"></span></td><td class="c">&mdash;</td><td class="c">&mdash;</td></tr>
-    <tr class="meta-row"><td class="toc-code" style="--c:var(--kt5);">ARCH</td><td>Western Front Q2(b) Follow-Up Archive &amp; 7 Factors Cheat-Sheet</td><td class="toc-pg">p. 115</td><td class="toc-pg">&mdash;</td><td class="c" style="--c:var(--kt5);"><span class="chk-sq"></span></td><td class="c">&mdash;</td><td class="c">&mdash;</td></tr>
-    <tr class="meta-row"><td class="toc-code" style="--c:#475569;">BACK</td><td>Picture Credits (p. 116) &middot; Free Audio Hub (p. 117) &middot; Command Words &amp; Details (p. 118)</td><td class="toc-pg">pp. 116–118</td><td class="toc-pg">&mdash;</td><td class="c">&mdash;</td><td class="c">&mdash;</td><td class="c">&mdash;</td></tr>`,
+    <tr class="meta-row"><td class="toc-code" style="--c:var(--gold);">EXAM</td><td>Paper 1 Quick-Map, Mock Paper &amp; 7 Colour-Annotated Models</td><td class="toc-pg">pp. 108–119</td><td class="toc-pg">&mdash;</td><td class="c" style="--c:var(--gold);"><span class="chk-sq"></span></td><td class="c">&mdash;</td><td class="c">&mdash;</td></tr>
+    <tr class="meta-row"><td class="toc-code" style="--c:var(--kt3);">ORG</td><td>5-Page Fillable Visual Timeline Organiser (pp. 120–124) + 80-Min Exam Clock</td><td class="toc-pg">pp. 120–124</td><td class="toc-pg">&mdash;</td><td class="c" style="--c:var(--kt3);"><span class="chk-sq"></span></td><td class="c">&mdash;</td><td class="c">&mdash;</td></tr>
+    <tr class="meta-row"><td class="toc-code" style="--c:var(--kt5);">ARCH</td><td>Western Front Q2(b) Follow-Up Archive &amp; 7 Factors Cheat-Sheet</td><td class="toc-pg">p. 125</td><td class="toc-pg">&mdash;</td><td class="c" style="--c:var(--kt5);"><span class="chk-sq"></span></td><td class="c">&mdash;</td><td class="c">&mdash;</td></tr>
+    <tr class="meta-row"><td class="toc-code" style="--c:#475569;">BACK</td><td>Picture Credits (p. 126) &middot; Free Audio Hub (p. 127) &middot; Command Words &amp; Details (p. 128)</td><td class="toc-pg">pp. 126–128</td><td class="toc-pg">&mdash;</td><td class="c">&mdash;</td><td class="c">&mdash;</td><td class="c">&mdash;</td></tr>`,
   quizScoreboard: [
     ['Medieval & Renaissance (98–99)', 'var(--kt1)'],
     ['18th–19th Century (100–101)', 'var(--kt3)'],
@@ -1903,7 +2733,7 @@ export const MEDICINE_COLOUR_CONFIG = {
     { kind: 'whos-who', pIdx: 1 }, // p. 43 (R) Portraits 9–16 -> Part 2 starts on EVEN p. 44!
   ],
   extraPostOrgPages: [
-    { key: 'wf_q2b_factors', ktNum: 5 }, // p. 115 (R) -> p. 116 Credits, p. 117 Hub, p. 118 Back!
+    { key: 'wf_q2b_factors', ktNum: 5 }, // p. 125 (R) -> p. 126 Credits, p. 127 Hub, p. 128 Back!
   ],
 
   // 1 Giant 90°-Rotated Full-Page Vector GIS Atlas (p. 33) — 9.5–11.5 pt print text!
@@ -3225,7 +4055,7 @@ export const MEDICINE_COLOUR_CONFIG = {
         ]},
         { h: '3 · Q2b (4m) — Picking the Right Archive', b: [
           '**Match record to question:** Want **casualty totals?** → *Army statistics / hospital books*. Want **daily mud reality?** → *Diaries or photos*. Want **new surgery?** → *BMJ / Lancet articles*.',
-          '**Full 4-step guide:** Check our dedicated **Q2(b) Archive Cheat-Sheet on p. 115**!',
+          '**Full 4-step guide:** Check our dedicated **Q2(b) Archive Cheat-Sheet on p. 125**!',
           '**Name real records:** Cite *RAMC War Diaries (WO 95)* or *CCS Admission Books* — never vague “websites”.',
         ]},
       ],
@@ -3233,7 +4063,7 @@ export const MEDICINE_COLOUR_CONFIG = {
         ['**Cross-checking types wins marks:** pairing emotional diaries with dry army statistics balances limits.', 'Even censored newspapers reveal *what the public was told* at home.'],
         ['**Never call a source “useless” or “biased = bad”.** Always explain *what it IS useful for*.', 'Generic answers like “a museum” or “RAMC records” drop marks on Q2(b).'],
       ],
-      sig: ['**Worth 12 of the 16 Section A marks** (Q2a 8m + Q2b 4m) — pure exam technique!', 'Review exact real archives & 4-step recipe on **p. 115**.'],
+      sig: ['**Worth 12 of the 16 Section A marks** (Q2a 8m + Q2b 4m) — pure exam technique!', 'Review exact real archives & 4-step recipe on **p. 125**.'],
       figures: [['BMJ / Lancet', 'Peer-checked medical journals'], ['TNA (WO 95)', 'RAMC War Diaries archive']],
       terms: [
         ['NOP', 'Nature, Origin, Purpose'], ['Censorship', 'Wartime press control'],
@@ -3387,15 +4217,15 @@ export const MEDICINE_COLOUR_CONFIG = {
     },
   ],
 
-  // 8 Fresh Paper 1 Practice Stems (p. 107) — ZERO overlap with kdp_book_unseen_1 OR June 2024–26!
+  // 8 Fresh Paper 1 Practice Stems (pp. 109–110) — ZERO overlap with kdp_book_mock_1..3 OR June 2024–26!
   examPracticeBank: [
     {
       group: 'Section A — Historic Environment: Western Front (16 marks · ~25 mins)',
       items: [
         { q: 'Q1(a)', ktNum: 5, stem: 'Describe one feature of the evacuation of casualties from the frontline Regimental Aid Post.', marks: '2m' },
         { q: 'Q1(b)', ktNum: 5, stem: 'Describe one feature of the underground hospital at Arras.', marks: '2m' },
-        { q: 'Q2(a)', ktNum: 5, stem: 'How useful are Sources A and B for an enquiry into the effects of the trench environment on soldiers’ health? (Use sources from pp. 34–35 or online hub.)', marks: '8m' },
-        { q: 'Q2(b)', ktNum: 5, stem: 'How could you follow up Source A to find out more about methods used to prevent trench foot (such as whale oil and dry socks)?', marks: '4m' },
+        { q: 'Q2(a)', ktNum: 5, stem: 'How useful are Sources A and B for an enquiry into the effects of the trench environment on soldiers’ health?', marks: '8m' },
+        { q: 'Q2(b)', ktNum: 5, stem: 'How could you follow up Source B to find out more about methods used to prevent trench foot?', marks: '4m' },
       ],
     },
     {
@@ -3403,13 +4233,13 @@ export const MEDICINE_COLOUR_CONFIG = {
       items: [
         { q: 'Q3 · Compare', ktNum: 1, stem: 'Explain one way in which ideas about the causes of disease in the period c1500–c1700 were similar to ideas about the causes of disease in the period c1250–c1500.', marks: '4m' },
         { q: 'Q4 · Explain', ktNum: 3, stem: 'Explain why there were rapid improvements in surgery in the period c1700–c1900.', bullets: ['chloroform (1847)', 'carbolic acid (1865)'], marks: '12m' },
-        { q: 'Q5 · Essay', ktNum: 3, stem: '‘The work of John Snow was the most important factor in improving public health in the period c1700–c1900.’ How far do you agree?', bullets: ['the Broad Street pump', 'the Public Health Act (1875)'], marks: '16+4 SPaG' },
+        { q: 'Q5 · Essay', ktNum: 3, stem: '‘The work of John Snow was the most important factor in improving public health in the period c1700–c1900.’ How far do you agree?', bullets: ['the Broad Street pump (1854)', 'the Public Health Act (1875)'], marks: '16+4 SPaG' },
         { q: 'OR Q6', ktNum: 4, stem: '‘Government action has been the main reason for improvements in the prevention of disease in Britain in the period c1900–present.’ How far do you agree?', bullets: ['mass vaccinations', 'the fight against lung cancer'], marks: '16+4 SPaG' },
       ],
     },
   ],
 
-  // 5-PAGE FILLABLE VISUAL KNOWLEDGE ORGANISER TIMELINE (pp. 108–112 + Paper 1 80-min Clock on p. 112!)
+  // 5-PAGE FILLABLE VISUAL KNOWLEDGE ORGANISER TIMELINE (pp. 120–124 + Paper 1 80-min Clock on p. 124!)
   examClockTitle: '80-Minute Paper 1 Exam Clock (1 hr 20 mins)',
   examClockSub: '52 marks total (48 + 4 SPaG on Q5/Q6 only) · Section A first (25 mins) → Section B (55 mins)',
   examClockGridCols: '1.15fr 1.15fr 1.6fr 0.7fr',
@@ -3428,7 +4258,7 @@ export const MEDICINE_COLOUR_CONFIG = {
 
   fillableTimelineOrganiser: [
     {
-      pageNum: 110, ktBadge: 'PART 1 OF 5 · MEDIEVAL · c1250–c1500',
+      pageNum: 120, ktBadge: 'PART 1 OF 5 · MEDIEVAL · c1250–c1500',
       heading: 'Fillable Visual Organiser: Medieval Medicine',
       range: 'Church, Four Humours, Care & 1348 Black Death',
       accentKt: 1, hasExamClock: false,
@@ -3463,7 +4293,7 @@ export const MEDICINE_COLOUR_CONFIG = {
       ],
     },
     {
-      pageNum: 111, ktBadge: 'PART 2 OF 5 · RENAISSANCE · c1500–c1700',
+      pageNum: 121, ktBadge: 'PART 2 OF 5 · RENAISSANCE · c1500–c1700',
       heading: 'Fillable Visual Organiser: Medical Renaissance',
       range: 'Print, Royal Society, Vesalius, Harvey & 1665 Plague',
       accentKt: 2, hasExamClock: false,
@@ -3498,7 +4328,7 @@ export const MEDICINE_COLOUR_CONFIG = {
       ],
     },
     {
-      pageNum: 112, ktBadge: 'PART 3 OF 5 · 18TH–19TH CENTURY · c1700–c1900',
+      pageNum: 122, ktBadge: 'PART 3 OF 5 · 18TH–19TH CENTURY · c1700–c1900',
       heading: 'Fillable Visual Organiser: Industrial Revolution',
       range: 'Germ Theory, Jenner, Nightingale, Surgery & 1875 Act',
       accentKt: 3, hasExamClock: false,
@@ -3533,7 +4363,7 @@ export const MEDICINE_COLOUR_CONFIG = {
       ],
     },
     {
-      pageNum: 113, ktBadge: 'PART 4 OF 5 · MODERN BRITAIN · c1900–present',
+      pageNum: 123, ktBadge: 'PART 4 OF 5 · MODERN BRITAIN · c1900–present',
       heading: 'Fillable Visual Organiser: Modern Medicine',
       range: 'DNA, High-Tech, NHS, Penicillin & Lung Cancer',
       accentKt: 4, hasExamClock: false,
@@ -3568,7 +4398,7 @@ export const MEDICINE_COLOUR_CONFIG = {
       ],
     },
     {
-      pageNum: 114, ktBadge: 'PART 5 OF 5 · WESTERN FRONT · 1914–1918',
+      pageNum: 124, ktBadge: 'PART 5 OF 5 · WESTERN FRONT · 1914–1918',
       heading: 'Fillable Visual Organiser: Western Front',
       range: 'Terrain, Illnesses, Evacuation & Surgical Experiments + 80-Min Clock',
       accentKt: 5, hasExamClock: true,
@@ -3608,16 +4438,16 @@ export const MEDICINE_COLOUR_CONFIG = {
   lookInsidePages: { v1: 6, map: 33, blurt: 45 },
   lookInsideLabels: ['Full-Colour Topic Page', 'Rotated Western Front Atlas', 'Write-In Recall Sheet'],
 
-  amazonDescriptionHtml: `<p><b>Revise visually. Recall from memory. Lock in every fact for exam day.</b></p>
-<p>Designed in one seamless study flow inside a <b>118-page full-colour 8.5 &times; 11 in paperback (with bleed)</b>, this HistoryStep guide pairs modern colour-masthead visual revision pages with <b>100% Source Audio QRs</b>, a <b>90&deg;-rotated full-page Western Front &amp; Ypres Salient Atlas</b>, <b>7 bespoke visual comparison, archival &amp; flowchart guides</b>, <b>27 facing Active Recall spreads</b>, 80 quick-fire quiz questions with a compact 2-page Answer Key, a <b>5-page Fillable Visual Knowledge Organiser Timeline</b>, and a dedicated Western Front Q2(b) Archive &amp; 7 Factors cheat-sheet.</p>
+  amazonDescriptionHtml: `<p><b>Revise visually. Recall from memory. Master Paper 1 with Grade 8–9 colour-annotated models.</b></p>
+<p>Designed in one seamless study flow inside a <b>128-page full-colour 8.5 &times; 11 in paperback (with bleed)</b>, this HistoryStep guide pairs modern colour-masthead visual revision pages with <b>100% Source Audio QRs</b>, a <b>90&deg;-rotated full-page Western Front &amp; Ypres Salient Atlas</b>, <b>7 bespoke visual comparison, archival &amp; flowchart guides</b>, <b>27 facing Active Recall spreads</b>, 80 quick-fire quiz questions with a compact 2-page Answer Key, a complete <b>Paper 1 Mock Exam Paper (with Western Front Sources A &amp; B) plus 7 colour-annotated Grade 8–9 worked models</b>, a <b>5-page Fillable Visual Knowledge Organiser Timeline</b>, and a dedicated Western Front Q2(b) Archive &amp; 7 Factors cheat-sheet.</p>
 <ul>
   <li><b>Part 1 &mdash; Visual Revision Guide + 7 Visual Focuses + Rotated Atlas (pp. 6–43):</b> <b>27 full-colour visual topic pages</b> (20 Thematic across Medieval, Renaissance, 18th–19th Century &amp; Modern Britain + 7 Western Front), <b>every visual source linked to a British Studio Audio QR</b>, <b>7 bespoke visual guides</b> (Four Humours Wheel, 1349 Tournai vs 1665 Plague Street Diptych, John Snow&rsquo;s Original 1854 Spot Map + Bazalgette Cutaway + 315 vs 37 Chart + 5-Step Public Health Flowchart, Liston 1846 &amp; St Bart&rsquo;s c.1895 + 3-Barrier Surgical Flowchart, Penicillin 4-Factor Chain, 775-Year Matrix &amp; 4-Stage Evacuation Blueprint), a <b>90&deg;-rotated full-page Western Front &amp; Ypres Atlas</b> (p. 33), 16 key laws &amp; 16 colour portraits.</li>
   <li><b>Part 2 &mdash; 27 Facing Active Recall Spreads (pp. 44–97):</b> Every left-hand <b>1-Min Recall Key</b> sits directly opposite its matching right-hand <b>8.5&nbsp;mm Recall Sheet</b> (with 3-line Quick Exam-Link Recall and free British Studio Audio QRs). Cover the left page, recall written or aloud, then green-pen instantly.</li>
-  <li><b>Part 3 &mdash; 80 Quick-Fire Quiz Qs, Paper 1 Guide &amp; 5-Page Fillable Timeline (pp. 98–115):</b> 80 unique non-MCQ questions (Medieval–Renaissance, 18th–19th Century, Modern &amp; Western Front/Mixed) with a compact 2-page Answer Key, Paper 1 quick-map, <b>8 fresh exercise-book practice stems</b>, a <b>5-page Fillable Visual Knowledge Organiser Timeline</b> with Word Banks &amp; 80-min Exam Clock, plus the Q2(b) Archive &amp; 7 Factors cheat-sheet.</li>
+  <li><b>Part 3 &mdash; 80 Quiz Qs, Paper 1 Masterclass, 7 Grade 8–9 Models &amp; 5-Page Timeline (pp. 98–125):</b> 80 unique non-MCQ questions with a compact 2-page Answer Key, Paper 1 Quick-Map, a full <b>Paper 1 Mock Exam Paper</b> embedding commercial-cleared Western Front Sources A &amp; B directly on the page, <b>7 full colour-annotated Grade 8–9 worked model answers</b> covering Q1(a)/(b), Q2(a), Q2(b), Q3, Q4, and facing 16+4 SPaG spreads for both Q5 and Q6, a <b>5-page Fillable Visual Knowledge Organiser Timeline</b> with Word Banks &amp; 80-min Exam Clock, plus the Q2(b) Archive &amp; 7 Factors cheat-sheet.</li>
 </ul>
 <p><b>Independent study guide aligned nominatively to Pearson Edexcel GCSE (9–1) History Paper 1, Option 11 (1HI0/11);</b> not endorsed by Pearson Education Ltd. <b>100% genuine archives &amp; commercially cleared assets (zero AI artwork, zero modern raster maps).</b></p>`,
 
-  // Back matter (pp. 116–118)
+  // Back matter (pp. 126–128)
   provLegalNote:
     '<b>Cartographic &amp; Legal Note:</b> The 90&deg;-rotated Western Front Atlas (p. 33) and Four Humours vector diagram (p. 11) are original HistoryStep IP generated from Natural Earth public-domain coastlines. John Snow&rsquo;s 1854 Broad Street lithograph (p. 23) is a pre-1900 public-domain primary historical document. 2D faithful archival scans are verified under <i>THJ Systems Ltd v Sheridan</i> [2023] EWCA Civ 1354 &amp; applicable UK/US public-domain terms. Complete accession IDs &amp; URLs are held at <b>historystep.co.uk</b>.',
   p79AudioText: 'Stream all 27 British two-voice revision recaps plus every visual source tour — ideal for recalling key facts out loud without looking at the page.',
@@ -3627,14 +4457,14 @@ export const MEDICINE_COLOUR_CONFIG = {
     ['27', 'Full-Colour Visual Pages'],
     ['1+7', 'Rotated Atlas & Visuals'],
     ['27', 'Facing Recall Spreads'],
-    ['80', 'Quiz Qs + 5p Timeline'],
+    ['80+7', 'Quiz Qs + Exam Models'],
   ],
   p80RightsNote: (assetCount, provPg) =>
     `<b>Archival Rights &amp; Provenance:</b> Zero AI-generated artwork; zero modern raster maps; ${assetCount} verified commercially cleared assets listed on p.&nbsp;${provPg}.`,
   p80Disclaimer:
     '<b>Board Disclaimer:</b> Aligned nominatively to Pearson Edexcel GCSE (9–1) History Paper 1, Option 11 (1HI0/11), 2026+ revised assessment model. Independent publication; not endorsed by or affiliated with Pearson Education Ltd.',
 
-  // Hard-fail banned jargon & drift scanner (runs on ALL 118 rendered pages!)
+  // Hard-fail banned jargon & drift scanner (runs on ALL 128 rendered pages!)
   bannedExtra: [
     ['Banned clinical jargon: Clostridium', 'clostridium', 'i'],
     ['Banned clinical jargon: Bartonella quintana', 'bartonella\\s+quintana', 'i'],
@@ -3648,5 +4478,5 @@ export const MEDICINE_COLOUR_CONFIG = {
   ],
 
   // Key pages exported to PNG previews for full Eyes-First visual inspection via read_file
-  previewShotPages: [1, 2, 3, 4, 5, 6, 7, 10, 11, 12, 14, 16, 17, 18, 20, 21, 22, 23, 24, 25, 28, 29, 30, 31, 32, 33, 36, 37, 40, 41, 42, 43, 44, 45, 98, 106, 108, 109, 110, 114, 115, 116, 117, 118],
+  previewShotPages: [1, 2, 3, 4, 5, 6, 11, 17, 23, 24, 29, 31, 33, 37, 40, 41, 42, 43, 44, 45, 98, 106, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 124, 125, 126, 127, 128],
 };

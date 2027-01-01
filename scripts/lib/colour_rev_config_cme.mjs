@@ -1,8 +1,8 @@
 /**
  * scripts/lib/colour_rev_config_cme.mjs
  *
- * Per-unit editorial config (~15% data layer) for the HistoryStep 80-page
- * Full-Colour 8.5 × 11 in (Standard Color) Visual Revision Guide & Active Recall Book (v8):
+ * Per-unit editorial config (~15% data layer) for the HistoryStep 86-page
+ * Full-Colour 8.5 × 11 in (Standard Color) Visual Revision Guide & Active Recall Book (v14):
  *
  *   Conflict in the Middle East, 1945–1995 (`cme_new`)
  *   Aligned to Pearson Edexcel GCSE (9–1) History Paper 2P (Option P5, 1HI0/P5), 2026+
@@ -15,16 +15,617 @@
  * via `scripts/audit_kdp_commercial_rights.cjs` — zero external raster maps, zero CC BY-SA, zero NC/ND.
  */
 
+// =========================================================================
+// 8-PAGE PAPER 2P EXAM MASTERCLASS, MOCK PAPER & COLOUR-ANNOTATED MODELS (pp. 72–79)
+// =========================================================================
+const CME_HL_LEGEND = (items) => `
+  <div class="wm-legend">
+    ${items.map(([cls, lbl]) => `<span class="wm-leg-item"><i class="wm-swatch ${cls}"></i>${lbl}</span>`).join('')}
+  </div>`;
+
+async function renderCmeExamPages({ esc, runningChrome, P, CFG, L, PAPER_PRESET, edgeStripHtml, makeLessonQrHtml }) {
+  const pages = [];
+  const pQuick = L.examQuickMapPg; // 72 (V)
+  const pMock = L.examPracticePg;  // 73 (R)
+  const pQ1 = pMock + 1;           // 74 (V)
+  const pQ2 = pQ1 + 1;             // 75 (R)
+  const pQ3a = pQ2 + 1;            // 76 (V)
+  const pQ3b = pQ3a + 1;           // 77 (R)
+  const pQ3c = pQ3b + 1;           // 78 (V)
+  const pClinic = pQ3c + 1;        // 79 (R)
+
+  // -----------------------------------------------------------------------
+  // p. 72 (V): Paper 2P Exam Quick-Map, Formulas & Top Traps
+  // -----------------------------------------------------------------------
+  const eqm = CFG.examQuickMap;
+  const startersByIdx = [
+    [
+      ['Opening', '“One consequence of [event] was that…”'],
+      ['Fact', '“For example, in [month/year], [actor / figure]…”'],
+      ['Impact', '“This meant that [who] now faced…”'],
+      ['Finish', '“As a result, relations between [A] and [B]…”'],
+    ],
+    [
+      ['Link 1→2', '“This triggered / directly led to… because…”'],
+      ['Turn Pt', '“Tensions escalated when [actor] decided to…”'],
+      ['Own Fact', '“Furthermore, a third crucial step was…”'],
+      ['End Link', '“By [year], this chain had brought about…”'],
+    ],
+    [
+      ['Answer', '“[X] was crucial for [Y] because it changed…”'],
+      ['Shift', '“Before [X], … Afterwards, [concrete shift]…”'],
+      ['Nuance', '“However, its impact was limited because…”'],
+      ['Target', '“Overall, this mattered for [Y] because…”'],
+    ],
+  ];
+  const c72 = runningChrome(pQuick, `<b>${esc(PAPER_PRESET.label)} Exam Quick-Map</b>`, 'For Edexcel 1HI0/P5 (2026+)', P.kt[2].main);
+  const q72 = await makeLessonQrHtml('', { label: 'EXAM HUB', idSuffix: `p${pQuick}-hub` });
+  const qCardsHtml = eqm.questions.map((q, i) => {
+    const k = P.kt[i + 1];
+    const st = startersByIdx[i] || [];
+    return `
+    <div class="eqm-card" style="--c:${k.main};--w:${k.wash};--b:${k.border};">
+      <div class="eqm-top"><h3>${esc(q.code)}</h3><span>${esc(q.marks)} &middot; ${esc(q.mins)}</span></div>
+      <div class="eqm-stem">&ldquo;${esc(q.stem)}&rdquo;</div>
+      <div class="eqm-grid">
+        <div><b>Top-Band Structure:</b> ${esc(q.formula)}</div>
+        <div><b style="color:#991B1B;">Avoid This Trap:</b> ${esc(q.avoid)}</div>
+      </div>
+      <div class="eqm-starters">
+        ${st.map(([lbl, txt]) => `<div><b>${esc(lbl)}:</b> ${esc(txt)}</div>`).join('')}
+      </div>
+    </div>`;
+  }).join('');
+
+  pages.push(`
+  <section class="page ${c72.sideCls} cf-page" data-page="${pQuick}" data-kind="exam-quick-map" style="--c:${P.kt[2].main};">
+    <header class="vh" style="--c:${P.kt[2].main};">
+      <div class="vh-main">
+        <div class="vh-kt">Paper 2P Exam Masterclass &middot; 2026+ Specification &middot; For Edexcel 1HI0/P5</div>
+        <h1>Paper 2P Quick-Map, Formulas &amp; Top Traps</h1>
+        <div class="vh-q">${esc(eqm.duration)} &middot; ${esc(eqm.totalMarks)}</div>
+      </div>
+      <div class="vh-hub">
+        <div class="vh-num-pill"><b>P2P</b><span>55 MINS</span></div>
+        ${q72}
+      </div>
+    </header>
+    <div class="c-body-wrap">
+      ${edgeStripHtml(P.kt[2].main)}
+      <div class="c-inner eqm-inner">
+        ${qCardsHtml}
+
+        <div class="cme-time-bar">
+          <div style="width:7%;background:#475569;">Plan 3m</div>
+          <div style="width:22%;background:${P.kt[1].main};">Q1(a)+(b) &middot; 12 min</div>
+          <div style="width:27%;background:${P.kt[2].main};">Q2 Narrative &middot; 15 min</div>
+          <div style="width:37%;background:${P.kt[3].main};">Q3 (Pick 2 &times; 8m) &middot; 22 min</div>
+          <div style="width:7%;background:#B45309;">Check 3m</div>
+        </div>
+
+        <div>
+          <div class="p2-sec-lbl" style="border-bottom-color:var(--gold);color:#92400E;"><span>Top 6 Reasons Answers Drop Below Level 3</span><small>Check before writing any timed answer</small></div>
+          <div class="caps-grid">
+            ${eqm.markCaps.map(([h, d]) => `<div class="cap-item"><b>${esc(h)}</b>${esc(d)}</div>`).join('')}
+          </div>
+        </div>
+
+        <div class="wng-ex-note" style="padding:10px 14px;font-size:9.6px;">
+          <b>Next 7 Pages (pp. ${pMock}–${pClinic}):</b> Attempt our full <b>Paper 2P Mock Exam Paper</b> in your <b>own exercise book</b> (p.&nbsp;${pMock}), study all <b>5 full colour-annotated Grade 8–9 model answers</b> (pp.&nbsp;${pQ1}–${pQ3c}), then finish with the <b>Examiner Upgrade Clinic</b> (p.&nbsp;${pClinic}).
+        </div>
+        ${c72.ftr}
+      </div>
+    </div>
+  </section>`);
+
+  // -----------------------------------------------------------------------
+  // p. 73 (R): Full Paper 2P Mock Exam Paper (55 mins · 32 marks)
+  // -----------------------------------------------------------------------
+  const c73 = runningChrome(pMock, '<b>Paper 2P Mock Exam Paper</b>', '1HI0/P5 · Exercise Book', P.kt[1].main);
+  pages.push(`
+  <section class="page ${c73.sideCls} cf-page" data-page="${pMock}" data-kind="exam-stimulus" style="--c:${P.kt[1].main};">
+    <header class="vh" style="--c:${P.kt[1].main};">
+      <div class="vh-main">
+        <div class="vh-kt">Full Paper 2P Mock Exam &middot; 55 Minutes &middot; 32 Marks &middot; Zero Sources &middot; Zero SPaG</div>
+        <h1>Mock Exam Paper: Paper 2P</h1>
+        <div class="vh-q">Attempt Q1(a), Q1(b), Q2, and TWO options from Q3 in your own exercise book &mdash; full models on pp. ${pQ1}–${pQ3c}.</div>
+      </div>
+      <div class="vh-hub">
+        <div class="vh-num-pill" style="min-width:78px;"><b style="font-size:11.5px;letter-spacing:0.04em;">PAPER 2P</b><span>32 MARKS</span></div>
+      </div>
+    </header>
+    <div class="c-body-wrap">
+      ${edgeStripHtml(P.kt[1].main)}
+      <div class="c-inner wng-ex-inner cme-mock-inner">
+        <div class="wng-q2-rule">ANSWER QUESTION 1(a), QUESTION 1(b), QUESTION 2, AND TWO OF THE THREE OPTIONS IN QUESTION 3 &middot; 55 MINS</div>
+
+        <div class="wng-stem-box" style="--c:${P.kt[1].main};">
+          <div class="wng-stem-top"><span class="wng-qpill" style="background:${P.kt[1].main};">Q1(a)</span><span class="wng-qmeta">4 marks &middot; ~6 mins &middot; Worked Model on p. ${pQ1}</span></div>
+          <p class="wng-stem-txt">Explain one consequence of <b>the formation of the United Arab Republic (1958)</b>.</p>
+
+          <div class="wm-divider" style="margin:11px 0;"></div>
+
+          <div class="wng-stem-top"><span class="wng-qpill" style="background:${P.kt[1].main};">Q1(b)</span><span class="wng-qmeta">4 marks &middot; ~6 mins &middot; Worked Model on p. ${pQ1}</span></div>
+          <p class="wng-stem-txt">Explain one consequence of <b>the Israeli raid on Samu (1966)</b>.</p>
+          <p class="wng-stem-sub">Write two short, focused paragraphs in your exercise book &mdash; state one clear outcome AFTER each event plus exact facts.</p>
+        </div>
+
+        <div class="wng-stem-box" style="--c:${P.kt[2].main};">
+          <div class="wng-stem-top"><span class="wng-qpill" style="background:${P.kt[2].main};">Q2</span><span class="wng-qmeta">8 marks &middot; ~15 mins &middot; Worked Model on p. ${pQ2}</span></div>
+          <p class="wng-stem-txt">Write a narrative account analysing <b>the key events leading to the Treaty of Washington (1979)</b>.</p>
+          <div class="wng-bul-box" style="margin-top:8px;">
+            <span>You may use the following in your answer:</span>
+            <ul>
+              <li>Sadat&rsquo;s visit to Israel (1977)</li>
+              <li>the Camp David Agreements (1978)</li>
+            </ul>
+            <small>You <b>must</b> also use information of your own. Link 3+ chronological stages with clear cause-and-effect glue.</small>
+          </div>
+        </div>
+
+        <div class="wng-stem-box wng-q2-wrap" style="--c:${P.kt[3].main};gap:9px;">
+          <div class="wng-q2-rule" style="background:${P.kt[3].main};color:#FFFFFF;">QUESTION 3 &mdash; ANSWER <b>TWO</b> OF THE FOLLOWING THREE OPTIONS (NEVER ALL THREE!) &middot; 8 + 8 = 16 MARKS &middot; ~22 MINS</div>
+          <div class="wng-q3-list" style="gap:8px;">
+            <div class="wng-q3-row" style="border-left-color:${P.kt[1].main};"><b>Opt 1</b><div><span>Explain the importance of <b>the creation of the Israeli Defence Forces (1948)</b> for the survival of the state of Israel.</span><small>Focus on what difference unified command &amp; reserves made for Israel&rsquo;s survival.</small></div><em style="color:${P.kt[1].main};">8 marks &middot; ~11 min<br>Model p. ${pQ3a}</em></div>
+            <div class="wng-q3-row" style="border-left-color:${P.kt[2].main};"><b>Opt 2</b><div><span>Explain the importance of <b>the PFLP airplane hijacks (1970)</b> for international attitudes towards the Palestinian issue.</span><small>Weigh global media publicity against Western condemnation &amp; diplomatic isolation.</small></div><em style="color:${P.kt[2].main};">8 marks &middot; ~11 min<br>Model p. ${pQ3b}</em></div>
+            <div class="wng-q3-row" style="border-left-color:${P.kt[3].main};"><b>Opt 3</b><div><span>Explain the importance of <b>the oil crisis (1973)</b> for the involvement of the USA and the USSR in the Middle East.</span><small>Explain how OAPEC&rsquo;s embargo changed BOTH American mediation and Soviet influence.</small></div><em style="color:${P.kt[3].main};">8 marks &middot; ~11 min<br>Model p. ${pQ3c}</em></div>
+          </div>
+        </div>
+
+        <div class="wng-plan-strip">
+          <div class="cme-ps-hd">55-MINUTE EXERCISE-BOOK TIMING &amp; PRE-MARK CHECKLIST</div>
+          <div class="cme-ps-grid">
+            <div><b>1 &middot; Set Timer (55 min)</b><span>Close Part 1 &amp; attempt all four answers in silence on lined paper.</span></div>
+            <div><b>2 &middot; Q1(a)+(b) (12 min)</b><span>Give one outcome AFTER each event + dated facts + causal link.</span></div>
+            <div><b>3 &middot; Q2 Narrative (15 min)</b><span>Link 3+ chronological stages using both bullets + own knowledge.</span></div>
+            <div><b>4 &middot; Q3 Pick Two (22 min)</b><span>Answer <b>two options only</b>; end every paragraph tied to Target Y.</span></div>
+          </div>
+        </div>
+
+        <div class="wng-ex-note" style="padding:12px 16px;font-size:9.8px;">
+          <b>Model Answers &amp; Free Online Bonus:</b> Study all 5 full colour-annotated models on <b>pp.&nbsp;${pQ1}–${pQ3c}</b> and the Upgrade Clinic on <b>p.&nbsp;${pClinic}</b>. ${esc(CFG.companionMockNote)}
+        </div>
+        ${c73.ftr}
+      </div>
+    </div>
+  </section>`);
+
+  // -----------------------------------------------------------------------
+  // p. 74 (V): Colour-Annotated Grade 8–9 Models (1 of 5) — Q1(a) & Q1(b) [4 + 4m]
+  // -----------------------------------------------------------------------
+  const c74 = runningChrome(pQ1, '<b>Colour-Annotated Models (1 of 5)</b>', 'Q1(a) & Q1(b) · 4 + 4 Marks', P.kt[1].main);
+  pages.push(`
+  <section class="page ${c74.sideCls} cf-page" data-page="${pQ1}" data-kind="exam-model" style="--c:${P.kt[1].main};">
+    <header class="vh" style="--c:${P.kt[1].main};">
+      <div class="vh-main">
+        <div class="vh-kt">Paper 2P Grade 8–9 Worked Models (1 of 5) &middot; Question 1(a) &amp; Question 1(b) [4 + 4 marks]</div>
+        <h1>Models: Q1(a) UAR 1958 &amp; Q1(b) Samu Raid 1966</h1>
+        <div class="vh-q">Consequence questions award marks strictly for outcomes AFTER the event &mdash; keep each answer concise and razor-sharp.</div>
+      </div>
+      <div class="vh-hub">
+        <div class="vh-num-pill"><b>4+4</b><span>~12 MINS</span></div>
+      </div>
+    </header>
+    <div class="c-body-wrap">
+      ${edgeStripHtml(P.kt[1].main)}
+      <div class="c-inner wng-mod-inner">
+        ${CME_HL_LEGEND([['b', 'Clear Consequence AFTER'], ['y', 'Dated Supporting Facts'], ['g', 'Explicit Causal Link']])}
+
+        <div class="wm-layout" style="flex:0 0 auto;">
+          <div class="wm-prose">
+            <div class="wm-sec-tag" style="color:${P.kt[1].main};">Q1(a) &nbsp;&middot;&nbsp; FORMATION OF THE UNITED ARAB REPUBLIC, 1958 &nbsp;&middot;&nbsp; 4 / 4 MARKS</div>
+            <p><mark class="hl-b">One consequence of the formation of the United Arab Republic in February 1958 was that it heightened Israeli fears of encirclement and sharpened tension across the Middle East.</mark> <mark class="hl-y">By uniting Egypt and Syria under President Gamal Abdel Nasser, the union placed Arab states on both Israel&rsquo;s northern and southern borders under one Pan-Arab leadership and lifted Egypt&rsquo;s regional prestige.</mark> <mark class="hl-g">This meant that Israeli planners treated Nasser&rsquo;s unity drive as a direct security threat, while pro-Western Arab monarchs such as King Hussein of Jordan feared nationalist unrest at home.</mark></p>
+
+            <div class="wm-divider"></div>
+
+            <div class="wm-sec-tag" style="color:${P.kt[2].main};">Q1(b) &nbsp;&middot;&nbsp; ISRAELI RAID ON SAMU, 1966 &nbsp;&middot;&nbsp; 4 / 4 MARKS</div>
+            <p><mark class="hl-b">One consequence of the Israeli raid on Samu in November 1966 was that it humiliated King Hussein and weakened Jordan&rsquo;s grip on the West Bank.</mark> <mark class="hl-y">Israeli armour entered the Jordanian-controlled town in broad daylight, killing fifteen Jordanian soldiers and flattening over one hundred homes alongside a clinic and school.</mark> <mark class="hl-g">As a result, furious Palestinian protests erupted across West Bank cities, leaving Hussein under intense pressure to align with Egypt and pushing Arab governments closer to the May 1967 crisis.</mark></p>
+          </div>
+
+          <aside class="wm-rail">
+            <div class="wm-call" style="--cc:${P.kt[1].main};--cw:${P.kt[1].wash};">
+              <b>Strictly AFTER the Event</b>
+              <p>Both blue openings jump straight into what changed <i>next</i> — border fears after Feb 1958, and West Bank protests after Nov 1966.</p>
+            </div>
+            <div class="wm-call" style="--cc:#B45309;--cw:#FFFBEB;">
+              <b>Crisp Dated AO1</b>
+              <p><i>Egypt &amp; Syria under Nasser</i>, <i>fifteen Jordanian soldiers</i>, and <i>over one hundred homes</i> hit Level 2 immediately with zero waffle.</p>
+            </div>
+            <div class="wm-call" style="--cc:#166534;--cw:#F0FDF4;">
+              <b>Causal Glue Seals 4/4</b>
+              <p>Closing with <i>&ldquo;This meant that&hellip;&rdquo;</i> and <i>&ldquo;As a result&hellip;&rdquo;</i> proves clear AO2 explanation across ~75 words per answer.</p>
+            </div>
+          </aside>
+        </div>
+
+        <div class="cme-contrast-box">
+          <div class="cme-cb-hd">CAUSE VS CONSEQUENCE &mdash; AVOID THE ZERO-MARK TRAP ON QUESTION 1</div>
+          <table class="cme-tbl">
+            <thead><tr><th style="width:15%;">Score</th><th style="width:42%;">What Weak Answers Write (Cause / Retell Trap)</th><th>Why Our Models Score 4 / 4 Each</th></tr></thead>
+            <tbody>
+              <tr><td><b style="color:#991B1B;">0–1 / 4</b></td><td>&ldquo;Nasser became popular after the 1956 Suez Crisis, so Syria asked to join Egypt.&rdquo; <i>(Explains a CAUSE before 1958.)</i></td><td>Starts strictly AFTER Feb 1958, showing Israeli border fears and pressure on conservative Arab monarchs.</td></tr>
+              <tr><td><b style="color:#991B1B;">1–2 / 4</b></td><td>&ldquo;A Fatah mine killed three Israeli soldiers, so tanks raided Samu.&rdquo; <i>(Retells the trigger without explaining impact.)</i></td><td>Connects the Samu destruction directly to West Bank protests, Hussein&rsquo;s humiliation, and the 1967 escalation.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="wng-ex-note wng-ex-note-lt" style="background:${P.kt[1].wash};border-left-color:${P.kt[1].main};color:#14233C;">
+          <b style="color:${P.kt[1].main};">Timed Exam Check:</b> Real 4/4 answers are tight (~70–80 words each; zero parentheses). Spend <b>12 minutes total</b> on Q1(a)+(b) to protect full writing time for Q2 and Q3.
+        </div>
+        ${c74.ftr}
+      </div>
+    </div>
+  </section>`);
+
+  // -----------------------------------------------------------------------
+  // p. 75 (R): Colour-Annotated Grade 8–9 Model (2 of 5) — Q2 Narrative [8m]
+  // -----------------------------------------------------------------------
+  const c75 = runningChrome(pQ2, '<b>Colour-Annotated Model (2 of 5)</b>', 'Q2 Narrative · 8 Marks', P.kt[3].main);
+  pages.push(`
+  <section class="page ${c75.sideCls} cf-page" data-page="${pQ2}" data-kind="exam-model" style="--c:${P.kt[3].main};">
+    <header class="vh" style="--c:${P.kt[3].main};">
+      <div class="vh-main">
+        <div class="vh-kt">Paper 2P Grade 8–9 Worked Model (2 of 5) &middot; Question 2 Analytical Narrative [8 marks]</div>
+        <h1>Model Answer: Q2 Treaty of Washington (1979)</h1>
+        <div class="vh-q">&ldquo;Write a narrative account analysing the key events leading to the Treaty of Washington (1979).&rdquo;</div>
+      </div>
+      <div class="vh-hub">
+        <div class="vh-num-pill"><b>8/8</b><span>~15 MINS</span></div>
+      </div>
+    </header>
+    <div class="c-body-wrap">
+      ${edgeStripHtml(P.kt[3].main)}
+      <div class="c-inner wng-mod-inner">
+        ${CME_HL_LEGEND([['b', 'Chronological Stage'], ['y', 'Bullet & Dated Facts'], ['p', '3rd+ Aspect (Own Knowledge)'], ['g', 'Causal Narrative Glue']])}
+
+        <div class="wm-layout">
+          <div class="wm-prose wm-prose-12">
+            <p><mark class="hl-b">The path to the Treaty of Washington began after Kissinger&rsquo;s shuttle diplomacy and the reopening of the Suez Canal in June 1975 left Egypt still struggling under heavy military debt.</mark> <mark class="hl-p">When cutting food subsidies sparked deadly bread riots in Cairo in January 1977, and Menachem Begin&rsquo;s right-wing Likud party won Israel&rsquo;s election that May,</mark> <mark class="hl-g">President Anwar Sadat feared wider multinational peace talks would stall among hardliners. As a result, he decided only a bold direct move could recover Sinai and win American economic backing.</mark></p>
+
+            <p><mark class="hl-g">This urgency directly triggered</mark> <mark class="hl-b">Sadat&rsquo;s historic visit to Jerusalem in November 1977,</mark> where <mark class="hl-y">he became the first Arab leader to address Israel&rsquo;s Knesset, offering full diplomatic recognition in exchange for occupied land.</mark> <mark class="hl-g">His speech shattered thirty years of diplomatic taboo and prompted</mark> <mark class="hl-p">Begin to make a reciprocal visit to Ismailia in December 1977.</mark> However, direct negotiations soon stalled over Israeli settlements in Sinai and competing claims over Palestinian rights.</p>
+
+            <p><mark class="hl-g">To break this deadlock, United States President Jimmy Carter invited Sadat and Begin to thirteen days of secluded talks at Camp David in September 1978.</mark> <mark class="hl-y">Carter&rsquo;s mediation produced the Camp David Accords, setting one framework for bilateral Egypt–Israel peace and a second for five-year Palestinian autonomy.</mark> <mark class="hl-g">These agreements led directly to the signing of the Treaty of Washington on 26 March 1979,</mark> <mark class="hl-p">returning Sinai in phased stages and evacuating Yamit by April 1982 in return for full diplomatic ties and free Suez shipping, though Arab League states suspended Egypt and Palestinian leaders protested that statehood stayed unresolved.</mark></p>
+          </div>
+
+          <aside class="wm-rail">
+            <div class="wm-call" style="--cc:${P.kt[3].main};--cw:${P.kt[3].wash};">
+              <b>Clear Beginning &rarr; End</b>
+              <p>Flows smoothly across 1975–77 pressures &rarr; Nov 1977 visit &rarr; Sep 1978 summit &rarr; 26 Mar 1979 treaty signing.</p>
+            </div>
+            <div class="wm-call" style="--cc:#6B21A8;--cw:#FAF5FF;">
+              <b>3+ Aspects Past Level 2</b>
+              <p>Using only the 2 bullets caps Q2 at Level 2. Adding Cairo bread riots, Begin&rsquo;s Ismailia visit, and Yamit unlocks <b>7–8/8</b>.</p>
+            </div>
+            <div class="wm-call" style="--cc:#166534;--cw:#F0FDF4;">
+              <b>Explicit Causal Glue</b>
+              <p><i>&ldquo;As a result&hellip;&rdquo;</i>, <i>&ldquo;This urgency directly triggered&hellip;&rdquo;</i>, and <i>&ldquo;To break this deadlock&hellip;&rdquo;</i> turn events into analysis.</p>
+            </div>
+            <div class="wm-call" style="--cc:#B45309;--cw:#FFFBEB;">
+              <b>Balanced Perspectives</b>
+              <p>Notes both bilateral diplomatic gains and Arab League / Palestinian objections calmly and factually.</p>
+            </div>
+          </aside>
+        </div>
+
+        <div class="cme-chain-strip" style="--c:${P.kt[3].main};--w:${P.kt[3].wash};">
+          <div><b>STAGE 1 &middot; 1975–77 CONTEXT</b><span>Suez reopens, Cairo bread riots &amp; Begin wins &rarr; Sadat seeks direct breakthrough</span></div>
+          <div class="cme-cs-arr">&rarr;</div>
+          <div><b>STAGE 2 &middot; NOV 77–SEP 78</b><span>Knesset speech &rarr; Ismailia stall &rarr; Carter brokers 13-day Camp David Accords</span></div>
+          <div class="cme-cs-arr">&rarr;</div>
+          <div><b>STAGE 3 &middot; 26 MAR 1979</b><span>Treaty of Washington: Sinai return &amp; Yamit exit; Arab League boycott follows</span></div>
+        </div>
+
+        <div class="wng-ex-note wng-ex-note-lt" style="background:${P.kt[3].wash};border-left-color:${P.kt[3].main};color:#14233C;">
+          <b style="color:${P.kt[3].main};">Style Check (250 words, zero parentheses):</b> Dates sit naturally inside running prose (<i>&ldquo;in November 1977&rdquo;</i>, never <i>&ldquo;(1977)&rdquo;</i>). Write strictly in past-tense third person &mdash; never as a diary.
+        </div>
+        ${c75.ftr}
+      </div>
+    </div>
+  </section>`);
+
+  // -----------------------------------------------------------------------
+  // p. 76 (V): Colour-Annotated Grade 8–9 Model (3 of 5) — Q3 Opt 1 IDF (1948) [8m]
+  // -----------------------------------------------------------------------
+  const c76 = runningChrome(pQ3a, '<b>Colour-Annotated Model (3 of 5)</b>', 'Q3 Option 1 · 8 Marks', P.kt[1].main);
+  pages.push(`
+  <section class="page ${c76.sideCls} cf-page" data-page="${pQ3a}" data-kind="exam-model" style="--c:${P.kt[1].main};">
+    <header class="vh" style="--c:${P.kt[1].main};">
+      <div class="vh-main">
+        <div class="vh-kt">Paper 2P Grade 8–9 Worked Model (3 of 5) &middot; Question 3 Option 1 [8 marks]</div>
+        <h1>Model Answer: Q3 Opt 1 &mdash; Creation of the IDF (1948)</h1>
+        <div class="vh-q">&ldquo;Explain the importance of the creation of the Israeli Defence Forces (1948) for the survival of the state of Israel.&rdquo;</div>
+      </div>
+      <div class="vh-hub">
+        <div class="vh-num-pill"><b>8/8</b><span>~11 MINS</span></div>
+      </div>
+    </header>
+    <div class="c-body-wrap">
+      ${edgeStripHtml(P.kt[1].main)}
+      <div class="c-inner wng-mod-inner">
+        ${CME_HL_LEGEND([['b', 'Importance Claim (X → Y)'], ['y', 'Dated Own Knowledge'], ['g', 'Mini-Judgement Back to Y']])}
+
+        <div class="wm-layout">
+          <div class="wm-prose wm-prose-12">
+            <p><mark class="hl-b">The creation of the Israeli Defence Forces in May 1948 was decisive for the survival of Israel because it merged divided underground militias into one disciplined national army during a five-front invasion.</mark> Before statehood, Jewish fighters were split across the Haganah, Irgun, and Lehi under rival leaders with severe shortages of armour and aircraft. <mark class="hl-y">By unifying all three groups under one command, Prime Minister David Ben-Gurion achieved military coordination that the five invading Arab armies lacked. During the four-week First Truce in June 1948, the reorganised IDF absorbed rifles, artillery, and Avia S-199 fighters flown in through the Czech arms deal and expanded towards 100,000 troops.</mark> <mark class="hl-g">This made a vital difference to Israel&rsquo;s survival because, once fighting resumed in July, coordinated IDF brigades broke Egyptian lines, reopened the Burma Road to West Jerusalem, and secured 78 per cent of former Mandate land behind the 1949 Green Line.</mark></p>
+
+            <p><mark class="hl-b">Equally important for long-term survival, the IDF established compulsory military service and rapid reserve mobilisation across a small, vulnerable state.</mark> Because <mark class="hl-y">neighbouring Arab governments signed temporary 1949 armistices rather than peace treaties and cross-border fedayeen raids persisted, Israel paired immigration under the 1950 Law of Return with citizen-soldier training so frontier settlements could mobilise quickly.</mark> Bringing armed factions under elected state authority also prevented dangerous internal armed splits inside the new republic. <mark class="hl-g">Overall, creating the IDF was crucial for Israel&rsquo;s survival because it enabled the state both to win in 1948–49 and to deter hostile neighbours afterwards.</mark></p>
+          </div>
+
+          <aside class="wm-rail">
+            <div class="wm-call" style="--cc:${P.kt[1].main};--cw:${P.kt[1].wash};">
+              <b>Anchored to Target Y</b>
+              <p>Every paragraph opens and closes answering <i>&ldquo;what difference did it make for the survival of Israel?&rdquo;</i></p>
+            </div>
+            <div class="wm-call" style="--cc:#B45309;--cw:#FFFBEB;">
+              <b>Precision Evidence</b>
+              <p><i>Haganah/Irgun/Lehi</i>, <i>June 1948 truce</i>, <i>Czech arms deal</i>, <i>Burma Road</i>, <i>78% Green Line</i>, and <i>1950 Law of Return</i>.</p>
+            </div>
+            <div class="wm-call" style="--cc:#166534;--cw:#F0FDF4;">
+              <b>Immediate + Lasting Impact</b>
+              <p>Paragraph 1 explains 1948–49 battlefield survival; Paragraph 2 explains post-1949 reserves and state unity.</p>
+            </div>
+            <div class="wm-call" style="--cc:#6B21A8;--cw:#FAF5FF;">
+              <b>Not a War Story</b>
+              <p>Uses 1948–49 battles strictly as proof of unified command rather than turning Q3 into a Q2 chronology.</p>
+            </div>
+          </aside>
+        </div>
+
+        <div class="cme-chain-strip" style="--c:${P.kt[1].main};--w:${P.kt[1].wash};">
+          <div><b>BEFORE MAY 1948</b><span>Separate militias (Haganah, Irgun, Lehi) &amp; acute heavy-weapon shortages</span></div>
+          <div class="cme-cs-arr">&rarr;</div>
+          <div><b>WHAT CHANGED (1948)</b><span>Single national IDF command, Czech arms airlift &amp; ~100,000 troops</span></div>
+          <div class="cme-cs-arr">&rarr;</div>
+          <div><b>DIFFERENCE FOR SURVIVAL (Y)</b><span>Won 1948–49 war (78% held) + citizen reserve system deterred attack</span></div>
+        </div>
+
+        <div class="wng-ex-note wng-ex-note-lt" style="background:${P.kt[1].wash};border-left-color:${P.kt[1].main};color:#14233C;">
+          <b style="color:${P.kt[1].main};">Exam-Room Reminder (244 words, zero parentheses):</b> Pick <b>ONLY TWO</b> of the three Q3 options (~11 mins each). All three options are modelled across <b>pp.&nbsp;${pQ3a}–${pQ3c}</b>.
+        </div>
+        ${c76.ftr}
+      </div>
+    </div>
+  </section>`);
+
+  // -----------------------------------------------------------------------
+  // p. 77 (R): Colour-Annotated Grade 8–9 Model (4 of 5) — Q3 Opt 2 PFLP Hijacks (1970) [8m]
+  // -----------------------------------------------------------------------
+  const c77 = runningChrome(pQ3b, '<b>Colour-Annotated Model (4 of 5)</b>', 'Q3 Option 2 · 8 Marks', P.kt[2].main);
+  pages.push(`
+  <section class="page ${c77.sideCls} cf-page" data-page="${pQ3b}" data-kind="exam-model" style="--c:${P.kt[2].main};">
+    <header class="vh" style="--c:${P.kt[2].main};">
+      <div class="vh-main">
+        <div class="vh-kt">Paper 2P Grade 8–9 Worked Model (4 of 5) &middot; Question 3 Option 2 [8 marks]</div>
+        <h1>Model Answer: Q3 Opt 2 &mdash; PFLP Hijacks (1970)</h1>
+        <div class="vh-q">&ldquo;Explain the importance of the PFLP airplane hijacks (1970) for international attitudes towards the Palestinian issue.&rdquo;</div>
+      </div>
+      <div class="vh-hub">
+        <div class="vh-num-pill"><b>8/8</b><span>~11 MINS</span></div>
+      </div>
+    </header>
+    <div class="c-body-wrap">
+      ${edgeStripHtml(P.kt[2].main)}
+      <div class="c-inner wng-mod-inner">
+        ${CME_HL_LEGEND([['b', 'Importance Claim (X → Y)'], ['y', 'Dated Own Knowledge'], ['g', 'Mini-Judgement Back to Y']])}
+
+        <div class="wm-layout">
+          <div class="wm-prose wm-prose-12">
+            <p><mark class="hl-b">The PFLP airplane hijacks of September 1970 mattered for international attitudes because they forced the Palestinian issue onto global television screens after years of diplomatic neglect.</mark> Before 1970, Western capitals largely treated displaced Palestinians as a humanitarian question rather than a political nation, reflected in <mark class="hl-y">United Nations Resolution 242 mentioning only a refugee problem. On 6 September 1970, Dr George Habash&rsquo;s Popular Front for the Liberation of Palestine hijacked four Western passenger airliners and blew up three empty jets at Dawson&rsquo;s Field in Jordan before international cameras.</mark> <mark class="hl-g">This changed international awareness rapidly because foreign publics and governments could no longer ignore stateless camp communities or assume Arab states alone spoke for Palestinians.</mark></p>
+
+            <p><mark class="hl-b">However, the hijacks proved even more significant by provoking intense Western condemnation and linking the Palestinian cause with international terrorism.</mark> <mark class="hl-y">Holding over three hundred civilian passengers hostage led the United States and European governments to tighten global airport security, brand PLO factions as terrorists, and show deeper sympathy for Israeli security concerns. Regionally, open defiance of King Hussein triggered the Black September civil war in Jordan and the expulsion of the PLO to Lebanon by mid-1971,</mark> while Washington refused official talks with Yasser Arafat until he renounced terrorism at the United Nations in December 1988. <mark class="hl-g">Overall, the 1970 hijacks transformed international attitudes by winning sudden global publicity at the steep cost of long-term Western diplomatic isolation.</mark></p>
+          </div>
+
+          <aside class="wm-rail">
+            <div class="wm-call" style="--cc:${P.kt[2].main};--cw:${P.kt[2].wash};">
+              <b>Weighs Both Shifts</b>
+              <p>Balances <i>global publicity</i> (Paragraph 1) against <i>Western terrorism backlash</i> (Paragraph 2) for top-band depth.</p>
+            </div>
+            <div class="wm-call" style="--cc:#B45309;--cw:#FFFBEB;">
+              <b>Sharp 1970 Detail</b>
+              <p><i>Resolution 242</i>, <i>6 September 1970</i>, <i>George Habash</i>, <i>Dawson&rsquo;s Field</i>, <i>300+ hostages</i>, <i>Black September</i>, and <i>Dec 1988</i>.</p>
+            </div>
+            <div class="wm-call" style="--cc:#166534;--cw:#F0FDF4;">
+              <b>Calm Impartiality</b>
+              <p>Explains militant motives and international condemnation factually without bias (Education Act ss.406–407).</p>
+            </div>
+            <div class="wm-call" style="--cc:#6B21A8;--cw:#FAF5FF;">
+              <b>No 1972 Drift</b>
+              <p>Stays tightly focused on the 1970 PFLP hijacks rather than turning into an essay on the 1972 Munich attack.</p>
+            </div>
+          </aside>
+        </div>
+
+        <div class="cme-chain-strip" style="--c:${P.kt[2].main};--w:${P.kt[2].wash};">
+          <div><b>BEFORE SEPT 1970</b><span>Largely viewed abroad as a humanitarian refugee question (Resolution 242)</span></div>
+          <div class="cme-cs-arr">&rarr;</div>
+          <div><b>DAWSON&rsquo;S FIELD SHOCK</b><span>4 Western airliners seized &amp; 3 empty jets blown up before world TV crews</span></div>
+          <div class="cme-cs-arr">&rarr;</div>
+          <div><b>ATTITUDE SHIFT (Y)</b><span>Instant worldwide headlines, yet Western terrorism stigma lasted until 1988</span></div>
+        </div>
+
+        <div class="wng-ex-note wng-ex-note-lt" style="background:${P.kt[2].wash};border-left-color:${P.kt[2].main};color:#14233C;">
+          <b style="color:${P.kt[2].main};">Technique Tip (228 words, zero parentheses):</b> Pairing a &ldquo;before &rarr; shift&rdquo; first paragraph with a &ldquo;cost / limit&rdquo; second paragraph builds natural Level 3 analysis with zero wasted conclusion.
+        </div>
+        ${c77.ftr}
+      </div>
+    </div>
+  </section>`);
+
+  // -----------------------------------------------------------------------
+  // p. 78 (V): Colour-Annotated Grade 8–9 Model (5 of 5) — Q3 Opt 3 Oil Crisis (1973) [8m]
+  // -----------------------------------------------------------------------
+  const c78 = runningChrome(pQ3c, '<b>Colour-Annotated Model (5 of 5)</b>', 'Q3 Option 3 · 8 Marks', P.kt[3].main);
+  pages.push(`
+  <section class="page ${c78.sideCls} cf-page" data-page="${pQ3c}" data-kind="exam-model" style="--c:${P.kt[3].main};">
+    <header class="vh" style="--c:${P.kt[3].main};">
+      <div class="vh-main">
+        <div class="vh-kt">Paper 2P Grade 8–9 Worked Model (5 of 5) &middot; Question 3 Option 3 [8 marks]</div>
+        <h1>Model Answer: Q3 Opt 3 &mdash; Oil Crisis (1973)</h1>
+        <div class="vh-q">&ldquo;Explain the importance of the oil crisis (1973) for the involvement of the USA and the USSR in the Middle East.&rdquo;</div>
+      </div>
+      <div class="vh-hub">
+        <div class="vh-num-pill"><b>8/8</b><span>~11 MINS</span></div>
+      </div>
+    </header>
+    <div class="c-body-wrap">
+      ${edgeStripHtml(P.kt[3].main)}
+      <div class="c-inner wng-mod-inner">
+        ${CME_HL_LEGEND([['b', 'Importance Claim (X → Y)'], ['y', 'Dated Own Knowledge'], ['g', 'Mini-Judgement Back to Y']])}
+
+        <div class="wm-layout">
+          <div class="wm-prose wm-prose-12">
+            <p><mark class="hl-b">The 1973 oil crisis was crucial for superpower involvement because it pushed the United States from passive backing of Israel into urgent, hands-on mediation.</mark> Before October 1973, Washington tolerated diplomatic stalemate after the Six-Day War while selling Israel Phantom jets. However, <mark class="hl-y">on 17 October 1973, Arab oil ministers inside OAPEC launched an embargo and production cuts against nations backing Israel, quadrupling global oil prices and sparking petrol queues and sharp inflation across America and Western Europe.</mark> Combined with the DEFCON 3 nuclear alert during the Yom Kippur War, this economic shock convinced President Nixon and Secretary of State Henry Kissinger that another regional war risked Western stability. <mark class="hl-g">As a result, American involvement deepened rapidly through Kissinger&rsquo;s shuttle diplomacy, delivering the Sinai I and Sinai II pullbacks and reopening the Suez Canal in June 1975.</mark></p>
+
+            <p><mark class="hl-b">At the same time, the oil crisis sharply reduced the diplomatic role of the Soviet Union across the Middle East.</mark> Although <mark class="hl-y">Moscow had airlifted weapons to Egypt and Syria in October 1973 and pressed for a joint Geneva peace conference, Washington&rsquo;s urgent post-embargo drive allowed Kissinger to broker bilateral step-by-step deals directly with Cairo and Jerusalem. Because President Sadat wanted American aid and diplomatic leverage over Israel to recover Sinai, Egypt aligned decisively with Washington,</mark> sidelining the USSR from both the September 1978 Camp David summit and the 1979 Treaty of Washington. <mark class="hl-g">Overall, the 1973 oil crisis reshaped superpower involvement by making the United States the region&rsquo;s dominant mediator while pushing the Soviet Union to the margins.</mark></p>
+          </div>
+
+          <aside class="wm-rail">
+            <div class="wm-call" style="--cc:${P.kt[3].main};--cw:${P.kt[3].wash};">
+              <b>Covers BOTH Superpowers</b>
+              <p>Paragraph 1 focuses squarely on the <b>USA</b>; Paragraph 2 tackles the <b>USSR</b> &mdash; guaranteeing zero half-answered stems.</p>
+            </div>
+            <div class="wm-call" style="--cc:#B45309;--cw:#FFFBEB;">
+              <b>Concrete 1973–75 Facts</b>
+              <p><i>17 Oct 1973</i>, <i>OAPEC</i>, <i>&times;4 prices</i>, <i>DEFCON 3</i>, <i>Sinai I &amp; II</i>, <i>June 1975 Suez</i>, and <i>Geneva vs bilateral talks</i>.</p>
+            </div>
+            <div class="wm-call" style="--cc:#166534;--cw:#F0FDF4;">
+              <b>Economy &rarr; Diplomacy Link</b>
+              <p>Explains clearly <i>why</i> petrol queues forced Washington to step in and draw Sadat away from Moscow.</p>
+            </div>
+            <div class="wm-call" style="--cc:#6B21A8;--cw:#FAF5FF;">
+              <b>Zero Battle-Story Drift</b>
+              <p>Mentions October 1973 airlifts and DEFCON 3 strictly to prove superpower stakes, not to retell tank battles.</p>
+            </div>
+          </aside>
+        </div>
+
+        <div class="cme-chain-strip" style="--c:${P.kt[3].main};--w:${P.kt[3].wash};">
+          <div><b>BEFORE OCT 1973</b><span>USA backed Israel passively; USSR armed Egypt &amp; Syria in stalemate</span></div>
+          <div class="cme-cs-arr">&rarr;</div>
+          <div><b>OAPEC OIL SHOCK</b><span>Crude oil &times;4, Western fuel queues &amp; DEFCON 3 raised global stakes</span></div>
+          <div class="cme-cs-arr">&rarr;</div>
+          <div><b>USA &amp; USSR SHIFT (Y)</b><span>USA led shuttle diplomacy &amp; Camp David; USSR sidelined from talks</span></div>
+        </div>
+
+        <div class="wng-ex-note wng-ex-note-lt" style="background:${P.kt[3].wash};border-left-color:${P.kt[3].main};color:#14233C;">
+          <b style="color:${P.kt[3].main};">Turn Over (p.&nbsp;${pClinic}):</b> Compare weak Level 1/2 paragraphs side by side with Grade 8–9 rewrites in our <b>Examiner Upgrade Clinic</b> (251 words above, zero parentheses).
+        </div>
+        ${c78.ftr}
+      </div>
+    </div>
+  </section>`);
+
+  // -----------------------------------------------------------------------
+  // p. 79 (R): Grade 5 -> Grade 9 Examiner Upgrade Clinic (Paper 2P)
+  // -----------------------------------------------------------------------
+  const c79 = runningChrome(pClinic, '<b>Examiner Upgrade Clinic</b>', 'Paper 2P · Grade 5 → Grade 9', P.navy);
+  pages.push(`
+  <section class="page ${c79.sideCls} cf-page" data-page="${pClinic}" data-kind="exam-model" style="--c:${P.navy};">
+    <header class="vh" style="--c:${P.navy};">
+      <div class="vh-main">
+        <div class="vh-kt">Paper 2P Exam Masterclass &middot; Side-by-Side Examiner Upgrade Clinic</div>
+        <h1>Grade 5 &rarr; Grade 9 Upgrade Clinic (Paper 2P)</h1>
+        <div class="vh-q">Spot the exact wording shifts that lift a solid Level 2 paragraph into top-band Level 3 marks across Q1, Q2, and Q3.</div>
+      </div>
+      <div class="vh-hub">
+        <div class="vh-num-pill"><b>G5&rarr;G9</b><span>CLINIC</span></div>
+      </div>
+    </header>
+    <div class="c-body-wrap">
+      ${edgeStripHtml(P.navy)}
+      <div class="c-inner wng-mod-inner" style="gap:11px;">
+        ${CME_HL_LEGEND([['b', 'Target Command Word'], ['y', 'Precise Actor & Date'], ['g', 'Explicit Causal / Impact Link']])}
+
+        <div class="cme-clinic-grid">
+          <div class="cme-clinic-row" style="--c:${P.kt[1].main};--w:${P.kt[1].wash};">
+            <div class="cme-cr-hd"><b>Q1 &middot; CONSEQUENCE [4 MARKS]</b><span>Israeli raid on Samu, 1966</span></div>
+            <div class="cme-cr-cols">
+              <div class="cme-cr-bad">
+                <span class="cme-badge-bad">GRADE 4–5 &middot; 2 / 4 MARKS (RETELLS CAUSE)</span>
+                <p>&ldquo;Fatah planted a landmine that killed three Israeli soldiers, so Israel sent tanks into Samu and knocked down houses. This made Arabs angry with Israel.&rdquo;</p>
+                <small><b>Why it stalls:</b> Retells the trigger and event instead of explaining a specific outcome after the raid.</small>
+              </div>
+              <div class="cme-cr-good">
+                <span class="cme-badge-good">GRADE 8–9 &middot; 4 / 4 MARKS (OUTCOME AFTER)</span>
+                <p>&ldquo;<mark class="hl-b">One consequence of the Samu raid in November 1966</mark> was that it <mark class="hl-b">destabilised Jordan&rsquo;s rule in the West Bank.</mark> <mark class="hl-y">Israeli troops killed fifteen Jordanian soldiers and flattened over one hundred homes,</mark> <mark class="hl-g">sparking Palestinian protests against King Hussein and pushing Arab states closer to the May 1967 crisis.</mark>&rdquo;</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="cme-clinic-row" style="--c:${P.kt[2].main};--w:${P.kt[2].wash};">
+            <div class="cme-cr-hd"><b>Q2 &middot; ANALYTICAL NARRATIVE [8 MARKS]</b><span>Treaty of Washington, 1979</span></div>
+            <div class="cme-cr-cols">
+              <div class="cme-cr-bad">
+                <span class="cme-badge-bad">GRADE 5 &middot; 4–5 / 8 MARKS (UNLINKED LIST)</span>
+                <p>&ldquo;First Sadat visited Israel in 1977 and gave a speech. Next Jimmy Carter held the Camp David talks in 1978. Finally Israel and Egypt signed a peace treaty in 1979.&rdquo;</p>
+                <small><b>Why it stalls:</b> Diary-style sequence using only the two bullets with zero causal links between stages.</small>
+              </div>
+              <div class="cme-cr-good">
+                <span class="cme-badge-good">GRADE 8–9 &middot; 8 / 8 MARKS (LINKED CHAIN + 3RD ASPECT)</span>
+                <p>&ldquo;<mark class="hl-y">After Cairo&rsquo;s January 1977 bread riots,</mark> <mark class="hl-g">economic pressure drove</mark> <mark class="hl-b">Sadat to address Israel&rsquo;s Knesset in November 1977.</mark> <mark class="hl-g">When follow-up talks at Ismailia stalled over settlements, Carter convened thirteen days at Camp David in September 1978,</mark> <mark class="hl-g">creating the bilateral framework that led directly to</mark> <mark class="hl-y">the March 1979 Treaty of Washington.</mark>&rdquo;</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="cme-clinic-row" style="--c:${P.kt[3].main};--w:${P.kt[3].wash};">
+            <div class="cme-cr-hd"><b>Q3 &middot; IMPORTANCE OF X FOR Y [8 MARKS]</b><span>Oil crisis, 1973, for USA &amp; USSR involvement</span></div>
+            <div class="cme-cr-cols">
+              <div class="cme-cr-bad">
+                <span class="cme-badge-bad">GRADE 5 &middot; 4–5 / 8 MARKS (DESCRIBES X ONLY)</span>
+                <p>&ldquo;In 1973 Arab countries cut oil supplies during the Yom Kippur War. Oil became four times more expensive and drivers waited in long petrol queues across Western cities.&rdquo;</p>
+                <small><b>Why it stalls:</b> Good facts on the oil shock, yet never explains how USA or USSR involvement actually changed.</small>
+              </div>
+              <div class="cme-cr-good">
+                <span class="cme-badge-good">GRADE 8–9 &middot; 8 / 8 MARKS (TIES X DIRECTLY TO Y)</span>
+                <p>&ldquo;<mark class="hl-y">Quadrupling oil prices after 17 October 1973</mark> <mark class="hl-b">transformed United States involvement</mark> <mark class="hl-g">by convincing Nixon and Kissinger that diplomatic stalemate risked Western economic crisis.</mark> <mark class="hl-g">As a result, Kissinger launched bilateral shuttle diplomacy for Sinai I and II,</mark> <mark class="hl-b">making Washington the main mediator while sidelining the Soviet Union.</mark>&rdquo;</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="cme-l3-check">
+          <div class="cme-l3-hd">PAPER 2P LEVEL 3 SELF-CHECK &mdash; TICK BEFORE MARKING YOUR EXERCISE-BOOK ATTEMPT</div>
+          <div class="cme-l3-grid">
+            <span>&#9745; <b>Q1:</b> Starts strictly AFTER the event (zero causes)</span>
+            <span>&#9745; <b>Q2:</b> Covers 3+ chronological aspects beyond 2 bullets</span>
+            <span>&#9745; <b>Q2:</b> Causal glue links every stage transition</span>
+            <span>&#9745; <b>Q3:</b> Picked 2 of 3 options &mdash; every paragraph tied to Y</span>
+            <span>&#9745; <b>Precision:</b> Named actors &amp; dates; zero parentheses</span>
+            <span>&#9745; <b>Scope:</b> Strictly 1945–Nov 1995; perspectives calm</span>
+          </div>
+        </div>
+
+        <div class="wng-ex-note" style="padding:10px 14px;font-size:9.6px;">
+          <b>Next Section &rarr; 4-Page Fillable Visual Timeline (pp.&nbsp;${L.orgStart}–${L.orgEnd}):</b> Rebuild all three Key Topics chronologically from memory using the Word Banks and the <b>55-Minute Paper 2P Exam Clock</b> on <b>p.&nbsp;${L.orgEnd}</b>.
+        </div>
+        ${c79.ftr}
+      </div>
+    </div>
+  </section>`);
+
+  return pages;
+}
+
 export const CME_COLOUR_CONFIG = {
   unitId: 'cme_new',
   slug: 'conflict-in-the-middle-east',
-  editionId: 'HS-CRB-CME-COLOUR-80P-V13',
-  versionLabel: 'v13',
+  editionId: 'HS-CRB-CME-COLOUR-86P-V14',
+  versionLabel: 'v14',
   designTheme: 'C',
   interiorBleed: true,
-  uploadSheetFile: 'KDP_UPLOAD_SHEET_CME_COLOUR_80P_V13.md',
+  pageCount: 86,
+  examPageCount: 8,
+  ctxHasQr: false,
+  ctxBannerHtml: `<b>Background Context Only &mdash; Not Examined Directly</b>
+        <span>Edexcel Paper 2P exam questions start in <b>1945</b>. Read this page once to understand why Jewish and Arab claims collided &mdash; no recall spread for <span style="white-space:nowrap;">1915&ndash;39.</span></span>`,
+  uploadSheetFile: 'KDP_UPLOAD_SHEET_CME_COLOUR_86P_V14.md',
   fileBase: 'HistoryStep-CME-Colour-Active-Recall-KDP',
-  previewShotPages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 60, 61, 62, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80],
+  uploadPrices: [
+    [9.99, ' *(Recommended — £2.82 net)*'],
+    [10.99, ' *(£3.42 net)*'],
+    [11.99, ''],
+  ],
+  previewShotPages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 60, 61, 62, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86],
   p2Steps: [
     [
       'Part 1 — Visual Pages, 7 Full Maps & Active Studio (Pages 6–31)',
@@ -35,14 +636,14 @@ export const CME_COLOUR_CONFIG = {
       'Every spread pairs a <b>Left-Hand 1-Min Recall Key</b> with a matching <b>Right-Hand 1-Min Recall Sheet</b>. Cover the left page (or fold it back), write 3 facts per pillar on the spacious 8.5&nbsp;mm lines — OR scan the top-right <b>1-MIN AUDIO QR</b> and <b>say them out loud</b> — then uncover immediately to check and fix every gap in <b>green pen</b>.',
     ],
     [
-      'Part 3 — 80 Quiz Qs, Exam Bank & Fillable Timeline (Pages 62–77)',
-      'Test all <b>80 Quick-Fire Retrieval Questions</b> (pp. 62–69), mark fast with the compact 2-page Answer Key (pp. 70–71), practise the <b>9 Paper 2P Knowledge Stems</b> (p. 73), and complete the <b>4-page Fillable Visual Knowledge Organiser Timeline</b> (pp. 74–77, with the 55-minute Paper 2P Exam Clock).',
+      'Part 3 — 80 Quiz Qs, Mock Paper, Models & Timeline (Pages 62–83)',
+      'Test all <b>80 Quick-Fire Retrieval Questions</b> (pp. 62–69) with the compact 2-page Answer Key (pp. 70–71), attempt our full <b>Paper 2P Mock Exam Paper</b> (p. 73), study <b>5 colour-annotated Grade 8–9 models &amp; Upgrade Clinic</b> (pp. 74–79), and complete the <b>4-page Fillable Timeline</b> (pp. 80–83, with the 55-minute Exam Clock).',
     ],
   ],
   backCoverBenefits: [
     '<b>1. Visual Revision Guide + 7 Full-Page Maps:</b> 15 colour topic pages (+ 1915–39 context) with Open Lesson QRs, 6 Key Terms, Active Revision Studio tasks, Source Audio QRs on every visual, 7 giant maps, 14 key treaties &amp; 16 portraits.',
     '<b>2. 15 Facing Write-In Recall Spreads:</b> Every left-hand 1-minute recall summary sits opposite a spacious 8.5&nbsp;mm write-in sheet. Cover the left page, write or say key facts aloud using free audio QR codes, then check and fix gaps immediately.',
-    '<b>3. 80 Quiz Questions, Answers &amp; Fillable Timeline:</b> Rapid non-MCQ retrieval questions with a compact 2-page Answer Key, 9 exam-style prompts for your exercise book, a 4-page fillable visual timeline, and a 55-minute exam clock.',
+    '<b>3. 80 Quiz Qs, Full Mock Paper &amp; 5 Colour Models:</b> Rapid non-MCQ retrieval questions with a compact 2-page Answer Key, a full Paper 2P Mock Exam Paper, 5 colour-annotated Grade 8–9 model answers + Upgrade Clinic, and a 4-page fillable visual timeline.',
   ],
   titleOverrides: {
     'images/ks3_cold_war/cw_l2_cameo_truman_portrait_1945.jpg': 'Portrait of President Harry S. Truman (1945)',
@@ -55,30 +656,76 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vr-main { margin-bottom: 7px; }
 body.theme-c .vr-page[data-topic="lesson_0"] .vr-col-l { gap: 6px; }
 body.theme-c .vr-page[data-topic="lesson_0"] .vr-sec li { margin-bottom: 2px; line-height: 1.29; }
 body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
+
+/* ---- CME 86p v14 Paper 2P Exam Masterclass & Colour-Annotated Models (pp. 72–79) ---- */
+.cme-time-bar { display: flex; height: 22px; border-radius: 5px; overflow: hidden; font-size: 8.4px; font-weight: 800; color: #FFFFFF; text-align: center; line-height: 22px; flex: 0 0 auto; }
+.cme-mock-inner { gap: 15px !important; }
+.cme-mock-inner .wng-stem-box { padding: 15px 17px; }
+.cme-mock-inner .wng-stem-txt { font-size: 13.6px; line-height: 1.44; }
+.cme-mock-inner .wng-bul-box { padding: 10px 14px; font-size: 10.4px; }
+.cme-mock-inner .wng-q3-row { padding: 13px 14px; font-size: 11.0px; }
+.cme-mock-inner .wng-plan-strip { padding: 11px 13px; }
+.cme-ps-hd { font-size: 8.2px; font-weight: 800; letter-spacing: 0.07em; color: #14233C; margin-bottom: 6px; }
+.cme-ps-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 9px; }
+.cme-ps-grid > div { background: #FFFFFF; border: 0.8px solid #CBD5E1; border-top: 2px solid #0F766E; border-radius: 0 0 4px 4px; padding: 7px 8px; }
+.cme-ps-grid > div > b { display: block; font-size: 8.6px; color: #14233C; margin-bottom: 2px; }
+.cme-ps-grid span { display: block; font-size: 8.4px; line-height: 1.34; color: #334155; }
+.cme-contrast-box { background: #FAF7F0; border: 1px solid #DFD5C0; border-top: 3px solid #991B1B; border-radius: 0 0 6px 6px; padding: 11px 13px; flex: 0 0 auto; }
+.cme-cb-hd { font-size: 8.4px; font-weight: 800; letter-spacing: 0.07em; color: #991B1B; margin-bottom: 7px; }
+.cme-tbl { width: 100%; border-collapse: collapse; font-size: 10.1px; background: #FFFFFF; }
+.cme-tbl th { background: #14233C; color: #FFFFFF; text-align: left; padding: 6.5px 9px; font-size: 8.7px; letter-spacing: 0.04em; text-transform: uppercase; }
+.cme-tbl td { padding: 11px 9px; border-bottom: 0.8px solid #CBD5E1; vertical-align: top; line-height: 1.44; color: #1E293B; }
+.cme-tbl tr:last-child td { border-bottom: none; }
+.cme-chain-strip { display: grid; grid-template-columns: 1fr 18px 1fr 18px 1fr; gap: 4px; align-items: stretch; background: var(--w, #F8FAFC); border: 1px solid #CBD5E1; border-top: 3px solid var(--c, #14233C); border-radius: 0 0 6px 6px; padding: 10px 11px; flex: 0 0 auto; }
+.cme-chain-strip > div:not(.cme-cs-arr) { background: #FFFFFF; border: 0.8px solid #CBD5E1; border-radius: 4px; padding: 7.5px 9px; }
+.cme-chain-strip b { display: block; font-size: 8.2px; font-weight: 800; letter-spacing: 0.06em; color: var(--c, #14233C); margin-bottom: 2.5px; }
+.cme-chain-strip span { display: block; font-size: 9.4px; line-height: 1.36; color: #1E293B; }
+.cme-cs-arr { display: flex; align-items: center; justify-content: center; font-size: 15px; font-weight: 800; color: var(--c, #14233C); }
+.cme-clinic-grid { flex: 1 1 auto; display: flex; flex-direction: column; gap: 11px; min-height: 0; }
+.cme-clinic-row { flex: 1 1 auto; display: flex; flex-direction: column; border: 1px solid #CBD5E1; border-top: 3px solid var(--c); border-radius: 0 0 6px 6px; background: #FFFFFF; overflow: hidden; }
+.cme-cr-hd { background: var(--w); border-bottom: 0.8px solid #CBD5E1; padding: 5.5px 11px; display: flex; justify-content: space-between; align-items: center; font-size: 8.6px; }
+.cme-cr-hd b { color: var(--c); letter-spacing: 0.06em; }
+.cme-cr-hd span { color: #334155; font-weight: 700; }
+.cme-cr-cols { flex: 1 1 auto; display: grid; grid-template-columns: 0.88fr 1.18fr; gap: 0; }
+.cme-cr-bad { background: #FFFBF8; border-right: 1px dashed #CBD5E1; padding: 11px 12px; display: flex; flex-direction: column; gap: 6px; }
+.cme-cr-good { background: #FFFFFF; padding: 11px 13px; display: flex; flex-direction: column; gap: 6px; }
+.cme-badge-bad { display: inline-block; align-self: flex-start; font-size: 7.5px; font-weight: 800; letter-spacing: 0.05em; color: #991B1B; background: #FEE2E2; padding: 2px 7px; border-radius: 99px; }
+.cme-badge-good { display: inline-block; align-self: flex-start; font-size: 7.5px; font-weight: 800; letter-spacing: 0.05em; color: #166534; background: #DCFCE7; padding: 2px 7px; border-radius: 99px; }
+.cme-cr-bad p { font-family: 'Lora', serif; font-size: 12.1px; line-height: 1.48; color: #475569; }
+.cme-cr-bad small { font-size: 9.1px; line-height: 1.38; color: #991B1B; margin-top: auto; }
+.cme-cr-good p { font-family: 'Lora', serif; font-size: 12.8px; line-height: 1.52; color: #0F172A; }
+.cme-l3-check { background: #EEF7F6; border: 1px solid #99D5CE; border-left: 4px solid #0F766E; border-radius: 0 6px 6px 0; padding: 9px 13px; flex: 0 0 auto; }
+.cme-l3-hd { font-size: 8.3px; font-weight: 800; letter-spacing: 0.06em; color: #0F766E; margin-bottom: 5px; }
+.cme-l3-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3.5px 14px; font-size: 9.4px; line-height: 1.34; color: #14233C; }
 `,
 
-  // Combined Title + ": " + Subtitle = 147 chars (strictly <= 148 char desktop-safe target)
+  // Combined Title + ": " + Subtitle = 148 chars (strictly <= 148 char desktop-safe target)
   title: 'Conflict in the Middle East: Visual Revision Guide & Active Recall Book',
   coverTitle: 'Conflict in the Middle East',
   coverYears: '1945–1995',
-  subtitle: 'For Edexcel GCSE Paper 2 (1HI0/P5): 1945–95 — Colour Notes, Recall & 80 Qs',
+  subtitle: 'For Edexcel GCSE Paper 2 (1HI0/P5): 1945–95 — Colour Notes, Recall & Models',
   seriesName: 'HistoryStep GCSE Visual Revision & Active Recall Series',
   boardPill: 'For Edexcel GCSE · Paper 2P (1HI0/P5)',
   boardEyebrow: 'Independent GCSE History Visual Revision & Active Recall Book · For Edexcel 1HI0/P5 (2026+)',
-  coverStrap: 'VISUAL REVISION GUIDE & ACTIVE RECALL BOOK',
+  coverStrap: 'VISUAL REVISION, ACTIVE RECALL & PAPER 2P MODELS',
   coverImage: 'images/cme_new/kt3/cme_l9_banner_camp_david_signing_1978.jpg',
   frontCoverCaption: 'Sadat, Carter & Begin — Camp David Accords (1978)',
   // v7 Retail Cover Fields (Option 1: Midnight Authority · Brand-Only Front · Zero Jargon)
   coverBoardBar: 'For Edexcel GCSE (9–1) History',
   coverExamPill: '2026+ Exams',
-  coverTypeBadge: 'Full-Colour Revision Guide & Active Recall',
+  coverTypeBadge: 'Full-Colour Revision Guide & Exam Models',
   coverSteps: [
     ['1. Revise', 'Colour Notes & 7 Full Maps'],
     ['2. Recall', '15 Write-In Recall Spreads'],
-    ['3. Test', '80 Quiz Qs + Full Answers'],
+    ['3. Master', '80 Qs + 5 Colour Models'],
   ],
-  coverFootBold: 'Revise · Recall · Remember Every Fact',
-  coverFootSub: '80 Full-Colour Pages · Write-In Recall & Timeline · Paper 2 (1HI0/P5)',
+  coverFootBold: 'Revise · Recall · Master Paper 2P',
+  coverFootSub: '86 Full-Colour Pages · Active Recall & Grade 8–9 Models · Paper 2 (1HI0/P5)',
+  p1Pillars: [
+    ['Part 1 · Full Colour', '15 Visual Pages + 7 Full Maps'],
+    ['Part 2 · Write-In Recall', '15 Recall Spreads + Audio QRs'],
+    ['Part 3 · Exam Masterclass', '80 Qs + Mock & 5 Models'],
+  ],
   coverEras: [
     ['1945–1963', 'Post-War Era & 1956'],
     ['1964–1973', '1967 & 1973 Wars'],
@@ -164,7 +811,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
     boardLine: 'Aligned Nominatively to Edexcel 1HI0/P5 (2026+)',
     subtitle: 'Circle R (re-read), A (practise), or G (exam-ready) — every point links directly to Part 1 and its Part 2 Recall spread (R).',
     startHereHtml: '<b>Start Here:</b> Master Timeline (<b>p.&nbsp;4</b>) &middot; Big Picture &amp; Quiz Scoreboard (<b>p.&nbsp;5</b>) &middot; Mandate Background Setup (<b>p.&nbsp;6</b>).',
-    mapBarRight: 'Maps: pp. 8, 11, 13, 17, 22, 25, 28 &middot; Treaties &amp; Bios: pp. 29–31 &middot; Recall: pp. 32–61 &middot; Quiz: pp. 62–71 &middot; Exam: pp. 72–73 &middot; Timeline: pp. 74–77 &middot; Back: pp. 78–80',
+    mapBarRight: 'Maps: pp. 8, 11, 13, 17, 22, 25, 28 &middot; Treaties &amp; Bios: pp. 29–31 &middot; Recall: pp. 32–61 &middot; Quiz: pp. 62–71 &middot; Mock &amp; Models: pp. 72–79 &middot; Timeline: pp. 80–83 &middot; Back: pp. 84–86',
     groups: [
       {
         ktNum: 1,
@@ -267,13 +914,21 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
   backCoverSpec: 'FOR EDEXCEL GCSE (9–1) HISTORY · 1945–1995',
   backCoverHook: 'Revise visually. Recall from memory. Lock in every fact.',
   backCoverSub:
-    'A clear, structured 80-page full-colour revision guide designed so every topic is easy to understand, test from memory, and review before exams — with zero clutter or filler.',
+    'A clear, structured 86-page full-colour revision guide designed so every topic is easy to understand, test from memory, and master with colour-annotated Grade 8–9 exam models — with zero clutter or filler.',
   backCoverDisclaimer:
     'Independent publication by HistoryStep. Not endorsed by, sponsored by, or affiliated with Pearson Education Ltd or Edexcel. Education Act 1996 ss.406–407. Cover: Camp David Accords signing, White House (17 Sep 1978), U.S. National Archives NAID 181393.',
   backCoverSeriesText: 'More Full-Colour GCSE Visual Revision & Active Recall Guides (Medicine · Cold War · Weimar · Elizabeth)',
   companionMockTitle: 'HistoryStep Full-Colour GCSE Visual Revision & Active Recall Series',
   companionMockNote:
-    'Scan the free QR code on p. 79 — or visit historystep.co.uk/?unit=cme_new — for timed exam practice, extra primary sources, and browser-private Grade 8–9 model feedback with zero logins.',
+    'Scan the free QR code on p. 85 — or visit historystep.co.uk/?unit=cme_new — for timed exam practice, extra unseen Paper 2P mocks, and browser-private Grade 8–9 model feedback with zero logins.',
+  amazonDescriptionHtml: `<p><b>Revise visually. Recall from memory. Master Paper 2P with colour-annotated Grade 8–9 models.</b></p>
+<p>Designed in one calm study flow inside an <b>86-page full-colour 8.5 &times; 11 in paperback</b>, this HistoryStep guide pairs magazine-clear visual revision pages with <b>7 interleaved full-page maps</b>, <b>15 facing Active Recall spreads</b>, 80 quick-fire quiz questions with a compact 2-page Answer Key, a <b>full Paper 2P Mock Exam Paper + 5 colour-annotated Grade 8–9 model answers &amp; Upgrade Clinic</b>, and a <b>4-page Fillable Visual Knowledge Organiser Timeline</b>.</p>
+<ul>
+  <li><b>Part 1 &mdash; Visual Revision Guide + 7 Interleaved Maps (pp. 6–31):</b> Clear 1915–39 context (p. 6, with verbatim Balfour Declaration extract + Audio QR), <b>15 examined visual topic pages</b> with uncropped archival photos, <b>7 giant full-page maps placed right beside their notes</b>, 14 key treaties &amp; 16 colour portraits.</li>
+  <li><b>Part 2 &mdash; 15 Facing Active Recall Spreads (pp. 32–61):</b> Every left-hand <b>1-Min Recall Key</b> sits directly opposite its matching right-hand <b>8.5&nbsp;mm Recall Sheet</b> with free British Studio Audio QRs. Cover the left page, recall written or aloud, then green-pen instantly.</li>
+  <li><b>Part 3 &mdash; 80 Quiz Qs, Paper 2P Mock Exam, 5 Annotated Models &amp; Timeline (pp. 62–83):</b> 80 unique non-MCQ questions with a crisp 2-page Answer Key (pp. 62–71), a Paper 2P Quick-Map &amp; full Mock Exam Paper (pp. 72–73), <b>5 colour-annotated Grade 8–9 model answers (Q1a+b, Q2, and all three Q3 options) + Grade 5 &rarr; Grade 9 Upgrade Clinic</b> (pp. 74–79), and a <b>4-page Fillable Visual Timeline + 55-Minute Exam Clock</b> (pp. 80–83).</li>
+</ul>
+<p><b>Independent study guide aligned to Edexcel GCSE (9–1) History (1HI0/P5, 1945–95);</b> not endorsed by Pearson Education Ltd. Education Act 1996 ss.406–407 compliant. <b>100% genuine archives &amp; original GIS cartography (zero AI artwork, zero external raster maps).</b></p>`,
   p79SeriesList: 'Medicine in Britain (1HI0/11) · Superpower Relations & the Cold War (1HI0/P4) · Weimar & Nazi Germany (1HI0/31) · Early Elizabethan England (1HI0/B4) · Crime & Punishment (1HI0/10).',
   p80Subtitle: 'Three calm final checks before opening your Paper 2P booklet (55 minutes · 32 marks · 0 SPaG · 0 sources).',
   p80Reminders: [
@@ -286,8 +941,14 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
     ['Reference Dossier', 'pp. 29–31', '14 Treaties &amp; UN Resolutions + 16 colour portraits'],
     ['Part 2 · Active Recall', 'pp. 32–61', '15 facing Recall Keys &amp; 8.5 mm write-in sheets'],
     ['80-Question Quiz &amp; Key', 'pp. 62–71', 'Non-MCQ retrieval check across Key Topics 1–3'],
-    ['Paper 2P Exam Section', 'pp. 72–73', 'Quick-Map, starters, traps &amp; 9 practice stems'],
-    ['Fillable Timeline &amp; Clock', 'pp. 74–77', '4 organiser pages (2-line links) &amp; 55-minute clock'],
+    ['Paper 2P Mock &amp; 5 Models', 'pp. 72–79', 'Quick-Map, Mock Paper, 5 annotated models &amp; Clinic'],
+    ['Fillable Timeline &amp; Clock', 'pp. 80–83', '4 organiser pages (2-line links) &amp; 55-minute clock'],
+  ],
+  p80Tiles: [
+    ['15', 'Examined Visual Pages'],
+    ['7', 'Full-Page Atlas Maps'],
+    ['15', 'Facing Recall Spreads'],
+    ['80+5', 'Quiz Qs + Exam Models'],
   ],
   p80HallCheck: [
     ['1 · Strictly 1945–1995', 'Start examined answers in 1945 and stop at Oslo II / Rabin’s death (Nov 1995). Skip current news.'],
@@ -526,10 +1187,10 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
     },
   ],
 
-  // 4-Page Fillable Visual Knowledge Organiser Timeline (pp. 74–77 — Active Recall Arrow Chains!)
+  // 4-Page Fillable Visual Knowledge Organiser Timeline (pp. 80–83 — Active Recall Arrow Chains!)
   fillableTimelineOrganiser: [
     {
-      pageNum: 74,
+      pageNum: 80,
       ktBadge: 'PART 1 OF 4 · KT 1 · 1945–1963',
       heading: 'Fillable Visual Knowledge Organiser: 1945–1963',
       range: 'Birth of Israel, 1948–49 War & Suez Crisis',
@@ -581,7 +1242,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
       ],
     },
     {
-      pageNum: 75,
+      pageNum: 81,
       ktBadge: 'PART 2 OF 4 · KT 2A · 1964–1967',
       heading: 'Fillable Visual Knowledge Organiser: 1964–1967',
       range: 'Water Disputes, May 1967 Crisis & Six-Day War',
@@ -633,7 +1294,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
       ],
     },
     {
-      pageNum: 76,
+      pageNum: 82,
       ktBadge: 'PART 3 OF 4 · KT 2B · 1968–1973',
       heading: 'Fillable Visual Knowledge Organiser: 1968–1973',
       range: 'PLO, Attrition, Sadat & Yom Kippur War',
@@ -685,7 +1346,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
       ],
     },
     {
-      pageNum: 77,
+      pageNum: 83,
       ktBadge: 'PART 4 OF 4 · KT 3 · 1974–1995',
       heading: 'Fillable Visual Knowledge Organiser: 1974–1995',
       range: 'Camp David, Lebanon, First Intifada & Oslo I/II',
@@ -1966,51 +2627,40 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
     ],
   },
 
-  // 9 Fresh Verbatim Spec-Locked Knowledge Exam Practice Stems (p. 67)
-  // ZERO overlap with kdp_book_cme.mjs worked models OR unseen mocks 2A/2B!
+  // 8-Page Paper 2P Exam Masterclass, Mock Paper & Colour-Annotated Models (pp. 72–79)
+  renderExamPages: renderCmeExamPages,
+
+  // 6 Verified Step-0 Paper 2P Mock Exam Stems (p. 73) — zero June 2024–26 repeats, zero Gate 6 overlaps!
   examPracticeBank: [
     {
-      group: 'Question 1 — Consequences (4 marks each · ~6 mins in your exercise book)',
+      group: 'Question 1 — Consequences (4 + 4 marks · ~12 mins in your exercise book)',
       items: [
-        { q: 'Q1 · KT 1', stem: 'Explain one consequence of the formation of the United Arab Republic (1958).', marks: '4m' },
-        { q: 'Q1 · KT 2', stem: 'Explain one consequence of the Israeli raid on Samu (1966).', marks: '4m' },
-        { q: 'Q1 · KT 3', stem: 'Explain one consequence of the Israeli invasion of Lebanon (1982).', marks: '4m' },
+        { q: 'Q1(a) · KT 1', stem: 'Explain one consequence of the formation of the United Arab Republic (1958).', marks: '4m' },
+        { q: 'Q1(b) · KT 2', stem: 'Explain one consequence of the Israeli raid on Samu (1966).', marks: '4m' },
       ],
     },
     {
-      group: 'Question 2 — Analytical Narrative (8 marks each · ~12 mins · 3+ linked stages)',
+      group: 'Question 2 — Analytical Narrative (8 marks · ~15 mins · 3+ linked stages)',
       items: [
-        {
-          q: 'Q2 · KT 1',
-          stem: 'Write a narrative account analysing the key events of the Arab-Israeli war (1948–49).',
-          bullets: ['the invasion of five Arab armies (May 1948)', 'the 1949 armistice agreements (Green Line)'],
-          marks: '8m',
-        },
-        {
-          q: 'Q2 · KT 2',
-          stem: 'Write a narrative account analysing the key events leading to the Six-Day War (1967).',
-          bullets: ['the events of 7 April 1967', 'Nasser’s removal of UNEF peacekeepers'],
-          marks: '8m',
-        },
         {
           q: 'Q2 · KT 3',
           stem: 'Write a narrative account analysing the key events leading to the Treaty of Washington (1979).',
-          bullets: ['Sadat’s visit to Israel (1977)', 'Begin’s visit to Egypt (1977)'],
+          bullets: ['Sadat’s visit to Israel (1977)', 'the Camp David Agreements (1978)'],
           marks: '8m',
         },
       ],
     },
     {
-      group: 'Question 3 — Importance of Events (8 marks each · ~12 mins · explain what difference X made)',
+      group: 'Question 3 — Importance of Events (Pick 2 of 3 · 8 + 8 = 16 marks · ~22 mins)',
       items: [
-        { q: 'Q3 · KT 1', stem: 'Explain the importance of the creation of the Israeli Defence Forces (1948) for the survival of the state of Israel.', marks: '8m' },
-        { q: 'Q3 · KT 2', stem: 'Explain the importance of UN Resolution 242 (1967) for attempts to bring peace to the Middle East.', marks: '8m' },
-        { q: 'Q3 · KT 3', stem: 'Explain the importance of Arafat’s speech to the UN (1974) for international attitudes towards the Palestinian issue.', marks: '8m' },
+        { q: 'Q3 Opt 1 · KT 1', stem: 'Explain the importance of the creation of the Israeli Defence Forces (1948) for the survival of the state of Israel.', marks: '8m' },
+        { q: 'Q3 Opt 2 · KT 2', stem: 'Explain the importance of the PFLP airplane hijacks (1970) for international attitudes towards the Palestinian issue.', marks: '8m' },
+        { q: 'Q3 Opt 3 · KT 3', stem: 'Explain the importance of the oil crisis (1973) for the involvement of the USA and the USSR in the Middle East.', marks: '8m' },
       ],
     },
   ],
 
-  // 55-Minute Paper 2P Exam-Room Clock (p. 77 footer bar)
+  // 55-Minute Paper 2P Exam-Room Clock (p. 83 footer bar)
   examClock: [
     ['00–03 min', 'Plan', 'Read all stems; pick your 2 strongest Q3 options immediately.'],
     ['03–15 min', 'Q1(a) & Q1(b)', '2 × ~6 mins. One outcome AFTER each event + facts + “This meant…”.'],

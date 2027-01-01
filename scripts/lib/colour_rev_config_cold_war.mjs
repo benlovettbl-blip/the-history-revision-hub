@@ -1,8 +1,8 @@
 /**
  * scripts/lib/colour_rev_config_cold_war.mjs
  *
- * Per-unit editorial config (~15% data layer) for the HistoryStep 80-page
- * Full-Colour 8.5 × 11 in (Standard Color) Visual Revision Guide & Active Recall Book (v1):
+ * Per-unit editorial config (~15% data layer) for the HistoryStep 86-page
+ * Full-Colour 8.5 × 11 in (Standard Color) Visual Revision Guide & Active Recall Book (v7):
  *
  *   Superpower Relations and the Cold War, 1941–91 (`gcse_cold_war`)
  *   Aligned nominatively to Pearson Edexcel GCSE (9–1) History Paper 2P (Option P4, 1HI0/P4), 2026+
@@ -140,11 +140,11 @@ function cwCfHead(k, kicker, title, hook, pillNum, pillDates, lessonQrHtml = '')
   </header>`;
 }
 
-const cwCfFoot = (pgNo, leftTxt, accentHex) => `
+const cwCfFoot = (pgNo, leftTxt, accentHex, totalPages = 86) => `
     <footer class="run-foot" style="margin-top:auto;">
       <span>${leftTxt}</span>
       <span style="color:${accentHex};font-weight:700;">HistoryStep &middot; historystep.co.uk</span>
-      <span class="rf-pg">Page ${pgNo} of 80</span>
+      <span class="rf-pg">Page ${pgNo} of ${totalPages}</span>
     </footer>`;
 
 function renderRevisionStudio(esc, cards, accentHex = '#14233C') {
@@ -217,7 +217,7 @@ const TENSION_WAVE_SVG = `<svg viewBox="0 0 720 205" xmlns="http://www.w3.org/20
 </svg>`;
 
 async function renderColdWarCustomPage(slot, pgNo, h) {
-  const { esc, loadImageUri, extractSvgRegionUri, makeSourceQrHtml, makeLessonQrHtml, P } = h;
+  const { esc, loadImageUri, extractSvgRegionUri, makeSourceQrHtml, makeLessonQrHtml, P, TOTAL_PAGES } = h;
   const spec = slot.spec || slot;
   const k = P.kt[spec.ktNum || 1];
   const sideCls = pgNo % 2 === 1 ? 'recto' : 'verso';
@@ -298,7 +298,7 @@ async function renderColdWarCustomPage(slot, pgNo, h) {
             <div class="cw-sec-lbl">Mini Tension Graph &middot; How Rivalry Escalated to the Blockade (1941–1949)</div>
             ${ESCALATION_1941_49_SVG}
           </div>
-          ${cwCfFoot(pgNo, 'Deep Dive 1 &middot; &larr; Notes: KT 1.3 (p. 11)', k.main)}
+          ${cwCfFoot(pgNo, 'Deep Dive 1 &middot; &larr; Notes: KT 1.3 (p. 11)', k.main, TOTAL_PAGES)}
         </div>
       </div>
     </section>`;
@@ -344,7 +344,7 @@ async function renderColdWarCustomPage(slot, pgNo, h) {
             ['2 · Speak Aloud', '60-Second Voice Note', 'Cover the table and explain aloud (to a partner or phone) why <b>Dubček was invaded</b> even after promising full Warsaw Pact loyalty.', '<b>Include:</b> Ulbricht, border &amp; Doctrine'],
             ['3 · Create', 'Rival Front-Page Headlines', 'Write two punchy 8-word newspaper headlines for <b>21 August 1968</b> — one from <i>Pravda</i> in Moscow and one from a London daily.', '<b>Focus:</b> Security vs betrayal'],
           ], k.main)}
-          ${cwCfFoot(pgNo, 'Crisis Comparison &middot; &larr; Notes: KT 1.4 (p. 14)', k.main)}
+          ${cwCfFoot(pgNo, 'Crisis Comparison &middot; &larr; Notes: KT 1.4 (p. 14)', k.main, TOTAL_PAGES)}
         </div>
       </div>
     </section>`;
@@ -403,7 +403,7 @@ async function renderColdWarCustomPage(slot, pgNo, h) {
             ['2 · Speak Aloud', 'ExComm Hawk vs Dove Pitch', 'Pick either <i>Hawk (Airstrike)</i> or <i>Dove (Quarantine)</i> and speak <b>3 sharp arguments</b> for your option aloud without looking at the ladder.', '<b>Key risk:</b> Killing Soviet troops'],
             ['3 · Rank', 'Winners & Losers Scale', 'Rank <b>JFK, Khrushchev &amp; Castro (1st–3rd)</b> on paper. Write one hard fact proving why the secret Turkey swap flipped Khrushchev&rsquo;s fate.', '<b>Include:</b> Oct 1964 ousting'],
           ], k.main)}
-          ${cwCfFoot(pgNo, 'Deep Dive 2 &middot; &larr; Notes: KT 2.2 (p. 18) &amp; Map (p. 19)', k.main)}
+          ${cwCfFoot(pgNo, 'Deep Dive 2 &middot; &larr; Notes: KT 2.2 (p. 18) &amp; Map (p. 19)', k.main, TOTAL_PAGES)}
         </div>
       </div>
     </section>`;
@@ -470,7 +470,7 @@ async function renderColdWarCustomPage(slot, pgNo, h) {
             ['2 · Speak Aloud', '20-Second MIRV Explainer', 'Sketch a single rocket carrying multiple warheads and explain aloud why <b>MIRVs weakened SALT 1</b> — and why SALT 2 stayed unratified.', '<b>Link:</b> Dec 1979 Kabul invasion'],
             ['3 · Connect', 'Basket 3 Boomerang Chain', 'Draw a 3-arrow cause-and-effect chain linking <b>Brezhnev&rsquo;s 1975 signature &rarr; Charter 77 &rarr; 1989 citizens&rsquo; protests</b>.', '<b>Result:</b> Exposed Soviet abuses'],
           ], k.main)}
-          ${cwCfFoot(pgNo, 'Visual Focus &middot; &larr; Notes: KT 3.1 (p. 24)', k.main)}
+          ${cwCfFoot(pgNo, 'Visual Focus &middot; &larr; Notes: KT 3.1 (p. 24)', k.main, TOTAL_PAGES)}
         </div>
       </div>
     </section>`;
@@ -527,7 +527,7 @@ async function renderColdWarCustomPage(slot, pgNo, h) {
             <div class="cw-sec-lbl">Superpower Nuclear Stockpiles &middot; Why SALT 1 Did Not Halt Growth Until INF (1945–1991)</div>
             ${NUCLEAR_STOCKPILE_SVG}
           </div>
-          ${cwCfFoot(pgNo, 'Deep Dive 3 &middot; &larr; Notes: KT 3.3 (p. 28)', k.main)}
+          ${cwCfFoot(pgNo, 'Deep Dive 3 &middot; &larr; Notes: KT 3.3 (p. 28)', k.main, TOTAL_PAGES)}
         </div>
       </div>
     </section>`;
@@ -571,7 +571,7 @@ async function renderColdWarCustomPage(slot, pgNo, h) {
             ['2 · Shuffle', 'Soviet–US Leader Match', 'Write the <b>6 Soviet leaders</b> on paper slips. Pull one at random and say their US counterpart plus <b>2 flashpoints</b> aloud in 15 seconds.', '<b>Trap check:</b> Stalin died Mar 1953'],
             ['3 · Pitch', '30-Second Turning Point', 'Pick <i>one</i> peak or thaw on the graph above and argue aloud why it shifted the course of the Cold War more than any other.', '<b>Back it up:</b> 2 exact dates'],
           ], k.main)}
-          ${cwCfFoot(pgNo, 'Leaders Matrix &amp; Tension Wave &middot; 1941–1991 Overview', k.main)}
+          ${cwCfFoot(pgNo, 'Leaders Matrix &amp; Tension Wave &middot; 1941–1991 Overview', k.main, TOTAL_PAGES)}
         </div>
       </div>
     </section>`;
@@ -622,7 +622,7 @@ async function renderColdWarCustomPage(slot, pgNo, h) {
             ['2 · Speak Aloud', 'Odd One Out Challenge', 'Cover the table and explain aloud why <b>Romania broke the peaceful pattern</b> — and how 1989 doomed the Warsaw Pact by July 1991.', '<b>Include:</b> Ceaușescu · 1 Jul 1991'],
             ['3 · Create', '9 Nov Live Radio Bulletin', 'Write a 40-word live radio newsflash from Berlin on the night of <b>9 November 1989</b> using <i>Leipzig</i>, <i>Schabowski</i>, and <i>Sinatra Doctrine</i>.', '<b>Link:</b> Reunification 3 Oct 1990'],
           ], k.main)}
-          ${cwCfFoot(pgNo, '1989–91 Domino Collapse Tracker &middot; Country-by-Country', k.main)}
+          ${cwCfFoot(pgNo, '1989–91 Domino Collapse Tracker &middot; Country-by-Country', k.main, TOTAL_PAGES)}
         </div>
       </div>
     </section>`;
@@ -692,7 +692,7 @@ async function renderColdWarCustomPage(slot, pgNo, h) {
             ['2 · Speed Drill', '30-Second Five-Number Test', 'Cover the right box, copy <b>$13bn+</b>, <b>2.7–3m</b>, <b>500,000</b>, <b>25%</b>, and <b>2,600+</b> onto scrap paper, and match all 5 aloud in 30 seconds.', '<b>Goal:</b> 5/5 cold recall'],
             ['3 · Create', 'Error-Hunter Paragraph', 'Write a deliberately wrong 3-sentence Cold War paragraph mixing Stalin, Nagy &amp; SALT 1 — then swap with a friend or fix it in green pen!', '<b>Check:</b> Zero Korea/Vietnam'],
           ], k.main)}
-          ${cwCfFoot(pgNo, 'Examiner Trap Buster &amp; Scope Firewall &middot; Zero Easy Errors', k.main)}
+          ${cwCfFoot(pgNo, 'Examiner Trap Buster &amp; Scope Firewall &middot; Zero Easy Errors', k.main, TOTAL_PAGES)}
         </div>
       </div>
     </section>`;
@@ -701,42 +701,639 @@ async function renderColdWarCustomPage(slot, pgNo, h) {
   throw new Error(`Unknown Cold War custom page key: ${slot.key}`);
 }
 
+// =========================================================================
+// 8-PAGE PAPER 2P EXAM MASTERCLASS, MOCK PAPER & COLOUR-ANNOTATED MODELS (pp. 72–79)
+// =========================================================================
+const CW_HL_LEGEND = (items) => `
+  <div class="wm-legend">
+    ${items.map(([cls, lbl]) => `<span class="wm-leg-item"><i class="wm-swatch ${cls}"></i>${lbl}</span>`).join('')}
+  </div>`;
+
+async function renderColdWarExamPages({ esc, runningChrome, P, CFG, L, PAPER_PRESET, edgeStripHtml, makeLessonQrHtml }) {
+  const pages = [];
+  const pQuick = L.examQuickMapPg; // 72 (V)
+  const pMock = L.examPracticePg;  // 73 (R)
+  const pQ1 = pMock + 1;           // 74 (V)
+  const pQ2 = pQ1 + 1;             // 75 (R)
+  const pQ3a = pQ2 + 1;            // 76 (V)
+  const pQ3b = pQ3a + 1;           // 77 (R)
+  const pQ3c = pQ3b + 1;           // 78 (V)
+  const pClinic = pQ3c + 1;        // 79 (R)
+
+  // -----------------------------------------------------------------------
+  // p. 72 (V): Paper 2P Exam Quick-Map, Formulas & Top Traps
+  // -----------------------------------------------------------------------
+  const eqm = CFG.examQuickMap;
+  const startersByIdx = [
+    [
+      ['Opening', '“One consequence of [event] was that…”'],
+      ['Fact', '“For example, in [month/year], [leader / treaty]…”'],
+      ['Impact', '“This meant that [superpower] now faced…”'],
+      ['Finish', '“As a result, East–West relations shifted…”'],
+    ],
+    [
+      ['Link 1→2', '“This triggered / directly led to… because…”'],
+      ['Turn Pt', '“Tensions shifted when [leader] decided to…”'],
+      ['Own Fact', '“Furthermore, a third crucial step was…”'],
+      ['End Link', '“By [year], this chain had brought about…”'],
+    ],
+    [
+      ['Answer', '“[X] was pivotal for [Y] because it changed…”'],
+      ['Shift', '“Before [X], … Afterwards, [concrete shift]…”'],
+      ['Nuance', '“At the same time, it also mattered because…”'],
+      ['Target', '“Overall, this reshaped [Y] because…”'],
+    ],
+  ];
+  const c72 = runningChrome(pQuick, `<b>${esc(PAPER_PRESET.label)} Exam Quick-Map</b>`, 'For Edexcel 1HI0/P4 (2026+)', P.kt[2].main);
+  const q72 = await makeLessonQrHtml('', { label: 'EXAM HUB', idSuffix: `p${pQuick}-hub` });
+  const qCardsHtml = eqm.questions.map((q, i) => {
+    const k = P.kt[i + 1];
+    const st = startersByIdx[i] || [];
+    return `
+    <div class="eqm-card" style="--c:${k.main};--w:${k.wash};--b:${k.border};">
+      <div class="eqm-top"><h3>${esc(q.code)}</h3><span>${esc(q.marks)} &middot; ${esc(q.mins)}</span></div>
+      <div class="eqm-stem">&ldquo;${esc(q.stem)}&rdquo;</div>
+      <div class="eqm-grid">
+        <div><b>Top-Band Structure:</b> ${esc(q.formula)}</div>
+        <div><b style="color:#991B1B;">Avoid This Trap:</b> ${esc(q.avoid)}</div>
+      </div>
+      <div class="eqm-starters">
+        ${st.map(([lbl, txt]) => `<div><b>${esc(lbl)}:</b> ${esc(txt)}</div>`).join('')}
+      </div>
+    </div>`;
+  }).join('');
+
+  pages.push(`
+  <section class="page ${c72.sideCls} cf-page" data-page="${pQuick}" data-kind="exam-quick-map" style="--c:${P.kt[2].main};">
+    <header class="vh" style="--c:${P.kt[2].main};">
+      <div class="vh-main">
+        <div class="vh-kt">Paper 2P Exam Masterclass &middot; 2026+ Specification &middot; For Edexcel 1HI0/P4</div>
+        <h1>Paper 2P Quick-Map, Formulas &amp; Top Traps</h1>
+        <div class="vh-q">${esc(eqm.duration)} &middot; ${esc(eqm.totalMarks)}</div>
+      </div>
+      <div class="vh-hub">
+        <div class="vh-num-pill"><b>P2P</b><span>55 MINS</span></div>
+        ${q72}
+      </div>
+    </header>
+    <div class="c-body-wrap">
+      ${edgeStripHtml(P.kt[2].main)}
+      <div class="c-inner eqm-inner">
+        ${qCardsHtml}
+
+        <div class="cw-time-bar">
+          <div style="width:7%;background:#475569;">Plan 3m</div>
+          <div style="width:22%;background:${P.kt[1].main};">Q1(a)+(b) &middot; 12 min</div>
+          <div style="width:27%;background:${P.kt[2].main};">Q2 Narrative &middot; 15 min</div>
+          <div style="width:37%;background:${P.kt[3].main};">Q3 (Pick 2 &times; 8m) &middot; 22 min</div>
+          <div style="width:7%;background:#B45309;">Check 3m</div>
+        </div>
+
+        <div>
+          <div class="p2-sec-lbl" style="border-bottom-color:var(--gold);color:#92400E;"><span>Top 6 Reasons Answers Drop Below Level 3</span><small>Check before writing any timed answer</small></div>
+          <div class="caps-grid">
+            ${eqm.markCaps.map(([h, d]) => `<div class="cap-item"><b>${esc(h)}</b>${esc(d)}</div>`).join('')}
+          </div>
+        </div>
+
+        <div class="wng-ex-note" style="padding:10px 14px;font-size:9.6px;">
+          <b>Next 7 Pages (pp. ${pMock}–${pClinic}):</b> Attempt our full <b>Paper 2P Mock Exam Paper</b> in your <b>own exercise book</b> (p.&nbsp;${pMock}), study all <b>5 full colour-annotated Grade 8–9 model answers</b> (pp.&nbsp;${pQ1}–${pQ3c}), then finish with the <b>Examiner Upgrade Clinic</b> (p.&nbsp;${pClinic}).
+        </div>
+        ${c72.ftr}
+      </div>
+    </div>
+  </section>`);
+
+  // -----------------------------------------------------------------------
+  // p. 73 (R): Full Paper 2P Mock Exam Paper (55 mins · 32 marks)
+  // -----------------------------------------------------------------------
+  const c73 = runningChrome(pMock, '<b>Paper 2P Mock Exam Paper</b>', '1HI0/P4 · Exercise Book', P.kt[1].main);
+  pages.push(`
+  <section class="page ${c73.sideCls} cf-page" data-page="${pMock}" data-kind="exam-stimulus" style="--c:${P.kt[1].main};">
+    <header class="vh" style="--c:${P.kt[1].main};">
+      <div class="vh-main">
+        <div class="vh-kt">Full Paper 2P Mock Exam &middot; 55 Minutes &middot; 32 Marks &middot; Zero Sources &middot; Zero SPaG</div>
+        <h1>Mock Exam Paper: Paper 2P</h1>
+        <div class="vh-q">Attempt Q1(a), Q1(b), Q2, and TWO options from Q3 in your own exercise book &mdash; full models on pp. ${pQ1}–${pQ3c}.</div>
+      </div>
+      <div class="vh-hub">
+        <div class="vh-num-pill" style="min-width:78px;"><b style="font-size:11.5px;letter-spacing:0.04em;">PAPER 2P</b><span>32 MARKS</span></div>
+      </div>
+    </header>
+    <div class="c-body-wrap">
+      ${edgeStripHtml(P.kt[1].main)}
+      <div class="c-inner wng-ex-inner cw-mock-inner">
+        <div class="wng-q2-rule">ANSWER QUESTION 1(a), QUESTION 1(b), QUESTION 2, AND TWO OF THE THREE OPTIONS IN QUESTION 3 &middot; 55 MINS</div>
+
+        <div class="wng-stem-box" style="--c:${P.kt[1].main};">
+          <div class="wng-stem-top"><span class="wng-qpill" style="background:${P.kt[1].main};">Q1(a)</span><span class="wng-qmeta">4 marks &middot; ~6 mins &middot; Worked Model on p. ${pQ1}</span></div>
+          <p class="wng-stem-txt">Explain one consequence of <b>the development of the atomic bomb (1945)</b>.</p>
+
+          <div class="wm-divider" style="margin:11px 0;"></div>
+
+          <div class="wng-stem-top"><span class="wng-qpill" style="background:${P.kt[1].main};">Q1(b)</span><span class="wng-qmeta">4 marks &middot; ~6 mins &middot; Worked Model on p. ${pQ1}</span></div>
+          <p class="wng-stem-txt">Explain one consequence of <b>the Olympic boycotts (1980 and 1984)</b>.</p>
+          <p class="wng-stem-sub">Write two short, focused paragraphs in your exercise book &mdash; state one clear outcome AFTER each event plus exact facts.</p>
+        </div>
+
+        <div class="wng-stem-box" style="--c:${P.kt[2].main};">
+          <div class="wng-stem-top"><span class="wng-qpill" style="background:${P.kt[2].main};">Q2</span><span class="wng-qmeta">8 marks &middot; ~15 mins &middot; Worked Model on p. ${pQ2}</span></div>
+          <p class="wng-stem-txt">Write a narrative account analysing <b>the key events of d&eacute;tente in the 1970s</b>.</p>
+          <div class="wng-bul-box" style="margin-top:8px;">
+            <span>You may use the following in your answer:</span>
+            <ul>
+              <li>SALT 1 (1972)</li>
+              <li>the Helsinki Accords (1975)</li>
+            </ul>
+            <small>You <b>must</b> also use information of your own. Link 3+ chronological stages with clear cause-and-effect glue.</small>
+          </div>
+        </div>
+
+        <div class="wng-stem-box wng-q2-wrap" style="--c:${P.kt[3].main};gap:9px;">
+          <div class="wng-q2-rule" style="background:${P.kt[3].main};color:#FFFFFF;">QUESTION 3 &mdash; ANSWER <b>TWO</b> OF THE FOLLOWING THREE OPTIONS (NEVER ALL THREE!) &middot; 8 + 8 = 16 MARKS &middot; ~22 MINS</div>
+          <div class="wng-q3-list" style="gap:8px;">
+            <div class="wng-q3-row" style="border-left-color:${P.kt[1].main};"><b>Opt 1</b><div><span>Explain the importance of <b>the Truman Doctrine (1947)</b> for the development of the Cold War.</span><small>Focus on containment, Marshall Aid, and Stalin&rsquo;s bloc response via Cominform &amp; Comecon.</small></div><em style="color:${P.kt[1].main};">8 marks &middot; ~11 min<br>Model p. ${pQ3a}</em></div>
+            <div class="wng-q3-row" style="border-left-color:${P.kt[2].main};"><b>Opt 2</b><div><span>Explain the importance of <b>Kennedy&rsquo;s visit to West Berlin (1963)</b> for relations between East and West.</span><small>Weigh Western propaganda gains and reassurance against pragmatic acceptance of a divided city.</small></div><em style="color:${P.kt[2].main};">8 marks &middot; ~11 min<br>Model p. ${pQ3b}</em></div>
+            <div class="wng-q3-row" style="border-left-color:${P.kt[3].main};"><b>Opt 3</b><div><span>Explain the importance of <b>the Carter Doctrine (1980)</b> for superpower relations.</span><small>Explain how it ended 1970s d&eacute;tente and paved the way directly into the Second Cold War.</small></div><em style="color:${P.kt[3].main};">8 marks &middot; ~11 min<br>Model p. ${pQ3c}</em></div>
+          </div>
+        </div>
+
+        <div class="wng-plan-strip">
+          <div class="cw-ps-hd">55-MINUTE EXERCISE-BOOK TIMING &amp; PRE-MARK CHECKLIST</div>
+          <div class="cw-ps-grid">
+            <div><b>1 &middot; Set Timer (55 min)</b><span>Close Part 1 &amp; attempt all four answers in silence on lined paper.</span></div>
+            <div><b>2 &middot; Q1(a)+(b) (12 min)</b><span>Give one outcome AFTER each event + dated facts + causal link.</span></div>
+            <div><b>3 &middot; Q2 Narrative (15 min)</b><span>Link 3+ chronological stages using both bullets + own knowledge.</span></div>
+            <div><b>4 &middot; Q3 Pick Two (22 min)</b><span>Answer <b>two options only</b>; end every paragraph tied to Target Y.</span></div>
+          </div>
+        </div>
+
+        <div class="wng-ex-note" style="padding:12px 16px;font-size:9.8px;">
+          <b>Model Answers &amp; Free Online Bonus:</b> Study all 5 full colour-annotated models on <b>pp.&nbsp;${pQ1}–${pQ3c}</b> and the Upgrade Clinic on <b>p.&nbsp;${pClinic}</b>. ${esc(CFG.companionMockNote)}
+        </div>
+        ${c73.ftr}
+      </div>
+    </div>
+  </section>`);
+
+  // -----------------------------------------------------------------------
+  // p. 74 (V): Colour-Annotated Grade 8–9 Models (1 of 5) — Q1(a) & Q1(b) [4 + 4m]
+  // -----------------------------------------------------------------------
+  const c74 = runningChrome(pQ1, '<b>Colour-Annotated Models (1 of 5)</b>', 'Q1(a) & Q1(b) · 4 + 4 Marks', P.kt[1].main);
+  pages.push(`
+  <section class="page ${c74.sideCls} cf-page" data-page="${pQ1}" data-kind="exam-model" style="--c:${P.kt[1].main};">
+    <header class="vh" style="--c:${P.kt[1].main};">
+      <div class="vh-main">
+        <div class="vh-kt">Paper 2P Grade 8–9 Worked Models (1 of 5) &middot; Question 1(a) &amp; Question 1(b) [4 + 4 marks]</div>
+        <h1>Models: Q1(a) Atomic Bomb 1945 &amp; Q1(b) Boycotts 1980/84</h1>
+        <div class="vh-q">Consequence questions award marks strictly for outcomes AFTER the event &mdash; keep each answer concise and razor-sharp.</div>
+      </div>
+      <div class="vh-hub">
+        <div class="vh-num-pill"><b>4+4</b><span>~12 MINS</span></div>
+      </div>
+    </header>
+    <div class="c-body-wrap">
+      ${edgeStripHtml(P.kt[1].main)}
+      <div class="c-inner wng-mod-inner">
+        ${CW_HL_LEGEND([['b', 'Clear Consequence AFTER'], ['y', 'Dated Supporting Facts'], ['g', 'Explicit Causal Link']])}
+
+        <div class="wm-layout" style="flex:0 0 auto;">
+          <div class="wm-prose">
+            <div class="wm-sec-tag" style="color:${P.kt[1].main};">Q1(a) &nbsp;&middot;&nbsp; DEVELOPMENT OF THE ATOMIC BOMB, 1945 &nbsp;&middot;&nbsp; 4 / 4 MARKS</div>
+            <p><mark class="hl-b">One consequence of the development of the atomic bomb in 1945 was that it shattered wartime trust and triggered a nuclear arms race.</mark> <mark class="hl-y">After the Trinity test in July 1945 and the bombings of Hiroshima and Nagasaki in August, Stalin saw Washington&rsquo;s atomic monopoly as direct intimidation and ordered Soviet scientists to build their own bomb.</mark> <mark class="hl-g">This meant that superpower rivalry turned nuclear, leading directly to the Soviet RDS-1 test in August 1949 and the 1950s hydrogen bomb race.</mark></p>
+
+            <div class="wm-divider"></div>
+
+            <div class="wm-sec-tag" style="color:${P.kt[2].main};">Q1(b) &nbsp;&middot;&nbsp; OLYMPIC BOYCOTTS, 1980 AND 1984 &nbsp;&middot;&nbsp; 4 / 4 MARKS</div>
+            <p><mark class="hl-b">One consequence of the Olympic boycotts of 1980 and 1984 was that they deepened superpower hostility and ended remaining 1970s d&eacute;tente goodwill.</mark> <mark class="hl-y">Over sixty nations joined President Jimmy Carter in skipping the Moscow Games after the Soviet invasion of Afghanistan, prompting Moscow and fourteen Eastern Bloc allies to boycott the 1984 Los Angeles Games.</mark> <mark class="hl-g">As a result, international sport became a visible Cold War propaganda clash, hardening mutual suspicion across the Second Cold War.</mark></p>
+          </div>
+
+          <aside class="wm-rail">
+            <div class="wm-call" style="--cc:${P.kt[1].main};--cw:${P.kt[1].wash};">
+              <b>Strictly AFTER the Event</b>
+              <p>Both blue openings jump straight into what changed <i>next</i> — nuclear competition after Aug 1945, and frozen relations after 1980–84.</p>
+            </div>
+            <div class="wm-call" style="--cc:#B45309;--cw:#FFFBEB;">
+              <b>Crisp Dated AO1</b>
+              <p><i>Trinity July 1945</i>, <i>RDS-1 August 1949</i>, <i>over sixty nations</i>, and <i>fourteen Eastern Bloc allies</i> hit Level 2 with zero waffle.</p>
+            </div>
+            <div class="wm-call" style="--cc:#166534;--cw:#F0FDF4;">
+              <b>Causal Glue Seals 4/4</b>
+              <p>Closing with <i>&ldquo;This meant that&hellip;&rdquo;</i> and <i>&ldquo;As a result&hellip;&rdquo;</i> proves clear AO2 explanation across ~80 words per answer.</p>
+            </div>
+          </aside>
+        </div>
+
+        <div class="cw-contrast-box">
+          <div class="cw-cb-hd">CAUSE VS CONSEQUENCE &mdash; AVOID THE ZERO-MARK TRAP ON QUESTION 1</div>
+          <table class="cw-ex-tbl">
+            <thead><tr><th style="width:15%;">Score</th><th style="width:42%;">What Weak Answers Write (Cause / Retell Trap)</th><th>Why Our Models Score 4 / 4 Each</th></tr></thead>
+            <tbody>
+              <tr><td><b style="color:#991B1B;">0–1 / 4</b></td><td>&ldquo;America built the atomic bomb to defeat Japan quickly without a costly ground invasion.&rdquo; <i>(Explains a CAUSE before Aug 1945.)</i></td><td>Starts strictly AFTER 1945, linking the US monopoly to Soviet mistrust, the 1949 RDS-1 test, and the nuclear arms race.</td></tr>
+              <tr><td><b style="color:#991B1B;">1–2 / 4</b></td><td>&ldquo;The Soviet Union invaded Afghanistan in December 1979, so America refused to go to Moscow.&rdquo; <i>(Retells the trigger instead of impact.)</i></td><td>Connects the twin boycotts directly to superpower retaliation, propaganda rivalry, and the deepening Second Cold War.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="wng-ex-note wng-ex-note-lt" style="background:${P.kt[1].wash};border-left-color:${P.kt[1].main};color:#14233C;">
+          <b style="color:${P.kt[1].main};">Timed Exam Check:</b> Real 4/4 answers are tight (~75–85 words each; zero parentheses). Spend <b>12 minutes total</b> on Q1(a)+(b) to protect full writing time for Q2 and Q3.
+        </div>
+        ${c74.ftr}
+      </div>
+    </div>
+  </section>`);
+
+  // -----------------------------------------------------------------------
+  // p. 75 (R): Colour-Annotated Grade 8–9 Model (2 of 5) — Q2 Narrative [8m]
+  // -----------------------------------------------------------------------
+  const c75 = runningChrome(pQ2, '<b>Colour-Annotated Model (2 of 5)</b>', 'Q2 Narrative · 8 Marks', P.kt[3].main);
+  pages.push(`
+  <section class="page ${c75.sideCls} cf-page" data-page="${pQ2}" data-kind="exam-model" style="--c:${P.kt[3].main};">
+    <header class="vh" style="--c:${P.kt[3].main};">
+      <div class="vh-main">
+        <div class="vh-kt">Paper 2P Grade 8–9 Worked Model (2 of 5) &middot; Question 2 Analytical Narrative [8 marks]</div>
+        <h1>Model Answer: Q2 D&eacute;tente in the 1970s</h1>
+        <div class="vh-q">&ldquo;Write a narrative account analysing the key events of d&eacute;tente in the 1970s.&rdquo;</div>
+      </div>
+      <div class="vh-hub">
+        <div class="vh-num-pill"><b>8/8</b><span>~15 MINS</span></div>
+      </div>
+    </header>
+    <div class="c-body-wrap">
+      ${edgeStripHtml(P.kt[3].main)}
+      <div class="c-inner wng-mod-inner">
+        ${CW_HL_LEGEND([['b', 'Chronological Stage'], ['y', 'Bullet & Dated Facts'], ['p', '3rd+ Aspect (Own Knowledge)'], ['g', 'Causal Narrative Glue']])}
+
+        <div class="wm-layout">
+          <div class="wm-prose wm-prose-12">
+            <p><mark class="hl-b">D&eacute;tente began in the early 1970s because both superpowers faced soaring defence bills and shared the shock of Mutually Assured Destruction after the Cuban Missile Crisis.</mark> <mark class="hl-p">To put pressure on Moscow, President Richard Nixon visited Mao Zedong in Beijing in February 1972, exploiting the Sino–Soviet split so Leonid Brezhnev feared diplomatic isolation.</mark> <mark class="hl-g">This triangular diplomacy directly accelerated talks and produced</mark> <mark class="hl-y">the SALT 1 agreement and Anti-Ballistic Missile Treaty in Moscow in May 1972, freezing intercontinental missile launchers for five years and limiting defensive missile sites to two each.</mark></p>
+
+            <p><mark class="hl-g">Although SALT 1 left multiple warhead missiles unchecked, this breakthrough built political trust for wider cooperation across Europe.</mark> <mark class="hl-p">Public warmth peaked with the joint Apollo–Soyuz orbital handshake in July 1975,</mark> <mark class="hl-g">which paved the way for</mark> <mark class="hl-b">thirty-five nations to sign</mark> <mark class="hl-y">the Helsinki Accords in August 1975 across three baskets covering security, economic trade, and human rights.</mark> <mark class="hl-g">While Basket One gave Brezhnev formal Western acceptance of Eastern European borders, Basket Three unintentionally weakened Soviet authority by inspiring monitoring groups such as Charter 77 in Prague.</mark></p>
+
+            <p><mark class="hl-g">By the late 1970s, however, superpower trust began to fray as</mark> <mark class="hl-p">Moscow deployed mobile SS-20 missiles across Europe and President Jimmy Carter criticised Soviet human-rights abuses.</mark> <mark class="hl-g">Despite signing</mark> <mark class="hl-b">the SALT 2 treaty in Vienna in June 1979 to cap nuclear launchers at 2,400,</mark> <mark class="hl-g">d&eacute;tente collapsed completely when</mark> <mark class="hl-p">Soviet forces invaded Afghanistan in December 1979, causing Carter to pull SALT 2 from Senate ratification and launching the Second Cold War.</mark></p>
+          </div>
+
+          <aside class="wm-rail">
+            <div class="wm-call" style="--cc:${P.kt[3].main};--cw:${P.kt[3].wash};">
+              <b>Clear Beginning &rarr; End</b>
+              <p>Flows smoothly from early 1970s pressures &rarr; May 1972 SALT 1 &rarr; Aug 1975 Helsinki &rarr; Dec 1979 Afghanistan collapse.</p>
+            </div>
+            <div class="wm-call" style="--cc:#6B21A8;--cw:#FAF5FF;">
+              <b>3+ Aspects Past Level 2</b>
+              <p>Using only the 2 bullets caps Q2 at Level 2. Adding Beijing 1972, Apollo–Soyuz, SALT 2, and Kabul unlocks <b>7–8/8</b>.</p>
+            </div>
+            <div class="wm-call" style="--cc:#166534;--cw:#F0FDF4;">
+              <b>Explicit Causal Glue</b>
+              <p><i>&ldquo;This triangular diplomacy directly accelerated&hellip;&rdquo;</i> and <i>&ldquo;which paved the way for&hellip;&rdquo;</i> turn events into analysis.</p>
+            </div>
+            <div class="wm-call" style="--cc:#B45309;--cw:#FFFBEB;">
+              <b>Zero Loophole Blindness</b>
+              <p>Notes SALT 1&rsquo;s multiple-warhead gap and Helsinki Basket Three&rsquo;s boomerang effect on Eastern Bloc dissent.</p>
+            </div>
+          </aside>
+        </div>
+
+        <div class="cw-chain-strip" style="--c:${P.kt[3].main};--w:${P.kt[3].wash};">
+          <div><b>STAGE 1 &middot; 1970–72 THAW</b><span>Arms costs + Nixon in Beijing (Feb 72) &rarr; SALT 1 &amp; ABM Treaty (May 72)</span></div>
+          <div class="cw-cs-arr">&rarr;</div>
+          <div><b>STAGE 2 &middot; 1975 PEAK</b><span>Apollo–Soyuz link-up &rarr; 35 nations sign 3 Helsinki Baskets (Aug 75)</span></div>
+          <div class="cw-cs-arr">&rarr;</div>
+          <div><b>STAGE 3 &middot; 1979 COLLAPSE</b><span>SS-20s &amp; rights row &rarr; SALT 2 signed (Jun 79), then killed by Kabul (Dec 79)</span></div>
+        </div>
+
+        <div class="wng-ex-note wng-ex-note-lt" style="background:${P.kt[3].wash};border-left-color:${P.kt[3].main};color:#14233C;">
+          <b style="color:${P.kt[3].main};">Style Check (240 words, zero parentheses):</b> Dates sit naturally inside running prose (<i>&ldquo;in May 1972&rdquo;</i>, never <i>&ldquo;(1972)&rdquo;</i>). Write strictly in past-tense third person &mdash; never as a diary.
+        </div>
+        ${c75.ftr}
+      </div>
+    </div>
+  </section>`);
+
+  // -----------------------------------------------------------------------
+  // p. 76 (V): Colour-Annotated Grade 8–9 Model (3 of 5) — Q3 Opt 1 Truman Doctrine (1947) [8m]
+  // -----------------------------------------------------------------------
+  const c76 = runningChrome(pQ3a, '<b>Colour-Annotated Model (3 of 5)</b>', 'Q3 Option 1 · 8 Marks', P.kt[1].main);
+  pages.push(`
+  <section class="page ${c76.sideCls} cf-page" data-page="${pQ3a}" data-kind="exam-model" style="--c:${P.kt[1].main};">
+    <header class="vh" style="--c:${P.kt[1].main};">
+      <div class="vh-main">
+        <div class="vh-kt">Paper 2P Grade 8–9 Worked Model (3 of 5) &middot; Question 3 Option 1 [8 marks]</div>
+        <h1>Model Answer: Q3 Opt 1 &mdash; Truman Doctrine (1947)</h1>
+        <div class="vh-q">&ldquo;Explain the importance of the Truman Doctrine (1947) for the development of the Cold War.&rdquo;</div>
+      </div>
+      <div class="vh-hub">
+        <div class="vh-num-pill"><b>8/8</b><span>~11 MINS</span></div>
+      </div>
+    </header>
+    <div class="c-body-wrap">
+      ${edgeStripHtml(P.kt[1].main)}
+      <div class="c-inner wng-mod-inner">
+        ${CW_HL_LEGEND([['b', 'Importance Claim (X → Y)'], ['y', 'Dated Own Knowledge'], ['g', 'Mini-Judgement Back to Y']])}
+
+        <div class="wm-layout">
+          <div class="wm-prose wm-prose-12">
+            <p><mark class="hl-b">The Truman Doctrine of March 1947 was pivotal for the development of the Cold War because it ended American peacetime isolationism and made global containment official United States policy.</mark> Before 1947, Washington still relied on post-war diplomacy while Britain funded anti-Communist forces in the eastern Mediterranean. However, <mark class="hl-y">when exhausted Britain announced it could no longer support Greece and Turkey, President Harry Truman addressed Congress on 12 March 1947, pledging 400 million dollars in aid to help free peoples resist subjugation. Three months later, the Marshall Plan extended this ideological pledge with over 13 billion dollars to rebuild sixteen Western European economies.</mark> <mark class="hl-g">This transformed the Cold War because America committed permanent political and financial power to blocking Soviet influence across Europe, turning wartime suspicion into open ideological rivalry.</mark></p>
+
+            <p><mark class="hl-b">Equally important for Cold War development, the Truman Doctrine convinced Stalin that the United States sought aggressive encirclement, driving Moscow to lock down Eastern Europe.</mark> <mark class="hl-y">Viewing American aid as dollar imperialism aimed at weakening Soviet security, Stalin barred satellite states from accepting Marshall funds and established Cominform in September 1947 to enforce strict political obedience across European Communist parties, followed by Comecon in January 1949 to bind Eastern Bloc trade.</mark> When Yugoslavia&rsquo;s Marshal Tito resisted Soviet orders, Moscow expelled him in 1948, showing no dissent would be tolerated. <mark class="hl-g">Overall, the Truman Doctrine was decisive because it replaced uneasy post-war negotiations with two rival political and economic blocs divided across Europe.</mark></p>
+          </div>
+
+          <aside class="wm-rail">
+            <div class="wm-call" style="--cc:${P.kt[1].main};--cw:${P.kt[1].wash};">
+              <b>Anchored to Target Y</b>
+              <p>Every paragraph opens and closes answering <i>&ldquo;what difference did it make for the development of the Cold War?&rdquo;</i></p>
+            </div>
+            <div class="wm-call" style="--cc:#B45309;--cw:#FFFBEB;">
+              <b>Precision Evidence</b>
+              <p><i>12 March 1947</i>, <i>$400m Greece &amp; Turkey</i>, <i>$13bn+ Marshall Plan</i>, <i>Cominform Sep 1947</i>, <i>Tito 1948</i>, and <i>Comecon 1949</i>.</p>
+            </div>
+            <div class="wm-call" style="--cc:#166534;--cw:#F0FDF4;">
+              <b>US Action + Soviet Reaction</b>
+              <p>Paragraph 1 explains America&rsquo;s shift to containment; Paragraph 2 explains Stalin&rsquo;s retaliatory Eastern Bloc lock-down.</p>
+            </div>
+            <div class="wm-call" style="--cc:#6B21A8;--cw:#FAF5FF;">
+              <b>Clear Distinction Kept</b>
+              <p>Separates Truman&rsquo;s March 1947 political pledge from Marshall&rsquo;s June 1947 economic aid without blending them.</p>
+            </div>
+          </aside>
+        </div>
+
+        <div class="cw-chain-strip" style="--c:${P.kt[1].main};--w:${P.kt[1].wash};">
+          <div><b>BEFORE MARCH 1947</b><span>Wartime mistrust grew, yet USA stayed cautious while Britain backed Greece</span></div>
+          <div class="cw-cs-arr">&rarr;</div>
+          <div><b>CONTAINMENT PLEDGE</b><span>$400m Greece &amp; Turkey speech + $13bn+ Marshall Plan recovery drive</span></div>
+          <div class="cw-cs-arr">&rarr;</div>
+          <div><b>COLD WAR SHIFT (Y)</b><span>Stalin answered with Cominform (47) &amp; Comecon (49), splitting Europe</span></div>
+        </div>
+
+        <div class="wng-ex-note wng-ex-note-lt" style="background:${P.kt[1].wash};border-left-color:${P.kt[1].main};color:#14233C;">
+          <b style="color:${P.kt[1].main};">Exam-Room Reminder (237 words, zero parentheses):</b> Pick <b>ONLY TWO</b> of the three Q3 options (~11 mins each). All three options are modelled across <b>pp.&nbsp;${pQ3a}–${pQ3c}</b>.
+        </div>
+        ${c76.ftr}
+      </div>
+    </div>
+  </section>`);
+
+  // -----------------------------------------------------------------------
+  // p. 77 (R): Colour-Annotated Grade 8–9 Model (4 of 5) — Q3 Opt 2 Kennedy in West Berlin (1963) [8m]
+  // -----------------------------------------------------------------------
+  const c77 = runningChrome(pQ3b, '<b>Colour-Annotated Model (4 of 5)</b>', 'Q3 Option 2 · 8 Marks', P.kt[2].main);
+  pages.push(`
+  <section class="page ${c77.sideCls} cf-page" data-page="${pQ3b}" data-kind="exam-model" style="--c:${P.kt[2].main};">
+    <header class="vh" style="--c:${P.kt[2].main};">
+      <div class="vh-main">
+        <div class="vh-kt">Paper 2P Grade 8–9 Worked Model (4 of 5) &middot; Question 3 Option 2 [8 marks]</div>
+        <h1>Model Answer: Q3 Opt 2 &mdash; Kennedy in West Berlin (1963)</h1>
+        <div class="vh-q">&ldquo;Explain the importance of Kennedy&rsquo;s visit to West Berlin (1963) for relations between East and West.&rdquo;</div>
+      </div>
+      <div class="vh-hub">
+        <div class="vh-num-pill"><b>8/8</b><span>~11 MINS</span></div>
+      </div>
+    </header>
+    <div class="c-body-wrap">
+      ${edgeStripHtml(P.kt[2].main)}
+      <div class="c-inner wng-mod-inner">
+        ${CW_HL_LEGEND([['b', 'Importance Claim (X → Y)'], ['y', 'Dated Own Knowledge'], ['g', 'Mini-Judgement Back to Y']])}
+
+        <div class="wm-layout">
+          <div class="wm-prose wm-prose-12">
+            <p><mark class="hl-b">President John F. Kennedy&rsquo;s visit to West Berlin in June 1963 was highly important for East–West relations because it turned the Berlin Wall into a lasting Western propaganda victory while reassuring nervous European allies.</mark> After East Germany erected the concrete barrier in August 1961 without American military intervention, many West Berliners feared Washington might eventually abandon the isolated city. However, <mark class="hl-y">on 26 June 1963, crowds of 120,000 cheered outside West Berlin&rsquo;s city hall as Kennedy declared Ich bin ein Berliner, telling the world that democracy had never needed to build a wall to keep its own people inside.</mark> <mark class="hl-g">This reshaped East–West relations by exposing the human and economic weakness of Communist rule worldwide while cementing West Berlin&rsquo;s loyalty to NATO.</mark></p>
+
+            <p><mark class="hl-b">At the same time, Kennedy&rsquo;s visit signalled a quieter shift towards pragmatic stability rather than direct confrontation over Berlin.</mark> Although <mark class="hl-y">his words irritated Nikita Khrushchev, Kennedy carefully stood behind Western lines and offered zero pledge to tear down the Wall by force, reflecting his private view that a wall was better than nuclear war. Coming just days after the superpowers installed the direct Moscow–Washington hotline in June 1963 and weeks before the August 1963 Limited Test Ban Treaty,</mark> his speech confirmed that both capitals accepted Berlin&rsquo;s physical division as a fixed boundary. <mark class="hl-g">Overall, Kennedy&rsquo;s 1963 visit mattered because it won a clear moral triumph for the West while helping remove Berlin as an immediate flashpoint for war.</mark></p>
+          </div>
+
+          <aside class="wm-rail">
+            <div class="wm-call" style="--cc:${P.kt[2].main};--cw:${P.kt[2].wash};">
+              <b>Weighs Both Shifts</b>
+              <p>Balances <i>propaganda triumph &amp; ally reassurance</i> (Paragraph 1) against <i>pragmatic stability</i> (Paragraph 2).</p>
+            </div>
+            <div class="wm-call" style="--cc:#B45309;--cw:#FFFBEB;">
+              <b>Sharp 1963 Detail</b>
+              <p><i>26 June 1963</i>, <i>120,000 crowds</i>, <i>Ich bin ein Berliner</i>, <i>June 1963 hotline</i>, and <i>August 1963 Test Ban</i>.</p>
+            </div>
+            <div class="wm-call" style="--cc:#166534;--cw:#F0FDF4;">
+              <b>Links Both Superpowers</b>
+              <p>Shows how Khrushchev&rsquo;s irritation sat alongside mutual acceptance of Berlin&rsquo;s boundary without nuclear clash.</p>
+            </div>
+            <div class="wm-call" style="--cc:#6B21A8;--cw:#FAF5FF;">
+              <b>No 1961 Retell Drift</b>
+              <p>Uses August 1961 strictly as brief context rather than turning a 1963 question into a story about building the Wall.</p>
+            </div>
+          </aside>
+        </div>
+
+        <div class="cw-chain-strip" style="--c:${P.kt[2].main};--w:${P.kt[2].wash};">
+          <div><b>BEFORE JUNE 1963</b><span>Wall stood since Aug 1961; West Berliners feared US might walk away</span></div>
+          <div class="cw-cs-arr">&rarr;</div>
+          <div><b>26 JUNE 1963 VISIT</b><span>120,000 cheered &ldquo;Ich bin ein Berliner&rdquo;; democracy contrasted with Wall</span></div>
+          <div class="cw-cs-arr">&rarr;</div>
+          <div><b>EAST–WEST SHIFT (Y)</b><span>Western moral victory + tacit acceptance of boundary eased war risk</span></div>
+        </div>
+
+        <div class="wng-ex-note wng-ex-note-lt" style="background:${P.kt[2].wash};border-left-color:${P.kt[2].main};color:#14233C;">
+          <b style="color:${P.kt[2].main};">Technique Tip (237 words, zero parentheses):</b> Pairing a &ldquo;moral triumph&rdquo; first paragraph with a &ldquo;pragmatic stability&rdquo; second paragraph builds top-band Level 3 nuance with zero wasted conclusion.
+        </div>
+        ${c77.ftr}
+      </div>
+    </div>
+  </section>`);
+
+  // -----------------------------------------------------------------------
+  // p. 78 (V): Colour-Annotated Grade 8–9 Model (5 of 5) — Q3 Opt 3 Carter Doctrine (1980) [8m]
+  // -----------------------------------------------------------------------
+  const c78 = runningChrome(pQ3c, '<b>Colour-Annotated Model (5 of 5)</b>', 'Q3 Option 3 · 8 Marks', P.kt[3].main);
+  pages.push(`
+  <section class="page ${c78.sideCls} cf-page" data-page="${pQ3c}" data-kind="exam-model" style="--c:${P.kt[3].main};">
+    <header class="vh" style="--c:${P.kt[3].main};">
+      <div class="vh-main">
+        <div class="vh-kt">Paper 2P Grade 8–9 Worked Model (5 of 5) &middot; Question 3 Option 3 [8 marks]</div>
+        <h1>Model Answer: Q3 Opt 3 &mdash; Carter Doctrine (1980)</h1>
+        <div class="vh-q">&ldquo;Explain the importance of the Carter Doctrine (1980) for superpower relations.&rdquo;</div>
+      </div>
+      <div class="vh-hub">
+        <div class="vh-num-pill"><b>8/8</b><span>~11 MINS</span></div>
+      </div>
+    </header>
+    <div class="c-body-wrap">
+      ${edgeStripHtml(P.kt[3].main)}
+      <div class="c-inner wng-mod-inner">
+        ${CW_HL_LEGEND([['b', 'Importance Claim (X → Y)'], ['y', 'Dated Own Knowledge'], ['g', 'Mini-Judgement Back to Y']])}
+
+        <div class="wm-layout">
+          <div class="wm-prose wm-prose-12">
+            <p><mark class="hl-b">The Carter Doctrine of January 1980 was crucial for superpower relations because it formally ended 1970s d&eacute;tente and returned Washington to open military confrontation with Moscow.</mark> After the Soviet 40th Army stormed Kabul in December 1979 to remove Hafizullah Amin and install Babrak Karmal, President Jimmy Carter feared Moscow aimed to reach warm-water ports and threaten Western oil routes. <mark class="hl-y">In his State of the Union address on 23 January 1980, Carter declared that any outside assault on the Persian Gulf would be repelled by military force, while imposing grain and technology embargoes, withdrawing SALT 2 from Senate ratification, and expanding CIA Operation Cyclone funding for Afghan Mujahideen fighters.</mark> <mark class="hl-g">This transformed superpower relations overnight by replacing arms-control cooperation with direct economic sanctions and covert proxy resistance.</mark></p>
+
+            <p><mark class="hl-b">Equally significant, the Carter Doctrine set the hardline foundation for the Second Cold War well before Ronald Reagan entered the White House.</mark> <mark class="hl-y">By raising United States defence budgets, forming a Rapid Deployment Force for the Gulf, and leading over sixty nations to boycott the 1980 Moscow Olympics, Carter convinced Kremlin leaders that compromise with America had collapsed.</mark> Moscow responded with bitter propaganda, deepened its military commitment in Afghanistan at a cost of eight billion dollars each year, and boycotted the 1984 Los Angeles Games in return. <mark class="hl-g">Overall, the Carter Doctrine mattered profoundly for superpower relations because it shattered a decade of diplomatic thaw and paved the way directly for Reagan&rsquo;s 1981–84 arms escalation.</mark></p>
+          </div>
+
+          <aside class="wm-rail">
+            <div class="wm-call" style="--cc:${P.kt[3].main};--cw:${P.kt[3].wash};">
+              <b>Immediate + Longer Impact</b>
+              <p>Paragraph 1 explains the death of d&eacute;tente in 1980; Paragraph 2 explains how Carter paved the way for Reagan&rsquo;s build-up.</p>
+            </div>
+            <div class="wm-call" style="--cc:#B45309;--cw:#FFFBEB;">
+              <b>Concrete 1979–84 Facts</b>
+              <p><i>23 Jan 1980</i>, <i>Persian Gulf oil</i>, <i>SALT 2 pulled</i>, <i>Operation Cyclone</i>, <i>Rapid Deployment Force</i>, and <i>$8bn/year</i>.</p>
+            </div>
+            <div class="wm-call" style="--cc:#166534;--cw:#F0FDF4;">
+              <b>Avoids Reagan Trap</b>
+              <p>Correctly credits Carter&rsquo;s 1980 policy pivot with ending d&eacute;tente first rather than attributing everything to Reagan.</p>
+            </div>
+            <div class="wm-call" style="--cc:#6B21A8;--cw:#FAF5FF;">
+              <b>Tight 1941–91 Focus</b>
+              <p>Links Kabul directly to superpower arms, sanctions, and proxy rivalry without drifting outside the Edexcel spec.</p>
+            </div>
+          </aside>
+        </div>
+
+        <div class="cw-chain-strip" style="--c:${P.kt[3].main};--w:${P.kt[3].wash};">
+          <div><b>DEC 1979 TRIGGER</b><span>Soviet 40th Army entered Kabul; Carter feared Persian Gulf oil threat</span></div>
+          <div class="cw-cs-arr">&rarr;</div>
+          <div><b>23 JAN 1980 DOCTRINE</b><span>Force pledge, grain/tech ban, SALT 2 pulled &amp; Mujahideen arms</span></div>
+          <div class="cw-cs-arr">&rarr;</div>
+          <div><b>RELATIONS SHIFT (Y)</b><span>Ended d&eacute;tente, sparked Olympic boycotts &amp; launched Second Cold War</span></div>
+        </div>
+
+        <div class="wng-ex-note wng-ex-note-lt" style="background:${P.kt[3].wash};border-left-color:${P.kt[3].main};color:#14233C;">
+          <b style="color:${P.kt[3].main};">Turn Over (p.&nbsp;${pClinic}):</b> Compare weak Level 1/2 paragraphs side by side with Grade 8–9 rewrites in our <b>Examiner Upgrade Clinic</b> (238 words above, zero parentheses).
+        </div>
+        ${c78.ftr}
+      </div>
+    </div>
+  </section>`);
+
+  // -----------------------------------------------------------------------
+  // p. 79 (R): Grade 5 -> Grade 9 Examiner Upgrade Clinic (Paper 2P)
+  // -----------------------------------------------------------------------
+  const c79 = runningChrome(pClinic, '<b>Examiner Upgrade Clinic</b>', 'Paper 2P · Grade 5 → Grade 9', P.navy);
+  pages.push(`
+  <section class="page ${c79.sideCls} cf-page" data-page="${pClinic}" data-kind="exam-model" style="--c:${P.navy};">
+    <header class="vh" style="--c:${P.navy};">
+      <div class="vh-main">
+        <div class="vh-kt">Paper 2P Exam Masterclass &middot; Side-by-Side Examiner Upgrade Clinic</div>
+        <h1>Grade 5 &rarr; Grade 9 Upgrade Clinic (Paper 2P)</h1>
+        <div class="vh-q">Spot the exact wording shifts that lift a solid Level 2 paragraph into top-band Level 3 marks across Q1, Q2, and Q3.</div>
+      </div>
+      <div class="vh-hub">
+        <div class="vh-num-pill"><b>G5&rarr;G9</b><span>CLINIC</span></div>
+      </div>
+    </header>
+    <div class="c-body-wrap">
+      ${edgeStripHtml(P.navy)}
+      <div class="c-inner wng-mod-inner" style="gap:11px;">
+        ${CW_HL_LEGEND([['b', 'Target Command Word'], ['y', 'Precise Leader & Date'], ['g', 'Explicit Causal / Impact Link']])}
+
+        <div class="cw-clinic-grid">
+          <div class="cw-clinic-row" style="--c:${P.kt[1].main};--w:${P.kt[1].wash};">
+            <div class="cw-cr-hd"><b>Q1 &middot; CONSEQUENCE [4 MARKS]</b><span>Development of the atomic bomb, 1945</span></div>
+            <div class="cw-cr-cols">
+              <div class="cw-cr-bad">
+                <span class="cw-badge-bad">GRADE 4–5 &middot; 2 / 4 MARKS (RETELLS CAUSE)</span>
+                <p>&ldquo;America developed the atomic bomb in 1945 to defeat Japan quickly without sending in soldiers. Truman told Stalin about a powerful new weapon during the Potsdam Conference.&rdquo;</p>
+                <small><b>Why it stalls:</b> Retells wartime motives and Potsdam instead of explaining a specific outcome after 1945.</small>
+              </div>
+              <div class="cw-cr-good">
+                <span class="cw-badge-good">GRADE 8–9 &middot; 4 / 4 MARKS (OUTCOME AFTER)</span>
+                <p>&ldquo;<mark class="hl-b">One consequence of the atomic bomb in 1945</mark> was that it <mark class="hl-b">triggered a nuclear arms race between the superpowers.</mark> <mark class="hl-y">After Hiroshima and Nagasaki in August 1945, Stalin viewed Washington&rsquo;s atomic monopoly as direct intimidation,</mark> <mark class="hl-g">pushing Soviet scientists to test their own RDS-1 bomb in August 1949.</mark>&rdquo;</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="cw-clinic-row" style="--c:${P.kt[2].main};--w:${P.kt[2].wash};">
+            <div class="cw-cr-hd"><b>Q2 &middot; ANALYTICAL NARRATIVE [8 MARKS]</b><span>D&eacute;tente in the 1970s</span></div>
+            <div class="cw-cr-cols">
+              <div class="cw-cr-bad">
+                <span class="cw-badge-bad">GRADE 5 &middot; 4–5 / 8 MARKS (UNLINKED LIST)</span>
+                <p>&ldquo;First Nixon and Brezhnev signed SALT 1 in 1972. Next thirty-five countries signed the Helsinki Accords in 1975. Finally the Soviet Union invaded Afghanistan in 1979 and d&eacute;tente ended.&rdquo;</p>
+                <small><b>Why it stalls:</b> Diary-style sequence using only the two bullets with zero causal links or 3rd aspect.</small>
+              </div>
+              <div class="cw-cr-good">
+                <span class="cw-badge-good">GRADE 8–9 &middot; 8 / 8 MARKS (LINKED CHAIN + 3RD ASPECT)</span>
+                <p>&ldquo;<mark class="hl-y">After Nixon&rsquo;s February 1972 visit to Beijing pressured Moscow,</mark> <mark class="hl-g">both powers signed</mark> <mark class="hl-b">SALT 1 in May 1972 to freeze missile launchers.</mark> <mark class="hl-g">Building on this thaw and the 1975 Apollo–Soyuz link-up, thirty-five nations signed the Helsinki Accords in August 1975,</mark> <mark class="hl-g">until</mark> <mark class="hl-y">Soviet forces invaded Afghanistan in December 1979 and killed SALT 2.</mark>&rdquo;</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="cw-clinic-row" style="--c:${P.kt[3].main};--w:${P.kt[3].wash};">
+            <div class="cw-cr-hd"><b>Q3 &middot; IMPORTANCE OF X FOR Y [8 MARKS]</b><span>Truman Doctrine, 1947, for the Cold War</span></div>
+            <div class="cw-cr-cols">
+              <div class="cw-cr-bad">
+                <span class="cw-badge-bad">GRADE 5 &middot; 4–5 / 8 MARKS (DESCRIBES X ONLY)</span>
+                <p>&ldquo;In March 1947 President Truman gave a speech promising 400 million dollars to Greece and Turkey so they would not become communist. Soon afterwards the Marshall Plan began.&rdquo;</p>
+                <small><b>Why it stalls:</b> Good facts on what the Truman Doctrine was, yet never explains how Cold War rivalry changed.</small>
+              </div>
+              <div class="cw-cr-good">
+                <span class="cw-badge-good">GRADE 8–9 &middot; 8 / 8 MARKS (TIES X DIRECTLY TO Y)</span>
+                <p>&ldquo;<mark class="hl-y">Pledging 400 million dollars in March 1947</mark> <mark class="hl-b">transformed the Cold War</mark> <mark class="hl-g">by ending American isolationism and making global containment official policy.</mark> <mark class="hl-g">Because Stalin viewed this aid and the Marshall Plan as dollar imperialism,</mark> <mark class="hl-y">he created Cominform in September 1947 and Comecon in 1949,</mark> <mark class="hl-b">locking Europe into two hostile blocs.</mark>&rdquo;</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="cw-l3-check">
+          <div class="cw-l3-hd">PAPER 2P LEVEL 3 SELF-CHECK &mdash; TICK BEFORE MARKING YOUR EXERCISE-BOOK ATTEMPT</div>
+          <div class="cw-l3-grid">
+            <span>&#9745; <b>Q1:</b> Starts strictly AFTER the event (zero causes)</span>
+            <span>&#9745; <b>Q2:</b> Covers 3+ chronological aspects beyond 2 bullets</span>
+            <span>&#9745; <b>Q2:</b> Causal glue links every stage transition</span>
+            <span>&#9745; <b>Q3:</b> Picked 2 of 3 options &mdash; every paragraph tied to Y</span>
+            <span>&#9745; <b>Precision:</b> Named leaders &amp; dates; zero parentheses</span>
+            <span>&#9745; <b>Scope:</b> Strictly 1941–91 &mdash; Europe, Cuba &amp; Afghanistan</span>
+          </div>
+        </div>
+
+        <div class="wng-ex-note" style="padding:10px 14px;font-size:9.6px;">
+          <b>Next Section &rarr; 4-Page Fillable Visual Timeline (pp.&nbsp;${L.orgStart}–${L.orgEnd}):</b> Rebuild all three Key Topics chronologically from memory using the Word Banks and the <b>55-Minute Paper 2P Exam Clock</b> on <b>p.&nbsp;${L.orgEnd}</b>.
+        </div>
+        ${c79.ftr}
+      </div>
+    </div>
+  </section>`);
+
+  return pages;
+}
+
 export const COLD_WAR_COLOUR_CONFIG = {
   unitId: 'gcse_cold_war',
   slug: 'gcse-cold-war',
-  editionId: 'HS-CRB-CW-COLOUR-80P-V6',
-  versionLabel: 'v6',
+  editionId: 'HS-CRB-CW-COLOUR-86P-V7',
+  versionLabel: 'v7',
   designTheme: 'C',
   interiorBleed: true,
   fileBase: 'HistoryStep-Cold-War-Colour-Active-Recall-KDP',
-  uploadSheetFile: 'KDP_UPLOAD_SHEET_COLD_WAR_COLOUR_80P_V6.md',
-  pageCount: 80,
+  uploadSheetFile: 'KDP_UPLOAD_SHEET_COLD_WAR_COLOUR_86P_V7.md',
+  pageCount: 86,
+  examPageCount: 8,
   paperType: 'p2p',
   expectedQuizQs: 80,
   quizPageCount: 8,
   answerKeyPageCount: 2,
+  uploadPrices: [
+    [9.99, ' *(Recommended — £2.82 net)*'],
+    [10.99, ' *(£3.42 net)*'],
+    [11.99, ''],
+  ],
 
-  // Combined Title + ": " + Subtitle = 132 chars (strictly <= 148 char desktop-safe target)
+  // Combined Title + ": " + Subtitle = 133 chars (strictly <= 148 char desktop-safe target)
   title: 'The Cold War: Visual Revision Guide & Active Recall Book',
   coverTitle: 'The Cold War',
   coverYears: '1941–1991',
-  subtitle: 'For Edexcel GCSE Paper 2 (1HI0/P4): 1941–91 — Colour Notes, Recall & 80 Qs',
+  subtitle: 'For Edexcel GCSE Paper 2 (1HI0/P4): 1941–91 — Colour Notes, Recall & Models',
   seriesName: 'HistoryStep GCSE Visual Revision & Active Recall Series',
   boardPill: 'For Edexcel GCSE · Paper 2P (1HI0/P4)',
   boardEyebrow: 'Independent GCSE History Visual Revision & Active Recall Book · For Edexcel 1HI0/P4 (2026+)',
-  coverStrap: 'VISUAL REVISION GUIDE & ACTIVE RECALL BOOK',
+  coverStrap: 'VISUAL REVISION, ACTIVE RECALL & PAPER 2P MODELS',
   coverImage: 'scripts/assets/kdp/cover_gcse_cold_war_inf_1987.jpg',
   frontCoverCaption: 'Gorbachev & Reagan — INF Treaty Signing, White House (1987)',
   coverBoardBar: 'For Edexcel GCSE (9–1) History',
   coverExamPill: '2026+ Exams',
-  coverTypeBadge: 'Full-Colour Revision Guide & Active Recall',
+  coverTypeBadge: 'Full-Colour Revision Guide & Exam Models',
   coverSteps: [
     ['1. Revise', 'Colour Notes & 8 Full Maps'],
     ['2. Recall', '12 Write-In Recall Spreads'],
-    ['3. Test', '80 Quiz Qs + Full Answers'],
+    ['3. Master', '80 Qs + 5 Colour Models'],
   ],
-  coverFootBold: 'Revise · Recall · Remember Every Fact',
-  coverFootSub: '80 Full-Colour Pages · Write-In Recall & Timeline · Paper 2 (1HI0/P4)',
+  coverFootBold: 'Revise · Recall · Master Paper 2P',
+  coverFootSub: '86 Full-Colour Pages · Active Recall & Grade 8–9 Models · Paper 2 (1HI0/P4)',
   coverEras: [
     ['1941–1958', 'Origins & Berlin Blockade'],
     ['1958–1970', 'Wall, Cuba & Prague'],
@@ -820,7 +1417,7 @@ export const COLD_WAR_COLOUR_CONFIG = {
     boardLine: 'Aligned Nominatively to Edexcel 1HI0/P4 (2026+)',
     subtitle: 'Circle R (re-read), A (practise), or G (exam-ready) — every point links directly to Part 1 and its Part 2 Recall spread (R).',
     startHereHtml: '<b>Start Here:</b> Master Timeline (<b>p.&nbsp;4</b>) &middot; Big Picture &amp; Quiz Scoreboard (<b>p.&nbsp;5</b>) &middot; 1917–41 Ideology &amp; Roots (<b>p.&nbsp;6</b>).',
-    mapBarRight: 'Maps: pp. 8, 10, 12, 17, 19, 23, 27, 31 &middot; Deep Dives: pp. 13, 15, 20, 25, 29 &middot; Reference: pp. 32–37 &middot; Recall: pp. 38–61 &middot; Quiz: pp. 62–71 &middot; Exam: pp. 72–73 &middot; Timeline: pp. 74–77',
+    mapBarRight: 'Maps: pp. 8, 10, 12, 17, 19, 23, 27, 31 &middot; Deep Dives: pp. 13, 15, 20, 25, 29 &middot; Reference: pp. 32–37 &middot; Recall: pp. 38–61 &middot; Quiz: pp. 62–71 &middot; Mock &amp; Models: pp.&nbsp;72–79 &middot; Timeline: pp.&nbsp;80–83 &middot; Back: pp.&nbsp;84–86',
     groups: [
       {
         ktNum: 1,
@@ -922,19 +1519,27 @@ export const COLD_WAR_COLOUR_CONFIG = {
   backCoverSpec: 'FOR EDEXCEL GCSE (9–1) HISTORY · 1941–1991',
   backCoverHook: 'Revise visually. Recall from memory. Lock in every fact.',
   backCoverSub:
-    'A clear, structured 80-page full-colour revision guide covering Superpower Relations and the Cold War (1941–91) so every crisis, treaty, and turning point is easy to remember — with zero clutter or filler.',
+    'A clear, structured 86-page full-colour revision guide covering Superpower Relations (1941–91) so every crisis is easy to understand, recall from memory, and master with colour-annotated Grade 8–9 exam models.',
   backCoverDisclaimer:
     'Independent publication by HistoryStep. Not endorsed by, sponsored by, or affiliated with Pearson Education Ltd or Edexcel. Cover: INF Treaty signing, White House (8 Dec 1987), U.S. National Archives NAID 198588.',
   backCoverBenefits: [
     '<b>1. Visual Revision Guide + 8 Full-Page Maps:</b> 12 colour topic pages (+ 1917–41 roots) with Open Lesson QRs, 6 Key Terms, Active Revision Studio tasks, Source Audio QRs on every visual, 8 full-colour maps, 3 crisis deep dives, Hungary vs Prague, Détente Focus, Leaders chart &amp; 16 portraits.',
     '<b>2. 12 Facing Write-In Recall Spreads:</b> Every left-hand 1-minute recall summary sits opposite a spacious 8.5&nbsp;mm write-in sheet. Cover the left page, write or say key facts aloud using free audio QR codes, then green-pen immediately.',
-    '<b>3. 80 Quiz Questions, Answers &amp; Fillable Timeline:</b> Rapid non-MCQ retrieval questions with a compact 2-page Answer Key, 9 exam-style prompts for your exercise book, a 4-page fillable visual timeline, and a 55-minute exam clock.',
+    '<b>3. 80 Quiz Qs, Full Mock Paper &amp; 5 Colour Models:</b> Rapid non-MCQ retrieval questions with a compact 2-page Answer Key, a full Paper 2P Mock Exam Paper, 5 colour-annotated Grade 8–9 model answers + Upgrade Clinic, and a 4-page fillable visual timeline.',
   ],
   backCoverQrText: 'Scan to hear all 12 two-voice 1-minute audio recaps and explore extra quizzes free at',
   backCoverSeriesText: 'More Full-Colour GCSE Visual Revision & Active Recall Guides (Medicine · Middle East · Weimar · Elizabeth)',
   companionMockTitle: 'HistoryStep Full-Colour GCSE Visual Revision & Active Recall Series',
   companionMockNote:
-    'Scan the free QR code on p. 79 — or visit historystep.co.uk/?unit=gcse_cold_war — for timed Paper 2P practice, extra primary sources, and browser-private Grade 8–9 model feedback with zero logins.',
+    'Scan the free QR code on p. 85 — or visit historystep.co.uk/?unit=gcse_cold_war — for timed Paper 2P practice, extra unseen mocks, and browser-private Grade 8–9 model feedback with zero logins.',
+  amazonDescriptionHtml: `<p><b>Revise visually. Recall from memory. Master Paper 2P with colour-annotated Grade 8–9 models.</b></p>
+<p>Designed in one calm study flow inside an <b>86-page full-colour 8.5 &times; 11 in paperback</b>, this HistoryStep guide pairs magazine-clear visual revision pages with <b>8 interleaved full-page maps</b>, <b>12 facing Active Recall spreads</b>, 80 quick-fire quiz questions with a compact 2-page Answer Key, a <b>full Paper 2P Mock Exam Paper + 5 colour-annotated Grade 8–9 model answers &amp; Upgrade Clinic</b>, and a <b>4-page Fillable Visual Knowledge Organiser Timeline</b>.</p>
+<ul>
+  <li><b>Part 1 &mdash; Visual Revision Guide, 8 Interleaved Maps &amp; Deep Dives (pp. 6–37):</b> Clear 1917–41 roots (p. 6), <b>12 examined visual topic pages</b> with uncropped archival photos and Source Audio QRs, <b>8 full-colour maps placed right beside their notes</b>, 3 Crisis Deep Dives, Hungary vs Prague, D&eacute;tente Focus, Treaties, Leaders Matrix, 1989 Domino Tracker, Trap Buster &amp; 16 colour portraits.</li>
+  <li><b>Part 2 &mdash; 12 Facing Active Recall Spreads (pp. 38–61):</b> Every left-hand <b>1-Min Recall Key</b> sits directly opposite its matching right-hand <b>8.5&nbsp;mm Recall Sheet</b> with free British Studio Audio QRs. Cover the left page, recall written or aloud, then green-pen instantly.</li>
+  <li><b>Part 3 &mdash; 80 Quiz Qs, Paper 2P Mock Exam, 5 Annotated Models &amp; Timeline (pp. 62–83):</b> 80 unique non-MCQ questions with a crisp 2-page Answer Key (pp. 62–71), a Paper 2P Quick-Map &amp; full Mock Exam Paper (pp. 72–73), <b>5 colour-annotated Grade 8–9 model answers (Q1a+b, Q2, and all three Q3 options) + Grade 5 &rarr; Grade 9 Upgrade Clinic</b> (pp. 74–79), and a <b>4-page Fillable Visual Timeline + 55-Minute Exam Clock</b> (pp. 80–83).</li>
+</ul>
+<p><b>Independent study guide aligned nominatively to Edexcel GCSE (9–1) History (1HI0/P4, 1941–91);</b> not endorsed by Pearson Education Ltd. <b>100% genuine archives &amp; original GIS cartography (zero AI artwork, zero external raster maps).</b></p>`,
   p80Subtitle: 'Three calm final checks before opening your Paper 2P booklet (55 minutes · 32 marks · 0 SPaG · 0 sources).',
   p80Reminders: [
     ['1 · Keep Strictly Within 1941–1991', 'Focus every examined answer on superpower relations in Europe, Cuba, and Afghanistan. Do not drift into Korean War or Vietnam War essays or post-1991 Russian politics.'],
@@ -946,8 +1551,8 @@ export const COLD_WAR_COLOUR_CONFIG = {
     ['Reference Dossier', 'pp. 32–37', 'Key treaties, leaders comparison &amp; 16 colour portraits'],
     ['Part 2 · Active Recall', 'pp. 38–61', '12 facing Recall Keys &amp; 8.5 mm write-in sheets'],
     ['80-Question Quiz &amp; Key', 'pp. 62–71', 'Non-MCQ retrieval check across Key Topics 1–3'],
-    ['Paper 2P Exam Section', 'pp. 72–73', 'Quick-Map, starters, traps &amp; 9 practice stems'],
-    ['Fillable Timeline &amp; Clock', 'pp. 74–77', '4 organiser pages (2-line links) &amp; 55-minute clock'],
+    ['Paper 2P Mock &amp; 5 Models', 'pp. 72–79', 'Quick-Map, Mock Paper, 5 annotated models &amp; Clinic'],
+    ['Fillable Timeline &amp; Clock', 'pp. 80–83', '4 organiser pages (2-line links) &amp; 55-minute clock'],
   ],
   p80HallCheck: [
     ['1 · Strictly 1941–1991', 'Focus on Europe, Cuba, and Afghanistan. Skip Korean War, Vietnam War essays, and post-1991 news.'],
@@ -1208,13 +1813,54 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
 .cw-fw-p35 { padding: 15px 16px; }
 .cw-p35-split .cw-c-blk { padding: 11px 13px; }
 .cw-p35-split .cw-c-blk li { margin-bottom: 4.5px; }
+
+/* ---- Cold War 86p v7 Paper 2P Exam Masterclass & Colour-Annotated Models (pp. 72–79) ---- */
+.cw-time-bar { display: flex; height: 22px; border-radius: 5px; overflow: hidden; font-size: 8.4px; font-weight: 800; color: #FFFFFF; text-align: center; line-height: 22px; flex: 0 0 auto; }
+.cw-mock-inner { gap: 15px !important; }
+.cw-mock-inner .wng-stem-box { padding: 15px 17px; }
+.cw-mock-inner .wng-stem-txt { font-size: 13.6px; line-height: 1.44; }
+.cw-mock-inner .wng-bul-box { padding: 10px 14px; font-size: 10.4px; }
+.cw-mock-inner .wng-q3-row { padding: 13px 14px; font-size: 11.0px; }
+.cw-mock-inner .wng-plan-strip { padding: 11px 13px; }
+.cw-ps-hd { font-size: 8.2px; font-weight: 800; letter-spacing: 0.07em; color: #14233C; margin-bottom: 6px; }
+.cw-ps-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 9px; }
+.cw-ps-grid > div { background: #FFFFFF; border: 0.8px solid #CBD5E1; border-top: 2px solid #1E40AF; border-radius: 0 0 4px 4px; padding: 7px 8px; }
+.cw-ps-grid > div > b { display: block; font-size: 8.6px; color: #14233C; margin-bottom: 2px; }
+.cw-ps-grid span { display: block; font-size: 8.4px; line-height: 1.34; color: #334155; }
+.cw-contrast-box { background: #FAF7F0; border: 1px solid #DFD5C0; border-top: 3px solid #991B1B; border-radius: 0 0 6px 6px; padding: 11px 13px; flex: 0 0 auto; }
+.cw-cb-hd { font-size: 8.4px; font-weight: 800; letter-spacing: 0.07em; color: #991B1B; margin-bottom: 7px; }
+.cw-ex-tbl { width: 100%; border-collapse: collapse; font-size: 10.1px; background: #FFFFFF; }
+.cw-ex-tbl th { background: #14233C; color: #FFFFFF; text-align: left; padding: 6.5px 9px; font-size: 8.7px; letter-spacing: 0.04em; text-transform: uppercase; }
+.cw-ex-tbl td { padding: 11px 9px; border-bottom: 0.8px solid #CBD5E1; vertical-align: top; line-height: 1.44; color: #1E293B; }
+.cw-ex-tbl tr:last-child td { border-bottom: none; }
+.cw-chain-strip { display: grid; grid-template-columns: 1fr 18px 1fr 18px 1fr; gap: 4px; align-items: stretch; background: var(--w, #F8FAFC); border: 1px solid #CBD5E1; border-top: 3px solid var(--c, #14233C); border-radius: 0 0 6px 6px; padding: 10px 11px; flex: 0 0 auto; }
+.cw-chain-strip > div:not(.cw-cs-arr) { background: #FFFFFF; border: 0.8px solid #CBD5E1; border-radius: 4px; padding: 7.5px 9px; }
+.cw-chain-strip b { display: block; font-size: 8.2px; font-weight: 800; letter-spacing: 0.06em; color: var(--c, #14233C); margin-bottom: 2.5px; }
+.cw-chain-strip span { display: block; font-size: 9.4px; line-height: 1.36; color: #1E293B; }
+.cw-cs-arr { display: flex; align-items: center; justify-content: center; font-size: 15px; font-weight: 800; color: var(--c, #14233C); }
+.cw-clinic-grid { flex: 1 1 auto; display: flex; flex-direction: column; gap: 11px; min-height: 0; }
+.cw-clinic-row { flex: 1 1 auto; display: flex; flex-direction: column; border: 1px solid #CBD5E1; border-top: 3px solid var(--c); border-radius: 0 0 6px 6px; background: #FFFFFF; overflow: hidden; }
+.cw-cr-hd { background: var(--w); border-bottom: 0.8px solid #CBD5E1; padding: 5.5px 11px; display: flex; justify-content: space-between; align-items: center; font-size: 8.6px; }
+.cw-cr-hd b { color: var(--c); letter-spacing: 0.06em; }
+.cw-cr-hd span { color: #334155; font-weight: 700; }
+.cw-cr-cols { flex: 1 1 auto; display: grid; grid-template-columns: 0.88fr 1.18fr; gap: 0; }
+.cw-cr-bad { background: #FFFBF8; border-right: 1px dashed #CBD5E1; padding: 11px 12px; display: flex; flex-direction: column; gap: 6px; }
+.cw-cr-good { background: #FFFFFF; padding: 11px 13px; display: flex; flex-direction: column; gap: 6px; }
+.cw-badge-bad { display: inline-block; align-self: flex-start; font-size: 7.5px; font-weight: 800; letter-spacing: 0.05em; color: #991B1B; background: #FEE2E2; padding: 2px 7px; border-radius: 99px; }
+.cw-badge-good { display: inline-block; align-self: flex-start; font-size: 7.5px; font-weight: 800; letter-spacing: 0.05em; color: #166534; background: #DCFCE7; padding: 2px 7px; border-radius: 99px; }
+.cw-cr-bad p { font-family: 'Lora', serif; font-size: 12.1px; line-height: 1.48; color: #475569; }
+.cw-cr-bad small { font-size: 9.1px; line-height: 1.38; color: #991B1B; margin-top: auto; }
+.cw-cr-good p { font-family: 'Lora', serif; font-size: 12.8px; line-height: 1.52; color: #0F172A; }
+.cw-l3-check { background: #EEF7F6; border: 1px solid #99D5CE; border-left: 4px solid #0F766E; border-radius: 0 6px 6px 0; padding: 9px 13px; flex: 0 0 auto; }
+.cw-l3-hd { font-size: 8.3px; font-weight: 800; letter-spacing: 0.06em; color: #0F766E; margin-bottom: 5px; }
+.cw-l3-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3.5px 14px; font-size: 9.4px; line-height: 1.34; color: #14233C; }
 `,
 
-  // Title page / p.2 / p.3 / p.4 / p.5 / ref / p.78-80 copy overrides
+  // Title page / p.2 / p.3 / p.4 / p.5 / ref / p.84-86 copy overrides
   p1Pillars: [
     ['Part 1 · Full Colour', '12 Visual Pages + 8 Full Maps'],
     ['Part 2 · Write-In Recall', '12 Recall Spreads + Audio QRs'],
-    ['Part 3 · Retrieval', '80 Quiz Qs + 4p Timeline'],
+    ['Part 3 · Exam Masterclass', '80 Qs + Mock & 5 Models'],
   ],
   p2Steps: [
     [
@@ -1226,8 +1872,8 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
       'Every spread pairs a <b>Left-Hand 1-Min Recall Key</b> with a matching <b>Right-Hand 1-Min Recall Sheet</b>. Cover the left page, write 3 facts per pillar on spacious 8.5&nbsp;mm lines — OR scan the top-right <b>1-MIN AUDIO QR</b> and <b>say them out loud</b> — then check and fix every gap in <b>green pen</b>.',
     ],
     [
-      'Part 3 — 80 Quiz Qs, Exam Bank & Fillable Timeline (Pages 62–77)',
-      'Test all <b>80 Quick-Fire Retrieval Questions</b> (KT 1–3 plus a Synoptic Mixed Challenge, pp. 62–69), mark fast with the compact 2-page Answer Key (pp. 70–71), practise <b>9 Paper 2P Knowledge Stems</b> (p. 73), and complete the <b>4-page Fillable Visual Knowledge Organiser Timeline</b> (pp. 74–77, + 55-minute Exam Clock).',
+      'Part 3 — 80 Quiz Qs, Mock Paper, Models & Timeline (Pages 62–83)',
+      'Test all <b>80 Quick-Fire Retrieval Questions</b> (pp. 62–69) with the compact 2-page Answer Key (pp. 70–71), attempt our full <b>Paper 2P Mock Exam Paper</b> (p. 73), study <b>5 colour-annotated Grade 8–9 models &amp; Upgrade Clinic</b> (pp. 74–79), and complete the <b>4-page Fillable Timeline</b> (pp. 80–83, with the 55-minute Exam Clock).',
     ],
   ],
   p2RulesHeading: 'Three Golden Rules for Top-Band Cold War Writing',
@@ -1254,9 +1900,9 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
     <tr class="meta-row"><td class="toc-code" style="--c:var(--kt1);">FOCUS</td><td>Berlin (p. 13) &middot; 1956 vs 68 (p. 15) &middot; 13 Days (p. 20) &middot; Détente (p. 25) &middot; Arms/SDI (p. 29)</td><td class="toc-pg">pp. 13–29</td><td class="toc-pg">&mdash;</td><td class="c" style="--c:var(--kt1);"><span class="chk-sq"></span></td><td class="c">&mdash;</td><td class="c">&mdash;</td></tr>
     <tr class="meta-row"><td class="toc-code" style="--c:var(--navy);">REF</td><td>Treaties (32) &middot; Leaders &amp; Wave (33) &middot; 1989 Domino (34) &middot; Traps (35) &middot; Who&rsquo;s Who (36–37)</td><td class="toc-pg">pp. 32–37</td><td class="toc-pg">&mdash;</td><td class="c" style="--c:var(--navy);"><span class="chk-sq"></span></td><td class="c">&mdash;</td><td class="c">&mdash;</td></tr>
     <tr class="meta-row"><td class="toc-code" style="--c:var(--kt3);">QUIZ</td><td>80 Quick-Fire Retrieval Qs (pp. 62–69) &amp; Compact Answer Key (pp. 70–71)</td><td class="toc-pg">pp. 62–71</td><td class="toc-pg">&mdash;</td><td class="c">&mdash;</td><td class="c">&mdash;</td><td class="c" style="--c:var(--kt3);"><span class="chk-sq"></span></td></tr>
-    <tr class="meta-row"><td class="toc-code" style="--c:var(--gold);">EXAM</td><td>Paper 2P Quick-Map (p. 72) &amp; 9 Exercise-Book Exam Stems (p. 73)</td><td class="toc-pg">pp. 72–73</td><td class="toc-pg">&mdash;</td><td class="c" style="--c:var(--gold);"><span class="chk-sq"></span></td><td class="c">&mdash;</td><td class="c">&mdash;</td></tr>
-    <tr class="meta-row"><td class="toc-code" style="--c:var(--kt1);">ORG</td><td>4-Page Fillable Visual Timeline: 1941–91 (pp. 74–77) + 55-Min Exam Clock</td><td class="toc-pg">pp. 74–77</td><td class="toc-pg">&mdash;</td><td class="c" style="--c:var(--kt1);"><span class="chk-sq"></span></td><td class="c">&mdash;</td><td class="c">&mdash;</td></tr>
-    <tr class="meta-row"><td class="toc-code" style="--c:#475569;">BACK</td><td>Picture Credits (p. 78) &middot; Free Audio Hub (p. 79) &middot; Command Words &amp; Details (p. 80)</td><td class="toc-pg">pp. 78–80</td><td class="toc-pg">&mdash;</td><td class="c">&mdash;</td><td class="c">&mdash;</td><td class="c">&mdash;</td></tr>`,
+    <tr class="meta-row"><td class="toc-code" style="--c:var(--gold);">EXAM</td><td>Paper 2P Quick-Map (p. 72), Mock Paper (p. 73) &amp; 5 Models + Clinic (pp. 74–79)</td><td class="toc-pg">pp. 72–79</td><td class="toc-pg">&mdash;</td><td class="c" style="--c:var(--gold);"><span class="chk-sq"></span></td><td class="c">&mdash;</td><td class="c">&mdash;</td></tr>
+    <tr class="meta-row"><td class="toc-code" style="--c:var(--kt1);">ORG</td><td>4-Page Fillable Visual Timeline: 1941–91 (pp. 80–83) + 55-Min Exam Clock</td><td class="toc-pg">pp. 80–83</td><td class="toc-pg">&mdash;</td><td class="c" style="--c:var(--kt1);"><span class="chk-sq"></span></td><td class="c">&mdash;</td><td class="c">&mdash;</td></tr>
+    <tr class="meta-row"><td class="toc-code" style="--c:#475569;">BACK</td><td>Picture Credits (p. 84) &middot; Free Audio Hub (p. 85) &middot; Checklist &amp; Details (p. 86)</td><td class="toc-pg">pp. 84–86</td><td class="toc-pg">&mdash;</td><td class="c">&mdash;</td><td class="c">&mdash;</td><td class="c">&mdash;</td></tr>`,
 
   p4RunTitle: 'Master Timeline (1917–1991)',
   p4Kicker: 'Chronological Spine · 1917 Roots to Soviet Collapse',
@@ -1364,7 +2010,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
     ['12', 'Examined Visual Pages'],
     ['8', 'Full-Colour Atlas Maps'],
     ['12', 'Facing Recall Spreads'],
-    ['80', 'Quiz Qs + Organiser'],
+    ['80+5', 'Quiz Qs + Exam Models'],
   ],
   p80RightsNote: (assetCount, provPg) =>
     `<b>Archival Rights &amp; Provenance:</b> Zero AI-generated artwork; zero external raster maps; ${assetCount} verified archive assets listed on p.&nbsp;${provPg}.`,
@@ -1374,9 +2020,9 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
     ['Korean War Essay Drift', 'korean\\s+war\\s+essay|inchon|panmunjom', 'i'],
     ['Complete Course Claim', 'complete\\s+course', 'i'],
   ],
-  previewShotPages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 60, 61, 62, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80],
+  previewShotPages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 60, 61, 62, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86],
 
-  // EXACT 80-page sequence: pp. 6–31 (26p) + pp. 32–37 (6p ref) = 32p -> Part 2 starts p. 38 (Verso!) -> 38–61 -> 62–80!
+  // EXACT 86-page sequence: pp. 6–31 (26p) + pp. 32–37 (6p ref) = 32p -> Part 2 starts p. 38 (Verso!) -> 38–61 -> 62–71 Quiz/Key -> 72–79 Mock & 5 Models -> 80–83 Timeline -> 84–86 Back!
   part1Sequence: [
     { kind: 'ctx' },                          // p. 6  (V)
     { kind: 'topic', id: 'lesson_1' },        // p. 7  (R)
@@ -2611,7 +3257,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
       {
         code: 'Q3 (Pick 2 of 3)',
         marks: '8 + 8 = 16m',
-        mins: '~25 mins',
+        mins: '~22 mins',
         stem: 'Explain the importance of [X] for [Y].',
         formula: '2 sharp PEEL paragraphs per chosen event explaining WHAT DIFFERENCE X made for Y — not just what X was.',
         avoid: 'Never answer all 3 options, and zero Korea/Vietnam drift.',
@@ -2627,31 +3273,21 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
     ],
   },
 
-  // 9 Fresh Verbatim Edexcel 1HI0/P4 Practice Stems (p. 73) — ZERO overlap with mocks OR recent June series!
+  // 8-Page Paper 2P Exam Masterclass, Mock Paper & Colour-Annotated Models (pp. 72–79)
+  renderExamPages: renderColdWarExamPages,
+
+  // 6 Verified Step-0 Paper 2P Mock Exam Stems (p. 73) — zero June 2024–26 repeats, zero Gate 6 overlaps!
   examPracticeBank: [
     {
-      group: 'Question 1 — Consequences (4 marks each · ~6 mins in your exercise book)',
+      group: 'Question 1 — Consequences (4 + 4 marks · ~12 mins in your exercise book)',
       items: [
-        { q: 'Q1 · KT 1', stem: 'Explain one consequence of the development of the atomic bomb (1945).', marks: '4m' },
-        { q: 'Q1 · KT 2', stem: 'Explain one consequence of the Bay of Pigs incident (1961).', marks: '4m' },
-        { q: 'Q1 · KT 3', stem: 'Explain one consequence of the Olympic boycotts (1980 and 1984).', marks: '4m' },
+        { q: 'Q1(a) · KT 1', stem: 'Explain one consequence of the development of the atomic bomb (1945).', marks: '4m' },
+        { q: 'Q1(b) · KT 3', stem: 'Explain one consequence of the Olympic boycotts (1980 and 1984).', marks: '4m' },
       ],
     },
     {
-      group: 'Question 2 — Analytical Narrative (8 marks each · ~15 mins · 3+ linked stages)',
+      group: 'Question 2 — Analytical Narrative (8 marks · ~15 mins · 3+ linked stages)',
       items: [
-        {
-          q: 'Q2 · KT 1',
-          stem: 'Write a narrative account analysing the key events leading to the division of Germany (1945–49).',
-          bullets: ['the Berlin blockade and airlift (1948–49)', 'the formation of the Federal Republic of Germany (May 1949)'],
-          marks: '8m',
-        },
-        {
-          q: 'Q2 · KT 2',
-          stem: 'Write a narrative account analysing the key events of the Cuban Missile Crisis (1962).',
-          bullets: ['the US naval quarantine (October 1962)', 'the hotline and Limited Test Ban Treaty (1963)'],
-          marks: '8m',
-        },
         {
           q: 'Q2 · KT 3',
           stem: 'Write a narrative account analysing the key events of détente in the 1970s.',
@@ -2661,19 +3297,19 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
       ],
     },
     {
-      group: 'Question 3 — Importance of Events (8 marks each · ~12 mins · explain what difference X made)',
+      group: 'Question 3 — Importance of Events (Pick 2 of 3 · 8 + 8 = 16 marks · ~22 mins)',
       items: [
-        { q: 'Q3 · KT 1', stem: 'Explain the importance of the Truman Doctrine (1947) for US-Soviet relations.', marks: '8m' },
-        { q: 'Q3 · KT 2', stem: 'Explain the importance of Kennedy’s visit to West Berlin (1963) for relations between East and West.', marks: '8m' },
-        { q: 'Q3 · KT 3', stem: 'Explain the importance of the Carter Doctrine (1980) for superpower relations.', marks: '8m' },
+        { q: 'Q3 Opt 1 · KT 1', stem: 'Explain the importance of the Truman Doctrine (1947) for the development of the Cold War.', marks: '8m' },
+        { q: 'Q3 Opt 2 · KT 2', stem: 'Explain the importance of Kennedy’s visit to West Berlin (1963) for relations between East and West.', marks: '8m' },
+        { q: 'Q3 Opt 3 · KT 3', stem: 'Explain the importance of the Carter Doctrine (1980) for superpower relations.', marks: '8m' },
       ],
     },
   ],
 
-  // 4-Page Fillable Visual Knowledge Organiser Timeline (pp. 74–77 — 12 rows matching 12 lessons 1-to-1!)
+  // 4-Page Fillable Visual Knowledge Organiser Timeline (pp. 80–83 — 12 rows matching 12 lessons 1-to-1!)
   fillableTimelineOrganiser: [
     {
-      pageNum: 74,
+      pageNum: 80,
       ktBadge: 'PART 1 OF 4 · KT 1A · 1941–1955',
       heading: 'Fillable Visual Knowledge Organiser: 1941–1955',
       range: 'Grand Alliance, Containment & Berlin Blockade',
@@ -2713,7 +3349,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
       ],
     },
     {
-      pageNum: 75,
+      pageNum: 81,
       ktBadge: 'PART 2 OF 4 · KT 1B–2A · 1956–1968',
       heading: 'Fillable Visual Knowledge Organiser: 1956–1968',
       range: 'Hungary 1956, Berlin Wall & Cuban Missile Crisis',
@@ -2753,7 +3389,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
       ],
     },
     {
-      pageNum: 76,
+      pageNum: 82,
       ktBadge: 'PART 3 OF 4 · KT 2B–3A · 1968–1979',
       heading: 'Fillable Visual Knowledge Organiser: 1968–1979',
       range: 'Prague Spring, Brezhnev Doctrine & 1970s Détente',
@@ -2793,7 +3429,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
       ],
     },
     {
-      pageNum: 77,
+      pageNum: 83,
       ktBadge: 'PART 4 OF 4 · KT 3B · 1979–1991',
       heading: 'Fillable Visual Knowledge Organiser: 1979–1991',
       range: 'Afghanistan, Reagan/SDI, Gorbachev & Collapse',
@@ -2834,7 +3470,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
     },
   ],
 
-  // 55-Minute Paper 2P Exam Clock (p. 77)
+  // 55-Minute Paper 2P Exam Clock (p. 83)
   examClock: [
     ['00–03 min', 'Plan', 'Read all stems; pick your 2 strongest Q3 options immediately.'],
     ['03–15 min', 'Q1(a) & Q1(b)', '2 × ~6 mins. One outcome AFTER each event + facts + “This meant…”.'],
@@ -2843,7 +3479,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
     ['52–55 min', 'Check', 'Confirm exact leaders, dates & zero Korea/Vietnam drift.'],
   ],
 
-  // Clean provenance titles for p. 78 (zero URLs, zero noisy prefixes!)
+  // Clean provenance titles for p. 84 (zero URLs, zero noisy prefixes!)
   titleOverrides: {
     'images/gcse_cold_war/kt1/cw_map_l1_germany_berlin_four_zones_1945.svg': 'Map 1: Four-Zone Germany & Berlin (1945)',
     'images/gcse_cold_war/kt1/cw_map_l2_iron_curtain_satellites_1948.svg': 'Map 2: Iron Curtain & Marshall Plan (1946–49)',
