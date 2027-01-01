@@ -866,7 +866,7 @@ async function renderWeimarExamPages({ esc, runningChrome, P, CFG, L, edgeStripH
         </div>
 
         <div class="wng-ex-note">
-          <b>Next 9 Pages (pp. ${pSecA}–${pQ3d2}):</b> Attempt our fresh, spec-locked Paper 3 practice set in your <b>own exercise book</b> (pp. ${pSecA}–${pSecB}), then study the <b>7 full colour-annotated Grade 8–9 worked model answers</b> on pp. ${pQ1}–${pQ3d2}.
+          <b>Next 9 Pages (pp. ${pSecA}–${pQ3d2}):</b> Attempt our full <b>Paper 3 Mock Exam Paper</b> in your <b>own exercise book</b> (pp. ${pSecA}–${pSecB}), then study the <b>7 full colour-annotated Grade 8–9 worked model answers</b> on pp. ${pQ1}–${pQ3d2}.
         </div>
         ${c78.ftr}
       </div>
@@ -876,14 +876,14 @@ async function renderWeimarExamPages({ esc, runningChrome, P, CFG, L, edgeStripH
   // -----------------------------------------------------------------------
   // p. 79 (R): Fresh Paper 3 Practice Stems — Section A (Q1 + Source A + Q2a OR Q2b)
   // -----------------------------------------------------------------------
-  const c79 = runningChrome(pSecA, '<b>Fresh Paper 3 Practice Stems</b>', 'Section A · Exercise Book', P.kt[1].main);
+  const c79 = runningChrome(pSecA, '<b>Paper 3 Mock Exam Paper</b>', 'Section A · Exercise Book', P.kt[1].main);
   pages.push(`
   <section class="page ${c79.sideCls} cf-page" data-page="${pSecA}" data-kind="exam-practice-bank" style="--c:${P.kt[1].main};">
     <header class="vh" style="--c:${P.kt[1].main};">
       <div class="vh-main">
-        <div class="vh-kt">Paper 3 Section A &middot; Fresh 2026+ Practice Set (Zero June 2024–26 Repeats)</div>
-        <h1>Section A: Source A, Q1 &amp; Q2(a) OR Q2(b)</h1>
-        <div class="vh-q">Write your timed answers in your own exercise book (24 minutes) — no blank lines printed here.</div>
+        <div class="vh-kt">Full Paper 3 Mock Exam &middot; 1 Hour 30 Minutes &middot; 52 Marks (48 + 4 SPaG)</div>
+        <h1>Mock Exam Paper: Section A</h1>
+        <div class="vh-q">Attempt Q1 and EITHER Q2(a) OR Q2(b) in your own exercise book (24 minutes) — worked models on pp. ${pQ1}–${pQ2b}.</div>
       </div>
       <div class="vh-hub">
         <div class="vh-num-pill" style="min-width:78px;"><b style="font-size:11.5px;letter-spacing:0.04em;">SECTION A</b><span>16 MARKS</span></div>
@@ -950,14 +950,14 @@ async function renderWeimarExamPages({ esc, runningChrome, P, CFG, L, edgeStripH
   const srcBPath = 'images/weimar_nazi_germany/kt4/wng_kt4_l14_b0_hj_march_camp_1937.jpg';
   const { uri: srcBUri } = await loadImageUri(srcBPath, { maxWidth: 1000, maxHeight: 720, pageNo: pSecB, role: 'Paper 3 Exam Masterclass — Source B (1937)' });
   const srcBQr = await makeSourceQrHtml(srcBPath, { topicId: 'lesson_4_2', idSuffix: 'ex-srcB', label: 'AUDIO', compact: true });
-  const c80 = runningChrome(pSecB, '<b>Fresh Paper 3 Stimulus &amp; Stems</b>', 'Section B · Youth (1933–39)', P.kt[4].main);
+  const c80 = runningChrome(pSecB, '<b>Paper 3 Mock Exam Paper</b>', 'Section B · Youth (1933–39)', P.kt[4].main);
   pages.push(`
   <section class="page ${c80.sideCls} cf-page" data-page="${pSecB}" data-kind="exam-stimulus" style="--c:${P.kt[4].main};">
     <header class="vh" style="--c:${P.kt[4].main};">
       <div class="vh-main">
-        <div class="vh-kt">Paper 3 Section B &middot; Sources B &amp; C, Interpretations 1 &amp; 2 &middot; Youth Policy (1933–39)</div>
-        <h1>Section B: Nazi Policies Towards the Young</h1>
-        <div class="vh-q">Read both sources and both interpretations carefully — then attempt Q3(a)–(d) in your exercise book (58 minutes).</div>
+        <div class="vh-kt">Full Paper 3 Mock Exam (Continued) &middot; Sources B &amp; C &middot; Interpretations 1 &amp; 2</div>
+        <h1>Mock Exam Paper: Section B</h1>
+        <div class="vh-q">Study both sources and both interpretations, then attempt Q3(a)–(d) in your own exercise book (58 minutes) — worked models on pp. ${pQ3a}–${pQ3d2}.</div>
       </div>
       <div class="vh-hub">
         <div class="vh-num-pill" style="min-width:78px;"><b style="font-size:11.5px;letter-spacing:0.04em;">SECTION B</b><span>32+4 MARKS</span></div>
@@ -1588,7 +1588,7 @@ export const WEIMAR_COLOUR_CONFIG = {
   backCoverBenefits: [
     '<b>1. Visual Revision Guide + 3 Giant GIS Maps:</b> 16 full-colour topic pages with Open Lesson QRs, 6 Key Terms, Source Audio QRs, 3 rotated full-page historical atlas maps, 4 Visual Focus pages, Election Data, Treaties, German Terms (including June 2026 Issue 6 Erratum) &amp; 16 portraits.',
     '<b>2. 16 Facing Write-In Recall Spreads:</b> Every left-hand 1-minute recall summary sits opposite a spacious 8.5&nbsp;mm write-in sheet. Cover the left page, recall facts written or aloud using free British Studio Audio QRs, then fix gaps in green pen.',
-    '<b>3. Paper 3 Exam Masterclass &amp; 7 Colour-Annotated Models:</b> Quick-Map with Q3(b) vs Q3(c) Bridge, fresh 2026+ practice stems (zero blank lines), 7 full Grade 8–9 model answers (Q1, Q2a, Q2b, Q3a–d), 80 quiz Qs + Key &amp; 4-page Fillable Timeline.',
+    '<b>3. Paper 3 Exam Masterclass &amp; 7 Colour-Annotated Models:</b> Quick-Map with Q3(b) vs Q3(c) Bridge, full Paper 3 Mock Exam Paper (zero blank lines), 7 full Grade 8–9 model answers (Q1, Q2a, Q2b, Q3a–d), 80 quiz Qs + Key &amp; 4-page Fillable Timeline.',
   ],
   backCoverQrText: 'Scan to hear all 16 two-voice 1-minute audio recaps and explore extra free practice at',
   backCoverSeriesText: 'More Full-Colour GCSE Visual Revision & Active Recall Guides (Medicine · Cold War · Middle East)',
@@ -1606,7 +1606,7 @@ export const WEIMAR_COLOUR_CONFIG = {
     ],
     [
       'Part 3 — 80 Quiz Questions, Paper 3 Masterclass & Fillable Timeline (Pages 66–89)',
-      'Test all <b>80 Quick-Fire Retrieval Questions</b> (pp. 66–73) with the compact 2-page Answer Key (pp. 74–75), practise the <b>fresh Paper 3 stems</b> in your exercise book (pp. 77–78), learn from <b>7 colour-annotated Grade 8–9 models</b> (pp. 79–85), and complete the 4-page Fillable Timeline (pp. 86–89).',
+      'Test all <b>80 Quick-Fire Retrieval Questions</b> (pp. 66–73) with the compact 2-page Answer Key (pp. 74–75), attempt the full <b>Paper 3 Mock Exam Paper</b> in your exercise book (pp. 77–78), learn from <b>7 colour-annotated Grade 8–9 models</b> (pp. 79–85), and complete the 4-page Fillable Timeline (pp. 86–89).',
     ],
   ],
   p2RulesHeading: 'Three Academic Rules for Sober, Top-Band Paper 3 Writing',
@@ -2982,7 +2982,7 @@ export const WEIMAR_COLOUR_CONFIG = {
   // Required for Gate 6 (mock overlap check against kdp_book_mock_presets.json)
   examPracticeBank: [
     {
-      group: 'Paper 3 Section A — Fresh Practice Stems (p. 77)',
+      group: 'Paper 3 Mock Exam Paper — Section A (p. 77)',
       items: [
         { q: 'Q1', stem: 'Give two things you can infer from Source A about the recovery of the Weimar Republic in the years 1924–29.', marks: '4m' },
         { q: 'Q2(a)', stem: 'Explain why the Weimar Constitution created weaknesses for the new Republic in the years 1919–29.', marks: '12m' },
@@ -2990,7 +2990,7 @@ export const WEIMAR_COLOUR_CONFIG = {
       ],
     },
     {
-      group: 'Paper 3 Section B — Fresh Practice Stems (p. 78)',
+      group: 'Paper 3 Mock Exam Paper — Section B (p. 78)',
       items: [
         { q: 'Q3(a)', stem: 'How useful are Sources B and C for an enquiry into Nazi policies towards the young in the years 1933–39?', marks: '8m' },
         { q: 'Q3(b)', stem: 'Study Interpretations 1 and 2. They give different views about Nazi policies towards the young in the years 1933–39. What is the main difference between these views?', marks: '4m' },
@@ -3188,7 +3188,7 @@ export const WEIMAR_COLOUR_CONFIG = {
       ['Reference Dossier', 'pp. 29–33', 'Election data, 14 treaties, 14 terms &amp; 16 portraits'],
       ['Part 2 · Active Recall', 'pp. 34–65', '16 facing Recall Keys &amp; 8.5 mm write-in sheets'],
       ['80-Question Quiz &amp; Key', 'pp. 66–75', 'Non-MCQ retrieval check across Key Topics 1–4'],
-      ['Paper 3 Exam Masterclass', 'pp. 76–85', 'Quick-Map, fresh practice set &amp; 7 worked models'],
+      ['Paper 3 Exam Masterclass', 'pp. 76–85', 'Quick-Map, Mock Exam Paper &amp; 7 worked models'],
       ['Fillable Visual Timeline', 'pp. 86–89', '4 arrow-linked organiser pages with Word Banks'],
     ];
     return `
