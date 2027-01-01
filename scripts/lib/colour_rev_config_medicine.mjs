@@ -4688,7 +4688,7 @@ section.page[data-page="118"] .wm-call p { font-size: 10.25px; line-height: 1.39
   <li><b>Built-In Paper 1 Mock Exam, 7 Colour-Annotated Models &amp; 80-Q Quiz (pp. 98&ndash;125):</b> 80 quick-fire questions with a bolded 2-page Answer Key, a Paper 1 Quick-Map, a full <b>Paper 1 Mock Exam Paper</b> embedding Western Front Sources A &amp; B directly on the page, <b>7 colour-annotated Grade 8&ndash;9 model answers</b> (Q1a/b, Q2a, Q2b, Q3, Q4 &amp; facing 16+4 SPaG spreads for Q5 and Q6), a <b>5-page Fillable Visual Timeline &amp; 80-Minute Exam Clock</b>, plus the Q2(b) Archive &amp; 7 Factors cheat-sheet.</li>
   <li><b>Included British Two-Voice Studio Audio &amp; Online Companion:</b> Scan inside the book with any phone camera for calm two-voice topic recaps, guided museum source audio tours, interactive 5-ring mind maps &amp; extra practice &mdash; no app, no login, no subscription.</li>
 </ul>
-<p><b>Studying other Edexcel GCSE History units?</b> Also in the HistoryStep Full-Colour Series: Weimar &amp; Nazi Germany (Paper 3), The Cold War (Paper 2), and Conflict in the Middle East (Paper 2).</p>
+<p><b>Studying other Edexcel GCSE History units?</b> Also in the HistoryStep Full-Colour Series: Weimar &amp; Nazi Germany (Paper 3), The Cold War (Paper 2), Conflict in the Middle East (Paper 2), and Early Elizabethan England (Paper 2).</p>
 <p><b>Independent study guide aligned to Edexcel GCSE (9&ndash;1) History, Paper 1 Option 11 (1HI0/11, c1250&ndash;present);</b> not endorsed by, sponsored by, or affiliated with Pearson Education Ltd. <b>Genuine museum photographs and crisp custom historical maps (zero AI artwork).</b></p>`,
 
   // Back matter (pp. 126–128)

@@ -1555,7 +1555,7 @@ export const COLD_WAR_COLOUR_CONFIG = {
   <li><b>Built-In Paper 2P Mock Exam, 5 Colour-Annotated Models &amp; 80-Q Quiz (pp. 62&ndash;83):</b> 80 quick-fire questions with a bolded 2-page Answer Key (pp. 62&ndash;71), a Paper 2P Quick-Map &amp; full Mock Exam Paper (pp. 72&ndash;73), <b>5 colour-annotated Grade 8&ndash;9 model answers (Q1a+b, Q2 &amp; all three Q3 options) + Grade 5 &rarr; Grade 9 Upgrade Clinic</b> (pp. 74&ndash;79), and a <b>4-page Fillable Visual Timeline &amp; 55-Minute Exam Clock</b> (pp. 80&ndash;83).</li>
   <li><b>Included British Two-Voice Studio Audio &amp; Online Companion:</b> Scan inside the book with any phone camera for calm two-voice topic recaps, guided museum source audio tours, interactive 5-ring mind maps &amp; extra practice &mdash; no app, no login, no subscription.</li>
 </ul>
-<p><b>Studying other Edexcel GCSE History units?</b> Also in the HistoryStep Full-Colour Series: Medicine in Britain (Paper 1), Weimar &amp; Nazi Germany (Paper 3), and Conflict in the Middle East (Paper 2).</p>
+<p><b>Studying other Edexcel GCSE History units?</b> Also in the HistoryStep Full-Colour Series: Medicine in Britain (Paper 1), Weimar &amp; Nazi Germany (Paper 3), Conflict in the Middle East (Paper 2), and Early Elizabethan England (Paper 2).</p>
 <p><b>Independent study guide aligned to Edexcel GCSE (9&ndash;1) History, Paper 2P Option P4 (1HI0/P4, 1941&ndash;91);</b> not endorsed by, sponsored by, or affiliated with Pearson Education Ltd. <b>Genuine museum photographs and crisp custom historical maps (zero AI artwork).</b></p>`,
   p80Subtitle: 'Three calm final checks before opening your Paper 2P booklet (55 minutes · 32 marks · 0 SPaG · 0 sources).',
   p80Reminders: [

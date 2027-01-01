@@ -112,7 +112,7 @@ const BOOKS = [
       },
       {
         heading: 'Consistent Full-Colour Edexcel GCSE History Series',
-        body: 'Collect the exact Edexcel papers your school studies with the same calm, structured design across Paper 1 (Medicine in Britain), Paper 2 (The Cold War and Conflict in the Middle East), and Paper 3 (Weimar & Nazi Germany). Independent publication — not endorsed by Pearson Education Ltd.',
+        body: 'Collect the exact Edexcel papers your school studies with the same calm, structured design across Paper 1 (Medicine in Britain), Paper 2 (Early Elizabethan England, The Cold War, and Conflict in the Middle East), and Paper 3 (Weimar & Nazi Germany). Independent publication — not endorsed by Pearson Education Ltd.',
       },
     ],
     comparisonRow: {
@@ -178,7 +178,7 @@ const BOOKS = [
       },
       {
         heading: 'Consistent Full-Colour Edexcel GCSE History Series',
-        body: 'Collect the exact Edexcel papers your school studies with the same calm, structured design across Paper 1 (Medicine in Britain), Paper 2 (Conflict in the Middle East and The Cold War), and Paper 3 (Weimar & Nazi Germany). Independent publication — not endorsed by Pearson Education Ltd.',
+        body: 'Collect the exact Edexcel papers your school studies with the same calm, structured design across Paper 1 (Medicine in Britain), Paper 2 (Early Elizabethan England, The Cold War, and Conflict in the Middle East), and Paper 3 (Weimar & Nazi Germany). Independent publication — not endorsed by Pearson Education Ltd.',
       },
     ],
     comparisonRow: {
@@ -244,7 +244,7 @@ const BOOKS = [
       },
       {
         heading: 'Consistent Full-Colour Edexcel GCSE History Series',
-        body: 'Collect the exact Edexcel papers your school studies with the same calm, structured design across Paper 1 (Medicine in Britain), Paper 2 (The Cold War and Conflict in the Middle East), and Paper 3 (Weimar & Nazi Germany). Independent publication — not endorsed by Pearson Education Ltd.',
+        body: 'Collect the exact Edexcel papers your school studies with the same calm, structured design across Paper 1 (Medicine in Britain), Paper 2 (Early Elizabethan England, The Cold War, and Conflict in the Middle East), and Paper 3 (Weimar & Nazi Germany). Independent publication — not endorsed by Pearson Education Ltd.',
       },
     ],
     comparisonRow: {
@@ -312,7 +312,7 @@ const BOOKS = [
       },
       {
         heading: 'Consistent Full-Colour Edexcel GCSE History Series',
-        body: 'Collect the exact Edexcel papers your school studies with the same calm, structured design across Paper 1 (Medicine in Britain), Paper 2 (The Cold War and Conflict in the Middle East), and Paper 3 (Weimar & Nazi Germany). Independent publication — not endorsed by Pearson Education Ltd.',
+        body: 'Collect the exact Edexcel papers your school studies with the same calm, structured design across Paper 1 (Medicine in Britain), Paper 2 (Early Elizabethan England, The Cold War, and Conflict in the Middle East), and Paper 3 (Weimar & Nazi Germany). Independent publication — not endorsed by Pearson Education Ltd.',
       },
     ],
     comparisonRow: {
@@ -321,6 +321,71 @@ const BOOKS = [
       recall: '27 Facing Spreads',
       maps: 'Western Front Atlas',
       models: 'Mock Paper + 7 Models',
+      audio: 'Included (No App)',
+    },
+  },
+  {
+    unitId: 'eee',
+    shortKey: 'eee',
+    folder: 'eee_colour_v1',
+    previewDir: 'temp_backups/kdp_previews_eee_colour_v1',
+    paperPill: 'PAPER 2 · 1HI0/B4',
+    shortTitle: 'Early Elizabethan England',
+    years: '1558–1588',
+    heroSub: '86 Colour Pages · Recall · 7 Atlas Maps · 4 Models',
+    accent: '#1B4D3E',
+    accentSoft: '#6EE7B7',
+    pages: 86,
+    shots: {
+      topic: 'p07.png',
+      model: 'p75.png',
+      map: 'p22.png',
+      recallL: 'p38.png',
+      recallR: 'p39.png',
+    },
+    topicQrMasks: [
+      { x: 0.846, y: 0.025, w: 0.104, h: 0.078, label: 'AUDIO' },
+    ],
+    topicTopBox: { left: 0.02, top: 0.015, width: 0.96, height: 0.455 },
+    topicBotBox: { left: 0.02, top: 0.569, width: 0.96, height: 0.366 },
+    topicBarTitle: 'Inside Every Topic Page · Timeline & Verdict',
+    modelHeaderBox: { left: 0.04, top: 0.025, width: 0.92, height: 0.145 },
+    modelProseBox: { left: 0.04, top: 0.178, width: 0.56, height: 0.558 },
+    modelCalloutBox: { left: 0.610, top: 0.178, width: 0.320, height: 0.520 },
+    modelBottomBox: { left: 0.04, top: 0.794, width: 0.910, height: 0.136 },
+    modelBarTitle: 'Grade 8–9 Model Answers — Decoded Sentence by Sentence',
+    mapExtract: { mode: 'portrait', left: 0.04, top: 0.045, width: 0.92, height: 0.482 },
+    recallCropH: 0.66,
+    altPrefix: 'Edexcel GCSE History Early Elizabethan England 1558-88',
+    coverCropRatio: { spineIn: 0.19367 },
+    nativeCopy: [
+      {
+        heading: 'All-in-One Value: Guide, Workbook, Mock Paper & Audio in One Book',
+        body: 'Stop passive highlighting and turn every 10-minute session into active exam recall. Designed for Edexcel GCSE (9-1) History Paper 2B Option B4 (1HI0/B4), this 86-page full-colour paperback replaces a separate revision guide, write-in workbook, mock exam paper, and audio app — genuine museum archives with zero AI artwork.',
+      },
+      {
+        heading: 'Every Topic Page Makes 1558-88 Politics, Faith & Empire Clear',
+        body: 'Covers 1533-58 Tudor setup, 12 full-colour topic pages, 7 deep-dive focus pages, 14 key laws, a 30-Year Threat Wave, Trap Buster, and 16 colour portraits. Each topic page pairs a 4-step micro-timeline, stat tiles, balanced viewpoints, an Exam Verdict, and three Active Revision Studio tasks.',
+      },
+      {
+        heading: 'Grade 8-9 Model Answers — Decoded Sentence by Sentence',
+        body: 'Includes a complete Paper 2B Mock Exam Paper, 4 colour-annotated Grade 8-9 model answers (Q1a+b, Q2, Q3 and Q4), a Grade 5 to Grade 9 Upgrade Clinic, and 6 extra practice stems. Highlighted prose, right-margin examiner callouts, and 3-stage flow strips show exactly how top marks are earned — zero colour print budget wasted on blank booklets.',
+      },
+      {
+        heading: '5-Minute Parent Check, 7 Giant Maps & Included Studio Audio',
+        body: 'Open any of the 12 facing Active Recall spreads flat: hold the left-hand 1-Min Recall Key (no History degree needed) while your teenager writes or speaks on 8.5 mm lines, then green-pen gaps together. Includes 7 giant full-page historical atlas maps (1558 Threats through the 1588 Spanish Armada and Roanoke), 80 quiz questions with bolded answers, a 4-page fillable timeline, and included British two-voice Studio Audio.',
+      },
+      {
+        heading: 'Consistent Full-Colour Edexcel GCSE History Series',
+        body: 'Collect the exact Edexcel papers your school studies with the same calm, structured design across Paper 1 (Medicine in Britain), Paper 2 (Early Elizabethan England, The Cold War, and Conflict in the Middle East), and Paper 3 (Weimar & Nazi Germany). Independent publication — not endorsed by Pearson Education Ltd.',
+      },
+    ],
+    comparisonRow: {
+      paper: 'Paper 2B (1HI0/B4)',
+      pages: '86 Full-Colour',
+      recall: '12 Facing Spreads',
+      maps: '7 Giant Atlas Maps',
+      models: 'Mock Paper + 4 Models',
       audio: 'Included (No App)',
     },
   },
@@ -618,7 +683,7 @@ ${baseCss(book.accent, book.accentSoft)}
 </div></body></html>`;
 }
 
-// Module 5: Pure Visual 4-Cover Series Shelf (giant title + zero tiny bullet cards)
+// Module 5: Pure Visual 5-Cover Series Shelf (giant title + zero tiny bullet cards)
 function module5Html(book, allCoverUris) {
   const items = BOOKS.map(
     (b) => `
@@ -633,13 +698,13 @@ ${baseCss(book.accent, book.accentSoft)}
 .m5-hdr { padding: 26px 32px 14px; text-align: center; }
 .m5-hdr h2 { font-family: 'Cinzel', serif; font-size: 31px; color: #FFFFFF; letter-spacing: 0.02em; margin-bottom: 6px; }
 .m5-hdr p { font-size: 16.5px; font-weight: 600; color: #FDE68A; }
-.m5-shelf { flex: 1; background: #FAF7F0; margin: 4px 28px 20px; border-radius: 9px; padding: 20px 18px 16px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; align-items: stretch; }
-.sr-card { display: flex; flex-direction: column; align-items: center; gap: 7px; padding: 8px; border-radius: 7px; border: 2px solid transparent; }
+.m5-shelf { flex: 1; background: #FAF7F0; margin: 4px 22px 18px; border-radius: 9px; padding: 16px 12px 14px; display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; align-items: stretch; }
+.sr-card { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 6px; border-radius: 7px; border: 2px solid transparent; }
 .sr-card.active { background: #FFFFFF; border-color: ${book.accent}; box-shadow: 0 6px 16px rgba(15,23,42,0.12); }
 .sr-img { flex: 1; width: 100%; display: flex; align-items: center; justify-content: center; overflow: hidden; }
-.sr-img img { max-width: 100%; max-height: 312px; width: auto; height: auto; object-fit: contain; display: block; box-shadow: 0 8px 18px rgba(15,23,42,0.24); border-radius: 2px; }
-.sr-card b { font-size: 13.5px; color: #14233C; text-align: center; line-height: 1.16; }
-.sr-card span { font-size: 11px; font-weight: 800; color: ${book.accent}; text-align: center; }
+.sr-img img { max-width: 100%; max-height: 290px; width: auto; height: auto; object-fit: contain; display: block; box-shadow: 0 8px 18px rgba(15,23,42,0.24); border-radius: 2px; }
+.sr-card b { font-size: 12.5px; color: #14233C; text-align: center; line-height: 1.16; }
+.sr-card span { font-size: 10.2px; font-weight: 800; color: ${book.accent}; text-align: center; }
 </style></head><body><div class="canvas navy-bg">
   <div class="top-stripe"></div><div class="gold-rule"></div>
   <div class="m5-hdr">
@@ -741,7 +806,7 @@ ${filesAndAlts.map(([fn, alt], i) => `### Module ${i + 1} — \`${fn}\` (\`970 �
 ## 2. Optional Native Module 5 Upgrade — Clickable ASIN Standard Comparison Chart
 Once **2+ books in this series have live Amazon ASINs**, swap Module 5 for Amazon's **Standard Comparison Chart** module so parents can tap straight between sibling units with live prices and Add-to-Basket buttons!
 
-- **150 × 300 px cover JPEGs (exact spec):** ready inside \`comparison_covers/\` (\`weimar_150x300.jpg\`, \`cme_150x300.jpg\`, \`cold_war_150x300.jpg\`, \`medicine_150x300.jpg\`).
+- **150 × 300 px cover JPEGs (exact spec):** ready inside \`comparison_covers/\` (${BOOKS.map((b) => `\`${b.shortKey}_150x300.jpg\``).join(', ')}).
 
 ${compTable}
 

@@ -33,7 +33,7 @@ const G_KDP = 'G:\\My Drive\\HistoryStep Exports\\kdp';
 const ARTIFACT_DIR = 'C:\\Users\\fives\\.gemini\\antigravity\\brain\\5055f59e-5596-4733-867f-b15a022085a1';
 const OUT_MD = path.join(ROOT, 'audits', 'kdp_prelaunch_qa', 'kdp_marketing_critique_2027-01-01.md');
 const THUMBS_ONLY = process.argv.includes('--thumbs-only');
-const THUMB_OUT = path.join(ARTIFACT_DIR, THUMBS_ONLY ? 'kdp_amazon_thumbnail_test_v2.png' : 'kdp_amazon_thumbnail_test.png');
+const THUMB_OUT = path.join(ARTIFACT_DIR, THUMBS_ONLY ? 'kdp_amazon_thumbnail_test_5books.png' : 'kdp_amazon_thumbnail_test.png');
 
 const MODEL = 'gemini-4-neon';
 const PRICING = { input: 3.00, cached: 0.15, output: 15.00 }; // standard tier per 1M tokens
@@ -69,6 +69,14 @@ const SERIES = [
     subtitle: 'Paper 2 (1HI0/P5) · 86p Colour',
     price: '£9.99',
     cover: path.join(ROOT, 'temp_backups', 'kdp_previews_cme_v14', 'kdp_wrap_cover.png'),
+    spineIn: 0.19367,
+  },
+  {
+    key: 'eee',
+    title: 'Edexcel GCSE History: Early Elizabethan England 1558–88',
+    subtitle: 'Paper 2 (1HI0/B4) · 86p Colour',
+    price: '£9.99',
+    cover: path.join(ROOT, 'temp_backups', 'kdp_previews_eee_colour_v1', 'kdp_wrap_cover.png'),
     spineIn: 0.19367,
   },
 ];
@@ -127,12 +135,12 @@ async function extractUnmaskedFront(book) {
 }
 
 async function buildAmazonThumbnailTestPng() {
-  const W = 1320;
+  const W = 1560;
   const H = 870;
   const fronts = [];
   for (const b of SERIES) fronts.push(await extractUnmaskedFront(b));
 
-  // Top zone: 4 x real 180px-tall Amazon UK search-result cards on #FFFFFF
+  // Top zone: 5 x real 180px-tall Amazon UK search-result cards on #FFFFFF
   const composites = [];
   const labelSvg = Buffer.from(
     `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}">
@@ -140,35 +148,35 @@ async function buildAmazonThumbnailTestPng() {
       <rect x="0" y="0" width="${W}" height="44" fill="#131921"/>
       <text x="26" y="27" font-family="Arial, sans-serif" font-weight="700" font-size="14" fill="#FFFFFF">SIMULATED AMAZON.CO.UK SEARCH RESULTS (REAL 180 PX THUMBNAIL HEIGHT)</text>
       <line x1="26" y1="308" x2="${W - 26}" y2="308" stroke="#CBD5E1" stroke-width="1.5"/>
-      <text x="26" y="338" font-family="Arial, sans-serif" font-weight="700" font-size="14" fill="#0F172A">4-BOOK SERIES SHELF COHESION TEST (AFTER FULL POLISH &#183; 390 PX HEIGHT, UNIFIED COVERS)</text>
+      <text x="26" y="338" font-family="Arial, sans-serif" font-weight="700" font-size="14" fill="#0F172A">5-BOOK SERIES SHELF COHESION TEST (ALL 5 GUIDES &#183; 345 PX HEIGHT, UNIFIED COVERS)</text>
       ${SERIES.map((b, i) => {
-        const colW = (W - 52) / 4;
+        const colW = (W - 52) / SERIES.length;
         const x = 26 + i * colW + 8;
         const t1 = b.title.replace(/^Edexcel GCSE History:\s*/i, '');
         const t2 = 'Edexcel GCSE History · Guide &amp; Workbook';
         return `
           <rect x="${x}" y="58" width="${colW - 16}" height="236" rx="4" fill="#FAFAFA" stroke="#E2E8F0" stroke-width="1"/>
-          <text x="${x + (colW - 16) / 2}" y="256" font-family="Arial, sans-serif" font-weight="700" font-size="12" fill="#0F1111" text-anchor="middle">${xmlEsc(t1)}</text>
-          <text x="${x + (colW - 16) / 2}" y="271" font-family="Arial, sans-serif" font-size="10.2" fill="#565959" text-anchor="middle">${t2}</text>
+          <text x="${x + (colW - 16) / 2}" y="256" font-family="Arial, sans-serif" font-weight="700" font-size="11.2" fill="#0F1111" text-anchor="middle">${xmlEsc(t1)}</text>
+          <text x="${x + (colW - 16) / 2}" y="271" font-family="Arial, sans-serif" font-size="9.8" fill="#565959" text-anchor="middle">${t2}</text>
           <text x="${x + (colW - 16) / 2}" y="287" font-family="Arial, sans-serif" font-weight="800" font-size="13.5" fill="#B12704" text-anchor="middle">${xmlEsc(b.price)} <tspan font-weight="400" font-size="10" fill="#565959">Paperback</tspan></text>
-          <text x="${x + (colW - 16) / 2}" y="828" font-family="Arial, sans-serif" font-weight="700" font-size="11.5" fill="#334155" text-anchor="middle">${xmlEsc(b.subtitle)}</text>
+          <text x="${x + (colW - 16) / 2}" y="790" font-family="Arial, sans-serif" font-weight="700" font-size="11.2" fill="#334155" text-anchor="middle">${xmlEsc(b.subtitle)}</text>
         `;
       }).join('')}
     </svg>`
   );
   composites.push({ input: labelSvg, left: 0, top: 0 });
 
-  const colW = (W - 52) / 4;
+  const colW = (W - 52) / SERIES.length;
   for (let i = 0; i < SERIES.length; i++) {
     const cx = Math.round(26 + i * colW + colW / 2);
     // 180px search thumbnail
     const thumb = await sharp(fronts[i]).resize({ height: 180, fit: 'inside' }).png().toBuffer();
     const tm = await sharp(thumb).metadata();
     composites.push({ input: thumb, left: cx - Math.round(tm.width / 2), top: 64 });
-    // 390px shelf preview (zero horizontal overlap!)
-    const shelf = await sharp(fronts[i]).resize({ height: 390, fit: 'inside' }).png().toBuffer();
+    // 345px shelf preview (zero horizontal overlap across 5 covers!)
+    const shelf = await sharp(fronts[i]).resize({ height: 345, fit: 'inside' }).png().toBuffer();
     const sm = await sharp(shelf).metadata();
-    composites.push({ input: shelf, left: cx - Math.round(sm.width / 2), top: 378 });
+    composites.push({ input: shelf, left: cx - Math.round(sm.width / 2), top: 412 });
   }
 
   const outBuf = await sharp({

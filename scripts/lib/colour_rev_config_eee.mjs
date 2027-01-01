@@ -1315,16 +1315,16 @@ export const EEE_COLOUR_CONFIG = {
   quizPageCount: 8,
   answerKeyPageCount: 2,
   uploadPrices: [
-    [9.99, ' *(Recommended — £2.82 net)*'],
-    [10.99, ' *(£3.42 net)*'],
+    [9.99, ' *(Recommended Launch — £2.82 net)*'],
+    [10.99, ' *(Post-25 Reviews Peak — £3.42 net)*'],
     [11.99, ''],
   ],
 
-  // Combined Title + ": " + Subtitle = 137 chars (strictly <= 148 char desktop-safe target!)
-  title: 'Early Elizabethan England: Visual Revision Guide & Active Recall Book',
+  // Combined Title + ": " + Subtitle = 141 chars (strictly <= 148 char desktop-safe target!)
+  title: 'Edexcel GCSE History: Early Elizabethan England 1558–88 Guide & Workbook',
   coverTitle: 'Early Elizabethan England',
   coverYears: '1558–1588',
-  subtitle: 'For Edexcel GCSE Paper 2 (1HI0/B4): 1558–88 — Maps, Audio & Models',
+  subtitle: 'Paper 2 (1HI0/B4): Colour Notes, Recall, Mock Exam & Grade 9 Models',
   seriesName: 'HistoryStep GCSE Visual Revision & Active Recall Series',
   boardPill: 'For Edexcel GCSE · Paper 2B (1HI0/B4)',
   boardEyebrow: 'Independent GCSE History Visual Revision & Active Recall Book · For Edexcel 1HI0/B4 (2026+)',
@@ -1333,8 +1333,8 @@ export const EEE_COLOUR_CONFIG = {
   coverImgMaxHIn: 5.15,
   frontCoverCaption: 'The Armada Portrait of Queen Elizabeth I (c. 1588) — Woburn Abbey',
   coverBoardBar: 'For Edexcel GCSE (9–1) History',
-  coverExamPill: '2026+ Exams',
-  coverTypeBadge: 'Full-Colour Revision Guide & Exam Models',
+  coverExamPill: 'Paper 2 · 1HI0/B4',
+  coverTypeBadge: 'All-in-One Colour Guide · Recall · Models',
   stepAccents: ['#34D399', '#FBBF24', '#60A5FA'],
   coverSteps: [
     ['1. Revise', 'Colour Notes & 7 Full Maps'],
@@ -1403,13 +1403,13 @@ export const EEE_COLOUR_CONFIG = {
   },
 
   kdpKeywords: [
-    'edexcel gcse history elizabethan england colour',
-    'early elizabethan england 1558 88 revision',
-    'edexcel 1hi0 paper 2 b4 mock model answers',
-    'gcse history active recall workbook with audio',
-    'elizabethan england maps timeline 80 quiz',
-    'year 10 year 11 edexcel paper 2 study guide',
-    'gcse history revision guide 2027 2028 exams',
+    '1hi0 b4 paper 2 revision notes colour maps',
+    'active recall blurting knowledge organiser',
+    'year 10 year 11 mock exam past papers models',
+    'spanish armada mary queen of scots drake',
+    'religious settlement roanoke plots revision',
+    'audio podcasts flashcards parent check quiz',
+    '2026 2027 2028 summer exams grade 9',
   ],
 
   // Read-only in-memory SVG cleanup & cartographic polish (source SVGs stay untouched!)
@@ -3430,15 +3430,26 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
   backCoverBenefits: [
     `<b>1. Visual Revision Guide + 7 Full-Page Maps:</b> 12 colour topic pages (+ 1533–58 setup) with Open Lesson QRs, 6 Key Terms, Active Revision Studio tasks, 7 giant Natural Earth maps, 7 deep-dive pages, 14 laws &amp; 16 colour portraits.`,
     `<b>2. 12 Facing Write-In Recall Spreads:</b> Every left-hand 1-minute recall key sits opposite a spacious 8.5&nbsp;mm write-in sheet. Cover the left page, write or say facts aloud using free audio QRs, then check and fix gaps in green pen.`,
-    `<b>3. 80 Quiz Qs, Mock Paper, 4 Models &amp; Timeline:</b> Rapid non-MCQ questions with bolded Answer Key, clean Paper 2B Mock Exam Paper, 4 colour-annotated Grade 8–9 models, Upgrade Clinic, 6 bonus stems &amp; 4-page Fillable Timeline.`,
+    `<b>3. 80 Quiz Qs, Mock Paper, 4 Models &amp; Timeline:</b> Rapid short-answer questions with bolded Answer Key, clean Paper 2B Mock Exam Paper, 4 colour-annotated Grade 8–9 models, Upgrade Clinic, 6 bonus stems &amp; 4-page Fillable Timeline.`,
   ],
-  backCoverSeriesText: 'Full-Colour GCSE Visual Revision & Active Recall Guides across Edexcel Papers 1, 2 & 3',
+  backCoverSeriesText: 'More Full-Colour GCSE Visual Revision & Active Recall Guides (Medicine · Weimar · Cold War · Middle East)',
   backCoverQrText: 'Scan to hear all 12 British two-voice 1-minute recaps and explore guided source tours free at',
   backCoverDisclaimer: 'Independent publication by HistoryStep. Not endorsed by, sponsored by, or affiliated with Pearson Education Ltd or Edexcel.',
+  amazonDescriptionHtml: `<p><b>Stop passive highlighting &mdash; turn every 10-minute revision session into active exam recall.</b></p>
+<p><b>All-in-One Value:</b> Replaces a separate revision guide, write-in active recall workbook, mock exam paper, and audio app in one book &mdash; no need to buy two or three separate guides.</p>
+<p>Designed in one calm, structured study flow inside an <b>86-page full-colour 8.5 &times; 11 in paperback</b>, this HistoryStep guide pairs clear visual notes with <b>7 giant full-page historical atlas maps</b>, <b>12 facing Active Recall spreads</b>, <b>80 quick-fire retrieval questions</b> with a compact 2-page Answer Key, a <b>complete Paper 2B Mock Exam Paper plus 4 colour-annotated Grade 8&ndash;9 model answers &amp; Upgrade Clinic</b>, and a <b>4-page Fillable Visual Knowledge Organiser Timeline</b>.</p>
+<ul>
+  <li><b>Full-Colour Visual Notes &amp; 7 Giant Atlas Maps (pp. 6&ndash;37):</b> Clear 1533&ndash;58 Tudor setup (p. 6), <b>12 structured topic pages</b> covering 1558&ndash;88 with genuine archival photographs, <b>7 giant full-page historical atlas maps placed right beside their notes</b>, 7 deep-dive focus pages, 14 laws &amp; 16 colour portraits.</li>
+  <li><b>12 Facing Active Recall Spreads + 5-Minute Parent Check (pp. 38&ndash;61):</b> Every left-hand <b>1-Min Recall Key</b> sits directly opposite a spacious right-hand <b>8.5&nbsp;mm write-in Recall Sheet</b>. Parents with zero History background can hold the left key while their teenager recalls aloud, then green-pen gaps immediately.</li>
+  <li><b>Built-In Paper 2B Mock Exam, 4 Colour-Annotated Models &amp; 80-Q Quiz (pp. 62&ndash;83):</b> 80 quick-fire questions with a bolded 2-page Answer Key (pp. 62&ndash;71), a Paper 2B Quick-Map &amp; full Mock Exam Paper (pp. 72&ndash;73), <b>4 colour-annotated Grade 8&ndash;9 model answers (Q1a+b, Q2, Q3 &amp; Q4) + Grade 5 &rarr; Grade 9 Upgrade Clinic &amp; 6 extra practice stems</b> (pp. 74&ndash;79), and a <b>4-page Fillable Visual Timeline &amp; 55-Minute Exam Clock</b> (pp. 80&ndash;83).</li>
+  <li><b>Included British Two-Voice Studio Audio &amp; Online Companion:</b> Scan inside the book with any phone camera for calm two-voice topic recaps, guided museum source audio tours, interactive 5-ring mind maps &amp; extra practice &mdash; no app, no login, no subscription.</li>
+</ul>
+<p><b>Studying other Edexcel GCSE History units?</b> Also in the HistoryStep Full-Colour Series: Medicine in Britain (Paper 1), Weimar &amp; Nazi Germany (Paper 3), The Cold War (Paper 2), and Conflict in the Middle East (Paper 2).</p>
+<p><b>Independent study guide aligned to Edexcel GCSE (9&ndash;1) History, Paper 2B Option B4 (1HI0/B4, 1558&ndash;88);</b> not endorsed by, sponsored by, or affiliated with Pearson Education Ltd. <b>Genuine museum photographs and crisp custom historical maps (zero AI artwork).</b></p>`,
 
-  lookInsideHeading: 'Look Inside — Full-Colour Notes, Giant Maps & Active Recall',
-  lookInsideLabels: ['Visual Revision Notes (p. 7)', 'Armada Map (p. 22)', 'Active Recall Sheet (p. 39)'],
-  lookInsidePages: { v1: 7, map: 22, blurt: 39 },
+  lookInsideHeading: 'Look Inside — Full-Colour Notes, Giant Maps & Grade 8–9 Models',
+  lookInsideLabels: ['Full-Colour Topic Page', '1588 Armada Atlas Map', 'Grade 8–9 Model Answer'],
+  lookInsidePages: { v1: 7, map: 22, blurt: 75 },
   extraCoverCss: `.bk-peek img { max-height: 2.38in; } .bk-bens { gap: 7px; margin-bottom: 10px; } .bk-ben { padding: 7.5px 0 3px; } .bk-value { margin-bottom: 7px; }`,
 
   p79AudioText: 'Stream all 12 British two-voice revision recaps — ideal for recalling Elizabethan facts out loud without looking at the page.',
