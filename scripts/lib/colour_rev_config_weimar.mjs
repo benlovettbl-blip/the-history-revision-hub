@@ -19,325 +19,306 @@
 // CUSTOM SOVEREIGN-CLEAN SVG DIAGRAMS (100% HistoryStep IP)
 // =========================================================================
 
-const WEIMAR_CONSTITUTION_SVG = `<svg viewBox="0 0 720 176" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Weimar Constitution Structure and Weaknesses, 1919" style="width:100%;height:auto;display:block;">
+const WEIMAR_CONSTITUTION_SVG = `<svg viewBox="0 0 760 198" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Weimar Constitution Structure and Weaknesses, 1919" style="width:100%;height:auto;display:block;">
   <defs>
-    <marker id="wngArrB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+    <marker id="wngArrB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
       <path d="M0,1 L9,5 L0,9 z" fill="#1E4D6B"/>
     </marker>
-    <marker id="wngArrR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+    <marker id="wngArrR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
       <path d="M0,1 L9,5 L0,9 z" fill="#8C5319"/>
     </marker>
   </defs>
-  <rect x="0" y="0" width="720" height="176" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
-  <rect x="0" y="0" width="4.5" height="176" rx="2" fill="#1E4D6B"/>
-  <text x="18" y="21" font-family="Inter,Arial,sans-serif" font-size="9.6" font-weight="800" fill="#14233C" letter-spacing="0.05em">THE WEIMAR CONSTITUTION (AUGUST 1919) — HOW POWER FLOWED &amp; WHERE IT BROKE</text>
+  <rect x="0" y="0" width="760" height="198" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+  <rect x="0" y="0" width="5" height="198" rx="2" fill="#1E4D6B"/>
+  <text x="18" y="23" font-family="Inter,Arial,sans-serif" font-size="11.4" font-weight="800" fill="#14233C" letter-spacing="0.03em">THE WEIMAR CONSTITUTION (AUGUST 1919) — HOW POWER FLOWED &amp; WHERE IT BROKE</text>
 
-  <!-- Voters -->
-  <rect x="20" y="42" width="142" height="114" rx="6" fill="#EEF5F9" stroke="#B3D1E2" stroke-width="1.2"/>
-  <rect x="20" y="42" width="142" height="24" rx="5" fill="#1E4D6B"/>
-  <text x="91" y="57.5" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="9.0" font-weight="800" fill="#FFFFFF">ALL ADULTS (20+)</text>
-  <text x="91" y="80" text-anchor="middle" font-family="Lora,serif" font-size="10.2" font-weight="700" fill="#14233C">Electorate</text>
-  <text x="91" y="96" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="8.6" fill="#334155">Men &amp; women voted</text>
-  <text x="91" y="109" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="8.6" fill="#334155">every 4 yrs (Reichstag)</text>
-  <text x="91" y="122" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="8.6" fill="#334155">&amp; 7 yrs (President).</text>
-  <text x="91" y="143" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="7.8" font-weight="800" fill="#1E4D6B">STRENGTH: DEMOCRATIC</text>
+  <rect x="14" y="38" width="156" height="142" rx="6" fill="#EEF5F9" stroke="#B3D1E2" stroke-width="1.2"/>
+  <rect x="14" y="38" width="156" height="27" rx="5" fill="#1E4D6B"/>
+  <text x="92" y="55.5" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10.8" font-weight="800" fill="#FFFFFF">ALL ADULTS (20+)</text>
+  <text x="92" y="84" text-anchor="middle" font-family="Lora,serif" font-size="13.0" font-weight="700" fill="#14233C">Electorate</text>
+  <text x="92" y="104" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10.8" fill="#334155">Men &amp; women voted</text>
+  <text x="92" y="120" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10.8" fill="#334155">4 yrs (Reichstag)</text>
+  <text x="92" y="136" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10.8" fill="#334155">7 yrs (President)</text>
+  <text x="92" y="162" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="9.8" font-weight="800" fill="#1E4D6B">DEMOCRATIC</text>
 
-  <line x1="164" y1="74" x2="206" y2="74" stroke="#1E4D6B" stroke-width="2" marker-end="url(#wngArrB)"/>
-  <line x1="164" y1="126" x2="206" y2="126" stroke="#1E4D6B" stroke-width="2" marker-end="url(#wngArrB)"/>
+  <line x1="172" y1="74" x2="210" y2="74" stroke="#1E4D6B" stroke-width="2.2" marker-end="url(#wngArrB)"/>
+  <line x1="172" y1="142" x2="210" y2="142" stroke="#1E4D6B" stroke-width="2.2" marker-end="url(#wngArrB)"/>
 
-  <!-- President -->
-  <rect x="208" y="34" width="166" height="62" rx="6" fill="#FDF5EC" stroke="#E8C69F" stroke-width="1.2"/>
-  <rect x="208" y="34" width="166" height="21" rx="5" fill="#8C5319"/>
-  <text x="291" y="48" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="8.6" font-weight="800" fill="#FFFFFF">PRESIDENT (7-YR TERM)</text>
-  <text x="291" y="69" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="8.3" fill="#1E293B">Chose Chancellor &amp; led army.</text>
-  <text x="291" y="83" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="8.0" font-weight="800" fill="#8C5319">ARTICLE 48: RULE BY DECREE</text>
+  <rect x="212" y="34" width="188" height="72" rx="6" fill="#FDF5EC" stroke="#E8C69F" stroke-width="1.2"/>
+  <rect x="212" y="34" width="188" height="25" rx="5" fill="#8C5319"/>
+  <text x="306" y="50.5" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10.4" font-weight="800" fill="#FFFFFF">PRESIDENT (7-YR TERM)</text>
+  <text x="306" y="76" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10.6" fill="#1E293B">Chose Chancellor &amp; army.</text>
+  <text x="306" y="95" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10.2" font-weight="800" fill="#8C5319">ARTICLE 48 DECREES</text>
 
-  <!-- Reichstag -->
-  <rect x="208" y="106" width="166" height="58" rx="6" fill="#FDF5EC" stroke="#E8C69F" stroke-width="1.2"/>
-  <rect x="208" y="106" width="166" height="21" rx="5" fill="#5B2349"/>
-  <text x="291" y="120" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="8.6" font-weight="800" fill="#FFFFFF">REICHSTAG (PARLIAMENT)</text>
-  <text x="291" y="140" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="8.3" fill="#1E293B">Passed laws &amp; controlled tax.</text>
-  <text x="291" y="153" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="8.0" font-weight="800" fill="#5B2349">PR: 28+ SPLINTER PARTIES</text>
+  <rect x="212" y="114" width="188" height="72" rx="6" fill="#FDF5EC" stroke="#E8C69F" stroke-width="1.2"/>
+  <rect x="212" y="114" width="188" height="25" rx="5" fill="#5B2349"/>
+  <text x="306" y="130.5" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10.4" font-weight="800" fill="#FFFFFF">REICHSTAG (PARLIAMENT)</text>
+  <text x="306" y="156" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10.6" fill="#1E293B">Passed laws &amp; taxes.</text>
+  <text x="306" y="175" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10.2" font-weight="800" fill="#5B2349">PR: 28+ SMALL PARTIES</text>
 
-  <line x1="376" y1="65" x2="416" y2="86" stroke="#8C5319" stroke-width="2" marker-end="url(#wngArrR)"/>
-  <line x1="376" y1="135" x2="416" y2="112" stroke="#1E4D6B" stroke-width="2" marker-end="url(#wngArrB)"/>
+  <line x1="402" y1="70" x2="434" y2="96" stroke="#8C5319" stroke-width="2.2" marker-end="url(#wngArrR)"/>
+  <line x1="402" y1="150" x2="434" y2="124" stroke="#1E4D6B" stroke-width="2.2" marker-end="url(#wngArrB)"/>
 
-  <!-- Chancellor -->
-  <rect x="418" y="54" width="136" height="86" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
-  <rect x="418" y="54" width="136" height="22" rx="5" fill="#14233C"/>
-  <text x="486" y="68.5" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="8.5" font-weight="800" fill="#FDE68A">CHANCELLOR &amp; CABINET</text>
-  <text x="486" y="92" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="8.4" fill="#1E293B">Needed a majority</text>
-  <text x="486" y="105" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="8.4" fill="#1E293B">coalition in Reichstag.</text>
-  <text x="486" y="126" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="7.8" font-weight="800" fill="#5B2349">9 CABINETS (1919–23)</text>
+  <rect x="436" y="54" width="148" height="110" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="436" y="54" width="148" height="26" rx="5" fill="#14233C"/>
+  <text x="510" y="71" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10.4" font-weight="800" fill="#FDE68A">CHANCELLOR</text>
+  <text x="510" y="102" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10.8" fill="#1E293B">Needed majority</text>
+  <text x="510" y="118" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10.8" fill="#1E293B">coalition in Reichstag.</text>
+  <text x="510" y="146" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="9.6" font-weight="800" fill="#5B2349">9 CABINETS (1919–23)</text>
 
-  <!-- Old Elites / Reichsrat -->
-  <rect x="568" y="42" width="136" height="114" rx="6" fill="#F3F6F0" stroke="#C5D2BC" stroke-width="1.2"/>
-  <rect x="568" y="42" width="136" height="24" rx="5" fill="#3F4D36"/>
-  <text x="636" y="57.5" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="8.6" font-weight="800" fill="#FFFFFF">COURTS &amp; ARMY</text>
-  <text x="636" y="81" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="8.4" fill="#1E293B">Kaiser-era judges,</text>
-  <text x="636" y="94" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="8.4" fill="#1E293B">civil servants &amp;</text>
-  <text x="636" y="107" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="8.4" fill="#1E293B">generals kept posts.</text>
-  <text x="636" y="128" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="7.8" font-weight="800" fill="#3F4D36">EBERT–GROENER</text>
-  <text x="636" y="140" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="7.6" font-weight="700" fill="#3F4D36">PACT (NOV 1918)</text>
+  <rect x="598" y="38" width="148" height="142" rx="6" fill="#F3F6F0" stroke="#C5D2BC" stroke-width="1.2"/>
+  <rect x="598" y="38" width="148" height="27" rx="5" fill="#3F4D36"/>
+  <text x="672" y="55.5" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10.6" font-weight="800" fill="#FFFFFF">COURTS &amp; ARMY</text>
+  <text x="672" y="86" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10.8" fill="#1E293B">Kaiser-era judges,</text>
+  <text x="672" y="102" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10.8" fill="#1E293B">civil servants &amp;</text>
+  <text x="672" y="118" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10.8" fill="#1E293B">generals kept posts.</text>
+  <text x="672" y="146" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="9.6" font-weight="800" fill="#3F4D36">EBERT–GROENER</text>
+  <text x="672" y="161" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="9.4" font-weight="700" fill="#3F4D36">PACT (NOV 1918)</text>
 </svg>`;
 
-const DEPRESSION_ELECTIONS_SVG = `<svg viewBox="0 0 720 218" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Nazi Reichstag vote share versus German unemployment, 1928 to 1933" style="width:100%;height:auto;display:block;">
-  <rect x="0" y="0" width="720" height="218" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
-  <rect x="0" y="0" width="4.5" height="218" rx="2" fill="#8C5319"/>
-  <text x="18" y="22" font-family="Inter,Arial,sans-serif" font-size="10.0" font-weight="800" fill="#14233C" letter-spacing="0.04em">UNEMPLOYMENT (MILLIONS) VS NAZI REICHSTAG VOTE SHARE (%), 1928–1932</text>
+const DEPRESSION_ELECTIONS_SVG = `<svg viewBox="0 0 720 228" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Nazi Reichstag vote share versus German unemployment, 1928 to 1933" style="width:100%;height:auto;display:block;">
+  <rect x="0" y="0" width="720" height="228" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+  <rect x="0" y="0" width="4.5" height="228" rx="2" fill="#8C5319"/>
+  <text x="18" y="23" font-family="Inter,Arial,sans-serif" font-size="10.8" font-weight="800" fill="#14233C" letter-spacing="0.03em">UNEMPLOYMENT (MILLIONS) VS NAZI VOTE SHARE (%), 1928–1932</text>
 
-  <!-- Legend -->
-  <rect x="478" y="11" width="11" height="10" rx="1.5" fill="#5B2349"/>
-  <text x="493" y="20" font-family="Inter,Arial,sans-serif" font-size="8.8" font-weight="700" fill="#334155">Nazi Vote %</text>
-  <line x1="564" y1="16" x2="584" y2="16" stroke="#1E4D6B" stroke-width="2.6"/>
-  <circle cx="574" cy="16" r="3.4" fill="#1E4D6B"/>
-  <text x="589" y="20" font-family="Inter,Arial,sans-serif" font-size="8.8" font-weight="700" fill="#334155">Unemployment (m)</text>
+  <rect x="470" y="11" width="12" height="11" rx="1.5" fill="#5B2349"/>
+  <text x="486" y="21" font-family="Inter,Arial,sans-serif" font-size="9.8" font-weight="700" fill="#334155">Nazi Vote %</text>
+  <line x1="560" y1="16.5" x2="582" y2="16.5" stroke="#1E4D6B" stroke-width="2.8"/>
+  <circle cx="571" cy="16.5" r="3.6" fill="#1E4D6B"/>
+  <text x="588" y="21" font-family="Inter,Arial,sans-serif" font-size="9.8" font-weight="700" fill="#334155">Jobless (m)</text>
 
-  <!-- Gridlines: y=172 is 0, y=42 is 45% (or 6.5m) => 1% = 2.89px, 1m = 20px -->
   <g stroke="#E2E8F0" stroke-width="0.9" stroke-dasharray="3,3">
-    <line x1="58" y1="143" x2="656" y2="143"/>
-    <line x1="58" y1="114" x2="656" y2="114"/>
-    <line x1="58" y1="85" x2="656" y2="85"/>
-    <line x1="58" y1="56" x2="656" y2="56"/>
+    <line x1="58" y1="149" x2="656" y2="149"/>
+    <line x1="58" y1="120" x2="656" y2="120"/>
+    <line x1="58" y1="91" x2="656" y2="91"/>
+    <line x1="58" y1="62" x2="656" y2="62"/>
   </g>
-  <line x1="58" y1="172" x2="656" y2="172" stroke="#94A3B8" stroke-width="1.3"/>
-  <g font-family="Inter,Arial,sans-serif" font-size="8.8" font-weight="700" fill="#5B2349" text-anchor="end">
-    <text x="50" y="175">0%</text><text x="50" y="146">10%</text><text x="50" y="117">20%</text><text x="50" y="88">30%</text><text x="50" y="59">40%</text>
+  <line x1="58" y1="178" x2="656" y2="178" stroke="#94A3B8" stroke-width="1.3"/>
+  <g font-family="Inter,Arial,sans-serif" font-size="9.8" font-weight="700" fill="#5B2349" text-anchor="end">
+    <text x="50" y="181">0%</text><text x="50" y="152">10%</text><text x="50" y="123">20%</text><text x="50" y="94">30%</text><text x="50" y="65">40%</text>
   </g>
-  <g font-family="Inter,Arial,sans-serif" font-size="8.8" font-weight="700" fill="#1E4D6B" text-anchor="start">
-    <text x="663" y="175">0m</text><text x="663" y="135">2m</text><text x="663" y="95">4m</text><text x="663" y="55">6m</text>
+  <g font-family="Inter,Arial,sans-serif" font-size="9.8" font-weight="700" fill="#1E4D6B" text-anchor="start">
+    <text x="664" y="181">0m</text><text x="664" y="141">2m</text><text x="664" y="101">4m</text><text x="664" y="61">6m</text>
   </g>
 
-  <!-- Bars: Nazi Vote % — May 1928: 2.6% (12 seats), Sep 1930: 18.3% (107), Jul 1932: 37.3% (230), Nov 1932: 33.1% (196) -->
-  <rect x="116" y="164.5" width="54" height="7.5" rx="2" fill="#5B2349"/>
-  <text x="143" y="159" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="8.6" font-weight="800" fill="#5B2349">2.6% (12)</text>
+  <rect x="112" y="170.5" width="62" height="7.5" rx="2" fill="#5B2349"/>
+  <text x="143" y="166.5" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="9.6" font-weight="800" fill="#5B2349">2.6% (12)</text>
 
-  <rect x="262" y="119.1" width="54" height="52.9" rx="2" fill="#5B2349"/>
-  <text x="289" y="139" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="8.6" font-weight="800" fill="#FFFFFF">18.3%</text>
-  <text x="289" y="152" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="7.6" font-weight="700" fill="#F5E1EE">(107 seats)</text>
+  <rect x="258" y="125.1" width="62" height="52.9" rx="2" fill="#5B2349"/>
+  <text x="289" y="146" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10.0" font-weight="800" fill="#FFFFFF">18.3%</text>
+  <text x="289" y="160" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="8.8" font-weight="700" fill="#F5E1EE">107 seats</text>
 
-  <rect x="408" y="64.2" width="54" height="107.8" rx="2" fill="#5B2349"/>
-  <text x="435" y="96" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="9.0" font-weight="800" fill="#FFFFFF">37.3%</text>
-  <text x="435" y="110" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="7.6" font-weight="700" fill="#F5E1EE">(230 seats)</text>
+  <rect x="404" y="70.2" width="62" height="107.8" rx="2" fill="#5B2349"/>
+  <text x="435" y="104" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10.4" font-weight="800" fill="#FFFFFF">37.3%</text>
+  <text x="435" y="120" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="9.0" font-weight="700" fill="#F5E1EE">230 seats</text>
 
-  <rect x="554" y="76.3" width="54" height="95.7" rx="2" fill="#8C5319"/>
-  <text x="581" y="106" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="9.0" font-weight="800" fill="#FFFFFF">33.1%</text>
-  <text x="581" y="120" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="7.6" font-weight="700" fill="#FDE68A">(196 seats)</text>
+  <rect x="550" y="82.3" width="62" height="95.7" rx="2" fill="#8C5319"/>
+  <text x="581" y="114" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10.4" font-weight="800" fill="#FFFFFF">33.1%</text>
+  <text x="581" y="130" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="9.0" font-weight="700" fill="#FDE68A">196 seats</text>
 
-  <!-- Unemployment Line: May 1928: 1.3m (y=146), Sep 1930: 3.0m (y=112), Jul 1932: 5.4m (y=60), Nov 1932: ~5.4m (y=64) -->
-  <polyline points="143,146 289,112 435,60 581,64" fill="none" stroke="#1E4D6B" stroke-width="2.8" stroke-linejoin="round"/>
+  <polyline points="143,146 289,118 435,66 581,70" fill="none" stroke="#1E4D6B" stroke-width="3.0" stroke-linejoin="round"/>
   <circle cx="143" cy="146" r="4.5" fill="#FFFFFF" stroke="#1E4D6B" stroke-width="2.4"/>
-  <text x="143" y="135" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="8.6" font-weight="800" fill="#1E4D6B">1.3m</text>
-  <circle cx="289" cy="112" r="4.5" fill="#FFFFFF" stroke="#1E4D6B" stroke-width="2.4"/>
-  <text x="289" y="100" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="8.6" font-weight="800" fill="#1E4D6B">3.0m</text>
-  <circle cx="435" cy="60" r="4.5" fill="#FFFFFF" stroke="#1E4D6B" stroke-width="2.4"/>
-  <text x="435" y="47" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="8.6" font-weight="800" fill="#1E4D6B">5.4–6.0m peak</text>
-  <circle cx="581" cy="64" r="4.5" fill="#FFFFFF" stroke="#1E4D6B" stroke-width="2.4"/>
-  <text x="581" y="51" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="8.6" font-weight="800" fill="#1E4D6B">~5.4m</text>
+  <text x="143" y="134" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="9.8" font-weight="800" fill="#1E4D6B">1.3m</text>
+  <circle cx="289" cy="118" r="4.8" fill="#FFFFFF" stroke="#1E4D6B" stroke-width="2.4"/>
+  <text x="289" y="105" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="9.8" font-weight="800" fill="#1E4D6B">3.0m</text>
+  <circle cx="435" cy="66" r="4.8" fill="#FFFFFF" stroke="#1E4D6B" stroke-width="2.4"/>
+  <text x="435" y="52" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="9.8" font-weight="800" fill="#1E4D6B">5.4–6.0m peak</text>
+  <circle cx="581" cy="70" r="4.8" fill="#FFFFFF" stroke="#1E4D6B" stroke-width="2.4"/>
+  <text x="581" y="56" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="9.8" font-weight="800" fill="#1E4D6B">~5.4m</text>
 
-  <!-- X-axis labels -->
-  <g font-family="Inter,Arial,sans-serif" font-size="9.2" font-weight="800" fill="#14233C" text-anchor="middle">
-    <text x="143" y="190">May 1928</text>
-    <text x="289" y="190">September 1930</text>
-    <text x="435" y="190">July 1932</text>
-    <text x="581" y="190">November 1932</text>
+  <g font-family="Inter,Arial,sans-serif" font-size="10.2" font-weight="800" fill="#14233C" text-anchor="middle">
+    <text x="143" y="198">May 1928</text>
+    <text x="289" y="198">September 1930</text>
+    <text x="435" y="198">July 1932</text>
+    <text x="581" y="198">November 1932</text>
   </g>
-  <text x="360" y="208" text-anchor="middle" font-family="Lora,serif" font-style="italic" font-size="8.7" fill="#475569">Note: Nazi votes fell by 2 million between July and November 1932 — Papen’s backstairs deal rescued Hitler’s bid for power.</text>
+  <text x="360" y="217" text-anchor="middle" font-family="Lora,serif" font-style="italic" font-size="9.7" fill="#475569">Note: Nazi votes fell by 2 million between July and November 1932 — Papen’s backstairs deal rescued Hitler’s bid for power.</text>
 </svg>`;
 
-const DICTATORSHIP_CHAIN_SVG = `<svg viewBox="0 0 720 128" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Consolidation of Nazi dictatorship from January 1933 to August 1934" style="width:100%;height:auto;display:block;">
+const DICTATORSHIP_CHAIN_SVG = `<svg viewBox="0 0 760 148" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Consolidation of Nazi dictatorship from January 1933 to August 1934" style="width:100%;height:auto;display:block;">
   <defs>
-    <marker id="dArrP" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+    <marker id="dArrP" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
       <path d="M0,1 L9,5 L0,9 z" fill="#5B2349"/>
     </marker>
   </defs>
   <g font-family="Inter,Arial,sans-serif">
-    <rect x="2" y="4" width="131" height="120" rx="6" fill="#FAF0F6" stroke="#DEC0D3" stroke-width="1.1"/>
-    <rect x="2" y="4" width="131" height="24" rx="5" fill="#5B2349"/>
-    <text x="67.5" y="19.5" text-anchor="middle" font-size="9.0" font-weight="800" fill="#FFFFFF">27–28 FEB 1933</text>
-    <text x="67.5" y="48" text-anchor="middle" font-size="10.8" font-weight="800" fill="#14233C">Reichstag Fire</text>
-    <text x="67.5" y="67" text-anchor="middle" font-size="8.6" fill="#334155">Emergency Decree</text>
-    <text x="67.5" y="80" text-anchor="middle" font-size="8.6" fill="#334155">ended civil rights;</text>
-    <text x="67.5" y="93" text-anchor="middle" font-size="8.6" fill="#334155">4,000 KPD jailed.</text>
-    <text x="67.5" y="113" text-anchor="middle" font-size="7.8" font-weight="800" fill="#5B2349">LEGAL REPRESSION</text>
-    <line x1="135" y1="64" x2="146" y2="64" stroke="#5B2349" stroke-width="2" marker-end="url(#dArrP)"/>
+    <rect x="0" y="3" width="141" height="142" rx="6" fill="#FAF0F6" stroke="#DEC0D3" stroke-width="1.2"/>
+    <rect x="0" y="3" width="141" height="28" rx="5" fill="#5B2349"/>
+    <text x="70.5" y="21" text-anchor="middle" font-size="10.6" font-weight="800" fill="#FFFFFF">27–28 FEB 1933</text>
+    <text x="70.5" y="54" text-anchor="middle" font-size="12.6" font-weight="800" fill="#14233C">Reichstag Fire</text>
+    <text x="70.5" y="75" text-anchor="middle" font-size="10.6" fill="#334155">Emergency Decree</text>
+    <text x="70.5" y="90.5" text-anchor="middle" font-size="10.6" fill="#334155">ended civil rights;</text>
+    <text x="70.5" y="106" text-anchor="middle" font-size="10.6" fill="#334155">4,000 KPD jailed.</text>
+    <text x="70.5" y="131" text-anchor="middle" font-size="9.5" font-weight="800" fill="#5B2349">LEGAL REPRESSION</text>
+    <line x1="142" y1="74" x2="153" y2="74" stroke="#5B2349" stroke-width="2.2" marker-end="url(#dArrP)"/>
 
-    <rect x="148" y="4" width="131" height="120" rx="6" fill="#FAF0F6" stroke="#DEC0D3" stroke-width="1.1"/>
-    <rect x="148" y="4" width="131" height="24" rx="5" fill="#5B2349"/>
-    <text x="213.5" y="19.5" text-anchor="middle" font-size="9.0" font-weight="800" fill="#FFFFFF">23 MAR 1933</text>
-    <text x="213.5" y="48" text-anchor="middle" font-size="10.8" font-weight="800" fill="#14233C">Enabling Act</text>
-    <text x="213.5" y="67" text-anchor="middle" font-size="8.6" fill="#334155">Passed 444–94 in</text>
-    <text x="213.5" y="80" text-anchor="middle" font-size="8.6" fill="#334155">Kroll Opera; Hitler</text>
-    <text x="213.5" y="93" text-anchor="middle" font-size="8.6" fill="#334155">made laws alone.</text>
-    <text x="213.5" y="113" text-anchor="middle" font-size="7.8" font-weight="800" fill="#5B2349">DEMOCRACY ENDED</text>
-    <line x1="281" y1="64" x2="292" y2="64" stroke="#5B2349" stroke-width="2" marker-end="url(#dArrP)"/>
+    <rect x="155" y="3" width="141" height="142" rx="6" fill="#FAF0F6" stroke="#DEC0D3" stroke-width="1.2"/>
+    <rect x="155" y="3" width="141" height="28" rx="5" fill="#5B2349"/>
+    <text x="225.5" y="21" text-anchor="middle" font-size="10.6" font-weight="800" fill="#FFFFFF">23 MAR 1933</text>
+    <text x="225.5" y="54" text-anchor="middle" font-size="12.6" font-weight="800" fill="#14233C">Enabling Act</text>
+    <text x="225.5" y="75" text-anchor="middle" font-size="10.6" fill="#334155">Passed 444–94 in</text>
+    <text x="225.5" y="90.5" text-anchor="middle" font-size="10.6" fill="#334155">Kroll Opera; Hitler</text>
+    <text x="225.5" y="106" text-anchor="middle" font-size="10.6" fill="#334155">made laws alone.</text>
+    <text x="225.5" y="131" text-anchor="middle" font-size="9.5" font-weight="800" fill="#5B2349">DEMOCRACY ENDED</text>
+    <line x1="297" y1="74" x2="308" y2="74" stroke="#5B2349" stroke-width="2.2" marker-end="url(#dArrP)"/>
 
-    <rect x="294" y="4" width="131" height="120" rx="6" fill="#FDF5EC" stroke="#E8C69F" stroke-width="1.1"/>
-    <rect x="294" y="4" width="131" height="24" rx="5" fill="#8C5319"/>
-    <text x="359.5" y="19.5" text-anchor="middle" font-size="9.0" font-weight="800" fill="#FFFFFF">MAY–JUL 1933</text>
-    <text x="359.5" y="48" text-anchor="middle" font-size="10.8" font-weight="800" fill="#14233C">One-Party State</text>
-    <text x="359.5" y="67" text-anchor="middle" font-size="8.6" fill="#334155">Unions banned (May);</text>
-    <text x="359.5" y="80" text-anchor="middle" font-size="8.6" fill="#334155">all rival parties</text>
-    <text x="359.5" y="93" text-anchor="middle" font-size="8.6" fill="#334155">outlawed (14 Jul).</text>
-    <text x="359.5" y="113" text-anchor="middle" font-size="7.8" font-weight="800" fill="#8C5319">GLEICHSCHALTUNG</text>
-    <line x1="427" y1="64" x2="438" y2="64" stroke="#5B2349" stroke-width="2" marker-end="url(#dArrP)"/>
+    <rect x="310" y="3" width="141" height="142" rx="6" fill="#FDF5EC" stroke="#E8C69F" stroke-width="1.2"/>
+    <rect x="310" y="3" width="141" height="28" rx="5" fill="#8C5319"/>
+    <text x="380.5" y="21" text-anchor="middle" font-size="10.6" font-weight="800" fill="#FFFFFF">MAY–JUL 1933</text>
+    <text x="380.5" y="54" text-anchor="middle" font-size="12.6" font-weight="800" fill="#14233C">One-Party State</text>
+    <text x="380.5" y="75" text-anchor="middle" font-size="10.6" fill="#334155">Unions banned;</text>
+    <text x="380.5" y="90.5" text-anchor="middle" font-size="10.6" fill="#334155">all rival parties</text>
+    <text x="380.5" y="106" text-anchor="middle" font-size="10.6" fill="#334155">outlawed (14 Jul).</text>
+    <text x="380.5" y="131" text-anchor="middle" font-size="9.5" font-weight="800" fill="#8C5319">GLEICHSCHALTUNG</text>
+    <line x1="452" y1="74" x2="463" y2="74" stroke="#5B2349" stroke-width="2.2" marker-end="url(#dArrP)"/>
 
-    <rect x="440" y="4" width="131" height="120" rx="6" fill="#EEF5F9" stroke="#B3D1E2" stroke-width="1.1"/>
-    <rect x="440" y="4" width="131" height="24" rx="5" fill="#1E4D6B"/>
-    <text x="505.5" y="19.5" text-anchor="middle" font-size="9.0" font-weight="800" fill="#FFFFFF">30 JUN 1934</text>
-    <text x="505.5" y="48" text-anchor="middle" font-size="10.8" font-weight="800" fill="#14233C">Long Knives</text>
-    <text x="505.5" y="67" text-anchor="middle" font-size="8.6" fill="#334155">SS purged Röhm &amp;</text>
-    <text x="505.5" y="80" text-anchor="middle" font-size="8.6" fill="#334155">SA rivals; won</text>
-    <text x="505.5" y="93" text-anchor="middle" font-size="8.6" fill="#334155">Army loyalty.</text>
-    <text x="505.5" y="113" text-anchor="middle" font-size="7.8" font-weight="800" fill="#1E4D6B">INTERNAL RIVALS GONE</text>
-    <line x1="573" y1="64" x2="584" y2="64" stroke="#5B2349" stroke-width="2" marker-end="url(#dArrP)"/>
+    <rect x="465" y="3" width="141" height="142" rx="6" fill="#EEF5F9" stroke="#B3D1E2" stroke-width="1.2"/>
+    <rect x="465" y="3" width="141" height="28" rx="5" fill="#1E4D6B"/>
+    <text x="535.5" y="21" text-anchor="middle" font-size="10.6" font-weight="800" fill="#FFFFFF">30 JUN 1934</text>
+    <text x="535.5" y="54" text-anchor="middle" font-size="12.6" font-weight="800" fill="#14233C">Long Knives</text>
+    <text x="535.5" y="75" text-anchor="middle" font-size="10.6" fill="#334155">SS purged Röhm &amp;</text>
+    <text x="535.5" y="90.5" text-anchor="middle" font-size="10.6" fill="#334155">SA rivals; won</text>
+    <text x="535.5" y="106" text-anchor="middle" font-size="10.6" fill="#334155">Army loyalty.</text>
+    <text x="535.5" y="131" text-anchor="middle" font-size="9.5" font-weight="800" fill="#1E4D6B">RIVALS REMOVED</text>
+    <line x1="607" y1="74" x2="618" y2="74" stroke="#5B2349" stroke-width="2.2" marker-end="url(#dArrP)"/>
 
-    <rect x="586" y="4" width="132" height="120" rx="6" fill="#F3F6F0" stroke="#14233C" stroke-width="1.3"/>
-    <rect x="586" y="4" width="132" height="24" rx="5" fill="#14233C"/>
-    <text x="652" y="19.5" text-anchor="middle" font-size="9.0" font-weight="800" fill="#FDE68A">2 AUG 1934</text>
-    <text x="652" y="48" text-anchor="middle" font-size="10.8" font-weight="800" fill="#14233C">Führer &amp; Oath</text>
-    <text x="652" y="67" text-anchor="middle" font-size="8.6" fill="#334155">Hindenburg died;</text>
-    <text x="652" y="80" text-anchor="middle" font-size="8.6" fill="#334155">Army swore oath</text>
-    <text x="652" y="93" text-anchor="middle" font-size="8.6" fill="#334155">to Hitler himself.</text>
-    <text x="652" y="113" text-anchor="middle" font-size="7.8" font-weight="800" fill="#14233C">TOTAL POWER</text>
+    <rect x="620" y="3" width="140" height="142" rx="6" fill="#F3F6F0" stroke="#14233C" stroke-width="1.3"/>
+    <rect x="620" y="3" width="140" height="28" rx="5" fill="#14233C"/>
+    <text x="690" y="21" text-anchor="middle" font-size="10.6" font-weight="800" fill="#FDE68A">2 AUG 1934</text>
+    <text x="690" y="54" text-anchor="middle" font-size="12.6" font-weight="800" fill="#14233C">Führer &amp; Oath</text>
+    <text x="690" y="75" text-anchor="middle" font-size="10.6" fill="#334155">Hindenburg died;</text>
+    <text x="690" y="90.5" text-anchor="middle" font-size="10.6" fill="#334155">Army swore oath</text>
+    <text x="690" y="106" text-anchor="middle" font-size="10.6" fill="#334155">to Hitler himself.</text>
+    <text x="690" y="131" text-anchor="middle" font-size="9.5" font-weight="800" fill="#14233C">TOTAL POWER</text>
   </g>
 </svg>`;
 
-const Q3BC_BRIDGE_SVG = `<svg viewBox="0 0 720 112" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Visual bridge distinguishing Question 3b from Question 3c" style="width:100%;height:auto;display:block;">
+const Q3BC_BRIDGE_SVG = `<svg viewBox="0 0 720 124" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Visual bridge distinguishing Question 3b from Question 3c" style="width:100%;height:auto;display:block;">
   <defs>
     <marker id="brArr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
       <path d="M0,1 L9,5 L0,9 z" fill="#C9932F"/>
     </marker>
   </defs>
-  <rect x="0" y="0" width="720" height="112" rx="7" fill="#14233C"/>
-  <rect x="0" y="0" width="5" height="112" rx="2" fill="#C9932F"/>
-  <text x="18" y="21" font-family="Inter,Arial,sans-serif" font-size="8.8" font-weight="800" fill="#FDE68A" letter-spacing="0.08em">THE Q3(b) VS Q3(c) BRIDGE — NEVER MIX THESE TWO 4-MARK QUESTIONS</text>
+  <rect x="0" y="0" width="720" height="124" rx="7" fill="#14233C"/>
+  <rect x="0" y="0" width="5" height="124" rx="2" fill="#C9932F"/>
+  <text x="18" y="22" font-family="Inter,Arial,sans-serif" font-size="9.8" font-weight="800" fill="#FDE68A" letter-spacing="0.06em">THE Q3(b) VS Q3(c) BRIDGE — NEVER MIX THESE TWO 4-MARK QUESTIONS</text>
 
-  <!-- Q3b -->
-  <rect x="18" y="31" width="318" height="69" rx="5" fill="#FFFFFF"/>
-  <rect x="18" y="31" width="72" height="69" rx="5" fill="#1E4D6B"/>
-  <text x="54" y="61" text-anchor="middle" font-family="Lora,serif" font-size="16" font-weight="700" fill="#FFFFFF">Q3(b)</text>
-  <text x="54" y="76" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="7.4" font-weight="800" fill="#FDE68A">4 MARKS · 6m</text>
-  <text x="102" y="49" font-family="Inter,Arial,sans-serif" font-size="9.2" font-weight="800" fill="#1E4D6B">WHAT DIFFERS? (Views Only)</text>
-  <text x="102" y="64" font-family="Inter,Arial,sans-serif" font-size="8.2" fill="#1E293B">State the overarching clash between Int 1 and</text>
-  <text x="102" y="76" font-family="Inter,Arial,sans-serif" font-size="8.2" fill="#1E293B">Int 2 + one short quote from each view.</text>
-  <text x="102" y="90" font-family="Inter,Arial,sans-serif" font-size="7.6" font-weight="800" fill="#991B1B">ZERO own knowledge · ZERO Sources B &amp; C</text>
+  <rect x="16" y="32" width="320" height="80" rx="5" fill="#FFFFFF"/>
+  <rect x="16" y="32" width="70" height="80" rx="5" fill="#1E4D6B"/>
+  <text x="51" y="66" text-anchor="middle" font-family="Lora,serif" font-size="17" font-weight="700" fill="#FFFFFF">Q3(b)</text>
+  <text x="51" y="83" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="8.6" font-weight="800" fill="#FDE68A">4M · 6m</text>
+  <text x="97" y="51" font-family="Inter,Arial,sans-serif" font-size="10.0" font-weight="800" fill="#1E4D6B">WHAT DIFFERS? (Views Only)</text>
+  <text x="97" y="68" font-family="Inter,Arial,sans-serif" font-size="9.4" fill="#1E293B">State the core clash between Int 1 and</text>
+  <text x="97" y="82" font-family="Inter,Arial,sans-serif" font-size="9.4" fill="#1E293B">Int 2 + one short quote from each.</text>
+  <text x="97" y="100" font-family="Inter,Arial,sans-serif" font-size="8.8" font-weight="800" fill="#991B1B">ZERO own knowledge · ZERO B &amp; C</text>
 
-  <!-- Arrow -->
-  <line x1="342" y1="65" x2="375" y2="65" stroke="#C9932F" stroke-width="2.6" marker-end="url(#brArr)"/>
-  <text x="358.5" y="57" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="6.8" font-weight="800" fill="#FDE68A">NEXT</text>
+  <line x1="342" y1="72" x2="375" y2="72" stroke="#C9932F" stroke-width="2.8" marker-end="url(#brArr)"/>
+  <text x="358.5" y="62" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="7.8" font-weight="800" fill="#FDE68A">NEXT</text>
 
-  <!-- Q3c -->
-  <rect x="382" y="31" width="320" height="69" rx="5" fill="#FFFFFF"/>
-  <rect x="382" y="31" width="72" height="69" rx="5" fill="#5B2349"/>
-  <text x="418" y="61" text-anchor="middle" font-family="Lora,serif" font-size="16" font-weight="700" fill="#FFFFFF">Q3(c)</text>
-  <text x="418" y="76" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="7.4" font-weight="800" fill="#FDE68A">4 MARKS · 8m</text>
-  <text x="466" y="49" font-family="Inter,Arial,sans-serif" font-size="9.2" font-weight="800" fill="#5B2349">WHY DO THEY DIFFER? (Weight Given)</text>
-  <text x="466" y="64" font-family="Inter,Arial,sans-serif" font-size="8.2" fill="#1E293B">Pair Int 1 ↔ a matching clue in Source B or C,</text>
-  <text x="466" y="76" font-family="Inter,Arial,sans-serif" font-size="8.2" fill="#1E293B">and Int 2 ↔ a matching clue in the other source.</text>
-  <text x="466" y="90" font-family="Inter,Arial,sans-serif" font-size="7.6" font-weight="800" fill="#991B1B">ZERO “author bias / date / nationality” guesses</text>
+  <rect x="382" y="32" width="322" height="80" rx="5" fill="#FFFFFF"/>
+  <rect x="382" y="32" width="70" height="80" rx="5" fill="#5B2349"/>
+  <text x="417" y="66" text-anchor="middle" font-family="Lora,serif" font-size="17" font-weight="700" fill="#FFFFFF">Q3(c)</text>
+  <text x="417" y="83" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="8.6" font-weight="800" fill="#FDE68A">4M · 8m</text>
+  <text x="463" y="51" font-family="Inter,Arial,sans-serif" font-size="10.0" font-weight="800" fill="#5B2349">WHY DO THEY DIFFER? (Weight)</text>
+  <text x="463" y="68" font-family="Inter,Arial,sans-serif" font-size="9.4" fill="#1E293B">Pair Int 1 ↔ a clue in Source B or C,</text>
+  <text x="463" y="82" font-family="Inter,Arial,sans-serif" font-size="9.4" fill="#1E293B">and Int 2 ↔ a clue in the other.</text>
+  <text x="463" y="100" font-family="Inter,Arial,sans-serif" font-size="8.8" font-weight="800" fill="#991B1B">ZERO “bias / author / date” guesses</text>
 </svg>`;
 
-const Q3C_LINK_SVG = `<svg viewBox="0 0 720 96" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Evidence weighting links for Question 3c" style="width:100%;height:auto;display:block;">
+const Q3C_LINK_SVG = `<svg viewBox="0 0 720 140" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Evidence weighting links for Question 3c" style="width:100%;height:auto;display:block;">
   <defs>
-    <marker id="lkArrP" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+    <marker id="lkArrP" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
       <path d="M0,1 L9,5 L0,9 z" fill="#5B2349"/>
     </marker>
-    <marker id="lkArrG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+    <marker id="lkArrG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
       <path d="M0,1 L9,5 L0,9 z" fill="#3F4D36"/>
     </marker>
   </defs>
-  <rect x="0" y="0" width="720" height="96" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
-  <rect x="14" y="13" width="208" height="30" rx="4" fill="#FAF0F6" stroke="#5B2349" stroke-width="1.2"/>
-  <text x="118" y="31.5" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="8.6" font-weight="800" fill="#5B2349">INTERPRETATION 1: Control &amp; Law</text>
-  <line x1="226" y1="28" x2="294" y2="28" stroke="#5B2349" stroke-width="2" marker-end="url(#lkArrP)"/>
-  <text x="260" y="22" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="7.2" font-weight="800" fill="#5B2349">WEIGHTED</text>
-  <rect x="298" y="13" width="406" height="30" rx="4" fill="#FFFFFF" stroke="#DEC0D3" stroke-width="1.2"/>
-  <text x="501" y="31.5" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="8.4" fill="#1E293B"><tspan font-weight="800" fill="#5B2349">Source C (Dec 1936 Law):</tspan> all youth organised in Hitler Youth “in the spirit of National Socialism”</text>
+  <rect x="0" y="0" width="720" height="140" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="16" y="21" font-family="Inter,Arial,sans-serif" font-size="9.4" font-weight="800" fill="#14233C" letter-spacing="0.06em">HOW TO LINK EACH INTERPRETATION TO ITS MATCHING SOURCE (4 / 4 MARKS)</text>
 
-  <rect x="14" y="53" width="208" height="30" rx="4" fill="#F3F6F0" stroke="#3F4D36" stroke-width="1.2"/>
-  <text x="118" y="71.5" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="8.6" font-weight="800" fill="#3F4D36">INTERPRETATION 2: Appeal &amp; Camps</text>
-  <line x1="226" y1="68" x2="294" y2="68" stroke="#3F4D36" stroke-width="2" marker-end="url(#lkArrG)"/>
-  <text x="260" y="62" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="7.2" font-weight="800" fill="#3F4D36">WEIGHTED</text>
-  <rect x="298" y="53" width="406" height="30" rx="4" fill="#FFFFFF" stroke="#C5D2BC" stroke-width="1.2"/>
-  <text x="501" y="71.5" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="8.4" fill="#1E293B"><tspan font-weight="800" fill="#3F4D36">Source B (Mar 1937 Photo):</tspan> boys setting out by steam train with rucksacks for spring camp</text>
+  <rect x="14" y="32" width="194" height="44" rx="5" fill="#FAF0F6" stroke="#5B2349" stroke-width="1.5"/>
+  <text x="111" y="58" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="11.6" font-weight="800" fill="#5B2349">INT 1: Control &amp; Law</text>
+  <line x1="212" y1="54" x2="278" y2="54" stroke="#5B2349" stroke-width="2.6" marker-end="url(#lkArrP)"/>
+  <text x="245" y="45" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="9.8" font-weight="800" fill="#5B2349">WEIGHTED</text>
+  <rect x="283" y="32" width="423" height="44" rx="5" fill="#FFFFFF" stroke="#DEC0D3" stroke-width="1.4"/>
+  <text x="494" y="58" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="11.2" fill="#1E293B"><tspan font-weight="800" fill="#5B2349">Source C (1936 Law):</tspan> &ldquo;in the spirit of National Socialism&rdquo;</text>
+
+  <rect x="14" y="86" width="194" height="44" rx="5" fill="#F3F6F0" stroke="#3F4D36" stroke-width="1.5"/>
+  <text x="111" y="112" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="11.6" font-weight="800" fill="#3F4D36">INT 2: Appeal &amp; Camps</text>
+  <line x1="212" y1="108" x2="278" y2="108" stroke="#3F4D36" stroke-width="2.6" marker-end="url(#lkArrG)"/>
+  <text x="245" y="99" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="9.8" font-weight="800" fill="#3F4D36">WEIGHTED</text>
+  <rect x="283" y="86" width="423" height="44" rx="5" fill="#FFFFFF" stroke="#C5D2BC" stroke-width="1.4"/>
+  <text x="494" y="112" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="11.2" fill="#1E293B"><tspan font-weight="800" fill="#3F4D36">Source B (1937 Photo):</tspan> boys with rucksacks for spring camp</text>
 </svg>`;
 
-const ELECTION_FULL_CHART_SVG = `<svg viewBox="0 0 720 264" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Reichstag Election Seat Share 1924 to 1933" style="width:100%;height:auto;display:block;">
-  <rect x="0" y="0" width="720" height="264" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
-  <rect x="0" y="0" width="4.5" height="264" rx="2" fill="#1E4D6B"/>
-  <text x="18" y="23" font-family="Inter,Arial,sans-serif" font-size="10.2" font-weight="800" fill="#14233C" letter-spacing="0.04em">WEIMAR REICHSTAG SEATS: MODERATE VS EXTREMIST PARTIES, MAY 1924 – MARCH 1933</text>
+const ELECTION_FULL_CHART_SVG = `<svg viewBox="0 0 720 272" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Reichstag Election Seat Share 1924 to 1933" style="width:100%;height:auto;display:block;">
+  <rect x="0" y="0" width="720" height="272" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+  <rect x="0" y="0" width="4.5" height="272" rx="2" fill="#1E4D6B"/>
+  <text x="18" y="23" font-family="Inter,Arial,sans-serif" font-size="10.8" font-weight="800" fill="#14233C" letter-spacing="0.03em">WEIMAR REICHSTAG VOTES: MODERATE VS EXTREMIST PARTIES, 1924–1932</text>
 
-  <!-- Legend -->
-  <g font-family="Inter,Arial,sans-serif" font-size="8.4" font-weight="700" fill="#334155">
-    <rect x="18" y="34" width="11" height="10" rx="1.5" fill="#5B2349"/><text x="33" y="42.5">Nazi Party (NSDAP)</text>
-    <rect x="150" y="34" width="11" height="10" rx="1.5" fill="#8C5319"/><text x="165" y="42.5">Communists (KPD)</text>
-    <rect x="278" y="34" width="11" height="10" rx="1.5" fill="#1E4D6B"/><text x="293" y="42.5">Social Democrats (SPD)</text>
-    <rect x="436" y="34" width="11" height="10" rx="1.5" fill="#64748B"/><text x="451" y="42.5">Centre Party (Zentrum)</text>
+  <g font-family="Inter,Arial,sans-serif" font-size="9.6" font-weight="700" fill="#334155">
+    <rect x="18" y="34" width="12" height="10" rx="1.5" fill="#5B2349"/><text x="34" y="43">Nazi (NSDAP)</text>
+    <rect x="138" y="34" width="12" height="10" rx="1.5" fill="#8C5319"/><text x="154" y="43">Communists (KPD)</text>
+    <rect x="282" y="34" width="12" height="10" rx="1.5" fill="#1E4D6B"/><text x="298" y="43">Social Democrats (SPD)</text>
+    <rect x="462" y="34" width="12" height="10" rx="1.5" fill="#64748B"/><text x="478" y="43">Centre Party (Zentrum)</text>
   </g>
 
-  <!-- Gridlines: y=214 is 0%, y=64 is 45% (1% = 3.33px) -->
   <g stroke="#E2E8F0" stroke-width="0.9" stroke-dasharray="3,3">
-    <line x1="56" y1="181" x2="700" y2="181"/>
-    <line x1="56" y1="147" x2="700" y2="147"/>
-    <line x1="56" y1="114" x2="700" y2="114"/>
-    <line x1="56" y1="81" x2="700" y2="81"/>
+    <line x1="56" y1="185" x2="700" y2="185"/>
+    <line x1="56" y1="151" x2="700" y2="151"/>
+    <line x1="56" y1="118" x2="700" y2="118"/>
+    <line x1="56" y1="85" x2="700" y2="85"/>
   </g>
-  <line x1="56" y1="214" x2="700" y2="214" stroke="#94A3B8" stroke-width="1.3"/>
-  <g font-family="Inter,Arial,sans-serif" font-size="8.6" font-weight="700" fill="#475569" text-anchor="end">
-    <text x="48" y="217">0%</text><text x="48" y="184">10%</text><text x="48" y="150">20%</text><text x="48" y="117">30%</text><text x="48" y="84">40%</text>
+  <line x1="56" y1="218" x2="700" y2="218" stroke="#94A3B8" stroke-width="1.3"/>
+  <g font-family="Inter,Arial,sans-serif" font-size="9.8" font-weight="700" fill="#475569" text-anchor="end">
+    <text x="48" y="221">0%</text><text x="48" y="188">10%</text><text x="48" y="154">20%</text><text x="48" y="121">30%</text><text x="48" y="88">40%</text>
   </g>
 
-  <!-- 5 Elections: May 1924, May 1928, Sep 1930, Jul 1932, Nov 1932 (x groups centred at 120, 248, 376, 504, 632) -->
-  <!-- May 1924: NSDAP 6.5%, KPD 12.6%, SPD 20.5%, Centre 13.4% -->
-  <rect x="78" y="192.3" width="19" height="21.7" fill="#5B2349"/>
-  <rect x="99" y="172.0" width="19" height="42.0" fill="#8C5319"/>
-  <rect x="120" y="145.7" width="19" height="68.3" fill="#1E4D6B"/>
-  <rect x="141" y="169.3" width="19" height="44.7" fill="#64748B"/>
-  <text x="87.5" y="188" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="7.1" font-weight="800" fill="#5B2349">6.5</text>
-  <text x="129.5" y="141" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="7.1" font-weight="800" fill="#1E4D6B">20.5</text>
+  <rect x="78" y="196.3" width="20" height="21.7" fill="#5B2349"/>
+  <rect x="100" y="176.0" width="20" height="42.0" fill="#8C5319"/>
+  <rect x="122" y="149.7" width="20" height="68.3" fill="#1E4D6B"/>
+  <rect x="144" y="173.3" width="20" height="44.7" fill="#64748B"/>
+  <text x="88" y="191" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="9.0" font-weight="800" fill="#5B2349">6.5</text>
+  <text x="132" y="144" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="9.0" font-weight="800" fill="#1E4D6B">20.5</text>
 
-  <!-- May 1928: NSDAP 2.6%, KPD 10.6%, SPD 29.8%, Centre 12.1% -->
-  <rect x="206" y="205.3" width="19" height="8.7" fill="#5B2349"/>
-  <rect x="227" y="178.7" width="19" height="35.3" fill="#8C5319"/>
-  <rect x="248" y="114.7" width="19" height="99.3" fill="#1E4D6B"/>
-  <rect x="269" y="173.7" width="19" height="40.3" fill="#64748B"/>
-  <text x="215.5" y="201" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="7.1" font-weight="800" fill="#5B2349">2.6</text>
-  <text x="257.5" y="110" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="7.1" font-weight="800" fill="#1E4D6B">29.8</text>
+  <rect x="206" y="209.3" width="20" height="8.7" fill="#5B2349"/>
+  <rect x="228" y="182.7" width="20" height="35.3" fill="#8C5319"/>
+  <rect x="250" y="118.7" width="20" height="99.3" fill="#1E4D6B"/>
+  <rect x="272" y="177.7" width="20" height="40.3" fill="#64748B"/>
+  <text x="216" y="203" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="9.0" font-weight="800" fill="#5B2349">2.6</text>
+  <text x="260" y="113" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="9.0" font-weight="800" fill="#1E4D6B">29.8</text>
 
-  <!-- Sep 1930: NSDAP 18.3%, KPD 13.1%, SPD 24.5%, Centre 11.8% -->
-  <rect x="334" y="153.0" width="19" height="61.0" fill="#5B2349"/>
-  <rect x="355" y="170.3" width="19" height="43.7" fill="#8C5319"/>
-  <rect x="376" y="132.3" width="19" height="81.7" fill="#1E4D6B"/>
-  <rect x="397" y="174.7" width="19" height="39.3" fill="#64748B"/>
-  <text x="343.5" y="148" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="7.1" font-weight="800" fill="#5B2349">18.3</text>
-  <text x="385.5" y="128" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="7.1" font-weight="800" fill="#1E4D6B">24.5</text>
+  <rect x="334" y="157.0" width="20" height="61.0" fill="#5B2349"/>
+  <rect x="356" y="174.3" width="20" height="43.7" fill="#8C5319"/>
+  <rect x="378" y="136.3" width="20" height="81.7" fill="#1E4D6B"/>
+  <rect x="400" y="178.7" width="20" height="39.3" fill="#64748B"/>
+  <text x="344" y="151" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="9.0" font-weight="800" fill="#5B2349">18.3</text>
+  <text x="388" y="131" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="9.0" font-weight="800" fill="#1E4D6B">24.5</text>
 
-  <!-- Jul 1932: NSDAP 37.3%, KPD 14.3%, SPD 21.6%, Centre 12.5% -->
-  <rect x="462" y="89.7" width="19" height="124.3" fill="#5B2349"/>
-  <rect x="483" y="166.3" width="19" height="47.7" fill="#8C5319"/>
-  <rect x="504" y="142.0" width="19" height="72.0" fill="#1E4D6B"/>
-  <rect x="525" y="172.3" width="19" height="41.7" fill="#64748B"/>
-  <text x="471.5" y="84" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="7.3" font-weight="800" fill="#5B2349">37.3</text>
-  <text x="513.5" y="137" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="7.1" font-weight="800" fill="#1E4D6B">21.6</text>
+  <rect x="462" y="93.7" width="20" height="124.3" fill="#5B2349"/>
+  <rect x="484" y="170.3" width="20" height="47.7" fill="#8C5319"/>
+  <rect x="506" y="146.0" width="20" height="72.0" fill="#1E4D6B"/>
+  <rect x="528" y="176.3" width="20" height="41.7" fill="#64748B"/>
+  <text x="472" y="88" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="9.2" font-weight="800" fill="#5B2349">37.3</text>
+  <text x="516" y="140" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="9.0" font-weight="800" fill="#1E4D6B">21.6</text>
 
-  <!-- Nov 1932: NSDAP 33.1%, KPD 16.9%, SPD 20.4%, Centre 11.9% -->
-  <rect x="590" y="103.7" width="19" height="110.3" fill="#5B2349"/>
-  <rect x="611" y="157.7" width="19" height="56.3" fill="#8C5319"/>
-  <rect x="632" y="146.0" width="19" height="68.0" fill="#1E4D6B"/>
-  <rect x="653" y="174.3" width="19" height="39.7" fill="#64748B"/>
-  <text x="599.5" y="99" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="7.3" font-weight="800" fill="#5B2349">33.1</text>
-  <text x="620.5" y="153" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="7.0" font-weight="800" fill="#8C5319">16.9</text>
-  <text x="641.5" y="141" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="7.1" font-weight="800" fill="#1E4D6B">20.4</text>
+  <rect x="590" y="107.7" width="20" height="110.3" fill="#5B2349"/>
+  <rect x="612" y="161.7" width="20" height="56.3" fill="#8C5319"/>
+  <rect x="634" y="150.0" width="20" height="68.0" fill="#1E4D6B"/>
+  <rect x="656" y="178.3" width="20" height="39.7" fill="#64748B"/>
+  <text x="600" y="102" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="9.2" font-weight="800" fill="#5B2349">33.1</text>
+  <text x="622" y="156" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="8.6" font-weight="800" fill="#8C5319">16.9</text>
+  <text x="644" y="144" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="9.0" font-weight="800" fill="#1E4D6B">20.4</text>
 
-  <g font-family="Inter,Arial,sans-serif" font-size="8.6" font-weight="800" fill="#14233C" text-anchor="middle">
-    <text x="119" y="232">May 1924</text>
-    <text x="247" y="232">May 1928</text>
-    <text x="375" y="232">Sep 1930</text>
-    <text x="503" y="232">Jul 1932</text>
-    <text x="631" y="232">Nov 1932</text>
+  <g font-family="Inter,Arial,sans-serif" font-size="9.8" font-weight="800" fill="#14233C" text-anchor="middle">
+    <text x="121" y="237">May 1924</text>
+    <text x="249" y="237">May 1928</text>
+    <text x="377" y="237">Sep 1930</text>
+    <text x="505" y="237">Jul 1932</text>
+    <text x="633" y="237">Nov 1932</text>
   </g>
-  <text x="360" y="251" text-anchor="middle" font-family="Lora,serif" font-style="italic" font-size="8.4" fill="#475569">Percentage of valid Reichstag votes cast (figures rounded to 1 decimal place). Notice the SPD–KPD split blocked any united left majority.</text>
+  <text x="360" y="258" text-anchor="middle" font-family="Lora,serif" font-style="italic" font-size="9.5" fill="#475569">Valid Reichstag vote share (%). The SPD–KPD split blocked any united left majority.</text>
 </svg>`;
 
 // =========================================================================
@@ -364,7 +345,7 @@ const wngCfFoot = (pgNo, leftTxt, accentHex) => `
     <footer class="run-foot" style="margin-top:auto;">
       <span>${leftTxt}</span>
       <span style="color:${accentHex};font-weight:700;">HistoryStep &middot; historystep.co.uk</span>
-      <span class="rf-pg">Page ${pgNo} of 96</span>
+      <span class="rf-pg">Page ${pgNo} of 94</span>
     </footer>`;
 
 // =========================================================================
@@ -377,11 +358,8 @@ async function renderWeimarCustomPage(slot, pgNo, h) {
   if (slot.key === 'weimar_constitution_crisis') {
     const k = P.kt[1];
     const lessonQrHtml = await makeLessonQrHtml('lesson_1_1', { idSuffix: 'wng-vf1-11' });
-    const cImg = 'images/upgraded/gcse-p3/weimar_l01_s4_weimar_constitution_1919.jpg';
     const kImg = 'images/kapp_putsch_freikorps.jpg';
-    const { uri: u1 } = await loadImageUri(cImg, { maxWidth: 960, maxHeight: 620, pageNo: pgNo, role: 'Visual Focus 1: Weimar Constitution (1919)' });
     const { uri: u2 } = await loadImageUri(kImg, { maxWidth: 960, maxHeight: 620, pageNo: pgNo, role: 'Visual Focus 1: Kapp Putsch Freikorps (1920)' });
-    const q1 = await makeSourceQrHtml(cImg, { topicId: 'lesson_1_1', idSuffix: 'vf1-const', label: 'AUDIO', compact: true });
     const q2 = await makeSourceQrHtml(kImg, { topicId: 'lesson_1_2', idSuffix: 'vf1-kapp', label: 'AUDIO', compact: true });
     return `
     <section class="page ${sideCls} cf-page" data-page="${pgNo}" data-kind="custom-focus" style="--c:${k.main};--w:${k.wash};--b:${k.border};">
@@ -390,10 +368,12 @@ async function renderWeimarCustomPage(slot, pgNo, h) {
         ${wngCfEdge(k.main)}
         <div class="c-inner wng-cf-inner" style="gap:11px;">
           <div class="wng-duo-photos">
-            <figure class="wng-c-fig">
-              <div class="wng-fig-slot" style="--c:${k.main};"><img src="${u1}" alt="Signed pages of the Weimar Constitution dated 11 August 1919"></div>
-              <figcaption${q1 ? ' class="has-qr"' : ''}><div><b>Weimar Constitution (11 Aug 1919):</b> Signed by Ebert &amp; cabinet — strong rights, yet Article 48 &amp; PR created instability.</div>${q1}</figcaption>
-            </figure>
+            <div class="wng-doc-card" style="--c:${k.main};--w:${k.wash};">
+              <div class="wng-dc-tag">WRITTEN SOURCE &middot; WEIMAR CONSTITUTION (11 AUG 1919)</div>
+              <p class="wng-dc-q">&ldquo;<b>Article 22:</b> The delegates are elected by universal, equal, direct, and secret ballot by men and women over twenty years of age, according to the principles of <b>proportional representation</b>.&rdquo;</p>
+              <p class="wng-dc-q">&ldquo;<b>Article 48:</b> If public safety and order are seriously disturbed, the Reich President may take the measures necessary to restore them, if need be with armed force, and temporarily suspend fundamental rights.&rdquo;</p>
+              <div class="wng-dc-foot">Translated key clauses — democratic voting paired with an emergency loophole.</div>
+            </div>
             <figure class="wng-c-fig">
               <div class="wng-fig-slot" style="--c:#8C5319;"><img src="${u2}" alt="Armed Freikorps troops occupying Berlin during the March 1920 Kapp Putsch"></div>
               <figcaption${q2 ? ' class="has-qr"' : ''}><div><b>Kapp Putsch (March 1920):</b> 5,000 Freikorps seized Berlin; army refused to fire, forcing workers to halt them by strike.</div>${q2}</figcaption>
@@ -433,7 +413,7 @@ async function renderWeimarCustomPage(slot, pgNo, h) {
 
           <div class="wng-navy-callout">
             <div class="wng-nc-k">&#9733; PAPER 3 Q2(a) LINK &middot; CONNECT RULES TO REAL CRISES</div>
-            <div class="wng-nc-b">Strongest answers link <b>proportional representation</b> directly to nine fragile coalitions in 1919–23, <b>Article 48</b> to bypassing parliament (136 times under Ebert), and <b>old elites</b> to lenient right-wing court verdicts (e.g., Hitler&rsquo;s 1924 treason trial). Compare with the full Q2(a) worked model on <b>p.&nbsp;82</b>.</div>
+            <div class="wng-nc-b">Strongest answers link <b>proportional representation</b> directly to nine fragile coalitions in 1919–23, <b>Article 48</b> to bypassing parliament (136 times under Ebert), and <b>old elites</b> to lenient right-wing court verdicts (e.g., Hitler&rsquo;s 1924 treason trial). Compare with the full Q2(a) worked model on <b>p.&nbsp;80</b>.</div>
           </div>
           ${wngCfFoot(pgNo, 'Visual Focus 1 &middot; &larr; Notes: KT 1.1–1.2 (pp. 6–9)', k.main)}
         </div>
@@ -457,7 +437,7 @@ async function renderWeimarCustomPage(slot, pgNo, h) {
 
           <div class="wng-vf2-grid">
             <div style="display:flex;flex-direction:column;gap:8px;">
-              <div class="wng-sec-lbl" style="color:${k.main};">Why the Backstairs Deal Happened (May 1932 – Jan 1933)</div>
+              <div class="wng-sec-lbl" style="color:${k.main};">Why the Backstairs Deal Happened (Mar 1932 – Jan 1933)</div>
               <table class="wng-tbl">
                 <thead><tr><th style="width:20%;">Date</th><th>Key Turn &amp; Impact on Hitler&rsquo;s Bid</th></tr></thead>
                 <tbody>
@@ -494,7 +474,7 @@ async function renderWeimarCustomPage(slot, pgNo, h) {
             <div class="wng-nc-k">&#9733; EXAM INTERPRETATION POINT &middot; POPULAR VOTE VS ELITE ERROR</div>
             <div class="wng-nc-b">Hitler <b>never won an outright Reichstag majority</b> in free elections (peak <b>37.3%</b> in July 1932) and actually lost two million votes in November 1932. The Depression created the crisis; <b>Papen, Schleicher, and Hindenburg</b> unlocked the Chancellorship.</div>
           </div>
-          ${wngCfFoot(pgNo, 'Visual Focus 2 &middot; &larr; Notes: KT 2.3–2.4 (pp. 17–18)', k.main)}
+          ${wngCfFoot(pgNo, 'Visual Focus 2 &middot; &larr; Notes: KT 2.3–2.4 (pp. 15–16)', k.main)}
         </div>
       </div>
     </section>`;
@@ -504,17 +484,14 @@ async function renderWeimarCustomPage(slot, pgNo, h) {
     const k = P.kt[3];
     const lessonQrHtml = await makeLessonQrHtml('lesson_3_3', { idSuffix: 'wng-vf3-33' });
     const mImg = 'images/weimar_nazi_germany/kt3/wng_l10_b4_hitler_ludwig_mueller_1934.jpg';
-    const cImg = 'images/weimar_nazi_germany/kt3/wng_l12_cameo_confessing_church_red_card_1934.jpg';
     const { uri: u1 } = await loadImageUri(mImg, { maxWidth: 960, maxHeight: 620, pageNo: pgNo, role: 'Visual Focus 3: Hitler and Reich Bishop Ludwig Müller (1934)' });
-    const { uri: u2 } = await loadImageUri(cImg, { maxWidth: 960, maxHeight: 620, pageNo: pgNo, role: 'Visual Focus 3: Confessing Church Membership Card (1934)' });
     const q1 = await makeSourceQrHtml(mImg, { topicId: 'lesson_3_2', idSuffix: 'vf3-mueller', label: 'AUDIO', compact: true });
-    const q2 = await makeSourceQrHtml(cImg, { topicId: 'lesson_3_4', idSuffix: 'vf3-redcard', label: 'AUDIO', compact: true });
     return `
     <section class="page ${sideCls} cf-page" data-page="${pgNo}" data-kind="custom-focus" style="--c:${k.main};--w:${k.wash};--b:${k.border};">
       ${wngCfHead(k, 'VISUAL FOCUS 3 · KEY TOPIC 3 · ISSUE 6 ERRATUM (JUNE 2026+)', 'Dictatorship, Terror vs Persuasion &amp; Churches', 'How legal decrees, SS terror, Goebbels&rsquo;s media, and Church pressure operated together.', 'VF 3', '1933–1939', lessonQrHtml)}
       <div class="c-body-wrap">
         ${wngCfEdge(k.main)}
-        <div class="c-inner wng-cf-inner" style="gap:17px;">
+        <div class="c-inner wng-cf-inner" style="gap:15px;">
           ${DICTATORSHIP_CHAIN_SVG}
 
           <div class="wng-duo-photos">
@@ -522,10 +499,12 @@ async function renderWeimarCustomPage(slot, pgNo, h) {
               <div class="wng-fig-slot" style="--c:${k.main};"><img src="${u1}" alt="Adolf Hitler shaking hands with Reich Bishop Ludwig Müller in Nuremberg, September 1934"></div>
               <figcaption${q1 ? ' class="has-qr"' : ''}><div><b>Hitler &amp; Reich Bishop Ludwig M&uuml;ller (Sep 1934):</b> Nazi attempt to unify Protestant churches under state leadership &amp; display the swastika.</div>${q1}</figcaption>
             </figure>
-            <figure class="wng-c-fig">
-              <div class="wng-fig-slot" style="--c:#3F4D36;"><img src="${u2}" alt="Berlin-Dahlem Confessing Church membership card signed by Martin Niemöller, 19 July 1934"></div>
-              <figcaption${q2 ? ' class="has-qr"' : ''}><div><b>Confessing Church Card (19 Jul 1934):</b> Signed by <b>Pastor Martin Niem&ouml;ller</b> in Berlin-Dahlem — opposing state interference in scripture.</div>${q2}</figcaption>
-            </figure>
+            <div class="wng-doc-card" style="--c:#3F4D36;--w:#F3F6F0;">
+              <div class="wng-dc-tag">WRITTEN SOURCE &middot; BARMEN DECLARATION (MAY 1934)</div>
+              <p class="wng-dc-q">&ldquo;We reject the false doctrine that the Church should acknowledge other events and powers, figures and truths as God&rsquo;s revelation alongside the Word of God.&rdquo;</p>
+              <p class="wng-dc-q">&ldquo;We reject the false doctrine that the State should become the single and totalitarian order of human life.&rdquo;</p>
+              <div class="wng-dc-foot">Founding declaration of the independent Confessing Church (Pastor Martin Niem&ouml;ller &amp; Dietrich Bonhoeffer).</div>
+            </div>
           </div>
 
           <table class="wng-tbl wng-tbl-airy">
@@ -560,7 +539,7 @@ async function renderWeimarCustomPage(slot, pgNo, h) {
             <div class="wng-nc-k">&#9733; JUNE 2026 SPECIFICATION ERRATUM (ISSUE 6)</div>
             <div class="wng-nc-b">From June 2026, the revised specification places <b>&ldquo;Nazi attempts to control the Catholic and Protestant Churches: the Concordat and the Reich Church&rdquo;</b> inside <b>Key Topic 3.3</b> (Controlling and Influencing Attitudes). Always connect Church policies to Goebbels&rsquo;s wider control of minds.</div>
           </div>
-          ${wngCfFoot(pgNo, 'Visual Focus 3 &middot; &larr; Notes: KT 3.1–3.4 (pp. 20–24)', k.main)}
+          ${wngCfFoot(pgNo, 'Visual Focus 3 &middot; &larr; Notes: KT 3.1–3.4 (pp. 18–22)', k.main)}
         </div>
       </div>
     </section>`;
@@ -570,25 +549,25 @@ async function renderWeimarCustomPage(slot, pgNo, h) {
     const k = P.kt[4];
     const lessonQrHtml = await makeLessonQrHtml('lesson_4_4', { idSuffix: 'wng-vf4-44' });
     const bImg = 'images/weimar_nazi_germany/kt4/wng_kt4_l14_s2_bdm_sportfest_1937.jpg';
-    const nImg = 'images/weimar_nazi_germany/kt4/wng_kt4_gr_nuremberg_rgbl_1935.jpg';
     const { uri: u1 } = await loadImageUri(bImg, { maxWidth: 960, maxHeight: 620, pageNo: pgNo, role: 'Visual Focus 4: BDM Sports Rally (1937)' });
-    const { uri: u2 } = await loadImageUri(nImg, { maxWidth: 700, maxHeight: 900, pageNo: pgNo, role: 'Visual Focus 4: Nuremberg Laws Reichsgesetzblatt (1935)' });
     const q1 = await makeSourceQrHtml(bImg, { topicId: 'lesson_4_2', idSuffix: 'vf4-bdm', label: 'AUDIO', compact: true });
     return `
     <section class="page ${sideCls} cf-page" data-page="${pgNo}" data-kind="custom-focus" style="--c:${k.main};--w:${k.wash};--b:${k.border};">
       ${wngCfHead(k, 'VISUAL FOCUS 4 · KEY TOPIC 4 · 1933–1939', 'Daily Life &amp; Escalation of Persecution', 'Compare official Nazi aims against lived reality — ending strictly at September 1939.', 'VF 4', '1933–1939', lessonQrHtml)}
       <div class="c-body-wrap">
         ${wngCfEdge(k.main)}
-        <div class="c-inner wng-cf-inner" style="gap:15px;">
-          <div class="wng-vf4-top">
+        <div class="c-inner wng-cf-inner" style="gap:10px;">
+          <div class="wng-duo-photos">
             <figure class="wng-c-fig">
               <div class="wng-fig-slot" style="--c:${k.main};"><img src="${u1}" alt="BDM girls and Hitler Youth boys at a synchronised sports rally in Tübingen, July 1937"></div>
               <figcaption${q1 ? ' class="has-qr"' : ''}><div><b>BDM Sports Rally (4 Jul 1937):</b> Uniformed drills, teamwork &amp; state salutes trained girls for future motherhood and obedience.</div>${q1}</figcaption>
             </figure>
-            <figure class="wng-c-fig">
-              <div class="wng-fig-slot" style="--c:#5B2349;"><img src="${u2}" alt="Reichsgesetzblatt official printing of the two Nuremberg Race Laws, 15 September 1935"></div>
-              <figcaption><b>Nuremberg Laws (15 Sep 1935):</b> Official <i>Reichsgesetzblatt</i> text stripping Jewish Germans of citizenship and banning intermarriage.</figcaption>
-            </figure>
+            <div class="wng-doc-card" style="--c:#5B2349;--w:#FAF0F6;">
+              <div class="wng-dc-tag">WRITTEN SOURCE &middot; NUREMBERG RACE LAWS (15 SEP 1935)</div>
+              <p class="wng-dc-q">&ldquo;<b>Reich Citizenship Law:</b> Only a citizen of German or related blood may be a citizen of the Reich. Only a Reich citizen holds full political rights.&rdquo;</p>
+              <p class="wng-dc-q">&ldquo;<b>Blood Protection Law:</b> Marriages between Jews and citizens of German or related blood are forbidden.&rdquo;</p>
+              <div class="wng-dc-foot">Enacted in the <i>Reichsgesetzblatt</i> — legalised racial exclusion three years before <i>Kristallnacht</i>.</div>
+            </div>
           </div>
 
           <table class="wng-tbl">
@@ -604,9 +583,9 @@ async function renderWeimarCustomPage(slot, pgNo, h) {
           <div class="wng-esc-strip">
             <div class="wng-esc-hd">ESCALATION OF ANTI-JEWISH PERSECUTION (1933–1939) — FROM EXCLUSION TO STATE VIOLENCE</div>
             <div class="wng-esc-row">
-              <div><b>1 Apr 1933</b><span>Shop boycott &amp; civil service bans</span></div>
+              <div><b>1 &amp; 7 Apr 1933</b><span>Shop boycott &amp; civil service bans</span></div>
               <div><b>15 Sep 1935</b><span>Nuremberg Laws: citizenship lost</span></div>
-              <div><b>1936–38</b><span>Doctors, lawyers &amp; passport &lsquo;J&rsquo; bans</span></div>
+              <div><b>1936–38</b><span>Doctor/lawyer bans &amp; &ldquo;J&rdquo; passports</span></div>
               <div><b>9–10 Nov 1938</b><span><i>Kristallnacht</i>: 91+ killed, 30k arrested</span></div>
               <div><b>Late 1938–39</b><span>1bn RM fine &amp; forced emigration</span></div>
             </div>
@@ -614,7 +593,7 @@ async function renderWeimarCustomPage(slot, pgNo, h) {
 
           <div class="wng-stat-strip4">
             <div><b style="color:#3F4D36;">11.6 &rarr; 14.6m</b><span>Women in work (1933 to 1939)</span></div>
-            <div><b style="color:#1E4D6B;">~8.0 m</b><span>Youth members after Mar 1939 law</span></div>
+            <div><b style="color:#1E4D6B;">~8.0m</b><span>Youth members after Mar 1939 law</span></div>
             <div><b style="color:#8C5319;">49 hrs/wk</b><span>Avg. worker week (1939; 0 KdF cars)</span></div>
             <div><b style="color:#5B2349;">~300,000</b><span>Jewish Germans who fled by 1939</span></div>
           </div>
@@ -631,7 +610,7 @@ async function renderWeimarCustomPage(slot, pgNo, h) {
             <div class="wng-nc-k">&#9733; SOBER HISTORICAL WINDOW &middot; STOP AT SEPTEMBER 1939</div>
             <div class="wng-nc-b">Paper 3 examines <b>pre-war persecution (1933–39)</b> — legal exclusion, social isolation, forced emigration, and <i>Kristallnacht</i>. Do <b>not</b> jump ahead to wartime events (1939–45) in Paper 3 answers; keep every fact anchored precisely inside 1933–39.</div>
           </div>
-          ${wngCfFoot(pgNo, 'Visual Focus 4 &middot; &larr; Notes: KT 4.1–4.4 (pp. 26–30)', k.main)}
+          ${wngCfFoot(pgNo, 'Visual Focus 4 &middot; &larr; Notes: KT 4.1–4.4 (pp. 24–28)', k.main)}
         </div>
       </div>
     </section>`;
@@ -642,7 +621,7 @@ async function renderWeimarCustomPage(slot, pgNo, h) {
     const terms = [
       ['Dolchsto&szlig;legende', 'DOLKH-shtoss-leh-gen-deh', 'Stab-in-the-back myth claiming politicians betrayed an undefeated army in 1918.', 1],
       ['Diktat', 'DIK-taht', 'A harsh, forced treaty — nationalists’ label for the 1919 Treaty of Versailles.', 1],
-      ['Freikorps', 'FRY-korps', 'Armed ex-soldier right-wing units used against the Spartacists (1919) &amp; Kapp (1920).', 1],
+      ['Freikorps', 'FRY-korps', 'Armed ex-soldier right-wing units used to crush the Spartacists (1919), then led the Kapp Putsch (1920).', 1],
       ['Rentenmark', 'REN-ten-mark', 'Stresemann’s temporary Nov 1923 currency backed by land, halting hyperinflation.', 1],
       ['NSDAP', 'en-ess-day-ah-pay', 'National Socialist German Workers’ Party (Nazi Party), led by Hitler from 1921.', 2],
       ['Putsch', 'POOTSH', 'An attempted violent overthrow of government (Kapp 1920; Munich Nov 1923).', 2],
@@ -692,7 +671,7 @@ async function renderWeimarCustomPage(slot, pgNo, h) {
             <div style="text-align:left;padding:9px 10px;border-top-color:#5B2349;"><b style="font-size:12px;color:#5B2349;">SD (Security Service)</b><span style="margin-top:3px;line-height:1.32;">Heydrich&rsquo;s intelligence agency monitoring citizens &amp; party loyalty.</span></div>
             <div style="text-align:left;padding:9px 10px;border-top-color:#1E4D6B;"><b style="font-size:12px;color:#1E4D6B;">Gestapo</b><span style="margin-top:3px;line-height:1.32;">Secret state police (~30k–32k agents) relying on public informers.</span></div>
           </div>
-          ${wngCfFoot(pgNo, 'Reference Dossier &middot; Treaties p. 32 &middot; Who&rsquo;s Who pp. 34–35', P.navy)}
+          ${wngCfFoot(pgNo, 'Reference Dossier &middot; Treaties p. 30 &middot; Who&rsquo;s Who pp. 32–33', P.navy)}
         </div>
       </div>
     </section>`;
@@ -702,7 +681,7 @@ async function renderWeimarCustomPage(slot, pgNo, h) {
     const k = P.kt[2];
     return `
     <section class="page ${sideCls} cf-page" data-page="${pgNo}" data-kind="custom-focus" style="--c:${k.main};">
-      ${wngCfHead(k, 'VISUAL DATA SHEET · WEIMAR POLITICS &amp; ECONOMY', 'Key Elections &amp; Economic Turning Points', 'Exact figures to anchor your Paper 3 essays across 1919–1939 with Grade 8–9 precision.', 'DATA', '1924–1939')}
+      ${wngCfHead(k, 'VISUAL DATA SHEET · WEIMAR POLITICS &amp; ECONOMY', 'Key Elections &amp; Economic Turning Points', 'Exact figures to anchor your Paper 3 essays across 1923–1939 with Grade 8–9 precision.', 'DATA', '1923–1939')}
       <div class="c-body-wrap">
         ${wngCfEdge(k.main)}
         <div class="c-inner wng-cf-inner wng-p92-inner" style="gap:18px;">
@@ -738,7 +717,7 @@ async function renderWeimarCustomPage(slot, pgNo, h) {
             <div class="wng-nc-k">&#9733; EXAM PRECISION NOTE &middot; USE FIGURES NATURALLY</div>
             <div class="wng-nc-b">Compare two contrasting figures in one sentence: <i>&ldquo;In May 1928 the Nazis won only 2.6 per cent of the vote and twelve seats, whereas by July 1932, with nearly six million unemployed, they held 230 seats and 37.3 per cent.&rdquo;</i></div>
           </div>
-          ${wngCfFoot(pgNo, 'Visual Data Sheet &middot; See also Collapse Focus p. 19', k.main)}
+          ${wngCfFoot(pgNo, 'Visual Data Sheet &middot; See also Collapse Focus p. 17', k.main)}
         </div>
       </div>
     </section>`;
@@ -748,19 +727,19 @@ async function renderWeimarCustomPage(slot, pgNo, h) {
     const k = P.kt[4];
     return `
     <section class="page ${sideCls} cf-page" data-page="${pgNo}" data-kind="custom-focus" style="--c:${P.navy};">
-      ${wngCfHead({ main: P.navy }, 'EXAM SELF-MARKING GUIDE · ZERO BLANK LINES', 'Paper 3 Self-Check &amp; Spelling Reference', 'Mark your exercise-book attempts from pp. 79–80 calmly against the models on pp. 81–87.', 'CHECK', '52 MARKS')}
+      ${wngCfHead({ main: P.navy }, 'EXAM SELF-MARKING GUIDE · PAPER 3 (1HI0/31)', 'Paper 3 Self-Check &amp; Spelling Reference', 'Mark your exercise-book attempts from pp. 77–78 calmly against the models on pp. 79–85.', 'CHECK', '52 MARKS')}
       <div class="c-body-wrap">
         ${wngCfEdge(P.navy)}
-        <div class="c-inner wng-cf-inner" style="gap:18px;">
+        <div class="c-inner wng-cf-inner" style="gap:10.5px;">
           <table class="wng-tbl wng-chk-tbl">
             <thead><tr><th style="width:14%;">Question</th><th style="width:14%;">Target</th><th style="width:46%;">Tick Every Feature Present in Your Exercise-Book Answer</th><th style="width:26%;">Model Page to Compare</th></tr></thead>
             <tbody>
-              <tr><td><b>Q1</b></td><td>4 marks<br><small>~6 mins</small></td><td>&#9744; Inference 1 in own words + short Source A quote<br>&#9744; Inference 2 in own words + short Source A quote<br>&#9744; Zero outside knowledge or NOP provenance added</td><td>Compare with <b>p. 81</b><br><small>(55–90 words)</small></td></tr>
-              <tr><td><b>Q2(a) OR 2(b)</b></td><td>12 marks<br><small>~18 mins</small></td><td>&#9744; Answered <b>ONE</b> prompt only (never both)<br>&#9744; 3 separate PEEL paragraphs (includes 3rd aspect past 8/12)<br>&#9744; Opening &amp; closing sentences echo exact question words</td><td>Compare with <b>pp. 82–83</b><br><small>(250–310 words)</small></td></tr>
-              <tr><td><b>Q3(a)</b></td><td>8 marks<br><small>~14 mins</small></td><td>&#9744; Two balanced paragraphs: Source B, then Source C (no comparison)<br>&#9744; Content quote + accurate own knowledge for BOTH sources<br>&#9744; One specific NOP point actively explaining utility/limit</td><td>Compare with <b>p. 84</b><br><small>(210–265 words)</small></td></tr>
-              <tr><td><b>Q3(b)</b></td><td>4 marks<br><small>~6 mins</small></td><td>&#9744; Names the overall difference of view in your first sentence<br>&#9744; Brief matched quote from Interpretation 1 AND Interpretation 2<br>&#9744; Zero own knowledge and zero Sources B/C</td><td>Compare with <b>p. 85</b><br><small>(65–100 words)</small></td></tr>
-              <tr><td><b>Q3(c)</b></td><td>4 marks<br><small>~8 mins</small></td><td>&#9744; Explains why views differ through weight given to evidence<br>&#9744; Pairs Int 1 &harr; concrete detail in Source B or C<br>&#9744; Pairs Int 2 &harr; concrete detail in the other source</td><td>Compare with <b>p. 85</b><br><small>(70–105 words)</small></td></tr>
-              <tr><td><b>Q3(d)</b></td><td>16 + 4 SPaG<br><small>~30 mins</small></td><td>&#9744; Clear opening verdict carried through to final sentence<br>&#9744; Evaluates <b>BOTH</b> Int 2 &amp; Int 1 using exact dated context<br>&#9744; Explains <b>HOW</b> tone, phrasing or selection conveys each view<br>&#9744; Proofread specialist spellings &amp; punctuation (+4 SPaG)</td><td>Compare with <b>pp. 86–87</b><br><small>(350–430 words)</small></td></tr>
+              <tr><td><b>Q1</b></td><td>4 marks<br><small>~6 mins</small></td><td>&#9744; Inference 1 in own words + short Source A quote<br>&#9744; Inference 2 in own words + short Source A quote<br>&#9744; Zero outside knowledge or NOP provenance added</td><td>Compare with <b>p. 79</b><br><small>(55–90 words)</small></td></tr>
+              <tr><td><b>Q2(a) OR 2(b)</b></td><td>12 marks<br><small>~18 mins</small></td><td>&#9744; Answered <b>ONE</b> prompt only (never both)<br>&#9744; 3 separate PEEL paragraphs (includes 3rd aspect past 8/12)<br>&#9744; Opening &amp; closing sentences echo exact question words</td><td>Compare with <b>pp. 80–81</b><br><small>(250–310 words)</small></td></tr>
+              <tr><td><b>Q3(a)</b></td><td>8 marks<br><small>~14 mins</small></td><td>&#9744; Two balanced paragraphs: Source B, then Source C (no comparison)<br>&#9744; Content quote + accurate own knowledge for BOTH sources<br>&#9744; One specific NOP point actively explaining utility/limit</td><td>Compare with <b>p. 82</b><br><small>(210–265 words)</small></td></tr>
+              <tr><td><b>Q3(b)</b></td><td>4 marks<br><small>~6 mins</small></td><td>&#9744; Names the overall difference of view in your first sentence<br>&#9744; Brief matched quote from Interpretation 1 AND Interpretation 2<br>&#9744; Zero own knowledge and zero Sources B/C</td><td>Compare with <b>p. 83</b><br><small>(65–100 words)</small></td></tr>
+              <tr><td><b>Q3(c)</b></td><td>4 marks<br><small>~8 mins</small></td><td>&#9744; Explains why views differ through weight given to evidence<br>&#9744; Pairs Int 1 &harr; concrete detail in Source B or C<br>&#9744; Pairs Int 2 &harr; concrete detail in the other source</td><td>Compare with <b>p. 83</b><br><small>(70–105 words)</small></td></tr>
+              <tr><td><b>Q3(d)</b></td><td>16 + 4 SPaG<br><small>~30 mins</small></td><td>&#9744; Clear opening verdict carried through to final sentence<br>&#9744; Evaluates <b>BOTH</b> Int 2 &amp; Int 1 using exact dated context<br>&#9744; Explains <b>HOW</b> tone, phrasing or selection conveys each view<br>&#9744; Proofread specialist spellings &amp; punctuation (+4 SPaG)</td><td>Compare with <b>pp. 84–85</b><br><small>(350–430 words)</small></td></tr>
             </tbody>
           </table>
 
@@ -787,7 +766,7 @@ async function renderWeimarCustomPage(slot, pgNo, h) {
               </ul>
             </div>
             <div class="wng-c-blk" style="--c:#1E4D6B;--bg:#EEF5F9;">
-              <h3>How to Move From Level 3 to Level 4</h3>
+              <h3>How to Reach Top Marks</h3>
               <ul>
                 <li><b>Q2 (8/12 &rarr; 12/12):</b> Add a <b>3rd distinct aspect</b> beyond the two bullets and echo the stem twice per paragraph.</li>
                 <li><b>Q3(a) (5/8 &rarr; 8/8):</b> Tie NOP directly to <i>why</i> each source is typical or limited for this exact enquiry.</li>
@@ -799,9 +778,9 @@ async function renderWeimarCustomPage(slot, pgNo, h) {
 
           <div class="wng-navy-callout">
             <div class="wng-nc-k">&#9733; PAPER 3 FINAL LOG &middot; EXERCISE-BOOK ATTEMPT</div>
-            <div class="wng-nc-b">Compare your timed attempt against the colour-coded models on <b>pp. 81–87</b>. Underline one missing skill in green pen (e.g., <i>&ldquo;add 3rd aspect in Q2&rdquo;</i> or <i>&ldquo;name tone/emphasis in Q3d&rdquo;</i>) and repeat that single question next week inside <b>historystep.co.uk/?unit=weimar_nazi_germany</b>.</div>
+            <div class="wng-nc-b">Compare your timed attempt against the colour-coded models on <b>pp. 79–85</b>. Underline one missing skill in green pen (e.g., <i>&ldquo;add 3rd aspect in Q2&rdquo;</i> or <i>&ldquo;name tone/emphasis in Q3d&rdquo;</i>) and repeat that single question next week inside <b>historystep.co.uk/?unit=weimar_nazi_germany</b>.</div>
           </div>
-          ${wngCfFoot(pgNo, 'Self-Check Guide &middot; Paper 3 Exam Masterclass pp. 78–87', P.navy)}
+          ${wngCfFoot(pgNo, 'Self-Check Guide &middot; Paper 3 Exam Masterclass pp. 76–85', P.navy)}
         </div>
       </div>
     </section>`;
@@ -961,7 +940,7 @@ async function renderWeimarExamPages({ esc, runningChrome, P, CFG, L, edgeStripH
           <div class="wng-ps-hd">3-STEP EXERCISE-BOOK PLAN FOR Q2 (12 MARKS &middot; ~18 MINS) &mdash; NO BLANK LINES PRINTED HERE</div>
           <div class="wng-ps-grid">
             <div><b>1. Pick ONE Choice (1 min)</b><span>Read Q2(a) and Q2(b) once; circle the prompt where you recall <b>three</b> clear dated aspects.</span></div>
-            <div><b>2. Add a 3rd Aspect (2 mins)</b><span>Jot Bullet 1 + Bullet 2 + <b>1 own-knowledge factor</b> in your margin to unlock Level 4 (9–12/12).</span></div>
+            <div><b>2. Add a 3rd Aspect (2 mins)</b><span>Jot Bullet 1 + Bullet 2 + <b>1 own-knowledge factor</b> in your margin to unlock Level 4 (10–12/12).</span></div>
             <div><b>3. Write 3 PEEL Links (15 mins)</b><span>Open and close each paragraph with the exact stem words; skip any separate conclusion.</span></div>
           </div>
         </div>
@@ -990,24 +969,24 @@ async function renderWeimarExamPages({ esc, runningChrome, P, CFG, L, edgeStripH
         <div class="vh-q">Read both sources and both interpretations carefully — then attempt Q3(a)–(d) in your exercise book (58 minutes).</div>
       </div>
       <div class="vh-hub">
-        <div class="vh-num-pill"><b>SEC B</b><span>36+4M</span></div>
+        <div class="vh-num-pill"><b>SEC B</b><span>32+4M</span></div>
       </div>
     </header>
     <div class="c-body-wrap">
       ${edgeStripHtml(P.kt[4].main)}
-      <div class="c-inner wng-ex-inner" style="gap:9px;">
+      <div class="c-inner wng-ex-inner" style="gap:11px;">
         <div class="wng-sec-lbl" style="color:${P.kt[4].main};">Sources B &amp; C &mdash; For Use With Questions 3(a) and 3(c)</div>
         <div class="wng-duo-stim">
-          <figure class="wng-src-card ex-stim-fig" style="--c:${P.kt[4].main};margin:0;padding:8px 10px;">
+          <figure class="wng-src-card ex-stim-fig" style="--c:${P.kt[4].main};margin:0;padding:10px 12px;">
             <div class="wng-src-tag">SOURCE B &middot; CONTEMPORARY PHOTOGRAPH</div>
             <div class="wng-src-prov">Hitler Youth members departing T&uuml;bingen railway station with rucksacks and bedrolls for spring camp, 23 March 1937.</div>
             <div class="wng-stim-img-wrap"><img src="${srcBUri}" alt="Hitler Youth boys marching beside a steam train with rucksacks for spring camp in March 1937"></div>
-            ${srcBQr ? `<div style="display:flex;justify-content:flex-end;margin-top:3px;">${srcBQr}</div>` : ''}
+            ${srcBQr ? `<div style="display:flex;justify-content:flex-end;margin-top:4px;">${srcBQr}</div>` : ''}
           </figure>
-          <div class="wng-src-card" style="--c:${P.kt[3].main};padding:9px 11px;display:flex;flex-direction:column;justify-content:center;">
+          <div class="wng-src-card" style="--c:${P.kt[3].main};padding:10px 13px;display:flex;flex-direction:column;justify-content:flex-start;">
             <div class="wng-src-tag" style="color:${P.kt[3].main};">SOURCE C &middot; OFFICIAL STATUTE</div>
             <div class="wng-src-prov">Adapted from the Law on the Hitler Youth, issued by Hitler’s government and published in the Reich Law Gazette, 1 December 1936.</div>
-            <blockquote>&ldquo;The future of the German people depends upon its youth. The entire German youth within the Reich is therefore organised inside the Hitler Youth. German youth is to be educated not only inside the family and the school, but also physically, intellectually, and morally in the spirit of National Socialism, for service to the people and the national community.&rdquo;</blockquote>
+            <blockquote style="font-size:11.6px;line-height:1.58;margin-top:8px;">&ldquo;The future of the German people depends upon its youth. The entire German youth within the Reich is therefore organised inside the Hitler Youth. German youth is to be educated not only inside the family and the school, but also physically, intellectually, and morally in the spirit of National Socialism, for service to the people and the national community.&rdquo;</blockquote>
           </div>
         </div>
 
@@ -1027,7 +1006,7 @@ async function renderWeimarExamPages({ esc, runningChrome, P, CFG, L, edgeStripH
           <div class="wng-q3-row"><b>Q3(a)</b><div><span>How useful are Sources B and C for an enquiry into <b>Nazi policies towards the young in the years 1933–39</b>? Explain using Sources B and C and your own knowledge.</span><small>Target: 2 separate paragraphs &middot; Content + Own Knowledge + Active NOP &middot; ~14 mins</small></div><em>[8] &middot; p. ${pQ3a}</em></div>
           <div class="wng-q3-row"><b>Q3(b)</b><div><span>Study Interpretations 1 and 2. They give different views about <b>Nazi policies towards the young in the years 1933–39</b>. What is the main difference between these views?</span><small>Target: State overarching clash + 1 quote from each view &middot; Zero own knowledge &middot; ~6 mins</small></div><em>[4] &middot; p. ${pQ3bc}</em></div>
           <div class="wng-q3-row"><b>Q3(c)</b><div><span>Suggest one reason why Interpretations 1 and 2 give different views about <b>Nazi policies towards the young in the years 1933–39</b>. You may use Sources B and C to help.</span><small>Target: Pair Int 1 &harr; Source C and Int 2 &harr; Source B with exact quotes &middot; ~8 mins</small></div><em>[4] &middot; p. ${pQ3bc}</em></div>
-          <div class="wng-q3-row"><b>Q3(d)</b><div><span><b>How far do you agree with Interpretation 2</b> about Nazi policies towards the young in the years 1933–39? Explain using both interpretations and your own knowledge.</span><small>Target: Verdict + BOTH views + HOW tone/selection conveys each + +4 SPaG proofread &middot; ~30 mins</small></div><em>[16+4] &middot; pp. ${pQ3d1}–${pQ3d2}</em></div>
+          <div class="wng-q3-row"><b>Q3(d)</b><div><span><b>How far do you agree with Interpretation 2</b> about Nazi policies towards the young in the years 1933–39? Explain using both interpretations and your own knowledge.</span><small>Target: Verdict + BOTH views + HOW tone/selection conveys each &middot; +4 SPaG proofread &middot; ~30 mins</small></div><em>[16+4] &middot; pp. ${pQ3d1}–${pQ3d2}</em></div>
         </div>
 
         <div class="wng-ex-note" style="padding:8px 12px;font-size:8.6px;">
@@ -1057,14 +1036,14 @@ async function renderWeimarExamPages({ esc, runningChrome, P, CFG, L, edgeStripH
     <div class="c-body-wrap">
       ${edgeStripHtml(P.kt[1].main)}
       <div class="c-inner wng-mod-inner">
-        ${HL_LEGEND_4([['b', 'Own-Word Inference (1m)'], ['y', 'Exact Source A Quote (1m)'], ['p', 'What Not To Do']])}
+        ${HL_LEGEND_4([['b', 'Own-Word Inference (1m)'], ['y', 'Exact Source A Quote (1m)']])}
 
         <div class="wng-src-mini">
           <div class="wng-src-tag" style="color:#1E4D6B;">SOURCE A REPRINT (FROM P. ${pSecA}) &mdash; STRESEMANN SPEECH, NOVEMBER 1925</div>
           <p>&ldquo;Through the Locarno treaties, Germany has returned to the table of European powers as an equal partner rather than a defeated outcast. For the first time since the war, foreign garrisons have begun leaving the Rhineland on a fixed timetable, and our western borders are guaranteed by Britain and Italy. Alongside renewed American loans supporting German factories and railways, this agreement gives our Republic the breathing space required to rebuild trade and confidence at home.&rdquo;</p>
         </div>
 
-        <div class="wm-layout">
+        <div class="wm-layout" style="flex:0 0 auto;">
           <div class="wm-prose">
             <div class="wm-sec-tag">INFERENCE 1 &nbsp;&middot;&nbsp; AWARDED 2 / 2 MARKS</div>
             <p><span class="wm-lbl-in">What I can infer:</span> <mark class="hl-b">Germany had begun to regain international respect from former wartime enemies by late 1925.</mark></p>
@@ -1075,23 +1054,12 @@ async function renderWeimarExamPages({ esc, runningChrome, P, CFG, L, edgeStripH
             <div class="wm-sec-tag">INFERENCE 2 &nbsp;&middot;&nbsp; AWARDED 2 / 2 MARKS</div>
             <p><span class="wm-lbl-in">What I can infer:</span> <mark class="hl-b">Weimar&rsquo;s economic recovery depended heavily on support coming from the United States.</mark></p>
             <p><span class="wm-lbl-in">Details in the source that tell me this:</span> The speech refers to <mark class="hl-y">&ldquo;renewed American loans supporting German factories and railways&rdquo;</mark> to rebuild trade and confidence.</p>
-
-            <div class="wng-q1-contrast">
-              <div class="wng-q1c-hd">COPY VS INFER &mdash; QUICK CONTRAST (NEVER LOSE EASY MARKS)</div>
-              <table class="wng-tbl">
-                <thead><tr><th style="width:18%;">Score</th><th style="width:41%;">What Weak Answers Write</th><th>Why Examiners Reward Our Model</th></tr></thead>
-                <tbody>
-                  <tr><td><b style="color:#991B1B;">0 / 2 Marks</b></td><td>&ldquo;Foreign garrisons have begun leaving the Rhineland.&rdquo; (Copies text directly.)</td><td>Translates wording into a <i>fresh conclusion</i>: &ldquo;regain international respect.&rdquo;</td></tr>
-                  <tr><td><b style="color:#991B1B;">0 / 2 Marks</b></td><td>&ldquo;The Dawes Plan brought 800m marks in 1924.&rdquo; (Own knowledge, not in text.)</td><td>Anchors inference tightly inside Source A&rsquo;s own words on US loans.</td></tr>
-                </tbody>
-              </table>
-            </div>
           </div>
 
           <aside class="wm-rail">
             <div class="wm-call" style="--cc:#1E4D6B;--cw:#EEF5F9;">
               <b>Inference = Step Beyond</b>
-              <p>Each blue line translates Stresemann&rsquo;s words into a fresh conclusion in your <i>own</i> phrasing — &ldquo;regain respect&rdquo; and &ldquo;depended heavily on the United States.&rdquo;</p>
+              <p>Each blue line translates Stresemann&rsquo;s words into a fresh conclusion in your <i>own</i> phrasing — &ldquo;regain respect&rdquo; and &ldquo;depended heavily on the United States&rdquo;.</p>
             </div>
             <div class="wm-call" style="--cc:#8C5319;--cw:#FDF5EC;">
               <b>Short, Exact Quotes</b>
@@ -1102,6 +1070,17 @@ async function renderWeimarExamPages({ esc, runningChrome, P, CFG, L, edgeStripH
               <p>Writing &ldquo;foreign garrisons left the Rhineland&rdquo; copies the text word-for-word without inferring. Adding Dawes Plan dates from memory earns <b>0 marks</b> on Q1.</p>
             </div>
           </aside>
+        </div>
+
+        <div class="wng-q1-contrast" style="margin-top:4px;">
+          <div class="wng-q1c-hd">COPY VS INFER &mdash; FULL-WIDTH CONTRAST (NEVER LOSE EASY MARKS)</div>
+          <table class="wng-tbl">
+            <thead><tr><th style="width:14%;">Score</th><th style="width:43%;">What Weak Answers Write (0 Marks)</th><th>Why Examiners Reward Our Model (2 / 2 Each)</th></tr></thead>
+            <tbody>
+              <tr><td><b style="color:#991B1B;">0 / 2 Marks</b></td><td>&ldquo;Foreign garrisons have begun leaving the Rhineland.&rdquo; (Copies Source A directly without inferring.)</td><td>Translates wording into a <i>fresh conclusion</i>: &ldquo;regain international respect&rdquo;.</td></tr>
+              <tr><td><b style="color:#991B1B;">0 / 2 Marks</b></td><td>&ldquo;The Dawes Plan brought 800m marks in 1924.&rdquo; (Own knowledge not printed inside Source A.)</td><td>Anchors inference strictly inside Source A&rsquo;s own words on American loans.</td></tr>
+            </tbody>
+          </table>
         </div>
 
         <div class="wng-ex-note wng-ex-note-lt" style="background:#EEF5F9;border-left-color:#1E4D6B;color:#14233C;">
@@ -1139,7 +1118,7 @@ async function renderWeimarExamPages({ esc, runningChrome, P, CFG, L, edgeStripH
 
             <p><mark class="hl-b">A second reason the Weimar Constitution created weaknesses was Article 48.</mark> This clause allowed the Reich President to suspend civil rights and pass emergency decrees without asking the Reichstag in times of crisis. Although intended as a safety valve, <mark class="hl-y">President Ebert used Article 48 136 times between 1919 and 1925 to handle strikes, uprisings, and hyperinflation.</mark> <mark class="hl-g">Each emergency decree taught voters that parliamentary debate could be bypassed whenever trouble struck. Therefore, Article 48 weakened the Republic because it created a legal shortcut for authoritarian rule that later politicians could exploit.</mark></p>
 
-            <p><mark class="hl-p">A third reason the Constitution weakened the Republic was that it left conservative Kaiser-era elites untouched inside the courts, civil service, and army.</mark> Following the <mark class="hl-y">Ebert–Groener Pact of November 1918, senior judges and officers kept their jobs in return for loyalty against left-wing revolt.</mark> <mark class="hl-g">When right-wing plotters struck during the Kapp Putsch or Hitler&rsquo;s Munich Putsch in 1923, judges often handed down lenient sentences, whereas left-wing rebels faced harsh punishment. Therefore, protecting these undemocratic institutions weakened faith in equal justice across the Weimar Republic.</mark></p>
+            <p><mark class="hl-p">A third reason the Constitution weakened the Republic was that it left conservative Kaiser-era elites untouched inside the courts, civil service, and army.</mark> Following the <mark class="hl-y">Ebert–Groener Pact of November 1918, army officers kept their posts in return for loyalty against left-wing revolt, while imperial judges and civil servants also remained untouched.</mark> <mark class="hl-g">When right-wing plotters struck during the Kapp Putsch or Hitler&rsquo;s Munich Putsch in 1923, judges often handed down lenient sentences, whereas left-wing rebels faced harsh punishment. Therefore, protecting these undemocratic institutions weakened faith in equal justice across the Weimar Republic.</mark></p>
           </div>
 
           <aside class="wm-rail">
@@ -1152,7 +1131,7 @@ async function renderWeimarExamPages({ esc, runningChrome, P, CFG, L, edgeStripH
               <p><i>9 governments (1919–23)</i>, <i>136 Article 48 decrees</i>, and <i>Ebert–Groener Pact (Nov 1918)</i> prove mastery without clutter.</p>
             </div>
             <div class="wm-call" style="--cc:#5B2349;--cw:#FAF0F6;">
-              <b>Unlocks Level 4 (9–12/12)</b>
+              <b>Unlocks Level 4 (10–12/12)</b>
               <p>Stopping at the 2 printed bullets (PR &amp; Article 48) caps you at <b>8/12</b>. Paragraph 3 adds an own-knowledge aspect: old elites.</p>
             </div>
             <div class="wm-call" style="--cc:#3F4D36;--cw:#F3F6F0;">
@@ -1197,7 +1176,7 @@ async function renderWeimarExamPages({ esc, runningChrome, P, CFG, L, edgeStripH
 
             <p><mark class="hl-b">A second reason Nazi support remained limited was the party ban and leadership divisions following the failed Munich Putsch.</mark> After November 1923, <mark class="hl-y">Hitler served nine months in Landsberg Prison while the party was banned until February 1925.</mark> During his absence, northern Nazis like Gregor Strasser pushed socialist policies aimed at workers, clashing with southern nationalists who favoured traditional business allies. <mark class="hl-g">Although Hitler healed this split at the Bamberg Conference in February 1926 and built local branches called Gaue, reorganising took years and left the movement weak outside Bavaria. Therefore, bans and internal divisions limited Nazi support throughout the mid-1920s.</mark></p>
 
-            <p><mark class="hl-p">A third reason support stayed low was Stresemann&rsquo;s foreign-policy success, which calmed nationalist anger across Germany.</mark> By signing the <mark class="hl-y">Locarno Pact in 1925, joining the League of Nations in 1926, and signing the Kellogg–Briand Pact in 1928, Germany regained international respect</mark> and watched foreign troops withdraw from parts of the Rhineland. <mark class="hl-g">As Germany appeared treated as an equal power once again, fewer voters felt drawn to violent attacks on the Treaty of Versailles. Therefore, diplomatic recovery further limited support for the Nazi Party before the Wall Street Crash.</mark></p>
+            <p><mark class="hl-p">A third reason support stayed low was Stresemann&rsquo;s foreign-policy success, which calmed nationalist anger across Germany.</mark> By signing the <mark class="hl-y">Locarno Pact in 1925, joining the League of Nations in 1926, and signing the Kellogg–Briand Pact in 1928, Germany regained international respect</mark> and watched foreign troops withdraw from parts of the Rhineland. <mark class="hl-g">As Germany appeared to be treated as an equal power once again, fewer voters felt drawn to violent attacks on the Treaty of Versailles. Therefore, diplomatic recovery further limited support for the Nazi Party before the Wall Street Crash.</mark></p>
           </div>
 
           <aside class="wm-rail">
@@ -1257,16 +1236,16 @@ async function renderWeimarExamPages({ esc, runningChrome, P, CFG, L, edgeStripH
             <div class="wm-divider"></div>
 
             <div class="wm-sec-tag">SOURCE C &nbsp;&middot;&nbsp; DECEMBER 1936 LAW ON THE HITLER YOUTH</div>
-            <p><mark class="hl-g">Source C is equally useful for revealing how the regime turned youth membership into a legal state duty.</mark> <mark class="hl-b">It declares that &ldquo;the entire German youth within the Reich is therefore organised inside the Hitler Youth&rdquo; and educated &ldquo;in the spirit of National Socialism.&rdquo;</mark> In practice, <mark class="hl-y">this decree paved the way for the March 1939 law forcing nearly eight million young Germans to join, alongside rewritten school lessons controlled by the Nazi Teachers&rsquo; League.</mark> <mark class="hl-p">As an official statute printed in the Reich Law Gazette, its purpose was to command national obedience rather than show whether teenagers truly accepted Nazi ideas, since groups like the Edelweiss Pirates and Swing Youth still defied patrols.</mark> <mark class="hl-g">Nevertheless, it provides reliable proof of the regime&rsquo;s total ambition over young minds.</mark></p>
+            <p><mark class="hl-g">Source C is equally useful for revealing how the regime turned youth membership into a legal state duty.</mark> <mark class="hl-b">It declares that &ldquo;the entire German youth within the Reich is therefore organised inside the Hitler Youth&rdquo; and educated &ldquo;in the spirit of National Socialism&rdquo;.</mark> In practice, <mark class="hl-y">this decree paved the way for the March 1939 law forcing nearly eight million young Germans to join, alongside rewritten school lessons controlled by the Nazi Teachers&rsquo; League.</mark> <mark class="hl-p">As an official statute printed in the Reich Law Gazette, its purpose was to command national obedience rather than show whether teenagers truly accepted Nazi ideas, since groups like the Edelweiss Pirates and Swing Youth still defied patrols.</mark> <mark class="hl-g">Nevertheless, it provides reliable proof of the regime&rsquo;s total ambition over young minds.</mark></p>
           </div>
 
           <aside class="wm-rail">
             <div class="wm-call" style="--cc:#1E4D6B;--cw:#EEF5F9;">
               <b>Zero Comparison!</b>
-              <p>Q3(a) never asks which source is &ldquo;better.&rdquo; Judge Source B and Source C in two clean, balanced paragraphs — skip any overall comparison.</p>
+              <p>Q3(a) never asks which source is &ldquo;better&rdquo;. Judge Source B and Source C in two clean, balanced paragraphs — skip any overall comparison.</p>
             </div>
             <div class="wm-call" style="--cc:#8C5319;--cw:#FDF5EC;">
-              <b>Qualitative Context</b>
+              <b>Contextual Knowledge</b>
               <p>Own knowledge tests whether each source is <i>typical</i> — e.g., 3.5m members (1934), 8m by 1939, BDM, and rebellious youth.</p>
             </div>
             <div class="wm-call" style="--cc:#5B2349;--cw:#FAF0F6;">
@@ -1281,7 +1260,7 @@ async function renderWeimarExamPages({ esc, runningChrome, P, CFG, L, edgeStripH
         </div>
 
         <div class="wng-ex-note wng-ex-note-lt" style="background:#FAF0F6;border-left-color:#5B2349;color:#14233C;">
-          <b style="color:#5B2349;">Common Cap to Avoid (246 words):</b> Never write <i>&ldquo;Source C is biased because Hitler wrote it, so it is useless.&rdquo;</i> Every official decree is valuable evidence of what the state aimed to enforce.
+          <b style="color:#5B2349;">Model Word Count: 246 words &middot; Common Cap to Avoid:</b> Never write <i>&ldquo;Source C is biased because Hitler wrote it, so it is useless.&rdquo;</i> Every official decree is valuable evidence of what the state aimed to enforce.
         </div>
         ${c84.ftr}
       </div>
@@ -1307,23 +1286,23 @@ async function renderWeimarExamPages({ esc, runningChrome, P, CFG, L, edgeStripH
     <div class="c-body-wrap">
       ${edgeStripHtml(P.kt[3].main)}
       <div class="c-inner wng-mod-inner" style="gap:10px;">
-        ${HL_LEGEND_4([['b', 'Overall Difference (3b)'], ['y', 'Matched View Quotes'], ['p', 'Source Weight Link (3c)'], ['g', 'Zero-Trap Discipline']])}
+        ${HL_LEGEND_4([['b', 'Overall Difference (3b)'], ['y', 'Matched View Quotes'], ['p', 'Source Weight Link (3c)'], ['g', 'Causal Link Back (3c)']])}
 
         <div class="wm-layout">
           <div class="wm-prose">
             <div class="wm-sec-tag">Q3(b) &nbsp;&middot;&nbsp; MAIN DIFFERENCE BETWEEN VIEWS [4/4 MARKS &middot; ~6 MINS]</div>
-            <p><mark class="hl-b">The main difference between the interpretations is whether Nazi youth policy relied mainly on strict compulsion and indoctrination or on appealing activities that attracted willing members.</mark> Interpretation 1 argues young people faced <mark class="hl-y">&ldquo;rigid compulsion and ideological control,&rdquo;</mark> claiming they were <mark class="hl-y">&ldquo;drilled relentlessly to obey orders.&rdquo;</mark> In contrast, Interpretation 2 argues Nazi groups succeeded because they offered <mark class="hl-y">&ldquo;excitement, friendship, and a sense of belonging,&rdquo;</mark> meaning many teenagers <mark class="hl-y">&ldquo;joined eagerly&rdquo;</mark> before membership became compulsory in 1939.</p>
+            <p><mark class="hl-b">The main difference between the interpretations is whether Nazi youth policy relied mainly on strict compulsion and indoctrination or on appealing activities that attracted willing members.</mark> Interpretation 1 argues young people faced <mark class="hl-y">&ldquo;rigid compulsion and ideological control&rdquo;,</mark> claiming they were <mark class="hl-y">&ldquo;drilled relentlessly to obey orders&rdquo;.</mark> In contrast, Interpretation 2 argues Nazi groups succeeded because they offered <mark class="hl-y">&ldquo;excitement, friendship, and a sense of belonging&rdquo;,</mark> meaning many teenagers <mark class="hl-y">&ldquo;joined eagerly&rdquo;</mark> before membership became compulsory in 1939.</p>
 
             <div class="wm-divider"></div>
 
             <div class="wm-sec-tag">Q3(c) &nbsp;&middot;&nbsp; WHY THE INTERPRETATIONS DIFFER [4/4 MARKS &middot; ~8 MINS]</div>
-            <p><mark class="hl-p">One reason Interpretations 1 and 2 give different views is that each summary gives weight to different contemporary sources.</mark> Interpretation 1 stresses forced ranks and state ideology, which matches <mark class="hl-p">Source C, the December 1936 Law ordering that &ldquo;the entire German youth within the Reich&rdquo; be educated &ldquo;in the spirit of National Socialism.&rdquo;</mark> By contrast, Interpretation 2 highlights camping trips and friendship, which matches <mark class="hl-p">Source B, the March 1937 photograph of boys travelling by train with rucksacks and bedrolls for spring camp.</mark> <mark class="hl-g">Drawing on different evidence produced opposing views of youth policy.</mark></p>
+            <p><mark class="hl-p">One reason Interpretations 1 and 2 give different views is that each interpretation gives weight to different contemporary sources.</mark> Interpretation 1 stresses forced ranks and state ideology, which matches <mark class="hl-p">Source C, the December 1936 Law ordering that &ldquo;the entire German youth within the Reich&rdquo; be educated &ldquo;in the spirit of National Socialism&rdquo;.</mark> By contrast, Interpretation 2 highlights camping trips and friendship, which matches <mark class="hl-p">Source B, the March 1937 photograph of boys travelling by train with rucksacks and bedrolls for spring camp.</mark> <mark class="hl-g">Drawing on different evidence produced opposing views of youth policy.</mark></p>
           </div>
 
           <aside class="wm-rail">
             <div class="wm-call" style="--cc:#1E4D6B;--cw:#EEF5F9;">
               <b>Q3(b) = 1 Sharp Contrast</b>
-              <p>Define the core clash in sentence 1 — never just say &ldquo;positive vs negative.&rdquo; Zero outside facts or Sources B/C needed.</p>
+              <p>Define the core clash in sentence 1 — never just say &ldquo;positive vs negative&rdquo;. Zero outside facts or Sources B/C needed.</p>
             </div>
             <div class="wm-call" style="--cc:#5B2349;--cw:#FAF0F6;">
               <b>Q3(c) = Quote-to-Source Pair</b>
@@ -1380,7 +1359,7 @@ async function renderWeimarExamPages({ esc, runningChrome, P, CFG, L, edgeStripH
 
           <aside class="wm-rail">
             <div class="wm-call" style="--cc:#1E4D6B;--cw:#EEF5F9;">
-              <b>Clear Day-1 Judgement</b>
+              <b>Clear Opening Judgement</b>
               <p>State your balanced &ldquo;how far&rdquo; verdict in sentence 1, anchored to a clear criterion: <i>early attraction vs lasting control</i>.</p>
             </div>
             <div class="wm-call" style="--cc:#5B2349;--cw:#FAF0F6;">
@@ -1390,6 +1369,10 @@ async function renderWeimarExamPages({ esc, runningChrome, P, CFG, L, edgeStripH
             <div class="wm-call" style="--cc:#8C5319;--cw:#FDF5EC;">
               <b>Source Detail + Context</b>
               <p>Brief factual details from Source B blend naturally into own knowledge (3.5m members, 1934, BDM) — without turning Q3(d) into a NOP critique.</p>
+            </div>
+            <div class="wm-call" style="--cc:#3F4D36;--cw:#F3F6F0;">
+              <b>Tests the Counter-Limit</b>
+              <p>The green closing line proves critical balance by showing <i>why</i> Interpretation 2&rsquo;s upbeat case weakens after 1936 as drills replaced fun.</p>
             </div>
           </aside>
         </div>
@@ -1421,35 +1404,54 @@ async function renderWeimarExamPages({ esc, runningChrome, P, CFG, L, edgeStripH
     <div class="c-body-wrap">
       ${edgeStripHtml(P.kt[4].main)}
       <div class="c-inner wng-mod-inner" style="gap:9px;">
-        <div class="wm-layout">
-          <div class="wm-prose wm-prose-essay">
+        <div class="wm-p85-grid">
+          <div class="wm-prose wm-prose-essay wm-p85-cell">
             <div class="wm-sec-tag">EVALUATING INTERPRETATION 1 (COUNTER-VIEW)</div>
-            <p>In contrast, Interpretation 1 places force and indoctrination at the heart of Nazi policy. <mark class="hl-p">Its stark, forceful tone in phrases like &ldquo;rigid compulsion,&rdquo; &ldquo;crush independent thought,&rdquo; and &ldquo;drilled relentlessly&rdquo; focuses firmly on laws and classrooms rather than leisure.</mark> Strong evidence backs this darker picture. <mark class="hl-y">As Source C records in December 1936, the Hitler Youth Law sought to place all German youth inside state ranks, and a March 1939 decree made membership legally compulsory, pushing numbers close to eight million. At the same time, around ninety-seven per cent of teachers joined the Nazi Teachers&rsquo; League, while biology taught racial theories, history glorified German defeat and rebirth, and physical education rose sharply to prepare boys for military service.</mark> <mark class="hl-g">However, Interpretation 1 goes slightly too far by implying total obedience, because working-class Edelweiss Pirates mocked patrols and middle-class Swing Youth played banned American jazz in defiance of the regime.</mark></p>
+            <p>In contrast, Interpretation 1 places force and indoctrination at the heart of Nazi policy. <mark class="hl-p">Its stark, forceful tone in phrases like &ldquo;rigid compulsion&rdquo;, &ldquo;crush independent thought&rdquo;, and &ldquo;drilled relentlessly&rdquo; focuses firmly on laws and classrooms rather than leisure.</mark></p>
+          </div>
+          <div class="wm-call" style="--cc:#5B2349;--cw:#FAF0F6;">
+            <b>Balanced HOW Analysis</b>
+            <p>Quotes Interpretation 1&rsquo;s stark wording (&ldquo;rigid compulsion&rdquo;, &ldquo;crush independent thought&rdquo;) directly against Interpretation 2&rsquo;s upbeat tone.</p>
+          </div>
 
-            <div class="wm-divider"></div>
+          <div class="wm-prose wm-prose-essay wm-p85-cell">
+            <p>Strong evidence backs this darker picture. <mark class="hl-y">As Source C records in December 1936, the Hitler Youth Law sought to place all German youth inside state ranks, and a March 1939 decree made membership legally compulsory, pushing numbers close to eight million. At the same time, around ninety-seven per cent of teachers joined the Nazi Teachers&rsquo; League, while biology taught racial theories, history taught resentment of the 1918 defeat and glorified Germany&rsquo;s military past and rebirth, and physical education rose sharply to prepare boys for military service.</mark></p>
+          </div>
+          <div class="wm-call" style="--cc:#8C5319;--cw:#FDF5EC;">
+            <b>Education + Youth Breadth</b>
+            <p>Covers <i>both</i> youth groups (Dec 1936, Mar 1939, ~8m) <i>and</i> schooling (97% Nazi Teachers&rsquo; League, biology, history, PE).</p>
+          </div>
 
+          <div class="wm-prose wm-prose-essay wm-p85-cell">
+            <p><mark class="hl-g">However, Interpretation 1 goes slightly too far by implying total obedience, because working-class Edelweiss Pirates mocked patrols and middle-class Swing Youth played banned American jazz in defiance of the regime.</mark></p>
+          </div>
+          <div class="wm-call" style="--cc:#3F4D36;--cw:#F3F6F0;">
+            <b>Tests Int 1&rsquo;s Limit Too</b>
+            <p>Adding Edelweiss Pirates &amp; Swing Youth proves neither interpretation is treated as 100% absolute.</p>
+          </div>
+
+          <div class="wm-prose wm-prose-essay wm-p85-cell wm-p85-verdict">
             <div class="wm-sec-tag">FINAL SUSTAINED VERDICT</div>
             <p><mark class="hl-b">Overall, I only partly agree with Interpretation 2. Appealing activities certainly opened the door for Nazi youth groups in the mid-1930s, explaining why millions joined willingly before 1939. Yet Interpretation 1 better explains the lasting grip of Nazi youth policy, because compulsory laws, banned rival clubs, and indoctrinated schooling ensured young Germans stayed under regime control even when the fun disappeared.</mark></p>
           </div>
+          <div class="wm-call" style="--cc:#1E4D6B;--cw:#EEF5F9;">
+            <b>Sustained Verdict</b>
+            <p>Echoes the opening criterion (<i>opening the door vs lasting grip</i>) — locking in full Level 4 judgement right through the final sentence.</p>
+          </div>
+        </div>
 
-          <aside class="wm-rail">
-            <div class="wm-call" style="--cc:#5B2349;--cw:#FAF0F6;">
-              <b>Balanced HOW Analysis</b>
-              <p>Quotes Interpretation 1&rsquo;s stark wording (&ldquo;rigid compulsion&rdquo;, &ldquo;crush independent thought&rdquo;) directly against Interpretation 2&rsquo;s upbeat tone.</p>
-            </div>
-            <div class="wm-call" style="--cc:#8C5319;--cw:#FDF5EC;">
-              <b>Education + Youth Breadth</b>
-              <p>Covers <i>both</i> youth groups (Dec 1936, Mar 1939, ~8m) <i>and</i> schooling (97% Nazi Teachers&rsquo; League, biology, history, PE).</p>
-            </div>
-            <div class="wm-call" style="--cc:#3F4D36;--cw:#F3F6F0;">
-              <b>Tests Int 1&rsquo;s Limit Too</b>
-              <p>Adding Edelweiss Pirates &amp; Swing Youth proves neither interpretation is treated as 100% absolute.</p>
-            </div>
-          </aside>
+        <div class="wng-l4-check">
+          <div class="wng-l4-hd">LEVEL 4 Q3(d) SELF-CHECK (15–16 / 16 CONTENT MARKS)</div>
+          <div class="wng-l4-row">
+            <span>&#9745; Balanced &ldquo;how far&rdquo; verdict stated first &amp; echoed last</span>
+            <span>&#9745; Evaluates <b>both</b> Int 2 &amp; Int 1 with dated own knowledge</span>
+            <span>&#9745; Explains <b>HOW</b> tone &amp; selection shape each view</span>
+            <span>&#9745; Zero NOP critique / zero parentheses inside essay</span>
+          </div>
         </div>
 
         <div class="wng-spag-mini">
-          <div class="wng-spag-hd">+4 SPaG CHECKLIST &mdash; HOW THIS ESSAY (415 WORDS, ZERO PARENTHESES) SECURES 4/4</div>
+          <div class="wng-spag-hd">+4 SPaG CHECKLIST &mdash; HOW THIS ESSAY (423 WORDS, ZERO PARENTHESES) SECURES 4/4</div>
           <div class="wng-spag-mini-grid">
             <div><b>1. Spelling:</b> <i>indoctrination, compulsory, League of German Maidens, Edelweiss Pirates, physical education.</i></div>
             <div><b>2. Capitals &amp; Grammar:</b> Consistent past tense, clean commas, capitals for <i>Hitler Youth Law</i> &amp; <i>Nazi Teachers&rsquo; League</i>.</div>
@@ -1458,7 +1460,7 @@ async function renderWeimarExamPages({ esc, runningChrome, P, CFG, L, edgeStripH
         </div>
 
         <div class="wng-ex-note wng-ex-note-lt" style="background:#FAF7F0;border-left-color:#14233C;color:#14233C;">
-          <b style="color:#14233C;">Next Section &rarr; Fillable Visual Timeline (pp.&nbsp;88–91):</b> Rebuild all four Key Topics chronologically from memory, then check your 90-minute Paper 3 Exam Clock on <b style="color:#14233C;">p.&nbsp;91</b>.
+          <b style="color:#14233C;">Next Section &rarr; Fillable Visual Timeline (pp.&nbsp;86–89):</b> Rebuild all four Key Topics chronologically from memory, then check your 90-minute Paper 3 Exam Clock on <b style="color:#14233C;">p.&nbsp;89</b>.
         </div>
         ${c87.ftr}
       </div>
@@ -1474,25 +1476,31 @@ async function renderWeimarExamPages({ esc, runningChrome, P, CFG, L, edgeStripH
 export const WEIMAR_COLOUR_CONFIG = {
   unitId: 'weimar_nazi_germany',
   slug: 'weimar-nazi-germany',
-  editionId: 'HS-CRB-WNG-COLOUR-96P-V1',
-  versionLabel: 'v1',
+  editionId: 'HS-CRB-WNG-COLOUR-94P-V2',
+  versionLabel: 'v2',
   designTheme: 'C',
   interiorBleed: true,
   paperType: 'p3',
-  pageCount: 96,
+  pageCount: 94,
   examPageCount: 10,
   expectedQuizQs: 80,
   quizPageCount: 8,
   answerKeyPageCount: 2,
-  uploadSheetFile: 'KDP_UPLOAD_SHEET_WEIMAR_COLOUR_96P_V1.md',
+  uploadSheetFile: 'KDP_UPLOAD_SHEET_WEIMAR_COLOUR_94P_V2.md',
   fileBase: 'HistoryStep-Weimar-Colour-Active-Recall-KDP',
-  spineText: '', // 96p = 5.49 mm spine — unlettered navy spine keeps KDP margins spotless!
+  spineText: '', // 94p = 5.38 mm spine — unlettered navy spine keeps KDP margins spotless!
   omitStatutoryImpartiality: true,
   p2ImprintImpartial: false,
   keyFiguresNoun: 'Figures',
-  lookInsidePages: { v1: 6, map: 9, blurt: 37 },
-  lookInsideLabels: ['Full-Colour Topic Page', '1919–23 Crisis Map', 'Active Recall Spread'],
-  previewShotPages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 19, 20, 22, 23, 25, 27, 29, 30, 31, 32, 33, 34, 35, 36, 37, 66, 67, 68, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 91, 92, 93, 94, 95, 96],
+  compactSourceQrUrl: true,
+  whosWhoRunLeft: '<b>Who&rsquo;s Who Portrait Gallery</b>',
+  provSpacePages: true,
+  recallDatesLabel: '3 MUST-KNOW FIGURES & FACTS FROM THIS TOPIC',
+  p79RoutineMidHighlight: 'No peeking at the left page!',
+  quizScoreHalfRight: ({ displayBadge, qStartNum, qEndNum }) => `Q${qStartNum}–${qEndNum} · ${displayBadge} Score ___/20`,
+  lookInsidePages: { v1: 6, map: 9, blurt: 35 },
+  lookInsideLabels: ['Full-Colour Topic Page', '1919–23 Giant Atlas Map', 'Active Recall Spread'],
+  previewShotPages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 20, 23, 25, 27, 28, 29, 30, 31, 32, 33, 34, 35, 66, 74, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 89, 90, 91, 92, 93, 94],
 
   // Combined Title + ": " + Subtitle = 63 + 2 + 73 = 138 chars (strictly <= 148!)
   title: 'Weimar & Nazi Germany: Visual Revision Guide & Active Recall Book',
@@ -1509,12 +1517,12 @@ export const WEIMAR_COLOUR_CONFIG = {
   coverExamPill: '2026+ Exams',
   coverTypeBadge: 'Full-Colour Revision Guide & Exam Models',
   coverSteps: [
-    ['1. Revise', 'Colour Notes & 6 Full Maps'],
+    ['1. Revise', 'Colour Notes & 4 Giant Maps'],
     ['2. Recall', '16 Write-In Recall Spreads'],
     ['3. Master', '7 Colour-Annotated Models'],
   ],
   coverFootBold: 'Revise · Recall · Master Paper 3',
-  coverFootSub: '96 Full-Colour Pages · Active Recall & Grade 8–9 Models · Paper 3 (1HI0/31)',
+  coverFootSub: '94 Full-Colour Pages · Active Recall & Grade 8–9 Models · Paper 3 (1HI0/31)',
   stepAccents: ['#5EA3C7', '#E09F5A', '#F6CF78'],
   coverEras: [
     ['1918–1929', 'Weimar Republic'],
@@ -1523,7 +1531,7 @@ export const WEIMAR_COLOUR_CONFIG = {
     ['1933–1939', 'Daily Life'],
   ],
   p1Pillars: [
-    ['Part 1 · Full Colour', '16 Visual Pages + 6 GIS Maps'],
+    ['Part 1 · Full Colour', '16 Visual Pages + 4 Giant Maps'],
     ['Part 2 · Write-In Recall', '16 Recall Spreads + Audio QRs'],
     ['Part 3 · Exam Masterclass', '80 Qs + 7 Annotated Models'],
   ],
@@ -1577,37 +1585,37 @@ export const WEIMAR_COLOUR_CONFIG = {
   ],
   uploadPrices: [
     [9.99, ''],
-    [10.99, ' *(Recommended — £3.15 net)*'],
+    [10.99, ' *(Recommended — £3.20 net)*'],
     [11.99, ''],
   ],
 
   backCoverSpec: 'FOR EDEXCEL GCSE (9–1) HISTORY · 1918–1939',
   backCoverSub:
-    'A calm, structured 96-page full-colour revision guide covering Weimar and Nazi Germany (1918–39) — combining visual topic pages, active recall spreads, 6 original GIS maps, and 7 colour-annotated Grade 8–9 Paper 3 model answers.',
+    'A calm, structured 94-page full-colour revision guide covering Weimar and Nazi Germany (1918–39) — combining visual topic pages, active recall spreads, 4 rotated full-page GIS maps, and 7 colour-annotated Grade 8–9 Paper 3 model answers.',
   backCoverDisclaimer:
     'Independent publication by HistoryStep. Not endorsed by, sponsored by, or affiliated with Pearson Education Ltd or Edexcel. Cover: Crowds outside the Reichstag, Berlin (9 November 1918), U.S. National Archives NAID 31478581.',
   backCoverBenefits: [
-    '<b>1. Visual Revision Guide + 6 GIS Maps:</b> 16 full-colour topic pages with Open Lesson QRs, 6 Key Terms, Source Audio QRs, 6 original historical atlas maps, 4 Visual Focus pages, Treaties, German Terms (incl. June 2026 Issue 6 Erratum) &amp; 16 portraits.',
+    '<b>1. Visual Revision Guide + 4 Giant GIS Maps:</b> 16 full-colour topic pages with Open Lesson QRs, 6 Key Terms, Source Audio QRs, 4 rotated full-page historical atlas maps, 4 Visual Focus pages, Treaties, German Terms (incl. June 2026 Issue 6 Erratum) &amp; 16 portraits.',
     '<b>2. 16 Facing Write-In Recall Spreads:</b> Every left-hand 1-minute recall summary sits opposite a spacious 8.5&nbsp;mm write-in sheet. Cover the left page, recall facts written or aloud using free British Studio Audio QRs, then fix gaps in green pen.',
     '<b>3. Paper 3 Exam Masterclass &amp; 7 Colour-Annotated Models:</b> Quick-Map with Q3(b) vs Q3(c) Bridge, fresh 2026+ practice stems (zero blank lines), 7 full Grade 8–9 model answers (Q1, Q2a, Q2b, Q3a–d), 80 quiz Qs + Key &amp; 4-page Fillable Timeline.',
   ],
   backCoverQrText: 'Scan to hear all 16 two-voice 1-minute audio recaps and explore extra free practice at',
   backCoverSeriesText: 'More Full-Colour GCSE Visual Revision & Active Recall Guides (Medicine · Cold War · Middle East)',
   companionMockNote:
-    'Scan the free QR code on p. 95 — or visit historystep.co.uk/?unit=weimar_nazi_germany — for British Studio Audio recaps, interactive 5-Ring Mind Maps, and an extra free unseen Paper 3 inside Mock Review Studio with zero logins.',
+    'Scan the free QR code on p. 93 — or visit historystep.co.uk/?unit=weimar_nazi_germany — for British Studio Audio recaps, interactive 5-Ring Mind Maps, and an extra free unseen Paper 3 inside Mock Review Studio with zero logins.',
 
   p2Steps: [
     [
-      'Part 1 — 16 Visual Pages, 6 GIS Maps & 4 Visual Focus Spreads (Pages 6–35)',
-      'Study all <b>16 colour topic pages</b> (1918–1939) with uncropped archival photographs, balanced viewpoints, 6 Key Terms, Source Audio QRs, <b>6 interleaved GIS Atlas maps</b>, and <b>4 bespoke Visual Focus pages</b>. Finish with 14 Treaties &amp; Laws (p. 32), 14 German Terms + June 2026 Erratum (p. 33), and 16 portraits (pp. 34–35).',
+      'Part 1 — 16 Visual Pages, 4 Giant Maps & 4 Visual Focus Pages (Pages 6–33)',
+      'Study all <b>16 colour topic pages</b> (1918–1939) with uncropped archival photographs, balanced viewpoints, 6 Key Terms, Source Audio QRs, <b>4 rotated full-page GIS Atlas maps</b>, and <b>4 bespoke Visual Focus pages</b>. Finish with 14 Treaties &amp; Laws (p. 30), 14 German Terms + June 2026 Erratum (p. 31), and 16 portraits (pp. 32–33).',
     ],
     [
-      'Part 2 — 16 Facing Active Recall Spreads (Pages 36–67)',
+      'Part 2 — 16 Facing Active Recall Spreads (Pages 34–65)',
       'Every spread pairs a <b>Left-Hand 1-Min Recall Key</b> with a matching <b>Right-Hand 1-Min Recall Sheet</b>. Cover the left page, write 3 facts per pillar on spacious 8.5&nbsp;mm lines — OR scan the top-right <b>1-MIN AUDIO QR</b> and say them out loud — then uncover immediately to check and fix every gap in <b>green pen</b>.',
     ],
     [
-      'Part 3 — 80 Quiz Qs, Paper 3 Exam Masterclass & Fillable Timeline (Pages 68–93)',
-      'Test all <b>80 Quick-Fire Retrieval Questions</b> (pp. 68–75) with the compact 2-page Answer Key (pp. 76–77), practise the <b>fresh Paper 3 stems</b> in your exercise book (pp. 79–80), learn from <b>7 colour-annotated Grade 8–9 models</b> (pp. 81–87), and complete the 4-page Fillable Timeline + 90-Min Exam Clock (pp. 88–91).',
+      'Part 3 — 80 Quiz Qs, Paper 3 Exam Masterclass & Fillable Timeline (Pages 66–91)',
+      'Test all <b>80 Quick-Fire Retrieval Questions</b> (pp. 66–73) with the compact 2-page Answer Key (pp. 74–75), practise the <b>fresh Paper 3 stems</b> in your exercise book (pp. 77–78), learn from <b>7 colour-annotated Grade 8–9 models</b> (pp. 79–85), and complete the 4-page Fillable Timeline + 90-Min Exam Clock (pp. 86–89).',
     ],
   ],
   p2RulesHeading: 'Three Academic Rules for Sober, Top-Band Paper 3 Writing',
@@ -1617,7 +1625,7 @@ export const WEIMAR_COLOUR_CONFIG = {
     ['3. Separate Sources & Views', 'Judge contemporary Sources A–C for inference and utility (AO3); evaluate modern Interpretations 1 &amp; 2 for difference, evidence weight, and tone (AO4).'],
   ],
   p2ImprintBoard:
-    '<b>Independent Publication Notice (UK TMA 1994 s.11(2)(c)):</b> Aligned nominatively to Pearson Edexcel GCSE (9–1) History Paper 3 Modern Depth Study, Option 31 (1HI0/31), 2026+ revised specification (Issue 6 Erratum, 1 hr 30 mins, 52 marks including 4 SPaG on Q3d). Independent study guide; not endorsed by, sponsored by, or affiliated with Pearson Education Ltd or Edexcel.',
+    '<b>Independent Publication Notice (UK TMA 1994 s.11(2)(c)):</b> Aligned to Pearson Edexcel GCSE (9–1) History Paper 3 Modern Depth Study, Option 31 (1HI0/31), 2026+ revised specification (Issue 6 Erratum, 1 hr 30 mins, 52 marks including 4 SPaG on Q3d). Independent study guide; not endorsed by, sponsored by, or affiliated with Pearson Education Ltd or Edexcel.',
 
   p4RunTitle: 'Master Timeline (1918–1939)',
   p4Kicker: 'Chronological Spine · German Revolution to September 1939',
@@ -1630,7 +1638,7 @@ export const WEIMAR_COLOUR_CONFIG = {
   },
   timeline: [
     ['9 Nov 1918', 'Kaiser Wilhelm II abdicates; Republic proclaimed', 1],
-    ['11 Nov 1918', 'Armistice signed; Ebert–Groener Pact agreed', 1],
+    ['10–11 Nov 1918', 'Ebert–Groener Pact (10 Nov) & Armistice (11 Nov)', 1],
     ['Jan 1919', 'Spartacist Uprising crushed by Freikorps', 1],
     ['28 Jun 1919', 'Treaty of Versailles signed (Diktat)', 1],
     ['11 Aug 1919', 'Weimar Constitution signed by President Ebert', 1],
@@ -1639,27 +1647,27 @@ export const WEIMAR_COLOUR_CONFIG = {
     ['Mar 1920', 'Kapp Putsch halted by Berlin general strike', 1],
     ['Jul 1921', 'Hitler ousts Drexler to lead NSDAP', 2],
     ['Jan 1923', 'French & Belgian troops occupy the Ruhr', 1],
-    ['Aug–Nov 23', 'Stresemann Chancellor; Rentenmark ends inflation', 1],
-    ['8–9 Nov 23', 'Munich Putsch fails; Hitler arrested', 2],
+    ['Aug–Nov 1923', 'Stresemann Chancellor; Rentenmark ends inflation', 1],
+    ['8–9 Nov 1923', 'Munich Putsch fails; Hitler arrested', 2],
     ['Apr 1924', 'Dawes Plan delivers 800m gold marks US loans', 1],
-    ['Dec 1924', 'Hitler freed from Landsberg; writes Mein Kampf', 2],
+    ['Dec 1924', 'Hitler freed from Landsberg (after drafting Mein Kampf)', 2],
     ['Oct 1925', 'Locarno Pact guarantees western borders', 1],
     ['Feb 1926', 'Bamberg Conference unites NSDAP under Hitler', 2],
     ['Sep 1926', 'Germany joins the League of Nations', 1],
-    ['May 1928', 'NSDAP wins just 2.6% (12 seats); Kellogg–Briand', 1],
+    ['May–Aug 1928', 'NSDAP wins 2.6% (12 seats); Kellogg–Briand (Aug)', 1],
     ['Oct 1929', 'Stresemann dies; Wall Street Crash hits US loans', 2],
     ['Sep 1930', 'NSDAP surges to 107 seats (18.3%) in elections', 2],
-    ['Jul–Nov 32', 'NSDAP hits 230 seats (Jul), drops to 196 (Nov)', 2],
+    ['Jul–Nov 1932', 'NSDAP hits 230 seats (Jul), drops to 196 (Nov)', 2],
     ['30 Jan 1933', 'Hindenburg appoints Hitler Chancellor', 2],
-    ['27–28 Feb 33', 'Reichstag Fire & Emergency Decree', 3],
+    ['27–28 Feb 1933', 'Reichstag Fire & Emergency Decree', 3],
     ['23 Mar 1933', 'Enabling Act passed (444–94) in Kroll Opera', 3],
     ['1 Apr 1933', 'Nationwide boycott of Jewish shops & businesses', 4],
     ['Jul 1933', 'Rival parties banned; Concordat signed', 3],
     ['30 Jun 1934', 'Night of the Long Knives purges Röhm & SA', 3],
     ['2 Aug 1934', 'Hindenburg dies; Army swears oath to Hitler', 3],
     ['15 Sep 1935', 'Nuremberg Race Laws strip citizenship', 4],
-    ['Aug–Dec 36', 'Berlin Olympics; Hitler Youth Law (1 Dec)', 4],
-    ['9–10 Nov 38', 'Kristallnacht pogrom across Germany & Austria', 4],
+    ['Aug–Dec 1936', 'Berlin Olympics; Hitler Youth Law (1 Dec)', 4],
+    ['9–10 Nov 1938', 'Kristallnacht pogrom across Germany & Austria', 4],
     ['Mar 1939', 'Compulsory Hitler Youth membership law', 4],
   ],
 
@@ -1701,30 +1709,30 @@ export const WEIMAR_COLOUR_CONFIG = {
   p5BarLeft: '<b>PAPER 3 AT A GLANCE (2026+):</b> 1 hr 30 mins &middot; 52 marks (48 + 4 SPaG) &middot; 30% of GCSE &middot; <b style="color:#fff;">Sources + Interpretations</b>',
   p5BarRight: 'Q1 (4m) &middot; Q2a/b (12m) &middot; Q3a (8m) &middot; Q3b/c (4+4m) &middot; Q3d (16+4m)',
   quizScoreboard: [
-    ['Key Topic 1 (pp. 68–69)', 'var(--kt1)'],
-    ['Key Topic 2 (pp. 70–71)', 'var(--kt2)'],
-    ['Key Topic 3 (pp. 72–73)', 'var(--kt3)'],
-    ['Key Topic 4 (pp. 74–75)', 'var(--kt4)'],
+    ['Key Topic 1 (pp. 66–67)', 'var(--kt1)'],
+    ['Key Topic 2 (pp. 68–69)', 'var(--kt2)'],
+    ['Key Topic 3 (pp. 70–71)', 'var(--kt3)'],
+    ['Key Topic 4 (pp. 72–73)', 'var(--kt4)'],
   ],
 
   specChecklist: {
-    totalPts: 35,
-    boardLine: 'Aligned Nominatively to Edexcel 1HI0/31 (2026+ Issue 6)',
-    subtitle: 'Circle R (re-read), A (practise), or G (exam-ready) — every point maps directly to Part 1 and its Part 2 Recall spread (R).',
-    startHereHtml: '<b>Start Here:</b> Master Timeline (<b>p.&nbsp;4</b>) &middot; Story Map &amp; Quiz Scoreboard (<b>p.&nbsp;5</b>) &middot; Paper 3 Exam Masterclass (<b>pp.&nbsp;78–87</b>).',
-    mapBarRight: 'Maps: pp. 7, 9, 11, 16, 22, 30 &middot; Focus: pp. 13, 19, 25, 31 &middot; Ref: pp. 32–35 &middot; Recall: pp. 36–67 &middot; Quiz: pp. 68–77 &middot; Exam: pp. 78–87 &middot; Timeline &amp; Data: pp. 88–93',
+    totalPts: 27,
+    boardLine: 'Aligned to Edexcel 1HI0/31 (2026+ Issue 6)',
+    subtitle: 'Circle R (re-read), A (practise), or G (exam-ready) — 27 checkpoints covering all 35 specification bullets.',
+    startHereHtml: '<b>Start Here:</b> Master Timeline (<b>p.&nbsp;4</b>) &middot; Story Map &amp; Quiz Scoreboard (<b>p.&nbsp;5</b>) &middot; Paper 3 Exam Masterclass (<b>pp.&nbsp;76–85</b>).',
+    mapBarRight: 'Maps: pp. 7, 9, 20, 28 &middot; Focus: pp. 12, 17, 23, 29 &middot; Ref: pp. 30–33 &middot; Recall: pp. 34–65 &middot; Quiz: pp. 66–75 &middot; Exam: pp. 76–85 &middot; Timeline &amp; Data: pp. 86–91',
     groups: [
       {
         ktNum: 1,
         heading: 'Key Topic 1 · The Weimar Republic',
         years: '1918–29',
-        rightMeta: '10 Spec Points · Circle R / A / G',
+        rightMeta: '9 Checkpoints · Circle R / A / G',
         clusters: [
           {
             code: '1.1', label: 'Origins, 1918–19', alt: false,
             rows: [
               { text: 'End of war: political unrest, Kaiser’s abdication, armistice & new republic', topicIds: ['lesson_1_1'] },
-              { text: 'Strengths & weaknesses of the new Weimar Constitution (PR & Article 48)', topicIds: ['lesson_1_1'], extraRef: 'VF 1 p. 13' },
+              { text: 'Strengths & weaknesses of the new Weimar Constitution (PR & Article 48)', topicIds: ['lesson_1_1'], extraRef: 'VF 1 p. 12' },
             ],
           },
           {
@@ -1739,7 +1747,7 @@ export const WEIMAR_COLOUR_CONFIG = {
             code: '1.3', label: 'Recovery, 1924–29', alt: false,
             rows: [
               { text: 'Economic recovery: Stresemann, Rentenmark, Dawes, Young & US loans', topicIds: ['lesson_1_3'] },
-              { text: 'International acceptance: Locarno Pact & League of Nations entry', topicIds: ['lesson_1_3'], extraRef: 'Map p. 11' },
+              { text: 'International acceptance: Locarno Pact & League of Nations entry', topicIds: ['lesson_1_3'] },
             ],
           },
           {
@@ -1755,7 +1763,7 @@ export const WEIMAR_COLOUR_CONFIG = {
         ktNum: 2,
         heading: 'Key Topic 2 · Hitler’s Rise to Power',
         years: '1919–33',
-        rightMeta: '7 Spec Points · Circle R / A / G',
+        rightMeta: '6 Checkpoints · Circle R / A / G',
         clusters: [
           {
             code: '2.1', label: 'Early Party, 1919–22', alt: false,
@@ -1766,7 +1774,7 @@ export const WEIMAR_COLOUR_CONFIG = {
           {
             code: '2.2', label: 'Putsch & Lean Yrs', alt: true,
             rows: [
-              { text: 'Munich Putsch (reasons, events, consequences) & Mein Kampf', topicIds: ['lesson_2_2'], extraRef: 'Map p. 16' },
+              { text: 'Munich Putsch (reasons, events, consequences) & Mein Kampf', topicIds: ['lesson_2_2'] },
               { text: 'Limited support (1924–28) & reorganisation (incl. Bamberg Conference 1926)', topicIds: ['lesson_2_2'] },
             ],
           },
@@ -1774,7 +1782,7 @@ export const WEIMAR_COLOUR_CONFIG = {
             code: '2.3', label: 'Growth, 1929–32', alt: false,
             rows: [
               { text: 'Unemployment causes/impact & growth of Communist Party (KPD)', topicIds: ['lesson_2_3'] },
-              { text: 'Growth of Nazi support: Hitler’s appeal, propaganda & role of the SA', topicIds: ['lesson_2_3'], extraRef: 'VF 2 p. 19' },
+              { text: 'Growth of Nazi support: Hitler’s appeal, propaganda & role of the SA', topicIds: ['lesson_2_3'], extraRef: 'VF 2 p. 17' },
             ],
           },
           {
@@ -1789,7 +1797,7 @@ export const WEIMAR_COLOUR_CONFIG = {
         ktNum: 3,
         heading: 'Key Topic 3 · Nazi Control & Dictatorship',
         years: '1933–39',
-        rightMeta: '10 Spec Points · Issue 6 Erratum',
+        rightMeta: '6 Checkpoints · Issue 6 Erratum',
         clusters: [
           {
             code: '3.1', label: 'Dictatorship, 1933–34', alt: false,
@@ -1801,14 +1809,14 @@ export const WEIMAR_COLOUR_CONFIG = {
           {
             code: '3.2', label: 'Police State', alt: true,
             rows: [
-              { text: 'Gestapo, SS, concentration camps & Nazi control of the legal system', topicIds: ['lesson_3_2'], extraRef: 'Map p. 22' },
+              { text: 'Gestapo, SS, concentration camps & Nazi control of the legal system', topicIds: ['lesson_3_2'], extraRef: 'Map p. 20' },
             ],
           },
           {
             code: '3.3', label: 'Attitudes & Churches', alt: false,
             rows: [
               { text: 'Goebbels, censorship, media, rallies, Berlin Olympics (1936) & culture/arts', topicIds: ['lesson_3_3'] },
-              { text: 'Attempts to control Churches: Concordat & Reich Church (June 2026 Erratum)', topicIds: ['lesson_3_3'], extraRef: 'VF 3 p. 25' },
+              { text: 'Attempts to control Churches: Concordat & Reich Church (June 2026 Erratum)', topicIds: ['lesson_3_3'], extraRef: 'VF 3 p. 23' },
             ],
           },
           {
@@ -1823,7 +1831,7 @@ export const WEIMAR_COLOUR_CONFIG = {
         ktNum: 4,
         heading: 'Key Topic 4 · Life in Nazi Germany',
         years: '1933–39',
-        rightMeta: '8 Spec Points · Circle R / A / G',
+        rightMeta: '6 Checkpoints · Circle R / A / G',
         clusters: [
           {
             code: '4.1', label: 'Women', alt: false,
@@ -1834,7 +1842,7 @@ export const WEIMAR_COLOUR_CONFIG = {
           {
             code: '4.2', label: 'The Young', alt: true,
             rows: [
-              { text: 'Hitler Youth, League of German Maidens (BDM) & education/teachers', topicIds: ['lesson_4_2'], extraRef: 'Q3 p. 80' },
+              { text: 'Hitler Youth, League of German Maidens (BDM) & education/teachers', topicIds: ['lesson_4_2'], extraRef: 'Q3 p. 78' },
             ],
           },
           {
@@ -1848,7 +1856,7 @@ export const WEIMAR_COLOUR_CONFIG = {
             code: '4.4', label: 'Persecution', alt: true,
             rows: [
               { text: 'Racial beliefs & treatment of Slavs, Roma & Sinti, gay men & disabled people', topicIds: ['lesson_4_4'] },
-              { text: 'Jewish persecution: 1933 boycott, Nuremberg Laws & Kristallnacht (1938)', topicIds: ['lesson_4_4'], extraRef: 'Map p. 30' },
+              { text: 'Jewish persecution: 1933 boycott, Nuremberg Laws & Kristallnacht (1938)', topicIds: ['lesson_4_4'], extraRef: 'Map p. 28' },
             ],
           },
         ],
@@ -1885,16 +1893,198 @@ export const WEIMAR_COLOUR_CONFIG = {
   recapPatches: [
     [/Concordat & Reich Church/gi, 'Concordat & Reich Church (June 2026: KT 3.3)'],
     [/Enabling Act Was the Legal Hinge/gi, 'Enabling Act Was the Legal Turning Point'],
-    [/\b1933–39\b/g, '1933–39'],
     [/\bU\.S\./g, 'US'],
     [/\b6M\b/g, '6 million'],
     [/\b300k\b/g, '300,000'],
   ],
   applyRecapPatchesToVerdict: true,
 
+  // Weimar-scoped Recall corrections ($0.00 TTS cost, zero edits to data/rapid_recap/)
+  patchRecapObject: (recap, id) => {
+    if (id === 'lesson_1_2') {
+      if (recap.nodes?.[0]) {
+        recap.nodes[0].spoken = 'First, the Treaty of Versailles sparked unpopularity, imposing the war guilt clause, £6.6 billion in reparations, and costing Germany 13 per cent of its land.';
+      }
+      if (recap.nodes?.[1]) {
+        recap.nodes[1].spoken = 'Second, post-war political extremism drove the communist 1919 Spartacist rising, the right-wing 1920 Kapp Putsch, and over 350 political murders.';
+      }
+      if (recap.nodes?.[2]) {
+        if (recap.nodes[2].chips?.[0]) recap.nodes[2].chips[0] = 'French & Belgian troops in Ruhr';
+        recap.nodes[2].spoken = 'Third, 60,000 French and Belgian troops occupied the Ruhr in 1923, while printing money left marks worthless and wiped out middle-class savings.';
+      }
+      if (recap.judgement) {
+        recap.judgement.headline = '1923 Hyperinflation Broke Trust';
+        recap.judgement.sub = 'Versailles lit anger; economic ruin hit homes.';
+      }
+    }
+    if (id === 'lesson_2_1') {
+      if (recap.nodes?.[0]?.boostDetails?.[0]) {
+        recap.nodes[0].boostDetails.push({
+          title: 'Rebranding the DAP as the NSDAP (Feb 1920)',
+          detail: 'In 1920 Hitler renamed the DAP the NSDAP and adopted the swastika flag.',
+          link: 'Mixed worker appeal with bold national identity.',
+        });
+      }
+      if (recap.nodes?.[1]?.boostDetails?.[2]) {
+        recap.nodes[1].boostDetails[2] = {
+          title: 'Führerprinzip & sole command',
+          detail: 'Removed committee voting so every local branch answered directly to Hitler.',
+          link: 'Turned a loose club into a disciplined leader-run party.',
+        };
+      }
+      if (recap.judgement) {
+        recap.judgement.sub = 'Programme gave slogans, but sole control drove growth';
+      }
+    }
+    if (id === 'lesson_2_2' && recap.nodes?.[1]) {
+      recap.nodes[1].tag = '1924–1926';
+      if (recap.nodes[1].chips?.[0]) recap.nodes[1].chips[0] = 'Published Mein Kampf (1925)';
+      if (Array.isArray(recap.nodes[1].boostDetails)) {
+        recap.nodes[1].boostDetails = recap.nodes[1].boostDetails.map((b) => ({
+          ...b,
+          title: String(b.title || '').replace(/\b(Sentence|Groups)\b/g, (m) => m.toLowerCase()),
+        }));
+      }
+    }
+    if (id === 'lesson_2_3') {
+      if (recap.nodes?.[0]) recap.nodes[0].headline = 'Wall Street Crash & Mass Unemployment';
+      if (recap.judgement) recap.judgement.sub = 'Propaganda amplified crisis: it did not create it';
+      if (recap.judgement) recap.judgement.counter = 'Fear of Communism pushed rich elites and farmers towards the Nazis.';
+    }
+    if (id === 'lesson_2_4') {
+      if (recap.judgement) recap.judgement.sub = 'Votes gave leverage, but backstairs plotting unlocked power';
+    }
+    if (id === 'lesson_3_2' && recap.nodes?.[2]) {
+      // June 2026 Issue 6 Erratum: replace Church Pressure with genuine KT 3.2 Police State pillar
+      recap.nodes[2] = {
+        tag: 'INFORMERS & CAMPS',
+        headline: 'Public Informers & Dachau (1933)',
+        chips: ['Block wardens spied', 'Dachau opened (1933)', 'Protective custody'],
+        color: '#8B5CF6',
+        spoken: 'Third, ordinary neighbours and block wardens reported critics to the Gestapo, feeding pre-war camps such as Dachau (1933) through arrest without trial.',
+        judgementLine: 'Made tiny Gestapo seem everywhere',
+        boostDetails: [
+          { title: 'Protective custody without trial', detail: 'Allowed the Gestapo to detain critics indefinitely without a warrant or jury.', link: 'Eliminated the Weimar rule of law across Germany.' },
+          { title: 'Block wardens & neighbour denunciations', detail: 'Voluntary tips multiplied a small Gestapo force.' },
+          { title: 'Sachsenhausen (1936) & Buchenwald (1937)', detail: 'Expanded pre-war detention camps inside Germany.' },
+        ],
+      };
+    }
+    if (id === 'lesson_3_3') {
+      if (recap.nodes?.[0]) {
+        recap.nodes[0].headline = 'Ministry of Propaganda & Books';
+        recap.nodes[0].chips = ['Books burnt (1933)', 'News controlled', 'Films checked'];
+        recap.nodes[0].spoken = 'First, Goebbels’s Ministry of Propaganda burnt banned books in 1933, controlled the news, and checked films, music, and literature to censor rival culture.';
+      }
+      if (recap.nodes?.[2]) {
+        // June 2026 Issue 6 Erratum: place Concordat & Reich Church inside KT 3.3!
+        recap.nodes[2] = {
+          tag: 'CULTURE & CHURCHES',
+          headline: 'Olympics, Arts & Church Control',
+          chips: ['1936 Olympics & art', '1933 Catholic Concordat', 'Nazi Reich Church'],
+          color: '#8B5CF6',
+          spoken: 'Third, Goebbels staged the 1936 Berlin Olympics and purged modern art, while Hitler pressed Church control via the July 1933 Concordat and Protestant Reich Church.',
+          judgementLine: 'Won wide pride — Churches stayed divided',
+          boostDetails: [
+            { title: 'Concordat & Reich Church (June 2026: KT 3.3)', detail: 'Hitler signed the July 1933 Concordat with Rome and backed Ludwig Müller’s Protestant Reich Church.', link: 'Both aimed to silence Church politics and bring faith under Nazi influence.' },
+            { title: '1936 Berlin Olympics showcase', detail: 'Anti-Jewish signs temporarily hidden; Jesse Owens won 4 golds.' },
+            { title: 'Reich Chamber of Culture (1933)', detail: 'Artists had to register; modern Bauhaus art labelled degenerate.' },
+          ],
+        };
+      }
+      if (recap.nodes?.[0]?.boostDetails) {
+        recap.nodes[0].boostDetails = recap.nodes[0].boostDetails.map((b) => ({
+          ...b,
+          title: String(b.title || '').replace(/\bGoebbels['’](?!s)\b/g, 'Goebbels’s'),
+          detail: String(b.detail || '').replace(/\bGoebbels['’](?!s)\b/g, 'Goebbels’s'),
+          link: String(b.link || '').replace(/\bGoebbels['’](?!s)\b/g, 'Goebbels’s'),
+        }));
+      }
+      if (recap.nodes?.[1]?.boostDetails) {
+        recap.nodes[1].boostDetails = recap.nodes[1].boostDetails.map((b) => ({
+          ...b,
+          title: String(b.title || '').replace(/\bGoebbels['’](?!s)\b/g, 'Goebbels’s'),
+          detail: String(b.detail || '').replace(/\bGoebbels['’](?!s)\b/g, 'Goebbels’s'),
+          link: String(b.link || '').replace(/\bGoebbels['’](?!s)\b/g, 'Goebbels’s'),
+        }));
+      }
+    }
+    if (id === 'lesson_3_4') {
+      if (recap.nodes?.[0]) recap.nodes[0].headline = 'Church & Youth Opposition';
+      if (recap.judgement) recap.judgement.sub = 'Small brave stands could not unite against the regime';
+    }
+    if (id === 'lesson_4_1') {
+      if (recap.nodes?.[0]?.boostDetails?.[0]) {
+        recap.nodes[0].boostDetails[0].link = 'This 1,000 RM non-cash voucher loan (25% cancelled per child) encouraged larger families while freeing jobs for men.';
+      }
+      if (recap.nodes?.[1]?.boostDetails?.[1]) {
+        recap.nodes[1].boostDetails[1].title = 'Over 300,000 forced sterilisations by 1939';
+        recap.nodes[1].boostDetails[1].detail = 'Between 1934 and 1939, courts ordered over 300,000 forced sterilisations under the 1933 Hereditary Health Law.';
+      }
+      if (recap.nodes?.[1]?.boostDetails?.[2]) {
+        recap.nodes[1].boostDetails[2].title = 'Loans restricted by racial screening';
+      }
+      if (recap.judgement) {
+        recap.judgement.sub = 'Births edged up briefly, but policy reversed fast.';
+      }
+    }
+    if (id === 'lesson_4_2' && recap.nodes?.[1]) {
+      recap.nodes[1].chips = ['Critics sacked', 'Nazi curriculum', 'Doubled PE hours'];
+      if (Array.isArray(recap.nodes[1].boostDetails)) {
+        recap.nodes[1].boostDetails = recap.nodes[1].boostDetails.map((b) =>
+          /Bombs and Care/i.test(b.title || '') ? { ...b, title: 'Maths problems on bombs & disability care costs' } : b,
+        );
+      }
+    }
+    if (id === 'lesson_4_4' && recap.nodes?.[1]) {
+      if (typeof recap.nodes[1].spoken === 'string') {
+        recap.nodes[1].spoken = recap.nodes[1].spoken.replace(/\bAryans\b/g, '“Aryans”').replace(/\bAryan\b/g, '“Aryan”');
+      }
+    }
+    return recap;
+  },
+
+  recallForwardLinks: {
+    lesson_3_2: 'Fear and rigged courts cleared the ground for Goebbels’s propaganda, censorship, and Church pressure (KT 3.3, p.&nbsp;21).',
+    lesson_3_3: 'Propaganda and Church pressure built public consent while pushing critics into quiet non-conformity (KT 3.4, p.&nbsp;22).',
+    lesson_3_4: 'With opposition small and divided, the regime pressed ahead remaking daily life for women, youth, workers, and minorities (KT 4.1, p.&nbsp;24).',
+    lesson_4_1: 'Motherhood policies focused on future citizens — leading directly into youth indoctrination in clubs and schools (KT 4.2, p.&nbsp;25).',
+    lesson_4_2: 'After compulsory youth groups and schooling, teenagers moved straight into RAD labour service and Nazi-controlled work (KT 4.3, p.&nbsp;26).',
+    lesson_4_3: 'Even as workers were managed through DAF and KdF, excluded minorities faced escalating state persecution across 1933–39 (KT 4.4, p.&nbsp;27).',
+    lesson_4_4: 'Pair with Map 4 (p.&nbsp;28) and Visual Focus 4 (p.&nbsp;29) to consolidate key locations, dates, and pre-war escalation ending strictly in September 1939.',
+  },
+
+  quizPatches: {
+    5: { q: 'What crucial political bargain did the new SPD Chancellor strike with General Groener on 10 November 1918?', keywords: ['communist uprisings', 'army discipline'] },
+    3: { keywords: ['civilian democrats', 'armistice'] },
+    12: { q: 'What was the name of the temporary currency introduced in November 1923 to end hyperinflation?', keywords: ['Rentenmark'] },
+    22: { q: 'What core demand was prominent in the 25-Point Programme drafted in February 1920?', keywords: ['Treaty of Versailles', 'unification'] },
+    23: { q: 'In what year did Hitler force the party’s original founder out and become absolute leader of the Nazi Party?', keywords: ['1921'] },
+    24: { keywords: ['Nazi speakers', 'rival socialist and communist meetings'] },
+    33: { q: 'Why did the Depression-era KPD Communist surge indirectly drive middle-class Germans towards the Nazis?', keywords: ['communist takeover'] },
+    41: { keywords: ['public panic', 'left'] },
+    62: { keywords: ['Law for the Encouragement of Marriage'] },
+    69: { q: 'What was the name of the Nazi teachers’ organisation that 97% of teachers had joined by 1939?', keywords: ['National Socialist Teachers’ League', 'NSLB'] },
+    72: { a: 'Autobahn motorway construction', keywords: ['Autobahn', 'motorway'] },
+    78: { keywords: ['Kristallnacht', 'Night of Broken Glass'] },
+  },
+  patchQuizSections: (secs) => {
+    if (secs?.[0]) {
+      secs[0].subtitle = '1918 revolution, Constitution, Versailles, 1923 crisis, 1924–29 recovery & culture';
+    }
+    for (const sec of (secs || [])) {
+      if (!Array.isArray(sec?.questions)) continue;
+      for (const item of sec.questions) {
+        if (typeof item.a === 'string' && /Papen[’']s conservative majority/i.test(item.a)) {
+          item.a = item.a.replace(/Papen[’']s conservative majority/gi, 'Papen’s conservative cabinet majority');
+        }
+      }
+    }
+  },
+
   perspectiveLabels: {
     lesson_1_1: ['Contemporary Critics', 'Republican Defenders'],
-    lesson_1_2: ['Nationalist Critics', 'Weimar Government View'],
+    lesson_1_2: ['Nationalist Critics', 'Allied & Republican Context'],
     lesson_1_3: ['Optimists (1924–29)', 'Sceptics (Fragile Base)'],
     lesson_1_4: ['Modern City Experience', 'Traditional Backlash'],
     lesson_2_1: ['Hitler’s Early Strategy', 'Structural Obstacles'],
@@ -1906,7 +2096,7 @@ export const WEIMAR_COLOUR_CONFIG = {
     lesson_3_3: ['Propaganda Success', 'Coercion & Limits'],
     lesson_3_4: ['Active Non-Conformity', 'Widespread Conformity'],
     lesson_4_1: ['Traditional Domestic Goal', 'Economic Reversal'],
-    lesson_4_2: ['Ideological Control', 'Appeal & Defiance'],
+    lesson_4_2: ['Genuine Appeal', 'Compulsion & Defiance'],
     lesson_4_3: ['Nazi Claims & Perks', 'Real Worker Costs'],
     lesson_4_4: ['Legal Exclusion (1933–37)', 'Violent Escalation (1938)'],
   },
@@ -1931,48 +2121,46 @@ export const WEIMAR_COLOUR_CONFIG = {
     ['WW2 Post-1939 Drift', '\\b(?:d-day|stalingrad|auschwitz|blitzkrieg|pearl\\s+harbor|hiroshima|normandy)\\b', 'i'],
   ],
 
-  // Exact 26-page Part 1 sequence (pp. 6–31)
+  // Exact 24-page Part 1 sequence (pp. 6–29) — 4 rotated full-page GIS maps!
   part1Sequence: [
     { kind: 'topic', id: 'lesson_1_1' },          // p. 6 (V)
-    { kind: 'map', num: 1 },                       // p. 7 (R) — Revolution 1918–19
+    { kind: 'map', num: 1 },                       // p. 7 (R) — Revolution 1918–19 (rotated!)
     { kind: 'topic', id: 'lesson_1_2' },          // p. 8 (V)
-    { kind: 'map', num: 2 },                       // p. 9 (R) — Versailles & Ruhr 1919–23
+    { kind: 'map', num: 2 },                       // p. 9 (R) — Versailles & Ruhr 1919–23 (rotated!)
     { kind: 'topic', id: 'lesson_1_3' },          // p. 10 (V)
-    { kind: 'map', num: 3 },                       // p. 11 (R) — Locarno Recovery 1924–29
-    { kind: 'topic', id: 'lesson_1_4' },          // p. 12 (V)
-    { kind: 'custom', key: 'weimar_constitution_crisis' }, // p. 13 (R) — VF 1
-    { kind: 'topic', id: 'lesson_2_1' },          // p. 14 (V)
-    { kind: 'topic', id: 'lesson_2_2' },          // p. 15 (R)
-    { kind: 'map', num: 4 },                       // p. 16 (V) — Munich Putsch & Gaue 1923–28
-    { kind: 'topic', id: 'lesson_2_3' },          // p. 17 (R)
-    { kind: 'topic', id: 'lesson_2_4' },          // p. 18 (V)
-    { kind: 'custom', key: 'depression_collapse_1928_33' }, // p. 19 (R) — VF 2
-    { kind: 'topic', id: 'lesson_3_1' },          // p. 20 (V)
-    { kind: 'topic', id: 'lesson_3_2' },          // p. 21 (R)
-    { kind: 'map', num: 5 },                       // p. 22 (V) — Police State & Camps 1933–39
-    { kind: 'topic', id: 'lesson_3_3' },          // p. 23 (R) — incl. Issue 6 Churches!
-    { kind: 'topic', id: 'lesson_3_4' },          // p. 24 (V)
-    { kind: 'custom', key: 'dictatorship_terror_churches' }, // p. 25 (R) — VF 3
-    { kind: 'topic', id: 'lesson_4_1' },          // p. 26 (V)
-    { kind: 'topic', id: 'lesson_4_2' },          // p. 27 (R)
-    { kind: 'topic', id: 'lesson_4_3' },          // p. 28 (V)
-    { kind: 'topic', id: 'lesson_4_4' },          // p. 29 (R)
-    { kind: 'map', num: 6 },                       // p. 30 (V) — Kristallnacht & Emigration 1938–39
-    { kind: 'custom', key: 'daily_life_persecution_1933_39' }, // p. 31 (R) — VF 4
+    { kind: 'topic', id: 'lesson_1_4' },          // p. 11 (R)
+    { kind: 'custom', key: 'weimar_constitution_crisis' }, // p. 12 (V) — VF 1
+    { kind: 'topic', id: 'lesson_2_1' },          // p. 13 (R)
+    { kind: 'topic', id: 'lesson_2_2' },          // p. 14 (V)
+    { kind: 'topic', id: 'lesson_2_3' },          // p. 15 (R)
+    { kind: 'topic', id: 'lesson_2_4' },          // p. 16 (V)
+    { kind: 'custom', key: 'depression_collapse_1928_33' }, // p. 17 (R) — VF 2
+    { kind: 'topic', id: 'lesson_3_1' },          // p. 18 (V)
+    { kind: 'topic', id: 'lesson_3_2' },          // p. 19 (R)
+    { kind: 'map', num: 3 },                       // p. 20 (V) — Concentration Camps 1933–39 (rotated!)
+    { kind: 'topic', id: 'lesson_3_3' },          // p. 21 (R) — incl. Issue 6 Churches!
+    { kind: 'topic', id: 'lesson_3_4' },          // p. 22 (V)
+    { kind: 'custom', key: 'dictatorship_terror_churches' }, // p. 23 (R) — VF 3
+    { kind: 'topic', id: 'lesson_4_1' },          // p. 24 (V)
+    { kind: 'topic', id: 'lesson_4_2' },          // p. 25 (R)
+    { kind: 'topic', id: 'lesson_4_3' },          // p. 26 (V)
+    { kind: 'topic', id: 'lesson_4_4' },          // p. 27 (R)
+    { kind: 'map', num: 4 },                       // p. 28 (V) — Kristallnacht & Kindertransport 1938–39 (rotated!)
+    { kind: 'custom', key: 'daily_life_persecution_1933_39' }, // p. 29 (R) — VF 4
   ],
 
-  // Reference Dossier (pp. 32–35) — Part 2 starts on even Verso p. 36!
+  // Reference Dossier (pp. 30–33) — Part 2 starts on even Verso p. 34!
   refSequence: [
-    { kind: 'treaties' },                          // p. 32 (V)
-    { kind: 'custom', key: 'german_terms_erratum' }, // p. 33 (R)
-    { kind: 'whos-who', pIdx: 0 },                 // p. 34 (V)
-    { kind: 'whos-who', pIdx: 1 },                 // p. 35 (R)
+    { kind: 'treaties' },                          // p. 30 (V)
+    { kind: 'custom', key: 'german_terms_erratum' }, // p. 31 (R)
+    { kind: 'whos-who', pIdx: 0 },                 // p. 32 (V)
+    { kind: 'whos-who', pIdx: 1 },                 // p. 33 (R)
   ],
 
-  // Extra post-organiser pages (pp. 92–93)
+  // Extra post-organiser pages (pp. 90–91)
   extraPostOrgPages: [
-    { kind: 'custom', key: 'elections_data_1924_33' }, // p. 92 (V)
-    { kind: 'custom', key: 'paper3_self_check' },      // p. 93 (R)
+    { kind: 'custom', key: 'elections_data_1924_33' }, // p. 90 (V)
+    { kind: 'custom', key: 'paper3_self_check' },      // p. 91 (R)
   ],
 
   renderCustomPage: renderWeimarCustomPage,
@@ -2000,103 +2188,35 @@ export const WEIMAR_COLOUR_CONFIG = {
     },
   },
 
-  // 6 Original HistoryStep d3-geo GIS Historical Atlas Maps (ZERO raster maps!)
+  // 4 Rotated Full-Page Original HistoryStep d3-geo GIS Maps (ZERO raster maps!)
   atlasMaps: [
     {
-      num: 1, ktNum: 1, pageNo: 7, topicId: 'lesson_1_1', badge: 'MAP 1 · 1918–19',
+      num: 1, ktNum: 1, pageNo: 7, topicId: 'lesson_1_1', rotatedFullPage: true,
+      badge: 'MAP 1 · 1918–19', backLabel: 'p. 6', shortLabel: 'Revolution 1918–19',
       title: 'German Revolution, Armistice & Flight to Weimar (1918–19)',
-      src: 'images/weimar_nazi_germany/maps/wng_map_l1_german_revolution_weimar_1918_19.svg',
-      takeaway: 'Revolution began with naval mutinies in Kiel and Wilhelmshaven, spread to Berlin councils, and forced the National Assembly to meet safely 250 km south-west in Weimar.',
-      companion: {
-        photo: { src: 'images/weimar_assembly_1919.jpg', cap: '**Weimar National Assembly (Feb 1919):** Delegates gathered in the National Theatre because Berlin remained violent.' },
-        steps: [
-          ['29 Oct–3 Nov', 'Sailors mutinied at **Wilhelmshaven** & **Kiel**, sparking workers’ and soldiers’ councils.'],
-          ['9–11 Nov', 'Kaiser abdicated from Spa HQ to exile; **Compiègne Armistice** ended fighting.'],
-          ['Jan–Feb 19', 'Spartacists crushed in Berlin; Assembly moved to **Weimar** to draft the Constitution.'],
-        ],
-        pins: ['**Kiel & Wilhelmshaven:** Naval mutiny trigger points', '**Spa (Belgium):** Kaiser’s abdication HQ', '**Weimar:** Safe town for drafting August 1919 Constitution'],
-        quickCheck: ['Trace the arrow from Kiel to Berlin & Munich.', 'Do not say Versailles was signed in Weimar — it was signed in France!'],
-      },
+      src: 'images/weimar_nazi_germany/maps/kdp_wng_map1_revolution_rotated.svg',
+      takeaway: 'Revolution began with naval mutinies in Wilhelmshaven and Kiel, spread to Berlin councils, and forced the National Assembly to meet safely in Weimar.',
     },
     {
-      num: 2, ktNum: 1, pageNo: 9, topicId: 'lesson_1_2', badge: 'MAP 2 · 1919–23',
+      num: 2, ktNum: 1, pageNo: 9, topicId: 'lesson_1_2', rotatedFullPage: true,
+      badge: 'MAP 2 · 1919–23', backLabel: 'p. 8', shortLabel: 'Versailles & Ruhr 1919–23',
       title: 'Versailles Territorial Losses & Ruhr Occupation (1919–23)',
-      src: 'images/weimar_nazi_germany/maps/wng_map_l2_versailles_losses_ruhr_1919_23.svg',
-      takeaway: 'Versailles cut Germany in two with the Polish Corridor and removed key coalfields, setting the stage for the 1923 Ruhr occupation and hyperinflation crisis.',
-      companion: {
-        photo: { src: 'images/weimar_hyperinflation_note.jpg', cap: '**One-Billion-Mark Note (Nov 1923):** Overstamped paper showing how rapidly savings vanished during hyperinflation.' },
-        steps: [
-          ['Jun 1919', 'Lost **Alsace-Lorraine**, **West Prussia**, **Upper Silesia**, **Danzig**, and **all colonies**.'],
-          ['DMZ & Saar', '50 km **Rhineland demilitarised**; **Saar coalfields** run by League for 15 years.'],
-          ['Jan 1923', '**60,000 French & Belgian troops** seized the Ruhr after Germany missed timber/coal payments.'],
-        ],
-        pins: ['**Polish Corridor & Danzig:** Split East Prussia from mainland Germany', '**Ruhr Basin:** Industrial heartland paying reparations', '**Alsace-Lorraine:** Returned to France (lost in 1871)'],
-        quickCheck: ['Locate East Prussia cut off by the Polish Corridor.', 'Never confuse the Ruhr occupation (1923) with the Saar plebiscite (1935)!'],
-      },
+      src: 'images/weimar_nazi_germany/maps/kdp_wng_map2_versailles_ruhr_rotated.svg',
+      takeaway: 'Versailles cut Germany in two with the Polish Corridor and removed key coalfields, setting the stage for the 1923 Ruhr occupation and hyperinflation.',
     },
     {
-      num: 3, ktNum: 1, pageNo: 11, topicId: 'lesson_1_3', badge: 'MAP 3 · 1924–29',
-      title: 'Stresemann’s Locarno Pact & International Recovery (1924–29)',
-      src: 'images/weimar_nazi_germany/maps/wng_map_l3_stresemann_locarno_recovery_1924_29.svg',
-      takeaway: 'Locarno secured Germany’s western borders and unlocked League entry (1926), yet deliberately left eastern borders with Poland and Czechoslovakia unsettled.',
-      companion: {
-        photo: { src: 'images/weimar_dawes_bond_1924.jpg', cap: '**$1,000 Dawes Loan Gold Bond (Oct 1924):** American capital rebuilt factories — yet left Germany exposed if recalled.' },
-        steps: [
-          ['1924', '**Dawes Plan:** Reparations eased; **800m gold marks** of US loans arrived.'],
-          ['Oct 1925', '**Locarno Pact:** Germany accepted western borders with France & Belgium.'],
-          ['1926–29', '**League of Nations (Sep 26)**, **Kellogg–Briand (28)** & **Young Plan (29)**.'],
-        ],
-        pins: ['**Locarno (Switzerland):** Western frontiers confirmed freely', '**Geneva:** Germany joined League Council as permanent equal', '**Eastern Border:** Left open — worried Poland & Czechoslovakia'],
-        quickCheck: ['Compare the fixed western line with the dashed eastern border.', 'Locarno did NOT guarantee Germany’s eastern borders!'],
-      },
-    },
-    {
-      num: 4, ktNum: 2, pageNo: 16, topicId: 'lesson_2_2', badge: 'MAP 4 · 1923–28',
-      title: 'Munich Putsch (1923) & NSDAP Gau Network (1924–28)',
-      src: 'images/weimar_nazi_germany/maps/wng_map_l6_munich_putsch_nsdap_gau_network_1923_28.svg',
-      takeaway: 'After armed revolt failed in Munich, Hitler turned Germany into 34+ regional Gau districts — creating a nationwide election machine ready for the 1929 Crash.',
-      companion: {
-        photo: { src: 'images/weimar_nazi_germany/kt2/wng_l2_2_cameo_erich_ludendorff.jpg', cap: '**General Erich Ludendorff:** WWI commander who marched beside Hitler in Nov 1923 and was acquitted at trial.' },
-        steps: [
-          ['8–9 Nov 23', '**Munich Putsch** crushed at Feldherrnhalle; 16 Nazis & 4 police killed.'],
-          ['1924', 'Trial gave Hitler national headlines; wrote **Mein Kampf** at **Landsberg**.'],
-          ['1925–28', '**Bamberg (Feb 26)** unified party; regional **Gaue** built HJ, press & campaigning.'],
-        ],
-        pins: ['**Munich:** Party HQ (*Braunes Haus* / early heartland)', '**Landsberg Fortress:** 9-month jail term after 5-year sentence', '**Bamberg (1926):** Conference curbing northern Strasser wing'],
-        quickCheck: ['Notice how NSDAP expanded north from Bavaria by 1928.', 'Seats stayed low (12 in 1928) until the Depression struck in Oct 1929.'],
-      },
-    },
-    {
-      num: 5, ktNum: 3, pageNo: 22, topicId: 'lesson_3_2', badge: 'MAP 5 · 1933–39',
-      title: 'Nazi Police State & Pre-War Concentration Camps (1933–39)',
-      src: 'images/weimar_nazi_germany/maps/wng_map_l10_nazi_police_state_camps_1933_39.svg',
+      num: 3, ktNum: 3, pageNo: 20, topicId: 'lesson_3_2', rotatedFullPage: true,
+      badge: 'MAP 3 · 1933–39', backLabel: 'p. 19', shortLabel: 'Concentration Camps 1933–39',
+      title: 'Pre-War Nazi Concentration Camps in Germany (1933–39)',
+      src: 'images/weimar_nazi_germany/maps/kdp_wng_map3_camps_rotated.svg',
       takeaway: 'Pre-war camps such as Dachau, Sachsenhausen, and Buchenwald operated inside Germany to crush political opponents, social “outsiders,” and persecuted minorities.',
-      companion: {
-        photo: { src: 'images/kroll_opera_enabling_act_1933.jpg', cap: '**Enabling Act Vote (23 Mar 1933):** Passed 444–94 in the Kroll Opera with armed SA/SS ringing the hall.' },
-        steps: [
-          ['Mar 1933', '**Dachau** opened near Munich for political prisoners under SS control.'],
-          ['1934–36', 'Himmler united **SS, Gestapo & SD**; courts subordinated to Nazi decrees.'],
-          ['1936–39', '**Sachsenhausen (36)**, **Buchenwald (37)** & **Ravensbrück (39)** expanded terror.'],
-        ],
-        pins: ['**Dachau (1933):** First permanent SS camp (model for others)', '**Berlin:** Gestapo HQ (Prinz-Albrecht-Straße) & People’s Court', '**Buchenwald (1937):** Held ~10,000 men seized after Kristallnacht'],
-        quickCheck: ['Keep strictly to pre-war 1933–39 camps inside Germany.', 'Do not cite wartime extermination camps (post-1939) in Paper 3!'],
-      },
     },
     {
-      num: 6, ktNum: 4, pageNo: 30, topicId: 'lesson_4_4', badge: 'MAP 6 · 1938–39',
-      title: 'Kristallnacht (Nov 1938) & Forced Emigration (1933–39)',
-      src: 'images/weimar_nazi_germany/maps/wng_map_l16_kristallnacht_persecution_emigration_1938_39.svg',
-      takeaway: 'By late 1938, coordinated state violence drove terrified Jewish families to emigrate across Europe, Britain (Kindertransport), Palestine, and the Americas — though foreign quotas blocked many.',
-      companion: {
-        photo: { src: 'images/anti_jewish_boycott_1933.jpg', cap: '**April 1933 Boycott, Berlin:** SA guards outside the N. Israel department store — legal exclusion preceded 1938 violence.' },
-        steps: [
-          ['9–10 Nov 38', '**Kristallnacht:** 267+ synagogues burnt, 7,500 shops smashed, **91+ murdered**.'],
-          ['10–12 Nov', '**~30,000 Jewish men** sent to Dachau, Buchenwald & Sachsenhausen; **1bn RM fine**.'],
-          ['1938–39', '**~10,000 children** escaped on British *Kindertransport*; ~300k emigrated total.'],
-        ],
-        pins: ['**Berlin, Frankfurt, Vienna, Aachen:** Major synagogues destroyed', '**Dachau / Buchenwald / Sachsenhausen:** Mass post-pogrom arrests', '**Harwich (UK):** Arrival port for *Kindertransport* refugees'],
-        quickCheck: ['Read the shift from 1933 laws to 1938 coordinated violence.', 'Always remember: emigration was blocked by steep Reich taxes & quotas.'],
-      },
+      num: 4, ktNum: 4, pageNo: 28, topicId: 'lesson_4_4', rotatedFullPage: true,
+      badge: 'MAP 4 · 1938–39', backLabel: 'p. 27', shortLabel: 'Kristallnacht 1938–39',
+      title: 'Kristallnacht (Nov 1938) & Pre-War Kindertransport (1938–39)',
+      src: 'images/weimar_nazi_germany/maps/kdp_wng_map4_kristallnacht_rotated.svg',
+      takeaway: 'Coordinated November 1938 violence hit Jewish communities across Germany and Austria, driving around 10,000 children to Britain on the pre-war Kindertransport.',
     },
   ],
 
@@ -2134,7 +2254,7 @@ export const WEIMAR_COLOUR_CONFIG = {
       ],
       sig: [
         'Being born in defeat permanently poisoned Weimar’s reputation before a single crisis struck.',
-        '**PR & Article 48** returned decisively during the 1929–33 Great Depression (→ Map p. 7 & VF 1 p. 13).',
+        '**PR & Article 48** returned decisively during the 1929–33 Great Depression (→ Map p. 7 & VF 1 p. 12).',
       ],
       figures: [['Friedrich Ebert', '1st Weimar President, 1919–25'], ['Kaiser Wilhelm II', 'Abdicated 9 November 1918'], ['Philipp Scheidemann', 'Proclaimed Republic, 9 Nov 1918']],
       terms: [['Abdication', 'Monarch giving up throne'], ['Armistice', '11 Nov 1918 ceasefire'], ['Dolchstoßlegende', 'Stab-in-the-back myth'], ['Article 48', 'Presidential decree power'], ['PR Voting', 'Seats match vote share'], ['Reichstag', 'Elected German parliament']],
@@ -2142,7 +2262,7 @@ export const WEIMAR_COLOUR_CONFIG = {
       studio: [
         ['1 · Sketch', 'pencil', 'Strengths vs Flaws T-Chart', 'Draw 2 columns: **3 Constitutional strengths** on the left, **3 flaws** on the right (PR, Art. 48, elites).', '**Check:** Aug 1919'],
         ['2 · Speak Aloud', 'speech', '30-Second Birth Pitch', 'Cover the page and explain aloud why the **November Criminals** myth stuck so unfairly to Ebert.', '**Include:** Allied blockade'],
-        ['3 · Judge', 'scale', 'Worst Birth Flaw?', 'Write 2 sentences judging whether **PR**, **Article 48**, or **defeat** weakened Weimar most.', '**Link:** Q2(a) p. 82'],
+        ['3 · Judge', 'scale', 'Worst Birth Flaw?', 'Write 2 sentences judging whether **PR**, **Article 48**, or **defeat** weakened Weimar most.', '**Link:** Q2(a) p. 80'],
       ],
       mapRef: { num: 1, page: 7, label: 'German Revolution & Weimar (1918–19)' },
       imgs: [{ src: 'images/upgraded/gcse-p3/weimar_l01_banner_berlin_revolution_1918.jpg', cap: '**Unter den Linden, Berlin (1918–19):** Pro-republican crowd amid political turmoil following the Kaiser’s abdication' }],
@@ -2180,7 +2300,7 @@ export const WEIMAR_COLOUR_CONFIG = {
       ],
       sig: [
         '1923 destroyed **middle-class trust in paper savings** — scarring voters permanently when the 1929 Crash hit.',
-        'Anger at French troops and hyperinflation directly fuelled Hitler’s **Munich Putsch (Nov 1923)** (→ Map p. 9).',
+        'Anger at Ruhr troops (→ Map p. 9) & hyperinflation fuelled Hitler’s **Munich Putsch (Nov 1923)**.',
       ],
       figures: [['Rosa Luxemburg', 'Spartacist leader (killed 1919)'], ['Wolfgang Kapp', 'Led March 1920 Berlin coup'], ['Walther Rathenau', 'Foreign Minister murdered (1922)']],
       terms: [['Diktat', 'Forced, un-negotiated treaty'], ['Article 231', 'War Guilt Clause'], ['Freikorps', 'Armed ex-soldier units'], ['Passive resistance', 'Paid strike in Ruhr'], ['Hyperinflation', 'Extreme currency collapse'], ['Reparations', '£6.6bn war damages bill']],
@@ -2204,13 +2324,13 @@ export const WEIMAR_COLOUR_CONFIG = {
         { k: '1928–29', t: '**Kellogg–Briand** & **Young Plan** cuts' },
       ],
       sections: [
-        { h: '1 · 1923–24 — Currency & Dawes Plan Recovery', b: [
+        { h: '1 · 1923–29 — Currency, Dawes & Young Plans', b: [
           '**Rentenmark (Nov 1923):** Chancellor **Gustav Stresemann** stopped printing old marks & ended Ruhr passive resistance.',
           '**Dawes Plan (Apr 1924):** Lowered early payments to **1bn marks/yr**; **800m gold marks** in US loans revived industry.',
           '**Young Plan (1929):** Cut total reparations from **£6.6bn to £2bn** (spread to 1988) — lowered taxes before Crash struck.',
         ] },
         { h: '2 · 1925–28 — International Acceptance Abroad', b: [
-          '**Locarno Pact (Oct 1925):** Germany freely accepted western borders (France/Belgium) — won Nobel Peace Prize (1926).',
+          '**Locarno Pact (Oct 1925):** Germany freely accepted western borders (France/Belgium) — Stresemann won Nobel Peace Prize (1926).',
           '**League of Nations (Sep 1926):** Germany joined as a permanent Council member — treated as an equal Great Power.',
           '**Kellogg–Briand Pact (Aug 1928):** **62 nations** pledged not to use war for foreign policy (zero enforcement army).',
         ] },
@@ -2226,7 +2346,7 @@ export const WEIMAR_COLOUR_CONFIG = {
       ],
       sig: [
         'Proved **economic & diplomatic calm** shrank extreme parties dramatically before October 1929.',
-        'Recall how **Source A (p. 79)** uses Locarno & US loans for Q1 inference (→ Map p. 11).',
+        'Recall how **Source A (p. 77)** uses Locarno & US loans for Q1 inference.',
       ],
       figures: [['Gustav Stresemann', 'Chancellor (1923) & Foreign Min.'], ['Charles Dawes', 'US banker behind 1924 loan plan'], ['Aristide Briand', 'French FM at Locarno & 1928']],
       terms: [['Rentenmark', 'Land-backed 1923 currency'], ['Dawes Plan', '1924 US loan recovery'], ['Young Plan', '1929 bill cut to £2bn'], ['Locarno Pact', '1925 western border pact'], ['League of Nations', 'World peacekeeping body'], ['Kellogg–Briand', '1928 anti-war pact']],
@@ -2236,7 +2356,6 @@ export const WEIMAR_COLOUR_CONFIG = {
         ['2 · Speak Aloud', 'speech', '“Dancing on a Volcano”', 'Explain aloud in 30 seconds why Stresemann succeeded abroad yet stayed worried at home.', '**Check:** Eastern borders'],
         ['3 · Compare', 'scale', 'Dawes vs Young Plan', 'List **2 differences** between Dawes (1924) and Young (1929) without mixing years.', '**Check:** 800m vs £2bn'],
       ],
-      mapRef: { num: 3, page: 11, label: 'Locarno & International Recovery (1924–29)' },
       imgs: [{ src: 'images/upgraded/gcse-p3/weimar_l03_banner_locarno_treaties_1925.jpg', cap: '**Locarno Conference (Oct 1925):** Stresemann alongside European statesmen negotiating western border guarantees' }],
     },
 
@@ -2272,7 +2391,7 @@ export const WEIMAR_COLOUR_CONFIG = {
       ],
       sig: [
         'Sharp city-vs-country resentment gave the Nazis a ready audience attacking Weimar “decadence”.',
-        'Notice the contrast: **Bauhaus freedom (1920s)** vs Nazi censorship under Goebbels (**KT 3.3, p. 23**).',
+        'Notice the contrast: **Bauhaus freedom (1920s)** vs Nazi censorship under Goebbels (**KT 3.3, p. 21**).',
       ],
       figures: [['Walter Gropius', 'Founder of Bauhaus design school'], ['Otto Dix', 'Painted harsh realities of war'], ['Fritz Lang', 'Director of Metropolis (1927)']],
       terms: [['Bauhaus', 'Modernist design movement'], ['New Objectivity', 'Blunt, realistic Weimar art'], ['New Woman', 'Independent 1920s lifestyle'], ['Metropolis', '1927 sci-fi Weimar film'], ['Unemployment Act', '1927 national job insurance'], ['Cabaret', 'Outspoken Berlin nightclubs']],
@@ -2317,11 +2436,11 @@ export const WEIMAR_COLOUR_CONFIG = {
       ],
       sig: [
         'Established the core tools Hitler later scaled nationally: **antisemitism, propaganda, Führer rule & SA muscle**.',
-        'Confident by November 1923, Hitler gambled everything on a violent coup (**KT 2.2, p. 15**).',
+        'Confident by November 1923, Hitler gambled everything on a violent coup (**KT 2.2, p. 14**).',
       ],
       figures: [['Anton Drexler', 'Founded DAP in Munich (1919)'], ['Adolf Hitler', 'Seized NSDAP control (Jul 1921)'], ['Ernst Röhm', 'Organised SA street fighters']],
       terms: [['DAP', 'German Workers’ Party (1919)'], ['NSDAP', 'Rebranded Nazi Party (1920)'], ['25-Point Programme', 'Core 1920 Nazi manifesto'], ['SA (Brownshirts)', 'Paramilitary party army'], ['Führerprinzip', 'Single-leader control rule'], ['Völkischer Beobachter', 'Party newspaper (Dec 1920)']],
-      stats: [['~40', 'DAP members (1919)'], ['25', 'Programme points (1920)'], ['~55,000', 'Members by Nov 1923']],
+      stats: [['~40', 'DAP members (1919)'], ['25', 'Programme points (1920)'], ['~55,000', 'members by Nov 1923']],
       studio: [
         ['1 · Sketch', 'pencil', 'DAP → NSDAP Ladder', 'Draw 4 rungs: **1919 DAP → Feb 20 25 Points → Jul 21 Takeover → Aug 21 SA** with 1 fact each.', '**Check:** Swastika 1920'],
         ['2 · Speak Aloud', 'speech', 'Why People Listened', 'Say aloud **3 grievances** inside the 25-Point Programme aimed at angry 1920 voters.', '**Include:** Versailles / Jews'],
@@ -2361,18 +2480,17 @@ export const WEIMAR_COLOUR_CONFIG = {
         ['Long-term turning point: national headlines, *Mein Kampf* blueprint, and the legal *Gau* machine awaited 1929.', 'Switching to ballots turned a regional brawl group into a disciplined nationwide party.'],
       ],
       sig: [
-        'Directly answers **Q2(b) (p. 83)**: why Nazi support stayed small despite efficient party reorganisation.',
-        'When the **1929 Crash** struck, Hitler’s **Gau network & propaganda team** were ready (→ Map p. 16).',
+        'Directly answers **Q2(b) (p. 81)**: why Nazi support stayed small despite efficient party reorganisation.',
+        'When the **1929 Crash** struck, Hitler’s **Gau network & propaganda team** were ready for mass campaigning.',
       ],
       figures: [['Erich Ludendorff', 'WWI general acquitted at trial'], ['Gregor Strasser', 'Northern rival curbed, 1926'], ['Joseph Goebbels', 'Named Berlin Gauleiter (1926)']],
       terms: [['Munich Putsch', 'Failed Nov 1923 armed coup'], ['Mein Kampf', 'Hitler’s 1925 political book'], ['Lebensraum', 'Living space in Eastern Europe'], ['Bamberg (1926)', 'Unified party under Hitler'], ['Gau / Gauleiter', 'Regional Nazi branch / chief'], ['SS (1925)', 'Hitler’s elite bodyguard unit']],
-      stats: [['9 mos', 'Served of 5-yr sentence'], ['2.6%', 'May 1928 Reichstag vote'], ['12', 'Nazi seats in May 1928']],
+      stats: [['9 months', 'served of 5-year sentence'], ['2.6%', 'May 1928 Reichstag vote'], ['12', 'Nazi seats in May 1928']],
       studio: [
         ['1 · Sketch', 'pencil', 'Before vs After Putsch', 'Draw two boxes: **Before (violent, Bavarian)** vs **After (legal, nationwide Gaue)**.', '**Include:** Feb 1926 Bamberg'],
         ['2 · Speak Aloud', 'speech', 'Why a Failure Helped', 'Explain aloud in 40 seconds **3 ways** the 1923–24 trial and prison term helped Hitler later.', '**Check:** Mein Kampf'],
-        ['3 · Judge', 'scale', 'Q2(b) Readiness Check', 'Name **3 reasons** Nazi votes stayed at **2.6%** in May 1928.', '**Link:** Model p. 83'],
+        ['3 · Judge', 'scale', 'Q2(b) Readiness Check', 'Name **3 reasons** Nazi votes stayed at **2.6%** in May 1928.', '**Link:** Model p. 81'],
       ],
-      mapRef: { num: 4, page: 16, label: 'Munich Putsch & Gau Network (1923–28)' },
       imgs: [{ src: 'images/hitler_landsberg_1924.jpg', cap: '**Landsberg Fortress (1924):** Hitler (left) with fellow plotters, including Rudolf Hess, during his lenient 9-month sentence' }],
     },
 
@@ -2382,7 +2500,7 @@ export const WEIMAR_COLOUR_CONFIG = {
       flow: [
         { k: 'Oct 1929', t: '**Wall Street Crash**: US loans pulled back' },
         { k: '1930–32', t: '**Brüning** cuts aid; **~6m unemployed**' },
-        { k: 'Fear', t: '**KPD hits 100 seats**; SA offers “order”' },
+        { k: 'Fear', t: '**KPD surges**; SA offers “order”' },
         { k: 'Surge', t: 'Goebbels’s campaigns → **230 seats (Jul 32)**' },
       ],
       sections: [
@@ -2408,17 +2526,17 @@ export const WEIMAR_COLOUR_CONFIG = {
       ],
       sig: [
         'Explains how the Nazis leaped from **12 seats (1928)** to **230 seats (Jul 1932)** in just four years.',
-        'Yet even at peak crisis, **over 62% of voters did NOT vote Nazi** (→ Collapse Focus p. 19 & Data p. 92).',
+        'Yet even at peak crisis, **over 62% of voters did NOT vote Nazi** (→ Collapse Focus p. 17 & Data p. 90).',
       ],
       figures: [['Heinrich Brüning', '“Hunger Chancellor” (1930–32)'], ['Alfred Hugenberg', 'Media tycoon aiding Nazi reach'], ['Ernst Röhm', 'Built SA to ~400,000 (1932)']],
       terms: [['Wall Street Crash', 'Oct 1929 US market collapse'], ['KPD', 'German Communist Party'], ['Article 48 rule', 'Bypassed Reichstag (1930–32)'], ['Hitler Over Germany', '1932 plane campaign tour'], ['Work and Bread', 'Core Nazi Depression slogan'], ['Middle-class fear', 'Panic over KPD & savings']],
       stats: [['~6.0m', 'Unemployed (Jan 1932)'], ['230', 'Nazi seats (July 1932)'], ['100', 'KPD seats (Nov 1932)']],
       studio: [
         ['1 · Sketch', 'pencil', '4 Voter-Group Pitch Cards', 'List 1 exact Nazi promise for: **Workers**, **Farmers**, **Middle Class**, and **Industrialists**.', '**Check:** KPD fear'],
-        ['2 · Speak Aloud', 'speech', 'Crash → 37.3% Story', 'Trace aloud why **Brüning’s cuts** drove voters away from moderates toward extremes.', '**Include:** ~6m jobless'],
-        ['3 · Check', 'scale', 'Propaganda vs Depression', 'Write 2 sentences judging whether **Depression** or **Goebbels** drove 1930–32 growth more.', '**Link:** Data p. 92'],
+        ['2 · Speak Aloud', 'speech', 'Crash → 37.3% Story', 'Trace aloud why **Brüning’s cuts** drove voters away from moderates towards extremes.', '**Include:** ~6m jobless'],
+        ['3 · Check', 'scale', 'Propaganda vs Depression', 'Write 2 sentences judging whether **Depression** or **Goebbels** drove 1930–32 growth more.', '**Link:** Data p. 90'],
       ],
-      imgs: [{ src: 'images/nazi_poster_our_last_hope.jpg', cap: '**“Our Last Hope: Hitler” (1932):** Mjölnir election poster targeting desperate, exhausted Depression-era voters' }],
+      imgs: [{ src: 'images/weimar_nazi_germany/kt2/wng_l2_3_b3_hitler_goebbels_lustgarten_1932.jpg', cap: '**Lustgarten Rally, Berlin (4 April 1932):** Hitler and Goebbels addressing a mass presidential-election crowd via microphones & loudspeakers' }],
     },
 
     // KT 2.4 (p. 18 <-> Recall pp. 50–51)
@@ -2453,7 +2571,7 @@ export const WEIMAR_COLOUR_CONFIG = {
       ],
       sig: [
         'Hitler entered office **legally** — *not* by armed coup — backed by Weimar’s own conservative establishment.',
-        'Within **eight weeks**, those same conservative brakes vanished (→ Focus p. 19 & KT 3.1 p. 20).',
+        'Within **eight weeks**, those same conservative brakes vanished (→ Focus p. 17 & KT 3.1 p. 18).',
       ],
       figures: [['Paul von Hindenburg', 'President appointing Hitler (Jan 33)'], ['Franz von Papen', 'Vice-Chancellor; plotted deal'], ['Kurt von Schleicher', 'Short-lived Chancellor (Dec 32)']],
       terms: [['Cabinet of Barons', 'Papen’s noble 1932 cabinet'], ['Backstairs intrigue', 'Secret Jan 1933 elite deal'], ['Vice-Chancellor', 'Papen’s 1933 control post'], ['11 Cabinet posts', 'Only 3 held by Nazis (Jan 33)'], ['Article 48 deadlock', 'Decrees without Reichstag'], ['Bohemian corporal', 'Hindenburg’s scorn for Hitler']],
@@ -2461,7 +2579,7 @@ export const WEIMAR_COLOUR_CONFIG = {
       studio: [
         ['1 · Sketch', 'pencil', '3-Chancellor Dominoes', 'Draw 3 tiles: **Brüning (30–32) → Papen (May 32) → Schleicher (Dec 32) → Hitler (Jan 33)**.', '**Check:** Who held Art. 48?'],
         ['2 · Speak Aloud', 'speech', 'Explain Papen’s Error', 'Cover the page and explain aloud why **Papen boasted he had “hired” Hitler** in January 1933.', '**Include:** 3 of 11 posts'],
-        ['3 · Judge', 'scale', 'Votes vs Elites?', 'Write 2 sentences judging whether **voters** or **Papen/Hindenburg** mattered more in Jan 1933.', '**Link:** VF 2 p. 19'],
+        ['3 · Judge', 'scale', 'Votes vs Elites?', 'Write 2 sentences judging whether **voters** or **Papen/Hindenburg** mattered more in Jan 1933.', '**Link:** VF 2 p. 17'],
       ],
       imgs: [{ src: 'images/upgraded/gcse-p3/weimar_l08_banner_papen_schleicher_cabinet_1932.jpg', cap: '**Papen’s “Cabinet of Barons” (1932):** Conservative elites who governed by decree and underestimated Hitler’s ambition' }],
     },
@@ -2498,7 +2616,7 @@ export const WEIMAR_COLOUR_CONFIG = {
       ],
       sig: [
         'In **18 months**, Hitler turned a weak coalition post into absolute, legally unchallenged personal rule.',
-        'Note the exact shift: **SA street violence faded** after June 1934 as **Himmler’s SS** took charge (→ KT 3.2 p. 21).',
+        'Note the exact shift: **SA street violence faded** after June 1934 as **Himmler’s SS** took charge (→ KT 3.2 p. 19).',
       ],
       figures: [['Marinus van der Lubbe', 'Arrested for Reichstag Fire'], ['Ernst Röhm', 'SA chief purged 30 Jun 1934'], ['Hermann Göring', 'Prussian police & Gestapo start']],
       terms: [['Emergency Decree', '28 Feb 1933 rights suspended'], ['Enabling Act', '23 Mar 1933 law-making power'], ['Kroll Opera', 'Venue for Enabling Act vote'], ['One-party state', 'Law of 14 July 1933'], ['Long Knives', '30 Jun 1934 SS purge of SA'], ['Army Oath', '2 Aug 1934 pledge to Hitler']],
@@ -2506,7 +2624,7 @@ export const WEIMAR_COLOUR_CONFIG = {
       studio: [
         ['1 · Sketch', 'pencil', '5-Step Dictatorship Chain', 'Draw 5 arrowed tiles: **Fire → Enabling → One-Party → Long Knives → Army Oath** with dates.', '**Check:** Kroll Opera'],
         ['2 · Speak Aloud', 'speech', 'Why Purge Loyal SA?', 'Explain aloud **2 reasons** Hitler sacrificed Röhm’s SA in June 1934 to secure the German Army.', '**Include:** 2m vs 100k'],
-        ['3 · Contrast', 'scale', 'Legal vs Violent?', 'Note **1 legal tool** and **1 violent act** behind each major 1933–34 step.', '**Link:** VF 3 p. 25'],
+        ['3 · Contrast', 'scale', 'Legal vs Violent?', 'Note **1 legal tool** and **1 violent act** behind each major 1933–34 step.', '**Link:** VF 3 p. 23'],
       ],
       imgs: [{ src: 'images/upgraded/gcse-p3/weimar_l09_banner_reichstag_fire_chamber_1933.jpg', cap: '**Gutted Reichstag Chamber (28 Feb 1933):** Waterlogged ruins the morning after the fire exploited to suspend Weimar liberties' }],
     },
@@ -2534,7 +2652,7 @@ export const WEIMAR_COLOUR_CONFIG = {
         { h: '3 · Control of the Legal System', b: [
           '**Judges:** Joined **National Socialist League for the Maintenance of Law**; swore oaths to uphold Nazi values.',
           '**People’s Court (1934):** Handled treason cases with **hand-picked Nazi judges** & **zero right of appeal**.',
-          '**Note (June 2026 Erratum):** Church policy (**Concordat & Reich Church**) now sits inside **KT 3.3 (p. 23 & VF 3 p. 25)**.',
+          '**Note (June 2026 Erratum):** Church policy (**Concordat & Reich Church**) now sits inside **KT 3.3 (p. 21 & VF 3 p. 23)**.',
         ] },
       ],
       pov: [
@@ -2543,17 +2661,17 @@ export const WEIMAR_COLOUR_CONFIG = {
       ],
       sig: [
         'Removed the Weimar rule of law completely — police could arrest anyone **without trial or jury**.',
-        'Keep pre-war camps strictly inside **1933–39 Germany** (→ Map p. 22).',
+        'Keep pre-war camps strictly inside **1933–39 Germany** (→ Map p. 20).',
       ],
-      figures: [['Heinrich Himmler', 'Head of SS & German Police'], ['Reinhard Heydrich', 'Deputy SS & SD spy chief'], ['Roland Freisler', 'Notorious Nazi legal judge']],
+      figures: [['Heinrich Himmler', 'Head of SS & German Police'], ['Reinhard Heydrich', 'Deputy SS & SD spy chief'], ['Franz Gürtner', 'Reich Minister of Justice (1933–39)']],
       terms: [['SS', 'Himmler’s elite black-shirts'], ['SD', 'Heydrich’s spy/intelligence unit'], ['Gestapo', 'Secret police (no warrant)'], ['Protective custody', 'Imprisonment without trial'], ['Concentration camp', 'Political/terror detention camp'], ['People’s Court', '1934 treason court (no appeal)']],
       stats: [['240,000', 'SS members by 1939'], ['~30,000', 'Gestapo officers total'], ['1933', 'Dachau opened (March)']],
       studio: [
-        ['1 · Sketch', 'pencil', 'Police-State Pyramid', 'Place **Himmler** at top → **SS**, **SD**, **Gestapo** & **Camps** beneath with 1 role each.', '**Check:** Map p. 22'],
+        ['1 · Sketch', 'pencil', 'Police-State Pyramid', 'Place **Himmler** at top → **SS**, **SD**, **Gestapo** & **Camps** beneath with 1 role each.', '**Check:** Map p. 20'],
         ['2 · Speak Aloud', 'speech', 'Informers Myth Buster', 'Explain aloud why **~30,000 Gestapo** seemed to be everywhere across 65m+ Germans.', '**Include:** Denunciations'],
         ['3 · Check', 'scale', 'Erratum Reminder', 'State which **2 Church policies** moved into **KT 3.3** from June 2026.', '**Answer:** Concordat / Reich Ch.'],
       ],
-      mapRef: { num: 5, page: 22, label: 'Police State & Camps (1933–39)' },
+      mapRef: { num: 3, page: 20, label: 'Concentration Camps (1933–39)' },
       imgs: [{ src: 'images/weimar_nazi_germany/kt3/wng_l10_iconic_himmler_heydrich_1938.jpg', cap: '**Himmler (left) & Heydrich (March 1938):** Leaders of the SS, Gestapo, SD and concentration camp system' }],
     },
 
@@ -2588,16 +2706,16 @@ export const WEIMAR_COLOUR_CONFIG = {
         ['Propaganda had limits: foreign broadcasts persisted, jazz stayed popular, and Churches retained deep loyalty.', 'Behind every rally stood censorship and the Gestapo — citizens knew questioning carried real risk.'],
       ],
       sig: [
-        '**June 2026 Issue 6 Erratum:** Always place **Concordat (Jul 1933)** & **Reich Church (1933)** inside KT 3.3 (→ VF 3 p. 25).',
-        'Pair **VE 301 radio** with the **c. 1938 dial** note right — post-Anschluss sets added Vienna, Linz, Graz & Innsbruck.',
+        '**June 2026 Issue 6 Erratum:** Always place **Concordat (Jul 1933)** & **Reich Church (1933)** inside KT 3.3 (→ VF 3 p. 23).',
+        'Pair **VE 301 radio** with the **c. 1938 dial caption above** — post-Anschluss sets added Vienna, Linz, Graz & Innsbruck.',
       ],
       figures: [['Joseph Goebbels', 'Minister of Propaganda (1933)'], ['Albert Speer', 'Rally designer & Reich architect'], ['Ludwig Müller', 'Head of Nazi Reich Church (1933)']],
       terms: [['Censorship', 'Banning rival ideas & news'], ['Volksempfänger', 'Short-range “People’s Radio”'], ['Degenerate art', 'Modern art banned by Nazis'], ['1936 Olympics', 'Berlin showcase (Jesse Owens)'], ['Concordat (1933)', 'Hitler–Pope Catholic pact'], ['Reich Church', 'State-backed Protestant body']],
-      stats: [['~70%', 'Homes owning radio (1939)'], ['20k+', 'Books burnt (May 1933)'], ['4 golds', 'Won by Jesse Owens (1936)']],
+      stats: [['~70%', 'Homes owning radio (1939)'], ['20k+', 'Books burnt (May 1933)'], ['4 golds', 'won by Jesse Owens (1936)']],
       studio: [
         ['1 · Sketch', 'pencil', 'Goebbels’s 4-Spoke Wheel', 'Put **Controlling Minds** at centre → **Radio/Press**, **Rallies/Sport**, **Arts**, **Churches**.', '**Erratum:** KT 3.3'],
         ['2 · Speak Aloud', 'speech', '1936 Olympics Goal vs Limit', 'Say aloud **2 Nazi wins** at Berlin 1936 and **1 moment** undermining Nazi racial claims.', '**Check:** Jesse Owens'],
-        ['3 · Compare', 'scale', 'Concordat vs Reich Church', 'Contrast Hitler’s deal with **Catholics** versus **Protestants** in 1933.', '**Link:** VF 3 p. 25'],
+        ['3 · Compare', 'scale', 'Concordat vs Reich Church', 'Contrast Hitler’s deal with **Catholics** versus **Protestants** in 1933.', '**Link:** VF 3 p. 23'],
       ],
       imgs: [{ src: 'images/weimar_nazi_germany/kt3/wng_l11_s1_volksempfaenger_ve301_hires.jpg', cap: '**VE 301 *Volksempfänger* Radio (c. 1938):** Short-range Bakelite dial listing German & post-Anschluss Austrian transmitters only' }],
     },
@@ -2619,7 +2737,7 @@ export const WEIMAR_COLOUR_CONFIG = {
         ] },
         { h: '2 · Opposition From the Churches', b: [
           '**Confessing Church (1934):** Founded by **Pastor Martin Niemöller** & **Dietrich Bonhoeffer** against the Reich Church.',
-          '**Courage & cost:** **~6,000 pastors joined** (vs ~2,000 German Christians); **~800 arrested** — Niemöller jailed **1937–45**.',
+          '**Courage & cost:** **~6,000 pastors joined** (vs ~2,000 German Christians); **~800 arrested** — Niemöller jailed **from 1937**.',
           '**Catholic voice:** **Pope Pius XI’s *With Burning Anxiety* (1937)** attacked Nazi racial ideas inside 11,000 churches.',
         ] },
         { h: '3 · Opposition From the Young', b: [
@@ -2634,15 +2752,15 @@ export const WEIMAR_COLOUR_CONFIG = {
       ],
       sig: [
         'Balance every essay: **opposition existed, yet never overturned the police state** during 1933–39.',
-        'Directly counters exaggerated claims inside **Interpretation 1 (Q3d p. 87)**.',
+        'Directly counters exaggerated claims inside **Interpretation 1 (Q3d p. 85)**.',
       ],
-      figures: [['Martin Niemöller', 'Confessing Church leader (jailed 37)'], ['Dietrich Bonhoeffer', 'Pastor opposing Reich Church'], ['August Landmesser', 'Refused salute (Hamburg, 1936)']],
+      figures: [['Martin Niemöller', 'Confessing Church leader (jailed 1937)'], ['Dietrich Bonhoeffer', 'Pastor opposing Reich Church'], ['August Landmesser', 'Refused salute (Hamburg, 1936)']],
       terms: [['Conformity', 'Going along publicly with rules'], ['Passive resistance', 'Non-violent everyday defiance'], ['Confessing Church', '1934 independent Protestant group'], ['With Burning Anxiety', '1937 papal critique letter'], ['Edelweiss Pirates', 'Working-class rebel youth'], ['Swing Youth', 'Jazz-loving rebel teenagers']],
       stats: [['~6,000', 'Confessing Church pastors'], ['~800', 'Pastors jailed by 1937'], ['1936', 'Landmesser dockyard photo']],
       studio: [
         ['1 · Sketch', 'pencil', 'Spectrum of Behaviour', 'Draw a line from **Active Support → Conformity → Cultural Defiance → Resistance**; place 4 groups.', '**Include:** Pirates / Swing'],
         ['2 · Speak Aloud', 'speech', 'Pirates vs Swing Youth', 'State aloud **2 differences** in class and style between **Edelweiss Pirates** and **Swing Youth**.', '**Check:** Music & patrols'],
-        ['3 · Judge', 'scale', 'Why No Coup Pre-1939?', 'List **3 reasons** opposition stayed limited (fear, divided groups, early successes).', '**Link:** VF 3 p. 25'],
+        ['3 · Judge', 'scale', 'Why No Coup Pre-1939?', 'List **3 reasons** opposition stayed limited (fear, divided groups, early successes).', '**Link:** VF 3 p. 23'],
       ],
       imgs: [{ src: 'images/upgraded/gcse-p3/weimar_l12_banner_august_landmesser_1936.jpg', cap: '**Blohm+Voss Shipyard, Hamburg (13 Jun 1936):** One worker keeping arms folded amid mass Nazi salutes' }],
     },
@@ -2664,13 +2782,13 @@ export const WEIMAR_COLOUR_CONFIG = {
         ] },
         { h: '2 · Marriage, Family & Birth Policies', b: [
           '**Marriage Loans (Jun 1933):** **1,000 RM** loan cancelled **25% per child** — conditional on wives quitting paid jobs.',
-          '**Mother’s Cross (1938):** Bronze (4 kids), Silver (6), Gold (8+) awarded annually on Hitler’s mother’s birthday.',
+          '**Mother’s Cross (1938):** Bronze (4 children), Silver (6), Gold (8+) awarded annually on Hitler’s mother’s birthday.',
           '***Lebensborn* (1935):** Homes encouraging unmarried “Aryan” women to bear children with SS officers; divorce eased.',
         ] },
         { h: '3 · Employment Cuts & Late-1930s Reversal', b: [
           '**Early bans (1933–36):** Dismissed female doctors, judges & civil servants; cut university female quota to **10%**.',
           '**Mixed results:** Births rose **14.7 → 19.7 per 1,000 (1933–38)**, *yet* stayed below 1900 levels.',
-          '**Rearmament U-turn (1937+):** Labour shortages forced loans rules eased — **working women rose 11.6m (33) → 14.6m (39)**.',
+          '**Rearmament U-turn (1937+):** Labour shortages forced loan rules to be eased — **working women rose 11.6m (33) → 14.6m (39)**.',
         ] },
       ],
       pov: [
@@ -2679,7 +2797,7 @@ export const WEIMAR_COLOUR_CONFIG = {
       ],
       sig: [
         'Shows classic Nazi contradiction: **ideology (stay home) vs economic reality (factory war needs)**.',
-        'Contrast directly with Weimar’s **“New Woman”** (10% MPs, offices, shorter skirts — **KT 1.4, p. 12**).',
+        'Contrast directly with Weimar’s **“New Woman”** (10% MPs, offices, shorter skirts — **KT 1.4, p. 11**).',
       ],
       figures: [['Gertrud Scholtz-Klink', 'Head of Nazi Women’s League'], ['Leni Riefenstahl', 'Female director (exception)'], ['Adolf Hitler', 'Promoted “Three Ks” domestic ideal']],
       terms: [['Three Ks', 'Children, kitchen & church'], ['Marriage Loans', '1933: 1,000 RM (25% off/child)'], ['Mother’s Cross', 'Medals for 4, 6 or 8+ children'], ['Lebensborn', '1935 SS birth-rate programme'], ['NS-Frauenschaft', 'Nazi Women’s League'], ['Duty Year', '1938 unpaid farm/home year']],
@@ -2687,7 +2805,7 @@ export const WEIMAR_COLOUR_CONFIG = {
       studio: [
         ['1 · Sketch', 'pencil', 'Weimar vs Nazi Women', 'Draw 2 columns comparing **Politics, Jobs, Appearance & Home** in 1924–29 vs 1933–39.', '**Check:** 10% MPs vs 0'],
         ['2 · Speak Aloud', 'speech', '1937 U-Turn Explained', 'Explain aloud why **rearmament** caused the regime to pull women back into factories.', '**Include:** 11.6m → 14.6m'],
-        ['3 · Judge', 'scale', 'Did Policy Succeed?', 'Write 2 sentences weighing **birth-rate rises** against **missed targets & 1937 reversal**.', '**Link:** VF 4 p. 31'],
+        ['3 · Judge', 'scale', 'Did Policy Succeed?', 'Write 2 sentences weighing **birth-rate rises** against **missed targets & 1937 reversal**.', '**Link:** VF 4 p. 29'],
       ],
       imgs: [{ src: 'images/upgraded/gcse-p3/weimar_l13_banner_ns_frauenschaft_assembly.jpg', cap: '**NS-Frauenschaft Assembly (c. 1935–38):** Mass women’s gathering promoting Nazi domesticity and motherhood duties' }],
     },
@@ -2715,7 +2833,7 @@ export const WEIMAR_COLOUR_CONFIG = {
         { h: '3 · Appeal Versus Compulsion (Paper 3 Debate)', b: [
           '**Why many joined early:** Uniforms, campfires, hiking, sports & belonging offered fun away from strict parents.',
           '**Growing resentment:** Late-1930s military drills bored older teens; rival clubs (e.g., Catholic youth) were shut down.',
-          '**Evidence link:** Directly underpins **Paper 3 Exam Masterclass Q3(a–d) (pp. 80 & 84–87)**.',
+          '**Evidence link:** Directly underpins **Paper 3 Exam Masterclass Q3(a–d) (pp. 78 & 82–85)**.',
         ] },
       ],
       pov: [
@@ -2723,15 +2841,15 @@ export const WEIMAR_COLOUR_CONFIG = {
         ['Mandatory 1936 & 1939 laws, banned rival clubs, and 97% Nazi-aligned teachers forced rigid indoctrination.', 'Rising defiance (Edelweiss Pirates & Swing Youth) showed youth control never achieved total obedience.'],
       ],
       sig: [
-        '**Direct exam anchor** for this book’s full **Q3(a)–(d) worked model spread (pp. 80, 84–87)**.',
+        '**Direct exam anchor** for this book’s full **Q3(a)–(d) worked model spread (pp. 78, 82–85)**.',
         'Always cover **both** youth groups (*outside school*) AND **curriculum/teachers** (*inside school*).',
       ],
       figures: [['Baldur von Schirach', 'Reich Youth Leader, 1933'], ['Bernhard Rust', 'Minister of Education (1934)'], ['Edelweiss Pirates', 'Rejected compulsory drills']],
-      terms: [['Hitler Youth (HJ)', 'Boys’ Nazi group (14–18)'], ['BDM', 'League of German Maidens'], ['Nazi Teachers’ League', '~97% of teachers enrolled'], ['Dec 1936 Law', 'State claim over all youth'], ['Napolas', 'Elite Nazi boarding schools'], ['Eugenics', 'False racial biology lessons']],
+      terms: [['Hitler Youth (HJ)', 'Boys’ Nazi group (14&#8209;18)'], ['BDM', 'League of German Maidens'], ['Nazi Teachers’ League', '~97% of teachers enrolled'], ['Dec 1936 Law', 'State claim over all youth'], ['Napolas', 'Elite Nazi boarding schools'], ['Eugenics', 'False racial biology lessons']],
       stats: [['3.5m', 'Youth members by late 1934'], ['~8.0m', 'Members after Mar 1939 law'], ['~97%', 'Teachers in Nazi League']],
       studio: [
         ['1 · Sketch', 'pencil', 'Boys vs Girls Youth Grid', 'Compare **Ages 10–18**, **Key Activities** & **Future Role** for Hitler Youth vs BDM.', '**Check:** PE 15%'],
-        ['2 · Speak Aloud', 'speech', 'Q3(d) Two-Side Pitch', 'State aloud **1 fact supporting Int 2 (appeal)** and **1 fact supporting Int 1 (compulsion)**.', '**Link:** pp. 86–87'],
+        ['2 · Speak Aloud', 'speech', 'Q3(d) Two-Side Pitch', 'State aloud **1 fact supporting Int 2 (appeal)** and **1 fact supporting Int 1 (compulsion)**.', '**Link:** pp. 84–85'],
         ['3 · Check', 'scale', 'Inside vs Outside School', 'List **2 classroom changes** (syllabus/teachers) and **2 out-of-school laws** (1936/1939).', '**Target:** Full breadth'],
       ],
       imgs: [{ src: 'images/upgraded/gcse-p3/weimar_l14_banner_hitler_youth_nuremberg_1935.jpg', cap: '**Nuremberg (September 1935):** Hitler and Reich Youth Leader Baldur von Schirach inspecting Hitler Youth ranks' }],
@@ -2797,7 +2915,7 @@ export const WEIMAR_COLOUR_CONFIG = {
           '**Disabled people:** **July 1933 Sterilisation Law** forced **~320k–400k** people with inherited/mental conditions to be sterilised.',
           '**Other groups:** Roma & Sinti barred from towns/sent to camps; **~50k gay men** convicted; Slavs portrayed as inferior.',
         ] },
-        { h: '2 · Escalation Against Jewish People (1933–37)', b: [
+        { h: '2 · Escalation Against Jewish People (1933–38)', b: [
           '**1 Apr 1933 Boycott:** SA picketed Jewish shops; **Civil Service Law** sacked Jewish judges, teachers & doctors.',
           '**Nuremberg Laws (15 Sep 1935):** *Reich Citizenship Law* stripped German citizenship; *Blood Protection Law* banned intermarriage.',
           '**Daily isolation:** School expulsions, park bans, *Der Stürmer* hatred & property seized (*Aryanisation*, 1938).',
@@ -2814,17 +2932,17 @@ export const WEIMAR_COLOUR_CONFIG = {
       ],
       sig: [
         '**Strict Paper 3 boundary:** Stop precisely at **September 1939** (pre-war exclusion, *Kristallnacht*, forced emigration).',
-        'Pair with **Map 6 (p. 30)** and **Visual Focus 4 (p. 31)** for complete sober precision.',
+        'Pair with **Map 4 (p. 28)** and **Visual Focus 4 (p. 29)** for complete sober precision.',
       ],
       figures: [['Reinhard Heydrich', 'Sent 10 Nov 1938 arrest orders'], ['Julius Streicher', 'Published Der Stürmer hatred'], ['Joseph Goebbels', 'Helped spark Nov 1938 pogrom']],
       terms: [['Eugenics', 'False “racial improvement” ideas'], ['Sterilisation Law', 'July 1933 forced surgery'], ['Nuremberg Laws', '1935 loss of citizenship'], ['Aryanisation', 'Forced seizure of Jewish firms'], ['Kristallnacht', '9–10 Nov 1938 pogrom'], ['Kindertransport', '1938–39 UK child rescue']],
-      stats: [['15 Sep 35', 'Nuremberg Laws enacted'], ['~30,000', 'Men jailed after Kristallnacht'], ['1bn RM', 'Fine levied on Jewish citizens']],
+      stats: [['15 Sep 35', 'Nuremberg Laws enacted'], ['~30,000', 'Men sent to camps (Nov 1938)'], ['1bn RM', 'Fine levied on Jewish citizens']],
       studio: [
         ['1 · Sketch', 'pencil', '1933 → 1939 Escalator', 'Mark 4 dates: **Apr 1933 Boycott → Sep 1935 Nuremberg → 1938 Bans → Nov 1938 Pogrom**.', '**Stop at:** Sep 1939'],
         ['2 · Speak Aloud', 'speech', 'Why Nov 1938 Shifted Policy', 'Explain calmly how *Kristallnacht* differed from 1933–37 legal restrictions in scale & method.', '**Include:** Heydrich orders'],
         ['3 · Check', 'scale', 'All Minority Groups', 'Recall **1 exact policy** affecting **Roma/Sinti**, **disabled people**, **gay men**, and **Slavs**.', '**Check:** 1933 Law'],
       ],
-      mapRef: { num: 6, page: 30, label: 'Kristallnacht & Emigration (1938–39)' },
+      mapRef: { num: 4, page: 28, label: 'Kristallnacht & Kindertransport (1938–39)' },
       imgs: [{ src: 'images/upgraded/gcse-p3/weimar_l16_banner_aachen_synagogue_kristallnacht_1938.jpg', cap: '**Old Synagogue, Aachen (Nov 1938):** Interior destruction following coordinated state-directed *Kristallnacht* arson' }],
     },
   ],
@@ -2863,28 +2981,28 @@ export const WEIMAR_COLOUR_CONFIG = {
   whosWhoRunSub: ['KT 1–2 Key Figures (1–8)', 'KT 3–4 Key Figures (9–16)'],
   whosWhoPortraits: [
     { name: 'Friedrich Ebert', role: 'SPD President', dates: '1871–1925', ktNum: 1, img: 'images/weimar_nazi_germany/kt1/wng_l01_cameo_friedrich_ebert.jpg', crop: 'top', facts: ['Led 1918 republic & Armistice', 'Ebert–Groener Pact (Nov 1918)', 'Used Article 48 136 times'] },
-    { name: 'Marie Juchacz', role: 'SPD Deputy', dates: '1879–1956', ktNum: 1, img: 'images/aqa_germany/ki_marie_juchacz.jpg', crop: 'top', facts: ['First woman to address parliament', 'Spoke in Weimar (Feb 1919)', 'Symbol of 1919 women’s vote'] },
+    { name: 'Marie Juchacz', role: 'SPD Deputy', dates: '1879–1956', ktNum: 1, img: 'images/aqa_germany/ki_marie_juchacz.jpg', crop: 'top', cropBox: [0.06, 0.04, 0.44, 0.42], facts: ['First woman to address parliament', 'Spoke in Weimar (Feb 1919)', 'Symbol of 1919 women’s vote'] },
     { name: 'Walther Rathenau', role: 'Foreign Minister', dates: '1867–1922', ktNum: 1, img: 'images/weimar_nazi_germany/kt1/wng_l02_cameo_walther_rathenau.jpg', crop: 'top', facts: ['Signed Rapallo Treaty (1922)', 'Targeted as Jewish republican', 'Murdered by far-right gunmen'] },
-    { name: 'Gustav Stresemann', role: 'Chancellor / FM', dates: '1878–1929', ktNum: 1, img: 'images/weimar_nazi_germany/kt1/wng_l03_cameo_gustav_stresemann.jpg', crop: 'top', facts: ['Rentenmark (23) & Dawes (24)', 'Locarno (25) & League (26)', 'Died weeks before 1929 Crash'] },
+    { name: 'Gustav Stresemann', role: 'Chancellor / FM', dates: '1878–1929', ktNum: 1, img: 'images/weimar_nazi_germany/kt1/wng_l03_b4_stresemann_kellogg_briand_1928.jpg', crop: 'top', cropBox: [0.24, 0.16, 0.25, 0.38], facts: ['Rentenmark (23) & Dawes (24)', 'Locarno (25) & League (26)', 'Died weeks before 1929 Crash'] },
     { name: 'Walter Gropius', role: 'Bauhaus Founder', dates: '1883–1969', ktNum: 1, img: 'images/weimar_nazi_germany/kt1/wng_l04_cameo_walter_gropius_1919.jpg', crop: 'top', facts: ['Led modernist design school', 'Steel/glass Dessau campus (25)', 'Condemned by Nazi critics'] },
-    { name: 'Heinrich Brüning', role: 'Chancellor', dates: '1930–1932', ktNum: 2, img: 'images/weimar_nazi_germany/kt2/wng_l2_3_cameo_heinrich_bruning_1931.jpg', crop: 'top', facts: ['Cut benefits; raised taxes', 'Ruled via Article 48 decrees', 'Nicknamed “Hunger Chancellor”'] },
+    { name: 'Heinrich Brüning', role: 'Chancellor', dates: '1885–1970', ktNum: 2, img: 'images/weimar_nazi_germany/kt2/wng_l2_3_cameo_heinrich_bruning_1931.jpg', crop: 'top', facts: ['Cut benefits; raised taxes', 'Ruled via Article 48 decrees', 'Nicknamed “Hunger Chancellor”'] },
     { name: 'Kurt von Schleicher', role: 'General / Chanc.', dates: '1882–1934', ktNum: 2, img: 'images/upgraded/gcse-p3/weimar_l08_s1_kurt_von_schleicher_1932.jpg', crop: 'top', facts: ['Last Weimar Chancellor (Dec 32)', 'Failed to split Nazi Party', 'Murdered in Long Knives (34)'] },
-    { name: 'Paul von Hindenburg', role: 'Reich President', dates: '1925–1934', ktNum: 2, img: 'images/weimar_nazi_germany/kt2/wng_l2_4_cameo_paul_von_hindenburg.jpg', crop: 'top', facts: ['Beat Hitler 53%–37% (Apr 32)', 'Appointed Hitler (30 Jan 33)', 'Death freed Führer post (34)'] },
+    { name: 'Paul von Hindenburg', role: 'Reich President', dates: '1847–1934', ktNum: 2, img: 'images/weimar_nazi_germany/kt2/wng_l2_4_cameo_paul_von_hindenburg.jpg', crop: 'top', facts: ['Beat Hitler 53%–37% (Apr 32)', 'Appointed Hitler (30 Jan 33)', 'Death freed Führer post (34)'] },
 
     { name: 'Adolf Hitler', role: 'NSDAP / Führer', dates: '1889–1945', ktNum: 2, img: 'images/weimar_nazi_germany/kt2/wng_l2_1_cameo_hitler_early_1923.jpg', crop: 'top', facts: ['Took over NSDAP (Jul 1921)', 'Chancellor Jan 1933; Enabling Act', 'Merged Führer post (Aug 1934)'] },
     { name: 'Ernst Röhm', role: 'SA Commander', dates: '1887–1934', ktNum: 3, img: 'images/weimar_individuals/ernst_r_hm.jpg', crop: 'top', facts: ['Grew SA past 2 million men', 'Wanted SA merged into Army', 'Purged 30 June 1934 (SS)'] },
-    { name: 'Himmler & Heydrich', role: 'SS, Gestapo & SD', dates: '1933–1939', ktNum: 3, img: 'images/weimar_nazi_germany/kt3/wng_l10_iconic_himmler_heydrich_1938.jpg', crop: 'top', facts: ['Ran camps, SS & Gestapo', 'Heydrich led SD & 1938 orders', 'Built police state past courts'] },
+    { name: 'Himmler & Heydrich', role: 'SS, Gestapo & SD', dates: '1933–1939', ktNum: 3, img: 'images/weimar_nazi_germany/kt3/wng_l10_iconic_himmler_heydrich_1938.jpg', crop: 'top', facts: ['Ran camps, SS & Gestapo', 'Heydrich led SD & 1938 orders', 'Built police state bypassing courts'] },
     { name: 'Joseph Goebbels', role: 'Propaganda Min.', dates: '1897–1945', ktNum: 3, img: 'images/weimar_individuals/joseph_goebbels.jpg', crop: 'top', facts: ['Censored press, film & arts', 'Backed VE 301 radio & rallies', 'Co-sparked Nov 1938 pogrom'] },
-    { name: 'Martin Niemöller', role: 'Confessing Church', dates: '1892–1984', ktNum: 3, img: 'images/weimar_individuals/martin_niem_ller.jpg', crop: 'top', facts: ['Resisted Nazi Reich Church', 'Led Pastors’ Emergency League', 'Imprisoned from 1937 onward'] },
-    { name: 'Dietrich Bonhoeffer', role: 'Pastor & Critic', dates: '1906–1945', ktNum: 3, img: 'images/weimar_individuals/dietrich_bonhoeffer.jpg', crop: 'top', facts: ['Joined Confessing Church (34)', 'Ran underground seminary', 'Opposed Nazi racial decrees'] },
+    { name: 'Martin Niemöller', role: 'Confessing Church', dates: '1892–1984', ktNum: 3, img: 'images/weimar_individuals/martin_niem_ller.jpg', crop: 'top', facts: ['Resisted Nazi Reich Church', 'Led Pastors’ Emergency League', 'Imprisoned from 1937 onwards'] },
+    { name: 'Dietrich Bonhoeffer', role: 'Pastor & Critic', dates: '1906–1945', ktNum: 3, img: 'images/weimar_individuals/dietrich_bonhoeffer.jpg', crop: 'top', facts: ['Joined Confessing Church (1934)', 'Ran underground seminary', 'Opposed Nazi racial decrees'] },
     { name: 'Gertrud Scholtz-Klink', role: 'Women’s Leader', dates: '1902–1999', ktNum: 4, img: 'images/weimar_individuals/gertrud_scholtz_klink.jpg', crop: 'top', facts: ['Headed NS-Frauenschaft', 'Promoted domestic motherhood', 'Spread Three Ks across millions'] },
-    { name: 'Baldur von Schirach', role: 'Youth Leader', dates: '1907–1974', ktNum: 4, img: 'images/weimar_nazi_germany/kt4/wng_kt4_l14_cameo_baldur_von_schirach_1937.jpg', crop: 'top', facts: ['Ran Hitler Youth & BDM', 'Expanded groups via 1936 law', 'Reached ~8m members (1939)'] },
+    { name: 'Baldur von Schirach', role: 'Youth Leader', dates: '1907–1974', ktNum: 4, img: 'images/weimar_nazi_germany/kt4/wng_kt4_l14_cameo_baldur_von_schirach_1937.jpg', crop: 'top', cropBox: [0.33, 0.16, 0.30, 0.32], facts: ['Ran Hitler Youth & BDM', 'Expanded groups via 1936 law', 'Reached ~8m members (1939)'] },
   ],
 
   // Required for Gate 6 (mock overlap check against kdp_book_mock_presets.json)
   examPracticeBank: [
     {
-      group: 'Paper 3 Section A — Fresh Practice Stems (p. 79)',
+      group: 'Paper 3 Section A — Fresh Practice Stems (p. 77)',
       items: [
         { q: 'Q1', stem: 'Give two things you can infer from Source A about the recovery of the Weimar Republic in the years 1924–29.', marks: '4m' },
         { q: 'Q2(a)', stem: 'Explain why the Weimar Constitution created weaknesses for the new Republic in the years 1919–29.', marks: '12m' },
@@ -2892,7 +3010,7 @@ export const WEIMAR_COLOUR_CONFIG = {
       ],
     },
     {
-      group: 'Paper 3 Section B — Fresh Practice Stems (p. 80)',
+      group: 'Paper 3 Section B — Fresh Practice Stems (p. 78)',
       items: [
         { q: 'Q3(a)', stem: 'How useful are Sources B and C for an enquiry into Nazi policies towards the young in the years 1933–39?', marks: '8m' },
         { q: 'Q3(b)', stem: 'Study Interpretations 1 and 2. They give different views about Nazi policies towards the young in the years 1933–39. What is the main difference between these views?', marks: '4m' },
@@ -2902,16 +3020,16 @@ export const WEIMAR_COLOUR_CONFIG = {
     },
   ],
 
-  // 4-Page Fillable Visual Knowledge Organiser Timeline (pp. 88–91)
+  // 4-Page Fillable Visual Knowledge Organiser Timeline (pp. 86–89)
   fillableTimelineOrganiser: [
     {
-      pageNum: 88, ktBadge: 'PART 1 OF 4 · KT 1 · 1918–1929',
+      pageNum: 86, ktBadge: 'PART 1 OF 4 · KT 1 · 1918–1929',
       heading: 'Fillable Visual Knowledge Organiser: 1918–1929',
       range: 'The Weimar Republic: Birth, Crisis & Recovery',
       accentKt: 1, hasExamClock: false,
       rows: [
         {
-          ktNum: 1, code: '1.1', dates: '1918–19', title: 'Origins & Weimar Constitution', checkPages: 'Check: pp. 6–7, 13',
+          ktNum: 1, code: '1.1', dates: '1918–19', title: 'Origins & Weimar Constitution', checkPages: 'Check: pp. 6–7, 12',
           stages: [
             { tag: 'NOV 1918', prompt: 'Abdication & Armistice', cue: 'Kiel mutiny & stab-in-back' },
             { tag: 'AUG 1919', prompt: 'Constitution Strengths', cue: '20+ vote & Bill of Rights' },
@@ -2931,25 +3049,25 @@ export const WEIMAR_COLOUR_CONFIG = {
           wordBank: ['Article 231', 'Polish Corridor', 'Luxemburg', 'Wolfgang Kapp', 'Passive resistance', '4.2tn marks = $1'],
         },
         {
-          ktNum: 1, code: '1.3–1.4', dates: '1924–29', title: 'Recovery & Changes in Society', checkPages: 'Check: pp. 10–12',
+          ktNum: 1, code: '1.3–1.4', dates: '1924–29', title: 'Recovery & Changes in Society', checkPages: 'Check: pp. 10–11',
           stages: [
             { tag: '1923–24', prompt: 'Rentenmark & Dawes', cue: '800m gold marks US loans' },
             { tag: '1925–29', prompt: 'Locarno, League & Young', cue: 'Western borders & £2bn bill' },
             { tag: 'SOCIETY', prompt: 'Living, Women & Culture', cue: '10% MPs, Bauhaus & backlash' },
           ],
           linkPrompt: 'Link → Explain Stresemann’s “dancing on a volcano” warning:',
-          wordBank: ['Rentenmark', 'Dawes Plan (24)', 'Locarno Pact (25)', 'League (1926)', 'Bauhaus / Dix', 'New Woman'],
+          wordBank: ['Rentenmark', 'Dawes Plan (1924)', 'Locarno Pact (1925)', 'League (1926)', 'Bauhaus / Dix', 'New Woman'],
         },
       ],
     },
     {
-      pageNum: 89, ktBadge: 'PART 2 OF 4 · KT 2 · 1919–1933',
+      pageNum: 87, ktBadge: 'PART 2 OF 4 · KT 2 · 1919–1933',
       heading: 'Fillable Visual Knowledge Organiser: 1919–1933',
       range: 'Hitler’s Rise to Power & Backstairs Deal',
       accentKt: 2, hasExamClock: false,
       rows: [
         {
-          ktNum: 2, code: '2.1', dates: '1919–22', title: 'Early Nazi Party & SA', checkPages: 'Check: p. 14',
+          ktNum: 2, code: '2.1', dates: '1919–22', title: 'Early Nazi Party & SA', checkPages: 'Check: p. 13',
           stages: [
             { tag: '1919–20', prompt: 'DAP & 25 Points', cue: 'Drexler, Munich & swastika' },
             { tag: 'JUL 1921', prompt: 'Hitler Sole Leader', cue: 'Führerprinzip & oratory' },
@@ -2959,17 +3077,17 @@ export const WEIMAR_COLOUR_CONFIG = {
           wordBank: ['Anton Drexler', '25-Point Prog.', 'NSDAP', 'Ernst Röhm', 'Swastika', '55k members'],
         },
         {
-          ktNum: 2, code: '2.2', dates: '1923–28', title: 'Munich Putsch & Lean Years', checkPages: 'Check: pp. 15–16',
+          ktNum: 2, code: '2.2', dates: '1923–28', title: 'Munich Putsch & Lean Years', checkPages: 'Check: p. 14',
           stages: [
             { tag: 'NOV 1923', prompt: 'Putsch Failed', cue: '16 Nazis dead; police loyal' },
-            { tag: '1924–25', prompt: 'Trial & Mein Kampf', cue: '9 mos jail; legal path shift' },
+            { tag: '1924–25', prompt: 'Trial & Mein Kampf', cue: '9 months prison; legal path shift' },
             { tag: '1926–28', prompt: 'Bamberg & Gaue', cue: '34 districts; just 2.6% vote' },
           ],
           linkPrompt: 'Link → Why did Nazi support stay tiny in May 1928 (Q2b)?',
           wordBank: ['Ludendorff', 'Landsberg (1924)', 'Mein Kampf', 'Bamberg (1926)', 'Strasser split', '12 seats (1928)'],
         },
         {
-          ktNum: 2, code: '2.3–2.4', dates: '1929–33', title: 'Depression & Jan 1933 Deal', checkPages: 'Check: pp. 17–19',
+          ktNum: 2, code: '2.3–2.4', dates: '1929–33', title: 'Depression & Jan 1933 Deal', checkPages: 'Check: pp. 15–17',
           stages: [
             { tag: '1929–32', prompt: 'Crash & 6m Jobless', cue: 'Brüning cuts & KPD 100 seats' },
             { tag: '1932', prompt: 'Elections & Dip', cue: '230 Jul → 196 Nov; Schleicher' },
@@ -2981,13 +3099,13 @@ export const WEIMAR_COLOUR_CONFIG = {
       ],
     },
     {
-      pageNum: 90, ktBadge: 'PART 3 OF 4 · KT 3 · 1933–1939',
+      pageNum: 88, ktBadge: 'PART 3 OF 4 · KT 3 · 1933–1939',
       heading: 'Fillable Visual Knowledge Organiser: Control',
       range: 'Dictatorship, Police State, Propaganda & Opposition',
       accentKt: 3, hasExamClock: false,
       rows: [
         {
-          ktNum: 3, code: '3.1', dates: '1933–34', title: 'Creation of a Dictatorship', checkPages: 'Check: p. 20, 25',
+          ktNum: 3, code: '3.1', dates: '1933–34', title: 'Creation of a Dictatorship', checkPages: 'Check: pp. 18, 23',
           stages: [
             { tag: 'FEB 1933', prompt: 'Fire & Decree', cue: 'Rights suspended; 4k jailed' },
             { tag: 'MAR–JUL', prompt: 'Enabling & Bans', cue: '444–94; unions & parties gone' },
@@ -2997,35 +3115,35 @@ export const WEIMAR_COLOUR_CONFIG = {
           wordBank: ['van der Lubbe', '28 Feb Decree', 'Enabling (444–94)', 'One-party (Jul)', '30 Jun 1934', '2 Aug 1934'],
         },
         {
-          ktNum: 3, code: '3.2', dates: '1933–39', title: 'Police State & Legal System', checkPages: 'Check: pp. 21–22',
+          ktNum: 3, code: '3.2', dates: '1933–39', title: 'Police State & Legal System', checkPages: 'Check: pp. 19–20',
           stages: [
             { tag: 'SS & SD', prompt: 'Himmler & Heydrich', cue: '240k SS & party spying' },
             { tag: 'GESTAPO', prompt: 'Terror & Informers', cue: '~30k officers + denunciations' },
             { tag: 'CAMPS/LAW', prompt: 'Dachau & Courts', cue: 'People’s Court; no appeal' },
           ],
           linkPrompt: 'Link → How did ordinary informers multiply Gestapo fear?',
-          wordBank: ['Himmler', 'Heydrich', 'Protective cust.', 'Dachau (1933)', 'Buchenwald (37)', 'People’s Court'],
+          wordBank: ['Himmler', 'Heydrich', 'Protective cust.', 'Dachau (1933)', 'Buchenwald (1937)', 'People’s Court'],
         },
         {
-          ktNum: 3, code: '3.3–3.4', dates: '1933–39', title: 'Propaganda, Churches & Dissent', checkPages: 'Check: pp. 23–25',
+          ktNum: 3, code: '3.3–3.4', dates: '1933–39', title: 'Propaganda, Churches & Dissent', checkPages: 'Check: pp. 21–23',
           stages: [
             { tag: 'MEDIA', prompt: 'Goebbels & 1936', cue: 'VE 301 radio, rallies & art' },
             { tag: 'CHURCHES', prompt: 'Concordat & Reich Ch.', cue: 'KT 3.3 June 2026 Erratum' },
             { tag: 'DISSENT', prompt: 'Pastors & Youth', cue: 'Niemöller, Pirates & Swing' },
           ],
           linkPrompt: 'Link → Explain how terror and propaganda reinforced each other:',
-          wordBank: ['VE 301 (~70%)', '1936 Olympics', 'Concordat (33)', 'Reich Church', 'Niemöller', 'Edelweiss Pirates'],
+          wordBank: ['VE 301 (~70%)', '1936 Olympics', 'Concordat (1933)', 'Reich Church', 'Niemöller', 'Edelweiss Pirates'],
         },
       ],
     },
     {
-      pageNum: 91, ktBadge: 'PART 4 OF 4 · KT 4 · 1933–1939',
+      pageNum: 89, ktBadge: 'PART 4 OF 4 · KT 4 · 1933–1939',
       heading: 'Fillable Visual Knowledge Organiser: Daily Life',
       range: 'Women, Youth, Workers & Persecution (+ 90-Min Exam Clock)',
       accentKt: 4, hasExamClock: true,
       rows: [
         {
-          ktNum: 4, code: '4.1–4.2', dates: '1933–39', title: 'Women & Nazi Youth Policy', checkPages: 'Check: pp. 26–27',
+          ktNum: 4, code: '4.1–4.2', dates: '1933–39', title: 'Women & Nazi Youth Policy', checkPages: 'Check: pp. 24–25',
           stages: [
             { tag: 'WOMEN', prompt: 'Three Ks & Reversal', cue: 'Loans, Cross & 1937 factories' },
             { tag: 'YOUTH', prompt: 'HJ & BDM (~8m)', cue: '1936 & Mar 1939 laws' },
@@ -3035,7 +3153,7 @@ export const WEIMAR_COLOUR_CONFIG = {
           wordBank: ['Marriage Loans', 'Mother’s Cross', 'Scholtz-Klink', 'Schirach', 'Dec 1936 Law', '97% Teachers'],
         },
         {
-          ktNum: 4, code: '4.3', dates: '1933–39', title: 'Employment & Living Standards', checkPages: 'Check: p. 28',
+          ktNum: 4, code: '4.3', dates: '1933–39', title: 'Employment & Living Standards', checkPages: 'Check: p. 26',
           stages: [
             { tag: 'JOBS', prompt: 'RAD, Roads & Arms', cue: '6m → ~300k; 1.4m army' },
             { tag: 'HIDDEN', prompt: 'Invisible Jobless', cue: 'Women, Jews & camps omitted' },
@@ -3045,7 +3163,7 @@ export const WEIMAR_COLOUR_CONFIG = {
           wordBank: ['RAD (1935)', 'Autobahns', 'Rearmament', 'Robert Ley / DAF', 'Strength / Joy', 'Zero KdF cars'],
         },
         {
-          ktNum: 4, code: '4.4', dates: '1933–39', title: 'Persecution of Minorities', checkPages: 'Check: pp. 29–31',
+          ktNum: 4, code: '4.4', dates: '1933–39', title: 'Persecution of Minorities', checkPages: 'Check: pp. 27–29',
           stages: [
             { tag: 'GROUPS', prompt: 'Slavs, Roma & Disabled', cue: '1933 Sterilisation Law' },
             { tag: '1933–35', prompt: 'Boycott & Nuremberg', cue: 'Citizenship stripped (Sep 35)' },
@@ -3058,27 +3176,32 @@ export const WEIMAR_COLOUR_CONFIG = {
     },
   ],
 
-  // 90-Minute Paper 3 Exam Clock (p. 91)
+  // 90-Minute Paper 3 Exam Clock (p. 89)
   examClockTitle: '90-Minute Paper 3 Exam Clock (1HI0/31 · 52 Marks)',
   examClockSub: '48 content + 4 SPaG (on Q3d ONLY) · Stop strictly at September 1939',
   examClockBars: [
-    { w: '7%', bg: '#475569', txt: 'Q1 · 6m' },
-    { w: '20%', bg: '#8C5319', txt: 'Q2(a)/(b) · 18m' },
-    { w: '31%', bg: '#5B2349', txt: 'Q3a (14m) · 3b (6m) · 3c (8m)' },
-    { w: '33%', bg: '#3F4D36', txt: 'Q3d Essay (+4 SPaG) · 30m' },
+    { w: '7%', bg: '#475569', txt: 'Q1 · 6 min' },
+    { w: '20%', bg: '#8C5319', txt: 'Q2a/b · 18 min' },
+    { w: '31%', bg: '#5B2349', txt: 'Q3a 14 · 3b 6 · 3c 8 min' },
+    { w: '33%', bg: '#3F4D36', txt: 'Q3d Essay · 30 min' },
     { w: '9%', bg: '#B45309', txt: 'Check 8m' },
   ],
   examClockGridCols: '0.85fr 1.15fr 1.35fr 1.45fr 0.9fr',
   examClock: [
-    ['00–06 min', 'Q1 (4m)', '2 own-word inferences + 2 Source A quotes.'],
-    ['06–24 min', 'Q2a OR 2b', 'Pick ONE. 3 PEEL paragraphs (3rd aspect).'],
-    ['24–52 min', 'Q3a–c', 'B & C utility (14m), diff (6m), why (8m).'],
-    ['52–82 min', 'Q3d (16+4)', 'Both views, HOW tone/selection & verdict.'],
+    ['00–06 min', 'Q1 (4 marks)', '2 own-word inferences + 2 Source A quotes.'],
+    ['06–24 min', 'Q2a/b (12 marks)', 'Pick ONE. 3 PEEL paragraphs (3rd aspect).'],
+    ['24–52 min', 'Q3a–c (8+4+4)', 'Utility (14 min), diff (6 min), why (8 min).'],
+    ['52–82 min', 'Q3d (16+4 SPaG)', 'Both views, HOW tone/selection & verdict.'],
     ['82–90 min', 'Proofread', 'Check Q3d SPaG, exact dates & 1918–39.'],
   ],
 
-  // Inside Back Cover (p. 96) Overrides
-  p80CommandIntro: 'Check what every Paper 3 command requires across Section A & Section B (1 hr 30 mins, 52 marks including 4 SPaG on Q3d only).',
+  // Inside Back Cover (p. 94) Overrides
+  p80CommandIntro: 'Check what every Paper 3 command requires (1 hr 30 mins, 52 marks incl. 4 SPaG on Q3d).',
+  commandWords: [
+    { badge: 'Q1 Inference', sub: '4 marks · ~6 min', html: '<b>&ldquo;Give two things you can infer&hellip;&rdquo;</b> Two distinct own-word inferences backed by Source A quotes only (zero own knowledge).', watchOut: 'Never copy the quote straight into the inference line — infer in your own words.' },
+    { badge: 'Q2(a) OR Q2(b)', sub: '12 marks · ~18 min', html: '<b>&ldquo;Explain why&hellip;&rdquo;</b> Pick ONE of the two prompts. Three developed PEEL paragraphs with Bookend links.', watchOut: 'Pick ONE prompt only and include a 3rd aspect beyond the 2 bullets.' },
+    { badge: 'Q3(a)–(d)', sub: '8+4+4+16 (+4 SPaG)', html: '<b>Sources &amp; Interpretations:</b> Q3(a) utility (2 sources), Q3(b) how views differ, Q3(c) why views differ, Q3(d) how far do you agree (+4 SPaG).', watchOut: 'Q3(c) explains WHY views differ via Sources B/C; Q3(d) checks SPaG (+4 marks).' },
+  ],
   p80HallCheck: [
     ['1 · Pick ONE on Q2', 'Answer EITHER Q2(a) OR Q2(b) — never both! Add a 3rd aspect past the 2 bullet prompts.'],
     ['2 · Separate AO3 & AO4', 'Q1/Q3(a) judge Sources A–C. Q3(b)/Q3(d) evaluate Interpretations 1 & 2. Q3(c) links BOTH.'],
@@ -3086,177 +3209,281 @@ export const WEIMAR_COLOUR_CONFIG = {
   ],
   p80Tiles: [
     ['16', 'Examined Visual Pages'],
-    ['6', 'Original GIS Maps'],
+    ['4', 'Giant Rotated Maps'],
     ['16', 'Facing Recall Spreads'],
     ['7', 'Colour-Annotated Models'],
   ],
-  p80Disclaimer: '<b>Board Disclaimer:</b> Aligned nominatively to Pearson Edexcel GCSE (9–1) History Paper 3, Option 31 (1HI0/31), 2026+ revised assessment model (Issue 6 Erratum). Independent publication; not endorsed by or affiliated with Pearson Education Ltd.',
+  p80Disclaimer: '<b>Board Disclaimer:</b> Aligned to Pearson Edexcel GCSE (9–1) History Paper 3, Option 31 (1HI0/31), 2026+ assessment model (Issue 6 Erratum). Independent publication; not endorsed by or affiliated with Pearson Education Ltd.',
   p80RightsNote: (assetCount, provPg) => `<b>Commercial Rights &amp; Provenance:</b> Zero AI-generated artwork; zero external raster maps; zero ShareAlike assets; ${assetCount} verified archive and GIS assets registered on p.&nbsp;${provPg}.`,
 
   p79AudioText: 'Stream all 16 British two-voice revision recaps — ideal for recalling key Weimar and Nazi dates out loud without looking at the page.',
   p79SeriesList: 'Medicine in Britain (1HI0/11) · Superpower Relations & the Cold War (1HI0/P4) · Conflict in the Middle East (1HI0/P5).',
-  provLegalNote: '<b>Cartographic &amp; Legal Note:</b> All 6 interleaved full-page maps (pp. 7, 9, 11, 16, 22, 30) are original HistoryStep vector plates generated from Natural Earth public-domain coastlines. Faithful 2D archival scans are verified under <i>THJ Systems Ltd v Sheridan</i> [2023] EWCA Civ 1354 &amp; applicable UK/US public-domain terms. Complete accession IDs &amp; URLs are held at <b>historystep.co.uk</b>.',
+  provLegalNote: '<b>Cartographic &amp; Legal Note:</b> All 4 rotated full-page maps (pp. 7, 9, 20, 28) are original HistoryStep vector plates generated from Natural Earth public-domain coastlines and historical boundaries. Faithful 2D archival scans are verified under <i>THJ Systems Ltd v Sheridan</i> [2023] EWCA Civ 1354 &amp; applicable UK/US public-domain terms. Complete accession IDs &amp; URLs are held at <b>historystep.co.uk</b>.',
 
+  // Complete untruncated picture credits & repositories for all 41 verified assets (p. 92)
   titleOverrides: {
-    'images/weimar_nazi_germany/maps/wng_map_l1_german_revolution_weimar_1918_19.svg': 'Map 1: Revolution & Weimar (1918–19)',
-    'images/weimar_nazi_germany/maps/wng_map_l2_versailles_losses_ruhr_1919_23.svg': 'Map 2: Versailles & Ruhr (1919–23)',
-    'images/weimar_nazi_germany/maps/wng_map_l3_stresemann_locarno_recovery_1924_29.svg': 'Map 3: Locarno Recovery (1924–29)',
-    'images/weimar_nazi_germany/maps/wng_map_l6_munich_putsch_nsdap_gau_network_1923_28.svg': 'Map 4: Putsch & Gau Network (1923–28)',
-    'images/weimar_nazi_germany/maps/wng_map_l10_nazi_police_state_camps_1933_39.svg': 'Map 5: Police State & Camps (1933–39)',
-    'images/weimar_nazi_germany/maps/wng_map_l16_kristallnacht_persecution_emigration_1938_39.svg': 'Map 6: Kristallnacht & Flight (1938–39)',
-    'images/weimar_nazi_germany/kdp_cover_reichstag_proclamation_1918.jpg': 'Crowds Outside the Reichstag (9 Nov 1918)',
-    'images/weimar_nazi_germany/kt4/wng_kt4_l14_b0_hj_march_camp_1937.jpg': 'Source B: HJ Spring Camp Departure (1937)',
+    'images/weimar_nazi_germany/kdp_cover_reichstag_proclamation_1918.jpg': 'Crowds outside the Reichstag (9 Nov 1918)',
+    'images/upgraded/gcse-p3/weimar_l01_banner_berlin_revolution_1918.jpg': 'Unter den Linden demonstration (1918–19)',
+    'images/weimar_nazi_germany/maps/kdp_wng_map1_revolution_rotated.svg': 'Map 1: Revolution & Weimar (1918–19)',
+    'images/upgraded/gcse-p3/weimar_l02_banner_ruhr_occupation_dortmund_1923.jpg': 'French troops in occupied Dortmund (1923)',
+    'images/weimar_nazi_germany/maps/kdp_wng_map2_versailles_ruhr_rotated.svg': 'Map 2: Versailles & Ruhr (1919–23)',
+    'images/upgraded/gcse-p3/weimar_l03_banner_locarno_treaties_1925.jpg': 'Locarno Pact negotiations (Oct 1925)',
+    'images/weimar_nazi_germany/kt1/wng_l04_banner_potsdamer_platz_1920s.jpg': 'Potsdamer Platz traffic tower (Apr 1927)',
+    'images/kapp_putsch_freikorps.jpg': 'Marinebrigade Ehrhardt, Kapp Putsch (1920)',
+    'images/hitler_munich_1920s.jpg': 'Hitler & early NSDAP/SA in Munich (1923)',
+    'images/hitler_landsberg_1924.jpg': 'Hitler at Landsberg Fortress (Apr 1924)',
+    'images/weimar_nazi_germany/kt2/wng_l2_3_b3_hitler_goebbels_lustgarten_1932.jpg': 'Hitler & Goebbels, Lustgarten (4 Apr 1932)',
+    'images/upgraded/gcse-p3/weimar_l08_banner_papen_schleicher_cabinet_1932.jpg': 'Papen’s “Cabinet of Barons” (Nov 1932)',
+    'images/papen_hitler_cartoon.jpg': 'Punch: “The Temporary Triangle” (1933)',
+    'images/upgraded/gcse-p3/weimar_l09_banner_reichstag_fire_chamber_1933.jpg': 'Gutted Reichstag chamber (28 Feb 1933)',
+    'images/weimar_nazi_germany/kt3/wng_l10_iconic_himmler_heydrich_1938.jpg': 'Himmler & Heydrich in Vienna (Mar 1938)',
+    'images/weimar_nazi_germany/maps/kdp_wng_map3_camps_rotated.svg': 'Map 3: Concentration Camps (1933–39)',
+    'images/weimar_nazi_germany/kt3/wng_l11_s1_volksempfaenger_ve301_hires.jpg': 'Volksempfänger VE 301 Dyn radio (c. 1938)',
+    'images/upgraded/gcse-p3/weimar_l12_banner_august_landmesser_1936.jpg': 'Blohm+Voss shipyard launch (13 Jun 1936)',
+    'images/weimar_nazi_germany/kt3/wng_l10_b4_hitler_ludwig_mueller_1934.jpg': 'Hitler & Reich Bishop Müller (Sep 1934)',
+    'images/upgraded/gcse-p3/weimar_l13_banner_ns_frauenschaft_assembly.jpg': 'NS-Frauenschaft mass assembly (c. 1935)',
+    'images/upgraded/gcse-p3/weimar_l14_banner_hitler_youth_nuremberg_1935.jpg': 'Hitler Youth rally, Nuremberg (Sep 1935)',
+    'images/weimar_nazi_germany/kt4/wng_kt4_l15_b3_kdf_wagen_sparkarte_1939.jpg': 'KdF-Wagen savings stamp card (Jul 1939)',
+    'images/upgraded/gcse-p3/weimar_l16_banner_aachen_synagogue_kristallnacht_1938.jpg': 'Old Synagogue, Aachen (10 Nov 1938)',
+    'images/weimar_nazi_germany/maps/kdp_wng_map4_kristallnacht_rotated.svg': 'Map 4: Kristallnacht & Rescue (1938–39)',
+    'images/weimar_nazi_germany/kt4/wng_kt4_l14_s2_bdm_sportfest_1937.jpg': 'BDM sports rally, Tübingen (4 Jul 1937)',
+    'images/weimar_nazi_germany/kt1/wng_l01_cameo_friedrich_ebert.jpg': 'Friedrich Ebert portrait (late 1918)',
+    'images/aqa_germany/ki_marie_juchacz.jpg': 'Marie Juchacz at Weimar Assembly (1919)',
+    'images/weimar_nazi_germany/kt1/wng_l02_cameo_walther_rathenau.jpg': 'Walther Rathenau portrait (Jan 1922)',
+    'images/weimar_nazi_germany/kt1/wng_l03_b4_stresemann_kellogg_briand_1928.jpg': 'Gustav Stresemann in Paris (Aug 1928)',
+    'images/weimar_nazi_germany/kt1/wng_l04_cameo_walter_gropius_1919.jpg': 'Walter Gropius studio portrait (c. 1919)',
+    'images/weimar_nazi_germany/kt2/wng_l2_3_cameo_heinrich_bruning_1931.jpg': 'Heinrich Brüning, Place Beauvau (1931)',
+    'images/upgraded/gcse-p3/weimar_l08_s1_kurt_von_schleicher_1932.jpg': 'Kurt von Schleicher portrait (Nov 1932)',
+    'images/weimar_nazi_germany/kt2/wng_l2_4_cameo_paul_von_hindenburg.jpg': 'Paul von Hindenburg portrait (Oct 1927)',
+    'images/weimar_nazi_germany/kt2/wng_l2_1_cameo_hitler_early_1923.jpg': 'Adolf Hitler studio portrait (c. 1921–23)',
+    'images/weimar_individuals/ernst_r_hm.jpg': 'Ernst Röhm in SA uniform (1933)',
+    'images/weimar_individuals/joseph_goebbels.jpg': 'Joseph Goebbels portrait (1933)',
+    'images/weimar_individuals/martin_niem_ller.jpg': 'Pastor Martin Niemöller (c. 1937)',
+    'images/weimar_individuals/dietrich_bonhoeffer.jpg': 'Dietrich Bonhoeffer, Finkenwalde (1936)',
+    'images/weimar_individuals/gertrud_scholtz_klink.jpg': 'Gertrud Scholtz-Klink (c. 1936)',
+    'images/weimar_nazi_germany/kt4/wng_kt4_l14_cameo_baldur_von_schirach_1937.jpg': 'Baldur von Schirach, Bremen (1937)',
+    'images/weimar_nazi_germany/kt4/wng_kt4_l14_b0_hj_march_camp_1937.jpg': 'Source B: HJ spring camp (23 Mar 1937)',
+  },
+  repoOverrides: {
+    'images/weimar_nazi_germany/kt1/wng_l04_banner_potsdamer_platz_1920s.jpg': 'Landesarchiv Baden-Württemberg',
+    'images/upgraded/gcse-p3/weimar_l13_banner_ns_frauenschaft_assembly.jpg': 'Landesarchiv Baden-Württemberg',
+    'images/weimar_nazi_germany/kt4/wng_kt4_l14_s2_bdm_sportfest_1937.jpg': 'Stadtarchiv Tübingen',
+    'images/weimar_nazi_germany/kt4/wng_kt4_l14_b0_hj_march_camp_1937.jpg': 'Stadtarchiv Tübingen',
+    'images/weimar_nazi_germany/kt2/wng_l2_3_b3_hitler_goebbels_lustgarten_1932.jpg': 'NAC Poland',
+    'images/upgraded/gcse-p3/weimar_l09_banner_reichstag_fire_chamber_1933.jpg': 'NAC Poland',
+    'images/weimar_nazi_germany/kt3/wng_l10_b4_hitler_ludwig_mueller_1934.jpg': 'NAC Poland',
+    'images/upgraded/gcse-p3/weimar_l14_banner_hitler_youth_nuremberg_1935.jpg': 'NAC Poland',
+    'images/upgraded/gcse-p3/weimar_l16_banner_aachen_synagogue_kristallnacht_1938.jpg': 'USHMM Archive',
+    'images/upgraded/gcse-p3/weimar_l08_banner_papen_schleicher_cabinet_1932.jpg': 'BnF Gallica',
+    'images/aqa_germany/ki_marie_juchacz.jpg': 'BnF Gallica',
+    'images/weimar_nazi_germany/kt1/wng_l02_cameo_walther_rathenau.jpg': 'BnF Gallica',
+    'images/weimar_nazi_germany/kt1/wng_l03_b4_stresemann_kellogg_briand_1928.jpg': 'BnF Gallica (Agence Rol)',
+    'images/weimar_nazi_germany/kt2/wng_l2_3_cameo_heinrich_bruning_1931.jpg': 'BnF Gallica',
+    'images/upgraded/gcse-p3/weimar_l08_s1_kurt_von_schleicher_1932.jpg': 'BnF Gallica',
+    'images/hitler_munich_1920s.jpg': 'Bavarian State Library',
+    'images/kapp_putsch_freikorps.jpg': 'Bundesarchiv',
+    'images/hitler_landsberg_1924.jpg': 'Bundesarchiv',
+    'images/weimar_individuals/ernst_r_hm.jpg': 'Bundesarchiv',
+    'images/weimar_individuals/joseph_goebbels.jpg': 'Bundesarchiv',
+    'images/weimar_individuals/martin_niem_ller.jpg': 'Bundesarchiv',
+    'images/weimar_individuals/gertrud_scholtz_klink.jpg': 'Bundesarchiv',
+    'images/weimar_individuals/dietrich_bonhoeffer.jpg': 'Berlin State Library',
+    'images/weimar_nazi_germany/kt1/wng_l04_cameo_walter_gropius_1919.jpg': 'Klassik Stiftung Weimar',
+    'images/upgraded/gcse-p3/weimar_l12_banner_august_landmesser_1936.jpg': 'FASZ / Wikimedia Commons',
   },
 
   extraCss: `
-/* ---- WEIMAR 96p THEME C · SOBER ACADEMIC + COLOUR-ANNOTATED MODEL STYLES ---- */
+/* ---- WEIMAR 94p v2 THEME C · LARGER FONTS, WRITTEN SOURCES, SCAN-SAFE QRS & ENLARGED MODELS ---- */
+/* Readable translated primary written source cards (replaces illegible scanned docs) */
+.wng-doc-card { background: var(--w, #FAF7F0); border: 1.1px solid #CBD5E1; border-left: 4.5px solid var(--c, #14233C); border-radius: 0 7px 7px 0; padding: 13px 15px; display: flex; flex-direction: column; justify-content: center; gap: 8px; }
+.wng-dc-tag { font-family: 'Inter', sans-serif; font-size: 8.4px; font-weight: 800; letter-spacing: 0.065em; text-transform: uppercase; color: var(--c, #14233C); border-bottom: 1px solid rgba(20,35,60,0.16); padding-bottom: 3px; }
+.wng-dc-q { font-family: 'Lora', serif; font-size: 11.7px; line-height: 1.50; color: #0F172A; font-style: italic; }
+.wng-dc-q b { font-style: normal; color: #14233C; }
+.wng-dc-foot { font-family: 'Inter', sans-serif; font-size: 8.9px; line-height: 1.35; color: #475569; border-top: 0.8px solid rgba(20,35,60,0.14); padding-top: 5px; }
+
+/* Scan-safe enlarged QR codes (Weimar-scoped — zero impact on locked books) */
+.src-qr svg { width: 46px !important; height: 46px !important; }
+.src-qr.compact svg { width: 44px !important; height: 44px !important; }
+.src-qr span { font-size: 7.0px !important; margin-top: 2px; }
+.vh-qr { width: 70px !important; padding: 5px 5px 4px !important; }
+.vh-qr-svg svg { width: 54px !important; height: 54px !important; }
+.vh-qr span { font-size: 7.0px !important; }
+.ww-head { grid-template-columns: 1fr 70px !important; }
+.ww-qr svg { width: 56px !important; height: 56px !important; }
+.ww-qr span { font-size: 7.1px !important; }
+.bl-qr svg { width: 60px !important; height: 60px !important; }
+.bl-qr span { font-size: 7.5px !important; }
+.vr-fig figcaption.has-qr, .atlas-photo figcaption.has-qr { grid-template-columns: 1fr 50px !important; }
+.vr-fig img.hero-wide { max-height: calc(182px * var(--rs)) !important; }
+.vr-fig img.hero-tall { max-height: calc(186px * var(--rs)) !important; }
+.page[data-page="27"] .vr-fig img.hero-wide,
+.page[data-page="27"] .vr-fig img.hero-tall { max-height: calc(152px * var(--rs)) !important; }
+
 .wng-cf-inner { flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; }
-.wng-duo-photos { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.wng-duo-photos { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; align-items: stretch; }
 .wng-vf4-top { display: grid; grid-template-columns: 1.48fr 0.78fr; gap: 12px; align-items: stretch; }
 .wng-c-fig { background: #F8FAFC; border-radius: 7px; padding: 7px; margin: 0; display: flex; flex-direction: column; }
-.wng-fig-slot { width: 100%; height: 242px; display: flex; align-items: center; justify-content: center; background: #FFFFFF; border-left: 3.5px solid var(--c, #14233C); border-radius: 0 5px 5px 0; padding: 5px; }
-.wng-fig-slot img { max-height: 230px; max-width: 100%; width: auto; height: auto; object-fit: contain; display: block; }
-.wng-vf4-top .wng-fig-slot { height: 256px; }
-.wng-vf4-top .wng-fig-slot img { max-height: 244px; }
-.wng-fig-slot-tall { width: 100%; height: 422px; display: flex; align-items: center; justify-content: center; background: #FFFFFF; border-left: 3.5px solid var(--c, #8C5319); border-radius: 0 5px 5px 0; padding: 6px; }
-.wng-fig-slot-tall img { max-height: 408px; max-width: 100%; width: auto; height: auto; object-fit: contain; display: block; }
+.wng-fig-slot { width: 100%; height: 222px; display: flex; align-items: center; justify-content: center; background: #FFFFFF; border-left: 3.5px solid var(--c, #14233C); border-radius: 0 5px 5px 0; padding: 4px; }
+.wng-fig-slot img { max-height: 212px; max-width: 100%; width: auto; height: auto; object-fit: contain; display: block; }
+.wng-vf4-top .wng-fig-slot { height: 240px; }
+.wng-vf4-top .wng-fig-slot img { max-height: 230px; }
+.wng-fig-slot-tall { width: 100%; height: 396px; display: flex; align-items: center; justify-content: center; background: #FFFFFF; border-left: 3.5px solid var(--c, #8C5319); border-radius: 0 5px 5px 0; padding: 6px; }
+.wng-fig-slot-tall img { max-height: 382px; max-width: 100%; width: auto; height: auto; object-fit: contain; display: block; clip-path: inset(0 4.2% 0 0); }
 .wng-duo-grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 11px; }
-.wng-c-fig figcaption { font-size: 8.6px; line-height: 1.32; color: #475569; padding-top: 5px; }
-.wng-c-fig figcaption.has-qr { display: grid; grid-template-columns: 1fr 38px; gap: 6px; align-items: center; }
+.wng-c-fig figcaption { font-size: 9.6px; line-height: 1.35; color: #334155; padding-top: 5px; }
+.wng-c-fig figcaption.has-qr { display: grid; grid-template-columns: 1fr 50px; gap: 7px; align-items: center; }
 .wng-c-fig figcaption b { color: #14233C; }
 
-.wng-vf2-grid { display: grid; grid-template-columns: 1.32fr 0.96fr; gap: 13px; align-items: stretch; }
-.wng-sec-lbl { font-size: 8.6px; font-weight: 800; letter-spacing: 0.07em; text-transform: uppercase; color: #14233C; border-bottom: 1.4px solid currentColor; padding-bottom: 2.5px; }
-.wng-tbl { width: 100%; border-collapse: collapse; font-size: 9.0px; background: #FFFFFF; }
-.wng-tbl th { background: #14233C; color: #FFFFFF; padding: 6px 7px; text-align: left; font-size: 8.0px; letter-spacing: 0.04em; text-transform: uppercase; }
-.wng-tbl td { padding: 7.5px 7px; border-bottom: 0.75px solid #E2E8F0; line-height: 1.38; color: #1E293B; vertical-align: top; }
+.wng-vf2-grid { display: grid; grid-template-columns: 1.34fr 0.94fr; gap: 13px; align-items: stretch; }
+.wng-sec-lbl { font-size: 9.3px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: #14233C; border-bottom: 1.4px solid currentColor; padding-bottom: 2.5px; }
+.wng-tbl { width: 100%; border-collapse: collapse; font-size: 9.85px; background: #FFFFFF; }
+.wng-tbl th { background: #14233C; color: #FFFFFF; padding: 6px 7px; text-align: left; font-size: 8.6px; letter-spacing: 0.04em; text-transform: uppercase; }
+.wng-tbl td { padding: 7.2px 7px; border-bottom: 0.75px solid #E2E8F0; line-height: 1.39; color: #1E293B; vertical-align: top; }
 .wng-tbl tr:nth-child(even) td { background: #F8FAFC; }
-.wng-tbl-airy td { padding: 10.5px 8px !important; }
-.wng-terms-tbl td { padding: 7.3px 7px !important; font-size: 8.85px !important; }
-.wng-chk-tbl td { padding: 14.5px 9px !important; font-size: 9.15px !important; line-height: 1.50 !important; }
+.wng-tbl-airy td { padding: 9.5px 8px !important; }
+.wng-terms-tbl td { padding: 6.4px 7px !important; font-size: 9.55px !important; line-height: 1.33 !important; }
+.wng-chk-tbl td { padding: 9.5px 9px !important; font-size: 9.75px !important; line-height: 1.42 !important; }
 .wng-p92-chart { background: #F8FAFC; border-radius: 7px; padding: 8px 6px; }
-.wng-p92-chart svg { min-height: 282px; }
-.wng-p92-inner .wng-stat-strip4 > div { padding: 14px 8px; }
-.wng-q1-contrast { margin-top: 8px; background: #FAF7F0; border: 1px solid #DFD5C0; border-top: 2.5px solid #1E4D6B; border-radius: 0 0 6px 6px; padding: 9px 10px; }
-.wng-q1c-hd { font-family: 'Inter', sans-serif; font-size: 7.6px; font-weight: 800; letter-spacing: 0.07em; color: #1E4D6B; margin-bottom: 6px; }
-.wng-q1-contrast .wng-tbl { font-size: 8.3px; }
-.wng-q1-contrast .wng-tbl th { font-size: 7.3px; padding: 4.5px 6px; }
-.wng-q1-contrast .wng-tbl td { padding: 6px 6px; line-height: 1.35; }
+.wng-p92-chart svg { min-height: 274px; }
+.wng-p92-inner .wng-stat-strip4 > div { padding: 12px 8px; }
+.wng-q1-contrast { margin-top: 8px; background: #FAF7F0; border: 1px solid #DFD5C0; border-top: 2.5px solid #1E4D6B; border-radius: 0 0 6px 6px; padding: 9px 11px; }
+.wng-q1c-hd { font-family: 'Inter', sans-serif; font-size: 8.6px; font-weight: 800; letter-spacing: 0.06em; color: #1E4D6B; margin-bottom: 6px; }
+.wng-q1-contrast .wng-tbl { font-size: 9.8px; }
+.wng-q1-contrast .wng-tbl th { font-size: 8.3px; padding: 5px 7px; }
+.wng-q1-contrast .wng-tbl td { padding: 7px 7px; line-height: 1.38; }
 
 .wng-c-blk { border-left: 3.5px solid var(--c, #14233C); background: var(--bg, #F8FAFC); border-radius: 0 6px 6px 0; padding: 9px 12px; }
-.wng-c-blk h3 { font-family: 'Lora', serif; font-size: 11.4px; font-weight: 700; color: #14233C; margin-bottom: 4px; }
+.wng-c-blk h3 { font-family: 'Lora', serif; font-size: 12.1px; font-weight: 700; color: #14233C; margin-bottom: 4.5px; }
 .wng-c-blk ul { list-style: none; }
-.wng-c-blk li { font-size: 9.0px; line-height: 1.38; padding-left: 11px; position: relative; margin-bottom: 3px; color: #1E293B; }
+.wng-c-blk li { font-size: 9.9px; line-height: 1.40; padding-left: 11px; position: relative; margin-bottom: 3.2px; color: #1E293B; }
 .wng-c-blk li:last-child { margin-bottom: 0; }
 .wng-c-blk li::before { content: '▸'; position: absolute; left: 0; color: var(--c, #14233C); }
 
-.wng-navy-callout { background: #14233C; border-left: 4px solid #C9932F; border-radius: 0 7px 7px 0; padding: 10px 13px; color: #F1F5F9; display: flex; flex-direction: column; gap: 3px; }
-.wng-nc-k { font-size: 8.1px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: #FDE68A; }
-.wng-nc-b { font-size: 9.2px; line-height: 1.42; color: #E2E8F0; }
+.wng-navy-callout { background: #14233C; border-left: 4px solid #C9932F; border-radius: 0 7px 7px 0; padding: 10px 14px; color: #F1F5F9; display: flex; flex-direction: column; gap: 3px; }
+.wng-nc-k { font-size: 8.9px; font-weight: 800; letter-spacing: 0.07em; text-transform: uppercase; color: #FDE68A; }
+.wng-nc-b { font-size: 10.15px; line-height: 1.44; color: #E2E8F0; }
 .wng-nc-b b, .wng-nc-b strong { color: #FFFFFF; }
 
 .wng-esc-strip { background: #FAF0F6; border: 1px solid #DEC0D3; border-left: 4px solid #5B2349; border-radius: 0 6px 6px 0; padding: 8px 10px; }
-.wng-esc-hd { font-size: 8.0px; font-weight: 800; letter-spacing: 0.07em; color: #5B2349; margin-bottom: 6px; }
+.wng-esc-hd { font-size: 8.7px; font-weight: 800; letter-spacing: 0.06em; color: #5B2349; margin-bottom: 6px; }
 .wng-esc-row { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
-.wng-esc-row > div { background: #FFFFFF; border-top: 2.5px solid #5B2349; border-radius: 0 0 4px 4px; padding: 5px 6px; }
-.wng-esc-row b { display: block; font-size: 7.9px; color: #5B2349; margin-bottom: 1.5px; }
-.wng-esc-row span { font-size: 7.8px; line-height: 1.28; color: #1E293B; }
+.wng-esc-row > div { background: #FFFFFF; border-top: 2.5px solid #5B2349; border-radius: 0 0 4px 4px; padding: 5.5px 6px; }
+.wng-esc-row b { display: block; font-size: 9.0px; color: #5B2349; margin-bottom: 2px; }
+.wng-esc-row span { font-size: 8.95px; line-height: 1.30; color: #1E293B; }
 
-.wng-erratum-card { background: #FAF0F6; border: 1.2px solid #DEC0D3; border-left: 4.5px solid #5B2349; border-radius: 0 7px 7px 0; padding: 11px 14px; }
-.wng-err-k { font-size: 8.3px; font-weight: 800; letter-spacing: 0.07em; color: #5B2349; margin-bottom: 5px; }
-.wng-err-b p { font-size: 9.2px; line-height: 1.43; color: #1E293B; margin-bottom: 4.5px; }
+.wng-erratum-card { background: #FAF0F6; border: 1.2px solid #DEC0D3; border-left: 4.5px solid #5B2349; border-radius: 0 7px 7px 0; padding: 10px 14px; }
+.wng-err-k { font-size: 9.0px; font-weight: 800; letter-spacing: 0.06em; color: #5B2349; margin-bottom: 4.5px; }
+.wng-err-b p { font-size: 9.95px; line-height: 1.43; color: #1E293B; margin-bottom: 4px; }
 .wng-err-b p:last-child { margin-bottom: 0; }
 .wng-err-q { font-family: 'Lora', serif; font-style: italic; background: #FFFFFF; border-left: 3px solid #C9932F; padding: 6px 10px; color: #14233C; }
 
 .wng-stat-strip4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 9px; text-align: center; }
-.wng-stat-strip4 > div { background: #FFFFFF; border: 1px solid #CBD5E1; border-top: 3px solid #14233C; border-radius: 0 0 6px 6px; padding: 10px 6px; }
+.wng-stat-strip4 > div { background: #FFFFFF; border: 1px solid #CBD5E1; border-top: 3px solid #14233C; border-radius: 0 0 6px 6px; padding: 9px 6px; }
 .wng-stat-strip4 b { display: block; font-family: 'Lora', serif; font-size: 19px; line-height: 1.08; }
-.wng-stat-strip4 span { display: block; font-size: 8.0px; color: #334155; margin-top: 2.5px; }
+.wng-stat-strip4 span { display: block; font-size: 8.95px; color: #334155; margin-top: 2.5px; line-height: 1.28; }
 
-.wng-spag-box { background: #FAF7F0; border: 1px solid #DFD5C0; border-top: 3px solid #C9932F; border-radius: 0 0 6px 6px; padding: 13px 14px; }
-.wng-spag-hd { font-size: 8.0px; font-weight: 800; letter-spacing: 0.07em; color: #14233C; margin-bottom: 7px; }
-.wng-spag-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 11px 16px; font-size: 8.45px; line-height: 1.42; color: #334155; }
-.wng-spag-grid b { display: block; color: #5B2349; font-size: 8.2px; margin-bottom: 2px; }
+.wng-spag-box { background: #FAF7F0; border: 1px solid #DFD5C0; border-top: 3px solid #C9932F; border-radius: 0 0 6px 6px; padding: 12px 14px; }
+.wng-spag-hd { font-size: 8.8px; font-weight: 800; letter-spacing: 0.06em; color: #14233C; margin-bottom: 7px; }
+.wng-spag-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 16px; font-size: 9.45px; line-height: 1.42; color: #334155; }
+.wng-spag-grid b { display: block; color: #5B2349; font-size: 9.3px; margin-bottom: 2px; }
 
-/* ---- 4-KT COVER & p.3/p.5 TUNING ---- */
-.tp-kt-row.dense-5 .tp-era-card .ec-d { font-size: 7.45px; }
-.tp-kt-row.dense-5 .tp-era-card .ec-t { font-size: 9.6px; }
-.tp-kt-row.dense-5 .tp-era-card ul { font-size: 7.75px; line-height: 1.34; }
+/* ---- 4-KT COVER & p.1–5 / PART 1 / QUIZ / TIMELINE / BACK MIN-FONT UPLIFT ---- */
+.tp-kt-row.dense-5 .tp-era-card .ec-d { font-size: 8.3px !important; }
+.tp-kt-row.dense-5 .tp-era-card .ec-t { font-size: 10.6px !important; }
+.tp-kt-row.dense-5 .tp-era-card ul { font-size: 8.9px !important; line-height: 1.38 !important; }
+.vj-col li { font-size: 9.85px !important; line-height: 1.33 !important; }
+.vb-terms.v5c-kt .kt-grid2 div,
+body.theme-c .vb-terms.v5c-kt .kt-grid2 div { font-size: 9.8px !important; line-height: 1.28 !important; }
+.st-mode-b .st-body { font-size: 9.75px !important; line-height: 1.28 !important; }
+.q-stem { font-size: 11.7px !important; line-height: 1.36 !important; }
+.ak2-row { font-size: 10.0px !important; line-height: 1.29 !important; }
+.ak2-row b.n { font-size: 9.8px !important; }
+.fto-prompt { font-size: 9.5px !important; line-height: 1.28 !important; }
+.fto-cue { font-size: 8.6px !important; color: #334155 !important; line-height: 1.26 !important; }
+.fto-wb { font-size: 8.95px !important; line-height: 1.38 !important; }
+.fto-wb b { font-size: 8.15px !important; }
+.sc-rpill { font-size: 7.4px !important; padding: 1.5px 5.5px !important; }
+.rag-dot { width: 15px !important; height: 15px !important; font-size: 7.6px !important; line-height: 14px !important; }
+.bl-gap-head { margin-top: 8px !important; }
+.ww-tx .dt { font-size: 8.3px !important; }
+.ww-tx ul li { font-size: 9.8px !important; line-height: 1.36 !important; }
+.tr-tbl td { padding: 4.8px 7px !important; font-size: 9.3px !important; }
+.tr-hook { font-size: 9.4px !important; line-height: 1.44 !important; }
 
-/* ---- PAPER 3 EXAM MASTERCLASS (pp. 78–87) · CALM OXFORD EDITORIAL ---- */
+/* ---- PAPER 3 EXAM MASTERCLASS (pp. 76–85) · CALM OXFORD EDITORIAL ---- */
 .wng-ex-inner { flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; }
 .wng-qmap-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 11px 12px; flex: 1 1 auto; }
-.wng-qm-card { background: var(--w); border: 1px solid var(--b); border-left: 4px solid var(--c); border-radius: 0 6px 6px 0; padding: 13px 14px; display: flex; flex-direction: column; gap: 8px; justify-content: flex-start; }
+.wng-qm-card { background: var(--w); border: 1px solid var(--b); border-left: 4px solid var(--c); border-radius: 0 6px 6px 0; padding: 12px 13px; display: flex; flex-direction: column; gap: 7px; justify-content: flex-start; }
 .wng-qm-hd { display: flex; justify-content: space-between; align-items: baseline; gap: 6px; border-bottom: 0.8px solid var(--b); padding-bottom: 4px; }
-.wng-qm-hd b { font-family: 'Lora', serif; font-size: 13.0px; color: #14233C; }
-.wng-qm-hd span { font-size: 7.6px; font-weight: 800; color: var(--c); text-transform: uppercase; letter-spacing: 0.03em; white-space: nowrap; }
-.wng-qm-stem { font-family: 'Lora', serif; font-style: italic; font-size: 9.6px; color: #334155; line-height: 1.40; }
-.wng-qm-row { font-size: 9.55px; line-height: 1.48; color: #1E293B; }
-.wng-qm-st { background: #FFFFFF; border-left: 2.5px solid var(--c); padding: 6.5px 9px; font-size: 8.7px; line-height: 1.38; color: #334155; border-radius: 0 4px 4px 0; margin-top: auto; }
+.wng-qm-hd b { font-family: 'Lora', serif; font-size: 13.6px; color: #14233C; }
+.wng-qm-hd span { font-size: 8.6px; font-weight: 800; color: var(--c); text-transform: uppercase; letter-spacing: 0.03em; white-space: nowrap; }
+.wng-qm-stem { font-family: 'Lora', serif; font-style: italic; font-size: 10.4px; color: #334155; line-height: 1.40; }
+.wng-qm-row { font-size: 10.3px; line-height: 1.46; color: #1E293B; }
+.wng-qm-st { background: #FFFFFF; border-left: 2.5px solid var(--c); padding: 6.5px 9px; font-size: 9.6px; line-height: 1.38; color: #334155; border-radius: 0 4px 4px 0; margin-top: auto; }
 .wng-qm-st b { color: var(--c); }
-.wng-time-bar { display: flex; height: 24px; border-radius: 4px; overflow: hidden; font-size: 7.6px; font-weight: 800; color: #FFFFFF; text-align: center; line-height: 24px; flex: 0 0 auto; }
-.wng-ex-note { background: #14233C; border-left: 4px solid #C9932F; border-radius: 0 6px 6px 0; padding: 9.5px 13px; font-size: 9.0px; line-height: 1.42; color: #E2E8F0; flex: 0 0 auto; }
+.wng-time-bar { display: flex; height: 26px; border-radius: 4px; overflow: hidden; font-size: 8.7px; font-weight: 800; color: #FFFFFF; text-align: center; line-height: 26px; flex: 0 0 auto; }
+.wng-ex-note { background: #14233C; border-left: 4.5px solid #C9932F; border-radius: 0 6px 6px 0; padding: 13px 16px; font-size: 10.8px; line-height: 1.46; color: #E2E8F0; flex: 0 0 auto; }
 .wng-ex-note b { color: #FDE68A; }
 .wng-ex-note-lt { color: #14233C; }
 .wng-ex-note-lt b { color: inherit; }
 
-.wng-plan-strip { background: #F8FAFC; border: 1px solid #CBD5E1; border-top: 3px solid #1E4D6B; border-radius: 0 0 6px 6px; padding: 10px 13px; flex: 0 0 auto; }
-.wng-ps-hd { font-size: 7.8px; font-weight: 800; letter-spacing: 0.07em; color: #1E4D6B; margin-bottom: 7px; }
-.wng-ps-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 11px; font-size: 8.65px; line-height: 1.38; color: #334155; }
-.wng-ps-grid > div > b { display: block; color: #14233C; font-size: 8.8px; margin-bottom: 2px; }
+.wng-plan-strip { background: #F8FAFC; border: 1px solid #CBD5E1; border-top: 3px solid #1E4D6B; border-radius: 0 0 6px 6px; padding: 11px 14px; flex: 0 0 auto; }
+.wng-ps-hd { font-size: 8.7px; font-weight: 800; letter-spacing: 0.06em; color: #1E4D6B; margin-bottom: 7px; }
+.wng-ps-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 11px; font-size: 9.65px; line-height: 1.40; color: #334155; }
+.wng-ps-grid > div > b { display: block; color: #14233C; font-size: 9.8px; margin-bottom: 2px; }
 
-.wng-src-mini { background: #FAF7F0; border: 1px solid #DFD5C0; border-left: 4px solid #1E4D6B; border-radius: 0 6px 6px 0; padding: 10px 13px; flex: 0 0 auto; }
-.wng-src-mini p { font-family: 'Lora', serif; font-size: 10.6px; line-height: 1.50; color: #1E293B; font-style: italic; }
+.wng-src-mini { background: #FAF7F0; border: 1px solid #DFD5C0; border-left: 4px solid #1E4D6B; border-radius: 0 6px 6px 0; padding: 11px 14px; flex: 0 0 auto; }
+.wng-src-mini p { font-family: 'Lora', serif; font-size: 12.0px; line-height: 1.50; color: #1E293B; font-style: italic; }
 
 .wng-src-card { background: #FAF7F0; border: 1px solid #DFD5C0; border-top: 3px solid var(--c, #1E4D6B); border-radius: 0 0 6px 6px; padding: 13px 15px; }
-.wng-src-tag { font-size: 7.6px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--c, #1E4D6B); margin-bottom: 3px; }
-.wng-src-prov { font-size: 8.45px; line-height: 1.33; color: #475569; margin-bottom: 7px; }
-.wng-src-card blockquote { font-family: 'Lora', serif; font-size: 10.6px; line-height: 1.54; color: #0F172A; font-style: normal; border-left: 3px solid var(--c, #1E4D6B); padding-left: 12px; }
-.wng-stim-img-wrap { width: 100%; height: 210px; display: flex; align-items: center; justify-content: center; background: #FFFFFF; border: 0.8px solid #CBD5E1; border-radius: 4px; padding: 4px; }
-.wng-stim-img-wrap img { max-height: 200px; max-width: 100%; width: auto; height: auto; object-fit: contain; display: block; }
+.wng-src-tag { font-size: 8.5px; font-weight: 800; letter-spacing: 0.07em; text-transform: uppercase; color: var(--c, #1E4D6B); margin-bottom: 3px; }
+.wng-src-prov { font-size: 9.35px; line-height: 1.35; color: #475569; margin-bottom: 7px; }
+.wng-src-card blockquote { font-family: 'Lora', serif; font-size: 11.4px; line-height: 1.52; color: #0F172A; font-style: normal; border-left: 3px solid var(--c, #1E4D6B); padding-left: 12px; }
+.wng-stim-img-wrap { width: 100%; height: 202px; display: flex; align-items: center; justify-content: center; background: #FFFFFF; border: 0.8px solid #CBD5E1; border-radius: 4px; padding: 4px; }
+.wng-stim-img-wrap img { max-height: 192px; max-width: 100%; width: auto; height: auto; object-fit: contain; display: block; }
 .wng-duo-stim { display: grid; grid-template-columns: 1fr 1fr; gap: 11px; align-items: stretch; }
-.wng-duo-stim .wng-src-card blockquote { font-size: 9.8px; line-height: 1.54; padding-left: 10px; }
-.wng-int-card { background: var(--w, #F8FAFC); border: 1px solid #CBD5E1; border-left: 4px solid var(--c, #5B2349); border-radius: 0 6px 6px 0; padding: 11px 13px; }
-.wng-int-card p { font-family: 'Lora', serif; font-size: 9.85px; line-height: 1.52; color: #0F172A; }
+.wng-duo-stim .wng-src-card blockquote { font-size: 10.65px; line-height: 1.50; padding-left: 10px; }
+.wng-int-card { background: var(--w, #F8FAFC); border: 1px solid #CBD5E1; border-left: 4px solid var(--c, #5B2349); border-radius: 0 6px 6px 0; padding: 10px 13px; }
+.wng-int-card p { font-family: 'Lora', serif; font-size: 11.2px; line-height: 1.52; color: #0F172A; }
 
-.wng-stem-box { background: #FFFFFF; border: 1.2px solid #CBD5E1; border-left: 4.5px solid var(--c, #1E4D6B); border-radius: 0 7px 7px 0; padding: 14px 16px; }
-.wng-q2-wrap { flex: 0 0 auto; display: flex; flex-direction: column; justify-content: flex-start; gap: 14px; padding: 14px 16px; }
-.wng-q2-rule { background: #14233C; color: #FDE68A; font-size: 8.2px; font-weight: 800; letter-spacing: 0.07em; text-align: center; padding: 7px 10px; border-radius: 4px; }
-.wng-q2-opt { display: flex; flex-direction: column; gap: 7px; padding: 6px 6px; }
+.wng-stem-box { background: #FFFFFF; border: 1.2px solid #CBD5E1; border-left: 4.5px solid var(--c, #1E4D6B); border-radius: 0 7px 7px 0; padding: 13px 16px; }
+.wng-q2-wrap { flex: 0 0 auto; display: flex; flex-direction: column; justify-content: flex-start; gap: 12px; padding: 13px 16px; }
+.wng-q2-rule { background: #14233C; color: #FDE68A; font-size: 9.0px; font-weight: 800; letter-spacing: 0.06em; text-align: center; padding: 7px 10px; border-radius: 4px; }
+.wng-q2-opt { display: flex; flex-direction: column; gap: 6px; padding: 5px 6px; }
 .wng-stem-top { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 3px; }
-.wng-qpill { background: #1E4D6B; color: #FFFFFF; font-size: 8.4px; font-weight: 800; letter-spacing: 0.05em; padding: 2.5px 9px; border-radius: 99px; }
-.wng-qmeta { font-size: 8.1px; font-weight: 700; color: #475569; }
-.wng-stem-txt { font-family: 'Lora', serif; font-size: 12.6px; line-height: 1.44; color: #0F172A; }
-.wng-stem-sub { font-size: 8.95px; line-height: 1.4; color: #475569; margin-top: 5px; }
-.wng-bul-box { background: #F8FAFC; border: 0.9px solid #CBD5E1; border-radius: 5px; padding: 9px 13px; font-size: 9.4px; line-height: 1.46; color: #1E293B; }
+.wng-qpill { background: #1E4D6B; color: #FFFFFF; font-size: 9.2px; font-weight: 800; letter-spacing: 0.05em; padding: 2.5px 9px; border-radius: 99px; }
+.wng-qmeta { font-size: 9.0px; font-weight: 700; color: #475569; }
+.wng-stem-txt { font-family: 'Lora', serif; font-size: 13.0px; line-height: 1.42; color: #0F172A; }
+.wng-stem-sub { font-size: 9.8px; line-height: 1.40; color: #475569; margin-top: 4px; }
+.wng-bul-box { background: #F8FAFC; border: 0.9px solid #CBD5E1; border-radius: 5px; padding: 8px 13px; font-size: 10.1px; line-height: 1.44; color: #1E293B; }
 .wng-bul-box ul { margin: 4px 0 4px 18px; font-weight: 700; color: #14233C; }
-.wng-bul-box small { font-style: italic; color: #475569; font-size: 8.6px; }
-.wng-or-div { text-align: center; font-size: 9.6px; font-weight: 800; letter-spacing: 0.16em; color: #5B2349; padding: 4px 0; }
+.wng-bul-box small { font-style: italic; color: #475569; font-size: 9.4px; }
+.wng-or-div { text-align: center; font-size: 10.2px; font-weight: 800; letter-spacing: 0.16em; color: #5B2349; padding: 2px 0; }
 
-.wng-q3-list { display: flex; flex-direction: column; gap: 8px; flex: 1 1 auto; justify-content: flex-start; }
-.wng-q3-row { display: grid; grid-template-columns: 44px 1fr 82px; gap: 10px; align-items: center; background: #FFFFFF; border: 0.9px solid #CBD5E1; border-left: 3.5px solid #5B2349; border-radius: 0 5px 5px 0; padding: 10px 12px; font-size: 9.4px; line-height: 1.38; color: #1E293B; }
-.wng-q3-row small { display: block; font-size: 7.95px; color: #475569; margin-top: 3px; font-weight: 600; }
+.wng-q3-list { display: flex; flex-direction: column; gap: 9px; flex: 1 1 auto; justify-content: flex-start; }
+.wng-q3-row { display: grid; grid-template-columns: 48px 1fr 88px; gap: 10px; align-items: center; background: #FFFFFF; border: 0.9px solid #CBD5E1; border-left: 3.5px solid #5B2349; border-radius: 0 5px 5px 0; padding: 12px 12px; font-size: 10.6px; line-height: 1.40; color: #1E293B; }
+.wng-q3-row small { display: block; font-size: 9.15px; color: #475569; margin-top: 3px; font-weight: 600; }
 .wng-q3-row:nth-child(even) { background: #F8FAFC; border-left-color: #3F4D36; }
-.wng-q3-row b:first-child { font-family: 'Lora', serif; font-size: 11.2px; color: #14233C; }
-.wng-q3-row em { font-style: normal; font-size: 7.8px; font-weight: 800; color: #5B2349; text-align: right; white-space: nowrap; }
+.wng-q3-row b:first-child { font-family: 'Lora', serif; font-size: 11.8px; color: #14233C; }
+.wng-q3-row em { font-style: normal; font-size: 8.8px; font-weight: 800; color: #5B2349; text-align: right; white-space: nowrap; }
 
-/* ---- COLOUR-ANNOTATED GRADE 8–9 MODEL ANSWERS (pp. 81–87 · 9.8–10.4pt LORA!) ---- */
-.wng-mod-inner { flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; gap: 12px; }
-.wm-legend { display: flex; flex-wrap: wrap; gap: 8px 14px; background: #F8FAFC; border: 1px solid #CBD5E1; border-radius: 5px; padding: 7px 12px; flex: 0 0 auto; }
-.wm-leg-item { display: inline-flex; align-items: center; gap: 5.5px; font-size: 8.3px; font-weight: 700; color: #1E293B; }
-.wm-swatch { display: inline-block; width: 12px; height: 10px; border-radius: 2px; border: 0.8px solid rgba(15,23,42,0.2); }
+/* ---- ENLARGED COLOUR-ANNOTATED GRADE 8–9 MODEL ANSWERS (pp. 79–85 · 10.6–11.25pt LORA!) ---- */
+.wng-mod-inner { flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; gap: 13px; }
+.wm-legend { display: flex; flex-wrap: wrap; gap: 8px 16px; background: #F8FAFC; border: 1px solid #CBD5E1; border-radius: 5px; padding: 8px 13px; flex: 0 0 auto; }
+.wm-leg-item { display: inline-flex; align-items: center; gap: 6px; font-size: 9.4px; font-weight: 700; color: #1E293B; }
+.wm-swatch { display: inline-block; width: 13px; height: 11px; border-radius: 2px; border: 0.8px solid rgba(15,23,42,0.2); }
 .wm-swatch.b { background: #DBEAFE; }
 .wm-swatch.y { background: #FEF3C7; }
 .wm-swatch.p { background: #F3E8FF; }
 .wm-swatch.g { background: #DCFCE7; }
 
-.wm-layout { flex: 1 1 auto; min-height: 0; display: grid; grid-template-columns: 1.66fr 1fr; gap: 18px; align-items: start; }
-.wm-prose { background: #FFFFFF; border-top: 2.5px solid #14233C; border-bottom: 1px solid #CBD5E1; padding: 16px 6px 14px 2px; display: flex; flex-direction: column; justify-content: flex-start; gap: 13px; }
-.wm-prose p { font-family: 'Lora', serif; font-size: 13.5px; line-height: 1.58; color: #0F172A; } /* ~10.1pt */
-.wm-prose-12 p { font-size: 13.1px; line-height: 1.52; } /* ~9.83pt */
-.wm-prose-essay p { font-size: 13.9px; line-height: 1.64; } /* ~10.43pt */
-.wm-sec-tag { font-family: 'Inter', sans-serif; font-size: 8.0px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--c, #5B2349); margin-bottom: -5px; }
-.wm-lbl-in { font-family: 'Inter', sans-serif; font-size: 9.2px; font-weight: 800; color: #14233C; }
+.wm-layout { flex: 1 1 auto; min-height: 0; display: grid; grid-template-columns: 1.66fr 1fr; gap: 18px; align-items: stretch; }
+.wm-prose { background: #FFFFFF; border-top: 2.5px solid #14233C; border-bottom: 1px solid #CBD5E1; padding: 15px 6px 14px 2px; display: flex; flex-direction: column; justify-content: flex-start; gap: 14px; }
+.wm-prose p { font-family: 'Lora', serif; font-size: 14.9px; line-height: 1.64; color: #0F172A; } /* ~11.2pt */
+.wm-prose-12 p { font-size: 14.3px; line-height: 1.56; } /* ~10.7pt */
+.wm-prose-essay p { font-size: 15.2px; line-height: 1.68; } /* ~11.4pt */
+.wm-sec-tag { font-family: 'Inter', sans-serif; font-size: 9.0px; font-weight: 800; letter-spacing: 0.07em; text-transform: uppercase; color: var(--c, #5B2349); margin-bottom: -5px; }
+.wm-lbl-in { font-family: 'Inter', sans-serif; font-size: 10.4px; font-weight: 800; color: #14233C; }
 .wm-divider { height: 1px; background: #CBD5E1; margin: 5px 0; }
 
 mark.hl-b, mark.hl-y, mark.hl-p, mark.hl-g { padding: 1px 2.5px; border-radius: 2.5px; color: #0F172A; }
@@ -3265,22 +3492,66 @@ mark.hl-y { background: #FEF3C7; }
 mark.hl-p { background: #F3E8FF; }
 mark.hl-g { background: #DCFCE7; }
 
-.wm-rail { display: flex; flex-direction: column; justify-content: flex-start; gap: 12px; padding-top: 4px; }
-.wm-call { background: var(--cw, #F8FAFC); border: 1px solid #E2E8F0; border-left: 3.8px solid var(--cc, #14233C); border-radius: 0 6px 6px 0; padding: 11px 12px; }
-.wm-call > b { display: block; font-size: 8.6px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.045em; color: var(--cc, #14233C); margin-bottom: 3.5px; }
+.wm-rail { display: flex; flex-direction: column; justify-content: space-between; gap: 14px; padding-top: 4px; padding-bottom: 4px; }
+.wm-call { background: var(--cw, #F8FAFC); border: 1px solid #E2E8F0; border-left: 4px solid var(--cc, #14233C); border-radius: 0 6px 6px 0; padding: 14px 14px; }
+.wm-call > b { display: block; font-size: 9.8px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.045em; color: var(--cc, #14233C); margin-bottom: 4.5px; }
 .wm-call p b { display: inline; }
-.wm-call p { font-size: 9.05px; line-height: 1.44; color: #1E293B; }
+.wm-call p { font-size: 11.0px; line-height: 1.48; color: #1E293B; }
 
-.wng-spag-mini { background: #FAF7F0; border: 1px solid #DFD5C0; border-top: 3px solid #3F4D36; border-radius: 0 0 6px 6px; padding: 10px 13px; flex: 0 0 auto; margin-top: auto; }
-.wng-spag-mini-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; font-size: 8.3px; line-height: 1.38; color: #334155; }
-.wng-spag-mini-grid b { display: block; color: #3F4D36; margin-bottom: 1.5px; }
+.wng-spag-mini { background: #FAF7F0; border: 1px solid #DFD5C0; border-top: 3px solid #3F4D36; border-radius: 0 0 6px 6px; padding: 12px 15px; flex: 0 0 auto; margin-top: auto; }
+.wng-spag-mini-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; font-size: 9.75px; line-height: 1.42; color: #334155; }
+.wng-spag-mini-grid b { display: block; color: #3F4D36; margin-bottom: 2px; font-size: 9.8px; }
 
 /* ---- Weimar-scoped chrome & balance polish (zero impact on locked editions) ---- */
 .tp-plate img { max-height: 410px; }
 .vj-head span { padding-right: 6px; }
 .ww-card { border-left-width: 3.5px; }
-.hub-fcard { justify-content: flex-start; padding: 16px 15px; }
-.hub-fcard p { font-size: 10.6px; line-height: 1.54; }
+.hub-fcard { justify-content: flex-start !important; padding: 16px 15px !important; }
+.hub-fcard h3 { font-size: 13.8px !important; }
+.hub-fcard p { font-size: 11.2px !important; line-height: 1.56 !important; }
 .hub-feat-grid { flex: 1 1 auto; }
+.wng-q1-contrast .wng-tbl { font-size: 10.6px !important; }
+.wng-q1-contrast .wng-tbl th { font-size: 9.0px !important; padding: 6.5px 10px !important; }
+.wng-q1-contrast .wng-tbl td { padding: 14px 11px !important; line-height: 1.46 !important; }
+.page[data-page="79"] .wng-mod-inner { gap: 24px; }
+.page[data-page="79"] .wng-src-mini { padding: 16px 17px; }
+.page[data-page="79"] .wng-q1-contrast { padding: 14px 13px; }
+.page[data-page="79"] .wng-ex-note { padding: 18px 18px; font-size: 11.4px; }
+.page[data-page="17"] .wng-cf-inner { gap: 14px !important; }
+.page[data-page="17"] .wng-tbl td { padding: 9.2px 8px !important; line-height: 1.44 !important; }
+.page[data-page="17"] .wng-c-blk { padding: 11px 13px !important; }
+.page[data-page="17"] .wng-stat-strip4 > div { padding: 12px 8px !important; }
+.page[data-page="17"] .wng-navy-callout { padding: 13px 16px !important; }
+.page[data-page="85"] .wm-p85-grid { display: grid; grid-template-columns: 1.66fr 1fr; gap: 8px 16px; align-items: start; flex: 1 1 auto; }
+.page[data-page="85"] .wm-p85-cell { padding: 8px 8px 7px 2px; border-top: none; border-bottom: 0.9px solid #E2E8F0; gap: 5px; }
+.page[data-page="85"] .wm-p85-cell:first-child { border-top: 2.5px solid #14233C; padding-top: 10px; }
+.page[data-page="85"] .wm-p85-verdict { border-bottom: 1.2px solid #CBD5E1; background: #FAFBFD; padding: 8px 10px 9px 10px; border-left: 3.5px solid #1E4D6B; }
+.page[data-page="85"] .wm-p85-cell p { font-size: 13.7px; line-height: 1.48; }
+.page[data-page="85"] .wm-call { padding: 8px 12px; align-self: start; }
+.page[data-page="85"] .wm-call p { font-size: 10.2px; line-height: 1.38; }
+.page[data-page="85"] .wng-l4-check { background: #EEF5F9; border: 1px solid #B3D1E2; border-left: 4px solid #1E4D6B; border-radius: 0 6px 6px 0; padding: 7px 12px; flex: 0 0 auto; }
+.page[data-page="85"] .wng-l4-hd { font-size: 8.4px; font-weight: 800; letter-spacing: 0.06em; color: #1E4D6B; margin-bottom: 4px; }
+.page[data-page="85"] .wng-l4-row { display: grid; grid-template-columns: 1fr 1fr; gap: 3px 14px; font-size: 9.4px; color: #14233C; line-height: 1.32; }
+.page[data-page="85"] .wng-spag-mini { padding: 8px 13px; margin-top: 0; }
+.page[data-page="85"] .wng-ex-note { padding: 8px 14px; font-size: 10.1px; }
+.page[data-page="89"] .fto-stack.has-clock { gap: 5px !important; justify-content: flex-start !important; }
+.page[data-page="89"] .fto-band { padding: 7px 0 9px !important; }
+.page[data-page="89"] .fto-node { padding: 7px 9px 11px !important; }
+.page[data-page="89"] .fto-line { height: 25px !important; }
+.page[data-page="89"] .fto-link-line { height: 22px !important; }
+.page[data-page="89"] .fto-clock { margin-top: auto !important; padding-top: 8px !important; padding-bottom: 6px !important; }
+.page[data-page="89"] .fto-clk-bar { height: 23px !important; line-height: 23px !important; font-size: 8.0px !important; margin-bottom: 6px !important; }
+.page[data-page="89"] .fto-clk-cell { font-size: 8.15px !important; line-height: 1.32 !important; }
+.page[data-page="89"] .fto-clk-cell b { font-size: 8.4px !important; }
+.page[data-page="92"] .prov2-tbl { font-size: 7.7px !important; }
+.page[data-page="92"] .prov2-tbl td { padding: 4.1px 4px !important; line-height: 1.24 !important; }
+.page[data-page="93"] .hub-inner { gap: 18px !important; }
+.page[data-page="93"] .hub-feat-wrap { flex: 0 0 auto !important; }
+.page[data-page="93"] .hub-feat-grid { flex: 0 0 auto !important; gap: 14px !important; }
+.page[data-page="93"] .hub-fcard { padding: 20px 16px 22px !important; min-height: 170px; justify-content: flex-start !important; gap: 8px !important; }
+.page[data-page="93"] .hub-fcard h3 { font-size: 14.5px !important; }
+.page[data-page="93"] .hub-fcard p { font-size: 11.7px !important; line-height: 1.54 !important; }
+.page[data-page="93"] .hub-qr-card { padding: 24px 24px !important; }
+.page[data-page="93"] .hub-series-card, .page[data-page="93"] .hub-school-card { padding: 24px 20px !important; }
 `,
 };

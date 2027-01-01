@@ -70,6 +70,7 @@ function parseArgs(argv) {
     unit: 'cme_new',
     outDir: '',
     previewDir: null,
+    allPreviews: false,
     keepHtml: null,
     author: '',
     authorOnFront: false,
@@ -81,6 +82,7 @@ function parseArgs(argv) {
     else if (a.startsWith('--keep-html=')) args.keepHtml = a.slice(12).trim();
     else if (a.startsWith('--author=')) args.author = a.slice(9).trim();
     else if (a === '--author-on-front') args.authorOnFront = true;
+    else if (a === '--all-previews') args.allPreviews = true;
   }
   return args;
 }
@@ -109,7 +111,7 @@ const UNIT_REGISTRY = {
   weimar_nazi_germany: {
     cfg: WEIMAR_COLOUR_CONFIG,
     meta: WEIMAR_META,
-    defaultOutDir: path.join('G:\\My Drive\\HistoryStep Exports\\kdp', 'weimar_colour_v1'),
+    defaultOutDir: path.join('G:\\My Drive\\HistoryStep Exports\\kdp', 'weimar_colour_v2'),
     buildQuiz: () => buildWeimarQuizSections(ROOT, selectLessonRetrievalQuestions, () => '').slice(0, 4),
   },
 };
@@ -541,7 +543,7 @@ async function makeSourceQrHtml(imgSrc, opts = {}) {
   const targetUnit = hit.unitId || CFG.unitId;
   // Map split KDP topics (e.g. lesson_2a -> lesson_2) to their web lesson ID
   const webLessonId = opts.topicId ? String(opts.topicId).replace(/([0-9])[a-z]$/i, '$1') : '';
-  const lessonQS = targetUnit === CFG.unitId && webLessonId && webLessonId !== 'lesson_0'
+  const lessonQS = !CFG.compactSourceQrUrl && targetUnit === CFG.unitId && webLessonId && webLessonId !== 'lesson_0'
     ? `&lesson=${encodeURIComponent(webLessonId)}`
     : '';
   const url = `https://historystep.co.uk/?unit=${encodeURIComponent(targetUnit)}${lessonQS}&tour=${encodeURIComponent(hit.tourId)}`;
@@ -2853,7 +2855,7 @@ async function renderWhosWhoSinglePage(pIdx, pgNo) {
   const list = CFG.whosWhoPortraits.slice(pIdx * 8, pIdx * 8 + 8);
   const c = runningChrome(
     pgNo,
-    '<b>Colour Who&rsquo;s Who Portrait Gallery</b>',
+    CFG.whosWhoRunLeft || '<b>Colour Who&rsquo;s Who Portrait Gallery</b>',
     CFG.whosWhoRunSub?.[pIdx] || (pIdx === 0 ? 'KT 1–2 Key Figures (1–8)' : 'KT 2–3 Key Figures (9–16)'),
   );
   const cards = [];
@@ -2925,8 +2927,11 @@ async function renderPart2FacingSpreads() {
   const htmls = [];
   for (let i = 0; i < EXAMINED_TOPICS.length; i++) {
     const t = EXAMINED_TOPICS[i];
-    const recap = rapidRecap.lessons.find((l) => l.id === t.id);
+    let recap = rapidRecap.lessons.find((l) => l.id === t.id);
     if (!recap) throw new Error(`Missing rapid_recap entry for topic id="${t.id}"`);
+    if (typeof CFG.patchRecapObject === 'function') {
+      recap = CFG.patchRecapObject(structuredClone(recap), t.id) || recap;
+    }
     const leftPg = L.part2Start + i * 2;   // Verso: 1-Min Recall Key
     const rightPg = leftPg + 1;  // Recto: 1-Min Blurt Sheet
     const revPg = TOPIC_REV_PG.get(t.id);
@@ -3025,7 +3030,7 @@ async function renderPart2FacingSpreads() {
           </div>
           <div>
             <h4>${i === EXAMINED_TOPICS.length - 1 ? 'Final Link (End of Exam Scope)' : 'Forward Link to Next Event'}</h4>
-            <div>${esc(nextLinkTxt)}</div>
+            <div>${CFG.recallForwardLinks?.[t.id] ? CFG.recallForwardLinks[t.id] : esc(nextLinkTxt)}</div>
           </div>
         </div>
       </div>
@@ -3043,7 +3048,7 @@ async function renderPart2FacingSpreads() {
         <div class="bl-rhead">
           <span class="bl-num">${j + 1}</span>
           <span class="bl-tag">${esc(n.tag)}</span>
-          <h2>${esc(n.headline)}</h2>
+          <h2>${esc(expandRecapDisplay(n.headline))}</h2>
         </div>
         <div class="bl-rgrid">
           <div>
@@ -3123,7 +3128,7 @@ async function renderPart2FacingSpreads() {
           <div class="bl-ptitle">QUICK EXAM-LINK RECALL</div>
           <div class="bl-link-grid">
             <div>
-              <div class="bl-col-lbl">3 MUST-KNOW DATES / NAMES FROM THIS TOPIC</div>
+              <div class="bl-col-lbl">${esc(CFG.recallDatesLabel || '3 MUST-KNOW DATES / NAMES FROM THIS TOPIC')}</div>
               <div class="bline"><span class="ln-n">1.</span></div>
               <div class="bline"><span class="ln-n">2.</span></div>
               <div class="bline"><span class="ln-n">3.</span></div>
@@ -3189,7 +3194,7 @@ function renderQuizAndCompactKeys(quizSections4) {
               <h2>${esc(displayBadge)} &middot; ${esc(displayTitle)}</h2>
               <p>${esc(sec.subtitle)}</p>
             </div>
-            <div style="text-align:right;font-size:8.6px;font-weight:800;color:${k.main};white-space:nowrap;">${h === 0 ? `Q${qStartNum}–${qEndNum}` : `Q${qStartNum}–${qEndNum} · Score ___/20`}</div>
+            <div style="text-align:right;font-size:8.6px;font-weight:800;color:${k.main};white-space:nowrap;">${h === 0 ? `Q${qStartNum}–${qEndNum}` : (typeof CFG.quizScoreHalfRight === 'function' ? CFG.quizScoreHalfRight({ displayBadge, qStartNum, qEndNum, h }) : `Q${qStartNum}–${qEndNum} · Score ___/20`)}</div>
           </div>
           <div class="q-list">${itemsHtml}</div>
         </div>
@@ -3469,6 +3474,8 @@ function wordTrim(str, max) {
 }
 
 function cleanRepo(rawRepo, rawCreator, assetPath) {
+  const key = String(assetPath || '').replace(/\\/g, '/').toLowerCase();
+  if (CFG.repoOverrides?.[key]) return CFG.repoOverrides[key];
   const p = String(assetPath || '').toLowerCase();
   const comb = `${rawRepo || ''} ${rawCreator || ''}`;
   if (p.endsWith('.svg')) return 'HistoryStep GIS';
@@ -3539,7 +3546,7 @@ function cleanTitle(rawTitle, rawDate, assetPath) {
 function renderPage78Provenance(verifiedImages) {
   const rowsData = verifiedImages.map((im) => {
     const tracked = [...USED_ASSETS.values()].find((u) => u.assetPath.toLowerCase() === im.assetPath.toLowerCase());
-    const pgStr = tracked && tracked.pages.size ? [...tracked.pages].sort((a, b) => a - b).join(',') : '—';
+    const pgStr = tracked && tracked.pages.size ? [...tracked.pages].sort((a, b) => a - b).join(CFG.provSpacePages ? ', ' : ',') : '—';
     return {
       firstPg: tracked && tracked.pages.size ? Math.min(...tracked.pages) : 999,
       pgStr,
@@ -3640,7 +3647,7 @@ function renderPage79DigitalHub(hubQr) {
               <div class="st-top-b"><span class="st-ico">${THEME_C_ICONS.speech}</span><span class="st-tag-b">Min 4&ndash;7 &middot; Recall</span></div>
               <div class="st-title">Audio + Active Recall</div>
               <div class="st-body">Flip to the Part 2 Recall spread, scan the 1-Min Audio QR, say key facts aloud, then write from memory.</div>
-              <div class="st-cue"><strong>No peeking</strong> left page!</div>
+              <div class="st-cue"><strong>${esc(CFG.p79RoutineMidHighlight || 'No peeking left page!')}</strong></div>
             </div>
             <div class="st-card" style="--sc:${P.kt[3].main};">
               <div class="st-top-b"><span class="st-ico">${THEME_C_ICONS.scale}</span><span class="st-tag-b">Min 8&ndash;10 &middot; Fix</span></div>
@@ -4068,6 +4075,9 @@ async function main() {
         return patch ? { ...item, ...patch } : item;
       });
     }
+  }
+  if (typeof CFG.patchQuizSections === 'function') {
+    CFG.patchQuizSections(quizSections4);
   }
   const totalQs = quizSections4.reduce((a, s) => a + s.questions.length, 0);
   if (totalQs !== EXPECTED_QUIZ_QS) throw new Error(`Expected ${EXPECTED_QUIZ_QS} quiz questions, got ${totalQs}`);
@@ -4685,7 +4695,9 @@ async function main() {
 
     if (ARGS.previewDir) {
       fs.mkdirSync(ARGS.previewDir, { recursive: true });
-      const shotPages = CFG.previewShotPages || [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 16, 17, 19, 21, 22, 23, 24, 25, 27, 28, 29, 30, 31, 32, 33, 60, 61, 62, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80];
+      const shotPages = ARGS.allPreviews
+        ? Array.from({ length: TOTAL_PAGES }, (_, i) => i + 1)
+        : (CFG.previewShotPages || [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 16, 17, 19, 21, 22, 23, 24, 25, 27, 28, 29, 30, 31, 32, 33, 60, 61, 62, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80]);
       for (const pgNo of shotPages) {
         const el = await page.$(`.page[data-page="${pgNo}"]`);
         if (el) await el.screenshot({ path: path.join(ARGS.previewDir, `p${String(pgNo).padStart(2, '0')}.png`) });

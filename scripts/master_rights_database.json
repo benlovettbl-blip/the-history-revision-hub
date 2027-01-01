@@ -9113,6 +9113,50 @@
           "commercial_use_permitted": true,
           "source_url": "https://catalog.archives.gov/id/31478581",
           "asset_path": "/images/weimar_nazi_germany/kdp_cover_reichstag_proclamation_1918.jpg"
+        },
+        {
+          "asset_path": "/images/weimar_nazi_germany/maps/kdp_wng_map1_revolution_rotated.svg",
+          "artifact_title": "German Revolution & Birth of the Weimar Republic, Oct 1918 – Aug 1919 (90°-Rotated KDP Atlas Map)",
+          "date": "2027 (Historical GIS Atlas: 1918–1919)",
+          "accession_id": "HRH-GIS-WNG-KDP-M1",
+          "creator": "HistoryStep Cartographic Studio (Natural Earth 1:10m & Historical 1914/1920/1938 GIS Vectors)",
+          "repository": "HistoryStep Original Cartographic Archive",
+          "source_url": "https://www.naturalearthdata.com/",
+          "rights_status": "Original Hub Cartographic IP (Public Domain Natural Earth & Historical GIS Vectors)",
+          "commercial_use_permitted": true
+        },
+        {
+          "asset_path": "/images/weimar_nazi_germany/maps/kdp_wng_map2_versailles_ruhr_rotated.svg",
+          "artifact_title": "Treaty of Versailles Territorial Losses & Occupation of the Ruhr, 1919–23 (90°-Rotated KDP Atlas Map)",
+          "date": "2027 (Historical GIS Atlas: 1919–1923)",
+          "accession_id": "HRH-GIS-WNG-KDP-M2",
+          "creator": "HistoryStep Cartographic Studio (Natural Earth 1:10m & Historical 1914/1920/1938 GIS Vectors)",
+          "repository": "HistoryStep Original Cartographic Archive",
+          "source_url": "https://www.naturalearthdata.com/",
+          "rights_status": "Original Hub Cartographic IP (Public Domain Natural Earth & Historical GIS Vectors)",
+          "commercial_use_permitted": true
+        },
+        {
+          "asset_path": "/images/weimar_nazi_germany/maps/kdp_wng_map3_camps_rotated.svg",
+          "artifact_title": "Pre-War Nazi Concentration Camps in Germany, 1933–39 (90°-Rotated KDP Atlas Map)",
+          "date": "2027 (Historical GIS Atlas: 1933–1939)",
+          "accession_id": "HRH-GIS-WNG-KDP-M3",
+          "creator": "HistoryStep Cartographic Studio (Natural Earth 1:10m & Historical 1914/1920/1938 GIS Vectors)",
+          "repository": "HistoryStep Original Cartographic Archive",
+          "source_url": "https://www.naturalearthdata.com/",
+          "rights_status": "Original Hub Cartographic IP (Public Domain Natural Earth & Historical GIS Vectors)",
+          "commercial_use_permitted": true
+        },
+        {
+          "asset_path": "/images/weimar_nazi_germany/maps/kdp_wng_map4_kristallnacht_rotated.svg",
+          "artifact_title": "Kristallnacht & Pre-War Kindertransport, 1938–39 (90°-Rotated KDP Atlas Map)",
+          "date": "2027 (Historical GIS Atlas: 1938–1939)",
+          "accession_id": "HRH-GIS-WNG-KDP-M4",
+          "creator": "HistoryStep Cartographic Studio (Natural Earth 1:10m & Historical 1914/1920/1938 GIS Vectors)",
+          "repository": "HistoryStep Original Cartographic Archive",
+          "source_url": "https://www.naturalearthdata.com/",
+          "rights_status": "Original Hub Cartographic IP (Public Domain Natural Earth & Historical GIS Vectors)",
+          "commercial_use_permitted": true
         }
       ]
     },
