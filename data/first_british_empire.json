@@ -340,7 +340,7 @@
   "lessons": [
     {
       "id": "lesson_1",
-      "title": "The East India Company & Mughal Bengal (1600–1757)",
+      "title": "The East India Company & Mughal Bengal (1600–1770)",
       "enquiry": "How did a London trading company seize military control of Mughal Bengal?",
       "subtitle": "From Spice Merchants to Sovereign Conquerors",
       "skill": "Causation & Motive",
@@ -1381,8 +1381,8 @@
       "quiz": [
         {
           "stage": 1,
-          "question": "Why did 218 London merchants pool £68,000 under Queen Elizabeth I's 1600 royal charter?",
-          "q": "Why did 218 London merchants pool £68,000 under Queen Elizabeth I's 1600 royal charter?",
+          "question": "Why did London merchants pool £68,000 under Queen Elizabeth I's 1600 royal charter?",
+          "q": "Why did London merchants pool £68,000 under Queen Elizabeth I's 1600 royal charter?",
           "options": [
             "To fund a permanent royal navy to conquer the Mughal capital immediately",
             "To build free public hospitals across coastal ports in India",
@@ -5297,8 +5297,8 @@
       "quiz": [
         {
           "stage": 1,
-          "question": "Which English ruler launched the 1655 \"Western Design\" expedition that seized Jamaica from Spain?",
-          "q": "Which English ruler launched the 1655 \"Western Design\" expedition that seized Jamaica from Spain?",
+          "question": "Which English ruler launched the 1655 \"Western Design\" expedition that seized Jamaica?",
+          "q": "Which English ruler launched the 1655 \"Western Design\" expedition that seized Jamaica?",
           "options": [
             "King Charles II",
             "Queen Elizabeth I",
@@ -6408,7 +6408,7 @@
             "tag": "🌊 BOSTON TEA PARTY",
             "trigger": "On 16 December 1773, Sons of Liberty artisans disguised as Mohawks boarded three Company vessels at Griffin’s Wharf, splitting 342 chests and tipping £10,000 of tea into Boston Harbour.",
             "connective": "King George III and Parliament struck back with the harsh Coercive Acts of 1774—blockading Boston port and suspending Massachusetts government—uniting twelve sister colonies behind Boston.",
-            "question": "How did King George III punish Boston after 342 tea chests were dumped?",
+            "question": "How did Parliament punish Boston after 342 tea chests were dumped?",
             "para_ref": "[4.5]",
             "prose_hash": "7bbe5a7a53"
           }
@@ -8054,14 +8054,14 @@
         {
           "step": 5,
           "paraRef": "[4.5]",
-          "date": "Dec 1773",
-          "questionHeading": "How did King George III punish Boston after 342 tea chests were dumped?",
+          "date": "Dec 1773–1774",
+          "questionHeading": "How did Parliament punish Boston after 342 tea chests were dumped?",
           "bullets": [
             "Sons of Liberty Mohawks",
             "342 Chests Smashed Open",
             "Harsh Coercive Acts"
           ],
-          "focusClue": "How did King George III punish Boston after 342 tea chests were dumped?",
+          "focusClue": "How did Parliament punish Boston after 342 tea chests were dumped?",
           "words": [
             {
               "term": "Sons of Liberty Mohawks",
@@ -8079,9 +8079,9 @@
           "model_sentence": "Disguised as <strong>Sons of Liberty Mohawks</strong>, Boston patriots left <strong>342 Chests Smashed Open</strong> in the harbour, provoking Parliament to retaliate with the <strong>Harsh Coercive Acts</strong>.",
           "title": "The Boston Tea Party & The Coercive Acts",
           "dates": "Dec 1773",
-          "question": "How did King George III punish Boston after 342 tea chests were dumped?",
-          "heading": "How did King George III punish Boston after 342 tea chests were dumped?",
-          "focus_clue": "How did King George III punish Boston after 342 tea chests were dumped?",
+          "question": "How did Parliament punish Boston after 342 tea chests were dumped?",
+          "heading": "How did Parliament punish Boston after 342 tea chests were dumped?",
+          "focus_clue": "How did Parliament punish Boston after 342 tea chests were dumped?",
           "prose_hash": "7bbe5a7a53",
           "para_ref": "[4.5]"
         }
@@ -8347,7 +8347,7 @@
           "tourId": "fbe_l4_src",
           "qrLabel": "1774 Cartoon",
           "extract": "“In every human Breast, God has implanted a Principle, which we call Love of Freedom… How well the Cry for Liberty, and the reverse Disposition for the exercise of oppressive Power over others agree…”",
-          "attribution": "Phillis Wheatley (enslaved poet, Boston) to Mohegan minister Samson Occom (February 1774)",
+          "attribution": "Phillis Wheatley (formerly enslaved poet, Boston) to Mohegan minister Samson Occom (February 1774)",
           "prompt": "Why does Phillis Wheatley’s 1774 letter expose a deep contradiction inside colonial demands for ‘liberty’ against Britain?"
         }
       },
@@ -8371,7 +8371,7 @@
     },
     {
       "id": "lesson_5",
-      "title": "The American Revolution, 1776 Declaration & The Black Loyalists (1775–1783)",
+      "title": "The American Revolution, 1776 Declaration & The Black Loyalists (1775–1792)",
       "enquiry": "How did the American Revolution win independence while leaving slavery intact?",
       "subtitle": "Liberty, Hypocrisy, and the Fracture of the First Empire",
       "skill": "Evaluative Synthesis & Historical Verdict",
@@ -9880,7 +9880,7 @@
         {
           "step": 3,
           "paraRef": "[5.3]",
-          "date": "1777–1780",
+          "date": "1776–1778",
           "questionHeading": "How did victory at Saratoga in 1777 turn the war into a global clash?",
           "bullets": [
             "Defeating General Burgoyne",
@@ -10551,7 +10551,7 @@
         {
           "act": 3,
           "title": "Night of Fire in Saint-Domingue and Toussaint Louverture (1791–1798)",
-          "date": "1791–1798",
+          "date": "1791–1794",
           "image": "/images/ks3_fbe/fbe_l6_b3_toussaint_louverture_equestrian.jpg",
           "image_alt": "French engraving inscribed TOUSSAINT LOUVERTURE showing General Toussaint Louverture in plumed bicorne hat and embroidered coat mounted on a white charger pointing ahead",
           "caption": "Contemporary French engraving by François Bonneville (c. 1800, Bibliothèque nationale de France) depicting General Toussaint Louverture commanding revolutionary forces in Saint-Domingue.",

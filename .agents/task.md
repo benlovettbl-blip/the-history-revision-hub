@@ -63,3 +63,5 @@
 - **`26–28 Dec`:** KS3 Master Roadmap `23/23` (`100%`) complete (`russia_china_revolutions`, `early_modern_empires`, `medieval_lives_and_wars`, `pre_1066_britain`), Staff Passkey full-PDF firewall, universal pure-narrative textbook headers/footers (`audit:textbook-pure`), and Projector `Open Textbook` overlay.
 - **`25–27 Dec`:** Amazon KDP Wave 1 (`8/8` formats + `8/8` UK A+) live & Series polished; ROI scorecard locked.
 - **`24 Dec`:** `british_america` (`17/17` Edexcel 1HI0 complete) + `spain_new_world` parity + Museum Standardisation Phases 1–4 (`76/76`).
+
+- **2027-01-01 (worktree/credit-upgrades):** Completed Flagship School-Print `MED` Cosmetic Sweep across all 24 items (4 Mock Pairs, 6 Pupil Workbooks, `eee_student_textbook` 80p 16/16 gates, 13 Master Textbooks) at `£0.00` TTS; cropped Secotan plate, fixed Armada Atlas 2B pin 4/5 overlap, eliminated Playfair italic glitch & FBE p.20 split, stripped `[x.x]` pills, R2-synced, Eyes-First verified. Untouched voiced `narrative_blocks` shortlist in `audits/school_pdfs_vision/MED_COSMETIC_SWEEP_LOG.md`.

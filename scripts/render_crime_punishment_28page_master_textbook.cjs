@@ -75,7 +75,7 @@ function cleanProseHtml(rawHtml) {
     .replace(/\*\*\*(.+?)\*\*\*/g, '<strong><em>$1</em></strong>')
     .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
     .replace(/\*(.+?)\*/g, '<em>$1</em>')
-    .replace(/\s{2,}/g, ' ')
+    .replace(/\btoward\b/g, 'towards').replace(/\bToward\b/g, 'Towards').replace(/\s{2,}/g, ' ')
     .trim();
 }
 
@@ -642,9 +642,8 @@ function buildMaster28PageHtml(unitData) {
     const renderBlock = (b) => `
       <section class="narrative-block">
         <div class="block-header">
-          <span class="block-ref">[${esc(b.ref)}]</span>
           ${b.date ? `<span class="block-date">${esc(b.date)}</span>` : ''}
-          <h2 class="block-title">${esc(b.title)}</h2>
+          <h2 class="block-title" style="display:block;width:100%;margin-top:1px;">${esc(b.title)}</h2>
         </div>
         ${b.paras.map((p) => `<p class="prose-p">${p}</p>`).join('\n')}
         ${b.question ? `<div class="spread-stage-q spread-stage-q-bottom"><span class="sq-kicker">Check</span><span class="sq-text">${esc(b.question)}</span></div>` : ''}
@@ -689,7 +688,7 @@ function buildMaster28PageHtml(unitData) {
 
       <div class="recto-header-banner">
         <div class="recto-meta-row">
-          <span class="recto-part-tag">${esc(sp.ktCode)} PART II: CONTINUED (STAGES 3&ndash;5)</span>
+          <span class="recto-part-tag">${esc(sp.ktCode)} PART II: CONTINUED (STAGES ${versoBlocks.length + 1}&ndash;${versoBlocks.length + rectoBlocks.length})</span>
           <span class="recto-subhead">${esc(sp.rectoSubtitle)}</span>
         </div>
         <div class="recto-anchor-box">
@@ -1491,7 +1490,7 @@ function buildMaster28PageHtml(unitData) {
       margin-bottom: 3mm;
     }
 
-    .block-header {
+    .block-header { flex-wrap: wrap;
       break-after: avoid;
       break-inside: avoid;
       display: flex;

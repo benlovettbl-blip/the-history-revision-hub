@@ -886,7 +886,9 @@
       justify-content: flex-start;
       gap: 9px;
     }
-    .quiz-grid.quiz-grid-2col {
+    .quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) .quiz-ol { column-count: 2; column-gap: 20px; }
+.quiz-grid.quiz-grid-2col {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
@@ -979,7 +981,7 @@
       <div class="cover-synopsis-card" style="">
         <div class="syn-head">
           <span class="syn-kicker">THE BIG STORY · c1900–Present</span>
-          <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
+          <span class="syn-tag">Curriculum Overview</span>
         </div>
         <p class="syn-body" style="font-size: 10.67pt;">Since 1900, big-science teamwork, WWII government funding, and universal state healthcare have doubled British life expectancy. Trace Watson, Crick, Franklin, and Wilkins’s 1953 DNA double helix, lifestyle epidemiology, and CT/MRI diagnostics; follow Ehrlich’s Salvarsan 606, Domagk’s Prontosil, and Fleming, Florey &amp; Chain’s mass-produced Penicillin; and examine Bevan’s 1948 NHS alongside modern surgery and government campaigns against lung cancer.</p>
       </div>
@@ -1027,7 +1029,7 @@
               <div class="dir-title" style="font-size: 11.33pt;">The Search for Magic Bullets, High-Tech Treatments &amp; The Birth of the NHS</div>
               <div class="dir-eq" style="font-size: 10pt;">How did synthetic magic bullets and the foundation of the NHS dismantle medical inequality in Britain?</div>
             </td>
-            <td class="dir-date" style="padding: 8.7px 10px; font-size: 8.53pt;">1909–1948</td>
+            <td class="dir-date" style="padding: 8.7px 10px; font-size: 8.53pt;">c.1906–Present</td>
             <td class="dir-pg" style="text-align: right; padding: 8.7px 10px; font-size: 9.33pt;">pp. 8–9</td>
           </tr>
 
@@ -1470,53 +1472,53 @@
           <div class="hdr-kt">MEDICINE IN BRITAIN · ERA 4: MEDICINE IN MODERN BRITAIN (c1900–PRESENT)</div>
           <h2 class="hdr-h2">Ideas on Causes: Genetics, DNA &amp; The Human Genome Project — Continued (Stages 3–5)</h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1953–2000</div>
+        <div class="hdr-dt" style="background: var(--navy);">1953–Present</div>
       </div>
     </div>
 
     <div class="prose-wrap">
       <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 16.5px;">
+          <div class="block-section spread-block" style="margin-bottom: 15.4px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title" style="font-size: 10.48pt;">Watson &amp; Crick’s Double Helix Model</span>
+              <span class="block-title" style="font-size: 10.33pt;">Watson &amp; Crick’s Double Helix Model</span>
               <span class="block-date">1953</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.95pt; line-height: 1.72; margin-bottom: 9.5px;">Using Franklin's clear image and measurements, <strong>James Watson</strong> and <strong>Francis Crick</strong> built tall wire-and-metal models in Cambridge. Rather than mixing liquids in test tubes, they tested how atoms fitted together in space. In 1953, they showed DNA formed a <strong>double helix</strong> like a twisted ladder.</p>
-<p class="prose-p" style="font-size: 13.95pt; line-height: 1.72; margin-bottom: 0px;">Better still, they cracked how DNA copies itself through <strong>base-pairing</strong>, where each chemical rung pairs strictly with one partner. Unzipping the two strands turned each half into a fresh copying pattern for new cells. Printing their short paper in <strong>Nature</strong> in April 1953 revealed life's code.</p>
+              <p class="prose-p" style="font-size: 13.65pt; line-height: 1.69; margin-bottom: 8.9px;">Using Franklin's clear image and measurements, <strong>James Watson</strong> and <strong>Francis Crick</strong> built tall wire-and-metal models in Cambridge. Rather than mixing liquids in test tubes, they tested how atoms fitted together in space. In 1953, they showed DNA formed a <strong>double helix</strong> like a twisted ladder.</p>
+<p class="prose-p" style="font-size: 13.65pt; line-height: 1.69; margin-bottom: 0px;">Better still, they cracked how DNA copies itself through <strong>base-pairing</strong>, where each chemical rung pairs strictly with one partner. Unzipping the two strands turned each half into a fresh copying pattern for new cells. Printing their short paper in <strong>Nature</strong> in April 1953 revealed life's code.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.95pt;"><strong>3.</strong> How did base pairing explain hereditary replication?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.65pt;"><strong>3.</strong> How did base pairing explain hereditary replication?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 16.5px;">
+          <div class="block-section spread-block" style="margin-bottom: 15.4px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title" style="font-size: 10.48pt;">The Human Genome Project</span>
+              <span class="block-title" style="font-size: 10.33pt;">The Human Genome Project</span>
               <span class="block-date">1990–2003</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.95pt; line-height: 1.72; margin-bottom: 9.5px;">Cracking DNA's shape later sparked the global <strong>Human Genome Project</strong> from <strong>1990 to 2003</strong>. Led in Britain by the <strong>Wellcome Trust</strong> alongside US labs, teams across six nations worked together. They posted every finding free online nightly so no single firm could lock up gene data.</p>
-<p class="prose-p" style="font-size: 13.95pt; line-height: 1.72; margin-bottom: 0px;">Using fast computers, teams mapped all <strong>three billion base pairs</strong> across 25,000 human genes by April 2003. Scientists found over four thousand faulty genes behind illnesses like <strong>cystic fibrosis</strong>, sickle cell, and BRCA breast cancers, opening a brand-new chapter in modern diagnosis.</p>
+              <p class="prose-p" style="font-size: 13.65pt; line-height: 1.69; margin-bottom: 8.9px;">Cracking DNA's shape later sparked the global <strong>Human Genome Project</strong> from <strong>1990 to 2003</strong>. Led in Britain by the <strong>Wellcome Trust</strong> alongside US labs, teams across six nations worked together. They posted every finding free online nightly so no single firm could lock up gene data.</p>
+<p class="prose-p" style="font-size: 13.65pt; line-height: 1.69; margin-bottom: 0px;">Using fast computers, teams mapped all <strong>three billion base pairs</strong> across 25,000 human genes by April 2003. Scientists found over four thousand faulty genes behind illnesses like <strong>cystic fibrosis</strong>, sickle cell, and BRCA breast cancers, opening a brand-new chapter in modern diagnosis.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.95pt;"><strong>4.</strong> Why was mapping 3 billion base pairs a medical milestone?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.65pt;"><strong>4.</strong> Why was mapping 3 billion base pairs a medical milestone?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title" style="font-size: 10.48pt;">Genetic Screening &amp; The Treatment Gap</span>
+              <span class="block-title" style="font-size: 10.33pt;">Genetic Screening &amp; The Treatment Gap</span>
               <span class="block-date">2000s–Present</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.95pt; line-height: 1.72; margin-bottom: 9.5px;">Cheap DNA swabs like <strong>BRCA1/2 gene tests</strong> soon helped women with family cancer histories spot high risk early and choose surgery before tumours grew. Gene testing pushed care away from late rescue toward spotting personal risk years ahead.</p>
-<p class="prose-p" style="font-size: 13.95pt; line-height: 1.72; margin-bottom: 0px;">Yet while doctors can read DNA faults from a simple spit swab, fixing broken genes inside billions of living body cells stays far harder. A stubborn <strong>treatment gap</strong> still sits between spotting faulty genes fast and curing them safely inside patients.</p>
+              <p class="prose-p" style="font-size: 13.65pt; line-height: 1.69; margin-bottom: 8.9px;">Cheap DNA swabs like <strong>BRCA1/2 gene tests</strong> soon helped women with family cancer histories spot high risk early and choose surgery before tumours grew. Gene testing pushed care away from late rescue towards spotting personal risk years ahead. Doctors also used embryo screening and early <strong>gene-therapy trials</strong> for conditions such as <strong>cystic fibrosis</strong> and <strong>sickle cell disease</strong>.</p>
+<p class="prose-p" style="font-size: 13.65pt; line-height: 1.69; margin-bottom: 0px;">Yet while doctors can read DNA faults from a simple spit swab, fixing broken genes inside billions of living body cells stays far harder. A stubborn <strong>treatment gap</strong> still sits between spotting faulty genes fast and curing them safely inside patients.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.95pt;"><strong>5.</strong> Why did understanding causes outpace finding cures?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.65pt;"><strong>5.</strong> Why did understanding causes outpace finding cures?</div>
           </div>
       </div>
     </div>
@@ -1701,7 +1703,7 @@
           <div class="hdr-kt">MEDICINE IN BRITAIN · ERA 4: MEDICINE IN MODERN BRITAIN (c1900–PRESENT)</div>
           <h2 class="hdr-h2">The Search for Magic Bullets, High-Tech Treatments &amp; The Birth of the NHS</h2>
         </div>
-        <div class="hdr-dt">1909–1948</div>
+        <div class="hdr-dt">c.1906–Present</div>
       </div>
 
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
@@ -1750,29 +1752,29 @@
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title" style="font-size: 10.21pt;">Paul Ehrlich &amp; Salvarsan 606</span>
+              <span class="block-title" style="font-size: 10.19pt;">Paul Ehrlich &amp; Salvarsan 606</span>
               <span class="block-date">1906–1909</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.2pt; line-height: 1.8; margin-bottom: 14.9px;">Once Robert Koch showed how to stain and spot single germs, German scientist <strong>Paul Ehrlich</strong> led new <strong>advances in medicines</strong> by hunting <strong>magic bullets</strong>. Just as dyes stuck to one kind of germ, Ehrlich searched for a man-made drug that could kill one disease inside the body without harming healthy flesh.</p>
-<p class="prose-p" style="font-size: 14.2pt; line-height: 1.8; margin-bottom: 0px;">With Japanese scientist <strong>Sahachiro Hata</strong>, Ehrlich tested hundreds of arsenic mixtures without luck. In <strong>1909</strong>, Hata checked their 606th trial again and found it worked. Sold worldwide as <strong>Salvarsan 606</strong>, it killed <strong>syphilis</strong> germs inside blood safely, becoming the world's first chemical cure.</p>
+              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.72; margin-bottom: 12.9px;">Once Robert Koch showed how to stain and spot single germs, German scientist <strong>Paul Ehrlich</strong> led new <strong>advances in medicines</strong> by hunting <strong>magic bullets</strong>. Just as dyes stuck to one kind of germ, Ehrlich searched for a man-made drug that could kill one disease inside the body without harming healthy flesh.</p>
+<p class="prose-p" style="font-size: 14.15pt; line-height: 1.72; margin-bottom: 0px;">With Japanese scientist <strong>Sahachiro Hata</strong>, Ehrlich tested hundreds of arsenic mixtures without luck. In <strong>1909</strong>, Hata checked their 606th trial again and found it worked. Sold worldwide as <strong>Salvarsan 606</strong>, it killed <strong>syphilis</strong> germs inside blood safely, becoming the world's first chemical cure.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.2pt;"><strong>1.</strong> Why was Salvarsan 606 termed the first "magic bullet"?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.15pt;"><strong>1.</strong> Why was Salvarsan 606 termed the first "magic bullet"?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title" style="font-size: 10.21pt;">Gerhard Domagk &amp; Prontosil</span>
+              <span class="block-title" style="font-size: 10.19pt;">Gerhard Domagk &amp; Prontosil</span>
               <span class="block-date">1932–1935</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.2pt; line-height: 1.8; margin-bottom: 14.9px;">Because Salvarsan 606 could not cure everyday blood poisoning, German doctor <strong>Gerhard Domagk</strong> tested hundreds of bright leather dyes at Bayer labs. In <strong>1932</strong>, Domagk found red <strong>Prontosil</strong> killed deadly strep germs in mice while sparing healthy organs. In 1935, he used it to save his own dying daughter after a needle prick.</p>
-<p class="prose-p" style="font-size: 14.2pt; line-height: 1.8; margin-bottom: 0px;">French scientists in Paris soon found Prontosil's active ingredient, <strong>sulphonamide</strong>, proving lab-made pills worked far beyond syphilis. Cheap sulphonamide pills slashed deaths from childbed fever, scarlet fever, and lung infections across the late 1930s, opening the age of <strong>antibiotics</strong>.</p>
+              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.72; margin-bottom: 12.9px;">Because Salvarsan 606 could not cure everyday blood poisoning, German doctor <strong>Gerhard Domagk</strong> tested hundreds of bright leather dyes at Bayer labs. In <strong>1932</strong>, Domagk found red <strong>Prontosil</strong> killed deadly strep germs in mice while sparing healthy organs. In 1935, he used it to save his own dying daughter after a needle prick.</p>
+<p class="prose-p" style="font-size: 14.15pt; line-height: 1.72; margin-bottom: 0px;">French scientists in Paris soon found Prontosil's active ingredient, <strong>sulphonamide</strong>, proving lab-made pills worked far beyond syphilis. Cheap sulphonamide pills slashed deaths from childbed fever, scarlet fever, and lung infections across the late 1930s, opening the age of <strong>synthetic antibacterial drugs</strong> and paving the way for true antibiotics.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.2pt;"><strong>2.</strong> How did Prontosil prove synthetic drugs could kill microbes?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.15pt;"><strong>2.</strong> How did Prontosil prove synthetic drugs could kill microbes?</div>
           </div>
       </div>
     </div>
@@ -1796,7 +1798,7 @@
           <div class="hdr-kt">MEDICINE IN BRITAIN · ERA 4: MEDICINE IN MODERN BRITAIN (c1900–PRESENT)</div>
           <h2 class="hdr-h2">The Search for Magic Bullets, High-Tech Treatments &amp; The Birth of the NHS — Continued (Stages 3–5)</h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1942–1950</div>
+        <div class="hdr-dt" style="background: var(--navy);">1942–Present</div>
       </div>
     </div>
 
@@ -1826,7 +1828,7 @@
             
             <div class="block-prose">
               <p class="prose-p" style="font-size: 13.3pt; line-height: 1.68; margin-bottom: 8.6px;">Britain's biggest shift in <strong>care and treatment</strong> arrived after 1945, when Health Minister <strong>Aneurin Bevan</strong> built the <strong>NHS</strong>. Over ninety percent of doctors first opposed state rules through the <strong>British Medical Association</strong>, fearing lost freedom and lower pay.</p>
-<p class="prose-p" style="font-size: 13.3pt; line-height: 1.68; margin-bottom: 0px;">Bevan won doctors over by letting GPs keep per-patient fees and letting consultants keep private pay beds inside hospitals. Launched on <strong>5 July 1948</strong>, the NHS was <strong>free at the point</strong> of use. Soon the impact of the NHS gave everyone improved access to care and <strong>mass vaccinations</strong> against polio and diphtheria.</p>
+<p class="prose-p" style="font-size: 13.3pt; line-height: 1.68; margin-bottom: 0px;">Bevan won doctors over by letting GPs keep per-patient fees and letting consultants keep private pay beds inside hospitals. Launched on <strong>5 July 1948</strong>, the NHS was <strong>free at the point</strong> of use. Soon the impact of the NHS gave everyone improved access to care and <strong>mass vaccinations</strong> against polio, diphtheria, tuberculosis (BCG), MMR, and HPV.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.3pt;"><strong>4.</strong> How did Bevan compromise to persuade resistant doctors?</div>
           </div>
@@ -1959,7 +1961,7 @@
           <div class="hdr-kt">MEDICINE IN BRITAIN · ERA 4: MEDICINE IN MODERN BRITAIN (c1900–PRESENT)</div>
           <h2 class="hdr-h2">Case Study 1: The Antibiotic Revolution: Fleming, Florey &amp; Chain and Penicillin — Continued (Stages 3–5)</h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1940–1944</div>
+        <div class="hdr-dt" style="background: var(--navy);">1940–Present</div>
       </div>
     </div>
 
@@ -2129,46 +2131,46 @@
     <div class="prose-wrap">
       <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 15px;">
+          <div class="block-section spread-block" style="margin-bottom: 14.4px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title" style="font-size: 10.28pt;">Keyhole Surgery &amp; CyberKnife</span>
+              <span class="block-title" style="font-size: 10.2pt;">Keyhole Surgery &amp; CyberKnife</span>
               <span class="block-date">High-Tech Surgery</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.55pt; line-height: 1.68; margin-bottom: 8.6px;">Old open-chest lung surgery cut through heavy chest muscles and pulled ribs wide apart, causing awful pain and slow healing. Modern surgeons instead use <strong>keyhole lung surgery</strong> with tiny cameras and slim tools slipped between ribs. Avoiding wide rib-spreading cuts hospital stays down to just a few days.</p>
-<p class="prose-p" style="font-size: 13.55pt; line-height: 1.68; margin-bottom: 0px;">For older or frail patients who cannot risk general surgery, hospitals use robotic <strong>CyberKnife</strong> beams. Tracking lung motion on every breath, the machine fires focused <strong>high-dose radiation</strong> from hundreds of angles straight at the tumour while sparing healthy lung tissue nearby.</p>
+              <p class="prose-p" style="font-size: 13.4pt; line-height: 1.66; margin-bottom: 8.3px;">Old open-chest lung surgery cut through heavy chest muscles and pulled ribs wide apart, causing awful pain and slow healing. Modern surgeons instead use <strong>keyhole lung surgery</strong> with tiny cameras and slim tools slipped between ribs. Avoiding wide rib-spreading cuts hospital stays down to just a few days.</p>
+<p class="prose-p" style="font-size: 13.4pt; line-height: 1.66; margin-bottom: 0px;">For older or frail patients who cannot risk general surgery, hospitals use robotic <strong>CyberKnife</strong> beams. Tracking lung motion on every breath, the machine fires focused <strong>high-dose radiation</strong> from hundreds of angles straight at the tumour while sparing healthy lung tissue nearby.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.55pt;"><strong>3.</strong> How have keyhole lung surgery and CyberKnife helped frail lung patients?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.4pt;"><strong>3.</strong> How have keyhole lung surgery and CyberKnife helped frail lung patients?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 15px;">
+          <div class="block-section spread-block" style="margin-bottom: 14.4px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title" style="font-size: 10.28pt;">Targeted Genetic Oncology: Gene Sequencing &amp; Immunotherapy</span>
+              <span class="block-title" style="font-size: 10.2pt;">Targeted Genetic Oncology: Gene Sequencing &amp; Immunotherapy</span>
               <span class="block-date">Genetic Therapies</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.55pt; line-height: 1.68; margin-bottom: 8.6px;">Mapping the <strong>human genome</strong> in 2003 also moved advanced lung-cancer <strong>treatment</strong> beyond blunt drugs toward targeted care. Hospital labs now read tumour <strong>DNA</strong> to spot specific <strong>gene faults</strong> driving growth. Doctors can then match daily pills directly to each patient's exact cancer profile.</p>
-<p class="prose-p" style="font-size: 13.55pt; line-height: 1.68; margin-bottom: 0px;">Targeted <strong>gene drugs</strong> block signals feeding tumour cells without wiping out healthy blood cells like older drugs, causing far fewer harsh side effects. Alongside them, <strong>immunotherapy</strong> drips train the body's own defence cells to unmask and destroy hidden tumours, helping patients live longer.</p>
+              <p class="prose-p" style="font-size: 13.4pt; line-height: 1.66; margin-bottom: 8.3px;">Mapping the <strong>human genome</strong> in 2003 also moved advanced lung-cancer <strong>treatment</strong> beyond blunt drugs towards targeted care. Hospital labs now read tumour <strong>DNA</strong> to spot specific <strong>gene faults</strong> driving growth. Doctors can then match daily pills directly to each patient's exact cancer profile.</p>
+<p class="prose-p" style="font-size: 13.4pt; line-height: 1.66; margin-bottom: 0px;">Targeted <strong>gene drugs</strong> block signals feeding tumour cells without wiping out healthy blood cells like older drugs, causing far fewer harsh side effects. Alongside them, <strong>immunotherapy</strong> drips train the body's own defence cells to unmask and destroy hidden tumours, helping patients live longer.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.55pt;"><strong>4.</strong> How do DNA sequencing and immunotherapy improve on blunt chemotherapy?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.4pt;"><strong>4.</strong> How do DNA sequencing and immunotherapy improve on blunt chemotherapy?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title" style="font-size: 10.28pt;">Government Statutory Action</span>
+              <span class="block-title" style="font-size: 10.2pt;">Government Statutory Action</span>
               <span class="block-date">Government Bans &amp; Law</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.55pt; line-height: 1.68; margin-bottom: 8.6px;">Poor survival once lung cancer spread led Whitehall to pair hospital care with firm <strong>government action</strong>, since stopping smoking saved far more lives than late cures. Following earlier TV ad bans, England's <strong>2007 smoking ban</strong> outlawed smoking in all enclosed workplaces, pubs, and public transport.</p>
-<p class="prose-p" style="font-size: 13.55pt; line-height: 1.68; margin-bottom: 0px;">In <strong>2016</strong>, Parliament enforced drab <strong>plain tobacco packs</strong> covered in grim health warnings to remove youth appeal, alongside banning smoking in cars with children. Backed by plans for a <strong>smoke-free generation</strong> law, stopping young people lighting their first cigarette stays Britain's strongest shield.</p>
+              <p class="prose-p" style="font-size: 13.4pt; line-height: 1.66; margin-bottom: 8.3px;">Poor survival once lung cancer spread led Whitehall to pair hospital care with firm <strong>government action</strong>, since stopping smoking saved far more lives than late cures. Following earlier TV ad bans, England's <strong>2007 smoking ban</strong> outlawed smoking in all enclosed workplaces, pubs, and public transport.</p>
+<p class="prose-p" style="font-size: 13.4pt; line-height: 1.66; margin-bottom: 0px;">In <strong>2015</strong>, England and Wales banned smoking in cars carrying children. In <strong>2016</strong>, Parliament enforced drab <strong>plain tobacco packs</strong> covered in grim health warnings to remove youth appeal. Backed by plans for a <strong>smoke-free generation</strong> law, stopping young people lighting their first cigarette stays Britain's strongest shield.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.55pt;"><strong>5.</strong> Why did Britain pass the 2007 smoking ban and 2016 plain-pack laws?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.4pt;"><strong>5.</strong> Why did Britain pass the 2007 smoking ban and 2016 plain-pack laws?</div>
           </div>
       </div>
     </div>
@@ -2403,7 +2405,7 @@
             <span class="quiz-card-loc">pp. 10–11</span>
           </div>
           <ol class="quiz-ol" start="19" style="font-size: 12.15pt; line-height: 1.54;">
-            <li style="margin-bottom: 5.9px;">Where and in what year did Alexander Fleming accidentally discover penicillin?</li><li style="margin-bottom: 5.9px;">From his First World War experience, why did Fleming know chemical antiseptics failed in deep wounds?</li><li style="margin-bottom: 5.9px;">Why did penicillin remain unused as a medicine for nearly ten years after Fleming published his paper in 1929?</li><li style="margin-bottom: 5.9px;">Why did ten years pass before mould broth became a usable clinical injection?</li><li style="margin-bottom: 5.9px;">Which two scientists at Oxford University revived Fleming's penicillin research in 1938?</li><li style="margin-bottom: 0px;">What major practical problem did Florey and Chain have to overcome at Oxford to make penicillin usable?</li>
+            <li style="margin-bottom: 5.9px;">Where and in what year did Alexander Fleming accidentally discover penicillin?</li><li style="margin-bottom: 5.9px;">From his First World War experience, why did Fleming know chemical antiseptics failed in deep wounds?</li><li style="margin-bottom: 5.9px;">Why did penicillin remain unused as a medicine for nearly ten years after Fleming published his paper in 1929?</li><li style="margin-bottom: 5.9px;">Which modern hospital superbug evolved resistance to antibiotics after decades of overuse?</li><li style="margin-bottom: 5.9px;">Which two scientists at Oxford University revived Fleming's penicillin research in 1938?</li><li style="margin-bottom: 0px;">What major practical problem did Florey and Chain have to overcome at Oxford to make penicillin usable?</li>
           </ol>
         </div>
 
@@ -2413,7 +2415,7 @@
             <span class="quiz-card-loc">pp. 12–13</span>
           </div>
           <ol class="quiz-ol" start="25" style="font-size: 12.15pt; line-height: 1.54;">
-            <li style="margin-bottom: 5.9px;">What mass twentieth-century habit made lung cancer Britain's deadliest cancer epidemic?</li><li style="margin-bottom: 5.9px;">Why do patients rarely feel early lung cancer tumours growing inside their chests?</li><li style="margin-bottom: 5.9px;">Why do patients often miss curable early lung tumours until scans detect silent nodules?</li><li style="margin-bottom: 5.9px;">Why is curative surgery usually impossible when lung cancer is only spotted at late Stage 3 or 4?</li><li style="margin-bottom: 5.9px;">Why did standard flat 2D chest X-rays often miss early lung cancer?</li><li style="margin-bottom: 0px;">How do modern CT scans spot tiny lung tumours much earlier than old chest X-rays?</li>
+            <li style="margin-bottom: 5.9px;">What mass twentieth-century habit made lung cancer Britain's deadliest cancer epidemic?</li><li style="margin-bottom: 5.9px;">Why do patients rarely feel early lung cancer tumours growing inside their chests?</li><li style="margin-bottom: 5.9px;">Which 2007 law in England banned smoking inside enclosed public places and workplaces?</li><li style="margin-bottom: 5.9px;">Why is curative surgery usually impossible when lung cancer is only spotted at late Stage 3 or 4?</li><li style="margin-bottom: 5.9px;">Why did standard flat 2D chest X-rays often miss early lung cancer?</li><li style="margin-bottom: 0px;">How do modern CT scans spot tiny lung tumours much earlier than old chest X-rays?</li>
           </ol>
         </div>
       </div>

@@ -97,7 +97,7 @@ function cleanProse(text) {
 // Markdown bold and italics parser
 function formatMarkdown(text) {
   if (!text) return '';
-  return text.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>').replace(/\*(.*?)\*/g, '<em>$1</em>');
+  return text.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>').replace(/\*(.*?)\*/g, '<em>$1</em>').replace(/\btoward\b/g, 'towards').replace(/\bToward\b/g, 'Towards');
 }
 
 function extractParagraphs(rawHtml) {
@@ -292,7 +292,6 @@ const QUIZ_QUESTIONS = {
     'Which local underground leadership organised boycotts, strikes, and tax refusals during the Intifada?',
     'What Islamist militant movement was founded in Gaza in December 1987, rejecting any peace deal?',
     'What did Yasser Arafat explicitly renounce in his December 1988 UN speech in Geneva?',
-    'In what Scandinavian city were secret peace talks hosted between Israeli and PLO negotiators in 1993?',
     'Where did Yitzhak Rabin and Yasser Arafat stage their historic public handshake in September 1993?',
     'In which city and month was Israeli Prime Minister Yitzhak Rabin assassinated in 1995?',
   ],
@@ -310,7 +309,7 @@ const ENQUIRY_EDITORIAL = [
       'Why did British imperial control in Mandatory Palestine collapse between 1945 and 1947?',
     versoSubtitle: 'Part I: Holocaust Survivors, Immigration Quotas & Zionist Insurgency (1945–1946)',
     rectoSubtitle:
-      'Part II: King David Hotel, The Sergeants Affair, SS Exodus & UN Handover (1946–1947)',
+      'Part II: The Sergeants Affair, SS Exodus & UN Handover (1947)',
     rectoAnchor:
       'Paramilitary insurgency, domestic economic exhaustion, and international outrage over Holocaust refugees aboard the SS Exodus rendered the British Mandate ungovernable, forcing Britain to hand Palestine to the United Nations.',
     densityClass: 'spread-density-medium',
@@ -324,7 +323,7 @@ const ENQUIRY_EDITORIAL = [
     enquiryQuestion:
       'How was the State of Israel established and defended, and what were the consequences of the 1948–49 War?',
     versoSubtitle: 'Part I: Israeli Independence, Pan-Arab Invasion, UN Truce & Czech Arms (1948)',
-    rectoSubtitle: 'Part II: Al-Nakba Refugee Crisis, The 1949 Green Line & The Law of Return (1948–1950)',
+    rectoSubtitle: 'Part II: The 1949 Green Line & The Law of Return (1949–1950)',
     rectoAnchor:
       'Decisive international diplomacy, Zionist organisational cohesion, and vital Czech weaponry secured Israeli victory and expanded borders to the 1949 Green Line, while over 700,000 displaced Palestinians became refugees.',
     densityClass: 'spread-density-medium',
@@ -407,7 +406,7 @@ const ENQUIRY_EDITORIAL = [
     shortTitle: 'War of Attrition & Yom Kippur War',
     enquiryQuestion:
       'How did the surprise assault on Yom Kippur shatter the myth of Israeli invincibility and transform Middle Eastern diplomacy?',
-    versoSubtitle: 'Part I: The War of Attrition, The Bar-Lev Line & The Agranat Conceit',
+    versoSubtitle: 'Part I: The War of Attrition, The Bar-Lev Line & The Yom Kippur Surprise',
     rectoSubtitle: 'Part II: Operation Badr, The Golan Counter-Stroke & The Oil Weapon',
     rectoAnchor:
       'Initial Arab tactical surprise breached the Bar-Lev Line and shattered Israeli strategic complacency, forcing Washington to engage in sustained shuttle diplomacy to avert superpower confrontation.',
@@ -724,9 +723,8 @@ function buildCmeHtml() {
       return `
         <section class="narrative-block">
           <div class="block-header">
-            <span class="block-ref">[${b.ref}]</span>
-            ${b.date ? `<span class="block-date">${esc(b.date)}</span>` : ''}
-            <h2 class="block-title">${b.title}</h2>
+            ${b.date && /\d{4}/.test(b.date) ? `<span class="block-date">${esc(b.date)}</span>` : ''}
+            <h2 class="block-title">${(b.date && !/\d{4}/.test(b.date) ? `${esc(b.date)}: ` : '') + String(b.title || '').replace(/<span[^>]*>([^<]+)<\/span>\s*/gi, '$1: ').replace(/\bAIRPLANE\b/g, 'AIRCRAFT').replace(/\bAirplane\b/g, 'Aircraft')}</h2>
           </div>
           ${b.paras.map((p) => `<p class="prose-p">${formatMarkdown(p)}</p>`).join('')}
           ${
@@ -789,7 +787,7 @@ function buildCmeHtml() {
 
       <div class="recto-header-banner">
         <div class="recto-meta-row">
-          <span class="recto-part-tag">${config.ktCode} PART II: CONTINUED (STAGES 3&ndash;5)</span>
+          <span class="recto-part-tag">${config.ktCode} PART II: CONTINUED (STAGES ${versoBlocks.length + 1}&ndash;${versoBlocks.length + rectoBlocks.length})</span>
           <span class="recto-subhead">${config.rectoSubtitle}</span>
         </div>
         <div class="recto-anchor-box">
@@ -2022,7 +2020,7 @@ function buildCmeHtml() {
     <div class="spine-header-strip">
       <div class="shs-title-group">
         <h2>MASTER CHRONOLOGICAL MILESTONE SPINE</h2>
-        <p>15 Defining Turning Points &amp; Causal Dominoes (1917–1995) &bull; Advance Organizer</p>
+        <p>15 Defining Turning Points &amp; Causal Dominoes (1917–1995) &bull; Advance Organiser</p>
       </div>
       <span class="shs-badge">Causal Turning Points</span>
     </div>

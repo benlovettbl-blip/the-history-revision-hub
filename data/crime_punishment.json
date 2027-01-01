@@ -4136,7 +4136,7 @@
           {
             "stage": 2,
             "question": "Roughly what percentage of England was placed under William I’s Forest Laws?",
-            "answer": "Nearly thirty percent",
+            "answer": "Nearly thirty per cent",
             "explanation": "Vast tracts including Hampshire’s New Forest became protected royal hunting grounds."
           },
           {
@@ -5142,7 +5142,7 @@
       "workbook_stages": [
         {
           "step": 1,
-          "date": "c1070–1215",
+          "date": "1162–1170",
           "dates": "c1070–1215",
           "title": "Church Courts, Moral Offences & Henry II vs Becket",
           "question": "Why did King Henry II clash with Becket over Church courts?",
@@ -6956,13 +6956,13 @@
           {
             "stage": 3,
             "question": "What did claiming Benefit of Clergy allow an accused man in a royal court to do?",
-            "answer": "Transfer into a merciful Church court and escape hanging",
+            "answer": "Move to a Church court and avoid hanging",
             "explanation": "Church courts avoided the death penalty, making Benefit of Clergy a literal lifesaver."
           },
           {
             "stage": 4,
             "question": "Which special trial by ordeal was reserved exclusively for accused priests before 1215?",
-            "answer": "Ordeal by consecrated bread (corsned)",
+            "answer": "Ordeal by consecrated bread",
             "explanation": "Priests prayed that swallowing blessed bread and cheese would choke a guilty cleric."
           },
           {
@@ -6974,7 +6974,7 @@
           {
             "stage": 3,
             "question": "How did royal courts test whether a male prisoner qualified for Benefit of Clergy?",
-            "answer": "Reading aloud Latin Psalm 51 Verse 1 from the Bible",
+            "answer": "Reading aloud Psalm 51 in Latin from the Bible",
             "explanation": "Because few laymen originally read Latin, literacy served as a quick courtroom test of clerical status."
           },
           {
@@ -11139,7 +11139,7 @@
           {
             "stage": 3,
             "question": "Which Act of Parliament ordered annual church services and bell-ringing so nobody forgot treason’s fate?",
-            "answer": "The Thanksgiving Act (Observance of 5th November Act)",
+            "answer": "The 1606 Observance of 5th November Thanksgiving Act",
             "explanation": "Annual commemorations kept fear of Catholic treason alive for generations."
           },
           {
@@ -11151,7 +11151,7 @@
           {
             "stage": 1,
             "question": "Why had English Catholics initially hoped King James I would relax recusancy laws in 1603?",
-            "answer": "Hoped the new king would end recusancy fines",
+            "answer": "They hoped the new king would end recusancy fines",
             "explanation": "Catholics felt betrayed when James I tightened fines and expelled priests in 1604."
           },
           {
@@ -12566,7 +12566,7 @@
           {
             "stage": 4,
             "question": "Roughly what proportion of people accused of witchcraft in early modern England were women?",
-            "answer": "Nearly nine in ten of them women",
+            "answer": "Nearly nine in ten were women",
             "explanation": "Poor, elderly, widowed, or disabled women lacking husbands’ legal protection were prime targets."
           },
           {
@@ -15378,7 +15378,7 @@
           {
             "stage": 3,
             "question": "Under which earlier statute were the six Tolpuddle men actually convicted in March 1834?",
-            "answer": "The 1797 Unlawful Oaths (Mutiny) Act against secret oaths",
+            "answer": "The 1797 Unlawful Oaths Act against swearing secret oaths",
             "explanation": "Originally passed against naval mutineers at Spithead/Nore in 1797."
           },
           {
@@ -15390,7 +15390,7 @@
           {
             "stage": 5,
             "question": "Where did the six Tolpuddle men serve two years of convict labour before news of their pardon arrived?",
-            "answer": "New South Wales and Van Diemen’s Land (Tasmania) in Australia",
+            "answer": "New South Wales and Van Diemen’s Land in colonial Australia",
             "explanation": "Five went to New South Wales while George Loveless laboured in Van Diemen’s Land."
           },
           {
@@ -19624,7 +19624,7 @@
           {
             "stage": 3,
             "question": "Under which historical category of crime does modern terrorism (such as IRA or 7/7 bombings) belong?",
-            "answer": "Crimes against authority (alongside crimes against the person)",
+            "answer": "Crimes against authority, alongside crimes against the person",
             "explanation": "Like the 1605 Gunpowder Plot, terrorism uses violence to coerce or destabilise government authority."
           },
           {
@@ -23872,7 +23872,7 @@
           {
             "stage": 2,
             "question": "How old were Derek Bentley and Christopher Craig on the Croydon warehouse roof on 2 November 1952?",
-            "answer": "Derek Bentley was nineteen (with a mental age of around ten); Christopher Craig was sixteen",
+            "answer": "Derek Bentley was nineteen with a mental age of around ten, and Christopher Craig was sixteen",
             "explanation": "Their three-year age gap created the stark life-vs-death sentencing contrast."
           },
           {
@@ -25473,7 +25473,7 @@
             "stage": 2,
             "question": "Which Act of Parliament allowed local authorities to buy and demolish condemned Whitechapel slums?",
             "answer": "The 1875 Artisans’ Dwellings Act",
-            "explanation": "Cleared insanitary rookery courts off Royal Mint Street for model flats."
+            "explanation": "Alarmed by cholera and typhus, Parliament passed the 1875 Artisans’ Dwellings Act so councils could buy and demolish condemned Whitechapel slums."
           },
           {
             "stage": 2,
@@ -25484,7 +25484,7 @@
           {
             "stage": 3,
             "question": "Where were Whitechapel’s main workhouse infirmary and casual wards located?",
-            "answer": "South Grove (infirmary) and Baker’s Row (casual wards)",
+            "answer": "South Grove infirmary and Baker’s Row casual wards",
             "explanation": "Administered under strict Victorian Poor Law deterrence."
           },
           {
@@ -27115,7 +27115,7 @@
           {
             "stage": 2,
             "question": "Roughly how many nightly beds were packed inside Whitechapel’s 200+ common lodging houses (\"doss-houses\")?",
-            "answer": "Around 8,500 beds (roughly a quarter of Whitechapel’s population)",
+            "answer": "Around 8,500 beds, roughly a quarter of Whitechapel’s population",
             "explanation": "Concentrated heavily around Flower and Dean Street, Dorset Street, and Thrawl Street."
           },
           {

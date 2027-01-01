@@ -188,8 +188,8 @@ const ME_CONFIG = {
       captionHtml:
         '<strong>Bayeux Tapestry</strong>, Scene 23: <em>Harold’s Oath to Duke William</em> (c. 1070s, Bayeux Museum, PD)',
       clues: [
-        { title: 'Clue 1 (Left Throne)', detail: 'Who sits enthroned holding a pointing sword as two figures whisper behind him?' },
-        { title: 'Clue 2 (Twin Boxes)', detail: 'Notice the two ornate, draped wooden chests positioned between the two men.' },
+        { title: 'Clue 1 (Left Throne)', detail: 'Who sits enthroned holding a pointing sword as a standing figure watches behind him?' },
+        { title: 'Clue 2 (Twin Boxes)', detail: 'Notice Harold standing between two ornate, draped wooden reliquary chests.' },
         { title: 'Clue 3 (Harold’s Hands)', detail: 'Why does Harold stretch out both arms straight onto those sacred reliquaries?' },
       ],
       tourId: 'bayeux_scene23',
@@ -238,7 +238,7 @@ const ME_CONFIG = {
     anchorDates: [
       { date: '1066', event: 'Edward Dies; Stamford Bridge & Battle of Hastings' },
       { date: '1069–1086', event: 'Harrying of the North & Great Domesday Book' },
-      { date: '1164–1174', event: 'Constitutions of Clarendon & Becket’s Murder' },
+      { date: '1164–1170', event: 'Constitutions of Clarendon & Becket’s Murder (1170)' },
       { date: '1215–1216', event: 'Magna Carta at Runnymede & Henry III’s Reissue' },
       { date: '1348–1351', event: 'Black Death & Statute of Labourers Wage Cap' },
       { date: 'June 1381', event: 'Brentwood Spark, John Ball & Smithfield Revolt' },

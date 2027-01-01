@@ -886,7 +886,9 @@
       justify-content: flex-start;
       gap: 9px;
     }
-    .quiz-grid.quiz-grid-2col {
+    .quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) .quiz-ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; row-gap: 5px; }
+.quiz-grid.quiz-grid-2col {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
@@ -974,7 +976,7 @@
       <div class="cover-synopsis-card" style="">
         <div class="syn-head">
           <span class="syn-kicker">THE BIG STORY · 1945–1949</span>
-          <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
+          <span class="syn-tag">Curriculum Overview</span>
         </div>
         <p class="syn-body" style="font-size: 11.03pt;">Examine why the wartime Grand Alliance cracked apart across Yalta, Potsdam, and Hiroshima; trace Stalin’s Eastern European takeover and Tito’s 1948 split; compare the Truman Doctrine and Marshall Plan against Cominform and Comecon; and follow the 1948–49 Berlin Airlift to divided Germany and NATO.</p>
       </div>
@@ -1423,7 +1425,7 @@
           <div class="hdr-kt">EAST &amp; WEST COLD WAR, 1945–1972 · KT1 (1945–1949)</div>
           <h2 class="hdr-h2">Ideological Rivalry, Yalta &amp; Potsdam (1945), Occupation Zones &amp; the Atom Bomb — Continued (Stages 3–5)</h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">Apr–Jul 1945</div>
+        <div class="hdr-dt" style="background: var(--navy);">Apr–Aug 1945</div>
       </div>
     </div>
 
@@ -1586,7 +1588,7 @@
           <div class="hdr-kt">EAST &amp; WEST COLD WAR, 1945–1972 · KT1 (1945–1949)</div>
           <h2 class="hdr-h2">The Iron Curtain, Soviet Expansion in Eastern Europe &amp; Tito’s Yugoslavia — Continued (Stages 3–5)</h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">Feb 1948</div>
+        <div class="hdr-dt" style="background: var(--navy);">Feb–Jun 1948</div>
       </div>
     </div>
 
@@ -1778,7 +1780,7 @@
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.55pt; line-height: 1.58; margin-bottom: 6.6px;">Viewing the Truman Doctrine and Marshall Aid as dangerous traps, Stalin saw a deadly risk: American inspectors would examine Soviet budgets and lure satellites toward Western trade. Denouncing the Marshall Plan as American "dollar imperialism", Stalin forced Czechoslovakia and Poland to withdraw their applications immediately.</p>
+              <p class="prose-p" style="font-size: 12.55pt; line-height: 1.58; margin-bottom: 6.6px;">Viewing the Truman Doctrine and Marshall Aid as dangerous traps, Stalin saw a deadly risk: American inspectors would examine Soviet budgets and lure satellites towards Western trade. Denouncing the Marshall Plan as American "dollar imperialism", Stalin forced Czechoslovakia and Poland to withdraw their applications immediately.</p>
 <p class="prose-p" style="font-size: 12.55pt; line-height: 1.58; margin-bottom: 0px;">Next came rapid <strong>Soviet retaliation</strong>. In September 1947, Moscow created <strong>Cominform (1947)</strong> to coordinate European communist parties, crush dissent, and encourage French and Italian workers to strike against US aid. Then in January 1949, Stalin launched <strong>Comecon (1949)</strong>—a rival economic bloc forcing satellite countries to trade mainly with the USSR.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.55pt;"><strong>4.</strong> How did Stalin retaliate against the Truman Doctrine and Marshall Plan?</div>

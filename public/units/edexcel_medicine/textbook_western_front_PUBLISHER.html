@@ -886,7 +886,9 @@
       justify-content: flex-start;
       gap: 9px;
     }
-    .quiz-grid.quiz-grid-2col {
+    .quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) .quiz-ol { column-count: 2; column-gap: 20px; }
+.quiz-grid.quiz-grid-2col {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
@@ -979,7 +981,7 @@
       <div class="cover-synopsis-card" style="">
         <div class="syn-head">
           <span class="syn-kicker">THE BIG STORY · 1914–1918</span>
-          <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
+          <span class="syn-tag">Curriculum Overview</span>
         </div>
         <p class="syn-body" style="font-size: 10.08pt;">Anchor your Paper 1 Section A Historic Environment study across all six canonical enquiries. Examine the terrain of Ypres, the Somme, Arras, and Cambrai; mud, lice, trench foot, and trench fever; shrapnel, Brodie helmets, chlorine/phosgene/mustard gas, and gas gangrene; the four-stage RAMC/FANY Chain of Evacuation; the Thomas splint, Carrel-Dakin solution, and Marie Curie’s mobile X-rays; and blood depots at Cambrai, Harvey Cushing’s brain surgery, and Harold Gillies’s plastic reconstruction.</p>
       </div>
@@ -1527,7 +1529,7 @@
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.25pt; line-height: 1.67; margin-bottom: 8.5px;">Each British sector relied on that three-line <strong>trench system</strong> to rotate tired soldiers safely out of danger. Fresh relief troops, hot food, and ammunition marched forward along narrow zig-zag <strong>communication trenches</strong> linking front dugouts to rear supply roads.</p>
+              <p class="prose-p" style="font-size: 13.25pt; line-height: 1.67; margin-bottom: 8.5px;">At Ypres flashpoints like <strong>Hill 60</strong> and <strong>Hooge</strong>, flooded chalk craters and narrow duckboard tracks bottlenecked supplies. Fresh troops, hot food, and ammunition pushed forward along narrow-gauge <strong>light railways</strong> and zig-zag <strong>communication trenches</strong>.</p>
 <p class="prose-p" style="font-size: 13.25pt; line-height: 1.67; margin-bottom: 0px;">Yet nonstop German shelling battered local roads and railways, breaking <strong>transport and communications infrastructure</strong> when urgent <strong>medical treatment</strong> could not wait. Incoming relief troops crammed into flooded ditches and collided with outgoing stretcher squads at tight corners. Broken tracks and deep mud stretched short carries to four to six hours.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.25pt;"><strong>3.</strong> Why did narrow communication trenches create acute bottlenecks for stretchers?</div>
@@ -1719,9 +1721,9 @@
             
             <div class="block-prose">
               <p class="prose-p" style="font-size: 13pt; line-height: 1.65; margin-bottom: 8px;">Days of nonstop artillery shelling and terrifying dugout cave-ins caused over eighty thousand British soldiers to suffer <strong>shell-shock</strong> breakdowns. Cautious army leaders initially marked cases on medical cards as <strong>Not Yet Diagnosed (Nervous)</strong>, or NYDN, to stop panic spreading through frontline battalions.</p>
-<p class="prose-p" style="font-size: 13pt; line-height: 1.65; margin-bottom: 0px;">Despite showing no visible wounds, shaken men endured constant shaking, lost speech, nightmares, and paralysed limbs. Early commanders punished breakdowns harshly as cowardice, yet army attitudes shifted slowly toward <strong>forward rest centres</strong>. Specialist hospitals like <strong>Craiglockhart</strong> in Edinburgh pioneered quiet rest and talking care while mud and lice were tamed.</p>
+<p class="prose-p" style="font-size: 13pt; line-height: 1.65; margin-bottom: 0px;">Despite showing no visible wounds, shaken men endured constant shaking, lost speech, nightmares, and paralysed limbs. Early commanders punished breakdowns harshly as cowardice, yet army attitudes shifted slowly towards <strong>forward rest centres</strong>. Specialist hospitals like <strong>Craiglockhart</strong> in Edinburgh pioneered quiet rest and talking care while mud and lice were tamed.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13pt;"><strong>5.</strong> How did army responses to shell shock shift toward Craiglockhart care?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13pt;"><strong>5.</strong> How did army responses to shell shock shift towards Craiglockhart care?</div>
           </div>
       </div>
     </div>
@@ -1769,7 +1771,7 @@
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">1916–1918</div>
+          <div class="flow-kicker">1917–1918</div>
           <div class="flow-lbl">Mustard Gas &amp; The Small Box Respirator</div>
         </div>
       </div>
@@ -1955,29 +1957,29 @@
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title" style="font-size: 10.25pt;">Stretcher Bearers &amp; Frontline Retrieval</span>
+              <span class="block-title" style="font-size: 10.09pt;">Stretcher Bearers &amp; Frontline Retrieval</span>
               <span class="block-date">Stretcher Bearers</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.3pt; line-height: 1.73; margin-bottom: 13.4px;">Saving lives on the Western Front depended on the <strong>RAMC</strong> and trained <strong>nurses</strong> running a rapid <strong>chain of evacuation</strong>. Frontline rescue began with battalion <strong>stretcher bearers</strong>, just sixteen men per battalion working in four-man squads, joined during muddy Somme and Passchendaele battles by extra RAMC bearers.</p>
-<p class="prose-p" style="font-size: 14.3pt; line-height: 1.73; margin-bottom: 0px;">Climbing into No Man's Land, unarmed bearers braved machine-gun and artillery fire across shell craters and wire. Hauling heavy stretchers through flooded ditches turned every carry into exhausting work. On the spot, bearers gave <strong>morphine</strong> for pain and basic bandages before carrying casualties 200 yards back to the <strong>aid post</strong>.</p>
+              <p class="prose-p" style="font-size: 13.9pt; line-height: 1.7; margin-bottom: 12.2px;">Saving lives on the Western Front depended on the <strong>Royal Army Medical Corps (RAMC)</strong> and trained <strong>nurses</strong> running a rapid <strong>chain of evacuation</strong>. Frontline rescue began with battalion <strong>stretcher bearers</strong>, just sixteen men per battalion working in four-man squads, joined during muddy Somme and Passchendaele battles by extra RAMC bearers.</p>
+<p class="prose-p" style="font-size: 13.9pt; line-height: 1.7; margin-bottom: 0px;">Climbing into No Man's Land, unarmed bearers braved machine-gun and artillery fire across shell craters and wire. Hauling heavy stretchers through flooded ditches turned every carry into exhausting work. On the spot, bearers gave <strong>morphine</strong> for pain and basic bandages before carrying casualties 200 yards back to the <strong>aid post</strong>.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.3pt;"><strong>1.</strong> Why was stretcher-bearer retrieval under fire so slow and exhausting?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.9pt;"><strong>1.</strong> Why was stretcher-bearer retrieval under fire so slow and exhausting?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title" style="font-size: 10.25pt;">Regimental Aid Posts: First Aid Under Fire</span>
+              <span class="block-title" style="font-size: 10.09pt;">Regimental Aid Posts: First Aid Under Fire</span>
               <span class="block-date">Regimental Aid Posts</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.3pt; line-height: 1.73; margin-bottom: 13.4px;">The first of the <strong>stages</strong> in the <strong>chain of evacuation</strong> was the <strong>Regimental Aid Post</strong> (RAP), an aid post set within 200 yards of fighting trenches. Sheltered inside a dugout or ruined cellar shaking under shellfire, each post was staffed by one <strong>battalion doctor</strong> and a handful of medical orderlies.</p>
-<p class="prose-p" style="font-size: 14.3pt; line-height: 1.73; margin-bottom: 0px;">Without bright lights or clean operating rooms, the RAP could not do internal surgery. Orderlies focused on stopping heavy <strong>blood loss</strong> and shock using tight bandages, splints, and morphine by dim lantern light. Lightly hurt men returned to fight while serious cases moved rearward.</p>
+              <p class="prose-p" style="font-size: 13.9pt; line-height: 1.7; margin-bottom: 12.2px;">The first of the <strong>stages</strong> in the <strong>chain of evacuation</strong> was the <strong>Regimental Aid Post</strong> (RAP), an aid post set within 200 yards of fighting trenches. Sheltered inside a dugout or ruined cellar shaking under shellfire, each post was staffed by one <strong>battalion doctor</strong> and a handful of medical orderlies.</p>
+<p class="prose-p" style="font-size: 13.9pt; line-height: 1.7; margin-bottom: 0px;">Without bright lights or clean operating rooms, the RAP could not do internal surgery. Orderlies focused on stopping heavy <strong>blood loss</strong> and shock using tight bandages, splints, and morphine by dim lantern light. Lightly hurt men returned to fight while serious cases moved rearward.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.3pt;"><strong>2.</strong> Why did Regimental Aid Posts treat bleeding and shock instead of operating?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.9pt;"><strong>2.</strong> Why did Regimental Aid Posts treat bleeding and shock instead of operating?</div>
           </div>
       </div>
     </div>
@@ -2008,46 +2010,46 @@
     <div class="prose-wrap">
       <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 14.4px;">
+          <div class="block-section spread-block" style="margin-bottom: 13.4px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title" style="font-size: 10.13pt;">Advanced Dressing Stations &amp; Field Ambulances</span>
+              <span class="block-title" style="font-size: 10.08pt;">Advanced Dressing Stations &amp; Field Ambulances</span>
               <span class="block-date">Dressing Stations</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.25pt; line-height: 1.67; margin-bottom: 8.5px;">Around half a mile behind the line stood <strong>Advanced Dressing Stations</strong>, staffed by mobile RAMC <strong>Field Ambulances</strong>. Working inside large tents or cellars, each <strong>dressing station</strong> treated shock with hot sweet tea. Medics changed bloody bandages and gave <strong>anti-tetanus serum</strong> to stop lockjaw before men moved back.</p>
-<p class="prose-p" style="font-size: 13.25pt; line-height: 1.67; margin-bottom: 0px;">Transport in the evacuation chain combined <strong>horse and motor ambulances</strong>. Six-horse wagons pulled wounded men across deep mud where heavy trucks sank. From early <strong>1915</strong>, fleets of <strong>motor ambulances</strong> sped along paved French roads, cutting travel times and stopping bumpy rides from reopening deep wounds.</p>
+              <p class="prose-p" style="font-size: 13.15pt; line-height: 1.64; margin-bottom: 7.8px;">Around half a mile behind the line stood <strong>Advanced Dressing Stations</strong>, staffed by mobile RAMC <strong>Field Ambulances</strong>. Working inside large tents or cellars, each <strong>dressing station</strong> treated shock with hot sweet tea. Medics changed bloody bandages and gave <strong>anti-tetanus serum</strong> to stop lockjaw before men moved back.</p>
+<p class="prose-p" style="font-size: 13.15pt; line-height: 1.64; margin-bottom: 0px;">Transport in the evacuation chain combined <strong>horse and motor ambulances</strong>. Six-horse wagons pulled wounded men across deep mud where heavy trucks sank. From early <strong>1915</strong>, fleets of <strong>motor ambulances</strong> sped along paved French roads, cutting travel times and stopping bumpy rides from reopening deep wounds.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.25pt;"><strong>3.</strong> How did Advanced Dressing Stations and motor ambulances speed triage?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.15pt;"><strong>3.</strong> How did Advanced Dressing Stations and motor ambulances speed triage?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 14.4px;">
+          <div class="block-section spread-block" style="margin-bottom: 13.4px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title" style="font-size: 10.13pt;">Casualty Clearing Stations &amp; Surgical Triage</span>
+              <span class="block-title" style="font-size: 10.08pt;">Casualty Clearing Stations &amp; Surgical Triage</span>
               <span class="block-date">Casualty Clearing</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.25pt; line-height: 1.67; margin-bottom: 8.5px;">Seven to twelve miles behind the front near railway lines stood the <strong>Casualty Clearing Station</strong> (CCS). Staffed by RAMC surgeons, trained <strong>QAIMNS military nurses</strong>, <strong>VAD</strong> volunteer nurses, and <strong>FANY</strong> volunteer drivers and helpers, each CCS held up to a thousand men. Nurses comforted shocked patients, watched for infection, and prepared operating rooms round the clock.</p>
-<p class="prose-p" style="font-size: 13.25pt; line-height: 1.67; margin-bottom: 0px;">Doctors at the CCS ran strict <strong>three-way triage</strong>, sorting arrivals into walking wounded, minor cases returning to duty, and urgent emergencies needing <strong>life-saving surgery</strong>. Operating close to the front stopped deadly wound infections before men travelled any further.</p>
+              <p class="prose-p" style="font-size: 13.15pt; line-height: 1.64; margin-bottom: 7.8px;">Seven to twelve miles behind the front near railway lines stood the <strong>Casualty Clearing Station</strong> (CCS). Staffed by RAMC surgeons, trained <strong>QAIMNS military nurses</strong>, <strong>Voluntary Aid Detachment (VAD)</strong> nurses, and <strong>First Aid Nursing Yeomanry (FANY)</strong> drivers and helpers, each CCS held up to a thousand men. Nurses comforted shocked patients, watched for infection, and prepared operating rooms round the clock.</p>
+<p class="prose-p" style="font-size: 13.15pt; line-height: 1.64; margin-bottom: 0px;">Doctors at the CCS ran strict <strong>three-way triage</strong>, sorting arrivals into walking wounded, minor cases returning to duty, and urgent emergencies needing <strong>life-saving surgery</strong>. Operating close to the front stopped deadly wound infections before men travelled any further.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.25pt;"><strong>4.</strong> How did Casualty Clearing Stations use triage and nurses to save urgent cases?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.15pt;"><strong>4.</strong> How did Casualty Clearing Stations use triage and nurses to save urgent cases?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title" style="font-size: 10.13pt;">Base Hospitals, Ambulance Trains &amp; Coastal Evacuation</span>
+              <span class="block-title" style="font-size: 10.08pt;">Base Hospitals, Ambulance Trains &amp; Coastal Evacuation</span>
               <span class="block-date">Base Hospitals &amp; Trains</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.25pt; line-height: 1.67; margin-bottom: 8.5px;">Once steady enough to travel, badly wounded soldiers rode onward to giant <strong>Base Hospitals</strong> on the French coast at Boulogne, Le Havre, and Rouen. Here RAMC specialists and skilled <strong>nurses</strong> performed major operations, fought stubborn infections, and ran separate wards for broken bones, head wounds, and gas burns.</p>
-<p class="prose-p" style="font-size: 13.25pt; line-height: 1.67; margin-bottom: 0px;">Alongside heated ambulance trains, smooth <strong>canal barges</strong> glided quietly along waterways so severe head and chest wounds were spared painful road bumps. Men too badly hurt to fight again sailed home to Britain aboard <strong>hospital ships</strong> for long-term recovery.</p>
+              <p class="prose-p" style="font-size: 13.15pt; line-height: 1.64; margin-bottom: 7.8px;">Once steady enough to travel, badly wounded soldiers rode onward to giant <strong>Base Hospitals</strong> on the French coast at Boulogne, Le Havre, and Rouen. Here RAMC specialists and skilled <strong>nurses</strong> performed major operations, fought stubborn infections, and ran separate wards for broken bones, head wounds, and gas burns.</p>
+<p class="prose-p" style="font-size: 13.15pt; line-height: 1.64; margin-bottom: 0px;">Alongside heated ambulance trains, smooth <strong>canal barges</strong> glided quietly along waterways so severe head and chest wounds were spared painful road bumps. Men too badly hurt to fight again sailed home to Britain aboard <strong>hospital ships</strong> for long-term recovery.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.25pt;"><strong>5.</strong> Why were major surgery and specialist wards run at coastal Base Hospitals?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.15pt;"><strong>5.</strong> Why were major surgery and specialist wards run at coastal Base Hospitals?</div>
           </div>
       </div>
     </div>
@@ -2123,7 +2125,7 @@
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14pt; line-height: 1.72; margin-bottom: 12.9px;">By the <strong>early twentieth century</strong>, city hospitals understood germs and had moved toward <strong>aseptic surgery</strong>, yet clean peacetime habits broke down in Flanders mud. In <strong>1914</strong>, harsh carbolic acid burned healthy flesh, and stitching wounds shut trapped soil germs inside deep, airless shrapnel pockets.</p>
+              <p class="prose-p" style="font-size: 14pt; line-height: 1.72; margin-bottom: 12.9px;">By the <strong>early twentieth century</strong>, city hospitals understood germs and had moved towards <strong>aseptic surgery</strong>, yet clean peacetime habits broke down in Flanders mud. In <strong>1914</strong>, harsh carbolic acid burned healthy flesh, and stitching wounds shut trapped soil germs inside deep, airless shrapnel pockets.</p>
 <p class="prose-p" style="font-size: 14pt; line-height: 1.72; margin-bottom: 0px;">Urgent <strong>experiments in surgery and medicine</strong> brought new <strong>techniques</strong> in the <strong>treatment of wounds</strong> and infection. Frontline surgeons adopted <strong>wound debridement</strong>, carefully cutting away dead flesh and dirty uniform cloth under anaesthetic. They then left wounds open to fresh air for forty-eight hours before stitching them once infection cleared.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14pt;"><strong>1.</strong> Why was surgical excision of dead tissue more effective than chemical antiseptics?</div>
@@ -2334,46 +2336,46 @@
     <div class="prose-wrap">
       <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 15.2px;">
+          <div class="block-section spread-block" style="margin-bottom: 13.4px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title" style="font-size: 10.15pt;">Captain Oswald Robertson &amp; The Cambrai Blood Depot</span>
+              <span class="block-title" style="font-size: 10pt;">Captain Oswald Robertson &amp; The Cambrai Blood Depot</span>
               <span class="block-date">Nov 1917</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.3pt; line-height: 1.7; margin-bottom: 9px;">In autumn <strong>1917</strong>, RAMC officer <strong>Captain Oswald Robertson</strong> combined Lewisohn's sodium citrate and Rous-Turner's sugar mix. He led the creation of a <strong>blood bank</strong> for the <strong>Battle of Cambrai</strong>. Working ahead of November's surprise tank assault, Robertson collected universal Type O blood from healthy donors behind British lines.</p>
-<p class="prose-p" style="font-size: 13.3pt; line-height: 1.7; margin-bottom: 0px;">Robertson packed twenty-two glass bottles inside <strong>iced wooden boxes</strong> lined with sawdust at a forward aid post. During the Battle of Cambrai, he gave blood to twenty dying casualties who seemed past saving. <strong>Eleven of the twenty</strong> men survived, proving stored battlefield blood banks saved hopeless cases.</p>
+              <p class="prose-p" style="font-size: 13pt; line-height: 1.65; margin-bottom: 8px;">In autumn <strong>1917</strong>, RAMC officer <strong>Captain Oswald Robertson</strong> combined Lewisohn's sodium citrate and Rous-Turner's sugar mix. He led the creation of a <strong>blood bank</strong> for the <strong>Battle of Cambrai</strong>. Working ahead of November's surprise tank assault, Robertson collected universal Type O blood from healthy donors behind British lines.</p>
+<p class="prose-p" style="font-size: 13pt; line-height: 1.65; margin-bottom: 0px;">Robertson packed twenty-two glass bottles inside <strong>iced wooden boxes</strong> lined with sawdust at a forward aid post. During the Battle of Cambrai, he gave blood to twenty dying casualties who seemed past saving. <strong>Eleven of the twenty</strong> men survived, proving stored battlefield blood banks saved hopeless cases.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.3pt;"><strong>3.</strong> Why did pre-stored blood transform surgical survival during surprise assaults?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13pt;"><strong>3.</strong> Why did pre-stored blood transform surgical survival during surprise assaults?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 15.2px;">
+          <div class="block-section spread-block" style="margin-bottom: 13.4px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title" style="font-size: 10.15pt;">Harvey Cushing &amp; Specialised Brain Surgery</span>
+              <span class="block-title" style="font-size: 10pt;">Harvey Cushing &amp; Specialised Brain Surgery</span>
               <span class="block-date">1917–1918</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.3pt; line-height: 1.7; margin-bottom: 9px;">Deep skull and brain wounds killed over half of brain-injured soldiers in 1914 and were widely seen as hopeless. Operating near Passchendaele in <strong>1917</strong>, American brain surgeon <strong>Harvey Cushing</strong> transformed survival. Instead of ether or chloroform, Cushing used <strong>local pain injections</strong> so patients stayed awake without dangerous brain swelling.</p>
-<p class="prose-p" style="font-size: 13.3pt; line-height: 1.7; margin-bottom: 0px;">Sliding fine <strong>surgical magnets</strong> gently down wound tracks, Cushing drew deep steel splinters out of soft brain tissue. He suctioned damaged flesh and sealed tiny vessels with silver clips. His careful skill cut brain-surgery deaths from 54% down to <strong>29%</strong> in three months.</p>
+              <p class="prose-p" style="font-size: 13pt; line-height: 1.65; margin-bottom: 8px;">Deep skull and brain wounds killed over half of brain-injured soldiers in 1914 and were widely seen as hopeless. Operating near Passchendaele in <strong>1917</strong>, American brain surgeon <strong>Harvey Cushing</strong> transformed survival. Instead of ether or chloroform, Cushing used <strong>local pain injections</strong> so patients stayed awake without dangerous brain swelling.</p>
+<p class="prose-p" style="font-size: 13pt; line-height: 1.65; margin-bottom: 0px;">Sliding fine <strong>surgical magnets</strong> gently down wound tracks, Cushing drew deep steel splinters out of soft brain tissue. He suctioned damaged flesh and sealed tiny vessels with silver clips. His careful skill cut brain-surgery deaths from 54% down to <strong>29%</strong> in three months.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.3pt;"><strong>4.</strong> Why did Cushing use local anaesthetic and magnets in 1917 brain surgery?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13pt;"><strong>4.</strong> Why did Cushing use local anaesthetic and magnets in 1917 brain surgery?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title" style="font-size: 10.15pt;">Harold Gillies &amp; Plastic Reconstruction</span>
+              <span class="block-title" style="font-size: 10pt;">Harold Gillies &amp; Plastic Reconstruction</span>
               <span class="block-date">1917–1918</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.3pt; line-height: 1.7; margin-bottom: 9px;">Bullets and shrapnel also tore away jaws, noses, and cheeks whenever soldiers peered above trench tops. In <strong>1917</strong>, New Zealand surgeon <strong>Harold Gillies</strong> opened <strong>Queen's Hospital</strong> in Sidcup, Kent. There he led over eleven thousand operations on scarred servicemen alongside dental teams and mask-makers.</p>
-<p class="prose-p" style="font-size: 13.3pt; line-height: 1.7; margin-bottom: 0px;">To stop skin grafts rotting, Gillies invented <strong>tubed pedicle</strong> grafting, stitching chest or forehead skin into a living tube. Keeping the flap attached preserved live <strong>blood flow</strong> until new facial vessels grew. Wartime blood banks, brain surgery, and living grafts reshaped peacetime medicine after 1918.</p>
+              <p class="prose-p" style="font-size: 13pt; line-height: 1.65; margin-bottom: 8px;">Bullets and shrapnel also tore away jaws, noses, and cheeks whenever soldiers peered above trench tops. In <strong>1917</strong>, New Zealand surgeon <strong>Harold Gillies</strong> opened <strong>Queen's Hospital</strong> in Sidcup, Kent. There he led over eleven thousand operations on scarred servicemen alongside dental teams and mask-makers.</p>
+<p class="prose-p" style="font-size: 13pt; line-height: 1.65; margin-bottom: 0px;">To stop skin grafts rotting, Gillies invented <strong>tubed pedicle</strong> grafting, stitching chest or forehead skin into a living tube. Keeping the flap attached preserved live <strong>blood flow</strong> until new facial vessels grew. Historians trace these breakthroughs using national army records, national newspapers, government reports, and medical articles, paired with local personal accounts, photographs, hospital records, and army statistics — framing sharp follow-up questions.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.3pt;"><strong>5.</strong> How did the tubed pedicle technique prevent skin grafts from rotting and dying?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13pt;"><strong>5.</strong> How did the tubed pedicle technique prevent skin grafts from rotting and dying?</div>
           </div>
       </div>
     </div>

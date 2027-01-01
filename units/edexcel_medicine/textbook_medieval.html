@@ -886,7 +886,9 @@
       justify-content: flex-start;
       gap: 9px;
     }
-    .quiz-grid.quiz-grid-2col {
+    .quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) .quiz-ol { column-count: 2; column-gap: 20px; }
+.quiz-grid.quiz-grid-2col {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
@@ -979,7 +981,7 @@
       <div class="cover-synopsis-card" style="">
         <div class="syn-head">
           <span class="syn-kicker">THE BIG STORY · c1250–c1500</span>
-          <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
+          <span class="syn-tag">Curriculum Overview</span>
         </div>
         <p class="syn-body" style="font-size: 10.96pt;">Why did medical ideas and treatments barely change across 250 years of Medieval England? Explore how Catholic Church authority, respect for tradition, and the absence of scientific equipment entrenched supernatural beliefs alongside Hippocrates’ Four Humours and Galen’s Theory of Opposites; compare university physicians, barber-surgeons, apothecaries, wise women, and monastic hospitals; and examine helpless responses to the 1348–49 Black Death.</p>
       </div>
@@ -1430,7 +1432,7 @@
             
             <div class="block-prose">
               <p class="prose-p" style="font-size: 14.1pt; line-height: 1.71; margin-bottom: 12.8px;">Between 1250 and 1500, the <strong>Roman Catholic Church</strong> held huge power over daily life and learning across England. Ordinary Christians and scholars alike turned to <strong>supernatural</strong> and <strong>religious explanations</strong> when sudden illness struck. Taught by priests about <strong>original sin</strong>, most people saw sickness as a punishment sent by God to test faith or punish wrong.</p>
-<p class="prose-p" style="font-size: 14.1pt; line-height: 1.71; margin-bottom: 0px;">Because illness felt like God's judgment, people tried prayer before earthly cures. Priests taught that bearing pain patiently cut a soul's time in Purgatory. When deadly plagues struck, towns turned to fasting, confessions, and barefoot marches to beg God for mercy.</p>
+<p class="prose-p" style="font-size: 14.1pt; line-height: 1.71; margin-bottom: 0px;">Because illness felt like God's judgement, people tried prayer before earthly cures. Priests taught that bearing pain patiently cut a soul's time in Purgatory. When deadly plagues struck, towns turned to fasting, confessions, and barefoot marches to beg God for mercy.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.1pt;"><strong>1.</strong> Why did medieval Christians view epidemic disease as punishment from God?</div>
           </div>
@@ -2165,7 +2167,7 @@
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.3pt; line-height: 1.66; margin-bottom: 8.1px;">By winter 1349, London graveyards overflowed so badly that workers dug deep mass pits at East Smithfield, stacking coffins five deep. Between 1348 and 1350, roughly <strong>1.5 to 2 million</strong> people, over a third of England's population,died across town and countryside. Hundreds of lords were left desperate for farm workers.</p>
+              <p class="prose-p" style="font-size: 13.3pt; line-height: 1.66; margin-bottom: 8.1px;">By winter 1349, London graveyards overflowed so badly that workers dug deep mass pits at East Smithfield, stacking coffins five deep. Between 1348 and 1350, roughly <strong>1.5 to 2 million</strong> people, over a third of England's population, died across town and countryside. Hundreds of lords were left desperate for farm workers.</p>
 <p class="prose-p" style="font-size: 13.3pt; line-height: 1.66; margin-bottom: 0px;">Acute worker shortages let surviving peasants demand higher pay and leave strict manors for richer estates. Parliament's harsh 1351 Statute of Labourers tried freezing wages, sparking anger before the 1381 Peasants' Revolt. Medicine had failed against the plague, yet the loss of life reshaped English society.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.3pt;"><strong>5.</strong> How did losing a third of England’s people weaken feudal serfdom?</div>
@@ -2413,7 +2415,7 @@
             <span class="quiz-card-loc">pp. 12–13</span>
           </div>
           <ol class="quiz-ol" start="25" style="font-size: 12.15pt; line-height: 1.54;">
-            <li style="margin-bottom: 5.9px;">At which Dorset port did the Black Death first arrive in England in June 1348?</li><li style="margin-bottom: 5.9px;">What strict religious self-punishment did groups perform in 1348 to beg God to end the Black Death?</li><li style="margin-bottom: 5.9px;">Which microscopic bacterium actually caused the 1348 Black Death pandemic?</li><li style="margin-bottom: 5.9px;">Which rodents and parasites carried the plague ashore into crowded medieval port alleyways?</li><li style="margin-bottom: 5.9px;">Why did coughing lung infection wipe out whole rural households faster than groin swellings?</li><li style="margin-bottom: 0px;">Which lethal form of the plague attacked the lungs and spread directly through bloody coughing?</li>
+            <li style="margin-bottom: 5.9px;">At which Dorset port did the Black Death first arrive in England in June 1348?</li><li style="margin-bottom: 5.9px;">What strict religious self-punishment did groups perform in 1348 to beg God to end the Black Death?</li><li style="margin-bottom: 5.9px;">What living creatures aboard trading ships carried the 1348 plague ashore at Melcombe Regis?</li><li style="margin-bottom: 5.9px;">Which rodents and parasites carried the plague ashore into crowded medieval port alleyways?</li><li style="margin-bottom: 5.9px;">Why did coughing lung infection wipe out whole rural households faster than groin swellings?</li><li style="margin-bottom: 0px;">Which lethal form of the plague attacked the lungs and spread directly through bloody coughing?</li>
           </ol>
         </div>
       </div>

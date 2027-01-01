@@ -230,10 +230,10 @@ const COVER_DETAILS = {
       'Did Weimar’s survival between 1918 and 1929 prove democratic strength, or did prosperity merely mask fatal constitutional flaws?',
     anchorDates: [
       { date: '9–11 Nov 1918', event: 'Kaiser abdicates; Scheidemann declares Republic; Armistice signed' },
-      { date: 'Jan & Aug 1919', event: 'Spartacists crushed; Treaty of Versailles & Weimar Constitution ratified' },
+      { date: 'Jan, Jun & Aug 1919', event: 'Spartacists crushed; Versailles (Jun) & Weimar Constitution (Aug)' },
       { date: 'Mar 1920', event: 'Kapp Putsch Right-wing coup defeated by workers’ general strike' },
       { date: 'Jan–Nov 1923', event: 'Franco-Belgian Ruhr invasion triggers passive resistance & hyperinflation' },
-      { date: '1924 & 1929', event: 'Rentenmark, Dawes Plan (800m marks) & Young Plan steady German economy' },
+      { date: '1923–24 & 1929', event: 'Rentenmark (Nov 1923), Dawes Plan (800m marks) & Young Plan steady economy' },
       { date: '1925–1928', event: 'Locarno Pact (1925), League of Nations seat (1926) & Kellogg-Briand Pact' },
     ],
   },
@@ -247,7 +247,7 @@ const COVER_DETAILS = {
     repository: 'Bundesarchiv, Berlin (Public Domain)',
     heading: 'From Fringe Beer Halls to the Chancellery',
     para1:
-      'Taking over Anton Drexler’s tiny Munich party in 1920, Hitler built the SA Brownshirts and Twenty-Five Point Programme—yet after the failed 1923 Munich Putsch and 1928 election flop (2.6%), the Nazis stayed sidelined.',
+      'Reshaping Anton Drexler’s tiny Munich party from 1920 before taking control in 1921, Hitler built the SA Brownshirts and Twenty-Five Point Programme—yet after the failed 1923 Munich Putsch and 1928 election flop (2.6%), the Nazis stayed sidelined.',
     para2:
       'When the 1929 Wall Street Crash plunged six million into unemployment, Goebbels’s propaganda, fears of Communism, and Hindenburg and Papen’s backstairs intrigue placed Hitler in the Chancellery on 30 January 1933.',
     discussionPrompt:
@@ -305,7 +305,7 @@ const COVER_DETAILS = {
       { date: '1933–1936', event: 'DAF replaces unions; RAD work service & Kraft durch Freude (KdF) launched' },
       { date: '1935', event: 'Nuremberg Laws strip Jewish citizenship & ban marriage; conscription returns' },
       { date: '1936–1939', event: 'Rearmament & Duty Year reverse female work ban; HJ made compulsory (1939)' },
-      { date: '9–10 Nov 1938', event: 'Kristallnacht pogrom burns 191+ synagogues; 30,000 Jewish men sent to camps' },
+      { date: '9–10 Nov 1938', event: 'Kristallnacht: 191+ synagogues burned (over 1,000 damaged); 30,000 men arrested' },
       { date: '1938–1939', event: '1bn mark fine on Jewish community; wages held down despite long hours' },
     ],
   },

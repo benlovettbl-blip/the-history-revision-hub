@@ -102,7 +102,7 @@ function cleanProse(text) {
     )
     .replace(/([a-zA-Z])"([a-zA-Z])/g, '$1" $2')
     .replace(/\s*\(\s*\)/g, '')
-    .replace(/\s{2,}/g, ' ')
+    .replace(/\btoward\b/g, 'towards').replace(/\bToward\b/g, 'Towards').replace(/\s{2,}/g, ' ')
     .trim();
 }
 
@@ -243,7 +243,7 @@ const MILESTONE_SPINE = [
   {
     date: '30 Jun 1934',
     title: 'The Night of the Long Knives: SS Blood Purge of the SA',
-    desc: 'Hitler eliminates Ernst Röhm and the radical SA leadership alongside conservative rivals like Schleicher; the regular army pledges a sacred personal oath of loyalty to Hitler.',
+    desc: 'Hitler eliminates Ernst Röhm and the radical SA leadership alongside conservative rivals like Schleicher; securing the regular army’s backing (and a personal oath of loyalty in August 1934 after Hindenburg’s death).',
     ref: '7.3',
   },
   {
@@ -422,9 +422,9 @@ const ENQUIRY_EDITORIAL = [
     ktId: 'KT3',
     shortTitle: 'The Police State, Churches & Goebbels’s Propaganda',
     versoSubtitle:
-      'Part I: Gestapo Informers, People’s Court & The 1933 Catholic Concordat',
+      'Part I: Police State, Courts, Concentration Camps & 1933 Concordat',
     rectoSubtitle:
-      'Part II: Reich Church, Goebbels’s Culture Chamber, Radio, Press & Rallies',
+      'Part II: Reich Church, Culture Chamber, Radio, Press & Rallies',
     enquiryQuestion:
       'Did the Nazi police state maintain totalitarian dominance primarily through omnipotent terror or civilian complicity and church compromise?',
     decisiveMechanism:
@@ -440,7 +440,7 @@ const ENQUIRY_EDITORIAL = [
     ktId: 'KT3',
     shortTitle: 'Mass Indoctrination, The Führer Cult & Defiance',
     versoSubtitle:
-      "Part I: Goebbels' Enlightenment Ministry, The Volksempfänger, Nuremberg & 1936 Olympics",
+      'Part I: 1936 Olympics, Everyday Conformity & Left-Wing Underground',
     rectoSubtitle:
       'Part II: Everyday Conformity, Underground Left-Wing Couriers, Youth Defiance & Church Protest',
     enquiryQuestion:
@@ -496,9 +496,9 @@ const ENQUIRY_EDITORIAL = [
     ktId: 'KT4',
     shortTitle: 'Racial Ideology, Anti-Semitic Escalation & Road to War',
     versoSubtitle:
-      'Part I: 1933 Boycotts &amp; Sterilisation, Persecution of Minorities &amp; The 1935 Nuremberg Laws',
+      'Part I: Four-Year Plan, 1933 Boycotts &amp; Persecution of Minorities',
     rectoSubtitle:
-      'Part II: Kristallnacht (The Night of Broken Glass), Aryanisation, Forced Emigration & Eve of War',
+      'Part II: 1935 Nuremberg Laws, Kristallnacht, Aryanisation &amp; Eve of War',
     enquiryQuestion:
       'How did Nazi racial ideology escalate from legal exclusion and economic boycotts in 1933 to state-directed pogrom and mass deportation by 1938?',
     decisiveMechanism:
@@ -595,7 +595,7 @@ const QUIZ_CARDS = [
   },
   {
     topic: 'Card 6 &bull; Life in Nazi Germany & Persecution of Minorities (1933–1939)',
-    pageRange: 'pp. 22–27 &bull; Ref [10.1]–[12.4]',
+    pageRange: 'pp. 22–27 &bull; Ref [10.1]–[12.6]',
     questions: [
       'What were the "three Ks" (in German or English) defining the traditional Nazi role for women?',
       'What financial incentive was offered to newly married couples under the Law for the Encouragement of Marriage?',
@@ -857,7 +857,7 @@ function generateTextbookHtml(unitData) {
 
         return {
           ref: `${num}.${startSubNum + i}`,
-          date: date || '1918–1939',
+          date: date || '',
           title: rawTitle,
           paras: extractParagraphs(b.text),
         };
@@ -874,7 +874,6 @@ function generateTextbookHtml(unitData) {
       return `
         <section class="narrative-block">
           <div class="section-header">
-            <span class="section-ref-pill">[${block.ref}]</span>
             ${block.date ? `<span class="section-date-pill">${esc(block.date)}</span>` : ''}
             <h3 class="section-title">${block.title}</h3>
           </div>
@@ -914,7 +913,7 @@ function generateTextbookHtml(unitData) {
           <footer class="page-footer">
             <span class="footer-left">Page ${versoPage} &bull; Weimar and Nazi Germany, 1918–1939</span>
             <span class="footer-mid">HistoryStep &bull; Classroom Textbook</span>
-            <span class="footer-right">Ref [${versoFirstRef}]–[${versoLastRef}]</span>
+            <span class="footer-right">Spread ${String(num).padStart(2, '0')} &bull; Part I</span>
           </footer>
         </div>
       </div>
@@ -940,7 +939,7 @@ function generateTextbookHtml(unitData) {
           </main>
 
           <footer class="page-footer">
-            <span class="footer-left">Ref [${rectoFirstRef}]–[${rectoLastRef}]</span>
+            <span class="footer-left">Spread ${String(num).padStart(2, '0')} &bull; Part II</span>
             <span class="footer-mid">HistoryStep &bull; Classroom Textbook</span>
             <span class="footer-right">Weimar and Nazi Germany, 1918–1939 &bull; Page ${rectoPage}</span>
           </footer>

@@ -200,7 +200,7 @@ const wfConfigs = [
     connectives:
       'Source A is useful for an enquiry into this topic because... &bull; Specifically, the source shows... &bull; In terms of provenance, considering the author and purpose... &bull; Similarly, Source B is useful because... &bull; However, both sources are limited because...',
     wordBank:
-      'trench foot &bull; whale oil &bull; buddy-system &bull; gangrene &bull; trench fever &bull; body lice (body lice) &bull; delousing stations &bull; Serbian barrels &bull; shell shock &bull; NYDN &bull; dysentery &bull; chloride of lime',
+      'trench foot &bull; whale oil &bull; buddy-system &bull; gangrene &bull; trench fever &bull; body lice &bull; delousing stations &bull; Serbian barrels &bull; shell shock &bull; NYDN &bull; dysentery &bull; chloride of lime',
     timelineMission:
       'Open the Consolidate Station in the app and branch out KT5.2 on Pages 2–3: map trench foot, lice, and shell shock (left) against whale oil, delousing, and water chlorination (right).',
     leftPageQuip:
@@ -335,7 +335,7 @@ const wfConfigs = [
           'Why did the introduction of the Brodie helmet cause an apparent rise in hospital head cases?',
       },
       {
-        dates: '1916–1918',
+        dates: '1917–1918',
         title: 'Mustard Gas & Box Respirators',
         bullets: [
           'Mustard blistering agent (1917)',
@@ -1992,7 +1992,7 @@ function buildWesternFrontTwoPageWorkbook(unitData, period) {
             <div style="background: #000000; color: #ffffff; padding: 5px 16px; border-radius: 20px; font-family: 'Inter', sans-serif; font-size: 8.8pt; font-weight: 900; text-align: center; white-space: nowrap; display: inline-flex; align-items: center; gap: 8px; box-shadow: 0 0 0 6px #ffffff; border: 1.5px solid #000000;">
               <span style="background: #ffffff; color: #000000; padding: 1.5px 7px; border-radius: 10px; font-size: 7.4pt; font-weight: 900;">APR 1915</span>
               <span>2nd Battle of Ypres &bull; Poison Gas Attacks</span>
-              <span style="font-size: 7.0pt; font-weight: 700; color: #ffffff;">(Enquiry 5.2)</span>
+              <span style="font-size: 7.0pt; font-weight: 700; color: #ffffff;">(Enquiry 5.3)</span>
             </div>
             <div style="flex: 1; text-align: left; font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 700; color: #000000; text-transform: uppercase; letter-spacing: 0.3px;">
               Respirators &amp; Gas Defences ▸
@@ -2180,8 +2180,8 @@ function buildWesternFrontTwoPageWorkbook(unitData, period) {
   // ====================================================================
   const wfAnchorDates = [
     { date: 'Oct 1914', event: 'First Ypres; trench stalemate & RAMC evacuation' },
-    { date: 'Apr 1915', event: 'Second Ypres: chlorine gas & Brodie helmet' },
-    { date: 'Late 1915', event: 'Thomas Splint cuts femur mortality to 20%' },
+    { date: 'Apr 1915', event: 'Second Ypres: first chlorine gas attack' },
+    { date: 'Late 1915', event: 'Brodie helmet & Thomas Splint cut deaths' },
     { date: 'July 1916', event: 'Somme; Carrel-Dakin & blood trials begin' },
     { date: 'Apr 1917', event: 'Arras: Thompson’s Cave 700-bed underground hospital' },
     { date: 'Nov 1917', event: 'Cambrai: Robertson’s refrigerated Blood Bank' },

@@ -63,7 +63,7 @@ export const EEE_TEXTBOOK_CONFIG = {
       yearTag: '1558–1560',
       runningRight: 'Accession & Early Threats',
       whyItMatters:
-        'Elizabeth took the throne at twenty-five with no standing army, heavy Crown debts, and hostile neighbours — understanding these 1558 pressures explains why she ruled cautiously for thirty years.',
+        'Elizabeth took the throne at twenty-five with no standing army, heavy Crown debts, and hostile neighbours — understanding these 1558 pressures explains why she ruled cautiously over the next thirty years.',
       inFigures: [
         ['£300,000', 'Crown debt inherited from Mary I’s war with France and coin debasement'],
         ['£286,000', 'Ordinary annual royal income available to run the entire kingdom'],
@@ -209,7 +209,7 @@ export const EEE_TEXTBOOK_CONFIG = {
       workshop: {
         meta: 'Edexcel Paper 2B · Q2 Explain Why · 12 Marks · 18 Mins',
         devNoteTitle: 'Why It Caps at 4 / 12',
-        devNote: 'Knows Mary was executed for plotting against Elizabeth, yet leaves out coded letters, the 1585 Act, and Spain’s growing invasion threat.',
+        devNote: 'Knows Mary was executed for plotting against Elizabeth, yet omits exact proof such as Gilbert Gifford, Thomas Phelippes, the 17 July 1586 reply, the 1585 Act, and Spain’s invasion threat.',
         topNotes: [
           ['Aspect 1 · Proven Treason', 'Contrasts <em>1571/1583</em> with Mary’s written <em>17 July 1586</em> reply under the <em>1585 Act for the Queen’s Safety</em> to explain direct guilt.'],
           ['Aspect 2 · Walsingham’s Proof', 'Tracks <em>Chartley Hall beer barrels</em>, <em>Gilbert Gifford</em>, and <em>Thomas Phelippes</em> to show how spies overcame Elizabeth’s hesitation.'],
@@ -245,7 +245,7 @@ export const EEE_TEXTBOOK_CONFIG = {
         devNote: 'Recalls Drake raiding treasure ships, yet treats rivalry as one-sided piracy and overlooks religion and the Netherlands crisis.',
         topNotes: [
           ['Aspect 1 · Commercial Raids', 'Traces <em>San Juan de Ulúa (1568)</em> to <em>£400,000 plunder</em> and <em>knighting Drake (1581)</em> to show why Spain viewed England as pirate-backed.'],
-          ['Aspect 2 · Religious Clash', 'Pairs the <em>1570 Papal Bull</em> and <em>1583 Mendoza expulsion</em> with England sheltering Dutch Sea Beggars to prove deepening distrust.'],
+          ['Aspect 2 · Religious Clash', 'Pairs the <em>1570 Papal Bull</em> and <em>1584 Mendoza expulsion</em> with England sheltering Dutch Sea Beggars to prove deepening distrust.'],
         ],
         yourTurnSteps: [
           'Write a <strong>3rd aspect on the Netherlands (1584–85)</strong>: <em>William of Orange’s murder</em>, <em>Joinville</em>, and <em>Nonsuch</em>.',
@@ -270,7 +270,7 @@ export const EEE_TEXTBOOK_CONFIG = {
         ['Aug 1585', 'Elizabeth signs the Treaty of Nonsuch; Philip II seizes English merchant ships.'],
         ['Jan 1586', 'Robert Dudley angers Elizabeth by accepting title of Governor-General in Flanders.'],
         ['1586–1587', 'Underfunded Dutch campaign stalls; English captains betray Deventer and Zutphen.'],
-        ['April 1587', 'Drake raids Cadiz harbour, burning 30 ships and seasoned barrel wood for a year.'],
+        ['April 1587', 'Drake raids Cadiz harbour, burning 30 ships and seasoned barrel wood, delaying the Armada by a year.'],
       ],
       workshop: {
         meta: 'Edexcel Paper 2B · Q1(a) & Q1(b) · 2 + 2 Marks · 6 Mins',
@@ -365,7 +365,7 @@ export const EEE_TEXTBOOK_CONFIG = {
       ],
       sequence: [
         ['1558–1570s', 'Growing population, bad harvests, enclosure, and Antwerp slumps squeeze wages.'],
-        ['1563', 'Statute of Artificers sets fines for JPs who fail to collect voluntary alms.'],
+        ['1563', 'Poor Relief Act sets fines for officials/refusers over alms; Statute of Artificers caps wages.'],
         ['1572', 'Vagabonds Act sets a compulsory local poor rate, register, and harsh vagrancy penalties.'],
         ['1576', 'Poor Relief Act separates able-bodied unemployed from idle rogues using Bridewells.'],
       ],
@@ -438,7 +438,7 @@ export const EEE_TEXTBOOK_CONFIG = {
       workshop: {
         meta: 'Edexcel Paper 2B · Q3 How Far Do You Agree · 16 Marks · 26 Mins',
         devNoteTitle: 'Why It Caps at 5 / 16',
-        devNote: 'Notes merchants wanted American goods, but misses Spanish rivalry, Raleigh’s patent, and exact 1585–87 dates.',
+        devNote: 'Mentions merchants and Spanish rivalry only broadly, skipping Raleigh’s patent, exact 1585–87 dates, and developed analysis.',
         topNotes: [
           ['Aspect 1 · Expanding Trade', 'Connects disrupted <em>Antwerp cloth markets</em> to demand for American timber, dyes, and new buyers to show economic pull.'],
           ['Aspect 2 · Rivalry with Spain', 'Links <em>Spanish silver routes</em> and a privateering base near the West Indies to why 1584–85 urgency grew sharply.'],

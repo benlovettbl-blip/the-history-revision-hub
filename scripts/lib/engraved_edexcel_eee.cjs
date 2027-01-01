@@ -255,8 +255,8 @@ async function buildEee1588() {
     { n: 1, lo: -8.4, la: 43.4, dark: true, label: 'Corunna (Jul 1588)', sub: '130 ships & 30,000 men' },
     { n: 2, lo: -4.8, la: 49.9, dark: true, label: 'Lizard & Plymouth', sub: '29–31 Jul · crescent sighted' },
     { n: 3, lo: -1.8, la: 50.4, dark: true, label: 'Portland & IoW (2–4 Aug)', sub: 'Solent blocked; pushed east' },
-    { n: 4, lo: 1.55, la: 50.85, dark: true, label: 'Calais & Dunkirk (7–8 Aug)', sub: '8 fireships; Parma trapped' },
-    { n: 5, lo: 2.48, la: 51.32, dark: false, label: 'Gravelines (8 Aug 1588)', sub: 'Broadsides shatter fleet' },
+    { n: 4, lo: 1.25, la: 50.62, dark: true, label: 'Calais & Dunkirk (7–8 Aug)', sub: '8 fireships; Parma trapped' },
+    { n: 5, lo: 2.95, la: 51.58, dark: false, label: 'Gravelines (8 Aug 1588)', sub: 'Broadsides shatter fleet' },
     { n: 6, lo: -1.5, la: 59.6, dark: true, label: 'Fair Isle Gales', sub: '“Protestant Wind” north' },
     { n: 7, lo: -12.3, la: 54.4, dark: false, label: '25+ Wrecks (~65 Lost)', sub: 'Scotland & Ireland coasts' },
   ];

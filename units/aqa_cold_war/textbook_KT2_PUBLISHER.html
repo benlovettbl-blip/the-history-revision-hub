@@ -886,7 +886,9 @@
       justify-content: flex-start;
       gap: 9px;
     }
-    .quiz-grid.quiz-grid-2col {
+    .quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) .quiz-ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; row-gap: 5px; }
+.quiz-grid.quiz-grid-2col {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
@@ -974,7 +976,7 @@
       <div class="cover-synopsis-card" style="">
         <div class="syn-head">
           <span class="syn-kicker">THE BIG STORY · 1949–1960</span>
-          <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
+          <span class="syn-tag">Curriculum Overview</span>
         </div>
         <p class="syn-body" style="font-size: 10.85pt;">Trace the globalisation of the Cold War into Asia through Mao Zedong’s 1949 victory, the Korean War (1950–53), Dien Bien Phu, and rising US involvement in Vietnam; analyse the Arms Race, Warsaw Pact, and Space Race; and weigh Khrushchev’s ‘Thaw’ against Budapest (1956) and Gary Powers’ U-2 Crisis (1960).</p>
       </div>
@@ -1383,7 +1385,7 @@
             
             <div class="block-prose">
               <p class="prose-p" style="font-size: 13.45pt; line-height: 1.68; margin-bottom: 11.3px;">On 1 October 1949, communist leader <strong>Mao Zedong</strong> stood above Tiananmen Gate in Beijing and proclaimed the People’s Republic of <strong>China</strong>. After years of bitter civil war, Mao’s peasant armies had driven US-backed Nationalist leader Chiang Kai-shek onto the island of Taiwan. Overnight, a quarter of the world’s population entered the communist camp.</p>
-<p class="prose-p" style="font-size: 13.45pt; line-height: 1.68; margin-bottom: 0px;">Months later, in February 1950, Mao and Stalin signed the <strong>Sino-Soviet Treaty (1950)</strong>, promising mutual defence and Soviet industrial loans—despite private tension between both leaders. Coming just after the 1949 Soviet atomic bomb test, Mao’s <strong>1949 Communist Revolution</strong> shocked Washington. Critics accused President Truman of "losing China", pushing America toward aggressive global containment.</p>
+<p class="prose-p" style="font-size: 13.45pt; line-height: 1.68; margin-bottom: 0px;">Months later, in February 1950, Mao and Stalin signed the <strong>Sino-Soviet Treaty (1950)</strong>, promising mutual defence and Soviet industrial loans—despite private tension between both leaders. Coming just after the 1949 Soviet atomic bomb test, Mao’s <strong>1949 Communist Revolution</strong> shocked Washington. Critics accused President Truman of "losing China", pushing America towards aggressive global containment.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.45pt;"><strong>1.</strong> Why did Mao’s 1949 revolution and the 1950 Sino-Soviet Treaty alarm the West?</div>
           </div>
@@ -1452,7 +1454,7 @@
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.65pt; line-height: 1.59; margin-bottom: 6.8px;">Victory tempted Truman and MacArthur into changing goals from containment to rolling back communism entirely. Ignoring blunt Chinese warnings, UN armies crossed the 38th Parallel in October 1950 and marched north toward the Yalu River—China’s border. Convinced American bombers would strike Manchuria next, Mao ordered massive <strong>Chinese entry</strong> into the conflict.</p>
+              <p class="prose-p" style="font-size: 12.65pt; line-height: 1.59; margin-bottom: 6.8px;">Victory tempted Truman and MacArthur into changing goals from containment to rolling back communism entirely. Ignoring blunt Chinese warnings, UN armies crossed the 38th Parallel in October 1950 and marched north towards the Yalu River—China’s border. Convinced American bombers would strike Manchuria next, Mao ordered massive <strong>Chinese entry</strong> into the conflict.</p>
 <p class="prose-p" style="font-size: 12.65pt; line-height: 1.59; margin-bottom: 0px;">Surging across frozen mountains in October–November 1950, over 300,000 Chinese soldiers drove stunned UN troops back south in freezing blizzards. When MacArthur publicly demanded bombing China and even using atomic weapons, Truman sacked him in April 1951 to prevent a Third World War. Millions of Korean civilians fled ruined towns as trenches locked along the 38th Parallel.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.65pt;"><strong>4.</strong> Why did China enter the Korean War in October 1950—and with what impact?</div>
@@ -1792,7 +1794,7 @@
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.65pt; line-height: 1.59; margin-bottom: 6.8px;">Gagarin’s flight humiliated Washington just weeks after the Bay of Pigs disaster. In May 1961, President John F. Kennedy announced a bold Cold War race: landing a human on the Moon before 1970. Congress poured twenty-five billion dollars into NASA’s <strong>Apollo programme</strong>, aided by mathematicians like Katherine Johnson.</p>
+              <p class="prose-p" style="font-size: 12.65pt; line-height: 1.59; margin-bottom: 6.8px;">Gagarin’s flight humiliated Washington, and five days later the Bay of Pigs disaster deepened the blow. In May 1961, President John F. Kennedy announced a bold Cold War race: landing a human on the Moon before 1970. Congress poured twenty-five billion dollars into NASA’s <strong>Apollo programme</strong>, aided by mathematicians like Katherine Johnson.</p>
 <p class="prose-p" style="font-size: 12.65pt; line-height: 1.59; margin-bottom: 0px;">Both sides suffered tragic setbacks, including the 1966 death of Soviet designer Korolev. Even so, Apollo 11 landed Neil Armstrong and Buzz Aldrin on the Moon on 20 July 1969 before 600 million viewers. Both the Arms Race and Space Race cost tens of billions of dollars, straining superpower budgets.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.65pt;"><strong>5.</strong> How did the Apollo programme reverse Soviet space prestige by July 1969?</div>

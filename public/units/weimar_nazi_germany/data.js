@@ -1001,7 +1001,7 @@ export default {
             "type": "4-mark",
             "marks": 4,
             "qCode": "1",
-            "question": "Give two things you can infer from Source A about the condition of Berlin at the birth of the Republic (November 1918).",
+            "question": "Give two things you can infer from Source A about the condition of Berlin at the birth of the Republic (Winter 1918–19).",
             "sources": [
               {
                 "id": "weimar_l1_source_a",
@@ -1378,7 +1378,7 @@ export default {
         },
         {
           "step": 3,
-          "date": "11 Nov 1918",
+          "date": "10 Nov 1918",
           "para_ref": "[3.1–3.2]",
           "heading": "Why did Ebert form a secret pact with the Imperial Army leadership?",
           "bullets": [
@@ -14302,7 +14302,7 @@ export default {
             "source_context": "Following the October 1929 Wall Street Crash, American banks abruptly recalled short-term loans from Germany, triggering massive industrial bankruptcies, factory closures, and rising unemployment. **Class Discussion:** Why did rising Communist support in working-class districts like Wedding actually help increase Nazi votes among fearful middle-class and rural Germans?",
             "hinge_question": "Why did rising Communist support in working-class districts like Wedding actually help increase Nazi votes among fearful middle-class and rural Germans?"
           },
-          "text": "The economic collapse following the recall of American short-term loans has generated catastrophic social distress across greater Berlin. Industrial production has slumped by nearly 40%. Long queues of desperate unemployed workers form daily outside the labour exchanges in Neukölln and Wedding. Eviction notices have multiplied tenfold, and thousands of homeless families are forced to dwell in unheated shacks on the city periphery. Communist and National Socialist agitation is intensifying daily.",
+          "text": "The economic collapse following the recall of American short-term loans has generated catastrophic social distress across greater Berlin. Industrial production has slumped by nearly 20%. Long queues of desperate unemployed workers form daily outside the labour exchanges in Neukölln and Wedding. Eviction notices have multiplied tenfold, and thousands of homeless families are forced to dwell in unheated shacks on the city periphery. Communist and National Socialist agitation is intensifying daily.",
           "question": "Read the Berlin Police President’s November 1930 report (Source A), recording a 40% slump in production, long labour-exchange queues in Neukölln and Wedding, and rising evictions after US loans were recalled. How did an economic collapse in New York turn into a fatal political crisis for Weimar democracy?",
           "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_2_3_sA.mp3",
           "studio_voice_label": "Report of the Berlin Police Pres…",
@@ -33106,7 +33106,7 @@ export default {
           "dates": "9–10 Nov 1938",
           "title": "Kristallnacht (The Night of Broken Glass)",
           "spec_focus": "Kristallnacht; vom Rath assassination; 1,000 synagogues burned; 30,000 sent to camps.",
-          "focus_clue": "How did the November pogrom mark a decisive shift toward violent state terror?",
+          "focus_clue": "How did the November pogrom mark a decisive shift towards violent state terror?",
           "para_ref": "[4.1–4.2]",
           "bullets": [
             "Kristallnacht pogrom (1938)",
@@ -33131,11 +33131,11 @@ export default {
             }
           ],
           "model_sentence": "State terror erupted into nationwide violence during the November <strong>Kristallnacht pogrom (1938)</strong>, where hundreds of <strong>synagogues burnt & shops looted</strong> by stormtroopers, culminating with <strong>30,000 Jewish men sent to camps</strong>.",
-          "heading": "How did the November pogrom mark a decisive shift toward violent state terror?",
+          "heading": "How did the November pogrom mark a decisive shift towards violent state terror?",
           "date": "9–10 Nov 1938",
           "step": 4,
-          "question": "How did the November pogrom mark a decisive shift toward violent state terror?",
-          "questionHeading": "How did the November pogrom mark a decisive shift toward violent state terror?",
+          "question": "How did the November pogrom mark a decisive shift towards violent state terror?",
+          "questionHeading": "How did the November pogrom mark a decisive shift towards violent state terror?",
           "prose_hash": "b8de85de5a"
         },
         {
@@ -33229,7 +33229,7 @@ export default {
             "trigger": "Goebbels ordered a nationwide pogrom following vom Rath’s assassination: 1,000 synagogues burned, 7,500 shops looted, and 30,000 men sent to camps.",
             "desc": "Goebbels ordered a nationwide pogrom following vom Rath’s assassination: 1,000 synagogues burned, 7,500 shops looted, and 30,000 men sent to camps.",
             "connective": "Represented a violent escalation from legal exclusion to state-orchestrated destruction and mass incarceration.",
-            "question": "How did the November pogrom mark a decisive shift toward violent state terror?",
+            "question": "How did the November pogrom mark a decisive shift towards violent state terror?",
             "prose_hash": "b8de85de5a"
           },
           {

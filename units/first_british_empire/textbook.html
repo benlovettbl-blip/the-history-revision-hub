@@ -886,7 +886,9 @@
       justify-content: flex-start;
       gap: 9px;
     }
-    .quiz-grid.quiz-grid-2col {
+    .quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) .quiz-ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; row-gap: 5px; }
+.quiz-grid.quiz-grid-2col {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
@@ -1063,7 +1065,7 @@
               <div class="dir-title" style="font-size: 9.76pt;">The East India Company &amp; Mughal Bengal</div>
               <div class="dir-eq" style="font-size: 8.79pt;">How did a London trading company seize military control of Mughal Bengal?</div>
             </td>
-            <td class="dir-date" style="padding: 4.8px 10px; font-size: 7.9pt;">1600–1757</td>
+            <td class="dir-date" style="padding: 4.8px 10px; font-size: 7.9pt;">1600–1770</td>
             <td class="dir-pg" style="text-align: right; padding: 4.8px 10px; font-size: 8.7pt;">pp. 4–5</td>
           </tr>
 
@@ -1103,7 +1105,7 @@
               <div class="dir-title" style="font-size: 9.76pt;">The American Revolution, 1776 Declaration &amp; The Black Loyalists</div>
               <div class="dir-eq" style="font-size: 8.79pt;">How did the American Revolution win independence while leaving slavery intact?</div>
             </td>
-            <td class="dir-date" style="padding: 4.8px 10px; font-size: 7.9pt;">1775–1783</td>
+            <td class="dir-date" style="padding: 4.8px 10px; font-size: 7.9pt;">1775–1792</td>
             <td class="dir-pg" style="text-align: right; padding: 4.8px 10px; font-size: 8.7pt;">pp. 12–13</td>
           </tr>
 
@@ -1483,7 +1485,7 @@
           <div class="hdr-kt">YEAR 8 HISTORY · THE FIRST BRITISH EMPIRE (1600–1838)</div>
           <h2 class="hdr-h2">The East India Company &amp; Mughal Bengal</h2>
         </div>
-        <div class="hdr-dt">1600–1757</div>
+        <div class="hdr-dt">1600–1770</div>
       </div>
 
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
@@ -2001,7 +2003,7 @@
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">Dec 1773</div>
+          <div class="flow-kicker">Dec 1773–1774</div>
           <div class="flow-lbl">342 Chests in the Harbour: The Boston Tea Party</div>
         </div>
       </div>
@@ -2070,7 +2072,7 @@
           <div class="hdr-kt">YEAR 8 HISTORY · THE FIRST BRITISH EMPIRE (1600–1838)</div>
           <h2 class="hdr-h2">The Thirteen Colonies, The Proclamation of 1763 &amp; The Boston Tea Party — Continued (Stages 3–5)</h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1770–1773</div>
+        <div class="hdr-dt" style="background: var(--navy);">1770–1774</div>
       </div>
     </div>
 
@@ -2117,7 +2119,7 @@
 <p class="prose-p" style="font-size: 13.3pt; line-height: 1.68; margin-bottom: 8.6px;">Furious at this <strong>Boston Tea Party</strong>, King George III and Parliament passed the 1774 <strong>Coercive Acts</strong>. Closing Boston’s port until the tea was repaid and ending local rule united the other colonies in support.</p>
 <p class="prose-p" style="font-size: 13.3pt; line-height: 1.68; margin-bottom: 0px;">Instead of scaring Massachusetts into obedience, London’s harsh crackdown pushed thirteen rivals onto the brink of war.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.3pt;"><strong>5.</strong> How did King George III punish Boston after 342 tea chests were dumped?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.3pt;"><strong>5.</strong> How did Parliament punish Boston after 342 tea chests were dumped?</div>
           </div>
       </div>
     </div>
@@ -2139,7 +2141,7 @@
           <div class="hdr-kt">YEAR 8 HISTORY · THE FIRST BRITISH EMPIRE (1600–1838)</div>
           <h2 class="hdr-h2">The American Revolution, 1776 Declaration &amp; The Black Loyalists</h2>
         </div>
-        <div class="hdr-dt">1775–1783</div>
+        <div class="hdr-dt">1775–1792</div>
       </div>
 
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
@@ -2155,7 +2157,7 @@
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">1777–1780</div>
+          <div class="flow-kicker">1776–1778</div>
           <div class="flow-lbl">Thomas Paine’s Common Sense &amp; The Global Alliance</div>
         </div>
 
@@ -2193,8 +2195,8 @@
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.7pt; line-height: 1.8; margin-bottom: 15.4px;">Paul Revere rode through the dark before dawn on 19 April 1775 to warn town militias. British redcoats were marching toward Concord to seize rebel weapon stores. Armed local farmers blocked the road on Lexington Green, where a sudden gunshot sparked open war.</p>
-<p class="prose-p" style="font-size: 14.7pt; line-height: 1.8; margin-bottom: 0px;">Virginia’s royal governor, Lord Dunmore, then issued a bold November 1775 offer that terrified rebel slave owners. He promised freedom to enslaved people who fled rebel Patriot masters to fight for Britain. Thousands crossed British lines, pushing angry southern planters toward full breakaway.</p>
+              <p class="prose-p" style="font-size: 14.7pt; line-height: 1.8; margin-bottom: 15.4px;">Paul Revere rode through the dark before dawn on 19 April 1775 to warn town militias. British redcoats were marching towards Concord to seize rebel weapon stores. Armed local farmers blocked the road on Lexington Green, where a sudden gunshot sparked open war.</p>
+<p class="prose-p" style="font-size: 14.7pt; line-height: 1.8; margin-bottom: 0px;">Virginia’s royal governor, Lord Dunmore, then issued a bold November 1775 offer that terrified rebel slave owners. He promised freedom to enslaved people who fled rebel Patriot masters to fight for Britain. Thousands crossed British lines, pushing angry southern planters towards full breakaway.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.7pt;"><strong>1.</strong> How did fighting at Lexington and Dunmore’s offer widen the war in 1775?</div>
           </div>
@@ -2234,7 +2236,7 @@
           <div class="hdr-kt">YEAR 8 HISTORY · THE FIRST BRITISH EMPIRE (1600–1838)</div>
           <h2 class="hdr-h2">The American Revolution, 1776 Declaration &amp; The Black Loyalists — Continued (Stages 3–5)</h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1777–1792</div>
+        <div class="hdr-dt" style="background: var(--navy);">1776–1792</div>
       </div>
     </div>
 
@@ -2786,7 +2788,7 @@
             <span class="quiz-card-loc">pp. 4–5</span>
           </div>
           <ol class="quiz-ol" start="1" style="font-size: 11.25pt; line-height: 1.53;">
-            <li style="margin-bottom: 5.8px;">Why did 218 London merchants pool £68,000 under Queen Elizabeth I's 1600 royal charter?</li><li style="margin-bottom: 5.8px;">How many London merchants and City financiers pooled £68,000 to establish the East India Company in 1600?</li><li style="margin-bottom: 5.8px;">Who commanded the East India Company’s first armed galleons that returned laden with pepper and cotton cargo?</li><li style="margin-bottom: 5.8px;">What percentage of private trade profit did early East India Company spice voyages generate?</li><li style="margin-bottom: 0px;">Which diplomat did King James I send in 1615 to negotiate with Mughal Emperor Jahangir?</li>
+            <li style="margin-bottom: 5.8px;">Why did London merchants pool £68,000 under Queen Elizabeth I's 1600 royal charter?</li><li style="margin-bottom: 5.8px;">How many London merchants and City financiers pooled £68,000 to establish the East India Company in 1600?</li><li style="margin-bottom: 5.8px;">Who commanded the East India Company’s first armed galleons that returned laden with pepper and cotton cargo?</li><li style="margin-bottom: 5.8px;">What percentage of private trade profit did early East India Company spice voyages generate?</li><li style="margin-bottom: 0px;">Which diplomat did King James I send in 1615 to negotiate with Mughal Emperor Jahangir?</li>
           </ol>
         </div>
 
@@ -2806,7 +2808,7 @@
             <span class="quiz-card-loc">pp. 8–9</span>
           </div>
           <ol class="quiz-ol" start="11" style="font-size: 11.25pt; line-height: 1.53;">
-            <li style="margin-bottom: 5.8px;">Which English ruler launched the 1655 "Western Design" expedition that seized Jamaica from Spain?</li><li style="margin-bottom: 5.8px;">From which European empire did English forces seize the Caribbean island of Jamaica in 1655?</li><li style="margin-bottom: 5.8px;">How did self-liberated communities in Jamaica’s interior survive and defeat British regiments for decades?</li><li style="margin-bottom: 5.8px;">In which rugged Jamaican mountain range did the Maroons construct impenetrable rainforest fortresses?</li><li style="margin-bottom: 0px;">What plantation crop drove the brutal gang-labour economy on colonial Jamaican estates?</li>
+            <li style="margin-bottom: 5.8px;">Which English ruler launched the 1655 "Western Design" expedition that seized Jamaica?</li><li style="margin-bottom: 5.8px;">From which European empire did English forces seize the Caribbean island of Jamaica in 1655?</li><li style="margin-bottom: 5.8px;">How did self-liberated communities in Jamaica’s interior survive and defeat British regiments for decades?</li><li style="margin-bottom: 5.8px;">In which rugged Jamaican mountain range did the Maroons construct impenetrable rainforest fortresses?</li><li style="margin-bottom: 0px;">What plantation crop drove the brutal gang-labour economy on colonial Jamaican estates?</li>
           </ol>
         </div>
 
@@ -2837,7 +2839,7 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">YEAR 8 HISTORY · THE FIRST BRITISH EMPIRE (1600–1838) · ACTIVE RECALL</div>
-          <h2>Master Knowledge Retrieval Quiz · Part II (Questions 21–35)</h2>
+          <h2>Master Knowledge Retrieval Quiz · Part II (Q21–35)</h2>
         </div>
         <div class="subpage-pill">Partner / Solo</div>
       </div>
@@ -2846,35 +2848,35 @@
         <b>Classroom &amp; Homework Retrieval Protocol:</b> Test your partner aloud or write full-sentence answers in your exercise book using the page references shown. Zero answers are printed so this classroom textbook remains reusable all year.
       </div>
 
-      <div class="quiz-grid quiz-grid-2col" style="gap: 11.5px;">
+      <div class="quiz-grid quiz-grid-2col" style="gap: 11.9px;">
         
-        <div class="quiz-card" style="padding: 12.4px 12px;">
+        <div class="quiz-card" style="padding: 12.9px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.88pt;"><span class="quiz-e-pill">E5</span> Enquiry 05: The American Revolution, 1776 Declaration &amp; The Black Loyalists</span>
+            <span class="quiz-card-tt" style="font-size: 9.98pt;"><span class="quiz-e-pill">E5</span> Enquiry 05: The American Revolution, 1776 Declaration &amp; The Black Loyalists</span>
             <span class="quiz-card-loc">pp. 12–13</span>
           </div>
-          <ol class="quiz-ol" start="21" style="font-size: 11.15pt; line-height: 1.52;">
-            <li style="margin-bottom: 5.6px;">At which Massachusetts village green did an armed standoff in April 1775 spark "the shot heard round the world"?</li><li style="margin-bottom: 5.6px;">To which town were British redcoats marching in April 1775 to seize colonial munitions stores?</li><li style="margin-bottom: 5.6px;">In which city did the Continental Congress meet in July 1776 to adopt the Declaration of Independence?</li><li style="margin-bottom: 5.6px;">Who drafted the 1776 Declaration of Independence proclaiming natural rights to life and liberty?</li><li style="margin-bottom: 0px;">Why did Britain’s 1775 freedom offer expose a contradiction among patriot leaders?</li>
+          <ol class="quiz-ol" start="21" style="font-size: 11.35pt; line-height: 1.54;">
+            <li style="margin-bottom: 5.9px;">At which Massachusetts village green did an armed standoff in April 1775 spark "the shot heard round the world"?</li><li style="margin-bottom: 5.9px;">To which town were British redcoats marching in April 1775 to seize colonial munitions stores?</li><li style="margin-bottom: 5.9px;">In which city did the Continental Congress meet in July 1776 to adopt the Declaration of Independence?</li><li style="margin-bottom: 5.9px;">Who drafted the 1776 Declaration of Independence proclaiming natural rights to life and liberty?</li><li style="margin-bottom: 0px;">Why did Britain’s 1775 freedom offer expose a contradiction among patriot leaders?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 12.4px 12px;">
+        <div class="quiz-card" style="padding: 12.9px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.88pt;"><span class="quiz-e-pill">E6</span> Enquiry 06: The Haitian Revolution &amp; The 1807 Abolition Act</span>
+            <span class="quiz-card-tt" style="font-size: 9.98pt;"><span class="quiz-e-pill">E6</span> Enquiry 06: The Haitian Revolution &amp; The 1807 Abolition Act</span>
             <span class="quiz-card-loc">pp. 14–15</span>
           </div>
-          <ol class="quiz-ol" start="26" style="font-size: 11.15pt; line-height: 1.52;">
-            <li style="margin-bottom: 5.6px;">In what year was the Society for Effecting the Abolition of the Slave Trade founded in a London Quaker print shop?</li><li style="margin-bottom: 5.6px;">How many miles did Thomas Clarkson ride across Britain interviewing sailors and inspecting slave ships?</li><li style="margin-bottom: 5.6px;">How many posters of the cramped slave ship Brookes were printed alongside Thomas Clarkson’s campaigns?</li><li style="margin-bottom: 5.6px;">In what year did Olaudah Equiano publish his bestselling autobiography, The Interesting Narrative?</li><li style="margin-bottom: 0px;">Roughly how many British households joined the 1791–1792 boycott of slave-grown West Indian sugar?</li>
+          <ol class="quiz-ol" start="26" style="font-size: 11.35pt; line-height: 1.54;">
+            <li style="margin-bottom: 5.9px;">In what year was the Society for Effecting the Abolition of the Slave Trade founded in a London Quaker print shop?</li><li style="margin-bottom: 5.9px;">How many miles did Thomas Clarkson ride across Britain interviewing sailors and inspecting slave ships?</li><li style="margin-bottom: 5.9px;">How many posters of the cramped slave ship Brookes were printed alongside Thomas Clarkson’s campaigns?</li><li style="margin-bottom: 5.9px;">In what year did Olaudah Equiano publish his bestselling autobiography, The Interesting Narrative?</li><li style="margin-bottom: 0px;">Roughly how many British households joined the 1791–1792 boycott of slave-grown West Indian sugar?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 12.4px 12px;">
+        <div class="quiz-card" style="padding: 12.9px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.88pt;"><span class="quiz-e-pill">E7</span> Enquiry 07: From 1807 to Emancipation: Resistance, 1833 &amp; The £20m Price Tag</span>
+            <span class="quiz-card-tt" style="font-size: 9.98pt;"><span class="quiz-e-pill">E7</span> Enquiry 07: From 1807 to Emancipation: Resistance, 1833 &amp; The £20m Price Tag</span>
             <span class="quiz-card-loc">pp. 16–17</span>
           </div>
-          <ol class="quiz-ol" start="31" style="font-size: 11.15pt; line-height: 1.52;">
-            <li style="margin-bottom: 5.6px;">Which fast Royal Navy brig captured the larger Spanish slaver El Almirante in February 1829, freeing 466 captives?</li><li style="margin-bottom: 5.6px;">How did Jamaica’s 1831 uprising and planter retaliation speed up abolition back in Britain?</li><li style="margin-bottom: 5.6px;">How many prisoners did colonial authorities hang after crushing the ten-day Baptist War?</li><li style="margin-bottom: 5.6px;">How did the 1832 Great Reform Act weaken pro-slavery sugar barons in Westminster?</li><li style="margin-bottom: 0px;">How many signatures did British citizens—led heavily by women’s societies—place on anti-slavery petitions in 1833?</li>
+          <ol class="quiz-ol" start="31" style="font-size: 11.35pt; line-height: 1.54;">
+            <li style="margin-bottom: 5.9px;">Which fast Royal Navy brig captured the larger Spanish slaver El Almirante in February 1829, freeing 466 captives?</li><li style="margin-bottom: 5.9px;">How did Jamaica’s 1831 uprising and planter retaliation speed up abolition back in Britain?</li><li style="margin-bottom: 5.9px;">How many prisoners did colonial authorities hang after crushing the ten-day Baptist War?</li><li style="margin-bottom: 5.9px;">How did the 1832 Great Reform Act weaken pro-slavery sugar barons in Westminster?</li><li style="margin-bottom: 0px;">How many signatures did British citizens—led heavily by women’s societies—place on anti-slavery petitions in 1833?</li>
           </ol>
         </div>
       </div>

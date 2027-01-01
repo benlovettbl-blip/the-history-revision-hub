@@ -886,7 +886,9 @@
       justify-content: flex-start;
       gap: 9px;
     }
-    .quiz-grid.quiz-grid-2col {
+    .quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) .quiz-ol { column-count: 2; column-gap: 20px; }
+.quiz-grid.quiz-grid-2col {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
@@ -974,7 +976,7 @@
       <div class="cover-synopsis-card" style="">
         <div class="syn-head">
           <span class="syn-kicker">THE BIG STORY · c1700–c1900</span>
-          <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
+          <span class="syn-tag">Curriculum Overview</span>
         </div>
         <p class="syn-body" style="font-size: 10.59pt;">Investigate the industrial transformation of British justice between 1700 and 1900. Discover why highwaymen, Hawkhurst smugglers, and poachers thrived under the 222-offence Bloody Code, what the 1736 Witchcraft Act and 1834 Tolpuddle Martyrs reveal about shifting crime definitions, how the Fielding brothers and Sir Robert Peel forged modern policing, and why Britain replaced public hangings and Australian hulks with Pentonville’s Separate System.</p>
       </div>
@@ -1987,7 +1989,7 @@
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13pt; line-height: 1.63; margin-bottom: 7.5px;">By the 1860s, street-robbery panics and theories of a born "criminal class" soured faith in Christian rehabilitation. Under Sir Edmund Du Cane and the <strong>1865 Prisons Act</strong>, Britain shifted toward the harsh Silent System. In <strong>1877</strong>, Westminster nationalised every prison under Home Office control.</p>
+              <p class="prose-p" style="font-size: 13pt; line-height: 1.63; margin-bottom: 7.5px;">By the 1860s, street-robbery panics and theories of a born "criminal class" soured faith in Christian rehabilitation. Under Sir Edmund Du Cane and the <strong>1865 Prisons Act</strong>, Britain shifted towards the harsh Silent System. In <strong>1877</strong>, Westminster nationalised every prison under Home Office control.</p>
 <p class="prose-p" style="font-size: 13pt; line-height: 1.63; margin-bottom: 0px;">Inmates worked in strict silence under Du Cane’s motto of "hard labour, hard fare, and a hard board". Wooden <strong>plank beds</strong> and monotonous gruel replaced hammocks and varied diets. Pointless toil on the <strong>treadwheel</strong>, cell <strong>crank</strong>, and tarred <strong>oakum</strong> rope prioritised pure deterrence over reform.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13pt;"><strong>5.</strong> Why did the 1865 Prisons Act shift prisons to the Silent System?</div>

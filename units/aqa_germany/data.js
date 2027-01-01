@@ -602,7 +602,7 @@ window.UNIT_DATA = {
         {
           "stage": 4,
           "step": 4,
-          "date": "1890–1911",
+          "date": "1890–1913",
           "para_ref": "[4.1–4.2]",
           "title": "Prussian Militarism & Weltpolitik",
           "heading": "Why did Wilhelm II embrace Prussian militarism and Weltpolitik?",

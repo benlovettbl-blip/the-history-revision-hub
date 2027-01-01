@@ -886,7 +886,9 @@
       justify-content: flex-start;
       gap: 9px;
     }
-    .quiz-grid.quiz-grid-2col {
+    .quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) .quiz-ol { column-count: 2; column-gap: 20px; }
+.quiz-grid.quiz-grid-2col {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
@@ -1004,7 +1006,7 @@
       <div class="cover-synopsis-card" style="">
         <div class="syn-head">
           <span class="syn-kicker">THE BIG STORY · 1066–1381</span>
-          <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
+          <span class="syn-tag">Curriculum Overview</span>
         </div>
         <p class="syn-body" style="font-size: 11.4pt;">From the bloody shield-wall on Senlac Hill in 1066 to the burning manor houses of the 1381 Peasants’ Revolt, medieval England was forged through fierce struggles over royal power, religious authority, and human freedom. Follow how Norman castles and the Domesday survey conquered a kingdom, why Thomas Becket’s murder shook Christendom, how rebellious barons forced King John to seal Magna Carta, and how the Black Death shattered feudal serfdom.</p>
       </div>
@@ -1032,7 +1034,7 @@
               <div class="dir-title" style="font-size: 12.5pt;">1066 &amp; The Battle of Hastings</div>
               <div class="dir-eq" style="font-size: 10.9pt;">Why did William of Normandy win the Battle of Hastings in 1066?</div>
             </td>
-            <td class="dir-date" style="padding: 11.5px 10px; font-size: 9pt;">Jan 1066</td>
+            <td class="dir-date" style="padding: 11.5px 10px; font-size: 9pt;">Jan–Oct 1066</td>
             <td class="dir-pg" style="text-align: right; padding: 11.5px 10px; font-size: 9.8pt;">Page 3</td>
           </tr>
 
@@ -1106,7 +1108,7 @@
         
       <div class="ms-row">
         <div class="ms-date-col">
-          <span class="ms-date-pill">Jan 1066</span>
+          <span class="ms-date-pill">Jan–Dec 1066</span>
         </div>
         <div class="ms-dot-col">
           <span class="ms-dot">1</span>
@@ -1132,7 +1134,7 @@
             <span class="ms-title" style="font-size: 7.8pt;">Battle of Stamford Bridge</span>
             <span class="ms-stage-tag">Enquiry 1</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Harold Godwinson marches 185 miles north in four days to defeat Viking invader Harald Hardrada, exhausting his elite housecarls before marching south.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Harold Godwinson marches around 190 miles north in four days to defeat Viking invader Harald Hardrada, exhausting his elite housecarls before marching south.</p>
         </div>
       </div>
 
@@ -1315,7 +1317,7 @@
           <div class="hdr-kt">YEAR 7 HISTORY · MEDIEVAL ENGLAND, 1066–1381</div>
           <h2 class="hdr-h2">1066 &amp; The Battle of Hastings</h2>
         </div>
-        <div class="hdr-dt">Jan 1066</div>
+        <div class="hdr-dt">Jan–Oct 1066</div>
       </div>
 
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
@@ -1997,55 +1999,55 @@
         <b>Classroom &amp; Homework Retrieval Protocol:</b> Test your partner aloud or write full-sentence answers in your exercise book using the page references shown. Zero answers are printed so this classroom textbook remains reusable all year.
       </div>
 
-      <div class="quiz-grid " style="gap: 7.7px;">
+      <div class="quiz-grid " style="gap: 8px;">
         
-        <div class="quiz-card" style="padding: 8.1px 12px;">
+        <div class="quiz-card" style="padding: 8.4px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.02pt;"><span class="quiz-e-pill">E1</span> Enquiry 01: 1066 &amp; The Battle of Hastings</span>
+            <span class="quiz-card-tt" style="font-size: 9.08pt;"><span class="quiz-e-pill">E1</span> Enquiry 01: 1066 &amp; The Battle of Hastings</span>
             <span class="quiz-card-loc">Page 3 · Stages 1–5</span>
           </div>
-          <ol class="quiz-ol" start="1" style="font-size: 9.75pt; line-height: 1.39;">
-            <li style="margin-bottom: 3.2px;">Why did the death of King Edward the Confessor in January 1066 plunge England into a dangerous succession crisis?</li><li style="margin-bottom: 3.2px;">Which Anglo-Saxon royal council held the constitutional right to elect the next monarch?</li><li style="margin-bottom: 3.2px;">What noble title did Harold Godwinson hold as England's wealthiest nobleman before being crowned King Harold II?</li><li style="margin-bottom: 3.2px;">For how many years had Edward the Confessor reigned over England before his death?</li><li style="margin-bottom: 0px;">Why did King Harold II face a dangerous two-front crisis soon after taking the throne?</li>
+          <ol class="quiz-ol" start="1" style="font-size: 9.9pt; line-height: 1.4;">
+            <li style="margin-bottom: 3.4px;">Why did the death of King Edward the Confessor in January 1066 plunge England into a dangerous succession crisis?</li><li style="margin-bottom: 3.4px;">In what year did Duke William of Normandy claim Edward the Confessor had promised him the throne?</li><li style="margin-bottom: 3.4px;">Who was the Viking King of Norway who invaded northern England in September 1066?</li><li style="margin-bottom: 3.4px;">How did fighting the Battle of Stamford Bridge weaken King Harold's army before the Battle of Hastings?</li><li style="margin-bottom: 0px;">On what hill near Hastings did King Harold deploy his Anglo-Saxon army on 14 October 1066?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 8.1px 12px;">
+        <div class="quiz-card" style="padding: 8.4px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.02pt;"><span class="quiz-e-pill">E2</span> Enquiry 02: Castles, Terror &amp; The Domesday Book</span>
+            <span class="quiz-card-tt" style="font-size: 9.08pt;"><span class="quiz-e-pill">E2</span> Enquiry 02: Castles, Terror &amp; The Domesday Book</span>
             <span class="quiz-card-loc">Page 4 · Stages 1–5</span>
           </div>
-          <ol class="quiz-ol" start="6" style="font-size: 9.75pt; line-height: 1.39;">
-            <li style="margin-bottom: 3.2px;">Why did William the Conqueror launch an immediate blitz of over 500 Motte and Bailey castles after his coronation?</li><li style="margin-bottom: 3.2px;">Why were quick timber castles not enough on their own to stop northern rebellion?</li><li style="margin-bottom: 3.2px;">How quickly could a timber Motte and Bailey castle be erected using forced Anglo-Saxon labour?</li><li style="margin-bottom: 3.2px;">How high could the earthen motte mound stand in a Norman castle?</li><li style="margin-bottom: 0px;">Approximately how many Norman soldiers invaded and sought to govern England's population of two million Saxons?</li>
+          <ol class="quiz-ol" start="6" style="font-size: 9.9pt; line-height: 1.4;">
+            <li style="margin-bottom: 3.4px;">Why did William the Conqueror launch an immediate blitz of over 500 Motte and Bailey castles after his coronation?</li><li style="margin-bottom: 3.4px;">Which northern city was captured by English rebels and Danish allies in 1069, slaughtering its Norman garrison?</li><li style="margin-bottom: 3.4px;">Which 3rd-century Roman Saxon Shore fort was adapted by Norman engineers to construct a stone castle keep?</li><li style="margin-bottom: 3.4px;">At which festive court did King William commission the great Domesday survey?</li><li style="margin-bottom: 0px;">To roughly how many Norman tenants-in-chief was confiscated Anglo-Saxon land redistributed?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 8.1px 12px;">
+        <div class="quiz-card" style="padding: 8.4px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.02pt;"><span class="quiz-e-pill">E3</span> Enquiry 03: Crown vs Church: Henry II &amp; Thomas Becket</span>
+            <span class="quiz-card-tt" style="font-size: 9.08pt;"><span class="quiz-e-pill">E3</span> Enquiry 03: Crown vs Church: Henry II &amp; Thomas Becket</span>
             <span class="quiz-card-loc">Page 5 · Stages 1–5</span>
           </div>
-          <ol class="quiz-ol" start="11" style="font-size: 9.75pt; line-height: 1.39;">
-            <li style="margin-bottom: 3.2px;">What government post did Thomas Becket hold before being appointed Archbishop of Canterbury?</li><li style="margin-bottom: 3.2px;">In what year did young King Henry II appoint his close friend Thomas Becket as Chancellor of England?</li><li style="margin-bottom: 3.2px;">Whose death in 1161 created the vacancy that allowed Henry II to appoint Becket as Archbishop of Canterbury?</li><li style="margin-bottom: 3.2px;">Why did Thomas Becket's appointment in 1162 backfire on King Henry II?</li><li style="margin-bottom: 0px;">What garment did Thomas Becket secretly wear beneath his archbishop's vestments to show strict religious devotion?</li>
+          <ol class="quiz-ol" start="11" style="font-size: 9.9pt; line-height: 1.4;">
+            <li style="margin-bottom: 3.4px;">What government post did Thomas Becket hold before being appointed Archbishop of Canterbury?</li><li style="margin-bottom: 3.4px;">Why did Thomas Becket's appointment in 1162 backfire on King Henry II?</li><li style="margin-bottom: 3.4px;">What legal code governed the Catholic Church courts in medieval England?</li><li style="margin-bottom: 3.4px;">To which country did Thomas Becket flee into exile for six years?</li><li style="margin-bottom: 0px;">How quickly was Thomas Becket canonised as a saint by Pope Alexander III?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 8.1px 12px;">
+        <div class="quiz-card" style="padding: 8.4px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.02pt;"><span class="quiz-e-pill">E4</span> Enquiry 04: King John &amp; Magna Carta</span>
+            <span class="quiz-card-tt" style="font-size: 9.08pt;"><span class="quiz-e-pill">E4</span> Enquiry 04: King John &amp; Magna Carta</span>
             <span class="quiz-card-loc">Page 6 · Stages 1–5</span>
           </div>
-          <ol class="quiz-ol" start="16" style="font-size: 9.75pt; line-height: 1.39;">
-            <li style="margin-bottom: 3.2px;">In what year did King John inherit the throne of England following the death of Richard the Lionheart?</li><li style="margin-bottom: 3.2px;">How did losing lands in France directly trigger King John's quarrel with English barons?</li><li style="margin-bottom: 3.2px;">Which King of France outmanoeuvred King John and captured Normandy in 1204?</li><li style="margin-bottom: 3.2px;">Why did King John push royal feudal taxation to breaking point over the decade after 1204?</li><li style="margin-bottom: 0px;">What derogatory nickname was given to King John by his barons after losing his French lands?</li>
+          <ol class="quiz-ol" start="16" style="font-size: 9.9pt; line-height: 1.4;">
+            <li style="margin-bottom: 3.4px;">In what year did King John inherit the throne of England following the death of Richard the Lionheart?</li><li style="margin-bottom: 3.4px;">Whom did Pope Innocent III appoint as Archbishop of Canterbury, provoking a bitter feud with King John?</li><li style="margin-bottom: 3.4px;">How did defeat at Bouvines in 1214 lead straight to the sealing of Magna Carta?</li><li style="margin-bottom: 3.4px;">What foundational principle of English common law was established by Clause 39 of Magna Carta?</li><li style="margin-bottom: 0px;">Which Pope annulled Magna Carta shortly after it was signed, declaring it null and void?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 8.1px 12px;">
+        <div class="quiz-card" style="padding: 8.4px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.02pt;"><span class="quiz-e-pill">E5</span> Enquiry 05: The Black Death &amp; The Peasants’ Revolt</span>
+            <span class="quiz-card-tt" style="font-size: 9.08pt;"><span class="quiz-e-pill">E5</span> Enquiry 05: The Black Death &amp; The Peasants’ Revolt</span>
             <span class="quiz-card-loc">Page 7 · Stages 1–5</span>
           </div>
-          <ol class="quiz-ol" start="21" style="font-size: 9.75pt; line-height: 1.39;">
-            <li style="margin-bottom: 3.2px;">In what year did the Black Death arrive in England aboard a ship from Gascony?</li><li style="margin-bottom: 3.2px;">At which Dorset port did the ship carrying the Black Death first dock in England?</li><li style="margin-bottom: 3.2px;">What visible physical symptom gave the bubonic plague its distinctive name?</li><li style="margin-bottom: 3.2px;">Within how many days did Black Death victims typically die after developing agonising buboes and acute fever?</li><li style="margin-bottom: 0px;">What proportion of England's entire population is estimated to have perished during the Black Death by 1350?</li>
+          <ol class="quiz-ol" start="21" style="font-size: 9.9pt; line-height: 1.4;">
+            <li style="margin-bottom: 3.4px;">In what year did the Black Death arrive in England aboard a ship from Gascony?</li><li style="margin-bottom: 3.4px;">What proportion of England's entire population is estimated to have perished during the Black Death by 1350?</li><li style="margin-bottom: 3.4px;">What parliamentary law was passed in 1351 to freeze wages and prevent peasants from changing employers?</li><li style="margin-bottom: 3.4px;">What form of taxation provoked the outbreak of the Peasants' Revolt in 1381?</li><li style="margin-bottom: 0px;">Approximately how many armed peasants marched on London in June 1381?</li>
           </ol>
         </div>
       </div>

@@ -293,6 +293,7 @@ function cleanPlainGcse(txt) {
     .replace(/\(Regnans in Excelsis\)/gi, '')
     .replace(/Called Regnans in Excelsis,\s*/gi, 'This 1570 Papal Bull ')
     .replace(/Pope Pius V&rsquo;s <i>Regnans in Excelsis<\/i>/gi, 'Pope Pius V&rsquo;s 1570 Papal Bull')
+    .replace(/\btoward\b/g, 'towards').replace(/\bToward\b/g, 'Towards')
     .replace(/\bRegnans in Excelsis\b/gi, '1570 Papal Bull')
     .replace(/\s{2,}/g, ' ')
     .trim();
@@ -663,7 +664,8 @@ async function renderSourceBand(src, chNum, sourceQNum = 1, compactBand = false)
     const colW = meta.ratio >= 1.2 ? 255 : (meta.ratio >= 0.9 ? 205 : (meta.ratio >= 0.6 ? 168 : 138));
     const cap = cleanInlinePdFromCaption(src.caption || '');
     const isLaterPainting = /1796|de Loutherbourg|later historical/i.test(`${titleClean} ${cap}`);
-    const kickerSub = isLaterPainting ? 'Later Historical Painting (1796)' : 'Contemporary Visual Record';
+    const isEarly1608 = /1608|published 1608/i.test(`${titleClean} ${cap}`);
+    const kickerSub = isLaterPainting ? 'Later Historical Painting (1796)' : (isEarly1608 ? 'Early Visual Record (1608)' : 'Contemporary Visual Record');
     return `
     <section class="source-band ${compactBand ? 'sb-compact' : ''}" data-source-letter="${esc(letter)}" data-chapter="${chNum}" style="grid-template-columns:${colW}px 1fr;">
       <img src="${uri}" alt="${esc(src.image_alt || titleClean)}" />
@@ -936,7 +938,7 @@ async function renderFrontMatter() {
     </div>
     <div class="tl-track tl-tight">${renderTl(tlRight, 'tl-kt23')}</div>
     <div class="tl-anchor-band">
-      <div class="tl-ab-title">15-Date Exam Memory Strip (1569&ndash;1588)</div>
+      <div class="tl-ab-title">11-Date Exam Memory Strip (1569&ndash;1588)</div>
       <div class="tl-ab-chips">${EEE_ANCHOR_DATES.slice(4).map(([d, l]) => `<span><b>${esc(d)}</b> ${esc(l)}</span>`).join('')}</div>
     </div>
     <div class="tl-seq-note"><strong>Quick Sequence Check:</strong> Put these in order in your head &mdash; (a) <em>Ridolfi Plot</em> &bull; (b) <em>Treaty of Nonsuch</em> &bull; (c) <em>Papal Bull</em> &bull; (d) <em>Drake raids Cadiz</em> &bull; (e) <em>Vagabonds Act</em>. <span class="tl-ans">Order: c (1570) &rarr; a (1571) &rarr; e (1572) &rarr; b (1585) &rarr; d (1587).</span></div>
@@ -1241,7 +1243,7 @@ async function renderChapterPages(lesson, chNum, mPage) {
           <div class="ch-opener-top">
             <div>
               <div class="ch-kicker">Key Topic ${ktNum} &middot; Chapter ${chNum} &middot; ${esc(chCfg.yearTag)}</div>
-              <h1 class="ch-title">${esc(cleanTitle)}</h1>
+              <h1 class="ch-title">${esc(cleanTitle).replace(/(\d{4}[–-]\d{2,4})/g, '<span style="white-space:nowrap">$1</span>')}</h1>
             </div>
             <div class="qr-margin">
               ${qrSvg}
@@ -1921,7 +1923,7 @@ function renderProvenanceAndHubAndBackCover(hubQr, schoolsQr, lookInsideUris) {
           </figure>
           <figure class="bc-peek">
             <img src="${lookInsideUris.atlas}" alt="Sample full-colour engraved Spanish Armada atlas" />
-            <figcaption><strong>3 Full-Colour Engraved Atlases</strong><span>Real-DEM maps with exam tips</span></figcaption>
+            <figcaption><strong>4 Full-Colour Engraved Atlases</strong><span>Real-DEM maps with exam tips</span></figcaption>
           </figure>
           <figure class="bc-peek">
             <img src="${lookInsideUris.workshop}" alt="Sample margin-annotated Exam Workshop page" />
@@ -2286,7 +2288,7 @@ ${IS_LETTER ? `
             </figure>
             <figure class="bk-peek">
               <img src="${lookInsideUris.atlas}" alt="Sample full-colour engraved Spanish Armada atlas" />
-              <figcaption><strong>3 Full-Colour Engraved Atlases</strong><span>Real-DEM maps with exam tips</span></figcaption>
+              <figcaption><strong>4 Full-Colour Engraved Atlases</strong><span>Real-DEM maps with exam tips</span></figcaption>
             </figure>
             <figure class="bk-peek">
               <img src="${lookInsideUris.workshop}" alt="Sample margin-annotated Exam Workshop page" />
@@ -3512,7 +3514,7 @@ async function main() {
           }).join('');
           const srcHtml = printedSrcs.map((s, si) => `<div class="ak-item"><strong>Source Q${si + 1}:</strong> ${esc(stripTags(s.model_answer || s.answer || ''))}</div>`).join('');
           const frHtml = fr.map((q, qi) => `<div class="ak-item"><strong>${qi + 1}.</strong> ${esc(stripTags(q.answer || q.a))}</div>`).join('');
-          return `<div><div class="ak-col-head"><span>Ch ${chNum}</span> ${esc(cleanTrim(title, 44))}</div><div class="ak-sub">Stage Questions (Q1&ndash;Q5)</div>${stHtml}<div class="ak-sub">Source Questions (${printedSrcs.length > 1 ? 'Source Q1 &amp; Q2' : 'Source Q1'})</div>${srcHtml}<div class="ak-sub">Fast Recall (Page ${chapterStartPage(chNum) + 3})</div><div class="ak-fr-grid">${frHtml}</div></div>`;
+          return `<div><div class="ak-col-head"><span>Ch ${chNum}</span> ${esc(title.length <= 58 ? title : cleanTrim(title, 58).replace(/\s*&amp;…$|\s*&…$/, '…'))}</div><div class="ak-sub">Stage Questions (Q1&ndash;Q5)</div>${stHtml}<div class="ak-sub">Source Questions (${printedSrcs.length > 1 ? 'Source Q1 &amp; Q2' : 'Source Q1'})</div>${srcHtml}<div class="ak-sub">Fast Recall (Page ${chapterStartPage(chNum) + 3})</div><div class="ak-fr-grid">${frHtml}</div></div>`;
         };
         return `<section class="page ${c.sideCls} interior-page ${cls}" data-page="${pg}" data-kind="answer-key-${pg}">${c.hdr}<div class="page-body" style="flex:1;">${pIdx === 0 ? `<div class="fm-title-block" style="margin-bottom:9px;"><div class="fm-eyebrow">Back-of-Book Answer Key &middot; All 12 Chapters</div><h2 class="fm-title">Q1&ndash;Q5, Source &amp; Fast Recall Answers</h2></div>` : `<div class="gl-cont-title">Answer Key &middot; <span>Chapters ${chA} &amp; ${chB}</span></div>`}<div class="ak-two-col">${col(chA)}${col(chB)}</div><div class="ak-footer-tip"><strong>How to Self-Mark:</strong> Tick every accurate fact, name, or date you recalled in your exercise book. Highlight anything missed and re-read the matching <strong>Q1&ndash;Q5</strong> or <strong>Source Q1/Q2</strong> stage before your next mock.</div></div>${c.ftr}</section>`;
       };

@@ -807,7 +807,7 @@ module.exports = {
           date: '9–10 NOV 1938',
           title: 'Kristallnacht (The Night of Broken Glass)',
           tag: 'Key Topic 4.4',
-          text: 'Following the assassination of diplomat Ernst vom Rath in Paris, Goebbels unleashes nationwide anti-Jewish pogroms. SA and SS mobs burn over 1,000 synagogues, destroy 7,500 Jewish businesses, murder 91 Jews, and send 30,000 Jewish men to concentration camps.',
+          text: 'Following the assassination of diplomat Ernst vom Rath in Paris, Goebbels unleashes nationwide anti-Jewish pogroms. SA and SS mobs burn 191+ synagogues (over 1,000 damaged), destroy 7,500 Jewish businesses, murder 91 Jews, and send 30,000 Jewish men to concentration camps.',
         },
         {
           date: '1 SEP 1939',

@@ -51,7 +51,7 @@ const WEIMAR_ENQUIRY_CONFIGS = {
           "focusClue": "Why did moderate Social Democrats rush to proclaim a republic before Communists did?"
         },
         {
-          "dates": "11 Nov 1918",
+          "dates": "10 Nov 1918",
           "title": "The Armistice & Council of People's Representatives",
           "bullets": [
             "Compiègne armistice signed",
@@ -951,7 +951,7 @@ const WEIMAR_ENQUIRY_CONFIGS = {
         "Economic recovery and Nazi social policies"
       ],
       "connectives": "One main reason was that... &bull; For example, ... &bull; This was important because... &bull; Therefore, this led to... &bull; Another key factor was... &bull; Consequently, this meant that...",
-      "wordBank": "Conformity &bull; Gestapo fear &bull; KPD/SPD underground &bull; Rote Kapelle &bull; Edelweiss Pirates &bull; Swing Youth &bull; American jazz &bull; Martin Niemöller &bull; Dietrich Bonhoeffer &bull; Bishop Galen &bull; With Burning Concern (1937)",
+      "wordBank": "Conformity &bull; Gestapo fear &bull; KPD/SPD underground &bull; SOPADE &bull; Edelweiss Pirates &bull; Swing Youth &bull; American jazz &bull; Martin Niemöller &bull; Dietrich Bonhoeffer &bull; Bishop Galen &bull; With Burning Concern (1937)",
       "timelineMission": "Turn to Pages 2–3 and branch out the 1933–39 Church Resistance and Conformity & Youth Opposition (Edelweiss Pirates & Swing Youth) nodes using key terms from your lesson notes.",
       "leftPageQuip": "The Edelweiss Pirates beat up Hitler Youth patrols and sang anti-Nazi songs; in Cologne, twelve were publicly hanged in 1944.",
       "rightPageQuip": "The Swing Youth danced to banned American jazz in secret basements, mocking Aryan militarism with long hair and English coats.",
@@ -973,7 +973,7 @@ const WEIMAR_ENQUIRY_CONFIGS = {
           "title": "Left-Wing Underground Workers' Resistance",
           "bullets": [
             "KPD and SPD underground cells",
-            "Rote Kapelle courier networks",
+            "SOPADE exile networks",
             "Factory sabotage & illegal leaflets"
           ],
           "focusClue": "How did outlawed Communist and Socialist cells maintain clandestine resistance?"
@@ -1037,7 +1037,7 @@ const WEIMAR_ENQUIRY_CONFIGS = {
         "The demands of the rearmament economy after 1937"
       ],
       "connectives": "One main reason was that... &bull; For example, ... &bull; This was important because... &bull; Therefore, this led to... &bull; Another key factor was... &bull; Consequently, this meant that...",
-      "wordBank": "Kinder, Küche, Kirche &bull; Law for Encouragement of Marriage (1933) &bull; Marriage loans &bull; Mother’s Cross (Bronze, Silver, Gold) &bull; Lebensborn &bull; Sterilisation law &bull; Duty Year &bull; Four-Year Plan &bull; Armaments industry &bull; Female conscription",
+      "wordBank": "Kinder, Küche, Kirche &bull; Law for Encouragement of Marriage (1933) &bull; Marriage loans &bull; Mother’s Cross (Bronze, Silver, Gold) &bull; Lebensborn &bull; Sterilisation law &bull; Duty Year &bull; Four-Year Plan &bull; Armaments industry &bull; DFW (German Women’s Enterprise)",
       "timelineMission": "Turn to Pages 2–3 and branch out the 1933–39 Nazi Policies Towards Women node (Marriage Loans, Mother's Cross, Lebensborn & Labour) using key terms from your lesson notes.",
       "leftPageQuip": "The Mother's Cross: Bronze for four children, silver for six, gold for eight. Hitler Youth were ordered to salute gold medalists in the street.",
       "rightPageQuip": "1933: Women were banned from professional jobs; by 1939, Goering was begging women to work in munitions factories.",

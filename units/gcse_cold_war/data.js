@@ -3622,7 +3622,7 @@ export default {
         "lesson_1_3"
       ],
       "prefix": "KT1",
-      "title": "KT 1.3: The Berlin Crisis (1948–49), NATO, Arms Race & Warsaw Pact",
+      "title": "KT 1.3: The Berlin Crisis (1948–55), NATO, Arms Race & Warsaw Pact",
       "enquiry": "How did the 1948–49 Berlin Crisis divide Germany and create rival military alliances?",
       "enquiryQuestion": "How did the 1948–49 Berlin Crisis divide Germany and create rival military alliances?",
       "specification_anchor": "Key topic 1.2 & 1.3: Berlin division into zones; the Berlin Crisis (blockade and airlift) of 1948–49 and its impact; formation of FRG and GDR; formation of NATO (1949), the arms race, and the Warsaw Pact (1955).",
@@ -4203,7 +4203,7 @@ export default {
           {
             "stage": 2,
             "question": "Where did Winston Churchill deliver his famous \"Iron Curtain\" speech on 5 March 1946?",
-            "answer": "Fulton, Missouri (USA)",
+            "answer": "Fulton, Missouri, USA",
             "explanation": "Churchill spoke at Westminster College in Fulton, Missouri with President Harry S. Truman seated on the platform."
           },
           {
@@ -7478,14 +7478,14 @@ export default {
           {
             "stage": 4,
             "question": "What was the primary strategic reason President Eisenhower refused to send US or NATO military forces to Hungary?",
-            "answer": "Eisenhower dared not send troops inside a Warsaw Pact state and start nuclear war",
+            "answer": "Sending troops into a Warsaw Pact state risked triggering nuclear war",
             "explanation": "With both superpowers armed with hydrogen bombs, Eisenhower refused to risk World War Three inside the Warsaw Pact."
           },
           {
             "stage": 5,
             "question": "Which loyal pro-Soviet leader did Khrushchev install to replace Imre Nagy in November 1956?",
             "answer": "János Kádár",
-            "explanation": "János Kádár restored strict Communist Party rule, kept Hungary inside the Warsaw Pact, and oversaw 35,000 arrests."
+            "explanation": "Khrushchev installed János Kádár to replace Imre Nagy in November 1956, restoring strict pro-Soviet Communist rule and keeping Hungary inside the Warsaw Pact."
           },
           {
             "stage": 3,
@@ -9163,7 +9163,7 @@ export default {
           {
             "stage": 3,
             "question": "Which April 1961 US setback in Cuba led Khrushchev to think he could bully Kennedy at Vienna?",
-            "answer": "The April Bay of Pigs fiasco in Cuba",
+            "answer": "The failed Bay of Pigs invasion",
             "explanation": "Kennedy’s refusal to send US combat troops to rescue Brigade 2506 at the Bay of Pigs convinced Khrushchev the young president lacked resolve."
           },
           {
@@ -10722,7 +10722,7 @@ export default {
           {
             "stage": 2,
             "question": "What ideological declaration did Fidel Castro make in December 1961 following the Bay of Pigs invasion?",
-            "answer": "Declared Cuba Communist (Marxist-Leninist)",
+            "answer": "Declared Cuba a Communist Marxist-Leninist state",
             "explanation": "Convinced Washington would invade again with regular US troops, Castro declared himself a Marxist-Leninist in December 1961 and sought Soviet protection."
           },
           {
@@ -14181,7 +14181,7 @@ export default {
           {
             "stage": 2,
             "question": "How did ordinary Czechoslovaks respond to Dubček’s call for peaceful passive resistance in August 1968?",
-            "answer": "Painting out road signs, spinning arrows back toward Moscow, and running secret radio",
+            "answer": "Painting out road signs, turning arrows toward Moscow, and running secret radio",
             "explanation": "Citizens removed or repainted road signs to confuse tank columns, argued with soldiers in Russian, and broadcast from hidden studios."
           },
           {
@@ -15745,7 +15745,7 @@ export default {
           {
             "stage": 1,
             "question": "Which strategic fear since the 1962 Cuban Missile Crisis pushed both superpowers toward Détente in the early 1970s?",
-            "answer": "Mutually Assured Destruction (MAD)",
+            "answer": "Mutually Assured Destruction",
             "explanation": "Since the 1962 Cuban crisis, both superpowers dreaded Mutually Assured Destruction (MAD), alongside soaring defence costs and Soviet need for Western grain and technology."
           },
           {
@@ -18903,7 +18903,7 @@ export default {
           {
             "stage": 2,
             "question": "Which April 1986 catastrophe in Ukraine exposed Soviet technological decay and official state cover-ups?",
-            "answer": "The April 1986 Chernobyl nuclear blast",
+            "answer": "The Chernobyl nuclear plant explosion",
             "explanation": "The explosion at the Chernobyl nuclear plant in April 1986 spread radiation across Europe and reinforced Gorbachev’s case for openness."
           },
           {

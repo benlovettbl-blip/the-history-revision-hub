@@ -130,7 +130,7 @@ const FBE_CONFIG = {
   backCover: {
     yearLabel: 'KEY STAGE 3 DEPTH STUDY • 1600–1838',
     anchorDates: [
-      { date: '1600 & 1757', event: 'East India Company Royal Charter; Clive & Mir Jafar seize Bengal at Plassey' },
+      { date: '1600–1770', event: 'East India Company Royal Charter; Clive & Mir Jafar seize Bengal at Plassey' },
       { date: '1739 & 1783', event: 'Queen Nanny’s Maroon Peace Treaty in Jamaica; 1783 Zong insurance appeal' },
       { date: '1765–1776', event: 'Stamp Act crisis, Boston Tea Party & US Declaration of Independence' },
       { date: '1781–1783', event: 'Siege of Yorktown, Treaty of Paris & Book of Negroes Black Loyalist exodus' },

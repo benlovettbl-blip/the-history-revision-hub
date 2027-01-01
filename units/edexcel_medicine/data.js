@@ -2592,7 +2592,7 @@ export default {
             "tier": "schema",
             "question": "How did medieval Christian beliefs about sin justify isolating people with disfiguring skin sores?",
             "answer": "Neighbours blamed sores on internal corruption, so priests declared sufferers legally dead",
-            "explanation": "Fusing physical disease with moral guilt led communities to treat leprosy as visible proof of sin, enforcing burial-style separation rites and exile to Lazar houses."
+            "explanation": "Guided by Christian beliefs about sin, neighbours blamed leprosy sores on sinful living, so priests declared sufferers legally dead and exiled them to Lazar houses."
           },
           {
             "stage": 5,
@@ -4454,7 +4454,7 @@ export default {
           {
             "stage": 4,
             "question": "What pear-shaped glass flask resembling a bladder was the medieval physician's primary diagnostic tool?",
-            "answer": "A matula (uroscopy urine flask)",
+            "answer": "A clear glass matula",
             "explanation": "Physicians held the glass matula up to the light to inspect a patient's urine without touching the patient."
           },
           {
@@ -9341,17 +9341,18 @@ export default {
         },
         {
           "stage": 1,
-          "question": "Which microscopic bacterium actually caused the 1348 Black Death pandemic?",
-          "q": "Which microscopic bacterium actually caused the 1348 Black Death pandemic?",
+          "question": "What living creatures aboard trading ships carried the 1348 plague ashore at Melcombe Regis?",
+          "q": "What living creatures aboard trading ships carried the 1348 plague ashore at Melcombe Regis?",
           "options": [
-            "Vibrio cholerae",
-            "Mycobacterium tuberculosis",
-            "Bartonella quintana",
-            "Yersinia pestis"
+            "Black rats and infected fleas",
+            "Stray hounds and sheep ticks",
+            "River eels and marsh mosquitoes",
+            "Domestic oxen and barn mites"
           ],
-          "answer": "Yersinia pestis",
-          "a": "Yersinia pestis",
-          "explanation": "Unseen by medieval people, the bacterium Yersinia pestis lived in black rats and spread via rat fleas."
+          "answer": "Black rats and infected fleas",
+          "a": "Black rats and infected fleas",
+          "explanation": "Unseen by medieval people, the bacterium Yersinia pestis lived in black rats and spread via rat fleas.",
+          "correct": 0
         },
         {
           "stage": 1,
@@ -10147,7 +10148,7 @@ export default {
             "tier": "schema",
             "question": "How did massive plague death tolls transform surviving peasants' bargaining power after 1349?",
             "answer": "Acute worker shortages let surviving peasants demand higher pay and leave",
-            "explanation": "Killing between one-third and one-half of England's population left manors short of workers, driving wage demands that Parliament tried to cap in 1351."
+            "explanation": "Massive plague deaths after 1349 created acute worker shortages, giving surviving peasants the bargaining power to demand higher pay and leave."
           }
         ]
       },
@@ -13833,7 +13834,7 @@ export default {
           {
             "stage": 2,
             "question": "Which imported South American remedy did Sydenham popularise as a specific cure for malaria (ague)?",
-            "answer": "Cinchona bark (quinine)",
+            "answer": "Cinchona bark",
             "explanation": "Sydenham championed South American cinchona bark (containing quinine) because bedside results proved it broke malarial fevers."
           },
           {
@@ -17616,7 +17617,7 @@ export default {
           {
             "stage": 3,
             "question": "What public experiment on a living human arm did Harvey use to demonstrate arterial and venous blood flow?",
-            "answer": "The forearm tight-ligature (tourniquet) test",
+            "answer": "The tight forearm ligature and tourniquet test",
             "explanation": "Using a cord tied around a volunteer's upper arm, Harvey demonstrated arterial inflow and one-way venous return."
           },
           {
@@ -19563,7 +19564,7 @@ export default {
           {
             "stage": 3,
             "question": "Who guarded nailed-shut plague houses in 1665 to stop trapped families from escaping?",
-            "answer": "Armed watchmen guarding doors day and night",
+            "answer": "Armed parish watchmen day and night",
             "explanation": "Armed parish watchmen stood guard outside locked plague houses, trapping healthy relatives inside with the dying."
           },
           {
@@ -23287,6 +23288,12 @@ export default {
             "explanation": "Edward Jenner noticed dairymaids who caught harmless cowpox from cattle never developed deadly smallpox during local outbreaks."
           },
           {
+            "stage": 2,
+            "question": "Who was the healthy eight-year-old boy vaccinated by Edward Jenner in May 1796?",
+            "answer": "James Phipps",
+            "explanation": "Gardener's son James Phipps received cowpox pus and later showed complete immunity when exposed to live smallpox."
+          },
+          {
             "stage": 4,
             "question": "How much public money in total did Parliament grant Edward Jenner in 1802 and 1807?",
             "answer": "£30,000",
@@ -23307,7 +23314,7 @@ export default {
           {
             "stage": 5,
             "question": "Which landmark statute made smallpox vaccination compulsory for all British infants within three months of birth?",
-            "answer": "The Compulsory Vaccination Act (1853)",
+            "answer": "The 1853 Compulsory Vaccination Act",
             "explanation": "The 1853 Compulsory Vaccination Act mandated infant vaccination within three months, backed by legal fines."
           },
           {
@@ -23327,12 +23334,6 @@ export default {
             "question": "Why did Edward Jenner face fierce opposition from inoculators and the Royal Society after 1796?",
             "answer": "Jenner could not explain vaccination, and inoculators feared losing money.",
             "explanation": "Many critics rejected vaccination because Jenner lacked a germ explanation and private inoculators stood to lose profitable fees."
-          },
-          {
-            "stage": 5,
-            "question": "Why did working-class parents and the Anti-Vaccination League resist the 1853 compulsory law?",
-            "answer": "They saw fines and forced jabs as state bullying over family choices",
-            "explanation": "Resisters condemned mandatory infant vaccination and fines as an unjust state intrusion into family liberty."
           },
           {
             "stage": 5,
@@ -25166,7 +25167,7 @@ export default {
           {
             "stage": 1,
             "question": "Why did deadly fevers and infections spread so quickly inside early Victorian hospital wards?",
-            "answer": "Ward doctors moved from dead bodies to patients in blood-stiff coats without washing hands",
+            "answer": "Doctors moved from corpses to living patients in unwashed, blood-stiff coats",
             "explanation": "Overcrowded septic wards and unwashed bedding spread fatal erysipelas and pyaemia among pauper patients."
           },
           {
@@ -32531,7 +32532,7 @@ export default {
         "caption": "Uniformed nurses tending a ward at St Bartholomew’s Hospital, London (c. 1908), one of Britain’s voluntary hospitals later brought into the free National Health Service in July 1948."
       },
       "banner_position": "center 44%",
-      "title": "KT4.3: The Search for Magic Bullets, High-Tech Treatments & The Birth of the NHS (1909–1948)",
+      "title": "KT4.3: The Search for Magic Bullets, High-Tech Treatments & The Birth of the NHS (c.1906–Present)",
       "specification_anchor": "Advances in medicines: magic bullets (Salvarsan 606, Prontosil); high-tech medical and surgical treatments; public health: the National Health Service (1948).",
       "enquiry_question": "How did synthetic magic bullets and the foundation of the NHS dismantle medical inequality in Britain?",
       "living_timeline_mission": "Turn to Pages 2–3 (Key Topic 4.3). In the drawing box, sketch Paul Ehrlich’s Salvarsan 606 laboratory vial and the 1948 NHS leaflet. Annotate how free healthcare at the point of delivery transformed the nation!",
@@ -33422,7 +33423,7 @@ export default {
             "tier": "schema",
             "question": "Why did rising life expectancy shift Whitehall's health strategy toward taxes and public bans?",
             "answer": "Longer lives brought chronic sickness draining NHS wards unless stopped early",
-            "explanation": "Defeating infectious killers left an older population prone to heart disease, stroke, and cancer, making state prevention vital to protect NHS budgets."
+            "explanation": "Rising life expectancy created chronic illnesses that strained NHS wards, pushing Whitehall toward taxes and public bans to prevent sickness early."
           }
         ]
       },
@@ -35791,17 +35792,18 @@ export default {
             2
           ],
           "tier": "schema",
-          "question": "Why did ten years pass before mould broth became a usable clinical injection?",
-          "q": "Why did ten years pass before mould broth became a usable clinical injection?",
+          "question": "Which modern hospital superbug evolved resistance to antibiotics after decades of overuse?",
+          "q": "Which modern hospital superbug evolved resistance to antibiotics after decades of overuse?",
           "options": [
-            "Crude juice stayed weak until Oxford chemists freeze-dried it into lasting powder",
-            "Alexander Fleming hid his 1928 culture dish until American Rockefeller grants funded London trials",
-            "Carbolic acid destroyed staphylococcus halos whenever St Mary's bacteriologists brewed mould inside churns",
-            "Early mouse trials in 1929 failed because crude liquid killed white blood cells quickly"
+            "MRSA (resistant staph bacteria)",
+            "Smallpox (Variola major virus)",
+            "Polio (enterovirus infection)",
+            "Cholera (Vibrio water bacteria)"
           ],
-          "answer": "Crude juice stayed weak until Oxford chemists freeze-dried it into lasting powder",
-          "a": "Crude juice stayed weak until Oxford chemists freeze-dried it into lasting powder",
-          "explanation": "Fleming lacked the chemical expertise to extract stable active antibiotic, so penicillin stayed a lab curiosity until Florey, Chain, and Heatley purified it."
+          "answer": "MRSA (resistant staph bacteria)",
+          "a": "MRSA (resistant staph bacteria)",
+          "explanation": "Fleming lacked the chemical expertise to extract stable active antibiotic, so penicillin stayed a lab curiosity until Florey, Chain, and Heatley purified it.",
+          "correct": 0
         },
         {
           "stage": 2,
@@ -37616,17 +37618,18 @@ export default {
             2
           ],
           "tier": "schema",
-          "question": "Why do patients often miss curable early lung tumours until scans detect silent nodules?",
-          "q": "Why do patients often miss curable early lung tumours until scans detect silent nodules?",
+          "question": "Which 2007 law in England banned smoking inside enclosed public places and workplaces?",
+          "q": "Which 2007 law in England banned smoking inside enclosed public places and workplaces?",
           "options": [
-            "Early coughs felt mild until cancer spread to lymph glands and other organs",
-            "Flat chest X-rays show harmless coughs brightly while hiding coughed blood behind ribcages",
-            "Family GPs forbid smokers from taking tissue biopsies until Stage 3 fatigue begins",
-            "Fast-dividing cells absorb radioactive sugar cleanly without causing any breathlessness or fatigue"
+            "Health Act 2006 (public ban)",
+            "Clean Air Act 1956 (smog law)",
+            "NHS Act 1946 (hospital plan)",
+            "Public Health Act 1875 (sewers)"
           ],
-          "answer": "Early coughs felt mild until cancer spread to lymph glands and other organs",
-          "a": "Early coughs felt mild until cancer spread to lymph glands and other organs",
-          "explanation": "Symptom-free growth inside pain-insensitive lung tissue delays GP visits until spread makes curative surgery impossible, making CT screening vital."
+          "answer": "Health Act 2006 (public ban)",
+          "a": "Health Act 2006 (public ban)",
+          "explanation": "Symptom-free growth inside pain-insensitive lung tissue delays GP visits until spread makes curative surgery impossible, making CT screening vital.",
+          "correct": 0
         },
         {
           "stage": 1,
@@ -40424,7 +40427,7 @@ export default {
           {
             "stage": 2,
             "question": "How were British trenches organised in depth across the Western Front?",
-            "answer": "In three parallel lines—frontline, support, and reserve—linked by communication trenches",
+            "answer": "In frontline, support, and reserve lines linked by communication trenches",
             "explanation": "British defensive sectors organised parallel frontline, support, and reserve lines linked by narrow communication trenches."
           },
           {
@@ -40436,7 +40439,7 @@ export default {
           {
             "stage": 2,
             "question": "Why did British commanders position support and reserve lines behind the frontline trench?",
-            "answer": "So relief troops could wait in support and reserve dugouts near the front line",
+            "answer": "To keep relief troops ready in dugouts near the front line",
             "explanation": "Three parallel lines kept relief troops close enough in support and reserve dugouts to back up the front line."
           },
           {
@@ -41170,7 +41173,7 @@ export default {
         {
           "step": 5,
           "title": "Shell Shock, NYDN & Psychological Trauma",
-          "heading": "How did army responses to shell shock shift toward Craiglockhart care?",
+          "heading": "How did army responses to shell shock shift towards Craiglockhart care?",
           "bullets": [
             "Shell shock trauma",
             "Tremors, paralysis & mutism",
@@ -41193,8 +41196,8 @@ export default {
           ],
           "model_sentence": "Prolonged bombardment produced acute <strong>Shell shock trauma</strong>, displaying severe <strong>Tremors, paralysis & mutism</strong>, eventually treated through <strong>Craiglockhart psychiatric care</strong>.",
           "date": "Shell Shock (NYDN)",
-          "question": "How did army responses to shell shock shift toward Craiglockhart care?",
-          "questionHeading": "How did army responses to shell shock shift toward Craiglockhart care?",
+          "question": "How did army responses to shell shock shift towards Craiglockhart care?",
+          "questionHeading": "How did army responses to shell shock shift towards Craiglockhart care?",
           "para_ref": "[5.1–5.2]",
           "paraRef": "[5.1–5.2]",
           "prose_hash": "c3b9004bff",
@@ -41276,7 +41279,7 @@ export default {
             "trigger": "Unrelenting high-explosive artillery bombardments caused severe psychiatric trauma: uncontrollable tremors, amnesia, mutism, and catatonic paralysis, termed \"shell shock\" by Charles Myers in 1915.",
             "desc": "Unrelenting high-explosive artillery bombardments caused severe psychiatric trauma: uncontrollable tremors, amnesia, mutism, and catatonic paralysis, termed \"shell shock\" by Charles Myers in 1915.",
             "connective": "Initially punished as cowardice or malingering, the Army eventually classified cases as \"Not Yet Diagnosed, Nervous\" (NYDN), establishing forward rest centres and specialised psychiatric recovery hospitals.",
-            "question": "How did army responses to shell shock shift toward Craiglockhart care?",
+            "question": "How did army responses to shell shock shift towards Craiglockhart care?",
             "prose_hash": "c3b9004bff",
             "theme": "Shell Shock (NYDN)",
             "dates": "Shell Shock (NYDN)"
@@ -42737,7 +42740,7 @@ export default {
           "type": "written",
           "title": "Source C: From an Account by an RAMC Medical Officer of the First Chlorine Gas Attack at Second Ypres (22 April 1915)",
           "citation": "British Medical Journal / Wellcome Collection (Public Domain).",
-          "content": "At 5 p.m. a strange, greenish-yellow vapour was seen creeping toward the Allied trenches from the German lines near Langemarck. Carried on a gentle breeze, it settled into every hollow and trench bay. Within minutes, hundreds of French and Algerian soldiers staggered through our lines coughing violently, clutching their throats and tearing open their tunics in agony. Men collapsed on the roads in convulsions, their faces turning an ashen slate-blue (cyanosis) as their lungs rapidly filled with fluid.\nWe had no anti-gas respirators of any kind. Medical officers desperately ordered men to tie handkerchiefs or flannel soaked in urine or bicarbonate of soda solution across their mouths and noses to neutralise the gas, but dozens suffocated in our dressing stations before dawn.",
+          "content": "At 5 p.m. a strange, greenish-yellow vapour was seen creeping towards the Allied trenches from the German lines near Langemarck. Carried on a gentle breeze, it settled into every hollow and trench bay. Within minutes, hundreds of French and Algerian soldiers staggered through our lines coughing violently, clutching their throats and tearing open their tunics in agony. Men collapsed on the roads in convulsions, their faces turning an ashen slate-blue (cyanosis) as their lungs rapidly filled with fluid.\nWe had no anti-gas respirators of any kind. Medical officers desperately ordered men to tie handkerchiefs or flannel soaked in urine or bicarbonate of soda solution across their mouths and noses to neutralise the gas, but dozens suffocated in our dressing stations before dawn.",
           "question_badge": "Western Front Evidence Analysis",
           "question_type": "Evidence Analysis",
           "question": "Why did the first German chlorine gas attack at Second Ypres on 22 April 1915 (Source C) cause mass panic even though gas ultimately caused fewer than 1% of British wartime deaths?",
@@ -42745,7 +42748,7 @@ export default {
           "teacher_notes": {
             "source_context": "First chlorine attack at Second Ypres, 22 April 1915. The Germans released 168 tons of chlorine from 5,730 cylinders."
           },
-          "text": "At 5 p.m. a strange, greenish-yellow vapour was seen creeping toward the Allied trenches from the German lines near Langemarck. Carried on a gentle breeze, it settled into every hollow and trench bay. Within minutes, hundreds of French and Algerian soldiers staggered through our lines coughing violently, clutching their throats and tearing open their tunics in agony. Men collapsed on the roads in convulsions, their faces turning an ashen slate-blue (cyanosis) as their lungs rapidly filled with fluid.\nWe had no anti-gas respirators of any kind. Medical officers desperately ordered men to tie handkerchiefs or flannel soaked in urine or bicarbonate of soda solution across their mouths and noses to neutralise the gas, but dozens suffocated in our dressing stations before dawn.",
+          "text": "At 5 p.m. a strange, greenish-yellow vapour was seen creeping towards the Allied trenches from the German lines near Langemarck. Carried on a gentle breeze, it settled into every hollow and trench bay. Within minutes, hundreds of French and Algerian soldiers staggered through our lines coughing violently, clutching their throats and tearing open their tunics in agony. Men collapsed on the roads in convulsions, their faces turning an ashen slate-blue (cyanosis) as their lungs rapidly filled with fluid.\nWe had no anti-gas respirators of any kind. Medical officers desperately ordered men to tie handkerchiefs or flannel soaked in urine or bicarbonate of soda solution across their mouths and noses to neutralise the gas, but dozens suffocated in our dressing stations before dawn.",
           "source_context": "From an Account by an RAMC Medical Officer of the First Chlorine Gas Attack at Second Ypres (22 April 1915). First chlorine attack at Second Ypres, 22 April 1915. The Germans released 168 tons of chlorine from 5,730 cylinders. **Hinge Question:** Why did ammonia in human urine help neutralise chlorine gas as a desperate temporary expedient?",
           "studio_audio": "/audio/sources/edexcel_medicine/lesson_5_3_sC.mp3",
           "studio_voice_label": "From an Account by an RAMC Medic…",
@@ -43186,7 +43189,7 @@ export default {
             }
           ],
           "model_sentence": "The terror of <strong>Mustard blistering chemical gas (1917)</strong> caused <strong>Internal airway suffocation</strong>, neutralised by modern <strong>Small box respirators (1916)</strong>.",
-          "date": "1916–1918",
+          "date": "1917–1918",
           "question": "Why was mustard gas far harder to counter than chlorine or phosgene?",
           "questionHeading": "Why was mustard gas far harder to counter than chlorine or phosgene?",
           "para_ref": "[5.1–5.2]",

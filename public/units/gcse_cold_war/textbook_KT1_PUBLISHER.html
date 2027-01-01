@@ -727,8 +727,8 @@
       line-height: 1.52;
       color: var(--ink);
       margin-bottom: 5px;
-      text-align: justify;
-      hyphens: auto;
+      text-align: left;
+      hyphens: none;
     }
     .page-lesson-ks2 .block-prose .prose-p { text-align: left; hyphens: none; }
     .block-prose .prose-p:last-child { margin-bottom: 0; break-after: avoid; page-break-after: avoid; }
@@ -886,7 +886,9 @@
       justify-content: flex-start;
       gap: 9px;
     }
-    .quiz-grid.quiz-grid-2col {
+    .quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) .quiz-ol { column-count: 2; column-gap: 20px; }
+.quiz-grid.quiz-grid-2col {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
@@ -933,7 +935,7 @@
       white-space: nowrap;
     }
     .quiz-ol {
-      padding-left: 19px;
+      padding-left: 26px;
       font-family: 'Lora', Georgia, serif;
       font-size: 10.2pt;
       line-height: 1.46;
@@ -974,7 +976,7 @@
       <div class="cover-synopsis-card" style="">
         <div class="syn-head">
           <span class="syn-kicker">THE BIG STORY · 1941–1958</span>
-          <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
+          <span class="syn-tag">Curriculum Overview</span>
         </div>
         <p class="syn-body" style="font-size: 11.11pt;">Trace how the wartime Grand Alliance between the USA, Britain, and the USSR dissolved between Tehran (1943) and Potsdam (1945). Examine the atomic bomb, the Long and Novikov Telegrams, Soviet satellite states, the Truman Doctrine, Marshall Plan, Cominform, Comecon, the 1948–49 Berlin Blockade and Airlift, NATO, the Warsaw Pact, and the 1956 Hungarian Uprising.</p>
       </div>
@@ -1019,10 +1021,10 @@
           <tr>
             <td class="dir-code" style="padding: 10.4px 10px;"><span class="code-pill">ENQUIRY 03</span></td>
             <td class="dir-main" style="padding: 10.4px 10px;">
-              <div class="dir-title" style="font-size: 12.03pt;">The Berlin Crisis (1948–49), NATO, Arms Race &amp; Warsaw Pact</div>
+              <div class="dir-title" style="font-size: 12.03pt;">The Berlin Crisis (1948–55), NATO, Arms Race &amp; Warsaw Pact</div>
               <div class="dir-eq" style="font-size: 10.54pt;">How did the 1948–49 Berlin Crisis divide Germany and create rival military alliances?</div>
             </td>
-            <td class="dir-date" style="padding: 10.4px 10px; font-size: 8.81pt;">1948–49</td>
+            <td class="dir-date" style="padding: 10.4px 10px; font-size: 8.81pt;">1948–55</td>
             <td class="dir-pg" style="text-align: right; padding: 10.4px 10px; font-size: 9.61pt;">pp. 8–9</td>
           </tr>
 
@@ -1455,7 +1457,7 @@
           <div class="hdr-kt">SUPERPOWER RELATIONS &amp; THE COLD WAR · KT1: ORIGINS OF THE COLD WAR (1941–1958)</div>
           <h2 class="hdr-h2">The Grand Alliance &amp; Wartime Conferences — Continued (Stages 3–5)</h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">Feb 1945</div>
+        <div class="hdr-dt" style="background: var(--navy);">Feb–Aug 1945</div>
       </div>
     </div>
 
@@ -1485,7 +1487,7 @@
             
             <div class="block-prose">
               <p class="prose-p" style="font-size: 12.9pt; line-height: 1.62; margin-bottom: 7.3px;">Five months later, delegates picked through bombed Berlin for July <strong>1945</strong>’s <strong>Potsdam Conference</strong>. The faces had changed sharply: Roosevelt had died in April, putting blunt, anti-communist <strong>Harry S. Truman</strong> in the White House. Mid-summit, Clement Attlee defeated Churchill in Britain’s election and sat beside Truman and Stalin, while America secretly tested its first atomic bomb.</p>
-<p class="prose-p" style="font-size: 12.9pt; line-height: 1.62; margin-bottom: 0px;">Allies confirmed four occupation zones, Nazi war-crimes trials, and Poland’s <strong>Oder–Neisse line</strong>, yet arguments exploded fast. Truman challenged Stalin over arrests of non-Communist Polish leaders and blocked heavy <strong>reparations</strong> from western Germany, fearing economic ruin would drive Germans toward communism. Each power instead took payments from its own zone.</p>
+<p class="prose-p" style="font-size: 12.9pt; line-height: 1.62; margin-bottom: 0px;">Allies confirmed four occupation zones, Nazi war-crimes trials, and Poland’s <strong>Oder–Neisse line</strong>, yet arguments exploded fast. Truman challenged Stalin over arrests of non-Communist Polish leaders and blocked heavy <strong>reparations</strong> from western Germany, fearing economic ruin would drive Germans towards communism. Each power instead took payments from its own zone.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.9pt;"><strong>4.</strong> What caused relations to sour at the Potsdam Conference in July 1945?</div>
           </div>
@@ -1684,9 +1686,9 @@
         </div>
         <div class="hdr-tt">
           <div class="hdr-kt">SUPERPOWER RELATIONS &amp; THE COLD WAR · KT1: ORIGINS OF THE COLD WAR (1941–1958)</div>
-          <h2 class="hdr-h2">The Berlin Crisis (1948–49), NATO, Arms Race &amp; Warsaw Pact</h2>
+          <h2 class="hdr-h2">The Berlin Crisis (1948–55), NATO, Arms Race &amp; Warsaw Pact</h2>
         </div>
-        <div class="hdr-dt">1948–49</div>
+        <div class="hdr-dt">1948–55</div>
       </div>
 
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
@@ -1735,29 +1737,29 @@
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title" style="font-size: 10.19pt;">Bizonia, Trizonia &amp; The Deutschmark Trigger</span>
+              <span class="block-title" style="font-size: 10.29pt;">Bizonia, Trizonia &amp; The Deutschmark Trigger</span>
               <span class="block-date">June 1948</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.72; margin-bottom: 12.9px;">Germany’s 1945 <strong>division into zones</strong> left four-power Berlin sitting like a tiny Western camp 100 miles inside Soviet-held eastern Germany. While Stalin stripped eastern factories, Britain and the USA formed Bizonia in 1947 and added France’s zone as Trizonia in 1948, bringing Marshall Plan cash west.</p>
-<p class="prose-p" style="font-size: 14.15pt; line-height: 1.72; margin-bottom: 0px;">The <strong>Berlin Crisis</strong> of 1948–49 snapped shut on 24 June 1948 after Western allies launched a new money, the Deutschmark, inside Trizonia and West Berlin. Fearing a rich capitalist showcase inside his zone, Stalin cut every road, rail line, and canal to starve West Berlin’s 2.1 million people out.</p>
+              <p class="prose-p" style="font-size: 14.4pt; line-height: 1.74; margin-bottom: 13.7px;">Germany’s 1945 <strong>division into zones</strong> left four-power Berlin sitting like a tiny Western camp 100 miles inside Soviet-held eastern Germany. While Stalin stripped eastern factories, Britain and the USA formed Bizonia in 1947 and added France’s zone as Trizonia in 1948, bringing Marshall Plan cash west.</p>
+<p class="prose-p" style="font-size: 14.4pt; line-height: 1.74; margin-bottom: 0px;">The <strong>Berlin Crisis</strong> of 1948–49 snapped shut on 24 June 1948 after Western allies launched a new money, the Deutschmark, inside Trizonia and West Berlin. Fearing a rich capitalist showcase inside his zone, Stalin cut every road, rail line, and canal to starve West Berlin’s 2.1 million people out.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.15pt;"><strong>1.</strong> Why did Stalin blockade West Berlin in June 1948?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.4pt;"><strong>1.</strong> Why did Stalin blockade West Berlin in June 1948?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title" style="font-size: 10.19pt;">Operation Vittles &amp; The Berlin Airlift</span>
+              <span class="block-title" style="font-size: 10.29pt;">Operation Vittles &amp; The Berlin Airlift</span>
               <span class="block-date">1948–May 1949</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.72; margin-bottom: 12.9px;">With only 36 days of food left in West Berlin, Truman faced two grim choices. Retreat would shatter containment, yet driving armed trucks through Soviet roadblocks risked World War Three. On 26 June 1948, Britain and America chose the sky, launching the <strong>Berlin Airlift</strong>. Operation Vittles (US) and Operation Plainfare (UK) flew unarmed planes along three air lanes, daring Stalin to shoot.</p>
-<p class="prose-p" style="font-size: 14.15pt; line-height: 1.72; margin-bottom: 0px;">Through winter fog, crews flew over <strong>275,000 flights</strong> into Tempelhof, Gatow, and Tegel, landing every 90 seconds with 13,000 tons of coal and flour daily. World anger grew as the <strong>blockade</strong> failed, forcing Stalin to reopen roads on 12 May 1949.</p>
+              <p class="prose-p" style="font-size: 14.4pt; line-height: 1.74; margin-bottom: 13.7px;">With only 36 days of food left in West Berlin, Truman faced two grim choices. Retreat would shatter containment, yet driving armed trucks through Soviet roadblocks risked World War Three. On 26 June 1948, Britain and America chose the sky, launching the <strong>Berlin Airlift</strong>. Operation Vittles (US) and Operation Plainfare (UK) flew unarmed planes along three air lanes, daring Stalin to shoot.</p>
+<p class="prose-p" style="font-size: 14.4pt; line-height: 1.74; margin-bottom: 0px;">Through winter fog, crews flew over <strong>275,000 flights</strong> into Tempelhof, Gatow, and Tegel, landing every 90 seconds with 13,000 tons of coal and flour daily. World anger grew as the <strong>blockade</strong> failed, forcing Stalin to reopen roads on 12 May 1949.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.15pt;"><strong>2.</strong> How did Truman and Britain sustain West Berlin without triggering war?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.4pt;"><strong>2.</strong> How did Truman and Britain sustain West Berlin without triggering war?</div>
           </div>
       </div>
     </div>
@@ -1765,7 +1767,7 @@
     <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 9 (PART II)</span><span class="bridge-text">Stage 3: Formation of NATO &amp; Collective Security · Stage 4: Two German States: FRG &amp; GDR · Stage 5: The Nuclear Arms Race &amp; The Warsaw Pact</span></div>
 
     <footer class="ftr">
-      <span>HistoryStep · Enquiry 03: The Berlin Crisis (1948–49), NATO, Arms Race &amp; Warsaw Pact</span>
+      <span>HistoryStep · Enquiry 03: The Berlin Crisis (1948–55), NATO, Arms Race &amp; Warsaw Pact</span>
       <span class="pg">Page 8 / 12</span>
     </footer>
   </section>
@@ -1779,7 +1781,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">SUPERPOWER RELATIONS &amp; THE COLD WAR · KT1: ORIGINS OF THE COLD WAR (1941–1958)</div>
-          <h2 class="hdr-h2">The Berlin Crisis (1948–49), NATO, Arms Race &amp; Warsaw Pact — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">The Berlin Crisis (1948–55), NATO, Arms Race &amp; Warsaw Pact — Continued (Stages 3–5)</h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1949–1955</div>
       </div>
@@ -1833,7 +1835,7 @@
     </div>
 
     <footer class="ftr">
-      <span>HistoryStep · Enquiry 03: The Berlin Crisis (1948–49), NATO, Arms Race &amp; Warsaw Pact</span>
+      <span>HistoryStep · Enquiry 03: The Berlin Crisis (1948–55), NATO, Arms Race &amp; Warsaw Pact</span>
       <span class="pg">Page 9 / 12</span>
     </footer>
   </section>
@@ -1960,7 +1962,7 @@
             
             <div class="block-prose">
               <p class="prose-p" style="font-size: 13.05pt; line-height: 1.63; margin-bottom: 7.6px;">Khrushchev could stomach mild home reforms, yet letting Hungary leave the <strong>Warsaw Pact</strong> would split Moscow’s defensive shield across Poland, East Germany, and Czechoslovakia. Pressed hard by Kremlin hawks and Chinese leader <strong>Mao Zedong</strong> to hold the bloc together, Khrushchev chose iron force.</p>
-<p class="prose-p" style="font-size: 13.05pt; line-height: 1.63; margin-bottom: 0px;">Before dawn on 4 November 1956, Operation Whirlwind began the <strong>Soviet invasion of Hungary</strong> as over 1,000 tanks thundered into Budapest. Using rifles and petrol bombs thrown from rooftops, workers and students held out for two bloody weeks. Around 2,500 Hungarians and 700 Soviet troops died, while 200,000 refugees fled across snow toward Austria.</p>
+<p class="prose-p" style="font-size: 13.05pt; line-height: 1.63; margin-bottom: 0px;">Before dawn on 4 November 1956, Operation Whirlwind began the <strong>Soviet invasion of Hungary</strong> as over 1,000 tanks thundered into Budapest. Using rifles and petrol bombs thrown from rooftops, workers and students held out for two bloody weeks. Around 2,500 Hungarians and 700 Soviet troops died, while 200,000 refugees fled across snow towards Austria.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.05pt;"><strong>3.</strong> Why could Khrushchev not allow Hungary to leave the Warsaw Pact?</div>
           </div>
@@ -2019,45 +2021,45 @@
         <b>Classroom &amp; Homework Retrieval Protocol:</b> Test your partner aloud or write full-sentence answers in your exercise book using the page references shown. Zero answers are printed so this classroom textbook remains reusable all year.
       </div>
 
-      <div class="quiz-grid " style="gap: 9.8px;">
+      <div class="quiz-grid " style="gap: 9.6px;">
         
-        <div class="quiz-card" style="padding: 10.5px 12px;">
+        <div class="quiz-card" style="padding: 10.2px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.5pt;"><span class="quiz-e-pill">E1</span> Enquiry 01: The Grand Alliance &amp; Wartime Conferences</span>
+            <span class="quiz-card-tt" style="font-size: 9.44pt;"><span class="quiz-e-pill">E1</span> Enquiry 01: The Grand Alliance &amp; Wartime Conferences</span>
             <span class="quiz-card-loc">pp. 4–5</span>
           </div>
-          <ol class="quiz-ol" start="1" style="font-size: 10.95pt; line-height: 1.47;">
-            <li style="margin-bottom: 4.6px;">Which three leaders formed the original wartime "Big Three" of the Grand Alliance in 1941?</li><li style="margin-bottom: 4.6px;">How did the Soviet economic system differ fundamentally from American capitalism?</li><li style="margin-bottom: 4.6px;">Why did Stalin distrust Britain and the USA between 1941 and 1943 despite receiving Lend-Lease aid?</li><li style="margin-bottom: 4.6px;">Which pre-war event in 1918–20 had already poisoned Soviet trust toward Britain and the USA?</li><li style="margin-bottom: 0px;">Why did Britain and the USA accept Soviet territorial gains in Poland during late 1943?</li>
+          <ol class="quiz-ol" start="1" style="font-size: 10.8pt; line-height: 1.46;">
+            <li style="margin-bottom: 4.4px;">Which three leaders formed the original wartime "Big Three" of the Grand Alliance in 1941?</li><li style="margin-bottom: 4.4px;">How did the Soviet economic system differ fundamentally from American capitalism?</li><li style="margin-bottom: 4.4px;">Why did Stalin distrust Britain and the USA between 1941 and 1943 despite receiving Lend-Lease aid?</li><li style="margin-bottom: 4.4px;">Which pre-war event in 1918–20 had already poisoned Soviet trust toward Britain and the USA?</li><li style="margin-bottom: 0px;">Why did Britain and the USA accept Soviet territorial gains in Poland during late 1943?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 10.5px 12px;">
+        <div class="quiz-card" style="padding: 10.2px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.5pt;"><span class="quiz-e-pill">E2</span> Enquiry 02: Telegrams, Satellite States, Truman Doctrine &amp; Marshall Plan</span>
+            <span class="quiz-card-tt" style="font-size: 9.44pt;"><span class="quiz-e-pill">E2</span> Enquiry 02: Telegrams, Satellite States, Truman Doctrine &amp; Marshall Plan</span>
             <span class="quiz-card-loc">pp. 6–7</span>
           </div>
-          <ol class="quiz-ol" start="6" style="font-size: 10.95pt; line-height: 1.47;">
-            <li style="margin-bottom: 4.6px;">Who sent the 8,000-word "Long Telegram" from Moscow to Washington on 22 February 1946?</li><li style="margin-bottom: 4.6px;">What did Soviet Ambassador Nikolai Novikov accuse the United States of pursuing in his September 1946 telegram?</li><li style="margin-bottom: 4.6px;">How did the secret 1946 diplomatic telegrams reshape policy in both Washington and Moscow?</li><li style="margin-bottom: 4.6px;">Where did Winston Churchill deliver his famous "Iron Curtain" speech on 5 March 1946?</li><li style="margin-bottom: 0px;">What phrase did Hungarian Communist Matyas Rakosi coin for slicing away non-communist opposition piece by piece?</li>
+          <ol class="quiz-ol" start="6" style="font-size: 10.8pt; line-height: 1.46;">
+            <li style="margin-bottom: 4.4px;">Who sent the 8,000-word "Long Telegram" from Moscow to Washington on 22 February 1946?</li><li style="margin-bottom: 4.4px;">What did Soviet Ambassador Nikolai Novikov accuse the United States of pursuing in his September 1946 telegram?</li><li style="margin-bottom: 4.4px;">How did the secret 1946 diplomatic telegrams reshape policy in both Washington and Moscow?</li><li style="margin-bottom: 4.4px;">Where did Winston Churchill deliver his famous "Iron Curtain" speech on 5 March 1946?</li><li style="margin-bottom: 0px;">What phrase did Hungarian Communist Matyas Rakosi coin for slicing away non-communist opposition piece by piece?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 10.5px 12px;">
+        <div class="quiz-card" style="padding: 10.2px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.5pt;"><span class="quiz-e-pill">E3</span> Enquiry 03: The Berlin Crisis (1948–49), NATO, Arms Race &amp; Warsaw Pact</span>
+            <span class="quiz-card-tt" style="font-size: 9.44pt;"><span class="quiz-e-pill">E3</span> Enquiry 03: The Berlin Crisis (1948–55), NATO, Arms Race &amp; Warsaw Pact</span>
             <span class="quiz-card-loc">pp. 8–9</span>
           </div>
-          <ol class="quiz-ol" start="11" style="font-size: 10.95pt; line-height: 1.47;">
-            <li style="margin-bottom: 4.6px;">What name was given to the January 1947 economic merger of the British and American occupation zones of Germany?</li><li style="margin-bottom: 4.6px;">What immediate Western economic action in June 1948 triggered Stalin’s Berlin Blockade?</li><li style="margin-bottom: 4.6px;">What was Stalin's primary objective in severing all road, rail, and canal links into West Berlin in June 1948?</li><li style="margin-bottom: 4.6px;">How did Western economic zone mergers between 1947 and 1949 deepen Germany's political division?</li><li style="margin-bottom: 0px;">What were the American and British codenames for the 1948–49 Berlin Airlift?</li>
+          <ol class="quiz-ol" start="11" style="font-size: 10.8pt; line-height: 1.46;">
+            <li style="margin-bottom: 4.4px;">What name was given to the January 1947 economic merger of the British and American occupation zones of Germany?</li><li style="margin-bottom: 4.4px;">What immediate Western economic action in June 1948 triggered Stalin’s Berlin Blockade?</li><li style="margin-bottom: 4.4px;">What was Stalin's primary objective in severing all road, rail, and canal links into West Berlin in June 1948?</li><li style="margin-bottom: 4.4px;">How did Western economic zone mergers between 1947 and 1949 deepen Germany's political division?</li><li style="margin-bottom: 0px;">What vital supplies did Allied transport planes fly into West Berlin around the clock in 1948–49?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 10.5px 12px;">
+        <div class="quiz-card" style="padding: 10.2px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.5pt;"><span class="quiz-e-pill">E4</span> Enquiry 04: The Hungarian Uprising &amp; International Reaction</span>
+            <span class="quiz-card-tt" style="font-size: 9.44pt;"><span class="quiz-e-pill">E4</span> Enquiry 04: The Hungarian Uprising &amp; International Reaction</span>
             <span class="quiz-card-loc">pp. 10–11</span>
           </div>
-          <ol class="quiz-ol" start="16" style="font-size: 10.95pt; line-height: 1.47;">
-            <li style="margin-bottom: 4.6px;">Which hardline Hungarian Communist dictator ruled from 1949 to 1956 as "Stalin’s best pupil"?</li><li style="margin-bottom: 4.6px;">What were the initials of Hungary’s hated Communist state security police under Rákosi?</li><li style="margin-bottom: 4.6px;">How did membership of Comecon fuel economic resentment across Hungary in the early 1950s?</li><li style="margin-bottom: 4.6px;">Which speech by Nikita Khrushchev in February 1956 raised hopes of reform across Eastern Europe?</li><li style="margin-bottom: 0px;">Why did Moscow's 1956 de-Stalinisation speech backfire inside Hungary's hardline Communist state?</li>
+          <ol class="quiz-ol" start="16" style="font-size: 10.8pt; line-height: 1.46;">
+            <li style="margin-bottom: 4.4px;">Which hardline Hungarian Communist dictator ruled from 1949 to 1956 as "Stalin’s best pupil"?</li><li style="margin-bottom: 4.4px;">What happened to Stalin’s bronze statue in Budapest when students marched on 23 October 1956?</li><li style="margin-bottom: 4.4px;">How did membership of Comecon fuel economic resentment across Hungary in the early 1950s?</li><li style="margin-bottom: 4.4px;">Which speech by Nikita Khrushchev in February 1956 raised hopes of reform across Eastern Europe?</li><li style="margin-bottom: 0px;">Why did Moscow's 1956 de-Stalinisation speech backfire inside Hungary's hardline Communist state?</li>
           </ol>
         </div>
       </div>

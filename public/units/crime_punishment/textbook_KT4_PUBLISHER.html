@@ -886,7 +886,9 @@
       justify-content: flex-start;
       gap: 9px;
     }
-    .quiz-grid.quiz-grid-2col {
+    .quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) .quiz-ol { column-count: 2; column-gap: 20px; }
+.quiz-grid.quiz-grid-2col {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
@@ -974,7 +976,7 @@
       <div class="cover-synopsis-card" style="">
         <div class="syn-head">
           <span class="syn-kicker">THE BIG STORY · c1900–present</span>
-          <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
+          <span class="syn-tag">Curriculum Overview</span>
         </div>
         <p class="syn-body" style="font-size: 10.48pt;">Examine how rapid technological change and shifting social attitudes transformed modern British justice after 1900. Trace new crimes from motoring, drug trafficking, hate crime, and terrorism to digital cyber-fraud; follow policing from 1901 fingerprints, 999 radios, and Neighbourhood Watch to Sir Alec Jeffreys’s 1984 DNA breakthrough; and compare WWI/WWII conscientious objectors, Borstals, open prisons, and the Derek Bentley case that helped end the gallows in 1965.</p>
       </div>
@@ -1012,7 +1014,7 @@
               <div class="dir-title" style="font-size: 11.04pt;">Modern Policing — Neighbourhood Watch, Specialisation, Tech and DNA</div>
               <div class="dir-eq" style="font-size: 9.77pt;">How far have science, technology, and specialisation transformed British policing since 1900?</div>
             </td>
-            <td class="dir-date" style="padding: 8px 10px; font-size: 8.42pt;">1982–1980</td>
+            <td class="dir-date" style="padding: 8px 10px; font-size: 8.42pt;">1982–Present</td>
             <td class="dir-pg" style="text-align: right; padding: 8px 10px; font-size: 9.22pt;">pp. 6–7</td>
           </tr>
 
@@ -1022,7 +1024,7 @@
               <div class="dir-title" style="font-size: 11.04pt;">Conscientious Objectors, Open Prisons, Young Offenders and Non-Custodial Sentences</div>
               <div class="dir-eq" style="font-size: 9.77pt;">Why did British governments treat conscientious objectors and prisoners more rehabilitatively after 1918?</div>
             </td>
-            <td class="dir-date" style="padding: 8px 10px; font-size: 8.42pt;">1916–1907</td>
+            <td class="dir-date" style="padding: 8px 10px; font-size: 8.42pt;">1916–Present</td>
             <td class="dir-pg" style="text-align: right; padding: 8px 10px; font-size: 9.22pt;">pp. 8–9</td>
           </tr>
 
@@ -1455,7 +1457,7 @@
           <div class="hdr-kt">CRIME &amp; PUNISHMENT IN BRITAIN · KT4: MODERN BRITAIN (c1900–PRESENT)</div>
           <h2 class="hdr-h2">Modern Theft, Smuggling, Terrorism and Changing Crime Definitions — Continued (Stages 3–5)</h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1970–2006</div>
+        <div class="hdr-dt" style="background: var(--navy);">1970–Present</div>
       </div>
     </div>
 
@@ -1498,7 +1500,7 @@
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 11.9pt; line-height: 1.52; margin-bottom: 5.2px;">As Britain grew more multicultural and equal after 1945, public campaigning created new <strong>race crimes</strong>. The <strong>1965 and 1968 Race Relations Acts</strong> outlawed racial discrimination in public places, housing, and jobs. Later, the <strong>2003 Criminal Justice Act</strong> ordered tougher sentences for <strong>hate crimes</strong> motivated by hostility toward race, religion, or sexuality, joined by the 2006 Racial and Religious Hatred Act.</p>
+              <p class="prose-p" style="font-size: 11.9pt; line-height: 1.52; margin-bottom: 5.2px;">As Britain grew more multicultural and equal after 1945, public campaigning created new <strong>race crimes</strong>. The <strong>1965 and 1968 Race Relations Acts</strong> outlawed racial discrimination in public places, housing, and jobs. Later, the <strong>2003 Criminal Justice Act</strong> ordered tougher sentences for <strong>hate crimes</strong> motivated by hostility towards race, religion, or sexuality, joined by the 2006 Racial and Religious Hatred Act.</p>
 <p class="prose-p" style="font-size: 11.9pt; line-height: 1.52; margin-bottom: 0px;">Rising concern over addiction prompted the <strong>1971 Misuse of Drugs Act</strong>, dividing controlled substances into Class A, B, and C <strong>drug crimes</strong>. Conversely, liberal 1967 reforms <strong>decriminalised</strong> private homosexual acts between consenting men aged over twenty-one under the <strong>1967 Sexual Offences Act</strong>. That same year, the 1967 Abortion Act legalised regulated medical terminations, proving shifting social values can unmake crimes as well as create them.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 11.9pt;"><strong>5.</strong> What shifting values reshaped race, drug, and 1967 social laws?</div>
@@ -1523,7 +1525,7 @@
           <div class="hdr-kt">CRIME &amp; PUNISHMENT IN BRITAIN · KT4: MODERN BRITAIN (c1900–PRESENT)</div>
           <h2 class="hdr-h2">Modern Policing — Neighbourhood Watch, Specialisation, Tech and DNA</h2>
         </div>
-        <div class="hdr-dt">1982–1980</div>
+        <div class="hdr-dt">1982–Present</div>
       </div>
 
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
@@ -1618,7 +1620,7 @@
           <div class="hdr-kt">CRIME &amp; PUNISHMENT IN BRITAIN · KT4: MODERN BRITAIN (c1900–PRESENT)</div>
           <h2 class="hdr-h2">Modern Policing — Neighbourhood Watch, Specialisation, Tech and DNA — Continued (Stages 3–5)</h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1930–1980</div>
+        <div class="hdr-dt" style="background: var(--navy);">1930–Present</div>
       </div>
     </div>
 
@@ -1686,7 +1688,7 @@
           <div class="hdr-kt">CRIME &amp; PUNISHMENT IN BRITAIN · KT4: MODERN BRITAIN (c1900–PRESENT)</div>
           <h2 class="hdr-h2">Conscientious Objectors, Open Prisons, Young Offenders and Non-Custodial Sentences</h2>
         </div>
-        <div class="hdr-dt">1916–1907</div>
+        <div class="hdr-dt">1916–Present</div>
       </div>
 
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
@@ -1781,7 +1783,7 @@
           <div class="hdr-kt">CRIME &amp; PUNISHMENT IN BRITAIN · KT4: MODERN BRITAIN (c1900–PRESENT)</div>
           <h2 class="hdr-h2">Conscientious Objectors, Open Prisons, Young Offenders and Non-Custodial Sentences — Continued (Stages 3–5)</h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1922–1907</div>
+        <div class="hdr-dt" style="background: var(--navy);">1922–Present</div>
       </div>
     </div>
 

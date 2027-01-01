@@ -201,7 +201,7 @@ export default {
   "lessons": [
     {
       "id": "lesson_1",
-      "title": "Pre-War Diversity & Antisemitism",
+      "title": "Pre-War Diversity & Antisemitism (Before 1933)",
       "subtitle": "Enquiry 1: Pre-War Diversity & Antisemitism",
       "enquiryQuestion": "Who were the Jews of Europe before the Second World War?",
       "skill": "Historical Significance: Humanisation & Cultural Context",
@@ -2005,7 +2005,7 @@ export default {
         "primaryExtracts": [
           {
             "kind": "victim",
-            "badge": "Victim Memoir • Eastern Europe (1910)",
+            "badge": "Pre-War Memoir • Eastern Europe (1910)",
             "label": "Extract 1",
             "attribution": "Pauline Wengeroff, Memoirs of a Grandmother (Berlin, 1910 • Brest-Litovsk & Minsk)",
             "text": "“On erev yom tov,¹ the eve of the festival, there was again much hurried work at home. All the rooms were bedecked with greens and magnificently lit. We children were dressed up and the table covered for supper. The windows of the rooms, ablaze with candles, stood wide open, and the warm, fresh spring air streamed in, without moving the flames of the many candles even slightly.”",
@@ -2140,7 +2140,7 @@ export default {
             "title": "The Refugee Crisis, Evian & Kindertransport",
             "actor": "International Community",
             "tag": "🚢 DESPERATION",
-            "trigger": "Jews desperately seek foreign visas; the July 1938 Evian Conference ends with 32 nations refusing to open borders; Britain accepts 10,000 children via Kindertransport.",
+            "trigger": "Jews desperately seek foreign visas; the July 1938 Evian Conference ends with 31 of 32 nations refusing to open borders; Britain accepts 10,000 children via Kindertransport.",
             "connective": "Trapped hundreds of thousands of European Jews within Nazi territory on the eve of the Second World War as global doors slammed shut.",
             "question": "Why did most refugees find borders shut despite the Kindertransport?",
             "prose_hash": "3505c98f89"
@@ -3720,7 +3720,7 @@ export default {
         "primaryExtracts": [
           {
             "kind": "victim",
-            "badge": "Secret Diary Testimony • Dresden (1935–1938)",
+            "badge": "Secret Diary Testimony • Dresden (1935–1939)",
             "label": "Extract 1",
             "attribution": "Professor Victor Klemperer (WWI veteran & Dresden scholar), I Will Bear Witness",
             "text": "“No one can imagine the number of separate blows that fall upon us. Today it is a decree that Jews may not own radio sets. Tomorrow, Jews are forbidden from using the lending library... Next week, yellow park benches are marked ‘Only for Jews’. Former colleagues cross the street to avoid bowing to me. It is not one single catastrophe, but a thousand daily pinpricks designed to ensure that we cease to exist as human beings in the eyes of our neighbours.”",
@@ -3760,8 +3760,8 @@ export default {
               "impact": "Citizenship revoked via grandparent chart; marriage with non-Jews banned; 400+ decrees inflict “social death”."
             },
             {
-              "period": "Nov 1938 Kristallnacht & Évian",
-              "impact": "1,400+ synagogues burned, 30,000 men sent to camps; 32 nations at Évian refuse higher quotas."
+              "period": "July & Nov 1938: Évian & Kristallnacht",
+              "impact": "1,400+ synagogues burned, 30,000 men sent to camps; 31 of 32 nations at Évian refuse higher quotas."
             }
           ]
         },
@@ -4541,11 +4541,11 @@ export default {
             "structure_strip": [
               {
                 "col": "Paragraph 1: Source D (1941 Ghetto Diary Extract)",
-                "prompt": "Explain what the 1941 Warsaw Ghetto diary extract reveals about 180-calorie starvation rations, forced labour, and child food smugglers [3.1, 3.2]."
+                "prompt": "Explain what the 1941 Warsaw Ghetto diary extract reveals about 180-calorie starvation rations, forced labour, and child food smugglers [3.3, 3.4]."
               },
               {
                 "col": "Paragraph 2: Source E (Oneg Shabbat Archive) & Combined Value",
-                "prompt": "Explain why Emanuel Ringelblum’s secret Oneg Shabbat archive (buried in 1942–43 in tin boxes and aluminium milk cans) is reliable evidence, and sum up both sources’ value [3.4, 3.5]."
+                "prompt": "Explain why Emanuel Ringelblum’s secret Oneg Shabbat archive (buried in 1942–43 in tin boxes and aluminium milk cans) preserves lived truth and spiritual resistance free from Nazi censorship, and sum up both sources’ value [3.4, 3.5]."
               }
             ],
             "sentence_starters": [
@@ -9606,7 +9606,7 @@ export default {
           {
             "stage": 2,
             "tier": "schema",
-            "question": "How did the three secret 1942 Polish killing centres differ from Nazi prison camps?",
+            "question": "How did the three secret 1942 Nazi killing centres in occupied Poland differ from Nazi prison camps?",
             "answer": "They held zero slave-labour selection and existed solely for immediate murder by gas",
             "explanation": "Unlike multi-purpose labour camps, Bełżec, Sobibór, and Treblinka were built strictly for deception and rapid murder."
           },
@@ -11849,18 +11849,18 @@ export default {
             "Post-war Displaced Persons (DP) camps, the Kielce Pogrom (1946), and the struggle to reach Palestine"
           ],
           "hints": [
-            "Supporting Argument (1 — ): Build the strongest case FOR the statement using specific evidence from the lesson.",
-            "Counter-Argument (2 — ): Challenge the statement with a strong counter-factor or alternative view.",
+            "Supporting Argument (1 — Agree): Build the strongest case FOR the statement using specific evidence from the lesson.",
+            "Counter-Argument (2 — Disagree): Challenge the statement with a strong counter-factor or alternative view.",
             "Final Verdict (2–3 Sentences): Come off the fence (\"Overall, I mostly agree / mostly disagree...\") and give one clear reason WHY one side outweighs the other."
           ],
           "scaffolding": {
             "structure_strip": [
               {
-                "col": "Supporting Argument (1 — ): Ending Nazi Murder & Emergency Rescue",
+                "col": "Supporting Argument (1 — Agree): Ending Nazi Murder & Emergency Rescue",
                 "prompt": "Explain how Allied troops liberating camps like Auschwitz, Dachau, and Bergen-Belsen in 1945 halted SS terror, gas chambers, and death marches, bringing urgent medical aid [7.1, 7.2]."
               },
               {
-                "col": "Counter-Argument (2 — ): Bereavement, DP Camps & Post-War Violence",
+                "col": "Counter-Argument (2 — Disagree): Bereavement, DP Camps & Post-War Violence",
                 "prompt": "Challenge the statement: thousands died of typhus after liberation, whole families and communities had been murdered, 250,000 survivors waited in DP camps, and survivors returning to Poland faced violence like the 1946 Kielce pogrom [7.2–7.5]."
               },
               {
@@ -12785,7 +12785,7 @@ export default {
             "kind": "victim",
             "badge": "DP Envoy Report (1945) & Auschwitz Survivor Testimony (1947/76)",
             "label": "Extract 2",
-            "attribution": "Earl G. Harrison (Aug 1945) & Primo Levi, If This Is a Man (Turin, 1947 / 1976)",
+            "attribution": "Earl G. Harrison (Aug 1945) & Primo Levi, If This Is a Man (1947) & The Drowned and the Saved (1986)",
             "text": "Harrison: “Many Jewish displaced persons... are living under guard behind barbed-wire fences... amidst crowded, frequently unsanitary and generally grim conditions.” — Primo Levi: “The need to tell our story to ‘the rest’... had taken on for us... the character of an immediate and violent impulse... It happened, therefore it can happen again: this is the core of what we have to say.”",
             "glosses": [
               "250,000+ survivors lived in DP camps until 1948–50; 42 murdered in Kielce (July 1946); Nuremberg Art. 8 rejected “superior orders”; Lemkin coined “genocide” (1944)."

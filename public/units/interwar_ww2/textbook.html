@@ -886,7 +886,9 @@
       justify-content: flex-start;
       gap: 9px;
     }
-    .quiz-grid.quiz-grid-2col {
+    .quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) .quiz-ol { column-count: 2; column-gap: 20px; }
+.quiz-grid.quiz-grid-2col {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
@@ -1004,7 +1006,7 @@
       <div class="cover-synopsis-card" style="">
         <div class="syn-head">
           <span class="syn-kicker">THE BIG STORY · 1919–1945</span>
-          <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
+          <span class="syn-tag">Curriculum Overview</span>
         </div>
         <p class="syn-body" style="font-size: 10.81pt;">After the Great War ended in 1918, economic collapse and political violence broke fragile European democracies, allowing Fascist, Communist, and Nazi dictatorships to seize power. Trace how appeasement at Munich failed to halt Hitler, how Britain and Commonwealth allies survived 1940 and the Blitz, how Stalingrad, El Alamein, the Atlantic, and Normandy turned the tide, and how global colonial service and the atomic dawn reshaped the 1945 world.</p>
       </div>
@@ -1032,7 +1034,7 @@
               <div class="dir-title" style="font-size: 11.57pt;">Democracy vs Dictatorship in Interwar Europe</div>
               <div class="dir-eq" style="font-size: 10.18pt;">Why did dictatorships triumph—and tighten their grip—across interwar Europe?</div>
             </td>
-            <td class="dir-date" style="padding: 9.2px 10px; font-size: 8.63pt;">1919–1933</td>
+            <td class="dir-date" style="padding: 9.2px 10px; font-size: 8.63pt;">1919–1938</td>
             <td class="dir-pg" style="text-align: right; padding: 9.2px 10px; font-size: 9.43pt;">pp. 4–5</td>
           </tr>
 
@@ -1442,7 +1444,7 @@
           <div class="hdr-kt">YEAR 9 HISTORY · INTERWAR DICTATORSHIPS &amp; WWII (1919–1945)</div>
           <h2 class="hdr-h2">Democracy vs Dictatorship in Interwar Europe</h2>
         </div>
-        <div class="hdr-dt">1919–1933</div>
+        <div class="hdr-dt">1919–1938</div>
       </div>
 
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
@@ -1795,7 +1797,7 @@
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">1940–1941</div>
+          <div class="flow-kicker">1940–1945</div>
           <div class="flow-lbl">Bletchley Park &amp; Cracking Enigma</div>
         </div>
       </div>
@@ -1864,7 +1866,7 @@
           <div class="hdr-kt">YEAR 9 HISTORY · INTERWAR DICTATORSHIPS &amp; WWII (1919–1945)</div>
           <h2 class="hdr-h2">1940 Survival, Battle of Britain &amp; The Blitz — Continued (Stages 3–5)</h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1940–1941</div>
+        <div class="hdr-dt" style="background: var(--navy);">1940–1945</div>
       </div>
     </div>
 
@@ -2000,7 +2002,7 @@
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 15.2pt; line-height: 1.91; margin-bottom: 17.2px;">Far south in North Africa, General Erwin Rommel’s tanks drove east toward Egypt’s <strong>Suez Canal</strong>. Losing Suez would cut Britain’s sea lifeline to India, Australia, and vital Middle Eastern oilfields.</p>
+              <p class="prose-p" style="font-size: 15.2pt; line-height: 1.91; margin-bottom: 17.2px;">Far south in North Africa, General Erwin Rommel’s tanks drove east towards Egypt’s <strong>Suez Canal</strong>. Losing Suez would cut Britain’s sea lifeline to India, Australia, and vital Middle Eastern oilfields.</p>
 <p class="prose-p" style="font-size: 15.2pt; line-height: 1.91; margin-bottom: 0px;">In October 1942, General Bernard Montgomery led the <strong>Eighth Army</strong> into battle at <strong>El Alamein</strong>, uniting British, Australian, New Zealand, Indian, and South African troops. Backed by new American Sherman tanks and RAF strikes, Allied guns broke Rommel’s line and won Britain’s first great land victory.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 15.2pt;"><strong>2.</strong> Why did the Allied victory at El Alamein matter so much in autumn 1942?</div>
@@ -2353,7 +2355,7 @@
           <div class="hdr-kt">YEAR 9 HISTORY · INTERWAR DICTATORSHIPS &amp; WWII (1919–1945)</div>
           <h2 class="hdr-h2">The Pacific War, Hiroshima &amp; 1945 Aftermath — Continued (Stages 3–5)</h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">6–9 Aug 1945</div>
+        <div class="hdr-dt" style="background: var(--navy);">Aug–Feb 1945</div>
       </div>
     </div>
 
@@ -2456,7 +2458,7 @@
             <span class="quiz-card-loc">pp. 8–9</span>
           </div>
           <ol class="quiz-ol" start="11" style="font-size: 10pt; line-height: 1.44;">
-            <li style="margin-bottom: 4px;">What rapid German tactic combining tanks hit western Europe in May 1940?</li><li style="margin-bottom: 4px;">What was the codename of the May–June 1940 Dunkirk evacuation?</li><li style="margin-bottom: 4px;">Roughly how many British and French soldiers were rescued from Dunkirk?</li><li style="margin-bottom: 4px;">Who became British Prime Minister in May 1940 and vowed “never surrender”?</li><li style="margin-bottom: 0px;">What early-warning coastal network spotted German bombers far out at sea?</li>
+            <li style="margin-bottom: 4px;">What rapid German tactic combining tanks and aircraft hit western Europe in May 1940?</li><li style="margin-bottom: 4px;">What was the codename of the May–June 1940 Dunkirk evacuation?</li><li style="margin-bottom: 4px;">Roughly how many British and French soldiers were rescued from Dunkirk?</li><li style="margin-bottom: 4px;">Who became British Prime Minister in May 1940 and vowed “never surrender”?</li><li style="margin-bottom: 0px;">What early-warning coastal network spotted German bombers far out at sea?</li>
           </ol>
         </div>
 

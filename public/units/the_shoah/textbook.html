@@ -886,7 +886,9 @@
       justify-content: flex-start;
       gap: 9px;
     }
-    .quiz-grid.quiz-grid-2col {
+    .quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) .quiz-ol { column-count: 2; column-gap: 20px; }
+.quiz-grid.quiz-grid-2col {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
@@ -999,7 +1001,7 @@
       <div class="cover-synopsis-card" style="">
         <div class="syn-head">
           <span class="syn-kicker">HISTORICAL OVERVIEW · 1933–1948</span>
-          <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
+          <span class="syn-tag">Curriculum Overview</span>
         </div>
         <p class="syn-body" style="font-size: 10.41pt;">Before 1933, over nine million Jewish men, women, and children lived diverse, deeply rooted lives across Europe. Trace how Nazi racial ideology escalated step-by-step from legal exclusion and Kristallnacht to sealed ghettos, mobile killing squads, and industrialised extermination camps—alongside courageous Jewish armed resistance, righteous rescue, and the post-war struggle for justice.</p>
       </div>
@@ -1027,7 +1029,7 @@
               <div class="dir-title" style="font-size: 10.93pt;">Pre-War Diversity &amp; Antisemitism</div>
               <div class="dir-eq" style="font-size: 9.68pt;">Who were the Jews of Europe before the Second World War?</div>
             </td>
-            <td class="dir-date" style="padding: 7.7px 10px; font-size: 8.37pt;">1933–1948</td>
+            <td class="dir-date" style="padding: 7.7px 10px; font-size: 8.37pt;">Before 1933</td>
             <td class="dir-pg" style="text-align: right; padding: 7.7px 10px; font-size: 9.17pt;">pp. 4–5</td>
           </tr>
 
@@ -1226,7 +1228,7 @@
           <span>12</span>
         </div>
         <div class="subpage-tt">
-          <div class="subpage-kicker">YEAR 9 HISTORY · THE SHOAH / THE HOLOCAUST (1933–1948)</div>
+          <div class="subpage-kicker">YEAR 9 HISTORY · THE SHOAH / THE HOLOCAUST (PRE-1933–1948)</div>
           <h2>Twelve Defining Turning Points of the Shoah (1933–1948)</h2>
         </div>
         <div class="subpage-pill">1933–1948</div>
@@ -1444,10 +1446,10 @@
           <span>01</span>
         </div>
         <div class="hdr-tt">
-          <div class="hdr-kt">YEAR 9 HISTORY · THE SHOAH / THE HOLOCAUST (1933–1948)</div>
+          <div class="hdr-kt">YEAR 9 HISTORY · THE SHOAH / THE HOLOCAUST (PRE-1933–1948)</div>
           <h2 class="hdr-h2">Pre-War Diversity &amp; Antisemitism</h2>
         </div>
-        <div class="hdr-dt">1933–1948</div>
+        <div class="hdr-dt">Before 1933</div>
       </div>
 
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
@@ -1539,10 +1541,10 @@
           <span>01</span>
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
-          <div class="hdr-kt">YEAR 9 HISTORY · THE SHOAH / THE HOLOCAUST (1933–1948)</div>
+          <div class="hdr-kt">YEAR 9 HISTORY · THE SHOAH / THE HOLOCAUST (PRE-1933–1948)</div>
           <h2 class="hdr-h2">Pre-War Diversity &amp; Antisemitism — Continued (Stages 3–5)</h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1933–1948</div>
+        <div class="hdr-dt" style="background: var(--navy);">Before 1933</div>
       </div>
     </div>
 
@@ -1608,7 +1610,7 @@
           <span>02</span>
         </div>
         <div class="hdr-tt">
-          <div class="hdr-kt">YEAR 9 HISTORY · THE SHOAH / THE HOLOCAUST (1933–1948)</div>
+          <div class="hdr-kt">YEAR 9 HISTORY · THE SHOAH / THE HOLOCAUST (PRE-1933–1948)</div>
           <h2 class="hdr-h2">Stripping Rights &amp; Kristallnacht</h2>
         </div>
         <div class="hdr-dt">1933–1939</div>
@@ -1703,7 +1705,7 @@
           <span>02</span>
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
-          <div class="hdr-kt">YEAR 9 HISTORY · THE SHOAH / THE HOLOCAUST (1933–1948)</div>
+          <div class="hdr-kt">YEAR 9 HISTORY · THE SHOAH / THE HOLOCAUST (PRE-1933–1948)</div>
           <h2 class="hdr-h2">Stripping Rights &amp; Kristallnacht — Continued (Stages 3–5)</h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1935–1939</div>
@@ -1772,7 +1774,7 @@
           <span>03</span>
         </div>
         <div class="hdr-tt">
-          <div class="hdr-kt">YEAR 9 HISTORY · THE SHOAH / THE HOLOCAUST (1933–1948)</div>
+          <div class="hdr-kt">YEAR 9 HISTORY · THE SHOAH / THE HOLOCAUST (PRE-1933–1948)</div>
           <h2 class="hdr-h2">WWII Outbreak &amp; Ghettoisation</h2>
         </div>
         <div class="hdr-dt">1939–1941</div>
@@ -1867,7 +1869,7 @@
           <span>03</span>
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
-          <div class="hdr-kt">YEAR 9 HISTORY · THE SHOAH / THE HOLOCAUST (1933–1948)</div>
+          <div class="hdr-kt">YEAR 9 HISTORY · THE SHOAH / THE HOLOCAUST (PRE-1933–1948)</div>
           <h2 class="hdr-h2">WWII Outbreak &amp; Ghettoisation — Continued (Stages 3–5)</h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1940–1943</div>
@@ -1936,7 +1938,7 @@
           <span>04</span>
         </div>
         <div class="hdr-tt">
-          <div class="hdr-kt">YEAR 9 HISTORY · THE SHOAH / THE HOLOCAUST (1933–1948)</div>
+          <div class="hdr-kt">YEAR 9 HISTORY · THE SHOAH / THE HOLOCAUST (PRE-1933–1948)</div>
           <h2 class="hdr-h2">Barbarossa &amp; The Holocaust by Bullets</h2>
         </div>
         <div class="hdr-dt">1941–1942</div>
@@ -2031,7 +2033,7 @@
           <span>04</span>
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
-          <div class="hdr-kt">YEAR 9 HISTORY · THE SHOAH / THE HOLOCAUST (1933–1948)</div>
+          <div class="hdr-kt">YEAR 9 HISTORY · THE SHOAH / THE HOLOCAUST (PRE-1933–1948)</div>
           <h2 class="hdr-h2">Barbarossa &amp; The Holocaust by Bullets — Continued (Stages 3–5)</h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">Sept 1941</div>
@@ -2100,7 +2102,7 @@
           <span>05</span>
         </div>
         <div class="hdr-tt">
-          <div class="hdr-kt">YEAR 9 HISTORY · THE SHOAH / THE HOLOCAUST (1933–1948)</div>
+          <div class="hdr-kt">YEAR 9 HISTORY · THE SHOAH / THE HOLOCAUST (PRE-1933–1948)</div>
           <h2 class="hdr-h2">The "Final Solution" &amp; Armed Resistance</h2>
         </div>
         <div class="hdr-dt">1942–1944</div>
@@ -2195,7 +2197,7 @@
           <span>05</span>
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
-          <div class="hdr-kt">YEAR 9 HISTORY · THE SHOAH / THE HOLOCAUST (1933–1948)</div>
+          <div class="hdr-kt">YEAR 9 HISTORY · THE SHOAH / THE HOLOCAUST (PRE-1933–1948)</div>
           <h2 class="hdr-h2">The "Final Solution" &amp; Armed Resistance — Continued (Stages 3–5)</h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1942–1944</div>
@@ -2264,7 +2266,7 @@
           <span>06</span>
         </div>
         <div class="hdr-tt">
-          <div class="hdr-kt">YEAR 9 HISTORY · THE SHOAH / THE HOLOCAUST (1933–1948)</div>
+          <div class="hdr-kt">YEAR 9 HISTORY · THE SHOAH / THE HOLOCAUST (PRE-1933–1948)</div>
           <h2 class="hdr-h2">Responsibility, Complicity &amp; Rescue across Europe</h2>
         </div>
         <div class="hdr-dt">1933–1948</div>
@@ -2359,7 +2361,7 @@
           <span>06</span>
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
-          <div class="hdr-kt">YEAR 9 HISTORY · THE SHOAH / THE HOLOCAUST (1933–1948)</div>
+          <div class="hdr-kt">YEAR 9 HISTORY · THE SHOAH / THE HOLOCAUST (PRE-1933–1948)</div>
           <h2 class="hdr-h2">Responsibility, Complicity &amp; Rescue across Europe — Continued (Stages 3–5)</h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1933–1948</div>
@@ -2428,7 +2430,7 @@
           <span>07</span>
         </div>
         <div class="hdr-tt">
-          <div class="hdr-kt">YEAR 9 HISTORY · THE SHOAH / THE HOLOCAUST (1933–1948)</div>
+          <div class="hdr-kt">YEAR 9 HISTORY · THE SHOAH / THE HOLOCAUST (PRE-1933–1948)</div>
           <h2 class="hdr-h2">Liberation, Aftermath &amp; Legacy of Memory</h2>
         </div>
         <div class="hdr-dt">1944–1948</div>
@@ -2523,7 +2525,7 @@
           <span>07</span>
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
-          <div class="hdr-kt">YEAR 9 HISTORY · THE SHOAH / THE HOLOCAUST (1933–1948)</div>
+          <div class="hdr-kt">YEAR 9 HISTORY · THE SHOAH / THE HOLOCAUST (PRE-1933–1948)</div>
           <h2 class="hdr-h2">Liberation, Aftermath &amp; Legacy of Memory — Continued (Stages 3–5)</h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1945–1948</div>
@@ -2592,7 +2594,7 @@
           <span>14</span>
         </div>
         <div class="subpage-tt">
-          <div class="subpage-kicker">YEAR 9 HISTORY · THE SHOAH / THE HOLOCAUST (1933–1948) · ESSENTIAL VOCABULARY BANK</div>
+          <div class="subpage-kicker">YEAR 9 HISTORY · THE SHOAH / THE HOLOCAUST (PRE-1933–1948) · ESSENTIAL VOCABULARY BANK</div>
           <h2>Key Historical Terms &amp; Precision Vocabulary</h2>
         </div>
         <div class="subpage-pill">1933–1948</div>
@@ -2732,7 +2734,7 @@
           <span>35</span>
         </div>
         <div class="subpage-tt">
-          <div class="subpage-kicker">YEAR 9 HISTORY · THE SHOAH / THE HOLOCAUST (1933–1948) · KNOWLEDGE CHECK</div>
+          <div class="subpage-kicker">YEAR 9 HISTORY · THE SHOAH / THE HOLOCAUST (PRE-1933–1948) · KNOWLEDGE CHECK</div>
           <h2>Knowledge Check &amp; Review Questions · Part I (Questions 1–20)</h2>
         </div>
         <div class="subpage-pill">Quiet Review</div>
@@ -2800,8 +2802,8 @@
           <span>35</span>
         </div>
         <div class="subpage-tt">
-          <div class="subpage-kicker">YEAR 9 HISTORY · THE SHOAH / THE HOLOCAUST (1933–1948) · KNOWLEDGE CHECK</div>
-          <h2>Knowledge Check &amp; Review Questions · Part II (Questions 21–35)</h2>
+          <div class="subpage-kicker">YEAR 9 HISTORY · THE SHOAH / THE HOLOCAUST (PRE-1933–1948) · KNOWLEDGE CHECK</div>
+          <h2>Knowledge Check &amp; Review Questions · Part II (Q21–35)</h2>
         </div>
         <div class="subpage-pill">Quiet Review</div>
       </div>
@@ -2810,35 +2812,35 @@
         <b>Classroom &amp; Independent Review:</b> Answer these questions in full sentences in your exercise book or discuss them thoughtfully with a partner using the page references shown. No answers are printed so this classroom textbook remains reusable.
       </div>
 
-      <div class="quiz-grid quiz-grid-2col" style="gap: 11.5px;">
+      <div class="quiz-grid quiz-grid-2col" style="gap: 11.9px;">
         
-        <div class="quiz-card" style="padding: 12.4px 12px;">
+        <div class="quiz-card" style="padding: 12.9px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.88pt;"><span class="quiz-e-pill">E5</span> Enquiry 05: The "Final Solution" &amp; Armed Resistance</span>
+            <span class="quiz-card-tt" style="font-size: 9.98pt;"><span class="quiz-e-pill">E5</span> Enquiry 05: The "Final Solution" &amp; Armed Resistance</span>
             <span class="quiz-card-loc">pp. 12–13</span>
           </div>
-          <ol class="quiz-ol" start="21" style="font-size: 11.15pt; line-height: 1.52;">
-            <li style="margin-bottom: 5.6px;">Which senior SS official chaired the ninety-minute Wannsee Conference in Berlin?</li><li style="margin-bottom: 5.6px;">Which SS officer compiled the European population statistics and recorded the minutes at Wannsee?</li><li style="margin-bottom: 5.6px;">How many Jews across Europe did Adolf Eichmann’s Wannsee list calculate for total eradication?</li><li style="margin-bottom: 5.6px;">What was the top-secret SS codename for exterminating all 2.2 million Jews in the General Government of Poland?</li><li style="margin-bottom: 0px;">How did the three secret 1942 Nazi killing centres in occupied Poland differ from Nazi prison camps?</li>
+          <ol class="quiz-ol" start="21" style="font-size: 11.35pt; line-height: 1.54;">
+            <li style="margin-bottom: 5.9px;">Which senior SS official chaired the ninety-minute Wannsee Conference in Berlin?</li><li style="margin-bottom: 5.9px;">Which SS officer compiled the European population statistics and recorded the minutes at Wannsee?</li><li style="margin-bottom: 5.9px;">How many Jews across Europe did Adolf Eichmann’s Wannsee list calculate for total eradication?</li><li style="margin-bottom: 5.9px;">What was the top-secret SS codename for exterminating all 2.2 million Jews in the General Government of Poland?</li><li style="margin-bottom: 0px;">How did the three secret 1942 Nazi killing centres in occupied Poland differ from Nazi prison camps?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 12.4px 12px;">
+        <div class="quiz-card" style="padding: 12.9px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.88pt;"><span class="quiz-e-pill">E6</span> Enquiry 06: Responsibility, Complicity &amp; Rescue across Europe</span>
+            <span class="quiz-card-tt" style="font-size: 9.98pt;"><span class="quiz-e-pill">E6</span> Enquiry 06: Responsibility, Complicity &amp; Rescue across Europe</span>
             <span class="quiz-card-loc">pp. 14–15</span>
           </div>
-          <ol class="quiz-ol" start="26" style="font-size: 11.15pt; line-height: 1.52;">
-            <li style="margin-bottom: 5.6px;">Which German national railway system scheduled deportation trains carrying millions of Jews to death camps?</li><li style="margin-bottom: 5.6px;">Why could small German SS teams empty entire Jewish communities across Europe so rapidly between 1942 and 1944?</li><li style="margin-bottom: 5.6px;">Which collaborationist French regime enacted antisemitic laws and used French police to round up Jews?</li><li style="margin-bottom: 5.6px;">Over how many Jewish people were arrested by French police in Paris during the July 1942 Vel’ d’Hiv roundup?</li><li style="margin-bottom: 0px;">How many Hungarian Jews were deported to Auschwitz in 1944 by Hungarian authorities working with Adolf Eichmann?</li>
+          <ol class="quiz-ol" start="26" style="font-size: 11.35pt; line-height: 1.54;">
+            <li style="margin-bottom: 5.9px;">Which German national railway system scheduled deportation trains carrying millions of Jews to death camps?</li><li style="margin-bottom: 5.9px;">Why could small German SS teams empty entire Jewish communities across Europe so rapidly between 1942 and 1944?</li><li style="margin-bottom: 5.9px;">Which collaborationist French regime enacted antisemitic laws and used French police to round up Jews?</li><li style="margin-bottom: 5.9px;">Over how many Jewish people were arrested by French police in Paris during the July 1942 Vel’ d’Hiv roundup?</li><li style="margin-bottom: 0px;">How many Hungarian Jews were deported to Auschwitz in 1944 by Hungarian authorities working with Adolf Eichmann?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 12.4px 12px;">
+        <div class="quiz-card" style="padding: 12.9px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.88pt;"><span class="quiz-e-pill">E7</span> Enquiry 07: Liberation, Aftermath &amp; Legacy of Memory</span>
+            <span class="quiz-card-tt" style="font-size: 9.98pt;"><span class="quiz-e-pill">E7</span> Enquiry 07: Liberation, Aftermath &amp; Legacy of Memory</span>
             <span class="quiz-card-loc">pp. 16–17</span>
           </div>
-          <ol class="quiz-ol" start="31" style="font-size: 11.15pt; line-height: 1.52;">
-            <li style="margin-bottom: 5.6px;">Which SS chief ordered the brutal evacuation of concentration camps as Allied armies closed in during 1944–1945?</li><li style="margin-bottom: 5.6px;">Why did SS guards force starving prisoners onto brutal winter evacuations as Allied armies advanced?</li><li style="margin-bottom: 5.6px;">What thin clothing and footwear were camp prisoners forced to wear across freezing roads during the death marches?</li><li style="margin-bottom: 5.6px;">Approximately how many prisoners perished overall on the death marches in the final months of the war?</li><li style="margin-bottom: 0px;">Which British Army division liberated Bergen-Belsen in northern Germany on 15 April 1945?</li>
+          <ol class="quiz-ol" start="31" style="font-size: 11.35pt; line-height: 1.54;">
+            <li style="margin-bottom: 5.9px;">Which SS chief ordered the brutal evacuation of concentration camps as Allied armies closed in during 1944–1945?</li><li style="margin-bottom: 5.9px;">Why did SS guards force starving prisoners onto brutal winter evacuations as Allied armies advanced?</li><li style="margin-bottom: 5.9px;">What thin clothing and footwear were camp prisoners forced to wear across freezing roads during the death marches?</li><li style="margin-bottom: 5.9px;">Approximately how many prisoners perished overall on the death marches in the final months of the war?</li><li style="margin-bottom: 0px;">Which British Army division liberated Bergen-Belsen in northern Germany on 15 April 1945?</li>
           </ol>
         </div>
       </div>

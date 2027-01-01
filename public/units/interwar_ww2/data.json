@@ -743,7 +743,7 @@
   "lessons": [
     {
       "id": "l1_collapse_of_democracy",
-      "title": "Enquiry 1: Democracy vs Dictatorship in Interwar Europe (1919–1933)",
+      "title": "Enquiry 1: Democracy vs Dictatorship in Interwar Europe (1919–1938)",
       "card_image": "/images/interwar_ww2/l01_b5_first_hitler_cabinet_1933.jpg",
       "card_position": "center 25%",
       "prologue": "In 1918, four fallen empires gave way to young parliaments across a tired Europe. As street fights and hunger grew, rival strongmen tested what people would give up for order.",
@@ -4357,8 +4357,8 @@
       "quiz": [
         {
           "stage": 1,
-          "question": "What rapid German tactic combining tanks hit western Europe in May 1940?",
-          "q": "What rapid German tactic combining tanks hit western Europe in May 1940?",
+          "question": "What rapid German tactic combining tanks and aircraft hit western Europe in May 1940?",
+          "q": "What rapid German tactic combining tanks and aircraft hit western Europe in May 1940?",
           "options": [
             "Trench deadlock",
             "Blitzkrieg",
@@ -4772,7 +4772,7 @@
           "paraRef": "[3.5]",
           "prose_hash": "7397180901",
           "heading": "Why did secret codebreaking at Bletchley Park matter to Britain’s survival?",
-          "date": "1940–1941"
+          "date": "1940–1945"
         }
       ],
       "causal_domino_spine": {
@@ -5146,7 +5146,7 @@
         "items": [
           {
             "stage": 1,
-            "question": "What rapid German tactic combining tanks hit western Europe in May 1940?",
+            "question": "What rapid German tactic combining tanks and aircraft hit western Europe in May 1940?",
             "answer": "Blitzkrieg",
             "explanation": "Fast Blitzkrieg tank columns punched through the Ardennes forest and cut off Allied armies."
           },

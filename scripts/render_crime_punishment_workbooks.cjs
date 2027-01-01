@@ -9,11 +9,11 @@
  *  - KT1–KT4 (16 Pages = 4 folded A3 sheets each):
  *      p.1:      Split-Column Colour Front Cover (Zero Sidebars) + Paper 1 Sec B Guide + Official 1HI0/10 Spec Checklist
  *      pp.2–13:  4 × 3-page Enquiries (Open 16mm-margin Verso + Borderless 8.5mm Exam Recto/Verso + Stage 1 worked cue on KT1 p.2 ONLY)
- *      pp.14–15: Synoptic Spread (Center-Spine Mind-Map Canvas + Chronology, Factor Matrix & Open 26mm-margin Notes)
+ *      pp.14–15: Synoptic Spread (Centre-Spine Mind-Map Canvas + Chronology, Factor Matrix & Open 26mm-margin Notes)
  *      p.16:     Editorial Back Cover (4 Lesson Progress Cards + Inline Score Strip + DIRT Review + 6 Anchor Dates + Hub QR)
  *  - KT5 Whitechapel (20 Pages = 5 folded A3 sheets — Full Western Front Paper 1 Section A Blueprint):
  *      p.1:      Split-Column Colour Front Cover (Zero Sidebars) + Paper 1 Sec A Guide + Official 1HI0/10 Whitechapel Checklist
- *      pp.2–3:   2-Page Revision Timeline & Center-Spine Mind-Map Canvas (Milestones 1–6, c1870–c1900)
+ *      pp.2–3:   2-Page Revision Timeline & Centre-Spine Mind-Map Canvas (Milestones 1–6, c1870–c1900)
  *      pp.4–19:  4 × 4-page Enquiries (p1 Open Verso + p2 Sources A & B Q2(a) + p3 Q2(a) Cont. & 3× Q1 Drills + p4 2× Q2(b) Follow-Ups C & D)
  *      p.20:     Editorial Back Cover (4 Lesson Progress Cards + Inline Score Strip + DIRT Review + 6 Anchor Dates + Hub QR)
  *
@@ -187,8 +187,8 @@ const KT_METADATA = {
       { num: 2, date: '1066–c1087', title: 'Norman Forest Laws & Murdrum Fine', kt: 'KT 1.2', leftCue: 'Poaching Made a Social Crime', rightCue: 'Wergild Ended; Fines Paid to Crown', teacherLeft: 'William I fenced 30% of England as Royal Forest, punishing deer poaching or dog-owning with blinding and hanging.', teacherRight: 'Normans kept tithings (frankpledge) but replaced kin Wergild with royal fines, the collective Murdrum fine, and trial by combat.' },
       { num: 3, date: '1166 & 1194', title: 'Henry II’s Assize & Royal Coroners', kt: 'KT 1.3', leftCue: 'Assize of Clarendon & Royal Justices', rightCue: 'County Gaols & Coroners (1194)', teacherLeft: 'Henry II sent royal travelling justices (eyres) to hear serious pleas using Common Law and 12-man jury presentments.', teacherRight: 'Ordered sheriffs to build county gaols to hold suspects and appointed coroners in 1194 to investigate unnatural deaths.' },
       { num: 4, date: '1215', title: 'Sanctuary, Benefit of Clergy & Ordeal Ban', kt: 'KT 1.4', leftCue: '40-Day Sanctuary & Psalm 51 Neck Verse', rightCue: 'Pope Innocent III Ends Trial by Ordeal', teacherLeft: 'Fugitives claiming Sanctuary had 40 days to abjure the realm; literate men read Psalm 51 for lenient Church courts.', teacherRight: 'Fourth Lateran Council (1215) forbade priests from blessing ordeals, compelling Henry III (1219) to adopt 12-man petty juries.' },
-      { num: 5, date: '1285–1361', title: 'Parish Constables & Justices of the Peace', kt: 'KT 1.3', leftCue: '1285 Statute of Winchester', rightCue: '1361 Justices of the Peace Act', teacherLeft: 'Appointed unpaid parish constables for one-year terms to lead the hue and cry and organise night watchmen.', teacherRight: 'Crown-appointed gentry JPs met four times yearly at Quarter Sessions, eroding local feudal manor courts.' },
-      { num: 6, date: '1351', title: 'Statute of Labourers & Treason Act', kt: 'KT 1.3', leftCue: 'Post-Black Death Wage Controls', rightCue: 'Hanged, Drawn & Quartered Codified', teacherLeft: 'Lords criminalised peasants demanding higher post-plague wages or leaving their village without permission.', teacherRight: '1351 Treason Act defined High and Petty Treason, codifying hanging, drawing, and quartering (burning for women).' },
+      { num: 5, date: '1285', title: 'Statute of Winchester & Parish Constables', kt: 'KT 1.3', leftCue: 'Hue & Cry + Watchmen', rightCue: 'Unpaid local policing' },
+      { num: 6, date: '1351–1361', title: 'Labourers, Treason & Justices of the Peace Acts', kt: 'KT 1.3', leftCue: '1351 Wages & High Treason', rightCue: '1361 Crown-appointed JPs' },
     ],
     synoptic: {
       chronologyItems: [
@@ -754,7 +754,7 @@ function buildLessonConfig(lesson, globalIdx, idxInKt, ktNum) {
       scoreBoxText: isVerdict16 ? 'Mark: &nbsp;&nbsp;&nbsp; / 16 &nbsp;+&nbsp; SPaG: &nbsp;&nbsp; / 4' : 'Mark: &nbsp;&nbsp;&nbsp;&nbsp; / 12',
       tariff: isVerdict16
         ? `Question ${extQNum.slice(1)} &bull; Evaluative Verdict Essay [16 Marks + 4 SPaG &bull; 30 mins]`
-        : 'Question 4 &bull; Explain Why Causation Essay [12 Marks &bull; 18 mins]',
+        : 'Question 4 &bull; Explain Why Causation Essay [12 Marks &bull; 15 mins]',
       stem: isVerdict16
         ? `${String(extQ.question || '').split('\nYou may use')[0].replace(/^Q\d+\.?\s*/i, '').replace(/\n+/g, ' ').trim()} [16 marks + 4 SPaG]`
         : `${cleanQuestionStem(extQ.question)} [12 marks]`,
@@ -843,7 +843,7 @@ function renderCpFrontCover(booklet, imgMap) {
       <div style="background: #ffffff; border: 1.2px solid #cbd5e1; border-top: 2.8px solid #0f766e; border-radius: 3px; padding: 5px 7px;">
         <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2px;">
           <span style="background: #0f172a; color: #5eead4; font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 900; padding: 1px 5px; border-radius: 2px;">Q4 &bull; 12 MARKS</span>
-          <span style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 800; color: #0f766e;">18 mins</span>
+          <span style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 800; color: #0f766e;">15 mins</span>
         </div>
         <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 9.5pt; font-weight: 900; color: #0f172a; margin-bottom: 2px;">Explain Why (Causation)</div>
         <div style="font-family: 'Inter', sans-serif; font-size: 7.9pt; line-height: 1.26; color: #1e293b;">Write 3 PEEL paragraphs (own facts beyond stimulus), ending each with a mini-judgement.</div>
@@ -1268,7 +1268,7 @@ function renderThematicExamPages(cfg, page2Num, page3Num, booklet, totalPages = 
       </div>
 
       <div style="border: 1.2px solid #000000; border-radius: 2.5px; padding: 2px 7px; background: #f4f4f5; display: flex; justify-content: space-between; align-items: center; flex-shrink: 0; margin-bottom: 2px; font-family: 'Inter', sans-serif; font-size: 6.5pt;">
-        <span><strong>Mind-Map Branch:</strong> At the end of this lesson, add ${cfg.code} branches to your Center-Spine Mind-Map (Page 14).</span>
+        <span><strong>Mind-Map Branch:</strong> At the end of this lesson, add ${cfg.code} branches to your Centre-Spine Mind-Map (Page 14).</span>
         <span style="font-weight: 900; white-space: nowrap;">&#9633; Added to p.14</span>
       </div>
 

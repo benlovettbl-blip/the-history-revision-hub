@@ -81,7 +81,11 @@ function deriveLessonPeriod(rawTitle, wbStages, fallback = '') {
     if (dates.length > 1) {
       const firstYr = (dates[0].match(/\d{4}/) || [])[0];
       const lastYr = (dates[dates.length - 1].match(/\d{4}/g) || []).pop();
+      if (/present/i.test(dates[dates.length - 1]) && firstYr) return `${firstYr}–Present`;
       if (firstYr && lastYr && firstYr !== lastYr) return `${firstYr}–${lastYr}`;
+      const fm = dates[0].match(/\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sept|Sep|Oct|Nov|Dec)\b/i);
+      const lm = dates[dates.length - 1].match(/\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sept|Sep|Oct|Nov|Dec)\b/i);
+      if (firstYr && fm && lm && fm[1] !== lm[1]) return `${fm[1]}–${lm[1]} ${firstYr}`;
       return /\d{4}/.test(dates[0]) ? dates[0] : fallback;
     }
   }
@@ -141,6 +145,11 @@ function cleanProseHtml(rawHtml) {
     .replace(/\*\*\*(.+?)\*\*\*/g, '<strong><em>$1</em></strong>')
     .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
     .replace(/\*(.+?)\*/g, '<em>$1</em>')
+    .replace(/\btoward\b/g, 'towards')
+    .replace(/\bToward\b/g, 'Towards')
+    .replace(/\bjudgment\b/g, 'judgement')
+    .replace(/\bJudgment\b/g, 'Judgement')
+    .replace(/,died\b/g, ', died')
     .trim();
 }
 
@@ -173,6 +182,25 @@ async function encodeHeroImage(relPath) {
   return `data:image/jpeg;base64,${buf.toString('base64')}`;
 }
 
+function pickStageBalancedRecallQuestions(lesson, count = 5, fallbackList = null) {
+  const pool = Array.isArray(lesson.quiz) ? lesson.quiz : [];
+  if (pool.length === 0) return pickLessonRecallQuestions(lesson, count, fallbackList);
+  const picked = [];
+  for (let st = 1; st <= 5 && picked.length < count; st++) {
+    const cand = pool.find((item) => Number(item.stage) === st && !picked.includes(stripTags(item.question || item.q || '')));
+    if (cand) {
+      const q = stripTags(cand.question || cand.q || '');
+      if (q && q.length <= 135) picked.push(q);
+    }
+  }
+  if (picked.length < count) {
+    for (const q of pickLessonRecallQuestions(lesson, count + 5, fallbackList)) {
+      if (picked.length >= count) break;
+      if (!picked.includes(q)) picked.push(q);
+    }
+  }
+  return picked.slice(0, count);
+}
 function pickLessonRecallQuestions(lesson, count = 5, fallbackList = null) {
   if (Array.isArray(fallbackList) && fallbackList.length >= count) {
     return fallbackList.slice(0, count);
@@ -424,7 +452,7 @@ function renderQuizPageHtml({
           const numStr = String(globalIdx + 1).padStart(2, '0');
           const dispTitle = stripTrailingDate(cleanLessonTitle(lesson.title));
           const fb = cfg.quizFallbacks?.[globalIdx + 1] || null;
-          const qs = pickLessonRecallQuestions(lesson, questionsPerLesson, fb);
+          const qs = cfg.template === '8p_ks3' ? pickStageBalancedRecallQuestions(lesson, questionsPerLesson, fb) : pickLessonRecallQuestions(lesson, questionsPerLesson, fb);
           const cardStart = runningQ;
           runningQ += qs.length;
           const prefixLabel = isKs2 ? `Lesson ${globalIdx + 1}` : `Enquiry ${numStr}`;
@@ -661,7 +689,10 @@ function renderTwoPageSpreadLessonHtml(cfg, lesson, lIdx, versoPageNum, totalPag
       })
       .join('\n');
 
-  const rectoDate = deriveLessonPeriod('', wbStages.slice(2), lessonDate || cfg.period);
+  const rectoStages = wbStages.slice(2);
+  const rawRectoHasPresent = rectoStages.some(st => /present/i.test(String(st?.date || st?.dates || '')));
+  let rectoDate = deriveLessonPeriod('', rectoStages, lessonDate || cfg.period);
+  if (rawRectoHasPresent && !/present/i.test(rectoDate)) { const sy = (rectoDate.match(/\d{4}/) || [])[0]; rectoDate = sy ? `${sy}–Present` : (lessonDate || cfg.period); }
 
   const versoBridgeTitles = rectoBlocks
     .map((b, i) => `Stage ${versoBlocks.length + i + 1}: ${normalizeHeadingPunctuation(stripTrailingDate(b.title || b.heading || `Part ${i + 1}`))}`)
@@ -982,7 +1013,7 @@ async function buildUnitHtml(cfg) {
       <div class="cover-synopsis-card" style="${triptychPanels ? 'padding: 7.5px 12px; margin-bottom: 6px;' : ''}">
         <div class="syn-head">
           <span class="syn-kicker">${esc(cfg.synopsisKicker || 'THE BIG STORY')} · ${esc(cfg.period)}</span>
-          <span class="syn-tag">${esc(cfg.overviewTag || '100% Verbatim Curriculum Narrative')}</span>
+          <span class="syn-tag">${esc(cfg.overviewTag || 'Curriculum Overview')}</span>
         </div>
         <p class="syn-body" style="${triptychPanels ? 'font-size: 9.8pt; line-height: 1.42;' : ''}">${esc(cfg.synopsis)}</p>
       </div>
@@ -1231,7 +1262,7 @@ async function buildUnitHtml(cfg) {
       pageNum: 20,
       totalPages,
       totalQuestionsLabel: '35',
-      subTitleLabel: `${cfg.quizTitlePrefix || 'Master Knowledge Retrieval Quiz'} · Part II (Questions 21–35)`,
+      subTitleLabel: `${cfg.quizTitlePrefix || 'Master Knowledge Retrieval Quiz'} · Part II (Q21–35)`,
       pageLocatorFn: spreadLoc,
       twoColCards: true,
     });
@@ -2150,7 +2181,9 @@ async function buildUnitHtml(cfg) {
       justify-content: flex-start;
       gap: 9px;
     }
-    .quiz-grid.quiz-grid-2col {
+    .quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) .quiz-ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; row-gap: 5px; }
+.quiz-grid.quiz-grid-2col {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;

@@ -2446,7 +2446,7 @@ export default {
         "verdictPrompt": "My Verdict: Was William’s victory caused more by Harold’s bad luck or by superior Norman leadership and tactics?",
         "bottomSource": {
           "heading": "Source C • Anglo-Saxon Chronicle on Stamford Bridge (Sept 1066)",
-          "accessNote": "Inspect Bayeux Scene 23 on Whiteboard or scan QR at home",
+          "accessNote": "Inspect Harold’s 1064 Oath (Bayeux Scene 23 — William’s claim to invade) via Whiteboard or QR",
           "tourId": "bayeux_scene23",
           "qrLabel": "Bayeux Scene 23",
           "extract": "“Then came Harold king of the English upon them unawares beyond the bridge, and they joined battle together, and fought very stubbornly long into the day. There was Harald king of Norway slain, and Earl Tostig, and numberless men with them...”",

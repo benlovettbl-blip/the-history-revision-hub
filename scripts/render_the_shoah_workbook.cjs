@@ -60,7 +60,7 @@ const PHASE_MAP = {
   3: 'PHASE 3 • WAR & GHETTOS (1939–1941)',
   4: 'PHASE 4 • MASS MURDER (1941–1942)',
   5: 'PHASE 4 • DEATH CAMPS & REVOLT (1942–1944)',
-  6: 'PHASE 4 • COMPLICITY & RESCUE (1939–1945)',
+  6: 'PHASE 5 • COMPLICITY & RESCUE (1939–1945)',
   7: 'AFTERMATH • LIBERATION & JUSTICE (1944–1948)',
 };
 
@@ -1259,7 +1259,7 @@ function renderBackCover(configs) {
       { date: 'Nov 1940', event: 'Warsaw Ghetto sealed behind brick walls' },
       { date: '22 June 1941', event: 'Operation Barbarossa & mass shootings' },
       { date: '20 Jan 1942', event: 'Wannsee Conference coordinates genocide' },
-      { date: '19 Apr 1943 / 1945', event: 'Warsaw Uprising / Camp Liberation' },
+      { date: '19 Apr 1943 / Jan–May 1945', event: 'Warsaw Ghetto Uprising / Camp Liberation' },
     ],
     footerRight: 'Voluntary audio transcripts & pastoral care info inside (p. 34) • historystep.co.uk',
   });

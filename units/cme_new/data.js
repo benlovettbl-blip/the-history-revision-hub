@@ -3990,7 +3990,7 @@ export default {
           {
             "stage": 2,
             "question": "What was the name of the unified alliance formed in October 1945 between the Haganah, Irgun, and Lehi to coordinate armed attacks against British rule?",
-            "answer": "The Hebrew Resistance Movement (United Resistance Movement)",
+            "answer": "The Hebrew Resistance Movement",
             "explanation": "Between October 1945 and August 1946, the Haganah, Irgun, and Lehi operated under a joint command to sabotage British radar stations, railways, and bridges across Palestine."
           },
           {
@@ -4002,7 +4002,7 @@ export default {
           {
             "stage": 3,
             "question": "Which militant Zionist organisation, led by Menachem Begin, broke away from the Haganah to wage an aggressive armed campaign against British rule?",
-            "answer": "The Irgun (Etzel)",
+            "answer": "Irgun Zvai Leumi",
             "explanation": "Menachem Begin took command of the Irgun in 1943, declaring a revolt against British rule and carrying out bombings, sabotage, and guerrilla strikes against British military targets."
           },
           {
@@ -6451,13 +6451,13 @@ export default {
           {
             "stage": 2,
             "question": "What national military organisation was created by David Ben-Gurion during the 1948 war by merging the Haganah, Irgun, and Lehi into a single force?",
-            "answer": "The Israeli Defence Forces (IDF)",
+            "answer": "The Israeli Defence Forces",
             "explanation": "Ben-Gurion established the IDF (Tzahal) on 26 May 1948 and ordered the dissolution of separate underground militias to establish unified state command and control."
           },
           {
             "stage": 2,
             "question": "Which United Nations mediator negotiated the four-week First Truce in June 1948 before being assassinated by Lehi in September?",
-            "answer": "Count Folke Bernadotte",
+            "answer": "Folke Bernadotte",
             "explanation": "Swedish diplomat Count Folke Bernadotte brokered the crucial four-week truce in June 1948. He was later assassinated in Jerusalem by the militant group Lehi in September 1948."
           },
           {
@@ -8511,7 +8511,7 @@ export default {
           {
             "stage": 5,
             "question": "What political union was formed in February 1958, uniting Egypt and Syria under President Nasser's single leadership?",
-            "answer": "The United Arab Republic (UAR)",
+            "answer": "The United Arab Republic",
             "explanation": "Syria's leaders feared a Communist takeover and sought union with Cairo. The UAR lasted until September 1961, when Syrian army officers staged a coup and seceded from Egyptian domination."
           },
           {
@@ -8596,7 +8596,7 @@ export default {
             "<span class=\"para-ref\">[1.2]</span> To channel Palestinian resistance under Arab League supervision, the summit backed a dedicated political body. Meeting in Jordanian-ruled East Jerusalem in May 1964, veteran diplomat **Ahmad Shukeiri** founded the **Palestine Liberation Organisation** (PLO). Its National Charter declared Israel’s creation invalid and gave displaced camp refugees an official national voice for the first time."
           ],
           "act": 1,
-          "act_title": "Stage 1: The 1964 Cairo Conference & Founding of the PLO — Why did Arab leaders meet in Cairo and establish the PLO in January 1964?",
+          "act_title": "Stage 1: The 1964 Cairo Conference & Founding of the PLO — Why did Arab leaders back the PLO at Cairo in January 1964?",
           "theme_heading": "The 1964 Cairo Conference & Founding of the PLO",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> In January **1964**, President Nasser hosted thirteen Arab monarchs and presidents at the **Cairo Conference** to oppose Israeli water plans without stumbling into premature war. Escalating tension between Israel, Syria, and Jordan centred on the shared waters of the River Jordan. Even so, Nasser warned fellow leaders that Arab regular armies were not yet strong enough for open battle.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> To channel Palestinian resistance under Arab League supervision, the summit backed a dedicated political body. Meeting in Jordanian-ruled East Jerusalem in May 1964, veteran diplomat **Ahmad Shukeiri** founded the **Palestine Liberation Organisation** (PLO). Its National Charter declared Israel’s creation invalid and gave displaced camp refugees an official national voice for the first time.</p>",
           "sources": [
@@ -9459,7 +9459,7 @@ export default {
             "therefore": "Put the Palestinian cause back on the world stage; Yasser Arafat’s guerrilla group, Fatah, began launching independent sabotage raids into Israel.",
             "connective": "Disputes over vital water supplies soon escalated border clashes between Israel and Syria...",
             "exam_link": "Q2 Narrative Account: Marked the formal revival of Palestinian national resistance, leading to cross-border guerrilla raids.",
-            "question": "Why did Arab leaders meet in Cairo and establish the PLO in January 1964?",
+            "question": "Why did Arab leaders back the PLO at Cairo in January 1964?",
             "prose_hash": "4d4cd549f8"
           },
           {
@@ -9928,8 +9928,8 @@ export default {
         {
           "step": 1,
           "date": "Jan 1964",
-          "heading": "Why did Arab leaders meet in Cairo and establish the PLO in January 1964?",
-          "focus_clue": "Why did Arab leaders meet in Cairo and establish the PLO in January 1964?",
+          "heading": "Why did Arab leaders back the PLO at Cairo in January 1964?",
+          "focus_clue": "Why did Arab leaders back the PLO at Cairo in January 1964?",
           "words": [
             {
               "term": "January 1964",
@@ -9947,8 +9947,8 @@ export default {
           "model_sentence": "Convening in <strong>January 1964</strong>, the <strong>First Arab League Summit</strong> met in Cairo to address Israel's newly opened <strong>National Water Carrier</strong> project.",
           "title": "The 1964 Cairo Conference & Founding of the PLO",
           "dates": "Jan 1964",
-          "question": "Why did Arab leaders meet in Cairo and establish the PLO in January 1964?",
-          "questionHeading": "Why did Arab leaders meet in Cairo and establish the PLO in January 1964?",
+          "question": "Why did Arab leaders back the PLO at Cairo in January 1964?",
+          "questionHeading": "Why did Arab leaders back the PLO at Cairo in January 1964?",
           "prose_hash": "4d4cd549f8"
         },
         {
@@ -12346,7 +12346,7 @@ export default {
           {
             "stage": 1,
             "question": "What peacekeeping force did President Nasser expel from the Sinai border in May 1967?",
-            "answer": "UNEF (UN Emergency Force)",
+            "answer": "The UN Emergency Force",
             "explanation": "Nasser demanded the immediate withdrawal of UNEF peacekeepers on 16 May 1967."
           },
           {
@@ -12404,7 +12404,7 @@ export default {
             "tier": "schema",
             "question": "Why did Israel’s sweeping military victory in June 1967 deepen political hostility instead of securing peace?",
             "answer": "Tripling territory and ruling over a million civilians hardened regional defiance at Khartoum",
-            "explanation": "Occupying Sinai, Gaza, the West Bank, East Jerusalem, and the Golan Heights provoked the Three Noes and prolonged conflict."
+            "explanation": "Israel’s June 1967 victory tripled its territory and placed over a million civilians under its rule, hardening regional defiance at Khartoum and deepening hostility."
           }
         ]
       },
@@ -14094,7 +14094,7 @@ export default {
           {
             "stage": 1,
             "question": "What immediate legal step did Israel take regarding East Jerusalem after the Six Day War?",
-            "answer": "Annexed it and declared the city unified under Israeli law",
+            "answer": "Annexed it and unified the city under Israeli law",
             "explanation": "Israel expanded Jerusalem's municipal boundaries and annexed East Jerusalem in June 1967."
           },
           {
@@ -15876,7 +15876,7 @@ export default {
           {
             "stage": 2,
             "question": "Which radical Palestinian organisation pioneered international airplane hijackings in the late 1960s?",
-            "answer": "The PFLP (Popular Front for the Liberation of Palestine)",
+            "answer": "The PFLP",
             "explanation": "The PFLP, led by George Habash, carried out international hijackings."
           },
           {
@@ -18160,7 +18160,7 @@ export default {
           {
             "stage": 2,
             "question": "Which advanced Soviet-supplied weapons did Egyptian forces use in October 1973 to neutralise Israeli air and armoured superiority?",
-            "answer": "Mobile surface-to-air (SAM) missile batteries and wire-guided anti-tank missiles",
+            "answer": "Surface-to-air SAM batteries and wire-guided anti-tank missiles",
             "explanation": "Dense Soviet SAM missile umbrellas shot down dozens of Israeli Skyhawks and Phantoms, while infantry armed with portable anti-tank missiles decimated early Israeli tank counter-attacks."
           },
           {
@@ -23186,7 +23186,7 @@ export default {
             "tier": "schema",
             "question": "Why did the exiled PLO leadership pivot toward a two-state policy in December 1988?",
             "answer": "Local rivals threatened authority while meeting strict American conditions ended Washington’s diplomatic boycott",
-            "explanation": "Fearing eclipse by UNLU and Hamas, Arafat renounced terrorism and accepted Resolution 242 to open direct US diplomacy."
+            "explanation": "In December 1988, the exiled PLO leadership adopted a two-state policy because local rivals threatened its authority and meeting American conditions ended Washington’s diplomatic boycott."
           }
         ]
       },
