@@ -896,3 +896,18 @@ dialog.ks1m-dialog::backdrop {
   padding: 3px;
   flex-shrink: 0;
 }
+
+/* Carpet Mode Listening Focus (desktop side-by-side) */
+@media (min-width: 961px) {
+  .ks1m-dlg-stage.is-listening-focus .ks1m-dlg-right {
+    opacity: 0.28;
+  }
+  .ks1m-dlg-stage.is-listening-focus .ks1m-dlg-right:is(:hover, :focus-within) {
+    opacity: 1;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .ks1m-dlg-right {
+      transition: opacity 0.28s ease;
+    }
+  }
+}

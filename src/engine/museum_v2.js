@@ -22,6 +22,37 @@ import {
   getMuseumV2UnitMeta,
 } from '../data/museum_v2/pilot_curated.js';
 
+const MUSEUM_TOUR_SPEED_KEY = 'hh_museum_tour_speed';
+const MUSEUM_TOUR_CC_KEY = 'hh_museum_tour_cc';
+const MUSEUM_SPEED_STEPS = [0.85, 1, 1.15];
+
+function loadSavedMuseumSpeed() {
+  try {
+    const val = Number(window.localStorage.getItem(MUSEUM_TOUR_SPEED_KEY));
+    if (MUSEUM_SPEED_STEPS.includes(val)) return val;
+  } catch (_) {}
+  return 1;
+}
+
+function saveMuseumSpeed(val) {
+  try {
+    window.localStorage.setItem(MUSEUM_TOUR_SPEED_KEY, String(val));
+  } catch (_) {}
+}
+
+function loadSavedMuseumCc() {
+  try {
+    return window.localStorage.getItem(MUSEUM_TOUR_CC_KEY) === '1';
+  } catch (_) {}
+  return false;
+}
+
+function saveMuseumCc(on) {
+  try {
+    window.localStorage.setItem(MUSEUM_TOUR_CC_KEY, on ? '1' : '0');
+  } catch (_) {}
+}
+
 const state = {
   unitScope: 'ALL', // 'ALL' or specific unitId
   view: 'galleries', // 'galleries' | 'timeline'
@@ -31,11 +62,14 @@ const state = {
   pilotOnly: false,
   activeExhibitId: null,
   hideLabelMode: false,
+  notesDrawerOpen: false,
   tourAudio: null,
   tourBeatIdx: 0,
   tourHasStarted: false,
   tourPlaying: false,
-  tourTranscriptOpen: false,
+  tourEnded: false,
+  tourCcOpen: loadSavedMuseumCc(),
+  tourSpeed: loadSavedMuseumSpeed(),
   pendingKs2AllScope: false,
   activeKs2AllScope: false,
 };
@@ -148,6 +182,64 @@ function formatLocationBadge(ex) {
   return stripped;
 }
 
+function exhibitHasStoryTour(ex) {
+  return Boolean(ex?.storyTour && Array.isArray(ex.storyTour.beats) && ex.storyTour.beats.length > 0);
+}
+
+function isCinemaModeActive(ex) {
+  return exhibitHasStoryTour(ex) && !state.hideLabelMode;
+}
+
+function syncCinemaDrawerUi(ex) {
+  const stageEl = document.getElementById('mv2-dlg-stage');
+  const bodyEl = document.getElementById('mv2-dlg-body');
+  const notesBtn = document.getElementById('mv2-btn-notes');
+  const notesSep = document.getElementById('mv2-notes-sep');
+  const tourNotesBtn = document.getElementById('mv2-tour-notes-btn');
+  const cinema = isCinemaModeActive(ex);
+  const isDesktop = typeof window === 'undefined' ? true : window.innerWidth > 980;
+
+  if (stageEl) {
+    stageEl.classList.toggle('is-cinema-mode', cinema);
+    stageEl.classList.toggle('is-notes-open', Boolean(cinema && state.notesDrawerOpen));
+  }
+  if (bodyEl) {
+    bodyEl.inert = Boolean(cinema && isDesktop && !state.notesDrawerOpen);
+  }
+  if (notesBtn) {
+    notesBtn.style.display = cinema ? '' : 'none';
+    notesBtn.setAttribute('aria-expanded', String(Boolean(cinema && state.notesDrawerOpen)));
+    notesBtn.textContent = state.notesDrawerOpen ? 'Close Notes' : 'Notes & Lessons';
+  }
+  if (notesSep) {
+    notesSep.style.display = cinema ? '' : 'none';
+  }
+  if (tourNotesBtn) {
+    tourNotesBtn.style.display = cinema ? '' : 'none';
+    tourNotesBtn.setAttribute('aria-expanded', String(Boolean(cinema && state.notesDrawerOpen)));
+    tourNotesBtn.classList.toggle('is-active', Boolean(cinema && state.notesDrawerOpen));
+  }
+}
+
+function setNotesDrawerOpen(open, ex) {
+  const target = Boolean(open);
+  state.notesDrawerOpen = target;
+  const activeEx =
+    ex ||
+    getMuseumV2ExhibitById(state.activeExhibitId, {
+      ks2Only: isKs2Scope(state.unitScope),
+      unitId: state.unitScope !== 'ALL' ? state.unitScope : '',
+    });
+  syncCinemaDrawerUi(activeEx);
+  if (target && isCinemaModeActive(activeEx) && typeof window !== 'undefined' && window.innerWidth > 980) {
+    const closeBtn = document.getElementById('mv2-drawer-close');
+    if (closeBtn) closeBtn.focus({ preventScroll: true });
+  } else if (!target && isCinemaModeActive(activeEx) && typeof window !== 'undefined' && window.innerWidth > 980) {
+    const notesBtn = document.getElementById('mv2-btn-notes');
+    if (notesBtn) notesBtn.focus({ preventScroll: true });
+  }
+}
+
 function ensureLightboxDialog() {
   if (typeof document === 'undefined') return null;
   let dlg = document.getElementById('hh-museum-v2-dialog');
@@ -162,6 +254,8 @@ function ensureLightboxDialog() {
       <div class="mv2-dlg-topbar">
         <div class="mv2-dlg-meta" id="mv2-dlg-meta"></div>
         <div class="mv2-dlg-actions">
+          <button type="button" class="mv2-ghost-btn mv2-notes-toggle-btn" id="mv2-btn-notes" aria-expanded="false" aria-controls="mv2-dlg-body" style="display:none;">Notes &amp; Lessons</button>
+          <span class="mv2-topbar-sep" id="mv2-notes-sep" aria-hidden="true" style="display:none;"></span>
           <button type="button" class="mv2-ghost-btn" id="mv2-btn-hidelabel" aria-pressed="false">Hide Label</button>
           <span class="mv2-topbar-sep" id="mv2-hidelabel-sep" aria-hidden="true"></span>
           <div class="mv2-nav-group" role="group" aria-label="Object navigation">
@@ -174,20 +268,43 @@ function ensureLightboxDialog() {
           </form>
         </div>
       </div>
-      <div class="mv2-dlg-stage">
+      <div class="mv2-dlg-stage" id="mv2-dlg-stage">
         <div class="mv2-dlg-left" id="mv2-dlg-left">
           <div class="mv2-left-content" id="mv2-dlg-left-content"></div>
         </div>
-        <div class="mv2-dlg-body">
+        <div class="mv2-dlg-body" id="mv2-dlg-body">
           <div class="mv2-dlg-stack" id="mv2-dlg-body-stack"></div>
         </div>
       </div>`;
 
     document.body.appendChild(dlg);
 
+    dlg.addEventListener('cancel', (e) => {
+      if (state.notesDrawerOpen && window.innerWidth > 980) {
+        const ex = getMuseumV2ExhibitById(state.activeExhibitId, {
+          ks2Only: isKs2Scope(state.unitScope),
+          unitId: state.unitScope !== 'ALL' ? state.unitScope : '',
+        });
+        if (isCinemaModeActive(ex)) {
+          e.preventDefault();
+          setNotesDrawerOpen(false, ex);
+        }
+      }
+    });
+
     dlg.addEventListener('close', () => {
       stopTourAudio();
+      state.notesDrawerOpen = false;
       dlg.returnValue = '';
+    });
+
+    window.addEventListener('resize', () => {
+      if (!dlg.open) return;
+      const ex = getMuseumV2ExhibitById(state.activeExhibitId, {
+        ks2Only: isKs2Scope(state.unitScope),
+        unitId: state.unitScope !== 'ALL' ? state.unitScope : '',
+      });
+      if (ex) syncCinemaDrawerUi(ex);
     });
 
     let pressedOutside = false;
@@ -216,26 +333,74 @@ function ensureLightboxDialog() {
       openMuseumV2Exhibit(items[(idx + 1) % items.length].id);
     });
 
+    dlg.querySelector('#mv2-btn-notes')?.addEventListener('click', () => {
+      setNotesDrawerOpen(!state.notesDrawerOpen);
+    });
+
     dlg.querySelector('#mv2-btn-hidelabel')?.addEventListener('click', () => {
-      stopTourAudio();
       state.hideLabelMode = !state.hideLabelMode;
+      if (state.hideLabelMode) {
+        state.notesDrawerOpen = false;
+      }
       const ex = getMuseumV2ExhibitById(state.activeExhibitId, {
         ks2Only: isKs2Scope(state.unitScope),
         unitId: state.unitScope !== 'ALL' ? state.unitScope : '',
       });
-      if (ex) renderLightboxContent(ex);
+      if (ex) renderLightboxContent(ex, { preserveTourStage: true });
     });
 
     document.addEventListener('keydown', (e) => {
       if (!dlg.open) return;
-      if (state.hideLabelMode && e.code === 'Space') {
+      const tag = e.target?.tagName?.toLowerCase() || '';
+      const isInteractiveTarget =
+        tag === 'input' ||
+        tag === 'textarea' ||
+        tag === 'select' ||
+        tag === 'button' ||
+        tag === 'a' ||
+        tag === 'summary' ||
+        Boolean(e.target?.isContentEditable);
+      if (isInteractiveTarget) return;
+
+      const ex = getMuseumV2ExhibitById(state.activeExhibitId, {
+        ks2Only: isKs2Scope(state.unitScope),
+        unitId: state.unitScope !== 'ALL' ? state.unitScope : '',
+      });
+      if (!ex) return;
+
+      if (e.code === 'Space') {
         e.preventDefault();
-        state.hideLabelMode = false;
-        const ex = getMuseumV2ExhibitById(state.activeExhibitId, {
-          ks2Only: isKs2Scope(state.unitScope),
-          unitId: state.unitScope !== 'ALL' ? state.unitScope : '',
-        });
-        if (ex) renderLightboxContent(ex);
+        if (state.hideLabelMode && !state.tourHasStarted) {
+          state.hideLabelMode = false;
+          renderLightboxContent(ex, { preserveTourStage: true });
+          return;
+        }
+        const playBtn = document.getElementById('mv2-tour-play');
+        if (playBtn) playBtn.click();
+        return;
+      }
+
+      if (e.code === 'KeyC' && exhibitHasStoryTour(ex)) {
+        e.preventDefault();
+        const ccBtn = document.getElementById('mv2-tour-tr-btn');
+        if (ccBtn) ccBtn.click();
+        return;
+      }
+
+      if (e.code === 'KeyN' && isCinemaModeActive(ex)) {
+        e.preventDefault();
+        setNotesDrawerOpen(!state.notesDrawerOpen, ex);
+        return;
+      }
+
+      if ((e.code === 'ArrowRight' || e.code === 'ArrowLeft') && exhibitHasStoryTour(ex) && state.tourHasStarted) {
+        const delta = e.code === 'ArrowRight' ? 1 : -1;
+        const maxIdx = ex.storyTour.beats.length - 1;
+        const nextIdx = Math.max(0, Math.min(maxIdx, state.tourBeatIdx + delta));
+        if (nextIdx !== state.tourBeatIdx) {
+          e.preventDefault();
+          dlg.querySelector(`[data-tour-beat="${nextIdx}"]`)?.click();
+        }
       }
     });
   }
@@ -277,7 +442,9 @@ function applyTourBeatVisual(ex, beatIdx) {
 
   const labelEl = document.getElementById('mv2-tour-beat-label');
   if (labelEl) {
-    labelEl.textContent = `${clamped + 1} / ${tour.beats.length} · ${beat.label}`;
+    labelEl.textContent = state.hideLabelMode
+      ? `Beat ${clamped + 1} / ${tour.beats.length}`
+      : `${clamped + 1} / ${tour.beats.length} · ${beat.label}`;
   }
 
   document.querySelectorAll('[data-tour-beat]').forEach((btn) => {
@@ -287,25 +454,60 @@ function applyTourBeatVisual(ex, beatIdx) {
   });
 
   const transcriptBody = document.getElementById('mv2-tour-transcript-text');
-  if (transcriptBody) transcriptBody.textContent = beat.text || '';
+  if (transcriptBody) {
+    transcriptBody.textContent = beat.text || '';
+  }
 }
 
 function updateTourPlayUi(ex) {
   const playBtn = document.getElementById('mv2-tour-play');
+  const heroPlayBtn = document.getElementById('mv2-tour-hero-play');
+  const endBar = document.getElementById('mv2-tour-end-bar');
+  const progressEl = document.getElementById('mv2-tour-progress');
   const timeEl = document.getElementById('mv2-tour-time');
+  const speedBtn = document.getElementById('mv2-tour-speed');
   const tour = ex?.storyTour;
+  const isSolemn = tour?.tone === 'solemn' || ex?.tone === 'solemn';
+
   if (playBtn) {
     if (state.tourPlaying) {
       playBtn.innerHTML = '&#10074;&#10074; Pause';
       playBtn.setAttribute('aria-label', 'Pause audio close-look');
+      playBtn.classList.add('is-playing');
+    } else if (state.tourEnded) {
+      playBtn.innerHTML = '&#8634; Replay';
+      playBtn.setAttribute('aria-label', 'Replay audio close-look');
+      playBtn.classList.remove('is-playing');
+    } else if (state.tourHasStarted && state.tourAudio && state.tourAudio.currentTime > 0) {
+      playBtn.innerHTML = '&#9654; Resume';
+      playBtn.setAttribute('aria-label', 'Resume audio close-look');
+      playBtn.classList.remove('is-playing');
     } else {
-      playBtn.innerHTML = '&#9654; Close-Look';
-      playBtn.setAttribute('aria-label', 'Play audio close-look');
+      playBtn.innerHTML = isSolemn ? '&#9654; Listen' : '&#9654; Close-Look';
+      playBtn.setAttribute('aria-label', isSolemn ? 'Play archival context audio' : 'Play audio close-look');
+      playBtn.classList.remove('is-playing');
     }
   }
-  if (timeEl && tour) {
-    const cur = state.tourAudio ? state.tourAudio.currentTime : tour.beats[state.tourBeatIdx]?.startSec || 0;
-    timeEl.textContent = `${formatTimeSec(cur)} / ${formatTimeSec(tour.durationSec)}`;
+  if (heroPlayBtn) {
+    heroPlayBtn.classList.toggle('is-hidden', Boolean(state.tourHasStarted || state.tourPlaying));
+  }
+  if (endBar) {
+    endBar.classList.toggle('is-visible', Boolean(state.tourEnded && !state.hideLabelMode));
+  }
+  if (speedBtn) {
+    speedBtn.textContent = `${state.tourSpeed}×`;
+    speedBtn.setAttribute('aria-label', `Playback speed ${state.tourSpeed}×`);
+    speedBtn.classList.toggle('is-active', state.tourSpeed !== 1);
+  }
+  if (tour) {
+    const cur = state.tourAudio ? state.tourAudio.currentTime || 0 : tour.beats[state.tourBeatIdx]?.startSec || 0;
+    const dur = Math.max(0.1, Number(tour.durationSec) || 1);
+    if (timeEl) {
+      timeEl.textContent = `${formatTimeSec(cur)} / ${formatTimeSec(tour.durationSec)}`;
+    }
+    if (progressEl && document.activeElement !== progressEl) {
+      progressEl.value = String(Math.min(dur, Math.max(0, cur)));
+    }
   }
 }
 
@@ -345,9 +547,7 @@ function renderLeftStage(ex) {
   const leftContent = document.getElementById('mv2-dlg-left-content');
   if (!leftContent) return;
 
-  const showStoryTour = Boolean(
-    ex.storyTour && Array.isArray(ex.storyTour.beats) && ex.storyTour.beats.length > 0 && !state.hideLabelMode,
-  );
+  const showStoryTour = exhibitHasStoryTour(ex);
 
   if (showStoryTour) {
     const tour = ex.storyTour;
@@ -363,9 +563,9 @@ function renderLeftStage(ex) {
     else if (backdropStyle === 'parchment_paper') targetClasses.push('is-paper-shadow');
     else if (ex.lightBackdrop) targetClasses.push('mv2-archival-mat');
 
-    const settingParts = formatTourSettingLine(ex).parts;
+    const settingParts = state.hideLabelMode ? [] : formatTourSettingLine(ex).parts;
     const contextStripHtml = settingParts.length
-      ? `<p class="mv2-tour-context-strip">${settingParts
+      ? `<p class="mv2-tour-context-strip" id="mv2-tour-context-strip">${settingParts
           .map(
             (p, idx) =>
               `<span class="${idx === 0 ? 'mv2-tour-ctx-unit' : 'mv2-tour-ctx-meta'}">${escapeHtml(p)}</span>`,
@@ -373,36 +573,64 @@ function renderLeftStage(ex) {
           .join('<span class="mv2-tour-ctx-sep" aria-hidden="true">&middot;</span>')}</p>`
       : '';
 
+    const noteCount = (ex.chapters?.length || 0) + (ex.lessons?.length || 0);
+    const notesBadgeHtml = noteCount > 0 ? `<span class="mv2-notes-count">${noteCount}</span>` : '';
+    const firstLesson = ex.lessons && ex.lessons.length ? ex.lessons[0] : null;
+    const heroLabel = isSolemn
+      ? `&#9654; Archival Context &middot; ${formatTimeSec(tour.durationSec)}`
+      : `&#9654; Listen &middot; ${formatTimeSec(tour.durationSec)} Close-Look`;
+
     leftContent.innerHTML = `
       <div class="mv2-tour-shell ${isSolemn ? 'is-solemn' : ''}">
-        <div class="mv2-tour-viewport ${isParchment ? 'is-parchment-mat' : ''}">
+        <div class="mv2-tour-viewport ${isParchment ? 'is-parchment-mat' : ''}" id="mv2-tour-viewport">
           <div id="mv2-tour-zoom-target" class="${targetClasses.join(' ')}">
-            <img src="${escapeHtml(getAssetUrl(ex.image))}" alt="${escapeHtml(ex.alt || ex.title)}" />
+            <img id="mv2-dlg-img" src="${escapeHtml(getAssetUrl(ex.image))}" alt="${state.hideLabelMode ? 'Museum object with label hidden' : escapeHtml(ex.alt || ex.title)}" />
             ${isSolemn ? '' : '<span id="mv2-tour-spotlight" class="mv2-tour-spotlight" aria-hidden="true"></span>'}
           </div>
           <div id="mv2-tour-caption-bar" class="mv2-tour-caption-bar ${isStarted ? 'is-visible' : ''}" aria-live="polite">
-            <span id="mv2-tour-beat-label">${isStarted ? `${state.tourBeatIdx + 1} / ${tour.beats.length} &middot; ${escapeHtml(beat0.label)}` : ''}</span>
+            <span id="mv2-tour-beat-label">${isStarted ? (state.hideLabelMode ? `Beat ${state.tourBeatIdx + 1} / ${tour.beats.length}` : `${state.tourBeatIdx + 1} / ${tour.beats.length} &middot; ${escapeHtml(beat0.label)}`) : ''}</span>
           </div>
+          <button type="button" class="mv2-tour-hero-play ${isSolemn ? 'is-solemn' : ''} ${isStarted || state.tourPlaying ? 'is-hidden' : ''}" id="mv2-tour-hero-play" aria-label="${isSolemn ? `Play archival context (${formatTimeSec(tour.durationSec)})` : `Listen to ${formatTimeSec(tour.durationSec)} audio close-look`}">
+            ${heroLabel}
+          </button>
+          <div class="mv2-tour-end-bar ${state.tourEnded && !state.hideLabelMode ? 'is-visible' : ''}" id="mv2-tour-end-bar" role="region" aria-label="Close-look finished">
+            <span class="mv2-tour-end-label">${isSolemn ? 'Archival context complete' : 'Close-look complete'}</span>
+            <div class="mv2-tour-end-actions">
+              <button type="button" class="mv2-ghost-btn mv2-end-btn" id="mv2-end-replay">&#8634; Replay</button>
+              <button type="button" class="mv2-ghost-btn mv2-end-btn" id="mv2-end-notes">Read Notes &amp; Deeper</button>
+              ${
+                firstLesson
+                  ? `<button type="button" class="mv2-btn-gold mv2-end-lesson-btn" id="mv2-end-lesson">Study in Lesson &rarr;</button>`
+                  : ''
+              }
+              <button type="button" class="mv2-ghost-btn mv2-end-btn" id="mv2-end-next">Next Object &rarr;</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="mv2-tour-cc-bar" id="mv2-tour-transcript" aria-live="polite" style="${state.tourCcOpen ? '' : 'display:none;'}">
+          <p id="mv2-tour-transcript-text">${escapeHtml(beat0.text)}</p>
         </div>
 
         ${contextStripHtml}
 
         <div class="mv2-tour-controls">
-          <button type="button" class="mv2-btn-gold" id="mv2-tour-play">&#9654; Close-Look</button>
+          <button type="button" class="mv2-btn-gold mv2-btn-play-primary ${isSolemn ? 'is-solemn' : ''}" id="mv2-tour-play">&#9654; Close-Look</button>
           <div class="mv2-tour-beats" role="group" aria-label="Close-look beats">
             ${tour.beats
               .map(
                 (b, i) =>
-                  `<button type="button" class="mv2-tour-beat-pill ${isStarted && i === state.tourBeatIdx ? 'is-active' : ''}" data-tour-beat="${i}" title="${escapeHtml(b.label)}" aria-label="Beat ${i + 1}: ${escapeHtml(b.label)}" aria-current="${isStarted && i === state.tourBeatIdx ? 'step' : 'false'}">${i + 1}</button>`,
+                  `<button type="button" class="mv2-tour-beat-pill ${isStarted && i === state.tourBeatIdx ? 'is-active' : ''}" data-tour-beat="${i}" title="${state.hideLabelMode ? `Beat ${i + 1}` : escapeHtml(b.label)}" aria-label="${state.hideLabelMode ? `Beat ${i + 1}` : `Beat ${i + 1}: ${escapeHtml(b.label)}`}" aria-current="${isStarted && i === state.tourBeatIdx ? 'step' : 'false'}">${i + 1}</button>`,
               )
               .join('')}
           </div>
+          <input type="range" class="mv2-tour-progress" id="mv2-tour-progress" min="0" max="${Math.max(0.1, Number(tour.durationSec) || 1)}" step="0.1" value="0" aria-label="Audio close-look timeline" />
           <span class="mv2-tour-time" id="mv2-tour-time">0:00 / ${formatTimeSec(tour.durationSec)}</span>
-          <button type="button" class="mv2-ghost-btn mv2-tour-tr-btn" id="mv2-tour-tr-btn" aria-expanded="${state.tourTranscriptOpen}">Transcript</button>
-        </div>
-
-        <div class="mv2-tour-transcript" id="mv2-tour-transcript" style="${state.tourTranscriptOpen ? '' : 'display:none;'}">
-          <p id="mv2-tour-transcript-text">${escapeHtml(beat0.text)}</p>
+          <button type="button" class="mv2-ghost-btn mv2-tour-speed-btn ${state.tourSpeed !== 1 ? 'is-active' : ''}" id="mv2-tour-speed" title="Cycle playback speed (0.85×, 1×, 1.15×)" aria-label="Playback speed ${state.tourSpeed}×">${state.tourSpeed}×</button>
+          <button type="button" class="mv2-ghost-btn mv2-tour-tr-btn" id="mv2-tour-tr-btn" aria-pressed="${state.tourCcOpen}" title="Toggle live captions (C)">CC</button>
+          <button type="button" class="mv2-ghost-btn mv2-tour-notes-btn" id="mv2-tour-notes-btn" aria-expanded="${Boolean(isCinemaModeActive(ex) && state.notesDrawerOpen)}" aria-controls="mv2-dlg-body" style="${isCinemaModeActive(ex) ? '' : 'display:none;'}" title="Open object notes and lesson links (N)">
+            Notes &amp; Lessons ${notesBadgeHtml}
+          </button>
         </div>
       </div>`;
 
@@ -422,6 +650,8 @@ function renderLeftStage(ex) {
       if (state.tourAudio) return state.tourAudio;
       const audio = new Audio(resolveAudioUrl(tour.audio));
       audio.preload = 'metadata';
+      audio.preservesPitch = true;
+      audio.playbackRate = state.tourSpeed;
       audio.ontimeupdate = () => {
         const cur = audio.currentTime || 0;
         let matchedIdx = state.tourBeatIdx;
@@ -438,15 +668,50 @@ function renderLeftStage(ex) {
       };
       audio.onended = () => {
         state.tourPlaying = false;
+        state.tourEnded = true;
         updateTourPlayUi(ex);
       };
       state.tourAudio = audio;
       return audio;
     };
 
+    const startOrTogglePlayback = () => {
+      const audio = ensureAudio();
+      if (state.tourPlaying && !audio.paused) {
+        audio.pause();
+        state.tourPlaying = false;
+        updateTourPlayUi(ex);
+        return;
+      }
+      pauseAllOtherPageAudio();
+      state.tourEnded = false;
+      if (!state.tourHasStarted) {
+        state.tourHasStarted = true;
+        applyTourBeatVisual(ex, state.tourBeatIdx);
+      }
+      if (audio.ended || (audio.duration && audio.currentTime >= audio.duration - 0.2)) {
+        try {
+          audio.currentTime = 0;
+        } catch (_) {}
+        applyTourBeatVisual(ex, 0);
+      } else if (audio.currentTime === 0 && state.tourBeatIdx > 0) {
+        const t = tour.beats[state.tourBeatIdx]?.startSec || 0;
+        try {
+          audio.currentTime = t;
+        } catch (_) {}
+      }
+      audio.preservesPitch = true;
+      audio.playbackRate = state.tourSpeed;
+      audio.play().then(() => {
+        state.tourPlaying = true;
+        updateTourPlayUi(ex);
+      }).catch(() => {});
+    };
+
     const jumpToBeat = (idx, autoPlay = false) => {
       const clamped = Math.max(0, Math.min(idx, tour.beats.length - 1));
       state.tourHasStarted = true;
+      state.tourEnded = false;
       applyTourBeatVisual(ex, clamped);
       const audio = ensureAudio();
       const targetSec = tour.beats[clamped].startSec || 0;
@@ -468,29 +733,54 @@ function renderLeftStage(ex) {
       }
     };
 
-    document.getElementById('mv2-tour-play')?.addEventListener('click', () => {
-      const audio = ensureAudio();
-      if (state.tourPlaying && !audio.paused) {
-        audio.pause();
-        state.tourPlaying = false;
-        updateTourPlayUi(ex);
-        return;
-      }
-      pauseAllOtherPageAudio();
-      if (!state.tourHasStarted) {
+    document.getElementById('mv2-tour-play')?.addEventListener('click', startOrTogglePlayback);
+    document.getElementById('mv2-tour-hero-play')?.addEventListener('click', (e) => {
+      e.stopPropagation();
+      startOrTogglePlayback();
+    });
+    document.getElementById('mv2-tour-viewport')?.addEventListener('click', (e) => {
+      if (e.target.closest('button, a, input, #mv2-tour-end-bar')) return;
+      startOrTogglePlayback();
+    });
+
+    const progressEl = document.getElementById('mv2-tour-progress');
+    if (progressEl) {
+      const handleSeek = (e) => {
+        const sec = Math.max(0, Math.min(Number(tour.durationSec) || 1, Number(e.target.value) || 0));
         state.tourHasStarted = true;
-        applyTourBeatVisual(ex, state.tourBeatIdx);
+        state.tourEnded = false;
+        const audio = ensureAudio();
+        const seek = () => {
+          try {
+            audio.currentTime = sec;
+          } catch (_) {}
+        };
+        if (audio.readyState >= 1) seek();
+        else audio.addEventListener('loadedmetadata', seek, { once: true });
+        let matchedIdx = 0;
+        for (let idx = tour.beats.length - 1; idx >= 0; idx--) {
+          if (sec >= tour.beats[idx].startSec - 0.15) {
+            matchedIdx = idx;
+            break;
+          }
+        }
+        applyTourBeatVisual(ex, matchedIdx);
+        const timeEl = document.getElementById('mv2-tour-time');
+        if (timeEl) timeEl.textContent = `${formatTimeSec(sec)} / ${formatTimeSec(tour.durationSec)}`;
+      };
+      progressEl.addEventListener('input', handleSeek);
+      progressEl.addEventListener('change', handleSeek);
+    }
+
+    document.getElementById('mv2-tour-speed')?.addEventListener('click', () => {
+      const next = MUSEUM_SPEED_STEPS[(MUSEUM_SPEED_STEPS.indexOf(state.tourSpeed) + 1) % MUSEUM_SPEED_STEPS.length];
+      state.tourSpeed = next;
+      saveMuseumSpeed(next);
+      if (state.tourAudio) {
+        state.tourAudio.preservesPitch = true;
+        state.tourAudio.playbackRate = next;
       }
-      if (audio.ended || (audio.currentTime === 0 && state.tourBeatIdx > 0)) {
-        const t = tour.beats[state.tourBeatIdx]?.startSec || 0;
-        try {
-          audio.currentTime = t;
-        } catch (_) {}
-      }
-      audio.play().then(() => {
-        state.tourPlaying = true;
-        updateTourPlayUi(ex);
-      }).catch(() => {});
+      updateTourPlayUi(ex);
     });
 
     leftContent.querySelectorAll('[data-tour-beat]').forEach((btn) => {
@@ -498,10 +788,43 @@ function renderLeftStage(ex) {
     });
 
     document.getElementById('mv2-tour-tr-btn')?.addEventListener('click', (e) => {
-      state.tourTranscriptOpen = !state.tourTranscriptOpen;
+      state.tourCcOpen = !state.tourCcOpen;
+      saveMuseumCc(state.tourCcOpen);
       const box = document.getElementById('mv2-tour-transcript');
-      if (box) box.style.display = state.tourTranscriptOpen ? '' : 'none';
-      e.currentTarget.setAttribute('aria-expanded', String(state.tourTranscriptOpen));
+      if (box) box.style.display = state.tourCcOpen ? '' : 'none';
+      e.currentTarget.setAttribute('aria-pressed', String(state.tourCcOpen));
+      e.currentTarget.classList.toggle('is-active', state.tourCcOpen);
+    });
+
+    document.getElementById('mv2-tour-notes-btn')?.addEventListener('click', () => {
+      setNotesDrawerOpen(!state.notesDrawerOpen, ex);
+    });
+
+    document.getElementById('mv2-end-replay')?.addEventListener('click', () => {
+      jumpToBeat(0, true);
+    });
+    document.getElementById('mv2-end-notes')?.addEventListener('click', () => {
+      setNotesDrawerOpen(true, ex);
+    });
+    document.getElementById('mv2-end-lesson')?.addEventListener('click', () => {
+      if (!firstLesson) return;
+      const dlg = document.getElementById('hh-museum-v2-dialog');
+      if (dlg?.open) dlg.close();
+      if (typeof window.switchView === 'function' && firstLesson.unitId) {
+        Promise.resolve(window.switchView('lessons', firstLesson.unitId)).then(() => {
+          setTimeout(() => {
+            if (Number.isInteger(firstLesson.lessonIndex) && firstLesson.lessonIndex >= 0 && typeof window.renderLessonByIndex === 'function') {
+              window.renderLessonByIndex(firstLesson.lessonIndex);
+            }
+          }, 70);
+        });
+      }
+    });
+    document.getElementById('mv2-end-next')?.addEventListener('click', () => {
+      const items = getActiveItems();
+      if (!items.length) return;
+      const idx = items.findIndex((x) => x.id === state.activeExhibitId);
+      openMuseumV2Exhibit(items[(idx + 1) % items.length].id);
     });
 
     updateTourPlayUi(ex);
@@ -515,7 +838,39 @@ function renderLeftStage(ex) {
   }
 }
 
-function renderLightboxContent(ex) {
+function syncTourStageHideLabelUi(ex) {
+  const imgEl = document.getElementById('mv2-dlg-img');
+  if (imgEl) {
+    imgEl.alt = state.hideLabelMode ? 'Museum object with label hidden' : ex.alt || ex.title;
+  }
+  const ctxStrip = document.getElementById('mv2-tour-context-strip');
+  if (ctxStrip) {
+    ctxStrip.style.display = state.hideLabelMode ? 'none' : '';
+  }
+  const endBar = document.getElementById('mv2-tour-end-bar');
+  if (endBar) {
+    endBar.classList.toggle('is-visible', Boolean(state.tourEnded && !state.hideLabelMode));
+  }
+  const tour = ex?.storyTour;
+  if (tour?.beats?.length) {
+    const labelEl = document.getElementById('mv2-tour-beat-label');
+    const beat = tour.beats[state.tourBeatIdx] || tour.beats[0];
+    if (labelEl && state.tourHasStarted) {
+      labelEl.textContent = state.hideLabelMode
+        ? `Beat ${state.tourBeatIdx + 1} / ${tour.beats.length}`
+        : `${state.tourBeatIdx + 1} / ${tour.beats.length} · ${beat.label}`;
+    }
+    document.querySelectorAll('[data-tour-beat]').forEach((btn) => {
+      const i = Number(btn.getAttribute('data-tour-beat'));
+      const b = tour.beats[i];
+      if (!b) return;
+      btn.title = state.hideLabelMode ? `Beat ${i + 1}` : b.label;
+      btn.setAttribute('aria-label', state.hideLabelMode ? `Beat ${i + 1}` : `Beat ${i + 1}: ${b.label}`);
+    });
+  }
+}
+
+function renderLightboxContent(ex, options = {}) {
   const items = getActiveItems();
   const idx = Math.max(0, items.findIndex((x) => x.id === ex.id));
   const isSolemn = ex.tone === 'solemn';
@@ -523,10 +878,19 @@ function renderLightboxContent(ex) {
 
   const metaEl = document.getElementById('mv2-dlg-meta');
   if (metaEl) {
-    metaEl.innerHTML = `
-      <span class="mv2-meta-date">${escapeHtml(state.hideLabelMode ? 'Label Hidden' : ex.date)}</span>
-      <span class="mv2-meta-sep" aria-hidden="true">&middot;</span>
-      <span class="mv2-meta-unit">${escapeHtml(ex.keyStage)} &middot; ${escapeHtml(formatExhibitShortUnit(ex))}</span>`;
+    if (state.hideLabelMode) {
+      metaEl.innerHTML = `
+        <span class="mv2-meta-date">Label Hidden</span>
+        <span class="mv2-meta-sep" aria-hidden="true">&middot;</span>
+        <span class="mv2-meta-unit">${escapeHtml(ex.keyStage)} &middot; ${escapeHtml(formatExhibitShortUnit(ex))}</span>`;
+    } else {
+      metaEl.innerHTML = `
+        <span class="mv2-meta-date">${escapeHtml(ex.date)}</span>
+        <span class="mv2-meta-sep" aria-hidden="true">&middot;</span>
+        <span class="mv2-meta-title-inline">${escapeHtml(ex.title)}</span>
+        <span class="mv2-meta-sep mv2-meta-hide-sm" aria-hidden="true">&middot;</span>
+        <span class="mv2-meta-unit mv2-meta-hide-sm">${escapeHtml(ex.keyStage)} &middot; ${escapeHtml(formatExhibitShortUnit(ex))}</span>`;
+    }
   }
 
   const counterEl = document.getElementById('mv2-nav-counter');
@@ -546,7 +910,13 @@ function renderLightboxContent(ex) {
     hideSep.style.display = canHide ? '' : 'none';
   }
 
-  renderLeftStage(ex);
+  const hasMountedStage = Boolean(document.getElementById('mv2-tour-viewport'));
+  if (options.preserveTourStage && hasMountedStage) {
+    syncTourStageHideLabelUi(ex);
+  } else {
+    renderLeftStage(ex);
+  }
+  syncCinemaDrawerUi(ex);
 
   const stackEl = document.getElementById('mv2-dlg-body-stack');
   if (!stackEl) return;
@@ -566,7 +936,7 @@ function renderLightboxContent(ex) {
       </div>`;
     document.getElementById('mv2-btn-reveal-label')?.addEventListener('click', () => {
       state.hideLabelMode = false;
-      renderLightboxContent(ex);
+      renderLightboxContent(ex, { preserveTourStage: true });
     });
     return;
   }
@@ -624,6 +994,10 @@ function renderLightboxContent(ex) {
         .filter((c) => c.obj && c.obj.tone !== 'solemn');
 
   stackEl.innerHTML = `
+    <div class="mv2-drawer-close-row">
+      <span class="mv2-drawer-close-kicker">Object Notes &amp; Lesson Links</span>
+      <button type="button" class="mv2-ghost-btn mv2-drawer-close-btn" id="mv2-drawer-close" aria-label="Close object notes drawer">Close Notes &times;</button>
+    </div>
     ${provenanceHeader}
     <p class="mv2-wall-label">${escapeHtml(ex.wallLabel)}</p>
     ${
@@ -707,6 +1081,10 @@ function renderLightboxContent(ex) {
     });
   });
 
+  document.getElementById('mv2-drawer-close')?.addEventListener('click', () => {
+    setNotesDrawerOpen(false, ex);
+  });
+
   stackEl.querySelectorAll('[data-jump-obj]').forEach((btn) => {
     btn.addEventListener('click', () => openMuseumV2Exhibit(btn.getAttribute('data-jump-obj')));
   });
@@ -749,9 +1127,10 @@ export function openMuseumV2Exhibit(exhibitId, options = {}) {
   if (options?.autoPlayAudio) {
     state.hideLabelMode = false;
   }
+  state.notesDrawerOpen = false;
   state.tourBeatIdx = 0;
   state.tourHasStarted = false;
-  state.tourTranscriptOpen = false;
+  state.tourEnded = false;
   renderLightboxContent(ex);
   if (!dlg.open) {
     dlg.showModal();

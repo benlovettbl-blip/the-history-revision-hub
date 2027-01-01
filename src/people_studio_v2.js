@@ -565,13 +565,23 @@ export function renderPeopleStudioV2(container, unitData, unitId, options = {}) 
     }
   });
 
+  const formatTourDurShort = (tour) => {
+    const s = Math.round(Number(tour?.durationSec) || 0);
+    if (!s) return '';
+    if (s < 60) return `${s}s`;
+    const m = Math.floor(s / 60);
+    const rem = s % 60;
+    return rem < 10 ? `${m}m` : `${m}:${String(rem).padStart(2, '0')}`;
+  };
+
   const renderListenButton = (item, compact = true) => {
     const tour = getPortraitAudioForPerson(item.raw, unitId);
     if (!tour) return '';
     const solemn = isSolemn || isSolemnTour(tour, unitId);
-    const label = solemn ? 'Context' : compact ? 'Listen' : 'Portrait Audio';
+    const dur = formatTourDurShort(tour);
+    const label = solemn ? 'Context' : compact ? (dur ? `Listen · ${dur}` : 'Listen') : (dur ? `Portrait Audio · ${dur}` : 'Portrait Audio');
     const title = `Listen to ${esc(item.peek.shortName)} (${label})`;
-    return `<button type="button" class="ps2-listen-pill no-print" data-action="open-source-tour" data-tour-id="${esc(tour.id || '')}" title="${title}" aria-label="${title}"><i class="fa-solid fa-headphones" aria-hidden="true"></i><span>${label}</span></button>`;
+    return `<button type="button" class="ps2-listen-pill${solemn ? ' is-solemn' : ''} no-print" data-action="open-source-tour" data-tour-id="${esc(tour.id || '')}" title="${title}" aria-label="${title}"><i class="fa-solid fa-headphones" aria-hidden="true"></i><span>${label}</span></button>`;
   };
 
   const renderSidePill = (side) => {
@@ -759,18 +769,29 @@ export function renderPeopleStudioV2(container, unitData, unitId, options = {}) 
           <h1 id="ps2-dialog-title" class="ps2-dialog-title">${esc(item.peek.shortName)}</h1>
           <div class="ps2-dialog-role">${esc(item.peek.shortRole)}${item.peek.lifespan && !/\(\d{4}(?:\s*[–-]\s*\d{4})?\)/.test(item.peek.shortRole) ? ` &bull; ${esc(item.peek.lifespan)}` : ''}</div>
           <div class="ps2-dialog-audio-row">
+            ${
+              tour
+                ? (() => {
+                    const tourSolemn = isSolemn || isSolemnTour(tour, unitId);
+                    const dur = formatTourDurShort(tour);
+                    const label = tourSolemn
+                      ? dur
+                        ? `Archival Context · ${dur}`
+                        : 'Archival Context'
+                      : dur
+                        ? `Hear Portrait Story · ${dur}`
+                        : 'Hear Portrait Story';
+                    return `<button type="button" class="ps2-btn-audio-primary${tourSolemn ? ' is-solemn' : ''}" data-action="open-source-tour" data-tour-id="${esc(tour.id || '')}" onclick="this.closest('dialog')?.close();">
+                              <i class="fa-solid fa-headphones" aria-hidden="true"></i>
+                              <span>${label}</span>
+                            </button>`;
+                  })()
+                : ''
+            }
             <button type="button" class="ps2-btn-secondary" onclick="window.speakVocabWord && window.speakVocabWord('${jsStr(speakName)}', this);">
               <i class="fa-solid fa-volume-high" aria-hidden="true"></i>
               <span>Say Name</span>
             </button>
-            ${
-              tour
-                ? `<button type="button" class="ps2-btn-primary" data-action="open-source-tour" data-tour-id="${esc(tour.id || '')}" onclick="this.closest('dialog')?.close();">
-                     <i class="fa-solid fa-headphones" aria-hidden="true"></i>
-                     <span>${isSolemn ? 'Archival Context' : 'Portrait Audio'}</span>
-                   </button>`
-                : ''
-            }
             ${extHtml}
           </div>
         </div>
@@ -968,6 +989,15 @@ export function renderPeopleStudioV2(container, unitData, unitId, options = {}) 
                     : `<p style="margin:0; font-size:0.85rem; color:#1e293b; line-height:1.45;">${fmtRich(item.peek.peek)}</p>`;
               }
 
+              const portraitTour = !isKs2 ? getPortraitAudioForPerson(item.raw, unitId) : null;
+              const tourSolemn = portraitTour ? isSolemn || isSolemnTour(portraitTour, unitId) : false;
+              const tourDur = portraitTour ? formatTourDurShort(portraitTour) : '';
+              const hearLabel = tourSolemn
+                ? 'Archival Context'
+                : tourDur
+                  ? `Hear Story · ${tourDur}`
+                  : 'Hear Story';
+
               const footerHtml = isKs2
                 ? ks2AudioBtn || showCompareBtn
                   ? `<div class="ps2-card-footer${!ks2AudioBtn || !showCompareBtn ? ' is-ks2-solo' : ''}">
@@ -982,20 +1012,41 @@ export function renderPeopleStudioV2(container, unitData, unitId, options = {}) 
                        }
                      </div>`
                   : ''
-                : `<div class="ps2-card-footer${!showCompareBtn ? ' is-single' : ''}">
-                     ${
-                       showCompareBtn
-                         ? `<button type="button" class="ps2-btn-secondary" data-ps2-compare="${item.idx}" title="Compare: ${esc(curatedPairs[pairedIdx].label)}">
-                              <i class="fa-solid fa-scale-balanced" aria-hidden="true"></i>
-                              <span>Compare</span>
-                            </button>`
-                         : ''
-                     }
-                     <button type="button" class="ps2-btn-primary" data-ps2-detail="${item.idx}">
-                       <span>Read more</span>
-                       <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
-                     </button>
-                   </div>`;
+                : portraitTour
+                  ? `<div class="ps2-card-footer ps2-card-footer-audio">
+                       <button type="button" class="ps2-btn-audio-primary${tourSolemn ? ' is-solemn' : ''}" data-action="open-source-tour" data-tour-id="${esc(portraitTour.id || '')}" title="Listen to ${esc(item.peek.shortName)}">
+                         <i class="fa-solid fa-headphones" aria-hidden="true"></i>
+                         <span>${hearLabel}</span>
+                       </button>
+                       <div class="ps2-card-footer-secondary">
+                         ${
+                           showCompareBtn
+                             ? `<button type="button" class="ps2-btn-secondary" data-ps2-compare="${item.idx}" title="Compare: ${esc(curatedPairs[pairedIdx].label)}">
+                                  <i class="fa-solid fa-scale-balanced" aria-hidden="true"></i>
+                                  <span>Compare</span>
+                                </button>`
+                             : ''
+                         }
+                         <button type="button" class="ps2-btn-secondary" data-ps2-detail="${item.idx}">
+                           <span>Profile</span>
+                           <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                         </button>
+                       </div>
+                     </div>`
+                  : `<div class="ps2-card-footer${!showCompareBtn ? ' is-single' : ''}">
+                       ${
+                         showCompareBtn
+                           ? `<button type="button" class="ps2-btn-secondary" data-ps2-compare="${item.idx}" title="Compare: ${esc(curatedPairs[pairedIdx].label)}">
+                                <i class="fa-solid fa-scale-balanced" aria-hidden="true"></i>
+                                <span>Compare</span>
+                              </button>`
+                           : ''
+                       }
+                       <button type="button" class="ps2-btn-primary" data-ps2-detail="${item.idx}">
+                         <span>Read more</span>
+                         <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                       </button>
+                     </div>`;
 
               return `
                 <article class="ps2-card${isKs2 ? ' is-ks2' : ''}" data-person-idx="${item.idx}" data-agent-name="${esc(item.raw.name)}" data-agent-aliases="${esc(aliases)}">

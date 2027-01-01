@@ -177,6 +177,23 @@ function computeClampedPanZoomTransform(xPct = 50, yPct = 50, scale = 1, maxScal
   return `scale(${z.toFixed(3)}) translate3d(${tx.toFixed(2)}%, ${ty.toFixed(2)}%, 0)`;
 }
 
+const STEP_INTO_CC_STORAGE_KEY = 'hh_step_into_cc';
+
+function loadSavedStepIntoCc() {
+  try {
+    const saved = window.localStorage.getItem(STEP_INTO_CC_STORAGE_KEY);
+    if (saved === '0') return false;
+    if (saved === '1') return true;
+  } catch (_) {}
+  return true;
+}
+
+function saveStepIntoCc(val) {
+  try {
+    window.localStorage.setItem(STEP_INTO_CC_STORAGE_KEY, val ? '1' : '0');
+  } catch (_) {}
+}
+
 export class StepIntoEngine {
   constructor(rootEl, data, options = {}) {
     this.root = rootEl;
@@ -201,7 +218,7 @@ export class StepIntoEngine {
       lastNonMapView: 'photo',
       activePhotoId: null,
       activeSlot: 'a',
-      ccEnabled: true,
+      ccEnabled: loadSavedStepIntoCc(),
       playing: false,
       paused: false,
       beatProgressPct: 0,
@@ -1034,6 +1051,7 @@ export class StepIntoEngine {
         this.toggleMapExplore();
       } else if (act === 'toggle-cc') {
         this.state.ccEnabled = !this.state.ccEnabled;
+        saveStepIntoCc(this.state.ccEnabled);
         this.updateCaptionsAndControls();
       } else if (act === 'toggle-play') {
         this.togglePlay();
@@ -1165,6 +1183,7 @@ export class StepIntoEngine {
       } else if (e.key === 'c' || e.key === 'C') {
         e.preventDefault();
         this.state.ccEnabled = !this.state.ccEnabled;
+        saveStepIntoCc(this.state.ccEnabled);
         this.updateCaptionsAndControls();
       } else if (e.key === 'Escape') {
         e.preventDefault();

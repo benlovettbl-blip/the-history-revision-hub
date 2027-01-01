@@ -422,24 +422,39 @@
   display: inline-flex;
   align-items: center;
   gap: 5px;
-  padding: 4px 9px;
+  min-height: 30px;
+  padding: 5px 10px;
   border-radius: 999px;
-  border: 1px solid rgba(255, 255, 255, 0.35);
-  background: rgba(15, 23, 42, 0.82);
-  color: #ffffff;
+  border: 1px solid rgba(251, 191, 36, 0.55);
+  background: rgba(15, 23, 42, 0.88);
+  color: #fef3c7;
   font-family: inherit;
-  font-size: 0.69rem;
+  font-size: 0.74rem;
   font-weight: 700;
   cursor: pointer;
   backdrop-filter: blur(6px);
   white-space: nowrap;
-  transition: background 0.15s ease, transform 0.15s ease;
+  transition: background 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
+}
+
+.ps2-listen-pill i {
+  color: #fbbf24;
 }
 
 .ps2-listen-pill:hover {
-  background: #1d4ed8;
-  border-color: #60a5fa;
+  background: #1e293b;
+  border-color: #fde68a;
+  color: #ffffff;
   transform: scale(1.03);
+}
+
+.ps2-listen-pill.is-solemn {
+  border-color: rgba(203, 213, 225, 0.45);
+  color: #f1f5f9;
+}
+
+.ps2-listen-pill.is-solemn i {
+  color: #cbd5e1;
 }
 
 .ps2-monogram {
@@ -610,6 +625,69 @@
 
 .ps2-card-footer.is-single {
   justify-content: flex-end;
+}
+
+.ps2-card-footer.ps2-card-footer-audio {
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.ps2-card-footer-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.ps2-btn-audio-primary {
+  font-family: inherit;
+  font-size: 0.79rem;
+  font-weight: 700;
+  padding: 7px 13px;
+  border-radius: 8px;
+  border: 1px solid #334155;
+  background: #0f172a;
+  color: #fef3c7;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 36px;
+  white-space: nowrap;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.16);
+  transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.ps2-btn-audio-primary i {
+  color: #fbbf24;
+}
+
+.ps2-btn-audio-primary:hover {
+  background: #1e293b;
+  border-color: #f59e0b;
+  color: #ffffff;
+}
+
+.ps2-btn-audio-primary.is-solemn {
+  background: #1e293b;
+  border-color: #475569;
+  color: #f1f5f9;
+  box-shadow: none;
+}
+
+.ps2-btn-audio-primary.is-solemn i {
+  color: #cbd5e1;
+}
+
+.ps2-btn-audio-primary.is-solemn:hover {
+  background: #0f172a;
+  border-color: #94a3b8;
+}
+
+.ps2-btn-audio-primary:focus-visible,
+.ps2-listen-pill:focus-visible {
+  outline: 3px solid #2563eb;
+  outline-offset: 2px;
 }
 
 .ps2-card.is-ks2 .ps2-card-footer.is-ks2-solo {

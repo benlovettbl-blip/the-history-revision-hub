@@ -1568,8 +1568,26 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
 
       const teacherMode = isTeacherStudioMode();
       const showAllToggleBtn = teacherMode || studioState.showAllLessonYears || !studioState.cohortLocked;
+      const audioInviteHtml =
+        hasMasterAudio && !studioState.masterOpen && !studioState.masterPlaying
+          ? `<div class="aqa-he-audio-invite-bar" role="region" aria-label="Full Site Audio Guide">
+               <div class="aqa-he-audio-invite-copy">
+                 <span class="aqa-he-audio-invite-icon" aria-hidden="true"><i class="fa-solid fa-headphones"></i></span>
+                 <div>
+                   <strong>Prefer to listen? Stream the Full Site Audio Guide (${esc(data.masterAudioGuide?.durationHint || '3–4 min')})</strong>
+                   <span>All 7 AQA Historic Environment criteria narrated by our British Historian.</span>
+                 </div>
+               </div>
+               <button type="button" class="aqa-he-audio-invite-btn" data-he-action="toggle-master-guide">
+                 <i class="fa-solid fa-play" aria-hidden="true"></i>
+                 <span>Play Audio Guide</span>
+               </button>
+             </div>`
+          : '';
+
       mainBodyHtml = `
         ${modeBarHtml}
+        ${audioInviteHtml}
         ${renderMasterAudioStickyBar(data)}
         ${viewHtml}
         <div class="aqa-he-scope-strip">
