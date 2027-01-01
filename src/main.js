@@ -23,6 +23,7 @@ import {
   highlightTargetKeywordInLesson,
 } from './keyword_search.js';
 import { isStaffModeActive } from './data/unit_resources_catalog.js';
+import { syncContextualPostcardsLinks } from './data/postcards_helper.js';
 import {
   initSchoolConfig,
   applySchoolBrandingAndNavGuards,
@@ -468,6 +469,11 @@ export function syncStaffUiState() {
     });
   }
   applySchoolBrandingAndNavGuards();
+  const activeUnitCtx =
+    (typeof state !== 'undefined' && state?.currentView && !['dashboard', 'profile', 'schools', 'planner', 'escape-rooms', 'research-labs', 'department-portal', 'curriculum', 'library', 'museum', 'masterpiece', 'step-into', 'competitions'].includes(state.currentView)
+      ? state.selectedUnitId || window.currentUnitId
+      : null);
+  syncContextualPostcardsLinks(activeUnitCtx || null);
 }
 
 if (typeof window !== 'undefined' && !window.__hhStaffResizeBound) {

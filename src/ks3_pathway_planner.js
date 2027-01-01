@@ -45,6 +45,13 @@ export function renderTeacherHubSubnav(activeKey = 'schools') {
       onclick: "if(window.switchView){event.preventDefault();window.switchView('planner');}",
     },
     {
+      key: 'postcards',
+      label: 'Praise Postcards',
+      href: '/praise-postcards/',
+      icon: 'fa-award',
+      onclick: '',
+    },
+    {
       key: 'international',
       label: 'International (IGCSE)',
       href: '/international/',

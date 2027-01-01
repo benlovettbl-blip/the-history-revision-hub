@@ -20,12 +20,15 @@ import { UNIT_RESOURCES_CATALOG, isStaffModeActive } from './data/unit_resources
 import { getCanonicalUnitTitle } from './data/unit_titles.js';
 import { SEO_UNIT_ROUTES } from './data/seo_routes.js';
 import { renderSequenceView } from './curriculum_map.js';
+import { getTeacherClassBookmarks } from './engine/teacher_classes_strip.js';
+import { resolvePostcardsForUnit } from './data/postcards_helper.js';
 
 let activePortalTab = 'tracker';
 let selectedSowUnit = 'medieval_england';
 let guidanceSearchQuery = '';
 let pedagogyCategoryFilter = 'all';
 let pedagogySearchQuery = '';
+let trackerFilterMyClassesOnly = false;
 
 const FIELD_MANUALS = [
   {
@@ -1401,6 +1404,14 @@ function renderTrackerTab(container) {
     return `<a href="${resolvedHref}" target="_blank" title="${cleanTitle}" style="display:inline-flex;align-items:center;gap:4px;font-size:0.74rem;font-weight:700;padding:3px 8px;border-radius:5px;text-decoration:none;background:${bg};color:${color};border:1px solid ${border};white-space:nowrap;">${label}</a>`;
   };
 
+  const pinnedBookmarks = getTeacherClassBookmarks();
+  const pinnedUnitIds = new Set(pinnedBookmarks.map((b) => String(b.unitId || '').trim()).filter(Boolean));
+  const showMyFilterBar = pinnedUnitIds.size > 0;
+  const visibleUnits =
+    showMyFilterBar && trackerFilterMyClassesOnly
+      ? UNIT_HEALTH_DATA.filter((u) => pinnedUnitIds.has(u.uid))
+      : UNIT_HEALTH_DATA;
+
   container.innerHTML = `
     <div style="background: #ffffff; border: 1.5px solid #e2e8f0; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.04);">
       <div style="padding: 18px 24px; background: #f8fafc; border-bottom: 1.5px solid #e2e8f0; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;">
@@ -1435,11 +1446,26 @@ function renderTrackerTab(container) {
           Series I (16 universal museum cards) + 35 KS1–GCSE curriculum packs with evergreen HistoryStep QR codes. Print <strong>A4 Landscape &bull; 100% Actual Size &bull; Flip Short Edge</strong>.
         </div>
         <div style="display: flex; flex-wrap: wrap; gap: 6px; align-items: center;">
-          <a href="/postcards.html" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:5px;font-size:0.74rem;font-weight:800;padding:4px 10px;border-radius:5px;text-decoration:none;background:#b45309;color:#ffffff;border:1px solid #92400e;white-space:nowrap;"><i class="fa-solid fa-arrow-up-right-from-square"></i> Launch Postcards Studio</a>
+          <a href="/praise-postcards/" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:5px;font-size:0.74rem;font-weight:800;padding:4px 10px;border-radius:5px;text-decoration:none;background:#b45309;color:#ffffff;border:1px solid #92400e;white-space:nowrap;"><i class="fa-solid fa-award"></i> Launch Postcards Studio</a>
           ${pillLink('/pdfs/history_praise_postcards_series1.pdf', '<i class="fa-solid fa-file-pdf"></i> Series I Deck (16 Cards)', '#ffffff', '#92400e', '#fcd34d', 'Series I: The Historian’s Collection — 16 Praise Postcards (8p A4 Duplex PDF)')}
           ${pillLink('/pdfs/history_praise_postcards_series1_guide.pdf', '<i class="fa-solid fa-scissors"></i> Print &amp; Cut Guide', '#ffffff', '#78350f', '#fde68a', '1-Page Reprographics & Guillotine Print Guide')}
         </div>
       </div>
+
+      ${
+        showMyFilterBar
+          ? `<div style="padding: 10px 24px; background: #f8fafc; border-bottom: 1px solid #e2e8f0; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;">
+               <div style="display: inline-flex; align-items: center; gap: 6px; flex-wrap: wrap;">
+                 <span style="font-size: 0.78rem; font-weight: 800; color: #334155;">Show:</span>
+                 <button type="button" id="dp-filter-all-units" style="padding: 4px 10px; border-radius: 6px; font-size: 0.76rem; font-weight: 700; cursor: pointer; border: 1px solid ${trackerFilterMyClassesOnly ? '#cbd5e1' : '#0f172a'}; background: ${trackerFilterMyClassesOnly ? '#ffffff' : '#0f172a'}; color: ${trackerFilterMyClassesOnly ? '#334155' : '#ffffff'};">All Units (${UNIT_HEALTH_DATA.length})</button>
+                 <button type="button" id="dp-filter-my-units" style="padding: 4px 10px; border-radius: 6px; font-size: 0.76rem; font-weight: 700; cursor: pointer; border: 1px solid ${trackerFilterMyClassesOnly ? '#b45309' : '#fcd34d'}; background: ${trackerFilterMyClassesOnly ? '#b45309' : '#fffbeb'}; color: ${trackerFilterMyClassesOnly ? '#ffffff' : '#92400e'};">My Pinned Classes Only (${UNIT_HEALTH_DATA.filter((u) => pinnedUnitIds.has(u.uid)).length})</button>
+               </div>
+               <a href="/praise-postcards/#my-units" target="_blank" rel="noopener" style="font-size: 0.76rem; font-weight: 700; color: #92400e; text-decoration: none; display: inline-flex; align-items: center; gap: 5px;">
+                 <i class="fa-solid fa-award"></i> Open My Classes Postcards &rarr;
+               </a>
+             </div>`
+          : ''
+      }
 
       <div style="overflow-x: auto;">
         <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 0.85rem;">
@@ -1454,7 +1480,7 @@ function renderTrackerTab(container) {
             </tr>
           </thead>
           <tbody>
-            ${UNIT_HEALTH_DATA.map((u, idx) => {
+            ${visibleUnits.map((u, idx) => {
               const bg = idx % 2 === 0 ? '#ffffff' : '#f8fafc';
               const cat = UNIT_RESOURCES_CATALOG[u.uid] || {};
 
@@ -1516,6 +1542,7 @@ function renderTrackerTab(container) {
               }
               const postcardPdf = `/pdfs/postcards/${u.uid}_praise_postcards.pdf`;
               if (isVerifiedPdf(postcardPdf)) {
+                const pc = resolvePostcardsForUnit(u.uid);
                 extraPills.push(
                   pillLink(
                     postcardPdf,
@@ -1525,6 +1552,9 @@ function renderTrackerTab(container) {
                     '#fcd34d',
                     `${u.name} — 8-Card Unit Praise Postcards (4p A4 Duplex PDF)`
                   )
+                );
+                extraPills.push(
+                  `<a href="${pc.studioUrl}" target="_blank" rel="noopener" title="Open ${u.name} in Praise Postcards Studio (Hand-Delivery, Mono &amp; Custom Header)" style="display:inline-flex;align-items:center;gap:4px;font-size:0.74rem;font-weight:700;padding:3px 8px;border-radius:5px;text-decoration:none;background:#ffffff;color:#92400e;border:1px solid #fcd34d;white-space:nowrap;">Studio</a>`
                 );
               }
 
@@ -1560,6 +1590,23 @@ function renderTrackerTab(container) {
       </div>
     </div>
   `;
+
+  if (showMyFilterBar) {
+    const allBtn = container.querySelector('#dp-filter-all-units');
+    const myBtn = container.querySelector('#dp-filter-my-units');
+    if (allBtn) {
+      allBtn.addEventListener('click', () => {
+        trackerFilterMyClassesOnly = false;
+        renderTrackerTab(container);
+      });
+    }
+    if (myBtn) {
+      myBtn.addEventListener('click', () => {
+        trackerFilterMyClassesOnly = true;
+        renderTrackerTab(container);
+      });
+    }
+  }
 }
 
 // -------------------------------------------------------------

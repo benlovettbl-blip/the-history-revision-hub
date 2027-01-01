@@ -18,7 +18,7 @@ const VERIFIED_STATS = {
   postcards: 296,
   museumCloseLooks: 330,
   libraryStories: 212,
-  registeredSources: 9965,
+  registeredSources: 9973,
   stepIntoTrips: 4,
   galleryArtworks: 74,
   escapeRooms: 10,
@@ -368,7 +368,7 @@ export function renderSchoolsShowcase(options = {}) {
       icon: 'fa-chalkboard-user',
       title: '1. Project & Teach',
       tag: 'No password',
-      desc: 'Toggle Teacher Mode top-right for Projector Mode, Whiteboard Spotlight, non-specialist Subject Primers, common misconceptions & 50-min lesson plans.',
+      desc: 'Toggle Teacher Mode top-right (desktop & whiteboard) for Projector Mode, Whiteboard Spotlight, non-specialist Subject Primers, common misconceptions & 50-min lesson plans.',
     },
     {
       icon: 'fa-link',
@@ -380,7 +380,7 @@ export function renderSchoolsShowcase(options = {}) {
       icon: 'fa-print',
       title: '3. Print Today’s Sheet',
       tag: 'Free B&W PDF',
-      desc: 'Download crisp black-and-white 2-page single-lesson worksheets and A5 2-up glue-in task slips straight from every lesson menu.',
+      desc: 'Download free B&W 2-page single-lesson worksheets, A5 glue-in slips, and museum Praise Postcards straight from every lesson or unit.',
     },
   ];
 
@@ -398,14 +398,14 @@ export function renderSchoolsShowcase(options = {}) {
       title: '1-Min Hide & Blurt',
       count: `${VERIFIED_STATS.trioUnits} units`,
       icon: 'fa-headphones',
-      desc: `${VERIFIED_STATS.trioCards} sixty-second British audio recall cards across Edexcel, AQA, OCR, Cambridge 0470 & Edexcel 4HI1.`,
+      desc: `${VERIFIED_STATS.trioCards} sixty-second British audio recall cards across Edexcel, AQA, OCR, Cambridge 0470 & Edexcel 4HI1 (opens live Weimar sample).`,
       href: '/weimar-nazi-germany/?recap=lesson_1_1',
     },
     {
       title: 'Praise Postcards',
       count: `${VERIFIED_STATS.postcards} plates`,
       icon: 'fa-award',
-      desc: 'Free KS1–GCSE Public Domain museum postcards with your own department header and scannable audio-story QRs.',
+      desc: 'Pick any KS1–GCSE topic and print A4 4-up duplex museum postcards with audio-story QRs in seconds — no accounts.',
       href: '/praise-postcards/',
     },
     {
@@ -413,7 +413,7 @@ export function renderSchoolsShowcase(options = {}) {
       count: `${VERIFIED_STATS.museumCloseLooks} close-looks`,
       icon: 'fa-building-columns',
       desc: 'Interactive artefact collection across 76 units with curated British historian audio guides.',
-      href: '/',
+      href: '/?view=museum',
       onclick: "if(window.switchView){event.preventDefault();window.switchView('museum');}",
     },
     {
@@ -437,7 +437,7 @@ export function renderSchoolsShowcase(options = {}) {
       count: `${VERIFIED_STATS.stepIntoTrips} journeys`,
       icon: 'fa-street-view',
       desc: 'Narrated then-and-now journeys through 1666 London, Wartime London, Ypres & Divided Berlin.',
-      href: '/',
+      href: '/step-into/',
       onclick: "if(window.switchView){event.preventDefault();window.switchView('step-into');}",
     },
     {

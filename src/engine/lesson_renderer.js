@@ -39,6 +39,7 @@ import {
   renderBlockVideoMicroPillHTML,
 } from './video_utils.js';
 import { isStaffModeActive, canAccessUnitPdfs, UNIT_RESOURCES_CATALOG } from '../data/unit_resources_catalog.js';
+import { resolvePostcardsForUnit } from '../data/postcards_helper.js';
 import { renderConsolidateStationHTML, initConsolidateStation } from './lesson_consolidate_station.js';
 import { getLessonCompletionInfo, toggleLessonManualDone } from './lesson_progress.js';
 import {
@@ -1122,6 +1123,12 @@ export function renderLesson(lesson) {
         <button type="button" class="hh-menu-item btn-teacher-guidance-launcher" style="display: ${staffNow ? 'inline-flex' : 'none'};" onclick="window.openUnifiedTeacherGuidance && window.openUnifiedTeacherGuidance('${lesson.id}', ${currentIndex}, '${unitId}')">
           <i class="fa-solid fa-chalkboard-user" style="color: #be185d;"></i> <span>Teacher Guidance</span>
         </button>
+        ${(() => {
+          const pc = resolvePostcardsForUnit(unitId);
+          return `<a href="${pc.studioUrl}" target="_blank" rel="noopener" class="hh-menu-item" title="${pc.label}">
+            <i class="fa-solid fa-award" style="color: #d97706;"></i> <span>${pc.isDirectUnitPack || pc.isSisterMatch ? 'Unit Praise Postcards (8)' : 'Praise Postcards (Series I)'}</span>
+          </a>`;
+        })()}
         <button type="button" class="hh-menu-item teacher-only-plenary-btn" style="display: ${staffNow ? 'inline-flex' : 'none'};" onclick="window.openTeacherPlenaryProjector && window.openTeacherPlenaryProjector('${lesson.id}')">
           <i class="fa-solid fa-tv" style="color: #ea580c;"></i> <span>Plenary Projector</span>
         </button>

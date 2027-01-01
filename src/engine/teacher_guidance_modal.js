@@ -19,6 +19,7 @@ import { openKs2TeacherGuidanceModal } from './ks2_guidance.js';
 import { resolvePdfUrl } from './assets.js';
 import { isExerciseBookMode } from './school_config.js';
 import { isVerifiedPdf } from '../verified_pdf_manifest.js';
+import { resolvePostcardsForUnit } from '../data/postcards_helper.js';
 
 const GCSE_UNIT_IDS = new Set([
   'cme_new',
@@ -559,17 +560,12 @@ function renderPrintableLinksBarHTML(unitId) {
 }
 
 function renderPostcardsTeacherHookHTML(unitId) {
-  const canonicalId = unitId === 'gcse_middle_east_1945_1995' ? 'cme_new' : String(unitId || '').trim();
-  const hasUnitPack = Boolean(canonicalId) && isVerifiedPdf(`/pdfs/postcards/${canonicalId}_praise_postcards.pdf`);
-  const href = hasUnitPack
-    ? `/postcards.html?pack=${encodeURIComponent(canonicalId)}`
-    : '/postcards.html';
-  const btnLabel = hasUnitPack
-    ? 'Open 8-Card Unit Postcards'
-    : 'Open Universal Museum Postcards (16)';
-  const subtext = hasUnitPack
+  const pc = resolvePostcardsForUnit(unitId);
+  const subtext = pc.isDirectUnitPack
     ? '8 free Public Domain / CC0 museum plates for this unit with evergreen HistoryStep QR codes (zero logins or student PII).'
-    : '16 free Series I Public Domain / CC0 museum plates with evergreen HistoryStep QR codes (zero logins or student PII).';
+    : pc.isSisterMatch
+      ? '8 free topic-matched Public Domain / CC0 museum plates with evergreen HistoryStep QR codes (zero logins or student PII).'
+      : '16 free Series I Public Domain / CC0 museum plates with evergreen HistoryStep QR codes (zero logins or student PII).';
 
   return `
     <div style="background: #fffbeb; border: 1px solid #fde68a; border-radius: 8px; padding: 12px 16px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; margin-top: 12px;">
@@ -580,9 +576,14 @@ function renderPostcardsTeacherHookHTML(unitId) {
         </span>
         <span style="font-size: 0.78rem; color: #78350f; line-height: 1.4;">${escHtml(subtext)}</span>
       </div>
-      <a href="${escHtml(href)}" target="_blank" rel="noopener" style="background: #b45309; color: #ffffff; border: 1px solid #92400e; font-size: 0.78rem; font-weight: 700; padding: 6px 12px; border-radius: 6px; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; white-space: nowrap;">
-        <i class="fa-solid fa-arrow-up-right-from-square"></i> ${escHtml(btnLabel)}
-      </a>
+      <div style="display: flex; flex-wrap: wrap; gap: 7px; align-items: center;">
+        <a href="${escHtml(pc.studioUrl)}" target="_blank" rel="noopener" style="background: #b45309; color: #ffffff; border: 1px solid #92400e; font-size: 0.78rem; font-weight: 700; padding: 6px 12px; border-radius: 6px; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; white-space: nowrap;">
+          <i class="fa-solid fa-award"></i> Open &amp; Print (${pc.cardCount})
+        </a>
+        <a href="${escHtml(pc.directPdfUrl)}" target="_blank" rel="noopener" style="background: #ffffff; color: #92400e; border: 1px solid #fcd34d; font-size: 0.78rem; font-weight: 700; padding: 6px 11px; border-radius: 6px; text-decoration: none; display: inline-flex; align-items: center; gap: 5px; white-space: nowrap;">
+          <i class="fa-solid fa-file-pdf"></i> PDF ↓
+        </a>
+      </div>
     </div>
   `;
 }

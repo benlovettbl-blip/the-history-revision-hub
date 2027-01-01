@@ -34,6 +34,7 @@ import {
   applySchoolBrandingAndNavGuards,
 } from './engine/school_config.js';
 import { getCanonicalUnitTitle, getSidebarUnitTitle, UNIT_TITLE_REGISTRY } from './data/unit_titles.js';
+import { syncContextualPostcardsLinks } from './data/postcards_helper.js';
 import {
   getCleanPathForUnit,
   getCleanPathForLesson,
@@ -2526,6 +2527,7 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
     if (typeof window.highlightActiveSidebarUnit === 'function') {
       window.highlightActiveSidebarUnit(null);
     }
+    syncContextualPostcardsLinks(null);
   }
 
   // Handle view rendering
@@ -3304,6 +3306,7 @@ function updateSidebarForUnit(unitId, unitData = {}) {
     const rawTitle = unitData.title || (unitData.meta && unitData.meta.title) || 'Unit Scheme of Work';
     unitTitleEl.textContent = getSidebarUnitTitle(unitId, rawTitle);
   }
+  syncContextualPostcardsLinks(unitId);
 
   // Wire Unit Card click handler (Always returns to Unit Overview)
   // Keep role="button"/tabindex on #sidebar-unit-title so #sidebar-unit-save-btn is never nested inside a button
