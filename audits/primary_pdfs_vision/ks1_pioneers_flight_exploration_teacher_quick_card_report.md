@@ -5,10 +5,10 @@
 - **Kind:** `ks1_quick_card`
 - **Pages Audited:** 2 pp.
 - **Totals:** **0 HIGH** · **0 MED** · **0 LOW** (0 total)
-- **Tokens:** In `3,327` · Out `55` · Thoughts `3,050`
+- **Tokens:** In `3,327` · Out `50` · Thoughts `3,453`
 
 ## Summary
-Both pages of this Year 2 Teacher Quick-Card are clean, historically accurate, UK-spelled, age-appropriate, and free of layout or anonymity defects.
+Clean, accurate, and print-ready 2-page Year 2 Teacher Quick-Card with no factual, safeguarding, layout, or house-style defects detected.
 
 ## Findings (0)
 

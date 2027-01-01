@@ -112,13 +112,15 @@ function buildManifest({ stage, includeSlides }) {
 }
 
 function parseArgs(argv) {
-  const args = { stage: 'all', includeSlides: false, chunkPages: 8, dryRun: false, resume: false };
+  const args = { stage: 'all', includeSlides: false, chunkPages: 8, dryRun: false, resume: false, slugs: null, mergePrev: false };
   for (const a of argv.slice(2)) {
     if (a.startsWith('--stage=')) args.stage = a.slice(8).trim().toLowerCase();
     else if (a === '--include-slides') args.includeSlides = true;
     else if (a.startsWith('--chunk-pages=')) args.chunkPages = Math.max(1, Number(a.slice(14)) || 8);
     else if (a === '--dry-run') args.dryRun = true;
     else if (a === '--resume') args.resume = true;
+    else if (a.startsWith('--slugs=')) args.slugs = new Set(a.slice(8).split(',').map((s) => s.trim()).filter(Boolean));
+    else if (a === '--merge-prev') args.mergePrev = true;
   }
   if (!['all', 'ks2', 'ks1'].includes(args.stage)) {
     throw new Error(`Invalid --stage=${args.stage} (expected all|ks2|ks1)`);
@@ -510,7 +512,16 @@ async function main() {
     process.exit(1);
   }
 
-  const selected = buildManifest(args);
+  const fullManifest = buildManifest(args);
+  let selected = fullManifest;
+  if (args.slugs && args.slugs.size > 0) {
+    const valid = new Set(fullManifest.map((i) => i.slug));
+    const unknown = [...args.slugs].filter((s) => !valid.has(s));
+    if (unknown.length > 0) {
+      throw new Error(`Unknown --slugs entry(ies): ${unknown.join(', ')}`);
+    }
+    selected = fullManifest.filter((item) => args.slugs.has(item.slug));
+  }
   const jobs = [];
   const itemMetaMap = new Map();
   let totalPages = 0;
@@ -641,12 +652,29 @@ async function main() {
   }
 
   const generated_at = new Date().toISOString();
-  const masterMd = renderMasterReport(reports, { generated_at });
+  const freshStats = sumReports(reports);
+  console.log(`\n💸 Fresh Batch Spend (${freshStats.pdfs} PDFs, ${freshStats.pages}p): in=${freshStats.inTok.toLocaleString()} out=${freshStats.outTok.toLocaleString()} thought=${freshStats.thTok.toLocaleString()} -> Est. ~£${estCost(freshStats)}`);
+  console.log(`   Fresh Slice Findings: HIGH=${freshStats.HIGH} · MED=${freshStats.MED} · LOW=${freshStats.LOW} | Leaks=${freshStats.leaks} | Safeguarding=${freshStats.safeguarding}`);
+
+  let finalReports = reports;
+  let totalMergedPages = totalPages;
+  const summaryPath = path.join(OUT_DIR, 'primary_pdfs_vision_summary.json');
+  let extraMeta = { rechecked_slugs: reports.map((r) => r.slug), fresh_batch_usage: freshStats };
+  if (args.mergePrev && fs.existsSync(summaryPath)) {
+    const prevSummary = JSON.parse(fs.readFileSync(summaryPath, 'utf8'));
+    const bySlug = new Map((prevSummary.reports || []).map((r) => [r.slug, r]));
+    for (const r of reports) bySlug.set(r.slug, r);
+    finalReports = fullManifest.map((item) => bySlug.get(item.slug)).filter(Boolean);
+    totalMergedPages = finalReports.reduce((acc, r) => acc + (r.totalPages || 0), 0);
+    console.log(`   🔁 Merged ${reports.length} freshly audited PDF(s) into ${finalReports.length}-PDF (${totalMergedPages}p) Master Report.`);
+  }
+
+  const masterMd = renderMasterReport(finalReports, { generated_at });
   const masterPath = path.join(OUT_DIR, 'PRIMARY_PRINT_VISION_PROOFREAD_MASTER.md');
   fs.writeFileSync(masterPath, masterMd, 'utf8');
   fs.writeFileSync(
-    path.join(OUT_DIR, 'primary_pdfs_vision_summary.json'),
-    JSON.stringify({ generated_at, model: MODEL, totalPdfs: reports.length, totalPages, reports }, null, 2) + '\n',
+    summaryPath,
+    JSON.stringify({ generated_at, model: MODEL, totalPdfs: finalReports.length, totalPages: totalMergedPages, ...extraMeta, reports: finalReports }, null, 2) + '\n',
     'utf8'
   );
 
@@ -658,7 +686,7 @@ async function main() {
     console.warn(`   ⚠️ Could not mirror to Drive: ${err.message}`);
   }
 
-  const allStats = sumReports(reports);
+  const allStats = sumReports(finalReports);
   console.log(`\n🎉 Primary Vision Proofread DONE: ${allStats.pdfs} PDFs (${allStats.pages}p) | Anonymity leaks: ${allStats.leaks} | Safeguarding: ${allStats.safeguarding}`);
   console.log(`   Totals: HIGH=${allStats.HIGH} · MED=${allStats.MED} · LOW=${allStats.LOW} | Est. ~£${estCost(allStats)}`);
   console.log(`   Master Report: ${masterPath}`);

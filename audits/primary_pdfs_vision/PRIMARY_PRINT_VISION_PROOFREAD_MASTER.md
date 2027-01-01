@@ -1,39 +1,39 @@
 # HistoryStep Primary (KS2 & KS1) School-Print PDF Vision Proofread — Master Executive Report
 
-- **Generated:** 2027-01-01T17:50:18.100Z
+- **Generated:** 2027-01-01T19:18:51.265Z
 - **Model:** `gemini-4-neon` (50%-off Batch mode, strictly read-only — 0 PDFs or unit JSONs modified)
 - **Scope:** **54 PDFs (624 pages)** — KS2: 24 PDFs (408p) · KS1: 30 PDFs (216p)
-- **School Anonymity Leaks:** **0** · **Safeguarding Flags:** **0**
-- **Totals:** **15 HIGH** · **233 MED** · **116 LOW** (364 findings)
-- **KS2 Breakdown:** 11 HIGH · 151 MED · 68 LOW (est. ~£1.91)
-- **KS1 Breakdown:** 4 HIGH · 82 MED · 48 LOW (est. ~£0.88)
-- **Tokens Total:** Input `661,135` · Output `56,017` · Thoughts `508,782` (est. ~£2.79)
+- **School Anonymity Leaks:** **0** · **Safeguarding Flags:** **1**
+- **Totals:** **8 HIGH** · **225 MED** · **128 LOW** (361 findings)
+- **KS2 Breakdown:** 5 HIGH · 143 MED · 77 LOW (est. ~£1.91)
+- **KS1 Breakdown:** 3 HIGH · 82 MED · 51 LOW (est. ~£0.87)
+- **Tokens Total:** Input `661,078` · Output `54,892` · Thoughts `508,621` (est. ~£2.78)
 
 ## KS2 Summary Matrix (12 Units — Sorted by HIGH Defects)
 
 | Item | Year | Kind | Pages | HIGH | MED | LOW | Report |
 | :--- | :--- | :--- | ---: | ---: | ---: | ---: | :--- |
-| KS2 Local History Detective Illustrated Textbook | KS2 (Upper, Y4–6) | `ks2_textbook` | 16 | **2** | 8 | 2 | `ks2_local_history_detective_textbook_report.md` |
-| Ancient Egypt Illustrated Textbook | KS2 (Lower, Y3–4) | `ks2_textbook` | 16 | **1** | 10 | 2 | `ks2_ancient_egypt_textbook_report.md` |
-| Stone Age to Iron Age Pupil Workbook | KS2 (Lower, Y3–4) | `ks2_workbook` | 16 | **1** | 9 | 2 | `ks2_stone_to_iron_age_pupil_workbook_report.md` |
-| Ancient Greece Pupil Workbook | KS2 (Upper, Y4–6) | `ks2_workbook` | 16 | **1** | 8 | 3 | `ks2_ancient_greece_pupil_workbook_report.md` |
-| Kingdom of Benin Illustrated Textbook | KS2 (Upper, Y4–6) | `ks2_textbook` | 16 | **1** | 8 | 3 | `ks2_kingdom_of_benin_textbook_report.md` |
-| Ancient Egypt Pupil Workbook | KS2 (Lower, Y3–4) | `ks2_workbook` | 16 | **1** | 7 | 2 | `ks2_ancient_egypt_pupil_workbook_report.md` |
-| Ancient Greece Illustrated Textbook | KS2 (Upper, Y4–6) | `ks2_textbook` | 16 | **1** | 6 | 2 | `ks2_ancient_greece_textbook_report.md` |
-| Crime & Punishment Pupil Workbook | KS2 (Upper, Y4–6) | `ks2_workbook` | 16 | **1** | 5 | 1 | `ks2_crime_and_punishment_pupil_workbook_report.md` |
-| Early Islamic Baghdad Pupil Workbook | KS2 (Upper, Y4–6) | `ks2_workbook` | 16 | **1** | 5 | 4 | `ks2_early_islamic_baghdad_pupil_workbook_report.md` |
-| World War II & The Home Front Pupil Workbook | KS2 (Upper, Y5–6) | `ks2_workbook` | 28 | **1** | 4 | 2 | `ks2_ww2_pupil_workbook_report.md` |
+| World War II & The Home Front Pupil Workbook | KS2 (Upper, Y5–6) | `ks2_workbook` | 28 | **2** | 2 | 4 | `ks2_ww2_pupil_workbook_report.md` |
+| Kingdom of Benin Illustrated Textbook | KS2 (Upper, Y4–6) | `ks2_textbook` | 16 | **1** | 8 | 1 | `ks2_kingdom_of_benin_textbook_report.md` |
+| Ancient Greece Illustrated Textbook | KS2 (Upper, Y4–6) | `ks2_textbook` | 16 | **1** | 7 | 2 | `ks2_ancient_greece_textbook_report.md` |
+| Stone Age to Iron Age Pupil Workbook | KS2 (Lower, Y3–4) | `ks2_workbook` | 16 | **1** | 7 | 6 | `ks2_stone_to_iron_age_pupil_workbook_report.md` |
 | Early Islamic Baghdad Illustrated Textbook | KS2 (Upper, Y4–6) | `ks2_textbook` | 16 | **0** | 10 | 0 | `ks2_early_islamic_baghdad_textbook_report.md` |
 | World War II & The Home Front Illustrated Textbook | KS2 (Upper, Y5–6) | `ks2_textbook` | 28 | **0** | 9 | 5 | `ks2_ww2_textbook_report.md` |
+| Ancient Egypt Pupil Workbook | KS2 (Lower, Y3–4) | `ks2_workbook` | 16 | **0** | 8 | 3 | `ks2_ancient_egypt_pupil_workbook_report.md` |
 | Crime & Punishment Illustrated Textbook | KS2 (Upper, Y4–6) | `ks2_textbook` | 16 | **0** | 8 | 4 | `ks2_crime_and_punishment_textbook_report.md` |
 | Stone Age to Iron Age Illustrated Textbook | KS2 (Lower, Y3–4) | `ks2_textbook` | 16 | **0** | 8 | 3 | `ks2_stone_to_iron_age_textbook_report.md` |
+| Ancient Egypt Illustrated Textbook | KS2 (Lower, Y3–4) | `ks2_textbook` | 16 | **0** | 7 | 3 | `ks2_ancient_egypt_textbook_report.md` |
+| Ancient Greece Pupil Workbook | KS2 (Upper, Y4–6) | `ks2_workbook` | 16 | **0** | 7 | 4 | `ks2_ancient_greece_pupil_workbook_report.md` |
+| KS2 Local History Detective Illustrated Textbook | KS2 (Upper, Y4–6) | `ks2_textbook` | 16 | **0** | 7 | 3 | `ks2_local_history_detective_textbook_report.md` |
 | Anglo-Saxons & Vikings Illustrated Textbook | KS2 (Upper, Y4–6) | `ks2_textbook` | 16 | **0** | 6 | 6 | `ks2_anglo_saxons_vikings_textbook_report.md` |
 | Victorian Britain Pupil Workbook | KS2 (Upper, Y4–6) | `ks2_workbook` | 16 | **0** | 6 | 2 | `ks2_victorian_britain_pupil_workbook_report.md` |
 | Victorian Britain Illustrated Textbook | KS2 (Upper, Y4–6) | `ks2_textbook` | 16 | **0** | 6 | 3 | `ks2_victorian_britain_textbook_report.md` |
 | Anglo-Saxons & Vikings Pupil Workbook | KS2 (Upper, Y4–6) | `ks2_workbook` | 16 | **0** | 5 | 2 | `ks2_anglo_saxons_vikings_pupil_workbook_report.md` |
+| Early Islamic Baghdad Pupil Workbook | KS2 (Upper, Y4–6) | `ks2_workbook` | 16 | **0** | 5 | 4 | `ks2_early_islamic_baghdad_pupil_workbook_report.md` |
 | Kingdom of Benin Pupil Workbook | KS2 (Upper, Y4–6) | `ks2_workbook` | 16 | **0** | 5 | 4 | `ks2_kingdom_of_benin_pupil_workbook_report.md` |
 | The Romans in Britain Pupil Workbook | KS2 (Lower, Y3–4) | `ks2_workbook` | 16 | **0** | 5 | 3 | `ks2_romans_pupil_workbook_report.md` |
 | The Romans in Britain Illustrated Textbook | KS2 (Lower, Y3–4) | `ks2_textbook` | 16 | **0** | 5 | 4 | `ks2_romans_textbook_report.md` |
+| Crime & Punishment Pupil Workbook | KS2 (Upper, Y4–6) | `ks2_workbook` | 16 | **0** | 4 | 2 | `ks2_crime_and_punishment_pupil_workbook_report.md` |
 | KS2 Local History Detective Pupil Workbook | KS2 (Upper, Y4–6) | `ks2_workbook` | 16 | **0** | 3 | 1 | `ks2_local_history_detective_pupil_workbook_report.md` |
 | Maya Civilisation Pupil Workbook | KS2 (Upper, Y4–6) | `ks2_workbook` | 16 | **0** | 3 | 3 | `ks2_maya_civilisation_pupil_workbook_report.md` |
 | Maya Civilisation Illustrated Textbook | KS2 (Upper, Y4–6) | `ks2_textbook` | 16 | **0** | 2 | 5 | `ks2_maya_civilisation_textbook_report.md` |
@@ -42,89 +42,78 @@
 
 | Item | Year | Kind | Pages | HIGH | MED | LOW | Report |
 | :--- | :--- | :--- | ---: | ---: | ---: | ---: | :--- |
-| Local History on Our Doorstep — KO & Working Wall | KS1 (Ages 5–7) | `ks1_ko_wall` | 6 | **1** | 6 | 1 | `ks1_local_history_doorstep_ko_and_working_wall_report.md` |
-| Pioneers of Flight & Exploration — Class Storybook | KS1 (Ages 5–7) | `ks1_storybook` | 16 | **1** | 5 | 4 | `ks1_pioneers_flight_exploration_storybook_report.md` |
-| Toys, Homes & the Seaside — Class Storybook | KS1 (Ages 5–7) | `ks1_storybook` | 16 | **1** | 3 | 3 | `ks1_toys_homes_seaside_storybook_report.md` |
-| Nurses Who Changed History — Table Cards Pack | KS1 (Ages 5–7) | `ks1_table_cards` | 4 | **1** | 2 | 2 | `ks1_nurses_who_changed_history_table_cards_report.md` |
+| Nurses Who Changed History — KO & Working Wall | KS1 (Ages 5–7) | `ks1_ko_wall` | 6 | **1** | 4 | 2 | `ks1_nurses_who_changed_history_ko_and_working_wall_report.md` |
+| Toys, Homes & the Seaside — Class Storybook | KS1 (Ages 5–7) | `ks1_storybook` | 16 | **1** | 4 | 3 | `ks1_toys_homes_seaside_storybook_report.md` |
+| Local History on Our Doorstep — Class Storybook | KS1 (Ages 5–7) | `ks1_storybook` | 16 | **1** | 3 | 3 | `ks1_local_history_doorstep_storybook_report.md` |
 | Great Fire of London — KO & Working Wall | KS1 (Ages 5–7) | `ks1_ko_wall` | 6 | **0** | 9 | 1 | `ks1_great_fire_of_london_ko_and_working_wall_report.md` |
 | Great Fire of London — Class Storybook | KS1 (Ages 5–7) | `ks1_storybook` | 16 | **0** | 7 | 3 | `ks1_great_fire_of_london_storybook_report.md` |
-| Nurses Who Changed History — Class Storybook | KS1 (Ages 5–7) | `ks1_storybook` | 16 | **0** | 6 | 3 | `ks1_nurses_who_changed_history_storybook_report.md` |
-| Local History on Our Doorstep — Class Storybook | KS1 (Ages 5–7) | `ks1_storybook` | 16 | **0** | 5 | 4 | `ks1_local_history_doorstep_storybook_report.md` |
+| Local History on Our Doorstep — Floorbook Topic Pack | KS1 (Ages 5–7) | `ks1_floorbook` | 8 | **0** | 6 | 2 | `ks1_local_history_doorstep_floorbook_topic_pack_report.md` |
+| Local History on Our Doorstep — KO & Working Wall | KS1 (Ages 5–7) | `ks1_ko_wall` | 6 | **0** | 6 | 0 | `ks1_local_history_doorstep_ko_and_working_wall_report.md` |
+| Nurses Who Changed History — Class Storybook | KS1 (Ages 5–7) | `ks1_storybook` | 16 | **0** | 6 | 4 | `ks1_nurses_who_changed_history_storybook_report.md` |
+| Pioneers of Flight & Exploration — Class Storybook | KS1 (Ages 5–7) | `ks1_storybook` | 16 | **0** | 6 | 3 | `ks1_pioneers_flight_exploration_storybook_report.md` |
 | Castles & Monarchs — Floorbook Topic Pack | KS1 (Ages 5–7) | `ks1_floorbook` | 8 | **0** | 3 | 2 | `ks1_castles_and_monarchs_floorbook_topic_pack_report.md` |
 | Castles & Monarchs — Class Storybook | KS1 (Ages 5–7) | `ks1_storybook` | 16 | **0** | 3 | 4 | `ks1_castles_and_monarchs_storybook_report.md` |
 | Great Fire of London — Floorbook Topic Pack | KS1 (Ages 5–7) | `ks1_floorbook` | 8 | **0** | 3 | 2 | `ks1_great_fire_of_london_floorbook_topic_pack_report.md` |
-| Local History on Our Doorstep — Floorbook Topic Pack | KS1 (Ages 5–7) | `ks1_floorbook` | 8 | **0** | 3 | 1 | `ks1_local_history_doorstep_floorbook_topic_pack_report.md` |
-| Pioneers of Flight & Exploration — KO & Working Wall | KS1 (Ages 5–7) | `ks1_ko_wall` | 6 | **0** | 3 | 2 | `ks1_pioneers_flight_exploration_ko_and_working_wall_report.md` |
+| Nurses Who Changed History — Table Cards Pack | KS1 (Ages 5–7) | `ks1_table_cards` | 4 | **0** | 3 | 1 | `ks1_nurses_who_changed_history_table_cards_report.md` |
 | Toys, Homes & the Seaside — KO & Working Wall | KS1 (Ages 5–7) | `ks1_ko_wall` | 6 | **0** | 3 | 2 | `ks1_toys_homes_seaside_ko_and_working_wall_report.md` |
 | Castles & Monarchs — KO & Working Wall | KS1 (Ages 5–7) | `ks1_ko_wall` | 6 | **0** | 2 | 3 | `ks1_castles_and_monarchs_ko_and_working_wall_report.md` |
 | Great Fire of London — Table Cards Pack | KS1 (Ages 5–7) | `ks1_table_cards` | 4 | **0** | 2 | 1 | `ks1_great_fire_of_london_table_cards_report.md` |
 | Great Fire of London — Teacher Quick-Card | KS1 (Ages 5–7) | `ks1_quick_card` | 2 | **0** | 2 | 0 | `ks1_great_fire_of_london_teacher_quick_card_report.md` |
-| Nurses Who Changed History — Floorbook Topic Pack | KS1 (Ages 5–7) | `ks1_floorbook` | 8 | **0** | 2 | 1 | `ks1_nurses_who_changed_history_floorbook_topic_pack_report.md` |
-| Nurses Who Changed History — KO & Working Wall | KS1 (Ages 5–7) | `ks1_ko_wall` | 6 | **0** | 2 | 2 | `ks1_nurses_who_changed_history_ko_and_working_wall_report.md` |
+| Local History on Our Doorstep — Teacher Quick-Card | KS1 (Ages 5–7) | `ks1_quick_card` | 2 | **0** | 2 | 2 | `ks1_local_history_doorstep_teacher_quick_card_report.md` |
 | Pioneers of Flight & Exploration — Table Cards Pack | KS1 (Ages 5–7) | `ks1_table_cards` | 4 | **0** | 2 | 0 | `ks1_pioneers_flight_exploration_table_cards_report.md` |
-| Toys, Homes & the Seaside — Floorbook Topic Pack | KS1 (Ages 5–7) | `ks1_floorbook` | 8 | **0** | 2 | 0 | `ks1_toys_homes_seaside_floorbook_topic_pack_report.md` |
-| Toys, Homes & the Seaside — Table Cards Pack | KS1 (Ages 5–7) | `ks1_table_cards` | 4 | **0** | 2 | 0 | `ks1_toys_homes_seaside_table_cards_report.md` |
 | Castles & Monarchs — Table Cards Pack | KS1 (Ages 5–7) | `ks1_table_cards` | 4 | **0** | 1 | 1 | `ks1_castles_and_monarchs_table_cards_report.md` |
 | Castles & Monarchs — Teacher Quick-Card | KS1 (Ages 5–7) | `ks1_quick_card` | 2 | **0** | 1 | 2 | `ks1_castles_and_monarchs_teacher_quick_card_report.md` |
 | Local History on Our Doorstep — Table Cards Pack | KS1 (Ages 5–7) | `ks1_table_cards` | 4 | **0** | 1 | 1 | `ks1_local_history_doorstep_table_cards_report.md` |
-| Local History on Our Doorstep — Teacher Quick-Card | KS1 (Ages 5–7) | `ks1_quick_card` | 2 | **0** | 1 | 2 | `ks1_local_history_doorstep_teacher_quick_card_report.md` |
-| Toys, Homes & the Seaside — Teacher Quick-Card | KS1 (Ages 5–7) | `ks1_quick_card` | 2 | **0** | 1 | 0 | `ks1_toys_homes_seaside_teacher_quick_card_report.md` |
+| Nurses Who Changed History — Floorbook Topic Pack | KS1 (Ages 5–7) | `ks1_floorbook` | 8 | **0** | 1 | 1 | `ks1_nurses_who_changed_history_floorbook_topic_pack_report.md` |
+| Toys, Homes & the Seaside — Floorbook Topic Pack | KS1 (Ages 5–7) | `ks1_floorbook` | 8 | **0** | 1 | 1 | `ks1_toys_homes_seaside_floorbook_topic_pack_report.md` |
+| Toys, Homes & the Seaside — Table Cards Pack | KS1 (Ages 5–7) | `ks1_table_cards` | 4 | **0** | 1 | 1 | `ks1_toys_homes_seaside_table_cards_report.md` |
 | Nurses Who Changed History — Teacher Quick-Card | KS1 (Ages 5–7) | `ks1_quick_card` | 2 | **0** | 0 | 0 | `ks1_nurses_who_changed_history_teacher_quick_card_report.md` |
-| Pioneers of Flight & Exploration — Floorbook Topic Pack | KS1 (Ages 5–7) | `ks1_floorbook` | 8 | **0** | 0 | 1 | `ks1_pioneers_flight_exploration_floorbook_topic_pack_report.md` |
+| Pioneers of Flight & Exploration — Floorbook Topic Pack | KS1 (Ages 5–7) | `ks1_floorbook` | 8 | **0** | 0 | 2 | `ks1_pioneers_flight_exploration_floorbook_topic_pack_report.md` |
+| Pioneers of Flight & Exploration — KO & Working Wall | KS1 (Ages 5–7) | `ks1_ko_wall` | 6 | **0** | 0 | 3 | `ks1_pioneers_flight_exploration_ko_and_working_wall_report.md` |
 | Pioneers of Flight & Exploration — Teacher Quick-Card | KS1 (Ages 5–7) | `ks1_quick_card` | 2 | **0** | 0 | 0 | `ks1_pioneers_flight_exploration_teacher_quick_card_report.md` |
+| Toys, Homes & the Seaside — Teacher Quick-Card | KS1 (Ages 5–7) | `ks1_quick_card` | 2 | **0** | 0 | 1 | `ks1_toys_homes_seaside_teacher_quick_card_report.md` |
 
 ## All HIGH-Severity Defects (Unified Action Queue)
 
 | Stage | PDF | Page | Category | Finding | Suggested Fix |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| KS1 | `ks1_local_history_doorstep_ko_and_working_wall` | 1 | `image_crop_or_mismatch` | In 'Words to Know (7 Star Words)', the 'cypher' thumbnail is severely cropped at the bottom, slicing off the lower half of the 'EIIR' letters directly above the definition 'The royal letters stamped onto a red postbox.' | Re-crop or replace the 'cypher' thumbnail on page 1 using the uncropped EIIR cypher photo shown on page 2 so all royal letters are fully visible. |
-| KS1 | `ks1_nurses_who_changed_history_table_cards` | 1 | `caption_photo_conflict` | The '1854 Scutari Barracks' card uses a modern night-time photograph of Selimiye Barracks lit by modern electric floodlights, which is anachronistic and contradicts the 'Sort Old (1854) & Today' activity. | Replace the modern night photo with a contemporary 1850s engraving, watercolour, or period photograph of Scutari Barracks. |
-| KS1 | `ks1_pioneers_flight_exploration_storybook` | 15 | `image_crop_or_mismatch` | In the Picture Word Bank, the 'inventor' card uses a distant 1902 glider photo that does not depict a person inventing or building, and is an exact duplicate of the 'glider' card photo directly below it. | Replace the 'inventor' photo with a clear image of an inventor working, sketching, or building a machine (e.g. the Wright brothers in their workshop). |
-| KS1 | `ks1_toys_homes_seaside_storybook` | 3 | `caption_photo_conflict` | In the 'When We Were Babies' card, the photograph shows a wooden pull-string spinning top toy, directly contradicting the caption ('All of us began life as tiny babies who needed lots of care.') and body text about babies. | Replace the wooden spinning top image with an age-appropriate photograph of a baby being cared for (e.g. a baby sleeping or being held). |
-| KS2 | `ks2_ancient_egypt_pupil_workbook` | 9 | `caption_photo_conflict` | Task 1 Sentence Starter refers to "the black-and-gold jackal shrine of Anubis", which contradicts the Source A photograph and caption showing a standing bronze-and-gold-leaf statue of Anubis facing a kneeling worshipper. | Update the Task 1 Sentence Starter to match the displayed artefact (e.g., "Looking closely at Source A, the bronze statue of jackal-headed Anubis was important to Egyptian beliefs because...") or replace Source A with an image of Tutankhamun's black-and-gold Anubis shrine. |
-| KS2 | `ks2_ancient_egypt_textbook` | 5 | `caption_photo_conflict` | The Part 2 photo captioned 'Pharaoh Khufu's Great Pyramid at Giza (c. 2560 BC)' actually shows Pharaoh Khafre's Pyramid, identifiable by the intact smooth limestone casing cap at its apex. | Replace the image with a verified photograph of Khufu's Great Pyramid (which has a flat, stepped summit without casing stones) or update the caption to identify Khafre's Pyramid. |
-| KS2 | `ks2_ancient_greece_pupil_workbook` | 7 | `caption_photo_conflict` | In Task 1, the 'Missing Weapon Clue' directs pupils to inspect the statue's 'Raised empty right hand!', but the Source A photograph of the Artemision Bronze is tightly cropped to the head and torso, completely cutting off the raised right arm and hand. | Replace Source A with a wider full-figure or upper-body crop of the Artemision Bronze that clearly shows the raised empty right hand. |
-| KS2 | `ks2_ancient_greece_textbook` | 6 | `image_crop_or_mismatch` | The vertical portrait photo of the Parthenon's Doric columns is severely pillarboxed inside a wide landscape hero frame, leaving massive solid black bars across roughly two-thirds of the box. | Replace with a full-bleed landscape photograph of the Parthenon's Doric columns and remove the black pillarbox background. |
-| KS2 | `ks2_crime_and_punishment_pupil_workbook` | 11 | `caption_photo_conflict` | Task 1 Source A shows an 'Eighteenth-Century Flintlock Horse Pistol (c. AD 1740–1760)', but the clue box beneath it ('Australia Clue (1787–1868)'), Question 1, and Sentence Starter ('Looking closely at Source A, British courts shipped over 160,000 convicts in chains to Australia...') ask pupils to deduce convict transportation from a highwayman's pistol. | Replace Source A with a primary image of a convict ship, prison hulk, or transportation record, or rewrite Question 1, the clue box, and the Word Bank to focus on 18th-century highway robbery. |
-| KS2 | `ks2_early_islamic_baghdad_pupil_workbook` | 2 | `historical_fact_error` | In the map inset 'INSET: ROUND CITY OF BAGHDAD (AD 762)', the four gates are labelled 'Syria Gate' (top), 'Damascus' (left), 'Khorasan' (right), and 'Kufa Gate' (bottom). Damascus and Syria refer to the same gate (Bab al-Sham), omitting the Basra Gate (Bab al-Basra). | Replace one of the duplicate Damascus/Syria labels with 'Basra Gate' so the four historical gates (Kufa, Basra, Khorasan, and Damascus/Syria) are accurately shown. |
-| KS2 | `ks2_kingdom_of_benin_textbook` | 11 | `image_crop_or_mismatch` | The Part 2 photo of the cast copper-alloy horseshoe manilla bracelet includes a black-and-white museum scale bar along the left edge and a centimetre ruler (0–13) along the bottom. | Crop out or clone-remove the museum scale bar and ruler, or replace with a clean studio photograph of a manilla bracelet. |
-| KS2 | `ks2_local_history_detective_textbook` | 15 | `image_crop_or_mismatch` | The 'Trig Pillar' Picture Word Bank thumbnail shows a rocky coastal/lakeside landscape with no visible white concrete trig pillar column. | Replace the thumbnail with a clear, full-frame photograph of a white concrete Ordnance Survey trig pillar on a hilltop. |
-| KS2 | `ks2_local_history_detective_textbook` | 15 | `image_crop_or_mismatch` | The 'Parish Register' Picture Word Bank thumbnail depicts a stone church baptismal font rather than a church record book. | Replace the thumbnail with a clear photograph of an open historical parish register book. |
-| KS2 | `ks2_stone_to_iron_age_pupil_workbook` | 11 | `caption_photo_conflict` | Task 1 Source A shows a Peterborough Museum display case with a tiny, barely legible modern exhibit board listing Flag Fen Basin axes and a replica wooden haft, yet Question 1 tells pupils to 'Look closely at the museum label... How did axe blades change across the Bronze Age?' while the Sentence Starter and Word Bank ask about original wooden handles attached to Must Farm's bronze axes. | Replace Source A with a clean, label-free photograph of Must Farm's preserved wooden-handled axes (or a clear axe-evolution set without exhibit signage) and align Question 1, the Sentence Starter, and the Word Bank to the same question. |
-| KS2 | `ks2_ww2_pupil_workbook` | 27 | `primary_desk_or_giveaway_defect` | Part A (Historical Vocabulary Match) gives away the exact dates needed for Part B (Chronology Challenge) on the same sheet: Definitions B (1938–39), C (1935), F (January 1940), H (September 1940), I (August 1945), and N (July 1948) explicitly state the dates for six of the eight unnumbered timeline events directly below. Key Term 13 'NHS (1948)' also leaks its own match to Definition N ('July 1948'). | Remove the explicit years/months from Definitions B, C, F, H, I, and N (and drop '(1948)' from Key Term 13) so pupils must use historical knowledge rather than copying dates from Part A into Part B. |
+| KS1 | `ks1_local_history_doorstep_storybook` | 3 | `caption_photo_conflict` | The lower card is titled "Old Brick Houses" and describes "tall brick houses" with "chimneys for old coal fires", but the paired photograph and caption ("Old wooden shopfronts show how small town shops once looked.") depict a wooden shopfront with neither brick walls nor chimneys. | Replace the photo and caption with an image of tall Victorian brick houses with chimneys (e.g. a full-size version of the brick terrace thumbnail on p. 4), or rewrite the heading and body text to focus on old wooden shopfronts. |
+| KS1 | `ks1_nurses_who_changed_history_ko_and_working_wall` | 1 | `image_crop_or_mismatch` | In 'Words to Know (7 Star Words)', the 'lamp' thumbnail crops off Florence Nightingale's head and upper face across her mouth/chin due to forcing a portrait painting into a landscape box. | Re-crop the image to keep Florence Nightingale's head and the lamp intact, or replace it with a clear landscape photograph of a handheld lamp. |
+| KS1 | `ks1_toys_homes_seaside_storybook` | 4 | `caption_photo_conflict` | Card 1 ('Older Grown-Ups Remember') pairs a monochrome Victorian/Edwardian portrait of a single woman sitting alone in a wheelchair with the caption 'Grown-ups from earlier times worked, played, and helped children.' and body text defining 'living memory'. The photo neither depicts working, playing, or helping children, nor represents someone from within living memory (1950s–today). | Replace the image with a warm-colour or mid-20th-century (1950s–1970s) photograph showing an older adult or grandparent playing with or helping children. |
+| KS2 | `ks2_ancient_greece_textbook` | 16 | `historical_fact_error` | Timeline item 3 ('776–400 BC') states 'Greeks crowned hilltops with Parthenon temples', incorrectly treating the Parthenon (one specific temple to Athena on the Athenian Acropolis) as a generic type of Greek temple. | Change 'with Parthenon temples' to 'with marble temples like the Parthenon'. |
+| KS2 | `ks2_kingdom_of_benin_textbook` | 14 | `historical_fact_error` | Quick Partner Check Q5 asks: 'Why did Dutch writer Olfert Dapper compare Benin’s streets to Amsterdam? (p. 11)', which contradicts Page 11—Dapper compares the walled palace to Haarlem and contrasts Benin's clean walls with Stuart London's muddy lanes, with no mention of Amsterdam. | Rewrite Q5 to match Page 11, e.g. 'Why did Dutch writer Olfert Dapper compare Benin’s palace to Haarlem and praise its streets? (p. 11)'. |
+| KS2 | `ks2_stone_to_iron_age_pupil_workbook` | 13 | `image_crop_or_mismatch` | Task 1 Source A ('Spinning Iron Age Rotary Quern Stone for Grinding Grain') displays a three-view archaeological catalogue photo of a broken stone fragment with two prominent red-and-white scale rulers/bars visible, contradicting Question 1's instruction to 'Look closely at the round stone with a hole in Source A.' | Replace Source A with a clean, ruler-free photograph of a complete circular Iron Age rotary quern stone clearly showing the central hopper hole. |
+| KS2 | `ks2_ww2_pupil_workbook` | 5 | `image_crop_or_mismatch` | Task 1 Source B map ('Operation Pied Piper: British Evacuation') is rendered too small for KS2 print use: the bottom-left 'MAP KEY' and top-right 'Why Move to the Countryside?' callout text are microscopically tiny and illegible, while map labels ('Liverpool', 'Manchester', 'Sheffield', 'Portsmouth & Southampton', and evacuation arrows) collide and 'KENT' (required for Question 2) is difficult to read. | Enlarge Source B or simplify the SVG map for its container width, increase the font size of the Map Key, callout box, and 'KENT' label to at least 7–8pt at print size, and reposition colliding northern and southern England city labels. |
+| KS2 | `ks2_ww2_pupil_workbook` | 11 | `caption_photo_conflict` | Source A caption states 'Bronze Kindertransport sculpture "Für Das Kind" ("For the Child"), unveiled by rescuer Sir Nicholas Winton in 2003' at 'Liverpool Street Station', but the photograph actually shows Flor Kent's 2009 Sir Nicholas Winton Memorial at Prague Main Railway Station (Winton holding a small child with a girl and suitcase beside him). | Update the Source A caption to identify the photograph accurately as the Sir Nicholas Winton Memorial at Prague Main Railway Station (unveiled 2009), or replace the photo with a genuine image of the Liverpool Street Station Kindertransport memorial. |
 
 ---
 
-## Round-1 vs Round-2 Verification Delta (2027-01-01)
+## Round-1 → Round-2 → Round-3 Verification Progression (2027-01-01)
 
-Round-2 paid 50%-off Batch re-proofread (`gemini-4-neon`, strictly read-only) ran across all **54 revised primary PDFs (624 pages)** following commit `dae0fca4a` (`80/80 HIGH` Round-1 fix sweep).
+Round-3 paid 50%-off Batch re-check (`gemini-4-neon`, strictly read-only) scanned all **30 recompiled PDFs (`316` pages)** across the **12 revised primary units** from commit `c4bd7a8e0` and merged those fresh results cleanly with the `24` untouched `0-HIGH` Round-2 PDFs into the unified `54`-PDF (`624p`) Master Report.
 
-| Scope | PDFs | Pages | R1 HIGH | R2 HIGH | HIGH Delta | R1 MED → R2 MED | R1 LOW → R2 LOW | Leaks (R1 → R2) | Safeguarding (R1 → R2) | R1 Est. | R2 Est. |
-| :--- | ---: | ---: | ---: | ---: | ---: | :--- | :--- | :--- | :--- | ---: | ---: |
-| **ALL** | 54 | 624 | **80** | **15** | **-65 (-81.3%)** | 240 → 233 | 97 → 116 | 0 → 0 | **1 → 0** | ~£2.70 | ~£2.79 |
-| **KS2** | 24 | 408 | 48 | 11 | -37 (-77.1%) | 137 → 151 | 64 → 68 | 0 → 0 | 0 → 0 | ~£1.79 | ~£1.91 |
-| **KS1** | 30 | 216 | 32 | 4 | -28 (-87.5%) | 103 → 82 | 33 → 48 | 0 → 0 | **1 → 0** | ~£0.91 | ~£0.88 |
+| Scope | PDFs | Pages | R1 HIGH | R2 HIGH | R3 HIGH | Total Drop | R1 → R2 → R3 MED | R1 → R2 → R3 LOW | Leaks | Safeguarding |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: | :--- | :--- | :--- | :--- |
+| **ALL** | 54 | 624 | **80** | **15** | **8** | **-72 (-90.0%)** | 240 → 233 → 225 | 97 → 116 → 128 | 0 → 0 → 0 | 1 `HIGH` → 0 → 1 `MED` |
+| **KS2** | 24 | 408 | 48 | 11 | 5 | -43 (-89.6%) | 137 → 151 → 143 | 64 → 68 → 77 | 0 → 0 → 0 | 0 → 0 → 1 `MED` |
+| **KS1** | 30 | 216 | 32 | 4 | 3 | -29 (-90.6%) | 103 → 82 → 82 | 33 → 48 → 51 | 0 → 0 → 0 | 1 `HIGH` → 0 → 0 |
 
-- **Round-2 Tokens:** Input `661,135` · Output `56,017` · Thoughts `508,782` (~£2.79 Batch).
-- **Round-1 Archive:** Saved locally at `temp_backups/primary_vision_r1_snapshot/` and on Drive at `PRIMARY_PRINT_VISION_PROOFREAD_MASTER_R1.md`.
+- **Round-3 Fresh Batch Spend (`30` PDFs / `316p`):** Input `329,046` · Output `27,755` · Thoughts `251,009` (**~£1.38** Batch).
+- **Merged 54-PDF Token Totals:** Input `661,078` · Output `54,892` · Thoughts `508,621` (~£2.78 equivalent).
+- **Round-2 Fix Verification:** **`15 / 15` (`100%`)** Round-2 fixes passed Round 3 cleanly with **`0` regressions**.
+- **Archives:** Round 1 saved at `temp_backups/primary_vision_r1_snapshot/` + Drive `_R1.md`; Round 2 saved at `temp_backups/primary_vision_r2_snapshot/` + Drive `_R2.md`.
 
-### Eyes-First Triage of All 15 Round-2 `HIGH` Findings (`15/15` Confirmed Genuine — `0` False Positives)
+### Eyes-First Triage of All 8 Remaining `HIGH` Findings + 1 `MED` Safeguarding Catch (`9/9` Genuine — `0` False Positives)
 
-- **9 newly surfaced / pre-existing genuine defects:**
-  1. `ks2_stone_to_iron_age_pupil_workbook` p. 11 — Peterborough Museum display case w/ tiny exhibit board + replica haft vs Must Farm wooden-handled axes Q1/Starter/Word Bank.
-  2. `ks2_ancient_egypt_textbook` p. 5 — Photo of Khafre’s Pyramid (smooth limestone apex cap) captioned as Pharaoh Khufu’s Great Pyramid.
-  3. `ks2_ancient_greece_textbook` p. 6 — Vertical Parthenon columns photo severely pillarboxed with solid black side bars (~2/3 of frame).
-  4. `ks2_early_islamic_baghdad_pupil_workbook` p. 2 — Round City inset map labels both `Syria Gate` (top) and `Damascus` (left), omitting `Basra Gate`.
-  5. `ks2_crime_and_punishment_pupil_workbook` p. 11 — Flintlock horse pistol beside Australia convict transportation Q1, clue, starter, and Word Bank.
-  6. `ks2_kingdom_of_benin_textbook` p. 11 — Manilla bracelet photo shows black-and-white museum scale bar and `0–13` cm ruler.
-  7. `ks2_local_history_detective_textbook` p. 15 — `Trig Pillar` Word Bank thumbnail shows rocky coast/lake with no trig pillar column.
-  8. `ks2_local_history_detective_textbook` p. 15 — `Parish Register` Word Bank thumbnail shows a stone church baptismal font.
-  9. `ks2_ww2_pupil_workbook` p. 27 — Part A Term 13 `NHS (1948)` + explicit dates in Definitions B, C, F, H, I, L, and N leak Part B Chronology Challenge order.
-- **1 missed Round-1 fix:**
-  10. `ks2_ancient_egypt_pupil_workbook` p. 9 — Task 1 Starter still refers to `"the black-and-gold jackal shrine of Anubis"` despite the bronze-and-gold-leaf statue Source A.
-- **5 Round-1 image-swap side-effects / regressions:**
-  11. `ks2_ancient_greece_pupil_workbook` p. 7 — Artemision Bronze cropped to head/torso, cutting off the raised empty right arm/hand cited in `Missing Weapon Clue`.
-  12. `ks1_local_history_doorstep_ko_and_working_wall` p. 1 — `cypher` Star Word thumbnail slices off the lower half of `EIIR`.
-  13. `ks1_nurses_who_changed_history_table_cards` p. 1 — `"1854 Scutari Barracks"` uses a modern night-time photo lit by electric floodlights.
-  14. `ks1_pioneers_flight_exploration_storybook` p. 15 — `inventor` duplicates the distant 1902 `glider` photo directly below it.
-  15. `ks1_toys_homes_seaside_storybook` p. 3 — `"When We Were Babies"` displays a wooden spinning top toy (from the `L1 nb[0]` `wooden_toys_set.jpg` swap).
+**8 remaining `HIGH` findings**
+1. `ks2_stone_to_iron_age_pupil_workbook` p. 13 — Broken Iron Age rotary quern stone fragments with two red-and-white scale bars vs Q1 `"round stone with a hole"`.
+2. `ks2_ancient_greece_textbook` p. 16 — Timeline item 3 reads `"crowned hilltops with Parthenon temples"` (should be `"marble temples like the Parthenon"`).
+3. `ks2_kingdom_of_benin_textbook` p. 14 — Q5 asks why Dapper compared Benin’s streets to `"Amsterdam? (p. 11)"`, contradicting p. 11 (Haarlem palace vs Stuart London muddy lanes).
+4. `ks2_ww2_pupil_workbook` p. 5 — Evacuation SVG map still has tiny MAP KEY / callout text and colliding northern/southern labels inside the `74mm` box (`KENT` readable, rest cramped).
+5. `ks2_ww2_pupil_workbook` p. 11 — Source A photo is actually Flor Kent’s 2009 Sir Nicholas Winton Memorial at Prague Main Railway Station (Winton holding a child), not the 2003 Liverpool Street `"Für Das Kind"` statue stated in the caption.
+6. `ks1_local_history_doorstep_storybook` p. 3 — Lower card titled `"Old Brick Houses"` (`"tall brick houses"`, `"chimneys for old coal fires"`) pairs with a wooden shopfront photo and caption.
+7. `ks1_nurses_who_changed_history_ko_and_working_wall` p. 1 — `'lamp'` Star Word thumbnail crops Florence Nightingale’s head/eyes off above her mouth/chin.
+8. `ks1_toys_homes_seaside_storybook` p. 4 — `'Older Grown-Ups Remember'` (living memory, 1950s–today) displays a monochrome Edwardian portrait of Margarete Steiff (d. 1909) seated alone in a wheelchair with caption `"worked, played, and helped children."`
+
+**1 `MED` safeguarding finding**
+- `ks2_local_history_detective_textbook` p. 8 `[MED]` — Prominent bright-blue **`CORAL`** betting-shop sign dominates the upper-right foreground of the Wymondham Market Cross photograph.

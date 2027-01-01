@@ -5,14 +5,14 @@
 - **Kind:** `ks1_table_cards`
 - **Pages Audited:** 4 pp.
 - **Totals:** **0 HIGH** · **1 MED** · **1 LOW** (2 total)
-- **Tokens:** In `3,730` · Out `318` · Thoughts `4,652`
+- **Tokens:** In `3,730` · Out `337` · Thoughts `4,407`
 
 ## Summary
-Overall clean, well-formatted, and age-appropriate 4-page KS1 table cards pack, with two minor image-framing issues on Page 2 where wide backgrounds make the royal postbox cyphers harder for Year 1 pupils to spot.
+Clean, print-ready 4-page KS1 table cards pack with accurate history and clean cut lines, marred only by two minor image-framing/readability issues on pages 2 and 4.
 
 ## Findings (2)
 
 | Sev | Page | Category | Finding | Suggested Fix |
 | :--- | :--- | :--- | :--- | :--- |
-| **MED** | 2 | `image_crop_or_mismatch` | On the 'GR (George V)' card, the photo is a wide shot dominated by a stone wall and a large modern village noticeboard, leaving the red GR wall postbox small on the left with the 'GR' cypher barely legible for KS1 pupils. | Crop tightly onto the red GR wall postbox (or substitute a closer photograph) so the 'GR' cypher is clearly visible. |
-| **LOW** | 2 | `image_crop_or_mismatch` | On the 'EIIR (Elizabeth II)' card, the wide high-street framing includes distracting modern shop signage ('LAKELAND') and a large black utility cabinet, reducing the visual prominence of the 'EIIR' cypher. | Crop closer onto the EIIR postbox so the cypher stands out clearly without background street clutter. |
+| **MED** | 2 | `image_crop_or_mismatch` | On the "GR (George V)" sequence card, the wide shot is dominated by a stone wall and a cluttered village noticeboard, leaving the small wall-mounted postbox so far back that the "GR" royal cypher is illegible at print size. | Crop tightly onto the postbox or replace with a clear close-up photo of a GR pillar or wall box so KS1 pupils can easily spot the "GR" cypher. |
+| **LOW** | 4 | `image_crop_or_mismatch` | On "Clue 2: Old Map", the full-sheet portrait scan is zoomed far out with faint linework and large blank side margins, making hand-drawn map details hard for ages 5–7 to inspect on a magnifying-glass clue card. | Replace with a closer, higher-contrast landscape crop of a historic hand-drawn map so the pen/ink features fill the card frame clearly. |
