@@ -2005,7 +2005,7 @@ function buildMap4() {
   parts.push(`<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="cw5-title cw5-desc">
   <title id="cw5-title">Divided Berlin, The Refugee Brain Drain and Construction of the Berlin Wall (1958–61)</title>
-  <desc id="cw5-desc">High-resolution ALKIS Ortsteile GIS map of Greater Berlin surrounded by East Germany (GDR), showing the French, British, American, and Soviet sectors, the exact 155 km Berlin Wall ring (112 km outer encirclement and 43 km inner-city sector wall built from 13 August 1961), Checkpoint Charlie, Brandenburg Gate, Bernauer Strasse, Potsdamer Platz, Schöneberg Rathaus, and West Berlin's three airfields (Tegel, Gatow, Tempelhof).</desc>
+  <desc id="cw5-desc">High-resolution ALKIS Ortsteile GIS map of Greater Berlin surrounded by East Germany (GDR), showing the French, British, American, and Soviet sectors, the exact 155 km Berlin Wall ring (112 km outer encirclement and 43 km inner-city sector wall built from 13 August 1961), Checkpoint Charlie, Brandenburg Gate, Bernauer Strasse, Potsdamer Platz, and Schöneberg Rathaus.</desc>
   <defs>
     <style type="text/css"><![CDATA[
       ${sharedAtlasCss(`
@@ -2071,20 +2071,6 @@ function buildMap4() {
   for (const lk of berlinLakes) {
     const d = cleanPath(geoPath(lk), 0.5);
     if (d) parts.push(`    <path d="${d}" fill="#7dd3fc" stroke="#0284c7" stroke-width="0.95" stroke-linejoin="round" />`);
-  }
-
-  // Western Air Corridor Approach Vectors from West Germany into Tegel, Gatow & Tempelhof
-  const airApproaches = [
-    { from: [12.82, 52.615], to: [13.275, 52.562], label: '← Hamburg Air Corridor', lx: 12.97, ly: 52.606, angle: 7 },
-    { from: [12.82, 52.474], to: [13.128, 52.474], label: '← Hanover Air Corridor', lx: 12.94, ly: 52.485, angle: 0 },
-    { from: [12.88, 52.345], to: [13.388, 52.470], label: '← Frankfurt Air Corridor', lx: 12.98, ly: 52.362, angle: -22 },
-  ];
-  for (const aa of airApproaches) {
-    const d = cleanPath(geoPath({ type: 'LineString', coordinates: [aa.from, aa.to] }), 0.4);
-    parts.push(`    <path d="${d}" fill="none" stroke="#ffffff" stroke-width="3.6" opacity="0.82" />`);
-    parts.push(`    <path d="${d}" fill="none" stroke="#1d4ed8" stroke-width="2.0" stroke-dasharray="6,4" />`);
-    const [lx, ly] = pt(aa.lx, aa.ly);
-    parts.push(`    <text data-check-box="1" x="${lx}" y="${ly}" text-anchor="middle" class="lbl-sub" transform="rotate(${aa.angle} ${lx} ${ly})">${esc(aa.label)}</text>`);
   }
 
   // Pre-Aug 1961 Refugee "Brain Drain" Escape Arrow crossing the sector border INTO West Berlin (later sealed by Wall)
@@ -2172,24 +2158,6 @@ function buildMap4() {
   {
     const [wx, wy] = pt(13.395, 52.375);
     parts.push(`    <text data-check-box="1" x="${wx}" y="${wy}" text-anchor="middle" class="curtain-lbl">155 KM BERLIN WALL ENCIRCLEMENT RING (13 AUG 1961)</text>`);
-  }
-
-  // Three West Berlin Airfields (Tegel, Gatow, Tempelhof — zero overlap with Wall or air corridors!)
-  const airfields = [
-    { lon: 13.288, lat: 52.560, name: 'Tegel Airfield', sub: 'French Sector', dx: 8, dy: -4, anchor: 'start' },
-    { lon: 13.139, lat: 52.474, name: 'Gatow Airfield', sub: 'British Sector', labelLon: 13.095, labelLat: 52.496, anchor: 'end' },
-    { lon: 13.402, lat: 52.473, name: 'Tempelhof Airport', sub: 'US Sector • Refugee Flights', labelLon: 13.384, labelLat: 52.453, anchor: 'end' },
-  ];
-  for (const af of airfields) {
-    const [ax, ay] = pt(af.lon, af.lat);
-    parts.push(`    <rect x="${ax - 4.2}" y="${ay - 4.2}" width="8.4" height="8.4" rx="1.5" transform="rotate(45 ${ax} ${ay})" fill="#1d4ed8" stroke="#ffffff" stroke-width="1.4" />`);
-    if (af.labelLon != null && af.labelLat != null) {
-      const [lx, ly] = pt(af.labelLon, af.labelLat);
-      parts.push(`    <line x1="${ax}" y1="${ay}" x2="${lx + 4}" y2="${ly + 2}" stroke="#1d4ed8" stroke-width="1.1" />`);
-      parts.push(`    <text data-check-box="1" x="${lx}" y="${ly}" text-anchor="${af.anchor}" class="poi-air"><tspan x="${lx}" dy="0">${esc(af.name)}</tspan><tspan x="${lx}" dy="9.5" class="lbl-sub">(${esc(af.sub)})</tspan></text>`);
-    } else {
-      parts.push(`    <text data-check-box="1" x="${ax + af.dx}" y="${ay + af.dy}" text-anchor="${af.anchor}" class="poi-air"><tspan x="${ax + af.dx}" dy="0">${esc(af.name)}</tspan><tspan x="${ax + af.dx}" dy="9.5" class="lbl-sub">(${esc(af.sub)})</tspan></text>`);
-    }
   }
 
   // Central Inner-City Wall Flashpoints & Historic Sites (fanned with crisp leader lines for 0px overlap!)
@@ -2292,7 +2260,7 @@ function buildMap4() {
     <rect x="12" y="0" width="6" height="14" fill="#93c5fd" />
     <rect x="0" y="0" width="18" height="14" rx="2" fill="none" stroke="#1d4ed8" stroke-width="1.2" />
     <text x="24" y="10.5" class="leg-title">West Berlin (Fr. / Br. / US)</text>
-    <text x="24" y="24" class="leg-sub">Capitalist "Window" &amp; 3 Allied airfields</text>
+    <text x="24" y="24" class="leg-sub">Capitalist "Window" inside GDR</text>
   </g>
   <g transform="translate(668, ${MAP_BOT + 20})">
     <rect x="0" y="0" width="18" height="14" rx="2" fill="#fecdd3" stroke="#be123c" stroke-width="1.2" />
