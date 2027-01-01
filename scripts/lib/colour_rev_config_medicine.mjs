@@ -2213,11 +2213,11 @@ export const MEDICINE_COLOUR_CONFIG = {
   kdpKeywords: [
     'edexcel gcse history medicine colour guide',
     'medicine in britain c1250 present revision',
-    'edexcel 1hi0 11 paper 1 visual blurt book',
+    'edexcel 1hi0 11 paper 1 mock exam model answers',
     'western front 1914 18 gcse revision guide',
-    'gcse history active recall blurt workbook',
+    'gcse history active recall workbook with audio',
     'year 10 year 11 edexcel paper 1 study guide',
-    'gcse history revision guide 2026 2027 exams',
+    'gcse history revision guide 2027 2028 exams',
   ],
 
   titleOverrides: {
@@ -4676,14 +4676,15 @@ section.page[data-page="118"] .wm-call p { font-size: 10.25px; line-height: 1.39
   lookInsidePages: { v1: 6, map: 33, blurt: 45 },
   lookInsideLabels: ['Full-Colour Topic Page', 'Rotated Western Front Atlas', 'Write-In Recall Sheet'],
 
-  amazonDescriptionHtml: `<p><b>Revise visually. Recall from memory. Master Paper 1 with Grade 8–9 colour-annotated models.</b></p>
-<p>Designed in one seamless study flow inside a <b>128-page full-colour 8.5 &times; 11 in paperback (with bleed)</b>, this HistoryStep guide pairs modern colour-masthead visual revision pages with <b>100% Source Audio QRs</b>, a <b>90&deg;-rotated full-page Western Front &amp; Ypres Salient Atlas</b>, <b>7 bespoke visual comparison, archival &amp; flowchart guides</b>, <b>27 facing Active Recall spreads</b>, 80 quick-fire quiz questions with a compact 2-page Answer Key, a complete <b>Paper 1 Mock Exam Paper (with Western Front Sources A &amp; B) plus 7 colour-annotated Grade 8–9 worked models</b>, a <b>5-page Fillable Visual Knowledge Organiser Timeline</b>, and a dedicated Western Front Q2(b) Archive &amp; 7 Factors cheat-sheet.</p>
+  amazonDescriptionHtml: `<p><b>Stop passive highlighting &mdash; turn every 10-minute revision session into active exam recall.</b></p>
+<p>Designed in one calm, structured study flow inside a <b>128-page full-colour 8.5 &times; 11 in paperback</b>, this HistoryStep guide pairs clear visual notes with a <b>90&deg;-rotated full-page Western Front &amp; Ypres Atlas</b>, <b>7 bespoke visual comparison &amp; flowchart guides</b>, <b>27 facing Active Recall spreads</b>, <b>80 quick-fire retrieval questions</b> with a compact 2-page Answer Key, a <b>complete Paper 1 Mock Exam Paper (with Western Front Sources A &amp; B) plus 7 colour-annotated Grade 8&ndash;9 model answers</b>, a <b>5-page Fillable Visual Knowledge Organiser Timeline</b>, and a Q2(b) Archive &amp; 7 Factors cheat-sheet.</p>
 <ul>
-  <li><b>Part 1 &mdash; Visual Revision Guide + 7 Visual Focuses + Rotated Atlas (pp. 6–43):</b> <b>27 full-colour visual topic pages</b> (20 Thematic across Medieval, Renaissance, 18th–19th Century &amp; Modern Britain + 7 Western Front), <b>every visual source linked to a British Studio Audio QR</b>, <b>7 bespoke visual guides</b> (Four Humours Wheel, 1349 Tournai vs 1665 Plague Street Diptych, John Snow&rsquo;s Original 1854 Spot Map + Bazalgette Cutaway + 315 vs 37 Chart + 5-Step Public Health Flowchart, Liston 1846 &amp; St Bart&rsquo;s c.1895 + 3-Barrier Surgical Flowchart, Penicillin 4-Factor Chain, 775-Year Matrix &amp; 4-Stage Evacuation Blueprint), a <b>90&deg;-rotated full-page Western Front &amp; Ypres Atlas</b> (p. 33), 16 key laws &amp; 16 colour portraits.</li>
-  <li><b>Part 2 &mdash; 27 Facing Active Recall Spreads (pp. 44–97):</b> Every left-hand <b>1-Min Recall Key</b> sits directly opposite its matching right-hand <b>8.5&nbsp;mm Recall Sheet</b> (with 3-line Quick Exam-Link Recall and free British Studio Audio QRs). Cover the left page, recall written or aloud, then green-pen instantly.</li>
-  <li><b>Part 3 &mdash; 80 Quiz Qs, Paper 1 Masterclass, 7 Grade 8–9 Models &amp; 5-Page Timeline (pp. 98–125):</b> 80 unique non-MCQ questions with a compact 2-page Answer Key, Paper 1 Quick-Map, a full <b>Paper 1 Mock Exam Paper</b> embedding commercial-cleared Western Front Sources A &amp; B directly on the page, <b>7 full colour-annotated Grade 8–9 worked model answers</b> covering Q1(a)/(b), Q2(a), Q2(b), Q3, Q4, and facing 16+4 SPaG spreads for both Q5 and Q6, a <b>5-page Fillable Visual Knowledge Organiser Timeline</b> with Word Banks &amp; 80-min Exam Clock, plus the Q2(b) Archive &amp; 7 Factors cheat-sheet.</li>
+  <li><b>Full-Colour Visual Notes, 7 Visual Focuses &amp; Rotated Atlas (pp. 6&ndash;43):</b> <b>27 structured topic pages</b> (Medieval to Modern Britain + Western Front 1914&ndash;18), <b>7 bespoke visual guides</b> (Four Humours Wheel, 1349 vs 1665 Plague Diptych, John Snow&rsquo;s 1854 Spot Map &amp; Bazalgette Cutaway, Surgical Breakthrough Flowchart, Penicillin Chain, 775-Year Matrix &amp; Evacuation Blueprint), a <b>90&deg;-rotated full-page Western Front &amp; Ypres Atlas</b> (p. 33), 16 key laws &amp; 16 colour portraits.</li>
+  <li><b>27 Facing Active Recall Spreads + 5-Minute Parent Check (pp. 44&ndash;97):</b> Every left-hand <b>1-Min Recall Key</b> sits directly opposite a spacious right-hand <b>8.5&nbsp;mm write-in Recall Sheet</b>. Parents with zero History background can hold the left key while their teenager recalls aloud, then green-pen gaps immediately.</li>
+  <li><b>Built-In Paper 1 Mock Exam, 7 Colour-Annotated Models &amp; 80-Q Quiz (pp. 98&ndash;125):</b> 80 quick-fire questions with a bolded 2-page Answer Key, a Paper 1 Quick-Map, a full <b>Paper 1 Mock Exam Paper</b> embedding Western Front Sources A &amp; B directly on the page, <b>7 colour-annotated Grade 8&ndash;9 model answers</b> (Q1a/b, Q2a, Q2b, Q3, Q4 &amp; facing 16+4 SPaG spreads for Q5 and Q6), a <b>5-page Fillable Visual Timeline &amp; 80-Minute Exam Clock</b>, plus the Q2(b) Archive &amp; 7 Factors cheat-sheet.</li>
+  <li><b>Included British Two-Voice Studio Audio &amp; Online Companion:</b> Scan inside the book with any phone camera for calm two-voice topic recaps, guided museum source audio tours, interactive 5-ring mind maps &amp; extra practice &mdash; no app, no login, no subscription.</li>
 </ul>
-<p><b>Independent study guide aligned nominatively to Pearson Edexcel GCSE (9–1) History Paper 1, Option 11 (1HI0/11);</b> not endorsed by Pearson Education Ltd. <b>100% genuine archives &amp; commercially cleared assets (zero AI artwork, zero modern raster maps).</b></p>`,
+<p><b>Independent study guide aligned to Edexcel GCSE (9&ndash;1) History, Paper 1 Option 11 (1HI0/11, c1250&ndash;present);</b> not endorsed by, sponsored by, or affiliated with Pearson Education Ltd. <b>Genuine museum photographs and crisp custom historical maps (zero AI artwork).</b></p>`,
 
   // Back matter (pp. 126–128)
   provLegalNote:

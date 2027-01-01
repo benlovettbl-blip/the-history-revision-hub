@@ -969,14 +969,15 @@ body.theme-c .exam-bar > span { white-space: nowrap !important; }
   companionMockTitle: 'HistoryStep Full-Colour GCSE Visual Revision & Active Recall Series',
   companionMockNote:
     'Scan the free QR code on p. 85 — or visit historystep.co.uk/?unit=cme_new — for timed exam practice, extra unseen Paper 2P mocks, and browser-private Grade 8–9 model feedback with zero logins.',
-  amazonDescriptionHtml: `<p><b>Revise visually. Recall from memory. Master Paper 2P with colour-annotated Grade 8–9 models.</b></p>
-<p>Designed in one calm study flow inside an <b>86-page full-colour 8.5 &times; 11 in paperback</b>, this HistoryStep guide pairs magazine-clear visual revision pages with <b>7 interleaved full-page maps</b>, <b>15 facing Active Recall spreads</b>, 80 quick-fire quiz questions with a compact 2-page Answer Key, a <b>full Paper 2P Mock Exam Paper + 5 colour-annotated Grade 8–9 model answers &amp; Upgrade Clinic</b>, and a <b>4-page Fillable Visual Knowledge Organiser Timeline</b>.</p>
+  amazonDescriptionHtml: `<p><b>Stop passive highlighting &mdash; turn every 10-minute revision session into active exam recall.</b></p>
+<p>Designed in one calm, structured study flow inside an <b>86-page full-colour 8.5 &times; 11 in paperback</b>, this HistoryStep guide pairs clear visual notes with <b>7 full-page GIS maps</b>, <b>15 facing Active Recall spreads</b>, <b>80 quick-fire retrieval questions</b> with a compact 2-page Answer Key, a <b>complete Paper 2P Mock Exam Paper plus 5 colour-annotated Grade 8&ndash;9 model answers &amp; Upgrade Clinic</b>, and a <b>4-page Fillable Visual Knowledge Organiser Timeline</b>.</p>
 <ul>
-  <li><b>Part 1 &mdash; Visual Revision Guide + 7 Interleaved Maps (pp. 6–31):</b> Clear 1915–39 context (p. 6, with verbatim Balfour Declaration extract + Audio QR), <b>15 examined visual topic pages</b> with uncropped archival photos, <b>7 giant full-page maps placed right beside their notes</b>, 14 key treaties &amp; 16 colour portraits.</li>
-  <li><b>Part 2 &mdash; 15 Facing Active Recall Spreads (pp. 32–61):</b> Every left-hand <b>1-Min Recall Key</b> sits directly opposite its matching right-hand <b>8.5&nbsp;mm Recall Sheet</b> with free British Studio Audio QRs. Cover the left page, recall written or aloud, then green-pen instantly.</li>
-  <li><b>Part 3 &mdash; 80 Quiz Qs, Paper 2P Mock Exam, 5 Annotated Models &amp; Timeline (pp. 62–83):</b> 80 unique non-MCQ questions with a crisp 2-page Answer Key (pp. 62–71), a Paper 2P Quick-Map &amp; full Mock Exam Paper (pp. 72–73), <b>5 colour-annotated Grade 8–9 model answers (Q1a+b, Q2, and all three Q3 options) + Grade 5 &rarr; Grade 9 Upgrade Clinic</b> (pp. 74–79), and a <b>4-page Fillable Visual Timeline + 55-Minute Exam Clock</b> (pp. 80–83).</li>
+  <li><b>Full-Colour Visual Notes &amp; 7 Giant Maps (pp. 6&ndash;31):</b> Clear 1915&ndash;39 background context (p. 6, with verbatim Balfour Declaration extract), <b>15 structured topic pages</b> covering 1945&ndash;95 with genuine archival photographs, <b>7 full-page custom maps placed right beside their notes</b>, 14 key treaties &amp; 16 colour portraits.</li>
+  <li><b>15 Facing Active Recall Spreads + 5-Minute Parent Check (pp. 32&ndash;61):</b> Every left-hand <b>1-Min Recall Key</b> sits directly opposite a spacious right-hand <b>8.5&nbsp;mm write-in Recall Sheet</b>. Parents with zero History background can hold the left key while their teenager recalls aloud, then green-pen gaps immediately.</li>
+  <li><b>Built-In Paper 2P Mock Exam, 5 Colour-Annotated Models &amp; 80-Q Quiz (pp. 62&ndash;83):</b> 80 quick-fire questions with a bolded 2-page Answer Key (pp. 62&ndash;71), a Paper 2P Quick-Map &amp; full Mock Exam Paper (pp. 72&ndash;73), <b>5 colour-annotated Grade 8&ndash;9 model answers (Q1a+b, Q2 &amp; all three Q3 options) + Grade 5 &rarr; Grade 9 Upgrade Clinic</b> (pp. 74&ndash;79), and a <b>4-page Fillable Visual Timeline &amp; 55-Minute Exam Clock</b> (pp. 80&ndash;83).</li>
+  <li><b>Included British Two-Voice Studio Audio &amp; Online Companion:</b> Scan inside the book with any phone camera for calm two-voice topic recaps, guided museum source audio tours, interactive 5-ring mind maps &amp; extra practice &mdash; no app, no login, no subscription.</li>
 </ul>
-<p><b>Independent study guide aligned to Edexcel GCSE (9–1) History (1HI0/P5, 1945–95);</b> not endorsed by Pearson Education Ltd. Education Act 1996 ss.406–407 compliant. <b>100% genuine archives &amp; original GIS cartography (zero AI artwork, zero external raster maps).</b></p>`,
+<p><b>Independent study guide aligned to Edexcel GCSE (9&ndash;1) History, Paper 2P Option P5 (1HI0/P5, 1945&ndash;95);</b> not endorsed by, sponsored by, or affiliated with Pearson Education Ltd. Education Act 1996 balanced historical perspectives. <b>Genuine museum photographs and crisp custom historical maps (zero AI artwork).</b></p>`,
   p79SeriesList: 'Medicine in Britain (1HI0/11) · Superpower Relations & the Cold War (1HI0/P4) · Weimar & Nazi Germany (1HI0/31) · Early Elizabethan England (1HI0/B4) · Crime & Punishment (1HI0/10).',
   p80Subtitle: 'Three calm final checks before opening your Paper 2P booklet (55 minutes · 32 marks · 0 SPaG · 0 sources).',
   p80Reminders: [
@@ -1075,11 +1076,11 @@ body.theme-c .exam-bar > span { white-space: nowrap !important; }
   kdpKeywords: [
     'edexcel gcse history middle east colour guide',
     'conflict in the middle east 1945 95 revision',
-    'edexcel 1hi0 paper 2 p5 visual blurt book',
-    'gcse history active recall blurt workbook',
+    'edexcel 1hi0 paper 2 p5 mock exam model answers',
+    'gcse history active recall workbook with audio',
     'middle east 1945 95 maps timeline quiz',
     'year 10 year 11 edexcel paper 2 study guide',
-    'gcse history revision guide 2026 2027 exams',
+    'gcse history revision guide 2027 2028 exams',
   ],
 
   // 40-Event Colour Master Timeline (p. 4)

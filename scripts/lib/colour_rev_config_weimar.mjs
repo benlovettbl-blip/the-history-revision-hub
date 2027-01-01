@@ -1568,17 +1568,26 @@ export const WEIMAR_COLOUR_CONFIG = {
   kdpKeywords: [
     'edexcel gcse history weimar nazi germany 1918 39',
     'edexcel 1hi0 paper 3 option 31 revision guide',
-    'weimar nazi germany active recall colour book',
+    'weimar nazi germany active recall mock exam',
     'gcse history grade 9 model answers paper 3',
     'edexcel paper 3 interpretations source utility',
-    'year 10 year 11 weimar germany revision workbook',
-    'gcse history blurt active recall 2026 exams',
+    'year 10 year 11 weimar germany colour audio',
+    'gcse history revision guide 2027 2028 exams',
   ],
   uploadPrices: [
     [9.99, ''],
     [10.99, ' *(Recommended — £3.26 net)*'],
     [11.99, ''],
   ],
+  amazonDescriptionHtml: `<p><b>Stop passive highlighting &mdash; turn every 10-minute revision session into active exam recall.</b></p>
+<p>Designed in one calm, structured study flow inside a <b>92-page full-colour 8.5 &times; 11 in paperback</b>, this HistoryStep guide pairs clear visual notes with <b>3 rotated full-page GIS maps</b>, <b>16 facing Active Recall spreads</b>, <b>80 quick-fire retrieval questions</b> with a compact 2-page Answer Key, a <b>complete Paper 3 Mock Exam Paper plus 7 colour-annotated Grade 8&ndash;9 model answers</b>, and a <b>4-page Fillable Visual Knowledge Organiser Timeline</b>.</p>
+<ul>
+  <li><b>Full-Colour Visual Notes &amp; 3 Rotated GIS Maps (pp. 6&ndash;33):</b> 16 structured topic pages covering 1918&ndash;39, <b>3 rotated full-page historical maps</b> placed right beside their notes, 4 Visual Focus pages, Election Data, Treaties, German Terms (including the June 2026 Issue 6 Erratum) &amp; 16 colour portraits.</li>
+  <li><b>16 Facing Active Recall Spreads + 5-Minute Parent Check (pp. 34&ndash;65):</b> Every left-hand <b>1-Min Recall Key</b> sits directly opposite a spacious right-hand <b>8.5&nbsp;mm write-in Recall Sheet</b>. Parents with zero History background can hold the left key while their teenager recalls aloud, then green-pen gaps immediately.</li>
+  <li><b>Built-In Paper 3 Mock Exam, 7 Colour-Annotated Models &amp; 80-Q Quiz (pp. 66&ndash;89):</b> 80 quick-fire questions across Key Topics 1&ndash;4 and Synoptic Mixed with a bolded 2-page Answer Key, a calm Paper 3 Quick-Map with the Q3(b) vs Q3(c) Bridge, a full <b>Paper 3 Mock Exam Paper</b> (with Sources A&ndash;C &amp; Interpretations 1&ndash;2), <b>7 colour-annotated Grade 8&ndash;9 model answers</b> covering Q1, Q2a, Q2b, Q3a, Q3b, Q3c &amp; Q3d + SPaG, and a <b>4-page Fillable Visual Timeline &amp; 90-Minute Exam Clock</b>.</li>
+  <li><b>Included British Two-Voice Studio Audio &amp; Online Companion:</b> Scan inside the book with any phone camera for calm two-voice topic recaps, guided museum source audio tours, interactive 5-ring mind maps &amp; extra practice &mdash; no app, no login, no subscription.</li>
+</ul>
+<p><b>Independent study guide aligned to Edexcel GCSE (9&ndash;1) History, Paper 3 Option 31 (1HI0/31, 1918&ndash;39);</b> not endorsed by, sponsored by, or affiliated with Pearson Education Ltd. <b>Genuine museum photographs and crisp custom historical maps (zero AI artwork).</b></p>`,
 
   backCoverSpec: 'FOR EDEXCEL GCSE (9–1) HISTORY · 1918–1939',
   backCoverSub:

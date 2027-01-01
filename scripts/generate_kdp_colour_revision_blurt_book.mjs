@@ -41,6 +41,7 @@ import { CME_COLOUR_CONFIG } from './lib/colour_rev_config_cme.mjs';
 import { COLD_WAR_COLOUR_CONFIG } from './lib/colour_rev_config_cold_war.mjs';
 import { MEDICINE_COLOUR_CONFIG } from './lib/colour_rev_config_medicine.mjs';
 import { WEIMAR_COLOUR_CONFIG } from './lib/colour_rev_config_weimar.mjs';
+import { EEE_COLOUR_CONFIG } from './lib/colour_rev_config_eee.mjs';
 import {
   CME_META,
   buildCmeQuizSections,
@@ -53,6 +54,10 @@ import {
   WEIMAR_META,
   buildWeimarQuizSections,
 } from './lib/kdp_book_weimar.mjs';
+import {
+  EEE_META,
+  buildEeeQuizSections,
+} from './lib/kdp_book_eee.mjs';
 
 const require = createRequire(import.meta.url);
 const pdfParse = require('pdf-parse');
@@ -75,6 +80,7 @@ function parseArgs(argv) {
     author: '',
     authorOnFront: false,
     dumpQrs: '',
+    uploadSheetOnly: false,
   };
   for (const a of argv.slice(2)) {
     if (a.startsWith('--unit=')) args.unit = a.slice(7).trim();
@@ -85,6 +91,7 @@ function parseArgs(argv) {
     else if (a.startsWith('--dump-qrs=')) args.dumpQrs = a.slice(11).trim();
     else if (a === '--author-on-front') args.authorOnFront = true;
     else if (a === '--all-previews') args.allPreviews = true;
+    else if (a === '--upload-sheet-only') args.uploadSheetOnly = true;
   }
   return args;
 }
@@ -115,6 +122,12 @@ const UNIT_REGISTRY = {
     meta: WEIMAR_META,
     defaultOutDir: path.join('G:\\My Drive\\HistoryStep Exports\\kdp', 'weimar_colour_v3'),
     buildQuiz: () => buildWeimarQuizSections(ROOT, selectLessonRetrievalQuestions, () => '').slice(0, 4),
+  },
+  eee: {
+    cfg: EEE_COLOUR_CONFIG,
+    meta: EEE_META,
+    defaultOutDir: path.join('G:\\My Drive\\HistoryStep Exports\\kdp', 'eee_colour_v1'),
+    buildQuiz: () => buildEeeQuizSections(ROOT, selectLessonRetrievalQuestions, () => '').slice(0, 4),
   },
 };
 
@@ -4069,9 +4082,10 @@ html, body { margin: 0; padding: 0; background: #fff; font-family: 'Inter', Aria
 
 .a-frame {
   flex: 0 0 auto; width: 100%; line-height: 0;
-  border-top: 4px solid #D9A441; border-bottom: 4px solid #D9A441; background: #112038;
+  border-top: 4px solid #D9A441; border-bottom: 4px solid #D9A441; background: #0C1829;
+  ${CFG.coverImgMaxHIn ? 'display:flex;justify-content:center;align-items:center;' : ''}
 }
-.a-frame img { width: 100%; height: auto; display: block; }
+.a-frame img { ${CFG.coverImgMaxHIn ? `width: auto; max-width: 100%; height: ${CFG.coverImgMaxHIn}in; max-height: ${CFG.coverImgMaxHIn}in; margin: 0 auto;` : 'width: 100%; height: auto;'} display: block; }
 .a-cap {
   flex: 0 0 auto; background: #0C1829; text-align: right;
   font-family: 'Lora', serif; font-style: italic; font-size: 8pt; color: #CBD5E1;
@@ -4215,14 +4229,16 @@ html, body { margin: 0; padding: 0; background: #fff; font-family: 'Inter', Aria
 function buildUploadSheetMd(dims, interiorFile, coverFile, assetCount) {
   const printCost = Number((0.85 + TOTAL_PAGES * 0.027).toFixed(2));
   const net = (price) => (price * 0.6 - printCost).toFixed(2);
-  const descHtml = CFG.amazonDescriptionHtml || `<p><b>Revise visually. Recall from memory. Lock in every fact for exam day.</b></p>
-<p>Designed in one seamless study flow inside an <b>${TOTAL_PAGES}-page full-colour 8.5 &times; 11 in paperback</b>, this HistoryStep guide pairs magazine-clear visual revision pages with <b>${CFG.atlasMaps.length} interleaved full-page maps</b>, <b>${EXAMINED_TOPICS.length} facing Active Recall spreads</b>, ${EXPECTED_QUIZ_QS} quick-fire quiz questions with a compact 2-page Answer Key, and a <b>${L.orgCount}-page Fillable Visual Knowledge Organiser Timeline</b>.</p>
+  const article = ([8, 11, 18].includes(TOTAL_PAGES) || /^8/.test(String(TOTAL_PAGES))) ? 'an' : 'a';
+  const descHtml = CFG.amazonDescriptionHtml || `<p><b>Stop passive highlighting &mdash; turn every 10-minute revision session into active exam recall.</b></p>
+<p>Designed in one calm, structured study flow inside ${article} <b>${TOTAL_PAGES}-page full-colour 8.5 &times; 11 in paperback</b>, this HistoryStep guide combines visual revision notes, <b>${CFG.atlasMaps.length} custom full-page historical maps</b>, <b>${EXAMINED_TOPICS.length} facing Active Recall spreads</b>, ${EXPECTED_QUIZ_QS} quick-fire retrieval questions with a compact 2-page Answer Key, a built-in <b>${PAPER_PRESET.label} Mock Exam Paper with colour-annotated Grade 8&ndash;9 model answers</b>, and a <b>${L.orgCount}-page Fillable Visual Knowledge Organiser Timeline</b>.</p>
 <ul>
-  <li><b>Part 1 &mdash; Visual Revision Guide + ${CFG.atlasMaps.length} Interleaved Maps (pp. 6–${L.part2Start - 1}):</b> Clear background context (p. 6), <b>${EXAMINED_TOPICS.length} examined visual topic pages</b> with uncropped archival photos, <b>${CFG.atlasMaps.length} full-page maps placed right beside their notes</b>, essential treaties &amp; 16 colour portraits.</li>
-  <li><b>Part 2 &mdash; ${EXAMINED_TOPICS.length} Facing Active Recall Spreads (pp. ${L.part2Start}–${L.part2End}):</b> Every left-hand <b>1-Min Recall Key</b> sits directly opposite its matching right-hand <b>8.5&nbsp;mm Recall Sheet</b> (with 3-line Quick Exam-Link Recall and free British Studio Audio QRs). Cover the left page, recall written or aloud, then green-pen instantly.</li>
-  <li><b>Part 3 &mdash; ${EXPECTED_QUIZ_QS} Quick-Fire Quiz Qs, Exam Bank &amp; ${L.orgCount}-Page Fillable Timeline (pp. ${L.quizStart}–${L.orgEnd}):</b> ${EXPECTED_QUIZ_QS} unique non-MCQ questions (KT 1–3 + Synoptic Mixed) with a crisp 2-page Answer Key, ${PAPER_PRESET.label} quick-map with sentence starters, <b>9 fresh practice stems</b>, a <b>${L.orgCount}-page Fillable Visual Knowledge Organiser Timeline</b> with ruled active-recall boxes &amp; Word Banks, and a <b>${PAPER_PRESET.label} Exam Clock</b>.</li>
+  <li><b>Full-Colour Visual Notes &amp; Giant Maps (pp. 6&ndash;${L.part2Start - 1}):</b> Clear background context (p. 6), <b>${EXAMINED_TOPICS.length} visual topic pages</b> with genuine archival photographs, <b>${CFG.atlasMaps.length} full-page custom maps placed right beside their notes</b>, essential treaties &amp; 16 colour portraits.</li>
+  <li><b>${EXAMINED_TOPICS.length} Facing Active Recall Spreads + 5-Minute Parent Check (pp. ${L.part2Start}&ndash;${L.part2End}):</b> Every left-hand <b>1-Min Recall Key</b> sits directly opposite a spacious right-hand <b>8.5&nbsp;mm write-in Recall Sheet</b>. Parents with zero History background can hold the left key while their teenager recalls aloud, then green-pen gaps immediately.</li>
+  <li><b>Built-In ${PAPER_PRESET.label} Mock Exam, Annotated Models, ${EXPECTED_QUIZ_QS}-Q Quiz &amp; Timeline (pp. ${L.quizStart}&ndash;${L.orgEnd}):</b> ${EXPECTED_QUIZ_QS} quick-fire questions with a bolded 2-page Answer Key, a calm ${PAPER_PRESET.label} Quick-Map, Mock Exam Paper and colour-annotated Grade 8&ndash;9 model answers, plus a <b>${L.orgCount}-page Fillable Visual Timeline</b> &amp; Exam Clock.</li>
+  <li><b>Included British Two-Voice Studio Audio &amp; Online Companion:</b> Scan inside the book with any phone camera for calm two-voice topic recaps, guided source audio tours, interactive 5-ring mind maps &amp; extra practice &mdash; no app, no login, no subscription.</li>
 </ul>
-<p><b>Independent study guide aligned to ${esc(CFG.coverBoardBar.replace(/^For\s+/i, ''))} (${esc(META.specCode)});</b> not endorsed by Pearson Education Ltd. ${CFG.omitStatutoryImpartiality ? '' : 'Education Act 1996 ss.406–407 compliant. '}<b>100% genuine archives &amp; ${assetCount} cleared assets (zero AI artwork, zero external raster maps).</b></p>`;
+<p><b>Independent study guide aligned to ${esc(CFG.coverBoardBar.replace(/^For\s+/i, ''))} (${esc(META.specCode)});</b> not endorsed by Pearson Education Ltd. ${CFG.omitStatutoryImpartiality ? '' : 'Education Act 1996 balanced historical perspectives. '}<b>Genuine museum photographs and crisp custom historical maps (zero AI artwork).</b></p>`;
 
   return `# Amazon KDP Upload Sheet — ${CFG.coverTitle} (${TOTAL_PAGES}p Full-Colour Master ${VERSION_LABEL})
 
@@ -4300,6 +4316,27 @@ async function main() {
   const combinedTitleLen = CFG.title.length + 2 + CFG.subtitle.length;
   if (combinedTitleLen > 148) {
     throw new Error(`Combined Title + Subtitle too long (${combinedTitleLen} > 148 chars).`);
+  }
+
+  if (ARGS.uploadSheetOnly) {
+    const spineIn = TOTAL_PAGES * SPINE_PER_PAGE_IN;
+    const spineMm = Number((spineIn * 25.4).toFixed(3));
+    const coverWIn = Number((BLEED_IN + TRIM_W_IN + spineIn + TRIM_W_IN + BLEED_IN).toFixed(4));
+    const coverHIn = Number((BLEED_IN + TRIM_H_IN + BLEED_IN).toFixed(4));
+    const dims = { coverWIn, coverHIn, spineIn: Number(spineIn.toFixed(5)), spineMm, bleedIn: BLEED_IN, trimWIn: TRIM_W_IN, trimHIn: TRIM_H_IN };
+    const intFile = `${CFG.fileBase}-Interior-${TOTAL_PAGES}p-${VERSION_LABEL}-8.5x11.pdf`;
+    const covFile = `${CFG.fileBase}-Wrap-Cover-${TOTAL_PAGES}p-${VERSION_LABEL}-8.5x11.pdf`;
+    const auditPath = path.join(ARGS.outDir, 'COMMERCIAL_RIGHTS_AUDIT.json');
+    let assetCount = 0;
+    if (fs.existsSync(auditPath)) {
+      const auditJson = JSON.parse(fs.readFileSync(auditPath, 'utf8'));
+      assetCount = Array.isArray(auditJson.images) ? auditJson.images.length : 0;
+    }
+    const sheetFile = CFG.uploadSheetFile || (CFG.unitId === 'cme_new' ? 'KDP_UPLOAD_SHEET_CME_COLOUR_80P_V7.md' : `KDP_UPLOAD_SHEET_${CFG.unitId.toUpperCase()}_COLOUR_${TOTAL_PAGES}P_${VERSION_LABEL.toUpperCase()}.md`);
+    const sheetPath = path.join(ARGS.outDir, sheetFile);
+    fs.writeFileSync(sheetPath, buildUploadSheetMd(dims, intFile, covFile, assetCount), 'utf8');
+    console.log(`✅ UPLOAD SHEET ONLY (0 PDFs modified): ${sheetPath}`);
+    return;
   }
 
   // First 4 sections = KT 1 (20), KT 2 (20), KT 3 (20), Synoptic Mixed A (20) = 80 Qs exact (configurable)!
