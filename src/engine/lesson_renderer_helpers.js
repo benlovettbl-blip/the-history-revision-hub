@@ -1213,28 +1213,6 @@ export function getWbThinStripStylesHTML() {
         border: 1px solid #bbf7d0;
         color: #166534;
       }
-      .hh-s5-draft-textarea {
-        width: 100%;
-        box-sizing: border-box;
-        border: 1.5px solid #cbd5e1;
-        border-radius: 8px;
-        padding: 10px 12px;
-        font-size: 16px;
-        font-family: inherit;
-        line-height: 1.52;
-        background: #ffffff;
-        color: #0f172a;
-        resize: vertical;
-      }
-      .hh-s5-trap-alert {
-        margin-top: 8px;
-        background: #fef2f2;
-        border: 1.5px solid #f87171;
-        border-radius: 8px;
-        padding: 9px 12px;
-        font-size: 0.85rem;
-        color: #991b1b;
-      }
       .hh-s5-model-panel {
         margin-top: 12px;
         background: #ffffff;
