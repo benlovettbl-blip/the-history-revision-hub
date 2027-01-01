@@ -3251,7 +3251,7 @@ export const WEIMAR_COLOUR_CONFIG = {
   ],
 
   // Inside Back Cover (p. 92) — Calm, Non-Repetitive Closing Page via renderBackGuide
-  renderBackGuide: ({ assetCount, L, P, CFG, TOTAL_PAGES, esc, runningChrome, edgeStripHtml }) => {
+  renderBackGuide: ({ assetCount, L, P, CFG, TOTAL_PAGES, esc, runningChrome, edgeStripHtml, author }) => {
     const c = runningChrome(L.backPg, '<b>Exam-Day Checklist &amp; Edition Details</b>', 'Inside Back Cover');
     const reminders = [
       ['1 · Pick ONE Prompt on Question 2', 'Read both Question 2(a) and Question 2(b) once, circle your strongest choice, and never answer both. Leave 30 clear minutes for Question 3(d).'],
@@ -3306,7 +3306,7 @@ export const WEIMAR_COLOUR_CONFIG = {
         <div class="bk-pub-card wng-ibc-pub">
           <h4>Edition &amp; Publication Details</h4>
           <p><b>Title:</b> ${esc(CFG.title)} &mdash; <i>${esc(CFG.subtitle)}</i></p>
-          <p><b>Publisher:</b> HistoryStep &middot; historystep.co.uk &middot; contact@historystep.co.uk</p>
+          <p>${author ? `<b>Written by:</b> ${esc(author)} &middot; ` : ''}<b>Publisher:</b> HistoryStep &middot; historystep.co.uk &middot; contact@historystep.co.uk</p>
           <p><b>Free Audio &amp; Revision Hub:</b> historystep.co.uk/?unit=${esc(CFG.unitId)} (scan the QR code on <b>p. ${L.hubPg}</b>)</p>
           <p><b>Edition:</b> ${esc(CFG.editionId)} (First Full-Colour Edition, 2027) &middot; ${TOTAL_PAGES} pages &middot; 8.5 &times; 11 in (215.9 &times; 279.4 mm) Standard Colour, white paper, matte finish.</p>
           <p><b>Typography:</b> Set in <i>Cinzel</i> (headings), <i>Lora</i> (editorial reading notes), and <i>Inter</i> (tables, labels, and quiz keys).</p>

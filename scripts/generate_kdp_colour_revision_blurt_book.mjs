@@ -70,15 +70,37 @@ const PUBLIC = path.join(ROOT, 'public');
 // =========================================================================
 // CLI & UNIT REGISTRY
 // =========================================================================
+function loadDefaultKdpAuthor() {
+  const envName = String(process.env.KDP_AUTHOR_NAME || '').trim();
+  if (envName) return { author: envName, authorOnFront: true };
+  const localPaths = [
+    path.join('G:\\My Drive\\HistoryStep Exports\\kdp', '.kdp_author.json'),
+    path.join(ROOT, 'temp_backups', '.kdp_author.json'),
+  ];
+  for (const fp of localPaths) {
+    try {
+      if (fs.existsSync(fp)) {
+        const parsed = JSON.parse(fs.readFileSync(fp, 'utf8'));
+        const name = String(parsed?.author || '').trim();
+        if (name) return { author: name, authorOnFront: parsed.authorOnFront !== false };
+      }
+    } catch {
+      // Ignore unreadable optional local author config
+    }
+  }
+  return { author: '', authorOnFront: false };
+}
+
 function parseArgs(argv) {
+  const authorDefaults = loadDefaultKdpAuthor();
   const args = {
     unit: 'cme_new',
     outDir: '',
     previewDir: null,
     allPreviews: false,
     keepHtml: null,
-    author: '',
-    authorOnFront: false,
+    author: authorDefaults.author,
+    authorOnFront: authorDefaults.authorOnFront,
     dumpQrs: '',
     uploadSheetOnly: false,
     coverAndSheetOnly: false,
@@ -91,6 +113,7 @@ function parseArgs(argv) {
     else if (a.startsWith('--author=')) args.author = a.slice(9).trim();
     else if (a.startsWith('--dump-qrs=')) args.dumpQrs = a.slice(11).trim();
     else if (a === '--author-on-front') args.authorOnFront = true;
+    else if (a === '--no-author-on-front') args.authorOnFront = false;
     else if (a === '--all-previews') args.allPreviews = true;
     else if (a === '--upload-sheet-only') args.uploadSheetOnly = true;
     else if (a === '--cover-and-sheet-only') args.coverAndSheetOnly = true;
@@ -1119,8 +1142,8 @@ body.theme-c .run-foot .rf-pg { background: var(--navy); color: #FFFFFF; padding
 .tp-title { font-family: 'Cinzel', serif; font-size: 35px; font-weight: 900; line-height: 1.07; color: var(--navy); margin-bottom: 4px; }
 .tp-years { font-family: 'Cinzel', serif; font-size: 23px; font-weight: 700; color: var(--gold-bright); letter-spacing: 0.09em; margin-bottom: 4px; }
 .tp-sub { font-family: 'Inter', sans-serif; font-size: 10.6px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--navy-soft); }
-.tp-by { font-family: 'Lora', serif; font-style: italic; font-size: 13px; color: var(--navy); margin-top: 5px; }
-.tp-by b { font-style: normal; font-weight: 700; }
+.tp-by { font-family: 'Inter', sans-serif; font-size: 9.4px; font-weight: 800; letter-spacing: 0.15em; text-transform: uppercase; color: #334155; margin-top: 6px; }
+.tp-by b { color: var(--navy); font-weight: 800; }
 .tp-kt-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
 .tp-kt-chip { padding: 7px 6px 6px; text-align: center; background: var(--w); border: 1px solid var(--b); border-top: 3px solid var(--c); border-radius: 0 0 6px 6px; font-size: 8.5px; line-height: 1.28; color: #334155; }
 .tp-kt-chip b { display: block; color: var(--c); font-size: 9.2px; font-weight: 800; letter-spacing: 0.06em; margin-bottom: 1.5px; }
@@ -2061,7 +2084,7 @@ async function renderPage1Title() {
       <h1 class="tp-title">${balancedTitleHtml(CFG.coverTitle)}</h1>
       <div class="tp-years">${formatCircaHtml(CFG.coverYears)}</div>
       <div class="tp-sub">${esc(CFG.coverStrap)}</div>
-      ${ARGS.author ? `<div class="tp-by">By <b>${esc(ARGS.author)}</b></div>` : ''}
+      ${ARGS.author ? `<div class="tp-by">Written by <b>${esc(ARGS.author)}</b></div>` : ''}
     </div>
     <div class="tp-kt-row${eraCount > 3 ? ' dense-5' : ''}" style="grid-template-columns:repeat(${eraCount}, 1fr);gap:${eraCount > 3 ? '6px' : '10px'};">${eraChips}</div>
     <div class="tp-plate">
@@ -2259,7 +2282,7 @@ function renderPage2CopyrightMethod() {
         </div>
 
         <div class="p2x-imprint">
-          <p><b>Published by HistoryStep</b> (historystep.co.uk &middot; contact@historystep.co.uk). First Full-Colour Edition, 2027. Edition ID: <b>${esc(CFG.editionId)}</b>. Format: 8.5 &times; 11 in (215.9 &times; 279.4 mm), Standard Colour, ${TOTAL_PAGES} pages. &copy; 2027 HistoryStep. All original text, layouts, quizzes, and GIS cartography reserved. Printed via Amazon KDP.</p>
+          <p>${ARGS.author ? `<b>Written by ${esc(ARGS.author)}</b> &middot; ` : ''}<b>Published by HistoryStep</b> (historystep.co.uk &middot; contact@historystep.co.uk). First Full-Colour Edition, 2027. Edition ID: <b>${esc(CFG.editionId)}</b>. Format: 8.5 &times; 11 in (215.9 &times; 279.4 mm), Standard Colour, ${TOTAL_PAGES} pages. ${ARGS.author ? `&copy; 2027 ${esc(ARGS.author)}, trading as HistoryStep. ${esc(ARGS.author)} asserts the moral right to be identified as the author of this work (CDPA 1988).` : '&copy; 2027 HistoryStep. All original text, layouts, quizzes, and GIS cartography reserved.'} Printed via Amazon KDP.</p>
           <p>${CFG.p2ImprintBoard || '<b>Independent Publication Notice (UK TMA 1994 s.11(2)(c)):</b> Aligned to Pearson Edexcel GCSE (9–1) History Paper 2 Period Study, Option P5 (1HI0/P5), 2026+ revised specification (55 mins, 32 marks, split Q1a/b 4+4m, 0 SPaG). Independent study guide; not endorsed by, sponsored by, or affiliated with Pearson Education Ltd or Edexcel.'}</p>
           ${impartial}
           <p class="full"><b>Commercial Asset Clearance:</b> Every photo, portrait, and GIS map is commercially cleared (PD, US Gov 17 U.S.C. &sect;105, UK Crown PD, CC0, CC BY 4.0, or HistoryStep Natural Earth IP &mdash; zero AI artwork, zero external raster maps). Full credits on <b>p. ${L.provPg}</b>.</p>
@@ -3997,7 +4020,7 @@ function renderPage79DigitalHub(hubQr) {
 
 function renderPage80BackGuide(assetCount) {
   if (typeof CFG.renderBackGuide === 'function') {
-    return CFG.renderBackGuide({ assetCount, L, P, CFG, PAPER_PRESET, TOTAL_PAGES, EXAMINED_TOPICS, EXPECTED_QUIZ_QS, esc, runningChrome, edgeStripHtml });
+    return CFG.renderBackGuide({ assetCount, L, P, CFG, PAPER_PRESET, TOTAL_PAGES, EXAMINED_TOPICS, EXPECTED_QUIZ_QS, esc, runningChrome, edgeStripHtml, author: ARGS.author });
   }
   if (Array.isArray(CFG.p80Reminders) && Array.isArray(CFG.p80IndexCols)) {
     const c = runningChrome(L.backPg, '<b>Exam-Day Checklist &amp; Edition Details</b>', 'Inside Back Cover');
@@ -4045,7 +4068,7 @@ function renderPage80BackGuide(assetCount) {
         <div class="bk-pub-card hs-ibc-pub">
           <h4>Edition &amp; Publication Details</h4>
           <p><b>Title:</b> ${esc(CFG.title)} &mdash; <i>${esc(CFG.subtitle)}</i></p>
-          <p><b>Publisher:</b> HistoryStep &middot; historystep.co.uk &middot; contact@historystep.co.uk</p>
+          <p>${ARGS.author ? `<b>Written by:</b> ${esc(ARGS.author)} &middot; ` : ''}<b>Publisher:</b> HistoryStep &middot; historystep.co.uk &middot; contact@historystep.co.uk</p>
           <p><b>Free Audio &amp; Revision Hub:</b> historystep.co.uk/?unit=${esc(CFG.unitId)} (scan the QR code on <b>p. ${L.hubPg}</b>)</p>
           <p><b>Edition:</b> ${esc(CFG.editionId)} (First Full-Colour Edition, 2027) &middot; ${TOTAL_PAGES} pages &middot; 8.5 &times; 11 in (215.9 &times; 279.4 mm) Standard Colour, white paper, matte finish.</p>
           <p><b>Typography:</b> Set in <i>Lora</i> (headings &amp; editorial reading notes), <i>Inter</i> (tables, labels, and quiz keys), and <i>Cinzel</i> (display accents).</p>
@@ -4107,7 +4130,7 @@ function renderPage80BackGuide(assetCount) {
         <div class="bk-pub-card">
           <h4>Edition &amp; Publication Details</h4>
           <p><b>Title:</b> ${esc(CFG.title)} &mdash; <i>${esc(CFG.subtitle)}</i></p>
-          <p><b>Publisher:</b> HistoryStep &middot; historystep.co.uk &middot; contact@historystep.co.uk</p>
+          <p>${ARGS.author ? `<b>Written by:</b> ${esc(ARGS.author)} &middot; ` : ''}<b>Publisher:</b> HistoryStep &middot; historystep.co.uk &middot; contact@historystep.co.uk</p>
           <p><b>Free Audio &amp; Revision Hub:</b> historystep.co.uk/?unit=${esc(CFG.unitId)} (scan the QR code on <b>p. ${L.hubPg}</b>)</p>
           <p><b>Edition:</b> ${esc(CFG.editionId)} (First Full-Colour Edition, 2027) &middot; ${TOTAL_PAGES} pages &middot; 8.5 &times; 11 in (215.9 &times; 279.4 mm) Standard Colour, white paper, matte finish.</p>
           <p><b>Typography:</b> Set in <i>Lora</i> (headings &amp; editorial reading notes), <i>Inter</i> (tables, labels, and quiz keys), and <i>Cinzel</i> (display accents).</p>
@@ -4191,7 +4214,7 @@ html, body { margin: 0; padding: 0; background: #fff; font-family: 'Inter', Aria
 .a-years-row i { display: block; width: 0.72in; height: 2px; background: #D9A441; }
 .a-years { font-family: 'Cinzel', serif; font-size: 25pt; font-weight: 800; color: #F6CF78; letter-spacing: 0.13em; line-height: 1; }
 .circa-c { font-family: 'Lora', serif; font-style: italic; font-weight: 700; text-transform: none; font-size: 0.88em; letter-spacing: 0; margin-right: 1px; }
-.a-author { font-family: 'Inter', sans-serif; font-size: 9.2pt; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #E2EBF5; margin-top: 1px; }
+.a-author { display: inline-block; font-family: 'Inter', sans-serif; font-size: 9.2pt; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; color: #E2EBF5; margin-top: 2px; padding: 3.5px 9.5px; border: 1.2px solid rgba(246,207,120,0.68); border-radius: 3px; background: rgba(246,207,120,0.09); line-height: 1.1; }
 .a-author b { color: #F6CF78; font-weight: 800; }
 
 .a-frame {
@@ -4370,7 +4393,8 @@ function buildUploadSheetMd(dims, interiorFile, coverFile, assetCount) {
 | **Book Title** | \`${CFG.title}\` |
 | **Subtitle** | \`${CFG.subtitle}\` |
 | **Combined Title + Subtitle** | ${CFG.title.length + 2 + CFG.subtitle.length} chars *(<= 148 char desktop-safe target)* |
-| **Series** | \`${CFG.seriesName}\` |
+| **Series** | \`${CFG.seriesName}\` |${ARGS.author ? `\n| **Primary Author** | \`${ARGS.author}\` |` : ''}
+| **Publisher / Imprint** | \`HistoryStep\` |
 | **Edition Number** | \`1\` |
 | **Publishing Rights** | I own the copyright and hold necessary publishing rights |
 | **Primary Marketplace** | **Amazon.co.uk** |
