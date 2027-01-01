@@ -1754,6 +1754,12 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
     },
   ],
 
+  // p. 2 v2 Illustrated Journey: short, scannable checklist bullets (<= ~48 chars each)
+  p2StepBullets: [
+    ['<b>12</b> colour topic pages + Key Terms', '<b>7</b> full-colour maps &amp; 7 focus pages', 'QR codes for lessons &amp; source audio', '14 Laws (p. 33), Trap Buster (p. 35) &amp; 16 portraits'],
+    ['Cover the left-hand <b>Recall Key</b>', 'Write <b>3 facts</b> per pillar from memory', 'Or scan the <b>Audio QR</b> &amp; say it aloud', 'Uncover, then fix gaps in <b>green pen</b>'],
+    ['<b>80</b> quiz questions + Answer Key', 'Paper 2B mock paper (p. 73)', '<b>4</b> Grade 8–9 models &amp; Upgrade Clinic', '4-page fillable timeline (pp. 80–83)'],
+  ],
   p2Steps: [
     [
       'Part 1 — Visual Pages, 7 Full Maps & Deep Dives (Pages 6–37)',

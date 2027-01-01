@@ -2780,6 +2780,12 @@ section.page[data-page="118"] .wm-call p { font-size: 10.25px; line-height: 1.39
     ['Part 2 · Write-In Recall', '27 Recall Spreads + Audio QRs'],
     ['Part 3 · Exam Masterclass', '80 Qs + Mock & 7 Models'],
   ],
+  // p. 2 v2 Illustrated Journey: short, scannable checklist bullets (<= ~48 chars each)
+  p2StepBullets: [
+    ['<b>20</b> thematic pages across 4 eras', '<b>7</b> Western Front pages + Ypres map (p. 33)', 'QR codes for lessons &amp; source audio', 'Key Laws (p. 41) &amp; 16 portraits (pp. 42–43)'],
+    ['Cover the left-hand <b>Recall Key</b>', 'Write <b>3 facts</b> per pillar from memory', 'Or scan the <b>Audio QR</b> &amp; say it aloud', 'Uncover, then fix gaps in <b>green pen</b>'],
+    ['<b>80</b> quiz questions + Answer Key', 'Paper 1 mock with Sources A &amp; B (pp. 108–110)', '<b>7</b> colour-annotated Grade 8–9 models', '5-page visual timeline (pp. 120–124)'],
+  ],
   p2Steps: [
     [
       'Part 1 — 27 Visual Pages, 7 Visual Guides & Rotated Atlas (Pages 6–43)',

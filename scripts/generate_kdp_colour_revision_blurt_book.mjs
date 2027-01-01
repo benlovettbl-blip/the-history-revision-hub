@@ -1162,55 +1162,61 @@ body.theme-c .run-foot .rf-pg { background: var(--navy); color: #FFFFFF; padding
 .tp-foot { margin-top: auto; display: flex; justify-content: space-between; align-items: baseline; border-top: 1px solid #CBD5E1; padding-top: 6px; font-size: 8.5px; color: var(--muted); }
 .tp-foot strong { color: var(--navy); letter-spacing: 0.08em; }
 
-/* ---- p. 2 HOW TO USE (Theme C cards, natural rhythm) ---- */
-.p2-inner { gap: 13px !important; }
-.step-cards { flex: 1 1 auto; display: flex; flex-direction: column; justify-content: space-between; gap: 11px; }
-.step-card {
-  flex: 1 1 auto;
-  display: grid; grid-template-columns: 32px 1fr; gap: 13px; align-items: center;
-  padding: 14px 15px; background: var(--w);
-  border: 1px solid var(--b); border-left: 4px solid var(--c); border-radius: 0 6px 6px 0;
+/* ---- p. 2 HOW TO USE — v2 Illustrated 3-Step Journey (Jan 2027: bigger type, picture-led, less text) ---- */
+.p2x-inner { gap: 13px !important; }
+.p2x-journey { flex: 1 1 auto; display: grid; grid-template-columns: 1fr 14px 1fr 14px 1fr; grid-template-rows: auto 1fr auto; align-items: stretch; min-height: 0; }
+.p2x-step { grid-row: 1 / span 3; display: grid; grid-template-rows: subgrid; row-gap: 0; min-width: 0; border: 1.3px solid var(--b); border-radius: 10px; overflow: hidden; background: #FFFFFF; box-shadow: 0 1.5px 4px rgba(15,23,42,0.10); }
+.p2x-hd { display: flex; align-items: center; gap: 10px; padding: 10px 12px; color: #FFFFFF; background: linear-gradient(125deg, var(--c) 0%, color-mix(in srgb, var(--c) 68%, #0F172A) 100%); }
+.p2x-num { width: 40px; height: 40px; border-radius: 50%; flex: 0 0 auto; background: #FFFFFF; color: var(--c); border: 2.5px solid #E5B246; display: flex; align-items: center; justify-content: center; font-family: 'Lora', serif; font-weight: 700; font-size: 23px; line-height: 1; }
+.p2x-verb { font-family: 'Lora', serif; font-weight: 700; font-size: 22px; letter-spacing: 0.07em; line-height: 1; }
+.p2x-pp { display: block; margin-top: 4px; font-size: 9.8px; font-weight: 800; letter-spacing: 0.09em; text-transform: uppercase; color: #FDE68A; white-space: nowrap; }
+.p2x-art {
+  flex: 1 1 auto; min-height: 100px; display: flex; align-items: center; justify-content: center; padding: 6px 8px;
+  background-color: var(--w); border-bottom: 1px solid var(--b);
+  background-image: radial-gradient(color-mix(in srgb, var(--c) 24%, transparent) 0.9px, transparent 0.9px); background-size: 11px 11px;
 }
-.step-num {
-  width: 30px; height: 30px; border-radius: 6px; background: var(--c); color: #FFFFFF;
-  display: flex; align-items: center; justify-content: center;
-  font-family: 'Lora', serif; font-size: 17px; font-weight: 700; line-height: 1; margin-top: 2px;
+.p2x-art svg { width: 100%; max-width: 236px; height: auto; max-height: 150px; display: block; }
+.p2x-body { padding: 10px 11px 11px 12px; display: flex; flex-direction: column; gap: 7px; }
+.p2x-sub { font-family: 'Lora', serif; font-weight: 700; font-size: 13.6px; line-height: 1.2; color: var(--navy); text-wrap: balance; }
+.p2x-list { list-style: none; display: flex; flex-direction: column; gap: 5px; }
+.p2x-list li { position: relative; padding-left: 20px; font-size: 12.2px; line-height: 1.3; color: #0F172A; text-wrap: pretty; }
+.p2x-list .nw { white-space: nowrap; }
+.p2x-list li::before {
+  content: ''; position: absolute; left: 0; top: 1.5px; width: 15px; height: 15px; border-radius: 50%; background-color: var(--c);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2.6 6.3l2.3 2.3 4.6-4.9' fill='none' stroke='white' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat; background-position: center; background-size: 10px 10px;
 }
-.step-card h3 { font-family: 'Lora', serif; font-size: 13.4px; font-weight: 700; color: var(--navy); margin-bottom: 4px; }
-.step-card p { font-size: 10.1px; line-height: 1.48; color: #1e293b; }
-.p2-sec-lbl {
-  display: flex; justify-content: space-between; align-items: baseline;
-  font-size: 8.9px; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase;
-  color: var(--navy); border-bottom: 1.5px solid var(--navy); padding-bottom: 3.5px; margin-bottom: 8px;
-}
-.p2-sec-lbl small { font-family: 'Lora', serif; font-style: italic; font-weight: 600; font-size: 8.3px; text-transform: none; letter-spacing: 0.02em; color: var(--muted); }
-.habit-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 11px 12px; }
-.habit-card {
-  display: grid; grid-template-columns: 24px 1fr; gap: 10px; align-items: start;
-  background: #F8FAFC; border: 1px solid #CBD5E1; border-top: 2.5px solid var(--c);
-  border-radius: 0 0 6px 6px; padding: 13px 13px;
-}
-.habit-ico {
-  width: 22px; height: 22px; border-radius: 50%; background: var(--c); color: #FFFFFF;
-  display: flex; align-items: center; justify-content: center;
-  font-family: 'Inter', sans-serif; font-size: 11px; font-weight: 800; line-height: 1; margin-top: 1px;
-}
-.habit-card h4 { font-family: 'Lora', serif; font-size: 11.2px; font-weight: 700; color: var(--navy); margin-bottom: 3px; }
-.habit-card p { font-size: 9.65px; line-height: 1.43; color: #334155; }
-.impartial-rules { display: grid; grid-template-columns: repeat(3, 1fr); gap: 11px; }
-.imp-pill {
-  background: var(--ivory); border: 1px solid #DFD5C0; border-top: 2.5px solid var(--c);
-  border-radius: 0 0 6px 6px; padding: 12px 12px; font-size: 9.25px; line-height: 1.44; color: #1e293b;
-}
-.imp-pill b { display: block; color: var(--c); font-size: 8.4px; margin-bottom: 3.5px; text-transform: uppercase; letter-spacing: 0.07em; }
-.imprint-box {
-  margin-top: 0; background: #F8FAFC; border: 1px solid #CBD5E1; border-top: 2.5px solid var(--navy);
-  border-radius: 0 0 6px 6px; padding: 13px 15px; font-size: 8.85px; line-height: 1.46; color: #334155;
-}
-.imprint-box p { margin-bottom: 4.5px; }
-.imprint-box p:last-child { margin-bottom: 0; }
-.imprint-box b { color: var(--navy); }
-.imprint-note-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 6px; padding-top: 6px; border-top: 0.8px solid #CBD5E1; }
+.p2x-list b { color: color-mix(in srgb, var(--c) 86%, #0F172A); font-weight: 800; }
+.p2x-tip { margin-top: auto; border-top: 1.2px dashed var(--b); padding-top: 7px; font-family: 'Lora', serif; font-style: italic; font-size: 11.2px; line-height: 1.3; color: color-mix(in srgb, var(--c) 82%, #0F172A); }
+.p2x-arrow { grid-row: 1 / span 3; display: flex; align-items: flex-start; justify-content: center; padding-top: 19px; position: relative; z-index: 3; }
+.p2x-arrow span { width: 26px; height: 26px; flex: 0 0 auto; border-radius: 50%; background: #E5B246; border: 2px solid #FFFFFF; display: flex; align-items: center; justify-content: center; box-shadow: 0 1px 3px rgba(15,23,42,0.28); }
+.p2x-lbl { display: flex; align-items: center; gap: 9px; margin-bottom: 8px; }
+.p2x-lbl::before { content: ''; width: 9px; height: 9px; background: #E5B246; border-radius: 2px; transform: rotate(45deg); flex: 0 0 auto; }
+.p2x-lbl b { font-size: 10.6px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--navy); white-space: nowrap; }
+.p2x-lbl i { flex: 1 1 auto; height: 2px; background: linear-gradient(90deg, #E5B246 0%, rgba(229,178,70,0) 100%); }
+.p2x-lbl small { font-family: 'Lora', serif; font-style: italic; font-weight: 600; font-size: 10.6px; color: var(--muted); white-space: nowrap; }
+.p2x-habits { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+.p2x-habit { background: var(--w); border: 1px solid var(--b); border-top: 3px solid var(--c); border-radius: 0 0 9px 9px; padding: 10px 10px 11px; display: flex; flex-direction: column; gap: 5px; }
+.p2x-habit-top { display: flex; align-items: center; gap: 8px; }
+.p2x-hico { width: 32px; height: 32px; border-radius: 50%; flex: 0 0 auto; background: var(--c); display: flex; align-items: center; justify-content: center; }
+.p2x-hico svg { width: 18px; height: 18px; display: block; }
+.p2x-habit h4 { font-family: 'Lora', serif; font-size: 13px; font-weight: 700; line-height: 1.14; color: var(--navy); }
+.p2x-habit p { font-size: 10.9px; line-height: 1.36; color: #1E293B; }
+.p2x-rules { background: linear-gradient(125deg, #14233C 0%, #0D1B30 100%); border-left: 5px solid #E5B246; border-radius: 0 10px 10px 0; padding: 11px 15px 12px; }
+.p2x-rules-hd { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; margin-bottom: 9px; padding-bottom: 6px; border-bottom: 1px solid rgba(255,255,255,0.16); }
+.p2x-rules-hd b { font-size: 10.6px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: #F6CF78; }
+.p2x-rules-hd span { font-family: 'Lora', serif; font-style: italic; font-size: 10.6px; color: #CBD5E1; white-space: nowrap; }
+.p2x-rules-grid { display: grid; grid-template-columns: repeat(3, 1fr); }
+.p2x-rule { display: grid; grid-template-columns: 26px 1fr; gap: 8px; padding: 0 12px; border-left: 1px solid rgba(255,255,255,0.16); }
+.p2x-rule:first-child { border-left: none; padding-left: 0; }
+.p2x-rule:last-child { padding-right: 0; }
+.p2x-rule-n { font-family: 'Lora', serif; font-size: 31px; font-weight: 700; color: #E5B246; line-height: 0.9; }
+.p2x-rule h5 { font-family: 'Lora', serif; font-size: 12.8px; font-weight: 700; color: #FFFFFF; line-height: 1.18; margin-bottom: 3px; }
+.p2x-rule p { font-size: 10.6px; line-height: 1.37; color: #E2E8F0; }
+.p2x-rule p i { color: #FDE68A; }
+.p2x-imprint { display: grid; grid-template-columns: 1fr 1fr; gap: 5px 20px; padding-top: 8px; border-top: 1.5px solid var(--navy); font-size: 8.5px; line-height: 1.42; color: #475569; }
+.p2x-imprint b { color: var(--navy); }
+.p2x-imprint .full { grid-column: 1 / -1; }
 
 /* ---- p. 3 SINGLE MASTER CONTENTS & SHADED R·A·G SPECIFICATION CHECKLIST ---- */
 .rag-inner { gap: 7px !important; padding: 8px 46px 28px 52px !important; }
@@ -2082,15 +2088,143 @@ async function renderPage1Title() {
   </section>`;
 }
 
+// ---- p. 2 v2 illustration helpers (HistoryStep original line art · zero AI imagery) ----
+function p2ArtRead(c, navy, gold) {
+  return `<svg viewBox="0 0 200 110" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <ellipse cx="100" cy="100" rx="84" ry="5" fill="${navy}" opacity="0.10"/>
+    <path d="M100 20 C80 11 48 11 20 17 V93 C48 87 80 87 100 96 Z" fill="#FFFFFF" stroke="${c}" stroke-width="2.6" stroke-linejoin="round"/>
+    <path d="M100 20 C120 11 152 11 180 17 V93 C152 87 120 87 100 96 Z" fill="#FFFFFF" stroke="${c}" stroke-width="2.6" stroke-linejoin="round"/>
+    <line x1="100" y1="20" x2="100" y2="96" stroke="${c}" stroke-width="1.6" opacity="0.6"/>
+    <rect x="30" y="24" width="58" height="33" rx="2.5" fill="${c}" opacity="0.13" stroke="${c}" stroke-width="1.8"/>
+    <path d="M32 55 L50 37 L61 48 L69 41 L86 55 Z" fill="${c}" opacity="0.62"/>
+    <circle cx="77" cy="32" r="4.2" fill="${gold}"/>
+    <path d="M30 66 H88 M30 74 H80 M30 82 H86" stroke="${c}" stroke-width="2.6" stroke-linecap="round" opacity="0.45"/>
+    <path d="M111 27 q9 -4 17 1 t18 0 t23 2 v30 q-9 -4 -18 0 t-18 -2 t-22 2 Z" fill="${c}" opacity="0.13" stroke="${c}" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M118 44 q8 -6 15 -1 t16 2" fill="none" stroke="${c}" stroke-width="1.6" stroke-dasharray="3 3" opacity="0.8"/>
+    <path d="M152 29 c-6.5 0 -10 5 -10 10 c0 7 10 15 10 15 s10 -8 10 -15 c0 -5 -3.5 -10 -10 -10 z" fill="${gold}" stroke="${navy}" stroke-width="1.2"/>
+    <circle cx="152" cy="39" r="3.4" fill="#FFFFFF"/>
+    <path d="M111 72 H169 M111 80 H158" stroke="${c}" stroke-width="2.6" stroke-linecap="round" opacity="0.45"/>
+  </svg>`;
+}
+function p2ArtRecall(c, navy, gold) {
+  return `<svg viewBox="0 0 200 110" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <ellipse cx="100" cy="102" rx="84" ry="5" fill="${navy}" opacity="0.10"/>
+    <rect x="20" y="12" width="76" height="84" rx="3.5" fill="#FFFFFF" stroke="${c}" stroke-width="2.4"/>
+    <path d="M29 26 H86 M29 35 H80 M29 44 H86" stroke="${c}" stroke-width="2.4" stroke-linecap="round" opacity="0.35"/>
+    <g transform="rotate(-7 52 62)">
+      <rect x="15" y="36" width="76" height="54" rx="5" fill="${c}"/>
+      <text x="53" y="74" text-anchor="middle" font-family="Lora, serif" font-size="34" font-weight="700" fill="#FFFFFF">?</text>
+    </g>
+    <rect x="104" y="12" width="76" height="84" rx="3.5" fill="#FFFFFF" stroke="${c}" stroke-width="2.4"/>
+    <rect x="163" y="17" width="12" height="12" rx="1.5" fill="${navy}"/>
+    <rect x="165.5" y="19.5" width="3" height="3" fill="#FFFFFF"/><rect x="170" y="24" width="3" height="3" fill="#FFFFFF"/>
+    <path d="M111 38 H173 M111 48 H173 M111 58 H173 M111 68 H173 M111 78 H173 M111 88 H173" stroke="${c}" stroke-width="1.3" opacity="0.35"/>
+    <path d="M113 35 q4 -5 8 0 t8 0 t8 0 t8 0 M113 45 q4 -5 8 0 t8 0 t8 0 M113 55 q4 -5 8 0 t8 0 t8 0 t8 0 t8 0" fill="none" stroke="${navy}" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M113 65 q4 -5 8 0 t8 0" fill="none" stroke="#15803D" stroke-width="2" stroke-linecap="round"/>
+    <g transform="translate(160 76) rotate(38)">
+      <rect x="-4.5" y="-30" width="9" height="34" rx="1.5" fill="${gold}" stroke="${navy}" stroke-width="1.1"/>
+      <rect x="-4.5" y="-34" width="9" height="5" rx="1.5" fill="#F9A8D4" stroke="${navy}" stroke-width="1.1"/>
+      <path d="M-4.5 4 L0 13 L4.5 4 Z" fill="#FDE7C2" stroke="${navy}" stroke-width="1.1" stroke-linejoin="round"/>
+      <path d="M-1.6 9.5 L0 13 L1.6 9.5 Z" fill="${navy}"/>
+    </g>
+  </svg>`;
+}
+function p2ArtTest(c, navy, gold) {
+  const rows = [0, 1, 2, 3].map((i) => {
+    const y = 28 + i * 17;
+    const mark = i === 2
+      ? `<path d="M${42} ${y - 4} l7 7 M${49} ${y - 4} l-7 7" stroke="#B91C1C" stroke-width="2.4" stroke-linecap="round"/>`
+      : `<path d="M${41} ${y} l3.5 3.5 l7 -7.5" fill="none" stroke="#15803D" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>`;
+    return `<rect x="38" y="${y - 7}" width="15" height="15" rx="3" fill="#FFFFFF" stroke="${c}" stroke-width="1.6"/>${mark}
+      <path d="M60 ${y - 2} H${i % 2 ? 100 : 110} M60 ${y + 4} H${i % 2 ? 92 : 86}" stroke="${c}" stroke-width="2.3" stroke-linecap="round" opacity="${i === 2 ? 0.3 : 0.45}"/>`;
+  }).join('');
+  return `<svg viewBox="0 0 200 110" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <ellipse cx="100" cy="102" rx="84" ry="5" fill="${navy}" opacity="0.10"/>
+    <rect x="28" y="8" width="94" height="90" rx="4" fill="#FFFFFF" stroke="${c}" stroke-width="2.4"/>
+    <rect x="58" y="4" width="34" height="9" rx="3" fill="${c}"/>
+    ${rows}
+    <circle cx="154" cy="62" r="29" fill="#FFFFFF" stroke="${navy}" stroke-width="3"/>
+    <rect x="148" y="25" width="12" height="7" rx="2" fill="${navy}"/>
+    <path d="M154 62 L154 38 A24 24 0 0 1 174.8 74 Z" fill="${gold}" opacity="0.9"/>
+    <circle cx="154" cy="62" r="24" fill="none" stroke="${navy}" stroke-width="1" stroke-dasharray="1.5 4.78" opacity="0.6"/>
+    <line x1="154" y1="62" x2="154" y2="44" stroke="${navy}" stroke-width="2.6" stroke-linecap="round"/>
+    <circle cx="154" cy="62" r="3.2" fill="${navy}"/>
+  </svg>`;
+}
+const P2_HABIT_ICONS = {
+  timer: `<svg viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13.5" r="7.5"/><path d="M12 9.5v4l2.6 2M9.5 2.8h5M19 6.5l-1.5 1.5"/></svg>`,
+  link: `<svg viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1.2 1.2"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg>`,
+  voice: `<svg viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="13" width="4.5" height="7" rx="1.8"/><rect x="16.5" y="13" width="4.5" height="7" rx="1.8"/></svg>`,
+  repeat: `<svg viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 0 0-14.3-4.6L4 8"/><path d="M4 3.5V8h4.5"/><path d="M4 13a8 8 0 0 0 14.3 4.6L20 16"/><path d="M20 20.5V16h-4.5"/></svg>`,
+};
+
 function renderPage2CopyrightMethod() {
   const c = runningChrome(2, '<b>How to Use This Book</b>', 'Method &amp; Imprint');
+  const navy = P.navy;
+  const gold = '#E5B246';
+  const fallbackTitles = [
+    `Part 1 — Visual Pages & Full-Page Maps (Pages 6–${L.part2Start - 1})`,
+    `Part 2 — ${EXAMINED_TOPICS.length} Facing Active Recall Spreads (Pages ${L.part2Start}–${L.part2End})`,
+    `Part 3 — ${EXPECTED_QUIZ_QS} Quiz Questions & Exam Practice (Pages ${L.quizStart}–${L.orgEnd})`,
+  ];
+  const defaultBullets = [
+    [`<b>${EXAMINED_TOPICS.length}</b> colour topic pages + Key Terms`, 'Full-page maps beside the notes', 'QR codes for lessons &amp; source audio', 'Laws, treaties &amp; Who&rsquo;s Who portraits'],
+    ['Cover the left-hand <b>Recall Key</b>', 'Write <b>3 facts</b> per pillar from memory', 'Or scan the <b>Audio QR</b> &amp; say it aloud', 'Uncover, then fix gaps in <b>green pen</b>'],
+    [`<b>${EXPECTED_QUIZ_QS}</b> quiz questions + Answer Key`, 'A full mock exam paper', 'Colour-annotated Grade 8–9 models', 'A fillable timeline to finish the course'],
+  ];
+  const verbs = ['Read', 'Recall', 'Test'];
+  const tips = CFG.p2Tips || [
+    'Read one topic, then turn straight to its Recall spread.',
+    'Blank pillars are not failures &mdash; they show what to revise next.',
+    'Log every quiz score, then re-test your weakest topic first.',
+  ];
+  const arts = [p2ArtRead, p2ArtRecall, p2ArtTest];
+  const chevron = `<svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4.2 2.2 L8 6 L4.2 9.8" fill="none" stroke="${navy}" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+
+  const steps = [0, 1, 2].map((i) => {
+    const kt = P.kt[i + 1];
+    const rawTitle = CFG.p2Steps?.[i]?.[0] || fallbackTitles[i];
+    const pages = (rawTitle.match(/\(Pages?\s+([^)]+)\)/) || [])[1] || '';
+    const sub = rawTitle.replace(/^Part\s*\d+\s*[—–-]\s*/, '').replace(/\s*\(Pages?\s+[^)]+\)\s*$/, '');
+    const bullets = CFG.p2StepBullets?.[i] || defaultBullets[i];
+    return `
+          <div class="p2x-step" style="--c:var(--kt${i + 1});--w:var(--kt${i + 1}-w);--b:var(--kt${i + 1}-b);">
+            <div class="p2x-hd">
+              <div class="p2x-num">${i + 1}</div>
+              <div><div class="p2x-verb">${verbs[i].toUpperCase()}</div>${pages ? `<span class="p2x-pp">Part ${i + 1} &middot; Pages ${esc(pages)}</span>` : ''}</div>
+            </div>
+            <div class="p2x-art">${arts[i](kt.main, navy, gold)}</div>
+            <div class="p2x-body">
+              <div class="p2x-sub">${esc(sub)}</div>
+              <ul class="p2x-list">${bullets.map((b) => `<li>${String(b).replace(/\((pp?\.)\s*([^)]+)\)/g, '<span class="nw">($1&nbsp;$2)</span>').replace(/Grade (\d+–\d+)/g, '<span class="nw">Grade $1</span>')}</li>`).join('')}</ul>
+              <div class="p2x-tip">${tips[i]}</div>
+            </div>
+          </div>`;
+  });
+
+  const habits = [
+    { ico: 'timer', c: 'var(--kt1)', w: 'var(--kt1-w)', b: 'var(--kt1-b)', h: '15-Minute Bursts', p: 'One topic page + its Recall spread beats an hour of re-reading.' },
+    { ico: 'link', c: 'var(--kt2)', w: 'var(--kt2-w)', b: 'var(--kt2-b)', h: 'Link, Don&rsquo;t List', p: 'Dates alone earn few marks. Always add &ldquo;this led to&hellip;&rdquo;.' },
+    { ico: 'voice', c: 'var(--kt3)', w: 'var(--kt3-w)', b: 'var(--kt3-b)', h: 'Say It Out Loud', p: 'Scan the Audio QR and speak each pillar before you write.' },
+    { ico: 'repeat', c: 'var(--gold)', w: 'var(--gold-wash)', b: '#E6D3A3', h: 'Re-Test in 3 Days', p: 'Note your top missed fact. Test it again three days later.' },
+  ];
+
+  const rules = CFG.p2Rules || [
+    ['1. Name Exact Actors', 'Say <i>Irgun</i>, <i>Nasser&rsquo;s government</i>, <i>Likud</i>, <i>PFLP</i>, or <i>Hamas</i> &mdash; never &ldquo;all Arabs&rdquo; or &ldquo;all Israelis&rdquo;.'],
+    ['2. Attribute Both Views', 'Explain <i>why</i> perspectives differed (e.g. <i>War of Independence / al-Nakba</i>) without taking sides.'],
+    ['3. Strictly 1945–1995', 'Exam questions start in 1945 and stop at Oslo II / Rabin&rsquo;s death (Nov 1995). Skip current news.'],
+  ];
+  const impartial = CFG.p2ImprintImpartial === false || CFG.p2ImprintImpartial === ''
+    ? ''
+    : `<p class="full">${CFG.p2ImprintImpartial || '<b>Statutory Impartiality Notice:</b> Written in strict compliance with Sections 406 and 407 of the Education Act 1996 and DfE <i>Political impartiality in schools</i> guidance (updated March 2025). Israeli, Palestinian, Arab state, British, US, and UN perspectives are presented factually and calmly.'}</p>`;
+
   return `
   <section class="page verso cf-page" data-page="2" data-kind="copyright" style="--c:${P.navy};">
     <header class="vh" style="--c:${P.navy};">
       <div class="vh-main">
         <div class="vh-kt">How to Use This Book &middot; One Simple Routine</div>
         <h1>Three Steps That Lock Facts Into Memory</h1>
-        <div class="vh-q">Revise visually, practise active recall (often called &lsquo;blurting&rsquo; in schools), and test with 80 rapid questions.</div>
+        <div class="vh-q">Revise visually, practise active recall (often called &lsquo;blurting&rsquo; in schools), and test with ${EXPECTED_QUIZ_QS} rapid questions.</div>
       </div>
       <div class="vh-hub">
         <div class="vh-num-pill"><b>3</b><span>READ &middot; RECALL &middot; TEST</span></div>
@@ -2098,72 +2232,37 @@ function renderPage2CopyrightMethod() {
     </header>
     <div class="c-body-wrap">
       ${edgeStripHtml(P.navy)}
-      <div class="c-inner p2-inner">
-        <div class="step-cards">
-          <div class="step-card" style="--c:var(--kt1);--w:var(--kt1-w);--b:var(--kt1-b);">
-            <div class="step-num">1</div>
-            <div>
-              <h3>${esc(CFG.p2Steps?.[0]?.[0] || `Part 1 — Visual Pages & Interleaved Full-Page Maps (Pages 6–${L.part2Start - 1})`)}</h3>
-              <p>${CFG.p2Steps?.[0]?.[1] || `Skim the <b>1915–39 Background Context</b> page (p. 6, not examined directly), then work through all <b>15 examined colour topic pages</b> with uncropped archival photos, balanced perspectives, enriched Key Terms, and <b>7 giant full-page Atlas maps placed right beside their notes</b>. Finish with 14 Treaties (p. 29) and Who&rsquo;s Who (pp. 30–31).`}</p>
-            </div>
-          </div>
-          <div class="step-card" style="--c:var(--kt2);--w:var(--kt2-w);--b:var(--kt2-b);">
-            <div class="step-num">2</div>
-            <div>
-              <h3>${esc(CFG.p2Steps?.[1]?.[0] || `Part 2 — ${EXAMINED_TOPICS.length} Facing Active Recall Spreads (Pages ${L.part2Start}–${L.part2End})`)}</h3>
-              <p>${CFG.p2Steps?.[1]?.[1] || `Every spread pairs a <b>Left-Hand 1-Min Recall Key</b> with a matching <b>Right-Hand 1-Min Recall Sheet</b>. Cover the left page (or fold it back), write 3 facts per pillar on the spacious 8.5&nbsp;mm lines — OR scan the top-right <b>1-MIN AUDIO QR</b> and <b>say them out loud</b> — then uncover immediately to check and fix every gap in <b>green pen</b>.`}</p>
-            </div>
-          </div>
-          <div class="step-card" style="--c:var(--kt3);--w:var(--kt3-w);--b:var(--kt3-b);">
-            <div class="step-num">3</div>
-            <div>
-              <h3>${esc(CFG.p2Steps?.[2]?.[0] || `Part 3 — ${EXPECTED_QUIZ_QS} Quiz Qs, Exam Bank & Fillable Timeline (Pages ${L.quizStart}–${L.orgEnd})`)}</h3>
-              <p>${CFG.p2Steps?.[2]?.[1] || `Test all <b>80 Quick-Fire Retrieval Questions</b> (KT 1–3 plus a Synoptic Mixed Challenge, pp. 62–69), mark fast with the compact 2-page Answer Key (pp. 70–71), practise the <b>9 Paper 2P Knowledge Stems</b> (p. 73), and complete the <b>4-page Fillable Visual Knowledge Organiser Timeline</b> (pp. 74–77, with the 55-minute Paper 2P Exam Clock).`}</p>
-            </div>
-          </div>
+      <div class="c-inner p2x-inner">
+        <div class="p2x-journey">
+          ${steps[0]}
+          <div class="p2x-arrow"><span>${chevron}</span></div>
+          ${steps[1]}
+          <div class="p2x-arrow"><span>${chevron}</span></div>
+          ${steps[2]}
         </div>
 
         <div>
-          <div class="p2-sec-lbl"><span>Four Proven Habits That Double Retention</span><small>Use these every week</small></div>
-          <div class="habit-grid">
-            <div class="habit-card" style="--c:var(--kt1);">
-              <div class="habit-ico">1</div>
-              <div><h4>12–15 Min Focused Bursts</h4><p>One Part 1 visual page + one facing Recall spread beats passive re-reading for an hour. Two topics a week locks in dates and links.</p></div>
-            </div>
-            <div class="habit-card" style="--c:var(--kt2);">
-              <div class="habit-ico">2</div>
-              <div><h4>Write Links, Not Just Dates</h4><p>Isolated dates earn few marks alone. Practise every &ldquo;This led to&hellip;&rdquo; column so cause and consequence stay connected.</p></div>
-            </div>
-            <div class="habit-card" style="--c:var(--kt3);">
-              <div class="habit-ico">3</div>
-              <div><h4>Say It Out Loud First</h4><p>Scan the 1-Min Audio QR before lifting your pen. Hearing and speaking each pillar aloud activates a second memory pathway before you write from memory.</p></div>
-            </div>
-            <div class="habit-card" style="--c:var(--gold);">
-              <div class="habit-ico">4</div>
-              <div><h4>Cover, Check &amp; Re-Test</h4><p>Write your top missed fact in the bottom box on each Recall sheet and revisit that single spread 3 days later until recalled cold.</p></div>
-            </div>
+          <div class="p2x-lbl"><b>Four Habits That Make It Stick</b><i></i><small>Use these every week</small></div>
+          <div class="p2x-habits">
+            ${habits.map((h) => `<div class="p2x-habit" style="--c:${h.c};--w:${h.w};--b:${h.b};">
+              <div class="p2x-habit-top"><div class="p2x-hico">${P2_HABIT_ICONS[h.ico]}</div><h4>${h.h}</h4></div>
+              <p>${h.p}</p>
+            </div>`).join('')}
           </div>
         </div>
 
-        <div>
-          <div class="p2-sec-lbl" style="border-bottom-color:var(--kt1);color:var(--kt1);"><span>${esc(CFG.p2RulesHeading || 'Three Golden Rules for Calm, Impartial GCSE Writing')}</span></div>
-          <div class="impartial-rules">
-            ${(CFG.p2Rules || [
-              ['1. Name Exact Actors', 'Say <i>Irgun</i>, <i>Nasser&rsquo;s government</i>, <i>Likud</i>, <i>PFLP</i>, or <i>Hamas</i> &mdash; never &ldquo;all Arabs&rdquo; or &ldquo;all Israelis&rdquo;.'],
-              ['2. Attribute Both Views', 'Explain <i>why</i> perspectives differed (e.g. <i>War of Independence / al-Nakba</i>) without taking sides.'],
-              ['3. Strictly 1945–1995', 'Exam questions start in 1945 and stop at Oslo II / Rabin&rsquo;s death (Nov 1995). Skip current news.'],
-            ]).map(([h, txt], i) => `<div class="imp-pill" style="--c:var(--kt${i + 1});"><b>${esc(h)}</b>${txt}</div>`).join('')}
+        <div class="p2x-rules">
+          <div class="p2x-rules-hd"><b>${esc(CFG.p2RulesHeading || 'Three Golden Rules for Calm, Impartial GCSE Writing')}</b><span>Check before every answer</span></div>
+          <div class="p2x-rules-grid">
+            ${rules.map(([h, txt], i) => `<div class="p2x-rule"><div class="p2x-rule-n">${i + 1}</div><div><h5>${esc(String(h).replace(/^\s*\d+\.\s*/, ''))}</h5><p>${txt}</p></div></div>`).join('')}
           </div>
         </div>
 
-        <div class="imprint-box">
-          <p><b>Published by HistoryStep</b> (historystep.co.uk &middot; contact@historystep.co.uk). First Full-Colour Edition, 2027. Edition ID: <b>${esc(CFG.editionId)}</b>. Format: 8.5 &times; 11 in (215.9 &times; 279.4 mm), Standard Colour, ${TOTAL_PAGES} pages.</p>
+        <div class="p2x-imprint">
+          <p><b>Published by HistoryStep</b> (historystep.co.uk &middot; contact@historystep.co.uk). First Full-Colour Edition, 2027. Edition ID: <b>${esc(CFG.editionId)}</b>. Format: 8.5 &times; 11 in (215.9 &times; 279.4 mm), Standard Colour, ${TOTAL_PAGES} pages. &copy; 2027 HistoryStep. All original text, layouts, quizzes, and GIS cartography reserved. Printed via Amazon KDP.</p>
           <p>${CFG.p2ImprintBoard || '<b>Independent Publication Notice (UK TMA 1994 s.11(2)(c)):</b> Aligned to Pearson Edexcel GCSE (9–1) History Paper 2 Period Study, Option P5 (1HI0/P5), 2026+ revised specification (55 mins, 32 marks, split Q1a/b 4+4m, 0 SPaG). Independent study guide; not endorsed by, sponsored by, or affiliated with Pearson Education Ltd or Edexcel.'}</p>
-          ${CFG.p2ImprintImpartial === false || CFG.p2ImprintImpartial === '' ? '' : `<p>${CFG.p2ImprintImpartial || '<b>Statutory Impartiality Notice:</b> Written in strict compliance with Sections 406 and 407 of the Education Act 1996 and DfE <i>Political impartiality in schools</i> guidance (updated March 2025). Israeli, Palestinian, Arab state, British, US, and UN perspectives are presented factually and calmly.'}</p>`}
-          <div class="imprint-note-row">
-            <div><b>Commercial Asset Clearance:</b> Every photo, portrait, and GIS map is commercially cleared (PD, US Gov 17 U.S.C. &sect;105, UK Crown PD, CC0, CC BY 4.0, or HistoryStep Natural Earth IP &mdash; zero AI artwork, zero external raster maps). Credits on <b>p. ${L.provPg}</b>.</div>
-            <div><b>Companion Rights:</b> &copy; 2027 HistoryStep. All original text, layouts, quizzes, and GIS cartography reserved. Contact: contact@historystep.co.uk. Printed via Amazon KDP.</div>
-          </div>
+          ${impartial}
+          <p class="full"><b>Commercial Asset Clearance:</b> Every photo, portrait, and GIS map is commercially cleared (PD, US Gov 17 U.S.C. &sect;105, UK Crown PD, CC0, CC BY 4.0, or HistoryStep Natural Earth IP &mdash; zero AI artwork, zero external raster maps). Full credits on <b>p. ${L.provPg}</b>.</p>
         </div>
         ${c.ftr}
       </div>

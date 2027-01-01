@@ -1902,6 +1902,12 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
     ['Part 2 · Write-In Recall', '12 Recall Spreads + Audio QRs'],
     ['Part 3 · Exam Masterclass', '80 Qs + Mock & 5 Models'],
   ],
+  // p. 2 v2 Illustrated Journey: short, scannable checklist bullets (<= ~48 chars each)
+  p2StepBullets: [
+    ['<b>12</b> colour topic pages + Key Terms', '<b>8</b> full-colour maps &amp; 3 crisis deep dives', 'QR codes for lessons &amp; source audio', 'Treaties (p. 32), Trap Buster (p. 35) &amp; 16 portraits'],
+    ['Cover the left-hand <b>Recall Key</b>', 'Write <b>3 facts</b> per pillar from memory', 'Or scan the <b>Audio QR</b> &amp; say it aloud', 'Uncover, then fix gaps in <b>green pen</b>'],
+    ['<b>80</b> quiz questions + Answer Key', 'Full Paper 2P mock paper (p. 73)', '<b>5</b> colour-annotated Grade 8–9 models', '4-page fillable timeline (pp. 80–83)'],
+  ],
   p2Steps: [
     [
       'Part 1 — Visual Pages, 8 Full Maps & Deep Dives (Pages 6–37)',

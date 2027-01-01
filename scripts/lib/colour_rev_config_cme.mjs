@@ -628,6 +628,12 @@ export const CME_COLOUR_CONFIG = {
     [11.99, ''],
   ],
   previewShotPages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 60, 61, 62, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86],
+  // p. 2 v2 Illustrated Journey: short, scannable checklist bullets (<= ~48 chars each)
+  p2StepBullets: [
+    ['<b>15</b> colour topic pages + Key Terms', '<b>7</b> full-page maps beside the notes', 'QR codes for lessons &amp; source audio', '14 Treaties (p. 29) &amp; Who&rsquo;s Who (pp. 30–31)'],
+    ['Cover the left-hand <b>Recall Key</b>', 'Write <b>3 facts</b> per pillar from memory', 'Or scan the <b>Audio QR</b> &amp; say it aloud', 'Uncover, then fix gaps in <b>green pen</b>'],
+    ['<b>80</b> quiz questions + Answer Key', 'Full Paper 2P mock paper (p. 73)', '<b>5</b> colour-annotated Grade 8–9 models', '4-page fillable timeline (pp. 80–83)'],
+  ],
   p2Steps: [
     [
       'Part 1 — Visual Pages, 7 Full Maps & Active Studio (Pages 6–31)',

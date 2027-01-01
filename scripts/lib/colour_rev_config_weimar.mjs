@@ -1609,6 +1609,12 @@ export const WEIMAR_COLOUR_CONFIG = {
   companionMockNote:
     'Scan the free QR code on p. 91 — or visit historystep.co.uk/?unit=weimar_nazi_germany — for British Studio Audio recaps, interactive 5-Ring Mind Maps, and an extra free unseen Paper 3 inside Mock Review Studio with zero logins.',
 
+  // p. 2 v2 Illustrated Journey: short, scannable checklist bullets (<= ~48 chars each)
+  p2StepBullets: [
+    ['<b>16</b> colour topic pages (1918–1939)', '<b>3</b> full-page maps &amp; 4 focus pages', 'Source Audio QR codes on the photos', 'Election Data (p. 29) &amp; 16 portraits (pp. 32–33)'],
+    ['Cover the left-hand <b>Recall Key</b>', 'Write <b>3 facts</b> per pillar from memory', 'Or scan the <b>Audio QR</b> &amp; say it aloud', 'Uncover, then fix gaps in <b>green pen</b>'],
+    ['<b>80</b> quiz questions + Answer Key', 'Paper 3 mock paper (pp. 77–78)', '<b>7</b> colour-annotated Grade 8–9 models', '4-page fillable timeline (pp. 86–89)'],
+  ],
   p2Steps: [
     [
       'Part 1 — 16 Visual Pages, 3 Giant Maps & Reference Dossier (Pages 6–33)',
