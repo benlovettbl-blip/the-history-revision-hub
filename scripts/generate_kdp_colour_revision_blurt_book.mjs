@@ -2086,6 +2086,133 @@ mark.hl-g { background: #DCFCE7; }
 .wng-spag-mini { background: #FAF7F0; border: 1px solid #DFD5C0; border-top: 3px solid #3F4D36; border-radius: 0 0 6px 6px; padding: 12px 15px; flex: 0 0 auto; margin-top: auto; }
 .wng-spag-mini-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; font-size: 9.75px; line-height: 1.42; color: #334155; }
 .wng-spag-mini-grid b { display: block; color: #3F4D36; margin-bottom: 2px; font-size: 9.8px; }
+
+/* =====================================================================
+   WAVE 3 (Jan 2027) — Part 2 Recall Keys & Sheets, Who's Who, Fillable
+   Organiser, Picture Credits & Inside Back Cover (appended last = wins)
+   ===================================================================== */
+
+/* ---- Part 2 shared colour header band ---- */
+.page.rk-page .bl-hdr, .page.blurt-page .bl-hdr {
+  background: linear-gradient(125deg, var(--c) 0%, color-mix(in srgb, var(--c) 68%, #0F172A) 100%);
+  border-bottom: none; border-radius: 8px; padding: 6px 11px; margin-bottom: 9px;
+}
+.page.rk-page .bl-hdr .bl-l, .page.blurt-page .bl-hdr .bl-l { color: #FFFFFF; font-size: 9.6px; }
+.page.rk-page .bl-hdr .kt-pill, .page.blurt-page .bl-hdr .kt-pill { background: #FFFFFF; color: var(--c); font-size: 9.2px; border-radius: 4px; padding: 2px 7px; }
+.page.rk-page .rk-cover { color: #FDE68A; font-size: 8.8px; }
+.page.blurt-page .bl-checks { color: #FFFFFF; font-size: 9.2px; }
+.page.blurt-page .bl-checks .chk-sq { border-color: #FFFFFF; background: rgba(255,255,255,0.15); border-radius: 3px; }
+.page.rk-page .bl-eq-k, .page.blurt-page .bl-eq-k { color: var(--c); }
+
+/* ---- Part 2 Recall Key (left page) ---- */
+.page.rk-page .rk-rows { border-top: none; border-bottom: none; gap: 6px; }
+.page.rk-page .rk-row { padding-left: 10px; padding-right: 12px; border-radius: 9px; border: 1px solid transparent; }
+.page.rk-page .rk-row + .rk-row { border-top: 1px solid transparent; }
+.page.rk-page .rk-row:nth-child(odd) { background: var(--w); border-color: var(--b); }
+.page.rk-page .rk-n { width: calc(34px * var(--rk)); height: calc(34px * var(--rk)); border-radius: 50%; background: var(--c); color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: calc(19px * var(--rk)); line-height: 1; }
+.page.rk-page .rk-lbl { color: var(--c); }
+.page.rk-page .rk-link { border-left: 2px solid var(--b); }
+.page.rk-page .rk-panel { border-top: none; background: #EEF2F8; border-left: 4px solid var(--navy); border-radius: 0 8px 8px 0; padding: 8px 11px; }
+.page.rk-page .rk-panel.gold { background: #FBF3DF; border-left-color: var(--gold-bright); }
+.page.rk-page .rk-link-box { border-radius: 8px; border: 1px solid var(--b); border-left: 4px solid var(--c); }
+
+/* ---- Part 2 Recall Sheet (right page) — 8.5 mm .bline pitch untouched ---- */
+.page.blurt-page .bl-eq { border-bottom: none; }
+.page.blurt-page .bl-rows { flex: 1 1 auto; justify-content: space-between; gap: 7px; }
+.page.blurt-page .bl-body { justify-content: flex-start; gap: 9px; }
+.page.blurt-page .bl-row { border-top: none; padding: 0; border: 1px solid var(--b); border-radius: 9px; overflow: hidden; background: #FFFFFF; }
+.page.blurt-page .bl-rhead { background: var(--w); padding: 5px 10px; margin-bottom: 0; border-bottom: 1px solid var(--b); align-items: center; }
+.page.blurt-page .bl-num { width: 22px; height: 22px; min-width: 22px; border-radius: 50%; background: var(--c); color: #FFFFFF; font-size: 13px; display: inline-flex; align-items: center; justify-content: center; line-height: 1; }
+.page.blurt-page .bl-rgrid { padding: 1px 11px 5px; }
+.page.blurt-page .bl-col-lbl { color: var(--c); margin-top: 3px; }
+.page.blurt-page .bl-panel { border-top: none; border: 1px solid #CBD5E1; border-left: 4px solid var(--navy); border-radius: 0 9px 9px 0; padding: 6px 11px 6px; }
+.page.blurt-page .bl-panel.gold { border-left-color: var(--gold-bright); background: #FFFCF4; }
+.page.blurt-page .bl-ptitle { color: var(--navy); }
+.page.blurt-page .bl-panel.gold .bl-ptitle, .page.blurt-page .bl-gap-head { color: #92400E; }
+.page.blurt-page .bl-link-box { border-top: none; border: 1px solid var(--b); border-left: 4px solid var(--c); border-radius: 0 9px 9px 0; }
+.page.blurt-page .bl-conf { gap: 7px; margin-top: 7px; }
+.bl-conf .rag { display: inline-flex; align-items: center; gap: 4px; padding: 2px 8px 2px 3px; border-radius: 99px; font-size: 9.2px; font-weight: 800; border: 1.2px solid; }
+.bl-conf .rag i { width: 12px; height: 12px; border-radius: 50%; background: #FFFFFF; border: 1.4px solid currentColor; }
+.bl-conf .rag.r { color: #B91C1C; background: #FEF2F2; }
+.bl-conf .rag.a { color: #B45309; background: #FFFBEB; }
+.bl-conf .rag.g { color: #15803D; background: #F0FDF4; }
+
+/* ---- Who's Who trading-card gallery ---- */
+.wwx-inner { gap: 10px !important; }
+.wwx-page .ww-grid { margin-top: 0; gap: 10px 14px; min-height: 0; }
+.wwx-page .ww-card { grid-template-columns: 136px 1fr; gap: 14px; align-items: center; padding: 0; border: 1px solid var(--b); border-top: none; border-radius: 10px; overflow: hidden; background: linear-gradient(180deg, var(--w) 0%, #FFFFFF 70%); box-shadow: 0 1px 3px rgba(15,23,42,0.08); }
+.wwx-page .ww-card img { width: 112px; height: 140px; margin-left: 11px; border: 3px solid #FFFFFF; border-radius: 6px; box-shadow: 0 0 0 1.5px var(--c), 0 2px 5px rgba(15,23,42,0.18); object-fit: cover; }
+.wwx-page .ww-tx { padding: 9px 11px 9px 0; display: flex; flex-direction: column; justify-content: center; min-width: 0; }
+.wwx-page .ww-tx .nm { font-size: 14.6px; }
+.wwx-page .ww-tx .dt { align-self: flex-start; background: var(--c); color: #FFFFFF; border-radius: 4px; padding: 2px 6px; font-size: 8.2px; margin: 4px 0 7px; letter-spacing: 0.04em; }
+.wwx-page .ww-tx li { font-size: 10.6px; line-height: 1.34; padding-left: 12px; margin-bottom: 3.5px; }
+.wwx-page .ww-tx li::before { font-size: 9px; }
+
+/* ---- Fillable Timeline Organiser ---- */
+.ftx-inner { gap: 8px !important; }
+.ftx-page .fto-stack { margin-top: 0; justify-content: flex-start; gap: 7px; }
+.ftx-page .fto-band, .ftx-page .fto-stack.has-clock .fto-band { flex: 1 1 auto; display: flex; flex-direction: column; border-top: none; border: 1px solid var(--b); border-radius: 10px; padding: 0 10px 7px; background: #FFFFFF; }
+.ftx-page .fto-bh { margin: 0 -10px; padding: 5px 10px; background: var(--w); border-bottom: 1px solid var(--b); border-radius: 10px 10px 0 0; align-items: center; }
+.ftx-page .fto-dates { border-radius: 4px; padding: 3px 8px; font-size: 9.8px; }
+.ftx-page .fto-bh h2 { font-size: 15px; }
+.ftx-page .fto-chain { flex: 1 1 auto; margin-top: 7px; grid-template-columns: 1fr 20px 1fr 20px 1fr; }
+.ftx-page .fto-node, .ftx-page .fto-stack.has-clock .fto-node { border: 1px solid var(--b); border-top: 4px solid var(--c); border-radius: 0 0 8px 8px; background: linear-gradient(180deg, var(--w) 0%, #FFFFFF 38%); justify-content: flex-start; }
+.ftx-page .fto-node .fto-line, .ftx-page .fto-stack.has-clock .fto-node .fto-line { flex: 1 1 0; height: auto; min-height: 15px; max-height: 32px; }
+.ftx-page .fto-link-line { height: 20px; }
+.ftx-page .fto-stack.has-clock .fto-link-line { height: 17.5px; }
+.ftx-page .fto-arr { font-size: 0; }
+.ftx-page .fto-arr::before { content: ''; width: 18px; height: 18px; border-radius: 50%; background: var(--c); box-shadow: 0 1px 2px rgba(15,23,42,0.2); }
+.ftx-page .fto-arr { position: relative; }
+.ftx-page .fto-arr::after { content: ''; position: absolute; left: 50%; top: 50%; width: 5px; height: 5px; border-top: 2px solid #FFFFFF; border-right: 2px solid #FFFFFF; transform: translate(-65%, -50%) rotate(45deg); }
+.ftx-page .fto-link-lbl { color: color-mix(in srgb, var(--c) 85%, #0F172A); }
+.ftx-page .fto-wb, .ftx-page .fto-stack.has-clock .fto-wb { border-left: none; background: transparent; padding: 0; margin-top: 5px; display: flex; flex-wrap: wrap; gap: 3px 4px; align-items: center; }
+.ftx-page .fto-wb b { margin-right: 2px; color: var(--c); }
+.ftx-page .fto-wb .wb-item { display: inline-flex; align-items: center; background: var(--w); border: 1px solid var(--b); border-radius: 99px; padding: 1px 7px 1px 3px; font-size: 8.9px; color: #1E293B; }
+.ftx-page .fto-stack.has-clock .fto-wb .wb-item { font-size: 8.5px; padding: 1px 6px 1px 3px; }
+.ftx-page .fto-wb b { font-size: 8.2px !important; }
+.ftx-page .fto-wb .wb-sq { width: 10px; height: 10px; border-radius: 50%; border-color: var(--c); margin-right: 4px; }
+.ftx-page .fto-clock { margin-top: 0; border-top: none; padding: 9px 12px 10px; background: linear-gradient(125deg, #14233C 0%, #0D1B30 100%); border-left: 5px solid #E5B246; border-radius: 0 10px 10px 0; }
+.ftx-page .fto-clock-hdr b { color: #F6CF78; }
+.ftx-page .fto-clock-hdr span { color: #CBD5E1; }
+.ftx-page .fto-clk-bar { height: 24px; line-height: 24px; font-size: 9px; border-radius: 5px; }
+.ftx-page .fto-clk-cell { color: #E2E8F0; border-top-color: var(--c); }
+.ftx-page .fto-clk-cell b { color: #FFFFFF; }
+
+/* ---- Picture Credits & Rights Register ---- */
+.pvx-inner { gap: 8px !important; }
+.pvx-page .prov2-grid { margin-top: 0; min-height: 0; }
+.pvx-page .prov2-tbl th { background: linear-gradient(125deg, var(--navy) 0%, #0D1B30 100%); }
+.pvx-page .prov2-tbl td.pp { color: var(--navy); }
+.pvx-lic { display: inline-block; padding: 1px 5px; border-radius: 3px; font-weight: 800; font-size: 0.95em; color: #FFFFFF; background: #15803D; }
+.pvx-lic.cc0 { background: #0F766E; }
+.pvx-lic.ccby { background: #1D4ED8; }
+.pvx-lic.gis { background: #14233C; }
+.pvx-lic.crown { background: #7E22CE; }
+.pvx-lic.usgov { background: #B45309; }
+.pvx-note { flex: 0 0 auto; background: #FAF7F0; border: 1px solid #DFD5C0; border-left: 4px solid #C9932F; border-radius: 0 8px 8px 0; padding: 7px 11px; font-size: 8.2px; line-height: 1.42; color: #1E293B; }
+
+/* ---- Inside Back Cover (engine hs-ibc + Weimar wng-ibc) ---- */
+.hs-ibc-inner, .wng-ibc-inner { gap: 12px !important; }
+.hs-ibc-rems, .wng-ibc-rems { flex: 1 1 auto; display: grid !important; grid-template-columns: repeat(3, 1fr); gap: 0 !important; align-items: center; background: linear-gradient(125deg, #14233C 0%, #0D1B30 100%); border-left: 5px solid #E5B246; border-radius: 0 12px 12px 0; padding: 14px 16px; }
+.hs-ibc-rem, .wng-ibc-rem { background: transparent !important; border: none !important; border-left: 1px solid rgba(255,255,255,0.18) !important; border-radius: 0 !important; padding: 2px 14px !important; }
+.hs-ibc-rem:first-child, .wng-ibc-rem:first-child { border-left: none !important; padding-left: 2px !important; }
+.hs-ibc-rem b, .wng-ibc-rem b { color: #F6CF78 !important; font-size: 17px !important; line-height: 1.22; margin-bottom: 6px !important; }
+.hs-ibc-rem p, .wng-ibc-rem p { color: #E2E8F0 !important; font-size: 13px !important; line-height: 1.46 !important; }
+.hs-ibc-idx-card, .wng-ibc-idx-card { flex: 1 1 auto; display: flex; flex-direction: column; min-height: 0; }
+.hs-ibc-idx-grid, .wng-ibc-idx-grid { flex: 1 1 auto; grid-auto-rows: 1fr; }
+.hs-ibc-idx-grid > div, .wng-ibc-idx-grid > div { display: flex; flex-direction: column; justify-content: center; }
+.hs-ibc-idx-grid small, .wng-ibc-idx-grid small { font-size: 11px !important; }
+.hs-ibc-idx-hd, .wng-ibc-idx-hd { font-size: 10px !important; }
+.hs-ibc-idx-card, .wng-ibc-idx-card { background: #FFFFFF !important; border: 1px solid #E2E8F0 !important; border-top: none !important; border-radius: 10px !important; padding: 11px 13px !important; }
+.hs-ibc-idx-grid > div, .wng-ibc-idx-grid > div { background: #F8FAFC; border: 1px solid #E2E8F0 !important; border-left: 4px solid var(--kt1) !important; border-radius: 0 7px 7px 0; padding: 7px 10px !important; }
+.hs-ibc-idx-grid > div:nth-child(4n+2), .wng-ibc-idx-grid > div:nth-child(4n+2) { border-left-color: var(--kt2) !important; }
+.hs-ibc-idx-grid > div:nth-child(4n+3), .wng-ibc-idx-grid > div:nth-child(4n+3) { border-left-color: var(--kt3) !important; }
+.hs-ibc-idx-grid > div:nth-child(4n), .wng-ibc-idx-grid > div:nth-child(4n) { border-left-color: var(--gold) !important; }
+.hs-ibc-idx-grid .ix-top span, .wng-ibc-idx-grid .ix-top span { background: #14233C; color: #FFFFFF !important; border-radius: 99px; padding: 1.5px 8px; font-size: 9.4px !important; }
+.hs-ibc-idx-grid .ix-top b, .wng-ibc-idx-grid .ix-top b { font-size: 12.6px !important; }
+.cf-page .bk-stat-tile { background: linear-gradient(140deg, var(--c) 0%, color-mix(in srgb, var(--c) 70%, #0F172A) 100%) !important; border: none !important; border-radius: 10px !important; padding: 15px 8px !important; box-shadow: 0 1px 3px rgba(15,23,42,0.15); }
+.cf-page .bk-stat-tile b { color: #FFFFFF !important; font-size: 31px !important; }
+.cf-page .bk-stat-tile span { color: #FDE68A !important; font-weight: 700 !important; font-size: 9px !important; }
 `;
 
 // =========================================================================
@@ -3316,21 +3443,24 @@ async function renderWhosWhoSinglePage(pIdx, pgNo) {
     ? ''
     : await makeQrSvg(`https://historystep.co.uk/?unit=${encodeURIComponent(CFG.unitId)}&whoswho=${pIdx + 1}`, P.navy, `whoswho-${pIdx + 1}`);
   return `
-  <section class="page ${c.sideCls}" data-page="${pgNo}" data-kind="whos-who-${pIdx + 1}" style="--c:var(--gold);">
-    ${edgeStripHtml(P.gold)}
-    ${c.hdr}
-    <div class="page-body">
-      <div class="ww-head${wwQrSvg ? '' : ' no-qr'}">
-        <div>
-          <div class="kicker" style="--c:var(--gold);">${esc(CFG.whosWhoKicker || '16 Key Individuals Across 1945–1995')}</div>
-          <h1 class="h-serif" style="font-size:19px;margin-bottom:2px;">${esc(heading)}</h1>
-          <p style="font-size:9px;color:var(--muted);">Cover the bullet points beside each portrait to test yourself aloud${wwQrSvg ? ', or scan the audio QR to hear all 8 spoken bios' : ' before attempting Part 3 quizzes'}.</p>
-        </div>
-        ${wwQrSvg ? `<div class="ww-qr">${wwQrSvg}<span>AUDIO BIOS</span></div>` : ''}
+  <section class="page ${c.sideCls} cf-page wwx-page" data-page="${pgNo}" data-kind="whos-who-${pIdx + 1}" style="--c:${P.navy};">
+    <header class="vh" style="--c:${P.navy};">
+      <div class="vh-main">
+        <div class="vh-kt">${esc(CFG.whosWhoKicker || '16 Key Individuals Across 1945–1995')} &middot; Gallery ${pIdx + 1} of 2</div>
+        <h1>${esc(heading)}</h1>
+        <div class="vh-q">Cover the bullet points beside each portrait to test yourself aloud${wwQrSvg ? ', or scan the QR to hear all 8 spoken bios' : ' before attempting Part 3 quizzes'}.</div>
       </div>
-      <div class="ww-grid">${cards.join('')}</div>
+      <div class="vh-hub">
+        ${wwQrSvg ? `<div class="vh-qr"><div class="vh-qr-svg">${wwQrSvg}</div><span>AUDIO BIOS</span></div>` : `<div class="vh-num-pill"><b>8</b><span>KEY PEOPLE</span></div>`}
+      </div>
+    </header>
+    <div class="c-body-wrap">
+      ${edgeStripHtml(P.gold)}
+      <div class="c-inner wwx-inner">
+        <div class="ww-grid">${cards.join('')}</div>
+        ${c.ftr}
+      </div>
     </div>
-    ${c.ftr}
   </section>`;
 }
 
@@ -3539,9 +3669,9 @@ async function renderPart2FacingSpreads() {
             <div class="bline"></div>
             <div class="bl-conf">
               <b>Confidence:</b>
-              <span><span class="chk-sq" style="--c:${k.main};width:10px;height:10px;margin-right:2px;"></span>Shaky</span>
-              <span><span class="chk-sq" style="--c:${k.main};width:10px;height:10px;margin-right:2px;"></span>Nearly</span>
-              <span><span class="chk-sq" style="--c:${k.main};width:10px;height:10px;margin-right:2px;"></span>Locked!</span>
+              <span class="rag r"><i></i>Shaky</span>
+              <span class="rag a"><i></i>Nearly</span>
+              <span class="rag g"><i></i>Locked!</span>
             </div>
           </div>
 
@@ -3870,7 +4000,7 @@ function renderFillableTimelineOrganiserPages() {
 
       const wbHtml = r.wordBank
         .map((w) => `<span class="wb-item"><span class="wb-sq"></span>${esc(w)}</span>`)
-        .join('&nbsp;&middot; ');
+        .join(' ');
 
       return `
       <div class="fto-band" style="--c:${k.main};--w:${k.wash};--b:${k.border};">
@@ -3904,17 +4034,25 @@ function renderFillableTimelineOrganiserPages() {
       </div>` : '';
 
     return `
-    <section class="page ${c.sideCls}" data-page="${pgNo}" data-kind="knowledge-org">
-      ${edgeStripHtml(ak.main)}
-      ${c.hdr}
-      <div class="page-body">
-        <div class="kicker" style="--c:${ak.main};">${esc(spec.ktBadge)}</div>
-        <h1 class="h-serif" style="font-size:18.5px;margin-bottom:2px;">${esc(spec.heading)}</h1>
-        <p style="font-size:9.8px;color:var(--muted);margin-bottom:1px;">Fill each arrow-linked timeline row from memory first, ticking off exact terms in the Word Bank, then verify against the noted Part 1 pages.</p>
-        <div class="fto-stack${spec.hasExamClock ? ' has-clock' : ''}">${bandsHtml}</div>
-        ${clockHtml}
+    <section class="page ${c.sideCls} cf-page ftx-page" data-page="${pgNo}" data-kind="knowledge-org" style="--c:${ak.main};">
+      <header class="vh" style="--c:${ak.main};">
+        <div class="vh-main">
+          <div class="vh-kt">${esc(spec.ktBadge)}</div>
+          <h1>${esc(spec.heading)}</h1>
+          <div class="vh-q">Fill each arrow-linked row from memory, tick off the Word Bank, then check against the Part 1 pages.</div>
+        </div>
+        <div class="vh-hub">
+          <div class="vh-num-pill"><b>${idx + 1}/${L.orgCount}</b><span>ORGANISER</span></div>
+        </div>
+      </header>
+      <div class="c-body-wrap">
+        ${edgeStripHtml(ak.main)}
+        <div class="c-inner ftx-inner">
+          <div class="fto-stack${spec.hasExamClock ? ' has-clock' : ''}">${bandsHtml}</div>
+          ${clockHtml}
+          ${c.ftr}
+        </div>
       </div>
-      ${c.ftr}
     </section>`;
   });
 }
@@ -4030,27 +4168,35 @@ function renderPage78Provenance(verifiedImages) {
   const renderTbl = (slice) => `
     <table class="prov2-tbl${provCompactCls}">
       <thead><tr><th>Pg</th><th>Work / Original Map</th><th>Archive</th><th>Rights</th></tr></thead>
-      <tbody>${slice.map((r) => `<tr><td class="pp">${esc(r.pgStr)}</td><td><b>${esc(r.title)}</b></td><td>${esc(r.repo)}</td><td style="white-space:nowrap;">${esc(r.lic)}</td></tr>`).join('')}</tbody>
+      <tbody>${slice.map((r) => `<tr><td class="pp">${esc(r.pgStr)}</td><td><b>${esc(r.title)}</b></td><td>${esc(r.repo)}</td><td style="white-space:nowrap;"><span class="pvx-lic ${/GIS/i.test(r.lic) ? 'gis' : /CC0/i.test(r.lic) ? 'cc0' : /CC BY/i.test(r.lic) ? 'ccby' : /Crown|OGL/i.test(r.lic) ? 'crown' : /US Gov/i.test(r.lic) ? 'usgov' : 'pd'}">${esc(r.lic)}</span></td></tr>`).join('')}</tbody>
     </table>`;
 
   const c = runningChrome(L.provPg, '<b>Commercial Picture Credits &amp; Provenance</b>', `${verifiedImages.length} Verified Assets`);
   return `
-  <section class="page ${c.sideCls}" data-page="${L.provPg}" data-kind="provenance">
-    ${edgeStripHtml(P.navy)}
-    ${c.hdr}
-    <div class="page-body">
-      <div class="kicker" style="--c:var(--kt1);">100% Genuine Archives &amp; Original HistoryStep Cartography</div>
-      <h1 class="h-serif" style="font-size:17.5px;margin-bottom:2px;">Picture Credits &amp; Rights Register</h1>
-      <p style="font-size:8.1px;color:var(--muted);margin-bottom:5px;">All ${verifiedImages.length} unique images and maps below are commercially cleared for worldwide print (zero AI artwork, zero NC/ND, zero ShareAlike, zero external raster maps).</p>
+  <section class="page ${c.sideCls} cf-page pvx-page" data-page="${L.provPg}" data-kind="provenance" style="--c:${P.navy};">
+    <header class="vh" style="--c:${P.navy};">
+      <div class="vh-main">
+        <div class="vh-kt">100% Genuine Archives &amp; Original HistoryStep Cartography</div>
+        <h1>Picture Credits &amp; Rights Register</h1>
+        <div class="vh-q">Every image and map is cleared for worldwide print &mdash; zero AI artwork, zero NC/ND, zero ShareAlike, zero external raster maps.</div>
+      </div>
+      <div class="vh-hub">
+        <div class="vh-num-pill"><b>${verifiedImages.length}</b><span>VERIFIED ASSETS</span></div>
+      </div>
+    </header>
+    <div class="c-body-wrap">
+      ${edgeStripHtml(P.navy)}
+      <div class="c-inner pvx-inner">
       <div class="prov2-grid">
         ${renderTbl(rowsData.slice(0, mid))}
         ${renderTbl(rowsData.slice(mid))}
       </div>
-      <div class="impartial-bar" style="margin-top:auto;font-size:7.9px;padding:8px 11px;">
+      <div class="pvx-note">
         ${CFG.provLegalNote || '<b>Cartographic &amp; Legal Note:</b> All 7 interleaved full-page maps (pp. 8, 11, 13, 17, 22, 25, 28) are original HistoryStep vector plates generated from Natural Earth public-domain coastlines. 2D faithful archival scans are verified under <i>THJ Systems Ltd v Sheridan</i> [2023] EWCA Civ 1354 &amp; applicable UK/US public-domain terms. Some historical CC BY 4.0 plates are resized/cropped in the Who&rsquo;s Who gallery; complete accession IDs &amp; URLs are held in HistoryStep&rsquo;s digital rights register at <b>historystep.co.uk</b>.'}
       </div>
+      ${c.ftr}
+      </div>
     </div>
-    ${c.ftr}
   </section>`;
 }
 
