@@ -12,9 +12,51 @@
  * - Uses Modern Web Guidance native `<dialog>` (showModal, :modal/::backdrop scroll containment).
  */
 
-import { getCanonicalUnitTitle } from '../data/unit_titles.js';
+import {
+  UNIT_TITLE_REGISTRY,
+  getCanonicalUnitTitle,
+  resolveCanonicalUnitId,
+} from '../data/unit_titles.js';
 import { isUnitAllowedForSchool } from './school_config.js';
 import { syncBookmarkIntoHwRoster } from './teacher_roster_sync.js';
+
+const UNIT_STAGE_GROUPS = Object.freeze([
+  { key: 'ks1', groupLabel: 'Key Stage 1 (Ages 5–7)', badge: 'KS1' },
+  { key: 'ks2', groupLabel: 'Key Stage 2 (Ages 7–11)', badge: 'KS2' },
+  { key: 'ks3', groupLabel: 'Key Stage 3 (Ages 11–14)', badge: 'KS3' },
+  { key: 'gcse', groupLabel: 'Key Stage 4 · Edexcel GCSE (1HI0)', badge: 'KS4 (Edexcel GCSE)' },
+  { key: 'aqa-gcse', groupLabel: 'Key Stage 4 · AQA GCSE (8145)', badge: 'KS4 (AQA GCSE)' },
+  { key: 'ocr-ancient', groupLabel: 'Key Stage 4 · OCR Ancient History (J198)', badge: 'KS4 (OCR GCSE)' },
+  { key: 'cie-igcse', groupLabel: 'Key Stage 4 · Cambridge IGCSE (0470/0977)', badge: 'KS4 (Cambridge IGCSE)' },
+  { key: 'edexcel-igcse', groupLabel: 'Key Stage 4 · Edexcel IGCSE (4HI1)', badge: 'KS4 (Edexcel IGCSE)' },
+]);
+
+const UNIT_STAGE_META_BY_KEY = new Map(UNIT_STAGE_GROUPS.map((g) => [g.key, g]));
+
+function resolveUnitStageKey(unitId, unitData = null) {
+  const canon = resolveCanonicalUnitId(unitId);
+  const reg = UNIT_TITLE_REGISTRY[canon];
+  if (reg?.stage && UNIT_STAGE_META_BY_KEY.has(reg.stage)) {
+    return reg.stage;
+  }
+  const lowId = String(canon || '').toLowerCase();
+  const rawStage = String(unitData?.stage || '').toLowerCase();
+  const rawLevel = String(unitData?.level || '').toUpperCase();
+  if (UNIT_STAGE_META_BY_KEY.has(rawStage)) return rawStage;
+  if (lowId.startsWith('ks1_') || rawLevel === 'KS1') return 'ks1';
+  if (lowId.startsWith('ks2_') || rawLevel === 'KS2') return 'ks2';
+  if (lowId.startsWith('aqa_')) return 'aqa-gcse';
+  if (lowId.startsWith('ocr_')) return 'ocr-ancient';
+  if (lowId.startsWith('cie_')) return 'cie-igcse';
+  if (lowId.startsWith('igcse_edexcel_')) return 'edexcel-igcse';
+  if (rawLevel === 'GCSE') return 'gcse';
+  return 'ks3';
+}
+
+function getUnitStageMeta(unitId, unitData = null) {
+  const key = resolveUnitStageKey(unitId, unitData);
+  return UNIT_STAGE_META_BY_KEY.get(key) || UNIT_STAGE_META_BY_KEY.get('ks3');
+}
 
 export const TEACHER_CLASSES_STORAGE_KEY = 'hh_teacher_class_bookmarks_v1';
 export const TEACHER_TIMETABLE_STORAGE_KEY = 'hh_teacher_timetable_v1';
@@ -528,7 +570,7 @@ export function ensureTeacherClassesStyles() {
       font-family: 'Inter', system-ui, -apple-system, sans-serif;
     }
     dialog.hh-pin-class-dialog {
-      width: min(460px, calc(100vw - 24px));
+      width: min(520px, calc(100vw - 24px));
     }
     dialog.hh-timetable-dialog {
       width: min(880px, calc(100vw - 24px));
@@ -611,16 +653,24 @@ export function ensureTeacherClassesStyles() {
     .hh-pcd-select {
       font-family: inherit;
       font-size: 0.9rem;
-      padding: 8px 10px;
+      padding: 9px 11px;
       border: 1.5px solid #cbd5e1;
       border-radius: 8px;
       background: #ffffff;
       color: #0f172a;
       width: 100%;
       box-sizing: border-box;
+      text-overflow: ellipsis;
     }
-    .hh-pcd-input:focus,
-    .hh-pcd-select:focus {
+    @media (pointer: coarse), (max-width: 768px) {
+      .hh-pcd-input,
+      .hh-pcd-select {
+        font-size: 1rem;
+        min-height: 44px;
+      }
+    }
+    .hh-pcd-input:focus-visible,
+    .hh-pcd-select:focus-visible {
       outline: 2px solid #2563eb;
       outline-offset: 1px;
       border-color: #2563eb;
@@ -875,15 +925,18 @@ function buildStripInnerHTML() {
     if (scheduled.length > 0) {
       contentHtml = `<div class="hh-tc-chips">${scheduled
         .map(
-          ({ periodNum, bookmark: b }) => `
+          ({ periodNum, bookmark: b }) => {
+            const stageBadge = getUnitStageMeta(b.unitId).badge;
+            return `
         <span class="hh-tc-chip-group">
-          <button type="button" class="hh-tc-chip-jump" data-tc-jump-unit="${escHtml(b.unitId)}" data-tc-jump-idx="${Number(b.lessonIndex) || 0}" title="Period ${periodNum}: Jump straight to ${escHtml(b.unitTitle)} (${escHtml(b.lessonLabel)})">
+          <button type="button" class="hh-tc-chip-jump" data-tc-jump-unit="${escHtml(b.unitId)}" data-tc-jump-idx="${Number(b.lessonIndex) || 0}" title="Period ${periodNum}: Jump straight to ${escHtml(stageBadge)} &middot; ${escHtml(b.unitTitle)} (${escHtml(b.lessonLabel)})">
             <span class="hh-tc-period">P${periodNum}</span>
             <span class="hh-tc-code">${escHtml(b.classCode)}</span>
             <span>${escHtml(b.unitTitle)}</span>
             <span class="hh-tc-lesson">${escHtml(b.lessonLabel)}</span>
           </button>
-        </span>`,
+        </span>`;
+          },
         )
         .join('')}</div>`;
     } else {
@@ -892,9 +945,11 @@ function buildStripInnerHTML() {
   } else {
     const chipsHtml = bookmarks
       .map(
-        (b) => `
+        (b) => {
+          const stageBadge = getUnitStageMeta(b.unitId).badge;
+          return `
         <span class="hh-tc-chip-group" data-tc-id="${escHtml(b.id)}">
-          <button type="button" class="hh-tc-chip-jump" data-tc-jump-unit="${escHtml(b.unitId)}" data-tc-jump-idx="${Number(b.lessonIndex) || 0}" title="Jump straight to ${escHtml(b.unitTitle)} (${escHtml(b.lessonLabel)})">
+          <button type="button" class="hh-tc-chip-jump" data-tc-jump-unit="${escHtml(b.unitId)}" data-tc-jump-idx="${Number(b.lessonIndex) || 0}" title="Jump straight to ${escHtml(stageBadge)} &middot; ${escHtml(b.unitTitle)} (${escHtml(b.lessonLabel)})">
             <span class="hh-tc-code">${escHtml(b.classCode)}</span>
             <span>${escHtml(b.unitTitle)}</span>
             <span class="hh-tc-lesson">${escHtml(b.lessonLabel)}</span>
@@ -902,7 +957,8 @@ function buildStripInnerHTML() {
           <button type="button" class="hh-tc-chip-del" data-tc-del="${escHtml(b.id)}" title="Remove ${escHtml(b.classCode)}" aria-label="Remove ${escHtml(b.classCode)}">
             <i class="fa-solid fa-xmark" aria-hidden="true"></i>
           </button>
-        </span>`,
+        </span>`;
+        },
       )
       .join('');
 
@@ -1009,20 +1065,95 @@ export function refreshTeacherClassesStrip() {
 
 function getAvailableUnitsList() {
   if (typeof window === 'undefined' || !window.db) return [];
+  const stageOrder = new Map(UNIT_STAGE_GROUPS.map((g, i) => [g.key, i]));
   return Object.keys(window.db)
-    .filter((k) => isUnitAllowedForSchool(k))
+    .filter((k) => {
+      if (!isUnitAllowedForSchool(k)) return false;
+      const raw = window.db[k];
+      if (!raw || typeof raw !== 'object') return false;
+      const u = raw.data || raw;
+      const canon = resolveCanonicalUnitId(k);
+      if (UNIT_TITLE_REGISTRY[canon]) return true;
+      return (
+        (Array.isArray(u.lessons) && u.lessons.length > 0) ||
+        (Array.isArray(u.subtopics) && u.subtopics.length > 0)
+      );
+    })
     .map((k) => {
       const raw = window.db[k] || {};
       const u = raw.data || raw;
       const lessons = Array.isArray(u.lessons) ? u.lessons : Array.isArray(u.subtopics) ? u.subtopics : [];
+      const title = shortUnitLabel(k, u.title || k);
+      const stageMeta = getUnitStageMeta(k, u);
       return {
         id: k,
-        title: shortUnitLabel(k, u.title || k),
+        title,
+        stageKey: stageMeta.key,
+        stageGroupLabel: stageMeta.groupLabel,
+        stageBadge: stageMeta.badge,
+        optionLabel: `${stageMeta.badge} · ${title}`,
         lessonCount: lessons.length || 6,
         lessons,
       };
     })
-    .sort((a, b) => a.title.localeCompare(b.title));
+    .sort((a, b) => {
+      const sa = stageOrder.get(a.stageKey) ?? 99;
+      const sb = stageOrder.get(b.stageKey) ?? 99;
+      if (sa !== sb) return sa - sb;
+      return a.title.localeCompare(b.title);
+    });
+}
+
+function resolveDefaultUnitId(unitsList) {
+  if (!Array.isArray(unitsList) || unitsList.length === 0) return '';
+  if (typeof window !== 'undefined' && window.currentUnitId) {
+    const activeMatch = unitsList.find((u) => u.id === window.currentUnitId);
+    if (activeMatch) return activeMatch.id;
+  }
+  try {
+    const dashFilter = String(localStorage.getItem('hh_dash_filter_v1') || '').trim().toLowerCase();
+    const filterToStage = {
+      ks1: 'ks1',
+      ks2: 'ks2',
+      primary: 'ks2',
+      ks3: 'ks3',
+      'ks3-early': 'ks3',
+      'ks3-empire': 'ks3',
+      'ks3-modern': 'ks3',
+      gcse: 'gcse',
+      'gcse-all': 'gcse',
+      'aqa-gcse': 'aqa-gcse',
+      'ocr-ancient': 'ocr-ancient',
+      'cie-igcse': 'cie-igcse',
+      'igcse-edexcel': 'edexcel-igcse',
+    };
+    const targetStage = filterToStage[dashFilter];
+    if (targetStage) {
+      const stageMatch = unitsList.find((u) => u.stageKey === targetStage);
+      if (stageMatch) return stageMatch.id;
+    }
+  } catch {}
+  return unitsList[0].id;
+}
+
+function buildGroupedUnitOptionsHtml(unitsList, selectedId = '') {
+  const buckets = new Map(UNIT_STAGE_GROUPS.map((g) => [g.key, []]));
+  unitsList.forEach((u) => {
+    const list = buckets.get(u.stageKey) || buckets.get('ks3');
+    list.push(u);
+  });
+  return UNIT_STAGE_GROUPS.map((g) => {
+    const items = buckets.get(g.key) || [];
+    if (items.length === 0) return '';
+    return `<optgroup label="${escHtml(g.groupLabel)}">
+      ${items
+        .map(
+          (u) =>
+            `<option value="${escHtml(u.id)}"${u.id === selectedId ? ' selected' : ''}>${escHtml(u.optionLabel)}</option>`,
+        )
+        .join('')}
+    </optgroup>`;
+  }).join('');
 }
 
 export function openTeacherTimetableDialog() {
@@ -1278,6 +1409,8 @@ function openClassDialog({
   const isPinLesson = mode === 'pin_lesson' && Boolean(fixedUnitId);
   const existingBookmarks = getTeacherClassBookmarks();
   const unitsList = isPinLesson ? [] : getAvailableUnitsList();
+  const defaultUnitId = isPinLesson ? fixedUnitId : resolveDefaultUnitId(unitsList);
+  const fixedStageBadge = isPinLesson ? getUnitStageMeta(fixedUnitId).badge : '';
 
   const dialog = document.createElement('dialog');
   dialog.id = 'hh-pin-class-dialog';
@@ -1287,17 +1420,17 @@ function openClassDialog({
   const unitSelectHtml = !isPinLesson
     ? `<div class="hh-pcd-field">
          <label for="hh-pcd-unit">Course / Unit</label>
-         <select id="hh-pcd-unit" class="hh-pcd-select">
-           ${unitsList.map((u) => `<option value="${escHtml(u.id)}">${escHtml(u.title)}</option>`).join('')}
+         <select id="hh-pcd-unit" name="unitId" class="hh-pcd-select">
+           ${buildGroupedUnitOptionsHtml(unitsList, defaultUnitId)}
          </select>
        </div>
        <div class="hh-pcd-field">
          <label for="hh-pcd-lesson">Lesson Number</label>
-         <select id="hh-pcd-lesson" class="hh-pcd-select"></select>
+         <select id="hh-pcd-lesson" name="lessonIndex" class="hh-pcd-select"></select>
        </div>`
     : `<div class="hh-pcd-context">
          <i class="fa-solid fa-bookmark" style="margin-right:6px;" aria-hidden="true"></i>
-         ${escHtml(shortUnitLabel(fixedUnitId, fixedUnitTitle))} &middot; Lesson ${fixedLessonIndex + 1}${fixedLessonTitle ? `: ${escHtml(fixedLessonTitle)}` : ''}
+         ${escHtml(fixedStageBadge)} &middot; ${escHtml(shortUnitLabel(fixedUnitId, fixedUnitTitle))} &middot; Lesson ${fixedLessonIndex + 1}${fixedLessonTitle ? `: ${escHtml(fixedLessonTitle)}` : ''}
        </div>`;
 
   const quickUpdateHtml =
@@ -1323,13 +1456,13 @@ function openClassDialog({
       </h1>
       <button type="button" class="hh-pcd-close" data-pcd-close="1" aria-label="Close">Esc</button>
     </div>
-    <form class="hh-pcd-body" id="hh-pcd-form">
+    <form class="hh-pcd-body" id="hh-pcd-form" aria-labelledby="hh-pin-class-heading">
       ${unitSelectHtml}
       ${quickUpdateHtml}
       <div class="hh-pcd-field">
         <label for="hh-pcd-code">${isPinLesson && existingBookmarks.length > 0 ? 'Or Pin a New Class Code' : 'Class Code'}</label>
-        <input id="hh-pcd-code" class="hh-pcd-input" type="text" maxlength="16" autocomplete="off" placeholder="e.g. 9A, 11C, Y4 Oak" autofocus required />
-        <span class="hh-pcd-note">Saved on this device only (zero server storage). Use class codes only &mdash; never pupil names.</span>
+        <input id="hh-pcd-code" name="classCode" class="hh-pcd-input" type="text" maxlength="16" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="done" aria-describedby="hh-pcd-code-note" placeholder="e.g. 9A, 11C, Y4 Oak" autofocus required />
+        <span id="hh-pcd-code-note" class="hh-pcd-note">Saved on this device only (zero server storage). Use class codes only &mdash; never pupil names.</span>
       </div>
       <div class="hh-pcd-actions">
         <button type="button" class="hh-pcd-btn-cancel" data-pcd-close="1">Cancel</button>
