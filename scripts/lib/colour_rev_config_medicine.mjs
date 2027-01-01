@@ -1860,8 +1860,8 @@ export const MEDICINE_COLOUR_CONFIG = {
   fileBase: 'HistoryStep-Medicine-Colour-Active-Recall-KDP',
   coverCropBox: [0.015, 0.018, 0.970, 0.945],
   uploadPrices: [
-    [10.99, ''],
-    [11.99, ' *(Recommended — £2.88 net)*'],
+    [10.99, ' *(Recommended Launch — £2.28 net)*'],
+    [11.99, ' *(Post-25 Reviews Peak — £2.88 net)*'],
     [12.99, ''],
   ],
 
@@ -1869,22 +1869,24 @@ export const MEDICINE_COLOUR_CONFIG = {
   spineText: 'HISTORYSTEP · MEDICINE IN BRITAIN (c1250–PRESENT) · 1HI0/11',
   spineFontPt: 7.5,
 
-  // Combined Title + ": " + Subtitle = 63 + 2 + 74 = 139 chars (strictly <= 148 char desktop-safe target!)
-  title: 'Medicine in Britain: Visual Revision Guide & Active Recall Book',
+  // Combined Title + ": " + Subtitle = 72 + 2 + 67 = 141 chars (strictly <= 148!)
+  title: 'Edexcel GCSE History: Medicine in Britain c1250–present Guide & Workbook',
   coverTitle: 'Medicine in Britain',
   coverYears: 'c1250–present',
-  subtitle: 'For Edexcel GCSE Paper 1 (1HI0/11): c1250–present — Notes, Recall & Models',
+  subtitle: 'Paper 1 (1HI0/11): Colour Notes, Recall, Mock Exam & Grade 9 Models',
   seriesName: 'HistoryStep GCSE Visual Revision & Active Recall Series',
   boardPill: 'For Edexcel GCSE · Paper 1 (1HI0/11)',
   boardEyebrow: 'Independent GCSE History Visual Revision & Active Recall Book · For Edexcel 1HI0/11 (2026+)',
   coverStrap: 'VISUAL REVISION, ACTIVE RECALL & PAPER 1 MODELS',
   coverImage: 'images/med_banner_kt3_3_scutari_ward.jpg',
+  coverBrighten: true,
+  coverPhotoPos: 'centre',
   frontCoverCaption: 'William Simpson — Ward at Scutari Hospital, Crimean War (1856)',
 
   // Option 1 Midnight Authority Retail Cover (Deep Clinical Sapphire #1E3A8A — distinct from Teal CME & Crimson CW!)
   coverBoardBar: 'For Edexcel GCSE (9–1) History',
-  coverExamPill: '2026+ Exams',
-  coverTypeBadge: 'Full-Colour Revision Guide & Exam Models',
+  coverExamPill: 'Paper 1 · 1HI0/11',
+  coverTypeBadge: 'All-in-One Colour Guide · Recall · Models',
   stepAccents: ['#93C5FD', '#F6CF78', '#5EEAD4'],
   coverSteps: [
     ['1. Revise', '27 Topics · 7 Visuals · Atlas'],
@@ -2211,13 +2213,13 @@ export const MEDICINE_COLOUR_CONFIG = {
   },
 
   kdpKeywords: [
-    'edexcel gcse history medicine colour guide',
-    'medicine in britain c1250 present revision',
-    'edexcel 1hi0 11 paper 1 mock exam model answers',
-    'western front 1914 18 gcse revision guide',
-    'gcse history active recall workbook with audio',
-    'year 10 year 11 edexcel paper 1 study guide',
-    'gcse history revision guide 2027 2028 exams',
+    'western front 1914 18 blurting exam practice',
+    'edexcel option 11 trenches surgery public health',
+    'paper 1 past papers practice mocks answers',
+    'knowledge organiser timeline flashcards archive',
+    'year 10 year 11 grade 8 grade 9 model essays',
+    'colour study guide audio podcasts parent check',
+    '9-1 specification 2026 2027 2028 summer exams',
   ],
 
   titleOverrides: {
@@ -4672,18 +4674,21 @@ section.page[data-page="118"] .wm-call p { font-size: 10.25px; line-height: 1.39
     },
   ],
 
-  // Back cover Look Inside miniatures (promoted Rotated Western Front Atlas on p. 33!)
-  lookInsidePages: { v1: 6, map: 33, blurt: 45 },
-  lookInsideLabels: ['Full-Colour Topic Page', 'Rotated Western Front Atlas', 'Write-In Recall Sheet'],
+  // Back cover Look Inside miniatures (promoted Upright Western Front Atlas + Grade 8-9 Model Answer!)
+  lookInsidePages: { v1: 6, map: 33, blurt: 112 },
+  lookInsideRotateMap: true,
+  lookInsideLabels: ['Full-Colour Topic Page', 'Western Front Atlas Map', 'Grade 8–9 Model Answer'],
 
   amazonDescriptionHtml: `<p><b>Stop passive highlighting &mdash; turn every 10-minute revision session into active exam recall.</b></p>
-<p>Designed in one calm, structured study flow inside a <b>128-page full-colour 8.5 &times; 11 in paperback</b>, this HistoryStep guide pairs clear visual notes with a <b>90&deg;-rotated full-page Western Front &amp; Ypres Atlas</b>, <b>7 bespoke visual comparison &amp; flowchart guides</b>, <b>27 facing Active Recall spreads</b>, <b>80 quick-fire retrieval questions</b> with a compact 2-page Answer Key, a <b>complete Paper 1 Mock Exam Paper (with Western Front Sources A &amp; B) plus 7 colour-annotated Grade 8&ndash;9 model answers</b>, a <b>5-page Fillable Visual Knowledge Organiser Timeline</b>, and a Q2(b) Archive &amp; 7 Factors cheat-sheet.</p>
+<p><b>All-in-One Value:</b> Replaces a separate revision guide, write-in active recall workbook, mock exam paper, and audio app in one book &mdash; no need to buy two or three separate guides.</p>
+<p>Designed in one calm, structured study flow inside a <b>128-page full-colour 8.5 &times; 11 in paperback</b>, this HistoryStep guide pairs clear visual notes with a <b>giant full-page Western Front &amp; Ypres Atlas map</b>, <b>7 bespoke visual comparison &amp; flowchart guides</b>, <b>27 facing Active Recall spreads</b>, <b>80 quick-fire retrieval questions</b> with a compact 2-page Answer Key, a <b>complete Paper 1 Mock Exam Paper (with Western Front Sources A &amp; B) plus 7 colour-annotated Grade 8&ndash;9 model answers</b>, a <b>5-page Fillable Visual Knowledge Organiser Timeline</b>, and a Q2(b) Archive &amp; 7 Factors cheat-sheet.</p>
 <ul>
-  <li><b>Full-Colour Visual Notes, 7 Visual Focuses &amp; Rotated Atlas (pp. 6&ndash;43):</b> <b>27 structured topic pages</b> (Medieval to Modern Britain + Western Front 1914&ndash;18), <b>7 bespoke visual guides</b> (Four Humours Wheel, 1349 vs 1665 Plague Diptych, John Snow&rsquo;s 1854 Spot Map &amp; Bazalgette Cutaway, Surgical Breakthrough Flowchart, Penicillin Chain, 775-Year Matrix &amp; Evacuation Blueprint), a <b>90&deg;-rotated full-page Western Front &amp; Ypres Atlas</b> (p. 33), 16 key laws &amp; 16 colour portraits.</li>
+  <li><b>Full-Colour Visual Notes, 7 Visual Focuses &amp; Giant Atlas Map (pp. 6&ndash;43):</b> <b>27 structured topic pages</b> (Medieval to Modern Britain + Western Front 1914&ndash;18), <b>7 bespoke visual guides</b> (Four Humours Wheel, 1349 vs 1665 Plague Diptych, John Snow&rsquo;s 1854 Spot Map &amp; Bazalgette Cutaway, Surgical Breakthrough Flowchart, Penicillin Chain, 775-Year Matrix &amp; Evacuation Blueprint), a <b>giant full-page Western Front &amp; Ypres Atlas map</b> (p. 33, turn sideways for uncluttered geography), 16 key laws &amp; 16 colour portraits.</li>
   <li><b>27 Facing Active Recall Spreads + 5-Minute Parent Check (pp. 44&ndash;97):</b> Every left-hand <b>1-Min Recall Key</b> sits directly opposite a spacious right-hand <b>8.5&nbsp;mm write-in Recall Sheet</b>. Parents with zero History background can hold the left key while their teenager recalls aloud, then green-pen gaps immediately.</li>
   <li><b>Built-In Paper 1 Mock Exam, 7 Colour-Annotated Models &amp; 80-Q Quiz (pp. 98&ndash;125):</b> 80 quick-fire questions with a bolded 2-page Answer Key, a Paper 1 Quick-Map, a full <b>Paper 1 Mock Exam Paper</b> embedding Western Front Sources A &amp; B directly on the page, <b>7 colour-annotated Grade 8&ndash;9 model answers</b> (Q1a/b, Q2a, Q2b, Q3, Q4 &amp; facing 16+4 SPaG spreads for Q5 and Q6), a <b>5-page Fillable Visual Timeline &amp; 80-Minute Exam Clock</b>, plus the Q2(b) Archive &amp; 7 Factors cheat-sheet.</li>
   <li><b>Included British Two-Voice Studio Audio &amp; Online Companion:</b> Scan inside the book with any phone camera for calm two-voice topic recaps, guided museum source audio tours, interactive 5-ring mind maps &amp; extra practice &mdash; no app, no login, no subscription.</li>
 </ul>
+<p><b>Studying other Edexcel GCSE History units?</b> Also in the HistoryStep Full-Colour Series: Weimar &amp; Nazi Germany (Paper 3), The Cold War (Paper 2), and Conflict in the Middle East (Paper 2).</p>
 <p><b>Independent study guide aligned to Edexcel GCSE (9&ndash;1) History, Paper 1 Option 11 (1HI0/11, c1250&ndash;present);</b> not endorsed by, sponsored by, or affiliated with Pearson Education Ltd. <b>Genuine museum photographs and crisp custom historical maps (zero AI artwork).</b></p>`,
 
   // Back matter (pp. 126–128)

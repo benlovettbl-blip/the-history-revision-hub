@@ -1489,24 +1489,27 @@ export const WEIMAR_COLOUR_CONFIG = {
   recallDatesLabel: '3 MUST-KNOW FIGURES & FACTS FROM THIS TOPIC',
   p79RoutineMidHighlight: 'No peeking at the left page!',
   quizScoreHalfRight: ({ displayBadge, qStartNum, qEndNum }) => `Q${Math.max(1, qStartNum - 10)}–${qEndNum} · ${displayBadge} Score ___/20`,
-  lookInsidePages: { v1: 6, map: 9, blurt: 35 },
-  lookInsideLabels: ['Full-Colour Topic Page', '1919–23 Giant Atlas Map', 'Active Recall Sheet'],
+  lookInsidePages: { v1: 6, map: 9, blurt: 82 },
+  lookInsideRotateMap: true,
+  lookInsideLabels: ['Full-Colour Topic Page', '1919–23 Giant Atlas Map', 'Grade 8–9 Model Answer'],
   previewShotPages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 20, 23, 25, 27, 28, 29, 30, 31, 32, 33, 34, 35, 66, 74, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 89, 90, 91, 92],
 
-  // Combined Title + ": " + Subtitle = 63 + 2 + 73 = 138 chars (strictly <= 148!)
-  title: 'Weimar & Nazi Germany: Visual Revision Guide & Active Recall Book',
+  // Combined Title + ": " + Subtitle = 68 + 2 + 74 = 144 chars (strictly <= 148!)
+  title: 'Edexcel GCSE History: Weimar & Nazi Germany 1918–39 Guide & Workbook',
   coverTitle: 'Weimar & Nazi Germany',
   coverYears: '1918–1939',
-  subtitle: 'For Edexcel GCSE Paper 3 (1HI0/31): 1918–39 — Colour Notes, Recall & Models',
+  subtitle: 'Paper 3 (1HI0/31): Colour Notes, Active Recall, Mock Exam & Grade 9 Models',
   seriesName: 'HistoryStep GCSE Visual Revision & Active Recall Series',
   boardPill: 'For Edexcel GCSE · Paper 3 (1HI0/31)',
   boardEyebrow: 'Independent GCSE History Visual Revision & Active Recall Book · For Edexcel 1HI0/31 (2026+)',
   coverStrap: 'VISUAL REVISION, ACTIVE RECALL & PAPER 3 MODELS',
   coverImage: 'images/weimar_nazi_germany/kdp_cover_reichstag_proclamation_1918.jpg',
+  coverBrighten: true,
+  coverPhotoPos: 'centre',
   frontCoverCaption: 'Crowds outside the Reichstag, Berlin (9 November 1918)',
   coverBoardBar: 'For Edexcel GCSE (9–1) History',
-  coverExamPill: '2026+ Exams',
-  coverTypeBadge: 'Full-Colour Revision Guide & Exam Models',
+  coverExamPill: 'Paper 3 · 1HI0/31',
+  coverTypeBadge: 'All-in-One Colour Guide · Recall · Models',
   coverSteps: [
     ['1. Revise', 'Colour Notes & 3 Giant Maps'],
     ['2. Recall', '16 Write-In Recall Spreads'],
@@ -1566,36 +1569,38 @@ export const WEIMAR_COLOUR_CONFIG = {
   ],
 
   kdpKeywords: [
-    'edexcel gcse history weimar nazi germany 1918 39',
-    'edexcel 1hi0 paper 3 option 31 revision guide',
-    'weimar nazi germany active recall mock exam',
-    'gcse history grade 9 model answers paper 3',
-    'edexcel paper 3 interpretations source utility',
-    'year 10 year 11 weimar germany colour audio',
-    'gcse history revision guide 2027 2028 exams',
+    'blurting active recall exam practice questions',
+    'edexcel option 31 interpretations source utility',
+    'paper 3 past papers practice mocks answers',
+    'knowledge organiser timeline key terms flashcards',
+    'year 10 year 11 grade 8 grade 9 model essays',
+    'colour study guide audio podcasts parent check',
+    '9-1 specification 2026 2027 2028 summer exams',
   ],
   uploadPrices: [
-    [9.99, ''],
-    [10.99, ' *(Recommended — £3.26 net)*'],
+    [9.99, ' *(Recommended Launch — £2.66 net)*'],
+    [10.99, ' *(Post-25 Reviews Peak — £3.26 net)*'],
     [11.99, ''],
   ],
   amazonDescriptionHtml: `<p><b>Stop passive highlighting &mdash; turn every 10-minute revision session into active exam recall.</b></p>
-<p>Designed in one calm, structured study flow inside a <b>92-page full-colour 8.5 &times; 11 in paperback</b>, this HistoryStep guide pairs clear visual notes with <b>3 rotated full-page GIS maps</b>, <b>16 facing Active Recall spreads</b>, <b>80 quick-fire retrieval questions</b> with a compact 2-page Answer Key, a <b>complete Paper 3 Mock Exam Paper plus 7 colour-annotated Grade 8&ndash;9 model answers</b>, and a <b>4-page Fillable Visual Knowledge Organiser Timeline</b>.</p>
+<p><b>All-in-One Value:</b> Replaces a separate revision guide, write-in active recall workbook, mock exam paper, and audio app in one book &mdash; no need to buy two or three separate guides.</p>
+<p>Designed in one calm, structured study flow inside a <b>92-page full-colour 8.5 &times; 11 in paperback</b>, this HistoryStep guide pairs clear visual notes with <b>3 giant full-page historical atlas maps</b>, <b>16 facing Active Recall spreads</b>, <b>80 quick-fire retrieval questions</b> with a compact 2-page Answer Key, a <b>complete Paper 3 Mock Exam Paper plus 7 colour-annotated Grade 8&ndash;9 model answers</b>, and a <b>4-page Fillable Visual Knowledge Organiser Timeline</b>.</p>
 <ul>
-  <li><b>Full-Colour Visual Notes &amp; 3 Rotated GIS Maps (pp. 6&ndash;33):</b> 16 structured topic pages covering 1918&ndash;39, <b>3 rotated full-page historical maps</b> placed right beside their notes, 4 Visual Focus pages, Election Data, Treaties, German Terms (including the June 2026 Issue 6 Erratum) &amp; 16 colour portraits.</li>
+  <li><b>Full-Colour Visual Notes &amp; 3 Giant Atlas Maps (pp. 6&ndash;33):</b> 16 structured topic pages covering 1918&ndash;39, <b>3 giant full-page historical atlas maps</b> placed right beside their notes (turn sideways for uncluttered geography), 4 Visual Focus pages, Election Data, Treaties, German Terms (updated to the current Edexcel 1HI0/31 specification) &amp; 16 colour portraits.</li>
   <li><b>16 Facing Active Recall Spreads + 5-Minute Parent Check (pp. 34&ndash;65):</b> Every left-hand <b>1-Min Recall Key</b> sits directly opposite a spacious right-hand <b>8.5&nbsp;mm write-in Recall Sheet</b>. Parents with zero History background can hold the left key while their teenager recalls aloud, then green-pen gaps immediately.</li>
-  <li><b>Built-In Paper 3 Mock Exam, 7 Colour-Annotated Models &amp; 80-Q Quiz (pp. 66&ndash;89):</b> 80 quick-fire questions across Key Topics 1&ndash;4 and Synoptic Mixed with a bolded 2-page Answer Key, a calm Paper 3 Quick-Map with the Q3(b) vs Q3(c) Bridge, a full <b>Paper 3 Mock Exam Paper</b> (with Sources A&ndash;C &amp; Interpretations 1&ndash;2), <b>7 colour-annotated Grade 8&ndash;9 model answers</b> covering Q1, Q2a, Q2b, Q3a, Q3b, Q3c &amp; Q3d + SPaG, and a <b>4-page Fillable Visual Timeline &amp; 90-Minute Exam Clock</b>.</li>
+  <li><b>Built-In Paper 3 Mock Exam, 7 Colour-Annotated Models &amp; 80-Q Quiz (pp. 66&ndash;89):</b> 80 quick-fire questions across Key Topics 1&ndash;4 and Synoptic Mixed with a bolded 2-page Answer Key, a calm Paper 3 Quick-Map with the step-by-step Q3(b) vs Q3(c) Interpretations Bridge (where most Paper 3 marks are lost), a full <b>Paper 3 Mock Exam Paper</b> (with Sources A&ndash;C &amp; Interpretations 1&ndash;2), <b>7 colour-annotated Grade 8&ndash;9 model answers</b> covering Q1, Q2a, Q2b, Q3a, Q3b, Q3c &amp; Q3d + SPaG, and a <b>4-page Fillable Visual Timeline &amp; 90-Minute Exam Clock</b>.</li>
   <li><b>Included British Two-Voice Studio Audio &amp; Online Companion:</b> Scan inside the book with any phone camera for calm two-voice topic recaps, guided museum source audio tours, interactive 5-ring mind maps &amp; extra practice &mdash; no app, no login, no subscription.</li>
 </ul>
+<p><b>Studying other Edexcel GCSE History units?</b> Also in the HistoryStep Full-Colour Series: Medicine in Britain (Paper 1), The Cold War (Paper 2), and Conflict in the Middle East (Paper 2).</p>
 <p><b>Independent study guide aligned to Edexcel GCSE (9&ndash;1) History, Paper 3 Option 31 (1HI0/31, 1918&ndash;39);</b> not endorsed by, sponsored by, or affiliated with Pearson Education Ltd. <b>Genuine museum photographs and crisp custom historical maps (zero AI artwork).</b></p>`,
 
   backCoverSpec: 'FOR EDEXCEL GCSE (9–1) HISTORY · 1918–1939',
   backCoverSub:
-    'A calm, structured 92-page full-colour revision guide covering Weimar and Nazi Germany (1918–39) — combining visual topic pages, active recall spreads, 3 rotated full-page GIS maps, and 7 colour-annotated Grade 8–9 Paper 3 model answers.',
+    'A calm, structured 92-page full-colour revision guide covering Weimar and Nazi Germany (1918–39) — combining visual topic pages, active recall spreads, 3 giant full-page historical atlas maps, and 7 colour-annotated Grade 8–9 Paper 3 model answers.',
   backCoverDisclaimer:
     'Independent publication by HistoryStep. Not endorsed by, sponsored by, or affiliated with Pearson Education Ltd or Edexcel. Cover: Crowds outside the Reichstag, Berlin (9 November 1918), U.S. National Archives NAID 31478581.',
   backCoverBenefits: [
-    '<b>1. Visual Revision Guide + 3 Giant GIS Maps:</b> 16 full-colour topic pages with Open Lesson QRs, 6 Key Terms, Source Audio QRs, 3 rotated full-page historical atlas maps, 4 Visual Focus pages, Election Data, Treaties, German Terms (including June 2026 Issue 6 Erratum) &amp; 16 portraits.',
+    '<b>1. Visual Revision Guide + 3 Giant Atlas Maps:</b> 16 full-colour topic pages with Open Lesson QRs, 6 Key Terms, Source Audio QRs, 3 full-page historical atlas maps, 4 Visual Focus pages, Election Data, Treaties, German Terms (updated to the current Edexcel specification) &amp; 16 portraits.',
     '<b>2. 16 Facing Write-In Recall Spreads:</b> Every left-hand 1-minute recall summary sits opposite a spacious 8.5&nbsp;mm write-in sheet. Cover the left page, recall facts written or aloud using free British Studio Audio QRs, then fix gaps in green pen.',
     '<b>3. Paper 3 Exam Masterclass &amp; 7 Colour-Annotated Models:</b> Quick-Map with Q3(b) vs Q3(c) Bridge, full Paper 3 Mock Exam Paper (full sources &amp; questions), 7 full Grade 8–9 model answers (Q1, Q2a, Q2b, Q3a–d), 80 quiz Qs + Key &amp; 4-page Fillable Timeline.',
   ],

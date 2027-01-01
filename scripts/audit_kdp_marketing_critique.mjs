@@ -32,7 +32,8 @@ const ROOT = path.resolve(__dirname, '..');
 const G_KDP = 'G:\\My Drive\\HistoryStep Exports\\kdp';
 const ARTIFACT_DIR = 'C:\\Users\\fives\\.gemini\\antigravity\\brain\\5055f59e-5596-4733-867f-b15a022085a1';
 const OUT_MD = path.join(ROOT, 'audits', 'kdp_prelaunch_qa', 'kdp_marketing_critique_2027-01-01.md');
-const THUMB_OUT = path.join(ARTIFACT_DIR, 'kdp_amazon_thumbnail_test.png');
+const THUMBS_ONLY = process.argv.includes('--thumbs-only');
+const THUMB_OUT = path.join(ARTIFACT_DIR, THUMBS_ONLY ? 'kdp_amazon_thumbnail_test_v2.png' : 'kdp_amazon_thumbnail_test.png');
 
 const MODEL = 'gemini-4-neon';
 const PRICING = { input: 3.00, cached: 0.15, output: 15.00 }; // standard tier per 1M tokens
@@ -40,32 +41,32 @@ const PRICING = { input: 3.00, cached: 0.15, output: 15.00 }; // standard tier p
 const SERIES = [
   {
     key: 'weimar',
-    title: 'Weimar & Nazi Germany: Visual Revision Guide & Active Recall Book',
-    subtitle: 'For Edexcel GCSE Paper 3 (1HI0/31) · 92p Colour',
-    price: '£10.99',
+    title: 'Edexcel GCSE History: Weimar & Nazi Germany 1918–39',
+    subtitle: 'Paper 3 (1HI0/31) · 92p Colour',
+    price: '£9.99',
     cover: path.join(ROOT, 'temp_backups', 'kdp_previews_weimar_v3_final', 'kdp_wrap_cover.png'),
     spineIn: 0.20718,
   },
   {
     key: 'medicine',
-    title: 'Medicine in Britain: Visual Revision Guide & Active Recall Book',
-    subtitle: 'For Edexcel GCSE Paper 1 (1HI0/11) · 128p Colour',
-    price: '£11.99',
+    title: 'Edexcel GCSE History: Medicine in Britain c1250–present',
+    subtitle: 'Paper 1 (1HI0/11) · 128p Colour',
+    price: '£10.99',
     cover: path.join(ROOT, 'temp_backups', 'kdp_previews_med_v10', 'kdp_wrap_cover.png'),
     spineIn: 0.28826,
   },
   {
     key: 'cold_war',
-    title: 'The Cold War: Visual Revision Guide & Active Recall Book',
-    subtitle: 'For Edexcel GCSE Paper 2 (1HI0/P4) · 86p Colour',
+    title: 'Edexcel GCSE History: The Cold War 1941–91',
+    subtitle: 'Paper 2 (1HI0/P4) · 86p Colour',
     price: '£9.99',
     cover: path.join(ROOT, 'temp_backups', 'kdp_previews_cw_v7', 'kdp_wrap_cover.png'),
     spineIn: 0.19367,
   },
   {
     key: 'cme',
-    title: 'Conflict in the Middle East: Visual Revision Guide & Active Recall Book',
-    subtitle: 'For Edexcel GCSE Paper 2 (1HI0/P5) · 86p Colour',
+    title: 'Edexcel GCSE History: Conflict in the Middle East 1945–95',
+    subtitle: 'Paper 2 (1HI0/P5) · 86p Colour',
     price: '£9.99',
     cover: path.join(ROOT, 'temp_backups', 'kdp_previews_cme_v14', 'kdp_wrap_cover.png'),
     spineIn: 0.19367,
@@ -139,12 +140,12 @@ async function buildAmazonThumbnailTestPng() {
       <rect x="0" y="0" width="${W}" height="44" fill="#131921"/>
       <text x="26" y="27" font-family="Arial, sans-serif" font-weight="700" font-size="14" fill="#FFFFFF">SIMULATED AMAZON.CO.UK SEARCH RESULTS (REAL 180 PX THUMBNAIL HEIGHT)</text>
       <line x1="26" y1="308" x2="${W - 26}" y2="308" stroke="#CBD5E1" stroke-width="1.5"/>
-      <text x="26" y="338" font-family="Arial, sans-serif" font-weight="700" font-size="14" fill="#0F172A">4-BOOK SERIES SHELF COHESION TEST (440 PX HEIGHT, UNMASKED CURRENT FRONT COVERS)</text>
+      <text x="26" y="338" font-family="Arial, sans-serif" font-weight="700" font-size="14" fill="#0F172A">4-BOOK SERIES SHELF COHESION TEST (AFTER FULL POLISH &#183; 390 PX HEIGHT, UNIFIED COVERS)</text>
       ${SERIES.map((b, i) => {
         const colW = (W - 52) / 4;
         const x = 26 + i * colW + 8;
-        const t1 = b.title.split(':')[0];
-        const t2 = 'Visual Revision &amp; Active Recall';
+        const t1 = b.title.replace(/^Edexcel GCSE History:\s*/i, '');
+        const t2 = 'Edexcel GCSE History · Guide &amp; Workbook';
         return `
           <rect x="${x}" y="58" width="${colW - 16}" height="236" rx="4" fill="#FAFAFA" stroke="#E2E8F0" stroke-width="1"/>
           <text x="${x + (colW - 16) / 2}" y="256" font-family="Arial, sans-serif" font-weight="700" font-size="12" fill="#0F1111" text-anchor="middle">${xmlEsc(t1)}</text>
@@ -164,10 +165,10 @@ async function buildAmazonThumbnailTestPng() {
     const thumb = await sharp(fronts[i]).resize({ height: 180, fit: 'inside' }).png().toBuffer();
     const tm = await sharp(thumb).metadata();
     composites.push({ input: thumb, left: cx - Math.round(tm.width / 2), top: 64 });
-    // 440px shelf preview
-    const shelf = await sharp(fronts[i]).resize({ height: 440, fit: 'inside' }).png().toBuffer();
+    // 390px shelf preview (zero horizontal overlap!)
+    const shelf = await sharp(fronts[i]).resize({ height: 390, fit: 'inside' }).png().toBuffer();
     const sm = await sharp(shelf).metadata();
-    composites.push({ input: shelf, left: cx - Math.round(sm.width / 2), top: 362 });
+    composites.push({ input: shelf, left: cx - Math.round(sm.width / 2), top: 378 });
   }
 
   const outBuf = await sharp({
@@ -210,6 +211,11 @@ async function toJpegBase64(input, { maxW = 1200, quality = 86 } = {}) {
 }
 
 async function main() {
+  if (THUMBS_ONLY) {
+    await buildAmazonThumbnailTestPng();
+    console.log(`✅ THUMBNAILS ONLY ($0.00 API): ${THUMB_OUT}`);
+    return;
+  }
   const apiKey = loadGeminiApiKey();
   const uploadSheetPath = path.join(G_KDP, 'weimar_colour_v3', 'KDP_UPLOAD_SHEET_WEIMAR_COLOUR_92P_V3.md');
   const uploadSheet = fs.readFileSync(uploadSheetPath, 'utf8');

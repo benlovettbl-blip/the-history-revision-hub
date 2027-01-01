@@ -623,8 +623,8 @@ export const CME_COLOUR_CONFIG = {
   uploadSheetFile: 'KDP_UPLOAD_SHEET_CME_COLOUR_86P_V14.md',
   fileBase: 'HistoryStep-CME-Colour-Active-Recall-KDP',
   uploadPrices: [
-    [9.99, ' *(Recommended — £2.82 net)*'],
-    [10.99, ' *(£3.42 net)*'],
+    [9.99, ' *(Recommended Launch — £2.82 net)*'],
+    [10.99, ' *(Post-25 Reviews Peak — £3.42 net)*'],
     [11.99, ''],
   ],
   previewShotPages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 60, 61, 62, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86],
@@ -736,21 +736,25 @@ body.theme-c .exam-bar > span { white-space: nowrap !important; }
 .cme-l3-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3.5px 14px; font-size: 9.4px; line-height: 1.34; color: #14233C; }
 `,
 
-  // Combined Title + ": " + Subtitle = 148 chars (strictly <= 148 char desktop-safe target)
-  title: 'Conflict in the Middle East: Visual Revision Guide & Active Recall Book',
+  // Combined Title + ": " + Subtitle = 74 + 2 + 67 = 143 chars (strictly <= 148!)
+  title: 'Edexcel GCSE History: Conflict in the Middle East 1945–95 Guide & Workbook',
   coverTitle: 'Conflict in the Middle East',
+  coverTitleFontPt: 38.5,
   coverYears: '1945–1995',
-  subtitle: 'For Edexcel GCSE Paper 2 (1HI0/P5): 1945–95 — Colour Notes, Recall & Models',
+  subtitle: 'Paper 2 (1HI0/P5): Colour Notes, Recall, Mock Exam & Grade 9 Models',
   seriesName: 'HistoryStep GCSE Visual Revision & Active Recall Series',
   boardPill: 'For Edexcel GCSE · Paper 2P (1HI0/P5)',
   boardEyebrow: 'Independent GCSE History Visual Revision & Active Recall Book · For Edexcel 1HI0/P5 (2026+)',
   coverStrap: 'VISUAL REVISION, ACTIVE RECALL & PAPER 2P MODELS',
   coverImage: 'images/cme_new/kt3/cme_l9_banner_camp_david_signing_1978.jpg',
+  coverPhotoPos: 'top',
   frontCoverCaption: 'Sadat, Carter & Begin — Camp David Accords (1978)',
+  lookInsidePages: { v1: 7, map: 8, blurt: 75 },
+  lookInsideLabels: ['Full-Colour Topic Page', '1947 Partition Atlas Map', 'Grade 8–9 Model Answer'],
   // v7 Retail Cover Fields (Option 1: Midnight Authority · Brand-Only Front · Zero Jargon)
   coverBoardBar: 'For Edexcel GCSE (9–1) History',
-  coverExamPill: '2026+ Exams',
-  coverTypeBadge: 'Full-Colour Revision Guide & Exam Models',
+  coverExamPill: 'Paper 2 · 1HI0/P5',
+  coverTypeBadge: 'All-in-One Colour Guide · Recall · Models',
   coverSteps: [
     ['1. Revise', 'Colour Notes & 7 Full Maps'],
     ['2. Recall', '15 Write-In Recall Spreads'],
@@ -965,18 +969,25 @@ body.theme-c .exam-bar > span { white-space: nowrap !important; }
     'A clear, structured 86-page full-colour revision guide designed so every topic is easy to understand, test from memory, and master with colour-annotated Grade 8–9 exam models — with zero clutter or filler.',
   backCoverDisclaimer:
     'Independent publication by HistoryStep. Not endorsed by, sponsored by, or affiliated with Pearson Education Ltd or Edexcel. Education Act 1996 ss.406–407. Cover: Camp David Accords signing, White House (17 Sep 1978), U.S. National Archives NAID 181393.',
+  backCoverBenefits: [
+    '<b>1. Visual Revision Guide + 7 Giant Atlas Maps:</b> 15 full-colour topic pages (+ 1915–39 context with Balfour Declaration), Open Lesson QRs, Source Audio QRs, 7 giant full-page maps placed right beside their notes, 14 treaties &amp; 16 portraits.',
+    '<b>2. 15 Facing Write-In Recall Spreads:</b> Every left-hand 1-minute recall summary sits opposite a spacious 8.5&nbsp;mm write-in sheet. Cover the left page, recall facts written or aloud using free British Studio Audio QRs, then fix gaps in green pen.',
+    '<b>3. Paper 2P Mock Exam &amp; 5 Colour-Annotated Models:</b> Quick-Map, full Paper 2P Mock Exam Paper, 5 full Grade 8–9 model answers (Q1a+b, Q2, all three Q3 options) + Upgrade Clinic, 80 short-answer quiz Qs + Key &amp; 4-page Fillable Timeline.',
+  ],
   backCoverSeriesText: 'More Full-Colour GCSE Visual Revision & Active Recall Guides (Medicine · Cold War · Weimar · Elizabeth)',
   companionMockTitle: 'HistoryStep Full-Colour GCSE Visual Revision & Active Recall Series',
   companionMockNote:
     'Scan the free QR code on p. 85 — or visit historystep.co.uk/?unit=cme_new — for timed exam practice, extra unseen Paper 2P mocks, and browser-private Grade 8–9 model feedback with zero logins.',
   amazonDescriptionHtml: `<p><b>Stop passive highlighting &mdash; turn every 10-minute revision session into active exam recall.</b></p>
-<p>Designed in one calm, structured study flow inside an <b>86-page full-colour 8.5 &times; 11 in paperback</b>, this HistoryStep guide pairs clear visual notes with <b>7 full-page GIS maps</b>, <b>15 facing Active Recall spreads</b>, <b>80 quick-fire retrieval questions</b> with a compact 2-page Answer Key, a <b>complete Paper 2P Mock Exam Paper plus 5 colour-annotated Grade 8&ndash;9 model answers &amp; Upgrade Clinic</b>, and a <b>4-page Fillable Visual Knowledge Organiser Timeline</b>.</p>
+<p><b>All-in-One Value:</b> Replaces a separate revision guide, write-in active recall workbook, mock exam paper, and audio app in one book &mdash; no need to buy two or three separate guides.</p>
+<p>Designed in one calm, structured study flow inside an <b>86-page full-colour 8.5 &times; 11 in paperback</b>, this HistoryStep guide pairs clear visual notes with <b>7 giant full-page historical atlas maps</b>, <b>15 facing Active Recall spreads</b>, <b>80 quick-fire retrieval questions</b> with a compact 2-page Answer Key, a <b>complete Paper 2P Mock Exam Paper plus 5 colour-annotated Grade 8&ndash;9 model answers &amp; Upgrade Clinic</b>, and a <b>4-page Fillable Visual Knowledge Organiser Timeline</b>.</p>
 <ul>
-  <li><b>Full-Colour Visual Notes &amp; 7 Giant Maps (pp. 6&ndash;31):</b> Clear 1915&ndash;39 background context (p. 6, with verbatim Balfour Declaration extract), <b>15 structured topic pages</b> covering 1945&ndash;95 with genuine archival photographs, <b>7 full-page custom maps placed right beside their notes</b>, 14 key treaties &amp; 16 colour portraits.</li>
+  <li><b>Full-Colour Visual Notes &amp; 7 Giant Atlas Maps (pp. 6&ndash;31):</b> Clear 1915&ndash;39 background context (p. 6, with verbatim Balfour Declaration extract), <b>15 structured topic pages</b> covering 1945&ndash;95 with genuine archival photographs, <b>7 giant full-page historical atlas maps placed right beside their notes</b>, 14 key treaties &amp; 16 colour portraits.</li>
   <li><b>15 Facing Active Recall Spreads + 5-Minute Parent Check (pp. 32&ndash;61):</b> Every left-hand <b>1-Min Recall Key</b> sits directly opposite a spacious right-hand <b>8.5&nbsp;mm write-in Recall Sheet</b>. Parents with zero History background can hold the left key while their teenager recalls aloud, then green-pen gaps immediately.</li>
   <li><b>Built-In Paper 2P Mock Exam, 5 Colour-Annotated Models &amp; 80-Q Quiz (pp. 62&ndash;83):</b> 80 quick-fire questions with a bolded 2-page Answer Key (pp. 62&ndash;71), a Paper 2P Quick-Map &amp; full Mock Exam Paper (pp. 72&ndash;73), <b>5 colour-annotated Grade 8&ndash;9 model answers (Q1a+b, Q2 &amp; all three Q3 options) + Grade 5 &rarr; Grade 9 Upgrade Clinic</b> (pp. 74&ndash;79), and a <b>4-page Fillable Visual Timeline &amp; 55-Minute Exam Clock</b> (pp. 80&ndash;83).</li>
   <li><b>Included British Two-Voice Studio Audio &amp; Online Companion:</b> Scan inside the book with any phone camera for calm two-voice topic recaps, guided museum source audio tours, interactive 5-ring mind maps &amp; extra practice &mdash; no app, no login, no subscription.</li>
 </ul>
+<p><b>Studying other Edexcel GCSE History units?</b> Also in the HistoryStep Full-Colour Series: Medicine in Britain (Paper 1), Weimar &amp; Nazi Germany (Paper 3), and The Cold War (Paper 2).</p>
 <p><b>Independent study guide aligned to Edexcel GCSE (9&ndash;1) History, Paper 2P Option P5 (1HI0/P5, 1945&ndash;95);</b> not endorsed by, sponsored by, or affiliated with Pearson Education Ltd. Education Act 1996 balanced historical perspectives. <b>Genuine museum photographs and crisp custom historical maps (zero AI artwork).</b></p>`,
   p79SeriesList: 'Medicine in Britain (1HI0/11) · Superpower Relations & the Cold War (1HI0/P4) · Weimar & Nazi Germany (1HI0/31) · Early Elizabethan England (1HI0/B4) · Crime & Punishment (1HI0/10).',
   p80Subtitle: 'Three calm final checks before opening your Paper 2P booklet (55 minutes · 32 marks · 0 SPaG · 0 sources).',
@@ -1074,13 +1085,13 @@ body.theme-c .exam-bar > span { white-space: nowrap !important; }
   },
 
   kdpKeywords: [
-    'edexcel gcse history middle east colour guide',
-    'conflict in the middle east 1945 95 revision',
-    'edexcel 1hi0 paper 2 p5 mock exam model answers',
-    'gcse history active recall workbook with audio',
-    'middle east 1945 95 maps timeline quiz',
-    'year 10 year 11 edexcel paper 2 study guide',
-    'gcse history revision guide 2027 2028 exams',
+    'blurting active recall exam practice questions',
+    'edexcel option p5 arab israeli israel palestine',
+    'paper 2 past papers practice mocks answers',
+    'knowledge organiser timeline maps flashcards',
+    'year 10 year 11 grade 8 grade 9 model essays',
+    'colour study guide audio podcasts parent check',
+    '9-1 specification 2026 2027 2028 summer exams',
   ],
 
   // 40-Event Colour Master Timeline (p. 4)

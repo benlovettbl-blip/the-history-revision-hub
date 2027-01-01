@@ -1309,25 +1309,26 @@ export const COLD_WAR_COLOUR_CONFIG = {
   quizPageCount: 8,
   answerKeyPageCount: 2,
   uploadPrices: [
-    [9.99, ' *(Recommended — £2.82 net)*'],
-    [10.99, ' *(£3.42 net)*'],
+    [9.99, ' *(Recommended Launch — £2.82 net)*'],
+    [10.99, ' *(Post-25 Reviews Peak — £3.42 net)*'],
     [11.99, ''],
   ],
 
-  // Combined Title + ": " + Subtitle = 133 chars (strictly <= 148 char desktop-safe target)
-  title: 'The Cold War: Visual Revision Guide & Active Recall Book',
+  // Combined Title + ": " + Subtitle = 68 + 2 + 74 = 144 chars (strictly <= 148!)
+  title: 'Edexcel GCSE History: The Cold War 1941–91 Revision Guide & Workbook',
   coverTitle: 'The Cold War',
   coverYears: '1941–1991',
-  subtitle: 'For Edexcel GCSE Paper 2 (1HI0/P4): 1941–91 — Colour Notes, Recall & Models',
+  subtitle: 'Paper 2 (1HI0/P4): Colour Notes, Active Recall, Mock Exam & Grade 9 Models',
   seriesName: 'HistoryStep GCSE Visual Revision & Active Recall Series',
   boardPill: 'For Edexcel GCSE · Paper 2P (1HI0/P4)',
   boardEyebrow: 'Independent GCSE History Visual Revision & Active Recall Book · For Edexcel 1HI0/P4 (2026+)',
   coverStrap: 'VISUAL REVISION, ACTIVE RECALL & PAPER 2P MODELS',
   coverImage: 'scripts/assets/kdp/cover_gcse_cold_war_inf_1987.jpg',
+  coverPhotoPos: 'top',
   frontCoverCaption: 'Gorbachev & Reagan — INF Treaty Signing, White House (1987)',
   coverBoardBar: 'For Edexcel GCSE (9–1) History',
-  coverExamPill: '2026+ Exams',
-  coverTypeBadge: 'Full-Colour Revision Guide & Exam Models',
+  coverExamPill: 'Paper 2 · 1HI0/P4',
+  coverTypeBadge: 'All-in-One Colour Guide · Recall · Models',
   coverSteps: [
     ['1. Revise', 'Colour Notes & 8 Full Maps'],
     ['2. Recall', '12 Write-In Recall Spreads'],
@@ -1538,7 +1539,7 @@ export const COLD_WAR_COLOUR_CONFIG = {
   backCoverBenefits: [
     '<b>1. Visual Revision Guide + 8 Full-Page Maps:</b> 12 colour topic pages (+ 1917–41 roots) with Open Lesson QRs, 6 Key Terms, Active Revision Studio tasks, Source Audio QRs on every visual, 8 full-colour maps, 3 crisis deep dives, Hungary vs Prague, Détente Focus, Leaders chart &amp; 16 portraits.',
     '<b>2. 12 Facing Write-In Recall Spreads:</b> Every left-hand 1-minute recall summary sits opposite a spacious 8.5&nbsp;mm write-in sheet. Cover the left page, write or say key facts aloud using free audio QR codes, then green-pen immediately.',
-    '<b>3. 80 Quiz Qs, Full Mock Paper &amp; 5 Colour Models:</b> Rapid non-MCQ retrieval questions with a compact 2-page Answer Key, a full Paper 2P Mock Exam Paper, 5 colour-annotated Grade 8–9 model answers + Upgrade Clinic, and a 4-page fillable visual timeline.',
+    '<b>3. 80 Quiz Qs, Full Mock Paper &amp; 5 Colour Models:</b> Rapid short-answer retrieval questions with a compact 2-page Answer Key, a full Paper 2P Mock Exam Paper, 5 colour-annotated Grade 8–9 model answers + Upgrade Clinic, and a 4-page fillable visual timeline.',
   ],
   backCoverQrText: 'Scan to hear all 12 two-voice 1-minute audio recaps and explore extra quizzes free at',
   backCoverSeriesText: 'More Full-Colour GCSE Visual Revision & Active Recall Guides (Medicine · Middle East · Weimar · Elizabeth)',
@@ -1546,13 +1547,15 @@ export const COLD_WAR_COLOUR_CONFIG = {
   companionMockNote:
     'Scan the free QR code on p. 85 — or visit historystep.co.uk/?unit=gcse_cold_war — for timed Paper 2P practice, extra unseen mocks, and browser-private Grade 8–9 model feedback with zero logins.',
   amazonDescriptionHtml: `<p><b>Stop passive highlighting &mdash; turn every 10-minute revision session into active exam recall.</b></p>
-<p>Designed in one calm, structured study flow inside an <b>86-page full-colour 8.5 &times; 11 in paperback</b>, this HistoryStep guide pairs clear visual notes with <b>8 full-page GIS maps</b>, <b>12 facing Active Recall spreads</b>, <b>80 quick-fire retrieval questions</b> with a compact 2-page Answer Key, a <b>complete Paper 2P Mock Exam Paper plus 5 colour-annotated Grade 8&ndash;9 model answers &amp; Upgrade Clinic</b>, and a <b>4-page Fillable Visual Knowledge Organiser Timeline</b>.</p>
+<p><b>All-in-One Value:</b> Replaces a separate revision guide, write-in active recall workbook, mock exam paper, and audio app in one book &mdash; no need to buy two or three separate guides.</p>
+<p>Designed in one calm, structured study flow inside an <b>86-page full-colour 8.5 &times; 11 in paperback</b>, this HistoryStep guide pairs clear visual notes with <b>8 giant full-page historical atlas maps</b>, <b>12 facing Active Recall spreads</b>, <b>80 quick-fire retrieval questions</b> with a compact 2-page Answer Key, a <b>complete Paper 2P Mock Exam Paper plus 5 colour-annotated Grade 8&ndash;9 model answers &amp; Upgrade Clinic</b>, and a <b>4-page Fillable Visual Knowledge Organiser Timeline</b>.</p>
 <ul>
-  <li><b>Full-Colour Visual Notes, 8 Giant Maps &amp; 5 Crisis Deep Dives (pp. 6&ndash;37):</b> Clear 1917&ndash;41 roots (p. 6), <b>12 structured topic pages</b> with genuine archival photographs, <b>8 full-colour maps placed right beside their notes</b>, 5 Crisis Deep Dives, Treaties, Leaders Matrix, 1989&ndash;91 Domino Collapse, Trap Buster &amp; 16 colour portraits.</li>
+  <li><b>Full-Colour Visual Notes, 8 Giant Atlas Maps &amp; 5 Crisis Deep Dives (pp. 6&ndash;37):</b> Clear 1917&ndash;41 roots (p. 6), <b>12 structured topic pages</b> with genuine archival photographs, <b>8 giant full-page historical atlas maps placed right beside their notes</b>, 5 Crisis Deep Dives, Treaties, Leaders Matrix, 1989&ndash;91 Domino Collapse, Trap Buster &amp; 16 colour portraits.</li>
   <li><b>12 Facing Active Recall Spreads + 5-Minute Parent Check (pp. 38&ndash;61):</b> Every left-hand <b>1-Min Recall Key</b> sits directly opposite a spacious right-hand <b>8.5&nbsp;mm write-in Recall Sheet</b>. Parents with zero History background can hold the left key while their teenager recalls aloud, then green-pen gaps immediately.</li>
   <li><b>Built-In Paper 2P Mock Exam, 5 Colour-Annotated Models &amp; 80-Q Quiz (pp. 62&ndash;83):</b> 80 quick-fire questions with a bolded 2-page Answer Key (pp. 62&ndash;71), a Paper 2P Quick-Map &amp; full Mock Exam Paper (pp. 72&ndash;73), <b>5 colour-annotated Grade 8&ndash;9 model answers (Q1a+b, Q2 &amp; all three Q3 options) + Grade 5 &rarr; Grade 9 Upgrade Clinic</b> (pp. 74&ndash;79), and a <b>4-page Fillable Visual Timeline &amp; 55-Minute Exam Clock</b> (pp. 80&ndash;83).</li>
   <li><b>Included British Two-Voice Studio Audio &amp; Online Companion:</b> Scan inside the book with any phone camera for calm two-voice topic recaps, guided museum source audio tours, interactive 5-ring mind maps &amp; extra practice &mdash; no app, no login, no subscription.</li>
 </ul>
+<p><b>Studying other Edexcel GCSE History units?</b> Also in the HistoryStep Full-Colour Series: Medicine in Britain (Paper 1), Weimar &amp; Nazi Germany (Paper 3), and Conflict in the Middle East (Paper 2).</p>
 <p><b>Independent study guide aligned to Edexcel GCSE (9&ndash;1) History, Paper 2P Option P4 (1HI0/P4, 1941&ndash;91);</b> not endorsed by, sponsored by, or affiliated with Pearson Education Ltd. <b>Genuine museum photographs and crisp custom historical maps (zero AI artwork).</b></p>`,
   p80Subtitle: 'Three calm final checks before opening your Paper 2P booklet (55 minutes · 32 marks · 0 SPaG · 0 sources).',
   p80Reminders: [
@@ -1574,8 +1577,8 @@ export const COLD_WAR_COLOUR_CONFIG = {
     ['3 · Exact Leaders & Links', 'Never mix Stalin (d. 1953) with 1956–62 or Nagy (1956) with Dubček (1968). Link every stage causally.'],
   ],
 
-  lookInsidePages: { v1: 7, map: 19, blurt: 39 },
-  lookInsideLabels: ['Full-Colour Topic Page', '1962 Cuba Crisis Map', 'Active Recall Spread'],
+  lookInsidePages: { v1: 7, map: 17, blurt: 75 },
+  lookInsideLabels: ['Full-Colour Topic Page', '1961 Berlin Wall Map', 'Grade 8–9 Model Answer'],
 
   // Distinct Cold War Signature Accent (#8B1E2D crimson bars vs CME #0F766E teal!)
   palette: {
@@ -1648,13 +1651,13 @@ export const COLD_WAR_COLOUR_CONFIG = {
   },
 
   kdpKeywords: [
-    'edexcel gcse history cold war colour guide',
-    'superpower relations 1941 91 revision guide',
-    'edexcel 1hi0 paper 2 p4 mock exam model answers',
-    'gcse history active recall workbook with audio',
-    'cold war maps timeline 80 quiz questions',
-    'year 10 year 11 edexcel paper 2 study guide',
-    'gcse history revision guide 2027 2028 exams',
+    'superpower relations blurting exam practice',
+    'edexcel option p4 berlin wall cuba detente',
+    'paper 2 past papers practice mocks answers',
+    'knowledge organiser timeline maps flashcards',
+    'year 10 year 11 grade 8 grade 9 model essays',
+    'colour study guide audio podcasts parent check',
+    '9-1 specification 2026 2027 2028 summer exams',
   ],
 
   // Read-only in-memory SVG header cleanup (source SVGs stay untouched!)

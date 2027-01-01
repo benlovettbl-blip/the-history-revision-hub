@@ -2,18 +2,19 @@
 /**
  * scripts/generate_kdp_colour_aplus_pack.mjs
  *
- * Generates 100% KDP-policy-compliant, mobile-first full-colour Amazon KDP A+ Content packs
- * (5 x exact 970 x 600 px PNG modules) for the HistoryStep Theme C Full-Colour Visual
- * Revision Guides — plus:
- *   - 150 x 300 px RGB JPEG covers in aplus/comparison_covers/ (Amazon Comparison Chart spec)
- *   - APLUS_PREVIEW_STITCHED.png (desktop 970px stitched preview)
- *   - APLUS_MOBILE_PREVIEW_360PX.png (exact 360px phone viewport preview)
- *   - APLUS_UPLOAD_GUIDE.md (<= 100-char alt text + Native Module 5 Comparison Chart table)
+ * Generates 100% KDP-policy-compliant, NATIVE RESPONSIVE 5-module Amazon KDP A+ Content packs
+ * for the HistoryStep Theme C Full-Colour Visual Revision Guides:
+ *   - 5 x exact 970 x 600 px PURE VISUAL PNG banners (built for Amazon's
+ *     "Standard Image Header with Text" module so iPhone body copy reflows at crisp 15px!)
+ *   - 4 x 150 x 300 px RGB JPEG covers in aplus/comparison_covers/ (Native Comparison Chart)
+ *   - APLUS_PREVIEW_STITCHED.png (desktop 970px visual + native text simulation)
+ *   - APLUS_MOBILE_PREVIEW_360PX.png (real Puppeteer 360px iPhone responsive simulation)
+ *   - APLUS_UPLOAD_GUIDE.md (native headline + body copy + <= 100-char alt text + comparison table)
  *
- * Policy enforcement (hard fail):
- *   - Zero QR codes in ANY rendered A+ pixel (Sharp-masked on Recall sheets; QR-free maps/models elsewhere)
- *   - Zero URLs / domain names (.co.uk / .com / www / http) in text OR cover mockups (URL pill patched)
- *   - Zero Amazon-rejected promo words ("free", "bonus", "best", "save", "discount", "new", "#1", etc.)
+ * Strict Automated Policy Gate (hard fail):
+ *   - Zero QR codes in ANY rendered A+ pixel (Sharp-masked on Recall sheets & topic pages)
+ *   - Zero URLs / domain names (.co.uk / .com / www / http) in text OR cover mockups
+ *   - Zero Amazon-rejected promo words ("free", "bonus", "best", "save", "discount", "new", "#1", "scan qr")
  *   - Zero literal private school names (runtime-assembled sanitization regex)
  *
  * Usage:
@@ -47,6 +48,11 @@ const STALE_MODULE_FILES = [
   '02_facing_recall_audio.png',
   '03_maps_models_mastery.png',
   '04_series_why_historystep.png',
+  '01_hero_hybrid_system.png',
+  '02_grade9_models_zoom.png',
+  '03_facing_recall_parent_check.png',
+  '04_maps_audio_ecosystem.png',
+  '05_series_why_historystep.png',
 ];
 
 const BOOKS = [
@@ -55,40 +61,65 @@ const BOOKS = [
     shortKey: 'weimar',
     folder: 'weimar_colour_v3',
     previewDir: 'temp_backups/kdp_previews_weimar_v3_final',
-    paperLabel: 'FOR EDEXCEL GCSE (9–1) · PAPER 3 (1HI0/31)',
-    paperCodeShort: 'Paper 3 · 1HI0/31',
+    paperPill: 'PAPER 3 · 1HI0/31',
     shortTitle: 'Weimar & Nazi Germany',
     years: '1918–1939',
-    accent: '#1E4D6B',
-    accentSoft: '#38BDF8',
+    heroSub: '92 Colour Pages · Recall · 3 Atlas Maps · 7 Models',
+    accent: '#5B2349',
+    accentSoft: '#F9A8D4',
     pages: 92,
-    recallCount: 16,
-    mapCount: 3,
-    mapLabel: '3 Rotated GIS Maps',
-    modelLabel: 'Mock Paper + 7 Models',
     shots: {
-      map: 'p09.png',
+      topic: 'p06.png',
       model: 'p82.png',
+      map: 'p09.png',
       recallL: 'p34.png',
       recallR: 'p35.png',
     },
-    mapExtract: { mode: 'rotated90', left: 0.122, top: 0.052, width: 0.760, height: 0.879 },
-    modelExtract: { top: 0.03, height: 0.61 },
-    modelCards: [
-      ['BLUE & YELLOW HIGHLIGHTS', 'Evidence & Own Knowledge', 'See exact quotes, dates & context woven straight into Grade 8–9 prose.'],
-      ['PURPLE HIGHLIGHTS', 'Purposeful Source Utility', 'Active NOP notes tied directly to the enquiry — zero generic bias filler.'],
-      ['GREEN HIGHLIGHTS', 'Clear Judgement & Marks', 'Balanced verdicts on Q1, Q2a, Q2b, Q3a–d (+ SPaG) decoded in plain English.'],
+    // Padded QR masks for topic page (verified pixel bounds + generous safety margin)
+    topicQrMasks: [
+      { x: 0.846, y: 0.025, w: 0.102, h: 0.075, label: 'AUDIO' },
+      { x: 0.842, y: 0.296, w: 0.098, h: 0.106, label: 'AUDIO' },
     ],
-    mapCardTitle: '3 Rotated Full-Page GIS Maps',
-    mapCardDesc: 'Original Natural Earth vector maps (1919–23, Ruhr, Weimar & Nazi Camps) placed beside their notes — zero blurry scans.',
-    quizCardDesc: '80 quick-fire KT 1–4 & Mixed questions, bolded 2-page Answer Key, 4-page Fillable Timeline & 90-minute Exam Clock.',
-    altPrefix: 'Edexcel GCSE Weimar Nazi Germany 1918-39 Colour Guide',
+    topicTopBox: { left: 0.02, top: 0.015, width: 0.96, height: 0.455 },
+    topicBotBox: { left: 0.02, top: 0.560, width: 0.96, height: 0.375 },
+    topicBarTitle: 'Inside Every Topic Page · Timeline, Debate & Verdict',
+    topicCaps: ['Top Half · Timeline, Clear Notes & Audio Photo', 'Lower Half · Debate, Exam Verdict & Active Studio'],
+    modelHeaderBox: { left: 0.02, top: 0.015, width: 0.96, height: 0.115 },
+    modelProseBox: { left: 0.02, top: 0.135, width: 0.59, height: 0.725 },
+    modelCalloutBox: { left: 0.61, top: 0.135, width: 0.37, height: 0.735 },
+    modelBottomBox: { left: 0.02, top: 0.872, width: 0.96, height: 0.068 },
+    modelBarTitle: 'Grade 8–9 Model Answers — Decoded Sentence by Sentence',
+    mapExtract: { mode: 'rotated90', left: 0.122, top: 0.052, width: 0.760, height: 0.879 },
+    recallCropH: 0.66,
+    altPrefix: 'Edexcel GCSE History Weimar Nazi Germany 1918-39',
     coverCropRatio: { spineIn: 0.20718 },
+    nativeCopy: [
+      {
+        heading: 'All-in-One Value: Guide, Workbook, Mock Paper & Audio in One Book',
+        body: 'Stop passive highlighting and turn every 10-minute session into active exam recall. Designed for Edexcel GCSE (9-1) History Paper 3 Option 31 (1HI0/31), this 92-page full-colour paperback replaces a separate revision guide, write-in workbook, mock exam paper, and audio app — with genuine museum photographs and zero AI artwork.',
+      },
+      {
+        heading: 'Every Topic Page Teaches Grade 8-9 Thinking Without Clutter',
+        body: 'Each of the 16 visual topic pages combines a 4-step micro-timeline, crisp notes, a genuine historical photograph with included audio commentary, exam-stat tiles, a balanced Historical Debate panel, an Exam Verdict ("OR ARGUE") box, and three quick Active Revision Studio tasks.',
+      },
+      {
+        heading: 'Grade 8-9 Model Answers — Decoded Sentence by Sentence',
+        body: 'Includes a complete Paper 3 Mock Exam Paper (Sources A-C and Interpretations 1-2) plus 7 colour-annotated Grade 8-9 model answers covering Q1, Q2a, Q2b, Q3a, Q3b, Q3c and Q3d (+ SPaG). Highlighted prose, margin examiner callouts, pacing badges, and "Common Cap to Avoid" boxes show exactly how top marks are earned — zero colour print budget wasted on empty writing booklets.',
+      },
+      {
+        heading: '5-Minute Parent Check, Giant Atlas Maps & Included Studio Audio',
+        body: 'Open any of the 16 facing Active Recall spreads flat: hold the left-hand 1-Min Recall Key (no History degree needed) while your teenager speaks or writes from memory on 8.5 mm lines, then green-pen gaps together. Includes 3 giant full-page historical atlas maps (turn sideways for uncluttered geography), 80 quick-fire quiz questions with bolded answers, a 4-page fillable timeline, and included British two-voice Studio Audio — no app, login, or subscription.',
+      },
+      {
+        heading: 'Consistent Full-Colour Edexcel GCSE History Series',
+        body: 'Collect the exact Edexcel papers your school studies with the same calm, structured design across Paper 1 (Medicine in Britain), Paper 2 (The Cold War and Conflict in the Middle East), and Paper 3 (Weimar & Nazi Germany). Independent publication — not endorsed by Pearson Education Ltd.',
+      },
+    ],
     comparisonRow: {
       paper: 'Paper 3 (1HI0/31)',
       pages: '92 Full-Colour',
       recall: '16 Facing Spreads',
-      maps: '3 Rotated GIS Maps',
+      maps: '3 Giant Atlas Maps',
       models: 'Mock Paper + 7 Models',
       audio: 'Included (No App)',
     },
@@ -98,40 +129,63 @@ const BOOKS = [
     shortKey: 'cme',
     folder: 'cme_colour_86p_v14',
     previewDir: 'temp_backups/kdp_previews_cme_v14',
-    paperLabel: 'FOR EDEXCEL GCSE (9–1) · PAPER 2P (1HI0/P5)',
-    paperCodeShort: 'Paper 2P · 1HI0/P5',
+    paperPill: 'PAPER 2 · 1HI0/P5',
     shortTitle: 'Conflict in the Middle East',
     years: '1945–1995',
+    heroSub: '86 Colour Pages · Recall · 7 Atlas Maps · 5 Models',
     accent: '#0F766E',
-    accentSoft: '#2DD4BF',
+    accentSoft: '#5EEAD4',
     pages: 86,
-    recallCount: 15,
-    mapCount: 7,
-    mapLabel: '7 Full-Page GIS Maps',
-    modelLabel: 'Mock Paper + 5 Models',
     shots: {
-      map: 'p08.png',
+      topic: 'p07.png',
       model: 'p75.png',
+      map: 'p08.png',
       recallL: 'p32.png',
       recallR: 'p33.png',
     },
-    mapExtract: { mode: 'portrait', left: 0.04, top: 0.075, width: 0.92, height: 0.795 },
-    modelExtract: { top: 0.03, height: 0.61 },
-    modelCards: [
-      ['BLUE & YELLOW HIGHLIGHTS', 'Stages & Dated Evidence', 'Exact treaties, crises & named actors woven into calm, balanced prose.'],
-      ['PURPLE HIGHLIGHTS', '3rd Aspect Past Level 2', 'Shows the extra historical link that lifts an answer from 5/8 into 7–8/8.'],
-      ['GREEN HIGHLIGHTS', 'Causal Glue & Perspectives', 'Full Paper 2P models: Q1a+b, Q2, all three Q3 options & Upgrade Clinic.'],
+    topicQrMasks: [
+      { x: 0.840, y: 0.025, w: 0.112, h: 0.075, label: 'AUDIO' },
+      { x: 0.842, y: 0.300, w: 0.102, h: 0.106, label: 'AUDIO' },
     ],
-    mapCardTitle: '7 Full-Page Territorial Maps',
-    mapCardDesc: 'Partition, Green Line, Suez, Six-Day, Yom Kippur, Lebanon & Oslo II — crisp custom vector cartography beside each note.',
-    quizCardDesc: '80 quick-fire KT 1–3 & Mixed questions, bolded 2-page Answer Key, 4-page Fillable Timeline & 55-minute Exam Clock.',
-    altPrefix: 'Edexcel GCSE Middle East 1945-95 Colour Guide',
+    topicTopBox: { left: 0.02, top: 0.015, width: 0.96, height: 0.455 },
+    topicBotBox: { left: 0.02, top: 0.560, width: 0.96, height: 0.375 },
+    topicBarTitle: 'Inside Every Topic Page · Timeline, Balance & Verdict',
+    modelHeaderBox: { left: 0.02, top: 0.015, width: 0.96, height: 0.125 },
+    modelProseBox: { left: 0.02, top: 0.135, width: 0.59, height: 0.675 },
+    modelCalloutBox: { left: 0.61, top: 0.135, width: 0.37, height: 0.675 },
+    modelBottomBox: { left: 0.02, top: 0.820, width: 0.96, height: 0.115 },
+    modelBarTitle: 'Grade 8–9 Model Answers — Decoded Sentence by Sentence',
+    mapExtract: { mode: 'portrait', left: 0.04, top: 0.075, width: 0.92, height: 0.795 },
+    recallCropH: 0.66,
+    altPrefix: 'Edexcel GCSE History Middle East 1945-95',
     coverCropRatio: { spineIn: 0.19367 },
+    nativeCopy: [
+      {
+        heading: 'All-in-One Value: Guide, Workbook, Mock Paper & Audio in One Book',
+        body: 'Stop passive highlighting and turn every 10-minute session into active exam recall. Designed for Edexcel GCSE (9-1) History Paper 2P Option P5 (1HI0/P5), this 86-page full-colour paperback replaces a separate revision guide, write-in workbook, mock exam paper, and audio app — balanced historical perspectives with zero AI artwork.',
+      },
+      {
+        heading: 'Every Topic Page Builds Balanced, Grade 8-9 Understanding',
+        body: 'From the 1915-39 background context (including the verbatim Balfour Declaration) through 15 structured 1945-95 topic pages, each layout pairs a 4-step micro-timeline, crisp notes, archival photographs with audio commentary, stat tiles, Competing Perspectives, and an Exam Verdict.',
+      },
+      {
+        heading: 'Grade 8-9 Model Answers — Decoded Sentence by Sentence',
+        body: 'Includes a complete Paper 2P Mock Exam Paper, 5 colour-annotated Grade 8-9 model answers (Q1a+b, Q2 narrative, and all three Q3 options), plus a Grade 5 to Grade 9 Upgrade Clinic. Highlighted prose, margin callouts, and causal-link diagrams show exactly how top marks are earned — zero colour print budget wasted on blank booklets.',
+      },
+      {
+        heading: '5-Minute Parent Check, 7 Giant Maps & Included Studio Audio',
+        body: 'Open any of the 15 facing Active Recall spreads flat: hold the left-hand 1-Min Recall Key (no History degree needed) while your teenager writes or speaks on 8.5 mm lines, then green-pen gaps together. Includes 7 giant full-page historical atlas maps (1947 Partition through Oslo II), 80 quiz questions with bolded answers, a 4-page fillable timeline, and included British two-voice Studio Audio.',
+      },
+      {
+        heading: 'Consistent Full-Colour Edexcel GCSE History Series',
+        body: 'Collect the exact Edexcel papers your school studies with the same calm, structured design across Paper 1 (Medicine in Britain), Paper 2 (Conflict in the Middle East and The Cold War), and Paper 3 (Weimar & Nazi Germany). Independent publication — not endorsed by Pearson Education Ltd.',
+      },
+    ],
     comparisonRow: {
       paper: 'Paper 2P (1HI0/P5)',
       pages: '86 Full-Colour',
       recall: '15 Facing Spreads',
-      maps: '7 Full-Page GIS Maps',
+      maps: '7 Giant Atlas Maps',
       models: 'Mock Paper + 5 Models',
       audio: 'Included (No App)',
     },
@@ -141,40 +195,63 @@ const BOOKS = [
     shortKey: 'cold_war',
     folder: 'cold_war_colour_86p_v7',
     previewDir: 'temp_backups/kdp_previews_cw_v7',
-    paperLabel: 'FOR EDEXCEL GCSE (9–1) · PAPER 2P (1HI0/P4)',
-    paperCodeShort: 'Paper 2P · 1HI0/P4',
+    paperPill: 'PAPER 2 · 1HI0/P4',
     shortTitle: 'The Cold War',
     years: '1941–1991',
+    heroSub: '86 Colour Pages · Recall · 8 Atlas Maps · 5 Models',
     accent: '#8B1E2D',
-    accentSoft: '#FB7185',
+    accentSoft: '#FDA4AF',
     pages: 86,
-    recallCount: 12,
-    mapCount: 8,
-    mapLabel: '8 Full-Page GIS Maps',
-    modelLabel: 'Mock Paper + 5 Models',
     shots: {
-      map: 'p17.png',
+      topic: 'p16.png',
       model: 'p75.png',
+      map: 'p17.png',
       recallL: 'p46.png',
       recallR: 'p47.png',
     },
-    mapExtract: { mode: 'portrait', left: 0.04, top: 0.042, width: 0.92, height: 0.495 },
-    modelExtract: { top: 0.03, height: 0.61 },
-    modelCards: [
-      ['BLUE & YELLOW HIGHLIGHTS', 'Stages & Dated Facts', 'Clear 1941–91 narrative stages with exact summits, treaties & leaders.'],
-      ['PURPLE HIGHLIGHTS', '3rd Aspect Past Level 2', 'Demonstrates how extra evidence moves Q2 narratives into 7–8/8.'],
-      ['GREEN HIGHLIGHTS', 'Causal Narrative Glue', 'Full Paper 2P models: Q1a+b, Q2 Détente, all Q3 options & Upgrade Clinic.'],
+    topicQrMasks: [
+      { x: 0.855, y: 0.025, w: 0.088, h: 0.072, label: 'AUDIO' },
+      { x: 0.832, y: 0.300, w: 0.104, h: 0.106, label: 'AUDIO' },
     ],
-    mapCardTitle: '8 Full-Page Cold War Maps',
-    mapCardDesc: 'Four Zones, Iron Curtain, NATO, Berlin Wall, Cuba, Prague, Kabul & 1991 — crisp custom vector cartography.',
-    quizCardDesc: '80 quick-fire KT 1–3 & Mixed questions, bolded 2-page Answer Key, 4-page Fillable Timeline & 55-minute Exam Clock.',
-    altPrefix: 'Edexcel GCSE Cold War 1941-91 Colour Guide',
+    topicTopBox: { left: 0.02, top: 0.015, width: 0.96, height: 0.455 },
+    topicBotBox: { left: 0.02, top: 0.560, width: 0.96, height: 0.375 },
+    topicBarTitle: 'Inside Every Topic Page · Timeline, Perspectives & Verdict',
+    modelHeaderBox: { left: 0.02, top: 0.015, width: 0.96, height: 0.125 },
+    modelProseBox: { left: 0.02, top: 0.135, width: 0.59, height: 0.675 },
+    modelCalloutBox: { left: 0.61, top: 0.135, width: 0.37, height: 0.675 },
+    modelBottomBox: { left: 0.02, top: 0.820, width: 0.96, height: 0.115 },
+    modelBarTitle: 'Grade 8–9 Model Answers — Decoded Sentence by Sentence',
+    mapExtract: { mode: 'portrait', left: 0.04, top: 0.042, width: 0.92, height: 0.495 },
+    recallCropH: 0.66,
+    altPrefix: 'Edexcel GCSE History Cold War 1941-91',
     coverCropRatio: { spineIn: 0.19367 },
+    nativeCopy: [
+      {
+        heading: 'All-in-One Value: Guide, Workbook, Mock Paper & Audio in One Book',
+        body: 'Stop passive highlighting and turn every 10-minute session into active exam recall. Designed for Edexcel GCSE (9-1) History Paper 2P Option P4 (1HI0/P4), this 86-page full-colour paperback replaces a separate revision guide, write-in workbook, mock exam paper, and audio app — genuine museum archives with zero AI artwork.',
+      },
+      {
+        heading: 'Every Topic Page Makes 50 Years of Crises Immediately Clear',
+        body: 'Covers 1917-41 roots, 12 full-colour topic pages, 5 Crisis Deep Dives, Treaties, Leaders Matrix, 1989-91 Domino Collapse, and Trap Buster. Each topic page pairs a 4-step micro-timeline, stat tiles, Western vs Eastern perspectives, an Exam Verdict, and three Active Revision Studio tasks.',
+      },
+      {
+        heading: 'Grade 8-9 Model Answers — Decoded Sentence by Sentence',
+        body: 'Includes a complete Paper 2P Mock Exam Paper, 5 colour-annotated Grade 8-9 model answers (Q1a+b, Q2 narrative, and all three Q3 options), plus a Grade 5 to Grade 9 Upgrade Clinic. Highlighted prose, margin callouts, and causal stage boxes show exactly how top marks are won — zero colour print budget wasted on empty writing booklets.',
+      },
+      {
+        heading: '5-Minute Parent Check, 8 Giant Maps & Included Studio Audio',
+        body: 'Open any of the 12 facing Active Recall spreads flat: hold the left-hand 1-Min Recall Key (no History degree needed) while your teenager writes or speaks on 8.5 mm lines, then green-pen gaps together. Includes 8 giant full-page historical atlas maps (Four Zones through 1991), 80 quiz questions with bolded answers, a 4-page fillable timeline, and included British two-voice Studio Audio.',
+      },
+      {
+        heading: 'Consistent Full-Colour Edexcel GCSE History Series',
+        body: 'Collect the exact Edexcel papers your school studies with the same calm, structured design across Paper 1 (Medicine in Britain), Paper 2 (The Cold War and Conflict in the Middle East), and Paper 3 (Weimar & Nazi Germany). Independent publication — not endorsed by Pearson Education Ltd.',
+      },
+    ],
     comparisonRow: {
       paper: 'Paper 2P (1HI0/P4)',
       pages: '86 Full-Colour',
       recall: '12 Facing Spreads',
-      maps: '8 Full-Page GIS Maps',
+      maps: '8 Giant Atlas Maps',
       models: 'Mock Paper + 5 Models',
       audio: 'Included (No App)',
     },
@@ -184,40 +261,65 @@ const BOOKS = [
     shortKey: 'medicine',
     folder: 'medicine_colour_128p_v10',
     previewDir: 'temp_backups/kdp_previews_med_v10',
-    paperLabel: 'FOR EDEXCEL GCSE (9–1) · PAPER 1 (1HI0/11)',
-    paperCodeShort: 'Paper 1 · 1HI0/11',
+    paperPill: 'PAPER 1 · 1HI0/11',
     shortTitle: 'Medicine in Britain',
     years: 'c1250–present',
-    accent: '#7C2D12',
-    accentSoft: '#FBBF24',
+    heroSub: '128 Colour Pages · Recall · Ypres Atlas · 7 Models',
+    accent: '#1E3A8A',
+    accentSoft: '#93C5FD',
     pages: 128,
-    recallCount: 27,
-    mapCount: 1,
-    mapLabel: 'Rotated Ypres Atlas',
-    modelLabel: 'Mock Paper + 7 Models',
     shots: {
-      map: 'p33.png',
+      topic: 'p24.png',
       model: 'p112.png',
+      map: 'p33.png',
       recallL: 'p44.png',
       recallR: 'p45.png',
     },
-    mapExtract: { mode: 'rotated90', left: 0.122, top: 0.052, width: 0.760, height: 0.879 },
-    modelExtract: { top: 0.03, height: 0.61 },
-    modelCards: [
-      ['BLUE & YELLOW HIGHLIGHTS', 'Content & Own Knowledge', 'Pairs Western Front Sources A & B with precise 1914–18 medical facts.'],
-      ['PURPLE HIGHLIGHTS', 'Active NOP Provenance', 'Purposeful utility analysis — zero lazy comments dismissing official photos.'],
-      ['GREEN HIGHLIGHTS', 'Balanced Mark Judgement', 'Full Q1–Q4 plus facing 16+4 SPaG spreads for both Q5 and Q6 essays.'],
+    topicQrMasks: [
+      { x: 0.846, y: 0.025, w: 0.102, h: 0.075, label: 'AUDIO' },
+      { x: 0.422, y: 0.365, w: 0.080, h: 0.068, label: 'AUDIO' },
+      { x: 0.868, y: 0.365, w: 0.080, h: 0.068, label: 'AUDIO' },
     ],
-    mapCardTitle: 'Rotated Western Front Atlas',
-    mapCardDesc: 'Full-page Ypres Salient & sector map, evacuation chain & 7 visual comparison guides (Four Humours to Penicillin).',
-    quizCardDesc: '80 quick-fire 5-era & Mixed questions, bolded 2-page Answer Key, 5-page Fillable Timeline & 80-minute Exam Clock.',
-    altPrefix: 'Edexcel GCSE Medicine c1250-present Colour Guide',
+    topicTopBox: { left: 0.02, top: 0.015, width: 0.96, height: 0.425 },
+    topicBotBox: { left: 0.02, top: 0.440, width: 0.96, height: 0.490 },
+    topicBarTitle: 'Visual Guides · Flowcharts, Archival Plates & Exam Traps',
+    topicCaps: ['Archival Surgery Plates · Pain vs Asepsis', '3-Barrier Flowchart, Mortality Drops & Exam Trap'],
+    modelHeaderBox: { left: 0.02, top: 0.015, width: 0.96, height: 0.115 },
+    modelProseBox: { left: 0.02, top: 0.135, width: 0.59, height: 0.505 },
+    modelCalloutBox: { left: 0.61, top: 0.135, width: 0.37, height: 0.505 },
+    modelBottomBox: { left: 0.02, top: 0.875, width: 0.96, height: 0.070 },
+    modelBarTitle: 'Grade 8–9 Model Answers — Decoded Sentence by Sentence',
+    mapExtract: { mode: 'rotated90', left: 0.122, top: 0.052, width: 0.760, height: 0.879 },
+    recallCropH: 0.66,
+    altPrefix: 'Edexcel GCSE History Medicine c1250-present',
     coverCropRatio: { spineIn: 0.28826 },
+    nativeCopy: [
+      {
+        heading: 'All-in-One Value: 128 Full-Colour Pages Replacing 2-3 Guides',
+        body: 'Stop passive highlighting and turn every 10-minute session into active exam recall. Designed for Edexcel GCSE (9-1) History Paper 1 Option 11 (1HI0/11), this 128-page full-colour paperback covers c1250-present plus the Western Front (1914-18) — replacing a separate revision guide, write-in workbook, mock paper, and audio app.',
+      },
+      {
+        heading: '7 Visual Focus Guides Turn Complex History Into Memorable Stories',
+        body: 'Alongside 27 structured topic pages, 7 bespoke visual guides decode the Four Humours, 1349 vs 1665 Plague streets, John Snow and Bazalgette, the 3-Barrier Surgical Revolution (pain, infection, blood loss), Penicillin, the 775-Year Matrix, and the 4-Stage Evacuation Chain.',
+      },
+      {
+        heading: 'Grade 8-9 Model Answers — Decoded Sentence by Sentence',
+        body: 'Includes a complete Paper 1 Mock Exam Paper embedding Western Front Sources A & B directly on the page, plus 7 colour-annotated Grade 8-9 models covering Q1(a)/(b), Q2(a), Q2(b), Q3, Q4, and facing 16+4 SPaG spreads for both Q5 and Q6. Highlighted prose, Level 2 vs Level 3 contrast tables, and archive tips show exactly how top marks are won.',
+      },
+      {
+        heading: '5-Minute Parent Check, Western Front Atlas & Included Studio Audio',
+        body: 'Open any of the 27 facing Active Recall spreads flat: hold the left-hand 1-Min Recall Key (no History degree needed) while your teenager writes or speaks on 8.5 mm lines, then green-pen gaps together. Includes the giant full-page Western Front & Ypres Salient Atlas map, 80 quiz questions with bolded answers, a 5-page fillable timeline, Q2(b) Archive Bank, and included British two-voice Studio Audio.',
+      },
+      {
+        heading: 'Consistent Full-Colour Edexcel GCSE History Series',
+        body: 'Collect the exact Edexcel papers your school studies with the same calm, structured design across Paper 1 (Medicine in Britain), Paper 2 (The Cold War and Conflict in the Middle East), and Paper 3 (Weimar & Nazi Germany). Independent publication — not endorsed by Pearson Education Ltd.',
+      },
+    ],
     comparisonRow: {
       paper: 'Paper 1 (1HI0/11)',
       pages: '128 Full-Colour',
       recall: '27 Facing Spreads',
-      maps: 'Rotated Ypres Atlas',
+      maps: 'Western Front Atlas',
       models: 'Mock Paper + 7 Models',
       audio: 'Included (No App)',
     },
@@ -236,7 +338,7 @@ const esc = (s) =>
 // =========================================================================
 const URL_RE = /historystep\.co\.uk|\.co\.uk\b|\.com\b|https?:\/\/|www\./i;
 const PROMO_RE =
-  /\bfree\b|\bbonus\b|\bbest\b|\bcheapest\b|\bcheaper\b|\bsave\b|\bdiscount\b|\bsale\b|\bbuy\s+now\b|\badd\s+to\s+cart\b|#1\b|\bnew\b|\blatest\b|\bordering\s+bulk\b|\bbulk\s+class\b|\bofficial\s+edexcel\b|\bblurt\b/i;
+  /\bfree\b|\bbonus\b|\bbest\b|\bcheapest\b|\bcheaper\b|\bsave\b|\bdiscount\b|\bsale\b|\bbuy\s+now\b|\badd\s+to\s+cart\b|#1\b|\bnew\b|\blatest\b|\bordering\s+bulk\b|\bbulk\s+class\b|\bofficial\s+edexcel\b|\bblurt\b|\bscan\s+qr\b/i;
 const SCHOOL_RE = new RegExp(['meon' + 'cross', 'the\\s+history\\s+department'].join('|'), 'i');
 
 function stripHtmlForCheck(html) {
@@ -258,60 +360,32 @@ function checkCompliance(text, label) {
   const clean = stripHtmlForCheck(text);
   for (const [kind, re] of [
     ['URL/domain', URL_RE],
-    ['Amazon-rejected promo word', PROMO_RE],
+    ['Amazon-rejected phrase', PROMO_RE],
     ['Banned school/brand phrase', SCHOOL_RE],
   ]) {
     const m = clean.match(re);
-    if (m) {
-      throw new Error(`KDP A+ Compliance FAIL (${label}) — ${kind}: "${m[0]}"`);
-    }
+    if (m) throw new Error(`KDP A+ Compliance FAIL (${label}) — ${kind}: "${m[0]}"`);
   }
 }
 
 // =========================================================================
-// PIXEL-CLEAN SHARP IMAGE PREPARATION (ZERO QRs & ZERO .co.uk URLs!)
+// SHARP HELPERS — TWO-STEP SAFE EXTRACT + ROTATE + QR MASKING
 // =========================================================================
-async function sampleFrontCoverBarHex(covBuf, fx, fw, fy, fh) {
-  const sx = Math.min(fx + Math.round(fw * 0.68), fx + fw - 4);
-  const sy = Math.min(fy + Math.round(fh * 0.96), fy + fh - 4);
-  const raw = await sharp(covBuf).extract({ left: sx, top: sy, width: 4, height: 4 }).raw().toBuffer();
-  return '#' + [raw[0], raw[1], raw[2]].map((v) => v.toString(16).padStart(2, '0')).join('');
-}
-
-async function frontCoverBuffer(book, { maskUrl = true } = {}) {
+async function frontCoverBuffer(book) {
   const covPath = path.join(ROOT, book.previewDir, 'kdp_wrap_cover.png');
   const covBuf = fs.readFileSync(covPath);
   const meta = await sharp(covBuf).metadata();
   const bleedIn = 0.125;
   const trimW = 8.5;
   const totalWIn = bleedIn + trimW + book.coverCropRatio.spineIn + trimW + bleedIn;
-  const totalHIn = 11.25;
   const fx = Math.round(((bleedIn + trimW + book.coverCropRatio.spineIn) / totalWIn) * meta.width);
-  const fy = Math.round((bleedIn / totalHIn) * meta.height);
+  const fy = Math.round((bleedIn / 11.25) * meta.height);
   const fw = Math.min(Math.round((trimW / totalWIn) * meta.width), meta.width - fx);
-  const fh = Math.min(Math.round((11.0 / totalHIn) * meta.height), meta.height - fy);
-
-  let pipeline = sharp(covBuf).extract({ left: fx, top: fy, width: fw, height: fh });
-  if (maskUrl) {
-    const barHex = await sampleFrontCoverBarHex(covBuf, fx, fw, fy, fh);
-    const patchX = Math.round(fw * 0.720);
-    const patchY = Math.round(fh * 0.936);
-    const patchW = fw - patchX - Math.round(fw * 0.032);
-    const patchH = Math.round(fh * 0.048);
-    const svgPatch = Buffer.from(
-      `<svg xmlns="http://www.w3.org/2000/svg" width="${patchW}" height="${patchH}">
-        <rect x="0" y="0" width="${patchW}" height="${patchH}" fill="${barHex}"/>
-        <rect x="4" y="4" width="${patchW - 8}" height="${patchH - 8}" rx="2" fill="none" stroke="#C9932F" stroke-width="2.5"/>
-        <text x="${patchW / 2}" y="${patchH / 2 + 1}" font-family="Arial, sans-serif" font-weight="800" font-size="${Math.round(patchH * 0.30)}" letter-spacing="1.4" fill="#F6CF78" text-anchor="middle" dominant-baseline="middle">FULL-COLOUR GUIDE</text>
-      </svg>`
-    );
-    const frontRaw = await pipeline.png().toBuffer();
-    pipeline = sharp(frontRaw).composite([{ input: svgPatch, left: patchX, top: patchY }]);
-  }
-  return pipeline.png().toBuffer();
+  const fh = Math.min(Math.round((11.0 / 11.25) * meta.height), meta.height - fy);
+  return sharp(covBuf).extract({ left: fx, top: fy, width: fw, height: fh }).png().toBuffer();
 }
 
-async function bufToJpegUri(buf, { maxW = 900, maxH = 1200, quality = 90 } = {}) {
+async function bufToJpegUri(buf, { maxW = 1100, maxH = 1100, quality = 91 } = {}) {
   const out = await sharp(buf)
     .resize({ width: maxW, height: maxH, fit: 'inside', withoutEnlargement: true })
     .jpeg({ quality })
@@ -319,323 +393,308 @@ async function bufToJpegUri(buf, { maxW = 900, maxH = 1200, quality = 90 } = {})
   return `data:image/jpeg;base64,${out.toString('base64')}`;
 }
 
-async function buildRecallSheetMaskedUri(fp, { isRight = false } = {}) {
-  const meta = await sharp(fp).metadata();
-  const cropH = Math.round(meta.height * 0.938); // completely strips bottom URL footer!
-  let buf = await sharp(fp).extract({ left: 0, top: 0, width: meta.width, height: cropH }).png().toBuffer();
-
-  if (isRight) {
-    // Completely obliterate top-right QR square (measured at 86.7..93.9% X, 5.8..11.3% Y of full page)
-    const patchX = Math.round(meta.width * 0.835);
-    const patchY = Math.round(meta.height * 0.044);
-    const patchW = Math.round(meta.width * 0.132);
-    const patchH = Math.round(meta.height * 0.092);
-    const badgeSvg = Buffer.from(
-      `<svg xmlns="http://www.w3.org/2000/svg" width="${patchW}" height="${patchH}">
-        <rect x="0" y="0" width="${patchW}" height="${patchH}" fill="#FFFFFF"/>
-        <rect x="6" y="10" width="${patchW - 12}" height="${patchH - 20}" rx="12" fill="#14233C" stroke="#C9932F" stroke-width="5"/>
-        <path d="M${patchW / 2 - 22} ${patchH * 0.44}a22 22 0 0 1 44 0v14h-10v-14a12 12 0 0 0 -24 0v14h-10z" fill="#FDE68A"/>
-        <rect x="${patchW / 2 - 25}" y="${patchH * 0.42}" width="12" height="22" rx="4" fill="#FDE68A"/>
-        <rect x="${patchW / 2 + 13}" y="${patchH * 0.42}" width="12" height="22" rx="4" fill="#FDE68A"/>
-        <text x="${patchW / 2}" y="${patchH * 0.72}" font-family="Arial, sans-serif" font-weight="800" font-size="25" letter-spacing="1.2" fill="#FFFFFF" text-anchor="middle">AUDIO</text>
-        <text x="${patchW / 2}" y="${patchH * 0.84}" font-family="Arial, sans-serif" font-weight="800" font-size="19" letter-spacing="1.1" fill="#FDE68A" text-anchor="middle">INSIDE</text>
-      </svg>`
-    );
-    buf = await sharp(buf).composite([{ input: badgeSvg, left: patchX, top: patchY }]).png().toBuffer();
-  }
-  return bufToJpegUri(buf, { maxW: 640, maxH: 900, quality: 89 });
+async function makeBadgeSvg(patchW, patchH, label = 'AUDIO') {
+  const rx = Math.max(6, Math.round(Math.min(patchW, patchH) * 0.10));
+  const fsMain = Math.max(14, Math.round(patchH * 0.21));
+  const iconR = Math.max(12, Math.round(Math.min(patchW, patchH) * 0.16));
+  const cx = patchW / 2;
+  const cy = patchH * 0.37;
+  return Buffer.from(
+    `<svg xmlns="http://www.w3.org/2000/svg" width="${patchW}" height="${patchH}">
+      <rect x="0" y="0" width="${patchW}" height="${patchH}" fill="#FFFFFF"/>
+      <rect x="4" y="4" width="${patchW - 8}" height="${patchH - 8}" rx="${rx}" fill="#14233C" stroke="#C9932F" stroke-width="4"/>
+      <path d="M${cx - iconR} ${cy + 2}a${iconR} ${iconR} 0 0 1 ${iconR * 2} 0v${Math.round(iconR * 0.6)}h-7v-${Math.round(iconR * 0.6)}a${iconR - 7} ${iconR - 7} 0 0 0 -${(iconR - 7) * 2} 0v${Math.round(iconR * 0.6)}h-7z" fill="#FDE68A"/>
+      <text x="${cx}" y="${patchH * 0.77}" font-family="Arial, sans-serif" font-weight="800" font-size="${fsMain}" letter-spacing="1.0" fill="#FFFFFF" text-anchor="middle">${label}</text>
+    </svg>`
+  );
 }
 
-async function buildModelZoomUri(fp, extractCfg) {
-  const meta = await sharp(fp).metadata();
-  const top = Math.round(meta.height * extractCfg.top);
-  const height = Math.round(meta.height * extractCfg.height);
-  const buf = await sharp(fp)
-    .extract({ left: 0, top, width: meta.width, height: Math.min(height, meta.height - top) })
+async function cropBoxUri(srcBuf, m, box, { maxW = 1100, maxH = 900, quality = 92 } = {}) {
+  const left = Math.round(box.left * m.width);
+  const top = Math.round(box.top * m.height);
+  const width = Math.min(Math.round(box.width * m.width), m.width - left);
+  const height = Math.min(Math.round(box.height * m.height), m.height - top);
+  const cropped = await sharp(srcBuf).extract({ left, top, width, height }).png().toBuffer();
+  return bufToJpegUri(cropped, { maxW, maxH, quality });
+}
+
+async function buildTopicMaskedBuf(fp, masks) {
+  const m = await sharp(fp).metadata();
+  const composites = [];
+  for (const mk of masks) {
+    const pw = Math.round(mk.w * m.width);
+    const ph = Math.round(mk.h * m.height);
+    const pl = Math.round(mk.x * m.width);
+    const pt = Math.round(mk.y * m.height);
+    composites.push({ input: await makeBadgeSvg(pw, ph, mk.label || 'AUDIO'), left: pl, top: pt });
+  }
+  const buf = await sharp(fp).composite(composites).png().toBuffer();
+  return { buf, meta: m };
+}
+
+async function buildRecallZoomUri(fp, { cropH = 0.66, isRight = false } = {}) {
+  const m = await sharp(fp).metadata();
+  let buf = await sharp(fp)
+    .extract({ left: 0, top: 0, width: m.width, height: Math.round(m.height * cropH) })
     .png()
     .toBuffer();
-  return bufToJpegUri(buf, { maxW: 1120, maxH: 850, quality: 92 });
+  if (isRight) {
+    const pw = Math.round(m.width * 0.132);
+    const ph = Math.round(m.height * 0.092);
+    const pl = Math.round(m.width * 0.835);
+    const pt = Math.round(m.height * 0.044);
+    buf = await sharp(buf).composite([{ input: await makeBadgeSvg(pw, ph, 'AUDIO'), left: pl, top: pt }]).png().toBuffer();
+  }
+  return bufToJpegUri(buf, { maxW: 720, maxH: 850, quality: 91 });
 }
 
 async function buildMapHeroUri(fp, cfg) {
-  const meta = await sharp(fp).metadata();
-  const left = Math.round(meta.width * cfg.left);
-  const top = Math.round(meta.height * cfg.top);
-  const width = Math.min(Math.round(meta.width * cfg.width), meta.width - left);
-  const height = Math.min(Math.round(meta.height * cfg.height), meta.height - top);
-  let pipe = sharp(fp).extract({ left, top, width, height });
-  if (cfg.mode === 'rotated90') pipe = pipe.rotate(90);
-  const buf = await pipe.png().toBuffer();
-  return bufToJpegUri(buf, { maxW: 1080, maxH: 900, quality: 91 });
+  const m = await sharp(fp).metadata();
+  const left = Math.round(m.width * cfg.left);
+  const top = Math.round(m.height * cfg.top);
+  const width = Math.min(Math.round(m.width * cfg.width), m.width - left);
+  const height = Math.min(Math.round(m.height * cfg.height), m.height - top);
+  const cropped = await sharp(fp).extract({ left, top, width, height }).png().toBuffer();
+  const finalBuf = cfg.mode === 'rotated90' ? await sharp(cropped).rotate(90).png().toBuffer() : cropped;
+  return bufToJpegUri(finalBuf, { maxW: 1120, maxH: 900, quality: 92 });
 }
 
 async function writeComparisonCover150x300(frontBuf, outFp) {
   await sharp(frontBuf)
     .resize({ width: 146, height: 292, fit: 'contain', background: { r: 255, g: 255, b: 255, alpha: 1 } })
-    .extend({
-      top: 4,
-      bottom: 4,
-      left: 2,
-      right: 2,
-      background: { r: 255, g: 255, b: 255, alpha: 1 },
-    })
+    .extend({ top: 4, bottom: 4, left: 2, right: 2, background: { r: 255, g: 255, b: 255, alpha: 1 } })
     .flatten({ background: { r: 255, g: 255, b: 255 } })
     .jpeg({ quality: 92 })
     .toFile(outFp);
   const m = await sharp(outFp).metadata();
-  if (m.width !== 150 || m.height !== 300) {
-    throw new Error(`Comparison cover bad size ${outFp}: ${m.width}x${m.height}`);
-  }
+  if (m.width !== 150 || m.height !== 300) throw new Error(`Comparison cover bad size: ${m.width}x${m.height}`);
 }
 
 // =========================================================================
-// MOBILE-FIRST 5-MODULE HTML TEMPLATES (970 x 600 px EXACT)
+// PURE VISUAL 970 x 600 px BANNER TEMPLATES (NO TINY BODY TEXT!)
 // =========================================================================
 function baseCss(accent, accentSoft) {
   return `
-@font-face { font-family: 'Cinzel'; src: url('${FONTS.cinzel}') format('woff2'); font-weight: 700; }
+@font-face { font-family: 'Cinzel'; src: url('${FONTS.cinzel}') format('woff2'); font-weight: 700 900; }
 @font-face { font-family: 'Lora'; src: url('${FONTS.lora}') format('woff2'); font-weight: 400 700; }
 @font-face { font-family: 'Inter'; src: url('${FONTS.inter}') format('woff2'); font-weight: 400 800; }
 * { box-sizing: border-box; margin: 0; padding: 0; }
 body { width: 970px; height: 600px; overflow: hidden; font-family: 'Inter', Arial, sans-serif; background: #FAF7F0; color: #0F172A; }
 .canvas { width: 970px; height: 600px; position: relative; overflow: hidden; display: flex; flex-direction: column; }
 .navy-bg { background: linear-gradient(135deg, #162B4D 0%, #0D1B30 100%); color: #FFFFFF; }
-.top-stripe { height: 7px; background: ${accent}; width: 100%; flex: 0 0 auto; }
+.top-stripe { height: 8px; background: ${accent}; width: 100%; flex: 0 0 auto; }
 .gold-rule { height: 3px; background: #C9932F; width: 100%; flex: 0 0 auto; }
-.pill { display: inline-block; background: ${accent}; color: #FFFFFF; font-size: 11.5px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; padding: 6px 13px; border-radius: 99px; }
-.kicker { font-size: 11.5px; font-weight: 800; letter-spacing: 0.11em; text-transform: uppercase; color: ${accent}; }
-.kicker-light { font-size: 11.5px; font-weight: 800; letter-spacing: 0.11em; text-transform: uppercase; color: #FDE68A; }
-.page-shot { background: #FFFFFF; border: 1.5px solid rgba(15,23,42,0.18); border-radius: 6px; box-shadow: 0 12px 26px rgba(7,15,29,0.28); overflow: hidden; }
-.page-shot img { width: 100%; height: 100%; object-fit: contain; display: block; background: #FFFFFF; }
+.bar-hdr { background: #14233C; color: #FFFFFF; padding: 15px 30px 13px; border-bottom: 3px solid #C9932F; display: flex; align-items: center; justify-content: space-between; }
+.bar-hdr h2 { font-family: 'Lora', serif; font-size: 24px; font-weight: 700; color: #FFFFFF; line-height: 1.08; }
+.bar-hdr span { font-size: 11px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: #FDE68A; white-space: nowrap; }
 .soft { color: ${accentSoft}; }
+.shot-card { background: #FFFFFF; border: 2px solid #94A3B8; border-radius: 7px; box-shadow: 0 10px 22px rgba(15,23,42,0.16); overflow: hidden; display: flex; align-items: center; justify-content: center; padding: 5px; }
+.shot-card img { width: 100%; height: 100%; object-fit: contain; display: block; }
 `;
 }
 
+// Module 1: Clean Navy Hero Banner (giant text readable even at 360px + NEW unmasked cover + map/model/topic peeks)
 function module1Html(book, uris) {
   return `<!DOCTYPE html><html lang="en-GB"><head><meta charset="utf-8"><style>
 ${baseCss(book.accent, book.accentSoft)}
-.m1-body { flex: 1; display: grid; grid-template-columns: 492px 1fr; gap: 18px; padding: 24px 30px 22px; align-items: center; }
-.m1-left h1 { font-family: 'Lora', serif; font-size: 36px; line-height: 1.07; margin: 12px 0 10px; color: #FFFFFF; }
-.m1-hook { font-size: 15.2px; line-height: 1.42; color: #DBEAFE; margin-bottom: 16px; }
-.m1-steps { display: flex; flex-direction: column; gap: 9px; margin-bottom: 16px; }
-.m1-step { background: rgba(255,255,255,0.09); border-left: 4px solid #C9932F; border-radius: 0 6px 6px 0; padding: 10px 13px; font-size: 14.2px; color: #F8FAFC; line-height: 1.3; }
-.m1-step b { color: #FDE68A; }
-.m1-eco { background: #FFFBEB; color: #0F172A; border: 2px solid #C9932F; border-radius: 7px; padding: 11px 14px; }
-.m1-eco b { display: block; font-size: 11.8px; font-weight: 800; letter-spacing: 0.05em; text-transform: uppercase; color: #92400E; margin-bottom: 3px; }
-.m1-eco span { display: block; font-size: 13.2px; font-weight: 700; color: #14233C; line-height: 1.28; }
-.m1-stage { position: relative; height: 526px; }
-.shot-map { position: absolute; width: 256px; height: 184px; right: 2px; top: 34px; transform: rotate(3.2deg); z-index: 1; border: 2px solid #E2E8F0; }
-.shot-model { position: absolute; width: 252px; height: 194px; right: 0; bottom: 32px; transform: rotate(-2.8deg); z-index: 2; border: 2px solid #E2E8F0; }
-.shot-cover { position: absolute; width: 286px; height: 372px; left: 2px; top: 72px; z-index: 3; border: 2.5px solid #C9932F; box-shadow: 0 18px 36px rgba(0,0,0,0.52); }
-.stat-ribbon { position: absolute; left: 2px; bottom: 16px; z-index: 4; background: ${book.accent}; color: #FFFFFF; border: 1.5px solid #FDE68A; border-radius: 5px; padding: 6px 12px; font-size: 12px; font-weight: 800; letter-spacing: 0.03em; box-shadow: 0 6px 14px rgba(0,0,0,0.35); }
+.m1-body { flex: 1; display: grid; grid-template-columns: 446px 1fr; gap: 18px; padding: 26px 28px 24px 36px; align-items: center; }
+.pill { display: inline-block; background: ${book.accent}; color: #FFFFFF; font-size: 13px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; padding: 7px 14px; border-radius: 3px; border: 1.5px solid #C9932F; margin-bottom: 18px; }
+.m1-left h1 { font-family: 'Cinzel', serif; font-size: 40px; line-height: 1.06; color: #FFFFFF; margin-bottom: 12px; letter-spacing: 0.01em; }
+.m1-years { font-family: 'Cinzel', serif; font-size: 27px; font-weight: 800; color: #F6CF78; letter-spacing: 0.08em; margin-bottom: 20px; }
+.m1-sub { font-size: 19px; font-weight: 700; color: #E2EBF5; line-height: 1.32; padding-top: 16px; border-top: 2px solid #C9932F; }
+.m1-stage { position: relative; height: 520px; }
+.peek { position: absolute; background: #FFFFFF; border: 2px solid #CBD5E1; border-radius: 6px; box-shadow: 0 12px 24px rgba(0,0,0,0.42); overflow: hidden; }
+.peek img { width: 100%; height: 100%; object-fit: contain; display: block; background: #FFFFFF; }
+.p-map { width: 252px; height: 180px; right: 2px; top: 26px; transform: rotate(3.4deg); z-index: 1; }
+.p-topic { width: 238px; height: 170px; right: 10px; top: 182px; transform: rotate(-1.5deg); z-index: 2; }
+.p-model { width: 248px; height: 176px; right: 2px; bottom: 20px; transform: rotate(-3.2deg); z-index: 2; }
+.p-cover { width: 294px; height: 382px; left: 0; top: 68px; z-index: 4; border: 2.5px solid #C9932F; border-radius: 4px; box-shadow: 0 18px 38px rgba(0,0,0,0.55); }
+.audio-pill { position: absolute; left: 8px; bottom: 18px; z-index: 5; background: #F6CF78; color: #112038; border: 2px solid #112038; border-radius: 99px; padding: 7px 15px; font-size: 13.5px; font-weight: 800; letter-spacing: 0.04em; box-shadow: 0 6px 14px rgba(0,0,0,0.35); }
 </style></head><body><div class="canvas navy-bg">
   <div class="top-stripe"></div><div class="gold-rule"></div>
   <div class="m1-body">
     <div class="m1-left">
-      <span class="pill">${esc(book.paperLabel)}</span>
-      <h1>${esc(book.shortTitle)}<br><span class="soft">${esc(book.years)}</span></h1>
-      <p class="m1-hook">Stop passive highlighting — turn every 10-minute session into active exam recall with maps, models &amp; calm audio.</p>
-      <div class="m1-steps">
-        <div class="m1-step"><b>1 · Revise Visually:</b> ${book.pages} colour pages &amp; ${esc(book.mapLabel)}.</div>
-        <div class="m1-step"><b>2 · Recall From Memory:</b> ${book.recallCount} facing write-in spreads.</div>
-        <div class="m1-step"><b>3 · Practise to Grade 9:</b> ${esc(book.modelLabel)}.</div>
-      </div>
-      <div class="m1-eco">
-        <b>&#127911; Included Audio &amp; Online Companion</b>
-        <span>2-Voice British Recaps &middot; Source Audio Tours &middot; 5-Ring Mind Maps &middot; No App or Login</span>
-      </div>
+      <div class="pill">Edexcel GCSE (9–1) History &middot; ${esc(book.paperPill)}</div>
+      <h1>${esc(book.shortTitle)}</h1>
+      <div class="m1-years">${esc(book.years)}</div>
+      <div class="m1-sub">${esc(book.heroSub).replace(/(\d+)\s+(Models|Atlas)/g, '$1&nbsp;$2')}</div>
     </div>
     <div class="m1-stage">
-      <div class="page-shot shot-map"><img src="${uris.mapHero}" alt=""></div>
-      <div class="page-shot shot-model"><img src="${uris.modelZoom}" alt=""></div>
-      <div class="page-shot shot-cover"><img src="${uris.cover}" alt=""></div>
-      <div class="stat-ribbon">${book.pages} Colour Pages &middot; 80-Q Quiz &middot; Timeline</div>
+      <div class="peek p-map"><img src="${uris.mapHero}" alt=""></div>
+      <div class="peek p-topic"><img src="${uris.topicTop}" alt=""></div>
+      <div class="peek p-model"><img src="${uris.modelProse}" alt=""></div>
+      <div class="peek p-cover"><img src="${uris.cover}" alt=""></div>
+      <div class="audio-pill">Studio Audio Included</div>
     </div>
   </div>
 </div></body></html>`;
 }
 
+// Module 2: NEW Crown Jewel — Flagship Topic Page 2-Panel Close-Up
 function module2Html(book, uris) {
+  const caps = book.topicCaps || ['Top Half · Timeline, Clear Notes & Audio Photo', 'Lower Half · Debate, Exam Verdict & Active Studio'];
   return `<!DOCTYPE html><html lang="en-GB"><head><meta charset="utf-8"><style>
 ${baseCss(book.accent, book.accentSoft)}
-.m2-hdr { background: #14233C; color: #FFFFFF; padding: 20px 32px 16px; border-bottom: 3px solid #C9932F; }
-.m2-hdr h2 { font-family: 'Lora', serif; font-size: 28px; color: #FFFFFF; margin-top: 3px; line-height: 1.1; }
-.m2-main { flex: 1; display: grid; grid-template-columns: 584px 1fr; gap: 18px; padding: 18px 28px 18px; align-items: stretch; }
-.m2-zoom { background: #FFFFFF; border: 2px solid #94A3B8; border-radius: 7px; box-shadow: 0 10px 24px rgba(15,23,42,0.16); overflow: hidden; display: flex; align-items: center; justify-content: center; padding: 6px; }
-.m2-zoom img { width: 100%; height: 100%; object-fit: contain; display: block; }
-.m2-side { display: flex; flex-direction: column; justify-content: space-between; gap: 10px; }
-.m2-card { background: #FFFFFF; border: 1px solid #CBD5E1; border-left: 5px solid var(--c); border-radius: 0 6px 6px 0; padding: 12px 13px; }
-.m2-card .tag { font-size: 10.5px; font-weight: 800; letter-spacing: 0.06em; color: var(--c); text-transform: uppercase; margin-bottom: 3px; }
-.m2-card b { display: block; font-family: 'Lora', serif; font-size: 16.5px; color: #14233C; line-height: 1.15; margin-bottom: 4px; }
-.m2-card p { font-size: 13.4px; line-height: 1.35; color: #334155; }
-.m2-mock { background: #14233C; border-left: 5px solid #C9932F; border-radius: 0 6px 6px 0; padding: 13px 14px; color: #F1F5F9; }
-.m2-mock b { display: block; font-size: 13.5px; color: #FDE68A; margin-bottom: 3px; letter-spacing: 0.02em; }
-.m2-mock p { font-size: 13px; line-height: 1.34; color: #E2E8F0; }
+.m2-grid { flex: 1; display: grid; grid-template-columns: 1fr 1fr; gap: 16px; padding: 16px 22px 14px; align-items: stretch; min-height: 0; }
+.m2-col { display: flex; flex-direction: column; gap: 7px; min-height: 0; }
+.m2-cap { font-size: 12px; font-weight: 800; letter-spacing: 0.055em; text-transform: uppercase; color: ${book.accent}; text-align: center; flex: 0 0 auto; }
+.m2-shot { flex: 1; min-height: 0; }
 </style></head><body><div class="canvas">
   <div class="top-stripe"></div>
-  <div class="m2-hdr">
-    <div class="kicker-light">How Grade 8–9 Marks Are Won &middot; Built-In Mock Exam Paper</div>
-    <h2>Colour-Annotated Model Answers You Can Copy</h2>
+  <div class="bar-hdr">
+    <h2>${esc(book.topicBarTitle)}</h2>
+    <span>Inside ${esc(book.shortTitle)}</span>
   </div>
-  <div class="m2-main">
-    <div class="m2-zoom"><img src="${uris.modelZoom}" alt=""></div>
-    <div class="m2-side">
-      <div class="m2-card" style="--c:#1D4ED8;"><div class="tag">${esc(book.modelCards[0][0])}</div><b>${esc(book.modelCards[0][1])}</b><p>${esc(book.modelCards[0][2])}</p></div>
-      <div class="m2-card" style="--c:#6D28D9;"><div class="tag">${esc(book.modelCards[1][0])}</div><b>${esc(book.modelCards[1][1])}</b><p>${esc(book.modelCards[1][2])}</p></div>
-      <div class="m2-card" style="--c:#047857;"><div class="tag">${esc(book.modelCards[2][0])}</div><b>${esc(book.modelCards[2][1])}</b><p>${esc(book.modelCards[2][2])}</p></div>
-      <div class="m2-mock">
-        <b>Complete Mock Paper Included</b>
-        <p>Write full mock essays in your own exercise book — zero colour print budget wasted on blank ruled booklets.</p>
-      </div>
+  <div class="m2-grid">
+    <div class="m2-col">
+      <div class="shot-card m2-shot"><img src="${uris.topicTop}" alt=""></div>
+      <div class="m2-cap">${esc(caps[0])}</div>
+    </div>
+    <div class="m2-col">
+      <div class="shot-card m2-shot"><img src="${uris.topicBot}" alt=""></div>
+      <div class="m2-cap">${esc(caps[1])}</div>
     </div>
   </div>
 </div></body></html>`;
 }
 
+// Module 3: Full UN-CROPPED Grade 8-9 Model Answer Showcase (incl. Bottom Examiner Trap Box!)
 function module3Html(book, uris) {
   return `<!DOCTYPE html><html lang="en-GB"><head><meta charset="utf-8"><style>
 ${baseCss(book.accent, book.accentSoft)}
-.m3-hdr { padding: 20px 32px 14px; background: #FFFFFF; border-bottom: 3px solid ${book.accent}; }
-.m3-hdr h2 { font-family: 'Lora', serif; font-size: 28px; color: #14233C; margin-top: 3px; line-height: 1.1; }
-.m3-main { flex: 1; display: grid; grid-template-columns: 584px 1fr; gap: 18px; padding: 18px 28px 18px; align-items: stretch; }
-.m3-spreads { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; align-items: center; }
-.sp-col { display: flex; flex-direction: column; gap: 6px; }
-.sp-box { height: 392px; background: #FFFFFF; border: 1.5px solid #94A3B8; border-radius: 5px; box-shadow: 0 8px 18px rgba(15,23,42,0.14); overflow: hidden; display: flex; align-items: center; justify-content: center; }
-.sp-box img { width: 100%; height: 100%; object-fit: contain; display: block; }
-.sp-lbl { font-size: 11.4px; font-weight: 800; letter-spacing: 0.05em; text-transform: uppercase; color: ${book.accent}; text-align: center; }
-.m3-side { display: flex; flex-direction: column; justify-content: space-between; gap: 12px; }
-.m3-step { background: #FFFFFF; border: 1px solid #CBD5E1; border-left: 5px solid ${book.accent}; border-radius: 0 6px 6px 0; padding: 14px 14px; }
-.m3-step b { display: block; font-family: 'Lora', serif; font-size: 16.5px; color: #14233C; margin-bottom: 5px; line-height: 1.16; }
-.m3-step p { font-size: 13.8px; line-height: 1.38; color: #334155; }
-.m3-parent { background: #14233C; border-left: 5px solid #C9932F; border-radius: 0 6px 6px 0; padding: 15px 14px; color: #F1F5F9; }
-.m3-parent b { display: block; font-family: 'Lora', serif; font-size: 16.5px; color: #FDE68A; margin-bottom: 5px; line-height: 1.16; }
-.m3-parent p { font-size: 13.8px; line-height: 1.38; color: #E2E8F0; }
+.m3-wrap { height: 534px; padding: 10px 22px 12px; display: grid; grid-template-rows: 86px 344px 72px; gap: 8px; overflow: hidden; }
+.m3-hdr-shot { padding: 0; border-color: ${book.accent}; background: #3D1833; overflow: hidden; min-height: 0; }
+.m3-hdr-shot img { width: 100%; height: 100%; object-fit: contain; object-position: center; background: #FFFFFF; }
+.m3-mid { display: grid; grid-template-columns: 560px 1fr; gap: 12px; min-height: 0; overflow: hidden; }
+.m3-mid .shot-card { min-height: 0; min-width: 0; height: 344px; padding: 4px; overflow: hidden; }
+.m3-mid .shot-card img { width: 100%; height: 100%; object-fit: contain; object-position: center; }
+.m3-bot-shot { padding: 3px; border-color: #C9932F; background: #FFFBEB; overflow: hidden; min-height: 0; height: 72px; }
+.m3-bot-shot img { width: 100%; height: 100%; object-fit: contain; object-position: center; }
 </style></head><body><div class="canvas">
   <div class="top-stripe"></div>
-  <div class="m3-hdr">
-    <div class="kicker">Open Flat &amp; Cover the Left &middot; ${book.recallCount} Facing Recall Spreads</div>
-    <h2>Active Recall + The 5-Minute Parent Check</h2>
+  <div class="bar-hdr">
+    <h2>${esc(book.modelBarTitle)}</h2>
+    <span>${esc(book.paperPill)}</span>
   </div>
-  <div class="m3-main">
-    <div class="m3-spreads">
-      <div class="sp-col">
-        <div class="sp-box"><img src="${uris.recallL}" alt=""></div>
-        <div class="sp-lbl">Left &middot; 1-Min Recall Key</div>
-      </div>
-      <div class="sp-col">
-        <div class="sp-box"><img src="${uris.recallR}" alt=""></div>
-        <div class="sp-lbl">Right &middot; 8.5 mm Write-In Sheet</div>
-      </div>
+  <div class="m3-wrap">
+    <div class="shot-card m3-hdr-shot"><img src="${uris.modelHdr}" alt=""></div>
+    <div class="m3-mid">
+      <div class="shot-card"><img src="${uris.modelProse}" alt=""></div>
+      <div class="shot-card"><img src="${uris.modelCallout}" alt=""></div>
     </div>
-    <div class="m3-side">
-      <div class="m3-step"><b>1 · Cover Left &amp; Recall</b><p>Write or speak key facts from memory on spacious <b>8.5&nbsp;mm lines</b> — then green-pen every gap.</p></div>
-      <div class="m3-step"><b>2 · Included Studio Audio</b><p>Scan inside the book for calm 2-voice British recaps — no app, login, or subscription needed.</p></div>
-      <div class="m3-parent"><b>3 · 5-Minute Parent Check</b><p>No History degree needed: hold the left Key while your teen recalls aloud, then tick off together.</p></div>
-    </div>
+    <div class="shot-card m3-bot-shot"><img src="${uris.modelBot}" alt=""></div>
   </div>
 </div></body></html>`;
 }
 
+// Module 4: Tight Zoomed Facing Recall Spread (Left Key + Right Write-In) + HUGE Upright Map
 function module4Html(book, uris) {
   return `<!DOCTYPE html><html lang="en-GB"><head><meta charset="utf-8"><style>
 ${baseCss(book.accent, book.accentSoft)}
-.m4-hdr { background: #14233C; color: #FFFFFF; padding: 20px 32px 15px; border-bottom: 3px solid #C9932F; }
-.m4-hdr h2 { font-family: 'Lora', serif; font-size: 27px; color: #FFFFFF; margin-top: 3px; line-height: 1.1; }
-.m4-main { flex: 1; display: grid; grid-template-columns: 522px 1fr; gap: 20px; padding: 20px 30px 20px; align-items: stretch; }
-.m4-map { background: #FFFFFF; border: 2px solid #94A3B8; border-radius: 7px; box-shadow: 0 10px 22px rgba(15,23,42,0.16); overflow: hidden; display: flex; align-items: center; justify-content: center; padding: 7px; }
-.m4-map img { width: 100%; height: 100%; object-fit: contain; display: block; }
-.m4-side { display: flex; flex-direction: column; justify-content: space-between; gap: 12px; }
-.m4-card { background: #FFFFFF; border: 1px solid #CBD5E1; border-top: 4px solid ${book.accent}; border-radius: 0 0 7px 7px; padding: 14px 15px; }
-.m4-card .k { font-size: 10.5px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: ${book.accent}; margin-bottom: 4px; }
-.m4-card b { display: block; font-family: 'Lora', serif; font-size: 17px; color: #14233C; line-height: 1.16; margin-bottom: 5px; }
-.m4-card p { font-size: 13.8px; line-height: 1.38; color: #334155; }
-.m4-card.eco { background: #FFFBEB; border: 1.5px solid #C9932F; border-top: 4px solid #C9932F; }
-.m4-card.eco .k { color: #92400E; }
+.m4-grid { flex: 1; display: grid; grid-template-columns: 454px 1fr; gap: 16px; padding: 16px 20px 14px; align-items: stretch; }
+.m4-panel { display: flex; flex-direction: column; gap: 7px; }
+.m4-recall-pair { flex: 1; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.m4-cap { font-size: 12px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: ${book.accent}; text-align: center; }
+.m4-map { flex: 1; }
 </style></head><body><div class="canvas">
   <div class="top-stripe"></div>
-  <div class="m4-hdr">
-    <div class="kicker-light">Inside ${esc(book.shortTitle)} (${book.pages} Full-Colour Pages)</div>
-    <h2>Custom Maps, 80-Q Quiz &amp; Online Companion</h2>
+  <div class="bar-hdr">
+    <h2>Facing Active Recall &amp; Giant Historical Maps</h2>
+    <span>8.5 mm Write-In + Upright Atlas</span>
   </div>
-  <div class="m4-main">
-    <div class="m4-map"><img src="${uris.mapHero}" alt=""></div>
-    <div class="m4-side">
-      <div class="m4-card">
-        <div class="k">Original GIS Cartography</div>
-        <b>${esc(book.mapCardTitle)}</b>
-        <p>${esc(book.mapCardDesc)}</p>
+  <div class="m4-grid">
+    <div class="m4-panel">
+      <div class="m4-recall-pair">
+        <div class="shot-card"><img src="${uris.recallL}" alt=""></div>
+        <div class="shot-card"><img src="${uris.recallR}" alt=""></div>
       </div>
-      <div class="m4-card">
-        <div class="k">Test &amp; Organise</div>
-        <b>80-Q Quiz, Key &amp; Fillable Timeline</b>
-        <p>${esc(book.quizCardDesc)}</p>
-      </div>
-      <div class="m4-card eco">
-        <div class="k">&#127911; Included Digital Ecosystem</div>
-        <b>Online Audio &amp; Revision Companion</b>
-        <p>Scan inside the book for British 2-voice recaps, museum source tours &amp; interactive 5-ring mind maps. Zero logins or subscriptions.</p>
-      </div>
+      <div class="m4-cap">Cover Left &middot; Write From Memory &middot; Parent Check</div>
+    </div>
+    <div class="m4-panel">
+      <div class="shot-card m4-map"><img src="${uris.mapHero}" alt=""></div>
+      <div class="m4-cap">Giant Full-Page Historical Atlas Map (Upright View)</div>
     </div>
   </div>
 </div></body></html>`;
 }
 
+// Module 5: Pure Visual 4-Cover Series Shelf (giant title + zero tiny bullet cards)
 function module5Html(book, allCoverUris) {
-  const seriesItems = BOOKS.map(
+  const items = BOOKS.map(
     (b) => `
-    <div class="sr-item${b.unitId === book.unitId ? ' active' : ''}">
-      <div class="sr-cov"><img src="${allCoverUris[b.unitId]}" alt=""></div>
-      <div class="sr-lbl"><b>${esc(b.shortTitle)}</b><span>${esc(b.pages)}p Colour</span></div>
+    <div class="sr-card${b.unitId === book.unitId ? ' active' : ''}">
+      <div class="sr-img"><img src="${allCoverUris[b.unitId]}" alt=""></div>
+      <b>${esc(b.shortTitle)}</b>
+      <span>${esc(b.paperPill)} &middot; ${b.pages}p</span>
     </div>`
   ).join('');
   return `<!DOCTYPE html><html lang="en-GB"><head><meta charset="utf-8"><style>
 ${baseCss(book.accent, book.accentSoft)}
-.m5-body { flex: 1; display: grid; grid-template-columns: 394px 1fr; gap: 22px; padding: 24px 30px 18px; align-items: stretch; }
-.m5-left { display: flex; flex-direction: column; justify-content: space-between; }
-.m5-left h2 { font-family: 'Lora', serif; font-size: 26px; line-height: 1.12; color: #FFFFFF; margin: 7px 0 12px; }
-.m5-ticks { display: flex; flex-direction: column; gap: 9px; }
-.m5-tk { background: rgba(255,255,255,0.09); border-left: 4px solid #C9932F; border-radius: 0 5px 5px 0; padding: 10px 12px; font-size: 13px; line-height: 1.34; color: #E2E8F0; }
-.m5-tk b { color: #FDE68A; }
-.m5-disc { font-size: 9.8px; line-height: 1.36; color: #CBD5E1; border-top: 1px solid rgba(255,255,255,0.16); padding-top: 8px; }
-.m5-right { background: #FAF7F0; border-radius: 8px; padding: 18px 18px 16px; display: flex; flex-direction: column; justify-content: space-between; color: #0F172A; }
-.m5-right h3 { font-family: 'Lora', serif; font-size: 21px; color: #14233C; margin-bottom: 4px; }
-.m5-right .sub { font-size: 12.8px; color: #334155; margin-bottom: 12px; line-height: 1.32; }
-.sr-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
-.sr-item { display: flex; flex-direction: column; align-items: center; gap: 7px; padding: 7px 5px; border-radius: 6px; border: 1.5px solid transparent; }
-.sr-item.active { background: #FFFFFF; border-color: ${book.accent}; box-shadow: 0 4px 12px rgba(15,23,42,0.12); }
-.sr-cov { width: 100%; height: 184px; border-radius: 3px; overflow: hidden; box-shadow: 0 5px 12px rgba(15,23,42,0.18); background: #FAF7F0; display: flex; align-items: center; justify-content: center; }
-.sr-cov img { width: 100%; height: 100%; object-fit: contain; object-position: center; display: block; }
-.sr-lbl { text-align: center; }
-.sr-lbl b { display: block; font-size: 11px; color: #14233C; line-height: 1.18; }
-.sr-lbl span { display: block; font-size: 9.8px; font-weight: 800; color: ${book.accent}; margin-top: 2px; }
-.m5-note { background: #14233C; border-left: 4px solid #C9932F; border-radius: 0 6px 6px 0; padding: 13px 14px; color: #F1F5F9; font-size: 12.8px; line-height: 1.38; }
-.m5-note b { color: #FDE68A; }
+.m5-hdr { padding: 26px 32px 14px; text-align: center; }
+.m5-hdr h2 { font-family: 'Cinzel', serif; font-size: 31px; color: #FFFFFF; letter-spacing: 0.02em; margin-bottom: 6px; }
+.m5-hdr p { font-size: 16.5px; font-weight: 600; color: #FDE68A; }
+.m5-shelf { flex: 1; background: #FAF7F0; margin: 4px 28px 20px; border-radius: 9px; padding: 20px 18px 16px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; align-items: stretch; }
+.sr-card { display: flex; flex-direction: column; align-items: center; gap: 7px; padding: 8px; border-radius: 7px; border: 2px solid transparent; }
+.sr-card.active { background: #FFFFFF; border-color: ${book.accent}; box-shadow: 0 6px 16px rgba(15,23,42,0.12); }
+.sr-img { flex: 1; width: 100%; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+.sr-img img { max-width: 100%; max-height: 312px; width: auto; height: auto; object-fit: contain; display: block; box-shadow: 0 8px 18px rgba(15,23,42,0.24); border-radius: 2px; }
+.sr-card b { font-size: 13.5px; color: #14233C; text-align: center; line-height: 1.16; }
+.sr-card span { font-size: 11px; font-weight: 800; color: ${book.accent}; text-align: center; }
 </style></head><body><div class="canvas navy-bg">
   <div class="top-stripe"></div><div class="gold-rule"></div>
-  <div class="m5-body">
-    <div class="m5-left">
-      <div>
-        <div class="kicker-light">Why Families Choose HistoryStep</div>
-        <h2>Calm, Structured GCSE Revision — Built for Real Marks</h2>
-        <div class="m5-ticks">
-          <div class="m5-tk"><b>Current Edexcel 1HI0 Aligned:</b> Every timeline stop, quiz prompt &amp; model matches the current syllabus.</div>
-          <div class="m5-tk"><b>Zero Empty Writing Booklets:</b> Pay colour print rates for notes, maps &amp; worked models — not blank exam lines.</div>
-          <div class="m5-tk"><b>Included Studio Audio:</b> Calm 2-voice British recaps &amp; source tours — zero logins or subscriptions.</div>
-          <div class="m5-tk"><b>Genuine Museum Archives:</b> Authentic historical photos &amp; custom vector maps — zero AI artwork.</div>
-        </div>
-      </div>
-      <div class="m5-disc">Independent revision guide for Edexcel GCSE (9–1) History. Not endorsed by, sponsored by, or affiliated with Pearson Education Ltd.</div>
-    </div>
-    <div class="m5-right">
-      <div>
-        <h3>Full-Colour GCSE History Series</h3>
-        <div class="sub">Collect the exact papers your school studies — consistent layout across Papers 1, 2 and 3.</div>
-        <div class="sr-grid">${seriesItems}</div>
-      </div>
-      <div class="m5-note"><b>Consistent Design Across Every Unit:</b> 8.5 &times; 11 in matte paperback with matching colour notes, facing Active Recall spreads, Grade 8&ndash;9 annotated models, 80-Q quiz &amp; fillable timeline.</div>
-    </div>
+  <div class="m5-hdr">
+    <h2>HistoryStep Full-Colour Edexcel GCSE Series</h2>
+    <p>Consistent Design Across Papers 1, 2 &amp; 3 &middot; Collect the Units Your School Studies</p>
   </div>
+  <div class="m5-shelf">${items}</div>
 </div></body></html>`;
+}
+
+// =========================================================================
+// STITCHED DESKTOP + REAL 360 PX RESPONSIVE MOBILE PREVIEW HTML
+// =========================================================================
+function buildDesktopStitchedHtml(book, moduleDataUris) {
+  return `<!DOCTYPE html><html lang="en-GB"><head><meta charset="utf-8"><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { width: 970px; background: #FFFFFF; font-family: Arial, sans-serif; color: #0F1111; }
+.mod { border-bottom: 1px solid #E2E8F0; padding-bottom: 18px; margin-bottom: 18px; }
+.mod img { width: 970px; height: 600px; display: block; }
+.mod-txt { padding: 14px 24px 0; }
+.mod-txt h3 { font-size: 20px; font-weight: 700; color: #0F1111; margin-bottom: 6px; }
+.mod-txt p { font-size: 14.5px; line-height: 1.48; color: #334155; }
+</style></head><body>
+${moduleDataUris.map((uri, i) => `
+  <div class="mod">
+    <img src="${uri}" alt="">
+    <div class="mod-txt">
+      <h3>${esc(book.nativeCopy[i].heading)}</h3>
+      <p>${esc(book.nativeCopy[i].body)}</p>
+    </div>
+  </div>`).join('')}
+</body></html>`;
+}
+
+function buildMobile360Html(book, moduleDataUris) {
+  return `<!DOCTYPE html><html lang="en-GB"><head><meta charset="utf-8"><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { width: 360px; background: #FFFFFF; font-family: Arial, sans-serif; color: #0F1111; }
+.hdr { background: #131921; color: #FFFFFF; font-size: 11px; font-weight: 700; letter-spacing: 0.06em; text-align: center; padding: 10px 8px; }
+.mod { border-bottom: 8px solid #EAEDED; padding-bottom: 14px; }
+.mod img { width: 360px; height: 223px; display: block; }
+.mod-txt { padding: 11px 14px 0; }
+.mod-txt h3 { font-size: 16.5px; font-weight: 700; color: #0F1111; line-height: 1.24; margin-bottom: 5px; }
+.mod-txt p { font-size: 14.5px; line-height: 1.46; color: #222222; }
+</style></head><body>
+<div class="hdr">AMAZON.CO.UK MOBILE 360 PX &middot; NATIVE RESPONSIVE A+</div>
+${moduleDataUris.map((uri, i) => `
+  <div class="mod">
+    <img src="${uri}" alt="">
+    <div class="mod-txt">
+      <h3>${esc(book.nativeCopy[i].heading)}</h3>
+      <p>${esc(book.nativeCopy[i].body)}</p>
+    </div>
+  </div>`).join('')}
+</body></html>`;
 }
 
 function buildComparisonTableMd() {
@@ -655,38 +714,44 @@ function buildComparisonTableMd() {
   ].join('\n');
 }
 
-function buildUploadGuide(book, alts) {
-  for (const [fn, alt] of alts) {
+function buildUploadGuide(book, filesAndAlts) {
+  for (const [fn, alt] of filesAndAlts) {
     if (alt.length > 100) throw new Error(`Alt text > 100 chars for ${book.unitId} ${fn}: (${alt.length}) ${alt}`);
     checkCompliance(alt, `${book.unitId} alt ${fn}`);
+  }
+  for (let i = 0; i < book.nativeCopy.length; i++) {
+    checkCompliance(book.nativeCopy[i].heading, `${book.unitId} native heading M${i + 1}`);
+    checkCompliance(book.nativeCopy[i].body, `${book.unitId} native body M${i + 1}`);
   }
   const compTable = buildComparisonTableMd();
   checkCompliance(compTable, `${book.unitId} comparison table`);
 
-  return `# Amazon KDP A+ Content Upload Guide — ${book.shortTitle} (${book.pages}p Full-Colour · 5-Module Compliant Pack)
+  return `# Amazon KDP A+ Content Upload Guide — ${book.shortTitle} (${book.pages}p · Native Responsive 5-Module Pack)
 
-> **100% KDP Policy Compliant:** Zero QR codes, zero website URLs, zero rejected promotional words (\`"free"\`, \`"bonus"\`, \`"best"\`, \`"new"\`, \`"save"\`), and exact \`970 × 600 px\` PNG modules.
+> **100% KDP Policy Compliant & Mobile-First:** Zero QR codes, zero website URLs, zero rejected promotional words (\`"free"\`, \`"bonus"\`, \`"best"\`, \`"new"\`, \`"save"\`, \`"scan qr"\`). Every module uses Amazon's **Standard Image Header with Text** so iPhone body copy reflows natively at **~15 px** instead of shrinking inside a flat image!
 
-## 1. Module Images & Exact Alt Text (\`<= 100\` chars)
+## 1. Module Images, Alt Text (\`<= 100\` chars) & Native Copy
 
-| Order | File | Exact Dimensions | Alt Text (\`<= 100\` chars) | Chars |
-| :-: | :--- | :---: | :--- | :-: |
-${alts.map(([fn, alt], i) => `| ${i + 1} | \`${fn}\` | \`970 × 600 px\` | \`${alt}\` | ${alt.length} |`).join('\n')}
+${filesAndAlts.map(([fn, alt], i) => `### Module ${i + 1} — \`${fn}\` (\`970 × 600 px\`)
+- **Image Alt Text (${alt.length} chars):** \`${alt}\`
+- **Native Headline:** ${book.nativeCopy[i].heading}
+- **Native Body Text:** ${book.nativeCopy[i].body}
+`).join('\n')}
 
 ## 2. Optional Native Module 5 Upgrade — Clickable ASIN Standard Comparison Chart
-Once **2+ books in this series have live Amazon ASINs**, swap Module \`05_series_why_historystep.png\` inside KDP A+ Content Manager for Amazon's **Standard Comparison Chart** module so shoppers can click directly between books!
+Once **2+ books in this series have live Amazon ASINs**, swap Module 5 for Amazon's **Standard Comparison Chart** module so parents can tap straight between sibling units with live prices and Add-to-Basket buttons!
 
-- **150 × 300 px cover images (URL-masked, exact spec):** ready inside \`comparison_covers/\` (\`weimar_150x300.jpg\`, \`cme_150x300.jpg\`, \`cold_war_150x300.jpg\`, \`medicine_150x300.jpg\`).
+- **150 × 300 px cover JPEGs (exact spec):** ready inside \`comparison_covers/\` (\`weimar_150x300.jpg\`, \`cme_150x300.jpg\`, \`cold_war_150x300.jpg\`, \`medicine_150x300.jpg\`).
 
 ${compTable}
 
 ## 3. Quick Upload Steps (KDP Marketing → A+ Content Manager)
 1. Open **KDP → Marketing → Manage A+ Content → Start creating A+ content**.
-2. Add **5 × Standard Image Header with Text** (or **Standard Single Left / Full Image**) modules in order \`01 → 05\`. *(On Day 1 before sibling ASINs go live, upload \`05_series_why_historystep.png\`; swap to the Native Comparison Chart once 2+ books are live.)*
-3. Upload each PNG verbatim and paste the exact Alt Text above (**never add URLs, QR codes, or "free"** in KDP headline/body fields).
-4. Inspect both previews before clicking **Submit for approval**:
-   - Desktop stitched: \`APLUS_PREVIEW_STITCHED.png\`
-   - Mobile \`360px\` phone check: \`APLUS_MOBILE_PREVIEW_360PX.png\`
+2. Add **5 × Standard Image Header with Text** modules in order \`01 → 05\`.
+3. Upload each \`970 × 600 px\` PNG, paste its exact **Alt Text**, **Native Headline**, and **Native Body Text** from Section 1.
+4. Check both visual previews before clicking **Submit for approval**:
+   - Desktop stitched (image + native text): \`APLUS_PREVIEW_STITCHED.png\`
+   - Mobile \`360 px\` iPhone simulation: \`APLUS_MOBILE_PREVIEW_360PX.png\`
 `;
 }
 
@@ -705,13 +770,13 @@ const browser = await puppeteer.launch({
 });
 
 try {
-  // Pre-cache URL-masked front covers (PNG buffers + data URIs) once for Module 5 + comparison_covers
+  // Load NEW unified URL-free front covers once
   const allCoverBufs = {};
   const allCoverUris = {};
   for (const b of BOOKS) {
-    const buf = await frontCoverBuffer(b, { maskUrl: true });
+    const buf = await frontCoverBuffer(b);
     allCoverBufs[b.unitId] = buf;
-    allCoverUris[b.unitId] = await bufToJpegUri(buf, { maxW: 540, maxH: 700, quality: 92 });
+    allCoverUris[b.unitId] = await bufToJpegUri(buf, { maxW: 600, maxH: 780, quality: 92 });
   }
 
   for (const book of selected) {
@@ -719,99 +784,82 @@ try {
     const compDir = path.join(outDir, 'comparison_covers');
     fs.mkdirSync(compDir, { recursive: true });
 
-    // Remove stale old 4-module filenames so folder stays spotless
     for (const stale of STALE_MODULE_FILES) {
       const sp = path.join(outDir, stale);
       if (fs.existsSync(sp)) fs.unlinkSync(sp);
     }
 
-    // Export exact 150x300 RGB JPEG comparison chart covers for all 4 books
     for (const b of BOOKS) {
       await writeComparisonCover150x300(allCoverBufs[b.unitId], path.join(compDir, `${b.shortKey}_150x300.jpg`));
     }
 
     const pDir = path.join(ROOT, book.previewDir);
+    const { buf: topicMaskedBuf, meta: topicMeta } = await buildTopicMaskedBuf(
+      path.join(pDir, book.shots.topic),
+      book.topicQrMasks
+    );
+    const modelPath = path.join(pDir, book.shots.model);
+    const modelBuf = fs.readFileSync(modelPath);
+    const modelMeta = await sharp(modelBuf).metadata();
+
     const uris = {
       cover: allCoverUris[book.unitId],
+      topicTop: await cropBoxUri(topicMaskedBuf, topicMeta, book.topicTopBox, { maxW: 1120, maxH: 900, quality: 92 }),
+      topicBot: await cropBoxUri(topicMaskedBuf, topicMeta, book.topicBotBox, { maxW: 1120, maxH: 900, quality: 92 }),
+      modelHdr: await cropBoxUri(modelBuf, modelMeta, book.modelHeaderBox, { maxW: 1120, maxH: 300, quality: 92 }),
+      modelProse: await cropBoxUri(modelBuf, modelMeta, book.modelProseBox, { maxW: 900, maxH: 900, quality: 92 }),
+      modelCallout: await cropBoxUri(modelBuf, modelMeta, book.modelCalloutBox, { maxW: 720, maxH: 900, quality: 92 }),
+      modelBot: await cropBoxUri(modelBuf, modelMeta, book.modelBottomBox, { maxW: 1120, maxH: 320, quality: 92 }),
       mapHero: await buildMapHeroUri(path.join(pDir, book.shots.map), book.mapExtract),
-      modelZoom: await buildModelZoomUri(path.join(pDir, book.shots.model), book.modelExtract),
-      recallL: await buildRecallSheetMaskedUri(path.join(pDir, book.shots.recallL), { isRight: false }),
-      recallR: await buildRecallSheetMaskedUri(path.join(pDir, book.shots.recallR), { isRight: true }),
+      recallL: await buildRecallZoomUri(path.join(pDir, book.shots.recallL), { cropH: book.recallCropH, isRight: false }),
+      recallR: await buildRecallZoomUri(path.join(pDir, book.shots.recallR), { cropH: book.recallCropH, isRight: true }),
     };
 
     const modules = [
-      ['01_hero_hybrid_system.png', module1Html(book, uris), `${book.altPrefix} cover, map, model and audio companion`],
-      ['02_grade9_models_zoom.png', module2Html(book, uris), `${book.shortTitle} colour-annotated Grade 8-9 model answer zoom`],
-      ['03_facing_recall_parent_check.png', module3Html(book, uris), `${book.shortTitle} facing active recall spread and parent check`],
-      ['04_maps_audio_ecosystem.png', module4Html(book, uris), `${book.shortTitle} custom GIS map, 80-question quiz and timeline`],
-      ['05_series_why_historystep.png', module5Html(book, allCoverUris), `HistoryStep full-colour Edexcel GCSE 1HI0 revision guide series`],
+      ['01_hero_banner.png', module1Html(book, uris), `${book.altPrefix} cover, topic page, map and model`],
+      ['02_topic_page_closeup.png', module2Html(book, uris), `${book.shortTitle} topic page close-up with timeline and verdict`],
+      ['03_grade9_model_full.png', module3Html(book, uris), `${book.shortTitle} full Grade 8-9 model answer with examiner tips`],
+      ['04_recall_and_map.png', module4Html(book, uris), `${book.shortTitle} facing active recall spread and giant atlas map`],
+      ['05_series_fallback.png', module5Html(book, allCoverUris), `HistoryStep full-colour Edexcel GCSE 1HI0 History book series`],
     ];
 
     const page = await browser.newPage();
     await page.setViewport({ width: 970, height: 600, deviceScaleFactor: 1 });
 
-    const renderedBufs = [];
+    const renderedUris = [];
     for (const [fn, html, alt] of modules) {
       checkCompliance(html, `${book.unitId} ${fn}`);
       checkCompliance(alt, `${book.unitId} alt ${fn}`);
       if (alt.length > 100) throw new Error(`Alt text too long (${alt.length}) for ${book.unitId} ${fn}`);
       await page.setContent(html, { waitUntil: 'load' });
       await page.evaluate(() => document.fonts.ready);
-      const outFp = path.join(outDir, fn);
-      const buf = await page.screenshot({ path: outFp, clip: { x: 0, y: 0, width: 970, height: 600 } });
+      const buf = await page.screenshot({ path: path.join(outDir, fn), clip: { x: 0, y: 0, width: 970, height: 600 } });
       const m = await sharp(buf).metadata();
       if (m.width !== 970 || m.height !== 600) throw new Error(`Bad dimensions for ${fn}: ${m.width}x${m.height}`);
-      renderedBufs.push(buf);
+      renderedUris.push(`data:image/png;base64,${buf.toString('base64')}`);
     }
     await page.close();
 
-    // Stitch desktop 970px preview (5 modules)
-    const dGap = 14;
-    await sharp({
-      create: { width: 970, height: 5 * 600 + 4 * dGap, channels: 4, background: { r: 241, g: 245, b: 249, alpha: 1 } },
-    })
-      .composite(renderedBufs.map((input, i) => ({ input, left: 0, top: i * (600 + dGap) })))
-      .png()
-      .toFile(path.join(outDir, 'APLUS_PREVIEW_STITCHED.png'));
+    // Desktop stitched simulation (visual banner + native HTML text)
+    const dPage = await browser.newPage();
+    await dPage.setViewport({ width: 970, height: 1000, deviceScaleFactor: 1 });
+    await dPage.setContent(buildDesktopStitchedHtml(book, renderedUris), { waitUntil: 'load' });
+    await dPage.screenshot({ path: path.join(outDir, 'APLUS_PREVIEW_STITCHED.png'), fullPage: true });
+    await dPage.close();
 
-    // Build exact 360px phone-viewport simulation preview
-    const mobW = 360;
-    const mobH = Math.round((600 * mobW) / 970); // 223px
-    const mGap = 8;
-    const padX = 14;
-    const padTop = 36;
-    const padBot = 18;
-    const mobBufs = [];
-    for (const buf of renderedBufs) {
-      mobBufs.push(await sharp(buf).resize({ width: mobW, height: mobH }).png().toBuffer());
-    }
-    const phoneW = mobW + padX * 2;
-    const phoneH = padTop + 5 * mobH + 4 * mGap + padBot;
-    const headerSvg = Buffer.from(
-      `<svg xmlns="http://www.w3.org/2000/svg" width="${phoneW}" height="${padTop}">
-        <rect x="0" y="0" width="${phoneW}" height="${padTop}" fill="#0F172A"/>
-        <text x="${phoneW / 2}" y="22" font-family="Arial, sans-serif" font-weight="700" font-size="11" letter-spacing="0.6" fill="#E2E8F0" text-anchor="middle">AMAZON UK MOBILE PREVIEW &#183; 360 PX WIDTH</text>
-      </svg>`
-    );
-    await sharp({
-      create: { width: phoneW, height: phoneH, channels: 4, background: { r: 226, g: 232, b: 240, alpha: 1 } },
-    })
-      .composite([
-        { input: headerSvg, left: 0, top: 0 },
-        ...mobBufs.map((input, i) => ({ input, left: padX, top: padTop + i * (mobH + mGap) })),
-      ])
-      .png()
-      .toFile(path.join(outDir, 'APLUS_MOBILE_PREVIEW_360PX.png'));
+    // Real 360px iPhone responsive simulation
+    const mPage = await browser.newPage();
+    await mPage.setViewport({ width: 360, height: 900, deviceScaleFactor: 2 });
+    await mPage.setContent(buildMobile360Html(book, renderedUris), { waitUntil: 'load' });
+    await mPage.screenshot({ path: path.join(outDir, 'APLUS_MOBILE_PREVIEW_360PX.png'), fullPage: true });
+    await mPage.close();
 
     fs.writeFileSync(
       path.join(outDir, 'APLUS_UPLOAD_GUIDE.md'),
-      buildUploadGuide(
-        book,
-        modules.map(([f, , a]) => [f, a])
-      ),
+      buildUploadGuide(book, modules.map(([f, , a]) => [f, a])),
       'utf8'
     );
-    console.log(`✅ 5-MODULE COMPLIANT A+ PACK COMPLETE: ${outDir} (5 x 970x600 + 360px mobile + 4 x 150x300 covers + guide)`);
+    console.log(`✅ RESPONSIVE 5-MODULE A+ PACK COMPLETE: ${outDir}`);
   }
 } finally {
   await browser.close();
