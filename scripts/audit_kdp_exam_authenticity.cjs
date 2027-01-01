@@ -958,6 +958,9 @@ function auditKdpInteriorHtml({
   mockIndexDir = DEFAULT_MOCK_INDEX_DIR,
   recencyLedgerPath = DEFAULT_RECENCY_LEDGER_PATH,
   rapidRecapDir = DEFAULT_RAPID_RECAP_DIR,
+  presetIds = null,
+  skipQuizBank = false,
+  enforceStrictRecency = false,
 }) {
   const errors = [];
   const warnings = [];
@@ -967,7 +970,7 @@ function auditKdpInteriorHtml({
   }
 
   const pushPolicy = (msg) => {
-    if (rules.publishedLock) warnings.push(`[publishedLock] ${msg}`);
+    if (rules.publishedLock && !enforceStrictRecency) warnings.push(`[publishedLock] ${msg}`);
     else errors.push(msg);
   };
 
@@ -1216,6 +1219,20 @@ function auditKdpInteriorHtml({
     }
   });
 
+  // 3B. Cross-mock internal duplicate check (protects multi-mock workbooks)
+  const seenPracticeStems = new Map();
+  for (const mock of practiceStemsAll) {
+    for (const s of mock.stems) {
+      const k = normText(cleanParityStem(s.text));
+      if (k.length <= 20) continue;
+      if (seenPracticeStems.has(k)) {
+        errors.push(`[${mock.label} ${s.slot}] Duplicate stem across unseen mocks (also in ${seenPracticeStems.get(k)}): "${s.text}"`);
+      } else {
+        seenPracticeStems.set(k, `${mock.label} ${s.slot}`);
+      }
+    }
+  }
+
   // 4. Worked Models stem hygiene, calibration, and duplicate check against Unseen Mocks
   const taughtModelStems = new Set();
   const practiceNormSet = new Set();
@@ -1246,8 +1263,17 @@ function auditKdpInteriorHtml({
   // 5. Mock Review Studio Preset & Shard Parity Gate
   if (fs.existsSync(presetsPath)) {
     const presets = JSON.parse(fs.readFileSync(presetsPath, 'utf8'));
-    const unitPresets = presets[unitId];
-    if (!Array.isArray(unitPresets) || unitPresets.length === 0) {
+    const rawUnitPresets = presets[unitId];
+    const unitPresets = Array.isArray(rawUnitPresets)
+      ? Array.isArray(presetIds) && presetIds.length > 0
+        ? presetIds.map((id) => rawUnitPresets.find((p) => p.id === id)).filter(Boolean)
+        : rawUnitPresets.filter((p) => !String(p.id || '').startsWith('kdp_book_mock_'))
+      : [];
+    if (Array.isArray(presetIds) && presetIds.length > 0 && unitPresets.length !== presetIds.length) {
+      const missingIds = presetIds.filter((id) => !unitPresets.some((p) => p.id === id));
+      errors.push(`[${unitId}] Missing requested presetId(s) in ${path.relative(ROOT, presetsPath)}: ${missingIds.join(', ')}`);
+    }
+    if (unitPresets.length === 0) {
       errors.push(`[${unitId}] Missing preset entries in ${path.relative(ROOT, presetsPath)}.`);
     } else {
       if (unitPresets.length !== practiceStemsAll.length) {
@@ -1387,7 +1413,9 @@ function auditKdpInteriorHtml({
   }
 
   // 9. KDP 120-Q Quiz Quality Gate (zero pips, uniqueness, spec coverage, Answer Key bolding)
-  auditKdpQuizBank(unitId, html, sections, errors, warnings);
+  if (!skipQuizBank) {
+    auditKdpQuizBank(unitId, html, sections, errors, warnings);
+  }
 
   return {
     ok: errors.length === 0,

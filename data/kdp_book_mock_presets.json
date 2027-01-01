@@ -63,6 +63,198 @@
           "lockedLessonIds": ["lesson_4_3", "lesson_4_4"]
         }
       ]
+    },
+    {
+      "id": "kdp_book_mock_1",
+      "title": "HistoryStep Exam Workbook: Unseen Paper 1 — Mock 1 (pp. 26–29)",
+      "bookPages": "pp. 26–29",
+      "selfMarkPage": "p. 79",
+      "questions": [
+        {
+          "slotId": "p1_q1a",
+          "slotGroup": "p1_q1",
+          "stem": "Describe one feature of base hospitals on the Western Front.",
+          "lockedLessonId": "lesson_5_4"
+        },
+        {
+          "slotId": "p1_q1b",
+          "slotGroup": "p1_q1",
+          "stem": "Describe one feature of the work of the RAMC and nurses on the Western Front.",
+          "lockedLessonId": "lesson_5_4"
+        },
+        {
+          "slotId": "p1_q2a",
+          "slotGroup": "p1_q2a",
+          "stem": "How useful are Sources A and B for an enquiry into the effects of gas attacks and the methods used to protect soldiers against gas on the Western Front?",
+          "lockedLessonId": "lesson_5_3"
+        },
+        {
+          "slotId": "p1_q2b",
+          "slotGroup": "p1_q2b",
+          "stem": "How could you follow up Source B to find out more about the effects of gas attacks on British soldiers on the Western Front?",
+          "lockedLessonId": "lesson_5_3"
+        },
+        {
+          "slotId": "p1_q3",
+          "slotGroup": "p1_q3",
+          "stem": "Explain one way in which methods of preventing disease in the Medieval period, c1250–c1500, were different from methods of preventing disease in the period c1900–present.",
+          "stimulusHint": "Black Death 1348 prayer miasma NHS mass vaccination 2007 smoking ban lung cancer",
+          "lockedKtId": "cross_period",
+          "lockedLessonIds": ["lesson_1_5", "lesson_4_5"]
+        },
+        {
+          "slotId": "p1_q4",
+          "slotGroup": "p1_q4",
+          "stem": "Explain why there was little change in the treatment of disease in the period c1500–c1700.",
+          "stimulusHint": "The Theory of the Four Humours Andreas Vesalius William Harvey Great Plague 1665",
+          "lockedKtId": "thematic-era-2",
+          "lockedLessonIds": ["lesson_2_3", "lesson_2_4", "lesson_2_5"]
+        },
+        {
+          "slotId": "p1_q56",
+          "slotGroup": "p1_q56",
+          "stem": "‘In the period c1250–c1500, the medieval hospital was the most important place providing care and treatment for the sick in England.’ How far do you agree?",
+          "stimulusHint": "Care within the community and at home physician apothecary barber surgeon monastic hospitals",
+          "lockedKtId": "thematic-era-1",
+          "lockedLessonIds": ["lesson_1_3", "lesson_1_4"]
+        },
+        {
+          "slotId": "p1_q56",
+          "slotGroup": "p1_q56",
+          "stem": "‘The development of penicillin was the most significant breakthrough in the treatment of disease in the period c1900–present.’ How far do you agree?",
+          "stimulusHint": "Howard Florey Ernst Chain Magic bullets Salvarsan 606 Prontosil NHS 1948",
+          "lockedKtId": "thematic-era-4",
+          "lockedLessonIds": ["lesson_4_3", "lesson_4_4"]
+        }
+      ]
+    },
+    {
+      "id": "kdp_book_mock_2",
+      "title": "HistoryStep Exam Workbook: Unseen Paper 1 — Mock 2 (pp. 42–45)",
+      "bookPages": "pp. 42–45",
+      "selfMarkPage": "p. 85",
+      "questions": [
+        {
+          "slotId": "p1_q1a",
+          "slotGroup": "p1_q1",
+          "stem": "Describe one feature of the increased numbers of head injuries on the Western Front.",
+          "lockedLessonId": "lesson_5_3"
+        },
+        {
+          "slotId": "p1_q1b",
+          "slotGroup": "p1_q1",
+          "stem": "Describe one feature of the dressing station in the chain of evacuation on the Western Front.",
+          "lockedLessonId": "lesson_5_4"
+        },
+        {
+          "slotId": "p1_q2a",
+          "slotGroup": "p1_q2a",
+          "stem": "How useful are Sources A and B for an enquiry into new techniques in the treatment of wounds and infection on the Western Front?",
+          "lockedLessonId": "lesson_5_5"
+        },
+        {
+          "slotId": "p1_q2b",
+          "slotGroup": "p1_q2b",
+          "stem": "How could you follow up Source B to find out more about new techniques in the treatment of wound infection on the Western Front?",
+          "lockedLessonId": "lesson_5_5"
+        },
+        {
+          "slotId": "p1_q3",
+          "slotGroup": "p1_q3",
+          "stem": "Explain one way in which care in hospitals in the medieval period, c1250–c1500, was different from care in hospitals in the period c1700–c1900.",
+          "stimulusHint": "Monastic hospitals care not cure Florence Nightingale Scutari pavilion wards sanitation",
+          "lockedKtId": "cross_period",
+          "lockedLessonIds": ["lesson_1_4", "lesson_3_3"]
+        },
+        {
+          "slotId": "p1_q4",
+          "slotGroup": "p1_q4",
+          "stem": "Explain why there was rapid progress in understanding the causes of disease and illness in the period c1900–present.",
+          "stimulusHint": "The discovery of DNA genetic factors lifestyle factors blood tests scans monitors",
+          "lockedKtId": "thematic-era-4",
+          "lockedLessonIds": ["lesson_4_1", "lesson_4_2"]
+        },
+        {
+          "slotId": "p1_q56",
+          "slotGroup": "p1_q56",
+          "stem": "‘Improvements in science and technology in diagnosis and treatment have been more important than government action in the fight against lung cancer in the twenty-first century.’ How far do you agree?",
+          "stimulusHint": "CT scans MRI radiotherapy chemotherapy smoking ban 2007 plain packaging 2016",
+          "lockedKtId": "thematic-era-4",
+          "lockedLessonIds": ["lesson_4_5"]
+        },
+        {
+          "slotId": "p1_q56",
+          "slotGroup": "p1_q56",
+          "stem": "‘The discovery of the circulation of the blood by William Harvey was the most significant medical breakthrough in the period c1500–c1700.’ How far do you agree?",
+          "stimulusHint": "William Harvey 1628 Andreas Vesalius 1543 Royal Society Thomas Sydenham",
+          "lockedKtId": "thematic-era-2",
+          "lockedLessonIds": ["lesson_2_3", "lesson_2_4"]
+        }
+      ]
+    },
+    {
+      "id": "kdp_book_mock_3",
+      "title": "HistoryStep Exam Workbook: Unseen Paper 1 — Mock 3 (pp. 58–61)",
+      "bookPages": "pp. 58–61",
+      "selfMarkPage": "p. 91",
+      "questions": [
+        {
+          "slotId": "p1_q1a",
+          "slotGroup": "p1_q1",
+          "stem": "Describe one feature of the organisation of the trench system on the Western Front.",
+          "lockedLessonId": "lesson_5_1"
+        },
+        {
+          "slotId": "p1_q1b",
+          "slotGroup": "p1_q1",
+          "stem": "Describe one feature of the nature of wounds from rifles and explosives on the Western Front.",
+          "lockedLessonId": "lesson_5_3"
+        },
+        {
+          "slotId": "p1_q2a",
+          "slotGroup": "p1_q2a",
+          "stem": "How useful are Sources A and B for an enquiry into the use of mobile x-ray units on the Western Front?",
+          "lockedLessonId": "lesson_5_5"
+        },
+        {
+          "slotId": "p1_q2b",
+          "slotGroup": "p1_q2b",
+          "stem": "How could you follow up Source B to find out more about the use of mobile x-ray units in treating wounded soldiers on the Western Front?",
+          "lockedLessonId": "lesson_5_5"
+        },
+        {
+          "slotId": "p1_q3",
+          "slotGroup": "p1_q3",
+          "stem": "Explain one way in which responses to cholera in London (1854) were different from responses to the Black Death (1348–49).",
+          "stimulusHint": "John Snow Broad Street pump waterborne prayer fasting miasma",
+          "lockedKtId": "cross_period",
+          "lockedLessonIds": ["lesson_1_5", "lesson_3_5"]
+        },
+        {
+          "slotId": "p1_q4",
+          "slotGroup": "p1_q4",
+          "stem": "Explain why there was rapid change in the prevention of disease in the period c1700–c1900.",
+          "stimulusHint": "Edward Jenner smallpox vaccination 1796 Public Health Act 1875 Pasteur Germ Theory",
+          "lockedKtId": "thematic-era-3",
+          "lockedLessonIds": ["lesson_3_1", "lesson_3_2", "lesson_3_5"]
+        },
+        {
+          "slotId": "p1_q56",
+          "slotGroup": "p1_q56",
+          "stem": "‘The creation of the National Health Service (NHS) in 1948 was the most significant improvement in medical care and treatment in the period c1900–present.’ How far do you agree?",
+          "stimulusHint": "Improved access to care Aneurin Bevan high-tech hospital treatment penicillin antibiotics",
+          "lockedKtId": "thematic-era-4",
+          "lockedLessonIds": ["lesson_4_3", "lesson_4_4"]
+        },
+        {
+          "slotId": "p1_q56",
+          "slotGroup": "p1_q56",
+          "stem": "‘Supernatural and religious beliefs were the main reason why attempts to treat and prevent the Great Plague in London (1665) failed.’ How far do you agree?",
+          "stimulusHint": "Fasting and prayer quarantine shutting up infected houses miasma humoral remedies",
+          "lockedKtId": "thematic-era-2",
+          "lockedLessonIds": ["lesson_2_5"]
+        }
+      ]
     }
   ],
   "weimar_nazi_germany": [
