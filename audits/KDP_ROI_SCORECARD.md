@@ -9,8 +9,8 @@
 
 | Gate | Review Window | Metric Checked | Hard Decision Rule | Status |
 | :-: | :--- | :--- | :--- | :---: |
-| **🚦 Gate 1** | **Mid-Jan 2027** *(Mon 11–Thu 14 Jan)* | **2-Book Paired Basket Attachment** & Colour Guide vs B&W Exam Workbook conversion *(after Medicine & Cold War Duos live ~2 wks)* | Confirm `"Frequently Bought Together"` / co-purchase ratio (`£5.79–£6.22` net/pair) and tune **`£9.99`/`£10.99`/`£8.99`** pricing before expanding beyond Big 6. Kindle eBook builds remain paused/conditional until Paperback Duo demand proves out. | ⏳ Pending |
-| **🚦 Gate 2** | **Mid-Feb 2027** *(Mon 8–Thu 11 Feb)* | **Duo Velocity by Unit** *(after Classic 4 / Top 6 Edexcel Duos live)* | Choose Wks 7–11 mix: next-tier Edexcel pairs (`American West`, `Anglo-Saxon & Norman`, `USA`) **vs.** testing built **`eee` 80p Student Textbook**, **Wave 2 Mind Map** (Visual-Learner / Paper-Wide Compendium), or built **AQA 2027 Armada & Hastings** single-Q books. Full-course AQA `8145` gated behind AQA teacher review. | ⏳ Pending |
+| **🚦 Gate 1** | **Mid-Jan 2027** *(Mon 11–Thu 14 Jan)* | **Colour Guide Organic Conversion, Look Inside Feedback & `£9.99`/`£10.99` Pricing** *(after Wks 1–2 launch of the 4 locked Colour Guides)* | Check conversion & feedback across Medicine (`118p v9`), Cold War (`80p v6`), Weimar (`92p v3`), and Middle East (`80p v13`). Tune pricing/covers/A+ before expanding past Top 6; Kindle eBook builds remain paused/conditional unless paperback demand justifies them. | ⏳ Pending |
+| **🚦 Gate 2** | **Mid-Feb 2027** *(Mon 8–Thu 11 Feb)* | **Colour Guide Velocity by Paper & Unit** (`Paper 1 / 2P / 2B / 3`) | Confirm completing the final 5 Edexcel options (`17/17` by `Sun 28 Feb`) and choose the **4–5 March pre-Easter bonus slots** (`Edexcel iGCSE 4HI1` Colour Guides, teacher-reviewed `AQA 8145` Colour Guides / built AQA 2027 Site Books, or a standalone test of `eee` 80p Student Textbook / Wave 2 Mind Map Compendium). | ⏳ Pending |
 | **🚦 Gate 3** | **Early Mar 2027** *(Mon 1–Thu 4 Mar)* | **Cumulative Actual KDP Net Royalties (£)** | **£0 personal cash** spent on Nielsen UK 100-ISBNs (`£387`), UKIPO Trademark (`£170`), paid Amazon Ads, or IngramSpark until cumulative actual KDP net royalties reach **`>= £400`**. | ⏳ Pending |
 
 ---
@@ -19,31 +19,31 @@
 
 *Fill one row every **Sunday morning** from KDP Reports → Orders / Royalties Estimator (UK GBP).*
 
-| Wk | Week Ending (Sun) | Live Titles (Guide / WB) | Units Guide | Units WB | Royalty Guide (£) | Royalty WB (£) | Pair Ratio % | Top Duo | Cumul. Net (£) | Gate / Next Action |
-| :-: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: | :--- |
-| **0** | 2026-12-27 | **0 / 0 public** *(Wave 1 B&W Blurt `4 PB + 4 eB` unpublished to Drafts 30 Dec for quality reset; **3 Theme C Colour Guides LOCKED:** `cme_new` `80p v10`, `gcse_cold_war` `80p v3`, `edexcel_medicine` `118p v6`)* | — | — | £0.00 | £0.00 | — | — | £0.00 | **Paired-Drop Architecture Locked (31 Dec):** Build `generate_kdp_mock_book.mjs` for **Wk 1 Medicine Duo (Sun 3 Jan)** |
-| **1** | 2027-01-03 | 1 / 1 | — | — | — | — | — | — | — | **Wk 1 Duo:** `edexcel_medicine` (`118p v6` Colour Guide + B&W Exam Practice & 3-Mock WB) |
-| **2** | 2027-01-10 | 2 / 2 | — | — | — | — | — | — | — | **Wk 2 Duo:** `gcse_cold_war` (`80p v3` Colour Guide + B&W Exam Practice & 4-Mock WB) |
-| **3** | 2027-01-17 | 3 / 3 | — | — | — | — | — | — | — | **🚦 GATE 1 (11–14 Jan):** Paired basket & pricing check · **Wk 3 Duo:** `weimar_nazi_germany` (Theme C + 3-Mock WB) |
-| **4** | 2027-01-24 | 4 / 4 | — | — | — | — | — | — | — | **Wk 4 Duo:** `eee` (Theme C + 4-Mock WB — **Classic 4 = 8 books live!**) |
-| **5** | 2027-01-31 | 5 / 5 | — | — | — | — | — | — | — | **Wk 5 Duo:** `crime_punishment` (Theme C + 3-Mock WB) |
-| **6** | 2027-02-07 | 6 / 6 | — | — | — | — | — | — | — | **Wk 6 Duo:** `cme_new` (`80p v10` Colour Guide + 4-Mock WB — **All 6 Duos = 12 books live!**) |
-| **7** | 2027-02-14 | — | — | — | — | — | — | — | — | **🚦 GATE 2 (8–11 Feb):** Pick Wks 7–11 mix (Am West / A-S & Norman / USA vs `eee` TB / AQA 2027 / Mind Map) |
-| **8** | 2027-02-21 | — | — | — | — | — | — | — | — | Data-selected expansion pair #2 |
-| **9** | 2027-02-28 | — | — | — | — | — | — | — | — | Data-selected expansion pair #3 |
-| **10** | 2027-03-07 | — | — | — | — | — | — | — | — | **🚦 GATE 3 (1–4 Mar):** `£400+` cash-funded spend check · Data-selected expansion pair #4 |
-| **11** | 2027-03-14 | — | — | — | — | — | — | — | — | Pre-Easter expansion pair #5 (12 days before UK Easter break `26 Mar`) |
+| Wk | Week Ending (Sun) | Live Colour Guides | Units Sold | Gross Rev (£) | Net Royalty (£) | Avg Net/Copy (£) | Top Seller | Cumul. Net (£) | Gate / Next Action |
+| :-: | :--- | :---: | :---: | :---: | :---: | :---: | :--- | :---: | :--- |
+| **0** | 2026-12-27 | **0 public** *(Dec Wave 1 B&W Blurt unpublished 30 Dec; B&W Exam Practice line shelved 1 Jan; **4 Theme C Colour Guides LOCKED:** `edexcel_medicine 118p v9`, `gcse_cold_war 80p v6`, `cme_new 80p v13`, `weimar_nazi_germany 92p v3`)* | — | £0.00 | £0.00 | — | — | £0.00 | **100% Full-Colour Strategy Locked (1 Jan):** Launch Wk 1–2 locked guides, build **`eee` + `crime_punishment`** next! |
+| **1** | 2027-01-03 | 2 | — | — | — | — | — | — | **Wk 1:** Launch `edexcel_medicine` `118p v9` (`£10.99`/`£2.55` net) + `gcse_cold_war` `80p v6` (`£9.99`/`£2.98` net) |
+| **2** | 2027-01-10 | 4 | — | — | — | — | — | — | **Wk 2:** Launch `weimar_nazi_germany` `92p v3` (`£10.99`/`£3.26` net) + `cme_new` `80p v13` (`£9.99`/`£2.98` net) |
+| **3** | 2027-01-17 | 6 | — | — | — | — | — | — | **🚦 GATE 1 (11–14 Jan)** · Launch `eee` + `crime_punishment` (**Top 6 / Classic 4 Live!**) |
+| **4** | 2027-01-24 | 8 | — | — | — | — | — | — | Launch `american_west` + `anglo_saxon_norman` |
+| **5** | 2027-01-31 | 10 | — | — | — | — | — | — | Launch `usa` + `henry_viii_ministers` |
+| **6** | 2027-02-07 | 12 | — | — | — | — | — | — | Launch `warfare_british_society` + `migrants_britain` (**4/4 Paper 1 Complete!**) |
+| **7** | 2027-02-14 | 14 | — | — | — | — | — | — | **🚦 GATE 2 (8–11 Feb)** · Launch `richard_and_john` + `russia_soviet_union` |
+| **8** | 2027-02-21 | 16 | — | — | — | — | — | — | Launch `maos_china` + `spain_new_world` |
+| **9** | 2027-02-28 | 18 | — | — | — | — | — | — | Launch `british_america` (**17/17 Edexcel `1HI0` Complete!**) + Gate-2 Slot #1 |
+| **10** | 2027-03-07 | 20 | — | — | — | — | — | — | **🚦 GATE 3 (1–4 Mar, `£400+` check)** · Gate-2 Expansion Slots #2–3 |
+| **11** | 2027-03-14 | 22 | — | — | — | — | — | — | Gate-2 Expansion Slots #4–5 (12 days before UK Easter break `26 Mar`) |
 
-*Formula reminder:* `Pair Ratio % = Units WB / Units Guide × 100` (tracking co-purchase attachment across paired unit books).  
+*Formula reminder:* `Avg Net/Copy (£) = Net Royalty (£) / Units Sold`.  
 *Note:* Keep UK KDP Author Copies **out** of the KDP Royalties table and log them in Section 3 below!
 
 ---
 
-## 3. B2B School Class-Set Order Log (Direct Invoice Multiplier)
+## 3. Optional Future Author-Copy / Institutional Order Log (Passive Only)
 
-- **Standard Benchmark:** 30 Author Copies (`~£2.15` print + `~£0.25` bulk UK shipping = **`~£2.40` landed**) sold direct at **`£5.50/copy`** (31% below Amazon `£7.99`!) = **`~£3.10/copy` net profit (`~£93` per 30-copy order!)**.
-- **Bonus Upsell:** Every school class-set invoice cross-sells the matching papers in the Amazon UK GCSE revision series and points teachers & pupils to the free digital audio & Blurt hub at `historystep.co.uk` (zero `/schools/` links or subscription licences).
+- **Note (1 Jan 2027):** **All bulk/school-order copy was removed from the Full-Colour Guides** (interior hubs & wrap covers). Keep this table purely as a passive log if any department emails organically requesting Colour Guide Author Copies.
+- **Colour Cost Reference (`8.5" × 11"` Standard Colour):** Print cost is **`£3.01` (`80p`) · `£3.33` (`92p`) · `£4.04` (`118p`)** plus bulk UK shipping — NOT the retired `£2.15` B&W flat rate.
 
 | Date | School / Dept (Anon Ref) | Unit / Title | Qty | Unit Price (£) | Est. Landed Cost (£) | Net Profit (£) | Paid? |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
-| *YYYY-MM-DD* | *School #01 (Region)* | *e.g. Weimar 96p* | *30* | *£5.50* | *£72.00* | *£93.00* | *No* |
+| *YYYY-MM-DD* | *School #01 (Region)* | *e.g. Weimar 92p v3* | *30* | *TBD* | *~£107+* | *TBD* | *No* |
