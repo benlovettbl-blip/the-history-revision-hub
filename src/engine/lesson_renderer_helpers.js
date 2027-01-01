@@ -961,14 +961,30 @@ export function getWbThinStripStylesHTML() {
       }
       details.hh-s5-strip .wb-origin-pill.wb-origin-green,
       details.hh-s5-strip .wb-origin-pill.wb-origin-blue {
-        background: #f1f5f9;
-        color: #475569;
-        border: 1px solid #cbd5e1;
-        font-weight: 700;
-        font-size: 0.69rem;
+        background: transparent;
+        color: #64748b;
+        border: none;
+        font-weight: 600;
+        font-size: 0.74rem;
         text-transform: none;
-        letter-spacing: 0.1px;
-        padding: 2px 8px;
+        letter-spacing: 0;
+        padding: 0;
+        display: inline-flex;
+        align-items: center;
+        gap: 4px;
+      }
+      details.hh-s5-strip .hh-s5-summary-meta .hh-s5-chevron {
+        order: 0;
+      }
+      details.hh-s5-strip .hh-s5-summary-meta .wb-tariff-pill {
+        order: 1;
+      }
+      details.hh-s5-strip .hh-s5-summary-meta .wb-origin-pill {
+        order: 2;
+      }
+      .hh-s5-meta-dot {
+        opacity: 0.55;
+        margin: 0 1px;
       }
       details.hh-s5-strip .wb-stem-preview,
       details.hh-s5-strip .wb-strip-stem {
@@ -1046,6 +1062,7 @@ export function getWbThinStripStylesHTML() {
         display: inline-flex;
         align-items: center;
         gap: 5px;
+        white-space: nowrap;
         transition: background 0.14s ease, border-color 0.14s ease;
       }
       .hh-s5-pill-btn:hover {
@@ -1057,9 +1074,52 @@ export function getWbThinStripStylesHTML() {
         opacity: 0.7;
       }
       .hh-s5-pill-btn-model {
-        background: #f8fafc;
-        border-color: #94a3b8;
+        background: #f0fdf4;
+        border-color: #86efac;
+        color: #166534;
         font-weight: 700;
+      }
+      .hh-s5-pill-btn-model:hover {
+        background: #dcfce7;
+        border-color: #4ade80;
+      }
+      .hh-s5-ghost-btn {
+        background: transparent;
+        color: #475569;
+        border: 1px solid transparent;
+        border-radius: 7px;
+        padding: 5px 8px;
+        font-size: 0.78rem;
+        font-weight: 650;
+        cursor: pointer;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+        white-space: nowrap;
+        transition: background 0.14s ease, border-color 0.14s ease, color 0.14s ease;
+      }
+      .hh-s5-ghost-btn:hover {
+        background: #f1f5f9;
+        border-color: #cbd5e1;
+        color: #0f172a;
+      }
+      .hh-s5-icon-btn {
+        padding: 5px 7px;
+        min-width: 28px;
+        justify-content: center;
+      }
+      .hh-s5-toolbar-sep {
+        width: 1px;
+        height: 18px;
+        background: #e2e8f0;
+        margin: 0 2px;
+        flex-shrink: 0;
+      }
+      .hh-s5-help-section + .hh-s5-help-section {
+        margin-top: 12px;
+        padding-top: 12px;
+        border-top: 1px solid #e2e8f0;
       }
       .hh-s5-panel {
         background: #f8fafc;
@@ -1428,8 +1488,14 @@ export function getWbThinStripStylesHTML() {
         details.hh-s5-strip .wb-strip-stem {
           padding-left: 0;
         }
+        .hh-s5-toolbar {
+          gap: 6px;
+        }
+        .hh-s5-toolbar-sep {
+          display: none;
+        }
         .hh-s5-toolbar-right {
-          margin-left: 0;
+          margin-left: auto;
         }
       }
     </style>
