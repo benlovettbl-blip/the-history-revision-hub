@@ -312,6 +312,7 @@
       window.addEventListener(
         'error',
         function (e) {
+          if (window.__hhPageUnloading) return;
           if (e.target && e.target.tagName === 'LINK' && e.target.rel === 'stylesheet') {
             console.warn('[PWA Recovery] Stylesheet failed to load:', e.target.href);
             if (!document.getElementById('emergency-fallback-style')) {
@@ -357,11 +358,28 @@
       })();
     </script>
     <script>
+      // Track page unload/bfcache transitions so aborted in-flight fetches never trigger recovery reloads
+      window.__hhPageUnloading = false;
+      window.addEventListener('beforeunload', function () {
+        window.__hhPageUnloading = true;
+      });
+      window.addEventListener('pagehide', function () {
+        window.__hhPageUnloading = true;
+      });
+      window.addEventListener('pageshow', function () {
+        window.__hhPageUnloading = false;
+      });
+
       // Self-healing boot recovery helper (clears poisoned SW/Cache Storage after deploys)
       window.__hhTriggerBootRecovery = function (reason, opts) {
+        if (window.__hhPageUnloading) return false;
         if (typeof navigator !== 'undefined' && navigator.onLine === false) return false;
         if (window.__hhRecoveryInFlight) return true;
         var force = Boolean(opts && opts.force === true);
+        var maxAttempts =
+          opts && typeof opts.maxAttempts === 'number' && opts.maxAttempts > 0
+            ? opts.maxAttempts
+            : 2;
         if (!force) {
           try {
             var now = Date.now();
@@ -370,7 +388,7 @@
             if (!lastTs || now - lastTs > 60000) {
               count = 0;
             }
-            if (count >= 2) {
+            if (count >= maxAttempts) {
               return false;
             }
             sessionStorage.setItem('hh_boot_recovery_ts', String(now));
@@ -1477,24 +1495,43 @@
     <script>
       // Emergency Vite Module Recovery: If a stale tab or cached HTML tries to import
       // a purged Vite chunk, purge stale caches/SW and refresh cleanly with bounded retries.
+      // Never auto-reload during page unload or for non-critical background hydrators/warmups.
       window.addEventListener('vite:preloadError', function (event) {
+        if (window.__hhPageUnloading) {
+          if (event && event.preventDefault) event.preventDefault();
+          return;
+        }
         if (typeof navigator !== 'undefined' && navigator.onLine === false) {
           if (event && event.preventDefault) event.preventDefault();
           return;
         }
+        if (
+          window.__hhInitialRenderComplete &&
+          (window.__hhSuppressPreloadReload || 0) > 0 &&
+          !(window.__hhActiveNavImport > 0)
+        ) {
+          if (event && event.preventDefault) event.preventDefault();
+          console.warn(
+            '[PWA Recovery] Skipped full-page reload for non-critical background chunk error.',
+          );
+          return;
+        }
         if (event && event.preventDefault) event.preventDefault();
         if (window.__hhTriggerBootRecovery) {
-          var ok = window.__hhTriggerBootRecovery('vite-preload');
+          var ok = window.__hhTriggerBootRecovery('vite-preload', {
+            maxAttempts: window.__hhInitialRenderComplete ? 1 : 2,
+          });
           if (!ok && window.__hhShowBootFallbackUI) {
             window.__hhShowBootFallbackUI();
           }
-        } else {
+        } else if (!window.__hhInitialRenderComplete) {
           window.location.reload();
         }
       });
       window.addEventListener(
         'error',
         function (e) {
+          if (window.__hhPageUnloading) return;
           if (e.target && e.target.tagName === 'SCRIPT' && e.target.type === 'module') {
             console.warn('[PWA Recovery] Module script failed to load:', e.target.src);
             if (typeof navigator !== 'undefined' && navigator.onLine === false) {

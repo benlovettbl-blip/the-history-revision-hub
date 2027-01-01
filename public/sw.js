@@ -1,5 +1,5 @@
-const CACHE_NAME = 'historystep-cache-v31-step-into-berlin-v2';
-const DYNAMIC_CACHE = 'historystep-dynamic-v31-step-into-berlin-v2';
+const CACHE_NAME = 'historystep-cache-v32-boot-recovery-fix';
+const DYNAMIC_CACHE = 'historystep-dynamic-v32-boot-recovery-fix';
 
 const CORE_ASSETS = [
   '/',
@@ -207,7 +207,9 @@ self.addEventListener('fetch', (event) => {
           ) {
             const responseToCache = networkResponse.clone();
             caches.open(DYNAMIC_CACHE).then((cache) => {
-              cache.put(event.request, responseToCache.clone());
+              if (!url.searchParams.has('_r')) {
+                cache.put(event.request, responseToCache.clone());
+              }
               if (url.pathname === '/' || url.pathname === '/index.html') {
                 cache.put('/index.html', responseToCache.clone());
                 cache.put('/', responseToCache);

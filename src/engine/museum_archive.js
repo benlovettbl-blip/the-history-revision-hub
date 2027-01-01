@@ -9,6 +9,11 @@
 
 import './museum_archive.css';
 import { getAssetUrl } from './assets.js';
+import {
+  getGalleryCuratorStamps as readGalleryCuratorStamps,
+  hasGalleryCuratorStamp as checkGalleryCuratorStamp,
+  recordGalleryCuratorStamp as writeGalleryCuratorStamp,
+} from './gallery_curator_stamps.js';
 import { isKs2ActiveContext, isKs2UnitId } from '../utils/ks2_mode.js';
 import { isKs1PortalSession, hasOnlyKs1PinnedUnits } from '../utils/ks1_mode.js';
 import { isStaffModeActive } from '../data/unit_resources_catalog.js';
@@ -134,38 +139,19 @@ export function loadUnitMuseumState() {
 }
 
 export function getGalleryCuratorStamps() {
-  return loadUnitMuseumState().galleryStamps || [];
+  return readGalleryCuratorStamps();
 }
 
 export function hasGalleryCuratorStamp(masterpieceId) {
-  const clean = String(masterpieceId || '').trim();
-  if (!clean) return false;
-  return getGalleryCuratorStamps().includes(clean);
+  return checkGalleryCuratorStamp(masterpieceId);
 }
 
 export function recordGalleryCuratorStamp(masterpieceId) {
-  const clean = String(masterpieceId || '').trim();
-  if (!/^[a-z0-9_]{3,56}$/.test(clean) || clean.startsWith('dynamic_')) {
-    return { newlyEarned: false, totalStamps: getGalleryCuratorStamps().length };
-  }
-  const state = loadUnitMuseumState();
-  const current = Array.isArray(state.galleryStamps) ? state.galleryStamps : [];
-  const newlyEarned = !current.includes(clean);
-  if (newlyEarned) {
-    state.galleryStamps = [...current, clean].slice(0, 120);
-    saveUnitMuseumState(state);
+  const result = writeGalleryCuratorStamp(masterpieceId);
+  if (result.newlyEarned) {
     refreshVisibleMuseumPills();
-    if (typeof window !== 'undefined' && typeof window.dispatchEvent === 'function') {
-      try {
-        window.dispatchEvent(
-          new CustomEvent('hrh-gallery-stamp-earned', {
-            detail: { id: clean, totalStamps: state.galleryStamps.length },
-          }),
-        );
-      } catch (_) {}
-    }
   }
-  return { newlyEarned, totalStamps: (state.galleryStamps || []).length };
+  return result;
 }
 
 export function saveUnitMuseumState(state) {
@@ -1654,6 +1640,12 @@ if (typeof window !== 'undefined') {
   if (!window.hhOpenMuseumExhibit) window.hhOpenMuseumExhibit = openMuseumExhibitLightbox;
   window.hhGetGalleryCuratorStamps = getGalleryCuratorStamps;
   window.hhRecordGalleryCuratorStamp = recordGalleryCuratorStamp;
+  if (!window.__hhMuseumGalleryStampListenerBound) {
+    window.__hhMuseumGalleryStampListenerBound = true;
+    window.addEventListener('hrh-gallery-stamp-earned', () => {
+      refreshVisibleMuseumPills();
+    });
+  }
   window._hhStepMuseumExhibit = function (delta) {
     const current = getExhibitById(activeLightboxState.exhibitId);
     if (!current) return;

@@ -901,11 +901,20 @@ export function renderDashboard() {
     `;
   }
 
+  const gallerySpotlightPlaceholderHtml =
+    !isLockedKs2Dash && !isLockedKs1Dash
+      ? `<div id="homepage-gallery-spotlight-root" class="hh-rail-slot-gallery">${
+          !initialKs2Calm
+            ? '<div class="hh-rail-gallery-skeleton" aria-hidden="true"><div class="hh-skel-img"></div><div class="hh-skel-line hh-skel-eyebrow"></div><div class="hh-skel-line hh-skel-title"></div><div class="hh-skel-line hh-skel-sub"></div><div class="hh-skel-btns"><span></span><span></span></div></div>'
+            : ''
+        }</div>`
+      : '';
+
   html += `
         </div>
         <aside class="hh-dash-rail no-print" aria-label="Study Tools &amp; Daily Spotlight">
           ${!isLockedKs2Dash && !isLockedKs1Dash ? parts.progressRailCardHtml : ''}
-          ${!isLockedKs2Dash && !isLockedKs1Dash ? '<div id="homepage-gallery-spotlight-root" class="hh-rail-slot-gallery"></div>' : ''}
+          ${gallerySpotlightPlaceholderHtml}
           ${!isLockedKs2Dash && !isLockedKs1Dash ? `<div id="hh-rail-quick-warmups-slot">${!parts.promoteQuickPracticeToMain ? parts.quickWarmupsRailCardHtml : ''}</div>` : ''}
           ${!isLockedKs2Dash && !isLockedKs1Dash ? parts.installScreenful2CardHtml : ''}
         </aside>
@@ -956,15 +965,34 @@ export function renderDashboard() {
     gcseHubLink.style.display = 'none';
   }
 
+  const importMasterpieceStudioSafe = async () => {
+    if (typeof window !== 'undefined') {
+      window.__hhSuppressPreloadReload = (window.__hhSuppressPreloadReload || 0) + 1;
+    }
+    try {
+      return await import('./masterpiece_studio.js');
+    } finally {
+      if (typeof window !== 'undefined') {
+        window.__hhSuppressPreloadReload = Math.max(
+          0,
+          (window.__hhSuppressPreloadReload || 1) - 1,
+        );
+      }
+    }
+  };
+
   const stripRoot = document.getElementById('masterpiece-starter-strip-root');
   if (stripRoot) {
-    import('./masterpiece_studio.js').then(({ attachStarterStripEvents }) => {
-      attachStarterStripEvents(stripRoot);
-    });
+    importMasterpieceStudioSafe()
+      .then(({ attachStarterStripEvents }) => {
+        attachStarterStripEvents(stripRoot);
+      })
+      .catch(() => {});
   }
 
   let lastGalleryKs2State = null;
   let galleryHydrated = false;
+  let galleryHydrating = false;
   let pendingGalleryKs2Flag = initialKs2Calm;
 
   const syncGallerySidebarVisibility = (ks2OnlyFlag) => {
@@ -991,7 +1019,7 @@ export function renderDashboard() {
 
   syncGallerySidebarVisibility(initialKs2Calm);
 
-  const hydrateGallerySpotlight = (ks2OnlyFlag) => {
+  const hydrateGallerySpotlight = (ks2OnlyFlag, retryAttempt = 0) => {
     const isKs2Mode = Boolean(ks2OnlyFlag);
     pendingGalleryKs2Flag = isKs2Mode;
     syncGallerySidebarVisibility(isKs2Mode);
@@ -1002,27 +1030,51 @@ export function renderDashboard() {
     if (isKs2Mode) {
       lastGalleryKs2State = true;
       galleryHydrated = true;
+      galleryHydrating = false;
       gallerySpotRoot.innerHTML = '';
       return;
     }
 
-    if (lastGalleryKs2State === false && gallerySpotRoot.childElementCount > 0) {
+    if (
+      lastGalleryKs2State === false &&
+      gallerySpotRoot.querySelector('.hrh-home-gallery-strip')
+    ) {
       return;
     }
+    if (galleryHydrating && retryAttempt === 0) return;
     lastGalleryKs2State = false;
     galleryHydrated = true;
-    import('./masterpiece_studio.js').then(
-      ({ getHomepageGallerySpotlightHtml, attachHomepageGallerySpotlightEvents }) => {
+    galleryHydrating = true;
+    importMasterpieceStudioSafe()
+      .then(({ getHomepageGallerySpotlightHtml, attachHomepageGallerySpotlightEvents }) => {
+        galleryHydrating = false;
         if (!document.body.contains(gallerySpotRoot) || pendingGalleryKs2Flag) return;
         gallerySpotRoot.innerHTML = getHomepageGallerySpotlightHtml({ ks2Only: false });
         attachHomepageGallerySpotlightEvents(gallerySpotRoot);
-      },
-    );
+      })
+      .catch(() => {
+        galleryHydrating = false;
+        if (!document.body.contains(gallerySpotRoot) || pendingGalleryKs2Flag) return;
+        if (retryAttempt < 1 && (typeof navigator === 'undefined' || navigator.onLine !== false)) {
+          setTimeout(() => {
+            if (document.body.contains(gallerySpotRoot) && !pendingGalleryKs2Flag) {
+              hydrateGallerySpotlight(false, retryAttempt + 1);
+            }
+          }, 1200);
+          return;
+        }
+        // Gracefully collapse placeholder if chunk could not be loaded (never trigger a reload loop)
+        gallerySpotRoot.innerHTML = '';
+      });
   };
 
   const gallerySpotRoot = document.getElementById('homepage-gallery-spotlight-root');
   if (gallerySpotRoot) {
-    if (typeof IntersectionObserver === 'function') {
+    const isDesktopRailVisible =
+      typeof window !== 'undefined' && window.innerWidth >= 1160;
+    if (isDesktopRailVisible || typeof IntersectionObserver !== 'function') {
+      hydrateGallerySpotlight(pendingGalleryKs2Flag);
+    } else {
       const obs = new IntersectionObserver(
         (entries) => {
           if (entries.some((e) => e.isIntersecting)) {
@@ -1033,8 +1085,6 @@ export function renderDashboard() {
         { rootMargin: '250px' },
       );
       obs.observe(gallerySpotRoot);
-    } else {
-      hydrateGallerySpotlight(initialKs2Calm);
     }
   }
 

@@ -1552,51 +1552,64 @@ async function prewarmSwitchViewDependencies(viewName, param = null, options = {
     null;
 
   const tasks = [];
-  if (rawView === 'schools' || rawView === 'for-schools' || rawView === 'departments') {
-    tasks.push(import('./schools_showcase.js'));
-  } else if (rawView === 'planner' || rawView === 'ks3-planner' || rawView === 'ks3-gcse-planner') {
-    tasks.push(import('./ks3_pathway_planner.js'));
-  } else if (rawView === 'recaps' || rawView === '1-min-recaps' || rawView === 'rapid-recaps') {
-    tasks.push(import('./rapid_recaps_hub.js'));
-  } else if (rawView === 'escape-rooms' || rawView === 'escape-room') {
-    tasks.push(import('./escape_rooms_gallery.js'));
-  } else if (
-    rawView === 'research-labs' ||
-    rawView === 'evidence-audit' ||
-    rawView === 'historians-cut' ||
-    rawView === 'cross-archive'
-  ) {
-    tasks.push(import('./research_labs_gallery.js'));
-  } else if (rawView === 'library' || rawView === 'reading-room') {
-    tasks.push(import('./library_hub.js'));
-  } else if (rawView === 'step-into' || rawView === 'stepinto') {
-    tasks.push(import('./step_into_gallery.js'));
-  } else if (rawView === 'museum' || rawView === 'artifacts' || rawView === 'artefacts') {
-    tasks.push(import('./engine/museum_v2.js'));
-    if (baseUnit && baseUnit !== 'ALL' && baseUnit !== 'all') {
-      tasks.push(ensureUnitLoaded(baseUnit));
-    }
-  } else if (rawView === 'arcade') {
-    tasks.push(import('./arcade_zone.js'));
-    tasks.push(ensureUnitLoaded(targetUnit || 'edexcel_medicine'));
-  } else if (rawView === 'exam-trainer' || rawView === 'exam' || rawView === 'gcse-tracker' || rawView === 'spec-tracker') {
-    tasks.push(import('./gcse_exam_spec_hub.js'));
-    tasks.push(ensureUnitLoaded(targetUnit || 'cme_new'));
-  } else if (rawView === 'lessons' || rawView === 'lesson' || rawView === 'unit') {
-    const u = targetUnit || 'edexcel_medicine';
-    tasks.push(ensureUnitLoaded(u));
-    if (options && (typeof options.lessonIndex === 'number' || options.lessonId)) {
-      tasks.push(import('./engine/lesson_renderer.js'));
-    }
-  } else if (
-    targetUnit &&
-    ['interactive', 'quiz', 'timeline', 'mindmap', 'individuals', 'mock-exams', 'exam-practice', 'reading', 'guided-reading', 'marking', 'answers', 'reader', 'textbook-reader'].includes(rawView)
-  ) {
-    tasks.push(ensureUnitLoaded(targetUnit));
+  const suppressActive = typeof window !== 'undefined';
+  if (suppressActive) {
+    window.__hhSuppressPreloadReload = (window.__hhSuppressPreloadReload || 0) + 1;
   }
+  try {
+    if (rawView === 'schools' || rawView === 'for-schools' || rawView === 'departments') {
+      tasks.push(import('./schools_showcase.js'));
+    } else if (rawView === 'planner' || rawView === 'ks3-planner' || rawView === 'ks3-gcse-planner') {
+      tasks.push(import('./ks3_pathway_planner.js'));
+    } else if (rawView === 'recaps' || rawView === '1-min-recaps' || rawView === 'rapid-recaps') {
+      tasks.push(import('./rapid_recaps_hub.js'));
+    } else if (rawView === 'escape-rooms' || rawView === 'escape-room') {
+      tasks.push(import('./escape_rooms_gallery.js'));
+    } else if (
+      rawView === 'research-labs' ||
+      rawView === 'evidence-audit' ||
+      rawView === 'historians-cut' ||
+      rawView === 'cross-archive'
+    ) {
+      tasks.push(import('./research_labs_gallery.js'));
+    } else if (rawView === 'library' || rawView === 'reading-room') {
+      tasks.push(import('./library_hub.js'));
+    } else if (rawView === 'step-into' || rawView === 'stepinto') {
+      tasks.push(import('./step_into_gallery.js'));
+    } else if (rawView === 'museum' || rawView === 'artifacts' || rawView === 'artefacts') {
+      tasks.push(import('./engine/museum_v2.js'));
+      if (baseUnit && baseUnit !== 'ALL' && baseUnit !== 'all') {
+        tasks.push(ensureUnitLoaded(baseUnit));
+      }
+    } else if (rawView === 'arcade') {
+      tasks.push(import('./arcade_zone.js'));
+      tasks.push(ensureUnitLoaded(targetUnit || 'edexcel_medicine'));
+    } else if (rawView === 'exam-trainer' || rawView === 'exam' || rawView === 'gcse-tracker' || rawView === 'spec-tracker') {
+      tasks.push(import('./gcse_exam_spec_hub.js'));
+      tasks.push(ensureUnitLoaded(targetUnit || 'cme_new'));
+    } else if (rawView === 'lessons' || rawView === 'lesson' || rawView === 'unit') {
+      const u = targetUnit || 'edexcel_medicine';
+      tasks.push(ensureUnitLoaded(u));
+      if (options && (typeof options.lessonIndex === 'number' || options.lessonId)) {
+        tasks.push(import('./engine/lesson_renderer.js'));
+      }
+    } else if (
+      targetUnit &&
+      ['interactive', 'quiz', 'timeline', 'mindmap', 'individuals', 'mock-exams', 'exam-practice', 'reading', 'guided-reading', 'marking', 'answers', 'reader', 'textbook-reader'].includes(rawView)
+    ) {
+      tasks.push(ensureUnitLoaded(targetUnit));
+    }
 
-  if (tasks.length > 0) {
-    await Promise.allSettled(tasks);
+    if (tasks.length > 0) {
+      await Promise.allSettled(tasks);
+    }
+  } finally {
+    if (suppressActive) {
+      window.__hhSuppressPreloadReload = Math.max(
+        0,
+        (window.__hhSuppressPreloadReload || 1) - 1,
+      );
+    }
   }
 }
 
@@ -2652,6 +2665,11 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
   }
 
   // Handle view rendering
+  const trackActiveNavImport = typeof window !== 'undefined' && viewName !== 'dashboard' && viewName !== 'profile';
+  if (trackActiveNavImport) {
+    window.__hhActiveNavImport = (window.__hhActiveNavImport || 0) + 1;
+  }
+  try {
   if (viewName === 'dashboard' || viewName === 'profile') {
     renderDashboard();
   } else if (viewName === 'schools') {
@@ -2974,6 +2992,11 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
     window.currentUnitId = null;
     appStore.state.currentView = 'dashboard';
     renderDashboard();
+  }
+  } finally {
+    if (trackActiveNavImport) {
+      window.__hhActiveNavImport = Math.max(0, (window.__hhActiveNavImport || 1) - 1);
+    }
   }
 
   // Update dynamic breadcrumbs, header back button & browser document.title

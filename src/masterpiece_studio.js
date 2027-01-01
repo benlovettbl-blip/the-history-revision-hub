@@ -25,7 +25,7 @@ import {
 import {
   recordGalleryCuratorStamp,
   hasGalleryCuratorStamp,
-} from './engine/museum_archive.js';
+} from './engine/gallery_curator_stamps.js';
 import {
   preloadUnitSourceTours,
   SOURCE_TOUR_REGISTRY,

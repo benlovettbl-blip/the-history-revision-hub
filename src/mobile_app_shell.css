@@ -3291,6 +3291,77 @@ body.ks2-mode-active #footer-schools-link-wrap {
   margin-bottom: 0 !important;
 }
 
+/* Reserved-height skeleton for Today's Painting rail card (eliminates +288px CLS jump of Quick Practice) */
+.hh-rail-gallery-skeleton {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #070b14 0%, #111827 100%);
+  border: 1px solid rgba(251, 191, 36, 0.22);
+  box-shadow: 0 10px 28px rgba(2, 6, 23, 0.16);
+  min-height: 102px;
+  contain: layout style paint;
+}
+
+.hh-rail-gallery-skeleton .hh-skel-img {
+  width: 100%;
+  height: 108px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.06);
+  display: none;
+}
+
+.hh-rail-gallery-skeleton .hh-skel-line {
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.hh-rail-gallery-skeleton .hh-skel-eyebrow {
+  width: 64%;
+  height: 11px;
+  background: rgba(251, 191, 36, 0.18);
+}
+
+.hh-rail-gallery-skeleton .hh-skel-title {
+  width: 86%;
+  height: 17px;
+}
+
+.hh-rail-gallery-skeleton .hh-skel-sub {
+  width: 92%;
+  height: 28px;
+}
+
+.hh-rail-gallery-skeleton .hh-skel-btns {
+  display: flex;
+  gap: 6px;
+  margin-top: auto;
+}
+
+.hh-rail-gallery-skeleton .hh-skel-btns span {
+  flex: 1 1 0;
+  height: 28px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+@media (min-width: 1160px) {
+  .hh-rail-gallery-skeleton {
+    padding: 10px 12px;
+    min-height: 288px;
+  }
+  .hh-rail-gallery-skeleton .hh-skel-img {
+    display: block;
+  }
+}
+
+.hh-dash-ks2-calm .hh-rail-gallery-skeleton {
+  display: none !important;
+}
+
 /* Inline Card-Level Labelled Save/Saved Pill Button */
 .hh-card-pin-btn {
   position: relative;

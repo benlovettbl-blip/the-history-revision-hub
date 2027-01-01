@@ -1862,10 +1862,10 @@ const bootHistoryHubApp = async () => {
     if (fallbackCard) {
       fallbackCard.remove();
     }
+    // Keep hh_boot_recovery_count / hh_boot_recovery_ts intact for their 60s TTL window
+    // so a repeating post-boot vite:preloadError can never reset the circuit breaker into a reload loop.
     try {
       sessionStorage.removeItem('pwa_module_recovery_triggered');
-      sessionStorage.removeItem('hh_boot_recovery_count');
-      sessionStorage.removeItem('hh_boot_recovery_ts');
     } catch (_) {}
 
     // Pre-warm full search corpus only on desktop hover/focus (never download 60 MB / 200 MB RAM on mobile phones)
@@ -1906,9 +1906,16 @@ const bootHistoryHubApp = async () => {
       ];
       let deadline = performance.now() + 50;
       for (const hydrate of secondaryHydrators) {
+        window.__hhSuppressPreloadReload = (window.__hhSuppressPreloadReload || 0) + 1;
         try {
           await hydrate();
-        } catch (_) {}
+        } catch (_) {
+        } finally {
+          window.__hhSuppressPreloadReload = Math.max(
+            0,
+            (window.__hhSuppressPreloadReload || 1) - 1,
+          );
+        }
         if (performance.now() >= deadline) {
           await yieldToMain();
           deadline = performance.now() + 50;
@@ -1928,9 +1935,16 @@ const bootHistoryHubApp = async () => {
         ];
         let idleDeadline = performance.now() + 50;
         for (const loadChunk of idleChunks) {
+          window.__hhSuppressPreloadReload = (window.__hhSuppressPreloadReload || 0) + 1;
           try {
             await loadChunk();
-          } catch (_) {}
+          } catch (_) {
+          } finally {
+            window.__hhSuppressPreloadReload = Math.max(
+              0,
+              (window.__hhSuppressPreloadReload || 1) - 1,
+            );
+          }
           if (performance.now() >= idleDeadline) {
             await yieldToMain();
             idleDeadline = performance.now() + 50;
