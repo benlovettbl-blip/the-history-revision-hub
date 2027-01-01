@@ -1240,6 +1240,13 @@ body.theme-c .run-foot .rf-pg { background: var(--navy); color: #FFFFFF; padding
 .p2x-imprint { display: grid; grid-template-columns: 1fr 1fr; gap: 5px 20px; padding-top: 8px; border-top: 1.5px solid var(--navy); font-size: 8.5px; line-height: 1.42; color: #475569; }
 .p2x-imprint b { color: var(--navy); }
 .p2x-imprint .full { grid-column: 1 / -1; }
+/* Shared section label (pp. 72 Exam Quick-Map, Digital Hub & config pages) — restored after p. 2 v2 */
+.p2-sec-lbl {
+  display: flex; justify-content: space-between; align-items: baseline;
+  font-size: 8.9px; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase;
+  color: var(--navy); border-bottom: 1.5px solid var(--navy); padding-bottom: 3.5px; margin-bottom: 8px;
+}
+.p2-sec-lbl small { font-family: 'Lora', serif; font-style: italic; font-weight: 600; font-size: 8.3px; text-transform: none; letter-spacing: 0.02em; color: var(--muted); }
 
 /* ---- p. 4 MASTER TIMELINE — v2 Colour Spine (Jan 2027) ---- */
 .p4x-inner { gap: 10px !important; }
