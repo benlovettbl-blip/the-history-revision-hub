@@ -165,16 +165,16 @@
     <path d="M414.3,289.8L422.7,298.2M414.3,298.2L422.7,289.8" fill="none" stroke="#991b1b" stroke-width="1.8" stroke-linecap="round" />
     <path d="M414.4,318.6L422.8,327.0M414.4,327.0L422.8,318.6" fill="none" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" />
     <path d="M414.4,318.6L422.8,327.0M414.4,327.0L422.8,318.6" fill="none" stroke="#991b1b" stroke-width="1.8" stroke-linecap="round" />
-    <path d="M400.7,338.5L409.1,346.9M400.7,346.9L409.1,338.5" fill="none" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" />
-    <path d="M400.7,338.5L409.1,346.9M400.7,346.9L409.1,338.5" fill="none" stroke="#991b1b" stroke-width="1.8" stroke-linecap="round" />
+    <path d="M388.7,338.5L397.1,346.9M388.7,346.9L397.1,338.5" fill="none" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" />
+    <path d="M388.7,338.5L397.1,346.9M388.7,346.9L397.1,338.5" fill="none" stroke="#991b1b" stroke-width="1.8" stroke-linecap="round" />
     <text data-check-box="1" x="313.5" y="374.7" text-anchor="middle" class="sea-lbl"><tspan x="313.5" dy="0">North Atlantic</tspan><tspan x="313.5" dy="14.5">Ocean</tspan></text>
     <text data-check-box="1" x="514.9" y="545.8" text-anchor="middle" class="sea-lbl-sm">Bay of Biscay</text>
     <text data-check-box="1" x="634" y="236" text-anchor="middle" class="sea-lbl kdp-halo">North Sea</text>
-    <text data-check-box="1" x="538" y="438" text-anchor="middle" class="sea-lbl-sm kdp-halo" transform="rotate(-12 538 438)">English Channel</text>
-    <text data-check-box="1" x="558" y="294" text-anchor="middle" class="lbl-eng kdp-halo"><tspan x="558" dy="0">ENGLAND &amp; WALES</tspan><tspan x="558" dy="14.5" class="lbl-sub">Queen Elizabeth I</tspan></text>
-    <text data-check-box="1" x="525.2" y="204.1" text-anchor="middle" class="lbl-sct-ind"><tspan x="525.2" dy="0">SCOTLAND</tspan><tspan x="525.2" dy="14.5" class="lbl-sub">King James VI</tspan></text>
-    <text data-check-box="1" x="434" y="332" text-anchor="middle" class="lbl-irl">IRELAND</text>
-    <text data-check-box="1" x="534.5" y="637" text-anchor="middle" class="lbl-spn">KINGDOM OF SPAIN (Philip II)</text>
+    <text data-check-box="1" x="506" y="448" text-anchor="middle" class="sea-lbl-sm kdp-halo" transform="rotate(-14 506 448)">English Channel</text>
+    <text data-check-box="1" x="545" y="286" text-anchor="middle" class="lbl-eng kdp-halo"><tspan x="545" dy="0">ENGLAND &amp; WALES</tspan><tspan x="545" dy="14.5" class="lbl-sub">Queen Elizabeth I</tspan></text>
+    <text data-check-box="1" x="525.2" y="204.1" text-anchor="middle" class="lbl-sct-ind kdp-halo"><tspan x="525.2" dy="0">SCOTLAND</tspan><tspan x="525.2" dy="14.5" class="lbl-sub">King James VI</tspan></text>
+    <text data-check-box="1" x="434" y="332" text-anchor="middle" class="lbl-irl kdp-halo">IRELAND</text>
+    <text data-check-box="1" x="534.5" y="652" text-anchor="middle" class="lbl-spn kdp-halo">KINGDOM OF SPAIN (Philip II)</text>
     <text data-check-box="1" x="640.4" y="517.1" text-anchor="middle" class="lbl-ctx">KINGDOM OF FRANCE</text>
     <text data-check-box="1" x="800.1" y="359.4" text-anchor="middle" class="lbl-ctx-sm">HOLY ROMAN EMPIRE</text>
     <text data-check-box="1" x="748" y="316" text-anchor="middle" class="lbl-ned"><tspan x="748" dy="0">DUTCH REBELS</tspan><tspan x="748" dy="14.5" class="lbl-sub">Sea Beggars Blockade</tspan></text>
@@ -195,10 +195,10 @@
     <line x1="514" y1="407.7" x2="382" y2="448.2" stroke="#1d4ed8" stroke-width="1.3" stroke-linecap="round" />
     <circle cx="514" cy="407.7" r="2.3" fill="#1d4ed8" stroke="#ffffff" stroke-width="0.9" />
     <text data-check-box="1" x="377" y="446.2" text-anchor="end" class="ev-navy"><tspan x="377" dy="0">2. Plymouth (29–31 Jul)</tspan><tspan x="377" dy="14.5" class="ev-sub">Crescent sighted; wind seized</tspan></text>
-    <line x1="572" y1="396.2" x2="579.9" y2="461.1" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" opacity="0.88" />
-    <line x1="572" y1="396.2" x2="579.9" y2="461.1" stroke="#1d4ed8" stroke-width="1.3" stroke-linecap="round" />
+    <line x1="572" y1="396.2" x2="594" y2="461.1" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" opacity="0.88" />
+    <line x1="572" y1="396.2" x2="594" y2="461.1" stroke="#1d4ed8" stroke-width="1.3" stroke-linecap="round" />
     <circle cx="572" cy="396.2" r="2.3" fill="#1d4ed8" stroke="#ffffff" stroke-width="0.9" />
-    <text data-check-box="1" x="570" y="476" text-anchor="middle" class="ev-navy"><tspan x="570" dy="0">3. Isle of Wight (2–4 Aug)</tspan><tspan x="570" dy="14.5" class="ev-sub">Solent blocked; pushed east</tspan></text>
+    <text data-check-box="1" x="596" y="476" text-anchor="middle" class="ev-navy kdp-halo"><tspan x="596" dy="0">3. Isle of Wight (2–4 Aug)</tspan><tspan x="596" dy="14.5" class="ev-sub">Solent blocked; pushed east</tspan></text>
     <line x1="628.1" y1="378.8" x2="664" y2="450" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" opacity="0.88" />
     <line x1="628.1" y1="378.8" x2="664" y2="450" stroke="#d97706" stroke-width="1.3" stroke-linecap="round" />
     <circle cx="628.1" cy="378.8" r="2.3" fill="#d97706" stroke="#ffffff" stroke-width="0.9" />

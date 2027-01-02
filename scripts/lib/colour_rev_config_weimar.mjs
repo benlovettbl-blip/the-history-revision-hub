@@ -499,7 +499,7 @@ async function renderWeimarCustomPage(slot, pgNo, h) {
               <div class="wng-fig-slot" style="--c:${k.main};"><img src="${u1}" alt="Adolf Hitler shaking hands with Reich Bishop Ludwig Müller in Nuremberg, September 1934"></div>
               <figcaption${q1 ? ' class="has-qr"' : ''}><div><b>Hitler &amp; Reich Bishop Ludwig M&uuml;ller (Sep 1934):</b> Nazi attempt to unify Protestant churches under state leadership &amp; display the swastika.</div>${q1}</figcaption>
             </figure>
-            <div class="wng-doc-card" style="--c:#3F4D36;--w:#F3F6F0;">
+            <div class="wng-doc-card" style="--c:#3F4D36;--w:#F3F6F0;justify-content:flex-start;padding-top:11px;gap:9px;">
               <div class="wng-dc-tag">WRITTEN SOURCE &middot; BARMEN DECLARATION (MAY 1934)</div>
               <p class="wng-dc-q">&ldquo;We reject the false doctrine that the Church should acknowledge other events and powers, figures and truths as God&rsquo;s revelation alongside the Word of God.&rdquo;</p>
               <p class="wng-dc-q">&ldquo;We reject the false doctrine that the State should become the single and totalitarian order of human life.&rdquo;</p>
@@ -1913,6 +1913,8 @@ export const WEIMAR_COLOUR_CONFIG = {
     [/\b300k\b/g, '300,000'],
     [/\bWages up 25%\b/g, 'Hourly wages up ~25%'],
     [/\b1,000\+ synagogues\b/gi, '267+ synagogues burnt (1,000+ damaged)'],
+    [/burned over a thousand synagogues/gi, 'saw over 267 synagogues burnt (with over a thousand damaged)'],
+    [/Zero majority and angry Junkers/g, 'Zero Majority and Angry Junkers'],
   ],
   applyRecapPatchesToVerdict: true,
 
@@ -1922,6 +1924,9 @@ export const WEIMAR_COLOUR_CONFIG = {
       if (recap.judgement) {
         recap.judgement.sub = 'Flawed rules weakened Weimar; defeat tainted it.';
       }
+    }
+    if (id === 'lesson_4_3' && recap.judgement) {
+      recap.judgement.sub = 'Jobs ended 1932 poverty, yet “guns over butter” squeezed living standards and freedom.';
     }
     if (id === 'lesson_1_2') {
       if (recap.nodes?.[0]) {
@@ -2133,7 +2138,7 @@ export const WEIMAR_COLOUR_CONFIG = {
     23: { q: 'In what year did Hitler force the party’s original founder out and become absolute leader of the Nazi Party?', keywords: ['1921'] },
     24: { keywords: ['Nazi speakers', 'rival socialist and communist meetings'] },
     33: { q: 'Why did the Depression-era KPD Communist surge indirectly drive middle-class Germans towards the Nazis?', keywords: ['communist takeover'] },
-    40: { a: 'Industrialist and landowner lobbying plus Papen’s promise of a conservative cabinet majority (3 Nazis in 11 posts) swayed Hindenburg.', keywords: ['Industrialist', 'Papen', '3 Nazis in 11'] },
+    40: { a: 'Industrialist & landowner lobbying plus Papen’s promise of a conservative cabinet (3 Nazis in 11 posts) swayed Hindenburg.', keywords: ['Industrialist', 'Papen', '3 Nazis in 11', 'Hindenburg'] },
     41: { keywords: ['public panic', 'left'] },
     44: { a: 'Röhm’s 2 million+ SA alarmed army generals and threatened a “second revolution”, so Hitler purged them to win army loyalty.', keywords: ['2 million+ SA', 'army generals', 'army loyalty'] },
     47: { q: 'Which Protestant pastor founded the Confessing Church and the Pastors’ Emergency League to oppose Nazi control?' },
@@ -2162,7 +2167,7 @@ export const WEIMAR_COLOUR_CONFIG = {
 
   perspectiveLabels: {
     lesson_1_1: ['Contemporary Critics', 'Republican Defenders'],
-    lesson_1_2: ['Nationalist Critics', 'Allied & Republican Context'],
+    lesson_1_2: ['Critics of Versailles & the Courts', 'Allied & Republican Context'],
     lesson_1_3: ['Optimists (1924–29)', 'Sceptics (Fragile Base)'],
     lesson_1_4: ['Modern City Experience', 'Traditional Backlash'],
     lesson_2_1: ['Hitler’s Early Strategy', 'Structural Obstacles'],
@@ -2317,12 +2322,12 @@ export const WEIMAR_COLOUR_CONFIG = {
         ] },
       ],
       pov: [
-        ['Nationalists branded Ebert and SPD signers as traitors who betrayed an army still standing abroad.', 'Old elites viewed Article 48 as a useful safeguard against unrest and left-wing revolution.'],
+        ['Nationalists branded Ebert’s government and the Armistice signers as traitors who betrayed an army still standing abroad.', 'Old elites viewed Article 48 as a useful safeguard against unrest and left-wing revolution.'],
         ['Democratic leaders had zero realistic military choice in November 1918 and faced mass starvation.', 'Supporters praised equal voting rights for women and a modern federal parliament.'],
       ],
       sig: [
-        'Being born in defeat permanently poisoned Weimar’s reputation before a single crisis struck.',
-        '**PR & Article 48** returned decisively during the 1929–33 Great Depression (→ Map p. 7 & VF 1 p. 12).',
+        'Being born in defeat permanently poisoned Weimar’s reputation before a single crisis struck (→ Map p. 7 & VF 1 p. 12).',
+        '**PR & Article 48** returned decisively during the 1929–33 Great Depression.',
       ],
       figures: [['Friedrich Ebert', '1st Weimar President, 1919–25'], ['Kaiser Wilhelm II', 'Abdicated 9 November 1918'], ['Philipp Scheidemann', 'Proclaimed Republic, 9 Nov 1918']],
       terms: [['Abdication', 'Monarch giving up throne'], ['Armistice', '11 Nov 1918 ceasefire'], ['Dolchstoßlegende', 'Stab-in-the-back myth'], ['Article 48', 'Presidential decree power'], ['PR Voting', 'Seats match vote share'], ['Reichstag', 'Elected German parliament']],
@@ -2643,7 +2648,7 @@ export const WEIMAR_COLOUR_CONFIG = {
       ],
       figures: [['Paul von Hindenburg', 'President appointing Hitler (Jan 33)'], ['Franz von Papen', 'Vice-Chancellor; plotted deal'], ['Kurt von Schleicher', 'Short-lived Chancellor (Dec 32)']],
       terms: [['Cabinet of Barons', 'Papen’s noble 1932 cabinet'], ['Backstairs intrigue', 'Secret Jan 1933 elite deal'], ['Vice-Chancellor', 'Papen’s 1933 control post'], ['11 Cabinet posts', 'Only 3 held by Nazis (Jan 33)'], ['Article 48 deadlock', 'Decrees without Reichstag'], ['Bohemian corporal', 'Hindenburg’s scorn for Hitler']],
-      stats: [['33.1%', 'Nazi dip in Nov 1932'], ['3 / 11', 'Nazis in Jan 1933 cabinet'], ['30 Jan 33', 'Hitler sworn in legally']],
+      stats: [['33.1%', 'Nazi vote share (Nov 1932)'], ['3 / 11', 'Nazis in Jan 1933 cabinet'], ['30 Jan 33', 'Hitler sworn in legally']],
       studio: [
         ['1 · Sketch', 'pencil', '4-Chancellor Dominoes', 'Draw 4 tiles: **Brüning (30–32) → Papen (May 32) → Schleicher (Dec 32) → Hitler (Jan 33)**.', '**Check:** Who held Article 48?'],
         ['2 · Speak Aloud', 'speech', 'Explain Papen’s Error', 'Cover the page and explain aloud why **Papen boasted he had “hired” Hitler** in January 1933.', '**Include:** 3 of 11 posts'],
@@ -2688,7 +2693,7 @@ export const WEIMAR_COLOUR_CONFIG = {
       ],
       figures: [['Marinus van der Lubbe', 'Arrested for Reichstag Fire'], ['Ernst Röhm', 'SA chief purged 30 Jun 1934'], ['Hermann Göring', 'Prussian police & Gestapo start']],
       terms: [['Emergency Decree', '28 Feb 1933 rights suspended'], ['Enabling Act', '23 Mar 1933 law-making power'], ['Kroll Opera', 'Venue for Enabling Act vote'], ['One-party state', 'Law of 14 July 1933'], ['Long Knives', '30 Jun 1934 SS purge of SA'], ['Army Oath', '2 Aug 1934 pledge to Hitler']],
-      stats: [['444–94', 'Enabling Act vote'], ['2m+', 'SA (June 1934)'], ['2 Aug 34', 'Hindenburg died; Führer']],
+      stats: [['444–94', 'Enabling Act vote'], ['2m+', 'SA (June 1934)'], ['2\u00A0Aug\u00A034', 'Hindenburg died; Führer']],
       studio: [
         ['1 · Sketch', 'pencil', '5-Step Dictatorship Chain', 'Draw 5 arrowed tiles: **Fire → Enabling → One-Party → Long Knives → Army Oath** with dates.', '**Check:** Kroll Opera'],
         ['2 · Speak Aloud', 'speech', 'Why Purge Loyal SA?', 'Explain aloud **2 reasons** Hitler sacrificed Röhm’s SA in June 1934 to secure the German Army.', '**Include:** 2m vs 100k'],
@@ -3050,11 +3055,11 @@ export const WEIMAR_COLOUR_CONFIG = {
     { name: 'Friedrich Ebert', role: 'SPD President', dates: '1871–1925', ktNum: 1, img: 'images/weimar_nazi_germany/kt1/wng_l01_cameo_friedrich_ebert.jpg', crop: 'top', facts: ['Led 1918 republic & Armistice', 'Ebert–Groener Pact (Nov 1918)', 'Used Article 48 136 times'] },
     { name: 'Marie Juchacz', role: 'SPD Deputy', dates: '1879–1956', ktNum: 1, img: 'images/aqa_germany/ki_marie_juchacz.jpg', crop: 'top', cropBox: [0.06, 0.04, 0.44, 0.42], facts: ['First woman to address parliament', 'Spoke in Weimar (Feb 1919)', 'Symbol of 1919 women’s vote'] },
     { name: 'Walther Rathenau', role: 'Foreign Minister', dates: '1867–1922', ktNum: 1, img: 'images/weimar_nazi_germany/kt1/wng_l02_cameo_walther_rathenau.jpg', crop: 'top', facts: ['Signed Rapallo Treaty (1922)', 'Targeted as Jewish republican', 'Murdered by far-right gunmen'] },
-    { name: 'Gustav Stresemann', role: 'Chancellor & FM', dates: '1878–1929', ktNum: 1, img: 'images/weimar_nazi_germany/kt1/wng_l03_b4_stresemann_kellogg_briand_1928.jpg', crop: 'top', cropBox: [0.24, 0.16, 0.25, 0.38], facts: ['Rentenmark (23) & Dawes (24)', 'Locarno (25) & League (26)', 'Died weeks before 1929 Crash'] },
-    { name: 'Walter Gropius', role: 'Bauhaus Founder', dates: '1883–1969', ktNum: 1, img: 'images/weimar_nazi_germany/kt1/wng_l04_cameo_walter_gropius_1919.jpg', crop: 'top', facts: ['Led modernist design school', 'Steel/glass Dessau campus (25)', 'Condemned by Nazi critics'] },
+    { name: 'Gustav Stresemann', role: 'Chancellor & FM', dates: '1878–1929', ktNum: 1, img: 'images/weimar_nazi_germany/kt1/wng_l03_b4_stresemann_kellogg_briand_1928.jpg', crop: 'top', cropBox: [0.24, 0.16, 0.25, 0.38], facts: ['Rentenmark (1923) & Dawes (1924)', 'Locarno (1925) & League (1926)', 'Died weeks before 1929 Crash'] },
+    { name: 'Walter Gropius', role: 'Bauhaus Founder', dates: '1883–1969', ktNum: 1, img: 'images/weimar_nazi_germany/kt1/wng_l04_cameo_walter_gropius_1919.jpg', crop: 'top', facts: ['Led modernist design school', 'Steel/glass Dessau campus (1925)', 'Condemned by Nazi critics'] },
     { name: 'Heinrich Brüning', role: 'Chancellor', dates: '1885–1970', ktNum: 2, img: 'images/weimar_nazi_germany/kt2/wng_l2_3_cameo_heinrich_bruning_1931.jpg', crop: 'top', facts: ['Cut benefits; raised taxes', 'Ruled via Article 48 decrees', 'Nicknamed “Hunger Chancellor”'] },
-    { name: 'Kurt von Schleicher', role: 'General & Chancellor', dates: '1882–1934', ktNum: 2, img: 'images/upgraded/gcse-p3/weimar_l08_s1_kurt_von_schleicher_1932.jpg', crop: 'top', facts: ['Last Weimar Chancellor (Dec 32)', 'Failed to split Nazi Party', 'Murdered in Long Knives (34)'] },
-    { name: 'Paul von Hindenburg', role: 'Reich President', dates: '1847–1934', ktNum: 2, img: 'images/weimar_nazi_germany/kt2/wng_l2_4_cameo_paul_von_hindenburg.jpg', crop: 'top', facts: ['Beat Hitler 53%–37% (Apr 32)', 'Appointed Hitler (30 Jan 33)', 'Death freed Führer post (34)'] },
+    { name: 'Kurt von Schleicher', role: 'General & Chancellor', dates: '1882–1934', ktNum: 2, img: 'images/upgraded/gcse-p3/weimar_l08_s1_kurt_von_schleicher_1932.jpg', crop: 'top', facts: ['Last Weimar Chancellor (Dec 1932)', 'Failed to split Nazi Party', 'Murdered in Long Knives (1934)'] },
+    { name: 'Paul von Hindenburg', role: 'Reich President', dates: '1847–1934', ktNum: 2, img: 'images/weimar_nazi_germany/kt2/wng_l2_4_cameo_paul_von_hindenburg.jpg', crop: 'top', facts: ['Beat Hitler 53%–37% (Apr 1932)', 'Appointed Hitler (30 Jan 1933)', 'Death freed Führer post (1934)'] },
 
     { name: 'Adolf Hitler', role: 'NSDAP / Führer', dates: '1889–1945', ktNum: 2, img: 'images/weimar_nazi_germany/kt2/wng_l2_1_cameo_hitler_early_1923.jpg', crop: 'top', facts: ['Took over NSDAP (Jul 1921)', 'Chancellor Jan 1933; Enabling Act', 'Merged Führer post (Aug 1934)'] },
     { name: 'Ernst Röhm', role: 'SA Commander', dates: '1887–1934', ktNum: 3, img: 'images/weimar_individuals/ernst_r_hm.jpg', crop: 'top', facts: ['Grew SA past 2 million men', 'Wanted SA merged into Army', 'Purged 30 June 1934 (SS)'] },

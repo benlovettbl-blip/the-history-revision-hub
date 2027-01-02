@@ -420,7 +420,10 @@
           "num": 25,
           "q": "Which two northern Catholic earls led the armed rebellion against Elizabeth in November 1569?",
           "a": "Earl of Northumberland and Earl of Westmorland",
-          "keywords": [],
+          "keywords": [
+            "Earl of Northumberland",
+            "Earl of Westmorland"
+          ],
           "topicId": "lesson_2_1",
           "topicCode": "KT 2.1",
           "topicTitle": "Plots and Revolts at Home",
@@ -565,7 +568,7 @@
         },
         {
           "num": 34,
-          "q": "How many English soldiers did Elizabeth send to aid Dutch rebels under the Earl of Leicester in late 1585?",
+          "q": "How many English soldiers did Elizabeth send to aid Dutch rebels in late 1585?",
           "a": "7,400 soldiers",
           "keywords": [
             "7,400"
@@ -599,7 +602,10 @@
           "num": 36,
           "q": "What defensive naval formation did the Spanish Armada maintain as it sailed up the English Channel?",
           "a": "A tight crescent formation spanning seven miles",
-          "keywords": [],
+          "keywords": [
+            "tight crescent formation",
+            "seven miles"
+          ],
           "topicId": "lesson_2_4",
           "topicCode": "KT 2.4",
           "topicTitle": "The Spanish Armada",
@@ -908,7 +914,10 @@
           "num": 55,
           "q": "How did better navigation tools and redesigned ships together make long ocean voyages possible?",
           "a": "Latitude tools plotted straight courses while sleek galleons carried months of food and water",
-          "keywords": [],
+          "keywords": [
+            "Latitude tools",
+            "sleek galleons"
+          ],
           "topicId": "lesson_3_3",
           "topicCode": "KT 3.3",
           "topicTitle": "Exploration & Voyages of Discovery",
@@ -953,7 +962,10 @@
           "num": 58,
           "q": "Why was the 1585 Roanoke settlement poorly equipped to survive on its own from arrival?",
           "a": "Quarrelling leaders recruited mostly soldiers seeking gold rather than farmers, masons, and fishermen",
-          "keywords": [],
+          "keywords": [
+            "mostly soldiers",
+            "gold"
+          ],
           "topicId": "lesson_3_4",
           "topicCode": "KT 3.4",
           "topicTitle": "Attempted Colonisation of Virginia",
@@ -966,9 +978,13 @@
         },
         {
           "num": 59,
-          "q": "What strategic advantage against Spain did Raleigh hope a Virginia colony would provide?",
+          "q": "What strategic advantage against Spain was a Virginia colony hoped to provide?",
           "a": "A base from which English privateers could raid Spanish treasure fleets",
-          "keywords": [],
+          "keywords": [
+            "base",
+            "English privateers",
+            "Spanish treasure fleets"
+          ],
           "topicId": "lesson_3_4",
           "topicCode": "KT 3.4",
           "topicTitle": "Attempted Colonisation of Virginia",
@@ -1055,7 +1071,10 @@
           "num": 64,
           "q": "Why did Elizabeth choose a governor title rather than head of the English Church in 1559?",
           "a": "To calm moderate Catholics and quieten male critics over a woman heading churches",
-          "keywords": [],
+          "keywords": [
+            "moderate Catholics",
+            "male critics"
+          ],
           "topicId": "lesson_1_2",
           "topicCode": "KT 1.2",
           "topicTitle": "The ‘Settlement’ of Religion",
@@ -1145,7 +1164,10 @@
           "num": 70,
           "q": "What is meant by privateering in Elizabethan England?",
           "a": "State-licensed sea raiding against rival foreign shipping",
-          "keywords": [],
+          "keywords": [
+            "State-licensed sea raiding",
+            "foreign shipping"
+          ],
           "topicId": "lesson_2_2",
           "topicCode": "KT 2.2",
           "topicTitle": "Relations with Spain & Privateering",
@@ -1172,7 +1194,10 @@
           "num": 71,
           "q": "Why were Spanish ports and treasure ships along South America’s Pacific coast so easy for Drake to raid?",
           "a": "No English warship had reached the Pacific, so they were left unguarded",
-          "keywords": [],
+          "keywords": [
+            "Pacific",
+            "unguarded"
+          ],
           "topicId": "lesson_2_2",
           "topicCode": "KT 2.2",
           "topicTitle": "Relations with Spain & Privateering",

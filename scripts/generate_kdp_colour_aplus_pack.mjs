@@ -78,16 +78,16 @@ const BOOKS = [
     // Padded QR masks covering paired header QRs (Open Lesson + Quick Story) + photo Audio QR
     topicQrMasks: [
       { x: 0.778, y: 0.020, w: 0.172, h: 0.082, label: 'AUDIO' },
-      { x: 0.838, y: 0.292, w: 0.108, h: 0.098, label: 'AUDIO' },
+      { x: 0.832, y: 0.282, w: 0.118, h: 0.108, label: 'AUDIO' },
     ],
-    topicTopBox: { left: 0.02, top: 0.015, width: 0.96, height: 0.455 },
-    topicBotBox: { left: 0.02, top: 0.560, width: 0.96, height: 0.375 },
+    topicTopBox: { left: 0.044, top: 0.015, width: 0.912, height: 0.482 },
+    topicBotBox: { left: 0.044, top: 0.495, width: 0.912, height: 0.448 },
     topicBarTitle: 'Inside Every Topic Page · Timeline, Debate & Verdict',
     topicCaps: ['Top Half · Timeline, Clear Notes & Archive Photo', 'Lower Half · Debate, Exam Verdict & Active Studio'],
-    modelHeaderBox: { left: 0.02, top: 0.015, width: 0.96, height: 0.115 },
-    modelProseBox: { left: 0.02, top: 0.135, width: 0.59, height: 0.725 },
-    modelCalloutBox: { left: 0.61, top: 0.135, width: 0.37, height: 0.735 },
-    modelBottomBox: { left: 0.02, top: 0.872, width: 0.96, height: 0.068 },
+    modelHeaderBox: { left: 0.048, top: 0.015, width: 0.904, height: 0.112 },
+    modelProseBox: { left: 0.056, top: 0.138, width: 0.535, height: 0.715 },
+    modelCalloutBox: { left: 0.606, top: 0.138, width: 0.340, height: 0.720 },
+    modelBottomBox: { left: 0.056, top: 0.872, width: 0.892, height: 0.068 },
     modelBarTitle: 'Grade 8–9 Model Answers — Decoded Sentence by Sentence',
     mapExtract: { mode: 'rotated90', left: 0.122, top: 0.052, width: 0.760, height: 0.879 },
     recallCropH: 0.96,
@@ -145,15 +145,15 @@ const BOOKS = [
     },
     topicQrMasks: [
       { x: 0.778, y: 0.020, w: 0.172, h: 0.082, label: 'AUDIO' },
-      { x: 0.840, y: 0.296, w: 0.108, h: 0.112, label: 'AUDIO' },
+      { x: 0.816, y: 0.228, w: 0.132, h: 0.112, label: 'AUDIO' },
     ],
-    topicTopBox: { left: 0.02, top: 0.015, width: 0.96, height: 0.455 },
-    topicBotBox: { left: 0.02, top: 0.560, width: 0.96, height: 0.375 },
+    topicTopBox: { left: 0.044, top: 0.015, width: 0.912, height: 0.482 },
+    topicBotBox: { left: 0.044, top: 0.495, width: 0.912, height: 0.448 },
     topicBarTitle: 'Inside Every Topic Page · Timeline, Balance & Verdict',
-    modelHeaderBox: { left: 0.02, top: 0.015, width: 0.96, height: 0.125 },
-    modelProseBox: { left: 0.02, top: 0.135, width: 0.59, height: 0.675 },
-    modelCalloutBox: { left: 0.61, top: 0.135, width: 0.37, height: 0.675 },
-    modelBottomBox: { left: 0.02, top: 0.820, width: 0.96, height: 0.115 },
+    modelHeaderBox: { left: 0.048, top: 0.015, width: 0.904, height: 0.118 },
+    modelProseBox: { left: 0.056, top: 0.138, width: 0.535, height: 0.670 },
+    modelCalloutBox: { left: 0.606, top: 0.138, width: 0.340, height: 0.670 },
+    modelBottomBox: { left: 0.056, top: 0.820, width: 0.892, height: 0.112 },
     modelBarTitle: 'Grade 8–9 Model Answers — Decoded Sentence by Sentence',
     mapExtract: { mode: 'portrait', left: 0.04, top: 0.075, width: 0.92, height: 0.795 },
     recallCropH: 0.96,
@@ -212,13 +212,13 @@ const BOOKS = [
     topicQrMasks: [
       { x: 0.778, y: 0.020, w: 0.172, h: 0.082, label: 'AUDIO' },
     ],
-    topicTopBox: { left: 0.02, top: 0.015, width: 0.96, height: 0.455 },
-    topicBotBox: { left: 0.02, top: 0.560, width: 0.96, height: 0.375 },
+    topicTopBox: { left: 0.044, top: 0.015, width: 0.912, height: 0.482 },
+    topicBotBox: { left: 0.044, top: 0.495, width: 0.912, height: 0.448 },
     topicBarTitle: 'Inside Every Topic Page · Timeline, Perspectives & Verdict',
-    modelHeaderBox: { left: 0.02, top: 0.015, width: 0.96, height: 0.125 },
-    modelProseBox: { left: 0.02, top: 0.135, width: 0.59, height: 0.675 },
-    modelCalloutBox: { left: 0.61, top: 0.135, width: 0.37, height: 0.675 },
-    modelBottomBox: { left: 0.02, top: 0.820, width: 0.96, height: 0.115 },
+    modelHeaderBox: { left: 0.048, top: 0.015, width: 0.904, height: 0.118 },
+    modelProseBox: { left: 0.056, top: 0.138, width: 0.535, height: 0.670 },
+    modelCalloutBox: { left: 0.606, top: 0.138, width: 0.340, height: 0.670 },
+    modelBottomBox: { left: 0.056, top: 0.820, width: 0.892, height: 0.112 },
     modelBarTitle: 'Grade 8–9 Model Answers — Decoded Sentence by Sentence',
     mapExtract: { mode: 'rotated90', left: 0.122, top: 0.052, width: 0.760, height: 0.879 },
     recallCropH: 0.96,
@@ -279,14 +279,14 @@ const BOOKS = [
       { x: 0.422, y: 0.355, w: 0.080, h: 0.078, label: 'AUDIO' },
       { x: 0.868, y: 0.355, w: 0.080, h: 0.078, label: 'AUDIO' },
     ],
-    topicTopBox: { left: 0.02, top: 0.015, width: 0.96, height: 0.425 },
-    topicBotBox: { left: 0.02, top: 0.440, width: 0.96, height: 0.490 },
+    topicTopBox: { left: 0.044, top: 0.015, width: 0.912, height: 0.430 },
+    topicBotBox: { left: 0.044, top: 0.445, width: 0.912, height: 0.492 },
     topicBarTitle: 'Visual Guides · Flowcharts, Archival Plates & Exam Traps',
     topicCaps: ['Archival Surgery Plates · Pain vs Asepsis', '3-Barrier Flowchart, Mortality Drops & Exam Trap'],
-    modelHeaderBox: { left: 0.02, top: 0.015, width: 0.96, height: 0.115 },
-    modelProseBox: { left: 0.02, top: 0.135, width: 0.59, height: 0.505 },
-    modelCalloutBox: { left: 0.61, top: 0.135, width: 0.37, height: 0.505 },
-    modelBottomBox: { left: 0.02, top: 0.875, width: 0.96, height: 0.070 },
+    modelHeaderBox: { left: 0.048, top: 0.015, width: 0.904, height: 0.112 },
+    modelProseBox: { left: 0.056, top: 0.138, width: 0.535, height: 0.500 },
+    modelCalloutBox: { left: 0.606, top: 0.138, width: 0.340, height: 0.500 },
+    modelBottomBox: { left: 0.056, top: 0.875, width: 0.892, height: 0.070 },
     modelBarTitle: 'Grade 8–9 Model Answers — Decoded Sentence by Sentence',
     mapExtract: { mode: 'rotated90', left: 0.122, top: 0.052, width: 0.760, height: 0.879 },
     recallCropH: 0.96,
@@ -345,8 +345,8 @@ const BOOKS = [
     topicQrMasks: [
       { x: 0.778, y: 0.020, w: 0.172, h: 0.082, label: 'AUDIO' },
     ],
-    topicTopBox: { left: 0.02, top: 0.015, width: 0.96, height: 0.455 },
-    topicBotBox: { left: 0.02, top: 0.569, width: 0.96, height: 0.366 },
+    topicTopBox: { left: 0.044, top: 0.015, width: 0.912, height: 0.482 },
+    topicBotBox: { left: 0.044, top: 0.495, width: 0.912, height: 0.448 },
     topicBarTitle: 'Inside Every Topic Page · Timeline & Verdict',
     modelHeaderBox: { left: 0.04, top: 0.025, width: 0.92, height: 0.145 },
     modelProseBox: { left: 0.04, top: 0.178, width: 0.56, height: 0.558 },
@@ -599,10 +599,11 @@ function module2Html(book, uris) {
   const caps = book.topicCaps || ['Top Half · Timeline, Clear Notes & Archive Photo', 'Lower Half · Debate, Exam Verdict & Active Studio'];
   return `<!DOCTYPE html><html lang="en-GB"><head><meta charset="utf-8"><style>
 ${baseCss(book.accent, book.accentSoft)}
-.m2-grid { flex: 1; display: grid; grid-template-columns: 1fr 1fr; gap: 16px; padding: 16px 22px 14px; align-items: stretch; min-height: 0; }
-.m2-col { display: flex; flex-direction: column; gap: 7px; min-height: 0; }
-.m2-cap { font-size: 12px; font-weight: 800; letter-spacing: 0.055em; text-transform: uppercase; color: ${book.accent}; text-align: center; flex: 0 0 auto; }
-.m2-shot { flex: 1; min-height: 0; }
+.m2-grid { flex: 1; display: grid; grid-template-columns: 1fr 1fr; gap: 16px; padding: 14px 22px 12px; align-items: center; min-height: 0; }
+.m2-col { display: flex; flex-direction: column; gap: 7px; align-items: center; justify-content: center; min-height: 0; }
+.m2-cap { font-size: 12.5px; font-weight: 800; letter-spacing: 0.045em; text-transform: uppercase; color: ${book.accent}; text-align: center; flex: 0 0 auto; }
+.m2-shot { flex: 0 0 auto; width: 100%; height: auto; padding: 4px; }
+.m2-shot img { width: 100%; height: auto; max-height: 462px; object-fit: contain; }
 </style></head><body><div class="canvas">
   <div class="top-stripe"></div>
   <div class="bar-hdr">
@@ -626,14 +627,14 @@ ${baseCss(book.accent, book.accentSoft)}
 function module3Html(book, uris) {
   return `<!DOCTYPE html><html lang="en-GB"><head><meta charset="utf-8"><style>
 ${baseCss(book.accent, book.accentSoft)}
-.m3-wrap { height: 534px; padding: 10px 22px 12px; display: grid; grid-template-rows: 86px 344px 72px; gap: 8px; overflow: hidden; }
-.m3-hdr-shot { padding: 0; border-color: ${book.accent}; background: #3D1833; overflow: hidden; min-height: 0; }
-.m3-hdr-shot img { width: 100%; height: 100%; object-fit: contain; object-position: center; background: #FFFFFF; }
-.m3-mid { display: grid; grid-template-columns: 560px 1fr; gap: 12px; min-height: 0; overflow: hidden; }
-.m3-mid .shot-card { min-height: 0; min-width: 0; height: 344px; padding: 4px; overflow: hidden; }
-.m3-mid .shot-card img { width: 100%; height: 100%; object-fit: contain; object-position: center; }
-.m3-bot-shot { padding: 3px; border-color: #C9932F; background: #FFFBEB; overflow: hidden; min-height: 0; height: 72px; }
-.m3-bot-shot img { width: 100%; height: 100%; object-fit: contain; object-position: center; }
+.m3-wrap { height: 534px; padding: 10px 22px 12px; display: grid; grid-template-rows: 86px 344px 72px; gap: 8px; overflow: hidden; justify-items: center; }
+.m3-hdr-shot { padding: 2px; border-color: ${book.accent}; background: #FFFFFF; overflow: hidden; min-height: 0; height: 86px; width: fit-content; max-width: 100%; }
+.m3-hdr-shot img { width: auto; height: 100%; max-width: 100%; object-fit: contain; }
+.m3-mid { display: flex; justify-content: center; align-items: stretch; gap: 14px; min-height: 0; height: 344px; max-width: 100%; overflow: hidden; }
+.m3-mid .shot-card { width: auto; height: 344px; padding: 4px; overflow: hidden; }
+.m3-mid .shot-card img { width: auto; height: 100%; max-width: 100%; object-fit: contain; }
+.m3-bot-shot { padding: 3px; border-color: #C9932F; background: #FFFBEB; overflow: hidden; min-height: 0; height: 72px; width: fit-content; max-width: 100%; }
+.m3-bot-shot img { width: auto; height: 100%; max-width: 100%; object-fit: contain; }
 </style></head><body><div class="canvas">
   <div class="top-stripe"></div>
   <div class="bar-hdr">
@@ -655,11 +656,14 @@ ${baseCss(book.accent, book.accentSoft)}
 function module4Html(book, uris) {
   return `<!DOCTYPE html><html lang="en-GB"><head><meta charset="utf-8"><style>
 ${baseCss(book.accent, book.accentSoft)}
-.m4-grid { flex: 1; display: grid; grid-template-columns: 454px 1fr; gap: 16px; padding: 16px 20px 14px; align-items: stretch; }
-.m4-panel { display: flex; flex-direction: column; gap: 7px; }
-.m4-recall-pair { flex: 1; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
-.m4-cap { font-size: 12px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: ${book.accent}; text-align: center; }
-.m4-map { flex: 1; }
+.m4-grid { flex: 1; display: grid; grid-template-columns: 484px 1fr; gap: 16px; padding: 14px 20px 12px; align-items: stretch; min-height: 0; }
+.m4-panel { display: flex; flex-direction: column; gap: 7px; justify-content: center; align-items: center; min-height: 0; }
+.m4-recall-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; width: 100%; align-items: center; }
+.m4-recall-pair .shot-card { height: auto; padding: 3px; }
+.m4-recall-pair .shot-card img { width: 100%; height: auto; max-height: 468px; object-fit: contain; }
+.m4-cap { font-size: 12.5px; font-weight: 800; letter-spacing: 0.05em; text-transform: uppercase; color: ${book.accent}; text-align: center; flex: 0 0 auto; }
+.m4-map { flex: 0 1 auto; height: auto; width: fit-content; max-width: 100%; padding: 4px; }
+.m4-map img { width: auto; height: auto; max-width: 422px; max-height: 462px; object-fit: contain; }
 </style></head><body><div class="canvas">
   <div class="top-stripe"></div>
   <div class="bar-hdr">

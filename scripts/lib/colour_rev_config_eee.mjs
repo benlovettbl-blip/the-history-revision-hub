@@ -629,7 +629,7 @@ async function renderEeeCustomPage(slot, pgNo, h) {
     const qr2 = await makeSourceQrHtml(imgCiph, { topicId: 'lesson_2_1', idSuffix: 'eee-vfe-2', label: 'AUDIO', compact: true });
     return `
     <section class="page ${sideCls} cf-page" data-page="${pgNo}" data-kind="custom-focus" style="--c:${k.main};--w:${k.wash};--b:${k.border};">
-      ${eeeCfHead(k, 'KEY TOPIC 2 VISUAL FOCUS · NOVEMBER 1569 – FEBRUARY 1587', 'Why the 1569 Revolt Failed', 'How fast royal action defeated 4,600 northern rebels &mdash; full four-plot spy matrix follows on p. 17.', 'VF 3', '1569–1570', lessonQrHtml)}
+      ${eeeCfHead(k, 'KEY TOPIC 2 VISUAL FOCUS · NOVEMBER 1569 – FEBRUARY 1587', 'Why the 1569 Revolt Failed', 'How fast royal action defeated 4,600 northern rebels &mdash; full four-plot spy matrix follows on p. 17.', 'VF 3', '1569–1587', lessonQrHtml)}
       <div class="c-body-wrap">
         ${eeeEdge(k.main)}
         <div class="c-inner cw-cf-inner" style="gap:11px;">
@@ -657,7 +657,7 @@ async function renderEeeCustomPage(slot, pgNo, h) {
 
           <div class="cw-navy-callout">
             <div class="cw-nc-k">&#9733; EXAM TIP: WEIGH MOTIVE VS ENABLER ON Q2 &amp; Q3/Q4</div>
-            <div class="cw-nc-b">Pair <b>religion</b> (Latin Mass at Durham, 1570 Bull) with <b>political/land loss</b> (Northumberland &amp; Westmorland losing court influence &amp; mines). Next page (<b>DD 1, p. 17</b>) compares all four plots side by side!</div>
+            <div class="cw-nc-b">Pair <b>religion</b> (Latin Mass at Durham, reversing the 1559 Settlement) with <b>political/land loss</b> (Northumberland &amp; Westmorland losing court influence &amp; mines) &mdash; then link the <b>1570 Bull</b> to later plots on <b>DD 1, p. 17</b>!</div>
           </div>
 
           ${renderEeeStudio(esc, [
@@ -874,7 +874,7 @@ async function renderEeeExamPages(h) {
     </header>
     <div class="c-body-wrap">
       ${edgeStripHtml(P.navy)}
-      <div class="c-inner wng-ex-inner" style="gap:7px;">
+      <div class="c-inner wng-ex-inner" style="gap:11px;">
         <div class="cw-time-bar">
           <div style="width:8%;background:#475569;">Plan 3m</div>
           <div style="width:13%;background:${P.kt[1].main};">Q1a+b &middot; 7m</div>
@@ -912,6 +912,7 @@ async function renderEeeExamPages(h) {
               <li><b>Q3/4 Thesis:</b> <i>&ldquo;While [named factor] played an important role, [decisive factor] mattered more because&hellip;&rdquo;</i></li>
               <li><b>Counter-weight:</b> <i>&ldquo;However, [alternative factor] alone could not&hellip; without&hellip;&rdquo;</i></li>
               <li><b>Verdict:</b> <i>&ldquo;Ultimately, judging by [scale/speed/impact], I agree only partially because&hellip;&rdquo;</i></li>
+              <li><b>Bookend Link:</b> <i>&ldquo;This meant that [named factor] made [stem event] far more likely.&rdquo;</i></li>
             </ul>
           </div>
         </div>
@@ -1138,7 +1139,7 @@ async function renderEeeExamPages(h) {
 
             <p><mark class="hl-b">A second key reason was the escalating threat from Catholic foreign powers across the 1570s and 1580s.</mark> <mark class="hl-y">Following Pope Pius V&rsquo;s Papal Bull of 1570 freeing Catholics from loyalty to Elizabeth, Spain and the French Guise family repeatedly backed schemes to place Mary on the English throne. After the Duke of Parma conquered Antwerp in 1585 and England signed the Treaty of Nonsuch, open war with Spain approached rapidly.</mark> <mark class="hl-g">Councillors feared Philip II would invade specifically to rescue Mary and restore Catholicism, leaving Elizabeth&rsquo;s execution of Mary in 1587 as a desperate step to remove the main foreign prize.</mark></p>
 
-            <p><mark class="hl-p">Finally, years of earlier home plots and tougher treason laws closed off every safe alternative to execution.</mark> <mark class="hl-y">The Revolt of the Northern Earls in 1569, the Ridolfi Plot in 1571, and the Throckmorton Plot in 1583 persuaded William Cecil to draft the Bond of Association in 1584, confirmed by the Act for the Preservation of the Queen&rsquo;s Safety in 1585.</mark> <mark class="hl-g">Because that law decreed death for anyone benefiting from treason, Mary&rsquo;s execution in 1587 became legally binding once Parliament demanded her signed warrant.</mark></p>
+            <p><mark class="hl-p">Finally, years of earlier home plots and tougher treason laws closed off every safe alternative to execution.</mark> <mark class="hl-y">The Revolt of the Northern Earls in 1569, the Ridolfi Plot in 1571, and the Throckmorton Plot in 1583 persuaded William Cecil to draft the Bond of Association in 1584, confirmed by the Act for the Preservation of the Queen&rsquo;s Safety in 1585.</mark> <mark class="hl-g">Because the 1585 Act decreed death for any claimant proved involved in treason, Mary&rsquo;s guilt gave Parliament and councillors the legal authority to press Elizabeth to sign her death warrant in February 1587.</mark></p>
           </div>
 
           <aside class="wm-rail">
@@ -1161,6 +1162,10 @@ async function renderEeeExamPages(h) {
             <div class="wm-call" style="--cc:${P.navy};--cw:#F8FAFC;">
               <b>Level 3 vs Level 4</b>
               <p>Stopping at <i>Babington + Foreign Threat</i> caps Q2 at <b>8/12</b>; Para 3 unlocks <b>11–12/12</b>.</p>
+            </div>
+            <div class="wm-call" style="--cc:#B45309;--cw:#FFFBEB;">
+              <b>Common Q2 Pitfall</b>
+              <p>Do not retell Mary&rsquo;s whole life in Scotland &mdash; tie every fact directly to <i>why she was executed in 1587</i>.</p>
             </div>
           </aside>
         </div>
@@ -1206,7 +1211,7 @@ async function renderEeeExamPages(h) {
 
             <p><mark class="hl-b">Admittedly, Dudley&rsquo;s conduct as commander worsened tension significantly during 1586.</mark> <mark class="hl-y">Arriving with 7,400 soldiers, Dudley accepted the title of Governor-General of the Netherlands in January 1586 without Elizabeth&rsquo;s consent. This outraged both monarchs: Elizabeth feared it shattered any chance of a negotiated settlement, while Philip saw an English noble claiming sovereign authority inside Spanish territory. Although underfunded English troops clashed with Dutch leaders, they still held the deep port of Ostend, blocking Parma&rsquo;s coastal route.</mark> <mark class="hl-g">Dudley therefore deepened distrust personally, yet he acted only because English troops were already committed to fighting Spain.</mark></p>
 
-            <p><mark class="hl-b">Drake&rsquo;s raid on Cadiz in April 1587 also drove hostility dramatically higher.</mark> <mark class="hl-y">Sailing straight into Spain&rsquo;s heavily fortified home harbour, Drake burned roughly thirty warships, destroyed huge stocks of seasoned oak barrel wood, and seized rich merchant vessels returning from the Americas. Singeing the King of Spain&rsquo;s beard delayed the Armada by twelve months and humiliated Philip personally before Catholic Europe.</mark> <mark class="hl-g">Yet Cadiz was an aggressive counter-strike designed to disrupt an invasion fleet Philip had already begun assembling in 1586, rather than the original spark of breakdown.</mark></p>
+            <p><mark class="hl-b">Drake&rsquo;s raid on Cadiz in April 1587 also drove hostility dramatically higher.</mark> <mark class="hl-y">Sailing straight into Spain&rsquo;s heavily fortified home harbour, Drake burned roughly thirty warships, destroyed huge stocks of seasoned oak barrel wood, and captured Spanish coastal supply ships as well as a rich Portuguese treasure carrack off the Azores. Singeing the King of Spain&rsquo;s beard delayed the Armada by twelve months and humiliated Philip personally before Catholic Europe.</mark> <mark class="hl-g">Yet Cadiz was an aggressive counter-strike designed to disrupt an invasion fleet Philip had already begun assembling in 1586, rather than the original spark of breakdown.</mark></p>
 
             <p><mark class="hl-p">Ultimately, the decisive cause was Elizabeth&rsquo;s direct intervention through the Treaty of Nonsuch in August 1585, reinforced by the execution of Mary, Queen of Scots in February 1587.</mark> <mark class="hl-y">By promising open military aid to Dutch Protestant rebels after Antwerp fell to Parma, Nonsuch ended years of indirect loans and confirmed open war following Philip&rsquo;s May 1585 seizure of English merchant ships in Spanish ports, prompting full Armada preparations. Once Mary left her English claim to Philip in 1587, diplomacy ended completely.</mark> <mark class="hl-g">Overall, Dudley poured fuel onto an existing fire, but Nonsuch in 1585 remained the primary turning point towards full war in 1588.</mark></p>
           </div>
@@ -1735,7 +1740,7 @@ export const EEE_COLOUR_CONFIG = {
 .page[data-page="16"] .cw-tbl-tight td { padding: 12px 8px !important; }
 .page[data-page="31"] .cw-tbl-tight td { padding: 14px 8px !important; }
 .page[data-page="76"] .cw-cmp-tbl td,
-.page[data-page="76"] .cw-ex-tbl td { padding: 5px 7px !important; line-height: 1.3 !important; }
+.page[data-page="76"] .cw-ex-tbl td { padding: 6.5px 8px !important; line-height: 1.34 !important; }
 .page[data-page="20"] .cw-duo-compact .cw-fig-slot { height: 254px; }
 .page[data-page="20"] .cw-duo-compact .cw-fig-slot img { max-height: 242px; }
 .page[data-page="23"] .cw-duo-compact .cw-fig-slot,
@@ -1797,8 +1802,8 @@ export const EEE_COLOUR_CONFIG = {
 .page[data-page="83"] .run-foot,
 .page[data-page="89"] .run-foot,
 .page[data-page="90"] .run-foot { margin-top: auto !important; }
-.page[data-kind="exam-model"] .wm-rail { justify-content: flex-start !important; gap: 11px !important; }
-.page[data-page="81"] .wm-rail { justify-content: flex-start !important; gap: 13px !important; }
+.page[data-kind="exam-model"] .wm-rail { justify-content: space-between !important; gap: 11px !important; }
+.eee-prose-12 p, .eee-prose-16 p { line-height: 1.50 !important; }
 .page[data-page="82"] .cw-cr-bad,
 .page[data-page="82"] .cw-cr-good { justify-content: flex-start !important; gap: 8px !important; padding: 11px 13px !important; }
 .page[data-page="82"] .cw-cr-bad p { font-size: 12.6px !important; line-height: 1.5 !important; }
@@ -2480,7 +2485,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
       ],
       sig: [
         'Achieved a **lasting Protestant framework** without provoking immediate civil war or foreign crusade.',
-        'Yet leaving robes & crucifixes sparked **Puritan & Catholic friction** inside the 1560s (→ VF p. 10 · KT 1.3 p. 11).',
+        'Yet leaving robes & crucifixes sparked **Puritan & Catholic friction** in the 1560s (→ VF p. 10 · KT 1.3 p. 11).',
       ],
       figures: [['Anthony Kitchin', 'Only Marian bishop to swear'], ['Matthew Parker', 'Moderate Archbishop (1559)'], ['Sir William Cecil', 'Wrote 57 Injunctions']],
       terms: [['Supreme Governor', 'Elizabeth’s 1559 title'], ['Recusant', 'Skipped Sunday church'], ['Ornaments Rubric', 'Kept robes & plate'], ['Visitation', 'Royal church inspection'], ['Homilies', 'Set loyal sermons'], ['Church courts', 'Village moral courts']],
@@ -2791,7 +2796,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
       studio: [
         ['1 · Sketch', 'pencil', 'Spark vs Escalation Line', 'Draw **1585 Nonsuch → 1586 Dudley → Apr 1587 Cadiz** — circle which *started* open war.', '**Check:** Aug 1585!'],
         ['2 · Speak Aloud', 'speech', 'How Cadiz Won Time', 'Explain aloud in 25 seconds how **green oak barrels + 12 extra months** hurt Spain in 1588.', '**Include:** ~30 ships'],
-        ['3 · Judge', 'scale', 'Did Dudley Fail Totally?', 'Write 2 balanced sentences weighing **pay rows & resignation** against **holding Ostend**.', '**Next:** VF 2 (p. 20)'],
+        ['3 · Judge', 'scale', 'Did Dudley Fail Totally?', 'Write 2 balanced sentences weighing **pay rows & resignation** against **holding Ostend**.', '**Next:** VF 4 (p. 20)'],
       ],
       imgs: [{ src: 'images/eee/kt2/vroom_dutch_revolt_spanish_galleys_banner.jpg', cap: '**Dutch Revolt at Sea:** Naval warfare off the Flemish coast dragging England into war.' }],
     },
@@ -2912,8 +2917,9 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
       studio: [
         ['1 · Sketch', 'pencil', 'Change vs Continuity T', 'Left: **70+ schools · The Theatre (76) · 1d pit**. Right: **30%/10% · field work · hunting**.', '**Check:** Rank stayed'],
         ['2 · Speak Aloud', 'speech', 'Puritans vs Queen', 'Give 2 reasons aloud why **Puritans hated playhouses** and 1 reason **they stayed open**.', '**Include:** Plague & patron'],
-        ['3 · Judge', 'scale', 'Did Most Lives Change?', 'Write 2 balanced sentences judging whether **townsfolk** or **rural poor** felt change.', '**Next:** VF 3 (p. 25)'],
+        ['3 · Judge', 'scale', 'Did Most Lives Change?', 'Write 2 balanced sentences judging whether **townsfolk** or **rural poor** felt change.', '**Next:** VF 5 (p. 25)'],
       ],
+      mapRef: { isFocus: true, page: 25, label: 'VF 5: Schooling & London Stages' },
       imgs: [{ src: 'images/eee/kt3/eee_l9_cameo_bess_of_hardwick_npg203.jpg', cap: '**Bess of Hardwick:** Wealthy noblewoman showcasing Tudor rank & patronage.' }],
     },
 
@@ -3250,7 +3256,15 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
     16: { q: 'Through which grandmother did Mary, Queen of Scots, derive her strong family bloodline claim to the English crown?', a: 'Margaret Tudor, sister of Henry VIII' },
     18: { q: 'Which 1560 treaty ended French troop garrisons inside Scotland, easing the immediate northern Auld Alliance threat?', a: 'The Treaty of Edinburgh (1560)' },
     24: { q: 'In which Northamptonshire fortress was Mary, Queen of Scots, put on trial in October 1586 and executed in February 1587?', a: 'Fotheringhay Castle' },
-    34: { q: 'How many English soldiers did Elizabeth send to aid Dutch rebels under the Earl of Leicester in late 1585?', a: '7,400 soldiers', keywords: ['7,400'] },
+    25: { keywords: ['Earl of Northumberland', 'Earl of Westmorland'] },
+    34: { q: 'How many English soldiers did Elizabeth send to aid Dutch rebels in late 1585?', a: '7,400 soldiers', keywords: ['7,400'] },
+    36: { keywords: ['tight crescent formation', 'seven miles'] },
+    55: { keywords: ['Latitude tools', 'sleek galleons'] },
+    58: { keywords: ['mostly soldiers', 'gold'] },
+    59: { q: 'What strategic advantage against Spain was a Virginia colony hoped to provide?', a: 'A base from which English privateers could raid Spanish treasure fleets', keywords: ['base', 'English privateers', 'Spanish treasure fleets'] },
+    64: { keywords: ['moderate Catholics', 'male critics'] },
+    70: { keywords: ['State-licensed sea raiding', 'foreign shipping'] },
+    71: { keywords: ['Pacific', 'unguarded'] },
     37: { q: 'Why was English victory over the Spanish Armada due to more than bad weather alone?', a: 'Nimble ships, rapid gunnery, fireships, and flawed plans drove Spain into fatal Atlantic storms.' },
     52: { q: 'What lucrative transatlantic trade did John Hawkins enter in the 1560s, sparking early clashes with Spain?' },
     53: { q: 'Which single ship from Drake’s five-vessel expedition survived the Pacific storms to complete the circumnavigation in 1580?' },
@@ -3557,6 +3571,9 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
     'images/eee/kt1/cameo_l3_pope_pius_iv_pulzone.jpg': 'Wikimedia Commons',
     'images/eee/kt1/cameo_l4_mary_stuart_clouet_miniature.jpg': 'Royal Collection Trust',
     'images/eee/kt1/kirk_o_field_darnley_1567.jpg': 'The National Archives (UK)',
+    'images/eee/kt1/mary_escaping_lochleven_shirreff.jpg': 'National Galleries of Scotland',
+    'images/eee/kt3/l12_s2_fort_raleigh_roanoke_1585.jpg': 'US National Park Service',
+    'images/eee/kt3/l12_s4_john_white_croatoan_1590.jpg': 'Library of Congress',
     'images/eee/kt1/antwerp_bourse_1531_borcht.jpg': 'University Library, Ghent',
     'images/eee/kt2/pope_pius_v_passarotti_walters.jpg': 'Walters Art Museum',
     'images/babington_cipher_postscript.jpg': 'The National Archives (UK)',
@@ -3603,6 +3620,9 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
     'images/eee/kt1/cameo_l3_pope_pius_iv_pulzone.jpg': 'Portrait of Pope Pius IV',
     'images/eee/kt1/cameo_l4_mary_stuart_clouet_miniature.jpg': 'Mary, Queen of Scots (Clouet Miniature)',
     'images/eee/kt1/kirk_o_field_darnley_1567.jpg': 'Kirk o’ Field Drawing (1567)',
+    'images/eee/kt1/mary_escaping_lochleven_shirreff.jpg': 'Mary, Queen of Scots Escaping Lochleven Castle',
+    'images/eee/kt3/l12_s2_fort_raleigh_roanoke_1585.jpg': 'Reconstruction of Ralph Lane’s 1585 Fort (1962)',
+    'images/eee/kt3/l12_s4_john_white_croatoan_1590.jpg': 'CROATOAN — The Lost Colony (John White)',
     'images/eee/kt2/pope_pius_v_passarotti_walters.jpg': 'Portrait of Pope Pius V (Passarotti)',
     'images/babington_cipher_postscript.jpg': 'Babington Cipher Postscript (1586)',
     'images/eee/kt2/elizabeth_i_sieve_portrait_1583.jpg': 'Elizabeth I Sieve Portrait (1583)',

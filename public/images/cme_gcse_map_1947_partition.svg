@@ -142,8 +142,8 @@
     <text x="415" y="886" text-anchor="end" class="lake-lbl" font-size="10">Gulf of Aqaba</text>
 
     <!-- Internal Region Labels (carefully offset from all 5 pin positions at both 340px & 780px!) -->
-    <text x="503" y="175" text-anchor="middle" class="zone-lbl" font-size="8.4" letter-spacing="0.2" fill="#065f46">WESTERN</text>
-    <text x="503" y="185" text-anchor="middle" class="zone-lbl" font-size="8.4" letter-spacing="0.2" fill="#065f46">GALILEE</text>
+    <text x="501" y="175" text-anchor="middle" class="zone-lbl" font-size="7.4" letter-spacing="0.1" fill="#065f46">WESTERN</text>
+    <text x="501" y="184" text-anchor="middle" class="zone-lbl" font-size="7.4" letter-spacing="0.1" fill="#065f46">GALILEE</text>
     <text x="512" y="298" text-anchor="middle" class="zone-lbl" fill="#065f46">SAMARIA</text>
     <text x="454" y="568" text-anchor="middle" class="zone-lbl" fill="#92400e" letter-spacing="1.6">NEGEV</text>
     <text x="454" y="583" text-anchor="middle" class="zone-lbl" fill="#92400e" letter-spacing="1.6">DESERT</text>
@@ -198,7 +198,7 @@
     <!-- Crisp Haloed City Labels (Zero Overlap with 28px Hotspot Pins!) -->
     <text x="427.5" y="168.5" text-anchor="end" class="city-lbl" fill="#065f46">Acre</text>
     <text x="407.5" y="214.0" text-anchor="end" class="city-lbl-major" fill="#0369a1">Haifa Port</text>
-    <text x="502.5" y="215.0" text-anchor="middle" class="city-lbl" font-size="10.4" fill="#065f46">Nazareth</text>
+    <text x="498.5" y="214.0" text-anchor="middle" class="city-lbl" font-size="9.6" fill="#065f46">Nazareth</text>
     <text x="565.5" y="259.5" text-anchor="start" class="city-lbl">Tiberias</text>
     <text x="508.5" y="342.0" text-anchor="start" class="city-lbl">Nablus</text>
 

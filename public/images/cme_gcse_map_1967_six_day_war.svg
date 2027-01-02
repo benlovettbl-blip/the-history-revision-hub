@@ -226,7 +226,9 @@
     </g>
 
     <!-- East Jerusalem: compact 2-line inside central Israel well east of coast & below Pin 3's left-extending pill even at 340px H! -->
-    <text x="556.0" y="388.0" text-anchor="end" class="sans halo" font-size="10.5" font-weight="800" fill="#9a3412">East Jerusalem</text>
+    <line x1="579.0" y1="355.0" x2="554.0" y2="365.0" stroke="#9a3412" stroke-width="1.2" stroke-linecap="round"/>
+    <circle cx="579.0" cy="355.0" r="3.4" fill="#9a3412" stroke="#ffffff" stroke-width="1.4"/>
+    <text x="550.0" y="368.5" text-anchor="end" class="sans halo" font-size="9.8" font-weight="800" fill="#9a3412">East Jerusalem</text>
 
     <!-- Sharm el-Sheikh: lifted UP onto southern Sinai tip (y~850) so Pin 1 (align:left at y~892) has 100% open Red Sea even at 340px H! -->
     <circle cx="454.5" cy="908.7" r="3.4" fill="#0f172a" stroke="#ffffff" stroke-width="1.4"/>
@@ -283,16 +285,16 @@
     
     <g class="callout-card">
       
-      <line x1="616.0" y1="392.0" x2="595.5" y2="306.8" stroke="#ffffff" stroke-width="3.6" stroke-linecap="round"/>
-      <line x1="616.0" y1="392.0" x2="595.5" y2="306.8" stroke="#ea580c" stroke-width="1.6" stroke-dasharray="4 2.5" stroke-linecap="round"/>
-      <circle cx="595.5" cy="306.8" r="2.8" fill="#ea580c" stroke="#ffffff" stroke-width="1.2"/>
-      <rect x="618.0" y="389.0" width="228" height="58" rx="6" fill="#0f172a" fill-opacity="0.14"/>
-      <rect x="616" y="386" width="228" height="58" rx="6" fill="#ffffff" fill-opacity="0.96" stroke="#ea580c" stroke-width="1.5"/>
+      <line x1="616.0" y1="360.0" x2="595.5" y2="310.0" stroke="#ffffff" stroke-width="3.6" stroke-linecap="round"/>
+      <line x1="616.0" y1="360.0" x2="595.5" y2="310.0" stroke="#ea580c" stroke-width="1.6" stroke-dasharray="4 2.5" stroke-linecap="round"/>
+      <circle cx="595.5" cy="310.0" r="2.8" fill="#ea580c" stroke="#ffffff" stroke-width="1.2"/>
+      <rect x="618.0" y="346.0" width="228" height="58" rx="6" fill="#0f172a" fill-opacity="0.14"/>
+      <rect x="616" y="343" width="228" height="58" rx="6" fill="#ffffff" fill-opacity="0.96" stroke="#ea580c" stroke-width="1.5"/>
       
-      <path d="M616,392 Q616,386 622,386 L838,386 Q844,386 844,392 L844,407 L616,407 Z" fill="#c2410c"/>
-      <text x="625.0" y="400.5" class="sans" font-size="9.6" font-weight="800" letter-spacing="0.5" fill="#ffffff">WEST BANK &amp; EAST JERUSALEM</text>
-      <text x="625.0" y="421.0" class="sans" font-size="9.7" font-weight="600" fill="#1e293b">Taken from Jordan (5–7 June) after</text>
-      <text x="625.0" y="434.0" class="sans" font-size="9.6" font-weight="500" fill="#475569">King Hussein joined Nasser’s pact.</text>
+      <path d="M616,349 Q616,343 622,343 L838,343 Q844,343 844,349 L844,364 L616,364 Z" fill="#c2410c"/>
+      <text x="625.0" y="357.5" class="sans" font-size="9.6" font-weight="800" letter-spacing="0.5" fill="#ffffff">WEST BANK &amp; EAST JERUSALEM</text>
+      <text x="625.0" y="378.0" class="sans" font-size="9.7" font-weight="600" fill="#1e293b">Taken from Jordan (5–7 June) after</text>
+      <text x="625.0" y="391.0" class="sans" font-size="9.6" font-weight="500" fill="#475569">King Hussein joined Nasser’s pact.</text>
     </g>
 
     <!-- E. Straits of Tiran Blockade Badge (Lifted to y=804..872 so y=878..912 to the left of Pin 1 is 100% open Red Sea!) -->

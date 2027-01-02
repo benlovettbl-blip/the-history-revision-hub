@@ -821,7 +821,7 @@ body.has-bleed .page.verso { padding: 36px 54px 34px 48px; }  /* >=36px top/oute
 body.has-bleed .page.recto { padding: 36px 48px 34px 54px; }  /* >=36px top/outer bleed-safe, 54px spine */
 
 /* ---- Opt-In Design C (v5d Option B+): Seam-Free Masthead + OPEN LESSON QR + 5-Band Hierarchy ---- */
-.c-edge-strip { position: absolute; top: 0; bottom: 0; width: 18px; background: var(--c, var(--navy)); z-index: 2; pointer-events: none; }
+.c-edge-strip { position: absolute; top: 0; bottom: 0; height: 100%; min-height: 100%; width: 18px; background: var(--c, var(--navy)); z-index: 2; pointer-events: none; }
 .page.verso .c-edge-strip { left: 0; }
 .page.recto .c-edge-strip { right: 0; }
 
@@ -1103,7 +1103,7 @@ body.theme-c .st-mode-b .st-cue { margin-top: auto; background: #FAF5E8; border-
 body.theme-c .st-mode-b .st-cue strong { color: var(--sc, var(--c)); font-weight: 800; }
 
 body.theme-c .run-foot { border-top: 1px solid #E2E8F0; padding-top: 5px; margin-top: auto; }
-body.theme-c .cf-page:is([data-kind="copyright"],[data-kind="contents"],[data-kind="exam-quick-map"],[data-kind="exam-practice-bank"],[data-kind="digital-hub"],[data-kind="edition-details"]) .run-foot { margin-top: 10px !important; }
+body.theme-c .cf-page:is([data-kind="copyright"],[data-kind="contents"],[data-kind="exam-practice-bank"],[data-kind="digital-hub"],[data-kind="edition-details"]) .run-foot { margin-top: 10px !important; }
 body.theme-c .run-foot .rf-pg { background: var(--navy); color: #FFFFFF; padding: 2px 8.5px; border-radius: 99px; font-size: 8.1px; }
 
 /* ---- 90°-Rotated Full-Page Atlas Map (p. 33) ---- */
@@ -2267,8 +2267,8 @@ mark.hl-g { background: #DCFCE7; }
 .hs-ibc-rem:first-child, .wng-ibc-rem:first-child { border-left: none !important; padding-left: 2px !important; }
 .hs-ibc-rem b, .wng-ibc-rem b { color: #F6CF78 !important; font-size: 17px !important; line-height: 1.22; margin-bottom: 6px !important; }
 .hs-ibc-rem p, .wng-ibc-rem p { color: #E2E8F0 !important; font-size: 13px !important; line-height: 1.46 !important; }
-.hs-ibc-idx-card, .wng-ibc-idx-card { flex: 1 1 auto; display: flex; flex-direction: column; min-height: 0; }
-.hs-ibc-idx-grid, .wng-ibc-idx-grid { flex: 1 1 auto; grid-auto-rows: 1fr; }
+.hs-ibc-idx-card, .wng-ibc-idx-card { flex: 0 0 auto; display: flex; flex-direction: column; min-height: 0; }
+.hs-ibc-idx-grid, .wng-ibc-idx-grid { flex: 0 0 auto; grid-auto-rows: minmax(76px, auto); align-content: start; }
 .hs-ibc-idx-grid > div, .wng-ibc-idx-grid > div { display: flex; flex-direction: column; justify-content: center; }
 .hs-ibc-idx-grid small, .wng-ibc-idx-grid small { font-size: 11px !important; }
 .hs-ibc-idx-hd, .wng-ibc-idx-hd { font-size: 10px !important; }
@@ -3325,8 +3325,13 @@ async function renderVisualTopicPage(t, pgNo, opts = {}) {
 
   const statsHtml = `<div class="vr-stats">${t.stats.map(([v, lb]) => `<div class="vr-stat"><div class="v">${esc(v)}</div><div class="l">${esc(lb)}</div></div>`).join('')}</div>`;
 
+  const mapDirLbl = t.mapRef
+    ? (t.mapRef.page < pgNo
+      ? `&larr; See ${t.mapRef.isFocus ? 'focus' : 'map'} &middot; p. ${t.mapRef.page}`
+      : `${t.mapRef.page === pgNo + 1 && pgNo % 2 === 0 ? 'Opposite page' : 'Next page'} &rarr; p. ${t.mapRef.page}`)
+    : '';
   const mapLinkHtml = t.mapRef
-    ? `<div class="vr-maplink"><span class="ml-k">${t.mapRef.isFocus ? 'Visual focus' : 'Full-page map'}</span><span class="ml-p">${t.mapRef.page === pgNo + 1 && pgNo % 2 === 0 ? 'Opposite page' : 'Next page'} &rarr; p. ${t.mapRef.page}</span><span class="ml-t">${esc(t.mapRef.label)}</span></div>`
+    ? `<div class="vr-maplink"><span class="ml-k">${t.mapRef.isFocus ? 'Visual focus' : 'Full-page map'}</span><span class="ml-p">${mapDirLbl}</span><span class="ml-t">${esc(t.mapRef.label)}</span></div>`
     : '';
 
   const jd = recap.judgement || {};
@@ -3338,7 +3343,7 @@ async function renderVisualTopicPage(t, pgNo, opts = {}) {
       <div class="vv-k">&#9733; ${esc(jd.badge || 'Verdict')}</div>
       <div class="vv-h">${esc(CFG.applyRecapPatchesToVerdict && Array.isArray(CFG.recapPatches) ? CFG.recapPatches.reduce((a, [re, rep]) => a.replace(re, rep), String(jd.headline || recap.hookQuestion)) : (jd.headline || recap.hookQuestion))}</div>
       ${jd.sub ? `<div class="vv-s">${esc(CFG.applyRecapPatchesToVerdict && Array.isArray(CFG.recapPatches) ? CFG.recapPatches.reduce((a, [re, rep]) => a.replace(re, rep), String(jd.sub)) : jd.sub)}</div>` : ''}
-      ${jd.counter ? `<div class="vv-c"><b>Or argue:</b> ${esc(jd.counter)}</div>` : ''}
+      ${jd.counter ? `<div class="vv-c"><b>Or argue:</b> ${esc(CFG.applyRecapPatchesToVerdict && Array.isArray(CFG.recapPatches) ? CFG.recapPatches.reduce((a, [re, rep]) => a.replace(re, rep), String(jd.counter)) : jd.counter)}</div>` : ''}
     </div>
   </section>`;
 
@@ -3391,7 +3396,7 @@ async function renderVisualTopicPage(t, pgNo, opts = {}) {
       <div class="vv-k">&#9733; EXAM VERDICT &bull; ${esc(String(jd.badge || 'Verdict').replace(/^Verdict\s*[•·]\s*/i, ''))}</div>
       <div class="vv-h">${esc(CFG.applyRecapPatchesToVerdict && Array.isArray(CFG.recapPatches) ? CFG.recapPatches.reduce((a, [re, rep]) => a.replace(re, rep), String(jd.headline || recap.hookQuestion)) : (jd.headline || recap.hookQuestion))}</div>
       ${jd.sub ? `<div class="vv-s">${esc(CFG.applyRecapPatchesToVerdict && Array.isArray(CFG.recapPatches) ? CFG.recapPatches.reduce((a, [re, rep]) => a.replace(re, rep), String(jd.sub)) : jd.sub)}</div>` : ''}
-      ${jd.counter ? `<div class="vv-c"><b>Or argue:</b> ${esc(jd.counter)}</div>` : ''}
+      ${jd.counter ? `<div class="vv-c"><b>Or argue:</b> ${esc(CFG.applyRecapPatchesToVerdict && Array.isArray(CFG.recapPatches) ? CFG.recapPatches.reduce((a, [re, rep]) => a.replace(re, rep), String(jd.counter)) : jd.counter)}</div>` : ''}
     </div>
   </section>`;
 
@@ -3840,7 +3845,7 @@ function renderPart2DividerSpread() {
       </div>
       <div class="pd-rule-band">
         <div class="pd-rule-tag">Top-Band<br/>Habit</div>
-        <p><b>Struggling to recall is the whole point.</b> Every time you pause, search your memory, and fix a gap in green pen, that exact date, ${CFG.unitId === 'gcse_cold_war' ? 'treaty' : 'law'}, or turning point sticks far better than re-highlighting Part 1. Keep Part 1 clean — do all your testing here.</p>
+        <p><b>Struggling to recall is the whole point.</b> Every time you pause, search your memory, and fix a gap in green pen, that exact date, ${CFG.unitId === 'gcse_cold_war' ? 'treaty' : 'law'}, or turning point sticks far better than re-highlighting Part 1. Keep Part 1 clean — do your testing here.</p>
       </div>
       ${cL.ftr}
     </div>

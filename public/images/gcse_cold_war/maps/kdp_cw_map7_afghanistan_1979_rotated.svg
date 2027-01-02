@@ -134,7 +134,7 @@
       <text data-check-box="1" x="756.8" y="219.7" text-anchor="middle" class="lbl-ussr-sm">TAJIK SSR</text>
       <text data-check-box="1" x="638" y="352" text-anchor="middle" class="lbl-amber kdp-halo"><tspan x="638" dy="0">AFGHANISTAN</tspan><tspan x="638" dy="14" class="lbl-sub">Karmal Installed</tspan></text>
       <text data-check-box="1" x="375.2" y="385.8" text-anchor="middle" class="lbl-purple"><tspan x="375.2" dy="0">IRAN</tspan><tspan x="375.2" dy="14" class="lbl-sub">1979 Islamic Revolution</tspan></text>
-      <text data-check-box="1" x="796.7" y="461.4" text-anchor="middle" class="lbl-green"><tspan x="796.7" dy="0">PAKISTAN</tspan><tspan x="796.7" dy="14" class="lbl-sub">CIA / Mujahideen Bases</tspan></text>
+      <text data-check-box="1" x="762" y="454" text-anchor="middle" class="lbl-green kdp-halo"><tspan x="762" dy="0">PAKISTAN</tspan><tspan x="762" dy="14" class="lbl-sub">CIA / Mujahideen Bases</tspan></text>
       <text data-check-box="1" x="140.1" y="368.8" text-anchor="middle" class="lbl-ctx">IRAQ</text>
       <text data-check-box="1" x="183.7" y="549.6" text-anchor="middle" class="lbl-ctx">SAUDI ARABIA</text>
       <text data-check-box="1" x="903.8" y="499.5" text-anchor="middle" class="lbl-ctx">INDIA</text>

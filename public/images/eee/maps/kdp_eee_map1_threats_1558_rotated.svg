@@ -157,7 +157,7 @@
     <text data-check-box="1" x="520" y="254" text-anchor="middle" class="lbl-eng"><tspan x="520" dy="0">KINGDOM OF</tspan><tspan x="520" dy="14.5">ENGLAND &amp; WALES</tspan><tspan x="520" dy="14.5" class="lbl-sub">(Elizabeth I · Nov 1558)</tspan></text>
     <line x1="418" y1="115" x2="454" y2="122" stroke="#b45309" stroke-width="1.2" stroke-dasharray="3,2" />
     <text data-check-box="1" x="336" y="110" text-anchor="middle" class="lbl-sct kdp-halo"><tspan x="336" dy="0">KINGDOM OF SCOTLAND</tspan><tspan x="336" dy="14.5" class="lbl-sub">(Mary of Guise)</tspan></text>
-    <text data-check-box="1" x="362" y="260" text-anchor="middle" class="lbl-irl"><tspan x="362" dy="0">IRELAND</tspan><tspan x="362" dy="14.5" class="lbl-sub">(Lordship / Gaelic Lords)</tspan></text>
+    <text data-check-box="1" x="362" y="260" text-anchor="middle" class="lbl-irl"><tspan x="362" dy="0">IRELAND</tspan><tspan x="362" dy="14.5" class="lbl-sub">(Kingdom / Gaelic Lords)</tspan></text>
     <text data-check-box="1" x="606.6" y="466.4" text-anchor="middle" class="lbl-fra"><tspan x="606.6" dy="0">KINGDOM OF FRANCE</tspan><tspan x="606.6" dy="14.5" class="lbl-sub">(Guise faction · Mary’s in-laws)</tspan></text>
     <text data-check-box="1" x="504" y="596" text-anchor="middle" class="lbl-esp kdp-halo"><tspan x="504" dy="0">KINGDOM OF SPAIN</tspan><tspan x="504" dy="14.5" class="lbl-sub">(Philip II · Catholic rival)</tspan></text>
     <text data-check-box="1" x="805" y="294" text-anchor="middle" class="lbl-ctx"><tspan x="805" dy="0">HOLY ROMAN</tspan><tspan x="805" dy="14.5">EMPIRE</tspan><tspan x="805" dy="14.5" class="lbl-sub">(Habsburg Emperors)</tspan></text>
@@ -177,7 +177,7 @@
     <text data-check-box="1" x="434" y="180" text-anchor="end" class="frontier-lbl"><tspan x="434" dy="0">ANGLO-SCOTTISH BORDER</tspan><tspan x="434" dy="14.5" class="ev-sub">Northern Pincer Front</tspan></text>
     <line x1="642.7" y1="308.4" x2="678.6" y2="254.9" stroke="#334155" stroke-width="1.15" stroke-dasharray="3,2" />
     <circle cx="642.7" cy="308.4" r="3.4" fill="#c2410c" stroke="#ffffff" stroke-width="1.3" />
-    <text data-check-box="1" x="683.6" y="252.9" text-anchor="start" class="ev-orange"><tspan x="683.6" dy="0">SPANISH NETHERLANDS</tspan><tspan x="683.6" dy="14.5" class="ev-sub">Philip II · Wool trade &amp; loans</tspan></text>
+    <text data-check-box="1" x="698" y="238" text-anchor="start" class="ev-orange kdp-halo"><tspan x="698" dy="0">SPANISH NETHERLANDS</tspan><tspan x="698" dy="14.5" class="ev-sub">Philip II · Wool trade &amp; loans</tspan></text>
     <line x1="594.4" y1="319.5" x2="683" y2="346" stroke="#334155" stroke-width="1.15" stroke-dasharray="3,2" />
     <circle cx="594.4" cy="319.5" r="3.4" fill="#be123c" stroke="#ffffff" stroke-width="1.3" />
     <text data-check-box="1" x="688" y="344" text-anchor="start" class="ev-red"><tspan x="688" dy="0">LOSS OF CALAIS (JAN 1558)</tspan><tspan x="688" dy="14.5" class="ev-sub">Cateau-Cambrésis (1559)</tspan></text>

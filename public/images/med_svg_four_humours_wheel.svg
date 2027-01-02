@@ -13,10 +13,10 @@
       .quad-title { font-family: Georgia, 'Playfair Display', 'Times New Roman', serif; font-size: 18.5px; font-weight: 700; letter-spacing: 0.4px; }
       .quad-qual { font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Arial, sans-serif; font-size: 14.5px; font-weight: 700; }
       .quad-meta { font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Arial, sans-serif; font-size: 13.5px; font-weight: 600; fill: #475569; }
-      .quad-sign { font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Arial, sans-serif; font-size: 12.5px; font-style: italic; font-weight: 500; fill: #64748b; }
+      .quad-sign { font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Arial, sans-serif; font-size: 14.5px; font-style: italic; font-weight: 500; fill: #64748b; }
       .hub-top { font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Arial, sans-serif; font-size: 13.5px; font-weight: 800; letter-spacing: 1px; fill: #fde68a; }
       .hub-mid { font-family: Georgia, 'Playfair Display', 'Times New Roman', serif; font-size: 15px; font-weight: 700; fill: #f8fafc; }
-      .hub-sub { font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Arial, sans-serif; font-size: 11px; font-weight: 600; fill: #cbd5e1; }
+      .hub-sub { font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Arial, sans-serif; font-size: 12.8px; font-weight: 600; fill: #cbd5e1; }
       .footer-line { font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Arial, sans-serif; font-size: 13px; font-weight: 500; fill: #475569; }
       .footer-bold { font-weight: 700; fill: #1e293b; }
     ]]></style>
@@ -87,7 +87,7 @@
     <text x="356" y="249" text-anchor="middle" class="quad-title" fill="#991b1b">BLOOD</text>
     <text x="356" y="272" text-anchor="middle" class="quad-qual" fill="#7f1d1d">Hot &amp; Wet</text>
     <text x="356" y="294" text-anchor="middle" class="quad-meta">Spring · Air</text>
-    <text x="356" y="316" text-anchor="middle" class="quad-sign">Excess: nosebleeds, fever</text>
+    <text x="356" y="316" text-anchor="middle" class="quad-sign">Nosebleeds, fever</text>
   </g>
 
   <!-- TOP-RIGHT QUADRANT: YELLOW BILE (centred around x=564) -->
@@ -98,7 +98,7 @@
     <text x="564" y="249" text-anchor="middle" class="quad-title" fill="#92400e">YELLOW BILE</text>
     <text x="564" y="272" text-anchor="middle" class="quad-qual" fill="#78350f">Hot &amp; Dry</text>
     <text x="564" y="294" text-anchor="middle" class="quad-meta">Summer · Fire</text>
-    <text x="564" y="316" text-anchor="middle" class="quad-sign">Excess: fevers, vomit</text>
+    <text x="564" y="316" text-anchor="middle" class="quad-sign">Fevers, vomit</text>
   </g>
 
   <!-- BOTTOM-LEFT QUADRANT: PHLEGM (centred around x=356) -->
@@ -110,7 +110,7 @@
     <text x="356" y="480" text-anchor="middle" class="quad-title" fill="#075985">PHLEGM</text>
     <text x="356" y="503" text-anchor="middle" class="quad-qual" fill="#0c4a6e">Cold &amp; Wet</text>
     <text x="356" y="525" text-anchor="middle" class="quad-meta">Winter · Water</text>
-    <text x="364" y="547" text-anchor="middle" class="quad-sign">Excess: coughs, mucus</text>
+    <text x="364" y="547" text-anchor="middle" class="quad-sign">Coughs, mucus</text>
   </g>
 
   <!-- BOTTOM-RIGHT QUADRANT: BLACK BILE (centred around x=564) -->
@@ -121,7 +121,7 @@
     <text x="564" y="480" text-anchor="middle" class="quad-title" fill="#1e293b">BLACK BILE</text>
     <text x="564" y="503" text-anchor="middle" class="quad-qual" fill="#334155">Cold &amp; Dry</text>
     <text x="564" y="525" text-anchor="middle" class="quad-meta">Autumn · Earth</text>
-    <text x="556" y="547" text-anchor="middle" class="quad-sign">Excess: gloom, lethargy</text>
+    <text x="556" y="547" text-anchor="middle" class="quad-sign">Gloom, lethargy</text>
   </g>
 
   <!-- Centre Balance Hub (cx=460, cy=380, r=58) -->

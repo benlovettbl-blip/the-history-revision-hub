@@ -676,11 +676,12 @@
         {
           "num": 40,
           "q": "Why did President Hindenburg finally appoint Hitler Chancellor in January 1933 after refusing earlier?",
-          "a": "Industrialist and landowner lobbying plus Papen’s promise of a conservative cabinet majority (3 Nazis in 11 posts) swayed Hindenburg.",
+          "a": "Industrialist & landowner lobbying plus Papen’s promise of a conservative cabinet (3 Nazis in 11 posts) swayed Hindenburg.",
           "keywords": [
             "Industrialist",
             "Papen",
-            "3 Nazis in 11"
+            "3 Nazis in 11",
+            "Hindenburg"
           ],
           "topicId": "lesson_2_4",
           "topicCode": "KT 2.4",

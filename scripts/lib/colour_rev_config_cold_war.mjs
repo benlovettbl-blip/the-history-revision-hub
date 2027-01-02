@@ -756,9 +756,9 @@ async function renderColdWarCustomPage(slot, pgNo, h) {
   // p. 23 (R): Visual Focus — Prague Invasion, Brezhnev Doctrine & Global Split (1968)
   if (slot.key === 'brezhnev_doctrine_1968') {
     const lessonQrHtml = await makeLessonQrHtml('lesson_8', { idSuffix: 'cw-vf-prague' });
-    const imgWenc = 'images/gcse_cold_war/kt2/cw_l8_banner_wenceslas_square_prague.jpg';
+    const imgWenc = 'images/gcse_cold_war/kt2/cw_l8_b4_ceausescu_bucharest_aug_1968.jpg';
     const imgRom = 'images/gcse_cold_war/prague_invasion_cia_photo_1968.jpg';
-    const { uri: u1 } = await loadImageUri(imgWenc, { maxWidth: 960, maxHeight: 620, pageNo: pgNo, role: 'Visual Focus: Wenceslas Square Prague' });
+    const { uri: u1 } = await loadImageUri(imgWenc, { maxWidth: 960, maxHeight: 620, pageNo: pgNo, role: 'Visual Focus: Ceausescu Bucharest Rally Aug 1968' });
     const { uri: u2 } = await loadImageUri(imgRom, { maxWidth: 960, maxHeight: 620, pageNo: pgNo, role: 'Visual Focus: Prague Invasion August 1968' });
     const qr1 = await makeSourceQrHtml(imgWenc, { topicId: 'lesson_8', idSuffix: 'cw-vfp-wenc', label: 'AUDIO', compact: true });
     const qr2 = await makeSourceQrHtml(imgRom, { topicId: 'lesson_8', idSuffix: 'cw-vfp-rom', label: 'AUDIO', compact: true });
@@ -767,9 +767,9 @@ async function renderColdWarCustomPage(slot, pgNo, h) {
       ${cwCfHead(k, 'KEY TOPIC 2 VISUAL FOCUS · AUGUST – SEPTEMBER 1968', 'Invasion, Brezhnev Doctrine &amp; Communist Split', 'Why 500,000 Warsaw Pact troops crushed Prague — and how the backlash fractured global communism.', 'VF 2', '1968', lessonQrHtml)}
       <div class="c-body-wrap">
         ${cwCfEdge(k.main)}
-        <div class="c-inner cw-cf-inner" style="gap:18px;">
+        <div class="c-inner cw-cf-inner" style="gap:22px;">
           <div class="cw-duo-photos cw-duo-aligned">
-            <figure class="cw-c-fig"><div class="cw-fig-slot"><img src="${u1}" alt="Wenceslas Square in Prague overlooking the National Museum (modern view)"></div><figcaption${qr1 ? ' class="has-qr"' : ''}><div><b>Wenceslas Square (modern view):</b> Heart of the 1968 Prague protests, where citizens challenged Soviet troops calmly.</div>${qr1}</figcaption></figure>
+            <figure class="cw-c-fig"><div class="cw-fig-slot"><img src="${u1}" alt="Nicolae Ceaușescu addressing over 100,000 citizens in Palace Square, Bucharest, condemning the August 1968 invasion"></div><figcaption${qr1 ? ' class="has-qr"' : ''}><div><b>Bucharest Rally (21 Aug 1968):</b> Nicolae Ceau&scedil;escu addresses 100,000 Romanians denouncing the Warsaw Pact invasion of Prague.</div>${qr1}</figcaption></figure>
             <figure class="cw-c-fig"><div class="cw-fig-slot"><img src="${u2}" alt="Czechoslovak protesters carrying the national flag past a burning Soviet tank in Prague, August 1968"></div><figcaption${qr2 ? ' class="has-qr"' : ''}><div><b>Prague Streets (Aug 1968):</b> Demonstrators wave the Czechoslovak flag beside a burning Warsaw Pact tank; Romania, Yugoslavia &amp; China condemned Moscow.</div>${qr2}</figcaption></figure>
           </div>
 
@@ -1076,9 +1076,9 @@ async function renderColdWarExamPages({ esc, runningChrome, P, CFG, L, PAPER_PRE
           <div class="wm-prose wm-prose-12">
             <p><mark class="hl-b">D&eacute;tente began in the early 1970s because both superpowers faced soaring defence bills and shared the shock of Mutually Assured Destruction after the Cuban Missile Crisis.</mark> <mark class="hl-p">To put pressure on Moscow, President Richard Nixon visited Mao Zedong in Beijing in February 1972, exploiting the Sino–Soviet split so Leonid Brezhnev feared diplomatic isolation.</mark> <mark class="hl-g">This triangular diplomacy directly accelerated talks and produced</mark> <mark class="hl-y">the SALT 1 agreement and Anti-Ballistic Missile Treaty in Moscow in May 1972, freezing intercontinental missile launchers for five years and limiting defensive missile sites to two each.</mark></p>
 
-            <p><mark class="hl-g">Although SALT 1 left multiple warhead missiles unchecked, this breakthrough built political trust for wider cooperation across Europe.</mark> <mark class="hl-p">Public warmth peaked with the joint Apollo–Soyuz orbital handshake in July 1975,</mark> <mark class="hl-g">which paved the way for</mark> <mark class="hl-b">thirty-five nations to sign</mark> <mark class="hl-y">the Helsinki Accords in August 1975 across three baskets covering security, economic trade, and human rights.</mark> <mark class="hl-g">While Basket One gave Brezhnev formal Western acceptance of Eastern European borders, Basket Three unintentionally weakened Soviet authority by inspiring monitoring groups such as Charter 77 in Prague.</mark></p>
+            <p><mark class="hl-g">Although SALT 1 left multiple warhead missiles unchecked, this breakthrough built political trust for wider cooperation across Europe.</mark> <mark class="hl-p">Public warmth peaked with the joint Apollo–Soyuz orbital handshake in July 1975,</mark> <mark class="hl-g">which paved the way for</mark> <mark class="hl-y">thirty-five nations to sign</mark> <mark class="hl-y">the Helsinki Accords in August 1975 across three baskets covering security, economic trade, and human rights.</mark> <mark class="hl-g">While Basket One gave Brezhnev formal Western acceptance of Eastern European borders, Basket Three unintentionally weakened Soviet authority by inspiring monitoring groups such as Charter 77 in Prague.</mark></p>
 
-            <p><mark class="hl-g">By the late 1970s, however, superpower trust began to fray as</mark> <mark class="hl-p">Moscow deployed mobile SS-20 missiles across Europe and President Jimmy Carter criticised Soviet human-rights abuses.</mark> <mark class="hl-g">Despite signing</mark> <mark class="hl-b">the SALT 2 treaty in Vienna in June 1979 to cap nuclear launchers at 2,400,</mark> <mark class="hl-g">d&eacute;tente collapsed completely when</mark> <mark class="hl-p">Soviet forces invaded Afghanistan in December 1979, causing Carter to pull SALT 2 from Senate ratification and launching the Second Cold War.</mark></p>
+            <p><mark class="hl-g">By the late 1970s, however, superpower trust began to fray as</mark> <mark class="hl-p">Moscow deployed mobile SS-20 missiles across Europe and President Jimmy Carter criticised Soviet human-rights abuses.</mark> <mark class="hl-g">Despite signing</mark> <mark class="hl-p">the SALT 2 treaty in Vienna in June 1979 to cap nuclear launchers at 2,400,</mark> <mark class="hl-g">d&eacute;tente collapsed completely when</mark> <mark class="hl-p">Soviet forces invaded Afghanistan in December 1979, causing Carter to pull SALT 2 from Senate ratification and launching the Second Cold War.</mark></p>
           </div>
 
           <aside class="wm-rail">
@@ -1527,6 +1527,11 @@ export const COLD_WAR_COLOUR_CONFIG = {
     [/birthed treaties/gi, 'triggered treaties'],
     [/capped tubes/gi, 'capped launchers'],
     [/2,600\+ missiles smashed/gi, '2,600+ missiles destroyed'],
+    [/Bay of Pigs Collapse \(17 April 1961\)/gi, 'Bay of Pigs Collapse (17–19 April 1961)'],
+    [/Bratislava Talks Hit Deadlock \(August\)/gi, 'Bratislava Compromise Failed to Calm Moscow (3 August)'],
+    [/Bratislava talks ended in deadlock/gi, 'Bratislava talks brought only a fragile truce'],
+    [/Bratislava deadlock/gi, 'Bratislava truce'],
+    [/Dark Dorms Sparked Student Marches \(1967\)/gi, 'Dark Student Halls Sparked Marches (1967)'],
   ],
   p5BarLeft: '<b>PAPER 2P (2026+):</b> 55 mins &middot; 32 marks &middot; 20% GCSE &middot; <b style="color:#fff;">Zero Sources &middot; Zero SPaG</b>',
   p5BarRight: 'Q1a/b (4+4 marks) &middot; Q2 Narrative (8 marks) &middot; Q3 Importance (2&times;8 marks)',
@@ -1855,7 +1860,8 @@ export const COLD_WAR_COLOUR_CONFIG = {
 .page[data-page="15"] .cw-fig-slot img { max-height: 206px !important; }
 .page[data-page="15"] .cw-tbl-p15 td { padding: 9.2px 8px !important; line-height: 1.38 !important; }
 .page[data-page="34"] .cw-cf-inner { gap: 7.5px !important; }
-.page[data-page="34"] .cw-fig-slot { height: auto !important; padding: 0 !important; background: #F8FAFC; }
+.page[data-page="34"] .cw-fig-slot { height: 196px !important; padding: 4px !important; background: #F8FAFC; display: flex; align-items: center; justify-content: center; }
+.page[data-page="34"] .cw-fig-slot img { max-height: 188px !important; width: auto !important; max-width: 100% !important; margin: 0 auto !important; }
 .page[data-page="34"] .cw-duo-photos img { width: 100% !important; height: auto !important; max-height: 196px !important; object-fit: contain !important; }
 .cw-duo-photos { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
 .cw-duo-photos figure { display: flex; flex-direction: column; align-items: center; }
@@ -2750,7 +2756,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
       ],
       sig: [
         'Stalin’s blockade **backfired completely** — speeding up NATO and permanent German division.',
-        'By **May 1955**, Europe stood split between **two nuclear-armed alliances** (→ Deep Dive p. 13).',
+        'By **May 1955**, Europe stood split between **two nuclear-armed alliances** (→ VF p. 12 · Deep Dive p. 13).',
       ],
       figures: [['Konrad Adenauer', '1st FRG Chancellor'], ['Walter Ulbricht', 'GDR Communist leader'], ['Nikita Khrushchev', 'Formed Warsaw Pact']],
       terms: [['Article 5', 'Attack one = attack all'], ['FRG / GDR', 'West / East Germany'], ['ICBM', 'Intercontinental missile'], ['Bizonia', 'Merged US+UK zones (47)'], ['Trizonia', 'Merged US+UK+Fr zones'], ['NATO (1949)', 'Western collective defence']],
@@ -2844,7 +2850,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
           b: [
             '**Brain drain (1949–61):** **2.7–3 million** East Germans (young doctors, engineers) fled via open West Berlin — humiliating Ulbricht’s economy.',
             '**1958 Ultimatum:** Khrushchev gave the West **6 months** to leave; **Geneva (May 59)** stalled, yet at **Camp David (Sep 59)** he withdrew the ultimatum.',
-            '**U-2 & Vienna:** Soviet missile downed **Gary Powers’ U-2 (May 60)**, wrecking Paris; at **Vienna (Jun 61)** Khrushchev pressed young **JFK**, sparking reserve call-ups.',
+            '**U-2 & Vienna:** Soviet missile downed **Gary Powers’ U-2 (May 60)**, wrecking Paris; at **Vienna (Jun 61)** Khrushchev renewed his **6-month ultimatum** to young **JFK**, sparking reserve call-ups.',
           ],
         },
         {
@@ -2858,7 +2864,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
         {
           h: '3 · 1961–1963 — Stabilised Yet Shamed',
           b: [
-            '**Crisis calmed:** Kennedy admitted privately *“a wall is a hell of a lot better than a war”*; Khrushchev dropped his 1958 ultimatum.',
+            '**Crisis calmed:** Kennedy admitted privately *“a wall is a hell of a lot better than a war”*; Khrushchev dropped his renewed Berlin ultimatum.',
             '**Kennedy’s visit (26 Jun 1963):** **120,000 cheered** JFK beside West Berlin’s city hall.',
             '**Moral victory:** *“Ich bin ein Berliner”* told the world freedom needed **no concrete wall** to trap citizens inside.',
           ],
@@ -2986,7 +2992,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
           ],
         },
       ],
-      chron: [['Jan 1968', 'Dubček replaces Novotný'], ['Apr 1968', 'Action Programme'], ['27 Jun 68', 'Two Thousand Words'], ['15 Jul 68', 'Warsaw Letter warning'], ['3 Aug 68', 'Bratislava deadlock'], ['Aug 1968', 'Tito & Ceaușescu visit']],
+      chron: [['Jan 1968', 'Dubček replaces Novotný'], ['Apr 1968', 'Action Programme'], ['27 Jun 68', 'Two Thousand Words'], ['15 Jul 68', 'Warsaw Letter warning'], ['3 Aug 68', 'Bratislava truce'], ['Aug 1968', 'Tito & Ceaușescu visit']],
       pov: [
         ['Saw free press, travel, and fairer shops as reviving — not destroying — genuine socialism.', 'Believed staying loyal to the Warsaw Pact would keep Soviet tanks away.'],
         ['Feared ending censorship destroyed Communist Party control faster than Dubček could contain it.', 'Worried Western loans or NATO links along West Germany’s border threatened bloc security.'],
@@ -3564,6 +3570,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
     'images/cold_war/u2_cuba_missile_site_1962.jpg': 'JFK Presidential Library',
     'images/cold_war/jfk_excomm_cabinet_room_1962.jpg': 'JFK Presidential Library',
     'images/gcse_cold_war/kt2/cw_l8_banner_wenceslas_square_prague.jpg': 'Commons (giggel)',
+    'images/gcse_cold_war/kt2/cw_l8_b4_ceausescu_bucharest_aug_1968.jpg': 'Romanian Nat. Archives / Commons',
     'images/gcse_cold_war/kt2/cw_l7_b4_josip_broz_tito_archival.jpg': 'Nationaal Archief (NL)',
     'images/gcse_cold_war/soviet_tanks_hradcany_prague_1968.png': 'Swiss Embassy / Commons',
     'images/gcse_cold_war/reagan_sdi_speech_1983.jpg': 'Reagan Library / NARA',
@@ -3610,6 +3617,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
     'images/cold_war/museum/museum_04_trabant_601_nmusaf.jpg': 'Trabant 601 & Wall Slab (Clem Tillier)',
     'images/cold_war/candy_bomber_gail_halvorsen_1948.jpg': 'Lt. Gail Halvorsen, Berlin Airlift (1948)',
     'images/gcse_cold_war/kt2/cw_l8_banner_wenceslas_square_prague.jpg': 'Wenceslas Square, Prague (by giggel)',
+    'images/gcse_cold_war/kt2/cw_l8_b4_ceausescu_bucharest_aug_1968.jpg': 'Ceaușescu Bucharest Rally (21 Aug 1968)',
     'images/gcse_cold_war/kt2/cw_l7_b4_josip_broz_tito_archival.jpg': 'Marshal Josip Broz Tito of Yugoslavia',
     'images/gcse_cold_war/soviet_tanks_hradcany_prague_1968.png': 'Soviet Tanks Near Hradčany, Prague (1968)',
     'images/gcse_cold_war/fdr_portrait_1944.jpg': 'Portrait of Franklin D. Roosevelt (1944)',

@@ -695,6 +695,7 @@ async function renderMedicineExamPages({ esc, runningChrome, P, CFG, L, edgeStri
           </aside>
         </div>
 
+        <div class="med-q3b-card" style="--c:${P.kt[3].main};margin-bottom:6px;"><b>Q4 Checkpoint &middot; Level 3 vs Level 4:</b> Relying only on the 2 printed stimulus bullets (chloroform &amp; carbolic acid) caps your answer at <b>Level 3 (8/12)</b>. Adding 1 distinct own-knowledge aspect &mdash; <b>aseptic theatres, boiled steel tools &amp; Koch&rsquo;s bacteria proof</b> &mdash; unlocks <b>Level 4 (10&ndash;12/12)</b> with zero conclusion needed.</div>
         <div class="wng-ex-note wng-ex-note-lt" style="background:${P.kt[3].wash};border-left-color:${P.kt[3].main};color:#14233C;">
           <b style="color:${P.kt[3].main};">Word Count Check: 299 words &middot; Stay Inside c1700–c1900:</b> Keep blood loss as a quick mental note only — Landsteiner&rsquo;s ABO blood groups arrived in <b>1901</b> (Era 4). Next: Q5 Facing Spread on <b style="color:${P.kt[3].main};">pp.&nbsp;${pQ5a}–${pQ5b}</b>.
         </div>
@@ -1296,7 +1297,7 @@ async function renderMedicineCustomPage(slot, pgNo, { esc, loadImageUri, makeSou
       ['Astrology (Stars)', '1345 Mars/Saturn/Jupiter alignment.', 'Checked <strong>Zodiac Man</strong> before bleeding.', 'Looked learned; <strong>missed real infection</strong>.'],
       ['Four Humours', 'Excess blood, phlegm or yellow/black bile.', '<strong>Fleams, leeches</strong>, emetics &amp; Opposites.', '<strong>Weakened patients</strong> by draining blood.'],
       ['Miasma (&ldquo;Bad Air&rdquo;)', 'Rotting waste &amp; foul swamp smells.', 'Pomanders, fires &amp; <strong>1349 dung ban</strong>.', 'Tidier streets; <strong>missed fleas &amp; rats</strong>.'],
-      ['Care Hospitals', '1,100+ Church houses for the soul.', '<strong>Care, not cure:</strong> rest, linen, broth &amp; prayer.', 'Helped pilgrims; <strong>barred contagious cases</strong>.'],
+      ['Care Hospitals', 'Heal the soul (1,100+ hospitals, ~30% Church-run).', '<strong>Care, not cure:</strong> rest, linen, broth &amp; prayer.', 'Helped pilgrims; <strong>barred contagious cases</strong>.'],
     ];
     return `
     <section class="page ${sideCls} cf-page" data-page="${pgNo}" data-kind="custom-focus" style="--c:${k.main};--w:${k.wash};--b:${k.border};">
@@ -2006,11 +2007,15 @@ export const MEDICINE_COLOUR_CONFIG = {
     [/Found steel — invisible to cloth & mud/gi, 'Found steel — blind to cloth & mud'],
     [/\bhalf a mile\b/g, '1–2 miles'],
     [/\bHalf a mile\b/g, '1–2 miles'],
+    [/house lockdowns returned in the 1665 Great Plague/gi, '1665 toughened earlier isolation into strict boarded-up house lockdowns with watchmen'],
   ],
   applyRecapPatchesToVerdict: true,
   patchRecapObject: (recap, id) => {
     if (id === 'lesson_1_1' && recap.judgement) {
       recap.judgement.sub = 'Faith shaped fear; censorship blocked alternatives';
+    }
+    if (id === 'lesson_1_4' && recap.judgement) {
+      recap.judgement.sub = 'More hospitals opened, yet care stayed faith-led';
     }
     if (id === 'lesson_1_5' && recap.nodes?.[2]?.boostDetails?.[2]) {
       recap.nodes[2].boostDetails[2].title = 'Public Fast Days & Prayer Orders';
@@ -2134,7 +2139,7 @@ export const MEDICINE_COLOUR_CONFIG = {
     '<b>2. 27 Facing Write-In Recall Spreads:</b> Cover the left-hand 1-minute summary, recall key facts on spacious 8.5&nbsp;mm lines (or aloud with free audio QRs), then green-pen gaps fast.',
     '<b>3. Paper 1 Exam Masterclass &amp; 7 Colour-Annotated Models:</b> Full Paper 1 Mock Exam Paper (with Western Front Sources A &amp; B), 7 Grade 8–9 models (Q1–Q6), 80 quiz Qs + Key, 5-page fillable timeline &amp; Q2(b) Archive Bank.',
   ],
-  backCoverQrText: 'Scan to hear all 27 British two-voice 1-minute audio recaps and explore extra quizzes free at',
+  backCoverQrText: 'Scan to hear all 26 web topic British two-voice 1-minute audio recaps and explore extra quizzes free at',
   backCoverDisclaimer:
     'Independent publication by HistoryStep. Not endorsed by, sponsored by, or affiliated with Pearson Education Ltd or Edexcel. Cover: William Simpson, One of the Wards of the Hospital at Scutari (1856), Wellcome Collection / restored Public Domain scan.',
   backCoverSeriesText: 'More Full-Colour GCSE Visual Revision & Active Recall Guides (Middle East · Cold War · Weimar · Elizabeth)',
@@ -2355,7 +2360,7 @@ export const MEDICINE_COLOUR_CONFIG = {
 
   extraCss: `
 .med-rm-list { display: flex; flex-direction: column; gap: 0; border-top: 2px solid var(--navy); }
-.page[data-page="20"] .vr-fig img { filter: contrast(1.16) saturate(1.22); }
+.page[data-page="20"] .vr-fig img { filter: contrast(1.42) saturate(1.52) brightness(0.97); }
 .med-rm-row { display: grid; grid-template-columns: 92px 1fr; gap: 12px; padding: 13px 0; border-bottom: 0.9px solid #cbd5e1; align-items: start; }
 .med-rm-id { border-left: 3.5px solid var(--c); padding-left: 7px; }
 .med-rm-id b { display: block; font-family: 'Lora', serif; font-size: 13px; color: var(--c); line-height: 1.1; }
@@ -2661,7 +2666,7 @@ export const MEDICINE_COLOUR_CONFIG = {
 .page[data-page="118"] .wng-ex-note { padding: 10px 14px; font-size: 10.2px; }
 .page[data-page="119"] .wm-prose { gap: 10px; padding: 11px 6px 10px 2px; }
 .page[data-page="119"] .wm-prose-12 p { font-size: 13.75px; line-height: 1.51; }
-.page[data-page="119"] .wm-rail { justify-content: flex-start; gap: 14px; }
+.page[data-page="119"] .wm-rail { justify-content: space-between; gap: 12px; }
 .page[data-page="119"] .wm-call { padding: 11px 13px; }
 .page[data-page="119"] .wm-call p { font-size: 10.5px; line-height: 1.42; }
 .page[data-page="120"] .wm-prose,
@@ -2708,7 +2713,7 @@ section.page[data-page="21"] .vr-fig .im-box { overflow: hidden; }
 section.page[data-page="21"] .vr-fig .im-box img { transform: scale(1.19) translateY(7.8%); transform-origin: center center; }
 
 /* p. 20 & p. 22: print-safe contrast/brightness lift for pale Nightingale Coxcomb & dark Punch Father Thames */
-section.page[data-page="20"] .vr-fig .im-box img { filter: contrast(1.26) saturate(1.32); }
+section.page[data-page="20"] .vr-fig .im-box img { filter: contrast(1.42) saturate(1.52) brightness(0.97); }
 section.page[data-page="22"] .vr-fig .im-box img { filter: contrast(1.12) brightness(1.17) saturate(0.84); }
 
 /* p. 20 & p. 35: align KEY FIGURES flush at bottom of right column level with KEY TERMS */
@@ -2718,6 +2723,8 @@ section.page[data-page="35"] .vr-col-r .vb-figs.v5d-figs { margin-top: auto !imp
 /* p. 9, 36, 40: accurate KEY FIGURES box headers + compact VAD monogram on p. 36 */
 section.page[data-page="9"] .kf-sub { font-size: 0; }
 section.page[data-page="9"] .kf-sub::after { content: "2 Key Providers"; font-size: 9.3px; }
+section.page[data-page="16"] .kf-sub { font-size: 0; }
+section.page[data-page="16"] .kf-sub::after { content: "3 Key Figures"; font-size: 9.3px; }
 section.page[data-page="36"] .kf-pill { font-size: 0; }
 section.page[data-page="36"] .kf-pill::after { content: "KEY CORPS"; font-size: 9.3px; }
 section.page[data-page="36"] .kf-sub { font-size: 0; }
@@ -3172,7 +3179,7 @@ section.page[data-page="122"] .wm-call p { font-size: 10.25px; line-height: 1.39
         ['Visible nosebleeds, vomit & winter mucus seemed to “prove” humoral theory every single day.', 'Foul street smells genuinely overlapped with dirty slums, making miasma plausible.'],
         ['Galen’s animal anatomy misread human organs for **1,500 years**.', 'High university fees gave physicians little motive to question ancient textbooks.'],
       ],
-      sig: ['**Both rational theories dominated** until Vesalius (1543), Harvey (1628) & Pasteur (1861).', 'Directly dictated medieval bleeding, purging & sweet pomanders (→ p. 8).'],
+      sig: ['**Both rational theories dominated** until Vesalius (1543), Harvey (1628) & Pasteur (1861).', 'Directly dictated medieval bleeding, purging & sweet pomanders (→ p. 8).'],
       figures: [['Hippocrates', 'Greek founder of Humours'], ['Claudius Galen', 'Opposites; 300+ errors']],
       terms: [
         ['Four Humours', '4 linked body fluids'], ['Miasma', 'Disease from “bad air”'],
@@ -3217,7 +3224,7 @@ section.page[data-page="122"] .wm-call p { font-size: 10.25px; line-height: 1.39
         ['Moderation rules, rest & willow bark genuinely comforted minor aches and everyday illness.', 'Bedside rituals reassured frightened families facing sudden outbreaks.'],
         ['Draining blood and forcing violent vomiting weakened bodies already fighting infection.', 'Masking foul smells with pomanders left rats, fleas & dirty water untouched.'],
       ],
-      sig: ['Shows **wrong theory produced harmful treatment** — draining strength during real infection.', 'Compare directly with **1665 Great Plague** remedies (→ p. 16).'],
+      sig: ['Shows **wrong theory produced harmful treatment** — draining strength during real infection.', 'Compare directly with **1665 Great Plague** remedies (→ p. 16).'],
       figures: [['Dioscorides', 'Classical plant manual'], ['Salerno school', 'Regimen Sanitatis source'], ['John Arderne', '14th-C. English surgeon']],
       terms: [
         ['Fleam', 'Vein-cutting blade'], ['Clyster', 'Bowel-flushing pipe'],
@@ -3263,7 +3270,7 @@ section.page[data-page="122"] .wm-call p { font-size: 10.25px; line-height: 1.39
         ['1,100+ medieval hospitals & guild shops expanded practical care well beyond royal courts.', 'Clean sheets, warmth & broth genuinely helped exhausted patients recover.'],
         ['Wealth strictly decided your healer; zero germ knowledge stopped real cures.', 'Female rural healers carried most care yet held zero official guild protection.'],
       ],
-      sig: ['Shows **wide medieval care providers** yet strong continuity in faith-led treatment.', 'Henry VIII’s **1536 Dissolution** destroyed most monastic hospitals (→ p. 16).'],
+      sig: ['Shows **wide medieval care providers** yet strong continuity in faith-led treatment.', 'Henry VIII’s **1536 Dissolution** destroyed most monastic hospitals (→ p. 16).'],
       figures: [['St Bartholomew’s', 'Famous London hospital'], ['Wise women', 'Rural home & birth care']],
       terms: [
         ['Apothecary', 'Guild remedy mixer'], ['Barber surgeon', 'Tooth & limb cutter'],
@@ -3299,9 +3306,9 @@ section.page[data-page="122"] .wm-call p { font-size: 10.25px; line-height: 1.39
           '**Collapsed trust:** Equal death rates across castles and cottages shook everyday faith in priests, physicians and humoral rules.',
         ]},
         { h: '3 · Prevention — Lockdowns & Royal Orders', b: [
-          '**House quarantine:** Towns locked sick families inside timber houses — **trapping healthy relatives with infected rats**.',
+          '**House quarantine:** Towns used **40-day isolation for newcomers** and isolated infected homes — **trapping families near infected rats**.',
           '**1349 Close Roll & pits:** Edward III banned Thames butcher waste & cleared dung; **East Smithfield mass pits** filled; **1351 Statute of Labourers** froze wages.',
-          '**Long-term echo:** Street fires and house lockdowns returned almost unchanged during the 1665 Great Plague.',
+          '**Long-term echo:** 1665 toughened these rules into strict **boarded-up house lockdowns** with paid watchmen and red crosses.',
         ]},
       ],
       pov: [
@@ -3519,7 +3526,7 @@ section.page[data-page="122"] .wm-call p { font-size: 10.25px; line-height: 1.39
       sections: [
         { h: '1 · Care — Continuity From 1500–1700', b: [
           '**Dissolution shock (1536):** Closing monasteries shut most medieval hospitals; small charity wards re-opened (**St Bart’s**) focusing more on nursing, yet barred plague.',
-          '**Community unchanged:** Ordinary people used **herbal remedies, transference, mercury/antimony**, **women healers (Lady Grace Mildmay)** & **1518 College of Physicians**.',
+          '**Community unchanged:** Ordinary people relied on **herbal remedies, transference, apothecaries** & **women healers (Lady Grace Mildmay)**; elite physicians trained via the **1518 College of Physicians**.',
           '**New trade herbs:** Explorers brought colourful imports from the Americas, yet doctors still prescribed them using old humoral rules.',
         ]},
         { h: '2 · 1665 — Stronger Civic Organisation', b: [
@@ -3538,7 +3545,7 @@ section.page[data-page="122"] .wm-call p { font-size: 10.25px; line-height: 1.39
         ['**Same wrong beliefs** (God, stars, miasma) drove identical failures to 1348.', 'Culling cats & dogs accidentally *helped* black rats multiply.'],
       ],
       sig: ['**Classic Paper 1 comparison topic:** 1348 Black Death vs 1665 Great Plague (→ Visual p. 17).', 'Proves **organisation without germ science** could not defeat epidemics.'],
-      figures: [['Samuel Pepys', '1665 diary eyewitness'], ['Charles II', 'Fled London (Jul 1665)'], ['Lord Mayor', 'Issued 1665 plague orders']],
+      figures: [['Samuel Pepys', '1665 diary eyewitness'], ['Charles II', 'Fled London (Jul 1665)'], ['Sir John Lawrence', 'Lord Mayor; 1665 orders']],
       terms: [
         ['Dissolution', '1536 abbey closures'], ['Bills of Mortality', 'Weekly death sheets'],
         ['Pest house', 'Out-parish isolation ward'], ['Women Searchers', 'Verified plague deaths'],
@@ -4709,7 +4716,7 @@ section.page[data-page="122"] .wm-call p { font-size: 10.25px; line-height: 1.39
   // Back matter (pp. 126–128)
   provLegalNote:
     '<b>Cartographic &amp; Legal Note:</b> The 90&deg;-rotated Western Front Atlas (p. 33) is original HistoryStep IP generated from Natural Earth public-domain coastlines; the Four Humours vector diagram (p. 11) is original HistoryStep vector artwork. John Snow&rsquo;s 1854 Broad Street lithograph (p. 23) is a pre-1900 public-domain primary historical document. 2D faithful archival scans are verified under <i>THJ Systems Ltd v Sheridan</i> [2023] EWCA Civ 1354 &amp; applicable UK/US public-domain terms. Complete accession IDs &amp; URLs are held at <b>historystep.co.uk</b>.',
-  p79AudioText: 'Stream all 27 British two-voice revision recaps plus every visual source tour — ideal for recalling key facts out loud without looking at the page.',
+  p79AudioText: 'Stream all 26 web topic British two-voice revision recaps plus every visual source tour — ideal for recalling key facts out loud without looking at the page.',
   p79Card6Text: 'Hear tricky medical, pioneer, and Western Front place names spoken clearly alongside all 134 glossary terms.',
   p79SeriesList: 'Conflict in the Middle East (1HI0/P5) · Superpower Relations & the Cold War (1HI0/P4) · Weimar & Nazi Germany (1HI0/31) · Early Elizabethan England (1HI0/B4).',
   p80CommandIntro: 'Check Paper 1 Thematic Study & Historic Environment timings before entering the exam hall (1 hr 20 mins, 52 marks total: 48 + 4 SPaG on Q5/Q6 only).',

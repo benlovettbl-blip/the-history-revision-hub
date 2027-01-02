@@ -186,7 +186,7 @@ const BOOK_SPECS = {
 - pp. 66–75: 80-Question Quiz w/ MARK & FIX QRs (pp. 66–73) & Compact 2-page Answer Key (pp. 74–75)
 - pp. 76–83: Paper 2B Exam Masterclass (76 Quick-Map, 77 Mock Paper, 78 Model Q1a+b, 79 Model Q2, 80 Model Q3, 81 Model Q4, 82 Upgrade Clinic, 83 6 Bonus Stems)
 - pp. 84–87: 4-page Fillable Visual Knowledge Organiser Timeline + 55-Min Paper 2B Exam Clock on p. 87
-- p. 88: 58-row Picture Credits & Provenance (compact font INTENTIONAL)
+- p. 88: 53-row Picture Credits & Provenance (compact font INTENTIONAL)
 - p. 89: Free Digital Audio Hub & For Parents & Carers (ZERO school/bulk-order copy!)
 - p. 90: Inside Back Cover (Exam-Day Checklist & Edition Details)`,
     mapCheck: 'Check rotated 90° full-page maps (pp. 8, 12, 22, 29) are cleanly rotated sideways (turn book 90° clockwise), labels are large and sharp with zero overlaps/clipping, clean coastlines/borders, crisp native HTML legends & Exam Key Takeaways, and zero "EDEXCEL" header strings inside SVGs.',

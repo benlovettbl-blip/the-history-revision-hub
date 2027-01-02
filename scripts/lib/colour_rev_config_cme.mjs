@@ -851,7 +851,7 @@ body.theme-c .exam-bar > span { white-space: nowrap !important; }
     [/Air power won fast — occupation lasted/g, 'Air power won fast, but occupation lasted'],
     [/the missing word the let/gi, "the missing word 'the' let"],
     [/Popular Front PFLP airplane hijacks/gi, 'Popular Front (PFLP) aircraft hijackings'],
-    [/Sadat Offered to Reopen the Suez Canal/g, 'Meir Rejected Sadat’s Feb 1971 Peace Bid'],
+    [/Sadat Offered to Reopen the Suez Canal/g, '1970 Rogers Plan & Suez Ceasefire'],
     [/Attrition drained — expelling USSR cleared plan/g, 'Attrition drained Egypt, and expelling the USSR cleared the war plan'],
     [/Water Turbines/g, 'Water Cannons'],
     [/water turbines/gi, 'water cannons'],
@@ -859,7 +859,22 @@ body.theme-c .exam-bar > span { white-space: nowrap !important; }
     [/1984 Israel-Lebanon Treaty Collapsed/g, '1983 Israel–Lebanon Treaty Collapsed (March 1984)'],
     [/^1988 UN Renunciation$/g, 'UN Renunciation'],
     [/Oslo I's 1993 handshake created the Palestinian National Authority, the Israel-Jordan treaty, and Oslo II's/gi, "Oslo I's 1993 handshake created the Palestinian National Authority, followed by the 1994 Israel–Jordan treaty and Oslo II's"],
+    [/Jerusalem, Egypt & Camp David/gi, 'Sadat in Jerusalem & Camp David'],
+    [/Rabin's Iron Fist crackdown left around 1,200 Palestinians dead and 160 Israelis killed/gi, "during the uprising and Rabin's Iron Fist crackdown, around 1,200 Palestinians and 160 Israelis were killed"],
   ],
+  patchRecapObject: (recap, id) => {
+    if (id === 'lesson_3' && recap.nodes?.[1]) {
+      recap.nodes[1].dates = 'OCT–NOV 1956';
+      if (Array.isArray(recap.nodes[1].chips) && recap.nodes[1].chips.length >= 3) {
+        const a = recap.nodes[1].chips[1];
+        const b = recap.nodes[1].chips[2];
+        if (/landed/i.test(a) && /airstrike/i.test(b)) {
+          recap.nodes[1].chips[1] = b;
+          recap.nodes[1].chips[2] = a;
+        }
+      }
+    }
+  },
   p5BarLeft: '<b>PAPER 2P AT A GLANCE (2026+):</b> 55 mins &middot; 32 marks &middot; 20% of GCSE &middot; <b style="color:#fff;">Zero Sources &middot; Zero SPaG</b>',
   p5BarRight: 'Q1a/b (4+4m) &middot; Q2 Narrative (8m) &middot; Q3 (2&times;8m)',
   quizScoreboard: [
@@ -1496,7 +1511,7 @@ body.theme-c .exam-bar > span { white-space: nowrap !important; }
     { name: 'Harry S. Truman', dates: '1945–53', ktNum: 1, role: 'President of the USA', img: 'images/ks3_cold_war/cw_l2_cameo_truman_portrait_1945.jpg', crop: 'top', facts: ['Urged Britain to admit 100,000 survivors', 'Backed UN Resolution 181 partition (1947)', 'First leader to recognise Israel (1948)'] },
     { name: 'David Ben-Gurion', dates: '1948–54, 1955–63', ktNum: 1, role: 'Israel’s 1st PM', img: 'units/cme_new/assets/cme_david_ben_gurion__d597_087_.jpg', crop: 'top', facts: ['Declared Israel independent (14 May 1948)', 'Merged militias into one IDF', 'Passed 1950 Law of Return'] },
     { name: 'King Abdullah I', dates: '1946–51', ktNum: 1, role: 'King of Jordan', img: 'images/cme_king_abdullah_i_beaton_1942.jpg', facts: ['Arab Legion took Old City (1948)', 'Annexed West Bank (April 1950)', 'Assassinated in Jerusalem (July 1951)'] },
-    { name: 'Gamal Abdel Nasser', dates: '1954–70', ktNum: 1, role: 'President of Egypt', img: 'images/cme_nasser_1956.jpg', crop: 'top', facts: ['Nationalised Suez Canal (July 1956)', 'Led UAR union with Syria (1958–61)', 'Closed Straits of Tiran (May 1967)'] },
+    { name: 'Gamal Abdel Nasser', dates: '1954–70', ktNum: 1, role: 'Egyptian Leader', img: 'images/cme_nasser_1956.jpg', crop: 'top', facts: ['Nationalised Suez Canal (July 1956)', 'Led UAR union with Syria (1958–61)', 'Closed Straits of Tiran (May 1967)'] },
     { name: 'Levi Eshkol', dates: '1963–69', ktNum: 2, role: 'Prime Minister of Israel', img: 'units/cme_new/assets/card_eshkol.png', crop: 'top', facts: ['Opened National Water Carrier (1964)', 'Formed unity cabinet before June 1967', 'Oversaw Six-Day War victory'] },
     { name: 'Hafez al-Assad', dates: '1971–2000', ktNum: 2, role: 'President of Syria', img: 'images/cme_new/hafez_al_assad_1977_nara.jpg', crop: 'top', facts: ['Seized power in Syria (Nov 1970)', 'Co-launched 1973 Yom Kippur Golan attack', 'Opposed Camp David; key force in Lebanon'] },
     { name: 'Moshe Dayan', dates: 'Chief 1953–58 · Min. 1967–74', ktNum: 2, role: 'IDF Chief & Defence Minister', img: 'units/cme_new/assets/dayan_rabin_lions_gate_1967.jpg', cropBox: [0.38, 0.31, 0.33, 0.27], facts: ['Led Sinai campaign in 1956', 'Defence Minister in June 1967 War', 'Foreign Min.; helped negotiate Camp David (1978)'] },
@@ -2404,7 +2419,7 @@ body.theme-c .exam-bar > span { white-space: nowrap !important; }
           ],
         },
         {
-          h: '2 · NOV 1977–1978 — Jerusalem, Egypt & Camp David',
+          h: '2 · NOV 1977–1978 — Sadat in Jerusalem & Camp David',
           b: [
             '**Sadat in Jerusalem (19 Nov 1977):** Facing **Jan 1977 Cairo bread riots**, Sadat became the first Arab leader to address the **Knesset**, recognising Israel’s right to exist.',
             '**Begin visited Egypt (Dec 1977):** Likud PM **Menachem Begin** flew to **Ismailia**, keeping momentum alive despite Arab anger.',
@@ -2414,7 +2429,7 @@ body.theme-c .exam-bar > span { white-space: nowrap !important; }
         {
           h: '3 · 1979–1981 — Peace Treaty & Sadat’s Murder',
           b: [
-            '**Sinai returned (1982):** **Treaty of Washington (26 Mar 1979)** brought full diplomatic ties; Israel evacuated **Yamit settlement (Apr 1982)** (after passing **1980 Jerusalem Law**).',
+            '**Sinai returned (1982):** **Treaty of Washington (26 Mar 1979)** brought full diplomatic ties; Israel evacuated **Yamit settlement (Apr 1982)**, after passing the **1980 Jerusalem Law**.',
             '**Egypt boycotted:** Arab states expelled Egypt from the **Arab League (1979–89)** and cut aid — the PLO felt abandoned.',
             '**Sadat killed (6 Oct 1981):** Islamist soldiers assassinated Sadat at a military parade; yet the **peace treaty survived** under Mubarak.',
           ],
@@ -2436,7 +2451,7 @@ body.theme-c .exam-bar > span { white-space: nowrap !important; }
         'Proved **land for peace** could work — transforming Israel’s security by removing Egypt from future wars.',
         'Leaving the **Palestinian issue unresolved** fed anger in Lebanon and the occupied territories (→ pp. 24–26).',
       ],
-      figures: [['Henry Kissinger', 'Step-by-step shuttle broker'], ['Jimmy Carter', 'Hosted 13-day summit'], ['Menachem Begin', 'Likud PM; gave back Sinai']],
+      figures: [['Anwar Sadat', 'Flew to Jerusalem (1977); Nobel 78'], ['Henry Kissinger', 'Step-by-step shuttle broker'], ['Jimmy Carter', 'Hosted 13-day summit'], ['Menachem Begin', 'Likud PM; gave back Sinai']],
       terms: [['Shuttle diplomacy', 'Mediator flying between sides'], ['Knesset', 'Israeli parliament'], ['Autonomy', 'Limited local self-rule'], ['Sinai I & II', '1974–75 pullback deals'], ['Camp David', '1978 US-hosted peace talks'], ['Yamit', 'Sinai town cleared in 1982']],
       stats: [['13 days', 'Camp David talks (1978)'], ['10 years', 'Egypt out of Arab League'], ['1979', 'Treaty of Washington']],
       studio: [
@@ -2507,7 +2522,7 @@ body.theme-c .exam-bar > span { white-space: nowrap !important; }
       ],
       figures: [['Ariel Sharon', 'Led 1982 invasion; quit 83'], ['Philip Habib', 'US envoy; Beirut evacuation'], ['Yasser Arafat', 'UN speech 74; Tunis 82']],
       terms: [['UNIFIL', 'UN south Lebanon force'], ['Phalange', 'Christian Lebanese militia'], ['Hezbollah', 'Shia armed group (1982+)'], ['Kahan Report', '1983 Sabra/Shatila inquiry'], ['Peace for Galilee', 'Jun 1982 Lebanon invasion'], ['Cairo Accord', '1969 pact allowing PLO bases']],
-      stats: [['~14k', 'PLO sent to Tunis (1982)'], ['400k', 'Israeli protesters (1982)'], ['800–3.5k', 'Sabra & Shatila toll']],
+      stats: [['~14k', 'PLO left Beirut; HQ to Tunis'], ['400k', 'Israeli protesters (1982)'], ['800–3.5k', 'Sabra & Shatila toll']],
       studio: [
         ['1 · Sketch', 'pencil', '1974–85 Cause Chain', 'Sketch **UN speech (74) → Fatahland → 1982 invasion → Tunis & Hezbollah** — circle the point Israel’s protest peaked.', '**Check:** 400,000 Tel Aviv'],
         ['2 · Speak Aloud', 'speech', 'Did 1982 Meet Its Goals?', 'Cover the page and explain aloud one **short-term Israeli gain** and two **unintended outcomes** of entering Beirut.', '**Include:** Kahan Report (83)'],

@@ -380,7 +380,7 @@ export function buildEeeQuizSections(rootDir, selectLessonRetrievalQuestions, ge
       key: 'kt3',
       badge: 'KT 3',
       title: 'Elizabethan Society & Exploration, 1558–88',
-      subtitle: 'Schools, theatre, poverty, 1572/1576 Poor Laws, navigation, Drake & Raleigh’s Virginia',
+      subtitle: 'Schools, theatre, poverty, 1572/1576 Poor Laws, navigation, Drake & Virginia expeditions',
       entries: [
         ['lesson_3_1', 5],
         ['lesson_3_2', 5],
