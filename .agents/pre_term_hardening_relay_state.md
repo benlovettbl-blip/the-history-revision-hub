@@ -1,6 +1,6 @@
 # HistoryStep — Pre-Term Technical Hardening 8-Leg Autonomous Relay State
 
-- **Overall Status:** `🚀 ACTIVE — LEG 4/8 COMPLETE · SPAWNING LEG 5/8`
+- **Overall Status:** `🚀 ACTIVE — LEG 5/8 COMPLETE · SPAWNING LEG 6/8`
 - **Protocol:** [pre_term_hardening_relay_protocol.md](file:///C:/Projects/historystep-pre-term-hardening/.agents/pre_term_hardening_relay_protocol.md)
 - **Isolated Worktree:** `C:\Projects\historystep-pre-term-hardening`
 - **Git Branch:** `worktree/pre-term-hardening` (base `main` commit `8e6b751aa`)
@@ -15,12 +15,12 @@
 | :--- | :---: | :---: | :---: |
 | **Missing `public/data/teacher_guidance/`** | `3` (live 404s) | **`0`** (`72/72` byte-identical + `cme_new` v8 synced) | `0` |
 | **Canonical `data/` ↔ `public/data/` Drift** | `timelines:2`, `mindmaps:3`, `stage:43`, `gloss:38` | **`0`** (`audit:sidecar-parity` gated in `audit:pre-push`: `tg:72/72`, `tl:84/84`, `mm:78/78`, `sa:78/78`, `st:43/43`, `gl:84` canon/`46` verified) | `0` (gated) |
-| **`dist/` Cloudflare Deploy File Count** | `14,562 / 20,000` (`72.8%`) | **`11,585 / 20,000` (`57.9%`, `-2,977` files vs baseline)** | `< 11,800` (`< 59%`) |
+| **`dist/` Cloudflare Deploy File Count** | `14,562 / 20,000` (`72.8%`) | **`11,587 / 20,000` (`57.9%`, `-2,975` files vs baseline)** | `< 11,800` (`< 59%`) |
 | **`dist/` Total Build Weight** | `~4.2 GB` (`public/units/`: `1.61 GB`) | **`2.76 GiB` / `2,830.1 MB` (`-1.34 GB`; `0` stray PDFs/MP3s; incl. `284` browser WebP plates + `84` unit slices)** | `-1.0+ GB`, `0` stray PDFs/MP3s |
 | **Chromebook GCSE Weimar Lesson Transfer** | `7.27 MB` cold uncached (`21.71 MB` raw; `6.87 MB` mobile) | **`1.89 MB` Brotli / `2.24 MB` gzip cold (`8.12 MB` raw, `-74%` wire; Scripts `-72%`, Images `-93%`; warm nav `~0.85 MB`; Mobile `2.01 MB` Br, Home Mobile `1.25 MB` Br / `664 ms` LCP)** | `< 1.5 MB` (cold uncached floor bounded by single `381 KB` Br unit JSON + `294 KB` self-hosted fonts; `< 1.0 MB` warm nav) |
 | **`scripts/` Top-Level JS / Bloat** | `1,305` JS · `516 MB` (`336 MB` PNGs) | **`1,233` JS · `82.9 MB` (`71` archived via `git mv`, `15` CME QA PNG/HTML [`23.2 MB`] removed, `.gitignore` locked, `0` broken refs across `807` seed files)** | Archived cleanly, `.gitignore` locked |
 | **Rights DB Hard Blocks (`STOCK` / `UNREC`)** | `4` Stock · `36` Unrec · `223` Schema · `48` 3D | **`0` Stock · `0` Unrec · `0` Missing `rights_status` (`388` fixed) · `0` Duplicate Conflicts · `100%` `photo_type` & `commercial_kdp_eligible` (`7,648` true / `2,353` false; `14` PD-labelled 3D museum objects held KDP-ineligible)** | `0` Stock · `0` Unrec · `100%` tagged |
-| **`lesson_renderer.js` + `helpers.js` Size** | `10,200` + `9,301` lines (`1.025 MB`) | *pending Leg 5* | Modularized into `src/engine/lesson/*` |
+| **`lesson_renderer.js` + `helpers.js` Size** | `10,200` + `9,301` lines (`1.025 MB`; pre-Leg-5 `10,254` + `9,299`) | **`1,234` + `92` lines (`58.5 KB` + `2.7 KB` = `61.2 KB`, `-93.2%` monolith lines; 6 acyclic `src/engine/lesson/*` modules, `75/75` exports preserved, `0` source/chunk cycles, max lesson chunk `247.5 kB`)** | Modularized into `src/engine/lesson/*` |
 | **Vision PDF Proofread Board Coverage** | KS1, KS2, KS3, Flagship 32, 5 KDP | *pending Legs 6–7* | **100% of all 84 units** (`0` verified HIGHs) |
 
 ---
@@ -33,8 +33,8 @@
 | **2/8** | Cloudflare 20k-File Relief, `public/units/` Firewall & Print-HTML Eviction | `gemini-4-neon-high` | `970e005b-cbfe-48f0-a363-5f1662094526` | `✅ COMPLETE` | `18df63b96` | ✅ Pass #2 (`f487b672-2378-44be-b2ff-d41697b5c18c`, 11/11 fixed) |
 | **3/8** | Chromebook Lesson Payload Split & Heavy-Bank Lazy Loading | `gemini-4-neon-high` | `427bc5d8-5358-434f-a9bd-18675fe5bfea` | `✅ COMPLETE` | `e93bc846e` | ✅ Pass #3 (`69a0c45f-3ce1-421b-b13e-dd9af8830fbb`, 16/16 fixed) |
 | **4/8** | `scripts/` Dependency-Safe Archival & Rights DB Commercial Schema Hardening | `gemini-4-neon-high` | `e1ff669e-9713-4018-9379-9253880b91f1` | `✅ COMPLETE` | `78cd110f6` | ✅ Pass #4 (`f711811f-75c5-4763-8f50-b68dc2ff2bae`, 7/7 fixed) |
-| **5/8** | Incremental Modularization of `lesson_renderer.js` + `helpers.js` (4-Audience QA) | `gemini-4-carbon-medium` | *spawning* | `QUEUED` | — | Pending Pass #5 |
-| **6/8** | Paid 50%-Off Batch Vision PDF Proofread & Fix Sweep: UK GCSE (`Edexcel 1HI0` + `AQA 8145`) | `gemini-4-neon-high` | — | `PENDING` | — | Pending Pass #6 |
+| **5/8** | Incremental Modularization of `lesson_renderer.js` + `helpers.js` (4-Audience QA) | `gemini-4-carbon-medium` | `64519d2e-69d3-454f-b427-78f2d3173f60` | `✅ COMPLETE` | `c2ea6da42` | ✅ Pass #5 (`968f7804-8002-476e-ab5d-c9c86a150a93`, 6/6 fixed) |
+| **6/8** | Paid 50%-Off Batch Vision PDF Proofread & Fix Sweep: UK GCSE (`Edexcel 1HI0` + `AQA 8145`) | `gemini-4-neon-high` | *spawning* | `QUEUED` | — | Pending Pass #6 |
 | **7/8** | Paid 50%-Off Batch Vision PDF Proofread & Fix Sweep: `Edexcel 4HI1` + `CIE 0470` + `OCR J198` | `gemini-4-neon-high` | — | `PENDING` | — | Pending Pass #7 |
 | **8/8** | Final Independent Deep QA, Safe Merge to `main`, Consolidated Push & Completion Report | `gemini-4-neon-high` | — | `PENDING` | — | Pending Pass #8 |
 
@@ -135,3 +135,30 @@
   5. **M5 (`audit_kdp_commercial_rights.cjs`):** Fixed `EXPLICIT_SAFE_3D_RE` backtracking bug (`"CC BY 3.0 SA"` can no longer pass) and suppressed misleading PD 3D error when `allowCcBySaPrintOnly` explicitly permits `WARN_CC_BY_SA_PRINT`.
   6. **L6 (`audit_script_reachability.cjs`):** Added `(?![A-Za-z0-9_])` trailing boundary so `scripts/*.json` never false-matches `scripts/*.js`, and expanded `--verify` to validate explicit `scripts/` paths across all root config, skills, `.github/`, `.husky/`, `vite.config.js`, and `src/` files.
   7. **L7 (Working-Tree Hygiene):** Restored 12 zero-diff CRLF `public/data/ks2_workbook_tasks/*.json` files and unrelated timestamp-only `public/sitemap.xml` / `public/data/library_index.json` prior to commit.
+
+### LEG 5/8 — Safe, Incremental Modularization of `lesson_renderer.js` & `lesson_renderer_helpers.js` (`c2ea6da42`)
+- **Conversation ID:** `64519d2e-69d3-454f-b427-78f2d3173f60` · **Adversarial Pass #5:** `968f7804-8002-476e-ab5d-c9c86a150a93` (`research`, `Orchestrator (Neon)`)
+- **Measured Before → After Modularization Metrics (`$0.00` Studio TTS, zero behaviour/visual/DOM drift):**
+  - `src/engine/lesson_renderer.js`: `10,254` lines (`612,515` bytes) → **`1,234` lines (`58,478` bytes / `57.1 KB`, `-88.0%`)** — beats `< 2,500` target by `1,266` lines and `< 1,800` stretch target by `566` lines.
+  - `src/engine/lesson_renderer_helpers.js`: `9,299` lines (`440,480` bytes) → **`92` lines (`2,720` bytes / `2.7 KB`, `-99.0%`)** — pure 100%-compatible barrel re-exporting all **`75/75`** named symbols so every external caller works with zero breaking changes.
+  - **6 Acyclic Submodules in `src/engine/lesson/` (`0` source-level circular dependencies across all `535` `src/` files; `0` built Rollup chunk cycles across all `10` lesson chunks in `dist/assets/`, max lesson chunk `247.54 kB < 500 kB`):**
+    1. `src/engine/lesson/lesson_taxonomy.js` (`235` lines, `7,489` bytes): zero-dependency leaf (`KS2/KS3/GCSE/OCR/AQA/CIE/EDEXCEL_IGCSE` canonical unit arrays, `isGCSEInteractiveUnit`, `checkIsKs2`, `checkIsKs3`, `checkIsGCSE`, `formatBold` + `window.formatBold`, `escSpineHtml`, `escHtmlSafe`, `escAttrSafe`, `LAZY_IMG_PLACEHOLDER`).
+    2. `src/engine/lesson/archival_source_projector.js` (`456` lines, `16,019` bytes): Smartboard Fullscreen Archival Source Projector (`ensureArchivalSourceProjectorStyles`, `openArchivalSourceProjector`, `window.openArchivalSourceProjector`, `window.toggleStaffExerciseBookMode`, `window.__hhSrcProjectorClickBound`).
+    3. `src/engine/lesson/source_drawer_renderer.js` (`2,852` lines, `164,193` bytes): Layer-3 primary source enquiry boxes, inline source drawers, KS2 detective cards, verse/poetry formatter, discussion boxes, audio injection, textbook spotlight drawers (`createLessonSourceEnquiryBoxRenderer`, `createLessonInlineSourceDrawerRenderer`, `renderStandaloneLessonSourcesAndStarters`).
+    4. `src/engine/lesson/lesson_launchpad_and_donow.js` (`3,355` lines, `188,636` bytes): Sticky bar & hero banner, Launchpad, Do Now spaced-retrieval starters + countdown timers, Learning Objectives, Vocab Flip/Grid deck, Era Atlas launcher, Lesson Videos (`renderLessonStickyBarAndHeroSection`, `renderLessonDoNowVocabAndVideosSection`).
+    5. `src/engine/lesson/exam_and_projector_panes.js` (`6,285` lines, `324,114` bytes): Workbook & Exam Practice task station, Fullscreen Part-1/Part-2 Teach Flow Board & Projector Pane, `assignQuestionNumbers`, `toggleAllAnswers`, `initLessonGlobalWindowControllers` (`window.*` controllers initialized identically on module evaluation), Trip Map, Hotspot Whiteboard Modal (`renderLessonWorkbookTasksAndEssaySection`, `renderProjectorPane`).
+    6. `src/engine/lesson/narrative_stage_renderer.js` (`4,389` lines, `279,204` bytes): 5-Stage Layer-1/Layer-2 narrative blocks, Chronology Spine, Slide Compare, Concept Widgets / 7-Layout Visual Organisers, Stop-the-Clock Oral Quick Check, Hotspot Maps & Photo Sliders (`renderLessonNarrativeStagesSection`).
+- **Incremental Build/E2E Cadence & Full Regression Gates:**
+  - Ran `npm run build && npm run test:e2e` (`9/9 PASS`) + AST unbound-identifier verification after **every** individual extraction step (Steps 1 → 6).
+  - Final `npm run audit:pre-push`: **`15/15 PASS`** (`verify_sanitization.cjs` `21,543` files `0` matches, `dist/` `11,587 / 20,000` files, `0` files ≥ 25 MiB, all JS chunks `< 500 kB`, `audit:seo` PASS).
+  - Final `npm run test:e2e`: **`9/9 PASS`** (`0` errors).
+  - `npm run audit:mobile`: **`120/120 PASS`** (`0` failed across `375px`, `390px`, `412px`).
+  - `node scripts/e2e_comprehensive_click_audit.mjs`: **`32/32 PASS`** (`487` real clicks, `84/84` course hubs `0` JS errors / `0` 404s / `0` broken images).
+  - **4-Audience Headless Chromium Screenshot QA (`7` PNGs visually inspected via `read_file`, `0` errors, `0` 404s, `0px` mobile overflow):** GCSE Weimar L1 (Source A Smartboard Projector + Stage 5 Exam Practice + Staff Teacher Mode + Part 2 Teach Flow Board Projector), KS3 `russia_china_revolutions` L1 (Domino Visual Organiser + Thinking Lab), KS2 `ks2_ancient_egypt` L1 (Desktop Calm Read + `390×844` Mobile), and KS1 `ks1_great_fire_of_london` L1 (Carpet Story Mode + Step Into 1666 London).
+- **Adversarial Red-Team Pass #5 Defects Found & Fixed (`6/6`):**
+  1. **HIGH-1 (`lesson_taxonomy.js`, `vite.config.js`):** Removed dead legacy `window.toggleAllSpineDrawers` block in `lesson_taxonomy.js` (originally overwritten 1,500 lines later in `lesson_renderer_helpers.js`) so `window.toggleAllSpineDrawers === window.toggleAllSpineStages` deterministically regardless of chunk evaluation order; verified live in headless Chromium on Weimar L1.
+  2. **HIGH-2 (`ks2_workbook_station.js`, `vite.config.js`):** Updated `ks2_workbook_station.js` to import directly from `./lesson/lesson_taxonomy.js` and `./lesson/lesson_launchpad_and_donow.js` (instead of routing upward through the `lesson_renderer_helpers.js` barrel) and aligned `vite.config.js` chunk priorities (`core-boot-utils` ← `exam-scaffolding` ← `lesson-sources-leaf` ← `lesson-launchpad` ← `ks2-workbook-station` ← `lesson-exam-panes` ← `lesson-helpers` ← `lesson-narrative-stages` ← `lesson-exam-section` ← `lesson-core`), achieving **`0` source-level circular dependencies (`535` files)** and **`0` built Rollup chunk cycles (`dist/assets/`)**.
+  3. **HIGH-3 (`scripts/test_question_sync.cjs`, `scripts/audit_em_alignment.cjs`):** Replaced brittle `indexOf('function assignQuestionNumbers')` regex slicing on `src/engine/lesson_renderer.js` with `acorn.parse` AST extraction from `src/engine/exam_practice_adapter.js` (`hasLessonExamPractice`) and `src/engine/lesson/exam_and_projector_panes.js` (`assignQuestionNumbers`).
+  4. **MEDIUM-1 (`scripts/compile_mobile_webp_maps.cjs`, `scripts/audit_all_pdf_links.cjs`):** Expanded `compile_mobile_webp_maps.cjs` to scan all `src/engine/lesson/*.js` files (`Found 10 hotspot map plates -> 0 new, 10 existing`) and updated `audit_all_pdf_links.cjs` to scan `src/engine/lesson/lesson_launchpad_and_donow.js` (`0` broken PDF links across `1,303` checked).
+  5. **LOW-1 (`src/engine/lesson_renderer.js`, `src/engine/lesson/exam_and_projector_panes.js`):** Removed 4 dead unused locals (`escAttrSafe` import, `totalVocabCount`, `isDesktopViewport`, `hasVideos`) in `lesson_renderer.js` and dead duplicate `const escAttr` inside `renderLessonWorkbookTasksAndEssaySection`.
+  6. **LOW-2 (`scripts/audit_source_stage_distribution.cjs`, `scripts/sync_paper3_interpretation_audio.mjs`):** Updated documentation comments to point to `src/engine/lesson/narrative_stage_renderer.js` and `src/engine/lesson/exam_and_projector_panes.js`.
