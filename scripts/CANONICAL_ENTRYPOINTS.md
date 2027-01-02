@@ -9,6 +9,8 @@
 | :--- | :--- |
 | Sync a unit (`data/<id>.json` → mirrors, DB, Stage answers) | `node scripts/sync_unit.cjs <unit_id>` *(add `--skip-pdfs` if PDFs unchanged)* |
 | Rebuild compact master `database.json` | `node scripts/build_database.cjs` |
+| Build per-unit runtime slices (`public/data/unit_runtime/`) | `node scripts/build_unit_runtime_slices.cjs` |
+| Audit canonical `data/` ↔ `public/data/` sidecar parity | `npm run audit:sidecar-parity` (`scripts/audit_sidecar_parity.cjs`) |
 | Sync Visual Story Sheets | `node scripts/sync_visual_story_sheets.cjs <unit_id>` |
 | Sync / audit Classroom Spotlight answers | `node scripts/sync_spotlight_stage_answers.cjs <unit_id> --audit` |
 | Sync Stage Questions | `node scripts/sync_stage_questions.cjs` |
@@ -53,7 +55,8 @@
 | Task | Canonical Command |
 | :--- | :--- |
 | Smart change-aware pre-commit (runs automatically) | `node scripts/run_smart_precommit.cjs` *(pass `--full` for all 13 gates)* |
-| Full 13-gate pre-push release check + `build` + SEO | `npm run audit:pre-push` |
+| Full 15-gate pre-push release check + `build` + SEO | `npm run audit:pre-push` |
+| Verify `scripts/` dependency reachability & zero broken root refs | `node scripts/audit_script_reachability.cjs --verify` |
 | Post-deploy live site, R2, privacy & a11y check | `npm run audit:post-deploy` (`scripts/audit_live_and_a11y.mjs`) |
 | Unit completeness scorecard (new/upgraded units) | `node scripts/audit_new_unit_completeness.cjs <unit_id> --diff-against=<sibling>` |
 | Spec Word-Lock & Readability strict gates | `node scripts/audit_gcse_spec_word_lock.cjs <unit_id> --strict` & `node scripts/audit_readability.cjs <unit_id> --strict --language-strict` |

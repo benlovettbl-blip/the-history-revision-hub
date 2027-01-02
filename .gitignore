@@ -48,6 +48,8 @@ archive/
 local_reference_only/
 scripts/audit_usa_unit_comprehensive.cjs
 scripts/qa_screenshots/
+scripts/cme_condensed_guide/qa_screenshots/
+scripts/cme_condensed_guide/cme_revision_guide.html
 exports/
 .youtube_oauth/
 data/source_tours_hashes/gallery_beat_wavs/

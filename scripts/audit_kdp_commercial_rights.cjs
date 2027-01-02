@@ -44,6 +44,7 @@ const ALLOWED_POLICY = [
   'OGL v3.0',
   'ODbL 1.0',
   'CC BY (non-SA, non-NC)',
+  'EU Open Reuse (Attribution)',
   'HistoryStep IP',
 ];
 
@@ -133,6 +134,7 @@ function loadRightsIndex(rightsDbOrPath = DEFAULT_RIGHTS_DB_PATH) {
       ? JSON.parse(fs.readFileSync(rightsDbOrPath, 'utf8'))
       : rightsDbOrPath;
   const byExactPath = new Map();
+  const byExactPathAll = new Map();
   const byBasename = new Map();
   const allEntries = [];
 
@@ -151,7 +153,8 @@ function loadRightsIndex(rightsDbOrPath = DEFAULT_RIGHTS_DB_PATH) {
       };
       allEntries.push(enriched);
       if (normPath) {
-        if (!byExactPath.has(normPath)) byExactPath.set(normPath, enriched);
+        if (!byExactPathAll.has(normPath)) byExactPathAll.set(normPath, []);
+        byExactPathAll.get(normPath).push(enriched);
         const base = path.posix.basename(normPath);
         if (base) {
           if (!byBasename.has(base)) byBasename.set(base, []);
@@ -161,7 +164,33 @@ function loadRightsIndex(rightsDbOrPath = DEFAULT_RIGHTS_DB_PATH) {
     }
   }
 
-  return { db, allEntries, byExactPath, byBasename };
+  // Fail-closed canonical selection across duplicate asset_paths:
+  // if ANY unit row for the same image path is non-commercial or commercial_kdp_eligible === false,
+  // pick the most restrictive row and record duplicate conflict metadata.
+  const duplicateConflicts = [];
+  for (const [normPath, list] of byExactPathAll.entries()) {
+    let chosen = list[0];
+    if (list.length > 1) {
+      const restrictive = list.find(
+        (e) => e.commercial_use_permitted !== true || e.commercial_kdp_eligible === false
+      );
+      if (restrictive) chosen = restrictive;
+      const kdpVals = new Set(list.map((e) => e.commercial_kdp_eligible));
+      const ptVals = new Set(list.map((e) => e.photo_type || ''));
+      if (kdpVals.size > 1 || ptVals.size > 1) {
+        chosen = { ...chosen, __hasDuplicateConflict: true, __duplicateUnits: list.map((e) => e.__unitId) };
+        duplicateConflicts.push({
+          path: normPath,
+          units: list.map((e) => e.__unitId),
+          kdpConflict: kdpVals.size > 1,
+          photoTypeConflict: ptVals.size > 1,
+        });
+      }
+    }
+    byExactPath.set(normPath, chosen);
+  }
+
+  return { db, allEntries, byExactPath, byExactPathAll, byBasename, duplicateConflicts };
 }
 
 // =========================================================================
@@ -174,7 +203,7 @@ function isGettyMuseumSafe(text) {
 }
 
 function isHubOwnedText(text) {
-  return /historystep|the\s+history\s+revision\s+hub|in-house\s+educational\s+diagram|natural\s+earth|d3-geo|original\s+hub\s+cartograph/i.test(
+  return /historystep|the\s+history\s+revision\s+hub|in-house\s+(?:educational\s+diagram|studio\s+creation)|original\s+hub\s+(?:cartograph|intellectual\s+property)|original\s+platform\s+diagram|natural\s+earth|d3-geo/i.test(
     String(text || '')
   );
 }
@@ -199,8 +228,11 @@ function classifyCommercialLicense(
   }
 
   // Stock/press agency hard block (explicitly exempting J. Paul Getty Museum Open Content!)
+  // Checked across rights_status, repository, source_url, AND creator!
   const stockPatterns = [
     /gettyimages\.|getty\s+images/i,
+    /\bbettmann\b/i,
+    /\bhulton\s+archive\b/i,
     /\balamy\b/i,
     /\bbridgeman/i,
     /\bshutterstock\b/i,
@@ -209,12 +241,13 @@ function classifyCommercialLicense(
     /\b123rf\b/i,
     /\badobe\s+stock\b/i,
     /\bcorbis\b/i,
-    /\bapimages\.com\b/i,
+    /\bapimages\.com\b|\bap\s+images\b/i,
     /\bsolosyndication\b/i,
   ];
+  const stockHaystack = `${s} ${repoAndUrl} ${creator}`;
   for (const re of stockPatterns) {
-    if (re.test(`${s} ${repoAndUrl}`)) {
-      if (re.source.includes('getty') && isGettyMuseumSafe(repoAndUrl) && !/gettyimages|getty\s+images/i.test(`${s} ${repoAndUrl}`)) {
+    if (re.test(stockHaystack)) {
+      if (re.source.includes('getty') && isGettyMuseumSafe(stockHaystack) && !/gettyimages|getty\s+images/i.test(stockHaystack)) {
         continue;
       }
       return {
@@ -316,9 +349,13 @@ function classifyCommercialLicense(
     }
     return { ok: true, rightsClass: 'Public Domain', code: 'OK_PD', reason: 'Public Domain (with CC BY credit preserved where listed).', flags };
   }
-  if (/\bcc[\s-]*by(?:\s*\d\.\d)?\b|creative\s+commons\s+attribution/i.test(s)) {
+  if (/\bcc[\s-]*by(?:\s*\d\.\d)?\b|creative\s+commons\s+attribution|wikimedia\s+attribution|free\s+commercial\s+attribution/i.test(s)) {
     flags.requiresCcByModificationNotice = true;
-    return { ok: true, rightsClass: 'CC BY', code: 'OK_CC_BY', reason: 'Creative Commons Attribution (non-SA, non-NC) — full attribution & modifications notice required.', flags };
+    return { ok: true, rightsClass: 'CC BY', code: 'OK_CC_BY', reason: 'Creative Commons Attribution / Wikimedia Attribution (non-SA, non-NC) — full attribution & modifications notice required.', flags };
+  }
+  if (/european\s+parliament\s+open\s+reuse|eu\s+open\s+reuse/i.test(s)) {
+    flags.requiresCcByModificationNotice = true;
+    return { ok: true, rightsClass: 'EU Open Reuse (Attribution)', code: 'OK_EU_OPEN_REUSE', reason: 'European Union / European Parliament Open Reuse Licence (commercial reuse permitted with attribution).', flags };
   }
 
   return {
@@ -333,29 +370,47 @@ function classifyCommercialLicense(
 // =========================================================================
 // 4. 3D MUSEUM OBJECT PHOTO FRAUD DETECTOR
 // =========================================================================
-const MUSEUM_RISK_REPO_RE = /british\s+museum|britishmuseum|royal\s+collection|rct\.uk|victoria\s+and\s+albert|vam\.ac\.uk|national\s+portrait\s+gallery|npg\.org\.uk|imperial\s+war\s+museum|iwm\.org|sketchfab/i;
-const OBJECT_3D_RE = /\b(?:bust|statue|sculpture|coin|penny|shilling|rupee|badge|bowl|vase|tablet|cylinder|relief|plaque|sword|helmet|brooch|mummy|sarcophagus|stele|vessel|bronze|pewter|ivory|terracotta|armour|armor|shield|amulet|figurine|jar|pottery|strigil|aryballos|urn|goblet|ring|medal|reliquary)\b/i;
+const MUSEUM_RISK_REPO_RE = /british\s+museum|britishmuseum|_bm\.(?:jpg|png|webp)|sutton\s+hoo|royal\s+collection|rct\.uk|victoria\s+and\s+albert|vam\.ac\.uk|national\s+portrait\s+gallery|npg\.org\.uk|imperial\s+war\s+museum|iwm\.org|museum\s+of\s+london|museumoflondon|international\s+slavery\s+museum|national\s+museums\s+liverpool|liverpoolmuseums|national\s+museums\s+scotland|ashmolean|fitzwilliam|sketchfab/i;
+const OBJECT_3D_RE = /\b(?:bust|statue|sculpture|coin|penny|shilling|rupee|badge|bowl|vase|tablet|cylinder|relief|plaque|sword|helmet|brooch|mummy|sarcophagus|stele|vessel|bronze|pewter|ivory|terracotta|armour|armor|shield|amulet|figurine|jar|pottery|strigil|aryballos|urn|goblet|ring|medal|medallion|reliquary|porcelain\s+plate|chessm[ae]n|torc|shackles|manacles|witch\s+bottle)\b/i;
 const FLAT_2D_RE = /\b(?:engraving|etching|watercolour|watercolor|painting|lithograph|woodcut|print|poster|map|chart|manuscript|drawing|cartoon|mezzotint|oil\s+on\s+panel|panel\s+painting|oil\s+on\s+canvas|broadside|pamphlet|document|folio|charter|treaty|letter)\b/i;
-const EXPLICIT_SAFE_3D_RE = /\bcc0\b|\bpdm\s*1\.0\b|\bcc[\s-]*by(?:\s*\d\.\d)?\b(?!\s*-?\s*(?:sa|nc|nd))|pd-self|released\s+by\s+photographer|pre-19(?:2[0-9]|3[01])\s+publication|andreas\s+praefcke|j\.\s*paul\s*getty\s+museum/i;
+const EXPLICIT_SAFE_3D_RE = /\bcc0\b|\bpdm\s*1\.0\b|pd-self|released\s+by\s+photographer|pre-19(?:2[0-9]|3[01])\s+publication|andreas\s+praefcke|j\.\s*paul\s*getty\s+museum/i;
+const NON_PERMISSIVE_CC_SUFFIX_RE = /\bby-(?:sa|nc|nd)\b|\b(?:nc-sa|nc-nd)\b|\bshare-?\s*alike\b|\bnon-?\s*commercial\b|\bcc[\s-]*by[\s-]*(?:\d\.\d[\s-]*)?(?:sa|nc|nd)\b/i;
+
+function isExplicitSafe3D(rightsStatus, classification) {
+  const rs = String(rightsStatus || '');
+  if (classification.rightsClass === 'CC0' || classification.rightsClass === 'HistoryStep IP') return true;
+  if (classification.rightsClass === 'CC BY' && !NON_PERMISSIVE_CC_SUFFIX_RE.test(rs)) return true;
+  if (EXPLICIT_SAFE_3D_RE.test(rs)) return true;
+  if (/\bcc[\s-]*by\b/i.test(rs) && !NON_PERMISSIVE_CC_SUFFIX_RE.test(rs)) return true;
+  return false;
+}
 
 function check3DMuseumTrap(entry, classification) {
   if (!entry) return { ok: true };
-  const repoAll = `${entry.repository || ''} ${entry.source_url || ''} ${entry.__rightsStatus || ''}`;
-  if (!MUSEUM_RISK_REPO_RE.test(repoAll)) return { ok: true };
+
+  // Honour verified explicit photo_type metadata (distinguishes genuine 2D paintings/scans & historical photos from 3D museum objects)
+  const explicitType = String(entry.photo_type || '').trim().toLowerCase();
+  if (explicitType === '2d_scan' || explicitType === 'photograph' || explicitType === 'vector_ip' || explicitType === 'text_extract') {
+    return { ok: true };
+  }
+
+  // If explicit CC BY-SA print override was intentionally selected, do not emit misleading "mislabelled PD" 3D trap error
+  if (classification && classification.code === 'WARN_CC_BY_SA_PRINT') {
+    return { ok: true };
+  }
 
   const title = String(entry.artifact_title || entry.title || '');
+  const repoAll = `${entry.repository || ''} ${entry.source_url || ''} ${entry.__rightsStatus || ''} ${title} ${entry.__rawPath || entry.asset_path || ''}`;
+  if (!MUSEUM_RISK_REPO_RE.test(repoAll)) return { ok: true };
+
   const titleAndDesc = `${title} ${entry.__rightsStatus || ''}`;
-  const is3D = OBJECT_3D_RE.test(title);
-  const is2D = FLAT_2D_RE.test(titleAndDesc);
+  const is3D = explicitType === '3d_object' || OBJECT_3D_RE.test(title);
+  const is2D = explicitType !== '3d_object' && FLAT_2D_RE.test(titleAndDesc);
 
   if (!is3D || is2D) return { ok: true };
 
-  // CC0 / verified non-SA CC BY / explicit photographer PD release / pre-1931 published plate pass
-  if (
-    classification.rightsClass === 'CC0' ||
-    classification.rightsClass === 'CC BY' ||
-    EXPLICIT_SAFE_3D_RE.test(entry.__rightsStatus || '')
-  ) {
+  // CC0 / verified non-SA CC BY / explicit photographer PD-self release / pre-1931 published plate pass
+  if (isExplicitSafe3D(entry.__rightsStatus || '', classification)) {
     return { ok: true };
   }
 
@@ -653,6 +708,8 @@ function auditKdpCommercialRights({
         warnings.push(`[${m3d.code}] ${rawAssetPath}: ${m3d.reason}`);
       }
       if (m3d.suggestion) suggestions.push(`${rawAssetPath}: ${m3d.suggestion}`);
+    } else if (cls.ok && entry.commercial_kdp_eligible === false && !(allowCcBySaPrintOnly && cls.code === 'WARN_CC_BY_SA_PRINT')) {
+      errors.push(`[KDP_INELIGIBLE_METADATA] ${rawAssetPath}: explicitly marked commercial_kdp_eligible=false in master_rights_database.json (photo_type=${entry.photo_type || 'unset'}).`);
     }
 
     verifiedImages.push({
@@ -747,9 +804,19 @@ function runAuditDb() {
   const index = loadRightsIndex();
   const cutoffs = getDynamicCopyrightCutoffs();
   const counts = {};
+  const photoTypes = {};
+  let missingRightsStatus = 0;
+  let kdpEligibleCount = 0;
+  let kdpIneligibleCount = 0;
   let bm3dCount = 0;
+  let bm3dPdCount = 0;
   const bm3dSamples = [];
   for (const entry of index.allEntries) {
+    if (!entry.rights_status) missingRightsStatus++;
+    const pt = entry.photo_type || 'UNSET';
+    photoTypes[pt] = (photoTypes[pt] || 0) + 1;
+    if (entry.commercial_kdp_eligible === true) kdpEligibleCount++;
+    else if (entry.commercial_kdp_eligible === false) kdpIneligibleCount++;
     const cls = classifyCommercialLicense(entry.__rightsStatus, {
       format: 'ebook',
       repository: entry.repository || entry.archive || '',
@@ -761,14 +828,18 @@ function runAuditDb() {
     const m3d = check3DMuseumTrap(entry, cls);
     if (!m3d.ok) {
       bm3dCount++;
-      if (bm3dSamples.length < 6) bm3dSamples.push(`${entry.__unitId} | ${entry.source_id || entry.id || '?'} | ${String(entry.artifact_title || '').slice(0, 50)}`);
+      if (cls.ok) bm3dPdCount++;
+      if (bm3dSamples.length < 10) bm3dSamples.push(`${entry.__unitId} | ${entry.source_id || entry.id || '?'} | ${cls.ok ? 'PD-3D-BLOCKED-FOR-KDP' : cls.code} | ${String(entry.artifact_title || entry.title || '').slice(0, 50)}`);
     }
   }
   console.log(`\n=== MASTER RIGHTS DB COMMERCIAL KDP AUDIT (${index.allEntries.length} total entries, UK <= ${cutoffs.ukMaxDeathYear}, US <= ${cutoffs.usMaxPubYear}) ===`);
   for (const [k, v] of Object.entries(counts).sort((a, b) => b[1] - a[1])) {
     console.log(`  ${k.padEnd(40)} ${String(v).padStart(5)} (${((v * 100) / index.allEntries.length).toFixed(2)}%)`);
   }
-  console.log(`\n  3D Museum Object Photo Risk flags: ${bm3dCount}`);
+  console.log(`\n  Schema coverage: missing rights_status=${missingRightsStatus} | commercial_kdp_eligible: true=${kdpEligibleCount}, false=${kdpIneligibleCount}, unset=${index.allEntries.length - kdpEligibleCount - kdpIneligibleCount}`);
+  console.log(`  Cross-unit duplicate conflicts: ${index.duplicateConflicts.length} (kdp=${index.duplicateConflicts.filter(c => c.kdpConflict).length}, photo_type=${index.duplicateConflicts.filter(c => c.photoTypeConflict).length})`);
+  console.log(`  photo_type breakdown: ${Object.entries(photoTypes).sort((a, b) => b[1] - a[1]).map(([k, v]) => `${k}=${v}`).join(', ')}`);
+  console.log(`\n  3D Museum Object Photo Risk flags: ${bm3dCount} (${bm3dPdCount} PD-labelled 3D museum objects held ineligible for KDP)`);
   for (const sm of bm3dSamples) console.log(`    - ${sm}`);
 }
 
