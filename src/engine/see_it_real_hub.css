@@ -156,8 +156,8 @@
 /* Main 2-Column Map + Venue Cards Layout */
 .sir-layout {
   display: grid;
-  grid-template-columns: minmax(290px, 370px) minmax(0, 1fr);
-  gap: 20px;
+  grid-template-columns: minmax(330px, 420px) minmax(0, 1fr);
+  gap: 22px;
   align-items: start;
 }
 
@@ -577,17 +577,21 @@
   font-size: 0.9rem;
 }
 
-/* Native <dialog> Venue Explorer */
+/* Full-Screen Native <dialog> Venue Explorer */
 .sir-dialog {
-  width: min(980px, 95vw);
-  max-height: 90vh;
-  margin: auto;
+  width: 100vw;
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  margin: 0;
   padding: 0;
-  border-radius: 16px;
-  border: 1px solid rgba(212, 175, 55, 0.35);
-  background: #0a101d;
+  border: none;
+  border-radius: 0;
+  background:
+    radial-gradient(ellipse 85% 420px at 50% 0%, rgba(212, 175, 55, 0.08) 0%, rgba(15, 23, 42, 0.35) 45%, #070b14 100%),
+    #070b14;
   color: #f8fafc;
-  box-shadow: 0 28px 80px rgba(0, 0, 0, 0.72);
+  box-shadow: none;
   overflow: hidden;
 }
 
@@ -601,73 +605,96 @@
 }
 
 .sir-dialog::backdrop {
-  background: rgba(2, 6, 23, 0.78);
-  backdrop-filter: blur(4px);
+  background: rgba(2, 6, 23, 0.85);
   overflow: hidden;
   overscroll-behavior: contain;
 }
 
+.sir-dlg-inner {
+  width: 100%;
+  max-width: 1420px;
+  margin: 0 auto;
+}
+
 .sir-dlg-head {
+  padding: 18px clamp(16px, 3vw, 32px) 14px;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.18);
+  background: linear-gradient(180deg, rgba(212, 175, 55, 0.09) 0%, rgba(7, 11, 20, 0.96) 100%);
+}
+
+.sir-dlg-head-row {
   display: flex;
   align-items: flex-start;
   justify-content: space-between;
+  flex-wrap: wrap;
   gap: 14px;
-  padding: 18px 22px 14px;
-  border-bottom: 1px solid rgba(148, 163, 184, 0.18);
-  background: linear-gradient(180deg, rgba(212, 175, 55, 0.08) 0%, rgba(10, 16, 29, 0.95) 100%);
 }
 
 .sir-dlg-kicker {
-  font-size: 0.68rem;
+  font-size: 0.7rem;
   font-weight: 800;
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: #f5c85c;
-  margin-bottom: 3px;
+  margin-bottom: 4px;
 }
 
 .sir-dlg-title {
   margin: 0;
   font-family: var(--mv2-serif, 'Lora', Georgia, serif);
-  font-size: clamp(1.3rem, 2.5vw, 1.7rem);
+  font-size: clamp(1.45rem, 2.8vw, 2rem);
   color: #ffffff;
-  line-height: 1.15;
+  line-height: 1.12;
 }
 
 .sir-dlg-tip {
   margin: 6px 0 0;
-  font-size: 0.85rem;
+  font-size: 0.88rem;
   color: #cbd5e1;
-  line-height: 1.42;
-  max-width: 68ch;
+  line-height: 1.44;
+  max-width: 72ch;
 }
 
-.sir-dlg-close {
-  width: 34px;
-  height: 34px;
+.sir-dlg-back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-block-size: 38px;
+  padding: 7px 14px;
   border-radius: 999px;
-  border: 1px solid rgba(255, 255, 255, 0.22);
-  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  background: rgba(255, 255, 255, 0.07);
   color: #f8fafc;
-  font-size: 1.2rem;
-  line-height: 1;
+  font-family: inherit;
+  font-size: 0.82rem;
+  font-weight: 700;
   cursor: pointer;
-  flex-shrink: 0;
+  white-space: nowrap;
+  transition: background 0.15s ease, border-color 0.15s ease;
 }
 
-.sir-dlg-close:hover {
+.sir-dlg-back-btn:hover {
   background: rgba(255, 255, 255, 0.16);
+  border-color: rgba(245, 200, 92, 0.6);
+}
+
+.sir-dlg-back-btn:focus-visible {
+  outline: 2.5px solid var(--mv2-gold-bright, #f5c85c);
+  outline-offset: 2px;
 }
 
 .sir-dlg-bar {
+  padding: 12px clamp(16px, 3vw, 32px);
+  border-bottom: 1px solid rgba(148, 163, 184, 0.14);
+  background: rgba(12, 18, 32, 0.82);
+}
+
+.sir-dlg-bar-row {
   display: flex;
   align-items: center;
   justify-content: space-between;
   flex-wrap: wrap;
   gap: 10px;
-  padding: 12px 22px;
-  border-bottom: 1px solid rgba(148, 163, 184, 0.14);
-  background: rgba(15, 23, 42, 0.6);
 }
 
 .sir-dlg-actions {
@@ -678,53 +705,70 @@
 }
 
 .sir-dlg-body {
-  padding: 16px 22px 22px;
+  padding: 18px clamp(16px, 3vw, 32px) 32px;
   overflow-y: auto;
   flex: 1 1 auto;
 }
 
 .sir-dlg-notice {
-  margin: 0 0 14px;
-  font-size: 0.78rem;
+  margin: 0 0 16px;
+  font-size: 0.82rem;
   color: #94a3b8;
-  line-height: 1.4;
+  line-height: 1.44;
 }
 
 .sir-obj-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 12px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+@media (max-width: 1120px) {
+  .sir-obj-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
 }
 
 @media (max-width: 720px) {
   .sir-obj-grid {
     grid-template-columns: 1fr;
+    gap: 12px;
   }
 }
 
 .sir-obj-card {
   display: flex;
-  gap: 11px;
-  padding: 10px;
-  border-radius: 10px;
-  border: 1px solid rgba(148, 163, 184, 0.18);
-  background: #0f172a;
+  gap: 13px;
+  padding: 13px 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  background: #0d1424;
+  transition: border-color 0.15s ease;
+}
+
+.sir-obj-card:hover {
+  border-color: rgba(245, 200, 92, 0.55);
 }
 
 .sir-obj-thumb {
-  width: 74px;
-  height: 74px;
-  flex: 0 0 74px;
-  border-radius: 7px;
+  width: 92px;
+  height: 92px;
+  flex: 0 0 92px;
+  border-radius: 8px;
   overflow: hidden;
   background: #060911;
-  border: 1px solid rgba(148, 163, 184, 0.16);
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
 }
 
 .sir-obj-thumb img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
   display: block;
 }
 
@@ -733,44 +777,44 @@
   flex: 1;
   display: flex;
   flex-direction: column;
-  gap: 4px;
+  gap: 5px;
 }
 
 .sir-obj-title {
   margin: 0;
   font-family: var(--mv2-serif, 'Lora', Georgia, serif);
-  font-size: 0.94rem;
+  font-size: 0.98rem;
   color: #ffffff;
   line-height: 1.24;
 }
 
 .sir-obj-meta {
-  font-size: 0.72rem;
+  font-size: 0.74rem;
   color: #94a3b8;
 }
 
 .sir-obj-clue {
   margin: 0;
-  font-size: 0.77rem;
+  font-size: 0.79rem;
   color: #cbd5e1;
-  line-height: 1.38;
+  line-height: 1.4;
 }
 
 .sir-obj-btn {
   align-self: flex-start;
   margin-top: auto;
-  padding: 4px 10px;
+  padding: 5px 11px;
   border-radius: 999px;
-  border: 1px solid rgba(212, 175, 55, 0.42);
-  background: rgba(212, 175, 55, 0.12);
+  border: 1px solid rgba(212, 175, 55, 0.45);
+  background: rgba(212, 175, 55, 0.13);
   color: #fde68a;
   font-family: inherit;
-  font-size: 0.72rem;
+  font-size: 0.74rem;
   font-weight: 700;
   cursor: pointer;
 }
 
 .sir-obj-btn:hover {
-  background: rgba(212, 175, 55, 0.24);
+  background: rgba(212, 175, 55, 0.26);
   color: #ffffff;
 }

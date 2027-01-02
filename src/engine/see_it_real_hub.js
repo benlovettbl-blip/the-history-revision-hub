@@ -319,85 +319,91 @@ export function openSeeItRealVenueDialog({
 
     mount.innerHTML = `
       <header class="sir-dlg-head">
-        <div>
-          <div class="sir-dlg-kicker">${esc(locationKickerParts.join(' · '))}</div>
-          <h1 id="sir-dlg-title" class="sir-dlg-title">${esc(venue.name)}</h1>
-          ${venue.familyTip ? `<p class="sir-dlg-tip">${esc(venue.familyTip)}</p>` : ''}
+        <div class="sir-dlg-inner sir-dlg-head-row">
+          <div style="min-width:0;">
+            <div class="sir-dlg-kicker">${esc(locationKickerParts.join(' · '))}</div>
+            <h1 id="sir-dlg-title" class="sir-dlg-title">${esc(venue.name)}</h1>
+            ${venue.familyTip ? `<p class="sir-dlg-tip">${esc(venue.familyTip)}</p>` : ''}
+          </div>
+          <form method="dialog" style="margin:0;flex-shrink:0;">
+            <button type="submit" class="sir-dlg-back-btn">&larr; Back to UK Museums</button>
+          </form>
         </div>
-        <form method="dialog" style="margin:0;">
-          <button type="submit" class="sir-dlg-close" aria-label="Close venue details">&times;</button>
-        </form>
       </header>
 
       <div class="sir-dlg-bar">
-        <div class="sir-dlg-actions">
+        <div class="sir-dlg-inner sir-dlg-bar-row">
+          <div class="sir-dlg-actions">
+            ${
+              trailItems.length > 0
+                ? `<button type="button" class="sir-btn sir-btn-primary" id="sir-dlg-print-trail">
+                    <i class="fa-solid fa-print" aria-hidden="true"></i>
+                    <span>Print A4 Spotter Trail (${Math.min(6, trailItems.length)} Stops)</span>
+                  </button>`
+                : ''
+            }
+            ${
+              !lockedPupil && venue.visitUrl
+                ? `<a href="${esc(venue.visitUrl)}" target="_blank" rel="noopener noreferrer" class="sir-btn">
+                    <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                    <span>Plan a Visit</span>
+                  </a>`
+                : ''
+            }
+          </div>
           ${
-            trailItems.length > 0
-              ? `<button type="button" class="sir-btn sir-btn-primary" id="sir-dlg-print-trail">
-                  <i class="fa-solid fa-print" aria-hidden="true"></i>
-                  <span>Print A4 Spotter Trail (${Math.min(6, trailItems.length)} Stops)</span>
-                </button>`
-              : ''
-          }
-          ${
-            !lockedPupil && venue.visitUrl
-              ? `<a href="${esc(venue.visitUrl)}" target="_blank" rel="noopener noreferrer" class="sir-btn">
-                  <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
-                  <span>Plan a Visit</span>
-                </a>`
+            courseOptions.length > 1
+              ? `<select id="sir-dlg-course-select" class="sir-select" aria-label="Filter objects at this museum by course">
+                  <option value="ALL" ${activeCourse === 'ALL' ? 'selected' : ''}>All Courses (${venue.items.length})</option>
+                  ${courseOptions
+                    .map((c) => `<option value="${esc(c.uid)}" ${activeCourse === c.uid ? 'selected' : ''}>${esc(c.title)}</option>`)
+                    .join('')}
+                </select>`
               : ''
           }
         </div>
-        ${
-          courseOptions.length > 1
-            ? `<select id="sir-dlg-course-select" class="sir-select" aria-label="Filter objects at this museum by course">
-                <option value="ALL" ${activeCourse === 'ALL' ? 'selected' : ''}>All Courses (${venue.items.length})</option>
-                ${courseOptions
-                  .map((c) => `<option value="${esc(c.uid)}" ${activeCourse === c.uid ? 'selected' : ''}>${esc(c.title)}</option>`)
-                  .join('')}
-              </select>`
-            : ''
-        }
       </div>
 
       <div class="sir-dlg-body">
-        <p class="sir-dlg-notice">
-          Showing <strong>${filteredItems.length}</strong> HistoryStep ${filteredItems.length === 1 ? 'object' : 'objects'} linked to this venue. Always check the museum’s website before travelling — museums sometimes rest objects for conservation or lend them to other galleries.
-        </p>
+        <div class="sir-dlg-inner">
+          <p class="sir-dlg-notice">
+            Showing <strong>${filteredItems.length}</strong> HistoryStep ${filteredItems.length === 1 ? 'object' : 'objects'} linked to this venue. Always check the museum’s website before travelling — museums sometimes rest objects for conservation or lend them to other galleries.
+          </p>
 
-        <div class="sir-obj-grid">
-          ${filteredItems
-            .map((it) => {
-              const clue = String(it.lookCloselyPrompt || it.hook || '').replace(/\s+/g, ' ').trim();
-              const shortClue = (() => {
-                if (clue.length <= 130) return clue;
-                const slice = clue.slice(0, 127);
-                const lastSpace = slice.lastIndexOf(' ');
-                const trimmed = (lastSpace > 80 ? slice.slice(0, lastSpace) : slice).replace(/[.,;:\s-]+$/, '');
-                return `${trimmed}…`;
-              })();
-              const isGallery = it.sourceType === 'gallery';
-              const btnLabel = isGallery ? 'Open in Gallery' : 'Open Close-Look';
-              return `
-              <article class="sir-obj-card">
-                <div class="sir-obj-thumb">
-                  <img src="${esc(getAssetUrl(it.image))}" alt="${esc(it.title)}" loading="lazy" decoding="async" />
-                </div>
-                <div class="sir-obj-info">
-                  <h2 class="sir-obj-title">${esc(it.title)}</h2>
-                  <div class="sir-obj-meta">${esc([it.date, it.unitTitleShort].filter(Boolean).join(' · '))}</div>
-                  ${shortClue ? `<p class="sir-obj-clue">${esc(shortClue)}</p>` : ''}
-                  <button
-                    type="button"
-                    class="sir-obj-btn"
-                    data-sir-open-type="${esc(it.sourceType)}"
-                    data-sir-open-id="${esc(it.id)}"
-                    data-sir-open-unit="${esc(it.unitId || '')}"
-                  >${btnLabel} &rarr;</button>
-                </div>
-              </article>`;
-            })
-            .join('')}
+          <div class="sir-obj-grid">
+            ${filteredItems
+              .map((it) => {
+                const clue = String(it.lookCloselyPrompt || it.hook || '').replace(/\s+/g, ' ').trim();
+                const shortClue = (() => {
+                  if (clue.length <= 195) return clue;
+                  const slice = clue.slice(0, 192);
+                  const lastSpace = slice.lastIndexOf(' ');
+                  const trimmed = (lastSpace > 110 ? slice.slice(0, lastSpace) : slice).replace(/[.,;:\s-]+$/, '');
+                  return `${trimmed}…`;
+                })();
+                const isGallery = it.sourceType === 'gallery';
+                const btnLabel = isGallery ? 'Open in Gallery' : 'Open Close-Look';
+                return `
+                <article class="sir-obj-card">
+                  <div class="sir-obj-thumb">
+                    <img src="${esc(getAssetUrl(it.image))}" alt="${esc(it.title)}" loading="lazy" decoding="async" />
+                  </div>
+                  <div class="sir-obj-info">
+                    <h2 class="sir-obj-title">${esc(it.title)}</h2>
+                    <div class="sir-obj-meta">${esc([it.date, it.unitTitleShort].filter(Boolean).join(' · '))}</div>
+                    ${shortClue ? `<p class="sir-obj-clue">${esc(shortClue)}</p>` : ''}
+                    <button
+                      type="button"
+                      class="sir-obj-btn"
+                      data-sir-open-type="${esc(it.sourceType)}"
+                      data-sir-open-id="${esc(it.id)}"
+                      data-sir-open-unit="${esc(it.unitId || '')}"
+                    >${btnLabel} &rarr;</button>
+                  </div>
+                </article>`;
+              })
+              .join('')}
+          </div>
         </div>
       </div>
     `;
