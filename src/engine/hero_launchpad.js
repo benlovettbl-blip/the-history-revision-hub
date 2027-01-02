@@ -24,6 +24,17 @@ export const CURRICULAR_PILLARS_CATALOG = UNIT_RESOURCES_CATALOG;
 if (typeof window !== 'undefined') {
   window.openCurricularPillar = function (htmlUrl, title, pdfUrl, badge) {
     const resolvedPdf = resolveCanonicalPdfUrl(htmlUrl, pdfUrl);
+    const isLivePreviewHtml =
+      typeof htmlUrl === 'string' &&
+      (/\/worksheets\//i.test(htmlUrl) ||
+        /\/visual_sheets\//i.test(htmlUrl) ||
+        /\/retrieval_answers\.html/i.test(htmlUrl) ||
+        /_answers\.html/i.test(htmlUrl) ||
+        /\/history_revision_hub_guidance\//i.test(htmlUrl));
+    if (!isLivePreviewHtml && resolvedPdf && isVerifiedPdf(resolvedPdf)) {
+      window.open(resolvePdfUrl(resolvedPdf), '_blank', 'noopener');
+      return;
+    }
     if (typeof window.openTeacherPrintPreview === 'function') {
       window.openTeacherPrintPreview(htmlUrl, title, resolvedPdf);
       return;
@@ -108,6 +119,7 @@ if (typeof window !== 'undefined') {
 
     const pagesEl = card.querySelector('.urb-pages-badge');
     const readBtn = card.querySelector('.urb-btn-read');
+    const openPdfLink = card.querySelector('.urb-btn-open-pdf');
     const flipBtn = card.querySelector('.urb-btn-flipbook');
     const pdfLink = card.querySelector('.urb-btn-pdf');
     const answersLink = card.querySelector('.urb-btn-answers');
@@ -126,6 +138,13 @@ if (typeof window !== 'undefined') {
       };
     }
 
+    const hasEdPdf = Boolean(
+      ed.pdfUrl && (isVerifiedPdf(ed.pdfUrl) || bucketKey === 'literaryAnthology' || bucket.optionalBadge),
+    );
+    if (openPdfLink && hasEdPdf) {
+      openPdfLink.href = resolvePdfUrl(ed.pdfUrl);
+    }
+
     if (readBtn) {
       readBtn.onclick = () => {
         window.openCurricularPillar(ed.htmlUrl, ed.label || bucket.title, ed.pdfUrl, bucket.label.toUpperCase());
@@ -133,7 +152,7 @@ if (typeof window !== 'undefined') {
     }
 
     if (pdfLink) {
-      if (ed.pdfUrl && (isVerifiedPdf(ed.pdfUrl) || bucketKey === 'literaryAnthology')) {
+      if (hasEdPdf) {
         pdfLink.href = resolvePdfUrl(ed.pdfUrl);
         pdfLink.setAttribute('download', ed.downloadName || ed.pdfUrl.split('/').pop());
         pdfLink.target = '_blank';
@@ -293,15 +312,15 @@ function renderBookletCard(unitId, bucketKey, bucket, accentColor, badgeClass, s
             : ''
         }
         ${
-          isDirectPdfOnly && hasPdf
-            ? `<a href="${resolvePdfUrl(pdfUrl)}" target="_blank" rel="noopener" class="urb-btn-open-pdf" style="flex: 1.15; padding: 7px 10px; border-radius: 6px; font-size: 0.76rem; font-weight: 700; background: #0f172a; color: #ffffff; text-decoration: none; display: inline-flex; align-items: center; justify-content: center; gap: 5px;" title="Open PDF in new tab">
-                <i class="fa-solid fa-arrow-up-right-from-square"></i> <span>Open PDF</span>
+          hasPdf
+            ? `<a href="${resolvePdfUrl(pdfUrl)}" target="_blank" rel="noopener" class="urb-btn-open-pdf" style="flex: 1.15; padding: 7px 10px; border-radius: 6px; font-size: 0.76rem; font-weight: 700; background: #0f172a; color: #ffffff; text-decoration: none; display: inline-flex; align-items: center; justify-content: center; gap: 5px;" title="Open or download PDF (${dlName})">
+                <i class="fa-solid fa-file-pdf" style="color: #f87171;"></i> <span>Open PDF</span>
               </a>`
             : `<button type="button" class="urb-btn-read" onclick="window.openCurricularPillar('${htmlUrl}', '${safeTitle}', '${pdfUrl || ''}', '${bucket.label.toUpperCase()}')" style="flex: 1.05; padding: 7px 10px; border-radius: 6px; font-size: 0.76rem; font-weight: 700; background: #0f172a; color: #ffffff; border: none; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 5px;">
                 <i class="fa-solid fa-book-open-reader"></i> <span>Read</span>
-              </button>`
+              </button>
+              ${pdfActionHtml}`
         }
-        ${pdfActionHtml}
         ${answersActionHtml}
         ${msActionHtml}
       </div>

@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import vm from 'node:vm';
 import {
   SEO_UNIT_ROUTES,
   SCHOOLS_SEO_PAGE,
@@ -361,6 +362,137 @@ if (!sitemap.includes(`<loc>${libraryHubCanonical}</loc>`)) {
 }
 if (!hasHeaderRule(LIBRARY_HUB_SEO.slug)) {
   seoErrors.push(`Missing edge cache rule in _headers for /${LIBRARY_HUB_SEO.slug}*`);
+}
+
+// Permanent dist/units/ & Static-Asset Firewall Guard (strict allowlist prevents Staff-only HTML/PDF/MP3 leaks into Cloudflare Pages)
+const firewallViolations = [];
+const liveFlipbookRelSet = new Set();
+const readerSrcPath = path.resolve(process.cwd(), 'src', 'digital_textbook_reader.js');
+if (!fs.existsSync(readerSrcPath)) {
+  firewallViolations.push('Missing src/digital_textbook_reader.js — cannot verify live Flipbooks.');
+} else {
+  try {
+    const readerSrc = fs.readFileSync(readerSrcPath, 'utf8');
+    const sIdx = readerSrc.indexOf('function makeKs2TwelvePageBook');
+    const eIdx = readerSrc.indexOf('export function getLessonTextbookLocator');
+    if (sIdx < 0 || eIdx <= sIdx) {
+      firewallViolations.push('Failed to locate TEXTBOOK_CATALOG anchors in src/digital_textbook_reader.js.');
+    } else {
+      const snippet =
+        readerSrc.slice(sIdx, eIdx).replace(/\bexport\s+(const|function)\b/g, '$1') +
+        '\nmodule.exports = { TEXTBOOK_CATALOG };';
+      const mod = { exports: {} };
+      vm.runInNewContext(snippet, { module: mod, exports: mod.exports });
+      for (const cfg of Object.values(mod.exports.TEXTBOOK_CATALOG || {})) {
+        for (const kt of Object.values(cfg.keyTopics || {})) {
+          if (!kt.htmlUrl) continue;
+          const rel = String(kt.htmlUrl).replace(/^\/+/, '');
+          liveFlipbookRelSet.add(rel);
+          if (!fs.existsSync(path.join(distDir, rel))) {
+            firewallViolations.push(`Missing live Flipbook HTML in dist/: ${rel}`);
+          }
+        }
+      }
+      if (liveFlipbookRelSet.size === 0) {
+        firewallViolations.push('TEXTBOOK_CATALOG parsed 0 live Flipbook editions.');
+      }
+    }
+  } catch (err) {
+    firewallViolations.push(`Failed to verify TEXTBOOK_CATALOG flipbooks: ${err?.message || err}`);
+  }
+}
+
+const ALLOWED_EXPLICIT_DIST_UNIT_HTMLS = new Set([
+  'units/usa/revision_worksheet_civil_rights.html',
+  'units/eee/eee_workbook_minimock_kt1.html',
+  'units/eee/eee_workbook_minimock_kt2.html',
+  'units/eee/eee_workbook_minimock_kt3.html',
+  'units/crime_punishment/crime_punishment_whitechapel_answers.html',
+  'units/edexcel_medicine/edexcel_medicine_western_front_answers.html',
+  'units/migrants_britain/migrants_britain_notting_hill_answers.html',
+  'units/warfare_british_society/warfare_british_society_london_ww2_answers.html',
+]);
+const ALLOWED_UNIT_MEDIA_EXTS = new Set(['.jpg', '.jpeg', '.png', '.webp', '.svg', '.gif', '.avif']);
+
+const distUnitsDir = path.join(distDir, 'units');
+if (fs.existsSync(distUnitsDir)) {
+  const walkFirewall = (dir) => {
+    for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+      const full = path.join(dir, entry.name);
+      if (entry.isDirectory()) {
+        walkFirewall(full);
+        continue;
+      }
+      const relFromUnits = path.relative(distUnitsDir, full).replace(/\\/g, '/');
+      const fullRel = `units/${relFromUnits}`;
+      const parts = relFromUnits.split('/');
+      const sub2 = parts[1] || '';
+      const base = entry.name.toLowerCase();
+      const ext = path.extname(base);
+
+      if (ext === '.pdf') {
+        firewallViolations.push(`Stray PDF in dist/units/: ${relFromUnits}`);
+      } else if (ext === '.mp3') {
+        firewallViolations.push(`Stray MP3 in dist/units/: ${relFromUnits}`);
+      } else if (ext === '.html') {
+        const allowedHtml =
+          (sub2 === 'visual_sheets' && parts.length === 3) ||
+          (sub2 === 'worksheets' && parts.length === 3) ||
+          (parts.length === 2 && base === 'retrieval_answers.html') ||
+          liveFlipbookRelSet.has(fullRel) ||
+          ALLOWED_EXPLICIT_DIST_UNIT_HTMLS.has(fullRel);
+        if (!allowedHtml) {
+          firewallViolations.push(`Non-allowlisted HTML exposed in dist/units/: ${relFromUnits}`);
+        }
+      } else if (sub2 === 'assets' && ALLOWED_UNIT_MEDIA_EXTS.has(ext)) {
+        if (/^(?:preview_page\d+|snap_p\d+|page\d+_preview)\.png$/i.test(base)) {
+          firewallViolations.push(`QA preview PNG in dist/units/: ${relFromUnits}`);
+        }
+      } else {
+        firewallViolations.push(`Unexpected non-allowlisted file in dist/units/: ${relFromUnits}`);
+      }
+    }
+  };
+  walkFirewall(distUnitsDir);
+}
+// Verify 0 stray MP3s in dist/assets/, 0 exposed root SOW/QA docs, and <= 10 live portrait JPGs in dist/images/callsigns/
+const distAssetsDir = path.join(distDir, 'assets');
+if (fs.existsSync(distAssetsDir)) {
+  const walkAssets = (dir) => {
+    for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+      const full = path.join(dir, entry.name);
+      if (entry.isDirectory()) walkAssets(full);
+      else if (entry.name.toLowerCase().endsWith('.mp3')) {
+        firewallViolations.push(`Stray MP3 in dist/assets/: ${path.relative(distDir, full).replace(/\\/g, '/')}`);
+      }
+    }
+  };
+  walkAssets(distAssetsDir);
+}
+for (const forbiddenDistRel of [
+  'scheme_of_work.html',
+  'docs/History_Curriculum_QA_Checklist_and_KS3_Roadmap.pdf',
+  'source_visual_verification_gallery.html',
+]) {
+  if (fs.existsSync(path.join(distDir, forbiddenDistRel))) {
+    firewallViolations.push(`Forbidden internal/staff file exposed in dist/: ${forbiddenDistRel}`);
+  }
+}
+const distCallsignsDir = path.join(distDir, 'images', 'callsigns');
+if (fs.existsSync(distCallsignsDir)) {
+  const csFiles = fs.readdirSync(distCallsignsDir);
+  if (csFiles.length > 10) {
+    firewallViolations.push(`Retired callsign archive leaked into dist/images/callsigns/ (${csFiles.length} files; only <=10 live portrait JPGs allowed).`);
+  }
+  const badCs = csFiles.filter((f) => !f.toLowerCase().endsWith('.jpg'));
+  if (badCs.length > 0) {
+    firewallViolations.push(`Non-JPG callsign files in dist/images/callsigns/: ${badCs.join(', ')}`);
+  }
+}
+if (firewallViolations.length > 0) {
+  seoErrors.push(
+    `dist/ firewall violations (${firewallViolations.length}): ${firewallViolations.slice(0, 15).join('; ')}`,
+  );
 }
 
 if (overAsset.length || overJs.length || seoErrors.length) {

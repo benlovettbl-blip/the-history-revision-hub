@@ -6,6 +6,8 @@
  * from home via QR code without needing printed answer sheets in their booklet.
  */
 
+import { resolvePdfUrl } from './engine/assets.js';
+
 // Embedded Great War Part 2 Knowledge Retrieval Companion Questions & Answers
 const KS3_MARKING_DATA = {
   great_war_part2: {
@@ -2303,8 +2305,8 @@ export function renderDepartmentMarkingBank(container, unitId, unitData = {}) {
           <a href="/units/${unitId}/textbook.html" target="_blank" class="btn" style="background: rgba(255,255,255,0.12); color: #ffffff; border: 1px solid rgba(255,255,255,0.25); font-weight: 700; font-size: 0.88rem; padding: 8px 14px; border-radius: 6px; display: inline-flex; align-items: center; gap: 8px; text-decoration: none;">
             <i class="fa-solid fa-book-open" style="color: #38bdf8;"></i> <span>16-Page Illustrated Textbook</span>
           </a>
-          <a href="/units/${unitId}/quiz_pack.html" target="_blank" class="btn" style="background: rgba(255,255,255,0.12); color: #ffffff; border: 1px solid rgba(255,255,255,0.25); font-weight: 700; font-size: 0.88rem; padding: 8px 14px; border-radius: 6px; display: inline-flex; align-items: center; gap: 8px; text-decoration: none;">
-            <i class="fa-solid fa-list-check" style="color: #fbbf24;"></i> <span>Retrieval Companion</span>
+          <a href="${resolvePdfUrl(`/pdfs/${unitId}_retrieval_companion.pdf`)}" target="_blank" rel="noopener" class="btn" style="background: rgba(255,255,255,0.12); color: #ffffff; border: 1px solid rgba(255,255,255,0.25); font-weight: 700; font-size: 0.88rem; padding: 8px 14px; border-radius: 6px; display: inline-flex; align-items: center; gap: 8px; text-decoration: none;">
+            <i class="fa-solid fa-list-check" style="color: #fbbf24;"></i> <span>Retrieval Companion (PDF)</span>
           </a>
           `
               : `

@@ -522,8 +522,6 @@ function renderPrintableLinksBarHTML(unitId) {
   const msPdf = rawMsPdf ? resolvePdfUrl(rawMsPdf) : null;
 
   const retPdf = resolvePdfUrl(cat.retrieval?.pdfUrl || `/pdfs/${canonicalId}_retrieval_companion.pdf`);
-  const sowHtml =
-    cat.schemeOfWork?.htmlUrl || `/units/${canonicalId}/${canonicalId}_scheme_of_work.html`;
   const sowPdf = resolvePdfUrl(
     cat.schemeOfWork?.pdfUrl || `/pdfs/${canonicalId}_scheme_of_work.pdf`,
   );
@@ -547,9 +545,6 @@ function renderPrintableLinksBarHTML(unitId) {
         }
         <a href="${escHtml(retPdf)}" target="_blank" rel="noopener" style="background: #ffffff; color: #5b21b6; border: 1.5px solid #ddd6fe; font-size: 0.78rem; font-weight: 700; padding: 6px 12px; border-radius: 6px; text-decoration: none; display: inline-flex; align-items: center; gap: 6px;">
           <i class="fa-solid fa-bolt" style="color: #7c3aed;"></i> Retrieval Companion (PDF)
-        </a>
-        <a href="${escHtml(sowHtml)}" target="_blank" rel="noopener" style="background: #fdf2f8; color: #9d174d; border: 1.5px solid #fbcfe8; font-size: 0.78rem; font-weight: 700; padding: 6px 12px; border-radius: 6px; text-decoration: none; display: inline-flex; align-items: center; gap: 6px;">
-          <i class="fa-solid fa-table-list" style="color: #be185d;"></i> Teacher Guide &amp; SOW (Web)
         </a>
         <a href="${escHtml(sowPdf)}" target="_blank" rel="noopener" style="background: #0f172a; color: #f8fafc; border: 1.5px solid #334155; font-size: 0.78rem; font-weight: 700; padding: 6px 12px; border-radius: 6px; text-decoration: none; display: inline-flex; align-items: center; gap: 6px;">
           <i class="fa-solid fa-file-pdf" style="color: #fbbf24;"></i> SOW Pack (PDF)

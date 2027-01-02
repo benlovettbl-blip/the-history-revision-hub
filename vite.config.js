@@ -1,6 +1,7 @@
 import { defineConfig } from 'vite';
 import fs from 'node:fs';
 import path from 'node:path';
+import vm from 'node:vm';
 import {
   SEO_UNIT_ROUTES,
   SCHOOLS_SEO_PAGE,
@@ -1930,6 +1931,181 @@ function cloudflarePagesAssetGuardPlugin() {
   };
 }
 
+function loadLiveFlipbookUnitPaths() {
+  const allowed = new Set();
+  const readerPath = path.resolve(process.cwd(), 'src', 'digital_textbook_reader.js');
+  if (!fs.existsSync(readerPath)) {
+    throw new Error('[selective-public-copy] Missing src/digital_textbook_reader.js — cannot build live Flipbook allowlist.');
+  }
+  const src = fs.readFileSync(readerPath, 'utf8');
+  const startIdx = src.indexOf('function makeKs2TwelvePageBook');
+  const endIdx = src.indexOf('export function getLessonTextbookLocator');
+  if (startIdx < 0 || endIdx <= startIdx) {
+    throw new Error('[selective-public-copy] Failed to locate TEXTBOOK_CATALOG bounds in src/digital_textbook_reader.js.');
+  }
+  const snippet =
+    src.slice(startIdx, endIdx).replace(/\bexport\s+(const|function)\b/g, '$1') +
+    '\nmodule.exports = { TEXTBOOK_CATALOG };';
+  const mod = { exports: {} };
+  vm.runInNewContext(snippet, { module: mod, exports: mod.exports });
+  for (const cfg of Object.values(mod.exports.TEXTBOOK_CATALOG || {})) {
+    for (const kt of Object.values(cfg.keyTopics || {})) {
+      if (kt && kt.htmlUrl) {
+        allowed.add(String(kt.htmlUrl).replace(/^\/+/, ''));
+      }
+    }
+  }
+  if (allowed.size === 0) {
+    throw new Error('[selective-public-copy] TEXTBOOK_CATALOG parsed 0 live Flipbook editions.');
+  }
+  return allowed;
+}
+
+const DIST_UNIT_MEDIA_EXTS = new Set(['.jpg', '.jpeg', '.png', '.webp', '.svg', '.gif', '.avif']);
+const DIST_UNIT_EXPLICIT_LIVE_HTMLS = new Set([
+  'units/usa/revision_worksheet_civil_rights.html',
+  'units/eee/eee_workbook_minimock_kt1.html',
+  'units/eee/eee_workbook_minimock_kt2.html',
+  'units/eee/eee_workbook_minimock_kt3.html',
+  'units/crime_punishment/crime_punishment_whitechapel_answers.html',
+  'units/edexcel_medicine/edexcel_medicine_western_front_answers.html',
+  'units/migrants_britain/migrants_britain_notting_hill_answers.html',
+  'units/warfare_british_society/warfare_british_society_london_ww2_answers.html',
+]);
+const DIST_SKIP_EXACT_PATHS = new Set([
+  'database.json',
+  'pdfs/master_provenance_copyright_register.pdf',
+  'audit_gallery.html',
+  'kt5_visual_audit_gallery.html',
+  'visual_audit_gallery.html',
+  'visual_qa_gallery.html',
+  'open_evening_display.html',
+  'master_visual_audit_gallery.html',
+  'source_visual_verification_gallery.html',
+  'scheme_of_work.html',
+  'docs/History_Curriculum_QA_Checklist_and_KS3_Roadmap.pdf',
+  'images/medicine_pages',
+  'images/usa_pages',
+  'images/cme_pages',
+  'images/.image_cache.json',
+  'data/glossary',
+  'data/units',
+  'data/videos',
+  'data/temp_water_backup.json',
+  'data/visual_verification_audit.json',
+  'data/full_curriculum_audit_report.json',
+  'data/three_layer_curriculum_audit.json',
+  'assets/data.json',
+]);
+
+function buildLiveWebAssetIndex(pubDir, liveFlipbookPaths, isAllowedUnitHtml) {
+  const referencedBasenames = new Set();
+  const referencedSlashAssets = new Set();
+  const extRe = /\.(?:jpg|jpeg|png|webp|svg|gif|avif|pdf|txt|css|js)\b/gi;
+  const slashAssetsRe = /\/assets\/([a-zA-Z0-9_.\-/]+)/g;
+  const nameChar = /[^\s"'<>\\/?#;]/;
+
+  const addToken = (tok) => {
+    if (!tok) return;
+    const clean = tok.replace(/^[(\[]+/, '');
+    if (!clean) return;
+    referencedBasenames.add(clean.toLowerCase());
+    try {
+      referencedBasenames.add(decodeURIComponent(clean).toLowerCase());
+    } catch (_) {}
+  };
+
+  const scanText = (txt) => {
+    let m;
+    extRe.lastIndex = 0;
+    while ((m = extRe.exec(txt)) !== null) {
+      let s = m.index;
+      const min = Math.max(0, s - 160);
+      while (s > min && nameChar.test(txt[s - 1])) s--;
+      if (s < m.index) {
+        addToken(txt.slice(s, m.index + m[0].length));
+      }
+      // Also handle quoted filenames containing spaces (e.g. "/images/Foo Bar.png")
+      let qStart = m.index;
+      const qMin = Math.max(0, qStart - 180);
+      while (qStart > qMin && txt[qStart - 1] !== '"' && txt[qStart - 1] !== "'" && txt[qStart - 1] !== '\n' && txt[qStart - 1] !== '/' && txt[qStart - 1] !== '\\') {
+        qStart--;
+      }
+      if (qStart < s) {
+        addToken(txt.slice(qStart, m.index + m[0].length).trim());
+      }
+    }
+    if (txt.includes('/assets/')) {
+      slashAssetsRe.lastIndex = 0;
+      while ((m = slashAssetsRe.exec(txt)) !== null) {
+        if (!txt.slice(Math.max(0, m.index - 30), m.index).includes('/units/')) {
+          referencedSlashAssets.add(m[1].toLowerCase());
+        }
+      }
+    }
+  };
+
+  const scanFile = (fp) => {
+    if (!fs.existsSync(fp)) return;
+    try {
+      scanText(fs.readFileSync(fp, 'utf8'));
+    } catch (_) {}
+  };
+
+  const walkScan = (dir, filterFn) => {
+    if (!fs.existsSync(dir)) return;
+    for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+      const full = path.join(dir, entry.name);
+      if (entry.isDirectory()) walkScan(full, filterFn);
+      else if (entry.isFile() && filterFn(full, entry.name)) scanFile(full);
+    }
+  };
+
+  const rootDir = process.cwd();
+  scanFile(path.join(rootDir, 'index.html'));
+  scanFile(path.join(rootDir, 'style.css'));
+  walkScan(path.join(rootDir, 'src'), () => true);
+  walkScan(path.join(rootDir, 'data'), (_f, n) => n.endsWith('.json'));
+  // Skip master_rights_register.json (text-only metadata table; renders 0 <img> tags) so unused callsign/print rows don't pollute dist/images/
+  walkScan(path.join(pubDir, 'data'), (_f, n) => n.endsWith('.json') && n !== 'master_rights_register.json');
+  // Scan all non-units public HTML/CSS/JS/XML files (root, praise-postcards, guidance manuals, etc.)
+  const walkPublicNonUnits = (dir, rel = '') => {
+    for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+      const childRel = rel ? `${rel}/${entry.name}` : entry.name;
+      if (childRel === 'units' || childRel === 'audio' || childRel === 'video' || childRel === 'pdfs' || childRel === 'images' || childRel === 'data' || childRel === 'assets') {
+        continue;
+      }
+      const full = path.join(dir, entry.name);
+      if (entry.isDirectory()) walkPublicNonUnits(full, childRel);
+      else if (entry.isFile() && /\.(?:html|css|js|json|xml)$/i.test(entry.name)) scanFile(full);
+    }
+  };
+  walkPublicNonUnits(pubDir);
+
+  // Scan ONLY allowlisted live HTML files inside public/units/
+  const pubUnitsDir = path.join(pubDir, 'units');
+  if (fs.existsSync(pubUnitsDir)) {
+    const walkUnitsHtml = (dir, rel = 'units') => {
+      for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+        const childRel = `${rel}/${entry.name}`;
+        const full = path.join(dir, entry.name);
+        if (entry.isDirectory()) {
+          const segs = childRel.split('/');
+          if (segs.length === 3 && ['previews', 'mocks', 'site_packs', 'printables', 'assets'].includes(segs[2])) {
+            continue;
+          }
+          walkUnitsHtml(full, childRel);
+        } else if (entry.isFile() && entry.name.toLowerCase().endsWith('.html') && isAllowedUnitHtml(childRel)) {
+          scanFile(full);
+        }
+      }
+    };
+    walkUnitsHtml(pubUnitsDir);
+  }
+
+  return { referencedBasenames, referencedSlashAssets };
+}
+
 function selectivePublicCopyPlugin() {
   return {
     name: 'selective-public-copy',
@@ -1940,29 +2116,109 @@ function selectivePublicCopyPlugin() {
       const keepVideo = process.env.KEEP_DIST_VIDEO === '1';
       const keepPdfs = process.env.KEEP_DIST_PDFS === '1';
       if (!fs.existsSync(pubDir)) return;
+
+      const liveFlipbookPaths = loadLiveFlipbookUnitPaths();
       let copiedFiles = 0;
+      let skippedUnitFiles = 0;
+      let skippedUnitBytes = 0;
+      let skippedUnusedMedia = 0;
+      let skippedUnusedMediaBytes = 0;
+
+      const isAllowedUnitHtml = (childRel) => {
+        const parts = childRel.split('/');
+        if (parts.length < 3) return false;
+        const sub2 = parts[2];
+        const lowerBase = parts[parts.length - 1].toLowerCase();
+        if (!lowerBase.endsWith('.html')) return false;
+        // 1. Live Visual Story Sheets
+        if (sub2 === 'visual_sheets') return true;
+        // 2. Live QR-linked Web Answer Keys (exact retrieval_answers.html only)
+        if (parts.length === 3 && lowerBase === 'retrieval_answers.html') return true;
+        // 3. Live Digital Flipbook Textbook HTMLs (parsed dynamically from src/digital_textbook_reader.js)
+        if (liveFlipbookPaths.has(childRel)) return true;
+        // 4. Live KS2 public single-lesson interactive print worksheets
+        if (sub2 === 'worksheets') return true;
+        // 5. Explicit special live unit HTMLs (4 HE answer keys, USA revision worksheet, 3 EEE minimocks)
+        if (DIST_UNIT_EXPLICIT_LIVE_HTMLS.has(childRel)) return true;
+        return false;
+      };
+
+      const { referencedBasenames, referencedSlashAssets } = buildLiveWebAssetIndex(
+        pubDir,
+        liveFlipbookPaths,
+        isAllowedUnitHtml,
+      );
+
+      const isAllowedUnitFile = (childRel) => {
+        const parts = childRel.split('/');
+        if (parts.length < 3) return false;
+        const sub2 = parts[2];
+        const lowerBase = parts[parts.length - 1].toLowerCase();
+        const ext = path.extname(lowerBase);
+
+        // Hard firewall: NEVER copy PDFs, MP3s, preview screenshots, or legacy data.js/data.json into dist/units/
+        if (ext === '.pdf' || ext === '.mp3' || ext === '.js' || ext === '.json' || ext === '.md') return false;
+        if (sub2 === 'previews' || /^(?:preview_page\d+|snap_p\d+|page\d+_preview)\.png$/i.test(lowerBase)) return false;
+
+        if (ext === '.html') return isAllowedUnitHtml(childRel);
+        // Live unit media assets (only copy assets referenced by live web code/data/HTML)
+        if (sub2 === 'assets' && DIST_UNIT_MEDIA_EXTS.has(ext)) {
+          return referencedBasenames.has(lowerBase);
+        }
+        return false;
+      };
+
+      const isDynamicImageDir = (childRel) =>
+        childRel.startsWith('images/thumbs/') ||
+        childRel.startsWith('images/crummack/') ||
+        childRel.startsWith('images/funtley/') ||
+        childRel.startsWith('images/step_into/') ||
+        childRel.startsWith('images/policy/') ||
+        childRel.startsWith('images/praise_postcards/');
+
       const copyFiltered = (src, dst, rel = '') => {
         for (const entry of fs.readdirSync(src, { withFileTypes: true })) {
           const childRel = rel ? `${rel}/${entry.name}` : entry.name;
           if (!keepAudio && childRel === 'audio') continue;
           if (!keepVideo && childRel === 'video') continue;
           if (!keepPdfs && childRel === 'pdfs') continue;
-          if (childRel === 'database.json') continue;
-          if (childRel === 'pdfs/master_provenance_copyright_register.pdf') continue;
-          if (childRel === 'audit_gallery.html') continue;
-          if (childRel === 'kt5_visual_audit_gallery.html') continue;
-          if (childRel === 'visual_audit_gallery.html') continue;
-          if (childRel === 'visual_qa_gallery.html') continue;
-          if (childRel === 'open_evening_display.html') continue;
-          if (childRel === 'master_visual_audit_gallery.html') continue;
-          if (childRel === 'source_visual_verification_gallery.html') continue;
-          if (childRel === 'units/usa/falling_blocks.html') continue;
+          if (DIST_SKIP_EXACT_PATHS.has(childRel)) continue;
+
+          // Skip known excluded subdirectories under units/<unit>/ upfront
+          if (childRel.startsWith('units/') && entry.isDirectory()) {
+            const segs = childRel.split('/');
+            if (segs.length === 3 && ['previews', 'mocks', 'site_packs', 'printables'].includes(segs[2])) {
+              continue;
+            }
+          }
+
           const sPath = path.join(src, entry.name);
           const dPath = path.join(dst, entry.name);
           if (entry.isDirectory()) {
-            fs.mkdirSync(dPath, { recursive: true });
             copyFiltered(sPath, dPath, childRel);
           } else if (entry.isFile()) {
+            if (childRel.startsWith('units/') && !isAllowedUnitFile(childRel)) {
+              skippedUnitFiles++;
+              skippedUnitBytes += fs.statSync(sPath).size;
+              continue;
+            }
+            if (childRel.startsWith('assets/')) {
+              const relUnderAssets = childRel.slice('assets/'.length).toLowerCase();
+              if (!relUnderAssets.startsWith('mobile-drag-drop/') && !referencedSlashAssets.has(relUnderAssets)) {
+                skippedUnusedMedia++;
+                skippedUnusedMediaBytes += fs.statSync(sPath).size;
+                continue;
+              }
+            }
+            if (childRel.startsWith('images/')) {
+              const lowerBase = entry.name.toLowerCase();
+              if (!isDynamicImageDir(childRel) && !lowerBase.endsWith('.webp') && !referencedBasenames.has(lowerBase)) {
+                skippedUnusedMedia++;
+                skippedUnusedMediaBytes += fs.statSync(sPath).size;
+                continue;
+              }
+            }
+            fs.mkdirSync(path.dirname(dPath), { recursive: true });
             fs.copyFileSync(sPath, dPath);
             copiedFiles++;
           }
@@ -1971,7 +2227,7 @@ function selectivePublicCopyPlugin() {
       fs.mkdirSync(distDir, { recursive: true });
       copyFiltered(pubDir, distDir);
       console.log(
-        `[selective-public-copy] Copied ${copiedFiles.toLocaleString()} public asset(s) to dist/ (skipped public/audio/, public/video/, public/pdfs/, & database.json upfront).`,
+        `[selective-public-copy] Copied ${copiedFiles.toLocaleString()} public asset(s) to dist/ (allowlisted ${liveFlipbookPaths.size} live Flipbooks; excluded ${skippedUnitFiles.toLocaleString()} non-web unit files / ${(skippedUnitBytes / (1024 * 1024)).toFixed(1)} MB + ${skippedUnusedMedia.toLocaleString()} non-web media files / ${(skippedUnusedMediaBytes / (1024 * 1024)).toFixed(1)} MB + audio/video/pdfs/callsigns/print-pages).`,
       );
     },
   };

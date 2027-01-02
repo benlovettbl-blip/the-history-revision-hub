@@ -115,7 +115,7 @@ function getActiveKs2UnitConfig(explicitUnitId) {
       workbookPagesLabel: '16-Page',
       fullWorkbookUrl: '/units/ks2_stone_to_iron_age/pupil_workbook.html',
       fullWorkbookPdf: '/pdfs/ks2_stone_to_iron_age_pupil_workbook.pdf',
-      sowUrl: '/units/ks2_stone_to_iron_age/ks2_stone_to_iron_age_scheme_of_work.html',
+      sowUrl: '/pdfs/ks2_stone_to_iron_age_scheme_of_work.pdf',
       sowLabel: '6-Lesson Scheme of Work',
       wagollAgeLabel: 'Key Stage 2 Aspirational Model Answer',
       skillsPeriod: 'c. 800,000 BC–AD 43',
@@ -130,7 +130,7 @@ function getActiveKs2UnitConfig(explicitUnitId) {
       workbookPagesLabel: '16-Page',
       fullWorkbookUrl: '/units/ks2_romans/pupil_workbook.html',
       fullWorkbookPdf: '/pdfs/ks2_romans_pupil_workbook.pdf',
-      sowUrl: '/units/ks2_romans/ks2_romans_scheme_of_work.html',
+      sowUrl: '/pdfs/ks2_romans_scheme_of_work.pdf',
       sowLabel: '6-Lesson Scheme of Work',
       wagollAgeLabel: 'Key Stage 2 Aspirational Model Answer',
       skillsPeriod: '55 BC–AD 410',
@@ -145,7 +145,7 @@ function getActiveKs2UnitConfig(explicitUnitId) {
       workbookPagesLabel: '16-Page',
       fullWorkbookUrl: '/units/ks2_anglo_saxons_vikings/pupil_workbook.html',
       fullWorkbookPdf: '/pdfs/ks2_anglo_saxons_vikings_pupil_workbook.pdf',
-      sowUrl: '/units/ks2_anglo_saxons_vikings/ks2_anglo_saxons_vikings_scheme_of_work.html',
+      sowUrl: '/pdfs/ks2_anglo_saxons_vikings_scheme_of_work.pdf',
       sowLabel: '6-Lesson Scheme of Work',
       wagollAgeLabel: 'Key Stage 2 Aspirational Model Answer',
       skillsPeriod: 'AD 410–1066',
@@ -160,7 +160,7 @@ function getActiveKs2UnitConfig(explicitUnitId) {
       workbookPagesLabel: '16-Page',
       fullWorkbookUrl: '/units/ks2_ancient_egypt/pupil_workbook.html',
       fullWorkbookPdf: '/pdfs/ks2_ancient_egypt_pupil_workbook.pdf',
-      sowUrl: '/units/ks2_ancient_egypt/ks2_ancient_egypt_scheme_of_work.html',
+      sowUrl: '/pdfs/ks2_ancient_egypt_scheme_of_work.pdf',
       sowLabel: '6-Lesson Scheme of Work',
       wagollAgeLabel: 'Key Stage 2 Aspirational Model Answer',
       skillsPeriod: 'c. 3100–30 BC',
@@ -175,7 +175,7 @@ function getActiveKs2UnitConfig(explicitUnitId) {
       workbookPagesLabel: '16-Page',
       fullWorkbookUrl: '/units/ks2_ancient_greece/pupil_workbook.html',
       fullWorkbookPdf: '/pdfs/ks2_ancient_greece_pupil_workbook.pdf',
-      sowUrl: '/units/ks2_ancient_greece/ks2_ancient_greece_scheme_of_work.html',
+      sowUrl: '/pdfs/ks2_ancient_greece_scheme_of_work.pdf',
       sowLabel: '6-Lesson Scheme of Work',
       wagollAgeLabel: 'Key Stage 2 Aspirational Model Answer',
       skillsPeriod: 'c. 800–146 BC',
@@ -190,7 +190,7 @@ function getActiveKs2UnitConfig(explicitUnitId) {
       workbookPagesLabel: '16-Page',
       fullWorkbookUrl: '/units/ks2_early_islamic_baghdad/pupil_workbook.html',
       fullWorkbookPdf: '/pdfs/ks2_early_islamic_baghdad_pupil_workbook.pdf',
-      sowUrl: '/units/ks2_early_islamic_baghdad/ks2_early_islamic_baghdad_scheme_of_work.html',
+      sowUrl: '/pdfs/ks2_early_islamic_baghdad_scheme_of_work.pdf',
       sowLabel: '6-Lesson Scheme of Work',
       wagollAgeLabel: 'Key Stage 2 Aspirational Model Answer',
       skillsPeriod: 'c. AD 750–1258',
@@ -205,7 +205,7 @@ function getActiveKs2UnitConfig(explicitUnitId) {
       workbookPagesLabel: '16-Page',
       fullWorkbookUrl: '/units/ks2_maya_civilisation/pupil_workbook.html',
       fullWorkbookPdf: '/pdfs/ks2_maya_civilisation_pupil_workbook.pdf',
-      sowUrl: '/units/ks2_maya_civilisation/ks2_maya_civilisation_scheme_of_work.html',
+      sowUrl: '/pdfs/ks2_maya_civilisation_scheme_of_work.pdf',
       sowLabel: '6-Lesson Scheme of Work',
       wagollAgeLabel: 'Key Stage 2 Aspirational Model Answer',
       skillsPeriod: 'c. 2000 BC–AD 1500',
@@ -220,7 +220,7 @@ function getActiveKs2UnitConfig(explicitUnitId) {
       workbookPagesLabel: '16-Page',
       fullWorkbookUrl: '/units/ks2_crime_and_punishment/pupil_workbook.html',
       fullWorkbookPdf: '/pdfs/ks2_crime_and_punishment_pupil_workbook.pdf',
-      sowUrl: '/units/ks2_crime_and_punishment/ks2_crime_and_punishment_scheme_of_work.html',
+      sowUrl: '/pdfs/ks2_crime_and_punishment_scheme_of_work.pdf',
       sowLabel: '6-Lesson Scheme of Work',
       wagollAgeLabel: 'Key Stage 2 Aspirational Model Answer',
       skillsPeriod: 'AD 43–Present',
@@ -235,7 +235,7 @@ function getActiveKs2UnitConfig(explicitUnitId) {
       workbookPagesLabel: '16-Page',
       fullWorkbookUrl: '/units/ks2_kingdom_of_benin/pupil_workbook.html',
       fullWorkbookPdf: '/pdfs/ks2_kingdom_of_benin_pupil_workbook.pdf',
-      sowUrl: '/units/ks2_kingdom_of_benin/ks2_kingdom_of_benin_scheme_of_work.html',
+      sowUrl: '/pdfs/ks2_kingdom_of_benin_scheme_of_work.pdf',
       sowLabel: '6-Lesson Scheme of Work',
       wagollAgeLabel: 'Key Stage 2 Aspirational Model Answer',
       skillsPeriod: 'c. AD 900–1897',
@@ -250,7 +250,7 @@ function getActiveKs2UnitConfig(explicitUnitId) {
       workbookPagesLabel: '16-Page',
       fullWorkbookUrl: '/units/ks2_victorian_britain/pupil_workbook.html',
       fullWorkbookPdf: '/pdfs/ks2_victorian_britain_pupil_workbook.pdf',
-      sowUrl: '/units/ks2_victorian_britain/ks2_victorian_britain_scheme_of_work.html',
+      sowUrl: '/pdfs/ks2_victorian_britain_scheme_of_work.pdf',
       sowLabel: '6-Lesson Scheme of Work',
       wagollAgeLabel: 'Key Stage 2 Aspirational Model Answer',
       skillsPeriod: '1837–1901',
@@ -265,7 +265,7 @@ function getActiveKs2UnitConfig(explicitUnitId) {
       workbookPagesLabel: '16-Page',
       fullWorkbookUrl: '/units/ks2_local_history_detective/pupil_workbook.html',
       fullWorkbookPdf: '/pdfs/ks2_local_history_detective_pupil_workbook.pdf',
-      sowUrl: '/units/ks2_local_history_detective/ks2_local_history_detective_scheme_of_work.html',
+      sowUrl: '/pdfs/ks2_local_history_detective_scheme_of_work.pdf',
       sowLabel: '6-Lesson Scheme of Work',
       wagollAgeLabel: 'Key Stage 2 Aspirational Model Answer',
       skillsPeriod: 'AD 43–Present',
@@ -279,7 +279,7 @@ function getActiveKs2UnitConfig(explicitUnitId) {
     workbookPagesLabel: '28-Page',
     fullWorkbookUrl: '/units/ks2_ww2/pupil_workbook.html',
     fullWorkbookPdf: '/pdfs/ks2_ww2_pupil_workbook.pdf',
-    sowUrl: '/units/ks2_ww2/ks2_ww2_scheme_of_work.html',
+    sowUrl: '/pdfs/ks2_ww2_scheme_of_work.pdf',
     sowLabel: '11-Lesson Scheme of Work',
     wagollAgeLabel: 'Key Stage 2 Aspirational Model Answer',
     skillsPeriod: '1933–1945',
@@ -1128,7 +1128,7 @@ export function openKs2WorksheetModal(lessonId, lessonIndex, explicitUnitId) {
   const setMasterView = () => {
     if (!allowFullPdfs) return;
     isViewingMaster = true;
-    iframe.src = fullWorkbookUrl;
+    iframe.src = fullWorkbookPdf;
     titleEl.textContent = `${cfg.workbookPagesLabel} Master Illustrated Workbook`;
     modeLabel.textContent = `Complete ${cfg.totalLessons}-Enquiry Course Companion`;
     downloadLink.href = fullWorkbookPdf;
@@ -1150,6 +1150,10 @@ export function openKs2WorksheetModal(lessonId, lessonIndex, explicitUnitId) {
   };
 
   overlay.querySelector('#printIframeBtn').onclick = () => {
+    if (isViewingMaster) {
+      window.open(fullWorkbookPdf, '_blank', 'noopener');
+      return;
+    }
     if (iframe.contentWindow) {
       iframe.contentWindow.focus();
       iframe.contentWindow.print();

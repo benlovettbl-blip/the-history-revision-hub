@@ -1,7 +1,8 @@
 import { formatMultiPartExamStemHtml } from './engine/exam_stem_formatter.js';
 import { getNormalizedExamQuestions } from './engine/exam_practice_adapter.js';
 import { resolvePdfUrl } from './engine/assets.js';
-import { canAccessUnitPdfs } from './data/unit_resources_catalog.js';
+import { canAccessUnitPdfs, isStaffModeActive } from './data/unit_resources_catalog.js';
+import { isVerifiedPdf } from './verified_pdf_manifest.js';
 import { formatExamCopyForViewer } from './utils/pupil_exam_copy.js';
 
 export function getStructureStrip(questionObj, marks, unitId = '') {
@@ -1801,42 +1802,71 @@ export function renderExamPracticeZone(container, unitData, initialQuestion = nu
               </div>
               <div style="display: flex; flex-direction: column; gap: 8px;">
                 ${(() => {
+                  const epzUnitId = unitData.id || window.currentUnitId || '';
                   const resolveEpzLink = (raw) => {
                     if (!raw) return '';
                     const s = String(raw).trim();
                     if (s.startsWith('/pdfs/') || s.startsWith('pdfs/')) {
                       return resolvePdfUrl(s.startsWith('/') ? s : `/${s}`);
                     }
+                    if (/\.html(\?|$)/i.test(s)) {
+                      const clean = s.split('?')[0].split('#')[0];
+                      const base = clean.split('/').pop().replace(/\.html$/i, '');
+                      const miniMatch = base.match(/^eee_workbook_minimock_kt([123])_mark_scheme$/i);
+                      if (miniMatch) {
+                        const ktMsPdf = `/pdfs/eee_pupil_workbook_KT${miniMatch[1]}_markscheme.pdf`;
+                        if (isVerifiedPdf(ktMsPdf)) return resolvePdfUrl(ktMsPdf);
+                      }
+                      const altUnit = epzUnitId === 'gcse_cold_war' ? 'cold_war' : epzUnitId;
+                      const pdfCandidates = [
+                        `/pdfs/mocks/${epzUnitId}/${base}.pdf`,
+                        `/pdfs/mocks/${altUnit}/${base}.pdf`,
+                        `/pdfs/${base}.pdf`,
+                        `/pdfs/${epzUnitId}_${base}.pdf`,
+                      ];
+                      for (const cand of pdfCandidates) {
+                        if (isVerifiedPdf(cand)) return resolvePdfUrl(cand);
+                      }
+                    }
+                    if (s.startsWith('units/')) return `/${s}`;
                     return s;
                   };
                   const rawPaper =
                     mock.paper_pdf_url ||
                     mock.url ||
-                    `units/${unitData.id || window.currentUnitId}/${mock.id}.html`;
+                    `/units/${epzUnitId}/${mock.id}.html`;
                   const paperHref = resolveEpzLink(rawPaper);
                   const isPdfLink = Boolean(mock.paper_pdf_url) || /\.pdf(\?|$)/i.test(paperHref);
                   const modelHref = resolveEpzLink(mock.model_answers_pdf_url || '');
-                  const rawMs = mock.mark_scheme_url || mock.markscheme_url || '';
-                  const hasMsLink = Boolean(
-                    rawMs ||
-                    mock.has_mark_scheme ||
-                    (mock.section_b &&
-                      mock.section_b.questions &&
-                      mock.section_b.questions.some(
-                        (q) =>
-                          q.model_answer ||
-                          (q.type === 'either_or' && (q.q5?.model_answer || q.q6?.model_answer)),
-                      )) ||
-                    (mock.questions &&
-                      mock.questions.some(
-                        (q) =>
-                          q.model_answer ||
-                          (q.type === 'essay_choice' && q.options?.some((opt) => opt.model_answer)),
-                      )),
+                  const rawMs = mock.mark_scheme_pdf_url || mock.mark_scheme_url || mock.markscheme_url || '';
+                  const rawPaperIsPdfOnly = /\.pdf(\?|$)/i.test(String(rawPaper || ''));
+                  const defaultMsPath = rawPaperIsPdfOnly
+                    ? ''
+                    : `/units/${epzUnitId}/${mock.id}_mark_scheme.html`;
+                  const msHref = resolveEpzLink(rawMs || defaultMsPath);
+                  const hasVerifiedMs = Boolean(
+                    msHref &&
+                      (/\.pdf(\?|$)/i.test(msHref) ||
+                        /^\/units\/eee\/eee_workbook_minimock_kt[123]\.html$/i.test(msHref)),
                   );
-                  const msHref = resolveEpzLink(
-                    rawMs ||
-                      `units/${unitData.id || window.currentUnitId}/${mock.id}_mark_scheme.html`,
+                  const hasMsLink = Boolean(
+                    isStaffModeActive() &&
+                      hasVerifiedMs &&
+                      (rawMs ||
+                        mock.has_mark_scheme ||
+                        (mock.section_b &&
+                          mock.section_b.questions &&
+                          mock.section_b.questions.some(
+                            (q) =>
+                              q.model_answer ||
+                              (q.type === 'either_or' && (q.q5?.model_answer || q.q6?.model_answer)),
+                          )) ||
+                        (mock.questions &&
+                          mock.questions.some(
+                            (q) =>
+                              q.model_answer ||
+                              (q.type === 'essay_choice' && q.options?.some((opt) => opt.model_answer)),
+                          ))),
                   );
                   return `
                 <a href="${paperHref}" target="_blank" rel="noopener" style="display: block; text-align: center; text-decoration: none; background: #000000; color: #ffffff; border: 2px solid #000000; padding: 11px 16px; font-size: 0.9rem; border-radius: 4px; font-weight: 800; transition: background 0.15s ease;">

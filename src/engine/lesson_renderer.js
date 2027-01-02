@@ -7,7 +7,7 @@ import {
 } from '../data/lesson_masterpiece_map.js';
 import { generateKeyIndividualEmbedHTML } from '../key_individuals.js';
 import { appStore } from './store.js';
-import { getAssetUrl } from './assets.js';
+import { getAssetUrl, resolvePdfUrl } from './assets.js';
 import {
   getSourceTourForAsset,
   isSolemnTour,
@@ -1036,9 +1036,12 @@ export function renderLesson(lesson) {
             `<button type="button" class="hh-menu-item btn-ks2-worksheet-launcher" onclick="window.openKs2WorksheetModal && window.openKs2WorksheetModal('${lesson.id}', ${currentIndex}, '${unitId}')" title="${allowFullPdfs ? 'Open Lesson Worksheet &amp; Full Illustrated Workbook (PDF &amp; Print)' : 'Open Printable Lesson Worksheet (PDF &amp; Print)'}"><i class="fa-solid fa-file-lines" style="color: #2563eb;"></i> <span>${allowFullPdfs ? 'Worksheet &amp; Workbook' : 'Lesson Worksheet (PDF)'}</span></button>`,
           );
           const unitCatalogEntry = UNIT_RESOURCES_CATALOG[unitId];
-          if (unitCatalogEntry?.schemeOfWork?.htmlUrl) {
+          const sowHref = unitCatalogEntry?.schemeOfWork?.pdfUrl
+            ? resolvePdfUrl(unitCatalogEntry.schemeOfWork.pdfUrl)
+            : unitCatalogEntry?.schemeOfWork?.htmlUrl;
+          if (sowHref) {
             printItems.push(
-              `<a href="${unitCatalogEntry.schemeOfWork.htmlUrl}" target="_blank" rel="noopener" class="hh-menu-item hh-hide-mobile-pupil hh-teacher-only-item" title="Open Walk-In Teacher Guide &amp; Scheme of Work"><i class="fa-solid fa-table-list" style="color: #0369a1;"></i> <span>Teacher Guide &amp; SOW</span></a>`,
+              `<a href="${sowHref}" target="_blank" rel="noopener" class="hh-menu-item hh-hide-mobile-pupil hh-teacher-only-item" title="Open Walk-In Teacher Guide &amp; Scheme of Work (PDF)"><i class="fa-solid fa-table-list" style="color: #0369a1;"></i> <span>Teacher Guide &amp; SOW</span></a>`,
             );
           }
         }

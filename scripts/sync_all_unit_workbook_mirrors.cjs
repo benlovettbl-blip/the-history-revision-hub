@@ -1,3 +1,8 @@
+console.error(
+  '⛔ DEPRECATED: scripts/sync_all_unit_workbook_mirrors.cjs is retired. All Pupil Workbook PDFs are served canonically from Cloudflare R2 (media.historystep.co.uk/pdfs/) via `npm run sync:pdfs:r2` and must NEVER be mirrored into `public/units/`.',
+);
+process.exit(0);
+
 const fs = require('fs');
 const path = require('path');
 

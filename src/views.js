@@ -4772,6 +4772,27 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
       if (s.startsWith('/pdfs/') || s.startsWith('pdfs/')) {
         return resolvePdfUrl(s.startsWith('/') ? s : `/${s}`);
       }
+      if (/\.html(\?|$)/i.test(s)) {
+        const clean = s.split('?')[0].split('#')[0];
+        const base = clean.split('/').pop().replace(/\.html$/i, '');
+        const miniMatch = base.match(/^eee_workbook_minimock_kt([123])_mark_scheme$/i);
+        if (miniMatch) {
+          const ktMsPdf = `/pdfs/eee_pupil_workbook_KT${miniMatch[1]}_markscheme.pdf`;
+          if (isVerifiedPdf(ktMsPdf)) return resolvePdfUrl(ktMsPdf);
+        }
+        const altUnit = unitId === 'gcse_cold_war' ? 'cold_war' : unitId;
+        const pdfCandidates = [
+          `/pdfs/mocks/${unitId}/${base}.pdf`,
+          `/pdfs/mocks/${altUnit}/${base}.pdf`,
+          `/pdfs/${base}.pdf`,
+          `/pdfs/${unitId}_${base}.pdf`,
+        ];
+        for (const cand of pdfCandidates) {
+          if (isVerifiedPdf(cand)) {
+            return resolvePdfUrl(cand);
+          }
+        }
+      }
       return s;
     };
     const paperUrl = mock.url || `${mock.id}.html`;
@@ -4781,38 +4802,17 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
         : `/units/${unitId}/${paperUrl}`,
     );
 
-    const hasMs = Boolean(
-      mock.has_mark_scheme ||
-      mock.mark_scheme_url ||
-      mock.markscheme_url ||
-      mock.mark_scheme_pdf_url ||
-      unitId === 'weimar_nazi_germany' ||
-      unitId === 'russia_soviet_union' ||
-      unitId === 'maos_china' ||
-      unitId === 'eee' ||
-      unitId === 'anglo_saxon_norman' ||
-      unitId === 'richard_and_john' ||
-      unitId === 'henry_viii_ministers' ||
-      unitId === 'usa' ||
-      unitId === 'spain_new_world' ||
-      unitId === 'british_america' ||
-      unitId === 'american_west' ||
-      unitId === 'gcse_cold_war' ||
-      unitId === 'cold_war' ||
-      unitId === 'crime_punishment' ||
-      unitId === 'migrants_britain' ||
-      unitId === 'warfare_british_society' ||
-      String(unitId || '').startsWith('aqa_') ||
-      String(unitId || '').startsWith('ocr_') ||
-      unitId === 'edexcel_medicine',
-    );
+    const rawPaperIsPdf = /\.pdf(\?|$)/i.test(String(paperUrl || ''));
+    const explicitMsRaw = mock.mark_scheme_url || mock.markscheme_url || '';
     const msFileName =
-      mock.mark_scheme_url || mock.markscheme_url || `${paperUrl.replace(/\.html$/, '')}_mark_scheme.html`;
-    const fullMsUrl = resolveMockLink(
-      msFileName.startsWith('/') || /^https?:\/\//i.test(msFileName)
-        ? msFileName
-        : `/units/${unitId}/${msFileName}`,
-    );
+      explicitMsRaw || (rawPaperIsPdf ? '' : `${paperUrl.replace(/\.html$/, '')}_mark_scheme.html`);
+    const fullMsUrl = msFileName
+      ? resolveMockLink(
+          msFileName.startsWith('/') || /^https?:\/\//i.test(msFileName)
+            ? msFileName
+            : `/units/${unitId}/${msFileName}`,
+        )
+      : '';
     const fullMsPdfUrl = mock.mark_scheme_pdf_url
       ? resolveMockLink(
           mock.mark_scheme_pdf_url.startsWith('/') || /^https?:\/\//i.test(mock.mark_scheme_pdf_url)
@@ -4820,20 +4820,44 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
             : `/pdfs/mocks/${unitId}/${mock.mark_scheme_pdf_url}`,
         )
       : fullMsUrl;
+    const hasMs = Boolean(
+      (fullMsPdfUrl || fullMsUrl) &&
+        (mock.has_mark_scheme ||
+          mock.mark_scheme_url ||
+          mock.markscheme_url ||
+          mock.mark_scheme_pdf_url ||
+          (!rawPaperIsPdf &&
+            (unitId === 'weimar_nazi_germany' ||
+              unitId === 'russia_soviet_union' ||
+              unitId === 'maos_china' ||
+              unitId === 'eee' ||
+              unitId === 'anglo_saxon_norman' ||
+              unitId === 'richard_and_john' ||
+              unitId === 'henry_viii_ministers' ||
+              unitId === 'usa' ||
+              unitId === 'spain_new_world' ||
+              unitId === 'british_america' ||
+              unitId === 'american_west' ||
+              unitId === 'gcse_cold_war' ||
+              unitId === 'cold_war' ||
+              unitId === 'crime_punishment' ||
+              unitId === 'migrants_britain' ||
+              unitId === 'warfare_british_society' ||
+              String(unitId || '').startsWith('aqa_') ||
+              String(unitId || '').startsWith('ocr_') ||
+              unitId === 'edexcel_medicine'))),
+    );
     const paperPdfUrl = resolveMockLink(mock.paper_pdf_url || '');
     const modelAnswersPdfUrl = resolveMockLink(mock.model_answers_pdf_url || '');
     const isPdfPaper = /\.pdf(\?|$)/i.test(fullPaperUrl) && !paperPdfUrl;
-    const isPdfMs = /\.pdf(\?|$)/i.test(fullMsUrl) && fullMsUrl === fullMsPdfUrl;
+    const isPdfMs = /\.pdf(\?|$)/i.test(fullMsPdfUrl || fullMsUrl);
 
+    const qBookletCandidate = `/pdfs/mocks/${unitId}/${mock.id}_question_booklet.pdf`;
+    const sBookletCandidate = `/pdfs/mocks/${unitId}/${mock.id}_sources_booklet.pdf`;
     const hasSeparateBooklets =
-      unitId === 'weimar_nazi_germany' ||
-      unitId === 'usa' ||
-      unitId === 'edexcel_medicine' ||
-      unitId === 'crime_punishment' ||
-      unitId === 'migrants_britain' ||
-      unitId === 'warfare_british_society' ||
-      unitId === 'russia_soviet_union' ||
-      unitId === 'maos_china';
+      isVerifiedPdf(qBookletCandidate) && isVerifiedPdf(sBookletCandidate);
+    const qBookletUrl = hasSeparateBooklets ? resolvePdfUrl(qBookletCandidate) : '';
+    const sBookletUrl = hasSeparateBooklets ? resolvePdfUrl(sBookletCandidate) : '';
     const isRadarMock =
       mock.title.includes('Radar') ||
       mock.title.includes('Heat Map') ||
@@ -4889,21 +4913,16 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
               Exam Hall Saddle-Stitch Booklets:
             </div>
             <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 6px;">
-              <a href="/units/${unitId}/${mock.id}_question_booklet.html" target="_blank" style="text-align: center; text-decoration: none; background: #000000; color: #ffffff; border: 2px solid #000000; padding: 8px 6px; border-radius: 4px; font-size: 0.78rem; font-weight: 800; display: flex; align-items: center; justify-content: center; gap: 5px; transition: all 0.15s ease;" onmouseover="this.style.background='#27272a';" onmouseout="this.style.background='#000000';" title="Open 16-page saddle-stitch Question & Answer Booklet in new tab (Print-ready A4)">
+              <a href="${qBookletUrl}" target="_blank" rel="noopener" style="text-align: center; text-decoration: none; background: #000000; color: #ffffff; border: 2px solid #000000; padding: 8px 6px; border-radius: 4px; font-size: 0.78rem; font-weight: 800; display: flex; align-items: center; justify-content: center; gap: 5px; transition: all 0.15s ease;" onmouseover="this.style.background='#27272a';" onmouseout="this.style.background='#000000';" title="Open 16-page saddle-stitch Question & Answer Booklet PDF in new tab (Print-ready A4)">
                 <i class="fa-solid fa-file-lines" style="color: #60a5fa;"></i> 16p Question Booklet
               </a>
-              <a href="/units/${unitId}/${mock.id}_sources_booklet.html" target="_blank" style="text-align: center; text-decoration: none; background: #f8fafc; color: #0f172a; border: 2px solid #000000; padding: 8px 6px; border-radius: 4px; font-size: 0.78rem; font-weight: 800; display: flex; align-items: center; justify-content: center; gap: 5px; transition: all 0.15s ease;" onmouseover="this.style.background='#e2e8f0';" onmouseout="this.style.background='#f8fafc';" title="Open 4-page loose Sources/Interpretations Booklet in new tab (Print-ready A4)">
+              <a href="${sBookletUrl}" target="_blank" rel="noopener" style="text-align: center; text-decoration: none; background: #f8fafc; color: #0f172a; border: 2px solid #000000; padding: 8px 6px; border-radius: 4px; font-size: 0.78rem; font-weight: 800; display: flex; align-items: center; justify-content: center; gap: 5px; transition: all 0.15s ease;" onmouseover="this.style.background='#e2e8f0';" onmouseout="this.style.background='#f8fafc';" title="Open 4-page loose Sources/Interpretations Booklet PDF in new tab (Print-ready A4)">
                 <i class="fa-solid fa-book-open" style="color: #f59e0b;"></i> 4p Sources Insert
               </a>
             </div>
-            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 6px;">
-              <a href="${fullPaperUrl}" target="_blank" style="text-align: center; text-decoration: none; background: #ffffff; color: #000000; border: 1.5px solid #71717a; padding: 7px 6px; border-radius: 4px; font-size: 0.76rem; font-weight: 700; display: flex; align-items: center; justify-content: center; gap: 4px; transition: all 0.15s ease;" onmouseover="this.style.background='#f4f4f5';" onmouseout="this.style.background='#ffffff';" title="Open complete collated exam pack in new tab">
-                <i class="fa-solid fa-layer-group" style="color: #64748b;"></i> 20p Complete Pack
-              </a>
-              <a href="${fullPaperUrl}" target="_blank" style="text-align: center; text-decoration: none; background: #ffffff; color: #000000; border: 1.5px solid #71717a; padding: 7px 6px; border-radius: 4px; font-size: 0.76rem; font-weight: 700; display: flex; align-items: center; justify-content: center; gap: 4px; transition: all 0.15s ease;" onmouseover="this.style.background='#f4f4f5';" onmouseout="this.style.background='#ffffff';" title="Open interactive exam simulator with timer">
-                <i class="fa-solid fa-laptop"></i> Interactive
-              </a>
-            </div>
+            <a href="${paperPdfUrl || fullPaperUrl}" target="_blank" rel="noopener" style="text-align: center; text-decoration: none; background: #ffffff; color: #000000; border: 1.5px solid #71717a; padding: 7px 8px; border-radius: 4px; font-size: 0.76rem; font-weight: 700; display: flex; align-items: center; justify-content: center; gap: 5px; transition: all 0.15s ease;" onmouseover="this.style.background='#f4f4f5';" onmouseout="this.style.background='#ffffff';" title="Open complete collated exam pack PDF in new tab">
+              <i class="fa-solid fa-file-pdf" style="color: #dc2626;"></i> 20p Complete Pack (PDF)
+            </a>
           `
               : `
             <!-- Question Paper Actions: Interactive Simulator & Authentic A4 Paper -->

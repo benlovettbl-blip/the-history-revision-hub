@@ -1833,7 +1833,7 @@ function renderGovernanceTab(container) {
               Full-screen visual verification studio to audit authentic archival plates, image alt text, and captions.
             </p>
           </div>
-          <a href="/source_visual_verification_gallery.html" target="_blank" style="width: 100%; padding: 8px 12px; background: #0369a1; color: #ffffff; text-decoration: none; border-radius: 6px; font-size: 0.82rem; font-weight: 700; display: inline-flex; align-items: center; justify-content: center; gap: 6px; box-sizing: border-box;">
+          <a href="/museum/" target="_blank" rel="noopener" style="width: 100%; padding: 8px 12px; background: #0369a1; color: #ffffff; text-decoration: none; border-radius: 6px; font-size: 0.82rem; font-weight: 700; display: inline-flex; align-items: center; justify-content: center; gap: 6px; box-sizing: border-box;">
             <i class="fa-solid fa-arrow-up-right-from-square"></i> Launch Visual Studio
           </a>
         </div>

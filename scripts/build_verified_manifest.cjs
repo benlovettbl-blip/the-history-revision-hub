@@ -4,7 +4,7 @@ const path = require('path');
 function getPdfs(dir) {
   let res = [];
   fs.readdirSync(dir).forEach(f => {
-    if (f === 'past_papers' || f === 'cme_workbooks') return;
+    if (f === 'past_papers' || f === 'cme_workbooks' || (dir === 'public' && (f === 'units' || f === 'docs'))) return;
     const full = path.join(dir, f);
     if (fs.statSync(full).isDirectory()) {
       res = res.concat(getPdfs(full));
