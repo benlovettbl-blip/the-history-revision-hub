@@ -425,7 +425,7 @@ const CAROUSELS = [
   },
   {
     id: 'carousel_04_everything_free_on_historystep',
-    caption: `100% free UK History — built by a practising teacher to share freely. Zero student logins, zero ads, zero AI art. 🏛️\n\nEverything live right now at historystep.co.uk:\n• 84 complete courses (841 lessons) across KS1, KS2, KS3, GCSE (Edexcel, AQA, OCR) & IGCSE\n• British Studio read-aloud audio (32-voice cast), Calm Read & Easy Read page tints\n• 256 museum Praise Postcards — every card carries an exact-artwork Audio Tour QR\n• Free KS3 → GCSE Spiral Mastery Pathway Planner (shareable link + 1-page SLT/Ofsted print sheet)\n• 9 tactile History Escape Rooms + 86 Two-Voice Masterpiece Gallery stories\n• 100% Verified Museum Archives • Zero AI Art\n\nStart exploring free: https://historystep.co.uk\n\n#UKHistory #HistoryTeacher #GCSEHistory #KS3History #HomeEducationUK #HistoryStep`,
+    caption: `100% free UK History — built by a practising teacher to share freely. Zero student logins, zero ads, zero AI art. 🏛️\n\nEverything live right now at historystep.co.uk:\n• 84 complete courses (841 lessons) across KS1, KS2, KS3, GCSE (Edexcel, AQA, OCR) & IGCSE\n• British Studio read-aloud audio (32-voice cast), Calm Read & Easy Read page tints\n• 296 museum Praise Postcards — every card carries an exact-artwork Audio Tour QR\n• Free KS3 → GCSE Spiral Mastery Pathway Planner (shareable link + 1-page SLT/Ofsted print sheet)\n• 9 tactile History Escape Rooms + 101 Two-Voice Masterpiece Gallery stories\n• 100% Verified Museum Archives • Zero AI Art\n\nStart exploring free: https://historystep.co.uk\n\n#UKHistory #HistoryTeacher #GCSEHistory #KS3History #HomeEducationUK #HistoryStep`,
     slides: [
       {
         eyebrow: 'PINNED GUIDE • 100% FREE TO USE & SHARE',
@@ -477,8 +477,8 @@ const CAROUSELS = [
         ),
       },
       {
-        eyebrow: 'FREE FOR TEACHERS • 256/256 AUDIO QRs',
-        titleLines: ['256 Museum Praise Postcards', 'With Audio Tour QRs'],
+        eyebrow: 'FREE FOR TEACHERS • 296/296 AUDIO QRs',
+        titleLines: ['296 Museum Praise Postcards', 'With Audio Tour QRs'],
         titleSize: 47,
         titleStartY: 132,
         imagePanel: {
@@ -491,7 +491,7 @@ const CAROUSELS = [
         },
         bodyStartY: 926,
         bodyLines: wrapLines(
-          'Series I + 30 KS2, KS3 & GCSE packs ready to print on A4 card. Every postcard back links families straight to a 2-minute spoken story about that exact artwork.',
+          'Series I + 35 KS1–GCSE packs ready to print on A4 card. Every postcard back links families straight to a 2-minute spoken story about that exact artwork.',
           47,
         ),
       },
@@ -526,7 +526,7 @@ const CAROUSELS = [
       },
       {
         eyebrow: 'BUILT BY A PRACTISING UK TEACHER • FREE TO SHARE',
-        titleLines: ['86 Gallery Stories & 84', 'Free Courses Waiting'],
+        titleLines: ['101 Gallery Stories & 84', 'Free Courses Waiting'],
         titleSize: 49,
         titleStartY: 136,
         imagePanel: {
@@ -548,10 +548,10 @@ const CAROUSELS = [
   },
   {
     id: 'carousel_05_praise_postcards_free',
-    caption: `Swap plastic stickers for real museum praise postcards — 100% free for UK History teachers! 🏛️✉️\n\nHistoryStep Praise Postcards Studio now gives you 256 genuine Public Domain & CC0 museum artworks — and EVERY SINGLE CARD (256/256) carries its own exact-artwork spoken Audio Tour QR!\n• Series I (16 universal museum cards) + 30 KS2, KS3 & GCSE curriculum packs (Medicine, Weimar, Elizabeth, Ancient Egypt, Romans, Benin, WW2 & more)\n• Pure B&W backs with 6 tick-box praise habits, curator’s historical note & a dedicated QR code linking families to a 2-minute British Studio audio story about THAT exact artwork\n• 32-voice Studio cast with 0.85× / 1× / 1.15× playback speed — plus Postal (Royal Mail compliant) OR Hand-Delivery backs\n• Zero logins, zero tracking, zero student data — print A4 Landscape, Flip Short Edge\n• 100% Verified Museum Archives • Zero AI Art\n\nOpen the free Praise Postcards Studio: https://historystep.co.uk/postcards\n\n#UKHistory #HistoryTeacher #GCSEHistory #KS3History #KS2History #HistoryStep`,
+    caption: `Swap plastic stickers for real museum praise postcards — 100% free for UK History teachers! 🏛️✉️\n\nHistoryStep Praise Postcards Studio now gives you 296 genuine Public Domain & CC0 museum artworks — and EVERY SINGLE CARD (296/296) carries its own exact-artwork spoken Audio Tour QR!\n• Series I (16 universal museum cards) + 35 KS1, KS2, KS3 & GCSE curriculum packs (Medicine, Weimar, Elizabeth, Ancient Egypt, Romans, Benin, WW2 & more)\n• Pure B&W backs with 6 tick-box praise habits, curator’s historical note & a dedicated QR code linking families to a 2-minute British Studio audio story about THAT exact artwork\n• 32-voice Studio cast with 0.85× / 1× / 1.15× playback speed — plus Postal (Royal Mail compliant) OR Hand-Delivery backs\n• Zero logins, zero tracking, zero student data — print A4 Landscape, Flip Short Edge\n• 100% Verified Museum Archives • Zero AI Art\n\nOpen the free Praise Postcards Studio: https://historystep.co.uk/postcards\n\n#UKHistory #HistoryTeacher #GCSEHistory #KS3History #KS2History #HistoryStep`,
     slides: [
       {
-        eyebrow: 'FREE FOR UK HISTORY TEACHERS • 256 MUSEUM CARDS',
+        eyebrow: 'FREE FOR UK HISTORY TEACHERS • 296 MUSEUM CARDS',
         titleLines: ['Swap Plastic Stickers for', 'Real Museum Praise Postcards'],
         titleSize: 48,
         titleStartY: 132,
@@ -565,13 +565,13 @@ const CAROUSELS = [
         },
         bodyStartY: 926,
         bodyLines: wrapLines(
-          '256 free classroom praise postcards built from genuine museum plates — Series I (16 universal cards) plus 30 KS2, KS3 & GCSE curriculum packs.',
+          '296 free classroom praise postcards built from genuine museum plates — Series I (16 universal cards) plus 35 KS1, KS2, KS3 & GCSE curriculum packs.',
           47,
         ),
         showTrustPill: true,
       },
       {
-        eyebrow: '30 KS2, KS3 & GCSE CURRICULUM PACKS',
+        eyebrow: '35 KS1–GCSE CURRICULUM PACKS',
         titleLines: ['Match the Postcard to', 'the Exact Topic You Teach'],
         titleSize: 50,
         titleStartY: 132,
@@ -585,12 +585,12 @@ const CAROUSELS = [
         },
         bodyStartY: 926,
         bodyLines: wrapLines(
-          'Medicine Through Time, Weimar Germany, Elizabeth I, Ancient Egypt, Romans, Norman England, Benin, WW2 & 22 more — freshly framed post-QA plates.',
+          'Medicine Through Time, Weimar Germany, Elizabeth I, Ancient Egypt, Romans, Norman England, Benin, WW2 & 27 more — freshly framed post-QA plates.',
           47,
         ),
       },
       {
-        eyebrow: 'NEW • 256/256 EXACT-ARTWORK AUDIO QRs',
+        eyebrow: 'NEW • 296/296 EXACT-ARTWORK AUDIO QRs',
         titleLines: ['Scan Any Card for a 2-Min', 'Spoken Curator Tour'],
         titleSize: 48,
         titleStartY: 132,
@@ -630,7 +630,7 @@ const CAROUSELS = [
       },
       {
         eyebrow: '100% FREE FOREVER • ZERO AI ART',
-        titleLines: ['256 Museum Postcards', 'Ready for Next Term'],
+        titleLines: ['296 Museum Postcards', 'Ready for Next Term'],
         titleSize: 49,
         titleStartY: 136,
         imagePanel: {
@@ -755,7 +755,7 @@ const CAROUSELS = [
   },
   {
     id: 'carousel_07_escape_rooms_and_gallery_free',
-    caption: `Two genuinely free classroom showstoppers — zero logins, zero ads, 100% verified museum archives! 🔎🎨\n\n1. 9 Tactile History Escape Rooms (KS2, KS3 & GCSE)\nSolve real primary-source ciphers, archaeology clues & timed lockboxes across Must Farm, Vindolanda, Tutankhamun, Domesday, Fotheringhay, Medicine Quacks, Weimar, WW2 Home Front & the American West.\n\n2. 86 Two-Voice Masterpiece Gallery Stories\nBBC-style British Studio narration zooming deep inside Holbein, Hogarth, David, Sargent, the Bayeux Tapestry, Armada Portrait, Magna Carta & more — paired with printable 1-page A4 Study Mats.\n\n100% Verified Museum Archives • Zero AI Art.\n\nPlay Escape Rooms free: https://historystep.co.uk/escape-rooms/\nListen to The Gallery free: https://historystep.co.uk/?view=masterpiece\n\n#HistoryTeacher #KS2History #KS3History #GCSEHistory #ArtHistory #HistoryStep`,
+    caption: `Two genuinely free classroom showstoppers — zero logins, zero ads, 100% verified museum archives! 🔎🎨\n\n1. 9 Tactile History Escape Rooms (KS2, KS3 & GCSE)\nSolve real primary-source ciphers, archaeology clues & timed lockboxes across Must Farm, Vindolanda, Tutankhamun, Domesday, Fotheringhay, Medicine Quacks, Weimar, WW2 Home Front & the American West.\n\n2. 101 Two-Voice Masterpiece Gallery Stories\nBBC-style British Studio narration zooming deep inside Holbein, Hogarth, David, Sargent, the Bayeux Tapestry, Armada Portrait, Magna Carta & more — paired with printable 1-page A4 Study Mats.\n\n100% Verified Museum Archives • Zero AI Art.\n\nPlay Escape Rooms free: https://historystep.co.uk/escape-rooms/\nListen to The Gallery free: https://historystep.co.uk/?view=masterpiece\n\n#HistoryTeacher #KS2History #KS3History #GCSEHistory #ArtHistory #HistoryStep`,
     slides: [
       {
         eyebrow: '9 FREE INTERACTIVE MISSIONS • KS2, KS3 & GCSE',
@@ -797,8 +797,8 @@ const CAROUSELS = [
         ),
       },
       {
-        eyebrow: '86 TWO-VOICE AUDIO STORIES • 66 UNITS MAPPED',
-        titleLines: ['The Masterpiece Gallery:', 'Zoom Into 86 Artworks'],
+        eyebrow: '101 TWO-VOICE AUDIO STORIES • 84 UNITS MAPPED',
+        titleLines: ['The Masterpiece Gallery:', 'Zoom Into 101 Artworks'],
         titleSize: 49,
         titleStartY: 132,
         imagePanel: {
@@ -811,7 +811,7 @@ const CAROUSELS = [
         },
         bodyStartY: 926,
         bodyLines: wrapLines(
-          '86 Two-Voice British Studio documentaries guiding students inch by inch through Hogarth, Holbein, Sargent, David, Bayeux, Magna Carta & more.',
+          '101 Two-Voice British Studio documentaries guiding students inch by inch through Hogarth, Holbein, Sargent, David, Bayeux, Magna Carta & more.',
           47,
         ),
       },

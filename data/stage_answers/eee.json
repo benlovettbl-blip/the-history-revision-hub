@@ -1,0 +1,2842 @@
+{
+  "unit_id": "eee",
+  "plain_english_verified": true,
+  "lessons": {
+    "lesson_1_1": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Income vs debt",
+            "bullet": "£300,000 debt from Mary I’s wars and coin debasement → exceeded £286,000 annual Crown income"
+          },
+          {
+            "hint": "Foreign interest rates",
+            "bullet": "Royal treasurers borrowed abroad in Antwerp at 14% interest → drained scarce Crown revenue"
+          },
+          {
+            "hint": "Trusted chief adviser",
+            "bullet": "Appointed Sir William Cecil on accession day → secured immediate financial grip and statecraft"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Parliamentary consent",
+            "bullet": "Raising extraordinary taxes required Parliament → risked unwelcome demands over marriage and religion"
+          },
+          {
+            "hint": "Weak coastal defence",
+            "bullet": "Empty treasury left England unable to fund armies → exposed southern coasts to French invasion"
+          },
+          {
+            "hint": "Debased Tudor coinage",
+            "bullet": "Previous Tudor coin debasement cut silver content → drove inflation and weakened foreign credit"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CROWN DEBT",
+            "stem": "Elizabeth I inherited a Crown debt of ____________ while ordinary royal income stood at barely ____________."
+          },
+          {
+            "badge": "FOREIGN INTEREST",
+            "stem": "Borrowing money on the Antwerp Exchange in ____________ at steep ____________ interest drained scarce royal funds."
+          },
+          {
+            "badge": "WEAK DEFENCES",
+            "stem": "Severe financial weakness left the English Crown unable to fund ____________ or defend southern coasts from ____________."
+          }
+        ],
+        "watch_out": "Ordinary Crown income was £286,000 while inherited debt hit £300,000—do not confuse the two figures in exam answers.",
+        "prose_hash": "36af7662ff",
+        "prose_fp": "df731977",
+        "question_hash": "7fc607630a"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Streamlined council",
+            "bullet": "19-man Privy Council met almost daily → directed finance, diplomacy, defence, and statute enforcement"
+          },
+          {
+            "hint": "Balancing court rivals",
+            "bullet": "Played off rival councillors such as Cecil and Dudley → prevented any faction monopolising power"
+          },
+          {
+            "hint": "Crown rewards",
+            "bullet": "Granted offices, Crown land leases, and commercial monopolies → bound ambitious nobles to loyalty"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Lack of army",
+            "bullet": "No standing army or salaried police existed → Elizabeth relied on noble consent to govern"
+          },
+          {
+            "hint": "Protecting royal power",
+            "bullet": "Kept sole power to grant or withdraw patronage → preserved royal prerogative without spending cash"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "COURT RIVALRIES",
+            "stem": "By carefully balancing rival court councillors such as ____________ and ____________, Elizabeth prevented one group dominating policy."
+          },
+          {
+            "badge": "PATRONAGE REWARDS",
+            "stem": "Elizabeth bound ambitious nobles to the Crown by granting ____________, Crown land leases, and trade ____________."
+          },
+          {
+            "badge": "PRIVY COUNCIL",
+            "stem": "Without a standing army, managing the compact 19-man ____________ at Whitehall helped Elizabeth keep firm royal ____________."
+          }
+        ],
+        "watch_out": "Monopolies rewarded courtiers at zero cost to the Treasury by letting holders control trade in one commodity rather than paying salaries.",
+        "prose_hash": "868398be89",
+        "prose_fp": "7d56c448",
+        "question_hash": "605c6b430e"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "b79a9a3dec",
+        "question_hash": "e417e98839",
+        "passage": [
+          {
+            "hint": "Female rule doubts",
+            "bullet": "John Knox’s 1558 attack echoed male doubts that a woman could command armies or govern firmly"
+          },
+          {
+            "hint": "Papal illegitimacy claim",
+            "bullet": "The Pope never annulled Henry VIII’s first marriage → Catholic Europe saw Anne Boleyn’s daughter as illegitimate"
+          },
+          {
+            "hint": "1536 Succession Act",
+            "bullet": "Henry VIII’s 1536 law declared Elizabeth illegitimate → lingered despite his 1544 act restoring her claim"
+          },
+          {
+            "hint": "Pressure to marry",
+            "bullet": "Anxious MPs begged the unmarried Virgin Queen for a Protestant heir → feared sudden illness and civil war"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Suitors dilemma",
+            "bullet": "Marrying a foreign prince risked foreign control, while choosing an English noble sparked court jealousy"
+          },
+          {
+            "hint": "Rival Catholic claimant",
+            "bullet": "Mary, Queen of Scots held a legitimate Catholic Tudor claim → offered rebels an alternative monarch"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "GENDER PREJUDICE",
+            "stem": "In 1558, Scottish Protestant preacher ____________ published a fierce attack doubting that a ____________ could rule firmly."
+          },
+          {
+            "badge": "ROYAL BIRTH",
+            "stem": "Because the Pope never annulled Henry VIII’s first marriage, devout ____________ regarded Anne Boleyn’s daughter as ____________."
+          },
+          {
+            "badge": "SUCCESSION FEARS",
+            "stem": "Remaining unmarried as the ____________ alarmed anxious MPs who feared Elizabeth’s sudden death could spark ____________."
+          }
+        ],
+        "watch_out": "Henry VIII’s 1544 law restored Elizabeth to the throne’s line, yet many devout Catholics still rejected her claim after Rome refused an annulment.",
+        "prose_fp": "76f711b4"
+      },
+      {
+        "stage": 4,
+        "prose_hash": "00f301b59e",
+        "question_hash": "ce5b26ad97",
+        "passage": [
+          {
+            "hint": "County defence leaders",
+            "bullet": "Noble Lords Lieutenant took charge of county defence from 1559 → mustered and trained local militias"
+          },
+          {
+            "hint": "Unpaid county magistrates",
+            "bullet": "Gentry Justices of the Peace ran county courts and parish poor relief → kept daily order without salaries"
+          },
+          {
+            "hint": "Occasional royal assembly",
+            "bullet": "Elizabeth summoned Parliament only for new laws or war taxes → barred MPs from debating marriage or religion"
+          },
+          {
+            "hint": "Taxation consent power",
+            "bullet": "Extraordinary taxation required parliamentary consent by ancient custom → gave the Commons real financial leverage"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Unpaid state service",
+            "bullet": "Crown lacked funds for paid regional civil servants → relied on gentry status-seeking to govern"
+          },
+          {
+            "hint": "Infrequent summons",
+            "bullet": "Summoned Parliament only thirteen times in forty-five years → shielded marriage, religion, and foreign policy"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "LOCAL DEFENCE",
+            "stem": "Without a standing army, Elizabeth relied on noble ____________ to raise and train county ____________ when danger threatened."
+          },
+          {
+            "badge": "UNPAID MAGISTRATES",
+            "stem": "Across English shires, unpaid local gentry serving as ____________ ran county courts and parish ____________."
+          },
+          {
+            "badge": "TAXATION CONSENT",
+            "stem": "Although Elizabeth barred MPs from debating ____________, needing their approval for ____________ gave the Commons real leverage."
+          }
+        ],
+        "watch_out": "Parliament did not meet permanently in Tudor England—Elizabeth summoned it only thirteen times in forty-five years, chiefly when she needed emergency war taxes.",
+        "prose_fp": "7c53a318"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Lost Channel port",
+            "bullet": "Lost Calais to France in January 1558 → stripped England’s continental foothold and exposed southern coasts"
+          },
+          {
+            "hint": "Scottish border garrison",
+            "bullet": "French troops backed Mary of Guise in Scotland under the Auld Alliance → threatened northern invasion"
+          },
+          {
+            "hint": "Rival royal arms",
+            "bullet": "Mary Stuart married Dauphin Francis and added England’s royal arms → asserted Catholic claim to Elizabeth’s crown"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Two-front military risk",
+            "bullet": "Empty treasury and no standing army → left England unable to fight France on two fronts"
+          },
+          {
+            "hint": "Franco-Spanish peace",
+            "bullet": "1559 peace between France and Spain → raised fears of a combined Catholic crusade against England"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CHANNEL EXPOSURE",
+            "stem": "Surrendering England’s last French port at ____________ in January 1558 humiliated Tudor pride and exposed ____________ coasts."
+          },
+          {
+            "badge": "NORTHERN BORDER",
+            "stem": "Through Scotland’s old military ____________ with France, seasoned French troops under ____________ threatened England’s northern border."
+          },
+          {
+            "badge": "FRENCH ENCIRCLEMENT",
+            "stem": "Married to the French Dauphin Francis, ____________ sharpened Catholic danger when she displayed the ____________ royal arms."
+          }
+        ],
+        "watch_out": "Spain was not England’s main enemy in 1558—Philip II had been Mary I’s husband, whereas France and French-backed Scotland posed the immediate threat.",
+        "prose_hash": "b57f79921f",
+        "prose_fp": "79b36833",
+        "question_hash": "b1ce80950d"
+      }
+    ],
+    "lesson_1_2": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Regional divide",
+            "bullet": "Catholic northern earls and gentry stayed loyal to Rome, while London and the South-East backed reform"
+          },
+          {
+            "hint": "Returning exiles",
+            "bullet": "Calvinist exiles returned from Geneva after Queen Mary I’s reign → demanded a Church stripped of Catholic ritual"
+          },
+          {
+            "hint": "House of Lords",
+            "bullet": "Surviving Catholic bishops appointed by Queen Mary I sat in the Lords → blocked Protestant laws, risking civil war"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Crown finances",
+            "bullet": "£300,000 Crown debt → Elizabeth could not afford to fight a domestic religious rebellion"
+          },
+          {
+            "hint": "Foreign powers",
+            "bullet": "Catholic France and Scotland → harsh anti-Catholic persecution risked foreign invasion"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "REGIONAL DIVIDE",
+            "stem": "While conservative earls and gentry in ____________ stayed loyal to ____________, south-eastern towns welcomed Protestant reform."
+          },
+          {
+            "badge": "OPPOSING EXTREMES",
+            "stem": "Returning Protestant exiles from ____________ pressed for radical change, while surviving ____________ bishops opposed reform in the Lords."
+          },
+          {
+            "badge": "CROWN PRESSURES",
+            "stem": "Facing £300,000 in Crown ____________ inherited in 1558, provoking a religious war at home risked ____________ invasion."
+          }
+        ],
+        "watch_out": "Protestant exiles who fled Queen Mary I’s burnings returned as strict Calvinists—do not confuse them with English Catholics.",
+        "prose_hash": "cbad789a2f",
+        "question_hash": "8c4e1b17e9",
+        "prose_fp": "d9088c8e"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Break with Rome",
+            "bullet": "Act of Supremacy ended papal authority → restored royal control over the English Church"
+          },
+          {
+            "hint": "Why 'Governor'",
+            "bullet": "Chose the title 'Supreme Governor' rather than 'Supreme Head' → calmed Catholic and male doubts"
+          },
+          {
+            "hint": "Oath & clergy",
+            "bullet": "Mandatory Oath of Supremacy → all but one surviving Catholic bishop lost posts, yet around 8,000 parish priests conformed"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Gender prejudices",
+            "bullet": "Tudor belief in the Great Chain of Being → contemporaries doubted a woman claiming spiritual headship"
+          },
+          {
+            "hint": "Henry VIII precedent",
+            "bullet": "Avoided repeating Henry VIII’s provocative title 'Supreme Head' → lowered the risk of Catholic revolt"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAREFUL WORDING",
+            "stem": "Queen Elizabeth styled herself ____________ of the Church rather than Henry VIII’s provocative title of ____________."
+          },
+          {
+            "badge": "CLERICAL OATHS",
+            "stem": "Requiring officials and clergy to swear the ____________ led all but one surviving bishop to refuse, yet around 8,000 ____________ conformed."
+          },
+          {
+            "badge": "TUDOR ATTITUDES",
+            "stem": "Given widespread sixteenth-century doubts over ____________, this softer title calmed moderate Catholics and lowered the risk of ____________."
+          }
+        ],
+        "watch_out": "Ordinary laypeople did not swear the Oath of Supremacy—only clergy, judges, and royal officials.",
+        "prose_hash": "ef92f22134",
+        "question_hash": "18271c3197",
+        "prose_fp": "8ef0c0b0"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Church attendance",
+            "bullet": "English Book of Common Prayer made compulsory → recusants fined twelve pence per missed Sunday"
+          },
+          {
+            "hint": "Communion wording",
+            "bullet": "Blended 1549 and 1552 communion sentences → allowed both real-presence and memorial beliefs"
+          },
+          {
+            "hint": "Visual appearance",
+            "bullet": "Church rules kept traditional robes and ornaments → reassured traditional rural parishes"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Recusancy fine",
+            "bullet": "Twelve-pence fine hit ordinary labourers hard → wealthy Catholic gentry could afford to pay it quietly"
+          },
+          {
+            "hint": "Puritan reaction",
+            "bullet": "Retaining traditional vestments and ornaments → later provoked the 1560s Puritan Vestments Controversy"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PARISH ATTENDANCE",
+            "stem": "Under the 1559 Act of Uniformity, anyone skipping Sunday church was fined ____________ as a Catholic ____________."
+          },
+          {
+            "badge": "SHARED WORDING",
+            "stem": "Combining the 1549 and 1552 communion sentences allowed traditionalists and ____________ to read the bread and ____________ differently."
+          },
+          {
+            "badge": "CHURCH ROBES",
+            "stem": "Keeping traditional church robes and ornaments under the 1559 ____________ reassured country parishes, though it later angered ____________."
+          }
+        ],
+        "watch_out": "Recusants were Catholics who stayed away from Church of England services—not violent plotters.",
+        "prose_hash": "23a08d08c7",
+        "question_hash": "ac96794431",
+        "prose_fp": "b23cff4d"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Pulpit & Bible",
+            "bullet": "Ministers preached the Queen’s Church rule four times a year + every church displayed an English Bible"
+          },
+          {
+            "hint": "Banned practices",
+            "bullet": "Outlawed Catholic pilgrimages, 'feigned' miracles, shrine processions, and candles before statues"
+          },
+          {
+            "hint": "Retained traditions",
+            "bullet": "Permitted hymns, kneeling at prayer, and clerical marriage approved by a bishop and two JPs"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Rural illiteracy",
+            "bullet": "Most Tudor villagers could not read → controlling preaching and parish visuals shaped everyday belief"
+          },
+          {
+            "hint": "William Cecil",
+            "bullet": "Issued by Protestant Secretary William Cecil → steadily steered local parish worship towards reform"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PARISH REFORM",
+            "stem": "Instructing every parish church to display an ____________ and condemn ____________ pushed local worship steadily towards reform."
+          },
+          {
+            "badge": "TRADITION & CHANGE",
+            "stem": "Although Cecil’s 57 Royal Injunctions outlawed Catholic ____________ and shrine candles, they still kept ____________ and kneeling."
+          },
+          {
+            "badge": "RURAL PARISHES",
+            "stem": "Because most Tudor villagers could not ____________, controlling parish preaching and church ____________ shaped everyday belief."
+          }
+        ],
+        "watch_out": "The 57 Royal Injunctions were practical royal instructions issued by Cecil—not a third Act of Parliament.",
+        "prose_hash": "dce5d7b763",
+        "question_hash": "d486d3d09e",
+        "prose_fp": "1303573b"
+      },
+      {
+        "stage": 5,
+        "prose_hash": "014b85e2d8",
+        "question_hash": "86847027d2",
+        "passage": [
+          {
+            "hint": "Nationwide 1559 visitations",
+            "bullet": "125 royal commissioners toured England and Wales in 1559 → administered the Oath of Supremacy across parishes"
+          },
+          {
+            "hint": "Peaceful clerical start",
+            "bullet": "Only around 400 parish clergy resigned or lost posts nationwide → gave the new Church a stable launch"
+          },
+          {
+            "hint": "Local church courts",
+            "bullet": "Bishops’ church courts prosecuted slander, heresy, and sabbath-breaking → policed everyday village morality and behaviour"
+          },
+          {
+            "hint": "Obedience from pulpits",
+            "bullet": "Parish priests read set sermons from The Book of Homilies every Sunday → preached loyalty to the Queen"
+          }
+        ],
+        "context": [
+          {
+            "hint": "No police or army",
+            "bullet": "Tudor England lacked a police force or standing army → parish pulpits were the Crown’s main mouthpiece"
+          },
+          {
+            "hint": "Northern survival",
+            "bullet": "Cautious early enforcement avoided revolt in 1559 → allowed Catholic sympathy to survive in the North"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "ROYAL VISITATIONS",
+            "stem": "In 1559, 125 royal commissioners inspected parishes across England and Wales to administer the ____________ and check ____________."
+          },
+          {
+            "badge": "CHURCH COURTS",
+            "stem": "Beyond Sunday worship, bishops’ church courts kept village order by prosecuting ____________, heresy, and ____________."
+          },
+          {
+            "badge": "PULPIT OBEDIENCE",
+            "stem": "Reading set sermons from The Book of ____________ every Sunday preached loyalty to Elizabeth because England lacked a ____________."
+          }
+        ],
+        "watch_out": "Visitations were not friendly parish visits—they were official royal inspections that checked parish oaths, church interiors, and collection of the one-shilling recusancy fine.",
+        "prose_fp": "dd2580a1"
+      }
+    ],
+    "lesson_1_3": [
+      {
+        "stage": 1,
+        "prose_hash": "89a8c6fd73",
+        "question_hash": "2ca8c234ec",
+        "passage": [
+          {
+            "hint": "Geneva reform ideals",
+            "bullet": "Puritans shaped by Calvinist Geneva → attacked crucifixes, statues, and ornate robes as ungodly Catholic idols"
+          },
+          {
+            "hint": "Royal Chapel crucifix",
+            "bullet": "Puritan bishops threatened to resign over Elizabeth’s silver crucifix → forced her into a quiet tactical retreat"
+          },
+          {
+            "hint": "Limited rural backing",
+            "bullet": "Elizabeth lacked trained Protestant bishops yet kept parish ceremonies → countryside barely backed radical Puritan change"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Shortage of bishops",
+            "bullet": "Depriving Queen Mary I’s Catholic bishops left Elizabeth short of trained Protestant replacements → could not afford resignations"
+          },
+          {
+            "hint": "Rural Catholic backlash",
+            "bullet": "Stripping rural churches of all traditional crosses risked driving conservative Catholics into open rebellion"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CHAPEL STANDOFF",
+            "stem": "Shaped by Calvinist Geneva, zealous ____________ condemned carved statues and ____________ as ungodly Catholic idols."
+          },
+          {
+            "badge": "BISHOP SHORTAGE",
+            "stem": "When newly appointed Puritan bishops threatened to ____________, Elizabeth quietly removed her ____________ from the Royal Chapel."
+          },
+          {
+            "badge": "RURAL LIMITS",
+            "stem": "Outside London and university towns, the wider English ____________ gave little backing to radical ____________ reform."
+          }
+        ],
+        "watch_out": "Puritans pushed for stricter reform inside the Church, forcing Elizabeth to remove her chapel crucifix while keeping traditional parish ceremonies.",
+        "prose_fp": "f0854bbb"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Disputed priestly garments",
+            "bullet": "Puritan clergy refused the white linen surplice and square cap → condemned vestments as popish"
+          },
+          {
+            "hint": "Strict dress rulebook",
+            "bullet": "Archbishop Matthew Parker issued his 1566 Book of Advertisements → enforced strict church dress rules"
+          },
+          {
+            "hint": "London clergy suspensions",
+            "bullet": "Summoned 110 London ministers and deprived 37 refusers of livings → broke organised Puritan defiance"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Lack of alternative",
+            "bullet": "Puritans lacked noble leadership or another Protestant heir → could not plot to depose Elizabeth"
+          },
+          {
+            "hint": "Keeping parish pulpits",
+            "bullet": "Most Puritan ministers grudgingly wore the surplice → preferred keeping parish pulpits to preach scripture"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DRESS CONTROVERSY",
+            "stem": "Condemning the white linen ____________ and square cap as popish rags, Puritan ministers defied royal ____________."
+          },
+          {
+            "badge": "PARKER’S CRACKDOWN",
+            "stem": "Using his 1566 Book of ____________ and Lambeth Palace inspection, Archbishop Parker deprived ____________ defiant London ministers."
+          },
+          {
+            "badge": "LIMITED THREAT",
+            "stem": "Most Puritan clergy backed down rather than lose their ____________ because they had no alternative Protestant ____________."
+          }
+        ],
+        "watch_out": "Puritans opposed the settlement’s ceremony from within Protestantism, yet they never plotted to assassinate Elizabeth because her heir was Catholic Mary Stuart.",
+        "prose_hash": "c8ecf54a76",
+        "prose_fp": "647c033c",
+        "question_hash": "3b9e288836"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "3ff1b0b960",
+        "question_hash": "871dab6a13",
+        "passage": [
+          {
+            "hint": "Outward Church papists",
+            "bullet": "Most Catholics attended Sunday parish services to avoid shilling fines → heard Latin Mass privately at home"
+          },
+          {
+            "hint": "Lax northern enforcement",
+            "bullet": "Catholic nobles across northern England ignored recusancy fines → resolute families later built hidden priest holes"
+          },
+          {
+            "hint": "Elizabeth’s cautious tolerance",
+            "bullet": "Elizabeth refused to make ‘windows into men’s souls’ → tolerated quiet private belief while subjects obeyed the law"
+          },
+          {
+            "hint": "Slow papal hardening",
+            "bullet": "Rome stayed cautious at first → Pope Pius V hardened Counter-Reformation policy only from 1566 onward"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Waiting out Elizabeth",
+            "bullet": "Many older Catholics conformed quietly expecting unmarried Elizabeth to wed a Catholic or die young"
+          },
+          {
+            "hint": "Spanish strategic caution",
+            "bullet": "Spain initially opposed papal action against Elizabeth → wanted to block French control via Mary Stuart"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CHURCH PAPISTS",
+            "stem": "To avoid paying the ____________ fine, most English Catholics attended Sunday services while hearing ____________ privately."
+          },
+          {
+            "badge": "QUIET TOLERANCE",
+            "stem": "Declaring she would not make ____________, Elizabeth tolerated quiet Catholics so long as they obeyed royal ____________."
+          },
+          {
+            "badge": "PAPAL HARDENING",
+            "stem": "Domestic calm cracked after 1566 when ____________ hardened Rome’s policy and forbade English Catholics from attending ____________."
+          }
+        ],
+        "watch_out": "Do not confuse Church papists with recusants—Church papists attended Church of England services outwardly to avoid fines, whereas recusants refused to attend at all.",
+        "prose_fp": "aca69d4d"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Divided French rival",
+            "bullet": "1562 aid to French Huguenots failed at Le Havre → civil war kept France divided"
+          },
+          {
+            "hint": "10,000 Spanish veterans",
+            "bullet": "Philip II sent the Duke of Alba with 10,000 Spanish veterans in 1567 → menaced Channel"
+          },
+          {
+            "hint": "Anti-Protestant tribunal",
+            "bullet": "Alba’s brutal Council of Troubles executed thousands of Dutch Protestants → stoked fears of crusade"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Thames estuary proximity",
+            "bullet": "Dutch ports lay directly opposite the Thames estuary → ideal embarkation base for invading England"
+          },
+          {
+            "hint": "Flemish cloth market",
+            "bullet": "Spanish military grip over Antwerp threatened England’s main export market for woollen cloth"
+          },
+          {
+            "hint": "Protestant refugee wave",
+            "bullet": "Protestant Dutch refugees fled to English ports → heightened religious tension with Catholic Spain"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CHANNEL DANGER",
+            "stem": "Stationing 10,000 veteran Spanish troops under the ____________ just across the Channel alarmed Elizabeth’s ____________."
+          },
+          {
+            "badge": "DUTCH CRACKDOWN",
+            "stem": "Alba’s brutal campaign against ____________ Protestants in 1567 raised English fears of a Catholic ____________ across the sea."
+          },
+          {
+            "badge": "FRENCH CIVIL WAR",
+            "stem": "While religious civil war after 1562 kept ____________ divided, Spanish soldiers in ____________ posed an immediate danger."
+          }
+        ],
+        "watch_out": "Elizabeth aided French Huguenots in 1562 mainly hoping to recover Calais rather than fighting an ideological Protestant crusade across Europe.",
+        "prose_hash": "364869ff93",
+        "prose_fp": "24a975da",
+        "question_hash": "a9f41d4d51"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Storm-bound treasure ships",
+            "bullet": "Spanish ships carrying £85,000 of Genoese gold sheltered in English ports → bound for Alba’s army"
+          },
+          {
+            "hint": "Legal ownership claim",
+            "bullet": "Elizabeth claimed Italian bankers still owned the gold → transferred the loan to weaken Alba"
+          },
+          {
+            "hint": "Retaliatory trade halt",
+            "bullet": "Alba seized English merchant ships and imposed an Antwerp embargo → halted London cloth exports"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Starving Spanish soldiers",
+            "bullet": "Starving Alba of Spanish gold delayed troop pay → forced harsh Dutch taxes that fuelled rebellion"
+          },
+          {
+            "hint": "English merchant anger",
+            "bullet": "Halted Antwerp cloth trade hurt English merchants and northern nobles → fed 1569 plotters’ grievances"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "SEIZING THE GOLD",
+            "stem": "When Spanish ships carrying ____________ in Genoese gold sheltered in Plymouth and Southampton, Elizabeth seized the ____________."
+          },
+          {
+            "badge": "LEGAL EXCUSE",
+            "stem": "Learning the treasure still belonged to ____________ bankers, Cecil and Elizabeth took the loan to weaken ____________."
+          },
+          {
+            "badge": "ANTWERP EMBARGO",
+            "stem": "Outraged by losing Alba’s army pay, Spain seized English ships and imposed an ____________ that halted ____________ exports."
+          }
+        ],
+        "watch_out": "The £85,000 in gold belonged legally to Genoese bankers until reaching Antwerp, so Elizabeth technically borrowed rather than stole Spanish money.",
+        "prose_hash": "0b0e40d70a",
+        "prose_fp": "41fde48f",
+        "question_hash": "0e061e386f"
+      }
+    ],
+    "lesson_1_4": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Legitimate Tudor descent",
+            "bullet": "Granddaughter of Henry VIII’s sister Margaret Tudor → gave Mary an undisputed, legitimate royal bloodline"
+          },
+          {
+            "hint": "Infant male heir",
+            "bullet": "Birth of Prince James VI in June 1566 → strengthened her dynastic appeal over childless Elizabeth"
+          },
+          {
+            "hint": "Catholic focal point",
+            "bullet": "Arrival in Cumbria in May 1568 → created a living magnet for English Catholic plotters"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Catholic succession view",
+            "bullet": "Devout Catholics viewed Elizabeth as illegitimate → saw Mary as England’s rightful reigning Queen"
+          },
+          {
+            "hint": "French noble backing",
+            "bullet": "Mary’s powerful French Catholic Guise relatives → raised fears of foreign backing for her claim"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TUDOR DESCENT",
+            "stem": "Descended from Henry VIII’s elder sister ____________, Catholic Mary Stuart held a strong Tudor claim to the ____________."
+          },
+          {
+            "badge": "SON AND HEIR",
+            "stem": "Unlike childless Elizabeth, giving birth to ____________ in 1566 strengthened Mary’s dynastic appeal among Catholic ____________."
+          },
+          {
+            "badge": "REBEL MAGNET",
+            "stem": "Landing in Cumbria in May 1568 turned Mary into a dangerous rallying figure for ____________ inside ____________."
+          }
+        ],
+        "watch_out": "Mary Stuart was Elizabeth’s first cousin once removed through Margaret Tudor—never write that they were sisters or half-sisters.",
+        "prose_hash": "58fb029017",
+        "prose_fp": "1db330b3",
+        "question_hash": "1b93cd843d"
+      },
+      {
+        "stage": 2,
+        "prose_hash": "b5c9dab597",
+        "question_hash": "e5dde97100",
+        "passage": [
+          {
+            "hint": "Darnley murder scandal",
+            "bullet": "Mary married Lord Darnley in 1565, then his 1567 murder → shocked Scotland and wrecked her authority"
+          },
+          {
+            "hint": "Marriage to Bothwell",
+            "bullet": "Mary wed chief murder suspect the Earl of Bothwell three months later → outraged Scottish Protestant nobles"
+          },
+          {
+            "hint": "Noble revolt 1567",
+            "bullet": "Scottish Protestant lords raised an army as Mary’s troops deserted → forced her surrender in June 1567"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Calvinist Kirk hostility",
+            "bullet": "Scotland’s Calvinist Kirk already distrusted Catholic Mary → moral scandal united lords against her"
+          },
+          {
+            "hint": "Lost foreign sympathy",
+            "bullet": "Shock across Catholic courts in France and Spain → left Mary isolated without foreign rescue"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DARNLEY’S MURDER",
+            "stem": "Mary’s troubled 1565 marriage to ____________ ended in scandal when he was murdered in suspicious circumstances in ____________."
+          },
+          {
+            "badge": "BOTHWELL MARRIAGE",
+            "stem": "Scottish shock turned to fury three months later when Mary married chief murder suspect the ____________."
+          },
+          {
+            "badge": "NOBLE REBELLION",
+            "stem": "Convinced Mary helped kill her husband, Protestant Scottish nobles raised an ____________ and forced her surrender in ____________."
+          }
+        ],
+        "watch_out": "Darnley’s 1567 murder and Mary’s quick marriage to Bothwell turned Protestant Scottish nobles against her and triggered her downfall.",
+        "prose_fp": "e032425e"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "d54d99464d",
+        "question_hash": "0f2fe910e3",
+        "passage": [
+          {
+            "hint": "Forced 1567 abdication",
+            "bullet": "Protestant rebels forced Mary to abdicate in July 1567 → crowned infant James under a Protestant Regent"
+          },
+          {
+            "hint": "Langside defeat 1568",
+            "bullet": "Mary escaped in May 1568, lost at Langside near Glasgow → fled south into England seeking help"
+          },
+          {
+            "hint": "Elizabeth’s royal trap",
+            "bullet": "Restoring, freeing, executing, or holding an anointed Catholic queen → handed Elizabeth an impossible four-way dilemma"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Anointed monarch precedent",
+            "bullet": "Executing or helping rebels depose an anointed monarch → set a dangerous precedent against Elizabeth"
+          },
+          {
+            "hint": "Friendly Protestant regency",
+            "bullet": "Regent Moray kept Scotland safely Protestant and pro-English → restoring Catholic Mary endangered England’s border"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "SCOTTISH ABDICATION",
+            "stem": "Forced by rebels to abdicate in July 1567, Mary lost her throne to her infant son ____________."
+          },
+          {
+            "badge": "FLIGHT TO ENGLAND",
+            "stem": "After escaping captivity in May 1568, Mary lost the Battle of ____________ and fled south into ____________."
+          },
+          {
+            "badge": "FOUR-WAY TRAP",
+            "stem": "Keeping Mary in England invited Catholic ____________, while helping restore her would wreck England’s alliance with ____________."
+          }
+        ],
+        "watch_out": "Mary did not choose English exile calmly—defeated at Langside in May 1568, she fled south and trapped Elizabeth in a four-way dilemma.",
+        "prose_fp": "69620b52"
+      },
+      {
+        "stage": 4,
+        "prose_hash": "9dd48a6657",
+        "question_hash": "e890c9166b",
+        "passage": [
+          {
+            "hint": "York and Westminster",
+            "bullet": "1568 York and Westminster inquiry avoided a formal treason trial → Scottish Regent Moray presented the Casket Letters"
+          },
+          {
+            "hint": "Disputed Casket Letters",
+            "bullet": "Letters allegedly proved Mary plotted Darnley’s murder with Bothwell → her advisers condemned them as rebel forgeries"
+          },
+          {
+            "hint": "No formal verdict",
+            "bullet": "William Cecil closed the hearing in January 1569 without a verdict → kept Mary under house arrest"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Danger of conviction",
+            "bullet": "Convicting Mary would force her return to Scottish rebels → risked executing an anointed queen"
+          },
+          {
+            "hint": "Danger of acquittal",
+            "bullet": "Clearing Mary would force Elizabeth to free her → enabled Mary to rally Catholic support"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "YORK INQUIRY",
+            "stem": "To test Mary’s reputation without a criminal trial, Elizabeth opened an official inquiry at ____________ and ____________."
+          },
+          {
+            "badge": "CASKET LETTERS",
+            "stem": "Representing young King James VI, Regent Moray produced the ____________ alleging Mary plotted murder with ____________."
+          },
+          {
+            "badge": "NO VERDICT",
+            "stem": "Closing the hearing in January 1569 without a ____________ left Protestant rebels governing Scotland and Mary under ____________."
+          }
+        ],
+        "watch_out": "The York inquiry never put an anointed queen on criminal trial—Cecil closed it with no verdict so Elizabeth could hold Mary securely.",
+        "prose_fp": "eb417d58"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Midlands house arrest",
+            "bullet": "Held at Tutbury and Sheffield under Earl of Shrewsbury → kept Mary inside English noble politics"
+          },
+          {
+            "hint": "Secret marriage proposal",
+            "bullet": "Courtiers including Dudley proposed wedding Mary to Protestant Duke of Norfolk → hoped to settle succession"
+          },
+          {
+            "hint": "Northern Catholic aims",
+            "bullet": "Northern Catholic earls widened the secret plan → sought Cecil’s fall and Catholic restoration"
+          },
+          {
+            "hint": "Confession and arrest",
+            "bullet": "Dudley confessed in September 1569 and Elizabeth imprisoned Norfolk → panicked northern earls into rebellion"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Royal prerogative breach",
+            "bullet": "Elizabeth strictly forbade discussing marriage or succession without royal consent → secrecy looked like treason"
+          },
+          {
+            "hint": "Resentful northern earls",
+            "bullet": "Northumberland and Westmorland resented losing influence and copper mines under Elizabeth → joined wider plot"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "SUCCESSION SCHEME",
+            "stem": "Held in English castles under close guard, Mary became the centre of a plan to wed the ____________."
+          },
+          {
+            "badge": "WIDENING AGENDA",
+            "stem": "A court scheme to settle the succession turned dangerous when northern ____________ hoped it would restore ____________."
+          },
+          {
+            "badge": "PLOT UNRAVELS",
+            "stem": "When trusted royal favourite ____________ confessed the secret marriage scheme in September 1569, Elizabeth sent ____________ to the Tower."
+          }
+        ],
+        "watch_out": "The 1569 Norfolk marriage scheme began with loyal Protestant courtiers like Robert Dudley before Catholic northern earls turned it towards rebellion.",
+        "prose_hash": "b8227c3f0a",
+        "prose_fp": "176553f6",
+        "question_hash": "72a28eb3d8"
+      }
+    ],
+    "lesson_2_1": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Cathedral Mass protest",
+            "bullet": "Northumberland and Westmorland marched 4,600 men into Durham Cathedral → celebrated Mass but lacked strategy"
+          },
+          {
+            "hint": "Missing foreign troops",
+            "bullet": "Promised Spanish troops under Alba never landed at Hartlepool → left rebels without foreign reinforcement"
+          },
+          {
+            "hint": "Loyal northern gentry",
+            "bullet": "Most northern gentry and Lancashire Catholics stayed loyal → refused to risk lands for treason"
+          },
+          {
+            "hint": "Swift royal counter-move",
+            "bullet": "Elizabeth moved Mary to Coventry and sent Sussex’s royal army → crushed revolt and executed 450"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Delayed papal bull",
+            "bullet": "Papal excommunication did not arrive until February 1570 → Catholics lacked papal orders during revolt"
+          },
+          {
+            "hint": "Reshaped northern council",
+            "bullet": "Post-revolt changes under Puritan Earl of Huntingdon → broke traditional Catholic noble power in the north"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DURHAM CATHEDRAL",
+            "stem": "Despite marching 4,600 men into ____________ and tearing up English prayer books, the rebel earls lacked wider ____________."
+          },
+          {
+            "badge": "MISSING SPANISH AID",
+            "stem": "Rebel hopes collapsed at coastal Hartlepool when promised ____________ troops from Flanders failed to ____________."
+          },
+          {
+            "badge": "ROYAL COUNTER-MOVE",
+            "stem": "Moving Mary south to ____________ while sending the Earl of ____________ north with an army crushed the revolt."
+          }
+        ],
+        "watch_out": "Pope Pius V’s papal bull arrived in February 1570 after the Northern Earls had already fled—it did not cause the 1569 revolt.",
+        "prose_hash": "7d927528c0",
+        "prose_fp": "308afcb4",
+        "question_hash": "1a055a2e64"
+      },
+      {
+        "stage": 2,
+        "prose_hash": "ecb52ac355",
+        "question_hash": "bf93a3d3b2",
+        "passage": [
+          {
+            "hint": "1570 papal excommunication",
+            "bullet": "Pope Pius V’s 1570 Papal Bull excommunicated Elizabeth in February 1570 → ordered Catholics to abandon loyalty"
+          },
+          {
+            "hint": "Tougher treason law",
+            "bullet": "Parliament passed the 1571 Treasons Act → made publishing papal bulls or denying Elizabeth’s title high treason"
+          },
+          {
+            "hint": "Ridolfi’s foreign plot",
+            "bullet": "Florentine banker Roberto Ridolfi linked Mary, Norfolk, Alba, and Philip II → sought 10,000 Spanish invasion troops"
+          },
+          {
+            "hint": "Dover courier capture",
+            "bullet": "Cecil’s men caught Ridolfi’s courier at Dover with coded letters → Duke of Norfolk executed in June 1572"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Spanish commander’s caution",
+            "bullet": "Alba doubted English Catholics would rise first → hesitated to launch Spain’s invasion force"
+          },
+          {
+            "hint": "Blocked regicide demands",
+            "bullet": "Terrified MPs demanded Mary Stuart’s execution too → Elizabeth refused to execute an anointed queen"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PAPAL BULL",
+            "stem": "Arriving in February 1570, Pope Pius V’s bull ____________ excommunicated Elizabeth and urged Catholics to drop ____________."
+          },
+          {
+            "badge": "RIDOLFI’S CONSPIRACY",
+            "stem": "In 1571, Florentine banker ____________ carried secret plans linking the ____________ and Mary Stuart with Spanish troops."
+          },
+          {
+            "badge": "ROYAL RESPONSE",
+            "stem": "After Cecil’s agents caught coded letters at ____________, Norfolk was executed in 1572 under tougher ____________ laws."
+          }
+        ],
+        "watch_out": "The 1571 Ridolfi Plot failed before Spanish troops ever sailed, yet it proved Catholic plots now combined English nobles with foreign invasion plans.",
+        "prose_fp": "c9567d47"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Cross-Channel invasion plan",
+            "bullet": "Walsingham uncovered plans for French Duke of Guise to invade Sussex funded by Spanish gold"
+          },
+          {
+            "hint": "Expelled Spanish envoy",
+            "bullet": "Spanish envoy Bernardino de Mendoza financed the plot → expelled from London, severing Madrid ties"
+          },
+          {
+            "hint": "Lethal accountability pledge",
+            "bullet": "1584 Bond of Association pledged death for anyone benefiting from an assassination attempt on Elizabeth"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Dutch leader’s murder",
+            "bullet": "July 1584 assassination of Dutch leader William of Orange → terrified ministers Elizabeth faced Catholic murder"
+          },
+          {
+            "hint": "Underground missionary priests",
+            "bullet": "Secret Jesuit and Douai priests entering since 1574 → heightened fears of underground Catholic networks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "FRENCH INVASION PLOT",
+            "stem": "Watching the French embassy in 1583 exposed courier ____________ and plans for the French ____________ to invade Sussex."
+          },
+          {
+            "badge": "SPANISH ENVOY EXPELLED",
+            "stem": "When torture proved ambassador ____________ funded the plot with Spanish gold, Elizabeth expelled him from ____________."
+          },
+          {
+            "badge": "BOND OF ASSOCIATION",
+            "stem": "Drafted in 1584 and made statute in 1585, the ____________ pledged death for anyone benefiting from ____________."
+          }
+        ],
+        "watch_out": "Under the Bond of Association, Mary could be executed if someone plotted on her behalf even if she claimed no personal knowledge.",
+        "prose_hash": "0d51c6eee1",
+        "prose_fp": "9d5da8a1",
+        "question_hash": "19a9b9594f"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Assassination and invasion",
+            "bullet": "Anthony Babington planned to murder Elizabeth, rescue Mary, and welcome 60,000 Franco-Spanish invasion troops"
+          },
+          {
+            "hint": "Smuggled barrel letters",
+            "bullet": "Double agent Gilbert Gifford smuggled Chartley Hall letters in beer barrels → routed copies to Walsingham"
+          },
+          {
+            "hint": "Decoded assassination consent",
+            "bullet": "Codebreaker Thomas Phelippes decoded Mary’s 17 July 1586 letter → proved she endorsed Elizabeth’s assassination"
+          },
+          {
+            "hint": "Forged postscript trap",
+            "bullet": "Phelippes added a postscript requesting the six assassins’ names → trapped the entire conspiracy ring"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Undeniable written proof",
+            "bullet": "Elizabeth refused to act against an anointed cousin without undeniable written proof of personal guilt"
+          },
+          {
+            "hint": "Wartime urgency",
+            "bullet": "Open war with Spain after 1585 → made removing Catholic figurehead Mary an urgent priority"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DOUBLE AGENT",
+            "stem": "Using double agent courier ____________ to route Chartley Hall letters inside ____________ allowed Walsingham to read every message."
+          },
+          {
+            "badge": "BREAKING THE CIPHER",
+            "stem": "Waiting patiently until gifted codebreaker ____________ decoded Mary’s 17 July reply gave ministers written proof of ____________."
+          },
+          {
+            "badge": "SEALING THE TRAP",
+            "stem": "Forging a postscript asking Babington to name the six ____________ gave Walsingham clear proof to arrest the ____________."
+          }
+        ],
+        "watch_out": "Walsingham could have arrested Babington months earlier, but he waited deliberately until Mary wrote explicit consent to Elizabeth’s murder.",
+        "prose_hash": "762655a084",
+        "prose_fp": "d3d3bf7b",
+        "question_hash": "246a74ad5b"
+      },
+      {
+        "stage": 5,
+        "prose_hash": "bdae40766d",
+        "question_hash": "e1814dd27c",
+        "passage": [
+          {
+            "hint": "Fotheringhay treason trial",
+            "bullet": "Thirty-six royal commissioners tried Mary at Fotheringhay in October 1586 → convicted under the 1585 Safety Act"
+          },
+          {
+            "hint": "Elizabeth’s four-month hesitation",
+            "bullet": "Elizabeth feared executing an anointed queen and triggering foreign war → councillors dispatched the signed warrant quietly"
+          },
+          {
+            "hint": "8 February 1587 execution",
+            "bullet": "Mary died in Fotheringhay’s Great Hall wearing scarlet martyrdom petticoats → ended domestic Catholic succession plots"
+          },
+          {
+            "hint": "Spanish claim bequest",
+            "bullet": "James VI kept Scotland peaceful, yet Mary left her English claim to Philip II → accelerated Spanish invasion"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Quiet Scottish border",
+            "bullet": "1586 pension and succession hints to Protestant James VI → ensured Scotland did not avenge Mary"
+          },
+          {
+            "hint": "Scapegoated royal secretary",
+            "bullet": "Elizabeth jailed secretary William Davison claiming premature dispatch → shielded herself from foreign regicide outrage"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "RELUCTANT WARRANT",
+            "stem": "Convicted at Fotheringhay Castle under the 1585 ____________, Mary waited four months while Elizabeth feared executing an ____________."
+          },
+          {
+            "badge": "MIXED CONSEQUENCES",
+            "stem": "Mary’s execution on 8 February 1587 ended domestic ____________ plots, yet she left her English claim to ____________."
+          },
+          {
+            "badge": "NORTHERN SECURITY",
+            "stem": "Crucially, Mary’s Protestant son ____________ kept Scotland peaceful rather than avenging her because Elizabeth sent a ____________."
+          }
+        ],
+        "watch_out": "Mary’s execution did not start war with Spain—both kingdoms were already fighting in the Netherlands from 1585, though her death sped up invasion.",
+        "prose_fp": "4e4f763b"
+      }
+    ],
+    "lesson_2_2": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Antwerp cloth trade",
+            "bullet": "Antwerp handled most English woollen cloth exports → Spanish rule gave Philip II leverage over England"
+          },
+          {
+            "hint": "Channel security fear",
+            "bullet": "Elizabeth feared a permanent Catholic army in the Spanish Netherlands → risked direct Channel invasion"
+          },
+          {
+            "hint": "Indirect rebel support",
+            "bullet": "Elizabeth sent quiet loans and expelled Sea Beggars in 1572 → deepened Spanish distrust without open war"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Religious alignment",
+            "bullet": "Philip II championed Counter-Reformation Catholicism → Protestant England feared Catholic encirclement"
+          },
+          {
+            "hint": "Cautious diplomacy",
+            "bullet": "Elizabeth avoided full war in the 1570s → preferred quiet financial aid to Dutch rebels"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TRADE LEVERAGE",
+            "stem": "Spanish control over ____________ endangered England’s vital export trade in woollen ____________."
+          },
+          {
+            "badge": "CHANNEL THREAT",
+            "stem": "Elizabeth feared Philip II would station a permanent Catholic ____________ facing southern ____________."
+          },
+          {
+            "badge": "SEA BEGGARS",
+            "stem": "Sending quiet loans and expelling ____________ in 1572 sparked wider Dutch rebellion and deepened ____________."
+          }
+        ],
+        "watch_out": "Elizabeth tried to aid Dutch Protestants indirectly in the 1570s so England would not face Spain in open war.",
+        "prose_hash": "2469e54e01",
+        "prose_fp": "84e8c7be",
+        "question_hash": "41d2f5edd3"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Closed American trade",
+            "bullet": "Spain barred foreign merchants without a royal licence → sparked commercial rivalry in the New World"
+          },
+          {
+            "hint": "1568 Spanish ambush",
+            "bullet": "Spanish warships ambushed John Hawkins and Francis Drake in 1568 → turned English captains to privateering"
+          },
+          {
+            "hint": "Secret Crown shares",
+            "bullet": "Drake raided Spanish silver in Panama while Elizabeth apologised publicly → drained Philip II’s silver quietly"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Silver lifeline",
+            "bullet": "American silver paid Spanish armies in Europe → losing silver weakened Philip II in Flanders"
+          },
+          {
+            "hint": "Deniable raiding",
+            "bullet": "Royal shares financed voyages without declaring war → sharpened mistrust between London and Madrid"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "ROYAL MONOPOLY",
+            "stem": "Spain barred foreign traders from its American ____________ unless they held a royal ____________."
+          },
+          {
+            "badge": "PRIVATEERING",
+            "stem": "After Spanish warships ambushed Hawkins and ____________ in 1568, English captains turned to licensed ____________."
+          },
+          {
+            "badge": "SECRET SHARES",
+            "stem": "While Elizabeth apologised publicly to ____________, she privately took Crown shares from Drake’s ____________."
+          }
+        ],
+        "watch_out": "Privateers operated with royal backing rather than as ordinary pirates, letting Elizabeth profit while denying responsibility.",
+        "prose_hash": "ded31118ba",
+        "prose_fp": "5c4fd733",
+        "question_hash": "c456022a0c"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Secret Pacific voyage",
+            "bullet": "In 1577 Elizabeth secretly backed Francis Drake aboard Golden Hind → reached Spain’s unguarded Pacific coast"
+          },
+          {
+            "hint": "Unguarded treasure ports",
+            "bullet": "No English warship had ever sailed the Pacific → Drake surprised Spanish ports and treasure galleons"
+          },
+          {
+            "hint": "£400,000 Plymouth haul",
+            "bullet": "Drake returned in 1580 with £400,000 in plunder → cleared royal debts and proved global reach"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Exceeding royal income",
+            "bullet": "£400,000 exceeded England’s ordinary annual revenue → strengthened royal finances before war"
+          },
+          {
+            "hint": "Global sea power",
+            "bullet": "Crossing the Pacific and Indian oceans → showed Europe England could strike Spain worldwide"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "GOLDEN HIND",
+            "stem": "In 1577 Elizabeth secretly backed ____________ to sail the ____________ into Spain’s unguarded Pacific Ocean."
+          },
+          {
+            "badge": "PACIFIC RAIDS",
+            "stem": "Capturing silver, gold, and jewels from Spanish ____________, Drake exposed how undefended Spain’s ____________ ports were."
+          },
+          {
+            "badge": "CROWN DEBTS",
+            "stem": "Returning to Plymouth in 1580 with ____________ in plunder cleared English ____________ and stunned Europe."
+          }
+        ],
+        "watch_out": "Drake’s £400,000 haul in 1580 exceeded England’s normal yearly income and proved England could strike Spain globally.",
+        "prose_hash": "242da4a70b",
+        "prose_fp": "a542cefc",
+        "question_hash": "105fb8d9e9"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Portuguese fleet seized",
+            "bullet": "Philip II seized Portugal in 1580 → gained Lisbon’s Atlantic port and ocean warships"
+          },
+          {
+            "hint": "Demand for execution",
+            "bullet": "Furious over Pacific raids, Philip II demanded stolen silver back → insisted Drake be executed as a pirate"
+          },
+          {
+            "hint": "Public 1581 knighthood",
+            "bullet": "Elizabeth publicly knighted Drake aboard Golden Hind in 1581 → turned commercial rivalry into royal insult"
+          }
+        ],
+        "context": [
+          {
+            "hint": "End of deniability",
+            "bullet": "Honouring Drake publicly dropped royal disguise → proved Elizabeth supported raids on Spanish trade"
+          },
+          {
+            "hint": "Continued Dutch money",
+            "bullet": "Sending funds to Dutch rebels alongside knighting Drake → convinced Philip II England backed his enemies"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PORTUGAL SEIZED",
+            "stem": "By 1580 Philip II had seized ____________, gaining Lisbon’s deep Atlantic port and powerful ____________."
+          },
+          {
+            "badge": "SPANISH DEMANDS",
+            "stem": "Angry over Pacific raids, Philip demanded Elizabeth return the stolen ____________ and execute Drake as a ____________."
+          },
+          {
+            "badge": "ROYAL DEFIANCE",
+            "stem": "Instead, in 1581 Elizabeth publicly ____________ Francis Drake aboard his flagship, proving open royal ____________."
+          }
+        ],
+        "watch_out": "Knighting Drake in 1581 ended Elizabeth’s pretence that she did not approve of attacking Spanish shipping.",
+        "prose_hash": "600da9bd5e",
+        "prose_fp": "9b33dfaf",
+        "question_hash": "879a865067"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Catholic plots and Parma",
+            "bullet": "Spanish ambassadors backed Mary Stuart plots while Duke of Parma retook Dutch towns → threatened total Spanish control"
+          },
+          {
+            "hint": "Dutch leader killed",
+            "bullet": "William of Orange was assassinated in 1584 → left Dutch Protestant resistance faltering"
+          },
+          {
+            "hint": "Fall of Antwerp",
+            "bullet": "Antwerp fell to Parma in 1585 → indirect English aid collapsed and left Elizabeth facing direct war"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Channel port danger",
+            "bullet": "Full Spanish control of Dutch ports opposite England → created an unacceptable invasion springboard"
+          },
+          {
+            "hint": "End of indirect aid",
+            "bullet": "Fifteen years of loans and privateering could not stop Parma → forced Elizabeth towards direct intervention"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PARMA ADVANCES",
+            "stem": "Between 1581 and 1585 Spain’s skilled commander the ____________ steadily recaptured ____________ rebel towns."
+          },
+          {
+            "badge": "DUTCH CRISIS",
+            "stem": "After Dutch leader ____________ was assassinated in 1584, Spanish forces captured ____________ in 1585."
+          },
+          {
+            "badge": "STARK CHOICE",
+            "stem": "With indirect aid failing by mid-1585, Elizabeth had to abandon Dutch ____________ or risk open ____________."
+          }
+        ],
+        "watch_out": "Once William of Orange died and Antwerp fell in 1585, indirect English loans could no longer stop Spanish victory.",
+        "prose_hash": "d844a1e3e9",
+        "prose_fp": "e82de882",
+        "question_hash": "de71b140b6"
+      }
+    ],
+    "lesson_2_3": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Treaty of Nonsuch",
+            "bullet": "August 1585 Treaty of Nonsuch pledged 7,400 English soldiers → began direct involvement in the Netherlands"
+          },
+          {
+            "hint": "Robert Dudley appointed",
+            "bullet": "Elizabeth sent Robert Dudley, Earl of Leicester, later in 1585 → commanded England’s Dutch expedition"
+          },
+          {
+            "hint": "Philip II retaliation",
+            "bullet": "Spain treated Nonsuch as an open act of war → seized English merchant ships in Spanish ports"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Shift from covert aid",
+            "bullet": "Direct English troops replaced quiet 1570s loans → ended decades of uneasy Anglo-Spanish peace"
+          },
+          {
+            "hint": "Invasion planning starts",
+            "bullet": "Open English intervention convinced Philip II → began preparing an Armada to overthrow Elizabeth"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "NONSUCH TREATY",
+            "stem": "In August 1585 England signed the ____________, committing ____________ English soldiers to fight Spain."
+          },
+          {
+            "badge": "ENGLISH COMMANDER",
+            "stem": "To lead the expedition in the Netherlands, Elizabeth sent her trusted favourite ____________, Earl of ____________."
+          },
+          {
+            "badge": "ACT OF WAR",
+            "stem": "Philip II treated Nonsuch as an open act of ____________ and seized English ____________ in Spanish ports."
+          }
+        ],
+        "watch_out": "Signing the 1585 Treaty of Nonsuch turned indirect sea raiding into direct military confrontation between England and Spain.",
+        "prose_hash": "eddb95897d",
+        "prose_fp": "bbfa89fa",
+        "question_hash": "db1f9160ef"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Governor-General title",
+            "bullet": "Dudley accepted Governor-General in 1586 without permission → implied Elizabeth claimed Spanish territory"
+          },
+          {
+            "hint": "Clashing war aims",
+            "bullet": "Dudley wanted full Dutch independence while Elizabeth wanted Dutch freedoms under Spain → split English policy"
+          },
+          {
+            "hint": "Starved of funds",
+            "bullet": "Hoping for peace talks, Elizabeth withheld money and supplies → left unpaid English troops demoralised"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Royal prerogative",
+            "bullet": "Dudley’s unauthorised title humiliated Elizabeth diplomatically → worsened relations with Philip II"
+          },
+          {
+            "hint": "Peace diplomacy",
+            "bullet": "Elizabeth feared endless war costs → starved the expedition to avoid blocking peace talks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "UNAUTHORISED TITLE",
+            "stem": "In 1586 Dudley angered Elizabeth by accepting the Dutch title of ____________ without her ____________."
+          },
+          {
+            "badge": "CLASHING GOALS",
+            "stem": "Dudley sought full Dutch ____________, whereas Elizabeth only wanted traditional freedoms under ____________ rule."
+          },
+          {
+            "badge": "UNDERFUNDED ARMY",
+            "stem": "Hoping to negotiate peace with Philip II, Elizabeth starved Dudley’s army of ____________ and ____________."
+          }
+        ],
+        "watch_out": "Elizabeth and Robert Dudley clashed because she wanted Dutch freedoms under Spanish rule while he wanted full independence.",
+        "prose_hash": "152acdcde9",
+        "prose_fp": "76adf0c9",
+        "question_hash": "ede8d90a52"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Outnumbered by Parma",
+            "bullet": "Underfunded and outnumbered by the Duke of Parma → Dudley could only disrupt rather than defeat Spain"
+          },
+          {
+            "hint": "Anglo-Dutch disputes",
+            "bullet": "Quarrels between English commanders and Dutch leaders weakened campaigns → Dudley resigned in 1587"
+          },
+          {
+            "hint": "Holding Ostend port",
+            "bullet": "English garrisons kept Spain out of deep-water Ostend → denied Philip II a vital Channel invasion harbour"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Limited military impact",
+            "bullet": "Lack of pay, food, and gunpowder prevented decisive victories → expedition achieved little on land"
+          },
+          {
+            "hint": "Strategic port denial",
+            "bullet": "Keeping Ostend free mattered in 1588 → hindered Spanish invasion link-up plans"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PARMA TOO STRONG",
+            "stem": "Underfunded and outnumbered by Spain’s ____________, Dudley’s army lacked proper food, pay, and ____________."
+          },
+          {
+            "badge": "ALLIED QUARRELS",
+            "stem": "Bitter ____________ between English commanders and Dutch leaders weakened joint campaigns before Dudley ____________ in 1587."
+          },
+          {
+            "badge": "OSTEND HELD",
+            "stem": "Despite setbacks, English garrisons stopped Spain capturing deep-water ____________, denying Philip an invasion ____________."
+          }
+        ],
+        "watch_out": "Dudley’s Dutch campaign achieved very little militarily, yet slowing Parma and holding Ostend kept a vital Channel port out of Spanish hands.",
+        "prose_hash": "432b74e06a",
+        "prose_fp": "90d332b2",
+        "question_hash": "e4cf2df45f"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Pre-emptive 1587 strike",
+            "bullet": "Learning Philip II was building an Armada, Elizabeth ordered Francis Drake to attack Spain in spring 1587"
+          },
+          {
+            "hint": "Singeing the King’s beard",
+            "bullet": "Sailing into fortified Cadiz harbour, Drake destroyed 30 Spanish ships and vast naval stores"
+          },
+          {
+            "hint": "Coastal shipping raids",
+            "bullet": "Leaving Cadiz, Drake raided Spanish coastal ports and treasure ships → struck inside Philip II’s home waters"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bold surprise attack",
+            "bullet": "Catching warships anchored at Cadiz → proved English seamanship could strike inside Spain"
+          },
+          {
+            "hint": "Supply destruction",
+            "bullet": "Burning dockyard timber and provisions alongside 30 ships → crippled Spanish fleet assembly"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CADIZ HARBOUR",
+            "stem": "To strike Philip II’s invasion fleet first, Elizabeth sent Francis Drake into fortified ____________ in spring ____________."
+          },
+          {
+            "badge": "SINGEING THE BEARD",
+            "stem": "Known as singeing the King’s beard, Drake destroyed ____________ Spanish ships and vast naval ____________."
+          },
+          {
+            "badge": "HOME WATERS",
+            "stem": "After leaving Cadiz, Drake raided Spanish coastal ____________ and seized treasure ships from the ____________."
+          }
+        ],
+        "watch_out": "Drake’s 1587 raid on Cadiz destroyed 30 warships and vital stores right inside Spain’s own harbour.",
+        "prose_hash": "f92234319c",
+        "prose_fp": "798ad9a7",
+        "question_hash": "d2802dbd1e"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Fleet assembly halted",
+            "bullet": "Destroying warships, timber, and supplies forced Spain to halt Armada building → defended its own coast"
+          },
+          {
+            "hint": "Twelve-month delay",
+            "bullet": "Rebuilding ruined ships and provisions delayed the Spanish Armada by one full year until 1588"
+          },
+          {
+            "hint": "English war readiness",
+            "bullet": "Twelve extra months let Elizabeth build faster warships and train sailors → combined with Dudley’s Dutch campaign"
+          }
+        ],
+        "context": [
+          {
+            "hint": "War made inevitable",
+            "bullet": "Cadiz did not prevent invasion → locked England and Spain into full-scale naval war in 1588"
+          },
+          {
+            "hint": "Combined impact",
+            "bullet": "Direct involvement in the Netherlands plus Cadiz → left England far better prepared by 1588"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "HALTING ASSEMBLY",
+            "stem": "Because Drake burned warships, dockyard ____________, and supplies, Spain had to halt building its ____________ fleet."
+          },
+          {
+            "badge": "ONE-YEAR DELAY",
+            "stem": "Replacing ruined ships delayed the Spanish ____________ by one full year until ____________."
+          },
+          {
+            "badge": "BETTER PREPARED",
+            "stem": "That twelve-month breathing space let Elizabeth build faster ____________, train sailors, and fortify ____________."
+          }
+        ],
+        "watch_out": "Cadiz did not stop the Armada forever—it bought England twelve crucial months to prepare before 1588.",
+        "prose_hash": "73eed61140",
+        "prose_fp": "d8afe4a0",
+        "question_hash": "e7487ae619"
+      }
+    ],
+    "lesson_2_4": [
+      {
+        "stage": 1,
+        "prose_hash": "da50eef51f",
+        "question_hash": "6e3e73accc",
+        "passage": [
+          {
+            "hint": "Two-part invasion plan",
+            "bullet": "Medina Sidonia’s 130 ships sailed to join Parma’s 27,000 Flanders troops → planned barge crossing to Kent"
+          },
+          {
+            "hint": "Missing deep harbour",
+            "bullet": "Parma held no deep-water port in Flanders → fatal flaw blocking heavy Spanish galleons from meeting invasion barges"
+          },
+          {
+            "hint": "Channel crescent defence",
+            "bullet": "Spain’s tight crescent formation sailed up the Channel → harried by Lord Howard and Drake towards Calais"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Boarding doctrine",
+            "bullet": "Spanish galleons carried packed infantry trained to grapple and board → deterred close-quarters English engagement"
+          },
+          {
+            "hint": "Powder conservation",
+            "bullet": "Limited heavy cannonballs aboard English warships → forced Howard to conserve ammunition during early skirmishes"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "FLANDERS RENDEZVOUS",
+            "stem": "In May 1588, Philip II sent 130 ships under ____________ to collect Parma’s 27,000 troops in ____________."
+          },
+          {
+            "badge": "FATAL PORT FLAW",
+            "stem": "Philip’s invasion plan carried a fatal flaw because Parma controlled no ____________ port to shelter heavy ____________."
+          },
+          {
+            "badge": "CHANNEL HARASSMENT",
+            "stem": "Sailing past the Isle of Wight in a tight ____________, Spanish galleons were harried towards Calais by ____________."
+          }
+        ],
+        "watch_out": "Philip II’s Armada did not carry the main invasion army from Spain—it had to collect Parma’s 27,000 troops in Flanders without a deep port.",
+        "prose_fp": "08e906b6"
+      },
+      {
+        "stage": 2,
+        "prose_hash": "338fa8b5c6",
+        "question_hash": "ea30fb85af",
+        "passage": [
+          {
+            "hint": "Exposed Calais anchorage",
+            "bullet": "Anchored in open Calais roads on 6 August, Medina Sidonia learned Parma needed another week to embark troops"
+          },
+          {
+            "hint": "Eight blazing fireships",
+            "bullet": "Around midnight on 7 August, Howard and Drake drifted eight pitch-and-gunpowder fireships on the tide towards Spain"
+          },
+          {
+            "hint": "Cut anchor cables",
+            "bullet": "Fearing Antwerp-style floating bombs, panicked Spanish captains cut anchor cables → scattered blindly into the North Sea"
+          },
+          {
+            "hint": "Broken crescent formation",
+            "bullet": "No Spanish galleon burned that night, yet losing main anchors and breaking formation left ships exposed at dawn"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Earlier siege memory",
+            "bullet": "1585 siege of Antwerp saw Italian bomb-ships kill hundreds → terrified Spanish crews off Calais"
+          },
+          {
+            "hint": "Flanders embarkation delay",
+            "bullet": "Parma needed another week to load barges at Dunkirk → trapped Sidonia motionless in exposed water"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "MIDNIGHT PANIC",
+            "stem": "Drifting eight blazing English ____________ packed with pitch and gunpowder into Calais roads terrified Spanish crews in the dark."
+          },
+          {
+            "badge": "FATAL CHOICE",
+            "stem": "Instead of hauling up heavy iron anchors, panicked Spanish captains cut their ____________ and scattered into the ____________."
+          },
+          {
+            "badge": "BROKEN FORMATION",
+            "stem": "Although zero Spanish galleons burned off Calais, breaking Spain’s ____________ left individual ships exposed at ____________."
+          }
+        ],
+        "watch_out": "Zero Spanish warships burned at Calais—the fireships worked by forcing captains to cut their anchors and scatter their crescent formation.",
+        "prose_fp": "5361a7ec"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "e4399d5995",
+        "question_hash": "4ef25caaaf",
+        "passage": [
+          {
+            "hint": "Close-range Gravelines clash",
+            "bullet": "At dawn on 8 August, English squadrons closed on scattered Spanish ships → prevented them rejoining Parma’s army"
+          },
+          {
+            "hint": "Nimble race-built hulls",
+            "bullet": "Hawkins’s low, fast race-built warships turned sharply → poured devastating broadsides while avoiding Spanish boarding hooks"
+          },
+          {
+            "hint": "Rapid four-wheeled cannons",
+            "bullet": "Long-range bronze cannons on compact four-wheeled carriages recoiled smoothly for fast reloading → outgunned Spain’s clumsy two-wheeled carts"
+          },
+          {
+            "hint": "Heavy Spanish losses",
+            "bullet": "Eight hours of gunfire sank or wrecked five Spanish warships and killed over 1,000 men → drove Spain north"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Mismatched ammunition",
+            "bullet": "Spanish cannonballs came from diverse European foundries → ill-fitting shot and two-wheeled carriages slowed Spanish reloading"
+          },
+          {
+            "hint": "Dutch coastal screen",
+            "bullet": "Shallow Flemish sandbanks and Dutch flyboats → kept Parma's 27,000 troops pinned helplessly ashore"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "SHIP DESIGN",
+            "stem": "Sailing John Hawkins’s sleek, low ____________, English captains turned sharply and kept clear of Spanish ____________ hooks."
+          },
+          {
+            "badge": "FASTER RELOADING",
+            "stem": "Mounting long-range bronze cannons on compact ____________ let English gunners reload fast, whereas clumsy Spanish ____________ slowed crews."
+          },
+          {
+            "badge": "GRAVELINES OUTCOME",
+            "stem": "Eight hours of close broadsides off ____________ sank or wrecked five Spanish warships and drove Medina Sidonia ____________."
+          }
+        ],
+        "watch_out": "Do not claim the English sank half the Armada at Gravelines—battle gunfire sank or wrecked five ships, while storms later destroyed far more.",
+        "prose_fp": "e1e297d1"
+      },
+      {
+        "stage": 4,
+        "prose_hash": "c43b84dfb9",
+        "question_hash": "5e47dce883",
+        "passage": [
+          {
+            "hint": "Missed Flemish rendezvous",
+            "bullet": "Driven north past Calais and Dunkirk, Medina Sidonia missed Parma’s 27,000 troops → invasion plan collapsed"
+          },
+          {
+            "hint": "Fierce ‘Protestant Wind’",
+            "bullet": "Stiff south-westerly gales blocked any Channel return → forced battered, thirsty crews round Scotland and western Ireland"
+          },
+          {
+            "hint": "Anchorless Atlantic wrecks",
+            "bullet": "Missing anchors cut off Calais and using faulty charts → over 25 Spanish ships smashed onto Irish rocks"
+          },
+          {
+            "hint": "Devastating final toll",
+            "bullet": "Starvation, dysentery, and autumn storms killed thousands of Spanish sailors → barely 67 ships limped home"
+          }
+        ],
+        "context": [
+          {
+            "hint": "1587 raid damage",
+            "bullet": "Rotting green-pine barrels from Drake's 1587 raid → left starving, dehydrated sailors too weak to work"
+          },
+          {
+            "hint": "Hostile coastline",
+            "bullet": "English crown forces in Ireland executed shipwrecked Spanish survivors → feared a Catholic Irish uprising"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "FORCED RETREAT",
+            "stem": "Driven past Dunkirk by the ____________ and low on shot, Medina Sidonia steered north around ____________."
+          },
+          {
+            "badge": "FATAL COMBINATION",
+            "stem": "Having cut their main ____________ off Calais and sailing with faulty charts, over twenty-five ships smashed onto ____________."
+          },
+          {
+            "badge": "ATLANTIC LOSSES",
+            "stem": "Battered by autumn gales, thirst, and sickness, barely ____________ of Spain’s 130 ships limped back to ____________."
+          }
+        ],
+        "watch_out": "Weather alone did not defeat the Armada—English fireships and Gravelines forced anchorless, damaged ships into the stormy North Sea where gales finished them off.",
+        "prose_fp": "0acc7061"
+      },
+      {
+        "stage": 5,
+        "prose_hash": "4219af4876",
+        "question_hash": "5436474731",
+        "passage": [
+          {
+            "hint": "Tilbury royal speech",
+            "bullet": "On 18 August 1588, Elizabeth rode in silver armour before 4,000 militia at Tilbury → rallied English resistance"
+          },
+          {
+            "hint": "Defiant royal image",
+            "bullet": "Declared she held ‘the heart and stomach of a king’ → turned female-rule doubts into triumphant patriotic pride"
+          },
+          {
+            "hint": "Propaganda victory medals",
+            "bullet": "Medals proclaimed ‘God blew, and they were scattered’ → credited Protestant providence alongside English naval tactics"
+          },
+          {
+            "hint": "Lasting Protestant prestige",
+            "bullet": "Defeating the Great Armada saved Protestant England from conquest → boosted Elizabeth’s fame across Europe"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Ongoing conflict",
+            "bullet": "Anglo-Spanish war dragged on until 1604 → 1588 halted invasion but drained Crown finances afterward"
+          },
+          {
+            "hint": "Domestic unity",
+            "bullet": "Most English Catholics stayed loyal to Elizabeth in 1588 → discredited Philip II's hope of uprising"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TILBURY SPEECH",
+            "stem": "Riding in silver armour before 4,000 militiamen at ____________, Elizabeth silenced gender doubts with her defiant ____________ speech."
+          },
+          {
+            "badge": "VICTORY MEDALS",
+            "stem": "Royal medals bearing the words ____________ encouraged subjects to see survival as proof of Protestant ____________."
+          },
+          {
+            "badge": "ONGOING WAR",
+            "stem": "Although defeating the Great Armada saved Protestant England from ____________, sea fighting with Spain continued past ____________."
+          }
+        ],
+        "watch_out": "The Armada defeat did not end the Anglo-Spanish War—fighting continued at sea until 1604, draining royal finances during Elizabeth’s final years.",
+        "prose_fp": "5ca57a96"
+      }
+    ],
+    "lesson_3_1": [
+      {
+        "stage": 1,
+        "prose_hash": "44f06c1063",
+        "question_hash": "1374fb45e5",
+        "passage": [
+          {
+            "hint": "Rising uneven literacy",
+            "bullet": "By the 1580s, around 30% of men and 10% of women could read → mainly gentry, merchants, and yeomen"
+          },
+          {
+            "hint": "Poor children excluded",
+            "bullet": "Farm labourers’ children worked in fields from age six → received zero formal classroom schooling"
+          },
+          {
+            "hint": "Petty school basics",
+            "bullet": "Tradesmen’s and yeomen’s sons learned letters from wooden hornbooks at local petty schools → prepared for grammar school"
+          },
+          {
+            "hint": "Girls’ dame schools",
+            "bullet": "Girls taught outside home attended local dame schools → focused on reading, needlework, and obedient household roles"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Protestant scripture",
+            "bullet": "1559 Religious Settlement promoted reading the English Bible → encouraged literacy without seeking social mobility"
+          },
+          {
+            "hint": "Patriarchal expectations",
+            "bullet": "Tudor society expected women to marry and keep house → barred females from professions and universities"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "LITERACY GAP",
+            "stem": "By the 1580s, basic literacy reached roughly ____________ of men and ____________ of women, mostly in wealthier ranks."
+          },
+          {
+            "badge": "PETTY SCHOOLS",
+            "stem": "Middling boys learned letters from a wooden ____________ at ____________ schools while labourers’ children worked in fields."
+          },
+          {
+            "badge": "OBEDIENCE FIRST",
+            "stem": "Rather than helping poor children climb socially, girls’ ____________ and boys’ classrooms taught obedience to God and ____________."
+          }
+        ],
+        "watch_out": "Elizabethan schooling never aimed to help poor children rise in rank—it trained each child to obey within their fixed social place.",
+        "prose_fp": "11259dcd"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Benefactor boom",
+            "bullet": "Wealthy Protestants and guilds founded 72 grammar schools in the 1560s–70s → expanded urban male schooling"
+          },
+          {
+            "hint": "Demanding timetable",
+            "bullet": "Fee-paying gentry, merchant, and scholarship boys aged 10–14 → studied strict 6 a.m. to 5 p.m. days"
+          },
+          {
+            "hint": "Classical syllabus",
+            "bullet": "Lessons centred on Latin and Greek authors like Cicero and Virgil → trained rhetoric and governance"
+          },
+          {
+            "hint": "Practical apprenticeships",
+            "bullet": "Craftsmen's and merchants' sons alternatively entered apprenticeships → learned bookkeeping, arithmetic, and skilled urban trades"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Monastic gap",
+            "bullet": "Earlier Tudor dissolution of monasteries closed church schools → spurred secular Protestant benefactors to endow replacements"
+          },
+          {
+            "hint": "Expanding trade",
+            "bullet": "Growth of joint-stock trading companies and town governance → increased demand for literate, numerate urban boys"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "GRAMMAR BOOM",
+            "stem": "Founded by wealthy Protestant benefactors and ____________, over seventy new ____________ opened across English towns in the 1560s–70s."
+          },
+          {
+            "badge": "CLASSICAL SYLLABUS",
+            "stem": "Studying from 6 a.m. to 5 p.m., grammar pupils mastered ____________ and ____________ alongside strict birch-rod discipline."
+          },
+          {
+            "badge": "TRADE TRAINING",
+            "stem": "Instead of studying Latin and Greek, many craftsmen’s sons entered seven-year ____________ to learn skilled ____________."
+          }
+        ],
+        "watch_out": "Grammar schools admitted only boys—even wealthy gentry daughters were educated at home rather than seated alongside town grammar pupils.",
+        "prose_hash": "73e106d697",
+        "prose_fp": "1e11d409",
+        "question_hash": "52fd260056"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Household tutors",
+            "bullet": "Nobility hired private humanist tutors at home → boys learned classics, French, fencing, and horsemanship"
+          },
+          {
+            "hint": "Noblewomen's curriculum",
+            "bullet": "Noble girls studied languages, music, dancing, and estate management → remained completely barred from university"
+          },
+          {
+            "hint": "Protestant colleges",
+            "bullet": "Sons aged 14–15 entered Oxford and Cambridge → new colleges like Emmanuel trained loyal Anglican clergy"
+          },
+          {
+            "hint": "Legal training",
+            "bullet": "London's Inns of Court taught common law → prepared gentry sons to serve as magistrates"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Clerical shortage",
+            "bullet": "1559 Settlement suffered from poorly educated parish priests → drove Protestant college foundations like Emmanuel"
+          },
+          {
+            "hint": "Local governance",
+            "bullet": "Elizabeth relied on unpaid gentry Justices of the Peace → legal training strengthened royal administration"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "NOBLE HOUSEHOLDS",
+            "stem": "Taught at home by private scholars like ____________, noble boys studied languages and fencing while noble girls learned ____________."
+          },
+          {
+            "badge": "OXFORD & CAMBRIDGE",
+            "stem": "Entering Oxford or Cambridge at age ____________, boys attended new Protestant colleges like ____________ to train as clergy."
+          },
+          {
+            "badge": "COMMON LAW",
+            "stem": "Many gentlemen’s sons also studied common law in London at the ____________ to prepare for public ____________."
+          }
+        ],
+        "watch_out": "Boys entered Oxford and Cambridge much younger than modern students—typically at age fourteen or fifteen rather than eighteen.",
+        "prose_hash": "0a9796f7c0",
+        "prose_fp": "813e1d28",
+        "question_hash": "7c534c81a9"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Exclusive estates",
+            "bullet": "Only nobles and gentry owned deer parks → kept hunting and hawking exclusive to elites"
+          },
+          {
+            "hint": "Courtly refinements",
+            "bullet": "Wealthy gentlemen fenced, played indoor real tennis, danced galliards, and played lute → displayed leisured status"
+          },
+          {
+            "hint": "Parish football",
+            "bullet": "Labourers and apprentices played violent village-wide folk football on holy days → lacked rules or equipment"
+          },
+          {
+            "hint": "Shared bloodsports",
+            "bullet": "Southwark bear-baiting and cock-fighting drew Privy Councillors and apprentices alike → united classes through gambling"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Working hours",
+            "bullet": "Six-day working weeks for farmhands and artisans → restricted plebeian leisure to Sundays and holy days"
+          },
+          {
+            "hint": "Poaching laws",
+            "bullet": "Strict Tudor game laws punished commoners hunting deer → enforced landowning privilege across the countryside"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "ELITE SPORTS",
+            "stem": "Limited to landed estates, sports such as deer ____________, hawking, and indoor ____________ belonged strictly to wealthy elites."
+          },
+          {
+            "badge": "VILLAGE FOOTBALL",
+            "stem": "By contrast, working farmers and apprentices played rough folk ____________, chasing a pig’s ____________ between neighbouring villages."
+          },
+          {
+            "badge": "SHARED BLOODSPORTS",
+            "stem": "Nevertheless, noisy Southwark arenas drew rich ____________ and poor labourers alike to bet on ____________ and cock-fighting."
+          }
+        ],
+        "watch_out": "Blood sports like bear-baiting and cock-fighting were not exclusively lower-class—Elizabeth herself and leading courtiers enjoyed watching baiting spectacles.",
+        "prose_hash": "208761c029",
+        "prose_fp": "2b4161c7",
+        "question_hash": "546816763a"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Noble patronage",
+            "bullet": "1572 Vagabonds Act required actors to hold noble licences → formed professional troupes like Queen's Men"
+          },
+          {
+            "hint": "Suburban playhouses",
+            "bullet": "James Burbage built The Theatre in Shoreditch in 1576 → escaped hostile City of London jurisdiction"
+          },
+          {
+            "hint": "Tiered admission",
+            "bullet": "One-penny yard tickets for groundlings alongside covered gentry galleries → attracted 2,000 spectators across classes"
+          },
+          {
+            "hint": "Puritan hostility",
+            "bullet": "Puritans and aldermen condemned playhouses for plague, crime, and idleness → failed to curb royal support"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Religious censorship",
+            "bullet": "Crown banned medieval Catholic mystery plays → created huge popular appetite for secular gripping drama"
+          },
+          {
+            "hint": "Propaganda value",
+            "bullet": "Privy Council backed troupes like the Queen's Men → toured patriotic Protestant history plays nationwide"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "LICENSED TROUPES",
+            "stem": "After 1572 laws required actors to hold a noble licence, James Burbage opened ____________ in Shoreditch in ____________."
+          },
+          {
+            "badge": "MIXED AUDIENCES",
+            "stem": "Charging poor groundlings one ____________ to stand while gentry sat in covered ____________ drew up to 2,000 spectators."
+          },
+          {
+            "badge": "PURITAN OPPOSITION",
+            "stem": "Although Puritans and London aldermen warned theatres spread ____________ and ____________, Elizabeth’s backing kept playhouses thriving."
+          }
+        ],
+        "watch_out": "Shakespeare's Globe opened in 1599, outside our 1558–88 period—cite Burbage's The Theatre in 1576, the Curtain in 1577, or the Rose in 1587 instead.",
+        "prose_hash": "7bcb45b059",
+        "prose_fp": "767257aa",
+        "question_hash": "d84d38ab96"
+      }
+    ],
+    "lesson_3_2": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Demographic surge",
+            "bullet": "Population jumped 35% from 3 million to 4 million → outstripped sluggish farm output across England"
+          },
+          {
+            "hint": "Urban pressure",
+            "bullet": "Fast-growing towns like London and Norwich → drove up bread prices and cottage rents everywhere"
+          },
+          {
+            "hint": "Harvest failures",
+            "bullet": "Wet summers in 1573–77 ruined consecutive grain crops → triggered acute shortages and food inflation"
+          },
+          {
+            "hint": "Falling real wages",
+            "bullet": "Surplus workers competed under the 1563 Statute of Artificers wage cap → real wages dropped sharply"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Coin debasement",
+            "bullet": "Lingering inflation from Henry VIII's debased coinage → lowered purchasing power even after Elizabeth's recoinage"
+          },
+          {
+            "hint": "Monastic charity",
+            "bullet": "Closing monasteries earlier in the century removed traditional almsgiving → left hungry rural families unsupported"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "POPULATION GROWTH",
+            "stem": "Climbing sharply from three million to ____________ million by 1588, England’s population outstripped local ____________ supplies."
+          },
+          {
+            "badge": "HARVEST SHOCKS",
+            "stem": "Wet summers in the 1570s ruined grain ____________, pushing everyday ____________ prices and cottage rents sharply upward."
+          },
+          {
+            "badge": "SQUEEZED PAY",
+            "stem": "With surplus workers competing for jobs and the 1563 ____________ capping maximum pay, real ____________ plunged."
+          }
+        ],
+        "watch_out": "Rising population did not create prosperity for farmhands—more mouths meant higher bread prices while surplus labour drove real wages down.",
+        "prose_hash": "894ae2ea04",
+        "prose_fp": "036e599e",
+        "question_hash": "b6065b0e22"
+      },
+      {
+        "stage": 2,
+        "prose_hash": "710bdf9d6d",
+        "question_hash": "d3b90fc273",
+        "passage": [
+          {
+            "hint": "Woollen export boom",
+            "bullet": "English woollen cloth formed over 80% of exports → made commercial sheep rearing far richer than wheat"
+          },
+          {
+            "hint": "Hedged common land",
+            "bullet": "Midland landlords enclosed shared village strip-fields and common grazing → stripped cottagers of land and firewood"
+          },
+          {
+            "hint": "Collapsing farm jobs",
+            "bullet": "Enclosed sheep flocks needed barely one tenth the workers of grain crops → threw rural families out of work"
+          },
+          {
+            "hint": "Harsh rack-renting",
+            "bullet": "Greedy landlords raised cottage rents and entry fees beyond peasant reach → drove evicted families towards towns"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Foreign cloth embargo",
+            "bullet": "Spanish trade embargoes in the Netherlands halted Antwerp cloth sales → caused sudden rural spinning unemployment"
+          },
+          {
+            "hint": "Landless migration",
+            "bullet": "Evicted cottagers walked towards London seeking work → swelled numbers labelled vagrants by nervous magistrates"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "WOOL PROFITS",
+            "stem": "Because woollen cloth made up over ____________ of English exports, Midland landlords carried out ____________ for sheep pasture."
+          },
+          {
+            "badge": "LOST FARM JOBS",
+            "stem": "Turning village grain strips into enclosed sheep flocks devastated workers because sheep needed barely ____________ the farmhands."
+          },
+          {
+            "badge": "RURAL EVICTION",
+            "stem": "Combined with greedy landlords practising ____________ and sudden cloth slumps, evicted families drifted towards ____________ seeking food."
+          }
+        ],
+        "watch_out": "Enclosure did not affect every English village equally—it hit Midland grain-growing counties hardest, where turning arable strips into sheep pastures cut jobs sharply.",
+        "prose_fp": "b2ba0e7a"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "b5c9c11ac5",
+        "question_hash": "32cd2022a3",
+        "passage": [
+          {
+            "hint": "Deserving impotent poor",
+            "bullet": "Parishes helped orphans, widows, sick, and elderly unable to work → supported as deserving poor through rates"
+          },
+          {
+            "hint": "Idle vagabond fear",
+            "bullet": "Able-bodied wanderers were condemned as idle poor → feared for spreading crime, plague, and disorder"
+          },
+          {
+            "hint": "Pamphlet panic spread",
+            "bullet": "Pamphlets and ballads warned of wandering tricksters → pushed Parliament towards tougher national poor laws"
+          }
+        ],
+        "context": [
+          {
+            "hint": "1569 northern uprising",
+            "bullet": "Rootless poor joined the 1569 Northern Revolt → convinced Privy Councillors vagrancy threatened Crown security"
+          },
+          {
+            "hint": "Printing press",
+            "bullet": "Cheap woodcut pamphlets circulated widely among literate gentry → stereotyped all unemployed migrants as criminals"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DESERVING POOR",
+            "stem": "Tudor officials willingly supported orphans, widows, and the sick as ____________ poor using a compulsory parish ____________."
+          },
+          {
+            "badge": "FEAR OF DISORDER",
+            "stem": "Without a local police force, nervous magistrates feared able-bodied ____________ spread crime, ____________, and disorder."
+          },
+          {
+            "badge": "TOUGHER LAWS",
+            "stem": "Popular pamphlets warning of dishonest ____________ convinced Elizabethan MPs that tougher national ____________ were needed."
+          }
+        ],
+        "watch_out": "Tudor authorities did not treat all poor people the same—they helped the impotent poor while punishing able-bodied vagrants.",
+        "prose_fp": "b97a10e8"
+      },
+      {
+        "stage": 4,
+        "prose_hash": "c2922443ef",
+        "question_hash": "f26d7c096a",
+        "passage": [
+          {
+            "hint": "Compulsory poor rate",
+            "bullet": "1572 Vagabonds Act forced JPs to register deserving paupers and tax householders weekly → jailed refusers"
+          },
+          {
+            "hint": "Parish Overseers appointed",
+            "bullet": "New Overseers of the Poor collected local rates → distributed weekly relief to the impotent poor"
+          },
+          {
+            "hint": "Whipping and ear-boring",
+            "bullet": "Unlicensed beggars aged over fourteen were whipped until bloody → burned through the ear with a hot iron"
+          },
+          {
+            "hint": "Hanging for repeaters",
+            "bullet": "Any convicted vagrant caught begging again within sixty days → faced hanging as a felon"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Post-rebellion timing",
+            "bullet": "Passed soon after the 1569 Northern Revolt and 1571 Ridolfi Plot → reflected heightened state insecurity"
+          },
+          {
+            "hint": "Reluctant executioners",
+            "bullet": "Many local magistrates shrank from hanging mere beggars → exposed limits of pure deterrence by 1576"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "COMPULSORY RELIEF",
+            "stem": "Under the 1572 Vagabonds Act, JPs kept a parish ____________ and taxed residents through a weekly ____________."
+          },
+          {
+            "badge": "BRUTAL DETERRENCE",
+            "stem": "Aiming to stop unlicensed begging, the law whipped vagrants aged over fourteen and burned their ____________."
+          },
+          {
+            "badge": "REPEAT OFFENDERS",
+            "stem": "While parish relief aided the helpless, any vagrant caught begging a second time faced prison or ____________."
+          }
+        ],
+        "watch_out": "Do not see the 1572 Act as purely cruel—it also forced every parish to keep a poor register and raise weekly relief taxes.",
+        "prose_fp": "773656bc"
+      },
+      {
+        "stage": 5,
+        "prose_hash": "d70c88f3e1",
+        "question_hash": "c9effb0a1c",
+        "passage": [
+          {
+            "hint": "Raw work materials",
+            "bullet": "1576 Poor Relief Act recognised cloth-slump unemployment → ordered parishes to supply wool, hemp, flax, and iron"
+          },
+          {
+            "hint": "County Bridewell labour",
+            "bullet": "Stubborn vagrants refusing paid parish work → sent to county Houses of Correction for hard labour"
+          },
+          {
+            "hint": "National relief system",
+            "bullet": "Together with the 1563 and 1572 laws → 1576 Act built a national framework of parish relief"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Municipal models",
+            "bullet": "Progressive Protestant towns like Norwich and Ipswich pioneered municipal poor schemes → inspired Parliament's 1576 Act"
+          },
+          {
+            "hint": "Later foundation",
+            "bullet": "1572 and 1576 Acts laid the local framework → led later to the 1601 Poor Law"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PARISH WORK STOCKS",
+            "stem": "When cloth slumps left willing weavers jobless, the 1576 ____________ ordered parishes to buy ____________ and flax."
+          },
+          {
+            "badge": "COUNTY BRIDEWELLS",
+            "stem": "Stubborn vagrants who refused paid spinning work were sent to a ____________ for hard ____________ rather than hanging."
+          },
+          {
+            "badge": "NATIONAL FRAMEWORK",
+            "stem": "Taken alongside the 1563 and 1572 laws, the 1576 Act built a national ____________ of parish ____________."
+          }
+        ],
+        "watch_out": "The 1576 Poor Relief Act recognised genuine unemployment for the first time, offering paid spinning work alongside Bridewells for refusers.",
+        "prose_fp": "9d1750e7"
+      }
+    ],
+    "lesson_3_3": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Solar latitude",
+            "bullet": "Brass astrolabes and steadier marine quadrants measured sun or Polaris angles → fixed north-south latitude offshore"
+          },
+          {
+            "hint": "Translated manuals",
+            "bullet": "Martin Cortes's translated 1561 navigation manual → spread Spanish astronomical techniques to English sea captains"
+          },
+          {
+            "hint": "1569 world map",
+            "bullet": "Mercator's 1569 flat grid map aligned latitude and longitude → allowed accurate straight-line compass plotting"
+          },
+          {
+            "hint": "Speed and bearing",
+            "bullet": "Magnetic compasses paired with knotted log-and-line ropes → measured ship speed for safer Atlantic crossings"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Printing accuracy",
+            "bullet": "Printed copperplate sea charts replaced hand-copied portolans → eliminated copying errors across English fleets"
+          },
+          {
+            "hint": "Oceanic ambition",
+            "bullet": "Breaking out of coastal European waters → enabled Hawkins, Frobisher, and Drake to brave open oceans"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "FIXING LATITUDE",
+            "stem": "Sighting the sun or stars with brass ____________ and steadier ____________ let Elizabethan sailors fix north-south latitude."
+          },
+          {
+            "badge": "ACCURATE CHARTS",
+            "stem": "In 1569, Flemish mapmaker ____________ transformed ocean plotting by printing a flat world map with parallel ____________."
+          },
+          {
+            "badge": "SAFER CROSSINGS",
+            "stem": "Reading a translated Spanish manual and checking ship speed with a ____________ helped captains cross oceans ____________."
+          }
+        ],
+        "watch_out": "Astrolabes and quadrants measured north-south latitude only—Elizabethan sailors still could not measure east-west longitude accurately at sea.",
+        "prose_hash": "033a251970",
+        "prose_fp": "55e588ea",
+        "question_hash": "a44e1e6da4"
+      },
+      {
+        "stage": 2,
+        "prose_hash": "703adae32a",
+        "question_hash": "f8edd7daaa",
+        "passage": [
+          {
+            "hint": "Race-built galleon hulls",
+            "bullet": "John Hawkins replaced tall medieval carracks with lower race-built galleons → cut wind drag and added cargo space"
+          },
+          {
+            "hint": "Square and lateen sails",
+            "bullet": "Combining square mainsails with triangular lateen stern sails → gave ships downwind speed and agile windward steering"
+          },
+          {
+            "hint": "Long-range bronze guns",
+            "bullet": "Full-length gun decks mounted heavy, long-range bronze cannons → battered enemy hulls safely from long range"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Dual naval role",
+            "bullet": "Privateering galleons doubled as royal warships in crisis → formed the core fleet at Gravelines"
+          },
+          {
+            "hint": "Royal dockyard reforms",
+            "bullet": "Hawkins reformed Royal Navy dockyards from the 1570s → cut corruption and standardised durable ship construction"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "RACE-BUILT HULLS",
+            "stem": "From the early 1570s, Navy Treasurer ____________ replaced tall carracks with lower, sleeker ____________ galleons."
+          },
+          {
+            "badge": "IMPROVED RIGGING",
+            "stem": "Combining broad square mainsails with triangular ____________ sails on the stern helped English captains steer into the ____________."
+          },
+          {
+            "badge": "LONGER FIREPOWER",
+            "stem": "Full-length gun decks carrying heavy bronze ____________ allowed English warships to batter enemy hulls from ____________ range."
+          }
+        ],
+        "watch_out": "Hawkins’s race-built galleons were not just faster warships—roomier lower holds also stored months of food and water for ocean voyages.",
+        "prose_fp": "b529f8d5"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "5725872d54",
+        "question_hash": "df34466320",
+        "passage": [
+          {
+            "hint": "Antwerp trade loss",
+            "bullet": "Conflict with Spain disrupted Antwerp’s cloth market → forced English merchants to hunt new trade routes"
+          },
+          {
+            "hint": "Joint-stock companies",
+            "bullet": "Investors pooled money in joint-stock companies → shared high costs and risks of distant ocean voyages"
+          },
+          {
+            "hint": "Brutal Atlantic trade",
+            "bullet": "John Hawkins captured enslaved Africans in the 1560s → sold them in Spanish America for silver and sugar"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Iberian monopoly",
+            "bullet": "Spain and Portugal controlled southern routes round Africa and South America → pushed Englishmen northward"
+          },
+          {
+            "hint": "Domestic stability",
+            "bullet": "Diversifying beyond Flemish cloth markets → cushioned English weavers and Crown customs duties against Spanish embargoes"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "NEW TRADE ROUTES",
+            "stem": "When conflict with Spain disrupted Antwerp’s ____________ market, English merchants searched globally for Asian ____________ and silks."
+          },
+          {
+            "badge": "SHARED RISK",
+            "stem": "To fund expensive distant voyages without risking ruin, investors pooled money inside ____________ companies."
+          },
+          {
+            "badge": "TRANSATLANTIC SLAVERY",
+            "stem": "During the 1560s, Captain ____________ sailed to West Africa and sold enslaved Africans in Spanish America for ____________."
+          }
+        ],
+        "watch_out": "Joint-stock companies let merchants share the huge cost and failure risk of long ocean voyages rather than risking one fortune.",
+        "prose_fp": "a6d4afcc"
+      },
+      {
+        "stage": 4,
+        "prose_hash": "3706fb0ee4",
+        "question_hash": "d9b1223727",
+        "passage": [
+          {
+            "hint": "Strait of Magellan",
+            "bullet": "Sailing from Plymouth in 1577 with five ships → only Drake’s Golden Hind survived the Strait of Magellan"
+          },
+          {
+            "hint": "Pacific silver raids",
+            "bullet": "Raiding unfortified Chile and Peru ports → captured the Spanish silver galleon Cacafuego in March 1579"
+          },
+          {
+            "hint": "California and return",
+            "bullet": "Repaired in California and claimed Nova Albion → crossed the Pacific and Africa back to Plymouth in 1580"
+          }
+        ],
+        "context": [
+          {
+            "hint": "1568 Mexican ambush",
+            "bullet": "Spain's 1568 ambush at San Juan de Ulúa → fuelled Drake's determination to raid Spanish silver"
+          },
+          {
+            "hint": "Unguarded coast",
+            "bullet": "Spanish Pacific ports expected zero English warships beyond South America → left treasure ships lightly defended"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "MAGELLAN STRAIT",
+            "stem": "Leaving Plymouth in December 1577 with five ships, only Drake’s ____________ reached the open ____________ Ocean."
+          },
+          {
+            "badge": "PACIFIC TREASURE",
+            "stem": "Raiding unfortified Spanish ports along Chile and Peru, Drake captured the silver galleon ____________ in March ____________."
+          },
+          {
+            "badge": "CALIFORNIA LANDING",
+            "stem": "After repairing on California’s coast and claiming ____________, Drake crossed the Pacific and rounded ____________ home."
+          }
+        ],
+        "watch_out": "Drake set off in 1577 with five ships, yet only his flagship the Golden Hind survived the Strait of Magellan to cross the Pacific.",
+        "prose_fp": "824690d3"
+      },
+      {
+        "stage": 5,
+        "prose_hash": "92e9d1893c",
+        "question_hash": "faf2df56dd",
+        "passage": [
+          {
+            "hint": "Huge 4,700% profit",
+            "bullet": "£400,000 in captured Spanish treasure yielded 4,700% returns → helped pay off Elizabeth’s royal debts"
+          },
+          {
+            "hint": "Charts and claims",
+            "bullet": "Drake claimed Nova Albion on North America’s coast → gathered vital charts of global winds and currents"
+          },
+          {
+            "hint": "Prestige and tension",
+            "bullet": "Elizabeth’s 1581 knighthood boosted English naval prestige → inspired future voyages while sharpening Spanish anger"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Annexation of Portugal",
+            "bullet": "Philip II seized Portugal and its fleet in 1580 → made Elizabeth's 1581 provocation deeply risky"
+          },
+          {
+            "hint": "National morale",
+            "bullet": "First English captain to complete a circumnavigation → fostered fearless maritime confidence ahead of 1588"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "ROYAL DEBT RELIEF",
+            "stem": "Bringing home around £400,000 in Spanish treasure gave backers a ____________ return and helped clear ____________ debts."
+          },
+          {
+            "badge": "GLOBAL NAVIGATION",
+            "stem": "Beyond plunder, Drake claimed ____________ on North America’s coast and charted global ____________ and ocean currents."
+          },
+          {
+            "badge": "SHARPER RIVALRY",
+            "stem": "Celebrated when Elizabeth knighted him in ____________, Drake’s voyage inspired overseas settlement while pushing Spain towards ____________."
+          }
+        ],
+        "watch_out": "Drake’s circumnavigation did more than bring treasure—his wind charts and 1581 knighthood boosted English ambition while angering Spain.",
+        "prose_fp": "6e80f28f"
+      }
+    ],
+    "lesson_3_4": [
+      {
+        "stage": 1,
+        "prose_hash": "364c6d30af",
+        "question_hash": "df54594d4d",
+        "passage": [
+          {
+            "hint": "1584 royal patent",
+            "bullet": "Elizabeth granted Sir Walter Raleigh a 1584 patent → authorised private funds to settle unclaimed American lands"
+          },
+          {
+            "hint": "Trade and gold",
+            "bullet": "Raleigh hoped Virginia would yield gold and raw materials → open new markets and privateering bases against Spain"
+          },
+          {
+            "hint": "1584 Roanoke scouts",
+            "bullet": "Scouts praised Roanoke’s fertile soil and friendly Indigenous peoples → brought two men back to help plan"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Half-brother's earlier voyage",
+            "bullet": "Humphrey Gilbert drowned returning from Newfoundland in 1583 → passed North American colonial ambition to Raleigh"
+          },
+          {
+            "hint": "Worsening Spanish ties",
+            "bullet": "1584 Treaty of Joinville allied Catholic France and Spain → made Atlantic naval bases urgent"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "ROYAL PATENT",
+            "stem": "In 1584, Elizabeth granted royal favourite ____________ a patent to settle unclaimed lands he named ____________."
+          },
+          {
+            "badge": "COLONIAL MOTIVES",
+            "stem": "Beyond seeking gold and new markets for ____________ cloth, Raleigh wanted a base to raid ____________ treasure fleets."
+          },
+          {
+            "badge": "ROANOKE SCOUTS",
+            "stem": "Returning from Roanoke Island in 1584, scouts praised its fertile ____________ and brought two ____________ men to England."
+          }
+        ],
+        "watch_out": "Walter Raleigh never sailed to Virginia himself—he raised private funds under his 1584 royal patent and sent scouts and governors.",
+        "prose_fp": "dfc43d41"
+      },
+      {
+        "stage": 2,
+        "prose_hash": "286d7cb5fc",
+        "question_hash": "aeb165abf7",
+        "passage": [
+          {
+            "hint": "Algonquian language guides",
+            "bullet": "Manteo and Wanchese taught Algonquian to scientist Thomas Harriot and artist John White → aided early contact"
+          },
+          {
+            "hint": "Divided expedition command",
+            "bullet": "Raleigh sent 107 colonists in April 1585 → sea commander Sir Richard Grenville clashed bitterly with governor Ralph Lane"
+          },
+          {
+            "hint": "Too many gentlemen",
+            "bullet": "Half the 1585 settlers were soldiers and gentlemen chasing quick gold → scorned tough frontier farm work"
+          },
+          {
+            "hint": "Missing survival trades",
+            "bullet": "Too few skilled farmers, masons, and winter fishermen sailed → left the Roanoke fort unable to feed itself"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Valuable specialists",
+            "bullet": "Scientist Harriot and artist White learned Algonquian from Manteo → could not offset missing farmers"
+          },
+          {
+            "hint": "Spanish gold myth",
+            "bullet": "Stories of easy Aztec and Inca silver → lured greedy gentlemen ill-suited to frontier farming"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DIVIDED LEADERSHIP",
+            "stem": "Sending seven ships carrying ____________ colonists in April 1585 faltered when sea commander ____________ clashed with Ralph Lane."
+          },
+          {
+            "badge": "WRONG SKILL MIX",
+            "stem": "Because half the settlers were ____________ chasing quick gold, the colony lacked enough ____________ and masons."
+          },
+          {
+            "badge": "EARLY VULNERABILITY",
+            "stem": "Even with Algonquian guides ____________ and Wanchese helping Harriot and White, missing skills left the fort short of ____________."
+          }
+        ],
+        "watch_out": "Do not blame only Native hostility for 1585’s failure—Raleigh sent too many soldiers and gentlemen instead of farmers and masons.",
+        "prose_fp": "758e1a5e"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Late departure",
+            "bullet": "Sailing from Plymouth on 9 April 1585 → arrived too late to plant spring English crops"
+          },
+          {
+            "hint": "Inlet sandbar grounding",
+            "bullet": "Flagship Tiger hit an Ocracoke sandbar → seawater ruined seed corn, salt, peas, and gunpowder"
+          },
+          {
+            "hint": "Reliance on locals",
+            "bullet": "Settlers relied on Native maize and woven Secotan fish traps → lacked skills to mend them"
+          },
+          {
+            "hint": "Deadly epidemics",
+            "bullet": "Unfamiliar European diseases killed villagers across Roanoke → bred deep Algonquian suspicion towards English demands"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Barrier coastline",
+            "bullet": "Shallow Outer Banks sandbars blocked deep-draught ships → revealed Roanoke Island's poor harbour choice"
+          },
+          {
+            "hint": "Damaged muskets",
+            "bullet": "Ruined gunpowder weakened hunting capacity → forced soldiers to beg or bully Native villages for food"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "SANDBAR DISASTER",
+            "stem": "Arriving too late in summer for spring planting, flagship ____________ hit a sandbar and spoiled vital ____________."
+          },
+          {
+            "badge": "EMPTY STORES",
+            "stem": "Once Grenville sailed home for supplies, Lane’s 108 men lacked crops and depended on ____________ peoples for ____________."
+          },
+          {
+            "badge": "DEADLY DISEASES",
+            "stem": "Unfamiliar European illnesses killed villagers across Roanoke just as hungry ____________ pushed harder for ____________."
+          }
+        ],
+        "watch_out": "The flagship Tiger was flooded on a sandbar, not sunk to the seabed—losing its dry seed corn and salt crippled the colony's self-sufficiency.",
+        "prose_hash": "bf289caf94",
+        "prose_fp": "787f6560",
+        "question_hash": "185a99c09e"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Missing silver cup",
+            "bullet": "Grenville burned Aquascogoc village in July 1585 over one silver cup → poisoned early Secotan goodwill"
+          },
+          {
+            "hint": "Drought resistance",
+            "bullet": "Spring 1586 drought left Secotan families hungry → Chief Wingina halted maize trade and rallied tribes"
+          },
+          {
+            "hint": "Pre-emptive parley trap",
+            "bullet": "Lane staged a pre-emptive parley ambush on 1 June 1586 → killed Wingina but alienated neighbours"
+          },
+          {
+            "hint": "Total food blockade",
+            "bullet": "Algonquians severed all food supplies immediately → starving colonists evacuated on 18 June aboard Drake's fleet"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Caribbean detour",
+            "bullet": "Drake stopped at Roanoke after raiding Spanish Caribbean ports → offered sudden rescue before Grenville's resupply"
+          },
+          {
+            "hint": "Military mindset",
+            "bullet": "Lane treated Roanoke like an Irish garrison → used lethal force instead of patient diplomacy"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "BROKEN RELATIONS",
+            "stem": "Relations soured after Grenville burned ____________ over a silver cup and severe ____________ hit the Carolina coast."
+          },
+          {
+            "badge": "FATAL RAID",
+            "stem": "When local Secotan ruler ____________ halted maize trading during drought, Governor Lane killed him in a ____________ raid."
+          },
+          {
+            "badge": "EMERGENCY FLIGHT",
+            "stem": "Cut off from all local food trade, starving settlers boarded ____________’s ships in June 1586 and abandoned ____________."
+          }
+        ],
+        "watch_out": "Killing Chief Wingina did not secure English control—because colonists could not grow or catch their own food, Native boycotts forced immediate evacuation.",
+        "prose_hash": "03e1e19c7f",
+        "prose_fp": "8caba72f",
+        "question_hash": "5a4ab0e1e8"
+      },
+      {
+        "stage": 5,
+        "prose_hash": "d54e8e57e9",
+        "question_hash": "5af7977b28",
+        "passage": [
+          {
+            "hint": "1587 family colony",
+            "bullet": "Governor John White led 118 men, women, and children in May 1587 → granddaughter Virginia Dare born on Roanoke"
+          },
+          {
+            "hint": "Urgent supply voyage",
+            "bullet": "Dropped back on Roanoke instead of Chesapeake Bay, White sailed home days later for urgent fresh supplies"
+          },
+          {
+            "hint": "Armada ship requisition",
+            "bullet": "Elizabeth held every ocean-going ship against the 1588 Spanish Armada → blocked White’s relief voyages for three years"
+          },
+          {
+            "hint": "Silent CROATOAN mystery",
+            "bullet": "Returning in August 1590, White found the ‘Lost Colony’ vanished → only CROATOAN carved into a palisade post"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Structural lesson",
+            "bullet": "Private investor funding proved too fragile during national war → guided permanent Jamestown planning after 1607"
+          },
+          {
+            "hint": "Scientific legacy",
+            "bullet": "Harriot's Brief and True Report and White's watercolours → preserved priceless Algonquian knowledge for future colonists"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "FAMILY SETTLEMENT",
+            "stem": "Sending families instead of soldiers in May 1587, governor ____________ brought 115 colonists, including newborn ____________."
+          },
+          {
+            "badge": "ARMADA DELAY",
+            "stem": "Sailing home for supplies, John White was stranded for three years when Elizabeth held every ship against ____________."
+          },
+          {
+            "badge": "VANISHED COLONY",
+            "stem": "Reaching silent Roanoke Island in August 1590, White found the settlers gone and only ____________ carved on a ____________."
+          }
+        ],
+        "watch_out": "CROATOAN carved on a post had no Maltese cross beside it—White’s distress sign—suggesting the settlers may have moved peacefully nearby.",
+        "prose_fp": "ec1f5e28"
+      }
+    ]
+  }
+}

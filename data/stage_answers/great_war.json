@@ -1,0 +1,1368 @@
+{
+  "unit_id": "great_war",
+  "plain_english_verified": true,
+  "lessons": {
+    "lesson_1": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Blood and Iron",
+            "bullet": "Bismarck’s 1862 Blood and Iron speech put armed force ahead of talk → drove German unity"
+          },
+          {
+            "hint": "Industrial weaponry",
+            "bullet": "Modern railways and fast-loading Krupp steel guns → gave Prussian armies rapid, deadly firepower"
+          },
+          {
+            "hint": "Northern rivals",
+            "bullet": "Prussia outgunned Denmark and rival Austria → secured unchallenged dominance across Northern Germany"
+          }
+        ],
+        "context": [
+          {
+            "hint": "German trade union",
+            "bullet": "Prussia’s Zollverein trade zone excluded Austria → bound German states economically to Berlin before war"
+          },
+          {
+            "hint": "39 German states",
+            "bullet": "Thirty-nine separate German states lacked central authority → enabled industrial Prussia to reshape Central Europe"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "BLOOD AND IRON",
+            "stem": "Rejecting peaceful talk in 1862, ____________ argued that ____________ alone would unite the divided German states."
+          },
+          {
+            "badge": "MILITARY EDGE",
+            "stem": "Using ____________ railways and fast-loading ____________ guns, Prussian armies easily beat older rivals."
+          },
+          {
+            "badge": "NORTHERN VICTORIES",
+            "stem": "Victories over ____________ and ____________ left Prussia as the strongest power in Northern Germany."
+          }
+        ],
+        "watch_out": "Prussia was the leading northern German kingdom that unified Germany—do not confuse Prussia with Tsarist Russia.",
+        "prose_hash": "c1b20cb8a6",
+        "prose_fp": "0250cc21",
+        "question_hash": "797f6def17"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Southern kingdoms",
+            "bullet": "Bismarck provoked war with France in July 1870 → rallied independent southern German states together"
+          },
+          {
+            "hint": "Military encirclement",
+            "bullet": "Prussian forces trapped Emperor Napoleon III and 80,000 French troops at Sedan → ended his rule"
+          },
+          {
+            "hint": "Imperial coronation",
+            "bullet": "German princes crowned Kaiser Wilhelm I inside Versailles in January 1871 → forged unified Reich"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Balance overturned",
+            "bullet": "Unified Germany replaced France as mainland Europe’s leading industrial and military superpower"
+          },
+          {
+            "hint": "Symbolic venue",
+            "bullet": "Proclaiming the Reich inside France’s royal Hall of Mirrors → deepened lasting French national humiliation"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "NATIONAL RALLY",
+            "stem": "By provoking conflict with France in July 1870, Bismarck persuaded ____________ to join Prussia."
+          },
+          {
+            "badge": "DECISIVE ENCIRCLEMENT",
+            "stem": "Trapping ____________ alongside ____________ soldiers at Sedan shattered France’s imperial government."
+          },
+          {
+            "badge": "IMPERIAL BIRTH",
+            "stem": "On 18 January 1871, German princes proclaimed ____________ inside Versailles, transforming Europe’s power balance."
+          }
+        ],
+        "watch_out": "Kaiser Wilhelm I was crowned inside France’s Palace of Versailles in 1871—not in Berlin, making French humiliation deliberate.",
+        "prose_hash": "b2f915960d",
+        "prose_fp": "1fd33a22",
+        "question_hash": "d4946abf9e"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Heavy war fine",
+            "bullet": "France had to pay 5 billion gold francs → crippled French state finances after defeat"
+          },
+          {
+            "hint": "Military occupation",
+            "bullet": "German troops occupied French cities until full payment → served as a daily national humiliation"
+          },
+          {
+            "hint": "Border annexation",
+            "bullet": "Germany seized coal- and iron-rich Alsace-Lorraine → stripped France of vital border land and industry"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Forty years of anger",
+            "bullet": "Harsh Frankfurt terms poisoned Franco-German relations for forty years → blocked lasting peace"
+          },
+          {
+            "hint": "Strategic frontier",
+            "bullet": "Control of Metz and frontier passes → pushed German armies closer to the French heartland"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "FINANCIAL PENALTY",
+            "stem": "Under the harsh 1871 treaty, German occupation soldiers stayed in French cities until ____________ was paid."
+          },
+          {
+            "badge": "RESOURCE LOSS",
+            "stem": "Taking the border lands of ____________ cost France valuable ____________ reserves alongside loyal citizens."
+          },
+          {
+            "badge": "FORTY YEARS OF ANGER",
+            "stem": "Rather than bringing lasting peace, these harsh terms poisoned ____________ for the next forty years."
+          }
+        ],
+        "watch_out": "Do not confuse the 1871 Treaty of Frankfurt with the 1919 Treaty of Versailles—Frankfurt punished France after 1870.",
+        "prose_hash": "96a49c995e",
+        "prose_fp": "d5942ffe",
+        "question_hash": "a2e7b7d4d8"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Classroom mourning",
+            "bullet": "Primary teachers draped Alsace-Lorraine in black crepe on wall maps → kept loss visible daily"
+          },
+          {
+            "hint": "Patriotic schooling",
+            "bullet": "French pupils were taught to mourn lost provinces → raised a generation hungry for revenge"
+          },
+          {
+            "hint": "Compulsory army service",
+            "bullet": "Universal conscription at age twenty → trained millions of young Frenchmen for future continental war"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Treaty root",
+            "bullet": "Anger over the 1871 Treaty of Frankfurt → turned reclaiming Alsace-Lorraine into a sacred duty"
+          },
+          {
+            "hint": "Standing reserves",
+            "bullet": "Mass peacetime conscription across Europe → ensured any future diplomatic clash involved million-man armies"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CLASSROOM RITUAL",
+            "stem": "Every morning in French primary schools, maps of the eastern border were covered in ____________ to mourn lost land."
+          },
+          {
+            "badge": "PATRIOTIC MINDSET",
+            "stem": "Growing up under the cult of revanche, pupils saw winning back ____________ as their patriotic duty."
+          },
+          {
+            "badge": "CITIZEN ARMY",
+            "stem": "Using compulsory ____________ for men aged ____________ built a huge reserve trained for war."
+          }
+        ],
+        "watch_out": "Revanche means national vengeance and recovery of lost territory—do not confuse it with internal political revolution.",
+        "prose_hash": "2363990425",
+        "prose_fp": "80ca879b",
+        "question_hash": "51fc839e3b"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Two-front war fear",
+            "bullet": "Bismarck dreaded a two-front war against France in the west and Russia in the east"
+          },
+          {
+            "hint": "Secret pact",
+            "bullet": "The secret 1887 Reinsurance Treaty with Tsarist Russia → pledged mutual neutrality in major wars"
+          },
+          {
+            "hint": "French isolation",
+            "bullet": "Keeping St Petersburg tied to Berlin → denied vengeful France any powerful continental ally"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Austrian tie",
+            "bullet": "Bismarck already held the 1879 Dual Alliance with Austria-Hungary → balanced rival eastern empires carefully"
+          },
+          {
+            "hint": "Post-1890 reversal",
+            "bullet": "Dropping this Russian treaty after Bismarck’s 1890 dismissal → drove Russia straight into French arms"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TWO-FRONT FEAR",
+            "stem": "Worried about fighting on ____________ at the same time, Bismarck used careful diplomacy in Europe."
+          },
+          {
+            "badge": "NEUTRALITY PACT",
+            "stem": "Negotiating the secret 1887 ____________ secured Russian ____________ if France attacked Germany."
+          },
+          {
+            "badge": "DIPLOMATIC GOAL",
+            "stem": "Preventing a Franco-Russian partnership kept ____________ isolated and unable to wage a war of revanche."
+          }
+        ],
+        "watch_out": "The 1887 Reinsurance Treaty promised neutrality rather than joint invasion—Bismarck wanted peace to protect Germany’s 1871 gains.",
+        "prose_hash": "584a04ace1",
+        "prose_fp": "029f589e",
+        "question_hash": "a29d893c4e"
+      }
+    ],
+    "lesson_2": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Industrial resources",
+            "bullet": "Industrial powers craved rubber, copper, palm oil, and cotton → fuelled fierce competition in Africa"
+          },
+          {
+            "hint": "Preventing war",
+            "bullet": "Bismarck hosted the 1884 Berlin Conference → set agreed rules to stop rival Europeans clashing"
+          },
+          {
+            "hint": "Conquest surge",
+            "bullet": "Demanding proof of effective occupation on the ground → triggered a rapid race inland"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Zero African voice",
+            "bullet": "Zero African rulers were invited to Berlin → arbitrary colonial borders carved through existing kingdoms"
+          },
+          {
+            "hint": "Bismarck’s motive",
+            "bullet": "Bismarck encouraged French colonial expansion overseas → distracted Paris from mourning lost Alsace-Lorraine"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "ECONOMIC HUNGER",
+            "stem": "Hungry for industrial raw materials such as ____________, European powers raced to claim African territory."
+          },
+          {
+            "badge": "DIPLOMATIC SUMMIT",
+            "stem": "Hosting the 1884 ____________ allowed Bismarck to regulate colonial claims before rival empires fought."
+          },
+          {
+            "badge": "UNINTENDED RUSH",
+            "stem": "Insisting on proof of ____________ forced European armies to march rapidly into the African interior."
+          }
+        ],
+        "watch_out": "Bismarck hosted the 1884 Berlin Conference to prevent European colonial wars—not to grab the largest empire for Germany.",
+        "prose_hash": "fbd42e2c7d",
+        "prose_fp": "63d0fbc2",
+        "question_hash": "e43afda737"
+      },
+      {
+        "stage": 2,
+        "prose_hash": "ba3dd64f74",
+        "question_hash": "957b9a9fa9",
+        "passage": [
+          {
+            "hint": "Sacking Bismarck",
+            "bullet": "In March 1890, impatient Kaiser Wilhelm II forced cautious Chancellor Bismarck to resign"
+          },
+          {
+            "hint": "World Policy ambition",
+            "bullet": "Wilhelm launched Weltpolitik to turn industrial Germany into a global empire"
+          },
+          {
+            "hint": "Place in the sun",
+            "bullet": "Ministers demanded colonies across Africa and the Pacific → needed a strong ocean battlefleet"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Dropped Russian treaty",
+            "bullet": "Wilhelm let the 1887 Reinsurance Treaty expire in 1890 → freed Russia to ally with France"
+          },
+          {
+            "hint": "Growing German industry",
+            "bullet": "Surging German steel and coal output after 1871 → pushed Berlin to demand world-power status"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "SACKING BISMARCK",
+            "stem": "In March 1890, young Kaiser Wilhelm II forced ____________ to resign because he wanted ____________."
+          },
+          {
+            "badge": "NEW FOREIGN POLICY",
+            "stem": "Launching ____________, or World Policy, Wilhelm aimed to rival ____________ with overseas colonies."
+          },
+          {
+            "badge": "NAVAL CONSEQUENCE",
+            "stem": "Demanding Germany’s rightful ____________ meant building an ocean battlefleet that alarmed ____________."
+          }
+        ],
+        "watch_out": "Weltpolitik broke sharply with Bismarck’s cautious European policy—chasing overseas colonies directly alarmed Britain and France.",
+        "prose_fp": "4241cdbb"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "8110fa186a",
+        "question_hash": "8ab534df80",
+        "passage": [
+          {
+            "hint": "White horse arrival",
+            "bullet": "In March 1905, Kaiser Wilhelm II rode into Tangier → sparked the First Moroccan Crisis"
+          },
+          {
+            "hint": "Backing Moroccan freedom",
+            "bullet": "Wilhelm declared Morocco independent → tried to block growing French control there"
+          },
+          {
+            "hint": "Testing Anglo-French ties",
+            "bullet": "Berlin aimed to split the 1904 Entente Cordiale → gambled Britain would abandon France"
+          }
+        ],
+        "context": [
+          {
+            "hint": "1904 colonial deal",
+            "bullet": "Under the 1904 Entente Cordiale, Britain backed France in Morocco in return for Egypt"
+          },
+          {
+            "hint": "Weakened Russian ally",
+            "bullet": "France’s ally Russia was reeling from defeat against Japan in 1905 → emboldened Wilhelm’s gamble"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TANGIER ARRIVAL",
+            "stem": "Riding into ____________ on a white horse in March 1905, Kaiser Wilhelm II declared Morocco ____________."
+          },
+          {
+            "badge": "REAL MOTIVE",
+            "stem": "Rather than caring about Moroccan freedom, Wilhelm wanted to test and break the 1904 ____________."
+          },
+          {
+            "badge": "TIMING OF THE GAMBLE",
+            "stem": "With France’s ally ____________ weakened by war in Asia, Berlin gambled Britain would ____________."
+          }
+        ],
+        "watch_out": "Wilhelm did not truly care about Moroccan independence—he used Morocco to test whether Britain would stand by France.",
+        "prose_fp": "1584684e"
+      },
+      {
+        "stage": 4,
+        "prose_hash": "8590e01928",
+        "question_hash": "8cc91a9dbc",
+        "passage": [
+          {
+            "hint": "Outvoted in Spain",
+            "bullet": "At the 1906 Algeciras Conference, Britain, Russia, Spain, and Italy outvoted Germany twelve to two"
+          },
+          {
+            "hint": "Lonely German isolation",
+            "bullet": "Only Austria-Hungary stood beside Berlin → left Kaiser Wilhelm deeply humiliated"
+          },
+          {
+            "hint": "Closer Anglo-French defence",
+            "bullet": "Alarmed by German bullying, Britain and France began secret joint military talks in London"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Unreliable Italian ally",
+            "bullet": "Even Triple Alliance partner Italy voted against Berlin at Algeciras → exposed cracks in Germany’s bloc"
+          },
+          {
+            "hint": "Closer to Russia",
+            "bullet": "Shared alarm over German bullying → encouraged Britain and Russia to sign their 1907 Entente"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DIPLOMATIC DEFEAT",
+            "stem": "At the 1906 ____________ in southern Spain, rival powers outvoted Germany by ____________."
+          },
+          {
+            "badge": "ISOLATED EMPIRE",
+            "stem": "With only ____________ backing Berlin, Kaiser Wilhelm left the summit humiliated and isolated."
+          },
+          {
+            "badge": "BACKFIRE EFFECT",
+            "stem": "Instead of breaking their friendship, German pressure pushed Britain and France into ____________."
+          }
+        ],
+        "watch_out": "Algeciras did the exact opposite of what Wilhelm wanted—it humiliated Germany and drove Britain and France into secret defence talks.",
+        "prose_fp": "ec02e4c0"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Atlantic threat",
+            "bullet": "Anchoring SMS Panther at Agadir → sparked British fears of a German Atlantic naval base"
+          },
+          {
+            "hint": "Mansion House",
+            "bullet": "Chancellor David Lloyd George publicly warned Berlin → declared Britain would fight rather than yield"
+          },
+          {
+            "hint": "Naval coordination",
+            "bullet": "Germany retreated in humiliation → pushed Britain and France into joint wartime naval planning"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Shipping lanes",
+            "bullet": "A German port on Morocco’s Atlantic coast → threatened vital British food and imperial trade routes"
+          },
+          {
+            "hint": "Repeat miscalculation",
+            "bullet": "Like the 1905 Tangier stunt, gunboat diplomacy at Agadir → tightened rather than broke Anglo-French unity"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "MARITIME ALARM",
+            "stem": "Anchoring the warship ____________ at Agadir convinced Whitehall that Berlin wanted ____________ on the Atlantic."
+          },
+          {
+            "badge": "PUBLIC WARNING",
+            "stem": "Through his fiery ____________ speech, ____________ signalled that Britain would risk war alongside France."
+          },
+          {
+            "badge": "STRATEGIC FALLOUT",
+            "stem": "Forced into a humiliating climbdown, Berlin watched London and Paris coordinate ____________ for future war."
+          }
+        ],
+        "watch_out": "Do not mix up the two Moroccan crises—Tangier in 1905 involved the Kaiser’s visit, whereas Agadir in 1911 involved SMS Panther.",
+        "prose_hash": "e1e263178d",
+        "prose_fp": "7777ab61",
+        "question_hash": "f3c59d3be5"
+      }
+    ],
+    "lesson_3": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Food imports",
+            "bullet": "Ships carried over sixty percent of Britain’s food → enemy blockade meant rapid civilian starvation"
+          },
+          {
+            "hint": "Two-Power Standard law",
+            "bullet": "Parliament’s 1889 law required beating French and Russian fleets combined → kept Britain master of the seas"
+          },
+          {
+            "hint": "Imperial lifelines",
+            "bullet": "Unchallenged Royal Navy power protected global merchant shipping lanes → linked distant colonies to Britain"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Small army",
+            "bullet": "Unlike conscript continental powers, island Britain kept a small army → relied on warships against invasion"
+          },
+          {
+            "hint": "Traditional rivals",
+            "bullet": "In 1889 Britain feared French and Russian navies → German dreadnoughts later overturned those calculations"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "ISLAND VULNERABILITY",
+            "stem": "Importing over ____________ of its food by sea meant an enemy blockade would starve British civilians."
+          },
+          {
+            "badge": "LEGAL BENCHMARK",
+            "stem": "Passing the ____________ in 1889 forced the Royal Navy to beat ____________ and ____________ combined."
+          },
+          {
+            "badge": "GLOBAL LIFELINES",
+            "stem": "Commanding the oceans safeguarded ____________ lanes connecting Britain to its worldwide empire."
+          }
+        ],
+        "watch_out": "In 1889 the Two-Power Standard targeted France and Russia—Germany had not yet begun building its High Seas Fleet.",
+        "prose_hash": "e179a8f722",
+        "prose_fp": "3ba3a2d1",
+        "question_hash": "bb98d4926f"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Reichstag laws",
+            "bullet": "Tirpitz’s 1898 and 1900 Naval Laws funded a High Seas Fleet → threatened Britain’s lead at sea"
+          },
+          {
+            "hint": "Strategic gamble",
+            "bullet": "Risk Theory aimed to inflict heavy battle losses → scare Britain into diplomatic neutrality"
+          },
+          {
+            "hint": "Home waters",
+            "bullet": "Concentrating German battleships in North Sea ports → directly menaced Britain’s coastline and survival"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Weltpolitik tool",
+            "bullet": "Kaiser Wilhelm II backed Tirpitz’s battleships → sought naval leverage for Germany’s place in the sun"
+          },
+          {
+            "hint": "Diplomatic backfire",
+            "bullet": "Instead of intimidating London into neutrality, German shipbuilding → drove Britain toward France and Russia"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "FLEET EXPANSION",
+            "stem": "Steering Naval Laws through the Reichstag in 1898, ____________ began constructing a powerful ____________."
+          },
+          {
+            "badge": "DETERRENCE GAMBLE",
+            "stem": "According to ____________, making any naval clash too costly would bully Britain into ____________."
+          },
+          {
+            "badge": "NORTH SEA MENACE",
+            "stem": "Massing modern German battleships directly across the ____________ convinced London its home waters faced danger."
+          }
+        ],
+        "watch_out": "Tirpitz’s Risk Theory did not need a fleet larger than Britain’s—only one strong enough to cripple Royal Navy global dominance.",
+        "prose_hash": "c491b461cf",
+        "prose_fp": "3a9b6e38",
+        "question_hash": "2076840e23"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Faster, bigger guns",
+            "bullet": "Ten 12-inch guns and fast steam turbines → outgunned and outran every existing warship afloat"
+          },
+          {
+            "hint": "Old ships outdated",
+            "bullet": "Revolutionary design made older pre-dreadnought battleships obsolete overnight → erased Britain’s huge numerical cushion"
+          },
+          {
+            "hint": "Reset scoreboard",
+            "bullet": "Starting the dreadnought count near zero → allowed Germany’s shipyards to compete on equal terms"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Kiel Canal",
+            "bullet": "Germany widened the Kiel Canal for giant dreadnoughts → moved warships safely between Baltic and North seas"
+          },
+          {
+            "hint": "Escalating budgets",
+            "bullet": "Restarting the battleship race from scratch → triggered soaring defence taxes across both empires"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "REVOLUTIONARY DESIGN",
+            "stem": "Designed under First Sea Lord ____________, HMS Dreadnought combined ____________ guns with fast ____________ engines."
+          },
+          {
+            "badge": "OBSOLETE FLEETS",
+            "stem": "Making every older battleship outdated overnight meant Britain lost its massive lead in ____________ vessels."
+          },
+          {
+            "badge": "LEVEL PLAYING FIELD",
+            "stem": "With the naval scoreboard reset in 1906, ____________ could now race Britain almost from scratch."
+          }
+        ],
+        "watch_out": "HMS Dreadnought was a triumph of British engineering, yet strategically it helped Germany by making Britain’s older fleet obsolete.",
+        "prose_hash": "1dea36ba77",
+        "prose_fp": "018ec6ce",
+        "question_hash": "a9bf7f1b8d"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Shipyard scare",
+            "bullet": "Fresh spy reports warned German yards were stacking steel plates fast → sparked Baltic stealth fears"
+          },
+          {
+            "hint": "Invasion panic",
+            "bullet": "Invasion tales alarmed British voters → crowds rallied behind Navy League banners for immediate warships"
+          },
+          {
+            "hint": "Cabinet decision",
+            "bullet": "Public fury forced Parliament to fund eight dreadnoughts in 1909 instead of four → preserved Britain’s lead"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Dreadnought reset",
+            "bullet": "Because 1906 wiped out Britain’s older fleet margin → even small German gains terrified voters"
+          },
+          {
+            "hint": "Hostile public",
+            "bullet": "Popular naval rallies turned ordinary British voters against Germany → narrowed room for peaceful compromise"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "SPY WARNING",
+            "stem": "Reports of fast German shipbuilding left voters fearing hidden yards along ____________."
+          },
+          {
+            "badge": "POPULAR PRESSURE",
+            "stem": "Alarmed by ____________, marching crowds demanded that Parliament lay down ____________."
+          },
+          {
+            "badge": "POLITICAL OUTCOME",
+            "stem": "Bowing to fierce public fury in 1909, Parliament voted to fund ____________."
+          }
+        ],
+        "watch_out": "The slogan demanding eight meant laying down eight new dreadnought battleships in one year—originally the Cabinet wanted only four.",
+        "prose_hash": "1d776ccd77",
+        "prose_fp": "68dc6724",
+        "question_hash": "3a914138df"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "British offer",
+            "bullet": "Haldane offered colonial territory in Africa → hoped Berlin would slow down dreadnought construction"
+          },
+          {
+            "hint": "Neutrality demand",
+            "bullet": "Wilhelm and Tirpitz demanded unconditional British neutrality in Europe → unacceptable price that killed talks"
+          },
+          {
+            "hint": "Fleet redeployment",
+            "bullet": "Britain recalled Mediterranean battleships to guard the North Sea → prepared directly for German war"
+          }
+        ],
+        "context": [
+          {
+            "hint": "French reliance",
+            "bullet": "Leaving France’s fleet to guard the Mediterranean → created a moral obligation to protect France’s Channel coast"
+          },
+          {
+            "hint": "Post-Agadir distrust",
+            "bullet": "Coming just months after the 1911 Agadir gunboat crisis → deep mutual suspicion doomed compromise"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DIPLOMATIC OFFER",
+            "stem": "Travelling to Berlin in 1912, Lord Haldane traded ____________ in exchange for slower German shipbuilding."
+          },
+          {
+            "badge": "DEAL BREAKER",
+            "stem": "Negotiations collapsed when Kaiser Wilhelm and Tirpitz demanded a pledge of ____________ before halting warships."
+          },
+          {
+            "badge": "NORTH SEA SHIFT",
+            "stem": "After talks failed, the Admiralty pulled battleships back from ____________ to defend home waters."
+          }
+        ],
+        "watch_out": "Accepting Germany’s neutrality demand in 1912 would have forced Britain to abandon France and Russia if Germany attacked them.",
+        "prose_hash": "059788b774",
+        "prose_fp": "9f0e95ea",
+        "question_hash": "8ffc878e5e"
+      }
+    ],
+    "lesson_4": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Russian threat",
+            "bullet": "Germany and Austria-Hungary signed the 1879 Dual Alliance → deterred Russian expansion in Eastern Europe"
+          },
+          {
+            "hint": "Italian entry",
+            "bullet": "Italy joined Berlin and Vienna in 1882 → expanded the pact into the Triple Alliance"
+          },
+          {
+            "hint": "Mutual defence",
+            "bullet": "Guaranteed military aid if attacked → split mainland Europe into armed, suspicious power blocs"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Isolating France",
+            "bullet": "Bismarck built this central coalition after 1871 → denied vengeful France potential continental partners"
+          },
+          {
+            "hint": "Fragile link",
+            "bullet": "Italy still coveted Austrian-held border lands → remained the weakest, least reliable member in 1914"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "EASTERN SHIELD",
+            "stem": "Forging the 1879 Dual Alliance allowed Berlin and Vienna to counter ____________ ambitions in the Balkans."
+          },
+          {
+            "badge": "EXPANDED COALITION",
+            "stem": "When ____________ joined in 1882, Central Europe united inside the defensive ____________."
+          },
+          {
+            "badge": "CONTINENTAL SPLIT",
+            "stem": "Binding three empires through promises of ____________ began dividing Europe into rival armed camps."
+          }
+        ],
+        "watch_out": "Although Italy joined the Triple Alliance in 1882, Italy stayed neutral in August 1914 because Austria attacked Serbia first.",
+        "prose_hash": "d79bdfe3e1",
+        "prose_fp": "b903392b",
+        "question_hash": "9df7b75646"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Railway loans",
+            "bullet": "French loans funded Russian factories and border railways → sealed the 1894 Franco-Russian Military Alliance"
+          },
+          {
+            "hint": "Colonial truce",
+            "bullet": "Settling overseas disputes in the 1904 Entente Cordiale → ended centuries of Anglo-French hostility"
+          },
+          {
+            "hint": "Completed triangle",
+            "bullet": "Britain and Russia resolved Asian rivalries in 1907 → completed the rival Triple Entente"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bismarck’s nightmare",
+            "bullet": "Allowing the 1887 Reinsurance Treaty to lapse → trapped Germany between allied eastern and western neighbours"
+          },
+          {
+            "hint": "German catalyst",
+            "bullet": "Wilhelm’s Weltpolitik, Tangier stunt, and Tirpitz’s fleet → drove former rivals Britain, France, and Russia together"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "FINANCIAL DIPLOMACY",
+            "stem": "Once Berlin dropped its Russian treaty, Paris invested heavily in ____________ to secure the 1894 alliance."
+          },
+          {
+            "badge": "OVERSEAS SETTLEMENT",
+            "stem": "Resolving colonial friction through the 1904 ____________ aligned Great Britain with the French Republic."
+          },
+          {
+            "badge": "COUNTERWEIGHT FORMED",
+            "stem": "Adding the 1907 Anglo-Russian agreement completed the ____________, surrounding the Central Powers."
+          }
+        ],
+        "watch_out": "Unlike the Franco-Russian treaty, Britain’s 1904 and 1907 Ententes were friendly understandings rather than automatic military alliances.",
+        "prose_hash": "ec0ee52f92",
+        "prose_fp": "2443393c",
+        "question_hash": "611ba48634"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "40fc08cc49",
+        "question_hash": "e9902cedec",
+        "passage": [
+          {
+            "hint": "Crumbling Ottoman rule",
+            "bullet": "Turkish Ottoman power in the Balkans was fading fast → left a dangerous power vacuum"
+          },
+          {
+            "hint": "Pan-Slavism and Serbia",
+            "bullet": "Independent Serbia wanted to unite Slavic peoples → gained backing from fellow Slavic Russia"
+          },
+          {
+            "hint": "Austro-Russian clash",
+            "bullet": "Slavic nationalism threatened multi-ethnic Austria-Hungary → drove Austria and Russia into bitter rivalry"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Fragile Austrian empire",
+            "bullet": "Slavic nationalism threatened to tear multi-ethnic Austria-Hungary apart → made Vienna desperate to contain Serbia"
+          },
+          {
+            "hint": "Chain-reaction risk",
+            "bullet": "Because Russia and Austria belonged to rival alliances → any Balkan spark risked European war"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "FADING EMPIRE",
+            "stem": "As centuries of ____________ rule crumbled, young Balkan nations raced to seize territory left behind."
+          },
+          {
+            "badge": "SLAVIC UNITY",
+            "stem": "Backing ____________, independent ____________ hoped to unite Slavic peoples with help from ____________."
+          },
+          {
+            "badge": "GREAT POWER CLASH",
+            "stem": "Because Slavic nationalism threatened ____________, Austria and Russia clashed for control of the Balkans."
+          }
+        ],
+        "watch_out": "The Balkans were called the powder keg of Europe because local rivalries there could drag in Austria-Hungary, Russia, and their allies.",
+        "prose_fp": "8c4862db"
+      },
+      {
+        "stage": 4,
+        "prose_hash": "98cdb7279a",
+        "question_hash": "f158d6cb84",
+        "passage": [
+          {
+            "hint": "Sudden 1908 takeover",
+            "bullet": "In October 1908, Austria-Hungary suddenly annexed Bosnia and Herzegovina without international agreement"
+          },
+          {
+            "hint": "Serbian nationalist fury",
+            "bullet": "Outraged crowds burned Austrian flags in Belgrade → blocked Serbia’s dream of uniting South Slavs"
+          },
+          {
+            "hint": "Russian humiliation",
+            "bullet": "Germany backed Austria with a military warning → forced weakened Russia to back down in disgrace"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Weakened Russian army",
+            "bullet": "Defeat against Japan in 1905 left Russia’s army weak → stopped Tsar Nicholas fighting in 1908"
+          },
+          {
+            "hint": "Sarajevo anger",
+            "bullet": "Bosnian Serb fury at Austrian rule → inspired secret nationalist groups like the Black Hand"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "SUDDEN TAKEOVER",
+            "stem": "In October 1908, Austria-Hungary angered Europe by suddenly announcing the annexation of ____________."
+          },
+          {
+            "badge": "SERBIAN OUTRAGE",
+            "stem": "This seizure outraged ____________ because nationalists dreamed of uniting South Slavs to reach the ____________."
+          },
+          {
+            "badge": "RUSSIAN VOW",
+            "stem": "Forced to back down by ____________’s military warning, humiliated Russian leaders vowed never to ____________."
+          }
+        ],
+        "watch_out": "Russia backed down in 1908 only because its army was still weak—that humiliation made Tsar Nicholas determined not to back down in 1914.",
+        "prose_fp": "4c90ba8c"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Doubled power",
+            "bullet": "Winning two Balkan Wars doubled Serbia’s territory and army strength → transformed Belgrade into a threat"
+          },
+          {
+            "hint": "Internal unrest",
+            "bullet": "Soaring Serbian prestige inspired militant Slav nationalists inside Austria-Hungary → threatened imperial break-up"
+          },
+          {
+            "hint": "Pre-emptive urge",
+            "bullet": "Hawkish generals in Vienna sought an excuse for war → planned to crush Serbia early"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Ottoman exit",
+            "bullet": "Driving Turkey almost out of Europe → left Austria-Hungary facing confident Serbia directly across its border"
+          },
+          {
+            "hint": "Russian rearmament",
+            "bullet": "Rapid Russian military recovery since 1908 → convinced Vienna hawks to strike before Russia grew unstoppable"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "EXPANDED KINGDOM",
+            "stem": "Emerging triumphant from two regional wars, Serbia doubled its ____________ and ____________ by 1913."
+          },
+          {
+            "badge": "IMPERIAL FEAR",
+            "stem": "Serbia’s rising prestige emboldened ____________ living inside Austria-Hungary, threatening the empire’s survival."
+          },
+          {
+            "badge": "HAWKISH CONCLUSION",
+            "stem": "Terrified of ethnic collapse, Austrian generals waited for a pretext to launch ____________ against Belgrade."
+          }
+        ],
+        "watch_out": "Austria-Hungary was not part of the 1912–1913 Balkan Wars fighting—yet Serbia’s victories terrified Vienna more than anyone else.",
+        "prose_hash": "2cbed348f6",
+        "prose_fp": "94fc174b",
+        "question_hash": "d5e3379c1c"
+      }
+    ],
+    "lesson_5": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Morning convoy",
+            "bullet": "Franz Ferdinand and Sophie rode through Sarajevo in an open-top car → survived an early grenade"
+          },
+          {
+            "hint": "Driver’s error",
+            "bullet": "A fatal wrong turn halted the royal car directly beside Black Hand conspirator Gavrilo Princip"
+          },
+          {
+            "hint": "Point-blank shots",
+            "bullet": "Princip fired two pistol shots killing the royal couple → ignited the deadly July Crisis"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Annexed capital",
+            "bullet": "Sarajevo was capital of Bosnia, seized by Austria in 1908 → inflamed Bosnian Serb resentment"
+          },
+          {
+            "hint": "Pretext found",
+            "bullet": "Killing the Habsburg heir handed Vienna hawks the excuse they craved to destroy Serbia"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "EXPOSED VISIT",
+            "stem": "Touring Bosnian capital Sarajevo on ____________, Archduke Franz Ferdinand narrowly survived an initial ____________ attack."
+          },
+          {
+            "badge": "FATAL CHANCE",
+            "stem": "When the royal chauffeur took a ____________, the car stopped directly in front of ____________."
+          },
+          {
+            "badge": "IMMEDIATE SPARK",
+            "stem": "Two point-blank shots killed the Habsburg heir and Sophie, triggering the diplomatic ____________."
+          }
+        ],
+        "watch_out": "Gavrilo Princip was a Bosnian Serb nationalist backed by the secret Black Hand—not an official soldier of the Serbian army.",
+        "prose_hash": "7b22e7e3f7",
+        "prose_fp": "30c21561",
+        "question_hash": "9d13c25923"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Vienna’s hesitation",
+            "bullet": "Austria wanted to crush Serbia militarily → feared provoking powerful Russian intervention alone"
+          },
+          {
+            "hint": "Unconditional pledge",
+            "bullet": "Kaiser Wilhelm II issued a blank cheque on 5 July → promised total German military backing"
+          },
+          {
+            "hint": "Reckless confidence",
+            "bullet": "Guaranteed German protection removed Vienna’s caution → emboldened Austria to attack regardless of wider war"
+          }
+        ],
+        "context": [
+          {
+            "hint": "1908 Bosnia lesson",
+            "bullet": "Berlin assumed Russia would back down as in the 1908 Bosnian Crisis → misjudged Tsarist resolve"
+          },
+          {
+            "hint": "Localised gamble",
+            "bullet": "Turning a Balkan murder into an Austro-German test of strength → risked activating the Franco-Russian alliance"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "AUSTRIAN CAUTION",
+            "stem": "Before striking Belgrade, Austrian ministers hesitated because invading Serbia risked military intervention by ____________."
+          },
+          {
+            "badge": "BERLIN’S PROMISE",
+            "stem": "On 5 July 1914, ____________ handed Emperor Franz Joseph an unconditional ____________ of German support."
+          },
+          {
+            "badge": "ESCALATION EFFECT",
+            "stem": "Knowing Germany would fight beside it under all circumstances emboldened Vienna to ____________."
+          }
+        ],
+        "watch_out": "The blank cheque was not financial money—it was Kaiser Wilhelm II’s unconditional promise of German military backing.",
+        "prose_hash": "2aa7c62ddb",
+        "prose_fp": "2ac06e02",
+        "question_hash": "8b3bd3240e"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "867a7a064a",
+        "question_hash": "db4fc1f644",
+        "passage": [
+          {
+            "hint": "Harsh 48-hour demands",
+            "bullet": "On 23 July 1914, Austria-Hungary sent Serbia ten harsh demands with a 48-hour deadline"
+          },
+          {
+            "hint": "Clause Six rejected",
+            "bullet": "Serbia accepted nine demands but rejected Clause Six → refused to let Austrian police into Belgrade"
+          },
+          {
+            "hint": "War declared",
+            "bullet": "Refusing further talks, Austria-Hungary declared war on 28 July 1914 → shelled Belgrade across the Danube"
+          }
+        ],
+        "context": [
+          {
+            "hint": "German blank cheque",
+            "bullet": "Secure behind Germany’s 5 July pledge → Vienna rejected compromise and chose war"
+          },
+          {
+            "hint": "Pre-war goal",
+            "bullet": "Ever since Serbia doubled in the Balkan Wars → Austrian hawks had wanted war, not apologies"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "IMPOSSIBLE TERMS",
+            "stem": "On 23 July 1914, Austria-Hungary sent Serbia a harsh ____________ designed to be ____________."
+          },
+          {
+            "badge": "DEFENDING INDEPENDENCE",
+            "stem": "Serbia accepted nine demands but rejected ____________ because it allowed ____________ into Belgrade."
+          },
+          {
+            "badge": "OUTBREAK OF FIGHTING",
+            "stem": "Refusing talks, Austria-Hungary declared war on ____________ and shelled Belgrade across the ____________."
+          }
+        ],
+        "watch_out": "Serbia accepted almost the entire ultimatum—Austria-Hungary still declared war because Vienna wanted an excuse to crush Serbia.",
+        "prose_fp": "f047870e"
+      },
+      {
+        "stage": 4,
+        "prose_hash": "48900bfc54",
+        "question_hash": "0a5137d358",
+        "passage": [
+          {
+            "hint": "Russian honour bound",
+            "bullet": "Tsar Nicholas II felt bound to defend Slavic Serbia after 1908 → ordered general mobilisation"
+          },
+          {
+            "hint": "Rigid railway timetables",
+            "bullet": "Moving millions of troops relied on strict train schedules → generals insisted trains could not pause"
+          },
+          {
+            "hint": "Pressure to strike first",
+            "bullet": "Halting trains risked leaving borders undefended → pushed leaders toward war before talks could work"
+          }
+        ],
+        "context": [
+          {
+            "hint": "1908 memory",
+            "bullet": "Backing down in the 1908 Bosnian Crisis → made abandoning Serbia politically impossible in 1914"
+          },
+          {
+            "hint": "Two-front clock",
+            "bullet": "Germany’s war plan depended on beating slow Russian mobilisation → turned Russian trains into war"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DEFENDING SERBIA",
+            "stem": "Feeling bound by honour after 1908, ____________ ordered ____________ across the Russian Empire."
+          },
+          {
+            "badge": "RAILWAY PRESSURE",
+            "stem": "Generals warned that strict ____________ could not be paused once millions of troops began moving."
+          },
+          {
+            "badge": "LOSS OF CONTROL",
+            "stem": "Fearing that halting trains would leave ____________ undefended, leaders felt pushed to ____________."
+          }
+        ],
+        "watch_out": "Mobilisation meant calling up armies and sending them by train to the border—in 1914, generals treated mobilisation as the same as war.",
+        "prose_fp": "838baade"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Two-front gamble",
+            "bullet": "Germany’s Schlieffen Plan swept through Belgium → aimed to defeat France swiftly before Russia attacked"
+          },
+          {
+            "hint": "Broken guarantee",
+            "bullet": "Invading neutral Belgium violated the 1839 Treaty of London → dismissed by Berlin as paper"
+          },
+          {
+            "hint": "Midnight deadline",
+            "bullet": "When Berlin ignored London’s withdrawal ultimatum → Britain declared war at midnight on 4 August"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Channel ports",
+            "bullet": "German control of Belgian ports directly opposite England → threatened British maritime security across the Channel"
+          },
+          {
+            "hint": "Entente ties",
+            "bullet": "Years of naval rivalry and secret Anglo-French defence plans → primed Britain to oppose German dominance"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "WESTERN SWEEP",
+            "stem": "Executing the ____________ to crush France before Russia was ready, German armies marched into Belgium."
+          },
+          {
+            "badge": "TREATY BREACH",
+            "stem": "Chancellor Bethmann-Hollweg scorned the ____________ protecting Belgian neutrality as a mere ____________."
+          },
+          {
+            "badge": "BRITISH ENTRY",
+            "stem": "Refusal to withdraw German troops brought the British Empire into war on ____________."
+          }
+        ],
+        "watch_out": "Britain declared war legally over the 1839 Treaty of London protecting Belgium—not because of a binding military alliance with Serbia.",
+        "prose_hash": "48e290f429",
+        "prose_fp": "b0ff1178",
+        "question_hash": "d4fbd6a656"
+      }
+    ],
+    "lesson_6": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Sarajevo spark",
+            "bullet": "Two fatal shots in Sarajevo in June 1914 → lit forty years of built-up European rivalry"
+          },
+          {
+            "hint": "Four linked pressures",
+            "bullet": "German unification, imperial rivalry, a naval arms race, and rival alliances → turned Europe into a powder keg"
+          },
+          {
+            "hint": "Narrowing room to manoeuvre",
+            "bullet": "Each clash deepened fear and suspicion across capitals → turned a regional murder into continental war"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Long-term timeline",
+            "bullet": "Tensions stacked up between 1871 and 1914 → no single murder alone explains a world war"
+          },
+          {
+            "hint": "Interlocking causes",
+            "bullet": "Old grudges, overseas empires, and giant battlefleets → fed suspicion on every side before August 1914"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "SARAJEVO SPARK",
+            "stem": "Two fatal shots in ____________ during June 1914 lit forty years of built-up European ____________."
+          },
+          {
+            "badge": "FOUR LONG-TERM PRESSURES",
+            "stem": "Between 1871 and 1914, German unification, imperial rivalry, a naval ____________, and rival ____________ primed Europe for war."
+          },
+          {
+            "badge": "FROM CRISIS TO WAR",
+            "stem": "Deepening fear left leaders less room to ____________, turning a regional murder into continental war by ____________ 1914."
+          }
+        ],
+        "watch_out": "Do not treat the June 1914 shooting in Sarajevo as the sole cause—forty years of linked rivalries turned that spark into world war.",
+        "prose_hash": "d364de775b",
+        "prose_fp": "b02daa2d",
+        "question_hash": "3b52dfc09a"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "New superpower",
+            "bullet": "Bismarck united thirty-nine German states after defeating France in 1870 → overturned Europe’s power balance"
+          },
+          {
+            "hint": "Annexed borderland",
+            "bullet": "The 1871 Treaty of Frankfurt seized mineral-rich Alsace-Lorraine → crippled and humiliated defeated France"
+          },
+          {
+            "hint": "French desire for revenge",
+            "bullet": "Forty years of French desire for revanche → permanently divided mainland Europe’s strongest military powers"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Conscript armies",
+            "bullet": "French schools mourned lost provinces while conscription trained millions → prepared youth for future war"
+          },
+          {
+            "hint": "Two-front root",
+            "bullet": "Permanent French hostility forced Germany into rigid alliances and the Schlieffen Plan → widened 1914 war"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CONTINENTAL SHIFT",
+            "stem": "Crushing France in 1870 enabled Bismarck to unite ____________ into a dominant continental empire."
+          },
+          {
+            "badge": "TERRITORIAL GRIEVANCE",
+            "stem": "Stripping mineral-rich ____________ from France under the 1871 ____________ left a lasting wound."
+          },
+          {
+            "badge": "CAUSAL LINK",
+            "stem": "As a result, forty years of French ____________ ensured Paris would back Russia against Germany in 1914."
+          }
+        ],
+        "watch_out": "German unification in 1871 did not make war inevitable by itself—annexing Alsace-Lorraine made lasting Franco-German peace impossible.",
+        "prose_hash": "36b0e3ffc2",
+        "prose_fp": "98b8e0a2",
+        "question_hash": "3d6ae96986"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Colonial scramble",
+            "bullet": "Industrial empires raced across Africa for rubber and copper → heightened great-power overseas competition"
+          },
+          {
+            "hint": "Assertive policy",
+            "bullet": "Kaiser Wilhelm II’s Weltpolitik demanded a place in the sun → challenged British and French empires"
+          },
+          {
+            "hint": "Moroccan backfire",
+            "bullet": "Aggressive German stunts in Morocco united London and Paris → forged joint defence against Berlin"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Tangier and Agadir",
+            "bullet": "Wilhelm’s 1905 Tangier visit and 1911 Panther gunboat → triggered secret Anglo-French military and naval plans"
+          },
+          {
+            "hint": "Encirclement dread",
+            "bullet": "Diplomatic defeat at the 1906 Algeciras summit → left Berlin isolated apart from Austria-Hungary"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "IMPERIAL CHALLENGE",
+            "stem": "Abandoning cautious diplomacy for ____________, Kaiser Wilhelm II demanded an overseas ____________ rivalling Britain and France."
+          },
+          {
+            "badge": "NORTH AFRICAN FLASHPOINTS",
+            "stem": "Rather than splitting the Entente Cordiale, German interventions in ____________ pushed London and Paris closer."
+          },
+          {
+            "badge": "STRATEGIC OUTCOME",
+            "stem": "Colonial bullying therefore turned rival empires into ____________ prepared to resist German expansion together."
+          }
+        ],
+        "watch_out": "Imperial rivalry never directly triggered fighting in 1914, yet the Moroccan crises turned Anglo-French friendship into joint war planning.",
+        "prose_hash": "7e56e5f584",
+        "prose_fp": "54dcd1d5",
+        "question_hash": "fff47c2590"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Maritime lifeline",
+            "bullet": "Island Britain upheld the Two-Power Standard → protected vital sea lanes and food imports"
+          },
+          {
+            "hint": "All-big-gun reset",
+            "bullet": "Launching HMS Dreadnought in 1906 made older fleets obsolete → restarted battleship competition from scratch"
+          },
+          {
+            "hint": "North Sea panic",
+            "bullet": "Tirpitz’s expanding dreadnought fleet alarmed British voters → fuelled popular hostility and war readiness"
+          }
+        ],
+        "context": [
+          {
+            "hint": "1909 chant",
+            "bullet": "Press scares over German shipyards sparked chants for eight dreadnoughts → hardened anti-German public opinion"
+          },
+          {
+            "hint": "Failed truce",
+            "bullet": "After the 1912 Haldane talks collapsed → Royal Navy battleships concentrated in the North Sea"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "MARITIME SECURITY",
+            "stem": "Defending an island empire required the Royal Navy to uphold the ____________ against rival fleets."
+          },
+          {
+            "badge": "BATTLESHIP RESET",
+            "stem": "Unveiling all-big-gun ____________ in 1906 wiped out older advantages and let ____________ compete from scratch."
+          },
+          {
+            "badge": "PUBLIC HOSTILITY",
+            "stem": "German warship construction in the North Sea stirred intense ____________, priming voters to oppose Berlin."
+          }
+        ],
+        "watch_out": "While colonial disputes mainly angered diplomats, Tirpitz’s North Sea dreadnoughts directly threatened British survival and turned voters against Germany.",
+        "prose_hash": "697e6fa84f",
+        "prose_fp": "e9797fba",
+        "question_hash": "7d9ae7426a"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Armed blocs",
+            "bullet": "Europe split between the Triple Alliance and Triple Entente → linked local disputes to continental war"
+          },
+          {
+            "hint": "Sarajevo spark",
+            "bullet": "Gavrilo Princip assassinated Archduke Franz Ferdinand on 28 June 1914 → triggered ruthless Austrian retaliation"
+          },
+          {
+            "hint": "Chain reaction",
+            "bullet": "Mutual alliance pledges and war plans activated rapidly → dragged five great powers in within weeks"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Blank cheque",
+            "bullet": "Germany’s 5 July pledge and Russia’s mobilisation for Serbia → turned a Balkan clash continental"
+          },
+          {
+            "hint": "Belgian invasion",
+            "bullet": "Germany’s Schlieffen Plan sweep through neutral Belgium → brought Great Britain into war on 4 August"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "RIVAL CAMPS",
+            "stem": "By 1914, mainland powers stood divided between the ____________ and the rival ____________."
+          },
+          {
+            "badge": "BALKAN TRIGGER",
+            "stem": "Following ____________’s assassination of Archduke Franz Ferdinand in Sarajevo, Austria-Hungary moved to crush Serbia."
+          },
+          {
+            "badge": "DOMINO ESCALATION",
+            "stem": "Interlocking alliance pledges and war plans turned a regional shooting into ____________ within five weeks."
+          }
+        ],
+        "watch_out": "Never write that Sarajevo alone caused the Great War—Princip lit the spark, whereas alliances, militarism, and imperialism piled up the gunpowder.",
+        "prose_hash": "e115b1112d",
+        "prose_fp": "2b9d36ae",
+        "question_hash": "7d455ca7d0"
+      }
+    ]
+  }
+}

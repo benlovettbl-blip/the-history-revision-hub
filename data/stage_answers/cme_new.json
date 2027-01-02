@@ -1,0 +1,3033 @@
+{
+  "unit_id": "cme_new",
+  "plain_english_verified": true,
+  "lessons": {
+    "lesson_0": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Suez maritime route",
+            "bullet": "Ottoman alliance with Germany threatened the Suez Canal → Britain desperately needed Arab allies"
+          },
+          {
+            "hint": "Bargain with Mecca",
+            "bullet": "McMahon pledged British backing for an independent Arab state → secured the 1916 Arab Revolt"
+          },
+          {
+            "hint": "Ambiguous territorial wording",
+            "bullet": "Vague geographic exemptions never explicitly excluded Jerusalem or Palestine → Arabs assumed Palestine was included"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Centuries of rule",
+            "bullet": "Four centuries of Turkish Ottoman rule → fuelled rising Arab nationalist desire for self-government"
+          },
+          {
+            "hint": "Eastern Front strain",
+            "bullet": "Stalemate in Gallipoli and Mesopotamia → forced Britain to divert Turkish divisions via internal rebellion"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC BARGAIN",
+            "stem": "Desperate to protect the ____________ from Ottoman attack, Sir ____________ offered Sharif Hussein British support for an Arab state."
+          },
+          {
+            "badge": "REVOLT FOR INDEPENDENCE",
+            "stem": "In return for launching the ____________ against Turkish rule in 1916, Arab leaders believed Britain had promised them Palestine."
+          },
+          {
+            "badge": "GEOGRAPHIC AMBIGUITY",
+            "stem": "Because McMahon relied on ____________ instead of naming ____________, Arab leaders believed Palestine formed part of the promised land."
+          }
+        ],
+        "watch_out": "McMahon exchanged secret diplomatic letters rather than a formal treaty—do not confuse his correspondence with the 1917 Balfour Declaration.",
+        "prose_hash": "afb629b242",
+        "prose_fp": "c95c6f12",
+        "question_hash": "7b9ccf4499"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Secret Allied carve-up",
+            "bullet": "Mark Sykes and François Georges-Picot secretly divided Ottoman Arab lands into British and French spheres"
+          },
+          {
+            "hint": "Imperial map lines",
+            "bullet": "Britain claimed Iraq and Transjordan while France took Syria and Lebanon → denied unified Arab independence"
+          },
+          {
+            "hint": "Internationalised Holy Land",
+            "bullet": "Palestine became an Allied international zone, and Bolshevik publication in 1917 exposed British double-dealing"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wartime Arab sacrifice",
+            "bullet": "Sharif Hussein’s forces were actively fighting Ottoman troops based on McMahon’s earlier independence pledge"
+          },
+          {
+            "hint": "Oil and sea-lanes",
+            "bullet": "Mosul oilfields and Mediterranean ports → drove Anglo-French imperial expansion ahead of Arab self-determination"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "SECRET DIVISION",
+            "stem": "Even while Arab forces fought the Ottomans, diplomats ____________ and ____________ secretly divided the Middle East into colonial spheres."
+          },
+          {
+            "badge": "SPHERES OF CONTROL",
+            "stem": "Instead of granting an independent Arab state, Britain claimed ____________ while designating Palestine as an ____________."
+          },
+          {
+            "badge": "EXPOSURE IN 1917",
+            "stem": "When Russian revolutionaries published the ____________ in late 1917, Arab leaders condemned Britain for breaking its ____________."
+          }
+        ],
+        "watch_out": "Sykes-Picot placed Palestine under joint international administration rather than sole British rule—Britain only gained full Mandate control later.",
+        "prose_hash": "3aafb2d79a",
+        "prose_fp": "e91fdbb4",
+        "question_hash": "f93f03d9cd"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Pledge to Rothschild",
+            "bullet": "Balfour’s 2 November 1917 statement backed establishing a national home for the Jewish people in Palestine"
+          },
+          {
+            "hint": "Demographic reality",
+            "bullet": "Arab Muslims and Christians formed over 90% of Palestine’s population → rejected minority Zionist claims"
+          },
+          {
+            "hint": "Incompatible dual clause",
+            "bullet": "Protecting non-Jewish civil rights clashed directly with mass Zionist settlement and prior pledges to Hussein"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Allied war effort",
+            "bullet": "Severe 1917 Western Front losses → Britain courted American and Russian Jewish support for the war"
+          },
+          {
+            "hint": "Suez buffer zone",
+            "bullet": "British strategists hoped a pro-British Jewish settlement in Palestine would guard the northern Suez flank"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "ZIONIST PLEDGE",
+            "stem": "On 2 November 1917, Foreign Secretary ____________ wrote to ____________ pledging British support for a Jewish national home in Palestine."
+          },
+          {
+            "badge": "CONTRADICTORY CLAUSE",
+            "stem": "Although the declaration promised to protect non-Jewish rights, over ____________ of Palestine’s population were Muslim and Christian ____________."
+          },
+          {
+            "badge": "TRIPLE PROMISE TRAP",
+            "stem": "Courting Zionist support in ____________ and ____________ left Britain trapped between two clashing wartime promises over the same land."
+          }
+        ],
+        "watch_out": "Balfour carefully wrote a national home rather than an immediate Jewish state, deliberately leaving Palestine’s political future ambiguous.",
+        "prose_hash": "b93368cb1c",
+        "prose_fp": "4a73a63a",
+        "question_hash": "7495c63aed"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "League Mandate terms",
+            "bullet": "1922 League of Nations Mandate wrote Balfour into law → allowed immigration through the Jewish Agency"
+          },
+          {
+            "hint": "Land and evictions",
+            "bullet": "Zionist agricultural land purchases evicted Arab tenant farmers → sparked deadly riots in Jaffa and Jerusalem"
+          },
+          {
+            "hint": "Refugees from Nazism",
+            "bullet": "1930s Nazi persecution in Europe surged migration → raised Palestine’s Jewish population toward 30% by 1936"
+          },
+          {
+            "hint": "Fear of displacement",
+            "bullet": "Palestinian Arabs lacked state institutions → feared becoming a dispossessed minority in their ancestral homeland"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Hitler’s rise",
+            "bullet": "1933 Nazi takeover and 1935 Nuremberg Laws → drove desperate German and Polish Jews toward Palestine"
+          },
+          {
+            "hint": "Western entry quotas",
+            "bullet": "Strict US and British domestic immigration caps → left Mandatory Palestine the main refuge open"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "MANDATE OBLIGATION",
+            "stem": "Under the formal 1922 ____________ Mandate, Britain permitted Jewish immigration and land settlement through the ____________."
+          },
+          {
+            "badge": "RURAL GRIEVANCES",
+            "stem": "As Zionist funds bought farmland, ____________ were evicted from holdings, triggering communal riots in ____________."
+          },
+          {
+            "badge": "DEMOGRAPHIC SURGE",
+            "stem": "Escaping Nazi persecution in ____________ during the 1930s, Jewish refugees lifted their share of Palestine’s population to ____________."
+          }
+        ],
+        "watch_out": "Britain did not conquer Palestine for the League—Allenby captured Jerusalem in 1917, and the League formalised the Mandate in 1922.",
+        "prose_hash": "382363b73e",
+        "prose_fp": "079da1d5",
+        "question_hash": "75e04fc658"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "1936–39 Arab Revolt",
+            "bullet": "Arab leaders under Haj Amin al-Husseini launched a six-month strike and sabotaged the Haifa oil pipeline → Britain sent 20,000 troops"
+          },
+          {
+            "hint": "Wartime oil fears",
+            "bullet": "With war against Nazi Germany looming in May 1939, London needed Arab calm and secure Gulf oil supplies"
+          },
+          {
+            "hint": "1939 White Paper cap",
+            "bullet": "Britain capped Jewish immigration at 75,000 over five years and promised Palestinian statehood within ten → Zionists felt betrayed"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Peel partition rejected",
+            "bullet": "The 1937 Peel Commission’s partition plan angered Palestinian Arabs → stepped up guerrilla attacks across the Mandate"
+          },
+          {
+            "hint": "Jewish escape blocked",
+            "bullet": "Capping immigration just as Nazi persecution escalated in Europe → turned Zionist groups against British rule"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "ARAB REVOLT PRESSURE",
+            "stem": "Led by the Grand Mufti ____________ from 1936, the Arab Revolt attacked the ____________ to challenge British rule."
+          },
+          {
+            "badge": "1939 WHITE PAPER",
+            "stem": "Fearing war with Germany, Britain’s ____________ capped Jewish immigration at ____________ over five years."
+          },
+          {
+            "badge": "ZIONIST TURN",
+            "stem": "Condemning the quota as a betrayal of European Jews, ____________ groups turned from British allies into armed opponents."
+          }
+        ],
+        "watch_out": "The 1939 White Paper reversed Britain’s Balfour stance — it aimed to keep Arab states calm before World War Two, not build a Jewish state.",
+        "prose_hash": "5c3ee8339d",
+        "prose_fp": "344e5269",
+        "question_hash": "134dd01ca8"
+      }
+    ],
+    "lesson_1": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Survivors and Washington",
+            "bullet": "250,000 Holocaust survivors in DP camps and President Truman demanded 100,000 immediate immigration certificates"
+          },
+          {
+            "hint": "Arab nationalist stance",
+            "bullet": "The Arab Higher Committee demanded an immediate halt to immigration and majority-rule Arab independence"
+          },
+          {
+            "hint": "Britain’s oil dilemma",
+            "bullet": "the British government enforced the 1,500 monthly quota to protect Arab oil and bases → alienated both sides"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Moral impact of Shoah",
+            "bullet": "Liberation of Nazi death camps → turned international and American public opinion strongly behind Zionist statehood"
+          },
+          {
+            "hint": "Post-war sterling crisis",
+            "bullet": "Bankrupt post-1945 Britain relied on US loans yet depended on Middle Eastern oil and Suez bases"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "JEWISH & US PRESSURE",
+            "stem": "Backed by US President ____________, the Jewish Agency demanded ____________ certificates for Holocaust survivors in DP camps."
+          },
+          {
+            "badge": "ARAB OPPOSITION",
+            "stem": "By contrast, Palestinian Arabs under the ____________ demanded an immediate end to Jewish immigration and ____________."
+          },
+          {
+            "badge": "BRITAIN’S QUOTA TRAP",
+            "stem": "Fearing an Arab backlash against British ____________, Foreign Secretary ____________ kept the 1,500 monthly limit, pleasing nobody."
+          }
+        ],
+        "watch_out": "President Truman demanded 100,000 immediate certificates in 1945, whereas Britain’s Foreign Office kept the 1,500 monthly limit.",
+        "prose_hash": "0992176bec",
+        "prose_fp": "5ff3d7a0",
+        "question_hash": "7e1461e234"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "United underground front",
+            "bullet": "Angered by Britain’s blockade, the Haganah, Irgun, and Lehi joined the United Resistance Movement in October 1945"
+          },
+          {
+            "hint": "Targeted sabotage campaign",
+            "bullet": "Militias blew up railways, bridges, police forts, and coastal radar stations → aimed to make Palestine ungovernable"
+          },
+          {
+            "hint": "Operation Agatha backlash",
+            "bullet": "Britain sent 100,000 troops and arrested thousands in June 1946 → alienated Jewish civilians and provoked deadlier Irgun strikes"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wartime combat training",
+            "bullet": "Thousands of Haganah fighters had trained with Britain during World War Two → made their sabotage highly effective"
+          },
+          {
+            "hint": "Severe troop drain",
+            "bullet": "Keeping 100,000 soldiers in Palestine drained post-war Britain’s treasury and public patience"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "UNITED RESISTANCE",
+            "stem": "In October 1945, the mainstream ____________ united with radical militias ____________ and Lehi to resist British rule."
+          },
+          {
+            "badge": "INFRASTRUCTURE SABOTAGE",
+            "stem": "To make Palestine ungovernable, underground squads bombed railways, police forts, and ____________ used to spot migrant ships."
+          },
+          {
+            "badge": "OPERATION AGATHA",
+            "stem": "Britain stationed 100,000 soldiers and launched ____________ in June 1946, yet this only pushed the ____________ toward deadlier attacks."
+          }
+        ],
+        "watch_out": "Do not lump all three Jewish militias together—the Haganah mainly targeted military infrastructure, whereas the radical Irgun and Lehi used assassinations and bombings.",
+        "prose_hash": "443f6a6e86",
+        "prose_fp": "6be16cc9",
+        "question_hash": "2503aa29ac"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Nerve centre struck",
+            "bullet": "Irgun bombed the King David Hotel in July 1946 → destroyed Britain’s central Mandate headquarters"
+          },
+          {
+            "hint": "Heavy human toll",
+            "bullet": "350 kilograms of explosives killed 91 British, Arab, and Jewish staff → shocked British public opinion"
+          },
+          {
+            "hint": "Coalition split",
+            "bullet": "Ben-Gurion’s Haganah dissolved the United Resistance coalition, yet Irgun and Lehi escalated lethal guerrilla attacks"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Fortress bunker rule",
+            "bullet": "Surviving British officials retreated behind barbed-wire Jerusalem security zones → crippled everyday civil governance"
+          },
+          {
+            "hint": "Operation Agatha retaliation",
+            "bullet": "Carried out to avenge Operation Agatha raids → proved military crackdowns could not deter Irgun"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "HEADQUARTERS DESTROYED",
+            "stem": "Targeting the Jerusalem nerve centre of British rule, ____________ operatives smuggled explosives into the ____________."
+          },
+          {
+            "badge": "SHOCKWAVE IN BRITAIN",
+            "stem": "Demolishing six floors and killing ____________ people, the July 1946 blast forced British officials behind barbed-wire ____________."
+          },
+          {
+            "badge": "FRACTURED MILITIAS",
+            "stem": "Shocked by the civilian deaths, ____________ ended the Haganah’s pact with ____________ after the July 1946 bombing."
+          }
+        ],
+        "watch_out": "The 91 victims included Jewish and Arab civil servants alongside British officers—and Irgun carried it out, not the Haganah alone.",
+        "prose_hash": "5fc6afc31c",
+        "prose_fp": "6a8d9d75",
+        "question_hash": "4cbd1395ec"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Revenge hangings in Netanya",
+            "bullet": "After Britain executed three Irgun men in July 1947, Irgun fighters hanged two kidnapped British sergeants and booby-trapped a body"
+          },
+          {
+            "hint": "Fury across mainland Britain",
+            "bullet": "Press photos of the Sergeants Affair sparked anti-Jewish riots in London, Liverpool, and Manchester → public demanded troops come home"
+          },
+          {
+            "hint": "Bankrupt post-war Britain",
+            "bullet": "Rationing bread and owing billions in wartime debt, Attlee’s cabinet decided Britain could no longer afford Palestine"
+          }
+        ],
+        "context": [
+          {
+            "hint": "1947 economic crisis",
+            "bullet": "Severe coal shortages, bread rationing, and sterling weakness forced Labour to cut costly overseas commitments"
+          },
+          {
+            "hint": "End of Indian Raj",
+            "bullet": "Indian independence in August 1947 reduced Britain’s strategic need to hold Palestine as a route buffer"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "THE SERGEANTS AFFAIR",
+            "stem": "In retaliation for British executions in July 1947, Irgun gunmen kidnapped and hanged sergeants ____________ and ____________."
+          },
+          {
+            "badge": "DOMESTIC OUTRAGE",
+            "stem": "Front-page photographs sparked riots in ____________ and led British newspapers and MPs to demand ____________."
+          },
+          {
+            "badge": "ECONOMIC EXHAUSTION",
+            "stem": "At home, Britain still endured ____________ and billions in war debt, forcing Prime Minister ____________’s cabinet to leave."
+          }
+        ],
+        "watch_out": "Link both causes together—the Sergeants Affair turned British public opinion overnight, while post-war bankruptcy made keeping 100,000 soldiers in Palestine financially impossible.",
+        "prose_hash": "ee4327f7d8",
+        "prose_fp": "0c4bee50",
+        "question_hash": "1383fbefcf"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "SS Exodus boarded",
+            "bullet": "In July 1947, Royal Navy warships boarded SS Exodus carrying 4,500 Holocaust survivors without visas"
+          },
+          {
+            "hint": "Forced return to Germany",
+            "bullet": "the British government ordered survivors shipped back to camps in British-occupied Germany → global press footage wrecked Britain’s moral standing"
+          },
+          {
+            "hint": "UN Resolution 181",
+            "bullet": "On 29 November 1947, the UN voted to partition Palestine → Jews accepted, Arabs rejected it, sparking civil war"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Disputed land split",
+            "bullet": "Resolution 181 awarded 55 percent of Palestine to the Jewish state despite Jews making up one-third of residents"
+          },
+          {
+            "hint": "Rare superpower unity",
+            "bullet": "Both the USA and the USSR backed Resolution 181 → secured the two-thirds General Assembly vote"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "SS EXODUS DISASTER",
+            "stem": "When British Foreign Secretary ____________ sent 4,500 Holocaust survivors from ____________ back to Germany, filming wrecked Britain’s standing."
+          },
+          {
+            "badge": "UN PARTITION PLAN",
+            "stem": "Acting on advice from ____________, the UN passed ____________ in November 1947 to divide Palestine into two states."
+          },
+          {
+            "badge": "OPPOSITE REACTIONS",
+            "stem": "After the UN vote, the ____________ accepted partition and international rule for Jerusalem, while the ____________ rejected it completely."
+          }
+        ],
+        "watch_out": "UN Resolution 181 did not give Jerusalem to either new state—it proposed placing Jerusalem under international UN control.",
+        "prose_hash": "c460cda6fc",
+        "prose_fp": "1efa5f12",
+        "question_hash": "8624173efd"
+      }
+    ],
+    "lesson_2": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Midnight Mandate expiry",
+            "bullet": "Ben-Gurion proclaimed Israel hours before Britain’s Mandate ended on 14 May 1948 → prevented a vacuum"
+          },
+          {
+            "hint": "Superpower diplomatic shield",
+            "bullet": "Asserted Jewish self-determination → secured immediate diplomatic recognition from both Truman and the Soviet Union"
+          },
+          {
+            "hint": "Five-state intervention",
+            "bullet": "Egypt, Transjordan, Syria, Lebanon, and Iraq invaded on 15 May → sought to overturn UN partition"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Ongoing civil war",
+            "bullet": "Months of inter-communal fighting since November 1947 and refugee flight pressured Arab governments to intervene"
+          },
+          {
+            "hint": "Divided Arab aims",
+            "bullet": "King Abdullah of Transjordan quietly sought the West Bank → prevented a unified Arab military command"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "SEIZING STATEHOOD",
+            "stem": "Hours before British rule expired on ____________, David Ben-Gurion proclaimed Israel and won swift ____________ recognition."
+          },
+          {
+            "badge": "ARAB LEAGUE INVASION",
+            "stem": "At dawn on 15 May, armies from five ____________ states invaded to stop partition, though they lacked a ____________."
+          },
+          {
+            "badge": "INITIAL BATTLEFIELD CRISIS",
+            "stem": "Short of heavy weapons, outnumbered Israeli forces fought on multiple fronts as Jordan’s ____________ captured East Jerusalem."
+          }
+        ],
+        "watch_out": "Five Arab League states invaded on 15 May, yet they lacked a single command and pursued rival territorial ambitions.",
+        "prose_hash": "0ad84b7014",
+        "prose_fp": "e5f41b13",
+        "question_hash": "59e546ab88"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Four-week breathing space",
+            "bullet": "Bernadotte’s June 1948 UN truce halted Arab momentum → gave exhausted Israeli defenders time to reorganise"
+          },
+          {
+            "hint": "Soviet-backed weapons airlift",
+            "bullet": "Secret Czech arms deal supplied rifles, machine guns, and Avia fighters despite the international embargo"
+          },
+          {
+            "hint": "Single national command",
+            "bullet": "Ben-Gurion merged underground militias into the unified IDF → seized the offensive across all fronts"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Arab resupply freeze",
+            "bullet": "Britain honoured the UN arms embargo → starved Egypt, Iraq, and Jordan’s Arab Legion of ammunition"
+          },
+          {
+            "hint": "Altalena discipline test",
+            "bullet": "Forcing Irgun under central IDF command ended rival militia freelancing and unified Israeli troop movements"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "VITAL FOUR-WEEK PAUSE",
+            "stem": "Brokered by UN mediator ____________ in June 1948, the First Truce rescued Israel from acute ____________ shortages."
+          },
+          {
+            "badge": "REARMAMENT BREAKTHROUGH",
+            "stem": "Bypassing the arms embargo via a Soviet-approved ____________, Israel airlifted thousands of rifles and ____________ aircraft."
+          },
+          {
+            "badge": "UNIFIED COMMAND",
+            "stem": "At the same time, Ben-Gurion merged underground militias into the ____________, helping Israel break Egyptian lines in July."
+          }
+        ],
+        "watch_out": "Do not confuse Israel’s 1948 Czech arms deal during the First War with Nasser’s later 1955 Czech arms deal.",
+        "prose_hash": "92ba0ea7e8",
+        "prose_fp": "728a2cac",
+        "question_hash": "170cb7ae47"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Plan Dalet clearances",
+            "bullet": "Plan Dalet operations captured Arab villages along strategic roads, expelling inhabitants from Israeli-held zones"
+          },
+          {
+            "hint": "Deir Yassin panic",
+            "bullet": "Irgun and Lehi’s April 1948 Deir Yassin Massacre killed over 100 villagers → sparked mass flight"
+          },
+          {
+            "hint": "Scale of Nakba",
+            "bullet": "Over 700,000 Palestinians became stateless camp refugees across Gaza, Jordan, Lebanon, Syria, and the West Bank"
+          },
+          {
+            "hint": "UNRWA and barred return",
+            "bullet": "UN created UNRWA for camp relief, while Israel blocked Resolution 194 return to preserve its majority"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Collapsed local leadership",
+            "bullet": "Early departure of wealthier Palestinian urban elites after late 1947 left rural communities disorganised and vulnerable"
+          },
+          {
+            "hint": "Absentee property laws",
+            "bullet": "Israeli seizure of abandoned Arab homes and farmland → made refugee displacement permanent across generations"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TERROR & EXPULSION",
+            "stem": "Carried out from April 1948 alongside the ____________ killings by Irgun and Lehi, ____________ forced villagers to flee."
+          },
+          {
+            "badge": "THE NAKBA",
+            "stem": "By early 1949, about ____________ Palestinian Arabs had fled over 400 villages into camps run by ____________."
+          },
+          {
+            "badge": "BLOCKED REPATRIATION",
+            "stem": "Despite UN Resolution 194, Israel permanently barred refugee return in order to safeguard a ____________."
+          }
+        ],
+        "watch_out": "UNRWA was created specifically for Palestinian refugee relief in 1949—do not confuse it with UNSCOP or UNEF peacekeepers.",
+        "prose_hash": "a342ff7de2",
+        "prose_fp": "e37ad3e4",
+        "question_hash": "b1654c7ab0"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Expanded Green Line",
+            "bullet": "The UN-mediated 1949 armistice agreements drew the Green Line → expanded Israel from 56% to 78% of Palestine"
+          },
+          {
+            "hint": "Partitioned Arab remnants",
+            "bullet": "Jordan annexed the West Bank and East Jerusalem while Egypt administered Gaza → left Palestinians stateless"
+          },
+          {
+            "hint": "Ceasefire without peace",
+            "bullet": "Arab states refused peace treaties, Egypt barred Suez transit, and fedayeen border raids triggered reprisals"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Indefensible narrow waist",
+            "bullet": "Green Line left Israel barely nine miles wide near Netanya → heightened Israeli security anxieties"
+          },
+          {
+            "hint": "Divided Jerusalem",
+            "bullet": "Barbed wire divided Jerusalem, barring Jewish access to holy sites inside Jordan’s Old City"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TERRITORIAL EXPANSION",
+            "stem": "Brokered in 1949 by ____________, the Green Line armistice left Israel holding ____________ of Mandatory Palestine."
+          },
+          {
+            "badge": "STATELESS PALESTINIANS",
+            "stem": "Rather than creating an Arab Palestine, ____________ annexed the West Bank while ____________ occupied the Gaza Strip."
+          },
+          {
+            "badge": "UNRESOLVED HOSTILITY",
+            "stem": "Because the agreements were military ceasefires rather than ____________, Suez blockades and ____________ raids persisted."
+          }
+        ],
+        "watch_out": "The 1949 Armistice Agreements were temporary military armistices, not peace treaties—Arab states still refused to recognise Israel.",
+        "prose_hash": "86468b3c37",
+        "prose_fp": "f37c4bc4",
+        "question_hash": "2b3655979f"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Demographic doubling",
+            "bullet": "1950 Law of Return and airlifts like Operation Magic Carpet doubled Israel’s population past 1.4 million"
+          },
+          {
+            "hint": "Citizen-soldier defence",
+            "bullet": "Compulsory IDF conscription and trained reserve service populated vulnerable frontiers and enabled rapid wartime mobilisation"
+          },
+          {
+            "hint": "American financial lifeline",
+            "bullet": "A $100 million US bank loan and private Jewish fundraising funded housing and prevented economic collapse"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Mizrahi exodus",
+            "bullet": "Backlash across Iraq and Yemen drove hundreds of thousands of Middle Eastern Jews into Israel"
+          },
+          {
+            "hint": "West German reparations",
+            "bullet": "1952 West German Holocaust reparations supplemented US aid → financed industrial infrastructure beyond transit camps"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "MASS IMMIGRATION",
+            "stem": "Passed in July 1950, the ____________ alongside airlifts such as ____________ doubled Israel’s Jewish population by 1952."
+          },
+          {
+            "badge": "FRONTIER SECURITY",
+            "stem": "Pairing new border settlements with compulsory ____________ and reserve duty allowed Israel to mobilise rapidly."
+          },
+          {
+            "badge": "ECONOMIC SURVIVAL",
+            "stem": "Amid severe rationing and canvas transit camps, a ____________ US loan and private donations kept Israel solvent."
+          }
+        ],
+        "watch_out": "Half of Israel’s post-1948 immigrants arrived from Arab states like Iraq and Yemen via airlifts, not solely from Europe.",
+        "prose_hash": "8931120f63",
+        "prose_fp": "7c32f552",
+        "question_hash": "d90b8fb150"
+      }
+    ],
+    "lesson_3": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Operation Black Arrow",
+            "bullet": "Israeli paratroopers stormed Egypt’s Gaza garrison in February 1955 → killed 38 Egyptian soldiers"
+          },
+          {
+            "hint": "Blow to prestige",
+            "bullet": "Exposed glaring Egyptian military weakness → humiliated Nasser before his own Free Officers army regime"
+          },
+          {
+            "hint": "Urgent rearmament drive",
+            "bullet": "Convinced Nasser Egypt needed modern jets and tanks while escalating state-backed fedayeen border raids"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Lavon Affair backdrop",
+            "bullet": "Recent Israeli secret sabotage trials in Cairo had already poisoned quiet diplomatic restraint with Ben-Gurion"
+          },
+          {
+            "hint": "Baghdad Pact rivalry",
+            "bullet": "Nasser’s Pan-Arab leadership claims meant failing to answer Israeli strikes risked military coup at home"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "GAZA GARRISON STRIKE",
+            "stem": "Authorised by Ben-Gurion in February 1955, ____________ killed ____________ Egyptian troops inside Gaza."
+          },
+          {
+            "badge": "POLITICAL HUMILIATION",
+            "stem": "Exposing the weakness of Egypt’s armed forces threatened Nasser’s prestige as champion of ____________."
+          },
+          {
+            "badge": "ARMS RACE TRIGGER",
+            "stem": "Determined never to look weak again, Nasser sought ____________ abroad and stepped up ____________ border raids."
+          }
+        ],
+        "watch_out": "Before the February 1955 Gaza Raid, Nasser focused primarily on domestic reform and removing British bases rather than war with Israel.",
+        "prose_hash": "9a756fe467",
+        "prose_fp": "573fd6c5",
+        "question_hash": "5c5b86e8ab"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Western Cold War strings",
+            "bullet": "Washington and London tied weapons sales to anti-Soviet pacts → clashed with Nasser’s Non-Aligned independence"
+          },
+          {
+            "hint": "Cotton for MiGs",
+            "bullet": "September 1955 Czech deal traded cotton for 200 Soviet MiG-15 jets and 300 modern tanks"
+          },
+          {
+            "hint": "Choking Eilat trade",
+            "bullet": "Tightening the Straits of Tiran blockade choked Israel’s Red Sea port of Eilat and boosted Nasser"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Tripartite arms balance",
+            "bullet": "1950 Western Tripartite Declaration had rationed regional weapons → Soviet entry shattered the military balance"
+          },
+          {
+            "hint": "Israeli pre-emptive fear",
+            "bullet": "Dayan and Ben-Gurion feared waiting until Egyptian crews mastered Soviet jets would prove fatal"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "NON-ALIGNED DEFIANCE",
+            "stem": "Refusing to join Western anti-Soviet pacts after the Gaza raid, Nasser turned to Moscow via ____________."
+          },
+          {
+            "badge": "SOVIET ARSENAL",
+            "stem": "Announced in September 1955, the deal exchanged Egyptian cotton for ____________ and 300 modern tanks."
+          },
+          {
+            "badge": "RED SEA BLOCKADE",
+            "stem": "Tightening the naval blockade of the ____________ cut off Israeli shipping to ____________ and alarmed Tel Aviv."
+          }
+        ],
+        "watch_out": "Czechoslovakia acted as a front for Moscow—the MiG-15 jets and tanks supplied to Egypt in 1955 were Soviet.",
+        "prose_hash": "95330bfb51",
+        "prose_fp": "4b33f938",
+        "question_hash": "75b07cc9b8"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Industrialisation flagship",
+            "bullet": "Nasser needed the Aswan High Dam for Nile flood control, hydroelectricity, and feeding Egypt’s growing population"
+          },
+          {
+            "hint": "Washington’s loan punishment",
+            "bullet": "After Nasser recognised Communist China, Washington cancelled the $56 million Western loan to punish neutralism"
+          },
+          {
+            "hint": "Tolls and defiance",
+            "bullet": "Nationalising the Anglo-French Suez Canal on 26 July 1956 used transit tolls to fund the dam"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Anti-colonial grievance",
+            "bullet": "Built by Egyptian labour yet owned in London and Paris, the canal symbolised lingering imperial exploitation"
+          },
+          {
+            "hint": "European oil artery",
+            "bullet": "Two-thirds of Western Europe’s Middle Eastern oil passed through Suez → triggered panic in Eden’s cabinet"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "LOAN WITHDRAWN",
+            "stem": "Punishing Cairo for recognising ____________, US Secretary of State ____________ cancelled $56 million in Aswan Dam funding."
+          },
+          {
+            "badge": "REVENUE SOLUTION",
+            "stem": "On 26 July 1956, Nasser nationalised the ____________ so shipping tolls could finance the ____________ directly."
+          },
+          {
+            "badge": "IMPERIAL OUTRAGE",
+            "stem": "Seizing the British- and French-owned waterway enraged London and Paris, who depended on it for ____________."
+          }
+        ],
+        "watch_out": "Nasser legally compensated Canal shareholders and kept commercial shipping moving—Israel alone remained barred from Suez transit.",
+        "prose_hash": "5b222f85c5",
+        "prose_fp": "be543251",
+        "question_hash": "fa4785454b"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Secret Paris protocol",
+            "bullet": "Eden, French leaders, and Ben-Gurion signed the secret Sèvres Agreement to manufacture an invasion pretext"
+          },
+          {
+            "hint": "Sinai trigger attack",
+            "bullet": "Israeli paratroopers dropped near the Mitla Pass on 29 October 1956, sweeping rapidly across Sinai"
+          },
+          {
+            "hint": "Staged peacekeeping ultimatum",
+            "bullet": "Britain and France demanded withdrawal from the canal, then bombed Egyptian airfields and seized Port Said"
+          }
+        ],
+        "context": [
+          {
+            "hint": "French Algerian motive",
+            "bullet": "France wanted Nasser toppled because Cairo backed FLN anti-colonial nationalists fighting French rule in Algeria"
+          },
+          {
+            "hint": "Eden’s Munich obsession",
+            "bullet": "Eden equated Nasser with 1930s fascist dictators, hiding the Sèvres plot completely from President Eisenhower"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "COVER-STORY PLOT",
+            "stem": "Meeting secretly outside Paris, ____________, France, and ____________ signed the Sèvres Agreement to topple Nasser."
+          },
+          {
+            "badge": "ISRAELI THRUST",
+            "stem": "Launching the plan on 29 October, Israeli forces struck near the ____________ and raced across ____________."
+          },
+          {
+            "badge": "ANGLO-FRENCH SEIZURE",
+            "stem": "Posing as neutral peacekeepers separating combatants, Anglo-French forces bombed airfields and landed paratroopers at ____________."
+          }
+        ],
+        "watch_out": "Britain and France were not neutral peacekeepers—they secretly pre-arranged Israel’s Sinai attack at Sèvres to justify reoccupying the canal.",
+        "prose_hash": "ed048b948b",
+        "prose_fp": "a5639fe8",
+        "question_hash": "c037736df3"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Eisenhower’s financial threat",
+            "bullet": "Outraged US President Eisenhower threatened to block IMF loans and sink the pound → forced a 6 November ceasefire"
+          },
+          {
+            "hint": "UNEF and Tiran reopened",
+            "bullet": "By March 1957, invading troops withdrew as UNEF peacekeepers patrolled Sinai and the Straits of Tiran reopened to Israel"
+          },
+          {
+            "hint": "Nasser’s triumph and UAR",
+            "bullet": "Nasser kept the Suez Canal and united Egypt and Syria into the United Arab Republic in 1958 → shattered British prestige"
+          }
+        ],
+        "context": [
+          {
+            "hint": "End of British dominance",
+            "bullet": "Eden resigned in disgrace → confirmed that Washington and Moscow had replaced Britain as Middle East powers"
+          },
+          {
+            "hint": "Ten years of calm",
+            "bullet": "UNEF border patrols gave Israel a decade of quiet southern borders and open Red Sea trade"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "AMERICAN PRESSURE",
+            "stem": "Furious at being deceived, President ____________ threatened to block ____________ and collapse the pound unless Britain halted."
+          },
+          {
+            "badge": "WITHDRAWAL AND UNEF",
+            "stem": "After Prime Minister Eden’s ____________ ceasefire, invading troops pulled back as ____________ peacekeepers guarded the Sinai border."
+          },
+          {
+            "badge": "PAN-ARAB TRIUMPH",
+            "stem": "Turning military defeat into political victory, Nasser kept the canal and formed the ____________ with Syria in 1958."
+          }
+        ],
+        "watch_out": "Britain and France won the fighting at Port Said, yet lost politically—it was US financial pressure, not Egyptian tanks, that forced their retreat.",
+        "prose_hash": "b75569d921",
+        "prose_fp": "80037dcf",
+        "question_hash": "f104edfb72"
+      }
+    ],
+    "lesson_4": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "1964 Cairo Conference",
+            "bullet": "Nasser hosted thirteen Arab leaders in January 1964 to oppose Israeli River Jordan water plans without stumbling into premature war"
+          },
+          {
+            "hint": "Military caution",
+            "bullet": "Nasser warned fellow Arab rulers that their regular armies were not yet strong enough to defeat Israel in open battle"
+          },
+          {
+            "hint": "Founding of the PLO",
+            "bullet": "In May 1964, Ahmad Shukeiri founded the PLO in East Jerusalem → gave displaced Palestinians an official national voice"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Collapse of the UAR",
+            "bullet": "Syria’s 1961 breakaway from the United Arab Republic fuelled sharp Arab rivalries over confronting Israel"
+          },
+          {
+            "hint": "Yemen war drain",
+            "bullet": "Egyptian troops tied down in Yemen’s civil war made Nasser keen to delay war with Israel"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAIRO SUMMIT AIMS",
+            "stem": "In January 1964, Nasser convened thirteen Arab leaders at the ____________ to oppose Israeli plans for the ____________ without premature war."
+          },
+          {
+            "badge": "CREATING THE PLO",
+            "stem": "To supervise Palestinian resistance, ____________ founded the ____________ in East Jerusalem in May 1964."
+          },
+          {
+            "badge": "NATIONAL CHARTER",
+            "stem": "Declaring Israel’s creation invalid, the new PLO gave displaced camp refugees an official ____________ for the first time."
+          }
+        ],
+        "watch_out": "Yasser Arafat did not found the PLO in 1964—Arab League leaders backed diplomat Ahmad Shukeiri first, and Arafat only became chairman in 1969.",
+        "prose_hash": "23ffb28e49",
+        "prose_fp": "601a5277",
+        "question_hash": "29109ad1fe"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Negev irrigation lifeline",
+            "bullet": "Israel’s 1964 National Water Carrier pumped Sea of Galilee water south to irrigate the Negev desert"
+          },
+          {
+            "hint": "Arab tributary diversion",
+            "bullet": "Syria and Jordan launched the Headwater Diversion Plan to cut off northern River Jordan tributaries"
+          },
+          {
+            "hint": "Tank and air strikes",
+            "bullet": "Israeli tanks and jets bombed Syrian earth-moving machinery in 1965–66 → destroyed the diversion channels"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Existential resource stakes",
+            "bullet": "Arid climate meant blocking Galilee water threatened Israel’s demographic absorption and economic survival"
+          },
+          {
+            "hint": "Failed Johnston diplomacy",
+            "bullet": "Earlier collapse of US water-sharing proposals left resource disputes dependent on military force"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "ISRAELI PIPELINE",
+            "stem": "Completed in 1964, Israel’s ____________ pumped water from the ____________ to develop the Negev desert."
+          },
+          {
+            "badge": "ARAB COUNTER-PROJECT",
+            "stem": "Condemning this extraction, Syria and Jordan began the ____________ to redirect northern tributaries."
+          },
+          {
+            "badge": "MILITARY ESCALATION",
+            "stem": "Between 1965 and 1966, Israeli ____________ and aircraft destroyed Syrian construction gear, normalising border clashes."
+          }
+        ],
+        "watch_out": "Water disputes occurred along the northern Syrian and Jordanian River Jordan headwaters, not along the Suez Canal.",
+        "prose_hash": "c82b01d0c0",
+        "prose_fp": "c37c26bc",
+        "question_hash": "9de4746a22"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Entanglement strategy",
+            "bullet": "Arafat’s Fatah launched independent guerrilla sabotage from January 1965 → aimed to spark wider Arab-Israeli war"
+          },
+          {
+            "hint": "Damascus sanctuary",
+            "bullet": "Syria’s radical 1966 military regime armed, trained, and sheltered Fatah fighters for cross-border raids"
+          },
+          {
+            "hint": "Golan artillery fire",
+            "bullet": "Syrian gunners atop the Golan Heights shelled Hula Valley kibbutzim → prompted fierce Israeli warnings"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Algerian revolutionary model",
+            "bullet": "Inspired by Algerian guerrillas defeating France, Fatah believed armed struggle rather than summits liberated homelands"
+          },
+          {
+            "hint": "Transit via Jordan",
+            "bullet": "Syria often sent Fatah raiders into Israel across Jordanian territory → deflected Israeli reprisals onto Hussein"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "FATAH’S STRATEGY",
+            "stem": "Rejecting cautious Arab summitry, ____________ founded ____________ to trigger wider war through guerrilla sabotage."
+          },
+          {
+            "badge": "BA’ATHIST PATRONAGE",
+            "stem": "After seizing power in 1966, Damascus’s radical regime supplied militants with ____________ and training sanctuaries."
+          },
+          {
+            "badge": "GOLAN SHELLING",
+            "stem": "Routine Syrian artillery fire from the ____________ onto Israeli farms below pushed both states toward war."
+          }
+        ],
+        "watch_out": "Fatah began as an independent guerrilla group rival to Shukeiri’s Cairo-backed PLO before Arafat took over the PLO after 1967.",
+        "prose_hash": "3a2ab6b132",
+        "prose_fp": "aeba12fb",
+        "question_hash": "d356044347"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Heavy West Bank strike",
+            "bullet": "4,000 Israeli troops, tanks, and jets struck Samu on 13 November 1966 after a Fatah mine"
+          },
+          {
+            "hint": "Jordanian losses",
+            "bullet": "Killed 15 Jordanian soldiers and demolished over 100 homes → humiliated pro-Western King Hussein"
+          },
+          {
+            "hint": "Anti-Hashemite riots",
+            "bullet": "Furious West Bank Palestinian riots threatened Hussein’s throne → forced him to harden rhetoric against Israel"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wrong target blunder",
+            "bullet": "Punishing moderate Jordan rather than Fatah’s Syrian sponsors pushed Hussein into Nasser’s May 1967 military pact"
+          },
+          {
+            "hint": "Palestinian majority pressure",
+            "bullet": "Annexation after 1948 gave Jordan a restive West Bank Palestinian population demanding weapons against Israel"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DAYLIGHT REPRISAL",
+            "stem": "Following a fatal Fatah landmine, Israel sent 4,000 soldiers into ____________ in the Jordanian-ruled ____________."
+          },
+          {
+            "badge": "MONARCH HUMILIATED",
+            "stem": "Killing 15 Jordanian troops and flattening homes discredited ____________, who had maintained secret restraint with Israel."
+          },
+          {
+            "badge": "DOMESTIC DESTABILISATION",
+            "stem": "Sweeping riots across West Bank towns forced Hussein to abandon moderation and move closer to ____________."
+          }
+        ],
+        "watch_out": "Although Syria sponsored Fatah, Israel struck Jordan at Samu—a miscalculation that drove King Hussein into Nasser’s wartime alliance.",
+        "prose_hash": "fce89abb77",
+        "prose_fp": "87f65bdc",
+        "question_hash": "db04013d51"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "DMZ tractor clash",
+            "bullet": "Ploughing disputed demilitarised fields sparked Golan shelling and Israeli Mirage air strikes on 7 April 1967"
+          },
+          {
+            "hint": "Six-nil dogfight rout",
+            "bullet": "Israeli pilots shot down six Syrian MiG-21s for zero losses and buzzed the skies over Damascus"
+          },
+          {
+            "hint": "Defence pact pressure",
+            "bullet": "Public humiliation drove Damascus to demand Nasser activate the November 1966 Egyptian-Syrian defence pact"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Soviet client alarm",
+            "bullet": "Fearing Israeli retaliation might topple its Damascus ally, Moscow soon fed Cairo false invasion warnings"
+          },
+          {
+            "hint": "Arab radio taunts",
+            "bullet": "Jordanian and Syrian broadcasts mocked Nasser for hiding behind UNEF peacekeepers while Syria burned"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "BORDER ESCALATION",
+            "stem": "Sparked when Syrian guns shelled an Israeli tractor in the ____________, French-built ____________ jets struck the Golan."
+          },
+          {
+            "badge": "AERIAL ROUT",
+            "stem": "Skilled Israeli pilots shot down ____________ Syrian MiG-21s without loss and roared over ____________, humiliating Damascus."
+          },
+          {
+            "badge": "ALLIANCE TRIGGER",
+            "stem": "Exposed as defenceless, Syrian leaders demanded Cairo honour their ____________, pulling Egypt toward the May crisis."
+          }
+        ],
+        "watch_out": "Before June 1967 Israel’s frontline fighter jets were French-built Mirages, whereas Syria and Egypt flew Soviet-built MiGs.",
+        "prose_hash": "aeb6fe0f0c",
+        "prose_fp": "5a694009",
+        "question_hash": "c51181f8d5"
+      }
+    ],
+    "lesson_5": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "False Soviet warning",
+            "bullet": "On 13 May 1967, the USSR falsely warned Cairo of Israeli troops near Syria → UN observers found none"
+          },
+          {
+            "hint": "UNEF peacekeepers expelled",
+            "bullet": "Unable to look weak as Pan-Arab leader, Nasser marched 100,000 troops into Sinai and expelled UNEF on 16 May"
+          },
+          {
+            "hint": "Straits of Tiran closed",
+            "bullet": "On 22 May 1967, Nasser closed the Straits of Tiran to Israeli shipping → crossed Israel’s explicit red line for war"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Rival Arab taunts",
+            "bullet": "Jordanian and Saudi radio broadcasts had mocked Nasser for hiding behind UNEF peacekeepers"
+          },
+          {
+            "hint": "Vital oil route",
+            "bullet": "Nearly 90 percent of Israel’s crude oil arrived at Eilat through the Straits of Tiran"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "FALSE INTELLIGENCE",
+            "stem": "On 13 May 1967, a false ____________ report claiming Israeli troops threatened ____________ pushed Nasser to act."
+          },
+          {
+            "badge": "SINAI BUILD-UP",
+            "stem": "Sending 100,000 Egyptian troops into ____________, Nasser expelled ____________ peacekeepers from Sinai on 16 May."
+          },
+          {
+            "badge": "RED LINE CROSSED",
+            "stem": "On 22 May, Nasser closed the ____________ to ships bound for Eilat, crossing Israel’s stated red line for war."
+          }
+        ],
+        "watch_out": "Nasser did not want immediate war from the Soviet report — he hoped for a political win, yet closing Tiran cornered Israel.",
+        "prose_hash": "2af41af432",
+        "prose_fp": "8ffe90db",
+        "question_hash": "8bdef9b001"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Three-front encirclement",
+            "bullet": "Hussein’s 30 May Defence Pact placed Jordan’s army under Egyptian command while Iraqi troops entered Jordan"
+          },
+          {
+            "hint": "Stalled naval convoy",
+            "bullet": "President Johnson urged restraint yet failed to assemble an international fleet to reopen Tiran"
+          },
+          {
+            "hint": "Unity war cabinet",
+            "bullet": "Besieged Israel appointed Moshe Dayan Defence Minister on 1 June alongside Rabin to strike first"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Reserve mobilisation paralysis",
+            "bullet": "Keeping citizen-soldier reserves called up on three borders paralysed Israel’s economy, farms, and factories"
+          },
+          {
+            "hint": "Vietnam preoccupation",
+            "bullet": "Deep entanglement in the Vietnam War made the US Congress unwilling to risk unilateral military action"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "EASTERN ENCIRCLEMENT",
+            "stem": "Surrounded on three borders after ____________ signed the 30 May Joint Defence Pact, Israel feared an Arab attack."
+          },
+          {
+            "badge": "DIPLOMATIC DEADLOCK",
+            "stem": "Although US President Johnson urged ____________, Washington failed to assemble an international fleet to reopen the ____________."
+          },
+          {
+            "badge": "HAWKISH CABINET",
+            "stem": "On 1 June, Israel appointed war hero ____________ as Defence Minister and voted to launch a ____________ strike."
+          }
+        ],
+        "watch_out": "President Johnson opposed unilateral action at first due to Vietnam, only tacitly accepting Israeli pre-emption once naval diplomacy stalled.",
+        "prose_hash": "74d7d1360e",
+        "prose_fp": "e0641f6d",
+        "question_hash": "ce925a3f3a"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Low-level dawn raid",
+            "bullet": "At 7:45 am on 5 June 1967, nearly 200 Israeli jets flew low under radio silence to evade radar"
+          },
+          {
+            "hint": "Runway-cratering bombs",
+            "bullet": "First-wave planes tore up concrete runways with French penetration bombs → trapped Egyptian fighters on the tarmac for cannon fire"
+          },
+          {
+            "hint": "Total control of skies",
+            "bullet": "Within three hours, Israel destroyed over 300 Egyptian planes and crippled Syrian and Jordanian airbases that afternoon"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Eight-minute turnarounds",
+            "bullet": "Israeli ground crews refuelled and rearmed jets in eight minutes → multiplied the speed of follow-up waves"
+          },
+          {
+            "hint": "Exposed tarmac rows",
+            "bullet": "Egyptian aircraft sat parked wingtip-to-wingtip without concrete shelters → left them helpless on the ground"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "SURPRISE LAUNCH",
+            "stem": "At 7:45 am on 5 June 1967, ____________ sent nearly 200 jets flying low under ____________ to evade Egyptian radar."
+          },
+          {
+            "badge": "TRAPPING AIRCRAFT",
+            "stem": "First-wave Israeli jets dropped ____________ bombs to wreck concrete runways before later waves strafed parked ____________."
+          },
+          {
+            "badge": "THREE-HOUR VICTORY",
+            "stem": "Within three hours, Israel destroyed over ____________ Egyptian planes, winning complete control of the ____________ for the whole war."
+          }
+        ],
+        "watch_out": "Operation Focus was a pre-emptive Israeli strike—do not write that Egypt bombed Israel first on 5 June 1967.",
+        "prose_hash": "903f445d8e",
+        "prose_fp": "8d791eea",
+        "question_hash": "bd4eafa1fe"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Sinai armoured breakthrough",
+            "bullet": "Tal, Yoffe, and Sharon smashed Gaza and Abu Ageila defences, routing retreating Egyptians at Mitla Pass"
+          },
+          {
+            "hint": "False Cairo broadcasts",
+            "bullet": "Deceived by false Egyptian victory claims, Hussein shelled West Jerusalem despite Israeli pleas for neutrality"
+          },
+          {
+            "hint": "Old City stormed",
+            "bullet": "Israeli paratroopers captured East Jerusalem and the Western Wall on 7 June, clearing the West Bank"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Amer’s chaotic retreat",
+            "bullet": "Field Marshal Amer’s panicked 6 June retreat order turned Egyptian Sinai divisions into defenceless desert convoys"
+          },
+          {
+            "hint": "Sacred Zionist milestone",
+            "bullet": "Capturing the Western Wall fulfilled centuries of religious longing and hardened Israeli refusal to return Jerusalem"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "SINAI ROUT",
+            "stem": "Shielded by uncontested airpower, Israeli armour broke Abu Ageila and decimated retreating columns at the ____________."
+          },
+          {
+            "badge": "HUSSEIN MISLED",
+            "stem": "Misled by false Cairo radio ____________ on 5 June, Jordanian guns shelled ____________ despite Israeli pleas to stay out."
+          },
+          {
+            "badge": "JERUSALEM CAPTURED",
+            "stem": "Counter-attacking across the West Bank, Israeli paratroopers stormed the Old City and seized the ____________ on 7 June."
+          }
+        ],
+        "watch_out": "Israel initially urged King Hussein via the UN to stay out of the war—Jordan lost the West Bank only after shelling West Jerusalem.",
+        "prose_hash": "ddc56dc557",
+        "prose_fp": "35cf3d88",
+        "question_hash": "5a890c2ce6"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Uphill Golan assault",
+            "bullet": "On 9–10 June 1967, Moshe Dayan sent Israeli infantry and armoured bulldozers uphill to storm Syria’s fortified Golan Heights"
+          },
+          {
+            "hint": "Tripled territory",
+            "bullet": "Losing fewer than 1,000 soldiers, Israel captured Quneitra, tripled its territory, and placed over one million Palestinians under occupation"
+          },
+          {
+            "hint": "Khartoum’s Three Noes",
+            "bullet": "Defeat hardened Arab defiance → at Khartoum in September 1967, Arab leaders vowed no peace, no recognition, and no negotiations"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Galilee farmer pressure",
+            "bullet": "Northern Israeli communities urged Dayan not to accept a ceasefire while Syrian artillery still held the ridge"
+          },
+          {
+            "hint": "Land-for-peace chips",
+            "bullet": "Holding Arab territories created the bargaining counters behind UN Resolution 242 and future settler movements"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "GOLAN ASSAULT",
+            "stem": "On 9–10 June 1967, ____________ ordered Israeli infantry and armoured bulldozers uphill to capture Syria’s ____________."
+          },
+          {
+            "badge": "SCALE OF CONQUEST",
+            "stem": "By the 10 June UN ceasefire, Israel had tripled its controlled land and brought over ____________ Palestinians under military rule."
+          },
+          {
+            "badge": "KHARTOUM DEFIANCE",
+            "stem": "Rather than yielding peace, Arab leaders met at ____________ in September 1967 and declared ____________."
+          }
+        ],
+        "watch_out": "The Six-Day War ended on 10 June 1967 with a UN ceasefire, not a peace treaty—Arab states rejected peace at Khartoum three months later.",
+        "prose_hash": "85c3295d6b",
+        "prose_fp": "4c775ac7",
+        "question_hash": "3b3a2eff4b"
+      }
+    ],
+    "lesson_6": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Vast occupied territories",
+            "bullet": "June 1967 left Israel governing Sinai, Gaza, the West Bank, the Golan Heights, and East Jerusalem"
+          },
+          {
+            "hint": "Second refugee wave",
+            "bullet": "Between 300,000 and 350,000 Palestinians fled into Jordan and Syria → many lost their homes for the second time since 1948"
+          },
+          {
+            "hint": "East Jerusalem annexed",
+            "bullet": "After capturing the Old City and Western Wall, Israel’s Knesset annexed East Jerusalem → the UN condemned the move as invalid"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Previously divided city",
+            "bullet": "Jordanian rule since 1949 had split Jerusalem and barred Jewish worshippers from reaching the Western Wall"
+          },
+          {
+            "hint": "Long-term occupation shift",
+            "bullet": "Ruling densely populated Arab territories turned border war between states into prolonged military occupation"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "OCCUPIED LANDS",
+            "stem": "Victory in 1967 placed Sinai, Gaza, the West Bank, the Golan Heights, and ____________ under Israeli control."
+          },
+          {
+            "badge": "NEW REFUGEES",
+            "stem": "During the fighting, between ____________ Palestinians fled across the River Jordan or into ____________, many uprooted twice since 1948."
+          },
+          {
+            "badge": "EAST JERUSALEM LAW",
+            "stem": "Within weeks of capturing Jerusalem, Israel’s ____________ formally annexed East Jerusalem, which the ____________ condemned as invalid."
+          }
+        ],
+        "watch_out": "Keep 1948 and 1967 refugee figures separate—about 700,000 Palestinians fled in the 1948 Nakba, while 300,000 to 350,000 fled during the 1967 war.",
+        "prose_hash": "4168d020ce",
+        "prose_fp": "842f11b5",
+        "question_hash": "4a666da5f5"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Negotiating from weakness",
+            "bullet": "Eight Arab heads of state met in Sudan stunned by 1967 losses → refused talks from military weakness"
+          },
+          {
+            "hint": "Hardliners overrule moderates",
+            "bullet": "Syria and Algeria demanded military defiance → outweighed moderates such as King Hussein who favoured diplomacy"
+          },
+          {
+            "hint": "Hardened Israeli opinion",
+            "bullet": "Pledging no peace, recognition, or negotiations → convinced Israelis that trading captured land for peace was impossible"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Six-day military trauma",
+            "bullet": "Operation Focus and rapid territorial rout shattered regime prestige → Arab rulers feared overthrow if they conceded"
+          },
+          {
+            "hint": "Gulf financial backing",
+            "bullet": "Oil-rich Gulf monarchies pledged subsidies to Egypt and Jordan → enabled frontline states to sustain defiance"
+          },
+          {
+            "hint": "Pan-Arab street pressure",
+            "bullet": "Decades of nationalist anti-Zionist pledges → made public recognition of Israel politically fatal across Arab capitals"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "SUMMIT DIVISIONS",
+            "stem": "Meeting in Sudan after catastrophic territorial losses, hardline regimes in ____________ overruled moderates like ____________."
+          },
+          {
+            "badge": "UNCOMPROMISING FORMULA",
+            "stem": "Adopted on 1 September 1967, the ____________ bound Arab states to three pledges: no peace, no recognition, and ____________."
+          },
+          {
+            "badge": "DIPLOMATIC BACKFIRE",
+            "stem": "Far from pressuring Israel into unilateral withdrawal, this defiant stance convinced Israeli voters that ____________."
+          }
+        ],
+        "watch_out": "Arab leaders were not united hardliners at Khartoum—Jordan’s King Hussein quietly favoured diplomacy to recover the West Bank, whereas Syria and Algeria pushed defiance.",
+        "prose_hash": "426b6ac51d",
+        "prose_fp": "b73fb34e",
+        "question_hash": "a75cb57d8e"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Land for Peace formula",
+            "bullet": "On 22 November 1967, UN Resolution 242 linked Israeli withdrawal from occupied land to secure, recognised borders for every state"
+          },
+          {
+            "hint": "Missing word dispute",
+            "bullet": "British UN diplomats omitted the in English so Israel sought border tweaks → Arab states cited the French text"
+          },
+          {
+            "hint": "PLO outright rejection",
+            "bullet": "The PLO rejected Resolution 242 because it never named Palestinian statehood and called Palestinians merely the refugee problem"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Deliberate ambiguity",
+            "bullet": "Keeping the English wording slightly open allowed both the USA and USSR to pass Resolution 242 together"
+          },
+          {
+            "hint": "Foundation of later talks",
+            "bullet": "Despite early disputes, Land for Peace became the core blueprint for Camp David and Oslo decades later"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "LAND FOR PEACE",
+            "stem": "Drafted by British diplomat ____________ on 22 November 1967, UN Resolution 242 paired Israeli withdrawal with ____________."
+          },
+          {
+            "badge": "WORDING DISPUTE",
+            "stem": "Leaving out the word ____________ in English let Israel seek border tweaks, whereas Arab states cited the ____________ text."
+          },
+          {
+            "badge": "PALESTINIAN ANGER",
+            "stem": "At the same time, the ____________ rejected Resolution 242 because it called Palestinians merely ____________."
+          }
+        ],
+        "watch_out": "Do not confuse 1947 UN Resolution 181 with 1967 Resolution 242 — 181 partitioned Palestine, whereas 242 set the Land for Peace rule.",
+        "prose_hash": "4eabd32380",
+        "prose_fp": "047ad4da",
+        "question_hash": "c24033f28a"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Allon Plan buffers",
+            "bullet": "Under Israeli Military Rule, Labour built Jordan Valley farm settlements as buffers while proposing to return hill towns"
+          },
+          {
+            "hint": "Gush Emunim push",
+            "bullet": "Religious-nationalist activists in Gush Emunim campaigned to settle the biblical hills of Judea and Samaria permanently"
+          },
+          {
+            "hint": "Likud 1977 expansion",
+            "bullet": "After Begin’s Likud won in 1977, state subsidies expanded West Bank settlements and army roads → sliced up future Palestinian land"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Narrow pre-1967 waist",
+            "bullet": "Israel’s narrow coastal strip before 1967 drove Labour leaders to seek strategic depth along the Jordan Valley"
+          },
+          {
+            "hint": "International law dispute",
+            "bullet": "Moving civilians into occupied land broke international conventions → strained Israeli ties with Western allies"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "THE ALLON PLAN",
+            "stem": "Under Deputy Prime Minister Yigal Allon’s ____________, Labour built farming settlements along the ____________ as security buffers."
+          },
+          {
+            "badge": "RELIGIOUS SETTLERS",
+            "stem": "Soon, religious-nationalist activists inside ____________ rejected compromise and campaigned to settle ____________ permanently."
+          },
+          {
+            "badge": "LIKUD SUBSIDIES",
+            "stem": "After Menachem Begin’s right-wing ____________ took office in 1977, expanding settlements and army roads sliced up land for a ____________."
+          }
+        ],
+        "watch_out": "Settlements began under Labour’s security-focused Allon Plan after 1967, then surged rapidly under Begin’s Likud government after 1977 for ideological reasons.",
+        "prose_hash": "a1184e7707",
+        "prose_fp": "ee1258ad",
+        "question_hash": "73a8f0b75b"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Blocked international canal",
+            "bullet": "Mines and sunken ships closed the Suez Canal from 1967 → turned the waterway into a static front"
+          },
+          {
+            "hint": "Fortified sand rampart",
+            "bullet": "Haim Bar-Lev built a 20-metre sand wall and concrete bunkers → strengthened Israeli hold along the east bank"
+          },
+          {
+            "hint": "Cross-canal bombardments",
+            "bullet": "Nasser launched artillery duels and raids to prevent permanent borders → bred dangerous Israeli military complacency"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Lost shipping tolls",
+            "bullet": "Canal closure starved Egypt of vital shipping tolls → increased economic pressure on Cairo to challenge occupation"
+          },
+          {
+            "hint": "Soviet arms resupply",
+            "bullet": "Moscow rapidly replaced Egyptian tanks and guns lost in 1967 → enabled sustained bombardment across Suez"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "EAST BANK DEFENCES",
+            "stem": "Along the east bank of the blocked waterway, Israeli engineers erected a ____________ reinforced with ____________."
+          },
+          {
+            "badge": "NASSER’S OBJECTIVE",
+            "stem": "Determined to stop the 1967 ceasefire solidifying into a permanent frontier, Egypt waged ____________ across the canal."
+          },
+          {
+            "badge": "FALSE INVINCIBILITY",
+            "stem": "Holding static bunkers under heavy shellfire fostered an Israeli sense of ____________ that proved costly in ____________."
+          }
+        ],
+        "watch_out": "Place the Bar-Lev Line accurately — it ran along the Suez Canal’s east bank in Sinai, not along Jordan or Syria.",
+        "prose_hash": "ea28feda0d",
+        "prose_fp": "97d124fb",
+        "question_hash": "58e39433a2"
+      }
+    ],
+    "lesson_7": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "March 1968 border raid",
+            "bullet": "On 21 March 1968, Israeli tanks crossed the River Jordan to smash Yasser Arafat’s Fatah base at Karameh"
+          },
+          {
+            "hint": "Fierce street defence",
+            "bullet": "Forewarned Fatah fighters and Jordanian guns stood firm → Israel wrecked the camp yet lost 28 soldiers"
+          },
+          {
+            "hint": "Arafat wins PLO leadership",
+            "bullet": "Celebrated across refugee camps as bold defiance, Karameh boosted Fatah recruits and made Arafat PLO Chairman in February 1969"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Post-1967 disillusionment",
+            "bullet": "The swift defeat of regular Arab armies in 1967 convinced Palestinians to lead their own armed struggle"
+          },
+          {
+            "hint": "PLO transformation",
+            "bullet": "Founded by Arab states in 1964, the PLO shifted into an independent Palestinian guerrilla movement under Arafat"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "RAID ON KARAMEH",
+            "stem": "On 21 March 1968, Israeli forces crossed the River Jordan to destroy ____________’s Fatah base at ____________."
+          },
+          {
+            "badge": "SYMBOLIC DEFIANCE",
+            "stem": "Although Israel wrecked the camp, losing ____________ soldiers and abandoned tanks before Arab cameras turned Karameh into a morale boost."
+          },
+          {
+            "badge": "NEW PLO CHAIRMAN",
+            "stem": "Surging recruitment put armed guerrilla factions in charge, and Arafat was elected ____________ in ____________."
+          }
+        ],
+        "watch_out": "Israel won militarily at Karameh by destroying the camp, yet Arafat won the propaganda battle—standing and fighting lifted him to PLO leadership.",
+        "prose_hash": "be6f906727",
+        "prose_fp": "d75b72f6",
+        "question_hash": "2dd3a264dd"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Radical splinter faction",
+            "bullet": "George Habash’s Marxist PFLP challenged Arafat → used international skyjackings to seize global media attention"
+          },
+          {
+            "hint": "Coordinated hostage leverage",
+            "bullet": "Operatives including Leila Khaled targeted four Western airliners → demanded release of Palestinian prisoners in Europe and Israel"
+          },
+          {
+            "hint": "Televised desert explosions",
+            "bullet": "Evacuating 300 hostages before blowing up three empty jets at Dawson’s Field → humiliated King Hussein"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Ignored statelessness grievance",
+            "bullet": "International diplomacy treated Palestinians solely as refugees → drove radical factions toward spectacular overseas stunts"
+          },
+          {
+            "hint": "Internal PLO factionalism",
+            "bullet": "As an umbrella body rather than one unified army → Arafat struggled to restrain militant Marxist splinter groups"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "GLOBAL PUBLICITY",
+            "stem": "Determined to force Palestinian grievances onto world television, Marxist militants from ____________ led by ____________ pioneered skyjackings."
+          },
+          {
+            "badge": "PRISONER DEMANDS",
+            "stem": "Forcing three Western passenger aircraft onto ____________ gave operatives leverage to demand ____________."
+          },
+          {
+            "badge": "DEFIANCE IN JORDAN",
+            "stem": "Blowing up empty airliners before international cameras openly mocked the royal authority of ____________."
+          }
+        ],
+        "watch_out": "Do not blame Yasser Arafat’s Fatah directly for Dawson’s Field—the hijackings were staged by Dr George Habash’s radical Marxist rival faction, the PFLP.",
+        "prose_hash": "ff9328176b",
+        "prose_fp": "76973e95",
+        "question_hash": "0f5004c116"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Rival armed authority",
+            "bullet": "Armed checkpoints, illegal taxes, and street defiance in Amman → turned PLO militias into a state-within-a-state"
+          },
+          {
+            "hint": "Royal military offensive",
+            "bullet": "King Hussein ordered his Bedouin army into action on 16 September 1970 → shelled camps and repulsed Syrian tanks"
+          },
+          {
+            "hint": "Forced northward exile",
+            "bullet": "Completed PLO expulsion from Jordan by mid-1971 → relocated guerrilla headquarters and fighters into Lebanon"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Jordanian demographic balance",
+            "bullet": "Huge 1948 and 1967 refugee populations inside Jordan → put royal survival at risk if militias went unchecked"
+          },
+          {
+            "hint": "Weak Lebanese state",
+            "bullet": "Lebanon’s fragile sectarian government and small army → lacked strength to stop exiled guerrillas establishing southern bases"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "THREAT TO THRONE",
+            "stem": "Armed guerrilla checkpoints, illegal taxation, and Dawson’s Field convinced ____________ to unleash his ____________ on 16 September 1970."
+          },
+          {
+            "badge": "URBAN CIVIL WAR",
+            "stem": "Heavy tank shelling across Amman and the defeat of an armoured ____________ intervention crushed militant power in Jordan."
+          },
+          {
+            "badge": "NEW SANCTUARY",
+            "stem": "Driven completely out of Jordan by mid-1971, the PLO shifted its command offices and fighters to ____________."
+          }
+        ],
+        "watch_out": "Keep the two meanings of Black September distinct—it names both the 1970 Jordanian civil war and the secret militant cell created to avenge it.",
+        "prose_hash": "979efcd4c0",
+        "prose_fp": "000b4440",
+        "question_hash": "a7641cd697"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Olympic quarters raid",
+            "bullet": "Eight Black September gunmen scaled Munich’s village fence → killed two Israelis and took nine hostages"
+          },
+          {
+            "hint": "Prisoner exchange demand",
+            "bullet": "Attackers demanded Israel free over 200 jailed Palestinians → turned global games into a televised hostage drama"
+          },
+          {
+            "hint": "Botched airfield ambush",
+            "bullet": "Bungled West German police rescue at Fürstenfeldbruck airfield → killed all nine hostages, leaving eleven murdered"
+          }
+        ],
+        "context": [
+          {
+            "hint": "West German policing limits",
+            "bullet": "Post-war constitutional limits and refusal of IDF commando help → left untrained German police unprepared at the airfield"
+          },
+          {
+            "hint": "Turn to transnational terror",
+            "bullet": "Losing Jordan’s long border after 1970–71 → pushed extreme militants toward shocking European terror attacks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "VILLAGE SEIZURE",
+            "stem": "Scaling the Olympic fence on 5 September 1972, eight ____________ gunmen killed two Israelis and seized ____________ hostages."
+          },
+          {
+            "badge": "AIRFIELD DISASTER",
+            "stem": "After West German officials declined Israeli commando assistance, a chaotic police ambush at ____________ left ____________."
+          },
+          {
+            "badge": "SECURITY LEGACY",
+            "stem": "Watched live by hundreds of millions on television, the atrocity reshaped global ____________ and Olympic policing."
+          }
+        ],
+        "watch_out": "State the casualty figures accurately—two Israelis died initially inside the Olympic Village and nine hostages died at Fürstenfeldbruck airfield, totalling eleven Israeli victims.",
+        "prose_hash": "e1f4e0dfea",
+        "prose_fp": "a9dfb1be",
+        "question_hash": "2d34d429c7"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Air raids and Mossad",
+            "bullet": "Golda Meir bombed PLO camps in Lebanon and Syria → authorised Mossad’s secret Operation Wrath of God"
+          },
+          {
+            "hint": "European hit squads",
+            "bullet": "Israeli agents assassinated Black September planners across Europe → mistakenly shot an innocent waiter in Lillehammer"
+          },
+          {
+            "hint": "Western diplomatic boycott",
+            "bullet": "Western states fiercely condemned Olympic terrorism → refused official diplomatic contact with the PLO"
+          },
+          {
+            "hint": "Spotlight on statelessness",
+            "bullet": "Massive television reach forced world leaders to recognise → Palestine could no longer remain a mere refugee issue"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Escalating Lebanese reprisals",
+            "bullet": "Heavy Israeli air strikes on camps inside Lebanon → deepened sectarian tensions and militant recruitment north of Israel"
+          },
+          {
+            "hint": "Rethinking pure violence",
+            "bullet": "Seeing terrorism harden Western boycotts → gradually encouraged Arafat to pursue UN diplomatic legitimacy alongside armed struggle"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "SECRET ASSASSINATIONS",
+            "stem": "In response, Prime Minister ____________ bombed guerrilla camps in Lebanon and Syria and ordered ____________ to hunt planners."
+          },
+          {
+            "badge": "LILLEHAMMER SCANDAL",
+            "stem": "Secret tracking drew sharp international criticism in 1973 when Mossad agents mistakenly killed ____________ in ____________."
+          },
+          {
+            "badge": "DUAL GLOBAL EFFECT",
+            "stem": "Although Western governments shunned the PLO over terror, global television also forced world leaders to stop ignoring ____________."
+          }
+        ],
+        "watch_out": "Examine both sides of Munich’s international impact—it revulsed Western public opinion against Palestinian terrorism while making Palestinian statelessness impossible for world powers to ignore.",
+        "prose_hash": "6fcafe0a7b",
+        "prose_fp": "77765305",
+        "question_hash": "c7cb2fa79d"
+      }
+    ],
+    "lesson_8": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "1969–70 canal shelling",
+            "bullet": "Nasser waged the War of Attrition along the Suez Canal → shelled Israeli bunkers daily so 1967 lines would not freeze"
+          },
+          {
+            "hint": "Exhausting Israeli reserves",
+            "bullet": "Cairo aimed to drain Israel’s citizen reserves and force superpowers to press Israel into leaving Sinai"
+          },
+          {
+            "hint": "Soviet missiles & ceasefire",
+            "bullet": "Israeli jets bombed near Cairo until Brezhnev sent Soviet missiles and pilots → led to a US-brokered 1970 ceasefire"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Frozen Sinai talks",
+            "bullet": "Deadlock over Resolution 242 and Bar-Lev bunkers convinced Nasser that diplomacy alone would never recover Sinai"
+          },
+          {
+            "hint": "Arab financial backing",
+            "bullet": "Subsidies from fellow Arab states helped Egypt keep fighting despite heavy Israeli air raids"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "NASSER’S STRATEGY",
+            "stem": "Across 1969 and 1970, Egyptian ____________ shelled Israeli bunkers daily to exhaust Israel’s ____________ and stop ceasefire lines hardening."
+          },
+          {
+            "badge": "SUPERPOWER ESCALATION",
+            "stem": "When Israeli Phantom jets bombed deep near Cairo, Soviet leader ____________ sent ____________ and combat pilots to Egypt."
+          },
+          {
+            "badge": "AUGUST 1970 CEASEFIRE",
+            "stem": "Fearing a wider Cold War clash, the ____________ stepped in to broker a ceasefire in ____________."
+          }
+        ],
+        "watch_out": "The 1969–70 War of Attrition was static shelling across Suez — do not confuse it with Egypt’s October 1973 canal crossing.",
+        "prose_hash": "dc65bbbc7e",
+        "prose_fp": "a30dcd15",
+        "question_hash": "6831f8d082"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "1971 peace offer rejected",
+            "bullet": "Sadat offered in February 1971 to reopen Suez for a Sinai pullback → confident Golda Meir brushed it aside"
+          },
+          {
+            "hint": "15,000 Soviets expelled",
+            "bullet": "Frustrated that Moscow put détente ahead of Sinai, Sadat stunned the world in July 1972 by expelling 15,000 Soviet advisers"
+          },
+          {
+            "hint": "Limited war with Syria",
+            "bullet": "Sadat planned a limited war with Syria using mobile SAM and anti-tank missiles → aimed to blunt Israeli jets"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Drained Egyptian economy",
+            "bullet": "Lost Suez Canal fees and heavy defence spending made endless stalemate in Sinai unsustainable for Sadat"
+          },
+          {
+            "hint": "Aiming for US mediation",
+            "bullet": "Sadat realised only Washington could pressure Israel to return Sinai → needed a shock to wake up US diplomacy"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "REJECTED DIPLOMACY",
+            "stem": "In February 1971, President ____________ offered to reopen the Suez Canal for a pullback, yet ____________ brushed it aside."
+          },
+          {
+            "badge": "EXPULSION OF ADVISERS",
+            "stem": "Frustrated by Soviet superpower ____________, Sadat expelled ____________ Soviet military advisers in July 1972."
+          },
+          {
+            "badge": "LIMITED WAR PLAN",
+            "stem": "Planning a limited war with ____________, Egypt used mobile ____________ and anti-tank rockets to blunt Israeli air and tank power."
+          }
+        ],
+        "watch_out": "Sadat did not aim to destroy Israel in 1973 — he planned a limited war to cross Suez and force US peace talks.",
+        "prose_hash": "c3e8ac217a",
+        "prose_fp": "89c0926a",
+        "question_hash": "c803a9a9ec"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Holy day surprise",
+            "bullet": "Attacked at 14:00 on Yom Kippur during Ramadan → caught demobilised Israel off guard after intelligence misread drills"
+          },
+          {
+            "hint": "Hydraulic rampart breach",
+            "bullet": "Under a 2,000-gun barrage, Egyptian engineers used high-pressure water monitors → washed open Bar-Lev sand walls in hours"
+          },
+          {
+            "hint": "Simultaneous Golan assault",
+            "bullet": "Hundreds of Syrian tanks surged across the Golan Heights → stretched Israeli forces in a two-front existential crisis"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Post-1967 Israeli hubris",
+            "bullet": "Six-Day War triumph and Bar-Lev fortifications bred overconfidence → Israeli commanders underestimated Arab planning and discipline"
+          },
+          {
+            "hint": "Soviet missile umbrella",
+            "bullet": "Dense Egyptian SAM batteries and portable anti-tank missiles → blunted the IDF’s once-dominant jets and tanks"
+          },
+          {
+            "hint": "Syrian territorial goal",
+            "bullet": "Damascus joined Sadat’s offensive to recapture the Golan Heights lost in June 1967 → forced Israel to split reserves"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC SURPRISE",
+            "stem": "Launching their assault on ____________, Egypt and Syria achieved surprise because Israeli intelligence misread troop concentrations as ____________."
+          },
+          {
+            "badge": "BREACHING BAR-LEV",
+            "stem": "Covered by 2,000 artillery pieces, Egyptian combat engineers cut through the 20-metre sand rampart using ____________."
+          },
+          {
+            "badge": "NORTHERN TANK SURGE",
+            "stem": "At the same time, 1,400 ____________ surged across the ____________, threatening northern Israel."
+          }
+        ],
+        "watch_out": "Do not call 1973 an easy Israeli victory like 1967 — Egypt and Syria inflicted heavy early losses that shook Israel.",
+        "prose_hash": "453a33b1b1",
+        "prose_fp": "73cb25b7",
+        "question_hash": "9ff3d3da05"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Operation Nickel Grass",
+            "bullet": "As Israeli shells ran low against Soviet-backed Egypt and Syria, Nixon airlifted 22,000 tonnes of US weapons on 14 October"
+          },
+          {
+            "hint": "Sharon crosses the canal",
+            "bullet": "On 15–16 October, General Ariel Sharon crossed the Suez Canal → trapped Egypt’s Third Army on the east bank"
+          },
+          {
+            "hint": "Nuclear alert scare",
+            "bullet": "When Moscow threatened intervention and Nixon raised US nuclear alert, both superpowers moved fast to halt fighting"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Cold War détente tested",
+            "bullet": "Competing Soviet and US airlifts nearly sparked superpower war → showed how Middle East clashes threatened détente"
+          },
+          {
+            "hint": "US diplomatic leverage",
+            "bullet": "Resupplying Israel then restraining Sharon from destroying Egypt’s Third Army made America the key post-war mediator"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "US EMERGENCY AIRLIFT",
+            "stem": "When Israeli munitions ran low, President ____________ ordered ____________ on 14 October to airlift 22,000 tonnes of arms."
+          },
+          {
+            "badge": "SHARON’S COUNTER-ATTACK",
+            "stem": "Crossing to the west bank of the Suez Canal on 15–16 October, General ____________ trapped Egypt’s ____________."
+          },
+          {
+            "badge": "SUPERPOWER BRINK",
+            "stem": "When the Soviet Union threatened ____________ and Nixon raised US ____________, both superpowers moved fast to halt fighting."
+          }
+        ],
+        "watch_out": "Keep the turning point clear — Egypt and Syria stunned Israel first, before Operation Nickel Grass and Sharon swung the battle back.",
+        "prose_hash": "c86b3f9fea",
+        "prose_fp": "b99f6712",
+        "question_hash": "0cab118c96"
+      },
+      {
+        "stage": 5,
+        "prose_hash": "a3276abcc6",
+        "question_hash": "3e96b1c657",
+        "passage": [
+          {
+            "hint": "OAPEC oil embargo",
+            "bullet": "On 17 October 1973, Arab oil ministers cut output and banned sales → hit Western nations supporting Israel"
+          },
+          {
+            "hint": "Quadruple oil prices",
+            "bullet": "World oil prices jumped fourfold → caused fuel shortages, long petrol queues, and rising prices across the West"
+          },
+          {
+            "hint": "UN Resolution 338",
+            "bullet": "On 22 October, UN Resolution 338 ordered a ceasefire → called for direct peace talks under Resolution 242"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Western energy reliance",
+            "bullet": "Heavy 1970s Western dependence on Gulf oil made the 1973 OPEC embargo far stronger than 1967’s failed boycott"
+          },
+          {
+            "hint": "Shattered invulnerability",
+            "bullet": "Heavy Israeli losses shattered the myth of invincibility while restoring the pride Sadat needed to talk as an equal"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "ARAB OIL WEAPON",
+            "stem": "On 17 October 1973, ____________ ministers cut production and blocked oil sales to ____________ nations backing Israel."
+          },
+          {
+            "badge": "WESTERN FUEL SHOCK",
+            "stem": "Quadrupled oil prices caused severe ____________ across America and Europe, giving Arab capitals sudden leverage in ____________."
+          },
+          {
+            "badge": "CEASEFIRE AND EQUALITY",
+            "stem": "Adopted on 22 October, ____________ ordered a ceasefire and direct talks, while heavy losses restored Sadat’s ____________ to negotiate."
+          }
+        ],
+        "watch_out": "OAPEC’s 1973 oil embargo succeeded where 1967’s failed — quadrupling oil prices forced Washington to lead active peace talks after Resolution 338.",
+        "prose_fp": "5c175e6d"
+      }
+    ],
+    "lesson_9": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Step-by-step airborne diplomacy",
+            "bullet": "Henry Kissinger flew repeatedly between Jerusalem, Cairo, and Damascus → pursued practical bilateral pullbacks over grand conferences"
+          },
+          {
+            "hint": "Phased disengagement deals",
+            "bullet": "Brokered Sinai I, May 1974 Golan pullback, and Sinai II → separated rival armies across UN buffer zones"
+          },
+          {
+            "hint": "Canal reopened",
+            "bullet": "Israeli pullback enabled Sadat to reopen the Suez Canal in June 1975 → restored tolls and cemented US-Egyptian ties"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Lifting the oil embargo",
+            "bullet": "Active US peace talks through Sinai I → persuaded Arab OPEC oil producers to lift the costly embargo"
+          },
+          {
+            "hint": "Freezing out Moscow",
+            "bullet": "Bilateral US-led agreements sidelined multi-nation Geneva diplomacy → excluded the Soviet Union from Middle East peacemaking"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "SHUTTLE MEDIATION",
+            "stem": "Spurred by quadrupled oil prices and Cold War competition, ____________ flew between regional capitals to broker ____________."
+          },
+          {
+            "badge": "DISENGAGEMENT ACCORDS",
+            "stem": "Step-by-step troop pullbacks under ____________, a May 1974 Golan deal, and ____________ moved Israeli forces back."
+          },
+          {
+            "badge": "ECONOMIC AND STRATEGIC SHIFT",
+            "stem": "Pulling back Israeli troops let Sadat reopen ____________ in June 1975 and draw Cairo closer to ____________."
+          }
+        ],
+        "watch_out": "Kissinger’s shuttle diplomacy achieved interim military disengagement pullbacks in 1974–1975, not a final peace treaty—full Egyptian-Israeli peace came later under Jimmy Carter.",
+        "prose_hash": "59174a578b",
+        "prose_fp": "98bb5118",
+        "question_hash": "0891b5c3c7"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Domestic unrest and deadlock",
+            "bullet": "January 1977 Egyptian bread riots and fears of stalled Geneva talks → pushed Sadat toward dramatic personal diplomacy"
+          },
+          {
+            "hint": "Historic parliamentary address",
+            "bullet": "Sadat flew to Jerusalem in November 1977 → offered full recognition and peace in return for occupied Arab land"
+          },
+          {
+            "hint": "December summit stalemate",
+            "bullet": "Likud leader Menachem Begin met Sadat at Ismailia in December → broke taboos yet stalled over Sinai settlements"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Shattering Khartoum’s ban",
+            "bullet": "Addressing Israel’s parliament in person overturned Khartoum’s 1967 Three Noes → electrified global opinion while angering Arab hardliners"
+          },
+          {
+            "hint": "Begin’s strategic calculus",
+            "bullet": "Former Irgun leader Begin was willing to yield Sinai for peace → determined to keep biblical Judea and Samaria"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DOMESTIC URGENCY",
+            "stem": "Pressured at home by January 1977 ____________ and anxious to avoid a stalled Soviet-backed conference, Sadat offered to visit ____________."
+          },
+          {
+            "badge": "BREAKING THE TABOO",
+            "stem": "Speaking to the Israeli ____________ in November 1977, Egypt’s president offered full peace in exchange for ____________."
+          },
+          {
+            "badge": "ISMAILIA DEADLOCK",
+            "stem": "When Israeli Prime Minister ____________ visited ____________ in December 1977, direct talks still stalled over Sinai settlements."
+          }
+        ],
+        "watch_out": "Do not assume Likud leader Menachem Begin opposed every concession — he traded Sinai for peace yet refused to give up the West Bank.",
+        "prose_hash": "a63f04cc19",
+        "prose_fp": "104561dc",
+        "question_hash": "9e68136cdf"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Thirteen-day Maryland retreat",
+            "bullet": "President Jimmy Carter isolated Begin and Sadat at Camp David → drafted compromises personally when direct talks collapsed"
+          },
+          {
+            "hint": "Bilateral Sinai framework",
+            "bullet": "First framework mapped out a binding Egypt-Israel peace treaty → paired Sinai’s return with full diplomatic recognition"
+          },
+          {
+            "hint": "Limited Palestinian self-rule",
+            "bullet": "Second framework promised five-year West Bank and Gaza self-rule → avoided Palestinian statehood and East Jerusalem’s status"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Clashing leader personalities",
+            "bullet": "Begin’s strict legalism clashed bitterly with Sadat’s broad strategic style → made Carter’s shuttle between cabins essential"
+          },
+          {
+            "hint": "Excluded Palestinian voices",
+            "bullet": "Neither the PLO nor Jordan attended Camp David → Palestinians rejected limited self-rule agreed without them"
+          },
+          {
+            "hint": "Cold War US goal",
+            "bullet": "Locking Egypt and Israel into an American-sponsored framework → secured US strategic dominance across the eastern Mediterranean"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CARTER’S MEDIATION",
+            "stem": "Keeping rival delegations in Maryland for thirteen days, ____________ carried fresh drafts whenever ____________ clashed."
+          },
+          {
+            "badge": "TWO FRAMEWORKS",
+            "stem": "Signed on 17 September 1978, the accords paired clear terms for ____________ with a looser pledge of five-year ____________."
+          },
+          {
+            "badge": "OMITTED FLASHPOINTS",
+            "stem": "Crucially, the Palestinian framework left both sovereign ____________ and the contested status of ____________ unresolved."
+          }
+        ],
+        "watch_out": "Do not confuse the September 1978 Camp David Accords with the 1979 Treaty of Washington — Camp David only set two frameworks.",
+        "prose_hash": "d7fad0971c",
+        "prose_fp": "5f297370",
+        "question_hash": "2bff5d91fe"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Diplomatic normalisation",
+            "bullet": "Signed at the White House on 26 March 1979 → established embassies, trade, and removed Egypt from Arab war coalitions"
+          },
+          {
+            "hint": "Full peninsula evacuation",
+            "bullet": "Israel evacuated the entire Sinai Peninsula and oil fields → dismantled Israeli settlements including Yamit"
+          },
+          {
+            "hint": "Waterways and financial backing",
+            "bullet": "Egypt demilitarised Sinai and guaranteed Suez and Tiran shipping → Washington backed both states with billions in annual aid"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Land for Peace enacted",
+            "bullet": "First treaty putting UN Resolution 242 into practice → proved occupied land could be traded for recognised borders"
+          },
+          {
+            "hint": "Southern military security",
+            "bullet": "Removing the Arab world’s largest army from future wars → transformed Israel’s security along its southern border"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "END OF WAR",
+            "stem": "Witnessed by Jimmy Carter on 26 March 1979, the Treaty of Washington established ____________ and removed Egypt from ____________."
+          },
+          {
+            "badge": "SINAI WITHDRAWAL",
+            "stem": "Israel agreed to return the entire ____________ along with its oil fields while dismantling settlements such as ____________."
+          },
+          {
+            "badge": "SHIPPING AND AID",
+            "stem": "In return, Cairo demilitarised Sinai, guaranteed free Israeli passage through ____________, and received ____________ alongside Israel."
+          }
+        ],
+        "watch_out": "Israel returned Sinai to Egypt in 1979, not the Gaza Strip — Gaza stayed under Israeli rule despite Egypt holding it earlier.",
+        "prose_hash": "81f0bdec7e",
+        "prose_fp": "7ee92364",
+        "question_hash": "c1ef8ff499"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Arab League boycott",
+            "bullet": "Furious at a separate peace, Arab states suspended Egypt from the Arab League and moved offices to Tunis"
+          },
+          {
+            "hint": "1980 Jerusalem Law",
+            "bullet": "Israel’s July 1980 law naming Jerusalem its united capital angered world opinion and froze Palestinian self-rule talks"
+          },
+          {
+            "hint": "Sadat assassinated in Cairo",
+            "bullet": "On 6 October 1981, Egyptian Islamic Jihad soldiers shot Sadat in Cairo → successor Mubarak kept Sinai peace"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Rising Islamist anger",
+            "bullet": "Iran’s 1979 Islamic Revolution and Egyptian poverty fuelled domestic extremist fury at Sadat’s treaty with Israel"
+          },
+          {
+            "hint": "Peace survives Sadat",
+            "bullet": "Despite Sadat’s murder, Hosni Mubarak upheld the 1979 treaty as fighting shifted north to Lebanon"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "ARAB ISOLATION",
+            "stem": "Accusing Sadat of abandoning Palestinians, Arab states suspended Egypt from the ____________ and moved its offices to ____________."
+          },
+          {
+            "badge": "1980 JERUSALEM LAW",
+            "stem": "Meanwhile, Israel’s July 1980 ____________ declared Jerusalem its united capital and froze Palestinian ____________ talks."
+          },
+          {
+            "badge": "OCTOBER 1981 MURDER",
+            "stem": "During a Cairo military parade on 6 October 1981, soldiers from ____________ assassinated Sadat, yet ____________ kept the treaty intact."
+          }
+        ],
+        "watch_out": "Sadat’s assassination did not cancel the 1979 Egypt–Israel Peace Treaty—his successor Hosni Mubarak honoured the deal and kept peace with Israel.",
+        "prose_hash": "94491018db",
+        "prose_fp": "355f11df",
+        "question_hash": "9422a4feb9"
+      }
+    ],
+    "lesson_10": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Arab League backing",
+            "bullet": "In October 1974 Arab League leaders named the PLO sole representative of Palestinians → paved the way for Arafat’s UN invitation"
+          },
+          {
+            "hint": "Olive branch and gun",
+            "bullet": "Addressing the UN in November 1974, Arafat held up peace alongside armed struggle → appealed for Palestinian rights"
+          },
+          {
+            "hint": "UN observer status",
+            "bullet": "Winning official UN observer status gave the PLO a permanent global voice → gave diplomats one recognised Palestinian leader"
+          },
+          {
+            "hint": "Continuing Israeli distrust",
+            "bullet": "The PLO Charter still denied Israel’s right to exist while guerrilla attacks continued → Israel refused any talks with Arafat"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Beyond 1967 Resolution 242",
+            "bullet": "In 1967 Resolution 242 mentioned only nameless refugees → by 1974 the UN recognised Palestinians as a distinct political nation"
+          },
+          {
+            "hint": "Shuttle diplomacy exclusion",
+            "bullet": "Excluded from Kissinger’s Sinai disengagement talks → Arafat used the UN General Assembly to keep Palestine on the world agenda"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DIPLOMATIC GAIN",
+            "stem": "Arafat’s November 1974 speech to the UN was significant because winning ____________ gave Palestinians a permanent voice in world diplomacy."
+          },
+          {
+            "badge": "ISRAELI MISTRUST",
+            "stem": "Even so, Israelis refused to trust Arafat because the ____________ still denied Israel’s right to exist and cross-border raids carried on."
+          },
+          {
+            "badge": "ARAB LEAGUE BACKING",
+            "stem": "In October 1974, the ____________ formally named the PLO the sole leader of Palestinians, paving the way for ____________."
+          }
+        ],
+        "watch_out": "UN observer status gave the PLO a General Assembly voice, yet did not make Palestine a UN state or win Israeli talks.",
+        "prose_hash": "aadd62cda7",
+        "prose_fp": "fd099e40",
+        "question_hash": "de024d2e7f"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Relocation to Lebanon",
+            "bullet": "Expelled from Jordan by 1971, PLO fighters moved into Lebanon → ran schools, clinics, and water services for 300,000 refugees"
+          },
+          {
+            "hint": "Fatahland and civil war",
+            "bullet": "PLO training bases in southern Lebanon, nicknamed Fatahland, upset the Christian–Muslim balance → helped spark the 1975 Lebanese Civil War"
+          },
+          {
+            "hint": "Coastal Road bus attack",
+            "bullet": "Cross-border rocket raids peaked on 11 March 1978 when PLO militants hijacked a bus → killed 38 Israelis"
+          },
+          {
+            "hint": "Operation Litani and UNIFIL",
+            "bullet": "Four days later 26,000 Israeli troops invaded southern Lebanon in Operation Litani → withdrew once UNIFIL peacekeepers arrived"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Aftermath of Black September",
+            "bullet": "Crushed by King Hussein’s Jordanian army in 1970–71 → the PLO shifted its guerrilla bases to Lebanon’s weaker southern frontier"
+          },
+          {
+            "hint": "Foreign intervention",
+            "bullet": "Syria and Israel both backed rival militias inside Lebanon → turned Lebanon’s sectarian civil war into a wider regional battleground"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "LEBANON CIVIL WAR",
+            "stem": "Setting up armed bases in ____________ challenged Lebanon’s weak government and helped trigger the ____________ in 1975."
+          },
+          {
+            "badge": "MARCH 1978 REPRISAL",
+            "stem": "After the Coastal Road ____________ killed 38 Israelis, 26,000 Israeli soldiers launched ____________ into southern Lebanon."
+          },
+          {
+            "badge": "CAMPS IN LEBANON",
+            "stem": "Expelled from Jordan by 1971, PLO fighters ran ____________ in camps and built southern bases nicknamed ____________."
+          }
+        ],
+        "watch_out": "Operation Litani in March 1978 stopped at the Litani River — do not confuse it with Israel’s larger 1982 invasion to Beirut.",
+        "prose_hash": "a91f3cf8f8",
+        "prose_fp": "70a1d056",
+        "question_hash": "315b749f79"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "June 1982 trigger",
+            "bullet": "On 3 June 1982 rival extremists shot Israel’s ambassador in London → gave Israel an excuse to invade"
+          },
+          {
+            "hint": "Operation Peace for Galilee",
+            "bullet": "Defence Minister Ariel Sharon launched Operation Peace for Galilee on 6 June 1982 → sent tanks and jets deep into Lebanon"
+          },
+          {
+            "hint": "Two-month siege of Beirut",
+            "bullet": "Israeli troops surrounded PLO headquarters in West Beirut → bombed the city for two months while cutting food, water, and power"
+          },
+          {
+            "hint": "Evacuation to Tunis",
+            "bullet": "US envoy Philip Habib brokered a multinational withdrawal → Arafat and 14,000 PLO fighters evacuated by sea to distant Tunis"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Quiet southern border",
+            "bullet": "Egypt’s 1979 peace treaty kept Sinai peaceful → left Israeli forces free for a major northern attack"
+          },
+          {
+            "hint": "Heavy civilian toll",
+            "bullet": "Bombing crowded Lebanese towns and West Beirut killed thousands of civilians → drew sharp criticism from foreign governments"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "WIDER OFFENSIVE",
+            "stem": "Using the London shooting as a trigger, Defence Minister ____________ pushed far beyond southern Lebanon to besiege ____________."
+          },
+          {
+            "badge": "SEA WITHDRAWAL",
+            "stem": "After a two-month bombardment, US mediator ____________ arranged for international troops to oversee the PLO’s move to ____________."
+          },
+          {
+            "badge": "SIEGE OF BEIRUT",
+            "stem": "Advancing far past southern Lebanon, Israeli troops surrounded ____________ and cut off ____________ for two months."
+          }
+        ],
+        "watch_out": "Arafat’s PLO did not shoot Israel’s London ambassador — rival extremists did, yet Sharon used it to invade Lebanon.",
+        "prose_hash": "92e27bd030",
+        "prose_fp": "5036a555",
+        "question_hash": "1d9f7717f1"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Broken safety guarantees",
+            "bullet": "Under Habib’s withdrawal deal, Western envoys promised unarmed Palestinian families in Beirut’s camps would be protected"
+          },
+          {
+            "hint": "Camps sealed off",
+            "bullet": "In mid-September 1982, after Lebanon’s Christian president was assassinated, Israeli troops sealed off Sabra and Shatila camps"
+          },
+          {
+            "hint": "Phalange camp killings",
+            "bullet": "Allied Lebanese Christian Phalange militiamen entered the surrounded camps → murdered between 800 and 3,500 Palestinian refugees"
+          },
+          {
+            "hint": "Outrage and Kahan Inquiry",
+            "bullet": "Global condemnation and huge Tel Aviv protests followed → Israel’s 1983 Kahan Commission held Sharon indirectly responsible and forced him out"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Television shockwaves",
+            "bullet": "International television broadcasts from Beirut shocked Western viewers → deepened sympathy for stateless Palestinian civilians"
+          },
+          {
+            "hint": "Domestic Israeli protest",
+            "bullet": "Hundreds of thousands of Israelis marched in Tel Aviv demanding accountability → exposed deep divisions inside Israel over the war"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAMP TRAGEDY",
+            "stem": "While Israeli soldiers sealed the perimeter of ____________, allied ____________ militiamen murdered hundreds of unarmed refugees inside."
+          },
+          {
+            "badge": "OFFICIAL INQUIRY",
+            "stem": "Following worldwide outrage and Tel Aviv protests, the ____________ found Ariel Sharon indirectly responsible and forced his resignation."
+          },
+          {
+            "badge": "BROKEN PROTECTION PLEDGE",
+            "stem": "Under Habib’s withdrawal deal, Western envoys had promised ____________ would stay safe, yet Phalange fighters killed ____________."
+          }
+        ],
+        "watch_out": "Be precise: Lebanese Christian Phalange gunmen carried out the Sabra and Shatila killings while surrounding IDF troops failed to stop them.",
+        "prose_hash": "f8eaf928da",
+        "prose_fp": "8432e92b",
+        "question_hash": "39f28f1118"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "PLO raids stopped",
+            "bullet": "In the short term PLO rocket raids from Lebanon ended → Arafat’s headquarters sat stranded in distant Tunis"
+          },
+          {
+            "hint": "1985 southern buffer zone",
+            "bullet": "Israel’s Lebanon peace deal collapsed in 1984 → troops pulled back in 1985 while keeping a southern buffer zone"
+          },
+          {
+            "hint": "Damaged global standing",
+            "bullet": "Heavy civilian suffering in Beirut and Sabra and Shatila eroded support among Western allies → divided Israeli voters at home"
+          },
+          {
+            "hint": "Rise of Hezbollah",
+            "bullet": "Occupying southern Lebanon fuelled local Shia resistance → gave rise to a dangerous new Iranian-backed guerrilla enemy, Hezbollah"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Unfinished Lebanese war",
+            "bullet": "Lebanon’s civil war dragged on until 1990 while Israeli soldiers stayed in the southern security strip until 2000"
+          },
+          {
+            "hint": "Shift to occupied territories",
+            "bullet": "With Tunis exiles far from Israel’s borders → the next major challenge erupted inside Gaza and the West Bank"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "SHORT-TERM GAIN",
+            "stem": "Expelling the PLO to ____________ ended PLO rocket attacks across Israel’s northern border, yet troops kept a ____________ from 1985."
+          },
+          {
+            "badge": "LONG-TERM COST",
+            "stem": "The 1982 invasion damaged Israel’s international reputation and sparked guerrilla conflict with a new Islamist enemy: ____________."
+          },
+          {
+            "badge": "PUBLIC AND ALLIED COST",
+            "stem": "Heavy civilian suffering in Beirut and the camps damaged Israel’s standing with ____________ and deeply divided ____________."
+          }
+        ],
+        "watch_out": "Always weigh short-term military gains against long-term political costs: removing the PLO from Lebanon solved one border problem but created Hezbollah and global backlash.",
+        "prose_hash": "04d3f5237b",
+        "prose_fp": "cf53e03f",
+        "question_hash": "44c3724bd6"
+      }
+    ],
+    "lesson_11": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Twenty-year military rule",
+            "bullet": "By 1987 Palestinians in Gaza and West Bank had lived twenty years under military rule → faced checkpoints"
+          },
+          {
+            "hint": "Harsh security controls",
+            "bullet": "Israeli troops carried out frequent house searches, beatings, and arrest without trial → families endured crowded camps and economic limits"
+          },
+          {
+            "hint": "Subsidised Israeli settlements",
+            "bullet": "Backed by government subsidies, tax breaks, and Promised Land beliefs → Israeli settlements expanded steadily across occupied land"
+          },
+          {
+            "hint": "Land loss and hopelessness",
+            "bullet": "Confiscated Arab land and superior settler roads and water supplies → convinced young Palestinians occupation would never end peacefully"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Legacy of June 1967",
+            "bullet": "Captured during the June 1967 Six-Day War → the West Bank and Gaza placed over a million Palestinians under military administration"
+          },
+          {
+            "hint": "Distant PLO leadership",
+            "bullet": "With Arafat exiled far away in Tunis since 1982 → local residents felt abandoned to confront daily occupation on their own"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "MILITARY RESTRICTIONS",
+            "stem": "Twenty years of checkpoints, house searches, and ____________ inside the occupied territories built deep resentment by 1987."
+          },
+          {
+            "badge": "SETTLEMENT EXPANSION",
+            "stem": "Government subsidies and Promised Land claims expanded ____________ on confiscated Arab land, making statehood seem impossible."
+          },
+          {
+            "badge": "UNEQUAL DAILY LIFE",
+            "stem": "Watching new settler towns enjoy better ____________ while Arab land was seized convinced young Palestinians ____________ would never end."
+          }
+        ],
+        "watch_out": "Explain both sides of settlement growth. Israeli governments backed settlements for security and religious claims, whereas Palestinians saw confiscation of future state land.",
+        "prose_hash": "5451d77973",
+        "prose_fp": "1ab87eea",
+        "question_hash": "190dad4ceb"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "December 1987 Gaza spark",
+            "bullet": "After a stabbing in Gaza, an Israeli army lorry crashed into Palestinian workers’ vans in December 1987 → killed four men"
+          },
+          {
+            "hint": "Shaking off control",
+            "bullet": "Rumours of deliberate revenge ignited mass funeral protests across Gaza and the West Bank → began the First Palestinian Intifada"
+          },
+          {
+            "hint": "Surprise in Tunis",
+            "bullet": "Spontaneous street riots with burning barricades, stones, and petrol bombs → caught Arafat’s exiled PLO in Tunis by surprise"
+          },
+          {
+            "hint": "UNLU civil disobedience",
+            "bullet": "Local leaders formed the underground UNLU → printed leaflets organising boycotts of Israeli goods, strikes, and tax refusals"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Grassroots leadership",
+            "bullet": "Unlike earlier cross-border raids from Jordan or Lebanon → the Intifada was led by ordinary civilians living inside the territories"
+          },
+          {
+            "hint": "Economic pressure",
+            "bullet": "Refusing to buy Israeli products, work on Israeli sites, or pay military taxes → hit Israel’s economy directly"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DECEMBER 1987 SPARK",
+            "stem": "Rumours that a fatal ____________ in Gaza was deliberate revenge triggered mass protests that spread into the ____________."
+          },
+          {
+            "badge": "ORGANISED RESISTANCE",
+            "stem": "Alongside youth stone-throwing, underground ____________ leaflets coordinated shop strikes, tax refusals, and ____________."
+          },
+          {
+            "badge": "EXILES CAUGHT OFF GUARD",
+            "stem": "Spontaneous street protests with burning barricades took the exiled ____________ in ____________ completely by surprise."
+          }
+        ],
+        "watch_out": "Do not reduce the Intifada to stone-throwing — UNLU shop strikes, boycotts of Israeli goods, and tax refusals sustained it for years.",
+        "prose_hash": "4842594f05",
+        "prose_fp": "ebae166b",
+        "question_hash": "866bb81a35"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Iron Fist crackdown",
+            "bullet": "Defence Minister Yitzhak Rabin sent thousands of extra troops → imposed curfews, school closures, home demolitions, and arrests"
+          },
+          {
+            "hint": "Five-year human toll",
+            "bullet": "Soldiers fired tear gas, rubber bullets, and live rounds up to 1993 → around 1,200 Palestinians and 160 Israelis died"
+          },
+          {
+            "hint": "Economic strain and Hamas",
+            "bullet": "Boycotts and security costs hurt both economies while Gaza Islamists founded Hamas in late 1987 → rejected any peace deal"
+          },
+          {
+            "hint": "Television shifts sympathy",
+            "bullet": "TV broadcasts of children throwing stones at tanks shocked Europe and America → divided Israelis and shifted global opinion"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Conventional army dilemma",
+            "bullet": "Trained to fight Arab tank armies in 1967 and 1973 → the IDF struggled to police mass civilian protests"
+          },
+          {
+            "hint": "Political rethink in Israel",
+            "bullet": "Five years of unrest convinced moderate Israelis, eventually including Rabin by 1992 → military force alone could not end the conflict"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CRACKDOWN BACKFIRES",
+            "stem": "Israeli Defence Minister Rabin’s ____________ failed to crush the uprising, hurt both economies, and saw ____________ founded in Gaza."
+          },
+          {
+            "badge": "GLOBAL MEDIA SHIFT",
+            "stem": "Television footage of stone-throwing youths facing tanks shocked viewers in the ____________ and divided Israeli public opinion."
+          },
+          {
+            "badge": "FIVE-YEAR HUMAN TOLL",
+            "stem": "Across five years of clashes up to 1993, troops killed around ____________ Palestinians while ____________ Israelis also died."
+          }
+        ],
+        "watch_out": "Television images shifted US public sympathy, weakening uncritical backing for Israeli policy and pushing Washington to press for talks.",
+        "prose_hash": "00fa22a81f",
+        "prose_fp": "7faafed9",
+        "question_hash": "3b0bab19e3"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Pressure on Tunis leadership",
+            "bullet": "Watching from Tunis, Arafat acted to harness media sympathy → feared local UNLU leaders and rival Hamas would eclipse the PLO"
+          },
+          {
+            "hint": "Jordan drops claim",
+            "bullet": "In July 1988 King Hussein dropped Jordan’s West Bank claim → cleared the path for a Palestinian state"
+          },
+          {
+            "hint": "Two-state acceptance",
+            "bullet": "Pressed by Egypt and the USA, Arafat announced in November 1988 that the PLO backed a two-state solution alongside Israel"
+          },
+          {
+            "hint": "December 1988 UN speech",
+            "bullet": "Addressing a special United Nations session in Geneva in December 1988 → Arafat renounced terrorism and accepted UN Resolution 242"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Strict US preconditions",
+            "bullet": "Since 1975 Washington had refused official contact with the PLO → demanded recognition of Israel, Resolution 242, and renouncing terror"
+          },
+          {
+            "hint": "Contrast with 1974 speech",
+            "bullet": "In 1974 Arafat held a gun beside an olive branch → in December 1988 he abandoned terror for diplomacy"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "JORDANIAN CATALYST",
+            "stem": "After King Hussein dropped Jordan’s ____________ claim in July 1988, Arafat backed a ____________ alongside Israel."
+          },
+          {
+            "badge": "GENEVA COMMITMENT",
+            "stem": "Speaking to the United Nations in December 1988, Arafat explicitly ____________ and accepted ____________."
+          },
+          {
+            "badge": "FEAR OF ECLIPSE",
+            "stem": "Watching from Tunis, Arafat acted quickly because local ____________ leaders and rival ____________ threatened the PLO’s authority."
+          }
+        ],
+        "watch_out": "Remember why the UN met in Geneva in December 1988 — Washington refused Arafat a New York visa, so members moved to Switzerland.",
+        "prose_hash": "5d3b107de6",
+        "prose_fp": "fe0b347e",
+        "question_hash": "fa4bad7fa4"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "US opens PLO talks",
+            "bullet": "Meeting Washington’s strict conditions ended America’s boycott → the USA immediately opened official talks with the PLO"
+          },
+          {
+            "hint": "Rising global recognition",
+            "bullet": "Arafat’s international standing rose sharply → by 1989 over 80 countries promised to recognise the proclaimed State of Palestine"
+          },
+          {
+            "hint": "Hamas and Israeli distrust",
+            "bullet": "Hamas and Islamic Jihad rejected compromise and continued attacks → Israel’s government still distrusted Arafat and refused talks"
+          },
+          {
+            "hint": "Foundation for 1991–93",
+            "bullet": "Combined with Intifada pressure, Arafat’s 1988 shift made the PLO an accepted partner → made the 1991–93 peace talks possible"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next geopolitical catalyst",
+            "bullet": "Though Shamir still refused talks in 1989 → Cold War’s end and 1991 Gulf War pushed sides to Madrid"
+          },
+          {
+            "hint": "Permanent two-state frame",
+            "bullet": "Accepting Resolution 242 replaced the PLO’s old one-state charter goal → set the two-state framework used at Oslo in 1993"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "SUPERPOWER BREAKTHROUGH",
+            "stem": "Arafat’s December 1988 UN speech was significant because the ____________ immediately opened official talks with the ____________."
+          },
+          {
+            "badge": "CONTINUING OBSTACLES",
+            "stem": "Immediate peace still stalled because ____________ rejected compromise and continuing attacks kept Israel’s government distrustful."
+          },
+          {
+            "badge": "PATH TO 1991–93",
+            "stem": "By 1989, more than ____________ countries promised to recognise Palestine, laying groundwork for the peace talks of ____________."
+          }
+        ],
+        "watch_out": "Keep US and Israeli responses separate in 1988 — Washington opened official PLO talks immediately, whereas Israel refused until 1993.",
+        "prose_hash": "208da943d8",
+        "prose_fp": "e32ca483",
+        "question_hash": "88aa0be658"
+      }
+    ],
+    "lesson_12": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Lost Soviet superpower backing",
+            "bullet": "Soviet collapse in 1991 ended arms, funding, and UN vetoes for Arab hardliners → left America sole diplomatic broker"
+          },
+          {
+            "hint": "Costly Gulf War alignment",
+            "bullet": "Arafat backed Iraq’s Saddam Hussein in 1990–91 → alienated Saudi and Kuwaiti donors, bankrupting the PLO"
+          },
+          {
+            "hint": "Madrid face-to-face summit",
+            "bullet": "Bush and Baker convened October 1991 Madrid talks → broke taboos despite Likud leader Yitzhak Shamir stalling deals"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Joint Jordanian-Palestinian team",
+            "bullet": "Because Shamir barred direct PLO delegates → local occupied-territory Palestinians attended inside Jordan’s delegation"
+          },
+          {
+            "hint": "American loan leverage",
+            "bullet": "Israel needed US loan guarantees to house Soviet Jewish immigrants → gave Bush and Baker strong diplomatic leverage"
+          },
+          {
+            "hint": "Coalition prestige",
+            "bullet": "Leading an Arab-Western coalition to free Kuwait in 1991 → gave Washington unmatched standing across Arab capitals"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "COLD WAR ENDGAME",
+            "stem": "With the collapse of ____________ ending patronage for Arab hardliners, Washington emerged from the 1991 Gulf War as sole superpower mediator."
+          },
+          {
+            "badge": "PLO BANKRUPTCY",
+            "stem": "By backing Iraqi ruler ____________ in the Gulf War, Arafat lost vital funding from ____________ states."
+          },
+          {
+            "badge": "TABOO BROKEN",
+            "stem": "Co-sponsored by Bush and Baker in October 1991, ____________ brought Israel face to face with Arab delegations despite ____________’s hardline stance."
+          }
+        ],
+        "watch_out": "Madrid broke huge psychological taboos through face-to-face talks, yet it produced zero immediate territorial treaties—substantive breakthroughs only emerged later via secret talks in Oslo.",
+        "prose_hash": "03b3f95391",
+        "prose_fp": "ffc70a76",
+        "question_hash": "307f6d796f"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Rabin’s 1992 election",
+            "bullet": "Israelis elected Yitzhak Rabin’s Labour Party in June 1992 → pledged to halt settlements and seek interim peace"
+          },
+          {
+            "hint": "Secret Norway backchannel",
+            "bullet": "While public Washington talks stalled, Shimon Peres backed fourteen secret rounds between Israeli academics and PLO officials in Norway"
+          },
+          {
+            "hint": "Phased five-year bargain",
+            "bullet": "Small teams built rare trust away from cameras → drafted mutual recognition first, then Palestinian self-rule in Gaza and Jericho"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Shared Hamas challenge",
+            "bullet": "Growing Hamas support in Gaza gave both Rabin and Arafat urgent reason to empower moderate PLO leaders"
+          },
+          {
+            "hint": "Intifada policing fatigue",
+            "bullet": "Years of exhausting First Intifada clashes convinced veteran general Rabin that occupying Gaza weakened Israeli security"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "POLITICAL SHIFT",
+            "stem": "Deadlock eased in June 1992 when Israelis elected ____________’s Labour Party on a pledge to curb ____________."
+          },
+          {
+            "badge": "NORWEGIAN BACKCHANNEL",
+            "stem": "While public Washington talks stalled, Foreign Minister ____________ backed fourteen secret meetings in ____________ away from the media."
+          },
+          {
+            "badge": "INTERIM BARGAIN",
+            "stem": "Negotiators drafted a five-year plan starting with mutual ____________ and Palestinian self-government in ____________."
+          }
+        ],
+        "watch_out": "The Oslo breakthrough did not happen at the public Madrid or Washington conferences—it was negotiated secretly in Norway away from reporters.",
+        "prose_hash": "0e26c6f1ec",
+        "prose_fp": "f2933640",
+        "question_hash": "9abd02a3d6"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Letters and lawn handshake",
+            "bullet": "After exchanging formal mutual recognition letters → Rabin and Arafat shook hands beside Bill Clinton on 13 September 1993"
+          },
+          {
+            "hint": "Interim governing authority",
+            "bullet": "IDF pulled out of Gaza and Jericho in May 1994 → returned Arafat’s new PNA assumed taxation, civil, and police rule"
+          },
+          {
+            "hint": "Postponed core disputes",
+            "bullet": "Deferred Jerusalem, refugees, settlements, security, and final borders for five years → left the hardest issues unsettled"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Unchecked settlement growth",
+            "bullet": "Oslo I contained no freeze on West Bank settlement expansion → steadily eroded Palestinian confidence during the interim period"
+          },
+          {
+            "hint": "Security burden on Arafat",
+            "bullet": "Israel expected PNA police to crush Hamas attacks → exposed Arafat to Palestinian accusations of policing for Israel"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "MUTUAL RECOGNITION",
+            "stem": "Days after exchanging formal letters of ____________, Rabin and Arafat signed Oslo I on the White House lawn beside ____________."
+          },
+          {
+            "badge": "MAY 1994 TRANSFER",
+            "stem": "Following Israeli troop withdrawal from ____________, the newly established ____________ took over civil administration and internal policing."
+          },
+          {
+            "badge": "DEFERRED FINAL STATUS",
+            "stem": "Crucially, Oslo I postponed explosive final-status questions—including ____________, ____________, and permanent borders—for five years."
+          }
+        ],
+        "watch_out": "Oslo I did not create a full Palestinian state — it formed an interim PNA in Gaza and Jericho and delayed final issues.",
+        "prose_hash": "6d0b961ba3",
+        "prose_fp": "cf7a3b18",
+        "question_hash": "62629673de"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Arava desert treaty",
+            "bullet": "King Hussein and Rabin signed the October 1994 peace treaty → settled borders, River Jordan water, and opened frontiers"
+          },
+          {
+            "hint": "Urban Palestinian zone",
+            "bullet": "September 1995 Oslo II created Area A in West Bank cities → granted full Palestinian civil and security control"
+          },
+          {
+            "hint": "Shared rural zone",
+            "bullet": "Area B covered Palestinian towns and villages → combined Palestinian civil administration with joint Israeli security control"
+          },
+          {
+            "hint": "Sixty percent Israeli zone",
+            "bullet": "Area C kept 60 percent of the West Bank under full Israeli control → retained settlements and strategic roads"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Diplomatic cover for Jordan",
+            "bullet": "Once Arafat signed Oslo I directly with Israel → King Hussein could sign open peace without Sadat-style Arab ostracism"
+          },
+          {
+            "hint": "Patchwork zone map",
+            "bullet": "Dividing Areas A and B into non-contiguous islands surrounded by Area C → kept movement dependent on Israeli checkpoints"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "SECOND ARAB TREATY",
+            "stem": "Capitalising on Oslo’s diplomatic breakthrough in October 1994, ____________ signed formal peace with Israel, resolving borders and ____________."
+          },
+          {
+            "badge": "AREAS A AND B",
+            "stem": "Under September 1995’s Oslo II accord, Palestinians gained full control in ____________ and civil rule alongside joint security in ____________."
+          },
+          {
+            "badge": "AREA C MAJORITY",
+            "stem": "By contrast, the largest zone, ____________, left Israeli settlements and strategic roads under full ____________."
+          }
+        ],
+        "watch_out": "Do not reverse Areas A and C — Area A gave Palestinians full town control, whereas Area C kept most land under Israel.",
+        "prose_hash": "c1a86ca34c",
+        "prose_fp": "96b52a84",
+        "question_hash": "f7307f9276"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Hebron mosque massacre",
+            "bullet": "Radical settler Baruch Goldstein murdered 29 Palestinian worshippers in Hebron in February 1994 → inflamed deadly retaliation"
+          },
+          {
+            "hint": "Suicide bus bombings",
+            "bullet": "Hamas and Islamic Jihad unleashed suicide bombings in Tel Aviv and Jerusalem → shattered Israeli public trust in Oslo"
+          },
+          {
+            "hint": "Tel Aviv rally murder",
+            "bullet": "Right-wing Israeli extremist Yigal Amir assassinated Rabin on 4 November 1995 → dealt peace momentum a devastating blow"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Rabin’s military authority",
+            "bullet": "As victorious 1967 Chief of Staff, Rabin possessed unmatched security credibility → his murder deprived peace of its strongest guarantor"
+          },
+          {
+            "hint": "Mutually reinforcing spoilers",
+            "bullet": "Extremist violence on each side hardened anger on the other → polarised voters and stalled phased West Bank handovers"
+          },
+          {
+            "hint": "Biblical land opposition",
+            "bullet": "Hardline Israeli nationalists viewed ceding Judea and Samaria as religious betrayal → fuelled fierce anti-Rabin incitement rallies"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CYCLE OF EXTREMISM",
+            "stem": "After extremist Israeli settler ____________ killed 29 worshippers in Hebron, suicide bombings by ____________ damaged Israeli trust."
+          },
+          {
+            "badge": "NOVEMBER 1995 ASSASSINATION",
+            "stem": "Branded a traitor by right-wing hardliners for ceding biblical land, Rabin was shot dead after a Tel Aviv peace rally by ____________."
+          },
+          {
+            "badge": "STALLED IMPLEMENTATION",
+            "stem": "Losing the soldier-statesman trusted on security deepened domestic Israeli divisions and slowed ____________."
+          }
+        ],
+        "watch_out": "Yitzhak Rabin was murdered in November 1995 by Yigal Amir, an Israeli extremist against land concessions — not by Hamas.",
+        "prose_hash": "821e78cf62",
+        "prose_fp": "27116954",
+        "question_hash": "ef9e28f005"
+      }
+    ]
+  }
+}

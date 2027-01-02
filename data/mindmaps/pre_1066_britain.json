@@ -1,0 +1,295 @@
+{
+  "unitId": "pre_1066_britain",
+  "schemaVersion": "v9-5ring-twigs",
+  "optionCode": "KS3",
+  "paperType": "KS3",
+  "paperLabel": "Key Stage 3 History",
+  "courseTitle": "Before 1066: Thinking Like a Historian & Early Britain",
+  "examDateBoundary": "c. 400 BC – Jan 1066",
+  "disclaimer": "HistoryStep — Key Stage 3 Year 7 Autumn 1 Knowledge & Revision Mind Map.",
+  "root": {
+    "id": "root",
+    "tier": 0,
+    "label": "Before 1066",
+    "subLabel": "KS3 Year 7",
+    "dateChip": "400 BC–1066",
+    "gloss": "Learning how historians weigh evidence, change, causes, interpretations, and significance across early Britain.",
+    "children": [
+      {
+        "id": "p1066_e1",
+        "keyTopicNumber": 1,
+        "tier": 1,
+        "side": "left",
+        "color": "#991b1b",
+        "label": "Iron Age & Rome",
+        "dateChip": "400 BC–410",
+        "lessonIndex": 0,
+        "stageIndex": 0,
+        "searchTerm": "Cartimandua",
+        "gloss": "What can buried Iron Age treasures, curse tablets, and Roman histories reveal about Britain before AD 410 — and what do they leave out?",
+        "children": [
+          {
+            "id": "p1066_e1_s1",
+            "tier": 2,
+            "label": "Deep Time & Painted Myths",
+            "lessonIndex": 0,
+            "stageIndex": 0,
+            "gloss": "Why do historians treat Caesar’s account of Britons with care?"
+          },
+          {
+            "id": "p1066_e1_s2",
+            "tier": 2,
+            "label": "Client Queens & Roman Bias",
+            "lessonIndex": 0,
+            "stageIndex": 1,
+            "gloss": "How did Cartimandua keep power while Rome ruled nearby?"
+          },
+          {
+            "id": "p1066_e1_s3",
+            "tier": 2,
+            "label": "Voices From the Bath Spring",
+            "lessonIndex": 0,
+            "stageIndex": 2,
+            "gloss": "Who wrote the lead tablets dropped into the Bath spring?"
+          },
+          {
+            "id": "p1066_e1_s4",
+            "tier": 2,
+            "label": "Silver Buried in Panic",
+            "lessonIndex": 0,
+            "stageIndex": 3,
+            "gloss": "What does the Hoxne Hoard suggest about Britain near AD 408?"
+          },
+          {
+            "id": "p1066_e1_s5",
+            "tier": 2,
+            "label": "Bias & Buried Clues",
+            "lessonIndex": 0,
+            "stageIndex": 4,
+            "gloss": "Why must historians read Roman books beside buried objects?"
+          }
+        ]
+      },
+      {
+        "id": "p1066_e2",
+        "keyTopicNumber": 2,
+        "tier": 1,
+        "side": "left",
+        "color": "#0f766e",
+        "label": "Kingdoms & Links",
+        "dateChip": "410–796",
+        "lessonIndex": 1,
+        "stageIndex": 0,
+        "searchTerm": "Offa",
+        "gloss": "How far did Britain change between the end of Roman rule and the reign of King Offa (c. AD 410–796)?",
+        "children": [
+          {
+            "id": "p1066_e2_s1",
+            "tier": 2,
+            "label": "Rival Kingdoms & Distant Silver",
+            "lessonIndex": 1,
+            "stageIndex": 0,
+            "gloss": "Where did the silver buried at Sutton Hoo come from?"
+          },
+          {
+            "id": "p1066_e2_s2",
+            "tier": 2,
+            "label": "Hild, Bede & Latin Learning",
+            "lessonIndex": 1,
+            "stageIndex": 1,
+            "gloss": "How did Hild and Bede keep Latin learning alive?"
+          },
+          {
+            "id": "p1066_e2_s3",
+            "tier": 2,
+            "label": "Wales, Pictland & Proud Stones",
+            "lessonIndex": 1,
+            "stageIndex": 2,
+            "gloss": "What did the Aberlemno and Eliseg stones celebrate?"
+          },
+          {
+            "id": "p1066_e2_s4",
+            "tier": 2,
+            "label": "Offa’s Gold Dinar & Dyke",
+            "lessonIndex": 1,
+            "stageIndex": 3,
+            "gloss": "Which distant coin did King Offa copy in gold?"
+          },
+          {
+            "id": "p1066_e2_s5",
+            "tier": 2,
+            "label": "Rethinking the Dark Ages",
+            "lessonIndex": 1,
+            "stageIndex": 4,
+            "gloss": "Why do modern historians reject the “Dark Ages” label?"
+          }
+        ]
+      },
+      {
+        "id": "p1066_e3",
+        "keyTopicNumber": 3,
+        "tier": 1,
+        "side": "left",
+        "color": "#1d4ed8",
+        "label": "Alfred & Æthelflæd",
+        "dateChip": "871–954",
+        "lessonIndex": 2,
+        "stageIndex": 0,
+        "searchTerm": "Æthelflæd",
+        "gloss": "Why did Wessex and Mercia survive the Viking wars and forge one Kingdom of England?",
+        "children": [
+          {
+            "id": "p1066_e3_s1",
+            "tier": 2,
+            "label": "One Kingdom Left Standing",
+            "lessonIndex": 2,
+            "stageIndex": 0,
+            "gloss": "Where did Alfred shelter before fighting back in AD 878?"
+          },
+          {
+            "id": "p1066_e3_s2",
+            "tier": 2,
+            "label": "Town Walls & English Books",
+            "lessonIndex": 2,
+            "stageIndex": 1,
+            "gloss": "How did burhs and English books protect Alfred’s kingdom?"
+          },
+          {
+            "id": "p1066_e3_s3",
+            "tier": 2,
+            "label": "Æthelflæd & Missing Pages",
+            "lessonIndex": 2,
+            "stageIndex": 2,
+            "gloss": "Which source preserved Æthelflæd’s Mercian victories?"
+          },
+          {
+            "id": "p1066_e3_s4",
+            "tier": 2,
+            "label": "Brunanburh & One Crown",
+            "lessonIndex": 2,
+            "stageIndex": 3,
+            "gloss": "Which rival rulers united against Æthelstan in AD 937?"
+          },
+          {
+            "id": "p1066_e3_s5",
+            "tier": 2,
+            "label": "Forging One Kingdom",
+            "lessonIndex": 2,
+            "stageIndex": 4,
+            "gloss": "Why did Wessex and Mercia survive the Viking wars?"
+          }
+        ]
+      },
+      {
+        "id": "p1066_e4",
+        "keyTopicNumber": 4,
+        "tier": 1,
+        "side": "right",
+        "color": "#b45309",
+        "label": "Raiders & Cnut",
+        "dateChip": "866–1035",
+        "lessonIndex": 3,
+        "stageIndex": 0,
+        "searchTerm": "Cnut",
+        "gloss": "Why do historians disagree about whether pre-1066 Britain was a violent \"Dark Age\" or a connected golden age?",
+        "children": [
+          {
+            "id": "p1066_e4_s1",
+            "tier": 2,
+            "label": "Blood, Silver & Law Assemblies",
+            "lessonIndex": 3,
+            "stageIndex": 0,
+            "gloss": "What did Cuerdale’s silver and Gosforth’s cross show?"
+          },
+          {
+            "id": "p1066_e4_s2",
+            "tier": 2,
+            "label": "Danegeld & Wulfstan’s Fear",
+            "lessonIndex": 3,
+            "stageIndex": 1,
+            "gloss": "Why did Archbishop Wulfstan write his grim 1014 sermon?"
+          },
+          {
+            "id": "p1066_e4_s3",
+            "tier": 2,
+            "label": "Cnut’s North Sea Empire",
+            "lessonIndex": 3,
+            "stageIndex": 2,
+            "gloss": "Which three kingdoms belonged to Cnut’s North Sea Empire?"
+          },
+          {
+            "id": "p1066_e4_s4",
+            "tier": 2,
+            "label": "Victorian Tales vs Modern Finds",
+            "lessonIndex": 3,
+            "stageIndex": 3,
+            "gloss": "Why do Victorian and modern views of Vikings disagree?"
+          },
+          {
+            "id": "p1066_e4_s5",
+            "tier": 2,
+            "label": "Why Historians Disagree",
+            "lessonIndex": 3,
+            "stageIndex": 4,
+            "gloss": "Why can two historians reach opposite views of one era?"
+          }
+        ]
+      },
+      {
+        "id": "p1066_e5",
+        "keyTopicNumber": 5,
+        "tier": 1,
+        "side": "right",
+        "color": "#6d28d9",
+        "label": "Prize of 1066",
+        "dateChip": "1002–1066",
+        "lessonIndex": 4,
+        "stageIndex": 0,
+        "searchTerm": "Emma",
+        "gloss": "How significant was England’s royal system — and Emma of Normandy’s cross-Channel ties — in making 1066 a crown worth fighting for?",
+        "children": [
+          {
+            "id": "p1066_e5_s1",
+            "tier": 2,
+            "label": "Shires, Silver & Stone Wealth",
+            "lessonIndex": 4,
+            "stageIndex": 0,
+            "gloss": "How did kings control money and orders across each shire?"
+          },
+          {
+            "id": "p1066_e5_s2",
+            "tier": 2,
+            "label": "Emma of Normandy’s Two Crowns",
+            "lessonIndex": 4,
+            "stageIndex": 1,
+            "gloss": "Why did Queen Emma pay for her own Latin history book?"
+          },
+          {
+            "id": "p1066_e5_s3",
+            "tier": 2,
+            "label": "Earl Godwin & Royal Tension",
+            "lessonIndex": 4,
+            "stageIndex": 2,
+            "gloss": "What happened during the clash between Edward and Godwin?"
+          },
+          {
+            "id": "p1066_e5_s4",
+            "tier": 2,
+            "label": "Queen Edith & Empty Cradle",
+            "lessonIndex": 4,
+            "stageIndex": 3,
+            "gloss": "Why did Edward leaving no child worry English nobles?"
+          },
+          {
+            "id": "p1066_e5_s5",
+            "tier": 2,
+            "label": "Threshold of a Storm",
+            "lessonIndex": 4,
+            "stageIndex": 4,
+            "gloss": "Why was England in January 1066 such a prize?"
+          }
+        ]
+      }
+    ]
+  }
+}

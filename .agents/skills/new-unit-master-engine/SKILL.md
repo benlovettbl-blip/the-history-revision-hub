@@ -104,7 +104,7 @@ Not every deep registry applies to every Key Stage. `scripts/audit_new_unit_comp
 | `src/engine/narrative_annotator.js` (`isGcseDossierUnit`) | GCSE, IGCSE, A-Level | Auto-matches `aqa_`, `ocr_`, `igcse_`, `cie_`, `eduqas_`, `alevel_` prefixes |
 | `scripts/build_mock_review_question_index.cjs` & `src/mock_review_studio.js` | Edexcel GCSE `1HI0` only | Add `{ unitId, slot, code, specFile, isThematic }` + rebuild shards; set `hasFullUnit: true` & blueprint slot map |
 | `mock_exams` array in `data/<unit>.json` (+ `public/data/`, `units/<unit>/data.js`) | Exam units with mocks | Never leave `mock_exams: []` when mock HTML/PDFs exist |
-| `scripts/sync_unit.cjs`, `src/engine/workbook_timeline_data.js`, `src/curriculum_strands.cjs` | Custom-renderer / strand units | Only when unit uses bespoke workbook scripts or thematic strands |
+| `scripts/sync_unit.cjs`, `src/curriculum_strands.cjs` | Custom-renderer / strand units | Only when unit uses bespoke workbook scripts or thematic strands |
 
 ### Tier 2 — Flagship & Active-Rollout Add-Ons (Tick Yes / No at Step 0)
 

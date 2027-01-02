@@ -1,0 +1,3184 @@
+{
+  "unit_id": "spain_new_world",
+  "plain_english_verified": true,
+  "lessons": {
+    "lesson_1": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Two united crowns",
+            "bullet": "Queen Isabella ruled Castile and King Ferdinand ruled Aragon → marriage joined them, though Spain was not yet one single country"
+          },
+          {
+            "hint": "Granada fell 1492",
+            "bullet": "Capturing Granada ended the long Reconquista → centuries of frontier war built a fierce crusading spirit"
+          },
+          {
+            "hint": "Restless trained fighters",
+            "bullet": "Thousands of nobles and soldiers suddenly lacked a war → rulers looked overseas for land, honour, and faith"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Honour over trade",
+            "bullet": "Spanish nobles prized loot and status over farming → made overseas conquest far more attractive than quiet work"
+          },
+          {
+            "hint": "Year of change",
+            "bullet": "January 1492 closed Spain’s domestic war → opened the exact window for Columbus’s April contract"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "RECONQUISTA SPIRIT",
+            "stem": "Centuries of war to recapture ____________ fostered a fierce crusading spirit valuing honour, ____________, and faith."
+          },
+          {
+            "badge": "UNITED CROWNS",
+            "stem": "Marriage united ____________ of Castile and Ferdinand of ____________, freeing both monarchs to look west."
+          },
+          {
+            "badge": "OVERSEAS OUTLET",
+            "stem": "Once Granada fell in ____________ 1492, restless trained ____________ needed a new arena across the sea."
+          }
+        ],
+        "watch_out": "Avoid calling Spain one united country in 1490 — Castile and Aragon kept separate laws under Isabella and Ferdinand.",
+        "prose_hash": "a1fb62a2e8",
+        "prose_fp": "6b28ec07",
+        "question_hash": "a3651f4b97"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Portugal led south",
+            "bullet": "Portuguese sailors crept down Africa for gold and enslaved workers → Spain feared falling dangerously behind its rival"
+          },
+          {
+            "hint": "Dias rounded Africa",
+            "bullet": "Bartolomeu Dias proved the Indian Ocean lay open in 1488 → earlier treaties blocked Spain from using Africa’s coast"
+          },
+          {
+            "hint": "Costly Ottoman taxes",
+            "bullet": "Overland spice routes ran through Ottoman lands with heavy taxes → Spain needed direct sea access to silks and pepper"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Drained royal purse",
+            "bullet": "Ten years fighting Granada left Castile short of cash → direct spice profits could pay royal armies"
+          },
+          {
+            "hint": "Blocked eastern route",
+            "bullet": "Portugal’s southern sea monopoly left only one bold gamble → sailing west across the open Atlantic"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PORTUGUESE RIVALRY",
+            "stem": "Spain feared falling behind Portugal after ____________ rounded southern Africa in ____________."
+          },
+          {
+            "badge": "SPICE TAXES",
+            "stem": "Because ____________ Turks taxed overland trade, Spain wanted direct sea access to silk, pepper, and ____________."
+          },
+          {
+            "badge": "EMPTY TREASURY",
+            "stem": "Long war against ____________ had drained Castile’s purse, pushing monarchs to risk a bold ____________ route."
+          }
+        ],
+        "watch_out": "Do not confuse Bartolomeu Dias of Portugal with Columbus — Dias sailed east around Africa, pushing Spain westward.",
+        "prose_hash": "041ab784b1",
+        "prose_fp": "3bcd7695",
+        "question_hash": "d09ae1efd1"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Bad distance maths",
+            "bullet": "Columbus claimed Asia lay 3,000 miles west → the real gap exceeded 10,000 miles, so scholars spotted his error"
+          },
+          {
+            "hint": "Portugal backed Dias",
+            "bullet": "King John II laughed at Columbus’s figures in 1484 → Portugal trusted its African route instead"
+          },
+          {
+            "hint": "Repeated royal rejections",
+            "bullet": "England, France, and even Spanish advisers said no twice → risking ships looked like certain starvation at sea"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Genoese outsider",
+            "bullet": "Born in Genoa without royal family wealth → Columbus relied completely on persuading foreign kings"
+          },
+          {
+            "hint": "Persistence paid off",
+            "bullet": "Seven years of rejections kept Columbus knocking → positioned him right outside Granada when war ended"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "FLAWED MATHS",
+            "stem": "Columbus miscalculated Asia as ____________ miles west, when scholars knew the true distance topped ____________ miles."
+          },
+          {
+            "badge": "RIVAL REFUSALS",
+            "stem": "King ____________ of Portugal rejected him to back Dias, while England and ____________ also refused funding."
+          },
+          {
+            "badge": "EXPERT WARNING",
+            "stem": "Spanish royal advisers initially told Queen ____________ to reject the risky plan ____________ times."
+          }
+        ],
+        "watch_out": "Scholars did not reject Columbus because they thought Earth was flat — they knew it was round and far bigger.",
+        "prose_hash": "eab1a27587",
+        "prose_fp": "b13ee1fe",
+        "question_hash": "5f5c1a113f"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Granada freed Spain",
+            "bullet": "Defeating Granada in January 1492 cleared Spain’s war debts and attention → opened space for a bold overseas gamble"
+          },
+          {
+            "hint": "Isabella’s Catholic faith",
+            "bullet": "Queen Isabella longed to spread Christianity worldwide → Columbus vowed to fund recapturing Jerusalem with Asian gold"
+          },
+          {
+            "hint": "Treasurer urged action",
+            "bullet": "Luis de Santángel argued three ships cost little compared with losing Columbus to France → tipped the decision in April 1492"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Santa Fe bargain",
+            "bullet": "Capitulations of Santa Fe promised titles and a tenth of profits → monarchs risked status rather than scarce gold"
+          },
+          {
+            "hint": "Low upfront risk",
+            "bullet": "Small gamble promised massive spiritual and financial reward → sealed Spain’s Atlantic turning point"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "FAITH MOTIVE",
+            "stem": "Queen Isabella backed Columbus partly to spread ____________ and even hoped gold might recapture ____________."
+          },
+          {
+            "badge": "ROYAL PERSUASION",
+            "stem": "Treasurer Luis de ____________ warned Isabella not to lose Columbus’s plan to rival ____________."
+          },
+          {
+            "badge": "CONTRACT TERMS",
+            "stem": "Under the Capitulations of ____________, Columbus won the Admiral title and a ____________ of all profits."
+          }
+        ],
+        "watch_out": "Never skip the religious motive — Edexcel asks specifically about Queen Isabella’s desire to spread Christianity.",
+        "prose_hash": "8af6ee8192",
+        "prose_fp": "3fb79cf3",
+        "question_hash": "5f917f6be3"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Palos fined two ships",
+            "bullet": "Monarchs ordered the port of Palos to supply the Niña and Pinta as a fine → spared Castile’s empty purse"
+          },
+          {
+            "hint": "Loans paid Santa María",
+            "bullet": "Italian bankers lent Columbus cash to hire the larger cargo flagship → private credit filled royal gaps"
+          },
+          {
+            "hint": "Sailed August 1492",
+            "bullet": "Ninety men and boys sailed past Palos bar on 3 August 1492 → crusading faith headed into the unknown Atlantic"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Cheap crown gamble",
+            "bullet": "Spain avoided heavy direct spending upfront → huge rewards awaited at low treasury risk"
+          },
+          {
+            "hint": "Unseen continent ahead",
+            "bullet": "Nobody aboard knew the Americas stood in the way → expected Asian spices instead of new empires"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "ROYAL FINE",
+            "stem": "Castile forced the port of ____________ to supply the caravels ____________ and Pinta as a fine."
+          },
+          {
+            "badge": "PRIVATE LOANS",
+            "stem": "Columbus hired the larger cargo ship ____________ using loans from ____________ bankers."
+          },
+          {
+            "badge": "DEPARTURE DAY",
+            "stem": "On ____________ August 1492, ninety men and boys carried Spain’s crusading spirit out into the ____________."
+          }
+        ],
+        "watch_out": "Do not say Queen Isabella sold her crown jewels — Palos fines and Italian banking loans funded the fleet.",
+        "prose_hash": "ac35a26ad6",
+        "prose_fp": "2f9da2fd",
+        "question_hash": "c48f83aae3"
+      }
+    ],
+    "lesson_2": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Broken rudder repair",
+            "bullet": "The Pinta broke its rudder within days → forced an urgent repair stop in the Canary Islands"
+          },
+          {
+            "hint": "Niña sail refit",
+            "bullet": "Crew changed the Niña’s sails in the Canaries → helped the light caravel catch steady westward winds"
+          },
+          {
+            "hint": "Frightening trade winds",
+            "bullet": "Strong steady winds drove ships west day after day → sailors feared they could never sail home against them"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Canaries stepping stone",
+            "bullet": "Last friendly Spanish supply stop before empty ocean → water and timber refilled the tiny fleet"
+          },
+          {
+            "hint": "Psychological strain",
+            "bullet": "Even good speed scared men sailing off known charts → laid the seeds for mutiny by late September"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "EARLY DAMAGE",
+            "stem": "Shortly after leaving Palos, the ____________ broke its rudder, forcing repairs in the ____________ Islands."
+          },
+          {
+            "badge": "SAIL ADJUSTMENT",
+            "stem": "Refitting sails on the ____________ helped the fleet harness steady ____________ winds westward."
+          },
+          {
+            "badge": "CREW FEAR",
+            "stem": "Unbroken westward winds terrified sailors, who feared they would be blocked from returning to ____________."
+          }
+        ],
+        "watch_out": "Trade winds were actually helpful going west — sailors feared them because they worried about getting back east.",
+        "prose_hash": "f5d883ee89",
+        "prose_fp": "ba2d60a8",
+        "question_hash": "1ddb119a08"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Shrinking food and water",
+            "bullet": "Supplies ran low and water turned sour by late September → pilots also panicked as compasses shifted off north"
+          },
+          {
+            "hint": "Two secret logbooks",
+            "bullet": "Columbus kept a true private log and a smaller fake log → hid how far they had sailed from Spain"
+          },
+          {
+            "hint": "Three-day bargain",
+            "bullet": "On 10 October near-mutiny broke out → promising to turn back in three days calmed rebellious sailors just in time"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Magnetic variation",
+            "bullet": "Pilots had never sailed far enough west to see compass drift → looked like magic to exhausted crews"
+          },
+          {
+            "hint": "Fragile leadership",
+            "bullet": "One tiny delay longer would have forced an early retreat → America would have stayed unreached in 1492"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "SECRET LOGS",
+            "stem": "Columbus kept ____________ logbooks, showing his crew a ____________ distance to hide how far they were."
+          },
+          {
+            "badge": "NAVIGATION PANIC",
+            "stem": "Pilots grew alarmed when ship ____________ shifted slightly away from true ____________."
+          },
+          {
+            "badge": "DESPERATE TRUCE",
+            "stem": "On ____________ October 1492, Columbus promised to turn home if no land appeared within ____________ days."
+          }
+        ],
+        "watch_out": "Columbus actually lied downward in the public log — ironic because his own private calculation underestimated distance too.",
+        "prose_hash": "ab8f8a8f39",
+        "prose_fp": "84c19c0f",
+        "question_hash": "e04d619324"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "San Salvador landfall",
+            "bullet": "Lookouts spotted land on 12 October 1492 → Columbus renamed Taino island Guanahani as San Salvador in the Bahamas"
+          },
+          {
+            "hint": "Peaceful first trade",
+            "bullet": "Tainos traded cotton and parrots for glass beads and bells → Columbus claimed the island without asking permission"
+          },
+          {
+            "hint": "Cuba and Hispaniola",
+            "bullet": "Hunting rich mines, Columbus charted Cuba and Hispaniola → still misnamed the islands the Indies after Asia"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Asian illusion persists",
+            "bullet": "Tiny nose ornaments disappointed gold-hungry sailors → Columbus wrongly assumed richer cities lay nearby"
+          },
+          {
+            "hint": "First contact map",
+            "bullet": "The Bahamas led directly south to Cuba and Hispaniola → mapped Spain’s first Caribbean footprint"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "BAHAMAS LANDING",
+            "stem": "On 12 October 1492, Columbus renamed Taino island ____________ as San Salvador in the ____________."
+          },
+          {
+            "badge": "CARIBBEAN SEARCH",
+            "stem": "Still believing he reached ____________, Columbus explored both Cuba and ____________ searching for gold."
+          },
+          {
+            "badge": "UNASKED CLAIM",
+            "stem": "Despite peaceful trade for ____________ and bells, Columbus claimed the land solely for ____________."
+          }
+        ],
+        "watch_out": "Keep Columbus’s 1492 islands straight — San Salvador was in the Bahamas, NOT on mainland Mexico or South America.",
+        "prose_hash": "62285e7b52",
+        "prose_fp": "4c06a75f",
+        "question_hash": "cc6428edce"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Christmas Eve wreck",
+            "bullet": "A tired cabin boy steered the Santa María onto a coral reef off Hispaniola → flagship split open"
+          },
+          {
+            "hint": "Guacanagarí saved cargo",
+            "bullet": "Taino chief Guacanagarí sent canoes to rescue men and supplies → showed generous early diplomacy"
+          },
+          {
+            "hint": "Fort built from planks",
+            "bullet": "Two tiny ships could not carry everyone home → thirty-nine sailors stayed inside timber fort La Navidad"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Accidental outpost",
+            "bullet": "La Navidad was not planned from Spain → shipwreck forced the very first European settlement"
+          },
+          {
+            "hint": "Fragile trust",
+            "bullet": "Surviving depended entirely on Taino kindness → greedy settlers would shatter that peace inside a year"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORAL WRECK",
+            "stem": "On Christmas Eve ____________, the flagship ____________ ran aground off northern Hispaniola."
+          },
+          {
+            "badge": "TAINO RESCUE",
+            "stem": "Local chief ____________ sent canoes to rescue both Spanish sailors and ____________."
+          },
+          {
+            "badge": "FIRST OUTPOST",
+            "stem": "Using wrecked timber, Columbus built ____________ to house ____________ men left behind."
+          }
+        ],
+        "watch_out": "La Navidad came from the wreck of the Santa María — do NOT say Columbus deliberately planned a town there.",
+        "prose_hash": "e6a8da5597",
+        "prose_fp": "812f8e76",
+        "question_hash": "a0a8f6b1ca"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Northern westerly winds",
+            "bullet": "Columbus steered north in January 1493 → caught westerly winds blowing reliably back toward Europe"
+          },
+          {
+            "hint": "Stormy Lisbon stop",
+            "bullet": "Winter gales forced an emergency landing in Portugal → King John II learned of Spain’s new Atlantic claims"
+          },
+          {
+            "hint": "Triumph sparked rivalry",
+            "bullet": "Returning alive proved ships could cross both ways → immediately triggered royal race and diplomatic clash"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Two-way wind loop",
+            "bullet": "Trade winds west plus westerlies east → created the sailing highway for three centuries of empire"
+          },
+          {
+            "hint": "Lisbon flashpoint",
+            "bullet": "Stopping in Portugal alerted Spain’s fiercest rival → set the 1493 Papal Bull in motion"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "RETURN WINDS",
+            "stem": "Steering north let the Niña and Pinta catch ____________ winds carrying them back toward ____________."
+          },
+          {
+            "badge": "PORTUGAL STOP",
+            "stem": "Winter storms pushed Columbus into ____________, alerting King ____________ to Spain’s new claims."
+          },
+          {
+            "badge": "LASTING PROOF",
+            "stem": "Bringing proof of new islands home turned one risky crossing into a permanent ____________ route."
+          }
+        ],
+        "watch_out": "Returning via Lisbon was an emergency storm stop, not a friendly diplomatic visit — Portugal threatened war afterward.",
+        "prose_hash": "6e053ca907",
+        "prose_fp": "8c9440ac",
+        "question_hash": "267a6fb696"
+      }
+    ],
+    "lesson_3": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Taino farming villages",
+            "bullet": "Tainos farmed cassava, fished, and traded warmly across Hispaniola and Cuba → Spaniards saw them as peaceful and convertible"
+          },
+          {
+            "hint": "Caribs resisted fiercely",
+            "bullet": "Caribs sailed strong war canoes across eastern islands → fought off European landings vigorously"
+          },
+          {
+            "hint": "Harsh European labels",
+            "bullet": "Spaniards unfairly branded Caribs fierce savages → used that label as an excuse to raid and enslave them"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Divide and label",
+            "bullet": "Calling one group gentle and another savage shaped Spanish colonial law → justified harsh violence early"
+          },
+          {
+            "hint": "Rich island life",
+            "bullet": "Caribbean societies held organised chiefs, trade networks, and crops → never empty wilderness"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TAINO LIFE",
+            "stem": "The ____________ grew cassava in large farming villages on Hispaniola, ____________, and Jamaica."
+          },
+          {
+            "badge": "CARIB RESISTANCE",
+            "stem": "Sailing strong war canoes, ____________ communities fiercely resisted European ____________."
+          },
+          {
+            "badge": "COLONIAL EXCUSE",
+            "stem": "Spaniards labelled Caribs fierce savages to justify ____________ and enslaving islanders."
+          }
+        ],
+        "watch_out": "Never treat Spanish descriptions of Caribs as neutral fact — they served as excuses for slave raids.",
+        "prose_hash": "cb064beb10",
+        "prose_fp": "b0408a09",
+        "question_hash": "645c8f01c9"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Gold rings sparked greed",
+            "bullet": "Spaniards obsessed over Taino nose ornaments in 1492 → returned with 1,200 armed settlers in November 1493"
+          },
+          {
+            "hint": "Fort burned empty",
+            "bullet": "Columbus found La Navidad charred and all thirty-nine men dead → peaceful trade shattered overnight"
+          },
+          {
+            "hint": "Settlers provoked conflict",
+            "bullet": "Spanish sailors had stolen food, gold, and women → Taino chief Caonabó led the attack to stop them"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Scale jumped fast",
+            "bullet": "From 90 explorers in 1492 to 1,200 colonists in 1493 → second voyage marked true colonisation"
+          },
+          {
+            "hint": "Broken trust",
+            "bullet": "Even friendly chief Guacanagarí could not keep peace once greedy soldiers abused villages"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "GOLD FEVER",
+            "stem": "Seeing small gold ____________ in 1492 convinced Spain to send ____________ settlers back in 1493."
+          },
+          {
+            "badge": "DESTROYED FORT",
+            "stem": "Arriving in November 1493, Columbus found ____________ burned with all thirty-nine men ____________."
+          },
+          {
+            "badge": "ABUSE TRIGGER",
+            "stem": "Taino chief ____________ attacked the garrison after Spaniards stole food, gold, and ____________."
+          }
+        ],
+        "watch_out": "Blame for La Navidad’s fall lay with settler theft and violence — do NOT write that Tainos attacked unprovoked.",
+        "prose_hash": "9e9de2e9c0",
+        "prose_fp": "86a424f2",
+        "question_hash": "565a46d05a"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Hawk’s bell quota",
+            "bullet": "Every Taino over fourteen owed a hawk’s bell of gold every three months → wore copper tags when paid"
+          },
+          {
+            "hint": "Brutal punishments",
+            "bullet": "Missing the impossible quota brought maiming or death → terror ruled daily village life"
+          },
+          {
+            "hint": "Famine and flight",
+            "bullet": "Panning rivers nonstop wrecked cassava farming → sparked starvation, rebellion, and desperate flight into hills"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Impossible targets",
+            "bullet": "Hispaniola held tiny stream gold, not endless mines → forced impossible demands onto farmers"
+          },
+          {
+            "hint": "Cycle of collapse",
+            "bullet": "Less food weakened bodies before European disease arrived → multiplied early deaths rapidly"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "GOLD QUOTA",
+            "stem": "Columbus ordered Tainos over age ____________ to deliver a hawk’s bell of gold every ____________ months."
+          },
+          {
+            "badge": "TAG SYSTEM",
+            "stem": "Workers who paid wore a stamped ____________ tag, while unpaid villagers faced brutal ____________."
+          },
+          {
+            "badge": "FARMING COLLAPSE",
+            "stem": "Mining demands pulled families away from growing ____________, causing hunger and flight."
+          }
+        ],
+        "watch_out": "The hawk’s bell tribute destroyed farming AND broke trust — link both economic harm and violence.",
+        "prose_hash": "aa561f4cf3",
+        "prose_fp": "19ea6788",
+        "question_hash": "47be1d40cc"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Lisbon warning 1493",
+            "bullet": "King John II argued Columbus’s islands broke Portugal’s 1479 treaty → began readying warships for conflict"
+          },
+          {
+            "hint": "Pope drew 100-league line",
+            "bullet": "Spanish-born Pope Alexander VI issued Inter Caetera in May 1493 → drew a line 100 leagues west of Cape Verde"
+          },
+          {
+            "hint": "Portugal rejected line",
+            "bullet": "John II saw 100 leagues as far too close to Africa → left Portugal little ocean space for sailing east"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Papal bias suspected",
+            "bullet": "Alexander VI came from Spain → Portugal demanded face-to-face talks without him"
+          },
+          {
+            "hint": "War nearly broke out",
+            "bullet": "Rivalry between two Catholic crowns forced fast compromise in 1494"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TREATY CLASH",
+            "stem": "King John II claimed the new islands broke the ____________ treaty and prepared Portuguese ____________."
+          },
+          {
+            "badge": "PAPAL BULL",
+            "stem": "Pope Alexander VI’s ____________ placed a line ____________ leagues west of Cape Verde."
+          },
+          {
+            "badge": "TOO CLOSE",
+            "stem": "Portugal refused the 1493 line because it squeezed ships travelling around ____________."
+          }
+        ],
+        "watch_out": "Keep 1493 and 1494 separate — 1493 was the Pope’s 100-league line; 1494 was the 370-league treaty.",
+        "prose_hash": "28261636bd",
+        "prose_fp": "d703d283",
+        "question_hash": "f5fa85b243"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Moved to 370 leagues",
+            "bullet": "On 7 June 1494 Spain and Portugal shifted the line 370 leagues west of Cape Verde → avoided open war"
+          },
+          {
+            "hint": "Spain gained Americas",
+            "bullet": "West of the line gave Spain legal claim over the Caribbean, Mexico, and Peru free from Portugal"
+          },
+          {
+            "hint": "Portugal gained Brazil",
+            "bullet": "East of the line secured Africa’s spice route and accidentally included eastern Brazil reached in 1500"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Rivals excluded",
+            "bullet": "England, France, and Indigenous nations were never invited → ignored Spain’s monopoly later"
+          },
+          {
+            "hint": "Shaped language map",
+            "bullet": "Explains why Brazil speaks Portuguese while most neighbours speak Spanish today"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "NEW BOUNDARY",
+            "stem": "The Treaty of Tordesillas moved the line ____________ leagues west of the ____________ Islands."
+          },
+          {
+            "badge": "SPAIN AND PORTUGAL",
+            "stem": "Spain claimed most of the ____________, while Portugal won African routes and eastern ____________."
+          },
+          {
+            "badge": "WHO WAS LEFT OUT",
+            "stem": "Neither crown invited ____________, France, or any Indigenous nation to sign."
+          }
+        ],
+        "watch_out": "Do NOT write that Spain and Portugal knew Brazil existed in 1494 — Portuguese ships reached it in 1500.",
+        "prose_hash": "d93b644cb5",
+        "prose_fp": "512e81ae",
+        "question_hash": "4254366c9d"
+      }
+    ],
+    "lesson_4": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Four voyages total",
+            "bullet": "Columbus sailed again in 1493, 1498, and 1502 reaching South and Central America → still denied finding a new continent"
+          },
+          {
+            "hint": "Weak cruel governor",
+            "bullet": "Columbus could not stop greedy settlers rebelling or stop brutal treatment of Taino villages"
+          },
+          {
+            "hint": "Removed in chains",
+            "bullet": "Royal officials arrested Columbus and shipped him home in chains in 1500 → ended his private family rule"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Explorer vs ruler",
+            "bullet": "Brilliance at sailing did not equal skill at governing → Spain turned to professional royal officers"
+          },
+          {
+            "hint": "Crown reclaims power",
+            "bullet": "Ferdinand and Isabella refused to let one family rule vast new lands privately"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "LATER VOYAGES",
+            "stem": "Columbus touched South America in ____________ and Central America in ____________ without admitting it was new."
+          },
+          {
+            "badge": "FAILED RULE",
+            "stem": "Settler revolts and cruelty against ____________ exposed Columbus’s weak ____________."
+          },
+          {
+            "badge": "CROWN STEP-IN",
+            "stem": "Arrested and returned in ____________ in 1500, Columbus lost control to royal ____________."
+          }
+        ],
+        "watch_out": "Columbus lost his governorship in 1500, NOT his final 1502 voyage — keep those two facts distinct.",
+        "prose_hash": "4edaeea985",
+        "prose_fp": "cfc5cc54",
+        "question_hash": "8d9d358cc7"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Sunny safe harbour",
+            "bullet": "Bartholomew Columbus founded Santo Domingo in 1496 → safer coast, fresh water, and farmland beat damp La Isabela"
+          },
+          {
+            "hint": "Ovando built in stone",
+            "bullet": "Royal governor Nicolás de Ovando arrived in 1502 with 2,500 settlers → rebuilt cathedral, fort, hospital, and courts"
+          },
+          {
+            "hint": "Caribbean launch hub",
+            "bullet": "Stone walls proved Spain stayed permanently → early voyages to Cuba, Panama, and Mexico launched here"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Professional rule",
+            "bullet": "Ovando replaced chaotic adventurer camps with ordered royal law courts and town streets"
+          },
+          {
+            "hint": "Blueprint city",
+            "bullet": "Santo Domingo set the stone town model later copied in Havana, Mexico City, and Lima"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "BETTER SITE",
+            "stem": "Santo Domingo replaced sickly ____________ with a safe harbour, fresh water, and ____________."
+          },
+          {
+            "badge": "STONE CAPITAL",
+            "stem": "In 1502, royal governor Nicolás de ____________ rebuilt the city with Fortaleza ____________ and courts."
+          },
+          {
+            "badge": "REGIONAL HUB",
+            "stem": "Early expeditions toward Cuba, ____________, and Mexico launched directly from Santo Domingo."
+          }
+        ],
+        "watch_out": "Do not confuse Santo Domingo 1496 with La Navidad 1492 — La Navidad was wrecked timber; Santo Domingo endured.",
+        "prose_hash": "4a83467db0",
+        "prose_fp": "574f2df8",
+        "question_hash": "fc09c16442"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Encomienda forced labour",
+            "bullet": "Settlers received encomiendas forcing Taino villages to mine gold and farm without pay → beatings broke families"
+          },
+          {
+            "hint": "Smallpox zero immunity",
+            "bullet": "European germs like smallpox swept whole villages at once → Indigenous people held zero natural immunity"
+          },
+          {
+            "hint": "Catastrophic collapse",
+            "bullet": "War, exhaustion, and disease drove Hispaniola’s population down to barely 30,000 by 1514"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Twin deadly causes",
+            "bullet": "Disease struck harder because forced labour starved farmers and broke care for sick children"
+          },
+          {
+            "hint": "Triggered slave imports",
+            "bullet": "Collapsing Taino numbers pushed settlers to raid nearby islands and import enslaved Africans"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "FORCED LABOUR",
+            "stem": "Through ____________ grants, settlers forced Taino villages to mine ____________ and grow food unpaid."
+          },
+          {
+            "badge": "GERM SHOCK",
+            "stem": "Without natural ____________, whole villages died rapidly when ____________ struck."
+          },
+          {
+            "badge": "DEMOGRAPHIC LOSS",
+            "stem": "By 1514, Hispaniola’s Taino population had collapsed to barely ____________ people."
+          }
+        ],
+        "watch_out": "Explain BOTH forced labour AND smallpox together — never blame deaths on disease alone without Spanish mistreatment.",
+        "prose_hash": "24367bec66",
+        "prose_fp": "de3b9d4c",
+        "question_hash": "3413f51ead"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Licensed exploration tax",
+            "bullet": "Every captain needed a crown licence and paid a fifth of all gold straight to Spain → regulated further voyages"
+          },
+          {
+            "hint": "Seville trade monopoly",
+            "bullet": "The House of Trade opened in Seville in 1503 → controlled all shipping, maps, and American trade"
+          },
+          {
+            "hint": "Governors and slavery",
+            "bullet": "Royal judges extended Spanish authority while crown licences permitted enslaved Africans from around 1502"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Four-part policy",
+            "bullet": "Licences, trade monopoly, royal governors, and slave labour turned islands into a regulated empire"
+          },
+          {
+            "hint": "Tight Crown grip",
+            "bullet": "Every rule aimed to keep wealth flowing to Madrid rather than private conquerors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "EXPLORATION RULE",
+            "stem": "Captains needed a crown ____________ and paid a ____________ of all gold to Spain."
+          },
+          {
+            "badge": "TRADE MONOPOLY",
+            "stem": "Opened in 1503, the House of ____________ in ____________ controlled all legal colonial trade."
+          },
+          {
+            "badge": "LABOUR SHIFT",
+            "stem": "As Taino numbers fell, Spain permitted importing enslaved ____________ from around ____________."
+          }
+        ],
+        "watch_out": "Keep the four exact spec words ready: exploration, monopoly on trade, extension of authority, and slavery.",
+        "prose_hash": "6aae6437b5",
+        "prose_fp": "a07e2590",
+        "question_hash": "b143f28be2"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Montesinos 1511 sermon",
+            "bullet": "Dominican friar Antonio de Montesinos condemned cruel settlers from Santo Domingo’s pulpit → shocked Spain’s king"
+          },
+          {
+            "hint": "Laws of Burgos 1512",
+            "bullet": "Ferdinand ordered fair food, rest, Christian teaching, and the legal Requerimiento notice for Taino workers"
+          },
+          {
+            "hint": "Ignored across ocean",
+            "bullet": "Distance let settlers largely ignore Madrid’s rules → started the long clash between profit and conscience"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Church dual role",
+            "bullet": "Franciscan and Dominican friars converted villages yet also produced Spain’s boldest critics of abuse"
+          },
+          {
+            "hint": "Seed of 1542",
+            "bullet": "Montesinos inspired Bartolomé de las Casas, driving the later New Laws thirty years afterward"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PULPIT PROTEST",
+            "stem": "In December ____________, friar Antonio de ____________ demanded to know by what right settlers abused Tainos."
+          },
+          {
+            "badge": "FIRST REFORM LAW",
+            "stem": "The 1512 Laws of ____________ ordered fair food, rest, and Christian teaching plus the ____________."
+          },
+          {
+            "badge": "WEAK ROYAL CONTROL",
+            "stem": "Thousands of miles from ____________, greedy settlers mostly ____________ the new protections."
+          }
+        ],
+        "watch_out": "Do not confuse the 1512 Laws of Burgos with the 1542 New Laws — Burgos came 30 years earlier under Ferdinand.",
+        "prose_hash": "b5471234fd",
+        "prose_fp": "014d0ef1",
+        "question_hash": "7a76bfa83b"
+      }
+    ],
+    "lesson_5": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Hispaniola ran dry",
+            "bullet": "Gold streams faded and Taino numbers collapsed → Governor Diego sent Diego Velázquez with 300 men to Cuba"
+          },
+          {
+            "hint": "Baracoa founded 1511",
+            "bullet": "Velázquez landed on Cuba’s eastern tip → built Baracoa as Spain’s first permanent Cuban town"
+          },
+          {
+            "hint": "Rich green island",
+            "bullet": "Fertile fields and safe coastal harbours promised fresh farms → Cortés sailed along as Velázquez’s clerk"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next island step",
+            "bullet": "Declining Hispaniola wealth drove Spain westward across the Caribbean → Cuba sat close to mainland Mexico"
+          },
+          {
+            "hint": "Cortés early link",
+            "bullet": "Serving under Velázquez taught Cortés colonial politics → later fuelled his 1519 rebel expedition"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "WHY CUBA",
+            "stem": "Fading gold and collapsing ____________ numbers pushed Diego Velázquez to lead ____________ men to Cuba in 1511."
+          },
+          {
+            "badge": "FIRST TOWN",
+            "stem": "Velázquez established ____________ on Cuba’s eastern coast as Spain’s first permanent ____________."
+          },
+          {
+            "badge": "EARLY CLERK",
+            "stem": "Future Mexico conqueror Hernán ____________ learned Cuban politics serving as Velázquez’s ____________."
+          }
+        ],
+        "watch_out": "Keep Velázquez’s 1511 conquest of Cuba clearly separate from Cortés’s 1519 march into Mexico.",
+        "prose_hash": "decdcfa8c9",
+        "prose_fp": "e58bacfb",
+        "question_hash": "b7c89b689d"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Hatuey warned Cuba",
+            "bullet": "Escaping Hispaniola by canoe, Chief Hatuey threw gold in a river → warned villagers gold was Spain’s real god"
+          },
+          {
+            "hint": "Burned refusing baptism",
+            "bullet": "After forest hit-and-run raids, Hatuey was burned in 1512 → refused heaven if cruel Spaniards went there"
+          },
+          {
+            "hint": "Caonao massacre 1513",
+            "bullet": "Spaniards attacked unarmed Tainos peacefully feeding them → priest Las Casas watched horrified as terror broke resistance"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Indigenous defiance",
+            "bullet": "Hatuey deliberately travelled between islands to warn others → proves active Taino strategy, not passive defeat"
+          },
+          {
+            "hint": "Las Casas awakening",
+            "bullet": "Witnessing Caonao helped turn a priest into Spain’s fiercest critic of colonial cruelty"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "HATUEY WARNING",
+            "stem": "Chief ____________ fled Hispaniola and burned at the stake in ____________ after refusing baptism."
+          },
+          {
+            "badge": "CAONAO ATTACK",
+            "stem": "During 1513 at ____________, Spanish troops slashed unarmed Tainos feeding them peacefully."
+          },
+          {
+            "badge": "KEY WITNESS",
+            "stem": "Priest Bartolomé de ____________ watched Caonao in shock, shaping his lifelong fight against abuse."
+          }
+        ],
+        "watch_out": "Caonao was in Cuba under Velázquez — never mix it up with Cholula in Mexico under Cortés.",
+        "prose_hash": "821a9bdcfb",
+        "prose_fp": "4e8f7a4b",
+        "question_hash": "4d58b487af"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Encomiendas divided land",
+            "bullet": "Velázquez rewarded loyal soldiers with Taino villages → farms grew sugar, pigs, cattle, and horses"
+          },
+          {
+            "hint": "Seven Cuban towns",
+            "bullet": "Santiago de Cuba and early Havana rose by 1514–15 → sheltered ports replaced rocky Hispaniola"
+          },
+          {
+            "hint": "Launchpad to Yucatán",
+            "bullet": "Western Cuba sat a short sail from Mexico’s Yucatán coast → supplied ships, men, and horses by 1517"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Island supply engine",
+            "bullet": "Meat, horses, and ships gathered in Cuba made mainland invasions practical at low royal cost"
+          },
+          {
+            "hint": "Stronger than Hispaniola",
+            "bullet": "Fertile harbours shifted Spain’s Caribbean centre westward straight toward the Aztec world"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TOWNS BUILT",
+            "stem": "Between 1514 and 1515, settlers founded seven towns including ____________ de Cuba and early ____________."
+          },
+          {
+            "badge": "FARM SUPPLIES",
+            "stem": "Dividing surviving villagers into ____________ stocked farms with pigs, cattle, and ____________."
+          },
+          {
+            "badge": "MEXICO GATE",
+            "stem": "Lying close to the ____________ coast turned Cuba into Spain’s chief launchpad for ____________."
+          }
+        ],
+        "watch_out": "Always connect Cuba’s towns and farms directly to 1519 Mexico — examiners love that causal link.",
+        "prose_hash": "cbaf8109ab",
+        "prose_fp": "87bdb11e",
+        "question_hash": "7a9721b8cd"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Stowaway to Darién",
+            "bullet": "Escaping debts on Hispaniola in 1510, Balboa hid inside a barrel bound for Darién in modern Panama"
+          },
+          {
+            "hint": "Local guides led way",
+            "bullet": "Indigenous guides led 190 Spaniards across swamps and mountains → reached a ridge showing a vast gleaming ocean"
+          },
+          {
+            "hint": "Waded into South Sea",
+            "bullet": "Four days later in September 1513, Balboa marched into the surf → claimed the Pacific and every shore touching it"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Written legal ritual",
+            "bullet": "Notaries wrote Balboa’s claim down formally → aimed to beat European rivals like Portugal legally"
+          },
+          {
+            "hint": "Indigenous knowledge vital",
+            "bullet": "Without local guides describing a western sea, Spaniards would never have crossed Panama’s thick jungle"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "JUNGLE CROSSING",
+            "stem": "In September ____________, Balboa led 190 Spaniards and local ____________ across Darién swamps."
+          },
+          {
+            "badge": "NEW OCEAN",
+            "stem": "Climbing a ridge, Balboa sighted the ocean he named the ____________ Sea."
+          },
+          {
+            "badge": "ROYAL CLAIM",
+            "stem": "Wading into the waves, he proclaimed Spanish ____________ over all shores touching the Pacific."
+          }
+        ],
+        "watch_out": "Balboa crossed Panama in 1513 — six years before Panama City itself was founded by Pedrarias in 1519.",
+        "prose_hash": "326a823424",
+        "prose_fp": "ff696672",
+        "question_hash": "015ed8b72a"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Disproved Columbus",
+            "bullet": "Balboa proved America was a separate continent between two oceans → shattered Columbus’s Asia mistake forever"
+          },
+          {
+            "hint": "Built ships for Peru",
+            "bullet": "Rumours of golden southern kingdoms pushed Balboa to haul timber and build ships on the Pacific shore"
+          },
+          {
+            "hint": "Beheaded by Pedrarias",
+            "bullet": "Jealous governor Pedrarias Dávila feared Balboa’s fame → arrested him on false treason charges in 1519"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Two future chains",
+            "bullet": "Knowing two oceans bordered America pushed both Magellan’s 1519 Pacific voyage and Pizarro’s southern hunt"
+          },
+          {
+            "hint": "Rivalry among Spaniards",
+            "bullet": "Jealous governors destroyed even successful explorers → preview of later Pizarro vs Almagro feuds"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "NEW GEOGRAPHY",
+            "stem": "Balboa proved America was not Asia’s edge, but a separate ____________ between two ____________."
+          },
+          {
+            "badge": "PERU RUMOURS",
+            "stem": "He began building Pacific ships to hunt south for golden kingdoms later known as ____________."
+          },
+          {
+            "badge": "FATAL JEALOUSY",
+            "stem": "In 1519, rival governor Pedrarias ____________ had Balboa executed on false ____________ charges."
+          }
+        ],
+        "watch_out": "Do NOT write that Balboa reached Peru — he died in 1519 before sailing south; Pizarro reached Tumbes in 1528.",
+        "prose_hash": "dba91117bd",
+        "prose_fp": "4ee2d320",
+        "question_hash": "b27e9fb1e7"
+      }
+    ],
+    "lesson_6": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Tordesillas blocked east",
+            "bullet": "Portugal owned the African sea route to Asia’s Spice Islands → Spain needed a western route inside its half"
+          },
+          {
+            "hint": "Charles I backed plan",
+            "bullet": "Rejected by Portugal’s king, Portuguese navigator Magellan pitched a bold western voyage to King Charles I"
+          },
+          {
+            "hint": "Five ships left Seville",
+            "bullet": "In September 1519, 270 sailors including diarist Pigafetta sailed west hunting valuable cloves and nutmeg"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Global spice race",
+            "bullet": "Cloves and nutmeg fetched extraordinary prices across Europe → justified huge royal risk"
+          },
+          {
+            "hint": "Cross-border loyalty",
+            "bullet": "Explorers like Columbus and Magellan switched kings whenever funding opened"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TREATY PRESSURE",
+            "stem": "Because ____________ blocked African sea routes, Spain wanted to reach Asia’s Spice Islands heading ____________."
+          },
+          {
+            "badge": "ROYAL BACKING",
+            "stem": "King ____________ of Spain backed Portuguese captain Magellan despite Portugal rejecting him."
+          },
+          {
+            "badge": "FLEET LAUNCH",
+            "stem": "In September 1519, ____________ ships and 270 sailors left ____________ with diarist Pigafetta."
+          }
+        ],
+        "watch_out": "Magellan was Portuguese, NOT Spanish — make clear he sailed FOR King Charles I of Spain.",
+        "prose_hash": "c42bf42740",
+        "prose_fp": "31023a56",
+        "question_hash": "4d4f4575a3"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "San Julián mutiny",
+            "bullet": "Freezing winter storms in Argentina sparked captain mutiny in March 1520 → Magellan executed one and marooned another"
+          },
+          {
+            "hint": "Lost two ships",
+            "bullet": "One ship wrecked on reefs and another deserted home with food → left only three battered vessels"
+          },
+          {
+            "hint": "Strait of Magellan",
+            "bullet": "Pushing five weeks through twisting icy channels in October 1520 → burst into calm Pacific waters"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leadership crisis",
+            "bullet": "Spanish captains distrusted a Portuguese commander sailing into freezing unknown seas"
+          },
+          {
+            "hint": "Gateway proven",
+            "bullet": "Finding the southern strait proved ships could actually sail around South America"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "WINTER REVOLT",
+            "stem": "Spanish captains mutinied at Port San ____________ in 1520 until Magellan crushed the ____________."
+          },
+          {
+            "badge": "SHRINKING FLEET",
+            "stem": "After one wreck and one ____________, only ____________ ships remained to push south."
+          },
+          {
+            "badge": "ICY PASSAGE",
+            "stem": "Navigating the twisting Strait of ____________ took five weeks before entering the ____________."
+          }
+        ],
+        "watch_out": "Mention BOTH mutiny and ship losses — examiners reward explaining why hardship grew step by step.",
+        "prose_hash": "fc7eb1b565",
+        "prose_fp": "60588bf3",
+        "question_hash": "6ef04102ef"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "98-day crossing",
+            "bullet": "Thinking Asia lay days ahead, ships drifted ninety-eight days across a calm Pacific with zero fresh food"
+          },
+          {
+            "hint": "Leather and sawdust",
+            "bullet": "Water turned yellow and biscuits crumbled to worms → men boiled ox-hide leather and ate rats and sawdust"
+          },
+          {
+            "hint": "Scurvy killed 19+",
+            "bullet": "Zero vitamin C caused swollen gums and 19+ scurvy deaths → fresh fruit at Guam saved survivors in March 1521"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Shocking ocean width",
+            "bullet": "No European map guessed the Pacific covered a third of Earth’s entire surface"
+          },
+          {
+            "hint": "Pigafetta witness",
+            "bullet": "His daily diary preserved the horror vividly for European readers in 1525"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "ENDLESS OCEAN",
+            "stem": "Drifting ____________ days without fresh food proved maps badly underestimated the ____________’s width."
+          },
+          {
+            "badge": "STARVING DIET",
+            "stem": "Desperate sailors boiled ____________ leather and ate sawdust after biscuits filled with ____________."
+          },
+          {
+            "badge": "GUAM RESCUE",
+            "stem": "Deadly ____________ killed nineteen sailors before fresh fruit at ____________ saved the crew."
+          }
+        ],
+        "watch_out": "Do not blame Pacific deaths on battles — starvation and scurvy caused the mass loss before reaching Asia.",
+        "prose_hash": "ac45f75525",
+        "prose_fp": "b646ca04",
+        "question_hash": "e8c1dec686"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Claimed Philippines",
+            "bullet": "Nine days past Guam, Magellan reached the Philippines → claimed them for King Charles I in March 1521"
+          },
+          {
+            "hint": "Cebu alliance",
+            "bullet": "Magellan befriended and baptised Raja Humabon of Cebu → stepped right into local island rivalries"
+          },
+          {
+            "hint": "Killed at Mactan",
+            "bullet": "Wading ashore on 27 April 1521, armour slowed Spaniards → Chief Lapulapu’s warriors killed Magellan with bamboo spears"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Reefs beat cannons",
+            "bullet": "Shallow coral kept Spanish ships out of gun range → local fighters overwhelmed European steel"
+          },
+          {
+            "hint": "Filipino resistance",
+            "bullet": "Lapulapu refused foreign obedience, showing conquest was never effortless"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PACIFIC CLAIM",
+            "stem": "In March ____________, Magellan claimed the ____________ for King Charles I of Spain."
+          },
+          {
+            "badge": "ISLAND POLITICS",
+            "stem": "After baptising Raja ____________ at Cebu, Magellan fought rival islanders at ____________."
+          },
+          {
+            "badge": "MACTAN DEFEAT",
+            "stem": "Heavy armour slowed Spaniards in shallow water where Chief ____________’s warriors killed Magellan."
+          }
+        ],
+        "watch_out": "Never write that Magellan completed the round-the-world trip — he died at Mactan halfway through.",
+        "prose_hash": "31c6df3e2b",
+        "prose_fp": "2185b73f",
+        "question_hash": "2000a9963a"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Cloves paid costs",
+            "bullet": "Survivors reached Tidore in the Spice Islands and loaded valuable cloves → repaid the whole five-ship expedition"
+          },
+          {
+            "hint": "Elcano sailed Victoria",
+            "bullet": "Avoiding Portuguese warships, Juan Sebastián Elcano steered Victoria west around Africa with 18 survivors by September 1522"
+          },
+          {
+            "hint": "Zaragoza 1529 deal",
+            "bullet": "First circumnavigation proved Earth’s size → Spain sold Moluccas claims to Portugal in 1529 yet kept the Philippines"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Human cost vs gain",
+            "bullet": "Only 18 of 270 sailors survived, yet science, maps, and Asian claims shifted permanently"
+          },
+          {
+            "hint": "Pacific treaty twin",
+            "bullet": "Rounding the globe forced a second dividing line opposite Tordesillas"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "ELCANO HOME",
+            "stem": "Spanish captain Juan Sebastián ____________ brought the leaky ____________ into Seville in September 1522."
+          },
+          {
+            "badge": "SPICE PAYOFF",
+            "stem": "Just ____________ survivors returned carrying ____________ enough to pay the full cost."
+          },
+          {
+            "badge": "SECOND TREATY",
+            "stem": "In 1529, the Treaty of ____________ settled Pacific rivalry while Spain kept the ____________."
+          }
+        ],
+        "watch_out": "Credit Juan Sebastián Elcano accurately for completing the circumnavigation aboard the Victoria.",
+        "prose_hash": "de13b2e52d",
+        "prose_fp": "8c4a29c9",
+        "question_hash": "e4ce57399e"
+      }
+    ],
+    "lesson_7": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Rebel departure",
+            "bullet": "Velázquez cancelled Cortés’s command fearing his ambition → Cortés sailed illegally from Cuba in 1519 anyway"
+          },
+          {
+            "hint": "Veracruz legal shield",
+            "bullet": "Founding Veracruz let his 500 men elect him captain under King Charles I → dodged Velázquez’s treason charge"
+          },
+          {
+            "hint": "Scuttled fleet",
+            "bullet": "Destroying his ships stopped frightened soldiers deserting back to Cuba → left only victory or death"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Risk of hanging",
+            "bullet": "Returning empty-handed to Cuba guaranteed execution as a rebel"
+          },
+          {
+            "hint": "Legal trickery",
+            "bullet": "Spaniards loved formal town charters to claim royal approval behind a governor’s back"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "ILLEGAL LAUNCH",
+            "stem": "When Governor ____________ cancelled his command, Cortés sailed illegally from ____________ in 1519."
+          },
+          {
+            "badge": "LEGAL COVER",
+            "stem": "Founding ____________ allowed soldiers to elect Cortés captain straight under King ____________."
+          },
+          {
+            "badge": "NO RETREAT",
+            "stem": "Scuttling his ____________ prevented desertion, leaving 500 men only ____________ or death."
+          }
+        ],
+        "watch_out": "Cortés did NOT burn his ships with fire on the beach — he scuttled and ran them aground to save nails and gear.",
+        "prose_hash": "c391070495",
+        "prose_fp": "0252939a",
+        "question_hash": "fd7cfe985a"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Three-language bridge",
+            "bullet": "Fluent in Maya and Nahuatl, Malintzin learned Spanish fast → became Cortés’s essential translator and adviser"
+          },
+          {
+            "hint": "Gifts backfired badly",
+            "bullet": "Montezuma sent coastal envoys carrying feathered cloaks and gold → politely warned Spaniards off, yet fuelled greed"
+          },
+          {
+            "hint": "Exposed Aztec cracks",
+            "bullet": "Malintzin revealed conquered towns hated paying Aztec taxes and captives → offered Cortés ready local allies"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Indigenous agency",
+            "bullet": "Malintzin was gifted as an enslaved woman yet used intelligence and languages to survive and shape conquest"
+          },
+          {
+            "hint": "Brittle empire",
+            "bullet": "Aztecs ruled through tribute and fear, leaving subject peoples eager for revenge"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY INTERPRETER",
+            "stem": "Malintzin spoke Maya, ____________, and Spanish, acting as Cortés’s vital ____________."
+          },
+          {
+            "badge": "COSTLY GIFTS",
+            "stem": "Montezuma’s coastal envoys brought ____________ gifts meant to keep Spain away, yet fired Spanish ____________."
+          },
+          {
+            "badge": "EMPIRE WEAKNESS",
+            "stem": "Subject towns deeply resented Aztec ____________ and demands for human ____________."
+          }
+        ],
+        "watch_out": "Do not picture Cortés marching blind — Malintzin’s translations and intelligence shaped every single diplomatic step.",
+        "prose_hash": "8288bcacfe",
+        "prose_fp": "9b55c3aa",
+        "question_hash": "5738f686b7"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Decades of siege",
+            "bullet": "Aztecs surrounded Tlaxcala blocking salt and cotton → seized prisoners constantly for temple sacrifice"
+          },
+          {
+            "hint": "Fierce fight then pact",
+            "bullet": "Tlaxcalans nearly wiped out Cortés’s tired column first → then saw Spain as their chance to crush Tenochtitlan"
+          },
+          {
+            "hint": "Essential local army",
+            "bullet": "Thousands of Tlaxcalan warriors and porters joined in September 1519 → knew mountain passes and Aztec tactics"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Not 500 alone",
+            "bullet": "Spain never conquered millions single-handedly — local hatred of Aztec rule won the war"
+          },
+          {
+            "hint": "Strategy both ways",
+            "bullet": "Tlaxcala was using Spanish steel for its own survival, not surrendering blindly"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "BITTER RIVALRY",
+            "stem": "Aztec armies surrounded ____________, blocking salt and ____________ while capturing prisoners."
+          },
+          {
+            "badge": "SHREWD ALLIANCE",
+            "stem": "After nearly defeating Spain in battle, Tlaxcala allied in ____________ 1519 to destroy the ____________."
+          },
+          {
+            "badge": "DECISIVE BACKING",
+            "stem": "Without thousands of Tlaxcalan ____________ and porters, Cortés could never have conquered ____________."
+          }
+        ],
+        "watch_out": "Never skip the Tlaxcalans in 8-mark Mexico answers — they provided the vast majority of fighters against Aztecs.",
+        "prose_hash": "9c03047cd6",
+        "prose_fp": "b028231a",
+        "question_hash": "200518208a"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Suspected ambush",
+            "bullet": "Malintzin and Tlaxcalan scouts warned Cortés of a plot inside Cholula, a sacred city loyal to Montezuma"
+          },
+          {
+            "hint": "Trap in temple square",
+            "bullet": "Spaniards and Tlaxcalans invited unarmed nobles inside, sealed exits, and opened fire → killed roughly 3,000"
+          },
+          {
+            "hint": "Shock reached capital",
+            "bullet": "News of the burning terror sped ahead to Tenochtitlan → shook Montezuma and advisers weeks before arrival"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Debated motive",
+            "bullet": "Historians still debate whether a real ambush existed or whether Cortés struck purely to terrorise"
+          },
+          {
+            "hint": "Tlaxcalan rivalry",
+            "bullet": "Tlaxcalan allies had deep old grudges against neighbouring Cholula"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "SACRED CITY",
+            "stem": "In October 1519, Cortés entered ____________, a city loyal to Emperor ____________."
+          },
+          {
+            "badge": "SEALED SQUARE",
+            "stem": "Sealing temple exits, Spaniards and Tlaxcalans killed roughly ____________ unarmed nobles and priests."
+          },
+          {
+            "badge": "FEAR EFFECT",
+            "stem": "Word of Cholula raced ahead to ____________, making Montezuma hesitate to ____________."
+          }
+        ],
+        "watch_out": "Be balanced about the Cholula ambush claim — state clearly that historians debate whether any plot was real.",
+        "prose_hash": "6f6c9649e1",
+        "prose_fp": "d69b262e",
+        "question_hash": "f26979bde6"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Cautious omen debate",
+            "bullet": "Aztec advisers argued whether strangers were rivals or omens → Montezuma chose observation inside his capital"
+          },
+          {
+            "hint": "Huge island capital",
+            "bullet": "In November 1519, 200,000 people filled gleaming canals, pyramids, and markets bigger than Seville"
+          },
+          {
+            "hint": "Polite palace trap",
+            "bullet": "Montezuma greeted Cortés with flowers and gold necklaces → lodged him inside his late father’s palace"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Diplomacy over war",
+            "bullet": "Welcoming guests allowed Montezuma to watch strangers inside his fortress lake island"
+          },
+          {
+            "hint": "Extreme vulnerability",
+            "bullet": "Just 500 Spaniards stood deep inside a giant island city surrounded by causeways"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "COURT DEBATE",
+            "stem": "Aztec advisers debated whether bearded strangers were ____________, envoys, or bad ____________."
+          },
+          {
+            "badge": "CAPITAL SCALE",
+            "stem": "Home to around ____________ people, Tenochtitlan’s markets looked larger than ____________."
+          },
+          {
+            "badge": "RISKY WELCOME",
+            "stem": "Greeting Cortés with flowers and ____________, Montezuma housed Spaniards inside his late father’s ____________."
+          }
+        ],
+        "watch_out": "Avoid repeating the old myth that Montezuma definitely worshipped Cortés as a returning god — modern historians stress cautious diplomacy.",
+        "prose_hash": "05c21d4040",
+        "prose_fp": "eddbb44d",
+        "question_hash": "08505e74e7"
+      }
+    ],
+    "lesson_8": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Hostage tactic",
+            "bullet": "Barely a week inside, Cortés seized Montezuma on a false excuse → forced loyalty to King Charles I and gold surrender"
+          },
+          {
+            "hint": "Catholic symbols planted",
+            "bullet": "Cortés placed a cross and Virgin Mary statue inside the Great Temple and banned sacrifice → enraged priests and nobles"
+          },
+          {
+            "hint": "Narváez coast threat",
+            "bullet": "Leaving Pedro de Alvarado behind in May 1520, Cortés beat Velázquez’s 900 arresting troops and recruited them"
+          }
+        ],
+        "context": [
+          {
+            "hint": "2022 exam stimulus",
+            "bullet": "Placing Catholic symbols inside the Great Temple outraged priests and triggered the 1520 uprising"
+          },
+          {
+            "hint": "Double pressure",
+            "bullet": "Religious insult plus weak hostage rule destroyed Montezuma’s authority over his own city"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "HOSTAGE COUP",
+            "stem": "Cortés seized Emperor ____________ inside Tenochtitlan to rule indirectly and gather royal ____________."
+          },
+          {
+            "badge": "CATHOLIC SYMBOLS",
+            "stem": "Placing a wooden ____________ and Virgin Mary statue in the Great ____________ infuriated Aztec priests."
+          },
+          {
+            "badge": "RIVAL ARMY",
+            "stem": "In May 1520, Cortés rushed to defeat Pánfilo de ____________ and persuaded rival troops to ____________."
+          }
+        ],
+        "watch_out": "Include Catholic symbols explicitly in Montezuma narratives — Edexcel 2022 printed it as a stimulus bullet.",
+        "prose_hash": "1487c70b82",
+        "prose_fp": "1b913474",
+        "question_hash": "563e9a6fb8"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Toxcatl massacre",
+            "bullet": "Alvarado panicked during the sacred Toxcatl dance and slaughtered unarmed Aztec nobles → whole city erupted in fury"
+          },
+          {
+            "hint": "Montezuma rooftop plea",
+            "bullet": "Cortés forced Montezuma onto the palace roof to calm rebels → he died soon after in disputed stone vs murder accounts"
+          },
+          {
+            "hint": "La Noche Triste flight",
+            "bullet": "On 30 June 1520 canoes swarmed retreating Spaniards → over 600 died, many weighed down by heavy gold bars"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Conflicting witnesses",
+            "bullet": "Spanish writers claimed Aztec stones killed Montezuma; Aztec accounts blamed Spanish murder"
+          },
+          {
+            "hint": "Near total defeat",
+            "bullet": "Retreating to Tlaxcala left Cortés desperate, bruised, and lucky to survive"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "FESTIVAL ATTACK",
+            "stem": "While Cortés left, Pedro de ____________ slaughtered unarmed nobles during the ____________ festival."
+          },
+          {
+            "badge": "DISPUTED DEATH",
+            "stem": "After addressing angry crowds from the palace ____________, Montezuma died in disputed circumstances."
+          },
+          {
+            "badge": "NIGHT OF SORROWS",
+            "stem": "Fleeing on ____________ June 1520, over ____________ Spaniards died, weighed down by stolen gold."
+          }
+        ],
+        "watch_out": "Always note BOTH Spanish and Aztec claims about how Montezuma died — shows sharp historical judgement.",
+        "prose_hash": "084005cc7d",
+        "prose_fp": "be2d898c",
+        "question_hash": "dd5da0fec8"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Arrived with Narváez",
+            "bullet": "An enslaved African travelling with Narváez’s army carried smallpox onto Mexican shores in 1520"
+          },
+          {
+            "hint": "40% capital losses",
+            "bullet": "Crowded Tenochtitlan had zero immunity → autumn 1520 outbreak killed roughly 40 per cent of the city’s people"
+          },
+          {
+            "hint": "Cuitláhuac died fast",
+            "bullet": "New emperor Cuitláhuac died after just eighty days → healthy Aztecs could not feed sick fighters or hold walls"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Unseen turning point",
+            "bullet": "Just as Cortés recovered inside loyal Tlaxcala, disease hollowed out his enemy’s capital"
+          },
+          {
+            "hint": "Double shock",
+            "bullet": "Losing both leaders and food-makers ruined Aztec military recovery before spring 1521"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "HIDDEN ARRIVAL",
+            "stem": "Smallpox reached Mexico in 1520 travelling with ____________’s army from Cuba."
+          },
+          {
+            "badge": "HEAVY TOLL",
+            "stem": "By autumn 1520, smallpox killed roughly ____________ per cent of crowded ____________."
+          },
+          {
+            "badge": "SHORT REIGN",
+            "stem": "New emperor ____________ died after just ____________ days, crippling Aztec leadership."
+          }
+        ],
+        "watch_out": "Do NOT write that Cortés defeated Aztecs with guns alone — smallpox weakened the entire city before the final siege.",
+        "prose_hash": "5c6b62e9e3",
+        "prose_fp": "023dc1e0",
+        "question_hash": "7b8c3b9c88"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "50,000 allies returned",
+            "bullet": "Cortés marched back in spring 1521 with 900 Spaniards and over 50,000 Indigenous allies led by Tlaxcala"
+          },
+          {
+            "hint": "13 lake brigantines",
+            "bullet": "Carpenters carried thirteen wooden gunboats in pieces over mountains → rebuilt on Lake Texcoco to crush Aztec canoes"
+          },
+          {
+            "hint": "Water cut off",
+            "bullet": "Smashing the Chapultepec freshwater aqueduct forced defenders to drink salty mud while houses were flattened into rubble"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Smart siege engineering",
+            "bullet": "Prefabricated boats overcame Tenochtitlan’s greatest natural defence — surrounding water"
+          },
+          {
+            "hint": "Total destruction",
+            "bullet": "Flattening every street gave Spanish cavalry open ground to push steadily inward"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "ALLIED ARMY",
+            "stem": "In spring 1521, Cortés returned with ____________ Spaniards and over ____________ Indigenous allies."
+          },
+          {
+            "badge": "LAKE WARSHIPS",
+            "stem": "Thirteen prefabricated ____________ rebuilt on Lake ____________ shattered Aztec war canoes."
+          },
+          {
+            "badge": "NO CLEAN WATER",
+            "stem": "Cutting the ____________ aqueduct left starving defenders drinking salty lake ____________."
+          }
+        ],
+        "watch_out": "Keep 1520 La Noche Triste separate from the 1521 lake siege — a full year of recovery and smallpox sat between them.",
+        "prose_hash": "5da1243ea9",
+        "prose_fp": "5f77a131",
+        "question_hash": "8591feeba1"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Cuauhtémoc fought hard",
+            "bullet": "Young last emperor Cuauhtémoc refused surrender as men, women, and children fought across burning causeways"
+          },
+          {
+            "hint": "Cornered in Tlatelolco",
+            "bullet": "Starving, sick, and thirsty, surviving families crowded into one northern corner after 75 days of siege"
+          },
+          {
+            "hint": "13 August 1521 capture",
+            "bullet": "A Spanish brigantine intercepted Cuauhtémoc’s canoe → ended Aztec independence and opened the road to Mexico City"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Dignified last stand",
+            "bullet": "Cuauhtémoc touched Cortés’s dagger asking to die — remembered across Mexico as a hero of resistance"
+          },
+          {
+            "hint": "Rubble to capital",
+            "bullet": "Within months, Spain prepared to raise a Catholic city right atop the conquered island"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "LAST EMPEROR",
+            "stem": "Defiant young ruler ____________ refused every offer to yield during the ____________-day siege."
+          },
+          {
+            "badge": "FINAL CORNER",
+            "stem": "Hungry, sick defenders crowded into northern ____________ before defeat."
+          },
+          {
+            "badge": "SURRENDER DATE",
+            "stem": "On ____________ August 1521, a brigantine intercepted Cuauhtémoc’s ____________, ending Aztec rule."
+          }
+        ],
+        "watch_out": "Never mix up Montezuma, Cuitláhuac, and Cuauhtémoc — three distinct emperors ruled in turn from 1519 to 1521.",
+        "prose_hash": "0844555a7c",
+        "prose_fp": "27901ccd",
+        "question_hash": "d04c2385cf"
+      }
+    ],
+    "lesson_9": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Pardoned as governor",
+            "bullet": "Treasure amazed King Charles I → forgave Cortés and named him Governor and Captain-General from 1523 to 1528"
+          },
+          {
+            "hint": "Mexico City rebuilt",
+            "bullet": "Built straight grid streets, central square, and cathedral right on Tenochtitlan’s ruins → wiped out rival symbol"
+          },
+          {
+            "hint": "Encomiendas and crops",
+            "bullet": "Handed encomiendas to restless soldiers and brought European wheat, cattle, sheep, horses, and Spanish families"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Permanent colony shift",
+            "bullet": "Moving from raiding gold to farming wheat and raising families ensured Spain stayed for good"
+          },
+          {
+            "hint": "Symbol on rubble",
+            "bullet": "Building atop Tenochtitlan’s heart sent one clear message: Spanish power replaced Aztec gods"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "ROYAL TITLE",
+            "stem": "From 1523 to 1528, Charles I named Cortés Governor and Captain-General of ____________."
+          },
+          {
+            "badge": "NEW CAPITAL",
+            "stem": "Mexico City rose directly over ____________’s ruins with grid streets and a stone ____________."
+          },
+          {
+            "badge": "SELF-FEEDING COLONY",
+            "stem": "Settlers introduced European ____________, cattle, horses, and silk alongside ____________ grants."
+          }
+        ],
+        "watch_out": "Always mention both governance AND economy — rebuilding, encomiendas, and new crops made New Spain permanent.",
+        "prose_hash": "784707db66",
+        "prose_fp": "2c54f0f6",
+        "question_hash": "851f8434e2"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Twelve Franciscans 1524",
+            "bullet": "Cortés invited Franciscan friars → tore down temples, burned sacred codices, baptised millions, taught Spanish crafts"
+          },
+          {
+            "hint": "Pushed to Honduras",
+            "bullet": "Expeditions expanded south toward Honduras and Pacific ports seeking new wealth and trade lanes"
+          },
+          {
+            "hint": "Replaced by Audiencia",
+            "bullet": "Fearful officials saw Cortés growing too rich and independent → stripped him in 1528 for royal judges"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Cultural conquest",
+            "bullet": "Burning painted books tried to erase Aztec history while mass baptism bound subjects to Catholic Spain"
+          },
+          {
+            "hint": "Pattern of distrust",
+            "bullet": "Just like Columbus in 1500, conquerors rarely kept royal trust for long"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "SPIRITUAL SHIFT",
+            "stem": "Twelve ____________ friars arrived in 1524, tearing down temples and burning sacred ____________."
+          },
+          {
+            "badge": "WIDER BORDERS",
+            "stem": "Cortés marched expeditions southward into ____________ and coastal ____________ ports."
+          },
+          {
+            "badge": "CROWN TAKEOVER",
+            "stem": "Fearing his power in ____________, Spain replaced Cortés with royal judges called an ____________."
+          }
+        ],
+        "watch_out": "Include the 1528 Audiencia takeover — shows why conquistador fame often ended in royal distrust.",
+        "prose_hash": "a7156d6ccd",
+        "prose_fp": "2e19bc6f",
+        "question_hash": "72c5f0f038"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Millions died from disease",
+            "bullet": "Smallpox and new fevers swept central Mexico repeatedly → wiped out millions over the next fifty years"
+          },
+          {
+            "hint": "Lost noble power",
+            "bullet": "Former Aztec nobles survived only by adopting Spanish clothes, Catholic names, and royal tribute rules"
+          },
+          {
+            "hint": "Quiet cultural survival",
+            "bullet": "Families blended Catholic saints with older customs, kept speaking Nahuatl, and sued cruel landlords in courts"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Not total erasure",
+            "bullet": "Conquest shattered independent rule, yet Nahuatl language and blended traditions survive today"
+          },
+          {
+            "hint": "Using Spanish law",
+            "bullet": "Learning colonial courts gave Indigenous communities a clever legal shield against worst abuses"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DISEASE SHOCK",
+            "stem": "Repeating waves of ____________ and fevers killed millions across central ____________ over fifty years."
+          },
+          {
+            "badge": "HARSH WORK",
+            "stem": "Ordinary Aztec families laboured harder under ____________, mining silver and farming ____________."
+          },
+          {
+            "badge": "CULTURAL SURVIVAL",
+            "stem": "Many kept speaking ____________, blended traditions with saints, and used Spanish ____________."
+          }
+        ],
+        "watch_out": "Avoid writing that Aztec culture vanished overnight — strong answers pair devastation with survival and blending.",
+        "prose_hash": "bc1345afd4",
+        "prose_fp": "f84ac865",
+        "question_hash": "c1dada4023"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Panama City 1519",
+            "bullet": "Right after executing Balboa, Pedrarias Dávila founded Panama City in August 1519 → first European Pacific town"
+          },
+          {
+            "hint": "Camino Real link",
+            "bullet": "Connected Pacific docks across swampy jungle to Nombre de Dios on the Caribbean coast"
+          },
+          {
+            "hint": "Paved mule track",
+            "bullet": "Indigenous and enslaved African workers paved the trail → moved troops and treasure smoothly between both oceans"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Beats southern strait",
+            "bullet": "Crossing Panama’s narrow land bridge beat sailing months around icy South America"
+          },
+          {
+            "hint": "Dual-labour cost",
+            "bullet": "Spain relied heavily on both Indigenous and enslaved African labour to maintain the crossing"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PACIFIC PORT",
+            "stem": "Pedrarias Dávila founded ____________ City in August ____________ on the Pacific shore."
+          },
+          {
+            "badge": "JUNGLE BRIDGE",
+            "stem": "The paved Camino ____________ linked Panama City to Nombre de ____________ on the Caribbean."
+          },
+          {
+            "badge": "OVERLAND HAUL",
+            "stem": "Using Indigenous and enslaved ____________ labour, Spain moved treasure between both ____________."
+          }
+        ],
+        "watch_out": "Do not confuse Panama City 1519 with Balboa’s 1513 sighting — Pedrarias founded the city after killing Balboa.",
+        "prose_hash": "e3751e3cb6",
+        "prose_fp": "2ccf4a30",
+        "question_hash": "0e87ea98d2"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Launchpad to Peru",
+            "bullet": "Panama’s Pacific shipyards built, repaired, and supplied every southern expedition chasing Inca gold"
+          },
+          {
+            "hint": "Without Panama no Pizarro",
+            "bullet": "Pizarro recruited horses, timber, and crews straight from Panama → reached Peru only via those docks"
+          },
+          {
+            "hint": "Silver crossroads",
+            "bullet": "Treasure sailed up from Peru, crossed the mule trail, and boarded Atlantic galleons bound for Seville"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Two-sided Panama role",
+            "bullet": "Edexcel loves asking why Panama mattered — always give BOTH exploration AND treasure-route points"
+          },
+          {
+            "hint": "Two-empire hinge",
+            "bullet": "By 1528 Spain held both Mexico and the Pacific key to South America"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "SHIPYARD BASE",
+            "stem": "Without Panama’s ____________ docks, Francisco ____________ could not have built his Peru fleet."
+          },
+          {
+            "badge": "TREASURE ROUTE",
+            "stem": "Peruvian silver crossed Panama by ____________ train before boarding galleons for ____________."
+          },
+          {
+            "badge": "DOUBLE VALUE",
+            "stem": "Panama unlocked both southern ____________ and safe global ____________ transport."
+          }
+        ],
+        "watch_out": "Always separate Panama’s exploration role launching Pizarro from its later economic role as a mule-train silver hub.",
+        "prose_hash": "3356d957a8",
+        "prose_fp": "975fb90d",
+        "question_hash": "977a4c2bd6"
+      }
+    ],
+    "lesson_10": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Andean road network",
+            "bullet": "Ruled ten million people from Cuzco using 25,000+ miles of stone roads, rope bridges, and mountain storehouses"
+          },
+          {
+            "hint": "Quipu knotted cords",
+            "bullet": "Officials tracked taxes, harvests, and soldiers with coloured wool cords called quipu → zero paper books needed"
+          },
+          {
+            "hint": "Mit’a labour tax",
+            "bullet": "Under the mit’a system, villages owed scheduled building and farm work straight to the emperor"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Exam rule check",
+            "bullet": "Pizarro faced the Incas in the Peruvian Andes — keep completely separate from Cortés and Aztecs in Mexico"
+          },
+          {
+            "hint": "No wheels or iron",
+            "bullet": "Llamas and mountain runners carried messages swiftly without horses or wheeled carts"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "MOUNTAIN ROADS",
+            "stem": "Without wheels or iron, Incas built over ____________ miles of stone roads linking ____________."
+          },
+          {
+            "badge": "CORD RECORDS",
+            "stem": "Officials recorded taxes and harvests using ____________, knotted cords of coloured ____________."
+          },
+          {
+            "badge": "STATE LABOUR",
+            "stem": "Under the ____________ system, Andean villages owed farm and building work to the ____________."
+          }
+        ],
+        "watch_out": "Never mix up Aztec Tenochtitlan in Mexico with Inca Cuzco in Peru — mixing them loses major exam marks.",
+        "prose_hash": "1ede0a61de",
+        "prose_fp": "ef84cf9b",
+        "question_hash": "cd5dd2c617"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Hard early tries",
+            "bullet": "Two Panama expeditions in 1524 and 1526 battled swamps, storms, and starvation before reaching south"
+          },
+          {
+            "hint": "Isla del Gallo line",
+            "bullet": "Ordered back in 1527, Pizarro drew a line in the sand → only thirteen loyal men crossed to continue"
+          },
+          {
+            "hint": "Tumbes contact 1528",
+            "bullet": "First Inca contact revealed fine cloth, llamas, and gold palaces → Pizarro rushed to Spain carrying translators"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Translators captured",
+            "bullet": "Bringing two young Andean translators mirrored Cortés’s reliance on Malintzin"
+          },
+          {
+            "hint": "Evidence persuaded Crown",
+            "bullet": "Showing llamas and gold cloth helped win royal backing in Toledo in 1529"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "SAND GAMBLE",
+            "stem": "On Isla del ____________ in 1527, only ____________ men crossed Pizarro’s line to sail south."
+          },
+          {
+            "badge": "FIRST CONTACT",
+            "stem": "In 1528 at coastal ____________, Spaniards saw fine woven cloth, llamas, and gleaming ____________."
+          },
+          {
+            "badge": "ROYAL PROOF",
+            "stem": "Carrying llamas and two young ____________, Pizarro sailed straight to Spain for ____________."
+          }
+        ],
+        "watch_out": "First contact was 1528 at Tumbes — Pizarro did NOT fight at Cajamarca until four years later in 1532.",
+        "prose_hash": "c68b05a913",
+        "prose_fp": "8ceeef0d",
+        "question_hash": "25582d4f72"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Disease arrived first",
+            "bullet": "Smallpox raced southward along Inca stone roads around 1527 → struck before Spanish boots marched inland"
+          },
+          {
+            "hint": "Zero immunity toll",
+            "bullet": "Andean villagers lacked natural immunity → sickened farmers and armies across the empire"
+          },
+          {
+            "hint": "Double royal death",
+            "bullet": "Emperor Huayna Capac and his chosen heir both died suddenly without leaving a clear living successor"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Epidemic before soldiers",
+            "bullet": "Huayna Capac’s death is a classic 4-mark consequence question — always link straight to civil war"
+          },
+          {
+            "hint": "Roads spread germs",
+            "bullet": "The very highway uniting the Incas carried smallpox rapidly between mountain towns"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DISEASE RACE",
+            "stem": "Around ____________, smallpox raced south along Inca ____________ ahead of Pizarro’s soldiers."
+          },
+          {
+            "badge": "EMPEROR LOST",
+            "stem": "The sudden death of ____________ Capac and his chosen ____________ left no clear successor."
+          },
+          {
+            "badge": "POWER VACUUM",
+            "stem": "That double death shattered stable Inca rule and opened the door to ____________."
+          }
+        ],
+        "watch_out": "Do NOT write that Pizarro killed Huayna Capac — smallpox killed him before Pizarro marched into Peru.",
+        "prose_hash": "7a31ba2d8e",
+        "prose_fp": "af7a59ea",
+        "question_hash": "6abc24d4d1"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "North vs South split",
+            "bullet": "Half-brothers fought fiercely: Huascar held old Cuzco in the south while Atahuallpa led veteran Quito armies north"
+          },
+          {
+            "hint": "Three bloody years",
+            "bullet": "Cities burned, families split apart, and tens of thousands of Inca soldiers died by 1532"
+          },
+          {
+            "hint": "Exhausted bitter victor",
+            "bullet": "Atahuallpa defeated Huascar just before Pizarro arrived → conquered groups stood ready to back outsiders"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Perfect Spanish timing",
+            "bullet": "If Incas had stayed united, 168 Spaniards stood zero chance against intact mountain armies"
+          },
+          {
+            "hint": "Mirror of Tlaxcala",
+            "bullet": "Conquered Andean peoples resented Atahuallpa’s brutality just as Tlaxcalans hated Aztecs"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TWO CAPITALS",
+            "stem": "Huascar held southern ____________ while Atahuallpa commanded veteran northern armies in ____________."
+          },
+          {
+            "badge": "COSTLY VICTORY",
+            "stem": "By ____________, Atahuallpa captured Huascar, yet tens of thousands of ____________ had died."
+          },
+          {
+            "badge": "READY ALLIES",
+            "stem": "Deep divisions left conquered groups eager to welcome ____________ against Atahuallpa."
+          }
+        ],
+        "watch_out": "Double-check who won the civil war — Atahuallpa beat Huascar, so Pizarro met Atahuallpa at Cajamarca.",
+        "prose_hash": "e226655322",
+        "prose_fp": "121f12b2",
+        "question_hash": "7181f8e35d"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Toledo royal charter",
+            "bullet": "Capitulation of Toledo in 1529 named Pizarro governor of Peru → gave legal backing to conquer"
+          },
+          {
+            "hint": "Tiny 168-man force",
+            "bullet": "Leaving Panama in 1530 with 168 soldiers, 62 horses, and his brothers → hugely outnumbered"
+          },
+          {
+            "hint": "Bold mountain march",
+            "bullet": "Finding ruined Tumbes in 1532, Pizarro marched straight up steep roads toward Atahuallpa’s 80,000 warriors"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Family rivalry seeded",
+            "bullet": "Pizarro won bigger titles than partner Diego de Almagro → caused deadly Spanish civil war later"
+          },
+          {
+            "hint": "High-stakes gamble",
+            "bullet": "Confidence after conquering Mexico encouraged tiny bands to chase giant empires"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "ROYAL CHARTER",
+            "stem": "The 1529 Capitulation of ____________ made Pizarro governor of ____________."
+          },
+          {
+            "badge": "SMALL ARMY",
+            "stem": "Launching from Panama in 1530, Pizarro led just ____________ soldiers and ____________ horses."
+          },
+          {
+            "badge": "STEEP GAMBLE",
+            "stem": "Marching up Inca roads toward ____________, Pizarro faced roughly ____________ victorious warriors."
+          }
+        ],
+        "watch_out": "Always mention Almagro’s smaller Toledo reward later — it triggered Spain’s own deadly civil war in Peru.",
+        "prose_hash": "cdedc4e282",
+        "prose_fp": "b0252184",
+        "question_hash": "01bb132d64"
+      }
+    ],
+    "lesson_11": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Hidden ambush trap",
+            "bullet": "Pizarro hid 168 men, horses, and small cannons inside stone buildings around Cajamarca’s town square"
+          },
+          {
+            "hint": "Unarmed ceremony",
+            "bullet": "Confident after beating Huascar, Atahuallpa entered with 6,000 mostly unarmed followers wearing robes"
+          },
+          {
+            "hint": "Dropped Bible signal",
+            "bullet": "Friar Valverde read the Requerimiento; when Atahuallpa dropped the Bible, cannons fired and Pizarro captured him alive"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Surprise beat numbers",
+            "bullet": "Shock, steel, horses, and narrow exits caused chaos — zero Spaniards died while thousands fell"
+          },
+          {
+            "hint": "Same hostage playbook",
+            "bullet": "Just like Cortés with Montezuma, seizing a sacred ruler froze the huge army outside"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "SQUARE TRAP",
+            "stem": "On 16 November ____________, Pizarro hid horses and cannons around ____________’s square."
+          },
+          {
+            "badge": "UNARMED ENTRY",
+            "stem": "Emperor Atahuallpa entered with roughly ____________ mostly unarmed ceremonial followers."
+          },
+          {
+            "badge": "AMBUSH SIGNAL",
+            "stem": "When Atahuallpa dropped the Bible after the ____________, steel swords killed thousands and ____________ him."
+          }
+        ],
+        "watch_out": "Do not describe Cajamarca as a fair pitched battle — it was a planned ambush inside a walled square.",
+        "prose_hash": "ef53db2b7a",
+        "prose_fp": "8f2e3081",
+        "question_hash": "0108878b8c"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Ransom room offer",
+            "bullet": "Seeing Spanish greed, Atahuallpa offered one room filled once with gold and a smaller room twice with silver"
+          },
+          {
+            "hint": "Six tons gold melted",
+            "bullet": "Llamas hauled sacred crowns and temple plates → Spaniards melted priceless art into six tons gold and eleven tons silver"
+          },
+          {
+            "hint": "Broken promise 1533",
+            "bullet": "Fearing rescue army rumours, Pizarro held a mock trial and garrotted Atahuallpa on 26 July 1533"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Culture melted down",
+            "bullet": "Melting crowns and plates destroyed centuries of Inca craftsmanship forever"
+          },
+          {
+            "hint": "Obedience shattered",
+            "bullet": "Executing a sacred ruler triggered anger instead of quiet obedience"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "FAMOUS RANSOM",
+            "stem": "Atahuallpa promised one room of ____________ once and a smaller room of ____________ twice."
+          },
+          {
+            "badge": "TREASURE MELTED",
+            "stem": "Spaniards melted sacred crowns into over ____________ tons of gold and ____________ tons of silver."
+          },
+          {
+            "badge": "MOCK TRIAL",
+            "stem": "Breaking his promise, Pizarro executed Atahuallpa by ____________ on 26 July ____________."
+          }
+        ],
+        "watch_out": "Atahuallpa fulfilled the ransom promise completely — Pizarro executed him anyway out of fear of rescue.",
+        "prose_hash": "d4f93e0fab",
+        "prose_fp": "01285b2b",
+        "question_hash": "e17ad5d738"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Puppet emperor crowned",
+            "bullet": "Taking Cuzco in November 1533, Pizarro crowned Huascar’s young brother Manco Inca to rule quietly for Spain"
+          },
+          {
+            "hint": "Chained and humiliated",
+            "bullet": "Pizarro’s brothers robbed temples, beat villagers, chained Manco, and spat on him → pushed him past breaking"
+          },
+          {
+            "hint": "Huge 1536 revolt",
+            "bullet": "Slipping out claiming to fetch golden statues, Manco rallied roughly 100,000 fighters to expel Spain"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Mistake repeated",
+            "bullet": "Treating an Inca noble with contempt sparked the largest Indigenous revolt in colonial Peru"
+          },
+          {
+            "hint": "Quick adaptation",
+            "bullet": "Inca warriors quickly learned to fight European cavalry rather than surrender"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PUPPET RULER",
+            "stem": "Pizarro marched into ____________ in 1533 and crowned young ____________ Inca as puppet king."
+          },
+          {
+            "badge": "CRUEL ABUSE",
+            "stem": "Robbing temples and chaining Manco humiliated him until he escaped in ____________."
+          },
+          {
+            "badge": "MASS UPRISING",
+            "stem": "Claiming to fetch ____________ statues, Manco raised roughly ____________ warriors against Spain."
+          }
+        ],
+        "watch_out": "Keep Manco Inca distinct from Atahuallpa — Manco was Huascar’s brother who escaped and led the 1536 revolt.",
+        "prose_hash": "c48d859416",
+        "prose_fp": "b1b6dda1",
+        "question_hash": "6987bc487e"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "190 trapped inside",
+            "bullet": "Only 190 Spaniards and 1,000 local allies faced heated stones setting Cuzco’s thatched roofs ablaze"
+          },
+          {
+            "hint": "Adapted Inca tactics",
+            "bullet": "Warriors used stolen horses, dug deep cavalry pits, seized Sacsayhuamán, and cut roads from coastal Lima"
+          },
+          {
+            "hint": "Almagro broke siege",
+            "bullet": "Desperate cavalry raids, loyal local allies, and Almagro’s returning army broke the siege in 1537 → Manco fled to Vilcabamba"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Real siege threat",
+            "bullet": "The Siege of Cuzco 1536–37 appeared as an exact Edexcel 2024 stimulus bullet"
+          },
+          {
+            "hint": "Resistance lived on",
+            "bullet": "Manco’s mountain state at Vilcabamba held out against Spain for decades"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "BURNING CITY",
+            "stem": "Manco’s fighters hurled ____________ stones onto roofs, trapping just ____________ Spaniards inside Cuzco."
+          },
+          {
+            "badge": "SMART ADAPTATION",
+            "stem": "Incas dug deep ____________ against cavalry, rode stolen ____________, and seized Sacsayhuamán."
+          },
+          {
+            "badge": "SIEGE BROKEN",
+            "stem": "When Diego de ____________’s army arrived in 1537, Manco retreated into jungles at ____________."
+          }
+        ],
+        "watch_out": "Remember WHY Cuzco held out — not just Spanish horses, but local Indigenous allies and Almagro’s return.",
+        "prose_hash": "23ef48a5c6",
+        "prose_fp": "782af5ce",
+        "question_hash": "c6c93a7185"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Lima founded 1535",
+            "bullet": "Spaniards built Lima on the Pacific coast as new capital → pulled power away from mountain Cuzco toward Panama"
+          },
+          {
+            "hint": "Encomienda devastation",
+            "bullet": "Disease, war, and harsh forced work in encomiendas cut Andean populations sharply"
+          },
+          {
+            "hint": "Spanish civil war",
+            "bullet": "Bitter over Toledo rewards, Almagro fought the Pizarros → Almagro executed 1538, Francisco Pizarro assassinated 1541"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Path to Viceroys",
+            "bullet": "Greedy conquerors killing each other convinced Charles I that Peru needed strict royal Viceroys"
+          },
+          {
+            "hint": "Coastal shift",
+            "bullet": "Silver and power now faced straight seaward toward ships heading for Panama and Spain"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "NEW CAPITAL",
+            "stem": "Founded in ____________, coastal ____________ shifted wealth away from mountain Cuzco."
+          },
+          {
+            "badge": "DEADLY JEALOUSY",
+            "stem": "Bitter over his smaller ____________ reward, Almagro clashed with the ____________ brothers."
+          },
+          {
+            "badge": "ROYAL LESSON",
+            "stem": "After Almagro’s execution and Pizarro’s ____________ in 1541, Spain needed strict royal ____________."
+          }
+        ],
+        "watch_out": "Do not assume conquest ended fighting — Spaniards fought each other right after defeating the Incas.",
+        "prose_hash": "2febc07bb4",
+        "prose_fp": "9aca43ae",
+        "question_hash": "3d25291300"
+      }
+    ],
+    "lesson_12": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Conquistadors too strong",
+            "bullet": "Private armies and vast estates alarmed Madrid → King Charles I appointed trusted nobles called Viceroys"
+          },
+          {
+            "hint": "Mendoza in New Spain",
+            "bullet": "Antonio de Mendoza became first Viceroy of New Spain in 1535 → governed Mexico calmly for fifteen years"
+          },
+          {
+            "hint": "Peru Viceroy & courts",
+            "bullet": "Blasco Núñez Vela reached Peru in 1542 alongside Audiencia judge courts → collected honest taxes for the Crown"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Crown reclaims empire",
+            "bullet": "Direct nobles and courts replaced wild conqueror rule across both Mexico and Peru"
+          },
+          {
+            "hint": "Sharp style contrast",
+            "bullet": "Calm Mendoza kept peace while rigid Núñez Vela sparked bloody rebellion"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "VICEROY ROLE",
+            "stem": "Trusted Spanish nobles called ____________ ruled Mexico and Peru directly in ____________’s name."
+          },
+          {
+            "badge": "MEXICO SUCCESS",
+            "stem": "Antonio de ____________ governed New Spain calmly for fifteen years starting in ____________."
+          },
+          {
+            "badge": "ROYAL COURTS",
+            "stem": "Judges inside ____________ checked governors’ power and collected royal ____________ honestly."
+          }
+        ],
+        "watch_out": "Always name which empire each Viceroy ran — Mendoza in Mexico and New Spain versus Núñez Vela in Peru.",
+        "prose_hash": "0e6b2673f2",
+        "prose_fp": "0180ea8c",
+        "question_hash": "4d13746232"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Theory vs reality",
+            "bullet": "In theory settlers protected villages and taught faith for tribute → land technically stayed village-owned"
+          },
+          {
+            "hint": "Cruel unpaid toil",
+            "bullet": "In reality encomenderos forced families into silver mines, sugar fields, and workshops with little rest"
+          },
+          {
+            "hint": "Steep collapse & outrage",
+            "bullet": "Overwork joined smallpox to drive severe decline → sparked bitter protest from Catholic friars"
+          }
+        ],
+        "context": [
+          {
+            "hint": "2019 & 2022 exam star",
+            "bullet": "Encomiendas powered Spain’s economy AND caused moral rebellion inside Spain’s court"
+          },
+          {
+            "hint": "Guaman Poma witness",
+            "bullet": "Andean writer Guaman Poma illustrated whip abuses to petition the distant King directly"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STATED THEORY",
+            "stem": "In theory, ____________ owed villages protection and Catholic ____________ in return for tribute."
+          },
+          {
+            "badge": "HARSH REALITY",
+            "stem": "In practice, families faced unpaid work inside silver ____________, sugar fields, and ____________."
+          },
+          {
+            "badge": "LAND RULE",
+            "stem": "Legally, the ____________ itself stayed under village ownership, not private ____________."
+          }
+        ],
+        "watch_out": "Never say an encomienda gave legal ownership of land — it granted tribute and labour from a named village.",
+        "prose_hash": "bb5e1ced72",
+        "prose_fp": "ae7523c4",
+        "question_hash": "8e46e208be"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Former estate holder",
+            "bullet": "Las Casas once held a Cuban encomienda → gave it up after witnessing Caonao and hearing Montesinos"
+          },
+          {
+            "hint": "Direct royal lobbying",
+            "bullet": "Becoming a Dominican friar, he crossed the Atlantic repeatedly to beg Charles I to stop cruelty"
+          },
+          {
+            "hint": "1542 explosive book",
+            "bullet": "Presented A Short Account of the Destruction of the Indies → argued Indigenous peoples were free subjects with equal souls"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Shocked Madrid court",
+            "bullet": "Vivid massacres in print forced royal ministers to draft sweeping legal reforms"
+          },
+          {
+            "hint": "Anti-Spain propaganda",
+            "bullet": "Rival kingdoms like England later reprinted his book to attack Spanish reputation"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CONVERSION MOMENT",
+            "stem": "Witnessing ____________ and hearing Montesinos pushed Las Casas to become a ____________ friar."
+          },
+          {
+            "badge": "ROYAL APPEAL",
+            "stem": "He crossed the Atlantic repeatedly to lobby King ____________ against colonial ____________."
+          },
+          {
+            "badge": "EQUAL SOULS",
+            "stem": "Las Casas argued Indigenous peoples were free ____________ of Spain with souls equal to ____________."
+          }
+        ],
+        "watch_out": "Show why Las Casas mattered politically — his personal credibility as an ex-encomendero made him hard to ignore.",
+        "prose_hash": "fc4b6e8ed8",
+        "prose_fp": "628e5f1d",
+        "question_hash": "767515dafe"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "No new slaves",
+            "bullet": "Issued in November 1542, Rule One banned making any new Indigenous slaves anywhere in Spain’s empire"
+          },
+          {
+            "hint": "No unpaid forced work",
+            "bullet": "Rule Two forbade officials forcing free Indigenous people to haul heavy loads or labour without pay"
+          },
+          {
+            "hint": "Ended inheritance",
+            "bullet": "Rule Three stopped passing encomiendas parent to child → villages returned to Spain’s Crown upon death"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Dual royal motive",
+            "bullet": "Protections helped workers while at the same time stripping power from rich conquistador families"
+          },
+          {
+            "hint": "Explosive backlash",
+            "bullet": "Ending inheritance threatened settler fortunes overnight → ignited Peru’s revolt"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "SLAVERY BAN",
+            "stem": "Issued in November ____________, the New Laws banned creating new Indigenous ____________."
+          },
+          {
+            "badge": "FREE LABOUR",
+            "stem": "Officials could no longer force free people to ____________ without pay or carry heavy ____________."
+          },
+          {
+            "badge": "INHERITANCE RULE",
+            "stem": "Stopping ____________ passing parent to child meant villages returned to the ____________."
+          }
+        ],
+        "watch_out": "Be precise: the New Laws banned NEW Indigenous slaves and ended inheritance — they did NOT outlaw African slavery.",
+        "prose_hash": "f9a6c65cb1",
+        "prose_fp": "73789a63",
+        "question_hash": "77be855670"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Mexico stayed calm",
+            "bullet": "Viceroy Mendoza wisely paused the inheritance rule and sent talks to Spain → avoided bloodshed"
+          },
+          {
+            "hint": "Peru killed its Viceroy",
+            "bullet": "Gonzalo Pizarro led furious encomenderos → killed and beheaded Viceroy Núñez Vela at Añaquito in 1546"
+          },
+          {
+            "hint": "Gasca & watered-down law",
+            "bullet": "Pedro de la Gasca crushed Gonzalo in 1548, yet Charles I had repealed the inheritance ban → weak distant enforcement"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Famous colonial quote",
+            "bullet": "“I obey the King’s law, yet I do not carry it out” summed up Atlantic delay"
+          },
+          {
+            "hint": "Partial victory only",
+            "bullet": "Thousands won freedom, yet settler power forced Spain to compromise"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CALM DIPLOMACY",
+            "stem": "In Mexico, Viceroy ____________ paused the harshest rule to prevent ____________ war."
+          },
+          {
+            "badge": "PERU REBELLION",
+            "stem": "Francisco’s brother ____________ Pizarro led settlers who killed Viceroy Núñez Vela in ____________."
+          },
+          {
+            "badge": "MIXED OUTCOME",
+            "stem": "Pedro de la ____________ crushed Gonzalo in 1548, yet Charles repealed the ____________ ban."
+          }
+        ],
+        "watch_out": "Do not confuse Gonzalo Pizarro, the 1544–48 settler rebel, with Francisco Pizarro, assassinated in 1541.",
+        "prose_hash": "fec5c1f676",
+        "prose_fp": "17e9006a",
+        "question_hash": "1ddbffa3f5"
+      }
+    ],
+    "lesson_13": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Cerro Rico found 1545",
+            "bullet": "Andean prospector Diego Gualpa uncovered huge silver seams inside Cerro Rico at Potosí in modern Bolivia"
+          },
+          {
+            "hint": "Extreme high altitude",
+            "bullet": "At 4,000+ metres above sea level, freezing winds could not stop miners rushing to the richest silver ever found"
+          },
+          {
+            "hint": "100,000+ boomtown",
+            "bullet": "Silver replaced gold legends → Potosí grew bigger than London or Seville inside a decade"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Global silver wave",
+            "bullet": "Potosí silver paid European armies and traded worldwide as far as Ming China"
+          },
+          {
+            "hint": "Bolivia not Mexico",
+            "bullet": "Upper Peru is modern Bolivia — always pair separately with Mexican silver at Zacatecas"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "RICH MOUNTAIN",
+            "stem": "In 1545, Andean prospector Diego ____________ found silver inside Cerro ____________ in Bolivia."
+          },
+          {
+            "badge": "SILVER ENGINE",
+            "stem": "Gold built early legends, yet ____________ from Potosí paid for Spain’s ____________."
+          },
+          {
+            "badge": "ICY BOOMTOWN",
+            "stem": "Potosí swelled past ____________ people, growing larger than London or ____________."
+          }
+        ],
+        "watch_out": "Potosí sits in Upper Peru, modern Bolivia, NOT Mexico — examiners test that distinction directly.",
+        "prose_hash": "e86830e16f",
+        "prose_fp": "97f87fa5",
+        "question_hash": "81d8f56f42"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Zacatecas 1546 strike",
+            "bullet": "One year after Potosí, Spanish prospectors opened rich silver veins at Zacatecas in northern Mexico"
+          },
+          {
+            "hint": "Frontier towns grew",
+            "bullet": "Guarded wagon roads, mints, ranches, and grain farms spread northward to feed booming mining towns"
+          },
+          {
+            "hint": "Royal fifth tax",
+            "bullet": "Spain’s quinto real took twenty per cent of every stamped bar → steadily funded Madrid’s global power"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Twin silver pillars",
+            "bullet": "Combining Potosí and Zacatecas multiplied Spain’s steady income far beyond early Caribbean gold"
+          },
+          {
+            "hint": "Northern expansion",
+            "bullet": "Silver pushed permanent Spanish settlement far beyond old Aztec valley heartlands"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "MEXICAN STRIKE",
+            "stem": "In ____________, rich silver opened at ____________ far north of Mexico City."
+          },
+          {
+            "badge": "SUPPLY NETWORK",
+            "stem": "Settlers built guarded wagon ____________, stone mints, and cattle ____________ to feed miners."
+          },
+          {
+            "badge": "ROYAL FIFTH",
+            "stem": "Spain’s ____________ real collected twenty per cent of every bar straight for ____________."
+          }
+        ],
+        "watch_out": "Always mention BOTH Bolivia at Potosí in 1545 AND Mexico at Zacatecas in 1546 on silver questions.",
+        "prose_hash": "ea499f540d",
+        "prose_fp": "41f32e3a",
+        "question_hash": "61939da6a0"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Twisted Inca mit’a",
+            "bullet": "Spain turned the old Inca mit’a into brutal forced mining → villages sent men down freezing dark shafts"
+          },
+          {
+            "hint": "Collapse and dust",
+            "bullet": "Slick ladders, collapsing tunnels, and choking rock dust wrecked lungs and killed thousands of workers"
+          },
+          {
+            "hint": "Poisonous mercury",
+            "bullet": "Crushed ore mixed with liquid mercury in courtyards released toxic fumes → Spaniards called Potosí mouth of hell"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Human toll of silver",
+            "bullet": "Silver mining’s human toll gives an instant second consequence alongside Spain’s wealth"
+          },
+          {
+            "hint": "How mit’a shifted",
+            "bullet": "Pre-1532 Inca mit’a built community roads; Spanish mit’a sent men into deadly private mines"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "FORCED ROTATION",
+            "stem": "Authorities twisted the Inca ____________ system to force ____________ villagers underground."
+          },
+          {
+            "badge": "DEADLY SHAFTS",
+            "stem": "Choking dust, slick ladders, and ____________ tunnels killed thousands hauling heavy ____________."
+          },
+          {
+            "badge": "MERCURY FUMES",
+            "stem": "Mixing crushed ore with liquid ____________ poisoned workers in the “mouth of ____________.”"
+          }
+        ],
+        "watch_out": "Explain HOW Spain twisted the Inca mit’a rather than implying Incas had always run deadly silver mines.",
+        "prose_hash": "6f94d0c9a8",
+        "prose_fp": "5f4c3b12",
+        "question_hash": "ec969e9ef9"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Peace city 1548",
+            "bullet": "After Gasca crushed Gonzalo Pizarro, commander Alonso de Mendoza founded La Paz in October 1548"
+          },
+          {
+            "hint": "Our Lady of Peace",
+            "bullet": "Named explicitly to celebrate ending Spanish civil war and anchoring loyal Crown rule in Upper Peru"
+          },
+          {
+            "hint": "Sheltered canyon",
+            "bullet": "Fresh river water, crops, and milder air beat Potosí’s icy peak → ideal site for royal courts and inns"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Law replaces rebels",
+            "bullet": "Founding a loyal city sealed political victory after four chaotic years of settler rebellion"
+          },
+          {
+            "hint": "Geography solved living",
+            "bullet": "High altitude made Potosí harsh for officials — La Paz offered year-round comfort nearby"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "FOUNDER & DATE",
+            "stem": "Royal commander Alonso de ____________ founded La Paz in ____________ 1548."
+          },
+          {
+            "badge": "PEACE SYMBOL",
+            "stem": "Named Our Lady of ____________, it celebrated ending Spanish ____________ war in Peru."
+          },
+          {
+            "badge": "VALLEY SITE",
+            "stem": "A sheltered ____________ with fresh water and milder air made governing Upper Peru possible."
+          }
+        ],
+        "watch_out": "Link La Paz to BOTH ending Spanish civil war AND its warmer valley site — not just silver alone.",
+        "prose_hash": "2015397545",
+        "prose_fp": "155b2386",
+        "question_hash": "2c970d40a0"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Guarded llama trains",
+            "bullet": "Sitting between Potosí and the Pacific, La Paz protected thousands of llamas hauling stamped silver bars"
+          },
+          {
+            "hint": "Multi-hub chain",
+            "bullet": "Silver sailed to Lima and Panama, crossed the jungle mule trail, and boarded armed galleons for Seville"
+          },
+          {
+            "hint": "Global empire built",
+            "bullet": "By 1550 Potosí, Zacatecas, and La Paz hardened Spain’s frontier into Earth’s wealthiest silver empire"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Every link connected",
+            "bullet": "Connects Lesson 9 Panama directly to Lesson 14 Seville House of Trade convoys"
+          },
+          {
+            "hint": "Fragile long route",
+            "bullet": "Every step from Andes to Atlantic attracted storms, smugglers, and foreign pirates"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "LLAMA CORRIDOR",
+            "stem": "La Paz guarded trains of ____________ hauling silver bars from ____________ toward the coast."
+          },
+          {
+            "badge": "OCEAN ROUTE",
+            "stem": "Silver sailed up to ____________ and Panama before armed galleons headed for ____________."
+          },
+          {
+            "badge": "BY 1550",
+            "stem": "Mines and corridors turned Spain’s frontier into a global ____________ empire."
+          }
+        ],
+        "watch_out": "Trace the full corridor accurately: Potosí → La Paz → Lima → Panama → Seville.",
+        "prose_hash": "7d98b1c489",
+        "prose_fp": "aeb68781",
+        "question_hash": "06df240879"
+      }
+    ],
+    "lesson_14": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Inflation Price Revolution",
+            "bullet": "Floods of coins chased the same bread, wool, and tools → prices doubled and tripled across Spain"
+          },
+          {
+            "hint": "Foreign goods bought",
+            "bullet": "Rich Spaniards bought cloth, ships, and luxuries from England, France, and Holland instead of local crafts"
+          },
+          {
+            "hint": "Shrinking home industry",
+            "bullet": "Spanish workshops shrank, workers struggled to buy bread, and silver slipped straight to rival kingdoms"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Paradox of wealth",
+            "bullet": "Looking richest on paper masked weak home factories and painful everyday poverty"
+          },
+          {
+            "hint": "Rivals grew stronger",
+            "bullet": "English and Dutch makers grew wealthy selling finished goods to silver-rich Spain"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PRICE REVOLUTION",
+            "stem": "Floods of coins doubled and tripled ____________ in an inflation crisis called the Price ____________."
+          },
+          {
+            "badge": "LOST FACTORIES",
+            "stem": "Buying cloth and ships from ____________, France, and Holland left Spanish ____________ shrinking."
+          },
+          {
+            "badge": "ORDINARY IMPACT",
+            "stem": "High food prices meant ordinary Spanish workers struggled to afford ____________."
+          }
+        ],
+        "watch_out": "Always explain both sides of American silver — huge prestige yet damaging home inflation and weak industry.",
+        "prose_hash": "2332de2ae8",
+        "prose_fp": "4595112c",
+        "question_hash": "22da0c0c20"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Charles ruled half Europe",
+            "bullet": "As Holy Roman Emperor Charles V, he governed Spain, the Netherlands, parts of Italy, and German lands"
+          },
+          {
+            "hint": "Constant costly wars",
+            "bullet": "Fighting France, Ottoman Turks, and Protestant princes swallowed massive sums every single year"
+          },
+          {
+            "hint": "Deep debt by 1555",
+            "bullet": "Treasure fleets guaranteed German and Italian bank loans, yet wars spent silver faster than miners dug it"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Target for pirates",
+            "bullet": "Foreign enemies grew desperate to raid floating treasure fleets feeding Spain’s armies"
+          },
+          {
+            "hint": "Not kept inside Spain",
+            "bullet": "Most silver flowed directly from Seville ports straight out to battlefields and bankers"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DUAL CROWN",
+            "stem": "King Charles I also ruled Europe’s Netherlands, Italy, and Germany as Emperor ____________."
+          },
+          {
+            "badge": "THREE ENEMIES",
+            "stem": "Constant wars against France, ____________ Turks, and Protestant princes drained American ____________."
+          },
+          {
+            "badge": "BANKER DEBT",
+            "stem": "By ____________, Spain stood deeply in debt despite treasure guaranteeing foreign bank ____________."
+          }
+        ],
+        "watch_out": "Keep King Charles I of Spain and Emperor Charles V clear — they are the exact same ruler.",
+        "prose_hash": "b36a958544",
+        "prose_fp": "45c8521c",
+        "question_hash": "11f39709ef"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Asiento slave licences",
+            "bullet": "As Indigenous numbers crashed, Spain sold asiento licences to ship tens of thousands of enslaved Africans across"
+          },
+          {
+            "hint": "Merchant profit vs harm",
+            "bullet": "Seville merchants grew rich running sugar and mine labour while human suffering multiplied brutally"
+          },
+          {
+            "hint": "New crops reshaped Europe",
+            "bullet": "Potatoes, maize, tomatoes, cocoa, tobacco, and cochineal red dye transformed European diets and courts"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Two-way exchange",
+            "bullet": "American crops slowly prevented European famines while Old World disease devastated the Americas"
+          },
+          {
+            "hint": "Transatlantic boom",
+            "bullet": "Ports expanded massively handling sugar, hides, dyes, and forced human trade"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "SLAVE LICENCES",
+            "stem": "Selling ____________ licences shipped tens of thousands of enslaved ____________ to farms and mines."
+          },
+          {
+            "badge": "DIET CHANGE",
+            "stem": "Ships brought ____________, maize, tomatoes, cocoa, and ____________ red dye into Europe."
+          },
+          {
+            "badge": "PORT BOOM",
+            "stem": "Seville merchants grew rich even while human ____________ multiplied across the Atlantic."
+          }
+        ],
+        "watch_out": "Remember the spec pairs slave trade AND American goods together — give concrete crops like potatoes and cochineal.",
+        "prose_hash": "8483de646f",
+        "prose_fp": "5b7dd28e",
+        "question_hash": "119464a6b8"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Seville 1503 monopoly",
+            "bullet": "The House of Trade managed all American shipping, pilot training, secret sea charts, and emigrant logs"
+          },
+          {
+            "hint": "Collected royal fifth",
+            "bullet": "Inspecting every vessel entering Seville let Crown officials tax twenty per cent of every gold and silver cargo"
+          },
+          {
+            "hint": "Flota convoys vs pirates",
+            "bullet": "Armed convoy fleets fought off pirates, yet forcing trade through one port slowed supplies and tempted smugglers"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Economic control arm",
+            "bullet": "Focused strictly on shipping, navigation, taxes, and trade — not writing colonial laws"
+          },
+          {
+            "hint": "Bottleneck flaw",
+            "bullet": "Slow single-port control drove colonials to buy illegal smuggled English and French goods"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "SEVILLE HUB",
+            "stem": "Opened in 1503, the House of ____________ kept secret charts, trained ____________, and logged migrants."
+          },
+          {
+            "badge": "ROYAL TAX",
+            "stem": "Officials inspected every ship inside Seville to collect the king’s ____________ tax."
+          },
+          {
+            "badge": "ARMED FLEETS",
+            "stem": "Sailing in armed ____________ convoys blocked pirates, yet high prices tempted ____________."
+          }
+        ],
+        "watch_out": "Never mix up the House of Trade for shipping and taxes from 1503 with the Council of the Indies for laws and judges from 1524.",
+        "prose_hash": "c600a7b0d2",
+        "prose_fp": "9843d326",
+        "question_hash": "8f132cb167"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Council created 1524",
+            "bullet": "Drafted imperial laws like the New Laws, appointed Viceroys, and judged colonial legal appeals from Spain"
+          },
+          {
+            "hint": "Inspectors and audits",
+            "bullet": "Sent visitadores to check colonies and ran residencia reviews examining every governor at term’s end"
+          },
+          {
+            "hint": "Slow wooden ships",
+            "bullet": "Months-long Atlantic crossings capped Madrid’s speed — ending 1492–1555 as a proud yet envied global empire"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Twin pillar finish",
+            "bullet": "Worked beside Seville’s House of Trade to hold Caribbean, Mexico, Peru, and Pacific claims together"
+          },
+          {
+            "hint": "Course closing arc",
+            "bullet": "Sixty-three years from Granada to Potosí reshaped four continents and provoked Europe’s rivals"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "LAWMAKERS",
+            "stem": "Created formally in 1524, the Council of the ____________ drafted laws and chose ____________."
+          },
+          {
+            "badge": "GOVERNOR CHECKS",
+            "stem": "Royal inspectors called ____________ and strict ____________ audits checked colonial corruption."
+          },
+          {
+            "badge": "OCEAN LIMIT",
+            "stem": "Crossing the Atlantic by wooden ____________ delayed orders for months, limiting fast royal ____________."
+          }
+        ],
+        "watch_out": "State both what the Council checked — visitadores and residencia audits — and why Atlantic distance still slowed it.",
+        "prose_hash": "e2da1d7958",
+        "prose_fp": "7a6c7dc8",
+        "question_hash": "47243a1521"
+      }
+    ]
+  }
+}

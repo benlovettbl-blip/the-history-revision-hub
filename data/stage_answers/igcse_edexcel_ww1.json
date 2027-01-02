@@ -1885,29 +1885,29 @@
         ],
         "context": [
           {
-            "hint": "Calculated risk against USA",
-            "bullet": "German admirals promised to starve Britain in six months → gambled US armies would arrive too late"
+            "hint": "Russian supply bottleneck",
+            "bullet": "Turkey closed the Dardanelles strait after joining Germany → cut off Britain and France’s shortest sea route to Russia"
           },
           {
-            "hint": "Rationing and farming drive",
-            "bullet": "Britain ploughed extra grassland, imported tractors, and imposed strict 1918 rationing → prevented domestic hunger panic during peak U-boat attacks"
+            "hint": "Eastern vs Western debate",
+            "bullet": "Easterners like Churchill argued defeating an Ottoman ally would unlock Austria-Hungary → Westerners insisted Germany had to be beaten in France"
           }
         ],
         "stems": [
           {
-            "badge": "FEBRUARY GAMBLE",
-            "stem": "Hoping to defeat Britain through ____________ before ____________ armies could arrive, Germany resumed ____________ in February 1917."
+            "badge": "STRATEGIC GAMBLE",
+            "stem": "To bypass Western Front deadlock, ____________ launched the 1915 ____________ to force the narrow ____________ strait and supply ____________."
           },
           {
-            "badge": "SINKING WITHOUT WARNING",
-            "stem": "Targeting every ____________ or ____________ ship around Britain pushed monthly sinkings past ____________ tons by April."
+            "badge": "NAVAL SETBACK",
+            "stem": "In March 1915, hidden ____________ and cliffside forts sank three ____________, forcing planners to switch to a ____________."
           },
           {
-            "badge": "BRINK OF STARVATION",
-            "stem": "With barely ____________ of grain left in store, only adopting the escorted ____________ saved Britain from disaster."
+            "badge": "ANZAC COVE",
+            "stem": "On 25 April 1915, Allied and ____________ troops stormed steep beaches at ____________, pinned beneath towering ____________ ridges."
           }
         ],
-        "watch_out": "Germany restarted unrestricted submarine warfare knowing it risked angering America—admirals gambled they could force British surrender before US troops reached France.",
+        "watch_out": "Gallipoli began as a naval attempt to force the Dardanelles in March 1915—the land invasion followed only after sea mines sank three Allied battleships.",
         "prose_hash": "a75e38e6ed",
         "prose_fp": "3a847385",
         "question_hash": "6c31ac3a29"
@@ -1930,29 +1930,29 @@
         ],
         "context": [
           {
-            "hint": "Convoy search maths",
-            "bullet": "Grouping ships cut the number of lone dots at sea → made ocean targets far harder for U-boats to spot"
+            "hint": "Anzac national identity",
+            "bullet": "Heavy losses forged enduring pride and remembrance across Australia and New Zealand → marked every year on Anzac Day, 25 April"
           },
           {
-            "hint": "Hydrophones and Q-ships",
-            "bullet": "Underwater listening hydrophones, aircraft patrols, and disguised Q-ships reinforced destroyers → turned submerged attacks increasingly suicidal for German crews"
+            "hint": "Mustafa Kemal’s rise",
+            "bullet": "His decisive defence at Gallipoli turned Mustafa Kemal into a national hero → later founded the modern Turkish Republic as Atatürk"
           }
         ],
         "stems": [
           {
-            "badge": "POLICY BREAKTHROUGH",
-            "stem": "Backed by Prime Minister ____________, admirals launched the ____________ in May 1917, ending vulnerable solo merchant crossings."
+            "badge": "OTTOMAN DEFENCE",
+            "stem": "Commander ____________ rallied Ottoman troops along the steep cliffs, ordering soldiers not to ____________ a single step."
           },
           {
-            "badge": "ESCORT PROTECTION",
-            "stem": "Groups of ____________ or more merchant ships sailed guarded by fast ____________, ____________, and scouting ____________."
+            "badge": "SUVLA DEADLOCK",
+            "stem": "Fresh landings at ____________ in August 1915 stalled through hesitant leadership, ____________, swarming flies, and outbreaks of ____________."
           },
           {
-            "badge": "DECISIVE OUTCOME",
-            "stem": "Allied losses plunged as U-boat sinkings rose, safely carrying vital supplies and ____________ American soldiers to France."
+            "badge": "WINTER EVACUATION",
+            "stem": "As winter storms lashed dugouts, British commanders completed a skilful ____________ by ____________ after over ____________ Allied casualties."
           }
         ],
-        "watch_out": "Convoys did more than shoot back—tightly escorted groups made ships far harder for U-boats to locate across the ocean.",
+        "watch_out": "Do not confuse Gallipoli’s overall failure with its ending—the silent January 1916 evacuation succeeded with very few casualties compared to the landings.",
         "prose_hash": "d72537d823",
         "prose_fp": "b2e507ad",
         "question_hash": "e5dda7e4ba"

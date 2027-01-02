@@ -582,13 +582,21 @@ function processUnit(unitId, { auditOnly = false, scaffoldMissing = false, force
     }
   }
 
-  if (!auditOnly && updatedCount > 0) {
-    const serialized = `${JSON.stringify(bank, null, 2)}\n`;
-    fs.mkdirSync(STAGE_ANSWERS_DIR, { recursive: true });
-    fs.writeFileSync(ansPath, serialized, 'utf8');
-    const dataMirrorPath = path.join(ROOT_DIR, 'data', 'stage_answers', `${unitId}.json`);
-    if (fs.existsSync(dataMirrorPath)) {
+  if (!auditOnly) {
+    const dataMirrorDir = path.join(ROOT_DIR, 'data', 'stage_answers');
+    const dataMirrorPath = path.join(dataMirrorDir, `${unitId}.json`);
+    if (updatedCount > 0) {
+      const serialized = `${JSON.stringify(bank, null, 2)}\n`;
+      fs.mkdirSync(STAGE_ANSWERS_DIR, { recursive: true });
+      fs.writeFileSync(ansPath, serialized, 'utf8');
+      fs.mkdirSync(dataMirrorDir, { recursive: true });
       fs.writeFileSync(dataMirrorPath, serialized, 'utf8');
+    } else if (fs.existsSync(ansPath)) {
+      const pubBuf = fs.readFileSync(ansPath);
+      if (!fs.existsSync(dataMirrorPath) || !pubBuf.equals(fs.readFileSync(dataMirrorPath))) {
+        fs.mkdirSync(dataMirrorDir, { recursive: true });
+        fs.writeFileSync(dataMirrorPath, pubBuf);
+      }
     }
   }
 

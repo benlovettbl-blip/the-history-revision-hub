@@ -1,0 +1,2730 @@
+{
+  "unit_id": "ocr_alexander",
+  "plain_english_verified": true,
+  "lessons": {
+    "lesson_1_1": [
+      {
+        "stage": 1,
+        "prose_hash": "833200f546",
+        "prose_fp": "95ad26b8",
+        "question_hash": "ea755a381a",
+        "passage": [
+          {
+            "hint": "Stronger Macedonian kingdom",
+            "bullet": "Philip II built an eighteen-foot sarissa army with Pangaeum gold → turned Macedon into a major power"
+          },
+          {
+            "hint": "Epirus border marriage",
+            "bullet": "Philip married Molossian princess Olympias around 357 BC → sealed a western border alliance with Epirus"
+          },
+          {
+            "hint": "Seven royal wives",
+            "bullet": "Macedon had seven queens and no eldest-son rule → Olympias fought fiercely to protect Alexander's claim"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Greek city contrast",
+            "bullet": "Unlike Athenian citizens with one wife → Macedonian kings married several queens to bind rival borderlands"
+          },
+          {
+            "hint": "Constant court danger",
+            "bullet": "Every queen's survival depended on her son ruling next → Pella stayed full of deadly court plots"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "WESTERN ALLIANCE",
+            "stem": "Around 357 BC, Philip II sealed an alliance with ____________ by marrying the Molossian princess ____________."
+          },
+          {
+            "badge": "ARMY AND GOLD",
+            "stem": "Philip II strengthened Macedon using eighteen-foot ____________ pikes and wealth from Mount ____________ gold mines."
+          },
+          {
+            "badge": "SEVEN QUEENS",
+            "stem": "Because Macedonian kings had ____________ wives and no fixed rule for the ____________ son, queens rivalled each other."
+          }
+        ],
+        "watch_out": "Olympias was a Greek-speaking Molossian princess from Epirus, not a Persian, yet pure Macedonian nobles still treated her as an outsider."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "5d80877bf8",
+        "prose_fp": "7a94b5c7",
+        "question_hash": "1a3f552baf",
+        "passage": [
+          {
+            "hint": "Famous warrior ancestors",
+            "bullet": "Olympias claimed descent from Trojan hero Achilles while Philip claimed Heracles → gave Alexander huge role models"
+          },
+          {
+            "hint": "Wild snake dances",
+            "bullet": "Olympias led ecstatic Dionysian dances with tame serpents → awed and unsettled Macedonian men at court"
+          },
+          {
+            "hint": "Strange birth omens",
+            "bullet": "Thunderbolt dreams and a giant serpent in Plutarch → sparked rumours that Zeus Ammon fathered Alexander"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Triple birth-day omens",
+            "bullet": "Ephesus' Temple of Artemis burned as Philip won at Olympia → seers predicted a glorious royal baby"
+          },
+          {
+            "hint": "Later moral biography",
+            "bullet": "Plutarch wrote four centuries after Alexander died → recorded birth legends that grew around his later fame"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "HEROIC ANCESTORS",
+            "stem": "Olympias taught young Alexander he descended from ____________ while his father Philip claimed ____________."
+          },
+          {
+            "badge": "SNAKE RITES",
+            "stem": "Deeply religious Olympias led wild ____________ dances with tame ____________ coiled around ivy baskets."
+          },
+          {
+            "badge": "BIRTH OMENS",
+            "stem": "Dreams of a thunderbolt and a giant serpent sparked whispers that ____________ was Alexander's real ____________."
+          }
+        ],
+        "watch_out": "Plutarch wrote over four hundred years later, so treat the thunderbolt and lion dreams as famous legends rather than eyewitness records."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "de47e2cfcc",
+        "prose_fp": "8290726c",
+        "question_hash": "bfb5768767",
+        "passage": [
+          {
+            "hint": "Fear of missed glory",
+            "bullet": "Alexander groaned that Philip's victories would leave nothing great → showed his hunger for glory over wealth"
+          },
+          {
+            "hint": "Spotting the shadow",
+            "bullet": "Seeing wild Bucephalas feared his own moving shadow → Alexander turned the horse toward the sun"
+          },
+          {
+            "hint": "Philip's proud tears",
+            "bullet": "Weeping Philip told Alexander Macedonia was too small → showed deep pride alongside fierce father-son rivalry"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Thirteen-talent price tag",
+            "bullet": "Bucephalas cost thirteen talents, a huge fortune → showed Alexander's boldness in betting the full sum"
+          },
+          {
+            "hint": "Lifelong warhorse partner",
+            "bullet": "Bucephalas carried Alexander across Asia to India until 326 BC → became a symbol of his kingship"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "WILD STALLION",
+            "stem": "Philonicus of Thessaly offered the wild warhorse ____________ for sale at ____________ talents."
+          },
+          {
+            "badge": "CALMING THE HORSE",
+            "stem": "Spotting that the horse feared its own ____________, Alexander turned Bucephalas toward the ____________."
+          },
+          {
+            "badge": "FATHER'S PRIDE",
+            "stem": "Watching his son ride back, a weeping ____________ declared that ____________ was too small for him."
+          }
+        ],
+        "watch_out": "Do not claim Alexander and Philip hated each other all through childhood—Plutarch shows deep pride alongside fierce rivalry for glory."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "f8e8e7a5c3",
+        "prose_fp": "4ced1073",
+        "question_hash": "d33ce69db3",
+        "passage": [
+          {
+            "hint": "Aristotle and early command",
+            "bullet": "Aristotle taught Alexander at Mieza before Chaeronea in 338 BC → proved his skill as teen commander"
+          },
+          {
+            "hint": "Attalus' wedding insult",
+            "bullet": "Attalus prayed for a legitimate heir at Philip's 337 BC wedding → branded Alexander a half-foreign bastard"
+          },
+          {
+            "hint": "Sword, stumble, and exile",
+            "bullet": "Alexander hurled his cup and mocked tripping Philip → fled with Olympias to Epirus and Illyria"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Love of Homer's Iliad",
+            "bullet": "Alexander kept Aristotle's copy of the Iliad under his pillow → shaped his lifelong Achilles hero worship"
+          },
+          {
+            "hint": "Pure Macedonian threat",
+            "bullet": "Cleopatra Eurydice came from a top Macedonian noble family → any son she bore threatened Alexander's throne"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "MIEZA AND CHAERONEA",
+            "stem": "Taught by the philosopher ____________ at Mieza, eighteen-year-old Alexander led the winning cavalry charge at ____________."
+          },
+          {
+            "badge": "WEDDING INSULT",
+            "stem": "At Philip's 337 BC feast with ____________, General ____________ angered Alexander by praying for a legitimate heir."
+          },
+          {
+            "badge": "FLIGHT INTO EXILE",
+            "stem": "After drunken Philip tripped with his drawn sword, Alexander fled to ____________ and ____________."
+          }
+        ],
+        "watch_out": "Do not confuse Cleopatra Eurydice, Philip II's Macedonian bride in 337 BC, with Queen Cleopatra VII of Egypt three centuries later."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "160b60e210",
+        "prose_fp": "94879d81",
+        "question_hash": "df0b69e163",
+        "passage": [
+          {
+            "hint": "Fragile family peace",
+            "bullet": "Demaratus brought Alexander home, yet the Pixodarus marriage offer → showed father-son trust stayed broken"
+          },
+          {
+            "hint": "Murder at Aegae",
+            "bullet": "Bodyguard Pausanias stabbed unarmed Philip inside Aegae's theatre in 336 BC → threw Macedon into sudden crisis"
+          },
+          {
+            "hint": "Army backs Alexander",
+            "bullet": "Lysimachus’ silver tetradrachm showed Alexander with ram’s horns and Athena holding Victory → claimed divine favour after death"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Army assembly power",
+            "bullet": "Macedonian kings needed the armed assembly's loud acclaim → Antipater's quick backing blocked rival princes"
+          },
+          {
+            "hint": "Later coin propaganda",
+            "bullet": "Lysimachus' silver tetradrachm later showed Alexander with ram's horns → linked his rule to Zeus Ammon"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "FRAGILE RETURN",
+            "stem": "An old family friend ____________ brought Alexander back from exile, though the secret ____________ marriage offer broke trust."
+          },
+          {
+            "badge": "AEGAE MURDER",
+            "stem": "Walking unarmed into Aegae's theatre in October ____________, King Philip was stabbed by bodyguard ____________."
+          },
+          {
+            "badge": "NEW KING",
+            "stem": "Senior veteran Macedonian general ____________ presented twenty-year-old Alexander to the ____________, who quickly hailed him king."
+          }
+        ],
+        "watch_out": "Do not jump straight to Persian battles without explaining how Antipater and the army secured Alexander's crown at Aegae."
+      }
+    ],
+    "lesson_1_2": [
+      {
+        "stage": 1,
+        "prose_hash": "c971aaae75",
+        "prose_fp": "36f2f6a5",
+        "question_hash": "6df04a3d43",
+        "passage": [
+          {
+            "hint": "Walking without guards",
+            "bullet": "Philip paraded his gilded statue beside twelve gods → sent his bodyguards back to show Greek trust"
+          },
+          {
+            "hint": "Pausanias' hidden grudge",
+            "bullet": "General Attalus had abused Pausanias at a banquet → Philip shielded and promoted Attalus instead of punishing him"
+          },
+          {
+            "hint": "Dagger in the theatre",
+            "bullet": "Pausanias stabbed Philip through the ribs with a Celtic dagger → tripped on a vine root fleeing"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Gilded statue pride",
+            "bullet": "Placing his own statue alongside the twelve Olympian gods → sparked criticism that Philip acted like a god"
+          },
+          {
+            "hint": "Advance force in Asia",
+            "bullet": "Attalus already held a top command in Asia Minor → made Philip unwilling to punish his new uncle-in-law"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TWELVE GODS",
+            "stem": "Before Greek envoys at Aegae, Philip paraded his gilded ____________ beside the twelve ____________ gods."
+          },
+          {
+            "badge": "UNPUNISHED ABUSE",
+            "stem": "Pausanias hated King Philip for promoting General ____________ instead of punishing him after a drunken ____________."
+          },
+          {
+            "badge": "THEATRE STABBING",
+            "stem": "Waiting by the entrance, Pausanias killed Philip with a hidden ____________ before tripping on a ____________."
+          }
+        ],
+        "watch_out": "Pausanias did not escape to tell his story—pursuing guards speared him dead on the spot, leaving motives uncertain."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "8641081fcc",
+        "prose_fp": "07d04914",
+        "question_hash": "4faf137195",
+        "passage": [
+          {
+            "hint": "Diodorus' lone-killer view",
+            "bullet": "Diodorus Siculus argued Pausanias acted alone in personal fury → because Philip protected Attalus from justice"
+          },
+          {
+            "hint": "Plutarch's court suspicions",
+            "bullet": "Plutarch noted rumours against Olympias and Alexander → both feared Cleopatra Eurydice bearing a rival son"
+          },
+          {
+            "hint": "Blaming Persian gold",
+            "bullet": "Rumours claimed Alexander quoted revenge lines → later Alexander blamed Persian gold to justify invading Asia"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Dead killer's silence",
+            "bullet": "Guards speared Pausanias before anyone could question him → left ancient writers free to guess his backers"
+          },
+          {
+            "hint": "Useful war excuse",
+            "bullet": "Accusing Persia of funding Philip's murder → gave Alexander a fresh moral reason to launch his invasion"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "LONE GRUDGE",
+            "stem": "Writing years later, historian ____________ argued Pausanias struck alone because Philip shielded Attalus, uncle of ____________."
+          },
+          {
+            "badge": "PALACE SUSPICIONS",
+            "stem": "Much later, Greek biographer ____________ recorded dark rumours that ____________ urged Pausanias on while Alexander quoted verse."
+          },
+          {
+            "badge": "PERSIAN BLAME",
+            "stem": "To win support for invading Asia, Alexander later claimed that ____________ had paid for the murder."
+          }
+        ],
+        "watch_out": "Always separate Diodorus' lone-grudge view from Plutarch's palace conspiracy rumours—no ancient source proves who ordered the murder."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "6802da8581",
+        "prose_fp": "c6dbf77b",
+        "question_hash": "1924b8e310",
+        "passage": [
+          {
+            "hint": "Swift royal purge",
+            "bullet": "Backed by Antipater, twenty-year-old Alexander took the crown → executed rival princes and killed Attalus in Asia"
+          },
+          {
+            "hint": "League of Corinth",
+            "bullet": "Alexander marched south at speed → forced the League of Corinth to confirm him as supreme commander"
+          },
+          {
+            "hint": "Destruction of Thebes",
+            "bullet": "When Thebes revolted in 335 BC → Alexander stormed the city, enslaved thirty thousand people, and flattened it"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Northern Danube campaign",
+            "bullet": "Crushing Thracians and Illyrians near the Danube first → proved Macedonia's northern border was safe before marching east"
+          },
+          {
+            "hint": "Warning to Greece",
+            "bullet": "Making a brutal example of Thebes → terrified Athens and other Greek cities into staying quiet"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "SECURING POWER",
+            "stem": "Within hours of Philip's death, general ____________ presented Alexander to the army assembly before ____________ was killed."
+          },
+          {
+            "badge": "GREEK COMMAND",
+            "stem": "Marching rapidly south, Alexander forced the ____________ to confirm him as ____________ commander against Persia."
+          },
+          {
+            "badge": "THEBES DESTROYED",
+            "stem": "Racing back from the ____________ in two weeks, Alexander stormed rebellious ____________ and enslaved thirty thousand citizens."
+          }
+        ],
+        "watch_out": "Alexander did not only crush Thebes by luck—his two-week forced march from the Danube caught the rebels completely off guard."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "4f1bffc7af",
+        "prose_fp": "fdfce9c9",
+        "question_hash": "085f6d1a74",
+        "passage": [
+          {
+            "hint": "Sacred Greek revenge",
+            "bullet": "Alexander led a League of Corinth crusade → promised to avenge Xerxes burning Greek temples in 480 BC"
+          },
+          {
+            "hint": "Empty royal treasury",
+            "bullet": "Philip's wars left Macedon deeply in debt → Persian treasure was urgently needed to pay the army"
+          },
+          {
+            "hint": "Personal Homeric glory",
+            "bullet": "Young Alexander burned to outdo his father → winning Asian glory also kept proud generals loyal"
+          }
+        ],
+        "context": [
+          {
+            "hint": "War already begun",
+            "bullet": "Philip's general Parmenio already held a bridgehead in Asia Minor → Alexander inherited an active Persian war"
+          },
+          {
+            "hint": "Cost of standing down",
+            "bullet": "Disbanding Philip's huge paid army risked mutiny and poverty → keeping troops marching east paid for itself"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TEMPLE REVENGE",
+            "stem": "Alexander framed the invasion as a League of Corinth crusade to avenge ____________ burning Greek ____________ in 480 BC."
+          },
+          {
+            "badge": "MONEY TROUBLE",
+            "stem": "Because Philip's constant wars left the ____________ deeply in debt, capturing rich ____________ provinces was vital."
+          },
+          {
+            "badge": "OUTDOING PHILIP",
+            "stem": "Driven by personal ambition for ____________, Alexander also fought to bind proud ____________ to his young rule."
+          }
+        ],
+        "watch_out": "Avenging Xerxes' 480 BC temple burnings was Alexander's public excuse—empty royal treasuries and personal glory mattered just as much."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "43b1c19df4",
+        "prose_fp": "55443389",
+        "question_hash": "22f2da2aa0",
+        "passage": [
+          {
+            "hint": "Antipater guards Europe",
+            "bullet": "Alexander made sixty-year-old Antipater regent with 13,500 troops → kept rebellious Greek cities and northern tribes checked"
+          },
+          {
+            "hint": "No royal heir yet",
+            "bullet": "Parmenio and Antipater urged Alexander to father an heir first → he refused to delay while Darius rallied"
+          },
+          {
+            "hint": "Crossing the Hellespont",
+            "bullet": "Leading thirty-five thousand men across the Hellespont in 334 BC → Alexander hurled his spear into Asian soil"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Danger from Sparta",
+            "bullet": "Sparta refused to join the League of Corinth → Antipater needed strong forces to crush any Greek rising"
+          },
+          {
+            "hint": "Claiming spear-won land",
+            "bullet": "Throwing a spear onto Asian ground claimed Persia by right of conquest → showed he meant never to return"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "REGENT IN EUROPE",
+            "stem": "To guard Greece and Macedon, Alexander left sixty-year-old ____________ behind with twelve thousand ____________ soldiers."
+          },
+          {
+            "badge": "REFUSING TO WAIT",
+            "stem": "Although veterans urged him to father an ____________ first, Alexander rushed east before King ____________ could rally."
+          },
+          {
+            "badge": "SPEAR IN ASIA",
+            "stem": "Leading thirty-five thousand soldiers across the ____________ in spring 334 BC, Alexander hurled his ____________ into Asian soil."
+          }
+        ],
+        "watch_out": "Alexander took 35,000 troops east but still left 12,000 infantry and 1,500 cavalry with Antipater to stop revolts back home."
+      }
+    ],
+    "lesson_1_3": [
+      {
+        "stage": 1,
+        "prose_hash": "7bfa09cdb3",
+        "prose_fp": "9b4e5be9",
+        "question_hash": "0b075860e0",
+        "passage": [
+          {
+            "hint": "Daily army sacrifices",
+            "bullet": "Alexander sacrificed every morning with seer Aristander → checked the gods' will before rivers and battles"
+          },
+          {
+            "hint": "Restless heroic longing",
+            "bullet": "Driven by pothos, a fierce inner longing → Alexander burned to outdo mythic heroes Achilles and Heracles"
+          },
+          {
+            "hint": "Sacred rites at Troy",
+            "bullet": "At Troy in 334 BC, Alexander took sacred weapons → crowned Achilles' tomb while Hephaestion honoured Patroclus"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Good omen for troops",
+            "bullet": "Sacrificing at Protesilaus' tomb prayed for better luck → reassured superstitious soldiers entering dangerous Asian territory"
+          },
+          {
+            "hint": "Trojan shield saves him",
+            "bullet": "That sacred Trojan shield carried before him later saved Alexander's life → during the Mallian town assault"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "ARMY SEER",
+            "stem": "Every morning on campaign, Alexander offered sacrifices alongside his trusted seer ____________ before crossing rivers."
+          },
+          {
+            "badge": "HEROIC LONGING",
+            "stem": "Arrian describes Alexander's restless yearning to outdo Achilles and Heracles using the Greek word ____________."
+          },
+          {
+            "badge": "HONOURING HEROES",
+            "stem": "After sacrificing at the ____________ tomb, Alexander crowned Achilles at Troy while ____________ honoured Patroclus."
+          }
+        ],
+        "watch_out": "Alexander's religion was not fake play-acting—Arrian shows he genuinely believed seers, omens, and his descent from Greek heroes."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "c2974bb563",
+        "prose_fp": "55f99c52",
+        "question_hash": "82d99be70c",
+        "passage": [
+          {
+            "hint": "Leading from the front",
+            "bullet": "Charging first across rivers and up ladders → Alexander shared danger and scars to inspire fierce loyalty"
+          },
+          {
+            "hint": "Care for wounded men",
+            "bullet": "Visiting injured soldiers and cutting taxes for fallen families → bound the Macedonian army personally to him"
+          },
+          {
+            "hint": "Temper and deep regret",
+            "bullet": "Arrian notes Alexander's hot temper, heavy drinking, and love of flattery → yet praises his rare bitter remorse"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Contrast with Persian kings",
+            "bullet": "Persian kings guarded the centre behind bodyguards → Alexander's frontline wounds made Macedonians worship his bravery"
+          },
+          {
+            "hint": "Deadly cost of anger",
+            "bullet": "Heavy banquet drinking and a violent temper later turned deadly → notably when he murdered Cleitus at Maracanda"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "FRONTLINE COURAGE",
+            "stem": "Unlike Persian kings at the rear, Alexander charged first and gave ____________ to fallen soldiers' families."
+          },
+          {
+            "badge": "DANGEROUS FLAWS",
+            "stem": "Even admiring Greek writer ____________ admitted Alexander had a fiery ____________, heavy drinking, and hunger for flattery."
+          },
+          {
+            "badge": "RARE REGRET",
+            "stem": "Arrian still praised Alexander above other kings because he felt ____________ whenever anger made him wrong a friend."
+          }
+        ],
+        "watch_out": "Arrian admired Alexander yet did not hide his faults—use Arrian 7.28–30 to show balanced strengths and flaws."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "68ebefe81a",
+        "prose_fp": "fff0b600",
+        "question_hash": "1474053927",
+        "passage": [
+          {
+            "hint": "Sixteen-deep pike wall",
+            "bullet": "Six brigades of Foot Companions stood sixteen ranks deep → gripped eighteen-foot sarissa pikes with both hands"
+          },
+          {
+            "hint": "Deadly iron hedge",
+            "bullet": "Five front rows pushed iron spear-tips ahead → rear pikes slanted upward to knock down incoming arrows"
+          },
+          {
+            "hint": "Strengths and weak spots",
+            "bullet": "Light linen armour let the phalanx march fast → yet rough ground or open flanks could split it"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Hammer and anvil plan",
+            "bullet": "The phalanx acted as the pinning anvil → held enemy infantry still so cavalry could strike flanks"
+          },
+          {
+            "hint": "Philip's earlier reform",
+            "bullet": "King Philip II designed this cheap, drilled pike block → let poorer Macedonian farmers defeat Greek hoplites"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PIKE BRIGADES",
+            "stem": "Standing sixteen ranks deep, the Macedonian ____________ gripped an eighteen-foot cornel-wood pike called a ____________."
+          },
+          {
+            "badge": "ARROW SHIELD",
+            "stem": "In combat, the first ____________ ranks pointed pikes forward while rear rows slanted shafts overhead to block ____________."
+          },
+          {
+            "badge": "WEAK POINTS",
+            "stem": "Although light linen armour allowed rapid marches, rough ____________ or exposed ____________ could break the phalanx apart."
+          }
+        ],
+        "watch_out": "The phalanx did not win battles alone—its job was to pin enemies in place while cavalry delivered the knockout blow."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "642108ca33",
+        "prose_fp": "4c10181d",
+        "question_hash": "35e849886c",
+        "passage": [
+          {
+            "hint": "Noble Companion wedge",
+            "bullet": "Eighteen hundred noble Companion horsemen rode on the right wing → punched into gaps using a wedge shape"
+          },
+          {
+            "hint": "Double-ended cavalry lance",
+            "bullet": "Riding without stirrups, Companions thrust cornel-wood xyston lances at enemy faces → reversed shafts if points snapped"
+          },
+          {
+            "hint": "Thessalian left-wing shield",
+            "bullet": "Under Parmenio on the left wing → agile Thessalian horsemen used diamond formations to hold back Persian cavalry"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Open Boeotian helmets",
+            "bullet": "Open-faced bronze Boeotian helmets gave clear sight and hearing → vital for riders steering without stirrups"
+          },
+          {
+            "hint": "Hammer and anvil balance",
+            "bullet": "While Thessalians protected the left flank → Alexander's Companions waited for the exact gap to break enemy lines"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "RIGHT-WING HAMMER",
+            "stem": "On the prestigious right wing, eighteen hundred noble ____________ cavalry charged in a sharp triangular ____________."
+          },
+          {
+            "badge": "FACE-HIGH LANCE",
+            "stem": "Wearing open bronze cavalry ____________ for clear vision, riders thrust double-ended ____________ lances at enemy faces."
+          },
+          {
+            "badge": "LEFT-WING SHIELD",
+            "stem": "Under veteran general Parmenio on the left wing, nimble ____________ cavalry fought in tight ____________ formations."
+          }
+        ],
+        "watch_out": "Do not write that Macedonian cavalry used stirrups—they rode bareback or on saddlecloths and balanced with leg grip alone."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "1d34acc423",
+        "prose_fp": "955e09a8",
+        "question_hash": "8a7f33acb0",
+        "passage": [
+          {
+            "hint": "Elite hypaspist shield-bearers",
+            "bullet": "Three thousand fast hypaspists guarded the gap beside the phalanx → led daring siege climbs over city walls"
+          },
+          {
+            "hint": "Light flank skirmishers",
+            "bullet": "Agile Agrianes javelin-men and Cretan archers fought on rocky slopes → broke up Persian chariots and cavalry"
+          },
+          {
+            "hint": "Armour and siege engines",
+            "bullet": "Soldiers wore glued-linen linothorax armour with kopis swords → engineer Diades brought powerful torsion catapults"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Fixing the gap risk",
+            "bullet": "Fast cavalry charges often opened a dangerous gap beside slower pikemen → agile hypaspists plugged that weak spot"
+          },
+          {
+            "hint": "Built for long marches",
+            "bullet": "Light glued-linen armour weighed far less than bronze breastplates → let Alexander outmarch slower Persian armies"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "ELITE LINK TROOPS",
+            "stem": "A unit of elite ____________ guarded the gap between fast cavalry and the slower ____________."
+          },
+          {
+            "badge": "SKIRMISHERS ON FLANKS",
+            "stem": "On rough ground and outer flanks, unarmoured ____________ javelin-men and Cretan ____________ broke up enemy chariots."
+          },
+          {
+            "badge": "KIT AND CATAPULTS",
+            "stem": "Macedonian foot soldiers wore ____________ armour, carried kopis swords, and marched with engineer ____________ torsion catapults."
+          }
+        ],
+        "watch_out": "Alexander's victories came from combining pikes, heavy cavalry, light javelin-men, and catapults together—never from one weapon alone."
+      }
+    ],
+    "lesson_2_1": [
+      {
+        "stage": 1,
+        "prose_hash": "c01ba855a4",
+        "prose_fp": "570dd822",
+        "question_hash": "6671de38d3",
+        "passage": [
+          {
+            "hint": "Memnon's scorched-earth plan",
+            "bullet": "Greek general Memnon urged burning crops to starve Alexander → satrap Arsites refused to burn one house"
+          },
+          {
+            "hint": "Poor Persian setup",
+            "bullet": "Persians lined horsemen along the steep muddy Granicus bank → left twenty thousand Greek mercenaries idle behind"
+          },
+          {
+            "hint": "Alexander rejects delay",
+            "bullet": "Parmenio advised waiting until dawn → Alexander mocked the Granicus as a small stream and attacked immediately"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Persian pride and distrust",
+            "bullet": "Persian nobles distrusted Greek adviser Memnon → wanted a glorious cavalry clash to crush Alexander quickly"
+          },
+          {
+            "hint": "Wrong riverbank defence",
+            "bullet": "Crowding horses onto a steep riverbank wasted cavalry speed → stopped them charging cleanly into crossing Macedonians"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "MEMNON'S WARNING",
+            "stem": "Experienced Greek mercenary commander ____________ urged burning crops to starve Alexander, yet proud satrap ____________ rejected his plan."
+          },
+          {
+            "badge": "IDLE MERCENARIES",
+            "stem": "Persians placed cavalry along the muddy ____________ bank while leaving twenty thousand ____________ mercenaries unused behind them."
+          },
+          {
+            "badge": "NO DELAY",
+            "stem": "Calling the Granicus a mere stream, Alexander rejected ____________ advice to wait until ____________."
+          }
+        ],
+        "watch_out": "Persians did not lack soldiers at the Granicus—placing cavalry on a steep bank and ignoring 20,000 Greek mercenaries ruined their defence."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "60866ed294",
+        "prose_fp": "79cdfa6c",
+        "question_hash": "48441bc5ba",
+        "passage": [
+          {
+            "hint": "Amyntas' decoy crossing",
+            "bullet": "Amyntas charged across first to draw elite Persian horsemen → cleared space for Alexander's main strike"
+          },
+          {
+            "hint": "Diagonal river charge",
+            "bullet": "Alexander led Companions diagonally with the current → climbed the steep bank in a solid front"
+          },
+          {
+            "hint": "Lances and light troops",
+            "bullet": "Thrusting stout xyston lances at Persian faces alongside light infantry → Macedonians broke the uphill javelin storm"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Parmenio's steady anchor",
+            "bullet": "While Alexander fought uphill on the right → Parmenio's Thessalians and the phalanx pinned Persia's line steady"
+          },
+          {
+            "hint": "Why diagonal worked",
+            "bullet": "Charging straight across would have scattered horsemen in deep water → riding with the current kept formation tight"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DECOY ATTACK",
+            "stem": "Alexander first sent cavalry under ____________ across the river to pull the fiercest ____________ riders onto one spot."
+          },
+          {
+            "badge": "DIAGONAL CHARGE",
+            "stem": "With trumpets sounding, Alexander's ____________ cavalry rode diagonally with the current to climb the bank in a solid ____________."
+          },
+          {
+            "badge": "CLOSE FIGHTING",
+            "stem": "Under raining Persian javelins, Macedonian riders thrust ____________ lances at enemy faces alongside mingled ____________ infantry."
+          }
+        ],
+        "watch_out": "Notice the teamwork: Amyntas absorbed the first shock, light infantry helped cavalry climb, and xyston lances beat shorter Persian javelins."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "6a2662bca1",
+        "prose_fp": "76c1fb6c",
+        "question_hash": "960639749e",
+        "passage": [
+          {
+            "hint": "Twin white plumes",
+            "bullet": "Easy to spot by his twin white helmet plumes → Alexander fought hand-to-hand against Persian royal leaders"
+          },
+          {
+            "hint": "Killing two nobles",
+            "bullet": "Taking a spare lance from Demaratus → Alexander killed Mithridates and speared Rhoesaces after his helmet cracked"
+          },
+          {
+            "hint": "Cleitus' life-saving blow",
+            "bullet": "As Spithridates raised his sword behind Alexander → Cleitus the Black hacked the satrap's arm off"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Target for Persian chiefs",
+            "bullet": "Persian commanders hoped killing the bold Macedonian king in single combat → would end the invasion at once"
+          },
+          {
+            "hint": "Memory haunting 328 BC",
+            "bullet": "Six years later at Maracanda → Cleitus bitterly reminded drunken Alexander how this arm saved his life"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "SPARE LANCE",
+            "stem": "When his xyston broke, Alexander took a fresh lance from his groom ____________ and killed ____________."
+          },
+          {
+            "badge": "SPLIT HELMET",
+            "stem": "When the Persian nobleman ____________ sliced off part of Alexander's helmet, the king speared him through the ____________."
+          },
+          {
+            "badge": "SAVING THE KING",
+            "stem": "Behind the king, satrap ____________ raised his sword until ____________ hacked his arm off at the shoulder."
+          }
+        ],
+        "watch_out": "Remember this rescue—Cleitus saving Alexander at the Granicus is the exact reason his later murder in 328 BC shocked veterans."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "c4a4f95474",
+        "prose_fp": "1e94123a",
+        "question_hash": "4319050125",
+        "passage": [
+          {
+            "hint": "Crushing Greek mercenaries",
+            "bullet": "Alexander surrounded twenty thousand Greek mercenaries on the ridge → killed most and enslaved two thousand survivors"
+          },
+          {
+            "hint": "Rewarding loyal Macedonians",
+            "bullet": "Alexander ordered bronze statues by Lysippos for twenty-five dead Companions → visited wounded and cut family taxes"
+          },
+          {
+            "hint": "Gift to Athens",
+            "bullet": "Sending three hundred Persian panoplies to Athens → reminded Greeks he fought Persia while mocking absent Spartans"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Treating Greeks as traitors",
+            "bullet": "Calling captured Greeks traitors to the League of Corinth → warned other mercenaries not to fight for Persia"
+          },
+          {
+            "hint": "Winning over Greek cities",
+            "bullet": "Showing respect to Athens after destroying Thebes → reassured nervous Greek states back home"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "MERCENARY SLAUGHTER",
+            "stem": "Surrounded by pikes and cavalry, most of Persia's ____________ mercenaries died and ____________ survivors went in chains."
+          },
+          {
+            "badge": "BRONZE HEROES",
+            "stem": "Famous Greek bronze sculptor ____________ cast statues for twenty-five fallen ____________ while dead men's families paid no taxes."
+          },
+          {
+            "badge": "ATHENIAN TROPHIES",
+            "stem": "Alexander sent three hundred Persian ____________ to Athens inscribed from the Greeks except the ____________."
+          }
+        ],
+        "watch_out": "Alexander sent trophies to Athens to look like a Greek champion, yet brutal slavery for Greek mercenaries proved who held real power."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "a236b3a07f",
+        "prose_fp": "6e8d2f57",
+        "question_hash": "d073a6e7b9",
+        "passage": [
+          {
+            "hint": "Western cities fall",
+            "bullet": "Granicus opened western Asia Minor → Sardis surrendered its gold and Ionian cities received democracies"
+          },
+          {
+            "hint": "King Midas' knot",
+            "bullet": "Prophecy at Gordium promised Asia's throne to whoever undid the knot → failing risked hurting army morale"
+          },
+          {
+            "hint": "Sword or pole-pin",
+            "bullet": "Popular stories say Alexander sliced the knot, Aristobulus says he pulled a pin → thunder confirmed Zeus' blessing"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Winning cities over",
+            "bullet": "Replacing Persian-backed tyrants with local democracies → encouraged Ionian Greek cities to welcome Macedonian troops"
+          },
+          {
+            "hint": "Two ancient versions",
+            "bullet": "Aristobulus marched with Alexander while later tales loved drama → explains why two Gordian Knot versions survived"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "ASIA MINOR OPENS",
+            "stem": "After Granicus fell, wealthy ____________ surrendered without fighting while Ionian Greek cities gained local ____________."
+          },
+          {
+            "badge": "ASIA PROPHECY",
+            "stem": "At Gordium in 333 BC, local prophecy promised that whoever undid ____________ ox-cart knot would rule all ____________."
+          },
+          {
+            "badge": "TWO VERSIONS",
+            "stem": "While popular stories claimed Alexander sliced the ____________ with his sword, ____________ wrote he pulled the wooden pole-pin."
+          }
+        ],
+        "watch_out": "Do not state the sword slice as the only truth—Arrian 2.3 preserves Aristobulus' simpler version of pulling out the wooden pin."
+      }
+    ],
+    "lesson_2_2": [
+      {
+        "stage": 1,
+        "prose_hash": "f096137d8c",
+        "prose_fp": "f4cf4b5f",
+        "question_hash": "64d5427c71",
+        "passage": [
+          {
+            "hint": "Trapped coastal plain",
+            "bullet": "Narrow land between sea and mountains cancelled Persian numbers → Alexander's cavalry charge forced Darius III to flee"
+          },
+          {
+            "hint": "Pompeii floor mosaic",
+            "bullet": "Pompeii's House of the Faun Mosaic → shows bare-headed Alexander lunging his xyston toward shocked Darius"
+          },
+          {
+            "hint": "Sidon's royal tomb",
+            "bullet": "The Alexander Sarcophagus was carved for Sidon's king Abdalonymus → shows Alexander wearing Heracles' lion-skin helmet"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Darius' royal family",
+            "bullet": "Capturing Darius' mother, wife, and daughters after Issus → proved Alexander treated royal prisoners with surprising honour"
+          },
+          {
+            "hint": "Why artefacts matter",
+            "bullet": "Both the Pompeii mosaic and Sidon tomb celebrate Greek-style heroism → used by allies to honour Alexander"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "FIRST CLASH",
+            "stem": "On the narrow coastal plain of ____________ in 333 BC, Alexander's cavalry charge forced ____________ to flee."
+          },
+          {
+            "badge": "POMPEII MOSAIC",
+            "stem": "At Roman Pompeii, the ____________ copies a Greek painting showing bare-headed Alexander aiming his ____________ at Darius."
+          },
+          {
+            "badge": "LION-SKIN TOMB",
+            "stem": "Carved for Sidon's king ____________ rather than Alexander himself, the ____________ shows Alexander in a lion-skin helmet."
+          }
+        ],
+        "watch_out": "The Alexander Sarcophagus was never Alexander's own coffin—it belonged to Sidon's client king Abdalonymus, whom Alexander placed on the throne."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "a5117d90c2",
+        "prose_fp": "92a65f67",
+        "question_hash": "447775e2f9",
+        "passage": [
+          {
+            "hint": "Stripping Persian sea power",
+            "bullet": "Island Tyre barred Alexander from Heracles' temple → he attacked to deny Persian fleets any friendly harbour"
+          },
+          {
+            "hint": "Sea mole and fire-ship",
+            "bullet": "Macedonians built a stone mole across the sea → Tyrians burned two giant towers with a fire-ship"
+          },
+          {
+            "hint": "Allied ships break through",
+            "bullet": "Alexander widened the mole and used defecting Phoenician fleets → ship-mounted battering rams finally cracked Tyre's walls"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Why ports mattered",
+            "bullet": "While Persian fleets sailed the Aegean → leaving coastal Tyre free risked Persian ships sparking Greek revolts"
+          },
+          {
+            "hint": "Changing loyalty at sea",
+            "bullet": "Once Darius fled at Issus → Cypriot and Phoenician kings switched sides and gave Alexander crucial warships"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "ISLAND BARRIER",
+            "stem": "Half a mile offshore, walled ____________ barred Alexander from sacrificing inside its temple of ____________."
+          },
+          {
+            "badge": "BUILDING THE MOLE",
+            "stem": "Driving stakes and rubble through the channel, Alexander built a broad ____________ until a ____________ burned his towers."
+          },
+          {
+            "badge": "NAVAL BREACH",
+            "stem": "Defecting allied Cypriot and ____________ warships brought ship-mounted ____________ that finally smashed through Tyre's sea walls."
+          }
+        ],
+        "watch_out": "Engineering the mole alone did not win Tyre—Alexander only breached its sea walls after defecting Phoenician and Cypriot fleets joined him."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "a3753ae274",
+        "prose_fp": "1cce9da9",
+        "question_hash": "716cf8ff0d",
+        "passage": [
+          {
+            "hint": "Storming the southern breach",
+            "bullet": "Commander Admetus died scaling the breach first → Alexander and his hypaspists poured inside as ships forced harbours"
+          },
+          {
+            "hint": "Brutal revenge on Tyre",
+            "bullet": "Furious over seven harsh months and executed prisoners → troops killed eight thousand and enslaved thirty thousand people"
+          },
+          {
+            "hint": "Mercy in the temple",
+            "bullet": "Inside Heracles' temple, Alexander spared King Azemilcus and Carthaginian envoys → dedicated Tyre's sacred ship to the god"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Anger over wall murders",
+            "bullet": "Tyrians had slaughtered Macedonian captives in full view on the walls → turned the final assault into a massacre"
+          },
+          {
+            "hint": "Pious royal show",
+            "bullet": "Sparing people inside Heracles' sanctuary → let Alexander seem pious even while crushing an entire city"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "WALL ASSAULT",
+            "stem": "After brave Macedonian commander ____________ died leading the climb, Alexander and his ____________ stormed through Tyre's southern breach."
+          },
+          {
+            "badge": "CITY MASSACRE",
+            "stem": "Enraged after Tyrians killed prisoners on the walls, Macedonians slaughtered ____________ defenders and enslaved ____________ inhabitants."
+          },
+          {
+            "badge": "TEMPLE MERCY",
+            "stem": "Inside Heracles' temple, Alexander pardoned King ____________ and visiting ____________ envoys before sacrificing to the god."
+          }
+        ],
+        "watch_out": "Show both sides of Alexander at Tyre: fierce brutality toward the city, yet strict religious mercy inside Heracles' temple."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "e2641dded1",
+        "prose_fp": "3428fc5b",
+        "question_hash": "f48fe7f0d1",
+        "passage": [
+          {
+            "hint": "Liberator and new Pharaoh",
+            "bullet": "Egyptians hated Persian rule → hailed Alexander as Pharaoh after he honoured priests and the sacred Apis bull"
+          },
+          {
+            "hint": "Desert trek to Siwah",
+            "bullet": "Longing to match Perseus and Heracles → Alexander crossed the Libyan desert guided by rain, crows, or serpents"
+          },
+          {
+            "hint": "Son of Zeus Ammon",
+            "bullet": "Siwah's chief priest greeted Alexander as Zeus Ammon's son → deepened his belief in his divine birth"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Learning from Persian mistakes",
+            "bullet": "Earlier Persian kings mocked Egyptian gods → Alexander's respect won peaceful control of rich Nile grainlands"
+          },
+          {
+            "hint": "Growing gap with troops",
+            "bullet": "Claiming Zeus Ammon as his true father → later angered veterans loyal to Philip II's memory"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "EGYPTIAN PHARAOH",
+            "stem": "Welcomed as liberator in Egypt, Alexander honoured local priests and sacrificed to the sacred ____________ at ____________."
+          },
+          {
+            "badge": "DESERT MIRACLES",
+            "stem": "Crossing the dry Libyan desert toward ____________, eyewitnesses claimed sudden rainstorms and crows or ____________ guided him."
+          },
+          {
+            "badge": "DIVINE GREETING",
+            "stem": "Inside the desert shrine, the chief priest hailed Alexander as the divine son of ____________."
+          }
+        ],
+        "watch_out": "Alexander respected Egyptian gods politically, yet his trip to Siwah also fed a genuine personal belief that Zeus Ammon was his father."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "8a6309f682",
+        "prose_fp": "0f8f101b",
+        "question_hash": "ad3bc4fd72",
+        "passage": [
+          {
+            "hint": "Barley-meal city omen",
+            "bullet": "Soldiers marked Alexandria's streets with barley meal → Aristander declared the new city would feed and enrich nations"
+          },
+          {
+            "hint": "Twenty real new cities",
+            "bullet": "Alexandria led around twenty real foundation cities → though later writers exaggerated the count to seventy"
+          },
+          {
+            "hint": "Trade and border forts",
+            "bullet": "Coastal Alexandria replaced ruined Tyre in trade → eastern posts like Alexandria Eschate guarded dangerous mountain passes"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Settling tired veterans",
+            "bullet": "Frontier cities gave wounded Macedonians land and homes → left loyal armed garrisons along conquered borders"
+          },
+          {
+            "hint": "Mixing Greek and local",
+            "bullet": "Combining Greek marketplaces with local families → spread Greek language and trade across Asia and Egypt"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "BARLEY OMEN",
+            "stem": "When chalk ran out, soldiers traced ____________ walls using ____________, which Aristander read as a wealth omen."
+          },
+          {
+            "badge": "TWENTY CITIES",
+            "stem": "While later legend claimed seventy towns, Alexander actually built around ____________ genuine ____________ cities."
+          },
+          {
+            "badge": "FRONTIER GARRISONS",
+            "stem": "Eastern outposts such as ____________ settled wounded ____________ and local families to guard mountain passes."
+          }
+        ],
+        "watch_out": "Do not repeat the myth that Alexander founded seventy cities—historians count roughly twenty real foundation cities, mostly military garrisons."
+      }
+    ],
+    "lesson_2_3": [
+      {
+        "stage": 1,
+        "prose_hash": "4d216813da",
+        "prose_fp": "e272ccdf",
+        "question_hash": "2af9b8a7d5",
+        "passage": [
+          {
+            "hint": "Flattened Persian battlefield",
+            "bullet": "Darius III flattened Gaugamela's plain for two hundred scythed chariots → tried to trap Alexander's smaller force"
+          },
+          {
+            "hint": "Refusing a night attack",
+            "bullet": "Refusing Parmenio's night raid, Alexander slept soundly → Darius kept his nervous army standing awake all night"
+          },
+          {
+            "hint": "Smart defensive reserve",
+            "bullet": "Expecting enemy horsemen to circle round → Alexander placed a second reserve line to form a defensive box"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Lessons from Issus",
+            "bullet": "Darius chose wide open Gaugamela after losing at cramped Issus → hoped giant cavalry wings would crush Alexander"
+          },
+          {
+            "hint": "Why no night raid",
+            "bullet": "A dark battle risked chaos and excuses → Alexander wanted a clear daytime win so Persia would accept defeat"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CHARIOTS AND ELEPHANTS",
+            "stem": "On Gaugamela's flattened plain, Darius III marshalled two hundred ____________ and fifteen war ____________."
+          },
+          {
+            "badge": "SLEEPLESS PERSIANS",
+            "stem": "Refusing his veteran general ____________ plan for a night attack, Alexander slept soundly while Darius stood awake in ____________."
+          },
+          {
+            "badge": "DEFENSIVE BOX",
+            "stem": "To stop Persian horsemen circling round behind him, Alexander placed a ____________ line ready to wheel backward."
+          }
+        ],
+        "watch_out": "Alexander did not reject Parmenio's night raid out of pride alone—night fighting on flat ground risked total confusion and a dubious win."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "8bf50dc87a",
+        "prose_fp": "54ab3fa7",
+        "question_hash": "4acc911aa6",
+        "passage": [
+          {
+            "hint": "Lanes beat scythed chariots",
+            "bullet": "Agrianes shot chariot drivers while phalanx ranks opened lanes → rendered Darius' scythed chariots harmless"
+          },
+          {
+            "hint": "Sideways pull and wedge",
+            "bullet": "Riding rightward stretched Bessus' cavalry thin → Alexander drove his Companion wedge straight into the gap"
+          },
+          {
+            "hint": "Greek vs Babylonian view",
+            "bullet": "Greek writers say Darius fled first → contemporary Babylonian clay tablets report that Darius' own troops deserted him"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Saving Parmenio's left",
+            "bullet": "Alexander gave up chasing Darius to rescue Parmenio's hard-pressed wing → proved teamwork beat selfish glory"
+          },
+          {
+            "hint": "Peaceful entry into Babylon",
+            "bullet": "Respecting Babylon's gods and crowning local rule peacefully → persuaded the great city to surrender without a fight"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CHARIOT TRAP",
+            "stem": "As Persian chariots charged, ____________ javelin-men shot drivers while phalanx ranks parted cleanly into ____________."
+          },
+          {
+            "badge": "BREAKING THE GAP",
+            "stem": "Riding right to stretch ____________ cavalry sideways, Alexander charged his wedge straight at King ____________."
+          },
+          {
+            "badge": "CLAY TABLET EVIDENCE",
+            "stem": "Unlike Greek accounts blaming Darius for fleeing, the ____________ records that the king's troops ____________ him."
+          }
+        ],
+        "watch_out": "Always compare Arrian and Plutarch with the contemporary Babylonian Astronomical Diary, which blames deserting Persian troops rather than Darius' cowardice."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "2bd46b3076",
+        "prose_fp": "0228495b",
+        "question_hash": "e90e1aa1d2",
+        "passage": [
+          {
+            "hint": "Ambush at Persian Gates",
+            "bullet": "Satrap Ariobarzanes walled the snowy Persian Gates and rolled boulders → forced Alexander into a rare retreat"
+          },
+          {
+            "hint": "Secret snow-trail flank",
+            "bullet": "Leaving Craterus burning decoy campfires below → Alexander followed prisoners overnight along a snowy trail behind the wall"
+          },
+          {
+            "hint": "Treasure at Persepolis",
+            "bullet": "Crushing Ariobarzanes from front and rear at dawn → Alexander raced ahead to seize Persepolis' huge silver treasury"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Payback for Thermopylae",
+            "bullet": "Using a hidden mountain path to trap Persian defenders → echoed how Xerxes once outflanked Spartans at Thermopylae"
+          },
+          {
+            "hint": "Paying the vast army",
+            "bullet": "Capturing fifty thousand talents at Susa plus Persepolis' treasury → finally ended Macedon's money troubles"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "WALLED GORGE",
+            "stem": "In the snowy Zagros mountains, satrap ____________ built a wall across the ____________ and rolled boulders down."
+          },
+          {
+            "badge": "DECOY CAMPFIRES",
+            "stem": "Leaving his veteran general ____________ burning campfires below, Alexander followed local ____________ overnight along a snow-drifted mountain trail."
+          },
+          {
+            "badge": "ROYAL TREASURY",
+            "stem": "After crushing the pass at dawn, Alexander raced to seize Persepolis' ____________ treasury before guards could loot it."
+          }
+        ],
+        "watch_out": "Alexander was not unstoppable in frontal assaults—only Craterus' decoy campfires and local guides cracked the Persian Gates."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "864eea1f3b",
+        "prose_fp": "5a6d7185",
+        "question_hash": "e50df7f07f",
+        "passage": [
+          {
+            "hint": "Emptying Xerxes' treasury",
+            "bullet": "Mules and camels hauled vast gold from Xerxes' palace → while Macedonian troops plundered noble homes in Persepolis"
+          },
+          {
+            "hint": "Plan to burn palace",
+            "bullet": "After resting four months, Alexander proposed burning Xerxes' palace → claimed it punished Persia for Athens in 480 BC"
+          },
+          {
+            "hint": "Parmenio's political warning",
+            "bullet": "Parmenio warned burning Persepolis destroyed Alexander's own property → would make Asians see him as a passing raider"
+          }
+        ],
+        "context": [
+          {
+            "hint": "End of Greek crusade",
+            "bullet": "Greek allies expected clear revenge for 480 BC → before Alexander sent League troops home from Ecbatana"
+          },
+          {
+            "hint": "Shift toward permanent rule",
+            "bullet": "Parmenio spotted the big tension → Alexander could not act as both Greek avenger and peaceful Asian king"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PLUNDERING PERSEPOLIS",
+            "stem": "Inside Persepolis, troops looted noble mansions while mules hauled treasure from ____________ royal ____________."
+          },
+          {
+            "badge": "AVENGING ATHENS",
+            "stem": "In Arrian, Alexander wanted to burn the palace to punish Persia for Xerxes' 480 BC sack of ____________."
+          },
+          {
+            "badge": "PARMENIO'S WARNING",
+            "stem": "Cautious old Macedonian general ____________ warned that burning Persepolis destroyed Alexander's ____________ and made him look like a raider."
+          }
+        ],
+        "watch_out": "Notice why Parmenio objected—burning Persepolis hurt Alexander's new subjects and wrecked his own newly captured capital."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "0faa9525cc",
+        "prose_fp": "7ed1bd70",
+        "question_hash": "ea8d4bb148",
+        "passage": [
+          {
+            "hint": "Arrian's cold-policy version",
+            "bullet": "Arrian says Alexander burned Persepolis deliberately to satisfy Greek allies → though Arrian still calls it bad policy"
+          },
+          {
+            "hint": "Plutarch's wild banquet tale",
+            "bullet": "Plutarch blames a drunken feast where Athenian woman Thais → urged garlanded Alexander to torch Xerxes' palace"
+          },
+          {
+            "hint": "Quick royal regret",
+            "bullet": "Writers say Alexander soon regretted the blaze → ordered the fire put out before riding north after Darius"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Darius still at large",
+            "bullet": "Even with Persepolis in ashes, Darius III remained alive in Media → forced Alexander into another summer chase"
+          },
+          {
+            "hint": "Two ways to judge",
+            "bullet": "Sober Arrian trusted generals Ptolemy and Aristobulus → while Plutarch loved colourful banquet stories about Thais"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PLANNED DESTRUCTION",
+            "stem": "Writing long after, historian ____________ presents the palace fire as planned policy to satisfy the ____________ before Greeks left."
+          },
+          {
+            "badge": "DRUNKEN BANQUET",
+            "stem": "By sharp contrast, biographer ____________ blames a drunken party led by Athenian courtesan ____________ urging revenge on Xerxes."
+          },
+          {
+            "badge": "CHASING DARIUS",
+            "stem": "Leaving smoking cedar ruins behind, Alexander rode north in summer ____________ to hunt down King ____________."
+          }
+        ],
+        "watch_out": "Never treat Thais' drunken party as simple fact—compare Plutarch's colourful feast story against Arrian's claim of deliberate Greek policy."
+      }
+    ],
+    "lesson_3_1": [
+      {
+        "stage": 1,
+        "prose_hash": "57365599a5",
+        "prose_fp": "11903abd",
+        "question_hash": "39ec87a88a",
+        "passage": [
+          {
+            "hint": "Non-stop Caspian chase",
+            "bullet": "Alexander chased Darius III non-stop through the Caspian Gates → scouts reported Bactrian satrap Bessus had chained him"
+          },
+          {
+            "hint": "Murder in a wagon",
+            "bullet": "Near Hecatompylus, Bessus' allies stabbed Darius in a wagon → fled east before Alexander's horsemen arrived"
+          },
+          {
+            "hint": "Cloak and royal burial",
+            "bullet": "Covering Darius with his cloak for royal burial at Persepolis → turned Alexander into Asia's rightful avenger"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Why regicide helped Alexander",
+            "bullet": "Bessus murdering his own Great King shocked Persian nobles → made Alexander look like Darius' lawful successor"
+          },
+          {
+            "hint": "Longer Bactrian war",
+            "bullet": "Rather than ending resistance, Bessus retreated east into Bactria → drew Macedonians into brutal mountain warfare"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DESPERATE PURSUIT",
+            "stem": "Riding fast through the ____________ with picked horsemen, Alexander learned Bactrian satrap ____________ had chained his own king."
+          },
+          {
+            "badge": "WAGON MURDER",
+            "stem": "As Macedonians closed in near ____________, Bessus' men fatally stabbed ____________ inside a wagon and fled."
+          },
+          {
+            "badge": "ROYAL FUNERAL",
+            "stem": "Draping his very own ____________ over Darius' body, Alexander ordered royal burial at ____________ to look like Asia's avenger."
+          }
+        ],
+        "watch_out": "Darius' death did not finish the war—it handed Alexander a moral claim to avenge murder while driving him into harsh Bactrian fighting."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "14abfdcce6",
+        "prose_fp": "fd2fe220",
+        "question_hash": "1d5e23bece",
+        "passage": [
+          {
+            "hint": "Philotas hides plot",
+            "bullet": "Cavalry chief Philotas stayed silent about Dimnus' minor plot → was tortured and executed by the Macedonian army"
+          },
+          {
+            "hint": "Deadly desert camel ride",
+            "bullet": "Fearing revenge by seventy-year-old Parmenio guarding treasure at Ecbatana → royal riders raced on camels and murdered him"
+          },
+          {
+            "hint": "Splitting cavalry command",
+            "bullet": "Shocked veterans watched Cleitus and Hephaestion share Philotas' post → proved trust between king and nobles was cracking"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Father's dangerous power",
+            "bullet": "Parmenio commanded veteran troops and Persian gold along Alexander's supply line → left Alexander too afraid to spare him"
+          },
+          {
+            "hint": "Growing court suspicion",
+            "bullet": "Philotas had earlier mocked Alexander's claim to divine fatherhood → made royal aides eager to destroy him"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "SILENCE AND TRIAL",
+            "stem": "Because proud cavalry commander ____________ failed to report a plot by ____________, the army condemned and executed him."
+          },
+          {
+            "badge": "KILLING PARMENIO",
+            "stem": "Though no proof linked him, agents rode ____________ across the desert to stab veteran ____________ dead at Ecbatana."
+          },
+          {
+            "badge": "SHARED COMMAND",
+            "stem": "After cavalry chief Philotas died, ____________ and ____________ split command of the elite Companion cavalry."
+          }
+        ],
+        "watch_out": "Notice the difference: Philotas stood trial before the army for hiding a plot, whereas Parmenio was stabbed without trial out of fear."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "8575d486b8",
+        "prose_fp": "6622fc7d",
+        "question_hash": "2f3f8b70c8",
+        "passage": [
+          {
+            "hint": "Crossing snowy Hindu Kush",
+            "bullet": "Bessus called himself Artaxerxes V in Bactria → Alexander marched through Hindu Kush frostbite to surprise him"
+          },
+          {
+            "hint": "Chaff floats over Oxus",
+            "bullet": "Bessus burned his boats across the Oxus → Alexander ferried troops over in five days on stuffed tent-covers"
+          },
+          {
+            "hint": "Bessus betrayed and punished",
+            "bullet": "Spitamenes handed Bessus over in a wooden collar → Alexander mutilated his face before Spitamenes sparked a fierce revolt"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Persian royal punishment",
+            "bullet": "Cutting off a rebel's nose and ears followed Persian royal law → alarmed Macedonians who saw it as cruel"
+          },
+          {
+            "hint": "New guerrilla enemy",
+            "bullet": "Sogdian horsemen under Spitamenes avoided pitched battles → pinned Alexander down in two exhausting years of ambush fighting"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "RIVAL GREAT KING",
+            "stem": "Wearing his tiara upright in Bactria, ____________ styled himself Great King ____________ until Alexander crossed the Hindu Kush."
+          },
+          {
+            "badge": "RIVER CROSSING",
+            "stem": "After Bessus burned his boats, Alexander crossed the ____________ in five days using leather ____________ stuffed with chaff."
+          },
+          {
+            "badge": "BETRAYAL AND REVOLT",
+            "stem": "Frightened local Sogdian noble ____________ surrendered Bessus in a wooden ____________ before launching a fierce guerrilla revolt."
+          }
+        ],
+        "watch_out": "Capturing Bessus did not bring peace—his captor Spitamenes quickly turned against Alexander and waged two years of brutal guerrilla war."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "9b17247132",
+        "prose_fp": "65fe73b1",
+        "question_hash": "893f10f12f",
+        "passage": [
+          {
+            "hint": "Slighted festival and mockery",
+            "bullet": "At Maracanda, drunken flatterers praised Alexander above Heracles and Philip → mocked Macedonian officers beaten by Spitamenes"
+          },
+          {
+            "hint": "Cleitus defends Philip II",
+            "bullet": "Bactria's new governor Cleitus defended Philip II → angrily rebuked flatterers for mocking Macedonians in front of Asians"
+          },
+          {
+            "hint": "Granicus rescue boast",
+            "bullet": "Cleitus thrust out his right arm → boasted this very hand saved Alexander from Spithridates at the Granicus"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Strain of guerrilla war",
+            "bullet": "Two exhausting years hunting Sogdian riders → left veteran officers bitter over Persian manners and royal arrogance"
+          },
+          {
+            "hint": "Bad omen from Dionysus",
+            "bullet": "Skipping Dionysus' festival to honour the twin Dioscuri → led ancients to blame divine anger for the brawl"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "BANQUET FLATTERY",
+            "stem": "Skipping a festival of ____________ at Maracanda, drunken courtiers mocked ____________ and belittled Macedonian officers."
+          },
+          {
+            "badge": "CLEITUS SPEAKS OUT",
+            "stem": "Newly named governor of ____________, drunk veteran ____________ defended Philip II and scolded laughing courtiers."
+          },
+          {
+            "badge": "SAVING ARM",
+            "stem": "Stretching out his right arm, Cleitus shouted he had saved Alexander from ____________ sword at the ____________."
+          }
+        ],
+        "watch_out": "Both men were heavily drunk and angry—Cleitus' bitter insult about Zeus Ammon pushed exhausted Alexander past breaking point."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "7d318e2e66",
+        "prose_fp": "77d5879e",
+        "question_hash": "93e5511bd5",
+        "passage": [
+          {
+            "hint": "Guards fail to save",
+            "bullet": "Ptolemy pushed Cleitus out, yet Cleitus walked back quoting Euripides → Alexander snatched a spear and killed him"
+          },
+          {
+            "hint": "Three days of agony",
+            "bullet": "Sobering instantly, Alexander tried to stab his own throat → lay weeping three days without food or drink"
+          },
+          {
+            "hint": "Anaxarchus excuses murder",
+            "bullet": "Philosopher Anaxarchus claimed a king's acts are always lawful → pulled Alexander from grief into harsher autocratic rule"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Macedonian panic cry",
+            "bullet": "Shouting in rough Macedonian speech showed genuine panic → Alexander feared his own court was turning against him"
+          },
+          {
+            "hint": "Dangerous royal lesson",
+            "bullet": "Accepting Anaxarchus' flattery that kings stand above law → weakened any check on Alexander's future temper"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "FATAL SPEAR",
+            "stem": "Although his royal officer ____________ pushed him outside, Cleitus walked back reciting ____________ and Alexander speared him dead."
+          },
+          {
+            "badge": "BITTER REMORSE",
+            "stem": "Trying to stab his own ____________, horrified Alexander lay weeping without food or drink for ____________ days."
+          },
+          {
+            "badge": "ABOVE THE LAW",
+            "stem": "Flattering court Greek philosopher ____________ ended Alexander's grief by declaring that whatever a reigning ____________ does is lawful."
+          }
+        ],
+        "watch_out": "Do not skip Anaxarchus' speech—his argument that a king is above the law pushed Alexander toward open absolute rule."
+      }
+    ],
+    "lesson_3_2": [
+      {
+        "stage": 1,
+        "prose_hash": "f4ec70c1b7",
+        "prose_fp": "1a6b72cb",
+        "question_hash": "218bd2b648",
+        "passage": [
+          {
+            "hint": "Shift from Greek revenge",
+            "bullet": "After Darius III died, Alexander dropped Aristotle's anti-barbarian view → aimed to rule Asia permanently"
+          },
+          {
+            "hint": "Sharing Asian power",
+            "bullet": "Forty thousand Macedonians could not hold millions alone → Alexander named Persian noble Mazaeus governor of Babylon"
+          },
+          {
+            "hint": "Thirty thousand Asian youths",
+            "bullet": "Training thirty thousand young Asian epigoni in Greek and sarissa pikes → deeply alarmed Macedonian veterans"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Outgrowing Aristotle's advice",
+            "bullet": "Tutor Aristotle urged treating Greeks as leaders and Asians as slaves → practical empire forced Alexander to ignore him"
+          },
+          {
+            "hint": "Veterans fear replacement",
+            "bullet": "Seeing Asian boys drilled in Macedonian weapons → convinced proud soldiers that Alexander no longer needed them"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CHANGING AIMS",
+            "stem": "Crossing Asia, Alexander echoed ____________ prejudice against barbarians, yet later aimed to rule all ____________ permanently."
+          },
+          {
+            "badge": "PERSIAN GOVERNORS",
+            "stem": "Knowing forty thousand Macedonians were too few, Alexander appointed loyal Persian ____________ as satrap of ____________."
+          },
+          {
+            "badge": "YOUTH CORPS",
+            "stem": "Veterans grew alarmed when thirty thousand Asian ____________ learned Greek and trained in ____________ warfare."
+          }
+        ],
+        "watch_out": "Alexander did not mix Persians into power out of soft-heartedness—forty thousand Macedonians simply could not police an empire alone."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "37200a5bcd",
+        "prose_fp": "8eb0c18b",
+        "question_hash": "32969bd8cc",
+        "passage": [
+          {
+            "hint": "Careful mixed royal outfit",
+            "bullet": "Skipping baggy trousers, Alexander mixed the Persian diadem and striped tunic → used Darius' seal for Asian orders"
+          },
+          {
+            "hint": "Capturing Sogdian Rock",
+            "bullet": "After daring climbers took icy Sogdian Rock in 327 BC → Alexander captured noble Oxyartes' daughter Roxane"
+          },
+          {
+            "hint": "Marriage brings peace",
+            "bullet": "Marrying Roxane by local bread custom won Oxyartes' loyalty → settled Sogdiana while angering Macedonian veterans"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Careful clothing limits",
+            "bullet": "Avoiding full Persian trousers showed Alexander tried not to push → Macedonian soldiers too far too fast"
+          },
+          {
+            "hint": "Ending Sogdian revolt",
+            "bullet": "Marrying into local Sogdian nobility achieved by peace → what two years of bloodshed had failed to finish"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "HYBRID OUTFIT",
+            "stem": "Avoiding baggy trousers, Alexander wore a Persian ____________ and striped tunic while stamping Asian decrees with ____________ seal."
+          },
+          {
+            "badge": "SOGDIAN WEDDING",
+            "stem": "After scaling the icy ____________ in 327 BC, Alexander married ____________, daughter of local noble Oxyartes."
+          },
+          {
+            "badge": "VETERAN GRUMBLING",
+            "stem": "Sharing a piece of ____________ by Iranian custom pacified Sogdiana, yet veterans grumbled conquered ____________ ruled their king."
+          }
+        ],
+        "watch_out": "Alexander did not wear full Persian dress—he avoided baggy trousers and the tall tiara to reduce anger among Macedonians."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "8f5c8913b7",
+        "prose_fp": "54af4d33",
+        "question_hash": "0139e0ad16",
+        "passage": [
+          {
+            "hint": "Persian polite court bow",
+            "bullet": "To Persians, bowing low or blowing a kiss in proskynesis → meant polite respect to a king, never worship"
+          },
+          {
+            "hint": "Greek horror at kneeling",
+            "bullet": "To free Greeks and Macedonians, bowing flat belonged only to Olympian gods → looked like slavish hubris"
+          },
+          {
+            "hint": "Fear of god-king claim",
+            "bullet": "Soldiers suspected Alexander wanted proskynesis → to force acceptance that Zeus Ammon was his true father"
+          }
+        ],
+        "context": [
+          {
+            "hint": "One rule for both",
+            "bullet": "Alexander disliked Persians bowing while Macedonians stood stiff → wanted one shared court greeting at Bactra"
+          },
+          {
+            "hint": "Clash of two cultures",
+            "bullet": "Both sides read the exact same gesture oppositely → turned simple manners into a dangerous political crisis"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PERSIAN MANNERS",
+            "stem": "Inside the Persian empire, performing ____________ meant polite social respect to an earthly ____________, never worship."
+          },
+          {
+            "badge": "GREEK HORROR",
+            "stem": "To free Greeks, bowing flat belonged solely to ____________ inside temples and looked like religious ____________."
+          },
+          {
+            "badge": "DIVINE SUSPICION",
+            "stem": "As Arrian notes, everyone suspected Alexander pushed proskynesis to prove ____________, not Philip, was his father."
+          }
+        ],
+        "watch_out": "Persians did not worship their king as a god—the clash happened because Greeks only bowed flat to gods, never mortals."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "b2a8898017",
+        "prose_fp": "15da77c4",
+        "question_hash": "f07d8de6f0",
+        "passage": [
+          {
+            "hint": "Callisthenes challenges flatterer",
+            "bullet": "When Anaxarchus urged worshipping Alexander above Heracles → historian Callisthenes reminded him he led free Greeks"
+          },
+          {
+            "hint": "Golden goblet test",
+            "bullet": "Seeing veterans back Callisthenes, Alexander tested proskynesis with a golden goblet → rewarding bowed guests with a kiss"
+          },
+          {
+            "hint": "Skipping the royal bow",
+            "bullet": "Callisthenes drank without bowing and lost his royal kiss → joked he left poorer by just a kiss"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Silent Macedonian applause",
+            "bullet": "Senior Macedonian commanders quietly cheered Callisthenes' speech → showed Alexander could not force bowing by law"
+          },
+          {
+            "hint": "Dangerous wounded pride",
+            "bullet": "Humiliating Alexander in front of Persian nobles → left the king waiting for any excuse to crush Callisthenes"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "BANQUET DEBATE",
+            "stem": "Speaking against court flatterer ____________ at Bactra, campaign historian ____________ argued divine worship belonged strictly to gods."
+          },
+          {
+            "badge": "GOBLET TEST",
+            "stem": "After dropping forced bowing, Alexander tested guests using a ____________ and rewarded bowing with a ____________."
+          },
+          {
+            "badge": "NO ROYAL KISS",
+            "stem": "Quietly warned by officer ____________, Alexander withheld the kiss, so Callisthenes joked he left ____________ by a kiss."
+          }
+        ],
+        "watch_out": "Callisthenes' refusal killed compulsory bowing for Greeks and Macedonians, yet his sharp joke made him a marked man."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "20503b62d8",
+        "prose_fp": "7f1bd5fb",
+        "question_hash": "2176680d32",
+        "passage": [
+          {
+            "hint": "Boar hunt sparks plot",
+            "bullet": "Whipped for spearing a boar before the king → Royal Page Hermolaus plotted to murder sleeping Alexander"
+          },
+          {
+            "hint": "All-night drinking escape",
+            "bullet": "Alexander stayed drinking until dawn and foiled the ambush → pages condemned Persian customs before being stoned"
+          },
+          {
+            "hint": "Callisthenes' disputed death",
+            "bullet": "Linked to Hermolaus despite thin proof, Callisthenes died in custody → Ptolemy says hanged, Aristobulus says illness"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Sons of top nobles",
+            "bullet": "Royal Pages were Macedonian nobles' teenage sons → their plot showed anger had reached the inner palace"
+          },
+          {
+            "hint": "Silencing court critics",
+            "bullet": "Executing Callisthenes frightened Greek writers and generals → crushed open court opposition before marching into India"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "BOAR HUNT INSULT",
+            "stem": "Whipped for spearing a ____________ first, young page ____________ led fellow youths in plotting to kill Alexander."
+          },
+          {
+            "badge": "PUBLIC DEFIANCE",
+            "stem": "Under interrogation, the pages condemned Cleitus' death and ____________ before being ____________ to death."
+          },
+          {
+            "badge": "HISTORIANS DISAGREE",
+            "stem": "Writing on Callisthenes' arrest, ____________ wrote he was tortured and hanged, while ____________ claimed he died of illness."
+          }
+        ],
+        "watch_out": "Contrast Ptolemy and Aristobulus on Callisthenes' death—Aristobulus likely softened the story to protect Alexander's reputation."
+      }
+    ],
+    "lesson_3_3": [
+      {
+        "stage": 1,
+        "prose_hash": "059862fd82",
+        "prose_fp": "b3603931",
+        "question_hash": "e3d245fe20",
+        "passage": [
+          {
+            "hint": "Birdless mountain fortress",
+            "bullet": "Aornus Rock held springs, woods, and crops for a thousand defenders → seemed impossible for an army to starve"
+          },
+          {
+            "hint": "Outdoing hero Heracles",
+            "bullet": "Local tales claimed even Heracles failed at Aornus → fired Alexander's pothos to beat his mythic ancestor"
+          },
+          {
+            "hint": "Bribed secret mountain trail",
+            "bullet": "Paying eighty talents to local guides → Ptolemy climbed a secret path to seize an upper ridge"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Border safety behind him",
+            "bullet": "Leaving unbroken tribes behind along the Hindu Kush → risked cutting supply lines before invading India"
+          },
+          {
+            "hint": "Arrian doubts Heracles myth",
+            "bullet": "Historian Arrian doubted Heracles ever visited Aornus → suspected Macedonians repeated the myth to glorify Alexander"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "SUPPLIED PLATEAU",
+            "stem": "Meaning birdless, the high ____________ held springs, woods, and farmland able to feed a ____________ defenders."
+          },
+          {
+            "badge": "HERACLES LEGEND",
+            "stem": "Even though Greek historian ____________ doubted the tale, rumours that even ____________ failed at Aornus fired Alexander's ambition."
+          },
+          {
+            "badge": "SECRET RIDGE",
+            "stem": "Guided up a hidden path for ____________ talents, ____________ fortified an upper ridge above the rock."
+          }
+        ],
+        "watch_out": "Notice Arrian's caution—he records the Heracles rumour yet openly doubts Heracles ever set foot near Aornus Rock."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "f6d558bd65",
+        "prose_fp": "d32cef6b",
+        "question_hash": "a4b4ae3c58",
+        "passage": [
+          {
+            "hint": "Bridging the deep ravine",
+            "bullet": "Each soldier cut one hundred stakes for a huge earth ramp → pushed forward two hundred yards Day 1"
+          },
+          {
+            "hint": "Catapults win facing ridge",
+            "bullet": "Firing catapults, slings, and arrows from the mound → Macedonians captured a facing ridge on Day 4"
+          },
+          {
+            "hint": "Fake truce and climb",
+            "bullet": "Spotting defenders' fake surrender for a night escape → Alexander led seven hundred hypaspists first up the cliff"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Engineering like Tyre",
+            "bullet": "Building a giant timber ramp over a mountain chasm → echoed Alexander's sea mole at island Tyre"
+          },
+          {
+            "hint": "Gaining Indian war elephants",
+            "bullet": "Capturing wild elephants after taking Aornus → taught Macedonians how the huge beasts behaved before fighting Porus"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "HUNDRED STAKES",
+            "stem": "To bridge the deep ravine, each soldier cut ____________ wooden stakes and advanced the ramp ____________ on Day 1."
+          },
+          {
+            "badge": "DAY FOUR BREAK",
+            "stem": "Firing heavy Macedonian siege ____________, slings, and arrows from the mound, troops seized a facing ____________ on Day 4."
+          },
+          {
+            "badge": "CLIFF CLIMBERS",
+            "stem": "Alerted to a fake night surrender, Alexander climbed first with seven hundred ____________ and later hunted wild ____________."
+          }
+        ],
+        "watch_out": "Alexander did not just order men up the cliff—he worked beside stake-cutters and climbed first with 700 hypaspists."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "aeaf9268b0",
+        "prose_fp": "afaa3e2c",
+        "question_hash": "b63f0de74b",
+        "passage": [
+          {
+            "hint": "Thunderstorm river crossing",
+            "bullet": "Leaving Craterus as a decoy, Alexander crossed the Hydaspes seventeen miles upstream → surprised Porus in a storm"
+          },
+          {
+            "hint": "Fighting two hundred elephants",
+            "bullet": "Javelin-men drove wounded war elephants back into Porus' ranks → forced the defeated king to surrender"
+          },
+          {
+            "hint": "Honouring Porus and Bucephalas",
+            "bullet": "Alexander restored Porus as an ally and built Bucephala → Ptolemy later struck coins with an elephant scalp"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Ruling distant India safely",
+            "bullet": "Restoring respected King Porus to rule his lands → gave Alexander a strong local ally far from home"
+          },
+          {
+            "hint": "Successor coin propaganda",
+            "bullet": "Ptolemy's elephant-scalp silver coin used Alexander's Indian glory → boosted Ptolemy's own rule in Egypt later"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STORM CROSSING",
+            "stem": "Leaving his veteran general ____________ opposite the camp, Alexander crossed the flooded ____________ seventeen miles upstream during a thunderstorm."
+          },
+          {
+            "badge": "WAR ELEPHANTS",
+            "stem": "In Alexander's bloodiest fight, ____________ drove Porus' two hundred panicked ____________ back until the king yielded."
+          },
+          {
+            "badge": "VICTORY COIN",
+            "stem": "After old Bucephalas died, Alexander founded ____________, and Ptolemy later struck coins showing an ____________ headdress."
+          }
+        ],
+        "watch_out": "Remember why Ptolemy struck the elephant-scalp coin years later—it showed his own claim to Alexander's conquering prestige."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "456ca4c556",
+        "prose_fp": "bd268404",
+        "question_hash": "f7dec38b12",
+        "passage": [
+          {
+            "hint": "Seventy-day monsoon rot",
+            "bullet": "Seventy days of monsoon rain rusted armour → rumours of vast Ganges armies with bigger elephants terrified troops"
+          },
+          {
+            "hint": "Coenus speaks for veterans",
+            "bullet": "Weeping troops stayed silent until general Coenus begged → pleaded for scarred veterans to see Macedonia again"
+          },
+          {
+            "hint": "Twelve altars save face",
+            "bullet": "Three days sulking in his tent failed to move troops → Alexander blamed river omens and turned back"
+          }
+        ],
+        "context": [
+          {
+            "hint": "First defeat by army",
+            "bullet": "No Persian or Indian king stopped Alexander's advance → only his own exhausted Macedonian soldiers forced him back"
+          },
+          {
+            "hint": "Achilles-style sulk",
+            "bullet": "Hiding inside his tent for three days echoed Homer's Achilles → yet veterans still refused another march"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "MONSOON EXHAUSTION",
+            "stem": "After seventy days of ____________ rain, troops feared vast empires and bigger elephants beyond the ____________."
+          },
+          {
+            "badge": "COENUS SPEAKS UP",
+            "stem": "While weeping soldiers stayed silent, veteran general ____________ begged Alexander to let scarred survivors return to ____________."
+          },
+          {
+            "badge": "SAVING FACE",
+            "stem": "After sulking just like ____________ for three days, Alexander blamed bad river sacrifices, built ____________ altars, and turned back."
+          }
+        ],
+        "watch_out": "Alexander did not admit his men defeated him—he used bad river sacrifices and twelve stone altars to turn back with dignity."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "1a63560de1",
+        "prose_fp": "51151fc0",
+        "question_hash": "8cea9820dc",
+        "passage": [
+          {
+            "hint": "Fierce river war south",
+            "bullet": "Building a thousand ships on the Hydaspes → Alexander fought south through the Malli tribe toward the ocean"
+          },
+          {
+            "hint": "Trapped inside Mallian wall",
+            "bullet": "When scaling ladders snapped behind him → Alexander leaped alone inside the Mallian fort and took an arrow"
+          },
+          {
+            "hint": "Sacred shield saves king",
+            "bullet": "Peucestas shielded the collapsed king with Troy's sacred buckler → terrified troops broke in and surgeons saved him"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Proving his courage again",
+            "bullet": "Angry after the Hyphasis mutiny, Alexander jumped alone into danger → wanted to shame cautious soldiers"
+          },
+          {
+            "hint": "Lasting lung damage",
+            "bullet": "The three-foot arrow into his lung scarred Alexander's health → left him weaker during the brutal desert march"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "RIVER FLEET",
+            "stem": "Building a fleet of ____________ on the Hydaspes, Alexander fought south against the Indian ____________ tribe in 325 BC."
+          },
+          {
+            "badge": "NEAR-FATAL ARROW",
+            "stem": "After ladders snapped, Alexander leaped inside the citadel and took a three-foot ____________ into his ____________."
+          },
+          {
+            "badge": "TROJAN BUCKLER",
+            "stem": "His loyal royal bodyguard ____________ defended the fallen king using ____________ sacred buckler until Macedonians stormed the wall."
+          }
+        ],
+        "watch_out": "The return down the Indus was no peaceful trip home—Alexander almost died inside the Mallian citadel before reaching the ocean."
+      }
+    ],
+    "lesson_4_1": [
+      {
+        "stage": 1,
+        "prose_hash": "7d8652d14a",
+        "prose_fp": "46d8ac02",
+        "question_hash": "fb857a6b52",
+        "passage": [
+          {
+            "hint": "Two risky desert goals",
+            "bullet": "Marching across the Gedrosian coast to dig wells for Nearchus' fleet → also let Alexander try outdoing King Cyrus"
+          },
+          {
+            "hint": "Forced into scorching dunes",
+            "bullet": "Monsoon winds delayed ships while cliffs pushed Alexander inland → trapped his column for sixty days of heat"
+          },
+          {
+            "hint": "Starving baggage and families",
+            "bullet": "Starving men secretly killed baggage animals → exhausted soldiers, women, and children perished in wind-blown sand"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Safer northern army route",
+            "bullet": "Veteran Craterus led heavy troops and elephants safely north → proved Alexander chose the deadly desert route himself"
+          },
+          {
+            "hint": "Punishing or reckless?",
+            "bullet": "Critics later wondered if Alexander risked the desert out of pothos → or to punish men for Hyphasis"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "SUPPLYING THE FLEET",
+            "stem": "While heavy units under ____________ marched north, Alexander crossed the Gedrosian coast to supply Admiral ____________ fleet."
+          },
+          {
+            "badge": "OUTDOING CYRUS",
+            "stem": "Coastal cliffs forced Alexander inland across ____________ days of dunes while trying to outdo Persian king ____________."
+          },
+          {
+            "badge": "DESERT LOSSES",
+            "stem": "Starving soldiers secretly slaughtered baggage ____________ and ____________ while exhausted camp-followers were left behind on dunes."
+          }
+        ],
+        "watch_out": "Explain why Alexander took the Gedrosian route: supplying Nearchus' ships mattered, yet his pothos to beat Cyrus turned reckless."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "2bc37a25da",
+        "prose_fp": "30075a16",
+        "question_hash": "9080b0d22f",
+        "passage": [
+          {
+            "hint": "Helmet of shared thirst",
+            "bullet": "Given one helmet of water, Alexander poured it onto the sand → lifted morale by sharing every soldier's thirst"
+          },
+          {
+            "hint": "Deadly overnight flash flood",
+            "bullet": "A sudden flash flood swept down a dry riverbed → drowned sleeping camp-followers, women, and children"
+          },
+          {
+            "hint": "Purging greedy governors",
+            "bullet": "Returning to Persia in 324 BC, Alexander restored Cyrus' tomb → executed corrupt governors like Susa's satrap Abulites"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Betting on his death",
+            "bullet": "Wounded in India and lost in Gedrosia → greedy governors ruled like tyrants expecting Alexander never to return"
+          },
+          {
+            "hint": "Honouring Persian founder",
+            "bullet": "Fixing Cyrus' robbed tomb at Pasargadae → showed Persian subjects Alexander respected their greatest founding king"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "WATER ON SAND",
+            "stem": "When scouts offered a ____________ in the desert, Alexander poured it onto the ____________ so all shared equal thirst."
+          },
+          {
+            "badge": "RIVERBED DISASTER",
+            "stem": "Soon after the desert march, a sudden overnight ____________ drowned camp-followers, ____________, and children."
+          },
+          {
+            "badge": "CORRUPT GOVERNORS",
+            "stem": "Restoring Persian founding King ____________ looted tomb at Pasargadae, Alexander executed corrupt officials including Susa's satrap ____________."
+          }
+        ],
+        "watch_out": "Alexander's water gesture inspired fighting men, yet flash floods and desert thirst still killed vast numbers of camp-followers."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "082bdf63d3",
+        "prose_fp": "434b0702",
+        "question_hash": "8cae9d7d35",
+        "passage": [
+          {
+            "hint": "Two royal Persian brides",
+            "bullet": "Already wed to Roxane, Alexander married Stateira and Parysatis → joined both royal Persian lines to his throne"
+          },
+          {
+            "hint": "Ninety-couch Persian feast",
+            "bullet": "Inside a ninety-couch pavilion, brides kissed grooms by Persian custom → Hephaestion wed Darius' younger daughter Drypetis"
+          },
+          {
+            "hint": "Eighty noble officer weddings",
+            "bullet": "Craterus, Ptolemy, Nearchus, and eighty companions wed Iranian brides → received rich dowries to merge elite families"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Uniting royal bloodlines",
+            "bullet": "Marrying daughters of Darius III and Artaxerxes III → blocked rival Persian princes from claiming separate royal rights"
+          },
+          {
+            "hint": "Keeping Hephaestion closest",
+            "bullet": "Letting Hephaestion marry Drypetis meant their future children → would be first cousins to Alexander's own heirs"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DOUBLE WEDDING",
+            "stem": "Already married to Roxane, Alexander wed Darius' daughter ____________ and Artaxerxes' daughter ____________ at Susa."
+          },
+          {
+            "badge": "ROYAL COUSINS",
+            "stem": "Inside a ninety-couch pavilion, closest friend ____________ married Darius' younger daughter ____________ by Persian custom."
+          },
+          {
+            "badge": "COMPANION BRIDES",
+            "stem": "Craterus, Ptolemy, Nearchus, and ____________ companions received noble Persian and ____________ brides with generous dowries."
+          }
+        ],
+        "watch_out": "Notice the political aim at Susa: forcing eighty officers to take Iranian brides by Persian rites angered proud Macedonians."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "b827220266",
+        "prose_fp": "4047f35e",
+        "question_hash": "78e92a9831",
+        "passage": [
+          {
+            "hint": "Anonymous camp debt relief",
+            "bullet": "Alexander stacked twenty thousand talents on camp tables → cleared soldiers' loans without recording any names"
+          },
+          {
+            "hint": "Gifts for Asian wives",
+            "bullet": "Ten thousand soldiers married to Asian women received royal gifts → briefly smoothed anger after Susa's weddings"
+          },
+          {
+            "hint": "Thirty thousand Asian recruits",
+            "bullet": "Thirty thousand drilled Asian epigoni and new eastern cavalry → made veterans fear Alexander planned to replace them"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Broken Companion pride",
+            "bullet": "Enrolling Bactrians and Sogdians into the elite Companion cavalry → broke the proud monopoly of Macedonian nobles"
+          },
+          {
+            "hint": "Babylon over Pella",
+            "bullet": "Building his court in Mesopotamia instead of returning to Pella → convinced veterans Macedon was no longer home"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAMP DEBT RELIEF",
+            "stem": "Ordering huge piles of ____________ stacked on camp tables, Alexander cleared every soldier's ____________ without recording names."
+          },
+          {
+            "badge": "SOLDIER WEDDING GIFTS",
+            "stem": "Eager to calm his army, Alexander registered over ____________ Macedonians married to Asian women for wedding ____________."
+          },
+          {
+            "badge": "NEW ASIAN UNITS",
+            "stem": "Gratitude vanished when thirty thousand ____________ marched into Susa and eastern riders joined the ____________ cavalry."
+          }
+        ],
+        "watch_out": "Explain why gold gifts failed to keep peace—seeing 30,000 armed Asian youths made veterans feel disposable."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "37805d7e29",
+        "prose_fp": "93cad568",
+        "question_hash": "fa42bc2edd",
+        "passage": [
+          {
+            "hint": "Discharge sparks Opis mutiny",
+            "bullet": "Sent home as old and unfit, veterans jeered about father Ammon → furious Alexander executed thirteen ringleaders"
+          },
+          {
+            "hint": "Forming Persian guard units",
+            "bullet": "Alexander locked his palace and formed Persian Foot Companions → starving, weeping veterans begged outside the gates"
+          },
+          {
+            "hint": "Kinsmen feast and return",
+            "bullet": "Calling weeping troops his kinsmen at a nine-thousand-guest feast → Alexander sent ten thousand veterans home with Craterus"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Mocking Zeus Ammon",
+            "bullet": "Shouting that Alexander should fight alongside father Ammon → attacked both his Asian plans and divine claim"
+          },
+          {
+            "hint": "Sending veterans home gently",
+            "bullet": "Honourable discharge under trusted traditionalist Craterus → let Alexander keep loyal Persian-trained troops without losing Macedonian respect"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "AMMON TAUNT",
+            "stem": "Jeered by veterans at ____________ to campaign with his father ____________, Alexander executed thirteen mutiny ringleaders."
+          },
+          {
+            "badge": "PERSIAN GUARD THREAT",
+            "stem": "Locking himself indoors, Alexander began forming Persian ____________ and Royal Squadrons until weeping troops begged outside."
+          },
+          {
+            "badge": "KINSFOLK FEAST",
+            "stem": "Sharing a reconciliation feast with ____________ guests, Alexander called soldiers kinsmen before ____________ led ten thousand home."
+          }
+        ],
+        "watch_out": "Compare Hyphasis and Opis: at Hyphasis the men forced Alexander back, whereas at Opis Alexander broke the mutiny completely."
+      }
+    ],
+    "lesson_4_2": [
+      {
+        "stage": 1,
+        "prose_hash": "f9daf07c58",
+        "prose_fp": "a2bc8cb3",
+        "question_hash": "050434cbe5",
+        "passage": [
+          {
+            "hint": "Achilles and Patroclus pair",
+            "bullet": "Childhood friends from Pella and Mieza → crowned Achilles' and Patroclus' tombs together at Troy in 334 BC"
+          },
+          {
+            "hint": "He too is Alexander",
+            "bullet": "When Darius' mother bowed to taller Hephaestion at Issus → Alexander smiled and called him another Alexander"
+          },
+          {
+            "hint": "Total loyalty in Asia",
+            "bullet": "Unlike other senior Macedonians, Hephaestion never opposed Persian customs → stayed the one friend Alexander trusted completely"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Rare lifelong court bond",
+            "bullet": "As older commanders Parmenio and Cleitus clashed or died → Hephaestion grew even closer to the king"
+          },
+          {
+            "hint": "Homer's tragic shadow",
+            "bullet": "Modelling themselves on Achilles and Patroclus → foreshadowed Alexander's extreme grief when Hephaestion later died young"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "BOYS AT MIEZA",
+            "stem": "Educated as boys at ____________, Alexander honoured Achilles at Troy while ____________ crowned the tomb of Patroclus."
+          },
+          {
+            "badge": "ROYAL MISTAKE",
+            "stem": "After Issus, Darius' mother ____________ bowed to taller Hephaestion until Alexander said he too is ____________."
+          },
+          {
+            "badge": "UNBROKEN TRUST",
+            "stem": "Alone among senior Macedonian companions, Hephaestion never opposed Alexander's ____________ ambitions."
+          }
+        ],
+        "watch_out": "Notice why Hephaestion survived while Parmenio and Cleitus fell—he enthusiastically backed Alexander's Asian vision instead of challenging it."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "357069c0b9",
+        "prose_fp": "2bf5a73a",
+        "question_hash": "a835fd1c0a",
+        "passage": [
+          {
+            "hint": "Rising military rank",
+            "bullet": "After Gaugamela and Philotas' fall → Hephaestion led cavalry, bridged rivers, backed proskynesis, and became Chiliarch"
+          },
+          {
+            "hint": "Deadly clash with Craterus",
+            "bullet": "Married to Darius' daughter Drypetis, Hephaestion clashed with Craterus → both even drew swords in India"
+          },
+          {
+            "hint": "Two kinds of loyalty",
+            "bullet": "Alexander called Hephaestion lover of Alexander and Craterus lover of the king → separated private love from tradition"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Persian-style chief minister",
+            "bullet": "Taking the Persian title Chiliarch gave Hephaestion vast power → fed jealousy among traditional Macedonian generals"
+          },
+          {
+            "hint": "Split at the top",
+            "bullet": "Balancing Hephaestion and Craterus kept rival court factions busy → yet left Craterus sent home before crisis struck"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "GRAND VIZIER",
+            "stem": "Wounded in battle at ____________ and loyal over proskynesis, Hephaestion rose to become ____________, or imperial grand vizier."
+          },
+          {
+            "badge": "RIVAL COMMANDERS",
+            "stem": "Clashing fiercely in India, Hephaestion and traditionalist ____________ drew ____________ until Alexander stepped between them."
+          },
+          {
+            "badge": "TWO LOYALTIES",
+            "stem": "Alexander fondly called Hephaestion ____________, lover of Alexander, whereas Craterus was ____________, lover of the king."
+          }
+        ],
+        "watch_out": "Always quote Alexander's exact contrast between philalexandros and philobasileus—it explains why Hephaestion backed Persian reforms while Craterus resisted."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "802f487587",
+        "prose_fp": "e751cc51",
+        "question_hash": "fcafa741b1",
+        "passage": [
+          {
+            "hint": "Ecbatana festival and fever",
+            "bullet": "After heavy drinking at Ecbatana's Greek festival → thirty-two-year-old Hephaestion fell ill with a seven-day burning fever"
+          },
+          {
+            "hint": "Deadly seventh-day meal",
+            "bullet": "While doctor Glaucias watched the theatre, hungry Hephaestion broke his diet → ate chicken and drank chilled wine"
+          },
+          {
+            "hint": "Too late from races",
+            "bullet": "Rushing back from boys' stadium races → Alexander arrived moments after his dearest friend died"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Alcohol and weak health",
+            "bullet": "Years of campaign wounds and heavy banquet drinking → made high-fever infections far deadlier in Alexander's court"
+          },
+          {
+            "hint": "Sudden shock for Alexander",
+            "bullet": "Because Hephaestion seemed to be recovering by day seven → his sudden death shattered Alexander completely"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "FESTIVAL FEVER",
+            "stem": "During grand festivals at ____________ in 324 BC, Hephaestion collapsed with a burning ____________ lasting seven days."
+          },
+          {
+            "badge": "BROKEN DIET",
+            "stem": "While his Greek physician ____________ visited the theatre, Hephaestion ate a ____________ and drank chilled wine."
+          },
+          {
+            "badge": "DEAD TOO SOON",
+            "stem": "Summoned urgently from the boys' ____________, Alexander sprinted back moments too late to save ____________."
+          }
+        ],
+        "watch_out": "Notice Arrian 7.14 blames Hephaestion's broken diet of boiled fowl and wine, not poison, for his sudden relapse."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "c50fa06ca5",
+        "prose_fp": "2418b03b",
+        "question_hash": "0cee1c5c3b",
+        "passage": [
+          {
+            "hint": "Mourning like Achilles",
+            "bullet": "Weeping over Hephaestion's corpse for three days → Alexander cut his hair, cropped horses' manes, and silenced music"
+          },
+          {
+            "hint": "Persian fire and doctor",
+            "bullet": "Alexander put out the Persian sacred fire → most writers say he also executed doctor Glaucias for neglect"
+          },
+          {
+            "hint": "Arrian doubts temple tale",
+            "bullet": "Critics claimed he burned Asclepius' healing temple → Arrian doubts this un-Greek tale as slander fitting Xerxes"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Courtiers copy royal grief",
+            "bullet": "Shrewd officers like Eumenes piled gold onto Hephaestion's funeral bier → tried to win nervous Alexander's favour"
+          },
+          {
+            "hint": "Omen of royal death",
+            "bullet": "Putting out the Persian sacred fire only happened when a king died → frightened Persian subjects"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "HOMERIC GRIEF",
+            "stem": "Modelling his mourning on ____________ weeping for Patroclus, Alexander refused food for ____________ days."
+          },
+          {
+            "badge": "SACRED FIRE OUT",
+            "stem": "Cutting his hair and silencing music, Alexander put out the ____________ and reportedly executed physician ____________."
+          },
+          {
+            "badge": "TEMPLE RUMOUR",
+            "stem": "Even sober Greek historian ____________ doubts hostile claims that Alexander destroyed ____________ healing temple as un-Greek hubris."
+          }
+        ],
+        "watch_out": "Do not accept the destroyed Asclepius temple as proven fact—Arrian 7.14 explicitly warns it sounds like anti-Alexander slander."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "4a1ad1b934",
+        "prose_fp": "b07a9b5b",
+        "question_hash": "b3863d8ce5",
+        "passage": [
+          {
+            "hint": "Cossaean mountain slaughter",
+            "bullet": "Alexander crushed fierce Cossaean hill-tribes in winter → Plutarch grimly called it a blood offering for Hephaestion"
+          },
+          {
+            "hint": "Permanent honour at court",
+            "bullet": "Refusing to name another Chiliarch → Alexander kept Hephaestion's name on his cavalry unit while Perdiccas carried him home"
+          },
+          {
+            "hint": "Siwah names him Hero",
+            "bullet": "Zeus Ammon refused full godhood yet allowed Hero sacrifices → Alexander planned a giant ten-thousand-talent pyre"
+          }
+        ],
+        "context": [
+          {
+            "hint": "No trusted friend left",
+            "bullet": "Losing Hephaestion left Alexander isolated and suspicious → surrounded by rival generals awaiting his next move"
+          },
+          {
+            "hint": "Hero versus full god",
+            "bullet": "Granting Hero worship instead of full godhood showed Siwah's priests → still kept a line between mortals and Zeus"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "WINTER OFFERING",
+            "stem": "Only a brutal winter campaign crushing ____________ hill-tribes roused Alexander from his grief, called a ____________ by Plutarch."
+          },
+          {
+            "badge": "EMPTY POST",
+            "stem": "Refusing ever to name another ____________, Alexander had ____________ carry Hephaestion's corpse toward Babylon."
+          },
+          {
+            "badge": "DIVINE HERO",
+            "stem": "Asked to grant godhood, ____________ allowed sacrifices to Hephaestion as a ____________ while Alexander planned a huge pyre."
+          }
+        ],
+        "watch_out": "Be exact on Siwah's answer: Zeus Ammon did not declare Hephaestion a full Olympian god, only a worshipped Hero."
+      }
+    ],
+    "lesson_4_3": [
+      {
+        "stage": 1,
+        "prose_hash": "7fc3ae4514",
+        "prose_fp": "bd4517a5",
+        "question_hash": "508773fbce",
+        "passage": [
+          {
+            "hint": "Chaldean priests' warning",
+            "bullet": "Babylon's Chaldean priests warned Alexander against entering facing west → he suspected greed over temple funds and entered anyway"
+          },
+          {
+            "hint": "Dark omens in sky",
+            "bullet": "Fighting ravens, a liverless sacrifice, and a blown diadem → convinced superstitious onlookers that royal death loomed"
+          },
+          {
+            "hint": "Stranger on empty throne",
+            "bullet": "An escaped prisoner silently sat on Alexander's golden throne in royal robes → shocked priests read it as doom"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Babylon's unfinished temple",
+            "bullet": "Alexander planned to rebuild Bel-Marduk's ruined temple → Chaldean priests feared losing huge temple wealth left in their care"
+          },
+          {
+            "hint": "Ancient scapegoat ritual",
+            "bullet": "In Babylonian custom, placing a stranger on the throne → sometimes meant taking bad luck away from the real king"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PRIESTLY WARNING",
+            "stem": "Citing an oracle of Bel-Marduk, Babylon's ____________ priests begged Alexander not to enter facing ____________."
+          },
+          {
+            "badge": "DROPPED DIADEM",
+            "stem": "Inside Babylon, ravens fought overhead and wind blew Alexander's ____________ onto ancient tombs in the ____________ marshes."
+          },
+          {
+            "badge": "THRONE STRANGER",
+            "stem": "Most ominously, an escaped ____________ sat silently upon Alexander's empty ____________ wearing his royal robes."
+          }
+        ],
+        "watch_out": "Ancient biographers highlight these Babylon omens to build tragic doom—Alexander himself suspected the priests wanted to guard temple money."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "35469568ba",
+        "prose_fp": "0a2a3217",
+        "question_hash": "8985691a7d",
+        "passage": [
+          {
+            "hint": "Suspicion of regent Antipater",
+            "bullet": "Olympias' angry letters turned Alexander against regent Antipater → Craterus rode west to replace him"
+          },
+          {
+            "hint": "Cassander laughs at bowing",
+            "bullet": "Antipater's son Cassander laughed at Persians performing proskynesis → Alexander slammed his head into a palace wall"
+          },
+          {
+            "hint": "Plans to invade Arabia",
+            "bullet": "Even amid dark court fear, Alexander dredged Babylon's harbour → gathered warships to invade coastal Arabia next"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Remembering Parmenio's fate",
+            "bullet": "Parmenio's sudden murder warned Antipater never to come to Babylon in person → sent Cassander in his place"
+          },
+          {
+            "hint": "Cassander's lifelong hatred",
+            "bullet": "Bruised and terrified by Alexander's outburst → Cassander later murdered Olympias, Roxane, and Alexander's son after 323 BC"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "RECALL FEARS",
+            "stem": "Stirred by angry letters from ____________, Alexander grew distrustful of regent ____________ and ordered Craterus to replace him."
+          },
+          {
+            "badge": "WALL ASSAULT",
+            "stem": "When Antipater's eldest son ____________ laughed at Persians performing ____________, furious Alexander slammed his head against a wall."
+          },
+          {
+            "badge": "ARABIAN FLEET",
+            "stem": "Restless despite dark omens, Alexander dredged a vast Babylon ____________ and gathered warships to conquer ____________."
+          }
+        ],
+        "watch_out": "Notice the link between Cassander's beating and later poison rumours—Plutarch stresses Cassander hated Alexander for the rest of his life."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "ad3ffef4bc",
+        "prose_fp": "932db649",
+        "question_hash": "fcc03cf45e",
+        "passage": [
+          {
+            "hint": "Fever after Medius' party",
+            "bullet": "Drinking late at Medius' party in late May 323 BC → Alexander developed an escalating twelve-day fever"
+          },
+          {
+            "hint": "Daily Royal Journal logs",
+            "bullet": "Royal Journals record Alexander bathing and sacrificing daily from his couch → still planning Arabian sailing dates"
+          },
+          {
+            "hint": "Silent farewell to troops",
+            "bullet": "Speechless in cooler palace gardens, Alexander let weeping soldiers file past → greeted each man with his eyes"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Why troops forced doors",
+            "bullet": "Rumours spread that bodyguards were hiding the king's death → veterans demanded proof by seeing Alexander alive"
+          },
+          {
+            "hint": "Value of Royal Journals",
+            "bullet": "Day-by-day entries in the Ephemerides provide strong contemporary evidence → supporting gradual fever over sudden poison"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "MEDIUS PARTY",
+            "stem": "After feasting with Nearchus in late May ____________, Alexander fell sick after drinking with ____________ of Larissa."
+          },
+          {
+            "badge": "ROYAL JOURNALS",
+            "stem": "Quoted by Plutarch and Arrian, the ____________ describe a ____________ fever during which Alexander still briefed officers."
+          },
+          {
+            "badge": "SILENT FAREWELL",
+            "stem": "When grieving soldiers forced the doors open, speechless Alexander raised his head and greeted them with his ____________."
+          }
+        ],
+        "watch_out": "Use the Royal Journals carefully—they prove a twelve-day fever while Alexander stayed active for days, contradicting instant-poison tales."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "8ac448f97e",
+        "prose_fp": "0aa84a1b",
+        "question_hash": "c4f7cc77cf",
+        "passage": [
+          {
+            "hint": "Leaving power to strongest",
+            "bullet": "Asked who should inherit his empire, dying Alexander whispered kratisto → left his crown to the strongest"
+          },
+          {
+            "hint": "Fever, wounds, and wine",
+            "bullet": "Most credible evidence points to Mesopotamia's fever → striking a body worn down by old battle wounds and wine"
+          },
+          {
+            "hint": "Rejected mule-hoof poison tale",
+            "bullet": "Olympias blamed Antipater and Styx poison in a mule's hoof → Plutarch and Arrian dismiss it as later propaganda"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Why Olympias blamed Antipater",
+            "bullet": "Accusing Antipater's family of murder five years later → helped Olympias excuse killing his relatives in Macedon"
+          },
+          {
+            "hint": "Uncorrupted corpse proof",
+            "bullet": "Writers argued Alexander's body stayed fresh in summer heat → offered as proof against deadly poison"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "FINAL WHISPER",
+            "stem": "After consulting healing god ____________, companions heard dying Alexander leave his kingdom to the ____________."
+          },
+          {
+            "badge": "NATURAL EXPLANATION",
+            "stem": "The Royal Journals support a twelve-day ____________ in scorching Mesopotamia striking a body weakened by ____________ and wine."
+          },
+          {
+            "badge": "POISON RUMOUR",
+            "stem": "About five years later ____________ accused Antipater and ____________ of smuggling Styx poison in a mule's hoof for Iolaus."
+          }
+        ],
+        "watch_out": "Never accept the mule-hoof poison rumour at face value—both Plutarch and Arrian reject it as bitter Successor propaganda."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "a624009a7c",
+        "prose_fp": "743abe25",
+        "question_hash": "f1323620de",
+        "passage": [
+          {
+            "hint": "No adult royal heir",
+            "bullet": "Dying at thirty-two with Roxane still pregnant → left no adult heir to hold Alexander's vast empire together"
+          },
+          {
+            "hint": "Generals carve up empire",
+            "bullet": "Rival generals fought over his empire immediately → Ptolemy even hijacked Alexander's embalmed corpse for Alexandria"
+          },
+          {
+            "hint": "Arrian's final balanced praise",
+            "bullet": "Arrian urges judging Alexander by extraordinary conquests → not solely by his hot temper or Persian dress"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Ptolemy steals the body",
+            "bullet": "Burying Alexander inside Egyptian Alexandria → gave Ptolemy huge religious authority over rival Macedonian generals"
+          },
+          {
+            "hint": "Lasting Greek-Asian legacy",
+            "bullet": "New cities and Ammon-horned coins kept Alexander's fame alive → centuries after his generals split his empire"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PREGNANT WIDOW",
+            "stem": "Dead in Babylon aged ____________ years and eight months, Alexander left ____________ pregnant with no adult heir."
+          },
+          {
+            "badge": "STOLEN CORPSE",
+            "stem": "As rival generals split the empire, ____________ hijacked Alexander's embalmed body and buried it in ____________."
+          },
+          {
+            "badge": "ARRIAN'S VERDICT",
+            "stem": "At the end of his history, ____________ urges readers not to fixate only on anger or ____________."
+          }
+        ],
+        "watch_out": "End with Arrian's balanced view: recognise Alexander's brutality and temper, yet explain why his conquests reshaped the ancient world."
+      }
+    ]
+  }
+}

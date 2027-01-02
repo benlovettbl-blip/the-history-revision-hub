@@ -1,0 +1,3638 @@
+{
+  "unit_id": "british_america",
+  "plain_english_verified": true,
+  "lessons": {
+    "lesson_1": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Twelve grew to thirteen",
+            "bullet": "Treaty of Utrecht opened peace in 1713 → Georgia joined the twelve Atlantic colonies in 1733"
+          },
+          {
+            "hint": "Coastal population",
+            "bullet": "Roughly 360,000 colonists hugged tidal rivers → lived within fifty miles of the sea for trade"
+          },
+          {
+            "hint": "Three distinct regions",
+            "bullet": "New England built ships, Middle Colonies exported grain, South grew tobacco and rice → geography shaped local wealth"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Atlantic trade ties",
+            "bullet": "Each port city shipped raw goods east → relied on Britain and the West Indies for profits"
+          },
+          {
+            "hint": "Regional variety",
+            "bullet": "Cold rocky northern soil differed from warm southern plains → produced rival social structures"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "THREE REGIONS",
+            "stem": "While New England relied on ____________ and fishing, the Middle Colonies shipped ____________ through Philadelphia."
+          },
+          {
+            "badge": "SOUTHERN PLAINS",
+            "stem": "Virginia, Maryland, and the Carolinas turned coastal plains into ____________ and ____________ estates."
+          },
+          {
+            "badge": "PEACE OF 1713",
+            "stem": "After the Treaty of ____________ in 1713, Georgia joined in ____________ to form thirteen colonies."
+          }
+        ],
+        "watch_out": "Avoid claiming all thirteen colonies already existed in 1713 — Georgia was only founded twenty years later in 1733.",
+        "prose_hash": "899b5d3287",
+        "prose_fp": "71f547cb",
+        "question_hash": "5ff5f1797c"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Population doubled",
+            "bullet": "Large families, lower death rates, and migration lifted numbers past 900,000 by 1741 → coastal farms ran scarce"
+          },
+          {
+            "hint": "Ulster and Rhineland",
+            "bullet": "Scots-Irish fled high rents while Germans escaped war and poverty → arrived via Philadelphia"
+          },
+          {
+            "hint": "Great Wagon Road",
+            "bullet": "Newcomers moved south beside the Appalachians → cleared rocky plots inside Cherokee and Haudenosaunee hunting lands"
+          }
+        ],
+        "context": [
+          {
+            "hint": "High coastal prices",
+            "bullet": "Wealthy families already claimed fertile tidewater soil → pushed poor migrants inland without legal deeds"
+          },
+          {
+            "hint": "Unchecked borderlands",
+            "bullet": "Distant London lacked funds to police western woods → friction grew on every colony’s edge"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "MIGRANT ORIGINS",
+            "stem": "Thousands of ____________ arrived from Ulster, alongside ____________ families leaving warfare in the Rhineland."
+          },
+          {
+            "badge": "INLAND ROUTE",
+            "stem": "Landing at Philadelphia, newcomers travelled the ____________ Road into the Appalachian ____________."
+          },
+          {
+            "badge": "POPULATION SURGE",
+            "stem": "Between 1713 and 1741, the colonial population doubled to over ____________, squeezing coastal land."
+          }
+        ],
+        "watch_out": "Do not describe the backcountry as empty wilderness — powerful Indigenous nations actively hunted and claimed those valleys.",
+        "prose_hash": "7a359d8d3b",
+        "prose_fp": "e37fdf4b",
+        "question_hash": "5108a63c74"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Coastal gentleman elite",
+            "bullet": "Wealthy planters and merchants imported silk, tea, and silver → looked down on poorer inland settlers"
+          },
+          {
+            "hint": "Backcountry grievances",
+            "bullet": "Frontier farmers paid eastern taxes yet received few roads, courts, or forts → resentment built steadily"
+          },
+          {
+            "hint": "Faith and class splits",
+            "bullet": "Scots-Irish Presbyterians clashed with pacifist Philadelphia Quakers → poor whites competed near enslaved labour"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Distinct dialects",
+            "bullet": "New arrivals spoke different languages and worshipped outside official churches → sharpened cultural mistrust"
+          },
+          {
+            "hint": "Unequal representation",
+            "bullet": "Older coastal counties held most assembly seats → left growing inland regions outnumbered"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "ELITE VS FRONTIER",
+            "stem": "Coastal elites in Boston and ____________ modelled themselves on British gentlemen, scorning poorer ____________ farmers."
+          },
+          {
+            "badge": "TAX COMPLAINT",
+            "stem": "Backcountry settlers resented paying eastern ____________ while receiving no roads, courts, or ____________."
+          },
+          {
+            "badge": "PENNSYLVANIA SPLIT",
+            "stem": "In Pennsylvania, Scots-Irish ____________ clashed sharply with pacifist ____________ leaders."
+          }
+        ],
+        "watch_out": "Avoid treating white colonists as one united group — deep east-versus-west class and religious tensions divided them.",
+        "prose_hash": "7620c645ca",
+        "prose_fp": "e0cd3b33",
+        "question_hash": "ed2b0813f0"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Three thousand miles away",
+            "bullet": "Board of Trade orders took six weeks or more across the Atlantic → Britain governed lightly"
+          },
+          {
+            "hint": "Royal governors",
+            "bullet": "King George I and II appointed governors to enforce trade laws and militia → yet depended on local cooperation"
+          },
+          {
+            "hint": "Power of the purse",
+            "bullet": "Elected assemblies like Virginia’s House of Burgesses controlled taxes and salaries → trained colonists in self-rule"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Narrow voting base",
+            "bullet": "Only white male property owners could vote → elites still dominated local colonial politics"
+          },
+          {
+            "hint": "Habit of consent",
+            "bullet": "Paying taxes only by local vote became normal → made later London taxes feel outrageous"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "OCEAN DISTANCE",
+            "stem": "Orders from the ____________ of Trade took at least ____________ weeks to cross the Atlantic."
+          },
+          {
+            "badge": "LOCAL POWER",
+            "stem": "Virginia’s House of ____________ voted local taxes and even paid the royal ____________ salary."
+          },
+          {
+            "badge": "SELF-RULE HABIT",
+            "stem": "Controlling taxation taught colonists to expect ____________ before paying new imperial dues."
+          }
+        ],
+        "watch_out": "Do not assume royal governors held absolute power — local assemblies could withhold a governor’s salary to force concessions.",
+        "prose_hash": "a60edbb2fd",
+        "prose_fp": "f09f37d0",
+        "question_hash": "066858daa9"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Active Indigenous nations",
+            "bullet": "Powerful nations beyond the Appalachians traded furs with Britain and France → balanced both empires"
+          },
+          {
+            "hint": "Borderland clashes",
+            "bullet": "Scots-Irish settlers pressed into deer and grazing grounds → peace frayed far more than London pamphlets admitted"
+          },
+          {
+            "hint": "Divided British subjects",
+            "bullet": "By 1741 colonies doubled in size yet lacked unity → each looked east to Britain for trade, law, and defence"
+          }
+        ],
+        "context": [
+          {
+            "hint": "No national identity yet",
+            "bullet": "Colonists saw themselves as proud British subjects → rarely cooperated across colonial borders"
+          },
+          {
+            "hint": "Eastern orientation",
+            "bullet": "Shipping routes connected ports to London faster than to neighbouring colonies → delayed shared politics"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "FRONTIER BALANCE",
+            "stem": "Beyond the Appalachian ridge, Indigenous nations traded ____________ with both ____________ and French agents."
+          },
+          {
+            "badge": "BY 1741",
+            "stem": "Although colonies had confident local ____________, they remained divided by geography, ____________, and class."
+          },
+          {
+            "badge": "LOYAL SUBJECTS",
+            "stem": "Every region still looked eastward across the ____________ for trade, law, and ____________."
+          }
+        ],
+        "watch_out": "Never call the thirteen colonies an emerging American nation in 1741 — loyalty to Britain still ran deep.",
+        "prose_hash": "f49e7accea",
+        "prose_fp": "0be079ae",
+        "question_hash": "b9d71b8749"
+      }
+    ],
+    "lesson_2": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Trade with Britain",
+            "bullet": "Colonies sent tobacco, rice, and timber east → bought British cloth, iron tools, tea, and ceramics"
+          },
+          {
+            "hint": "West Indies lifeline",
+            "bullet": "Northern ports shipped fish, flour, staves, and horses south → received sugar, molasses, and rum"
+          },
+          {
+            "hint": "Fragile sea profits",
+            "bullet": "Merchants depended on safe shipping lanes → losing one ship could ruin a whole year’s profit"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Mercantile links",
+            "bullet": "British laws steered valuable crops toward home ports → tied prosperity to Atlantic shipping"
+          },
+          {
+            "hint": "Shared stakes",
+            "bullet": "Northern food exports fed Caribbean sugar estates → connected every colony’s income"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "EASTBOUND CARGO",
+            "stem": "Colonial ports shipped Chesapeake ____________, Carolina rice, and timber east to ____________, Bristol, and Glasgow."
+          },
+          {
+            "badge": "CARIBBEAN LINK",
+            "stem": "Northern ships traded salted fish and flour to Jamaica and ____________ for sugar, ____________, and rum."
+          },
+          {
+            "badge": "SEA LANE RISK",
+            "stem": "Because prosperity relied on trade, one ____________ ship could destroy a merchant’s yearly profit."
+          }
+        ],
+        "watch_out": "Remember colonies traded with BOTH Britain and the West Indies — Caribbean food sales funded northern purchases of British goods.",
+        "prose_hash": "0e7a0c9b75",
+        "prose_fp": "518d8e75",
+        "question_hash": "5fbaf4bd34"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Jobless privateers",
+            "bullet": "Peace in 1713 dismissed thousands of wartime sailors → many turned to piracy from lawless Nassau"
+          },
+          {
+            "hint": "Black Sam Bellamy",
+            "bullet": "Seized over fifty ships including the Whydah → wrecked in a Cape Cod storm in April 1717"
+          },
+          {
+            "hint": "Blackbeard’s blockade",
+            "bullet": "Edward Teach terrified merchants with smoking fuses → blockaded Charleston in May 1718 for medicine"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Economic damage",
+            "bullet": "Pirates spiked marine insurance rates and delayed deliveries → hurt both London and colonial traders"
+          },
+          {
+            "hint": "Unpoliced haven",
+            "bullet": "Nassau in the Bahamas lacked a royal governor → let crews refit openly between raids"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PIRATE HAVEN",
+            "stem": "After 1713 peace left ____________ unemployed, many based themselves at ____________ in the Bahamas."
+          },
+          {
+            "badge": "TWO CAPTAINS",
+            "stem": "____________ seized over fifty vessels including Whydah, while ____________ blockaded Charleston in May 1718."
+          },
+          {
+            "badge": "TRADE COST",
+            "stem": "Raiders pushed up shipping ____________ costs and disrupted busy Atlantic lanes."
+          }
+        ],
+        "watch_out": "Do not confuse Bellamy with Blackbeard — Bellamy drowned off Cape Cod in 1717 before Blackbeard’s 1718 Charleston blockade.",
+        "prose_hash": "24eda56583",
+        "prose_fp": "f6eb2248",
+        "question_hash": "ddc2cc0ad9"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Royal pardon carrot",
+            "bullet": "King George I’s September 1717 Proclamation forgave pirates who surrendered → roughly 400 accepted at Nassau"
+          },
+          {
+            "hint": "Piracy Act stick",
+            "bullet": "Allowed colonial vice-admiralty courts to try pirates without local juries → ended slow London transport"
+          },
+          {
+            "hint": "Cash bounties",
+            "bullet": "Law offered heavy rewards for capturing pirate ships alive or dead → spurred bold naval hunts"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Woodes Rogers arrives",
+            "bullet": "Former privateer took governorship of Nassau → restored royal law and rebuilt harbour forts"
+          },
+          {
+            "hint": "Precedent set",
+            "bullet": "Non-jury maritime courts sped convictions → reappeared later against colonial smugglers"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "ROYAL PARDON",
+            "stem": "King George I’s 1717 Proclamation offered a full ____________ to pirates surrendering before September ____________."
+          },
+          {
+            "badge": "TOUGHER COURTS",
+            "stem": "The Piracy Act let colonial ____________ courts try raiders quickly without local ____________."
+          },
+          {
+            "badge": "NASSAU SURRENDER",
+            "stem": "Around four hundred pirates surrendered at Nassau when Governor ____________ arrived."
+          }
+        ],
+        "watch_out": "Explain both halves of Britain’s 1717 policy — pardon alone was backed by non-jury courts and naval bounties.",
+        "prose_hash": "387fa247aa",
+        "prose_fp": "55fedd8b",
+        "question_hash": "563e301bf9"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Bribery and return",
+            "bullet": "Blackbeard accepted the pardon then returned to raiding → Spotswood suspected North Carolina took bribes"
+          },
+          {
+            "hint": "Spotswood acted alone",
+            "bullet": "Funded two shallow-draft sloops and a £100 bounty → refused to wait for slow London orders"
+          },
+          {
+            "hint": "Ocracoke Inlet battle",
+            "bullet": "Lieutenant Robert Maynard cornered Blackbeard on 22 November 1718 → killed him in deck combat"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Virginia tobacco stake",
+            "bullet": "Spotswood feared piracy would wreck Chesapeake exports → gave him urgent economic motive"
+          },
+          {
+            "hint": "Grim deterrent",
+            "bullet": "Blackbeard’s head hung from the bowsprit → warned passing sailors that royal power struck hard"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "VIRGINIA ACTION",
+            "stem": "Governor ____________ paid for two shallow sloops plus a £____________ bounty without waiting on London."
+          },
+          {
+            "badge": "FINAL BATTLE",
+            "stem": "On 22 November 1718, Lieutenant ____________ defeated Blackbeard at ____________ Inlet."
+          },
+          {
+            "badge": "WHY ACT NOW",
+            "stem": "Spotswood feared piracy was wrecking Chesapeake ____________ exports and blamed Carolina corruption."
+          }
+        ],
+        "watch_out": "Do not say the Royal Navy fleet wiped out Blackbeard alone — Governor Spotswood personally hired private sloops to send Maynard.",
+        "prose_hash": "f35d7e1c5a",
+        "prose_fp": "13afe575",
+        "question_hash": "7021617c74"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Public executions",
+            "bullet": "Hangings in Boston, Williamsburg, and Charleston displayed bodies in iron chains → deterred future raiders"
+          },
+          {
+            "hint": "Naval patrols expanded",
+            "bullet": "Regular Royal Navy frigates guarded lanes from New England to Jamaica → large fleets cleared by mid-1720s"
+          },
+          {
+            "hint": "Boom and sharper lesson",
+            "bullet": "Insurance fell and trade surged → yet colonists saw London would use non-jury courts and force for profit"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Safer convoys",
+            "bullet": "Chesapeake tobacco fleets sailed predictably → lifted customs duties and colonial income"
+          },
+          {
+            "hint": "Imperial authority",
+            "bullet": "Clearing Nassau proved royal law could reach distant American coasts when trade suffered"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PORT DETERRENCE",
+            "stem": "Trials and public hangings across Boston, ____________, and Charleston proved ____________ authority reached America."
+          },
+          {
+            "badge": "TRADE RECOVERY",
+            "stem": "By the mid-1720s, freight ____________ dropped as Royal Navy ____________ patrolled coastal lanes."
+          },
+          {
+            "badge": "POLITICAL LESSON",
+            "stem": "Colonists saw London willingly used ____________ courts and force whenever trade faced danger."
+          }
+        ],
+        "watch_out": "Avoid ending with piracy simply vanishing — link its defeat directly to lower insurance, booming trade, and tougher royal policing.",
+        "prose_hash": "76b41b225c",
+        "prose_fp": "09ab74a6",
+        "question_hash": "3a3417e83a"
+      }
+    ],
+    "lesson_3": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "First Atlantic leg",
+            "bullet": "Bristol and Liverpool ships carried cloth, iron, copper, and guns to West Africa → traded for kidnapped people"
+          },
+          {
+            "hint": "The Middle Passage",
+            "bullet": "Captives chained below deck for six to ten weeks → roughly one in seven died from disease or despair"
+          },
+          {
+            "hint": "Profitable return leg",
+            "bullet": "Ships sold survivors in the West Indies or mainland → sailed back loaded with sugar, tobacco, and rice"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Triangular commerce",
+            "bullet": "British factories, African coasts, and colonial estates fed one interlocking wealth cycle"
+          },
+          {
+            "hint": "Human toll",
+            "bullet": "Commercial prosperity masked extreme brutality inflicted on millions of stolen lives"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "OUTWARD LEG",
+            "stem": "British ships left Bristol and ____________ carrying cloth, iron bars, ____________, and guns to West Africa."
+          },
+          {
+            "badge": "MIDDLE PASSAGE",
+            "stem": "Captives faced a six-to-ten-week crossing where roughly ____________ in ____________ died below deck."
+          },
+          {
+            "badge": "RETURN CARGO",
+            "stem": "Homebound ships carried sugar, molasses, ____________, and rice straight back to Britain."
+          }
+        ],
+        "watch_out": "Never describe the Atlantic trade triangle purely as neutral business — centre the human suffering of the Middle Passage.",
+        "prose_hash": "c0e7092826",
+        "prose_fp": "783efb8b",
+        "question_hash": "f702f163c3"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Declining servants",
+            "bullet": "Rising English wages cut indentured migrant flow after 1700 → freed servants also demanded land"
+          },
+          {
+            "hint": "Chattel slavery shift",
+            "bullet": "Planters passed lifelong enslaved status from mother to child → locked permanent unpaid workforce"
+          },
+          {
+            "hint": "Chesapeake tobacco wealth",
+            "bullet": "Enslaved Africans cured and packed heavy hogsheads → formed nearly forty per cent of Virginia by 1740"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Skilled constant work",
+            "bullet": "Tobacco demanded attentive labour from seedbed to wharf → drove year-round planter control"
+          },
+          {
+            "hint": "Elite planter rise",
+            "bullet": "Free labour built Virginia’s richest gentry families sitting atop colonial politics"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "LABOUR SHIFT",
+            "stem": "After 1700, rising ____________ wages cut indentured servants, pushing planters toward lifelong ____________ slavery."
+          },
+          {
+            "badge": "INHERITED STATUS",
+            "stem": "New colonial laws passed enslaved status from ____________ to ____________ permanently."
+          },
+          {
+            "badge": "BY 1740",
+            "stem": "Enslaved Africans made up nearly ____________ per cent of ____________ population."
+          }
+        ],
+        "watch_out": "Be exact about timing — Virginia relied heavily on indentured servants in the 1600s before rapidly shifting after 1700.",
+        "prose_hash": "870f0ac936",
+        "prose_fp": "f2a125c9",
+        "question_hash": "3041c5fe8d"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Rice Coast expertise",
+            "bullet": "Settlers lacked wet-swamp skills → bought captives from Sierra Leone and Senegal for tidal-dam knowledge"
+          },
+          {
+            "hint": "Brutal task system",
+            "bullet": "Daily quotas forced ditch-digging and hoeing in malaria swamps → deaths exceeded births continuously"
+          },
+          {
+            "hint": "Black majority anxiety",
+            "bullet": "Fresh slave cargoes pushed enslaved numbers nearly two to one over whites by 1720 → fed deep fear"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Export boom",
+            "bullet": "Carolina rice fed European and Caribbean markets → enriched Charleston’s planter elite"
+          },
+          {
+            "hint": "Continuous imports",
+            "bullet": "High swamp mortality kept slave ships constantly unloading fresh captives"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STOLEN SKILLS",
+            "stem": "South Carolina planters targeted West Africa’s ____________ Coast for expert knowledge of tidal ____________ and milling."
+          },
+          {
+            "badge": "TASK SYSTEM",
+            "stem": "Under the harsh ____________ system, enslaved workers dug ditches inside ____________-ridden swamps."
+          },
+          {
+            "badge": "DEMOGRAPHIC SHIFT",
+            "stem": "By 1720, enslaved Africans outnumbered white colonists in South Carolina by nearly ____________ to ____________."
+          }
+        ],
+        "watch_out": "Avoid claiming enslaved Africans were unskilled labourers — planters deliberately exploited West African rice-farming mastery.",
+        "prose_hash": "d98645e079",
+        "prose_fp": "f5b6e9b3",
+        "question_hash": "25f66a931b"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Stripped legal rights",
+            "bullet": "Slave codes barred marriage, land ownership, literacy, and testifying against whites → erased legal protection"
+          },
+          {
+            "hint": "Broken families",
+            "bullet": "Estate debts or planter deaths triggered public auctions → tore parents and children apart"
+          },
+          {
+            "hint": "Fugitive punishments",
+            "bullet": "Runaway ads, bloodhounds, and night patrols hunted escapees → whippings, collars, or West Indies sale"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Fear behind laws",
+            "bullet": "Harsher penalties expanded alongside plantation size → showed elites relied on terror"
+          },
+          {
+            "hint": "Persistent resistance",
+            "bullet": "Despite cruel punishments, thousands still risked escaping every single year"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "SLAVE CODES",
+            "stem": "Colonial laws barred enslaved people from marrying, owning ____________, reading, or ____________ against whites."
+          },
+          {
+            "badge": "FUGITIVE HUNTS",
+            "stem": "White ____________ guarded roads at night while cash rewards and ____________ hunted runaways."
+          },
+          {
+            "badge": "PUNISHMENT",
+            "stem": "Captured fugitives faced whipping, iron collars, branding, or sale to ____________ sugar mills."
+          }
+        ],
+        "watch_out": "Do not suggest harsh laws ended escapes — runaway notices in colonial newspapers prove fugitives resisted continually.",
+        "prose_hash": "c8eb129682",
+        "prose_fp": "ae1cf223",
+        "question_hash": "4e91328ddd"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Georgia’s 1735 ban",
+            "bullet": "James Oglethorpe wanted small white farms as a buffer near Spain → trustees banned slavery in 1735"
+          },
+          {
+            "hint": "Malcontents protested",
+            "bullet": "Settlers struggled in swamps beside rich Carolina rice estates → illegally hired enslaved workers across the river"
+          },
+          {
+            "hint": "Ban repealed in 1751",
+            "bullet": "Relentless lobbying forced Parliament to overturn the ban → slavery anchored every colony by mid-century"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Strategic border",
+            "bullet": "Trustees feared armed enslaved uprisings so close to Spanish Florida’s rival garrison"
+          },
+          {
+            "hint": "Economic pressure",
+            "bullet": "Profit envy overpowered moral and security concerns within sixteen years"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TRUSTEE GOAL",
+            "stem": "James ____________ founded Georgia in 1733 as a buffer against Spanish ____________ and banned slavery in 1735."
+          },
+          {
+            "badge": "REPEAL LOBBY",
+            "stem": "Angry settlers nicknamed ____________ lobbied London fiercely to copy South Carolina’s ____________ wealth."
+          },
+          {
+            "badge": "OUTCOME",
+            "stem": "Parliament overturned Georgia’s slavery ban in ____________, locking slavery across every colony."
+          }
+        ],
+        "watch_out": "Distinguish Georgia’s 1733 founding from its 1735 ban and 1751 repeal — never claim Georgia never permitted slavery.",
+        "prose_hash": "dc22886c35",
+        "prose_fp": "85122073",
+        "question_hash": "02cfced00f"
+      }
+    ],
+    "lesson_4": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Spanish sanctuary decree",
+            "bullet": "Spain offered freedom and land to runaways converting to Catholicism → aimed to weaken Carolina’s economy"
+          },
+          {
+            "hint": "Fort Mose established",
+            "bullet": "Opened in 1738 north of St. Augustine → first legally sanctioned free Black town in North America"
+          },
+          {
+            "hint": "Francisco Menéndez",
+            "bullet": "Formerly enslaved Mandinka commander led Fort Mose’s garrison → inspired escape attempts 200 miles north"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Everyday resistance",
+            "bullet": "Slow work and broken tools accompanied bolder dreams of reaching Florida’s border"
+          },
+          {
+            "hint": "Geopolitical weapon",
+            "bullet": "Imperial rivalry between Britain and Spain directly destabilised Carolina plantations"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "SANCTUARY OFFER",
+            "stem": "Spain promised freedom and ____________ to escaped people who converted to ____________ and served Florida."
+          },
+          {
+            "badge": "FORT MOSE",
+            "stem": "Founded in ____________ near St. Augustine, Fort Mose became North America’s first free ____________ town."
+          },
+          {
+            "badge": "COMMANDER",
+            "stem": "Formerly enslaved Mandinka leader Francisco ____________ commanded Fort Mose’s armed militia."
+          }
+        ],
+        "watch_out": "Never claim Spain freed runaways purely out of kindness — shelter was a sharp military tactic weakening rival Britain.",
+        "prose_hash": "1b2c0b87a6",
+        "prose_fp": "0f9a5bc6",
+        "question_hash": "7f423894bd"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Kongolese leadership",
+            "bullet": "On 9 September 1739, literate leader Jemmy gathered twenty fighters by the Stono River → knew guns and drums"
+          },
+          {
+            "hint": "March for liberty",
+            "bullet": "Raided Hutchinson’s store and marched south shouting Liberty → swelled near eighty to one hundred rebels"
+          },
+          {
+            "hint": "Militia suppression",
+            "bullet": "Lieutenant Governor William Bull summoned mounted white militia → surrounded rebels, killed dozens, hanged survivors"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Sunday timing",
+            "bullet": "Rebels struck while white planters attended church → exploited relaxed morning surveillance"
+          },
+          {
+            "hint": "Biggest revolt",
+            "bullet": "Largest armed uprising of enslaved people across British North America’s colonial era"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STONO SPARK",
+            "stem": "On 9 September ____________, Jemmy led roughly twenty fighters beside the ____________ River outside Charleston."
+          },
+          {
+            "badge": "GOAL AND RAID",
+            "stem": "Raiding ____________ store for guns, nearly a hundred rebels marched south shouting ____________."
+          },
+          {
+            "badge": "DEFEAT",
+            "stem": "Lieutenant Governor William ____________ raised mounted white ____________ who crushed the march by nightfall."
+          }
+        ],
+        "watch_out": "Avoid calling Stono a spontaneous riot — Kongolese military training, Sunday timing, and Florida’s direction prove careful planning.",
+        "prose_hash": "8baf413743",
+        "prose_fp": "217ee9a8",
+        "question_hash": "4784e56434"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Heavy death toll",
+            "bullet": "More than twenty whites and forty rebels died → shattered planters’ illusion of plantation safety"
+          },
+          {
+            "hint": "Negro Act restrictions",
+            "bullet": "Banned growing food, group meetings, earning money, drums, and literacy → fined careless planters"
+          },
+          {
+            "hint": "Ten-year import tax",
+            "bullet": "Taxed African imports heavily to slow South Carolina’s Black majority → never ended slavery"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Century-long blueprint",
+            "bullet": "South Carolina’s 1740 law became the harsh model for southern policing past 1850"
+          },
+          {
+            "hint": "Control over signalling",
+            "bullet": "Banning drums and reading targeted tools that let rebels coordinate revolts"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "NEW RESTRICTIONS",
+            "stem": "The 1740 ____________ Act banned enslaved people from using ____________, earning money, or learning to read."
+          },
+          {
+            "badge": "SLOWING IMPORTS",
+            "stem": "A heavy ten-year tax on importing ____________ tried to curb South Carolina’s Black ____________."
+          },
+          {
+            "badge": "PLANTER PENALTY",
+            "stem": "White planters faced stiff ____________ if they failed to monitor their workforce closely."
+          }
+        ],
+        "watch_out": "Do not say the Negro Act ended slavery — it tightened surveillance while leaving lifelong enslavement fully intact.",
+        "prose_hash": "dacc0649f1",
+        "prose_fp": "67a09ba2",
+        "question_hash": "9f2ac359c7"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Fort George fires",
+            "bullet": "After a harsh winter, ten fires hit New York in March–April 1741 → burned governor’s Fort George house"
+          },
+          {
+            "hint": "Mary Burton’s motive",
+            "bullet": "Sixteen-year-old servant faced jail → promised freedom and £100 to name arson conspirators"
+          },
+          {
+            "hint": "Widening accusations",
+            "bullet": "Accused tavernkeeper John Hughson, poor whites, and enslaved men like Caesar and Prince → fed Stono fear"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Urban enslaved labour",
+            "bullet": "Nearly one-fifth of New York City was enslaved → worked on docks and inside elite homes"
+          },
+          {
+            "hint": "Stolen silver spark",
+            "bullet": "Real tavern theft merged rapidly with wild rumours of organised rebellion"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CITY PANIC",
+            "stem": "After ten sudden fires struck in ____________ 1741, magistrates feared a ____________-style uprising."
+          },
+          {
+            "badge": "KEY WITNESS",
+            "stem": "Sixteen-year-old servant Mary ____________ was promised freedom and £____________ to name suspects."
+          },
+          {
+            "badge": "DEMOGRAPHICS",
+            "stem": "Enslaved Africans formed nearly ____________-____________ of New York City’s population."
+          }
+        ],
+        "watch_out": "Always separate Stono’s real armed march from New York’s courtroom panic driven by pressured witness testimony.",
+        "prose_hash": "fb1fbf35d6",
+        "prose_fp": "f921afd1",
+        "question_hash": "4ab3cec613"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "John Ury arrested",
+            "bullet": "When Burton hinted Catholic spies backed the fires, prosecutors charged teacher John Ury as a Spanish priest"
+          },
+          {
+            "hint": "Brutal court sentences",
+            "bullet": "Judge Daniel Horsmanden oversaw execution of thirty Black men and four whites → seventy banished"
+          },
+          {
+            "hint": "Abrupt August collapse",
+            "bullet": "Trials stopped in August 1741 once Burton accused wealthy citizens → historians debate if any grand plot existed"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Anti-Catholic fear",
+            "bullet": "War with Spain made colonists obsess over hidden foreign spies inside Protestant cities"
+          },
+          {
+            "hint": "Fragile security",
+            "bullet": "Both Stono and New York revealed colonial wealth rested on nervous terror and surveillance"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "SPANISH FEAR",
+            "stem": "Prosecutors arrested teacher John ____________ as a suspected ____________ priest backing the fires."
+          },
+          {
+            "badge": "EXECUTIONS",
+            "stem": "Judge Daniel ____________ pushed trials ahead, executing ____________ Black men and four whites."
+          },
+          {
+            "badge": "TRIAL COLLAPSE",
+            "stem": "Magistrates ended the trials in ____________ 1741 once Burton started accusing ____________ citizens."
+          }
+        ],
+        "watch_out": "Never state the 1741 conspiracy as proven fact — historians still question whether anything existed beyond theft and arson.",
+        "prose_hash": "0f36136dd6",
+        "prose_fp": "bdbdb985",
+        "question_hash": "b6204caffb"
+      }
+    ],
+    "lesson_5": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Mercantilism theory",
+            "bullet": "Colonies existed to enrich Britain → Navigation Acts kept tobacco and sugar on British ships"
+          },
+          {
+            "hint": "Closed buying market",
+            "bullet": "Colonists had to buy manufactured cloth, glass, and tools straight from Britain → boosted home industry"
+          },
+          {
+            "hint": "Salutary neglect",
+            "bullet": "Walpole quietly ignored minor breaches while trade profits flowed → trained merchants to resist strict rules"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Cheap imperial rule",
+            "bullet": "Light enforcement saved London administrative costs while colonies defended themselves"
+          },
+          {
+            "hint": "Future collision",
+            "bullet": "Decades of relaxed rules made later 1760s enforcement feel like sudden tyranny"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "ECONOMIC THEORY",
+            "stem": "Under ____________, the Navigation Acts forced prized exports like tobacco onto ____________ ships."
+          },
+          {
+            "badge": "LIGHT TOUCH",
+            "stem": "Prime Minister Robert ____________ followed salutary ____________, ignoring minor smuggling while profits grew."
+          },
+          {
+            "badge": "LONG EFFECT",
+            "stem": "Years of relaxed enforcement taught merchants to view strict ____________ as an outrage."
+          }
+        ],
+        "watch_out": "Do not confuse salutary neglect with total freedom — Navigation Acts remained law, just weakly enforced.",
+        "prose_hash": "f5ac6f2f9b",
+        "prose_fp": "381800cc",
+        "question_hash": "855ec88eb6"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Sixpence foreign tax",
+            "bullet": "Parliament passed the 1733 Molasses Act to protect British West Indies planters → slapped 6d per gallon"
+          },
+          {
+            "hint": "Widespread smuggling",
+            "bullet": "Northern rum distillers slipped French and Dutch molasses into quiet coves → forged papers and bribed guards"
+          },
+          {
+            "hint": "Sympathetic local juries",
+            "bullet": "Colonial juries rarely convicted neighbours dodging taxes → turned the Act into a dead letter"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Rum economy",
+            "bullet": "Cheap foreign molasses kept New England distilleries and fishing crews profitable"
+          },
+          {
+            "hint": "Low revenue yield",
+            "bullet": "Steep taxes simply pushed respected traders into routine law-breaking"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "MOLASSES TAX",
+            "stem": "Parliament’s ____________ Act of 1733 placed a steep ____________-per-gallon duty on foreign molasses."
+          },
+          {
+            "badge": "SMUGGLING METHODS",
+            "stem": "Northern crews unloaded French molasses at night, forged ____________ papers, and bribed ____________."
+          },
+          {
+            "badge": "COURT FAILURE",
+            "stem": "Local colonial ____________ almost never convicted neighbours accused of dodging duties."
+          }
+        ],
+        "watch_out": "Remember the 1733 tax aimed to protect British sugar islands rather than raise major cash for London.",
+        "prose_hash": "17cb58d101",
+        "prose_fp": "41be4d41",
+        "question_hash": "b0fc5084da"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Corrupt deputy system",
+            "bullet": "Modest pay fostered routine bribes → many officials stayed in England hiring cheap colonial deputies"
+          },
+          {
+            "hint": "Hostile port crowds",
+            "bullet": "Even honest collectors faced furious mobs and protective local courts → respected elites smuggled openly"
+          },
+          {
+            "hint": "Heavy net loss",
+            "bullet": "London collected roughly £2,000 a year while paying £7,000 to run customs → pushed tougher 1760s taxes"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Merchant power",
+            "bullet": "Smuggling families often sat in colonial assemblies → blocked local reform of harbour policing"
+          },
+          {
+            "hint": "Tight war budgets",
+            "bullet": "Losing £5,000 a year looked absurd once Britain faced massive postwar debt"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "ABSENT OFFICIALS",
+            "stem": "Appointed collectors stayed comfortably in ____________ while cheap ____________ took bribes in America."
+          },
+          {
+            "badge": "CUSTOMS GAP",
+            "stem": "Britain collected roughly £____________ per year while spending £____________ to staff customs offices."
+          },
+          {
+            "badge": "FUTURE IMPACT",
+            "stem": "Chronic revenue losses pushed London toward harsher ____________ taxes during the 1760s."
+          }
+        ],
+        "watch_out": "Contrast the £2,000 collected with the £7,000 spent — that exact gap explains why Britain overhauled customs in 1764.",
+        "prose_hash": "e35a37ef43",
+        "prose_fp": "4cd875d4",
+        "question_hash": "ebcb5b3b2e"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Beavers and deerskins",
+            "bullet": "Northern beaver pelts fed London hatters while Charleston exported hundreds of thousands of deerskins"
+          },
+          {
+            "hint": "Failed trade licensing",
+            "bullet": "Dishonest traders ignored Britain’s exchange rules and sold cheap rum → drove Indigenous hunters into debt"
+          },
+          {
+            "hint": "French forest rivals",
+            "bullet": "French coureurs de bois offered better metal tools, gifts, and clan ties → turned trade into imperial rivalry"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Weak frontier reach",
+            "bullet": "Britain could not station inspectors across thousands of miles of Appalachian forests"
+          },
+          {
+            "hint": "Diplomacy through goods",
+            "bullet": "Generous French gift-giving built stronger early alliances across the Great Lakes"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY EXPORTS",
+            "stem": "Northern ____________ pelts supplied London hatters, while southern traders shipped ____________ from Charleston."
+          },
+          {
+            "badge": "TRADER ABUSES",
+            "stem": "Unlicensed colonial traders used cheap ____________ to push Indigenous hunters into ____________."
+          },
+          {
+            "badge": "FRENCH EDGE",
+            "stem": "French ____________ de bois lived among Great Lakes nations, offering gifts and better ____________ tools."
+          }
+        ],
+        "watch_out": "Avoid viewing the fur trade as purely economic — gifts, marriages, and honour made it core frontier diplomacy.",
+        "prose_hash": "55a2343b7d",
+        "prose_fp": "1cce0438",
+        "question_hash": "f6ace5eb80"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Strategic balance",
+            "bullet": "Haudenosaunee and Cherokee played Britain against France → kept guns, blankets, and respect high"
+          },
+          {
+            "hint": "Protecting independence",
+            "bullet": "Competing empires prevented either power dominating Indigenous homelands → smart diplomatic leverage"
+          },
+          {
+            "hint": "Frayed by 1741",
+            "bullet": "Smuggling looked normal, customs bled cash, and Ohio fur rivalry edged both empires toward war"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Indigenous agency",
+            "bullet": "Powerful confederacies controlled trade terms rather than obeying London or Paris"
+          },
+          {
+            "hint": "End of peace",
+            "bullet": "Rising inland ambitions meant Britain’s relaxed first phase was rapidly expiring"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PLAYING RIVALS",
+            "stem": "Both the ____________ Confederacy and the ____________ played Britain against France for better trade."
+          },
+          {
+            "badge": "DIPLOMATIC GOAL",
+            "stem": "Keeping rival empires competing protected Indigenous ____________ and favourable prices."
+          },
+          {
+            "badge": "ON THE EDGE",
+            "stem": "By 1741, Britain and France edged closer to war over valuable ____________ Valley furs."
+          }
+        ],
+        "watch_out": "Never portray Indigenous nations as passive victims in 1741 — they skillfully exploited imperial rivalry to stay independent.",
+        "prose_hash": "5e13d9db6d",
+        "prose_fp": "91493325",
+        "question_hash": "135c0d1afa"
+      }
+    ],
+    "lesson_6": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Formal established churches",
+            "bullet": "Congregationalists in New England and Anglicans in the South read stiff notes for wealthy pew-holders"
+          },
+          {
+            "hint": "Backcountry isolation",
+            "bullet": "Frontier families faced twenty-mile muddy rides to cold formal services → felt spiritually forgotten"
+          },
+          {
+            "hint": "Hunger for revival",
+            "bullet": "Ministers feared booming trade bred greed → ordinary colonists craved warm personal faith"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Tax-supported clergy",
+            "bullet": "Official churches reinforced elite social rank across colonial towns"
+          },
+          {
+            "hint": "Fertile ground",
+            "bullet": "Social disruption and migration primed listeners for emotional preaching"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "OFFICIAL CHURCHES",
+            "stem": "Most colonies backed ____________ churches in New England and ____________ churches in the South."
+          },
+          {
+            "badge": "FRONTIER GAP",
+            "stem": "Backcountry Scots-Irish and ____________ families lived miles from formal services and felt left behind."
+          },
+          {
+            "badge": "NEW HUNGER",
+            "stem": "Ordinary colonists hungered for warm, personal ____________ speaking to everyday fears."
+          }
+        ],
+        "watch_out": "Remember early colonists were not irreligious — many simply felt alienated from stiff, wealth-focused official pulpits.",
+        "prose_hash": "7d65bbe430",
+        "prose_fp": "7a379b35",
+        "question_hash": "e71a269b6a"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Northampton sparks",
+            "bullet": "Jonathan Edwards led emotional western Massachusetts conversions starting in 1734 → broke calm routines"
+          },
+          {
+            "hint": "Sinners sermon 1741",
+            "bullet": "Warned sinners hung like a fragile thread over hellfire → left weeping listeners begging mercy"
+          },
+          {
+            "hint": "Personal new birth",
+            "bullet": "Taught salvation demanded heartfelt rebirth rather than paying church taxes or elite birth"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Print spread revivals",
+            "bullet": "Letters and pamphlets carried Edwards’s accounts quickly across neighbouring colonies"
+          },
+          {
+            "hint": "Wave opener",
+            "bullet": "Prepared local hearts for George Whitefield’s massive outdoor tours"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "EARLY SPARK",
+            "stem": "In 1734, minister Jonathan ____________ sparked dramatic conversions in western ____________."
+          },
+          {
+            "badge": "FAMOUS SERMON",
+            "stem": "His 1741 sermon, ____________ in the Hands of an Angry God, warned listeners of hellfire."
+          },
+          {
+            "badge": "CORE MESSAGE",
+            "stem": "Edwards stressed heartfelt personal ____________ rather than wealth or formal church taxes."
+          }
+        ],
+        "watch_out": "Do not mix up Edwards and Whitefield — Edwards sparked regional Massachusetts revivals first, before Whitefield toured everywhere.",
+        "prose_hash": "256a665c5b",
+        "prose_fp": "67cc3029",
+        "question_hash": "0061894aa5"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Outdoor megacrowds",
+            "bullet": "George Whitefield arrived in 1739 with a booming voice → preached outdoors to 20,000 in fields"
+          },
+          {
+            "hint": "Travelling preachers",
+            "bullet": "Inspired hundreds of revivalist preachers riding town to town without scripts → impressed Franklin"
+          },
+          {
+            "hint": "Equal souls message",
+            "bullet": "Told planters, artisans, women, and enslaved Africans all stood equal before God → first shared event"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Transatlantic reach",
+            "bullet": "Whitefield’s seven tours tied Georgia to Maine through newspapers and shared talk"
+          },
+          {
+            "hint": "Bypassing parish walls",
+            "bullet": "Open-air gatherings defied local ministers refusing revivalists into church pulpits"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "MASS PREACHING",
+            "stem": "English evangelist George ____________ arrived in 1739, addressing crowds up to ____________ outdoors."
+          },
+          {
+            "badge": "TRAVELLING CIRCUIT",
+            "stem": "Hundreds of ____________ preachers rode town to town speaking without written ____________."
+          },
+          {
+            "badge": "RADICAL APPEAL",
+            "stem": "Revivalists told rich planters, women, and ____________ Africans every soul stood equal before God."
+          }
+        ],
+        "watch_out": "Note that Benjamin Franklin admired Whitefield’s oratorical power even though Franklin stayed sceptical of strict doctrine.",
+        "prose_hash": "3476ee5ab4",
+        "prose_fp": "258f9e1f",
+        "question_hash": "b99e968924"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Old vs New Lights",
+            "bullet": "Traditional Old Lights slammed hysteria and untrained clergy → New Lights blasted sleepy salaried ministers"
+          },
+          {
+            "hint": "Church splits",
+            "bullet": "Congregations split down the middle across New England and Middle Colonies → Baptists and Methodists surged"
+          },
+          {
+            "hint": "New Light colleges",
+            "bullet": "Revivalists founded Princeton, Brown, Rutgers, and Dartmouth → expanded learning beyond Harvard and Yale"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Southern impact",
+            "bullet": "Baptist and Methodist growth challenged wealthy Anglican gentry dominance across the South"
+          },
+          {
+            "hint": "Lasting institutions",
+            "bullet": "Competitive new colleges multiplied educated voices across the colonies"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TWO CAMPS",
+            "stem": "Traditional ____________ Lights accused revivalists of hysteria, while ____________ Lights attacked formal clergy."
+          },
+          {
+            "badge": "NEW DENOMINATIONS",
+            "stem": "Churches split sharply as ____________ and ____________ grew rapidly across the South."
+          },
+          {
+            "badge": "NEW COLLEGES",
+            "stem": "Revivalists founded ____________, Brown, Rutgers, and Dartmouth to train fresh ministers."
+          }
+        ],
+        "watch_out": "Always match the labels accurately — Old Lights defended traditional order; New Lights embraced emotional revivalism.",
+        "prose_hash": "9643ca5ae3",
+        "prose_fp": "f78fd8e5",
+        "question_hash": "62eac889d6"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Weakened deference",
+            "bullet": "Urging ordinary people to judge their own ministers eroded blind obedience to traditional elites"
+          },
+          {
+            "hint": "Shared American culture",
+            "bullet": "Whitefield’s seven tours created the first shared cultural movement from Georgia to Maine"
+          },
+          {
+            "hint": "Bridge to politics",
+            "bullet": "Questioning church authority in the 1740s made questioning political authority far easier twenty years later"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Enslaved faith",
+            "bullet": "Many enslaved Africans blended Christian hymns with African song and spirit for strength"
+          },
+          {
+            "hint": "Newspapers linked",
+            "bullet": "Reading identical tour reports built quiet cross-colony awareness"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "SOCIAL SHIFT",
+            "stem": "Encouraging people to judge ministers weakened blind ____________ to traditional colonial elites."
+          },
+          {
+            "badge": "FIRST SHARED EVENT",
+            "stem": "Whitefield’s ____________ tours connected readers from ____________ to Maine in one debate."
+          },
+          {
+            "badge": "LONG SHADOW",
+            "stem": "Questioning ____________ authority in the 1740s prepared colonists to question ____________ power later."
+          }
+        ],
+        "watch_out": "Avoid claiming the Great Awakening immediately demanded independence — it reshaped habits of authority decades beforehand.",
+        "prose_hash": "63624bbe66",
+        "prose_fp": "d1c8421f",
+        "question_hash": "ec75f4f2d5"
+      }
+    ],
+    "lesson_7": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Reason over blind faith",
+            "bullet": "Locke and Newton taught natural laws uncovered by experiment and reason → weakened superstition"
+          },
+          {
+            "hint": "Locke’s natural rights",
+            "bullet": "Claimed governments existed only to protect life, liberty, and property → social contract"
+          },
+          {
+            "hint": "Right to resist",
+            "bullet": "If kings broke that contract, citizens could resist → trained a generation of lawyers and planters"
+          }
+        ],
+        "context": [
+          {
+            "hint": "European bridge",
+            "bullet": "Books sailed rapidly from London and Edinburgh straight into colonial shops and studies"
+          },
+          {
+            "hint": "Elite reach first",
+            "bullet": "Educated colonists absorbed Lockean political vocabulary long before 1765 taxes"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "REASON & SCIENCE",
+            "stem": "Thinkers John ____________ and Isaac ____________ taught the universe obeyed discoverable natural laws."
+          },
+          {
+            "badge": "NATURAL RIGHTS",
+            "stem": "Locke argued governments must protect three rights: life, ____________, and ____________."
+          },
+          {
+            "badge": "RESISTANCE IDEA",
+            "stem": "If a king broke the social ____________, citizens held a rightful claim to ____________."
+          }
+        ],
+        "watch_out": "Don’t treat Enlightenment and Awakening as enemies only — both weakened blind obedience to distant rulers.",
+        "prose_hash": "4d0f50a9aa",
+        "prose_fp": "0f53daf8",
+        "question_hash": "80d26113b3"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "High literacy & colleges",
+            "bullet": "New England topped world literacy rates → nine colleges by 1763 taught science, maths, and law"
+          },
+          {
+            "hint": "Newspaper explosion",
+            "bullet": "Colonies jumped from one newspaper in 1704 to over twenty-five by 1763 → sped political debate"
+          },
+          {
+            "hint": "Subscription libraries",
+            "bullet": "Public lending libraries let ordinary tradesmen borrow expensive books for pennies a year"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Future leaders trained",
+            "bullet": "Thomas Jefferson and John Adams studied inside those nine colonial colleges"
+          },
+          {
+            "hint": "Shared information",
+            "bullet": "Fast print turned local town quarrels into colony-wide public arguments"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "HIGHER LEARNING",
+            "stem": "By 1763, ____________ colonial colleges taught science, mathematics, and ____________ alongside theology."
+          },
+          {
+            "badge": "PRINT BOOM",
+            "stem": "Colonial newspapers expanded from just one in ____________ to over ____________ by 1763."
+          },
+          {
+            "badge": "LIBRARY ACCESS",
+            "stem": "Subscription ____________ libraries let ordinary tradesmen borrow costly history and science books."
+          }
+        ],
+        "watch_out": "Note that early public libraries meant member-subscription lending libraries rather than free modern council buildings.",
+        "prose_hash": "b7de7855d4",
+        "prose_fp": "3b2b5e77",
+        "question_hash": "649f731f83"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Runaway printer rise",
+            "bullet": "Franklin arrived in Philadelphia in 1723 → built a sharp colonial printing empire"
+          },
+          {
+            "hint": "Pennsylvania Gazette",
+            "bullet": "Packed its pages with witty essays, news, and bold cartoons → became America’s sharpest paper"
+          },
+          {
+            "hint": "Poor Richard’s Almanack",
+            "bullet": "Launched 1732, selling 10,000 copies yearly → spread thrift, curiosity, and self-improvement"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Catchy nicknames",
+            "bullet": "Pen names let Franklin mock lazy aristocrats safely and win wide ordinary readership"
+          },
+          {
+            "hint": "Plain prose style",
+            "bullet": "Accessible writing reached shopkeepers and farmers beyond college walls"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "SHARP NEWSPAPER",
+            "stem": "Franklin turned the Pennsylvania ____________ into the colonies’ liveliest paper with essays and ____________."
+          },
+          {
+            "badge": "BESTSELLER",
+            "stem": "Launched in 1732, Poor ____________ Almanack sold up to ____________ copies each year."
+          },
+          {
+            "badge": "VALUES TAUGHT",
+            "stem": "Franklin mocked lazy ____________ while praising hard work, thrift, and curiosity."
+          }
+        ],
+        "watch_out": "Keep Franklin’s three examiner roles clear — writer, philanthropist, and intellectual/scientist — and cite facts for each.",
+        "prose_hash": "6e573e3100",
+        "prose_fp": "81391aa8",
+        "question_hash": "4a09d98742"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Civic improvements",
+            "bullet": "Founded volunteer fire company in 1736 and paved muddy streets → solved daily city hazards"
+          },
+          {
+            "hint": "Pennsylvania Hospital",
+            "bullet": "Raised funds in 1751 for America’s first public hospital serving poor colonists"
+          },
+          {
+            "hint": "Libraries and academy",
+            "bullet": "Launched Library Company in 1731 and Academy of Philadelphia in 1749–51 → grew into Penn"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Self-help habit",
+            "bullet": "Civic projects showed colonists could solve local problems without waiting for London"
+          },
+          {
+            "hint": "Practical Enlightenment",
+            "bullet": "Useful service proved knowledge belonged in everyday streets, not dusty shelves"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CITY SAFETY",
+            "stem": "As a ____________, Franklin launched Philadelphia’s first volunteer ____________ company in 1736."
+          },
+          {
+            "badge": "PUBLIC HEALTH",
+            "stem": "In 1751, he funded Pennsylvania ____________, the first public hospital serving ____________ colonists."
+          },
+          {
+            "badge": "FIRST LIBRARY",
+            "stem": "His 1731 Library ____________ of Philadelphia became America’s first lending library."
+          }
+        ],
+        "watch_out": "Separate Franklin’s philanthropy — hospitals, libraries, fire company — from his writing and scientific inventions.",
+        "prose_hash": "eb36387551",
+        "prose_fp": "45cf2956",
+        "question_hash": "af84de1670"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Electricity & inventions",
+            "bullet": "1752 kite test proved lightning was electricity → invented lightning rod, bifocals, and stove without patents"
+          },
+          {
+            "hint": "Albany Congress 1754",
+            "bullet": "Proposed a united colonial defence council against France → published Join, or Die snake cartoon"
+          },
+          {
+            "hint": "Waiting emblem",
+            "bullet": "Assemblies rejected unity as too bold → yet the divided snake returned eleven years later"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Global celebrity",
+            "bullet": "Scientific fame made Franklin Britain and France’s most respected American voice"
+          },
+          {
+            "hint": "Unpatented gifts",
+            "bullet": "Insisting useful inventions belonged freely to humanity cemented his Enlightenment legacy"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KITE TEST",
+            "stem": "Franklin’s ____________ kite experiment proved lightning was ____________, inspiring the lightning rod."
+          },
+          {
+            "badge": "ALBANY PLAN",
+            "stem": "At the 1754 ____________ Congress, he drew the famous ____________ cartoon urging colonial unity."
+          },
+          {
+            "badge": "LONG IMPACT",
+            "stem": "Though assemblies rejected the plan, the divided ____________ symbol waited ready for 1765."
+          }
+        ],
+        "watch_out": "Do not say Join, or Die was drawn for the Stamp Act — Franklin created it in 1754 against France.",
+        "prose_hash": "fd7f298c0b",
+        "prose_fp": "f33d382d",
+        "question_hash": "17590cad6d"
+      }
+    ],
+    "lesson_8": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Frontier war raids",
+            "bullet": "French troops and Wabanaki allies raided New England towns during 1744–48 King George’s War"
+          },
+          {
+            "hint": "Louisbourg captured",
+            "bullet": "Colonial volunteers stunned Europe taking France’s stone fortress in June 1745 → immense colonial pride"
+          },
+          {
+            "hint": "Bitter 1748 handover",
+            "bullet": "Treaty of Aix-la-Chapelle swapped Louisbourg back for India forts → colonists felt betrayed by London"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Global empire lens",
+            "bullet": "Britain judged America alongside Caribbean and Indian trade prizes"
+          },
+          {
+            "hint": "First wedge",
+            "bullet": "Returning hard-won sacrifices bred quiet resentment toward imperial priorities"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "SURPRISE VICTORY",
+            "stem": "In June 1745, colonial volunteers captured France’s stone fortress of ____________."
+          },
+          {
+            "badge": "PEACE SWAP",
+            "stem": "In 1748’s Treaty of ____________, Britain returned Louisbourg in exchange for forts in ____________."
+          },
+          {
+            "badge": "COLONIAL ANGER",
+            "stem": "New Englanders realised London valued global ____________ deals over colonial sacrifices."
+          }
+        ],
+        "watch_out": "Clearly link Louisbourg’s 1745 capture and 1748 return — colonists felt betrayed by the trade-off, not the fighting.",
+        "prose_hash": "aa79743728",
+        "prose_fp": "c0ef570b",
+        "question_hash": "9acce086a7"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Ohio Valley race",
+            "bullet": "Colonial land companies eyed fertile western soil → France built forts like Fort Duquesne to block them"
+          },
+          {
+            "hint": "Stronger French ties",
+            "bullet": "France gave generous gifts and built fewer permanent farms → won early Great Lakes trust"
+          },
+          {
+            "hint": "Indigenous fear",
+            "bullet": "Most Ohio Valley nations backed France → rightly feared British settlers would seize land forever"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Fragile 1748 peace",
+            "bullet": "Both empires knew the Ohio Valley controlled access linking Canada and Louisiana"
+          },
+          {
+            "hint": "Calculated choices",
+            "bullet": "Indigenous nations picked whichever empire posed the smaller threat to ancestral farms"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CONTESTED VALLEY",
+            "stem": "Colonial land companies sought fertile ____________ Valley plots while France built Fort ____________."
+          },
+          {
+            "badge": "ALLIANCE CHOICE",
+            "stem": "Most Ohio nations initially backed ____________ because British ____________ threatened permanent land loss."
+          },
+          {
+            "badge": "FRENCH STRATEGY",
+            "stem": "France relied on generous diplomatic ____________ and fewer sprawling farm settlements."
+          }
+        ],
+        "watch_out": "Avoid saying Indigenous nations fought simply out of habit — they strategically judged British farming as the bigger land threat.",
+        "prose_hash": "d6b8686e30",
+        "prose_fp": "6d8bb5fa",
+        "question_hash": "97d84aa89c"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Washington’s patrol",
+            "bullet": "Sent at twenty-two in 1754 to warn France away → ambushed a French scouting party"
+          },
+          {
+            "hint": "Fort Necessity trap",
+            "bullet": "Built a hasty log ring in a flooded meadow → forced to surrender on 4 July 1754"
+          },
+          {
+            "hint": "Global war spark",
+            "bullet": "Clash in an American forest widened quickly into the massive European Seven Years’ War"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Colonial ignition",
+            "bullet": "Rarely before had an American border skirmish triggered a worldwide European conflict"
+          },
+          {
+            "hint": "Early lesson",
+            "bullet": "Washington learned hard frontier realities before leading armies twenty years later"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "YOUNG OFFICER",
+            "stem": "In 1754, Virginia sent twenty-two-year-old George ____________ into the contested ____________ Valley."
+          },
+          {
+            "badge": "HUMILIATION",
+            "stem": "Outnumbered French and Indigenous fighters forced him to surrender Fort ____________ on 4 July ____________."
+          },
+          {
+            "badge": "WIDER CONFLICT",
+            "stem": "That forest clash ignited the French and Indian War and Europe’s ____________ War."
+          }
+        ],
+        "watch_out": "Note the war began two years earlier in America in 1754 than Europe’s official Seven Years’ War in 1756.",
+        "prose_hash": "9452d580d4",
+        "prose_fp": "40a73b98",
+        "question_hash": "9d1f6f9a54"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Arrogant regular march",
+            "bullet": "General Braddock scorned colonial advice and Indigenous allies → cut a wide road marching in tight columns"
+          },
+          {
+            "hint": "Monongahela ambush",
+            "bullet": "French and Indigenous fighters attacked from dense flank trees → redcoats fired blindly in panic"
+          },
+          {
+            "hint": "Shocking casualties",
+            "bullet": "Over 900 killed or wounded including Braddock → Washington escaped with four bullet holes in his coat"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Tactical mismatch",
+            "bullet": "Open-field European volley drills failed utterly inside thick Appalachian forest"
+          },
+          {
+            "hint": "Shattered prestige",
+            "bullet": "Colonists started doubting British generals understood American fighting"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "RIGID TACTICS",
+            "stem": "General Edward ____________ ignored colonial advice, marching redcoats in tight ____________ columns."
+          },
+          {
+            "badge": "FOREST AMBUSH",
+            "stem": "Near the ____________ River, flank attacks left over ____________ British troops killed or wounded."
+          },
+          {
+            "badge": "EARLY DOUBT",
+            "stem": "Seeing regular troops crushed shook colonial faith in British ____________."
+          }
+        ],
+        "watch_out": "Explain WHY Braddock lost — dismissing Indigenous diplomacy plus rigid European tactics inside dense woodland.",
+        "prose_hash": "ca36179538",
+        "prose_fp": "63c5c44a",
+        "question_hash": "4f2018843c"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Disastrous 1755–57",
+            "bullet": "Assemblies bickered over war bills → British generals lost key forts across New York"
+          },
+          {
+            "hint": "Fort William Henry",
+            "bullet": "Surrendered in August 1757 → retreating prisoners attacked amid broken promises of plunder"
+          },
+          {
+            "hint": "Brink of defeat",
+            "bullet": "Over a hundred deaths fuelled colonial panic → Britain risked losing America without new leadership"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Colonial divisions",
+            "bullet": "Refusal to fund joint defence left vulnerable frontier towns exposed to sudden raids"
+          },
+          {
+            "hint": "Stage set for Pitt",
+            "bullet": "Total crisis finally forced London to replace cautious ministers"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "POLITICAL DRIFT",
+            "stem": "Colonial assemblies argued bitterly over paying for ____________, leaving frontier towns terrified."
+          },
+          {
+            "badge": "AUGUST 1757",
+            "stem": "After Fort ____________ surrendered, retreating British prisoners suffered over a ____________ deaths."
+          },
+          {
+            "badge": "URGENT NEED",
+            "stem": "By late 1757, Britain faced disaster unless bold new ____________ arrived from London."
+          }
+        ],
+        "watch_out": "Always place Fort William Henry in the low point before William Pitt seized control in late 1757.",
+        "prose_hash": "e80a450c24",
+        "prose_fp": "ceca8fa1",
+        "question_hash": "67919ff6ea"
+      }
+    ],
+    "lesson_9": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "America-first gamble",
+            "bullet": "William Pitt poured borrowed cash into North America → paid colonial assemblies directly for troops and wagons"
+          },
+          {
+            "hint": "Younger commanders",
+            "bullet": "Replaced ageing cautious generals with energetic leaders → boosted morale and speed"
+          },
+          {
+            "hint": "Royal Navy blockade",
+            "bullet": "Sealed European French ports → starved New France of soldiers, powder, and food"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Soaring war debt",
+            "bullet": "Pitt’s winning spending sent Britain’s national debt spiralling upward"
+          },
+          {
+            "hint": "Cooperative surge",
+            "bullet": "Reimbursing colonies ended years of assembly foot-dragging over costs"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "NEW STRATEGY",
+            "stem": "William ____________ borrowed heavily to pay colonial ____________ directly for raising troops and wagons."
+          },
+          {
+            "badge": "NAVAL CHOKE",
+            "stem": "Britain’s Royal ____________ blockaded French ports, starving New France of ____________ and food."
+          },
+          {
+            "badge": "HIDDEN COST",
+            "stem": "Pitt’s massive spending sent Britain’s national ____________ soaring to record levels."
+          }
+        ],
+        "watch_out": "Remember Pitt did NOT conquer New France with money alone — sea blockade plus younger generals multiplied colonial troop strength.",
+        "prose_hash": "444c120bdd",
+        "prose_fp": "92b18811",
+        "question_hash": "5d0d3edea0"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Treaty of Easton",
+            "bullet": "Signed October 1758 with thirteen nations incl. Haudenosaunee, Delaware, and Shawnee → promised no western farms"
+          },
+          {
+            "hint": "France abandoned",
+            "bullet": "With navy cutting French supplies, Indigenous nations stepped back from defending France"
+          },
+          {
+            "hint": "Forts captured",
+            "bullet": "Britain retook Louisbourg and seized abandoned Fort Duquesne → renamed it Fort Pitt within one year"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Broken promise ahead",
+            "bullet": "Easton’s pledge to halt Appalachian settlement became explosive once France surrendered"
+          },
+          {
+            "hint": "Opening St. Lawrence",
+            "bullet": "Retaking Louisbourg cleared the sea highway straight toward Quebec"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "OCTOBER 1758",
+            "stem": "The Treaty of ____________ united Britain with thirteen Indigenous nations, promising to halt ____________ settlement."
+          },
+          {
+            "badge": "SUMMER WINS",
+            "stem": "Britain recaptured ____________ and renamed abandoned Fort Duquesne as Fort ____________."
+          },
+          {
+            "badge": "MOMENTUM FLIP",
+            "stem": "Choked trade goods pulled Indigenous allies away from ____________ within twelve months."
+          }
+        ],
+        "watch_out": "Do not overlook the Treaty of Easton — frontier diplomacy cleared the path to Fort Pitt just as much as cannons did.",
+        "prose_hash": "a407cc04e7",
+        "prose_fp": "2bf7555a",
+        "question_hash": "2db9db6f74"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Walled cliff fortress",
+            "bullet": "Quebec perched above sheer St. Lawrence cliffs → defied months of failed British assaults"
+          },
+          {
+            "hint": "Daring night climb",
+            "bullet": "Wolfe led 8,500 redcoats up a hidden footpath before dawn on 13 September 1759 → formed on Plains of Abraham"
+          },
+          {
+            "hint": "Fifteen-minute volley",
+            "bullet": "Montcalm rushed out early → Britain broke the French army, both generals died, Quebec fell five days later"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Royal Navy teamwork",
+            "bullet": "Massive British fleets ferried Wolfe’s troops upriver past fortified shores"
+          },
+          {
+            "hint": "End of French rule",
+            "bullet": "Capturing Quebec doomed New France’s final inland stronghold"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "NIGHT GAMBLE",
+            "stem": "Before dawn on 13 September ____________, Wolfe’s troops climbed cliffs onto the Plains of ____________."
+          },
+          {
+            "badge": "DECISIVE CLASH",
+            "stem": "French commander ____________ rushed out early and broke within ____________ minutes of volley fire."
+          },
+          {
+            "badge": "OUTCOME",
+            "stem": "Both generals died, and walled ____________ surrendered just five days later."
+          }
+        ],
+        "watch_out": "Place Wolfe’s victory at Quebec in 1759, NOT 1763 — Montreal fell in 1760 and peace waited until 1763.",
+        "prose_hash": "19bc03a959",
+        "prose_fp": "0336a1ef",
+        "question_hash": "deeadf4867"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Montreal falls 1760",
+            "bullet": "Three converging British armies forced New France’s surrender in September 1760 → global fighting lingered"
+          },
+          {
+            "hint": "Treaty of Paris 1763",
+            "bullet": "Gained all of Canada, French land east of the Mississippi, and Spanish Florida"
+          },
+          {
+            "hint": "Double-edged horizon",
+            "bullet": "Colonies doubled safe western horizons → yet losing the French threat removed reliance on British troops"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Global settlement",
+            "bullet": "Peace closed fighting across the Caribbean, India, Europe, and North America at once"
+          },
+          {
+            "hint": "Redrawn map",
+            "bullet": "Spain traded Florida to Britain while Britain stood supreme east of the Mississippi"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "FINAL SURRENDER",
+            "stem": "Three British armies took ____________ in September 1760, ending French power in Canada."
+          },
+          {
+            "badge": "PARIS GAINS",
+            "stem": "Under the 1763 Treaty of ____________, Britain won Canada, land east of the ____________, and Florida."
+          },
+          {
+            "badge": "SHIFTING NEED",
+            "stem": "France’s departure removed the enemy that kept colonists leaning on British ____________."
+          }
+        ],
+        "watch_out": "Do not confuse the 1763 Treaty of Paris with the 1783 Peace of Paris — 1763 crowned Britain, 1783 ended British rule.",
+        "prose_hash": "e1163c8d5a",
+        "prose_fp": "90328ea4",
+        "question_hash": "c0658f615b"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "£130 million debt",
+            "bullet": "King George III celebrated victory → yet Pitt’s triumphs buried Britain under ~£130m debt"
+          },
+          {
+            "hint": "Fading redcoat need",
+            "bullet": "Colonists no longer feared French border raids → felt far less grateful for London rule"
+          },
+          {
+            "hint": "Broken Easton pledge",
+            "bullet": "Indigenous nations faced sole British trade monopoly → white settlers crossed west almost immediately"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Three ticking fuses",
+            "bullet": "Debt, colonial confidence, and frontier betrayal collided straight after 1763"
+          },
+          {
+            "hint": "Victory bred crisis",
+            "bullet": "Total triumph actually accelerated the path toward American rebellion"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "MASSIVE DEBT",
+            "stem": "Celebrating victory in 1763 masked roughly £____________ million in British war debt."
+          },
+          {
+            "badge": "LOST MONOPOLY",
+            "stem": "Without ____________ left to balance against, Indigenous nations faced Britain’s sole ____________ monopoly."
+          },
+          {
+            "badge": "BROKEN PROMISE",
+            "stem": "Britain broke its 1758 ____________ promise to halt western settlement almost immediately."
+          }
+        ],
+        "watch_out": "Never treat 1763 as a peaceful ending — explain how victory itself created the exact crises driving KT 2.5 and KT 3.",
+        "prose_hash": "833892955e",
+        "prose_fp": "2d4e9045",
+        "question_hash": "ee1b8cfef9"
+      }
+    ],
+    "lesson_10": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Amherst ended gifts",
+            "bullet": "General Jeffery Amherst cut cloth, rum, and gunpowder gifts to save cash → insulted proud nations as subjects"
+          },
+          {
+            "hint": "Winter survival threat",
+            "bullet": "Without gunpowder, hunters struggled to feed families through harsh Great Lakes winters"
+          },
+          {
+            "hint": "Neolin’s spiritual call",
+            "bullet": "Lenape prophet urged nations to reject European goods and unite → gave anger spiritual purpose"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Settler pressure",
+            "bullet": "Wave of colonial squatters ignored promises immediately after France left"
+          },
+          {
+            "hint": "Cost-cutting backfire",
+            "bullet": "Cheap frontier spending cuts triggered a far costlier war"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "INSULT & CUTS",
+            "stem": "Commander Jeffery ____________ cut traditional gifts of cloth, rum, and ____________ to save money."
+          },
+          {
+            "badge": "HUNGER RISK",
+            "stem": "Losing gunpowder meant Indigenous hunters could not feed families through ____________."
+          },
+          {
+            "badge": "PROPHET’S MESSAGE",
+            "stem": "Lenape prophet ____________ urged nations to reject European goods and ____________ against Britain."
+          }
+        ],
+        "watch_out": "Distinguish Neolin’s spiritual message of unity from Pontiac’s military confederacy — both powered the 1763 uprising together.",
+        "prose_hash": "50bdbb7e58",
+        "prose_fp": "9476dfee",
+        "question_hash": "b6ec6684f7"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Pan-tribal alliance",
+            "bullet": "Odawa leader Pontiac united Potawatomi, Ojibwe, Seneca, Delaware, and Shawnee warriors in May 1763"
+          },
+          {
+            "hint": "Eight forts captured",
+            "bullet": "Allied fighters took eight of twelve smaller forts and besieged Detroit and Fort Pitt → frontier panic"
+          },
+          {
+            "hint": "Amherst recalled",
+            "bullet": "Amherst suggested smallpox-infected blankets → Britain replaced him and restored diplomatic gifts"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Unusual unity",
+            "bullet": "Rare multi-nation coordination caught scattered British garrisons completely unprepared"
+          },
+          {
+            "hint": "Limits of force",
+            "bullet": "Redcoats could not police the vast interior cheaply without Indigenous consent"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PAN-TRIBAL WAR",
+            "stem": "In May 1763, Odawa leader ____________ forged an alliance seizing ____________ of twelve smaller British forts."
+          },
+          {
+            "badge": "MAJOR SIEGES",
+            "stem": "Allied warriors besieged Fort ____________ and Fort ____________, terrifying Pennsylvania and Virginia."
+          },
+          {
+            "badge": "BRITISH RESPONSE",
+            "stem": "London replaced Amherst and restored traditional ____________ gifts to end the crisis."
+          }
+        ],
+        "watch_out": "Note carefully that historians debate whether smallpox blankets caused the outbreak, yet Amherst’s written suggestion is documented.",
+        "prose_hash": "1353b85a44",
+        "prose_fp": "36699eb5",
+        "question_hash": "bcadbc6bc5"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Appalachian boundary",
+            "bullet": "King George III issued the October 1763 Proclamation Act → barred farming west of the Appalachians"
+          },
+          {
+            "hint": "Control war costs",
+            "bullet": "London wanted to separate settlers from Indigenous lands → avoid funding endless frontier wars"
+          },
+          {
+            "hint": "Neither side happy",
+            "bullet": "Squatters ignored the line daily → veterans and speculators like Washington felt betrayed"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Indian Country label",
+            "bullet": "Interior reserved under Crown control, requiring official licensing for trade"
+          },
+          {
+            "hint": "Broken reward",
+            "bullet": "Colonists fought seven years expecting Ohio Valley farms, not a royal barrier"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "ROYAL LINE",
+            "stem": "King George III’s October 1763 Proclamation drew a boundary along the ____________ Mountains."
+          },
+          {
+            "badge": "LONDON MOTIVE",
+            "stem": "Britain aimed to stop expensive ____________ wars by separating settlers from ____________ Country."
+          },
+          {
+            "badge": "COLONIST ANGER",
+            "stem": "Veterans and land speculators like George ____________ felt furiously ____________ by the ban."
+          }
+        ],
+        "watch_out": "Keep the Proclamation Act in October 1763 — it was Britain’s direct reaction to Pontiac’s summer sieges.",
+        "prose_hash": "d928bfdf0a",
+        "prose_fp": "c923bac6",
+        "question_hash": "9d836a25ec"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Frontier rage",
+            "bullet": "Scots-Irish Paxton Boys blamed Philadelphia’s pacifist Quaker Assembly for lacking border forts"
+          },
+          {
+            "hint": "Conestoga massacre",
+            "bullet": "Murdered six peaceful unarmed Conestoga people in December 1763 → broke into Lancaster workhouse killing fourteen more"
+          },
+          {
+            "hint": "Zero convictions",
+            "bullet": "Not a single Paxton rider faced conviction in colonial courts → showed racial double standards"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Misdirected violence",
+            "bullet": "The Christian Conestoga community had zero part in Pontiac’s frontier raids"
+          },
+          {
+            "hint": "East vs west hatred",
+            "bullet": "Old Pennsylvania grievances boiled into brutal vigilante murder"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "BLAMING LEADERS",
+            "stem": "Scots-Irish ____________ Boys blamed Philadelphia’s pacifist ____________ Assembly for poor defence."
+          },
+          {
+            "badge": "TWO ATTACKS",
+            "stem": "Riders killed six unarmed ____________ people, then murdered ____________ survivors inside Lancaster workhouse."
+          },
+          {
+            "badge": "FAILED JUSTICE",
+            "stem": "Not one member of the vigilante gang was ever ____________ in colonial courts."
+          }
+        ],
+        "watch_out": "Do not suggest the Conestoga participated in Pontiac’s war — they were peaceful neighbours attacked out of blind panic.",
+        "prose_hash": "4a2aa243b8",
+        "prose_fp": "2b843805",
+        "question_hash": "43dae8b287"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "February 1764 march",
+            "bullet": "250 armed Paxton Boys marched toward Philadelphia → threatened protected Moravian converts sheltering inside"
+          },
+          {
+            "hint": "Franklin intervened",
+            "bullet": "Quakers armed citizens hastily while Franklin met rioters at Germantown → promised hearings to turn them back"
+          },
+          {
+            "hint": "Pamphlet war fallout",
+            "bullet": "Exposed deep splits between eastern elites and western counties → weak colonial law enforcement"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Local civil tension",
+            "bullet": "Showed colonists struggled to keep peace internally even without London interference"
+          },
+          {
+            "hint": "No accountability",
+            "bullet": "Appeasing armed rioters avoided bloodshed yet rewarded vigilante defiance"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "ARMED MARCH",
+            "stem": "In February 1764, roughly ____________ armed Paxton Boys marched on ____________."
+          },
+          {
+            "badge": "DIPLOMAT AT WORK",
+            "stem": "Benjamin ____________ rode to Germantown and persuaded rioters to turn back with promises."
+          },
+          {
+            "badge": "EXPOSED SPLIT",
+            "stem": "The pamphlet war revealed bitter division between eastern ____________ and western backcountry settlers."
+          }
+        ],
+        "watch_out": "Remember Franklin defused the march peacefully at Germantown without fighting — he did NOT command soldiers to arrest them.",
+        "prose_hash": "12c83e47a0",
+        "prose_fp": "335faba4",
+        "question_hash": "5456af41dc"
+      }
+    ],
+    "lesson_11": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Mutual contempt",
+            "bullet": "British officers mocked colonial militia as sloppy → colonists resented arrogant redcoats punishing volunteers"
+          },
+          {
+            "hint": "Home tax riots",
+            "bullet": "Britain’s debt passed £130m while British taxpayers rioted over land and cider taxes"
+          },
+          {
+            "hint": "End of neglect",
+            "bullet": "New Prime Minister George Grenville ended salutary neglect → insisted rich colonies pay their share"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Fairness argument",
+            "bullet": "London saw booming American ports paying far less tax per person than Britons"
+          },
+          {
+            "hint": "Sharp policy turn",
+            "bullet": "Ending decades of light touch immediately shocked proud colonial assemblies"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "WARTIME FRICTION",
+            "stem": "British officers scorned colonial ____________ as amateurs while colonists resented harsh ____________."
+          },
+          {
+            "badge": "DEBT PRESSURE",
+            "stem": "National debt passed £____________ million as Britons rioted against land and ____________ taxes."
+          },
+          {
+            "badge": "NEW PM",
+            "stem": "Prime Minister George ____________ ended salutary neglect permanently after 1763."
+          }
+        ],
+        "watch_out": "Balance both sides — Grenville wasn’t purely cruel; Britons genuinely bore far heavier taxes per head than Americans.",
+        "prose_hash": "604eadd586",
+        "prose_fp": "47c35b3b",
+        "question_hash": "7bb667f1ed"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Ten thousand troops",
+            "bullet": "London kept a permanent peacetime standing army of 10,000 redcoats → cost roughly £350,000 annually"
+          },
+          {
+            "hint": "London’s stated aim",
+            "bullet": "Officials claimed troops guarded the Proclamation Line and deterred future French or Spanish attacks"
+          },
+          {
+            "hint": "Colonial suspicion",
+            "bullet": "With France gone, merchants suspected redcoats were really watching colonists → feared lost liberty"
+          }
+        ],
+        "context": [
+          {
+            "hint": "English political taboo",
+            "bullet": "Since the 1600s, Britons distrusted peacetime standing armies as tools of tyranny"
+          },
+          {
+            "hint": "Before any new tax",
+            "bullet": "Military presence bred mistrust even prior to the Sugar or Stamp Acts"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PEACETIME FORCE",
+            "stem": "Britain stationed roughly ____________ redcoats in America, costing £____________ each year."
+          },
+          {
+            "badge": "OFFICIAL REASON",
+            "stem": "Ministers insisted troops guarded the ____________ Line against French or Spanish threats."
+          },
+          {
+            "badge": "COLONIST FEAR",
+            "stem": "With France gone, suspicious merchants feared standing ____________ threatened free citizens’ liberties."
+          }
+        ],
+        "watch_out": "Remember Britain asked colonists to help fund this standing army — turning troop fear directly into tax fury.",
+        "prose_hash": "d08c45e706",
+        "prose_fp": "9bc65b80",
+        "question_hash": "9e837b00d5"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Halved molasses tax",
+            "bullet": "April 1764 Sugar Act cut 1733 duty from 6d down to 3d → hoped merchants would pay honestly"
+          },
+          {
+            "hint": "Raising revenue aim",
+            "bullet": "Taxed foreign sugar, wine, coffee, and silk → openly declared its goal was raising American revenue"
+          },
+          {
+            "hint": "Postwar slump hit",
+            "bullet": "Currency Act drained scarce paper money → struck colonial trade during sharp economic downturn"
+          }
+        ],
+        "context": [
+          {
+            "hint": "External duty shift",
+            "bullet": "Previously duties steered trade patterns; now Parliament openly taxed to collect cash"
+          },
+          {
+            "hint": "Bad timing",
+            "bullet": "Military contract spending ended right as stricter taxes arrived"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CLEVER CUT",
+            "stem": "Grenville’s April 1764 ____________ Act halved the old molasses tax from sixpence down to ____________."
+          },
+          {
+            "badge": "EXPLICIT AIM",
+            "stem": "For the first time, the Act taxed wine and coffee to raise ____________ directly in America."
+          },
+          {
+            "badge": "DOUBLE BLOW",
+            "stem": "Paired with the 1764 ____________ Act, drained paper money worsened a postwar trade slump."
+          }
+        ],
+        "watch_out": "Don’t say the Sugar Act raised the molasses tax — it actually HALVED it to 3d while enforcing collection ruthlessly.",
+        "prose_hash": "4b798f7a87",
+        "prose_fp": "db9f1ca4",
+        "question_hash": "140c644aeb"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Halifax non-jury court",
+            "bullet": "Royal Navy patrolled coves → dragged smugglers to a new vice-admiralty court in Halifax, Nova Scotia"
+          },
+          {
+            "hint": "Biased five per cent",
+            "bullet": "No colonial jury sat, and judges pocketed five per cent of seized cargo → seemed blatantly rigged"
+          },
+          {
+            "hint": "Boston merchants stung",
+            "bullet": "Distilleries and shipowners lost heavily → Otis and Adams warned of taxing without elected MPs"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Slippery slope fear",
+            "bullet": "Merchants feared paying 3d without consent today meant limitless London taxes tomorrow"
+          },
+          {
+            "hint": "Distant trial cost",
+            "bullet": "Defending ships hundreds of miles north bankrupted small traders before trial ended"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "HALIFAX COURT",
+            "stem": "Accused smugglers faced a non-jury ____________ court in Halifax, ____________ Scotia."
+          },
+          {
+            "badge": "JUDGE INCENTIVE",
+            "stem": "Halifax judges kept ____________ per cent of every seized ship’s cargo."
+          },
+          {
+            "badge": "BOSTON WARNING",
+            "stem": "James ____________ and Samuel Adams warned paying threepence without consent invited worse taxes."
+          }
+        ],
+        "watch_out": "Highlight WHY Boston hated Halifax courts — no local jury, great distance, and judges paid from guilty verdicts.",
+        "prose_hash": "e161b491ef",
+        "prose_fp": "91b56ebd",
+        "question_hash": "e4ef47d7ca"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Luxury import boycott",
+            "bullet": "Boston merchants stopped buying British lace and gloves → quiet start to later mass boycotts"
+          },
+          {
+            "hint": "Assemblies protested",
+            "bullet": "Nine colonial assemblies sent formal complaints → James Otis spread taxation without representation is tyranny"
+          },
+          {
+            "hint": "Grenville pressed on",
+            "bullet": "Dismissed protests as rich smugglers whining → prepared the far bigger 1765 Stamp Act"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Blueprint born",
+            "bullet": "1764 combined economic boycott, assembly petitions, and memorable rights slogans"
+          },
+          {
+            "hint": "Edge of defiance",
+            "bullet": "Key Topic 2 ended with prosperity turning swiftly into principled resistance"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "EARLY BOYCOTT",
+            "stem": "Boston merchants stopped importing British ____________ and gloves while ____________ assemblies protested."
+          },
+          {
+            "badge": "FAMOUS SLOGAN",
+            "stem": "Lawyer James Otis declared taxation without ____________ is ____________."
+          },
+          {
+            "badge": "NEXT STEP",
+            "stem": "London dismissed complaints as smugglers whining and prepared an internal tax for ____________."
+          }
+        ],
+        "watch_out": "Do not jump straight to riots in 1764 — Sugar Act resistance stayed mostly petitions and quiet merchant boycotts.",
+        "prose_hash": "9efa470cf1",
+        "prose_fp": "621d7777",
+        "question_hash": "7bb7cfa3ec"
+      }
+    ],
+    "lesson_12": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "First internal tax",
+            "bullet": "March 1765 Stamp Act demanded silver-coin royal stamps on deeds, newspapers, licences, and cards"
+          },
+          {
+            "hint": "Hit vocal groups",
+            "bullet": "Struck lawyers, printers, merchants, and tavern-goers across all thirteen colonies at once"
+          },
+          {
+            "hint": "Stamp Act Congress",
+            "bullet": "Nine colonies met in October 1765 → declared only elected assemblies could levy direct taxes"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Scarce silver drain",
+            "bullet": "Demanding hard coin hurt cash-short colonies already hit by the Currency Act"
+          },
+          {
+            "hint": "First unified voice",
+            "bullet": "Colonies began meeting together rather than complaining individually"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DIRECT TAX",
+            "stem": "The March 1765 ____________ Act demanded embossed stamps paid in scarce ____________ coin."
+          },
+          {
+            "badge": "VOCAL VICTIMS",
+            "stem": "Taxing newspapers and legal ____________ angered printers and ____________ across all thirteen colonies."
+          },
+          {
+            "badge": "OCTOBER CONGRESS",
+            "stem": "Nine colonies claimed only elected colonial ____________ could pass direct taxes."
+          }
+        ],
+        "watch_out": "Explain why Stamp Act hit harder than Sugar Act — it touched everyday paper inside EVERY colony, not just port merchants.",
+        "prose_hash": "68e58c7976",
+        "prose_fp": "b7da90d1",
+        "question_hash": "d6dd18f49b"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Sons of Liberty pressure",
+            "bullet": "Led by Samuel Adams, crowds hanged effigies and forced stamp distributors to resign before stamps sold"
+          },
+          {
+            "hint": "Daughters spin homespun",
+            "bullet": "Women wove homespun cloth to replace British imports → boycotts squeezed British factories hard"
+          },
+          {
+            "hint": "Repeal and warning",
+            "bullet": "Parliament repealed Stamp Act in March 1766 yet passed Declaratory Act claiming total power"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Street + wallet combo",
+            "bullet": "Intimidation stopped tax collection while lost trade forced British merchants to lobby Parliament"
+          },
+          {
+            "hint": "Missed red flag",
+            "bullet": "Joyful colonists celebrated repeal and ignored the Declaratory Act’s sweeping threat"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STREET ACTION",
+            "stem": "Boston’s Sons of ____________, led by Samuel ____________, forced stamp agents to resign."
+          },
+          {
+            "badge": "DAILY BOYCOTT",
+            "stem": "Daughters of Liberty wove ____________ cloth, squeezing British factories with falling exports."
+          },
+          {
+            "badge": "REPEAL TWIST",
+            "stem": "While repealing the tax in 1766, Parliament passed the ____________ Act claiming full authority."
+          }
+        ],
+        "watch_out": "Never forget the 1766 Declaratory Act — repeal solved zero constitutional argument over who ruled America.",
+        "prose_hash": "f0fca8b632",
+        "prose_fp": "9130d674",
+        "question_hash": "8dcd6790e4"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Townshend port duties",
+            "bullet": "1767 taxes on imported tea, glass, lead, paint, and paper → aimed to bypass anger at internal taxes"
+          },
+          {
+            "hint": "Governor pay trap",
+            "bullet": "Cash planned to pay royal governors’ salaries directly → breaking assembly power of the purse"
+          },
+          {
+            "hint": "Imports halved",
+            "bullet": "Boston and New York boycotts slashed British imports nearly in half → spinning bees shamed tea sellers"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Smart colonial eye",
+            "bullet": "Leaders spotted the constitutional trap straight away despite external-duty labels"
+          },
+          {
+            "hint": "Women politicised",
+            "bullet": "Spinning bees turned ordinary household choices into visible daily protest"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "NEW DUTIES",
+            "stem": "Charles ____________ taxed imported tea, glass, lead, ____________, and paper in 1767."
+          },
+          {
+            "badge": "HIDDEN TRAP",
+            "stem": "Revenue would pay royal ____________ salaries, ending assembly control of local pay."
+          },
+          {
+            "badge": "BOYCOTT HIT",
+            "stem": "Non-importation agreements slashed British imports nearly in ____________ in Boston and New York."
+          }
+        ],
+        "watch_out": "Point out WHY Townshend terrified assemblies — paying governors independently threatened their core leverage.",
+        "prose_hash": "e8abacb16a",
+        "prose_fp": "50157993",
+        "question_hash": "e3e0eaf134"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Sloop Liberty riot",
+            "bullet": "Crowds attacked customs men seizing John Hancock’s ship in 1768 → London sent troops"
+          },
+          {
+            "hint": "Four thousand redcoats",
+            "bullet": "Quartered inside crowded Boston of just 16,000 residents → one soldier for every four townspeople"
+          },
+          {
+            "hint": "Daily street hostility",
+            "bullet": "Off-duty soldiers took scarce dock jobs while bayonets and jeers lit narrow snowy lanes"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Powder-keg town",
+            "bullet": "Political debate flipped into face-to-face everyday confrontation"
+          },
+          {
+            "hint": "Explosive setting",
+            "bullet": "Violence only waited for one cold, careless night"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "1768 SPARK",
+            "stem": "Riots over John Hancock’s sloop ____________ prompted Britain to send troops to Boston."
+          },
+          {
+            "badge": "CROWDED TOWN",
+            "stem": "Roughly ____________ redcoats entered Boston, home to just ____________ civilians."
+          },
+          {
+            "badge": "JOB RIVALRY",
+            "stem": "Off-duty soldiers competed angrily with local ____________ for scarce spare-time work."
+          }
+        ],
+        "watch_out": "Remember British troops arrived in 1768 — two full years of tension built before the March 1770 shootings.",
+        "prose_hash": "687a4eda77",
+        "prose_fp": "52291383",
+        "question_hash": "d47e615e23"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Snowy King Street clash",
+            "bullet": "5 March 1770 crowd hurled ice and shells → panicked soldiers fired, killing five led by Crispus Attucks"
+          },
+          {
+            "hint": "Legal irony",
+            "bullet": "John Adams won mostly acquittals and Parliament dropped all Townshend duties except tea"
+          },
+          {
+            "hint": "Revere’s propaganda",
+            "bullet": "Paul Revere’s famous engraving branded it a massacre → poisoned trust across all thirteen colonies"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Mixed heritage victim",
+            "bullet": "Crispus Attucks worked the docks with African and Wampanoag ancestry"
+          },
+          {
+            "hint": "Image beat reality",
+            "bullet": "Printed outrage lasted far longer than courtroom verdicts"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "MARCH 1770",
+            "stem": "Five civilians died on King Street, led by dockworker Crispus ____________."
+          },
+          {
+            "badge": "COURTS & REPEAL",
+            "stem": "Lawyer John ____________ defended the soldiers while Parliament kept only the ____________ duty."
+          },
+          {
+            "badge": "PROPAGANDA",
+            "stem": "Paul ____________ engraving turned five deaths into an unforgettable colonial scandal."
+          }
+        ],
+        "watch_out": "Contrast Revere’s disciplined firing-squad print with the chaotic icy brawl John Adams proved in court.",
+        "prose_hash": "aa4f55ad87",
+        "prose_fp": "0d8409e8",
+        "question_hash": "fe327f2541"
+      }
+    ],
+    "lesson_13": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Tea Act trap",
+            "bullet": "May 1773 law rescued East India Company with cheap direct tea → kept 3d tax to prove Parliament’s right"
+          },
+          {
+            "hint": "16 December 1773",
+            "bullet": "Loosely disguised Sons of Liberty boarded three ships in Boston → three quiet hours of destruction"
+          },
+          {
+            "hint": "£10,000 tea dumped",
+            "bullet": "Smashed and tipped 342 tea chests into the tide → rejected cheap tea as a taxation trick"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Three calm years ended",
+            "bullet": "After 1770 repeal, the 1773 Tea Act reignited conflict instantly"
+          },
+          {
+            "hint": "Principle over price",
+            "bullet": "Smuggled tea cost more, yet Patriots refused taxed legal leaves"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TEA ACT",
+            "stem": "Lord North kept the ____________-per-pound tea tax to prove Parliament’s right to tax ____________."
+          },
+          {
+            "badge": "DECEMBER RAID",
+            "stem": "On 16 December ____________, Sons of Liberty dumped ____________ tea chests into Boston Harbour."
+          },
+          {
+            "badge": "COST LOST",
+            "stem": "Destroyed East India Company tea was worth roughly £____________."
+          }
+        ],
+        "watch_out": "Never claim Patriots protested high tea prices — the Tea Act actually made legal tea CHEAPER than smuggled tea.",
+        "prose_hash": "b392973737",
+        "prose_fp": "3ae7d4f7",
+        "question_hash": "ea95699100"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Punishing Massachusetts",
+            "bullet": "Furious over wrecked property, London passed four harsh Coercive Acts in spring 1774 → nicknamed Intolerable"
+          },
+          {
+            "hint": "Closing Boston Harbour",
+            "bullet": "Shut the port, curbed town meetings, moved official trials to Britain, and housed redcoats in buildings"
+          },
+          {
+            "hint": "Quebec Act alarm",
+            "bullet": "Extended Catholic French Canada into Ohio lands → terrified Protestant settlers everywhere"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Isolate tactic",
+            "bullet": "Parliament expected rival colonies to abandon extreme Boston"
+          },
+          {
+            "hint": "Charter terror",
+            "bullet": "Seeing one charter crushed scared every other colony into solidarity"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PORT CLOSURE",
+            "stem": "The four ____________ Acts closed ____________ Harbour until the ruined tea was repaid."
+          },
+          {
+            "badge": "LOCAL LOSS",
+            "stem": "Massachusetts town ____________ were cut back while accused officials could be tried in ____________."
+          },
+          {
+            "badge": "OHIO FEAR",
+            "stem": "Alongside them, the ____________ Act expanded Catholic Canada down into Ohio lands."
+          }
+        ],
+        "watch_out": "Distinguish British name Coercive Acts from colonist nickname Intolerable Acts — they describe the same 1774 punishment.",
+        "prose_hash": "afa653b1c8",
+        "prose_fp": "84d0014b",
+        "question_hash": "08cacc9890"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Solidarity backfire",
+            "bullet": "Virginia and South Carolina sent food carts to starving Boston → isolating Massachusetts failed completely"
+          },
+          {
+            "hint": "Twelve colonies unite",
+            "bullet": "Fifty-six delegates met in Philadelphia, September 1774 → Georgia alone stayed absent"
+          },
+          {
+            "hint": "Boycott and militia",
+            "bullet": "Demanded repeal, launched colony-wide trade boycott, and urged every town to drill militia"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Not independence yet",
+            "bullet": "Most delegates still sought fair rights inside the British Empire"
+          },
+          {
+            "hint": "Shared backbone",
+            "bullet": "Local committees enforced boycotts across towns for the first time"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "FIRST CONGRESS",
+            "stem": "In September 1774, ____________ delegates from twelve colonies—all except ____________—met in Philadelphia."
+          },
+          {
+            "badge": "JOINT ACTION",
+            "stem": "Delegates launched a total trade ____________ enforced by local ____________."
+          },
+          {
+            "badge": "PREPAREDNESS",
+            "stem": "Every town was advised to drill local ____________ while demanding repeal."
+          }
+        ],
+        "watch_out": "Do not say the First Continental Congress declared independence — it sought repeal of the Intolerable Acts.",
+        "prose_hash": "90cafe6647",
+        "prose_fp": "33e87377",
+        "question_hash": "def36a42be"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Concord powder raid",
+            "bullet": "Before dawn 19 April 1775, General Gage sent 700 redcoats to seize stored colonial gunpowder"
+          },
+          {
+            "hint": "Lexington Green shots",
+            "bullet": "Paul Revere warned minutemen → unknown first shot left eight colonists dead on Lexington Green"
+          },
+          {
+            "hint": "Bloody Boston retreat",
+            "bullet": "Militia pushed troops back at Concord’s North Bridge → stone-wall fire caused 273 British casualties"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Shot heard round world",
+            "bullet": "Instant transition from political protest into open armed warfare"
+          },
+          {
+            "hint": "Farmers vs regulars",
+            "bullet": "Rural knowledge of walls and roads devastated marching redcoat columns"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DAWN MARCH",
+            "stem": "General Thomas ____________ sent 700 redcoats toward Concord while Paul ____________ warned farmers."
+          },
+          {
+            "badge": "FIRST BLOOD",
+            "stem": "Eight colonists fell on ____________ Green before militia fought back at Concord’s ____________ Bridge."
+          },
+          {
+            "badge": "RETREAT TOLL",
+            "stem": "Harassing fire inflicted ____________ British casualties on the road back to Boston."
+          }
+        ],
+        "watch_out": "Never blame one named side for firing the first shot at Lexington — historians still cannot prove who pulled the trigger.",
+        "prose_hash": "23d994b578",
+        "prose_fp": "bec44f38",
+        "question_hash": "21204d82a8"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Emergency government",
+            "bullet": "Second Congress met May 1775 → formed Continental Army and printed paper money"
+          },
+          {
+            "hint": "Washington chosen",
+            "bullet": "Named Virginian George Washington commander → tied southern colonies straight to New England’s fight"
+          },
+          {
+            "hint": "Olive Branch rejected",
+            "bullet": "After Bunker Hill bloodshed in June 1775, King George refused to read Congress’s final peace plea"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Point of no return",
+            "bullet": "Declaring colonies in open rebellion closed every moderate path to compromise"
+          },
+          {
+            "hint": "Cross-region glue",
+            "bullet": "Picking a Virginian general proved the fight belonged to all colonies"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "ARMY COMMAND",
+            "stem": "The Second Congress created the ____________ Army and appointed Virginian George ____________."
+          },
+          {
+            "badge": "LAST PEACE PLEA",
+            "stem": "Moderates sent the Olive ____________ Petition begging King George III for reconciliation."
+          },
+          {
+            "badge": "DOOR SLAMMED",
+            "stem": "After ____________ Hill in June 1775, the King declared the colonies in open ____________."
+          }
+        ],
+        "watch_out": "Show both tracks of May 1775 — Congress built an army AND begged the King for peace at once.",
+        "prose_hash": "2ff1be919b",
+        "prose_fp": "b80cdaa3",
+        "question_hash": "1a7812c33b"
+      }
+    ],
+    "lesson_14": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Monarchy spell broken",
+            "bullet": "In January 1776, Thomas Paine’s plain 47-page pamphlet attacked kingship itself as absurd"
+          },
+          {
+            "hint": "Everyday language",
+            "bullet": "Skipped fancy Latin quotes → mocked King George as a Royal Brute ruling a giant continent from a tiny island"
+          },
+          {
+            "hint": "120,000 copies sold",
+            "bullet": "Swung undecided farmers, sailors, and townspeople swiftly toward total separation"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Last loyalty severed",
+            "bullet": "Throughout 1775 many still blamed Parliament while staying loyal to the King"
+          },
+          {
+            "hint": "Print power peak",
+            "bullet": "Read aloud in taverns and camps, turning elite debate into mass revolution"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PLAIN PAMPHLET",
+            "stem": "In January ____________, English-born Thomas Paine published the 47-page pamphlet Common ____________."
+          },
+          {
+            "badge": "DIRECT ATTACK",
+            "stem": "Mocking King George as a Royal ____________, Paine asked why an island ruled a ____________."
+          },
+          {
+            "badge": "MASS REACH",
+            "stem": "Selling over ____________ copies, the pamphlet swung opinion swiftly toward independence."
+          }
+        ],
+        "watch_out": "Remember Paine was English-born and wrote in plain tavern language rather than dense legal treaties.",
+        "prose_hash": "fd61e41606",
+        "prose_fp": "bb33e1c5",
+        "question_hash": "1056c777c3"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Drafted by Jefferson",
+            "bullet": "Adopted 4 July 1776 with edits by Adams and Franklin → echoed Locke’s life, liberty, pursuit of happiness"
+          },
+          {
+            "hint": "Twenty-seven grievances",
+            "bullet": "Blamed King George III personally → appealed openly to foreign powers for alliance"
+          },
+          {
+            "hint": "Slavery contradiction",
+            "bullet": "Jefferson kept southern unity by cutting an anti-slave-trade clause → left freedom unfinished"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Enlightenment export",
+            "bullet": "Turned European natural-rights philosophy into a formal founding charter"
+          },
+          {
+            "hint": "Enslaver paradox",
+            "bullet": "Proclaiming all men equal while owning people haunted American history onward"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "JULY 1776",
+            "stem": "Thomas ____________ drafted the Declaration echoing John ____________ natural-rights philosophy."
+          },
+          {
+            "badge": "FOREIGN APPEAL",
+            "stem": "Listing ____________ grievances against the King, Congress openly courted foreign ____________."
+          },
+          {
+            "badge": "OMITTED CLAUSE",
+            "stem": "To unite southern delegates, Jefferson cut a clause condemning the ____________ trade."
+          }
+        ],
+        "watch_out": "Note carefully that Congress cut the anti-slave-trade clause on 4 July — it did NOT abolish slavery.",
+        "prose_hash": "38b5eb5830",
+        "prose_fp": "a91c4dcf",
+        "question_hash": "200a92faec"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Near collapse in 1776",
+            "bullet": "Britain took New York and chased Washington across New Jersey as soldiers’ enlistments expired"
+          },
+          {
+            "hint": "Christmas Delaware gamble",
+            "bullet": "Crossed icy river on Christmas 1776 → surprised Hessian mercenaries at Trenton saving morale"
+          },
+          {
+            "hint": "Valley Forge winter",
+            "bullet": "Baron von Steuben drilled starved 1777–78 recruits into disciplined regulars → kept the army alive"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Survival equalled victory",
+            "bullet": "As long as Washington’s army existed, Britain could not declare the war won"
+          },
+          {
+            "hint": "Foreign drillmaster",
+            "bullet": "Prussian officer von Steuben professionalised ragged volunteer regiments"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TRENTON GAMBLE",
+            "stem": "On Christmas ____________, Washington crossed the icy ____________ to defeat Hessian forces."
+          },
+          {
+            "badge": "WINTER CAMP",
+            "stem": "At Valley ____________ in 1777–78, Baron von ____________ drilled starved troops."
+          },
+          {
+            "badge": "CORE STRENGTH",
+            "stem": "Washington’s greatest skill was keeping an exhausted ____________ alive until allies arrived."
+          }
+        ],
+        "watch_out": "Avoid viewing Washington as winning every battle — he lost New York, yet survived to win the war.",
+        "prose_hash": "7a43dc361f",
+        "prose_fp": "73afd939",
+        "question_hash": "b91f9a5480"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Broken British pincer",
+            "bullet": "Burgoyne marched south expecting Howe north up the Hudson → Howe sailed south to capture Philadelphia instead"
+          },
+          {
+            "hint": "Trapped in forests",
+            "bullet": "Stranded short of food and surrounded by Gates, Arnold, and militia → nowhere left to march"
+          },
+          {
+            "hint": "6,000 surrendered",
+            "bullet": "On 17 October 1777, Burgoyne surrendered an entire royal army at Saratoga"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Command breakdown",
+            "bullet": "Independent British generals failed to coordinate one single plan"
+          },
+          {
+            "hint": "Credibility leap",
+            "bullet": "Capturing a full army proved America could genuinely defeat Britain"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "SPLIT PLAN",
+            "stem": "General ____________ marched from Canada while General ____________ abandoned him to take Philadelphia."
+          },
+          {
+            "badge": "OCTOBER 1777",
+            "stem": "Surrounded under Gates and ____________, Burgoyne surrendered nearly ____________ troops at Saratoga."
+          },
+          {
+            "badge": "STRATEGIC PROOF",
+            "stem": "Saratoga proved American forces could capture an entire royal ____________."
+          }
+        ],
+        "watch_out": "Pinpoint Howe’s choice to take Philadelphia as the fatal British blunder stranding Burgoyne at Saratoga.",
+        "prose_hash": "8578a071f2",
+        "prose_fp": "9e326eaf",
+        "question_hash": "7717a2c423"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "French alliance 1778",
+            "bullet": "Franklin in Paris secured troops under Rochambeau, Lafayette, warships, powder, and vast loans"
+          },
+          {
+            "hint": "Spanish entry 1779",
+            "bullet": "Spain attacked Gulf Coast forts and besieged Gibraltar → Dutch Republic joined later too"
+          },
+          {
+            "hint": "Global naval war",
+            "bullet": "Rebellion exploded from India to Jamaica → forced stretched Britain to fight everywhere at once"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Revenge for 1763",
+            "bullet": "France and Spain jumped at their chance to strip Britain’s American empire"
+          },
+          {
+            "hint": "Decisive imbalance",
+            "bullet": "Britain lost absolute command of the seas needed to resupply armies"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PARIS PRIZE",
+            "stem": "In February ____________, France allied with America, sending Rochambeau, ____________, ships, and loans."
+          },
+          {
+            "badge": "WIDER ENEMIES",
+            "stem": "In ____________, Spain entered attacking the Gulf Coast and besieging ____________."
+          },
+          {
+            "badge": "EMPIRE STRAIN",
+            "stem": "Overnight, a colonial revolt became a global ____________ war stretching from India to Jamaica."
+          }
+        ],
+        "watch_out": "Credit Saratoga directly for unlocking French entry — France waited for proof America could win before risking war.",
+        "prose_hash": "630b418357",
+        "prose_fp": "f7879eb0",
+        "question_hash": "14bbe19a2b"
+      }
+    ],
+    "lesson_15": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Three-thousand-mile supply",
+            "bullet": "Every musket, boot, and biscuit crossed the Atlantic taking up to three months → slow, costly logistics"
+          },
+          {
+            "hint": "Feuding generals",
+            "bullet": "Howe, Clinton, and Burgoyne rarely followed one unified plan → wasted superior British wealth"
+          },
+          {
+            "hint": "Misjudged commitment",
+            "bullet": "Occupying coastal towns never crushed inland militia → burning farms and Hessians angered neutrals"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Asymmetric war",
+            "bullet": "Britain had to conquer and hold a continent; Patriots only had to outlast London’s patience"
+          },
+          {
+            "hint": "Political backfire",
+            "bullet": "Hiring German mercenaries alienated undecided colonists into supporting independence"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "OCEAN DELAY",
+            "stem": "Supplying redcoats across ____________ miles of Atlantic took up to ____________ months."
+          },
+          {
+            "badge": "SPLIT COMMAND",
+            "stem": "Senior generals Howe, ____________, and Burgoyne rarely agreed on one unified ____________."
+          },
+          {
+            "badge": "LOCAL BACKFIRE",
+            "stem": "Holding coastal cities failed because inland Patriot ____________ returned once armies marched on."
+          }
+        ],
+        "watch_out": "Never blame British defeat solely on weak troops — logistics, rival generals, and alienating neutrals caused failure.",
+        "prose_hash": "f688de456b",
+        "prose_fp": "7051511c",
+        "question_hash": "8151d2a9c6"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Southern Strategy gamble",
+            "bullet": "After 1778, Britain took Savannah and Charleston hoping Loyalists would rally across Georgia and Carolinas"
+          },
+          {
+            "hint": "Fierce guerrilla drag",
+            "bullet": "Cornwallis found Loyalists badly outnumbered → backcountry guerrillas kept ambushing supply wagons"
+          },
+          {
+            "hint": "Peninsula trap",
+            "bullet": "Brutal frontier raids bled supplies → exhausted Cornwallis marched north onto Virginia’s peninsula"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Indigenous frontier war",
+            "bullet": "British-allied nations fought fiercely defending ancestral farms against advancing settlers"
+          },
+          {
+            "hint": "False intelligence",
+            "bullet": "London drastically overestimated active Loyalist military support inland"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "EARLY CAPTURES",
+            "stem": "Britain’s Southern Strategy captured ____________ and Charleston in ____________."
+          },
+          {
+            "badge": "OUTNUMBERED",
+            "stem": "General Charles ____________ found Loyalists outnumbered by fierce backcountry ____________ guerrillas."
+          },
+          {
+            "badge": "FATAL MARCH",
+            "stem": "Bleed-out supplies pushed Cornwallis north onto Virginia’s coastal ____________ in 1781."
+          }
+        ],
+        "watch_out": "Explain WHY Britain marched into Virginia — relentless southern guerrillas exhausted supply lines first.",
+        "prose_hash": "b09970ec77",
+        "prose_fp": "f952c163",
+        "question_hash": "4315bc5265"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Sea exit sealed",
+            "bullet": "French Admiral de Grasse defeated Britain’s fleet off the Chesapeake → cut Cornwallis’s rescue ships"
+          },
+          {
+            "hint": "Allied land siege",
+            "bullet": "Washington and Rochambeau marched 17,000 allied soldiers south → heavy French cannons boxed in 8,000"
+          },
+          {
+            "hint": "19 October 1781",
+            "bullet": "British bands played The World Turned Upside Down as Cornwallis surrendered → ended Britain’s will to pay"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Rare naval defeat",
+            "bullet": "Losing Chesapeake sea control doomed Britain’s entire coastal strategy"
+          },
+          {
+            "hint": "French weight",
+            "bullet": "French ships, money, guns, and soldiers proved decisive at Yorktown"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "SEA BLOCKADE",
+            "stem": "French Admiral de ____________ defeated Britain’s fleet off the ____________ capes."
+          },
+          {
+            "badge": "COMBINED FORCE",
+            "stem": "Washington and ____________ surrounded 8,000 redcoats with ____________ allied soldiers."
+          },
+          {
+            "badge": "SURRENDER DAY",
+            "stem": "On 19 October ____________, Cornwallis surrendered as bands played The World Turned ____________."
+          }
+        ],
+        "watch_out": "Always credit French naval blockade AND troops alongside Washington — Yorktown was a true allied victory.",
+        "prose_hash": "02d0966374",
+        "prose_fp": "25c6995c",
+        "question_hash": "31ea049d1e"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "North government fell",
+            "bullet": "Lord North cried Oh God, it is all over → exhausted taxpayers forced Parliament to halt offensive war"
+          },
+          {
+            "hint": "Clever US diplomats",
+            "bullet": "Franklin, Adams, and Jay negotiated in Paris → played Britain against wary French allies"
+          },
+          {
+            "hint": "Generous border win",
+            "bullet": "Splitting America from France won US territory all the way west to the Mississippi River"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Global war fatigue",
+            "bullet": "Defending India, Gibraltar, and Jamaica drained British cash and parliamentary support"
+          },
+          {
+            "hint": "Diplomatic leverage",
+            "bullet": "Britain gave generous terms hoping future US trade would bypass France"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "LONDON COLLAPSE",
+            "stem": "News of Yorktown shattered Lord ____________ government, prompting Parliament to end offensive war."
+          },
+          {
+            "badge": "PARIS TEAM",
+            "stem": "American diplomats Benjamin Franklin, John ____________, and John ____________ led peace talks."
+          },
+          {
+            "badge": "WESTERN PRIZE",
+            "stem": "Cleverly playing Britain against ____________ extended the new United States to the ____________ River."
+          }
+        ],
+        "watch_out": "Note that Franklin secured land to the Mississippi by negotiating separately with Britain, surprising France.",
+        "prose_hash": "801510fd3b",
+        "prose_fp": "76cd7631",
+        "question_hash": "4785291e31"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "3 September 1783",
+            "bullet": "Peace of Paris recognised US sovereignty, returned Florida to Spain, and promised fort evacuations"
+          },
+          {
+            "hint": "Broken Loyalist pledge",
+            "bullet": "States largely ignored America’s promise to encourage returning seized Loyalist farms"
+          },
+          {
+            "hint": "Absent Indigenous allies",
+            "bullet": "London surrendered vast ancestral lands west of the Appalachians without consulting one single tribe"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Unequal liberty",
+            "bullet": "Independence thrilled white Patriots while triggering exile and dispossession for others"
+          },
+          {
+            "hint": "Lasting upheaval",
+            "bullet": "Westward expansion conflicts dominated the next century of North American history"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PEACE SIGNED",
+            "stem": "On 3 September ____________, Britain recognised the United States and returned ____________ to Spain."
+          },
+          {
+            "badge": "EMPTY PROMISE",
+            "stem": "American states largely ignored pledges to return seized ____________ property."
+          },
+          {
+            "badge": "ABSENT VOICES",
+            "stem": "Britain handed away ancestral ____________ homelands without consulting a single allied tribe."
+          }
+        ],
+        "watch_out": "Always close Peace of Paris answers with WHO was ignored — Indigenous nations had zero seat at the negotiating table.",
+        "prose_hash": "5d4bb00fa5",
+        "prose_fp": "3efd5656",
+        "question_hash": "2a1366f7c7"
+      }
+    ],
+    "lesson_16": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Dunmore’s 1775 offer",
+            "bullet": "Virginia’s governor freed rebel-owned enslaved people joining Britain → drew tens of thousands off estates"
+          },
+          {
+            "hint": "Northern gradual end",
+            "bullet": "Quaker pressure and equality rhetoric sparked gradual abolition starting in Pennsylvania in 1780"
+          },
+          {
+            "hint": "Southern survival",
+            "bullet": "Tobacco and rice estates rebuilt intact → roughly 700,000 remained enslaved inside the new republic"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Two opposite paths",
+            "bullet": "The revolution widened north-versus-south slavery divides sharper than ever before"
+          },
+          {
+            "hint": "Unfinished equality",
+            "bullet": "Liberty slogans applied unevenly despite constant moral challenge"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "1775 OFFER",
+            "stem": "Lord ____________ Proclamation freed rebel-owned enslaved workers willing to join ____________."
+          },
+          {
+            "badge": "NORTHERN SHIFT",
+            "stem": "Starting with ____________ in 1780 and Massachusetts rulings, northern states began gradual ____________."
+          },
+          {
+            "badge": "SOUTHERN REALITY",
+            "stem": "After 1783, roughly ____________ people remained enslaved inside the new United States."
+          }
+        ],
+        "watch_out": "Never claim independence ended slavery nationwide — gradual abolition hit only the North while the South expanded.",
+        "prose_hash": "30a7540430",
+        "prose_fp": "aa8806e0",
+        "question_hash": "3055a6d52e"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Carleton’s refusal",
+            "bullet": "Sir Guy Carleton defied Washington’s demand → logged over 3,000 Black Loyalists inside the Book of Negroes"
+          },
+          {
+            "hint": "Boston King’s memoir",
+            "bullet": "Recorded relief at freedom alongside freezing winter poverty and racial bias over Nova Scotia plots"
+          },
+          {
+            "hint": "Birchtown to Sierra Leone",
+            "bullet": "1,500 built Birchtown yet got rockier land → roughly 1,200 sailed to Sierra Leone in 1792"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Largest free Black town",
+            "bullet": "Birchtown stood as the biggest free Black community outside Africa"
+          },
+          {
+            "hint": "Bittersweet freedom",
+            "bullet": "Families escaped auction blocks yet faced cold soil and unfair British promises"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "EVACUATION LEDGER",
+            "stem": "Commander Sir Guy ____________ refused Washington, logging over ____________ names in the Book of Negroes."
+          },
+          {
+            "badge": "NOVA SCOTIA",
+            "stem": "Roughly 1,500 Black Loyalists built ____________, the largest free Black town outside Africa."
+          },
+          {
+            "badge": "NEXT VOYAGE",
+            "stem": "Smaller, rockier plots pushed around ____________ Black Loyalists toward Sierra ____________ in 1792."
+          }
+        ],
+        "watch_out": "Keep nuance — Black Loyalists gained legal freedom from sale, NOT equal farmland or full fairness in Nova Scotia.",
+        "prose_hash": "9d25d1ca59",
+        "prose_fp": "020292bd",
+        "question_hash": "1483bd3193"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Split Haudenosaunee",
+            "bullet": "Four of six nations backed Britain under Joseph Brant → Oneida and Tuscarora backed Patriots"
+          },
+          {
+            "hint": "Sullivan Expedition 1779",
+            "bullet": "Washington’s campaign burned forty Iroquois towns and winter crops to starve resistance"
+          },
+          {
+            "hint": "Post-1783 land flood",
+            "bullet": "Britain surrendered Ohio and Kentucky without consultation → triggered generations of dispossession"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Proclamation fear",
+            "bullet": "Brant knew an independent United States would smash the 1763 Appalachian boundary"
+          },
+          {
+            "hint": "Centuries broken",
+            "bullet": "Civil war tore apart the historic Six Nations confederacy"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DIVIDED NATIONS",
+            "stem": "Four Haudenosaunee nations followed Joseph ____________ for Britain, while ____________ and Tuscarora backed Patriots."
+          },
+          {
+            "badge": "SCORCHED EARTH",
+            "stem": "In 1779, the ____________ Expedition burned forty Iroquois towns and winter ____________."
+          },
+          {
+            "badge": "SURGE WEST",
+            "stem": "After 1783, settler floods poured across Ohio and ____________ triggering bitter dispossession."
+          }
+        ],
+        "watch_out": "Do not treat all Indigenous nations as British allies — Oneida and Tuscarora fought alongside the Patriots.",
+        "prose_hash": "cd9e786787",
+        "prose_fp": "dcd406fc",
+        "question_hash": "851ab4d19b"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "One in five loyal",
+            "bullet": "Around twenty per cent of white colonists stayed loyal → merchants, farmers, Anglican clergy, and labourers"
+          },
+          {
+            "hint": "Patriot persecution",
+            "bullet": "Seized farms, stripped votes, banned from courts, and occasionally tarred and feathered neighbours"
+          },
+          {
+            "hint": "60,000–80,000 fled",
+            "bullet": "States ignored the 1783 refund pledge → exiles sailed from New York, Charleston, and Savannah"
+          }
+        ],
+        "context": [
+          {
+            "hint": "America’s civil war",
+            "bullet": "Rebellion tore neighbours and families apart inside every single colony"
+          },
+          {
+            "hint": "Widespread diaspora",
+            "bullet": "Exiles scattered to Britain, the Caribbean, and loyal northern Canada"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "LOYALIST SHARE",
+            "stem": "Roughly one in ____________ white colonists remained loyal to the ____________ during the war."
+          },
+          {
+            "badge": "PERSECUTION",
+            "stem": "Patriots seized Loyalist ____________, stripped voting rights, and blocked them from ____________."
+          },
+          {
+            "badge": "EXILE SCALE",
+            "stem": "Between ____________ and 80,000 Loyalists fled to Britain, the Caribbean, or Canada."
+          }
+        ],
+        "watch_out": "Avoid picturing Loyalists as wealthy nobles only — ordinary farmers, labourers, and clergy stayed loyal too.",
+        "prose_hash": "a4bfd4d4e0",
+        "prose_fp": "ed25931c",
+        "question_hash": "5b29dc61b7"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Nova Scotia wave",
+            "bullet": "Nearly 35,000 Loyalists reached cold rocky Nova Scotia → New Brunswick split off in 1784"
+          },
+          {
+            "hint": "Niagara & Grand River",
+            "bullet": "Others trekked past Niagara into Upper Canada alongside Brant’s Mohawks granted Grand River land"
+          },
+          {
+            "hint": "Two lasting nations",
+            "bullet": "Resettlement forged loyal Canada while America carried slavery and unfinished equality into the 1800s"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Harsh pioneer start",
+            "bullet": "Exhausted arrivals endured hunger and lack of winter shelter before building towns"
+          },
+          {
+            "hint": "1713–83 arc closed",
+            "bullet": "Thirteen colonies became a divided republic plus Britain’s reshaped Canadian colonies"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "ATLANTIC EXILE",
+            "stem": "Nearly ____________ Loyalists reached Nova Scotia, leading ____________ to split off in 1784."
+          },
+          {
+            "badge": "UPPER CANADA",
+            "stem": "Exiles trekked past ____________ alongside Joseph Brant’s Mohawks on the Grand ____________ reserve."
+          },
+          {
+            "badge": "1783 LEGACY",
+            "stem": "Revolution built an independent republic while sparking loyal northern ____________."
+          }
+        ],
+        "watch_out": "Finish your 1713–83 narrative with both halves — the birth of the United States AND the Loyalist reshaping of Canada.",
+        "prose_hash": "1b07e51ef8",
+        "prose_fp": "eececda0",
+        "question_hash": "3bb21b8003"
+      }
+    ]
+  }
+}

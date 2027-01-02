@@ -1,0 +1,1140 @@
+{
+  "unit_id": "medieval_england",
+  "lessons": {
+    "lesson_1": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "King died childless",
+            "bullet": "Edward the Confessor died childless on 5 January 1066 → left no son to inherit the English throne"
+          },
+          {
+            "hint": "Anglo-Saxon royal council",
+            "bullet": "A council of earls and bishops called the Witan elected kings → royal blood alone did not decide"
+          },
+          {
+            "hint": "Swift new coronation",
+            "bullet": "The Witan crowned wealthy Earl Harold Godwinson within hours → angered rival foreign claimants"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Links to Normandy",
+            "bullet": "Edward had close ties to Normandy → encouraged Duke William to claim England had been promised to him"
+          },
+          {
+            "hint": "Past Viking rule",
+            "bullet": "Danish kings had once ruled England → encouraged Viking rulers to claim the English crown again"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "NO ROYAL HEIR",
+            "stem": "When King Edward died ____________ on 5 January 1066, England faced a crisis because..."
+          },
+          {
+            "badge": "ELECTING A KING",
+            "stem": "In Anglo-Saxon England, a council called the ____________ had the right to elect ____________ rather than..."
+          },
+          {
+            "badge": "SWIFT CORONATION",
+            "stem": "Crowning ____________ at Westminster Abbey gave England a leader, yet abroad it provoked..."
+          }
+        ],
+        "watch_out": "Anglo-Saxon crowns did not pass automatically to the eldest relative. The Witan chose the strongest adult leader to defend England.",
+        "prose_hash": "4460e7b2e2",
+        "prose_fp": "1f38486d",
+        "question_hash": "27fb536ab2"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "England's crowned king",
+            "bullet": "King Harold II held the throne inside England → mobilised English armies to fight two foreign invaders"
+          },
+          {
+            "hint": "Duke William's claim",
+            "bullet": "Duke William cited Edward's 1051 promise and Harold's 1064 oath on holy relics → won the Pope's banner"
+          },
+          {
+            "hint": "Viking king of Norway",
+            "bullet": "Harald Hardrada claimed England under an older royal pact → prepared a Viking attack from Scandinavia"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Home advantage",
+            "bullet": "Being crowned in January gave Harold control of English troops and taxes before invaders landed"
+          },
+          {
+            "hint": "Pope's holy banner",
+            "bullet": "Pope Alexander II's banner turned William's invasion into a holy cause → drew knights from across Europe"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "NORMAN CLAIM",
+            "stem": "Across the Channel, ____________ claimed the throne using Edward's 1051 promise and Harold's 1064 oath on ____________."
+          },
+          {
+            "badge": "VIKING RIVAL",
+            "stem": "From Norway, feared warrior ____________ claimed the crown under an older ____________, threatening northern England."
+          },
+          {
+            "badge": "TWO-FRONT THREAT",
+            "stem": "Challenged from both north and south, King ____________ had to mobilise English armies to defend..."
+          }
+        ],
+        "watch_out": "Do not mix up the two similar names. Harold Godwinson was the English king, while Harald Hardrada was the Viking King of Norway.",
+        "prose_hash": "aeef4e5541",
+        "prose_fp": "c479ed11",
+        "question_hash": "ec513c5874"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Fast march north",
+            "bullet": "Harold marched 190 miles north in four days → caught unarmoured Vikings by surprise at Stamford Bridge"
+          },
+          {
+            "hint": "Heavy Saxon losses",
+            "bullet": "Harold killed Hardrada and shattered 300 longships down to 24 → yet lost many of his best warriors"
+          },
+          {
+            "hint": "Unguarded south coast",
+            "bullet": "Fighting in Yorkshire left southern beaches empty → Duke William landed unopposed at Pevensey Bay"
+          }
+        ],
+        "context": [
+          {
+            "hint": "End of Viking threat",
+            "bullet": "Only 24 longships carried survivors home → ended the Norwegian invasion for good"
+          },
+          {
+            "hint": "Exhausting return march",
+            "bullet": "Pevensey lay 250 miles south of Yorkshire → forced Harold's tired soldiers straight into another march"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "SURPRISE VICTORY",
+            "stem": "Marching ____________ miles north in four days, Harold caught ____________'s unarmoured Vikings at Stamford Bridge."
+          },
+          {
+            "badge": "COSTLY FIGHT",
+            "stem": "Although only ____________ Viking longships returned home, fierce fighting killed many of Harold's best ____________."
+          },
+          {
+            "badge": "SOUTHERN LANDING",
+            "stem": "Because Harold's army was in Yorkshire, Duke William landed unopposed at ____________ days later."
+          }
+        ],
+        "watch_out": "Stamford Bridge was a huge victory for Harold, yet it hurt him badly by exhausting his army and leaving the south coast open.",
+        "prose_hash": "492f85ebd6",
+        "prose_fp": "4eb61c36",
+        "question_hash": "71bf4fa380"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "High ground advantage",
+            "bullet": "Harold lined his exhausted army across steep Senlac Hill → slowed down Norman horses charging uphill"
+          },
+          {
+            "hint": "Locked wooden shields",
+            "bullet": "Saxons locked round wooden shields shoulder to shoulder → blocked Norman arrows and horsemen for five hours"
+          },
+          {
+            "hint": "Elite axe fighters",
+            "bullet": "Trained housecarls swung heavy two-handed battleaxes in front → backed up by peasant fyrd soldiers behind"
+          }
+        ],
+        "context": [
+          {
+            "hint": "No rest in London",
+            "bullet": "Harold marched 250 miles south without resting → holding the steep hilltop saved his tired men's energy"
+          },
+          {
+            "hint": "Less trained peasants",
+            "bullet": "Part-time fyrd fighters stood behind the housecarls → risked breaking the line if tempted downhill"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STEEP HILLTOP",
+            "stem": "On 14 October 1066, Harold placed his troops on ____________, forcing Norman horsemen to charge ____________."
+          },
+          {
+            "badge": "SHIELD WALL",
+            "stem": "By locking round wooden shields into a dense ____________, the Saxons blocked Norman arrows for ____________ hours."
+          },
+          {
+            "badge": "SAXON FIGHTERS",
+            "stem": "Elite ____________ swung heavy battleaxes in the front rank alongside peasant soldiers of the ____________."
+          }
+        ],
+        "watch_out": "For most of the day, Harold's shield wall was winning. Norman knights could not break through while Saxons stayed on the hilltop.",
+        "prose_hash": "b3cb3ea1b4",
+        "prose_fp": "6c9f7eca",
+        "question_hash": "3baf8bab46"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Fake Norman retreats",
+            "bullet": "Norman horsemen charged uphill and pretended to flee → tricked Saxon fyrd fighters into chasing downhill"
+          },
+          {
+            "hint": "Breaking the shield wall",
+            "bullet": "Once Saxons left the ridge onto flat ground → Norman riders wheeled round to surround and cut them down"
+          },
+          {
+            "hint": "Death of King Harold",
+            "bullet": "At dusk, King Harold was killed, traditionally by an arrow in the eye → William won England's crown"
+          }
+        ],
+        "context": [
+          {
+            "hint": "William proves he lives",
+            "bullet": "When panicking troops thought he was dead, William lifted his iron helmet to steady his knights"
+          },
+          {
+            "hint": "Christmas coronation",
+            "bullet": "Harold's death left England without a king → William was crowned at Westminster on Christmas Day 1066"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CLEVER TRAP",
+            "stem": "To break the hilltop defence, Duke William ordered ____________, making his horsemen pretend to flee downhill."
+          },
+          {
+            "badge": "BROKEN LINE",
+            "stem": "When eager ____________ fighters chased onto flat ground, Norman cavalry wheeled round to ____________ them."
+          },
+          {
+            "badge": "CONQUEST COMPLETE",
+            "stem": "After King Harold was killed at dusk, William was crowned King of England on ____________ at Westminster."
+          }
+        ],
+        "watch_out": "William's fake retreats worked only because tired, less trained Saxon fighters broke ranks and chased down the hill.",
+        "prose_hash": "4833b16b3c",
+        "prose_fp": "dcbf8638",
+        "question_hash": "7b1146b6b9"
+      }
+    ],
+    "lesson_2": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Built in two weeks",
+            "bullet": "Using forced Saxon labour, Normans built over 500 timber castles in 8 to 14 days → secured England fast"
+          },
+          {
+            "hint": "High earth mound",
+            "bullet": "A steep ten-metre earth motte held a wooden watchtower → let Normans watch roads, rivers, and towns"
+          },
+          {
+            "hint": "Fenced horse courtyard",
+            "bullet": "Below the mound, a fenced bailey sheltered Norman horsemen → let small garrisons crush local rebellions fast"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Heavily outnumbered",
+            "bullet": "Fewer than 10,000 Norman soldiers faced two million hostile Anglo-Saxons → castles acted as safe strongholds"
+          },
+          {
+            "hint": "Weakness of wood",
+            "bullet": "Timber walls rotted in rain and burned easily → later replaced by permanent stone keeps"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "FAST BUILDING",
+            "stem": "Using forced Saxon labour, Normans built over 500 ____________ castles in just ____________ days each."
+          },
+          {
+            "badge": "WATCHING THE LAND",
+            "stem": "A high earth mound called a ____________ carried a wooden watchtower overlooking key roads and ____________."
+          },
+          {
+            "badge": "CRUSHING REVOLTS",
+            "stem": "Inside the fenced ____________ below, Norman ____________ waited ready to ride out and crush unrest."
+          }
+        ],
+        "watch_out": "Motte and Bailey castles were not luxury homes. They were quick wooden forts built to scare locals and shelter knights.",
+        "prose_hash": "f2847ce6ff",
+        "prose_fp": "9f7f192d",
+        "question_hash": "3c310a4244"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "York garrison wiped out",
+            "bullet": "In 1069, English rebels and Danish allies captured York and killed its Norman garrison → threatened William's rule"
+          },
+          {
+            "hint": "Burning food and farms",
+            "bullet": "Norman troops burned crops, killed farm animals, smashed ploughs, and salted soil → left rebels nothing to eat"
+          },
+          {
+            "hint": "Mass winter famine",
+            "bullet": "Orderic Vitalis wrote that over 100,000 civilians starved → terror broke northern resistance for generations"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Castles were not enough",
+            "bullet": "Wooden forts alone failed to stop northern revolts → pushed William to use ruthless terror instead"
+          },
+          {
+            "hint": "Empty wasteland",
+            "bullet": "Sixteen years later, the Domesday Book still recorded huge stretches of Yorkshire as empty waste"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "NORTHERN REVOLT",
+            "stem": "After English rebels and ____________ allies wiped out the Norman garrison at ____________, William marched north."
+          },
+          {
+            "badge": "DESTROYING FARMS",
+            "stem": "In the ____________ of 1069–1070, Norman soldiers burned ____________, killed animals, and salted the soil."
+          },
+          {
+            "badge": "DEADLY FAMINE",
+            "stem": "Chronicler ____________ wrote that over ____________ people starved, breaking northern resistance for generations."
+          }
+        ],
+        "watch_out": "The Harrying of the North was not accidental battle damage. William deliberately caused winter famine to stop future rebellions.",
+        "prose_hash": "4d3a21f281",
+        "prose_fp": "d68dc261",
+        "question_hash": "797c3822f9"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Wood rotted and burned",
+            "bullet": "Timber castle fences rotted in damp rain and burned in attacks → Normans rebuilt them in solid stone"
+          },
+          {
+            "hint": "Portchester stone keep",
+            "bullet": "At Portchester Castle, masons reused Roman walls to build a four-storey limestone keep → showed lasting power"
+          },
+          {
+            "hint": "Guarding Normandy routes",
+            "bullet": "Towering over Portsmouth Harbour, Portchester protected William's warship supply lines across to Normandy"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Heavy stone weight",
+            "bullet": "Heavy stone towers could sink into fresh earth mottes → builders preferred solid ground or Roman walls"
+          },
+          {
+            "hint": "Cross-Channel empire",
+            "bullet": "William ruled both England and Normandy → keeping southern ports safe was vital for moving troops"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "WHY WOOD FAILED",
+            "stem": "Because wooden castle fences ____________ in the rain and ____________ easily, Normans built giant stone keeps."
+          },
+          {
+            "badge": "PORTCHESTER CASTLE",
+            "stem": "At Portchester, builders reused third-century ____________ walls to raise a limestone keep ____________ storeys high."
+          },
+          {
+            "badge": "PERMANENT WARNING",
+            "stem": "Guarding ____________ Harbour and routes to Normandy, tall white stone keeps warned towns that Norman rule was ____________."
+          }
+        ],
+        "watch_out": "Normans did not build stone keeps everywhere at once. Stone took years and huge cost, so wooden forts came first.",
+        "prose_hash": "822b821c3f",
+        "prose_fp": "874d10a9",
+        "question_hash": "e060f3b90b"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Threat of Viking attack",
+            "bullet": "Fearing a Danish invasion by King Cnut IV in 1085 → William needed tax money to pay hired soldiers"
+          },
+          {
+            "hint": "Counting every farm animal",
+            "bullet": "Royal inspectors questioned juries under oath → counted every ox, cow, pig, mill, and piece of land"
+          },
+          {
+            "hint": "No escaping taxes",
+            "bullet": "Completed in 1086, the Domesday Book stopped lords hiding wealth → let the Crown tax every manor"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Cost of hired troops",
+            "bullet": "Feeding and paying foreign mercenaries to guard English coasts was hugely expensive → demanded accurate taxes"
+          },
+          {
+            "hint": "Judgement Day nickname",
+            "bullet": "Locals nicknamed the survey Domesday after God's Judgement Day because no one could appeal its verdict"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "INVASION SCARE",
+            "stem": "Alarmed by a threatened invasion from ____________ in 1085, William needed tax money to pay ____________."
+          },
+          {
+            "badge": "STRICT COUNTING",
+            "stem": "Royal inspectors questioned local ____________ under oath, missing not one ox, ____________, nor pig."
+          },
+          {
+            "badge": "TAX CONTROL",
+            "stem": "Finished in 1086, the ____________ stopped lords from hiding wealth and helped William ____________ every manor."
+          }
+        ],
+        "watch_out": "The Domesday Book was not a list of people's names like a modern census. It was a tax survey counting land, mills, and animals.",
+        "prose_hash": "76fd8681d6",
+        "prose_fp": "955124dc",
+        "question_hash": "7bd63feea7"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Saxon lords lost land",
+            "bullet": "Anglo-Saxon thegns were stripped of their estates → wiped out the old English landowning class"
+          },
+          {
+            "hint": "200 Norman barons",
+            "bullet": "Over 80% of farmland passed to roughly 200 Norman tenants-in-chief → put wealth in loyal foreign hands"
+          },
+          {
+            "hint": "Feudal land pyramid",
+            "bullet": "William owned all land and leased manors to barons → guaranteed loyal knights whenever the king needed them"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Local proof in Fareham",
+            "bullet": "Domesday entries for Fareham showed local watermills and tied villagers now serving new Norman lords"
+          },
+          {
+            "hint": "Twenty-year takeover",
+            "bullet": "Military victory in 1066 became permanent legal landownership by 1086 → sealed in the Domesday Book"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "OLD LORDS REMOVED",
+            "stem": "The 1086 Domesday Book proved that native ____________ lost their estates to new Norman rulers."
+          },
+          {
+            "badge": "NORMAN WEALTH",
+            "stem": "Over eighty percent of English farmland passed to roughly ____________ loyal to King William."
+          },
+          {
+            "badge": "FEUDAL DEAL",
+            "stem": "Under the ____________, William owned all England and leased manors to barons in return for ____________."
+          }
+        ],
+        "watch_out": "Norman barons did not own their estates outright. King William legally owned all land and lent it only in return for loyalty and knights.",
+        "prose_hash": "d186e44ca9",
+        "prose_fp": "ed7e5789",
+        "question_hash": "36a615ef92"
+      }
+    ],
+    "lesson_3": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Close royal friendship",
+            "bullet": "Thomas Becket was Henry II's hunting friend and loyal Chancellor → wore silk robes and enforced royal orders"
+          },
+          {
+            "hint": "Separate Church courts",
+            "bullet": "Church courts answered to the Pope in Rome rather than Westminster → weakened Henry's royal justice"
+          },
+          {
+            "hint": "Hoping for a puppet",
+            "bullet": "Henry made Becket Archbishop of Canterbury in 1162 → hoped his friend would bring the Church under royal control"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Rich independent Church",
+            "bullet": "Medieval bishops controlled vast lands and their own courts → limited what any English king could do"
+          },
+          {
+            "hint": "Big misjudgement",
+            "bullet": "Henry assumed past friendship meant future obedience → sparked a bitter clash between Crown and Church"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "LOYAL FRIEND",
+            "stem": "As Henry II's hunting companion and ____________, Thomas Becket wore fine silk robes and enforced ____________."
+          },
+          {
+            "badge": "CHURCH PROBLEM",
+            "stem": "Henry wanted to limit separate ____________ courts because they answered to the ____________ rather than the King."
+          },
+          {
+            "badge": "HENRY'S PLAN",
+            "stem": "By making Becket ____________ of Canterbury, Henry hoped for an easy ____________ to unite Church and Crown."
+          }
+        ],
+        "watch_out": "Henry II did not choose Becket because he was a holy monk. He chose his loyal best friend hoping Becket would obey him.",
+        "prose_hash": "c45d3b8356",
+        "prose_fp": "02290375",
+        "question_hash": "4667cf312f"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Quitting the King's job",
+            "bullet": "Made Archbishop in June 1162, Becket resigned as Chancellor at once → showed he no longer served the King first"
+          },
+          {
+            "hint": "Hairshirt and beggars",
+            "bullet": "Becket ditched silk robes for a lice-ridden goat hairshirt → washed the feet of thirteen beggars every dawn"
+          },
+          {
+            "hint": "Loyal to Rome",
+            "bullet": "Becket declared his highest loyalty belonged to God and the Pope → became a fearless defender of the Church"
+          }
+        ],
+        "context": [
+          {
+            "hint": "King felt betrayed",
+            "bullet": "Henry had promoted Becket expecting total loyalty → felt deeply betrayed by his former friend's sudden change"
+          },
+          {
+            "hint": "Two rival bosses",
+            "bullet": "Medieval archbishops owed spiritual loyalty to the Pope → created a clash when kings demanded obedience"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "SHOCKING RESIGNATION",
+            "stem": "Once crowned Archbishop in June 1162, Becket stunned the court by resigning the ____________ at once."
+          },
+          {
+            "badge": "HUMBLE NEW LIFE",
+            "stem": "Throwing off silk robes, Becket wore a scratchy ____________ and washed the feet of thirteen ____________ each dawn."
+          },
+          {
+            "badge": "NEW LOYALTY",
+            "stem": "Declaring his highest duty belonged to God and the ____________, Becket became a fearless champion of ____________."
+          }
+        ],
+        "watch_out": "Becket did not stay Henry's luxury-loving friend after 1162. Becoming Archbishop completely transformed his lifestyle and loyalties.",
+        "prose_hash": "a26f768b45",
+        "prose_fp": "33ba0969",
+        "question_hash": "176a9160f9"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Soft Church punishments",
+            "bullet": "Church courts under Canon Law banned bloodshed → priests escaped hanging simply by reading a Latin verse"
+          },
+          {
+            "hint": "1164 Clarendon rules",
+            "bullet": "Henry issued the Constitutions of Clarendon → demanded defrocked priests face royal judges for serious crimes"
+          },
+          {
+            "hint": "Six years in France",
+            "bullet": "Becket refused to seal Henry's rules → fled across the Channel into six years of exile in France"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Benefit of Clergy",
+            "bullet": "Anyone who could read Latin could claim Church trial → Henry called violent priests criminous clerks"
+          },
+          {
+            "hint": "Bitter six-year standoff",
+            "bullet": "Six years apart in France made both proud men angrier → neither side would back down"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "BENEFIT OF CLERGY",
+            "stem": "Under Catholic ____________, churchmen Henry called ____________ escaped royal hanging by reading a Latin verse."
+          },
+          {
+            "badge": "HENRY'S NEW RULES",
+            "stem": "In January 1164, Henry issued the ____________ to force defrocked priests before ____________ judges."
+          },
+          {
+            "badge": "BECKET FLEES",
+            "stem": "Refusing to seal Henry's rules, Becket fled across the Channel into six years of ____________ in ____________."
+          }
+        ],
+        "watch_out": "Becket did not defend priests because he liked crime. He argued that punishing someone in both Church and royal courts was unfair.",
+        "prose_hash": "e03a06c01c",
+        "prose_fp": "bdf4a441",
+        "question_hash": "dc9207d8c7"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Bishops expelled from Church",
+            "bullet": "Returning in December 1170, Becket excommunicated bishops who backed Henry → enraged the King in Normandy"
+          },
+          {
+            "hint": "Henry's angry outburst",
+            "bullet": "Furious Henry shouted about traitors in his household → four knights treated his rage as an order"
+          },
+          {
+            "hint": "Murder at the altar",
+            "bullet": "On 29 December 1170, the four knights stormed Canterbury Cathedral → hacked Becket to death beside the altar"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Years of anger",
+            "bullet": "Six years of bitter exile left both King and Archbishop unwilling to forgive or compromise"
+          },
+          {
+            "hint": "Disaster for Henry",
+            "bullet": "Killing an archbishop inside his own cathedral shocked Europe → turned Becket into a famous martyr"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "RENEWED ANGER",
+            "stem": "Returning from France in December 1170, Becket ____________ the bishops who had supported ____________."
+          },
+          {
+            "badge": "FATEFUL WORDS",
+            "stem": "Hearing the news in Normandy, Henry erupted in fury, and four ____________ treated his words as an order."
+          },
+          {
+            "badge": "CATHEDRAL MURDER",
+            "stem": "On 29 December 1170, the knights hacked Becket down beside the altar inside ____________."
+          }
+        ],
+        "watch_out": "Henry II did not sign a written order to kill Becket. His reckless shouting pushed four knights to act on their own.",
+        "prose_hash": "4efcb1ab2d",
+        "prose_fp": "a6a31b88",
+        "question_hash": "5dd14e4c56"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Becket declared a saint",
+            "bullet": "Pilgrims reported healing miracles at Becket's bloodstained tomb → Pope Alexander III made him a saint in 1173"
+          },
+          {
+            "hint": "Barefoot king whipped",
+            "bullet": "In July 1174, Henry walked barefoot through Canterbury → let eighty monks whip his bare back with birch rods"
+          },
+          {
+            "hint": "Church courts survived",
+            "bullet": "Public penance saved Henry's crown → yet Church courts kept their privileges for nearly four centuries"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Clarendon rules dropped",
+            "bullet": "Henry had to drop his plan to try priests in royal courts → showed the Church had won the clash"
+          },
+          {
+            "hint": "Power of the Pope",
+            "bullet": "Fear of the Pope's punishment humbled even a mighty king → later used again against Henry's son John"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "NEW SAINT",
+            "stem": "After pilgrims reported miracles at Becket's tomb, Pope Alexander III ____________ him as a saint three years later."
+          },
+          {
+            "badge": "PUBLIC PENANCE",
+            "stem": "Seeking forgiveness in July 1174, Henry walked ____________ through Canterbury and let eighty ____________ whip his back."
+          },
+          {
+            "badge": "CHURCH VICTORY",
+            "stem": "Although penance saved Henry's throne, ____________ kept their special privileges intact for nearly ____________ centuries."
+          }
+        ],
+        "watch_out": "Henry II's barefoot walk was not just private guilt. It was a public show to win back the Pope's forgiveness and save his throne.",
+        "prose_hash": "e3124e8577",
+        "prose_fp": "493cc9f0",
+        "question_hash": "dd267b3675"
+      }
+    ],
+    "lesson_4": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Losing French lands",
+            "bullet": "In 1204, King Philip II of France captured Normandy → handed King John a humiliating military defeat"
+          },
+          {
+            "hint": "Mocked as Softsword",
+            "bullet": "English barons lost their proud French estates → mocked John as Softsword compared to Richard the Lionheart"
+          },
+          {
+            "hint": "Squeezing nobles for cash",
+            "bullet": "Obsessed with winning Normandy back → John squeezed English nobles with ruthless fines and inheritance taxes"
+          }
+        ],
+        "context": [
+          {
+            "hint": "1066 family roots",
+            "bullet": "Since William's conquest, English barons owned rich estates in Normandy → losing them felt deeply shameful"
+          },
+          {
+            "hint": "Empty royal treasury",
+            "bullet": "Richard the Lionheart's wars had already drained England's silver → left John short of cash from 1199"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "LOSS OF NORMANDY",
+            "stem": "Lacking his brother Richard's war skill, King John lost ____________ to King ____________ of France in 1204."
+          },
+          {
+            "badge": "CRUEL NICKNAME",
+            "stem": "Angry at losing their French estates, English barons mocked their defeated king as ____________."
+          },
+          {
+            "badge": "HEAVY TAXES",
+            "stem": "Desperate to fund an army to reconquer France, John squeezed nobles with harsh feudal ____________ and taxes."
+          }
+        ],
+        "watch_out": "Barons did not just dislike John's personality. Losing their rich French estates and paying heavy taxes hit their wallets directly.",
+        "prose_hash": "906474c06a",
+        "prose_fp": "c037a856",
+        "question_hash": "0ab6a09691"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Archbishop quarrel",
+            "bullet": "John rejected Stephen Langton as Archbishop of Canterbury → Pope Innocent III hit England with an Interdict in 1208"
+          },
+          {
+            "hint": "Churches locked for five years",
+            "bullet": "Churches stayed shut, bells fell silent, and the dead were buried in ditches → terrified ordinary people"
+          },
+          {
+            "hint": "John forced to bow",
+            "bullet": "John seized £100,000 of Church land → yet French invasion threats in 1213 forced him to submit to the Pope"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Lesson from Henry II",
+            "bullet": "Just like his father Henry II, John learned defying the Pope risked rebellion and foreign attack"
+          },
+          {
+            "hint": "Smart papal ally",
+            "bullet": "Submitting to the Pope in 1213 later helped John → Pope Innocent III backed him against rebel barons"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PAPAL BAN",
+            "stem": "When John rejected ____________ as Archbishop, Pope Innocent III placed England under a ____________ in 1208."
+          },
+          {
+            "badge": "DAILY FEAR",
+            "stem": "For five grim years, locked churches silenced bells and forced families to bury the dead in ____________."
+          },
+          {
+            "badge": "JOHN GIVES IN",
+            "stem": "After seizing over ____________ from Church lands, fear of a French ____________ forced John to bow in 1213."
+          }
+        ],
+        "watch_out": "Excommunication cut King John off from the Church personally, whereas the Interdict shut parish churches for everyone in England.",
+        "prose_hash": "0879cb786a",
+        "prose_fp": "34bfe2f3",
+        "question_hash": "034c7f0500"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Defeat at Bouvines",
+            "bullet": "In July 1214, French troops crushed John's allies at Bouvines → ended all hope of winning Normandy back"
+          },
+          {
+            "hint": "Unfair shield-money tax",
+            "bullet": "Broke after defeat, John still demanded heavy scutage tax from barons → sparked open revolt"
+          },
+          {
+            "hint": "Rebels capture London",
+            "bullet": "Led by Robert Fitzwalter, rebel barons broke their loyalty oaths and captured London in May 1215"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Ten years of taxes",
+            "bullet": "Ten years of harsh taxes since 1204 had bought nothing but defeat → barons lost all patience"
+          },
+          {
+            "hint": "Broken feudal trust",
+            "bullet": "Feudal loyalty relied on fair rule by the king → endless taxes for lost wars broke that trust"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CRUSHING DEFEAT",
+            "stem": "In July 1214, French troops crushed John's allies at the Battle of ____________, ending his hopes of reconquering ____________."
+          },
+          {
+            "badge": "TAX REVOLT",
+            "stem": "Returning home broke, John's demand for heavy ____________ tax drove northern and eastern barons to rebel."
+          },
+          {
+            "badge": "LONDON TAKEN",
+            "stem": "Led by ____________, rebel barons cancelled their loyalty oaths and captured ____________ in May 1215."
+          }
+        ],
+        "watch_out": "Scutage meant shield money paid instead of fighting. Barons rebelled because John charged it repeatedly while losing every war.",
+        "prose_hash": "6f38a379a5",
+        "prose_fp": "a011008e",
+        "question_hash": "b92f325400"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Meeting at Runnymede",
+            "bullet": "With London lost, John met armed barons at Runnymede on 15 June 1215 → sealed the 63 clauses of Magna Carta"
+          },
+          {
+            "hint": "Clause 39 fair trial",
+            "bullet": "Clause 39 promised no free man could be jailed without lawful judgement by his equals → ended unfair arrests"
+          },
+          {
+            "hint": "King under the law",
+            "bullet": "Written mainly for wealthy barons → Magna Carta still placed the English king firmly beneath the law"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Ending royal abuses",
+            "bullet": "Other clauses banned unfair fines and protected wealthy widows from being forced to remarry"
+          },
+          {
+            "hint": "Peasants left out",
+            "bullet": "Most English people in 1215 were unfree serfs → Clause 39 protected only free men at first"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "GREAT CHARTER",
+            "stem": "Cornered by rebel barons at ____________ on 15 June 1215, King John sealed ____________ with 63 clauses."
+          },
+          {
+            "badge": "CLAUSE 39",
+            "stem": "Crucially, Clause 39 promised that no ____________ could be imprisoned without lawful judgement of his ____________."
+          },
+          {
+            "badge": "NEW PRINCIPLE",
+            "stem": "Although written for wealthy barons, that famous promise placed even the English ____________ beneath the ____________."
+          }
+        ],
+        "watch_out": "Magna Carta did not give rights to poor peasants in 1215. Most clauses protected rich barons, yet the rule of law lasted forever.",
+        "prose_hash": "9db832e095",
+        "prose_fp": "fc9ae8ee",
+        "question_hash": "3824f292d3"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Pope cancels the charter",
+            "bullet": "Within ten weeks, John got Pope Innocent III to cancel Magna Carta → called it an illegal deal forced at sword-point"
+          },
+          {
+            "hint": "French prince invades",
+            "bullet": "Furious rebel barons invited Prince Louis of France to invade in 1216 → plunged England into civil war"
+          },
+          {
+            "hint": "John dies, charter saved",
+            "bullet": "John lost his treasure in the Wash and died in October 1216 → William Marshal reissued Magna Carta for Henry III"
+          }
+        ],
+        "context": [
+          {
+            "hint": "1213 papal tie",
+            "bullet": "Because John had bowed to Rome in 1213 → Pope Innocent III quickly backed him by tearing up the charter"
+          },
+          {
+            "hint": "Saved for young Henry III",
+            "bullet": "Reissuing Magna Carta for nine-year-old Henry III won back rebel barons → turned it into lasting English law"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "BROKEN DEAL",
+            "stem": "Within ten weeks, John persuaded Pope ____________ to cancel ____________ as an illegal bargain."
+          },
+          {
+            "badge": "CIVIL WAR",
+            "stem": "Furious rebel barons invited ____________ of France to invade England and claim the throne in 1216."
+          },
+          {
+            "badge": "CHARTER SURVIVES",
+            "stem": "After John died in October 1216, regent ____________ reissued Magna Carta for young ____________ to restore peace."
+          }
+        ],
+        "watch_out": "Magna Carta failed as a 1215 peace treaty and lasted only ten weeks. It survived because William Marshal reissued it after John died.",
+        "prose_hash": "086f89f245",
+        "prose_fp": "51b333af",
+        "question_hash": "38bd7db73c"
+      }
+    ],
+    "lesson_5": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Ship reaches Dorset",
+            "bullet": "In June 1348, a ship from Gascony docked at Melcombe Regis → brought plague-infected rats and fleas ashore"
+          },
+          {
+            "hint": "Deadly black swellings",
+            "bullet": "Victims suffered high fever and agonising black buboes → most died within three to five days"
+          },
+          {
+            "hint": "Half of England dead",
+            "bullet": "Spreading along trade roads, the Black Death killed nearly half of England by 1350 → emptied villages"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Busy sea trade",
+            "bullet": "Regular wine and wool ships sailing from Gascony carried the disease straight into southern English ports"
+          },
+          {
+            "hint": "Shock to feudal life",
+            "bullet": "Empty cottages and mass graves wiped out the farm workers that medieval lords depended on"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PLAGUE ARRIVES",
+            "stem": "In June 1348, a merchant ship from Gascony docked at ____________ carrying plague-infected ____________ and fleas."
+          },
+          {
+            "badge": "FAST KILLER",
+            "stem": "Victims developed high fever and black swellings called ____________, usually dying within ____________ days."
+          },
+          {
+            "badge": "MASS DEATH",
+            "stem": "Spreading fast along ____________, the Black Death killed nearly ____________ of England's people by 1350."
+          }
+        ],
+        "watch_out": "The Black Death did not hit only crowded cities. It spread along trade roads into small countryside villages just as badly.",
+        "prose_hash": "20debbf22a",
+        "prose_fp": "366dce89",
+        "question_hash": "e673034624"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Crops left rotting",
+            "bullet": "Wiping out 35% to 50% of people caused a severe labour shortage → golden wheat rotted unharvested in fields"
+          },
+          {
+            "hint": "Lords offering higher pay",
+            "bullet": "Desperate landlords quietly offered higher wages → gave surviving farm workers real bargaining power"
+          },
+          {
+            "hint": "Serfdom grows weaker",
+            "bullet": "Unfree villeins demanded double pay and walked off harsh estates → weakened old feudal serfdom"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Old feudal grip cracks",
+            "bullet": "Tight control over villagers since the 1086 Domesday Book began to crack once workers became scarce"
+          },
+          {
+            "hint": "Lords strike back",
+            "bullet": "Worried by rising farm wages, wealthy lords in Parliament soon passed strict new laws to stop peasants"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "WORKER SHORTAGE",
+            "stem": "Because plague killed 35% to 50% of England, a severe ____________ left golden ____________ rotting in manor fields."
+          },
+          {
+            "badge": "NEW BARGAINING POWER",
+            "stem": "Desperate for farmhands, rival landlords quietly offered ____________, giving surviving peasants real power."
+          },
+          {
+            "badge": "CHALLENGING SERFDOM",
+            "stem": "Unfree peasants called ____________ demanded ____________ pay and walked off harsh estates, weakening serfdom."
+          }
+        ],
+        "watch_out": "Surviving peasants did not get richer because lords became kinder. They gained power because so few workers were left to harvest crops.",
+        "prose_hash": "53faddf9eb",
+        "prose_fp": "46beeabd",
+        "question_hash": "f4b5c81cb9"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "1351 wage freeze",
+            "bullet": "The 1351 Statute of Labourers froze wages at pre-plague levels → banned farmhands from leaving home villages"
+          },
+          {
+            "hint": "Harsh worker punishments",
+            "bullet": "Defiant workers risked the stocks or a hot iron F branded on their forehead → enforced fear"
+          },
+          {
+            "hint": "1363 clothing rules",
+            "bullet": "The 1363 Sumptuary Laws banned commoners from wearing fur, silk, or fine cloth → deepened rural anger"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Parliament of landowners",
+            "bullet": "Medieval Parliament was made up of wealthy lords and gentry → passed laws to protect their own profits"
+          },
+          {
+            "hint": "Thirty years of anger",
+            "bullet": "Decades of wage caps and harsh punishments built up fierce resentment before the 1381 revolt"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "WAGE FREEZE",
+            "stem": "To protect lords' profits, the 1351 ____________ froze peasant pay at ____________ levels."
+          },
+          {
+            "badge": "CRUEL PUNISHMENTS",
+            "stem": "Workers who left their home village risked the stocks or having a hot iron ____________ burned onto their forehead."
+          },
+          {
+            "badge": "CLOTHING BAN",
+            "stem": "In 1363, the ____________ deepened anger by banning commoners from wearing ____________ or silk."
+          }
+        ],
+        "watch_out": "Sumptuary Laws were not about helping peasants save money. Lords hated seeing better-off workers dress like upper-class nobles.",
+        "prose_hash": "7400b739b1",
+        "prose_fp": "c6fd40f8",
+        "question_hash": "391515f65e"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Unfair flat tax",
+            "bullet": "Three Poll Taxes charged every adult over fifteen twelve pence → rich dukes and poor farmhands paid the same"
+          },
+          {
+            "hint": "Costly war in France",
+            "bullet": "The expensive Hundred Years' War emptied the royal treasury → pushed royal war debts onto poor families"
+          },
+          {
+            "hint": "Brentwood tax clash",
+            "bullet": "On 30 May 1381, Brentwood villagers chased out tax official John Bampton with bows → sparked open revolt"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Years of frozen pay",
+            "bullet": "Thirty years of frozen wages since 1351 meant this unfair flat tax pushed angry villagers over the edge"
+          },
+          {
+            "hint": "War taxes spark revolt",
+            "bullet": "Just like King John's scutage before 1215, costly wars in France triggered violent tax protests at home"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "WAR DEBTS",
+            "stem": "After the costly ____________ emptied the royal treasury, the government collected three unfair ____________."
+          },
+          {
+            "badge": "UNFAIR CHARGE",
+            "stem": "Charging every adult over fifteen a flat ____________ hit poor farmhands far harder than rich ____________."
+          },
+          {
+            "badge": "ESSEX SPARK",
+            "stem": "On 30 May 1381, villagers in ____________ chased out tax collector ____________ with bows and pitchforks."
+          }
+        ],
+        "watch_out": "A poll tax meant a tax per head, not a tax on voting. Charging dukes and poor labourers the exact same amount made it deeply unfair.",
+        "prose_hash": "4cb02b5405",
+        "prose_fp": "e947a62e",
+        "question_hash": "63e9729269"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Wat Tyler stabbed",
+            "bullet": "During tense Smithfield talks on 15 June 1381, London's Mayor stabbed rebel leader Wat Tyler dead"
+          },
+          {
+            "hint": "Young king calms rebels",
+            "bullet": "Fourteen-year-old King Richard II rode forward alone → promised freedom to calm the angry rebel archers"
+          },
+          {
+            "hint": "Broken promises, lasting change",
+            "bullet": "Royal judges hanged rebel leaders → yet Poll Taxes ended and English serfdom slowly died out"
+          }
+        ],
+        "context": [
+          {
+            "hint": "30,000 march on London",
+            "bullet": "Wat Tyler and radical priest John Ball led 30,000 peasants and craftworkers into London → forced royal talks"
+          },
+          {
+            "hint": "No more Poll Taxes",
+            "bullet": "Fear of another mass revolt stopped medieval kings from trying flat Poll Taxes again"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "SMITHFIELD CLASH",
+            "stem": "During tense talks at ____________ on 15 June 1381, London's Mayor stabbed rebel leader ____________ dead."
+          },
+          {
+            "badge": "BRAVE YOUNG KING",
+            "stem": "Fourteen-year-old King ____________ rode forward and promised ____________ to calm the angry rebel archers."
+          },
+          {
+            "badge": "LONG-TERM RESULT",
+            "stem": "Even though judges hanged rebel leaders, ____________ ended and English ____________ slowly died out."
+          }
+        ],
+        "watch_out": "Richard II's promise of freedom at Smithfield was a trick to send 30,000 armed rebels home. Royal judges broke those promises days later.",
+        "prose_hash": "762547ad42",
+        "prose_fp": "0b29f8bd",
+        "question_hash": "b4ce80e93e"
+      }
+    ]
+  }
+}

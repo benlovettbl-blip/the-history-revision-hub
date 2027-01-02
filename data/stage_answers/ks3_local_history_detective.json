@@ -1,0 +1,1166 @@
+{
+  "unit_id": "ks3_local_history_detective",
+  "plain_english_verified": true,
+  "lessons": {
+    "l1_milton_keynes_map_regression": [
+      {
+        "stage": 1,
+        "curated": true,
+        "passage": [
+          {
+            "hint": "1967 New Town",
+            "bullet": "In January 1967, Britain set aside 22,000 Buckinghamshire acres for Milton Keynes → looked invented from scratch"
+          },
+          {
+            "hint": "Modern grid layout",
+            "bullet": "Wide roads, roundabouts, and parks housed families leaving crowded London → led outsiders to joke it lacked a past"
+          },
+          {
+            "hint": "Hoskins’s ground warning",
+            "bullet": "W. G. Hoskins warned towns look blank only when people stop reading the ground → hid layers beneath tarmac"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Post-war New Towns",
+            "bullet": "Britain built planned New Towns after 1946 to ease overcrowding → visitors mistook fresh concrete for empty fields"
+          },
+          {
+            "hint": "The Anywhere Principle",
+            "bullet": "Local detectives test ordinary streets rather than castles alone → proves every British town holds older layers"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "BRAND-NEW SURFACE",
+            "stem": "After January 1967, many outsiders claimed Milton Keynes lacked history because its wide roads and roundabouts..."
+          },
+          {
+            "badge": "LONDON OVERSPILL",
+            "stem": "Because planners laid out 22,000 acres for families leaving crowded London, casual visitors wrongly assumed..."
+          },
+          {
+            "badge": "READING THE GROUND",
+            "stem": "Historian W. G. Hoskins challenged the grid-city myth by warning that landscapes only seem blank when..."
+          }
+        ],
+        "watch_out": "New Towns were never built on empty deserts — Milton Keynes wrapped straight around thirteen existing villages and older transport routes.",
+        "prose_hash": "13ecda0847",
+        "prose_fp": "d98d9f86",
+        "question_hash": "e9ec9e2c74"
+      },
+      {
+        "stage": 2,
+        "curated": true,
+        "passage": [
+          {
+            "hint": "Wolverton Railway Works",
+            "bullet": "Map regression uncovers the 1838 Wolverton Railway Works on the London–Birmingham line → drew rows of Victorian brick cottages"
+          },
+          {
+            "hint": "Iron Trunk Aqueduct",
+            "bullet": "The 1811 Iron Trunk Aqueduct carried Grand Union Canal narrowboats over the Great Ouse → moved heavy freight early"
+          },
+          {
+            "hint": "1880s survey maps",
+            "bullet": "1880s Victorian survey maps plot carriage sheds, canals, and tracks → prove industry crossed these fields before 1967"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Six-inch OS sheet",
+            "bullet": "An 1881–1886 six-inch map plots Wolverton Carriage Works beside Bradwell Abbey → lets detectives compare Victorian and modern views"
+          },
+          {
+            "hint": "Britain’s transport boom",
+            "bullet": "Canals moved coal and goods before steam railways arrived → put north Buckinghamshire straight onto England’s main trade route"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "VICTORIAN RAIL TOWN",
+            "stem": "Working backwards through older maps exposes the 1838 Wolverton Railway Works, showing that long before 1967..."
+          },
+          {
+            "badge": "CANAL ENGINEERING",
+            "stem": "Even earlier than steam trains, the 1811 Iron Trunk Aqueduct reshaped the Great Ouse valley by..."
+          },
+          {
+            "badge": "VICTORIAN MAP PROOF",
+            "stem": "Comparing modern estates with 1880s survey maps disproves the empty-fields myth because they reveal..."
+          }
+        ],
+        "watch_out": "",
+        "prose_hash": "960fda9f70",
+        "prose_fp": "919d6a47",
+        "question_hash": "ba94bf15d9"
+      },
+      {
+        "stage": 3,
+        "curated": true,
+        "passage": [
+          {
+            "hint": "1840s tithe maps",
+            "bullet": "1840s tithe maps recorded every hedge, orchard, and tenant for cash church payments → expose working farmland under estates"
+          },
+          {
+            "hint": "Thirteen older villages",
+            "bullet": "Thirteen older villages like Bletchley, Great Linford, and Loughton sat inside the city border → prove settled parish life"
+          },
+          {
+            "hint": "1086 Domesday parishes",
+            "bullet": "Norman scribes listed Milton, Bradwell, and Wolverton with ploughlands and mills in 1086 → gave Milton Keynes its name"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bradwell tax record",
+            "bullet": "Domesday valued Bradwell’s ploughs and meadows at £2 → confirms busy farming while omitting women, children, and home life"
+          },
+          {
+            "hint": "Cash tithe surveys",
+            "bullet": "Switching grain tithes to cash required exact parish surveys → left local historians a goldmine of historic field names"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PARISH FIELD CLUES",
+            "stem": "Peeling back Victorian railways to 1840s tithe maps uncovers an earlier rural landscape of..."
+          },
+          {
+            "badge": "ABSORBED VILLAGES",
+            "stem": "Rather than starting on empty ground, Milton Keynes’s 1967 boundary wrapped around thirteen older parishes such as..."
+          },
+          {
+            "badge": "NORMAN ROOTS",
+            "stem": "Entries inside the 1086 Domesday Book push this landscape’s story back nearly nine centuries by recording..."
+          }
+        ],
+        "watch_out": "Domesday Book was a Norman tax survey, not a full headcount — it listed ploughs and taxed landholders while omitting women and children.",
+        "prose_hash": "c4a7c7661b",
+        "prose_fp": "96eb5c3e",
+        "question_hash": "2d2a1ff0f8"
+      },
+      {
+        "stage": 4,
+        "curated": true,
+        "passage": [
+          {
+            "hint": "Roman Watling Street",
+            "bullet": "Roman engineers laid straight Watling Street after AD 43 → still cuts across Milton Keynes as the modern A5"
+          },
+          {
+            "hint": "Stony Stratford growth",
+            "bullet": "Coaching towns like Stony Stratford grew along Watling Street for horses and trade → older routes steered later growth"
+          },
+          {
+            "hint": "Reused parchment metaphor",
+            "bullet": "In 1955, Hoskins called the landscape our richest historical record → old lanes show through like ink on palimpsest"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Loughton stone milestone",
+            "bullet": "A carved coaching milestone still stands beside the modern A5 at Loughton → pairs ancient travel routes with asphalt"
+          },
+          {
+            "hint": "Walking with maps",
+            "bullet": "Hoskins walked parishes with old maps in hand → showed fields and road curves record real working choices"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "ROMAN ROAD LINE",
+            "stem": "The straight line of Roman Watling Street illustrates Hoskins’s palimpsest idea because..."
+          },
+          {
+            "badge": "COACHING TOWNS",
+            "stem": "Historic stopping towns such as Stony Stratford reveal layered growth over centuries by..."
+          },
+          {
+            "badge": "PALIMPSEST METAPHOR",
+            "stem": "In 1955, W. G. Hoskins compared England’s landscape to a reused parchment because surviving lanes and hedges..."
+          }
+        ],
+        "watch_out": "",
+        "prose_hash": "3dcfa263f2",
+        "prose_fp": "66e74588",
+        "question_hash": "4ea15f531e"
+      },
+      {
+        "stage": 5,
+        "curated": true,
+        "passage": [
+          {
+            "hint": "Preserved abbey parkland",
+            "bullet": "Planners kept Bradwell Abbey’s medieval chapel, fishponds, and farm tracks inside parkland → anchored ancient life within the grid"
+          },
+          {
+            "hint": "Grid wrapped layers",
+            "bullet": "1967 grid roads wrapped around Wolverton’s Victorian terraces and Roman Watling Street → built modern estates atop older layers"
+          },
+          {
+            "hint": "Old and new heritage",
+            "bullet": "Milton Keynes lists both ancient barns and 1978 Concrete Cows → proves even a young city holds layered heritage"
+          }
+        ],
+        "context": [
+          {
+            "hint": "1978 Concrete Cows",
+            "bullet": "Artist Liz Leyh made Concrete Cows from scrap in 1978 → playfully recorded disappearing farms as genuine post-war heritage"
+          },
+          {
+            "hint": "Beyond dry antiquarianism",
+            "bullet": "Weighing 1967 rebuilding against surviving villages avoids collecting trivia → turns local landmarks into serious historical enquiry"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "ABBEY PRESERVATION",
+            "stem": "Bradwell Abbey directly disproves the idea of a history-free city because 1967 planners chose to..."
+          },
+          {
+            "badge": "LAYERED GRID",
+            "stem": "Even while building housing estates and fast roads across farmland, planners preserved older layers by..."
+          },
+          {
+            "badge": "POST-WAR HERITAGE",
+            "stem": "Protecting both medieval barns and the 1978 Concrete Cows reminds local historians that young towns..."
+          }
+        ],
+        "watch_out": "Heritage did not end in the Middle Ages — 1970s art like the Concrete Cows shows how new-town residents remembered disappearing farmland.",
+        "prose_hash": "7346632a99",
+        "prose_fp": "6c496d07",
+        "question_hash": "3428458203"
+      }
+    ],
+    "l2_dundee_adopt_a_house": [
+      {
+        "stage": 1,
+        "curated": true,
+        "passage": [
+          {
+            "hint": "Bengal jute port",
+            "bullet": "Ships hauled Bengal plant fibre up the River Tay to steam mills → earned Dundee the nickname Juteopolis"
+          },
+          {
+            "hint": "Camperdown Works scale",
+            "bullet": "Cox Brothers’ Camperdown Works in Lochee hired about 5,000 workers beneath tall chimneys → anchored local factory life"
+          },
+          {
+            "hint": "Female-majority mill hands",
+            "bullet": "Unlike male-heavy coal towns, Dundee mills hired huge numbers of women and girls → families relied on female pay"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Twelve-hour dusty shifts",
+            "bullet": "Mill shifts ran twelve hours in thick airborne jute dust → caused lung sickness known locally as mill fever"
+          },
+          {
+            "hint": "Testing national textbooks",
+            "bullet": "Standard Victorian industry lessons focus on male miners → Dundee proves local economies could flip national gender patterns"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TAY JUTE MILLS",
+            "stem": "Dundee earned the nickname Juteopolis because steam factories along the River Tay depended on..."
+          },
+          {
+            "badge": "WORKFORCE CONTRAST",
+            "stem": "Unlike heavy Victorian coal towns employing mostly men, Dundee’s textile mills differed sharply by..."
+          },
+          {
+            "badge": "WOMEN WAGE-EARNERS",
+            "stem": "Inside Lochee’s Camperdown Works, working-class family budgets overturned textbook stereotypes because..."
+          }
+        ],
+        "watch_out": "Do not assume Victorian factories only hired adult men — in Dundee, women and girls ran the mills and often paid the rent.",
+        "prose_hash": "770ecd3e7a",
+        "prose_fp": "de4b7859",
+        "question_hash": "66311a31e9"
+      },
+      {
+        "stage": 2,
+        "curated": true,
+        "passage": [
+          {
+            "hint": "Adopt a House",
+            "bullet": "Tracking one pre-1921 door across ten-year counts brings Lochee alive → turns dry lists into real working families"
+          },
+          {
+            "hint": "Irish birthplace column",
+            "bullet": "Birthplace rows list Donegal, Monaghan, and Tyrone migrants beside Scots → earned Lochee the nickname Little Tipperary"
+          },
+          {
+            "hint": "Female household heads",
+            "bullet": "Dozens of 1901 Dundee pages name a woman as main earner → overturned the Victorian male-breadwinner myth"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Crowded stone flats",
+            "bullet": "Typical Lochee census homes squeezed widows, teenage spinners, and lodgers into two rooms → showed families pooling wages"
+          },
+          {
+            "hint": "Pre-1921 privacy rule",
+            "bullet": "Studying pre-1921 public census addresses protects living residents → lets pupils handle authentic household records safely"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "IRISH MIGRATION",
+            "stem": "Reading the birthplace column on 1901 Lochee census sheets proves strong Irish settlement because..."
+          },
+          {
+            "badge": "LITTLE TIPPERARY",
+            "stem": "Lochee gained the nickname Little Tipperary as migrants from Donegal, Monaghan, and Tyrone..."
+          },
+          {
+            "badge": "BREADWINNER MYTH",
+            "stem": "Finding women recorded as main earners on dozens of 1901 pages challenges Victorian stereotypes by showing..."
+          }
+        ],
+        "watch_out": "",
+        "prose_hash": "4f972cd7ce",
+        "prose_fp": "ec90d5c6",
+        "question_hash": "15338448c1"
+      },
+      {
+        "stage": 3,
+        "curated": true,
+        "passage": [
+          {
+            "hint": "One-night decade count",
+            "bullet": "Clerks visited on one Sunday night every ten years → missed sailors at sea, farm hands, and moving families"
+          },
+          {
+            "hint": "Blank job lines",
+            "bullet": "Wives cleaning stairs, washing clothes, and raising children got blank job lines → erased vital unpaid housework"
+          },
+          {
+            "hint": "Spotting archival silence",
+            "bullet": "Missing entries and empty columns create archival silences → warn historians that blank ink never meant people did nothing"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Enumerator copying slips",
+            "bullet": "Local enumerators copied handwritten household sheets into parish books → rushed writing could misspell accents, ages, or Irish counties"
+          },
+          {
+            "hint": "Official data focus",
+            "bullet": "Victorian governments designed censuses to track waged trades and population totals → left unpaid care and stress unrecorded"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "FROZEN SNAPSHOT",
+            "stem": "Because census clerks knocked on only one Sunday night every ten years, official sheets often missed..."
+          },
+          {
+            "badge": "UNPAID HOUSEWORK",
+            "stem": "Leaving a wife’s occupation column blank created an archival silence because it hid..."
+          },
+          {
+            "badge": "READING THE GAPS",
+            "stem": "Careful historians refuse to take empty census columns at face value because..."
+          }
+        ],
+        "watch_out": "A blank job column on a Victorian census does not mean a woman sat idle — clerks usually ignored unpaid housework and childcare.",
+        "prose_hash": "210af35995",
+        "prose_fp": "95b89962",
+        "question_hash": "d217531ffb"
+      },
+      {
+        "stage": 4,
+        "curated": true,
+        "passage": [
+          {
+            "hint": "1872 weekly logbooks",
+            "bullet": "Scotland’s 1872 school law created weekly headteacher diaries for inspectors → tracked attendance, illness, and mill work"
+          },
+          {
+            "hint": "Exhausted mill half-timers",
+            "bullet": "Dundee logbooks record half-timers spinning jute half the day before class → caught children exhausted and missing through fever"
+          },
+          {
+            "hint": "School board bias",
+            "bullet": "Heads writing for school boards blamed wilful truancy → overlooked parents needing a child’s pay to buy bread"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Early age exemptions",
+            "bullet": "Dundee parents sought age exemptions at eleven or twelve → showed family poverty clashing with compulsory school laws"
+          },
+          {
+            "hint": "Inspector grant pressure",
+            "bullet": "School grants depended on inspection attendance reports → pushed headteachers to stress truancy instead of household hardship"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "SPLIT WORKING DAYS",
+            "stem": "Weekly Dundee school logbooks expose the tough daily routine of half-timers who had to..."
+          },
+          {
+            "badge": "EXHAUSTION AND FEVER",
+            "stem": "Headteacher entries recording low attendance and sick mill children reveal the human cost of..."
+          },
+          {
+            "badge": "BOARD PERSPECTIVE",
+            "stem": "Because headteachers wrote diaries for inspectors, historians must question claims of wilful truancy when..."
+          }
+        ],
+        "watch_out": "Headteachers wrote logbooks for inspectors, not for working families — always check whether “wilful truancy” actually meant poverty or mill fatigue.",
+        "prose_hash": "9dfb408076",
+        "prose_fp": "f700e813",
+        "question_hash": "7bcac0c378"
+      },
+      {
+        "stage": 5,
+        "curated": true,
+        "passage": [
+          {
+            "hint": "Record linkage method",
+            "bullet": "Matching a 1901 girl listed as jute spinner to tired half-timer logbooks → reconstructs one child’s real week"
+          },
+          {
+            "hint": "Exposing census gaps",
+            "bullet": "Census sheets prove Irish roots and female earners yet hide housework → need extra archives for home life"
+          },
+          {
+            "hint": "Testing official bias",
+            "bullet": "Logbooks catch fever and mill strain yet carry board bias → pairing both books exposes each source’s blind spots"
+          }
+        ],
+        "context": [
+          {
+            "hint": "School archive enquiry",
+            "bullet": "History teacher Helen Southwood used school archives with Year 7 → showed local record linkage works in any town"
+          },
+          {
+            "hint": "Cross-checking two records",
+            "bullet": "No single Victorian archive tells the whole story → pairing separate records keeps historians from trusting one official view"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "RECORD LINKAGE",
+            "stem": "Linking Lochee census sheets with Dundee school logbooks brings one working child’s week to life by..."
+          },
+          {
+            "badge": "TWO ARCHIVES PAIRED",
+            "stem": "While 1901 census pages uncover Irish migration and women’s wages, weekly logbooks add..."
+          },
+          {
+            "badge": "EXPOSING BLIND SPOTS",
+            "stem": "Cross-checking both records is far stronger than trusting one archive alone because it exposes..."
+          }
+        ],
+        "watch_out": "",
+        "prose_hash": "7bf8364722",
+        "prose_fp": "46d31085",
+        "question_hash": "c28d072dd6"
+      }
+    ],
+    "l3_belfast_total_war": [
+      {
+        "stage": 1,
+        "curated": true,
+        "passage": [
+          {
+            "hint": "Crowded shipyard streets",
+            "bullet": "1911 census sheets show crowded streets of mill hands and Harland and Wolff riveters → reveal an industrial boomtown"
+          },
+          {
+            "hint": "Launching the Titanic",
+            "bullet": "Crowds cheered the liner Titanic sliding into Belfast Lough in 1911 → showed pride in Belfast’s global shipyards"
+          },
+          {
+            "hint": "Home Rule divide",
+            "bullet": "Unionists opposed Irish Home Rule while nationalists backed it → neighbours shared tough shifts alongside growing pre-war tension"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Pre-war street baseline",
+            "bullet": "Free 1911 Irish census records map exact householders before 1914 → give detectives a baseline to measure wartime loss"
+          },
+          {
+            "hint": "Linen and shipbuilding",
+            "bullet": "Vast shipyards and linen mills made Belfast Ireland’s largest industrial city → later turned those docks into war targets"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "SHIPYARD STREETS",
+            "stem": "Free 1911 Irish census forms capture Belfast before the First World War as a busy industrial city filled with..."
+          },
+          {
+            "badge": "HOME RULE TENSION",
+            "stem": "Alongside pride in ships like the Titanic, Belfast’s 1911 neighbourhoods were sharply split over..."
+          },
+          {
+            "badge": "SHARED DAILY LIFE",
+            "stem": "Reading doorstep census forms before 1914 reminds historians that across political divides, ordinary neighbours still shared..."
+          }
+        ],
+        "watch_out": "",
+        "prose_hash": "ab44df33bb",
+        "prose_fp": "6f7f9b8f",
+        "question_hash": "029f5ce64e"
+      },
+      {
+        "stage": 2,
+        "curated": true,
+        "passage": [
+          {
+            "hint": "1 July 1916 losses",
+            "bullet": "Ulster and Irish division volunteers lost hundreds on 1 July 1916 at the Somme → emptied whole streets"
+          },
+          {
+            "hint": "Soldiers buried abroad",
+            "bullet": "Most fallen soldiers remained buried in overseas battlefield cemeteries → left grieving Belfast families without a local grave"
+          },
+          {
+            "hint": "Local stone remembrance",
+            "bullet": "Communities raised street tablets, church plaques, and a stone cenotaph after 1918 → honoured named neighbours back at home"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Equal CWGC headstones",
+            "bullet": "Sir Fabian Ware’s War Graves Commission chose equal Portland stone headstones regardless of rank → kept overseas commemoration equal"
+          },
+          {
+            "hint": "Bronze memorial plaques",
+            "bullet": "Next of kin received bronze plaques nicknamed the Dead Man’s Penny → brought national remembrance into family parlours"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "SOMME STREET LOSSES",
+            "stem": "After heavy casualties on 1 July 1916 at the Somme, grief struck Belfast streets hard because men from..."
+          },
+          {
+            "badge": "OVERSEAS GRAVES",
+            "stem": "Belfast communities built local stone memorials and church plaques after 1918 mainly because..."
+          },
+          {
+            "badge": "LINKING CENSUS NAMES",
+            "stem": "Matching one carved name on a war memorial back to a 1911 Belfast house helps detectives..."
+          }
+        ],
+        "watch_out": "Both unionists in the 36th Ulster Division and nationalists in the 10th and 16th Irish Divisions died — war loss cut across communities.",
+        "prose_hash": "4b9ff63cfb",
+        "prose_fp": "37b7183e",
+        "question_hash": "0093012baf"
+      },
+      {
+        "stage": 3,
+        "curated": true,
+        "passage": [
+          {
+            "hint": "Weak air defences",
+            "bullet": "Planners thought Belfast sat too far west, leaving few guns or brick shelters → exposed shipyards and streets fatally"
+          },
+          {
+            "hint": "Easter Tuesday raid",
+            "bullet": "On 15 April 1941, roughly 200 bombers dropped fire bombs → poor aim scattered flames across packed northern homes"
+          },
+          {
+            "hint": "Over 700 killed",
+            "bullet": "Over 700 civilians died that night while half the city’s homes took damage → shocked an unprepared city"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Deadliest regional Blitz",
+            "bullet": "Easter Tuesday caused the highest single-night Blitz death toll outside London → shattered hopes Belfast lay out of range"
+          },
+          {
+            "hint": "War shipyard targets",
+            "bullet": "Harland and Wolff shipyards and aircraft works supplied Britain’s war effort → drew bombers onto crowded dockside terraces"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "WEAK AIR DEFENCES",
+            "stem": "Belfast suffered massive losses on Easter Tuesday 1941 partly because wartime planners had..."
+          },
+          {
+            "badge": "STREETS IN FLAMES",
+            "stem": "When roughly 200 German bombers targeted shipyards and aircraft works on 15 April 1941, poor aim caused..."
+          },
+          {
+            "badge": "CIVILIANS AND HOMES",
+            "stem": "The immediate toll of Easter Tuesday shook Belfast deeply as over 700 civilians..."
+          }
+        ],
+        "watch_out": "Belfast did not escape the Blitz across the Irish Sea — weak defences made Easter Tuesday the deadliest single bombing night outside London.",
+        "prose_hash": "a7e9511200",
+        "prose_fp": "d08ca53e",
+        "question_hash": "aa809cb548"
+      },
+      {
+        "stage": 4,
+        "curated": true,
+        "passage": [
+          {
+            "hint": "Nightly Cavehill ditchers",
+            "bullet": "Half of Belfast walked out each dusk as ditchers → slept under Cavehill hedges, barns, and sheds until dawn"
+          },
+          {
+            "hint": "Thirteen Irish crews",
+            "bullet": "Neutral Ireland sent thirteen fire crews north from Dublin, Drogheda, and Dundalk → fought blazes across a tense border"
+          },
+          {
+            "hint": "De Valera’s pledge",
+            "bullet": "De Valera declared “They are our people” → rescue crossed borders while May raids slowed shipyards until autumn"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Pushing prams uphill",
+            "bullet": "Families pushed prams loaded with rolled blankets toward Cavehill lanes each dusk → turned survival into nightly mass flight"
+          },
+          {
+            "hint": "Neutrality and aid",
+            "bullet": "Independent Ireland stayed neutral in the war → sending fire engines north risked German anger to save Belfast lives"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "NIGHTLY DITCHERS",
+            "stem": "Fearing more raids without shelters after Easter Tuesday, half of Belfast responded each dusk by..."
+          },
+          {
+            "badge": "CROSS-BORDER RESCUE",
+            "stem": "Despite Ireland’s wartime neutrality and border tensions, southern towns responded to Belfast’s fires by..."
+          },
+          {
+            "badge": "SHIPYARD DELAYS",
+            "stem": "Even with southern fire crews fighting the blazes, later May raids affected Belfast’s war work by..."
+          }
+        ],
+        "watch_out": "Neutral Ireland did not turn its back on Belfast in 1941 — Éamon de Valera sent thirteen fire crews north across the border.",
+        "prose_hash": "a6ddc21bf7",
+        "prose_fp": "7a20e4d7",
+        "question_hash": "777f85c6ad"
+      },
+      {
+        "stage": 5,
+        "curated": true,
+        "passage": [
+          {
+            "hint": "1914–1918 trench losses",
+            "bullet": "From 1914 to 1918, war took men abroad to trenches → left stone tablets and bronze plaques on streets"
+          },
+          {
+            "hint": "1941 home-front raids",
+            "bullet": "In 1941, bombs hit Belfast’s own roofs and slipways → wrecked homes, slowed shipyards, and drove nightly hill flight"
+          },
+          {
+            "hint": "Pairing doorstep archives",
+            "bullet": "Linking Harland and Wolff damage, memorials, CWGC lists, and wartime memories → uncovers grief, flight, and cross-border aid"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Meaning of total war",
+            "bullet": "Total war pulled entire industrial ports and civilians into attack → blurred the line between soldiers and home families"
+          },
+          {
+            "hint": "Lasting street memory",
+            "bullet": "Damaged houses were rebuilt after 1945, yet carved memorials endure → let pupils trace both wars on one street"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "ABROAD VERSUS HOME",
+            "stem": "The consequences of 1914–1918 differed sharply from 1941 in Belfast because the First World War sent men abroad, whereas..."
+          },
+          {
+            "badge": "BOMBS ON BELFAST",
+            "stem": "In 1941, total war struck daily life directly on Belfast’s own doorstep by..."
+          },
+          {
+            "badge": "BEYOND BATTLE MAPS",
+            "stem": "Putting 1911 censuses, war memorials, and Blitz memories together reveals far more than battle maps because..."
+          }
+        ],
+        "watch_out": "",
+        "prose_hash": "8e6948485d",
+        "prose_fp": "2b66af8e",
+        "question_hash": "2500200067"
+      }
+    ],
+    "l4_cardiff_butetown_oral_history": [
+      {
+        "stage": 1,
+        "curated": true,
+        "passage": [
+          {
+            "hint": "Global steam-coal port",
+            "bullet": "From the 1880s, Bute Docks shipped Welsh steam coal across every ocean → drew global sailors into Butetown"
+          },
+          {
+            "hint": "Fifty nations settled",
+            "bullet": "Somali, Yemeni, Caribbean, African, European, and Welsh homes shared Loudoun Square → united fifty nations by the 1940s"
+          },
+          {
+            "hint": "Outside press stereotype",
+            "bullet": "Outside papers painted Tiger Bay as rough → clashed sharply with residents who knew Butetown as a welcoming home"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Pierhead coal trade",
+            "bullet": "Cardiff’s Pierhead Building ran global coal exports → linked South Wales pits straight to African, Asian, and Caribbean ports"
+          },
+          {
+            "hint": "Testing press headlines",
+            "bullet": "Outside reporters rarely lived inside Loudoun Square → shows why newspaper labels must be tested against residents’ voices"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STEAM-COAL MAGNET",
+            "stem": "Cardiff’s boom as a global coal port from the 1880s shaped Butetown because..."
+          },
+          {
+            "badge": "FIFTY NATIONS",
+            "stem": "Around Loudoun Square by the 1940s, maritime trade built a diverse neighbourhood where..."
+          },
+          {
+            "badge": "PRESS VERSUS HOME",
+            "stem": "Outside newspapers gave a distorted image of Tiger Bay compared with local memory because..."
+          }
+        ],
+        "watch_out": "Multicultural Britain did not begin only in 1948 — Cardiff’s Butetown already united families from fifty lands decades earlier.",
+        "prose_hash": "a67a77eeac",
+        "prose_fp": "c48dd156",
+        "question_hash": "f075c9551d"
+      },
+      {
+        "stage": 2,
+        "curated": true,
+        "passage": [
+          {
+            "hint": "National clearance drive",
+            "bullet": "1960s councils led slum clearance across Britain → aimed to swap brick homes for indoor baths and concrete flats"
+          },
+          {
+            "hint": "Logged housing faults",
+            "bullet": "Planning files noted real damp walls, outside toilets, tight rooms, and old pipes → made demolition look overdue"
+          },
+          {
+            "hint": "Missing social trust",
+            "bullet": "Tidy technical minutes tracked pipes and bricks → rarely recorded how losing corner shops would hurt daily neighbourhood trust"
+          }
+        ],
+        "context": [
+          {
+            "hint": "1960s planning ideals",
+            "bullet": "Post-war planners treated concrete flats and modern plumbing as progress → judged streets by building standards over social ties"
+          },
+          {
+            "hint": "Top-down council view",
+            "bullet": "Official reports recorded physical building decay accurately → still reflected council officials’ priorities rather than residents’ feelings"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "RECORDED DEFECTS",
+            "stem": "Cardiff City Council minutes argued for demolishing Loudoun Square because surveyors logged..."
+          },
+          {
+            "badge": "CLEARANCE GOALS",
+            "stem": "Following 1960s British slum-clearance policies, city planners hoped replacing old Victorian terraces would..."
+          },
+          {
+            "badge": "SILENCES IN MINUTES",
+            "stem": "While planning files tracked dampness and old drains carefully, they missed a crucial side of Butetown by ignoring..."
+          }
+        ],
+        "watch_out": "Council minutes were not made-up lies — damp walls and outside toilets were real faults, even though planners ignored community bonds.",
+        "prose_hash": "c80cf0cf84",
+        "prose_fp": "7bb57ec2",
+        "question_hash": "42309d58d5"
+      },
+      {
+        "stage": 3,
+        "curated": true,
+        "passage": [
+          {
+            "hint": "Levelled brick rows",
+            "bullet": "1960s cranes cleared Loudoun Square’s brick rows, boarding houses, and shops → erased old Tiger Bay’s street layout"
+          },
+          {
+            "hint": "Modern indoor comforts",
+            "bullet": "New tower blocks and concrete flats brought indoor pipes, clean baths, and dry roofs → improved everyday warmth"
+          },
+          {
+            "hint": "Scattered neighbour ties",
+            "bullet": "Moving families into flats or outer estates broke shared steps and elder childcare → shattered close mixed-community ties"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Unlocked doorstep life",
+            "bullet": "Elders remembered unlocked front doors and neighbours minding each other’s children → explain why concrete corridors felt lonely"
+          },
+          {
+            "hint": "Plumbing versus belonging",
+            "bullet": "Post-war rehousing across Britain raised indoor hygiene while scattering working streets → forces historians to weigh gains against loss"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "MODERN HOUSING GAINS",
+            "stem": "Replacing Loudoun Square’s Victorian terraces with concrete flats gave Butetown families real practical gains such as..."
+          },
+          {
+            "badge": "BROKEN STREET TIES",
+            "stem": "At the same time, demolition carried a deep social cost because scattering lifelong neighbours..."
+          },
+          {
+            "badge": "WEIGHING BOTH SIDES",
+            "stem": "Historians see 1960s clearance in Butetown as bittersweet because planners gained clean baths while..."
+          }
+        ],
+        "watch_out": "",
+        "prose_hash": "7cfdde8b75",
+        "prose_fp": "d0ca8aae",
+        "question_hash": "69a0e96541"
+      },
+      {
+        "stage": 4,
+        "curated": true,
+        "passage": [
+          {
+            "hint": "1988 community classes",
+            "bullet": "Seeing city files ignore Tiger Bay locals, Dr Glenn Jordan began 1988 classes → grew into Butetown’s arts centre"
+          },
+          {
+            "hint": "Rescuing elder memories",
+            "bullet": "Local elders shared photographs and taped dock tales → rescued working-class stories before an older generation vanished"
+          },
+          {
+            "hint": "Portelli’s memory rule",
+            "bullet": "Alessandro Portelli argued oral sources show what people wanted and felt → reveals meaning even when exact dates blur"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Community-led archive",
+            "bullet": "Instead of writing a lone thesis, Jordan trained locals to archive their streets → centred working-class voices"
+          },
+          {
+            "hint": "Informed witness consent",
+            "bullet": "Oral History Society ethics require informed consent from living witnesses → keep recorded interviews respectful and trustworthy"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "RESCUING SILENCED VOICES",
+            "stem": "In 1988, Dr Glenn Jordan launched weekly oral history classes in Butetown because city files had..."
+          },
+          {
+            "badge": "ELDER TESTIMONIES",
+            "stem": "Through the Butetown History and Arts Centre, local elders protected dockland heritage by..."
+          },
+          {
+            "badge": "PORTELLI’S RULE",
+            "stem": "Historian Alessandro Portelli championed oral history by arguing that even if memory blurs a date, spoken stories reveal..."
+          }
+        ],
+        "watch_out": "Oral history is not worthless when dates blur — Portelli showed feelings and beliefs are vital evidence of how people lived change.",
+        "prose_hash": "9d5b73c038",
+        "prose_fp": "689c03af",
+        "question_hash": "e3a88e4a99"
+      },
+      {
+        "stage": 5,
+        "curated": true,
+        "passage": [
+          {
+            "hint": "Minutes prove decay",
+            "bullet": "Council reports proved real damp walls and tight rooms → catch physical defects that warm memory could soften"
+          },
+          {
+            "hint": "Tapes preserve emotion",
+            "bullet": "BHAC oral history tapes captured warmth, pride, and grief → reveal human loss that tidy planning files omitted"
+          },
+          {
+            "hint": "Cross-checking clashing sources",
+            "bullet": "Testing spoken tales beside minutes, maps, and press reports → shows how officials and locals faced bulldozers differently"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Checking fond nostalgia",
+            "bullet": "Looking back decades later can soften leaky roofs and cold winters → explains why interviews need written cross-checks"
+          },
+          {
+            "hint": "Clashes as clues",
+            "bullet": "When official minutes and community tapes disagree, neither cancels the other → the clash reveals two genuine perspectives"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "FACTS AND FEELINGS",
+            "stem": "Pairing Loudoun Square’s council minutes with BHAC tapes uncovers different truths because official reports proved..."
+          },
+          {
+            "badge": "CROSS-CHECKING MEMORY",
+            "stem": "Historians test oral interviews alongside written maps and minutes because personal memory can sometimes..."
+          },
+          {
+            "badge": "CLASHING PERSPECTIVES",
+            "stem": "When official planning files and community memories disagree over the 1960s demolition, that clash helps historians see..."
+          }
+        ],
+        "watch_out": "",
+        "prose_hash": "ce2cf69c43",
+        "prose_fp": "0b91e427",
+        "question_hash": "3f9ddec634"
+      }
+    ],
+    "l5_bristol_edinburgh_public_memory": [
+      {
+        "stage": 1,
+        "curated": true,
+        "passage": [
+          {
+            "hint": "1895 plinth praise",
+            "bullet": "Bristol raised Colston’s 1895 statue praising him as “most virtuous and wise” → thanked him for schools and homes"
+          },
+          {
+            "hint": "Royal African Company",
+            "bullet": "The plaque hid Colston’s role running the Royal African Company → concealed his wealth from shipping enslaved Africans"
+          },
+          {
+            "hint": "Builders’ chosen values",
+            "bullet": "Public statues always reflect what their builders prized → reveal 1895 Victorian values rather than the whole past"
+          }
+        ],
+        "context": [
+          {
+            "hint": "174-year statue gap",
+            "bullet": "Colston died in 1721, yet Victorian Bristol raised his statue in 1895 → shows later elites chose civic heroes"
+          },
+          {
+            "hint": "Silences in stone",
+            "bullet": "Like blank census lines, monument inscriptions choose what to celebrate and hide → need checking against primary archives"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "VICTORIAN PRAISE",
+            "stem": "On Edward Colston’s 1895 plinth, Bristol’s Victorian builders celebrated his charitable gifts by..."
+          },
+          {
+            "badge": "HIDDEN SLAVE TRADE",
+            "stem": "However, that stone inscription hid how Colston built his fortune by omitting..."
+          },
+          {
+            "badge": "MONUMENT BUILDERS",
+            "stem": "The clash between the 1895 plaque and archival proof shows that public statues usually reveal..."
+          }
+        ],
+        "watch_out": "Colston’s statue was not built in his lifetime — Victorian Bristol erected it in 1895, 174 years after he died.",
+        "prose_hash": "b613d4f7aa",
+        "prose_fp": "528ede73",
+        "question_hash": "0aa4a28cd6"
+      },
+      {
+        "stage": 2,
+        "curated": true,
+        "passage": [
+          {
+            "hint": "Years of campaigning",
+            "bullet": "Bristol groups spent years asking the council to add slave-trade wording → built long-term frustration before June 2020"
+          },
+          {
+            "hint": "Stalled 2018 plaque",
+            "bullet": "A 2018 draft plaque stalled during fights over wording → left critics feeling official talks had hit deadlock"
+          },
+          {
+            "hint": "7 June 2020 toppling",
+            "bullet": "On 7 June 2020, crowds pulled Colston’s statue into Bristol Harbour → sparked a nationwide debate over public squares"
+          }
+        ],
+        "context": [
+          {
+            "hint": "2020 protest wave",
+            "bullet": "Global anti-racism marches swept British cities in summer 2020 → ignited decades of unresolved local anger in Bristol"
+          },
+          {
+            "hint": "National statue reviews",
+            "bullet": "Colston’s fall prompted UK councils to review monuments and street names → fuelled fierce debate over protest and heritage"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "YEARS OF FRUSTRATION",
+            "stem": "The toppling of Colston’s statue on 7 June 2020 followed years of campaigning in which Bristol groups..."
+          },
+          {
+            "badge": "PLAQUE DEADLOCK",
+            "stem": "Hopes for an official compromise broke down after 2018 when a draft explanatory plaque..."
+          },
+          {
+            "badge": "NATIONAL DEBATE",
+            "stem": "Rolling the bronze statue into Bristol Harbour turned one stalled local row into..."
+          }
+        ],
+        "watch_out": "The June 2020 toppling did not happen out of nowhere — Bristol groups had pressed for a new plaque for years after 2018 talks stalled.",
+        "prose_hash": "117def2183",
+        "prose_fp": "1f0a27e1",
+        "question_hash": "039e10ebd3"
+      },
+      {
+        "stage": 3,
+        "curated": true,
+        "passage": [
+          {
+            "hint": "14,000-reply consultation",
+            "bullet": "Bristol’s History Commission asked locals what to do and gathered nearly 14,000 replies → sought wide public input"
+          },
+          {
+            "hint": "80 percent museum vote",
+            "bullet": "In February 2022, 80 percent of Bristol replies backed M Shed → argued tall street plinths grant civic honour"
+          },
+          {
+            "hint": "Keeping protest paint",
+            "bullet": "Keeping June 2020 paint beside protest signs in M Shed → teaches both 1895 monument and modern protest"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Laid flat indoors",
+            "bullet": "Laying the bronze figure horizontally on a crate removes plinth height → encourages critical study instead of praise"
+          },
+          {
+            "hint": "Critics of moving",
+            "bullet": "Some critics worried fewer passers-by see museum displays than open squares → kept relocation actively debated"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "HISTORY COMMISSION",
+            "stem": "Rather than returning Colston to the empty plinth, Bristol’s History Commission sought public views by..."
+          },
+          {
+            "badge": "PLINTH VERSUS MUSEUM",
+            "stem": "Four in five Bristol respondents backed moving Colston into M Shed because they argued a tall plinth grants..."
+          },
+          {
+            "badge": "PRESERVED PAINT",
+            "stem": "Keeping the June 2020 protest paint on the statue inside M Shed allows visitors to learn about..."
+          }
+        ],
+        "watch_out": "",
+        "prose_hash": "e67e30a118",
+        "prose_fp": "9773f248",
+        "question_hash": "39f0ff8603"
+      },
+      {
+        "stage": 4,
+        "curated": true,
+        "passage": [
+          {
+            "hint": "Retain and explain",
+            "bullet": "Historic England’s retain and explain rule keeps listed stone standing with plaques → shows how public ideas shifted"
+          },
+          {
+            "hint": "Melville plaque blame",
+            "bullet": "Sir Geoff Palmer’s review approved an 1827 Melville Monument plaque → blamed Henry Dundas’s 1792 vote for slowing abolition"
+          },
+          {
+            "hint": "Historians question wording",
+            "bullet": "Historians Tom Devine, Angela McCarthy, and Stephen Mullen said those words skipped wartime facts → sparked fierce scholarly debate"
+          }
+        ],
+        "context": [
+          {
+            "hint": "1792 gradual amendment",
+            "bullet": "Dundas added the word gradual to Britain’s 1792 abolition motion → historians debate whether he sought delay or compromise"
+          },
+          {
+            "hint": "Avoiding plaque slogans",
+            "bullet": "Scholars warned brief plaques can distort complex archival records → proved retain and explain still sparks sharp wording rows"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "RETAIN AND EXPLAIN",
+            "stem": "Supporters of Historic England’s retain and explain approach argue that keeping monuments standing with plaques helps..."
+          },
+          {
+            "badge": "EDINBURGH’S PLAQUE",
+            "stem": "Following Sir Geoff Palmer’s review, Edinburgh tested retain and explain at the 1827 Melville Monument by..."
+          },
+          {
+            "badge": "ARCHIVAL ACCURACY",
+            "stem": "Although all sides condemned slavery, historians Tom Devine, Angela McCarthy, and Stephen Mullen challenged the plaque wording because..."
+          }
+        ],
+        "watch_out": "Historians questioning Edinburgh’s plaque were not defending slavery — they insisted carved public wording must match full primary evidence.",
+        "prose_hash": "741ee89ec8",
+        "prose_fp": "dd3080f8",
+        "question_hash": "0f9afaa632"
+      },
+      {
+        "stage": 5,
+        "curated": true,
+        "passage": [
+          {
+            "hint": "Two cities split",
+            "bullet": "Bristol’s M Shed and Edinburgh’s St Andrew Square both rejected slavery → split over what public streets should teach"
+          },
+          {
+            "hint": "History versus memory",
+            "bullet": "History tests proof carefully while public memory decides whom towns honour → explains why shared facts still spark disagreement"
+          },
+          {
+            "hint": "Missing Pieces Project",
+            "bullet": "Historic England’s Missing Pieces Project lets locals add photos and stories → grounds heritage choices in solid facts"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Listed building law",
+            "bullet": "Historic England and Historic Environment Scotland protect listed stonework → require careful consultation before altering public sites"
+          },
+          {
+            "hint": "Evidence-led civic debate",
+            "bullet": "Combining archives, oral memory, and local consultation equips any town → turns statue rows into reasoned public debate"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TWO CITY CHOICES",
+            "stem": "Comparing Bristol’s M Shed with Edinburgh’s St Andrew Square proves cities can reject slavery yet still disagree over..."
+          },
+          {
+            "badge": "HISTORY VERSUS MEMORY",
+            "stem": "Local historians separate history from public memory because history tests archival proof, whereas public memory..."
+          },
+          {
+            "badge": "MISSING PIECES",
+            "stem": "Projects like Historic England’s Missing Pieces help ordinary towns make fairer local heritage choices by..."
+          }
+        ],
+        "watch_out": "Moving a statue indoors does not erase history, and adding a plaque does not excuse slavery — history tests evidence; public memory chooses honour.",
+        "prose_hash": "194dd2c110",
+        "prose_fp": "83ab4c1c",
+        "question_hash": "ceb8aa2d3d"
+      }
+    ]
+  }
+}

@@ -2204,11 +2204,6 @@ export default defineConfig({
               priority: 66,
             },
             {
-              name: 'workbook-timeline-data',
-              test: /src[\\/]engine[\\/]workbook_timeline_data\.js/,
-              priority: 65.5,
-            },
-            {
               name: 'arena-standoffs-igcse',
               test: /src[\\/]engine[\\/]arena_standoffs[\\/](?:igcse_|cie_|ocr_)/,
               priority: 65.3,
@@ -2220,7 +2215,7 @@ export default defineConfig({
             },
             {
               name: 'arena-standoffs',
-              test: /src[\\/]engine[\\/](arena_standoffs|workbook_timeline_data)/,
+              test: /src[\\/]engine[\\/]arena_standoffs/,
               priority: 65,
             },
             {

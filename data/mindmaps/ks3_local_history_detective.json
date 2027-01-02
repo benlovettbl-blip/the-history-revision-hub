@@ -1,0 +1,1219 @@
+{
+  "unitId": "ks3_local_history_detective",
+  "schemaVersion": "v9-5ring-twigs",
+  "optionCode": "KS3-LHD",
+  "paperType": "ks3_enquiry",
+  "paperLabel": "Modular KS3 Toolkit (Years 7–9)",
+  "courseTitle": "Local History Detective Toolkit",
+  "examDateBoundary": "AD 43 – Present",
+  "disclaimer": "Four-Nations Exemplars (Milton Keynes, Dundee, Belfast, Cardiff, Bristol & Edinburgh) paired with free UK archive tools.",
+  "root": {
+    "id": "lhd_root",
+    "tier": 0,
+    "label": "Local History\nDetective Toolkit",
+    "dateChip": "AD 43 – Present",
+    "gloss": "Five transferable methods across England, Scotland, Northern Ireland, and Wales.",
+    "children": [
+      {
+        "id": "lhd_e1",
+        "keyTopicNumber": 1,
+        "tier": 1,
+        "side": "left",
+        "color": "#0369a1",
+        "label": "1. Milton Keynes Maps",
+        "dateChip": "AD 43–1967",
+        "lessonIndex": 0,
+        "stageIndex": 0,
+        "searchTerm": "History",
+        "gloss": "How far did modern planning transform Milton Keynes’s earlier landscape, and what continuity survived beneath?",
+        "children": [
+          {
+            "id": "lhd_e1_s1",
+            "code": "1.1",
+            "tier": 2,
+            "label": "The Grid-City Myth",
+            "dateChip": "AD 43–1967",
+            "lessonIndex": 0,
+            "stageIndex": 0,
+            "searchTerm": "1967:",
+            "gloss": "Why did many outsiders claim Milton Keynes lacked history after 1967?",
+            "children": [
+              {
+                "id": "lhd_e1_s1_c1",
+                "tier": 3,
+                "tag": "Clue",
+                "label": "The grid arrived in 1967.",
+                "lessonIndex": 0,
+                "stageIndex": 0,
+                "searchTerm": "1967:",
+                "gloss": "The grid arrived in 1967.",
+                "children": [
+                  {
+                    "id": "lhd_e1_s1_c1_t1",
+                    "tier": 4,
+                    "label": "In January that year, the British government s…",
+                    "lessonIndex": 0,
+                    "stageIndex": 0,
+                    "searchTerm": "1967:",
+                    "gloss": "In January that year, the British government set aside nearly 22,000 acres of north Buckingh",
+                    "children": [
+                      {
+                        "id": "lhd_e1_s1_c1_t1_p1",
+                        "tier": 5,
+                        "label": "The Grid-City Myth",
+                        "lessonIndex": 0,
+                        "stageIndex": 0,
+                        "searchTerm": "Check",
+                        "gloss": "Why did many outsiders claim Milton Keynes lacked history after 1967?"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "lhd_e1_s2",
+            "code": "1.2",
+            "tier": 2,
+            "label": "Iron Canals and Railway Works",
+            "dateChip": "AD 43–1967",
+            "lessonIndex": 0,
+            "stageIndex": 1,
+            "searchTerm": "1800–1886:",
+            "gloss": "What pre-1967 transport layers appear around Wolverton on older maps?",
+            "children": [
+              {
+                "id": "lhd_e1_s2_c1",
+                "tier": 3,
+                "tag": "Clue",
+                "label": "Steam engines reshaped this valley befor…",
+                "lessonIndex": 0,
+                "stageIndex": 1,
+                "searchTerm": "1800–1886:",
+                "gloss": "Steam engines reshaped this valley before planners did.",
+                "children": [
+                  {
+                    "id": "lhd_e1_s2_c1_t1",
+                    "tier": 4,
+                    "label": "Working backwards from modern roads, map regre…",
+                    "lessonIndex": 0,
+                    "stageIndex": 1,
+                    "searchTerm": "1800–1886:",
+                    "gloss": "Working backwards from modern roads, map regression exposes the Wolverton Railway Works , bu",
+                    "children": [
+                      {
+                        "id": "lhd_e1_s2_c1_t1_p1",
+                        "tier": 5,
+                        "label": "Iron Canals and Railway Works",
+                        "lessonIndex": 0,
+                        "stageIndex": 1,
+                        "searchTerm": "Check",
+                        "gloss": "What pre-1967 transport layers appear around Wolverton on older maps?"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "lhd_e1_s3",
+            "code": "1.3",
+            "tier": 2,
+            "label": "Tithe Maps and Thirteen Villages",
+            "dateChip": "AD 43–1967",
+            "lessonIndex": 0,
+            "stageIndex": 2,
+            "searchTerm": "1086–1840s:",
+            "gloss": "What do 1840s tithe maps and Domesday reveal beneath the new city?",
+            "children": [
+              {
+                "id": "lhd_e1_s3_c1",
+                "tier": 3,
+                "tag": "Clue",
+                "label": "Peeling past Victorian rails reveals ope…",
+                "lessonIndex": 0,
+                "stageIndex": 2,
+                "searchTerm": "1086–1840s:",
+                "gloss": "Peeling past Victorian rails reveals open farmland.",
+                "children": [
+                  {
+                    "id": "lhd_e1_s3_c1_t1",
+                    "tier": 4,
+                    "label": "Detailed 1840s tithe maps recorded every hedge…",
+                    "lessonIndex": 0,
+                    "stageIndex": 2,
+                    "searchTerm": "1086–1840s:",
+                    "gloss": "Detailed 1840s tithe maps recorded every hedge, orchard, and tenant farmer so churches could",
+                    "children": [
+                      {
+                        "id": "lhd_e1_s3_c1_t1_p1",
+                        "tier": 5,
+                        "label": "Tithe Maps and Thirteen Villages",
+                        "lessonIndex": 0,
+                        "stageIndex": 2,
+                        "searchTerm": "Check",
+                        "gloss": "What do 1840s tithe maps and Domesday reveal beneath the new city?"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "lhd_e1_s4",
+            "code": "1.4",
+            "tier": 2,
+            "label": "AD 43–1955: Roman Roads and the Palimpsest",
+            "dateChip": "AD 43–1967",
+            "lessonIndex": 0,
+            "stageIndex": 3,
+            "searchTerm": "AD",
+            "gloss": "Why did Hoskins compare the English landscape to a palimpsest?",
+            "children": [
+              {
+                "id": "lhd_e1_s4_c1",
+                "tier": 3,
+                "tag": "Clue",
+                "label": "One straight line predates every village…",
+                "lessonIndex": 0,
+                "stageIndex": 3,
+                "searchTerm": "AD",
+                "gloss": "One straight line predates every village here.",
+                "children": [
+                  {
+                    "id": "lhd_e1_s4_c1_t1",
+                    "tier": 4,
+                    "label": "Watling Street , laid out by Roman engineers a…",
+                    "lessonIndex": 0,
+                    "stageIndex": 3,
+                    "searchTerm": "AD",
+                    "gloss": "Watling Street , laid out by Roman engineers after AD 43, still cuts across Milton Keynes as",
+                    "children": [
+                      {
+                        "id": "lhd_e1_s4_c1_t1_p1",
+                        "tier": 5,
+                        "label": "Roman Roads and the Palimpsest",
+                        "lessonIndex": 0,
+                        "stageIndex": 3,
+                        "searchTerm": "Check",
+                        "gloss": "Why did Hoskins compare the English landscape to a palimpsest?"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "lhd_e1_s5",
+            "code": "1.5",
+            "tier": 2,
+            "label": "Continuity and Modern Heritage",
+            "dateChip": "AD 43–1967",
+            "lessonIndex": 0,
+            "stageIndex": 4,
+            "searchTerm": "1967–Today:",
+            "gloss": "How does Bradwell Abbey challenge the idea of a history-free city?",
+            "children": [
+              {
+                "id": "lhd_e1_s5_c1",
+                "tier": 3,
+                "tag": "Clue",
+                "label": "Bradwell Abbey survived at the centre of…",
+                "lessonIndex": 0,
+                "stageIndex": 4,
+                "searchTerm": "1967–Today:",
+                "gloss": "Bradwell Abbey survived at the centre of the new grid.",
+                "children": [
+                  {
+                    "id": "lhd_e1_s5_c1_t1",
+                    "tier": 4,
+                    "label": "Planners deliberately kept its medieval stone…",
+                    "lessonIndex": 0,
+                    "stageIndex": 4,
+                    "searchTerm": "1967–Today:",
+                    "gloss": "Planners deliberately kept its medieval stone chapel, priory fishponds, and farm tracks insi",
+                    "children": [
+                      {
+                        "id": "lhd_e1_s5_c1_t1_p1",
+                        "tier": 5,
+                        "label": "Continuity and Modern Heritage",
+                        "lessonIndex": 0,
+                        "stageIndex": 4,
+                        "searchTerm": "Check",
+                        "gloss": "How does Bradwell Abbey challenge the idea of a history-free city?"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lhd_e2",
+        "keyTopicNumber": 2,
+        "tier": 1,
+        "side": "left",
+        "color": "#b45309",
+        "label": "2. Dundee Archives",
+        "dateChip": "1866–1901",
+        "lessonIndex": 1,
+        "stageIndex": 0,
+        "searchTerm": "History",
+        "gloss": "What can Victorian census returns and school logbooks in Dundee reveal about working families — and what do they hide?",
+        "children": [
+          {
+            "id": "lhd_e2_s1",
+            "code": "2.1",
+            "tier": 2,
+            "label": "Juteopolis and Camperdown Works",
+            "dateChip": "1866–1901",
+            "lessonIndex": 1,
+            "stageIndex": 0,
+            "searchTerm": "1851–1901:",
+            "gloss": "How did Dundee’s jute workforce differ from many heavy-industry towns?",
+            "children": [
+              {
+                "id": "lhd_e2_s1_c1",
+                "tier": 3,
+                "tag": "Clue",
+                "label": "Dundee earned the nickname Juteopolis .",
+                "lessonIndex": 1,
+                "stageIndex": 0,
+                "searchTerm": "1851–1901:",
+                "gloss": "Dundee earned the nickname Juteopolis .",
+                "children": [
+                  {
+                    "id": "lhd_e2_s1_c1_t1",
+                    "tier": 4,
+                    "label": "Ships hauled raw plant fibre from Bengal up th…",
+                    "lessonIndex": 1,
+                    "stageIndex": 0,
+                    "searchTerm": "1851–1901:",
+                    "gloss": "Ships hauled raw plant fibre from Bengal up the River Tay to feed steam mills on Scotland’s ",
+                    "children": [
+                      {
+                        "id": "lhd_e2_s1_c1_t1_p1",
+                        "tier": 5,
+                        "label": "Juteopolis and Camperdown Works",
+                        "lessonIndex": 1,
+                        "stageIndex": 0,
+                        "searchTerm": "Check",
+                        "gloss": "How did Dundee’s jute workforce differ from many heavy-industry towns?"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "lhd_e2_s2",
+            "code": "2.2",
+            "tier": 2,
+            "label": "Adopting a House in Little Tipperary",
+            "dateChip": "1866–1901",
+            "lessonIndex": 1,
+            "stageIndex": 1,
+            "searchTerm": "1901:",
+            "gloss": "What did the 1901 census reveal about migration and earners in Lochee?",
+            "children": [
+              {
+                "id": "lhd_e2_s2_c1",
+                "tier": 3,
+                "tag": "Clue",
+                "label": "Opening one 1901 census page brings Loch…",
+                "lessonIndex": 1,
+                "stageIndex": 1,
+                "searchTerm": "1901:",
+                "gloss": "Opening one 1901 census page brings Lochee alive.",
+                "children": [
+                  {
+                    "id": "lhd_e2_s2_c1_t1",
+                    "tier": 4,
+                    "label": "Historians call this “Adopt a House”: tracking…",
+                    "lessonIndex": 1,
+                    "stageIndex": 1,
+                    "searchTerm": "1901:",
+                    "gloss": "Historians call this “Adopt a House”: tracking one pre-1921 door across several ten-year cou",
+                    "children": [
+                      {
+                        "id": "lhd_e2_s2_c1_t1_p1",
+                        "tier": 5,
+                        "label": "Adopting a House in Little Tipperary",
+                        "lessonIndex": 1,
+                        "stageIndex": 1,
+                        "searchTerm": "Check",
+                        "gloss": "What did the 1901 census reveal about migration and earners in Lochee?"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "lhd_e2_s3",
+            "code": "2.3",
+            "tier": 2,
+            "label": "What Census Columns Hide",
+            "dateChip": "1866–1901",
+            "lessonIndex": 1,
+            "stageIndex": 2,
+            "searchTerm": "1881–1901:",
+            "gloss": "Why do historians spot archival silences inside official census forms?",
+            "children": [
+              {
+                "id": "lhd_e2_s3_c1",
+                "tier": 3,
+                "tag": "Clue",
+                "label": "Official ink still hid half the story.",
+                "lessonIndex": 1,
+                "stageIndex": 2,
+                "searchTerm": "1881–1901:",
+                "gloss": "Official ink still hid half the story.",
+                "children": [
+                  {
+                    "id": "lhd_e2_s3_c1_t1",
+                    "tier": 4,
+                    "label": "Census clerks knocked on just one Sunday night…",
+                    "lessonIndex": 1,
+                    "stageIndex": 2,
+                    "searchTerm": "1881–1901:",
+                    "gloss": "Census clerks knocked on just one Sunday night every ten years.",
+                    "children": [
+                      {
+                        "id": "lhd_e2_s3_c1_t1_p1",
+                        "tier": 5,
+                        "label": "What Census Columns Hide",
+                        "lessonIndex": 1,
+                        "stageIndex": 2,
+                        "searchTerm": "Check",
+                        "gloss": "Why do historians spot archival silences inside official census forms?"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "lhd_e2_s4",
+            "code": "2.4",
+            "tier": 2,
+            "label": "Inside Dundee School Logbooks",
+            "dateChip": "1866–1901",
+            "lessonIndex": 1,
+            "stageIndex": 3,
+            "searchTerm": "1872–1901:",
+            "gloss": "What harsh reality did school logbooks reveal about Dundee half-timers?",
+            "children": [
+              {
+                "id": "lhd_e2_s4_c1",
+                "tier": 3,
+                "tag": "Clue",
+                "label": "Headteacher logbooks open another door.",
+                "lessonIndex": 1,
+                "stageIndex": 3,
+                "searchTerm": "1872–1901:",
+                "gloss": "Headteacher logbooks open another door.",
+                "children": [
+                  {
+                    "id": "lhd_e2_s4_c1_t1",
+                    "tier": 4,
+                    "label": "After Scotland’s 1872 school law, inspectors c…",
+                    "lessonIndex": 1,
+                    "stageIndex": 3,
+                    "searchTerm": "1872–1901:",
+                    "gloss": "After Scotland’s 1872 school law, inspectors checked weekly diaries in each parish school.",
+                    "children": [
+                      {
+                        "id": "lhd_e2_s4_c1_t1_p1",
+                        "tier": 5,
+                        "label": "Inside Dundee School Logbooks",
+                        "lessonIndex": 1,
+                        "stageIndex": 3,
+                        "searchTerm": "Check",
+                        "gloss": "What harsh reality did school logbooks reveal about Dundee half-timers?"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "lhd_e2_s5",
+            "code": "2.5",
+            "tier": 2,
+            "label": "Linking Two Archives, Testing Silences",
+            "dateChip": "1866–1901",
+            "lessonIndex": 1,
+            "stageIndex": 4,
+            "searchTerm": "1901:",
+            "gloss": "Why is linking Lochee census sheets with school logbooks so powerful?",
+            "children": [
+              {
+                "id": "lhd_e2_s5_c1",
+                "tier": 3,
+                "tag": "Clue",
+                "label": "Pairing Lochee census sheets with Dundee…",
+                "lessonIndex": 1,
+                "stageIndex": 4,
+                "searchTerm": "1901:",
+                "gloss": "Pairing Lochee census sheets with Dundee headteacher logbooks solves what one book misses.",
+                "children": [
+                  {
+                    "id": "lhd_e2_s5_c1_t1",
+                    "tier": 4,
+                    "label": "A detective can match a girl marked “jute spin…",
+                    "lessonIndex": 1,
+                    "stageIndex": 4,
+                    "searchTerm": "1901:",
+                    "gloss": "A detective can match a girl marked “jute spinner” in 1901 to a logbook noting tired half-ti",
+                    "children": [
+                      {
+                        "id": "lhd_e2_s5_c1_t1_p1",
+                        "tier": 5,
+                        "label": "Linking Two Archives, Testing Silences",
+                        "lessonIndex": 1,
+                        "stageIndex": 4,
+                        "searchTerm": "Check",
+                        "gloss": "Why is linking Lochee census sheets with school logbooks so powerful?"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lhd_e3",
+        "keyTopicNumber": 3,
+        "tier": 1,
+        "side": "left",
+        "color": "#991b1b",
+        "label": "3. Belfast Total War",
+        "dateChip": "1911–1945",
+        "lessonIndex": 2,
+        "stageIndex": 0,
+        "searchTerm": "History",
+        "gloss": "What were the most far-reaching consequences of the two World Wars for Belfast’s streets, shipyards, and families?",
+        "children": [
+          {
+            "id": "lhd_e3_s1",
+            "code": "3.1",
+            "tier": 2,
+            "label": "A Bustling Shipyard City",
+            "dateChip": "1911–1945",
+            "lessonIndex": 2,
+            "stageIndex": 0,
+            "searchTerm": "1911:",
+            "gloss": "What did the 1911 census show about Belfast’s streets before war broke out?",
+            "children": [
+              {
+                "id": "lhd_e3_s1_c1",
+                "tier": 3,
+                "tag": "Clue",
+                "label": "Belfast boomed with iron before 1914.",
+                "lessonIndex": 2,
+                "stageIndex": 0,
+                "searchTerm": "1911:",
+                "gloss": "Belfast boomed with iron before 1914.",
+                "children": [
+                  {
+                    "id": "lhd_e3_s1_c1_t1",
+                    "tier": 4,
+                    "label": "Free 1911 Irish census forms show crowded bric…",
+                    "lessonIndex": 2,
+                    "stageIndex": 0,
+                    "searchTerm": "1911:",
+                    "gloss": "Free 1911 Irish census forms show crowded brick streets packed with mill hands, clerks, and ",
+                    "children": [
+                      {
+                        "id": "lhd_e3_s1_c1_t1_p1",
+                        "tier": 5,
+                        "label": "A Bustling Shipyard City",
+                        "lessonIndex": 2,
+                        "stageIndex": 0,
+                        "searchTerm": "Check",
+                        "gloss": "What did the 1911 census show about Belfast’s streets before war broke out?"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "lhd_e3_s2",
+            "code": "3.2",
+            "tier": 2,
+            "label": "Empty Doors and Carved Stone",
+            "dateChip": "1911–1945",
+            "lessonIndex": 2,
+            "stageIndex": 1,
+            "searchTerm": "1914–1918:",
+            "gloss": "Why did Belfast communities build stone war memorials after 1918?",
+            "children": [
+              {
+                "id": "lhd_e3_s2_c1",
+                "tier": 3,
+                "tag": "Clue",
+                "label": "Enlistment emptied whole Belfast streets.",
+                "lessonIndex": 2,
+                "stageIndex": 1,
+                "searchTerm": "1914–1918:",
+                "gloss": "Enlistment emptied whole Belfast streets.",
+                "children": [
+                  {
+                    "id": "lhd_e3_s2_c1_t1",
+                    "tier": 4,
+                    "label": "Thousands joined the 36th (Ulster) Division ,…",
+                    "lessonIndex": 2,
+                    "stageIndex": 1,
+                    "searchTerm": "1914–1918:",
+                    "gloss": "Thousands joined the 36th (Ulster) Division , while nationalists joined the 10th and 16th (I",
+                    "children": [
+                      {
+                        "id": "lhd_e3_s2_c1_t1_p1",
+                        "tier": 5,
+                        "label": "Empty Doors and Carved Stone",
+                        "lessonIndex": 2,
+                        "stageIndex": 1,
+                        "searchTerm": "Check",
+                        "gloss": "Why did Belfast communities build stone war memorials after 1918?"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "lhd_e3_s3",
+            "code": "3.3",
+            "tier": 2,
+            "label": "April 1941: Easter Tuesday Strikes Home",
+            "dateChip": "1911–1945",
+            "lessonIndex": 2,
+            "stageIndex": 2,
+            "searchTerm": "April",
+            "gloss": "What immediate damage did Easter Tuesday 1941 inflict on Belfast?",
+            "children": [
+              {
+                "id": "lhd_e3_s3_c1",
+                "tier": 3,
+                "tag": "Clue",
+                "label": "The worst night came in 1941.",
+                "lessonIndex": 2,
+                "stageIndex": 2,
+                "searchTerm": "April",
+                "gloss": "The worst night came in 1941.",
+                "children": [
+                  {
+                    "id": "lhd_e3_s3_c1_t1",
+                    "tier": 4,
+                    "label": "Twenty-three years after the peace, German bom…",
+                    "lessonIndex": 2,
+                    "stageIndex": 2,
+                    "searchTerm": "April",
+                    "gloss": "Twenty-three years after the peace, German bombers hit Belfast’s yards and plane works.",
+                    "children": [
+                      {
+                        "id": "lhd_e3_s3_c1_t1_p1",
+                        "tier": 5,
+                        "label": "Easter Tuesday Strikes Home",
+                        "lessonIndex": 2,
+                        "stageIndex": 2,
+                        "searchTerm": "Check",
+                        "gloss": "What immediate damage did Easter Tuesday 1941 inflict on Belfast?"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "lhd_e3_s4",
+            "code": "3.4",
+            "tier": 2,
+            "label": "Spring 1941: Ditchers and Cross-Border Aid",
+            "dateChip": "1911–1945",
+            "lessonIndex": 2,
+            "stageIndex": 3,
+            "searchTerm": "Spring",
+            "gloss": "How did Belfast families and neutral Ireland respond after the April raid?",
+            "children": [
+              {
+                "id": "lhd_e3_s4_c1",
+                "tier": 3,
+                "tag": "Clue",
+                "label": "After that April raid, half of Belfast w…",
+                "lessonIndex": 2,
+                "stageIndex": 3,
+                "searchTerm": "Spring",
+                "gloss": "After that April raid, half of Belfast walked out every dusk.",
+                "children": [
+                  {
+                    "id": "lhd_e3_s4_c1_t1",
+                    "tier": 4,
+                    "label": "Locals nicknamed these nightly walkers ditcher…",
+                    "lessonIndex": 2,
+                    "stageIndex": 3,
+                    "searchTerm": "Spring",
+                    "gloss": "Locals nicknamed these nightly walkers ditchers .",
+                    "children": [
+                      {
+                        "id": "lhd_e3_s4_c1_t1_p1",
+                        "tier": 5,
+                        "label": "Ditchers and Cross-Border Aid",
+                        "lessonIndex": 2,
+                        "stageIndex": 3,
+                        "searchTerm": "Check",
+                        "gloss": "How did Belfast families and neutral Ireland respond after the April raid?"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "lhd_e3_s5",
+            "code": "3.5",
+            "tier": 2,
+            "label": "Reading Two Wars on One Street",
+            "dateChip": "1911–1945",
+            "lessonIndex": 2,
+            "stageIndex": 4,
+            "searchTerm": "1945–Today:",
+            "gloss": "How did the consequences of 1914–1918 differ from 1941 in Belfast?",
+            "children": [
+              {
+                "id": "lhd_e3_s5_c1",
+                "tier": 3,
+                "tag": "Clue",
+                "label": "Comparing Harland and Wolff’s damaged sl…",
+                "lessonIndex": 2,
+                "stageIndex": 4,
+                "searchTerm": "1945–Today:",
+                "gloss": "Comparing Harland and Wolff’s damaged slipways , the Northern Ireland War Memorial, and CWGC",
+                "children": [
+                  {
+                    "id": "lhd_e3_s5_c1_t1",
+                    "tier": 4,
+                    "label": "From 1914 to 1918, war took men abroad to tren…",
+                    "lessonIndex": 2,
+                    "stageIndex": 4,
+                    "searchTerm": "1945–Today:",
+                    "gloss": "From 1914 to 1918, war took men abroad to trenches, leaving stone tablets and bronze plaques",
+                    "children": [
+                      {
+                        "id": "lhd_e3_s5_c1_t1_p1",
+                        "tier": 5,
+                        "label": "Reading Two Wars on One Street",
+                        "lessonIndex": 2,
+                        "stageIndex": 4,
+                        "searchTerm": "Check",
+                        "gloss": "How did the consequences of 1914–1918 differ from 1941 in Belfast?"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lhd_e4",
+        "keyTopicNumber": 4,
+        "tier": 1,
+        "side": "right",
+        "color": "#0f766e",
+        "label": "4. Cardiff Oral History",
+        "dateChip": "1880s–1988",
+        "lessonIndex": 3,
+        "stageIndex": 0,
+        "searchTerm": "History",
+        "gloss": "How differently did official council records and residents’ oral histories portray Butetown’s Tiger Bay and its 1960s demolition?",
+        "children": [
+          {
+            "id": "lhd_e4_s1",
+            "code": "4.1",
+            "tier": 2,
+            "label": "Cardiff Docks and Fifty-Seven Nations",
+            "dateChip": "1880s–1988",
+            "lessonIndex": 3,
+            "stageIndex": 0,
+            "searchTerm": "1880s–1950s:",
+            "gloss": "How did coal docks turn Cardiff’s Butetown into a global neighbourhood?",
+            "children": [
+              {
+                "id": "lhd_e4_s1_c1",
+                "tier": 3,
+                "tag": "Clue",
+                "label": "Coal turned Cardiff into a world port.",
+                "lessonIndex": 3,
+                "stageIndex": 0,
+                "searchTerm": "1880s–1950s:",
+                "gloss": "Coal turned Cardiff into a world port.",
+                "children": [
+                  {
+                    "id": "lhd_e4_s1_c1_t1",
+                    "tier": 4,
+                    "label": "From the 1880s, ships sailed from Bute Docks c…",
+                    "lessonIndex": 3,
+                    "stageIndex": 0,
+                    "searchTerm": "1880s–1950s:",
+                    "gloss": "From the 1880s, ships sailed from Bute Docks carrying Welsh steam coal across every ocean.",
+                    "children": [
+                      {
+                        "id": "lhd_e4_s1_c1_t1_p1",
+                        "tier": 5,
+                        "label": "Cardiff Docks and Fifty-Seven Nations",
+                        "lessonIndex": 3,
+                        "stageIndex": 0,
+                        "searchTerm": "Check",
+                        "gloss": "How did coal docks turn Cardiff’s Butetown into a global neighbourhood?"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "lhd_e4_s2",
+            "code": "4.2",
+            "tier": 2,
+            "label": "Official Minutes and Slum Clearance",
+            "dateChip": "1880s–1988",
+            "lessonIndex": 3,
+            "stageIndex": 1,
+            "searchTerm": "1960s:",
+            "gloss": "Why did 1960s council minutes push to clear Loudoun Square?",
+            "children": [
+              {
+                "id": "lhd_e4_s2_c1",
+                "tier": 3,
+                "tag": "Clue",
+                "label": "Cardiff City Council saw decay where loc…",
+                "lessonIndex": 3,
+                "stageIndex": 1,
+                "searchTerm": "1960s:",
+                "gloss": "Cardiff City Council saw decay where locals saw life.",
+                "children": [
+                  {
+                    "id": "lhd_e4_s2_c1_t1",
+                    "tier": 4,
+                    "label": "In the 1960s, councils led slum clearance sche…",
+                    "lessonIndex": 3,
+                    "stageIndex": 1,
+                    "searchTerm": "1960s:",
+                    "gloss": "In the 1960s, councils led slum clearance schemes across Britain.",
+                    "children": [
+                      {
+                        "id": "lhd_e4_s2_c1_t1_p1",
+                        "tier": 5,
+                        "label": "Official Minutes and Slum Clearance",
+                        "lessonIndex": 3,
+                        "stageIndex": 1,
+                        "searchTerm": "Check",
+                        "gloss": "Why did 1960s council minutes push to clear Loudoun Square?"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "lhd_e4_s3",
+            "code": "4.3",
+            "tier": 2,
+            "label": "Bulldozing Loudoun Square",
+            "dateChip": "1880s–1988",
+            "lessonIndex": 3,
+            "stageIndex": 2,
+            "searchTerm": "1960s:",
+            "gloss": "What did Butetown gain and lose when old terraces were demolished?",
+            "children": [
+              {
+                "id": "lhd_e4_s3_c1",
+                "tier": 3,
+                "tag": "Clue",
+                "label": "Bulldozers broke old street ties.",
+                "lessonIndex": 3,
+                "stageIndex": 2,
+                "searchTerm": "1960s:",
+                "gloss": "Bulldozers broke old street ties.",
+                "children": [
+                  {
+                    "id": "lhd_e4_s3_c1_t1",
+                    "tier": 4,
+                    "label": "In the 1960s, cranes cleared Loudoun Square’s…",
+                    "lessonIndex": 3,
+                    "stageIndex": 2,
+                    "searchTerm": "1960s:",
+                    "gloss": "In the 1960s, cranes cleared Loudoun Square’s brick rows, boarding houses, and small shops.",
+                    "children": [
+                      {
+                        "id": "lhd_e4_s3_c1_t1_p1",
+                        "tier": 5,
+                        "label": "Bulldozing Loudoun Square",
+                        "lessonIndex": 3,
+                        "stageIndex": 2,
+                        "searchTerm": "Check",
+                        "gloss": "What did Butetown gain and lose when old terraces were demolished?"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "lhd_e4_s4",
+            "code": "4.4",
+            "tier": 2,
+            "label": "Saving Voices Before They Vanished",
+            "dateChip": "1880s–1988",
+            "lessonIndex": 3,
+            "stageIndex": 3,
+            "searchTerm": "1988:",
+            "gloss": "Why did Glenn Jordan and Portelli champion recorded community voices?",
+            "children": [
+              {
+                "id": "lhd_e4_s4_c1",
+                "tier": 3,
+                "tag": "Clue",
+                "label": "Dr Glenn Jordan came to Cardiff and stay…",
+                "lessonIndex": 3,
+                "stageIndex": 3,
+                "searchTerm": "1988:",
+                "gloss": "Dr Glenn Jordan came to Cardiff and stayed.",
+                "children": [
+                  {
+                    "id": "lhd_e4_s4_c1_t1",
+                    "tier": 4,
+                    "label": "City files ignored Tiger Bay’s residents.",
+                    "lessonIndex": 3,
+                    "stageIndex": 3,
+                    "searchTerm": "1988:",
+                    "gloss": "City files ignored Tiger Bay’s residents.",
+                    "children": [
+                      {
+                        "id": "lhd_e4_s4_c1_t1_p1",
+                        "tier": 5,
+                        "label": "Saving Voices Before They Vanished",
+                        "lessonIndex": 3,
+                        "stageIndex": 3,
+                        "searchTerm": "Check",
+                        "gloss": "Why did Glenn Jordan and Portelli champion recorded community voices?"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "lhd_e4_s5",
+            "code": "4.5",
+            "tier": 2,
+            "label": "Memory Beside Official Records",
+            "dateChip": "1880s–1988",
+            "lessonIndex": 3,
+            "stageIndex": 4,
+            "searchTerm": "1960s–Today:",
+            "gloss": "How do Loudoun Square’s demolition and BHAC tapes expose different truths?",
+            "children": [
+              {
+                "id": "lhd_e4_s5_c1",
+                "tier": 3,
+                "tag": "Clue",
+                "label": "Placing Loudoun Square’s lost terraces b…",
+                "lessonIndex": 3,
+                "stageIndex": 4,
+                "searchTerm": "1960s–Today:",
+                "gloss": "Placing Loudoun Square’s lost terraces beside the Butetown History and Arts Centre (BHAC) ta",
+                "children": [
+                  {
+                    "id": "lhd_e4_s5_c1_t1",
+                    "tier": 4,
+                    "label": "Council reports proved damp walls and tight ro…",
+                    "lessonIndex": 3,
+                    "stageIndex": 4,
+                    "searchTerm": "1960s–Today:",
+                    "gloss": "Council reports proved damp walls and tight rooms.",
+                    "children": [
+                      {
+                        "id": "lhd_e4_s5_c1_t1_p1",
+                        "tier": 5,
+                        "label": "Memory Beside Official Records",
+                        "lessonIndex": 3,
+                        "stageIndex": 4,
+                        "searchTerm": "Check",
+                        "gloss": "How do Loudoun Square’s demolition and BHAC tapes expose different truths?"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lhd_e5",
+        "keyTopicNumber": 5,
+        "tier": 1,
+        "side": "right",
+        "color": "#1e3a8a",
+        "label": "5. Bristol & Edinburgh",
+        "dateChip": "1895–2023",
+        "lessonIndex": 4,
+        "stageIndex": 0,
+        "searchTerm": "History",
+        "gloss": "Why do historians and local communities disagree so sharply about what should happen to contested monuments?",
+        "children": [
+          {
+            "id": "lhd_e5_s1",
+            "code": "5.1",
+            "tier": 2,
+            "label": "Bronze Honour and Hidden Cargo",
+            "dateChip": "1895–2023",
+            "lessonIndex": 4,
+            "stageIndex": 0,
+            "searchTerm": "1895:",
+            "gloss": "What did Edward Colston’s 1895 plinth praise — and what did it hide?",
+            "children": [
+              {
+                "id": "lhd_e5_s1_c1",
+                "tier": 3,
+                "tag": "Clue",
+                "label": "In 1895, Bristol raised a bronze statue…",
+                "lessonIndex": 4,
+                "stageIndex": 0,
+                "searchTerm": "1895:",
+                "gloss": "In 1895, Bristol raised a bronze statue to Edward Colston .",
+                "children": [
+                  {
+                    "id": "lhd_e5_s1_c1_t1",
+                    "tier": 4,
+                    "label": "Its stone plinth praised him as “most virtuous…",
+                    "lessonIndex": 4,
+                    "stageIndex": 0,
+                    "searchTerm": "1895:",
+                    "gloss": "Its stone plinth praised him as “most virtuous and wise.",
+                    "children": [
+                      {
+                        "id": "lhd_e5_s1_c1_t1_p1",
+                        "tier": 5,
+                        "label": "Bronze Honour and Hidden Cargo",
+                        "lessonIndex": 4,
+                        "stageIndex": 0,
+                        "searchTerm": "Check",
+                        "gloss": "What did Edward Colston’s 1895 plinth praise — and what did it hide?"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "lhd_e5_s2",
+            "code": "5.2",
+            "tier": 2,
+            "label": "Stalled Plaques and June 7",
+            "dateChip": "1895–2023",
+            "lessonIndex": 4,
+            "stageIndex": 1,
+            "searchTerm": "2018–2020:",
+            "gloss": "Why did Bristol’s statue debate boil over into direct action in 2020?",
+            "children": [
+              {
+                "id": "lhd_e5_s2_c1",
+                "tier": 3,
+                "tag": "Clue",
+                "label": "The row boiled over on 7 June 2020.",
+                "lessonIndex": 4,
+                "stageIndex": 1,
+                "searchTerm": "2018–2020:",
+                "gloss": "The row boiled over on 7 June 2020.",
+                "children": [
+                  {
+                    "id": "lhd_e5_s2_c1_t1",
+                    "tier": 4,
+                    "label": "For years, Bristol groups asked the council to…",
+                    "lessonIndex": 4,
+                    "stageIndex": 1,
+                    "searchTerm": "2018–2020:",
+                    "gloss": "For years, Bristol groups asked the council to add clear words on Colston’s link to the slav",
+                    "children": [
+                      {
+                        "id": "lhd_e5_s2_c1_t1_p1",
+                        "tier": 5,
+                        "label": "Stalled Plaques and June 7",
+                        "lessonIndex": 4,
+                        "stageIndex": 1,
+                        "searchTerm": "Check",
+                        "gloss": "Why did Bristol’s statue debate boil over into direct action in 2020?"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "lhd_e5_s3",
+            "code": "5.3",
+            "tier": 2,
+            "label": "Bristol’s Museum Relocation Choice",
+            "dateChip": "1895–2023",
+            "lessonIndex": 4,
+            "stageIndex": 2,
+            "searchTerm": "2021–2022:",
+            "gloss": "Why did four in five Bristol respondents back displaying Colston in M Shed?",
+            "children": [
+              {
+                "id": "lhd_e5_s3_c1",
+                "tier": 3,
+                "tag": "Clue",
+                "label": "City teams pulled Colston’s statue from…",
+                "lessonIndex": 4,
+                "stageIndex": 2,
+                "searchTerm": "2021–2022:",
+                "gloss": "City teams pulled Colston’s statue from the harbour days later.",
+                "children": [
+                  {
+                    "id": "lhd_e5_s3_c1_t1",
+                    "tier": 4,
+                    "label": "They did not scrub off the paint or put it bac…",
+                    "lessonIndex": 4,
+                    "stageIndex": 2,
+                    "searchTerm": "2021–2022:",
+                    "gloss": "They did not scrub off the paint or put it back outside.",
+                    "children": [
+                      {
+                        "id": "lhd_e5_s3_c1_t1_p1",
+                        "tier": 5,
+                        "label": "Bristol’s Museum Relocation Choice",
+                        "lessonIndex": 4,
+                        "stageIndex": 2,
+                        "searchTerm": "Check",
+                        "gloss": "Why did four in five Bristol respondents back displaying Colston in M Shed?"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "lhd_e5_s4",
+            "code": "5.4",
+            "tier": 2,
+            "label": "Edinburgh’s Retain-and-Explain Row",
+            "dateChip": "1895–2023",
+            "lessonIndex": 4,
+            "stageIndex": 3,
+            "searchTerm": "2020–2023:",
+            "gloss": "Why did Edinburgh’s Melville Monument plaque spark fierce scholarly debate?",
+            "children": [
+              {
+                "id": "lhd_e5_s4_c1",
+                "tier": 3,
+                "tag": "Clue",
+                "label": "Others backed keeping statues standing w…",
+                "lessonIndex": 4,
+                "stageIndex": 3,
+                "searchTerm": "2020–2023:",
+                "gloss": "Others backed keeping statues standing with clear plaques.",
+                "children": [
+                  {
+                    "id": "lhd_e5_s4_c1_t1",
+                    "tier": 4,
+                    "label": "Historic England called this rule retain and e…",
+                    "lessonIndex": 4,
+                    "stageIndex": 3,
+                    "searchTerm": "2020–2023:",
+                    "gloss": "Historic England called this rule retain and explain .",
+                    "children": [
+                      {
+                        "id": "lhd_e5_s4_c1_t1_p1",
+                        "tier": 5,
+                        "label": "Edinburgh’s Retain-and-Explain Row",
+                        "lessonIndex": 4,
+                        "stageIndex": 3,
+                        "searchTerm": "Check",
+                        "gloss": "Why did Edinburgh’s Melville Monument plaque spark fierce scholarly debate?"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "lhd_e5_s5",
+            "code": "5.5",
+            "tier": 2,
+            "label": "Today: History Versus Public Memory",
+            "dateChip": "1895–2023",
+            "lessonIndex": 4,
+            "stageIndex": 4,
+            "searchTerm": "Today:",
+            "gloss": "How do M Shed and St Andrew Square separate history from public memory?",
+            "children": [
+              {
+                "id": "lhd_e5_s5_c1",
+                "tier": 3,
+                "tag": "Clue",
+                "label": "Seeing Colston’s painted statue inside M…",
+                "lessonIndex": 4,
+                "stageIndex": 4,
+                "searchTerm": "Today:",
+                "gloss": "Seeing Colston’s painted statue inside M Shed beside Edinburgh’s St Andrew Square pillar mak",
+                "children": [
+                  {
+                    "id": "lhd_e5_s5_c1_t1",
+                    "tier": 4,
+                    "label": "Both cities rejected slavery yet split on what…",
+                    "lessonIndex": 4,
+                    "stageIndex": 4,
+                    "searchTerm": "Today:",
+                    "gloss": "Both cities rejected slavery yet split on what streets should teach.",
+                    "children": [
+                      {
+                        "id": "lhd_e5_s5_c1_t1_p1",
+                        "tier": 5,
+                        "label": "History Versus Public Memory",
+                        "lessonIndex": 4,
+                        "stageIndex": 4,
+                        "searchTerm": "Check",
+                        "gloss": "How do M Shed and St Andrew Square separate history from public memory?"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
