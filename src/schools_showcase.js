@@ -247,6 +247,38 @@ function wireShowcaseInteractions(root, { isIntlActive }) {
       resetMs: 2200,
     });
   });
+
+  // 6. Lazy-populate "Take your pupils to real UK museums" drawer on open (zero initial bundle bloat)
+  const ukMuseumsDetails = root.querySelector('#schools-uk-museums');
+  const ukMuseumsGrid = root.querySelector('#schools-uk-museums-grid');
+  if (ukMuseumsDetails && ukMuseumsGrid) {
+    let loaded = false;
+    ukMuseumsDetails.addEventListener('toggle', async () => {
+      if (!ukMuseumsDetails.open || loaded) return;
+      loaded = true;
+      try {
+        const { buildSeeItRealCatalog } = await import('./engine/see_it_real_hub.js');
+        const catalog = buildSeeItRealCatalog({ ks1Only: false, ks2Only: false });
+        const topVenues = catalog.venues.slice(0, 12);
+        ukMuseumsGrid.innerHTML = topVenues
+          .map(
+            (v) => `
+            <a
+              href="/?view=museum&amp;tab=uk&amp;venue=${encodeURIComponent(v.id)}"
+              class="schools-course-pill"
+              onclick="if(window.hhOpenSeeItReal){event.preventDefault();window.hhOpenSeeItReal({venueId:'${escapeHtml(v.id)}'});}"
+            >
+              <span class="schools-course-board">${escapeHtml(v.city || v.region)}${v.isFree ? ' &middot; Free entry' : ''} &middot; ${v.objectCount} ${v.objectCount === 1 ? 'item' : 'items'}</span>
+              <span class="schools-course-name">${escapeHtml(v.name)}</span>
+            </a>`,
+          )
+          .join('');
+      } catch {
+        ukMuseumsGrid.innerHTML =
+          '<p class="schools-section-lead">Open the interactive UK Museum Map below to browse all free-entry venues and print A4 Spotter Trails.</p>';
+      }
+    });
+  }
 }
 
 export function renderSchoolsShowcase(options = {}) {
@@ -413,7 +445,7 @@ export function renderSchoolsShowcase(options = {}) {
       title: 'The Museum',
       count: `${VERIFIED_STATS.museumCloseLooks} close-looks`,
       icon: 'fa-building-columns',
-      desc: 'Interactive artefact collection across 76 units with curated British historian audio guides.',
+      desc: 'Interactive artefact collection across 76 units, with 100+ free-entry UK museum objects & printable A4 Spotter Trails.',
       href: '/?view=museum',
       onclick: "if(window.switchView){event.preventDefault();window.switchView('museum');}",
     },
@@ -739,7 +771,35 @@ export function renderSchoolsShowcase(options = {}) {
         </div>
       </section>
 
-      <!-- BAND 4: Collapsed Course Directory + Compact Colleagues, DPO & Share Strip -->
+      <!-- BAND 4: Collapsed UK Museums Drawer + Collapsed Course Directory + Compact Colleagues, DPO & Share Strip -->
+      <details id="schools-uk-museums" class="schools-directory-details">
+        <summary class="schools-directory-summary">
+          <span class="schools-directory-summary-title">
+            <i class="fa-solid fa-map-location-dot" aria-hidden="true"></i>
+            <span>Take your pupils to real UK museums</span>
+          </span>
+          <span class="schools-directory-summary-meta">
+            <span>Free-entry venues &amp; printable A4 Spotter Trails</span>
+            <i class="fa-solid fa-chevron-down schools-directory-chevron" aria-hidden="true"></i>
+          </span>
+        </summary>
+        <div class="schools-directory-body">
+          <div class="schools-directory-bar" style="flex-wrap:wrap;gap:10px;">
+            <span>Over 100 HistoryStep objects and paintings live in free-entry UK museums — ideal for school trips or family weekend visits.</span>
+            <a
+              href="/?view=museum&amp;tab=uk"
+              class="schools-btn schools-btn-primary schools-uk-map-cta"
+              onclick="if(window.hhOpenSeeItReal){event.preventDefault();window.hhOpenSeeItReal();}"
+            >
+              <span>Open UK Museum Map &amp; Spotter Trails &rarr;</span>
+            </a>
+          </div>
+          <div id="schools-uk-museums-grid" class="schools-courses-grid" style="margin-top:12px;">
+            <span class="schools-section-lead">Loading UK venues&hellip;</span>
+          </div>
+        </div>
+      </details>
+
       <details id="schools-directory" class="schools-directory-details">
         <summary class="schools-directory-summary">
           <span class="schools-directory-summary-title">

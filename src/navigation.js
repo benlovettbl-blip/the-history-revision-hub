@@ -2890,10 +2890,15 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
       typeof window !== 'undefined' ? new URLSearchParams(window.location.search) : null;
     const isClassicV1Fallback = urlParams?.get('museum') === 'v1';
     const exhibitParam = urlParams?.get('exhibit') || null;
+    const tabParam = urlParams?.get('tab') || null;
+    const venueParam = urlParams?.get('venue') || '';
 
     if (!isClassicV1Fallback) {
       const { renderMuseumV2View, openMuseumV2Exhibit } = await import('./engine/museum_v2.js');
-      renderMuseumV2View(safeMuseumUnit);
+      renderMuseumV2View(safeMuseumUnit, {
+        initialView: tabParam === 'uk' ? 'uk' : null,
+        initialVenueId: venueParam,
+      });
       if (exhibitParam && typeof openMuseumV2Exhibit === 'function') {
         try {
           const cleanUrl = new URL(window.location.href);

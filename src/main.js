@@ -140,6 +140,20 @@ if (typeof window !== 'undefined') {
     const mod = await import('./engine/museum_archive.js');
     return mod.openMuseumExhibitLightbox(...args);
   };
+  window.hhOpenSeeItReal = async ({ venueId = '', unitId = 'ALL' } = {}) => {
+    const cleanUnit = String(unitId || 'ALL').trim() || 'ALL';
+    if (typeof window.switchView === 'function') {
+      const nextUrl = new URL(window.location.href);
+      nextUrl.searchParams.set('view', 'museum');
+      nextUrl.searchParams.set('tab', 'uk');
+      if (venueId) nextUrl.searchParams.set('venue', String(venueId));
+      else nextUrl.searchParams.delete('venue');
+      window.history.replaceState(window.history.state || {}, '', nextUrl.toString());
+      return window.switchView('museum', cleanUnit);
+    }
+    const mod = await import('./engine/museum_v2.js');
+    return mod.openSeeItRealView({ venueId, unitId: cleanUnit });
+  };
   window.hhOpenStepInto = async (placeId = 'ypres', opts = {}) => {
     const mod = await import('./step_into_gallery.js');
     return mod.openStepIntoPlayer(placeId, opts);

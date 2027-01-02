@@ -1929,3 +1929,164 @@ dialog.mv2-dialog :is(button, a, input, summary):focus-visible {
     font-size: 0.75rem;
   }
 }
+
+/* See It In Real Life — UK Museum Badges, Banners & Invitations */
+.mv2-pill-free[aria-pressed='true'] {
+  background: rgba(16, 185, 129, 0.2);
+  border-color: #34d399;
+  color: #d1fae5;
+}
+
+.mv2-card-archive-wrap {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.mv2-free-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: rgba(16, 185, 129, 0.16);
+  border: 1px solid rgba(52, 211, 153, 0.45);
+  color: #a7f3d0;
+  font-size: 0.65rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  white-space: nowrap;
+}
+
+.mv2-unit-uk-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 16px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  background: rgba(16, 185, 129, 0.09);
+  border: 1px solid rgba(52, 211, 153, 0.34);
+  font-size: 0.82rem;
+  color: #e2e8f0;
+}
+
+.mv2-unit-uk-text {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 5px;
+  line-height: 1.4;
+}
+
+.mv2-unit-uk-btn {
+  border: 1px solid rgba(245, 200, 92, 0.55);
+  background: rgba(212, 175, 55, 0.18);
+  color: #fef3c7;
+  font-family: var(--mv2-sans);
+  font-size: 0.76rem;
+  font-weight: 700;
+  padding: 6px 12px;
+  border-radius: 999px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.mv2-unit-uk-btn:hover {
+  background: rgba(212, 175, 55, 0.3);
+  color: #ffffff;
+}
+
+.mv2-end-visit-row {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 6px;
+  padding-top: 7px;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  font-size: 0.76rem;
+  color: #d1fae5;
+}
+
+.mv2-end-visit-actions {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.mv2-visit-card {
+  margin-top: 8px;
+  padding: 11px 12px;
+  border-radius: 10px;
+  background: rgba(16, 185, 129, 0.08);
+  border: 1px solid rgba(52, 211, 153, 0.3);
+}
+
+.mv2-visit-kicker {
+  font-size: 0.66rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #6ee7b7;
+  margin-bottom: 2px;
+}
+
+.mv2-visit-name {
+  font-family: var(--mv2-serif);
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.mv2-visit-loc {
+  font-size: 0.76rem;
+  color: #cbd5e1;
+  margin-top: 1px;
+}
+
+.mv2-visit-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 9px;
+}
+
+.mv2-visit-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  border: 1px solid rgba(148, 163, 184, 0.3);
+  background: rgba(15, 23, 42, 0.8);
+  color: #f8fafc;
+  font-family: var(--mv2-sans);
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.mv2-visit-btn:hover {
+  border-color: rgba(245, 200, 92, 0.55);
+  color: #ffffff;
+}
+
+.mv2-visit-btn.is-primary {
+  background: #d4af37;
+  border-color: #f5c85c;
+  color: #0b1120;
+}
+
+.mv2-visit-btn.is-primary:hover {
+  background: #f5c85c;
+  color: #0b1120;
+}

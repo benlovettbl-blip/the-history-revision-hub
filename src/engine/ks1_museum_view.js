@@ -488,6 +488,17 @@ function renderKs1DialogContent(ex, options = {}) {
       <div class="ks1m-grownup-body">
         ${extraChapter ? `<div><strong>${esc(extraChapter.heading)}:</strong> ${esc(extraChapter.body)}</div>` : ''}
         ${ex.grownUpNote ? `<div>${esc(ex.grownUpNote)}</div>` : ''}
+        ${
+          !locked && ex.isVisitableUkMuseum && ex.institutionName
+            ? `<div style="font-size:0.86rem;color:#065f46;background:#ecfdf5;border:1px solid #a7f3d0;border-radius:8px;padding:7px 10px;">
+                <strong>Grown-ups:</strong> This object is held at <strong>${esc(ex.institutionName)}</strong>${ex.institutionLocation ? ` (${esc(ex.institutionLocation)})` : ''}.${
+                  ex.visitUrl
+                    ? ` <a href="${esc(ex.visitUrl)}" target="_blank" rel="noopener noreferrer" style="color:#047857;font-weight:700;">Plan a Visit &#8599;</a>`
+                    : ''
+                }
+              </div>`
+            : ''
+        }
         <div style="font-size:0.84rem;color:#64748b;">
           <strong>Museum Credit:</strong> ${
             !locked && ex.archiveUrl

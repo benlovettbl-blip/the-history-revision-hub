@@ -3250,8 +3250,8 @@ export async function openProjectorMode(targetItemOrId) {
       </div>
     `;
 
-  const museumTopPillHtml = museumLink.url
-    ? `<a class="hrh-cinema-museum-link ${museumLink.isFreeEntry ? '' : 'is-standard'}" href="${escapeHtml(museumLink.url)}" target="_blank" rel="noopener noreferrer" title="${escapeHtml(museumLink.label)}">
+  const museumTopPillHtml = museumLink.visitUrl || museumLink.url
+    ? `<a class="hrh-cinema-museum-link ${museumLink.isFreeEntry ? '' : 'is-standard'}" href="${escapeHtml(museumLink.visitUrl || museumLink.url)}" target="_blank" rel="noopener noreferrer" title="${escapeHtml(museumLink.label || museumLink.name)}">
         <i class="fa-solid fa-landmark"></i>
         <span>${escapeHtml(museumLink.name)}${museumLink.isFreeEntry ? ' &middot; Free entry' : ''} &#8599;</span>
       </a>`
@@ -3434,10 +3434,17 @@ export async function openProjectorMode(targetItemOrId) {
         <div style="font-size:0.81rem;font-weight:600;color:#f8fafc;">${escapeHtml(museumLink.name)}</div>
         ${museumLink.cityTag ? `<div style="font-size:0.72rem;color:#94a3b8;margin-top:1px;">${escapeHtml(museumLink.cityTag)}</div>` : ''}
         ${
-          museumLink.url
-            ? `<a href="${escapeHtml(museumLink.url)}" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:5px;margin-top:7px;font-size:0.75rem;font-weight:700;color:#bae6fd;text-decoration:none;">
-                <i class="fa-solid fa-arrow-up-right-from-square"></i> ${escapeHtml(museumLink.label || 'Visit Official Collection')}
+          museumLink.visitUrl || museumLink.url
+            ? `<a href="${escapeHtml(museumLink.visitUrl || museumLink.url)}" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:5px;margin-top:7px;font-size:0.75rem;font-weight:700;color:#bae6fd;text-decoration:none;">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i> ${escapeHtml(museumLink.isVisitableUk ? 'Plan a Visit' : museumLink.label || 'Visit Official Collection')}
               </a>`
+            : ''
+        }
+        ${
+          museumLink.isVisitableUk && museumLink.institutionId
+            ? `<button type="button" data-drawer-see-real="${escapeHtml(museumLink.institutionId)}" style="display:inline-flex;align-items:center;gap:5px;margin-top:7px;margin-left:10px;padding:3px 9px;border-radius:999px;border:1px solid rgba(245,200,92,0.45);background:rgba(212,175,55,0.14);color:#fde68a;font-size:0.72rem;font-weight:700;cursor:pointer;">
+                <i class="fa-solid fa-map-location-dot"></i> Spotter Trail &amp; More Here
+              </button>`
             : ''
         }
       </div>
@@ -4244,16 +4251,24 @@ export async function openProjectorMode(targetItemOrId) {
     };
 
     const showUpNextConversations = () => {
-      if (!upNextCard || (!conversations.length && !tour?.classChallenge)) return;
+      if (!upNextCard || (!conversations.length && !tour?.classChallenge && !museumLink.isVisitableUk)) return;
       clearUpNext(false);
       const lead = conversations[0];
+      const realVisitStripHtml =
+        museumLink.isVisitableUk && museumLink.institutionId
+          ? `<div style="margin-top:8px;padding-top:8px;border-top:1px solid rgba(255,255,255,0.14);display:flex;align-items:center;flex-wrap:wrap;gap:7px;font-size:0.74rem;color:#d1fae5;">
+              <span>&#127963; See it for real: <strong>${escapeHtml(museumLink.name)}</strong>${museumLink.cityTag ? ` (${escapeHtml(museumLink.cityTag)})` : ''}</span>
+              ${museumLink.visitUrl ? `<a href="${escapeHtml(museumLink.visitUrl)}" target="_blank" rel="noopener noreferrer" class="hrh-upnext-btn-stay" style="text-decoration:none;padding:4px 9px;font-size:0.72rem;">Plan a Visit &#8599;</a>` : ''}
+              <button type="button" class="hrh-upnext-btn-stay" data-upnext-see-real="${escapeHtml(museumLink.institutionId)}" style="padding:4px 9px;font-size:0.72rem;">Spotter Trail &amp; More Here</button>
+            </div>`
+          : '';
       upNextCard.innerHTML = `
         <div class="hrh-upnext-body">
           <img class="hrh-upnext-thumb" src="${lead ? getAssetUrl(lead.item.image) : imgUrl}" alt="${lead ? escapeHtml(cleanShortTitle(lead.item.title)) : escapeHtml(cleanShortTitle(item.title))}" />
           <div class="hrh-upnext-meta">
-            <div class="hrh-upnext-kicker">Conversing With History</div>
-            <div class="hrh-upnext-title">${lead ? `Next: ${escapeHtml(cleanShortTitle(lead.item.title))} (${escapeHtml(lead.gapLabel)})` : 'Story Complete'}</div>
-            <p class="hrh-upnext-sub">${lead ? escapeHtml(lead.prompt) : 'Compare this work or open the Class Challenge.'}</p>
+            <div class="hrh-upnext-kicker">${lead ? 'Conversing With History' : 'Tour Complete'}</div>
+            <div class="hrh-upnext-title">${lead ? `Next: ${escapeHtml(cleanShortTitle(lead.item.title))} (${escapeHtml(lead.gapLabel)})` : escapeHtml(cleanShortTitle(item.title))}</div>
+            <p class="hrh-upnext-sub">${lead ? escapeHtml(lead.prompt) : 'Compare this work, open the Class Challenge, or plan a real museum visit.'}</p>
             <div class="hrh-upnext-actions">
               ${
                 conversations.length
@@ -4269,6 +4284,7 @@ export async function openProjectorMode(targetItemOrId) {
               }
               <button type="button" class="hrh-upnext-btn-stay" data-upnext-stay>Stay</button>
             </div>
+            ${realVisitStripHtml}
           </div>
         </div>
       `;
@@ -4289,6 +4305,15 @@ export async function openProjectorMode(targetItemOrId) {
           e.stopPropagation();
           clearUpNext(true);
           setChallengeOpen(true);
+        };
+      }
+      const realBtn = upNextCard.querySelector('[data-upnext-see-real]');
+      if (realBtn) {
+        realBtn.onclick = (e) => {
+          e.stopPropagation();
+          const vid = realBtn.getAttribute('data-upnext-see-real');
+          if (dialog.open) dialog.close();
+          window.hhOpenSeeItReal?.({ venueId: vid });
         };
       }
       const stayBtn = upNextCard.querySelector('[data-upnext-stay]');
@@ -4534,6 +4559,14 @@ export async function openProjectorMode(targetItemOrId) {
 
   dialog.querySelectorAll('[data-print-mat], [data-print-mat-drawer]').forEach((b) => {
     b.onclick = () => openPrintableAnnotationMat(item, tour);
+  });
+
+  dialog.querySelectorAll('[data-drawer-see-real]').forEach((b) => {
+    b.onclick = () => {
+      const vid = b.getAttribute('data-drawer-see-real');
+      if (dialog.open) dialog.close();
+      window.hhOpenSeeItReal?.({ venueId: vid });
+    };
   });
 
   const clearBtn = dialog.querySelector('[data-clear-pins]');
@@ -5107,6 +5140,9 @@ export function getMasterpieceStudioHtml() {
                     </button>`
                   : ''
               }
+              <button type="button" class="hrh-gal-pill" data-gal-see-it-real title="Browse UK museums holding HistoryStep objects and print A4 Spotter Trails">
+                <i class="fa-solid fa-map-location-dot" aria-hidden="true"></i> UK Museums &amp; Spotter Trails
+              </button>
             </div>
 
             <div class="hrh-gal-search-wrap">
@@ -5242,6 +5278,13 @@ export function attachStudioEvents(container) {
       ukFreeBtn.classList.toggle('is-active', studioState.ukFreeOnly);
       ukFreeBtn.setAttribute('aria-pressed', String(studioState.ukFreeOnly));
       refreshGalleryBody(container);
+    };
+  }
+
+  const seeItRealBtn = container.querySelector('[data-gal-see-it-real]');
+  if (seeItRealBtn) {
+    seeItRealBtn.onclick = () => {
+      window.hhOpenSeeItReal?.();
     };
   }
 
