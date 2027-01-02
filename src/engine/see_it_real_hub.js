@@ -42,6 +42,14 @@ import {
   openPrintableSpotterTrail,
 } from './museum_spotter_trail.js';
 
+const ANCHOR_PIN_SIDE = {
+  Edinburgh: 'right',
+  Belfast: 'left',
+  Manchester: 'left',
+  York: 'right',
+  London: 'right',
+};
+
 function esc(val) {
   return String(val ?? '')
     .replace(/&/g, '&amp;')
@@ -73,9 +81,96 @@ function isLockedPupilMode() {
   }
 }
 
+function clearVenueUrlParam() {
+  if (typeof window === 'undefined' || typeof window.history?.replaceState !== 'function') return;
+  try {
+    const url = new URL(window.location.href);
+    if (!url.searchParams.has('venue')) return;
+    url.searchParams.delete('venue');
+    window.history.replaceState(window.history.state || {}, '', url.toString());
+  } catch {
+    // Ignore restricted history contexts
+  }
+}
+
 function cleanGalleryClue(m) {
   const prompt = m?.detectiveRiddle?.question || m?.starterQuestions?.[0]?.question || m?.curatorHook || '';
   return String(prompt).replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+}
+
+function cleanShortTitle(raw = '') {
+  return String(raw || '')
+    .replace(/\s*\([^)]{22,}\)\s*/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function formatFeaturedObjects(items = []) {
+  const unique = [];
+  const seen = new Set();
+  for (const it of items) {
+    const t = cleanShortTitle(it?.title || '');
+    if (!t) continue;
+    const key = t.toLowerCase();
+    if (seen.has(key)) continue;
+    seen.add(key);
+    unique.push(t);
+  }
+  if (unique.length === 0) return '';
+  const shown = unique.slice(0, unique.length === 3 ? 3 : 2);
+  const rest = Math.max(0, unique.length - shown.length);
+  return rest > 0 ? `${shown.join(' · ')} · +${rest} more` : shown.join(' · ');
+}
+
+function renderVitrineImg(item, { highPriority = false, decorative = true, useMat = true } = {}) {
+  const src = esc(getAssetUrl(item.image));
+  const alt = decorative ? '' : esc(item.title || '');
+  const attrs = highPriority
+    ? 'fetchpriority="high" decoding="async"'
+    : 'loading="lazy" decoding="async"';
+  const img = `<img src="${src}" alt="${alt}" ${attrs} />`;
+  return useMat && item.lightBackdrop ? `<div class="sir-archival-mat">${img}</div>` : img;
+}
+
+function renderVenueVitrine(items = [], isFirstCard = false) {
+  const withImg = items.filter((it) => Boolean(it?.image));
+  const shown = withImg.slice(0, 3);
+  if (shown.length === 0) {
+    return `<div class="sir-stage is-empty" aria-hidden="true"><span>Archival collection</span></div>`;
+  }
+  if (shown.length === 1) {
+    return `
+      <div class="sir-stage is-single" aria-hidden="true">
+        <div class="sir-stage-cell">
+          ${renderVitrineImg(shown[0], { highPriority: isFirstCard, decorative: true, useMat: false })}
+        </div>
+      </div>`;
+  }
+  if (shown.length === 2) {
+    return `
+      <div class="sir-stage is-diptych" aria-hidden="true">
+        <div class="sir-stage-cell">
+          ${renderVitrineImg(shown[0], { highPriority: isFirstCard, decorative: true, useMat: false })}
+        </div>
+        <div class="sir-stage-cell">
+          ${renderVitrineImg(shown[1], { highPriority: false, decorative: true, useMat: false })}
+        </div>
+      </div>`;
+  }
+  const extra = Math.max(0, items.length - 3);
+  return `
+    <div class="sir-stage is-triptych" aria-hidden="true">
+      <div class="sir-stage-cell is-lead">
+        ${renderVitrineImg(shown[0], { highPriority: isFirstCard, decorative: true, useMat: false })}
+      </div>
+      <div class="sir-stage-cell">
+        ${renderVitrineImg(shown[1], { highPriority: false, decorative: true, useMat: false })}
+      </div>
+      <div class="sir-stage-cell">
+        ${renderVitrineImg(shown[2], { highPriority: false, decorative: true, useMat: false })}
+        ${extra > 0 ? `<span class="sir-stage-more">+${extra}</span>` : ''}
+      </div>
+    </div>`;
 }
 
 export function buildSeeItRealCatalog({ ks1Only = false, ks2Only = false } = {}) {
@@ -135,6 +230,7 @@ export function buildSeeItRealCatalog({ ks1Only = false, ks2Only = false } = {})
       title: ex.title,
       date: ex.date || '',
       image: ex.image || '',
+      lightBackdrop: Boolean(ex.lightBackdrop),
       unitId: ex.unitId || '',
       unitTitle: ex.unitTitle || getShortUnitTitle(ex.unitId) || '',
       unitTitleShort: getShortUnitTitle(ex.unitId) || ex.unitTitle || '',
@@ -174,6 +270,7 @@ export function buildSeeItRealCatalog({ ks1Only = false, ks2Only = false } = {})
         title: String(m.title || '').replace(/\s*\([^)]{30,}\)\s*$/, ''),
         date: m.date || '',
         image: m.image || '',
+        lightBackdrop: false,
         unitId: primaryUnitId,
         unitTitle: shortUnit,
         unitTitleShort: shortUnit,
@@ -268,6 +365,7 @@ function ensureVenueDialog() {
     document.body.appendChild(dlg);
     dlg.addEventListener('close', () => {
       dlg.returnValue = '';
+      clearVenueUrlParam();
     });
     wireDialogLightDismissFallback(dlg);
   }
@@ -314,7 +412,7 @@ export function openSeeItRealVenueDialog({
     const locationKickerParts = [
       venue.region,
       venue.city && venue.city !== venue.region ? venue.city : '',
-      venue.isFree ? 'Free Entry' : '',
+      venue.isFree ? 'Free Entry' : venue.location.split('·')[1]?.trim() || 'Ticketed Entry',
     ].filter(Boolean);
 
     mount.innerHTML = `
@@ -345,8 +443,7 @@ export function openSeeItRealVenueDialog({
             ${
               !lockedPupil && venue.visitUrl
                 ? `<a href="${esc(venue.visitUrl)}" target="_blank" rel="noopener noreferrer" class="sir-btn">
-                    <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
-                    <span>Plan a Visit</span>
+                    <span>Plan a Visit &#8599;</span>
                   </a>`
                 : ''
             }
@@ -367,38 +464,45 @@ export function openSeeItRealVenueDialog({
       <div class="sir-dlg-body">
         <div class="sir-dlg-inner">
           <p class="sir-dlg-notice">
-            Showing <strong>${filteredItems.length}</strong> HistoryStep ${filteredItems.length === 1 ? 'object' : 'objects'} linked to this venue. Always check the museum’s website before travelling — museums sometimes rest objects for conservation or lend them to other galleries.
+            Showing <strong>${filteredItems.length}</strong> HistoryStep ${filteredItems.length === 1 ? 'object' : 'objects'} linked to this venue. Check the museum’s website before travelling — objects occasionally rest for conservation or go on loan.
           </p>
 
           <div class="sir-obj-grid">
             ${filteredItems
-              .map((it) => {
+              .map((it, idx) => {
                 const clue = String(it.lookCloselyPrompt || it.hook || '').replace(/\s+/g, ' ').trim();
                 const shortClue = (() => {
-                  if (clue.length <= 195) return clue;
-                  const slice = clue.slice(0, 192);
+                  if (clue.length <= 165) return clue;
+                  const slice = clue.slice(0, 162);
                   const lastSpace = slice.lastIndexOf(' ');
-                  const trimmed = (lastSpace > 110 ? slice.slice(0, lastSpace) : slice).replace(/[.,;:\s-]+$/, '');
+                  const trimmed = (lastSpace > 95 ? slice.slice(0, lastSpace) : slice).replace(/[.,;:\s-]+$/, '');
                   return `${trimmed}…`;
                 })();
                 const isGallery = it.sourceType === 'gallery';
                 const btnLabel = isGallery ? 'Open in Gallery' : 'Open Audio Tour';
                 return `
                 <article class="sir-obj-card">
-                  <div class="sir-obj-thumb">
-                    <img src="${esc(getAssetUrl(it.image))}" alt="${esc(it.title)}" loading="lazy" decoding="async" />
+                  <div class="sir-obj-stage" aria-hidden="true">
+                    ${renderVitrineImg(it, { highPriority: idx === 0, decorative: true })}
                   </div>
-                  <div class="sir-obj-info">
-                    <h2 class="sir-obj-title">${esc(it.title)}</h2>
-                    <div class="sir-obj-meta">${esc([it.date, it.unitTitleShort].filter(Boolean).join(' · '))}</div>
+                  <div class="sir-obj-body">
+                    <div class="sir-obj-kicker">
+                      ${it.date ? `<span class="sir-obj-date">${esc(it.date)}</span><span aria-hidden="true">&middot;</span>` : ''}
+                      <span>${esc(it.unitTitleShort)}</span>
+                    </div>
+                    <h2 class="sir-obj-title">
+                      <button
+                        type="button"
+                        class="sir-obj-trigger"
+                        data-sir-open-type="${esc(it.sourceType)}"
+                        data-sir-open-id="${esc(it.id)}"
+                        data-sir-open-unit="${esc(it.unitId || '')}"
+                      >${esc(it.title)}</button>
+                    </h2>
                     ${shortClue ? `<p class="sir-obj-clue">${esc(shortClue)}</p>` : ''}
-                    <button
-                      type="button"
-                      class="sir-obj-btn"
-                      data-sir-open-type="${esc(it.sourceType)}"
-                      data-sir-open-id="${esc(it.id)}"
-                      data-sir-open-unit="${esc(it.unitId || '')}"
-                    >${btnLabel} &rarr;</button>
+                    <div class="sir-obj-foot">
+                      <span class="sir-obj-cta" aria-hidden="true">${btnLabel} &rarr;</span>
+                    </div>
                   </div>
                 </article>`;
               })
@@ -432,21 +536,8 @@ export function openSeeItRealVenueDialog({
             onOpenGalleryPiece(id);
           } else if (typeof window !== 'undefined' && typeof window.openMasterpieceProjector === 'function') {
             window.openMasterpieceProjector(id);
-          } else {
-            import('../masterpiece_studio.js')
-              .then((mod) => {
-                if (typeof mod.openProjectorMode === 'function') {
-                  return mod.openProjectorMode(id);
-                }
-                if (typeof window !== 'undefined' && typeof window.switchView === 'function') {
-                  return window.switchView('masterpiece');
-                }
-              })
-              .catch(() => {
-                if (typeof window !== 'undefined' && typeof window.switchView === 'function') {
-                  window.switchView('masterpiece');
-                }
-              });
+          } else if (typeof window !== 'undefined' && typeof window.switchView === 'function') {
+            window.switchView('masterpiece');
           }
         } else if (typeof onOpenExhibit === 'function') {
           onOpenExhibit(id, unit);
@@ -485,6 +576,7 @@ export function renderSeeItRealSection(
         : 'ALL',
     selectedCity: '',
     highlightedVenueId: initialVenueId && catalog.byVenueId.has(initialVenueId) ? initialVenueId : '',
+    mobileMapOpen: false,
   };
 
   if (filterState.highlightedVenueId) {
@@ -522,6 +614,14 @@ export function renderSeeItRealSection(
     const visibleVenueIds = new Set(visibleVenues.map((v) => v.id));
     const activeCourseLabel =
       filterState.unitId === 'ALL' ? '' : getShortUnitTitle(filterState.unitId) || filterState.unitId;
+    const hasActiveFilter = Boolean(
+      filterState.selectedCity ||
+        filterState.region !== 'All UK' ||
+        filterState.freeOnly ||
+        filterState.unitId !== 'ALL',
+    );
+    const shownObjects = visibleVenues.reduce((sum, v) => sum + v.scopedCount, 0);
+    const shownFreeVenues = visibleVenues.filter((v) => v.isFree).length;
 
     // Build visible map pins based on active free/unit filters (show all regions on map so users can hop!)
     const preRegionVenues = catalog.venues.filter((v) => {
@@ -539,13 +639,19 @@ export function renderSeeItRealSection(
         (filterState.selectedCity && filterState.selectedCity === pin.city) ||
         (pin.isLondon && filterState.region === 'London' && !filterState.selectedCity) ||
         matchingVenues.some((v) => v.id === filterState.highlightedVenueId);
+      const countTotal = matchingVenues.reduce((s, v) => s + v.objectCount, 0);
       const label = pin.isLondon
-        ? `London · ${matchingVenues.length} venues`
-        : `${pin.city} · ${matchingVenues.reduce((s, v) => s + v.objectCount, 0)}`;
+        ? `London · ${matchingVenues.length} museums`
+        : `${pin.city} · ${matchingVenues.length} ${matchingVenues.length === 1 ? 'museum' : 'museums'} (${countTotal})`;
+      const anchorSide = ANCHOR_PIN_SIDE[pin.city] || '';
+      const anchorHtml =
+        anchorSide && !isActive
+          ? `<span class="sir-pin-anchor is-${anchorSide}" aria-hidden="true">${esc(pin.city)}</span>`
+          : '';
       return `
         <button
           type="button"
-          class="sir-map-pin ${pin.isLondon ? 'is-london' : ''} ${hasFree ? 'has-free' : ''} ${isActive ? 'is-active' : ''}"
+          class="sir-map-pin ${pin.isLondon ? 'is-london' : ''} ${hasFree ? 'has-free' : 'is-ticketed'} ${isActive ? 'is-active' : ''}"
           style="left:${pin.xPct}%;top:${pin.yPct}%;"
           data-sir-pin-city="${esc(pin.city)}"
           data-sir-pin-region="${esc(pin.region)}"
@@ -553,98 +659,98 @@ export function renderSeeItRealSection(
           aria-pressed="${isActive ? 'true' : 'false'}"
         >
           <span class="sir-pin-dot" aria-hidden="true">${pin.isLondon ? matchingVenues.length : ''}</span>
-          <span class="sir-pin-label" aria-hidden="true">${esc(label)}</span>
+          ${anchorHtml}
+          <span class="sir-pin-label" aria-hidden="true">${esc(pin.isLondon ? `London · ${matchingVenues.length} museums` : `${pin.city} · ${countTotal} ${countTotal === 1 ? 'object' : 'objects'}`)}</span>
         </button>`;
     }).join('');
 
-    const regionPillsHtml = UK_MUSEUM_REGIONS.map((reg) => {
+    const regionTabsHtml = UK_MUSEUM_REGIONS.map((reg) => {
       const active = filterState.region === reg && !filterState.selectedCity;
-      return `<button type="button" class="sir-pill" data-sir-region="${esc(reg)}" aria-pressed="${active ? 'true' : 'false'}">${esc(reg)}</button>`;
+      return `<button type="button" class="sir-tab" data-sir-region="${esc(reg)}" aria-pressed="${active ? 'true' : 'false'}">${esc(reg)}</button>`;
     }).join('');
 
+    const ledgerSummaryHtml = filterState.selectedCity
+      ? `<strong>${esc(filterState.selectedCity)}</strong> &middot; ${visibleVenues.length} ${visibleVenues.length === 1 ? 'museum' : 'museums'} &middot; ${shownObjects} ${shownObjects === 1 ? 'object' : 'objects'} on display`
+      : filterState.region !== 'All UK'
+        ? `<strong>${esc(filterState.region)}</strong> &middot; ${visibleVenues.length} ${visibleVenues.length === 1 ? 'museum' : 'museums'} &middot; ${shownFreeVenues} free entry &middot; ${shownObjects} objects`
+        : `<strong>${visibleVenues.length} UK museums</strong> &middot; ${shownFreeVenues} free entry &middot; ${shownObjects} objects &amp; paintings`;
+
     const venuesHtml = visibleVenues.length
-      ? `<ul class="sir-venue-list" aria-label="UK museums holding HistoryStep objects">
+      ? `<ul class="sir-venue-list" data-count="${visibleVenues.length}" aria-label="UK museums holding HistoryStep objects">
           ${visibleVenues
-            .map((v) => {
-              const thumbs = v.scopedItems.slice(0, 4);
-              const moreCount = Math.max(0, v.scopedItems.length - thumbs.length);
+            .map((v, idx) => {
               const isHighlighted = v.id === filterState.highlightedVenueId;
+              const featuredStr = formatFeaturedObjects(v.scopedItems);
+              const entryLabel = v.isFree
+                ? 'Free entry'
+                : v.location.split('·')[1]?.trim() || 'Ticketed entry';
               return `
-              <li class="sir-venue-card ${isHighlighted ? 'is-highlighted' : ''}" data-sir-venue-card="${esc(v.id)}">
-                <div class="sir-venue-top">
-                  <div style="min-width:0;">
-                    <h3 class="sir-venue-name">${esc(v.name)}</h3>
-                    <div class="sir-venue-meta">
-                      <span>${esc(v.city || v.region)}</span>
-                      ${v.isFree ? `<span class="sir-free-badge">Free Entry</span>` : `<span>${esc(v.location.split('·')[1]?.trim() || 'Check tickets')}</span>`}
+              <li class="sir-venue-item">
+                <article class="sir-venue-card ${isHighlighted ? 'is-highlighted' : ''}" data-sir-venue-card="${esc(v.id)}">
+                  ${renderVenueVitrine(v.scopedItems, idx === 0)}
+                  <div class="sir-venue-body">
+                    <div class="sir-venue-kicker">
+                      <span class="sir-venue-loc">
+                        <span>${esc(v.city || v.region)}</span>
+                        <span aria-hidden="true">&middot;</span>
+                        <span class="${v.isFree ? 'sir-entry-free' : 'sir-entry-ticket'}">${esc(entryLabel)}</span>
+                      </span>
+                      <span class="sir-venue-count">${v.scopedCount} ${v.scopedCount === 1 ? 'object' : 'objects'}</span>
                     </div>
+
+                    <h3 class="sir-venue-name">
+                      <button type="button" class="sir-card-trigger" data-sir-explore="${esc(v.id)}">${esc(v.name)}</button>
+                    </h3>
+
+                    ${
+                      featuredStr
+                        ? `<p class="sir-venue-highlights"><span class="sir-highlights-label">On display:</span> ${esc(featuredStr)}</p>`
+                        : ''
+                    }
+
+                    ${v.familyTip ? `<p class="sir-venue-tip">${esc(v.familyTip)}</p>` : ''}
                   </div>
-                  <span class="sir-count-badge">${v.scopedCount} ${v.scopedCount === 1 ? 'item' : 'items'}</span>
-                </div>
 
-                ${v.familyTip ? `<p class="sir-venue-tip">${esc(v.familyTip)}</p>` : ''}
-
-                <div class="sir-thumbs" aria-hidden="true">
-                  ${thumbs
-                    .map(
-                      (it) =>
-                        `<div class="sir-thumb-box"><img src="${esc(getAssetUrl(it.image))}" alt="" width="50" height="50" loading="lazy" decoding="async" /></div>`,
-                    )
-                    .join('')}
-                  ${moreCount > 0 ? `<span class="sir-thumb-more">+${moreCount} more</span>` : ''}
-                </div>
-
-                <div class="sir-venue-actions">
-                  <button type="button" class="sir-btn sir-btn-primary" data-sir-explore="${esc(v.id)}">Explore Objects</button>
-                  ${
-                    v.scopedTrailItems.length > 0
-                      ? `<button type="button" class="sir-btn" data-sir-trail="${esc(v.id)}">
-                          <i class="fa-solid fa-print" aria-hidden="true"></i>
-                          <span>Spotter Trail</span>
-                        </button>`
-                      : ''
-                  }
-                  ${
-                    !lockedPupil && v.visitUrl
-                      ? `<a href="${esc(v.visitUrl)}" target="_blank" rel="noopener noreferrer" class="sir-btn">
-                          <span>Plan a Visit &#8599;</span>
-                        </a>`
-                      : ''
-                  }
-                </div>
+                  <footer class="sir-venue-footer">
+                    <span class="sir-explore-hint" aria-hidden="true">Explore objects &rarr;</span>
+                    <div class="sir-venue-utils">
+                      ${
+                        v.scopedTrailItems.length > 0
+                          ? `<button type="button" class="sir-util-link" data-sir-trail="${esc(v.id)}" aria-label="Print A4 Spotter Trail for ${esc(v.name)}">
+                              <i class="fa-solid fa-print" aria-hidden="true"></i>
+                              <span>Spotter Trail</span>
+                            </button>`
+                          : ''
+                      }
+                      ${
+                        !lockedPupil && v.visitUrl
+                          ? `<a href="${esc(v.visitUrl)}" target="_blank" rel="noopener noreferrer" class="sir-util-link" aria-label="Plan a visit to ${esc(v.name)}">
+                              <span>Visit &#8599;</span>
+                            </a>`
+                          : ''
+                      }
+                    </div>
+                  </footer>
+                </article>
               </li>`;
             })
             .join('')}
         </ul>`
       : `<div class="sir-empty">
           No UK museums match that filter combination yet.
-          <button type="button" class="sir-btn" id="sir-clear-filters" style="margin-left:8px;">Show All UK Venues</button>
+          <button type="button" class="sir-text-action" id="sir-clear-filters" style="margin-left:10px;">Show all UK museums</button>
         </div>`;
 
     container.innerHTML = `
       <div class="sir-wrap" id="hh-see-it-real-root">
-        <div class="sir-hero-strip">
-          <div>
-            <div class="sir-hero-kicker">See It In Real Life &bull; UK Museums</div>
-            <h2 class="sir-hero-title">Visit the real museums behind your lessons</h2>
-            <p class="sir-hero-sub">
-              Pick a museum near you to explore every HistoryStep object and painting held there — then print a 1-page A4 Spotter Trail for a free weekend visit or school trip.
-            </p>
+        <div class="sir-toolbar" aria-label="Filter UK museums">
+          <div class="sir-region-tabs" role="group" aria-label="Filter by UK region">
+            ${regionTabsHtml}
           </div>
-          <div class="sir-stat-row" aria-label="UK museum totals">
-            <span class="sir-stat-pill">${catalog.totalVenues} UK Venues</span>
-            <span class="sir-stat-pill is-free">${catalog.totalFreeVenues} Free Entry</span>
-            <span class="sir-stat-pill">${catalog.totalObjects} Real Objects &amp; Paintings</span>
-          </div>
-        </div>
-
-        <div class="sir-filters" aria-label="Filter UK museums">
-          <div class="sir-region-pills" role="group" aria-label="Filter by UK region">
-            ${regionPillsHtml}
-          </div>
-          <div class="sir-filter-right">
-            <button type="button" class="sir-pill is-free-toggle" id="sir-free-toggle" aria-pressed="${filterState.freeOnly ? 'true' : 'false'}">
-              Free Entry Only (${catalog.totalFreeVenues})
+          <div class="sir-toolbar-controls">
+            <button type="button" class="sir-free-toggle" id="sir-free-toggle" aria-pressed="${filterState.freeOnly ? 'true' : 'false'}">
+              <span class="sir-free-dot" aria-hidden="true"></span>
+              <span>Free entry (${catalog.totalFreeVenues})</span>
             </button>
             <select id="sir-course-select" class="sir-select" aria-label="Filter UK museums by course">
               <option value="ALL" ${filterState.unitId === 'ALL' ? 'selected' : ''}>All Courses (${catalog.unitsList.length})</option>
@@ -655,28 +761,71 @@ export function renderSeeItRealSection(
           </div>
         </div>
 
-        <div class="sir-layout">
-          <aside class="sir-map-card" aria-label="Interactive UK museum map">
-            <div class="sir-map-head">
-              <h3 class="sir-map-title">UK Museum Map</h3>
-              <span class="sir-map-hint">${visibleVenues.length} shown</span>
-            </div>
-            <div class="sir-map-stage">
-              <svg class="sir-map-svg" viewBox="${UK_MAP_VIEWBOX}" aria-hidden="true" focusable="false">
-                <path class="sir-map-context" d="${UK_MAP_CONTEXT_PATH}" />
-                <path class="sir-map-uk" d="${UK_MAP_UK_PATH}" />
-              </svg>
-              ${pinsHtml}
-            </div>
-            <div class="sir-map-legend">
-              <span class="sir-legend-item"><span class="sir-legend-swatch is-free"></span> Free entry</span>
-              <span class="sir-legend-item"><span class="sir-legend-swatch"></span> Ticketed / historic site</span>
-            </div>
+        <div class="sir-ledger" aria-live="polite">
+          <div class="sir-ledger-left">
+            <span class="sir-ledger-summary">${ledgerSummaryHtml}</span>
             ${
-              filterState.selectedCity || filterState.region !== 'All UK' || filterState.freeOnly || filterState.unitId !== 'ALL'
-                ? `<button type="button" class="sir-btn sir-map-reset" id="sir-map-reset">Reset Filters &amp; Show All UK</button>`
+              hasActiveFilter
+                ? `<button type="button" class="sir-text-action" id="sir-ledger-reset">Reset filters</button>`
                 : ''
             }
+          </div>
+          <button type="button" class="sir-text-action sir-local-trigger" id="sir-ledger-local-btn">
+            <i class="fa-solid fa-print" aria-hidden="true"></i>
+            <span>Blank local museum sheet (A4)</span>
+          </button>
+        </div>
+
+        <div class="sir-layout">
+          <aside class="sir-map-card ${filterState.mobileMapOpen ? 'is-mobile-open' : ''}" aria-label="Interactive UK museum atlas">
+            <div class="sir-map-head">
+              <div class="sir-map-head-left">
+                <h2 class="sir-map-title">UK Museum Atlas</h2>
+                <span class="sir-map-hint">${visibleVenues.length} shown</span>
+              </div>
+              <button type="button" class="sir-map-toggle-btn" id="sir-map-toggle" aria-expanded="${filterState.mobileMapOpen ? 'true' : 'false'}" aria-controls="sir-map-collapsible">
+                <span>${filterState.mobileMapOpen ? 'Hide map' : 'Explore map'}</span>
+                <span aria-hidden="true">${filterState.mobileMapOpen ? '&#9652;' : '&#9662;'}</span>
+              </button>
+            </div>
+            <div class="sir-map-collapsible" id="sir-map-collapsible">
+              <div class="sir-map-stage">
+                <svg class="sir-map-svg" viewBox="${UK_MAP_VIEWBOX}" aria-hidden="true" focusable="false">
+                  <g class="sir-map-graticule">
+                    <line x1="0" y1="80" x2="360" y2="80" />
+                    <line x1="0" y1="160" x2="360" y2="160" />
+                    <line x1="0" y1="240" x2="360" y2="240" />
+                    <line x1="0" y1="320" x2="360" y2="320" />
+                    <line x1="0" y1="400" x2="360" y2="400" />
+                    <line x1="72" y1="0" x2="72" y2="440" />
+                    <line x1="144" y1="0" x2="144" y2="440" />
+                    <line x1="216" y1="0" x2="216" y2="440" />
+                    <line x1="288" y1="0" x2="288" y2="440" />
+                  </g>
+                  <g class="sir-map-compass" transform="translate(28, 30)">
+                    <line x1="0" y1="-11" x2="0" y2="11" />
+                    <line x1="-7" y1="0" x2="7" y2="0" />
+                    <polygon points="0,-13 -2.6,-6 2.6,-6" />
+                    <text x="0" y="-16" text-anchor="middle">N</text>
+                  </g>
+                  <text class="sir-map-sea" x="294" y="142" text-anchor="middle">North Sea</text>
+                  <text class="sir-map-sea" x="134" y="330" text-anchor="middle">Irish Sea</text>
+                  <text class="sir-map-sea" x="228" y="410" text-anchor="middle">English Channel</text>
+                  <path class="sir-map-context" d="${UK_MAP_CONTEXT_PATH}" />
+                  <path class="sir-map-uk" d="${UK_MAP_UK_PATH}" />
+                </svg>
+                ${pinsHtml}
+              </div>
+              <div class="sir-map-legend">
+                <span class="sir-legend-item"><span class="sir-legend-swatch is-free"></span> Free entry</span>
+                <span class="sir-legend-item"><span class="sir-legend-swatch is-ticket"></span> Ticketed / historic site</span>
+              </div>
+              ${
+                hasActiveFilter
+                  ? `<button type="button" class="sir-btn sir-map-reset" id="sir-map-reset">Show All UK Museums</button>`
+                  : ''
+              }
+            </div>
           </aside>
 
           <div class="sir-venues-col">
@@ -684,20 +833,21 @@ export function renderSeeItRealSection(
 
             <div class="sir-local-card" aria-label="Local museum detective trail">
               <div class="sir-local-copy">
-                <h3 class="sir-local-title">Not near these museums? Check your local town museum!</h3>
+                <div class="sir-local-kicker">Any Town Museum in Britain</div>
+                <h3 class="sir-local-title">Visiting a local county or town museum instead?</h3>
                 <p class="sir-local-desc">
-                  Nearly every county town in Britain holds real Roman finds, Tudor pots, Victorian tools, or local wartime objects — print our blank Detective Sheet and bring it anywhere.
+                  Nearly every county town holds real Roman finds, Tudor ceramics, Victorian tools, or wartime records — print our blank Detective Sheet and bring it anywhere.
                 </p>
               </div>
               <div class="sir-local-actions">
                 <button type="button" class="sir-btn sir-btn-primary" id="sir-local-trail-btn">
                   <i class="fa-solid fa-print" aria-hidden="true"></i>
-                  <span>Print Local Museum Sheet (A4)</span>
+                  <span>Print Local Sheet (A4)</span>
                 </button>
                 ${
                   !lockedPupil
                     ? `<a href="https://finds.org.uk/" target="_blank" rel="noopener noreferrer" class="sir-btn">
-                        <span>Local Finds (PAS) &#8599;</span>
+                        <span>Portable Antiquities &#8599;</span>
                       </a>`
                     : ''
                 }
@@ -708,42 +858,45 @@ export function renderSeeItRealSection(
       </div>
     `;
 
+    const resetAllFilters = () => {
+      filterState.region = 'All UK';
+      filterState.freeOnly = false;
+      filterState.unitId = 'ALL';
+      filterState.selectedCity = '';
+      filterState.highlightedVenueId = '';
+      clearVenueUrlParam();
+      render();
+    };
+
     // Wire events
     container.querySelectorAll('[data-sir-region]').forEach((btn) => {
       btn.addEventListener('click', () => {
         filterState.region = btn.getAttribute('data-sir-region') || 'All UK';
         filterState.selectedCity = '';
         filterState.highlightedVenueId = '';
+        clearVenueUrlParam();
         render();
       });
     });
 
     container.querySelector('#sir-free-toggle')?.addEventListener('click', () => {
       filterState.freeOnly = !filterState.freeOnly;
+      clearVenueUrlParam();
       render();
     });
 
     container.querySelector('#sir-course-select')?.addEventListener('change', (e) => {
       filterState.unitId = e.target.value || 'ALL';
       filterState.selectedCity = '';
+      clearVenueUrlParam();
       render();
     });
 
-    container.querySelector('#sir-map-reset')?.addEventListener('click', () => {
-      filterState.region = 'All UK';
-      filterState.freeOnly = false;
-      filterState.unitId = 'ALL';
-      filterState.selectedCity = '';
-      filterState.highlightedVenueId = '';
-      render();
-    });
-
-    container.querySelector('#sir-clear-filters')?.addEventListener('click', () => {
-      filterState.region = 'All UK';
-      filterState.freeOnly = false;
-      filterState.unitId = 'ALL';
-      filterState.selectedCity = '';
-      filterState.highlightedVenueId = '';
+    container.querySelector('#sir-map-reset')?.addEventListener('click', resetAllFilters);
+    container.querySelector('#sir-ledger-reset')?.addEventListener('click', resetAllFilters);
+    container.querySelector('#sir-clear-filters')?.addEventListener('click', resetAllFilters);
+    container.querySelector('#sir-map-toggle')?.addEventListener('click', () => {
+      filterState.mobileMapOpen = !filterState.mobileMapOpen;
       render();
     });
 
@@ -755,6 +908,7 @@ export function renderSeeItRealSection(
         const matching = matchingPin
           ? matchingPin.venueIds.map((vid) => preRegionById.get(vid)).filter(Boolean)
           : [];
+        clearVenueUrlParam();
         if (city === 'London') {
           filterState.region = 'London';
           filterState.selectedCity = '';
@@ -776,7 +930,11 @@ export function renderSeeItRealSection(
             onOpenExhibit,
             onOpenGalleryPiece,
           });
-        } else if (visibleVenueIds.has(filterState.highlightedVenueId)) {
+        } else if (
+          typeof window !== 'undefined' &&
+          window.innerWidth <= 1020 &&
+          visibleVenueIds.has(filterState.highlightedVenueId)
+        ) {
           container
             .querySelector(`[data-sir-venue-card="${filterState.highlightedVenueId}"]`)
             ?.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
@@ -812,9 +970,9 @@ export function renderSeeItRealSection(
       });
     });
 
-    container.querySelector('#sir-local-trail-btn')?.addEventListener('click', () => {
-      openPrintableSpotterTrail({ isBlankLocal: true });
-    });
+    const openBlankLocal = () => openPrintableSpotterTrail({ isBlankLocal: true });
+    container.querySelector('#sir-local-trail-btn')?.addEventListener('click', openBlankLocal);
+    container.querySelector('#sir-ledger-local-btn')?.addEventListener('click', openBlankLocal);
   };
 
   render();

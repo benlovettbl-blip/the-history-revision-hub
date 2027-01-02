@@ -8,6 +8,11 @@
   max-width: none;
 }
 
+body:has(#hh-museum-v2-root) .app-body {
+  padding-inline: 0;
+  padding-top: 0;
+}
+
 .mv2-page {
   --mv2-bg: #060911;
   --mv2-elevated: #0c1220;

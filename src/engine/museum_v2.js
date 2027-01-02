@@ -1410,9 +1410,13 @@ export function renderMuseumV2View(unitId = 'ALL', options = {}) {
         : ks2Only
           ? `${unitCol.keyStage} · ${unitCol.era} · Inspect all ${unitCol.exhibits.length} objects in this topic, or explore all ${scopedUnits.length} Key Stage 2 museums.`
           : `${unitCol.keyStage} · ${unitCol.era} · Inspect all ${unitCol.exhibits.length} objects in this unit, or step out into the full cross-century museum.`
-    : ks2Only
-      ? `Key Stage 2 Museum Objects across all ${scopedUnits.length} Primary topics—guided audio tours, object stories, and direct links to every lesson.`
-      : 'Museum objects and primary documentary plates—guided audio tours, tailored object stories, and direct links to every lesson.';
+    : state.view === 'uk'
+      ? ks2Only
+        ? 'Visit the real UK museums holding objects from your Primary topics — browse by region and print a free 1-page Spotter Trail.'
+        : 'Visit the real UK museums holding the objects and paintings from your lessons — explore by region and print a 1-page A4 Spotter Trail.'
+      : ks2Only
+        ? `Key Stage 2 Museum Objects across all ${scopedUnits.length} Primary topics—guided audio tours, object stories, and direct links to every lesson.`
+        : 'Museum objects and primary documentary plates—guided audio tours, tailored object stories, and direct links to every lesson.';
 
   mainContent.innerHTML = `
     <section class="mv2-page" id="hh-museum-v2-root" aria-label="The Material Archive">
@@ -1444,9 +1448,11 @@ export function renderMuseumV2View(unitId = 'ALL', options = {}) {
 
         ${
           unitCol
-            ? `<div style="height:14px;"></div>${state.view !== 'uk' ? unitUkBannerHtml : ''}`
+            ? state.view === 'uk'
+              ? ''
+              : `<div style="height:14px;"></div>${unitUkBannerHtml}`
             : state.view === 'uk'
-              ? `<div style="height:18px;"></div>`
+              ? ''
               : `
           <section class="mv2-filters" aria-label="Filter museum exhibits">
             <div class="mv2-wing-pills" role="group" aria-label="Filter by Wing">
