@@ -359,9 +359,10 @@ function ensureVenueDialog() {
     dlg = document.createElement('dialog');
     dlg.id = 'hh-see-it-real-dialog';
     dlg.className = 'sir-dialog';
+    dlg.tabIndex = -1;
     dlg.setAttribute('closedby', 'any');
     dlg.setAttribute('aria-labelledby', 'sir-dlg-title');
-    dlg.innerHTML = `<div id="sir-dlg-mount"></div>`;
+    dlg.innerHTML = `<div id="sir-dlg-mount" class="sir-dlg-mount"></div>`;
     document.body.appendChild(dlg);
     dlg.addEventListener('close', () => {
       dlg.returnValue = '';
@@ -523,6 +524,7 @@ export function openSeeItRealVenueDialog({
     mount.querySelector('#sir-dlg-course-select')?.addEventListener('change', (e) => {
       activeCourse = e.target.value || 'ALL';
       renderInner();
+      dlg.scrollTop = 0;
     });
 
     mount.querySelectorAll('[data-sir-open-id]').forEach((btn) => {
@@ -550,6 +552,7 @@ export function openSeeItRealVenueDialog({
 
   renderInner();
   if (!dlg.open) dlg.showModal();
+  dlg.scrollTop = 0;
 }
 
 export function renderSeeItRealSection(
