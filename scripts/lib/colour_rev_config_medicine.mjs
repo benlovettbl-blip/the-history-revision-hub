@@ -3140,7 +3140,7 @@ section.page[data-page="122"] .wm-call p { font-size: 10.25px; line-height: 1.39
         ['2 · Speak Aloud', 'speech', 'Why Nobody Tested Galen', 'Cover the page and explain aloud in 45 seconds why **religion, stars & copying** kept medieval beliefs unchanged.', '**Include:** 1345 alignment'],
         ['3 · Judge', 'scale', 'Faith: Help or Block?', 'Write 2 sentences judging whether **medieval religion** helped sick people cope or blocked new medical ideas more.', '**Check:** Shrines vs censorship'],
       ],
-      imgs: [{ src: 'images/zodiac_man.jpg', cap: '**Zodiac Man (c.1488):** Doctors checked star signs linked to body parts before bleeding' }],
+      imgs: [{ src: 'images/zodiac_man.jpg', cropBox: [0, 0.014, 0.978, 0.954], cap: '**Zodiac Man (c.1488):** Doctors checked star signs linked to body parts before bleeding' }],
     },
     {
       id: 'lesson_1_2', ktNum: 1, ktCode: 'KT 1.2', dates: 'c1250–c1500',

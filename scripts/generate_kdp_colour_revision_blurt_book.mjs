@@ -487,7 +487,7 @@ async function loadImageUri(
 ) {
   const clean = registerAsset(relPath, pageNo, role, { cropped: cropped || Boolean(cropBox) || Boolean(crop) });
   const cropKey = cropBox ? `box_${cropBox.join('_')}` : (crop || 'attention');
-  const cacheKey = `${clean}::${maxWidth}x${maxHeight}::d${density}::${isPortrait ? `p_${cropKey}` : 'n'}`;
+  const cacheKey = `${clean}::${maxWidth}x${maxHeight}::d${density}::${isPortrait ? `p_${cropKey}` : (cropBox ? `n_${cropKey}` : 'n')}`;
   if (imgUriCache.has(cacheKey)) {
     return { uri: imgUriCache.get(cacheKey), ratio: imgRatioCache.get(cacheKey) };
   }
@@ -918,10 +918,23 @@ body.theme-c .vr-page .vr-sec:nth-of-type(1) li::before { color: #64748B; }
 body.theme-c .vr-page .vr-sec:nth-of-type(2) li::before { color: var(--c); }
 body.theme-c .vr-page .vr-sec:nth-of-type(3) li::before { color: #14233C; }
 
-body.theme-c .vr-page .vr-fig { background: #F8FAFC; border-radius: 7px; padding: 7px; }
-body.theme-c .vr-page .vr-fig img.hero-wide { border-radius: 4px; max-height: calc(188px * var(--rs)); width: auto; max-width: 100%; display: block; margin: 0 auto; }
-body.theme-c .vr-page .vr-fig img.hero-tall { border-radius: 4px; max-height: calc(194px * var(--rs)); width: auto; max-width: 100%; display: block; margin: 0 auto; }
-body.theme-c .vr-page .vr-fig figcaption { border-bottom: none; padding: 4px 1px 1px; font-size: calc(8.7px * var(--rs)); }
+body.theme-c .vr-page .vr-fig { background: #F8FAFC; border: 1px solid #CBD5E1; border-radius: 7px; padding: 7px; }
+body.theme-c .vr-page .vr-fig img.hero-wide { border-radius: 4px; max-height: calc(182px * var(--rs)); width: auto; max-width: 100%; height: auto; display: block; margin: 0 auto; }
+body.theme-c .vr-page .vr-fig img.hero-tall { border-radius: 4px; max-height: calc(194px * var(--rs)); width: auto; max-width: 100%; height: auto; display: block; margin: 0 auto; }
+body.theme-c .vr-page .vr-fig figcaption { border-top: 1px solid #E2E8F0; border-bottom: none; margin-top: 5px; padding: 5px 1px 0; font-size: calc(8.7px * var(--rs)); }
+body.theme-c .vr-page .vr-fig:not(.is-split) figcaption.has-qr { align-items: start; gap: 9px; }
+body.theme-c .vr-page .vr-fig .src-qr { background: #FFFFFF; border: 1px solid #CBD5E1; border-radius: 5px; padding: 2px 2px 1px; }
+body.theme-c .vr-page .vr-fig .src-qr svg { width: 49px; height: 49px; margin: 0 auto 1px; }
+/* Option C: Side-by-side Museum Plate for portrait & voiced square heroes */
+body.theme-c .vr-page .vr-fig.is-split { display: grid; grid-template-columns: minmax(0, 1.58fr) minmax(88px, 1fr); gap: 9px; align-items: stretch; }
+body.theme-c .vr-page .vr-fig.is-split .im-box { display: flex; align-items: center; justify-content: center; min-width: 0; }
+body.theme-c .vr-page .vr-fig.is-split img.hero-tall,
+body.theme-c .vr-page .vr-fig.is-split img.hero-wide { border-radius: 4px; max-height: calc(230px * var(--rs)); width: auto; max-width: 100%; height: auto; display: block; margin: 0 auto; }
+body.theme-c .vr-page .vr-fig.is-split figcaption,
+body.theme-c .vr-page .vr-fig.is-split figcaption.has-qr { border-top: none; border-bottom: none; border-left: 1px solid #E2E8F0; margin-top: 0; padding: 1px 0 1px 9px; display: flex; flex-direction: column; justify-content: space-between; align-items: stretch; gap: 7px; font-size: calc(8.6px * min(var(--rs), 1.12)); line-height: 1.34; }
+body.theme-c .vr-page .vr-fig.is-split figcaption:not(.has-qr) { justify-content: center; }
+body.theme-c .vr-page .vr-fig.is-split .src-qr { margin-top: auto; width: 100%; padding: 5px 4px 3px; }
+body.theme-c .vr-page .vr-fig.is-split .src-qr svg { width: 56px; height: 56px; margin: 0 auto 2px; }
 
 /* 3-Stat Top-Ruled Mini-Tiles */
 body.theme-c .vr-page .vr-stats {
@@ -3300,10 +3313,11 @@ async function renderVisualTopicPage(t, pgNo, opts = {}) {
     </figure>`;
   } else {
     const hero = t.imgs[0];
-    const { uri, ratio } = await loadImageUri(hero.src, { maxWidth: 1000, maxHeight: 1100, pageNo: pgNo, role: `${t.ktCode} Hero Visual` });
+    const { uri, ratio } = await loadImageUri(hero.src, { maxWidth: 1000, maxHeight: 1100, pageNo: pgNo, role: `${t.ktCode} Hero Visual`, cropBox: hero.cropBox || null });
     const isTall = ratio > 1.05;
     const heroQr = await makeSourceQrHtml(hero.src, { topicId: t.id, idSuffix: `hero-${t.id}`, label: 'AUDIO' });
-    heroHtml = `<figure class="vr-fig">
+    const isSplit = Boolean(heroQr) ? ratio >= 0.95 : ratio >= 1.15;
+    heroHtml = `<figure class="vr-fig${isSplit ? ' is-split' : ''}">
       <div class="im-box"><img class="${isTall ? 'hero-tall' : 'hero-wide'}" src="${uri}" alt="${esc(stripTags(hero.cap))}"></div>
       <figcaption${heroQr ? ' class="has-qr"' : ''}><div>${md(hero.cap)}</div>${heroQr}</figcaption>
     </figure>`;
@@ -5766,7 +5780,7 @@ async function main() {
             R.style.gap = `${rGap.toFixed(1)}px`;
             const padBoost = Math.min(6, Math.floor((bestC.sR - 38) / 13));
             if (padBoost > 0) {
-              R.querySelectorAll('.vr-stat, .vb-sig.v5d-sig, .vb-figs.v5d-figs').forEach((el) => {
+              R.querySelectorAll('.vr-fig.is-split, .vr-stat, .vb-sig.v5d-sig, .vb-figs.v5d-figs').forEach((el) => {
                 const cs = getComputedStyle(el);
                 el.style.paddingTop = `${parseFloat(cs.paddingTop) + padBoost}px`;
                 el.style.paddingBottom = `${parseFloat(cs.paddingBottom) + padBoost}px`;
