@@ -154,7 +154,7 @@ function renderRevisionStudio(esc, cards, accentHex = '#14233C') {
   <div class="v5c-studio st-mode-b" style="--c:${accentHex};margin-bottom:4px;">
     <div class="st-hdr">
       <span class="st-hdr-l">Active Revision Studio &middot; Try on Scrap Paper</span>
-      <span class="st-hdr-r">Keep Part 1 clean &middot; Write in Part 2 (pp. 38–61)</span>
+      <span class="st-hdr-r">Keep Part 1 clean &middot; Write in Part 2 (pp. 40–63)</span>
     </div>
     <div class="st-grid">
       ${cards.map(([tag, title, body, cue], i) => `
@@ -1296,13 +1296,13 @@ async function renderColdWarExamPages({ esc, runningChrome, P, CFG, L, PAPER_PRE
 export const COLD_WAR_COLOUR_CONFIG = {
   unitId: 'gcse_cold_war',
   slug: 'gcse-cold-war-1941-1991',
-  editionId: 'HS-CRB-CW-COLOUR-86P-V7',
-  versionLabel: 'v7',
+  editionId: 'HS-CRB-CW-COLOUR-90P-V8',
+  versionLabel: 'v8',
   designTheme: 'C',
   interiorBleed: true,
   fileBase: 'HistoryStep-Cold-War-Colour-Active-Recall-KDP',
-  uploadSheetFile: 'KDP_UPLOAD_SHEET_COLD_WAR_COLOUR_86P_V7.md',
-  pageCount: 86,
+  uploadSheetFile: 'KDP_UPLOAD_SHEET_COLD_WAR_COLOUR_90P_V8.md',
+  pageCount: 90,
   examPageCount: 8,
   paperType: 'p2p',
   expectedQuizQs: 80,
@@ -1335,7 +1335,7 @@ export const COLD_WAR_COLOUR_CONFIG = {
     ['3. Master', '80 Qs + 5 Colour Models'],
   ],
   coverFootBold: 'Revise · Recall · Master Paper 2P',
-  coverFootSub: '86 Full-Colour Pages · Active Recall & Grade 8–9 Models · Paper 2 (1HI0/P4)',
+  coverFootSub: '90 Full-Colour Pages · Active Recall & Grade 8–9 Models · Paper 2 (1HI0/P4)',
   coverEras: [
     ['1941–1958', 'Origins & Berlin Blockade'],
     ['1958–1970', 'Wall, Cuba & Prague'],
@@ -1421,17 +1421,17 @@ export const COLD_WAR_COLOUR_CONFIG = {
   p5BarLeft: '<b>PAPER 2P (2026+):</b> 55 mins &middot; 32 marks &middot; 20% GCSE &middot; <b style="color:#fff;">Zero Sources &middot; Zero SPaG</b>',
   p5BarRight: 'Q1a/b (4+4 marks) &middot; Q2 Narrative (8 marks) &middot; Q3 Importance (2&times;8 marks)',
   quizScoreboard: [
-    ['Key Topic 1 (pp. 62–63)', 'var(--kt1)'],
-    ['Key Topic 2 (pp. 64–65)', 'var(--kt2)'],
-    ['Key Topic 3 (pp. 66–67)', 'var(--kt3)'],
-    ['Mixed Round (pp. 68–69)', 'var(--navy)'],
+    ['Key Topic 1 (pp. 66–67)', 'var(--kt1)'],
+    ['Key Topic 2 (pp. 68–69)', 'var(--kt2)'],
+    ['Key Topic 3 (pp. 70–71)', 'var(--kt3)'],
+    ['Mixed Round (pp. 72–73)', 'var(--navy)'],
   ],
   specChecklist: {
     totalPts: 26,
     boardLine: 'Aligned Nominatively to Edexcel 1HI0/P4 (2026+)',
     subtitle: 'Circle R (re-read), A (practise), or G (exam-ready) — every point links directly to Part 1 and its Part 2 Recall spread (R).',
     startHereHtml: '<b>Start Here:</b> Master Timeline (<b>p.&nbsp;4</b>) &middot; Big Picture &amp; Quiz Scoreboard (<b>p.&nbsp;5</b>) &middot; 1917–41 Ideology &amp; Roots (<b>p.&nbsp;6</b>).',
-    mapBarRight: 'Maps: pp. 8, 10, 12, 17, 19, 23, 27, 31 &middot; Deep Dives &amp; Focus: pp. 13, 15, 20, 25, 29 &middot; Reference: pp. 32–37 &middot; Recall: pp. 38–61 &middot; Quiz: pp. 62–71 &middot; Mock &amp; Models: pp.&nbsp;72–79 &middot; Timeline: pp.&nbsp;80–83 &middot; Back: pp.&nbsp;84–86',
+    mapBarRight: 'Maps: pp. 8, 10, 12, 17, 19, 23, 27, 31 &middot; Deep Dives &amp; Focus: pp. 13, 15, 20, 25, 29 &middot; Reference: pp. 32–37 &middot; Recall: pp. 40–63 &middot; Quiz: pp. 66–75 &middot; Mock &amp; Models: pp.&nbsp;76–83 &middot; Timeline: pp.&nbsp;84–87 &middot; Back: pp.&nbsp;88–90',
     groups: [
       {
         ktNum: 1,
@@ -1533,7 +1533,7 @@ export const COLD_WAR_COLOUR_CONFIG = {
   backCoverSpec: 'FOR EDEXCEL GCSE (9–1) HISTORY · 1941–1991',
   backCoverHook: 'Revise visually. Recall from memory. Lock in every fact.',
   backCoverSub:
-    'A clear, structured 86-page full-colour revision guide covering Superpower Relations (1941–91) so every crisis is easy to understand, recall from memory, and master with colour-annotated Grade 8–9 exam models.',
+    'A clear, structured 90-page full-colour revision guide covering Superpower Relations (1941–91) so every crisis is easy to understand, recall from memory, and master with colour-annotated Grade 8–9 exam models.',
   backCoverDisclaimer:
     'Independent publication by HistoryStep. Not endorsed by, sponsored by, or affiliated with Pearson Education Ltd or Edexcel. Cover: INF Treaty signing, White House (8 Dec 1987), U.S. National Archives NAID 198588.',
   backCoverBenefits: [
@@ -1545,14 +1545,14 @@ export const COLD_WAR_COLOUR_CONFIG = {
   backCoverSeriesText: 'More Full-Colour GCSE Visual Revision & Active Recall Guides (Medicine · Middle East · Weimar · Elizabeth)',
   companionMockTitle: 'HistoryStep Full-Colour GCSE Visual Revision & Active Recall Series',
   companionMockNote:
-    'Scan the free QR code on p. 85 — or visit historystep.co.uk/?unit=gcse_cold_war — for timed Paper 2P practice, extra unseen mocks, and browser-private Grade 8–9 model feedback with zero logins.',
+    'Scan the free QR code on p. 89 — or visit historystep.co.uk/?unit=gcse_cold_war — for timed Paper 2P practice, extra unseen mocks, and browser-private Grade 8–9 model feedback with zero logins.',
   amazonDescriptionHtml: `<p><b>Stop passive highlighting &mdash; turn every 10-minute revision session into active exam recall.</b></p>
 <p><b>All-in-One Value:</b> Replaces a separate revision guide, write-in active recall workbook, mock exam paper, and audio app in one book &mdash; no need to buy two or three separate guides.</p>
-<p>Designed in one calm, structured study flow inside an <b>86-page full-colour 8.5 &times; 11 in paperback</b>, this HistoryStep guide pairs clear visual notes with <b>8 giant full-page historical atlas maps</b>, <b>12 facing Active Recall spreads</b>, <b>80 quick-fire retrieval questions</b> with a compact 2-page Answer Key, a <b>complete Paper 2P Mock Exam Paper plus 5 colour-annotated Grade 8&ndash;9 model answers &amp; Upgrade Clinic</b>, and a <b>4-page Fillable Visual Knowledge Organiser Timeline</b>.</p>
+<p>Designed in one calm, structured study flow inside a <b>90-page full-colour 8.5 &times; 11 in paperback</b>, this HistoryStep guide pairs clear visual notes with <b>8 giant full-page historical atlas maps</b>, <b>12 facing Active Recall spreads</b>, <b>80 quick-fire retrieval questions</b> with a compact 2-page Answer Key, a <b>complete Paper 2P Mock Exam Paper plus 5 colour-annotated Grade 8&ndash;9 model answers &amp; Upgrade Clinic</b>, and a <b>4-page Fillable Visual Knowledge Organiser Timeline</b>.</p>
 <ul>
   <li><b>Full-Colour Visual Notes, 8 Giant Atlas Maps &amp; 5 Crisis Deep Dives (pp. 6&ndash;37):</b> Clear 1917&ndash;41 roots (p. 6), <b>12 structured topic pages</b> with genuine archival photographs, <b>8 giant full-page historical atlas maps placed right beside their notes</b>, 5 Crisis Deep Dives, Treaties, Leaders Matrix, 1989&ndash;91 Domino Collapse, Trap Buster &amp; 16 colour portraits.</li>
-  <li><b>12 Facing Active Recall Spreads + 5-Minute Parent Check (pp. 38&ndash;61):</b> Every left-hand <b>1-Min Recall Key</b> sits directly opposite a spacious right-hand <b>8.5&nbsp;mm write-in Recall Sheet</b>. Parents with zero History background can hold the left key while their teenager recalls aloud, then green-pen gaps immediately.</li>
-  <li><b>Built-In Paper 2P Mock Exam, 5 Colour-Annotated Models &amp; 80-Q Quiz (pp. 62&ndash;83):</b> 80 quick-fire questions with a bolded 2-page Answer Key (pp. 62&ndash;71), a Paper 2P Quick-Map &amp; full Mock Exam Paper (pp. 72&ndash;73), <b>5 colour-annotated Grade 8&ndash;9 model answers (Q1a+b, Q2 &amp; all three Q3 options) + Grade 5 &rarr; Grade 9 Upgrade Clinic</b> (pp. 74&ndash;79), and a <b>4-page Fillable Visual Timeline &amp; 55-Minute Exam Clock</b> (pp. 80&ndash;83).</li>
+  <li><b>12 Facing Active Recall Spreads + 5-Minute Parent Check (pp. 40&ndash;63):</b> Every left-hand <b>1-Min Recall Key</b> sits directly opposite a spacious right-hand <b>8.5&nbsp;mm write-in Recall Sheet</b>. Parents with zero History background can hold the left key while their teenager recalls aloud, then green-pen gaps immediately.</li>
+  <li><b>Built-In Paper 2P Mock Exam, 5 Colour-Annotated Models &amp; 80-Q Quiz (pp. 66&ndash;87):</b> 80 quick-fire questions with a bolded 2-page Answer Key (pp. 66&ndash;75), a Paper 2P Quick-Map &amp; full Mock Exam Paper (pp. 76&ndash;77), <b>5 colour-annotated Grade 8&ndash;9 model answers (Q1a+b, Q2 &amp; all three Q3 options) + Grade 5 &rarr; Grade 9 Upgrade Clinic</b> (pp. 78&ndash;83), and a <b>4-page Fillable Visual Timeline &amp; 55-Minute Exam Clock</b> (pp. 84&ndash;87).</li>
   <li><b>Included British Two-Voice Studio Audio &amp; Online Companion:</b> Scan inside the book with any phone camera for calm two-voice topic recaps, guided museum source audio tours, interactive 5-ring mind maps &amp; extra practice &mdash; no app, no login, no subscription.</li>
 </ul>
 <p><b>Studying other Edexcel GCSE History units?</b> Also in the HistoryStep Full-Colour Series: Medicine in Britain (Paper 1), Weimar &amp; Nazi Germany (Paper 3), Conflict in the Middle East (Paper 2), and Early Elizabethan England (Paper 2).</p>
@@ -1566,10 +1566,10 @@ export const COLD_WAR_COLOUR_CONFIG = {
   p80IndexCols: [
     ['Part 1 · Visual Notes &amp; Maps', 'pp. 6–31', '12 topic pages, 8 GIS maps &amp; 5 Crisis Deep Dives'],
     ['Reference Dossier', 'pp. 32–37', 'Key treaties, leaders comparison &amp; 16 colour portraits'],
-    ['Part 2 · Active Recall', 'pp. 38–61', '12 facing Recall Keys &amp; 8.5 mm write-in sheets'],
-    ['80-Question Quiz &amp; Key', 'pp. 62–71', 'Non-MCQ retrieval check across Key Topics 1–3'],
-    ['Paper 2P Mock &amp; 5 Models', 'pp. 72–79', 'Quick-Map, Mock Paper, 5 annotated models &amp; Clinic'],
-    ['Fillable Timeline &amp; Clock', 'pp. 80–83', '4 organiser pages (2-line links) &amp; 55-minute clock'],
+    ['Part 2 · Active Recall', 'pp. 38–63', 'Opener, tracker &amp; 12 Recall Spreads'],
+    ['80-Question Quiz &amp; Key', 'pp. 64–75', 'Opener, score log, Fix-It QRs &amp; Key'],
+    ['Paper 2P Mock &amp; 5 Models', 'pp. 76–83', 'Quick-Map, Mock Paper, 5 annotated models &amp; Clinic'],
+    ['Fillable Timeline &amp; Clock', 'pp. 84–87', '4 organiser pages (2-line links) &amp; 55-minute clock'],
   ],
   p80HallCheck: [
     ['1 · Strictly 1941–1991', 'Focus on Europe, Cuba, and Afghanistan. Skip Korean War, Vietnam War essays, and post-1991 news.'],
@@ -1577,7 +1577,7 @@ export const COLD_WAR_COLOUR_CONFIG = {
     ['3 · Exact Leaders & Links', 'Never mix Stalin (d. 1953) with 1956–62 or Nagy (1956) with Dubček (1968). Link every stage causally.'],
   ],
 
-  lookInsidePages: { v1: 7, map: 17, blurt: 75 },
+  lookInsidePages: { v1: 7, map: 17, blurt: 79 },
   lookInsideLabels: ['Full-Colour Topic Page', '1961 Berlin Wall Map', 'Grade 8–9 Model Answer'],
 
   // Distinct Cold War Signature Accent (#8B1E2D crimson bars vs CME #0F766E teal!)
@@ -1852,7 +1852,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
 .cw-p35-split .cw-c-blk { padding: 11px 13px; }
 .cw-p35-split .cw-c-blk li { margin-bottom: 4.5px; }
 
-/* ---- Cold War 86p v7 Paper 2P Exam Masterclass & Colour-Annotated Models (pp. 72–79) ---- */
+/* ---- Cold War 90p v8 Paper 2P Exam Masterclass & Colour-Annotated Models (pp. 76–83) ---- */
 .cw-time-bar { display: flex; height: 22px; border-radius: 5px; overflow: hidden; font-size: 8.4px; font-weight: 800; color: #FFFFFF; text-align: center; line-height: 22px; flex: 0 0 auto; }
 .cw-mock-inner { gap: 15px !important; }
 .cw-mock-inner .wng-stem-box { padding: 15px 17px; }
@@ -1904,9 +1904,9 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
   ],
   // p. 2 v2 Illustrated Journey: short, scannable checklist bullets (<= ~48 chars each)
   p2StepBullets: [
-    ['<b>12</b> colour topic pages + Key Terms', '<b>8</b> maps, 3 deep dives &amp; 2 focus pages', 'QR codes for audio lessons &amp; recaps', 'Treaties (p. 32), Trap Buster (p. 35) &amp; 16 portraits'],
+    ['<b>12</b> colour topic pages + Key Terms', '<b>8</b> maps, 3 deep dives &amp; 2 focus pages', 'Lesson, <b>Quick Story</b> &amp; audio QRs', 'Treaties (p. 32), Trap Buster (p. 35) &amp; 16 portraits'],
     ['Cover the left-hand <b>Recall Key</b>', 'Write <b>3 facts</b> per pillar from memory', 'Or scan the <b>Audio QR</b> &amp; say it aloud', 'Uncover, then fix gaps in <b>green pen</b>'],
-    ['<b>80</b> quiz questions + Answer Key', 'Full Paper 2P mock paper (p. 73)', '<b>5</b> colour-annotated Grade 8–9 models', '4-page fillable timeline (pp. 80–83)'],
+    ['<b>80</b> quiz Qs + <b>Mark &amp; Fix</b> QRs', 'Full Paper 2P mock paper (p. 77)', '<b>5</b> colour-annotated Grade 8–9 models', '4-page fillable timeline (pp. 84–87)'],
   ],
   p2Steps: [
     [
@@ -1914,12 +1914,12 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
       'Read the <b>1917–41 Ideology &amp; Roots</b> intro (p. 6), then master all <b>12 examined colour topic pages</b> — each with a top-right <b>Open Lesson QR</b>, <b>6 Key Terms</b>, <b>Active Revision Studio</b> tasks, and <b>Source Audio QRs on every visual</b> — plus <b>8 full-colour Atlas maps</b>, <b>3 crisis deep dives</b>, Hungary vs Prague, Détente Focus (p. 25), Leaders, Treaties (p. 32), Trap Buster (p. 35) &amp; 16 portraits (pp. 36–37).',
     ],
     [
-      'Part 2 — 12 Facing Active Recall Spreads (Pages 38–61)',
+      'Part 2 — 12 Facing Active Recall Spreads (Pages 40–63)',
       'Every spread pairs a <b>Left-Hand 1-Min Recall Key</b> with a matching <b>Right-Hand 1-Min Recall Sheet</b>. Cover the left page, write 3 facts per pillar on spacious 8.5&nbsp;mm lines — OR scan the top-right <b>1-MIN AUDIO QR</b> and <b>say them out loud</b> — then check and fix every gap in <b>green pen</b>.',
     ],
     [
-      'Part 3 — 80 Quiz Qs, Mock Paper, Models & Timeline (Pages 62–83)',
-      'Test all <b>80 Quick-Fire Retrieval Questions</b> (pp. 62–69) with the compact 2-page Answer Key (pp. 70–71), attempt our full <b>Paper 2P Mock Exam Paper</b> (p. 73), study <b>5 colour-annotated Grade 8–9 models &amp; Upgrade Clinic</b> (pp. 74–79), and complete the <b>4-page Fillable Timeline</b> (pp. 80–83, with the 55-minute Exam Clock).',
+      'Part 3 — 80 Quiz Qs, Mock Paper, Models & Timeline (Pages 66–87)',
+      'Test all <b>80 Quick-Fire Retrieval Questions</b> (pp. 66–73) with the compact 2-page Answer Key (pp. 74–75), attempt our full <b>Paper 2P Mock Exam Paper</b> (p. 77), study <b>5 colour-annotated Grade 8–9 models &amp; Upgrade Clinic</b> (pp. 78–83), and complete the <b>4-page Fillable Timeline</b> (pp. 84–87, with the 55-minute Exam Clock).',
     ],
   ],
   p2RulesHeading: 'Three Golden Rules for Top-Band Cold War Writing',
@@ -1945,10 +1945,10 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
     <tr class="kt-sep" style="--c:var(--navy);--w:#f1f5f9;--b:#cbd5e1;"><td colspan="7">Deep Dives, Reference, Quizzes, Exam Skills &amp; Fillable Timeline</td></tr>
     <tr class="meta-row"><td class="toc-code" style="--c:var(--kt1);">FOCUS</td><td>Berlin (p. 13) &middot; 1956 vs 68 (p. 15) &middot; 13 Days (p. 20) &middot; Détente (p. 25) &middot; Arms/SDI (p. 29)</td><td class="toc-pg">pp. 13–29</td><td class="toc-pg">&mdash;</td><td class="c" style="--c:var(--kt1);"><span class="chk-sq"></span></td><td class="c">&mdash;</td><td class="c">&mdash;</td></tr>
     <tr class="meta-row"><td class="toc-code" style="--c:var(--navy);">REF</td><td>Treaties (32) &middot; Leaders &amp; Wave (33) &middot; 1989 Domino (34) &middot; Traps (35) &middot; Who&rsquo;s Who (36–37)</td><td class="toc-pg">pp. 32–37</td><td class="toc-pg">&mdash;</td><td class="c" style="--c:var(--navy);"><span class="chk-sq"></span></td><td class="c">&mdash;</td><td class="c">&mdash;</td></tr>
-    <tr class="meta-row"><td class="toc-code" style="--c:var(--kt3);">QUIZ</td><td>80 Quick-Fire Retrieval Qs (pp. 62–69) &amp; Compact Answer Key (pp. 70–71)</td><td class="toc-pg">pp. 62–71</td><td class="toc-pg">&mdash;</td><td class="c">&mdash;</td><td class="c">&mdash;</td><td class="c" style="--c:var(--kt3);"><span class="chk-sq"></span></td></tr>
-    <tr class="meta-row"><td class="toc-code" style="--c:var(--gold);">EXAM</td><td>Paper 2P Quick-Map (p. 72), Mock Paper (p. 73) &amp; 5 Models + Clinic (pp. 74–79)</td><td class="toc-pg">pp. 72–79</td><td class="toc-pg">&mdash;</td><td class="c" style="--c:var(--gold);"><span class="chk-sq"></span></td><td class="c">&mdash;</td><td class="c">&mdash;</td></tr>
-    <tr class="meta-row"><td class="toc-code" style="--c:var(--kt1);">ORG</td><td>4-Page Fillable Visual Timeline: 1941–91 (pp. 80–83) + 55-Min Exam Clock</td><td class="toc-pg">pp. 80–83</td><td class="toc-pg">&mdash;</td><td class="c" style="--c:var(--kt1);"><span class="chk-sq"></span></td><td class="c">&mdash;</td><td class="c">&mdash;</td></tr>
-    <tr class="meta-row"><td class="toc-code" style="--c:#475569;">BACK</td><td>Picture Credits (p. 84) &middot; Free Audio Hub (p. 85) &middot; Checklist &amp; Details (p. 86)</td><td class="toc-pg">pp. 84–86</td><td class="toc-pg">&mdash;</td><td class="c">&mdash;</td><td class="c">&mdash;</td><td class="c">&mdash;</td></tr>`,
+    <tr class="meta-row"><td class="toc-code" style="--c:var(--kt3);">QUIZ</td><td>80 Quick-Fire Retrieval Qs (pp. 66–73) &amp; Compact Answer Key (pp. 74–75)</td><td class="toc-pg">pp. 66–75</td><td class="toc-pg">&mdash;</td><td class="c">&mdash;</td><td class="c">&mdash;</td><td class="c" style="--c:var(--kt3);"><span class="chk-sq"></span></td></tr>
+    <tr class="meta-row"><td class="toc-code" style="--c:var(--gold);">EXAM</td><td>Paper 2P Quick-Map (p. 76), Mock Paper (p. 77) &amp; 5 Models + Clinic (pp. 78–83)</td><td class="toc-pg">pp. 76–83</td><td class="toc-pg">&mdash;</td><td class="c" style="--c:var(--gold);"><span class="chk-sq"></span></td><td class="c">&mdash;</td><td class="c">&mdash;</td></tr>
+    <tr class="meta-row"><td class="toc-code" style="--c:var(--kt1);">ORG</td><td>4-Page Fillable Visual Timeline: 1941–91 (pp. 84–87) + 55-Min Exam Clock</td><td class="toc-pg">pp. 84–87</td><td class="toc-pg">&mdash;</td><td class="c" style="--c:var(--kt1);"><span class="chk-sq"></span></td><td class="c">&mdash;</td><td class="c">&mdash;</td></tr>
+    <tr class="meta-row"><td class="toc-code" style="--c:#475569;">BACK</td><td>Picture Credits (p. 88) &middot; Free Audio Hub (p. 89) &middot; Checklist &amp; Details (p. 90)</td><td class="toc-pg">pp. 88–90</td><td class="toc-pg">&mdash;</td><td class="c">&mdash;</td><td class="c">&mdash;</td><td class="c">&mdash;</td></tr>`,
 
   p4RunTitle: 'Master Timeline (1917–1991)',
   p4Kicker: 'Chronological Spine · 1917 Roots to Soviet Collapse',
@@ -2114,7 +2114,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
     ['Korean War Essay Drift', 'korean\\s+war\\s+essay|inchon|panmunjom', 'i'],
     ['Complete Course Claim', 'complete\\s+course', 'i'],
   ],
-  previewShotPages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 60, 61, 62, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86],
+  previewShotPages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 62, 63, 64, 65, 66, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90],
 
   // EXACT 86-page sequence: pp. 6–31 (26p) + pp. 32–37 (6p ref) = 32p -> Part 2 starts p. 38 (Verso!) -> 38–61 -> 62–71 Quiz/Key -> 72–79 Mock & 5 Models -> 80–83 Timeline -> 84–86 Back!
   part1Sequence: [
@@ -2206,25 +2206,25 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
     {
       ktNum: 1,
       items: [
-        { code: '1.1', title: 'Early Tension (1941–46)', summary: 'Grand Alliance, Tehran, Yalta & Potsdam, ideological differences, attitudes of Stalin, Truman & Churchill, atomic bomb, Long & Novikov telegrams & satellite states.', revPages: 'pp. 7–10', blurtPages: 'pp. 38–41' },
-        { code: '1.2', title: 'Development of Cold War (1947–49)', summary: 'Truman Doctrine & Marshall Plan (1947), Cominform (47), Comecon (49), NATO (49), Berlin zones, Blockade & Airlift (48–49) & creation of FRG & GDR.', revPages: 'pp. 9–13', blurtPages: 'pp. 40–43' },
-        { code: '1.3', title: 'Cold War Intensifies (1949–56)', summary: 'Nuclear arms race, Warsaw Pact (1955), events of the 1956 Hungarian Uprising, Khrushchev’s response & international reaction to the Soviet invasion.', revPages: 'pp. 11–15', blurtPages: 'pp. 42–45' },
+        { code: '1.1', title: 'Early Tension (1941–46)', summary: 'Grand Alliance, Tehran, Yalta & Potsdam, ideological differences, attitudes of Stalin, Truman & Churchill, atomic bomb, Long & Novikov telegrams & satellite states.', revPages: 'pp. 7–10', blurtPages: 'pp. 40–43' },
+        { code: '1.2', title: 'Development of Cold War (1947–49)', summary: 'Truman Doctrine & Marshall Plan (1947), Cominform (47), Comecon (49), NATO (49), Berlin zones, Blockade & Airlift (48–49) & creation of FRG & GDR.', revPages: 'pp. 9–13', blurtPages: 'pp. 42–45' },
+        { code: '1.3', title: 'Cold War Intensifies (1949–56)', summary: 'Nuclear arms race, Warsaw Pact (1955), events of the 1956 Hungarian Uprising, Khrushchev’s response & international reaction to the Soviet invasion.', revPages: 'pp. 11–15', blurtPages: 'pp. 44–47' },
       ],
     },
     {
       ktNum: 2,
       items: [
-        { code: '2.1', title: 'Increased Tension (1958–68)', summary: 'Berlin refugee problem, 1958 ultimatum, 1959–61 summits, Cuban Revolution, US refusal to recognise Castro, USSR ties, Bay of Pigs & Prague Spring.', revPages: 'pp. 16–21', blurtPages: 'pp. 46–51' },
-        { code: '2.2', title: 'Cold War Crises (1961–68)', summary: 'Construction of the Berlin Wall (1961), events of the Cuban Missile Crisis (Oct 1962), Brezhnev Doctrine & restored Soviet control in Czechoslovakia.', revPages: 'pp. 16–23', blurtPages: 'pp. 46–53' },
-        { code: '2.3', title: 'Reaction to Crisis (1961–70)', summary: 'Impact of Berlin Wall & JFK’s 1963 visit; Cuba consequences (hotline), Limited Test Ban (63), Outer Space (67), NPT (68) & reaction to Prague invasion.', revPages: 'pp. 16–23', blurtPages: 'pp. 46–53' },
+        { code: '2.1', title: 'Increased Tension (1958–68)', summary: 'Berlin refugee problem, 1958 ultimatum, 1959–61 summits, Cuban Revolution, US refusal to recognise Castro, USSR ties, Bay of Pigs & Prague Spring.', revPages: 'pp. 16–21', blurtPages: 'pp. 48–53' },
+        { code: '2.2', title: 'Cold War Crises (1961–68)', summary: 'Construction of the Berlin Wall (1961), events of the Cuban Missile Crisis (Oct 1962), Brezhnev Doctrine & restored Soviet control in Czechoslovakia.', revPages: 'pp. 16–23', blurtPages: 'pp. 48–55' },
+        { code: '2.3', title: 'Reaction to Crisis (1961–70)', summary: 'Impact of Berlin Wall & JFK’s 1963 visit; Cuba consequences (hotline), Limited Test Ban (63), Outer Space (67), NPT (68) & reaction to Prague invasion.', revPages: 'pp. 16–23', blurtPages: 'pp. 48–55' },
       ],
     },
     {
       ktNum: 3,
       items: [
-        { code: '3.1', title: '1970s Détente', summary: 'Détente & attempts to reduce superpower tensions in the 1970s; significance of SALT 1 (1972), the Helsinki Accords (1975) & SALT 2 (1979).', revPages: 'pp. 24–25', blurtPages: 'pp. 54–55' },
-        { code: '3.2', title: 'Second Cold War (1979–88)', summary: 'Soviet invasion of Afghanistan, Carter Doctrine, Olympic boycotts (1980/84), Reagan’s Second Cold War, Strategic Defence Initiative (SDI) & Reagan–Gorbachev talks.', revPages: 'pp. 26–29', blurtPages: 'pp. 56–59' },
-        { code: '3.3', title: 'Collapse of Soviet Control (1985–91)', summary: 'Gorbachev’s ‘new thinking’, loosening Soviet grip on Eastern Europe, fall of the Berlin Wall (1989) & collapse of the Soviet Union bringing the end of the Warsaw Pact (1991).', revPages: 'pp. 30–34', blurtPages: 'pp. 60–61' },
+        { code: '3.1', title: '1970s Détente', summary: 'Détente & attempts to reduce superpower tensions in the 1970s; significance of SALT 1 (1972), the Helsinki Accords (1975) & SALT 2 (1979).', revPages: 'pp. 24–25', blurtPages: 'pp. 56–57' },
+        { code: '3.2', title: 'Second Cold War (1979–88)', summary: 'Soviet invasion of Afghanistan, Carter Doctrine, Olympic boycotts (1980/84), Reagan’s Second Cold War, Strategic Defence Initiative (SDI) & Reagan–Gorbachev talks.', revPages: 'pp. 26–29', blurtPages: 'pp. 58–61' },
+        { code: '3.3', title: 'Collapse of Soviet Control (1985–91)', summary: 'Gorbachev’s ‘new thinking’, loosening Soviet grip on Eastern Europe, fall of the Berlin Wall (1989) & collapse of the Soviet Union bringing the end of the Warsaw Pact (1991).', revPages: 'pp. 30–34', blurtPages: 'pp. 62–63' },
       ],
     },
   ],

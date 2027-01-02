@@ -49,126 +49,136 @@ const PRICING_PER_1M = {
 
 const BOOK_SPECS = {
   weimar_nazi_germany: {
-    reportTitle: 'Weimar & Nazi Germany 92p v3 Full-Colour Visual Revision Guide — Gemini 4 Neon Batch Vision Proofread',
+    reportTitle: 'Weimar & Nazi Germany 96p v4 Full-Colour Visual Revision Guide — Gemini 4 Neon Batch Vision Proofread',
     role: 'senior Edexcel GCSE History Paper 3 (Option 31: Weimar & Nazi Germany, 1918–39, 1HI0/31, 2026+ Issue 6) examiner',
-    defaultDir: path.join(ROOT, 'temp_backups', 'kdp_previews_weimar_v3_final'),
-    defaultCover: path.join(ROOT, 'temp_backups', 'kdp_previews_weimar_v3_final', 'kdp_wrap_cover.png'),
-    defaultOut: path.join(ROOT, 'audits', 'kdp_prelaunch_qa', 'weimar_colour_92p_v3_vision_audit.md'),
-    totalPages: 92,
+    defaultDir: path.join(ROOT, 'temp_backups', 'kdp_wave4', 'final_weimar_nazi_germany'),
+    defaultCover: path.join(ROOT, 'temp_backups', 'kdp_wave4', 'final_weimar_nazi_germany', 'kdp_wrap_cover.png'),
+    defaultOut: path.join(ROOT, 'audits', 'kdp_prelaunch_qa', 'weimar_colour_96p_v4_vision_audit.md'),
+    totalPages: 96,
     mapPages: [7, 9, 20],
     rotatedMap: true,
-    creditsPg: 90,
-    pageMap: `- pp. 1–5: Title, How to Use, Single Contents & R·A·G Spec Checklist, Master Timeline, Story Map & Quiz Scoreboard
-- pp. 6–28: Part 1 (16 topic pages + 3 rotated 90° full-page GIS maps on pp. 7, 9, 20 + 4 Visual Focus pages on pp. 12, 17, 23, 28) — NOTE: Map 4 (Kristallnacht/Kindertransport) was intentionally dropped!
+    creditsPg: 94,
+    pageMap: `- pp. 1–5: Title, How to Use, Single Contents & R·A·G Spec Checklist, Master Timeline, Story Map (w/ UNIT OVERVIEW Trailer QR) & Quiz Scoreboard
+- pp. 6–28: Part 1 (16 topic pages w/ paired OPEN LESSON + QUICK STORY QRs + 3 rotated 90° full-page GIS maps on pp. 7, 9, 20 + 4 Visual Focus pages on pp. 12, 17, 23, 28)
 - pp. 29–33: Reference Dossier (Elections Data p. 29, Treaties p. 30, German Terms & Issue 6 Erratum p. 31, Who's Who 1–8 p. 32 & 9–16 p. 33)
-- pp. 34–65: 16 facing Active Recall spreads (Left Recall Key / Right 8.5mm ruled write-in sheet — INTENTIONAL write-in space!)
-- pp. 66–75: 80-Question Quiz (pp. 66–73) & Compact 2-page Answer Key (pp. 74–75)
-- pp. 76–85: Paper 3 Exam Masterclass (76 Quick-Map, 77 Mock Exam Paper: Section A, 78 Mock Exam Paper: Section B, 79 Q1, 80 Q2a, 81 Q2b, 82 Q3a, 83 Q3b+c, 84–85 Q3d)
-- pp. 86–89: 4-page Fillable Visual Knowledge Organiser Timeline (2 full-width writing lines per causal link — INTENTIONAL write-in space!) + 90-Min Exam Clock on p. 89
-- p. 90: Picture Credits & Provenance (compact font INTENTIONAL)
-- p. 91: Free Digital Audio Hub & For Parents & Carers (ZERO school/bulk-order copy!)
-- p. 92: Inside Back Cover (Exam-Day Checklist & Edition Details)`,
+- pp. 34–35: Part 2 Divider Spread (Opener + 16-Topic Active Recall Tracker)
+- pp. 36–67: 16 facing Active Recall spreads (Left Recall Key / Right 8.5mm ruled write-in sheet — INTENTIONAL write-in space!)
+- pp. 68–69: Part 3 Divider Spread (Opener + Quiz Score, Fix-It & Exam Readiness Log)
+- pp. 70–79: 80-Question Quiz w/ MARK & FIX QRs (pp. 70–77) & Compact 2-page Answer Key (pp. 78–79)
+- pp. 80–89: Paper 3 Exam Masterclass (80 Quick-Map, 81 Mock A, 82 Mock B, 83 Q1, 84 Q2a, 85 Q2b, 86 Q3a, 87 Q3b+c, 88–89 Q3d)
+- pp. 90–93: 4-page Fillable Visual Knowledge Organiser Timeline + 90-Min Exam Clock on p. 93
+- p. 94: Picture Credits & Provenance (compact font INTENTIONAL)
+- p. 95: Free Digital Audio Hub & For Parents & Carers (ZERO school/bulk-order copy!)
+- p. 96: Inside Back Cover (Exam-Day Checklist & Edition Details)`,
     mapCheck: 'Check rotated full-page maps (pp. 7, 9, 20) are cleanly rotated sideways (turn book 90° clockwise), labels are large and sharp with zero overlaps/clipping, borders look clean (no spikes/bowties), and Map 3 (p. 20) shows concentration camps + Berlin HQ cleanly without clutter.',
     writeInCheck: 'Note Active Recall right-hand sheets (pp. 35,37,...65) and Fillable Timeline boxes (pp. 86–89, including 2 writing lines per causal link) are INTENTIONALLY ruled write-in space.',
     domainChecks: `Check UK English spelling ("reorganisation", "favour", "honour", "per cent", etc.), accurate 1918–39 dates (strictly ZERO post-1939 WW2 drift such as Auschwitz, Stalingrad, D-Day), June 2026 Issue 6 Erratum (Concordat & Reich Church placed inside KT 3.3), Paper 3 marks (1 hr 30 mins, 52 marks = 48 + 4 SPaG on Q3d ONLY; mandatory Q2a OR Q2b choice), ZERO parentheses "(...)" inside >=8-mark model answer essays (pp. 80–85), ZERO stale page cross-references (e.g. 94p/96p, p. 93/94/95/96, or wrong map/focus/model page), strictly sober academic tone (ZERO playful jokes or stamps), ZERO school/bulk-order copy ("Ordering Bulk Class Sets", "30+ copies"), ZERO school names/emails, and ZERO "Hinge" labels.`,
     coverChecks: `barcode box on lower-right back is PURE EMPTY WHITE, unlettered 5.262 mm navy spine is cleanly centered (NO text on spine!), "For Edexcel GCSE" nominative phrasing, says "92 Full-Colour Pages" and "3 Giant Maps" / "3 Rotated Maps" (zero stale "94p"/"96p"/"4 Maps"/"6 Maps" text), ZERO bulk/school-order box, crisp cover photo, balanced back-cover spacing.`,
   },
   cme_new: {
-    reportTitle: 'Conflict in the Middle East 86p v14 Full-Colour Visual Revision Guide — Gemini 4 Neon Batch Vision Proofread',
+    reportTitle: 'Conflict in the Middle East 90p v15 Full-Colour Visual Revision Guide — Gemini 4 Neon Batch Vision Proofread',
     role: 'senior Edexcel GCSE History Paper 2P (Option P5: Conflict in the Middle East, 1945–95, 1HI0/P5, 2026+) examiner',
-    defaultDir: path.join(ROOT, 'temp_backups', 'kdp_previews_cme_v14'),
-    defaultCover: path.join(ROOT, 'temp_backups', 'kdp_previews_cme_v14', 'kdp_wrap_cover.png'),
-    defaultOut: path.join(ROOT, 'audits', 'kdp_prelaunch_qa', 'cme_colour_86p_v14_vision_audit.md'),
-    totalPages: 86,
+    defaultDir: path.join(ROOT, 'temp_backups', 'kdp_wave4', 'final_cme_new'),
+    defaultCover: path.join(ROOT, 'temp_backups', 'kdp_wave4', 'final_cme_new', 'kdp_wrap_cover.png'),
+    defaultOut: path.join(ROOT, 'audits', 'kdp_prelaunch_qa', 'cme_colour_90p_v15_vision_audit.md'),
+    totalPages: 90,
     mapPages: [8, 11, 13, 17, 22, 25, 28],
     rotatedMap: false,
-    creditsPg: 84,
-    pageMap: `- pp. 1–5: Title, How to Use, Single Contents & R·A·G Spec Checklist, Master Timeline, 12-Stop Winding Story Route & Quiz Scoreboard
-- pp. 6–28: Part 1 (p. 6 is non-examined 1915–39 Background Context w/ Balfour Declaration verbatim extract card + EXACTLY 2 QRs: OPEN LESSON top-right + AUDIO under Balfour card; 15 examined topic pages + 7 portrait full-page GIS maps on pp. 8, 11, 13, 17, 22, 25, 28)
+    creditsPg: 88,
+    pageMap: `- pp. 1–5: Title, How to Use, Single Contents & R·A·G Spec Checklist, Master Timeline, 12-Stop Winding Story Route (w/ UNIT TRAILER QR) & Quiz Scoreboard
+- pp. 6–28: Part 1 (p. 6 is non-examined 1915–39 Background Context w/ Balfour Declaration extract; 15 examined topic pages w/ paired OPEN LESSON + QUICK STORY QRs + 7 portrait full-page GIS maps on pp. 8, 11, 13, 17, 22, 25, 28)
 - pp. 29–31: Reference Dossier (14 Treaties & UN Resolutions p. 29, Who's Who 1–8 p. 30 & 9–16 p. 31)
-- pp. 32–61: 15 facing Active Recall spreads (Left Recall Key / Right 8.5mm ruled write-in sheet — INTENTIONAL write-in space!)
-- pp. 62–71: 80-Question Quiz (pp. 62–69) & Compact 2-page Answer Key (pp. 70–71)
-- pp. 72–79: Paper 2P Exam Masterclass (72 Quick-Map, 73 Mock Exam Paper: Paper 2P, 74 Model Q1a+b, 75 Model Q2 Narrative, 76–78 Models Q3 Opt 1–3, 79 Grade 5→9 Upgrade Clinic)
-- pp. 80–83: 4-page Fillable Visual Knowledge Organiser Timeline (2 full-width writing lines per causal link — INTENTIONAL write-in space!) + 55-Min Exam Clock on p. 83
-- p. 84: Picture Credits & Provenance (compact font INTENTIONAL)
-- p. 85: Free Digital Audio Hub & For Parents & Carers (ZERO school/bulk-order copy!)
-- p. 86: Inside Back Cover (Exam-Day Checklist & Edition Details)`,
+- pp. 32–33: Part 2 Divider Spread (Opener + 15-Topic Active Recall Tracker)
+- pp. 34–63: 15 facing Active Recall spreads (Left Recall Key / Right 8.5mm ruled write-in sheet — INTENTIONAL write-in space!)
+- pp. 64–65: Part 3 Divider Spread (Opener + Quiz Score, Fix-It & Exam Readiness Log)
+- pp. 66–75: 80-Question Quiz w/ MARK & FIX QRs (pp. 66–73) & Compact 2-page Answer Key (pp. 74–75)
+- pp. 76–83: Paper 2P Exam Masterclass (76 Quick-Map, 77 Mock Paper, 78 Model Q1a+b, 79 Model Q2, 80–82 Models Q3 Opt 1–3, 83 Upgrade Clinic)
+- pp. 84–87: 4-page Fillable Visual Knowledge Organiser Timeline + 55-Min Exam Clock on p. 87
+- p. 88: Picture Credits & Provenance (compact font INTENTIONAL)
+- p. 89: Free Digital Audio Hub & For Parents & Carers (ZERO school/bulk-order copy!)
+- p. 90: Inside Back Cover (Exam-Day Checklist & Edition Details)`,
     mapCheck: 'Check portrait full-page GIS maps (pp. 8, 11, 13, 17, 22, 25, 28) have large sharp labels with zero overlaps/clipping, clean coastlines/borders (no spikes/bowties), and balanced legends.',
     writeInCheck: 'Note Active Recall right-hand sheets (pp. 33,35,...61) and Fillable Timeline boxes (pp. 80–83, including 2 writing lines per causal link) are INTENTIONALLY ruled write-in space.',
     domainChecks: `Check UK English spelling ("per cent", "organisation", "favour", "honour", etc.), strict 1945–95 examined window (p. 6 is explicitly non-examined 1915–39 context; strictly ZERO post-1995 drift beyond Nov 1995 / Rabin assassination / Oslo II), Education Act 1996 ss.406–407 statutory impartiality (balanced Israeli, Palestinian, Arab state, British, US, USSR, UN perspectives; ZERO "Israeli/Zionist" slash labels, ZERO singular "Israeli view" / "Arab view" / "Palestinian view"), Paper 2P marks (55 mins, 32 marks = Q1a [4] + Q1b [4] + Q2 [8] + Q3 Pick 2 of 3 [8+8], ZERO SPaG, ZERO sources), p. 6 has EXACTLY 2 QR codes (no middle banner QR!), ZERO parentheses "(...)" inside worked model prose & Upgrade Clinic rewrites (pp. 74–79), ZERO stale page cross-references (80p, p. 74–77 for timeline, p. 78–80 for back matter, "9 practice stems"), ZERO school/bulk-order copy, ZERO school names/emails, and ZERO "Hinge" labels.`,
     coverChecks: `barcode box on lower-right back is PURE EMPTY WHITE, unlettered 4.919 mm navy spine is cleanly centered (NO text on spine!), "For Edexcel GCSE" nominative phrasing, says "86 Full-Colour Pages" (zero stale "80 Full-Colour Pages"!), mentions Mock Paper / Colour Models accurately, ZERO bulk/school-order box, crisp Camp David cover photo, balanced back-cover spacing.`,
   },
   gcse_cold_war: {
-    reportTitle: 'Superpower Relations & the Cold War 86p v7 Full-Colour Visual Revision Guide — Gemini 4 Neon Batch Vision Proofread',
+    reportTitle: 'Superpower Relations & the Cold War 90p v8 Full-Colour Visual Revision Guide — Gemini 4 Neon Batch Vision Proofread',
     role: 'senior Edexcel GCSE History Paper 2P (Option P4: Superpower Relations & the Cold War, 1941–91, 1HI0/P4, 2026+) examiner',
-    defaultDir: path.join(ROOT, 'temp_backups', 'kdp_previews_cw_v7'),
-    defaultCover: path.join(ROOT, 'temp_backups', 'kdp_previews_cw_v7', 'kdp_wrap_cover.png'),
-    defaultOut: path.join(ROOT, 'audits', 'kdp_prelaunch_qa', 'cold_war_colour_86p_v7_vision_audit.md'),
-    totalPages: 86,
+    defaultDir: path.join(ROOT, 'temp_backups', 'kdp_wave4', 'final_gcse_cold_war'),
+    defaultCover: path.join(ROOT, 'temp_backups', 'kdp_wave4', 'final_gcse_cold_war', 'kdp_wrap_cover.png'),
+    defaultOut: path.join(ROOT, 'audits', 'kdp_prelaunch_qa', 'cold_war_colour_90p_v8_vision_audit.md'),
+    totalPages: 90,
     mapPages: [8, 10, 12, 17, 19, 23, 27, 31],
     rotatedMap: false,
-    creditsPg: 84,
-    pageMap: `- pp. 1–5: Title, How to Use, Single Contents & R·A·G Spec Checklist, Master Timeline, 12-Stop Winding Story Route & Quiz Scoreboard
-- pp. 6–31: Part 1 (12 topic pages + 8 portrait full-page GIS maps on pp. 8, 10, 12, 17, 19, 23, 27, 31 + 5 Crisis Deep Dives on pp. 13, 15, 20, 25, 29)
+    creditsPg: 88,
+    pageMap: `- pp. 1–5: Title, How to Use, Single Contents & R·A·G Spec Checklist, Master Timeline, 12-Stop Winding Story Route (w/ UNIT TRAILER QR) & Quiz Scoreboard
+- pp. 6–31: Part 1 (12 topic pages w/ paired OPEN LESSON + QUICK STORY QRs + 8 portrait full-page GIS maps on pp. 8, 10, 12, 17, 19, 23, 27, 31 + 5 Crisis Deep Dives/Focus on pp. 13, 15, 20, 25, 29)
 - pp. 32–37: Reference Dossier (Treaties p. 32, Leaders Matrix p. 33, 1989–91 Domino Collapse p. 34, Examiner Trap Buster p. 35, Who's Who 1–8 p. 36 & 9–16 p. 37)
-- pp. 38–61: 12 facing Active Recall spreads (Left Recall Key / Right 8.5mm ruled write-in sheet — INTENTIONAL write-in space!)
-- pp. 62–71: 80-Question Quiz (pp. 62–69) & Compact 2-page Answer Key (pp. 70–71)
-- pp. 72–79: Paper 2P Exam Masterclass (72 Quick-Map, 73 Mock Exam Paper: Paper 2P, 74 Model Q1a+b, 75 Model Q2 Détente, 76–78 Models Q3 Opt 1–3, 79 Grade 5→9 Upgrade Clinic)
-- pp. 80–83: 4-page Fillable Visual Knowledge Organiser Timeline (2 full-width writing lines per causal link — INTENTIONAL write-in space!) + 55-Min Exam Clock on p. 83
-- p. 84: Picture Credits & Provenance (compact font INTENTIONAL)
-- p. 85: Free Digital Audio Hub & For Parents & Carers (ZERO school/bulk-order copy!)
-- p. 86: Inside Back Cover (Exam-Day Checklist & Edition Details)`,
+- pp. 38–39: Part 2 Divider Spread (Opener + 12-Topic Active Recall Tracker)
+- pp. 40–63: 12 facing Active Recall spreads (Left Recall Key / Right 8.5mm ruled write-in sheet — INTENTIONAL write-in space!)
+- pp. 64–65: Part 3 Divider Spread (Opener + Quiz Score, Fix-It & Exam Readiness Log)
+- pp. 66–75: 80-Question Quiz w/ MARK & FIX QRs (pp. 66–73) & Compact 2-page Answer Key (pp. 74–75)
+- pp. 76–83: Paper 2P Exam Masterclass (76 Quick-Map, 77 Mock Paper, 78 Model Q1a+b, 79 Model Q2, 80–82 Models Q3 Opt 1–3, 83 Upgrade Clinic)
+- pp. 84–87: 4-page Fillable Visual Knowledge Organiser Timeline + 55-Min Exam Clock on p. 87
+- p. 88: Picture Credits & Provenance (compact font INTENTIONAL)
+- p. 89: Free Digital Audio Hub & For Parents & Carers (ZERO school/bulk-order copy!)
+- p. 90: Inside Back Cover (Exam-Day Checklist & Edition Details)`,
     mapCheck: 'Check portrait full-page GIS maps (pp. 8, 10, 12, 17, 19, 23, 27, 31) have large sharp labels with zero overlaps/clipping (especially Map 4 Berlin Wall p. 17!), clean coastlines/borders, and balanced legends.',
     writeInCheck: 'Note Active Recall right-hand sheets (pp. 39,41,...61) and Fillable Timeline boxes (pp. 80–83, including 2 writing lines per causal link) are INTENTIONALLY ruled write-in space.',
     domainChecks: `Check UK English spelling ("per cent", "organisation", "favour", "honour", etc.), strict 1941–91 window (ZERO Korean War or Vietnam War essay drift — brief 1-line 1968 US distraction context or firewall warning is fine), Paper 2P marks (55 mins, 32 marks = Q1a [4] + Q1b [4] + Q2 [8] + Q3 Pick 2 of 3 [8+8], ZERO SPaG, ZERO sources), ZERO parentheses "(...)" inside worked model prose & Upgrade Clinic rewrites (pp. 74–79), ZERO stale page cross-references ("80p", "of 80", "pp. 74–77" for timeline, "p. 78/79/80" for back matter), ZERO "Education Act 1996" boilerplate (non-CME unit!), ZERO school/bulk-order copy, ZERO school names/emails, and ZERO "Hinge" labels.`,
     coverChecks: `barcode box on lower-right back is PURE EMPTY WHITE, unlettered 4.919 mm navy spine is cleanly centered (NO text on spine!), "For Edexcel GCSE" nominative phrasing, says "86 Full-Colour Pages" (zero stale "80 Full-Colour Pages"!), mentions Mock Paper / Colour Models accurately, ZERO bulk/school-order box, crisp cover photo, balanced back-cover spacing.`,
   },
   edexcel_medicine: {
-    reportTitle: 'Medicine in Britain 128p v10 Full-Colour Visual Revision Guide — Gemini 4 Neon Batch Vision Proofread',
+    reportTitle: 'Medicine in Britain 132p v11 Full-Colour Visual Revision Guide — Gemini 4 Neon Batch Vision Proofread',
     role: 'senior Edexcel GCSE History Paper 1 (Option 11: Medicine in Britain, c1250–present & British sector of the Western Front, 1914–18, 1HI0/11, 2026+) examiner',
-    defaultDir: path.join(ROOT, 'temp_backups', 'kdp_previews_med_v10'),
-    defaultCover: path.join(ROOT, 'temp_backups', 'kdp_previews_med_v10', 'kdp_wrap_cover.png'),
-    defaultOut: path.join(ROOT, 'audits', 'kdp_prelaunch_qa', 'medicine_colour_128p_v10_vision_audit.md'),
-    totalPages: 128,
+    defaultDir: path.join(ROOT, 'temp_backups', 'kdp_wave4', 'final_edexcel_medicine'),
+    defaultCover: path.join(ROOT, 'temp_backups', 'kdp_wave4', 'final_edexcel_medicine', 'kdp_wrap_cover.png'),
+    defaultOut: path.join(ROOT, 'audits', 'kdp_prelaunch_qa', 'medicine_colour_132p_v11_vision_audit.md'),
+    totalPages: 132,
     mapPages: [33],
     rotatedMap: true,
-    creditsPg: 126,
-    pageMap: `- pp. 1–5: Title, How to Use, Single Contents & R·A·G Spec Checklist (Bank p. 125), Master Timeline, 5-Era Radial Visual Mind Map & Quiz Scoreboard
-- pp. 6–40: Part 1 (27 topic pages + 7 Visual Focus pages on pp. 11, 17, 23, 24, 29, 31, 37 + 1 rotated 90° full-page Western Front Atlas on p. 33; p. 40 cross-refs Archive Bank on p. 125!)
+    creditsPg: 130,
+    pageMap: `- pp. 1–5: Title, How to Use, Single Contents & R·A·G Spec Checklist (Bank p. 129), Master Timeline, 5-Era Radial Visual Mind Map (w/ UNIT TRAILER QR) & Quiz Scoreboard
+- pp. 6–40: Part 1 (27 topic pages w/ paired OPEN LESSON + QUICK STORY QRs + 7 Visual Focus pages on pp. 11, 17, 23, 24, 29, 31, 37 + 1 rotated 90° full-page Western Front Atlas on p. 33; p. 40 cross-refs Archive Bank on p. 129!)
 - pp. 41–43: Reference Dossier (16 Key Laws & Milestones p. 41, Who's Who 1–8 p. 42 & 9–16 p. 43)
-- pp. 44–97: 27 facing Active Recall spreads (Left Recall Key / Right 8.5mm ruled write-in sheet — INTENTIONAL write-in space!)
-- pp. 98–107: 80-Question Quiz (pp. 98–105) & Compact 2-page Answer Key (pp. 106–107)
-- pp. 108–119: Paper 1 Exam Masterclass (108 Quick-Map, 109 Mock Exam Paper: Section A w/ Source A Cheshire Regt photo + verbatim Source B 1915 Standing Orders, 110 Mock Exam Paper: Section B, 111 Q1a+b, 112 Q2a, 113 Q2b, 114 Q3, 115 Q4, 116–117 Q5 Facing Spread 16+4 SPaG, 118–119 Q6 Facing Spread 16+4 SPaG)
-- pp. 120–124: 5-page Fillable Visual Knowledge Organiser Timeline (2 full-width writing lines per causal link — INTENTIONAL write-in space!) + 80-Min Exam Clock on p. 124
-- p. 125: Q2(b) Western Front Archive Cheat-Sheet & 7 Factors
-- p. 126: 56-row Picture Credits & Provenance (compact font INTENTIONAL — balanced 28/28!)
-- p. 127: Free Digital Audio Hub & For Parents & Carers (ZERO school/bulk-order copy!)
-- p. 128: Inside Back Cover (Exam-Day Checklist & Edition Details)`,
+- pp. 44–45: Part 2 Divider Spread (Opener + 27-Topic 2-Column Active Recall Tracker)
+- pp. 46–99: 27 facing Active Recall spreads (Left Recall Key / Right 8.5mm ruled write-in sheet — INTENTIONAL write-in space!)
+- pp. 100–101: Part 3 Divider Spread (Opener + Quiz Score, Fix-It & Exam Readiness Log)
+- pp. 102–111: 80-Question Quiz w/ MARK & FIX QRs (pp. 102–109) & Compact 2-page Answer Key (pp. 110–111)
+- pp. 112–123: Paper 1 Exam Masterclass (112 Quick-Map, 113–114 Mock Exam Paper, 115 Q1a+b, 116 Q2a, 117 Q2b, 118 Q3, 119 Q4, 120–121 Q5, 122–123 Q6)
+- pp. 124–128: 5-page Fillable Visual Knowledge Organiser Timeline + 80-Min Exam Clock on p. 128
+- p. 129: Q2(b) Western Front Archive Cheat-Sheet & 7 Factors
+- p. 130: 56-row Picture Credits & Provenance (compact font INTENTIONAL)
+- p. 131: Free Digital Audio Hub & For Parents & Carers (ZERO school/bulk-order copy!)
+- p. 132: Inside Back Cover (Exam-Day Checklist & Edition Details)`,
     mapCheck: 'Check rotated 90° full-page Western Front & Ypres Atlas (p. 33) is cleanly rotated sideways (turn book 90° clockwise), labels are large and sharp with zero overlaps/clipping, and Ypres inset is crisp.',
     writeInCheck: 'Note Active Recall right-hand sheets (pp. 45,47,...97) and Fillable Timeline boxes (pp. 120–124, including 2 writing lines per causal link) are INTENTIONALLY ruled write-in space.',
     domainChecks: `Check UK English spelling ("anaesthetic", "haemorrhage", "organisation", "per cent", "favour", etc.), accurate c1250–present & 1914–18 Western Front dates (Great Plague 1665, Vesalius 1543, Harvey 1628, Jenner 1796, Simpson 1847, Snow 1854, Pasteur 1861, Lister 1865, Public Health Act 1875, Salvarsan 606 1909, Penicillin 1928–44, NHS 1948, DNA 1953, Cushing 54%→29%), Paper 1 marks (1 hr 20 mins, 52 marks = 48 + 4 SPaG on Q5/Q6 ONLY; Section A Q1a/b [2+2] + Q2a [8] + Q2b [4]; Section B Q3 [4] + Q4 [12] + Q5 OR Q6 [16+4]), ZERO banned off-spec clinical jargon ("Clostridium", "Bartonella quintana", "hypovolaemic shock", "femoral artery", "brachial artery", "Pyrexia of Unknown Origin", "manganese steel", "steam autoclaves"), ZERO parentheses "(...)" inside worked model prose (pp. 111–119), ZERO stale page cross-references ("118p", "of 118", "pp. 110–114", "p. 115" except Q4 ref on p. 114, "p. 117" except Q5 ref on p. 116; p. 40 MUST point to p. 125!), ZERO "Education Act 1996" boilerplate, ZERO school/bulk-order copy, ZERO school names/emails, and ZERO "Hinge" labels.`,
     coverChecks: `barcode box on lower-right back is PURE EMPTY WHITE, LETTERED 7.322 mm navy spine ("HISTORYSTEP · MEDICINE IN BRITAIN (c1250–PRESENT) · 1HI0/11" with italic lowercase c and clean >= 1.59 mm safe margins each side!), "For Edexcel GCSE" nominative phrasing, says "128 Full-Colour Pages" (zero stale "118 Full-Colour Pages"!), mentions Mock Paper / 7 Colour Models accurately, ZERO bulk/school-order box, symmetric Scutari cover photo, balanced back-cover spacing.`,
   },
   eee: {
-    reportTitle: 'Early Elizabethan England 86p v1 Full-Colour Visual Revision Guide — Gemini 4 Neon Batch Vision Proofread',
+    reportTitle: 'Early Elizabethan England 90p v2 Full-Colour Visual Revision Guide — Gemini 4 Neon Batch Vision Proofread',
     role: 'senior Edexcel GCSE History Paper 2B (Option B4: Early Elizabethan England, 1558–88, 1HI0/B4, 2026+) examiner',
-    defaultDir: path.join(ROOT, 'temp_backups', 'kdp_previews_eee_colour_v1'),
-    defaultCover: path.join(ROOT, 'temp_backups', 'kdp_previews_eee_colour_v1', 'kdp_wrap_cover.png'),
-    defaultOut: path.join(ROOT, 'audits', 'kdp_prelaunch_qa', 'eee_colour_86p_v1_vision_audit.md'),
-    totalPages: 86,
+    defaultDir: path.join(ROOT, 'temp_backups', 'kdp_wave4', 'final_eee'),
+    defaultCover: path.join(ROOT, 'temp_backups', 'kdp_wave4', 'final_eee', 'kdp_wrap_cover.png'),
+    defaultOut: path.join(ROOT, 'audits', 'kdp_prelaunch_qa', 'eee_colour_90p_v2_vision_audit.md'),
+    totalPages: 90,
     mapPages: [8, 12, 14, 16, 22, 29, 31],
     rotatedMap: false,
-    creditsPg: 84,
-    pageMap: `- pp. 1–5: Title, How to Use, Single Contents & R·A·G Spec Checklist (26 verbatim points), Master Timeline, 12-Stop Winding Story Route & Quiz Scoreboard
-- pp. 6–32: Part 1 (p. 6 is non-examined 1533–58 Tudor Inheritance setup; 12 examined topic pages; 7 portrait full-page GIS maps on pp. 8, 12, 14, 16, 22, 29, 31; 7 visual focus/deep dives on pp. 10, 17, 20, 23, 25, 27, 32)
+    creditsPg: 88,
+    pageMap: `- pp. 1–5: Title, How to Use, Single Contents & R·A·G Spec Checklist (26 verbatim points), Master Timeline, 12-Stop Winding Story Route (w/ UNIT TRAILER QR) & Quiz Scoreboard
+- pp. 6–32: Part 1 (p. 6 is non-examined 1533–58 Tudor Inheritance setup; 12 examined topic pages w/ paired OPEN LESSON + QUICK STORY QRs; 7 portrait full-page GIS maps on pp. 8, 12, 14, 16, 22, 29, 31; 7 visual focus/deep dives on pp. 10, 17, 20, 23, 25, 27, 32)
 - pp. 33–37: Reference Dossier (14 Laws, Treaties & Documents p. 33, 30-Year Threat Wave & Killer Numbers p. 34, Paper 2B Trap Buster & 1558–88 Firewall p. 35, Who's Who 1–8 p. 36 & 9–16 p. 37)
-- pp. 38–61: 12 facing Active Recall spreads (Left Recall Key / Right 8.5mm ruled write-in sheet — INTENTIONAL write-in space!)
-- pp. 62–71: 80-Question Quiz (pp. 62–69) & Compact 2-page Answer Key (pp. 70–71)
-- pp. 72–79: Paper 2B Exam Masterclass (72 Quick-Map, 73 Clean Mock Exam Paper: Paper 2B, 74 Model Q1a+b, 75 Model Q2 12m, 76 Model Q3 16m, 77 Model Q4 16m, 78 Grade 5→9 Upgrade Clinic, 79 6 Fresh Bonus Stems)
-- pp. 80–83: 4-page Fillable Visual Knowledge Organiser Timeline (2 full-width writing lines per causal link — INTENTIONAL write-in space!) + 55-Min Paper 2B Exam Clock on p. 83
-- p. 84: 58-row Picture Credits & Provenance (compact font INTENTIONAL — balanced 29/29!)
-- p. 85: Free Digital Audio Hub & For Parents & Carers (ZERO school/bulk-order copy!)
-- p. 86: Inside Back Cover (Exam-Day Checklist & Edition Details)`,
+- pp. 38–39: Part 2 Divider Spread (Opener + 12-Topic Active Recall Tracker)
+- pp. 40–63: 12 facing Active Recall spreads (Left Recall Key / Right 8.5mm ruled write-in sheet — INTENTIONAL write-in space!)
+- pp. 64–65: Part 3 Divider Spread (Opener + Quiz Score, Fix-It & Exam Readiness Log)
+- pp. 66–75: 80-Question Quiz w/ MARK & FIX QRs (pp. 66–73) & Compact 2-page Answer Key (pp. 74–75)
+- pp. 76–83: Paper 2B Exam Masterclass (76 Quick-Map, 77 Mock Paper, 78 Model Q1a+b, 79 Model Q2, 80 Model Q3, 81 Model Q4, 82 Upgrade Clinic, 83 6 Bonus Stems)
+- pp. 84–87: 4-page Fillable Visual Knowledge Organiser Timeline + 55-Min Paper 2B Exam Clock on p. 87
+- p. 88: 58-row Picture Credits & Provenance (compact font INTENTIONAL)
+- p. 89: Free Digital Audio Hub & For Parents & Carers (ZERO school/bulk-order copy!)
+- p. 90: Inside Back Cover (Exam-Day Checklist & Edition Details)`,
     mapCheck: 'Check portrait full-page GIS maps (pp. 8, 12, 14, 16, 22, 29, 31) have large sharp labels with zero overlaps/clipping, clean coastlines/borders, crisp native HTML legends, and zero "EDEXCEL" header strings inside SVGs.',
     writeInCheck: 'Note Active Recall right-hand sheets (pp. 39,41,...61) and Fillable Timeline boxes (pp. 80–83, including 2 writing lines per causal link) are INTENTIONALLY ruled write-in space.',
     domainChecks: `Check UK English spelling ("per cent", "organisation", "favour", "honour", "colonisation", etc.), strict 1558–1588 examined window (p. 6 is explicitly non-examined 1533–58 context; 1590 Roanoke relief coda is fine as conclusion to 1587 colony; strictly ZERO 1601 Poor Law, ZERO 1599 Globe, ZERO Essex Rebellion), exact Marian bishops fact (all surviving Marian bishops except Anthony Kitchin of Llandaff refused the 1559 Oath and were deprived — NEVER "twenty-six Catholic bishops" or "26 of 27"), exact titles ("Supreme Governor", not "Supreme Head" for Elizabeth), Paper 2B marks (55 mins, 32 marks = Q1a [2] + Q1b [2] + Q2 [12] + EITHER Q3 OR Q4 [16], ZERO SPaG, ZERO sources), ZERO parentheses "(...)" inside >=8-mark model answer essays (pp. 75–77), ZERO stale page cross-references, ZERO "Education Act 1996" boilerplate, ZERO school/bulk-order copy, ZERO school names/emails, ZERO "Hinge" labels, ZERO literal HTML tags (like "<b>"), and ZERO "..." truncations on p. 84.`,
@@ -325,7 +335,8 @@ INTENTIONAL DESIGN CHOICES (do NOT flag these as defects):
 - Picture Credits page (p. ${spec.creditsPg}) is intentionally compact (~7.5–8.0pt) to keep all rights rows on 1 clean page.
 - ${spec.writeInCheck}
 - ${spec.rotatedMap ? 'Rotated 90° clockwise maps ("turn book 90° clockwise") are intentionally sideways.' : 'Portrait full-page maps are upright.'}
-- Part 3 Quick-Fire Quiz pages intentionally contain white framed write-in answer boxes and ✓/✗ tick boxes.
+- Part 3 Quick-Fire Quiz pages intentionally contain white framed write-in answer boxes, ✓/✗ tick boxes, and a top-right MARK & FIX QR code.
+- Part 1 topic headers intentionally pair OPEN LESSON and QUICK STORY QR codes; Page 5 includes a UNIT TRAILER / UNIT OVERVIEW QR code.
 - Named author attribution ("Written by ...") on the front cover, title page, copyright imprint, and inside back cover is intentional.
 
 Inspect EVERY attached image carefully:

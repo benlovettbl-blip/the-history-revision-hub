@@ -761,7 +761,7 @@ async function renderMedicineExamPages({ esc, runningChrome, P, CFG, L, edgeStri
         </div>
 
         <div class="med-l4-check med-p1-chk" style="--c:${P.kt[3].main};--w:${P.kt[3].wash};--b:${P.kt[3].border};">
-          <div class="med-l4-hd">Q5 AO1 / AO2 PART 1 CHECKPOINT &mdash; HOW PAGE 116 SETS UP TOP LEVEL 4</div>
+          <div class="med-l4-hd">Q5 AO1 / AO2 PART 1 CHECKPOINT &mdash; HOW PAGE 120 SETS UP TOP LEVEL 4</div>
           <div class="med-l4-row">
             <span><b>1. Criteria Set Early:</b> Weighs Snow&rsquo;s individual spark against nationwide compulsory delivery right from sentence one.</span>
             <span><b>2. Limits Tested Fairly:</b> Notes the Board of Health rejected Snow in 1855 and officials dismissed his proof for 10+ years instead of giving one-sided praise.</span>
@@ -910,7 +910,7 @@ async function renderMedicineExamPages({ esc, runningChrome, P, CFG, L, edgeStri
         </div>
 
         <div class="med-l4-check med-p1-chk" style="--c:${P.kt[4].main};--w:${P.kt[4].wash};--b:${P.kt[4].border};">
-          <div class="med-l4-hd">Q6 AO1 / AO2 PART 1 CHECKPOINT &mdash; HOW PAGE 118 SETS UP TOP LEVEL 4</div>
+          <div class="med-l4-hd">Q6 AO1 / AO2 PART 1 CHECKPOINT &mdash; HOW PAGE 122 SETS UP TOP LEVEL 4</div>
           <div class="med-l4-row">
             <span><b>1. Strictly Prevention:</b> Stays locked on stopping illness (vaccines &amp; tobacco laws) — zero drift into cures or surgery.</span>
             <span><b>2. Mechanism Explained:</b> Shows <i>why</i> state power beat voluntary advice — free NHS reach + binding national bans.</span>
@@ -1844,19 +1844,19 @@ async function renderMedicineCustomPage(slot, pgNo, { esc, loadImageUri, makeSou
 export const MEDICINE_COLOUR_CONFIG = {
   unitId: 'edexcel_medicine',
   slug: 'edexcel-medicine',
-  editionId: 'HS-CRB-MED-COLOUR-128P-V10',
-  versionLabel: 'v10',
+  editionId: 'HS-CRB-MED-COLOUR-132P-V11',
+  versionLabel: 'v11',
   designTheme: 'C',
   interiorBleed: true,
   compactSourceQrUrl: true,
   allowHistoricalPdMaps: ['images/snow_cholera_map.jpg'],
-  pageCount: 128,
+  pageCount: 132,
   examPageCount: 12,
   paperType: 'p1',
   expectedQuizQs: 80,
   quizPageCount: 8,
   answerKeyPageCount: 2,
-  uploadSheetFile: 'KDP_UPLOAD_SHEET_MEDICINE_COLOUR_128P_V10.md',
+  uploadSheetFile: 'KDP_UPLOAD_SHEET_MEDICINE_COLOUR_132P_V11.md',
   fileBase: 'HistoryStep-Medicine-Colour-Active-Recall-KDP',
   coverCropBox: [0.015, 0.018, 0.970, 0.945],
   uploadPrices: [
@@ -1894,7 +1894,7 @@ export const MEDICINE_COLOUR_CONFIG = {
     ['3. Master', '80 Qs + 7 Colour Models'],
   ],
   coverFootBold: 'Revise · Recall · Master Paper 1',
-  coverFootSub: '128 Full-Colour Pages · Active Recall & Grade 8–9 Models · Paper 1 (1HI0/11)',
+  coverFootSub: '132 Full-Colour Pages · Active Recall & Grade 8–9 Models · Paper 1 (1HI0/11)',
   coverEras: [
     ['c1250–1500', 'Medieval'],
     ['c1500–1700', 'Renaissance'],
@@ -1961,7 +1961,7 @@ export const MEDICINE_COLOUR_CONFIG = {
       boxes: [
         { title: 'TERRAIN & TRENCHES', bullets: ['Ypres mud vs Arras chalk', 'Trench foot & fever (lice)', 'Shell shock (80,000+ cases)', 'Shrapnel (58%) & 3 gases'], foot: 'pp. 32–35 · Atlas p. 33' },
         { title: 'EVACUATION & KITS', bullets: ['RAMC, FANY & VAD nurses', 'RAP → ADS → CCS → Base', 'Brodie helmet & gas masks', 'Trains & smooth canal barges'], foot: 'pp. 36–37 · Focus p. 37' },
-        { title: 'SURGICAL BREAKTHROUGHS', bullets: ['Debridement & Carrel–Dakin', 'Thomas splint (80% → 20%)', '6 mobile X-ray vans at CCS', 'Cambrai blood & Gillies grafts'], foot: 'pp. 38–39 · Q2b p. 125' },
+        { title: 'SURGICAL BREAKTHROUGHS', bullets: ['Debridement & Carrel–Dakin', 'Thomas splint (80% → 20%)', '6 mobile X-ray vans at CCS', 'Cambrai blood & Gillies grafts'], foot: 'pp. 38–39 · Q2b p. 129' },
         { title: 'EXAMINER TIPS (Q1–Q2)', bullets: ['No antibiotics yet in 1914–18', 'Q2a: weigh content + NOP', 'Q2b: name real archive (WO 95)', '16 marks (~25 mins total)'], foot: 'pp. 40, 108 & 125' },
       ],
     },
@@ -2036,7 +2036,7 @@ export const MEDICINE_COLOUR_CONFIG = {
     boardLine: 'Aligned Nominatively to Edexcel 1HI0/11 (2026+)',
     subtitle: 'Circle R (re-read), A (practise), or G (exam-ready) across all 4 Thematic eras (Section B) and the Western Front (Section A).',
     startHereHtml: '<b>Start Here:</b> Master Timeline (<b>p.&nbsp;4</b>) &middot; Big Picture &amp; Quiz Scoreboard (<b>p.&nbsp;5</b>) &middot; Key Laws &amp; 16 Portraits (<b>pp.&nbsp;41–43</b>).',
-    mapBarRight: 'Visual Guides: pp. 11, 17, 23–24, 29, 31, 33, 37 &middot; Recall: pp. 44–97 &middot; Quiz: pp. 98–107 &middot; Exam &amp; Models: pp. 108–119 &middot; Timeline: pp. 120–124 &middot; Archives: p. 125',
+    mapBarRight: 'Visual Guides: pp. 11, 17, 23–24, 29, 31, 33, 37 &middot; Recall: pp. 46–99 &middot; Quiz: pp. 102–111 &middot; Exam &amp; Models: pp. 112–123 &middot; Timeline: pp. 124–128 &middot; Archives: p. 129',
     groups: [
       {
         ktNum: 1, heading: 'Era 1 · Medicine in Medieval England', years: 'c1250–c1500', rightMeta: '5 Spec Points · Section B',
@@ -2116,7 +2116,7 @@ export const MEDICINE_COLOUR_CONFIG = {
           { code: 'Sources Q2', label: 'Historical Enquiries', alt: true, rows: [
             { text: 'National & local sources: army, press, government, hospital, personal & statistics', topicIds: ['lesson_5_7'] },
             { text: 'Evaluating source strengths & limitations for enquiries (Q2a utility)', topicIds: ['lesson_5_7'] },
-            { text: 'Follow-up questions & selecting real archives (Q2b)', topicIds: ['lesson_5_7'], extraRef: 'Bank p. 125' },
+            { text: 'Follow-up questions & selecting real archives (Q2b)', topicIds: ['lesson_5_7'], extraRef: 'Bank p. 129' },
           ] },
         ],
       },
@@ -2125,7 +2125,7 @@ export const MEDICINE_COLOUR_CONFIG = {
   backCoverSpec: 'FOR EDEXCEL GCSE (9–1) HISTORY · c1250–PRESENT',
   backCoverHook: 'Revise visually. Recall from memory. Lock in every fact.',
   backCoverSub:
-    'A clear, structured 128-page full-colour revision guide covering Medicine in Britain (c1250–present) and the Western Front (1914–18) — built so every topic is easy to understand, recall from memory, and master with colour-annotated Grade 8–9 Paper 1 models.',
+    'A clear, structured 132-page full-colour revision guide covering Medicine in Britain (c1250–present) and the Western Front (1914–18) — built so every topic is easy to understand, recall from memory, and master with colour-annotated Grade 8–9 Paper 1 models.',
   backCoverBenefits: [
     '<b>1. Full-Colour Visual Guide &amp; Giant Atlas:</b> 27 illustrated topic pages with Open Lesson QRs, 6 Key Terms, Active Revision Studio tasks, Source Audio QRs, 7 visual comparison guides, a rotated Western Front atlas &amp; 16 portraits.',
     '<b>2. 27 Facing Write-In Recall Spreads:</b> Cover the left-hand 1-minute summary, recall key facts on spacious 8.5&nbsp;mm lines (or aloud with free audio QRs), then green-pen gaps fast.',
@@ -2137,7 +2137,7 @@ export const MEDICINE_COLOUR_CONFIG = {
   backCoverSeriesText: 'More Full-Colour GCSE Visual Revision & Active Recall Guides (Middle East · Cold War · Weimar · Elizabeth)',
   companionMockTitle: 'HistoryStep Full-Colour GCSE Visual Revision & Active Recall Series',
   companionMockNote:
-    'Scan the free QR code on p. 127 — or visit historystep.co.uk/?unit=edexcel_medicine — for timed Paper 1 practice, Western Front source tours, and browser-private Grade 8–9 model feedback with zero logins.',
+    'Scan the free QR code on p. 131 — or visit historystep.co.uk/?unit=edexcel_medicine — for timed Paper 1 practice, Western Front source tours, and browser-private Grade 8–9 model feedback with zero logins.',
   p80Subtitle: 'Three calm final checks before opening your Paper 1 booklet (1 hour 20 minutes · 52 marks including 4 SPaG).',
   p80Reminders: [
     ['1 · Lock Exact Historical Periods', 'Keep Medieval (c1250–c1500), Renaissance (c1500–c1700), 18th–19th Century (c1700–c1900), and Modern (c1900–present) sharply separated so every example matches the question dates.'],
@@ -2147,10 +2147,10 @@ export const MEDICINE_COLOUR_CONFIG = {
   p80IndexCols: [
     ['Part 1 · Visual Notes &amp; Atlas', 'pp. 6–40', '27 topic pages, 7 visual guides &amp; Western Front Atlas'],
     ['Reference Dossier', 'pp. 41–43', '16 Key Laws &amp; Milestones + 16 colour portraits'],
-    ['Part 2 · Active Recall', 'pp. 44–97', '27 facing Recall Keys &amp; 8.5 mm write-in sheets'],
-    ['80-Question Quiz &amp; Key', 'pp. 98–107', 'Non-MCQ retrieval check across all 5 topics'],
-    ['Paper 1 Exam &amp; Models', 'pp. 108–119', 'Quick-Map, Mock Paper (Sources A &amp; B) &amp; 7 Grade 8–9 models'],
-    ['Fillable Timeline &amp; Archives', 'pp. 120–125', '5 organiser pages (80-min clock) &amp; Q2(b) Archive Bank'],
+    ['Part 2 · Active Recall', 'pp. 44–99', 'Opener, tracker &amp; 27 Recall Spreads'],
+    ['80-Question Quiz &amp; Key', 'pp. 100–111', 'Opener, score log, Fix-It QRs &amp; Key'],
+    ['Paper 1 Exam &amp; Models', 'pp. 112–123', 'Quick-Map, Mock Paper (Sources A &amp; B) &amp; 7 Grade 8–9 models'],
+    ['Fillable Timeline &amp; Archives', 'pp. 124–129', '5 organiser pages (80-min clock) &amp; Q2(b) Archive Bank'],
   ],
   customTocLabels: {
     medieval_mind: 'Medieval Mind',
@@ -2370,7 +2370,7 @@ export const MEDICINE_COLOUR_CONFIG = {
 .med-p1-bar { background: var(--ivory); color: var(--navy); padding: 9px 12px; display: flex; flex-direction: column; gap: 2px; font-size: 8.6px; border-top: 2px solid var(--gold-bright); border-bottom: 1px solid #cbd5e1; text-align: center; }
 .med-p1-bar b { color: var(--gold); }
 
-/* Paper 1 Quick-Map (p. 108) & Practice Bank (p. 109) — Theme C cards */
+/* Paper 1 Quick-Map (p. 112) & Practice Bank (p. 113) — Theme C cards */
 .med-qmap-list { display: flex; flex-direction: column; gap: 7px; flex: 1 1 auto; }
 .med-qm-card {
   background: #F8FAFC; border: 1px solid #CBD5E1; border-left: 4px solid var(--c);
@@ -2403,7 +2403,7 @@ export const MEDICINE_COLOUR_CONFIG = {
 .med-epb-stem { font-family: 'Lora', serif; font-size: 11px; line-height: 1.4; color: var(--ink); }
 .med-epb-bul { margin-top: 5px; padding-left: 16px; font-size: 9.1px; line-height: 1.36; color: #334155; }
 
-/* p. 115 Western Front Q2b Archive & 7 Factors (v3 bumped typography: >=10.6–11.4px!) */
+/* p. 119 Western Front Q2b Archive & 7 Factors (v3 bumped typography: >=10.6–11.4px!) */
 .med-sec-lbl { font-size: 10.6px; font-weight: 800; letter-spacing: 0.05em; text-transform: uppercase; color: var(--navy); margin-bottom: 5px; }
 .med-q2b-box { background: var(--ivory); border-top: 2.5px solid var(--kt5); border-bottom: 1px solid #cbd5e1; padding: 10px 12px; }
 .med-q2b-steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
@@ -2613,7 +2613,7 @@ export const MEDICINE_COLOUR_CONFIG = {
 .v5-q2b-model { background: #FFFFFF; border-left: 3.5px solid var(--kt5); border-radius: 0 5px 5px 0; padding: 8px 11px; font-size: 10.25px; line-height: 1.35; color: #1E293B; }
 .v5-q2b-model b { color: var(--kt5); margin-right: 4px; }
 
-/* ---- v10 Paper 1 Exam Masterclass (pp. 108–119) Scoped Helpers ---- */
+/* ---- v10 Paper 1 Exam Masterclass (pp. 112–123) Scoped Helpers ---- */
 .med-time-bar { display: flex; height: 24px; border-radius: 4px; overflow: hidden; font-size: 8.4px; font-weight: 800; color: #FFFFFF; text-align: center; line-height: 24px; flex: 0 0 auto; }
 .med-stim-cap { font-size: 9.15px; line-height: 1.36; color: #475569; margin-top: 7px; font-style: italic; }
 .med-srcb-quote { font-size: 10.9px !important; line-height: 1.54 !important; display: flex; flex-direction: column; gap: 8px; margin-top: 5px; }
@@ -2636,43 +2636,43 @@ export const MEDICINE_COLOUR_CONFIG = {
 .med-q3b-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 .med-q3b-card { background: #FFFFFF; border-left: 3.5px solid var(--c, #7C2D12); border-radius: 0 5px 5px 0; padding: 6.5px 9px; font-size: 9.7px; line-height: 1.35; color: #1E293B; }
 .med-q3b-card > b { color: var(--c, #7C2D12); }
-.page[data-page="111"] .wm-prose p { font-size: 14.75px; line-height: 1.60; }
-.page[data-page="111"] .wm-call { padding: 12px 13px; }
-.page[data-page="111"] .med-tbl td { padding: 9.5px 9px; font-size: 10.2px; }
-.page[data-page="112"] .wm-prose { gap: 10px; padding: 11px 6px 10px 2px; }
-.page[data-page="112"] .wm-prose p { font-size: 13.7px; line-height: 1.51; }
-.page[data-page="112"] .wm-rail { gap: 10px; }
-.page[data-page="112"] .wm-call { padding: 11px 13px; }
-.page[data-page="112"] .wm-call p { font-size: 10.5px; line-height: 1.42; }
-.page[data-page="113"] .med-q2b-step { padding-bottom: 11px; }
-.page[data-page="113"] .med-tbl td { padding: 10.5px 8px; }
-.page[data-page="114"] .wm-prose { gap: 11px; padding: 13px 6px 12px 2px; }
-.page[data-page="114"] .wm-prose p { font-size: 14.35px; line-height: 1.56; }
-.page[data-page="114"] .wm-rail { gap: 10px; }
-.page[data-page="114"] .wm-call { padding: 10.5px 12px; }
-.page[data-page="114"] .wm-call p { font-size: 10.4px; line-height: 1.40; }
-.page[data-page="114"] .med-q3-bonus { padding: 9.5px 12px; }
-.page[data-page="114"] .med-q3b-card { padding: 8px 10px; font-size: 9.95px; line-height: 1.36; }
-.page[data-page="114"] .med-contrast { padding: 9.5px 12px; }
-.page[data-page="114"] .med-tbl td { padding: 8px 9px; font-size: 10.0px; line-height: 1.36; }
-.page[data-page="114"] .wng-ex-note { padding: 10px 14px; font-size: 10.2px; }
-.page[data-page="115"] .wm-prose { gap: 10px; padding: 11px 6px 10px 2px; }
-.page[data-page="115"] .wm-prose-12 p { font-size: 13.75px; line-height: 1.51; }
-.page[data-page="115"] .wm-rail { gap: 10px; }
-.page[data-page="115"] .wm-call { padding: 11px 13px; }
-.page[data-page="115"] .wm-call p { font-size: 10.5px; line-height: 1.42; }
-.page[data-page="116"] .wm-prose,
-.page[data-page="118"] .wm-prose { gap: 9px; padding: 11px 6px 10px 2px; }
-.page[data-page="116"] .wm-prose-essay p,
-.page[data-page="118"] .wm-prose-essay p { font-size: 14.0px; line-height: 1.50; }
-.page[data-page="116"] .wm-divider,
-.page[data-page="118"] .wm-divider { margin: 2px 0; }
-.page[data-page="116"] .wm-rail,
+.page[data-page="115"] .wm-prose p { font-size: 14.75px; line-height: 1.60; }
+.page[data-page="115"] .wm-call { padding: 12px 13px; }
+.page[data-page="115"] .med-tbl td { padding: 9.5px 9px; font-size: 10.2px; }
+.page[data-page="116"] .wm-prose { gap: 10px; padding: 11px 6px 10px 2px; }
+.page[data-page="116"] .wm-prose p { font-size: 13.7px; line-height: 1.51; }
+.page[data-page="116"] .wm-rail { gap: 10px; }
+.page[data-page="116"] .wm-call { padding: 11px 13px; }
+.page[data-page="116"] .wm-call p { font-size: 10.5px; line-height: 1.42; }
+.page[data-page="117"] .med-q2b-step { padding-bottom: 11px; }
+.page[data-page="117"] .med-tbl td { padding: 10.5px 8px; }
+.page[data-page="118"] .wm-prose { gap: 11px; padding: 13px 6px 12px 2px; }
+.page[data-page="118"] .wm-prose p { font-size: 14.35px; line-height: 1.56; }
 .page[data-page="118"] .wm-rail { gap: 10px; }
-.page[data-page="116"] .wm-call,
 .page[data-page="118"] .wm-call { padding: 10.5px 12px; }
-.page[data-page="116"] .wm-call p,
 .page[data-page="118"] .wm-call p { font-size: 10.4px; line-height: 1.40; }
+.page[data-page="118"] .med-q3-bonus { padding: 9.5px 12px; }
+.page[data-page="118"] .med-q3b-card { padding: 8px 10px; font-size: 9.95px; line-height: 1.36; }
+.page[data-page="118"] .med-contrast { padding: 9.5px 12px; }
+.page[data-page="118"] .med-tbl td { padding: 8px 9px; font-size: 10.0px; line-height: 1.36; }
+.page[data-page="118"] .wng-ex-note { padding: 10px 14px; font-size: 10.2px; }
+.page[data-page="119"] .wm-prose { gap: 10px; padding: 11px 6px 10px 2px; }
+.page[data-page="119"] .wm-prose-12 p { font-size: 13.75px; line-height: 1.51; }
+.page[data-page="119"] .wm-rail { gap: 10px; }
+.page[data-page="119"] .wm-call { padding: 11px 13px; }
+.page[data-page="119"] .wm-call p { font-size: 10.5px; line-height: 1.42; }
+.page[data-page="120"] .wm-prose,
+.page[data-page="122"] .wm-prose { gap: 9px; padding: 11px 6px 10px 2px; }
+.page[data-page="120"] .wm-prose-essay p,
+.page[data-page="122"] .wm-prose-essay p { font-size: 14.0px; line-height: 1.50; }
+.page[data-page="120"] .wm-divider,
+.page[data-page="122"] .wm-divider { margin: 2px 0; }
+.page[data-page="120"] .wm-rail,
+.page[data-page="122"] .wm-rail { gap: 10px; }
+.page[data-page="120"] .wm-call,
+.page[data-page="122"] .wm-call { padding: 10.5px 12px; }
+.page[data-page="120"] .wm-call p,
+.page[data-page="122"] .wm-call p { font-size: 10.4px; line-height: 1.40; }
 .med-spread-grid { display: grid; grid-template-columns: 1.66fr 1fr; gap: 10px 16px; align-items: start; flex: 1 1 auto; }
 .med-spread-cell { padding: 10px 8px 9px 2px; border-top: none; border-bottom: 0.9px solid #E2E8F0; gap: 5px; }
 .med-spread-cell:first-child { border-top: 2.5px solid #14233C; padding-top: 12px; }
@@ -2754,28 +2754,28 @@ section.page[data-page="38"] .vj-v .vv-c { font-size: 0; }
 section.page[data-page="38"] .vj-v .vv-c b { font-size: 7.6px; }
 section.page[data-page="38"] .vj-v .vv-c::after { font-size: 8.85px; content: " The Thomas splint raised broken-thigh survival from twenty to eighty per cent in a single year — proving simple mechanics sometimes beat high-tech tools."; }
 
-/* Recall sheets (incl. p. 53): bind TOP GREEN-PEN GAP heading to each era's own accent colour */
+/* Recall sheets (incl. p. 55): bind TOP GREEN-PEN GAP heading to each era's own accent colour */
 .bl-gap-head { color: var(--c) !important; }
 
-/* p. 97 (KT 5.7 source enquiry): replace 'Biggest shift:' with 'Most useful for Q2:' */
-section.page[data-page="97"] .bl-panel:first-child > .bl-ptitle + .bl-prompt { font-size: 0; }
-section.page[data-page="97"] .bl-panel:first-child > .bl-ptitle + .bl-prompt::before { content: "Most useful for Q2: "; font-size: 9.2px; }
-section.page[data-page="97"] .bl-panel:first-child > .bl-ptitle + .bl-prompt .bl-picks { font-size: 9.2px; }
-section.page[data-page="97"] .bl-panel:first-child > .bl-ptitle + .bl-prompt::after { content: " — Why?"; font-size: 9.2px; }
+/* p. 99 (KT 5.7 source enquiry): replace 'Biggest shift:' with 'Most useful for Q2:' */
+section.page[data-page="99"] .bl-panel:first-child > .bl-ptitle + .bl-prompt { font-size: 0; }
+section.page[data-page="99"] .bl-panel:first-child > .bl-ptitle + .bl-prompt::before { content: "Most useful for Q2: "; font-size: 9.2px; }
+section.page[data-page="99"] .bl-panel:first-child > .bl-ptitle + .bl-prompt .bl-picks { font-size: 9.2px; }
+section.page[data-page="99"] .bl-panel:first-child > .bl-ptitle + .bl-prompt::after { content: " — Why?"; font-size: 9.2px; }
 
-/* p. 112, 116, 118: refined model spacing with new lower-page contrast/checkpoint cards */
-section.page[data-page="112"] .wm-prose p { font-size: 13.0px; line-height: 1.46; }
-section.page[data-page="112"] .wm-call { padding: 9.5px 12px; }
-section.page[data-page="112"] .wm-call p { font-size: 10.1px; line-height: 1.38; }
-section.page[data-page="112"] .med-tbl td { padding: 6.5px 8px; font-size: 9.65px; line-height: 1.34; }
-section.page[data-page="116"] .wm-prose { gap: 10px; padding: 12px 6px 11px 2px; }
-section.page[data-page="116"] .wm-prose-essay p { font-size: 13.95px; line-height: 1.52; }
-section.page[data-page="118"] .wm-prose { gap: 11px; padding: 13px 6px 12px 2px; }
-section.page[data-page="118"] .wm-prose-essay p { font-size: 14.0px; line-height: 1.53; }
-section.page[data-page="116"] .wm-call,
-section.page[data-page="118"] .wm-call { padding: 10px 12px; }
-section.page[data-page="116"] .wm-call p,
-section.page[data-page="118"] .wm-call p { font-size: 10.25px; line-height: 1.39; }
+/* p. 116, 116, 118: refined model spacing with new lower-page contrast/checkpoint cards */
+section.page[data-page="116"] .wm-prose p { font-size: 13.0px; line-height: 1.46; }
+section.page[data-page="116"] .wm-call { padding: 9.5px 12px; }
+section.page[data-page="116"] .wm-call p { font-size: 10.1px; line-height: 1.38; }
+section.page[data-page="116"] .med-tbl td { padding: 6.5px 8px; font-size: 9.65px; line-height: 1.34; }
+section.page[data-page="120"] .wm-prose { gap: 10px; padding: 12px 6px 11px 2px; }
+section.page[data-page="120"] .wm-prose-essay p { font-size: 13.95px; line-height: 1.52; }
+section.page[data-page="122"] .wm-prose { gap: 11px; padding: 13px 6px 12px 2px; }
+section.page[data-page="122"] .wm-prose-essay p { font-size: 14.0px; line-height: 1.53; }
+section.page[data-page="120"] .wm-call,
+section.page[data-page="122"] .wm-call { padding: 10px 12px; }
+section.page[data-page="120"] .wm-call p,
+section.page[data-page="122"] .wm-call p { font-size: 10.25px; line-height: 1.39; }
 `,
 
   // Title, p.2, p.3, p.4, p.5 copy overrides
@@ -2786,9 +2786,9 @@ section.page[data-page="118"] .wm-call p { font-size: 10.25px; line-height: 1.39
   ],
   // p. 2 v2 Illustrated Journey: short, scannable checklist bullets (<= ~48 chars each)
   p2StepBullets: [
-    ['<b>20</b> thematic pages across 4 eras', '<b>7</b> Western Front pages + Ypres map (p. 33)', 'QR codes for lessons &amp; source audio', 'Key Laws (p. 41) &amp; 16 portraits (pp. 42–43)'],
+    ['<b>20</b> thematic pages across 4 eras', '<b>7</b> Western Front pages + Ypres map (p. 33)', 'Lesson, <b>Quick Story</b> &amp; Source Audio QRs', 'Key Laws (p. 41) &amp; 16 portraits (pp. 42–43)'],
     ['Cover the left-hand <b>Recall Key</b>', 'Write <b>3 facts</b> per pillar from memory', 'Or scan the <b>Audio QR</b> &amp; say it aloud', 'Uncover, then fix gaps in <b>green pen</b>'],
-    ['<b>80</b> quiz questions + Answer Key', 'Paper 1 mock with Sources A &amp; B (pp. 109–110)', '<b>7</b> colour-annotated Grade 8–9 models', '5-page visual timeline (pp. 120–124)'],
+    ['<b>80</b> quiz Qs + <b>Mark &amp; Fix</b> QRs', 'Paper 1 mock with Sources A &amp; B (pp. 113–114)', '<b>7</b> colour-annotated Grade 8–9 models', '5-page visual timeline (pp. 124–128)'],
   ],
   p2Steps: [
     [
@@ -2796,12 +2796,12 @@ section.page[data-page="118"] .wm-call p { font-size: 10.25px; line-height: 1.39
       'Master all <b>20 Thematic pages</b> (Medieval, Renaissance, 18th–19th Century, Modern) and <b>7 Western Front pages</b> — each with a top-right <b>Open Lesson QR</b>, <b>6 Key Terms</b>, <b>Active Revision Studio</b> scrap-paper tasks, <b>Source Audio QRs on every visual</b>, a <b>90&deg;-rotated Western Front &amp; Ypres Atlas</b> (p. 33), <b>7 bespoke visual guides</b>, Key Laws (p. 41), and <b>16 portraits</b> (pp. 42–43).',
     ],
     [
-      'Part 2 — 27 Facing Active Recall Spreads (Pages 44–97)',
+      'Part 2 — 27 Facing Active Recall Spreads (Pages 46–99)',
       'Every spread pairs a <b>Left-Hand 1-Min Recall Key</b> with a matching <b>Right-Hand 1-Min Recall Sheet</b>. Cover the left page, write 3 facts per pillar on spacious 8.5&nbsp;mm lines — OR scan the top-right <b>1-MIN AUDIO QR</b> and <b>say them out loud</b> — then check and fix every gap in <b>green pen</b>.',
     ],
     [
-      'Part 3 — 80 Quiz Qs, Paper 1 Masterclass & 5-Era Timeline (Pages 98–125)',
-      'Test all <b>80 Quick-Fire Retrieval Questions</b> (pp. 98–105), mark fast with the compact 2-page Answer Key (pp. 106–107), attempt our full <b>Paper 1 Mock Exam Paper</b> with Western Front Sources A &amp; B (pp. 108–110), study <b>7 colour-annotated Grade 8–9 models</b> (pp. 111–119), fill the <b>5-page Visual Timeline Organiser</b> (pp. 120–124 + 80-min Clock), and master Q2(b) archives &amp; 7 Factors (p. 125).',
+      'Part 3 — 80 Quiz Qs, Paper 1 Masterclass & 5-Era Timeline (Pages 102–129)',
+      'Test all <b>80 Quick-Fire Retrieval Questions</b> (pp. 102–109), mark fast with the compact 2-page Answer Key (pp. 110–111), attempt our full <b>Paper 1 Mock Exam Paper</b> with Western Front Sources A &amp; B (pp. 112–114), study <b>7 colour-annotated Grade 8–9 models</b> (pp. 115–123), fill the <b>5-page Visual Timeline Organiser</b> (pp. 124–128 + 80-min Clock), and master Q2(b) archives &amp; 7 Factors (p. 129).',
     ],
   ],
   p2RulesHeading: 'Three Golden Rules for Top-Band Paper 1 Writing',
@@ -2823,11 +2823,11 @@ section.page[data-page="118"] .wm-call p { font-size: 10.25px; line-height: 1.39
   p3MetaBot: `
     <tr class="kt-sep" style="--c:var(--navy);--w:#f1f5f9;--b:#cbd5e1;"><td colspan="7">Reference, Quizzes, Paper 1 Exam Guide &amp; 5-Era Fillable Timeline</td></tr>
     <tr class="meta-row"><td class="toc-code" style="--c:var(--navy);">REF</td><td>Key Laws &amp; Institutions (p. 41) &middot; Colour Who&rsquo;s Who — 16 Figures (pp. 42–43)</td><td class="toc-pg">pp. 41–43</td><td class="toc-pg">&mdash;</td><td class="c" style="--c:var(--navy);"><span class="chk-sq"></span></td><td class="c">&mdash;</td><td class="c">&mdash;</td></tr>
-    <tr class="meta-row"><td class="toc-code" style="--c:var(--kt4);">QUIZ</td><td>80 Quick-Fire Quiz Qs (pp. 98–105) &amp; Compact Answer Key (pp. 106–107)</td><td class="toc-pg">pp. 98–107</td><td class="toc-pg">&mdash;</td><td class="c">&mdash;</td><td class="c">&mdash;</td><td class="c" style="--c:var(--kt4);"><span class="chk-sq"></span></td></tr>
-    <tr class="meta-row"><td class="toc-code" style="--c:var(--gold);">EXAM</td><td>Paper 1 Quick-Map, Mock Paper &amp; 7 Colour-Annotated Models</td><td class="toc-pg">pp. 108–119</td><td class="toc-pg">&mdash;</td><td class="c" style="--c:var(--gold);"><span class="chk-sq"></span></td><td class="c">&mdash;</td><td class="c">&mdash;</td></tr>
-    <tr class="meta-row"><td class="toc-code" style="--c:var(--kt3);">ORG</td><td>5-Page Fillable Visual Timeline Organiser (pp. 120–124) + 80-Min Exam Clock</td><td class="toc-pg">pp. 120–124</td><td class="toc-pg">&mdash;</td><td class="c" style="--c:var(--kt3);"><span class="chk-sq"></span></td><td class="c">&mdash;</td><td class="c">&mdash;</td></tr>
-    <tr class="meta-row"><td class="toc-code" style="--c:var(--kt5);">ARCH</td><td>Western Front Q2(b) Follow-Up Archive &amp; 7 Factors Cheat-Sheet</td><td class="toc-pg">p. 125</td><td class="toc-pg">&mdash;</td><td class="c" style="--c:var(--kt5);"><span class="chk-sq"></span></td><td class="c">&mdash;</td><td class="c">&mdash;</td></tr>
-    <tr class="meta-row"><td class="toc-code" style="--c:#475569;">BACK</td><td>Picture Credits (p. 126) &middot; Free Audio Hub (p. 127) &middot; Command Words &amp; Details (p. 128)</td><td class="toc-pg">pp. 126–128</td><td class="toc-pg">&mdash;</td><td class="c">&mdash;</td><td class="c">&mdash;</td><td class="c">&mdash;</td></tr>`,
+    <tr class="meta-row"><td class="toc-code" style="--c:var(--kt4);">QUIZ</td><td>80 Quick-Fire Quiz Qs (pp. 102–109) &amp; Compact Answer Key (pp. 110–111)</td><td class="toc-pg">pp. 102–111</td><td class="toc-pg">&mdash;</td><td class="c">&mdash;</td><td class="c">&mdash;</td><td class="c" style="--c:var(--kt4);"><span class="chk-sq"></span></td></tr>
+    <tr class="meta-row"><td class="toc-code" style="--c:var(--gold);">EXAM</td><td>Paper 1 Quick-Map, Mock Paper &amp; 7 Colour-Annotated Models</td><td class="toc-pg">pp. 112–123</td><td class="toc-pg">&mdash;</td><td class="c" style="--c:var(--gold);"><span class="chk-sq"></span></td><td class="c">&mdash;</td><td class="c">&mdash;</td></tr>
+    <tr class="meta-row"><td class="toc-code" style="--c:var(--kt3);">ORG</td><td>5-Page Fillable Visual Timeline Organiser (pp. 124–128) + 80-Min Exam Clock</td><td class="toc-pg">pp. 124–128</td><td class="toc-pg">&mdash;</td><td class="c" style="--c:var(--kt3);"><span class="chk-sq"></span></td><td class="c">&mdash;</td><td class="c">&mdash;</td></tr>
+    <tr class="meta-row"><td class="toc-code" style="--c:var(--kt5);">ARCH</td><td>Western Front Q2(b) Follow-Up Archive &amp; 7 Factors Cheat-Sheet</td><td class="toc-pg">p. 129</td><td class="toc-pg">&mdash;</td><td class="c" style="--c:var(--kt5);"><span class="chk-sq"></span></td><td class="c">&mdash;</td><td class="c">&mdash;</td></tr>
+    <tr class="meta-row"><td class="toc-code" style="--c:#475569;">BACK</td><td>Picture Credits (p. 130) &middot; Free Audio Hub (p. 131) &middot; Command Words &amp; Details (p. 132)</td><td class="toc-pg">pp. 130–132</td><td class="toc-pg">&mdash;</td><td class="c">&mdash;</td><td class="c">&mdash;</td><td class="c">&mdash;</td></tr>`,
   quizScoreboard: [
     ['Medieval & Renaissance (98–99)', 'var(--kt1)'],
     ['18th–19th Century (100–101)', 'var(--kt3)'],
@@ -2980,10 +2980,10 @@ section.page[data-page="118"] .wm-call p { font-size: 10.25px; line-height: 1.39
   refSequence: [
     { kind: 'treaties' },          // p. 41 (R) Key Laws, Breakthroughs & Institutions
     { kind: 'whos-who', pIdx: 0 }, // p. 42 (V) Portraits 1–8
-    { kind: 'whos-who', pIdx: 1 }, // p. 43 (R) Portraits 9–16 -> Part 2 starts on EVEN p. 44!
+    { kind: 'whos-who', pIdx: 1 }, // p. 43 (R) Portraits 9–16 -> Part 2 starts on EVEN p. 46!
   ],
   extraPostOrgPages: [
-    { key: 'wf_q2b_factors', ktNum: 5 }, // p. 125 (R) -> p. 126 Credits, p. 127 Hub, p. 128 Back!
+    { key: 'wf_q2b_factors', ktNum: 5 }, // p. 129 (R) -> p. 130 Credits, p. 131 Hub, p. 132 Back!
   ],
 
   // 1 Giant 90°-Rotated Full-Page Vector GIS Atlas (p. 33) — 9.5–11.5 pt print text!
@@ -4307,7 +4307,7 @@ section.page[data-page="118"] .wm-call p { font-size: 10.25px; line-height: 1.39
         ]},
         { h: '3 · Q2b (4m) — Picking the Right Archive', b: [
           '**Match record to question:** Want **casualty totals?** → *Army statistics / hospital books*. Want **daily mud reality?** → *Diaries or photos*. Want **new surgery?** → *BMJ / Lancet articles*.',
-          '**Full 4-step guide:** Check our dedicated **Q2(b) Archive Cheat-Sheet on p. 125**!',
+          '**Full 4-step guide:** Check our dedicated **Q2(b) Archive Cheat-Sheet on p. 129**!',
           '**Name real records:** Cite *RAMC War Diaries (WO 95)* or *CCS Admission Books* — never vague “websites”.',
         ]},
       ],
@@ -4315,7 +4315,7 @@ section.page[data-page="118"] .wm-call p { font-size: 10.25px; line-height: 1.39
         ['**Cross-checking types wins marks:** pairing emotional diaries with dry army statistics balances limits.', 'Even censored newspapers reveal *what the public was told* at home.'],
         ['**Never call a source “useless” or “biased = bad”.** Always explain *what it IS useful for*.', 'Generic answers like “a museum” or “RAMC records” drop marks on Q2(b).'],
       ],
-      sig: ['**Worth 12 of the 16 Section A marks** (Q2a 8m + Q2b 4m) — pure exam technique!', 'Review exact real archives & 4-step recipe on **p. 125**.'],
+      sig: ['**Worth 12 of the 16 Section A marks** (Q2a 8m + Q2b 4m) — pure exam technique!', 'Review exact real archives & 4-step recipe on **p. 129**.'],
       figures: [['BMJ / Lancet', 'Peer-checked medical journals'], ['TNA (WO 95)', 'RAMC War Diaries archive']],
       terms: [
         ['NOP', 'Nature, Origin, Purpose'], ['Censorship', 'Wartime press control'],
@@ -4362,7 +4362,7 @@ section.page[data-page="118"] .wm-call p { font-size: 10.25px; line-height: 1.39
     {
       badge: 'KT 1',
       title: 'Medieval & Renaissance Britain',
-      subtitle: 'KT 1.1–2.5 · Cover answers on p. 106 · 1 mark per exact fact',
+      subtitle: 'KT 1.1–2.5 · Cover answers on p. 110 · 1 mark per exact fact',
       questions: [
         { num: 1, q: 'Where were confirmed medieval leprosy sufferers forced to live in exile?', a: 'Isolated Lazar houses outside city walls', keywords: ['Lazar houses'] },
         { num: 2, q: 'Which star chart did medieval doctors check before cutting a vein?', a: 'Zodiac Man chart', keywords: ['Zodiac Man'] },
@@ -4389,7 +4389,7 @@ section.page[data-page="118"] .wm-call p { font-size: 10.25px; line-height: 1.39
     {
       badge: 'KT 2',
       title: '18th–19th Century Britain',
-      subtitle: 'KT 3.1–3.5 · Cover answers on p. 106 · 1 mark per exact fact',
+      subtitle: 'KT 3.1–3.5 · Cover answers on p. 110 · 1 mark per exact fact',
       questions: [
         { num: 21, q: 'In what year did Louis Pasteur publish his Germ Theory?', a: '1861', keywords: ['1861'] },
         { num: 22, q: 'Which glass apparatus did Pasteur use to disprove spontaneous generation?', a: 'Swan-neck flasks', keywords: ['Swan-neck flasks'] },
@@ -4416,7 +4416,7 @@ section.page[data-page="118"] .wm-call p { font-size: 10.25px; line-height: 1.39
     {
       badge: 'KT 3',
       title: 'Modern Britain (c1900–present)',
-      subtitle: 'KT 4.1–4.5 · Cover answers on p. 107 · 1 mark per exact fact',
+      subtitle: 'KT 4.1–4.5 · Cover answers on p. 111 · 1 mark per exact fact',
       questions: [
         { num: 41, q: 'Which 1952 King’s College X-ray image proved DNA’s helical spiral?', a: 'Photograph 51 (taken by Rosalind Franklin)', keywords: ['Photograph 51', 'Franklin'] },
         { num: 42, q: 'Who built the 1953 double-helix DNA model in Cambridge?', a: 'Francis Crick and James Watson', keywords: ['Crick', 'Watson'] },
@@ -4443,7 +4443,7 @@ section.page[data-page="118"] .wm-call p { font-size: 10.25px; line-height: 1.39
     {
       badge: 'MIXED',
       title: 'Western Front & Synoptic Mixed',
-      subtitle: 'KT 5.1–5.7 + Cross-Era Links · Cover answers on p. 107',
+      subtitle: 'KT 5.1–5.7 + Cross-Era Links · Cover answers on p. 111',
       questions: [
         { num: 61, q: 'Why did Flanders clay around Ypres create deadly evacuation delays?', a: 'Rain turned craters into liquid mud trapping stretchers', keywords: ['liquid mud', 'stretchers'] },
         { num: 62, q: 'What underground hospital at Arras sheltered 700 beds beneath shellfire?', a: 'Thompson’s Cave in the dry Arras chalk quarries', keywords: ['Thompson’s Cave', 'chalk'] },
@@ -4687,17 +4687,17 @@ section.page[data-page="118"] .wm-call p { font-size: 10.25px; line-height: 1.39
   ],
 
   // Back cover Look Inside miniatures (promoted Upright Western Front Atlas + Grade 8-9 Model Answer!)
-  lookInsidePages: { v1: 6, map: 33, blurt: 112 },
+  lookInsidePages: { v1: 6, map: 33, blurt: 116 },
   lookInsideRotateMap: true,
   lookInsideLabels: ['Full-Colour Topic Page', 'Western Front Atlas Map', 'Grade 8–9 Model Answer'],
 
   amazonDescriptionHtml: `<p><b>Stop passive highlighting &mdash; turn every 10-minute revision session into active exam recall.</b></p>
 <p><b>All-in-One Value:</b> Replaces a separate revision guide, write-in active recall workbook, mock exam paper, and audio app in one book &mdash; no need to buy two or three separate guides.</p>
-<p>Designed in one calm, structured study flow inside a <b>128-page full-colour 8.5 &times; 11 in paperback</b>, this HistoryStep guide pairs clear visual notes with a <b>giant full-page Western Front &amp; Ypres Atlas map</b>, <b>7 bespoke visual comparison &amp; flowchart guides</b>, <b>27 facing Active Recall spreads</b>, <b>80 quick-fire retrieval questions</b> with a compact 2-page Answer Key, a <b>complete Paper 1 Mock Exam Paper (with Western Front Sources A &amp; B) plus 7 colour-annotated Grade 8&ndash;9 model answers</b>, a <b>5-page Fillable Visual Knowledge Organiser Timeline</b>, and a Q2(b) Archive &amp; 7 Factors cheat-sheet.</p>
+<p>Designed in one calm, structured study flow inside a <b>132-page full-colour 8.5 &times; 11 in paperback</b>, this HistoryStep guide pairs clear visual notes with a <b>giant full-page Western Front &amp; Ypres Atlas map</b>, <b>7 bespoke visual comparison &amp; flowchart guides</b>, <b>27 facing Active Recall spreads</b>, <b>80 quick-fire retrieval questions</b> with a compact 2-page Answer Key, a <b>complete Paper 1 Mock Exam Paper (with Western Front Sources A &amp; B) plus 7 colour-annotated Grade 8&ndash;9 model answers</b>, a <b>5-page Fillable Visual Knowledge Organiser Timeline</b>, and a Q2(b) Archive &amp; 7 Factors cheat-sheet.</p>
 <ul>
   <li><b>Full-Colour Visual Notes, 7 Visual Focuses &amp; Giant Atlas Map (pp. 6&ndash;43):</b> <b>27 structured topic pages</b> (Medieval to Modern Britain + Western Front 1914&ndash;18), <b>7 bespoke visual guides</b> (Four Humours Wheel, 1349 vs 1665 Plague Diptych, John Snow&rsquo;s 1854 Spot Map &amp; Bazalgette Cutaway, Surgical Breakthrough Flowchart, Penicillin Chain, 775-Year Matrix &amp; Evacuation Blueprint), a <b>giant full-page Western Front &amp; Ypres Atlas map</b> (p. 33, turn sideways for uncluttered geography), 16 key laws &amp; 16 colour portraits.</li>
-  <li><b>27 Facing Active Recall Spreads + 5-Minute Parent Check (pp. 44&ndash;97):</b> Every left-hand <b>1-Min Recall Key</b> sits directly opposite a spacious right-hand <b>8.5&nbsp;mm write-in Recall Sheet</b>. Parents with zero History background can hold the left key while their teenager recalls aloud, then green-pen gaps immediately.</li>
-  <li><b>Built-In Paper 1 Mock Exam, 7 Colour-Annotated Models &amp; 80-Q Quiz (pp. 98&ndash;125):</b> 80 quick-fire questions with a bolded 2-page Answer Key, a Paper 1 Quick-Map, a full <b>Paper 1 Mock Exam Paper</b> embedding Western Front Sources A &amp; B directly on the page, <b>7 colour-annotated Grade 8&ndash;9 model answers</b> (Q1a/b, Q2a, Q2b, Q3, Q4 &amp; facing 16+4 SPaG spreads for Q5 and Q6), a <b>5-page Fillable Visual Timeline &amp; 80-Minute Exam Clock</b>, plus the Q2(b) Archive &amp; 7 Factors cheat-sheet.</li>
+  <li><b>27 Facing Active Recall Spreads + 5-Minute Parent Check (pp. 46&ndash;99):</b> Every left-hand <b>1-Min Recall Key</b> sits directly opposite a spacious right-hand <b>8.5&nbsp;mm write-in Recall Sheet</b>. Parents with zero History background can hold the left key while their teenager recalls aloud, then green-pen gaps immediately.</li>
+  <li><b>Built-In Paper 1 Mock Exam, 7 Colour-Annotated Models &amp; 80-Q Quiz (pp. 102&ndash;129):</b> 80 quick-fire questions with a bolded 2-page Answer Key, a Paper 1 Quick-Map, a full <b>Paper 1 Mock Exam Paper</b> embedding Western Front Sources A &amp; B directly on the page, <b>7 colour-annotated Grade 8&ndash;9 model answers</b> (Q1a/b, Q2a, Q2b, Q3, Q4 &amp; facing 16+4 SPaG spreads for Q5 and Q6), a <b>5-page Fillable Visual Timeline &amp; 80-Minute Exam Clock</b>, plus the Q2(b) Archive &amp; 7 Factors cheat-sheet.</li>
   <li><b>Included British Two-Voice Studio Audio &amp; Online Companion:</b> Scan inside the book with any phone camera for calm two-voice topic recaps, guided museum source audio tours, interactive 5-ring mind maps &amp; extra practice &mdash; no app, no login, no subscription.</li>
 </ul>
 <p><b>Studying other Edexcel GCSE History units?</b> Also in the HistoryStep Full-Colour Series: Weimar &amp; Nazi Germany (Paper 3), The Cold War (Paper 2), Conflict in the Middle East (Paper 2), and Early Elizabethan England (Paper 2).</p>
@@ -4735,5 +4735,5 @@ section.page[data-page="118"] .wm-call p { font-size: 10.25px; line-height: 1.39
   ],
 
   // Key pages exported to PNG previews for full Eyes-First visual inspection via read_file
-  previewShotPages: [1, 2, 3, 4, 5, 6, 11, 17, 23, 24, 29, 31, 33, 37, 40, 41, 42, 43, 44, 45, 98, 106, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 124, 125, 126, 127, 128],
+  previewShotPages: [1, 2, 3, 4, 5, 6, 11, 17, 23, 24, 29, 31, 33, 37, 40, 41, 42, 43, 44, 45, 46, 47, 100, 101, 102, 110, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 128, 129, 130, 131, 132],
 };

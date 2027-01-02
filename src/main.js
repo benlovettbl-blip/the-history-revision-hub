@@ -1605,6 +1605,23 @@ const bootHistoryHubApp = async () => {
     });
   }
 
+  // Direct Cinema Quick Story Deep-Link (?unit=...&lesson=...&story=1)
+  const storyParam = (urlParams.get('story') || urlParams.get('cinema') || '').trim();
+  if (storyParam && !matParam) {
+    const uId = unit || 'eee';
+    const targetStory =
+      storyParam === 'true' || storyParam === '1'
+        ? initialLesson || 'lesson_1'
+        : storyParam;
+    import('./infographic_viewer.js').then(() => {
+      setTimeout(() => {
+        if (typeof window.openLessonInfographicModal === 'function') {
+          window.openLessonInfographicModal(targetStory, uId, { initialMode: 'interactive' });
+        }
+      }, 140);
+    });
+  }
+
   // Direct "Go Deeper" / KS2 "History Detective" Extension Sheet Overlay (?extension=<slug>)
   // Strict KS2 allow-list is enforced inside loadExtensionSheetData() against the loaded sheet's keyStage + unitId.
   const extensionParam = (urlParams.get('extension') || '').trim();

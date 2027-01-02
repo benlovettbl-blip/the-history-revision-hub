@@ -139,7 +139,7 @@ function renderEeeStudio(esc, cards, accentHex = '#1B4D3E') {
   <div class="v5c-studio st-mode-b" style="--c:${accentHex};margin-bottom:4px;">
     <div class="st-hdr">
       <span class="st-hdr-l">Active Revision Studio &middot; Try on Scrap Paper</span>
-      <span class="st-hdr-r">Keep Part 1 clean &middot; Write in Part 2 (pp. 38–61)</span>
+      <span class="st-hdr-r">Keep Part 1 clean &middot; Write in Part 2 (pp. 40–63)</span>
     </div>
     <div class="st-grid">
       ${cards.map(([tag, title, body, cue], i) => `
@@ -1261,9 +1261,9 @@ async function renderEeeExamPages(h) {
   <section class="page ${c79.sideCls} cf-page" data-page="${pBon}" data-kind="exam-practice-bank" style="--c:${P.kt[1].main};">
     <header class="vh" style="--c:${P.kt[1].main};">
       <div class="vh-main">
-        <div class="vh-kt">Paper 2B Extra Practice Bank &middot; Zero Overlap With Mock Paper (p. 73) &middot; Exercise Book</div>
+        <div class="vh-kt">Paper 2B Extra Practice Bank &middot; Zero Overlap With Mock Paper (p. 77) &middot; Exercise Book</div>
         <h1>6 Fresh Bonus Exam Stems (1558–1588)</h1>
-        <div class="vh-q">Tackle one timed stem a week after completing your Part 2 Recall spreads (pp. 38–61) for exam-ready fluency.</div>
+        <div class="vh-q">Tackle one timed stem a week after completing your Part 2 Recall spreads (pp. 40–63) for exam-ready fluency.</div>
       </div>
       <div class="vh-hub">
         <div class="vh-num-pill"><b>6 Qs</b><span>BONUS</span></div>
@@ -1285,7 +1285,7 @@ async function renderEeeExamPages(h) {
 
         <div class="cw-navy-callout" style="padding:12px 15px;">
           <div class="cw-nc-k">&#9733; HOW TO SELF-MARK ANY BONUS STEM IN 3 MINUTES</div>
-          <div class="cw-nc-b">Scan the QR on <b>p.&nbsp;85</b> for free online self-check feedback at <b>historystep.co.uk</b>, or tick three essentials in green pen: <b>(1)</b> exact Tudor dates/figures, <b>(2)</b> a 3rd aspect past the two bullets, and <b>(3)</b> a decisive weighed judgement tied to the stem words.</div>
+          <div class="cw-nc-b">Scan the QR on <b>p.&nbsp;89</b> for free online self-check feedback at <b>historystep.co.uk</b>, or tick three essentials in green pen: <b>(1)</b> exact Tudor dates/figures, <b>(2)</b> a 3rd aspect past the two bullets, and <b>(3)</b> a decisive weighed judgement tied to the stem words.</div>
         </div>
 
         <div class="wng-ex-note" style="padding:11px 14px;font-size:9.6px;">
@@ -1302,13 +1302,13 @@ async function renderEeeExamPages(h) {
 export const EEE_COLOUR_CONFIG = {
   unitId: 'eee',
   slug: 'early-elizabethan-england',
-  editionId: 'HS-CRB-EEE-COLOUR-86P-V1',
-  versionLabel: 'v1',
+  editionId: 'HS-CRB-EEE-COLOUR-90P-V2',
+  versionLabel: 'v2',
   designTheme: 'C',
   interiorBleed: true,
   fileBase: 'HistoryStep-Early-Elizabethan-England-Colour-Active-Recall-KDP',
-  uploadSheetFile: 'KDP_UPLOAD_SHEET_EEE_COLOUR_86P_V1.md',
-  pageCount: 86,
+  uploadSheetFile: 'KDP_UPLOAD_SHEET_EEE_COLOUR_90P_V2.md',
+  pageCount: 90,
   examPageCount: 8,
   paperType: 'p2b',
   expectedQuizQs: 80,
@@ -1342,7 +1342,7 @@ export const EEE_COLOUR_CONFIG = {
     ['3. Master', '80 Qs + 4 Colour Models'],
   ],
   coverFootBold: 'Revise · Recall · Master Paper 2B',
-  coverFootSub: '86 Full-Colour Pages · Active Recall & Grade 8–9 Models · Paper 2 (1HI0/B4)',
+  coverFootSub: '90 Full-Colour Pages · Active Recall & Grade 8–9 Models · Paper 2 (1HI0/B4)',
   coverEras: [
     ['1558–1569', 'Settlement & Mary Stuart'],
     ['1569–1588', 'Plots, Spain & Armada'],
@@ -1612,25 +1612,25 @@ export const EEE_COLOUR_CONFIG = {
 .page[data-page="37"] .ww-card { grid-template-columns: 122px 1fr !important; padding: 8px 0 !important; }
 .page[data-page="36"] .ww-card img,
 .page[data-page="37"] .ww-card img { width: 122px !important; height: 158px !important; }
-/* p. 39 inline verdict checkbox breathing room & pp. 80-83 Word Bank checkbox gap */
+/* p. 41 inline verdict checkbox breathing room & pp. 84-87 Word Bank checkbox gap */
 .bl-picks { gap: 11px !important; margin: 0 6px !important; }
 .bl-conf { gap: 12px !important; }
 .bl-picks .chk-sq, .bl-conf .chk-sq { margin-right: 4.5px !important; }
 .fto-wb .wb-sq { margin-right: 3.5px !important; }
-/* Pin footers on pp. 72, 79, 85, 86 and balance callout rails on pp. 75-77 */
-.page[data-page="72"] .run-foot,
-.page[data-page="79"] .run-foot,
-.page[data-page="85"] .run-foot,
-.page[data-page="86"] .run-foot { margin-top: auto !important; }
+/* Pin footers on pp. 76, 79, 85, 86 and balance callout rails on pp. 79-81 */
+.page[data-page="76"] .run-foot,
+.page[data-page="83"] .run-foot,
+.page[data-page="89"] .run-foot,
+.page[data-page="90"] .run-foot { margin-top: auto !important; }
 .page[data-kind="exam-model"] .wm-rail { justify-content: flex-start !important; gap: 11px !important; }
-.page[data-page="77"] .wm-rail { justify-content: space-between !important; gap: 13px !important; }
-.page[data-page="78"] .cw-cr-bad,
-.page[data-page="78"] .cw-cr-good { justify-content: flex-start !important; gap: 8px !important; padding: 11px 13px !important; }
-.page[data-page="78"] .cw-cr-bad p { font-size: 12.6px !important; line-height: 1.5 !important; }
-.page[data-page="78"] .cw-cr-good p { font-size: 12.8px !important; line-height: 1.5 !important; }
-.page[data-page="78"] .cw-cr-bad small { background: #FEF3C7; padding: 6px 9px; border-radius: 4px; margin-top: auto; color: #78350F !important; }
-.page[data-page="78"] .cw-good-why { font-size: 9px; line-height: 1.36; color: #166534; background: #DCFCE7; padding: 6px 9px; border-radius: 4px; margin-top: auto; }
-.page[data-page="78"] .cw-l3-check { padding: 12px 15px !important; }
+.page[data-page="81"] .wm-rail { justify-content: space-between !important; gap: 13px !important; }
+.page[data-page="82"] .cw-cr-bad,
+.page[data-page="82"] .cw-cr-good { justify-content: flex-start !important; gap: 8px !important; padding: 11px 13px !important; }
+.page[data-page="82"] .cw-cr-bad p { font-size: 12.6px !important; line-height: 1.5 !important; }
+.page[data-page="82"] .cw-cr-good p { font-size: 12.8px !important; line-height: 1.5 !important; }
+.page[data-page="82"] .cw-cr-bad small { background: #FEF3C7; padding: 6px 9px; border-radius: 4px; margin-top: auto; color: #78350F !important; }
+.page[data-page="82"] .cw-good-why { font-size: 9px; line-height: 1.36; color: #166534; background: #DCFCE7; padding: 6px 9px; border-radius: 4px; margin-top: auto; }
+.page[data-page="82"] .cw-l3-check { padding: 12px 15px !important; }
 .cw-stat-strip { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; text-align: center; }
 .cw-stat-c > div { background: #FFFFFF; border: 1px solid #CBD5E1; border-top: 2.5px solid var(--c); border-radius: 0 0 6px 6px; padding: 8px 6px; }
 .cw-stat-strip b { display: block; font-family: 'Lora', serif; font-size: 16.5px; color: var(--c); line-height: 1.1; }
@@ -1677,7 +1677,7 @@ export const EEE_COLOUR_CONFIG = {
 .cw-mock-inner .wng-plan-strip { padding: 12px 14px; }
 .page .wm-prose.eee-prose-12 p { font-size: 12.0px !important; line-height: 1.50 !important; margin-bottom: 9px !important; }
 .page .wm-prose.eee-prose-16 p { font-size: 11.45px !important; line-height: 1.44 !important; margin-bottom: 8px !important; }
-.page[data-page="74"] .wng-mod-inner { gap: 10px !important; }
+.page[data-page="78"] .wng-mod-inner { gap: 10px !important; }
 .cw-ps-hd { font-size: 8.2px; font-weight: 800; letter-spacing: 0.07em; color: #14233C; margin-bottom: 6px; }
 .cw-ps-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
 .cw-ps-grid > div { background: #FFFFFF; border: 0.8px solid #CBD5E1; border-top: 2px solid #1B4D3E; border-radius: 0 0 4px 4px; padding: 6.5px 8px; }
@@ -1756,9 +1756,9 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
 
   // p. 2 v2 Illustrated Journey: short, scannable checklist bullets (<= ~48 chars each)
   p2StepBullets: [
-    ['<b>12</b> colour topic pages + Key Terms', '<b>7</b> full-colour maps &amp; 7 focus pages', 'QR codes for lessons &amp; source audio', '14 Laws (p. 33), Trap Buster (p. 35) &amp; 16 portraits'],
+    ['<b>12</b> colour topic pages + Key Terms', '<b>7</b> full-colour maps &amp; 7 focus pages', 'Lesson, <b>Quick Story</b> &amp; Source Audio QRs', '14 Laws (p. 33), Trap Buster (p. 35) &amp; 16 portraits'],
     ['Cover the left-hand <b>Recall Key</b>', 'Write <b>3 facts</b> per pillar from memory', 'Or scan the <b>Audio QR</b> &amp; say it aloud', 'Uncover, then fix gaps in <b>green pen</b>'],
-    ['<b>80</b> quiz questions + Answer Key', 'Paper 2B mock paper (p. 73)', '<b>4</b> Grade 8–9 models &amp; Upgrade Clinic', '4-page fillable timeline (pp. 80–83)'],
+    ['<b>80</b> quiz Qs + <b>Mark &amp; Fix</b> QRs', 'Paper 2B mock paper (p. 77)', '<b>4</b> Grade 8–9 models &amp; Upgrade Clinic', '4-page fillable timeline (pp. 84–87)'],
   ],
   p2Steps: [
     [
@@ -1766,12 +1766,12 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
       'Start with the <b>1533–1558 Tudor Inheritance</b> setup (p. 6), then master all <b>12 examined colour topic pages</b> — each with a top-right <b>Open Lesson QR</b>, <b>6 Key Terms</b>, <b>Active Revision Studio</b> tasks, and <b>Source Audio QRs on voiced plates</b> — plus <b>7 full-colour GIS maps</b>, <b>7 visual focus pages</b>, 14 Laws &amp; Treaties (p. 33), Threat Wave (p. 34), Trap Buster (p. 35) &amp; 16 portraits (pp. 36–37).',
     ],
     [
-      'Part 2 — 12 Facing Active Recall Spreads (Pages 38–61)',
+      'Part 2 — 12 Facing Active Recall Spreads (Pages 40–63)',
       'Every spread pairs a <b>Left-Hand 1-Min Recall Key</b> with a matching <b>Right-Hand 1-Min Recall Sheet</b>. Cover the left page, write 3 facts per pillar on spacious 8.5&nbsp;mm lines — OR scan the top-right <b>1-MIN AUDIO QR</b> and <b>say them out loud</b> — then check and fix every gap in <b>green pen</b>.',
     ],
     [
-      'Part 3 — 80 Quiz Qs, Mock Paper, Models & Timeline (Pages 62–83)',
-      'Test all <b>80 Quick-Fire Retrieval Questions</b> (pp. 62–69) with the compact 2-page Answer Key (pp. 70–71), attempt our clean <b>Paper 2B Mock Exam Paper</b> (p. 73), study <b>4 colour-annotated Grade 8–9 models &amp; Upgrade Clinic</b> (pp. 74–78), try <b>6 bonus stems</b> (p. 79), and complete the <b>4-page Fillable Timeline</b> (pp. 80–83).',
+      'Part 3 — 80 Quiz Qs, Mock Paper, Models & Timeline (Pages 66–87)',
+      'Test all <b>80 Quick-Fire Retrieval Questions</b> (pp. 66–73) with the compact 2-page Answer Key (pp. 74–75), attempt our clean <b>Paper 2B Mock Exam Paper</b> (p. 77), study <b>4 colour-annotated Grade 8–9 models &amp; Upgrade Clinic</b> (pp. 78–82), try <b>6 bonus stems</b> (p. 83), and complete the <b>4-page Fillable Timeline</b> (pp. 84–87).',
     ],
   ],
   p2RulesHeading: 'Three Golden Rules for Top-Band Elizabethan Writing',
@@ -1796,7 +1796,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
     boardLine: 'Independently Mapped to Edexcel 1HI0/B4 (2026+)',
     subtitle: 'Circle R (re-read), A (practise), or G (exam-ready) — every point links directly to Part 1 and its Part 2 Recall spread (R).',
     startHereHtml: '<b>Start Here:</b> Master Timeline (<b>p.&nbsp;4</b>) &middot; Story Map &amp; Quiz Scoreboard (<b>p.&nbsp;5</b>) &middot; Tudor Context Setup (<b>p.&nbsp;6</b>).',
-    mapBarRight: 'Maps: pp. 8, 12, 14, 16, 22, 29, 31 &middot; Focus &amp; Ref: pp. 10, 17, 20, 23, 25, 27, 32–37 &middot; Recall: pp. 38–61 &middot; Quiz: pp. 62–71 &middot; Mock &amp; Models: pp. 72–79 &middot; Timeline: pp. 80–83 &middot; Back: pp. 84–86',
+    mapBarRight: 'Maps: pp. 8, 12, 14, 16, 22, 29, 31 &middot; Focus &amp; Ref: pp. 10, 17, 20, 23, 25, 27, 32–37 &middot; Recall: pp. 40–63 &middot; Quiz: pp. 66–75 &middot; Mock &amp; Models: pp. 76–83 &middot; Timeline: pp. 84–87 &middot; Back: pp. 88–90',
     groups: [
       {
         ktNum: 1,
@@ -1929,10 +1929,10 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
   p5BarLeft: '<b>PAPER 2B AT A GLANCE (2026+):</b> 55 mins &middot; 32 marks &middot; 20% of GCSE &middot; <b style="color:#fff;">Zero Sources &middot; Zero SPaG</b>',
   p5BarRight: 'Q1a/b (2+2m) &middot; Q2 Explain Why (12m) &middot; Q3 OR Q4 (16m)',
   quizScoreboard: [
-    ['Key Topic 1 (pp. 62–63)', 'var(--kt1)'],
-    ['Key Topic 2 (pp. 64–65)', 'var(--kt2)'],
-    ['Key Topic 3 (pp. 66–67)', 'var(--kt3)'],
-    ['Synoptic Mix (pp. 68–69)', 'var(--navy)'],
+    ['Key Topic 1 (pp. 66–67)', 'var(--kt1)'],
+    ['Key Topic 2 (pp. 68–69)', 'var(--kt2)'],
+    ['Key Topic 3 (pp. 70–71)', 'var(--kt3)'],
+    ['Synoptic Mix (pp. 72–73)', 'var(--navy)'],
   ],
   p5StoryRoute: {
     kicker: 'Big-Picture Story Route · 12 Stops Across 1558–1588',
@@ -3440,7 +3440,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
 
   // Back Cover & Back Matter (pp. 84–86 — ZERO bulk-order copy, ZERO "Official", ZERO "Blurt"!)
   backCoverSpec: 'FOR EDEXCEL GCSE (9–1) HISTORY · 1558–1588',
-  backCoverSub: 'A clear, structured 86-page full-colour revision guide designed so every Elizabethan topic is easy to understand, test from memory, and master with colour-annotated Paper 2B models.',
+  backCoverSub: 'A clear, structured 90-page full-colour revision guide designed so every Elizabethan topic is easy to understand, test from memory, and master with colour-annotated Paper 2B models.',
   backCoverBenefits: [
     `<b>1. Visual Revision Guide + 7 Full-Page Maps:</b> 12 colour topic pages (+ 1533–58 setup) with Open Lesson QRs, 6 Key Terms, Active Revision Studio tasks, 7 giant Natural Earth maps, 7 deep-dive pages, 14 laws &amp; 16 colour portraits.`,
     `<b>2. 12 Facing Write-In Recall Spreads:</b> Every left-hand 1-minute recall key sits opposite a spacious 8.5&nbsp;mm write-in sheet. Cover the left page, write or say facts aloud using free audio QRs, then check and fix gaps in green pen.`,
@@ -3451,11 +3451,11 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
   backCoverDisclaimer: 'Independent publication by HistoryStep. Not endorsed by, sponsored by, or affiliated with Pearson Education Ltd or Edexcel.',
   amazonDescriptionHtml: `<p><b>Stop passive highlighting &mdash; turn every 10-minute revision session into active exam recall.</b></p>
 <p><b>All-in-One Value:</b> Replaces a separate revision guide, write-in active recall workbook, mock exam paper, and audio app in one book &mdash; no need to buy two or three separate guides.</p>
-<p>Designed in one calm, structured study flow inside an <b>86-page full-colour 8.5 &times; 11 in paperback</b>, this HistoryStep guide pairs clear visual notes with <b>7 giant full-page historical atlas maps</b>, <b>12 facing Active Recall spreads</b>, <b>80 quick-fire retrieval questions</b> with a compact 2-page Answer Key, a <b>complete Paper 2B Mock Exam Paper plus 4 colour-annotated Grade 8&ndash;9 model answers &amp; Upgrade Clinic</b>, and a <b>4-page Fillable Visual Knowledge Organiser Timeline</b>.</p>
+<p>Designed in one calm, structured study flow inside a <b>90-page full-colour 8.5 &times; 11 in paperback</b>, this HistoryStep guide pairs clear visual notes with <b>7 giant full-page historical atlas maps</b>, <b>12 facing Active Recall spreads</b>, <b>80 quick-fire retrieval questions</b> with a compact 2-page Answer Key, a <b>complete Paper 2B Mock Exam Paper plus 4 colour-annotated Grade 8&ndash;9 model answers &amp; Upgrade Clinic</b>, and a <b>4-page Fillable Visual Knowledge Organiser Timeline</b>.</p>
 <ul>
   <li><b>Full-Colour Visual Notes &amp; 7 Giant Atlas Maps (pp. 6&ndash;37):</b> Clear 1533&ndash;58 Tudor setup (p. 6), <b>12 structured topic pages</b> covering 1558&ndash;88 with genuine archival photographs, <b>7 giant full-page historical atlas maps placed right beside their notes</b>, 7 deep-dive focus pages, 14 laws &amp; 16 colour portraits.</li>
-  <li><b>12 Facing Active Recall Spreads + 5-Minute Parent Check (pp. 38&ndash;61):</b> Every left-hand <b>1-Min Recall Key</b> sits directly opposite a spacious right-hand <b>8.5&nbsp;mm write-in Recall Sheet</b>. Parents with zero History background can hold the left key while their teenager recalls aloud, then green-pen gaps immediately.</li>
-  <li><b>Built-In Paper 2B Mock Exam, 4 Colour-Annotated Models &amp; 80-Q Quiz (pp. 62&ndash;83):</b> 80 quick-fire questions with a bolded 2-page Answer Key (pp. 62&ndash;71), a Paper 2B Quick-Map &amp; full Mock Exam Paper (pp. 72&ndash;73), <b>4 colour-annotated Grade 8&ndash;9 model answers (Q1a+b, Q2, Q3 &amp; Q4) + Grade 5 &rarr; Grade 9 Upgrade Clinic &amp; 6 extra practice stems</b> (pp. 74&ndash;79), and a <b>4-page Fillable Visual Timeline &amp; 55-Minute Exam Clock</b> (pp. 80&ndash;83).</li>
+  <li><b>12 Facing Active Recall Spreads + 5-Minute Parent Check (pp. 40&ndash;63):</b> Every left-hand <b>1-Min Recall Key</b> sits directly opposite a spacious right-hand <b>8.5&nbsp;mm write-in Recall Sheet</b>. Parents with zero History background can hold the left key while their teenager recalls aloud, then green-pen gaps immediately.</li>
+  <li><b>Built-In Paper 2B Mock Exam, 4 Colour-Annotated Models &amp; 80-Q Quiz (pp. 66&ndash;87):</b> 80 quick-fire questions with a bolded 2-page Answer Key (pp. 66&ndash;75), a Paper 2B Quick-Map &amp; full Mock Exam Paper (pp. 76&ndash;77), <b>4 colour-annotated Grade 8&ndash;9 model answers (Q1a+b, Q2, Q3 &amp; Q4) + Grade 5 &rarr; Grade 9 Upgrade Clinic &amp; 6 extra practice stems</b> (pp. 78&ndash;83), and a <b>4-page Fillable Visual Timeline &amp; 55-Minute Exam Clock</b> (pp. 84&ndash;87).</li>
   <li><b>Included British Two-Voice Studio Audio &amp; Online Companion:</b> Scan inside the book with any phone camera for calm two-voice topic recaps, guided museum source audio tours, interactive 5-ring mind maps &amp; extra practice &mdash; no app, no login, no subscription.</li>
 </ul>
 <p><b>Studying other Edexcel GCSE History units?</b> Also in the HistoryStep Full-Colour Series: Medicine in Britain (Paper 1), Weimar &amp; Nazi Germany (Paper 3), The Cold War (Paper 2), and Conflict in the Middle East (Paper 2).</p>
@@ -3463,7 +3463,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
 
   lookInsideHeading: 'Look Inside — Full-Colour Notes, Giant Maps & Grade 8–9 Models',
   lookInsideLabels: ['Full-Colour Topic Page', '1588 Armada Atlas Map', 'Grade 8–9 Model Answer'],
-  lookInsidePages: { v1: 7, map: 22, blurt: 75 },
+  lookInsidePages: { v1: 7, map: 22, blurt: 79 },
   extraCoverCss: `.bk-peek img { max-height: 2.38in; } .bk-bens { gap: 7px; margin-bottom: 10px; } .bk-ben { padding: 7.5px 0 3px; } .bk-value { margin-bottom: 7px; }`,
 
   p79AudioText: 'Stream all 12 British two-voice revision recaps — ideal for recalling Elizabethan facts out loud without looking at the page.',
@@ -3475,8 +3475,8 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
   p80IndexCols: [
     ['Part 1 · Visual Notes &amp; Maps', 'pp. 6–32', 'Tudor setup, 12 topics, 7 maps &amp; 7 focus pages'],
     ['Reference Dossier', 'pp. 33–37', '14 laws, Threat Wave, Trap Buster &amp; 16 portraits'],
-    ['Part 2 · Active Recall', 'pp. 38–61', '12 facing recall keys + 8.5&nbsp;mm write-in sheets'],
-    ['Quiz, Models &amp; Timeline', 'pp. 62–83', '80 Qs, Mock Paper, 4 models &amp; 4p timeline'],
+    ['Part 2 · Active Recall', 'pp. 38–63', 'Opener, tracker &amp; 12 recall spreads'],
+    ['Quiz, Models &amp; Timeline', 'pp. 64–87', 'Opener, Fix-It QRs, 80 Qs &amp; 4 models'],
   ],
   p80Reminders: [
     ['1 · Keep Strictly Within 1558–1588', 'Start examined answers in November 1558 and stop at 1588 (1590 Roanoke coda only). Skip later Poor Laws, playhouses, or late-reign plots.'],
@@ -3619,5 +3619,5 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
     'images/john_white_roanoke_map_1585_authentic.jpg',
   ],
 
-  previewShotPages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 60, 61, 62, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86],
+  previewShotPages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 62, 63, 64, 65, 66, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90],
 };

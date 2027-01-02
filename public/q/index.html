@@ -1,0 +1,792 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Fix-It Quiz Checker — HistoryStep</title>
+  <link rel="icon" href="data:," />
+  <meta name="description" content="Free zero-login self-marking and personalised Fix-It revision plans for HistoryStep Full-Colour GCSE Visual Revision Guides." />
+  <link rel="stylesheet" href="/fonts/editorial-fonts.css" />
+  <style>
+    :root {
+      --navy: #14233C;
+      --navy-deep: #0D1B30;
+      --accent: #1B4D3E;
+      --gold: #C9932F;
+      --gold-soft: #FDE68A;
+      --bg: #F4F6F9;
+      --card: #FFFFFF;
+      --ink: #0F172A;
+      --muted: #475569;
+      --border: #CBD5E1;
+      --ok-bg: #DCFCE7;
+      --ok-bd: #22C55E;
+      --ok-ink: #166534;
+      --no-bg: #FEE2E2;
+      --no-bd: #EF4444;
+      --no-ink: #991B1B;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .topbar {
+      background: linear-gradient(130deg, var(--navy-deep) 0%, var(--accent) 100%);
+      color: #FFFFFF;
+      border-bottom: 3px solid var(--gold);
+      padding: 18px 16px 16px;
+    }
+    .topbar-inner {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+    .brand-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 6px 12px;
+      margin-bottom: 10px;
+    }
+    .brand-link {
+      color: var(--gold-soft);
+      text-decoration: none;
+      font-family: 'Cinzel', Georgia, serif;
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+    .privacy-pill {
+      font-size: 0.7rem;
+      font-weight: 700;
+      color: #E2E8F0;
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.22);
+      border-radius: 999px;
+      padding: 3px 10px;
+      white-space: nowrap;
+    }
+    .hero-row {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .hero-kicker {
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #F6CF78;
+      margin-bottom: 4px;
+    }
+    .hero-title {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 1.4rem;
+      line-height: 1.18;
+      font-weight: 700;
+      color: #FFFFFF;
+    }
+    .hero-sub {
+      font-size: 0.85rem;
+      color: #E2E8F0;
+      margin-top: 5px;
+      line-height: 1.4;
+    }
+    .score-pill {
+      flex: 0 0 auto;
+      background: rgba(255,255,255,0.14);
+      border: 1.5px solid rgba(253,230,138,0.68);
+      border-radius: 10px;
+      padding: 8px 14px;
+      text-align: center;
+      min-width: 78px;
+    }
+    .score-pill b {
+      display: block;
+      font-family: 'Lora', Georgia, serif;
+      font-size: 1.45rem;
+      line-height: 1;
+      color: #FFFFFF;
+    }
+    .score-pill span {
+      display: block;
+      font-size: 0.65rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      color: var(--gold-soft);
+      margin-top: 4px;
+      text-transform: uppercase;
+    }
+
+    main {
+      width: 100%;
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 16px 14px 40px;
+      flex: 1 0 auto;
+    }
+
+    .pager {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      padding-bottom: 4px;
+      margin-bottom: 12px;
+      -webkit-overflow-scrolling: touch;
+    }
+    .pager a {
+      flex: 0 0 auto;
+      text-decoration: none;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--navy);
+      background: #FFFFFF;
+      border: 1.2px solid var(--border);
+      border-radius: 999px;
+      padding: 6px 11px;
+      white-space: nowrap;
+    }
+    .pager a.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #FFFFFF;
+    }
+
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+      margin-bottom: 14px;
+    }
+    .toolbar-meta {
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+    .toolbar-meta b { color: var(--ink); }
+    .toolbar-btns {
+      display: flex;
+      gap: 8px;
+    }
+    .tbtn {
+      font-family: inherit;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 7px 11px;
+      border-radius: 7px;
+      border: 1.2px solid var(--border);
+      background: #F8FAFC;
+      color: var(--navy);
+      cursor: pointer;
+    }
+    .tbtn:hover { background: #E2E8F0; }
+    .tbtn.primary {
+      background: var(--navy);
+      border-color: var(--navy);
+      color: #FFFFFF;
+    }
+
+    .q-list {
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+    }
+    .q-card {
+      background: var(--card);
+      border: 1.3px solid var(--border);
+      border-left: 4.5px solid var(--accent);
+      border-radius: 10px;
+      padding: 13px 14px;
+      box-shadow: 0 1px 2px rgba(15,23,42,0.04);
+      transition: border-color 0.15s, background-color 0.15s;
+    }
+    .q-card.is-ok {
+      border-color: var(--ok-bd);
+      border-left-color: var(--ok-bd);
+      background: #F6FEF8;
+    }
+    .q-card.is-no {
+      border-color: var(--no-bd);
+      border-left-color: var(--no-bd);
+      background: #FEF7F7;
+    }
+    .q-head {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+    }
+    .q-num {
+      flex: 0 0 auto;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--accent);
+      color: #FFFFFF;
+      font-size: 0.82rem;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 1px;
+    }
+    .q-card.is-ok .q-num { background: #15803D; }
+    .q-card.is-no .q-num { background: #B91C1C; }
+    .q-stem {
+      font-size: 0.96rem;
+      line-height: 1.42;
+      font-weight: 600;
+      color: var(--ink);
+    }
+    .q-ans-wrap {
+      margin-top: 10px;
+      margin-left: 38px;
+    }
+    .reveal-btn {
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--navy);
+      background: #EFF4FA;
+      border: 1.2px solid #B6CCE4;
+      border-radius: 7px;
+      padding: 8px 13px;
+      cursor: pointer;
+    }
+    .ans-box {
+      display: none;
+      background: #FAF8F4;
+      border: 1px solid #DFD5C0;
+      border-radius: 8px;
+      padding: 10px 12px;
+      font-size: 0.9rem;
+      line-height: 1.45;
+      color: #1E293B;
+    }
+    .q-card.is-revealed .ans-box { display: block; }
+    .q-card.is-revealed .reveal-btn { display: none; }
+    .ans-label {
+      display: block;
+      font-size: 0.68rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #92400E;
+      margin-bottom: 3px;
+    }
+    .ans-box strong { color: #0F172A; background: #FEF3C7; padding: 0 2px; border-radius: 2px; }
+    .ans-src {
+      margin-top: 6px;
+      font-size: 0.76rem;
+      color: var(--muted);
+    }
+    .mark-row {
+      display: flex;
+      gap: 8px;
+      margin-top: 9px;
+      flex-wrap: wrap;
+    }
+    .mbtn {
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 800;
+      border-radius: 7px;
+      padding: 8px 14px;
+      cursor: pointer;
+      border: 1.4px solid var(--border);
+      background: #FFFFFF;
+      color: var(--ink);
+      min-height: 40px;
+    }
+    .mbtn.ok.selected {
+      background: var(--ok-bg);
+      border-color: var(--ok-bd);
+      color: var(--ok-ink);
+    }
+    .mbtn.no.selected {
+      background: var(--no-bg);
+      border-color: var(--no-bd);
+      color: var(--no-ink);
+    }
+
+    .fixit-panel {
+      margin-top: 20px;
+      background: #FFFFFF;
+      border: 1.5px solid var(--navy);
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 14px rgba(15,23,42,0.08);
+    }
+    .fixit-hdr {
+      background: linear-gradient(125deg, var(--navy-deep) 0%, #1E3A5F 100%);
+      color: #FFFFFF;
+      padding: 13px 16px;
+      border-bottom: 2.5px solid var(--gold);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .fixit-hdr h2 {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 1.1rem;
+      font-weight: 700;
+    }
+    .fixit-badge {
+      background: var(--gold);
+      color: #0F172A;
+      font-size: 0.72rem;
+      font-weight: 800;
+      border-radius: 999px;
+      padding: 3px 10px;
+      white-space: nowrap;
+    }
+    .fixit-body { padding: 14px 16px; }
+    .fixit-empty {
+      font-size: 0.9rem;
+      color: var(--muted);
+      line-height: 1.48;
+    }
+    .fixit-group {
+      border: 1px solid var(--border);
+      border-left: 4.5px solid var(--kc, var(--navy));
+      border-radius: 8px;
+      padding: 11px 13px;
+      margin-bottom: 10px;
+      background: #FAFBFD;
+    }
+    .fixit-group:last-child { margin-bottom: 0; }
+    .fg-top {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .fg-title {
+      font-size: 0.93rem;
+      font-weight: 800;
+      color: var(--navy);
+    }
+    .fg-missed {
+      font-size: 0.75rem;
+      font-weight: 800;
+      color: #991B1B;
+      background: #FEE2E2;
+      border-radius: 999px;
+      padding: 2px 9px;
+    }
+    .fg-pages {
+      font-size: 0.84rem;
+      color: #334155;
+      margin-top: 5px;
+      line-height: 1.45;
+    }
+    .fg-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 9px;
+    }
+    .fg-link {
+      display: inline-flex;
+      align-items: center;
+      text-decoration: none;
+      font-size: 0.78rem;
+      font-weight: 700;
+      border-radius: 7px;
+      padding: 7px 11px;
+      background: var(--navy);
+      color: #FFFFFF;
+    }
+    .fg-link.alt {
+      background: #FAF8F4;
+      color: var(--navy);
+      border: 1.2px solid #C9932F;
+    }
+    .fixit-perfect {
+      background: #DCFCE7;
+      border: 1.3px solid #22C55E;
+      border-radius: 9px;
+      padding: 13px 15px;
+      color: #166534;
+      font-size: 0.92rem;
+      line-height: 1.45;
+    }
+    .fixit-next {
+      display: inline-block;
+      margin-top: 10px;
+      background: var(--navy);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-size: 0.82rem;
+      font-weight: 700;
+      border-radius: 8px;
+      padding: 9px 14px;
+    }
+
+    /* Book selector home */
+    .book-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 12px;
+      margin-top: 10px;
+    }
+    .book-card {
+      display: block;
+      text-decoration: none;
+      background: #FFFFFF;
+      border: 1.3px solid var(--border);
+      border-top: 4.5px solid var(--bc, var(--navy));
+      border-radius: 10px;
+      padding: 14px 15px;
+      color: var(--ink);
+    }
+    .book-card b {
+      display: block;
+      font-family: 'Lora', Georgia, serif;
+      font-size: 1.02rem;
+      color: var(--navy);
+      margin-bottom: 4px;
+    }
+    .book-card small {
+      display: block;
+      font-size: 0.78rem;
+      color: var(--muted);
+      line-height: 1.4;
+    }
+    .book-card .pill {
+      display: inline-block;
+      margin-top: 10px;
+      font-size: 0.72rem;
+      font-weight: 800;
+      color: #FFFFFF;
+      background: var(--bc, var(--navy));
+      border-radius: 999px;
+      padding: 4px 10px;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      background: #FFFFFF;
+      padding: 14px 16px;
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+    .foot-inner {
+      max-width: 760px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px 16px;
+    }
+    footer a { color: var(--navy); text-decoration: none; font-weight: 600; }
+    footer a:hover { text-decoration: underline; }
+
+    @media (max-width: 520px) {
+      .hero-row { flex-direction: column; }
+      .score-pill { align-self: flex-start; display: flex; align-items: baseline; gap: 8px; padding: 6px 12px; }
+      .score-pill span { margin-top: 0; }
+      .q-ans-wrap { margin-left: 0; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar" id="topbar">
+    <div class="topbar-inner">
+      <div class="brand-row">
+        <a class="brand-link" href="/q/">HistoryStep &middot; Fix-It Checker</a>
+        <span class="privacy-pill">No login &middot; Private on your device</span>
+      </div>
+      <div class="hero-row">
+        <div>
+          <div class="hero-kicker" id="hero-kicker">Full-Colour Visual Revision Guides</div>
+          <h1 class="hero-title" id="hero-title">Mark &amp; Fix Your Quiz in 60 Seconds</h1>
+          <p class="hero-sub" id="hero-sub">Scan the QR code on any Part 3 quiz page to reveal answers one by one and get exact pages to re-read.</p>
+        </div>
+        <div class="score-pill" id="score-pill" style="display:none;">
+          <b id="score-num">0/10</b>
+          <span>Marked</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="app">
+    <p style="color:#475569;font-size:0.9rem;">Loading quiz checker&hellip;</p>
+  </main>
+
+  <footer>
+    <div class="foot-inner">
+      <span><strong>HistoryStep</strong> &middot; Zero cookies, zero logins, zero tracking.</span>
+      <nav aria-label="Footer links" style="display:flex;gap:14px;flex-wrap:wrap;">
+        <a href="/">Home</a>
+        <a href="/privacy">Privacy</a>
+        <a href="/terms">Terms</a>
+        <a href="/copyright">Copyright</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      'use strict';
+      var params = new URLSearchParams(window.location.search);
+      var bookCode = (params.get('b') || '').trim().toLowerCase();
+      var pageNum = parseInt(params.get('p') || '1', 10);
+      var app = document.getElementById('app');
+
+      function esc(s) {
+        return String(s == null ? '' : s)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      function highlightAnswer(text, keywords) {
+        var out = esc(text);
+        if (!Array.isArray(keywords) || !keywords.length) return out;
+        var uniq = keywords
+          .map(function (k) { return String(k || '').trim(); })
+          .filter(function (k) { return k.length >= 2; })
+          .sort(function (a, b) { return b.length - a.length; });
+        uniq.forEach(function (kw) {
+          var escapedKw = esc(kw).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+          var re = new RegExp('(?![^<]*>)(' + escapedKw + ')', 'i');
+          out = out.replace(re, '<strong>$1</strong>');
+        });
+        return out;
+      }
+
+      function renderBookSelector() {
+        fetch('/q/data/index.json')
+          .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+          .then(function (data) {
+            var cards = (data.books || []).map(function (b) {
+              return (
+                '<a class="book-card" style="--bc:' + esc(b.accent) + ';" href="/q/?b=' + encodeURIComponent(b.code) + '&p=1">' +
+                  '<b>' + esc(b.title) + ' (' + esc(b.years) + ')</b>' +
+                  '<small>' + esc(b.paper) + ' &middot; ' + esc(b.totalPages) + ' pages &middot; Quiz ' + esc(b.quizRange) + '</small>' +
+                  '<span class="pill">Open Q1–10 Checker &rarr;</span>' +
+                '</a>'
+              );
+            }).join('');
+            app.innerHTML =
+              '<p style="font-size:0.9rem;color:#334155;line-height:1.45;margin-bottom:8px;">Choose your HistoryStep Full-Colour Visual Revision Guide below, or scan the <strong>MARK &amp; FIX</strong> QR code on any Part 3 quiz page.</p>' +
+              '<div class="book-grid">' + cards + '</div>';
+          })
+          .catch(function () {
+            app.innerHTML = '<div class="fixit-empty">Could not load the book list right now. Please refresh or visit <a href="/">historystep.co.uk</a>.</div>';
+          });
+      }
+
+      if (!/^[a-z]{2,5}$/.test(bookCode)) {
+        renderBookSelector();
+        return;
+      }
+
+      fetch('/q/data/' + encodeURIComponent(bookCode) + '.json')
+        .then(function (r) {
+          if (!r.ok) throw new Error('Book not found');
+          return r.json();
+        })
+        .then(function (book) {
+          if (isNaN(pageNum) || pageNum < 1 || pageNum > book.pages.length) pageNum = 1;
+          var pg = book.pages[pageNum - 1];
+
+          document.documentElement.style.setProperty('--navy', book.navy || '#14233C');
+          document.documentElement.style.setProperty('--accent', pg.color || book.accent || '#1B4D3E');
+          document.title = book.title + ' · Q' + pg.qStart + '–' + pg.qEnd + ' Fix-It Checker — HistoryStep';
+          document.getElementById('hero-kicker').textContent = book.title + ' · ' + book.paper + ' · Book p. ' + pg.bookPg;
+          document.getElementById('hero-title').textContent = 'Quiz Page ' + pg.pageIdx + ' of ' + book.pages.length + ': ' + pg.badge + ' (Q' + pg.qStart + '–' + pg.qEnd + ')';
+          document.getElementById('hero-sub').textContent = 'Tap Show Answer one question at a time, mark Got it or Missed it, and get your exact pages to re-read.';
+
+          var scorePill = document.getElementById('score-pill');
+          var scoreNum = document.getElementById('score-num');
+          scorePill.style.display = 'block';
+
+          var state = {}; // { [num]: { revealed: bool, mark: 'ok'|'no'|null } }
+          pg.questions.forEach(function (q) {
+            state[q.num] = { revealed: false, mark: null };
+          });
+
+          var pagerHtml = '<nav class="pager" aria-label="Quiz pages">' +
+            book.pages.map(function (p) {
+              var cls = p.pageIdx === pg.pageIdx ? ' class="active"' : '';
+              return '<a' + cls + ' href="/q/?b=' + encodeURIComponent(book.code) + '&p=' + p.pageIdx + '">Q' + p.qStart + '–' + p.qEnd + '</a>';
+            }).join('') +
+            '</nav>';
+
+          var toolbarHtml =
+            '<div class="toolbar">' +
+              '<div class="toolbar-meta">Printed on <b>p. ' + pg.bookPg + '</b> &middot; Compact Key on <b>p. ' + pg.ansPg + '</b></div>' +
+              '<div class="toolbar-btns">' +
+                '<button type="button" class="tbtn primary" id="btn-reveal-all">Reveal All 10</button>' +
+                '<button type="button" class="tbtn" id="btn-reset">Reset</button>' +
+              '</div>' +
+            '</div>';
+
+          var listHtml = '<div class="q-list" id="q-list">' +
+            pg.questions.map(function (q) {
+              return (
+                '<article class="q-card" data-qnum="' + q.num + '">' +
+                  '<div class="q-head">' +
+                    '<span class="q-num">' + q.num + '</span>' +
+                    '<div class="q-stem">' + esc(q.q) + '</div>' +
+                  '</div>' +
+                  '<div class="q-ans-wrap">' +
+                    '<button type="button" class="reveal-btn" data-reveal="' + q.num + '">Show Answer</button>' +
+                    '<div class="ans-box">' +
+                      '<span class="ans-label">Mark-Earning Answer</span>' +
+                      '<div>' + highlightAnswer(q.a, q.keywords) + '</div>' +
+                      '<div class="ans-src">Matched topic: <b>' + esc(q.topicCode) + '</b> &middot; Re-read <b style="white-space:nowrap;">p.&nbsp;' + q.part1Pg + '</b> &middot; Recall spread <b style="white-space:nowrap;">pp.&nbsp;' + q.recallL + '–' + q.recallR + '</b></div>' +
+                      '<div class="mark-row">' +
+                        '<button type="button" class="mbtn ok" data-mark="' + q.num + '" data-val="ok">&#10003; Got it</button>' +
+                        '<button type="button" class="mbtn no" data-mark="' + q.num + '" data-val="no">&#10007; Missed it</button>' +
+                      '</div>' +
+                    '</div>' +
+                  '</div>' +
+                '</article>'
+              );
+            }).join('') +
+            '</div>';
+
+          var fixitHtml =
+            '<section class="fixit-panel" aria-live="polite">' +
+              '<div class="fixit-hdr">' +
+                '<h2>Your Personal Fix-It Plan</h2>' +
+                '<span class="fixit-badge" id="fixit-badge">0 / 10 marked</span>' +
+              '</div>' +
+              '<div class="fixit-body" id="fixit-body"></div>' +
+            '</section>';
+
+          app.innerHTML = pagerHtml + toolbarHtml + listHtml + fixitHtml;
+
+          function updateUI() {
+            var okCount = 0;
+            var noCount = 0;
+            var missed = [];
+            pg.questions.forEach(function (q) {
+              var st = state[q.num];
+              var card = app.querySelector('.q-card[data-qnum="' + q.num + '"]');
+              if (!card) return;
+              card.classList.toggle('is-revealed', st.revealed);
+              card.classList.toggle('is-ok', st.mark === 'ok');
+              card.classList.toggle('is-no', st.mark === 'no');
+              card.querySelectorAll('.mbtn').forEach(function (btn) {
+                btn.classList.toggle('selected', btn.getAttribute('data-val') === st.mark);
+              });
+              if (st.mark === 'ok') okCount++;
+              if (st.mark === 'no') { noCount++; missed.push(q); }
+            });
+            var marked = okCount + noCount;
+            scoreNum.textContent = okCount + '/10';
+            document.getElementById('fixit-badge').textContent = marked + ' / 10 marked';
+
+            var fb = document.getElementById('fixit-body');
+            if (noCount > 0) {
+              var groups = {};
+              var order = [];
+              missed.forEach(function (q) {
+                if (!groups[q.topicId]) {
+                  groups[q.topicId] = { topic: q, nums: [] };
+                  order.push(q.topicId);
+                }
+                groups[q.topicId].nums.push(q.num);
+              });
+              var nextLink = pageNum < book.pages.length
+                ? '<a class="fixit-next" href="/q/?b=' + encodeURIComponent(book.code) + '&p=' + (pageNum + 1) + '">Next: Q' + (book.pages[pageNum].qStart) + '–' + (book.pages[pageNum].qEnd) + ' &rarr;</a>'
+                : '<a class="fixit-next" href="' + esc(book.hubUrl) + '">Open Full Unit Hub &rarr;</a>';
+              fb.innerHTML =
+                '<p class="fixit-empty" style="margin-bottom:11px;">You missed <b>' + noCount + '</b> question' + (noCount === 1 ? '' : 's') + '. Jump straight to these pages in your book, fix each gap in green pen, then re-test in 3 days:</p>' +
+                order.map(function (tid) {
+                  var g = groups[tid];
+                  var t = g.topic;
+                  var qLbl = g.nums.map(function (n) { return 'Q' + n; }).join(', ');
+                  return (
+                    '<div class="fixit-group" style="--kc:' + esc(t.ktColor) + ';">' +
+                      '<div class="fg-top">' +
+                        '<span class="fg-title">' + esc(t.topicCode) + ' &middot; ' + esc(t.topicTitle) + '</span>' +
+                        '<span class="fg-missed">Missed ' + esc(qLbl) + '</span>' +
+                      '</div>' +
+                      '<div class="fg-pages">Re-read <b style="white-space:nowrap;">Part 1 p.&nbsp;' + t.part1Pg + '</b> &middot; Re-try <b style="white-space:nowrap;">Recall Spread pp.&nbsp;' + t.recallL + '–' + t.recallR + '</b></div>' +
+                      '<div class="fg-actions">' +
+                        '<a class="fg-link" href="' + esc(t.recapUrl) + '">1-Min Audio Recap &rarr;</a>' +
+                        (t.storyUrl ? '<a class="fg-link alt" href="' + esc(t.storyUrl) + '">2-Min Quick Story &rarr;</a>' : '') +
+                      '</div>' +
+                    '</div>'
+                  );
+                }).join('') +
+                nextLink;
+            } else if (okCount === pg.questions.length) {
+              var nextUrl = pageNum < book.pages.length
+                ? '/q/?b=' + encodeURIComponent(book.code) + '&p=' + (pageNum + 1)
+                : book.hubUrl;
+              var nextLbl = pageNum < book.pages.length
+                ? 'Next Quiz Page (Q' + book.pages[pageNum].qStart + '–' + book.pages[pageNum].qEnd + ') →'
+                : 'Open Full Unit Hub →';
+              fb.innerHTML =
+                '<div class="fixit-perfect"><b>10 out of 10 locked!</b> Copy your score onto your Part 3 Quiz Log (p. ' + ((book.part3DivStart || 0) + 1) + ') and the Scoreboard on p. 5, then move straight on.</div>' +
+                '<a class="fixit-next" href="' + esc(nextUrl) + '">' + esc(nextLbl) + '</a>';
+            } else {
+              fb.innerHTML =
+                '<p class="fixit-empty">Tap <b>Show Answer</b> on each question, then choose <b>&#10003; Got it</b> or <b>&#10007; Missed it</b>. Any questions you miss will appear here with your exact <b>Part 1</b> page, <b>Part 2 Recall spread</b>, and direct audio links.</p>';
+            }
+          }
+
+          app.addEventListener('click', function (e) {
+            var rev = e.target.closest('[data-reveal]');
+            if (rev) {
+              var num = Number(rev.getAttribute('data-reveal'));
+              if (state[num]) { state[num].revealed = true; updateUI(); }
+              return;
+            }
+            var mk = e.target.closest('[data-mark]');
+            if (mk) {
+              var mNum = Number(mk.getAttribute('data-mark'));
+              var val = mk.getAttribute('data-val');
+              if (state[mNum]) {
+                state[mNum].revealed = true;
+                state[mNum].mark = state[mNum].mark === val ? null : val;
+                updateUI();
+              }
+              return;
+            }
+          });
+
+          document.getElementById('btn-reveal-all').addEventListener('click', function () {
+            pg.questions.forEach(function (q) { state[q.num].revealed = true; });
+            updateUI();
+          });
+
+          document.getElementById('btn-reset').addEventListener('click', function () {
+            pg.questions.forEach(function (q) { state[q.num] = { revealed: false, mark: null }; });
+            updateUI();
+          });
+
+          updateUI();
+        })
+        .catch(function () {
+          renderBookSelector();
+        });
+    })();
+  </script>
+</body>
+</html>

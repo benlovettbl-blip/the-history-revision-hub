@@ -413,7 +413,7 @@ async function renderWeimarCustomPage(slot, pgNo, h) {
 
           <div class="wng-navy-callout">
             <div class="wng-nc-k">&#9733; PAPER 3 Q2(a) LINK &middot; CONNECT RULES TO REAL CRISES</div>
-            <div class="wng-nc-b">Strongest answers link <b>proportional representation</b> directly to nine fragile coalitions in 1919–23, <b>Article 48</b> to bypassing parliament (136 times under Ebert), and <b>old elites</b> to lenient right-wing court verdicts (e.g., Hitler&rsquo;s 1924 treason trial). See the Q2(a) worked model on <b>p.&nbsp;80</b>.</div>
+            <div class="wng-nc-b">Strongest answers link <b>proportional representation</b> directly to nine fragile coalitions in 1919–23, <b>Article 48</b> to bypassing parliament (136 times under Ebert), and <b>old elites</b> to lenient right-wing court verdicts (e.g., Hitler&rsquo;s 1924 treason trial). See the Q2(a) worked model on <b>p.&nbsp;84</b>.</div>
           </div>
           ${wngCfFoot(pgNo, 'Visual Focus 1 &middot; &larr; Notes: KT 1.1–1.2 (pp. 6–9)', k.main)}
         </div>
@@ -727,19 +727,19 @@ async function renderWeimarCustomPage(slot, pgNo, h) {
     const k = P.kt[4];
     return `
     <section class="page ${sideCls} cf-page" data-page="${pgNo}" data-kind="custom-focus" style="--c:${P.navy};">
-      ${wngCfHead({ main: P.navy }, 'EXAM SELF-MARKING GUIDE · PAPER 3 (1HI0/31)', 'Paper 3 Self-Check &amp; Spelling Reference', 'Mark your exercise-book attempts from pp. 77–78 calmly against the models on pp. 79–85.', 'CHECK', '52 MARKS')}
+      ${wngCfHead({ main: P.navy }, 'EXAM SELF-MARKING GUIDE · PAPER 3 (1HI0/31)', 'Paper 3 Self-Check &amp; Spelling Reference', 'Mark your exercise-book attempts from pp. 81–82 calmly against the models on pp. 83–89.', 'CHECK', '52 MARKS')}
       <div class="c-body-wrap">
         ${wngCfEdge(P.navy)}
         <div class="c-inner wng-cf-inner" style="gap:10.5px;">
           <table class="wng-tbl wng-chk-tbl">
             <thead><tr><th style="width:14%;">Question</th><th style="width:14%;">Target</th><th style="width:46%;">Tick Every Feature Present in Your Exercise-Book Answer</th><th style="width:26%;">Model Page to Compare</th></tr></thead>
             <tbody>
-              <tr><td><b>Q1</b></td><td>4 marks<br><small>~6 mins</small></td><td>&#9744; Inference 1 in own words + short Source A quote<br>&#9744; Inference 2 in own words + short Source A quote<br>&#9744; Zero outside knowledge or NOP provenance added</td><td>Compare with <b>p. 79</b><br><small>(55–90 words)</small></td></tr>
-              <tr><td><b>Q2(a) OR 2(b)</b></td><td>12 marks<br><small>~18 mins</small></td><td>&#9744; Answered <b>ONE</b> prompt only (never both)<br>&#9744; 3 separate PEEL paragraphs (includes 3rd aspect past 8/12)<br>&#9744; Opening &amp; closing sentences echo exact question words</td><td>Compare with <b>pp. 80–81</b><br><small>(250–310 words)</small></td></tr>
-              <tr><td><b>Q3(a)</b></td><td>8 marks<br><small>~14 mins</small></td><td>&#9744; Two balanced paragraphs: Source B, then Source C (no comparison)<br>&#9744; Content quote + accurate own knowledge for BOTH sources<br>&#9744; One specific NOP point actively explaining utility/limit</td><td>Compare with <b>p. 82</b><br><small>(210–265 words)</small></td></tr>
-              <tr><td><b>Q3(b)</b></td><td>4 marks<br><small>~6 mins</small></td><td>&#9744; Names the overall difference of view in your first sentence<br>&#9744; Brief matched quote from Interpretation 1 AND Interpretation 2<br>&#9744; Zero own knowledge and zero Sources B/C</td><td>Compare with <b>p. 83</b><br><small>(65–100 words)</small></td></tr>
-              <tr><td><b>Q3(c)</b></td><td>4 marks<br><small>~8 mins</small></td><td>&#9744; Explains why views differ through weight given to evidence<br>&#9744; Pairs Int 1 &harr; concrete detail in Source B or C<br>&#9744; Pairs Int 2 &harr; concrete detail in the other source</td><td>Compare with <b>p. 83</b><br><small>(70–105 words)</small></td></tr>
-              <tr><td><b>Q3(d)</b></td><td>16 + 4 SPaG<br><small>~30 mins</small></td><td>&#9744; Clear opening verdict carried through to final sentence<br>&#9744; Evaluates <b>BOTH</b> Int 2 &amp; Int 1 using exact dated context<br>&#9744; Explains <b>HOW</b> tone, phrasing or selection conveys each view<br>&#9744; Proofread specialist spellings &amp; punctuation (+4 SPaG)</td><td>Compare with <b>pp. 84–85</b><br><small>(350–430 words)</small></td></tr>
+              <tr><td><b>Q1</b></td><td>4 marks<br><small>~6 mins</small></td><td>&#9744; Inference 1 in own words + short Source A quote<br>&#9744; Inference 2 in own words + short Source A quote<br>&#9744; Zero outside knowledge or NOP provenance added</td><td>Compare with <b>p. 83</b><br><small>(55–90 words)</small></td></tr>
+              <tr><td><b>Q2(a) OR 2(b)</b></td><td>12 marks<br><small>~18 mins</small></td><td>&#9744; Answered <b>ONE</b> prompt only (never both)<br>&#9744; 3 separate PEEL paragraphs (includes 3rd aspect past 8/12)<br>&#9744; Opening &amp; closing sentences echo exact question words</td><td>Compare with <b>pp. 84–85</b><br><small>(250–310 words)</small></td></tr>
+              <tr><td><b>Q3(a)</b></td><td>8 marks<br><small>~14 mins</small></td><td>&#9744; Two balanced paragraphs: Source B, then Source C (no comparison)<br>&#9744; Content quote + accurate own knowledge for BOTH sources<br>&#9744; One specific NOP point actively explaining utility/limit</td><td>Compare with <b>p. 86</b><br><small>(210–265 words)</small></td></tr>
+              <tr><td><b>Q3(b)</b></td><td>4 marks<br><small>~6 mins</small></td><td>&#9744; Names the overall difference of view in your first sentence<br>&#9744; Brief matched quote from Interpretation 1 AND Interpretation 2<br>&#9744; Zero own knowledge and zero Sources B/C</td><td>Compare with <b>p. 87</b><br><small>(65–100 words)</small></td></tr>
+              <tr><td><b>Q3(c)</b></td><td>4 marks<br><small>~8 mins</small></td><td>&#9744; Explains why views differ through weight given to evidence<br>&#9744; Pairs Int 1 &harr; concrete detail in Source B or C<br>&#9744; Pairs Int 2 &harr; concrete detail in the other source</td><td>Compare with <b>p. 87</b><br><small>(70–105 words)</small></td></tr>
+              <tr><td><b>Q3(d)</b></td><td>16 + 4 SPaG<br><small>~30 mins</small></td><td>&#9744; Clear opening verdict carried through to final sentence<br>&#9744; Evaluates <b>BOTH</b> Int 2 &amp; Int 1 using exact dated context<br>&#9744; Explains <b>HOW</b> tone, phrasing or selection conveys each view<br>&#9744; Proofread specialist spellings &amp; punctuation (+4 SPaG)</td><td>Compare with <b>pp. 88–89</b><br><small>(350–430 words)</small></td></tr>
             </tbody>
           </table>
 
@@ -778,9 +778,9 @@ async function renderWeimarCustomPage(slot, pgNo, h) {
 
           <div class="wng-navy-callout">
             <div class="wng-nc-k">&#9733; PAPER 3 FINAL LOG &middot; EXERCISE-BOOK ATTEMPT</div>
-            <div class="wng-nc-b">Compare your timed attempt against the colour-coded models on <b>pp. 79–85</b>. Underline one missing skill in green pen (e.g., <i>&ldquo;add 3rd aspect in Q2&rdquo;</i> or <i>&ldquo;name tone/emphasis in Q3d&rdquo;</i>) and repeat that single question next week inside <b>historystep.co.uk/?unit=weimar_nazi_germany</b>.</div>
+            <div class="wng-nc-b">Compare your timed attempt against the colour-coded models on <b>pp. 83–89</b>. Underline one missing skill in green pen (e.g., <i>&ldquo;add 3rd aspect in Q2&rdquo;</i> or <i>&ldquo;name tone/emphasis in Q3d&rdquo;</i>) and repeat that single question next week inside <b>historystep.co.uk/?unit=weimar_nazi_germany</b>.</div>
           </div>
-          ${wngCfFoot(pgNo, 'Self-Check Guide &middot; Paper 3 Exam Masterclass pp. 76–85', P.navy)}
+          ${wngCfFoot(pgNo, 'Self-Check Guide &middot; Paper 3 Exam Masterclass pp. 80–89', P.navy)}
         </div>
       </div>
     </section>`;
@@ -1451,7 +1451,7 @@ async function renderWeimarExamPages({ esc, runningChrome, P, CFG, L, edgeStripH
         </div>
 
         <div class="wng-ex-note wng-ex-note-lt" style="background:#FAF7F0;border-left-color:#14233C;color:#14233C;">
-          <b style="color:#14233C;">Next Section &rarr; Fillable Visual Timeline (pp.&nbsp;86–89):</b> Rebuild all four Key Topics chronologically from memory using the Word Banks on each page.
+          <b style="color:#14233C;">Next Section &rarr; Fillable Visual Timeline (pp.&nbsp;90–93):</b> Rebuild all four Key Topics chronologically from memory using the Word Banks on each page.
         </div>
         ${c87.ftr}
       </div>
@@ -1467,17 +1467,17 @@ async function renderWeimarExamPages({ esc, runningChrome, P, CFG, L, edgeStripH
 export const WEIMAR_COLOUR_CONFIG = {
   unitId: 'weimar_nazi_germany',
   slug: 'weimar-nazi-germany',
-  editionId: 'HS-CRB-WNG-COLOUR-92P-V3',
-  versionLabel: 'v3',
+  editionId: 'HS-CRB-WNG-COLOUR-96P-V4',
+  versionLabel: 'v4',
   designTheme: 'C',
   interiorBleed: true,
   paperType: 'p3',
-  pageCount: 92,
+  pageCount: 96,
   examPageCount: 10,
   expectedQuizQs: 80,
   quizPageCount: 8,
   answerKeyPageCount: 2,
-  uploadSheetFile: 'KDP_UPLOAD_SHEET_WEIMAR_COLOUR_92P_V3.md',
+  uploadSheetFile: 'KDP_UPLOAD_SHEET_WEIMAR_COLOUR_96P_V4.md',
   fileBase: 'HistoryStep-Weimar-Colour-Active-Recall-KDP',
   spineText: '', // 92p = 5.26 mm spine — unlettered navy spine keeps KDP margins spotless!
   omitStatutoryImpartiality: true,
@@ -1489,10 +1489,10 @@ export const WEIMAR_COLOUR_CONFIG = {
   recallDatesLabel: '3 MUST-KNOW FIGURES & FACTS FROM THIS TOPIC',
   p79RoutineMidHighlight: 'No peeking at the left page!',
   quizScoreHalfRight: ({ displayBadge, qStartNum, qEndNum }) => `Q${Math.max(1, qStartNum - 10)}–${qEndNum} · ${displayBadge} Score ___/20`,
-  lookInsidePages: { v1: 6, map: 9, blurt: 82 },
+  lookInsidePages: { v1: 6, map: 9, blurt: 86 },
   lookInsideRotateMap: true,
   lookInsideLabels: ['Full-Colour Topic Page', '1919–23 Giant Atlas Map', 'Grade 8–9 Model Answer'],
-  previewShotPages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 20, 23, 25, 27, 28, 29, 30, 31, 32, 33, 34, 35, 66, 74, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 89, 90, 91, 92],
+  previewShotPages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 20, 23, 25, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 68, 69, 70, 78, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 93, 94, 95, 96],
 
   // Combined Title + ": " + Subtitle = 68 + 2 + 74 = 144 chars (strictly <= 148!)
   title: 'Edexcel GCSE History: Weimar & Nazi Germany 1918–39 Guide & Workbook',
@@ -1516,7 +1516,7 @@ export const WEIMAR_COLOUR_CONFIG = {
     ['3. Master', '7 Colour-Annotated Models'],
   ],
   coverFootBold: 'Revise · Recall · Master Paper 3',
-  coverFootSub: '92 Full-Colour Pages · Active Recall & Grade 8–9 Models · Paper 3 (1HI0/31)',
+  coverFootSub: '96 Full-Colour Pages · Active Recall & Grade 8–9 Models · Paper 3 (1HI0/31)',
   stepAccents: ['#5EA3C7', '#E09F5A', '#F6CF78'],
   coverEras: [
     ['1918–1929', 'Weimar Republic'],
@@ -1584,11 +1584,11 @@ export const WEIMAR_COLOUR_CONFIG = {
   ],
   amazonDescriptionHtml: `<p><b>Stop passive highlighting &mdash; turn every 10-minute revision session into active exam recall.</b></p>
 <p><b>All-in-One Value:</b> Replaces a separate revision guide, write-in active recall workbook, mock exam paper, and audio app in one book &mdash; no need to buy two or three separate guides.</p>
-<p>Designed in one calm, structured study flow inside a <b>92-page full-colour 8.5 &times; 11 in paperback</b>, this HistoryStep guide pairs clear visual notes with <b>3 giant full-page historical atlas maps</b>, <b>16 facing Active Recall spreads</b>, <b>80 quick-fire retrieval questions</b> with a compact 2-page Answer Key, a <b>complete Paper 3 Mock Exam Paper plus 7 colour-annotated Grade 8&ndash;9 model answers</b>, and a <b>4-page Fillable Visual Knowledge Organiser Timeline</b>.</p>
+<p>Designed in one calm, structured study flow inside a <b>96-page full-colour 8.5 &times; 11 in paperback</b>, this HistoryStep guide pairs clear visual notes with <b>3 giant full-page historical atlas maps</b>, <b>16 facing Active Recall spreads</b>, <b>80 quick-fire retrieval questions</b> with a compact 2-page Answer Key, a <b>complete Paper 3 Mock Exam Paper plus 7 colour-annotated Grade 8&ndash;9 model answers</b>, and a <b>4-page Fillable Visual Knowledge Organiser Timeline</b>.</p>
 <ul>
   <li><b>Full-Colour Visual Notes &amp; 3 Giant Atlas Maps (pp. 6&ndash;33):</b> 16 structured topic pages covering 1918&ndash;39, <b>3 giant full-page historical atlas maps</b> placed right beside their notes (turn sideways for uncluttered geography), 4 Visual Focus pages, Election Data, Treaties, German Terms (updated to the current Edexcel 1HI0/31 specification) &amp; 16 colour portraits.</li>
-  <li><b>16 Facing Active Recall Spreads + 5-Minute Parent Check (pp. 34&ndash;65):</b> Every left-hand <b>1-Min Recall Key</b> sits directly opposite a spacious right-hand <b>8.5&nbsp;mm write-in Recall Sheet</b>. Parents with zero History background can hold the left key while their teenager recalls aloud, then green-pen gaps immediately.</li>
-  <li><b>Built-In Paper 3 Mock Exam, 7 Colour-Annotated Models &amp; 80-Q Quiz (pp. 66&ndash;89):</b> 80 quick-fire questions across Key Topics 1&ndash;4 and Synoptic Mixed with a bolded 2-page Answer Key, a calm Paper 3 Quick-Map with the step-by-step Q3(b) vs Q3(c) Interpretations Bridge (where most Paper 3 marks are lost), a full <b>Paper 3 Mock Exam Paper</b> (with Sources A&ndash;C &amp; Interpretations 1&ndash;2), <b>7 colour-annotated Grade 8&ndash;9 model answers</b> covering Q1, Q2a, Q2b, Q3a, Q3b, Q3c &amp; Q3d + SPaG, and a <b>4-page Fillable Visual Timeline &amp; 90-Minute Exam Clock</b>.</li>
+  <li><b>16 Facing Active Recall Spreads + 5-Minute Parent Check (pp. 36&ndash;67):</b> Every left-hand <b>1-Min Recall Key</b> sits directly opposite a spacious right-hand <b>8.5&nbsp;mm write-in Recall Sheet</b>. Parents with zero History background can hold the left key while their teenager recalls aloud, then green-pen gaps immediately.</li>
+  <li><b>Built-In Paper 3 Mock Exam, 7 Colour-Annotated Models &amp; 80-Q Quiz (pp. 70&ndash;93):</b> 80 quick-fire questions across Key Topics 1&ndash;4 and Synoptic Mixed with a bolded 2-page Answer Key, a calm Paper 3 Quick-Map with the step-by-step Q3(b) vs Q3(c) Interpretations Bridge (where most Paper 3 marks are lost), a full <b>Paper 3 Mock Exam Paper</b> (with Sources A&ndash;C &amp; Interpretations 1&ndash;2), <b>7 colour-annotated Grade 8&ndash;9 model answers</b> covering Q1, Q2a, Q2b, Q3a, Q3b, Q3c &amp; Q3d + SPaG, and a <b>4-page Fillable Visual Timeline &amp; 90-Minute Exam Clock</b>.</li>
   <li><b>Included British Two-Voice Studio Audio &amp; Online Companion:</b> Scan inside the book with any phone camera for calm two-voice topic recaps, guided museum source audio tours, interactive 5-ring mind maps &amp; extra practice &mdash; no app, no login, no subscription.</li>
 </ul>
 <p><b>Studying other Edexcel GCSE History units?</b> Also in the HistoryStep Full-Colour Series: Medicine in Britain (Paper 1), The Cold War (Paper 2), Conflict in the Middle East (Paper 2), and Early Elizabethan England (Paper 2).</p>
@@ -1596,7 +1596,7 @@ export const WEIMAR_COLOUR_CONFIG = {
 
   backCoverSpec: 'FOR EDEXCEL GCSE (9–1) HISTORY · 1918–1939',
   backCoverSub:
-    'A calm, structured 92-page full-colour revision guide covering Weimar and Nazi Germany (1918–39) — combining visual topic pages, active recall spreads, 3 giant full-page historical atlas maps, and 7 colour-annotated Grade 8–9 Paper 3 model answers.',
+    'A calm, structured 96-page full-colour revision guide covering Weimar and Nazi Germany (1918–39) — combining visual topic pages, active recall spreads, 3 giant full-page historical atlas maps, and 7 colour-annotated Grade 8–9 Paper 3 model answers.',
   backCoverDisclaimer:
     'Independent publication by HistoryStep. Not endorsed by, sponsored by, or affiliated with Pearson Education Ltd or Edexcel. Cover: Crowds outside the Reichstag, Berlin (9 November 1918), U.S. National Archives NAID 31478581.',
   backCoverBenefits: [
@@ -1607,13 +1607,13 @@ export const WEIMAR_COLOUR_CONFIG = {
   backCoverQrText: 'Scan to hear all 16 two-voice 1-minute audio recaps and explore extra free practice at',
   backCoverSeriesText: 'More Full-Colour GCSE Visual Revision & Active Recall Guides (Medicine · Cold War · Middle East)',
   companionMockNote:
-    'Scan the free QR code on p. 91 — or visit historystep.co.uk/?unit=weimar_nazi_germany — for British Studio Audio recaps, interactive 5-Ring Mind Maps, and an extra free unseen Paper 3 inside Mock Review Studio with zero logins.',
+    'Scan the free QR code on p. 95 — or visit historystep.co.uk/?unit=weimar_nazi_germany — for British Studio Audio recaps, interactive 5-Ring Mind Maps, and an extra free unseen Paper 3 inside Mock Review Studio with zero logins.',
 
   // p. 2 v2 Illustrated Journey: short, scannable checklist bullets (<= ~48 chars each)
   p2StepBullets: [
-    ['<b>16</b> colour topic pages (1918–1939)', '<b>3</b> full-page maps &amp; 4 focus pages', 'Source Audio QR codes on the photos', 'Election Data (p. 29) &amp; 16 portraits (pp. 32–33)'],
+    ['<b>16</b> colour topic pages (1918–1939)', '<b>3</b> full-page maps &amp; 4 focus pages', 'Lesson, <b>Quick Story</b> &amp; Source Audio QRs', 'Election Data (p. 29) &amp; 16 portraits (pp. 32–33)'],
     ['Cover the left-hand <b>Recall Key</b>', 'Write <b>3 facts</b> per pillar from memory', 'Or scan the <b>Audio QR</b> &amp; say it aloud', 'Uncover, then fix gaps in <b>green pen</b>'],
-    ['<b>80</b> quiz questions + Answer Key', 'Paper 3 mock paper (pp. 77–78)', '<b>7</b> colour-annotated Grade 8–9 models', '4-page fillable timeline (pp. 86–89)'],
+    ['<b>80</b> quiz Qs + <b>Mark &amp; Fix</b> QRs', 'Paper 3 mock paper (pp. 81–82)', '<b>7</b> colour-annotated Grade 8–9 models', '4-page fillable timeline (pp. 90–93)'],
   ],
   p2Steps: [
     [
@@ -1621,12 +1621,12 @@ export const WEIMAR_COLOUR_CONFIG = {
       'Study all <b>16 colour topic pages</b> (1918–1939) with uncropped archival photographs, balanced viewpoints, 6 Key Terms, Source Audio QRs, <b>3 rotated full-page GIS Atlas maps</b>, and <b>4 bespoke Visual Focus pages</b>. Finish with Election Data (p. 29), 14 Treaties &amp; Laws (p. 30), 14 German Terms + June 2026 Erratum (p. 31), and 16 portraits (pp. 32–33).',
     ],
     [
-      'Part 2 — 16 Facing Active Recall Spreads (Pages 34–65)',
+      'Part 2 — 16 Facing Active Recall Spreads (Pages 36–67)',
       'Every spread pairs a <b>Left-Hand 1-Min Recall Key</b> with a matching <b>Right-Hand 1-Min Recall Sheet</b>. Cover the left page, write 3 facts per pillar on spacious 8.5&nbsp;mm lines — OR scan the top-right <b>1-MIN AUDIO QR</b> and say them out loud — then uncover immediately to check and fix every gap in <b>green pen</b>.',
     ],
     [
-      'Part 3 — 80 Quiz Questions, Paper 3 Masterclass & Fillable Timeline (Pages 66–89)',
-      'Test all <b>80 Quick-Fire Retrieval Questions</b> (pp. 66–73) with the compact 2-page Answer Key (pp. 74–75), attempt the full <b>Paper 3 Mock Exam Paper</b> in your exercise book (pp. 77–78), learn from <b>7 colour-annotated Grade 8–9 models</b> (pp. 79–85), and complete the 4-page Fillable Timeline (pp. 86–89).',
+      'Part 3 — 80 Quiz Questions, Paper 3 Masterclass & Fillable Timeline (Pages 70–93)',
+      'Test all <b>80 Quick-Fire Retrieval Questions</b> (pp. 70–77) with the compact 2-page Answer Key (pp. 78–79), attempt the full <b>Paper 3 Mock Exam Paper</b> in your exercise book (pp. 81–82), learn from <b>7 colour-annotated Grade 8–9 models</b> (pp. 83–89), and complete the 4-page Fillable Timeline (pp. 90–93).',
     ],
   ],
   p2RulesHeading: 'Three Academic Rules for Sober, Top-Band Paper 3 Writing',
@@ -1722,18 +1722,18 @@ export const WEIMAR_COLOUR_CONFIG = {
   p5BarLeft: '<b>PAPER 3 AT A GLANCE (2026+):</b> 1 hr 30 mins &middot; 52 marks (48 + 4 SPaG) &middot; 30% of GCSE &middot; <b style="color:#fff;">Sources + Interpretations</b>',
   p5BarRight: 'Q1 (4m) &middot; Q2a/b (12m) &middot; Q3a (8m) &middot; Q3b/c (4+4m) &middot; Q3d (16+4m)',
   quizScoreboard: [
-    ['Key Topic 1 (pp. 66–67)', 'var(--kt1)'],
-    ['Key Topic 2 (pp. 68–69)', 'var(--kt2)'],
-    ['Key Topic 3 (pp. 70–71)', 'var(--kt3)'],
-    ['Key Topic 4 (pp. 72–73)', 'var(--kt4)'],
+    ['Key Topic 1 (pp. 70–71)', 'var(--kt1)'],
+    ['Key Topic 2 (pp. 72–73)', 'var(--kt2)'],
+    ['Key Topic 3 (pp. 74–75)', 'var(--kt3)'],
+    ['Key Topic 4 (pp. 76–77)', 'var(--kt4)'],
   ],
 
   specChecklist: {
     totalPts: 27,
     boardLine: 'Aligned to Edexcel 1HI0/31 (2026+ Issue 6)',
     subtitle: 'Circle R (re-read), A (practise), or G (exam-ready) — 27 checkpoints covering all 35 specification bullets.',
-    startHereHtml: '<b>Start Here:</b> Master Timeline (<b>p.&nbsp;4</b>) &middot; Story Map &amp; Quiz Scoreboard (<b>p.&nbsp;5</b>) &middot; Paper 3 Exam Masterclass (<b>pp.&nbsp;76–85</b>).',
-    mapBarRight: 'Maps: pp. 7, 9, 20 &middot; Focus: pp. 12, 17, 23, 28 &middot; Reference: pp. 29–33 &middot; Recall: pp. 34–65 &middot; Quiz: pp. 66–75 &middot; Exam: pp. 76–85 &middot; Timeline: pp. 86–89',
+    startHereHtml: '<b>Start Here:</b> Master Timeline (<b>p.&nbsp;4</b>) &middot; Story Map &amp; Quiz Scoreboard (<b>p.&nbsp;5</b>) &middot; Paper 3 Exam Masterclass (<b>pp.&nbsp;80–89</b>).',
+    mapBarRight: 'Maps: pp. 7, 9, 20 &middot; Focus: pp. 12, 17, 23, 28 &middot; Reference: pp. 29–33 &middot; Recall: pp. 36–67 &middot; Quiz: pp. 70–79 &middot; Exam: pp. 80–89 &middot; Timeline: pp. 90–93',
     groups: [
       {
         ktNum: 1,
@@ -1855,7 +1855,7 @@ export const WEIMAR_COLOUR_CONFIG = {
           {
             code: '4.2', label: 'The Young', alt: true,
             rows: [
-              { text: 'Hitler Youth, League of German Maidens (BDM) & education/teachers', topicIds: ['lesson_4_2'], extraRef: 'Q3 p. 78' },
+              { text: 'Hitler Youth, League of German Maidens (BDM) & education/teachers', topicIds: ['lesson_4_2'], extraRef: 'Q3 p. 82' },
             ],
           },
           {
@@ -2321,7 +2321,7 @@ export const WEIMAR_COLOUR_CONFIG = {
       studio: [
         ['1 · Sketch', 'pencil', 'Strengths vs Flaws T-Chart', 'Draw 2 columns: **3 Constitutional strengths** on the left, **3 flaws** on the right (PR, Article 48, elites).', '**Check:** Aug 1919'],
         ['2 · Speak Aloud', 'speech', '30-Second Birth Pitch', 'Cover the page and explain aloud why the **November Criminals** myth stuck so unfairly to Ebert.', '**Include:** Allied blockade'],
-        ['3 · Judge', 'scale', 'Worst Birth Flaw?', 'Write 2 sentences judging whether **PR**, **Article 48**, or **defeat** weakened Weimar most.', '**Link:** Q2(a) p. 80'],
+        ['3 · Judge', 'scale', 'Worst Birth Flaw?', 'Write 2 sentences judging whether **PR**, **Article 48**, or **defeat** weakened Weimar most.', '**Link:** Q2(a) p. 84'],
       ],
       mapRef: { num: 1, page: 7, label: 'German Revolution & Weimar (1918–19)' },
       imgs: [{ src: 'images/upgraded/gcse-p3/weimar_l01_banner_berlin_revolution_1918.jpg', cap: '**Unter den Linden, Berlin (1918–19):** Pro-republican crowd amid political turmoil following the Kaiser’s abdication' }],
@@ -2405,7 +2405,7 @@ export const WEIMAR_COLOUR_CONFIG = {
       ],
       sig: [
         'Proved **economic & diplomatic calm** shrank extreme parties dramatically before October 1929.',
-        'Recall how **Source A (p. 77)** uses Locarno & US loans for Q1 inference.',
+        'Recall how **Source A (p. 81)** uses Locarno & US loans for Q1 inference.',
       ],
       figures: [['Gustav Stresemann', 'Chancellor (1923) & Foreign Minister'], ['Charles Dawes', 'US banker behind 1924 loan plan'], ['Aristide Briand', 'French Foreign Minister, Locarno & 1928']],
       terms: [['Rentenmark', 'Land-backed 1923 currency'], ['Dawes Plan', '1924 US loan recovery'], ['Young Plan', '1929 bill cut to £2bn'], ['Locarno Pact', '1925 western border pact'], ['League of Nations', 'World peacekeeping body'], ['Kellogg–Briand', '1928 anti-war pact']],
@@ -2539,7 +2539,7 @@ export const WEIMAR_COLOUR_CONFIG = {
         ['Long-term turning point: national headlines, *Mein Kampf* blueprint, and the legal *Gau* machine awaited 1929.', 'Switching to ballots turned a regional brawl group into a disciplined nationwide party.'],
       ],
       sig: [
-        'Directly answers **Q2(b) (p. 81)**: why Nazi support stayed small despite efficient party reorganisation.',
+        'Directly answers **Q2(b) (p. 85)**: why Nazi support stayed small despite efficient party reorganisation.',
         'When the **1929 Crash** struck, Hitler’s **Gau network & propaganda team** were ready for mass campaigning.',
       ],
       figures: [['Erich Ludendorff', 'WWI general acquitted at trial'], ['Gregor Strasser', 'Northern rival curbed, 1926'], ['Joseph Goebbels', 'Named Berlin Gauleiter (1926)']],
@@ -2548,7 +2548,7 @@ export const WEIMAR_COLOUR_CONFIG = {
       studio: [
         ['1 · Sketch', 'pencil', 'Before vs After Putsch', 'Draw two boxes: **Before (violent, Bavarian)** vs **After (legal, nationwide Gaue)**.', '**Include:** Feb 1926 Bamberg'],
         ['2 · Speak Aloud', 'speech', 'Why a Failure Helped', 'Explain aloud in 40 seconds **3 ways** the 1923–24 trial and prison term helped Hitler later.', '**Check:** Mein Kampf'],
-        ['3 · Judge', 'scale', 'Q2(b) Readiness Check', 'Name **3 reasons** Nazi votes stayed at **2.6%** in May 1928.', '**Link:** Model p. 81'],
+        ['3 · Judge', 'scale', 'Q2(b) Readiness Check', 'Name **3 reasons** Nazi votes stayed at **2.6%** in May 1928.', '**Link:** Model p. 85'],
       ],
       imgs: [{ src: 'images/hitler_landsberg_1924.jpg', cap: '**Landsberg Fortress (1924):** Hitler (left) with fellow plotters, including Rudolf Hess, during his lenient 9-month sentence' }],
     },
@@ -2811,7 +2811,7 @@ export const WEIMAR_COLOUR_CONFIG = {
       ],
       sig: [
         'Balance every essay: **opposition existed, yet never overturned the police state** during 1933–39.',
-        'Directly counters exaggerated claims inside **Interpretation 1 (Q3d p. 85)**.',
+        'Directly counters exaggerated claims inside **Interpretation 1 (Q3d p. 89)**.',
       ],
       figures: [['Martin Niemöller', 'Confessing Church leader (jailed 1937)'], ['Dietrich Bonhoeffer', 'Pastor opposing Reich Church'], ['August Landmesser', 'Refused salute (Hamburg, 1936)']],
       terms: [['Conformity', 'Going along publicly with rules'], ['Passive resistance', 'Non-violent everyday defiance'], ['Confessing Church', '1934 independent Protestant group'], ['With Burning Anxiety', '1937 papal critique letter'], ['Edelweiss Pirates', 'Working-class rebel youth'], ['Swing Youth', 'Jazz-loving rebel teenagers']],
@@ -2892,7 +2892,7 @@ export const WEIMAR_COLOUR_CONFIG = {
         { h: '3 · Appeal Versus Compulsion (Paper 3 Debate)', b: [
           '**Why many joined early:** Uniforms, campfires, hiking, sports & belonging offered fun away from strict parents.',
           '**Growing resentment:** Late-1930s military drills bored older teens; rival clubs (e.g., Catholic youth) were shut down.',
-          '**Evidence link:** Directly underpins **Paper 3 Exam Masterclass Q3(a\u2011d) (pp. 78 & 82–85)**.',
+          '**Evidence link:** Directly underpins **Paper 3 Exam Masterclass Q3(a\u2011d) (pp. 82 & 86–89)**.',
         ] },
       ],
       pov: [
@@ -2900,7 +2900,7 @@ export const WEIMAR_COLOUR_CONFIG = {
         ['Mandatory 1936 & 1939 laws, banned rival clubs, and 97% Nazi-aligned teachers forced rigid indoctrination.', 'Rising defiance (Edelweiss Pirates & Swing Youth) showed youth control never achieved total obedience.'],
       ],
       sig: [
-        '**Direct exam anchor** for this book’s full **Q3(a)–(d) worked model spread (pp. 78, 82–85)**.',
+        '**Direct exam anchor** for this book’s full **Q3(a)–(d) worked model spread (pp. 82, 86–89)**.',
         'Always cover **both** youth groups (*outside school*) AND **curriculum/teachers** (*inside school*).',
       ],
       figures: [['Baldur von Schirach', 'Reich Youth Leader, 1933'], ['Bernhard Rust', 'Minister of Education (1934)'], ['Edelweiss Pirates', 'Rejected compulsory drills']],
@@ -2908,7 +2908,7 @@ export const WEIMAR_COLOUR_CONFIG = {
       stats: [['3.5m', 'Youth members by late 1934'], ['~8.0m', 'Members after Mar 1939 law'], ['~97%', 'Teachers in Nazi League']],
       studio: [
         ['1 · Sketch', 'pencil', 'Boys vs Girls Youth Grid', 'Compare **Ages 10–18**, **Key Activities** & **Future Role** for Hitler Youth vs BDM.', '**Check:** PE 15%'],
-        ['2 · Speak Aloud', 'speech', 'Q3(d) Two-Side Pitch', 'State aloud **1 fact supporting Int 2 (appeal)** and **1 fact supporting Int 1 (compulsion)**.', '**Link:** pp. 84–85'],
+        ['2 · Speak Aloud', 'speech', 'Q3(d) Two-Side Pitch', 'State aloud **1 fact supporting Int 2 (appeal)** and **1 fact supporting Int 1 (compulsion)**.', '**Link:** pp. 88–89'],
         ['3 · Check', 'scale', 'Inside vs Outside School', 'List **2 classroom changes** (syllabus/teachers) and **2 out-of-school laws** (1936/1939).', '**Target:** Full breadth'],
       ],
       imgs: [{ src: 'images/upgraded/gcse-p3/weimar_l14_banner_hitler_youth_nuremberg_1935.jpg', cap: '**Nuremberg (September 1935):** Hitler and Reich Youth Leader Baldur von Schirach inspecting Hitler Youth ranks' }],
@@ -3060,7 +3060,7 @@ export const WEIMAR_COLOUR_CONFIG = {
   // Required for Gate 6 (mock overlap check against kdp_book_mock_presets.json)
   examPracticeBank: [
     {
-      group: 'Paper 3 Mock Exam Paper — Section A (p. 77)',
+      group: 'Paper 3 Mock Exam Paper — Section A (p. 81)',
       items: [
         { q: 'Q1', stem: 'Give two things you can infer from Source A about the recovery of the Weimar Republic in the years 1924–29.', marks: '4m' },
         { q: 'Q2(a)', stem: 'Explain why the Weimar Constitution created weaknesses for the new Republic in the years 1919–29.', marks: '12m' },
@@ -3068,7 +3068,7 @@ export const WEIMAR_COLOUR_CONFIG = {
       ],
     },
     {
-      group: 'Paper 3 Mock Exam Paper — Section B (p. 78)',
+      group: 'Paper 3 Mock Exam Paper — Section B (p. 82)',
       items: [
         { q: 'Q3(a)', stem: 'How useful are Sources B and C for an enquiry into Nazi policies towards the young in the years 1933–39?', marks: '8m' },
         { q: 'Q3(b)', stem: 'Study Interpretations 1 and 2. They give different views about Nazi policies towards the young in the years 1933–39. What is the main difference between these views?', marks: '4m' },
@@ -3264,10 +3264,10 @@ export const WEIMAR_COLOUR_CONFIG = {
     const indexCols = [
       ['Part 1 · Visual Notes &amp; Maps', 'pp. 6–28', '16 topic pages, 3 giant maps &amp; 4 Visual Focus pages'],
       ['Reference Dossier', 'pp. 29–33', 'Election data, 14 treaties, 14 terms &amp; 16 portraits'],
-      ['Part 2 · Active Recall', 'pp. 34–65', '16 facing Recall Keys &amp; 8.5 mm write-in sheets'],
-      ['80-Question Quiz &amp; Key', 'pp. 66–75', 'Non-MCQ retrieval check across Key Topics 1–4'],
-      ['Paper 3 Exam Masterclass', 'pp. 76–85', 'Quick-Map, Mock Exam Paper &amp; 7 worked models'],
-      ['Fillable Visual Timeline', 'pp. 86–89', '4 arrow-linked organiser pages with Word Banks'],
+      ['Part 2 · Active Recall', 'pp. 34–67', 'Opener, tracker &amp; 16 Recall Spreads'],
+      ['80-Question Quiz &amp; Key', 'pp. 68–79', 'Opener, score log, Fix-It QRs &amp; Key'],
+      ['Paper 3 Exam Masterclass', 'pp. 80–89', 'Quick-Map, Mock Exam Paper &amp; 7 worked models'],
+      ['Fillable Visual Timeline', 'pp. 90–93', '4 arrow-linked organiser pages with Word Banks'],
     ];
     return `
   <section class="page ${c.sideCls} cf-page" data-page="${L.backPg}" data-kind="edition-details" style="--c:${P.goldBright};">
@@ -3494,7 +3494,7 @@ body.theme-c .vb-terms.v5c-kt .kt-grid2 div { font-size: 9.8px !important; line-
 .tr-tbl td { padding: 4.8px 7px !important; font-size: 9.3px !important; }
 .tr-hook { font-size: 9.4px !important; line-height: 1.44 !important; }
 
-/* ---- PAPER 3 EXAM MASTERCLASS (pp. 76–85) · CALM OXFORD EDITORIAL ---- */
+/* ---- PAPER 3 EXAM MASTERCLASS (pp. 80–89) · CALM OXFORD EDITORIAL ---- */
 .wng-ex-inner { flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; }
 .wng-qmap-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 11px 12px; flex: 1 1 auto; }
 .wng-qm-card { background: var(--w); border: 1px solid var(--b); border-left: 4px solid var(--c); border-radius: 0 6px 6px 0; padding: 12px 13px; display: flex; flex-direction: column; gap: 7px; justify-content: flex-start; }
@@ -3551,7 +3551,7 @@ body.theme-c .vb-terms.v5c-kt .kt-grid2 div { font-size: 9.8px !important; line-
 .wng-q3-row b:first-child { font-family: 'Lora', serif; font-size: 11.8px; color: #14233C; }
 .wng-q3-row em { font-style: normal; font-size: 8.8px; font-weight: 800; color: #5B2349; text-align: right; white-space: nowrap; }
 
-/* ---- ENLARGED COLOUR-ANNOTATED GRADE 8–9 MODEL ANSWERS (pp. 79–85 · 10.6–11.25pt LORA!) ---- */
+/* ---- ENLARGED COLOUR-ANNOTATED GRADE 8–9 MODEL ANSWERS (pp. 83–89 · 10.6–11.25pt LORA!) ---- */
 .wng-mod-inner { flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; gap: 13px; }
 .wm-legend { display: flex; flex-wrap: wrap; gap: 8px 16px; background: #F8FAFC; border: 1px solid #CBD5E1; border-radius: 5px; padding: 8px 13px; flex: 0 0 auto; }
 .wm-leg-item { display: inline-flex; align-items: center; gap: 6px; font-size: 9.4px; font-weight: 700; color: #1E293B; }
@@ -3593,42 +3593,42 @@ mark.hl-g { background: #DCFCE7; }
 .wng-q1-contrast .wng-tbl { font-size: 10.6px !important; }
 .wng-q1-contrast .wng-tbl th { font-size: 9.0px !important; padding: 6.5px 10px !important; }
 .wng-q1-contrast .wng-tbl td { padding: 14px 11px !important; line-height: 1.46 !important; }
-.page[data-page="79"] .wng-mod-inner { gap: 24px; }
-.page[data-page="79"] .wng-src-mini { padding: 16px 17px; }
-.page[data-page="79"] .wng-q1-contrast { padding: 14px 13px; }
-.page[data-page="79"] .wng-ex-note { padding: 18px 18px; font-size: 11.4px; }
+.page[data-page="83"] .wng-mod-inner { gap: 24px; }
+.page[data-page="83"] .wng-src-mini { padding: 16px 17px; }
+.page[data-page="83"] .wng-q1-contrast { padding: 14px 13px; }
+.page[data-page="83"] .wng-ex-note { padding: 18px 18px; font-size: 11.4px; }
 .page[data-page="17"] .wng-cf-inner { gap: 14px !important; }
 .page[data-page="17"] .wng-tbl td { padding: 9.2px 8px !important; line-height: 1.44 !important; }
 .page[data-page="17"] .wng-c-blk { padding: 11px 13px !important; }
 .page[data-page="17"] .wng-stat-strip4 > div { padding: 12px 8px !important; }
 .page[data-page="17"] .wng-navy-callout { padding: 13px 16px !important; }
-.page[data-page="85"] .wm-p85-grid { display: grid; grid-template-columns: 1.66fr 1fr; gap: 8px 16px; align-items: start; flex: 1 1 auto; }
-.page[data-page="85"] .wm-p85-cell { padding: 8px 8px 7px 2px; border-top: none; border-bottom: 0.9px solid #E2E8F0; gap: 5px; }
-.page[data-page="85"] .wm-p85-cell:first-child { border-top: 2.5px solid #14233C; padding-top: 10px; }
-.page[data-page="85"] .wm-p85-verdict { border-bottom: 1.2px solid #CBD5E1; background: #FAFBFD; padding: 8px 10px 9px 10px; border-left: 3.5px solid #1E4D6B; }
-.page[data-page="85"] .wm-p85-cell p { font-size: 13.7px; line-height: 1.48; }
-.page[data-page="85"] .wm-call { padding: 8px 12px; align-self: start; }
-.page[data-page="85"] .wm-call p { font-size: 10.2px; line-height: 1.38; }
-.page[data-page="85"] .wng-l4-check { background: #EEF5F9; border: 1px solid #B3D1E2; border-left: 4px solid #1E4D6B; border-radius: 0 6px 6px 0; padding: 7px 12px; flex: 0 0 auto; }
-.page[data-page="85"] .wng-l4-hd { font-size: 8.4px; font-weight: 800; letter-spacing: 0.06em; color: #1E4D6B; margin-bottom: 4px; }
-.page[data-page="85"] .wng-l4-row { display: grid; grid-template-columns: 1fr 1fr; gap: 3px 14px; font-size: 9.4px; color: #14233C; line-height: 1.32; }
-.page[data-page="85"] .wng-spag-mini { padding: 8px 13px; margin-top: 0; }
-.page[data-page="85"] .wng-ex-note { padding: 8px 14px; font-size: 10.1px; }
+.page[data-page="89"] .wm-p85-grid { display: grid; grid-template-columns: 1.66fr 1fr; gap: 8px 16px; align-items: start; flex: 1 1 auto; }
+.page[data-page="89"] .wm-p85-cell { padding: 8px 8px 7px 2px; border-top: none; border-bottom: 0.9px solid #E2E8F0; gap: 5px; }
+.page[data-page="89"] .wm-p85-cell:first-child { border-top: 2.5px solid #14233C; padding-top: 10px; }
+.page[data-page="89"] .wm-p85-verdict { border-bottom: 1.2px solid #CBD5E1; background: #FAFBFD; padding: 8px 10px 9px 10px; border-left: 3.5px solid #1E4D6B; }
+.page[data-page="89"] .wm-p85-cell p { font-size: 13.7px; line-height: 1.48; }
+.page[data-page="89"] .wm-call { padding: 8px 12px; align-self: start; }
+.page[data-page="89"] .wm-call p { font-size: 10.2px; line-height: 1.38; }
+.page[data-page="89"] .wng-l4-check { background: #EEF5F9; border: 1px solid #B3D1E2; border-left: 4px solid #1E4D6B; border-radius: 0 6px 6px 0; padding: 7px 12px; flex: 0 0 auto; }
+.page[data-page="89"] .wng-l4-hd { font-size: 8.4px; font-weight: 800; letter-spacing: 0.06em; color: #1E4D6B; margin-bottom: 4px; }
+.page[data-page="89"] .wng-l4-row { display: grid; grid-template-columns: 1fr 1fr; gap: 3px 14px; font-size: 9.4px; color: #14233C; line-height: 1.32; }
+.page[data-page="89"] .wng-spag-mini { padding: 8px 13px; margin-top: 0; }
+.page[data-page="89"] .wng-ex-note { padding: 8px 14px; font-size: 10.1px; }
 .page[data-page="28"] .wng-cf-inner { gap: 8px !important; }
 .page[data-page="28"] .wng-fig-slot { height: 204px !important; }
 .page[data-page="28"] .wng-fig-slot img { max-height: 194px !important; }
 .page[data-page="28"] .wng-tbl td { padding: 5.8px 7px !important; }
 .page[data-page="28"] .wng-c-blk { padding: 7.5px 11px !important; }
 .page[data-page="28"] .wng-navy-callout { padding: 8px 13px !important; }
-.page[data-page="77"] .wng-ex-inner { gap: 18px !important; }
-.page[data-page="77"] .wng-src-card { padding: 17px 19px !important; }
-.page[data-page="77"] .wng-src-card blockquote { font-size: 12.2px !important; line-height: 1.56 !important; }
-.page[data-page="77"] .wng-stem-box { padding: 16px 19px !important; }
-.page[data-page="77"] .wng-q2-wrap { gap: 16px !important; padding: 16px 19px !important; }
-.page[data-page="77"] .wng-stem-txt { font-size: 13.8px !important; }
-.page[data-page="77"] .wng-bul-box { padding: 10px 15px !important; font-size: 10.6px !important; }
-.page[data-page="77"] .wng-ex-note { padding: 16px 18px !important; font-size: 11.2px !important; }
-.page[data-page="78"] .wng-q3-row { padding: 14px 14px !important; }
+.page[data-page="81"] .wng-ex-inner { gap: 18px !important; }
+.page[data-page="81"] .wng-src-card { padding: 17px 19px !important; }
+.page[data-page="81"] .wng-src-card blockquote { font-size: 12.2px !important; line-height: 1.56 !important; }
+.page[data-page="81"] .wng-stem-box { padding: 16px 19px !important; }
+.page[data-page="81"] .wng-q2-wrap { gap: 16px !important; padding: 16px 19px !important; }
+.page[data-page="81"] .wng-stem-txt { font-size: 13.8px !important; }
+.page[data-page="81"] .wng-bul-box { padding: 10px 15px !important; font-size: 10.6px !important; }
+.page[data-page="81"] .wng-ex-note { padding: 16px 18px !important; font-size: 11.2px !important; }
+.page[data-page="82"] .wng-q3-row { padding: 14px 14px !important; }
 /* ---- Phase 5 Vision-Fix targeted polish (p. 8, 10, 12, 76, 78) ---- */
 .page[data-page="8"] .vr-fig .im-box { overflow: hidden; border-radius: 4px; width: fit-content; margin: 0 auto; }
 .page[data-page="8"] .vr-fig img.hero-wide { transform: scale(1.09); transform-origin: center 52%; border-radius: 0 !important; }
@@ -3642,15 +3642,15 @@ mark.hl-g { background: #DCFCE7; }
 .page[data-page="12"] .wng-tbl td { padding: 5.8px 7px; }
 .page[data-page="12"] .wng-c-blk { padding: 8px 11px; }
 .page[data-page="12"] .wng-navy-callout { padding: 8.5px 13px; }
-.page[data-page="76"] .vh-qr-svg svg { width: 56px; height: 56px; }
-.page[data-page="78"] .wng-ex-inner { gap: 13px !important; }
-.page[data-page="78"] .wng-stim-img-wrap { height: 214px; }
-.page[data-page="78"] .wng-stim-img-wrap img { max-height: 204px; }
-.page[data-page="78"] .wng-int-card { padding: 12px 14px; }
-.page[data-page="78"] .wng-q3-list { flex: 0 0 auto; gap: 11px; }
-.page[data-page="78"] .wng-q3-row { padding: 16px 14px !important; font-size: 11.0px; }
-.page[data-page="90"] .prov2-tbl { font-size: 7.8px !important; }
-.page[data-page="90"] .prov2-tbl td { padding: 4.3px 4px !important; line-height: 1.25 !important; }
+.page[data-page="80"] .vh-qr-svg svg { width: 56px; height: 56px; }
+.page[data-page="82"] .wng-ex-inner { gap: 13px !important; }
+.page[data-page="82"] .wng-stim-img-wrap { height: 214px; }
+.page[data-page="82"] .wng-stim-img-wrap img { max-height: 204px; }
+.page[data-page="82"] .wng-int-card { padding: 12px 14px; }
+.page[data-page="82"] .wng-q3-list { flex: 0 0 auto; gap: 11px; }
+.page[data-page="82"] .wng-q3-row { padding: 16px 14px !important; font-size: 11.0px; }
+.page[data-page="94"] .prov2-tbl { font-size: 7.8px !important; }
+.page[data-page="94"] .prov2-tbl td { padding: 4.3px 4px !important; line-height: 1.25 !important; }
 .wng-ibc-inner { flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; gap: 18px; }
 .wng-ibc-rems { display: flex; flex-direction: column; gap: 13px; }
 .wng-ibc-rem { background: var(--w); border: 1px solid #CBD5E1; border-left: 4.5px solid var(--c); border-radius: 0 7px 7px 0; padding: 17px 20px; }

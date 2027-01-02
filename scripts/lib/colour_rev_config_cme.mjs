@@ -609,30 +609,30 @@ async function renderCmeExamPages({ esc, runningChrome, P, CFG, L, PAPER_PRESET,
 export const CME_COLOUR_CONFIG = {
   unitId: 'cme_new',
   slug: 'conflict-in-the-middle-east',
-  editionId: 'HS-CRB-CME-COLOUR-86P-V14',
+  editionId: 'HS-CRB-CME-COLOUR-90P-V15',
   p79Card3Title: 'Guided Visual Tours',
   p79Card5Text: 'Practise Q1–Q3 exam stems, check consequence, narrative and importance models, and review browser-private Grade 8–9 feedback.',
-  versionLabel: 'v14',
+  versionLabel: 'v15',
   designTheme: 'C',
   interiorBleed: true,
-  pageCount: 86,
+  pageCount: 90,
   examPageCount: 8,
   ctxHasQr: false,
   ctxBannerHtml: `<b>Background Context Only &mdash; Not Examined Directly</b>
         <span>Edexcel Paper 2P exam questions start in <b>1945</b>. Read this page once to understand why Jewish and Arab claims collided &mdash; no recall spread for <span style="white-space:nowrap;">1915&ndash;39.</span></span>`,
-  uploadSheetFile: 'KDP_UPLOAD_SHEET_CME_COLOUR_86P_V14.md',
+  uploadSheetFile: 'KDP_UPLOAD_SHEET_CME_COLOUR_90P_V15.md',
   fileBase: 'HistoryStep-CME-Colour-Active-Recall-KDP',
   uploadPrices: [
     [9.99, ' *(Recommended Launch — £2.82 net)*'],
     [10.99, ' *(Post-25 Reviews Peak — £3.42 net)*'],
     [11.99, ''],
   ],
-  previewShotPages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 60, 61, 62, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86],
+  previewShotPages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 62, 63, 64, 65, 66, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90],
   // p. 2 v2 Illustrated Journey: short, scannable checklist bullets (<= ~48 chars each)
   p2StepBullets: [
-    ['<b>15</b> colour topic pages + Key Terms', '<b>7</b> full-page maps beside the notes', 'QR codes for lessons &amp; source audio', '14 Treaties (p. 29) &amp; Who&rsquo;s Who (pp. 30–31)'],
+    ['<b>15</b> colour topic pages + Key Terms', '<b>7</b> full-page maps beside the notes', 'Lesson, <b>Quick Story</b> &amp; Source Audio QRs', '14 Treaties (p. 29) &amp; Who&rsquo;s Who (pp. 30–31)'],
     ['Cover the left-hand <b>Recall Key</b>', 'Write <b>3 facts</b> per pillar from memory', 'Or scan the <b>Audio QR</b> &amp; say it aloud', 'Uncover, then fix gaps in <b>green pen</b>'],
-    ['<b>80</b> quiz questions + Answer Key', 'Full Paper 2P mock paper (p. 73)', '<b>5</b> colour-annotated Grade 8–9 models', '4-page fillable timeline (pp. 80–83)'],
+    ['<b>80</b> quiz Qs + <b>Mark &amp; Fix</b> QRs', 'Full Paper 2P mock paper (p. 77)', '<b>5</b> colour-annotated Grade 8–9 models', '4-page fillable timeline (pp. 84–87)'],
   ],
   p2Steps: [
     [
@@ -640,12 +640,12 @@ export const CME_COLOUR_CONFIG = {
       'Skim the <b>1915–39 Background Context</b> (p. 6, not examined directly), then master all <b>15 examined colour topic pages</b> — each with a top-right <b>Open Lesson QR</b>, <b>6 Key Terms</b>, <b>Active Revision Studio</b> scrap-paper tasks, <b>Source Audio QRs on every visual</b>, and <b>7 full-page Atlas maps beside their notes</b>. Finish with 14 Treaties (p. 29) &amp; Who&rsquo;s Who (pp. 30–31).',
     ],
     [
-      'Part 2 — 15 Facing Active Recall Spreads (Pages 32–61)',
+      'Part 2 — 15 Facing Active Recall Spreads (Pages 34–63)',
       'Every spread pairs a <b>Left-Hand 1-Min Recall Key</b> with a matching <b>Right-Hand 1-Min Recall Sheet</b>. Cover the left page (or fold it back), write 3 facts per pillar on the spacious 8.5&nbsp;mm lines — OR scan the top-right <b>1-MIN AUDIO QR</b> and <b>say them out loud</b> — then uncover immediately to check and fix every gap in <b>green pen</b>.',
     ],
     [
-      'Part 3 — 80 Quiz Qs, Mock Paper, Models & Timeline (Pages 62–83)',
-      'Test all <b>80 Quick-Fire Retrieval Questions</b> (pp. 62–69) with the compact 2-page Answer Key (pp. 70–71), attempt our full <b>Paper 2P Mock Exam Paper</b> (p. 73), study <b>5 colour-annotated Grade 8–9 models &amp; Upgrade Clinic</b> (pp. 74–79), and complete the <b>4-page Fillable Timeline</b> (pp. 80–83, with the 55-minute Exam Clock).',
+      'Part 3 — 80 Quiz Qs, Mock Paper, Models & Timeline (Pages 66–87)',
+      'Test all <b>80 Quick-Fire Retrieval Questions</b> (pp. 66–73) with the compact 2-page Answer Key (pp. 74–75), attempt our full <b>Paper 2P Mock Exam Paper</b> (p. 77), study <b>5 colour-annotated Grade 8–9 models &amp; Upgrade Clinic</b> (pp. 78–83), and complete the <b>4-page Fillable Timeline</b> (pp. 84–87, with the 55-minute Exam Clock).',
     ],
   ],
   backCoverBenefits: [
@@ -700,7 +700,7 @@ body.theme-c .exam-bar > span { white-space: nowrap !important; }
 .fto-wb { margin-top: 7.5px !important; }
 .cme-chk-sq { display: inline-block; width: 9px; height: 9px; border: 1.15px solid #0F766E; border-radius: 1.5px; margin-right: 5px; vertical-align: -1px; background: #FFFFFF; }
 
-/* ---- CME 86p v14 Paper 2P Exam Masterclass & Colour-Annotated Models (pp. 72–79) ---- */
+/* ---- CME 90p v15 Paper 2P Exam Masterclass & Colour-Annotated Models (pp. 76–83) ---- */
 .cme-time-bar { display: flex; height: 22px; border-radius: 5px; overflow: hidden; font-size: 8.4px; font-weight: 800; color: #FFFFFF; text-align: center; line-height: 22px; flex: 0 0 auto; }
 .cme-mock-inner { gap: 15px !important; }
 .cme-mock-inner .wng-stem-box { padding: 15px 17px; }
@@ -755,7 +755,7 @@ body.theme-c .exam-bar > span { white-space: nowrap !important; }
   coverImage: 'images/cme_new/kt3/cme_l9_banner_camp_david_signing_1978.jpg',
   coverPhotoPos: 'top',
   frontCoverCaption: 'Sadat, Carter & Begin — Camp David Accords (1978)',
-  lookInsidePages: { v1: 7, map: 8, blurt: 75 },
+  lookInsidePages: { v1: 7, map: 8, blurt: 79 },
   lookInsideLabels: ['Full-Colour Topic Page', '1947 Partition Atlas Map', 'Grade 8–9 Model Answer'],
   // v7 Retail Cover Fields (Option 1: Midnight Authority · Brand-Only Front · Zero Jargon)
   coverBoardBar: 'For Edexcel GCSE (9–1) History',
@@ -767,7 +767,7 @@ body.theme-c .exam-bar > span { white-space: nowrap !important; }
     ['3. Master', '80 Qs + 5 Colour Models'],
   ],
   coverFootBold: 'Revise · Recall · Master Paper 2P',
-  coverFootSub: '86 Full-Colour Pages · Active Recall & Grade 8–9 Models · Paper 2 (1HI0/P5)',
+  coverFootSub: '90 Full-Colour Pages · Active Recall & Grade 8–9 Models · Paper 2 (1HI0/P5)',
   p1Pillars: [
     ['Part 1 · Full Colour', '15 Visual Pages + 7 Full Maps'],
     ['Part 2 · Write-In Recall', '15 Recall Spreads + Audio QRs'],
@@ -861,17 +861,17 @@ body.theme-c .exam-bar > span { white-space: nowrap !important; }
   p5BarLeft: '<b>PAPER 2P AT A GLANCE (2026+):</b> 55 mins &middot; 32 marks &middot; 20% of GCSE &middot; <b style="color:#fff;">Zero Sources &middot; Zero SPaG</b>',
   p5BarRight: 'Q1a/b (4+4m) &middot; Q2 Narrative (8m) &middot; Q3 (2&times;8m)',
   quizScoreboard: [
-    ['Key Topic 1 (pp. 62–63)', 'var(--kt1)'],
-    ['Key Topic 2 (pp. 64–65)', 'var(--kt2)'],
-    ['Key Topic 3 (pp. 66–67)', 'var(--kt3)'],
-    ['Mixed Round (pp. 68–69)', 'var(--navy)'],
+    ['Key Topic 1 (pp. 66–67)', 'var(--kt1)'],
+    ['Key Topic 2 (pp. 68–69)', 'var(--kt2)'],
+    ['Key Topic 3 (pp. 70–71)', 'var(--kt3)'],
+    ['Mixed Round (pp. 72–73)', 'var(--navy)'],
   ],
   specChecklist: {
     totalPts: 27,
     boardLine: 'Independently Mapped to Edexcel 1HI0/P5 (2026+)',
     subtitle: 'Circle R (re-read), A (practise), or G (exam-ready) — every point links directly to Part 1 and its Part 2 Recall spread (R).',
     startHereHtml: '<b>Start Here:</b> Master Timeline (<b>p.&nbsp;4</b>) &middot; Big Picture &amp; Quiz Scoreboard (<b>p.&nbsp;5</b>) &middot; Mandate Background Setup (<b>p.&nbsp;6</b>).',
-    mapBarRight: 'Maps: pp. 8, 11, 13, 17, 22, 25, 28 &middot; Treaties &amp; Bios: pp. 29–31 &middot; Recall: pp. 32–61 &middot; Quiz: pp. 62–71 &middot; Mock &amp; Models: pp. 72–79 &middot; Timeline: pp. 80–83 &middot; Back: pp. 84–86',
+    mapBarRight: 'Maps: pp. 8, 11, 13, 17, 22, 25, 28 &middot; Treaties &amp; Bios: pp. 29–31 &middot; Recall: pp. 34–63 &middot; Quiz: pp. 66–75 &middot; Mock &amp; Models: pp. 76–83 &middot; Timeline: pp. 84–87 &middot; Back: pp. 88–90',
     groups: [
       {
         ktNum: 1,
@@ -974,7 +974,7 @@ body.theme-c .exam-bar > span { white-space: nowrap !important; }
   backCoverSpec: 'FOR EDEXCEL GCSE (9–1) HISTORY · 1945–1995',
   backCoverHook: 'Revise visually. Recall from memory. Lock in every fact.',
   backCoverSub:
-    'A clear, structured 86-page full-colour revision guide designed so every topic is easy to understand, test from memory, and master with colour-annotated Grade 8–9 exam models — with zero clutter or filler.',
+    'A clear, structured 90-page full-colour revision guide designed so every topic is easy to understand, test from memory, and master with colour-annotated Grade 8–9 exam models — with zero clutter or filler.',
   backCoverDisclaimer:
     'Independent publication by HistoryStep. Not endorsed by, sponsored by, or affiliated with Pearson Education Ltd or Edexcel. Education Act 1996 ss.406–407. Cover: Camp David Accords signing, White House (17 Sep 1978), U.S. National Archives NAID 181393.',
   backCoverBenefits: [
@@ -985,14 +985,14 @@ body.theme-c .exam-bar > span { white-space: nowrap !important; }
   backCoverSeriesText: 'More Full-Colour GCSE Visual Revision & Active Recall Guides (Medicine · Cold War · Weimar · Elizabeth)',
   companionMockTitle: 'HistoryStep Full-Colour GCSE Visual Revision & Active Recall Series',
   companionMockNote:
-    'Scan the free QR code on p. 85 — or visit historystep.co.uk/?unit=cme_new — for timed exam practice, extra unseen Paper 2P mocks, and browser-private Grade 8–9 model feedback with zero logins.',
+    'Scan the free QR code on p. 89 — or visit historystep.co.uk/?unit=cme_new — for timed exam practice, extra unseen Paper 2P mocks, and browser-private Grade 8–9 model feedback with zero logins.',
   amazonDescriptionHtml: `<p><b>Stop passive highlighting &mdash; turn every 10-minute revision session into active exam recall.</b></p>
 <p><b>All-in-One Value:</b> Replaces a separate revision guide, write-in active recall workbook, mock exam paper, and audio app in one book &mdash; no need to buy two or three separate guides.</p>
-<p>Designed in one calm, structured study flow inside an <b>86-page full-colour 8.5 &times; 11 in paperback</b>, this HistoryStep guide pairs clear visual notes with <b>7 giant full-page historical atlas maps</b>, <b>15 facing Active Recall spreads</b>, <b>80 quick-fire retrieval questions</b> with a compact 2-page Answer Key, a <b>complete Paper 2P Mock Exam Paper plus 5 colour-annotated Grade 8&ndash;9 model answers &amp; Upgrade Clinic</b>, and a <b>4-page Fillable Visual Knowledge Organiser Timeline</b>.</p>
+<p>Designed in one calm, structured study flow inside a <b>90-page full-colour 8.5 &times; 11 in paperback</b>, this HistoryStep guide pairs clear visual notes with <b>7 giant full-page historical atlas maps</b>, <b>15 facing Active Recall spreads</b>, <b>80 quick-fire retrieval questions</b> with a compact 2-page Answer Key, a <b>complete Paper 2P Mock Exam Paper plus 5 colour-annotated Grade 8&ndash;9 model answers &amp; Upgrade Clinic</b>, and a <b>4-page Fillable Visual Knowledge Organiser Timeline</b>.</p>
 <ul>
   <li><b>Full-Colour Visual Notes &amp; 7 Giant Atlas Maps (pp. 6&ndash;31):</b> Clear 1915&ndash;39 background context (p. 6, with verbatim Balfour Declaration extract), <b>15 structured topic pages</b> covering 1945&ndash;95 with genuine archival photographs, <b>7 giant full-page historical atlas maps placed right beside their notes</b>, 14 key treaties &amp; 16 colour portraits.</li>
-  <li><b>15 Facing Active Recall Spreads + 5-Minute Parent Check (pp. 32&ndash;61):</b> Every left-hand <b>1-Min Recall Key</b> sits directly opposite a spacious right-hand <b>8.5&nbsp;mm write-in Recall Sheet</b>. Parents with zero History background can hold the left key while their teenager recalls aloud, then green-pen gaps immediately.</li>
-  <li><b>Built-In Paper 2P Mock Exam, 5 Colour-Annotated Models &amp; 80-Q Quiz (pp. 62&ndash;83):</b> 80 quick-fire questions with a bolded 2-page Answer Key (pp. 62&ndash;71), a Paper 2P Quick-Map &amp; full Mock Exam Paper (pp. 72&ndash;73), <b>5 colour-annotated Grade 8&ndash;9 model answers (Q1a+b, Q2 &amp; all three Q3 options) + Grade 5 &rarr; Grade 9 Upgrade Clinic</b> (pp. 74&ndash;79), and a <b>4-page Fillable Visual Timeline &amp; 55-Minute Exam Clock</b> (pp. 80&ndash;83).</li>
+  <li><b>15 Facing Active Recall Spreads + 5-Minute Parent Check (pp. 34&ndash;63):</b> Every left-hand <b>1-Min Recall Key</b> sits directly opposite a spacious right-hand <b>8.5&nbsp;mm write-in Recall Sheet</b>. Parents with zero History background can hold the left key while their teenager recalls aloud, then green-pen gaps immediately.</li>
+  <li><b>Built-In Paper 2P Mock Exam, 5 Colour-Annotated Models &amp; 80-Q Quiz (pp. 66&ndash;87):</b> 80 quick-fire questions with a bolded 2-page Answer Key (pp. 66&ndash;75), a Paper 2P Quick-Map &amp; full Mock Exam Paper (pp. 76&ndash;77), <b>5 colour-annotated Grade 8&ndash;9 model answers (Q1a+b, Q2 &amp; all three Q3 options) + Grade 5 &rarr; Grade 9 Upgrade Clinic</b> (pp. 78&ndash;83), and a <b>4-page Fillable Visual Timeline &amp; 55-Minute Exam Clock</b> (pp. 84&ndash;87).</li>
   <li><b>Included British Two-Voice Studio Audio &amp; Online Companion:</b> Scan inside the book with any phone camera for calm two-voice topic recaps, guided museum source audio tours, interactive 5-ring mind maps &amp; extra practice &mdash; no app, no login, no subscription.</li>
 </ul>
 <p><b>Studying other Edexcel GCSE History units?</b> Also in the HistoryStep Full-Colour Series: Medicine in Britain (Paper 1), Weimar &amp; Nazi Germany (Paper 3), The Cold War (Paper 2), and Early Elizabethan England (Paper 2).</p>
@@ -1007,10 +1007,10 @@ body.theme-c .exam-bar > span { white-space: nowrap !important; }
   p80IndexCols: [
     ['Part 1 · Visual Notes &amp; Maps', 'pp. 6–28', 'Mandate context, 15 topic pages &amp; 7 full-page Atlas maps'],
     ['Reference Dossier', 'pp. 29–31', '14 Treaties &amp; UN Resolutions + 16 colour portraits'],
-    ['Part 2 · Active Recall', 'pp. 32–61', '15 facing Recall Keys &amp; 8.5 mm write-in sheets'],
-    ['80-Question Quiz &amp; Key', 'pp. 62–71', 'Non-MCQ retrieval check across Key Topics 1–3'],
-    ['Paper 2P Mock &amp; 5 Models', 'pp. 72–79', 'Quick-Map, Mock Paper, 5 annotated models &amp; Clinic'],
-    ['Fillable Timeline &amp; Clock', 'pp. 80–83', '4 organiser pages (2-line links) &amp; 55-minute clock'],
+    ['Part 2 · Active Recall', 'pp. 32–63', 'Opener, tracker &amp; 15 Recall Spreads'],
+    ['80-Question Quiz &amp; Key', 'pp. 64–75', 'Opener, score log, Fix-It QRs &amp; Key'],
+    ['Paper 2P Mock &amp; 5 Models', 'pp. 76–83', 'Quick-Map, Mock Paper, 5 annotated models &amp; Clinic'],
+    ['Fillable Timeline &amp; Clock', 'pp. 84–87', '4 organiser pages (2-line links) &amp; 55-minute clock'],
   ],
   p80Tiles: [
     ['15', 'Examined Visual Pages'],
@@ -1153,25 +1153,25 @@ body.theme-c .exam-bar > span { white-space: nowrap !important; }
     {
       ktNum: 1,
       items: [
-        { code: '1.1', title: 'End of the Mandate & 1948–49 War', summary: 'Competing Jewish and Arab claims, Britain’s 1,500 cap, Irgun & Lehi (Stern Gang), the King David Hotel bombing, SS Exodus, UN Resolution 181, IDF creation & the 1948–49 fighting.', revPages: 'pp. 7–9', blurtPages: 'pp. 32–35' },
-        { code: '1.2', title: 'Aftermath of 1948–49 & Egypt', summary: 'Green Line territorial changes (78%), ~700,000 refugees (al-Nakba & UNRWA), Resolution 194, Law of Return, US aid loans, Suez shipping limits & early Israel–Egypt tensions.', revPages: 'pp. 10–11', blurtPages: 'pp. 36–37' },
-        { code: '1.3', title: 'Nasser, Suez & Regional Tension (1955–63)', summary: 'Egypt’s leadership of the Arab world, the 1955 Gaza Raid & Czech arms deal, Aswan Dam, 1956 Suez Crisis, secret Sèvres plot, UNEF buffer & 1958–61 UAR union.', revPages: 'pp. 12–13', blurtPages: 'pp. 38–39' },
+        { code: '1.1', title: 'End of the Mandate & 1948–49 War', summary: 'Competing Jewish and Arab claims, Britain’s 1,500 cap, Irgun & Lehi (Stern Gang), the King David Hotel bombing, SS Exodus, UN Resolution 181, IDF creation & the 1948–49 fighting.', revPages: 'pp. 7–9', blurtPages: 'pp. 34–37' },
+        { code: '1.2', title: 'Aftermath of 1948–49 & Egypt', summary: 'Green Line territorial changes (78%), ~700,000 refugees (al-Nakba & UNRWA), Resolution 194, Law of Return, US aid loans, Suez shipping limits & early Israel–Egypt tensions.', revPages: 'pp. 10–11', blurtPages: 'pp. 38–39' },
+        { code: '1.3', title: 'Nasser, Suez & Regional Tension (1955–63)', summary: 'Egypt’s leadership of the Arab world, the 1955 Gaza Raid & Czech arms deal, Aswan Dam, 1956 Suez Crisis, secret Sèvres plot, UNEF buffer & 1958–61 UAR union.', revPages: 'pp. 12–13', blurtPages: 'pp. 40–41' },
       ],
     },
     {
       ktNum: 2,
       items: [
-        { code: '2.1', title: 'Build-up & Six-Day War (1964–67)', summary: '1964 Cairo Summit, National Water Carrier, PLO & Fatah raids, Samu (1966), 7 April 1967, USA/USSR/Nasser brinkmanship, Operation Focus & the June 1967 war.', revPages: 'pp. 14–17', blurtPages: 'pp. 40–45' },
-        { code: '2.2', title: 'Aftermath, Territories & PLO (1967–72)', summary: 'All 5 occupied areas, closed Suez, UN Resolution 242 wording, Karameh, aircraft hijacks, expulsion of the PLO from Jordan (Black September) & the 1972 Munich attack.', revPages: 'pp. 18–19', blurtPages: 'pp. 46–49' },
-        { code: '2.3', title: 'Egypt, Consolidation & 1973 War', summary: 'War of Attrition, Sadat’s Arab/US/USSR ties, West Bank settlements, Bar-Lev Line, Yom Kippur surprise crossing, superpower airlifts, DEFCON 3 & oil shock.', revPages: 'pp. 20–22', blurtPages: 'pp. 50–53' },
+        { code: '2.1', title: 'Build-up & Six-Day War (1964–67)', summary: '1964 Cairo Summit, National Water Carrier, PLO & Fatah raids, Samu (1966), 7 April 1967, USA/USSR/Nasser brinkmanship, Operation Focus & the June 1967 war.', revPages: 'pp. 14–17', blurtPages: 'pp. 42–47' },
+        { code: '2.2', title: 'Aftermath, Territories & PLO (1967–72)', summary: 'All 5 occupied areas, closed Suez, UN Resolution 242 wording, Karameh, aircraft hijacks, expulsion of the PLO from Jordan (Black September) & the 1972 Munich attack.', revPages: 'pp. 18–19', blurtPages: 'pp. 48–51' },
+        { code: '2.3', title: 'Egypt, Consolidation & 1973 War', summary: 'War of Attrition, Sadat’s Arab/US/USSR ties, West Bank settlements, Bar-Lev Line, Yom Kippur surprise crossing, superpower airlifts, DEFCON 3 & oil shock.', revPages: 'pp. 20–22', blurtPages: 'pp. 52–55' },
       ],
     },
     {
       ktNum: 3,
       items: [
-        { code: '3.1', title: 'Oil Crisis & Egypt–Israel Peace (1974–79)', summary: 'Kissinger shuttle diplomacy, Sinai I & II, reopening of the Suez Canal (1975), Sadat & Begin visits, Camp David (1978), 1979 Treaty of Washington & Sadat’s murder.', revPages: 'p. 23', blurtPages: 'pp. 54–55' },
-        { code: '3.2', title: 'UN, Lebanon War & First Intifada', summary: 'Arafat’s 1974 UN speech, 1969 Cairo Agreement & Fatahland, 1982 Lebanon invasion, Sabra & Shatila, Kahan Report, Hezbollah & the 1987–93 First Intifada.', revPages: 'pp. 24–26', blurtPages: 'pp. 56–59' },
-        { code: '3.3', title: 'Diplomacy, Gulf War & Oslo (1988–95)', summary: '1988 UN renunciation, Cold War end, Gulf War, Madrid, Oslo I Declaration of Principles & PNA, Wadi Araba / Jordan treaty (1994), Oslo II Areas A–C & Rabin.', revPages: 'pp. 27–28', blurtPages: 'pp. 60–61' },
+        { code: '3.1', title: 'Oil Crisis & Egypt–Israel Peace (1974–79)', summary: 'Kissinger shuttle diplomacy, Sinai I & II, reopening of the Suez Canal (1975), Sadat & Begin visits, Camp David (1978), 1979 Treaty of Washington & Sadat’s murder.', revPages: 'p. 23', blurtPages: 'pp. 56–57' },
+        { code: '3.2', title: 'UN, Lebanon War & First Intifada', summary: 'Arafat’s 1974 UN speech, 1969 Cairo Agreement & Fatahland, 1982 Lebanon invasion, Sabra & Shatila, Kahan Report, Hezbollah & the 1987–93 First Intifada.', revPages: 'pp. 24–26', blurtPages: 'pp. 58–61' },
+        { code: '3.3', title: 'Diplomacy, Gulf War & Oslo (1988–95)', summary: '1988 UN renunciation, Cold War end, Gulf War, Madrid, Oslo I Declaration of Principles & PNA, Wadi Araba / Jordan treaty (1994), Oslo II Areas A–C & Rabin.', revPages: 'pp. 27–28', blurtPages: 'pp. 62–63' },
       ],
     },
   ],

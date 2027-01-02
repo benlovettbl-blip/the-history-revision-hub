@@ -1,0 +1,1533 @@
+{
+  "code": "med",
+  "unitId": "edexcel_medicine",
+  "slug": "edexcel-medicine",
+  "title": "Medicine in Britain",
+  "years": "c1250–present",
+  "paper": "Paper 1 (1HI0/11)",
+  "editionId": "HS-CRB-MED-COLOUR-132P-V11",
+  "totalPages": 132,
+  "hubUrl": "https://historystep.co.uk/?unit=edexcel_medicine",
+  "navy": "#14233C",
+  "accent": "#1E3A8A",
+  "quizStart": 102,
+  "quizEnd": 109,
+  "ansStart": 110,
+  "ansEnd": 111,
+  "part3DivStart": 100,
+  "pages": [
+    {
+      "pageIdx": 1,
+      "bookPg": 102,
+      "ansPg": 110,
+      "badge": "MEDIEVAL & RENAISSANCE",
+      "title": "Medieval & Renaissance Britain (c1250–c1700)",
+      "color": "#7C2D12",
+      "qStart": 1,
+      "qEnd": 10,
+      "questions": [
+        {
+          "num": 1,
+          "q": "Where were confirmed medieval leprosy sufferers forced to live in exile?",
+          "a": "Isolated Lazar houses outside city walls",
+          "keywords": [
+            "Lazar houses"
+          ],
+          "topicId": "lesson_1_1",
+          "topicCode": "KT 1.1",
+          "topicTitle": "Supernatural & Religious Explanations",
+          "ktColor": "#7C2D12",
+          "part1Pg": 6,
+          "recallL": 46,
+          "recallR": 47,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_1_1",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_1_1&story=1"
+        },
+        {
+          "num": 2,
+          "q": "Which star chart did medieval doctors check before cutting a vein?",
+          "a": "Zodiac Man chart",
+          "keywords": [
+            "Zodiac Man"
+          ],
+          "topicId": "lesson_1_1",
+          "topicCode": "KT 1.1",
+          "topicTitle": "Supernatural & Religious Explanations",
+          "ktColor": "#7C2D12",
+          "part1Pg": 6,
+          "recallL": 46,
+          "recallR": 47,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_1_1",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_1_1&story=1"
+        },
+        {
+          "num": 3,
+          "q": "Which English friar was jailed (~1277) for urging experimental testing?",
+          "a": "Roger Bacon",
+          "keywords": [
+            "Roger Bacon"
+          ],
+          "topicId": "lesson_1_1",
+          "topicCode": "KT 1.1",
+          "topicTitle": "Supernatural & Religious Explanations",
+          "ktColor": "#7C2D12",
+          "part1Pg": 6,
+          "recallL": 46,
+          "recallR": 47,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_1_1",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_1_1&story=1"
+        },
+        {
+          "num": 4,
+          "q": "Name the four bodily fluids in the Theory of the Four Humours.",
+          "a": "Blood, phlegm, yellow bile, and black bile",
+          "keywords": [
+            "Blood",
+            "phlegm",
+            "yellow bile",
+            "black bile"
+          ],
+          "topicId": "lesson_1_2",
+          "topicCode": "KT 1.2",
+          "topicTitle": "Galen, Four Humours & Miasma",
+          "ktColor": "#7C2D12",
+          "part1Pg": 7,
+          "recallL": 48,
+          "recallR": 49,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_1_2",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_1_2&story=1"
+        },
+        {
+          "num": 5,
+          "q": "Which ancient Roman physician made 300+ errors from dissecting animals?",
+          "a": "Claudius Galen",
+          "keywords": [
+            "Claudius Galen"
+          ],
+          "topicId": "lesson_1_2",
+          "topicCode": "KT 1.2",
+          "topicTitle": "Galen, Four Humours & Miasma",
+          "ktColor": "#7C2D12",
+          "part1Pg": 7,
+          "recallL": 48,
+          "recallR": 49,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_1_2",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_1_2&story=1"
+        },
+        {
+          "num": 6,
+          "q": "What did medieval miasma theory blame for poisoning the human heart?",
+          "a": "Bad air (foul smells) from filth and swamps",
+          "keywords": [
+            "Bad air",
+            "foul smells"
+          ],
+          "topicId": "lesson_1_2",
+          "topicCode": "KT 1.2",
+          "topicTitle": "Galen, Four Humours & Miasma",
+          "ktColor": "#7C2D12",
+          "part1Pg": 7,
+          "recallL": 48,
+          "recallR": 49,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_1_2",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_1_2&story=1"
+        },
+        {
+          "num": 7,
+          "q": "Which metal blade or animal was used for routine medieval bloodletting?",
+          "a": "Fleams (sharp blades), leeches, or cupping bowls",
+          "keywords": [
+            "Fleams",
+            "leeches",
+            "cupping"
+          ],
+          "topicId": "lesson_1_3",
+          "topicCode": "KT 1.3",
+          "topicTitle": "Prevention & Treatment: Rituals, Bleeding & Purging",
+          "ktColor": "#7C2D12",
+          "part1Pg": 8,
+          "recallL": 50,
+          "recallR": 51,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_1_3",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_1_3&story=1"
+        },
+        {
+          "num": 8,
+          "q": "Which 1348 religious groups marched barefoot whipping their backs?",
+          "a": "Flagellants",
+          "keywords": [
+            "Flagellants"
+          ],
+          "topicId": "lesson_1_3",
+          "topicCode": "KT 1.3",
+          "topicTitle": "Prevention & Treatment: Rituals, Bleeding & Purging",
+          "ktColor": "#7C2D12",
+          "part1Pg": 8,
+          "recallL": 50,
+          "recallR": 51,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_1_3",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_1_3&story=1"
+        },
+        {
+          "num": 9,
+          "q": "Roughly how many university physicians served all of England by 1300?",
+          "a": "Fewer than one hundred",
+          "keywords": [
+            "Fewer than one hundred"
+          ],
+          "topicId": "lesson_1_4",
+          "topicCode": "KT 1.4",
+          "topicTitle": "Medical Providers & Monastic Hospitals",
+          "ktColor": "#7C2D12",
+          "part1Pg": 9,
+          "recallL": 52,
+          "recallR": 53,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_1_4",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_1_4&story=1"
+        },
+        {
+          "num": 10,
+          "q": "What rule summed up the role of England’s 1,100+ monastic hospitals?",
+          "a": "Care, not cure (prayer, warmth, and clean sheets)",
+          "keywords": [
+            "Care, not cure"
+          ],
+          "topicId": "lesson_1_4",
+          "topicCode": "KT 1.4",
+          "topicTitle": "Medical Providers & Monastic Hospitals",
+          "ktColor": "#7C2D12",
+          "part1Pg": 9,
+          "recallL": 52,
+          "recallR": 53,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_1_4",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_1_4&story=1"
+        }
+      ]
+    },
+    {
+      "pageIdx": 2,
+      "bookPg": 103,
+      "ansPg": 110,
+      "badge": "MEDIEVAL & RENAISSANCE",
+      "title": "Medieval & Renaissance Britain (c1250–c1700)",
+      "color": "#7C2D12",
+      "qStart": 11,
+      "qEnd": 20,
+      "questions": [
+        {
+          "num": 11,
+          "q": "Which airborne form of the 1348 Black Death killed within three days?",
+          "a": "Pneumonic plague",
+          "keywords": [
+            "Pneumonic plague"
+          ],
+          "topicId": "lesson_1_5",
+          "topicCode": "KT 1.5",
+          "topicTitle": "Case Study: The Black Death",
+          "ktColor": "#7C2D12",
+          "part1Pg": 10,
+          "recallL": 54,
+          "recallR": 55,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_1_5",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_1_5&story=1"
+        },
+        {
+          "num": 12,
+          "q": "Which 1351 law froze peasant wages after the Black Death losses?",
+          "a": "Statute of Labourers (1351)",
+          "keywords": [
+            "Statute of Labourers",
+            "1351"
+          ],
+          "topicId": "lesson_1_5",
+          "topicCode": "KT 1.5",
+          "topicTitle": "Case Study: The Black Death",
+          "ktColor": "#7C2D12",
+          "part1Pg": 10,
+          "recallL": 54,
+          "recallR": 55,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_1_5",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_1_5&story=1"
+        },
+        {
+          "num": 13,
+          "q": "Who opened England’s first movable-type printing shop in 1476?",
+          "a": "William Caxton",
+          "keywords": [
+            "William Caxton"
+          ],
+          "topicId": "lesson_2_1",
+          "topicCode": "KT 2.1",
+          "topicTitle": "Humanism, Printing Press & Royal Society",
+          "ktColor": "#6D28D9",
+          "part1Pg": 12,
+          "recallL": 56,
+          "recallR": 57,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_2_1",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_2_1&story=1"
+        },
+        {
+          "num": 14,
+          "q": "What did the Royal Society’s motto “Nullius in Verba” mean?",
+          "a": "Take nobody’s word for it (prove by testing)",
+          "keywords": [
+            "Take nobody’s word"
+          ],
+          "topicId": "lesson_2_1",
+          "topicCode": "KT 2.1",
+          "topicTitle": "Humanism, Printing Press & Royal Society",
+          "ktColor": "#6D28D9",
+          "part1Pg": 12,
+          "recallL": 56,
+          "recallR": 57,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_2_1",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_2_1&story=1"
+        },
+        {
+          "num": 15,
+          "q": "Which landmark 1665 Royal Society journal sped up peer-checked sharing?",
+          "a": "Philosophical Transactions",
+          "keywords": [
+            "Philosophical Transactions"
+          ],
+          "topicId": "lesson_2_1",
+          "topicCode": "KT 2.1",
+          "topicTitle": "Humanism, Printing Press & Royal Society",
+          "ktColor": "#6D28D9",
+          "part1Pg": 12,
+          "recallL": 56,
+          "recallR": 57,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_2_1",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_2_1&story=1"
+        },
+        {
+          "num": 16,
+          "q": "Which doctor wrote Observationes Medicae (1676) on bedside observation?",
+          "a": "Thomas Sydenham",
+          "keywords": [
+            "Thomas Sydenham"
+          ],
+          "topicId": "lesson_2_2",
+          "topicCode": "KT 2.2",
+          "topicTitle": "Thomas Sydenham & Bedside Observation",
+          "ktColor": "#6D28D9",
+          "part1Pg": 13,
+          "recallL": 58,
+          "recallR": 59,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_2_2",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_2_2&story=1"
+        },
+        {
+          "num": 17,
+          "q": "Name the 1543 anatomy book in which Andreas Vesalius corrected Galen.",
+          "a": "De Humani Corporis Fabrica (1543)",
+          "keywords": [
+            "Fabrica",
+            "1543"
+          ],
+          "topicId": "lesson_2_3",
+          "topicCode": "KT 2.3",
+          "topicTitle": "Andreas Vesalius & Anatomy",
+          "ktColor": "#6D28D9",
+          "part1Pg": 14,
+          "recallL": 60,
+          "recallR": 61,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_2_3",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_2_3&story=1"
+        },
+        {
+          "num": 18,
+          "q": "What did William Harvey prove in De Motu Cordis (1628)?",
+          "a": "The heart pumps blood in one closed circuit",
+          "keywords": [
+            "heart pumps",
+            "closed circuit"
+          ],
+          "topicId": "lesson_2_4",
+          "topicCode": "KT 2.4",
+          "topicTitle": "Case Study: William Harvey & Blood Circulation",
+          "ktColor": "#6D28D9",
+          "part1Pg": 15,
+          "recallL": 62,
+          "recallR": 63,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_2_4",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_2_4&story=1"
+        },
+        {
+          "num": 19,
+          "q": "What happened to most monastic hospitals after Henry VIII acted in 1536?",
+          "a": "Most closed during the Dissolution of the Monasteries",
+          "keywords": [
+            "closed",
+            "Dissolution"
+          ],
+          "topicId": "lesson_2_5",
+          "topicCode": "KT 2.5",
+          "topicTitle": "Continuity in Treatment & Great Plague (1665)",
+          "ktColor": "#6D28D9",
+          "part1Pg": 16,
+          "recallL": 64,
+          "recallR": 65,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_2_5",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_2_5&story=1"
+        },
+        {
+          "num": 20,
+          "q": "Why did killing ~240,000 London dogs and cats worsen the 1665 plague?",
+          "a": "It removed natural predators of plague-carrying rats",
+          "keywords": [
+            "predators",
+            "rats"
+          ],
+          "topicId": "lesson_2_5",
+          "topicCode": "KT 2.5",
+          "topicTitle": "Continuity in Treatment & Great Plague (1665)",
+          "ktColor": "#6D28D9",
+          "part1Pg": 16,
+          "recallL": 64,
+          "recallR": 65,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_2_5",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_2_5&story=1"
+        }
+      ]
+    },
+    {
+      "pageIdx": 3,
+      "bookPg": 104,
+      "ansPg": 110,
+      "badge": "18TH–19TH CENTURY",
+      "title": "18th–19th Century Britain (c1700–c1900)",
+      "color": "#0F766E",
+      "qStart": 21,
+      "qEnd": 30,
+      "questions": [
+        {
+          "num": 21,
+          "q": "In what year did Louis Pasteur publish his Germ Theory?",
+          "a": "1861",
+          "keywords": [
+            "1861"
+          ],
+          "topicId": "lesson_3_1",
+          "topicCode": "KT 3.1",
+          "topicTitle": "Pasteur’s Germ Theory & Koch’s Microbes",
+          "ktColor": "#0F766E",
+          "part1Pg": 18,
+          "recallL": 66,
+          "recallR": 67,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_3_1",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_3_1&story=1"
+        },
+        {
+          "num": 22,
+          "q": "Which glass apparatus did Pasteur use to disprove spontaneous generation?",
+          "a": "Swan-neck flasks",
+          "keywords": [
+            "Swan-neck flasks"
+          ],
+          "topicId": "lesson_3_1",
+          "topicCode": "KT 3.1",
+          "topicTitle": "Pasteur’s Germ Theory & Koch’s Microbes",
+          "ktColor": "#0F766E",
+          "part1Pg": 18,
+          "recallL": 66,
+          "recallR": 67,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_3_1",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_3_1&story=1"
+        },
+        {
+          "num": 23,
+          "q": "Which German scientist identified anthrax (1876) and TB (1882) using staining and agar jelly?",
+          "a": "Robert Koch",
+          "keywords": [
+            "Robert Koch"
+          ],
+          "topicId": "lesson_3_1",
+          "topicCode": "KT 3.1",
+          "topicTitle": "Pasteur’s Germ Theory & Koch’s Microbes",
+          "ktColor": "#0F766E",
+          "part1Pg": 18,
+          "recallL": 66,
+          "recallR": 67,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_3_1",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_3_1&story=1"
+        },
+        {
+          "num": 24,
+          "q": "Which deadly waterborne microbe was identified in Germany in 1883?",
+          "a": "Cholera",
+          "keywords": [
+            "Cholera"
+          ],
+          "topicId": "lesson_3_1",
+          "topicCode": "KT 3.1",
+          "topicTitle": "Pasteur’s Germ Theory & Koch’s Microbes",
+          "ktColor": "#0F766E",
+          "part1Pg": 18,
+          "recallL": 66,
+          "recallR": 67,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_3_1",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_3_1&story=1"
+        },
+        {
+          "num": 25,
+          "q": "Which 1721 practice scratched live smallpox matter into healthy skin?",
+          "a": "Variolation (introduced by Lady Mary Montagu)",
+          "keywords": [
+            "Variolation",
+            "Montagu"
+          ],
+          "topicId": "lesson_3_2",
+          "topicCode": "KT 3.2",
+          "topicTitle": "Edward Jenner & Smallpox Vaccination",
+          "ktColor": "#0F766E",
+          "part1Pg": 19,
+          "recallL": 68,
+          "recallR": 69,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_3_2",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_3_2&story=1"
+        },
+        {
+          "num": 26,
+          "q": "Which mild cattle disease inspired Edward Jenner’s 1796 vaccine?",
+          "a": "Cowpox",
+          "keywords": [
+            "Cowpox"
+          ],
+          "topicId": "lesson_3_2",
+          "topicCode": "KT 3.2",
+          "topicTitle": "Edward Jenner & Smallpox Vaccination",
+          "ktColor": "#0F766E",
+          "part1Pg": 19,
+          "recallL": 68,
+          "recallR": 69,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_3_2",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_3_2&story=1"
+        },
+        {
+          "num": 27,
+          "q": "Give two reasons why Jenner’s vaccine faced fierce opposition after 1798.",
+          "a": "No germ explanation yet, plus inoculators feared losing fees",
+          "keywords": [
+            "No germ explanation",
+            "losing fees"
+          ],
+          "topicId": "lesson_3_2",
+          "topicCode": "KT 3.2",
+          "topicTitle": "Edward Jenner & Smallpox Vaccination",
+          "ktColor": "#0F766E",
+          "part1Pg": 19,
+          "recallL": 68,
+          "recallR": 69,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_3_2",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_3_2&story=1"
+        },
+        {
+          "num": 28,
+          "q": "In what year did Parliament make infant smallpox vaccination compulsory?",
+          "a": "1853",
+          "keywords": [
+            "1853"
+          ],
+          "topicId": "lesson_3_2",
+          "topicCode": "KT 3.2",
+          "topicTitle": "Edward Jenner & Smallpox Vaccination",
+          "ktColor": "#0F766E",
+          "part1Pg": 19,
+          "recallL": 68,
+          "recallR": 69,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_3_2",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_3_2&story=1"
+        },
+        {
+          "num": 29,
+          "q": "How far did Scutari mortality drop within six months under Nightingale?",
+          "a": "From 42% down to 2%",
+          "keywords": [
+            "42%",
+            "2%"
+          ],
+          "topicId": "lesson_3_3",
+          "topicCode": "KT 3.3",
+          "topicTitle": "Hospital Care & Florence Nightingale",
+          "ktColor": "#0F766E",
+          "part1Pg": 20,
+          "recallL": 70,
+          "recallR": 71,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_3_3",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_3_3&story=1"
+        },
+        {
+          "num": 30,
+          "q": "Which visual graph did Nightingale publish in 1858 to prove poor sanitation?",
+          "a": "The Coxcomb diagram",
+          "keywords": [
+            "Coxcomb"
+          ],
+          "topicId": "lesson_3_3",
+          "topicCode": "KT 3.3",
+          "topicTitle": "Hospital Care & Florence Nightingale",
+          "ktColor": "#0F766E",
+          "part1Pg": 20,
+          "recallL": 70,
+          "recallR": 71,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_3_3",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_3_3&story=1"
+        }
+      ]
+    },
+    {
+      "pageIdx": 4,
+      "bookPg": 105,
+      "ansPg": 110,
+      "badge": "18TH–19TH CENTURY",
+      "title": "18th–19th Century Britain (c1700–c1900)",
+      "color": "#0F766E",
+      "qStart": 31,
+      "qEnd": 40,
+      "questions": [
+        {
+          "num": 31,
+          "q": "Name the 1859 nursing handbook and 1860 training school by Nightingale.",
+          "a": "Notes on Nursing (1859) and St Thomas’ School (1860)",
+          "keywords": [
+            "Notes on Nursing",
+            "St Thomas’"
+          ],
+          "topicId": "lesson_3_3",
+          "topicCode": "KT 3.3",
+          "topicTitle": "Hospital Care & Florence Nightingale",
+          "ktColor": "#0F766E",
+          "part1Pg": 20,
+          "recallL": 70,
+          "recallR": 71,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_3_3",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_3_3&story=1"
+        },
+        {
+          "num": 32,
+          "q": "Who ran the British Hotel treating wounded troops during the Crimean War?",
+          "a": "Mary Seacole",
+          "keywords": [
+            "Mary Seacole"
+          ],
+          "topicId": "lesson_3_3",
+          "topicCode": "KT 3.3",
+          "topicTitle": "Hospital Care & Florence Nightingale",
+          "ktColor": "#0F766E",
+          "part1Pg": 20,
+          "recallL": 70,
+          "recallR": 71,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_3_3",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_3_3&story=1"
+        },
+        {
+          "num": 33,
+          "q": "Which Edinburgh professor discovered chloroform anaesthetic in 1847?",
+          "a": "James Young Simpson",
+          "keywords": [
+            "James Young Simpson"
+          ],
+          "topicId": "lesson_3_4",
+          "topicCode": "KT 3.4",
+          "topicTitle": "Surgical Revolution: Anaesthetics & Antiseptics",
+          "ktColor": "#0F766E",
+          "part1Pg": 21,
+          "recallL": 72,
+          "recallR": 73,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_3_4",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_3_4&story=1"
+        },
+        {
+          "num": 34,
+          "q": "Which royal event in 1853 helped silence opposition to chloroform?",
+          "a": "Queen Victoria used chloroform in childbirth",
+          "keywords": [
+            "Queen Victoria",
+            "childbirth"
+          ],
+          "topicId": "lesson_3_4",
+          "topicCode": "KT 3.4",
+          "topicTitle": "Surgical Revolution: Anaesthetics & Antiseptics",
+          "ktColor": "#0F766E",
+          "part1Pg": 21,
+          "recallL": 72,
+          "recallR": 73,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_3_4",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_3_4&story=1"
+        },
+        {
+          "num": 35,
+          "q": "What antiseptic chemical did Joseph Lister pioneer in surgery in 1865?",
+          "a": "Carbolic acid (cutting deaths from 46% to 15%)",
+          "keywords": [
+            "Carbolic acid",
+            "46% to 15%"
+          ],
+          "topicId": "lesson_3_4",
+          "topicCode": "KT 3.4",
+          "topicTitle": "Surgical Revolution: Anaesthetics & Antiseptics",
+          "ktColor": "#0F766E",
+          "part1Pg": 21,
+          "recallL": 72,
+          "recallR": 73,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_3_4",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_3_4&story=1"
+        },
+        {
+          "num": 36,
+          "q": "How does aseptic surgery (1890s) differ from Lister’s antiseptic spray?",
+          "a": "Aseptic keeps germs out via boiled tools, gowns, and gloves",
+          "keywords": [
+            "keeps germs out",
+            "gloves"
+          ],
+          "topicId": "lesson_3_4",
+          "topicCode": "KT 3.4",
+          "topicTitle": "Surgical Revolution: Anaesthetics & Antiseptics",
+          "ktColor": "#0F766E",
+          "part1Pg": 21,
+          "recallL": 72,
+          "recallR": 73,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_3_4",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_3_4&story=1"
+        },
+        {
+          "num": 37,
+          "q": "What decisive step did John Snow take on 8 September 1854 in Soho?",
+          "a": "Removed the handle from the Broad Street pump",
+          "keywords": [
+            "Broad Street pump",
+            "handle"
+          ],
+          "topicId": "lesson_3_5",
+          "topicCode": "KT 3.5",
+          "topicTitle": "Public Health & Cholera: Snow & 1875 Act",
+          "ktColor": "#0F766E",
+          "part1Pg": 22,
+          "recallL": 74,
+          "recallR": 75,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_3_5",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_3_5&story=1"
+        },
+        {
+          "num": 38,
+          "q": "Which two Soho buildings suffered few or zero deaths in 1854?",
+          "a": "Lion Brewery (0 deaths) and St James Workhouse (5)",
+          "keywords": [
+            "Lion Brewery",
+            "Workhouse"
+          ],
+          "topicId": "lesson_3_5",
+          "topicCode": "KT 3.5",
+          "topicTitle": "Public Health & Cholera: Snow & 1875 Act",
+          "ktColor": "#0F766E",
+          "part1Pg": 22,
+          "recallL": 74,
+          "recallR": 75,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_3_5",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_3_5&story=1"
+        },
+        {
+          "num": 39,
+          "q": "Which 1858 crisis finally convinced MPs to fund Bazalgette’s sewers?",
+          "a": "The Great Stink of the River Thames",
+          "keywords": [
+            "Great Stink"
+          ],
+          "topicId": "lesson_3_5",
+          "topicCode": "KT 3.5",
+          "topicTitle": "Public Health & Cholera: Snow & 1875 Act",
+          "ktColor": "#0F766E",
+          "part1Pg": 22,
+          "recallL": 74,
+          "recallR": 75,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_3_5",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_3_5&story=1"
+        },
+        {
+          "num": 40,
+          "q": "Which law ended laissez-faire by forcing councils to provide clean water?",
+          "a": "Public Health Act (1875)",
+          "keywords": [
+            "Public Health Act",
+            "1875"
+          ],
+          "topicId": "lesson_3_5",
+          "topicCode": "KT 3.5",
+          "topicTitle": "Public Health & Cholera: Snow & 1875 Act",
+          "ktColor": "#0F766E",
+          "part1Pg": 22,
+          "recallL": 74,
+          "recallR": 75,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_3_5",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_3_5&story=1"
+        }
+      ]
+    },
+    {
+      "pageIdx": 5,
+      "bookPg": 106,
+      "ansPg": 111,
+      "badge": "MODERN",
+      "title": "Modern Britain (c1900–present)",
+      "color": "#1D4ED8",
+      "qStart": 41,
+      "qEnd": 50,
+      "questions": [
+        {
+          "num": 41,
+          "q": "Which 1952 King’s College X-ray image proved DNA’s helical spiral?",
+          "a": "Photograph 51 (taken by Rosalind Franklin)",
+          "keywords": [
+            "Photograph 51",
+            "Franklin"
+          ],
+          "topicId": "lesson_4_1",
+          "topicCode": "KT 4.1",
+          "topicTitle": "Genetics, DNA & the Human Genome Project",
+          "ktColor": "#1D4ED8",
+          "part1Pg": 25,
+          "recallL": 76,
+          "recallR": 77,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_4_1",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_4_1&story=1"
+        },
+        {
+          "num": 42,
+          "q": "Who built the 1953 double-helix DNA model in Cambridge?",
+          "a": "Francis Crick and James Watson",
+          "keywords": [
+            "Crick",
+            "Watson"
+          ],
+          "topicId": "lesson_4_1",
+          "topicCode": "KT 4.1",
+          "topicTitle": "Genetics, DNA & the Human Genome Project",
+          "ktColor": "#1D4ED8",
+          "part1Pg": 25,
+          "recallL": 76,
+          "recallR": 77,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_4_1",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_4_1&story=1"
+        },
+        {
+          "num": 43,
+          "q": "Which global project finished mapping all 20,000+ human genes in 2003?",
+          "a": "The Human Genome Project",
+          "keywords": [
+            "Human Genome Project"
+          ],
+          "topicId": "lesson_4_1",
+          "topicCode": "KT 4.1",
+          "topicTitle": "Genetics, DNA & the Human Genome Project",
+          "ktColor": "#1D4ED8",
+          "part1Pg": 25,
+          "recallL": 76,
+          "recallR": 77,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_4_1",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_4_1&story=1"
+        },
+        {
+          "num": 44,
+          "q": "Name one modern procedure aiming to fix faulty genes inside cells.",
+          "a": "Gene therapy",
+          "keywords": [
+            "Gene therapy"
+          ],
+          "topicId": "lesson_4_1",
+          "topicCode": "KT 4.1",
+          "topicTitle": "Genetics, DNA & the Human Genome Project",
+          "ktColor": "#1D4ED8",
+          "part1Pg": 25,
+          "recallL": 76,
+          "recallR": 77,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_4_1",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_4_1&story=1"
+        },
+        {
+          "num": 45,
+          "q": "Who discovered X-rays in 1895?",
+          "a": "Wilhelm Röntgen",
+          "keywords": [
+            "Wilhelm Röntgen"
+          ],
+          "topicId": "lesson_4_2",
+          "topicCode": "KT 4.2",
+          "topicTitle": "Lifestyle Factors & High-Tech Diagnosis",
+          "ktColor": "#1D4ED8",
+          "part1Pg": 26,
+          "recallL": 78,
+          "recallR": 79,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_4_2",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_4_2&story=1"
+        },
+        {
+          "num": 46,
+          "q": "How does an MRI scanner (1977) differ from an X-ray or CT scan?",
+          "a": "Uses magnets for soft tissue with zero radiation",
+          "keywords": [
+            "magnets",
+            "zero radiation"
+          ],
+          "topicId": "lesson_4_2",
+          "topicCode": "KT 4.2",
+          "topicTitle": "Lifestyle Factors & High-Tech Diagnosis",
+          "ktColor": "#1D4ED8",
+          "part1Pg": 26,
+          "recallL": 78,
+          "recallR": 79,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_4_2",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_4_2&story=1"
+        },
+        {
+          "num": 47,
+          "q": "Which flexible 1950s camera let doctors view lungs and stomachs internally?",
+          "a": "Fibre-optic endoscope (bronchoscope for lungs)",
+          "keywords": [
+            "endoscope"
+          ],
+          "topicId": "lesson_4_2",
+          "topicCode": "KT 4.2",
+          "topicTitle": "Lifestyle Factors & High-Tech Diagnosis",
+          "ktColor": "#1D4ED8",
+          "part1Pg": 26,
+          "recallL": 78,
+          "recallR": 79,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_4_2",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_4_2&story=1"
+        },
+        {
+          "num": 48,
+          "q": "Name Paul Ehrlich’s 1909 magic bullet and the illness it cured.",
+          "a": "Salvarsan 606, curing syphilis",
+          "keywords": [
+            "Salvarsan 606",
+            "syphilis"
+          ],
+          "topicId": "lesson_4_3",
+          "topicCode": "KT 4.3",
+          "topicTitle": "Magic Bullets, High-Tech Care & Birth of the NHS",
+          "ktColor": "#1D4ED8",
+          "part1Pg": 27,
+          "recallL": 80,
+          "recallR": 81,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_4_3",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_4_3&story=1"
+        },
+        {
+          "num": 49,
+          "q": "Which red dye discovered by Gerhard Domagk (1932) killed blood poisoning?",
+          "a": "Prontosil (active drug: sulphonamide)",
+          "keywords": [
+            "Prontosil",
+            "sulphonamide"
+          ],
+          "topicId": "lesson_4_3",
+          "topicCode": "KT 4.3",
+          "topicTitle": "Magic Bullets, High-Tech Care & Birth of the NHS",
+          "ktColor": "#1D4ED8",
+          "part1Pg": 27,
+          "recallL": 80,
+          "recallR": 81,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_4_3",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_4_3&story=1"
+        },
+        {
+          "num": 50,
+          "q": "Who identified ABO blood groups in 1901, unlocking safe transfusions?",
+          "a": "Karl Landsteiner",
+          "keywords": [
+            "Karl Landsteiner"
+          ],
+          "topicId": "lesson_4_2",
+          "topicCode": "KT 4.2",
+          "topicTitle": "Lifestyle Factors & High-Tech Diagnosis",
+          "ktColor": "#1D4ED8",
+          "part1Pg": 26,
+          "recallL": 78,
+          "recallR": 79,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_4_2",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_4_2&story=1"
+        }
+      ]
+    },
+    {
+      "pageIdx": 6,
+      "bookPg": 107,
+      "ansPg": 111,
+      "badge": "MODERN",
+      "title": "Modern Britain (c1900–present)",
+      "color": "#1D4ED8",
+      "qStart": 51,
+      "qEnd": 60,
+      "questions": [
+        {
+          "num": 51,
+          "q": "Which 1942 report urged Britain to fight the “Five Giants” including Disease?",
+          "a": "The Beveridge Report (1942)",
+          "keywords": [
+            "Beveridge Report",
+            "1942"
+          ],
+          "topicId": "lesson_4_3",
+          "topicCode": "KT 4.3",
+          "topicTitle": "Magic Bullets, High-Tech Care & Birth of the NHS",
+          "ktColor": "#1D4ED8",
+          "part1Pg": 27,
+          "recallL": 80,
+          "recallR": 81,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_4_3",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_4_3&story=1"
+        },
+        {
+          "num": 52,
+          "q": "Who launched the free NHS, and on what exact date?",
+          "a": "Aneurin Bevan on 5 July 1948",
+          "keywords": [
+            "Aneurin Bevan",
+            "5 July 1948"
+          ],
+          "topicId": "lesson_4_3",
+          "topicCode": "KT 4.3",
+          "topicTitle": "Magic Bullets, High-Tech Care & Birth of the NHS",
+          "ktColor": "#1D4ED8",
+          "part1Pg": 27,
+          "recallL": 80,
+          "recallR": 81,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_4_3",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_4_3&story=1"
+        },
+        {
+          "num": 53,
+          "q": "Where and when did Alexander Fleming spot Penicillium mould?",
+          "a": "St Mary’s Hospital, London, September 1928",
+          "keywords": [
+            "St Mary’s",
+            "1928"
+          ],
+          "topicId": "lesson_4_4",
+          "topicCode": "KT 4.4",
+          "topicTitle": "Case Study: Fleming, Florey & Chain and Penicillin",
+          "ktColor": "#1D4ED8",
+          "part1Pg": 28,
+          "recallL": 82,
+          "recallR": 83,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_4_4",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_4_4&story=1"
+        },
+        {
+          "num": 54,
+          "q": "Why did penicillin remain unused as a drug for ten years after 1929?",
+          "a": "Crude juice stayed weak; Fleming could not purify bulk",
+          "keywords": [
+            "weak",
+            "purify"
+          ],
+          "topicId": "lesson_4_4",
+          "topicCode": "KT 4.4",
+          "topicTitle": "Case Study: Fleming, Florey & Chain and Penicillin",
+          "ktColor": "#1D4ED8",
+          "part1Pg": 28,
+          "recallL": 82,
+          "recallR": 83,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_4_4",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_4_4&story=1"
+        },
+        {
+          "num": 55,
+          "q": "Which Oxford trio revived and brewed early penicillin (1938–41)?",
+          "a": "Howard Florey, Ernst Chain, and Norman Heatley",
+          "keywords": [
+            "Florey",
+            "Chain",
+            "Heatley"
+          ],
+          "topicId": "lesson_4_4",
+          "topicCode": "KT 4.4",
+          "topicTitle": "Case Study: Fleming, Florey & Chain and Penicillin",
+          "ktColor": "#1D4ED8",
+          "part1Pg": 28,
+          "recallL": 82,
+          "recallR": 83,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_4_4",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_4_4&story=1"
+        },
+        {
+          "num": 56,
+          "q": "What liquid and fruit mould multiplied penicillin output 200× at Peoria?",
+          "a": "Corn-steep liquor and cantaloupe melon mould",
+          "keywords": [
+            "Corn-steep liquor",
+            "cantaloupe"
+          ],
+          "topicId": "lesson_4_4",
+          "topicCode": "KT 4.4",
+          "topicTitle": "Case Study: Fleming, Florey & Chain and Penicillin",
+          "ktColor": "#1D4ED8",
+          "part1Pg": 28,
+          "recallL": 82,
+          "recallR": 83,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_4_4",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_4_4&story=1"
+        },
+        {
+          "num": 57,
+          "q": "How many penicillin doses were ready for D-Day in June 1944?",
+          "a": "2.3 million doses ($80m US government aid)",
+          "keywords": [
+            "2.3 million",
+            "$80m"
+          ],
+          "topicId": "lesson_4_4",
+          "topicCode": "KT 4.4",
+          "topicTitle": "Case Study: Fleming, Florey & Chain and Penicillin",
+          "ktColor": "#1D4ED8",
+          "part1Pg": 28,
+          "recallL": 82,
+          "recallR": 83,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_4_4",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_4_4&story=1"
+        },
+        {
+          "num": 58,
+          "q": "Who proved the statistical link between smoking and lung cancer (1950)?",
+          "a": "Sir Richard Doll (and Austin Bradford Hill)",
+          "keywords": [
+            "Richard Doll"
+          ],
+          "topicId": "lesson_4_5",
+          "topicCode": "KT 4.5",
+          "topicTitle": "Case Study: Fight Against Lung Cancer",
+          "ktColor": "#1D4ED8",
+          "part1Pg": 30,
+          "recallL": 84,
+          "recallR": 85,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_4_5",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_4_5&story=1"
+        },
+        {
+          "num": 59,
+          "q": "Why is lung cancer often spotted too late for curative surgery?",
+          "a": "Spongy lungs hold few pain nerves for early warning",
+          "keywords": [
+            "few pain nerves"
+          ],
+          "topicId": "lesson_4_5",
+          "topicCode": "KT 4.5",
+          "topicTitle": "Case Study: Fight Against Lung Cancer",
+          "ktColor": "#1D4ED8",
+          "part1Pg": 30,
+          "recallL": 84,
+          "recallR": 85,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_4_5",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_4_5&story=1"
+        },
+        {
+          "num": 60,
+          "q": "Give the years of the UK public smoking ban and plain packaging law.",
+          "a": "2007 (smoking ban) and 2016 (plain packaging)",
+          "keywords": [
+            "2007",
+            "2016"
+          ],
+          "topicId": "lesson_4_5",
+          "topicCode": "KT 4.5",
+          "topicTitle": "Case Study: Fight Against Lung Cancer",
+          "ktColor": "#1D4ED8",
+          "part1Pg": 30,
+          "recallL": 84,
+          "recallR": 85,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_4_5",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_4_5&story=1"
+        }
+      ]
+    },
+    {
+      "pageIdx": 7,
+      "bookPg": 108,
+      "ansPg": 111,
+      "badge": "WESTERN FRONT & MIXED",
+      "title": "Western Front (1914–18) & Synoptic Mixed",
+      "color": "#3F5230",
+      "qStart": 61,
+      "qEnd": 70,
+      "questions": [
+        {
+          "num": 61,
+          "q": "Why did Flanders clay around Ypres create deadly evacuation delays?",
+          "a": "Rain turned craters into liquid mud trapping stretchers",
+          "keywords": [
+            "liquid mud",
+            "stretchers"
+          ],
+          "topicId": "lesson_5_1",
+          "topicCode": "KT 5.1",
+          "topicTitle": "British Sector, Terrain & Trench System",
+          "ktColor": "#3F5230",
+          "part1Pg": 32,
+          "recallL": 86,
+          "recallR": 87,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_5_1",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_5_1&story=1"
+        },
+        {
+          "num": 62,
+          "q": "What underground hospital at Arras sheltered 700 beds beneath shellfire?",
+          "a": "Thompson’s Cave in the dry Arras chalk quarries",
+          "keywords": [
+            "Thompson’s Cave",
+            "chalk"
+          ],
+          "topicId": "lesson_5_1",
+          "topicCode": "KT 5.1",
+          "topicTitle": "British Sector, Terrain & Trench System",
+          "ktColor": "#3F5230",
+          "part1Pg": 32,
+          "recallL": 86,
+          "recallR": 87,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_5_1",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_5_1&story=1"
+        },
+        {
+          "num": 63,
+          "q": "How many Day-1 casualties hit British troops at the Somme (1 Jul 1916)?",
+          "a": "57,470 Day-1 casualties",
+          "keywords": [
+            "57,470"
+          ],
+          "topicId": "lesson_5_1",
+          "topicCode": "KT 5.1",
+          "topicTitle": "British Sector, Terrain & Trench System",
+          "ktColor": "#3F5230",
+          "part1Pg": 32,
+          "recallL": 86,
+          "recallR": 87,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_5_1",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_5_1&story=1"
+        },
+        {
+          "num": 64,
+          "q": "Give two measures the British Army used to prevent trench foot.",
+          "a": "Whale oil, dry socks, duckboards, and foot checks",
+          "keywords": [
+            "Whale oil",
+            "dry socks",
+            "duckboards"
+          ],
+          "topicId": "lesson_5_2",
+          "topicCode": "KT 5.2",
+          "topicTitle": "Mud, Vermin & Trench Illnesses",
+          "ktColor": "#3F5230",
+          "part1Pg": 34,
+          "recallL": 88,
+          "recallR": 89,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_5_2",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_5_2&story=1"
+        },
+        {
+          "num": 65,
+          "q": "What spread trench fever, and which infection rotted tissue in mud wounds?",
+          "a": "Lice spread trench fever; soil caused gas gangrene",
+          "keywords": [
+            "Lice",
+            "gas gangrene"
+          ],
+          "topicId": "lesson_5_3",
+          "topicCode": "KT 5.3",
+          "topicTitle": "Battlefield Trauma: Shrapnel, Infection & Gas",
+          "ktColor": "#3F5230",
+          "part1Pg": 35,
+          "recallL": 90,
+          "recallR": 91,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_5_3",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_5_3&story=1"
+        },
+        {
+          "num": 66,
+          "q": "Which steel helmet (1915) slashed fatal Western Front head wounds?",
+          "a": "The Mark I Brodie steel helmet",
+          "keywords": [
+            "Brodie"
+          ],
+          "topicId": "lesson_5_3",
+          "topicCode": "KT 5.3",
+          "topicTitle": "Battlefield Trauma: Shrapnel, Infection & Gas",
+          "ktColor": "#3F5230",
+          "part1Pg": 35,
+          "recallL": 90,
+          "recallR": 91,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_5_3",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_5_3&story=1"
+        },
+        {
+          "num": 67,
+          "q": "Name the three gases used on the Western Front in order (1915–17).",
+          "a": "Chlorine (1915), phosgene (1915), mustard gas (1917)",
+          "keywords": [
+            "Chlorine",
+            "phosgene",
+            "mustard"
+          ],
+          "topicId": "lesson_5_3",
+          "topicCode": "KT 5.3",
+          "topicTitle": "Battlefield Trauma: Shrapnel, Infection & Gas",
+          "ktColor": "#3F5230",
+          "part1Pg": 35,
+          "recallL": 90,
+          "recallR": 91,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_5_3",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_5_3&story=1"
+        },
+        {
+          "num": 68,
+          "q": "Which 1916 gas mask gave reliable charcoal-filter protection?",
+          "a": "The Small Box Respirator (Edward Harrison)",
+          "keywords": [
+            "Small Box Respirator"
+          ],
+          "topicId": "lesson_5_3",
+          "topicCode": "KT 5.3",
+          "topicTitle": "Battlefield Trauma: Shrapnel, Infection & Gas",
+          "ktColor": "#3F5230",
+          "part1Pg": 35,
+          "recallL": 90,
+          "recallR": 91,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_5_3",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_5_3&story=1"
+        },
+        {
+          "num": 69,
+          "q": "List all four stages of the RAMC evacuation chain in exact order.",
+          "a": "RAP → Dressing Station (ADS/MDS) → CCS → Base Hospital",
+          "keywords": [
+            "RAP",
+            "ADS/MDS",
+            "CCS",
+            "Base"
+          ],
+          "topicId": "lesson_5_4",
+          "topicCode": "KT 5.4",
+          "topicTitle": "The Chain of Evacuation & Personnel",
+          "ktColor": "#3F5230",
+          "part1Pg": 36,
+          "recallL": 92,
+          "recallR": 93,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_5_4",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_5_4&story=1"
+        },
+        {
+          "num": 70,
+          "q": "What vital transport role did FANY women play on the Western Front?",
+          "a": "Drove motor ambulances close behind the frontline",
+          "keywords": [
+            "motor ambulances"
+          ],
+          "topicId": "lesson_5_4",
+          "topicCode": "KT 5.4",
+          "topicTitle": "The Chain of Evacuation & Personnel",
+          "ktColor": "#3F5230",
+          "part1Pg": 36,
+          "recallL": 92,
+          "recallR": 93,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_5_4",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_5_4&story=1"
+        }
+      ]
+    },
+    {
+      "pageIdx": 8,
+      "bookPg": 109,
+      "ansPg": 111,
+      "badge": "WESTERN FRONT & MIXED",
+      "title": "Western Front (1914–18) & Synoptic Mixed",
+      "color": "#3F5230",
+      "qStart": 71,
+      "qEnd": 80,
+      "questions": [
+        {
+          "num": 71,
+          "q": "Why did the army use smooth canal barges for severe head/chest wounds?",
+          "a": "Avoided bumpy road jolting on ambulance journeys",
+          "keywords": [
+            "Avoided bumpy",
+            "jolting"
+          ],
+          "topicId": "lesson_5_4",
+          "topicCode": "KT 5.4",
+          "topicTitle": "The Chain of Evacuation & Personnel",
+          "ktColor": "#3F5230",
+          "part1Pg": 36,
+          "recallL": 92,
+          "recallR": 93,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_5_4",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_5_4&story=1"
+        },
+        {
+          "num": 72,
+          "q": "By how much did the Thomas splint cut broken-thigh death rates?",
+          "a": "From 80% down to ~20%",
+          "keywords": [
+            "80%",
+            "20%"
+          ],
+          "topicId": "lesson_5_5",
+          "topicCode": "KT 5.5",
+          "topicTitle": "Surgical Breakthroughs: Splints, Sepsis & X-Rays",
+          "ktColor": "#3F5230",
+          "part1Pg": 38,
+          "recallL": 94,
+          "recallR": 95,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_5_5",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_5_5&story=1"
+        },
+        {
+          "num": 73,
+          "q": "What did Carrel–Dakin rubber tubes drip inside deep jagged wounds?",
+          "a": "Mild bleach wash (sodium hypochlorite) every 2 hours",
+          "keywords": [
+            "sodium hypochlorite",
+            "bleach"
+          ],
+          "topicId": "lesson_5_5",
+          "topicCode": "KT 5.5",
+          "topicTitle": "Surgical Breakthroughs: Splints, Sepsis & X-Rays",
+          "ktColor": "#3F5230",
+          "part1Pg": 38,
+          "recallL": 94,
+          "recallR": 95,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_5_5",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_5_5&story=1"
+        },
+        {
+          "num": 74,
+          "q": "Which chemical stopped clotting (1915), and what fed cells for 4 weeks?",
+          "a": "Sodium citrate (clotting) and glucose/sugar (4 weeks)",
+          "keywords": [
+            "Sodium citrate",
+            "glucose"
+          ],
+          "topicId": "lesson_5_6",
+          "topicCode": "KT 5.6",
+          "topicTitle": "Blood Storage, Cambrai & Specialist Surgery",
+          "ktColor": "#3F5230",
+          "part1Pg": 39,
+          "recallL": 96,
+          "recallR": 97,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_5_6",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_5_6&story=1"
+        },
+        {
+          "num": 75,
+          "q": "Where and when did Capt. Oswald Robertson run the first stored blood bank?",
+          "a": "Battle of Cambrai, November 1917 (22 Type O units)",
+          "keywords": [
+            "Cambrai",
+            "November 1917"
+          ],
+          "topicId": "lesson_5_6",
+          "topicCode": "KT 5.6",
+          "topicTitle": "Blood Storage, Cambrai & Specialist Surgery",
+          "ktColor": "#3F5230",
+          "part1Pg": 39,
+          "recallL": 96,
+          "recallR": 97,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_5_6",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_5_6&story=1"
+        },
+        {
+          "num": 76,
+          "q": "Who ran Queen’s Hospital, Sidcup, pioneering tubed-pedicle facial grafts?",
+          "a": "Sir Harold Gillies (1917, 5,000+ cases)",
+          "keywords": [
+            "Harold Gillies",
+            "Sidcup"
+          ],
+          "topicId": "lesson_5_6",
+          "topicCode": "KT 5.6",
+          "topicTitle": "Blood Storage, Cambrai & Specialist Surgery",
+          "ktColor": "#3F5230",
+          "part1Pg": 39,
+          "recallL": 96,
+          "recallR": 97,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_5_6",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_5_6&story=1"
+        },
+        {
+          "num": 77,
+          "q": "Which brain surgeon cut skull-wound deaths using magnets and local painkillers?",
+          "a": "Harvey Cushing (~54% down to ~29%)",
+          "keywords": [
+            "Harvey Cushing",
+            "magnets"
+          ],
+          "topicId": "lesson_5_6",
+          "topicCode": "KT 5.6",
+          "topicTitle": "Blood Storage, Cambrai & Specialist Surgery",
+          "ktColor": "#3F5230",
+          "part1Pg": 39,
+          "recallL": 96,
+          "recallR": 97,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_5_6",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_5_6&story=1"
+        },
+        {
+          "num": 78,
+          "q": "In Q2(b), give one real archival source to verify trench-foot totals.",
+          "a": "RAMC War Diaries (WO 95) or hospital admission logs",
+          "keywords": [
+            "RAMC War Diaries",
+            "WO 95",
+            "hospital"
+          ],
+          "topicId": "lesson_5_7",
+          "topicCode": "KT 5.7",
+          "topicTitle": "Archival Sources & Follow-Up Enquiries",
+          "ktColor": "#3F5230",
+          "part1Pg": 40,
+          "recallL": 98,
+          "recallR": 99,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_5_7",
+          "storyUrl": ""
+        },
+        {
+          "num": 79,
+          "q": "SYNOPTIC: Give one continuity linking 1348 Black Death and 1665 Plague.",
+          "a": "Both blamed miasma & God, using fires and lockdowns",
+          "keywords": [
+            "miasma",
+            "God",
+            "lockdowns"
+          ],
+          "topicId": "lesson_2_5",
+          "topicCode": "KT 2.5",
+          "topicTitle": "Continuity in Treatment & Great Plague (1665)",
+          "ktColor": "#6D28D9",
+          "part1Pg": 16,
+          "recallL": 64,
+          "recallR": 65,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_2_5",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_2_5&story=1"
+        },
+        {
+          "num": 80,
+          "q": "SYNOPTIC: Name one difference between the 1848 and 1875 Public Health Acts.",
+          "a": "1848 was voluntary/weak; 1875 was compulsory nationwide",
+          "keywords": [
+            "voluntary",
+            "compulsory"
+          ],
+          "topicId": "lesson_3_5",
+          "topicCode": "KT 3.5",
+          "topicTitle": "Public Health & Cholera: Snow & 1875 Act",
+          "ktColor": "#0F766E",
+          "part1Pg": 22,
+          "recallL": 74,
+          "recallR": 75,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_3_5",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_3_5&story=1"
+        }
+      ]
+    }
+  ]
+}
