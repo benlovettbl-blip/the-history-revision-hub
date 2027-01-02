@@ -418,9 +418,10 @@ async function main() {
     // Keyboard Escape & Focus Checks
     await aPage.goto(`${SITE_ORIGIN}/`, { waitUntil: 'networkidle2', timeout: 30000 });
     await wait(350);
-    // 4a. Search modal focus + Escape
+    // 4a. Search modal focus + Escape (wait for lazy keyword_search.js chunk on cold load)
     await aPage.click('#header-search-bar');
-    await wait(250);
+    await aPage.waitForSelector('#keyword-search-input', { visible: true, timeout: 5000 }).catch(() => {});
+    await wait(200);
     const searchFocused = await aPage.evaluate(() => document.activeElement?.id === 'keyword-search-input');
     await aPage.keyboard.press('Escape');
     await wait(200);
