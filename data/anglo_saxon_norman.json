@@ -12895,7 +12895,11 @@
               ]
             },
             "inWorkbook": false,
-            "spag_marks": 0
+            "spag_marks": 0,
+            "stimulus": [
+              "feudal landholding and knight service",
+              "the Domesday survey and trade"
+            ]
           }
         ]
       },

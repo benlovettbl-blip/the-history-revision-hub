@@ -10455,7 +10455,7 @@ export default {
             "trigger": "Following June Warsaw Pact manoeuvres and the five-power Warsaw Letter (15 July), Brezhnev confronts Dubček at Čierna nad Tisou, Bratislava, and by phone on 13 August.",
             "because": "Dubček signed vague pledges to defend socialism yet refused to reimpose censorship and hosted independent leaders Tito and Ceaușescu in Prague.",
             "therefore": "Convinced diplomacy had failed, the Soviet Politburo voted on 17 August 1968 to launch a full military invasion.",
-            "connective": "Three nights later, half a million Warsaw Pact troops rolled across Czechoslovakia’s borders.",
+            "connective": "A week later, half a million Warsaw Pact troops rolled across Czechoslovakia’s borders.",
             "exam_link": "Q2 Narrative: Climax of pre-invasion escalation linking failed summer summits directly to the 20–21 August invasion.",
             "question": "In what ways did Brezhnev pressure Dubček during July and August 1968?",
             "prose_hash": "846ba42ef2"

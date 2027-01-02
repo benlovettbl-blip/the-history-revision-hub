@@ -244,7 +244,7 @@ function renderStandardFrontCover({
       heroImage.detailsHeading ||
       (isEee
         ? '3 Details to Spot in This Source:'
-        : '3 Details to Spot in This Photograph:');
+        : '3 Details to Spot in This Source:');
 
     const questionGuideStripHtml = isEee
       ? `
@@ -265,16 +265,16 @@ function renderStandardFrontCover({
             <span style="font-size: 7.5pt; font-weight: 900; background: #ccfbf1; color: #0f766e; padding: 0.5px 4px; border-radius: 2px;">12 Marks</span>
           </div>
           <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; color: #334155; line-height: 1.15;">
-            3 linked causal paragraphs explaining <em>why</em>, adding own knowledge beyond the stimulus &mdash; no storytelling (15 mins).
+            3 linked causal paragraphs explaining <em>why</em>, adding own knowledge beyond the stimulus &mdash; no storytelling (18 mins).
           </div>
         </div>
         <div style="border: 1.2px solid #0f172a; border-top: 2.5px solid #b91c1c; border-radius: 3px; padding: 3px 6px; background: #ffffff;">
           <div style="display: flex; justify-content: space-between; align-items: center; font-family: 'Inter', sans-serif; margin-bottom: 1px;">
-            <strong style="font-size: 7.5pt; color: #0f172a; text-transform: uppercase;">Q3 / Q4 &bull; Agree?</strong>
+            <strong style="font-size: 7.5pt; color: #0f172a; text-transform: uppercase;">Q3(i)/(ii) &bull; Agree?</strong>
             <span style="font-size: 7.5pt; font-weight: 900; background: #fee2e2; color: #b91c1c; padding: 0.5px 4px; border-radius: 2px;">16 Marks</span>
           </div>
           <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; color: #334155; line-height: 1.15;">
-            Choose Q3 or Q4 (0 SPaG). Weigh both sides with own knowledge beyond bullets and reach a criteria-led verdict (25 mins).
+            Choose Q3(i) or Q3(ii) (0 SPaG). Weigh both sides with own knowledge beyond bullets and reach a criteria-led verdict (24 mins).
           </div>
         </div>
       </div>`

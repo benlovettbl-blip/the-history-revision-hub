@@ -2711,8 +2711,8 @@
             "bullet": "By mid-1968, factional street battles had halted railways and coal mines, forcing Mao to act."
           },
           {
-            "hint": "1969 Ussuri Soviet clash",
-            "bullet": "Urgency deepened after the deadly 1969 Ussuri River border clash with Soviet troops."
+            "hint": "1968 PLA order & 1969 Ussuri clash",
+            "bullet": "Mao deployed the PLA across campuses in 1968, and urgency deepened after the deadly 1969 Ussuri River border clash with Soviet troops."
           },
           {
             "hint": "Mao called in PLA",
@@ -2726,7 +2726,7 @@
         "context": [
           {
             "hint": "PLA disarmed campus factions",
-            "bullet": "Factional street battles, 1969 Ussuri River border clash & PLA campus occupation"
+            "bullet": "Factional street battles, 1968 PLA campus occupation & 1969 Ussuri River border clash"
           },
           {
             "hint": "Disarmed cities still restless",
@@ -2747,9 +2747,9 @@
             "stem": "As a result, pressure pushed China directly toward __________."
           }
         ],
-        "watch_out": "Halted railways, unrest, and the 1969 Ussuri River clash with Soviet troops drove Mao to restore order using the People’s Liberation Army.",
-        "prose_hash": "8742d49e5d",
-        "prose_fp": "c504e98c",
+        "watch_out": "Halted railways and factional unrest led Mao to send in the People’s Liberation Army in 1968, before the 1969 Ussuri River clash with Soviet troops heightened border urgency.",
+        "prose_hash": "7f568c9ba5",
+        "prose_fp": "91f49da2",
         "question_hash": "cce2af1208"
       },
       {

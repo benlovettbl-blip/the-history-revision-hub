@@ -349,7 +349,8 @@
       margin-bottom: 6px;
     }
     .subpage-num {
-      width: 60px;
+      min-width: 76px;
+      width: auto;
       background: var(--acc);
       color: #ffffff;
       border-radius: 6px;
@@ -357,25 +358,29 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 3px 2px;
+      padding: 3px 8px;
       flex-shrink: 0;
     }
-    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.08em; opacity: 0.92; }
+    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.05em; opacity: 0.92; white-space: nowrap; }
     .subpage-num span { font-size: 16.5pt; font-weight: 900; line-height: 1.1; }
     .subpage-tt {
       flex: 1;
+      min-width: 0;
       border-bottom: 3px solid var(--acc);
       padding-bottom: 3px;
     }
     .subpage-kicker {
-      font-size: 7.1pt;
+      font-size: 6.7pt;
       font-weight: 800;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.05em;
       color: var(--acc-dark);
       text-transform: uppercase;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .subpage-tt h2 {
-      font-size: 13.8pt;
+      font-size: 12.8pt;
       font-weight: 900;
       color: var(--navy);
       line-height: 1.18;
@@ -565,7 +570,7 @@
       font-weight: 900;
       letter-spacing: 0.03em;
       color: var(--acc-dark);
-      text-transform: uppercase;
+      text-transform: none;
       line-height: 1.18;
     }
     .flow-lbl {
@@ -727,8 +732,8 @@
       line-height: 1.52;
       color: var(--ink);
       margin-bottom: 5px;
-      text-align: justify;
-      hyphens: auto;
+      text-align: left;
+      hyphens: none;
     }
     .page-lesson-ks2 .block-prose .prose-p { text-align: left; hyphens: none; }
     .block-prose .prose-p:last-child { margin-bottom: 0; break-after: avoid; page-break-after: avoid; }
@@ -886,7 +891,9 @@
       justify-content: flex-start;
       gap: 9px;
     }
-    .quiz-grid.quiz-grid-2col {
+    .quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) .quiz-ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; row-gap: 5px; }
+.quiz-grid.quiz-grid-2col {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
@@ -933,7 +940,7 @@
       white-space: nowrap;
     }
     .quiz-ol {
-      padding-left: 19px;
+      padding-left: 26px;
       font-family: 'Lora', Georgia, serif;
       font-size: 10.2pt;
       line-height: 1.46;
@@ -949,7 +956,7 @@
     <div class="cover-body-wrap" style="flex: 1 1 0%; padding-bottom: 12px;">
       <div class="cover-top-bar">
         <span>HISTORYSTEP · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
-        <span>PURE NARRATIVE CLASSROOM TEXTBOOK · STAGE 1–5 EDITION</span>
+        <span>GCSE CLASSROOM TEXTBOOK</span>
       </div>
 
       
@@ -960,7 +967,7 @@
           <p class="cover-sub" style="margin-top:3px;">Vikings, Normans, Jewish Financiers, Flemish Weavers, Lombards, Hanseatic Merchants &amp; Jorvik</p>
         </div>
         <div class="cover-meta-pills" style="flex-direction:column; align-items:flex-end; margin-top:0;">
-          <span class="meta-chip">4 Canonical Enquiries</span>
+          <span class="meta-chip">4 Historical Enquiries</span>
           <span class="meta-chip">20 Recall Questions</span>
         </div>
       </div>
@@ -974,7 +981,7 @@
       <div class="cover-synopsis-card" style="">
         <div class="syn-head">
           <span class="syn-kicker">THE BIG STORY · c800–c1500</span>
-          <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
+          <span class="syn-tag">Curriculum Overview</span>
         </div>
         <p class="syn-body" style="font-size: 10.85pt;">Explore why Viking armies, Norman conquerors, Jewish royal lenders, Low Countries weavers, Lombard bankers, and Hanseatic merchants came to medieval England—and how Jorvik, Danelaw, cloth-making, and the 1290 Expulsion reshaped the realm.</p>
       </div>
@@ -982,8 +989,8 @@
       
       <div class="cover-dir-wrap">
         <div class="dir-banner">
-          <span>CANONICAL ENQUIRY TABLE OF CONTENTS</span>
-          <span class="dir-sub-note">Two-Page Spreads · Stage 1–5 Narrative Architecture</span>
+          <span>ENQUIRY TABLE OF CONTENTS</span>
+          <span class="dir-sub-note">Two-Page Spreads · 4 Historical Enquiries</span>
         </div>
         <table class="dir-table ">
           <thead>
@@ -1002,7 +1009,7 @@
               <div class="dir-title" style="font-size: 11.63pt;">Vikings &amp; Normans — Conquest, Landownership &amp; Settlement, c800–c1100</div>
               <div class="dir-eq" style="font-size: 10.22pt;">Why did Vikings and Normans migrate to medieval England, and how did their patterns of settlement differ?</div>
             </td>
-            <td class="dir-date" style="padding: 9.4px 10px; font-size: 8.65pt;">c800–c1500</td>
+            <td class="dir-date" style="padding: 9.4px 10px; font-size: 8.65pt;">793–1150</td>
             <td class="dir-pg" style="text-align: right; padding: 9.4px 10px; font-size: 9.45pt;">pp. 4–5</td>
           </tr>
 
@@ -1022,7 +1029,7 @@
               <div class="dir-title" style="font-size: 11.63pt;">‘Alien’ Status, the 1290 Expulsion, the Black Death &amp; Medieval Impact, c1190–c1500</div>
               <div class="dir-eq" style="font-size: 10.22pt;">How welcoming was medieval England to migrants, and how deeply did migrants reshape the kingdom?</div>
             </td>
-            <td class="dir-date" style="padding: 9.4px 10px; font-size: 8.65pt;">1144–1500</td>
+            <td class="dir-date" style="padding: 9.4px 10px; font-size: 8.65pt;">800–1500</td>
             <td class="dir-pg" style="text-align: right; padding: 9.4px 10px; font-size: 9.45pt;">pp. 8–9</td>
           </tr>
 
@@ -1032,7 +1039,7 @@
               <div class="dir-title" style="font-size: 11.63pt;">KT 1.3 Case Study: The City of York Under the Vikings (Jorvik), c866–1066</div>
               <div class="dir-eq" style="font-size: 10.22pt;">How did Viking migration transform York from an Anglian church centre into cosmopolitan Jorvik?</div>
             </td>
-            <td class="dir-date" style="padding: 9.4px 10px; font-size: 8.65pt;">c800–c1500</td>
+            <td class="dir-date" style="padding: 9.4px 10px; font-size: 8.65pt;">866–1066</td>
             <td class="dir-pg" style="text-align: right; padding: 9.4px 10px; font-size: 9.45pt;">pp. 10–11</td>
           </tr>
           </tbody>
@@ -1063,90 +1070,90 @@
       <div class="ref-sec-label">KEY HISTORICAL INDIVIDUALS &amp; ACTORS</div>
       <div class="ref-figs-grid">
         
-      <div class="ref-fig-card" style="padding: 12px 10px;">
+      <div class="ref-fig-card" style="padding: 11.5px 10px;">
         <div class="ref-fig-top">
           <span class="ref-fig-name">Licoricia of Winchester</span>
           <span class="ref-fig-role">Anglo-Jewish Financier</span>
         </div>
-        <p class="ref-fig-desc" style="font-size: 10.6pt; line-height: 1.48;">Built a major thirteenth-century lending business funding Henry III and Westminster Abbey (£2,591), illustrating Jewish economic importance and vulnerability as royal chattels.</p>
+        <p class="ref-fig-desc" style="font-size: 10.4pt; line-height: 1.47;">Built a major thirteenth-century lending business funding Henry III and Westminster Abbey (£2,591), illustrating Jewish economic importance and vulnerability as royal chattels.</p>
       </div>
 
-      <div class="ref-fig-card" style="padding: 12px 10px;">
+      <div class="ref-fig-card" style="padding: 11.5px 10px;">
         <div class="ref-fig-top">
           <span class="ref-fig-name">Coppergate Artisans of Jorvik</span>
           <span class="ref-fig-role">Viking York Craftworkers</span>
         </div>
-        <p class="ref-fig-desc" style="font-size: 10.6pt; line-height: 1.48;">Tenth-century Scandinavian and English metalworkers, comb-makers, and moneyers who turned Viking York into a thriving international trading hub of 10,000–15,000 people.</p>
+        <p class="ref-fig-desc" style="font-size: 10.4pt; line-height: 1.47;">Tenth-century Scandinavian and English metalworkers, comb-makers, and moneyers who turned Viking York into a thriving international trading hub of 10,000–15,000 people.</p>
       </div>
 
-      <div class="ref-fig-card" style="padding: 12px 10px;">
+      <div class="ref-fig-card" style="padding: 11.5px 10px;">
         <div class="ref-fig-top">
           <span class="ref-fig-name">John Kempe &amp; Flemish Weavers</span>
           <span class="ref-fig-role">Invited Cloth Masters</span>
         </div>
-        <p class="ref-fig-desc" style="font-size: 10.6pt; line-height: 1.48;">Granted royal safe-conduct by Edward III in 1337, Low Countries weavers transformed England from a raw-wool exporter into Europe’s leading finished broadcloth producer.</p>
+        <p class="ref-fig-desc" style="font-size: 10.4pt; line-height: 1.47;">Granted personal royal safe-conduct by Edward III in 1331 (followed by the 1337 statute), Low Countries weavers transformed England from a raw-wool exporter into Europe’s leading finished broadcloth producer.</p>
       </div>
 
-      <div class="ref-fig-card" style="padding: 12px 10px;">
+      <div class="ref-fig-card" style="padding: 11.5px 10px;">
         <div class="ref-fig-top">
           <span class="ref-fig-name">Hanseatic Steelyard Merchants</span>
           <span class="ref-fig-role">German Trading Guild</span>
         </div>
-        <p class="ref-fig-desc" style="font-size: 10.6pt; line-height: 1.48;">Self-governing Baltic and North Sea merchants at London’s walled Steelyard whose privileges were confirmed by Edward IV in the 1474 Treaty of Utrecht.</p>
+        <p class="ref-fig-desc" style="font-size: 10.4pt; line-height: 1.47;">Self-governing Baltic and North Sea merchants at London’s walled Steelyard whose privileges were confirmed by Edward IV in the 1474 Treaty of Utrecht.</p>
       </div>
       </div>
 
       <div class="ref-sec-label" style="margin-top:10px;">ESSENTIAL DISCIPLINARY CONCEPTS &amp; TERMINOLOGY</div>
       <div class="ref-terms-grid">
         
-      <div class="ref-term-row" style="padding: 12px 10px;">
+      <div class="ref-term-row" style="padding: 11.5px 10px;">
         <span class="ref-term-k">Great Heathen Army</span>
-        <span class="ref-term-v" style="font-size: 10.6pt; line-height: 1.48;">Large Scandinavian coalition force that landed in East Anglia in 865 to conquer land and settle permanently in England rather than merely raiding.</span>
+        <span class="ref-term-v" style="font-size: 10.4pt; line-height: 1.47;">Large Scandinavian coalition force that landed in East Anglia in 865 to conquer land and settle permanently in England rather than merely raiding.</span>
       </div>
 
-      <div class="ref-term-row" style="padding: 12px 10px;">
+      <div class="ref-term-row" style="padding: 11.5px 10px;">
         <span class="ref-term-k">Danelaw</span>
-        <span class="ref-term-v" style="font-size: 10.6pt; line-height: 1.48;">Region of northern and eastern England agreed after 878 where Danish settlers, Scandinavian legal customs, and Old Norse place-names prevailed.</span>
+        <span class="ref-term-v" style="font-size: 10.4pt; line-height: 1.47;">Region of northern and eastern England agreed after 878 where Danish settlers, Scandinavian legal customs, and Old Norse place-names prevailed.</span>
       </div>
 
-      <div class="ref-term-row" style="padding: 12px 10px;">
+      <div class="ref-term-row" style="padding: 11.5px 10px;">
         <span class="ref-term-k">Five Boroughs</span>
-        <span class="ref-term-v" style="font-size: 10.6pt; line-height: 1.48;">Fortified Anglo-Scandinavian trading towns of Lincoln, Nottingham, Derby, Leicester, and Stamford that drove urban growth in the Danelaw.</span>
+        <span class="ref-term-v" style="font-size: 10.4pt; line-height: 1.47;">Fortified Anglo-Scandinavian trading towns of Lincoln, Nottingham, Derby, Leicester, and Stamford that drove urban growth in the Danelaw.</span>
       </div>
 
-      <div class="ref-term-row" style="padding: 12px 10px;">
+      <div class="ref-term-row" style="padding: 11.5px 10px;">
         <span class="ref-term-k">Christendom</span>
-        <span class="ref-term-v" style="font-size: 10.6pt; line-height: 1.48;">Medieval community of western Christian kingdoms looking spiritually to the Pope in Rome, linking England to European churchmen and crusades.</span>
+        <span class="ref-term-v" style="font-size: 10.4pt; line-height: 1.47;">Medieval community of western Christian kingdoms looking spiritually to the Pope in Rome, linking England to European churchmen and crusades.</span>
       </div>
 
-      <div class="ref-term-row" style="padding: 12px 10px;">
+      <div class="ref-term-row" style="padding: 11.5px 10px;">
         <span class="ref-term-k">Tenants-in-chief</span>
-        <span class="ref-term-v" style="font-size: 10.6pt; line-height: 1.48;">Around 190 senior Norman barons, bishops, and abbots who held vast English estates directly from King William I in return for knight service.</span>
+        <span class="ref-term-v" style="font-size: 10.4pt; line-height: 1.47;">Around 190 senior Norman barons, bishops, and abbots who held vast English estates directly from King William I in return for knight service.</span>
       </div>
 
-      <div class="ref-term-row" style="padding: 12px 10px;">
+      <div class="ref-term-row" style="padding: 11.5px 10px;">
         <span class="ref-term-k">Landownership</span>
-        <span class="ref-term-v" style="font-size: 10.6pt; line-height: 1.48;">Legal control of estates and manors—shared broadly among Danelaw farmers after 878, then concentrated ninety-five per cent in Norman hands by 1086.</span>
+        <span class="ref-term-v" style="font-size: 10.4pt; line-height: 1.47;">Legal control of estates and manors—shared broadly among Danelaw farmers after 878, then concentrated ninety-five per cent in Norman hands by 1086.</span>
       </div>
 
-      <div class="ref-term-row" style="padding: 12px 10px;">
+      <div class="ref-term-row" style="padding: 11.5px 10px;">
         <span class="ref-term-k">Domesday Book</span>
-        <span class="ref-term-v" style="font-size: 10.6pt; line-height: 1.48;">Comprehensive 1086 royal survey recording manors, taxes, and landholders across England, sealing the Norman takeover of English soil.</span>
+        <span class="ref-term-v" style="font-size: 10.4pt; line-height: 1.47;">Comprehensive 1086 royal survey recording manors, taxes, and landholders across England, sealing the Norman takeover of English soil.</span>
       </div>
 
-      <div class="ref-term-row" style="padding: 12px 10px;">
+      <div class="ref-term-row" style="padding: 11.5px 10px;">
         <span class="ref-term-k">Assimilation</span>
-        <span class="ref-term-v" style="font-size: 10.6pt; line-height: 1.48;">Gradual process by which migrant newcomers adopt or blend language, religion, and daily customs with the existing local population.</span>
+        <span class="ref-term-v" style="font-size: 10.4pt; line-height: 1.47;">Gradual process by which migrant newcomers adopt or blend language, religion, and daily customs with the existing local population.</span>
       </div>
 
-      <div class="ref-term-row" style="padding: 12px 10px;">
+      <div class="ref-term-row" style="padding: 11.5px 10px;">
         <span class="ref-term-k">Usury</span>
-        <span class="ref-term-v" style="font-size: 10.6pt; line-height: 1.48;">Lending money at interest—forbidden to medieval Christians by Catholic Church law, creating a royal need for non-Christian or Italian credit.</span>
+        <span class="ref-term-v" style="font-size: 10.4pt; line-height: 1.47;">Lending money at interest—forbidden to medieval Christians by Catholic Church law, creating a royal need for non-Christian or Italian credit.</span>
       </div>
 
-      <div class="ref-term-row" style="padding: 12px 10px;">
+      <div class="ref-term-row" style="padding: 11.5px 10px;">
         <span class="ref-term-k">Royal finance</span>
-        <span class="ref-term-v" style="font-size: 10.6pt; line-height: 1.48;">Cash loans, customs duties, and special taxes needed by medieval monarchs to pay for castles, cathedrals, court splendour, and wars.</span>
+        <span class="ref-term-v" style="font-size: 10.4pt; line-height: 1.47;">Cash loans, customs duties, and special taxes needed by medieval monarchs to pay for castles, cathedrals, court splendour, and wars.</span>
       </div>
       </div>
     </div>
@@ -1322,7 +1329,7 @@
           <div class="hdr-kt">MIGRANTS IN BRITAIN · MEDIEVAL ENGLAND (c800–c1500)</div>
           <h2 class="hdr-h2">Vikings &amp; Normans — Conquest, Landownership &amp; Settlement, c800–c1100</h2>
         </div>
-        <div class="hdr-dt">c800–c1500</div>
+        <div class="hdr-dt">793–1150</div>
       </div>
 
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
@@ -1390,7 +1397,7 @@
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.6pt; line-height: 1.6; margin-bottom: 8.4px;">Defeated by King Alfred of Wessex in 878, Danish leader Guthrum accepted Christian baptism. Together they agreed a boundary running from London northwest toward Chester. North and east of this line lay the <strong>Danelaw</strong>, where Scandinavian law and custom prevailed across fifteen shires. Here <strong>patterns of settlement</strong> involved broad peasant migration. Soldiers shared out ploughland and sent home for wives and children.</p>
+              <p class="prose-p" style="font-size: 12.6pt; line-height: 1.6; margin-bottom: 8.4px;">Defeated by King Alfred of Wessex in 878, Danish leader Guthrum accepted Christian baptism. Together they agreed a boundary running from London northwest towards Chester. North and east of this line lay the <strong>Danelaw</strong>, where Scandinavian law and custom prevailed across fifteen shires. Here <strong>patterns of settlement</strong> involved broad peasant migration. Soldiers shared out ploughland and sent home for wives and children.</p>
 <p class="prose-p" style="font-size: 12.6pt; line-height: 1.6; margin-bottom: 0px;">Over 1,500 surviving place-names ending in ‘-by’, like Grimsby, and ‘-thorpe’, meaning outlying farm, map Scandinavian villages. Newcomers cleared fields and traded peacefully alongside their English neighbours. Scandinavian merchants also accelerated the <strong>growth of towns</strong> across the fortified <strong>Five Boroughs</strong> of Lincoln, Nottingham, Derby, Leicester, and Stamford. In 1016, Danish King Cnut united all England inside a peaceful North Sea empire.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.6pt;"><strong>2.</strong> What patterns of settlement shaped the Danelaw after the 878 peace?</div>
@@ -1415,7 +1422,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">MIGRANTS IN BRITAIN · MEDIEVAL ENGLAND (c800–c1500)</div>
-          <h2 class="hdr-h2">Vikings &amp; Normans — Conquest, Landownership &amp; Settlement, c800–c1100 — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Vikings &amp; Normans — Conquest, Landownership &amp; Settlement, c800–c1100 — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1066–1150</div>
       </div>
@@ -1432,7 +1439,7 @@
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.1pt; line-height: 1.56; margin-bottom: 6.1px;">Forty years later, a very different wave of migrants crossed the English Channel from northern France. Childless King Edward the Confessor died in January 1066, and the central <strong>role of the monarchy</strong> sparked a crisis. Duke William of Normandy claimed Edward had promised him the English crown. He also argued that Earl Harold Godwinson had broken a sacred oath sworn in Normandy.</p>
+              <p class="prose-p" style="font-size: 12.1pt; line-height: 1.56; margin-bottom: 6.1px;">Fifty years later, a very different wave of migrants crossed the English Channel from northern France. Childless King Edward the Confessor died in January 1066, and the central <strong>role of the monarchy</strong> sparked a crisis. Duke William of Normandy claimed Edward had promised him the English crown. He also argued that Earl Harold Godwinson had broken a sacred oath sworn in Normandy.</p>
 <p class="prose-p" style="font-size: 12.1pt; line-height: 1.56; margin-bottom: 0px;">Because England stood inside Catholic <strong>Christendom</strong>, William won Pope Alexander II’s consecrated banner by promising Church reform. That papal blessing helped recruit 7,000 <strong>Normans</strong>, Bretons, and Flemings with promises of rich English estates. On 14 October 1066, William’s mounted knights defeated and killed King Harold at <strong>Hastings</strong>. Victory at Hastings opened England to a sweeping military and aristocratic takeover.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.1pt;"><strong>3.</strong> How did the 1066 succession crisis bring Normans to conquer England?</div>
@@ -1461,7 +1468,7 @@
             
             <div class="block-prose">
               <p class="prose-p" style="font-size: 12.1pt; line-height: 1.56; margin-bottom: 6.1px;">Placed side by side, Viking and Norman arrivals show how conquest produced strikingly different outcomes. Scandinavian migrants settled mainly across northern and eastern shires as farmers, smiths, and market traders. Working their own plots, they blended Old Norse words into everyday English speech. Within two generations, shared Christian parish life blurred old boundaries between Dane and Saxon.</p>
-<p class="prose-p" style="font-size: 12.1pt; line-height: 1.56; margin-bottom: 0px;">By contrast, <strong>Normans</strong> imposed a small ruling aristocracy across every English shire at once. French-speaking castle halls and Latin royal courts stood apart from English-speaking peasant villages. Even so, cross-Channel rule pulled England away from Scandinavia toward France, Flanders, and Italy. Ambitious Norman kings now needed cash, stone-masons, and wool merchants, inviting peaceful European migrants ashore.</p>
+<p class="prose-p" style="font-size: 12.1pt; line-height: 1.56; margin-bottom: 0px;">By contrast, <strong>Normans</strong> imposed a small ruling aristocracy across every English shire at once. French-speaking castle halls and Latin royal courts stood apart from English-speaking peasant villages. Even so, cross-Channel rule pulled England away from Scandinavia towards France, Flanders, and Italy. Ambitious Norman kings now needed cash, stone-masons, and wool merchants, inviting peaceful European migrants ashore.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.1pt;"><strong>5.</strong> How did Norman rule across England differ from earlier Viking settlement?</div>
           </div>
@@ -1578,9 +1585,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">MIGRANTS IN BRITAIN · MEDIEVAL ENGLAND (c800–c1500)</div>
-          <h2 class="hdr-h2">Royal Finance, Jewish Communities &amp; European Wool Traders, c1070–c1500 — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Royal Finance, Jewish Communities &amp; European Wool Traders, c1070–c1500 — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1250–1500</div>
+        <div class="hdr-dt" style="background: var(--navy);">1070–1500</div>
       </div>
     </div>
 
@@ -1648,7 +1655,7 @@
           <div class="hdr-kt">MIGRANTS IN BRITAIN · MEDIEVAL ENGLAND (c800–c1500)</div>
           <h2 class="hdr-h2">‘Alien’ Status, the 1290 Expulsion, the Black Death &amp; Medieval Impact, c1190–c1500</h2>
         </div>
-        <div class="hdr-dt">1144–1500</div>
+        <div class="hdr-dt">800–1500</div>
       </div>
 
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
@@ -1741,9 +1748,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">MIGRANTS IN BRITAIN · MEDIEVAL ENGLAND (c800–c1500)</div>
-          <h2 class="hdr-h2">‘Alien’ Status, the 1290 Expulsion, the Black Death &amp; Medieval Impact, c1190–c1500 — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">‘Alien’ Status, the 1290 Expulsion, the Black Death &amp; Medieval Impact, c1190–c1500 — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1350–1500</div>
+        <div class="hdr-dt" style="background: var(--navy);">800–1500</div>
       </div>
     </div>
 
@@ -1811,7 +1818,7 @@
           <div class="hdr-kt">MIGRANTS IN BRITAIN · MEDIEVAL ENGLAND (c800–c1500)</div>
           <h2 class="hdr-h2">KT 1.3 Case Study: The City of York Under the Vikings (Jorvik), c866–1066</h2>
         </div>
-        <div class="hdr-dt">c800–c1500</div>
+        <div class="hdr-dt">866–1066</div>
       </div>
 
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
@@ -1904,9 +1911,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">MIGRANTS IN BRITAIN · MEDIEVAL ENGLAND (c800–c1500)</div>
-          <h2 class="hdr-h2">KT 1.3 Case Study: The City of York Under the Vikings (Jorvik), c866–1066 — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">KT 1.3 Case Study: The City of York Under the Vikings (Jorvik), c866–1066 — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1000–1066</div>
+        <div class="hdr-dt" style="background: var(--navy);">880–1066</div>
       </div>
     </div>
 
@@ -1922,7 +1929,7 @@
             
             <div class="block-prose">
               <p class="prose-p" style="font-size: 12.15pt; line-height: 1.56; margin-bottom: 6.1px;">Jorvik’s workshops did not merely serve local villages; they plugged Yorkshire into an international trade network. Down the Ouse sailed wool, hides, grain, and black <strong>Whitby jet</strong> jewellery. Returning merchant ships unloaded grey schist whetstones from Norway and soapstone bowls from Shetland. From the German Rhineland came red-painted Pingsdorf wine jars and lava grindstones alongside raw <strong>Baltic amber</strong>.</p>
-<p class="prose-p" style="font-size: 12.15pt; line-height: 1.56; margin-bottom: 0px;">Scandinavian trader-warriors also sailed Russian rivers toward Constantinople and Baghdad, bringing eastern luxuries to Coppergate. Archaeologists uncovered a tenth-century woman’s silk cap stitched from imported <strong>Byzantine or Asian silk</strong>. Beside it lay a warm-water <strong>cowrie shell</strong> from the Red Sea, worn as a fertility charm. Diggers even found an Arabic-inscribed silver coin copying a dirham minted in distant <strong>Samarkand</strong>.</p>
+<p class="prose-p" style="font-size: 12.15pt; line-height: 1.56; margin-bottom: 0px;">Scandinavian trader-warriors also sailed Russian rivers towards Constantinople and Baghdad, bringing eastern luxuries to Coppergate. Archaeologists uncovered a tenth-century woman’s silk cap stitched from imported <strong>Byzantine or Asian silk</strong>. Beside it lay a warm-water <strong>cowrie shell</strong> from the Red Sea, worn as a fertility charm. Diggers even found an Arabic-inscribed silver coin copying a dirham minted in distant <strong>Samarkand</strong>.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.15pt;"><strong>3.</strong> What Coppergate finds prove Jorvik traded from Norway to Samarkand?</div>
           </div>
@@ -1972,7 +1979,7 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">MIGRANTS IN BRITAIN · MEDIEVAL ENGLAND (c800–c1500) · ACTIVE RECALL</div>
-          <h2>Master Knowledge Retrieval Quiz (Questions 1–20)</h2>
+          <h2>Master Knowledge Retrieval Quiz <span style="white-space:nowrap;">(Questions 1–20)</span></h2>
         </div>
         <div class="subpage-pill">Partner / Solo</div>
       </div>
@@ -1981,47 +1988,48 @@
         <b>Classroom &amp; Homework Retrieval Protocol:</b> Test your partner aloud or write full-sentence answers in your exercise book using the page references shown. Zero answers are printed so this classroom textbook remains reusable all year.
       </div>
 
-      <div class="quiz-grid " style="gap: 9.6px;">
+      <div class="quiz-grid " style="gap: 9.5px;">
         
-        <div class="quiz-card" style="padding: 10.3px 12px;">
+        <div class="quiz-card" style="padding: 10.1px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.46pt;"><span class="quiz-e-pill">E1</span> Enquiry 01: Vikings &amp; Normans — Conquest, Landownership &amp; Settlement, c800–c1100</span>
+            <span class="quiz-card-tt" style="font-size: 9.42pt;"><span class="quiz-e-pill">E1</span> Enquiry 01: Vikings &amp; Normans — Conquest, Landownership &amp; Settlement, c800–c1100</span>
             <span class="quiz-card-loc">pp. 4–5</span>
           </div>
-          <ol class="quiz-ol" start="1" style="font-size: 10.85pt; line-height: 1.46;">
-            <li style="margin-bottom: 4.5px;">In which year did the Viking raid on Lindisfarne monastery mark the start of major Scandinavian attacks on Britain?</li><li style="margin-bottom: 4.5px;">What pushed many young Scandinavians to leave Norway and Denmark during the ninth century?</li><li style="margin-bottom: 4.5px;">Why was the landing of the Great Heathen Army in East Anglia in 865 a major turning point?</li><li style="margin-bottom: 4.5px;">How did Scandinavian migration shift from seasonal raiding to permanent settlement during the ninth century?</li><li style="margin-bottom: 0px;">Which West Saxon king defeated Danish leader Guthrum in 878 and agreed the Danelaw boundary?</li>
+          <ol class="quiz-ol" start="1" style="font-size: 10.75pt; line-height: 1.45;">
+            <li style="margin-bottom: 4.4px;">In which year did the Viking raid on Lindisfarne monastery mark the start of major Scandinavian attacks on Britain?</li><li style="margin-bottom: 4.4px;">What pushed many young Scandinavians to leave Norway and Denmark during the ninth century?</li><li style="margin-bottom: 4.4px;">Why was the landing of the Great Heathen Army in East Anglia in 865 a major turning point?</li><li style="margin-bottom: 4.4px;">How did Scandinavian migration shift from seasonal raiding to permanent settlement during the ninth century?</li><li style="margin-bottom: 0px;">Which West Saxon king defeated Danish leader Guthrum in 878 and agreed the Danelaw boundary?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 10.3px 12px;">
+        <div class="quiz-card" style="padding: 10.1px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.46pt;"><span class="quiz-e-pill">E2</span> Enquiry 02: Royal Finance, Jewish Communities &amp; European Wool Traders, c1070–c1500</span>
+            <span class="quiz-card-tt" style="font-size: 9.42pt;"><span class="quiz-e-pill">E2</span> Enquiry 02: Royal Finance, Jewish Communities &amp; European Wool Traders, c1070–c1500</span>
             <span class="quiz-card-loc">pp. 6–7</span>
           </div>
-          <ol class="quiz-ol" start="6" style="font-size: 10.85pt; line-height: 1.46;">
-            <li style="margin-bottom: 4.5px;">Why could medieval Christian merchants not openly charge interest on cash loans to the Crown?</li><li style="margin-bottom: 4.5px;">From which Norman city did King William I invite Jewish families to settle in London around 1070?</li><li style="margin-bottom: 4.5px;">Why did English kings turn from Jewish financiers to Lombard merchant-bankers by the 1270s?</li><li style="margin-bottom: 4.5px;">Before the 1330s, where was most raw English wool shipped to be woven into high-quality cloth?</li><li style="margin-bottom: 0px;">Which Flemish master weaver received personal royal protection from King Edward III in 1331?</li>
+          <ol class="quiz-ol" start="6" style="font-size: 10.75pt; line-height: 1.45;">
+            <li style="margin-bottom: 4.4px;">Why could medieval Christian merchants not openly charge interest on cash loans to the Crown?</li><li style="margin-bottom: 4.4px;">From which Norman city did King William I invite Jewish families to settle in London around 1070?</li><li style="margin-bottom: 4.4px;">Why did English kings turn from Jewish financiers to Lombard merchant-bankers by the 1270s?</li><li style="margin-bottom: 4.4px;">Before the 1330s, where was most raw English wool shipped to be woven into high-quality cloth?</li><li style="margin-bottom: 0px;">Which Flemish master weaver received personal royal protection from King Edward III in 1331?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 10.3px 12px;">
+        <div class="quiz-card" style="padding: 10.1px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.46pt;"><span class="quiz-e-pill">E3</span> Enquiry 03: ‘Alien’ Status, the 1290 Expulsion, the Black Death &amp; Medieval Impact, c1190–c1500</span>
+            <span class="quiz-card-tt" style="font-size: 9.42pt;"><span class="quiz-e-pill">E3</span> Enquiry 03: ‘Alien’ Status, the 1290 Expulsion, the Black Death &amp; Medieval Impact, c1190–c1500</span>
             <span class="quiz-card-loc">pp. 8–9</span>
           </div>
-          <ol class="quiz-ol" start="11" style="font-size: 10.85pt; line-height: 1.46;">
-            <li style="margin-bottom: 4.5px;">In which English city was the first false medieval ‘blood libel’ accusation recorded in 1144?</li><li style="margin-bottom: 4.5px;">What did King Edward I’s 1275 Statute of Jewry prohibit?</li><li style="margin-bottom: 4.5px;">Why did royal financial shifts enable the expulsion of England’s Jewish communities in 1290?</li><li style="margin-bottom: 4.5px;">How did the 1348–50 Black Death reshape economic opportunities for migrants in England?</li><li style="margin-bottom: 0px;">Why were forty to sixty Flemish residents murdered in London during the June 1381 Peasants’ Revolt?</li>
+          <ol class="quiz-ol" start="11" style="font-size: 10.75pt; line-height: 1.45;">
+            <li style="margin-bottom: 4.4px;">In which English city was the first false medieval ‘blood libel’ accusation recorded in 1144?</li><li style="margin-bottom: 4.4px;">What did King Edward I’s 1275 Statute of Jewry prohibit?</li><li style="margin-bottom: 4.4px;">Why did royal financial shifts enable the expulsion of England’s Jewish communities in 1290?</li><li style="margin-bottom: 4.4px;">How did the 1348–50 Black Death reshape economic opportunities for migrants in England?</li><li style="margin-bottom: 0px;">Why were forty to sixty Flemish residents murdered in London during the June 1381 Peasants’ Revolt?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 10.3px 12px;">
+        <div class="quiz-card" style="padding: 10.1px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.46pt;"><span class="quiz-e-pill">E4</span> Enquiry 04: KT 1.3 Case Study: The City of York Under the Vikings (Jorvik), c866–1066</span>
+            <span class="quiz-card-tt" style="font-size: 9.42pt;"><span class="quiz-e-pill">E4</span> Enquiry 04: KT 1.3 Case Study: The City of York Under the Vikings (Jorvik), c866–1066</span>
             <span class="quiz-card-loc">pp. 10–11</span>
           </div>
-          <ol class="quiz-ol" start="16" style="font-size: 10.85pt; line-height: 1.46;">
-            <li style="margin-bottom: 4.5px;">What was York called by Anglo-Saxons before the Vikings captured it in 866?</li><li style="margin-bottom: 4.5px;">Which two rivers met at York, giving Viking longships direct tidal access via the Humber to the North Sea?</li><li style="margin-bottom: 4.5px;">What political weakness inside Northumbria helped Ivar and Halfdan capture York easily on 1 November 866?</li><li style="margin-bottom: 4.5px;">Why did sharing out surrounding Yorkshire ploughland in 876 drive Jorvik’s rapid urban growth?</li><li style="margin-bottom: 0px;">Roughly how large did Jorvik’s population grow in the tenth century, making it England’s second city after London?</li>
+          <ol class="quiz-ol" start="16" style="font-size: 10.75pt; line-height: 1.45;">
+            <li style="margin-bottom: 4.4px;">What was York called by Anglo-Saxons before the Vikings captured it in 866?</li><li style="margin-bottom: 4.4px;">Which two rivers met at York, giving Viking longships direct tidal access via the Humber to the North Sea?</li><li style="margin-bottom: 4.4px;">What political weakness inside Northumbria helped Ivar and Halfdan capture York easily on 1 November 866?</li><li style="margin-bottom: 4.4px;">Why did sharing out surrounding Yorkshire ploughland in 876 drive Jorvik’s rapid urban growth?</li><li style="margin-bottom: 0px;">Roughly how large did Jorvik’s population grow in the tenth century, making it England’s second city after London?</li>
           </ol>
         </div>
+        
       </div>
     </div>
 

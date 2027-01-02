@@ -349,7 +349,8 @@
       margin-bottom: 6px;
     }
     .subpage-num {
-      width: 60px;
+      min-width: 76px;
+      width: auto;
       background: var(--acc);
       color: #ffffff;
       border-radius: 6px;
@@ -357,25 +358,29 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 3px 2px;
+      padding: 3px 8px;
       flex-shrink: 0;
     }
-    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.08em; opacity: 0.92; }
+    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.05em; opacity: 0.92; white-space: nowrap; }
     .subpage-num span { font-size: 16.5pt; font-weight: 900; line-height: 1.1; }
     .subpage-tt {
       flex: 1;
+      min-width: 0;
       border-bottom: 3px solid var(--acc);
       padding-bottom: 3px;
     }
     .subpage-kicker {
-      font-size: 7.1pt;
+      font-size: 6.7pt;
       font-weight: 800;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.05em;
       color: var(--acc-dark);
       text-transform: uppercase;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .subpage-tt h2 {
-      font-size: 13.8pt;
+      font-size: 12.8pt;
       font-weight: 900;
       color: var(--navy);
       line-height: 1.18;
@@ -565,7 +570,7 @@
       font-weight: 900;
       letter-spacing: 0.03em;
       color: var(--acc-dark);
-      text-transform: uppercase;
+      text-transform: none;
       line-height: 1.18;
     }
     .flow-lbl {
@@ -886,7 +891,9 @@
       justify-content: flex-start;
       gap: 9px;
     }
-    .quiz-grid.quiz-grid-2col {
+    .quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) .quiz-ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; row-gap: 5px; }
+.quiz-grid.quiz-grid-2col {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
@@ -949,7 +956,7 @@
     <div class="cover-body-wrap" style="flex: 1 1 0%; padding-bottom: 12px;">
       <div class="cover-top-bar">
         <span>HISTORYSTEP · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
-        <span>PURE NARRATIVE CLASSROOM TEXTBOOK · STAGE 1–5 EDITION</span>
+        <span>GCSE CLASSROOM TEXTBOOK</span>
       </div>
 
       
@@ -960,7 +967,7 @@
           <p class="cover-sub" style="margin-top:3px;">Suburbs &amp; McCarthyism, Civil Rights, Black Power, Great Society &amp; 1970s Feminism</p>
         </div>
         <div class="cover-meta-pills" style="flex-direction:column; align-items:flex-end; margin-top:0;">
-          <span class="meta-chip">4 Canonical Enquiries</span>
+          <span class="meta-chip">4 Historical Enquiries</span>
           <span class="meta-chip">20 Recall Questions</span>
         </div>
       </div>
@@ -974,7 +981,7 @@
       <div class="cover-synopsis-card" style="">
         <div class="syn-head">
           <span class="syn-kicker">THE BIG STORY · 1945–1973</span>
-          <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
+          <span class="syn-tag">Curriculum Overview</span>
         </div>
         <p class="syn-body" style="font-size: 11.33pt;">Contrast 1950s GI Bill suburban affluence and teenage rock ’n’ roll with racial exclusion and McCarthy’s witch-hunts; follow Civil Rights breakthroughs from Brown v. Board to the 1964–65 Acts; examine Malcolm X, urban riots, and Black Power; and weigh the Great Society and feminist gains through 1973.</p>
       </div>
@@ -982,8 +989,8 @@
       
       <div class="cover-dir-wrap">
         <div class="dir-banner">
-          <span>CANONICAL ENQUIRY TABLE OF CONTENTS</span>
-          <span class="dir-sub-note">Two-Page Spreads · Stage 1–5 Narrative Architecture</span>
+          <span>ENQUIRY TABLE OF CONTENTS</span>
+          <span class="dir-sub-note">Two-Page Spreads · 4 Historical Enquiries</span>
         </div>
         <table class="dir-table ">
           <thead>
@@ -1241,7 +1248,7 @@
             <span class="ms-title" style="font-size: 7.8pt;">Malcolm X, Watts &amp; Detroit Unrest, Black Power &amp; Panthers</span>
             <span class="ms-stage-tag">Enquiry 2</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Northern ghetto poverty and the 1968 Kerner Report drive Carmichael’s Black Power slogan, Black Panther community clinics, and Mexico City fists.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Northern ghetto poverty fuels Carmichael’s 1966 Black Power slogan, Black Panther community clinics, the 1968 Kerner Report, and Mexico City fists.</p>
         </div>
       </div>
 
@@ -1273,7 +1280,7 @@
             <span class="ms-title" style="font-size: 7.8pt;">Betty Friedan, NOW, Equal Pay, Title IX, ERA &amp; Roe v. Wade</span>
             <span class="ms-stage-tag">Enquiry 3</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">The Feminine Mystique and NOW win the 1963 Equal Pay Act, 1972 Title IX sports/college equality, the ERA vote, and Roe v. Wade (1973).</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">The 1963 Equal Pay Act and The Feminine Mystique spark NOW (1966), 1972 Title IX sports/college equality, the ERA vote, and Roe v. Wade (1973).</p>
         </div>
       </div>
 
@@ -1421,9 +1428,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">AMERICA, 1920–1973 · KT3 (1945–1973)</div>
-          <h2 class="hdr-h2">Post-War Affluence, Teenage Culture &amp; McCarthyism — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Post-War Affluence, Teenage Culture &amp; McCarthyism — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1950–1954</div>
+        <div class="hdr-dt" style="background: var(--navy);">1947–1960</div>
       </div>
     </div>
 
@@ -1584,7 +1591,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">AMERICA, 1920–1973 · KT3 (1945–1973)</div>
-          <h2 class="hdr-h2">The Civil Rights Movement: Boycotts, Direct Action &amp; Federal Laws — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">The Civil Rights Movement: Boycotts, Direct Action &amp; Federal Laws — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1960–1965</div>
       </div>
@@ -1602,7 +1609,7 @@
             
             <div class="block-prose">
               <p class="prose-p" style="font-size: 12.25pt; line-height: 1.56; margin-bottom: 5.9px;">Impatient with slow courtrooms, Black college students seized the initiative in February 1960. In Greensboro, four freshmen sat politely at a whites-only Woolworth lunch counter asking for coffee. White thugs poured ketchup on their heads and stubbed out cigarettes, yet they never hit back. Rapidly, seventy thousand students joined <strong>Sit-Ins</strong> across southern states, integrating counters in over a hundred cities via SNCC.</p>
-<p class="prose-p" style="font-size: 12.25pt; line-height: 1.56; margin-bottom: 0px;">In May 1961, CORE launched <strong>Freedom Rides</strong>, sending mixed-race volunteers on southern buses to test federal court orders. Near Anniston, Alabama, a Klan mob firebombed a bus, yet student organiser Diane Nash led replacements onward until Robert Kennedy sent federal marshals.</p>
+<p class="prose-p" style="font-size: 12.25pt; line-height: 1.56; margin-bottom: 0px;">In May 1961, CORE launched <strong>Freedom Rides</strong>, sending mixed-race volunteers on southern buses to test federal court orders. Near Anniston, Alabama, a Klan mob firebombed a bus, yet student organiser Diane Nash led replacements onwards until Robert Kennedy sent federal marshals.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.25pt;"><strong>3.</strong> How did Sit-Ins and Freedom Rides put fresh pressure on southern segregation?</div>
           </div>
@@ -1747,7 +1754,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">AMERICA, 1920–1973 · KT3 (1945–1973)</div>
-          <h2 class="hdr-h2">Malcolm X, Black Power &amp; Urban Unrest — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Malcolm X, Black Power &amp; Urban Unrest — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1966–1970</div>
       </div>
@@ -1910,9 +1917,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">AMERICA, 1920–1973 · KT3 (1945–1973)</div>
-          <h2 class="hdr-h2">New Frontier, Great Society &amp; the Women’s Movement — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">New Frontier, Great Society &amp; the Women’s Movement — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1965–1973</div>
+        <div class="hdr-dt" style="background: var(--navy);">1963–1973</div>
       </div>
     </div>
 
@@ -1927,7 +1934,7 @@
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.55pt; line-height: 1.59; margin-bottom: 7px;">President Johnson poured federal money into American schooling alongside healthcare. The <strong>1965 Education Act</strong> sent one billion dollars toward books and teachers in poor districts, stripping funds from schools resisting integration. Meanwhile, <strong>Project Head Start</strong> gave deprived four-year-olds meals, health checks, and early reading, while Upward Bound funded college grants for disadvantaged teenagers.</p>
+              <p class="prose-p" style="font-size: 12.55pt; line-height: 1.59; margin-bottom: 7px;">President Johnson poured federal money into American schooling alongside healthcare. The <strong>1965 Education Act</strong> sent one billion dollars towards books and teachers in poor districts, stripping funds from schools resisting integration. Meanwhile, <strong>Project Head Start</strong> gave deprived four-year-olds meals, health checks, and early reading, while Upward Bound funded college grants for disadvantaged teenagers.</p>
 <p class="prose-p" style="font-size: 12.55pt; line-height: 1.59; margin-bottom: 0px;">Yet the <strong>War on Poverty</strong> soon hit sharp financial limits. Rising Vietnam War spending after 1966 drained billions away from Job Corps and urban housing schemes. Simultaneously, conservative Republicans claimed expensive Great Society aid bred welfare dependency. Under President Richard Nixon after 1969, federal anti-poverty ambitions narrowed sharply across American cities.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.55pt;"><strong>3.</strong> What did Great Society school reforms win—and why slow after 1966?</div>
@@ -1978,7 +1985,7 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">AMERICA, 1920–1973 · KT3 (1945–1973) · ACTIVE RECALL</div>
-          <h2>Master Knowledge Retrieval Quiz (Questions 1–20)</h2>
+          <h2>Master Knowledge Retrieval Quiz <span style="white-space:nowrap;">(Questions 1–20)</span></h2>
         </div>
         <div class="subpage-pill">Partner / Solo</div>
       </div>
@@ -2015,7 +2022,7 @@
             <span class="quiz-card-loc">pp. 8–9</span>
           </div>
           <ol class="quiz-ol" start="11" style="font-size: 12pt; line-height: 1.53;">
-            <li style="margin-bottom: 5.8px;">Why did Malcolm X replace his surname "Little" with an "X"?</li><li style="margin-bottom: 5.8px;">Why did Malcolm X criticize strict non-violence?</li><li style="margin-bottom: 5.8px;">What did Malcolm X pursue after breaking with the Nation of Islam in 1964?</li><li style="margin-bottom: 5.8px;">What happened to Malcolm X in February 1965?</li><li style="margin-bottom: 0px;">What sparked the August 1965 Watts urban riots in Los Angeles?</li>
+            <li style="margin-bottom: 5.8px;">Why did Malcolm X replace his surname “Little” with an “X”?</li><li style="margin-bottom: 5.8px;">Why did Malcolm X criticize strict non-violence?</li><li style="margin-bottom: 5.8px;">What did Malcolm X pursue after breaking with the Nation of Islam in 1964?</li><li style="margin-bottom: 5.8px;">What happened to Malcolm X in February 1965?</li><li style="margin-bottom: 0px;">What sparked the August 1965 Watts urban riots in Los Angeles?</li>
           </ol>
         </div>
 
@@ -2025,9 +2032,10 @@
             <span class="quiz-card-loc">pp. 10–11</span>
           </div>
           <ol class="quiz-ol" start="16" style="font-size: 12pt; line-height: 1.53;">
-            <li style="margin-bottom: 5.8px;">What did John F. Kennedy’s "New Frontier" raise in 1961 to assist low-paid workers?</li><li style="margin-bottom: 5.8px;">What international volunteer programme did John F. Kennedy create in 1961?</li><li style="margin-bottom: 5.8px;">Why did many key New Frontier bills on healthcare and civil rights stall between 1961 and 1963?</li><li style="margin-bottom: 5.8px;">Why did Lyndon Johnson pass far more anti-poverty and healthcare laws than John F. Kennedy had achieved?</li><li style="margin-bottom: 0px;">What did Lyndon B. Johnson’s 1965 Medicare Act provide?</li>
+            <li style="margin-bottom: 5.8px;">What did John F. Kennedy’s “New Frontier” raise in 1961 to assist low-paid workers?</li><li style="margin-bottom: 5.8px;">What international volunteer programme did John F. Kennedy create in 1961?</li><li style="margin-bottom: 5.8px;">Why did many key New Frontier bills on healthcare and civil rights stall between 1961 and 1963?</li><li style="margin-bottom: 5.8px;">Why did Lyndon Johnson pass far more anti-poverty and healthcare laws than John F. Kennedy had achieved?</li><li style="margin-bottom: 0px;">What did Lyndon B. Johnson’s 1965 Medicare Act provide?</li>
           </ol>
         </div>
+        
       </div>
     </div>
 

@@ -1,0 +1,31 @@
+# UK GCSE Print Vision Proofread — AQA Migration, Empires & the People — Part 1 Pupil Workbook
+
+- **Slug:** `aqa_migration_empires_pupil_workbook_part1`
+- **Board / Option:** AQA GCSE 8145/2A/C
+- **Kind:** `workbook`
+- **Wave:** `aqa-wb`
+- **Pages Audited:** 16 pp.
+- **Totals:** **3 HIGH** · **7 MED** · **4 LOW** (14 total)
+- **Tokens:** In `17,093` · Out `2,102` · Thoughts `13,374`
+
+## Summary
+Overall clean print layout and accurate AQA 8145/2A/C content across pages 1–8, with one major empty-void layout defect on page 2, a pre-solved diagnostic task, an internal date mismatch, an unlabelled mismatched source image, non-standard AQA Q1 source lettering, a US spelling, and doubled quotation marks. The slice is generally well structured, but contains two high-severity exam-task defects (a mismatched source on p. 9 and copy-pasted source-utility guidance on a significance question on p. 11), plus an uncropped museum ruler, a large blank void on p. 15, timing inconsistencies, a US spelling, and a minor date conflation.
+
+## Findings (14)
+
+| Sev | Page | Category | Finding | Suggested Fix |
+| :--- | :--- | :--- | :--- | :--- |
+| **HIGH** | 2 | `layout_overflow` | Unintended huge empty white void covering over 50% of this non-write-in reference page between the KT 1.4 box and the bottom Self-Test Check box. | Expand the Specification Map spacing/typography, add a visual causal overview or timeline diagram, or enlarge the diagnostic section to eliminate the void. |
+| **HIGH** | 9 | `exam_spec_or_mark_math_error` | Q1 asks 'How useful is Source B to an historian studying the reasons for and reactions to Henry II’s invasion of Ireland?', but Source B is a 'Silver Short Cross Penny of Richard I (c1190)' struck for French fortress wages, ransom costs (1193–94), and Château Gaillard (1196–98), which does not match Henry II's 1171 invasion of Ireland. | Either replace the question stem so it asks about the costs/impact of the Angevin Empire under Richard I, or replace Source B with a contemporary source about Henry II's invasion of Ireland (e.g. Gerald of Wales or Papal Bull Laudabiliter). |
+| **HIGH** | 11 | `exam_spec_or_mark_math_error` | Under 'AQA PAPER 2A • Q2 SIGNIFICANCE', the 'Plan & Technique' box contains copy-pasted Q1 source-utility advice: 'Compare specific source details against provenance (who, when, purpose) using exact historical dates.', even though Q2 has no source. | Replace the Q2 Plan & Technique text with significance guidance (e.g. 'Explain two distinct points of significance—short-term and long-term impact on England—supported by precise historical dates and examples.'). |
+| **MED** | 1 | `historical_fact_error` | TOC lists '1.3 • Angevin Empire, Ireland & John (1154–1215)', contradicting the date range '(1154–1216)' used on pages 2 and 8 (King John died in 1216). | Change '(1154–1215)' to '(1154–1216)' in the page 1 contents box to match pages 2 and 8. |
+| **MED** | 2 | `house_style_or_typo` | 'SELF-TEST CHECK: MATCH DATES TO EVENTS ACROSS C790–C1500' leaks all answers because every date (793, 878, 1016, 1066, 1204, 1453) is already printed directly beside its matching event in chronological order. | Scramble the events column (with matching letter/number boxes) or blank out the dates/events so pupils can actually complete the pre-unit diagnostic. |
+| **MED** | 5 | `image_crop_or_mismatch` | A murky, unlabelled greyscale landscape/field photograph sits beside Source D ('Treaty of Alfred and Guthrum (c886)'), visually mismatching a written legal treaty and lacking any caption or provenance. | Remove the irrelevant unlabelled photo (matching the text-only source box layout on page 7) or replace it with a captioned image of the manuscript or a Danelaw boundary map. |
+| **MED** | 6 | `house_style_or_typo` | US spelling 'toward' appears in Narrative Question Q3: 'How did 1066 turn England away from Scandinavia toward Normandy?' | Change 'toward' to UK spelling 'towards'. |
+| **MED** | 9 | `image_crop_or_mismatch` | The Source B coin photograph contains an uncropped museum greyscale calibration bar on the left edge and a metric ruler ('0 cm 1 2 3 4') along the bottom. | Crop out the museum scale bar and ruler from the coin image before print. |
+| **MED** | 15 | `layout_overflow` | The bottom ~45% of the page is an unintended empty white void while all 16 Rapid Recall Questions—including extended 'Why' and 'How' prompts—are compressed into the top half with cramped write-in spaces. | Redistribute the 16 questions evenly down the full page height to eliminate the bottom void and give pupils 2–3 full ruled lines per answer. |
+| **MED** | 16 | `exam_spec_or_mark_math_error` | The 'Exam Paper Quick-Guide' lists Q4 as '16 + 4 SPaG • 20 mins', contradicting p. 13 ('16m + 4 SPaG • 25 mins'), and the combined guide timings (20 + 10 + 20 = 50 mins) fall 10 minutes short of the 60-minute allocation for AQA Paper 2 Section A. | Update the Q4 timing on p. 16 to '25 mins' (or '30 mins') so it matches p. 13 and aligns with the 60-minute Section A exam allocation. |
+| **LOW** | 5 | `exam_spec_or_mark_math_error` | AQA Paper 2A Q1 Source Utility stem refers to 'Source D' (and 'Source C' on page 7), whereas AQA 8145/2A Q1 always uses 'Source A' for its single standalone source. | Relabel standalone Q1 practice sources on pages 5 and 7 as 'Source A' (or note explicitly if cross-referencing a textbook source letter) to mirror AQA 8145/2A exam wording. |
+| **LOW** | 7 | `house_style_or_typo` | Source C has doubled quotation marks at both ends: '“"Born in England... side by side."”'. | Remove the redundant inner straight quotation marks so Source C uses a single pair of quotation marks. |
+| **LOW** | 15 | `house_style_or_typo` | Question 2 uses the US spelling 'toward' ('What pull factors drew Norse settlers specifically toward eastern England?'). | Change 'toward' to UK English 'towards'. |
+| **LOW** | 16 | `historical_fact_error` | In 'Six Anchor Dates to Know Cold', the 1016 entry states '1016 Cnut & Emma forge North Sea realm', conflating Cnut's 1016 accession with his 1017 marriage to Emma of Normandy and later acquisition of Denmark (1018–19) and Norway (1028). | Revise the 1016 entry to '1016 Cnut wins the English throne (marries Emma 1017)'. |

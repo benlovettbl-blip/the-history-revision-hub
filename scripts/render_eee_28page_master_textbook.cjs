@@ -210,9 +210,9 @@ const MILESTONE_SPINE = [
     ref: '6.3',
   },
   {
-    date: 'Nov 1583',
-    title: 'The Throckmorton Plot Exposed & The Bond of Association Formed',
-    desc: 'Francis Throckmorton confesses under torture on the rack to a French Catholic invasion plan backed by Spanish money; Council leaders establish the lethal Bond of Association.',
+    date: 'Nov 1583–Oct 1584',
+    title: 'The Throckmorton Plot Exposed (1583) & Bond of Association (1584)',
+    desc: 'Francis Throckmorton confesses under torture on the rack to a French Catholic invasion plan backed by Spanish money (Nov 1583); after William of Orange’s murder, Council leaders pass the Bond of Association (Oct 1584).',
     ref: '5.3',
   },
   {

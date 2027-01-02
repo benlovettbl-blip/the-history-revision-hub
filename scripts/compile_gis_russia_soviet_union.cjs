@@ -164,6 +164,14 @@ function renderAtlasShell({ filename, title, subtitle, eraBadge, proj, regions, 
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}">
   <defs>
     <clipPath id="map-viewport"><rect x="14" y="${TOP}" width="${W - 28}" height="${BOT - TOP}" rx="8" /></clipPath>
+    <pattern id="hatch-brest" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="10" height="10" fill="#fde68a" />
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#78350f" stroke-width="2.4" />
+    </pattern>
+    <pattern id="dots-red" width="10" height="10" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#fca5a5" />
+      <circle cx="5" cy="5" r="1.4" fill="#7f1d1d" fill-opacity="0.45" />
+    </pattern>
     <style>svg g { opacity: 1 !important; }</style>
     ${defsMarkers}
   </defs>
@@ -242,20 +250,22 @@ async function main() {
     eraBadge: 'KT2 • CIVIL WAR 1918–22',
     proj: projKT2,
     regions: [
-      { names: ['Russia'], fill: '#fee2e2', stroke: '#991b1b' },
-      { names: ['Ukraine', 'Belarus', 'Estonia', 'Latvia', 'Lithuania', 'Finland', 'Poland'], fill: '#fde68a', opacity: 0.88, stroke: '#b45309', dash: '4,2' },
-      { names: ['Kazakhstan', 'Georgia', 'Azerbaijan', 'Armenia'], fill: '#fef9c3', opacity: 0.72, stroke: '#64748b' },
+      { names: ['Russia'], fill: 'url(#dots-red)', opacity: 0.92, stroke: '#7f1d1d', strokeWidth: 1.8 },
+      { names: ['Ukraine', 'Belarus', 'Estonia', 'Latvia', 'Lithuania', 'Finland', 'Poland'], fill: 'url(#hatch-brest)', opacity: 0.94, stroke: '#78350f', strokeWidth: 1.6, dash: '5,2' },
+      { names: ['Kazakhstan', 'Georgia', 'Azerbaijan', 'Armenia'], fill: '#f1f5f9', opacity: 0.85, stroke: '#64748b' },
     ],
     routes: [
-      { coords: [[37.6, 55.75], [44.0, 56.3], [49.1, 55.8], [60.6, 56.8], [73.4, 55.0]], color: '#0f766e', width: 2.8, dash: '5,3' },
+      { coords: [[37.6, 55.75], [44.0, 56.3], [49.1, 55.8], [60.6, 56.8], [73.4, 55.0]], color: '#0f172a', width: 3.6, dash: '7,4' },
+      { coords: [[29.8, 59.9], [37.6, 55.75], [44.5, 48.7]], color: '#0f172a', width: 3.2, dash: '7,4' },
     ],
     arrows: [
-      { from: [26.5, 59.3], to: [29.8, 59.8], color: '#1d4ed8', bend: -14 },
-      { from: [40.2, 47.2], to: [43.5, 49.0], color: '#1e40af', bend: -16 },
-      { from: [60.6, 56.8], to: [49.1, 55.8], color: '#1e3a8a', bend: 18 },
-      { from: [40.5, 64.5], to: [41.5, 61.8], color: '#4338ca', bend: 14 },
+      { from: [26.5, 59.3], to: [29.8, 59.8], color: '#1d4ed8', width: 3.8, bend: -14 },
+      { from: [40.2, 47.2], to: [43.5, 49.0], color: '#1e40af', width: 3.8, bend: -16 },
+      { from: [60.6, 56.8], to: [49.1, 55.8], color: '#1e3a8a', width: 3.8, bend: 18 },
+      { from: [40.5, 64.5], to: [41.5, 61.8], color: '#4338ca', width: 3.8, bend: 14 },
     ],
     pins: [
+      { lon: 29.76, lat: 60.01, label: 'Kronstadt (Mar 1921)', sub: 'Sailors revolt → triggers NEP', color: '#991b1b', anchor: 'end', dx: -16, dy: -22 },
       { lon: 23.68, lat: 52.1, label: 'Brest-Litovsk (Mar 1918)', sub: '34% pop & 54% industry lost', color: '#b45309', anchor: 'end', dx: -12, dy: 4 },
       { lon: 37.62, lat: 55.75, label: 'Moscow (Red Capital)', sub: 'Central rail hub & factories', color: '#b91c1c', star: true, dx: -14, dy: -20, anchor: 'end' },
       { lon: 44.51, lat: 48.71, label: 'Tsaritsyn / South Front', sub: 'Denikin White advance repelled', color: '#1d4ed8', dx: 12, dy: 6 },
@@ -264,8 +274,8 @@ async function main() {
       { lon: 41.45, lat: 52.72, label: 'Tambov Province', sub: 'Peasant uprising vs grain squads', color: '#991b1b', dx: 14, dy: -6 },
     ],
     legend: [
-      { color: '#fee2e2', label: 'Red RSFSR Heartland & Railways' },
-      { color: '#fde68a', label: 'Lost Under Brest-Litovsk (1918)' },
+      { color: 'url(#dots-red)', label: 'Red RSFSR Heartland & Railways' },
+      { color: 'url(#hatch-brest)', label: 'Lost Under Brest-Litovsk (1918)' },
       { color: '#1d4ed8', label: 'White & Foreign Offensives' },
     ],
   });

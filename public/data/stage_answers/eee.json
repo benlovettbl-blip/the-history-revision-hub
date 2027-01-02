@@ -475,7 +475,7 @@
     "lesson_1_3": [
       {
         "stage": 1,
-        "prose_hash": "89a8c6fd73",
+        "prose_hash": "d746a1da8c",
         "question_hash": "2ca8c234ec",
         "passage": [
           {
@@ -515,8 +515,8 @@
             "stem": "Outside London and university towns, the wider English ____________ gave little backing to radical ____________ reform."
           }
         ],
-        "watch_out": "Puritans pushed for stricter reform inside the Church, forcing Elizabeth to remove her chapel crucifix while keeping traditional parish ceremonies.",
-        "prose_fp": "f0854bbb"
+        "watch_out": "Puritans pushed for stricter reform inside the Church, pressuring Elizabeth to back down on parish crucifixes while she kept one in her own Royal Chapel and enforced vestments.",
+        "prose_fp": "6aa5846c"
       },
       {
         "stage": 2,

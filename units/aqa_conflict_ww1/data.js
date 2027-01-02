@@ -4468,7 +4468,7 @@ export default {
             "spag_marks": 0,
             "time_minutes": 5,
             "provenance_pill": "★ High-Yield Forecast",
-            "question": "Source B suggests that European leaders saw the Balkans as a dangerous threat to peace in 1912. How do you know? Explain your answer using Source B and your contextual knowledge. [4 marks]",
+            "question": "Source D suggests that European leaders saw the Balkans as a dangerous threat to peace in 1912. How do you know? Explain your answer using Source D and your contextual knowledge. [4 marks]",
             "source_stimuli": [
               {
                 "label": "Source B",
@@ -13710,7 +13710,7 @@ export default {
             "spag_marks": 0,
             "time_minutes": 5,
             "provenance_pill": "★ High-Yield Forecast",
-            "question": "Source C shows that entering the war in April 1917 was a major national moment for the USA. How do you know? Explain your answer using Source C and your contextual knowledge. [4 marks]",
+            "question": "Source D shows that entering the war in April 1917 was a major national moment for the USA. How do you know? Explain your answer using Source D and your contextual knowledge. [4 marks]",
             "source_stimuli": [
               {
                 "label": "Source C",

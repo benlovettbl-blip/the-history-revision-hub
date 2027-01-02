@@ -55,6 +55,26 @@ function cleanQuestionStem(q) {
     .trim();
 }
 
+function formatQ1abStem(raw) {
+  const s = String(raw || '').trim();
+  const split = s.match(/^(?:1\(a\)\.?\s*)?(.+?)\s*\[2\s*marks?\]\s*1\(b\)\.?\s*(.+?)(?:\s*\[\d+\s*marks?\])?$/i);
+  if (split) {
+    const a = split[1].trim();
+    let b = split[2].trim();
+    if (b.toLowerCase() === a.toLowerCase()) {
+      b = b.replace(/^Describe one feature of\s+/i, 'Describe a second feature of ');
+    }
+    return `1(a) ${a} [2 marks] 1(b) ${b} [2 marks]`;
+  }
+  const legacyTwo = s.match(/^(?:1\(a\)\/\(b\)\.?\s*)?Describe two\s+(.+?)(?:\s*\[\d+\s*marks?\])?\.?$/i);
+  if (legacyTwo) {
+    const topic = legacyTwo[1].replace(/\.$/, '').trim();
+    return `1(a) Describe one feature of ${topic}. [2 marks] 1(b) Describe a second feature of ${topic}. [2 marks]`;
+  }
+  const clean = cleanQuestionStem(s.replace(/^1\(a\)\/\(b\)\.?\s*/i, ''));
+  return `1(a) & 1(b) ${clean} [2 × 2 marks]`;
+}
+
 function formatMarksNowrap(text) {
   return String(text || '').replace(/\[(\d+\s*marks?)\]/gi, '<span style="white-space: nowrap;">[$1]</span>');
 }
@@ -117,7 +137,7 @@ function buildLessonConfig(lesson, globalIdx, idxInKt, ktNum) {
     })),
     vocabBank: getShuffledVocab10(lesson),
     q1: {
-      question: `${cleanQuestionStem(q4a ? q4a.question : '')} [4 marks]`,
+      question: formatQ1abStem(q4a ? q4a.question : ''),
       wagoll: q4a ? q4a.model || '' : '',
       options: (q4a && q4a.model_tiers && q4a.model_tiers.tier_4m && q4a.model_tiers.tier_4m.options) || [],
     },
@@ -125,9 +145,9 @@ function buildLessonConfig(lesson, globalIdx, idxInKt, ktNum) {
       ? {
           type: 'evaluative_16',
           marks: 16,
-          extType: 'Q4c',
+          extType: 'Q3',
           extLabel: 'Q3 Essay',
-          tariff: 'Question 3 &bull; How Far Do You Agree? (25 mins &bull; 0 SPaG)',
+          tariff: 'Question 3 &bull; How Far Do You Agree? (24 mins &bull; 0 SPaG)',
           stem: `${cleanQuestionStem(chosenExt.question)} [16 marks]`,
           stimulus: chosenExt.stimulus || chosenExt.bullet_points || [],
           wagoll: chosenExt.model || '',
@@ -135,7 +155,7 @@ function buildLessonConfig(lesson, globalIdx, idxInKt, ktNum) {
       : {
           type: 'explain_12',
           marks: 12,
-          extType: 'Q4b',
+          extType: 'Q2',
           extLabel: 'Q2 Why',
           tariff: 'Question 2 &bull; Explain Why (18 mins &bull; 0 SPaG)',
           stem: `${cleanQuestionStem(chosenExt.question)} [12 marks]`,
@@ -340,7 +360,7 @@ const KT_METADATA = {
       caption: 'Château Gaillard above the River Seine (built 1196–98): Key fortress of Normandy',
       repo: 'Les Andelys / CC BY-SA 4.0',
       blurb1:
-        'Called out by Pope Gregory VIII after Sultan Saladin’s victory at Hattin in 1187, Richard the Lionheart raised the Saladin Tithe and led knights, Welsh bowmen, sappers, and Templars eastward—capturing Acre and defeating Saladin at Arsuf yet halting short of Jerusalem.',
+        'Called out by Pope Gregory VIII after Sultan Saladin’s victory at Hattin in 1187, Henry II introduced the Saladin Tithe in 1188 before Richard the Lionheart led knights, Welsh bowmen, sappers, and Templars eastward—capturing Acre and defeating Saladin at Arsuf yet halting short of Jerusalem.',
       blurb2:
         'On the homeward voyage Duke Leopold V seized Richard near Vienna, costing England a crushing 150,000-mark ransom. Freed in 1194, Richard engineered Château Gaillard in two years to shield Normandy—yet by March 1204 King John lost the castle, the duchy, and Anjou.',
       keyQuestion:
@@ -812,16 +832,16 @@ function renderB2FrontCover(booklet, totalPages = 16) {
         </div>
         <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 5px; padding: 4px; background: #f8fafc;">
           <div style="border: 1px solid #cbd5e1; border-top: 2.5px solid #0284c7; background: #ffffff; padding: 3px 6px; border-radius: 2.5px;">
-            <div style="font-family: 'Inter', sans-serif; font-size: 7.6pt; font-weight: 900; color: #0369a1;">Q4(a) &bull; 4m (6 mins)</div>
-            <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; color: #0f172a; line-height: 1.18;">Describe two distinct features with exact B2 detail (2 &times; 2m).</div>
+            <div style="font-family: 'Inter', sans-serif; font-size: 7.6pt; font-weight: 900; color: #0369a1;">Q1(a)/(b) &bull; 4m (5 mins)</div>
+            <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; color: #0f172a; line-height: 1.18;">Two separate 2-mark features (1a &amp; 1b) with exact B2 detail (2 &times; 2m).</div>
           </div>
           <div style="border: 1px solid #cbd5e1; border-top: 2.5px solid #0f766e; background: #ffffff; padding: 3px 6px; border-radius: 2.5px;">
-            <div style="font-family: 'Inter', sans-serif; font-size: 7.6pt; font-weight: 900; color: #0f766e;">Q4(b) &bull; 12m (19 mins)</div>
+            <div style="font-family: 'Inter', sans-serif; font-size: 7.6pt; font-weight: 900; color: #0f766e;">Q2 &bull; 12m (18 mins)</div>
             <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; color: #0f172a; line-height: 1.18;">3 PEEL paragraphs (2 stimulus + 1 own knowledge; max 8/12 without).</div>
           </div>
           <div style="border: 1px solid #cbd5e1; border-top: 2.5px solid #b91c1c; background: #ffffff; padding: 3px 6px; border-radius: 2.5px;">
-            <div style="font-family: 'Inter', sans-serif; font-size: 7.6pt; font-weight: 900; color: #b91c1c;">Q4(c) &bull; 16m (30 mins)</div>
-            <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; color: #0f172a; line-height: 1.18;">Choose (c)(i) or (c)(ii): weigh FOR &amp; AGAINST + verdict (0 SPaG).</div>
+            <div style="font-family: 'Inter', sans-serif; font-size: 7.6pt; font-weight: 900; color: #b91c1c;">Q3(i)/(ii) &bull; 16m (24 mins)</div>
+            <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; color: #0f172a; line-height: 1.18;">Choose Q3(i) or Q3(ii): weigh FOR &amp; AGAINST + verdict (0 SPaG).</div>
           </div>
         </div>
       </div>
@@ -917,7 +937,7 @@ function renderLessonSpread(cfg, leftPageNum, rightPageNum, booklet, totalPages 
           </div>
           <div style="padding: 2px 5px; border-right: 1px solid #000000; font-family: 'Inter', sans-serif; font-size: 6.1pt; line-height: 1.15;">
             <strong style="display: block; text-transform: uppercase;">2. Counter-Factors</strong>
-            <span>Weigh two rival factors + own knowledge beyond bullets (cap 11/16 if &lt;3 aspects)</span>
+            <span>Weigh two rival factors + own knowledge beyond bullets (cap 12/16 if &lt;3 aspects)</span>
           </div>
           <div style="padding: 2px 5px; font-family: 'Inter', sans-serif; font-size: 6.1pt; line-height: 1.15;">
             <strong style="display: block; text-transform: uppercase;">3. Criteria Verdict</strong>
@@ -955,7 +975,7 @@ function renderLessonSpread(cfg, leftPageNum, rightPageNum, booklet, totalPages 
       : '';
 
   const totalRectoMarks = 4 + rx.marks;
-  const totalRectoMins = rx.marks === 16 ? 30 : 24;
+  const totalRectoMins = rx.marks === 16 ? 29 : 23;
 
   return `
   <div class="page page-container verso-page interior-monochrome" id="page-${leftPageNum}">
@@ -1239,7 +1259,7 @@ function renderWorkoutSpread(booklet, totalPages = 16) {
     <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%;">
       <div style="border-bottom: 2px solid #000000; padding-bottom: 2.5px; margin-bottom: 4px; flex-shrink: 0;">
         <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5px;">
-          <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; text-transform: uppercase; background: #000000; color: #ffffff; padding: 1px 6px; border-radius: 2px;">Key Topic ${booklet.keyTopicNum} Exam Workout &bull; Q4(a) Two-Features Practice</span>
+          <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; text-transform: uppercase; background: #000000; color: #ffffff; padding: 1px 6px; border-radius: 2px;">Key Topic ${booklet.keyTopicNum} Exam Workout &bull; Q1(a)/(b) Features Practice</span>
           <span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 800; text-transform: uppercase;">8 Marks Total &bull; 10 Minutes</span>
         </div>
         <h2 style="font-family: 'Playfair Display', Georgia, serif; font-size: 10.2pt; color: #000000; margin: 0; font-weight: 900; line-height: 1.15;">${esc(wk.titleRight)}</h2>
@@ -1250,7 +1270,7 @@ function renderWorkoutSpread(booklet, totalPages = 16) {
             (dr, idx) => `
         <div style="flex: 1; min-height: 0; border-top: 1.4px solid #000000; padding: 4px 2px 0 2px; display: flex; flex-direction: column; background: #ffffff;">
           <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2px; gap: 8px; flex-shrink: 0;">
-            <strong style="font-family: 'Inter', sans-serif; font-size: 7.4pt; font-weight: 900; text-transform: uppercase;">Q4(a) Two-Features Drill ${idx + 1} (5 mins)</strong>
+            <strong style="font-family: 'Inter', sans-serif; font-size: 7.4pt; font-weight: 900; text-transform: uppercase;">Q1(a)/(b) Features Drill ${idx + 1} (5 mins)</strong>
             <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; border: 1.3px solid #000000; padding: 1px 6px; border-radius: 2px; background: #f4f4f5; white-space: nowrap;">Mark: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; / 4</span>
           </div>
           <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 8.9pt; font-weight: 800; color: #000000; line-height: 1.2; margin-bottom: 2px; flex-shrink: 0;">${formatMarksNowrap(esc(dr.question))}</div>
@@ -1285,15 +1305,15 @@ function renderColdMiniMockSpread(booklet, leftPageNum = 14, rightPageNum = 15, 
       <div style="border: 1.8px solid #000000; border-radius: 3px; padding: 4px 8px; margin-bottom: 5px; background: #f4f4f5; flex-shrink: 0;">
         <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1.2px solid #000000; padding-bottom: 2px; margin-bottom: 2px;">
           <span style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 900; text-transform: uppercase; background: #000000; color: #ffffff; padding: 1px 7px; border-radius: 2px;">End-of-Topic Mini-Mock &bull; Closed Book</span>
-          <span style="font-family: 'Inter', sans-serif; font-size: 7.3pt; font-weight: 900; text-transform: uppercase;">24 Minutes &bull; Total Score (pp. ${leftPageNum}&ndash;${rightPageNum}): &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; / 16</span>
+          <span style="font-family: 'Inter', sans-serif; font-size: 7.3pt; font-weight: 900; text-transform: uppercase;">23 Minutes &bull; Total Score (pp. ${leftPageNum}&ndash;${rightPageNum}): &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; / 16</span>
         </div>
         <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 8px;">
           <span style="font-family: 'Playfair Display', Georgia, serif; font-size: 9.4pt; font-weight: 900;">${esc(mm.title)}</span>
-          <span style="font-family: 'Inter', sans-serif; font-size: 6.4pt; font-weight: 700; white-space: nowrap;">Answer BOTH 4(a) (p. ${leftPageNum}) and 4(b) (p. ${rightPageNum}) without notes.</span>
+          <span style="font-family: 'Inter', sans-serif; font-size: 6.4pt; font-weight: 700; white-space: nowrap;">Answer BOTH Q1(a)/(b) (p. ${leftPageNum}) and Q2 (p. ${rightPageNum}) without notes.</span>
         </div>
       </div>
       <div style="margin-bottom: 4px; flex-shrink: 0;">
-        <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 9.2pt; font-weight: 900; color: #000000; line-height: 1.2;"><strong>4(a)</strong> &nbsp;${formatMarksNowrap(esc(mm.q4a.stem))}</div>
+        <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 9.2pt; font-weight: 900; color: #000000; line-height: 1.2;"><strong>1(a)/(b)</strong> &nbsp;${formatMarksNowrap(esc(mm.q4a.stem))}</div>
       </div>
       <div style="display: flex; flex-direction: column; flex: 1; min-height: 0; gap: 6px; margin-bottom: 3px;">
         <div style="flex: 1; min-height: 0; border-top: 1.4px solid #000000; padding: 4px 2px 0 2px; display: flex; flex-direction: column; background: #ffffff;">
@@ -1322,7 +1342,7 @@ function renderColdMiniMockSpread(booklet, leftPageNum = 14, rightPageNum = 15, 
           <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; text-transform: uppercase;">${mm.q4b.tariff} &bull; Unscaffolded Exam Practice (18 mins)</span>
           <span style="font-family: 'Inter', sans-serif; font-size: 7.3pt; font-weight: 900; border: 1.3px solid #000000; padding: 1px 7px; border-radius: 2px; background: #f4f4f5; white-space: nowrap;">Mark: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; / 12</span>
         </div>
-        <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 9.0pt; font-weight: 900; color: #000000; line-height: 1.2;"><strong>4(b)</strong> &nbsp;${formatMarksNowrap(esc(mm.q4b.stem))}</div>
+        <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 9.0pt; font-weight: 900; color: #000000; line-height: 1.2;"><strong>2</strong> &nbsp;${formatMarksNowrap(esc(mm.q4b.stem))}</div>
         ${stimulusBoxHtml}
       </div>
       <div data-auto-lines data-line-height="8.5" style="flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: flex-start; margin: 1px 0 4px 0;"></div>
@@ -1478,6 +1498,10 @@ const WORKBOOK_CSS = `<style>
   .interior-monochrome [style*="background: #000000"],
   .interior-monochrome [style*="background: #000000"] * {
     color: #ffffff !important;
+  }
+  .interior-monochrome [style*="background: #ffffff"],
+  .interior-monochrome [style*="background: #ffffff"] * {
+    color: #000000 !important;
   }
   ${getGcseBackCoverCss()}
 </style>`;

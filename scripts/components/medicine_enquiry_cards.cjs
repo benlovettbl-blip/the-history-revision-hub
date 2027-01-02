@@ -107,7 +107,7 @@ const MEDICINE_ENQUIRY_CARDS = {
       question: 'Why did the Great Plague reveal the severe limits of Renaissance progress?',
       b1: '<strong>Urban Catastrophe:</strong> Struck London in summer 1665, killing over 100,000 people (nearly 20% of the city’s population) within seven months.',
       b2: '<strong>Persistent Superstitions:</strong> Quack doctors sold useless plague waters; people smoked tobacco to ward off miasma and bled patients, continuing medieval treatments.',
-      b3: '<strong>Stricter Civic Quarantine:</strong> Mayoral watchmen locked infected houses for 28 days with red crosses ("Lord Have Mercy Upon Us"); mass burial pits outside city walls.',
+      b3: '<strong>Stricter Civic Quarantine:</strong> Mayoral watchmen locked infected houses for 40 days with red crosses ("Lord Have Mercy Upon Us"); mass burial pits outside city walls.',
     },
     {
       num: '06',

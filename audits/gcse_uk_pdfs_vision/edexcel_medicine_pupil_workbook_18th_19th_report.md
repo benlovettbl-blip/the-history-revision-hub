@@ -1,0 +1,30 @@
+# UK GCSE Print Vision Proofread — Edexcel Medicine in Britain — 18th & 19th Century Pupil Workbook
+
+- **Slug:** `edexcel_medicine_pupil_workbook_18th_19th`
+- **Board / Option:** Edexcel GCSE 1HI0/11
+- **Kind:** `workbook`
+- **Wave:** `edexcel-wb1`
+- **Pages Audited:** 20 pp.
+- **Totals:** **1 HIGH** · **3 MED** · **9 LOW** (13 total)
+- **Tokens:** In `19,767` · Out `1,972` · Thoughts `14,160`
+
+## Summary
+High-quality, well-formatted workbook slice with accurate Edexcel 1HI0/11 exam tariffs, marred by one major historical anachronism in the Page 1 overview and minor pagination/spacing typos on Pages 3, 6, and 8. Overall clean print layout and accurate Edexcel 1HI0/11 exam tariffs across pages 17–20, with one historical factual slip on page 20 and two minor copy/header defects on pages 18 and 19. Overall print layout and Edexcel 1HI0/11 exam tariffs are clean and accurate, with two medium historical inaccuracies and recurring verso/recto mislabelling of 'Bridge From Left Page' prompts.
+
+## Findings (13)
+
+| Sev | Page | Category | Finding | Suggested Fix |
+| :--- | :--- | :--- | :--- | :--- |
+| **HIGH** | 1 | `historical_fact_error` | Thematic Period Overview states that 'Louis Pasteur’s Germ Theory (1861) and Robert Koch’s bacteriology finally shattered miasma, empowering Florence Nightingale’s nursing reforms, Simpson’s chloroform, Lister’s antiseptics, and the compulsory 1875 Public Health Act.' This is anachronistic: Simpson introduced chloroform in 1847 and Nightingale's Scutari reforms (1854–59) and Nurse Training School (1860) preceded Germ Theory (and Nightingale relied on miasma theory), while the 1875 Public Health Act preceded Koch's key bacteriology breakthroughs (1876–83). | Rewrite the sentence to preserve accurate chronology, e.g. noting that Simpson's chloroform (1847) and Nightingale's nursing reforms (1854–60) began before Pasteur's Germ Theory (1861) and Koch's bacteriology shattered miasma and underpinned Lister's antiseptics and later public health/surgical advances. |
+| **MED** | 10 | `historical_fact_error` | Narrative Question Q1 pairs the date range 'c1700–1850' with 'Why were early Victorian hospital wards notorious death traps?'; Queen Victoria's reign began in 1837, so most of this span is Georgian rather than early Victorian. | Reword the question to 'Why were 18th- and early 19th-century hospital wards notorious death traps?' or narrow the date range to 'c1837–1850'. |
+| **MED** | 13 | `historical_fact_error` | Key Specification Terms lists 'carbolic acid spray (1865)'; Lister first used carbolic acid-soaked dressings in 1865, whereas he introduced the carbolic acid spray in 1871 (contradicting Page 14, which accurately cites 'use of carbolic acid (1865)'). | Change 'carbolic acid spray (1865)' to 'carbolic acid (1865)' or 'carbolic acid spray (1871)'. |
+| **MED** | 20 | `historical_fact_error` | In 'KEY TOPIC 3 • SIX ANCHOR DATES TO KNOW COLD', the 1865 entry states 'Joseph Lister pioneers carbolic spray'; in 1865 Lister first used carbolic acid-soaked dressings on a compound fracture, whereas the carbolic spray was not introduced until 1871. | Change the 1865 anchor text to 'Joseph Lister pioneers carbolic acid antiseptics' (or 'carbolic acid in surgery'). |
+| **LOW** | 3 | `house_style_or_typo` | Missing space after the comma in the bottom-right footer prompt: 'Add key dates,individuals & factors after each lesson ▸'. | Insert a space after the comma so it reads 'Add key dates, individuals & factors after each lesson ▸'. |
+| **LOW** | 6 | `house_style_or_typo` | Even-numbered (left-hand) page carries the prompt 'Bridge From Left Page: Pair a specific fact from Page 4...', even though Page 6 is itself a left-hand page and Page 4 is on the previous spread. | Change the label to 'Bridge From Notes:' or 'Bridge From Page 4:'. |
+| **LOW** | 8 | `house_style_or_typo` | Even-numbered (left-hand) page carries the prompt 'Bridge From Left Page: Select 3 specific dates, individuals, or medical breakthroughs from Page 7.', even though Page 7 is on the reverse (previous right-hand) page rather than the facing left page. | Change the label to 'Bridge From Page 7:' or 'Bridge From Lesson Notes:'. |
+| **LOW** | 9 | `house_style_or_typo` | Under Question 3, 'Bridge From Left Page: Pair a specific fact from Page 7...' is spatially incorrect because Page 9 is a recto (right-hand) page whose facing left page is Page 8, not Page 7. | Change the template label from 'Bridge From Left Page:' to 'Bridge From Notes:'. |
+| **LOW** | 12 | `house_style_or_typo` | Under Question 3, 'Bridge From Left Page: Pair a specific fact from Page 10...' is spatially incorrect because Page 12 is itself a verso (left-hand) page and Page 10 is two pages earlier. | Change the template label from 'Bridge From Left Page:' to 'Bridge From Notes:'. |
+| **LOW** | 14 | `house_style_or_typo` | Under Question 4, 'Bridge From Left Page: Select 3 specific dates, individuals, or medical breakthroughs from Page 13.' is spatially incorrect because Page 14 is a verso (left-hand) page and Page 13 is on its reverse side. | Change the template label from 'Bridge From Left Page:' to 'Bridge From Notes:'. |
+| **LOW** | 15 | `house_style_or_typo` | Under Question 3, 'Bridge From Left Page: Pair a specific fact from Page 13...' is spatially incorrect because Page 15 is a recto (right-hand) page whose facing left page is Page 14, not Page 13. | Change the template label from 'Bridge From Left Page:' to 'Bridge From Notes:'. |
+| **LOW** | 18 | `house_style_or_typo` | Question 3 prompt scaffold reads 'Bridge From Left Page: Pair a specific fact from Page 16...', but Page 18 is itself a left-hand (verso) page and is not opposite Page 16. | Reword the label to 'Bridge From Page 16:' (or 'Bridge From Knowledge Page:') to avoid a misleading spatial reference. |
+| **LOW** | 19 | `house_style_or_typo` | Top-right header reads 'FACTORS • TURN POINTS • ESSAY PLANS', which is a typo for 'TURNING POINTS'. | Correct 'TURN POINTS' to 'TURNING POINTS'. |

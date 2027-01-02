@@ -254,10 +254,10 @@ const KT_METADATA = {
       mime: 'image/jpeg',
       cmeHeroHeightMm: 60,
       alt: 'Cerro Rico silver mountain towering above Potosí in Upper Peru',
-      photographer: 'Historical Print / Archival View',
-      date: '1545',
-      repository: 'Wikimedia Commons (PD)',
-      title: 'Cerro Rico Silver Mountain at Potosí (1545)',
+      photographer: 'Modern View of Cerro Rico & Potosí',
+      date: 'Bolivia (1545 Silver Site)',
+      repository: 'Wikimedia Commons (CC/PD)',
+      title: 'Cerro Rico Silver Mountain at Potosí (Discovered 1545)',
       caption: 'Located in Upper Peru (modern Bolivia), Cerro Rico fuelled global silver trade at immense cost to Andean mit’a miners.',
       clues: [
         'High-altitude mining city above 4,000 metres in Bolivia',
@@ -275,7 +275,7 @@ const KT_METADATA = {
       leftBoxes: [
         { boxNum: 1, date: '1527–32', title: 'Inca Civil War', kt: 'KT3.1', leftCue: 'Smallpox hits', rightCue: 'Split empire', teacherLeft: 'Huayna Capac died of smallpox before Pizarro arrived.', teacherRight: 'Atahuallpa vs Huascar shattered Andean unity.' },
         { boxNum: 2, date: 'Nov 1532', title: 'Battle of Cajamarca', kt: 'KT3.2', leftCue: '168 Spaniards', rightCue: 'Ransom & death', teacherLeft: 'Ambush in walled plaza killed thousands; seized Atahuallpa.', teacherRight: 'Gold/silver room melted; Atahuallpa still executed (1533).' },
-        { boxNum: 3, date: '1536–37', title: 'Siege of Cuzco', kt: 'KT3.2', leftCue: 'Manco Inca', rightCue: 'Lima 1535', teacherLeft: 'Puppet emperor led ten-month revolt & seized Sacsayhuamán.', teacherRight: 'Almagro relieved Cuzco; Spaniards later fought each other.' },
+        { boxNum: 3, date: '1536–37', title: 'Siege of Cuzco', kt: 'KT3.2', leftCue: 'Manco Inca & Lima (1535)', rightCue: 'Retreat to Vilcabamba', teacherLeft: 'Puppet emperor led ten-month revolt & seized Sacsayhuamán after Pizarro founded Lima (1535).', teacherRight: 'Almagro relieved Cuzco; Manco withdrew to Vilcabamba as Spaniards fought each other.' },
         { boxNum: 4, date: 'Nov 1542', title: 'New Laws Passed', kt: 'KT3.3', leftCue: 'Las Casas 1542', rightCue: 'Revolt in Peru', teacherLeft: 'Former encomendero lobbied Charles I to end cruelty.', teacherRight: 'Gonzalo Pizarro killed Viceroy Núñez Vela (1546); partial repeal.' },
       ],
       rightBoxes: [
@@ -446,7 +446,7 @@ function renderLessonSpread(cfg, leftPageNum, rightPageNum, booklet, totalPages)
       </div>
       <div style="border:1.3px solid #000; border-radius:3px; padding:3.5px 7px; margin-bottom:4px; background:#fff; ${q1Is8 ? 'flex:1; min-height:0; display:flex; flex-direction:column;' : 'flex-shrink:0;'}">
         <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:2px; gap:8px; flex-shrink:0;">
-          <strong style="font-family:Inter,sans-serif; font-size:7.3pt; font-weight:900; text-transform:uppercase;">${q1Is8 ? 'Question 1 &bull; Analytical Narrative (14 mins)' : 'Question 1 &bull; Explain One Consequence (5 mins)'}</strong>
+          <strong style="font-family:Inter,sans-serif; font-size:7.3pt; font-weight:900; text-transform:uppercase;">${q1Is8 ? 'Question 2 &bull; Analytical Narrative (14 mins)' : 'Question 1 &bull; Explain One Consequence (5 mins)'}</strong>
           <span style="font-family:Inter,sans-serif; font-size:7.2pt; font-weight:900; border:1.3px solid #000; padding:1px 6px; border-radius:2px; background:#f4f4f5; white-space:nowrap;">Mark: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; / ${cfg.q1.marks}</span>
         </div>
         <div style="font-family:'Playfair Display',Georgia,serif; font-size:8.8pt; font-weight:800; line-height:1.18; margin-bottom:2px; flex-shrink:0;">${formatMarksNowrap(cfg.q1.question)}</div>

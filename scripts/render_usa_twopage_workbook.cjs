@@ -259,7 +259,7 @@ const USA_SPINE_CANVAS = {
     spineRight: [
       { date: '1965–68', title: 'Vietcong Tunnels &amp; Guerrillas', kt: 'KT 3.3', leftCue: 'Cu Chi Tunnels &amp; Traps', rightCue: 'Ho Chi Minh Supply Trail' },
       { date: '1965–68', title: 'US Search &amp; Destroy &amp; Defoliants', kt: 'KT 3.3', leftCue: 'Zippo Raids &amp; Body Counts', rightCue: 'Napalm &amp; Agent Orange Cost' },
-      { date: 'JAN–MAR 1968', title: '1968 Tet Offensive Shock', kt: 'KT 3.4', leftCue: 'Saigon Embassy Breached', rightCue: 'Cronkite &amp; LBJ Steps Down' },
+      { date: 'JAN–MAR 1968', title: '1968 Tet Offensive Shock', kt: 'KT 3.3', leftCue: 'Saigon Embassy Breached', rightCue: 'Cronkite &amp; LBJ Steps Down' },
       { date: '1969–72', title: 'Nixon &amp; Vietnamisation Policy', kt: 'KT 3.4', leftCue: 'Nixon Doctrine &amp; ARVN Aid', rightCue: 'Troop Cuts &amp; Low Morale' },
     ],
   },
@@ -753,7 +753,7 @@ function renderTimelineSpread(ktId, ktNum, footers, imgMap) {
           ${esc(atlasInfo.caption)}
         </div>
         <div style="text-align: center; background: #ffffff;">
-          <img src="${atlasUri}" alt="${esc(atlasInfo.caption)}" style="max-height: 54mm; max-width: 100%; width: auto; height: auto; object-fit: contain; filter: grayscale(100%) contrast(1.08); display: block; margin: 0 auto;" />
+          <img src="${atlasUri}" alt="${esc(atlasInfo.caption)}" style="max-height: 92mm; width: 100%; height: auto; object-fit: contain; filter: grayscale(100%) contrast(1.08); display: block; margin: 0 auto;" />
         </div>
       </div>`
       : '';

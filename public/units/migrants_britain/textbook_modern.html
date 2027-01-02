@@ -349,7 +349,8 @@
       margin-bottom: 6px;
     }
     .subpage-num {
-      width: 60px;
+      min-width: 76px;
+      width: auto;
       background: var(--acc);
       color: #ffffff;
       border-radius: 6px;
@@ -357,25 +358,29 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 3px 2px;
+      padding: 3px 8px;
       flex-shrink: 0;
     }
-    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.08em; opacity: 0.92; }
+    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.05em; opacity: 0.92; white-space: nowrap; }
     .subpage-num span { font-size: 16.5pt; font-weight: 900; line-height: 1.1; }
     .subpage-tt {
       flex: 1;
+      min-width: 0;
       border-bottom: 3px solid var(--acc);
       padding-bottom: 3px;
     }
     .subpage-kicker {
-      font-size: 7.1pt;
+      font-size: 6.7pt;
       font-weight: 800;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.05em;
       color: var(--acc-dark);
       text-transform: uppercase;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .subpage-tt h2 {
-      font-size: 13.8pt;
+      font-size: 12.8pt;
       font-weight: 900;
       color: var(--navy);
       line-height: 1.18;
@@ -565,7 +570,7 @@
       font-weight: 900;
       letter-spacing: 0.03em;
       color: var(--acc-dark);
-      text-transform: uppercase;
+      text-transform: none;
       line-height: 1.18;
     }
     .flow-lbl {
@@ -727,8 +732,8 @@
       line-height: 1.52;
       color: var(--ink);
       margin-bottom: 5px;
-      text-align: justify;
-      hyphens: auto;
+      text-align: left;
+      hyphens: none;
     }
     .page-lesson-ks2 .block-prose .prose-p { text-align: left; hyphens: none; }
     .block-prose .prose-p:last-child { margin-bottom: 0; break-after: avoid; page-break-after: avoid; }
@@ -886,7 +891,9 @@
       justify-content: flex-start;
       gap: 9px;
     }
-    .quiz-grid.quiz-grid-2col {
+    .quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) .quiz-ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; row-gap: 5px; }
+.quiz-grid.quiz-grid-2col {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
@@ -933,7 +940,7 @@
       white-space: nowrap;
     }
     .quiz-ol {
-      padding-left: 19px;
+      padding-left: 26px;
       font-family: 'Lora', Georgia, serif;
       font-size: 10.2pt;
       line-height: 1.46;
@@ -949,7 +956,7 @@
     <div class="cover-body-wrap" style="flex: 1 1 0%; padding-bottom: 12px;">
       <div class="cover-top-bar">
         <span>HISTORYSTEP · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
-        <span>PURE NARRATIVE CLASSROOM TEXTBOOK · STAGE 1–5 EDITION</span>
+        <span>GCSE CLASSROOM TEXTBOOK</span>
       </div>
 
       
@@ -960,7 +967,7 @@
           <p class="cover-sub" style="margin-top:3px;">1905 Aliens Act, World Wars, Windrush &amp; NHS, Race Relations Acts, 1963 Bristol &amp; Leicester</p>
         </div>
         <div class="cover-meta-pills" style="flex-direction:column; align-items:flex-end; margin-top:0;">
-          <span class="meta-chip">4 Canonical Enquiries</span>
+          <span class="meta-chip">4 Historical Enquiries</span>
           <span class="meta-chip">20 Recall Questions</span>
         </div>
       </div>
@@ -974,7 +981,7 @@
       <div class="cover-synopsis-card" style="">
         <div class="syn-head">
           <span class="syn-kicker">THE BIG STORY · c1900–present</span>
-          <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
+          <span class="syn-tag">Curriculum Overview</span>
         </div>
         <p class="syn-body" style="font-size: 10.78pt;">Examine how two World Wars, decolonisation, statutory border laws, equal-rights legislation, and European free movement transformed modern Britain—through Windrush, the NHS, the 1963 Bristol Bus Boycott, and Asian Leicester.</p>
       </div>
@@ -982,8 +989,8 @@
       
       <div class="cover-dir-wrap">
         <div class="dir-banner">
-          <span>CANONICAL ENQUIRY TABLE OF CONTENTS</span>
-          <span class="dir-sub-note">Two-Page Spreads · Stage 1–5 Narrative Architecture</span>
+          <span>ENQUIRY TABLE OF CONTENTS</span>
+          <span class="dir-sub-note">Two-Page Spreads · 4 Historical Enquiries</span>
         </div>
         <table class="dir-table ">
           <thead>
@@ -1002,7 +1009,7 @@
               <div class="dir-title" style="font-size: 11.51pt;">World Wars, Decolonisation, EU Membership &amp; Immigration Laws</div>
               <div class="dir-eq" style="font-size: 10.13pt;">Why did two World Wars, decolonisation, EU membership, and parliamentary laws transform migration to Britain after 1900?</div>
             </td>
-            <td class="dir-date" style="padding: 9.1px 10px; font-size: 8.6pt;">c1900–present</td>
+            <td class="dir-date" style="padding: 9.1px 10px; font-size: 8.6pt;">1905–Present</td>
             <td class="dir-pg" style="text-align: right; padding: 9.1px 10px; font-size: 9.4pt;">pp. 4–5</td>
           </tr>
 
@@ -1012,7 +1019,7 @@
               <div class="dir-title" style="font-size: 11.51pt;">Experience &amp; Impact — Public Services, Anti-Racism &amp; Race Relations Acts</div>
               <div class="dir-eq" style="font-size: 10.13pt;">How did migrants confront twentieth-century racism to win equal rights laws while transforming Britain’s NHS, politics, and culture?</div>
             </td>
-            <td class="dir-date" style="padding: 9.1px 10px; font-size: 8.6pt;">c1900–present</td>
+            <td class="dir-date" style="padding: 9.1px 10px; font-size: 8.6pt;">1948–Present</td>
             <td class="dir-pg" style="text-align: right; padding: 9.1px 10px; font-size: 9.4pt;">pp. 6–7</td>
           </tr>
 
@@ -1022,7 +1029,7 @@
               <div class="dir-title" style="font-size: 11.51pt;">KT 4.3 Case Study: Bristol in the Mid-Twentieth Century — St Paul’s &amp; the 1963 Bus Boycott</div>
               <div class="dir-eq" style="font-size: 10.13pt;">How did Bristol’s Caribbean community overcome housing discrimination and defeat the 1963 Bristol Omnibus colour bar?</div>
             </td>
-            <td class="dir-date" style="padding: 9.1px 10px; font-size: 8.6pt;">1948–1965</td>
+            <td class="dir-date" style="padding: 9.1px 10px; font-size: 8.6pt;">1948–Present</td>
             <td class="dir-pg" style="text-align: right; padding: 9.1px 10px; font-size: 9.4pt;">pp. 8–9</td>
           </tr>
 
@@ -1032,7 +1039,7 @@
               <div class="dir-title" style="font-size: 11.51pt;">KT 4.3 Case Study: Experience of Asian Migrants in Leicester from 1945</div>
               <div class="dir-eq" style="font-size: 10.13pt;">How did South Asian and Ugandan Asian migrants overcome council hostility and industrial exclusion to transform post-1945 Leicester?</div>
             </td>
-            <td class="dir-date" style="padding: 9.1px 10px; font-size: 8.6pt;">1945–1983</td>
+            <td class="dir-date" style="padding: 9.1px 10px; font-size: 8.6pt;">1945–Present</td>
             <td class="dir-pg" style="text-align: right; padding: 9.1px 10px; font-size: 9.4pt;">pp. 10–11</td>
           </tr>
           </tbody>
@@ -1322,7 +1329,7 @@
           <div class="hdr-kt">MIGRANTS IN BRITAIN · MODERN BRITAIN (c1900–present)</div>
           <h2 class="hdr-h2">World Wars, Decolonisation, EU Membership &amp; Immigration Laws</h2>
         </div>
-        <div class="hdr-dt">c1900–present</div>
+        <div class="hdr-dt">1905–Present</div>
       </div>
 
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
@@ -1415,9 +1422,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">MIGRANTS IN BRITAIN · MODERN BRITAIN (c1900–present)</div>
-          <h2 class="hdr-h2">World Wars, Decolonisation, EU Membership &amp; Immigration Laws — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">World Wars, Decolonisation, EU Membership &amp; Immigration Laws — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1948–1973</div>
+        <div class="hdr-dt" style="background: var(--navy);">1947–Present</div>
       </div>
     </div>
 
@@ -1446,7 +1453,7 @@
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.25pt; line-height: 1.56; margin-bottom: 5.9px;">Rebuilding bombed cities and factories after 1945 left Britain short of over one million workers. Simultaneously, the end of the British Empire, rapid <strong>decolonisation</strong> from 1947 Indian Partition onward, and the development of the <strong>Commonwealth</strong> reshaped global links. Hundreds of thousands of migrants from Ireland, Europe, the British Empire and the Commonwealth arrived, with Irish workers forming the largest group.</p>
+              <p class="prose-p" style="font-size: 12.25pt; line-height: 1.56; margin-bottom: 5.9px;">Rebuilding bombed cities and factories after 1945 left Britain short of over one million workers. Simultaneously, the end of the British Empire, rapid <strong>decolonisation</strong> from 1947 Indian Partition onwards, and the development of the <strong>Commonwealth</strong> reshaped global links. Hundreds of thousands of migrants from Ireland, Europe, the British Empire and the Commonwealth arrived, with Irish workers forming the largest group.</p>
 <p class="prose-p" style="font-size: 12.25pt; line-height: 1.56; margin-bottom: 0px;">On 22 June 1948 <strong>HMT Empire Windrush</strong> docked at Tilbury, symbolising a <strong>Windrush generation</strong> of roughly 500,000 Caribbean citizens by 1971. Caribbean unemployment and Jamaica’s 1951 hurricane met direct NHS and London Transport recruitment. Meanwhile, 1947 Partition and 1960s Mangla Dam displacement drew Punjabi, Gujarati, Mirpuri, and Sylheti workers to Midlands foundries and northern mills.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.25pt;"><strong>4.</strong> Why did decolonisation and labour shortages draw Commonwealth migrants after 1947?</div>
@@ -1485,7 +1492,7 @@
           <div class="hdr-kt">MIGRANTS IN BRITAIN · MODERN BRITAIN (c1900–present)</div>
           <h2 class="hdr-h2">Experience &amp; Impact — Public Services, Anti-Racism &amp; Race Relations Acts</h2>
         </div>
-        <div class="hdr-dt">c1900–present</div>
+        <div class="hdr-dt">1948–Present</div>
       </div>
 
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
@@ -1578,9 +1585,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">MIGRANTS IN BRITAIN · MODERN BRITAIN (c1900–present)</div>
-          <h2 class="hdr-h2">Experience &amp; Impact — Public Services, Anti-Racism &amp; Race Relations Acts — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Experience &amp; Impact — Public Services, Anti-Racism &amp; Race Relations Acts — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1965–1948</div>
+        <div class="hdr-dt" style="background: var(--navy);">1948–Present</div>
       </div>
     </div>
 
@@ -1609,7 +1616,7 @@
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.15pt; line-height: 1.58; margin-bottom: 6.6px;">Migrant activism reshaped British labour and parliamentary <strong>politics</strong>. Earlier strikes in 1965 and 1974 Leicester had lacked white union backing. That changed in August 1976 when Ugandan-Indian worker <strong>Jayaben Desai</strong> led the <strong>Grunwick</strong> walkout in Willesden over low pay and dignity. For two years ‘Strikers in Saris’ drew miners, postmen, and 20,000 unionists onto solidarity pickets.</p>
+              <p class="prose-p" style="font-size: 12.15pt; line-height: 1.58; margin-bottom: 6.6px;">Migrant activism reshaped British labour and parliamentary <strong>politics</strong>. Earlier strikes in 1965 and 1974 Leicester had lacked white union backing. That changed in August 1976 when East African Asian worker <strong>Jayaben Desai</strong> led the <strong>Grunwick</strong> walkout in Willesden over low pay and dignity. For two years ‘Strikers in Saris’ drew miners, postmen, and 20,000 unionists onto solidarity pickets.</p>
 <p class="prose-p" style="font-size: 12.15pt; line-height: 1.58; margin-bottom: 0px;">At Westminster, the 1987 General Election broke decades without minority MPs when <strong>Diane Abbott</strong>, Paul Boateng, Bernie Grant, and Keith Vaz won seats together. By the 2020s over sixty-five MPs came from minority backgrounds. Sadiq Khan won three terms as Mayor of London, and British Asian MP Rishi Sunak served as Prime Minister.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.15pt;"><strong>4.</strong> How did Jayaben Desai’s Grunwick Strike and post-1987 MPs change British politics?</div>
@@ -1648,7 +1655,7 @@
           <div class="hdr-kt">MIGRANTS IN BRITAIN · MODERN BRITAIN (c1900–present)</div>
           <h2 class="hdr-h2">KT 4.3 Case Study: Bristol in the Mid-Twentieth Century — St Paul’s &amp; the 1963 Bus Boycott</h2>
         </div>
-        <div class="hdr-dt">1948–1965</div>
+        <div class="hdr-dt">1948–Present</div>
       </div>
 
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
@@ -1741,16 +1748,16 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">MIGRANTS IN BRITAIN · MODERN BRITAIN (c1900–present)</div>
-          <h2 class="hdr-h2">KT 4.3 Case Study: Bristol in the Mid-Twentieth Century — St Paul’s &amp; the 1963 Bus Boycott — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">KT 4.3 Case Study: Bristol in the Mid-Twentieth Century — St Paul’s &amp; the 1963 Bus Boycott — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1963–1965</div>
+        <div class="hdr-dt" style="background: var(--navy);">1963–Present</div>
       </div>
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns" style="column-gap: 8.15mm; padding-top: 0.6px;">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 11.9px;">
+          <div class="block-section spread-block" style="margin-bottom: 10.7px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
               <span class="block-title" style="font-size: 9.73pt;">WIDC, Paul Stephenson &amp; Guy Bailey’s Test Interview</span>
@@ -1758,13 +1765,13 @@
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.45pt; line-height: 1.6; margin-bottom: 7.2px;">Jamaican Bristolians <strong>Roy Hackett</strong>, Owen Henry, Audley Evans, and Prince Brown formed the West Indian Development Council to fight back. Appointing young youth worker <strong>Paul Stephenson</strong> as spokesman, they adapted Rosa Parks’s Montgomery strategy. In April 1963 Stephenson phoned to book a conductor’s interview for qualified Boys’ Brigade officer <strong>Guy Bailey</strong> without mentioning his race.</p>
-<p class="prose-p" style="font-size: 12.45pt; line-height: 1.6; margin-bottom: 0px;">Seeing Bailey was Black, managers instantly claimed vacancies were full despite newspaper adverts begging for staff. On 29 April Stephenson launched the <strong>Bristol Bus Boycott</strong>. Nearly all Black Bristolians walked to work, and Bristol University students marched to the bus station. MP <strong>Tony Benn</strong>, Harold Wilson, and Trinidad High Commissioner Learie Constantine publicly backed the campaign.</p>
+              <p class="prose-p" style="font-size: 12.45pt; line-height: 1.57; margin-bottom: 6.4px;">Jamaican Bristolians <strong>Roy Hackett</strong>, Owen Henry, Audley Evans, and Prince Brown formed the West Indian Development Council to fight back. Appointing young youth worker <strong>Paul Stephenson</strong> as spokesman, they adapted Rosa Parks’s Montgomery strategy. In April 1963 Stephenson phoned to book a conductor’s interview for qualified Boys’ Brigade officer <strong>Guy Bailey</strong> without mentioning his race.</p>
+<p class="prose-p" style="font-size: 12.45pt; line-height: 1.57; margin-bottom: 0px;">Seeing Bailey was Black, managers instantly claimed vacancies were full despite newspaper adverts begging for staff. On 29 April Stephenson launched the <strong>Bristol Bus Boycott</strong>. Nearly all Black Bristolians walked to work, and Bristol University students marched to the bus station. MP <strong>Tony Benn</strong>, Harold Wilson, and Trinidad High Commissioner Learie Constantine publicly backed the campaign.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.45pt;"><strong>3.</strong> How did Paul Stephenson and Guy Bailey expose the bus colour bar in 1963?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 11.9px;">
+          <div class="block-section spread-block" style="margin-bottom: 10.7px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
               <span class="block-title" style="font-size: 9.73pt;">Victory on 28 August 1963 &amp; Conductor Raghbir Singh</span>
@@ -1772,8 +1779,8 @@
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.45pt; line-height: 1.6; margin-bottom: 7.2px;">Four months of national press shame, lost passenger fares, church letters, and pressure from national TGWU leader Frank Cousins finally broke local resistance. On 27 August 1963 five hundred Bristol busmen voted at Transport House to drop all racial bars. Next afternoon—<strong>28 August 1963</strong>, the exact day of Martin Luther King Jr’s Washington speech—Ian Patey declared the colour bar dead.</p>
-<p class="prose-p" style="font-size: 12.45pt; line-height: 1.6; margin-bottom: 0px;">Two weeks later, on 17 September 1963, Punjabi-born Sikh university graduate <strong>Raghbir Singh</strong> stepped onto a Lodekka as Bristol’s first non-white bus conductor. Days later Jamaican conductors Norman Samuels and Norris Edwards joined him alongside Pakistani crews. Within months dozens of Black and Asian staff worked bus routes across Bristol.</p>
+              <p class="prose-p" style="font-size: 12.45pt; line-height: 1.57; margin-bottom: 6.4px;">Four months of national press shame, lost passenger fares, church letters, and pressure from national TGWU leader Frank Cousins finally broke local resistance. On 27 August 1963 five hundred Bristol busmen voted at Transport House to drop all racial bars. Next afternoon—<strong>28 August 1963</strong>, the exact day of Martin Luther King Jr’s Washington speech—Ian Patey declared the colour bar dead.</p>
+<p class="prose-p" style="font-size: 12.45pt; line-height: 1.57; margin-bottom: 0px;">Two weeks later, on 17 September 1963, Punjabi-born Sikh university graduate <strong>Raghbir Singh</strong> stepped onto a Lodekka as Bristol’s first non-white bus conductor. Days later Jamaican conductors Norman Samuels and Norris Edwards joined him alongside Pakistani crews. Within months dozens of Black and Asian staff worked bus routes across Bristol.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.45pt;"><strong>4.</strong> How was the Bristol bus colour bar defeated in August and September 1963?</div>
           </div>
@@ -1786,8 +1793,8 @@
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.45pt; line-height: 1.6; margin-bottom: 7.2px;">Beyond winning bus jobs, Bristol’s campaigners achieved a lasting national <strong>impact on society</strong> across Britain. Paul Stephenson’s 1964 one-man sit-in at Bristol’s Bay Horse pub exposed public-house colour bars too. Fulfilling pledges made during the boycott, Prime Minister Harold Wilson passed the <strong>Race Relations Act (1965)</strong> and the 1968 Act outlawing job and housing bars.</p>
-<p class="prose-p" style="font-size: 12.45pt; line-height: 1.6; margin-bottom: 0px;">Locally, Jamaican midwife and race officer <strong>Carmen Beckford</strong> joined Roy Hackett and Owen Henry in 1968 to launch the annual <strong>St Paul’s Festival</strong>, now Carnival. Meanwhile, the Bamboo Club hosted Bob Marley and seeded Bristol’s sound-system culture. Despite the 1980 St Paul’s police-raid uprising, boycott pioneers won OBEs and a formal 2013 union apology.</p>
+              <p class="prose-p" style="font-size: 12.45pt; line-height: 1.57; margin-bottom: 6.4px;">Beyond winning bus jobs, Bristol’s campaigners achieved a lasting national <strong>impact on society</strong> across Britain. Paul Stephenson’s 1964 one-man sit-in at Bristol’s Bay Horse pub exposed public-house colour bars too. Fulfilling pledges made during the boycott, Prime Minister Harold Wilson passed the <strong>Race Relations Act (1965)</strong> and the 1968 Act outlawing job and housing bars.</p>
+<p class="prose-p" style="font-size: 12.45pt; line-height: 1.57; margin-bottom: 0px;">Locally, Jamaican midwife and race officer <strong>Carmen Beckford</strong> joined Roy Hackett and Owen Henry in 1968 to launch the annual <strong>St Paul’s Festival</strong>, now Carnival. Meanwhile, the Bamboo Club hosted Bob Marley and seeded Bristol’s sound-system culture. Despite the 1980 St Paul’s police-raid uprising, boycott pioneers won OBEs and a formal 2013 union apology.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.45pt;"><strong>5.</strong> What lasting impact did Bristol’s campaigners have on law and Carnival?</div>
           </div>
@@ -1811,7 +1818,7 @@
           <div class="hdr-kt">MIGRANTS IN BRITAIN · MODERN BRITAIN (c1900–present)</div>
           <h2 class="hdr-h2">KT 4.3 Case Study: Experience of Asian Migrants in Leicester from 1945</h2>
         </div>
-        <div class="hdr-dt">1945–1983</div>
+        <div class="hdr-dt">1945–Present</div>
       </div>
 
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
@@ -1904,9 +1911,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">MIGRANTS IN BRITAIN · MODERN BRITAIN (c1900–present)</div>
-          <h2 class="hdr-h2">KT 4.3 Case Study: Experience of Asian Migrants in Leicester from 1945 — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">KT 4.3 Case Study: Experience of Asian Migrants in Leicester from 1945 — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1974–1983</div>
+        <div class="hdr-dt" style="background: var(--navy);">1973–Present</div>
       </div>
     </div>
 
@@ -1922,7 +1929,7 @@
             
             <div class="block-prose">
               <p class="prose-p" style="font-size: 12.4pt; line-height: 1.57; margin-bottom: 6.3px;">Stripped of savings, former Kampala shopkeepers initially took repetitive assembly-line jobs in Leicester factories. In May 1974 five hundred South Asian women and men walked out for twelve weeks at <strong>Imperial Typewriters</strong>. Management had set higher output quotas, paid lower bonuses, and barred Asian stewards. Local TGWU officials refused strike pay while far-right <strong>National Front</strong> marchers jeered outside.</p>
-<p class="prose-p" style="font-size: 12.4pt; line-height: 1.57; margin-bottom: 0px;">Exploiting the 1972 influx, the National Front targeted Leicester in May 1976. Winning 18.5 per cent of local votes, they missed a council seat by just sixty-three votes. In response, the Indian Workers’ Association, youth groups, churches, and 5,000 Anti-Nazi League marchers united in April 1979. The NF collapsed as younger councillors steered Leicester toward multiculturalism.</p>
+<p class="prose-p" style="font-size: 12.4pt; line-height: 1.57; margin-bottom: 0px;">Exploiting the 1972 influx, the National Front targeted Leicester in May 1976. Winning 18.5 per cent of local votes, they missed a council seat by just sixty-three votes. In response, the Indian Workers’ Association, youth groups, churches, and 5,000 Anti-Nazi League marchers united in April 1979. The NF collapsed as younger councillors steered Leicester towards multiculturalism.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.4pt;"><strong>3.</strong> How did Leicester’s workers fight factory quotas and the National Front?</div>
           </div>
@@ -1972,7 +1979,7 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">MIGRANTS IN BRITAIN · MODERN BRITAIN (c1900–present) · ACTIVE RECALL</div>
-          <h2>Master Knowledge Retrieval Quiz (Questions 1–20)</h2>
+          <h2>Master Knowledge Retrieval Quiz <span style="white-space:nowrap;">(Questions 1–20)</span></h2>
         </div>
         <div class="subpage-pill">Partner / Solo</div>
       </div>
@@ -1981,47 +1988,48 @@
         <b>Classroom &amp; Homework Retrieval Protocol:</b> Test your partner aloud or write full-sentence answers in your exercise book using the page references shown. Zero answers are printed so this classroom textbook remains reusable all year.
       </div>
 
-      <div class="quiz-grid " style="gap: 9.6px;">
+      <div class="quiz-grid " style="gap: 9.4px;">
         
-        <div class="quiz-card" style="padding: 10.2px 12px;">
+        <div class="quiz-card" style="padding: 10px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.44pt;"><span class="quiz-e-pill">E1</span> Enquiry 01: World Wars, Decolonisation, EU Membership &amp; Immigration Laws</span>
+            <span class="quiz-card-tt" style="font-size: 9.4pt;"><span class="quiz-e-pill">E1</span> Enquiry 01: World Wars, Decolonisation, EU Membership &amp; Immigration Laws</span>
             <span class="quiz-card-loc">pp. 4–5</span>
           </div>
-          <ol class="quiz-ol" start="1" style="font-size: 10.8pt; line-height: 1.46;">
-            <li style="margin-bottom: 4.4px;">Why is the ‘Aliens Act (1905)’ a major turning point in British migration history?</li><li style="margin-bottom: 4.4px;">Which vital humanitarian safeguard did Liberal MPs preserve inside the Aliens Act of 1905?</li><li style="margin-bottom: 4.4px;">Which passengers were exempt from inspection under the 1905 Aliens Act, revealing its class bias?</li><li style="margin-bottom: 4.4px;">How did the Aliens Restriction Acts of 1914 and 1919 tighten state powers beyond the 1905 Act?</li><li style="margin-bottom: 0px;">Approximately how many Belgian civilians arrived in Britain as refugees after Germany invaded Belgium in 1914?</li>
+          <ol class="quiz-ol" start="1" style="font-size: 10.7pt; line-height: 1.45;">
+            <li style="margin-bottom: 4.3px;">Why is the ‘Aliens Act (1905)’ a major turning point in British migration history?</li><li style="margin-bottom: 4.3px;">Which vital humanitarian safeguard did Liberal MPs preserve inside the Aliens Act of 1905?</li><li style="margin-bottom: 4.3px;">Which passengers were exempt from inspection under the 1905 Aliens Act, revealing its class bias?</li><li style="margin-bottom: 4.3px;">How did the Aliens Restriction Acts of 1914 and 1919 tighten state powers beyond the 1905 Act?</li><li style="margin-bottom: 0px;">Approximately how many Belgian civilians arrived in Britain as refugees after Germany invaded Belgium in 1914?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 10.2px 12px;">
+        <div class="quiz-card" style="padding: 10px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.44pt;"><span class="quiz-e-pill">E2</span> Enquiry 02: Experience &amp; Impact — Public Services, Anti-Racism &amp; Race Relations Acts</span>
+            <span class="quiz-card-tt" style="font-size: 9.4pt;"><span class="quiz-e-pill">E2</span> Enquiry 02: Experience &amp; Impact — Public Services, Anti-Racism &amp; Race Relations Acts</span>
             <span class="quiz-card-loc">pp. 6–7</span>
           </div>
-          <ol class="quiz-ol" start="6" style="font-size: 10.8pt; line-height: 1.46;">
-            <li style="margin-bottom: 4.4px;">How many days after ‘HMT Empire Windrush’ docked at Tilbury (22 June 1948) did the National Health Service launch?</li><li style="margin-bottom: 4.4px;">What happened during the 1919 port riots across nine British coastal cities?</li><li style="margin-bottom: 4.4px;">How did state policies from 1925 to 2018 reinforce institutional barriers for Black Britons?</li><li style="margin-bottom: 4.4px;">What did Britain’s first ‘Race Relations Act (1965)’ make unlawful—and what two major areas did it leave out?</li><li style="margin-bottom: 0px;">How did the ‘Race Relations Act (1976)’ strengthen earlier 1965 and 1968 laws?</li>
+          <ol class="quiz-ol" start="6" style="font-size: 10.7pt; line-height: 1.45;">
+            <li style="margin-bottom: 4.3px;">How many days after ‘HMT Empire Windrush’ docked at Tilbury (22 June 1948) did the National Health Service launch?</li><li style="margin-bottom: 4.3px;">What happened during the 1919 port riots across nine British coastal cities?</li><li style="margin-bottom: 4.3px;">How did state policies from 1925 to 2018 reinforce institutional barriers for Black Britons?</li><li style="margin-bottom: 4.3px;">What did Britain’s first ‘Race Relations Act (1965)’ make unlawful—and what two major areas did it leave out?</li><li style="margin-bottom: 0px;">How did the ‘Race Relations Act (1976)’ strengthen earlier 1965 and 1968 laws?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 10.2px 12px;">
+        <div class="quiz-card" style="padding: 10px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.44pt;"><span class="quiz-e-pill">E3</span> Enquiry 03: KT 4.3 Case Study: Bristol in the Mid-Twentieth Century — St Paul’s &amp; the 1963 Bus Boycott</span>
+            <span class="quiz-card-tt" style="font-size: 9.4pt;"><span class="quiz-e-pill">E3</span> Enquiry 03: KT 4.3 Case Study: Bristol in the Mid-Twentieth Century — St Paul’s &amp; the 1963 Bus Boycott</span>
             <span class="quiz-card-loc">pp. 8–9</span>
           </div>
-          <ol class="quiz-ol" start="11" style="font-size: 10.8pt; line-height: 1.46;">
-            <li style="margin-bottom: 4.4px;">Roughly how many Caribbean migrants lived in Bristol by 1962, and which island did around 90 per cent come from?</li><li style="margin-bottom: 4.4px;">Why did Caribbean families in 1950s Bristol cluster heavily in the inner-city district of ‘St Paul’s’?</li><li style="margin-bottom: 4.4px;">Which Bristol employers actively depended on Caribbean workers during post-war reconstruction?</li><li style="margin-bottom: 4.4px;">How did Caribbean families in St Paul’s raise house deposits when high-street banks refused them mortgages?</li><li style="margin-bottom: 0px;">Who owned the ‘Bristol Omnibus Company’ in 1963 when it enforced a strict ban on Black bus crews?</li>
+          <ol class="quiz-ol" start="11" style="font-size: 10.7pt; line-height: 1.45;">
+            <li style="margin-bottom: 4.3px;">Roughly how many Caribbean migrants lived in Bristol by 1962, and which island did around 90 per cent come from?</li><li style="margin-bottom: 4.3px;">Why did Caribbean families in 1950s Bristol cluster heavily in the inner-city district of ‘St Paul’s’?</li><li style="margin-bottom: 4.3px;">Which Bristol employers actively depended on Caribbean workers during post-war reconstruction?</li><li style="margin-bottom: 4.3px;">How did Caribbean families in St Paul’s raise house deposits when high-street banks refused them mortgages?</li><li style="margin-bottom: 0px;">Who owned the ‘Bristol Omnibus Company’ in 1963 when it enforced a strict ban on Black bus crews?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 10.2px 12px;">
+        <div class="quiz-card" style="padding: 10px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.44pt;"><span class="quiz-e-pill">E4</span> Enquiry 04: KT 4.3 Case Study: Experience of Asian Migrants in Leicester from 1945</span>
+            <span class="quiz-card-tt" style="font-size: 9.4pt;"><span class="quiz-e-pill">E4</span> Enquiry 04: KT 4.3 Case Study: Experience of Asian Migrants in Leicester from 1945</span>
             <span class="quiz-card-loc">pp. 10–11</span>
           </div>
-          <ol class="quiz-ol" start="16" style="font-size: 10.8pt; line-height: 1.46;">
-            <li style="margin-bottom: 4.4px;">In which inner-city Leicester district did early post-1945 South Asian factory workers settle first?</li><li style="margin-bottom: 4.4px;">Which community institutions did early South Asian families open in Highfields after 1962?</li><li style="margin-bottom: 4.4px;">How did the 1962 Commonwealth Immigrants Act affect South Asian men already working in Highfields factories?</li><li style="margin-bottom: 4.4px;">Who ordered the sudden 90-day expulsion of Uganda’s entire Asian population on 4 August 1972?</li><li style="margin-bottom: 0px;">What did Leicester City Council place in the ‘Uganda Argus’ newspaper on 15 September 1972?</li>
+          <ol class="quiz-ol" start="16" style="font-size: 10.7pt; line-height: 1.45;">
+            <li style="margin-bottom: 4.3px;">In which inner-city Leicester district did early post-1945 South Asian factory workers settle first?</li><li style="margin-bottom: 4.3px;">Which community institutions did early South Asian families open in Highfields after 1962?</li><li style="margin-bottom: 4.3px;">How did the 1962 Commonwealth Immigrants Act affect South Asian men already working in Highfields factories?</li><li style="margin-bottom: 4.3px;">Who ordered the sudden 90-day expulsion of Uganda’s entire Asian population on 4 August 1972?</li><li style="margin-bottom: 0px;">What did Leicester City Council place in the ‘Uganda Argus’ newspaper on 15 September 1972?</li>
           </ol>
         </div>
+        
       </div>
     </div>
 

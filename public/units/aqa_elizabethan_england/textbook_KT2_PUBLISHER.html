@@ -349,7 +349,8 @@
       margin-bottom: 6px;
     }
     .subpage-num {
-      width: 60px;
+      min-width: 76px;
+      width: auto;
       background: var(--acc);
       color: #ffffff;
       border-radius: 6px;
@@ -357,25 +358,29 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 3px 2px;
+      padding: 3px 8px;
       flex-shrink: 0;
     }
-    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.08em; opacity: 0.92; }
+    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.05em; opacity: 0.92; white-space: nowrap; }
     .subpage-num span { font-size: 16.5pt; font-weight: 900; line-height: 1.1; }
     .subpage-tt {
       flex: 1;
+      min-width: 0;
       border-bottom: 3px solid var(--acc);
       padding-bottom: 3px;
     }
     .subpage-kicker {
-      font-size: 7.1pt;
+      font-size: 6.7pt;
       font-weight: 800;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.05em;
       color: var(--acc-dark);
       text-transform: uppercase;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .subpage-tt h2 {
-      font-size: 13.8pt;
+      font-size: 12.8pt;
       font-weight: 900;
       color: var(--navy);
       line-height: 1.18;
@@ -565,7 +570,7 @@
       font-weight: 900;
       letter-spacing: 0.03em;
       color: var(--acc-dark);
-      text-transform: uppercase;
+      text-transform: none;
       line-height: 1.18;
     }
     .flow-lbl {
@@ -727,8 +732,8 @@
       line-height: 1.52;
       color: var(--ink);
       margin-bottom: 5px;
-      text-align: justify;
-      hyphens: auto;
+      text-align: left;
+      hyphens: none;
     }
     .page-lesson-ks2 .block-prose .prose-p { text-align: left; hyphens: none; }
     .block-prose .prose-p:last-child { margin-bottom: 0; break-after: avoid; page-break-after: avoid; }
@@ -886,7 +891,9 @@
       justify-content: flex-start;
       gap: 9px;
     }
-    .quiz-grid.quiz-grid-2col {
+    .quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) .quiz-ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; row-gap: 5px; }
+.quiz-grid.quiz-grid-2col {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
@@ -933,7 +940,7 @@
       white-space: nowrap;
     }
     .quiz-ol {
-      padding-left: 19px;
+      padding-left: 26px;
       font-family: 'Lora', Georgia, serif;
       font-size: 10.2pt;
       line-height: 1.46;
@@ -949,7 +956,7 @@
     <div class="cover-body-wrap" style="flex: 1 1 0%; padding-bottom: 12px;">
       <div class="cover-top-bar">
         <span>HISTORYSTEP · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
-        <span>PURE NARRATIVE CLASSROOM TEXTBOOK · STAGE 1–5 EDITION</span>
+        <span>GCSE CLASSROOM TEXTBOOK</span>
       </div>
 
       
@@ -960,7 +967,7 @@
           <p class="cover-sub" style="margin-top:3px;">Gentry &amp; Great Rebuilding, Theatre, 1601 Poor Law, Hawkins, Drake, Raleigh &amp; Global Trade</p>
         </div>
         <div class="cover-meta-pills" style="flex-direction:column; align-items:flex-end; margin-top:0;">
-          <span class="meta-chip">4 Canonical Enquiries</span>
+          <span class="meta-chip">4 Historical Enquiries</span>
           <span class="meta-chip">20 Recall Questions</span>
         </div>
       </div>
@@ -974,7 +981,7 @@
       <div class="cover-synopsis-card" style="">
         <div class="syn-head">
           <span class="syn-kicker">THE BIG STORY · c1568–1603</span>
-          <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
+          <span class="syn-tag">Curriculum Overview</span>
         </div>
         <p class="syn-body" style="font-size: 11.4pt;">Test the ‘Golden Age’ claim across gentry mansions like Hardwick Hall, grammar schools, and Shakespeare’s playhouses alongside urban poverty, Thomas Harman’s rogue pamphlets, the 1601 Poor Law, and voyages spanning Drake’s circumnavigation, Roanoke, and Hawkins’s slave trading.</p>
       </div>
@@ -982,8 +989,8 @@
       
       <div class="cover-dir-wrap">
         <div class="dir-banner">
-          <span>CANONICAL ENQUIRY TABLE OF CONTENTS</span>
-          <span class="dir-sub-note">Two-Page Spreads · Stage 1–5 Narrative Architecture</span>
+          <span>ENQUIRY TABLE OF CONTENTS</span>
+          <span class="dir-sub-note">Two-Page Spreads · 4 Historical Enquiries</span>
         </div>
         <table class="dir-table ">
           <thead>
@@ -1022,7 +1029,7 @@
               <div class="dir-title" style="font-size: 12.5pt;">Poverty, Attitudes to the Poor &amp; the 1601 Poor Law</div>
               <div class="dir-eq" style="font-size: 10.9pt;">Why did poverty grow so sharply under Elizabeth I, and how did attitudes shift by 1601?</div>
             </td>
-            <td class="dir-date" style="padding: 11.5px 10px; font-size: 9pt;">1558–1601</td>
+            <td class="dir-date" style="padding: 11.5px 10px; font-size: 9pt;">1536–1601</td>
             <td class="dir-pg" style="text-align: right; padding: 11.5px 10px; font-size: 9.8pt;">pp. 8–9</td>
           </tr>
 
@@ -1032,7 +1039,7 @@
               <div class="dir-title" style="font-size: 12.5pt;">English Sailors: Hawkins, Drake, Raleigh &amp; Global Trade</div>
               <div class="dir-eq" style="font-size: 10.9pt;">What drove Elizabethan English sailors across the globe—trade, plunder, empire, or slavery?</div>
             </td>
-            <td class="dir-date" style="padding: 11.5px 10px; font-size: 9pt;">1558–1600</td>
+            <td class="dir-date" style="padding: 11.5px 10px; font-size: 9pt;">1555–1600</td>
             <td class="dir-pg" style="text-align: right; padding: 11.5px 10px; font-size: 9.8pt;">pp. 10–11</td>
           </tr>
           </tbody>
@@ -1421,9 +1428,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">ELIZABETHAN ENGLAND, c1568–1603 · KT2 (c1568–1603)</div>
-          <h2 class="hdr-h2">A ‘Golden Age’ — Living Standards, Gentry &amp; the Great Rebuilding — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">A ‘Golden Age’ — Living Standards, Gentry &amp; the Great Rebuilding — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1570–1603</div>
+        <div class="hdr-dt" style="background: var(--navy);">1560s–1603</div>
       </div>
     </div>
 
@@ -1584,9 +1591,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">ELIZABETHAN ENGLAND, c1568–1603 · KT2 (c1568–1603)</div>
-          <h2 class="hdr-h2">Culture, Pastimes &amp; the Elizabethan Theatre — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Culture, Pastimes &amp; the Elizabethan Theatre — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1587–1603</div>
+        <div class="hdr-dt" style="background: var(--navy);">1574–1603</div>
       </div>
     </div>
 
@@ -1602,7 +1609,7 @@
             
             <div class="block-prose">
               <p class="prose-p" style="font-size: 12.2pt; line-height: 1.55; margin-bottom: 5.8px;">Playhouses like the Rose and the Globe thrilled rich and poor side by side. Dropping one penny into a box let servants, soldiers, and market women enter the pit as <strong>groundlings</strong>. Exposed to wind and rain, they stood right against a raised wooden stage. Paying two or three pence bought covered benches inside three-tiered oak galleries, while rich gallants paid sixpence beside the stage.</p>
-<p class="prose-p" style="font-size: 12.2pt; line-height: 1.55; margin-bottom: 0px;">Without electric lights or painted backdrops, performances began around two in the afternoon under hoisted flags and trumpet blasts. Companies spent fortunes on cast-off velvet noble costumes, fired real cannons, hoisted gods from painted "heavens" roofs, and sent ghosts rising through floor trapdoors. Women were legally barred from acting professionally, so skilled teenage boy apprentices played Juliet, Lady Macbeth, and Cleopatra.</p>
+<p class="prose-p" style="font-size: 12.2pt; line-height: 1.55; margin-bottom: 0px;">Without electric lights or painted backdrops, performances began around two in the afternoon under hoisted flags and trumpet blasts. Companies spent fortunes on cast-off velvet noble costumes, fired real cannons, hoisted gods from painted "heavens" roofs, and sent ghosts rising through floor trapdoors. Women were legally barred from acting professionally, so skilled teenage boy apprentices played Juliet, Portia, and Rosalind.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.2pt;"><strong>3.</strong> How were playhouses like the Globe shared by rich and poor?</div>
           </div>
@@ -1615,7 +1622,7 @@
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.2pt; line-height: 1.55; margin-bottom: 5.8px;">Acting could easily cross the law without high-level protection. Under the 1572 Vagabonds Act, strolling players without a lord’s licence could be whipped as sturdy beggars. Leading <strong>acting companies</strong> therefore sought powerful noble <strong>patrons</strong> for legal safety. Leicester’s Men backed Robert Dudley, the Admiral’s Men starred Christopher Marlowe’s tragedies, and Elizabeth patronised the Queen’s Men.</p>
+              <p class="prose-p" style="font-size: 12.2pt; line-height: 1.55; margin-bottom: 5.8px;">Acting could easily cross the law without high-level protection. Under the 1572 Vagabonds Act, strolling players without a lord’s licence could be whipped as sturdy beggars. Leading <strong>acting companies</strong> therefore sought powerful noble <strong>patrons</strong> for legal safety. Robert Dudley backed Leicester’s Men, the Admiral’s Men starred Christopher Marlowe’s tragedies, and Elizabeth patronised the Queen’s Men.</p>
 <p class="prose-p" style="font-size: 12.2pt; line-height: 1.55; margin-bottom: 0px;">Stratford glove-maker’s son <strong>William Shakespeare</strong> became shareholder, actor, and chief dramatist for the brilliant <strong>Lord Chamberlain’s Men</strong>, backed by Elizabeth’s cousin Lord Hunsdon. Across histories like <em>Henry V</em> and tragedies like <em>Hamlet</em>, Shakespeare mixed groundling slapstick with courtly poetry. He invented hundreds of everyday English phrases that people still speak today.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.2pt;"><strong>4.</strong> Why did actors need noble patrons, and what did Shakespeare achieve?</div>
@@ -1654,7 +1661,7 @@
           <div class="hdr-kt">ELIZABETHAN ENGLAND, c1568–1603 · KT2 (c1568–1603)</div>
           <h2 class="hdr-h2">Poverty, Attitudes to the Poor &amp; the 1601 Poor Law</h2>
         </div>
-        <div class="hdr-dt">1558–1601</div>
+        <div class="hdr-dt">1536–1601</div>
       </div>
 
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
@@ -1708,7 +1715,7 @@
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.8pt; line-height: 1.67; margin-bottom: 10.3px;">The sharp <strong>increase in poverty</strong> across Elizabeth’s reign began with relentless <strong>population growth</strong>. Between 1540 and 1600, England’s population jumped by more than a third, climbing past four million people. Villages could not create enough farm work for younger sons, pushing landless teenagers onto dusty roads toward London and market towns just as wages fell.</p>
+              <p class="prose-p" style="font-size: 12.8pt; line-height: 1.67; margin-bottom: 10.3px;">The sharp <strong>increase in poverty</strong> across Elizabeth’s reign began with relentless <strong>population growth</strong>. Between 1540 and 1600, England’s population jumped by more than a third, climbing past four million people. Villages could not create enough farm work for younger sons, pushing landless teenagers onto dusty roads towards London and market towns just as wages fell.</p>
 <p class="prose-p" style="font-size: 12.8pt; line-height: 1.67; margin-bottom: 0px;">Worse still, relentless <strong>inflation</strong> sent wheat and firewood prices soaring to roughly four times their 1520 levels. European silver imports and earlier coin debasement fuelled rising prices. Whenever cold wet summers brought <strong>bad harvests</strong>—above all four failures in 1594–97—bread turned unaffordable. Thousands of working families fell rapidly into sudden beggary.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.8pt;"><strong>1.</strong> How did population growth, inflation, and bad harvests raise poverty?</div>
@@ -1747,7 +1754,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">ELIZABETHAN ENGLAND, c1568–1603 · KT2 (c1568–1603)</div>
-          <h2 class="hdr-h2">Poverty, Attitudes to the Poor &amp; the 1601 Poor Law — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Poverty, Attitudes to the Poor &amp; the 1601 Poor Law — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1567–1601</div>
       </div>
@@ -1817,7 +1824,7 @@
           <div class="hdr-kt">ELIZABETHAN ENGLAND, c1568–1603 · KT2 (c1568–1603)</div>
           <h2 class="hdr-h2">English Sailors: Hawkins, Drake, Raleigh &amp; Global Trade</h2>
         </div>
-        <div class="hdr-dt">1558–1600</div>
+        <div class="hdr-dt">1555–1600</div>
       </div>
 
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
@@ -1910,9 +1917,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">ELIZABETHAN ENGLAND, c1568–1603 · KT2 (c1568–1603)</div>
-          <h2 class="hdr-h2">English Sailors: Hawkins, Drake, Raleigh &amp; Global Trade — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">English Sailors: Hawkins, Drake, Raleigh &amp; Global Trade — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1577–1600</div>
+        <div class="hdr-dt" style="background: var(--navy);">1555–1600</div>
       </div>
     </div>
 
@@ -1978,7 +1985,7 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">ELIZABETHAN ENGLAND, c1568–1603 · KT2 (c1568–1603) · ACTIVE RECALL</div>
-          <h2>Master Knowledge Retrieval Quiz (Questions 1–20)</h2>
+          <h2>Master Knowledge Retrieval Quiz <span style="white-space:nowrap;">(Questions 1–20)</span></h2>
         </div>
         <div class="subpage-pill">Partner / Solo</div>
       </div>
@@ -2025,9 +2032,10 @@
             <span class="quiz-card-loc">pp. 10–11</span>
           </div>
           <ol class="quiz-ol" start="16" style="font-size: 12pt; line-height: 1.53;">
-            <li style="margin-bottom: 5.8px;">Why did London merchants seek brand-new overseas voyages in the 1560s?</li><li style="margin-bottom: 5.8px;">Which navigation instrument helped Elizabethan captains calculate latitude from the sun?</li><li style="margin-bottom: 5.8px;">Who designed nimble "race-built" galleons for Elizabeth’s navy?</li><li style="margin-bottom: 5.8px;">How did joint-stock partnerships allow risky voyages to go ahead?</li><li style="margin-bottom: 0px;">Which English sea captain pioneered England’s involvement in the transatlantic slave trade in 1562?</li>
+            <li style="margin-bottom: 5.8px;">Why did London merchants seek brand-new overseas voyages in the 1560s?</li><li style="margin-bottom: 5.8px;">Which navigation instrument helped Elizabethan captains calculate latitude from the sun?</li><li style="margin-bottom: 5.8px;">Who designed nimble “race-built” galleons for Elizabeth’s navy?</li><li style="margin-bottom: 5.8px;">How did joint-stock partnerships allow risky voyages to go ahead?</li><li style="margin-bottom: 0px;">Which English sea captain pioneered England’s involvement in the transatlantic slave trade in 1562?</li>
           </ol>
         </div>
+        
       </div>
     </div>
 

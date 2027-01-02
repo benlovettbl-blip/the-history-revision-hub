@@ -349,7 +349,8 @@
       margin-bottom: 6px;
     }
     .subpage-num {
-      width: 60px;
+      min-width: 76px;
+      width: auto;
       background: var(--acc);
       color: #ffffff;
       border-radius: 6px;
@@ -357,25 +358,29 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 3px 2px;
+      padding: 3px 8px;
       flex-shrink: 0;
     }
-    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.08em; opacity: 0.92; }
+    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.05em; opacity: 0.92; white-space: nowrap; }
     .subpage-num span { font-size: 16.5pt; font-weight: 900; line-height: 1.1; }
     .subpage-tt {
       flex: 1;
+      min-width: 0;
       border-bottom: 3px solid var(--acc);
       padding-bottom: 3px;
     }
     .subpage-kicker {
-      font-size: 7.1pt;
+      font-size: 6.7pt;
       font-weight: 800;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.05em;
       color: var(--acc-dark);
       text-transform: uppercase;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .subpage-tt h2 {
-      font-size: 13.8pt;
+      font-size: 12.8pt;
       font-weight: 900;
       color: var(--navy);
       line-height: 1.18;
@@ -565,7 +570,7 @@
       font-weight: 900;
       letter-spacing: 0.03em;
       color: var(--acc-dark);
-      text-transform: uppercase;
+      text-transform: none;
       line-height: 1.18;
     }
     .flow-lbl {
@@ -727,8 +732,8 @@
       line-height: 1.52;
       color: var(--ink);
       margin-bottom: 5px;
-      text-align: justify;
-      hyphens: auto;
+      text-align: left;
+      hyphens: none;
     }
     .page-lesson-ks2 .block-prose .prose-p { text-align: left; hyphens: none; }
     .block-prose .prose-p:last-child { margin-bottom: 0; break-after: avoid; page-break-after: avoid; }
@@ -886,7 +891,9 @@
       justify-content: flex-start;
       gap: 9px;
     }
-    .quiz-grid.quiz-grid-2col {
+    .quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) .quiz-ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; row-gap: 5px; }
+.quiz-grid.quiz-grid-2col {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
@@ -933,7 +940,7 @@
       white-space: nowrap;
     }
     .quiz-ol {
-      padding-left: 19px;
+      padding-left: 26px;
       font-family: 'Lora', Georgia, serif;
       font-size: 10.2pt;
       line-height: 1.46;
@@ -949,7 +956,7 @@
     <div class="cover-body-wrap" style="flex: 1 1 0%; padding-bottom: 12px;">
       <div class="cover-top-bar">
         <span>HISTORYSTEP · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
-        <span>PURE NARRATIVE CLASSROOM TEXTBOOK · STAGE 1–5 EDITION</span>
+        <span>GCSE CLASSROOM TEXTBOOK</span>
       </div>
 
       
@@ -960,7 +967,7 @@
           <p class="cover-sub" style="margin-top:3px;">Feudal Hierarchy, Angevin Kingship, Sheriffs, Towns &amp; Medieval Jewry</p>
         </div>
         <div class="cover-meta-pills" style="flex-direction:column; align-items:flex-end; margin-top:0;">
-          <span class="meta-chip">4 Canonical Enquiries</span>
+          <span class="meta-chip">4 Historical Enquiries</span>
           <span class="meta-chip">20 Recall Questions</span>
         </div>
       </div>
@@ -974,7 +981,7 @@
       <div class="cover-synopsis-card" style="">
         <div class="syn-head">
           <span class="syn-kicker">THE BIG STORY · 1189–1216</span>
-          <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
+          <span class="syn-tag">Curriculum Overview</span>
         </div>
         <p class="syn-body" style="font-size: 11.4pt;">Examine the feudal hierarchy, knight service, and parish Church, contrast Richard I’s chivalric kingship with John’s tainted 1199 coup, analyse Justiciar Hubert Walter and rising Crown revenues, and investigate countryside vs chartered towns and the 1189–1210 persecution of English Jewry.</p>
       </div>
@@ -982,8 +989,8 @@
       
       <div class="cover-dir-wrap">
         <div class="dir-banner">
-          <span>CANONICAL ENQUIRY TABLE OF CONTENTS</span>
-          <span class="dir-sub-note">Two-Page Spreads · Stage 1–5 Narrative Architecture</span>
+          <span>ENQUIRY TABLE OF CONTENTS</span>
+          <span class="dir-sub-note">Two-Page Spreads · 4 Historical Enquiries</span>
         </div>
         <table class="dir-table ">
           <thead>
@@ -1421,7 +1428,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">KING RICHARD I &amp; KING JOHN · KT1 (1189–1216)</div>
-          <h2 class="hdr-h2">The Feudal System &amp; Role of the Church — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">The Feudal System &amp; Role of the Church — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1189–1216</div>
       </div>
@@ -1530,7 +1537,7 @@
       
       <div class="lesson-prologue">
         <span class="prologue-kicker">THE BIG PICTURE</span>
-        <p class="prologue-txt">At the top of that feudal pyramid sat one ruler whose word could make or break a family's fortune. Yet when a crown changed hands, fierce rivalries and personal flaws could quickly turn loyal nobles against the throne.</p>
+        <p class="prologue-txt">At the top of that feudal pyramid sat one ruler whose word could make or break a family’s fortune. Yet when a crown changed hands, fierce rivalries and personal flaws could quickly turn loyal nobles against the throne.</p>
       </div>
     </div>
 
@@ -1584,7 +1591,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">KING RICHARD I &amp; KING JOHN · KT1 (1189–1216)</div>
-          <h2 class="hdr-h2">Kingship, Richard I &amp; King John’s Succession — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Kingship, Richard I &amp; King John’s Succession — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1189–1203</div>
       </div>
@@ -1629,7 +1636,7 @@
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.7pt; line-height: 1.6; margin-bottom: 6.9px;">King John was neither lazy nor foolish. Unlike absent Richard, John’s <strong>character</strong> combined sharp intelligence, tireless love of law courts, and keen mastery of tax rolls. Yet beneath that energy lurked corrosive flaws: John was wildly moody, fiercely suspicious of great earls, petty in personal grudges, and terrifyingly cruel toward anyone he distrusted.</p>
+              <p class="prose-p" style="font-size: 12.7pt; line-height: 1.6; margin-bottom: 6.9px;">King John was neither lazy nor foolish. Unlike absent Richard, John’s <strong>character</strong> combined sharp intelligence, tireless love of law courts, and keen mastery of tax rolls. Yet beneath that energy lurked corrosive flaws: John was wildly moody, fiercely suspicious of great earls, petty in personal grudges, and terrifyingly cruel towards anyone he distrusted.</p>
 <p class="prose-p" style="font-size: 12.7pt; line-height: 1.6; margin-bottom: 0px;">Those dark flaws crystallised in April 1203 after John captured his sixteen-year-old rival Arthur at Mirebeau. Locked first in Falaise and then Rouen, Arthur vanished completely from the world. Monastic chroniclers accused drunken John of stabbing his teenage nephew and dumping his body in the Seine. The <strong>murder of Prince Arthur</strong> disgusted Christendom, convincing French and Norman lords alike to abandon their king.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.7pt;"><strong>5.</strong> How did the murder of Prince Arthur and John’s character damage his kingship?</div>
@@ -1693,7 +1700,7 @@
       
       <div class="lesson-prologue">
         <span class="prologue-kicker">THE BIG PICTURE</span>
-        <p class="prologue-txt">Winning the throne was only half the fight, since paying courts, castles, and armies demanded endless silver. As wars abroad drained the royal purse, raising enough coin without angering proud barons strained the Crown's hold on every shire.</p>
+        <p class="prologue-txt">Winning the throne was only half the fight, since paying courts, castles, and armies demanded endless silver. As wars abroad drained the royal purse, raising enough coin without angering proud barons strained the Crown’s hold on every shire.</p>
       </div>
     </div>
 
@@ -1747,9 +1754,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">KING RICHARD I &amp; KING JOHN · KT1 (1189–1216)</div>
-          <h2 class="hdr-h2">Royal Government, Sheriffs &amp; Crown Finances — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Royal Government, Sheriffs &amp; Crown Finances — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1189–1207</div>
+        <div class="hdr-dt" style="background: var(--navy);">1189–1216</div>
       </div>
     </div>
 
@@ -1792,7 +1799,7 @@
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.6; margin-bottom: 7px;">After losing Normandy, John needed cash on a wholly new scale beyond medieval land rents. Following Richard’s 1188 Saladin Tithe example, John persuaded an Oxford council to grant <strong>taxes on moveables</strong> and income in 1207. Every layman—baron, merchant, or villager—had to swear on oath the true value of his personal possessions and annual pay.</p>
+              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.6; margin-bottom: 7px;">After losing Normandy, John needed cash on a wholly new scale beyond medieval land rents. Following his father Henry II’s 1188 Saladin Tithe example, John persuaded an Oxford council to grant <strong>taxes on moveables</strong> and income in 1207. Every layman—baron, merchant, or villager—had to swear on oath the true value of his personal possessions and annual pay.</p>
 <p class="prose-p" style="font-size: 12.75pt; line-height: 1.6; margin-bottom: 0px;">Royal assessors rode through hundreds and towns collecting one shilling for every thirteen shillings of cows, ploughs, cash, and stored grain. The 1207 Thirteenth raised a staggering sixty thousand pounds—dwarfing normal yearly revenue. Yet when John spent the fortune mainly on domestic security rather than invading France, English taxpayers swore never to forgive royal deceit.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.75pt;"><strong>5.</strong> Why was the 1207 tax on moveables and income such a decisive breakthrough?</div>
@@ -1856,7 +1863,7 @@
       
       <div class="lesson-prologue">
         <span class="prologue-kicker">THE BIG PICTURE</span>
-        <p class="prologue-txt">Behind the Crown's search for tax money lay a bustling world of harvests, market stalls, and borrowed silver. While hard labour bound most families to the soil, rising debts and bitter hatred placed whole communities in deadly peril.</p>
+        <p class="prologue-txt">Behind the Crown’s search for tax money lay a bustling world of harvests, market stalls, and borrowed silver. While hard labour bound most families to the soil, rising debts and bitter hatred placed whole communities in deadly peril.</p>
       </div>
     </div>
 
@@ -1910,7 +1917,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">KING RICHARD I &amp; KING JOHN · KT1 (1189–1216)</div>
-          <h2 class="hdr-h2">Countryside, Towns &amp; Jews in Medieval England — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Countryside, Towns &amp; Jews in Medieval England — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1189–1216</div>
       </div>
@@ -1978,7 +1985,7 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">KING RICHARD I &amp; KING JOHN · KT1 (1189–1216) · ACTIVE RECALL</div>
-          <h2>Master Knowledge Retrieval Quiz (Questions 1–20)</h2>
+          <h2>Master Knowledge Retrieval Quiz <span style="white-space:nowrap;">(Questions 1–20)</span></h2>
         </div>
         <div class="subpage-pill">Partner / Solo</div>
       </div>
@@ -1989,45 +1996,46 @@
 
       <div class="quiz-grid " style="gap: 11px;">
         
-        <div class="quiz-card" style="padding: 11.9px 12px;">
+        <div class="quiz-card" style="padding: 11.8px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.78pt;"><span class="quiz-e-pill">E1</span> Enquiry 01: The Feudal System &amp; Role of the Church</span>
+            <span class="quiz-card-tt" style="font-size: 9.76pt;"><span class="quiz-e-pill">E1</span> Enquiry 01: The Feudal System &amp; Role of the Church</span>
             <span class="quiz-card-loc">pp. 4–5</span>
           </div>
-          <ol class="quiz-ol" start="1" style="font-size: 11.65pt; line-height: 1.51;">
-            <li style="margin-bottom: 5.4px;">Who legally owned every acre of land in England under the feudal hierarchy?</li><li style="margin-bottom: 5.4px;">Roughly how many elite barons and bishops held land directly from the king as tenants-in-chief?</li><li style="margin-bottom: 5.4px;">What did a kneeling baron physically do during the ceremony of homage?</li><li style="margin-bottom: 5.4px;">How did royal land grants bind barons and local knights into a single military pyramid?</li><li style="margin-bottom: 0px;">Why did great tenants-in-chief divide their royal estates among local knights?</li>
+          <ol class="quiz-ol" start="1" style="font-size: 11.6pt; line-height: 1.5;">
+            <li style="margin-bottom: 5.3px;">Who legally owned every acre of land in England under the feudal hierarchy?</li><li style="margin-bottom: 5.3px;">Roughly how many elite barons and bishops held land directly from the king as tenants-in-chief?</li><li style="margin-bottom: 5.3px;">What did a kneeling baron physically do during the ceremony of homage?</li><li style="margin-bottom: 5.3px;">How did royal land grants bind barons and local knights into a single military pyramid?</li><li style="margin-bottom: 0px;">Why did great tenants-in-chief divide their royal estates among local knights?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 11.9px 12px;">
+        <div class="quiz-card" style="padding: 11.8px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.78pt;"><span class="quiz-e-pill">E2</span> Enquiry 02: Kingship, Richard I &amp; King John’s Succession</span>
+            <span class="quiz-card-tt" style="font-size: 9.76pt;"><span class="quiz-e-pill">E2</span> Enquiry 02: Kingship, Richard I &amp; King John’s Succession</span>
             <span class="quiz-card-loc">pp. 6–7</span>
           </div>
-          <ol class="quiz-ol" start="6" style="font-size: 11.65pt; line-height: 1.51;">
-            <li style="margin-bottom: 5.4px;">Which three core duties did every medieval English king swear in his coronation oath?</li><li style="margin-bottom: 5.4px;">Why did holy chrism oil and threefold oaths strengthen medieval royal authority?</li><li style="margin-bottom: 5.4px;">Which royal rights gave English kings vast leverage over the realm?</li><li style="margin-bottom: 5.4px;">What risked undermining a king’s authority if he ignored his coronation duties?</li><li style="margin-bottom: 0px;">Why was Richard I’s claim to the English throne virtually unchallenged in July 1189?</li>
+          <ol class="quiz-ol" start="6" style="font-size: 11.6pt; line-height: 1.5;">
+            <li style="margin-bottom: 5.3px;">Which three core duties did every medieval English king swear in his coronation oath?</li><li style="margin-bottom: 5.3px;">Why did holy chrism oil and threefold oaths strengthen medieval royal authority?</li><li style="margin-bottom: 5.3px;">Which royal rights gave English kings vast leverage over the realm?</li><li style="margin-bottom: 5.3px;">What risked undermining a king’s authority if he ignored his coronation duties?</li><li style="margin-bottom: 0px;">Why was Richard I’s claim to the English throne virtually unchallenged in July 1189?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 11.9px 12px;">
+        <div class="quiz-card" style="padding: 11.8px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.78pt;"><span class="quiz-e-pill">E3</span> Enquiry 03: Royal Government, Sheriffs &amp; Crown Finances</span>
+            <span class="quiz-card-tt" style="font-size: 9.76pt;"><span class="quiz-e-pill">E3</span> Enquiry 03: Royal Government, Sheriffs &amp; Crown Finances</span>
             <span class="quiz-card-loc">pp. 8–9</span>
           </div>
-          <ol class="quiz-ol" start="11" style="font-size: 11.65pt; line-height: 1.51;">
-            <li style="margin-bottom: 5.4px;">Who governed England most successfully as Chief Justiciar during Richard’s later absence (1193–98)?</li><li style="margin-bottom: 5.4px;">Why was William Longchamp driven out of England by barons and Prince John in 1191?</li><li style="margin-bottom: 5.4px;">Which office kept England’s finances, writs, and judges running smoothly while Richard stayed abroad?</li><li style="margin-bottom: 5.4px;">Why did royal government run smoother during Richard’s long absence than under John’s constant presence?</li><li style="margin-bottom: 0px;">Why did King John spend nearly all of 1204–16 physically present inside England?</li>
+          <ol class="quiz-ol" start="11" style="font-size: 11.6pt; line-height: 1.5;">
+            <li style="margin-bottom: 5.3px;">Who governed England most successfully as Chief Justiciar during Richard’s later absence (1193–98)?</li><li style="margin-bottom: 5.3px;">Why was William Longchamp driven out of England by barons and Prince John in 1191?</li><li style="margin-bottom: 5.3px;">Which office kept England’s finances, writs, and judges running smoothly while Richard stayed abroad?</li><li style="margin-bottom: 5.3px;">Why did royal government run smoother during Richard’s long absence than under John’s constant presence?</li><li style="margin-bottom: 0px;">Why did King John spend nearly all of 1204–16 physically present inside England?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 11.9px 12px;">
+        <div class="quiz-card" style="padding: 11.8px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.78pt;"><span class="quiz-e-pill">E4</span> Enquiry 04: Countryside, Towns &amp; Jews in Medieval England</span>
+            <span class="quiz-card-tt" style="font-size: 9.76pt;"><span class="quiz-e-pill">E4</span> Enquiry 04: Countryside, Towns &amp; Jews in Medieval England</span>
             <span class="quiz-card-loc">pp. 10–11</span>
           </div>
-          <ol class="quiz-ol" start="16" style="font-size: 11.65pt; line-height: 1.51;">
-            <li style="margin-bottom: 5.4px;">Roughly what share of England’s population lived and worked in the countryside between 1189 and 1216?</li><li style="margin-bottom: 5.4px;">Why did medieval farmers leave one arable open field fallow each year?</li><li style="margin-bottom: 5.4px;">What basic food formed the daily meal of most medieval English rural peasants?</li><li style="margin-bottom: 5.4px;">Why did living in a chartered town offer medieval peasants an escape from rural hardship?</li><li style="margin-bottom: 0px;">How could a runaway unfree peasant legally win personal freedom in medieval England?</li>
+          <ol class="quiz-ol" start="16" style="font-size: 11.6pt; line-height: 1.5;">
+            <li style="margin-bottom: 5.3px;">Roughly what share of England’s population lived and worked in the countryside between 1189 and 1216?</li><li style="margin-bottom: 5.3px;">Why did medieval farmers leave one arable open field fallow each year?</li><li style="margin-bottom: 5.3px;">What basic food formed the daily meal of most medieval English rural peasants?</li><li style="margin-bottom: 5.3px;">Why did living in a chartered town offer medieval peasants an escape from rural hardship?</li><li style="margin-bottom: 0px;">How could a runaway unfree peasant legally win personal freedom in medieval England?</li>
           </ol>
         </div>
+        
       </div>
     </div>
 

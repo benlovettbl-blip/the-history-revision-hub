@@ -349,7 +349,8 @@
       margin-bottom: 6px;
     }
     .subpage-num {
-      width: 60px;
+      min-width: 76px;
+      width: auto;
       background: var(--acc);
       color: #ffffff;
       border-radius: 6px;
@@ -357,25 +358,29 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 3px 2px;
+      padding: 3px 8px;
       flex-shrink: 0;
     }
-    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.08em; opacity: 0.92; }
+    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.05em; opacity: 0.92; white-space: nowrap; }
     .subpage-num span { font-size: 16.5pt; font-weight: 900; line-height: 1.1; }
     .subpage-tt {
       flex: 1;
+      min-width: 0;
       border-bottom: 3px solid var(--acc);
       padding-bottom: 3px;
     }
     .subpage-kicker {
-      font-size: 7.1pt;
+      font-size: 6.7pt;
       font-weight: 800;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.05em;
       color: var(--acc-dark);
       text-transform: uppercase;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .subpage-tt h2 {
-      font-size: 13.8pt;
+      font-size: 12.8pt;
       font-weight: 900;
       color: var(--navy);
       line-height: 1.18;
@@ -565,7 +570,7 @@
       font-weight: 900;
       letter-spacing: 0.03em;
       color: var(--acc-dark);
-      text-transform: uppercase;
+      text-transform: none;
       line-height: 1.18;
     }
     .flow-lbl {
@@ -727,8 +732,8 @@
       line-height: 1.52;
       color: var(--ink);
       margin-bottom: 5px;
-      text-align: justify;
-      hyphens: auto;
+      text-align: left;
+      hyphens: none;
     }
     .page-lesson-ks2 .block-prose .prose-p { text-align: left; hyphens: none; }
     .block-prose .prose-p:last-child { margin-bottom: 0; break-after: avoid; page-break-after: avoid; }
@@ -886,7 +891,9 @@
       justify-content: flex-start;
       gap: 9px;
     }
-    .quiz-grid.quiz-grid-2col {
+    .quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) .quiz-ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; row-gap: 5px; }
+.quiz-grid.quiz-grid-2col {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
@@ -933,7 +940,7 @@
       white-space: nowrap;
     }
     .quiz-ol {
-      padding-left: 19px;
+      padding-left: 26px;
       font-family: 'Lora', Georgia, serif;
       font-size: 10.2pt;
       line-height: 1.46;
@@ -949,7 +956,7 @@
     <div class="cover-body-wrap" style="flex: 1 1 0%; padding-bottom: 12px;">
       <div class="cover-top-bar">
         <span>HISTORYSTEP · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
-        <span>PURE NARRATIVE CLASSROOM TEXTBOOK · STAGE 1–5 EDITION</span>
+        <span>GCSE CLASSROOM TEXTBOOK</span>
       </div>
 
       
@@ -960,7 +967,7 @@
           <p class="cover-sub" style="margin-top:3px;">Royal Court, Patronage, Privy Council, Female Rule, Factional Rivalry &amp; Essex’s Rebellion</p>
         </div>
         <div class="cover-meta-pills" style="flex-direction:column; align-items:flex-end; margin-top:0;">
-          <span class="meta-chip">4 Canonical Enquiries</span>
+          <span class="meta-chip">4 Historical Enquiries</span>
           <span class="meta-chip">20 Recall Questions</span>
         </div>
       </div>
@@ -974,7 +981,7 @@
       <div class="cover-synopsis-card" style="">
         <div class="syn-head">
           <span class="syn-kicker">THE BIG STORY · c1568–1603</span>
-          <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
+          <span class="syn-tag">Curriculum Overview</span>
         </div>
         <p class="syn-body" style="font-size: 11.14pt;">Trace how Elizabeth I balanced Burghley, Leicester, Hatton, and Walsingham inside her court and Privy Council; managed parliamentary taxation, Peter Wentworth’s free-speech clashes, and monopolies; turned royal marriage diplomacy into leverage; and survived Essex’s 1601 Rebellion.</p>
       </div>
@@ -982,8 +989,8 @@
       
       <div class="cover-dir-wrap">
         <div class="dir-banner">
-          <span>CANONICAL ENQUIRY TABLE OF CONTENTS</span>
-          <span class="dir-sub-note">Two-Page Spreads · Stage 1–5 Narrative Architecture</span>
+          <span>ENQUIRY TABLE OF CONTENTS</span>
+          <span class="dir-sub-note">Two-Page Spreads · 4 Historical Enquiries</span>
         </div>
         <table class="dir-table ">
           <thead>
@@ -1002,7 +1009,7 @@
               <div class="dir-title" style="font-size: 12.09pt;">Elizabeth I’s Background, Royal Court, Patronage &amp; Key Ministers</div>
               <div class="dir-eq" style="font-size: 10.58pt;">How did Queen Elizabeth I use her court, patronage, and ministers to rule England?</div>
             </td>
-            <td class="dir-date" style="padding: 10.5px 10px; font-size: 8.84pt;">1533–1590</td>
+            <td class="dir-date" style="padding: 10.5px 10px; font-size: 8.84pt;">1533–1603</td>
             <td class="dir-pg" style="text-align: right; padding: 10.5px 10px; font-size: 9.64pt;">pp. 4–5</td>
           </tr>
 
@@ -1022,7 +1029,7 @@
               <div class="dir-title" style="font-size: 12.09pt;">Difficulties of a Female Ruler: Marriage, Suitors &amp; Propaganda</div>
               <div class="dir-eq" style="font-size: 10.58pt;">Why did remaining unmarried pose grave dangers to Elizabeth I—and how did she turn it into strength?</div>
             </td>
-            <td class="dir-date" style="padding: 10.5px 10px; font-size: 8.84pt;">1558–1592</td>
+            <td class="dir-date" style="padding: 10.5px 10px; font-size: 8.84pt;">1558–1603</td>
             <td class="dir-pg" style="text-align: right; padding: 10.5px 10px; font-size: 9.64pt;">pp. 8–9</td>
           </tr>
 
@@ -1328,7 +1335,7 @@
           <div class="hdr-kt">ELIZABETHAN ENGLAND, c1568–1603 · KT1 (c1568–1603)</div>
           <h2 class="hdr-h2">Elizabeth I’s Background, Royal Court, Patronage &amp; Key Ministers</h2>
         </div>
-        <div class="hdr-dt">1533–1590</div>
+        <div class="hdr-dt">1533–1603</div>
       </div>
 
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
@@ -1421,9 +1428,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">ELIZABETHAN ENGLAND, c1568–1603 · KT1 (c1568–1603)</div>
-          <h2 class="hdr-h2">Elizabeth I’s Background, Royal Court, Patronage &amp; Key Ministers — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Elizabeth I’s Background, Royal Court, Patronage &amp; Key Ministers — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1558–1590</div>
+        <div class="hdr-dt" style="background: var(--navy);">1558–1598</div>
       </div>
     </div>
 
@@ -1584,9 +1591,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">ELIZABETHAN ENGLAND, c1568–1603 · KT1 (c1568–1603)</div>
-          <h2 class="hdr-h2">The Privy Council, Parliament &amp; Local Government — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">The Privy Council, Parliament &amp; Local Government — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1566–1603</div>
+        <div class="hdr-dt" style="background: var(--navy);">1558–1603</div>
       </div>
     </div>
 
@@ -1654,7 +1661,7 @@
           <div class="hdr-kt">ELIZABETHAN ENGLAND, c1568–1603 · KT1 (c1568–1603)</div>
           <h2 class="hdr-h2">Difficulties of a Female Ruler: Marriage, Suitors &amp; Propaganda</h2>
         </div>
-        <div class="hdr-dt">1558–1592</div>
+        <div class="hdr-dt">1558–1603</div>
       </div>
 
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
@@ -1723,7 +1730,7 @@
             
             <div class="block-prose">
               <p class="prose-p" style="font-size: 13pt; line-height: 1.65; margin-bottom: 10px;">Within months of taking the throne, Elizabeth faced powerful <strong>suitors</strong>. Her late sister’s husband, King <strong>Philip II</strong> of Spain, offered marriage in 1559 to keep England Catholic and allied against France. Yet English subjects loathed Spain after the loss of Calais and Mary I’s burnings. Elizabeth stalled Philip politely—buying Spanish friendship long enough to pass her Protestant Religious Settlement before gently declining.</p>
-<p class="prose-p" style="font-size: 13pt; line-height: 1.65; margin-bottom: 0px;">Her heart leaned instead toward handsome English courtier <strong>Robert Dudley</strong>, later Earl of Leicester. Yet marrying an English subject carried explosive risks. When Dudley’s wife Amy Robsart was found dead at the foot of a staircase in 1560, dark rumours swept Europe. William Cecil warned that elevating Dudley would spark aristocratic rebellion, forcing Elizabeth to keep him strictly as favourite rather than husband.</p>
+<p class="prose-p" style="font-size: 13pt; line-height: 1.65; margin-bottom: 0px;">Her heart leaned instead towards handsome English courtier <strong>Robert Dudley</strong>, later Earl of Leicester. Yet marrying an English subject carried explosive risks. When Dudley’s wife Amy Robsart was found dead at the foot of a staircase in 1560, dark rumours swept Europe. William Cecil warned that elevating Dudley would spark aristocratic rebellion, forcing Elizabeth to keep him strictly as favourite rather than husband.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13pt;"><strong>2.</strong> Why did Elizabeth reject early marriage offers from Philip II and Robert Dudley?</div>
           </div>
@@ -1747,9 +1754,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">ELIZABETHAN ENGLAND, c1568–1603 · KT1 (c1568–1603)</div>
-          <h2 class="hdr-h2">Difficulties of a Female Ruler: Marriage, Suitors &amp; Propaganda — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Difficulties of a Female Ruler: Marriage, Suitors &amp; Propaganda — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1578–1592</div>
+        <div class="hdr-dt" style="background: var(--navy);">1558–1603</div>
       </div>
     </div>
 
@@ -1910,7 +1917,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">ELIZABETHAN ENGLAND, c1568–1603 · KT1 (c1568–1603)</div>
-          <h2 class="hdr-h2">Factional Rivalry, Essex’s Rebellion (1601) &amp; Late Elizabethan Rule — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Factional Rivalry, Essex’s Rebellion (1601) &amp; Late Elizabethan Rule — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1599–1603</div>
       </div>
@@ -1941,7 +1948,7 @@
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.3pt; line-height: 1.56; margin-bottom: 6px;">By January 1601, Essex House on the Strand swarmed with debt-ridden nobles and Puritans. After paying Shakespeare’s company at the Globe to perform <em>Richard II</em>—a play about toppling a weak monarch—Essex acted on 8 February 1601. When four royal councillors arrived to question him, Essex locked them inside his library and led two hundred armed supporters toward the City of London.</p>
+              <p class="prose-p" style="font-size: 12.3pt; line-height: 1.56; margin-bottom: 6px;">By January 1601, Essex House on the Strand swarmed with debt-ridden nobles and Puritans. After paying Shakespeare’s company at the Globe to perform <em>Richard II</em>—a play about toppling a weak monarch—Essex acted on 8 February 1601. When four royal councillors arrived to question him, Essex locked them inside his library and led two hundred armed supporters towards the City of London.</p>
 <p class="prose-p" style="font-size: 12.3pt; line-height: 1.56; margin-bottom: 0px;">Shouting that wicked advisers threatened his life, Essex expected London’s apprentices to rise behind him. Not a single citizen joined. Instead, Robert Cecil proclaimed him a traitor at every street corner while Bishop Bancroft’s guards barred Ludgate. Trapped by royal cannon beside the Thames, Essex surrendered that evening and died on the Tower scaffold on 25 February 1601.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.3pt;"><strong>4.</strong> Why did Essex’s Rebellion of February 1601 collapse within twelve hours?</div>
@@ -1978,7 +1985,7 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">ELIZABETHAN ENGLAND, c1568–1603 · KT1 (c1568–1603) · ACTIVE RECALL</div>
-          <h2>Master Knowledge Retrieval Quiz (Questions 1–20)</h2>
+          <h2>Master Knowledge Retrieval Quiz <span style="white-space:nowrap;">(Questions 1–20)</span></h2>
         </div>
         <div class="subpage-pill">Partner / Solo</div>
       </div>
@@ -1987,47 +1994,48 @@
         <b>Classroom &amp; Homework Retrieval Protocol:</b> Test your partner aloud or write full-sentence answers in your exercise book using the page references shown. Zero answers are printed so this classroom textbook remains reusable all year.
       </div>
 
-      <div class="quiz-grid " style="gap: 11.5px;">
+      <div class="quiz-grid " style="gap: 11.2px;">
         
-        <div class="quiz-card" style="padding: 12.4px 12px;">
+        <div class="quiz-card" style="padding: 12.1px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.88pt;"><span class="quiz-e-pill">E1</span> Enquiry 01: Elizabeth I’s Background, Royal Court, Patronage &amp; Key Ministers</span>
+            <span class="quiz-card-tt" style="font-size: 9.82pt;"><span class="quiz-e-pill">E1</span> Enquiry 01: Elizabeth I’s Background, Royal Court, Patronage &amp; Key Ministers</span>
             <span class="quiz-card-loc">pp. 4–5</span>
           </div>
-          <ol class="quiz-ol" start="1" style="font-size: 11.9pt; line-height: 1.52;">
-            <li style="margin-bottom: 5.7px;">Why was Elizabeth I imprisoned inside the Tower of London for eight weeks in 1554?</li><li style="margin-bottom: 5.7px;">How did Elizabeth’s royal court and summer progresses strengthen her authority after an unstable youth?</li><li style="margin-bottom: 5.7px;">What happened to Elizabeth I’s mother, Anne Boleyn, when Elizabeth was two years old?</li><li style="margin-bottom: 5.7px;">How did Elizabeth I usually handle pressure to enter costly wars or rash choices?</li><li style="margin-bottom: 0px;">Approximately how many people crowded around Elizabeth’s travelling royal court?</li>
+          <ol class="quiz-ol" start="1" style="font-size: 11.75pt; line-height: 1.51;">
+            <li style="margin-bottom: 5.5px;">Why was Elizabeth I imprisoned inside the Tower of London for eight weeks in 1554?</li><li style="margin-bottom: 5.5px;">How did Elizabeth’s royal court and summer progresses strengthen her authority after an unstable youth?</li><li style="margin-bottom: 5.5px;">What happened to Elizabeth I’s mother, Anne Boleyn, when Elizabeth was two years old?</li><li style="margin-bottom: 5.5px;">How did Elizabeth I usually handle pressure to enter costly wars or rash choices?</li><li style="margin-bottom: 0px;">Approximately how many people crowded around Elizabeth’s travelling royal court?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 12.4px 12px;">
+        <div class="quiz-card" style="padding: 12.1px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.88pt;"><span class="quiz-e-pill">E2</span> Enquiry 02: The Privy Council, Parliament &amp; Local Government</span>
+            <span class="quiz-card-tt" style="font-size: 9.82pt;"><span class="quiz-e-pill">E2</span> Enquiry 02: The Privy Council, Parliament &amp; Local Government</span>
             <span class="quiz-card-loc">pp. 6–7</span>
           </div>
-          <ol class="quiz-ol" start="6" style="font-size: 11.9pt; line-height: 1.52;">
-            <li style="margin-bottom: 5.7px;">Roughly how many advisers sat on Elizabeth I’s streamlined Privy Council?</li><li style="margin-bottom: 5.7px;">Where did Elizabeth’s Privy Council usually meet almost daily to oversee government?</li><li style="margin-bottom: 5.7px;">What did Elizabeth mean by her "royal prerogative"?</li><li style="margin-bottom: 5.7px;">How did Elizabeth respond when Privy Councillors pressed her to act before she wished?</li><li style="margin-bottom: 0px;">How many times did Elizabeth I summon Parliament across her forty-four-year reign?</li>
+          <ol class="quiz-ol" start="6" style="font-size: 11.75pt; line-height: 1.51;">
+            <li style="margin-bottom: 5.5px;">Roughly how many advisers sat on Elizabeth I’s streamlined Privy Council?</li><li style="margin-bottom: 5.5px;">Where did Elizabeth’s Privy Council usually meet almost daily to oversee government?</li><li style="margin-bottom: 5.5px;">What did Elizabeth mean by her “royal prerogative”?</li><li style="margin-bottom: 5.5px;">How did Elizabeth respond when Privy Councillors pressed her to act before she wished?</li><li style="margin-bottom: 0px;">How many times did Elizabeth I summon Parliament across her forty-four-year reign?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 12.4px 12px;">
+        <div class="quiz-card" style="padding: 12.1px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.88pt;"><span class="quiz-e-pill">E3</span> Enquiry 03: Difficulties of a Female Ruler: Marriage, Suitors &amp; Propaganda</span>
+            <span class="quiz-card-tt" style="font-size: 9.82pt;"><span class="quiz-e-pill">E3</span> Enquiry 03: Difficulties of a Female Ruler: Marriage, Suitors &amp; Propaganda</span>
             <span class="quiz-card-loc">pp. 8–9</span>
           </div>
-          <ol class="quiz-ol" start="11" style="font-size: 11.9pt; line-height: 1.52;">
-            <li style="margin-bottom: 5.7px;">Why did marriage present Queen Elizabeth I with an almost impossible political trap in early reign?</li><li style="margin-bottom: 5.7px;">Why did Tudor law create a special trap for a reigning queen who married?</li><li style="margin-bottom: 5.7px;">Who was Elizabeth’s Catholic cousin whom councillors feared might seize the crown if Elizabeth died suddenly?</li><li style="margin-bottom: 5.7px;">Why did Elizabeth refuse to name an official successor even when she stayed single?</li><li style="margin-bottom: 0px;">Why did King Philip II of Spain propose marriage to Elizabeth I in 1559?</li>
+          <ol class="quiz-ol" start="11" style="font-size: 11.75pt; line-height: 1.51;">
+            <li style="margin-bottom: 5.5px;">Why did marriage present Queen Elizabeth I with an almost impossible political trap in early reign?</li><li style="margin-bottom: 5.5px;">Why did Tudor law create a special trap for a reigning queen who married?</li><li style="margin-bottom: 5.5px;">Who was Elizabeth’s Catholic cousin whom councillors feared might seize the crown if Elizabeth died suddenly?</li><li style="margin-bottom: 5.5px;">Why did Elizabeth refuse to name an official successor even when she stayed single?</li><li style="margin-bottom: 0px;">Why did King Philip II of Spain propose marriage to Elizabeth I in 1559?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 12.4px 12px;">
+        <div class="quiz-card" style="padding: 12.1px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.88pt;"><span class="quiz-e-pill">E4</span> Enquiry 04: Factional Rivalry, Essex’s Rebellion (1601) &amp; Late Elizabethan Rule</span>
+            <span class="quiz-card-tt" style="font-size: 9.82pt;"><span class="quiz-e-pill">E4</span> Enquiry 04: Factional Rivalry, Essex’s Rebellion (1601) &amp; Late Elizabethan Rule</span>
             <span class="quiz-card-loc">pp. 10–11</span>
           </div>
-          <ol class="quiz-ol" start="16" style="font-size: 11.9pt; line-height: 1.52;">
-            <li style="margin-bottom: 5.7px;">In which year did Elizabeth’s veteran chief minister William Cecil (Lord Burghley) die?</li><li style="margin-bottom: 5.7px;">Why did court faction turn far more bitter during the 1590s than in earlier decades?</li><li style="margin-bottom: 5.7px;">Which two ongoing conflicts drained royal money during the 1590s?</li><li style="margin-bottom: 5.7px;">Who was Lord Burghley’s son who became Secretary of State in 1596?</li><li style="margin-bottom: 0px;">Which port raid in 1596 made Robert Devereux, Earl of Essex a cheering London hero?</li>
+          <ol class="quiz-ol" start="16" style="font-size: 11.75pt; line-height: 1.51;">
+            <li style="margin-bottom: 5.5px;">In which year did Elizabeth’s veteran chief minister William Cecil (Lord Burghley) die?</li><li style="margin-bottom: 5.5px;">Why did court faction turn far more bitter during the 1590s than in earlier decades?</li><li style="margin-bottom: 5.5px;">Which two ongoing conflicts drained royal money during the 1590s?</li><li style="margin-bottom: 5.5px;">Who was Lord Burghley’s son who became Secretary of State in 1596?</li><li style="margin-bottom: 0px;">Which port raid in 1596 made Robert Devereux, Earl of Essex a cheering London hero?</li>
           </ol>
         </div>
+        
       </div>
     </div>
 

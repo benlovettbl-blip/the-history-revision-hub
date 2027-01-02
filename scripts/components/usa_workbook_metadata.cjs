@@ -188,9 +188,9 @@ const USA_KEY_TOPICS_METADATA = {
   },
   KT3: {
     keyTopicNum: 3,
-    title: 'US Involvement in the Vietnam War, 1954–68',
-    subtitle: 'Domino Theory, Diem Regime, Gulf of Tonkin, Rolling Thunder & The Tet Offensive',
-    dateRange: '1954–1968',
+    title: 'US Involvement in the Vietnam War, 1954–75',
+    subtitle: 'Domino Theory, Diem Regime, Gulf of Tonkin, Tet Offensive & Nixon’s Vietnamisation',
+    dateRange: '1954–1975',
     paperRef: '1HI0/33 (Paper 3: Modern Depth Study)',
     heroImage: {
       src: '/units/usa/assets/sources/huey_combat_landing_vietnam.jpg',

@@ -866,8 +866,8 @@
       },
       {
         "stage": 5,
-        "prose_hash": "9eafa303fc",
-        "prose_fp": "ea9e0fd0",
+        "prose_hash": "8742c36b9f",
+        "prose_fp": "2f8515ad",
         "question_hash": "b4241ff835",
         "passage": [
           {
@@ -880,7 +880,7 @@
           },
           {
             "hint": "Brief rules, unchanged theory",
-            "bullet": "Edward III and Parliament passed street-cleaning laws against miasma → yet medical beliefs stayed unchanged for three hundred years"
+            "bullet": "Richard II's 1388 Statute of Cambridge and town councils passed street-cleaning laws against miasma → yet medical beliefs stayed unchanged for three hundred years"
           }
         ],
         "context": [
@@ -1774,8 +1774,8 @@
       },
       {
         "stage": 5,
-        "prose_hash": "9f5893649d",
-        "prose_fp": "5951c04c",
+        "prose_hash": "b2569d10a1",
+        "prose_fp": "16b38dfd",
         "question_hash": "062f6f883d",
         "passage": [
           {
@@ -1788,7 +1788,7 @@
           },
           {
             "hint": "Worldwide smallpox defeat",
-            "bullet": "Pasteur explained immunity in the 1870s → Jenner's discovery let the World Health Organization wipe out smallpox worldwide in 1980"
+            "bullet": "Pasteur's 1861 Germ Theory and 1879–81 vaccines explained immunity → Jenner's discovery let the World Health Organization wipe out smallpox worldwide in 1980"
           }
         ],
         "context": [
@@ -1815,7 +1815,7 @@
             "stem": "Pasteur's Germ Theory later explained immunity, and Jenner's vaccine enabled the World Health Organization to wipe out ____________ in ____________."
           }
         ],
-        "watch_out": "Jenner's vaccine stayed a lucky one-off success for eighty years—other diseases awaited Pasteur's Germ Theory in the 1870s."
+        "watch_out": "Jenner's vaccine stayed a lucky one-off success for decades—other diseases awaited Pasteur's 1861 Germ Theory and 1879–81 vaccine breakthroughs."
       }
     ],
     "lesson_9": [

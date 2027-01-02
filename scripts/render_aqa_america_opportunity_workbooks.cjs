@@ -534,10 +534,10 @@ function renderLessonSpread(cfg) {
         ${cfg.interpretations
           .slice(0, 2)
           .map(
-            (it) => `
+            (it, i) => `
           <div style="border: 1.2px solid #000000; border-radius: 2.5px; padding: 3.5px 6.5px; background: #f4f4f5;">
             <div style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 900; text-transform: uppercase; border-bottom: 0.8px solid #000000; padding-bottom: 1.5px; margin-bottom: 2px; line-height: 1.15;">
-              ${esc(it.label)} &bull; ${esc(it.author)}
+              ${esc(it.label || (i === 0 ? 'Interpretation A' : 'Interpretation B'))} &bull; ${esc(it.author)}
             </div>
             <div style="font-family: 'Inter', sans-serif; font-size: 7.6pt; font-style: italic; color: #000000; line-height: 1.18; margin-bottom: 2.5px;">
               ${esc(it.provenance)}

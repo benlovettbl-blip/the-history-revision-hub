@@ -2,6 +2,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 740" width="1080" height="740">
   <defs>
     <clipPath id="map-viewport"><rect x="14" y="68" width="1052" height="610" rx="8" /></clipPath>
+    <pattern id="hatch-brest" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="10" height="10" fill="#fde68a" />
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#78350f" stroke-width="2.4" />
+    </pattern>
+    <pattern id="dots-red" width="10" height="10" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#fca5a5" />
+      <circle cx="5" cy="5" r="1.4" fill="#7f1d1d" fill-opacity="0.45" />
+    </pattern>
     <style>svg g { opacity: 1 !important; }</style>
     
   </defs>

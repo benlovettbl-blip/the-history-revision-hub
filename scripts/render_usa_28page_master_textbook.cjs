@@ -178,9 +178,9 @@ const MILESTONE_SPINE = [
     ref: '2.3–2.4',
   },
   {
-    date: 'Feb–May 1961',
+    date: '1960–1961',
     title: 'The Greensboro Sit-Ins & CORE Freedom Rides',
-    desc: 'Student sit-ins sweep lunch counters across the South; interracial Freedom Riders endure bus firebombings to enforce interstate travel desegregation.',
+    desc: 'Student sit-ins (Feb 1960) sweep lunch counters across the South; interracial Freedom Riders (May 1961) endure bus firebombings to enforce interstate travel desegregation.',
     ref: '4.1–4.4',
   },
   {
@@ -1529,7 +1529,7 @@ function buildUsaHtml() {
     .spine-container::before {
       content: '';
       position: absolute;
-      left: 19.5mm;
+      left: 25.5mm;
       top: 5px;
       bottom: 5px;
       width: 1.5px;
@@ -1544,7 +1544,7 @@ function buildUsaHtml() {
       z-index: 2;
     }
     .spine-date-badge {
-      width: 18mm;
+      width: 24mm;
       text-align: right;
       font-family: var(--font-sans);
       font-size: 7.0pt;

@@ -349,7 +349,8 @@
       margin-bottom: 6px;
     }
     .subpage-num {
-      width: 60px;
+      min-width: 76px;
+      width: auto;
       background: var(--acc);
       color: #ffffff;
       border-radius: 6px;
@@ -357,25 +358,29 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 3px 2px;
+      padding: 3px 8px;
       flex-shrink: 0;
     }
-    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.08em; opacity: 0.92; }
+    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.05em; opacity: 0.92; white-space: nowrap; }
     .subpage-num span { font-size: 16.5pt; font-weight: 900; line-height: 1.1; }
     .subpage-tt {
       flex: 1;
+      min-width: 0;
       border-bottom: 3px solid var(--acc);
       padding-bottom: 3px;
     }
     .subpage-kicker {
-      font-size: 7.1pt;
+      font-size: 6.7pt;
       font-weight: 800;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.05em;
       color: var(--acc-dark);
       text-transform: uppercase;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .subpage-tt h2 {
-      font-size: 13.8pt;
+      font-size: 12.8pt;
       font-weight: 900;
       color: var(--navy);
       line-height: 1.18;
@@ -565,7 +570,7 @@
       font-weight: 900;
       letter-spacing: 0.03em;
       color: var(--acc-dark);
-      text-transform: uppercase;
+      text-transform: none;
       line-height: 1.18;
     }
     .flow-lbl {
@@ -886,7 +891,9 @@
       justify-content: flex-start;
       gap: 9px;
     }
-    .quiz-grid.quiz-grid-2col {
+    .quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) .quiz-ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; row-gap: 5px; }
+.quiz-grid.quiz-grid-2col {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
@@ -949,7 +956,7 @@
     <div class="cover-body-wrap" style="flex: 1 1 0%; padding-bottom: 12px;">
       <div class="cover-top-bar">
         <span>HISTORYSTEP · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
-        <span>PURE NARRATIVE CLASSROOM TEXTBOOK · STAGE 1–5 EDITION</span>
+        <span>GCSE CLASSROOM TEXTBOOK</span>
       </div>
 
       
@@ -960,7 +967,7 @@
           <p class="cover-sub" style="margin-top:3px;">Vesalius, Paré, Harvey, the 1665 Great Plague, Voluntary Hospitals, John Hunter &amp; Edward Jenner</p>
         </div>
         <div class="cover-meta-pills" style="flex-direction:column; align-items:flex-end; margin-top:0;">
-          <span class="meta-chip">4 Canonical Enquiries</span>
+          <span class="meta-chip">4 Historical Enquiries</span>
           <span class="meta-chip">20 Recall Questions</span>
         </div>
       </div>
@@ -974,7 +981,7 @@
       <div class="cover-synopsis-card" style="">
         <div class="syn-head">
           <span class="syn-kicker">THE BIG STORY · c1500–c1800</span>
-          <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
+          <span class="syn-tag">Curriculum Overview</span>
         </div>
         <p class="syn-body" style="font-size: 10.92pt;">Trace how Gutenberg’s printing press and the Royal Society enabled Vesalius, Ambroise Paré, and William Harvey to shatter Galenic authority; weigh 1665 Great Plague continuity against Enlightenment voluntary hospitals and John Hunter’s scientific surgery; and evaluate Edward Jenner’s 1796 smallpox vaccine.</p>
       </div>
@@ -982,8 +989,8 @@
       
       <div class="cover-dir-wrap">
         <div class="dir-banner">
-          <span>CANONICAL ENQUIRY TABLE OF CONTENTS</span>
-          <span class="dir-sub-note">Two-Page Spreads · Stage 1–5 Narrative Architecture</span>
+          <span>ENQUIRY TABLE OF CONTENTS</span>
+          <span class="dir-sub-note">Two-Page Spreads · 4 Historical Enquiries</span>
         </div>
         <table class="dir-table ">
           <thead>
@@ -1012,7 +1019,7 @@
               <div class="dir-title" style="font-size: 11.74pt;">Dealing with Disease: Great Plague of 1665, Quackery &amp; Voluntary Hospitals (Thomas Coram)</div>
               <div class="dir-eq" style="font-size: 10.31pt;">How much had everyday medical treatments and hospitals really changed between 1348 and the 1750s?</div>
             </td>
-            <td class="dir-date" style="padding: 9.7px 10px; font-size: 8.7pt;">1500–1760</td>
+            <td class="dir-date" style="padding: 9.7px 10px; font-size: 8.7pt;">1500–1790</td>
             <td class="dir-pg" style="text-align: right; padding: 9.7px 10px; font-size: 9.5pt;">pp. 6–7</td>
           </tr>
 
@@ -1065,8 +1072,24 @@
         
       <div class="ref-fig-card" style="padding: 12px 10px;">
         <div class="ref-fig-top">
+          <span class="ref-fig-name">Andreas Vesalius</span>
+          <span class="ref-fig-role">Renaissance Anatomist</span>
+        </div>
+        <p class="ref-fig-desc" style="font-size: 10.6pt; line-height: 1.48;">Shattered Galen’s anatomical monopoly and established direct human dissection as the foundation of medical training.</p>
+      </div>
+
+      <div class="ref-fig-card" style="padding: 12px 10px;">
+        <div class="ref-fig-top">
+          <span class="ref-fig-name">Ambroise Paré</span>
+          <span class="ref-fig-role">French Renaissance</span>
+        </div>
+        <p class="ref-fig-desc" style="font-size: 10.6pt; line-height: 1.48;">Demonstrated how war, chance, and careful observation could reduce surgical agony—though dirty ligatures still risked infection.</p>
+      </div>
+
+      <div class="ref-fig-card" style="padding: 12px 10px;">
+        <div class="ref-fig-top">
           <span class="ref-fig-name">William Harvey</span>
-          <span class="ref-fig-role">English Royal Physician &amp; Disc</span>
+          <span class="ref-fig-role">English Royal Physician</span>
         </div>
         <p class="ref-fig-desc" style="font-size: 10.6pt; line-height: 1.48;">Rebuilt human physiology through the scientific method and laid the essential basis for later blood transfusions and heart surgery.</p>
       </div>
@@ -1074,7 +1097,7 @@
       <div class="ref-fig-card" style="padding: 12px 10px;">
         <div class="ref-fig-top">
           <span class="ref-fig-name">Lady Mary Wortley Montagu</span>
-          <span class="ref-fig-role">British Aristocrat &amp; Pioneer o</span>
+          <span class="ref-fig-role">British Aristocrat</span>
         </div>
         <p class="ref-fig-desc" style="font-size: 10.6pt; line-height: 1.48;">Brought Britain its first preventative defence against smallpox through cross-cultural observation and personal courage.</p>
       </div>
@@ -1082,7 +1105,7 @@
       <div class="ref-fig-card" style="padding: 12px 10px;">
         <div class="ref-fig-top">
           <span class="ref-fig-name">John Hunter</span>
-          <span class="ref-fig-role">Scottish Anatomist, Scientific</span>
+          <span class="ref-fig-role">Scottish Anatomist</span>
         </div>
         <p class="ref-fig-desc" style="font-size: 10.6pt; line-height: 1.48;">Elevated eighteenth-century surgery from a manual craft into an evidence-based scientific profession.</p>
       </div>
@@ -1090,25 +1113,9 @@
       <div class="ref-fig-card" style="padding: 12px 10px;">
         <div class="ref-fig-top">
           <span class="ref-fig-name">Edward Jenner</span>
-          <span class="ref-fig-role">Gloucestershire Doctor &amp; Disco</span>
+          <span class="ref-fig-role">Gloucestershire Doctor</span>
         </div>
         <p class="ref-fig-desc" style="font-size: 10.6pt; line-height: 1.48;">Created the world’s first safe vaccine, saving millions of lives even though immunity stayed scientifically unexplained until Pasteur.</p>
-      </div>
-
-      <div class="ref-fig-card" style="padding: 12px 10px;">
-        <div class="ref-fig-top">
-          <span class="ref-fig-name">Sir James Young Simpson</span>
-          <span class="ref-fig-role">Edinburgh Professor of Midwife</span>
-        </div>
-        <p class="ref-fig-desc" style="font-size: 10.6pt; line-height: 1.48;">Conquered surgical agony—though painless deeper cuts temporarily worsened sepsis during the 1850s–1860s Black Period.</p>
-      </div>
-
-      <div class="ref-fig-card" style="padding: 12px 10px;">
-        <div class="ref-fig-top">
-          <span class="ref-fig-name">Joseph Lister</span>
-          <span class="ref-fig-role">Glasgow Surgeon &amp; Pioneer of A</span>
-        </div>
-        <p class="ref-fig-desc" style="font-size: 10.6pt; line-height: 1.48;">Solved surgical infection by applying laboratory microbiology to operating theatres.</p>
       </div>
       </div>
 
@@ -1421,7 +1428,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">BRITAIN: HEALTH &amp; THE PEOPLE · PART 2 (c1500–c1800)</div>
-          <h2 class="hdr-h2">Challenging Galen: Vesalius, Ambroise Paré &amp; William Harvey’s Circulation of Blood — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Challenging Galen: Vesalius, Ambroise Paré &amp; William Harvey’s Circulation of Blood — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1536–1700</div>
       </div>
@@ -1491,7 +1498,7 @@
           <div class="hdr-kt">BRITAIN: HEALTH &amp; THE PEOPLE · PART 2 (c1500–c1800)</div>
           <h2 class="hdr-h2">Dealing with Disease: Great Plague of 1665, Quackery &amp; Voluntary Hospitals (Thomas Coram)</h2>
         </div>
-        <div class="hdr-dt">1500–1760</div>
+        <div class="hdr-dt">1500–1790</div>
       </div>
 
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
@@ -1584,7 +1591,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">BRITAIN: HEALTH &amp; THE PEOPLE · PART 2 (c1500–c1800)</div>
-          <h2 class="hdr-h2">Dealing with Disease: Great Plague of 1665, Quackery &amp; Voluntary Hospitals (Thomas Coram) — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Dealing with Disease: Great Plague of 1665, Quackery &amp; Voluntary Hospitals (Thomas Coram) — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1665–1760</div>
       </div>
@@ -1747,9 +1754,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">BRITAIN: HEALTH &amp; THE PEOPLE · PART 2 (c1500–c1800)</div>
-          <h2 class="hdr-h2">Scientific Surgery &amp; Enlightenment Practice: John Hunter &amp; Changing Medical Training — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Scientific Surgery &amp; Enlightenment Practice: John Hunter &amp; Changing Medical Training — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1760–1800</div>
+        <div class="hdr-dt" style="background: var(--navy);">1750–1800</div>
       </div>
     </div>
 
@@ -1910,7 +1917,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">BRITAIN: HEALTH &amp; THE PEOPLE · PART 2 (c1500–c1800)</div>
-          <h2 class="hdr-h2">Prevention of Disease: Edward Jenner, Smallpox Vaccination &amp; Public Opposition — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Prevention of Disease: Edward Jenner, Smallpox Vaccination &amp; Public Opposition — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1798–1980</div>
       </div>
@@ -1919,46 +1926,46 @@
     <div class="prose-wrap">
       <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 11.5px;">
+          <div class="block-section spread-block" style="margin-bottom: 11.7px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title" style="font-size: 9.75pt;">Opposition to Vaccination: Doctors &amp; Fear</span>
+              <span class="block-title" style="font-size: 9.7pt;">Opposition to Vaccination: Doctors &amp; Fear</span>
               <span class="block-date">1798–1820</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.5pt; line-height: 1.6; margin-bottom: 6.9px;">Despite brilliant results, Jenner faced fierce <strong>opposition to vaccination</strong>. First, rich London smallpox inoculators attacked cowpox because cheap vaccination threatened their profits. Second, religious critics claimed putting animal disease into human bodies offended God. In 1802, cartoonist <strong>James Gillray</strong> captured public panic in a print showing vaccinated patients sprouting tiny cows from their skin.</p>
-<p class="prose-p" style="font-size: 12.5pt; line-height: 1.6; margin-bottom: 0px;">Scientific doubts persisted too. London’s Royal Society initially snubbed Jenner’s paper because a country doctor could not explain <em>why</em> cowpox blocked smallpox. Microbes stayed undiscovered for sixty more years. Worse, early doctors sometimes muddled cowpox with live smallpox or used dirty lancets, causing rare deaths that deepened public suspicion.</p>
+              <p class="prose-p" style="font-size: 12.4pt; line-height: 1.61; margin-bottom: 7.2px;">Despite brilliant results, Jenner faced fierce <strong>opposition to vaccination</strong>. First, rich London smallpox inoculators attacked cowpox because cheap vaccination threatened their profits. Second, religious critics claimed putting animal disease into human bodies offended God. In 1802, cartoonist <strong>James Gillray</strong> captured public panic in a print showing vaccinated patients sprouting tiny cows from their skin.</p>
+<p class="prose-p" style="font-size: 12.4pt; line-height: 1.61; margin-bottom: 0px;">Scientific doubts persisted too. London’s Royal Society initially snubbed Jenner’s paper because a country doctor could not explain <em>why</em> cowpox blocked smallpox. Microbes stayed undiscovered for sixty more years. Worse, early doctors sometimes muddled cowpox with live smallpox or used dirty lancets, causing rare deaths that deepened public suspicion.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.5pt;"><strong>3.</strong> Why did Jenner’s cowpox vaccination face such fierce opposition?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.4pt;"><strong>3.</strong> Why did Jenner’s cowpox vaccination face such fierce opposition?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 11.5px;">
+          <div class="block-section spread-block" style="margin-bottom: 11.7px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title" style="font-size: 9.75pt;">Parliament &amp; the Royal Jennerian Society</span>
+              <span class="block-title" style="font-size: 9.7pt;">Parliament &amp; the Royal Jennerian Society</span>
               <span class="block-date">1802–1840</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.5pt; line-height: 1.6; margin-bottom: 6.9px;">Falling smallpox deaths gradually won allies. Parliament awarded Jenner £10,000 in 1802 and £20,000 in 1807 (£30,000 in grants) for clinics. In 1803, royal patrons launched the <strong>Royal Jennerian Society</strong>, vaccinating over 12,000 people free and slashing London deaths by two-thirds. Abroad, Napoleon vaccinated French troops in 1805 while Spain shipped vaccine across the Atlantic.</p>
-<p class="prose-p" style="font-size: 12.5pt; line-height: 1.6; margin-bottom: 0px;">At home, a severe epidemic in 1837–1840 pushed Parliament further. The <strong>1840 Vaccination Act</strong> outlawed smallpox inoculation and funded free cowpox vaccination through Poor Law unions. Later, the <strong>1853 Compulsory Vaccination Act</strong> required infant vaccination by law, triggering fierce protests from the Anti-Vaccination League over personal freedom and dirty needles.</p>
+              <p class="prose-p" style="font-size: 12.4pt; line-height: 1.61; margin-bottom: 7.2px;">Falling smallpox deaths gradually won allies. Parliament awarded Jenner £10,000 in 1802 and £20,000 in 1807 (£30,000 in grants) for clinics. In 1803, royal patrons launched the <strong>Royal Jennerian Society</strong>, vaccinating over 12,000 people free and slashing London deaths by two-thirds. Abroad, Napoleon vaccinated French troops in 1805 while Spain shipped vaccine across the Atlantic.</p>
+<p class="prose-p" style="font-size: 12.4pt; line-height: 1.61; margin-bottom: 0px;">At home, a severe epidemic in 1837–1840 pushed Parliament further. The <strong>1840 Vaccination Act</strong> outlawed smallpox inoculation and funded free cowpox vaccination through Poor Law unions. Later, the <strong>1853 Compulsory Vaccination Act</strong> required infant vaccination by law, triggering fierce protests from the Anti-Vaccination League over personal freedom and dirty needles.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.5pt;"><strong>4.</strong> How did the Royal Jennerian Society and Parliament help vaccination spread?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.4pt;"><strong>4.</strong> How did the Royal Jennerian Society and Parliament help vaccination spread?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title" style="font-size: 9.75pt;">1853 Compulsory Act &amp; Global Legacy</span>
+              <span class="block-title" style="font-size: 9.7pt;">1853 Compulsory Act &amp; Global Legacy</span>
               <span class="block-date">1853–1980</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.5pt; line-height: 1.6; margin-bottom: 6.9px;">Many parents still skipped free clinics, so Parliament passed the <strong>1853 compulsory Vaccination Act</strong>. It legally required every British infant to be vaccinated or face fines. This marked an early crack in Victorian <em>laissez-faire</em>, putting public safety ahead of private liberty and sparking the angry Anti-Vaccination League.</p>
-<p class="prose-p" style="font-size: 12.5pt; line-height: 1.6; margin-bottom: 0px;">Local officials rarely enforced fines until the 1871 Act appointed paid Vaccination Officers. Strict enforcement quickly sent British smallpox deaths tumbling. Jenner’s breakthrough stayed unexplained until Louis Pasteur’s Germ Theory in the 1870s. Eventually, Jenner’s vaccine enabled the World Health Organization to wipe out smallpox worldwide in 1980.</p>
+              <p class="prose-p" style="font-size: 12.4pt; line-height: 1.61; margin-bottom: 7.2px;">Many parents still skipped free clinics, so Parliament passed the <strong>1853 compulsory Vaccination Act</strong>. It legally required every British infant to be vaccinated or face fines. This marked an early crack in Victorian <em>laissez-faire</em>, putting public safety ahead of private liberty and sparking the angry Anti-Vaccination League.</p>
+<p class="prose-p" style="font-size: 12.4pt; line-height: 1.61; margin-bottom: 0px;">Local officials rarely enforced fines until the 1871 Act appointed paid Vaccination Officers. Strict enforcement quickly sent British smallpox deaths tumbling. Jenner’s breakthrough stayed unexplained until Louis Pasteur’s 1861 Germ Theory and later 1879–81 vaccine work. Eventually, Jenner’s vaccine enabled the World Health Organization to wipe out smallpox worldwide in 1980.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.5pt;"><strong>5.</strong> Why was the 1853 compulsory Vaccination Act a major public health turning point?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.4pt;"><strong>5.</strong> Why was the 1853 compulsory Vaccination Act a major public health turning point?</div>
           </div>
       </div>
     </div>
@@ -1978,7 +1985,7 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">BRITAIN: HEALTH &amp; THE PEOPLE · PART 2 (c1500–c1800) · ACTIVE RECALL</div>
-          <h2>Master Knowledge Retrieval Quiz (Questions 1–20)</h2>
+          <h2>Master Knowledge Retrieval Quiz <span style="white-space:nowrap;">(Questions 1–20)</span></h2>
         </div>
         <div class="subpage-pill">Partner / Solo</div>
       </div>
@@ -2005,7 +2012,7 @@
             <span class="quiz-card-loc">pp. 6–7</span>
           </div>
           <ol class="quiz-ol" start="6" style="font-size: 11.25pt; line-height: 1.48;">
-            <li style="margin-bottom: 4.9px;">Which New World plant imported from Peru genuinely cured malaria fevers in the 1600s?</li><li style="margin-bottom: 4.9px;">Which London physician became known as "the English Hippocrates" for championing bedside observation?</li><li style="margin-bottom: 4.9px;">Why did unqualified market salesmen profit easily while bedside pioneers began replacing dusty medical books?</li><li style="margin-bottom: 4.9px;">Which 1653 English herbal book helped ordinary families use traditional plant remedies at home?</li><li style="margin-bottom: 0px;">Who were "quacks" in seventeenth- and eighteenth-century Britain?</li>
+            <li style="margin-bottom: 4.9px;">Which New World plant imported from Peru genuinely cured malaria fevers in the 1600s?</li><li style="margin-bottom: 4.9px;">Which London physician became known as “the English Hippocrates” for championing bedside observation?</li><li style="margin-bottom: 4.9px;">Why did unqualified market salesmen profit easily while bedside pioneers began replacing dusty medical books?</li><li style="margin-bottom: 4.9px;">Which 1653 English herbal book helped ordinary families use traditional plant remedies at home?</li><li style="margin-bottom: 0px;">Who were “quacks” in seventeenth- and eighteenth-century Britain?</li>
           </ol>
         </div>
 
@@ -2028,6 +2035,7 @@
             <li style="margin-bottom: 4.9px;">Roughly what percentage of eighteenth-century victims did smallpox kill?</li><li style="margin-bottom: 4.9px;">Where did Lady Mary Wortley Montagu witness smallpox inoculation in 1717?</li><li style="margin-bottom: 4.9px;">Why was eighteenth-century smallpox inoculation still dangerous?</li><li style="margin-bottom: 4.9px;">Why was cowpox vaccination far safer for communities than older smallpox inoculation?</li><li style="margin-bottom: 0px;">From which Gloucestershire milkmaid did Edward Jenner take cowpox pus on 14 May 1796?</li>
           </ol>
         </div>
+        
       </div>
     </div>
 

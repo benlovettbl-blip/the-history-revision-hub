@@ -9040,7 +9040,7 @@
             "spag_marks": 0,
             "time_minutes": 15,
             "provenance_pill": "★ High-Yield Forecast",
-            "question": "Study Sources A and C. How useful are Sources A and C to an historian studying why US involvement in Vietnam escalated between 1963 and 1965? Explain your answer using Sources A and C and your contextual knowledge. [12 marks]",
+            "question": "Study Sources A and D. How useful are Sources A and D to an historian studying why US involvement in Vietnam escalated between 1963 and 1965? Explain your answer using Sources A and D and your contextual knowledge. [12 marks]",
             "source_stimuli": [
               {
                 "label": "Source A",
@@ -16142,7 +16142,8 @@
           "caption": "Official signature of Nguyễn Thị Bình on the 1973 Paris Accords alongside her statement: “We have fought for decades only for basic independence, sovereignty and peace so foreign armies leave our soil.”",
           "target_stage": 4,
           "evidential_move": "Signals Revolutionary Resolve Outlasting US Withdrawal",
-          "story_bridge": "Recall PRG Foreign Minister Nguyễn Thị Bình's Paris signature to understand why northern and southern revolutionaries pressed their 1975 offensive once US bombers stayed grounded."
+          "story_bridge": "Recall PRG Foreign Minister Nguyễn Thị Bình's Paris signature to understand why northern and southern revolutionaries pressed their 1975 offensive once US bombers stayed grounded.",
+          "content": "“The Paris Agreement marks a great victory for the Vietnamese people in their long struggle for independence, sovereignty, unity, and territorial integrity.”"
         },
         {
           "id": "aqa_conflict_asia_l11_source_e",

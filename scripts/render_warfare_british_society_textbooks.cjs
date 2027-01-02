@@ -163,7 +163,7 @@ const MILESTONE_SPINE = [
   {
     date: '1854–1881',
     title: 'War Reporting Crisis & Cardwell’s Army Reforms',
-    desc: 'W.H. Russell’s Times dispatches and Roger Fenton’s camera expose Crimean chaos; Edward Cardwell abolishes purchase and ends branding in 1871–81.',
+    desc: 'W.H. Russell’s Times dispatches and Roger Fenton’s camera expose Crimean chaos; Edward Cardwell abolishes purchase and branding (1871), followed by Childers’s 1881 reforms.',
   },
   {
     date: '1 July 1916',
@@ -201,9 +201,9 @@ const MILESTONE_SPINE = [
     desc: 'Polaris/Trident deterrence avoids superpower clash, peacetime National Service ends (1960), and uncensored war TV transforms public attitudes.',
   },
   {
-    date: 'March 2003',
-    title: 'The Iraq War (2003) — High-Tech Coalition & Casualty Concern',
-    desc: 'GPS precision strikes and stealth warplanes defeat Saddam Hussein rapidly yet trigger London’s million-strong anti-war march and urban insurgency.',
+    date: 'Feb–Mar 2003',
+    title: 'Anti-War Protest & The Iraq War (2003)',
+    desc: 'Following London’s million-strong anti-war march (15 Feb 2003), GPS precision strikes and stealth warplanes defeat Saddam Hussein rapidly before urban insurgency erupts.',
   },
 ];
 

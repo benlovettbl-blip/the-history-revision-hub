@@ -47,7 +47,7 @@ const ERA_TEXTBOOKS = [
       ['Oct 1066', 'Hastings ends Anglo-Saxon rule; 200 Norman barons seize land'],
       ['1086', 'William’s Domesday Book surveys manors; Rouen Jews settle London'],
       ['1154–1171', 'Henry II’s Angevin Empire forms; Strongbow & Crown enter Ireland'],
-      ['1204–1215', 'King John loses Normandy at Bouvines (1214); seals Magna Carta'],
+      ['1204–1215', 'King John loses Normandy (1204), fails at Bouvines (1214) & seals Magna Carta'],
       ['1337–1420', 'Edward III opens Hundred Years’ War; Henry V wins Agincourt'],
       ['1429–1453', 'Joan of Arc & royal cannons push England back to Calais by 1453'],
     ],

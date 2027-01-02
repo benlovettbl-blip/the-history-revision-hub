@@ -1,0 +1,25 @@
+# UK GCSE Print Vision Proofread — Edexcel Medicine in Britain — Medieval Pupil Workbook
+
+- **Slug:** `edexcel_medicine_pupil_workbook_medieval`
+- **Board / Option:** Edexcel GCSE 1HI0/11
+- **Kind:** `workbook`
+- **Wave:** `edexcel-wb1`
+- **Pages Audited:** 20 pp.
+- **Totals:** **1 HIGH** · **2 MED** · **5 LOW** (8 total)
+- **Tokens:** In `19,556` · Out `1,522` · Thoughts `16,856`
+
+## Summary
+High-quality, print-ready GCSE workbook slice with accurate Edexcel 1HI0/11 tariffs and clean layout, marred only by minor booklet-pagination label errors on verso pages and a key-terms mismatch on Page 7. Overall clean print layout and accurate Edexcel 1HI0/11 tariffs across pages 17–20, with three minor copy-paste/proofreading defects on pages 17, 18, and 19. The slice is generally well-formatted with accurate Edexcel 1HI0/11 exam stems and tariffs, but contains a serious anachronism in the Page 16 Key Specification Terms box where three Renaissance (Key Topic 2) terms appear in the Medieval Black Death checklist, alongside minor 'Bridge From Left Page' pagination wording mismatches on non-facing pages.
+
+## Findings (8)
+
+| Sev | Page | Category | Finding | Suggested Fix |
+| :--- | :--- | :--- | :--- | :--- |
+| **HIGH** | 16 | `historical_fact_error` | In the 'KEY SPECIFICATION TERMS' box for KT1.5 'Case Study: Dealing with the Black Death (1348–1349)', three of the 10 core terms are anachronistic 17th-century Renaissance (Key Topic 2) terms: 'Great Plague (1665)', 'Thomas Sydenham' (1624–1689), and 'Observationes Medicae' (1676). | Replace 'Great Plague (1665)', 'Thomas Sydenham', and 'Observationes Medicae' with genuine Medieval Black Death (1348–1349) specification terms such as 'bubonic and pneumonic plague', 'quarantine', and 'pilgrimage / fasting' (or 'astrology / planetary alignment'). |
+| **MED** | 7 | `house_style_or_typo` | The 'KEY SPECIFICATION TERMS' box for KT1.2 ('Rational Explanations: Hippocrates, Galen & The Four Humours') omits core lesson terms referenced in Q1–Q5 (Hippocrates, uroscopy, miasma) and instead includes KT1.4 hospital and Church-control terms ('monastery hospitals', 'care not cure', 'Roger Bacon', 'heresy') not covered by the page's narrative questions. | Align the 10 core terms with Q1–Q5 (e.g. include Hippocrates, uroscopy, miasma, and phlebotomy/humours) or add a narrative question on hospitals and Church censorship so pupils can genuinely tick each term used in their notes. |
+| **MED** | 17 | `house_style_or_typo` | The 'Analytical Connectives' line ('On the one hand, the stated factor was significant because... • Conversely, an equally decisive factor was... • Overall, while... acted as a catalyst, the underlying driver was...') uses a causation/factor template that mismatches the Q5/6 question ('There was little progress in understanding the cause of disease...'), which assesses extent of progress/change rather than a stated causal factor. | Replace with change/continuity connectives matching the prompt (e.g., 'On the one hand, there was little progress because... • Conversely, significant progress was made when... • Overall, while continuity remained strong in..., the period saw...'). |
+| **LOW** | 6 | `house_style_or_typo` | The Q3 prompt reads 'Bridge From Left Page: Pair a specific fact from Page 4...', but Page 6 is itself an even-numbered left-hand (verso) page in booklet layout, with Page 4 on the previous spread. | Change 'Bridge From Left Page:' to 'Bridge From Page 4:' (or 'Bridge From Notes:'). |
+| **LOW** | 8 | `house_style_or_typo` | The Q4 prompt reads 'Bridge From Left Page: Select 3 specific dates, individuals, or medical breakthroughs from Page 7.', but Page 8 is an even-numbered left-hand (verso) page, so Page 7 is on the reverse side rather than the facing left page. | Change 'Bridge From Left Page:' to 'Bridge From Page 7:' (or 'Bridge From Previous Page:'). |
+| **LOW** | 9 | `house_style_or_typo` | The Question 3 prompt reads 'Bridge From Left Page: Pair a specific fact from Page 7...', but Page 9 is an odd (right-hand) page whose facing left page is Page 8, not Page 7 (the same 'Bridge From Left Page' mismatch recurs on even/left pages 12 and 14 and odd/right page 15 because each topic spans three pages). | Change the template label from 'Bridge From Left Page:' to 'Bridge From Notes:' (e.g., 'Bridge From Notes (Page 7):') across pages 9, 12, 14, and 15 so the cross-reference is accurate regardless of duplex pagination. |
+| **LOW** | 18 | `house_style_or_typo` | Question 3's prompt reads 'Bridge From Left Page: Pair a specific fact from Page 16...', but Page 18 is itself an even-numbered (left-hand) page in booklet pagination, so Page 16 is not the facing left page. | Change the label on Page 18 from 'Bridge From Left Page' to 'Bridge From Page 16' (or 'Bridge From Case Study'). |
+| **LOW** | 19 | `house_style_or_typo` | Top-right header reads 'FACTORS • TURN POINTS • ESSAY PLANS', where 'TURN POINTS' is a typo/truncation. | Change 'TURN POINTS' to 'TURNING POINTS'. |

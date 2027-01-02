@@ -56,6 +56,21 @@ function cleanQuestionStem(q) {
     .trim();
 }
 
+function formatQ1abStem(raw) {
+  const s = String(raw || '').trim();
+  const split = s.match(/^(?:1\(a\)\.?\s*)?(.+?)\s*\[2\s*marks?\]\s*1\(b\)\.?\s*(.+?)(?:\s*\[\d+\s*marks?\])?$/i);
+  if (split) {
+    const a = split[1].trim();
+    let b = split[2].trim();
+    if (b.toLowerCase() === a.toLowerCase()) {
+      b = b.replace(/^Describe one feature of\s+/i, 'Describe a second feature of ');
+    }
+    return `1(a) ${a} [2 marks] 1(b) ${b} [2 marks]`;
+  }
+  const clean = cleanQuestionStem(s.replace(/^1\(a\)\/\(b\)\.?\s*/i, ''));
+  return `1(a) & 1(b) ${clean} [2 × 2 marks]`;
+}
+
 const RAW_LESSON_VOCAB_10 = {
   0: ['Witan', 'Thegns', 'Ceorls', 'Shire reeve', 'Tithing', 'Hue and cry', 'Wergild', 'Burh', 'Geld tax', 'Trial by ordeal'],
   1: ['House of Godwin', 'Earl of Wessex', 'Embassy', 'Ponthieu', 'Relics', 'Earl Tostig', 'Danelaw', 'Morcar', '5 January 1066', 'Succession crisis'],
@@ -93,7 +108,6 @@ function adaptEeeCoverHtmlToB1(rawHtml) {
   return rawHtml
     .replace(/Early Elizabethan England,\s*1558[–-]88/g, 'Anglo-Saxon and Norman England, c1060–88')
     .replace(/Option B4 \(1HI0\/B4\)/g, 'Option B1 (1HI0/B1)')
-    .replace(/Q3 \/ Q4 &bull; How Far Agree/g, 'Q4(c) &bull; How Far Agree')
     .replace(
       /Q1<span style="font-size: 5\.7pt; color: #cbd5e1;">\(\/2\)<\/span>/g,
       'Q1(a)/(b)<span style="font-size: 5.7pt; color: #cbd5e1;">(/4)</span>',
@@ -136,7 +150,7 @@ function buildLessonConfig(lesson, globalIdx, idxInKt, ktNum) {
     })),
     vocabBank: getShuffledVocab10(globalIdx),
     q1: {
-      question: `${cleanQuestionStem(q4a ? q4a.question : '')} [4 marks]`,
+      question: formatQ1abStem(q4a ? q4a.question : ''),
       wagoll: q4a ? q4a.model || '' : '',
       options: (q4a && q4a.model_tiers && q4a.model_tiers.tier_4m && q4a.model_tiers.tier_4m.options) || [],
     },
@@ -341,7 +355,7 @@ const KT_METADATA = {
         wagoll2: 'A second feature was their exceptional military and tax autonomy. Marcher earls controlled their own sheriffs and shire courts, paid zero royal geld tax so revenues funded defence, and could build castles without seeking prior royal permission.',
       },
       q4b: {
-        tariff: 'Question 4(b) &bull; Explain Why [12 Marks]',
+        tariff: 'Question 2 &bull; Explain Why [12 Marks]',
         stem: 'Explain why the Revolt of the Earls in 1075 failed. [12 marks]',
         stimulus: ['role of Archbishop Lanfranc', 'lack of Anglo-Saxon support'],
         wagoll: 'First, Regent Archbishop Lanfranc acted with decisive intelligence, spiritual authority, and military coordination while King William remained in Normandy. Once nervous Saxon conspirator Earl Waltheof lost his nerve and confessed the Exning wedding plot—which Waltheof and Countess Judith had exposed—Lanfranc urged Roger de Breteuil to return to obedience, then formally excommunicated him, cutting rebel legitimacy while alerting royal garrisons across Mercia and East Anglia.\n\nSecond, Anglo-Saxon bishops and fyrd militia rallied loyally behind the Crown rather than joining rebellious Norman earls, bottling both risings inside separate regions. In the west, English Bishop Wulfstan of Worcester and Abbot Aethelwig of Evesham led English fyrdmen alongside Norman sheriffs to block Roger from crossing the River Severn; in the east, Odo and Geoffrey de Mandeville defeated Ralph de Gael and besieged Countess Emma inside Norwich Castle.\n\nFinally, poor rebel coordination meant King Sweyn’s 200 Danish ships under Prince Knut arrived far too late. By the time the Danish fleet reached the east coast, Norwich had surrendered and William had returned to fortify coasts, leaving Knut only to raid York Minster and sail home.',
@@ -433,7 +447,7 @@ const KT_METADATA = {
         wagoll2: 'A second feature was a sharp linguistic divide separating rulers from subjects. Anglo-Norman French became the spoken language of court, castles, and law while Latin replaced Old English in royal writs after 1070, leaving English as the everyday tongue of peasant villagers.',
       },
       q4b: {
-        tariff: 'Question 4(b) &bull; Explain Why [12 Marks]',
+        tariff: 'Question 2 &bull; Explain Why [12 Marks]',
         stem: 'Explain why relations between King William I and his son Robert broke down between 1077 and 1080. [12 marks]',
         stimulus: ['William’s refusal to share power in Normandy', 'the quarrel at L’Aigle and Siege of Gerberoy'],
         wagoll: 'First, William stubbornly refused to delegate real land, cash, or ducal authority even though Normandy barons had already recognised Robert Curthose as heir before 1066. Determined never to surrender power before death, William mocked his stocky eldest son as ‘Curthose’ (‘short-boots’) and kept him financially dependent on handouts, leaving Robert humiliated before his own young aristocratic companions.\n\nSecond, sibling rivalry with younger brothers William Rufus and Henry exploded into open rebellion after the 1077 prank at L’Aigle. When Rufus and Henry tipped dirty chamber-pot water onto Robert and his friends from an upper gallery and William failed to punish his dutiful younger sons severely, furious Robert tried to seize Rouen Castle and fled into exile across Flanders and France.\n\nFinally, foreign meddling by King Philip I of France and secret maternal funding from Queen Matilda escalated family anger into humiliating battlefield combat. Installed by Philip in the border fortress of Gerberoy to raid Normandy—while Matilda secretly sent silver behind William’s back—Robert unhorsed and wounded his own father in January 1079 before nobles and Matilda brokered an uneasy 1080 truce.',
@@ -529,7 +543,7 @@ function renderLessonSpread(cfg, leftPageNum, rightPageNum, booklet, totalPages 
           </div>
           <div style="padding: 2px 5px; border-right: 1px solid #000000; font-family: 'Inter', sans-serif; font-size: 6.2pt; line-height: 1.15;">
             <strong style="display: block; text-transform: uppercase;">2. Counter-Factors</strong>
-            <span>Include a 3rd aspect of own knowledge (2024+ cap: 11/16 if &lt;3 aspects)</span>
+            <span>Include a 3rd aspect of own knowledge (2024+ cap: 12/16 if &lt;3 aspects)</span>
           </div>
           <div style="padding: 2px 5px; font-family: 'Inter', sans-serif; font-size: 6.2pt; line-height: 1.15;">
             <strong style="display: block; text-transform: uppercase;">3. Criteria Verdict</strong>
@@ -813,7 +827,7 @@ function renderWorkoutSpread(booklet, totalPages = 16) {
     <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%;">
       <div style="border-bottom: 2px solid #000000; padding-bottom: 2.5px; margin-bottom: 4px; flex-shrink: 0;">
         <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5px;">
-          <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; text-transform: uppercase; background: #000000; color: #ffffff; padding: 1px 6px; border-radius: 2px;">Key Topic ${booklet.keyTopicNum} Exam Workout &bull; Q4(a) Two-Features Practice</span>
+          <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; text-transform: uppercase; background: #000000; color: #ffffff; padding: 1px 6px; border-radius: 2px;">Key Topic ${booklet.keyTopicNum} Exam Workout &bull; Q1(a)/(b) Features Practice</span>
           <span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 800; text-transform: uppercase;">8 Marks Total &bull; 10 Minutes</span>
         </div>
         <h2 style="font-family: 'Playfair Display', Georgia, serif; font-size: 10.2pt; color: #000000; margin: 0; font-weight: 900; line-height: 1.15;">${esc(wk.titleRight)}</h2>
@@ -824,7 +838,7 @@ function renderWorkoutSpread(booklet, totalPages = 16) {
             (dr, idx) => `
         <div style="flex: 1; min-height: 0; border: 1.3px solid #000000; border-radius: 3px; padding: 5px 8px; display: flex; flex-direction: column; background: #ffffff;">
           <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2px; gap: 8px; flex-shrink: 0;">
-            <strong style="font-family: 'Inter', sans-serif; font-size: 7.4pt; font-weight: 900; text-transform: uppercase;">Q4(a) Two-Features Drill ${idx + 1} (5 mins)</strong>
+            <strong style="font-family: 'Inter', sans-serif; font-size: 7.4pt; font-weight: 900; text-transform: uppercase;">Q1(a)/(b) Features Drill ${idx + 1} (5 mins)</strong>
             <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; border: 1.3px solid #000000; padding: 1px 6px; border-radius: 2px; background: #f4f4f5; white-space: nowrap;">Mark: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; / 4</span>
           </div>
           <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 8.9pt; font-weight: 800; color: #000000; line-height: 1.2; margin-bottom: 2px; flex-shrink: 0;">${formatMarksNowrap(esc(dr.question))}</div>
@@ -863,11 +877,11 @@ function renderColdMiniMockSpread(booklet, leftPageNum = 14, rightPageNum = 15, 
         </div>
         <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 8px;">
           <span style="font-family: 'Playfair Display', Georgia, serif; font-size: 9.4pt; font-weight: 900;">${esc(mm.title)}</span>
-          <span style="font-family: 'Inter', sans-serif; font-size: 6.4pt; font-weight: 700; white-space: nowrap;">Answer BOTH 4(a) (p. ${leftPageNum}) and 4(b) (p. ${rightPageNum}) without notes.</span>
+          <span style="font-family: 'Inter', sans-serif; font-size: 6.4pt; font-weight: 700; white-space: nowrap;">Answer BOTH Q1(a)/(b) (p. ${leftPageNum}) and Q2 (p. ${rightPageNum}) without notes.</span>
         </div>
       </div>
       <div style="margin-bottom: 4px; flex-shrink: 0;">
-        <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 9.2pt; font-weight: 900; color: #000000; line-height: 1.2;"><strong>4(a)</strong> &nbsp;${formatMarksNowrap(esc(mm.q4a.stem))}</div>
+        <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 9.2pt; font-weight: 900; color: #000000; line-height: 1.2;"><strong>1(a)/(b)</strong> &nbsp;${formatMarksNowrap(esc(mm.q4a.stem))}</div>
       </div>
       <div style="display: flex; flex-direction: column; flex: 1; min-height: 0; gap: 6px; margin-bottom: 3px;">
         <div style="flex: 1; min-height: 0; border: 1.3px solid #000000; border-radius: 3px; padding: 5px 8px; display: flex; flex-direction: column; background: #ffffff;">
@@ -896,7 +910,7 @@ function renderColdMiniMockSpread(booklet, leftPageNum = 14, rightPageNum = 15, 
           <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; text-transform: uppercase;">${mm.q4b.tariff} &bull; Unscaffolded Exam Practice (18 mins)</span>
           <span style="font-family: 'Inter', sans-serif; font-size: 7.3pt; font-weight: 900; border: 1.3px solid #000000; padding: 1px 7px; border-radius: 2px; background: #f4f4f5; white-space: nowrap;">Mark: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; / 12</span>
         </div>
-        <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 9.0pt; font-weight: 900; color: #000000; line-height: 1.2;"><strong>4(b)</strong> &nbsp;${formatMarksNowrap(esc(mm.q4b.stem))}</div>
+        <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 9.0pt; font-weight: 900; color: #000000; line-height: 1.2;"><strong>2</strong> &nbsp;${formatMarksNowrap(esc(mm.q4b.stem))}</div>
         ${stimulusBoxHtml}
       </div>
       <div data-auto-lines data-line-height="8.5" style="flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: flex-start; margin: 1px 0 4px 0;"></div>
@@ -953,13 +967,13 @@ function buildBookletHtml(ktKey) {
       isWorkout: true,
       code: `KT ${booklet.keyTopicNum}.W`,
       pages: 'pp. 12–13',
-      title: 'Chronology, Causation & Q4(a) Two-Features Workout',
-      enquiryQuestion: '8-event chronological order, 4-row cause-to-consequence matrix & two 4-mark Q4(a) feature drills.',
+      title: 'Chronology, Causation & Q1(a)/(b) Features Workout',
+      enquiryQuestion: '8-event chronological order, 4-row cause-to-consequence matrix & two 4-mark Q1(a)/(b) feature drills.',
       wCol1Label: 'Chronology',
       wCol1Marks: 8,
       wCol2Label: 'Causal',
       wCol2Marks: 4,
-      wCol3Label: '2×Q4(a)',
+      wCol3Label: '2×Q1',
       wCol3Marks: 8,
     },
   ];

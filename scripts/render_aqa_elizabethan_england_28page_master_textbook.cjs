@@ -135,7 +135,7 @@ function buildQuizQuestionsFromUnit() {
     card2: [
       'Why did Tudor statesmen fear a female monarch remaining unmarried?',
       'Which foreign Catholic king first proposed marriage to Elizabeth in 1559?',
-      'Why did Philip II’s brother-in-law and Dudley scare English Protestants?',
+      'Why did Philip II of Spain (Mary I’s widower) and Robert Dudley alarm English Protestants?',
       'Why was the 1578–81 Anjou courtship politically dangerous yet useful?',
       'Which 1590s portrait symbolism cast Elizabeth as the eternal Virgin Queen?',
       'Which two younger rivals divided Elizabeth’s court in the 1590s?',
@@ -215,8 +215,8 @@ function generateInsideFrontCover(unitData) {
         const ed = ENQUIRY_EDITORIAL[globalIdx];
         const startP = globalIdx * 2 + 4;
         const pages = 'Spread ' + (globalIdx + 1) + ' &bull; pp. ' + startP + '–' + (startP + 1);
-        const topObj = topics[idx];
-        const specPoint = topObj ? topObj.points.join(' • ') : l.specification_anchor;
+        const topObj = topics.length === ktLessons.length ? topics[idx] : null;
+        const specPoint = topObj ? topObj.points.join(' • ') : (l.specification_anchor || ed.rectoAnchor);
         return `
         <div class="inside-spec-row">
           <div class="isr-header">

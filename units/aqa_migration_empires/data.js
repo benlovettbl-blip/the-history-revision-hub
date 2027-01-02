@@ -3891,7 +3891,7 @@ const UNIT_DATA = {
             "q_num": "Q1",
             "marks": 8,
             "question_type": "aqa_utility_8",
-            "stem": "How useful is Source B to an historian studying the reasons for and reactions to Henry II’s invasion of Ireland?",
+            "stem": "How useful is Source C to an historian studying the reasons for and reactions to Henry II’s invasion of Ireland?",
             "ao": "AO3 (8 marks): Content + provenance + contextual knowledge.",
             "model_tiers": {
               "tier_2m": {
@@ -3919,7 +3919,7 @@ const UNIT_DATA = {
             },
             "id": "aqa_me_l3_exam_q1",
             "type": "aqa_utility_8",
-            "question": "How useful is Source B to an historian studying the reasons for and reactions to Henry II’s invasion of Ireland?",
+            "question": "How useful is Source C to an historian studying the reasons for and reactions to Henry II’s invasion of Ireland?",
             "spag_marks": 0,
             "time_minutes": 10,
             "tariff": "8 marks · 10 mins (AQA Paper 2A Q1)",
@@ -18133,7 +18133,7 @@ const UNIT_DATA = {
             "q_num": "Q1",
             "marks": 8,
             "question_type": "aqa_utility_8",
-            "stem": "How useful is Source D (Sam King’s account) to an historian studying the experiences of Caribbean migrants arriving on Empire Windrush in 1948?",
+            "stem": "How useful is Source A (Sam King’s account) to an historian studying the experiences of Caribbean migrants arriving on Empire Windrush in 1948?",
             "ao": "AO3 (8 marks): Content + provenance + contextual knowledge.",
             "model_tiers": {
               "tier_2m": {
@@ -18161,7 +18161,7 @@ const UNIT_DATA = {
             },
             "id": "aqa_me_l14_exam_q1",
             "type": "aqa_utility_8",
-            "question": "How useful is Source D (Sam King’s account) to an historian studying the experiences of Caribbean migrants arriving on Empire Windrush in 1948?",
+            "question": "How useful is Source A (Sam King’s account) to an historian studying the experiences of Caribbean migrants arriving on Empire Windrush in 1948?",
             "spag_marks": 0,
             "time_minutes": 10,
             "tariff": "8 marks · 10 mins (AQA Paper 2A Q1)",
@@ -18669,11 +18669,11 @@ const UNIT_DATA = {
         {
           "block_num": 4,
           "title": "San Carlos, Stanley and Military Cost",
-          "text": "<p><span class=\"para-ref\">[4.1]</span> Ten fierce weeks of sea and land combat followed across the freezing South Atlantic around the <strong>Falklands</strong>. British submarine HMS Conqueror sank the Argentine cruiser <em>General Belgrano</em> outside the declared exclusion zone, killing 323 sailors. Soon after, Argentine Exocet missiles sank HMS Sheffield and HMS Coventry inside San Carlos Water.</p><p><span class=\"para-ref\">[4.2]</span> Once ashore, Royal Marines and Paratroopers “yomped” 50 miles across icy peat bogs through fierce wintry gales. Night victories at Goose Green and Mount Tumbledown forced Argentine troops to surrender in <strong>Stanley</strong> on <strong>14 June 1982</strong>. That bitter campaign cost 255 British and 649 Argentine military lives in total.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> Ten fierce weeks of sea and land combat followed across the freezing South Atlantic around the <strong>Falklands</strong>. British submarine HMS Conqueror sank the Argentine cruiser <em>General Belgrano</em> outside the declared exclusion zone, killing 323 sailors. Soon after, Argentine Exocet missiles struck HMS Sheffield at sea while air raids sank ships including HMS Coventry near the Falklands.</p><p><span class=\"para-ref\">[4.2]</span> Once ashore, Royal Marines and Paratroopers “yomped” 50 miles across icy peat bogs through fierce wintry gales. Night victories at Goose Green and Mount Tumbledown forced Argentine troops to surrender in <strong>Stanley</strong> on <strong>14 June 1982</strong>. That bitter campaign cost 255 British and 649 Argentine military lives in total.</p>",
           "image": "/images/aqa_migration_empires/l15_b1_marines_yomping_falklands_1982.jpg",
           "image_alt": "Archival 1982 photograph of captured Argentine troops guarded by British forces on the Port Stanley waterfront after surrender",
           "caption": "Captured Argentine troops on Port Stanley pier in June 1982 after fierce fighting across the Falklands.",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> Ten fierce weeks of sea and land combat followed across the freezing South Atlantic around the <strong>Falklands</strong>. British submarine HMS Conqueror sank the Argentine cruiser <em>General Belgrano</em> outside the declared exclusion zone, killing 323 sailors. Soon after, Argentine Exocet missiles sank HMS Sheffield and HMS Coventry inside San Carlos Water.</p><p><span class=\"para-ref\">[4.2]</span> Once ashore, Royal Marines and Paratroopers “yomped” 50 miles across icy peat bogs through fierce wintry gales. Night victories at Goose Green and Mount Tumbledown forced Argentine troops to surrender in <strong>Stanley</strong> on <strong>14 June 1982</strong>. That bitter campaign cost 255 British and 649 Argentine military lives in total.</p>",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Ten fierce weeks of sea and land combat followed across the freezing South Atlantic around the <strong>Falklands</strong>. British submarine HMS Conqueror sank the Argentine cruiser <em>General Belgrano</em> outside the declared exclusion zone, killing 323 sailors. Soon after, Argentine Exocet missiles struck HMS Sheffield at sea while air raids sank ships including HMS Coventry near the Falklands.</p><p><span class=\"para-ref\">[4.2]</span> Once ashore, Royal Marines and Paratroopers “yomped” 50 miles across icy peat bogs through fierce wintry gales. Night victories at Goose Green and Mount Tumbledown forced Argentine troops to surrender in <strong>Stanley</strong> on <strong>14 June 1982</strong>. That bitter campaign cost 255 British and 649 Argentine military lives in total.</p>",
           "theme_heading": "San Carlos, Stanley and Military Cost",
           "act_title": "San Carlos, Stanley and Military Cost"
         },
@@ -18713,7 +18713,7 @@ const UNIT_DATA = {
             ],
             "continuity_anchor": "Post-Imperial Tension: Britain kept global trade, language, and Commonwealth sports links after 1947 yet wrestled with lost power until after 1982.",
             "discussion_prompt": "Class Discussion: Did the 1982 Falklands War revive outdated imperial pride, or uphold islanders’ democratic wishes?",
-            "prose_hash": "acfae5441518"
+            "prose_hash": "cb34dfcc6cae"
           },
           "content": "<p><span class=\"para-ref\">[5.1]</span> Military triumph swept <strong>Margaret Thatcher</strong> to a huge 1983 election victory as newspapers boasted Britain had finally erased its 1956 Suez shame. Crowds cheered defending small British islands against military dictatorship. Yet critics warned costly “Fortress Falklands” defences echoed stubborn imperial habits lingering from a fading global empire.</p><p><span class=\"para-ref\">[5.2]</span> Fifteen years later, lowering the British flag over <strong>Hong Kong</strong> in July 1997 formally closed Britain’s last major colonial chapter abroad. Today, the truest <strong>legacy of Empire</strong> does not rest inside distant island bases. It thrives instead through Commonwealth friendships and vibrant multicultural streets across Brixton, Leicester, and modern Britain.</p>",
           "theme_heading": "Falklands Legacy and Post-Imperial Britain",
@@ -20758,8 +20758,8 @@ const UNIT_DATA = {
             "q_num": "Q1",
             "marks": 8,
             "question_type": "aqa_utility_8",
-            "stem": "How useful is Source D to an historian studying British attitudes towards the Common Market before 1973?",
-            "question": "How useful is Source D to an historian studying Britain’s relationship with Europe before 1973?",
+            "stem": "How useful is Source C to an historian studying Britain’s relationship with the European Common Market and EU?",
+            "question": "How useful is Source C to an historian studying Britain’s relationship with the European Common Market and EU?",
             "ao": "AO3 (8 marks): Evaluate source content, provenance and contextual knowledge.",
             "id": "aqa_me_l16_exam_q0_efta",
             "type": "aqa_utility_8",

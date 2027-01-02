@@ -349,7 +349,8 @@
       margin-bottom: 6px;
     }
     .subpage-num {
-      width: 60px;
+      min-width: 76px;
+      width: auto;
       background: var(--acc);
       color: #ffffff;
       border-radius: 6px;
@@ -357,25 +358,29 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 3px 2px;
+      padding: 3px 8px;
       flex-shrink: 0;
     }
-    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.08em; opacity: 0.92; }
+    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.05em; opacity: 0.92; white-space: nowrap; }
     .subpage-num span { font-size: 16.5pt; font-weight: 900; line-height: 1.1; }
     .subpage-tt {
       flex: 1;
+      min-width: 0;
       border-bottom: 3px solid var(--acc);
       padding-bottom: 3px;
     }
     .subpage-kicker {
-      font-size: 7.1pt;
+      font-size: 6.7pt;
       font-weight: 800;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.05em;
       color: var(--acc-dark);
       text-transform: uppercase;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .subpage-tt h2 {
-      font-size: 13.8pt;
+      font-size: 12.8pt;
       font-weight: 900;
       color: var(--navy);
       line-height: 1.18;
@@ -565,7 +570,7 @@
       font-weight: 900;
       letter-spacing: 0.03em;
       color: var(--acc-dark);
-      text-transform: uppercase;
+      text-transform: none;
       line-height: 1.18;
     }
     .flow-lbl {
@@ -727,8 +732,8 @@
       line-height: 1.52;
       color: var(--ink);
       margin-bottom: 5px;
-      text-align: justify;
-      hyphens: auto;
+      text-align: left;
+      hyphens: none;
     }
     .page-lesson-ks2 .block-prose .prose-p { text-align: left; hyphens: none; }
     .block-prose .prose-p:last-child { margin-bottom: 0; break-after: avoid; page-break-after: avoid; }
@@ -886,7 +891,9 @@
       justify-content: flex-start;
       gap: 9px;
     }
-    .quiz-grid.quiz-grid-2col {
+    .quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) .quiz-ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; row-gap: 5px; }
+.quiz-grid.quiz-grid-2col {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
@@ -933,7 +940,7 @@
       white-space: nowrap;
     }
     .quiz-ol {
-      padding-left: 19px;
+      padding-left: 26px;
       font-family: 'Lora', Georgia, serif;
       font-size: 10.2pt;
       line-height: 1.46;
@@ -949,7 +956,7 @@
     <div class="cover-body-wrap" style="flex: 1 1 0%; padding-bottom: 12px;">
       <div class="cover-top-bar">
         <span>HISTORYSTEP · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
-        <span>PURE NARRATIVE CLASSROOM TEXTBOOK · STAGE 1–5 EDITION</span>
+        <span>GCSE CLASSROOM TEXTBOOK</span>
       </div>
 
       
@@ -960,7 +967,7 @@
           <p class="cover-sub" style="margin-top:3px;">Knights, Schiltrons, Longbows, Siege Cannon, Feudal Summons, Falkirk (1298) &amp; Agincourt (1415)</p>
         </div>
         <div class="cover-meta-pills" style="flex-direction:column; align-items:flex-end; margin-top:0;">
-          <span class="meta-chip">4 Canonical Enquiries</span>
+          <span class="meta-chip">4 Historical Enquiries</span>
           <span class="meta-chip">20 Recall Questions</span>
         </div>
       </div>
@@ -974,7 +981,7 @@
       <div class="cover-synopsis-card" style="">
         <div class="syn-head">
           <span class="syn-kicker">THE BIG STORY · c1250–c1500</span>
-          <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
+          <span class="syn-tag">Curriculum Overview</span>
         </div>
         <p class="syn-body" style="font-size: 11.25pt;">Trace how mounted knights yielded tactical dominance to cheap yew longbows, defensive schiltrons, and gunpowder cannon—and explore feudal summons, purveyance, chevauchée raids, Falkirk (1298), and Agincourt (1415).</p>
       </div>
@@ -982,8 +989,8 @@
       
       <div class="cover-dir-wrap">
         <div class="dir-banner">
-          <span>CANONICAL ENQUIRY TABLE OF CONTENTS</span>
-          <span class="dir-sub-note">Two-Page Spreads · Stage 1–5 Narrative Architecture</span>
+          <span>ENQUIRY TABLE OF CONTENTS</span>
+          <span class="dir-sub-note">Two-Page Spreads · 4 Historical Enquiries</span>
         </div>
         <table class="dir-table ">
           <thead>
@@ -1383,55 +1390,55 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">WARFARE &amp; BRITISH SOCIETY · MEDIEVAL WARFARE (c1250–c1500)</div>
-          <h2 class="hdr-h2">Medieval Army Composition, Weaponry &amp; Decline of the Knight, c1250–c1500 — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Medieval Army Composition, Weaponry &amp; Decline of the Knight, c1250–c1500 — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1320–1500</div>
+        <div class="hdr-dt" style="background: var(--navy);">1250–1500</div>
       </div>
     </div>
 
     <div class="prose-wrap">
       <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 15.8px;">
+          <div class="block-section spread-block" style="margin-bottom: 15.4px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title" style="font-size: 10.38pt;">Gunpowder &amp; the Development of Cannon</span>
+              <span class="block-title" style="font-size: 10.33pt;">Gunpowder &amp; the Development of Cannon</span>
               <span class="block-date">1320–1500</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.75pt; line-height: 1.7; margin-bottom: 9.1px;">While bows ruled fields, <strong>gunpowder</strong>—a mix of saltpetre, charcoal, and sulphur—launched the <strong>development of cannon</strong> across England after 1320. Early pots fired bolts inaccurately, and cast-iron hoops could burst and kill the crew.</p>
-<p class="prose-p" style="font-size: 13.75pt; line-height: 1.7; margin-bottom: 0px;">Later smiths bound thick staves to forge siege bombards like Mons Meg. They weighed tonnes and crawled on slow ox carts, making cannon useless in fast battles. Even so, heavy cannon meant tall, thin curtain walls could be battered down in days rather than long starvation sieges.</p>
+              <p class="prose-p" style="font-size: 13.65pt; line-height: 1.69; margin-bottom: 8.9px;">While bows ruled fields, <strong>gunpowder</strong>—a mix of saltpetre, charcoal, and sulphur—launched the <strong>development of cannon</strong> across England after 1320. Early pots fired bolts inaccurately, and cast-iron hoops could burst and kill the crew.</p>
+<p class="prose-p" style="font-size: 13.65pt; line-height: 1.69; margin-bottom: 0px;">Later smiths bound thick staves to forge siege bombards like Mons Meg. They weighed tonnes and crawled on slow ox carts, making cannon useless in fast battles. Even so, heavy cannon meant tall, thin curtain walls could be battered down in days rather than long starvation sieges.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.75pt;"><strong>3.</strong> How did gunpowder and early cannon affect medieval siege warfare?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.65pt;"><strong>3.</strong> How did gunpowder and early cannon affect medieval siege warfare?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 15.8px;">
+          <div class="block-section spread-block" style="margin-bottom: 15.4px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title" style="font-size: 10.38pt;">Decline of the Mounted Knight in Combat</span>
+              <span class="block-title" style="font-size: 10.33pt;">Decline of the Mounted Knight in Combat</span>
               <span class="block-date">1346–1485</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.75pt; line-height: 1.7; margin-bottom: 9.1px;">By 1340, defeats in Scotland taught English leaders about cavalry vulnerability. Trained destriers cost years of peasant rent to replace, so generals stopped blind frontal charges. Instead, war saw the steady <strong>decline of the mounted knight</strong>.</p>
-<p class="prose-p" style="font-size: 13.75pt; line-height: 1.7; margin-bottom: 0px;">To shield men, commanders ordered knights to dismount and fight on foot beside archers and billmen. At the <strong>Battle of Crécy (1346)</strong>, English longbows and dismounted knights shattered repeated French cavalry charges. Full articulated steel plate replaced older linked chainmail against arrows. By 1460, mounted riders mostly did scouting, flank raids, and pursuing broken foes.</p>
+              <p class="prose-p" style="font-size: 13.65pt; line-height: 1.69; margin-bottom: 8.9px;">By 1340, defeats in Scotland taught English leaders about cavalry vulnerability. Trained destriers cost years of peasant rent to replace, so generals stopped blind frontal charges. Instead, war saw the steady <strong>decline of the mounted knight</strong>.</p>
+<p class="prose-p" style="font-size: 13.65pt; line-height: 1.69; margin-bottom: 0px;">To shield men, commanders ordered knights to dismount and fight on foot beside archers and billmen. At the <strong>Battle of Crécy (1346)</strong>, English longbows and dismounted knights shattered repeated French cavalry charges. Full articulated steel plate replaced older linked chainmail against arrows. By 1460, mounted riders mostly did scouting, flank raids, and pursuing broken foes.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.75pt;"><strong>4.</strong> Why did English generals dismount knights to fight on foot after 1340?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.65pt;"><strong>4.</strong> Why did English generals dismount knights to fight on foot after 1340?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title" style="font-size: 10.38pt;">Weighing Continuity &amp; Change by 1500</span>
+              <span class="block-title" style="font-size: 10.33pt;">Weighing Continuity &amp; Change by 1500</span>
               <span class="block-date">1250–1500</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.75pt; line-height: 1.7; margin-bottom: 9.1px;">Across English warfare from 1250 to 1500, continuity sat beside sharp change. High social rank still determined army command as kings trusted wealthy landowners to lead retainers. Yet beneath royal banners, the actual shape of <strong>combat</strong> turned upside down.</p>
-<p class="prose-p" style="font-size: 13.75pt; line-height: 1.7; margin-bottom: 0px;">Foot archers made up three-quarters to four-fifths of Henry V’s army at Agincourt, proving yeomen toppled proud knights. Slow reload speed suited static castle walls better than moving troops, so gunpowder cannon changed sieges faster than field battles before 1500.</p>
+              <p class="prose-p" style="font-size: 13.65pt; line-height: 1.69; margin-bottom: 8.9px;">Across English warfare from 1250 to 1500, continuity sat beside sharp change. High social rank still determined army command as kings trusted wealthy landowners to lead retainers. Yet beneath royal banners, the actual shape of <strong>combat</strong> turned upside down.</p>
+<p class="prose-p" style="font-size: 13.65pt; line-height: 1.69; margin-bottom: 0px;">Foot archers made up three-quarters to four-fifths of Henry V’s army at Agincourt, proving yeomen toppled proud knights. Slow reload speed suited static castle walls better than moving troops. Heavy cannon therefore shattered siege walls like Harfleur (1415) and Castillon (1453) far sooner than they reshaped field battles before 1500.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.75pt;"><strong>5.</strong> How far had English warfare genuinely changed between 1250 and 1500?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.65pt;"><strong>5.</strong> How far had English warfare genuinely changed between 1250 and 1500?</div>
           </div>
       </div>
     </div>
@@ -1502,29 +1509,29 @@
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title" style="font-size: 10.46pt;">Recruitment in the Medieval Feudal Army</span>
+              <span class="block-title" style="font-size: 10.25pt;">Recruitment in the Medieval Feudal Army</span>
               <span class="block-date">1250–1320</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.85pt; line-height: 1.77; margin-bottom: 15px;">In 1250, raising a <strong>medieval feudal army</strong> rested on land duties. Under strict <strong>feudal duties</strong>, barons owed forty-day service limits with their knights each year. Meanwhile, Commissioners of Array under the Assize of Arms drafted villagers matched to property wealth.</p>
-<p class="prose-p" style="font-size: 14.85pt; line-height: 1.77; margin-bottom: 0px;">In reality, feudal summonses left kings short of reliable troops once distant wars in Scotland and France stretched far beyond six weeks. Knights’ 40 days expired mid-campaign and desertion was rife. Barons paid scutage tax while reluctant peasants bribed arrayers or slipped home.</p>
+              <p class="prose-p" style="font-size: 14.3pt; line-height: 1.73; margin-bottom: 13.4px;">In 1250, raising a <strong>medieval feudal army</strong> rested on land duties. Under strict <strong>feudal duties</strong>, barons owed forty-day service limits with their knights each year. Meanwhile, Commissioners of Array under the Assize of Arms drafted villagers matched to property wealth.</p>
+<p class="prose-p" style="font-size: 14.3pt; line-height: 1.73; margin-bottom: 0px;">In reality, feudal summonses left kings short of reliable troops once distant wars in Scotland and France stretched far beyond six weeks. Knights’ 40 days expired mid-campaign and desertion was rife. Barons paid scutage tax while reluctant peasants bribed arrayers or slipped home.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.85pt;"><strong>1.</strong> How did the medieval feudal army recruit soldiers, and what were its limits?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.3pt;"><strong>1.</strong> How did the medieval feudal army recruit soldiers, and what were its limits?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title" style="font-size: 10.46pt;">From Feudal Levy to Paid Indenture &amp; Militia</span>
+              <span class="block-title" style="font-size: 10.25pt;">From Feudal Levy to Paid Indenture &amp; Militia</span>
               <span class="block-date">1330–1450</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.85pt; line-height: 1.77; margin-bottom: 15px;">Faced with French wars, traditional feudal summonses largely died out after 1327 in favour of paid contract armies and hired <strong>mercenaries</strong>. Royal clerks signed formal written indentures with noble captains promising fixed numbers of mounted archers and men-at-arms.</p>
-<p class="prose-p" style="font-size: 14.85pt; line-height: 1.77; margin-bottom: 0px;">Regular pay transformed <strong>recruitment</strong> and loyalty. Archers earned 6 pence a day—double a carpenter’s wage—and men served as seasoned retinues for months with a share of ransoms. Paid contract armies stayed tougher and better disciplined than short-term feudal levies.</p>
+              <p class="prose-p" style="font-size: 14.3pt; line-height: 1.73; margin-bottom: 13.4px;">Faced with French wars, traditional feudal summonses largely died out after 1327 in favour of paid contract armies and hired <strong>mercenaries</strong>. Royal clerks signed formal written indentures with noble captains promising fixed numbers of mounted archers and men-at-arms.</p>
+<p class="prose-p" style="font-size: 14.3pt; line-height: 1.73; margin-bottom: 0px;">Regular pay transformed <strong>recruitment</strong> and loyalty. Archers earned 6 pence a day—double a carpenter’s wage—and men served as seasoned retinues for months with a share of ransoms. Unlike forty-day feudal levies, paid retinues served overseas for whole campaigns, giving English kings tougher, better-disciplined armies throughout the Hundred Years’ War.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.85pt;"><strong>2.</strong> Why did paid contracts replace feudal recruitment after 1327?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.3pt;"><strong>2.</strong> Why did paid contracts replace feudal recruitment after 1327?</div>
           </div>
       </div>
     </div>
@@ -1546,9 +1553,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">WARFARE &amp; BRITISH SOCIETY · MEDIEVAL WARFARE (c1250–c1500)</div>
-          <h2 class="hdr-h2">Feudal Recruitment, Training &amp; Impact on Civilians, c1250–c1500 — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Feudal Recruitment, Training &amp; Impact on Civilians, c1250–c1500 — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1285–1500</div>
+        <div class="hdr-dt" style="background: var(--navy);">1250–1500</div>
       </div>
     </div>
 
@@ -1709,7 +1716,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">WARFARE &amp; BRITISH SOCIETY · MEDIEVAL WARFARE (c1250–c1500)</div>
-          <h2 class="hdr-h2">Case Study — The Battle of Falkirk — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Case Study — The Battle of Falkirk — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1298–1305</div>
       </div>
@@ -1872,7 +1879,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">WARFARE &amp; BRITISH SOCIETY · MEDIEVAL WARFARE (c1250–c1500)</div>
-          <h2 class="hdr-h2">Case Study — The Battle of Agincourt — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Case Study — The Battle of Agincourt — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">Mid-Morning, 25 Oct 1415</div>
       </div>
@@ -1889,7 +1896,7 @@
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.55pt; line-height: 1.68; margin-bottom: 8.6px;">For three tense hours at Agincourt neither side moved, while hungry Englishmen hoped France would attack first. Suddenly, veteran commander Sir Thomas Erpingham gave the advance order under Henry’s orders, and archers loosed over 60,000 arrows a minute from 250 yards.</p>
+              <p class="prose-p" style="font-size: 13.55pt; line-height: 1.68; margin-bottom: 8.6px;">For three tense hours at Agincourt neither side moved, while hungry Englishmen hoped France would attack first. Suddenly, veteran commander Sir Thomas Erpingham gave the signal to advance on Henry’s order, and archers loosed over 60,000 arrows a minute from 250 yards.</p>
 <p class="prose-p" style="font-size: 13.55pt; line-height: 1.68; margin-bottom: 0px;">Proud French nobles shoved common crossbowmen to the rear and launched an unplanned cavalry charge through muddy furrows. Impaled on stakes under blinding volleys, panicked stallions crashed straight back into their own advancing footmen, leaving France defenceless.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.55pt;"><strong>3.</strong> Why did France’s proud cavalry charge fail completely at Agincourt?</div>
@@ -1940,7 +1947,7 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">WARFARE &amp; BRITISH SOCIETY · MEDIEVAL WARFARE (c1250–c1500) · ACTIVE RECALL</div>
-          <h2>Master Knowledge Retrieval Quiz (Questions 1–20)</h2>
+          <h2>Master Knowledge Retrieval Quiz <span style="white-space:nowrap;">(Questions 1–20)</span></h2>
         </div>
         <div class="subpage-pill">Partner / Solo</div>
       </div>
@@ -1949,47 +1956,48 @@
         <b>Classroom &amp; Homework Retrieval Protocol:</b> Test your partner aloud or write full-sentence answers in your exercise book using the page references shown. Zero answers are printed so this classroom textbook remains reusable all year.
       </div>
 
-      <div class="quiz-grid " style="gap: 11.7px;">
+      <div class="quiz-grid " style="gap: 11.4px;">
         
-        <div class="quiz-card" style="padding: 12.6px 12px;">
+        <div class="quiz-card" style="padding: 12.3px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.92pt;"><span class="quiz-e-pill">E1</span> Enquiry 01: Medieval Army Composition, Weaponry &amp; Decline of the Knight, c1250–c1500</span>
+            <span class="quiz-card-tt" style="font-size: 9.86pt;"><span class="quiz-e-pill">E1</span> Enquiry 01: Medieval Army Composition, Weaponry &amp; Decline of the Knight, c1250–c1500</span>
             <span class="quiz-card-loc">pp. 4–5</span>
           </div>
-          <ol class="quiz-ol" start="1" style="font-size: 12pt; line-height: 1.53;">
-            <li style="margin-bottom: 5.8px;">Which social group normally held top army command in medieval England?</li><li style="margin-bottom: 5.8px;">Who paid for a mounted knight’s horse, lance, and chainmail armour?</li><li style="margin-bottom: 5.8px;">How did medieval English social rank shape both command and combat roles between 1250 and 1460?</li><li style="margin-bottom: 5.8px;">Why were knights expected to fight bravely on horseback in early medieval battles?</li><li style="margin-bottom: 0px;">Approximately how many arrows could a skilled English longbowman loose per minute?</li>
+          <ol class="quiz-ol" start="1" style="font-size: 11.85pt; line-height: 1.52;">
+            <li style="margin-bottom: 5.6px;">Which social group normally held top army command in medieval England?</li><li style="margin-bottom: 5.6px;">Who paid for a mounted knight’s horse, lance, and chainmail armour?</li><li style="margin-bottom: 5.6px;">How did medieval English social rank shape both command and combat roles between 1250 and 1460?</li><li style="margin-bottom: 5.6px;">Why were knights expected to fight bravely on horseback in early medieval battles?</li><li style="margin-bottom: 0px;">Approximately how many arrows could a skilled English longbowman loose per minute?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 12.6px 12px;">
+        <div class="quiz-card" style="padding: 12.3px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.92pt;"><span class="quiz-e-pill">E2</span> Enquiry 02: Feudal Recruitment, Training &amp; Impact on Civilians, c1250–c1500</span>
+            <span class="quiz-card-tt" style="font-size: 9.86pt;"><span class="quiz-e-pill">E2</span> Enquiry 02: Feudal Recruitment, Training &amp; Impact on Civilians, c1250–c1500</span>
             <span class="quiz-card-loc">pp. 6–7</span>
           </div>
-          <ol class="quiz-ol" start="6" style="font-size: 12pt; line-height: 1.53;">
-            <li style="margin-bottom: 5.8px;">How many days of unpaid service did a feudal knight normally owe the English king each year?</li><li style="margin-bottom: 5.8px;">Why did medieval English kings replace forty-day feudal summonses with written military contracts after 1327?</li><li style="margin-bottom: 5.8px;">Who inspected counties to raise peasant footmen under the Assize of Arms?</li><li style="margin-bottom: 5.8px;">Why did the feudal summons fail badly during campaigns in France and Scotland?</li><li style="margin-bottom: 0px;">What were written military contracts between Edward III and noble captains called?</li>
+          <ol class="quiz-ol" start="6" style="font-size: 11.85pt; line-height: 1.52;">
+            <li style="margin-bottom: 5.6px;">How many days of unpaid service did a feudal knight normally owe the English king each year?</li><li style="margin-bottom: 5.6px;">Why did medieval English kings replace forty-day feudal summonses with written military contracts after 1327?</li><li style="margin-bottom: 5.6px;">Who inspected counties to raise peasant footmen under the Assize of Arms?</li><li style="margin-bottom: 5.6px;">Why did the feudal summons fail badly during campaigns in France and Scotland?</li><li style="margin-bottom: 0px;">What were written military contracts between Edward III and noble captains called?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 12.6px 12px;">
+        <div class="quiz-card" style="padding: 12.3px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.92pt;"><span class="quiz-e-pill">E3</span> Enquiry 03: Case Study — The Battle of Falkirk</span>
+            <span class="quiz-card-tt" style="font-size: 9.86pt;"><span class="quiz-e-pill">E3</span> Enquiry 03: Case Study — The Battle of Falkirk</span>
             <span class="quiz-card-loc">pp. 8–9</span>
           </div>
-          <ol class="quiz-ol" start="11" style="font-size: 12pt; line-height: 1.53;">
-            <li style="margin-bottom: 5.8px;">When was the Battle of Falkirk fought?</li><li style="margin-bottom: 5.8px;">Which Scottish victory in 1297 forced Edward I to lead a massive invasion north in 1298?</li><li style="margin-bottom: 5.8px;">Roughly how large was King Edward I’s English army at Falkirk?</li><li style="margin-bottom: 5.8px;">How did Edward I finally learn Wallace’s exact position at Falkirk?</li><li style="margin-bottom: 0px;">How did William Wallace shield his front line against charging horsemen?</li>
+          <ol class="quiz-ol" start="11" style="font-size: 11.85pt; line-height: 1.52;">
+            <li style="margin-bottom: 5.6px;">When was the Battle of Falkirk fought?</li><li style="margin-bottom: 5.6px;">Which Scottish victory in 1297 forced Edward I to lead a massive invasion north in 1298?</li><li style="margin-bottom: 5.6px;">Roughly how large was King Edward I’s English army at Falkirk?</li><li style="margin-bottom: 5.6px;">How did Edward I finally learn Wallace’s exact position at Falkirk?</li><li style="margin-bottom: 0px;">How did William Wallace shield his front line against charging horsemen?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 12.6px 12px;">
+        <div class="quiz-card" style="padding: 12.3px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.92pt;"><span class="quiz-e-pill">E4</span> Enquiry 04: Case Study — The Battle of Agincourt</span>
+            <span class="quiz-card-tt" style="font-size: 9.86pt;"><span class="quiz-e-pill">E4</span> Enquiry 04: Case Study — The Battle of Agincourt</span>
             <span class="quiz-card-loc">pp. 10–11</span>
           </div>
-          <ol class="quiz-ol" start="16" style="font-size: 12pt; line-height: 1.53;">
-            <li style="margin-bottom: 5.8px;">Why did Henry V invade France in August 1415?</li><li style="margin-bottom: 5.8px;">Which infectious disease severely weakened Henry’s army during the siege of Harfleur?</li><li style="margin-bottom: 5.8px;">Where was Henry V marching when blocked by the French army on 24 October 1415?</li><li style="margin-bottom: 5.8px;">Why could Henry V’s outnumbered, starving army withstand a huge French host near Calais?</li><li style="margin-bottom: 0px;">How did woodland near Agincourt and Tramecourt help Henry V’s tiny army?</li>
+          <ol class="quiz-ol" start="16" style="font-size: 11.85pt; line-height: 1.52;">
+            <li style="margin-bottom: 5.6px;">Why did Henry V invade France in August 1415?</li><li style="margin-bottom: 5.6px;">Which infectious disease severely weakened Henry’s army during the siege of Harfleur?</li><li style="margin-bottom: 5.6px;">Where was Henry V marching when blocked by the French army on 24 October 1415?</li><li style="margin-bottom: 5.6px;">Why could Henry V’s outnumbered, starving army withstand a huge French host near Calais?</li><li style="margin-bottom: 0px;">How did woodland near Agincourt and Tramecourt help Henry V’s tiny army?</li>
           </ol>
         </div>
+        
       </div>
     </div>
 

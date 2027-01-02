@@ -349,7 +349,8 @@
       margin-bottom: 6px;
     }
     .subpage-num {
-      width: 60px;
+      min-width: 76px;
+      width: auto;
       background: var(--acc);
       color: #ffffff;
       border-radius: 6px;
@@ -357,25 +358,29 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 3px 2px;
+      padding: 3px 8px;
       flex-shrink: 0;
     }
-    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.08em; opacity: 0.92; }
+    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.05em; opacity: 0.92; white-space: nowrap; }
     .subpage-num span { font-size: 16.5pt; font-weight: 900; line-height: 1.1; }
     .subpage-tt {
       flex: 1;
+      min-width: 0;
       border-bottom: 3px solid var(--acc);
       padding-bottom: 3px;
     }
     .subpage-kicker {
-      font-size: 7.1pt;
+      font-size: 6.7pt;
       font-weight: 800;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.05em;
       color: var(--acc-dark);
       text-transform: uppercase;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .subpage-tt h2 {
-      font-size: 13.8pt;
+      font-size: 12.8pt;
       font-weight: 900;
       color: var(--navy);
       line-height: 1.18;
@@ -565,7 +570,7 @@
       font-weight: 900;
       letter-spacing: 0.03em;
       color: var(--acc-dark);
-      text-transform: uppercase;
+      text-transform: none;
       line-height: 1.18;
     }
     .flow-lbl {
@@ -727,8 +732,8 @@
       line-height: 1.52;
       color: var(--ink);
       margin-bottom: 5px;
-      text-align: justify;
-      hyphens: auto;
+      text-align: left;
+      hyphens: none;
     }
     .page-lesson-ks2 .block-prose .prose-p { text-align: left; hyphens: none; }
     .block-prose .prose-p:last-child { margin-bottom: 0; break-after: avoid; page-break-after: avoid; }
@@ -886,7 +891,9 @@
       justify-content: flex-start;
       gap: 9px;
     }
-    .quiz-grid.quiz-grid-2col {
+    .quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) .quiz-ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; row-gap: 5px; }
+.quiz-grid.quiz-grid-2col {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
@@ -933,7 +940,7 @@
       white-space: nowrap;
     }
     .quiz-ol {
-      padding-left: 19px;
+      padding-left: 26px;
       font-family: 'Lora', Georgia, serif;
       font-size: 10.2pt;
       line-height: 1.46;
@@ -949,7 +956,7 @@
     <div class="cover-body-wrap" style="flex: 1 1 0%; padding-bottom: 12px;">
       <div class="cover-top-bar">
         <span>HISTORYSTEP · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
-        <span>PURE NARRATIVE CLASSROOM TEXTBOOK · STAGE 1–5 EDITION</span>
+        <span>GCSE CLASSROOM TEXTBOOK</span>
       </div>
 
       
@@ -960,7 +967,7 @@
           <p class="cover-sub" style="margin-top:3px;">Pike-and-Shot, Matchlocks to Flintlocks, Trained Bands, New Model Army, Civilians &amp; Naseby (1645)</p>
         </div>
         <div class="cover-meta-pills" style="flex-direction:column; align-items:flex-end; margin-top:0;">
-          <span class="meta-chip">4 Canonical Enquiries</span>
+          <span class="meta-chip">4 Historical Enquiries</span>
           <span class="meta-chip">20 Recall Questions</span>
         </div>
       </div>
@@ -974,7 +981,7 @@
       <div class="cover-synopsis-card" style="">
         <div class="syn-head">
           <span class="syn-kicker">THE BIG STORY · c1500–c1700</span>
-          <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
+          <span class="syn-tag">Curriculum Overview</span>
         </div>
         <p class="syn-body" style="font-size: 11.18pt;">Follow the transformation from bulky matchlock pike-and-shot squares to reliable flintlock muskets and ring bayonets—while Civil War devastation bred Trained Bands, Cromwell’s New Model Army, and Parliament’s decisive victory at Naseby.</p>
       </div>
@@ -982,8 +989,8 @@
       
       <div class="cover-dir-wrap">
         <div class="dir-banner">
-          <span>CANONICAL ENQUIRY TABLE OF CONTENTS</span>
-          <span class="dir-sub-note">Two-Page Spreads · Stage 1–5 Narrative Architecture</span>
+          <span>ENQUIRY TABLE OF CONTENTS</span>
+          <span class="dir-sub-note">Two-Page Spreads · 4 Historical Enquiries</span>
         </div>
         <table class="dir-table ">
           <thead>
@@ -1344,7 +1351,7 @@
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.9pt; line-height: 1.7; margin-bottom: 12.2px;">Early in the sixteenth century, English kings prized the longbow, yet firearms crossed from Europe and altered <strong>warfare</strong>. In 1595, Queen Elizabeth ordered county militias to retire bows for <strong>new muskets</strong>. Archers needed ten years of growth, whereas ordinary recruits learned musket drill in three weeks rather than ten years—reshaping army <strong>composition</strong>.</p>
+              <p class="prose-p" style="font-size: 13.9pt; line-height: 1.7; margin-bottom: 12.2px;">Early in the sixteenth century, English kings prized the longbow, yet firearms crossed from Europe and altered <strong>warfare</strong>. In 1595, Queen Elizabeth ordered county militias to retire bows for <strong>new muskets</strong>. Archers needed ten years of growth, whereas ordinary recruits learned musket drill in three weeks—reshaping army <strong>composition</strong>.</p>
 <p class="prose-p" style="font-size: 13.9pt; line-height: 1.7; margin-bottom: 0px;">This gunpowder <strong>weaponry</strong> transformed combat despite flaws. Matchlocks weighed twenty pounds, used wooden props, and pierced armour at eighty yards. However, rain and wind ruined loose powder and slow-match sparks, forcing forty-two drill steps to fire once per minute.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.9pt;"><strong>1.</strong> Why did early modern English armies replace the longbow with muskets?</div>
@@ -1383,9 +1390,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">WARFARE &amp; BRITISH SOCIETY · EARLY MODERN WARFARE (c1500–c1700)</div>
-          <h2 class="hdr-h2">Early Modern Weapons, Pike-and-Shot &amp; the Standing Army, c1500–c1700 — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Early Modern Weapons, Pike-and-Shot &amp; the Standing Army, c1500–c1700 — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1580–1700</div>
+        <div class="hdr-dt" style="background: var(--navy);">1500–1700</div>
       </div>
     </div>
 
@@ -1502,29 +1509,29 @@
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title" style="font-size: 10.56pt;">Elizabethan Musters &amp; Stuart Trained Bands</span>
+              <span class="block-title" style="font-size: 10.09pt;">Elizabethan Musters &amp; Stuart Trained Bands</span>
               <span class="block-date">1558–1642</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 15.1pt; line-height: 1.79; margin-bottom: 15.7px;">Under Tudor Queen Elizabeth’s Militia Act (1558), county Lords Lieutenant took charge of shire readiness. From 1573, the Crown picked sturdy locals for monthly drill inside elite <strong>Trained Bands</strong>. For foreign wars, magistrates forced poor unemployed beggars into ranks.</p>
-<p class="prose-p" style="font-size: 15.1pt; line-height: 1.79; margin-bottom: 0px;">When the English Civil Wars began in 1642, rural musters failed badly. Except for London (around 6,000–8,000 armed citizens), country Trained Bands drilled rarely, hated leaving home shires, and spent musters drinking. Forced conscripts deserted both Royalists and Parliament.</p>
+              <p class="prose-p" style="font-size: 13.9pt; line-height: 1.76; margin-bottom: 13.5px;">Under the 1558 Militia Act—passed under Mary I and enforced under Elizabeth I—county Lords Lieutenant took charge of shire readiness. From 1573, the Crown picked sturdy locals for monthly drill inside elite <strong>Trained Bands</strong>. For foreign wars, magistrates forced poor unemployed beggars into ranks.</p>
+<p class="prose-p" style="font-size: 13.9pt; line-height: 1.76; margin-bottom: 0px;">When the English Civil Wars began in 1642, rural musters failed badly. Except for London (around 6,000–8,000 armed citizens), country Trained Bands drilled rarely, hated leaving home shires, and spent musters drinking. County levies stayed tied to local squires and obsolete arms, whereas London’s Trained Bands held firm at Turnham Green in 1642. Forced conscripts deserted both sides.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 15.1pt;"><strong>1.</strong> How did Tudor recruitment work before the English Civil Wars?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.9pt;"><strong>1.</strong> How did Tudor recruitment work before the English Civil Wars?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title" style="font-size: 10.56pt;">Deadlock &amp; Founding the New Model Army</span>
+              <span class="block-title" style="font-size: 10.09pt;">Deadlock &amp; Founding the New Model Army</span>
               <span class="block-date">1644–Feb 1645</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 15.1pt; line-height: 1.79; margin-bottom: 15.7px;">By late 1644, bloody draws proved noble Parliamentary generals lacked the ruthless will to beat King Charles. Parliament passed the Self-Denying Ordinance in 1645. This law forced MPs and Lords to resign military commands so professional officers could take over.</p>
-<p class="prose-p" style="font-size: 15.1pt; line-height: 1.79; margin-bottom: 0px;">Alongside this came the <strong>New Model Army</strong>, launched in February 1645 under thirty-three-year-old General Sir Thomas Fairfax. Exempted to lead horse, Oliver Cromwell’s brilliant leadership of disciplined Ironsides cavalry proved indispensable across 22,000 Westminster-paid troops.</p>
+              <p class="prose-p" style="font-size: 13.9pt; line-height: 1.76; margin-bottom: 13.5px;">By late 1644, bloody draws proved noble Parliamentary generals lacked the ruthless will to beat King Charles. Parliament passed the Self-Denying Ordinance in 1645. This law forced MPs and Lords to resign military commands so professional officers could take over.</p>
+<p class="prose-p" style="font-size: 13.9pt; line-height: 1.76; margin-bottom: 0px;">Alongside this came the <strong>New Model Army</strong>, launched in February 1645 under thirty-three-year-old General Sir Thomas Fairfax. Exempted to lead the cavalry, Oliver Cromwell turned his disciplined Ironsides into a decisive force across 22,000 Westminster-paid troops.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 15.1pt;"><strong>2.</strong> Why did Parliament establish the New Model Army in February 1645?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.9pt;"><strong>2.</strong> Why did Parliament establish the New Model Army in February 1645?</div>
           </div>
       </div>
     </div>
@@ -1546,55 +1553,55 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">WARFARE &amp; BRITISH SOCIETY · EARLY MODERN WARFARE (c1500–c1700)</div>
-          <h2 class="hdr-h2">Recruitment, Training &amp; the New Model Army — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Recruitment, Training &amp; the New Model Army — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1645–1660</div>
+        <div class="hdr-dt" style="background: var(--navy);">1607–1660</div>
       </div>
     </div>
 
     <div class="prose-wrap">
       <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 15.4px;">
+          <div class="block-section spread-block" style="margin-bottom: 14.8px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title" style="font-size: 10.33pt;">Promotion on Merit &amp; Puritan Redcoat Discipline</span>
+              <span class="block-title" style="font-size: 10.25pt;">Promotion on Merit &amp; Puritan Redcoat Discipline</span>
               <span class="block-date">1645–1649</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.65pt; line-height: 1.69; margin-bottom: 8.9px;">Under Cromwell’s promotion rule—choosing merit over birth—Parliament’s <strong>New Model Army</strong> put skilled yeomen and tradesmen into officer sashes. Cromwell promoted skilled, committed men on merit ahead of noble birth, valuing plain captains ahead of idle earls.</p>
-<p class="prose-p" style="font-size: 13.65pt; line-height: 1.69; margin-bottom: 0px;">Foot troops wore Venetian red coats (Redcoats) under strict Laws of War banning camp vices. Swearing brought fines, drunkenness earned wooden horse rides, while desertion or looting brought tongue-boring or execution. Steady 8 pence daily pay cut desertion.</p>
+              <p class="prose-p" style="font-size: 13.5pt; line-height: 1.67; margin-bottom: 8.5px;">Under Cromwell’s promotion rule—choosing merit over birth—Parliament’s <strong>New Model Army</strong> put skilled yeomen and tradesmen into officer sashes. He promoted committed tradesmen officers like Thomas Rainsborough ahead of idle earls, funding reliable training through regular Parliamentary taxation.</p>
+<p class="prose-p" style="font-size: 13.5pt; line-height: 1.67; margin-bottom: 0px;">Foot troops wore Venetian red coats (Redcoats) under strict Laws of War banning camp vices. Swearing brought fines, drunkenness earned wooden horse rides, while desertion or looting brought tongue-boring or execution. Steady 8 pence daily pay cut desertion.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.65pt;"><strong>3.</strong> How did leadership, pay, and discipline make the New Model Army unique?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.5pt;"><strong>3.</strong> How did leadership, pay, and discipline make the New Model Army unique?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 15.4px;">
+          <div class="block-section spread-block" style="margin-bottom: 14.8px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title" style="font-size: 10.33pt;">Printed Drill Books &amp; Religious Commitment</span>
+              <span class="block-title" style="font-size: 10.25pt;">Printed Drill Books &amp; Religious Commitment</span>
               <span class="block-date">1607–1660</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.65pt; line-height: 1.69; margin-bottom: 8.9px;">Modern war forced New Model <strong>training of combatants</strong> into strict collective teamwork. Using illustrated printed books like Jacob de Gheyn’s <em>Exercise of Arms</em>, sergeants drilled companies daily so troops advanced together, turned sixteen-foot pikes, and fired volleys cleanly.</p>
-<p class="prose-p" style="font-size: 13.65pt; line-height: 1.69; margin-bottom: 0px;">Faith powered New Model drill further. Puritan soldiers carried the 16-page <em>Souldiers Pocket Bible</em> of martial Bible verses encouraging courage and discipline, convinced God backed their cause. Roughly half its infantry had to be conscripted through county quotas, yet relentless camp training welded them sharp.</p>
+              <p class="prose-p" style="font-size: 13.5pt; line-height: 1.67; margin-bottom: 8.5px;">Modern war forced New Model <strong>training of combatants</strong> into strict collective teamwork. Using illustrated printed books like Jacob de Gheyn’s <em>Exercise of Arms</em>, sergeants drilled companies daily so troops advanced together, turned sixteen-foot pikes, and fired volleys cleanly.</p>
+<p class="prose-p" style="font-size: 13.5pt; line-height: 1.67; margin-bottom: 0px;">Faith powered New Model drill further. Puritan soldiers carried the 16-page <em>Souldiers Pocket Bible</em> of martial Bible verses encouraging courage and discipline, convinced God backed their cause. Roughly half its infantry had to be conscripted through county quotas, yet relentless camp training welded them sharp.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.65pt;"><strong>4.</strong> How were New Model soldiers trained to move and shoot together?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.5pt;"><strong>4.</strong> How were New Model soldiers trained to move and shoot together?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title" style="font-size: 10.33pt;">Political Radicals &amp; Lasting Army Legacy</span>
+              <span class="block-title" style="font-size: 10.25pt;">Political Radicals &amp; Lasting Army Legacy</span>
               <span class="block-date">1647–1660</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.65pt; line-height: 1.69; margin-bottom: 8.9px;">Turning weavers and cobblers into full-time regulars brought political shocks. When MPs tried disbanding the army in 1647 without back wages, elected soldiers argued with Cromwell at Putney for democratic votes. Later, Parliament and the restored king feared a politically active, Puritan veteran army and disbanded most regiments in 1660.</p>
-<p class="prose-p" style="font-size: 13.65pt; line-height: 1.69; margin-bottom: 0px;">Senior officer posts were once again bought by wealthy nobles rather than won on merit under Charles II. Even so, the <strong>New Model Army</strong> forged three enduring British military traditions: redcoats, national pay taxation, and collective daily drill first perfected under Fairfax in 1645.</p>
+              <p class="prose-p" style="font-size: 13.5pt; line-height: 1.67; margin-bottom: 8.5px;">Turning weavers and cobblers into full-time regulars brought political shocks. When MPs tried disbanding the army in 1647 without back wages, elected soldiers argued with Cromwell at Putney for democratic votes. Later, Parliament and the restored king feared a politically active, Puritan veteran army and disbanded most regiments in 1660.</p>
+<p class="prose-p" style="font-size: 13.5pt; line-height: 1.67; margin-bottom: 0px;">Senior officer posts were once again bought by wealthy nobles rather than won on merit under Charles II. Even so, the <strong>New Model Army</strong> forged three enduring British military traditions: redcoats, national pay taxation, and collective daily drill first perfected under Fairfax in 1645.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.65pt;"><strong>5.</strong> What was the wider legacy of the New Model Army for British history?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.5pt;"><strong>5.</strong> What was the wider legacy of the New Model Army for British history?</div>
           </div>
       </div>
     </div>
@@ -1709,7 +1716,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">WARFARE &amp; BRITISH SOCIETY · EARLY MODERN WARFARE (c1500–c1700)</div>
-          <h2 class="hdr-h2">Civil War’s Impact on Civilians — Taxes, Requisitioning &amp; Sieges, c1500–c1700 — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Civil War’s Impact on Civilians — Taxes, Requisitioning &amp; Sieges, c1500–c1700 — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1642–1700</div>
       </div>
@@ -1818,7 +1825,7 @@
       
       <div class="lesson-prologue">
         <span class="prologue-kicker">THE BIG PICTURE</span>
-        <p class="prologue-txt">After three gruelling years of civil war, two rival hosts met on open Midlands hills in summer 1645. Tested veterans trusted bold speed to break untried recruits, yet steady nerve under fire would settle England's fate.</p>
+        <p class="prologue-txt">After three gruelling years of civil war, two rival hosts met on open Midlands hills in summer 1645. Tested veterans trusted bold speed to break untried recruits, yet steady nerve under fire would settle England’s fate.</p>
       </div>
     </div>
 
@@ -1872,7 +1879,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">WARFARE &amp; BRITISH SOCIETY · EARLY MODERN WARFARE (c1500–c1700)</div>
-          <h2 class="hdr-h2">Case Study — The Battle of Naseby — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Case Study — The Battle of Naseby — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">10:30am, 14 June 1645</div>
       </div>
@@ -1940,7 +1947,7 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">WARFARE &amp; BRITISH SOCIETY · EARLY MODERN WARFARE (c1500–c1700) · ACTIVE RECALL</div>
-          <h2>Master Knowledge Retrieval Quiz (Questions 1–20)</h2>
+          <h2>Master Knowledge Retrieval Quiz <span style="white-space:nowrap;">(Questions 1–20)</span></h2>
         </div>
         <div class="subpage-pill">Partner / Solo</div>
       </div>
@@ -1949,47 +1956,48 @@
         <b>Classroom &amp; Homework Retrieval Protocol:</b> Test your partner aloud or write full-sentence answers in your exercise book using the page references shown. Zero answers are printed so this classroom textbook remains reusable all year.
       </div>
 
-      <div class="quiz-grid " style="gap: 10.6px;">
+      <div class="quiz-grid " style="gap: 10.4px;">
         
-        <div class="quiz-card" style="padding: 11.4px 12px;">
+        <div class="quiz-card" style="padding: 11.2px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.68pt;"><span class="quiz-e-pill">E1</span> Enquiry 01: Early Modern Weapons, Pike-and-Shot &amp; the Standing Army, c1500–c1700</span>
+            <span class="quiz-card-tt" style="font-size: 9.64pt;"><span class="quiz-e-pill">E1</span> Enquiry 01: Early Modern Weapons, Pike-and-Shot &amp; the Standing Army, c1500–c1700</span>
             <span class="quiz-card-loc">pp. 4–5</span>
           </div>
-          <ol class="quiz-ol" start="1" style="font-size: 11.4pt; line-height: 1.49;">
-            <li style="margin-bottom: 5.1px;">In what year did Queen Elizabeth’s government formally replace longbows with firearms in county militias?</li><li style="margin-bottom: 5.1px;">Why did Elizabeth’s militias retire deadly bows for heavy matchlocks despite slow reload drills?</li><li style="margin-bottom: 5.1px;">What was the main weather weakness of a sixteenth-century matchlock musket?</li><li style="margin-bottom: 5.1px;">How fast did a typical early matchlock musketeer load and fire per minute?</li><li style="margin-bottom: 0px;">Why did armies field tight blocks of pikemen beside musketeers?</li>
+          <ol class="quiz-ol" start="1" style="font-size: 11.3pt; line-height: 1.49;">
+            <li style="margin-bottom: 5px;">In what year did Queen Elizabeth’s government formally replace longbows with firearms in county militias?</li><li style="margin-bottom: 5px;">Why did Elizabeth’s militias retire deadly bows for heavy matchlocks despite slow reload drills?</li><li style="margin-bottom: 5px;">What was the main weather weakness of a sixteenth-century matchlock musket?</li><li style="margin-bottom: 5px;">How fast did a typical early matchlock musketeer load and fire per minute?</li><li style="margin-bottom: 0px;">Why did armies field tight blocks of pikemen beside musketeers?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 11.4px 12px;">
+        <div class="quiz-card" style="padding: 11.2px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.68pt;"><span class="quiz-e-pill">E2</span> Enquiry 02: Recruitment, Training &amp; the New Model Army</span>
+            <span class="quiz-card-tt" style="font-size: 9.64pt;"><span class="quiz-e-pill">E2</span> Enquiry 02: Recruitment, Training &amp; the New Model Army</span>
             <span class="quiz-card-loc">pp. 6–7</span>
           </div>
-          <ol class="quiz-ol" start="6" style="font-size: 11.4pt; line-height: 1.49;">
-            <li style="margin-bottom: 5.1px;">Which 1558 Tudor law placed county militia readiness under royal Lords Lieutenant?</li><li style="margin-bottom: 5.1px;">What were England’s elite volunteer county militia units created from 1573 onward called?</li><li style="margin-bottom: 5.1px;">Why did early Civil War county militias fail until Parliament’s 1645 army overhaul?</li><li style="margin-bottom: 5.1px;">Which city boasted by far the best-drilled Trained Bands at the start of the Civil War?</li><li style="margin-bottom: 0px;">What did the Self-Denying Ordinance of 1645 force Members of Parliament and Lords to do?</li>
+          <ol class="quiz-ol" start="6" style="font-size: 11.3pt; line-height: 1.49;">
+            <li style="margin-bottom: 5px;">Which 1558 Tudor law placed county militia readiness under royal Lords Lieutenant?</li><li style="margin-bottom: 5px;">What were England’s elite volunteer county militia units created from 1573 onwards called?</li><li style="margin-bottom: 5px;">Why did early Civil War county militias fail until Parliament’s 1645 army overhaul?</li><li style="margin-bottom: 5px;">Which city boasted by far the best-drilled Trained Bands at the start of the Civil War?</li><li style="margin-bottom: 0px;">What did the Self-Denying Ordinance of 1645 force Members of Parliament and Lords to do?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 11.4px 12px;">
+        <div class="quiz-card" style="padding: 11.2px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.68pt;"><span class="quiz-e-pill">E3</span> Enquiry 03: Civil War’s Impact on Civilians — Taxes, Requisitioning &amp; Sieges, c1500–c1700</span>
+            <span class="quiz-card-tt" style="font-size: 9.64pt;"><span class="quiz-e-pill">E3</span> Enquiry 03: Civil War’s Impact on Civilians — Taxes, Requisitioning &amp; Sieges, c1500–c1700</span>
             <span class="quiz-card-loc">pp. 8–9</span>
           </div>
-          <ol class="quiz-ol" start="11" style="font-size: 11.4pt; line-height: 1.49;">
-            <li style="margin-bottom: 5.1px;">Approximately what proportion of adult English men served in arms at some stage during the Civil Wars (1642–51)?</li><li style="margin-bottom: 5.1px;">Approximately how many people died across Britain and Ireland from Civil War combat and disease?</li><li style="margin-bottom: 5.1px;">Why did the 1640s Civil Wars hurt ordinary English villages far worse than Tudor conflicts?</li><li style="margin-bottom: 5.1px;">How did Tudor wars under Henry VIII and Elizabeth differ geographically from the 1640s Civil Wars?</li><li style="margin-bottom: 0px;">How did Parliament’s weekly Assessment tax compare with Charles I’s peacetime taxation?</li>
+          <ol class="quiz-ol" start="11" style="font-size: 11.3pt; line-height: 1.49;">
+            <li style="margin-bottom: 5px;">Approximately what proportion of adult English men served in arms at some stage during the Civil Wars (1642–51)?</li><li style="margin-bottom: 5px;">Approximately how many people died across Britain and Ireland from Civil War combat and disease?</li><li style="margin-bottom: 5px;">Why did the 1640s Civil Wars hurt ordinary English villages far worse than Tudor conflicts?</li><li style="margin-bottom: 5px;">How did Tudor wars under Henry VIII and Elizabeth differ geographically from the 1640s Civil Wars?</li><li style="margin-bottom: 0px;">How did Parliament’s weekly Assessment tax compare with Charles I’s peacetime taxation?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 11.4px 12px;">
+        <div class="quiz-card" style="padding: 11.2px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.68pt;"><span class="quiz-e-pill">E4</span> Enquiry 04: Case Study — The Battle of Naseby</span>
+            <span class="quiz-card-tt" style="font-size: 9.64pt;"><span class="quiz-e-pill">E4</span> Enquiry 04: Case Study — The Battle of Naseby</span>
             <span class="quiz-card-loc">pp. 10–11</span>
           </div>
-          <ol class="quiz-ol" start="16" style="font-size: 11.4pt; line-height: 1.49;">
-            <li style="margin-bottom: 5.1px;">When was the decisive Battle of Naseby fought?</li><li style="margin-bottom: 5.1px;">Roughly what numerical advantage did the New Model Army hold at Naseby?</li><li style="margin-bottom: 5.1px;">Who led Colonel Okey’s ~1,000 dragoons along Sulby Hedges on Parliament’s left flank?</li><li style="margin-bottom: 5.1px;">How did Fairfax and Cromwell’s ridge deployment help decide the opening phase at Naseby?</li><li style="margin-bottom: 0px;">What fatal tactical error did Prince Rupert’s Royalist horse make after routing Ireton’s wing?</li>
+          <ol class="quiz-ol" start="16" style="font-size: 11.3pt; line-height: 1.49;">
+            <li style="margin-bottom: 5px;">When was the decisive Battle of Naseby fought?</li><li style="margin-bottom: 5px;">Roughly what numerical advantage did the New Model Army hold at Naseby?</li><li style="margin-bottom: 5px;">Who led Colonel Okey’s ~1,000 dragoons along Sulby Hedges on Parliament’s left flank?</li><li style="margin-bottom: 5px;">How did Fairfax and Cromwell’s ridge deployment help decide the opening phase at Naseby?</li><li style="margin-bottom: 0px;">What fatal tactical error did Prince Rupert’s Royalist horse make after routing Ireton’s wing?</li>
           </ol>
         </div>
+        
       </div>
     </div>
 

@@ -108,7 +108,7 @@ const RAW_LESSON_VOCAB_10 = {
   4: ['Reformation', '1550 Stranger Church', 'Duke of Alba', 'Huguenots', 'John Blanke', 'Jacques Francis', 'Reasonable Blackman', 'East India Co.', 'Royal African Co.', '1656 Readmission'],
   5: ['Evil May Day 1517', 'Egyptians Acts', 'Gypsies / Romani', 'Letters Patent', 'Statute of Artificers', 'Cornelius Vermuyden', 'Fenland drainage', 'Creechurch Lane', '1689 Toleration', 'Poor relief chests'],
   6: ['Sandwich 1561', 'River Wantsum', 'New draperies', 'Bays and says', 'Market gardening', 'St Clement’s Church', 'Canterbury 1575', 'Cathedral crypt', 'Silk & bombazine', 'Walloon consistory'],
-  7: ['1685 Fontainebleau', 'Dragonnades', '£40,000 Royal Brief', 'Spitalfields', 'Master silk weavers', 'James Houblon', 'Henri Portal', 'French Hospital', 'Watchmaking', 'Soho & Wandsworth'],
+  7: ['1685 Fontainebleau', 'Dragonnades', '£40,000 Royal Brief', 'Spitalfields', 'Master silk weavers', 'Sir John Houblon', 'Henri Portal', 'French Hospital', 'Watchmaking', 'Soho & Wandsworth'],
   8: ['Industrial Revolution', '1845–52 Great Famine', 'Irish navvies', 'Somerset Case 1772', '1807 & 1833 Acts', 'Lascars', 'Ayahs', '1881 Pogroms', 'Pale of Settlement', 'Open borders'],
   9: ['Olaudah Equiano', 'Ignatius Sancho', 'Mary Seacole', 'Orientalism', 'Strangers’ Home', 'Ayahs’ Home Hackney', 'Karl Marx', 'Clerkenwell Italians', 'German scholars', 'Punch stereotypes'],
   10: ['Albert Dock', 'Coffin ships 1847', 'Scotland Road', 'Cellar dwellings', 'Casual dockers', 'Irish typhus', 'Orange–Green riots', 'Dr William Duncan', 'Pitt St Chinatown', 'Black Atlantic sailors'],
@@ -116,7 +116,7 @@ const RAW_LESSON_VOCAB_10 = {
   12: ['1905 Aliens Act', 'Belgian refugees', 'Enemy internment', '1919 Port riots', 'Kindertransport', 'Polish Resettlement', '1948 Nationality Act', 'HMT Empire Windrush', '1962–71 Acts', '2004 EU A8 wave'],
   13: ['1936 Cable Street', 'NHS recruitment', 'London Transport', 'Colour bar', '1965 Race Relations', '1968 & 1976 Acts', 'Rivers of Blood 1968', 'National Front', 'Grunwick 1976–78', 'Jayaben Desai'],
   14: ['St Pauls Bristol', 'Bristol Omnibus Co.', 'Tilling Group', 'TGWU union', 'Roy Hackett', 'Owen Henry', 'Paul Stephenson', 'Guy Bailey', 'Learie Constantine', '28 August 1963'],
-  15: ['Highfields', 'Hosiery & footwear', 'Idi Amin 1972', '90-day expulsion', 'Mercury warning ad', 'Uganda Board', 'Belgrave Road', 'Golden Mile', 'Diwali celebrations', 'Plural city'],
+  15: ['Highfields', 'Hosiery & footwear', 'Idi Amin 1972', '90-day expulsion', 'Uganda Argus ad', 'Uganda Board', 'Belgrave Road', 'Golden Mile', 'Diwali celebrations', 'Plural city'],
   16: ['HMOs', 'Colville & Golborne', '5-year council rule', '1957 Rent Act', 'Peter Rachman', 'Furnished loophole', 'Rent Tribunal', 'Bruce Kenrick', '1963 NHHT', 'Portobello Road'],
   17: ['All Saints Road', 'Pardner (sou-sou)', 'Banker & hand', 'Shebeens', 'Count Suckle', 'Calypso & ska', 'Saltfish & yams', 'Mangrove No. 8', 'Domino clubs', 'Westbourne Park'],
   18: ['Teddy Boys', 'Bramley Road', 'Aug–Sept 1958 Riots', 'Justice Salmon', '4-year sentences', 'Kelso Cochrane', '17 May 1959', 'Kensal Green', 'Oswald Mosley UM', '1959 Election'],
@@ -256,7 +256,7 @@ const NOTTING_HILL_4P_EXTRAS = {
     followUpC: {
       badge: 'SOURCE C',
       subtitle: 'Confidential Home Office / Metropolitan Police Memo on Mangrove Nine Verdict (TNA HO 325 / MEPO 31)',
-      date: 'December 1970',
+      date: 'December 1971',
       type: 'written',
       extract: 'Following twelve searches of Frank Crichlow’s Mangrove restaurant on All Saints Road which yielded no prohibited drugs, the acquittal of all nine defendants on the count of incitement to riot—coupled with Judge Clarke’s public remark that the trial had “regrettably shown evidence of racial hatred on both sides”—has caused grave concern at New Scotland Yard, as Black Power speakers are already hailing the verdict as proof of police prejudice in F Division.',
       stem: 'How could you follow up Source C to find out more about Black activism and police harassment of the Mangrove Restaurant in Notting Hill, 1968–70?',
@@ -421,7 +421,7 @@ const ERA_METADATA = {
     runningFooterRight: 'Key Topic 2: Migration in Early Modern England, c1500–c1700',
     lessonIndices: [4, 5, 6, 7],
     anchorDates: [
-      { date: '1507–17', event: 'John Blanke wage petition (1507); London Evil May Day riots (1517)' },
+      { date: '1510–17', event: 'John Blanke wage petition to Henry VIII (1510); Evil May Day riots (1517)' },
       { date: '1550', event: 'Edward VI charters Austin Friars Dutch &amp; French Stranger Churches' },
       { date: '1561–75', event: 'Flemish/Walloon weavers revive Sandwich (1561) &amp; Canterbury (1575)' },
       { date: '1626–50s', event: 'Cornelius Vermuyden drains the Fens amid local ‘Fen Tiger’ sabotage' },
@@ -462,15 +462,15 @@ const ERA_METADATA = {
     },
     workout: {
       kicker: 'Key Topic 2 Consolidation • Chronology & Causation',
-      titleLeft: 'Sequencing Early Modern Refuge, Trade & Settlement (1507–1694)',
+      titleLeft: 'Sequencing Early Modern Refuge, Trade & Settlement (1510–1694)',
       specColLabel: 'Key Topic 2 Early Modern Event (c1500–c1700)',
       chronologyItems: [
         { letter: 'A', event: 'Louis XIV issues the Edict of Fontainebleau, driving 40,000–50,000 Huguenots to England', year: '1685', order: 7 },
-        { letter: 'B', event: 'Royal trumpeter John Blanke successfully petitions Henry VIII to double his daily court wages', year: '1507', order: 1 },
+        { letter: 'B', event: 'Royal trumpeter John Blanke successfully petitions Henry VIII to double his daily court wages', year: '1510', order: 1 },
         { letter: 'C', event: 'Oliver Cromwell permits informal Jewish readmission after Menasseh ben Israel’s petition', year: '1655–56', order: 6 },
         { letter: 'D', event: 'Queen Elizabeth I grants Letters Patent inviting Flemish weavers to settle in Sandwich', year: '1561', order: 4 },
         { letter: 'E', event: 'London apprentices riot against foreign merchants and artisans on Evil May Day', year: '1517', order: 2 },
-        { letter: 'F', event: 'Huguenot financier Sir James Houblon becomes first Governor of the new Bank of England', year: '1694', order: 8 },
+        { letter: 'F', event: 'Huguenot financier Sir John Houblon becomes first Governor of the new Bank of England', year: '1694', order: 8 },
         { letter: 'G', event: 'King Edward VI charters London’s Dutch and French Protestant Stranger churches', year: '1550', order: 3 },
         { letter: 'H', event: 'Charles I hires Dutch engineer Cornelius Vermuyden to drain Hatfield Chase and the Fens', year: '1626', order: 5 },
       ],
@@ -578,12 +578,12 @@ const ERA_METADATA = {
       ],
       titleRight: 'Paper 1 Section B Question 3 Comparison Drills (4 + 4 = 8 Marks)',
       drill1: {
-        question: 'Explain one way in which the experience of Irish migrants in nineteenth-century Liverpool (c1845–1900) was similar to the experience of Jewish migrants in the East End of London in the late nineteenth century. [4 marks]',
+        question: 'Explain one way in which the experience of Jewish migrants in the East End of London (c1881–1900) was similar to the experience of Huguenot migrants in Spitalfields (c1685–1700). [4 marks]',
         wagoll: 'One clear similarity was severe urban overcrowding paired with scapegoating for housing and job pressures. In Liverpool after 1845, impoverished Irish families crowded damp Scotland Road cellar dwellings and competed for casual dock shifts amid hostile press stereotypes. Similarly, in Whitechapel and Spitalfields after 1881, Russian Jewish families packed subdivided rookeries and tailoring workshops while the British Brothers’ League blamed them for high ‘key-money’ rents.',
       },
       drill2: {
-        question: 'Explain one way in which the role of the government toward migration in c1826–1900 was different from the role of the monarchy in c1550–1700. [4 marks]',
-        wagoll: 'One major difference lay between laissez-faire open borders without state direction versus targeted royal charters and religious regulation. Between 1550 and 1700, monarchs actively regulated newcomers through Letters Patent (Sandwich 1561), Royal Briefs for Huguenots, and restrictive Egyptians Acts. By contrast, between 1826 and 1900 Victorian governments enforced zero peacetime passport controls, neither funding refugees with state grants nor expelling a single person.',
+        question: 'Explain one way in which the role of the government toward migration in c1700–c1900 was different from the role of the monarchy in c1550–1700. [4 marks]',
+        wagoll: 'One major difference lay between laissez-faire open borders without state direction versus targeted royal charters and religious regulation. Between 1550 and 1700, monarchs actively regulated newcomers through Letters Patent (Sandwich 1561), Royal Briefs for Huguenots, and restrictive Egyptians Acts. By contrast, across c1700–c1900 (and especially after 1826) Victorian governments enforced zero peacetime passport controls, neither funding refugees with state grants nor expelling a single person.',
       },
     },
     miniMock: {
@@ -714,7 +714,7 @@ const ERA_METADATA = {
       { date: 'Jan &amp; May 1959', event: 'Claudia Jones’s St Pancras Carnival (Jan); Kelso Cochrane murder (17 May)' },
       { date: '1963', event: 'Rev. Bruce Kenrick founds Notting Hill Housing Trust (NHHT)' },
       { date: 'Sept 1966', event: 'Rhaune Laslett’s Notting Hill Fayre &amp; Henderson’s steelband march' },
-      { date: 'Aug–Dec 1970', event: 'Mangrove Nine march (9 Aug) &amp; 55-day Old Bailey riot acquittals' },
+      { date: '1970–1971', event: 'Mangrove Nine march (9 Aug 1970) &amp; 55-day Old Bailey acquittals (Dec 1971)' },
     ],
     cover: {
       imgRel: '/images/migrants_britain/l17_banner_portobello_road_market_notting_hill.jpg',
@@ -725,7 +725,7 @@ const ERA_METADATA = {
       repository: 'Wikimedia Commons (CC BY 2.0)',
       heading: 'Slums, Resilience & Civil Rights in W11',
       para1: 'After 1948, colour bars and Kensington’s five-year council residency rule steered Caribbean newcomers into crowded Victorian terraces around Colville, Golborne, and Portobello Road—where landlords like Peter Rachman exploited the 1957 Rent Act.',
-      para2: 'Residents fought back through ‘pardner’ savings pools, Bruce Kenrick’s 1963 Housing Trust, basement sound systems, the 1959/1966 Carnival, solidarity after Kelso Cochrane’s 1959 murder, and the 1970 Mangrove Nine Old Bailey victory.',
+      para2: 'Residents fought back through ‘pardner’ savings pools, Bruce Kenrick’s 1963 Housing Trust, basement sound systems, the 1959/1966 Carnival, solidarity after Kelso Cochrane’s 1959 murder, and the 1971 Mangrove Nine Old Bailey victory.',
       title: 'Portobello Road Market, Notting Hill W11 — Heartbeat of the Community',
       discussionPrompt: 'How did W11’s Caribbean community transform overcrowded slum streets into an enduring hub of Carnival and British civil rights?',
       hubUrl: `${HUB_BASE}/?view=lessons&unit=migrants_britain&lesson=lesson_17`,
@@ -736,7 +736,7 @@ const ERA_METADATA = {
       { num: 3, date: '1950s–1968', title: 'Portobello Rd, ‘Pardner’ & All Saints Rd', kt: 'KT 5.1', leftCue: 'Weekly Sou-Sou Savings Pools', rightCue: 'Shebeens, Calypso, Ska & Mangrove', teacherLeft: 'Excluded from bank loans, 20 neighbours pooled £5 ‘hands’ to buy W11 leases and patronised Portobello market.', teacherRight: 'Count Suckle’s sound systems, cafes, and Frank Crichlow’s El Rio & Mangrove (1968) anchored W11 culture.' },
       { num: 4, date: 'AUG–SEPT 1958', title: 'Notting Hill Racial Riots', kt: 'KT 5.1', leftCue: 'Latimer/Bramley Rd Teddy Boy Mobs', rightCue: 'Blenheim Cres Defence & Justice Salmon', teacherLeft: 'Seven nights of white mob violence hit Black homes around Bramley Road; residents organised community defence.', teacherRight: 'Justice Salmon jailed 9 white attackers for 4 years, while police denied racism and arrested Black defenders.' },
       { num: 5, date: 'MAY–OCT 1959', title: 'Kelso Cochrane & Oswald Mosley Defeated', kt: 'KT 5.1', leftCue: '17 May Murder & Police ‘Robbery’ Claim', rightCue: '1,200 Mourners & 8.1% Mosley Defeat', teacherLeft: 'Antiguan carpenter Kelso Cochrane’s unsolved Southam St murder exposed police denial despite WDL slogans.', teacherRight: '1,200 Black and white mourners marched to Kensal Green; voters humiliated fascist Mosley in October 1959.' },
-      { num: 6, date: '1959–DEC 1970', title: 'Carnival Roots & The Mangrove Nine Trial', kt: 'KT 5.1/2', leftCue: 'Claudia Jones (1959) & Laslett (1966)', rightCue: '12 Raids → 55-Day Old Bailey Victory', teacherLeft: 'Jones’s 1959 indoor Carnival and Laslett/Henderson’s 1966 street Fayre turned W11 into Britain’s Carnival capital.', teacherRight: 'After 12 empty raids and a 9 Aug 1970 march, all Mangrove Nine won riot acquittals and exposed Met Police prejudice.' },
+      { num: 6, date: '1959–DEC 1971', title: 'Carnival Roots & The Mangrove Nine Trial', kt: 'KT 5.1/2', leftCue: 'Claudia Jones (1959) & Laslett (1966)', rightCue: '12 Raids → 55-Day Old Bailey Victory (1971)', teacherLeft: 'Jones’s 1959 indoor Carnival and Laslett/Henderson’s 1966 street Fayre turned W11 into Britain’s Carnival capital.', teacherRight: 'After 12 empty raids and a 9 Aug 1970 march, all Mangrove Nine won riot acquittals in Dec 1971 and exposed Met Police prejudice.' },
     ],
   },
 };
@@ -949,7 +949,7 @@ function renderMbFrontCover(booklet, imgMap) {
       <div style="background: #ffffff; border: 1.2px solid #cbd5e1; border-top: 2.8px solid #0f766e; border-radius: 3px; padding: 5px 7px;">
         <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2px;">
           <span style="background: #0f172a; color: #5eead4; font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 900; padding: 1px 5px; border-radius: 2px;">Q4 &bull; 12 MARKS</span>
-          <span style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 800; color: #0f766e;">18 mins</span>
+          <span style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 800; color: #0f766e;">15 mins</span>
         </div>
         <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 9.5pt; font-weight: 900; color: #0f172a; margin-bottom: 2px;">Explain Why (Causation)</div>
         <div style="font-family: 'Inter', sans-serif; font-size: 7.9pt; line-height: 1.26; color: #1e293b;">Write 3 PEEL paragraphs explaining why change or continuity happened, adding own knowledge beyond stimulus.</div>

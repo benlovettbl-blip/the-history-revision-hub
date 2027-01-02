@@ -349,7 +349,8 @@
       margin-bottom: 6px;
     }
     .subpage-num {
-      width: 60px;
+      min-width: 76px;
+      width: auto;
       background: var(--acc);
       color: #ffffff;
       border-radius: 6px;
@@ -357,25 +358,29 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 3px 2px;
+      padding: 3px 8px;
       flex-shrink: 0;
     }
-    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.08em; opacity: 0.92; }
+    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.05em; opacity: 0.92; white-space: nowrap; }
     .subpage-num span { font-size: 16.5pt; font-weight: 900; line-height: 1.1; }
     .subpage-tt {
       flex: 1;
+      min-width: 0;
       border-bottom: 3px solid var(--acc);
       padding-bottom: 3px;
     }
     .subpage-kicker {
-      font-size: 7.1pt;
+      font-size: 6.7pt;
       font-weight: 800;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.05em;
       color: var(--acc-dark);
       text-transform: uppercase;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .subpage-tt h2 {
-      font-size: 13.8pt;
+      font-size: 12.8pt;
       font-weight: 900;
       color: var(--navy);
       line-height: 1.18;
@@ -565,7 +570,7 @@
       font-weight: 900;
       letter-spacing: 0.03em;
       color: var(--acc-dark);
-      text-transform: uppercase;
+      text-transform: none;
       line-height: 1.18;
     }
     .flow-lbl {
@@ -727,8 +732,8 @@
       line-height: 1.52;
       color: var(--ink);
       margin-bottom: 5px;
-      text-align: justify;
-      hyphens: auto;
+      text-align: left;
+      hyphens: none;
     }
     .page-lesson-ks2 .block-prose .prose-p { text-align: left; hyphens: none; }
     .block-prose .prose-p:last-child { margin-bottom: 0; break-after: avoid; page-break-after: avoid; }
@@ -886,7 +891,9 @@
       justify-content: flex-start;
       gap: 9px;
     }
-    .quiz-grid.quiz-grid-2col {
+    .quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) .quiz-ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; row-gap: 5px; }
+.quiz-grid.quiz-grid-2col {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
@@ -933,7 +940,7 @@
       white-space: nowrap;
     }
     .quiz-ol {
-      padding-left: 19px;
+      padding-left: 26px;
       font-family: 'Lora', Georgia, serif;
       font-size: 10.2pt;
       line-height: 1.46;
@@ -949,7 +956,7 @@
     <div class="cover-body-wrap" style="flex: 1 1 0%; padding-bottom: 12px;">
       <div class="cover-top-bar">
         <span>HISTORYSTEP · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
-        <span>PURE NARRATIVE CLASSROOM TEXTBOOK · STAGE 1–5 EDITION</span>
+        <span>GCSE CLASSROOM TEXTBOOK</span>
       </div>
 
       
@@ -960,7 +967,7 @@
           <p class="cover-sub" style="margin-top:3px;">Tanks, Radar, Nuclear Weapons, Conscription, COs, Women, DORA, Somme (1916) &amp; Iraq (2003)</p>
         </div>
         <div class="cover-meta-pills" style="flex-direction:column; align-items:flex-end; margin-top:0;">
-          <span class="meta-chip">4 Canonical Enquiries</span>
+          <span class="meta-chip">4 Historical Enquiries</span>
           <span class="meta-chip">20 Recall Questions</span>
         </div>
       </div>
@@ -974,7 +981,7 @@
       <div class="cover-synopsis-card" style="">
         <div class="syn-head">
           <span class="syn-kicker">THE BIG STORY · c1900–present</span>
-          <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
+          <span class="syn-tag">Curriculum Overview</span>
         </div>
         <p class="syn-body" style="font-size: 10.92pt;">Examine total industrialised warfare from Somme trenches, poison gas, and Mark I tanks to Chain Home radar, Trident submarines, and GPS-guided drones—alongside conscription, Conscientious Objectors, women war workers, DORA rationing, and Iraq 2003.</p>
       </div>
@@ -982,8 +989,8 @@
       
       <div class="cover-dir-wrap">
         <div class="dir-banner">
-          <span>CANONICAL ENQUIRY TABLE OF CONTENTS</span>
-          <span class="dir-sub-note">Two-Page Spreads · Stage 1–5 Narrative Architecture</span>
+          <span>ENQUIRY TABLE OF CONTENTS</span>
+          <span class="dir-sub-note">Two-Page Spreads · 4 Historical Enquiries</span>
         </div>
         <table class="dir-table ">
           <thead>
@@ -1334,34 +1341,34 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns" style="column-gap: 8mm;">
+      <div class="prose-columns" style="column-gap: 8.15mm; padding-top: 0.6px;">
         
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title" style="font-size: 10.4pt;">Machine Guns, Tanks, Chemical Weapons &amp; Aircraft</span>
+              <span class="block-title" style="font-size: 10.11pt;">Machine Guns, Tanks, Chemical Weapons &amp; Aircraft</span>
               <span class="block-date">1914–1945</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.7pt; line-height: 1.76; margin-bottom: 14.5px;">By 1914, modern weapons turned open battlefields deadly. A single Vickers <strong>machine gun</strong> fired around 500 bullets a minute, scything upright footmen across no-man’s-land. From 1915, <strong>chemical weapons</strong>—chlorine and mustard gas—choked soldiers until shifting wind blew gas back onto attackers while effective respirators spread rapidly.</p>
-<p class="prose-p" style="font-size: 14.7pt; line-height: 1.76; margin-bottom: 0px;">Britain unveiled caterpillar-tracked <strong>tanks</strong> in 1916 for crushing deep barbed-wire belts and shielding soldiers across shell-holed trenches. Overhead, military <strong>aircraft</strong> evolved fast from unarmed reconnaissance scouts into fighters, bombers, and close ground <strong>aerial support</strong>.</p>
+              <p class="prose-p" style="font-size: 13.95pt; line-height: 1.71; margin-bottom: 12.7px;">By 1914, modern weapons turned open battlefields deadly. A single Vickers <strong>machine gun</strong> fired around 500 bullets a minute, scything upright footmen across no-man’s-land. From 1915, <strong>chemical weapons</strong>—chlorine and mustard gas—choked soldiers until shifting wind blew gas back onto attackers while effective respirators spread rapidly.</p>
+<p class="prose-p" style="font-size: 13.95pt; line-height: 1.71; margin-bottom: 0px;">Britain unveiled caterpillar-tracked <strong>tanks</strong> in 1916 for crushing deep barbed-wire belts and shielding soldiers across shell-holed trenches. Overhead, military <strong>aircraft</strong> evolved fast from unarmed reconnaissance scouts into fighters, bombers, and close ground <strong>aerial support</strong>.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.7pt;"><strong>1.</strong> How did machine guns, tanks, gas, and aircraft reshape modern battles?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.95pt;"><strong>1.</strong> How did machine guns, tanks, gas, and aircraft reshape modern battles?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title" style="font-size: 10.4pt;">Logistics Corps, Motor Transport &amp; Bomb Disposal Units</span>
+              <span class="block-title" style="font-size: 10.11pt;">Logistics Corps, Motor Transport &amp; Bomb Disposal Units</span>
               <span class="block-date">1914–present</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.7pt; line-height: 1.76; margin-bottom: 14.5px;">Tracking <strong>composition of the army</strong> since 1900 shows horse cavalry vanished into tanks while support branches outnumber fighters. Motor vehicles, jets, and rapid artillery demand ceaseless fuel, spare parts, food, and shell deliveries—creating today’s huge Royal <strong>logistics corps</strong>.</p>
-<p class="prose-p" style="font-size: 14.7pt; line-height: 1.76; margin-bottom: 0px;">Modern motor and air transport reshaped deployment as heavy convoys and giant military airlift planes move troops worldwide within hours. Equally vital, Britain formed <strong>specialised bomb disposal units</strong> during the 1940–41 Blitz to defuse delayed-action unexploded German bombs beneath cities.</p>
+              <p class="prose-p" style="font-size: 13.95pt; line-height: 1.71; margin-bottom: 12.7px;">Tracking <strong>composition of the army</strong> since 1900 shows horse cavalry vanished into tanks while support branches outnumber fighters. Motor vehicles, jets, and rapid artillery demand ceaseless fuel, spare parts, food, and shell deliveries—creating today’s huge <strong>Royal Logistic Corps</strong> (formed in 1993 from earlier supply corps).</p>
+<p class="prose-p" style="font-size: 13.95pt; line-height: 1.71; margin-bottom: 0px;">Modern motor and air transport reshaped deployment as heavy convoys and giant military airlift planes move troops worldwide within hours. Equally vital, Britain formed Royal Engineers <strong>specialised bomb disposal units</strong> during the 1940–41 Blitz to defuse delayed-action unexploded German bombs beneath cities.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.7pt;"><strong>2.</strong> Why did army composition shift to logistics corps and bomb disposal?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.95pt;"><strong>2.</strong> Why did army composition shift to logistics corps and bomb disposal?</div>
           </div>
       </div>
     </div>
@@ -1383,9 +1390,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">WARFARE &amp; BRITISH SOCIETY · MODERN WARFARE (c1900–PRESENT)</div>
-          <h2 class="hdr-h2">Modern Weapons, Specialised Corps &amp; 21st-Century Guerrilla Warfare — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Modern Weapons, Specialised Corps &amp; 21st-Century Guerrilla Warfare — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1935–2001</div>
+        <div class="hdr-dt" style="background: var(--navy);">1935–Present</div>
       </div>
     </div>
 
@@ -1400,8 +1407,8 @@
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.5pt; line-height: 1.67; margin-bottom: 8.5px;">From 1939 onward, radio waves and jet engines altered battle strategy. Britain’s coastal Chain Home <strong>radar</strong> tracked incoming German bombers in 1940, letting outnumbered Spitfires intercept cleanly. Soon control of skies—air superiority—could paralyse enemy tank movements on the ground below.</p>
-<p class="prose-p" style="font-size: 13.5pt; line-height: 1.67; margin-bottom: 0px;">In August 1945, <strong>nuclear weapons</strong> devastated Hiroshima and Nagasaki, ending World War Two. Once Britain (1952) and the USSR built atomic bombs, <strong>nuclear weapons</strong> deterred direct all-out war between rival superpowers out of mutual fear.</p>
+              <p class="prose-p" style="font-size: 13.5pt; line-height: 1.67; margin-bottom: 8.5px;">From 1939 onwards, radio waves and jet aircraft—such as the Gloster Meteor and later Cold War jets—transformed speed, range, and battle strategy. Britain’s coastal Chain Home <strong>radar</strong> tracked incoming German bombers in 1940, letting outnumbered Spitfires intercept cleanly. Soon control of skies—air superiority—could paralyse enemy tank movements on the ground below.</p>
+<p class="prose-p" style="font-size: 13.5pt; line-height: 1.67; margin-bottom: 0px;">In August 1945, <strong>nuclear weapons</strong> devastated Hiroshima and Nagasaki, ending World War Two. Once Britain (1952) and the USSR built atomic bombs, they deterred direct all-out war between rival superpowers out of mutual fear.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.5pt;"><strong>3.</strong> How did radar and nuclear weapons reshape military strategy after 1939?</div>
           </div>
@@ -1429,7 +1436,7 @@
             
             <div class="block-prose">
               <p class="prose-p" style="font-size: 13.5pt; line-height: 1.67; margin-bottom: 8.5px;">Despite satellites and stealth jets, dealing with guerrilla warfare in the twenty-first century during post-invasion insurgencies blunted high-tech edge in urban streets. Open mass formations would be wiped out swiftly by aircraft, drones, and GPS shells. Fighters hid inside civilian towns where heavy bombing risked killing innocents and breeding fresh anger.</p>
-<p class="prose-p" style="font-size: 13.5pt; line-height: 1.67; margin-bottom: 0px;">Using buried roadside IEDs triggered by mobile phones, insurgents hit patrols across Iraqi and Afghan lanes. That threat forced armies onto foot patrols, local trust-building, and specialised bomb disposal units (EOD), armoured patrols, and intelligence specialists.</p>
+<p class="prose-p" style="font-size: 13.5pt; line-height: 1.67; margin-bottom: 0px;">Using buried roadside IEDs triggered by mobile phones, insurgents hit patrols across Iraqi and Afghan lanes. That threat forced armies onto armoured vehicles, foot patrols building local trust, intelligence specialists, and bomb-disposal (EOD) teams.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.5pt;"><strong>5.</strong> Why did high-tech superpowers struggle with 21st-century guerrilla war?</div>
           </div>
@@ -1487,7 +1494,7 @@
       
       <div class="eq-bar">
         <span class="eq-pill">KEY ENQUIRY</span>
-        <span class="eq-txt">“Why did twentieth-century "Total War" pull all British civilians—including women and Conscientious Objectors—directly into wartime life?”</span>
+        <span class="eq-txt">“Why did twentieth-century “Total War” pull all British civilians—including women and Conscientious Objectors—directly into wartime life?”</span>
       </div>
       
       <div class="lesson-prologue">
@@ -1521,7 +1528,7 @@
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.85pt; line-height: 1.69; margin-bottom: 12px;">From 1914 onward, male frontline shortages transformed the <strong>recruitment of women</strong> cleanly across non-combat corps and munitions factories. Over 900,000 "munitionettes" filled artillery shells in dangerous TNT factories, while around 100,000 joined auxiliary First World War drivers and clerks (WAAC, WRNS, WRAF).</p>
+              <p class="prose-p" style="font-size: 13.85pt; line-height: 1.69; margin-bottom: 12px;">From 1914 onwards, male frontline shortages transformed the <strong>recruitment of women</strong> cleanly across non-combat corps and munitions factories. Over 900,000 "munitionettes" filled artillery shells in dangerous TNT factories, while around 100,000 joined auxiliary First World War drivers and clerks (WAAC, WRNS, WRAF).</p>
 <p class="prose-p" style="font-size: 13.85pt; line-height: 1.69; margin-bottom: 0px;">In December 1941, Parliament introduced conscription for unmarried British women into forces or war work, putting around 640,000 into ATS, WAAF, and WRNS radar and gun duties. Finally, full 2018 equality opened front-line pilots, infantry, and tanks to women.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.85pt;"><strong>2.</strong> How did the recruitment of women change British warfare between 1914 and today?</div>
@@ -1546,9 +1553,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">WARFARE &amp; BRITISH SOCIETY · MODERN WARFARE (c1900–PRESENT)</div>
-          <h2 class="hdr-h2">Conscription, Women, Conscientious Objectors &amp; Home Fronts — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Conscription, Women, Conscientious Objectors &amp; Home Fronts — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1916–1914</div>
+        <div class="hdr-dt" style="background: var(--navy);">1914–Present</div>
       </div>
     </div>
 
@@ -1709,9 +1716,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">WARFARE &amp; BRITISH SOCIETY · MODERN WARFARE (c1900–PRESENT)</div>
-          <h2 class="hdr-h2">Case Study — The Western Front &amp; Battle of the Somme — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Case Study — The Western Front &amp; Battle of the Somme — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1916–1918</div>
+        <div class="hdr-dt" style="background: var(--navy);">1916–Present</div>
       </div>
     </div>
 
@@ -1818,7 +1825,7 @@
       
       <div class="lesson-prologue">
         <span class="prologue-kicker">THE BIG PICTURE</span>
-        <p class="prologue-txt">Nearly ninety years after Europe's trenches, full-time career soldiers entered a desert conflict backed by new tools. Fast machines promised a swift, clean triumph, yet seizing land and keeping order would test what modern gear could truly do.</p>
+        <p class="prologue-txt">Nearly ninety years after Europe’s trenches, full-time career soldiers entered a desert conflict backed by new tools. Fast machines promised a swift, clean triumph, yet seizing land and keeping order would test what modern gear could truly do.</p>
       </div>
     </div>
 
@@ -1834,7 +1841,7 @@
             
             <div class="block-prose">
               <p class="prose-p" style="font-size: 14.25pt; line-height: 1.73; margin-bottom: 13.2px;">In March 2003, US President Bush and Prime Minister Tony Blair invaded Iraq without a new UN vote. Claiming Saddam Hussein hid Weapons of Mass Destruction (WMD), allies deployed around 250,000 US troops and 46,000 British soldiers under Operation Telic. All 2003 British troops were full-time trained career professionals rather than wartime conscripts or Pals.</p>
-<p class="prose-p" style="font-size: 14.25pt; line-height: 1.73; margin-bottom: 0px;">On paper, Saddam commanded around 350,000 soldiers. However, years of UN sanctions left outdated 1970s Soviet gear, poor morale, and broken supply. British troops advanced on southern Basra while US forces drove rapidly north toward Baghdad.</p>
+<p class="prose-p" style="font-size: 14.25pt; line-height: 1.73; margin-bottom: 0px;">On paper, Saddam commanded around 350,000 soldiers. However, years of UN sanctions left outdated 1970s Soviet gear, poor morale, and broken supply. British troops advanced on southern Basra while US forces drove rapidly north towards Baghdad.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.25pt;"><strong>1.</strong> Why did Britain invade Iraq in 2003, and what role did British forces take?</div>
           </div>
@@ -1850,7 +1857,7 @@
               <p class="prose-p" style="font-size: 14.25pt; line-height: 1.73; margin-bottom: 13.2px;">Opening "Shock and Awe" on 20 March delivered intense opening precision strikes using stealth planes and Tomahawk missiles to blind Baghdad’s command. Over 65% of bombs dropped were laser- or GPS-guided, up sharply from under 10% in 1991.</p>
 <p class="prose-p" style="font-size: 14.25pt; line-height: 1.73; margin-bottom: 0px;">On desert sands, British Challenger 2 thermal computers let crews shoot accurately through dark sandstorms miles beyond Iraqi range. Backed by helicopter <strong>aerial support</strong>, British troops captured Basra and Baghdad fell on 9 April 2003—crushing regular forces within just three weeks.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.25pt;"><strong>2.</strong> How did high-tech weaponry produce "Shock and Awe" during March 2003?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.25pt;"><strong>2.</strong> How did high-tech weaponry produce “Shock and Awe” during March 2003?</div>
           </div>
       </div>
     </div>
@@ -1872,55 +1879,55 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">WARFARE &amp; BRITISH SOCIETY · MODERN WARFARE (c1900–PRESENT)</div>
-          <h2 class="hdr-h2">Case Study — The Iraq War — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Case Study — The Iraq War — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">March–April 2003</div>
+        <div class="hdr-dt" style="background: var(--navy);">2003–Present</div>
       </div>
     </div>
 
     <div class="prose-wrap">
       <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 15px;">
+          <div class="block-section spread-block" style="margin-bottom: 13.8px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title" style="font-size: 10.2pt;">Surveillance Satellites, Unmanned Drones &amp; Real-Time Comms</span>
+              <span class="block-title" style="font-size: 10.13pt;">Surveillance Satellites, Unmanned Drones &amp; Real-Time Comms</span>
               <span class="block-date">March–April 2003</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.4pt; line-height: 1.68; margin-bottom: 8.8px;">Coalition victory owed just as much to <strong>surveillance techniques</strong>. During raging sandstorms, radar and orbital sensors tracked Iraqi tank convoys straight through dust to direct GPS bombs. Above highways, unmanned Predator drones loitered silently aloft sending real-time target video and firing precision missiles without risking pilots.</p>
-<p class="prose-p" style="font-size: 13.4pt; line-height: 1.68; margin-bottom: 0px;">Inside command tents, digital "Blue Force" screens displayed friendly positions continuously on screens, sharply reducing accidental friendly-fire clashes. Meanwhile, airborne jammers drowned enemy radio channels while psychological messages urged desertion.</p>
+              <p class="prose-p" style="font-size: 13.25pt; line-height: 1.65; margin-bottom: 8px;">Coalition victory owed just as much to <strong>surveillance techniques</strong>. During raging sandstorms, radar and orbital sensors tracked Iraqi tank convoys straight through dust to direct GPS bombs. Above highways, unmanned Predator drones loitered silently aloft sending real-time target video and firing precision missiles without risking pilots.</p>
+<p class="prose-p" style="font-size: 13.25pt; line-height: 1.65; margin-bottom: 0px;">Inside command tents, digital "Blue Force" tracking and satellite links displayed friendly positions continuously on live maps, sharply reducing accidental friendly-fire clashes. Meanwhile, airborne jammers drowned enemy radio channels while psychological messages urged desertion.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.4pt;"><strong>3.</strong> How did modern surveillance techniques secure Coalition dominance in 2003?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.25pt;"><strong>3.</strong> How did modern surveillance techniques secure Coalition dominance in 2003?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 15px;">
+          <div class="block-section spread-block" style="margin-bottom: 13.8px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title" style="font-size: 10.2pt;">Outcome Trap: Guerrilla Insurgency &amp; Urban Strife</span>
+              <span class="block-title" style="font-size: 10.13pt;">Outcome Trap: Guerrilla Insurgency &amp; Urban Strife</span>
               <span class="block-date">May 2003–2009</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.4pt; line-height: 1.68; margin-bottom: 8.8px;">Securing peace after May 2003 proved far harder. Inspectors found zero active Weapons of Mass Destruction, ruining trust. Worse, US officials disbanded Iraq’s 400,000-man army overnight, turning angry armed soldiers jobless.</p>
-<p class="prose-p" style="font-size: 13.4pt; line-height: 1.68; margin-bottom: 0px;">Ruthless <strong>guerrilla warfare</strong> erupted across streets. Unarmoured British Snatch Land Rovers offered near-zero blast protection against hidden guerrilla roadside IED bombs. Before Basra exit in 2009, 179 British personnel were killed—far fewer than the 19,240 soldiers killed on Day One of the Somme. Over 100,000 Iraqis died during occupation.</p>
+              <p class="prose-p" style="font-size: 13.25pt; line-height: 1.65; margin-bottom: 8px;">Securing peace after May 2003 proved far harder. Inspectors found zero active Weapons of Mass Destruction, ruining trust. Worse, US officials disbanded Iraq’s 400,000-man army overnight, turning angry armed soldiers jobless.</p>
+<p class="prose-p" style="font-size: 13.25pt; line-height: 1.65; margin-bottom: 0px;">Ruthless <strong>guerrilla warfare</strong> erupted across streets. Unarmoured British Snatch Land Rovers offered near-zero blast protection against hidden guerrilla roadside IED bombs. Before Basra exit in 2009, 179 British personnel were killed—far fewer than the 19,240 soldiers killed on Day One of the Somme. Over 100,000 Iraqis died during occupation.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.4pt;"><strong>4.</strong> Why did high-tech victory turn into bitter post-war insurgency after May 2003?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.25pt;"><strong>4.</strong> Why did high-tech victory turn into bitter post-war insurgency after May 2003?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title" style="font-size: 10.2pt;">Iraq 2003 Verdict &amp; Lessons for Modern Warfare</span>
+              <span class="block-title" style="font-size: 10.13pt;">Iraq 2003 Verdict &amp; Lessons for Modern Warfare</span>
               <span class="block-date">2003–present</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.4pt; line-height: 1.68; margin-bottom: 8.8px;">Weighing the <strong>reasons for its outcome</strong> splits the 2003 Iraq War cleanly: a brilliant 21-day high-tech conventional invasion victory followed by a messy 6-year guerrilla occupation. Precision <strong>high-tech weaponry</strong> and <strong>surveillance techniques</strong> beat regular troops swiftly, yet insurgents blended into crowded civilian streets using concealed roadside bombs where heavy airstrikes killed innocents.</p>
-<p class="prose-p" style="font-size: 13.4pt; line-height: 1.68; margin-bottom: 0px;">Shaken by the 2016 Chilcot Inquiry and light-patrol lessons, future doctrine noted tech wins open battles quickly—yet never solves political reconstruction alone. Worse, post-war planning and WMD certainty were severely flawed, breeding deep distrust so MPs stayed far more cautious—even blocking Syrian strikes in 2013.</p>
+              <p class="prose-p" style="font-size: 13.25pt; line-height: 1.65; margin-bottom: 8px;">Weighing the <strong>reasons for its outcome</strong> splits the 2003 Iraq War cleanly: a brilliant 21-day high-tech conventional invasion victory followed by a messy 6-year guerrilla occupation. Precision <strong>high-tech weaponry</strong> and <strong>surveillance techniques</strong> beat regular troops swiftly, yet insurgents blended into crowded civilian streets using concealed roadside bombs where heavy airstrikes killed innocents.</p>
+<p class="prose-p" style="font-size: 13.25pt; line-height: 1.65; margin-bottom: 0px;">Shaken by the 2016 Chilcot Inquiry and light-patrol lessons, future doctrine noted tech wins open battles quickly—yet never solves political reconstruction alone. Worse, post-war planning and WMD certainty were severely flawed, breeding deep distrust so MPs stayed far more cautious—even blocking Syrian strikes in 2013.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.4pt;"><strong>5.</strong> What were the main outcomes and lasting lessons of the 2003 Iraq War?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.25pt;"><strong>5.</strong> What were the main outcomes and lasting lessons of the 2003 Iraq War?</div>
           </div>
       </div>
     </div>
@@ -1940,7 +1947,7 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">WARFARE &amp; BRITISH SOCIETY · MODERN WARFARE (c1900–PRESENT) · ACTIVE RECALL</div>
-          <h2>Master Knowledge Retrieval Quiz (Questions 1–20)</h2>
+          <h2>Master Knowledge Retrieval Quiz <span style="white-space:nowrap;">(Questions 1–20)</span></h2>
         </div>
         <div class="subpage-pill">Partner / Solo</div>
       </div>
@@ -1967,7 +1974,7 @@
             <span class="quiz-card-loc">pp. 6–7</span>
           </div>
           <ol class="quiz-ol" start="6" style="font-size: 11.05pt; line-height: 1.47;">
-            <li style="margin-bottom: 4.7px;">Why did Britain keep relying on volunteers until January 1916 despite huge WWI armies in Europe?</li><li style="margin-bottom: 4.7px;">Why did Britain shift from peacetime conscription in 1960 back to a smaller professional army?</li><li style="margin-bottom: 4.7px;">Why did Britain abolish compulsory National Service by 1963 in favour of a smaller professional army?</li><li style="margin-bottom: 4.7px;">How did 1939 WWII conscription differ smoothly from panicked 1916 recruitment?</li><li style="margin-bottom: 0px;">Approximately how many women worked in WWI munitions factories ("munitionettes")?</li>
+            <li style="margin-bottom: 4.7px;">Why did Britain keep relying on volunteers until January 1916 despite huge WWI armies in Europe?</li><li style="margin-bottom: 4.7px;">Why did Britain shift from peacetime conscription in 1960 back to a smaller professional army?</li><li style="margin-bottom: 4.7px;">Why did Britain abolish compulsory National Service by 1963 in favour of a smaller professional army?</li><li style="margin-bottom: 4.7px;">How did 1939 WWII conscription differ smoothly from panicked 1916 recruitment?</li><li style="margin-bottom: 0px;">Approximately how many women worked in WWI munitions factories (“munitionettes”)?</li>
           </ol>
         </div>
 
@@ -1977,7 +1984,7 @@
             <span class="quiz-card-loc">pp. 8–9</span>
           </div>
           <ol class="quiz-ol" start="11" style="font-size: 11.05pt; line-height: 1.47;">
-            <li style="margin-bottom: 4.7px;">Why did General Haig launch the Battle of the Somme in July 1916 earlier than ideal?</li><li style="margin-bottom: 4.7px;">What does a "war of attrition" mean in military strategy?</li><li style="margin-bottom: 4.7px;">Why did British infantry suffer 57,470 casualties on the opening morning of 1 July 1916?</li><li style="margin-bottom: 4.7px;">Why had Western Front trenches dug four hundred miles from Belgium to Switzerland by late 1914?</li><li style="margin-bottom: 0px;">Approximately how many shells did Britain fire during its week-long preliminary Somme bombardment?</li>
+            <li style="margin-bottom: 4.7px;">Why did General Haig launch the Battle of the Somme in July 1916 earlier than ideal?</li><li style="margin-bottom: 4.7px;">What does a “war of attrition” mean in military strategy?</li><li style="margin-bottom: 4.7px;">Why did British infantry suffer 57,470 casualties on the opening morning of 1 July 1916?</li><li style="margin-bottom: 4.7px;">Why had Western Front trenches dug four hundred miles from Belgium to Switzerland by late 1914?</li><li style="margin-bottom: 0px;">Approximately how many shells did Britain fire during its week-long preliminary Somme bombardment?</li>
           </ol>
         </div>
 
@@ -1987,9 +1994,10 @@
             <span class="quiz-card-loc">pp. 10–11</span>
           </div>
           <ol class="quiz-ol" start="16" style="font-size: 11.05pt; line-height: 1.47;">
-            <li style="margin-bottom: 4.7px;">Why did US President Bush and UK PM Tony Blair launch the Iraq War in March 2003?</li><li style="margin-bottom: 4.7px;">What codename covered the 46,000 British professional troops sent mainly into Basra and southern Iraq?</li><li style="margin-bottom: 4.7px;">How did Britain’s 46,000 soldiers in 2003 differ in recruitment status from Somme volunteers of 1916?</li><li style="margin-bottom: 4.7px;">Why did Coalition forces topple Baghdad in three weeks despite Iraq’s 350,000-strong army?</li><li style="margin-bottom: 0px;">What was "Shock and Awe" starting 20 March 2003?</li>
+            <li style="margin-bottom: 4.7px;">Why did US President Bush and UK PM Tony Blair launch the Iraq War in March 2003?</li><li style="margin-bottom: 4.7px;">What codename covered the 46,000 British professional troops sent mainly into Basra and southern Iraq?</li><li style="margin-bottom: 4.7px;">How did Britain’s 46,000 soldiers in 2003 differ in recruitment status from Somme volunteers of 1916?</li><li style="margin-bottom: 4.7px;">Why did Coalition forces topple Baghdad in three weeks despite Iraq’s 350,000-strong army?</li><li style="margin-bottom: 0px;">What was “Shock and Awe” starting 20 March 2003?</li>
           </ol>
         </div>
+        
       </div>
     </div>
 

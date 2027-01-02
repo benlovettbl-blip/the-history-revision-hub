@@ -506,21 +506,27 @@ function renderFrontCover() {
 
 function renderMonochromeSourceBox(src, heightMm = 36) {
   const b64 = src.image ? getBase64Image(src.image) : '';
+  const quoteText = String(src.content || src.quote || src.text || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
   if (b64) {
+    const quoteHtml = quoteText
+      ? `<div style="font-family: 'Georgia', serif; font-size: 8.1pt; color: #000000; line-height: 1.24; margin-top: 2.5px;">&ldquo;${esc(quoteText.replace(/^[“"]|[”"]$/g, ''))}&rdquo;</div>`
+      : '';
+    const imgH = quoteText ? Math.max(18, Math.round(heightMm * 0.56)) : heightMm;
     return `
       <div style="border: 1.2px solid #000000; border-radius: 2.5px; padding: 4px 6px; background: #f4f4f5; display: flex; flex-direction: column;">
         <div style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 900; text-transform: uppercase; border-bottom: 0.9px solid #000000; padding-bottom: 1.5px; margin-bottom: 2.5px; line-height: 1.15;">
           Source ${esc(src.letter)} &bull; ${esc(src.title)}
         </div>
-        <div style="font-family: 'Inter', sans-serif; font-size: 7.6pt; font-style: italic; color: #000000; line-height: 1.2; margin-bottom: 3px;">
+        <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-style: italic; color: #000000; line-height: 1.18; margin-bottom: 2.5px;">
           ${esc(src.provenance)}
         </div>
-        <div style="height: ${heightMm}mm; background: #ffffff; border: 0.8px solid #000000; display: flex; align-items: center; justify-content: center; overflow: hidden; padding: 2px; margin-top: auto;">
+        <div style="height: ${imgH}mm; background: #ffffff; border: 0.8px solid #000000; display: flex; align-items: center; justify-content: center; overflow: hidden; padding: 2px;">
           <img src="${b64}" alt="${esc(src.image_alt || src.title)}" style="max-width: 100%; max-height: 100%; object-fit: contain; filter: grayscale(100%) contrast(1.12);">
         </div>
+        ${quoteHtml}
       </div>`;
   }
-  const quoteText = String(src.quote || src.text || src.caption || '').trim();
+  const fallbackQuote = quoteText || String(src.caption || '').trim();
   return `
       <div style="border: 1.2px solid #000000; border-radius: 2.5px; padding: 5px 7.5px; background: #f4f4f5; display: flex; flex-direction: column;">
         <div style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 900; text-transform: uppercase; border-bottom: 0.9px solid #000000; padding-bottom: 1.5px; margin-bottom: 2.5px; line-height: 1.15;">
@@ -529,8 +535,8 @@ function renderMonochromeSourceBox(src, heightMm = 36) {
         <div style="font-family: 'Inter', sans-serif; font-size: 7.6pt; font-style: italic; color: #000000; line-height: 1.2; margin-bottom: 3px;">
           ${esc(src.provenance)}
         </div>
-        <div style="font-family: 'Georgia', serif; font-size: 10.0pt; color: #000000; line-height: 1.38; padding-top: 4px;">
-          &ldquo;${esc(quoteText)}&rdquo;
+        <div style="font-family: 'Georgia', serif; font-size: 9.6pt; color: #000000; line-height: 1.32; padding-top: 3px;">
+          &ldquo;${esc(fallbackQuote.replace(/^[“"]|[”"]$/g, ''))}&rdquo;
         </div>
       </div>`;
 }

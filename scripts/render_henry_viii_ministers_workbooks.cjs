@@ -59,6 +59,21 @@ function cleanQuestionStem(q) {
     .trim();
 }
 
+function formatQ1abStem(raw) {
+  const s = String(raw || '').trim();
+  const split = s.match(/^(?:1\(a\)\.?\s*)?(.+?)\s*\[2\s*marks?\]\s*1\(b\)\.?\s*(.+?)(?:\s*\[\d+\s*marks?\])?$/i);
+  if (split) {
+    const a = split[1].trim();
+    let b = split[2].trim();
+    if (b.toLowerCase() === a.toLowerCase()) {
+      b = b.replace(/^Describe one feature of\s+/i, 'Describe a second feature of ');
+    }
+    return `1(a) ${a} [2 marks] 1(b) ${b} [2 marks]`;
+  }
+  const clean = cleanQuestionStem(s.replace(/^1\(a\)\/\(b\)\.?\s*/i, ''));
+  return `1(a) & 1(b) ${clean} [2 × 2 marks]`;
+}
+
 const RAW_LESSON_VOCAB_10 = {
   0: ['Great Chain of Being', 'Accession', 'Renaissance Prince', 'Divine right', 'Sovereignty', 'Royal Council', 'Privy Chamber', 'Justices of the Peace', 'Empson & Dudley', 'John Blanke'],
   1: ['Alter rex', 'Lord Chancellor', 'Papal Legate', 'Tudor subsidy', 'Star Chamber', 'Enclosures', 'Eltham Ordinances', 'Henry Norris', 'Amicable Grant', 'Lavenham 1525'],
@@ -96,9 +111,6 @@ function adaptEeeCoverHtmlToB3(rawHtml) {
   return rawHtml
     .replace(/Early Elizabethan England,\s*1558[–-]88/g, 'Henry VIII and his Ministers, 1509–40')
     .replace(/Option B4 \(1HI0\/B4\)/g, 'Option B3 (1HI0/B3)')
-    .replace(/Two separate 2-mark features \(1a &amp; 1b\)\./g, 'Two separate 2-mark features (Feature 1 &amp; Feature 2).')
-    .replace(/Q3 \/ Q4 &bull; How Far Agree/g, 'Q4(c) &bull; How Far Agree')
-    .replace(/Choose Q3 OR Q4 \(zero SPaG\)\./g, 'Choose (c)(i) OR (c)(ii) (zero SPaG).')
     .replace(
       /Q1<span style="font-size: 5\.7pt; color: #cbd5e1;">\(\/2\)<\/span>/g,
       'Q1(a)/(b)<span style="font-size: 5.7pt; color: #cbd5e1;">(/4)</span>',
@@ -107,7 +119,6 @@ function adaptEeeCoverHtmlToB3(rawHtml) {
       /Q2 \/ Q3<span style="font-size: 5\.7pt; color: #cbd5e1;">\(\/12&bull;16\)<\/span>/g,
       'Q2 / Q3<span style="font-size: 5.7pt; color: #cbd5e1;">(/12&bull;16)</span>',
     )
-    .replace(/>Q1 Feat</g, '>Q4a Feat<')
     .replace(/unit=eee/g, 'unit=henry_viii_ministers');
 }
 
@@ -141,7 +152,7 @@ function buildLessonConfig(lesson, globalIdx, idxInKt, ktNum) {
     })),
     vocabBank: getShuffledVocab10(globalIdx),
     q1: {
-      question: `${cleanQuestionStem(q4a ? q4a.question : '')} [4 marks]`,
+      question: formatQ1abStem(q4a ? q4a.question : ''),
       wagoll: q4a ? q4a.model || '' : '',
       options: (q4a && q4a.model_tiers && q4a.model_tiers.tier_4m && q4a.model_tiers.tier_4m.options) || [],
     },
@@ -150,7 +161,7 @@ function buildLessonConfig(lesson, globalIdx, idxInKt, ktNum) {
           type: 'evaluative_16',
           marks: 16,
           extType: 'Q3',
-          extLabel: 'Q4c Agree',
+          extLabel: 'Q3 Agree',
           tariff: 'Question 3 &bull; How Far Do You Agree? (24 mins &bull; 0 SPaG)',
           stem: `${cleanQuestionStem(chosenExt.question)} [16 marks]`,
           stimulus: chosenExt.stimulus || chosenExt.bullet_points || [],
@@ -160,7 +171,7 @@ function buildLessonConfig(lesson, globalIdx, idxInKt, ktNum) {
           type: 'explain_12',
           marks: 12,
           extType: 'Q2',
-          extLabel: 'Q4b Why',
+          extLabel: 'Q2 Why',
           tariff: 'Question 2 &bull; Explain Why (18 mins &bull; 0 SPaG)',
           stem: `${cleanQuestionStem(chosenExt.question)} [12 marks]`,
           stimulus: chosenExt.stimulus || chosenExt.bullet_points || [],
@@ -534,7 +545,7 @@ function renderLessonSpread(cfg, leftPageNum, rightPageNum, booklet, totalPages 
           </div>
           <div style="padding: 2px 5px; border-right: 1px solid #000000; font-family: 'Inter', sans-serif; font-size: 6.2pt; line-height: 1.15;">
             <strong style="display: block; text-transform: uppercase;">2. Counter-Factors</strong>
-            <span>Include a 3rd aspect of own knowledge (2024+ cap: 11/16 if &lt;3 aspects)</span>
+            <span>Include a 3rd aspect of own knowledge (2024+ cap: 12/16 if &lt;3 aspects)</span>
           </div>
           <div style="padding: 2px 5px; font-family: 'Inter', sans-serif; font-size: 6.2pt; line-height: 1.15;">
             <strong style="display: block; text-transform: uppercase;">3. Criteria Verdict</strong>
@@ -818,7 +829,7 @@ function renderWorkoutSpread(booklet, totalPages = 16) {
     <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%;">
       <div style="border-bottom: 2px solid #000000; padding-bottom: 2.5px; margin-bottom: 4px; flex-shrink: 0;">
         <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5px;">
-          <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; text-transform: uppercase; background: #000000; color: #ffffff; padding: 1px 6px; border-radius: 2px;">Key Topic ${booklet.keyTopicNum} Exam Workout &bull; Q4(a) Two-Features Practice</span>
+          <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; text-transform: uppercase; background: #000000; color: #ffffff; padding: 1px 6px; border-radius: 2px;">Key Topic ${booklet.keyTopicNum} Exam Workout &bull; Q1(a)/(b) Features Practice</span>
           <span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 800; text-transform: uppercase;">8 Marks Total &bull; 10 Minutes</span>
         </div>
         <h2 style="font-family: 'Playfair Display', Georgia, serif; font-size: 10.2pt; color: #000000; margin: 0; font-weight: 900; line-height: 1.15;">${esc(wk.titleRight)}</h2>
@@ -829,7 +840,7 @@ function renderWorkoutSpread(booklet, totalPages = 16) {
             (dr, idx) => `
         <div style="flex: 1; min-height: 0; border: 1.3px solid #000000; border-radius: 3px; padding: 5px 8px; display: flex; flex-direction: column; background: #ffffff;">
           <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2px; gap: 8px; flex-shrink: 0;">
-            <strong style="font-family: 'Inter', sans-serif; font-size: 7.4pt; font-weight: 900; text-transform: uppercase;">Q4(a) Two-Features Drill ${idx + 1} (5 mins)</strong>
+            <strong style="font-family: 'Inter', sans-serif; font-size: 7.4pt; font-weight: 900; text-transform: uppercase;">Q1(a)/(b) Features Drill ${idx + 1} (5 mins)</strong>
             <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; border: 1.3px solid #000000; padding: 1px 6px; border-radius: 2px; background: #f4f4f5; white-space: nowrap;">Mark: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; / 4</span>
           </div>
           <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 8.9pt; font-weight: 800; color: #000000; line-height: 1.2; margin-bottom: 2px; flex-shrink: 0;">${formatMarksNowrap(esc(dr.question))}</div>
@@ -868,11 +879,11 @@ function renderColdMiniMockSpread(booklet, leftPageNum = 14, rightPageNum = 15, 
         </div>
         <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 8px;">
           <span style="font-family: 'Playfair Display', Georgia, serif; font-size: 9.4pt; font-weight: 900;">${esc(mm.title)}</span>
-          <span style="font-family: 'Inter', sans-serif; font-size: 6.4pt; font-weight: 700; white-space: nowrap;">Answer BOTH 4(a) (p. ${leftPageNum}) and 4(b) (p. ${rightPageNum}) without notes.</span>
+          <span style="font-family: 'Inter', sans-serif; font-size: 6.4pt; font-weight: 700; white-space: nowrap;">Answer BOTH Q1(a)/(b) (p. ${leftPageNum}) and Q2 (p. ${rightPageNum}) without notes.</span>
         </div>
       </div>
       <div style="margin-bottom: 4px; flex-shrink: 0;">
-        <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 9.2pt; font-weight: 900; color: #000000; line-height: 1.2;"><strong>4(a)</strong> &nbsp;${formatMarksNowrap(esc(mm.q4a.stem))}</div>
+        <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 9.2pt; font-weight: 900; color: #000000; line-height: 1.2;"><strong>1(a)/(b)</strong> &nbsp;${formatMarksNowrap(esc(mm.q4a.stem))}</div>
       </div>
       <div style="display: flex; flex-direction: column; flex: 1; min-height: 0; gap: 6px; margin-bottom: 3px;">
         <div style="flex: 1; min-height: 0; border: 1.3px solid #000000; border-radius: 3px; padding: 5px 8px; display: flex; flex-direction: column; background: #ffffff;">
@@ -901,7 +912,7 @@ function renderColdMiniMockSpread(booklet, leftPageNum = 14, rightPageNum = 15, 
           <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; text-transform: uppercase;">${mm.q4b.tariff} &bull; Unscaffolded Exam Practice (18 mins)</span>
           <span style="font-family: 'Inter', sans-serif; font-size: 7.3pt; font-weight: 900; border: 1.3px solid #000000; padding: 1px 7px; border-radius: 2px; background: #f4f4f5; white-space: nowrap;">Mark: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; / 12</span>
         </div>
-        <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 9.0pt; font-weight: 900; color: #000000; line-height: 1.2;"><strong>4(b)</strong> &nbsp;${formatMarksNowrap(esc(mm.q4b.stem))}</div>
+        <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 9.0pt; font-weight: 900; color: #000000; line-height: 1.2;"><strong>2</strong> &nbsp;${formatMarksNowrap(esc(mm.q4b.stem))}</div>
         ${stimulusBoxHtml}
       </div>
       <div data-auto-lines data-line-height="8.5" style="flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: flex-start; margin: 1px 0 4px 0;"></div>
@@ -958,13 +969,13 @@ function buildBookletHtml(ktKey) {
       isWorkout: true,
       code: `KT ${booklet.keyTopicNum}.W`,
       pages: 'pp. 12–13',
-      title: 'Chronology, Causation & Q4(a) Two-Features Workout',
-      enquiryQuestion: '8-event chronological order, 4-row cause-to-consequence matrix & two 4-mark Q4(a) feature drills.',
+      title: 'Chronology, Causation & Q1(a)/(b) Features Workout',
+      enquiryQuestion: '8-event chronological order, 4-row cause-to-consequence matrix & two 4-mark Q1(a)/(b) feature drills.',
       wCol1Label: 'Chronology',
       wCol1Marks: 8,
       wCol2Label: 'Causal',
       wCol2Marks: 4,
-      wCol3Label: '2×Q4(a)',
+      wCol3Label: '2×Q1',
       wCol3Marks: 8,
     },
   ];

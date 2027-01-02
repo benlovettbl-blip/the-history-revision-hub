@@ -349,7 +349,8 @@
       margin-bottom: 6px;
     }
     .subpage-num {
-      width: 60px;
+      min-width: 76px;
+      width: auto;
       background: var(--acc);
       color: #ffffff;
       border-radius: 6px;
@@ -357,25 +358,29 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 3px 2px;
+      padding: 3px 8px;
       flex-shrink: 0;
     }
-    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.08em; opacity: 0.92; }
+    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.05em; opacity: 0.92; white-space: nowrap; }
     .subpage-num span { font-size: 16.5pt; font-weight: 900; line-height: 1.1; }
     .subpage-tt {
       flex: 1;
+      min-width: 0;
       border-bottom: 3px solid var(--acc);
       padding-bottom: 3px;
     }
     .subpage-kicker {
-      font-size: 7.1pt;
+      font-size: 6.7pt;
       font-weight: 800;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.05em;
       color: var(--acc-dark);
       text-transform: uppercase;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .subpage-tt h2 {
-      font-size: 13.8pt;
+      font-size: 12.8pt;
       font-weight: 900;
       color: var(--navy);
       line-height: 1.18;
@@ -565,7 +570,7 @@
       font-weight: 900;
       letter-spacing: 0.03em;
       color: var(--acc-dark);
-      text-transform: uppercase;
+      text-transform: none;
       line-height: 1.18;
     }
     .flow-lbl {
@@ -886,7 +891,9 @@
       justify-content: flex-start;
       gap: 9px;
     }
-    .quiz-grid.quiz-grid-2col {
+    .quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) .quiz-ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; row-gap: 5px; }
+.quiz-grid.quiz-grid-2col {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
@@ -949,7 +956,7 @@
     <div class="cover-body-wrap" style="flex: 1 1 0%; padding-bottom: 12px;">
       <div class="cover-top-bar">
         <span>HISTORYSTEP · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
-        <span>PURE NARRATIVE CLASSROOM TEXTBOOK · STAGE 1–5 EDITION</span>
+        <span>GCSE CLASSROOM TEXTBOOK</span>
       </div>
 
       
@@ -960,7 +967,7 @@
           <p class="cover-sub" style="margin-top:3px;">Lanfranc’s Reforms, Romanesque Cathedrals, Crown vs Papacy, Rufus, Anselm &amp; Cluniac Abbeys</p>
         </div>
         <div class="cover-meta-pills" style="flex-direction:column; align-items:flex-end; margin-top:0;">
-          <span class="meta-chip">4 Canonical Enquiries</span>
+          <span class="meta-chip">4 Historical Enquiries</span>
           <span class="meta-chip">20 Recall Questions</span>
         </div>
       </div>
@@ -974,7 +981,7 @@
       <div class="cover-synopsis-card" style="">
         <div class="syn-head">
           <span class="syn-kicker">THE BIG STORY · c1066–c1100</span>
-          <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
+          <span class="syn-tag">Curriculum Overview</span>
         </div>
         <p class="syn-body" style="font-size: 11.07pt;">Explore Archbishop Lanfranc’s sweeping 1070–89 reforms, Romanesque cathedral building and Church wealth, William II Rufus and Ranulf Flambard’s fierce clash with Anselm at the 1095 Council of Rockingham, and the Cluniac monastic revival.</p>
       </div>
@@ -982,8 +989,8 @@
       
       <div class="cover-dir-wrap">
         <div class="dir-banner">
-          <span>CANONICAL ENQUIRY TABLE OF CONTENTS</span>
-          <span class="dir-sub-note">Two-Page Spreads · Stage 1–5 Narrative Architecture</span>
+          <span>ENQUIRY TABLE OF CONTENTS</span>
+          <span class="dir-sub-note">Two-Page Spreads · 4 Historical Enquiries</span>
         </div>
         <table class="dir-table ">
           <thead>
@@ -1302,7 +1309,7 @@
         </div>
         <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title" style="font-size: 7.8pt;">Trial of Ranulf Flambard’s Vacancies &amp; Crisis Before New Forest</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Ranulf Flambard’s Church Vacancies &amp; Peak Fiscal Strain</span>
             <span class="ms-stage-tag">Enquiry 4</span>
           </div>
           <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Chronicles denounce Flambard for squeezing vacant bishoprics and abbeys while Norman rule reaches peak tax strain across England.</p>
@@ -1367,7 +1374,7 @@
       
       <div class="lesson-prologue">
         <span class="prologue-kicker">THE BIG PICTURE</span>
-        <p class="prologue-txt">Having seized castles, fields, and towns, the conquerors turned toward the faith that guided every English soul from cradle to grave. Proud local customs stood firm, yet Rome and the new king saw flaws that begged for sweeping reform.</p>
+        <p class="prologue-txt">Having seized castles, fields, and towns, the conquerors turned towards the faith that guided every English soul from cradle to grave. Proud local customs stood firm, yet Rome and the new king saw flaws that begged for sweeping reform.</p>
       </div>
     </div>
 
@@ -1421,7 +1428,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">NORMAN ENGLAND, c1066–c1100 · KT3 (c1066–c1100)</div>
-          <h2 class="hdr-h2">The Anglo-Saxon Church &amp; Archbishop Lanfranc’s Reforms — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">The Anglo-Saxon Church &amp; Archbishop Lanfranc’s Reforms — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1070–1089</div>
       </div>
@@ -1466,7 +1473,7 @@
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.55pt; line-height: 1.58; margin-bottom: 6.6px;">Under King Edward, several bishops sat inside sleepy rural villages like Dorchester, Elmham, or Sherborne—far from markets and sheriffs. From 1075 onward, Lanfranc shifted those cathedral seats straight into major fortified towns: Lincoln, Thetford (soon Norwich), Old Sarum (Salisbury), Chichester, and Chester. Putting cathedrals beside royal castles bound bishop and sheriff into twin pillars of urban authority.</p>
+              <p class="prose-p" style="font-size: 12.55pt; line-height: 1.58; margin-bottom: 6.6px;">Under King Edward, several bishops sat inside sleepy rural villages like Dorchester, Elmham, or Sherborne—far from markets and sheriffs. From 1075 onwards, Lanfranc shifted those cathedral seats straight into major fortified towns: Lincoln, Thetford (soon Norwich), Old Sarum (Salisbury), Chichester, and Chester. Putting cathedrals beside royal castles bound bishop and sheriff into twin pillars of urban authority.</p>
 <p class="prose-p" style="font-size: 12.55pt; line-height: 1.58; margin-bottom: 0px;">Finally, Lanfranc crushed any northern clerical split. When Norman Archbishop Thomas of York claimed equal rank, Lanfranc produced ancient papal letters at the 1072 Accord of Winchester—persuading William that one united Church prevented northern rebellion. Thomas swore obedience to Canterbury, letting Lanfranc and William rule Church and Crown in remarkable harmony until 1087.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.55pt;"><strong>5.</strong> How did moving bishoprics and the 1072 Accord strengthen Canterbury?</div>
@@ -1584,7 +1591,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">NORMAN ENGLAND, c1066–c1100 · KT3 (c1066–c1100)</div>
-          <h2 class="hdr-h2">Cathedrals, Romanesque Architecture, Wealth &amp; Education — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Cathedrals, Romanesque Architecture, Wealth &amp; Education — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1070–1100</div>
       </div>
@@ -1693,7 +1700,7 @@
       
       <div class="lesson-prologue">
         <span class="prologue-kicker">THE BIG PICTURE</span>
-        <p class="prologue-txt">Even as great churches rose across England, no one had settled who held the final word over the realm’s clergy. When a reckless new ruler faced a devout scholar over coin and duty, Crown and Rome edged toward open conflict.</p>
+        <p class="prologue-txt">Even as great churches rose across England, no one had settled who held the final word over the realm’s clergy. When a reckless new ruler faced a devout scholar over coin and duty, Crown and Rome edged towards open conflict.</p>
       </div>
     </div>
 
@@ -1708,8 +1715,8 @@
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.05pt; line-height: 1.69; margin-bottom: 11px;">Under <strong>William I</strong>, <strong>Relations with the Papacy</strong> remained polite yet fiercely guarded. In 1073 assertive reformer Pope Gregory VII launched the Gregorian Reform—demanding popes outrank kings, ending lay appointment of bishops (lay investiture), and freeing the Church completely from royal taxes. In 1080 Gregory even demanded King William kneel as a feudal vassal of Rome.</p>
-<p class="prose-p" style="font-size: 13.05pt; line-height: 1.69; margin-bottom: 0px;">William answered firmly without sparking war. He promised to pay England’s traditional tax, Peter’s Pence, yet refused homage flatly because past English kings never bowed to Rome. Furthermore, William enforced strict royal customs: no pope could be recognised, no papal letter read, and no English baron excommunicated without royal permission. Gregory yielded silently because William and Lanfranc delivered real moral reform.</p>
+              <p class="prose-p" style="font-size: 13.05pt; line-height: 1.63; margin-bottom: 9.7px;">Under <strong>William I</strong>, <strong>Relations with the Papacy</strong> remained polite yet fiercely guarded. In 1073 assertive reformer Pope Gregory VII launched the Gregorian Reform—demanding popes outrank kings, ending lay appointment of bishops (lay investiture), and freeing the Church completely from royal taxes. In 1080 Gregory even demanded King William kneel as a feudal vassal of Rome.</p>
+<p class="prose-p" style="font-size: 13.05pt; line-height: 1.63; margin-bottom: 0px;">William answered firmly without sparking war. He promised to pay England’s traditional tax, Peter’s Pence, yet refused homage flatly because past English kings never bowed to Rome. Furthermore, William enforced strict royal customs: no pope could be recognised, no papal letter read, and no English baron excommunicated without royal permission. Gregory yielded silently because William and Lanfranc delivered real moral reform.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.05pt;"><strong>1.</strong> How did William I manage the Papacy while guarding royal power?</div>
           </div>
@@ -1722,8 +1729,8 @@
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.05pt; line-height: 1.69; margin-bottom: 11px;">Harmony shattered after Archbishop Lanfranc died in May 1089. Unlike his pious father, irreverent <strong>William II</strong> (<strong>William Rufus</strong>) cared little for church reform or papal approval. Needing silver urgently for mercenaries and Normandy campaigns, Rufus teamed up with clever, unscrupulous clerk <strong>Ranulf Flambard</strong>—who treated England’s wealthy bishoprics and abbeys as royal milk cows.</p>
-<p class="prose-p" style="font-size: 13.05pt; line-height: 1.69; margin-bottom: 0px;">Flambard perfected systematic <strong>royal exploitation</strong> of <strong>Church vacancies</strong>. Whenever a bishop or abbot died, Rufus left the post empty for months or years. Even in 1088, Rufus dragged rebel Bishop William of St Calais before a king’s secular court—rejecting clerical immunity long before Anselm arrived. Meanwhile royal bailiffs stripped manor profits into Winchester’s treasury, leaving Canterbury and wealthy houses like Durham exploited for cash.</p>
+              <p class="prose-p" style="font-size: 13.05pt; line-height: 1.63; margin-bottom: 9.7px;">Harmony shattered after Archbishop Lanfranc died in May 1089. Unlike his pious father, irreverent <strong>William II</strong> (<strong>William Rufus</strong>) cared little for church reform or papal approval. Needing silver urgently for mercenaries and Normandy campaigns, Rufus teamed up with clever, unscrupulous clerk <strong>Ranulf Flambard</strong>—who treated England’s wealthy bishoprics and abbeys as royal milk cows.</p>
+<p class="prose-p" style="font-size: 13.05pt; line-height: 1.63; margin-bottom: 0px;">Flambard perfected systematic <strong>royal exploitation</strong> of <strong>Church vacancies</strong>. Whenever a bishop or abbot died, Rufus left the post empty for months or years. Even in 1088, Rufus dragged rebel Bishop William of St Calais before a king’s secular court—rejecting clerical immunity long before Anselm arrived. Meanwhile royal bailiffs stripped manor profits into Winchester’s treasury, leaving Canterbury and wealthy houses like Durham exploited for cash.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.05pt;"><strong>2.</strong> How did William II Rufus and Ranulf Flambard exploit the English Church?</div>
           </div>
@@ -1747,7 +1754,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">NORMAN ENGLAND, c1066–c1100 · KT3 (c1066–c1100)</div>
-          <h2 class="hdr-h2">Crown, Papacy, William II Rufus &amp; Archbishop Anselm — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Crown, Papacy, William II Rufus &amp; Archbishop Anselm — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1093–1100</div>
       </div>
@@ -1910,9 +1917,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">NORMAN ENGLAND, c1066–c1100 · KT3 (c1066–c1100)</div>
-          <h2 class="hdr-h2">Norman Monasticism, Cluniac Orders &amp; Monastic Life — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Norman Monasticism, Cluniac Orders &amp; Monastic Life — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1077–1100</div>
+        <div class="hdr-dt" style="background: var(--navy);">1070–1100</div>
       </div>
     </div>
 
@@ -1928,7 +1935,7 @@
             
             <div class="block-prose">
               <p class="prose-p" style="font-size: 12.5pt; line-height: 1.58; margin-bottom: 6.5px;">To restore discipline after decades of lax English custom, Archbishop Lanfranc wrote <strong>Lanfranc’s Monastic Constitutions</strong> around 1077 for Christ Church Canterbury, rapidly copied across English abbeys. Blending the Rule of St Benedict with strict Cluniac practice, his handbook demanded total poverty, chastity, cloister silence with hand signs, and unquestioning obedience.</p>
-<p class="prose-p" style="font-size: 12.5pt; line-height: 1.58; margin-bottom: 0px;">The Constitutions stripped away personal comforts Saxon monks once kept, banning private money, hunting dogs, and rich meat feasts outside the <strong>infirmary</strong>. Monks copied religious books inside the quiet <strong>scriptorium</strong>, while abbots faced regular inspections. Communities turned firmly back toward strict prayer, charity, and disciplined liturgical worship.</p>
+<p class="prose-p" style="font-size: 12.5pt; line-height: 1.58; margin-bottom: 0px;">The Constitutions stripped away personal comforts Saxon monks once kept, banning private money, hunting dogs, and rich meat feasts outside the <strong>infirmary</strong>. Monks copied religious books inside the quiet <strong>scriptorium</strong>, while abbots faced regular inspections. Communities turned firmly back towards strict prayer, charity, and disciplined liturgical worship.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.5pt;"><strong>3.</strong> What did Lanfranc’s Monastic Constitutions change inside English abbeys?</div>
           </div>
@@ -1978,7 +1985,7 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">NORMAN ENGLAND, c1066–c1100 · KT3 (c1066–c1100) · ACTIVE RECALL</div>
-          <h2>Master Knowledge Retrieval Quiz (Questions 1–20)</h2>
+          <h2>Master Knowledge Retrieval Quiz <span style="white-space:nowrap;">(Questions 1–20)</span></h2>
         </div>
         <div class="subpage-pill">Partner / Solo</div>
       </div>
@@ -1995,7 +2002,7 @@
             <span class="quiz-card-loc">pp. 4–5</span>
           </div>
           <ol class="quiz-ol" start="1" style="font-size: 11.1pt; line-height: 1.47;">
-            <li style="margin-bottom: 4.8px;">Why did continental Church reformers criticise many pre-1066 English village priests?</li><li style="margin-bottom: 4.8px;">What corrupt Church abuse meant buying or selling sacred offices for money?</li><li style="margin-bottom: 4.8px;">What abuse meant holding two or more bishoprics simultaneously to collect multiple incomes?</li><li style="margin-bottom: 4.8px;">Why did Rome back William's 1066 invasion and rapid removal of senior English clergy after 1070?</li><li style="margin-bottom: 0px;">In which year did papal legates depose Archbishop Stigand at Winchester?</li>
+            <li style="margin-bottom: 4.8px;">Why did continental Church reformers criticise many pre-1066 English village priests?</li><li style="margin-bottom: 4.8px;">What corrupt Church abuse meant buying or selling sacred offices for money?</li><li style="margin-bottom: 4.8px;">What abuse meant holding two or more bishoprics simultaneously to collect multiple incomes?</li><li style="margin-bottom: 4.8px;">Why did Rome back William’s 1066 invasion and rapid removal of senior English clergy after 1070?</li><li style="margin-bottom: 0px;">In which year did papal legates depose Archbishop Stigand at Winchester?</li>
           </ol>
         </div>
 
@@ -2028,6 +2035,7 @@
             <li style="margin-bottom: 4.8px;">By 1087, how many native Anglo-Saxon abbots still held office across England’s monasteries?</li><li style="margin-bottom: 4.8px;">Why did King William and Lanfranc replace most Anglo-Saxon abbots rapidly after 1070?</li><li style="margin-bottom: 4.8px;">What sparked the deadly 1083 riot at Glastonbury Abbey under Abbot Thurstan?</li><li style="margin-bottom: 4.8px;">Why did Norman conquest bring both violent abbey clashes and massive monastic expansion?</li><li style="margin-bottom: 0px;">Roughly how many monasteries did England grow to within decades after 1066 compared with sixty before?</li>
           </ol>
         </div>
+        
       </div>
     </div>
 

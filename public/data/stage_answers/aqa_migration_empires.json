@@ -3621,7 +3621,7 @@
           },
           {
             "hint": "Exocet missile losses",
-            "bullet": "Argentine Exocet missiles sank HMS Sheffield and HMS Coventry in San Carlos Water → exposed ship vulnerability"
+            "bullet": "An Argentine Exocet missile struck HMS Sheffield at sea while air-dropped bombs sank HMS Coventry and ships in San Carlos Water → exposed naval vulnerability"
           },
           {
             "hint": "50-mile freezing yomp",
@@ -3657,8 +3657,8 @@
           }
         ],
         "watch_out": "Victory came at severe cost on both sides—modern Exocet missiles destroyed Royal Navy ships and 904 lives were lost overall.",
-        "prose_hash": "e0c3e9cb3b",
-        "prose_fp": "47a16e02",
+        "prose_hash": "c20b73c808",
+        "prose_fp": "7403cd97",
         "question_hash": "049fe72df7"
       },
       {

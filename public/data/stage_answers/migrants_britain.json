@@ -1877,7 +1877,7 @@
           },
           {
             "hint": "Equiano and Sancho campaign",
-            "bullet": "Freed writers Olaudah Equiano and Ignatius Sancho rallied British public support → helped win the 1807 and 1833 abolition Acts"
+            "bullet": "Freed writers Ignatius Sancho and Olaudah Equiano reshaped British public opinion → laying groundwork for the 1807 and 1833 abolition Acts"
           }
         ],
         "context": [
@@ -1905,8 +1905,8 @@
           }
         ],
         "watch_out": "The 1772 Somerset ruling did not abolish slavery across the British Empire—it stopped masters forcing enslaved people out of England.",
-        "prose_hash": "2e9a849857",
-        "prose_fp": "e621785c",
+        "prose_hash": "e025c2a5f2",
+        "prose_fp": "83a454af",
         "question_hash": "000c9b0c7e"
       },
       {
@@ -3094,7 +3094,7 @@
         "passage": [
           {
             "hint": "Jayaben Desai at Grunwick",
-            "bullet": "In August 1976 Ugandan-Indian worker Jayaben Desai led the Willesden Grunwick strike → drew miners, postmen, and 20,000 unionists"
+            "bullet": "In August 1976 East African Asian worker Jayaben Desai led the Willesden Grunwick strike → drew miners, postmen, and 20,000 unionists"
           },
           {
             "hint": "Minority MPs win 1987",
@@ -3118,7 +3118,7 @@
         "stems": [
           {
             "badge": "GRUNWICK STRIKE 1976",
-            "stem": "In August 1976 Ugandan-Indian worker ____________ led the ____________ walkout in Willesden, drawing 20,000 trade unionists."
+            "stem": "In August 1976 East African Asian worker ____________ led the ____________ walkout in Willesden, drawing 20,000 trade unionists."
           },
           {
             "badge": "1987 ELECTION FIRSTS",
@@ -3130,8 +3130,8 @@
           }
         ],
         "watch_out": "Jayaben Desai's 1976 Grunwick strike did not stand alone—unlike earlier strikes, it united white miners and postmen behind Asian women workers.",
-        "prose_hash": "d6c273f0ab",
-        "prose_fp": "918a3585",
+        "prose_hash": "7ca448e376",
+        "prose_fp": "77472ef4",
         "question_hash": "7907921bdb"
       },
       {

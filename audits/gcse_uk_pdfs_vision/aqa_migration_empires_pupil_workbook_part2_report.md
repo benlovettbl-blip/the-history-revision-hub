@@ -1,0 +1,32 @@
+# UK GCSE Print Vision Proofread — AQA Migration, Empires & the People — Part 2 Pupil Workbook
+
+- **Slug:** `aqa_migration_empires_pupil_workbook_part2`
+- **Board / Option:** AQA GCSE 8145/2A/C
+- **Kind:** `workbook`
+- **Wave:** `aqa-wb`
+- **Pages Audited:** 16 pp.
+- **Totals:** **3 HIGH** · **8 MED** · **4 LOW** (15 total)
+- **Tokens:** In `17,155` · Out `2,153` · Thoughts `10,915`
+
+## Summary
+The slice is generally well-structured for AQA 8145/2A/C, but has major layout voids on pages 1–2, a pre-solved matching diagnostic on page 2, date-range and historical inaccuracies on page 1, missing source provenance on page 5, and minor house-style/typo defects on pages 5, 7, and 8. Generally clean workbook slice with one critical copy-pasted Q1 source-utility rubric inside a Q3 similarity question on p. 11, plus a Q4 timing inconsistency, a 1763/1765 date conflation, a US spelling, and a large blank void on p. 15.
+
+## Findings (15)
+
+| Sev | Page | Category | Finding | Suggested Fix |
+| :--- | :--- | :--- | :--- | :--- |
+| **HIGH** | 2 | `layout_overflow` | A huge unintended empty white void covers more than 50% of the page between the KT 2.4 box and the bottom Self-Test Check box. | Expand the Specification Map content/spacing or move the Self-Test Check up and add a structured diagnostic/overview box to eliminate the dead space. |
+| **HIGH** | 2 | `historical_fact_error` | Fact-leak in 'SELF-TEST CHECK: MATCH DATES TO EVENTS ACROSS C1500–C1800': all six dates (1562, 1607, 1609, 1620, 1685, 1783) are already printed directly beside their exact matching events in chronological order, giving away all answers. | Shuffle the events column and provide a blank letter/date answer line so pupils actually have to match each date to its event. |
+| **HIGH** | 11 | `exam_spec_or_mark_math_error` | Under 'AQA PAPER 2A • Q3 SIMILARITY / DIFFERENCE', the 'Plan & Technique' box erroneously instructs students to 'Compare specific source details against provenance (who, when, purpose) using exact historical dates.' — copy-pasted from Q1 Source Utility (p. 9) despite Q3 having no source. | Replace the Q3 Plan & Technique guidance with Q3-specific advice, e.g. 'Identify two clear similarities across both migrations and support each with precise historical dates, causes, and impacts.' |
+| **MED** | 1 | `layout_overflow` | Large unintended blank white voids occupy over 40% of the cover page between the subtitle, the central Mayflower/Historical Overview box, and the bottom TOC/Pupil Record boxes. | Increase the cover artwork/overview block height or tighten vertical spacing so the cover layout fills the page proportionately. |
+| **MED** | 1 | `historical_fact_error` | The TOC date ranges contradict the specification map and enquiry headers on pages 2, 4, 6, and 8: 2.1 lists 'c1562–1750' (vs 'c1550–1750'), 2.2 lists '1585–1676' (vs '1584–c1750'), and 2.3 lists '1763–1783' (vs '1754–1783'). | Standardise all four enquiry date ranges on page 1 to match pages 2, 4, 6, and 8. |
+| **MED** | 1 | `historical_fact_error` | Multi-Perspective Historical Voices misidentifies Anna Maria Garthwaite as 'Huguenot Silk Master Garthwaite'; she was an English-born silk pattern designer who worked with Spitalfields Huguenots, not a Huguenot silk master. | Change to 'Spitalfields Silk Designer Anna Maria Garthwaite' or name an actual Huguenot weaver/merchant (e.g. James Leman). |
+| **MED** | 1 | `historical_fact_error` | Historical Overview states 'how 1783 US loss coincided with Huguenot arrival, Ulster planting, and Highland Clearances', which is chronologically misleading as Ulster Plantations began in 1609 and the main Huguenot arrival occurred in 1685. | Rephrase to avoid 'coincided with' (e.g. 'and how early modern Britain was reshaped by Ulster planting, Huguenot arrival, the 1783 US loss, and the Highland Clearances'). |
+| **MED** | 5 | `exam_spec_or_mark_math_error` | Source C (Monument to Queen Nanny) omits the monument's creation date and sculptor/commissioner in its provenance, yet the AO3 Plan & Technique box instructs pupils to evaluate 'provenance (who, when, purpose) using exact historical dates'. | Add the monument's creation date, location, and commissioning body/sculptor to the Source C provenance line. |
+| **MED** | 9 | `historical_fact_error` | The '1763' Analytical Organiser box states 'Britain won Canada yet angered colonists by passing Stamp duties and halting frontier settlement', conflating the 1763 Royal Proclamation with the 1765 Stamp Act. | Change the box header to '1763–65' or specify 'passing the Stamp Act (1765)' so students do not mislearn the Stamp Act as 1763. |
+| **MED** | 15 | `layout_overflow` | The 16 Rapid Recall Questions end roughly halfway down the page, leaving an unintended blank white void covering ~40% of the lower page area above the score bar. | Increase spacing and provide two ruled write-in lines per question (or expand line height) so the 16 questions balance naturally across the page. |
+| **MED** | 16 | `exam_spec_or_mark_math_error` | In the 'EXAM PAPER QUICK-GUIDE', Q4 is timed at '16 + 4 SPaG • 20 mins', contradicting p. 13 which times Q4 at '16m + 4 SPaG • 25 mins' (and leaving Section A totalling 50 mins instead of ~55–60 mins). | Align the Q4 recommended timing consistently across p. 13 and p. 16 (e.g. '25 mins' on both pages). |
+| **LOW** | 5 | `house_style_or_typo` | Awkward nested parentheses and punctuation in 'Plan & Technique (AO3 (8 marks): Content + provenance + contextual knowledge.):'. | Reformat cleanly as 'Plan & Technique — AO3 (8 marks): Content + provenance + contextual knowledge.' (apply the same fix on page 7). |
+| **LOW** | 7 | `house_style_or_typo` | Duplicate/mismatched quotation marks wrap Source E: '“"Loving and kind father and mother... redeem me out of this bondage."”' (and the same nested-parentheses punctuation flaw appears in 'Plan & Technique'). | Remove the inner straight quotation marks so Source E uses a single pair of curly double quotes, and tidy the Plan & Technique header. |
+| **LOW** | 8 | `house_style_or_typo` | US spelling 'toward' appears in Narrative Question Q2: 'How did Boston protests and Thomas Paine push colonists toward rebellion?'. | Change 'toward' to UK spelling 'towards'. |
+| **LOW** | 15 | `house_style_or_typo` | Question 8 uses the US spelling 'toward' ('pushed planters away from British indentured labour toward slavery?'). | Change 'toward' to UK English 'towards'. |

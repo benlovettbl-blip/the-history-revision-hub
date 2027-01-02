@@ -92,10 +92,10 @@ const GCSE_EXAM_GUIDES = {
     label: 'Edexcel Paper 2 &bull; Period Study',
     items: [
       {
-        q: 'Q1',
+        q: 'Q1(a)/(b)',
         tariff: '8 marks (2&times;4m) &bull; 10 mins',
-        title: 'Explain Two Consequences',
-        tip: 'Give two distinct outcomes, each developed with specific historical detail.',
+        title: 'Explain One Consequence (&times;2)',
+        tip: 'Give two separate 4-mark consequences, each developed with specific historical detail.',
       },
       {
         q: 'Q2',
@@ -115,22 +115,22 @@ const GCSE_EXAM_GUIDES = {
     label: 'Edexcel Paper 2 &bull; British Depth Study',
     items: [
       {
-        q: 'Q4(a)',
-        tariff: '4 marks &bull; 5 mins',
-        title: 'Describe Two Features',
-        tip: 'State two distinct historical features, each backed by specific supporting detail.',
+        q: 'Q1(a)/(b)',
+        tariff: '4 marks (2&times;2m) &bull; 5 mins',
+        title: 'Describe One Feature (&times;2)',
+        tip: 'Answer two separate 2-mark features (1a &amp; 1b), each backed by specific supporting detail.',
       },
       {
-        q: 'Q4(b)',
-        tariff: '12 marks &bull; 15 mins',
+        q: 'Q2',
+        tariff: '12 marks &bull; 18 mins',
         title: 'Explain Why&hellip; (3 PEELs)',
         tip: 'Write three analytical paragraphs using both stimulus points plus own knowledge.',
       },
       {
-        q: 'Q4(c)',
-        tariff: '16 marks &bull; 25 mins',
+        q: 'Q3(i)/(ii)',
+        tariff: '16 marks &bull; 24 mins',
         title: 'How Far Do You Agree?',
-        tip: 'Weigh both sides using own knowledge beyond stimuli, then reach a judgement.',
+        tip: 'Weigh both sides using own knowledge beyond stimuli, then reach a judgement (0 SPaG).',
       },
     ],
   },
@@ -139,19 +139,19 @@ const GCSE_EXAM_GUIDES = {
     items: [
       {
         q: 'Q1(a)/(b)',
-        tariff: '4 marks &bull; 5 mins',
-        title: 'Describe Two Features',
-        tip: 'State two distinct historical features, each backed by specific supporting detail.',
+        tariff: '4 marks (2&times;2m) &bull; 5 mins',
+        title: 'Describe One Feature (&times;2)',
+        tip: 'Answer two separate 2-mark features (1a &amp; 1b), each backed by specific supporting detail.',
       },
       {
         q: 'Q2',
-        tariff: '12 marks &bull; 15 mins',
+        tariff: '12 marks &bull; 18 mins',
         title: 'Explain Why&hellip; (3 Factors)',
         tip: 'Write three linked causal paragraphs using both stimulus points plus own knowledge.',
       },
       {
-        q: 'Q3 / Q4',
-        tariff: '16 marks &bull; 25 mins',
+        q: 'Q3(i)/(ii)',
+        tariff: '16 marks &bull; 24 mins',
         title: 'How Far Do You Agree? (0 SPaG)',
         tip: 'Weigh both sides with own knowledge beyond stimuli and reach a criteria-led verdict.',
       },
@@ -642,14 +642,12 @@ function getGcseBackCoverCss() {
       padding-left: 2.2mm;
     }
     .gbc-page.gbc-dense .gbc-dense-title {
-      font-size: 8.0pt;
+      font-size: 7.4pt;
       font-weight: 700;
       color: #0f172a;
-      line-height: 1.16;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-      max-width: 92mm;
+      line-height: 1.12;
+      white-space: normal;
+      max-width: 108mm;
       display: block;
     }
     .gbc-page.gbc-dense .gbc-dense-pages {

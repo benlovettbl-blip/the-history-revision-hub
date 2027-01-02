@@ -3287,11 +3287,11 @@ window.unitData = {
           "theme_heading": "Taxes on Moveables & Income (1207)",
           "act_title": "Stage 5: Taxes on Moveables & Income (1207) — Why was the 1207 tax on moveables and income such a decisive breakthrough?",
           "paragraphs": [
-            "<span class=\"para-ref\">[5.1]</span> After losing Normandy, John needed cash on a wholly new scale beyond medieval land rents. Following Richard’s 1188 Saladin Tithe example, John persuaded an Oxford council to grant <strong>taxes on moveables</strong> and income in 1207. Every layman—baron, merchant, or villager—had to swear on oath the true value of his personal possessions and annual pay.",
+            "<span class=\"para-ref\">[5.1]</span> After losing Normandy, John needed cash on a wholly new scale beyond medieval land rents. Following his father Henry II’s 1188 Saladin Tithe example, John persuaded an Oxford council to grant <strong>taxes on moveables</strong> and income in 1207. Every layman—baron, merchant, or villager—had to swear on oath the true value of his personal possessions and annual pay.",
             "<span class=\"para-ref\">[5.2]</span> Royal assessors rode through hundreds and towns collecting one shilling for every thirteen shillings of cows, ploughs, cash, and stored grain. The 1207 Thirteenth raised a staggering sixty thousand pounds—dwarfing normal yearly revenue. Yet when John spent the fortune mainly on domestic security rather than invading France, English taxpayers swore never to forgive royal deceit."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> After losing Normandy, John needed cash on a wholly new scale beyond medieval land rents. Following Richard’s 1188 Saladin Tithe example, John persuaded an Oxford council to grant <strong>taxes on moveables</strong> and income in 1207. Every layman—baron, merchant, or villager—had to swear on oath the true value of his personal possessions and annual pay.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Royal assessors rode through hundreds and towns collecting one shilling for every thirteen shillings of cows, ploughs, cash, and stored grain. The 1207 Thirteenth raised a staggering sixty thousand pounds—dwarfing normal yearly revenue. Yet when John spent the fortune mainly on domestic security rather than invading France, English taxpayers swore never to forgive royal deceit.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> After losing Normandy, John needed cash on a wholly new scale beyond medieval land rents. Following Richard’s 1188 Saladin Tithe example, John persuaded an Oxford council to grant <strong>taxes on moveables</strong> and income in 1207. Every layman—baron, merchant, or villager—had to swear on oath the true value of his personal possessions and annual pay.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Royal assessors rode through hundreds and towns collecting one shilling for every thirteen shillings of cows, ploughs, cash, and stored grain. The 1207 Thirteenth raised a staggering sixty thousand pounds—dwarfing normal yearly revenue. Yet when John spent the fortune mainly on domestic security rather than invading France, English taxpayers swore never to forgive royal deceit.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> After losing Normandy, John needed cash on a wholly new scale beyond medieval land rents. Following his father Henry II’s 1188 Saladin Tithe example, John persuaded an Oxford council to grant <strong>taxes on moveables</strong> and income in 1207. Every layman—baron, merchant, or villager—had to swear on oath the true value of his personal possessions and annual pay.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Royal assessors rode through hundreds and towns collecting one shilling for every thirteen shillings of cows, ploughs, cash, and stored grain. The 1207 Thirteenth raised a staggering sixty thousand pounds—dwarfing normal yearly revenue. Yet when John spent the fortune mainly on domestic security rather than invading France, English taxpayers swore never to forgive royal deceit.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> After losing Normandy, John needed cash on a wholly new scale beyond medieval land rents. Following his father Henry II’s 1188 Saladin Tithe example, John persuaded an Oxford council to grant <strong>taxes on moveables</strong> and income in 1207. Every layman—baron, merchant, or villager—had to swear on oath the true value of his personal possessions and annual pay.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Royal assessors rode through hundreds and towns collecting one shilling for every thirteen shillings of cows, ploughs, cash, and stored grain. The 1207 Thirteenth raised a staggering sixty thousand pounds—dwarfing normal yearly revenue. Yet when John spent the fortune mainly on domestic security rather than invading France, English taxpayers swore never to forgive royal deceit.</p>",
           "level_4": "Passed by a Great Council in January 1207 to reconquer Normandy, the Thirteenth tax assessed all moveables—cattle, grain, coin, and income—raising nearly £60,000 in England’s widest national levy.",
           "isReversed": false,
           "image": "/images/richard_and_john/atlas/rj_atlas_era_1_angevin_england_1189_1216.svg",
@@ -15917,7 +15917,7 @@ window.unitData = {
         {
           "stage": 5,
           "step": 5,
-          "date": "Nov–Dec 1216",
+          "date": "May–Sep 1217",
           "para_ref": "[5.1–5.2]",
           "title": "Crushing the Invasion & Restoring the Crown",
           "heading": "How did William Marshal and Nicola de la Haye defeat Prince Louis’s invasion?",
@@ -15989,7 +15989,7 @@ window.unitData = {
           },
           {
             "step": 5,
-            "date": "Nov–Dec 1216",
+            "date": "May–Sep 1217",
             "para_ref": "[5.1–5.2]",
             "title": "Crushing the Invasion & Restoring the Crown",
             "actor": "William Marshal, Nicola de la Haye & Prince Louis",

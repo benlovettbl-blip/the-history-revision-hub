@@ -349,7 +349,8 @@
       margin-bottom: 6px;
     }
     .subpage-num {
-      width: 60px;
+      min-width: 76px;
+      width: auto;
       background: var(--acc);
       color: #ffffff;
       border-radius: 6px;
@@ -357,25 +358,29 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 3px 2px;
+      padding: 3px 8px;
       flex-shrink: 0;
     }
-    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.08em; opacity: 0.92; }
+    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.05em; opacity: 0.92; white-space: nowrap; }
     .subpage-num span { font-size: 16.5pt; font-weight: 900; line-height: 1.1; }
     .subpage-tt {
       flex: 1;
+      min-width: 0;
       border-bottom: 3px solid var(--acc);
       padding-bottom: 3px;
     }
     .subpage-kicker {
-      font-size: 7.1pt;
+      font-size: 6.7pt;
       font-weight: 800;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.05em;
       color: var(--acc-dark);
       text-transform: uppercase;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .subpage-tt h2 {
-      font-size: 13.8pt;
+      font-size: 12.8pt;
       font-weight: 900;
       color: var(--navy);
       line-height: 1.18;
@@ -565,7 +570,7 @@
       font-weight: 900;
       letter-spacing: 0.03em;
       color: var(--acc-dark);
-      text-transform: uppercase;
+      text-transform: none;
       line-height: 1.18;
     }
     .flow-lbl {
@@ -886,7 +891,9 @@
       justify-content: flex-start;
       gap: 9px;
     }
-    .quiz-grid.quiz-grid-2col {
+    .quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) .quiz-ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; row-gap: 5px; }
+.quiz-grid.quiz-grid-2col {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
@@ -949,7 +956,7 @@
     <div class="cover-body-wrap" style="flex: 1 1 0%; padding-bottom: 12px;">
       <div class="cover-top-bar">
         <span>HISTORYSTEP · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
-        <span>PURE NARRATIVE CLASSROOM TEXTBOOK · STAGE 1–5 EDITION</span>
+        <span>GCSE CLASSROOM TEXTBOOK</span>
       </div>
 
       
@@ -960,7 +967,7 @@
           <p class="cover-sub" style="margin-top:3px;">Four Humours, Islamic Scholarship, Barber-Surgeons, Monastic Hygiene &amp; the 1348 Black Death</p>
         </div>
         <div class="cover-meta-pills" style="flex-direction:column; align-items:flex-end; margin-top:0;">
-          <span class="meta-chip">4 Canonical Enquiries</span>
+          <span class="meta-chip">4 Historical Enquiries</span>
           <span class="meta-chip">20 Recall Questions</span>
         </div>
       </div>
@@ -974,7 +981,7 @@
       <div class="cover-synopsis-card" style="">
         <div class="syn-head">
           <span class="syn-kicker">THE BIG STORY · c1000–c1500</span>
-          <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
+          <span class="syn-tag">Curriculum Overview</span>
         </div>
         <p class="syn-body" style="font-size: 11pt;">Explore why ancient Greek and Roman ideas—Hippocrates’s Four Humours and Galen’s Theory of Opposites—dominated medieval British medicine under Church authority, how Islamic scholars and John of Arderne advanced practical healing, why monasteries outstripped towns in hygiene, and how Britain faced the 1348 Black Death.</p>
       </div>
@@ -982,8 +989,8 @@
       
       <div class="cover-dir-wrap">
         <div class="dir-banner">
-          <span>CANONICAL ENQUIRY TABLE OF CONTENTS</span>
-          <span class="dir-sub-note">Two-Page Spreads · Stage 1–5 Narrative Architecture</span>
+          <span>ENQUIRY TABLE OF CONTENTS</span>
+          <span class="dir-sub-note">Two-Page Spreads · 4 Historical Enquiries</span>
         </div>
         <table class="dir-table ">
           <thead>
@@ -1002,7 +1009,7 @@
               <div class="dir-title" style="font-size: 11.86pt;">Supernatural &amp; Natural Beliefs: Hippocrates, Galen, Four Humours &amp; Medieval Doctors</div>
               <div class="dir-eq" style="font-size: 10.4pt;">Why did ancient Greek and Roman theories dominate medieval British medicine for five centuries?</div>
             </td>
-            <td class="dir-date" style="padding: 9.9px 10px; font-size: 8.74pt;">1000–1500</td>
+            <td class="dir-date" style="padding: 9.9px 10px; font-size: 8.74pt;">460 BC–1500</td>
             <td class="dir-pg" style="text-align: right; padding: 9.9px 10px; font-size: 9.54pt;">pp. 4–5</td>
           </tr>
 
@@ -1012,7 +1019,7 @@
               <div class="dir-title" style="font-size: 11.86pt;">Medieval Surgery, Barber-Surgeons, John of Arderne &amp; Islamic Medicine</div>
               <div class="dir-eq" style="font-size: 10.4pt;">How far did Islamic scholarship and skilled medieval surgeons overcome the dangers of medieval surgery?</div>
             </td>
-            <td class="dir-date" style="padding: 9.9px 10px; font-size: 8.74pt;">1200–1500</td>
+            <td class="dir-date" style="padding: 9.9px 10px; font-size: 8.74pt;">850–1500</td>
             <td class="dir-pg" style="text-align: right; padding: 9.9px 10px; font-size: 9.54pt;">pp. 6–7</td>
           </tr>
 
@@ -1022,7 +1029,7 @@
               <div class="dir-title" style="font-size: 11.86pt;">Medieval Public Health: Monasteries vs Towns &amp; the Christian Church</div>
               <div class="dir-eq" style="font-size: 10.4pt;">Why were medieval monasteries so much cleaner than medieval English towns?</div>
             </td>
-            <td class="dir-date" style="padding: 9.9px 10px; font-size: 8.74pt;">1000–1480</td>
+            <td class="dir-date" style="padding: 9.9px 10px; font-size: 8.74pt;">1000–1500</td>
             <td class="dir-pg" style="text-align: right; padding: 9.9px 10px; font-size: 9.54pt;">pp. 8–9</td>
           </tr>
 
@@ -1066,7 +1073,7 @@
       <div class="ref-fig-card" style="padding: 12px 10px;">
         <div class="ref-fig-top">
           <span class="ref-fig-name">Hippocrates of Kos</span>
-          <span class="ref-fig-role">Ancient Greek Physician &amp; Foun</span>
+          <span class="ref-fig-role">Ancient Greek Physician</span>
         </div>
         <p class="ref-fig-desc" style="font-size: 10.6pt; line-height: 1.48;">Moved medicine from pure superstition towards natural observation, though his Four Humours endured long past their scientific usefulness.</p>
       </div>
@@ -1074,7 +1081,7 @@
       <div class="ref-fig-card" style="padding: 12px 10px;">
         <div class="ref-fig-top">
           <span class="ref-fig-name">Claudius Galen of Pergamon</span>
-          <span class="ref-fig-role">Roman Physician &amp; Unchallenged</span>
+          <span class="ref-fig-role">Roman Physician</span>
         </div>
         <p class="ref-fig-desc" style="font-size: 10.6pt; line-height: 1.48;">Gave medieval universities a coherent natural system, yet his Church-protected authority held back anatomical progress for centuries.</p>
       </div>
@@ -1082,25 +1089,25 @@
       <div class="ref-fig-card" style="padding: 12px 10px;">
         <div class="ref-fig-top">
           <span class="ref-fig-name">Avicenna (Ibn Sina)</span>
-          <span class="ref-fig-role">Persian Polymath, Physician &amp;</span>
+          <span class="ref-fig-role">Persian Polymath</span>
         </div>
         <p class="ref-fig-desc" style="font-size: 10.6pt; line-height: 1.48;">Preserved classical learning while elevating Islamic clinical medicine far ahead of medieval Western Europe.</p>
       </div>
 
       <div class="ref-fig-card" style="padding: 12px 10px;">
         <div class="ref-fig-top">
-          <span class="ref-fig-name">Andreas Vesalius</span>
-          <span class="ref-fig-role">Renaissance Anatomist &amp; Author</span>
+          <span class="ref-fig-name">John of Arderne (1307–1392)</span>
+          <span class="ref-fig-role">English Medieval Surgeon</span>
         </div>
-        <p class="ref-fig-desc" style="font-size: 10.6pt; line-height: 1.48;">Shattered Galen’s anatomical monopoly and established direct human dissection as the foundation of medical training.</p>
+        <p class="ref-fig-desc" style="font-size: 10.6pt; line-height: 1.48;">Hundred Years’ War surgeon who wrote the Practica, brewed pain-relieving ointment, achieved 50%+ fistula survival, and co-founded the Guild of Surgeons.</p>
       </div>
 
       <div class="ref-fig-card" style="padding: 12px 10px;">
         <div class="ref-fig-top">
-          <span class="ref-fig-name">Ambroise Paré</span>
-          <span class="ref-fig-role">French Renaissance Battlefield</span>
+          <span class="ref-fig-name">Rhazes &amp; Abulcasis</span>
+          <span class="ref-fig-role">Islamic Medical Pioneers</span>
         </div>
-        <p class="ref-fig-desc" style="font-size: 10.6pt; line-height: 1.48;">Demonstrated how war, chance, and careful observation could reduce surgical agony—though dirty ligatures still risked infection.</p>
+        <p class="ref-fig-desc" style="font-size: 10.6pt; line-height: 1.48;">Baghdad clinician Rhazes distinguished smallpox from measles while Cordoba surgeon Abulcasis illustrated 200 surgical tools and introduced catgut stitches.</p>
       </div>
       </div>
 
@@ -1320,7 +1327,7 @@
           <div class="hdr-kt">BRITAIN: HEALTH &amp; THE PEOPLE · PART 1 (c1000–c1500)</div>
           <h2 class="hdr-h2">Supernatural &amp; Natural Beliefs: Hippocrates, Galen, Four Humours &amp; Medieval Doctors</h2>
         </div>
-        <div class="hdr-dt">1000–1500</div>
+        <div class="hdr-dt">460 BC–1500</div>
       </div>
 
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
@@ -1413,7 +1420,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">BRITAIN: HEALTH &amp; THE PEOPLE · PART 1 (c1000–c1500)</div>
-          <h2 class="hdr-h2">Supernatural &amp; Natural Beliefs: Hippocrates, Galen, Four Humours &amp; Medieval Doctors — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Supernatural &amp; Natural Beliefs: Hippocrates, Galen, Four Humours &amp; Medieval Doctors — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">AD 129–1500</div>
       </div>
@@ -1483,7 +1490,7 @@
           <div class="hdr-kt">BRITAIN: HEALTH &amp; THE PEOPLE · PART 1 (c1000–c1500)</div>
           <h2 class="hdr-h2">Medieval Surgery, Barber-Surgeons, John of Arderne &amp; Islamic Medicine</h2>
         </div>
-        <div class="hdr-dt">1200–1500</div>
+        <div class="hdr-dt">850–1500</div>
       </div>
 
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
@@ -1576,9 +1583,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">BRITAIN: HEALTH &amp; THE PEOPLE · PART 1 (c1000–c1500)</div>
-          <h2 class="hdr-h2">Medieval Surgery, Barber-Surgeons, John of Arderne &amp; Islamic Medicine — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Medieval Surgery, Barber-Surgeons, John of Arderne &amp; Islamic Medicine — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1100–1500</div>
+        <div class="hdr-dt" style="background: var(--navy);">1000–1500</div>
       </div>
     </div>
 
@@ -1646,7 +1653,7 @@
           <div class="hdr-kt">BRITAIN: HEALTH &amp; THE PEOPLE · PART 1 (c1000–c1500)</div>
           <h2 class="hdr-h2">Medieval Public Health: Monasteries vs Towns &amp; the Christian Church</h2>
         </div>
-        <div class="hdr-dt">1000–1480</div>
+        <div class="hdr-dt">1000–1500</div>
       </div>
 
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
@@ -1739,9 +1746,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">BRITAIN: HEALTH &amp; THE PEOPLE · PART 1 (c1000–c1500)</div>
-          <h2 class="hdr-h2">Medieval Public Health: Monasteries vs Towns &amp; the Christian Church — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Medieval Public Health: Monasteries vs Towns &amp; the Christian Church — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1150–1480</div>
+        <div class="hdr-dt" style="background: var(--navy);">1150–1500</div>
       </div>
     </div>
 
@@ -1902,7 +1909,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">BRITAIN: HEALTH &amp; THE PEOPLE · PART 1 (c1000–c1500)</div>
-          <h2 class="hdr-h2">The Black Death in Britain (1348–1350): Beliefs, Treatments &amp; Consequences — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">The Black Death in Britain (1348–1350): Beliefs, Treatments &amp; Consequences — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1348–1381</div>
       </div>
@@ -1948,7 +1955,7 @@
             
             <div class="block-prose">
               <p class="prose-p" style="font-size: 12.9pt; line-height: 1.62; margin-bottom: 7.3px;">By 1350 the Black Death had killed thirty to forty per cent of Britain’s people, roughly 1.5 to two million lives. Abandoned villages crumbled and crops rotted unharvested, giving surviving peasants rare bargaining strength. Farmworkers demanded double wages and better food, weakening feudal serfdom despite Parliament’s 1351 Statute of Labourers freezing pay.</p>
-<p class="prose-p" style="font-size: 12.9pt; line-height: 1.62; margin-bottom: 0px;">Anger over frozen wages and taxes helped spark the <strong>Peasants’ Revolt of 1381</strong>. Public health saw short-term action too, as Edward III and Parliament’s 1388 Statute of Cambridge ordered clean streets to clear miasma. Yet medical theory barely budged: survivors still blamed God, planets, and humours for three hundred more years.</p>
+<p class="prose-p" style="font-size: 12.9pt; line-height: 1.62; margin-bottom: 0px;">Anger over frozen wages and taxes helped spark the <strong>Peasants’ Revolt of 1381</strong>. Public health saw short-term action too, as Richard II and Parliament’s 1388 Statute of Cambridge ordered clean streets to clear miasma. Yet medical theory barely budged: survivors still blamed God, planets, and humours for three hundred more years.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.9pt;"><strong>5.</strong> What were the social, economic, and public health consequences of the Black Death?</div>
           </div>
@@ -1970,7 +1977,7 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">BRITAIN: HEALTH &amp; THE PEOPLE · PART 1 (c1000–c1500) · ACTIVE RECALL</div>
-          <h2>Master Knowledge Retrieval Quiz (Questions 1–20)</h2>
+          <h2>Master Knowledge Retrieval Quiz <span style="white-space:nowrap;">(Questions 1–20)</span></h2>
         </div>
         <div class="subpage-pill">Partner / Solo</div>
       </div>
@@ -2020,6 +2027,7 @@
             <li style="margin-bottom: 5.2px;">At which Dorset port did the Black Death first land in England in June 1348?</li><li style="margin-bottom: 5.2px;">How did the bubonic form of the Black Death actually spread?</li><li style="margin-bottom: 5.2px;">Why could neither supernatural beliefs nor humoral medicine explain how plague raced across Britain in 1348?</li><li style="margin-bottom: 5.2px;">How did the even deadlier pneumonic form of plague spread between people?</li><li style="margin-bottom: 0px;">What supernatural cause did bishops and villagers blame most widely for the Black Death?</li>
           </ol>
         </div>
+        
       </div>
     </div>
 

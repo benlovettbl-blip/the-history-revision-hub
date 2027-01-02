@@ -349,7 +349,8 @@
       margin-bottom: 6px;
     }
     .subpage-num {
-      width: 60px;
+      min-width: 76px;
+      width: auto;
       background: var(--acc);
       color: #ffffff;
       border-radius: 6px;
@@ -357,25 +358,29 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 3px 2px;
+      padding: 3px 8px;
       flex-shrink: 0;
     }
-    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.08em; opacity: 0.92; }
+    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.05em; opacity: 0.92; white-space: nowrap; }
     .subpage-num span { font-size: 16.5pt; font-weight: 900; line-height: 1.1; }
     .subpage-tt {
       flex: 1;
+      min-width: 0;
       border-bottom: 3px solid var(--acc);
       padding-bottom: 3px;
     }
     .subpage-kicker {
-      font-size: 7.1pt;
+      font-size: 6.7pt;
       font-weight: 800;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.05em;
       color: var(--acc-dark);
       text-transform: uppercase;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .subpage-tt h2 {
-      font-size: 13.8pt;
+      font-size: 12.8pt;
       font-weight: 900;
       color: var(--navy);
       line-height: 1.18;
@@ -565,7 +570,7 @@
       font-weight: 900;
       letter-spacing: 0.03em;
       color: var(--acc-dark);
-      text-transform: uppercase;
+      text-transform: none;
       line-height: 1.18;
     }
     .flow-lbl {
@@ -886,7 +891,9 @@
       justify-content: flex-start;
       gap: 9px;
     }
-    .quiz-grid.quiz-grid-2col {
+    .quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) .quiz-ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; row-gap: 5px; }
+.quiz-grid.quiz-grid-2col {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
@@ -949,7 +956,7 @@
     <div class="cover-body-wrap" style="flex: 1 1 0%; padding-bottom: 12px;">
       <div class="cover-top-bar">
         <span>HISTORYSTEP · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
-        <span>PURE NARRATIVE CLASSROOM TEXTBOOK · STAGE 1–5 EDITION</span>
+        <span>GCSE CLASSROOM TEXTBOOK</span>
       </div>
 
       
@@ -960,7 +967,7 @@
           <p class="cover-sub" style="margin-top:3px;">Wall Street Crash, Dust Bowl, FDR’s Alphabet Agencies, Critics &amp; WWII Recovery</p>
         </div>
         <div class="cover-meta-pills" style="flex-direction:column; align-items:flex-end; margin-top:0;">
-          <span class="meta-chip">4 Canonical Enquiries</span>
+          <span class="meta-chip">4 Historical Enquiries</span>
           <span class="meta-chip">20 Recall Questions</span>
         </div>
       </div>
@@ -974,7 +981,7 @@
       <div class="cover-synopsis-card" style="">
         <div class="syn-head">
           <span class="syn-kicker">THE BIG STORY · 1929–1945</span>
-          <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
+          <span class="syn-tag">Curriculum Overview</span>
         </div>
         <p class="syn-body" style="font-size: 11.25pt;">Trace how buying on the margin led to Black Tuesday, 5,000 bank failures, Hoovervilles, and the 1932 Bonus Army; examine FDR’s Hundred Days, CCC, AAA, NRA, TVA, WPA, and Social Security; weigh opposition from Huey Long and judges; and explore 1930s escapism alongside WWII’s arsenal boom.</p>
       </div>
@@ -982,8 +989,8 @@
       
       <div class="cover-dir-wrap">
         <div class="dir-banner">
-          <span>CANONICAL ENQUIRY TABLE OF CONTENTS</span>
-          <span class="dir-sub-note">Two-Page Spreads · Stage 1–5 Narrative Architecture</span>
+          <span>ENQUIRY TABLE OF CONTENTS</span>
+          <span class="dir-sub-note">Two-Page Spreads · 4 Historical Enquiries</span>
         </div>
         <table class="dir-table ">
           <thead>
@@ -1437,9 +1444,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">AMERICA, 1920–1973 · KT2 (1929–1945)</div>
-          <h2 class="hdr-h2">The Wall Street Crash (1929) &amp; the Great Depression — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">The Wall Street Crash (1929) &amp; the Great Depression — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1930–1932</div>
+        <div class="hdr-dt" style="background: var(--navy);">1930–1935</div>
       </div>
     </div>
 
@@ -1600,7 +1607,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">AMERICA, 1920–1973 · KT2 (1929–1945)</div>
-          <h2 class="hdr-h2">Franklin D. Roosevelt, the Hundred Days &amp; the Alphabet Agencies — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Franklin D. Roosevelt, the Hundred Days &amp; the Alphabet Agencies — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1933–1938</div>
       </div>
@@ -1763,9 +1770,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">AMERICA, 1920–1973 · KT2 (1929–1945)</div>
-          <h2 class="hdr-h2">Effectiveness &amp; Opposition to the New Deal — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Effectiveness &amp; Opposition to the New Deal — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1934–1937</div>
+        <div class="hdr-dt" style="background: var(--navy);">1934–1940</div>
       </div>
     </div>
 
@@ -1783,7 +1790,7 @@
               <p class="prose-p" style="font-size: 12.55pt; line-height: 1.58; margin-bottom: 6.6px;"><strong>Indigenous Americans</strong> experienced an important reversal of decades of destructive assimilation policy. Roosevelt’s Indian Affairs Commissioner John Collier backed activists like Dakota writer Zitkala-Ša. He closed distant boarding schools in favour of reservation day schools. Special Indigenous CCC crews also gave seventy-five thousand workers forestry and soil-conservation wages.</p>
 <p class="prose-p" style="font-size: 12.55pt; line-height: 1.58; margin-bottom: 0px;">Collier’s centrepiece 1934 law, the "Indian Reorganization Act", abolished the 1887 Dawes system that had stripped ninety million tribal acres. It returned unclaimed lands to collective ownership, funded loans, and backed tribal constitutions and sacred ceremonies. Even so, over seventy tribes rejected federal rules from Washington, and reservations remained America’s poorest areas.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.55pt;"><strong>3.</strong> How did the 1934 "Indian Reorganization Act" change life for Indigenous Americans?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.55pt;"><strong>3.</strong> How did the 1934 “Indian Reorganization Act” change life for Indigenous Americans?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 11.1px;">
@@ -1926,7 +1933,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">AMERICA, 1920–1973 · KT2 (1929–1945)</div>
-          <h2 class="hdr-h2">1930s Popular Culture &amp; the Impact of the Second World War — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">1930s Popular Culture &amp; the Impact of the Second World War — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1939–1945</div>
       </div>
@@ -1994,7 +2001,7 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">AMERICA, 1920–1973 · KT2 (1929–1945) · ACTIVE RECALL</div>
-          <h2>Master Knowledge Retrieval Quiz (Questions 1–20)</h2>
+          <h2>Master Knowledge Retrieval Quiz <span style="white-space:nowrap;">(Questions 1–20)</span></h2>
         </div>
         <div class="subpage-pill">Partner / Solo</div>
       </div>
@@ -2005,45 +2012,46 @@
 
       <div class="quiz-grid " style="gap: 11px;">
         
-        <div class="quiz-card" style="padding: 11.9px 12px;">
+        <div class="quiz-card" style="padding: 11.8px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.78pt;"><span class="quiz-e-pill">E1</span> Enquiry 01: The Wall Street Crash (1929) &amp; the Great Depression</span>
+            <span class="quiz-card-tt" style="font-size: 9.76pt;"><span class="quiz-e-pill">E1</span> Enquiry 01: The Wall Street Crash (1929) &amp; the Great Depression</span>
             <span class="quiz-card-loc">pp. 4–5</span>
           </div>
-          <ol class="quiz-ol" start="1" style="font-size: 11.65pt; line-height: 1.51;">
-            <li style="margin-bottom: 5.4px;">What did "buying on the margin" mean on Wall Street in the late 1920s?</li><li style="margin-bottom: 5.4px;">Why did hidden industrial weaknesses before October 1929 help trigger five thousand bank closures?</li><li style="margin-bottom: 5.4px;">Why did factory orders begin slowing down before October 1929?</li><li style="margin-bottom: 5.4px;">Why did high US tariffs worsen America’s export troubles in 1929?</li><li style="margin-bottom: 0px;">What happened on "Black Tuesday", 29 October 1929?</li>
+          <ol class="quiz-ol" start="1" style="font-size: 11.6pt; line-height: 1.5;">
+            <li style="margin-bottom: 5.3px;">What did “buying on the margin” mean on Wall Street in the late 1920s?</li><li style="margin-bottom: 5.3px;">Why did hidden industrial weaknesses before October 1929 help trigger five thousand bank closures?</li><li style="margin-bottom: 5.3px;">Why did factory orders begin slowing down before October 1929?</li><li style="margin-bottom: 5.3px;">Why did high US tariffs worsen America’s export troubles in 1929?</li><li style="margin-bottom: 0px;">What happened on “Black Tuesday”, 29 October 1929?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 11.9px 12px;">
+        <div class="quiz-card" style="padding: 11.8px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.78pt;"><span class="quiz-e-pill">E2</span> Enquiry 02: Franklin D. Roosevelt, the Hundred Days &amp; the Alphabet Agencies</span>
+            <span class="quiz-card-tt" style="font-size: 9.76pt;"><span class="quiz-e-pill">E2</span> Enquiry 02: Franklin D. Roosevelt, the Hundred Days &amp; the Alphabet Agencies</span>
             <span class="quiz-card-loc">pp. 6–7</span>
           </div>
-          <ol class="quiz-ol" start="6" style="font-size: 11.65pt; line-height: 1.51;">
-            <li style="margin-bottom: 5.4px;">What was FDR’s immediate aim in passing the March 1933 Emergency Banking Act?</li><li style="margin-bottom: 5.4px;">What were FDR’s "Fireside Chats"?</li><li style="margin-bottom: 5.4px;">How did Roosevelt’s banking law and radio talks immediately halt the 1933 financial panic?</li><li style="margin-bottom: 5.4px;">Which group of university experts helped FDR design his early New Deal programme?</li><li style="margin-bottom: 0px;">Who were hired by the Civilian Conservation Corps (CCC)?</li>
+          <ol class="quiz-ol" start="6" style="font-size: 11.6pt; line-height: 1.5;">
+            <li style="margin-bottom: 5.3px;">What was FDR’s immediate aim in passing the March 1933 Emergency Banking Act?</li><li style="margin-bottom: 5.3px;">What were FDR’s “Fireside Chats”?</li><li style="margin-bottom: 5.3px;">How did Roosevelt’s banking law and radio talks immediately halt the 1933 financial panic?</li><li style="margin-bottom: 5.3px;">Which group of university experts helped FDR design his early New Deal programme?</li><li style="margin-bottom: 0px;">Who were hired by the Civilian Conservation Corps (CCC)?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 11.9px 12px;">
+        <div class="quiz-card" style="padding: 11.8px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.78pt;"><span class="quiz-e-pill">E3</span> Enquiry 03: Effectiveness &amp; Opposition to the New Deal</span>
+            <span class="quiz-card-tt" style="font-size: 9.76pt;"><span class="quiz-e-pill">E3</span> Enquiry 03: Effectiveness &amp; Opposition to the New Deal</span>
             <span class="quiz-card-loc">pp. 8–9</span>
           </div>
-          <ol class="quiz-ol" start="11" style="font-size: 11.65pt; line-height: 1.51;">
-            <li style="margin-bottom: 5.4px;">Roughly how high did American trade union membership climb by 1939 following the Wagner Act?</li><li style="margin-bottom: 5.4px;">Why did industrial workers experience both historic gains and bitter setbacks under the New Deal?</li><li style="margin-bottom: 5.4px;">What happened during the 1937 "Roosevelt Recession"?</li><li style="margin-bottom: 5.4px;">What tragedy in Chicago during 1937 proved industrial conflict remained violent?</li><li style="margin-bottom: 0px;">Who led Roosevelt’s informal "Black Cabinet" to press for Black access to New Deal relief?</li>
+          <ol class="quiz-ol" start="11" style="font-size: 11.6pt; line-height: 1.5;">
+            <li style="margin-bottom: 5.3px;">Roughly how high did American trade union membership climb by 1939 following the Wagner Act?</li><li style="margin-bottom: 5.3px;">Why did industrial workers experience both historic gains and bitter setbacks under the New Deal?</li><li style="margin-bottom: 5.3px;">What happened during the 1937 “Roosevelt Recession”?</li><li style="margin-bottom: 5.3px;">What tragedy in Chicago during 1937 proved industrial conflict remained violent?</li><li style="margin-bottom: 0px;">Who led Roosevelt’s informal “Black Cabinet” to press for Black access to New Deal relief?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 11.9px 12px;">
+        <div class="quiz-card" style="padding: 11.8px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.78pt;"><span class="quiz-e-pill">E4</span> Enquiry 04: 1930s Popular Culture &amp; the Impact of the Second World War</span>
+            <span class="quiz-card-tt" style="font-size: 9.76pt;"><span class="quiz-e-pill">E4</span> Enquiry 04: 1930s Popular Culture &amp; the Impact of the Second World War</span>
             <span class="quiz-card-loc">pp. 10–11</span>
           </div>
-          <ol class="quiz-ol" start="16" style="font-size: 11.65pt; line-height: 1.51;">
-            <li style="margin-bottom: 5.4px;">Roughly how many Americans visited the cinema every week during the 1930s?</li><li style="margin-bottom: 5.4px;">Which famous superhero comic character debuted in 1938 defending ordinary citizens?</li><li style="margin-bottom: 5.4px;">What made films like "Snow White" and "The Wizard of Oz" popular 1930s escapism?</li><li style="margin-bottom: 5.4px;">How did 1930s cinema, comics, and radio help Americans cope with the Depression while challenging prejudice?</li><li style="margin-bottom: 0px;">What proportion of American homes owned a radio by 1939?</li>
+          <ol class="quiz-ol" start="16" style="font-size: 11.6pt; line-height: 1.5;">
+            <li style="margin-bottom: 5.3px;">Roughly how many Americans visited the cinema every week during the 1930s?</li><li style="margin-bottom: 5.3px;">Which famous superhero comic character debuted in 1938 defending ordinary citizens?</li><li style="margin-bottom: 5.3px;">What made films like “Snow White” and “The Wizard of Oz” popular 1930s escapism?</li><li style="margin-bottom: 5.3px;">How did 1930s cinema, comics, and radio help Americans cope with the Depression while challenging prejudice?</li><li style="margin-bottom: 0px;">What proportion of American homes owned a radio by 1939?</li>
           </ol>
         </div>
+        
       </div>
     </div>
 

@@ -349,7 +349,8 @@
       margin-bottom: 6px;
     }
     .subpage-num {
-      width: 60px;
+      min-width: 76px;
+      width: auto;
       background: var(--acc);
       color: #ffffff;
       border-radius: 6px;
@@ -357,25 +358,29 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 3px 2px;
+      padding: 3px 8px;
       flex-shrink: 0;
     }
-    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.08em; opacity: 0.92; }
+    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.05em; opacity: 0.92; white-space: nowrap; }
     .subpage-num span { font-size: 16.5pt; font-weight: 900; line-height: 1.1; }
     .subpage-tt {
       flex: 1;
+      min-width: 0;
       border-bottom: 3px solid var(--acc);
       padding-bottom: 3px;
     }
     .subpage-kicker {
-      font-size: 7.1pt;
+      font-size: 6.7pt;
       font-weight: 800;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.05em;
       color: var(--acc-dark);
       text-transform: uppercase;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .subpage-tt h2 {
-      font-size: 13.8pt;
+      font-size: 12.8pt;
       font-weight: 900;
       color: var(--navy);
       line-height: 1.18;
@@ -565,7 +570,7 @@
       font-weight: 900;
       letter-spacing: 0.03em;
       color: var(--acc-dark);
-      text-transform: uppercase;
+      text-transform: none;
       line-height: 1.18;
     }
     .flow-lbl {
@@ -727,8 +732,8 @@
       line-height: 1.52;
       color: var(--ink);
       margin-bottom: 5px;
-      text-align: justify;
-      hyphens: auto;
+      text-align: left;
+      hyphens: none;
     }
     .page-lesson-ks2 .block-prose .prose-p { text-align: left; hyphens: none; }
     .block-prose .prose-p:last-child { margin-bottom: 0; break-after: avoid; page-break-after: avoid; }
@@ -886,7 +891,9 @@
       justify-content: flex-start;
       gap: 9px;
     }
-    .quiz-grid.quiz-grid-2col {
+    .quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) .quiz-ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; row-gap: 5px; }
+.quiz-grid.quiz-grid-2col {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
@@ -933,7 +940,7 @@
       white-space: nowrap;
     }
     .quiz-ol {
-      padding-left: 19px;
+      padding-left: 26px;
       font-family: 'Lora', Georgia, serif;
       font-size: 10.2pt;
       line-height: 1.46;
@@ -949,7 +956,7 @@
     <div class="cover-body-wrap" style="flex: 1 1 0%; padding-bottom: 12px;">
       <div class="cover-top-bar">
         <span>HISTORYSTEP · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
-        <span>PURE NARRATIVE CLASSROOM TEXTBOOK · STAGE 1–5 EDITION</span>
+        <span>GCSE CLASSROOM TEXTBOOK</span>
       </div>
 
       
@@ -960,7 +967,7 @@
           <p class="cover-sub" style="margin-top:3px;">Third Crusade, Acre &amp; Arsuf, Richard’s Ransom &amp; Loss of Normandy</p>
         </div>
         <div class="cover-meta-pills" style="flex-direction:column; align-items:flex-end; margin-top:0;">
-          <span class="meta-chip">4 Canonical Enquiries</span>
+          <span class="meta-chip">4 Historical Enquiries</span>
           <span class="meta-chip">20 Recall Questions</span>
         </div>
       </div>
@@ -974,7 +981,7 @@
       <div class="cover-synopsis-card" style="">
         <div class="syn-head">
           <span class="syn-kicker">THE BIG STORY · 1189–1204</span>
-          <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
+          <span class="syn-tag">Curriculum Overview</span>
         </div>
         <p class="syn-body" style="font-size: 11.4pt;">Trace why England took the Cross after Hattin, follow Richard I and Saladin across Acre, Arsuf, and the Treaty of Jaffa, measure the heavy burden of Richard’s 150,000-mark ransom, and explain why Château Gaillard and Normandy fell to Philip II in 1204.</p>
       </div>
@@ -982,8 +989,8 @@
       
       <div class="cover-dir-wrap">
         <div class="dir-banner">
-          <span>CANONICAL ENQUIRY TABLE OF CONTENTS</span>
-          <span class="dir-sub-note">Two-Page Spreads · Stage 1–5 Narrative Architecture</span>
+          <span>ENQUIRY TABLE OF CONTENTS</span>
+          <span class="dir-sub-note">Two-Page Spreads · 4 Historical Enquiries</span>
         </div>
         <table class="dir-table ">
           <thead>
@@ -1367,7 +1374,7 @@
       
       <div class="lesson-prologue">
         <span class="prologue-kicker">THE BIG PICTURE</span>
-        <p class="prologue-txt">Late in 1187, grim news from the Levant swept through English parish churches and royal halls alike. Answering Rome's urgent call to fight overseas meant risking wealth, kin, and life itself for an unseen reward.</p>
+        <p class="prologue-txt">Late in 1187, grim news from the Levant swept through English parish churches and royal halls alike. Answering Rome’s urgent call to fight overseas meant risking wealth, kin, and life itself for an unseen reward.</p>
       </div>
     </div>
 
@@ -1399,7 +1406,7 @@
               <p class="prose-p" style="font-size: 13.85pt; line-height: 1.69; margin-bottom: 12px;">Everyday <strong>attitudes in England</strong> to the crusades varied sharply between fervent awe and quiet caution. When riders brought grim word that Jerusalem and the True Cross had fallen in 1187, church bells tolled across shires. <strong>Archbishop Baldwin of Canterbury</strong> rode through Wales and England preaching alongside Gerald of Wales, moving three thousand Welshmen to take the cross.</p>
 <p class="prose-p" style="font-size: 13.85pt; line-height: 1.69; margin-bottom: 0px;">Yet enthusiasm never reached everyone equally. Many older barons and wealthy London merchants doubted travelling three thousand miles over stormy seas. Worse still, citizens who stayed behind faced the steep 1188 Saladin Tithe. Taking one-tenth of every layman’s goods and income, it turned pious pride into bitter tax complaints.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.85pt;"><strong>2.</strong> What were attitudes in England toward taking the cross in 1188–90?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.85pt;"><strong>2.</strong> What were attitudes in England towards taking the cross in 1188–90?</div>
           </div>
       </div>
     </div>
@@ -1421,7 +1428,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">KING RICHARD I &amp; KING JOHN · KT2 (1189–1204)</div>
-          <h2 class="hdr-h2">The Concept of Crusade &amp; England’s Crusading Army — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">The Concept of Crusade &amp; England’s Crusading Army — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1189–1190</div>
       </div>
@@ -1530,7 +1537,7 @@
       
       <div class="lesson-prologue">
         <span class="prologue-kicker">THE BIG PICTURE</span>
-        <p class="prologue-txt">After draining England's treasury to fund his fleet, King Richard I sailed east for the Levant in 1190. Far from home in scorching desert heat, the warrior monarch would test how much his famed courage could truly win.</p>
+        <p class="prologue-txt">After draining England’s treasury to fund his fleet, King Richard I sailed east for the Levant in 1190. Far from home in scorching desert heat, the warrior monarch would test how much his famed courage could truly win.</p>
       </div>
     </div>
 
@@ -1584,7 +1591,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">KING RICHARD I &amp; KING JOHN · KT2 (1189–1204)</div>
-          <h2 class="hdr-h2">Richard I, Saladin &amp; the Third Crusade — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Richard I, Saladin &amp; the Third Crusade — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1191–1192</div>
       </div>
@@ -1709,7 +1716,7 @@
             
             <div class="block-prose">
               <p class="prose-p" style="font-size: 13.6pt; line-height: 1.71; margin-bottom: 12.2px;">Setting sail from Acre on 9 October 1192, Richard I faced an agonising problem on his <strong>return from the Holy Land</strong>. Queen Berengaria sailed cleanly onto Rome, yet Richard dared not land at Marseille: vengeful King Philip II and southern lords stood waiting to trap him. Sailing up the storm-lashed Adriatic Sea instead, Richard’s ship struck rocks near Aquileia.</p>
-<p class="prose-p" style="font-size: 13.6pt; line-height: 1.71; margin-bottom: 0px;">Desperate to slip through central Europe unseen toward friendly Saxony, Richard shaved or wore plain pilgrim-merchant woollen cloaks with only two loyal companions. Exhausted by fever, winter snow, and bad roads, the small party crept northward in mid-December 1192—straight into the Austrian duchy ruled by a prince holding a burning grudge.</p>
+<p class="prose-p" style="font-size: 13.6pt; line-height: 1.71; margin-bottom: 0px;">Desperate to slip through central Europe unseen towards friendly Saxony, Richard shaved or wore plain pilgrim-merchant woollen cloaks with only two loyal companions. Exhausted by fever, winter snow, and bad roads, the small party crept northward in mid-December 1192—straight into the Austrian duchy ruled by a prince holding a burning grudge.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.6pt;"><strong>1.</strong> Why did Richard I’s return from the Holy Land turn perilous in late 1192?</div>
           </div>
@@ -1747,7 +1754,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">KING RICHARD I &amp; KING JOHN · KT2 (1189–1204)</div>
-          <h2 class="hdr-h2">Richard’s Capture, 150, 000-Mark Ransom &amp; Aftermath — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Richard’s Capture, 150, 000-Mark Ransom &amp; Aftermath — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1193–1194</div>
       </div>
@@ -1856,7 +1863,7 @@
       
       <div class="lesson-prologue">
         <span class="prologue-kicker">THE BIG PICTURE</span>
-        <p class="prologue-txt">Once silver bought the king's freedom in spring 1194, his French lands lay wide open to attack. Holding those prized duchies over the next ten years would push royal cash, stone walls, and nerves to breaking point.</p>
+        <p class="prologue-txt">Once silver bought the king’s freedom in spring 1194, his French lands lay wide open to attack. Holding those prized duchies over the next ten years would push royal cash, stone walls, and nerves to breaking point.</p>
       </div>
     </div>
 
@@ -1910,7 +1917,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">KING RICHARD I &amp; KING JOHN · KT2 (1189–1204)</div>
-          <h2 class="hdr-h2">Richard, John, Chateau Gaillard &amp; the Loss of Normandy — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Richard, John, Chateau Gaillard &amp; the Loss of Normandy — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1198–1204</div>
       </div>
@@ -1927,7 +1934,7 @@
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.65pt; line-height: 1.59; margin-bottom: 6.8px;">Measuring <strong>Chateau Gaillard’s importance</strong> demands looking at Normandy’s geography on the map. Towering three hundred feet above a tight Seine bend, the fortress linked cliff-top towers with river bridges, stockades, and sunken oak stakes. Those defences blocked French warships completely from sailing downstream toward Normandy’s capital, Rouen.</p>
+              <p class="prose-p" style="font-size: 12.65pt; line-height: 1.59; margin-bottom: 6.8px;">Measuring <strong>Chateau Gaillard’s importance</strong> demands looking at Normandy’s geography on the map. Towering three hundred feet above a tight Seine bend, the fortress linked cliff-top towers with river bridges, stockades, and sunken oak stakes. Those defences blocked French warships completely from sailing downstream towards Normandy’s capital, Rouen.</p>
 <p class="prose-p" style="font-size: 12.65pt; line-height: 1.59; margin-bottom: 0px;">Nor was the fortress merely passive limestone masonry. Garrisoned beside a walled riverside new town, Chateau Gaillard acted as Richard’s heavily stocked arsenal and forward cavalry base just forty miles from Paris. So long as its garrison held firm under brave constable <strong>Roger de Lacy</strong>, Philip II dared not leave the fortress intact behind him to march on Rouen.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.65pt;"><strong>3.</strong> Why was Chateau Gaillard strategically important for defending Normandy?</div>
@@ -1956,7 +1963,7 @@
             
             <div class="block-prose">
               <p class="prose-p" style="font-size: 12.65pt; line-height: 1.59; margin-bottom: 6.8px;">Once Chateau Gaillard cracked, northern resistance crumpled swiftly. Falaise, Caen, and proud capital Rouen opened their gates by 24 June 1204 as disillusioned Norman magnates abandoned a king hiding across the Channel. Combined with Capetian tax power and Philip’s diplomacy, the <strong>loss of Normandy (1204)</strong> ended 138 years of union.</p>
-<p class="prose-p" style="font-size: 12.65pt; line-height: 1.59; margin-bottom: 0px;">Mocked harshly by chroniclers as ‘John Lackland’ and ‘John Softsword’, John lost half his continental revenues overnight—yet never gave up planning costly invasions to win Normandy back. Forced now to live permanently in England and tax English barons mercilessly for French mercenaries, John’s 1204 catastrophe set the direct fuse toward 1215 rebellion.</p>
+<p class="prose-p" style="font-size: 12.65pt; line-height: 1.59; margin-bottom: 0px;">Mocked harshly by chroniclers as ‘John Lackland’ and ‘John Softsword’, John lost half his continental revenues overnight—yet never gave up planning costly invasions to win Normandy back. Forced now to live permanently in England and tax English barons mercilessly for French mercenaries, John’s 1204 catastrophe set the direct fuse towards 1215 rebellion.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.65pt;"><strong>5.</strong> Why did John lose Normandy in 1204, and how did its loss reshape English politics?</div>
           </div>
@@ -1978,7 +1985,7 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">KING RICHARD I &amp; KING JOHN · KT2 (1189–1204) · ACTIVE RECALL</div>
-          <h2>Master Knowledge Retrieval Quiz (Questions 1–20)</h2>
+          <h2>Master Knowledge Retrieval Quiz <span style="white-space:nowrap;">(Questions 1–20)</span></h2>
         </div>
         <div class="subpage-pill">Partner / Solo</div>
       </div>
@@ -2028,6 +2035,7 @@
             <li style="margin-bottom: 5.1px;">Why was King Philip II of France determined to conquer Normandy between 1194 and 1204?</li><li style="margin-bottom: 5.1px;">What did John surrender in May 1200 under the Treaty of Le Goulet to buy temporary peace?</li><li style="margin-bottom: 5.1px;">Which rash personal decision by King John gave Philip II an excuse to forfeit John’s French fiefs in 1202?</li><li style="margin-bottom: 5.1px;">How did Richard I and King John respond differently to French pressure in Normandy?</li><li style="margin-bottom: 0px;">Approximately how much did Richard I spend building Chateau Gaillard across just two years (1196–98)?</li>
           </ol>
         </div>
+        
       </div>
     </div>
 

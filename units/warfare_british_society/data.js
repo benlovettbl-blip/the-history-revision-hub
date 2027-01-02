@@ -5526,7 +5526,7 @@ window.unitData = {
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • KT1 Mini-Mock (p. 15)",
             "workbook_source": "capstone",
-            "question": "Explain why English armies won decisive victories against larger forces at Falkirk (1298) and Agincourt (1415). [12 marks]",
+            "question": "Explain why English armies achieved decisive battlefield victories at Falkirk (1298) and Agincourt (1415). [12 marks]",
             "stimulus": [
               "Welsh and English longbowmen",
               "commander leadership and terrain"
@@ -7159,11 +7159,11 @@ window.unitData = {
           "theme_heading": "Elizabethan Musters & Stuart Trained Bands",
           "act_title": "Stage 1: Elizabethan Musters & Stuart Trained Bands — How did Tudor recruitment work before the English Civil Wars?",
           "paragraphs": [
-            "<span class=\"para-ref\">[1.1]</span> Under Tudor Queen Elizabeth’s Militia Act (1558), county Lords Lieutenant took charge of shire readiness. From 1573, the Crown picked sturdy locals for monthly drill inside elite <strong>Trained Bands</strong>. For foreign wars, magistrates forced poor unemployed beggars into ranks.",
-            "<span class=\"para-ref\">[1.2]</span> When the English Civil Wars began in 1642, rural musters failed badly. Except for London (around 6,000–8,000 armed citizens), country Trained Bands drilled rarely, hated leaving home shires, and spent musters drinking. Forced conscripts deserted both Royalists and Parliament."
+            "<span class=\"para-ref\">[1.1]</span> Under the 1558 Militia Act—passed under Mary I and enforced under Elizabeth I—county Lords Lieutenant took charge of shire readiness. From 1573, the Crown picked sturdy locals for monthly drill inside elite <strong>Trained Bands</strong>. For foreign wars, magistrates forced poor unemployed beggars into ranks.",
+            "<span class=\"para-ref\">[1.2]</span> When the English Civil Wars began in 1642, rural musters failed badly. Except for London (around 6,000–8,000 armed citizens), country Trained Bands drilled rarely, hated leaving home shires, and spent musters drinking. County levies stayed tied to local squires and obsolete arms, whereas London’s Trained Bands held firm at Turnham Green in 1642. Forced conscripts deserted both sides."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Under Tudor Queen Elizabeth’s Militia Act (1558), county Lords Lieutenant took charge of shire readiness. From 1573, the Crown picked sturdy locals for monthly drill inside elite <strong>Trained Bands</strong>. For foreign wars, magistrates forced poor unemployed beggars into ranks.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> When the English Civil Wars began in 1642, rural musters failed badly. Except for London (around 6,000–8,000 armed citizens), country Trained Bands drilled rarely, hated leaving home shires, and spent musters drinking. County levies stayed tied to local squires and obsolete arms, whereas London’s Trained Bands held firm at Turnham Green in 1642. Forced conscripts deserted both sides.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Under Tudor Queen Elizabeth’s Militia Act (1558), county Lords Lieutenant took charge of shire readiness. From 1573, the Crown picked sturdy locals for monthly drill inside elite <strong>Trained Bands</strong>. For foreign wars, magistrates forced poor unemployed beggars into ranks.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> When the English Civil Wars began in 1642, rural musters failed badly. Except for London (around 6,000–8,000 armed citizens), country Trained Bands drilled rarely, hated leaving home shires, and spent musters drinking. County levies stayed tied to local squires and obsolete arms, whereas London’s Trained Bands held firm at Turnham Green in 1642. Forced conscripts deserted both sides.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Under the 1558 Militia Act—passed under Mary I and enforced under Elizabeth I—county Lords Lieutenant took charge of shire readiness. From 1573, the Crown picked sturdy locals for monthly drill inside elite <strong>Trained Bands</strong>. For foreign wars, magistrates forced poor unemployed beggars into ranks.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> When the English Civil Wars began in 1642, rural musters failed badly. Except for London (around 6,000–8,000 armed citizens), country Trained Bands drilled rarely, hated leaving home shires, and spent musters drinking. County levies stayed tied to local squires and obsolete arms, whereas London’s Trained Bands held firm at Turnham Green in 1642. Forced conscripts deserted both sides.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Under the 1558 Militia Act—passed under Mary I and enforced under Elizabeth I—county Lords Lieutenant took charge of shire readiness. From 1573, the Crown picked sturdy locals for monthly drill inside elite <strong>Trained Bands</strong>. For foreign wars, magistrates forced poor unemployed beggars into ranks.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> When the English Civil Wars began in 1642, rural musters failed badly. Except for London (around 6,000–8,000 armed citizens), country Trained Bands drilled rarely, hated leaving home shires, and spent musters drinking. County levies stayed tied to local squires and obsolete arms, whereas London’s Trained Bands held firm at Turnham Green in 1642. Forced conscripts deserted both sides.</p>",
           "level_4": "Under the 1558 Militia Act, Lords Lieutenant called monthly musters, forming elite county Trained Bands after 1573, though poor men bribed officers or marched half-trained.",
           "isReversed": false,
           "image": "/images/warfare_british_society/l06_b1_trained_bands_london.jpg",
@@ -7313,7 +7313,7 @@ window.unitData = {
           "trigger": "1558 Militia Act, replacing feudal array with shire Trained Bands.",
           "desc": "Trained Bands • Elizabethan militia • early modern recruitment",
           "connective": "Gave England local county part-timers who trained poorly and refused marching abroad.",
-          "prose_hash": "831dad0238"
+          "prose_hash": "32755b6907"
         },
         {
           "stage": 2,
@@ -7395,7 +7395,7 @@ window.unitData = {
             "desc": "Trained Bands • Elizabethan militia • early modern recruitment",
             "connective": "Gave England local county part-timers who trained poorly and refused marching abroad.",
             "question": "How did Tudor recruitment work before the English Civil Wars?",
-            "prose_hash": "831dad0238"
+            "prose_hash": "32755b6907"
           },
           {
             "step": 2,
@@ -16199,10 +16199,10 @@ window.unitData = {
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • KT3 Mini-Mock (p. 15)",
             "workbook_source": "capstone",
-            "question": "Explain why Edward Cardwell’s army reforms (1868–74) transformed recruitment and training in the British army. [12 marks]",
+            "question": "Explain why the Battle of Balaclava (1854) exposed serious weaknesses in British army command and organisation. [12 marks]",
             "stimulus": [
-              "purchase of officer commissions",
-              "Crimean war reporting by W.H. Russell"
+              "the Charge of the Light Brigade",
+              "communication failures between Lord Raglan and Lord Lucan"
             ],
             "model": "<p>One central reason why Edward Cardwell’s 1868–74 army reforms transformed recruitment and training in the British army was abolishing the <strong>purchase of officer commissions</strong>. Wealthy peers had bought senior ranks regardless of competence, seen catastrophically at Balaclava on 25 October 1854 when feuding brothers-in-law Lord Lucan and Lord Cardigan misread Lord Raglan’s vague fourth order and sent ~670 Light Brigade riders down North Valley into crossfire. When Cardwell bypassed the Lords in 1871, cadets had to earn places through Sandhurst exams. Therefore, ending commission purchase transformed recruitment and training in the British army by grounding command in merit.</p><p>A second reason why Edward Cardwell’s 1868–74 army reforms transformed recruitment and training in the British army was <strong>Crimean war reporting by W.H. Russell</strong>. Using electric telegraphs, The Times correspondent sent uncensored dispatches exposing starving troops in ragged trousers at Balaclava, Scutari neglect, and aristocratic blunders directly to British voters. Outrage forced Lord Aberdeen’s government to resign and discredited amateurism so Parliament backed army reform. Consequently, Russell’s Crimean war reporting pushed Cardwell’s reforms to transform recruitment and training.</p><p>A third and final reason why Edward Cardwell’s 1868–74 army reforms transformed recruitment and training in the British army was <strong>short enlistment and humane discipline</strong>. Banning peacetime flogging in 1868, ending unfair ration stoppages, introducing six active plus six Reserve years in the 1870 Army Enlistment Act, and linking county twin battalions drew steadier volunteers into structured depot training. As a result, modernised service conditions ensured Cardwell’s reforms transformed recruitment and training permanently.</p>",
             "scaffolding": {

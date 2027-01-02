@@ -452,16 +452,21 @@ function renderPages2And3AtlasAndSpec(era) {
       </div>
 
       <div class="mono-panel">
-        <div class="mono-sec-hdr"><span>Self-Test Check: Match Dates to Events Across ${esc(era.period)}</span><span>Pre-Unit Diagnostic</span></div>
-        <div style="padding:6px 8px;display:grid;grid-template-columns:1fr 1fr;gap:4px 12px;font-size:7.6pt;">
-          ${era.anchorDates
-            .map(
-              (d) => `<div style="display:flex;gap:6px;align-items:baseline;border-bottom:0.8px dotted #000000;padding-bottom:2px;">
-                <span style="font-weight:900;min-width:13mm;">${esc(d.date)}</span>
-                <span>${esc(d.event)}</span>
-              </div>`,
-            )
-            .join('')}
+        <div class="mono-sec-hdr"><span>Self-Test Check: Match Shuffled Dates to Events Across ${esc(era.period)}</span><span>Pre-Unit Diagnostic</span></div>
+        <div style="padding:5px 8px;font-size:7.4pt;">
+          <div style="font-weight:800;margin-bottom:4px;border-bottom:0.8px solid #000000;padding-bottom:2px;">
+            Date Bank (Shuffled): ${[...era.anchorDates].sort((a, b) => String(a.event).localeCompare(String(b.event))).map((d) => esc(d.date)).join(' &bull; ')}
+          </div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:4px 12px;">
+            ${era.anchorDates
+              .map(
+                (d, di) => `<div style="display:flex;gap:6px;align-items:baseline;border-bottom:0.8px dotted #000000;padding-bottom:2px;">
+                  <span style="font-weight:900;min-width:14mm;border-bottom:1px solid #000000;display:inline-block;height:3.8mm;"></span>
+                  <span>${di + 1}. ${esc(d.event)}</span>
+                </div>`,
+              )
+              .join('')}
+          </div>
         </div>
       </div>
     </div>
@@ -750,9 +755,9 @@ function renderEnquirySpread(era, lessonIdx, localIdx) {
       </div>
 
       <div class="mono-panel">
-        <div class="mono-sec-hdr">
-          <span>Topic-Led Deep Thinking Task &bull; ${esc(cwTitle)}</span>
-          <span>Analytical Organiser</span>
+        <div class="mono-sec-hdr" style="gap: 10px;">
+          <span style="flex: 1; min-width: 0;">Topic-Led Deep Thinking Task &bull; ${esc(cwTitle)}</span>
+          <span style="flex-shrink: 0; white-space: nowrap;">Analytical Organiser</span>
         </div>
         <div style="padding:4.5px 7px;display:flex;flex-direction:column;gap:4px;">
           ${renderConceptOrganiserGraphic(lesson)}
@@ -795,7 +800,7 @@ function renderPage12FactorMatrix(era) {
       </div>
 
       <div style="border:1.2px solid #000000;padding:5px 8px;background:#f4f4f5;font-size:7.6pt;line-height:1.3;">
-        <strong>Task Instructions:</strong> AQA Paper 2A Question 4 asks you to weigh <em>War, Religion, Chance, Government, Communication, The Economy, Ideas</em> and <em>The Role of the Individual</em> across time. In the right-hand column below, add one extra named example, date, or historical turning point from Part ${era.partNum}.
+        <strong>Task Instructions:</strong> AQA Paper 2A Question 4 asks you to weigh the 7 official factors — <em>War, Religion, Government, Communication, The Economy, Ideas</em> and <em>The Role of the Individual</em> — across time. In the right-hand column below, add one extra named example, date, or historical turning point from Part ${era.partNum}.
       </div>
 
       <table style="width:100%;border-collapse:collapse;font-size:7.6pt;flex:1;">
@@ -922,7 +927,8 @@ function renderPage15CloseCheck(era) {
           <div style="font-size:7.5pt;font-weight:800;line-height:1.22;margin-bottom:5px;">
             <span style="font-weight:900;">${startNum + idx}. [${esc(item.code)}]</span> ${esc(item.q)}
           </div>
-          <div style="border-bottom:0.9px dotted #000000;height:6mm;"></div>
+          <div style="border-bottom:0.9px solid #000000;height:8.5mm;"></div>
+          <div style="border-bottom:0.9px solid #000000;height:8.5mm;"></div>
         </div>`,
       )
       .join('\n');

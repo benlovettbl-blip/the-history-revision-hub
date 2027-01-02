@@ -1,0 +1,32 @@
+# UK GCSE Print Vision Proofread — Edexcel Early Elizabethan England Master Pupil Workbook
+
+- **Slug:** `eee_pupil_workbook_MASTER`
+- **Board / Option:** Edexcel GCSE 1HI0/B4
+- **Kind:** `workbook`
+- **Wave:** `edexcel-wb1`
+- **Pages Audited:** 36 pp.
+- **Totals:** **1 HIGH** · **7 MED** · **7 LOW** (15 total)
+- **Tokens:** In `37,960` · Out `2,344` · Thoughts `28,893`
+
+## Summary
+Clean, print-ready 8-page workbook slice with accurate Edexcel 1HI0/B4 exam tariffs and strong layout, marred only by two minor historical accuracy errors and one redundant date in a question stem. High-quality, well-formatted workbook slice with only minor US spelling slips ('toward'), a date-casing inconsistency, and a legacy Q1 stem phrasing in the exam quick-guide. High-quality slice overall with accurate Edexcel 1HI0/B4 tariffs and clean layouts, marred only by one US spelling, one leaked authoring label, and a minor punctuation typo. Overall clean print layout and accurate historical content across pages 33–36, with two minor defects on page 36 (one US spelling and one Q1 stem-wording mismatch). High-quality, cleanly laid-out workbook slice with only minor chronological/date-range inconsistencies on the KT1 anchor-dates panel and the KT2 timeline headers.
+
+## Findings (15)
+
+| Sev | Page | Category | Finding | Suggested Fix |
+| :--- | :--- | :--- | :--- | :--- |
+| **HIGH** | 36 | `exam_spec_or_mark_math_error` | In the Exam Paper Quick-Guide box, 'Q1(a)/(b)' is paired with the legacy stem 'Describe Two Features' (4 marks). Under the updated Edexcel 1HI0/B4 paper structure, Q1(a) and Q1(b) are separate 2-mark 'Describe one feature' questions rather than a single 'Describe two features' question. | Update the Q1(a)/(b) guide text to 'Describe One Feature (2 marks each)' (or remove '(a)/(b)' if intentionally teaching the legacy Q1 stem). |
+| **MED** | 2 | `historical_fact_error` | Milestone 4 dates the combined 'Crucifix & Vestments Crises' to '1562–1566', which misdates the Crucifix Controversy (1559–1560). | Change the date pill on Milestone 4 to '1559–1566' so it accurately spans both the Crucifix Controversy (1559–60) and the Vestments Controversy (1565–66). |
+| **MED** | 7 | `historical_fact_error` | Model Para 1 states that 'twenty-six Marian bishops clung to Catholic traditions'; although England and Wales had 26 dioceses, 10 sees were vacant after the 1558 influenza epidemic and only 16 Marian bishops survived in 1559 (15 refused the Oath and 1 conformed). | Replace 'twenty-six Marian bishops' with 'most surviving Marian bishops' or 'fifteen of the sixteen surviving Marian bishops'. |
+| **MED** | 12 | `historical_fact_error` | In 'KEY TOPIC 1 • SIX ANCHOR DATES TO KNOW COLD', the entry 'Nov–Dec 1568' states 'Genoese Loan Seized; York Inquiry Opens'. The York Inquiry opened on 4 October 1568 (and had moved to Westminster by late November), which also contradicts Document page 10 Q4 ('OCT 1568–JAN 1569'). | Change the anchor date to 'Oct–Dec 1568' or revise the label to 'Genoese Loan Seized; Inquiry Moves to Westminster' (keeping York Inquiry opening in Oct 1568). |
+| **MED** | 24 | `exam_spec_or_mark_math_error` | The Exam Paper Quick-Guide labels 'Q1(a)/(b) 4 marks' as 'Describe Two Features: State two distinct historical features...', mixing the reformed Edexcel 2025+ split Q1(a)/Q1(b) format (used on p. 17) with the legacy single-question stem. | Update to 'Describe One Feature (x2)' and 'Answer two separate 2-mark questions, each stating one feature backed by specific supporting detail.' |
+| **MED** | 29 | `house_style_or_typo` | The Step 2 heading prints an internal authoring/template instruction '(ZERO PRE-FILLED ANSWERS)' in 'STEP 2 • TUDOR SOCIAL HIERARCHY: CHANGE VS. CONTINUITY AUDIT (ZERO PRE-FILLED ANSWERS)'. | Delete '(ZERO PRE-FILLED ANSWERS)' from the pupil-facing heading. |
+| **MED** | 30 | `house_style_or_typo` | The main enquiry title uses the US spelling 'toward' in 'Why did poverty rise in Elizabethan England, and how did laws toward the poor change?'. | Change 'toward' to the UK spelling 'towards' to match house style and Page 25. |
+| **MED** | 36 | `house_style_or_typo` | In the KT 3.2 row of the Pupil Self-Check & Home Revision Tracker, the enquiry question uses the US spelling 'toward': "Why did poverty rise in Elizabethan England, and how did laws toward the poor change?" | Change 'toward' to the UK spelling 'towards'. |
+| **LOW** | 7 | `house_style_or_typo` | The Question 2 stem repeats the year 1559 redundantly: 'Explain why Elizabeth’s religious settlement (1559) took the form it did in 1559. [12 marks]'. | Remove the duplicate year to read: 'Explain why Elizabeth’s religious settlement took the form it did in 1559. [12 marks]'. |
+| **LOW** | 14 | `historical_fact_error` | The timeline header reads 'Northern Revolt, Papal Bull, Plots & Drake’s Raids (1569–83)', which contradicts Milestone 4 on the same page ('4. 1583–1584 Throckmorton & Joinville', ending in December 1584). | Update the header date range from '(1569–83)' to '(1569–84)'. |
+| **LOW** | 15 | `historical_fact_error` | The timeline header reads 'Nonsuch, Mary’s Execution & Defeat of the Armada (1584–88)', but the milestones on this page begin in August 1585 ('5. Aug 1585–1587 Treaty of Nonsuch & Dudley'), with 1584 already covered on page 14. | Update the header date range from '(1584–88)' to '(1585–88)'. |
+| **LOW** | 18 | `house_style_or_typo` | US spelling 'toward' in the enquiry title: 'Why did rivalry with Spain slide toward open war between 1569 and 1585?' | Change 'toward' to UK English 'towards'. |
+| **LOW** | 22 | `house_style_or_typo` | Inconsistent date capitalisation in Narrative Questions 1–5: Q5 uses title case ('Aug–Oct 1588') while Q1–Q4 use all caps ('MAY–6 AUG 1588', '7–8 AUG 1588', '8 AUG 1588', 'AUG–SEPT 1588'). | Change 'Aug–Oct 1588' to 'AUG–OCT 1588' for visual consistency. |
+| **LOW** | 24 | `house_style_or_typo` | US spelling 'toward' repeated in the KT 2.2 tracker row: 'Why did rivalry with Spain slide toward open war between 1569 and 1585?' | Change 'toward' to UK English 'towards'. |
+| **LOW** | 25 | `house_style_or_typo` | In the Topic Checklist under 3.3, there is an orphaned comma in 'Reasons for & significance of, Drake’s circumnavigation of the globe'. | Remove the stray comma ('Reasons for & significance of Drake’s circumnavigation of the globe') or restore the paired commas ('Reasons for, and significance of, Drake’s circumnavigation of the globe'). |

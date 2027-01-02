@@ -349,7 +349,8 @@
       margin-bottom: 6px;
     }
     .subpage-num {
-      width: 60px;
+      min-width: 76px;
+      width: auto;
       background: var(--acc);
       color: #ffffff;
       border-radius: 6px;
@@ -357,25 +358,29 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 3px 2px;
+      padding: 3px 8px;
       flex-shrink: 0;
     }
-    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.08em; opacity: 0.92; }
+    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.05em; opacity: 0.92; white-space: nowrap; }
     .subpage-num span { font-size: 16.5pt; font-weight: 900; line-height: 1.1; }
     .subpage-tt {
       flex: 1;
+      min-width: 0;
       border-bottom: 3px solid var(--acc);
       padding-bottom: 3px;
     }
     .subpage-kicker {
-      font-size: 7.1pt;
+      font-size: 6.7pt;
       font-weight: 800;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.05em;
       color: var(--acc-dark);
       text-transform: uppercase;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .subpage-tt h2 {
-      font-size: 13.8pt;
+      font-size: 12.8pt;
       font-weight: 900;
       color: var(--navy);
       line-height: 1.18;
@@ -565,7 +570,7 @@
       font-weight: 900;
       letter-spacing: 0.03em;
       color: var(--acc-dark);
-      text-transform: uppercase;
+      text-transform: none;
       line-height: 1.18;
     }
     .flow-lbl {
@@ -727,8 +732,8 @@
       line-height: 1.52;
       color: var(--ink);
       margin-bottom: 5px;
-      text-align: justify;
-      hyphens: auto;
+      text-align: left;
+      hyphens: none;
     }
     .page-lesson-ks2 .block-prose .prose-p { text-align: left; hyphens: none; }
     .block-prose .prose-p:last-child { margin-bottom: 0; break-after: avoid; page-break-after: avoid; }
@@ -886,7 +891,9 @@
       justify-content: flex-start;
       gap: 9px;
     }
-    .quiz-grid.quiz-grid-2col {
+    .quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) .quiz-ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; row-gap: 5px; }
+.quiz-grid.quiz-grid-2col {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
@@ -933,7 +940,7 @@
       white-space: nowrap;
     }
     .quiz-ol {
-      padding-left: 19px;
+      padding-left: 26px;
       font-family: 'Lora', Georgia, serif;
       font-size: 10.2pt;
       line-height: 1.46;
@@ -949,7 +956,7 @@
     <div class="cover-body-wrap" style="flex: 1 1 0%; padding-bottom: 12px;">
       <div class="cover-top-bar">
         <span>HISTORYSTEP · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
-        <span>PURE NARRATIVE CLASSROOM TEXTBOOK · STAGE 1–5 EDITION</span>
+        <span>GCSE CLASSROOM TEXTBOOK</span>
       </div>
 
       
@@ -960,7 +967,7 @@
           <p class="cover-sub" style="margin-top:3px;">Papal Interdict, Bouvines, Magna Carta, Barons’ War &amp; 1216 Recovery</p>
         </div>
         <div class="cover-meta-pills" style="flex-direction:column; align-items:flex-end; margin-top:0;">
-          <span class="meta-chip">4 Canonical Enquiries</span>
+          <span class="meta-chip">4 Historical Enquiries</span>
           <span class="meta-chip">20 Recall Questions</span>
         </div>
       </div>
@@ -974,7 +981,7 @@
       <div class="cover-synopsis-card" style="">
         <div class="syn-head">
           <span class="syn-kicker">THE BIG STORY · 1205–1216</span>
-          <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
+          <span class="syn-tag">Curriculum Overview</span>
         </div>
         <p class="syn-body" style="font-size: 11.4pt;">Investigate King John’s quarrel with Pope Innocent III and five-year Interdict, eleven scutages and arbitrary punishments before Bouvines (1214), Magna Carta’s failure into the First Barons’ War, and how John’s 1216 death allowed Protector William Marshal and Nicola de la Haye to save Henry III.</p>
       </div>
@@ -982,8 +989,8 @@
       
       <div class="cover-dir-wrap">
         <div class="dir-banner">
-          <span>CANONICAL ENQUIRY TABLE OF CONTENTS</span>
-          <span class="dir-sub-note">Two-Page Spreads · Stage 1–5 Narrative Architecture</span>
+          <span>ENQUIRY TABLE OF CONTENTS</span>
+          <span class="dir-sub-note">Two-Page Spreads · 4 Historical Enquiries</span>
         </div>
         <table class="dir-table ">
           <thead>
@@ -1032,7 +1039,7 @@
               <div class="dir-title" style="font-size: 12.5pt;">John’s Death, the 1216 Succession &amp; William Marshal as Protector</div>
               <div class="dir-eq" style="font-size: 10.9pt;">How did John’s death change 1216, and how did William Marshal save Henry III?</div>
             </td>
-            <td class="dir-date" style="padding: 11.5px 10px; font-size: 9pt;">Autumn 1216</td>
+            <td class="dir-date" style="padding: 11.5px 10px; font-size: 9pt;">1216–1217</td>
             <td class="dir-pg" style="text-align: right; padding: 11.5px 10px; font-size: 9.8pt;">pp. 10–11</td>
           </tr>
           </tbody>
@@ -1367,7 +1374,7 @@
       
       <div class="lesson-prologue">
         <span class="prologue-kicker">THE BIG PICTURE</span>
-        <p class="prologue-txt">After losing his French lands in 1204, the king still leaned on senior clergy to help run the realm. Yet one sharp row over who picked England's chief priest soon pitted royal pride against Rome's vast might.</p>
+        <p class="prologue-txt">After losing his French lands in 1204, the king still leaned on senior clergy to help run the realm. Yet one sharp row over who picked England’s chief priest soon pitted royal pride against Rome’s vast might.</p>
       </div>
     </div>
 
@@ -1421,7 +1428,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">KING RICHARD I &amp; KING JOHN · KT3 (1205–1216)</div>
-          <h2 class="hdr-h2">King John, Pope Innocent III &amp; the Interdict — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">King John, Pope Innocent III &amp; the Interdict — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1208–1215</div>
       </div>
@@ -1530,7 +1537,7 @@
       
       <div class="lesson-prologue">
         <span class="prologue-kicker">THE BIG PICTURE</span>
-        <p class="prologue-txt">Cut off from rich overseas estates, a cornered king turned homeward to squeeze fresh coin from his island kingdom. Each harsh demand pushed proud noble families closer to breaking point, driving the realm toward a bitter reckoning.</p>
+        <p class="prologue-txt">Cut off from rich overseas estates, a cornered king turned homeward to squeeze fresh coin from his island kingdom. Each harsh demand pushed proud noble families closer to breaking point, driving the realm towards a bitter reckoning.</p>
       </div>
     </div>
 
@@ -1584,7 +1591,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">KING RICHARD I &amp; KING JOHN · KT3 (1205–1216)</div>
-          <h2 class="hdr-h2">Worsening Relations, Financial Impositions &amp; Rebellion — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Worsening Relations, Financial Impositions &amp; Rebellion — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1212–1215</div>
       </div>
@@ -1615,7 +1622,7 @@
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.9pt; line-height: 1.62; margin-bottom: 7.3px;">Between 1213 and 1214, John poured roughly £40,000 of English silver into an ambitious pincer plan to smash France. John landed personally in Poitou to pull Philip II southward. Meanwhile, his German nephew Emperor Otto IV and English Earl William Longespée led an allied northern army toward Paris.</p>
+              <p class="prose-p" style="font-size: 12.9pt; line-height: 1.62; margin-bottom: 7.3px;">Between 1213 and 1214, John poured roughly £40,000 of English silver into an ambitious pincer plan to smash France. John landed personally in Poitou to pull Philip II southward. Meanwhile, his German nephew Emperor Otto IV and English Earl William Longespée led an allied northern army towards Paris.</p>
 <p class="prose-p" style="font-size: 12.9pt; line-height: 1.62; margin-bottom: 0px;">Both prongs collapsed utterly in July 1214. Local Poitevin allies deserted John outside La Roche-aux-Moines, and on 27 July Philip II shattered Otto’s northern coalition at the <strong>Battle of Bouvines</strong>. This catastrophic failure to regain Normandy in 1214 meant ten years of punishing taxes had bought nothing—shattering royal fear overnight.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.9pt;"><strong>4.</strong> Why did the 1214 failure to regain Normandy trigger open baronial rebellion?</div>
@@ -1630,7 +1637,7 @@
             
             <div class="block-prose">
               <p class="prose-p" style="font-size: 12.9pt; line-height: 1.62; margin-bottom: 7.3px;">Landing back in England in October 1214, a stubborn John immediately demanded a massive three-mark scutage from every knight who had stayed home. Northern and East Anglian barons led by FitzWalter, de Vesci, and young Geoffrey de Mandeville fought back. They insisted English feudal custom never obliged them to fund doomed wars across southern France.</p>
-<p class="prose-p" style="font-size: 12.9pt; line-height: 1.62; margin-bottom: 0px;">All winter talks failed, even though John desperately took a crusader vow in March 1215 to shield his throne. Calling themselves the Army of God, rebel knights formally renounced homage on 5 May 1215. Soon they besieged Northampton and triumphantly entered sympathetic London on 17 May—cornering John toward Runnymede.</p>
+<p class="prose-p" style="font-size: 12.9pt; line-height: 1.62; margin-bottom: 0px;">All winter talks failed, even though John desperately took a crusader vow in March 1215 to shield his throne. Calling themselves the Army of God, rebel knights formally renounced homage on 5 May 1215. Soon they besieged Northampton and triumphantly entered sympathetic London on 17 May—cornering John towards Runnymede.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.9pt;"><strong>5.</strong> How did defeated baronial resistance erupt into armed revolt by May 1215?</div>
           </div>
@@ -1693,7 +1700,7 @@
       
       <div class="lesson-prologue">
         <span class="prologue-kicker">THE BIG PICTURE</span>
-        <p class="prologue-txt">By spring 1215, years of broken oaths finally burst into open war between King John and his angry lords. Yet neither steel nor parchment could seal lasting peace while crown and nobles refused to trust each other's word.</p>
+        <p class="prologue-txt">By spring 1215, years of broken oaths finally burst into open war between King John and his angry lords. Yet neither steel nor parchment could seal lasting peace while crown and nobles refused to trust each other’s word.</p>
       </div>
     </div>
 
@@ -1747,7 +1754,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">KING RICHARD I &amp; KING JOHN · KT3 (1205–1216)</div>
-          <h2 class="hdr-h2">Magna Carta, Runnymede &amp; the First Barons’ War — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Magna Carta, Runnymede &amp; the First Barons’ War — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1215–1216</div>
       </div>
@@ -1817,7 +1824,7 @@
           <div class="hdr-kt">KING RICHARD I &amp; KING JOHN · KT3 (1205–1216)</div>
           <h2 class="hdr-h2">John’s Death, the 1216 Succession &amp; William Marshal as Protector</h2>
         </div>
-        <div class="hdr-dt">Autumn 1216</div>
+        <div class="hdr-dt">1216–1217</div>
       </div>
 
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
@@ -1843,7 +1850,7 @@
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">Nov–Dec 1216</div>
+          <div class="flow-kicker">May–Sep 1217</div>
           <div class="flow-lbl">Crushing the Invasion &amp; Restoring the Crown</div>
         </div>
       </div>
@@ -1856,7 +1863,7 @@
       
       <div class="lesson-prologue">
         <span class="prologue-kicker">THE BIG PICTURE</span>
-        <p class="prologue-txt">With French troops holding London in autumn 1216, England's royal line stood on the brink of total ruin. When fate cut short the old reign, loyal barons faced desperate odds to restore order and save the crown.</p>
+        <p class="prologue-txt">With French troops holding London in autumn 1216, England’s royal line stood on the brink of total ruin. When fate cut short the old reign, loyal barons faced desperate odds to restore order and save the crown.</p>
       </div>
     </div>
 
@@ -1885,8 +1892,8 @@
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.1pt; line-height: 1.71; margin-bottom: 12.8px;">Marching to relieve Lincoln from Norfolk on 11 October 1216, John’s forces suffered disaster in the tidal marshes of the Wash. His slower baggage train carrying gold plate, chapel treasures, and silver sank in rising quicksand tides. Exhausted, John battled fierce stomach dysentery as his drenched troops limped onward.</p>
-<p class="prose-p" style="font-size: 14.1pt; line-height: 1.71; margin-bottom: 0px;">Dragging himself across Lincolnshire to loyalist <strong>Newark Castle</strong>, King John died during a howling midnight storm on 18–19 October 1216, aged forty-nine. Paradoxically, <strong>John’s death</strong> proved his child’s greatest salvation. Barons had fought a tyrannical adult king; nobody bore personal hatred toward his blameless nine-year-old son.</p>
+              <p class="prose-p" style="font-size: 14.1pt; line-height: 1.71; margin-bottom: 12.8px;">Marching to relieve Lincoln from Norfolk on 11 October 1216, John’s forces suffered disaster in the tidal marshes of the Wash. His slower baggage train carrying gold plate, chapel treasures, and silver sank in rising quicksand tides. Exhausted, John battled fierce stomach dysentery as his drenched troops limped onwards.</p>
+<p class="prose-p" style="font-size: 14.1pt; line-height: 1.71; margin-bottom: 0px;">Dragging himself across Lincolnshire to loyalist <strong>Newark Castle</strong>, King John died during a howling midnight storm on 18–19 October 1216, aged forty-nine. Paradoxically, <strong>John’s death</strong> proved his child’s greatest salvation. Barons had fought a tyrannical adult king; nobody bore personal hatred towards his blameless nine-year-old son.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.1pt;"><strong>2.</strong> How did King John’s death in October 1216 suddenly change the civil war?</div>
           </div>
@@ -1910,9 +1917,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">KING RICHARD I &amp; KING JOHN · KT3 (1205–1216)</div>
-          <h2 class="hdr-h2">John’s Death, the 1216 Succession &amp; William Marshal as Protector — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">John’s Death, the 1216 Succession &amp; William Marshal as Protector — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">28 October 1216</div>
+        <div class="hdr-dt" style="background: var(--navy);">1216–1217</div>
       </div>
     </div>
 
@@ -1951,7 +1958,7 @@
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
               <span class="block-title" style="font-size: 9.93pt;">Crushing the Invasion &amp; Restoring the Crown</span>
-              <span class="block-date">Nov–Dec 1216</span>
+              <span class="block-date">May–Sep 1217</span>
             </div>
             
             <div class="block-prose">
@@ -1978,7 +1985,7 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">KING RICHARD I &amp; KING JOHN · KT3 (1205–1216) · ACTIVE RECALL</div>
-          <h2>Master Knowledge Retrieval Quiz (Questions 1–20)</h2>
+          <h2>Master Knowledge Retrieval Quiz <span style="white-space:nowrap;">(Questions 1–20)</span></h2>
         </div>
         <div class="subpage-pill">Partner / Solo</div>
       </div>
@@ -1987,47 +1994,48 @@
         <b>Classroom &amp; Homework Retrieval Protocol:</b> Test your partner aloud or write full-sentence answers in your exercise book using the page references shown. Zero answers are printed so this classroom textbook remains reusable all year.
       </div>
 
-      <div class="quiz-grid " style="gap: 10.5px;">
+      <div class="quiz-grid " style="gap: 10.3px;">
         
-        <div class="quiz-card" style="padding: 11.3px 12px;">
+        <div class="quiz-card" style="padding: 11.1px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.66pt;"><span class="quiz-e-pill">E1</span> Enquiry 01: King John, Pope Innocent III &amp; the Interdict</span>
+            <span class="quiz-card-tt" style="font-size: 9.62pt;"><span class="quiz-e-pill">E1</span> Enquiry 01: King John, Pope Innocent III &amp; the Interdict</span>
             <span class="quiz-card-loc">pp. 4–5</span>
           </div>
-          <ol class="quiz-ol" start="1" style="font-size: 11.35pt; line-height: 1.49;">
-            <li style="margin-bottom: 5px;">Which Archbishop’s death in July 1205 triggered King John’s eight-year quarrel with the Papacy?</li><li style="margin-bottom: 5px;">Whom did King John pressure Canterbury monks into electing in late 1205?</li><li style="margin-bottom: 5px;">Who was chosen in Rome in 1207 by Pope Innocent III as England’s new Archbishop of Canterbury?</li><li style="margin-bottom: 5px;">Why did Canterbury’s 1205 double election spiral into a five-year Papal Interdict?</li><li style="margin-bottom: 0px;">On what date did Pope Innocent III impose the Papal Interdict across England and Wales?</li>
+          <ol class="quiz-ol" start="1" style="font-size: 11.25pt; line-height: 1.48;">
+            <li style="margin-bottom: 4.9px;">Which Archbishop’s death in July 1205 triggered King John’s eight-year quarrel with the Papacy?</li><li style="margin-bottom: 4.9px;">Whom did King John pressure Canterbury monks into electing in late 1205?</li><li style="margin-bottom: 4.9px;">Who was chosen in Rome in 1207 by Pope Innocent III as England’s new Archbishop of Canterbury?</li><li style="margin-bottom: 4.9px;">Why did Canterbury’s 1205 double election spiral into a five-year Papal Interdict?</li><li style="margin-bottom: 0px;">On what date did Pope Innocent III impose the Papal Interdict across England and Wales?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 11.3px 12px;">
+        <div class="quiz-card" style="padding: 11.1px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.66pt;"><span class="quiz-e-pill">E2</span> Enquiry 02: Worsening Relations, Financial Impositions &amp; Rebellion</span>
+            <span class="quiz-card-tt" style="font-size: 9.62pt;"><span class="quiz-e-pill">E2</span> Enquiry 02: Worsening Relations, Financial Impositions &amp; Rebellion</span>
             <span class="quiz-card-loc">pp. 6–7</span>
           </div>
-          <ol class="quiz-ol" start="6" style="font-size: 11.35pt; line-height: 1.49;">
-            <li style="margin-bottom: 5px;">Why did John’s financial pressure inside England sharpen dramatically after June 1204?</li><li style="margin-bottom: 5px;">Roughly how many scutages did King John demand across his sixteen-year reign?</li><li style="margin-bottom: 5px;">What record 20,000-mark charge revealed John’s misuse of feudal marriage and inheritance dues?</li><li style="margin-bottom: 5px;">Why did John’s financial impositions and hostaging turn English earls into desperate rebels?</li><li style="margin-bottom: 0px;">Why did the 1210 starvation of Maud de Braose and her son outrage English barons?</li>
+          <ol class="quiz-ol" start="6" style="font-size: 11.25pt; line-height: 1.48;">
+            <li style="margin-bottom: 4.9px;">Why did John’s financial pressure inside England sharpen dramatically after June 1204?</li><li style="margin-bottom: 4.9px;">Roughly how many scutages did King John demand across his sixteen-year reign?</li><li style="margin-bottom: 4.9px;">What record 20,000-mark charge revealed John’s misuse of feudal marriage and inheritance dues?</li><li style="margin-bottom: 4.9px;">Why did John’s financial impositions and hostaging turn English earls into desperate rebels?</li><li style="margin-bottom: 0px;">Why did the 1210 starvation of Maud de Braose and her son outrage English barons?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 11.3px 12px;">
+        <div class="quiz-card" style="padding: 11.1px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.66pt;"><span class="quiz-e-pill">E3</span> Enquiry 03: Magna Carta, Runnymede &amp; the First Barons’ War</span>
+            <span class="quiz-card-tt" style="font-size: 9.62pt;"><span class="quiz-e-pill">E3</span> Enquiry 03: Magna Carta, Runnymede &amp; the First Barons’ War</span>
             <span class="quiz-card-loc">pp. 8–9</span>
           </div>
-          <ol class="quiz-ol" start="11" style="font-size: 11.35pt; line-height: 1.49;">
-            <li style="margin-bottom: 5px;">Why did seizing London in May 1215 force King John to negotiate at Runnymede?</li><li style="margin-bottom: 5px;">Which vital eastern cathedral city did rebel knights capture before turning south in May 1215?</li><li style="margin-bottom: 5px;">How did the rebel march on London succeed on 17 May 1215?</li><li style="margin-bottom: 5px;">Why was Runnymede Meadow chosen for peace talks in June 1215?</li><li style="margin-bottom: 0px;">Who mediated between King John and rebel knights at Runnymede to draft fair compromises?</li>
+          <ol class="quiz-ol" start="11" style="font-size: 11.25pt; line-height: 1.48;">
+            <li style="margin-bottom: 4.9px;">Why did seizing London in May 1215 force King John to negotiate at Runnymede?</li><li style="margin-bottom: 4.9px;">Which vital eastern cathedral city did rebel knights capture before turning south in May 1215?</li><li style="margin-bottom: 4.9px;">How did the rebel march on London succeed on 17 May 1215?</li><li style="margin-bottom: 4.9px;">Why was Runnymede Meadow chosen for peace talks in June 1215?</li><li style="margin-bottom: 0px;">Who mediated between King John and rebel knights at Runnymede to draft fair compromises?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 11.3px 12px;">
+        <div class="quiz-card" style="padding: 11.1px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.66pt;"><span class="quiz-e-pill">E4</span> Enquiry 04: John’s Death, the 1216 Succession &amp; William Marshal as Protector</span>
+            <span class="quiz-card-tt" style="font-size: 9.62pt;"><span class="quiz-e-pill">E4</span> Enquiry 04: John’s Death, the 1216 Succession &amp; William Marshal as Protector</span>
             <span class="quiz-card-loc">pp. 10–11</span>
           </div>
-          <ol class="quiz-ol" start="16" style="font-size: 11.35pt; line-height: 1.49;">
-            <li style="margin-bottom: 5px;">Roughly how much of England lay under Prince Louis or rebel control when autumn 1216 began?</li><li style="margin-bottom: 5px;">Why was the problem of the succession so dangerous in October 1216?</li><li style="margin-bottom: 5px;">How did eighteen months of civil war affect the wider condition of England by October 1216?</li><li style="margin-bottom: 5px;">Which vital eastern royal castle was held loyally for the Crown by female sheriff Nicola de la Haye?</li><li style="margin-bottom: 0px;">What mishap struck King John’s supply column near King’s Lynn on 11 October 1216?</li>
+          <ol class="quiz-ol" start="16" style="font-size: 11.25pt; line-height: 1.48;">
+            <li style="margin-bottom: 4.9px;">Roughly how much of England lay under Prince Louis or rebel control when autumn 1216 began?</li><li style="margin-bottom: 4.9px;">Why was the problem of the succession so dangerous in October 1216?</li><li style="margin-bottom: 4.9px;">How did eighteen months of civil war affect the wider condition of England by October 1216?</li><li style="margin-bottom: 4.9px;">Which vital eastern royal castle was held loyally for the Crown by female sheriff Nicola de la Haye?</li><li style="margin-bottom: 0px;">What mishap struck King John’s supply column near King’s Lynn on 11 October 1216?</li>
           </ol>
         </div>
+        
       </div>
     </div>
 

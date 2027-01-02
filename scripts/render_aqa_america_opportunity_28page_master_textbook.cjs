@@ -84,9 +84,9 @@ const MILESTONE_SPINE = [
   { date: '1945–1960', title: 'GI Bill Suburbs, Teenage Rock ’n’ Roll & Senator McCarthy', desc: 'Levittown suburbs and rock ’n’ roll spark post-war prosperity even as racial housing covenants exclude Black families and HUAC hunts Communists.' },
   { date: '1954–1957', title: 'Brown v. Board, Emmett Till, Montgomery Boycott & Little Rock', desc: 'Rosa Parks, Jo Ann Robinson, and King sustain a 381-day boycott while Eisenhower sends 101st Airborne soldiers to enforce school integration.' },
   { date: '1960–1965', title: 'Sit-Ins, Freedom Rides, Washington March & Civil Rights Acts', desc: 'Student sit-ins, Birmingham protests, 250,000 Washington marchers, and Selma-to-Montgomery win the 1964 Civil Rights and 1965 Voting Rights Acts.' },
-  { date: '1964–1970', title: 'Malcolm X, Watts & Detroit Unrest, Black Power & Panthers', desc: 'Northern ghetto poverty and the 1968 Kerner Report drive Carmichael’s Black Power slogan, Black Panther community clinics, and Mexico City fists.' },
+  { date: '1964–1970', title: 'Malcolm X, Watts & Detroit Unrest, Black Power & Panthers', desc: 'Northern ghetto poverty fuels Carmichael’s 1966 Black Power slogan, Black Panther community clinics, the 1968 Kerner Report, and Mexico City fists.' },
   { date: '1961–1968', title: 'JFK’s New Frontier & LBJ’s Great Society Anti-Poverty Reforms', desc: 'Peace Corps idealism widens into Johnson’s War on Poverty, creating Medicare, Medicaid, and Head Start preschool funding for poor families.' },
-  { date: '1963–1973', title: 'Betty Friedan, NOW, Equal Pay, Title IX, ERA & Roe v. Wade', desc: 'The Feminine Mystique and NOW win the 1963 Equal Pay Act, 1972 Title IX sports/college equality, the ERA vote, and Roe v. Wade (1973).' },
+  { date: '1963–1973', title: 'Betty Friedan, NOW, Equal Pay, Title IX, ERA & Roe v. Wade', desc: 'The 1963 Equal Pay Act and The Feminine Mystique spark NOW (1966), 1972 Title IX sports/college equality, the ERA vote, and Roe v. Wade (1973).' },
 ];
 
 const ENQUIRY_EDITORIAL = [

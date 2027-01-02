@@ -773,10 +773,10 @@ function renderCmeEditorialBackCover(booklet, totalPages = 16) {
       { date: '1956&ndash;58', event: 'Suez Crisis (1956): S&egrave;vres plot, US pressure, UNEF &amp; UAR (1958)' },
     ],
     2: [
-      { date: 'May 1964', event: 'Cairo Summit founds the PLO; Arab&ndash;Israeli water dispute escalates' },
+      { date: 'Jan &amp; May 1964', event: 'Cairo Summit (Jan) backs water diversion; PLO founded in East Jerusalem (May)' },
       { date: 'May 1967', event: 'Soviet warning; Nasser expels UNEF &amp; closes Straits of Tiran' },
       { date: 'June 1967', event: 'Six Day War: Israel captures Sinai, Gaza, West Bank &amp; Golan Heights' },
-      { date: 'Nov 1967', event: 'Khartoum &ldquo;Three Nos&rdquo; &amp; UN Resolution 242 (&ldquo;land for peace&rdquo;)' },
+      { date: 'Sep &amp; Nov 1967', event: 'Khartoum &ldquo;Three Noes&rdquo; (1 Sep) &amp; UN Resolution 242 (22 Nov)' },
       { date: '1970&ndash;72', event: 'Black September (1970) expels PLO to Lebanon; Munich Olympics (1972)' },
       { date: 'Oct 1973', event: 'Yom Kippur War surprise attack; OPEC oil embargo shocks the West' },
     ],

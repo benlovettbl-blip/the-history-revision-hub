@@ -194,7 +194,7 @@ const ERA_WORKBOOKS = [
       ['War', 'Plassey, 1857 Meerut–Delhi war, Isandlwana (1879), Omdurman (1898) & 1899–1902 Boer War camps.'],
       ['Religion', 'Missionary schools in India, 1857 Enfield religious rumours & David Livingstone’s African missions.'],
       ['Government', 'Pitt’s 1784 India Act, Doctrine of Lapse, 1858 Government of India Act, Transportation & 1905 Aliens Act.'],
-      ['Economic Resources', 'Diwani land taxes, Lancashire vs Dhaka cloth, palm oil, Kimberley gold, Irish Famine & Uganda Railway.'],
+      ['Economic Resources', 'Diwani land taxes, Lancashire vs Dhaka cloth, palm oil, Kimberley diamonds & Transvaal gold, Irish Famine & Uganda Railway.'],
       ['Science & Tech', 'Steamships, Indian telegraph lines, 25,000 miles of Raj rails, Enfield rifles & Maxim machine guns.'],
       ['Ideas', 'Victorian imperial propaganda (Pears’ Soap), Rudyard Kipling, Social Darwinism & Said’s Orientalism.'],
       ['Role of Individuals', 'Clive, Hastings, Rani Lakshmibai, Livingstone, Rhodes, Emily Hobhouse, Naoroji & Israel Zangwill.'],
@@ -238,8 +238,8 @@ const ERA_WORKBOOKS = [
       ['Government', '1948 Nationality Act, 1962–71 curbs vs 1965–76 Race Relations Acts, 1973 EEC entry & 2020 Brexit.'],
       ['Ideas & Identity', 'Anti-colonial nationalism (Gandhi, Nkrumah), anti-apartheid sanctions, civic anti-racism & sovereignty.'],
       ['Economic Resources', 'NHS & bus shortages in 1948, 1950s Commonwealth wool/auto work, Leicester Golden Mile & 2004 EU trade.'],
-      ['Science & Tech', 'Jet flights carrying Windrush/Ugandan refugees, Exocet missiles in 1982 & modern digital NHS staffing.'],
-      ['Communication', 'Claudia Jones’s West Indian Gazette, Bristol Bus media & 2016 Leave/Remain referendum debates.'],
+      ['Science & Tech', 'Ocean liners (HMT Empire Windrush, 1948), 1972 Ugandan Asian airlifts, Exocet missiles (1982) & modern digital NHS staffing.'],
+      ['Religion', 'Church sanctuary & anti-racist faith networks, multi-faith mosques, gurdwaras & mandirs reshaping post-war British cities.'],
       ['Role of Individuals', 'Gandhi, Nasser, Nkrumah, Kenyatta, Claudia Jones, Paul Stephenson, Jayaben Desai, Amin & Thatcher.'],
     ],
     workbookQuip: 'For AQA 8145/2A/C • Part 4 Pupil Workbook (c1900–Present)',
@@ -429,7 +429,7 @@ function renderPages2And3AtlasAndSpec(era) {
 
   const p2Html = `
   <div class="page page-container verso-page interior-monochrome" id="page-2">
-    <div style="flex:1;min-height:0;display:flex;flex-direction:column;justify-content:space-between;">
+    <div style="flex:1;min-height:0;display:flex;flex-direction:column;justify-content:space-between;gap:5px;">
       <div>
         <div style="border-bottom:2px solid #000000;padding-bottom:3px;margin-bottom:5px;display:flex;justify-content:space-between;align-items:baseline;">
           <h2 style="font-family:'Playfair Display',Georgia,serif;font-size:14pt;font-weight:900;margin:0;">
@@ -440,17 +440,36 @@ function renderPages2And3AtlasAndSpec(era) {
         ${specCards}
       </div>
 
+      <div class="mono-panel" style="flex:1;display:flex;flex-direction:column;">
+        <div class="mono-sec-hdr"><span>Pre-Unit Prior Knowledge &amp; Big-Picture Hypotheses (${esc(era.period)})</span><span>Baseline Retrieval</span></div>
+        <div style="padding:5px 8px;flex:1;display:flex;flex-direction:column;gap:3px;font-size:7.3pt;line-height:1.25;">
+          <div><strong>1. Push &amp; Pull Patterns:</strong> Which economic, political, or religious forces drove migration or empire in Part ${era.partNum}?</div>
+          <div style="border-bottom:0.9px solid #000000;height:7.5mm;"></div>
+          <div style="border-bottom:0.9px solid #000000;height:7.5mm;"></div>
+          <div style="margin-top:2px;"><strong>2. Impact on Britain &amp; Identity:</strong> How did migrant groups or imperial ties reshape Britain’s economy, laws, or culture?</div>
+          <div style="border-bottom:0.9px solid #000000;height:7.5mm;"></div>
+          <div style="border-bottom:0.9px solid #000000;height:7.5mm;"></div>
+          <div style="margin-top:2px;"><strong>3. Continuity vs Turning Point:</strong> Name one major turning point in ${esc(era.period)} and note what stayed similar.</div>
+          <div style="border-bottom:0.9px solid #000000;height:7.5mm;"></div>
+        </div>
+      </div>
+
       <div class="mono-panel">
-        <div class="mono-sec-hdr"><span>Self-Test Check: Match Dates to Events Across ${esc(era.period)}</span><span>Pre-Unit Diagnostic</span></div>
-        <div style="padding:6px 8px;display:grid;grid-template-columns:1fr 1fr;gap:4px 12px;font-size:7.6pt;">
-          ${era.anchorDates
-            .map(
-              (d) => `<div style="display:flex;gap:6px;align-items:baseline;border-bottom:0.8px dotted #000000;padding-bottom:2px;">
-                <span style="font-weight:900;min-width:13mm;">${esc(d.date)}</span>
-                <span>${esc(d.event)}</span>
-              </div>`,
-            )
-            .join('')}
+        <div class="mono-sec-hdr"><span>Self-Test Check: Match Shuffled Dates to Events Across ${esc(era.period)}</span><span>Pre-Unit Diagnostic</span></div>
+        <div style="padding:5px 8px;font-size:7.4pt;">
+          <div style="font-weight:800;margin-bottom:4px;border-bottom:0.8px solid #000000;padding-bottom:2px;">
+            Date Bank (Shuffled): ${[...era.anchorDates].sort((a, b) => String(a.event).localeCompare(String(b.event))).map((d) => esc(d.date)).join(' &bull; ')}
+          </div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:4px 12px;">
+            ${era.anchorDates
+              .map(
+                (d, di) => `<div style="display:flex;gap:6px;align-items:baseline;border-bottom:0.8px dotted #000000;padding-bottom:2px;">
+                  <span style="font-weight:900;min-width:14mm;border-bottom:1px solid #000000;display:inline-block;height:3.8mm;"></span>
+                  <span>${di + 1}. ${esc(d.event)}</span>
+                </div>`,
+              )
+              .join('')}
+          </div>
         </div>
       </div>
     </div>
@@ -683,11 +702,11 @@ function renderExamTaskBox(lesson) {
       ${stimulusHtml}
       <div style="font-size:7.1pt;line-height:1.24;padding:3px 6px;border:0.9px dashed #000000;">
         <strong>Plan &amp; Technique (${esc(wbExam.ao || 'AO1/AO2/AO3')}):</strong> ${esc(
-          wbExam.q_num === 'Q1'
+          qType === 'aqa_utility_8'
             ? 'Compare specific source details against provenance (who, when, purpose) using exact historical dates.'
-            : wbExam.q_num === 'Q2'
+            : qType === 'aqa_significance_8'
               ? 'Analyse BOTH short-term and long-term historical significance using named individuals, events, and dates.'
-              : wbExam.q_num === 'Q3'
+              : qType === 'aqa_compare_8'
                 ? 'Develop TWO clear, well-evidenced points of similarity or difference directly comparing both periods.'
                 : 'Weigh the named factor explicitly against two other AQA factors across eras, ending with a sustained judgement.'
         )}

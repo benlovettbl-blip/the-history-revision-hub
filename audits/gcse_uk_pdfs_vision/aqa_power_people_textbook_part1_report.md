@@ -1,0 +1,39 @@
+# UK GCSE Print Vision Proofread — AQA Power & the People — Part 1 Master Textbook
+
+- **Slug:** `aqa_power_people_textbook_part1`
+- **Board / Option:** AQA GCSE 8145/2A/B
+- **Kind:** `textbook`
+- **Wave:** `aqa-tb`
+- **Pages Audited:** 12 pp.
+- **Totals:** **4 HIGH** · **14 MED** · **4 LOW** (22 total)
+- **Tokens:** In `17,139` · Out `2,884` · Thoughts `15,192`
+
+## Summary
+Generally clean print layout with strong GCSE narrative, but marred by bracketed [1.1]–[1.5] production pill leaks across all reading spreads, three historical date/chronology errors (two contradicting the body text), and US spellings on page 4. The slice is generally well structured and readable, but contains internal production/pill leaks, a few historical inaccuracies (notably on the Poll Taxes and post-revolt executions), a prominent typo ('Wait at Smithfield'), US spellings, an anachronism on page 11, and a large empty void on page 12.
+
+## Findings (22)
+
+| Sev | Page | Category | Finding | Suggested Fix |
+| :--- | :--- | :--- | :--- | :--- |
+| **HIGH** | 2 | `historical_fact_error` | Timeline entry '1209–1213: Papal Interdict closes churches until John submits his crown' is historically inaccurate (the Interdict began in March 1208; 1209 was John's excommunication) and contradicts page 4, which states 'Interdict in 1208'. | Change the timeline date pill on page 2 from '1209–1213' to '1208–1213'. |
+| **HIGH** | 2 | `historical_fact_error` | Timeline entry 'Apr 1258: Provisions of Oxford force Henry III into regular parliaments' is historically inaccurate (the Provisions of Oxford were agreed in June 1258; April 1258 was the Westminster parliament) and contradicts page 7 ('Provisions of Oxford in June 1258'). | Change the timeline date pill on page 2 from 'Apr 1258' to 'Jun 1258'. |
+| **HIGH** | 8 | `historical_fact_error` | Chronology error in '[1.3]': 'Civil war broke out in 1263 after French King Louis IX declared the Provisions of Oxford invalid in the Mise of Amiens.' The Mise of Amiens was issued in January 1264, after initial fighting had already begun in 1263. | Revise to 'Full-scale civil war erupted in early 1264 after French King Louis IX declared the Provisions of Oxford invalid in the Mise of Amiens (January 1264).' |
+| **HIGH** | 9 | `historical_fact_error` | Column 2 claims Richard II's council levied 'three flat Poll Taxes in 1377, 1379, and 1381. Charging every adult one shilling squeezed poor labourers brutally.' The 1379 Poll Tax was graduated by status/wealth rather than flat, and only the 1381 tax charged one shilling (1377 was 4d). | Revise to specify three Poll Taxes in 1377, 1379 (graduated), and 1381, noting that the flat one-shilling rate in 1381 squeezed poor labourers brutally. |
+| **MED** | 3 | `house_style_or_typo` | Leaked internal bracketed stage pills '[1.1]' and '[1.2]' appear in the narrative subheadings ('[1.1] C1170–1199 — FEUDALISM & KINGSHIP', '[1.2] 1199–1209 — NORMANDY & JOHN’S RULE'). | Remove the bracketed '[1.1]' and '[1.2]' production prefixes from the narrative headings. |
+| **MED** | 4 | `house_style_or_typo` | Leaked internal bracketed stage pills '[1.3]', '[1.4]', and '[1.5]' appear in the narrative subheadings. | Remove the bracketed '[1.3]', '[1.4]', and '[1.5]' production prefixes from the headings. |
+| **MED** | 4 | `house_style_or_typo` | US spelling 'toward' appears twice in section [1.4]: 'steered noble anger away from private revenge toward written reform' and in the CHECK box 'force John toward written reform in 1215?'. | Replace both instances of 'toward' with UK spelling 'towards'. |
+| **MED** | 5 | `house_style_or_typo` | Leaked internal bracketed stage pills '[1.1]' and '[1.2]' appear in the KT 1.2 subheadings (and also carry the wrong '1.' prefix for KT 1.2). | Remove the bracketed '[1.1]' and '[1.2]' production prefixes from the narrative headings. |
+| **MED** | 6 | `house_style_or_typo` | Leaked internal bracketed stage pills '[1.3]', '[1.4]', and '[1.5]' appear in the KT 1.2 subheadings (and carry the wrong '1.' prefix for KT 1.2). | Remove the bracketed '[1.3]', '[1.4]', and '[1.5]' production prefixes from the narrative headings. |
+| **MED** | 7 | `house_style_or_typo` | Leaked internal bracketed stage pills '[1.1]' and '[1.2]' appear in the KT 1.3 subheadings (and carry the wrong '1.' prefix for KT 1.3). | Remove the bracketed '[1.1]' and '[1.2]' production prefixes from the narrative headings. |
+| **MED** | 8 | `house_style_or_typo` | Leaked internal bracketed stage pills '[1.3]', '[1.4]', and '[1.5]' appear in the KT 1.3 subheadings (and carry the wrong '1.' prefix for KT 1.3). | Remove the bracketed '[1.3]', '[1.4]', and '[1.5]' production prefixes from the narrative headings. |
+| **MED** | 9 | `house_style_or_typo` | Internal bracketed numbering pills '[1.1]' and '[1.2]' appear in the section subheadings ('[1.1] 1348–1377 — PLAGUE & WAGE FREEZE' and '[1.2] 1377–1381 — POLL TAX & JOHN BALL'). | Strip the bracketed '[1.1]' and '[1.2]' pill prefixes from the subheadings so they match clean textbook print styling. |
+| **MED** | 10 | `house_style_or_typo` | Internal bracketed numbering pills '[1.3]', '[1.4]', and '[1.5]' appear in the section subheadings across page 10. | Remove the '[1.3]', '[1.4]', and '[1.5]' bracketed prefixes from the subheadings. |
+| **MED** | 10 | `house_style_or_typo` | Section [1.4] begins with a garbled typo: 'Wait at Smithfield the next day brought the crisis to a knife-edge.' | Replace 'Wait at Smithfield' with 'Talks at Smithfield' or 'A second meeting at Smithfield'. |
+| **MED** | 10 | `historical_fact_error` | Section [1.5] states 'Royal judges toured East Anglia executing roughly 1,500 rebels, including John Ball'. Judicial executions totalled roughly 110–200 (1,500 is a high-end estimate for total deaths including skirmishes), and John Ball was executed at St Albans in Hertfordshire rather than East Anglia. | Amend to state that royal judges executed around 150–200 rebels (including John Ball at St Albans), with up to roughly 1,500 killed overall. |
+| **MED** | 11 | `historical_fact_error` | The 'Paper 2A Thematic Transfer Note' at the bottom of the page states 'Every stage across c1170–1381 demonstrates how... convictions collided with crown, parliamentary, or industrial authority', which is anachronistic for medieval England. | Replace 'crown, parliamentary, or industrial authority' with 'crown, feudal, or parliamentary authority'. |
+| **MED** | 11 | `house_style_or_typo` | The page footer contains the internal production label 'Part 1 Pure Narrative Synthesis'. | Replace with student-facing footer text such as 'Britain: Power and the People • Part 1 Thematic Synthesis (c1170–1381)'. |
+| **MED** | 12 | `layout_overflow` | The bottom ~35% of this non-write-in quiz page (instructions specify mini-whiteboards) is left as an unintended large empty white void. | Increase vertical spacing/font size slightly across the four quiz cards or add a brief Part 1 chronology/self-assessment summary box to balance the page. |
+| **LOW** | 3 | `house_style_or_typo` | Tautological phrasing in '[1.1]': 'From around c1170' ('c' already means circa/around). | Change 'From around c1170' to 'From c1170' or 'From around 1170'. |
+| **LOW** | 9 | `house_style_or_typo` | Column 2 omits the possessive apostrophe in 'causes of the Peasants Revolt' and omits the article in 'Losing war against France'. | Change to 'Peasants’ Revolt' and 'Losing the war against France'. |
+| **LOW** | 10 | `house_style_or_typo` | Column 2 uses the US spelling 'toward' ('galloped straight toward the bewildered crowd'). | Change 'toward' to UK spelling 'towards'. |
+| **LOW** | 11 | `house_style_or_typo` | KT 1.1 Step 4 uses the US spelling 'toward' ('Guided by Langton toward written charter demands'). | Change 'toward' to UK spelling 'towards'. |

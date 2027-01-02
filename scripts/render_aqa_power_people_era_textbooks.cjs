@@ -51,11 +51,11 @@ const ERA_TEXTBOOKS = [
     milestones: [
       ['1170', 'Archbishop Thomas Becket murdered inside Canterbury Cathedral'],
       ['1199–1204', 'King John loses Normandy, Anjou & Maine; turns to heavy scutages'],
-      ['1209–1213', 'Papal Interdict closes churches until John submits his crown'],
+      ['1208–1213', 'Papal Interdict closes churches until John submits his crown'],
       ['Jul 1214', 'Crushing defeat at Battle of Bouvines sparks baronial revolt'],
       ['15 Jun 1215', 'King John seals Magna Carta Clauses 12, 39 & 40 at Runnymede'],
       ['1217–1225', 'Charter of the Forest & Henry III’s permanent Magna Carta reissue'],
-      ['Apr 1258', 'Provisions of Oxford force Henry III into regular parliaments'],
+      ['Jun 1258', 'Provisions of Oxford force Henry III into regular parliaments'],
       ['Jan 1265', 'Simon de Montfort summons knights & urban burgesses to Westminster'],
       ['1348–1351', 'Black Death scarcity prompts wage freeze via Statute of Labourers'],
       ['Jun 1381', 'Wat Tyler & John Ball lead Peasants’ Revolt to Mile End & Smithfield'],

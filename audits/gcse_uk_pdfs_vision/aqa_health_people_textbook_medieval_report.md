@@ -1,0 +1,27 @@
+# UK GCSE Print Vision Proofread — AQA Health & the People — Part 1 Medieval Master Textbook
+
+- **Slug:** `aqa_health_people_textbook_medieval`
+- **Board / Option:** AQA GCSE 8145/2A/A
+- **Kind:** `textbook`
+- **Wave:** `aqa-tb`
+- **Pages Audited:** 12 pp.
+- **Totals:** **3 HIGH** · **6 MED** · **1 LOW** (10 total)
+- **Tokens:** In `16,434` · Out `1,854` · Thoughts `10,697`
+
+## Summary
+Pages 1–8 are generally well-typeset and free of school-anonymity or exam-math errors, but Page 2 has severe badge truncation and anachronistic Renaissance figures in a medieval dossier, alongside a photo/caption mismatch and internal production label on Page 1 and date inconsistencies on Pages 3 and 6. Clean print layout and strong AQA narrative overall, but contains a major monarch misattribution on p. 11, an anachronistic quarantine claim on p. 11, a quiz-to-text terminology mismatch on p. 12, and a minor date-pill mismatch on p. 9.
+
+## Findings (10)
+
+| Sev | Page | Category | Finding | Suggested Fix |
+| :--- | :--- | :--- | :--- | :--- |
+| **HIGH** | 2 | `layout_overflow` | Four of the five yellow role badges in the "KEY HISTORICAL INDIVIDUALS & ACTORS" cards are clipped mid-word or mid-phrase: "Ancient Greek Physician & Foun", "Roman Physician & Unchallenged", "Persian Polymath, Physician &", and "French Renaissance Battlefield". | Widen the badge containers, allow text wrapping, or shorten the role labels so all text renders cleanly without truncation. |
+| **HIGH** | 2 | `historical_fact_error` | The Part 1 (c1000–c1500) dossier includes two Renaissance (Part 2, c1500–c1700) figures—Andreas Vesalius and Ambroise Paré—who fall outside c1000–c1500 and do not appear in Part 1's enquiries, while key Part 1 figures (e.g. John of Arderne, Rhazes, Abulcasis) are omitted. | Replace Vesalius and Paré with Part 1 medieval figures such as John of Arderne and Rhazes (or Abulcasis) to match the c1000–c1500 specification. |
+| **HIGH** | 11 | `historical_fact_error` | Stage 5 attributes the 1388 Statute of Cambridge to King Edward III ("as Edward III and Parliament's 1388 Statute of Cambridge ordered clean streets to clear miasma"), but Edward III died in 1377; the 1388 statute was passed under Richard II. | Replace "Edward III and Parliament's 1388 Statute of Cambridge" with "Richard II and Parliament's 1388 Statute of Cambridge" (or mention Edward III's 1349 London ordinance separately, matching p. 9). |
+| **MED** | 1 | `house_style_or_typo` | Internal production label "100% Verbatim Curriculum Narrative" is printed in the top-right corner of the "THE BIG STORY · C1000–C1500" box. | Remove the internal production label "100% Verbatim Curriculum Narrative" before commercial print. |
+| **MED** | 1 | `caption_photo_conflict` | The image caption states "Medieval infirmary ward tended by religious sisters—capturing the medieval principle of 'care, not cure'", whereas the painting shown (Domenico di Bartolo's 'Care of the Sick', Santa Maria della Scala, Siena) depicts male attendants and physicians rather than religious sisters. | Update the caption to accurately describe the attendants as medieval hospital brothers/physicians, or replace the image with a medieval depiction of religious sisters tending patients. |
+| **MED** | 3 | `historical_fact_error` | Timeline entry 2 dates "Islamic Medicine & Surgical Scholarship" (citing Rhazes, Avicenna, and Abulcasis) as "c1025–1250", contradicting Page 6 (c850–1200 / c936–1250) since both Rhazes (c865–925) and Abulcasis (936–1013) died before 1025. | Change the timeline date pill to "c850–1250" to encompass Rhazes, Abulcasis, and Avicenna as well as the later Latin translations. |
+| **MED** | 6 | `historical_fact_error` | The Enquiry 02 header date badge reads "1200–1500" (also on the Page 1 TOC), contradicting the stage dates on Page 6 (c850–1200, c936–1250, c1100–1450, c1000–1500) and mismatching the continuation header badge "1100–1500" on Page 7. | Align the Enquiry 02 date range across the Page 1 TOC and Page 6–7 headers (e.g. "c850–1500" or "c1000–1500") so it covers all five stages consistently. |
+| **MED** | 11 | `historical_fact_error` | Under Stage 4 (dated 1348–1349), the text states "ports and town councils introduced quarantine, shutting ships and sick families indoors for forty days." Forty-day maritime quarantine (quarantena) was not established in Britain in 1348–1349 (originating later in Ragusa in 1377 and Venice in the 15th century), and "shutting ships ... indoors" is awkward phrasing. | Revise to reflect 1348–1349 English measures (e.g. isolating sick households and restricting outsiders from entering towns) and note that formal 40-day port quarantines developed in later plague outbreaks. |
+| **MED** | 12 | `historical_fact_error` | Quiz section E4 (referencing pp. 10–11) asks about "the bubonic form of the Black Death" (Q17) and "the even deadlier pneumonic form of plague" (Q19), but neither the terms "bubonic" nor "pneumonic"—nor their relative deadliness—appear anywhere on pp. 10–11. | Either introduce and define "bubonic" and "pneumonic" plague explicitly in Stage 1 on p. 10, or reword Q17 and Q19 to match the terminology used on p. 10 ("fleas on black rats" and "airborne outbreaks"). |
+| **LOW** | 9 | `historical_fact_error` | The top-right page header date pill reads "1150–1480", which conflicts with the Stage 3 ("c1150–1500") and Stage 4 ("c1200–1500") date badges directly below it. | Update the top-right header pill to "c1150–1500" so it encompasses all stages on the page. |

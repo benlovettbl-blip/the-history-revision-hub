@@ -349,7 +349,8 @@
       margin-bottom: 6px;
     }
     .subpage-num {
-      width: 60px;
+      min-width: 76px;
+      width: auto;
       background: var(--acc);
       color: #ffffff;
       border-radius: 6px;
@@ -357,25 +358,29 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 3px 2px;
+      padding: 3px 8px;
       flex-shrink: 0;
     }
-    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.08em; opacity: 0.92; }
+    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.05em; opacity: 0.92; white-space: nowrap; }
     .subpage-num span { font-size: 16.5pt; font-weight: 900; line-height: 1.1; }
     .subpage-tt {
       flex: 1;
+      min-width: 0;
       border-bottom: 3px solid var(--acc);
       padding-bottom: 3px;
     }
     .subpage-kicker {
-      font-size: 7.1pt;
+      font-size: 6.7pt;
       font-weight: 800;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.05em;
       color: var(--acc-dark);
       text-transform: uppercase;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .subpage-tt h2 {
-      font-size: 13.8pt;
+      font-size: 12.8pt;
       font-weight: 900;
       color: var(--navy);
       line-height: 1.18;
@@ -565,7 +570,7 @@
       font-weight: 900;
       letter-spacing: 0.03em;
       color: var(--acc-dark);
-      text-transform: uppercase;
+      text-transform: none;
       line-height: 1.18;
     }
     .flow-lbl {
@@ -727,8 +732,8 @@
       line-height: 1.52;
       color: var(--ink);
       margin-bottom: 5px;
-      text-align: justify;
-      hyphens: auto;
+      text-align: left;
+      hyphens: none;
     }
     .page-lesson-ks2 .block-prose .prose-p { text-align: left; hyphens: none; }
     .block-prose .prose-p:last-child { margin-bottom: 0; break-after: avoid; page-break-after: avoid; }
@@ -886,7 +891,9 @@
       justify-content: flex-start;
       gap: 9px;
     }
-    .quiz-grid.quiz-grid-2col {
+    .quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) .quiz-ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; row-gap: 5px; }
+.quiz-grid.quiz-grid-2col {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
@@ -933,7 +940,7 @@
       white-space: nowrap;
     }
     .quiz-ol {
-      padding-left: 19px;
+      padding-left: 26px;
       font-family: 'Lora', Georgia, serif;
       font-size: 10.2pt;
       line-height: 1.46;
@@ -949,7 +956,7 @@
     <div class="cover-body-wrap" style="flex: 1 1 0%; padding-bottom: 12px;">
       <div class="cover-top-bar">
         <span>HISTORYSTEP · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
-        <span>PURE NARRATIVE CLASSROOM TEXTBOOK · STAGE 1–5 EDITION</span>
+        <span>GCSE CLASSROOM TEXTBOOK</span>
       </div>
 
       
@@ -960,7 +967,7 @@
           <p class="cover-sub" style="margin-top:3px;">Religious Settlement, Catholics &amp; Puritans, Mary Queen of Scots, Spanish War &amp; 1588 Armada</p>
         </div>
         <div class="cover-meta-pills" style="flex-direction:column; align-items:flex-end; margin-top:0;">
-          <span class="meta-chip">4 Canonical Enquiries</span>
+          <span class="meta-chip">4 Historical Enquiries</span>
           <span class="meta-chip">20 Recall Questions</span>
         </div>
       </div>
@@ -974,7 +981,7 @@
       <div class="cover-synopsis-card" style="">
         <div class="syn-head">
           <span class="syn-kicker">THE BIG STORY · c1568–1603</span>
-          <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
+          <span class="syn-tag">Curriculum Overview</span>
         </div>
         <p class="syn-body" style="font-size: 11.07pt;">Examine Elizabeth’s 1559 ‘Middle Way’, the 1569 Northern Rebellion, 1570 Papal Bull, and Jesuit missionaries alongside Puritan challenges under Grindal and Whitgift; follow Walsingham’s espionage against Mary Stuart through Ridolfi, Throckmorton, and Babington to Fotheringhay and the 1588 Armada.</p>
       </div>
@@ -982,8 +989,8 @@
       
       <div class="cover-dir-wrap">
         <div class="dir-banner">
-          <span>CANONICAL ENQUIRY TABLE OF CONTENTS</span>
-          <span class="dir-sub-note">Two-Page Spreads · Stage 1–5 Narrative Architecture</span>
+          <span>ENQUIRY TABLE OF CONTENTS</span>
+          <span class="dir-sub-note">Two-Page Spreads · 4 Historical Enquiries</span>
         </div>
         <table class="dir-table ">
           <thead>
@@ -1421,7 +1428,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">ELIZABETHAN ENGLAND, c1568–1603 · KT3 (c1568–1603)</div>
-          <h2 class="hdr-h2">Religious Matters: The Middle Way, Jesuits &amp; Catholic Threat — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Religious Matters: The Middle Way, Jesuits &amp; Catholic Threat — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1570–1603</div>
       </div>
@@ -1584,7 +1591,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">ELIZABETHAN ENGLAND, c1568–1603 · KT3 (c1568–1603)</div>
-          <h2 class="hdr-h2">The Puritan Challenge: Grindal, Whitgift &amp; Limits of Dissent — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">The Puritan Challenge: Grindal, Whitgift &amp; Limits of Dissent — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1576–1603</div>
       </div>
@@ -1747,7 +1754,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">ELIZABETHAN ENGLAND, c1568–1603 · KT3 (c1568–1603)</div>
-          <h2 class="hdr-h2">Mary, Queen of Scots: Arrival, Plots, Walsingham &amp; Execution — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Mary, Queen of Scots: Arrival, Plots, Walsingham &amp; Execution — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1583–1587</div>
       </div>
@@ -1910,7 +1917,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">ELIZABETHAN ENGLAND, c1568–1603 · KT3 (c1568–1603)</div>
-          <h2 class="hdr-h2">Conflict with Spain &amp; the Spanish Armada — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Conflict with Spain &amp; the Spanish Armada — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1588–1604</div>
       </div>
@@ -1978,7 +1985,7 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">ELIZABETHAN ENGLAND, c1568–1603 · KT3 (c1568–1603) · ACTIVE RECALL</div>
-          <h2>Master Knowledge Retrieval Quiz (Questions 1–20)</h2>
+          <h2>Master Knowledge Retrieval Quiz <span style="white-space:nowrap;">(Questions 1–20)</span></h2>
         </div>
         <div class="subpage-pill">Partner / Solo</div>
       </div>
@@ -1987,47 +1994,48 @@
         <b>Classroom &amp; Homework Retrieval Protocol:</b> Test your partner aloud or write full-sentence answers in your exercise book using the page references shown. Zero answers are printed so this classroom textbook remains reusable all year.
       </div>
 
-      <div class="quiz-grid " style="gap: 11.1px;">
+      <div class="quiz-grid " style="gap: 11px;">
         
-        <div class="quiz-card" style="padding: 12px;">
+        <div class="quiz-card" style="padding: 11.8px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.8pt;"><span class="quiz-e-pill">E1</span> Enquiry 01: Religious Matters: The Middle Way, Jesuits &amp; Catholic Threat</span>
+            <span class="quiz-card-tt" style="font-size: 9.76pt;"><span class="quiz-e-pill">E1</span> Enquiry 01: Religious Matters: The Middle Way, Jesuits &amp; Catholic Threat</span>
             <span class="quiz-card-loc">pp. 4–5</span>
           </div>
-          <ol class="quiz-ol" start="1" style="font-size: 11.7pt; line-height: 1.51;">
-            <li style="margin-bottom: 5.4px;">What title did Elizabeth I take in her 1559 Act of Supremacy instead of "Supreme Head"?</li><li style="margin-bottom: 5.4px;">Why is Elizabeth’s 1559 religious settlement often called the ‘Middle Way’?</li><li style="margin-bottom: 5.4px;">Why did early Catholic quiet break down into open northern rebellion by November 1569?</li><li style="margin-bottom: 5.4px;">How did most English Catholics respond to Elizabeth’s settlement in the 1560s?</li><li style="margin-bottom: 0px;">Which famous cathedral did rebels seize in November 1569 to celebrate Latin Mass?</li>
+          <ol class="quiz-ol" start="1" style="font-size: 11.6pt; line-height: 1.5;">
+            <li style="margin-bottom: 5.3px;">What title did Elizabeth I take in her 1559 Act of Supremacy instead of “Supreme Head”?</li><li style="margin-bottom: 5.3px;">Why is Elizabeth’s 1559 religious settlement often called the ‘Middle Way’?</li><li style="margin-bottom: 5.3px;">Why did early Catholic quiet break down into open northern rebellion by November 1569?</li><li style="margin-bottom: 5.3px;">How did most English Catholics respond to Elizabeth’s settlement in the 1560s?</li><li style="margin-bottom: 0px;">Which famous cathedral did rebels seize in November 1569 to celebrate Latin Mass?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 12px;">
+        <div class="quiz-card" style="padding: 11.8px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.8pt;"><span class="quiz-e-pill">E2</span> Enquiry 02: The Puritan Challenge: Grindal, Whitgift &amp; Limits of Dissent</span>
+            <span class="quiz-card-tt" style="font-size: 9.76pt;"><span class="quiz-e-pill">E2</span> Enquiry 02: The Puritan Challenge: Grindal, Whitgift &amp; Limits of Dissent</span>
             <span class="quiz-card-loc">pp. 6–7</span>
           </div>
-          <ol class="quiz-ol" start="6" style="font-size: 11.7pt; line-height: 1.51;">
-            <li style="margin-bottom: 5.4px;">Where had many leading English Puritans spent Mary I’s reign in Protestant exile?</li><li style="margin-bottom: 5.4px;">Which features of Elizabeth’s 1559 Church angered Puritans most?</li><li style="margin-bottom: 5.4px;">What did strict Presbyterians led by Thomas Cartwright demand?</li><li style="margin-bottom: 5.4px;">How did most moderate English Puritans act under Elizabeth’s rule?</li><li style="margin-bottom: 0px;">What caused the 1560s Vestments Controversy?</li>
+          <ol class="quiz-ol" start="6" style="font-size: 11.6pt; line-height: 1.5;">
+            <li style="margin-bottom: 5.3px;">Where had many leading English Puritans spent Mary I’s reign in Protestant exile?</li><li style="margin-bottom: 5.3px;">Which features of Elizabeth’s 1559 Church angered Puritans most?</li><li style="margin-bottom: 5.3px;">What did strict Presbyterians led by Thomas Cartwright demand?</li><li style="margin-bottom: 5.3px;">How did most moderate English Puritans act under Elizabeth’s rule?</li><li style="margin-bottom: 0px;">What caused the 1560s Vestments Controversy?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 12px;">
+        <div class="quiz-card" style="padding: 11.8px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.8pt;"><span class="quiz-e-pill">E3</span> Enquiry 03: Mary, Queen of Scots: Arrival, Plots, Walsingham &amp; Execution</span>
+            <span class="quiz-card-tt" style="font-size: 9.76pt;"><span class="quiz-e-pill">E3</span> Enquiry 03: Mary, Queen of Scots: Arrival, Plots, Walsingham &amp; Execution</span>
             <span class="quiz-card-loc">pp. 8–9</span>
           </div>
-          <ol class="quiz-ol" start="11" style="font-size: 11.7pt; line-height: 1.51;">
-            <li style="margin-bottom: 5.4px;">Why did many European Catholics consider Mary, Queen of Scots England’s rightful heir?</li><li style="margin-bottom: 5.4px;">Why did Elizabeth keep Mary Stuart captive for years rather than freeing or executing her?</li><li style="margin-bottom: 5.4px;">How did Parliament’s desired treatment of Mary differ sharply from Queen Elizabeth’s?</li><li style="margin-bottom: 5.4px;">How did Elizabeth solve the problem immediately after Mary arrived in 1568?</li><li style="margin-bottom: 0px;">Who carried European letters linking Spanish troops, Pope Pius V, and the Duke of Norfolk in 1571?</li>
+          <ol class="quiz-ol" start="11" style="font-size: 11.6pt; line-height: 1.5;">
+            <li style="margin-bottom: 5.3px;">Why did many European Catholics consider Mary, Queen of Scots England’s rightful heir?</li><li style="margin-bottom: 5.3px;">Why did Elizabeth keep Mary Stuart captive for years rather than freeing or executing her?</li><li style="margin-bottom: 5.3px;">How did Parliament’s desired treatment of Mary differ sharply from Queen Elizabeth’s?</li><li style="margin-bottom: 5.3px;">How did Elizabeth solve the problem immediately after Mary arrived in 1568?</li><li style="margin-bottom: 0px;">Who carried European letters linking Spanish troops, Pope Pius V, and the Duke of Norfolk in 1571?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 12px;">
+        <div class="quiz-card" style="padding: 11.8px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.8pt;"><span class="quiz-e-pill">E4</span> Enquiry 04: Conflict with Spain &amp; the Spanish Armada</span>
+            <span class="quiz-card-tt" style="font-size: 9.76pt;"><span class="quiz-e-pill">E4</span> Enquiry 04: Conflict with Spain &amp; the Spanish Armada</span>
             <span class="quiz-card-loc">pp. 10–11</span>
           </div>
-          <ol class="quiz-ol" start="16" style="font-size: 11.7pt; line-height: 1.51;">
-            <li style="margin-bottom: 5.4px;">Which August 1585 English treaty led King Philip II to regard England as openly at war with Spain?</li><li style="margin-bottom: 5.4px;">How did events between 1585 and 1587 turn long-running Anglo-Spanish friction into open invasion plans?</li><li style="margin-bottom: 5.4px;">Which long-running maritime actions angered King Philip II before 1585?</li><li style="margin-bottom: 5.4px;">Why did King Philip II resent Elizabeth’s religious policies inside England?</li><li style="margin-bottom: 0px;">What did Francis Drake destroy during his April 1587 raid on Cadiz ("singeing the King’s beard")?</li>
+          <ol class="quiz-ol" start="16" style="font-size: 11.6pt; line-height: 1.5;">
+            <li style="margin-bottom: 5.3px;">Which August 1585 English treaty led King Philip II to regard England as openly at war with Spain?</li><li style="margin-bottom: 5.3px;">How did events between 1585 and 1587 turn long-running Anglo-Spanish friction into open invasion plans?</li><li style="margin-bottom: 5.3px;">Which long-running maritime actions angered King Philip II before 1585?</li><li style="margin-bottom: 5.3px;">Why did King Philip II resent Elizabeth’s religious policies inside England?</li><li style="margin-bottom: 0px;">What did Francis Drake destroy during his April 1587 raid on Cadiz (“singeing the King’s beard”)?</li>
           </ol>
         </div>
+        
       </div>
     </div>
 

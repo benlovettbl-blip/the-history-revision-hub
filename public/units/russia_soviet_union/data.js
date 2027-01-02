@@ -2892,7 +2892,7 @@ window.unitData = {
             "tariff": "12 marks",
             "type": "12-mark",
             "marks": 12,
-            "question": "Explain why Tsar Nicholas II abdicated in February 1917. [12 marks]",
+            "question": "Explain why Tsar Nicholas II abdicated in March 1917 (during the February Revolution). [12 marks]",
             "stimulus": [
               "The mutiny in the Petrograd Garrison",
               "The Tsar’s absence from Petrograd"
@@ -13368,7 +13368,7 @@ window.unitData = {
             "tier": "schema",
             "question": "How did Bolshevik cultural policy combine creative energy with strict political boundaries during the 1920s?",
             "answer": "Experimental cinema and art spread propaganda, yet censors banned manuscripts attacking Soviet rule",
-            "explanation": "While Lenin and Lunacharsky backed avant-garde murals and village film trucks, Glavlit censorship from 1922 policed writers and deported critics."
+            "explanation": "During the 1920s, Bolshevik cultural policy used experimental cinema and art for propaganda while censors strictly banned manuscripts attacking Soviet rule."
           }
         ]
       },
@@ -16470,7 +16470,7 @@ window.unitData = {
         {
           "act": 4,
           "title": "The New Constitution of 1936: Paper Democracy",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[11.7]</span> Right as the Moscow Show Trials began in December 1936, Moscow unveiled the <strong>New Constitution of 1936</strong>—nicknamed the \"Stalin Constitution\". Bukharin’s drafting committees promised universal suffrage and secret ballots for a new two-chamber <strong>Supreme Soviet</strong>. Written clauses also guaranteed healthcare, pensions, free speech and religion.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[11.8]</span> In reality, the 1936 Constitution was careful showcase propaganda aimed at admiring Western anti-fascists. Article 126 explicitly protected the Communist Party as \"the leading core\" of all organisations, banning every rival political party. Elections offered voters only one Communist-approved candidate per seat, and citizens trying to claim written rights to free press or fair trials risked instant NKVD arrest.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[11.7]</span> Months after the Moscow Show Trials began in August 1936, Moscow unveiled the <strong>New Constitution of December 1936</strong>—nicknamed the \"Stalin Constitution\". Bukharin’s drafting committees promised universal suffrage and secret ballots for a new two-chamber <strong>Supreme Soviet</strong>. Written clauses also guaranteed healthcare, pensions, free speech and religion.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[11.8]</span> In reality, the 1936 Constitution was careful showcase propaganda aimed at admiring Western anti-fascists. Article 126 explicitly protected the Communist Party as \"the leading core\" of all organisations, banning every rival political party. Elections offered voters only one Communist-approved candidate per seat, and citizens trying to claim written rights to free press or fair trials risked instant NKVD arrest.</p>",
           "concept_widget": {
             "discussion_prompt": "Was the 1936 Constitution more useful for reassuring Western anti-fascists or controlling Soviet citizens?",
             "layout": "clash",
@@ -16499,9 +16499,9 @@ window.unitData = {
             "outcome": "Unveiled alongside the Show Trials, the text masked dictatorship behind democratic language.",
             "title": "Paper Promises vs Police-State Reality",
             "placement": "stage",
-            "prose_hash": "30889761e3a7"
+            "prose_hash": "92780dd69676"
           },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[11.7]</span> Right as the Moscow Show Trials began in December 1936, Moscow unveiled the <strong>New Constitution of 1936</strong>—nicknamed the \"Stalin Constitution\". Bukharin’s drafting committees promised universal suffrage and secret ballots for a new two-chamber <strong>Supreme Soviet</strong>. Written clauses also guaranteed healthcare, pensions, free speech and religion.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[11.8]</span> In reality, the 1936 Constitution was careful showcase propaganda aimed at admiring Western anti-fascists. Article 126 explicitly protected the Communist Party as \"the leading core\" of all organisations, banning every rival political party. Elections offered voters only one Communist-approved candidate per seat, and citizens trying to claim written rights to free press or fair trials risked instant NKVD arrest.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[11.7]</span> Months after the Moscow Show Trials began in August 1936, Moscow unveiled the <strong>New Constitution of December 1936</strong>—nicknamed the \"Stalin Constitution\". Bukharin’s drafting committees promised universal suffrage and secret ballots for a new two-chamber <strong>Supreme Soviet</strong>. Written clauses also guaranteed healthcare, pensions, free speech and religion.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[11.8]</span> In reality, the 1936 Constitution was careful showcase propaganda aimed at admiring Western anti-fascists. Article 126 explicitly protected the Communist Party as \"the leading core\" of all organisations, banning every rival political party. Elections offered voters only one Communist-approved candidate per seat, and citizens trying to claim written rights to free press or fair trials risked instant NKVD arrest.</p>",
           "theme_heading": "The New Constitution of 1936: Paper Democracy",
           "act_title": "The New Constitution of 1936: Paper Democracy"
         },
@@ -16675,7 +16675,7 @@ window.unitData = {
           ],
           "model_sentence": "Unveiled in December 1936, Stalin’s Constitution promised universal suffrage and secret ballots to the Supreme Soviet plus free speech to impress Western anti-fascists, yet Article 126 protected Communist monopoly while arrests continued.",
           "level_4": "Unveiled in December 1936, Stalin’s Constitution promised universal suffrage and secret ballots to the Supreme Soviet plus free speech to impress Western anti-fascists, yet Article 126 protected Communist monopoly while arrests continued.",
-          "prose_hash": "30889761e3"
+          "prose_hash": "92780dd696"
         },
         {
           "step": 5,
@@ -16765,7 +16765,7 @@ window.unitData = {
             "connective": "Showcase propaganda impressed Western anti-fascists while Article 126 protected Communist Party monopoly during Moscow Show Trials.",
             "question": "Why was the New Constitution of 1936 a misleading illusion of Soviet democracy?",
             "step": 4,
-            "prose_hash": "30889761e3"
+            "prose_hash": "92780dd696"
           },
           {
             "stage": 5,

@@ -67,7 +67,7 @@ const ERA_CONFIGS = [
       {
         name: 'John Kempe & Flemish Weavers',
         role: 'Invited Cloth Masters',
-        detail: 'Granted royal safe-conduct by Edward III in 1337, Low Countries weavers transformed England from a raw-wool exporter into Europe’s leading finished broadcloth producer.',
+        detail: 'Granted personal royal safe-conduct by Edward III in 1331 (followed by the 1337 statute), Low Countries weavers transformed England from a raw-wool exporter into Europe’s leading finished broadcloth producer.',
       },
       {
         name: 'Hanseatic Steelyard Merchants',
@@ -109,7 +109,7 @@ const ERA_CONFIGS = [
       {
         name: 'John Blanke',
         role: 'Royal Court Trumpeter',
-        detail: 'Salaried court musician depicted on the 1511 Westminster Tournament Roll who petitioned Henry VIII in 1507 to double his wages to 16d daily—proving free Tudor status.',
+        detail: 'Salaried court musician depicted on the 1511 Westminster Tournament Roll who petitioned Henry VIII in 1509–10 to double his wages to 16d daily—proving free Tudor status.',
       },
       {
         name: 'Sandwich & Canterbury ‘Strangers’',
@@ -152,16 +152,16 @@ const ERA_CONFIGS = [
     accentSoft: '#e0f2fe',
     accentTint: '#f0f9ff',
     secondary: '#0284c7',
-    heroImage: '/images/migrants_britain/l11_b1_pier_head_mersey_liverpool.jpg',
+    heroImage: '/images/migrants_britain/q09_irish_emigrants_liverpool_iln.jpg',
     heroCaption:
-      'Victorian Liverpool’s dockland warehouses and steamship quays—gateway for Irish famine families and global imperial shipping (Public Domain).',
+      'Victorian Illustrated London News engraving of Irish emigrants crowding quayside steamships during the era of famine and global imperial migration (Public Domain).',
     synopsis:
       'Investigate how factories, railways, Irish famine, Tsarist pogroms, and British Empire shipping brought unprecedented migration to Victorian cities—spotlighting Black abolitionists, lascars and ayahs, Liverpool, and London’s Jewish East End.',
     figures: [
       {
         name: 'Olaudah Equiano & Ignatius Sancho',
         role: 'Black Abolitionist Writers',
-        detail: 'Leading Sons of Africa campaigners whose 1789 Narrative (Equiano) and published Westminster letters (Sancho) dismantled pro-slavery myths ahead of the 1807 Abolition Act.',
+        detail: 'Pioneering Black British writers whose published Westminster letters (Sancho, d. 1780) and 1789 Narrative & Sons of Africa campaigning (Equiano) dismantled pro-slavery myths ahead of the 1807 Abolition Act.',
       },
       {
         name: 'Mary Seacole',
@@ -279,8 +279,8 @@ const ERA_CONFIGS = [
       },
       {
         name: 'Frank Crichlow & Mangrove Nine',
-        role: 'All Saints Rd & 1970 Trial',
-        detail: 'Defended No. 8 All Saints Road against 12 empty police raids; Howe and Jones-LeCointe won Old Bailey riot acquittals and exposed police racial hatred.',
+        role: 'All Saints Rd & 1971 Trial',
+        detail: 'Defended No. 8 All Saints Road against 12 empty police raids; Howe and Jones-LeCointe won Old Bailey riot acquittals in Dec 1971 and exposed police racial hatred.',
       },
     ],
     milestones: [
@@ -291,7 +291,7 @@ const ERA_CONFIGS = [
       { date: 'MAY 1959', title: 'Murder of Kelso Cochrane & Mosley’s Defeat', desc: 'Antiguan carpenter Kelso Cochrane’s unsolved murder unites 1,200 mourners along Ladbroke Grove, while voters reject Oswald Mosley’s 1959 campaign.' },
       { date: 'JAN 1959 & 1966', title: 'Claudia Jones’s Carnival & Notting Hill Fayre', desc: 'Claudia Jones stages the televised St Pancras Caribbean Carnival (1959); Rhaune Laslett and Russell Henderson take street carnival onto W11 roads (1966).' },
       { date: '1968–AUG 1970', title: 'Frank Crichlow’s Mangrove & Protest March', desc: 'Repeated police raids on No. 8 All Saints Road spark the 9 August 1970 Action Committee march of 150 demonstrators to Notting Hill police stations.' },
-      { date: 'OCT–DEC 1970', title: 'The Mangrove Nine Old Bailey Trial', desc: 'Darcus Howe and Altheia Jones-LeCointe represent themselves across 55 days, winning acquittal on riot charges and judicial recognition of police racial hatred.' },
+      { date: 'OCT–DEC 1971', title: 'The Mangrove Nine Old Bailey Trial', desc: 'Darcus Howe and Altheia Jones-LeCointe represent themselves across 55 days, winning acquittal on riot charges and judicial recognition of police racial hatred.' },
     ],
   },
 ];

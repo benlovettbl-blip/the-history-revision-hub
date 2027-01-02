@@ -1287,7 +1287,7 @@ function renderWhitechapelExamPages(cfg, page2Num, page3Num, page4Num, booklet, 
   const cleanBProv = String(cfg.sourceB.provenance || '').replace(/\.+\s*$/, '');
   const srcBProv = cleanBProv ? `From the ${cleanBTitle} (${cleanBProv}).` : cleanBTitle;
   const boothMapNote = cfg.lessonId === 'lesson_5_1'
-    ? '<div style="font-family: Inter, sans-serif; font-size: 6.2pt; color: #000000; border-top: 0.7px dashed #000000; padding-top: 2px;"><strong>Key:</strong> Black = lowest class; Dark blue = chronic want.</div>'
+    ? '<div style="font-family: Inter, sans-serif; font-size: 6.2pt; color: #000000; border-top: 0.7px dashed #000000; padding-top: 2px;"><strong>Booth Original Colour Key (monochrome print):</strong> Darkest shading = Black (lowest class) &amp; Dark blue (chronic want); mid-grey = Light blue/purple (poor/mixed).</div>'
     : '';
 
   const featureList = [

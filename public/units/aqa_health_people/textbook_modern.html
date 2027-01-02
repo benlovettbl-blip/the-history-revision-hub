@@ -349,7 +349,8 @@
       margin-bottom: 6px;
     }
     .subpage-num {
-      width: 60px;
+      min-width: 76px;
+      width: auto;
       background: var(--acc);
       color: #ffffff;
       border-radius: 6px;
@@ -357,25 +358,29 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 3px 2px;
+      padding: 3px 8px;
       flex-shrink: 0;
     }
-    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.08em; opacity: 0.92; }
+    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.05em; opacity: 0.92; white-space: nowrap; }
     .subpage-num span { font-size: 16.5pt; font-weight: 900; line-height: 1.1; }
     .subpage-tt {
       flex: 1;
+      min-width: 0;
       border-bottom: 3px solid var(--acc);
       padding-bottom: 3px;
     }
     .subpage-kicker {
-      font-size: 7.1pt;
+      font-size: 6.7pt;
       font-weight: 800;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.05em;
       color: var(--acc-dark);
       text-transform: uppercase;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .subpage-tt h2 {
-      font-size: 13.8pt;
+      font-size: 12.8pt;
       font-weight: 900;
       color: var(--navy);
       line-height: 1.18;
@@ -565,7 +570,7 @@
       font-weight: 900;
       letter-spacing: 0.03em;
       color: var(--acc-dark);
-      text-transform: uppercase;
+      text-transform: none;
       line-height: 1.18;
     }
     .flow-lbl {
@@ -886,7 +891,9 @@
       justify-content: flex-start;
       gap: 9px;
     }
-    .quiz-grid.quiz-grid-2col {
+    .quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) .quiz-ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; row-gap: 5px; }
+.quiz-grid.quiz-grid-2col {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
@@ -949,7 +956,7 @@
     <div class="cover-body-wrap" style="flex: 1 1 0%; padding-bottom: 12px;">
       <div class="cover-top-bar">
         <span>HISTORYSTEP · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
-        <span>PURE NARRATIVE CLASSROOM TEXTBOOK · STAGE 1–5 EDITION</span>
+        <span>GCSE CLASSROOM TEXTBOOK</span>
       </div>
 
       
@@ -960,7 +967,7 @@
           <p class="cover-sub" style="margin-top:3px;">Penicillin, WWI/WWII Surgery, DNA &amp; Scanners, Liberal Reforms, Beveridge, 1948 NHS &amp; 7 AQA Factors</p>
         </div>
         <div class="cover-meta-pills" style="flex-direction:column; align-items:flex-end; margin-top:0;">
-          <span class="meta-chip">4 Canonical Enquiries</span>
+          <span class="meta-chip">4 Historical Enquiries</span>
           <span class="meta-chip">20 Recall Questions</span>
         </div>
       </div>
@@ -974,7 +981,7 @@
       <div class="cover-synopsis-card" style="">
         <div class="syn-head">
           <span class="syn-kicker">THE BIG STORY · c1900–Present</span>
-          <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
+          <span class="syn-tag">Curriculum Overview</span>
         </div>
         <p class="syn-body" style="font-size: 10.74pt;">Follow twentieth- and twenty-first-century medicine from Fleming’s 1928 penicillin mould, Florey and Chain, and US wartime mass production through WWI/WWII blood banks and plastic surgery, DNA, CT/MRI scanners, and keyhole robotics—culminating in Liberal Reforms, the 1942 Beveridge Report, Bevan’s 1948 NHS, and modern health campaigns.</p>
       </div>
@@ -982,8 +989,8 @@
       
       <div class="cover-dir-wrap">
         <div class="dir-banner">
-          <span>CANONICAL ENQUIRY TABLE OF CONTENTS</span>
-          <span class="dir-sub-note">Two-Page Spreads · Stage 1–5 Narrative Architecture</span>
+          <span>ENQUIRY TABLE OF CONTENTS</span>
+          <span class="dir-sub-note">Two-Page Spreads · 4 Historical Enquiries</span>
         </div>
         <table class="dir-table ">
           <thead>
@@ -1002,7 +1009,7 @@
               <div class="dir-title" style="font-size: 11.45pt;">Modern Pharmaceutical Breakthroughs: Fleming, Florey, Chain, Penicillin &amp; Antibiotic Resistance</div>
               <div class="dir-eq" style="font-size: 10.09pt;">How did chance, teamwork, and the Second World War turn penicillin into a global medical revolution?</div>
             </td>
-            <td class="dir-date" style="padding: 8.9px 10px; font-size: 8.58pt;">1928–1980</td>
+            <td class="dir-date" style="padding: 8.9px 10px; font-size: 8.58pt;">1928–Present</td>
             <td class="dir-pg" style="text-align: right; padding: 8.9px 10px; font-size: 9.38pt;">pp. 4–5</td>
           </tr>
 
@@ -1012,7 +1019,7 @@
               <div class="dir-title" style="font-size: 11.45pt;">Impact of War &amp; Technology: WWI/WWII Surgery (Gillies, McIndoe), X-Rays, DNA &amp; Keyhole Surgery</div>
               <div class="dir-eq" style="font-size: 10.09pt;">How did two world wars and modern technology transform diagnosis, surgery, and human survival?</div>
             </td>
-            <td class="dir-date" style="padding: 8.9px 10px; font-size: 8.58pt;">1914–1967</td>
+            <td class="dir-date" style="padding: 8.9px 10px; font-size: 8.58pt;">1914–Present</td>
             <td class="dir-pg" style="text-align: right; padding: 8.9px 10px; font-size: 9.38pt;">pp. 6–7</td>
           </tr>
 
@@ -1065,16 +1072,8 @@
         
       <div class="ref-fig-card" style="padding: 12px 10px;">
         <div class="ref-fig-top">
-          <span class="ref-fig-name">Sir Joseph Bazalgette</span>
-          <span class="ref-fig-role">Chief Engineer of London’s Mai</span>
-        </div>
-        <p class="ref-fig-desc" style="font-size: 10.6pt; line-height: 1.48;">Demonstrated how Victorian civil engineering and government funding could eliminate deadly waterborne epidemics.</p>
-      </div>
-
-      <div class="ref-fig-card" style="padding: 12px 10px;">
-        <div class="ref-fig-top">
           <span class="ref-fig-name">Sir Alexander Fleming, Howard Florey &amp; Ernst Chain</span>
-          <span class="ref-fig-role">Discoverer &amp; Oxford Developers</span>
+          <span class="ref-fig-role">Discoverer</span>
         </div>
         <p class="ref-fig-desc" style="font-size: 10.6pt; line-height: 1.48;">Launched the global antibiotic age—proving chance discovery required scientific teamwork, war urgency, and government funding.</p>
       </div>
@@ -1082,7 +1081,7 @@
       <div class="ref-fig-card" style="padding: 12px 10px;">
         <div class="ref-fig-top">
           <span class="ref-fig-name">Rosalind Franklin</span>
-          <span class="ref-fig-role">British Chemist &amp; X-Ray Crysta</span>
+          <span class="ref-fig-role">British Chemist</span>
         </div>
         <p class="ref-fig-desc" style="font-size: 10.6pt; line-height: 1.48;">Helped unlock modern genetics, paving the way for the Human Genome Project (2003), BRCA screening, and gene therapies.</p>
       </div>
@@ -1090,17 +1089,25 @@
       <div class="ref-fig-card" style="padding: 12px 10px;">
         <div class="ref-fig-top">
           <span class="ref-fig-name">Aneurin "Nye" Bevan</span>
-          <span class="ref-fig-role">Labour Minister of Health &amp; Fo</span>
+          <span class="ref-fig-role">Labour Minister of Health</span>
         </div>
         <p class="ref-fig-desc" style="font-size: 10.6pt; line-height: 1.48;">Turned Beveridge’s 1942 vision into Britain’s enduring universal healthcare institution free at the point of use.</p>
       </div>
 
       <div class="ref-fig-card" style="padding: 12px 10px;">
         <div class="ref-fig-top">
-          <span class="ref-fig-name">Dr John Snow</span>
-          <span class="ref-fig-role">Victorian Anaesthetist &amp; Fathe</span>
+          <span class="ref-fig-name">Sir William Beveridge (1879–1963)</span>
+          <span class="ref-fig-role">Architect of Welfare State</span>
         </div>
-        <p class="ref-fig-desc" style="font-size: 10.6pt; line-height: 1.48;">Proved cholera was waterborne through pioneering epidemiology, despite Parliament rejecting his evidence before Germ Theory.</p>
+        <p class="ref-fig-desc" style="font-size: 10.6pt; line-height: 1.48;">Author of the bestselling 1942 Beveridge Report identifying the Five Giants (Want, Disease, Ignorance, Squalor, Idleness) that inspired the 1948 NHS.</p>
+      </div>
+
+      <div class="ref-fig-card" style="padding: 12px 10px;">
+        <div class="ref-fig-top">
+          <span class="ref-fig-name">Harold Gillies &amp; Archibald McIndoe</span>
+          <span class="ref-fig-role">WWI &amp; WWII Plastic Surgeons</span>
+        </div>
+        <p class="ref-fig-desc" style="font-size: 10.6pt; line-height: 1.48;">Reconstructed severely burned and wounded soldiers and RAF airmen using tubed pedicle skin grafts at Sidcup (WWI) and East Grinstead’s Guinea Pig Club (WWII).</p>
       </div>
       </div>
 
@@ -1320,7 +1327,7 @@
           <div class="hdr-kt">BRITAIN: HEALTH &amp; THE PEOPLE · PART 4 (c1900–Present)</div>
           <h2 class="hdr-h2">Modern Pharmaceutical Breakthroughs: Fleming, Florey, Chain, Penicillin &amp; Antibiotic Resistance</h2>
         </div>
-        <div class="hdr-dt">1928–1980</div>
+        <div class="hdr-dt">1928–Present</div>
       </div>
 
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
@@ -1413,9 +1420,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">BRITAIN: HEALTH &amp; THE PEOPLE · PART 4 (c1900–Present)</div>
-          <h2 class="hdr-h2">Modern Pharmaceutical Breakthroughs: Fleming, Florey, Chain, Penicillin &amp; Antibiotic Resistance — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Modern Pharmaceutical Breakthroughs: Fleming, Florey, Chain, Penicillin &amp; Antibiotic Resistance — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1941–1980</div>
+        <div class="hdr-dt" style="background: var(--navy);">1932–Present</div>
       </div>
     </div>
 
@@ -1483,7 +1490,7 @@
           <div class="hdr-kt">BRITAIN: HEALTH &amp; THE PEOPLE · PART 4 (c1900–Present)</div>
           <h2 class="hdr-h2">Impact of War &amp; Technology: WWI/WWII Surgery (Gillies, McIndoe), X-Rays, DNA &amp; Keyhole Surgery</h2>
         </div>
-        <div class="hdr-dt">1914–1967</div>
+        <div class="hdr-dt">1914–Present</div>
       </div>
 
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
@@ -1576,9 +1583,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">BRITAIN: HEALTH &amp; THE PEOPLE · PART 4 (c1900–Present)</div>
-          <h2 class="hdr-h2">Impact of War &amp; Technology: WWI/WWII Surgery (Gillies, McIndoe), X-Rays, DNA &amp; Keyhole Surgery — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Impact of War &amp; Technology: WWI/WWII Surgery (Gillies, McIndoe), X-Rays, DNA &amp; Keyhole Surgery — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1953–1967</div>
+        <div class="hdr-dt" style="background: var(--navy);">1950–Present</div>
       </div>
     </div>
 
@@ -1739,9 +1746,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">BRITAIN: HEALTH &amp; THE PEOPLE · PART 4 (c1900–Present)</div>
-          <h2 class="hdr-h2">Welfare State Origins: Booth &amp; Rowntree, Liberal Social Reforms (1906–11) &amp; Beveridge Report — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Welfare State Origins: Booth &amp; Rowntree, Liberal Social Reforms (1906–11) &amp; Beveridge Report — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1911–1942</div>
+        <div class="hdr-dt" style="background: var(--navy);">1911–1945</div>
       </div>
     </div>
 
@@ -1902,9 +1909,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">BRITAIN: HEALTH &amp; THE PEOPLE · PART 4 (c1900–Present)</div>
-          <h2 class="hdr-h2">Creation of the NHS (1948), Modern Public Health Debates &amp; Weighing AQA’s 7 Factors — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Creation of the NHS (1948), Modern Public Health Debates &amp; Weighing AQA’s 7 Factors — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1970–1000</div>
+        <div class="hdr-dt" style="background: var(--navy);">1000–Present</div>
       </div>
     </div>
 
@@ -1970,7 +1977,7 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">BRITAIN: HEALTH &amp; THE PEOPLE · PART 4 (c1900–Present) · ACTIVE RECALL</div>
-          <h2>Master Knowledge Retrieval Quiz (Questions 1–20)</h2>
+          <h2>Master Knowledge Retrieval Quiz <span style="white-space:nowrap;">(Questions 1–20)</span></h2>
         </div>
         <div class="subpage-pill">Partner / Solo</div>
       </div>
@@ -1987,7 +1994,7 @@
             <span class="quiz-card-loc">pp. 4–5</span>
           </div>
           <ol class="quiz-ol" start="1" style="font-size: 10.9pt; line-height: 1.46;">
-            <li style="margin-bottom: 4.5px;">In what year did Alexander Fleming notice blue-green mould killing bacteria on an unwashed dish?</li><li style="margin-bottom: 4.5px;">What did Alexander Fleming name the mould juice that dissolved deadly bacteria on his dish?</li><li style="margin-bottom: 4.5px;">Why did Fleming’s 1929 penicillin paper sit ignored for ten years?</li><li style="margin-bottom: 4.5px;">Why did Alexander Fleming's 1928 mould discovery wait over a decade before saving human lives?</li><li style="margin-bottom: 0px;">Which two Oxford scientists led the team that purified penicillin from 1938?</li>
+            <li style="margin-bottom: 4.5px;">In what year did Alexander Fleming notice blue-green mould killing bacteria on an unwashed dish?</li><li style="margin-bottom: 4.5px;">What did Alexander Fleming name the mould juice that dissolved deadly bacteria on his dish?</li><li style="margin-bottom: 4.5px;">Why did Fleming’s 1929 penicillin paper sit ignored for ten years?</li><li style="margin-bottom: 4.5px;">Why did Alexander Fleming’s 1928 mould discovery wait over a decade before saving human lives?</li><li style="margin-bottom: 0px;">Which two Oxford scientists led the team that purified penicillin from 1938?</li>
           </ol>
         </div>
 
@@ -2020,6 +2027,7 @@
             <li style="margin-bottom: 4.5px;">Who was the Labour Minister of Health who steered the NHS into existence in 1948?</li><li style="margin-bottom: 4.5px;">Which doctors’ organisation initially voted nearly 90% against Aneurin Bevan’s NHS plan?</li><li style="margin-bottom: 4.5px;">On what exact date—and at which Manchester hospital—did the NHS officially launch?</li><li style="margin-bottom: 4.5px;">Which groups saw the biggest immediate health boost when the NHS opened in 1948?</li><li style="margin-bottom: 0px;">Roughly how many pairs of free spectacles did the NHS issue in its very first year?</li>
           </ol>
         </div>
+        
       </div>
     </div>
 

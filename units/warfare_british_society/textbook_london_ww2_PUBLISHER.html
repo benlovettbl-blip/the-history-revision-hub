@@ -349,7 +349,8 @@
       margin-bottom: 6px;
     }
     .subpage-num {
-      width: 60px;
+      min-width: 76px;
+      width: auto;
       background: var(--acc);
       color: #ffffff;
       border-radius: 6px;
@@ -357,25 +358,29 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 3px 2px;
+      padding: 3px 8px;
       flex-shrink: 0;
     }
-    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.08em; opacity: 0.92; }
+    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.05em; opacity: 0.92; white-space: nowrap; }
     .subpage-num span { font-size: 16.5pt; font-weight: 900; line-height: 1.1; }
     .subpage-tt {
       flex: 1;
+      min-width: 0;
       border-bottom: 3px solid var(--acc);
       padding-bottom: 3px;
     }
     .subpage-kicker {
-      font-size: 7.1pt;
+      font-size: 6.7pt;
       font-weight: 800;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.05em;
       color: var(--acc-dark);
       text-transform: uppercase;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .subpage-tt h2 {
-      font-size: 13.8pt;
+      font-size: 12.8pt;
       font-weight: 900;
       color: var(--navy);
       line-height: 1.18;
@@ -565,7 +570,7 @@
       font-weight: 900;
       letter-spacing: 0.03em;
       color: var(--acc-dark);
-      text-transform: uppercase;
+      text-transform: none;
       line-height: 1.18;
     }
     .flow-lbl {
@@ -727,8 +732,8 @@
       line-height: 1.52;
       color: var(--ink);
       margin-bottom: 5px;
-      text-align: justify;
-      hyphens: auto;
+      text-align: left;
+      hyphens: none;
     }
     .page-lesson-ks2 .block-prose .prose-p { text-align: left; hyphens: none; }
     .block-prose .prose-p:last-child { margin-bottom: 0; break-after: avoid; page-break-after: avoid; }
@@ -886,7 +891,9 @@
       justify-content: flex-start;
       gap: 9px;
     }
-    .quiz-grid.quiz-grid-2col {
+    .quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) .quiz-ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; row-gap: 5px; }
+.quiz-grid.quiz-grid-2col {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
@@ -933,7 +940,7 @@
       white-space: nowrap;
     }
     .quiz-ol {
-      padding-left: 19px;
+      padding-left: 26px;
       font-family: 'Lora', Georgia, serif;
       font-size: 10.2pt;
       line-height: 1.46;
@@ -949,7 +956,7 @@
     <div class="cover-body-wrap" style="flex: 1 1 0%; padding-bottom: 12px;">
       <div class="cover-top-bar">
         <span>HISTORYSTEP · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
-        <span>PURE NARRATIVE CLASSROOM TEXTBOOK · STAGE 1–5 EDITION</span>
+        <span>GCSE CLASSROOM TEXTBOOK</span>
       </div>
 
       
@@ -960,7 +967,7 @@
           <p class="cover-sub" style="margin-top:3px;">East End Docks, Blitz Shelters, Bethnal Green, Deptford V2, Royals, Bunker &amp; Propaganda (1939–45)</p>
         </div>
         <div class="cover-meta-pills" style="flex-direction:column; align-items:flex-end; margin-top:0;">
-          <span class="meta-chip">6 Canonical Enquiries</span>
+          <span class="meta-chip">6 Historical Enquiries</span>
           <span class="meta-chip">30 Recall Questions</span>
         </div>
       </div>
@@ -974,7 +981,7 @@
       <div class="cover-synopsis-card" style="">
         <div class="syn-head">
           <span class="syn-kicker">THE BIG STORY · 1939–1945</span>
-          <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
+          <span class="syn-tag">Curriculum Overview</span>
         </div>
         <p class="syn-body" style="font-size: 9.75pt;">Step inside wartime London between 1939 and 1945: East End dock targets, Operation Pied Piper evacuation, Black Saturday and Deptford V2s, Tube shelters and Bethnal Green, royal and Whitehall defiance, Dig for Victory, and Section A archival sources.</p>
       </div>
@@ -982,8 +989,8 @@
       
       <div class="cover-dir-wrap">
         <div class="dir-banner">
-          <span>CANONICAL ENQUIRY TABLE OF CONTENTS</span>
-          <span class="dir-sub-note">Two-Page Spreads · Stage 1–5 Narrative Architecture</span>
+          <span>ENQUIRY TABLE OF CONTENTS</span>
+          <span class="dir-sub-note">Two-Page Spreads · 6 Historical Enquiries</span>
         </div>
         <table class="dir-table dir-table-dense">
           <thead>
@@ -1002,7 +1009,7 @@
               <div class="dir-title" style="font-size: 9.88pt;">Target London — Capital Role, Docks &amp; 1939 Preparations</div>
               <div class="dir-eq" style="font-size: 8.88pt;">Why was London a prime target in 1939, and how well did Britain prepare citizens?</div>
             </td>
-            <td class="dir-date" style="padding: 5.1px 10px; font-size: 7.95pt;">1939–1940</td>
+            <td class="dir-date" style="padding: 5.1px 10px; font-size: 7.95pt;">1939–1941</td>
             <td class="dir-pg" style="text-align: right; padding: 5.1px 10px; font-size: 8.75pt;">pp. 4–5</td>
           </tr>
 
@@ -1052,7 +1059,7 @@
               <div class="dir-title" style="font-size: 9.88pt;">Blitz Purpose, Propaganda, Censorship &amp; Section A Source Enquiries</div>
               <div class="dir-eq" style="font-size: 8.88pt;">What was the Blitz’s purpose, how did propaganda work, and how do sources reveal London?</div>
             </td>
-            <td class="dir-date" style="padding: 5.1px 10px; font-size: 7.95pt;">1940–1945</td>
+            <td class="dir-date" style="padding: 5.1px 10px; font-size: 7.95pt;">1939–1945</td>
             <td class="dir-pg" style="text-align: right; padding: 5.1px 10px; font-size: 8.75pt;">pp. 14–15</td>
           </tr>
           </tbody>
@@ -1310,7 +1317,7 @@
           <div class="hdr-kt">HISTORIC ENVIRONMENT · LONDON &amp; THE SECOND WORLD WAR (1939–45)</div>
           <h2 class="hdr-h2">Target London — Capital Role, Docks &amp; 1939 Preparations</h2>
         </div>
-        <div class="hdr-dt">1939–1940</div>
+        <div class="hdr-dt">1939–1941</div>
       </div>
 
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
@@ -1349,39 +1356,39 @@
       
       <div class="lesson-prologue">
         <span class="prologue-kicker">THE BIG PICTURE</span>
-        <p class="prologue-txt">As war returned to Europe in late summer 1939, millions of Britons waited for threat from above. Serving as the nation's beating heart, Britain's crowded capital faced a frantic race to brace its streets and homes for attack.</p>
+        <p class="prologue-txt">As war returned to Europe in late summer 1939, millions of Britons waited for threat from above. Serving as the nation’s beating heart, Britain’s crowded capital faced a frantic race to brace its streets and homes for attack.</p>
       </div>
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns" style="column-gap: 8.15mm; padding-top: 0.6px;">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title" style="font-size: 10.6pt;">National Government &amp; Target Significance</span>
+              <span class="block-title" style="font-size: 10.52pt;">National Government &amp; Target Significance</span>
               <span class="block-date">1939–1940</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 15.2pt; line-height: 1.83; margin-bottom: 16.4px;">On 3 September 1939, air-raid theorists warned bombers would always get through and destroy cities swiftly. Nowhere concentrated power like London. As the seat of <strong>national government</strong>, Westminster held Parliament, Whitehall war ministries, Buckingham Palace, and the Bank of England.</p>
-<p class="prose-p" style="font-size: 15.2pt; line-height: 1.83; margin-bottom: 0px;">Beyond politics, London held roughly 8.6 million residents—over one in five Britons. Its unmatched <strong>significance as a target</strong> meant knocking out railways, power plants, and communications could shatter British morale overnight.</p>
+              <p class="prose-p" style="font-size: 15pt; line-height: 1.78; margin-bottom: 15.4px;">On 3 September 1939, air-raid theorists warned bombers would always get through and destroy cities swiftly. Nowhere concentrated power like London. As the seat of <strong>national government</strong>, Westminster held Parliament, Whitehall war ministries, Buckingham Palace, and the Bank of England.</p>
+<p class="prose-p" style="font-size: 15pt; line-height: 1.78; margin-bottom: 0px;">Beyond politics, London held roughly 8.6 million residents—over one in five Britons. Its unmatched <strong>significance as a target</strong> meant knocking out the Admiralty, BBC Broadcasting House, rail termini, and power stations could shatter British morale overnight.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 15.2pt;"><strong>1.</strong> Why did London’s role in government make it a prime target?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 15pt;"><strong>1.</strong> Why did London’s role in government make it a prime target?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title" style="font-size: 10.6pt;">Port, Industrial Centre &amp; Accessibility for German Bombers</span>
+              <span class="block-title" style="font-size: 10.52pt;">Port, Industrial Centre &amp; Accessibility for German Bombers</span>
               <span class="block-date">1939–1940</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 15.2pt; line-height: 1.83; margin-bottom: 16.4px;">East of Tower Bridge stretched East End docks (Stepney, Poplar, and West Ham), mills, and war factories. Handling 40%+ (nearly half of UK seaborne imports), London’s <strong>importance as a port</strong> and industrial centre fed the nation’s economy.</p>
-<p class="prose-p" style="font-size: 15.2pt; line-height: 1.83; margin-bottom: 0px;">Geography gave heightened <strong>accessibility for German bombers</strong> after Germany conquered France and Belgium in June 1940, putting airfields 30 minutes across the Channel. At night, bright moonlight reflected cleanly off the unmistakable loops of the River Thames straight onto docks.</p>
+              <p class="prose-p" style="font-size: 15pt; line-height: 1.78; margin-bottom: 15.4px;">East of Tower Bridge stretched East End docks (Stepney, Poplar, and West Ham), mills, and war factories. Handling over forty per cent—nearly half—of Britain’s seaborne imports through the Royal and West India Docks, London’s <strong>importance as a port</strong> and industrial centre fed the nation’s economy.</p>
+<p class="prose-p" style="font-size: 15pt; line-height: 1.78; margin-bottom: 0px;">Geography gave heightened <strong>accessibility for German bombers</strong> after Germany conquered France and Belgium in June 1940, putting airfields 30 minutes across the Channel. At night, bright moonlight reflected cleanly off the unmistakable loops of the River Thames straight onto docks.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 15.2pt;"><strong>2.</strong> Why did East End industry heighten London’s exposure after June 1940?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 15pt;"><strong>2.</strong> Why did East End industry heighten London’s exposure after June 1940?</div>
           </div>
       </div>
     </div>
@@ -1403,9 +1410,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">HISTORIC ENVIRONMENT · LONDON &amp; THE SECOND WORLD WAR (1939–45)</div>
-          <h2 class="hdr-h2">Target London — Capital Role, Docks &amp; 1939 Preparations — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Target London — Capital Role, Docks &amp; 1939 Preparations — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1939–1940</div>
+        <div class="hdr-dt" style="background: var(--navy);">1939–1941</div>
       </div>
     </div>
 
@@ -1512,7 +1519,7 @@
       
       <div class="lesson-prologue">
         <span class="prologue-kicker">THE BIG PICTURE</span>
-        <p class="prologue-txt">After months of tense waiting, the calm over Britain's capital shattered in the late summer of 1940. Across five years of shifting raids, new dangers from the sky pushed city streets and fire crews to breaking point.</p>
+        <p class="prologue-txt">After months of tense waiting, the calm over Britain’s capital shattered in the late summer of 1940. Across five years of shifting raids, new dangers from the sky pushed city streets and fire crews to breaking point.</p>
       </div>
     </div>
 
@@ -1566,55 +1573,55 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">HISTORIC ENVIRONMENT · LONDON &amp; THE SECOND WORLD WAR (1939–45)</div>
-          <h2 class="hdr-h2">Nature of Attacks — Black Saturday, Incendiaries &amp; the Deptford V2 — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Nature of Attacks — Black Saturday, Incendiaries &amp; the Deptford V2 — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1944–1945</div>
+        <div class="hdr-dt" style="background: var(--navy);">1940–1945</div>
       </div>
     </div>
 
     <div class="prose-wrap">
       <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 15.9px;">
+          <div class="block-section spread-block" style="margin-bottom: 14.8px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title" style="font-size: 10.4pt;">The "Baby Blitz" &amp; Unmanned V1 Flying Bombs</span>
+              <span class="block-title" style="font-size: 10.25pt;">The "Baby Blitz" &amp; Unmanned V1 Flying Bombs</span>
               <span class="block-date">1944</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.8pt; line-height: 1.7; margin-bottom: 9.2px;">After 1940–41 Blitz raids eased in May 1941, Hitler hit back with the early 1944 "Little Blitz." One week after D-Day in June 1944, unmanned pilotless <strong>V1</strong> "Doodlebug" flying bombs unnerved Londoners far differently from 1940 bombers.</p>
-<p class="prose-p" style="font-size: 13.8pt; line-height: 1.7; margin-bottom: 0px;">Rattling across skies at 400 mph, a V1 buzzed steadily in flight, then cut out silently seconds before crashing below, killing over 6,000 Londoners. Eventually coastal radar proximity AA guns, barrage balloons, and fast RAF fighters tipping V1 wings shot down over 70%.</p>
+              <p class="prose-p" style="font-size: 13.5pt; line-height: 1.67; margin-bottom: 8.5px;">After 1940–41 Blitz raids eased in May 1941, Hitler hit back with the early 1944 "Little Blitz." One week after D-Day in June 1944, unmanned pilotless <strong>V1</strong> "Doodlebug" flying bombs unnerved Londoners far differently from 1940 bombers.</p>
+<p class="prose-p" style="font-size: 13.5pt; line-height: 1.67; margin-bottom: 0px;">Rattling across skies at 400 mph, a V1 buzzed steadily in flight, then cut out silently seconds before crashing below, killing over 6,000 Londoners. Eventually coastal radar proximity AA guns, barrage balloons, and fast RAF fighters tipping V1 wings shot down over 70%.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.8pt;"><strong>3.</strong> Why did 1944 V1 flying bombs unnerve Londoners differently from 1940–41 raids?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.5pt;"><strong>3.</strong> Why did 1944 V1 flying bombs unnerve Londoners differently from 1940–41 raids?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 15.9px;">
+          <div class="block-section spread-block" style="margin-bottom: 14.8px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title" style="font-size: 10.4pt;">Supersonic V2 Rockets &amp; the Deptford Attack</span>
+              <span class="block-title" style="font-size: 10.25pt;">Supersonic V2 Rockets &amp; the Deptford Attack</span>
               <span class="block-date">1944</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.8pt; line-height: 1.7; margin-bottom: 9.2px;">From 8 September 1944, <strong>V2 rockets</strong> plunged down vertically from space at 3,500 mph—faster than sound and fighter speed. No warning sirens sounded at all—impact happened silently before its boom arrived. Attacks ended only in March 1945 (Orpington), as Allied troops captured Dutch launch zones.</p>
-<p class="prose-p" style="font-size: 13.8pt; line-height: 1.7; margin-bottom: 0px;">London’s worst single strike was the <strong>V2 attack on Deptford (1944)</strong>. At 12:26pm on Saturday 25 November, a V2 hit Woolworths on New Cross Road, Deptford, killing 168 shoppers instantaneously and wounding 121 more.</p>
+              <p class="prose-p" style="font-size: 13.5pt; line-height: 1.67; margin-bottom: 8.5px;">From 8 September 1944, <strong>V2 rockets</strong> plunged down vertically from space at 3,500 mph—faster than sound and fighter speed. No warning sirens sounded at all—impact happened silently before its boom arrived. Attacks ended only in March 1945 (Orpington), as Allied troops captured Dutch launch zones.</p>
+<p class="prose-p" style="font-size: 13.5pt; line-height: 1.67; margin-bottom: 0px;">London’s worst single strike was the <strong>V2 attack on Deptford (1944)</strong>. At 12:26pm on Saturday 25 November, a V2 hit Woolworths on New Cross Road, Deptford, killing 168 shoppers instantaneously and wounding 121 more.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.8pt;"><strong>4.</strong> Why were V2 rockets—like the 1944 Deptford attack—impossible to stop?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.5pt;"><strong>4.</strong> Why were V2 rockets—like the 1944 Deptford attack—impossible to stop?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title" style="font-size: 10.4pt;">Scale of Attack &amp; Extent of Devastation Across London</span>
+              <span class="block-title" style="font-size: 10.25pt;">Scale of Attack &amp; Extent of Devastation Across London</span>
               <span class="block-date">1940–March 1945</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.8pt; line-height: 1.7; margin-bottom: 9.2px;">Across five years of raids from 1940 to 1945, the scale of attack and extent of devastation left over 30,000 Londoners dead and more than 50,000 injured. Bombs damaged over one million homes, demolishing around 116,000 beyond repair. Press censorship stopped German intelligence from correcting rocket aim and prevented panic by claiming that "gas mains burst."</p>
-<p class="prose-p" style="font-size: 13.8pt; line-height: 1.7; margin-bottom: 0px;">By May 1945, over a million ruined houses permanently transformed East London’s housing maps and docks for decades. City offices round St Paul’s burned flat, and Stepney and West Ham lost two-fifths of their homes.</p>
+              <p class="prose-p" style="font-size: 13.5pt; line-height: 1.67; margin-bottom: 8.5px;">Across five years of raids from 1940 to 1945, the scale of attack and extent of devastation left over 30,000 Londoners dead and more than 50,000 injured. Bombs damaged over one million homes, demolishing around 116,000 beyond repair. Press censorship stopped German intelligence from correcting rocket aim and prevented panic by claiming early <strong>V2 rocket</strong> strikes in September 1944 were "gas-main explosions."</p>
+<p class="prose-p" style="font-size: 13.5pt; line-height: 1.67; margin-bottom: 0px;">By May 1945, over a million ruined houses permanently transformed East London’s housing maps and docks for decades. City offices round St Paul’s burned flat, and Stepney and West Ham lost two-fifths of their homes.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.8pt;"><strong>5.</strong> What was the total scale of physical devastation inflicted on London by 1945?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.5pt;"><strong>5.</strong> What was the total scale of physical devastation inflicted on London by 1945?</div>
           </div>
       </div>
     </div>
@@ -1704,7 +1711,7 @@
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.1pt; line-height: 1.71; margin-bottom: 12.8px;">Before officials acted, Stepney locals organised the Fruit and Wool Exchange cellar—called <strong>‘Mickey’s shelter’</strong>. Up to 5,000 East Enders squeezed inside because they felt far safer under heavy concrete warehouse arches than crumbling brick street sheds.</p>
+              <p class="prose-p" style="font-size: 14.1pt; line-height: 1.71; margin-bottom: 12.8px;">Before officials acted, In 1940, Stepney and Spitalfields locals organised the Fruit and Wool Exchange cellar—called <strong>‘Mickey’s shelter’</strong>. Up to 5,000 East Enders squeezed inside because they felt far safer under heavy concrete warehouse arches than crumbling brick street sheds.</p>
 <p class="prose-p" style="font-size: 14.1pt; line-height: 1.71; margin-bottom: 0px;">A bombed-out local optician and his wife, Mickey and Doris Davies, raised donations to fund a medical clinic, canteen, and bunks. Their clean citizen leadership convinced Lord Horder’s committee and ministers to appoint marshals, toilets, bunks, and ticketing widely.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.1pt;"><strong>2.</strong> How did Mickey and Doris Davies transform ‘Mickey’s shelter’?</div>
@@ -1729,7 +1736,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">HISTORIC ENVIRONMENT · LONDON &amp; THE SECOND WORLD WAR (1939–45)</div>
-          <h2 class="hdr-h2">KT 5.3a: Blitz Shelters &amp; Disasters — The Tube, ‘Mickey’s Shelter’, South Hallsville &amp; Bethnal Green — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">KT 5.3a: Blitz Shelters &amp; Disasters — The Tube, ‘Mickey’s Shelter’, South Hallsville &amp; Bethnal Green — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1940–1945</div>
       </div>
@@ -1760,7 +1767,7 @@
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.2pt; line-height: 1.69; margin-bottom: 8.8px;">On 3 March 1943, a siren wailed as buses emptied crowds toward the unfinished <strong>Bethnal Green (1943)</strong> Tube shelter. Suddenly, a new anti-aircraft Z-rocket battery in Victoria Park boomed loudly. Crowds rushed onto wet narrow steps lit by one dim bulb with only a rope handrail.</p>
+              <p class="prose-p" style="font-size: 13.2pt; line-height: 1.69; margin-bottom: 8.8px;">On 3 March 1943, a siren wailed as buses emptied crowds towards the unfinished <strong>Bethnal Green (1943)</strong> Tube shelter. Suddenly, a new anti-aircraft Z-rocket battery in Victoria Park boomed loudly. Crowds rushed onto wet narrow steps lit by one dim bulb with only a rope handrail.</p>
 <p class="prose-p" style="font-size: 13.2pt; line-height: 1.69; margin-bottom: 0px;">When a woman holding a child tripped, 173 dead (including 62 children)—Britain’s worst single home-front civilian death toll—suffocated without one bomb falling. Heavy censorship backfired: East Enders and other citizens spread wilder angry rumours blaming locked gates or wardens rather than trusting censored papers.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.2pt;"><strong>4.</strong> How did the Bethnal Green (1943) crush happen, and why did it anger locals?</div>
@@ -1892,7 +1899,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">HISTORIC ENVIRONMENT · LONDON &amp; THE SECOND WORLD WAR (1939–45)</div>
-          <h2 class="hdr-h2">KT 5.3b: Everyday Survival — Work Disruption, Leisure &amp; Morale — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">KT 5.3b: Everyday Survival — Work Disruption, Leisure &amp; Morale — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1939–1945</div>
       </div>
@@ -1924,7 +1931,7 @@
             
             <div class="block-prose">
               <p class="prose-p" style="font-size: 13.2pt; line-height: 1.65; margin-bottom: 7.9px;">Between 1940 and 1944, Londoners crowded buzzing <strong>dancehalls</strong> for emotional escape at Hammersmith Palais and Café de Paris. Yet peril struck on 8 March 1941 when a bomb shattered Café de Paris, killing bandleader Ken Johnson and 34 guests.</p>
-<p class="prose-p" style="font-size: 13.2pt; line-height: 1.65; margin-bottom: 0px;">Pubs changed too: more young women earned independent war wages and visited pubs comfortably alongside regulars, bringing own jars during severe shortages of drinking glasses, beer, and spirits. In July 1944 while Wapping soldier Patsy Duggan was home on leave playing pub piano for mates, a V1 Doodlebug hit the street and wrecked his house.</p>
+<p class="prose-p" style="font-size: 13.2pt; line-height: 1.65; margin-bottom: 0px;">Pubs changed too: more young women earned independent war wages and visited pubs comfortably alongside regulars, bringing their own jars during severe shortages of drinking glasses, beer, and spirits. In July 1944 while Wapping soldier Patsy Duggan was home on leave playing pub piano for mates, a V1 Doodlebug hit the street and wrecked his house.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.2pt;"><strong>4.</strong> Why were London’s dancehalls and pubs popular—and risky—in 1940–44?</div>
           </div>
@@ -2001,7 +2008,7 @@
       
       <div class="lesson-prologue">
         <span class="prologue-kicker">THE BIG PICTURE</span>
-        <p class="prologue-txt">While local families dodged bombs across the capital, Britain's rulers faced a hard choice over whether to stay. Running a war under fire, and proving the Crown shared the risk, called for bold steps across every street.</p>
+        <p class="prologue-txt">While local families dodged bombs across the capital, Britain’s rulers faced a hard choice over whether to stay. Running a war under fire, and proving the Crown shared the risk, called for bold steps across every street.</p>
       </div>
     </div>
 
@@ -2055,7 +2062,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">HISTORIC ENVIRONMENT · LONDON &amp; THE SECOND WORLD WAR (1939–45)</div>
-          <h2 class="hdr-h2">London’s Response — The Royal Family, Cabinet War Rooms &amp; ‘Dig for Victory’ — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">London’s Response — The Royal Family, Cabinet War Rooms &amp; ‘Dig for Victory’ — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1939–1945</div>
       </div>
@@ -2072,7 +2079,7 @@
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.4pt; line-height: 1.66; margin-bottom: 8.3px;">Because German U-boats sank Atlantic supply ships threatening starvation unless Britons grew home vegetables, Whitehall created allotments as part of the <strong>‘Dig for Victory’</strong> campaign. Plots doubled from 700,000 toward two million by 1945.</p>
+              <p class="prose-p" style="font-size: 13.4pt; line-height: 1.66; margin-bottom: 8.3px;">Because German U-boats sank Atlantic supply ships threatening starvation unless Britons grew home vegetables, Whitehall created allotments as part of the <strong>‘Dig for Victory’</strong> campaign. Plots doubled from 700,000 towards two million by 1945.</p>
 <p class="prose-p" style="font-size: 13.4pt; line-height: 1.66; margin-bottom: 0px;">Nowhere showed wartime <strong>use of public spaces</strong> clearer than London. Hyde Park, Kensington Gardens, and the medieval dry <strong>Tower of London moat</strong> grew potatoes and carrots. In Bethnal Green, <strong>Victoria Park</strong> hosted vegetable plots alongside a noisy municipal council pig farm fed on kitchen waste.</p>
             </div>
             <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.4pt;"><strong>3.</strong> How did Victoria Park and the Tower moat serve ‘Dig for Victory’?</div>
@@ -2125,7 +2132,7 @@
           <div class="hdr-kt">HISTORIC ENVIRONMENT · LONDON &amp; THE SECOND WORLD WAR (1939–45)</div>
           <h2 class="hdr-h2">Blitz Purpose, Propaganda, Censorship &amp; Section A Source Enquiries</h2>
         </div>
-        <div class="hdr-dt">1940–1945</div>
+        <div class="hdr-dt">1939–1945</div>
       </div>
 
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
@@ -2164,7 +2171,7 @@
       
       <div class="lesson-prologue">
         <span class="prologue-kicker">THE BIG PICTURE</span>
-        <p class="prologue-txt">Throughout five years of raids on Britain's capital, words and pictures fought a second battle over public nerves. Sorting honest accounts from state slogans, and spotting quiet gaps, turns every wartime clue into a sharp historian's test.</p>
+        <p class="prologue-txt">Throughout five years of raids on Britain’s capital, words and pictures fought a second battle over public nerves. Sorting honest accounts from state slogans, and spotting quiet gaps, turns every wartime clue into a sharp historian’s test.</p>
       </div>
     </div>
 
@@ -2174,29 +2181,29 @@
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title" style="font-size: 10.21pt;">Historical Context: Nature &amp; Purpose of the Blitz</span>
+              <span class="block-title" style="font-size: 9.97pt;">Historical Context: Nature &amp; Purpose of the Blitz</span>
               <span class="block-date">1940–1945</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.2pt; line-height: 1.72; margin-bottom: 13.1px;">After the September 1940 Battle of Britain stalemate, Hitler replaced daylight RAF dogfights with city terror to force a British surrender. Hitler targeted London to wreck key docks and shatter civilian morale before invasion, turning the nature and purpose of the Blitz directly onto Operation Sealion—Germany’s cancelled sea landing.</p>
-<p class="prose-p" style="font-size: 14.2pt; line-height: 1.72; margin-bottom: 0px;">Switching off Kent gave battered RAF Kent airfields and Fighter Command vital recovery weeks to defeat invasion cleanly. Later in 1944–45, Hitler’s V1 and V2 strikes served merely as retaliation for Allied bombing and desperate attempts to disrupt D-Day morale late in war.</p>
+              <p class="prose-p" style="font-size: 13.6pt; line-height: 1.67; margin-bottom: 11.3px;">After the September 1940 Battle of Britain stalemate, Hitler replaced daylight RAF dogfights with city terror to force a British surrender. Hitler targeted London to wreck key docks and shatter civilian morale before invasion, turning the nature and purpose of the Blitz directly onto Operation Sealion—Germany’s cancelled sea landing.</p>
+<p class="prose-p" style="font-size: 13.6pt; line-height: 1.67; margin-bottom: 0px;">Switching off Kent gave battered RAF airfields and Fighter Command vital recovery weeks to defeat invasion cleanly. Later in 1944–45, Hitler’s V1 and V2 strikes served merely as retaliation for Allied bombing and desperate attempts to punish Britain and drain morale after D-Day (June and September 1944).</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.2pt;"><strong>1.</strong> What was the strategic purpose behind Germany’s Blitz on London (1940–45)?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.6pt;"><strong>1.</strong> What was the strategic purpose behind Germany’s Blitz on London (1940–45)?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title" style="font-size: 10.21pt;">Government Propaganda: Influencing Attitudes Positively</span>
+              <span class="block-title" style="font-size: 9.97pt;">Government Propaganda: Influencing Attitudes Positively</span>
               <span class="block-date">1939–1945</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.2pt; line-height: 1.72; margin-bottom: 13.1px;">Ministry of Information (MOI) uplift campaigns framed ordinary grit as patriotic duty through active slogans like "London Can Take It" and "Your Courage, Your Cheerfulness, Your Resolution". Photographer Fred Morley posed an assistant dressed in a milkman’s white coat stepping cheerfully over rubble.</p>
-<p class="prose-p" style="font-size: 14.2pt; line-height: 1.72; margin-bottom: 0px;">Roaring cinema <strong>newsreels</strong> celebrated firemen and St Paul’s surviving Blitz smoke. A 7 October 1940 Mass Observation report confirmed that once real Blitz raids hit, weary Londoners increasingly welcomed cheering upbeat propaganda reels for courage.</p>
+              <p class="prose-p" style="font-size: 13.6pt; line-height: 1.67; margin-bottom: 11.3px;">Ministry of Information (MOI) uplift campaigns framed ordinary grit as patriotic duty through Humphrey Jennings’s film <em>London Can Take It!</em> (October 1940) and posters like "Your Courage, Your Cheerfulness, Your Resolution"—though that early poster drew resentment for its bossy tone. Photographer Fred Morley posed an assistant dressed in a milkman’s white coat stepping cheerfully over rubble.</p>
+<p class="prose-p" style="font-size: 13.6pt; line-height: 1.67; margin-bottom: 0px;">Roaring cinema <strong>newsreels</strong> celebrated firemen and St Paul’s surviving Blitz smoke. A 7 October 1940 Mass Observation report confirmed that once real Blitz raids hit, weary Londoners increasingly welcomed cheering upbeat propaganda reels for courage.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.2pt;"><strong>2.</strong> How did government propaganda actively shape public attitudes about the Blitz?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.6pt;"><strong>2.</strong> How did government propaganda actively shape public attitudes about the Blitz?</div>
           </div>
       </div>
     </div>
@@ -2218,7 +2225,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">HISTORIC ENVIRONMENT · LONDON &amp; THE SECOND WORLD WAR (1939–45)</div>
-          <h2 class="hdr-h2">Blitz Purpose, Propaganda, Censorship &amp; Section A Source Enquiries — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Blitz Purpose, Propaganda, Censorship &amp; Section A Source Enquiries — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1939–1945</div>
       </div>
@@ -2227,46 +2234,46 @@
     <div class="prose-wrap">
       <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 13.4px;">
+          <div class="block-section spread-block" style="margin-bottom: 12.6px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title" style="font-size: 10.08pt;">Wartime Censorship: Hiding Bad News &amp; Protecting Secrets</span>
+              <span class="block-title" style="font-size: 9.98pt;">Wartime Censorship: Hiding Bad News &amp; Protecting Secrets</span>
               <span class="block-date">1939–1945</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.15pt; line-height: 1.64; margin-bottom: 7.8px;">Alongside Blitz propaganda ran quiet <strong>censorship</strong>. Through confidential "D-Notice" requests and voluntary self-censorship, editors withheld real tolls inside <strong>South Hallsville School (1940)</strong> and 173 crushed victims at <strong>Bethnal Green (1943)</strong>.</p>
-<p class="prose-p" style="font-size: 13.15pt; line-height: 1.64; margin-bottom: 0px;">In 1944–45, censors hid V2 target streets to prevent German intelligence calibrating rocket range onto central Whitehall using British press reports. Yet suppressing disaster counts backfired locally: citizens stopped trusting vague papers and spread angrier rumours inside shops and tubes.</p>
+              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.62; margin-bottom: 7.4px;">Alongside Blitz propaganda ran quiet <strong>censorship</strong>. Through confidential "D-Notice" requests and voluntary self-censorship, editors withheld real tolls inside <strong>South Hallsville School (1940)</strong> and 173 crushed victims at <strong>Bethnal Green (1943)</strong>.</p>
+<p class="prose-p" style="font-size: 12.95pt; line-height: 1.62; margin-bottom: 0px;">In 1944–45, Ministry of Information censors hid V2 target streets—blaming "gas mains"— to prevent German intelligence calibrating rocket range onto central Whitehall using British press reports. Yet suppressing disaster counts backfired locally: citizens stopped trusting vague papers and spread angrier rumours inside shops and tubes.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.15pt;"><strong>3.</strong> Why did ministers use press censorship alongside Blitz propaganda?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.95pt;"><strong>3.</strong> Why did ministers use press censorship alongside Blitz propaganda?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 13.4px;">
+          <div class="block-section spread-block" style="margin-bottom: 12.6px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title" style="font-size: 10.08pt;">Local Source Types vs National Source Types for London Enquiries</span>
+              <span class="block-title" style="font-size: 9.98pt;">Local Source Types vs National Source Types for London Enquiries</span>
               <span class="block-date">KT 5.2 Craft</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.15pt; line-height: 1.64; margin-bottom: 7.8px;">Investigating wartime London between 1939 and 1945 relies on cross-checking street records against national archives. Four <strong>local source types</strong> uncover street experiences: personal accounts, local photographs, local newspapers (like the <em>East London Advertiser</em>), and local council records. Notably, LCC Bomb Damage Maps were drawn systematically by professional borough surveyors purely to guide real repairs rather than spin public morale.</p>
-<p class="prose-p" style="font-size: 13.15pt; line-height: 1.64; margin-bottom: 0px;">Five <strong>national source types</strong> frame wider policy and morale: government records (Whitehall files), national newspapers, Mass Observation reports gathered secretly by civilian volunteer diarists, cinema newsreels, and post-war memoirs.</p>
+              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.62; margin-bottom: 7.4px;">Investigating wartime London between 1939 and 1945 relies on cross-checking street records against national archives. Four <strong>local source types</strong> uncover street experiences: personal accounts, local photographs, local newspapers (like the <em>East London Advertiser</em>), and local council records. Notably, LCC Bomb Damage Maps were drawn systematically by professional borough surveyors purely to guide real repairs rather than spin public morale.</p>
+<p class="prose-p" style="font-size: 12.95pt; line-height: 1.62; margin-bottom: 0px;">Five <strong>national source types</strong> frame wider policy and morale: government records (Whitehall files), national newspapers, Mass Observation reports gathered secretly by civilian volunteer diarists, cinema newsreels, and post-war memoirs.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.15pt;"><strong>4.</strong> Which specific local and national source types help investigate London in 1939–45?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.95pt;"><strong>4.</strong> Which specific local and national source types help investigate London in 1939–45?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title" style="font-size: 10.08pt;">Mastering Section A Exam Technique: Q1, Q2(a) &amp; Q2(b)</span>
+              <span class="block-title" style="font-size: 9.98pt;">Mastering Section A Exam Technique: Q1, Q2(a) &amp; Q2(b)</span>
               <span class="block-date">16-Mark Mastery</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.15pt; line-height: 1.64; margin-bottom: 7.8px;">To investigate wartime London thoroughly, historians test each source’s <strong>utility</strong> and build careful <strong>follow-ups</strong>. Weighing what a record states alongside Blitz context and its origin, audience, and purpose exposes its strengths and limits. Even staged Ministry of Information photographs still prove official morale aims.</p>
-<p class="prose-p" style="font-size: 13.15pt; line-height: 1.64; margin-bottom: 0px;">When a clue raises doubts, historians choose one detail, ask a focused question, and consult 1940s archives such as bomb-damage maps, Whitehall files, or Mass Observation diaries. Together, those battered London records close eight centuries of British warfare—showing how modern Total War bound every civilian street into the front line.</p>
+              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.62; margin-bottom: 7.4px;">To investigate wartime London thoroughly, historians test each source’s <strong>utility</strong> and build careful <strong>follow-ups</strong>. Weighing what a record states alongside Blitz context and its origin, audience, and purpose exposes its strengths and limits. Even staged Ministry of Information photographs still prove official morale aims.</p>
+<p class="prose-p" style="font-size: 12.95pt; line-height: 1.62; margin-bottom: 0px;">When a clue raises doubts, historians choose one detail, ask a focused question, and consult 1940s archives such as bomb-damage maps, Whitehall files, or Mass Observation diaries. Together, those battered London records close eight centuries of British warfare—showing how modern Total War bound every civilian street into the front line.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.15pt;"><strong>5.</strong> How do historians test utility (Q2a) and build follow-ups (Q2b)?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.95pt;"><strong>5.</strong> How do historians test utility (Q2a) and build follow-ups (Q2b)?</div>
           </div>
       </div>
     </div>
@@ -2286,7 +2293,7 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">HISTORIC ENVIRONMENT · LONDON &amp; THE SECOND WORLD WAR (1939–45) · ACTIVE RECALL</div>
-          <h2>Master Knowledge Retrieval Quiz (Questions 1–30)</h2>
+          <h2>Master Knowledge Retrieval Quiz <span style="white-space:nowrap;">(Questions 1–30)</span></h2>
         </div>
         <div class="subpage-pill">Partner / Solo</div>
       </div>
@@ -2303,7 +2310,7 @@
             <span class="quiz-card-loc">pp. 4–5</span>
           </div>
           <ol class="quiz-ol" start="1" style="font-size: 9.45pt; line-height: 1.39;">
-            <li style="margin-bottom: 3.3px;">Why did Berlin view London’s status as seat of national government as crucial target bait?</li><li style="margin-bottom: 3.3px;">Why did London present both an irresistible strategic prize and an easy target by summer 1940?</li><li style="margin-bottom: 3.3px;">Which famous prediction made British officials fear instant terrifying civilian casualties in 1939?</li><li style="margin-bottom: 3.3px;">What key financial institution inside central London did officials secretly ship gold from toward Canada?</li><li style="margin-bottom: 0px;">Roughly what share of Britain’s vital overseas food, oil, and steel passed through London’s docks in 1939?</li>
+            <li style="margin-bottom: 3.3px;">Why did Berlin view London’s status as seat of national government as crucial target bait?</li><li style="margin-bottom: 3.3px;">Why did London present both an irresistible strategic prize and an easy target by summer 1940?</li><li style="margin-bottom: 3.3px;">Which famous prediction made British officials fear instant terrifying civilian casualties in 1939?</li><li style="margin-bottom: 3.3px;">What key financial institution inside central London did officials secretly ship gold from towards Canada?</li><li style="margin-bottom: 0px;">Roughly what share of Britain’s vital overseas food, oil, and steel passed through London’s docks in 1939?</li>
           </ol>
         </div>
 
@@ -2313,7 +2320,7 @@
             <span class="quiz-card-loc">pp. 6–7</span>
           </div>
           <ol class="quiz-ol" start="6" style="font-size: 9.45pt; line-height: 1.39;">
-            <li style="margin-bottom: 3.3px;">On what exact date did "Black Saturday" open the relentless 1940–41 London Blitz?</li><li style="margin-bottom: 3.3px;">Why did Stepney and Silvertown docks burn so fiercely on Black Saturday afternoon?</li><li style="margin-bottom: 3.3px;">How many consecutive nights did Luftwaffe bombers hit London straight after Black Saturday?</li><li style="margin-bottom: 3.3px;">Why did September and December 1940 air raids overwhelm London’s early fire brigades?</li><li style="margin-bottom: 0px;">Why did spraying normal fire hoses carelessly onto burning magnesium incendiary bombs backfire?</li>
+            <li style="margin-bottom: 3.3px;">On what exact date did “Black Saturday” open the relentless 1940–41 London Blitz?</li><li style="margin-bottom: 3.3px;">Why did Stepney and Silvertown docks burn so fiercely on Black Saturday afternoon?</li><li style="margin-bottom: 3.3px;">How many consecutive nights did Luftwaffe bombers hit London straight after Black Saturday?</li><li style="margin-bottom: 3.3px;">Why did September and December 1940 air raids overwhelm London’s early fire brigades?</li><li style="margin-bottom: 0px;">Why did spraying normal fire hoses carelessly onto burning magnesium incendiary bombs backfire?</li>
           </ol>
         </div>
 
@@ -2323,7 +2330,7 @@
             <span class="quiz-card-loc">pp. 8–9</span>
           </div>
           <ol class="quiz-ol" start="11" style="font-size: 9.45pt; line-height: 1.39;">
-            <li style="margin-bottom: 3.3px;">How did ordinary Londoners bypass Whitehall’s ban on sleeping in Underground stations in September 1940?</li><li style="margin-bottom: 3.3px;">How did Londoners force Whitehall to accept deep Tube shelters in autumn 1940?</li><li style="margin-bottom: 3.3px;">Approximately how many Londoners slept inside Underground stations at peak autumn 1940 raids?</li><li style="margin-bottom: 3.3px;">Where was "Mickey’s shelter" located in East London?</li><li style="margin-bottom: 0px;">How did grassroots East End shelters and press outrage transform official Blitz care?</li>
+            <li style="margin-bottom: 3.3px;">How did ordinary Londoners bypass Whitehall’s ban on sleeping in Underground stations in September 1940?</li><li style="margin-bottom: 3.3px;">How did Londoners force Whitehall to accept deep Tube shelters in autumn 1940?</li><li style="margin-bottom: 3.3px;">Approximately how many Londoners slept inside Underground stations at peak autumn 1940 raids?</li><li style="margin-bottom: 3.3px;">Where was “Mickey’s shelter” located in East London?</li><li style="margin-bottom: 0px;">How did grassroots East End shelters and press outrage transform official Blitz care?</li>
           </ol>
         </div>
 
@@ -2353,9 +2360,10 @@
             <span class="quiz-card-loc">pp. 14–15</span>
           </div>
           <ol class="quiz-ol" start="26" style="font-size: 9.45pt; line-height: 1.39;">
-            <li style="margin-bottom: 3.3px;">Why did Hitler’s September 1940 switch to bombing London undermine Germany’s own invasion plan?</li><li style="margin-bottom: 3.3px;">Why did Germany resume launching unmanned V1 and V2 "Vengeance Weapons" onto London in 1944–45?</li><li style="margin-bottom: 3.3px;">What was "Operation Sealion"?</li><li style="margin-bottom: 3.3px;">Which Whitehall ministry coordinated British posters, uplifting radio slots, and official photos during WWII?</li><li style="margin-bottom: 0px;">What famous October 1940 photograph exemplified MOI staging to cheer international newspapers?</li>
+            <li style="margin-bottom: 3.3px;">Why did Hitler’s September 1940 switch to bombing London undermine Germany’s own invasion plan?</li><li style="margin-bottom: 3.3px;">Why did Germany resume launching unmanned V1 and V2 “Vengeance Weapons” onto London in 1944–45?</li><li style="margin-bottom: 3.3px;">What was “Operation Sealion”?</li><li style="margin-bottom: 3.3px;">Which Whitehall ministry coordinated British posters, uplifting radio slots, and official photos during WWII?</li><li style="margin-bottom: 0px;">What famous October 1940 photograph exemplified MOI staging to cheer international newspapers?</li>
           </ol>
         </div>
+        
       </div>
     </div>
 

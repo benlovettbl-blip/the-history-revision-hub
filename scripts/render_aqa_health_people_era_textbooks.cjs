@@ -55,7 +55,11 @@ const ERA_CONFIGS = [
       { date: '1376', stage: 'Enquiry 2', title: 'John of Arderne Publishes English Practica', desc: 'Hundred Years’ War surgeon John of Arderne brewed painkilling ointment, achieved 50%+ fistula survival, and co-founded the Guild of Surgeons.' },
       { date: '1388', stage: 'Enquiry 3', title: 'Parliament Passes the Statute of Cambridge', desc: 'Following Edward III’s 1349 writ, Parliament fined urban river polluters—yet weak local taxes and miasma beliefs limited lasting enforcement.' },
     ],
-    figIdx: [0, 1, 2, 3, 4],
+    figIdx: [0, 1, 2],
+    extraFigures: [
+      { name: 'John of Arderne (1307–1392)', role: 'English Medieval Surgeon', detail: 'Hundred Years’ War surgeon who wrote the Practica, brewed pain-relieving ointment, achieved 50%+ fistula survival, and co-founded the Guild of Surgeons.' },
+      { name: 'Rhazes & Abulcasis', role: 'Islamic Medical Pioneers', detail: 'Baghdad clinician Rhazes distinguished smallpox from measles while Cordoba surgeon Abulcasis illustrated 200 surgical tools and introduced catgut stitches.' },
+    ],
   },
   {
     key: 'aqa_health_people_renaissance',
@@ -85,7 +89,7 @@ const ERA_CONFIGS = [
       { date: '1745–1785', stage: 'Enquiry 3', title: 'Company of Surgeons & John Hunter’s 1785 Operation', desc: 'Surgeons split from barbers in 1745; John Hunter saved a coachman’s leg through animal-experiment logic, collected 14,000 specimens, and mentored Jenner.' },
       { date: '1796–1853', stage: 'Enquiry 4', title: 'Edward Jenner’s Cowpox Vaccine & Compulsory Law', desc: 'Replacing Montagu’s risky live inoculation, Jenner vaccinated James Phipps (1796); despite Gillray’s satire, Parliament made infant vaccination compulsory in 1853.' },
     ],
-    figIdx: [5, 6, 7, 8, 9, 10],
+    figIdx: [3, 4, 5, 6, 7, 8],
   },
   {
     key: 'aqa_health_people_nineteenth',
@@ -115,7 +119,7 @@ const ERA_CONFIGS = [
       { date: '1875', stage: 'Enquiry 4', title: 'Compulsory 1875 Public Health Act Ends Laissez-Faire', desc: 'Armed with Germ Theory and 1867 urban working-class votes, Disraeli legally forced every council to supply clean water, sewers, and health officers.' },
       { date: '1876–1909', stage: 'Enquiry 2', title: 'Robert Koch’s Microbes & Paul Ehrlich’s Salvarsan 606', desc: 'Koch isolated anthrax, TB (1882), and cholera (1883) on agar plates; Ehrlich and Hata then crafted Salvarsan 606 (1909) to cure syphilis.' },
     ],
-    figIdx: [11, 12, 13, 14, 15],
+    figIdx: [9, 10, 12, 13, 15, 16],
   },
   {
     key: 'aqa_health_people_modern',
@@ -145,7 +149,11 @@ const ERA_CONFIGS = [
       { date: '1953–1971', stage: 'Enquiry 2', title: 'DNA Double Helix (1953), Heart Transplant & CT Scanner', desc: 'Rosalind Franklin’s X-rays unlocked Crick & Watson’s DNA model; Barnard’s 1967 heart transplant, Hounsfield’s 1971 CT scanner, and keyhole robotics followed.' },
       { date: '1968–Present', stage: 'Enquiry 4', title: 'Medicines Safety, MRSA, Smoking Ban & Modern Epidemics', desc: 'After thalidomide forced the 1968 Medicines Act, modern Britain faces £180bn+ NHS costs, MRSA resistance, 2007 smoking bans, sugar tax, and epidemics.' },
     ],
-    figIdx: [16, 17, 18, 19, 15],
+    figIdx: [17, 18, 19],
+    extraFigures: [
+      { name: 'Sir William Beveridge (1879–1963)', role: 'Architect of Welfare State', detail: 'Author of the bestselling 1942 Beveridge Report identifying the Five Giants (Want, Disease, Ignorance, Squalor, Idleness) that inspired the 1948 NHS.' },
+      { name: 'Harold Gillies & Archibald McIndoe', role: 'WWI & WWII Plastic Surgeons', detail: 'Reconstructed severely burned and wounded soldiers and RAF airmen using tubed pedicle skin grafts at Sidcup (WWI) and East Grinstead’s Guinea Pig Club (WWII).' },
+    ],
   },
 ];
 
@@ -154,11 +162,24 @@ function registerEraTextbooksInMemory(unitData) {
     const terms = ec.lessonIndices
       .flatMap((li) => unitData.lessons[li].vocab.slice(0, 2))
       .map((v) => ({ term: v.term, def: v.definition }));
-    const figures = ec.figIdx.slice(0, 6).map((fi) => {
-      const f = unitData.key_individuals[fi];
-      const shortRole = String(f.role || '').slice(0, 30).trim();
-      return { name: f.name, role: shortRole, detail: f.significance };
-    });
+    const conciseRole = (raw) => {
+      const r = String(raw || '').split(/&|,/)[0].trim();
+      if (r.length <= 28) return r;
+      const words = r.split(/\s+/);
+      let out = '';
+      for (const w of words) {
+        if ((out + ' ' + w).trim().length > 28) break;
+        out = (out + ' ' + w).trim();
+      }
+      return out || r.slice(0, 28).trim();
+    };
+    const figures = [
+      ...ec.figIdx.map((fi) => {
+        const f = unitData.key_individuals[fi];
+        return { name: f.name, role: conciseRole(f.role), detail: f.significance };
+      }),
+      ...(ec.extraFigures || []),
+    ].slice(0, 6);
 
     TEXTBOOK_UNIT_REGISTRY[ec.key] = {
       key: ec.key,

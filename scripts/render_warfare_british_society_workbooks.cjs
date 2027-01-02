@@ -113,7 +113,7 @@ const RAW_LESSON_VOCAB_10 = {
   15: ['Gulf 2003', 'Basra invasion', 'Shock and Awe', 'Precision bombs', 'Challenger 2', 'Iraq anti-war march', 'Saddam Hussein', 'IEDs & insurgency', 'Unmanned drones', 'Chilcot Inquiry'],
   16: ['East End docks', 'Pas-de-Calais', 'River Thames', 'Operation Pied Piper', 'Phoney War', 'Gas masks', 'Anderson shelter', 'Morrison shelter', 'ARP wardens', 'Blackout rules'],
   17: ['Black Saturday', '7 Sept 1940', 'High explosive', 'Parachute mine', 'Incendiary sticks', 'St Paul’s Cathedral', 'V1 Doodlebug', 'Deptford Woolworths', 'Supersonic V2', 'Scale of toll'],
-  18: ['Tube stations', 'Frank Pick', 'Tilbury Arches', 'Mickey’s Shelter', 'Lord Horder', 'Communist pickets', 'South Hallsville', '14 Oct 1940', 'Bethnal Green', '3 March 1943'],
+  18: ['Tube stations', 'Frank Pick', 'Tilbury Arches', 'Mickey’s Shelter', 'Lord Horder', 'Communist pickets', 'South Hallsville', '10 Sept 1940', 'Bethnal Green', '3 March 1943'],
   19: ['Blackout accidents', 'Duggan family', 'Business As Usual', 'Noël Coward', 'Dame Myra Hess', 'Windmill Theatre', 'Café de Paris', 'Hammersmith Palais', 'Lord’s cricket', 'Everyday humour'],
   20: ['Buckingham Palace', 'George VI & Elizabeth', 'Cabinet War Rooms', 'Church House', 'Map Room 24h', 'Dig for Victory', 'Tower of London moat', 'Victoria Park pigs', 'AFS fire-watchers', 'Thames tide crisis'],
   21: ['Operation Sealion', 'Ministry of Info', 'Milkman photo', 'Keep Calm poster', 'Cinema newsreels', 'Self-censorship', 'D-Notices', 'Local council maps', 'Mass Observation', 'Q2(b) Follow-Up'],
@@ -404,8 +404,8 @@ const ERA_METADATA = {
       q3: { stem: 'Explain one way in which fighting a pitched battle in c1250 was different from fighting at Agincourt in 1415. [4 marks]' },
       q4: {
         tariff: 'Question 4 • Explain Why (12 Marks)',
-        stem: 'Explain why English armies won decisive victories against larger forces at Falkirk (1298) and Agincourt (1415). [12 marks]',
-        stimulus: ['Welsh and English longbowmen', 'commander leadership and terrain'],
+        stem: 'Explain why the feudal levy and mounted knight declined in effectiveness between 1250 and 1500. [12 marks]',
+        stimulus: ['Welsh and English longbowmen', 'paid indentured armies and assize of arms'],
       },
     },
   },
@@ -466,14 +466,14 @@ const ERA_METADATA = {
       specColLabel: 'Key Topic 2 Early Modern Event (c1500–c1700)',
       titleRight: 'Cross-Period Similarity & Difference Practice [4 Marks Each]',
       chronologyItems: [
-        { letter: 'A', event: 'Militia Act assigns shire Lords Lieutenant to muster levies' },
-        { letter: 'B', event: 'Trained Bands organised cleanly as selective local defence' },
-        { letter: 'C', event: 'English Civil Wars reveal shire levy & aristocratic failures' },
-        { letter: 'D', event: 'Self-Denying Ordinance establishes 22,000-man New Model Army' },
-        { letter: 'E', event: 'Cromwell’s cavalry discipline secures Parliament victory at Naseby' },
-        { letter: 'F', event: 'Colchester siege starves Essex cloth-workers across 1648' },
-        { letter: 'G', event: 'Major-Generals impose moral taxes & spark standing army fear' },
-        { letter: 'H', event: 'Flintlocks & socket bayonets eliminate pikes; 1689 Bill of Rights' },
+        { letter: 'A', event: 'Self-Denying Ordinance establishes 22,000-man New Model Army' },
+        { letter: 'B', event: 'Flintlocks & socket bayonets eliminate pikes; parliamentary army limits' },
+        { letter: 'C', event: 'Militia Act assigns shire Lords Lieutenant to muster levies' },
+        { letter: 'D', event: 'Colchester siege starves Essex cloth-workers during Second Civil War' },
+        { letter: 'E', event: 'Trained Bands organised cleanly as selective local defence' },
+        { letter: 'F', event: 'Cromwell’s cavalry discipline secures Parliament victory at Naseby' },
+        { letter: 'G', event: 'English Civil Wars reveal shire levy & aristocratic failures' },
+        { letter: 'H', event: 'Major-Generals impose moral taxes & spark standing army fear' },
       ],
       causeConsequenceRows: [
         { cause: 'CAUSE 1: Self-Denying Ordinance & central Westminster taxation (1645)', prompt: 'Explain why discipline, merit promotion & reliability rose above shire levies...' },
@@ -555,14 +555,14 @@ const ERA_METADATA = {
       specColLabel: 'Key Topic 3 Industrial Event (c1700–c1900)',
       titleRight: 'Cross-Period Similarity & Difference Practice [4 Marks Each]',
       chronologyItems: [
-        { letter: 'A', event: 'Wellington & Blücher shatter Napoleon at Waterloo using Brown Bess' },
-        { letter: 'B', event: 'Conical Minié rifle bullets extend accurate infantry range past 900 yds' },
-        { letter: 'C', event: 'W.H. Russell telegraphs devastating Crimean supply reports to London' },
-        { letter: 'D', event: 'Highlanders’ Thin Red Line & Light Brigade blunder at Balaclava' },
-        { letter: 'E', event: 'Roger Fenton brings wet-plate glass photography onto Crimean battlefields' },
-        { letter: 'F', event: 'Snider-Enfield & Martini-Henry brass breech-loaders speed prone fire' },
-        { letter: 'G', event: 'Cardwell ends commission purchase & replaces 21-year life enlistment' },
-        { letter: 'H', event: 'Peacetime flogging banned & county regiments created under Childers' },
+        { letter: 'A', event: 'Cardwell ends officer commission purchase & cuts enlistment terms' },
+        { letter: 'B', event: 'Highlanders’ Thin Red Line & Light Brigade blunder at Balaclava' },
+        { letter: 'C', event: 'Wellington & Blücher shatter Napoleon at Waterloo using Brown Bess' },
+        { letter: 'D', event: 'All remaining wartime flogging banned & county regiments created under Childers' },
+        { letter: 'E', event: 'Roger Fenton photographs Crimean camps on wet-plate glass' },
+        { letter: 'F', event: 'Conical Minié rifle bullets extend accurate infantry range past 900 yds' },
+        { letter: 'G', event: 'Martini-Henry brass-cartridge breech-loader adopted by British infantry' },
+        { letter: 'H', event: 'Hiram Maxim demonstrates the first fully automatic recoil machine gun' },
       ],
       causeConsequenceRows: [
         { cause: 'CAUSE 1: Russell’s Crimean Times reports & Light Brigade scandal', prompt: 'Explain how public anger pressured Cardwell to reform purchase & recruits...' },
@@ -644,14 +644,14 @@ const ERA_METADATA = {
       specColLabel: 'Key Topic 4 Modern Event (c1900–present)',
       titleRight: 'Cross-Period Similarity & Difference Practice [4 Marks Each]',
       chronologyItems: [
-        { letter: 'A', event: 'DORA gives Britain sweeping control over pubs, docks & censorship' },
-        { letter: 'B', event: 'Military Service Act introduces mandatory WWI male conscription' },
-        { letter: 'C', event: 'Day One of the Somme inflicts 57,470 casualties before tanks debut' },
-        { letter: 'D', event: 'Chain Home radar shields RAF fighters during 1940 Battle of Britain' },
-        { letter: 'E', event: 'Britain drafts unmarried women & introduces calmer CO tribunals' },
-        { letter: 'F', event: 'Peacetime National Service ends permanently in favour of pros' },
-        { letter: 'G', event: 'CND Aldermaston marches protest British H-bomb & Trident deterrence' },
-        { letter: 'H', event: 'Over 1 million march in London; GPS strikes topple Iraq swiftly' },
+        { letter: 'A', event: 'Britain drafts unmarried women & introduces civilian CO tribunals' },
+        { letter: 'B', event: 'Over 1 million march in London; GPS strikes topple Iraq swiftly' },
+        { letter: 'C', event: 'DORA gives Britain sweeping control over pubs, docks & censorship' },
+        { letter: 'D', event: 'Peacetime National Service ends permanently in favour of pros' },
+        { letter: 'E', event: 'Day One of the Somme inflicts 57,470 casualties before tanks debut' },
+        { letter: 'F', event: 'CND Aldermaston marches protest British H-bomb & Trident deterrence' },
+        { letter: 'G', event: 'Military Service Act introduces mandatory WWI male conscription' },
+        { letter: 'H', event: 'Chain Home radar shields RAF fighters during Battle of Britain' },
       ],
       causeConsequenceRows: [
         { cause: 'CAUSE 1: Mass WWI volunteer deaths at Loos & industrial attrition (1915–16)', prompt: 'Explain why voluntary Pals recruitment gave way to total conscription & women workers...' },
@@ -690,7 +690,7 @@ const ERA_METADATA = {
     anchorDates: [
       { date: '1 Sept 1939', event: 'Operation Pied Piper evacuates ~600,000 London children by rail' },
       { date: '7 Sept 1940', event: 'Black Saturday: 348 Luftwaffe bombers ignite East End docks' },
-      { date: '14 Oct 1940', event: 'South Hallsville School hit kills 400–600 waiting for buses' },
+      { date: '10 Sept 1940', event: 'South Hallsville School hit kills 400–600 waiting for buses' },
       { date: '29 Dec 1940', event: 'Second Great Fire of London: water mains fail; fire-watchers save St Paul’s' },
       { date: '3 March 1943', event: 'Bethnal Green Tube crush kills 173 shelterers after Z-rocket roar' },
       { date: '25 Nov 1944', event: 'Supersonic V2 rocket hits Woolworths Deptford killing 168 shoppers' },
@@ -763,7 +763,7 @@ function buildLessonConfig(lesson, globalIdx, idxInKt, ktNum) {
       vocabBank: getShuffledVocab10(globalIdx),
       sourceA: {
         id: q2aSrcA.id,
-        title: q2aSrcA.title || 'Source A',
+        title: `Source A: ${stripTags(q2aSrcA.title || 'Primary Source').replace(/^Source\s+[A-Z]:\s*/i, '')}`,
         provenance: q2aSrcA.citation || q2aSrcA.provenance || '',
         caption: q2aSrcA.caption || '',
         image: q2aSrcA.image || q2aSrcA.src || null,
@@ -771,7 +771,7 @@ function buildLessonConfig(lesson, globalIdx, idxInKt, ktNum) {
       },
       sourceB: {
         id: q2aSrcB.id,
-        title: q2aSrcB.title || 'Source B',
+        title: `Source B: ${stripTags(q2aSrcB.title || 'Primary Source').replace(/^Source\s+[A-Z]:\s*/i, '')}`,
         provenance: q2aSrcB.citation || q2aSrcB.provenance || '',
         image: q2aSrcB.image || q2aSrcB.src || null,
         text: stripTags(q2aSrcB.content || q2aSrcB.text || ''),
@@ -789,11 +789,16 @@ function buildLessonConfig(lesson, globalIdx, idxInKt, ktNum) {
         model: q1.model || '',
       },
       q2a: {
-        stem: `${cleanQuestionStem(q2a.question || '')} [8 marks]`,
+        stem: `${cleanQuestionStem(q2a.question || '')
+          .replace(/Study Sources [A-E] and [A-E]/gi, 'Study Sources A and B')
+          .replace(/are Sources [A-E] and [A-E]/gi, 'are Sources A and B')
+          .replace(/using Sources [A-E] and [A-E]/gi, 'using Sources A and B')} [8 marks]`,
         model: (q2a.model_tiers && q2a.model_tiers.tier_8m && q2a.model_tiers.tier_8m.text) || q2a.model || '',
       },
       q2b: {
-        stem: `${cleanQuestionStem(q2b.question || '')} [4 marks]`,
+        stem: `${cleanQuestionStem(q2b.question || '')
+          .replace(/Study Source [A-E]/gi, 'Study Source B')
+          .replace(/follow up Source [A-E]/gi, 'follow up Source B')} [4 marks]`,
         model: q2b.model || '',
       },
       followUpC: {
@@ -801,7 +806,14 @@ function buildLessonConfig(lesson, globalIdx, idxInKt, ktNum) {
         subtitle: stripTags(q2aSrcB.title || 'Source B').replace(/^Source\s+[A-Z]:\s*/i, ''),
         date: q2aSrcB.provenance || '1939–45 Archive',
         extract: stripTags(q2aSrcB.content || q2aSrcB.text || ''),
-        stem: cleanQuestionStem(q2b.question || '').replace(/^2\(b\)\.?\s*Study Source [A-D]\.\s*/i, '').replace(/\s*Complete all four parts.*$/i, ''),
+        stem:
+          lesson.id === 'lesson_18'
+            ? 'Study Source B. How could you follow up Source B to find out more about the sudden impact and civilian casualties of V2 rocket strikes on London in 1944–45?'
+            : cleanQuestionStem(q2b.question || '')
+                .replace(/^2\(b\)\.?\s*/i, '')
+                .replace(/Study Source [A-E]\.?\s*/gi, 'Study Source B. ')
+                .replace(/follow up Source [A-E]/gi, 'follow up Source B')
+                .replace(/\s*Complete all four parts.*$/i, ''),
         followupTable: q2b.followup_rows || {},
       },
       followUpD: extra.followUpD,
@@ -928,7 +940,7 @@ function renderFrontCover(booklet, imgMap) {
       <div style="background: #ffffff; border: 1.2px solid #cbd5e1; border-top: 2.8px solid #0f766e; border-radius: 3px; padding: 5px 7px;">
         <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2px;">
           <span style="background: #0f172a; color: #5eead4; font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 900; padding: 1px 5px; border-radius: 2px;">Q4 &bull; 12 MARKS</span>
-          <span style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 800; color: #0f766e;">18 mins</span>
+          <span style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 800; color: #0f766e;">15 mins</span>
         </div>
         <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 9.5pt; font-weight: 900; color: #0f172a; margin-bottom: 2px;">Explain Why (Causation)</div>
         <div style="font-family: 'Inter', sans-serif; font-size: 7.9pt; line-height: 1.26; color: #1e293b;">Write 3 PEEL paragraphs explaining why change or continuity happened, adding own knowledge beyond stimulus.</div>

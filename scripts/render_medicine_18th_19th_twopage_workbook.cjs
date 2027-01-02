@@ -635,7 +635,7 @@ function buildBookletConfig() {
       para1:
         'In 1796, Edward Jenner proved cowpox prevented deadly smallpox—sparking fierce Georgian opposition lampooned in Gillray’s 1802 satire—while John Snow mapped Soho’s 1854 cholera outbreak back to the Broad Street pump.',
       para2:
-        'Louis Pasteur’s Germ Theory (1861) and Robert Koch’s bacteriology finally shattered miasma, empowering Florence Nightingale’s nursing reforms, Simpson’s chloroform, Lister’s antiseptics, and the compulsory 1875 Public Health Act.',
+        'Simpson’s chloroform (1847) and Nightingale’s hospital sanitation (1854–60) curbed pain and filth before Pasteur’s Germ Theory (1861) and Koch’s bacteriology (1876–83) shattered miasma—fuelling Lister’s antiseptics and supporting the compulsory 1875 Public Health Act.',
       discussionPrompt:
         'How did science, individual genius, and government compulsion combine to transform medicine between 1700 and 1900?',
     },

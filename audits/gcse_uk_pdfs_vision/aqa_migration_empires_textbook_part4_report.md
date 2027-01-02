@@ -1,0 +1,34 @@
+# UK GCSE Print Vision Proofread — AQA Migration, Empires & the People — Part 4 Master Textbook
+
+- **Slug:** `aqa_migration_empires_textbook_part4`
+- **Board / Option:** AQA GCSE 8145/2A/C
+- **Kind:** `textbook`
+- **Wave:** `aqa-tb`
+- **Pages Audited:** 12 pp.
+- **Totals:** **1 HIGH** · **11 MED** · **5 LOW** (17 total)
+- **Tokens:** In `16,711` · Out `2,386` · Thoughts `14,387`
+
+## Summary
+Clean visual layout across pages 1–8, but marred by a major Falklands factual error on page 8, several historical inaccuracies on pages 4–6, a US spelling on page 7, and leaked/duplicated [4.1]–[4.5] stage pills and STAGES 3–5 headers across pages 3–8. Overall clean print formatting with no safeguarding leaks, but contains a historical chronology slip on Churchill (p. 9), a Ugandan Asian statistic conflation (p. 11), internal production labels/bracketed code leaks (pp. 9–11), and >30% empty layout voids on the final two pages (pp. 11–12).
+
+## Findings (17)
+
+| Sev | Page | Category | Finding | Suggested Fix |
+| :--- | :--- | :--- | :--- | :--- |
+| **HIGH** | 8 | `historical_fact_error` | Section [4.4] states 'Argentine Exocet missiles sank HMS Sheffield and HMS Coventry inside San Carlos Water.' HMS Sheffield was hit by an Exocet in open sea south-east of the Falklands on 4 May (before the San Carlos landings), and HMS Coventry was sunk by conventional bombs north-west of Pebble Island on 25 May, not by Exocets or inside San Carlos Water. | Correct to accurately reflect the losses, e.g. 'Soon after, an Argentine Exocet missile struck HMS Sheffield at sea, and Argentine air raids sank warships including HMS Coventry and ships inside San Carlos Water.' |
+| **MED** | 3 | `house_style_or_typo` | Bracketed stage pill leaks ([4.1], [4.2], [4.3], [4.4], [4.5]) appear on all narrative subheadings and repeat identically across KT 4.1 (pp. 3–4), KT 4.2 (pp. 5–6), and KT 4.3 (pp. 7–8), so [4.1]–[4.5] each occur three times. | Remove the bracketed [4.1]–[4.5] stage pills from the pure-narrative textbook subheadings (or use unique KT-scoped numbering such as 4.1.1–4.1.5). |
+| **MED** | 4 | `house_style_or_typo` | Internal production scaffolding label 'CONTINUED · STAGES 3–5 • KT 4.1' appears in the top-left pill header (and recurs as 'STAGES 3–5' on pages 6 and 8). | Replace 'CONTINUED · STAGES 3–5' with a clean reader-facing label such as 'KT 4.1 • CONTINUED' across pages 4, 6, and 8. |
+| **MED** | 4 | `historical_fact_error` | Section [4.4] misquotes Harold Macmillan's 1960 speech as “Winds of Change”, contradicting both the historical title and page 2 map box 3 ('Wind of Change exits'). | Change “Winds of Change” to “Wind of Change”. |
+| **MED** | 5 | `historical_fact_error` | Section [4.1] states 'Exactly 492 passengers docked aboard HMT Empire Windrush at Tilbury'; in fact, 1,027 passengers were aboard in total (492 was the press figure for Jamaican migrants, not total passengers). | Revise to 'Around 492 Caribbean migrants (among over 1,000 passengers) docked aboard HMT Empire Windrush at Tilbury'. |
+| **MED** | 6 | `historical_fact_error` | Section [4.3] refers to 'the 1962, 1968, and 1971 Commonwealth Immigrants Acts', misnaming the Immigration Act 1971. | Revise to 'the 1962 and 1968 Commonwealth Immigrants Acts and the 1971 Immigration Act'. |
+| **MED** | 6 | `historical_fact_error` | Section [4.3] describes the 1963 Bristol Bus Boycott as a 'peaceful sixty-day' boycott; it actually lasted four months (30 April to 28 August 1963, roughly 120 days). | Change 'sixty-day' to 'four-month'. |
+| **MED** | 9 | `historical_fact_error` | Under [4.1], the text states 'Winston Churchill preferred keeping Britain outside France and Germany’s 1957 Common Market.' Churchill resigned as Prime Minister in April 1955, two years before the 1957 Treaty of Rome (Harold Macmillan was PM when Britain stayed out of the EEC and later formed EFTA). | Revise to 'Still, post-war British leaders such as Winston Churchill and Harold Macmillan preferred keeping Britain outside France and Germany’s 1957 Common Market.' |
+| **MED** | 11 | `historical_fact_error` | In KT 4.2 step 4, '28,000 rebuild Leicester' conflates the total number of Ugandan Asians admitted to Britain in 1972 (~27,000–28,000) with the smaller proportion (roughly 5,000–10,000 initially) who settled in Leicester. | Amend to '28,000 settle in Britain, thousands rebuild Leicester'. |
+| **MED** | 11 | `house_style_or_typo` | Internal production variant label leaked in the bottom-left footer: 'Part 4 Pure Narrative Synthesis'. | Replace with student-facing footer text such as 'Part 4 Thematic Synthesis (c1900–Present)'. |
+| **MED** | 11 | `layout_overflow` | Large unintended empty white void (~32% of page height) between the bottom of the KT 4.4 synthesis box and the Paper 2A Thematic Transfer Note at the foot of the page. | Increase vertical padding/spacing across the four KT synthesis cards or expand the Paper 2A Thematic Transfer Note with a concise factor-summary grid to balance the page. |
+| **MED** | 12 | `layout_overflow` | Large unintended empty white void (~36% of page height) below the KT 4.3 and KT 4.4 quiz cards above the page footer. | Increase vertical spacing between quiz items, add a self-assessment/score tracker box, or include a brief synoptic challenge box at the bottom to eliminate the void. |
+| **LOW** | 7 | `house_style_or_typo` | Section [4.2] uses the US spelling 'toward' ('pushed London firmly toward racial justice'). | Change 'toward' to UK English 'towards'. |
+| **LOW** | 8 | `historical_fact_error` | Section [4.3] states the Falkland Islands are 'known locally as Islas Malvinas'; the name Islas Malvinas is used in Argentina/Spanish, whereas local islanders call them the Falkland Islands. | Change 'known locally as Islas Malvinas' to 'known in Argentina as Islas Malvinas'. |
+| **LOW** | 9 | `house_style_or_typo` | Missing article and awkward phrasing in [4.1]: 'This began Britain’s membership of European Union forerunner, endorsed by 67% of British voters in the 1975 referendum.' | Change to 'This began Britain’s membership of the European Union’s forerunner, endorsed by 67% of British voters in the 1975 referendum.' |
+| **LOW** | 9 | `house_style_or_typo` | Bracketed internal section codes '[4.1]' and '[4.2]' appear in the printed subheadings. | Remove the square brackets (e.g. '4.1 From World War Poles to Joining the EEC (1973)') or strip the internal code prefixes for clean textbook headings. |
+| **LOW** | 10 | `house_style_or_typo` | Top-left header pill exposes internal production terminology 'CONTINUED · STAGES 3–5 • KT 4.4' (inconsistent with p. 9, which does not use 'Stages'), and subheadings retain bracketed codes '[4.3]', '[4.4]', and '[4.5]'. | Change the header pill to 'KT 4.4 • CONTINUED' and remove square brackets from the section headings. |

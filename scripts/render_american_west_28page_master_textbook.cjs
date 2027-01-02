@@ -94,7 +94,7 @@ const MILESTONE_SPINE = [
 const ENQUIRY_EDITORIAL = [
   { num: 1, ktCode: 'KT 1.1', ktGroup: 'KEY TOPIC 1 (c1835–c1862)', title: 'Indigenous Peoples of the Plains: Beliefs & Ways of Life', shortTitle: 'Indigenous Beliefs & Ways of Life', enquiryQuestion: 'How did buffalo hunting, social structures, and spiritual beliefs sustain Indigenous nations on the Plains?', versoSubtitle: 'Part I: Bands, Councils, Tipis, Travois & Total Buffalo Survival', rectoSubtitle: 'Part II: Sacred Land (Wakan Tanka), Pahá Sápa & Counting Coup', rectoAnchor: 'Flexible band governance, horse-powered buffalo hunting, and spiritual reverence for unploughed sacred land enabled Plains nations to thrive where fixed European farming failed.', densityClass: 'spread-density-medium' },
   { num: 2, ktCode: 'KT 1.2', ktGroup: 'KEY TOPIC 1 (c1835–c1862)', title: 'Migration & Early Settlement, 1836–1850', shortTitle: 'Migration & Early Settlement', enquiryQuestion: 'Why did pioneers risk the Oregon Trail, and why did Brigham Young’s Mormons succeed?', versoSubtitle: 'Part I: 1837 Depression, Manifest Destiny, Oregon Trail & Donner Party', rectoSubtitle: 'Part II: The 1849 California Gold Rush & Mormon Settlement at Salt Lake', rectoAnchor: 'While economic hardship, Manifest Destiny, and California gold drove mass migration, Brigham Young’s disciplined organisation and communal irrigation succeeded where the Donner Party perished.', densityClass: 'spread-density-medium' },
-  { num: 3, ktCode: 'KT 1.3', ktGroup: 'KEY TOPIC 1 (c1835–c1862)', title: 'Early Settlement Problems & Frontier Lawlessness', shortTitle: 'Farming Problems & Lawlessness', enquiryQuestion: 'Why was early Plains farming so hard, and why were mining camps so lawless?', versoSubtitle: 'Part I: Drought, Sod Houses, Lack of Timber, Fires & Grasshoppers', rectoSubtitle: 'Part II: Gold Camp Claim-Jumping, Scarce Marshals & Vigilance Committees', rectoAnchor: 'Harsh semi-arid ecology deterred pre-1862 Plains farmers, while remote California boomtowns overwhelmed tiny federal law forces and turned to rough vigilante lynch law.', densityClass: 'spread-density-medium' },
+  { num: 3, ktCode: 'KT 1.3', ktGroup: 'KEY TOPIC 1 (c1835–c1862)', title: 'Early Settlement Problems & Frontier Lawlessness', shortTitle: 'Farming Problems & Lawlessness', enquiryQuestion: 'Why was early Plains farming so hard, and why were mining camps so lawless?', versoSubtitle: 'Part I: Gold Rush Lawlessness, Claim-Jumping & Weak Federal Justice', rectoSubtitle: 'Part II: Plains Farming Obstacles, Drought, Sod Houses & Vigilance Committees', rectoAnchor: 'Harsh semi-arid ecology deterred pre-1862 Plains farmers, while remote California boomtowns overwhelmed tiny federal law forces and turned to rough vigilante lynch law.', densityClass: 'spread-density-medium' },
   { num: 4, ktCode: 'KT 1.4', ktGroup: 'KEY TOPIC 1 (c1835–c1862)', title: 'US Policy, the Permanent Indian Frontier & 1851 Treaties', shortTitle: 'US Policy & 1851 Treaties', enquiryQuestion: 'Why did mass migration break the Permanent Indian Frontier and destabilise the 1851 treaties?', versoSubtitle: 'Part I: Erosion of the 1834 Frontier & Ecological Trail Flashpoints', rectoSubtitle: 'Part II: Indian Appropriations Act & First Fort Laramie Treaty (1851)', rectoAnchor: 'Annexing Oregon and California turned Plains homelands into transit corridors; English-only treaty boundaries, Senate annuity cuts, and bounded reservations set the stage for war.', densityClass: 'spread-density-medium' },
   { num: 5, ktCode: 'KT 2.1', ktGroup: 'KEY TOPIC 2 (c1862–c1876)', title: 'Railroads, the 1862 Homestead Act & Farming Solutions', shortTitle: 'Railroads & Homesteading', enquiryQuestion: 'How far did the 1862 Acts, railroads, and new technology solve homesteaders’ problems?', versoSubtitle: 'Part I: Pacific Railroad Act, Promontory (1869) & 160-Acre Homesteads', rectoSubtitle: 'Part II: Timber Culture Act (1873), Wind Pumps, Sod-Busters & Barbed Wire', rectoAnchor: 'Federal land grants and transcontinental rail networks recruited global settlers and delivered factory wind pumps, steel ploughs, and barbed wire that unlocked prairie farming.', densityClass: 'spread-density-medium' },
   { num: 6, ktCode: 'KT 2.2', ktGroup: 'KEY TOPIC 2 (c1862–c1876)', title: 'Growth of Ranching, Cowboys & Cattle Barons', shortTitle: 'Ranching, Cowboys & Cattle Boom', enquiryQuestion: 'How did railroads, Abilene, and open-range ranching transform cowboys and the cattle industry?', versoSubtitle: 'Part I: Texas Longhorns, Goodnight-Loving (1866) & McCoy’s Abilene (1867)', rectoSubtitle: 'Part II: Iliff’s Open Range, Diverse Cowboys & Clashes with Homesteaders', rectoAnchor: 'Railroad stockyards and northern open-range grazing turned $4 Texas steers into a multi-million-dollar Beef Bonanza while pitting cattle barons against barbed-wire homesteaders.', densityClass: 'spread-density-medium' },
@@ -129,18 +129,37 @@ function generateInsideFrontCover(unitData) {
     'Development of the Plains, c1862–c1876',
     'Later Developments in the West, c1876–c1895',
   ];
+  const ktDescriptors = [
+    [
+      'Indigenous social & tribal structures, buffalo survival, tipi/travois life & sacred beliefs about land and war.',
+      'Factors encouraging migration (1837 depression, Manifest Destiny), Oregon Trail, Donner Party, Gold Rush & Mormons.',
+      'Early Plains farming problems (drought, sod, grasshoppers) alongside Gold Rush mining-camp lawlessness & vigilantes.',
+      'Erosion of the 1834 Permanent Indian Frontier, Indian Appropriations Act & First Fort Laramie Treaty (1851).',
+    ],
+    [
+      'Pacific Railroad Act (1862), Homestead Act (1862), Timber Culture Act (1873) & wind-pump/barbed-wire farming solutions.',
+      'Growth of the cattle industry (Goodnight-Loving, McCoy’s Abilene, Iliff’s open range), cowboys & homesteader clashes.',
+      'Law & order in rail towns and cow towns (Abilene, Dodge City), gun bans, Wild Bill Hickok, Pinkertons & Bass Reeves.',
+      'Plains Wars & changing Indigenous lives: Little Crow’s War (1862), Sand Creek (1864), Red Cloud’s War & 1868 Treaty.',
+    ],
+    [
+      'Dry farming, 1886–87 Great Die-Up ending the open range, 1879 Kansas Exodusters & 1893 Oklahoma Land Rush.',
+      'Later frontier law & order: Billy the Kid, Wyatt Earp & Tombstone’s OK Corral (1881), and the Johnson County War (1892).',
+      'Black Hills gold, Battle of the Little Bighorn (1876), winter subjugation, Ghost Dance & Wounded Knee Massacre (1890).',
+      'Extermination of the buffalo (1871–83), reservation rations, Carlisle School & the 1887 Dawes Allotment Act.',
+    ],
+  ];
   let html = '';
   for (let ktIdx = 0; ktIdx < 3; ktIdx++) {
     const ktNum = ktIdx + 1;
     const ktLessons = unitData.lessons.slice(ktIdx * 4, ktIdx * 4 + 4);
-    const secPoints = ((specData.sections[ktIdx] && specData.sections[ktIdx].topics) || []).flatMap((t) => t.points || []);
     const rowsHtml = ktLessons
       .map((l, idx) => {
         const globalIdx = ktIdx * 4 + idx;
         const ed = ENQUIRY_EDITORIAL[globalIdx];
         const startP = globalIdx * 2 + 4;
         const pages = 'Spread ' + (globalIdx + 1) + ' &bull; pp. ' + startP + '–' + (startP + 1);
-        const specPoint = secPoints[idx] || secPoints[secPoints.length - 1] || l.enquiry;
+        const specPoint = (ktDescriptors[ktIdx] && ktDescriptors[ktIdx][idx]) || l.enquiry;
         return `
         <div class="inside-spec-row">
           <div class="isr-header">

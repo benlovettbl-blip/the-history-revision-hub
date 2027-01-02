@@ -529,7 +529,7 @@ const medievalConfigs = [
     connectives:
       'To a large extent, it can be argued that... &bull; On the one hand, there was profound continuity because... &bull; For example, during the Great Plague of 1665... &bull; On the other hand, there were emerging challenges to tradition... &bull; In conclusion, the degree of progress was...',
     wordBank:
-      'Black Death (1348) &bull; Great Plague (1665) &bull; divine punishment &bull; flagellants &bull; miasma &bull; sweet pomanders &bull; Yersinia pestis &bull; Four Humours &bull; Thomas Sydenham &bull; Observationes Medicae &bull; species of disease',
+      'Black Death (1348) &bull; buboes &amp; bubonic plague &bull; divine punishment &bull; flagellants &bull; miasma &bull; sweet pomanders &bull; astrology (1345 conjunction) &bull; Four Humours &bull; fasting &amp; pilgrimages &bull; 1349 street-cleaning order &bull; Yersinia pestis',
     timelineMission:
       'Open the Consolidate Station in the app and branch out KT1.5 on Pages 2–3: map 1348 plague causes and symptoms (left) against flagellants, quarantine, and Edward III’s street-cleaning order (right).',
     fourMark: {

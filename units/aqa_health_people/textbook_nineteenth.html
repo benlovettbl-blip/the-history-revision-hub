@@ -349,7 +349,8 @@
       margin-bottom: 6px;
     }
     .subpage-num {
-      width: 60px;
+      min-width: 76px;
+      width: auto;
       background: var(--acc);
       color: #ffffff;
       border-radius: 6px;
@@ -357,25 +358,29 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 3px 2px;
+      padding: 3px 8px;
       flex-shrink: 0;
     }
-    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.08em; opacity: 0.92; }
+    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.05em; opacity: 0.92; white-space: nowrap; }
     .subpage-num span { font-size: 16.5pt; font-weight: 900; line-height: 1.1; }
     .subpage-tt {
       flex: 1;
+      min-width: 0;
       border-bottom: 3px solid var(--acc);
       padding-bottom: 3px;
     }
     .subpage-kicker {
-      font-size: 7.1pt;
+      font-size: 6.7pt;
       font-weight: 800;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.05em;
       color: var(--acc-dark);
       text-transform: uppercase;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .subpage-tt h2 {
-      font-size: 13.8pt;
+      font-size: 12.8pt;
       font-weight: 900;
       color: var(--navy);
       line-height: 1.18;
@@ -565,7 +570,7 @@
       font-weight: 900;
       letter-spacing: 0.03em;
       color: var(--acc-dark);
-      text-transform: uppercase;
+      text-transform: none;
       line-height: 1.18;
     }
     .flow-lbl {
@@ -886,7 +891,9 @@
       justify-content: flex-start;
       gap: 9px;
     }
-    .quiz-grid.quiz-grid-2col {
+    .quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.quiz-grid.quiz-grid-2col > .quiz-card:last-child:nth-child(odd) .quiz-ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; row-gap: 5px; }
+.quiz-grid.quiz-grid-2col {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
@@ -949,7 +956,7 @@
     <div class="cover-body-wrap" style="flex: 1 1 0%; padding-bottom: 12px;">
       <div class="cover-top-bar">
         <span>HISTORYSTEP · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
-        <span>PURE NARRATIVE CLASSROOM TEXTBOOK · STAGE 1–5 EDITION</span>
+        <span>GCSE CLASSROOM TEXTBOOK</span>
       </div>
 
       
@@ -960,7 +967,7 @@
           <p class="cover-sub" style="margin-top:3px;">Simpson, Lister, Aseptic Theatres, Pasteur, Koch, Ehrlich, John Snow, Bazalgette &amp; the 1875 Health Act</p>
         </div>
         <div class="cover-meta-pills" style="flex-direction:column; align-items:flex-end; margin-top:0;">
-          <span class="meta-chip">4 Canonical Enquiries</span>
+          <span class="meta-chip">4 Historical Enquiries</span>
           <span class="meta-chip">20 Recall Questions</span>
         </div>
       </div>
@@ -974,7 +981,7 @@
       <div class="cover-synopsis-card" style="">
         <div class="syn-head">
           <span class="syn-kicker">THE BIG STORY · c1800–c1900</span>
-          <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
+          <span class="syn-tag">Curriculum Overview</span>
         </div>
         <p class="syn-body" style="font-size: 11.18pt;">Examine the nineteenth century’s triple medical revolution: James Simpson’s chloroform, Joseph Lister’s carbolic acid, and sterile aseptic theatres conquering surgical pain and sepsis; Pasteur, Koch, and Ehrlich proving Germ Theory; and Chadwick, John Snow, Bazalgette, and Disraeli ending laissez-faire by 1875.</p>
       </div>
@@ -982,8 +989,8 @@
       
       <div class="cover-dir-wrap">
         <div class="dir-banner">
-          <span>CANONICAL ENQUIRY TABLE OF CONTENTS</span>
-          <span class="dir-sub-note">Two-Page Spreads · Stage 1–5 Narrative Architecture</span>
+          <span>ENQUIRY TABLE OF CONTENTS</span>
+          <span class="dir-sub-note">Two-Page Spreads · 4 Historical Enquiries</span>
         </div>
         <table class="dir-table ">
           <thead>
@@ -1065,16 +1072,24 @@
         
       <div class="ref-fig-card" style="padding: 12px 10px;">
         <div class="ref-fig-top">
-          <span class="ref-fig-name">Dr Elizabeth Garrett Anderson</span>
-          <span class="ref-fig-role">Britain’s First Qualified Fema</span>
+          <span class="ref-fig-name">Sir James Young Simpson</span>
+          <span class="ref-fig-role">Edinburgh Professor of</span>
         </div>
-        <p class="ref-fig-desc" style="font-size: 10.6pt; line-height: 1.48;">Shattered the gender barrier in British medicine, proving Victorian scientific progress still required social reform.</p>
+        <p class="ref-fig-desc" style="font-size: 10.6pt; line-height: 1.48;">Conquered surgical agony—though painless deeper cuts temporarily worsened sepsis during the 1850s–1860s Black Period.</p>
+      </div>
+
+      <div class="ref-fig-card" style="padding: 12px 10px;">
+        <div class="ref-fig-top">
+          <span class="ref-fig-name">Joseph Lister</span>
+          <span class="ref-fig-role">Glasgow Surgeon</span>
+        </div>
+        <p class="ref-fig-desc" style="font-size: 10.6pt; line-height: 1.48;">Solved surgical infection by applying laboratory microbiology to operating theatres.</p>
       </div>
 
       <div class="ref-fig-card" style="padding: 12px 10px;">
         <div class="ref-fig-top">
           <span class="ref-fig-name">Louis Pasteur</span>
-          <span class="ref-fig-role">French Chemist &amp; Author of Ger</span>
+          <span class="ref-fig-role">French Chemist</span>
         </div>
         <p class="ref-fig-desc" style="font-size: 10.6pt; line-height: 1.48;">Delivered the single greatest theoretical breakthrough in medical history, unlocking antiseptic surgery, vaccines, and modern public health.</p>
       </div>
@@ -1082,25 +1097,25 @@
       <div class="ref-fig-card" style="padding: 12px 10px;">
         <div class="ref-fig-top">
           <span class="ref-fig-name">Dr Robert Koch</span>
-          <span class="ref-fig-role">German Bacteriologist &amp; Pionee</span>
+          <span class="ref-fig-role">German Bacteriologist</span>
         </div>
         <p class="ref-fig-desc" style="font-size: 10.6pt; line-height: 1.48;">Turned Pasteur’s broad Germ Theory into precise human bacteriology capable of targeting individual killer diseases.</p>
       </div>
 
       <div class="ref-fig-card" style="padding: 12px 10px;">
         <div class="ref-fig-top">
-          <span class="ref-fig-name">Edwin Chadwick</span>
-          <span class="ref-fig-role">Victorian Civil Servant &amp; Auth</span>
+          <span class="ref-fig-name">Dr John Snow</span>
+          <span class="ref-fig-role">Victorian Anaesthetist</span>
         </div>
-        <p class="ref-fig-desc" style="font-size: 10.6pt; line-height: 1.48;">Put urban public health firmly onto Parliament’s agenda by framing clean towns as an economic investment.</p>
+        <p class="ref-fig-desc" style="font-size: 10.6pt; line-height: 1.48;">Proved cholera was waterborne through pioneering epidemiology, despite Parliament rejecting his evidence before Germ Theory.</p>
       </div>
 
       <div class="ref-fig-card" style="padding: 12px 10px;">
         <div class="ref-fig-top">
-          <span class="ref-fig-name">Dr John Snow</span>
-          <span class="ref-fig-role">Victorian Anaesthetist &amp; Fathe</span>
+          <span class="ref-fig-name">Sir Joseph Bazalgette</span>
+          <span class="ref-fig-role">Chief Engineer of London’s</span>
         </div>
-        <p class="ref-fig-desc" style="font-size: 10.6pt; line-height: 1.48;">Proved cholera was waterborne through pioneering epidemiology, despite Parliament rejecting his evidence before Germ Theory.</p>
+        <p class="ref-fig-desc" style="font-size: 10.6pt; line-height: 1.48;">Demonstrated how Victorian civil engineering and government funding could eliminate deadly waterborne epidemics.</p>
       </div>
       </div>
 
@@ -1413,7 +1428,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">BRITAIN: HEALTH &amp; THE PEOPLE · PART 3 (c1800–c1900)</div>
-          <h2 class="hdr-h2">Fighting Pain &amp; Infection: James Simpson (Chloroform), Joseph Lister &amp; Aseptic Surgery — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Fighting Pain &amp; Infection: James Simpson (Chloroform), Joseph Lister &amp; Aseptic Surgery — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1865–1900</div>
       </div>
@@ -1576,9 +1591,9 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">BRITAIN: HEALTH &amp; THE PEOPLE · PART 3 (c1800–c1900)</div>
-          <h2 class="hdr-h2">The Germ Theory Revolution: Louis Pasteur, Robert Koch, Paul Ehrlich &amp; Magic Bullets — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">The Germ Theory Revolution: Louis Pasteur, Robert Koch, Paul Ehrlich &amp; Magic Bullets — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1879–1910</div>
+        <div class="hdr-dt" style="background: var(--navy);">1861–1910</div>
       </div>
     </div>
 
@@ -1739,7 +1754,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">BRITAIN: HEALTH &amp; THE PEOPLE · PART 3 (c1800–c1900)</div>
-          <h2 class="hdr-h2">Industrial Towns, Cholera &amp; John Snow’s Broad Street Pump — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Industrial Towns, Cholera &amp; John Snow’s Broad Street Pump — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1842–1854</div>
       </div>
@@ -1902,7 +1917,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">BRITAIN: HEALTH &amp; THE PEOPLE · PART 3 (c1800–c1900)</div>
-          <h2 class="hdr-h2">Public Health Reform: The Great Stink, Joseph Bazalgette &amp; the 1875 Public Health Act — Continued (Stages 3–5)</h2>
+          <h2 class="hdr-h2">Public Health Reform: The Great Stink, Joseph Bazalgette &amp; the 1875 Public Health Act — <span style="white-space:nowrap;">Continued (Stages 3–5)</span></h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1861–1900</div>
       </div>
@@ -1970,7 +1985,7 @@
         </div>
         <div class="subpage-tt">
           <div class="subpage-kicker">BRITAIN: HEALTH &amp; THE PEOPLE · PART 3 (c1800–c1900) · ACTIVE RECALL</div>
-          <h2>Master Knowledge Retrieval Quiz (Questions 1–20)</h2>
+          <h2>Master Knowledge Retrieval Quiz <span style="white-space:nowrap;">(Questions 1–20)</span></h2>
         </div>
         <div class="subpage-pill">Partner / Solo</div>
       </div>
@@ -1987,7 +2002,7 @@
             <span class="quiz-card-loc">pp. 4–5</span>
           </div>
           <ol class="quiz-ol" start="1" style="font-size: 11.05pt; line-height: 1.47;">
-            <li style="margin-bottom: 4.7px;">What were the three major barriers that made surgery deadly in 1800?</li><li style="margin-bottom: 4.7px;">Which chemist noticed in 1799 that nitrous oxide ("laughing gas") numbed toothache?</li><li style="margin-bottom: 4.7px;">Which Scottish surgeon performed Britain’s first public operation using ether in December 1846?</li><li style="margin-bottom: 4.7px;">Why did early Victorian painkillers accidentally cause surgical death rates to rise during the 1850s?</li><li style="margin-bottom: 0px;">In what year did Edinburgh professor James Simpson discover chloroform?</li>
+            <li style="margin-bottom: 4.7px;">What were the three major barriers that made surgery deadly in 1800?</li><li style="margin-bottom: 4.7px;">Which chemist noticed in 1799 that nitrous oxide (“laughing gas”) numbed toothache?</li><li style="margin-bottom: 4.7px;">Which Scottish surgeon performed Britain’s first public operation using ether in December 1846?</li><li style="margin-bottom: 4.7px;">Why did early Victorian painkillers accidentally cause surgical death rates to rise during the 1850s?</li><li style="margin-bottom: 0px;">In what year did Edinburgh professor James Simpson discover chloroform?</li>
           </ol>
         </div>
 
@@ -1997,7 +2012,7 @@
             <span class="quiz-card-loc">pp. 6–7</span>
           </div>
           <ol class="quiz-ol" start="6" style="font-size: 11.05pt; line-height: 1.47;">
-            <li style="margin-bottom: 4.7px;">What mistaken pre-1861 theory claimed rotting matter magically created germs?</li><li style="margin-bottom: 4.7px;">What practical French industry first asked Louis Pasteur why liquids turned sour?</li><li style="margin-bottom: 4.7px;">What glassware did Louis Pasteur use in 1861 to prove airborne microbes caused decay?</li><li style="margin-bottom: 4.7px;">How did Robert Koch turn Louis Pasteur's general Germ Theory into precise disease diagnosis?</li><li style="margin-bottom: 0px;">Which war sparked intense patriotic rivalry between France’s Pasteur and Germany’s Koch?</li>
+            <li style="margin-bottom: 4.7px;">What mistaken pre-1861 theory claimed rotting matter magically created germs?</li><li style="margin-bottom: 4.7px;">What practical French industry first asked Louis Pasteur why liquids turned sour?</li><li style="margin-bottom: 4.7px;">What glassware did Louis Pasteur use in 1861 to prove airborne microbes caused decay?</li><li style="margin-bottom: 4.7px;">How did Robert Koch turn Louis Pasteur’s general Germ Theory into precise disease diagnosis?</li><li style="margin-bottom: 0px;">Which war sparked intense patriotic rivalry between France’s Pasteur and Germany’s Koch?</li>
           </ol>
         </div>
 
@@ -2020,6 +2035,7 @@
             <li style="margin-bottom: 4.7px;">Why did the River Thames smell unbearably foul during the scorching summer of 1858?</li><li style="margin-bottom: 4.7px;">What did MPs soak Westminster’s curtains in during the 1858 Great Stink?</li><li style="margin-bottom: 4.7px;">How did a scorching 1858 heatwave succeed where fifty thousand poor cholera deaths had failed?</li><li style="margin-bottom: 4.7px;">How much funding did Parliament rush through in eighteen days during the 1858 Great Stink?</li><li style="margin-bottom: 0px;">Who was the chief engineer who designed London’s vast brick sewer network (1858–1865)?</li>
           </ol>
         </div>
+        
       </div>
     </div>
 

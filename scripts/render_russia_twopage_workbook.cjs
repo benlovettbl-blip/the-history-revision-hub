@@ -941,7 +941,7 @@ function renderTimelineSpread(ktId, ktNum, footers, imgMap) {
           ${esc(atlasInfo.caption)}
         </div>
         <div style="text-align: center; background: #ffffff;">
-          <img src="${atlasUri}" alt="${esc(atlasInfo.caption)}" style="max-height: 54mm; max-width: 100%; width: auto; height: auto; object-fit: contain; filter: grayscale(100%) contrast(1.08); display: block; margin: 0 auto;" />
+          <img src="${atlasUri}" alt="${esc(atlasInfo.caption)}" style="max-height: 92mm; width: 100%; height: auto; object-fit: contain; filter: grayscale(100%) contrast(1.08); display: block; margin: 0 auto;" />
         </div>
       </div>`
       : '';
@@ -1674,9 +1674,8 @@ ${combinedBodyChunks.join('\n')}
       }
       const masterPdfBytes = await mergedDoc.save({ useObjectStreams: true });
       const masterPdfPath = path.join(ROOT, 'public', 'pdfs', 'russia_soviet_union_pupil_workbook_MASTER.pdf');
-      const masterLowerPath = path.join(ROOT, 'public', 'pdfs', 'russia_soviet_union_pupil_workbook_master.pdf');
       const canonicalPdf = path.join(ROOT, 'public', 'pdfs', 'russia_soviet_union_pupil_workbook.pdf');
-      for (const dest of [masterPdfPath, masterLowerPath, canonicalPdf]) {
+      for (const dest of [masterPdfPath, canonicalPdf]) {
         const tmp = dest + '.tmp';
         fs.writeFileSync(tmp, masterPdfBytes);
         try { fs.unlinkSync(dest); } catch {}
