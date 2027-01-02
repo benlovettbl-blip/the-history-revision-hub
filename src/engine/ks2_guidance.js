@@ -11,7 +11,7 @@
  */
 
 import { resolvePdfUrl } from './assets.js';
-import { canAccessUnitPdfs } from '../data/unit_resources_catalog.js';
+import { canAccessUnitPdfs } from '../data/staff_access.js';
 import { isVerifiedPdf } from '../verified_pdf_manifest.js';
 import { resolvePostcardsForUnit } from '../data/postcards_helper.js';
 import {

@@ -30,9 +30,12 @@ import {
   isSoloBlitzActive,
 } from './rapid_fire_blitz.js';
 import { selectNonOverlappingRetrieval } from './retrieval_selector.js';
-import { getUnitRelicCollection, isMuseumExcludedUnit } from '../data/unit_relics.js';
-import { getUnitCabinetProgress } from './museum_archive.js';
-import { getLessonTextbookLocator } from '../digital_textbook_reader.js';
+import {
+  getUnitRelicCollectionSync as getUnitRelicCollection,
+  isMuseumExcludedUnit,
+  getLessonTextbookLocatorSync as getLessonTextbookLocator,
+} from '../data/unit_runtime_loader.js';
+import { getUnitCabinetProgress } from './museum_state_lite.js';
 
 export const GCSE_RETRIEVAL_UNITS = [
   { id: 'cme_new', label: 'Middle East', title: 'Conflict in the Middle East, 1945–1995', bg: '#f0f9ff', border: '#bae6fd', text: '#0369a1' },

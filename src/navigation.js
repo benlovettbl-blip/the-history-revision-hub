@@ -19,11 +19,16 @@ import {
   renderReadingView,
   renderMarkingView,
 } from './views.js'; // Trigger HMR
-import { isStaffModeActive, getUnitCatalogEntry } from './data/unit_resources_catalog.js';
+import {
+  isStaffModeActive,
+  getUnitCatalogEntrySync as getUnitCatalogEntry,
+  getUnitRuntimeSliceSync,
+  ensureUnitRuntimeSlice,
+} from './data/unit_runtime_loader.js';
 import { hasVerifiedStaffSession } from './engine/staff_auth.js';
-import { MUSEUM_UNIT_EXHIBIT_IDS } from './data/museum_v2/spotlight_meta.js';
+import { MUSEUM_UNIT_EXHIBIT_IDS } from './data/museum_v2/unit_exhibit_ids.js';
 import { getStepIntoForUnit } from './data/step_into_catalog.js';
-import { isPeopleStudioV2Unit, isSolemnPeopleUnit } from './people_v2_data.js';
+import { isPeopleStudioV2Unit, isSolemnPeopleUnit } from './data/people_v2_units.js';
 import { isKs2PortalSession, hasOnlyKs2PinnedUnits } from './utils/ks2_mode.js';
 import { isKs1UnitId, isKs1PortalSession, hasOnlyKs1PinnedUnits } from './utils/ks1_mode.js';
 import {
@@ -3126,6 +3131,32 @@ async function loadUnit(unitId) {
     if (!state.db || !state.db[unitId] || state.db[unitId]._isIndexStub) {
       await ensureUnitLoaded(unitId);
     }
+    if (!getUnitRuntimeSliceSync(unitId)) {
+      await ensureUnitRuntimeSlice(unitId);
+    }
+    // Lazily hydrate unit-specific bespoke atlas hotkeys / floating map button on unit entry
+    if (unitId === 'cme_new' || unitId === 'gcse_middle_east_1945_1995') {
+      import('./cme_theater_map.js')
+        .then((m) => {
+          m.initCmeMapHotkeys?.();
+          m.renderFloatingCmeMapButton?.();
+        })
+        .catch(() => {});
+    } else if (unitId === 'first_british_empire') {
+      import('./fbe_empire_atlas.js')
+        .then((m) => m.initFbeEmpireAtlasHotkeys?.())
+        .catch(() => {});
+    } else if (unitId === 'american_west') {
+      import('./aw_frontier_atlas.js')
+        .then((m) => m.initAwFrontierAtlasHotkeys?.())
+        .catch(() => {});
+    } else if (unitId === 'crime_punishment') {
+      import('./cp_britain_whitechapel_atlas.js')
+        .then((m) => m.initCpBritainAtlasHotkeys?.())
+        .catch(() => {});
+    } else if (String(unitId || '').startsWith('ocr_')) {
+      import('./ocr_prescribed_sources_vault.js').catch(() => {});
+    }
 
     if (state.db && state.db[unitId]) {
       const unitPayload = state.db[unitId];
@@ -3931,7 +3962,12 @@ function updateSidebarForUnit(unitId, unitData = {}) {
     }
     navUnitInfographics.style.display = hasCatalogInfographics ? 'flex' : 'none';
     delete navUnitInfographics.dataset.action;
-    if (!hasCatalogInfographics && typeof window !== 'undefined' && !window.__INFOGRAPHICS_MANIFEST__ && typeof window.getInfographicsManifest === 'function') {
+    if (
+      !hasCatalogInfographics &&
+      typeof window !== 'undefined' &&
+      !(window.__INFOGRAPHICS_MANIFEST__ && Array.isArray(window.__INFOGRAPHICS_MANIFEST__[unitId])) &&
+      typeof window.getInfographicsManifest === 'function'
+    ) {
       window.getInfographicsManifest().then((m) => {
         const list = Array.isArray(m?.[unitId]) ? m[unitId].filter((it) => it && (it.image || it.interactiveUrl)) : [];
         if (list.length > 0 && state.selectedUnitId === unitId) {

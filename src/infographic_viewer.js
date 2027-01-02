@@ -13,13 +13,18 @@ import { getNormalizedExamQuestions, hasLessonExamPractice } from './engine/exam
 import { resolveBoardStructureGuide } from './engine/stage5_board_configs.js';
 import { notifyLessonProgressUpdated } from './engine/lesson_progress.js';
 
-let manifestCache = (typeof window !== 'undefined' && window.__INFOGRAPHICS_MANIFEST__) || null;
+let manifestCache = null;
+let fullManifestLoaded = false;
 let manifestLoadPromise = null;
 
-export function isInfographicsManifestLoaded() {
-  if (manifestCache) return true;
-  if (typeof window !== 'undefined' && window.__INFOGRAPHICS_MANIFEST__) {
-    manifestCache = window.__INFOGRAPHICS_MANIFEST__;
+export function isInfographicsManifestLoaded(unitId = '') {
+  if (fullManifestLoaded && manifestCache) return true;
+  if (
+    unitId &&
+    typeof window !== 'undefined' &&
+    window.__INFOGRAPHICS_MANIFEST__ &&
+    Array.isArray(window.__INFOGRAPHICS_MANIFEST__[unitId])
+  ) {
     return true;
   }
   return false;
@@ -1047,11 +1052,7 @@ function renderMobileStoryCarouselSlide() {
  * Fetch and cache the master infographics manifest.
  */
 export async function getInfographicsManifest() {
-  if (manifestCache) return manifestCache;
-  if (typeof window !== 'undefined' && window.__INFOGRAPHICS_MANIFEST__) {
-    manifestCache = window.__INFOGRAPHICS_MANIFEST__;
-    return manifestCache;
-  }
+  if (fullManifestLoaded && manifestCache) return manifestCache;
   if (manifestLoadPromise) return manifestLoadPromise;
 
   manifestLoadPromise = (async () => {
@@ -1060,6 +1061,7 @@ export async function getInfographicsManifest() {
         const prefetched = await window.__infographicsManifestPromise;
         if (prefetched) {
           manifestCache = prefetched;
+          fullManifestLoaded = true;
           window.__INFOGRAPHICS_MANIFEST__ = prefetched;
           window.dispatchEvent(new CustomEvent('hh-infographics-manifest-ready', { detail: prefetched }));
           return manifestCache;
@@ -1068,6 +1070,7 @@ export async function getInfographicsManifest() {
       const res = await fetch('/data/infographics_manifest.json');
       if (res.ok) {
         manifestCache = await res.json();
+        fullManifestLoaded = true;
         if (typeof window !== 'undefined') {
           window.__INFOGRAPHICS_MANIFEST__ = manifestCache;
           window.dispatchEvent(new CustomEvent('hh-infographics-manifest-ready', { detail: manifestCache }));
@@ -3872,10 +3875,5 @@ if (typeof window !== 'undefined') {
   window.getLessonInfographicsSync = getLessonInfographicsSync;
   window.getLessonInfographicCount = getLessonInfographicCount;
   window.getInfographicsManifest = getInfographicsManifest;
-
-  // Pre-load manifest eagerly in background so counts are synchronous
-  getInfographicsManifest().then((m) => {
-    window.__INFOGRAPHICS_MANIFEST__ = m;
-  });
 }
 

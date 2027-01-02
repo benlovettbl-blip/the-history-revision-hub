@@ -9,7 +9,7 @@
 import './research_labs_gallery.css';
 import { getAssetUrl } from './engine/assets.js';
 import { isUnitAllowedForSchool, isEscapeRoomsEnabledForSchool } from './engine/school_config.js';
-import { isStaffModeActive } from './data/unit_resources_catalog.js';
+import { isStaffModeActive } from './data/staff_access.js';
 import { isKs2PortalSession, hasOnlyKs2PinnedUnits } from './utils/ks2_mode.js';
 import { isKs1PortalSession, hasOnlyKs1PinnedUnits } from './utils/ks1_mode.js';
 import { ESCAPE_ROOMS_CATALOG } from './data/escape_rooms_catalog.js';

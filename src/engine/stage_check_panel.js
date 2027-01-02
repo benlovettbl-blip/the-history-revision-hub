@@ -11,7 +11,20 @@
  *   misconception alert (automatically suppressed when empty or generic boilerplate).
  */
 
-import { buildQuestionGroundedStarters } from './writing_workspace.js';
+let _writingWorkspaceStartersFn = null;
+let _writingWorkspacePromise = null;
+async function ensureGroundedStartersFn() {
+  if (_writingWorkspaceStartersFn) return _writingWorkspaceStartersFn;
+  if (!_writingWorkspacePromise) {
+    _writingWorkspacePromise = import('./writing_workspace.js')
+      .then((m) => {
+        _writingWorkspaceStartersFn = m.buildQuestionGroundedStarters || null;
+        return _writingWorkspaceStartersFn;
+      })
+      .catch(() => null);
+  }
+  return _writingWorkspacePromise;
+}
 
 const stageAnswersCache = {};
 const stageAnswersInflight = {};
@@ -128,7 +141,10 @@ function extractRealHints(entry) {
 }
 
 function extractStarters(questionText, hints, isKs2) {
-  const grounded = buildQuestionGroundedStarters(questionText, hints, isKs2);
+  const grounded =
+    typeof _writingWorkspaceStartersFn === 'function'
+      ? _writingWorkspaceStartersFn(questionText, hints, isKs2)
+      : {};
   const starters = [];
   const push = (s) => {
     const clean = String(s || '').trim();
@@ -213,9 +229,9 @@ function populateBarFromEntry(barEl, entry) {
   const hints = extractRealHints(entry);
   const starters = hints.length > 0 ? extractStarters(questionText, hints, isKs2) : [];
 
-  // Hide Hints trigger cleanly if this stage only had generic "Key point N" fallbacks
+  barEl.dataset.hasRealHints = hints.length > 0 ? '1' : '0';
   if (hintsBtn) {
-    hintsBtn.hidden = hints.length === 0;
+    hintsBtn.hidden = false;
   }
   if (barRow) {
     barRow.classList.toggle('has-hints-toggle', hints.length > 0);
@@ -248,7 +264,11 @@ function populateBarFromEntry(barEl, entry) {
         </div>
       `;
     } else {
-      hintsPanel.innerHTML = '';
+      hintsPanel.innerHTML = `
+        <div class="hh-sq-hints-wrap">
+          <p class="hh-sq-no-hints-note" style="margin:0;font-size:0.84rem;color:#475569;">No extra clue words for this stage — use the reading above or tap <strong>Answers</strong> to check your work.</p>
+        </div>
+      `;
     }
   }
 
@@ -342,19 +362,40 @@ export async function hydrateStageQuestionBars(container, { unitId = '', lessonI
 
   ensureStageQuestionsBoardStyles();
   const resolvedUnitId = unitId || bars[0].getAttribute('data-unit-id') || '';
-  const bank = await fetchUnitStageAnswers(resolvedUnitId);
+
+  let lessonBankHydrated = false;
+  let lessonBankHydratePromise = null;
+
+  const ensureLessonBarsPopulated = async () => {
+    if (lessonBankHydrated) return;
+    if (!lessonBankHydratePromise) {
+      lessonBankHydratePromise = Promise.all([
+        fetchUnitStageAnswers(resolvedUnitId),
+        ensureGroundedStartersFn(),
+      ])
+        .then(([bank]) => {
+          bars.forEach((bEl) => {
+            if (bEl.dataset.sqPopulated === '1') return;
+            bEl.dataset.sqPopulated = '1';
+            const sNum = Number(bEl.getAttribute('data-stage-num')) || 1;
+            const lId = bEl.getAttribute('data-lesson-id') || lessonId;
+            const lIdx = Number(bEl.getAttribute('data-lesson-index') ?? lessonIndex) || 0;
+            const pFp = bEl.getAttribute('data-prose-fp') || '';
+            const entry = resolveStageEntry(bank, { lessonId: lId, lessonIndex: lIdx, stageNum: sNum, proseFp: pFp });
+            populateBarFromEntry(bEl, entry);
+          });
+          lessonBankHydrated = true;
+        })
+        .catch(() => {
+          lessonBankHydratePromise = null;
+        });
+    }
+    await lessonBankHydratePromise;
+  };
 
   bars.forEach((barEl) => {
     if (barEl.dataset.sqWired === '1') return;
     barEl.dataset.sqWired = '1';
-
-    const stageNum = Number(barEl.getAttribute('data-stage-num')) || 1;
-    const lId = barEl.getAttribute('data-lesson-id') || lessonId;
-    const lIdx = Number(barEl.getAttribute('data-lesson-index') ?? lessonIndex) || 0;
-    const proseFp = barEl.getAttribute('data-prose-fp') || '';
-
-    const entry = resolveStageEntry(bank, { lessonId: lId, lessonIndex: lIdx, stageNum, proseFp });
-    populateBarFromEntry(barEl, entry);
 
     const barRow = barEl.querySelector('.hh-sq-bar-row');
     const hintsBtn = barEl.querySelector('[data-sq-toggle="hints"]');
@@ -362,19 +403,34 @@ export async function hydrateStageQuestionBars(container, { unitId = '', lessonI
     const hintsPanel = barEl.querySelector('.hh-sq-hints-panel');
     const answersPanel = barEl.querySelector('.hh-sq-answers-panel');
 
-    const toggleMode = (mode) => {
-      const showHints = mode === 'hints' && hintsPanel ? hintsPanel.hidden : false;
-      const showAnswers = mode === 'answers' && answersPanel ? answersPanel.hidden : false;
+    if (barRow) {
+      barRow.classList.add('has-hints-toggle');
+      barRow.setAttribute('title', 'Click anywhere on this bar to show or hide hints');
+    }
 
-      if (hintsPanel) hintsPanel.hidden = !showHints;
-      if (answersPanel) answersPanel.hidden = !showAnswers;
-      if (hintsBtn) {
-        hintsBtn.classList.toggle('is-open', showHints);
-        hintsBtn.setAttribute('aria-expanded', showHints ? 'true' : 'false');
-      }
-      if (answersBtn) {
-        answersBtn.classList.toggle('is-open', showAnswers);
-        answersBtn.setAttribute('aria-expanded', showAnswers ? 'true' : 'false');
+    let toggling = false;
+    const toggleMode = async (mode) => {
+      if (toggling) return;
+      toggling = true;
+      try {
+        await ensureLessonBarsPopulated();
+        if (mode === 'hints' && hintsBtn && hintsBtn.hidden) return;
+        if (mode === 'answers' && answersBtn && answersBtn.hidden) return;
+        const showHints = mode === 'hints' && hintsPanel ? hintsPanel.hidden : false;
+        const showAnswers = mode === 'answers' && answersPanel ? answersPanel.hidden : false;
+
+        if (hintsPanel) hintsPanel.hidden = !showHints;
+        if (answersPanel) answersPanel.hidden = !showAnswers;
+        if (hintsBtn) {
+          hintsBtn.classList.toggle('is-open', showHints);
+          hintsBtn.setAttribute('aria-expanded', showHints ? 'true' : 'false');
+        }
+        if (answersBtn) {
+          answersBtn.classList.toggle('is-open', showAnswers);
+          answersBtn.setAttribute('aria-expanded', showAnswers ? 'true' : 'false');
+        }
+      } finally {
+        toggling = false;
       }
     };
 

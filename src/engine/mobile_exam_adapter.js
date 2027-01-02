@@ -14,7 +14,7 @@ import {
 import { normalizeLessonExamPractice } from './exam_practice_adapter.js';
 import { buildBoardExaminerDrillOverride } from './examiner_cap_rules.js';
 import { formatMultiPartExamStemPlain } from './exam_stem_formatter.js';
-import { ensureAqaMockBank, ensureCieMockBank, ensureOcrMockBank } from './mock_exam_bank_data.js';
+import { ensureUnitMockBank, ensureAqaMockBank, ensureCieMockBank, ensureOcrMockBank } from './mock_exam_bank_data.js';
 
 const STORAGE_PINNED_UNITS = 'hh_pinned_units';
 
@@ -3375,13 +3375,7 @@ export async function buildUnitExamDirectory(rawUnitId, { forceRefresh = false }
   }
 
   const unitData = (await ensureUnitLoaded(unitId)) || {};
-  if (unitId.startsWith('aqa_')) {
-    await ensureAqaMockBank(unitId);
-  } else if (unitId.startsWith('cie_') || unitId.startsWith('igcse_edexcel_')) {
-    await ensureCieMockBank(unitId);
-  } else if (unitId.startsWith('ocr_')) {
-    await ensureOcrMockBank();
-  }
+  await ensureUnitMockBank(unitId);
   const directory = buildUnitExamDirectoryFromData(unitId, unitData);
   directoryCache.set(unitId, directory);
   return directory;

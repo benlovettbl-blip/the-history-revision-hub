@@ -5,8 +5,10 @@
  * and stamps the active school's name cleanly into the top margin.
  */
 
-import { getWorkbookTaskAnchor } from './workbook_page_map.js';
-import { getUnitCatalogEntry } from '../data/unit_resources_catalog.js';
+import {
+  getWorkbookTaskAnchorSync as getWorkbookTaskAnchor,
+  getUnitCatalogEntrySync as getUnitCatalogEntry,
+} from '../data/unit_runtime_loader.js';
 import { isVerifiedPdf } from '../verified_pdf_manifest.js';
 import { getActiveSchoolConfig, isFrozenClassroomUnit } from './school_config.js';
 import { resolvePdfUrl } from './assets.js';

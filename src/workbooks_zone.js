@@ -1,5 +1,5 @@
 import { state } from './state.js';
-import { resolveCanonicalPdfUrl } from './data/unit_resources_catalog.js';
+import { resolveCanonicalPdfUrl } from './data/staff_access.js';
 
 /**
  * Compatibility Adapter — Booklets & Printables

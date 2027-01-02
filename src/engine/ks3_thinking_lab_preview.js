@@ -5,7 +5,7 @@
  */
 
 import { isExerciseBookMode, isFrozenClassroomUnit } from './school_config.js';
-import { canAccessUnitPdfs } from '../data/unit_resources_catalog.js';
+import { canAccessUnitPdfs } from '../data/staff_access.js';
 
 const ks3SidecarCache = new Map();
 const ks3CardStateMap = new WeakMap();

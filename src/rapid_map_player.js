@@ -14,7 +14,7 @@
  */
 
 import { resolveAudioUrl, resolvePdfUrl } from './engine/assets.js';
-import { canAccessUnitPdfs } from './data/unit_resources_catalog.js';
+import { canAccessUnitPdfs } from './data/staff_access.js';
 
 export const RAPID_MAP_UNITS = new Set(['weimar_nazi_germany', 'cme_new', 'edexcel_medicine', 'eee', 'gcse_cold_war', 'american_west', 'spain_new_world', 'british_america', 'anglo_saxon_norman', 'richard_and_john', 'henry_viii_ministers', 'usa', 'russia_soviet_union', 'maos_china', 'crime_punishment', 'migrants_britain', 'warfare_british_society', 'aqa_he_elizabeth_2027_spanish_armada', 'aqa_he_norman_2027_battle_of_hastings', 'aqa_germany', 'aqa_elizabethan_england', 'aqa_norman_england', 'aqa_health_people', 'aqa_conflict_interwar', 'aqa_cold_war', 'aqa_america_opportunity', 'aqa_conflict_ww1', 'aqa_conflict_asia', 'aqa_power_people', 'aqa_migration_empires', 'ocr_persian_empire', 'ocr_alexander', 'ocr_foundations_of_rome', 'ocr_cleopatra', 'cie_20c_core', 'cie_germany', 'cie_russia', 'cie_usa', 'cie_ww1', 'igcse_edexcel_germany', 'igcse_edexcel_cold_war', 'igcse_edexcel_ussr', 'igcse_edexcel_usa', 'igcse_edexcel_medicine', 'igcse_edexcel_ww1']);
 export const RAPID_MAP_COUNTS = {

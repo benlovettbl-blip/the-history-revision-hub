@@ -12,7 +12,7 @@ import {
   setVerifiedStaffSessionPasskey,
   hasVerifiedStaffSession,
 } from './staff_auth.js';
-import { isStaffModeActive } from '../data/unit_resources_catalog.js';
+import { isStaffModeActive } from '../data/staff_access.js';
 
 export const ARCADE_GAME_CATALOG_META = [
   { id: 'siege', emoji: '🏰', title: 'Siege Defence' },

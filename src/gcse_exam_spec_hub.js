@@ -12,7 +12,7 @@
 import './gcse_exam_spec_hub.css';
 import { state } from './state.js';
 import { ensureUnitLoaded } from './storage.js';
-import { isStaffModeActive } from './data/unit_resources_catalog.js';
+import { isStaffModeActive } from './data/staff_access.js';
 import {
   getPinnedGcseCourseIds,
   resolveGcseExamUnitId,

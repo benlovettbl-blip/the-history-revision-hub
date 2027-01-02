@@ -11,7 +11,7 @@
 import './cross_archive_modal.css';
 import { getAssetUrl } from './engine/assets.js';
 import { isUnitAllowedForSchool } from './engine/school_config.js';
-import { isStaffModeActive } from './data/unit_resources_catalog.js';
+import { isStaffModeActive } from './data/staff_access.js';
 import { isKs2PortalSession, hasOnlyKs2PinnedUnits } from './utils/ks2_mode.js';
 import { shareResearchLabCase } from './engine/share_utils.js';
 import {

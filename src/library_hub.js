@@ -8,7 +8,7 @@
 
 import './library_hub.css';
 import { getAssetUrl, resolvePdfUrl } from './engine/assets.js';
-import { canAccessUnitPdfs, canAccessAnyFullPdfs, isStaffModeActive } from './data/unit_resources_catalog.js';
+import { canAccessUnitPdfs, canAccessAnyFullPdfs, isStaffModeActive } from './data/staff_access.js';
 import { isKs2ActiveContext, isKs2PortalSession } from './utils/ks2_mode.js';
 import { isKs1PortalSession, hasOnlyKs1PinnedUnits } from './utils/ks1_mode.js';
 import { openReadingShareModal } from './guided_reading.js';

@@ -15,13 +15,13 @@
  *    and Live Examiner Reductive-Trap Detector ("wasn't there", "bestseller", "armchair historian", "gaslighter").
  */
 
-import { getAssetUrl } from './assets.js';
+import { getAssetUrl, hydrateDeferredLessonImages } from './assets.js';
 import { renderAudioPlaybackBar } from './speech.js';
 import { renderColdOpenLede } from './cold_open_engine.js';
 // Classroom Spotlight modal removed; Desk-Locator remains in Hero/Resources.
 import { renderGcseDoNowPanelHTML, initGcseDoNowEngine } from './gcse_donow_engine.js';
 import { renderConsolidateStationHTML, initConsolidateStation } from './lesson_consolidate_station.js';
-import { isStaffModeActive } from '../data/unit_resources_catalog.js';
+import { isStaffModeActive } from '../data/staff_access.js';
 import { openUnifiedTeacherGuidance } from './teacher_guidance_modal.js';
 import {
   openPrescribedSourcesVaultModal,
@@ -44,10 +44,9 @@ import {
   bindVisualOrganiser,
 } from './visual_organiser_engine.js';
 import { initLessonExamPractice } from './lesson_exam_practice_panel.js';
-import { ensureOcrMockBank, isOcrMockBankLoaded } from './mock_exam_bank_data.js';
 import { renderStage5ExamSection } from './stage5_exam_renderer.js';
-import { findMuseumExhibitByImage } from '../data/unit_relics.js';
-import { renderLessonMuseumFieldFindHTML } from './museum_archive.js';
+import { findMuseumExhibitByImageSync as findMuseumExhibitByImage } from '../data/unit_runtime_loader.js';
+import { renderLessonMuseumFieldFindHTML } from './museum_state_lite.js';
 
 export const OCR_GCSE_CANONICAL_UNITS = [
   'ocr_persian_empire',
@@ -861,13 +860,6 @@ export function renderAncientLesson(lesson, unitData, unitId) {
       if (loaded) renderAncientLesson(lesson, unitData, unitId);
     });
   }
-  if (!isOcrMockBankLoaded()) {
-    ensureOcrMockBank().then(() => {
-      if (window._ocrActiveUnitId === unitId) {
-        renderAncientLesson(lesson, unitData, unitId);
-      }
-    });
-  }
 
   const isDepth = Boolean(
     unitData?.is_ocr_depth_study || unitId === 'ocr_alexander' || unitId === 'ocr_cleopatra',
@@ -1258,6 +1250,7 @@ export function renderAncientLesson(lesson, unitData, unitId) {
   `;
 
   contentArea.innerHTML = html;
+  hydrateDeferredLessonImages(contentArea);
 
   contentArea.querySelectorAll('.ocr-plate-tabs').forEach((wrap) => {
     if (wrap.dataset.plateTabsBound === '1') return;

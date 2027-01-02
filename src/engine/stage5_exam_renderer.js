@@ -18,11 +18,16 @@
  *    under a lightweight "Extra Unseen Exam Practice (+N)" toggle divider.
  */
 
-import { getAssetUrl } from './assets.js';
-import { getWorkbookTaskAnchor } from './workbook_page_map.js';
+import { getAssetUrl, hydrateDeferredLessonImages } from './assets.js';
+import { getWorkbookTaskAnchorSync as getWorkbookTaskAnchor } from '../data/unit_runtime_loader.js';
 import { isExerciseBookMode } from './school_config.js';
-import { isStaffModeActive } from '../data/unit_resources_catalog.js';
+import { isStaffModeActive } from '../data/staff_access.js';
 import { renderKs3ThinkingLabWorkspaceHTML } from './ks3_thinking_lab_preview.js';
+import {
+  ensureUnitMockBank,
+  isUnitMockBankLoaded,
+  unitHasMockBank,
+} from './mock_exam_bank_data.js';
 import {
   registerUnifiedExamQuestion,
   renderInlineTaskTimerBarHTML,
@@ -78,18 +83,88 @@ export function ensureStage5WindowControllers() {
   if (typeof window === 'undefined' || window.__hhStage5ControllersReady) return;
   window.__hhStage5ControllersReady = true;
 
-  window.hhToggleStage5ExtraMocks = function (btn) {
-    if (!btn) return;
+  window.hhToggleStage5ExtraMocks = async function (btn) {
+    if (!btn || btn.dataset.loading === '1') return;
     const wrap = btn.closest('.hh-s5-extra-section');
     const stack = wrap ? wrap.querySelector('.hh-s5-extra-stack') : null;
     if (!stack) return;
+    const hintEl = btn.querySelector('.hh-s5-extra-toggle-hint');
     const willOpen = stack.hasAttribute('hidden');
     if (willOpen) {
+      const lazyKey = btn.getAttribute('data-lazy-extra-key');
+      if (lazyKey && stack.getAttribute('data-lazy-hydrated') !== '1') {
+        const ctxObj = window.__hhStage5LazyExtraCtx && window.__hhStage5LazyExtraCtx[lazyKey];
+        if (ctxObj) {
+          btn.dataset.loading = '1';
+          if (hintEl) hintEl.textContent = 'Loading unseen practice…';
+          try {
+            await ensureUnitMockBank(ctxObj.unitId);
+            const hydratedEp = normalizeLessonExamPractice(ctxObj.lesson, ctxObj.unitId, {
+              unitData: ctxObj.activeUnit,
+              lessonIndex: ctxObj.currentIndex,
+              includeExtraMocks: true,
+              dedupeCanonicalStems: true,
+            });
+            const mocks = hydratedEp.extraMocks || [];
+            if (mocks.length > 0) {
+              stack.innerHTML = mocks
+                .map((mq, mIdx) =>
+                  renderSingleQuestionStrip({
+                    q: mq,
+                    qIdx: ctxObj.coreCount + mIdx,
+                    unitId: ctxObj.unitId,
+                    lesson: ctxObj.lesson,
+                    normalizedEp: hydratedEp,
+                    boardConfig: ctxObj.boardConfig,
+                    isGCSE: ctxObj.isGCSE,
+                    isKs3: ctxObj.isKs3,
+                    formatBoldFn: ctxObj.formatBold,
+                  }),
+                )
+                .join('');
+              const labelSpan = btn.querySelector('.hh-s5-extra-toggle-label');
+              if (labelSpan) {
+                labelSpan.textContent = `Extra Unseen Exam Practice (${mocks.length} Unseen Mock ${mocks.length === 1 ? 'Question' : 'Questions'})`;
+              }
+            } else {
+              stack.innerHTML =
+                '<p style="margin:8px 0 4px;padding:10px 14px;border-radius:8px;background:#f8fafc;border:1px solid #e2e8f0;color:#475569;font-size:0.86rem;">All practice questions for this lesson are already shown above.</p>';
+            }
+            stack.setAttribute('data-lazy-hydrated', '1');
+            hydrateDeferredLessonImages(stack);
+            if (document.body?.classList?.contains('hh-laptop-mode-active')) {
+              import('./laptop_mode.js')
+                .then((m) => {
+                  if (typeof m.initLaptopModeForLesson === 'function') {
+                    m.initLaptopModeForLesson({
+                      container: document.getElementById('content-area') || document,
+                      unitData: ctxObj.activeUnit,
+                      unitId: ctxObj.unitId,
+                      lesson: ctxObj.lesson,
+                      lessonIndex: Number(ctxObj.currentIndex || 0),
+                    });
+                  }
+                })
+                .catch(() => {});
+            }
+          } catch (err) {
+            console.warn('[Stage5] Failed to lazy-load unseen mocks:', err);
+            if (hintEl) hintEl.textContent = 'Show unseen practice';
+            delete btn.dataset.loading;
+            return;
+          } finally {
+            delete btn.dataset.loading;
+          }
+        }
+      }
       stack.removeAttribute('hidden');
+      hydrateDeferredLessonImages(stack);
       btn.setAttribute('aria-expanded', 'true');
+      if (hintEl) hintEl.textContent = 'Hide unseen practice';
     } else {
       stack.setAttribute('hidden', '');
       btn.setAttribute('aria-expanded', 'false');
+      if (hintEl) hintEl.textContent = 'Show unseen practice';
     }
   };
 
@@ -868,14 +943,37 @@ export function renderStage5ExamSection(ctx = {}) {
     )
     .join('');
 
+  const canLazyLoadExtraMocks =
+    extraMockQuestions.length === 0 &&
+    Boolean(isGCSE) &&
+    unitHasMockBank(unitId) &&
+    !isUnitMockBankLoaded(unitId);
+
+  let lazyExtraKey = '';
+  if (canLazyLoadExtraMocks && typeof window !== 'undefined') {
+    lazyExtraKey = `${unitId}::${lesson.id || currentIndex}`;
+    window.__hhStage5LazyExtraCtx = window.__hhStage5LazyExtraCtx || {};
+    window.__hhStage5LazyExtraCtx[lazyExtraKey] = {
+      unitId,
+      lesson,
+      activeUnit,
+      currentIndex,
+      coreCount: coreQuestions.length,
+      boardConfig,
+      isGCSE,
+      isKs3,
+      formatBold,
+    };
+  }
+
   const extraSectionHtml =
-    extraMockQuestions.length > 0
+    extraMockQuestions.length > 0 || canLazyLoadExtraMocks
       ? `<div class="hh-s5-extra-section">
-          <button type="button" class="hh-s5-extra-toggle no-print" aria-expanded="false" onclick="window.hhToggleStage5ExtraMocks && window.hhToggleStage5ExtraMocks(this)">
+          <button type="button" class="hh-s5-extra-toggle no-print" aria-expanded="false"${lazyExtraKey ? ` data-lazy-extra-key="${escStimAttr(lazyExtraKey)}"` : ''} onclick="window.hhToggleStage5ExtraMocks && window.hhToggleStage5ExtraMocks(this)">
             <span class="hh-s5-extra-toggle-left">
               <i class="fa-solid fa-chevron-right hh-s5-extra-caret" aria-hidden="true"></i>
               <i class="fa-solid fa-layer-group" aria-hidden="true"></i>
-              <span>Extra Unseen Exam Practice (${extraMockQuestions.length} Unseen Mock ${extraMockQuestions.length === 1 ? 'Question' : 'Questions'})</span>
+              <span class="hh-s5-extra-toggle-label">${extraMockQuestions.length > 0 ? `Extra Unseen Exam Practice (${extraMockQuestions.length} Unseen Mock ${extraMockQuestions.length === 1 ? 'Question' : 'Questions'})` : 'Extra Unseen Exam Practice'}</span>
             </span>
             <span class="hh-s5-extra-toggle-hint">Show unseen practice</span>
           </button>

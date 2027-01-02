@@ -13,7 +13,7 @@ import {
   RAPID_REVISION_PACK_PDFS,
   RAPID_REVISION_CARDS_PDFS,
 } from './rapid_map_player.js';
-import { canAccessUnitPdfs, isStaffModeActive } from './data/unit_resources_catalog.js';
+import { canAccessUnitPdfs, isStaffModeActive } from './data/staff_access.js';
 import { isVerifiedPdf } from './verified_pdf_manifest.js';
 import { resolvePdfUrl } from './engine/assets.js';
 import { getUnifiedTeacherClasses } from './engine/teacher_roster_sync.js';

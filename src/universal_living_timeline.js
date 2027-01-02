@@ -19,7 +19,7 @@
 import './universal_living_timeline.css';
 import { ensureUnitLoaded } from './storage.js';
 import { getAssetUrl } from './engine/assets.js';
-import { getUnitCatalogEntry } from './data/unit_resources_catalog.js';
+import { getUnitCatalogEntrySync as getUnitCatalogEntry } from './data/unit_runtime_loader.js';
 import { openTimelinePrintModal } from './engine/timeline_print_helper.js';
 
 const curatedSidecarCache = new Map();

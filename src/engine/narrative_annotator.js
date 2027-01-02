@@ -23,7 +23,22 @@ import { highlightGlossaryInProse } from './disciplinary_glossary.js';
 import { isKs2UnitId, extractKs2ShortHook } from '../utils/ks2_mode.js';
 import { getExtensionsForPersonSync, renderInlineExtensionPillHTML } from '../extension_registry.js';
 import { getPortraitAudioForPerson, isSolemnTour } from './source_tour_engine.js';
-import { isPeopleStudioV2Unit, getQuickPeekData } from '../people_v2_data.js';
+import { isPeopleStudioV2Unit } from '../data/people_v2_units.js';
+
+let _peopleV2QuickPeekFn = null;
+let _peopleV2QuickPeekPromise = null;
+async function ensureQuickPeekDataFn() {
+  if (_peopleV2QuickPeekFn) return _peopleV2QuickPeekFn;
+  if (!_peopleV2QuickPeekPromise) {
+    _peopleV2QuickPeekPromise = import('../people_v2_data.js')
+      .then((m) => {
+        _peopleV2QuickPeekFn = m.getQuickPeekData || null;
+        return _peopleV2QuickPeekFn;
+      })
+      .catch(() => null);
+  }
+  return _peopleV2QuickPeekPromise;
+}
 
 // Singleton registry shared across Vite code-split chunks (main + lesson-engine)
 const DOSSIER_ENTITY_REGISTRY =
@@ -803,7 +818,7 @@ export function initDossierPopover() {
     popover.style.left = `${left}px`;
   };
 
-  const openDossierPopover = (chipEl) => {
+  const openDossierPopover = async (chipEl) => {
     const regKey = chipEl.getAttribute('data-dossier-key');
     const entity = regKey ? DOSSIER_ENTITY_REGISTRY.get(regKey) : null;
     const jumpName = chipEl.getAttribute('data-jump-name') || '';
@@ -939,8 +954,10 @@ export function initDossierPopover() {
     }
 
     if (isPeopleStudioV2Unit(entity.unitId)) {
+      const getQuickPeekDataFn = await ensureQuickPeekDataFn();
+      if (activeChip !== chipEl || !getQuickPeekDataFn) return;
       popover.classList.add('is-cast-peek-v2');
-      const peek = getQuickPeekData(entity, entity.unitId);
+      const peek = getQuickPeekDataFn(entity, entity.unitId);
       const sideTone = String(peek.side?.tone || 'blue').replace(/[^a-z]/g, '');
       const portraitTour = getPortraitAudioForPerson(entity, entity.unitId);
       const listenBtnHtml = portraitTour

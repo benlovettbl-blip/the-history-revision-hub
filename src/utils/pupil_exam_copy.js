@@ -7,7 +7,7 @@
  * codes and mark splits are preserved verbatim.
  */
 
-import { isStaffModeActive } from '../data/unit_resources_catalog.js';
+import { isStaffModeActive } from '../data/staff_access.js';
 
 export function formatExamCopyForViewer(text, staffMode = isStaffModeActive()) {
   if (text === null || text === undefined) return '';

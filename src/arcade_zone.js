@@ -22,7 +22,7 @@ import { mountArchiveDetective } from './arcade/games/archive_detective.js';
 import { mountRedPen } from './arcade/games/red_pen.js';
 import { mountDominoChain } from './arcade/games/domino_chain.js';
 import { mountLexiconForge } from './arcade/games/lexicon_forge.js';
-import { isStaffModeActive } from './data/unit_resources_catalog.js';
+import { isStaffModeActive } from './data/staff_access.js';
 import { getUnifiedTeacherClasses } from './engine/teacher_roster_sync.js';
 import {
   isUnitAllowedForSchool,

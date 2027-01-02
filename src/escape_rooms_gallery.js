@@ -15,7 +15,7 @@ import {
   getEscapeRoomCleanPath,
 } from './data/escape_rooms_catalog.js';
 import { getAssetUrl } from './engine/assets.js';
-import { isStaffModeActive } from './data/unit_resources_catalog.js';
+import { isStaffModeActive } from './data/staff_access.js';
 import { isKs2ActiveContext } from './utils/ks2_mode.js';
 import { triggerShareOrCopy } from './engine/share_utils.js';
 

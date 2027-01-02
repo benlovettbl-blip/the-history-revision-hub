@@ -4,6 +4,7 @@
 
 import { state } from './state.js';
 import { yieldToMain } from './engine/yield_helper.js';
+import { ensureUnitRuntimeSlice } from './data/unit_runtime_loader.js';
 
 export function initData() {
   // Load state from local storage
@@ -329,6 +330,7 @@ export async function ensureUnitLoaded(unitId, options = {}) {
   const existing = state.db && state.db[unitId];
   if (existing && !existing._isIndexStub) {
     recordMobileUnitHydration(unitId);
+    await ensureUnitRuntimeSlice(unitId);
     return existing.data || (existing.lessons ? existing : null);
   }
 
@@ -337,21 +339,22 @@ export async function ensureUnitLoaded(unitId, options = {}) {
   }
 
   const p = (async () => {
+    const slicePromise = ensureUnitRuntimeSlice(unitId);
     try {
       const bootMap = typeof window !== 'undefined' ? window.__initialUnitBootMap : null;
-      const preflight = bootMap && bootMap[unitId] ? await bootMap[unitId] : null;
-      const isLocalDev =
-        typeof window !== 'undefined' &&
-        (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1');
+      const isLocalDev = Boolean(import.meta.env && import.meta.env.DEV);
+      const preflight = !isLocalDev && bootMap && bootMap[unitId] ? await bootMap[unitId] : null;
       const fetchOpts = {};
       if (isLocalDev) fetchOpts.cache = 'no-store';
       if (options && options.priority === 'low') fetchOpts.priority = 'low';
       const raw =
-        (!isLocalDev && preflight) ||
+        preflight ||
         (await fetch(
           `/data/${encodeURIComponent(unitId)}.json`,
           Object.keys(fetchOpts).length ? fetchOpts : undefined,
         ).then((r) => (r.ok ? r.json() : null)));
+
+      await slicePromise;
 
       if (raw && typeof raw === 'object') {
         const unitData = raw.data || raw;
@@ -362,6 +365,7 @@ export async function ensureUnitLoaded(unitId, options = {}) {
         return unitData;
       }
     } catch (err) {
+      await slicePromise;
       console.warn(`[FastBoot] Per-unit load for ${unitId} fell back to CacheStorage / full DB:`, err);
       if (typeof window !== 'undefined' && 'caches' in window) {
         try {

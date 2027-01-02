@@ -22,7 +22,7 @@ import {
   applySchoolBrandingAndNavGuards,
   normalizeSchoolSlug,
 } from './engine/school_config.js';
-import { isStaffModeActive } from './data/unit_resources_catalog.js';
+import { isStaffModeActive } from './data/staff_access.js';
 
 const COURSE_GROUPS = [
   { key: 'ks2', label: 'Key Stage 2 (Primary)', filter: (c) => c.group === 'ks2' },

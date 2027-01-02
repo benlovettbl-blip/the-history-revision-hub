@@ -1,3 +1,5 @@
+import { registerFullWorkbookPageMap } from '../data/unit_runtime_loader.js';
+
 // Auto-generated mapping of curriculum units and lessons to physical printed workbook page numbers
 export const WORKBOOK_PAGE_MAP = {
   "age_of_revolutions": {
@@ -9191,3 +9193,5 @@ export function getWorkbookTaskAnchor(unitId, lessonOrId, fallbackIdx = 0) {
     lessonPageCount: endPage - page + 1,
   };
 }
+
+registerFullWorkbookPageMap(WORKBOOK_PAGE_MAP);

@@ -1,4 +1,5 @@
 import { MOBILE_WEBP_SVG_MAPS } from '../data/mobile_webp_maps_manifest.js';
+import { WEB_OPT_IMAGE_MAP } from '../data/web_opt_images_manifest.js';
 
 const RAW_AUDIO_CDN_URL = import.meta.env?.VITE_AUDIO_CDN_URL;
 const IS_PROD = Boolean(import.meta.env && import.meta.env.PROD);
@@ -230,8 +231,53 @@ function shouldPreferMobileRasterMaps() {
   return false;
 }
 
+function isPrintMediaContext() {
+  if (typeof window === 'undefined') return false;
+  return Boolean(window.matchMedia && window.matchMedia('print').matches);
+}
+
+let _webOptReverseMap = null;
+function getWebOptReverseMap() {
+  if (!_webOptReverseMap) {
+    _webOptReverseMap = new Map();
+    for (const [origPath, webpPath] of Object.entries(WEB_OPT_IMAGE_MAP)) {
+      _webOptReverseMap.set(String(webpPath).toLowerCase(), origPath);
+    }
+  }
+  return _webOptReverseMap;
+}
+
+/**
+ * Reverses a browser-only `/images/web_opt/...webp` path back to its canonical
+ * archival source path (`/images/...jpg|.png`), preserving origin/query/hash.
+ * Used by Source Tours, Masterpiece lookup, Museum matching, and 5x Lightbox zoom.
+ */
+export function resolveOriginalAssetPath(url) {
+  if (!url || typeof url !== 'string' || !url.includes('/images/web_opt/')) return url;
+  const qIdx = url.search(/[?#]/);
+  const base = qIdx >= 0 ? url.slice(0, qIdx) : url;
+  const suffix = qIdx >= 0 ? url.slice(qIdx) : '';
+  const originMatch = base.match(/^(https?:\/\/[^/]+)(\/.*)$/i);
+  const origin = originMatch ? originMatch[1] : '';
+  const relPath = originMatch ? originMatch[2] : base.startsWith('/') ? base : `/${base}`;
+  const orig = getWebOptReverseMap().get(relPath.toLowerCase());
+  if (!orig) return url;
+  return origin ? origin + orig + suffix : (base.startsWith('/') ? orig : orig.replace(/^\/+/, '')) + suffix;
+}
+
+function maybeSwapOversizedImageToWebp(url) {
+  if (!url || typeof url !== 'string' || !/\.(?:jpe?g|png)(?:[?#]|$)/i.test(url)) return url;
+  if (isPrintMediaContext()) return url;
+  const qIdx = url.search(/[?#]/);
+  const cleanPath = qIdx >= 0 ? url.slice(0, qIdx) : url;
+  const suffix = qIdx >= 0 ? url.slice(qIdx) : '';
+  const mapped = WEB_OPT_IMAGE_MAP[cleanPath];
+  return mapped ? mapped + suffix : url;
+}
+
 function maybeSwapSvgToMobileWebp(url) {
-  if (!url || typeof url !== 'string' || !/\.svg(?:[?#]|$)/i.test(url)) return url;
+  if (!url || typeof url !== 'string') return url;
+  if (!/\.svg(?:[?#]|$)/i.test(url)) return maybeSwapOversizedImageToWebp(url);
   if (!shouldPreferMobileRasterMaps()) return url;
   const qIdx = url.search(/[?#]/);
   const cleanPath = qIdx >= 0 ? url.slice(0, qIdx) : url;
@@ -273,4 +319,62 @@ export function getAssetUrl(path, explicitUnitId = null) {
     return maybeSwapSvgToMobileWebp(`/units/${resolvedUnitId}/${path}`);
   }
   return maybeSwapSvgToMobileWebp(path);
+}
+
+/**
+ * Shared deferred image hydrator for lesson narrative plates, interactive maps,
+ * Layer 3 source drawers, OCR Ancient History lessons, and lazy-loaded Stage 5
+ * Extra Unseen Exam Practice strips.
+ */
+export function hydrateDeferredLessonImages(rootEl) {
+  if (!rootEl || typeof document === 'undefined') return;
+  const revealImg = (img) => {
+    const realSrc = img.getAttribute('data-lazy-src');
+    if (!realSrc) return;
+    img.src = realSrc;
+    img.removeAttribute('data-lazy-src');
+  };
+
+  // 1. Hydrate images inside <details> drawers the instant a drawer opens
+  rootEl.querySelectorAll('details').forEach((det) => {
+    if (det.dataset.hhLazyImgBound === '1') return;
+    det.dataset.hhLazyImgBound = '1';
+    if (det.open) {
+      det.querySelectorAll('img[data-lazy-src]').forEach(revealImg);
+    }
+    det.addEventListener('toggle', () => {
+      if (det.open) det.querySelectorAll('img[data-lazy-src]').forEach(revealImg);
+    });
+  });
+
+  // 2. Hydrate non-<details> below-the-fold plates smoothly 250px before entering the viewport
+  const visibleDeferred = Array.from(rootEl.querySelectorAll('img[data-lazy-src]')).filter(
+    (img) => !img.closest('details:not([open])'),
+  );
+  if (visibleDeferred.length > 0) {
+    if (typeof IntersectionObserver === 'function') {
+      const io = new IntersectionObserver(
+        (entries) => {
+          for (const entry of entries) {
+            if (entry.isIntersecting) {
+              revealImg(entry.target);
+              io.unobserve(entry.target);
+            }
+          }
+        },
+        { rootMargin: '250px 0px' },
+      );
+      visibleDeferred.forEach((img) => io.observe(img));
+    } else {
+      visibleDeferred.forEach(revealImg);
+    }
+  }
+
+  // 3. Ensure print always gets every image immediately
+  if (typeof window !== 'undefined' && !window.__hhLazyImgPrintBound) {
+    window.__hhLazyImgPrintBound = true;
+    window.addEventListener('beforeprint', () => {
+      document.querySelectorAll('img[data-lazy-src]').forEach(revealImg);
+    });
+  }
 }

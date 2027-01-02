@@ -8,10 +8,8 @@
  */
 
 import { appStore } from './store.js';
-import { getArenaStandoffPair } from './arena_standoff_registry.js';
-import { getArenaCornersData } from './arena_corners_registry.js';
 import { generateQuestionId, recordQuestionResult } from '../storage.js';
-import { isStaffModeActive } from '../data/unit_resources_catalog.js';
+import { isStaffModeActive } from '../data/staff_access.js';
 import { isGamesHubEnabledForSchool, isArcadeGameAllowedForSchool } from './school_config.js';
 import { renderConsolidateLabPillHTML } from '../interactive_labs/lab_registry.js';
 import { isKs2ActiveContext } from '../utils/ks2_mode.js';
@@ -168,7 +166,7 @@ function sampleQuickFive(allQuestions) {
   return shuffled.slice(0, Math.min(5, shuffled.length));
 }
 
-function extractClassroomArenaData(lesson, currentIdx, lessonsList, unitId) {
+async function extractClassroomArenaDataAsync(lesson, currentIdx, lessonsList, unitId) {
   const cumulativeDeck = [];
   const todayDeck = [];
 
@@ -205,6 +203,10 @@ function extractClassroomArenaData(lesson, currentIdx, lessonsList, unitId) {
     });
   }
 
+  const [{ getArenaCornersData }, { getArenaStandoffPair }] = await Promise.all([
+    import('./arena_corners_registry.js'),
+    import('./arena_standoff_registry.js'),
+  ]);
   const cornersData = getArenaCornersData(unitId, lesson.id, lesson);
   const standoffPair = getArenaStandoffPair(unitId, lesson.id, lesson);
 
@@ -489,7 +491,8 @@ export function initConsolidateStation(lesson) {
       standoffTimerInterval: null,
       standoffPhase: 'roleA',
     },
-    arenaData: extractClassroomArenaData(lesson, currentIdx, lessonsList, unitId),
+    arenaData: null,
+    arenaInitArgs: { lesson, currentIdx, lessonsList, unitId },
   };
 }
 
@@ -1301,12 +1304,41 @@ window.restartStationTrapDrill = function (lessonId) {
   renderQuickQuizDrawer(lessonId);
 };
 
-window.openTeacherPlenaryProjector = function (lessonId) {
+window.openTeacherPlenaryProjector = async function (lessonId) {
   const targetId =
     lessonId ||
     Object.keys(window.consolidateStations || {})[0];
   const state = window.consolidateStations?.[targetId];
   if (!state) return;
+  if (!state.arenaData && state.arenaInitArgs) {
+    if (!state._arenaLoadPromise) {
+      const { lesson: l, currentIdx: ci, lessonsList: ll, unitId: uid } = state.arenaInitArgs;
+      state._arenaLoadPromise = extractClassroomArenaDataAsync(l, ci, ll, uid)
+        .then((data) => {
+          state.arenaData = data;
+          return data;
+        })
+        .catch((err) => {
+          console.warn('[Arena] Failed to load plenary data:', err);
+          return null;
+        })
+        .finally(() => {
+          state._arenaLoadPromise = null;
+        });
+    }
+    const loaded = await state._arenaLoadPromise;
+    if (!loaded) return;
+    // Guard against stale open if the teacher navigated away while loading
+    if (
+      window.consolidateStations?.[targetId] !== state ||
+      (window.currentActiveLesson &&
+        window.currentActiveLesson.id &&
+        state.lesson?.id &&
+        window.currentActiveLesson.id !== state.lesson.id)
+    ) {
+      return;
+    }
+  }
   state.arena.isProjectorOpen = true;
   renderProjectorPortal(targetId);
 };

@@ -10,7 +10,25 @@
  * 6. Infographics               (Whole-course visual roadmaps & timelines — 1-Sheet Lightbox)
  */
 
-import { hasVerifiedStaffSession } from '../engine/staff_auth.js';
+import {
+  STORAGE_TEACHER_VIEW,
+  isStaffModeActive,
+  PUBLIC_PDF_UNIT_ALLOWLIST,
+  canAccessAnyFullPdfs,
+  canAccessUnitPdfs,
+  resolveCanonicalPdfUrl,
+  registerHtmlToPdfMappings,
+} from './staff_access.js';
+import { registerFullUnitResourcesCatalog } from './unit_runtime_loader.js';
+
+export {
+  STORAGE_TEACHER_VIEW,
+  isStaffModeActive,
+  PUBLIC_PDF_UNIT_ALLOWLIST,
+  canAccessAnyFullPdfs,
+  canAccessUnitPdfs,
+  resolveCanonicalPdfUrl,
+};
 
 const PRINT_SPEC_A3 = 'Print Room: A3 Landscape • 2-Up Booklet • Flip Short Edge • Saddle-Stitch';
 const PRINT_SPEC_A4 = 'Print Room: A4 Portrait • Double-Sided (Flip Long Edge) • Corner Staple';
@@ -31,61 +49,6 @@ const DESC_SHARED_13 = 'Photocopier-ready #000000 monochrome double-page enquiry
 const DESC_SHARED_14 = 'Unbroken pure historical narrative reading booklets across all 12 enquiries (Unified 28-page Master Textbook + slim 12-page Key Topic 1, 2, and 3 booklets). Zero writing lines.';
 const DESC_SHARED_15 = 'Ready-to-teach 6-enquiry KS3 scheme of work, walk-in lesson cribs, misconceptions, SEND/stretch scaffolds, and classroom answer keys.';
 const DESC_SHARED_16 = 'Ready-to-teach 5-enquiry KS3 scheme of work, walk-in lesson cribs, misconceptions, SEND/stretch scaffolds, and classroom answer keys.';
-
-export const STORAGE_TEACHER_VIEW = 'hh_teacher_view_v1';
-
-export function isStaffModeActive() {
-  if (typeof window === 'undefined') return false;
-  try {
-    // Keep < 740px mobile phones completely clean for independent pupil revision; tablets >= 740px, laptops & desktops can toggle Teacher Mode
-    if (window.innerWidth < 740) {
-      return false;
-    }
-    try {
-      if (sessionStorage.getItem('hh_preview_as_pupil') === 'true') return false;
-    } catch (e) {}
-    const params = new URLSearchParams(window.location.search);
-    const modeParam = (params.get('mode') || '').toLowerCase().trim();
-    if (
-      params.get('locked') === 'true' ||
-      modeParam === 'pupil' ||
-      params.get('safeguard') === 'true'
-    ) {
-      return false;
-    }
-    if (modeParam === 'teacher') {
-      try {
-        localStorage.setItem(STORAGE_TEACHER_VIEW, 'true');
-      } catch (e) {}
-      return true;
-    }
-    try {
-      if (localStorage.getItem(STORAGE_TEACHER_VIEW) === 'true') return true;
-    } catch (e) {}
-    try {
-      if (sessionStorage.getItem('hh_staff_session_passkey')) return true;
-    } catch (e) {}
-    // Clean Student View by default for all pupils & public visitors; teachers click "Teacher Mode" once (zero password).
-    return false;
-  } catch (e) {
-    return false;
-  }
-}
-
-export const PUBLIC_PDF_UNIT_ALLOWLIST = new Set(['ks2_ww2']);
-
-export function canAccessAnyFullPdfs() {
-  if (typeof window === 'undefined') return false;
-  try {
-    if (sessionStorage.getItem('hh_preview_as_pupil') === 'true') return false;
-  } catch (_) {}
-  return hasVerifiedStaffSession();
-}
-
-export function canAccessUnitPdfs(unitId = '') {
-  if (canAccessAnyFullPdfs()) return true;
-  return PUBLIC_PDF_UNIT_ALLOWLIST.has(String(unitId || '').trim());
-}
 
 export const UNIT_RESOURCES_CATALOG = {
   // ============================================================================
@@ -8956,47 +8919,8 @@ for (const cfg of Object.values(UNIT_RESOURCES_CATALOG)) {
   }
 }
 
-/**
- * Resolves the canonical PDF URL for any HTML booklet URL using the Single Source of Truth catalog.
- */
-export function resolveCanonicalPdfUrl(url, explicitPdfUrl = null) {
-  if (explicitPdfUrl && explicitPdfUrl !== '#' && explicitPdfUrl !== 'undefined' && !explicitPdfUrl.endsWith('.html')) {
-    return explicitPdfUrl;
-  }
-  if (!url) return null;
-  const clean = String(url).split('?')[0].split('#')[0];
-  if (clean.endsWith('.pdf')) return clean;
-  if (HTML_TO_PDF_MAP.has(clean)) return HTML_TO_PDF_MAP.get(clean);
-
-  // Fallback for mock exams & unit booklets (/units/<uId>/<file>.html)
-  const unitMatch = clean.match(/^\/units\/([^/]+)\/(.+)\.html$/);
-  if (unitMatch) {
-    const [, u, file] = unitMatch;
-    if (file.startsWith('worksheets/')) {
-      return `/pdfs/${u}/${file.split('/').pop()}.pdf`;
-    }
-    if (file.includes('mock') || file.includes('notebook')) {
-      return `/pdfs/mocks/${u}/${file}.pdf`;
-    }
-    if (file === 'literary_companion') {
-      return `/pdfs/${u}_literary_companion.pdf`;
-    }
-    if (file === `${u}_scheme_of_work` || file === 'scheme_of_work' || file.endsWith('_scheme_of_work')) {
-      return `/pdfs/${u}_scheme_of_work.pdf`;
-    }
-    if (file.includes('retrieval') || file.includes('companion') || file === 'quiz_pack') {
-      return `/pdfs/${u}_retrieval_companion.pdf`;
-    }
-    if (file.includes('pupil_workbook')) {
-      return `/pdfs/${u}_${file}.pdf`;
-    }
-    if (file.includes('textbook')) {
-      const cleanTb = file.replace(/_PUBLISHER$/, '');
-      return `/pdfs/${u}_${cleanTb}.pdf`;
-    }
-  }
-  return null;
-}
+registerHtmlToPdfMappings(HTML_TO_PDF_MAP);
+registerFullUnitResourcesCatalog(UNIT_RESOURCES_CATALOG);
 
 export function getUnitCatalogEntry(unitId) {
   if (!unitId) return null;

@@ -7,17 +7,43 @@
 import './mobile_app_shell.css';
 import { state } from './state.js';
 import { getWeakSpots, ensureUnitLoaded } from './storage.js';
-import { isStaffModeActive } from './data/unit_resources_catalog.js';
+import { isStaffModeActive } from './data/staff_access.js';
 import { isUnitAllowedForSchool, isGamesHubEnabledForSchool } from './engine/school_config.js';
 import { isKs2ActiveContext } from './utils/ks2_mode.js';
 import { isKs1ActiveContext } from './utils/ks1_mode.js';
 import { getCanonicalUnitTitle, getShortUnitTitle } from './data/unit_titles.js';
 import {
-  MUSEUM_SPOTLIGHT_META,
-  MUSEUM_SPOTLIGHT_UNITS,
   MUSEUM_TOTAL_EXHIBIT_COUNT,
   MUSEUM_TOTAL_UNIT_COUNT,
-} from './data/museum_v2/spotlight_meta.js';
+} from './data/museum_v2/unit_exhibit_ids.js';
+
+let _spotlightMetaCache = null;
+let _spotlightMetaPromise = null;
+function ensureSpotlightMetaLoaded(ks2Only = false) {
+  if (_spotlightMetaCache) return Promise.resolve(_spotlightMetaCache);
+  if (!_spotlightMetaPromise) {
+    _spotlightMetaPromise = import('./data/museum_v2/spotlight_meta.js')
+      .then((mod) => {
+        _spotlightMetaCache = {
+          meta: mod.MUSEUM_SPOTLIGHT_META || {},
+          units: mod.MUSEUM_SPOTLIGHT_UNITS || [],
+        };
+        if (typeof document !== 'undefined') {
+          const el = document.getElementById('hh-rail-progress');
+          if (el && !el.classList.contains('hh-rail-museum-spot')) {
+            const ks2Flag = el.dataset.ks2Only === '1' || ks2Only;
+            el.outerHTML = renderHomepageMuseumSpotlightHtml({ ks2Only: ks2Flag });
+          }
+        }
+        return _spotlightMetaCache;
+      })
+      .catch(() => {
+        _spotlightMetaPromise = null;
+        return null;
+      });
+  }
+  return _spotlightMetaPromise;
+}
 import { getAssetUrl } from './engine/assets.js';
 import { isLessonDone, getManualDoneMap } from './engine/lesson_progress.js';
 
@@ -1209,6 +1235,12 @@ const SOLEMN_MUSEUM_SPOTLIGHT_IDS = new Set([
 const museumSpotlightIdxByScope = { std: null, ks2: null };
 
 function getMuseumSpotlightPool(ks2Only = false) {
+  if (!_spotlightMetaCache) {
+    ensureSpotlightMetaLoaded(ks2Only);
+    return { pool: [], unitCount: 0 };
+  }
+  const MUSEUM_SPOTLIGHT_UNITS = _spotlightMetaCache.units;
+  const MUSEUM_SPOTLIGHT_META = _spotlightMetaCache.meta;
   const unitCols = [];
   for (const col of MUSEUM_SPOTLIGHT_UNITS) {
     const uid = col.unitId;

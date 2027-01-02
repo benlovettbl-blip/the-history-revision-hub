@@ -30,6 +30,7 @@
 import { KS2_UNIT_RELIC_COLLECTIONS } from './unit_relics_ks2.js';
 import { KS4_UNIT_RELIC_COLLECTIONS } from './unit_relics_ks4.js';
 import { getCrossBoardMuseumBridge } from './museum_v2/cross_board_bridges.js';
+import { registerFullUnitRelicsHooks, normalizeMuseumAssetPath } from './unit_runtime_loader.js';
 export const EXCLUDED_MUSEUM_UNITS = new Set(['the_shoah']);
 
 export function isMuseumExcludedUnit(unitId) {
@@ -10596,15 +10597,6 @@ export const ALL_PILOT_UNIT_IDS = Object.keys(UNIT_RELIC_COLLECTIONS);
 const EXHIBIT_BY_ID = new Map();
 const EXHIBITS_BY_IMAGE = new Map();
 
-function normalizeMuseumAssetPath(rawPath) {
-  return String(rawPath || '')
-    .trim()
-    .replace(/^https?:\/\/[^/]+/i, '')
-    .replace(/[?#].*$/, '')
-    .replace(/^\/+/, '')
-    .toLowerCase();
-}
-
 function registerExhibitImagePath(rawPath, record) {
   const key = normalizeMuseumAssetPath(rawPath);
   if (!key) return;
@@ -10776,3 +10768,8 @@ export function getLessonMuseumExhibit(unitId, lessonIndex) {
     keyStage: col.keyStage,
   };
 }
+
+registerFullUnitRelicsHooks({
+  getUnitRelicCollection,
+  findMuseumExhibitByImage,
+});

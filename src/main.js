@@ -18,11 +18,10 @@ import { initGlossaryPopover } from './engine/modals.js';
 import * as staffAuthModule from './engine/staff_auth.js';
 if (typeof window !== 'undefined') window.__staffAuthModule = staffAuthModule;
 import {
-  initKeywordSearch,
-  openKeywordSearch,
-  highlightTargetKeywordInLesson,
-} from './keyword_search.js';
-import { isStaffModeActive } from './data/unit_resources_catalog.js';
+  isStaffModeActive,
+  getLessonInfographicsSyncLite,
+  getLessonInfographicCountLite,
+} from './data/unit_runtime_loader.js';
 import { syncContextualPostcardsLinks } from './data/postcards_helper.js';
 import {
   initSchoolConfig,
@@ -31,7 +30,145 @@ import {
   ensureSchoolAccessGate,
   openSchoolCodeModal,
 } from './engine/school_config.js';
-import { openSchoolControlsModal } from './school_controls_modal.js';
+
+let _keywordSearchModPromise = null;
+function loadKeywordSearchModule() {
+  if (!_keywordSearchModPromise) {
+    _keywordSearchModPromise = import('./keyword_search.js').then((mod) => {
+      if (typeof mod.initKeywordSearch === 'function') {
+        mod.initKeywordSearch(state.db, { deferIndex: true });
+      }
+      if (typeof window !== 'undefined') {
+        window.openKeywordSearch = mod.openKeywordSearch;
+        window.highlightTargetKeywordInLesson = mod.highlightTargetKeywordInLesson;
+      }
+      return mod;
+    }).catch((err) => {
+      _keywordSearchModPromise = null;
+      throw err;
+    });
+  }
+  return _keywordSearchModPromise;
+}
+
+async function openKeywordSearchLazy(initialQuery = '') {
+  const mod = await loadKeywordSearchModule();
+  return mod.openKeywordSearch(initialQuery);
+}
+
+async function highlightTargetKeywordInLessonLazy(...args) {
+  const mod = await loadKeywordSearchModule();
+  return mod.highlightTargetKeywordInLesson(...args);
+}
+
+async function openSchoolControlsModalLazy(...args) {
+  const mod = await import('./school_controls_modal.js');
+  if (typeof window !== 'undefined') window.openSchoolControlsModal = mod.openSchoolControlsModal;
+  return mod.openSchoolControlsModal(...args);
+}
+
+let _infographicViewerPromise = null;
+function loadInfographicViewerModule() {
+  if (!_infographicViewerPromise) {
+    _infographicViewerPromise = import('./infographic_viewer.js').catch((err) => {
+      _infographicViewerPromise = null;
+      throw err;
+    });
+  }
+  return _infographicViewerPromise;
+}
+
+if (typeof window !== 'undefined') {
+  if (!window.getLessonInfographicsSync) {
+    window.getLessonInfographicsSync = getLessonInfographicsSyncLite;
+  }
+  if (!window.getLessonInfographicCount) {
+    window.getLessonInfographicCount = getLessonInfographicCountLite;
+  }
+  if (!window.getLessonInfographics) {
+    window.getLessonInfographics = async (...args) => {
+      const mod = await loadInfographicViewerModule();
+      return mod.getLessonInfographics(...args);
+    };
+  }
+  if (!window.getInfographicsManifest) {
+    window.getInfographicsManifest = async (...args) => {
+      const mod = await loadInfographicViewerModule();
+      return mod.getInfographicsManifest(...args);
+    };
+  }
+  if (!window.openInfographicModal) {
+    window.openInfographicModal = async (...args) => {
+      const mod = await loadInfographicViewerModule();
+      return mod.openInfographicModal(...args);
+    };
+  }
+  if (!window.openLessonInfographicModal) {
+    window.openLessonInfographicModal = async (...args) => {
+      const mod = await loadInfographicViewerModule();
+      return mod.openLessonInfographicModal(...args);
+    };
+  }
+  if (!window.openLessonInfographicModalToStep) {
+    window.openLessonInfographicModalToStep = async (...args) => {
+      const mod = await loadInfographicViewerModule();
+      return mod.openLessonInfographicModalToStep(...args);
+    };
+  }
+  if (!window.openLessonInfographicModalToPart) {
+    window.openLessonInfographicModalToPart = async (...args) => {
+      const mod = await loadInfographicViewerModule();
+      return mod.openLessonInfographicModalToPart(...args);
+    };
+  }
+  if (!window.openWritingStudioFromTask) {
+    window.openWritingStudioFromTask = async () => {
+      const mod = await loadInfographicViewerModule();
+      return mod.openLessonInfographicModalToPart(3);
+    };
+  }
+  if (!window.openHistoryStepPlaylist) {
+    window.openHistoryStepPlaylist = async (...args) => {
+      const mod = await loadInfographicViewerModule();
+      return mod.openHistoryStepPlaylist(...args);
+    };
+  }
+  if (!window.openFbeEmpireAtlasModal) {
+    window.openFbeEmpireAtlasModal = async (...args) => {
+      const mod = await import('./fbe_empire_atlas.js');
+      window.openFbeEmpireAtlasModal = mod.openFbeEmpireAtlasModal;
+      return mod.openFbeEmpireAtlasModal(...args);
+    };
+  }
+  if (!window.openAwFrontierAtlasModal) {
+    window.openAwFrontierAtlasModal = async (...args) => {
+      const mod = await import('./aw_frontier_atlas.js');
+      window.openAwFrontierAtlasModal = mod.openAwFrontierAtlasModal;
+      return mod.openAwFrontierAtlasModal(...args);
+    };
+  }
+  if (!window.openCmeTheaterMapModal) {
+    window.openCmeTheaterMapModal = async (...args) => {
+      const mod = await import('./cme_theater_map.js');
+      window.openCmeTheaterMapModal = mod.openCmeTheaterMapModal;
+      return mod.openCmeTheaterMapModal(...args);
+    };
+  }
+  if (!window.openCpBritainAtlasModal) {
+    window.openCpBritainAtlasModal = async (...args) => {
+      const mod = await import('./cp_britain_whitechapel_atlas.js');
+      window.openCpBritainAtlasModal = mod.openCpBritainAtlasModal;
+      return mod.openCpBritainAtlasModal(...args);
+    };
+  }
+  if (!window.openKs1CarpetPresenter) {
+    window.openKs1CarpetPresenter = async (...args) => {
+      const mod = await import('./ks1_carpet_presenter.js');
+      window.openKs1CarpetPresenter = mod.openKs1CarpetPresenter;
+      return mod.openKs1CarpetPresenter(...args);
+    };
+  }
+}
 import {
   resolveUnitIdFromPathname,
   resolveRouteFromPathname,
@@ -626,7 +763,7 @@ const bootHistoryHubApp = async () => {
   // Bind global helper routing BEFORE mounting navigation / mobile bottom bar
   window.switchView = switchView;
   window.state = state;
-  window.openSchoolControlsModal = openSchoolControlsModal;
+  window.openSchoolControlsModal = openSchoolControlsModalLazy;
   window.openSchoolCodeModal = openSchoolCodeModal;
 
   // Initialize iOS audio session & UI subscribers
@@ -673,7 +810,7 @@ const bootHistoryHubApp = async () => {
     loadDatabaseIndex(),
     bootTargetUnit ? ensureUnitLoaded(bootTargetUnit) : Promise.resolve(),
     bootTargetUnit ? import('./engine/lesson_renderer.js') : Promise.resolve(),
-    String(bootTargetUnit || '').startsWith('ks2_')
+    String(bootTargetUnit || '').startsWith('ks2_') && isStaffModeActive()
       ? import('./engine/ks2_guidance.js')
       : Promise.resolve(),
     String(bootTargetUnit || '').startsWith('ocr_')
@@ -684,10 +821,29 @@ const bootHistoryHubApp = async () => {
   applySchoolBrandingAndNavGuards();
   ensureSchoolAccessGate();
 
-  // Register Ctrl+K / '/' search shortcut immediately; full curriculum index builds in idle time
-  initKeywordSearch(state.db, { deferIndex: true });
-  window.openKeywordSearch = openKeywordSearch;
-  window.highlightTargetKeywordInLesson = highlightTargetKeywordInLesson;
+  // Register Ctrl+K / '/' search shortcut lazily so keyword_search.js loads only on first use
+  window.openKeywordSearch = openKeywordSearchLazy;
+  window.highlightTargetKeywordInLesson = highlightTargetKeywordInLessonLazy;
+  if (!window.__hhLazySearchHotkeyBound) {
+    window.__hhLazySearchHotkeyBound = true;
+    document.addEventListener('keydown', (e) => {
+      if (window.__hhKeywordSearchLoaded) return;
+      if ((e.ctrlKey || e.metaKey) && String(e.key || '').toLowerCase() === 'k') {
+        e.preventDefault();
+        openKeywordSearchLazy();
+      } else if (
+        e.key === '/' &&
+        !e.ctrlKey &&
+        !e.metaKey &&
+        !e.altKey &&
+        !['INPUT', 'TEXTAREA', 'SELECT'].includes(document.activeElement?.tagName || '') &&
+        !document.activeElement?.isContentEditable
+      ) {
+        e.preventDefault();
+        openKeywordSearchLazy();
+      }
+    });
+  }
 
   bindEvents();
   await initDevicePrivacyPortability();
@@ -1891,19 +2047,41 @@ const bootHistoryHubApp = async () => {
       window.removeEventListener('keydown', runDeferredHydration);
       window.removeEventListener('scroll', runDeferredHydration);
 
+      const activeUid = String(
+        window.currentUnitId || state.selectedUnitId || resolveUnitIdFromPathname(window.location.pathname) || '',
+      ).trim();
+
       const secondaryHydrators = [
         () => import('./engine/narrative_annotator.js').then((m) => m.initDossierPopover?.()),
-        () =>
+        () => import('./unit_era_atlas_modal.js').then((m) => m.initUnitEraAtlasHotkeys?.()),
+      ];
+      if (activeUid === 'cme_new' || activeUid === 'gcse_middle_east_1945_1995') {
+        secondaryHydrators.push(() =>
           import('./cme_theater_map.js').then((m) => {
             m.initCmeMapHotkeys?.();
             m.renderFloatingCmeMapButton?.();
           }),
-        () => import('./fbe_empire_atlas.js').then((m) => m.initFbeEmpireAtlasHotkeys?.()),
-        () => import('./aw_frontier_atlas.js').then((m) => m.initAwFrontierAtlasHotkeys?.()),
-        () => import('./cp_britain_whitechapel_atlas.js').then((m) => m.initCpBritainAtlasHotkeys?.()),
-        () => import('./unit_era_atlas_modal.js').then((m) => m.initUnitEraAtlasHotkeys?.()),
-        () => import('./ocr_prescribed_sources_vault.js'),
-      ];
+        );
+      }
+      if (activeUid === 'first_british_empire') {
+        secondaryHydrators.push(() =>
+          import('./fbe_empire_atlas.js').then((m) => m.initFbeEmpireAtlasHotkeys?.()),
+        );
+      }
+      if (activeUid === 'american_west') {
+        secondaryHydrators.push(() =>
+          import('./aw_frontier_atlas.js').then((m) => m.initAwFrontierAtlasHotkeys?.()),
+        );
+      }
+      if (activeUid === 'crime_punishment') {
+        secondaryHydrators.push(() =>
+          import('./cp_britain_whitechapel_atlas.js').then((m) => m.initCpBritainAtlasHotkeys?.()),
+        );
+      }
+      if (activeUid.startsWith('ocr_')) {
+        secondaryHydrators.push(() => import('./ocr_prescribed_sources_vault.js'));
+      }
+
       let deadline = performance.now() + 50;
       for (const hydrate of secondaryHydrators) {
         window.__hhSuppressPreloadReload = (window.__hhSuppressPreloadReload || 0) + 1;
@@ -1920,41 +2098,6 @@ const bootHistoryHubApp = async () => {
           await yieldToMain();
           deadline = performance.now() + 50;
         }
-      }
-
-      if (typeof navigator !== 'undefined' && navigator.connection && navigator.connection.saveData) {
-        return;
-      }
-      const runIdleWarmup = async () => {
-        const idleChunks = [
-          () => import('./engine/lesson_renderer.js'),
-          () => import('./infographic_viewer.js'),
-          () => import('./digital_textbook_reader.js'),
-          () => import('./engine/ks2_guidance.js'),
-          () => import('./langemarck_myth.js'),
-        ];
-        let idleDeadline = performance.now() + 50;
-        for (const loadChunk of idleChunks) {
-          window.__hhSuppressPreloadReload = (window.__hhSuppressPreloadReload || 0) + 1;
-          try {
-            await loadChunk();
-          } catch (_) {
-          } finally {
-            window.__hhSuppressPreloadReload = Math.max(
-              0,
-              (window.__hhSuppressPreloadReload || 1) - 1,
-            );
-          }
-          if (performance.now() >= idleDeadline) {
-            await yieldToMain();
-            idleDeadline = performance.now() + 50;
-          }
-        }
-      };
-      if (typeof window.requestIdleCallback === 'function') {
-        window.requestIdleCallback(runIdleWarmup, { timeout: 3000 });
-      } else {
-        setTimeout(runIdleWarmup, 400);
       }
     };
 

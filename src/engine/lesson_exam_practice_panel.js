@@ -15,7 +15,7 @@ import { getLessonMockQuestions } from './mock_exam_bank_data.js';
 import { getLessonTierCapCallout } from './examiner_cap_rules.js';
 import { formatMultiPartExamStemHtml } from './exam_stem_formatter.js';
 import { formatExamCopyForViewer } from '../utils/pupil_exam_copy.js';
-import { isStaffModeActive } from '../data/unit_resources_catalog.js';
+import { isStaffModeActive } from '../data/staff_access.js';
 
 // Timer tracking state keyed by question id
 if (typeof window !== 'undefined') {

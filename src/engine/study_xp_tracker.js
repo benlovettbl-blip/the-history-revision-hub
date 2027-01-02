@@ -10,7 +10,7 @@ import { awardXp } from '../mobile_gamification.js';
 import {
   recordUnitRetrievalProgress,
   showExhibitUnlockToast,
-} from './museum_archive.js';
+} from './museum_state_lite.js';
 
 const DAILY_RETRIEVAL_KEY = 'hh_retrieval_xp_daily_v1';
 const FLASHCARD_DAILY_KEY = 'hh_flashcard_xp_daily_v1';

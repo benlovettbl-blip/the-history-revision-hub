@@ -5,7 +5,7 @@
  * technique questions and respecting Teacher Mode when all 3 years are shown.
  */
 
-import { isStaffModeActive } from '../data/unit_resources_catalog.js';
+import { isStaffModeActive } from '../data/staff_access.js';
 
 const AQA_HE_UNITS = new Set(['aqa_elizabethan_england', 'aqa_norman_england']);
 

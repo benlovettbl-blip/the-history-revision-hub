@@ -83,19 +83,6 @@
         });
       })();
     </script>
-    <script>
-      window.__infographicsManifestPromise = fetch('/data/infographics_manifest.json')
-        .then(function (r) {
-          return r.ok ? r.json() : null;
-        })
-        .then(function (m) {
-          if (m) window.__INFOGRAPHICS_MANIFEST__ = m;
-          return m;
-        })
-        .catch(function () {
-          return null;
-        });
-    </script>
     <style>
       body {
         margin: 0;

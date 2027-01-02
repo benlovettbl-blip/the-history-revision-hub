@@ -14,12 +14,29 @@ import './rapid_fire_blitz.css';
 import { getAssetUrl } from './assets.js';
 import { updateLeitnerBox, generateQuestionId } from '../storage.js';
 import { awardXp, getGamificationSummary } from '../mobile_gamification.js';
-import { getUnitRelicCollection, isMuseumExcludedUnit } from '../data/unit_relics.js';
+import {
+  getUnitRelicCollectionSync as getUnitRelicCollection,
+  isMuseumExcludedUnit,
+} from '../data/unit_runtime_loader.js';
 import {
   recordUnitRetrievalProgress,
   getUnitCabinetProgress,
-  renderUnitMuseumGridHTML,
-} from './museum_archive.js';
+} from './museum_state_lite.js';
+
+let _museumArchiveGridMod = null;
+let _museumArchiveGridPromise = null;
+function ensureMuseumArchiveGridLoaded() {
+  if (_museumArchiveGridMod) return Promise.resolve(_museumArchiveGridMod);
+  if (!_museumArchiveGridPromise) {
+    _museumArchiveGridPromise = import('./museum_archive.js')
+      .then((m) => {
+        _museumArchiveGridMod = m;
+        return m;
+      })
+      .catch(() => null);
+  }
+  return _museumArchiveGridPromise;
+}
 
 const RELICS_STORAGE_KEY = 'hh_blitz_relics_v1';
 const PERSONAL_BEST_STORAGE_KEY = 'hh_blitz_personal_best_v1';
@@ -677,7 +694,17 @@ function finalizeBlitzRunIfNeeded() {
 function renderRelicsTabHTML() {
   const unitId = blitzState?.unitId || '';
   if (isMuseumExcludedUnit(unitId) || getUnitRelicCollection(unitId)) {
-    return `<div class="rfb-summary-card">${renderUnitMuseumGridHTML(unitId, { showBackToBlitz: true })}</div>`;
+    if (_museumArchiveGridMod && typeof _museumArchiveGridMod.renderUnitMuseumGridHTML === 'function') {
+      return `<div class="rfb-summary-card">${_museumArchiveGridMod.renderUnitMuseumGridHTML(unitId, { showBackToBlitz: true })}</div>`;
+    }
+    ensureMuseumArchiveGridLoaded().then((mod) => {
+      if (!mod || !blitzState || blitzState.subTab !== 'relics') return;
+      const slot = document.getElementById('rfb-lazy-museum-grid-slot');
+      if (slot) {
+        slot.innerHTML = mod.renderUnitMuseumGridHTML(unitId, { showBackToBlitz: true });
+      }
+    });
+    return `<div class="rfb-summary-card" id="rfb-lazy-museum-grid-slot"><div style="padding:24px;text-align:center;color:#94a3b8;">Loading Unit Museum archive…</div></div>`;
   }
 
   const stats = loadBlitzStats();

@@ -20,22 +20,20 @@ import {
   recordLastVisitedLesson,
   getDueWeakSpotSummary,
 } from './mobile_app_shell.js';
-import { renderCoverSourcesHTML } from './cover_sources.js';
-import { renderKeyTopicLessonsHTML } from './lesson_cards.js';
-import { renderUnitSynopsis } from './unit_synopses.js';
 import { renderUnitVideoLibraryHTML } from './engine/video_utils.js';
-import { renderUnitHomeTabHTML, hydrateUnitHomeCoverTour } from './engine/home_renderer.js';
 import { UNITS_WITH_OVERTURES, SOLEMN_ATROCITY_UNITS } from './engine/source_tour_engine.js';
-import { isPeopleStudioV2Unit } from './people_v2_data.js';
+import { isPeopleStudioV2Unit } from './data/people_v2_units.js';
 import { isKs1UnitId, isKs1PortalSession, hasOnlyKs1PinnedUnits } from './utils/ks1_mode.js';
 import { formatExamCopyForViewer } from './utils/pupil_exam_copy.js';
 import { getAssetUrl, resolvePdfUrl } from './engine/assets.js';
 import {
   renderHeroCurricularLaunchpad,
   renderStickyUnitResourceBar,
-  CURRICULAR_PILLARS_CATALOG,
 } from './engine/hero_launchpad.js';
-import { getUnitCatalogEntry, isStaffModeActive } from './data/unit_resources_catalog.js';
+import {
+  getUnitCatalogEntrySync as getUnitCatalogEntry,
+  isStaffModeActive,
+} from './data/unit_runtime_loader.js';
 import {
   isUnitAllowedForSchool,
   getActiveSchoolConfig,
@@ -1678,7 +1676,7 @@ export async function renderInteractiveQuiz(options = {}) {
   const isKs2Quiz = Boolean(
     data.is_ks2 || unitId === 'ks2_ww2' || String(unitId || '').toLowerCase().startsWith('ks2_'),
   );
-  const catalogRetrieval = CURRICULAR_PILLARS_CATALOG[unitId]?.retrieval || {};
+  const catalogRetrieval = getUnitCatalogEntry(unitId)?.retrieval || {};
   const retrievalTitle =
     catalogRetrieval.title ||
     `${data.title || (isKs2Quiz ? 'Key Stage 2' : 'Curriculum')} Master Knowledge Retrieval Companion`;
@@ -2626,12 +2624,6 @@ export async function renderLessonsView(options = {}) {
   window.currentUnitData = data;
   window.currentUnitId = unitId;
 
-  if (String(unitId).startsWith('ocr_')) {
-    import('./engine/mock_exam_bank_data.js')
-      .then(({ ensureOcrMockBank }) => ensureOcrMockBank())
-      .catch(() => {});
-  }
-
   const lessonsList = data.lessons || data.subtopics;
   if (!data || !lessonsList || lessonsList.length === 0) {
     container.innerHTML = `
@@ -2837,7 +2829,7 @@ export async function renderLessonsView(options = {}) {
 
     // Call the lesson renderer on demand (pre-warmed after boot for instant tap response)
     const { renderLesson } = await import('./engine/lesson_renderer.js');
-    renderLesson(sub);
+    await renderLesson(sub);
 
     // Attach draft preservation to student response boxes in this lesson
     if (typeof window.initDraftPreservation === 'function') {
@@ -2993,6 +2985,9 @@ export async function renderLessonsView(options = {}) {
     window.updateHeaderBackBtn('lessons');
   }
 
+  const { renderUnitHomeTabHTML, hydrateUnitHomeCoverTour } = await import(
+    './engine/home_renderer.js'
+  );
   container.innerHTML = renderUnitHomeTabHTML(data, unitId, {
     videoLibraryHTML: renderUnitVideoLibraryHTML(data, unitId),
   });

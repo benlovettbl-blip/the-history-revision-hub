@@ -11,7 +11,7 @@
 
 import './aqa_historic_environment.css';
 import { resolveAudioUrl, resolvePdfUrl } from './engine/assets.js';
-import { canAccessUnitPdfs, isStaffModeActive } from './data/unit_resources_catalog.js';
+import { canAccessUnitPdfs, isStaffModeActive } from './data/staff_access.js';
 import { tryConfigureIosPlaybackSession } from './engine/ios_audio_unlock.js';
 
 const siteCache = new Map();

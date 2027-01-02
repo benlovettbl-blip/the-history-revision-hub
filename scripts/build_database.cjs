@@ -324,3 +324,13 @@ function mergeUnitVideoSidecar(unitId, unitData) {
 }
 
 buildDatabase();
+
+try {
+  const { execFileSync } = require('node:child_process');
+  const sliceScript = path.join(__dirname, 'build_unit_runtime_slices.cjs');
+  if (fs.existsSync(sliceScript)) {
+    execFileSync(process.execPath, [sliceScript], { stdio: 'inherit' });
+  }
+} catch (err) {
+  console.warn(`⚠️  build_unit_runtime_slices.cjs post-hook warning: ${err.message}`);
+}

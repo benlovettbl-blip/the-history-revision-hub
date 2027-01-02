@@ -471,6 +471,68 @@ export function bindEvents() {
     window.syncDisplayAccessBadge = syncDisplayAccessBadge;
   }
 
+  // Lightweight Typing Mode header toggle shim (hydrates full laptop_mode.js lazily on click)
+  const laptopModeBtn = document.getElementById('btn-laptop-mode');
+  const typingActivePill = document.getElementById('btn-typing-mode-active-pill');
+  const applyLiteLaptopModeUi = (enabled) => {
+    document.body.classList.toggle('hh-laptop-mode-active', enabled);
+    if (laptopModeBtn) {
+      laptopModeBtn.classList.toggle('active', enabled);
+      laptopModeBtn.classList.toggle('is-active', enabled);
+      laptopModeBtn.setAttribute('aria-pressed', enabled ? 'true' : 'false');
+      const lbl = document.getElementById('laptop-mode-label');
+      if (lbl) lbl.textContent = enabled ? 'Typing Mode: ON' : 'Typing Mode';
+    }
+    if (typingActivePill) {
+      typingActivePill.style.display = enabled ? 'inline-flex' : 'none';
+    }
+    syncDisplayAccessBadge();
+  };
+  try {
+    if (localStorage.getItem('hh_laptop_mode_enabled') === 'true') {
+      applyLiteLaptopModeUi(true);
+    }
+  } catch (_) {}
+  const onLiteLaptopToggle = (forceDisable = false) => {
+    if (window.hhLaptopMode) return; // Full laptop_mode.js handler already bound
+    let cur = false;
+    try {
+      cur = localStorage.getItem('hh_laptop_mode_enabled') === 'true';
+    } catch (_) {}
+    const next = forceDisable ? false : !cur;
+    try {
+      localStorage.setItem('hh_laptop_mode_enabled', next ? 'true' : 'false');
+    } catch (_) {}
+    applyLiteLaptopModeUi(next);
+    import('./engine/laptop_mode.js')
+      .then((m) => {
+        if (typeof m.initGlobalLaptopModeHeader === 'function') m.initGlobalLaptopModeHeader();
+        if (
+          next &&
+          typeof m.initLaptopModeForLesson === 'function' &&
+          window.currentActiveLesson &&
+          document.getElementById('content-area')
+        ) {
+          m.initLaptopModeForLesson({
+            container: document.getElementById('content-area'),
+            unitData: window.currentUnitData || null,
+            unitId: window.currentUnitId || '',
+            lesson: window.currentActiveLesson,
+            lessonIndex: Number(window.currentLessonIndex || 0),
+          });
+        }
+      })
+      .catch(() => {});
+  };
+  if (laptopModeBtn && laptopModeBtn.dataset.hhLiteLaptopBound !== '1') {
+    laptopModeBtn.dataset.hhLiteLaptopBound = '1';
+    laptopModeBtn.addEventListener('click', () => onLiteLaptopToggle(false));
+  }
+  if (typingActivePill && typingActivePill.dataset.hhLiteLaptopBound !== '1') {
+    typingActivePill.dataset.hhLiteLaptopBound = '1';
+    typingActivePill.addEventListener('click', () => onLiteLaptopToggle(true));
+  }
+
   // Unified Display & Access Popover legacy fallback (native popover="auto" handles modern browsers)
   const displayAccessBtn = document.getElementById('btn-display-access');
   const displayAccessPopover = document.getElementById('display-access-popover');

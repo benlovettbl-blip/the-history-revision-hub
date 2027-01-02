@@ -5,6 +5,8 @@
  * Auto-upgraded voiced Layer 3 sources, and Cinema Stage "Study in Unit" links.
  */
 
+import { resolveOriginalAssetPath } from '../engine/assets.js';
+
 /**
  * Gallery items awaiting Gemini Studio Voice synthesis.
  * Cleared on 12 Dec 2026 after TTS-018 Wave 1 Studio compilation.
@@ -2183,7 +2185,7 @@ export function getLessonsForMasterpiece(masterpieceId) {
 }
 
 export function findMasterpieceByImagePath(imgPath = '') {
-  const raw = String(imgPath || '').trim();
+  const raw = String(resolveOriginalAssetPath(imgPath) || '').trim();
   if (!raw) return null;
   const stem = raw
     .split('?')[0]
@@ -2206,7 +2208,7 @@ export function findMasterpieceByImagePath(imgPath = '') {
 }
 
 export function findMasterpieceByExactImagePath(imgPath = '') {
-  const raw = String(imgPath || '').trim();
+  const raw = String(resolveOriginalAssetPath(imgPath) || '').trim();
   if (!raw) return null;
   const stem = raw
     .split('?')[0]

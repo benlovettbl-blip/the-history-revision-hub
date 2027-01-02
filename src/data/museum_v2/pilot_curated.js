@@ -20,7 +20,36 @@ import { isKs2UnitId } from '../../utils/ks2_mode.js';
 import { ALL_UNIT_CURATED } from './units/index.js';
 import { KS1_MUSEUM_CURATED, KS1_MUSEUM_UNIT_IDS, getKs1MuseumUnitMeta } from './units/ks1_museum.js';
 import { THE_SHOAH_COLLECTION_META, THE_SHOAH_CURATED } from './units/the_shoah.js';
-import { MUSEUM_V2_AUDIO_CLOSE_LOOKS } from './audio_close_looks.js';
+import { MUSEUM_V2_AUDIO_CLOSE_LOOK_IDS } from './audio_close_look_ids.js';
+
+let audioCloseLooksCache = null;
+let audioCloseLooksPromise = null;
+
+export function getMuseumV2AudioCloseLookSync(exhibitId) {
+  if (!audioCloseLooksCache || !exhibitId) return null;
+  return audioCloseLooksCache[String(exhibitId).trim()] || null;
+}
+
+export async function loadMuseumV2AudioCloseLook(exhibitId) {
+  const cleanId = String(exhibitId || '').trim();
+  if (!cleanId) return null;
+  if (!MUSEUM_V2_AUDIO_CLOSE_LOOK_IDS.has(cleanId)) return null;
+  if (audioCloseLooksCache) return audioCloseLooksCache[cleanId] || null;
+  if (!audioCloseLooksPromise) {
+    audioCloseLooksPromise = import('./audio_close_looks.js')
+      .then((m) => {
+        audioCloseLooksCache = m.MUSEUM_V2_AUDIO_CLOSE_LOOKS || {};
+        return audioCloseLooksCache;
+      })
+      .catch((err) => {
+        audioCloseLooksPromise = null;
+        console.warn('[MuseumV2] Failed to load audio close-looks:', err);
+        return {};
+      });
+  }
+  const map = await audioCloseLooksPromise;
+  return map[cleanId] || null;
+}
 import {
   getBridgedLessonsForExhibit,
   getCrossBoardMuseumBridge,
@@ -925,7 +954,8 @@ export function getMuseumV2Exhibits({ unitId = 'ALL', ks1Only = false, ks2Only =
           isCuratedV2: true,
           lessons: filteredLessons,
           connected: filteredConnected,
-          storyTour: MUSEUM_V2_AUDIO_CLOSE_LOOKS[rawKs1.id] || null,
+          hasStoryTour: MUSEUM_V2_AUDIO_CLOSE_LOOK_IDS.has(rawKs1.id),
+          storyTour: getMuseumV2AudioCloseLookSync(rawKs1.id),
         });
       }
       continue;
@@ -938,7 +968,8 @@ export function getMuseumV2Exhibits({ unitId = 'ALL', ks1Only = false, ks2Only =
           tone: 'solemn',
           hideLabelPrompt: '',
           connected: [],
-          storyTour: MUSEUM_V2_AUDIO_CLOSE_LOOKS[rawShoah.id] || null,
+          hasStoryTour: MUSEUM_V2_AUDIO_CLOSE_LOOK_IDS.has(rawShoah.id),
+          storyTour: getMuseumV2AudioCloseLookSync(rawShoah.id),
         });
       }
       continue;
@@ -986,7 +1017,8 @@ export function getMuseumV2Exhibits({ unitId = 'ALL', ks1Only = false, ks2Only =
         archiveUrl: inst?.url || '',
         lessons: filteredLessons,
         connected: filteredConnected,
-        storyTour: MUSEUM_V2_AUDIO_CLOSE_LOOKS[rawEx.id] || null,
+        hasStoryTour: MUSEUM_V2_AUDIO_CLOSE_LOOK_IDS.has(rawEx.id),
+        storyTour: getMuseumV2AudioCloseLookSync(rawEx.id),
       });
     }
   }

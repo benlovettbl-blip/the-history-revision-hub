@@ -14,7 +14,10 @@
  *  - Key Stage 2 / Key Stage 3 fallback tasks where `exam_practice` is read
  */
 
-import { WORKBOOK_PAGE_MAP, getWorkbookPageAnchor } from './workbook_page_map.js';
+import {
+  getWorkbookUnitMapSync,
+  getWorkbookPageAnchorSync as getWorkbookPageAnchor,
+} from '../data/unit_runtime_loader.js';
 import {
   getCanonicalGcsePaperCode,
   getRecommendedExamMins,
@@ -221,9 +224,10 @@ export function resolveWorkbookTaskMeta(unitId, lessonId, qObj, qText, qIdx, les
     if (qObj?.workbook_badge) {
       return { inWorkbook: true, label: qObj.workbook_badge };
     }
+    const eeeWb = getWorkbookUnitMapSync('eee');
     const mapEntry =
-      WORKBOOK_PAGE_MAP?.eee?.[lessonId] ||
-      WORKBOOK_PAGE_MAP?.eee?.[`lesson_${ktNum}_${lNum}`];
+      eeeWb?.[lessonId] ||
+      eeeWb?.[`lesson_${ktNum}_${lNum}`];
     const examPg = mapEntry?.endPage || (lNum === 4 ? 11 : 1 + lNum * 2);
     const booklet = mapEntry?.booklet || `Key Topic ${ktNum} Booklet (16p)`;
     if (qIdx === 1 && (type.includes('feature') || type.includes('2m') || tariff.includes('2 mark'))) {
@@ -233,9 +237,10 @@ export function resolveWorkbookTaskMeta(unitId, lessonId, qObj, qText, qIdx, les
   }
 
   if (unitId === 'weimar_nazi_germany' || unitId === 'russia_soviet_union' || unitId === 'maos_china') {
+    const p3Wb = getWorkbookUnitMapSync(unitId);
     const mapEntry =
-      WORKBOOK_PAGE_MAP?.[unitId]?.[lessonId] ||
-      WORKBOOK_PAGE_MAP?.[unitId]?.[`lesson_${ktNum}_${lNum}`];
+      p3Wb?.[lessonId] ||
+      p3Wb?.[`lesson_${ktNum}_${lNum}`];
     const startPg = mapEntry?.page ? mapEntry.page + 1 : 2 + lNum * 3;
     const endPg = mapEntry?.endPage || startPg + 1;
     const booklet = mapEntry?.booklet ? ` (${mapEntry.booklet})` : '';
@@ -278,10 +283,11 @@ export function resolveWorkbookTaskMeta(unitId, lessonId, qObj, qText, qIdx, les
   }
 
   if (unitId === 'cme_new') {
+    const cmeWb = getWorkbookUnitMapSync('cme_new');
     const mapEntry =
-      WORKBOOK_PAGE_MAP?.cme_new?.[lessonId] ||
-      WORKBOOK_PAGE_MAP?.cme_new?.[`lesson_${lNum}`] ||
-      WORKBOOK_PAGE_MAP?.cme_new?.[`lesson_${ktNum}_${lNum}`];
+      cmeWb?.[lessonId] ||
+      cmeWb?.[`lesson_${lNum}`] ||
+      cmeWb?.[`lesson_${ktNum}_${lNum}`];
     const examStartPg =
       mapEntry?.examPage || mapEntry?.endPage || (mapEntry?.page ? mapEntry.page + 1 : 3);
     const booklet = mapEntry?.booklet || 'Key Topic Booklet';
@@ -295,9 +301,10 @@ export function resolveWorkbookTaskMeta(unitId, lessonId, qObj, qText, qIdx, les
   }
 
   if (unitId === 'usa') {
+    const usaWb = getWorkbookUnitMapSync('usa');
     const mapEntry =
-      WORKBOOK_PAGE_MAP?.usa?.[lessonId] ||
-      WORKBOOK_PAGE_MAP?.usa?.[`lesson_${ktNum}_${lNum}`];
+      usaWb?.[lessonId] ||
+      usaWb?.[`lesson_${ktNum}_${lNum}`];
     const startPg = mapEntry?.page ? mapEntry.page + 1 : 2 + lNum * 3;
     const endPg = mapEntry?.endPage || startPg + 1;
     const booklet = mapEntry?.booklet ? ` (${mapEntry.booklet})` : '';
@@ -336,9 +343,10 @@ export function resolveWorkbookTaskMeta(unitId, lessonId, qObj, qText, qIdx, les
   }
 
   if (unitId === 'cold_war') {
+    const cwWb = getWorkbookUnitMapSync('cold_war');
     const mapEntry =
-      WORKBOOK_PAGE_MAP?.cold_war?.[lessonId] ||
-      WORKBOOK_PAGE_MAP?.cold_war?.[`lesson_${lNum}`];
+      cwWb?.[lessonId] ||
+      cwWb?.[`lesson_${lNum}`];
     if (mapEntry?.page) {
       const booklet = mapEntry.booklet || 'Pupil Workbook';
       return { inWorkbook: true, label: `In Printed Workbook • Page ${mapEntry.page + 1} (${booklet})` };
@@ -373,7 +381,7 @@ export function resolveWorkbookTaskMeta(unitId, lessonId, qObj, qText, qIdx, les
     };
   }
 
-  const unitWbMap = WORKBOOK_PAGE_MAP?.[unitId];
+  const unitWbMap = getWorkbookUnitMapSync(unitId);
   if (unitWbMap || UNITS_WITH_COMPANION_WORKBOOKS.has(unitId)) {
     const mapEntry = unitWbMap
       ? unitWbMap[lessonId] ||

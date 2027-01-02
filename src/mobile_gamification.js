@@ -12,8 +12,8 @@ import {
   getScopedMuseumStats,
   getUnitCabinetProgress,
   refreshVisibleMuseumPills,
-} from './engine/museum_archive.js';
-import { isMuseumExcludedUnit } from './data/unit_relics.js';
+} from './engine/museum_state_lite.js';
+import { isMuseumExcludedUnit } from './data/unit_runtime_loader.js';
 import { loadRawTrapStore, saveRawTrapStore } from './engine/confidence_calibration.js';
 import { getManualDoneMap, setManualDoneMap } from './engine/lesson_progress.js';
 

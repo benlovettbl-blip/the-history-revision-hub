@@ -1,7 +1,12 @@
 import { formatMultiPartExamStemHtml } from './engine/exam_stem_formatter.js';
 import { getNormalizedExamQuestions } from './engine/exam_practice_adapter.js';
 import { resolvePdfUrl } from './engine/assets.js';
-import { canAccessUnitPdfs, isStaffModeActive } from './data/unit_resources_catalog.js';
+import { canAccessUnitPdfs, isStaffModeActive } from './data/staff_access.js';
+import {
+  ensureUnitMockBank,
+  isUnitMockBankLoaded,
+  unitHasMockBank,
+} from './engine/mock_exam_bank_data.js';
 import { isVerifiedPdf } from './verified_pdf_manifest.js';
 import { formatExamCopyForViewer } from './utils/pupil_exam_copy.js';
 
@@ -578,6 +583,16 @@ function buildOcrExtraExamItems(unitData) {
 
 export function renderExamPracticeZone(container, unitData, initialQuestion = null) {
   const requestedUnitId = String((unitData && unitData.id) || window.currentUnitId || '');
+  if (unitData && requestedUnitId && unitHasMockBank(requestedUnitId) && !isUnitMockBankLoaded(requestedUnitId)) {
+    container.innerHTML =
+      '<div style="text-align:center; padding: 40px; color:#64748b;">Loading practice questions…</div>';
+    ensureUnitMockBank(requestedUnitId).then(() => {
+      if (!container.isConnected) return;
+      if (window.currentUnitId && requestedUnitId && window.currentUnitId !== requestedUnitId) return;
+      renderExamPracticeZone(container, unitData, initialQuestion);
+    });
+    return;
+  }
   if (unitData && requestedUnitId.startsWith('ocr_') && !ocrExtraBankModule) {
     if (!ocrExtraBankPromise) {
       ocrExtraBankPromise = import('./engine/mock_exam_bank_ocr.js')

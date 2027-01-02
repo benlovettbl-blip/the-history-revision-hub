@@ -7,14 +7,22 @@ import {
 } from '../data/lesson_masterpiece_map.js';
 import { generateKeyIndividualEmbedHTML } from '../key_individuals.js';
 import { appStore } from './store.js';
-import { getAssetUrl, resolvePdfUrl } from './assets.js';
+import { getAssetUrl, resolvePdfUrl, hydrateDeferredLessonImages } from './assets.js';
 import {
   getSourceTourForAsset,
   isSolemnTour,
   isUnitSourceToursLoaded,
   preloadUnitSourceTours,
 } from './source_tour_engine.js';
-import { getWorkbookPageAnchor, getWorkbookTaskAnchor } from './workbook_page_map.js';
+import {
+  getWorkbookPageAnchorSync as getWorkbookPageAnchor,
+  getWorkbookTaskAnchorSync as getWorkbookTaskAnchor,
+  getLessonTextbookLocatorSync as getLessonTextbookLocator,
+  isStaffModeActive,
+  canAccessUnitPdfs,
+  getUnitCatalogEntrySync,
+  findMuseumExhibitByImageSync as findMuseumExhibitByImage,
+} from '../data/unit_runtime_loader.js';
 import { resolveLessonPdfSliceInfo, openSlicedLessonPdf } from './lesson_pdf_slicer.js';
 import {
   renderClassroomDeskLocatorHTML,
@@ -26,7 +34,6 @@ import {
 } from './stage_check_panel.js';
 import './teach_lesson_flow.js';
 import './teacher_classes_strip.js';
-import { getLessonTextbookLocator } from '../digital_textbook_reader.js';
 import { renderAudioPlaybackBar } from './speech.js';
 import { renderColdOpenLede } from './cold_open_engine.js';
 import {
@@ -38,7 +45,6 @@ import {
   formatInteractiveTimestamps,
   renderBlockVideoMicroPillHTML,
 } from './video_utils.js';
-import { isStaffModeActive, canAccessUnitPdfs, UNIT_RESOURCES_CATALOG } from '../data/unit_resources_catalog.js';
 import { resolvePostcardsForUnit } from '../data/postcards_helper.js';
 import { renderConsolidateStationHTML, initConsolidateStation } from './lesson_consolidate_station.js';
 import { getLessonCompletionInfo, toggleLessonManualDone } from './lesson_progress.js';
@@ -82,14 +88,8 @@ import {
   renderFurtherReadingShelfHTML,
   runPendingQuestionDeepLink,
 } from './share_utils.js';
-import { openUnifiedTeacherGuidance } from './teacher_guidance_modal.js';
-import { isOcrAncientUnit, renderAncientLesson } from './ancient_lesson_renderer.js';
-import { renderKs1Lesson } from './ks1_lesson_renderer.js';
-import { initLaptopModeForLesson } from './laptop_mode.js';
 import { isKs2UnitId, translateKs2SourceBadge } from '../utils/ks2_mode.js';
 import { isKs1UnitId, translateKs1SourceBadge } from '../utils/ks1_mode.js';
-import { openKs1CarpetPresenter } from '../ks1_carpet_presenter.js';
-import { openCpBritainAtlasModal } from '../cp_britain_whitechapel_atlas.js';
 import {
   isLocalHistoryPackEnabledForSchool,
   isExerciseBookMode,
@@ -109,9 +109,15 @@ import {
   renderEndOfLessonStretchSlotHTML,
   hydrateLessonExtensionSlots,
 } from '../extension_registry.js';
-import { renderLessonMuseumFieldFindHTML } from './museum_archive.js';
-import { findMuseumExhibitByImage } from '../data/unit_relics.js';
+import { renderLessonMuseumFieldFindHTML } from './museum_state_lite.js';
 import { getStepIntoForLesson } from '../data/step_into_catalog.js';
+
+function isOcrAncientUnitLite(unitId, activeUnit = null) {
+  const id = String(unitId || activeUnit?.id || '').trim().toLowerCase();
+  return id.startsWith('ocr_') || String(activeUnit?.exam_board || '').toUpperCase() === 'OCR';
+}
+
+const LAZY_IMG_PLACEHOLDER = 'data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7';
 
 function resolveMuseumPlateExhibit(imgPath, activeUnitId, isKs2Mode) {
   const match = findMuseumExhibitByImage(imgPath, activeUnitId);
@@ -156,7 +162,11 @@ function formatKs2SourceProvenanceHtml(formattedHtml, isKs2Mode) {
   return `${mainClue} <details class="ks2-museum-credit-toggle"><summary>🏛️ Museum credit</summary><span>${creditDetail}</span></details>`;
 }
 if (typeof window !== 'undefined' && !window.openUnifiedTeacherGuidance) {
-  window.openUnifiedTeacherGuidance = openUnifiedTeacherGuidance;
+  window.openUnifiedTeacherGuidance = async (...args) => {
+    const mod = await import('./teacher_guidance_modal.js');
+    window.openUnifiedTeacherGuidance = mod.openUnifiedTeacherGuidance;
+    return mod.openUnifiedTeacherGuidance(...args);
+  };
 }
 
 import {
@@ -482,7 +492,7 @@ export function renderLesson(lesson) {
       }
     });
   }
-  if (!isInfographicsManifestLoaded()) {
+  if (!isInfographicsManifestLoaded(tourUnitId)) {
     getInfographicsManifest().then((loadedManifest) => {
       if (
         loadedManifest &&
@@ -509,11 +519,19 @@ export function renderLesson(lesson) {
       new URLSearchParams(window.location.search).get('unit')
       : null) ||
     window.currentUnitId;
-  if (isOcrAncientUnit(unitId, activeUnit)) {
-    return renderAncientLesson(lesson, activeUnit, unitId);
+  if (isOcrAncientUnitLite(unitId, activeUnit)) {
+    const expectedLessonIdx = window.currentLessonIndex;
+    return import('./ancient_lesson_renderer.js').then((m) => {
+      if (window.currentUnitId !== unitId || window.currentLessonIndex !== expectedLessonIdx) return;
+      return m.renderAncientLesson(lesson, activeUnit, unitId);
+    });
   }
   if (isKs1UnitId(unitId, activeUnit)) {
-    return renderKs1Lesson(lesson, activeUnit, unitId);
+    const expectedLessonIdx = window.currentLessonIndex;
+    return import('./ks1_lesson_renderer.js').then((m) => {
+      if (window.currentUnitId !== unitId || window.currentLessonIndex !== expectedLessonIdx) return;
+      return m.renderKs1Lesson(lesson, activeUnit, unitId);
+    });
   }
   const isCme =
     unitId === 'cme_new' ||
@@ -1035,7 +1053,7 @@ export function renderLesson(lesson) {
           printItems.push(
             `<button type="button" class="hh-menu-item btn-ks2-worksheet-launcher" onclick="window.openKs2WorksheetModal && window.openKs2WorksheetModal('${lesson.id}', ${currentIndex}, '${unitId}')" title="${allowFullPdfs ? 'Open Lesson Worksheet &amp; Full Illustrated Workbook (PDF &amp; Print)' : 'Open Printable Lesson Worksheet (PDF &amp; Print)'}"><i class="fa-solid fa-file-lines" style="color: #2563eb;"></i> <span>${allowFullPdfs ? 'Worksheet &amp; Workbook' : 'Lesson Worksheet (PDF)'}</span></button>`,
           );
-          const unitCatalogEntry = UNIT_RESOURCES_CATALOG[unitId];
+          const unitCatalogEntry = getUnitCatalogEntrySync(unitId);
           const sowHref = unitCatalogEntry?.schemeOfWork?.pdfUrl
             ? resolvePdfUrl(unitCatalogEntry.schemeOfWork.pdfUrl)
             : unitCatalogEntry?.schemeOfWork?.htmlUrl;
@@ -1760,7 +1778,7 @@ export function renderLesson(lesson) {
                       return `
                 <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 7px; padding: 10px; text-align: center;">
                   <div style="position: relative; width: 100%; display: flex; justify-content: center;">
-                    <img src="${sourceImgUrl}" alt="${displayTitle}" loading="lazy" fetchpriority="low" decoding="async" data-action="${imgAction}" ${tourAttr} data-src="${sourceImgUrl}" class="archival-image" style="cursor: ${sourceTour ? 'pointer' : 'zoom-in'}; width: auto; max-width: 100%; max-height: ${isKs2 ? '360px' : '350px'}; object-fit: contain; display: block; border-radius: 6px;">
+                    <img src="${LAZY_IMG_PLACEHOLDER}" data-lazy-src="${sourceImgUrl}" alt="${displayTitle}" loading="lazy" fetchpriority="low" decoding="async" data-action="${imgAction}" ${tourAttr} data-src="${sourceImgUrl}" class="archival-image" style="cursor: ${sourceTour ? 'pointer' : 'zoom-in'}; width: auto; max-width: 100%; max-height: ${isKs2 ? '360px' : '350px'}; object-fit: contain; display: block; border-radius: 6px;">
                     ${tourOverlay}
                   </div>
                   ${tourCtaBtn}
@@ -3001,8 +3019,8 @@ export function renderLesson(lesson) {
           <div class="sc-lightbox-body">
             <div class="slide-compare-viewport is-lightbox">
               <div class="slide-compare-stage" tabindex="0" role="slider" aria-label="${escAttrSafe(scMeta.title || 'Visual comparison')}" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${Math.round(startSplit)}">
-                <img src="${scMeta.afterUrl}" alt="${escAttrSafe(scMeta.afterLabel || 'After')}" class="archival-image slide-compare-img slide-compare-after-img" draggable="false" />
-                <img src="${scMeta.beforeUrl}" alt="${escAttrSafe(scMeta.beforeLabel || 'Before')}" class="archival-image slide-compare-img slide-compare-before-img" draggable="false" style="clip-path: inset(0 ${100 - startSplit}% 0 0); -webkit-clip-path: inset(0 ${100 - startSplit}% 0 0);" />
+                <img src="${scMeta.afterUrl}" alt="${escAttrSafe(scMeta.afterLabel || 'After')}" loading="lazy" decoding="async" class="archival-image slide-compare-img slide-compare-after-img" draggable="false" />
+                <img src="${scMeta.beforeUrl}" alt="${escAttrSafe(scMeta.beforeLabel || 'Before')}" loading="lazy" decoding="async" class="archival-image slide-compare-img slide-compare-before-img" draggable="false" style="clip-path: inset(0 ${100 - startSplit}% 0 0); -webkit-clip-path: inset(0 ${100 - startSplit}% 0 0);" />
                 <div class="slide-compare-divider" style="left: ${startSplit}%;">
                   <div class="slide-compare-handle" title="Drag curtain left/right or use ArrowLeft / ArrowRight keys">
                     <i class="fa-solid fa-arrows-left-right" aria-hidden="true"></i>
@@ -3246,7 +3264,7 @@ export function renderLesson(lesson) {
               )
               .join('');
             const portraitHtml = it.portrait
-              ? `<div class="cw-deck-portrait"><img src="${getAssetUrl(it.portrait)}" alt="${escAttrSafe(it.title || '')}" /></div>`
+              ? `<div class="cw-deck-portrait"><img src="${getAssetUrl(it.portrait)}" alt="${escAttrSafe(it.title || '')}" loading="lazy" decoding="async" /></div>`
               : `<div class="cw-deck-num-badge">${safeIdx + 1}</div>`;
             stageEl.innerHTML = `
               <div class="cw-deck-top">
@@ -3880,7 +3898,7 @@ export function renderLesson(lesson) {
                 ? `<blockquote style="margin:6px 0 8px 0;padding:8px 11px;background:#fefce8;color:#1e293b;border-left:3.5px solid #b45309;border-radius:5px;font-size:0.86rem;line-height:1.48;font-style:italic;">&ldquo;${escHtmlSafe(st.quote)}&rdquo;</blockquote>`
                 : '';
               const portraitHtml = st.portrait
-                ? `<img src="${getAssetUrl(st.portrait)}" alt="${escAttrSafe(st.heading || st.title || '')}" style="width:52px;height:52px;border-radius:9px;object-fit:cover;object-position:center 20%;border:1.5px solid #fed7aa;flex-shrink:0;background:#f8fafc;" onerror="this.style.display='none'" />`
+                ? `<img src="${getAssetUrl(st.portrait)}" alt="${escAttrSafe(st.heading || st.title || '')}" loading="lazy" decoding="async" style="width:52px;height:52px;border-radius:9px;object-fit:cover;object-position:center 20%;border:1.5px solid #fed7aa;flex-shrink:0;background:#f8fafc;" onerror="this.style.display='none'" />`
                 : '';
               const bodyText = st.body || st.prose || st.summary || '';
               return `
@@ -4202,7 +4220,7 @@ export function renderLesson(lesson) {
         <figure class="interactive-hotspot-map-container stage-hook-map-card stage-hook-map-compact" id="${mapId}-wrapper">
           <div class="hotspot-map-viewport stage-hook-compact-viewport" id="${mapId}-viewport" title="Click map or any pin to open Interactive Map">
             <div class="hotspot-map-stage" style="position: relative; display: inline-block; max-width: 100%; max-height: ${stageImgMaxH}; line-height: 0; cursor: zoom-in;">
-              <img src="${mapImgSrc}" alt="${escMapAttr(mapBlock.title || 'Historical Map')}" width="1080" height="740" loading="eager" decoding="async" class="archival-image hotspot-stage-img" style="max-height: ${stageImgMaxH}; max-width: 100%; width: auto; height: auto; object-fit: contain; display: block; border-radius: 6px; user-select: none; -webkit-user-drag: none;" />
+              <img src="${Number(mIndex) > 0 ? LAZY_IMG_PLACEHOLDER : mapImgSrc}" ${Number(mIndex) > 0 ? `data-lazy-src="${mapImgSrc}" ` : ''}alt="${escMapAttr(mapBlock.title || 'Historical Map')}" width="1080" height="740" loading="lazy" fetchpriority="low" decoding="async" class="archival-image hotspot-stage-img" style="max-height: ${stageImgMaxH}; max-width: 100%; width: auto; height: auto; object-fit: contain; display: block; border-radius: 6px; user-select: none; -webkit-user-drag: none;" />
               ${hotspots
                 .map((spot, sIdx) => {
                   const isFirst = sIdx === 0;
@@ -5725,7 +5743,7 @@ export function renderLesson(lesson) {
             mediaCleanHtml = `
               <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 7px; padding: 10px; text-align: center;">
                 <div style="position: relative; width: 100%; display: flex; justify-content: center;">
-                  <img src="${rawSourceImgUrl}" alt="${sourceTitle || 'Source'}" loading="lazy" fetchpriority="low" decoding="async" data-action="${rawImgAction}" ${rawTourAttr} data-src="${rawSourceImgUrl}" ${rawSource.default_zoom || rawSource.defaultZoom || (rawSourceImgUrl && rawSourceImgUrl.includes('vesalius_fabrica_frontispiece')) ? `data-default-zoom="${rawSource.default_zoom || rawSource.defaultZoom || '2x'}"` : ''} class="archival-image" style="cursor: ${rawSourceTour ? 'pointer' : 'zoom-in'}; width: auto; max-width: 100%; max-height: ${isKs2 ? '360px' : '350px'}; object-fit: contain; display: block; border-radius: 6px;">
+                  <img src="${LAZY_IMG_PLACEHOLDER}" data-lazy-src="${rawSourceImgUrl}" alt="${sourceTitle || 'Source'}" loading="lazy" fetchpriority="low" decoding="async" data-action="${rawImgAction}" ${rawTourAttr} data-src="${rawSourceImgUrl}" ${rawSource.default_zoom || rawSource.defaultZoom || (rawSourceImgUrl && rawSourceImgUrl.includes('vesalius_fabrica_frontispiece')) ? `data-default-zoom="${rawSource.default_zoom || rawSource.defaultZoom || '2x'}"` : ''} class="archival-image" style="cursor: ${rawSourceTour ? 'pointer' : 'zoom-in'}; width: auto; max-width: 100%; max-height: ${isKs2 ? '360px' : '350px'}; object-fit: contain; display: block; border-radius: 6px;">
                   ${rawTourOverlay}
                 </div>
                 ${rawTourCtaBtn}
@@ -6330,6 +6348,13 @@ export function renderLesson(lesson) {
                 p.classList.toggle('is-hidden', !show);
                 if (show) {
                   p.removeAttribute('hidden');
+                  p.querySelectorAll('img[data-lazy-src]').forEach((im) => {
+                    const real = im.getAttribute('data-lazy-src');
+                    if (real) {
+                      im.src = real;
+                      im.removeAttribute('data-lazy-src');
+                    }
+                  });
                 } else {
                   p.setAttribute('hidden', 'hidden');
                 }
@@ -6400,7 +6425,7 @@ export function renderLesson(lesson) {
             : '';
           const visualPlatePaneHtml = `
             <div class="narrative-visual-plate plate-standard${isSvgPlate ? ' plate-svg-map' : ''}" style="${dualPlateStyle}">
-              <img class="archival-image" src="${getAssetUrl(effectiveImage)}" alt="${escAttrSafe(effectiveAlt)}" ${defaultToPlate ? '' : 'loading="lazy" fetchpriority="low" '}decoding="async" style="max-width: 100%; max-height: ${plateMaxImgHeight}; object-fit: contain; border-radius: 6px; box-shadow: 0 2px 6px rgba(0,0,0,0.12); border: 1px solid #cbd5e1; cursor: ${plateTour ? 'pointer' : 'zoom-in'}; display: block; margin: 0 auto;" data-action="${plateTour ? 'open-source-tour' : 'open-modal'}" ${plateTour ? `data-tour-id="${plateTour.id}"` : ''} data-src="${getAssetUrl(effectiveImage)}">
+              <img class="archival-image" src="${!defaultToPlate || index > 0 ? LAZY_IMG_PLACEHOLDER : getAssetUrl(effectiveImage)}" ${!defaultToPlate || index > 0 ? `data-lazy-src="${getAssetUrl(effectiveImage)}" ` : ''}alt="${escAttrSafe(effectiveAlt)}" loading="lazy" fetchpriority="low" decoding="async" style="max-width: 100%; max-height: ${plateMaxImgHeight}; object-fit: contain; border-radius: 6px; box-shadow: 0 2px 6px rgba(0,0,0,0.12); border: 1px solid #cbd5e1; cursor: ${plateTour ? 'pointer' : 'zoom-in'}; display: block; margin: 0 auto;" data-action="${plateTour ? 'open-source-tour' : 'open-modal'}" ${plateTour ? `data-tour-id="${plateTour.id}"` : ''} data-src="${getAssetUrl(effectiveImage)}">
               ${plateTourBtnHtml || plateMuseumBtnHtml ? `<div class="hh-plate-action-row no-print">${plateTourBtnHtml}${plateMuseumBtnHtml}</div>` : ''}
               ${effectiveCaption ? `<div class="narrative-plate-caption" style="font-size: 0.80rem; color: #475569; margin-top: 9px; font-style: italic; line-height: 1.42; max-width: 44ch; user-select: none;">${formatVisualPlateCaption(effectiveCaption)}</div>` : ''}
             </div>
@@ -6425,6 +6450,13 @@ export function renderLesson(lesson) {
                   p.classList.toggle('is-hidden', !show);
                   if (show) {
                     p.removeAttribute('hidden');
+                    p.querySelectorAll('img[data-lazy-src]').forEach((im) => {
+                      const real = im.getAttribute('data-lazy-src');
+                      if (real) {
+                        im.src = real;
+                        im.removeAttribute('data-lazy-src');
+                      }
+                    });
                   } else {
                     p.setAttribute('hidden', 'hidden');
                   }
@@ -6532,7 +6564,7 @@ export function renderLesson(lesson) {
               const tabMuseumBtnHtml = renderMuseumPlateActionHTML(tabMuseumMatches[tIdx], activePlateUnitId);
               return `
                 <div class="hh-plate-tab-pane${tIdx === 0 ? '' : ' is-hidden'}" id="${plateTabsId}-pane-${tIdx}" role="tabpanel" aria-labelledby="${plateTabsId}-tab-${tIdx}" data-plate-tab-pane="${tIdx}"${tIdx === 0 ? '' : ' hidden="hidden"'}>
-                  <img class="archival-image" src="${getAssetUrl(tabImg)}" alt="${escAttrSafe(tabAlt)}" ${index > 0 || tIdx > 0 ? 'loading="lazy" ' : ''}decoding="async" style="max-width: 100%; max-height: ${tabMaxH}; object-fit: contain; border-radius: 6px; box-shadow: 0 2px 6px rgba(0,0,0,0.12); border: 1px solid #cbd5e1; cursor: ${tabTour ? 'pointer' : 'zoom-in'}; display: block; margin: 0 auto;" data-action="${tabTour ? 'open-source-tour' : 'open-modal'}" ${tabTour ? `data-tour-id="${tabTour.id}"` : ''} data-src="${getAssetUrl(tabImg)}">
+                  <img class="archival-image" src="${index > 0 || tIdx > 0 ? LAZY_IMG_PLACEHOLDER : getAssetUrl(tabImg)}" ${index > 0 || tIdx > 0 ? `data-lazy-src="${getAssetUrl(tabImg)}" ` : ''}alt="${escAttrSafe(tabAlt)}" loading="lazy" fetchpriority="low" decoding="async" style="max-width: 100%; max-height: ${tabMaxH}; object-fit: contain; border-radius: 6px; box-shadow: 0 2px 6px rgba(0,0,0,0.12); border: 1px solid #cbd5e1; cursor: ${tabTour ? 'pointer' : 'zoom-in'}; display: block; margin: 0 auto;" data-action="${tabTour ? 'open-source-tour' : 'open-modal'}" ${tabTour ? `data-tour-id="${tabTour.id}"` : ''} data-src="${getAssetUrl(tabImg)}">
                   ${tabTourBtnHtml || tabMuseumBtnHtml ? `<div class="hh-plate-action-row no-print">${tabTourBtnHtml}${tabMuseumBtnHtml}</div>` : ''}
                   ${tabCaption ? `<div class="narrative-plate-caption" style="font-size: 0.80rem; color: #475569; margin-top: 9px; font-style: italic; line-height: 1.42; max-width: 44ch; user-select: none;">${formatVisualPlateCaption(tabCaption)}</div>` : ''}
                 </div>
@@ -6559,6 +6591,13 @@ export function renderLesson(lesson) {
                 p.classList.toggle('is-hidden', !show);
                 if (show) {
                   p.removeAttribute('hidden');
+                  p.querySelectorAll('img[data-lazy-src]').forEach((im) => {
+                    const real = im.getAttribute('data-lazy-src');
+                    if (real) {
+                      im.src = real;
+                      im.removeAttribute('data-lazy-src');
+                    }
+                  });
                 } else {
                   p.setAttribute('hidden', 'hidden');
                 }
@@ -6611,7 +6650,7 @@ export function renderLesson(lesson) {
             : '';
           visualPlateHtml = `
             <div class="${plateClass}" style="${legacyPlateInlineStyle}">
-              <img class="archival-image" src="${getAssetUrl(effectiveImage)}" alt="${escAttrSafe(effectiveAlt)}" ${index > 0 ? 'loading="lazy" ' : ''}decoding="async" style="max-width: 100%; max-height: ${plateMaxImgHeight}; object-fit: contain; border-radius: 6px; box-shadow: 0 2px 6px rgba(0,0,0,0.12); border: 1px solid #cbd5e1; cursor: ${plateTour ? 'pointer' : 'zoom-in'}; display: block; margin: 0 auto;" data-action="${plateTour ? 'open-source-tour' : 'open-modal'}" ${plateTour ? `data-tour-id="${plateTour.id}"` : ''} data-src="${getAssetUrl(effectiveImage)}">
+              <img class="archival-image" src="${index > 0 ? LAZY_IMG_PLACEHOLDER : getAssetUrl(effectiveImage)}" ${index > 0 ? `data-lazy-src="${getAssetUrl(effectiveImage)}" ` : ''}alt="${escAttrSafe(effectiveAlt)}" loading="lazy" fetchpriority="low" decoding="async" style="max-width: 100%; max-height: ${plateMaxImgHeight}; object-fit: contain; border-radius: 6px; box-shadow: 0 2px 6px rgba(0,0,0,0.12); border: 1px solid #cbd5e1; cursor: ${plateTour ? 'pointer' : 'zoom-in'}; display: block; margin: 0 auto;" data-action="${plateTour ? 'open-source-tour' : 'open-modal'}" ${plateTour ? `data-tour-id="${plateTour.id}"` : ''} data-src="${getAssetUrl(effectiveImage)}">
               ${singleTourBtnHtml || singleMuseumBtnHtml ? `<div class="hh-plate-action-row no-print">${singleTourBtnHtml}${singleMuseumBtnHtml}</div>` : ''}
               ${effectiveCaption ? `<div class="narrative-plate-caption" style="font-size: 0.80rem; color: #475569; margin-top: 9px; font-style: italic; line-height: 1.42; max-width: 44ch; user-select: none;">${formatVisualPlateCaption(effectiveCaption)}</div>` : ''}
             </div>
@@ -9643,6 +9682,7 @@ export function renderLesson(lesson) {
   html += `</div>`; // End lesson-content wrapper
 
   contentArea.innerHTML = html;
+  hydrateDeferredLessonImages(contentArea);
 
   try {
     initConsolidateStation(lesson);
@@ -9657,13 +9697,25 @@ export function renderLesson(lesson) {
       applyLocalHistoryTokens(contentArea);
       bindLocalHistoryCustomiserEvents(contentArea);
     }
-    initLaptopModeForLesson({
-      container: document.getElementById('content-area') || document,
-      unitData: activeUnit,
-      unitId,
-      lesson,
-      lessonIndex: Number(window.currentLessonIndex || 0),
-    });
+    let laptopEnabledSaved = false;
+    try {
+      laptopEnabledSaved = localStorage.getItem('hh_laptop_mode_enabled') === 'true';
+    } catch (_) {}
+    if (typeof window === 'undefined' || window.innerWidth >= 768 || laptopEnabledSaved) {
+      import('./laptop_mode.js')
+        .then((m) => {
+          if (typeof m.initLaptopModeForLesson === 'function') {
+            m.initLaptopModeForLesson({
+              container: document.getElementById('content-area') || document,
+              unitData: activeUnit,
+              unitId,
+              lesson,
+              lessonIndex: Number(window.currentLessonIndex || 0),
+            });
+          }
+        })
+        .catch(() => {});
+    }
     initLessonChromeV2({
       container: contentArea,
       isOcr: false,

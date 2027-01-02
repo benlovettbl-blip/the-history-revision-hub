@@ -20,7 +20,7 @@ import {
   getReadingSeoSlugList,
   buildCleanReadingPageTitle,
 } from './src/data/seo_routes.js';
-import { getLessonMockQuestions } from './src/engine/mock_exam_bank_data.js';
+import { getLessonMockQuestionsNode as getLessonMockQuestions } from './src/engine/mock_exam_bank_node.js';
 
 function stripPlainText(str = '') {
   return String(str)
@@ -367,7 +367,7 @@ function seoCoursePagesPlugin() {
     <meta name="twitter:title" content="${escapeHtml(route.seoTitle)}" />
     <meta name="twitter:description" content="${escapeHtml(route.metaDescription)}" />
     <meta name="twitter:image" content="${escapeHtml(ogImageUrl)}" />
-    <script>window.__initialUnitBootMap=window.__initialUnitBootMap||{};window.__initialUnitBootMap["${escapeHtml(route.unitId)}"]=fetch("/data/${escapeHtml(route.unitId)}.json").then(function(r){return r.ok?r.json():null;}).catch(function(){return null;});</script>
+    <script>window.__initialUnitBootMap=window.__initialUnitBootMap||{};window.__initialUnitBootMap["${escapeHtml(route.unitId)}"]=fetch("/data/${escapeHtml(route.unitId)}.json").then(function(r){return r.ok?r.json():null;}).catch(function(){return null;});window.__initialUnitRuntimeMap=window.__initialUnitRuntimeMap||{};window.__initialUnitRuntimeMap["${escapeHtml(route.unitId)}"]=fetch("/data/unit_runtime/${escapeHtml(route.unitId)}.json").then(function(r){return r.ok?r.json():null;}).catch(function(){return null;});</script>
     <script type="application/ld+json">${JSON.stringify(courseSchema)}</script>`;
 
         const unitHtml = baseHtml
@@ -712,7 +712,7 @@ function seoCoursePagesPlugin() {
     <meta name="twitter:title" content="${escapeHtml(lessonSeoTitle)}" />
     <meta name="twitter:description" content="${escapeHtml(lessonMetaDesc)}" />
     <meta name="twitter:image" content="${escapeHtml(lessonOgImage)}" />
-    <script>window.__initialUnitBootMap=window.__initialUnitBootMap||{};window.__initialUnitBootMap["${escapeHtml(route.unitId)}"]=fetch("/data/${escapeHtml(route.unitId)}.json").then(function(r){return r.ok?r.json():null;}).catch(function(){return null;});</script>
+    <script>window.__initialUnitBootMap=window.__initialUnitBootMap||{};window.__initialUnitBootMap["${escapeHtml(route.unitId)}"]=fetch("/data/${escapeHtml(route.unitId)}.json").then(function(r){return r.ok?r.json():null;}).catch(function(){return null;});window.__initialUnitRuntimeMap=window.__initialUnitRuntimeMap||{};window.__initialUnitRuntimeMap["${escapeHtml(route.unitId)}"]=fetch("/data/unit_runtime/${escapeHtml(route.unitId)}.json").then(function(r){return r.ok?r.json():null;}).catch(function(){return null;});</script>
     <script type="application/ld+json">${JSON.stringify(lessonSchema)}</script>`;
 
           const lessonHtml = baseHtml
@@ -2351,7 +2351,7 @@ export default defineConfig({
             },
             {
               name: 'shared-runtime',
-              test: /(?:src[\\/]data[\\/](?:seo_routes|iconic_lesson_visuals|unit_titles|unit_hero_diptychs)|src[\\/]engine[\\/](?:speech|video_utils|assets|share_utils|hero_launchpad|home_renderer)|src[\\/](?:data_parser|verified_pdf_manifest))\.js/,
+              test: /(?:src[\\/]data[\\/](?:seo_routes|iconic_lesson_visuals|unit_titles|unit_hero_diptychs)|src[\\/]engine[\\/](?:speech|video_utils|assets|share_utils|hero_launchpad)|src[\\/](?:data_parser|verified_pdf_manifest))\.js/,
               priority: 95,
             },
             {
@@ -2391,7 +2391,7 @@ export default defineConfig({
             },
             {
               name: 'exam-bank-p3',
-              test: /src[\\/]engine[\\/](mock_exam_bank_p3|mock_exam_bank_cold_war|mock_exam_bank_data)\.js/,
+              test: /src[\\/]engine[\\/](mock_exam_bank_p3|mock_exam_bank_cold_war)\.js/,
               priority: 80,
             },
             {
@@ -2481,7 +2481,7 @@ export default defineConfig({
             },
             {
               name: 'classroom-reader-tools',
-              test: /src[\\/](digital_textbook_reader|fbe_empire_atlas|engine[\\/](classroom_spotlight_and_locator|teacher_guidance_modal)|interactive_labs[\\/]lab_registry)\.js/,
+              test: /src[\\/](digital_textbook_reader|fbe_empire_atlas|engine[\\/]teacher_guidance_modal)\.js/,
               priority: 45,
             },
             {
@@ -2500,8 +2500,13 @@ export default defineConfig({
               priority: 44,
             },
             {
+              name: 'ancient-lesson-renderer',
+              test: /src[\\/]engine[\\/]ancient_lesson_renderer\.js/,
+              priority: 42.5,
+            },
+            {
               name: 'lesson-modes',
-              test: /src[\\/]engine[\\/](ancient_lesson_renderer|laptop_mode|writing_workspace)\.js/,
+              test: /src[\\/]engine[\\/](laptop_mode|writing_workspace)\.js/,
               priority: 42,
             },
             {
@@ -2525,8 +2530,13 @@ export default defineConfig({
               priority: 30,
             },
             {
+              name: 'search-and-controls',
+              test: /src[\\/](keyword_search|school_controls_modal)\.js/,
+              priority: 21,
+            },
+            {
               name: 'ui-modals-tools',
-              test: /src[\\/](engine[\\/](modals|share_utils)|keyword_search|diagnostic_benchmark|school_controls_modal)\.js/,
+              test: /src[\\/](engine[\\/](modals|share_utils)|diagnostic_benchmark)\.js/,
               priority: 20,
             },
           ],

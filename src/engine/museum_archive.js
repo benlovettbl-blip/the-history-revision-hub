@@ -16,7 +16,7 @@ import {
 } from './gallery_curator_stamps.js';
 import { isKs2ActiveContext, isKs2UnitId } from '../utils/ks2_mode.js';
 import { isKs1PortalSession, hasOnlyKs1PinnedUnits } from '../utils/ks1_mode.js';
-import { isStaffModeActive } from '../data/unit_resources_catalog.js';
+import { isStaffModeActive } from '../data/staff_access.js';
 import { resolveMuseumInstitution } from '../data/museum_institutions.js';
 import {
   ALL_PILOT_UNIT_IDS,

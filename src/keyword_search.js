@@ -5,10 +5,24 @@
  */
 
 import {
-  UNIT_RESOURCES_CATALOG,
   isStaffModeActive,
   canAccessUnitPdfs,
-} from './data/unit_resources_catalog.js';
+} from './data/staff_access.js';
+
+let _unitResourcesCatalogCache = null;
+let _unitResourcesCatalogPromise = null;
+function ensureResourcesCatalogLoaded() {
+  if (_unitResourcesCatalogCache) return Promise.resolve(_unitResourcesCatalogCache);
+  if (!_unitResourcesCatalogPromise) {
+    _unitResourcesCatalogPromise = import('./data/unit_resources_catalog.js')
+      .then((mod) => {
+        _unitResourcesCatalogCache = mod.UNIT_RESOURCES_CATALOG || {};
+        return _unitResourcesCatalogCache;
+      })
+      .catch(() => ({}));
+  }
+  return _unitResourcesCatalogPromise;
+}
 import { isUnitAllowedForSchool } from './engine/school_config.js';
 import { isVerifiedPdf } from './verified_pdf_manifest.js';
 import { isKs2ActiveContext, isKs2UnitId } from './utils/ks2_mode.js';
@@ -944,7 +958,8 @@ export function buildKeywordSearchIndex(db) {
 
   // 6. Index Canonical PDFs, Booklets, Editions, Infographics & Staff Resources from UNIT_RESOURCES_CATALOG
   const manifestMap = (typeof window !== 'undefined' && window.__INFOGRAPHICS_MANIFEST__) || {};
-  for (const [unitId, cat] of Object.entries(UNIT_RESOURCES_CATALOG)) {
+  const resourcesCatalog = _unitResourcesCatalogCache || {};
+  for (const [unitId, cat] of Object.entries(resourcesCatalog)) {
     const unitTitle = cat.unitTitle || getCleanUnitTitle(unitId, {});
     const stageBadge = getYearStageBadge(unitId);
     const unitData = db?.[unitId]?.data || db?.[unitId] || {};
@@ -2486,6 +2501,24 @@ export function openKeywordSearch(initialQuery = '') {
     }
   }
 
+  // Lazily hydrate full UNIT_RESOURCES_CATALOG & full infographics manifest only when Search opens
+  if (!_unitResourcesCatalogCache) {
+    Promise.all([
+      ensureResourcesCatalogLoaded(),
+      typeof window !== 'undefined' && typeof window.getInfographicsManifest === 'function'
+        ? window.getInfographicsManifest().catch(() => null)
+        : Promise.resolve(null),
+    ]).then(() => {
+      const latestDb = (window.state && window.state.db) || window.db;
+      if (latestDb && Object.keys(latestDb).length > 0) {
+        searchIndex = buildKeywordSearchIndex(latestDb);
+        if (modal.open && input.value.trim().length >= 2) {
+          renderSearchResults(input.value);
+        }
+      }
+    });
+  }
+
   if (typeof modal.showModal === 'function') {
     if (!modal.open) modal.showModal();
   } else {
@@ -2617,6 +2650,9 @@ export function initKeywordSearch(db = null, { deferIndex = false } = {}) {
 
   if (!isInitialized) {
     isInitialized = true;
+    if (typeof window !== 'undefined') {
+      window.__hhKeywordSearchLoaded = true;
+    }
 
     // Global keyboard shortcut: Ctrl+K / Cmd+K
     window.addEventListener('keydown', (e) => {

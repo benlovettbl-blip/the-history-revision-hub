@@ -30,7 +30,7 @@ import {
   getSentLabVerdict,
   submitLabFeedback,
 } from '../../engine/lab_feedback_widget.js';
-import { isStaffModeActive } from '../../data/unit_resources_catalog.js';
+import { isStaffModeActive } from '../../data/staff_access.js';
 
 function escHtml(str) {
   return String(str ?? '')

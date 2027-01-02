@@ -12,10 +12,12 @@
  */
 
 import { appStore } from './store.js';
-import { getUnitCatalogEntry, canAccessUnitPdfs } from '../data/unit_resources_catalog.js';
+import {
+  getUnitCatalogEntrySync as getUnitCatalogEntry,
+  canAccessUnitPdfs,
+} from '../data/unit_runtime_loader.js';
 import { getCanonicalGcsePaperCode } from './lesson_exam_practice_panel.js';
 import { normalizeLessonExamPractice } from './exam_practice_adapter.js';
-import { openKs2TeacherGuidanceModal } from './ks2_guidance.js';
 import { resolvePdfUrl } from './assets.js';
 import { isExerciseBookMode } from './school_config.js';
 import { isVerifiedPdf } from '../verified_pdf_manifest.js';
@@ -1123,6 +1125,7 @@ export async function openUnifiedTeacherGuidance(lessonId, lessonIndex, unitId, 
     '';
 
   if (isKs2UnitId(resolvedUnitId)) {
+    const { openKs2TeacherGuidanceModal } = await import('./ks2_guidance.js');
     openKs2TeacherGuidanceModal(lessonId, lessonIndex);
     return;
   }

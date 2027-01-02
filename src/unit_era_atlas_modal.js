@@ -7,7 +7,7 @@
  * top era tabs + Prev/Next Era stepper, Safari light-dismiss fallback, and 'M' shortcut.
  */
 
-import { UNIT_RESOURCES_CATALOG } from './data/unit_resources_catalog.js';
+import { getUnitCatalogEntrySync, ensureUnitRuntimeSlice } from './data/unit_runtime_loader.js';
 import { getAssetUrl } from './engine/assets.js';
 
 function escHtml(str) {
@@ -95,9 +95,13 @@ export function closeUnitEraAtlasModal() {
   }
 }
 
-export function openUnitEraAtlasModal(unitId, opts = {}) {
+export async function openUnitEraAtlasModal(unitId, opts = {}) {
   if (typeof document === 'undefined' || !unitId) return;
-  const entry = UNIT_RESOURCES_CATALOG[unitId];
+  let entry = getUnitCatalogEntrySync(unitId);
+  if (!entry) {
+    await ensureUnitRuntimeSlice(unitId);
+    entry = getUnitCatalogEntrySync(unitId);
+  }
   const eras = entry && Array.isArray(entry.eraAtlases) ? entry.eraAtlases : [];
   if (eras.length === 0) return;
 
@@ -448,8 +452,33 @@ export function initUnitEraAtlasHotkeys() {
     }
 
     const uid = window.currentUnitId;
-    if (!uid || BESPOKE_UNITS.has(uid)) return;
-    const entry = UNIT_RESOURCES_CATALOG[uid];
+    if (!uid) return;
+    if (BESPOKE_UNITS.has(uid)) {
+      // If bespoke module already registered its own hotkey listener, let it handle 'M'
+      if (
+        (uid === 'first_british_empire' && window._fbeAtlasHotkeysAttached) ||
+        (uid === 'american_west' && window._awAtlasHotkeysAttached) ||
+        (uid === 'crime_punishment' && window.__cpBritainAtlasHotkeysBound) ||
+        ((uid === 'cme_new' || uid === 'gcse_middle_east_1945_1995') && window._cmeHotkeysAttached)
+      ) {
+        return;
+      }
+      e.preventDefault();
+      if (uid === 'first_british_empire' && typeof window.openFbeEmpireAtlasModal === 'function') {
+        window.openFbeEmpireAtlasModal();
+      } else if (uid === 'american_west' && typeof window.openAwFrontierAtlasModal === 'function') {
+        window.openAwFrontierAtlasModal();
+      } else if (uid === 'crime_punishment' && typeof window.openCpBritainAtlasModal === 'function') {
+        window.openCpBritainAtlasModal();
+      } else if (
+        (uid === 'cme_new' || uid === 'gcse_middle_east_1945_1995') &&
+        typeof window.openCmeTheaterMapModal === 'function'
+      ) {
+        window.openCmeTheaterMapModal();
+      }
+      return;
+    }
+    const entry = getUnitCatalogEntrySync(uid);
     if (!entry || !Array.isArray(entry.eraAtlases) || entry.eraAtlases.length === 0) return;
 
     e.preventDefault();

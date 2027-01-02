@@ -22,7 +22,7 @@ import {
   buildUnitExamDirectory,
 } from './engine/mobile_exam_adapter.js';
 import { formatExamCopyForViewer } from './utils/pupil_exam_copy.js';
-import { isStaffModeActive } from './data/unit_resources_catalog.js';
+import { isStaffModeActive } from './data/staff_access.js';
 
 const trainerState = {
   unitId: 'cme_new',

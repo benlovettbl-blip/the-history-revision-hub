@@ -1,7 +1,7 @@
 import { appStore } from './store.js';
 import { isVerifiedPdf } from '../verified_pdf_manifest.js';
-import { getAssetUrl, resolvePdfUrl } from './assets.js';
-import { resolveCanonicalPdfUrl, isStaffModeActive, canAccessUnitPdfs } from '../data/unit_resources_catalog.js';
+import { getAssetUrl, resolvePdfUrl, resolveOriginalAssetPath } from './assets.js';
+import { resolveCanonicalPdfUrl, isStaffModeActive, canAccessUnitPdfs } from '../data/staff_access.js';
 import { notifyLessonProgressUpdated } from './lesson_progress.js';
 
 let glossaryPopover = null;
@@ -2464,9 +2464,10 @@ window.openModal = function (src, options = {}) {
     imgContainer.style.boxSizing = 'border-box';
   }
 
+  const resolvedModalSrc = resolveOriginalAssetPath(src);
   const img = document.createElement('img');
   imgRef = img;
-  img.src = src;
+  img.src = resolvedModalSrc;
   img.style.maxWidth = '90%';
   img.style.maxHeight = captionText ? '78vh' : '88%';
   img.style.objectFit = 'contain';

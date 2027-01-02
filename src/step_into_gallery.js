@@ -17,7 +17,7 @@ import { getAssetUrl } from './engine/assets.js';
 import { SITE_ORIGIN } from './data/seo_routes.js';
 import { isKs1PortalSession, hasOnlyKs1PinnedUnits } from './utils/ks1_mode.js';
 import { isKs2PortalSession, hasOnlyKs2PinnedUnits } from './utils/ks2_mode.js';
-import { isStaffModeActive } from './data/unit_resources_catalog.js';
+import { isStaffModeActive } from './data/staff_access.js';
 
 let activePlayerInstance = null;
 let activeOverlayEl = null;

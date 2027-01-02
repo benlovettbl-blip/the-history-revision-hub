@@ -2,7 +2,6 @@ import { cleanQuestionText } from '../data_parser.js';
 import { generateKeyIndividualEmbedHTML } from '../key_individuals.js';
 import { appStore } from './store.js';
 import { getAssetUrl } from './assets.js';
-import { WORKBOOK_PAGE_MAP, getWorkbookPageAnchor } from './workbook_page_map.js';
 import { renderAudioPlaybackBar } from './speech.js';
 import {
   parseDurationToSeconds,
@@ -13,7 +12,7 @@ import {
   formatInteractiveTimestamps,
   formatShortChannelBadge,
 } from './video_utils.js';
-import { isStaffModeActive, UNIT_RESOURCES_CATALOG } from '../data/unit_resources_catalog.js';
+import { isStaffModeActive, getUnitCatalogEntrySync } from '../data/unit_runtime_loader.js';
 import { formatExamCopyForViewer } from '../utils/pupil_exam_copy.js';
 import { renderConsolidateStationHTML, initConsolidateStation } from './lesson_consolidate_station.js';
 import {
@@ -25,7 +24,6 @@ import {
   getRecommendedExamMins,
   renderInlineTaskTimerBarHTML,
 } from './lesson_exam_practice_panel.js';
-import { getLessonMockQuestions } from './mock_exam_bank_data.js';
 import { buildComprehensiveVocabDict, highlightGlossaryInProse } from './disciplinary_glossary.js';
 import {
   createLessonNarrativeAnnotator,
@@ -4627,7 +4625,7 @@ export function openLessonEraAtlas(unitId, lessonIndex = 0, lessonTitle = '') {
     import('../cp_britain_whitechapel_atlas.js').then((m) => m.openCpBritainAtlasModal?.({ lessonIndex: idx }));
     return;
   }
-  if (UNIT_RESOURCES_CATALOG[unitId]?.eraAtlases?.length > 0) {
+  if (getUnitCatalogEntrySync(unitId)?.eraAtlases?.length > 0) {
     const lessons = Array.isArray(window.currentUnitLessons) ? window.currentUnitLessons : [];
     import('../unit_era_atlas_modal.js').then((m) =>
       m.openUnitEraAtlasModal?.(unitId, {
@@ -4792,7 +4790,7 @@ export function renderLessonLaunchpad({
       effectiveUnitId === 'first_british_empire' ||
       effectiveUnitId === 'american_west' ||
       isCpWhitechapel;
-    const hasCatalogAtlas = Boolean(UNIT_RESOURCES_CATALOG[effectiveUnitId]?.eraAtlases?.length > 0);
+    const hasCatalogAtlas = Boolean(getUnitCatalogEntrySync(effectiveUnitId)?.eraAtlases?.length > 0);
     if (isBespokeAtlas || hasCatalogAtlas) {
       const safeTitleJs = String(lesson.title || '')
         .replace(/\\/g, '\\\\')
@@ -5008,7 +5006,7 @@ export function renderSourceUtilityTaskHTML(task, lessonIndex, tIdx, unitId, les
           ${imgSrc
         ? `
             <div style="text-align: center; margin-bottom: 10px; background: #0f172a; border-radius: 6px; padding: 6px;">
-              <img src="${imgSrc}" alt="${sTitle}" style="max-height: 200px; max-width: 100%; object-fit: contain; border-radius: 4px; cursor: zoom-in;" data-action="open-modal" data-src="${imgSrc}" title="Click to zoom">
+              <img src="${imgSrc}" alt="${sTitle}" loading="lazy" decoding="async" style="max-height: 200px; max-width: 100%; object-fit: contain; border-radius: 4px; cursor: zoom-in;" data-action="open-modal" data-src="${imgSrc}" title="Click to zoom">
             </div>
           `
         : ''
@@ -7250,7 +7248,7 @@ export function renderPoetryDossiersHTML(poetryDossiers) {
           <!-- Poet Profile Header -->
           <div class="poet-profile-header" style="display: flex; flex-wrap: wrap; gap: 18px; align-items: flex-start; background: #faf8f5; border: 1px solid #e7dfd5; border-radius: 8px; padding: 18px; margin-bottom: 18px;">
             <div class="poet-portrait-col" style="flex: 0 0 115px; text-align: center;">
-              <img src="${poem.poet.portrait}" alt="${poem.poet.name}" style="width: 115px; height: 145px; object-fit: cover; border-radius: 6px; border: 1px solid #cbd5e1; box-shadow: 0 2px 6px rgba(0,0,0,0.12); cursor: zoom-in;" data-action="open-modal" data-src="${poem.poet.portrait}">
+              <img src="${poem.poet.portrait}" alt="${poem.poet.name}" loading="lazy" decoding="async" style="width: 115px; height: 145px; object-fit: cover; border-radius: 6px; border: 1px solid #cbd5e1; box-shadow: 0 2px 6px rgba(0,0,0,0.12); cursor: zoom-in;" data-action="open-modal" data-src="${poem.poet.portrait}">
               <small style="display: block; margin-top: 5px; font-size: 0.75rem; color: #64748b; font-weight: 600;">${poem.poet.lifespan}</small>
             </div>
             <div class="poet-bio-col" style="flex: 1; min-width: 240px;">
@@ -8786,12 +8784,13 @@ export const renderSingleStimulus = (stim, sIdx, uidSuffix = '') => {
               : stimContent
             : '';
 
+          const LAZY_STIM_GIF = 'data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7';
           let paneBodyHtml = '';
           if (stimImgUrl && hasWrittenBody) {
             paneBodyHtml = `
               <div class="p3-pane-body p3-pane-media-split">
                 <div class="p3-pane-thumb-side" data-action="open-modal" data-src="${stimImgUrl}" data-caption="${escStimAttr(modalCaption)}">
-                  <img src="${stimImgUrl}" alt="${escStimAttr(imgAltText)}" class="archival-image" data-action="open-modal" data-src="${stimImgUrl}" data-caption="${escStimAttr(modalCaption)}">
+                  <img src="${LAZY_STIM_GIF}" data-lazy-src="${stimImgUrl}" alt="${escStimAttr(imgAltText)}" loading="lazy" fetchpriority="low" decoding="async" class="archival-image" data-action="open-modal" data-src="${stimImgUrl}" data-caption="${escStimAttr(modalCaption)}">
                   <div class="p3-zoom-hint no-print">🔍 Click to enlarge</div>
                 </div>
                 <div class="archival-source-body p3-pane-prose">${formattedBodyHtml}</div>
@@ -8800,7 +8799,7 @@ export const renderSingleStimulus = (stim, sIdx, uidSuffix = '') => {
           } else if (stimImgUrl) {
             paneBodyHtml = `
               <div class="p3-pane-body p3-pane-img-only" data-action="open-modal" data-src="${stimImgUrl}" data-caption="${escStimAttr(modalCaption)}">
-                <img src="${stimImgUrl}" alt="${escStimAttr(imgAltText)}" class="archival-image" data-action="open-modal" data-src="${stimImgUrl}" data-caption="${escStimAttr(modalCaption)}">
+                <img src="${LAZY_STIM_GIF}" data-lazy-src="${stimImgUrl}" alt="${escStimAttr(imgAltText)}" loading="lazy" fetchpriority="low" decoding="async" class="archival-image" data-action="open-modal" data-src="${stimImgUrl}" data-caption="${escStimAttr(modalCaption)}">
                 <div class="p3-zoom-hint no-print">🔍 Click to enlarge</div>
               </div>
             `;

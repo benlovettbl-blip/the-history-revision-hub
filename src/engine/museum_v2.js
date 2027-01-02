@@ -20,6 +20,7 @@ import {
   getMuseumV2ExhibitById,
   getMuseumV2Exhibits,
   getMuseumV2UnitMeta,
+  loadMuseumV2AudioCloseLook,
 } from '../data/museum_v2/pilot_curated.js';
 
 const MUSEUM_TOUR_SPEED_KEY = 'hh_museum_tour_speed';
@@ -1092,7 +1093,10 @@ function renderLightboxContent(ex, options = {}) {
   });
 }
 
-export function openMuseumV2Exhibit(exhibitId, options = {}) {
+let museumOpenSeq = 0;
+
+export async function openMuseumV2Exhibit(exhibitId, options = {}) {
+  const mySeq = ++museumOpenSeq;
   stopTourAudio();
   const explicitUnit = String(options?.unitId || '').trim();
   if (isKs1Scope(explicitUnit) || String(exhibitId || '').trim().toLowerCase().startsWith('ks1_')) {
@@ -1133,10 +1137,31 @@ export function openMuseumV2Exhibit(exhibitId, options = {}) {
   state.tourBeatIdx = 0;
   state.tourHasStarted = false;
   state.tourEnded = false;
+
+  // Open immediately with image & plaque; hydrate lazy audio close-look script without losing gesture or racing
+  const needsLazyAudio = Boolean(ex.hasStoryTour && !ex.storyTour);
   renderLightboxContent(ex);
   if (!dlg.open) {
     dlg.showModal();
     dlg.focus({ preventScroll: true });
+  }
+  if (needsLazyAudio) {
+    // Synchronously unlock audio gesture on Safari/iOS before awaiting dynamic import
+    if (options?.autoPlayAudio && typeof Audio !== 'undefined') {
+      try {
+        const primer = new Audio();
+        primer.muted = true;
+        const p = primer.play();
+        if (p && typeof p.catch === 'function') p.catch(() => {});
+        primer.pause();
+      } catch (_) {}
+    }
+    const tour = await loadMuseumV2AudioCloseLook(ex.id);
+    if (mySeq !== museumOpenSeq || !dlg.open || state.activeExhibitId !== ex.id) return;
+    if (tour) {
+      ex.storyTour = tour;
+      renderLightboxContent(ex);
+    }
   }
   if (options?.autoPlayAudio && !state.hideLabelMode) {
     const playBtn = document.getElementById('mv2-tour-play');
@@ -1188,7 +1213,7 @@ async function renderStageBody() {
                 <p class="mv2-card-hook">${escapeHtml(ex.hook)}</p>
                 <div class="mv2-card-meta">
                   <span>${escapeHtml(ex.archiveName)}</span>
-                  <span class="mv2-card-cta">${ex.storyTour ? '&#127911; Audio Close-Look &rarr;' : 'Inspect &rarr;'}</span>
+                  <span class="mv2-card-cta">${ex.hasStoryTour || ex.storyTour ? '&#127911; Audio Close-Look &rarr;' : 'Inspect &rarr;'}</span>
                 </div>
               </div>
             </button>`,

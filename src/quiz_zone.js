@@ -8,8 +8,11 @@ import {
 } from './storage.js';
 import { state } from './state.js';
 import { recordRetrievalXp, recordFlashcardCardMastery } from './engine/study_xp_tracker.js';
-import { getUnitRelicCollection, isMuseumExcludedUnit } from './data/unit_relics.js';
-import { getUnitCabinetProgress } from './engine/museum_archive.js';
+import {
+  getUnitRelicCollectionSync as getUnitRelicCollection,
+  isMuseumExcludedUnit,
+} from './data/unit_runtime_loader.js';
+import { getUnitCabinetProgress } from './engine/museum_state_lite.js';
 import './engine/confidence_calibration.css';
 import {
   isCalibrationEnabled,
@@ -24,7 +27,7 @@ import {
 } from './engine/confidence_calibration.js';
 import { isKs2UnitId } from './utils/ks2_mode.js';
 import { filterAqaHeLessonQuiz } from './engine/aqa_he_cohort_filter.js';
-import { isPeopleStudioV2Unit } from './people_v2_data.js';
+import { isPeopleStudioV2Unit } from './data/people_v2_units.js';
 
 export function renderQuizZone(container, unitData) {
   // --- 1. DATA PREPARATION ---

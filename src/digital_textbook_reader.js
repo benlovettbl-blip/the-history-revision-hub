@@ -8,7 +8,7 @@
 
 import { state } from './state.js';
 import { getAssetUrl, resolvePdfUrl } from './engine/assets.js';
-import { canAccessUnitPdfs } from './data/unit_resources_catalog.js';
+import { canAccessUnitPdfs } from './data/staff_access.js';
 import { primeAudioElementForIos, tryConfigureIosPlaybackSession } from './engine/ios_audio_unlock.js';
 
 let sharedReaderAudioEl = null;

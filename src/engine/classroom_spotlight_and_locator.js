@@ -3,12 +3,16 @@
  * (Textbook Flipbook, Lesson/Unit Workbook PDFs, and Staff Homework/Cover links)
  */
 
-import { UNIT_RESOURCES_CATALOG, canAccessUnitPdfs } from '../data/unit_resources_catalog.js';
+import {
+  getUnitCatalogEntrySync,
+  canAccessUnitPdfs,
+  getWorkbookPageAnchorSync as getWorkbookPageAnchor,
+  getWorkbookTaskAnchorSync as getWorkbookTaskAnchor,
+  getLessonTextbookLocatorSync as getLessonTextbookLocator,
+} from '../data/unit_runtime_loader.js';
 import { isVerifiedPdf } from '../verified_pdf_manifest.js';
-import { getWorkbookPageAnchor, getWorkbookTaskAnchor } from './workbook_page_map.js';
 import { resolveAqaHistoricEnvironmentPackInfo, resolveTaskPageSliceInfo } from './lesson_pdf_slicer.js';
 import { resolvePdfUrl } from './assets.js';
-import { getLessonTextbookLocator } from '../digital_textbook_reader.js';
 import { isExerciseBookMode, isFrozenClassroomUnit } from './school_config.js';
 
 function escHtml(str) {
@@ -207,7 +211,7 @@ export function injectClassroomLocatorAndSpotlightStyles() {
 }
 
 function resolveWorkbookPdfForLesson(unitId, tbLoc) {
-  const cat = UNIT_RESOURCES_CATALOG[unitId];
+  const cat = getUnitCatalogEntrySync(unitId);
   if (!cat || !cat.workbook) return '';
   const wb = cat.workbook;
   if (Array.isArray(wb.editions) && wb.editions.length > 0) {

@@ -12,8 +12,8 @@ import {
   renderInlineTaskTimerBarHTML,
 } from './lesson_exam_practice_panel.js';
 import { renderSpeakableVocabChipHTML } from './lesson_renderer_helpers.js';
-import { resolvePdfUrl } from './assets.js';
-import { canAccessUnitPdfs } from '../data/unit_resources_catalog.js';
+import { getAssetUrl, resolvePdfUrl } from './assets.js';
+import { canAccessUnitPdfs } from '../data/staff_access.js';
 
 const ks2WbUnitCache = new Map();
 const ks2WbPendingFetches = new Map();
@@ -519,7 +519,7 @@ function buildTaskVisualInlineHtml(task) {
     return `
       <div class="ks2-visual-row">
         <div class="ks2-visual-frame ks2-visual-svg">
-          <img src="${escHtml(task.visualSvgUrl)}" alt="${escHtml(task.visualCaption || task.title)}" data-action="open-modal" data-src="${escHtml(task.visualSvgUrl)}" title="Click to enlarge diagram" />
+          <img src="${escHtml(getAssetUrl(task.visualSvgUrl))}" alt="${escHtml(task.visualCaption || task.title)}" loading="lazy" decoding="async" data-action="open-modal" data-src="${escHtml(getAssetUrl(task.visualSvgUrl))}" title="Click to enlarge diagram" />
           ${task.visualCaption ? `<div class="ks2-visual-cap"><strong>Diagram Clue:</strong> ${escHtml(task.visualCaption)} <span style="color:#0284c7;font-weight:700;">(Click image to zoom)</span></div>` : ''}
         </div>
       </div>
@@ -532,7 +532,7 @@ function buildTaskVisualInlineHtml(task) {
   if (hasSecondary) {
     cards.push(`
       <div class="ks2-visual-frame">
-        <img src="${escHtml(task.sourceImage2)}" alt="${escHtml(task.sourceAlt2 || task.sourceCaption2 || 'Primary Source A')}" data-action="open-modal" data-src="${escHtml(task.sourceImage2)}" title="Click to enlarge source" />
+        <img src="${escHtml(getAssetUrl(task.sourceImage2))}" alt="${escHtml(task.sourceAlt2 || task.sourceCaption2 || 'Primary Source A')}" loading="lazy" decoding="async" data-action="open-modal" data-src="${escHtml(getAssetUrl(task.sourceImage2))}" title="Click to enlarge source" />
         ${task.sourceCaption2 ? `<div class="ks2-visual-cap">${escHtml(task.sourceCaption2)}</div>` : ''}
       </div>
     `);
@@ -540,7 +540,7 @@ function buildTaskVisualInlineHtml(task) {
   if (hasPrimary) {
     cards.push(`
       <div class="ks2-visual-frame">
-        <img src="${escHtml(task.sourceImage)}" alt="${escHtml(task.sourceAlt || task.sourceCaption || task.title)}" data-action="open-modal" data-src="${escHtml(task.sourceImage)}" title="Click to enlarge source" />
+        <img src="${escHtml(getAssetUrl(task.sourceImage))}" alt="${escHtml(task.sourceAlt || task.sourceCaption || task.title)}" loading="lazy" decoding="async" data-action="open-modal" data-src="${escHtml(getAssetUrl(task.sourceImage))}" title="Click to enlarge source" />
         ${task.sourceCaption ? `<div class="ks2-visual-cap">${escHtml(task.sourceCaption)}${task.sourceClue ? `<br><span style="color:#78350f;">${escHtml(task.sourceClue)}</span>` : ''}</div>` : ''}
       </div>
     `);
@@ -552,7 +552,7 @@ function buildProjectorVisualExtractHtml(task) {
   if ((task.type === 'visual_investigation' || task.type === 'investigation') && task.visualSvgUrl) {
     return `
       <div class="proj-ks2-visual" style="display:flex;flex-direction:column;align-items:center;gap:10px;background:#ffffff;border:2px solid #cbd5e1;border-radius:12px;padding:14px;color:#0f172a;">
-        <img src="${escHtml(task.visualSvgUrl)}" alt="${escHtml(task.visualCaption || task.title)}" style="max-height:360px;max-width:100%;object-fit:contain;background:#ffffff;" />
+        <img src="${escHtml(getAssetUrl(task.visualSvgUrl))}" alt="${escHtml(task.visualCaption || task.title)}" loading="lazy" decoding="async" style="max-height:360px;max-width:100%;object-fit:contain;background:#ffffff;" />
         ${task.visualCaption ? `<div style="font-family:'Lexend',sans-serif;font-size:0.95rem;font-weight:700;color:#1e293b;text-align:center;">${escHtml(task.visualCaption)}</div>` : ''}
       </div>
     `;
@@ -562,7 +562,7 @@ function buildProjectorVisualExtractHtml(task) {
     if (task.sourceImage2) {
       blocks.push(`
         <div style="flex:1 1 260px;background:#ffffff;border:1px solid #cbd5e1;border-radius:10px;padding:10px;display:flex;flex-direction:column;align-items:center;gap:6px;color:#0f172a;">
-          <img src="${escHtml(task.sourceImage2)}" alt="${escHtml(task.sourceAlt2 || task.sourceCaption2 || 'Source A')}" style="max-height:280px;max-width:100%;object-fit:contain;" />
+          <img src="${escHtml(getAssetUrl(task.sourceImage2))}" alt="${escHtml(task.sourceAlt2 || task.sourceCaption2 || 'Source A')}" loading="lazy" decoding="async" style="max-height:280px;max-width:100%;object-fit:contain;" />
           ${task.sourceCaption2 ? `<div style="font-family:'Lexend',sans-serif;font-size:0.86rem;line-height:1.4;color:#334155;">${escHtml(task.sourceCaption2)}</div>` : ''}
         </div>
       `);
@@ -570,7 +570,7 @@ function buildProjectorVisualExtractHtml(task) {
     if (task.sourceImage) {
       blocks.push(`
         <div style="flex:1 1 260px;background:#ffffff;border:1px solid #cbd5e1;border-radius:10px;padding:10px;display:flex;flex-direction:column;align-items:center;gap:6px;color:#0f172a;">
-          <img src="${escHtml(task.sourceImage)}" alt="${escHtml(task.sourceAlt || task.sourceCaption || 'Primary Evidence')}" style="max-height:280px;max-width:100%;object-fit:contain;" />
+          <img src="${escHtml(getAssetUrl(task.sourceImage))}" alt="${escHtml(task.sourceAlt || task.sourceCaption || 'Primary Evidence')}" loading="lazy" decoding="async" style="max-height:280px;max-width:100%;object-fit:contain;" />
           ${task.sourceCaption ? `<div style="font-family:'Lexend',sans-serif;font-size:0.86rem;line-height:1.4;color:#334155;">${escHtml(task.sourceCaption)}</div>` : ''}
         </div>
       `);

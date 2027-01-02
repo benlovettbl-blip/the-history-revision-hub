@@ -25,11 +25,8 @@ const GCSE_UNIT_IDS = new Set([
   'weimar_nazi_germany',
 ]);
 
-const SOLEMN_PEOPLE_UNITS = new Set(['the_shoah']);
-
-export function isSolemnPeopleUnit(unitId) {
-  return SOLEMN_PEOPLE_UNITS.has(String(unitId || '').trim().toLowerCase());
-}
+import { isSolemnPeopleUnit, isPeopleStudioV2Unit } from './data/people_v2_units.js';
+export { isSolemnPeopleUnit, isPeopleStudioV2Unit };
 
 export function getPeopleUnitStage(unitId) {
   const id = String(unitId || '').trim().toLowerCase();
@@ -47,12 +44,6 @@ export function getPeopleUnitStage(unitId) {
     return 'gcse';
   }
   return 'ks3';
-}
-
-export function isPeopleStudioV2Unit(unitId) {
-  const id = String(unitId || '').trim().toLowerCase();
-  if (!id) return false;
-  return !id.startsWith('ks1_');
 }
 
 function normKey(raw) {

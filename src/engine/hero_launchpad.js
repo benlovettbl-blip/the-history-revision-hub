@@ -3,12 +3,11 @@ import { resolvePdfUrl } from './assets.js';
 import { hasVerifiedStaffSession } from './staff_auth.js';
 import { resolvePostcardsForUnit } from '../data/postcards_helper.js';
 import {
-  UNIT_RESOURCES_CATALOG,
-  getUnitCatalogEntry,
+  getUnitCatalogEntrySync as getUnitCatalogEntry,
   isStaffModeActive,
   canAccessUnitPdfs,
   resolveCanonicalPdfUrl,
-} from '../data/unit_resources_catalog.js';
+} from '../data/unit_runtime_loader.js';
 
 /**
  * Unit Sticky Classroom Bar & On-Demand Resource Drawers
@@ -19,7 +18,14 @@ import {
  *   Right: [ 📄 PDFs & Booklets ▾ ] [ 🖼️ Infographics ▾ ] [ 🎮 Games, Quiz & Timeline ▾ ] [ 📝 Exam Practice ]
  */
 
-export const CURRICULAR_PILLARS_CATALOG = UNIT_RESOURCES_CATALOG;
+export const CURRICULAR_PILLARS_CATALOG = new Proxy(
+  {},
+  {
+    get(_target, prop) {
+      return typeof prop === 'string' ? getUnitCatalogEntry(prop) : undefined;
+    },
+  },
+);
 
 if (typeof window !== 'undefined') {
   window.openCurricularPillar = function (htmlUrl, title, pdfUrl, badge) {
@@ -982,7 +988,7 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
     </div>
   `;
 
-  if (typeof window !== 'undefined' && !window.__INFOGRAPHICS_MANIFEST__) {
+  if (typeof window !== 'undefined' && !(window.__INFOGRAPHICS_MANIFEST__ && Array.isArray(window.__INFOGRAPHICS_MANIFEST__[unitId]))) {
     window.__hhStickyManifestHook = { unitId, unitData };
     if (!window.__hhStickyManifestListenerBound) {
       window.__hhStickyManifestListenerBound = true;

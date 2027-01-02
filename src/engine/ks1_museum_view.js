@@ -19,6 +19,7 @@ import {
 import {
   getMuseumV2ExhibitById,
   getMuseumV2Exhibits,
+  loadMuseumV2AudioCloseLook,
 } from '../data/museum_v2/pilot_curated.js';
 import { isKs1SfxEnabled, toggleKs1Sfx, playKs1Tap } from '../utils/ks1_sfx.js';
 
@@ -554,7 +555,10 @@ function renderKs1DialogContent(ex, options = {}) {
   });
 }
 
-export function openKs1MuseumObject(exhibitId, options = {}) {
+let ks1MuseumOpenSeq = 0;
+
+export async function openKs1MuseumObject(exhibitId, options = {}) {
+  const mySeq = ++ks1MuseumOpenSeq;
   stopKs1MuseumAudio();
   const explicitUnit = String(options?.unitId || '').trim();
   if (explicitUnit && isKs1UnitId(explicitUnit)) {
@@ -574,11 +578,30 @@ export function openKs1MuseumObject(exhibitId, options = {}) {
   ks1State.tourBeatIdx = 0;
   ks1State.tourHasStarted = false;
   ks1State.transcriptOpen = false;
+
+  const needsLazyAudio = Boolean(ex.hasStoryTour && !ex.storyTour);
   renderKs1DialogContent(ex);
 
   if (!dlg.open) {
     dlg.showModal();
     dlg.focus({ preventScroll: true });
+  }
+  if (needsLazyAudio) {
+    if (options?.autoPlayAudio && typeof Audio !== 'undefined') {
+      try {
+        const primer = new Audio();
+        primer.muted = true;
+        const p = primer.play();
+        if (p && typeof p.catch === 'function') p.catch(() => {});
+        primer.pause();
+      } catch (_) {}
+    }
+    const tour = await loadMuseumV2AudioCloseLook(ex.id);
+    if (mySeq !== ks1MuseumOpenSeq || !dlg.open || ks1State.activeObjectId !== ex.id) return;
+    if (tour) {
+      ex.storyTour = tour;
+      renderKs1DialogContent(ex);
+    }
   }
   if (options?.autoPlayAudio) {
     const playBtn = document.getElementById('ks1m-play-btn');
@@ -613,7 +636,7 @@ function renderKs1MuseumBody() {
               <p class="ks1m-card-hook">${esc(ex.hook)}</p>
               <div class="ks1m-card-foot">
                 <span class="ks1m-card-unit-tag">${esc(ex.unitTitle)}</span>
-                <span class="ks1m-card-cta">${ex.storyTour ? '<i class="fa-solid fa-headphones" aria-hidden="true"></i> Listen &amp; Look' : '<i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i> Look Closer'} &rarr;</span>
+                <span class="ks1m-card-cta">${ex.hasStoryTour || ex.storyTour ? '<i class="fa-solid fa-headphones" aria-hidden="true"></i> Listen &amp; Look' : '<i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i> Look Closer'} &rarr;</span>
               </div>
             </div>
           </button>`,

@@ -1,6 +1,6 @@
 import { getAssetUrl, resolveAudioUrl, resolvePdfUrl } from './engine/assets.js';
 import { tryConfigureIosPlaybackSession } from './engine/ios_audio_unlock.js';
-import { isStaffModeActive } from './data/unit_resources_catalog.js';
+import { isStaffModeActive } from './data/staff_access.js';
 import { LITERARY_FURTHER_READING, buildBookshopUkUrl } from './data/literary_further_reading.js';
 import {
   isReadingStoryCreditedLocally,

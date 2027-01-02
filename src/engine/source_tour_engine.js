@@ -12,7 +12,7 @@
  * Zero AI video hallucination; zero third-party iframe popups; zero runtime API cost.
  */
 
-import { getAssetUrl } from './assets.js';
+import { getAssetUrl, resolveOriginalAssetPath } from './assets.js';
 import {
   isIosOrAppleWebKit,
   registerAudioContext,
@@ -261,7 +261,7 @@ function extractTourImageBasename(p = '') {
  * Finds a registered Guided Documentary Tour for a given source image URL or ID.
  */
 export function getSourceTourForAsset(imageUrl = '', sourceId = '', opts = {}) {
-  const normUrl = String(imageUrl || '').toLowerCase();
+  const normUrl = String(resolveOriginalAssetPath(imageUrl) || '').toLowerCase();
   const normId = String(sourceId || '').toLowerCase();
   const allTours = Object.values(SOURCE_TOUR_REGISTRY);
 
