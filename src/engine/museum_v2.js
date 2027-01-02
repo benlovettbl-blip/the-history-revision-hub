@@ -1411,8 +1411,8 @@ export function renderMuseumV2View(unitId = 'ALL', options = {}) {
           ? `${unitCol.keyStage} · ${unitCol.era} · Inspect all ${unitCol.exhibits.length} objects in this topic, or explore all ${scopedUnits.length} Key Stage 2 museums.`
           : `${unitCol.keyStage} · ${unitCol.era} · Inspect all ${unitCol.exhibits.length} objects in this unit, or step out into the full cross-century museum.`
     : ks2Only
-      ? `Key Stage 2 Museum Objects across all ${scopedUnits.length} Primary topics—calm close-looking, object stories, and direct links to every lesson.`
-      : 'Museum objects and primary documentary plates—calm close-looking, tailored object stories, and direct links to every lesson.';
+      ? `Key Stage 2 Museum Objects across all ${scopedUnits.length} Primary topics—guided audio tours, object stories, and direct links to every lesson.`
+      : 'Museum objects and primary documentary plates—guided audio tours, tailored object stories, and direct links to every lesson.';
 
   mainContent.innerHTML = `
     <section class="mv2-page" id="hh-museum-v2-root" aria-label="The Material Archive">
