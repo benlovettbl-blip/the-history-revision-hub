@@ -36,7 +36,7 @@ function collectReferencedSvgs() {
     }
   }
 
-  for (const dir of ['src', 'src/data', 'src/engine']) {
+  for (const dir of ['src', 'src/data', 'src/engine', 'src/engine/lesson']) {
     const fullDir = path.join(ROOT, dir);
     if (!fs.existsSync(fullDir)) continue;
     for (const f of fs.readdirSync(fullDir).filter((x) => x.endsWith('.js'))) {

@@ -55,7 +55,7 @@ function discoverCanonicalUnits() {
     .filter(Boolean);
 }
 
-// Mirrors src/engine/lesson_renderer.js getSourceMatchKeys()
+// Mirrors src/engine/lesson/source_drawer_renderer.js getSourceMatchKeys()
 function getSourceMatchKeys(src) {
   if (!src) return [];
   const keys = [];
@@ -160,7 +160,7 @@ function auditLesson(unitId, lesson, lIdx) {
     });
   }
 
-  // Simulate exact lesson_renderer.js source placement precedence
+  // Simulate exact source_drawer_renderer.js / lesson_renderer.js source placement precedence
   const renderedSourceKeys = new Set();
   const perBlockCounts = new Array(blocks.length).fill(0);
   const renderedItems = [];

@@ -2336,7 +2336,7 @@ export default defineConfig({
             },
             {
               name: 'core-boot-utils',
-              test: /(?:src[\\/](?:state|storage|extension_registry)|src[\\/]utils[\\/]ks2_mode|src[\\/]engine[\\/](?:store|staff_auth|ios_audio_unlock|source_tour_engine|events|school_config|yield_helper))\.js/,
+              test: /(?:src[\\/](?:state|storage|extension_registry)|src[\\/]utils[\\/]ks2_mode|src[\\/]engine[\\/](?:store|staff_auth|ios_audio_unlock|source_tour_engine|events|school_config|yield_helper|lesson_progress))\.js/,
               priority: 98,
             },
             {
@@ -2406,7 +2406,7 @@ export default defineConfig({
             },
             {
               name: 'exam-scaffolding',
-              test: /src[\\/]engine[\\/](lesson_exam_practice_panel|gcse_donow_engine)\.js/,
+              test: /src[\\/]engine[\\/](?:lesson_exam_practice_panel|gcse_donow_engine|exam_practice_adapter|exam_stem_formatter|stage5_board_configs)\.js/,
               priority: 75,
             },
             {
@@ -2515,18 +2515,43 @@ export default defineConfig({
               priority: 41,
             },
             {
+              name: 'lesson-sources-leaf',
+              test: /src[\\/]engine[\\/](?:lesson_consolidate_station|narrative_annotator|local_history_customiser|classroom_spotlight_and_locator|lesson_pdf_slicer|lesson_chrome_v2|lesson[\\/](?:lesson_taxonomy|source_drawer_renderer))\.js/,
+              priority: 40.8,
+            },
+            {
+              name: 'lesson-launchpad',
+              test: /src[\\/]engine[\\/]lesson[\\/]lesson_launchpad_and_donow\.js/,
+              priority: 40.5,
+            },
+            {
+              name: 'ks2-workbook-station',
+              test: /src[\\/]engine[\\/](?:ks2_workbook_station|ks3_thinking_lab_preview)\.js/,
+              priority: 39.5,
+            },
+            {
+              name: 'lesson-exam-panes',
+              test: /src[\\/]engine[\\/]lesson[\\/]exam_and_projector_panes\.js/,
+              priority: 38,
+            },
+            {
               name: 'lesson-helpers',
-              test: /src[\\/]engine[\\/](?:lesson_renderer_helpers|lesson_consolidate_station|narrative_annotator)\.js/,
-              priority: 40,
+              test: /src[\\/]engine[\\/]lesson_renderer_helpers\.js/,
+              priority: 36,
+            },
+            {
+              name: 'lesson-narrative-stages',
+              test: /src[\\/]engine[\\/](?:lesson[\\/]narrative_stage_renderer|stage_check_panel|visual_organiser_engine|cold_open_engine)\.js/,
+              priority: 35,
             },
             {
               name: 'lesson-exam-section',
-              test: /src[\\/]engine[\\/]lesson_renderer_exam_section\.js/,
+              test: /src[\\/]engine[\\/](?:lesson_renderer_exam_section|stage5_exam_renderer|stage5_stimulus_resolver)\.js/,
               priority: 32,
             },
             {
               name: 'lesson-core',
-              test: /src[\\/]engine[\\/]lesson_renderer\.js/,
+              test: /src[\\/]engine[\\/](?:lesson_renderer|lesson[\\/]archival_source_projector|teach_lesson_flow|teacher_classes_strip)\.js/,
               priority: 30,
             },
             {

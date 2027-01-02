@@ -11,7 +11,7 @@ import {
   registerUnifiedExamQuestion,
   renderInlineTaskTimerBarHTML,
 } from './lesson_exam_practice_panel.js';
-import { renderSpeakableVocabChipHTML } from './lesson_renderer_helpers.js';
+import { renderSpeakableVocabChipHTML } from './lesson/lesson_launchpad_and_donow.js';
 import { getAssetUrl, resolvePdfUrl } from './assets.js';
 import { canAccessUnitPdfs } from '../data/staff_access.js';
 

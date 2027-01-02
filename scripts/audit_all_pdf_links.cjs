@@ -63,3 +63,4 @@ auditFile('src/engine/modals.js');
 auditFile('src/lesson_cards.js');
 auditFile('src/engine/stage_schema.js');
 auditFile('src/engine/lesson_renderer.js');
+auditFile('src/engine/lesson/lesson_launchpad_and_donow.js');

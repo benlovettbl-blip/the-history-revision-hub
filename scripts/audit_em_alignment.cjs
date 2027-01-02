@@ -10,11 +10,25 @@ const databasePath = path.join(ROOT_DIR, 'public/database.json');
 const db = JSON.parse(fs.readFileSync(databasePath, 'utf8'));
 const unitData = db['early_modern_world'].data;
 
-const rendererSrc = fs.readFileSync(path.join(ROOT_DIR, 'src/engine/lesson_renderer.js'), 'utf8');
-const fnStart = rendererSrc.indexOf('export function assignQuestionNumbers');
-const fnEnd = rendererSrc.indexOf('export function renderPoetryDossiersHTML');
-const fnCode = rendererSrc.slice(fnStart, fnEnd).replace('export function', 'function');
-eval(fnCode);
+const acorn = require('acorn');
+function extractExportedFnCode(relFile, fnName) {
+  const src = fs.readFileSync(path.join(ROOT_DIR, relFile), 'utf8');
+  const ast = acorn.parse(src, { ecmaVersion: 'latest', sourceType: 'module' });
+  const node = ast.body.find(
+    (n) =>
+      n.type === 'ExportNamedDeclaration' &&
+      n.declaration &&
+      n.declaration.type === 'FunctionDeclaration' &&
+      n.declaration.id &&
+      n.declaration.id.name === fnName,
+  );
+  if (!node) throw new Error(`Could not locate ${fnName} in ${relFile}`);
+  return src.slice(node.declaration.start, node.declaration.end);
+}
+const GCSE_CANONICAL_UNITS = ['cme_new', 'edexcel_medicine', 'eee', 'weimar_nazi_germany', 'cold_war', 'usa'];
+const isGCSEInteractiveUnit = (uId) => GCSE_CANONICAL_UNITS.includes(uId);
+eval(extractExportedFnCode('src/engine/exam_practice_adapter.js', 'hasLessonExamPractice'));
+eval(extractExportedFnCode('src/engine/lesson/exam_and_projector_panes.js', 'assignQuestionNumbers'));
 
 // Extract all H2 positions
 const h2Regex = /<h2[^>]*>([\s\S]*?)<\/h2>/g;

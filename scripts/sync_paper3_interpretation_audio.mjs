@@ -219,7 +219,7 @@ function decodeBasicHtmlEntities(s) {
     .replace(/&mdash;/gi, '—');
 }
 
-// Exact mirror of `parseMockSourceExtractToStimuli` in `src/engine/lesson_renderer.js`
+// Exact mirror of `parseMockSourceExtractToStimuli` in `src/engine/lesson/exam_and_projector_panes.js`
 function parseMockInterpretationsFromHtml(rawExtract) {
   if (!rawExtract || !String(rawExtract).trim()) return [];
   const cleaned = String(rawExtract).trim();
