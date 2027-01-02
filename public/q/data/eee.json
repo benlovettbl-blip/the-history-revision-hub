@@ -134,8 +134,11 @@
         {
           "num": 8,
           "q": "What title was given to Protestant reformers returning from Switzerland demanding a purified church in 1558?",
-          "a": "Geneva exiles",
-          "keywords": [],
+          "a": "Puritans (or Geneva exiles)",
+          "keywords": [
+            "Puritans",
+            "Geneva exiles"
+          ],
           "topicId": "lesson_1_2",
           "topicCode": "KT 1.2",
           "topicTitle": "The ‘Settlement’ of Religion",
@@ -220,9 +223,12 @@
         },
         {
           "num": 13,
-          "q": "Why did Puritan bishops threaten to resign during the Crucifix Controversy?",
-          "a": "Elizabeth kept a silver crucifix in her Royal Chapel",
-          "keywords": [],
+          "q": "Why did Puritan bishops threaten to resign during the 1559–60 Crucifix Controversy?",
+          "a": "Elizabeth ordered crucifixes in all parish churches (she backed down, keeping one in her Royal Chapel).",
+          "keywords": [
+            "parish churches",
+            "Royal Chapel"
+          ],
           "topicId": "lesson_1_3",
           "topicCode": "KT 1.3",
           "topicTitle": "Challenges to the Religious Settlement",
@@ -250,7 +256,7 @@
         },
         {
           "num": 15,
-          "q": "How did the Duke of Alba retaliate in the Netherlands after Elizabeth impounded Spanish silver ships in 1568?",
+          "q": "How did the Duke of Alba retaliate in the Netherlands after Elizabeth seized Spanish silver ships in 1568?",
           "a": "He imposed a total trade embargo shutting Antwerp to English cloth.",
           "keywords": [],
           "topicId": "lesson_1_3",
@@ -265,7 +271,7 @@
         },
         {
           "num": 16,
-          "q": "Through which grandmother did Mary, Queen of Scots, derive her strong genealogical claim to the English crown?",
+          "q": "Through which grandmother did Mary, Queen of Scots, derive her strong family bloodline claim to the English crown?",
           "a": "Margaret Tudor, sister of Henry VIII",
           "keywords": [],
           "topicId": "lesson_1_4",
@@ -559,9 +565,11 @@
         },
         {
           "num": 34,
-          "q": "How many English soldiers did Elizabeth pledge under the 1585 Treaty of Nonsuch?",
+          "q": "How many English soldiers did Elizabeth send to aid Dutch rebels under the Earl of Leicester in late 1585?",
           "a": "7,400 soldiers",
-          "keywords": [],
+          "keywords": [
+            "7,400"
+          ],
           "topicId": "lesson_2_3",
           "topicCode": "KT 2.3",
           "topicTitle": "Outbreak of War with Spain & Cadiz",
@@ -1177,9 +1185,12 @@
         },
         {
           "num": 72,
-          "q": "How did King Philip II treat England’s August 1585 Treaty of Nonsuch following his May 1585 seizure of English merchant ships?",
+          "q": "How did King Philip II react to Elizabeth’s direct military pact with Dutch Protestant rebels in 1585?",
           "a": "He treated it as open war and accelerated Armada invasion plans.",
-          "keywords": [],
+          "keywords": [
+            "open war",
+            "Armada"
+          ],
           "topicId": "lesson_2_3",
           "topicCode": "KT 2.3",
           "topicTitle": "Outbreak of War with Spain & Cadiz",
@@ -1208,8 +1219,10 @@
         {
           "num": 74,
           "q": "How many Spanish warships were sunk or wrecked during eight hours of fighting at Gravelines?",
-          "a": "Five Spanish warships",
-          "keywords": [],
+          "a": "Five+ Spanish warships (battered or sunk)",
+          "keywords": [
+            "Five"
+          ],
           "topicId": "lesson_2_4",
           "topicCode": "KT 2.4",
           "topicTitle": "The Spanish Armada",
@@ -1267,9 +1280,12 @@
         },
         {
           "num": 78,
-          "q": "Which more stable navigational instrument, alongside the brass astrolabe, helped mariners measure latitude at sea?",
-          "a": "Marine quadrants",
-          "keywords": [],
+          "q": "Which 1583 Catholic plot used the French ambassador to plan a French-led invasion backed by Spain and the Pope?",
+          "a": "The Throckmorton Plot (1583)",
+          "keywords": [
+            "Throckmorton Plot",
+            "1583"
+          ],
           "topicId": "lesson_3_3",
           "topicCode": "KT 3.3",
           "topicTitle": "Exploration & Voyages of Discovery",

@@ -1785,7 +1785,7 @@ async function renderMedicineCustomPage(slot, pgNo, { esc, loadImageUri, makeSou
   ];
   const factors = [
     ['Individuals', 'Galen &rarr; Vesalius, Harvey, Sydenham &rarr; Jenner, Nightingale, Snow, Simpson, Lister, Pasteur, Koch &rarr; Fleming team, Bevan, Gillies.', '#7C2D12'],
-    ['Church / Institutions', 'Controlled Latin texts &amp; jailed Roger Bacon; ran 1,100+ medieval &ldquo;care, not cure&rdquo; hospitals.', '#6D28D9'],
+    ['Church / Institutions', 'Controlled Latin texts &amp; jailed Roger Bacon; helped run ~30% of England&rsquo;s 1,100+ medieval hospitals.', '#6D28D9'],
     ['Government &amp; Law', '1349 &amp; 1665 orders &rarr; 1853 Jab &amp; 1875 Health Act &rarr; 1948 NHS &amp; 2007 smoke ban.', '#0F766E'],
     ['Science &amp; Tech', 'Print press &rarr; microscope &rarr; Germ Theory, chloroform &rarr; X-rays, DNA, CT/MRI &amp; keyhole ops.', '#1D4ED8'],
     ['War', 'Crimea (Nightingale), WW1 (Thomas splint, X-rays, blood bank, Gillies), WW2 (penicillin).', '#3F5230'],
@@ -2004,6 +2004,8 @@ export const MEDICINE_COLOUR_CONFIG = {
     [/Truck-mounted X-rays/gi, 'Van-mounted X-rays'],
     [/truck-mounted mobile X-ray units/gi, 'van-mounted mobile X-ray units'],
     [/Found steel — invisible to cloth & mud/gi, 'Found steel — blind to cloth & mud'],
+    [/\bhalf a mile\b/g, '1–2 miles'],
+    [/\bHalf a mile\b/g, '1–2 miles'],
   ],
   applyRecapPatchesToVerdict: true,
   patchRecapObject: (recap, id) => {
@@ -3113,7 +3115,7 @@ section.page[data-page="122"] .wm-call p { font-size: 10.25px; line-height: 1.39
         { h: '2 · Skies — Astrology & 1345 Alignment', b: [
           '**Arabic star books:** Translated manuals linked planets to earthly health; doctors consulted **Zodiac Man** charts before cutting a vein.',
           '**1345 alignment:** University of Paris scholars blamed the **1348 Black Death** on Mars, Saturn, and Jupiter aligning in Aquarius.',
-          '**Unquestioned routine:** Timing bloodletting to lucky star signs gave medieval medicine a scholarly sheen without testing bodies directly.',
+          '**Unquestioned routine:** Timing bloodletting to lucky star signs gave medieval medicine learned authority without testing bodies directly.',
         ]},
         { h: '3 · Control — Monastic Scriptoria & Censorship', b: [
           '**Hand-copied books:** Before printing, monks copied Latin texts in **scriptoria**, controlling university reading lists.',
@@ -3232,11 +3234,11 @@ section.page[data-page="122"] .wm-call p { font-size: 10.25px; line-height: 1.39
     },
     {
       id: 'lesson_1_4', ktNum: 1, ktCode: 'KT 1.4', dates: 'c1250–c1500',
-      title: 'Medical Providers & Monastic Hospitals',
+      title: 'Medical Providers & Medieval Hospitals',
       flow: [
         { k: 'Elite', t: '**<100 university physicians** (10-year Latin)' },
         { k: 'Town Guilds', t: '**Apothecaries** & **barber surgeons**' },
-        { k: 'Hospitals', t: '**1,100+ monastic houses** (“care not cure”)' },
+        { k: 'Hospitals', t: '**1,100+ hospitals (~30% Church-run)**' },
         { k: 'Home', t: '**Wise women** & handwritten leechbooks' },
       ],
       sections: [
@@ -3252,13 +3254,13 @@ section.page[data-page="122"] .wm-call p { font-size: 10.25px; line-height: 1.39
           '**High street reach:** Urban guilds broke elite physician scarcity, giving ordinary townsfolk weekly access to practical remedies.',
         ]},
         { h: '3 · Community — Hospitals & Wise Women', b: [
-          '**“Care not cure”:** **1,100+ monastic hospitals** (e.g. St Bartholomew’s, St Thomas’) washed sheets, served broth & faced beds towards chapel altars — barring plague & leprosy.',
+          '**“Care not cure”:** **1,100+ medieval hospitals (~30% Church-run)** (e.g. St Bart’s, St Thomas’) washed sheets, served broth & faced altars — barring plague & leprosy.',
           '**Home nursing:** Over 90% of care stayed with **mothers & wise women** using domestic leechbooks; female healers faced witchcraft accusations if patients died.',
           '**Quiet comfort:** Regular meals, rest and clean linen genuinely helped exhausted pilgrims and poor travellers recover.',
         ]},
       ],
       pov: [
-        ['1,100+ monastic hospitals & guild shops expanded practical care well beyond royal courts.', 'Clean sheets, warmth & broth genuinely helped exhausted patients recover.'],
+        ['1,100+ medieval hospitals & guild shops expanded practical care well beyond royal courts.', 'Clean sheets, warmth & broth genuinely helped exhausted patients recover.'],
         ['Wealth strictly decided your healer; zero germ knowledge stopped real cures.', 'Female rural healers carried most care yet held zero official guild protection.'],
       ],
       sig: ['Shows **wide medieval care providers** yet strong continuity in faith-led treatment.', 'Henry VIII’s **1536 Dissolution** destroyed most monastic hospitals (→ p. 16).'],
@@ -3335,7 +3337,7 @@ section.page[data-page="122"] .wm-call p { font-size: 10.25px; line-height: 1.39
       ],
       sections: [
         { h: '1 · Books — Printing Press & Humanism', b: [
-          '**End of monk copying:** **Gutenberg’s movable type** (~1440) and **Caxton’s Westminster shop** (1476) printed thousands of identical pages & crisp woodcut body plates.',
+          '**End of monk copying:** **Gutenberg’s movable type** (~1440) and **William Caxton’s Westminster shop** (1476) printed thousands of identical pages & crisp woodcut body plates.',
           '**Humanist questioning:** After 1453, Greek scrolls reached Italy — exposing medieval Latin copying errors and encouraging **direct testing**.',
           '**Shared visual accuracy:** Students across distant towns studied identical diagrams, turning anatomy into an open European debate.',
         ]},
@@ -3476,7 +3478,7 @@ section.page[data-page="122"] .wm-call p { font-size: 10.25px; line-height: 1.39
           '**Two-way myth:** Ancient texts even taught blood ebbed backwards and forwards like ocean tides inside veins.',
         ]},
         { h: '2 · Proof — *De Motu Cordis* (1628)', b: [
-          '**Heart = pump:** Dissecting slow-beating **cold-blooded lizards**, Harvey proved the heart pushed blood **around one closed circuit**.',
+          '**Heart = pump:** Dissecting slow-beating **cold-blooded lizards & frogs**, Harvey proved the heart pushed blood **around one closed circuit**.',
           '**Tourniquet & maths:** Tight bands made arm veins swell below the band, proving blood flowed *only* towards the heart; measuring pumping proved **far too much blood** exited hourly to be newly made.',
           '**Royal backing:** Serving as **King Charles I’s** physician shielded Harvey and brought live demonstrations to court.',
         ]},
@@ -3517,7 +3519,7 @@ section.page[data-page="122"] .wm-call p { font-size: 10.25px; line-height: 1.39
       sections: [
         { h: '1 · Care — Continuity From 1500–1700', b: [
           '**Dissolution shock (1536):** Closing monasteries shut most medieval hospitals; small charity wards re-opened (**St Bart’s**) focusing more on nursing, yet barred plague.',
-          '**Community unchanged:** Ordinary people still used **herbal remedies, apothecaries, bloodletting & purging** — plus new American tobacco & sarsaparilla.',
+          '**Community unchanged:** Ordinary people used **herbal remedies, transference, mercury/antimony**, **women healers (Lady Grace Mildmay)** & **1518 College of Physicians**.',
           '**New trade herbs:** Explorers brought colourful imports from the Americas, yet doctors still prescribed them using old humoral rules.',
         ]},
         { h: '2 · 1665 — Stronger Civic Organisation', b: [
@@ -3575,7 +3577,7 @@ section.page[data-page="122"] .wm-call p { font-size: 10.25px; line-height: 1.39
         ]},
         { h: '3 · Uptake — Slow Adoption in Britain', b: [
           '**Early backlash:** Many British doctors clung to miasma & spontaneous generation (Henry Bastian) through the 1870s — saying harmless germs lived inside healthy mouths.',
-          '**Tyndall & vaccines (1876–85):** **John Tyndall’s** dust-free tests convinced British scientists; Pasteur’s **chicken cholera & rabies** vaccines proved power.',
+          '**Tyndall & vaccines (1876–85):** **John Tyndall’s** dust-free tests convinced Britain; Pasteur’s **attenuation** made **chicken cholera (1879), anthrax (1881) & rabies (1885)** vaccines.',
           '**1880s tipping point:** Only after Koch photographed TB & cholera did Germ Theory reshape hospitals, surgery & public health laws.',
         ]},
       ],
@@ -3655,7 +3657,7 @@ section.page[data-page="122"] .wm-call p { font-size: 10.25px; line-height: 1.39
       sections: [
         { h: '1 · Problem — Pre-1850 “Gateways of Death”', b: [
           '**High death risk:** Early Victorian hospitals packed filthy, unventilated beds beside open drains; rich patients paid doctors at home rather than enter wards.',
-          '**Untrained staff:** Nurses were poorly paid, often untrained and dismissed as “drunks” (e.g. Dickens’s *Sairey Gamp*).',
+          '**Untrained staff:** Nurses were poorly paid, often untrained and dismissed as “drunks” (e.g. Dickens’s *Sairey Gamp* & *Betsey Prig*).',
           '**Wrong priorities:** Dirty bed linen, poor food & crowded fever wards killed more patients than the illnesses bringing them in.',
         ]},
         { h: '2 · 1854–56 — Crimea & Statistical Proof', b: [
@@ -3792,7 +3794,7 @@ section.page[data-page="122"] .wm-call p { font-size: 10.25px; line-height: 1.39
       sections: [
         { h: '1 · 1953 — Discovering the Double Helix', b: [
           '**Beyond germs:** Inherited disorders like **haemophilia & cystic fibrosis** proved some illness sat inside body cells, not microbes.',
-          '**Franklin, Crick & Watson:** **Rosalind Franklin** (with **Raymond Gosling**) took X-ray **Photograph 51 (May 1952)** at King’s College (later shown by **Wilkins**); **Crick & Watson** built the **1953 double-helix model** in Cambridge.',
+          '**Franklin, Crick & Watson:** **Rosalind Franklin** (with **Raymond Gosling**) took X-ray **Photograph 51 (May 1952)** at King’s College (later shown by **Wilkins**); **Francis Crick & James Watson** built the **1953 double-helix model** in Cambridge.',
           '**Missing credit:** Photo 51 was shown to Watson without Franklin’s knowledge — she died in 1958 before the 1962 Nobel Prize.',
         ]},
         { h: '2 · 1990–2003 — Human Genome Project', b: [
@@ -3891,8 +3893,8 @@ section.page[data-page="122"] .wm-call p { font-size: 10.25px; line-height: 1.39
           '**Wartime catalyst:** WW2’s Emergency Medical Service proved state-run hospitals worked across the whole country.',
         ]},
         { h: '3 · Modern — High-Tech Care & Mass Prevention', b: [
-          '**Modern hospitals:** **Keyhole surgery**, laser eye ops, **kidney dialysis**, **organ transplants** (heart 1967) & robotic precision slashed recovery times.',
-          '**Mass vaccines:** Free NHS jabs nearly eliminated **polio, diphtheria & tetanus** in Britain; campaigns promoted **5-a-day, Change4Life & seatbelts**.',
+          '**Modern hospitals:** **Keyhole ops**, laser eye, **radiotherapy/chemo, dialysis, transplants** (1967) & robotics cut recovery times.',
+          '**Mass vaccines & campaigns:** **Diphtheria (1942), polio (1958), MMR (1988), HPV (2008)**; **1987 AIDS** campaign, **cancer screening**, 5-a-day & Change4Life.',
           '**Funding pressure:** Longer lifespans and costly new drugs keep NHS budgets under constant debate.',
         ]},
       ],
@@ -4114,7 +4116,7 @@ section.page[data-page="122"] .wm-call p { font-size: 10.25px; line-height: 1.39
       sections: [
         { h: '1 · Projectiles — Shrapnel, Rifles & Head Wounds', b: [
           '**High explosives:** Artillery shells hurled jagged metal splinters (**~58% of wounds** vs ~39% bullets) — causing deep torn flesh & heavy blood loss.',
-          '**Head injuries:** Early cloth caps gave zero protection; late-1915 **Brodie steel helmets** slashed fatal head injuries sharply (cut by ~80% in some units).',
+          '**Head injuries:** Early cloth caps gave zero protection; late-1915 **Mark I Brodie steel helmets** slashed fatal head injuries sharply (~80% in some units).',
           '**Rifle trauma:** High-velocity bullets could smash straight through bone and splinter limbs inside narrow trenches.',
           '**Deadly blast speed:** Flying steel tore filthy mud, wool coat shreds and leather deep inside living flesh.',
         ]},
@@ -4374,7 +4376,7 @@ section.page[data-page="122"] .wm-call p { font-size: 10.25px; line-height: 1.39
         { num: 7, q: 'Which metal blade or animal was used for routine medieval bloodletting?', a: 'Fleams (sharp blades), leeches, or cupping bowls', keywords: ['Fleams', 'leeches', 'cupping'] },
         { num: 8, q: 'Which 1348 religious groups marched barefoot whipping their backs?', a: 'Flagellants', keywords: ['Flagellants'] },
         { num: 9, q: 'Roughly how many university physicians served all of England by 1300?', a: 'Fewer than one hundred', keywords: ['Fewer than one hundred'] },
-        { num: 10, q: 'What rule summed up the role of England’s 1,100+ monastic hospitals?', a: 'Care, not cure (prayer, warmth, and clean sheets)', keywords: ['Care, not cure'] },
+        { num: 10, q: 'What rule summed up the role of England’s 1,100+ medieval hospitals?', a: 'Care, not cure (prayer, warmth, and clean sheets)', keywords: ['Care, not cure'] },
         { num: 11, q: 'Which airborne form of the 1348 Black Death killed within three days?', a: 'Pneumonic plague', keywords: ['Pneumonic plague'] },
         { num: 12, q: 'Which 1351 law froze peasant wages after the Black Death losses?', a: 'Statute of Labourers (1351)', keywords: ['Statute of Labourers', '1351'] },
         { num: 13, q: 'Who opened England’s first movable-type printing shop in 1476?', a: 'William Caxton', keywords: ['William Caxton'] },
@@ -4425,10 +4427,10 @@ section.page[data-page="122"] .wm-call p { font-size: 10.25px; line-height: 1.39
         { num: 44, q: 'Name one modern procedure aiming to fix faulty genes inside cells.', a: 'Gene therapy', keywords: ['Gene therapy'] },
         { num: 45, q: 'Who discovered X-rays in 1895?', a: 'Wilhelm Röntgen', keywords: ['Wilhelm Röntgen'] },
         { num: 46, q: 'How does an MRI scanner (1977) differ from an X-ray or CT scan?', a: 'Uses magnets for soft tissue with zero radiation', keywords: ['magnets', 'zero radiation'] },
-        { num: 47, q: 'Which flexible 1950s camera let doctors view lungs and stomachs internally?', a: 'Fibre-optic endoscope (bronchoscope for lungs)', keywords: ['endoscope'] },
+        { num: 47, q: 'Which flexible camera (developed from the late 1950s–60s) let doctors view lungs and stomachs internally?', a: 'Fibre-optic endoscope (bronchoscope for lungs)', keywords: ['endoscope'] },
         { num: 48, q: 'Name Paul Ehrlich’s 1909 magic bullet and the illness it cured.', a: 'Salvarsan 606, curing syphilis', keywords: ['Salvarsan 606', 'syphilis'] },
         { num: 49, q: 'Which red dye discovered by Gerhard Domagk (1932) killed blood poisoning?', a: 'Prontosil (active drug: sulphonamide)', keywords: ['Prontosil', 'sulphonamide'] },
-        { num: 50, q: 'Who identified ABO blood groups in 1901, unlocking safe transfusions?', a: 'Karl Landsteiner', keywords: ['Karl Landsteiner'] },
+        { num: 50, q: 'Name two post-war UK mass vaccination programmes or national lifestyle health campaigns.', a: 'Diphtheria (1942), polio (1958), MMR (1988) or HPV (2008); 1987 AIDS campaign, 5-a-day & Change4Life', keywords: ['polio', 'MMR', 'Change4Life', 'AIDS'] },
         { num: 51, q: 'Which 1942 report urged Britain to fight the “Five Giants” including Disease?', a: 'The Beveridge Report (1942)', keywords: ['Beveridge Report', '1942'] },
         { num: 52, q: 'Who launched the free NHS, and on what exact date?', a: 'Aneurin Bevan on 5 July 1948', keywords: ['Aneurin Bevan', '5 July 1948'] },
         { num: 53, q: 'Where and when did Alexander Fleming spot Penicillium mould?', a: 'St Mary’s Hospital, London, September 1928', keywords: ['St Mary’s', '1928'] },
@@ -4692,24 +4694,24 @@ section.page[data-page="122"] .wm-call p { font-size: 10.25px; line-height: 1.39
   lookInsideRotateMap: true,
   lookInsideLabels: ['Full-Colour Topic Page', 'Western Front Atlas Map', 'Grade 8–9 Model Answer'],
 
-  amazonDescriptionHtml: `<p><b>Stop passive highlighting &mdash; turn every 10-minute revision session into active exam recall.</b></p>
-<p><b>All-in-One Value:</b> Replaces a separate revision guide, write-in active recall workbook, mock exam paper, and audio app in one book &mdash; no need to buy two or three separate guides.</p>
-<p>Designed in one calm, structured study flow inside a <b>132-page full-colour 8.5 &times; 11 in paperback</b>, this HistoryStep guide pairs clear visual notes with a <b>giant full-page Western Front &amp; Ypres Atlas map</b>, <b>7 bespoke visual comparison &amp; flowchart guides</b>, <b>27 facing Active Recall spreads</b>, <b>80 quick-fire retrieval questions</b> with a compact 2-page Answer Key, a <b>complete Paper 1 Mock Exam Paper (with Western Front Sources A &amp; B) plus 7 colour-annotated Grade 8&ndash;9 model answers</b>, a <b>5-page Fillable Visual Knowledge Organiser Timeline</b>, and a Q2(b) Archive &amp; 7 Factors cheat-sheet.</p>
+  amazonDescriptionHtml: `<p><b>Updated for 2026+ Edexcel Paper 1 (1HI0/11). Stop passive highlighting &mdash; turn every 10-minute session into active recall.</b></p>
+<p><b>All-in-One Value:</b> 132 full-colour 8.5 &times; 11 in pages combining visual notes, 27 facing recall spreads, 80 quiz Qs, a full Paper 1 mock + 7 Grade 8&ndash;9 models &amp; British studio audio.</p>
 <ul>
-  <li><b>Full-Colour Visual Notes, 7 Visual Focuses &amp; Giant Atlas Map (pp. 6&ndash;43):</b> <b>27 structured topic pages</b> (Medieval to Modern Britain + Western Front 1914&ndash;18), <b>7 bespoke visual guides</b> (Four Humours Wheel, 1349 vs 1665 Plague Diptych, John Snow&rsquo;s 1854 Spot Map &amp; Bazalgette Cutaway, Surgical Breakthrough Flowchart, Penicillin Chain, 775-Year Matrix &amp; Evacuation Blueprint), a <b>giant full-page Western Front &amp; Ypres Atlas map</b> (p. 33, turn sideways for uncluttered geography), 16 key laws &amp; 16 colour portraits.</li>
-  <li><b>27 Facing Active Recall Spreads + 5-Minute Parent Check (pp. 46&ndash;99):</b> Every left-hand <b>1-Min Recall Key</b> sits directly opposite a spacious right-hand <b>8.5&nbsp;mm write-in Recall Sheet</b>. Parents with zero History background can hold the left key while their teenager recalls aloud, then green-pen gaps immediately.</li>
-  <li><b>Built-In Paper 1 Mock Exam, 7 Colour-Annotated Models &amp; 80-Q Quiz (pp. 102&ndash;129):</b> 80 quick-fire questions with instant phone <b>Mark &amp; Fix</b> QR self-marking plus a bolded 2-page Answer Key, a Paper 1 Quick-Map, a full <b>Paper 1 Mock Exam Paper</b> embedding Western Front Sources A &amp; B directly on the page, <b>7 colour-annotated Grade 8&ndash;9 model answers</b> (Q1a/b, Q2a, Q2b, Q3, Q4 &amp; facing 16+4 SPaG spreads for Q5 and Q6), a <b>5-page Fillable Visual Timeline &amp; 80-Minute Exam Clock</b>, plus the Q2(b) Archive &amp; 7 Factors cheat-sheet.</li>
-  <li><b>Included British Two-Voice Studio Audio &amp; Online Companion:</b> Scan inside the book with any phone camera for calm two-voice topic recaps, guided museum source audio tours, interactive 5-ring mind maps &amp; extra practice &mdash; no app, no login, no subscription.</li>
+  <li><b>Visual Notes, 7 Focus Guides &amp; Western Front Atlas (pp. 6&ndash;43):</b> 27 topic pages (c1250&ndash;present + Western Front), Four Humours, 1349 vs 1665 Plague, Snow &amp; Bazalgette, Surgery Flowchart, Penicillin, 775-Year Matrix, Evacuation Blueprint &amp; rotated Ypres Atlas (p. 33).</li>
+  <li><b>27 Facing Active Recall Spreads + 5-Min Parent Check (pp. 46&ndash;99):</b> Hold the left-hand <b>1-Min Recall Key</b> (no History degree needed) while your teenager writes or speaks on 8.5&nbsp;mm lines, then green-pen gaps together.</li>
+  <li><b>80-Q Quiz + Instant Fix-It Check (pp. 102&ndash;111):</b> Quick-fire questions with phone <b>Mark &amp; Fix</b> QR self-marking plus a bolded 2-page Answer Key.</li>
+  <li><b>Paper 1 Mock Paper, 7 Annotated Models &amp; Timeline (pp. 112&ndash;129):</b> Full mock paper (Sources A &amp; B embedded), 7 colour-annotated Grade 8&ndash;9 models (Q1a/b, Q2a, Q2b, Q3, Q4 &amp; facing Q5/Q6 spreads), 5-page Fillable Timeline, 80-Min Exam Clock &amp; Q2(b) Archive Bank.</li>
+  <li><b>British Two-Voice Studio Audio:</b> Scan inside with any phone camera for topic recaps, guided museum source audio tours &amp; mind maps &mdash; no app, login, or subscription.</li>
 </ul>
-<p><b>Studying other Edexcel GCSE History units?</b> Also in the HistoryStep Full-Colour Series: Weimar &amp; Nazi Germany (Paper 3), The Cold War (Paper 2), Conflict in the Middle East (Paper 2), and Early Elizabethan England (Paper 2).</p>
-<p><b>Independent study guide aligned to Edexcel GCSE (9&ndash;1) History, Paper 1 Option 11 (1HI0/11, c1250&ndash;present);</b> not endorsed by, sponsored by, or affiliated with Pearson Education Ltd. <b>Genuine museum photographs and crisp custom historical maps (zero AI artwork).</b></p>`,
+<p><b>More in the HistoryStep Edexcel Series:</b> Weimar &amp; Nazi Germany (Paper 3), The Cold War (Paper 2), Conflict in the Middle East (Paper 2) &amp; Early Elizabethan England (Paper 2).</p>
+<p><b>Independent study guide aligned to Edexcel GCSE (9&ndash;1) History, Paper 1 Option 11 (1HI0/11, c1250&ndash;present);</b> not endorsed by Pearson Education Ltd. <b>Genuine museum photographs and crisp custom historical maps (zero AI artwork).</b></p>`,
 
   // Back matter (pp. 126–128)
   provLegalNote:
     '<b>Cartographic &amp; Legal Note:</b> The 90&deg;-rotated Western Front Atlas (p. 33) is original HistoryStep IP generated from Natural Earth public-domain coastlines; the Four Humours vector diagram (p. 11) is original HistoryStep vector artwork. John Snow&rsquo;s 1854 Broad Street lithograph (p. 23) is a pre-1900 public-domain primary historical document. 2D faithful archival scans are verified under <i>THJ Systems Ltd v Sheridan</i> [2023] EWCA Civ 1354 &amp; applicable UK/US public-domain terms. Complete accession IDs &amp; URLs are held at <b>historystep.co.uk</b>.',
   p79AudioText: 'Stream all 27 British two-voice revision recaps plus every visual source tour — ideal for recalling key facts out loud without looking at the page.',
   p79Card6Text: 'Hear tricky medical, pioneer, and Western Front place names spoken clearly alongside all 134 glossary terms.',
-  p79SeriesList: 'Conflict in the Middle East (1HI0/P5) · Superpower Relations & the Cold War (1HI0/P4) · Weimar & Nazi Germany (1HI0/31) · Early Elizabethan England (1HI0/B4) · Crime & Punishment (1HI0/10).',
+  p79SeriesList: 'Conflict in the Middle East (1HI0/P5) · Superpower Relations & the Cold War (1HI0/P4) · Weimar & Nazi Germany (1HI0/31) · Early Elizabethan England (1HI0/B4).',
   p80CommandIntro: 'Check Paper 1 Thematic Study & Historic Environment timings before entering the exam hall (1 hr 20 mins, 52 marks total: 48 + 4 SPaG on Q5/Q6 only).',
   p80Tiles: [
     ['27', 'Full-Colour Visual Pages'],

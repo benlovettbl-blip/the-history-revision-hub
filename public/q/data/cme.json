@@ -160,8 +160,11 @@
         {
           "num": 9,
           "q": "What was the name of the unified alliance formed in October 1945 between the Haganah, Irgun, and Lehi to coordinate armed attacks against British rule?",
-          "a": "The Hebrew Resistance Movement",
-          "keywords": [],
+          "a": "The Hebrew (United) Resistance Movement",
+          "keywords": [
+            "Hebrew",
+            "United Resistance"
+          ],
           "topicId": "lesson_1",
           "topicCode": "KT 1.1",
           "topicTitle": "The End of the British Mandate",
@@ -459,8 +462,11 @@
         {
           "num": 27,
           "q": "What peacekeeping force did President Nasser expel from the Sinai border in May 1967?",
-          "a": "The UN Emergency Force",
-          "keywords": [],
+          "a": "UNEF (the UN Emergency Force)",
+          "keywords": [
+            "UNEF",
+            "UN Emergency Force"
+          ],
           "topicId": "lesson_5",
           "topicCode": "KT 2.2b",
           "topicTitle": "The Six-Day War",
@@ -914,9 +920,13 @@
         },
         {
           "num": 54,
-          "q": "What daily military restrictions did soldiers enforce inside the occupied territories?",
-          "a": "Checkpoints, curfews, house searches, and detention",
-          "keywords": [],
+          "q": "How did the September 1995 Oslo II Accord divide the West Bank into three administrative zones?",
+          "a": "Area A (Palestinian control), Area B (shared), and Area C (~60%, Israeli control).",
+          "keywords": [
+            "Area A",
+            "Area B",
+            "Area C"
+          ],
           "topicId": "lesson_11",
           "topicCode": "KT 3.3",
           "topicTitle": "First Intifada & 1988 UN Speech",
@@ -1256,9 +1266,13 @@
         },
         {
           "num": 75,
-          "q": "How did the September 1978 Maryland summit succeed for Egypt yet leave the Palestinian conflict unresolved?",
-          "a": "One framework agreed phased withdrawal while the second offered autonomy without sovereign statehood",
-          "keywords": [],
+          "q": "How did the September 1978 Camp David summit succeed for Egypt yet leave the Palestinian conflict unresolved?",
+          "a": "It secured phased Sinai return for Egypt, but offered only five-year Palestinian autonomy without sovereign statehood.",
+          "keywords": [
+            "phased",
+            "autonomy",
+            "statehood"
+          ],
           "topicId": "lesson_9",
           "topicCode": "KT 3.1",
           "topicTitle": "Shuttle Diplomacy to Camp David",

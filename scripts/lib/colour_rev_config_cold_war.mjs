@@ -1524,6 +1524,9 @@ export const COLD_WAR_COLOUR_CONFIG = {
     [/cut 500,000 troops at the United Nations/gi, 'announced a 500,000 Soviet troop cut at the United Nations'],
     [/Hungary cut Austria's fence/gi, 'Hungary cut its Austrian border fence'],
     [/Hungary Snipped Austria's Border Fence/gi, 'Hungary Cut Its Austrian Border Fence'],
+    [/birthed treaties/gi, 'triggered treaties'],
+    [/capped tubes/gi, 'capped launchers'],
+    [/2,600\+ missiles smashed/gi, '2,600+ missiles destroyed'],
   ],
   p5BarLeft: '<b>PAPER 2P (2026+):</b> 55 mins &middot; 32 marks &middot; 20% GCSE &middot; <b style="color:#fff;">Zero Sources &middot; Zero SPaG</b>',
   p5BarRight: 'Q1a/b (4+4 marks) &middot; Q2 Narrative (8 marks) &middot; Q3 Importance (2&times;8 marks)',
@@ -1653,17 +1656,17 @@ export const COLD_WAR_COLOUR_CONFIG = {
   companionMockTitle: 'HistoryStep Full-Colour GCSE Visual Revision & Active Recall Series',
   companionMockNote:
     'Scan the free QR code on p. 89 — or visit historystep.co.uk/?unit=gcse_cold_war — for timed Paper 2P practice, extra unseen mocks, and browser-private Grade 8–9 model feedback with zero logins.',
-  amazonDescriptionHtml: `<p><b>Stop passive highlighting &mdash; turn every 10-minute revision session into active exam recall.</b></p>
-<p><b>All-in-One Value:</b> Replaces a separate revision guide, write-in active recall workbook, mock exam paper, and audio app in one book &mdash; no need to buy two or three separate guides.</p>
-<p>Designed in one calm, structured study flow inside a <b>90-page full-colour 8.5 &times; 11 in paperback</b>, this HistoryStep guide pairs clear visual notes with <b>6 giant rotated full-page atlas maps</b>, <b>12 facing Active Recall spreads</b>, <b>80 quick-fire retrieval questions</b> with a compact 2-page Answer Key, a <b>complete Paper 2P Mock Exam Paper plus 5 colour-annotated Grade 8&ndash;9 model answers &amp; Upgrade Clinic</b>, and a <b>4-page Fillable Visual Knowledge Organiser Timeline</b>.</p>
+  amazonDescriptionHtml: `<p><b>Updated for 2026+ Edexcel Paper 2P (1HI0/P4). Stop passive highlighting &mdash; turn every 10-minute session into active recall.</b></p>
+<p><b>All-in-One Value:</b> Replaces a separate revision guide, write-in workbook, mock paper &amp; audio app inside one <b>90-page full-colour 8.5 &times; 11 in paperback</b>.</p>
 <ul>
-  <li><b>Full-Colour Visual Notes, 6 Giant Maps &amp; 7 Focus Pages (pp. 6&ndash;37):</b> Clear 1917&ndash;41 roots (p. 6), <b>12 structured topic pages</b> with genuine archival photographs, <b>6 giant rotated full-page atlas maps placed right beside their notes</b>, 7 Deep Dives & Focus Pages, Treaties, Leaders Matrix, 1989&ndash;91 Domino Collapse, Trap Buster &amp; 16 colour portraits.</li>
-  <li><b>12 Facing Active Recall Spreads + 5-Minute Parent Check (pp. 40&ndash;63):</b> Every left-hand <b>1-Min Recall Key</b> sits directly opposite a spacious right-hand <b>8.5&nbsp;mm write-in Recall Sheet</b>. Parents with zero History background can hold the left key while their teenager recalls aloud, then green-pen gaps immediately.</li>
-  <li><b>Built-In Paper 2P Mock Exam, 5 Colour-Annotated Models &amp; 80-Q Quiz (pp. 66&ndash;87):</b> 80 quick-fire questions with instant phone <b>Mark &amp; Fix</b> QR self-marking plus a bolded 2-page Answer Key (pp. 66&ndash;75), a Paper 2P Quick-Map &amp; full Mock Exam Paper (pp. 76&ndash;77), <b>5 colour-annotated Grade 8&ndash;9 model answers (Q1a+b, Q2 &amp; all three Q3 options) + Grade 5 &rarr; Grade 9 Upgrade Clinic</b> (pp. 78&ndash;83), and a <b>4-page Fillable Visual Timeline &amp; 55-Minute Exam Clock</b> (pp. 84&ndash;87).</li>
-  <li><b>Included British Two-Voice Studio Audio &amp; Online Companion:</b> Scan inside the book with any phone camera for calm two-voice topic recaps, guided archival photo &amp; map audio walkthroughs, interactive 5-ring mind maps &amp; extra practice &mdash; no app, no login, no subscription.</li>
+  <li><b>Visual Notes, 6 Giant Maps &amp; 7 Focus Pages (pp. 6&ndash;37):</b> 1917&ndash;41 roots, 12 topic pages with archival photos, 6 rotated full-page maps placed beside their notes, Treaties, Leaders Matrix, Trap Buster &amp; 16 colour portraits.</li>
+  <li><b>12 Facing Active Recall Spreads + 5-Min Parent Check (pp. 40&ndash;63):</b> Hold the left-hand <b>1-Min Recall Key</b> (no History degree needed) while your teenager writes or speaks on 8.5&nbsp;mm lines, then green-pen gaps together.</li>
+  <li><b>80-Q Quiz + Instant Fix-It Check (pp. 66&ndash;75):</b> Quick-fire questions with phone <b>Mark &amp; Fix</b> QR self-marking plus a bolded 2-page Answer Key.</li>
+  <li><b>Paper 2P Mock Paper, 5 Annotated Models &amp; Timeline (pp. 76&ndash;87):</b> Full mock paper, 5 colour-annotated Grade 8&ndash;9 models (Q1a+b, Q2 &amp; all three Q3 options), Upgrade Clinic &amp; 4-page Fillable Timeline with 55-Minute Exam Clock.</li>
+  <li><b>British Two-Voice Studio Audio:</b> Scan inside with any phone camera for topic recaps, archival photo &amp; map walkthroughs &amp; mind maps &mdash; no app, login, or subscription.</li>
 </ul>
-<p><b>Studying other Edexcel GCSE History units?</b> Also in the HistoryStep Full-Colour Series: Medicine in Britain (Paper 1), Weimar &amp; Nazi Germany (Paper 3), Conflict in the Middle East (Paper 2), and Early Elizabethan England (Paper 2).</p>
-<p><b>Independent study guide aligned to Edexcel GCSE (9&ndash;1) History, Paper 2P Option P4 (1HI0/P4, 1941&ndash;91);</b> not endorsed by, sponsored by, or affiliated with Pearson Education Ltd. <b>Genuine museum photographs and crisp custom historical maps (zero AI artwork).</b></p>`,
+<p><b>More in the HistoryStep Edexcel Series:</b> Medicine in Britain (Paper 1), Weimar &amp; Nazi Germany (Paper 3), Conflict in the Middle East (Paper 2) &amp; Early Elizabethan England (Paper 2).</p>
+<p><b>Independent study guide aligned to Edexcel GCSE (9&ndash;1) History, Paper 2P Option P4 (1HI0/P4, 1941&ndash;91);</b> not endorsed by Pearson Education Ltd. <b>Genuine museum photographs and crisp custom historical maps (zero AI artwork).</b></p>`,
   p80Subtitle: 'Three calm final checks before opening your Paper 2P booklet (55 minutes · 32 marks · 0 SPaG · 0 sources).',
   p80Reminders: [
     ['1 · Keep Strictly Within 1941–1991', 'Focus every examined answer on superpower relations in Europe, Cuba, and Afghanistan. Do not drift into Korean War or Vietnam War essays or post-1991 Russian politics.'],
@@ -2101,6 +2104,10 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
     }
   },
   quizPatches: {
+    1: {
+      a: 'To open a Second Front in Nazi-occupied France (launched June 1944).',
+      keywords: ['Second Front', 'France'],
+    },
     4: {
       keywords: ['Eastern European buffer zone', 'Soviet atomic bomb'],
     },
@@ -2110,15 +2117,19 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
       keywords: ['Bizonia', 'Trizonia', 'Berlin Blockade', 'FRG', 'GDR'],
     },
     16: {
-      keywords: ['ÁVH', 'one-party rule', 'free elections'],
+      a: 'He ended one-party rule, freed political prisoners, and called free elections.',
+      keywords: ['one-party rule', 'free elections'],
     },
     18: {
       keywords: ['sawed it down', 'empty boots'],
     },
     19: {
-      keywords: ['Kremlin hawks', 'Mao Zedong'],
+      a: 'Kremlin hawks pressed Khrushchev to hold the Eastern Bloc together by force.',
+      keywords: ['Kremlin hawks'],
     },
     20: {
+      q: 'Why did Imre Nagy’s 1 November 1956 announcement cross Khrushchev’s absolute red line?',
+      a: 'Leaving the Warsaw Pact would split Moscow’s defensive shield across Eastern Europe.',
       keywords: ['Warsaw Pact', 'defensive shield'],
     },
     22: {
@@ -2165,6 +2176,10 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
       a: 'Painting out road signs, spinning arrows back towards Moscow, and running secret radio.',
       keywords: ['road signs', 'arrows', 'secret radio'],
     },
+    42: {
+      a: 'It was a non-binding political agreement with no legal enforcement mechanism.',
+      keywords: ['non-binding', 'no legal enforcement'],
+    },
     44: {
       q: 'Which strategic fear since the 1962 Cuban Missile Crisis pushed both superpowers towards Détente in the early 1970s?',
       a: 'Mutually Assured Destruction (MAD).',
@@ -2185,15 +2200,24 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
       a: 'Coal, food, flour, and medicine (up to 13,000 tonnes daily).',
       keywords: ['Coal', 'food', 'medicine', '13,000 tonnes'],
     },
+    72: {
+      q: 'On what date was the Warsaw Pact formally dissolved as Soviet central power collapsed across Eastern Europe?',
+      a: '1 July 1991 (military wing ended March 1991).',
+      keywords: ['1 July 1991'],
+    },
     73: {
       q: 'Which five Warsaw Pact states backed the August 1968 invasion of Czechoslovakia (Operation Danube)?',
       a: 'USSR, Poland, Hungary, Bulgaria, and East Germany (GDR).',
       keywords: ['USSR', 'Poland', 'Hungary', 'Bulgaria', 'East Germany'],
     },
     77: {
-      q: 'Who overthrew Nur Muhammad Taraki in September 1979 (and soon had him murdered), alarming Leonid Brezhnev?',
+      q: 'Which Afghan leader did Soviet troops kill in Kabul in December 1979 before installing Babrak Karmal?',
       a: 'Hafizullah Amin.',
       keywords: ['Hafizullah Amin'],
+    },
+    80: {
+      a: 'Mass westward escapes and Leipzig marches overwhelmed East German leaders until checkpoints opened on 9 November 1989.',
+      keywords: ['westward escapes', 'Leipzig marches', '9 November 1989'],
     },
   },
   examHeaderRight: 'For Edexcel 1HI0/P4 (2026+)',
@@ -2208,7 +2232,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
   p79Card3Title: 'Guided Visual Tours',
   p79Card3Text: 'Listen to British historians walk through contextual archival photographs, speeches, maps, and museum plates.',
   p79Card5Text: 'Practise Q1–Q3 exam stems, check consequence, narrative and importance chains, and review browser-private Grade 8–9 model feedback.',
-  p79SeriesList: 'Conflict in the Middle East (1HI0/P5) · Medicine in Britain (1HI0/11) · Weimar & Nazi Germany (1HI0/31) · Early Elizabethan England (1HI0/B4) · Crime & Punishment (1HI0/10).',
+  p79SeriesList: 'Conflict in the Middle East (1HI0/P5) · Medicine in Britain (1HI0/11) · Weimar & Nazi Germany (1HI0/31) · Early Elizabethan England (1HI0/B4).',
   p80Tiles: [
     ['12', 'Examined Visual Pages'],
     ['6', 'Giant Rotated Atlas Maps'],
@@ -2819,7 +2843,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
           h: '1 · 1958–1961 — Refugee Drain, Ultimatum & Summits',
           b: [
             '**Brain drain (1949–61):** **2.7–3 million** East Germans (young doctors, engineers) fled via open West Berlin — humiliating Ulbricht’s economy.',
-            '**1958 Ultimatum:** Khrushchev gave the West **6 months** to leave West Berlin; **Geneva & Camp David (59)** made small progress.',
+            '**1958 Ultimatum:** Khrushchev gave the West **6 months** to leave; **Geneva (May 59)** stalled, yet at **Camp David (Sep 59)** he withdrew the ultimatum.',
             '**U-2 & Vienna:** Soviet missile downed **Gary Powers’ U-2 (May 60)**, wrecking Paris; at **Vienna (Jun 61)** Khrushchev pressed young **JFK**, sparking reserve call-ups.',
           ],
         },
@@ -2940,7 +2964,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
         {
           h: '1 · JAN–APR 1968 — Novotný Out, Action Programme In',
           b: [
-            '**Rising opposition:** Economy stalled under hardliner **Antonín Novotný**; student protests in 1967 pushed him out for **Alexander Dubček (Jan 68)**.',
+            '**Rising opposition:** Economy stalled under hardliner **Antonín Novotný**; student protests pushed him out for **Alexander Dubček (Jan 68)**, whom Brezhnev hoped would calm protests while staying loyal.',
             '**“Socialism with a human face”:** Dubček kept communism yet wanted popular consent, ending **StB secret-police terror** and freeing travel.',
             '**Ota Šik’s reforms:** Loosened state quotas so factories built consumer goods — alarming Moscow about drift towards Western trade.',
           ],
@@ -3018,7 +3042,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
           b: [
             '**Western limits:** President **LBJ** condemned Moscow and scrapped a summit, yet **sent zero troops** (tied down in Vietnam & respecting bloc lines).',
             '**UN vetoed:** USSR blocked Security Council action; Western crowds marched.',
-            '**Split left-wing unity:** **Romania (Ceaușescu), Yugoslavia (Tito), Albania** (quit Pact) & **Mao’s China** denounced Moscow; **Eurocommunists** broke away.',
+            '**Split left-wing unity:** **Romania, Yugoslavia, Albania** (quit Pact) & **Mao’s China** (fearing invasion under the Brezhnev Doctrine) denounced Moscow; **Eurocommunists** broke away.',
           ],
         },
       ],
@@ -3053,7 +3077,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
       hookQuestion: 'How Far Did Détente Ease Tensions?',
       flow: [
         { k: '1970–72', t: 'Vietnam/economy push **Détente** & **Nixon in China**' },
-        { k: 'May 1972', t: '**SALT 1 & ABM Treaty** — caps tubes, **not MIRVs**' },
+        { k: 'May 1972', t: '**SALT 1 & ABM Treaty** — caps launchers, **not MIRVs**' },
         { k: 'Aug 1975', t: '**Helsinki Accords**: 3 Baskets (borders, trade, **rights**)' },
         { k: 'Jun 1979', t: '**SALT 2** signed — **left unratified** after Kabul' },
       ],
@@ -3096,7 +3120,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
       terms: [['Détente', 'Relaxing of tensions'], ['MIRV', 'Multi-warhead missile'], ['ABM Treaty', '2 shield sites max'], ['Basket 3', 'Human rights pledge'], ['SALT 1 / 2', 'Strategic Arms Limits'], ['Charter 77', 'Czech human-rights group']],
       stats: [['1972', 'SALT 1 & ABM signed'], ['35', 'Helsinki Accord nations'], ['2,400', 'SALT 2 launcher cap']],
       studio: [
-        ['1 · Sketch', 'pencil', 'SALT 1 Loophole Diagram', 'Sketch 1 rocket splitting into **multiple warheads (MIRVs)** — note why **SALT 1** capped tubes, not warheads.', '**Check:** May 1972 · ABM'],
+        ['1 · Sketch', 'pencil', 'SALT 1 Loophole Diagram', 'Sketch 1 rocket splitting into **multiple warheads (MIRVs)** — note why **SALT 1** capped launchers, not warheads.', '**Check:** May 1972 · ABM'],
         ['2 · Speak Aloud', 'speech', '3 Helsinki Baskets Blind', 'Cover the page and recite **Security, Economy & Human Rights** aloud, naming one gain for each side.', '**Include:** Charter 77 (Havel)'],
         ['3 · Judge', 'scale', 'Genuine Thaw or Pause?', 'Write 2 sentences judging how far **1970s Détente** reduced superpower tension before December 1979.', '**Check:** SALT 2 unratified'],
       ],
@@ -3259,7 +3283,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
         {
           h: '3 · 1991 — End of the Warsaw Pact & USSR Collapsed',
           b: [
-            '**End of the Warsaw Pact (1 Jul 91):** Freed allies abandoned military ties (Mar) and shut the Pact completely; Baltics broke away.',
+            '**End of the Warsaw Pact (1 Jul 91):** As Soviet central power weakened and Baltic republics broke away, freed allies ended the Pact completely.',
             '**Failed August coup (19 Aug 91):** Hardliners seized Gorbachev in Crimea; Russian President **Boris Yeltsin** stood atop a tank, crushing it in 72 hours.',
             '**USSR dissolved (25 Dec 91):** After 90% of Ukrainians backed independence, **CIS** replaced the Union; Gorbachev resigned as red flag came down.',
           ],

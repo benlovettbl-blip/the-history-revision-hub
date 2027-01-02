@@ -297,7 +297,7 @@ async function renderEeeCustomPage(slot, pgNo, h) {
     const qr2 = await makeSourceQrHtml(imgCad, { topicId: 'lesson_2_3', idSuffix: 'eee-cf3-cad', label: 'AUDIO', compact: true });
     return `
     <section class="page ${sideCls} cf-page" data-page="${pgNo}" data-kind="custom-focus" style="--c:${k.main};--w:${k.wash};--b:${k.border};">
-      ${eeeCfHead(k, 'KEY TOPIC 2 VISUAL FOCUS · 1585–1587', 'From Treaty of Nonsuch to the Cadiz Raid', 'How proxy war turned into open conflict &mdash; and how Drake bought England one vital year.', 'VF 2', '1585–1587', lessonQrHtml)}
+      ${eeeCfHead(k, 'KEY TOPIC 2 VISUAL FOCUS · 1585–1587', 'From Treaty of Nonsuch to the Cadiz Raid', 'How proxy war turned into open conflict &mdash; and how Drake bought England one vital year.', 'VF 4', '1585–1587', lessonQrHtml)}
       <div class="c-body-wrap">
         ${eeeEdge(k.main)}
         <div class="c-inner cw-cf-inner" style="gap:12px;">
@@ -343,7 +343,7 @@ async function renderEeeCustomPage(slot, pgNo, h) {
             <div class="cw-nc-k">&#9733; PAPER 2B Q3 MODEL ANGLE &mdash; DUDLEY VS CADIZ VS NONSUCH</div>
             <div class="cw-nc-b">Remember: <b>Nonsuch (1585)</b> started open war, <b>Dudley (1586)</b> poisoned diplomacy &amp; held Ostend, and <b>Cadiz (1587)</b> delayed and weakened the Armada rather than preventing it.</div>
           </div>
-          ${eeeCfFoot(pgNo, 'Visual Focus 2 &middot; &larr; Notes: KT 2.3 (p. 19)', k.main, TOTAL_PAGES)}
+          ${eeeCfFoot(pgNo, 'Visual Focus 4 &middot; &larr; Notes: KT 2.3 (p. 19)', k.main, TOTAL_PAGES)}
         </div>
       </div>
     </section>`;
@@ -411,7 +411,7 @@ async function renderEeeCustomPage(slot, pgNo, h) {
     const qr1 = await makeSourceQrHtml(imgSwan, { topicId: 'lesson_3_1', idSuffix: 'eee-cf5-swan', label: 'AUDIO', compact: true });
     return `
     <section class="page ${sideCls} cf-page" data-page="${pgNo}" data-kind="custom-focus" style="--c:${k.main};--w:${k.wash};--b:${k.border};">
-      ${eeeCfHead(k, 'KEY TOPIC 3 VISUAL FOCUS · 1558–1588', 'Elizabethan Schooling &amp; London&rsquo;s New Stages', 'See how new grammar schools and playhouses expanded town life &mdash; without erasing Tudor rank.', 'VF 3', '1558–1588', lessonQrHtml)}
+      ${eeeCfHead(k, 'KEY TOPIC 3 VISUAL FOCUS · 1558–1588', 'Elizabethan Schooling &amp; London&rsquo;s New Stages', 'See how new grammar schools and playhouses expanded town life &mdash; without erasing Tudor rank.', 'VF 5', '1558–1588', lessonQrHtml)}
       <div class="c-body-wrap">
         ${eeeEdge(k.main)}
         <div class="c-inner cw-cf-inner" style="gap:11px;">
@@ -453,7 +453,7 @@ async function renderEeeCustomPage(slot, pgNo, h) {
             <div class="cw-nc-k">&#9733; EXAM SCOPE GUARD &amp; LITERACY REALITY</div>
             <div class="cw-nc-b">By the 1580s, barely <b>30% of men</b> and <b>10% of women</b> could read or write &mdash; labourers&rsquo; children worked fields from age six. Name <b>The Theatre (1576), Curtain (1577) or Rose (1587)</b> strictly (never post-1588 playhouses!).</div>
           </div>
-          ${eeeCfFoot(pgNo, 'Visual Focus 3 &middot; &larr; Notes: KT 3.1 (p. 24)', k.main, TOTAL_PAGES)}
+          ${eeeCfFoot(pgNo, 'Visual Focus 5 &middot; &larr; Notes: KT 3.1 (p. 24)', k.main, TOTAL_PAGES)}
         </div>
       </div>
     </section>`;
@@ -495,6 +495,7 @@ async function renderEeeCustomPage(slot, pgNo, h) {
               <ul>
                 <li><b>Impotent (deserving):</b> Elderly, sick, orphans &amp; widows &mdash; eligible for local parish charity &amp; food.</li>
                 <li><b>Idle (undeserving):</b> Fit wandering strangers blamed as lazy rogues spreading theft or plague.</li>
+                <li><b>Inflation (Price Rise):</b> Rising population, wet 1570s harvests &amp; debased coins pushed food prices up while wages fell.</li>
               </ul>
             </div>
             <div class="cw-c-blk" style="--c:var(--kt1);--bg:#EEF6F3;">
@@ -521,7 +522,7 @@ async function renderEeeCustomPage(slot, pgNo, h) {
     const qr2 = await makeSourceQrHtml(imgMeal, { topicId: 'lesson_3_4', idSuffix: 'eee-cf7-meal', label: 'AUDIO', compact: true });
     return `
     <section class="page ${sideCls} cf-page" data-page="${pgNo}" data-kind="custom-focus" style="--c:${k.main};--w:${k.wash};--b:${k.border};">
-      ${eeeCfHead(k, 'KEY TOPIC 3 VISUAL FOCUS · 1584–1590 CODA', 'Roanoke Failure &amp; Algonquian Perspectives', 'John White&rsquo;s watercolours reveal skilled Secotan hosts &mdash; and why English choices wrecked the colony.', 'VF 4', '1584–1588', lessonQrHtml)}
+      ${eeeCfHead(k, 'KEY TOPIC 3 VISUAL FOCUS · 1584–1590 CODA', 'Roanoke Failure &amp; Algonquian Perspectives', 'John White&rsquo;s watercolours reveal skilled Secotan hosts &mdash; and why English choices wrecked the colony.', 'VF 7', '1584–1588', lessonQrHtml)}
       <div class="c-body-wrap">
         ${eeeEdge(k.main)}
         <div class="c-inner cw-cf-inner" style="gap:11px;">
@@ -557,7 +558,7 @@ async function renderEeeCustomPage(slot, pgNo, h) {
             ['2 · Speak Aloud', 'Wingina’s Perspective', 'Explain aloud in 25 seconds why <b>Chief Wingina (Pemisapan)</b> stopped supplying maize after Aquascogoc was burned.', '<b>Include:</b> 1 Jun 1586'],
             ['3 · Contrast', '1585 vs 1587 Colony', 'List <b>2 lessons Raleigh fixed</b> in 1587 (families + Governor White) and <b>1 war problem</b> he could not stop (1588 Armada).', '<b>Result:</b> CROATOAN (1590)'],
           ], k.main)}
-          ${eeeCfFoot(pgNo, 'Visual Focus 4 &middot; &larr; Notes: KT 3.4 (p. 30) &amp; VF (p. 31)', k.main, TOTAL_PAGES)}
+          ${eeeCfFoot(pgNo, 'Visual Focus 7 &middot; &larr; Notes: KT 3.4 (p. 30) &amp; VF 6 (p. 31)', k.main, TOTAL_PAGES)}
         </div>
       </div>
     </section>`;
@@ -628,7 +629,7 @@ async function renderEeeCustomPage(slot, pgNo, h) {
     const qr2 = await makeSourceQrHtml(imgCiph, { topicId: 'lesson_2_1', idSuffix: 'eee-vfe-2', label: 'AUDIO', compact: true });
     return `
     <section class="page ${sideCls} cf-page" data-page="${pgNo}" data-kind="custom-focus" style="--c:${k.main};--w:${k.wash};--b:${k.border};">
-      ${eeeCfHead(k, 'KEY TOPIC 2 VISUAL FOCUS · NOVEMBER 1569 – FEBRUARY 1587', 'Why the 1569 Revolt Failed &amp; the Spy Web', 'How fast royal action defeated 4,600 northern rebels &mdash; and how Walsingham closed the net.', 'VF 3', '1569–1587', lessonQrHtml)}
+      ${eeeCfHead(k, 'KEY TOPIC 2 VISUAL FOCUS · NOVEMBER 1569 – FEBRUARY 1587', 'Why the 1569 Revolt Failed', 'How fast royal action defeated 4,600 northern rebels &mdash; full four-plot spy matrix follows on p. 17.', 'VF 3', '1569–1570', lessonQrHtml)}
       <div class="c-body-wrap">
         ${eeeEdge(k.main)}
         <div class="c-inner cw-cf-inner" style="gap:11px;">
@@ -681,7 +682,7 @@ async function renderEeeCustomPage(slot, pgNo, h) {
     const qr2 = await makeSourceQrHtml(imgCro, { topicId: 'lesson_3_4', idSuffix: 'eee-vfv-2', label: 'AUDIO', compact: true });
     return `
     <section class="page ${sideCls} cf-page" data-page="${pgNo}" data-kind="custom-focus" style="--c:${k.main};--w:${k.wash};--b:${k.border};">
-      ${eeeCfHead(k, 'KEY TOPIC 3 VISUAL FOCUS · APRIL 1585 – AUGUST 1590', 'Why Virginia Failed: 4 Exam Factors', 'Separate shipwrecks, bad timing, wrong colonists, and war with Spain &mdash; ready for Paper 2B essays.', 'VF 4', '1585–1590', lessonQrHtml)}
+      ${eeeCfHead(k, 'KEY TOPIC 3 VISUAL FOCUS · APRIL 1585 – AUGUST 1590', 'Why Virginia Failed: 4 Exam Factors', 'Separate shipwrecks, bad timing, wrong colonists, and war with Spain &mdash; ready for Paper 2B essays.', 'VF 6', '1585–1590', lessonQrHtml)}
       <div class="c-body-wrap">
         ${eeeEdge(k.main)}
         <div class="c-inner cw-cf-inner" style="gap:11px;">
@@ -2398,7 +2399,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
           h: '2 · VIRGIN QUEEN — Legitimacy, Gender & Strengths',
           b: [
             '**Birth doubts:** Catholics cited the **1536 Succession Act** (Anne Boleyn’s marriage) and saw **Mary, Queen of Scots** as lawful heir.',
-            '**Gender & marriage:** Preacher **John Knox (1558)** attacked female rule; MPs begged for a husband/heir, yet a foreign king risked independence.',
+            '**Gender & marriage:** **Knox (1558)** mocked female rule; rejecting suitors (**Philip II 1559, Dudley, Alençon**) kept England independent.',
             '**Sharp character:** Fluent in **six languages**, cautious, decisive in picking Cecil on day one — staying single preserved personal authority.',
           ],
         },
@@ -2406,7 +2407,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
           h: '3 · HOME & ABROAD — Debt, Faith & France',
           b: [
             '**Financial weakness:** Mary’s French war left **£300,000 debt** vs **£286,000 income**, forcing **14% loans in Antwerp**.',
-            '**French threat:** **Calais fell (Jan 1558)**; French soldiers sat in Scotland (**Auld Alliance**) under **Mary of Guise**, backing Mary & the **Dauphin**.',
+            '**French threat:** **Calais fell (Jan 1558)**; **Cateau-Cambrésis (1559)** ended war, yet French troops stayed in Scotland (**Auld Alliance**).',
             '**Religious split:** Protestant south-east clashed with conservative north, raising fear of civil war backed by France or Spain.',
           ],
         },
@@ -2510,7 +2511,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
         {
           h: '1 · PURITAN CHALLENGE — Crucifixes & Vestments',
           b: [
-            '**Crucifix dispute:** Returning Geneva exiles demanded stark churches; Elizabeth backed down on **parish crucifixes**, keeping **one silver crucifix** only in her Royal Chapel.',
+            '**Crucifix dispute:** Geneva exiles demanded stark churches; when Puritan bishops threatened to resign over **parish crucifixes**, she backed down to keep **scarce Protestant bishops** (keeping **one silver crucifix** in her Royal Chapel).',
             '**Vestments (1566):** Critics called white surplices “popish rags”; Archbishop **Parker’s Book of Advertisements** tested 110 London clergy.',
             '**Limited impact:** **37 priests lost licences**; rural parishes disliked extreme change, and Puritans had **no rival queen** to back.',
           ],
@@ -2610,7 +2611,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
         ['2 · Speak Aloud', 'speech', 'Why No Verdict (1569)?', 'Cover the page and explain aloud why **Jan 1569’s stalemate** actually helped Elizabeth short-term.', '**Include:** Moray & James'],
         ['3 · Link', 'scale', 'Norfolk → Northern Earls', 'Write 2 sentences linking **Dudley’s Sep 1569 confession** straight to the November rebellion.', '**Next:** Visual Focus (p. 14)'],
       ],
-      mapRef: { num: 3, page: 14, label: 'VF: Elizabeth’s 4 Bad Options (1568–69)' },
+      mapRef: { num: 3, page: 14, isFocus: true, label: 'VF 2: Four Bad Options (1568–69)' },
       imgs: [{ src: 'images/eee/kt1/cameo_l4_mary_stuart_clouet_miniature.jpg', cap: '**Mary, Queen of Scots (Clouet miniature):** Rival Tudor bloodline & Catholic heir.' }],
     },
 
@@ -2671,7 +2672,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
         ['2 · Speak Aloud', 'speech', 'Why Wait Until 1587?', 'Explain aloud why Elizabeth spared Mary in **1569, 1571 & 1583** yet signed in **1586–87**.', '**Include:** Cipher proof'],
         ['3 · Judge', 'scale', 'Biggest Consequence?', 'Write 2 sentences weighing **ending home plots** vs **provoking Spain’s Armada**.', '**Next:** Visual Focus (p. 16)'],
       ],
-      mapRef: { num: 4, page: 16, label: 'VF: 1569 Revolt & Spy Web' },
+      mapRef: { num: 4, page: 16, isFocus: true, label: 'VF 3: Why 1569 Revolt Failed' },
       imgs: [{ src: 'images/eee/kt2/pope_pius_v_passarotti_walters.jpg', cap: '**Pope Pius V (1570):** His Papal Bull *Regnans in Excelsis* raised Catholic treason fear.' }],
     },
 
@@ -2694,7 +2695,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
           h: '1 · POLITICS & FAITH — Netherlands Flashpoint',
           b: [
             '**Philip II’s reach:** Catholic Spain ruled the **Spanish Netherlands** opposite Kent, including **Antwerp** (buying most English cloth).',
-            '**Quiet aid:** Seeking to avoid open war, Elizabeth sent **secret loans** and allowed English volunteers beside Dutch Protestant rebels.',
+            '**Quiet aid & Ghent (1576):** After the **Spanish Fury**, the **Pacification of Ghent (1576)** briefly united Dutch provinces; Elizabeth sent secret loans.',
             '**Sea Beggars (1572):** Expelled from English ports to calm Spain, Dutch ships seized Brielle instead — widening the revolt.',
           ],
         },
@@ -2711,7 +2712,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
           b: [
             '**Portugal seized (1580):** Gave Philip II Lisbon’s deep Atlantic harbour and ocean-going galleons.',
             '**William of Orange killed (1584):** Left Dutch rebels leaderless just as the **Duke of Parma** pushed north.',
-            '**Antwerp fell (1585):** Spain’s army controlled ports facing Kent while Spanish diplomats funded home plots against Elizabeth.',
+            '**Antwerp & Joinville (1584–85):** **Treaty of Joinville (Dec 1584)** allied France & Spain against Protestants as **Antwerp fell** opposite Kent.',
           ],
         },
       ],
@@ -2762,8 +2763,8 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
           h: '2 · 1586–1587 — Actions of Robert Dudley',
           b: [
             '**Governor-General (1586):** Dudley accepted the Dutch title without royal consent — **infuriating Elizabeth** (who wanted peace talks) and provoking Philip.',
-            '**Split aims & cash famine:** Underpaid, hungry troops quarrelled bitterly with Dutch leaders and could not defeat Parma in open battle.',
-            '**Strategic win:** Before resigning in **1587**, English garrisons held deep-water **Ostend**, denying Parma a key Armada embarkation port.',
+            '**Split aims & setbacks:** Unpaid troops clashed at **Zutphen (1586)**; **Deventer** was betrayed, yet garrisons held **Ostend** launch port.',
+            '**Strategic win:** Before resigning in **1587**, English garrisons held deep-water **Ostend**, denying Parma a key Armada launch port.',
           ],
         },
         {
@@ -2823,7 +2824,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
           b: [
             '**Calais fireships (midnight, 7 Aug):** Howard & Drake sent **8 blazing vessels**; panicked crews cut anchor cables, shattering the crescent.',
             '**Battle of Gravelines (8 Aug):** **Race-built galleons** fired bronze **culverins** on compact **4-wheel carriages**, reloading fast from safe range.',
-            '**Blow dealt:** 8 hours of broadsides battered 5+ ships, killed **1,000+ men**, and drove Spain north past Parma’s waiting barges.',
+            '**Blow dealt:** 8 hours of broadsides battered/sank **5+ Spanish warships**, killed **1,000+ men**, and drove Spain north past Parma.',
           ],
         },
         {
@@ -2903,7 +2904,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
       ],
       sig: [
         'Showed **sharp urban change** (70+ schools, commercial playhouses) resting atop **unchanged Tudor rank**.',
-        'Strictly cite **1576, 1577 & 1587 theatres** — never post-1588 Bankside buildings (→ VF 3 p. 25).',
+        'Strictly cite **1576, 1577 & 1587 theatres** — never post-1588 Bankside buildings (→ VF 5 p. 25).',
       ],
       figures: [['Roger Ascham', 'Elizabeth’s home tutor'], ['James Burbage', 'Built The Theatre (1576)'], ['Bess of Hardwick', 'Tudor noble patron']],
       terms: [['Hornbook', 'Horn-covered letter board'], ['Grammar school', '6am–5pm boys’ school'], ['Inns of Court', 'London law colleges'], ['Groundlings', '1d pit spectators'], ['Real tennis', 'Indoor noble sport'], ['Bear-baiting', 'Shared blood pastime']],
@@ -2934,7 +2935,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
         {
           h: '1 · WHY POVERTY ROSE — Economy, Not Laziness',
           b: [
-            '**Population & prices:** Numbers rose from **3m to nearly 4m**; wet **1570s harvests** & Tudor coin debasement drove bread prices up.',
+            '**Inflation (Price Rise):** Population rose **3m→4m**; wet **1570s harvests** & coin debasement drove food prices sharply up.',
             '**Enclosure & cloth (80%+):** Landlords fenced shared fields for **sheep** (needing 1/10th as many workers); Antwerp embargoes threw weavers out of jobs.',
             '**Squeezed tenants:** **1563 Statute of Artificers** capped wages while landlords hiked rents (**rack-renting**).',
           ],
@@ -2994,7 +2995,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
         {
           h: '1 · NAVIGATION & SHIPS — Tech Made Oceans Safe',
           b: [
-            '**Tools & manuals:** Brass **astrolabes**, quadrants, **log-and-line** speed rope, *The Art of Navigation* (**1561**), and **Mercator’s 1569 flat map**.',
+            '**Tools & manuals:** **Printing press** spread *Art of Navigation* (**1561**), brass **astrolabes**, quadrants, **log-and-line** & **Mercator’s 1569 map**.',
             '**Race-built galleons:** **John Hawkins** designed sleek, low-hulled ships with triangular **lateen sails**, bigger holds & bronze **culverins**.',
             '**Dual payoff:** Built for distant trade & exploration — and decisive against the **1588 Spanish Armada**.',
           ],
@@ -3010,7 +3011,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
         {
           h: '3 · 1577–1580 — Drake’s Circumnavigation',
           b: [
-            '**5 ships → 1:** Sailed Dec 1577; Magellan storms left only ***Golden Hind*** entering Spain’s private Pacific Ocean.',
+            '**5 ships → 1:** Sailed Dec 1577; Magellan storms left ***Golden Hind*** raiding **unguarded** Spanish Pacific ports.',
             '**Plunder & claims:** Took silver galleon ***Cacafuego*** (Mar 1579), claimed **Nova Albion** (California), signed a **Ternate** clove treaty.',
             '**Sep 1580 return:** Brought **£400,000 silver** (**4,700% return**!), cleared royal debt & earned **1581 knighthood** — speeding war with Spain.',
           ],
@@ -3057,7 +3058,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
           b: [
             '**1584 patent:** **Sir Walter Raleigh** sought **raiding bases vs Spain**, gold, timber & cloth markets (named *Virginia* after Elizabeth).',
             '**Scouts & hosts:** **Manteo & Wanchese** visited London, teaching Algonquian to scientist **Thomas Harriot** & artist **John White**.',
-            '**Poor 1585 team:** Sailed late (Apr 1585) with **108 men** — mostly gold-chasing soldiers, **too few farmers**; **Grenville & Lane feuded**.',
+            '**Poor 1585 team:** **Sir Richard Grenville** commanded **7 ships** (**108 men**, few farmers) & feuded with military governor **Ralph Lane**.',
           ],
         },
         {
@@ -3084,7 +3085,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
       ],
       sig: [
         'Proves failure came from **planning flaws, ruined seed, wrong recruits & violence** — not barren land.',
-        'Shows how the **1588 Spanish Armada** directly doomed the 1587 family settlement (→ VF p. 31 · VF p. 32).',
+        'Shows how the **1588 Spanish Armada** directly doomed the 1587 family settlement (→ VF 6 p. 31 · VF 7 p. 32).',
       ],
       figures: [['Walter Raleigh', '1584 Virginia patent'], ['Chief Wingina', 'Secotan leader killed 1586'], ['John White', 'Artist; 1587 governor']],
       terms: [['Patent', 'Royal colonising licence'], ['The Tiger', '1585 supply flagship'], ['Outer Banks', 'Shallow sandbar coast'], ['Algonquian', 'Secotan / Croatoan hosts'], ['Virginia Dare', 'Born 18 Aug 1587'], ['CROATOAN', '1590 carved post clue']],
@@ -3094,7 +3095,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
         ['2 · Speak Aloud', 'speech', 'Explain 1585 vs 1587', 'Compare aloud how **Raleigh fixed family recruits in 1587** yet lost ships to **Philip’s Armada**.', '**Include:** Wingina 1586'],
         ['3 · Judge', 'scale', 'Main Reason 1585 Failed?', 'Write 2 sentences judging **spoiled seed & recruits** vs **lost Secotan food trade**.', '**Next:** Visual Focus (p. 31)'],
       ],
-      mapRef: { num: 7, page: 31, label: 'VF: Why Virginia Failed (1585–90)' },
+      mapRef: { num: 7, page: 31, isFocus: true, label: 'VF 6: Why Virginia Failed (1585–90)' },
       imgs: [{ src: 'images/eee/kt3/eee_l12_banner_outer_banks_hatteras_coast.jpg', cap: '**Outer Banks (Hatteras):** Shelter from Spain, yet a treacherous sandbar trap for *The Tiger*.' }],
     },
   ],
@@ -3111,23 +3112,23 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
     { kind: 'topic', id: 'lesson_1_4' },                                                                                            // p. 13 (R)
     { kind: 'custom', key: 'mary_dilemma_focus', ktNum: 1, runLeft: 'Visual Focus · Mary Dilemma', runRight: 'Four Bad Options (1568–69)' }, // p. 14 (V)
     { kind: 'topic', id: 'lesson_2_1' },                                                                                            // p. 15 (R)
-    { kind: 'custom', key: 'northern_earls_walsingham_focus', ktNum: 2, runLeft: 'Visual Focus · 1569 Revolt & Spy Web', runRight: 'Why Rising Failed' }, // p. 16 (V)
+    { kind: 'custom', key: 'northern_earls_walsingham_focus', ktNum: 2, runLeft: 'Visual Focus 3 · Why 1569 Failed', runRight: 'Northern Earls Revolt' }, // p. 16 (V)
     { kind: 'custom', key: 'plots_comparison_focus', ktNum: 2, runLeft: 'Deep Dive 1 · Plots & Earls', runRight: '1569–1587 Matrix' }, // p. 17 (R)
     { kind: 'topic', id: 'lesson_2_2' },                                                                                            // p. 18 (V)
     { kind: 'topic', id: 'lesson_2_3' },                                                                                            // p. 19 (R)
-    { kind: 'custom', key: 'cadiz_nonsuch_focus', ktNum: 2, runLeft: 'Visual Focus 2 · Nonsuch & Cadiz', runRight: '1585–1587' },  // p. 20 (V)
+    { kind: 'custom', key: 'cadiz_nonsuch_focus', ktNum: 2, runLeft: 'Visual Focus 4 · Nonsuch & Cadiz', runRight: '1585–1587' },  // p. 20 (V)
     { kind: 'topic', id: 'lesson_2_4' },                                                                                            // p. 21 (R)
     { kind: 'map', num: 3 },                                                                                                        // p. 22 (V) Rotated Armada
     { kind: 'custom', key: 'armada_deep_dive', ktNum: 2, runLeft: 'Deep Dive 2 · Spanish Armada', runRight: 'Why Spain Failed' },  // p. 23 (R)
     { kind: 'topic', id: 'lesson_3_1' },                                                                                            // p. 24 (V)
-    { kind: 'custom', key: 'education_theatre_focus', ktNum: 3, runLeft: 'Visual Focus 3 · School & Stage', runRight: '1558–1588' }, // p. 25 (R)
+    { kind: 'custom', key: 'education_theatre_focus', ktNum: 3, runLeft: 'Visual Focus 5 · School & Stage', runRight: '1558–1588' }, // p. 25 (R)
     { kind: 'topic', id: 'lesson_3_2' },                                                                                            // p. 26 (V)
     { kind: 'custom', key: 'poor_laws_focus', ktNum: 3, runLeft: 'Deep Dive 3 · Poor Laws', runRight: '1563, 1572 & 1576' },       // p. 27 (R)
     { kind: 'topic', id: 'lesson_3_3' },                                                                                            // p. 28 (V)
     { kind: 'map', num: 4 },                                                                                                        // p. 29 (R) Rotated Drake
     { kind: 'topic', id: 'lesson_3_4' },                                                                                            // p. 30 (V)
-    { kind: 'custom', key: 'virginia_failure_focus', ktNum: 3, runLeft: 'Visual Focus · Why Virginia Failed', runRight: '4 Exam Factors (1585–90)' }, // p. 31 (R)
-    { kind: 'custom', key: 'roanoke_perspectives_focus', ktNum: 3, runLeft: 'Visual Focus 4 · Roanoke', runRight: 'Algonquian Views' }, // p. 32 (V)
+    { kind: 'custom', key: 'virginia_failure_focus', ktNum: 3, runLeft: 'Visual Focus 6 · Why Virginia Failed', runRight: '4 Exam Factors (1585–90)' }, // p. 31 (R)
+    { kind: 'custom', key: 'roanoke_perspectives_focus', ktNum: 3, runLeft: 'Visual Focus 7 · Roanoke', runRight: 'Algonquian Views' }, // p. 32 (V)
   ],
   refSequence: [
     { kind: 'treaties' },                                                                                                           // p. 33 (R)
@@ -3173,6 +3174,10 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
   applyRecapPatchesToVerdict: true,
   recapPatches: [
     [/built national care/gi, 'built compulsory parish care'],
+    [/Tilbury \(18 Aug\)/g, 'Tilbury (19 Aug)'],
+    [/On 18 August 1588/g, 'On 19 August 1588'],
+    [/\b1p pit\b/gi, '1d pit'],
+    [/\b1p yard\b/gi, '1d yard'],
   ],
   patchRecapObject: (recap, topicId) => {
     const pairsByTopic = {
@@ -3235,18 +3240,23 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
   quizPatches: {
     5: { q: 'Roughly how much annual ordinary income did Elizabeth’s Crown earn in 1558 to set against the inherited Crown debt?', a: 'Around £286,000 a year' },
     6: { q: 'Which piece of legislation passed in 1559 re-established royal supremacy, naming the monarch Supreme Governor of the Church of England?', a: 'The Act of Supremacy' },
+    8: { a: 'Puritans (or Geneva exiles)', keywords: ['Puritans', 'Geneva exiles'] },
     9: { q: 'How did the surviving Marian bishops react to the 1559 Oath of Supremacy, and who was the sole exception?', a: 'All refused and were deprived except Anthony Kitchin of Llandaff.' },
     11: { q: 'Which 1566 rulebook by Archbishop Matthew Parker enforced standard clerical dress (vestments) across English parishes?', a: 'The Book of Advertisements (1566)' },
     12: { q: 'What 1559 weekly fine discouraged Catholics from skipping Sunday Protestant church services without sparking immediate revolt?', a: 'One shilling (12d) a week' },
+    13: { q: 'Why did Puritan bishops threaten to resign during the 1559–60 Crucifix Controversy?', a: 'Elizabeth ordered crucifixes in all parish churches (she backed down, keeping one in her Royal Chapel).', keywords: ['parish churches', 'Royal Chapel'] },
     14: { q: 'Why did Elizabeth back down over crucifixes in parish churches (keeping one in her Royal Chapel) yet refuse compromise on clerical vestments?', a: 'She kept Protestant bishops in 1559–60, whereas by 1566 she ordered Parker to enforce uniform dress.' },
-    15: { q: 'How did the Duke of Alba retaliate in the Netherlands after Elizabeth impounded Spanish silver ships in 1568?', a: 'He imposed a total trade embargo shutting Antwerp to English cloth.' },
+    15: { q: 'How did the Duke of Alba retaliate in the Netherlands after Elizabeth seized Spanish silver ships in 1568?', a: 'He imposed a total trade embargo shutting Antwerp to English cloth.' },
+    16: { q: 'Through which grandmother did Mary, Queen of Scots, derive her strong family bloodline claim to the English crown?', a: 'Margaret Tudor, sister of Henry VIII' },
     18: { q: 'Which 1560 treaty ended French troop garrisons inside Scotland, easing the immediate northern Auld Alliance threat?', a: 'The Treaty of Edinburgh (1560)' },
     24: { q: 'In which Northamptonshire fortress was Mary, Queen of Scots, put on trial in October 1586 and executed in February 1587?', a: 'Fotheringhay Castle' },
+    34: { q: 'How many English soldiers did Elizabeth send to aid Dutch rebels under the Earl of Leicester in late 1585?', a: '7,400 soldiers', keywords: ['7,400'] },
     37: { q: 'Why was English victory over the Spanish Armada due to more than bad weather alone?', a: 'Nimble ships, rapid gunnery, fireships, and flawed plans drove Spain into fatal Atlantic storms.' },
     52: { q: 'What lucrative transatlantic trade did John Hawkins enter in the 1560s, sparking early clashes with Spain?' },
     53: { q: 'Which single ship from Drake’s five-vessel expedition survived the Pacific storms to complete the circumnavigation in 1580?' },
-    72: { q: 'How did King Philip II treat England’s August 1585 Treaty of Nonsuch following his May 1585 seizure of English merchant ships?', a: 'He treated it as open war and accelerated Armada invasion plans.' },
-    78: { q: 'Which more stable navigational instrument, alongside the brass astrolabe, helped mariners measure latitude at sea?', a: 'Marine quadrants' },
+    72: { q: 'How did King Philip II react to Elizabeth’s direct military pact with Dutch Protestant rebels in 1585?', a: 'He treated it as open war and accelerated Armada invasion plans.', keywords: ['open war', 'Armada'] },
+    74: { a: 'Five+ Spanish warships (battered or sunk)', keywords: ['Five'] },
+    78: { q: 'Which 1583 Catholic plot used the French ambassador to plan a French-led invasion backed by Spain and the Pope?', a: 'The Throckmorton Plot (1583)', keywords: ['Throckmorton Plot', '1583'] },
   },
   patchQuizSections: (quizSections4) => {
     const curl = (str) => String(str || '').replace(/"([^"]+)"/g, '“$1”');
@@ -3334,7 +3344,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
           ktNum: 1, code: '1.3', dates: '1559–69', title: 'Puritan & Catholic Challenges', checkPages: 'Check: pp. 11–12',
           stages: [
             { tag: 'STAGE 1 · PURITANS', prompt: 'Crucifix & Vestments', cue: 'Parker rules & 37 cut' },
-            { tag: 'STAGE 2 · HOME', prompt: 'Church Papists & North', cue: 'Recusants & Trent (1563)' },
+            { tag: 'STAGE 2 · HOME', prompt: 'Church Papists & North', cue: 'Recusants & Trent (1562)' },
             { tag: 'STAGE 3 · ABROAD', prompt: 'Alba & Genoese Loan', cue: '10k troops & £85k seized' },
           ],
           linkPrompt: 'Link → Why did foreign Catholic armies alarm Cecil more than vestments?',
@@ -3485,17 +3495,17 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
   backCoverSeriesText: 'More Full-Colour GCSE Visual Revision & Active Recall Guides (Medicine · Weimar · Cold War · Middle East)',
   backCoverQrText: 'Scan to hear all 12 British two-voice 1-minute recaps and explore guided source tours free at',
   backCoverDisclaimer: 'Independent publication by HistoryStep. Not endorsed by, sponsored by, or affiliated with Pearson Education Ltd or Edexcel.',
-  amazonDescriptionHtml: `<p><b>Stop passive highlighting &mdash; turn every 10-minute revision session into active exam recall.</b></p>
-<p><b>All-in-One Value:</b> Replaces a separate revision guide, write-in active recall workbook, mock exam paper, and audio app in one book &mdash; no need to buy two or three separate guides.</p>
-<p>Designed in one calm, structured study flow inside a <b>90-page full-colour 8.5 &times; 11 in paperback</b>, this HistoryStep guide pairs clear visual notes with <b>4 giant rotated full-page atlas maps</b>, <b>12 facing Active Recall spreads</b>, <b>80 quick-fire retrieval questions</b> with a compact 2-page Answer Key, a <b>complete Paper 2B Mock Exam Paper plus 4 colour-annotated Grade 8&ndash;9 model answers &amp; Upgrade Clinic</b>, and a <b>4-page Fillable Visual Knowledge Organiser Timeline</b>.</p>
+  amazonDescriptionHtml: `<p><b>Updated for 2026+ Edexcel Paper 2B (1HI0/B4). One £9.99 book replaces a separate revision guide, workbook &amp; mock pack.</b></p>
+<p><b>All-in-One Value:</b> 90 full-colour 8.5 &times; 11 in pages built strictly for 1558&ndash;88 (zero post-1588 filler or units your school doesn&rsquo;t study).</p>
 <ul>
-  <li><b>Full-Colour Visual Notes &amp; 4 Giant Maps (pp. 6&ndash;37):</b> Clear 1533&ndash;58 Tudor setup (p. 6), <b>12 structured topic pages</b> covering 1558&ndash;88 with genuine archival photographs, <b>4 giant rotated full-page atlas maps placed right beside their notes</b>, 10 focus &amp; deep-dive pages, 14 laws &amp; 16 colour portraits.</li>
-  <li><b>12 Facing Active Recall Spreads + 5-Minute Parent Check (pp. 40&ndash;63):</b> Every left-hand <b>1-Min Recall Key</b> sits directly opposite a spacious right-hand <b>8.5&nbsp;mm write-in Recall Sheet</b>. Parents with zero History background can hold the left key while their teenager recalls aloud, then green-pen gaps immediately.</li>
-  <li><b>Built-In Paper 2B Mock Exam, 4 Colour-Annotated Models &amp; 80-Q Quiz (pp. 66&ndash;87):</b> 80 quick-fire questions with instant phone <b>Mark &amp; Fix</b> QR self-marking plus a bolded 2-page Answer Key (pp. 66&ndash;75), a Paper 2B Quick-Map &amp; full Mock Exam Paper (pp. 76&ndash;77), <b>4 colour-annotated Grade 8&ndash;9 model answers (Q1a+b, Q2, Q3 &amp; Q4) + Grade 5 &rarr; Grade 9 Upgrade Clinic &amp; 6 extra practice stems</b> (pp. 78&ndash;83), and a <b>4-page Fillable Visual Timeline &amp; 55-Minute Exam Clock</b> (pp. 84&ndash;87).</li>
-  <li><b>Included British Two-Voice Studio Audio &amp; Online Companion:</b> Scan inside the book with any phone camera for calm two-voice topic recaps, guided archival photo &amp; map audio walkthroughs, interactive 5-ring mind maps &amp; extra practice &mdash; no app, no login, no subscription.</li>
+  <li><b>Visual Notes &amp; 4 Giant Rotated Maps (pp. 6&ndash;37):</b> 1533&ndash;58 setup, 12 topic pages with archival photos, 4 full-page maps beside their notes, 10 focus pages, 14 laws &amp; 16 colour portraits.</li>
+  <li><b>12 Facing Active Recall Spreads + 5-Min Parent Check (pp. 40&ndash;63):</b> Hold the left-hand <b>1-Min Recall Key</b> (no History degree needed) while your teenager writes or speaks on 8.5&nbsp;mm lines, then green-pen gaps together.</li>
+  <li><b>80-Q Quiz + Instant Fix-It Check (pp. 66&ndash;75):</b> Quick-fire questions with phone <b>Mark &amp; Fix</b> QR self-marking plus a bolded 2-page Answer Key.</li>
+  <li><b>Paper 2B Mock Paper, 4 Annotated Models &amp; Timeline (pp. 76&ndash;87):</b> Full mock paper, 4 colour-annotated Grade 8&ndash;9 models (Q1a+b, Q2, Q3 &amp; Q4), Upgrade Clinic, 6 extra stems &amp; 4-page Fillable Timeline with 55-Minute Exam Clock.</li>
+  <li><b>British Two-Voice Studio Audio:</b> Scan inside with any phone camera for topic recaps, archival photo &amp; map walkthroughs &amp; mind maps &mdash; no app, login, or subscription.</li>
 </ul>
-<p><b>Studying other Edexcel GCSE History units?</b> Also in the HistoryStep Full-Colour Series: Medicine in Britain (Paper 1), Weimar &amp; Nazi Germany (Paper 3), The Cold War (Paper 2), and Conflict in the Middle East (Paper 2).</p>
-<p><b>Independent study guide aligned to Edexcel GCSE (9&ndash;1) History, Paper 2B Option B4 (1HI0/B4, 1558&ndash;88);</b> not endorsed by, sponsored by, or affiliated with Pearson Education Ltd. <b>Genuine museum photographs and crisp custom historical maps (zero AI artwork).</b></p>`,
+<p><b>More in the HistoryStep Edexcel Series:</b> Medicine in Britain (Paper 1), Weimar &amp; Nazi Germany (Paper 3), The Cold War (Paper 2) &amp; Conflict in the Middle East (Paper 2).</p>
+<p><b>Independent study guide aligned to Edexcel GCSE (9&ndash;1) History, Paper 2B Option B4 (1HI0/B4, 1558&ndash;88);</b> not endorsed by Pearson Education Ltd. <b>Genuine museum photographs and crisp custom historical maps (zero AI artwork).</b></p>`,
 
   lookInsideHeading: 'Look Inside — Full-Colour Notes, Giant Maps & Grade 8–9 Models',
   lookInsideLabels: ['Full-Colour Topic Page', '1588 Armada Atlas Map', 'Grade 8–9 Model Answer'],
@@ -3507,7 +3517,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
   p79Card3Title: 'Guided Visual Tours',
   p79Card3Text: 'Listen to British historians walk through Tudor portraits, the Babington cipher, Cadiz charts, and John White’s Roanoke maps.',
   p79Card5Text: 'Practise Paper 2B Q1–Q4 stems, check PEEL Bookend chains, and review browser-private Grade 8–9 feedback.',
-  p79SeriesList: 'Conflict in the Middle East (1HI0/P5) · Superpower Relations & Cold War (1HI0/P4) · Medicine in Britain (1HI0/11) · Weimar & Nazi Germany (1HI0/31) · Crime & Punishment (1HI0/10).',
+  p79SeriesList: 'Conflict in the Middle East (1HI0/P5) · Superpower Relations & Cold War (1HI0/P4) · Medicine in Britain (1HI0/11) · Weimar & Nazi Germany (1HI0/31).',
 
   p80IndexCols: [
     ['Part 1 · Visual Notes &amp; Maps', 'pp. 6–32', 'Tudor setup, 12 topics, 4 giant maps &amp; 10 focus pages'],

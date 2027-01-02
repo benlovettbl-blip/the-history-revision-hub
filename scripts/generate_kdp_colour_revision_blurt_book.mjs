@@ -3312,7 +3312,7 @@ async function renderVisualTopicPage(t, pgNo, opts = {}) {
   const statsHtml = `<div class="vr-stats">${t.stats.map(([v, lb]) => `<div class="vr-stat"><div class="v">${esc(v)}</div><div class="l">${esc(lb)}</div></div>`).join('')}</div>`;
 
   const mapLinkHtml = t.mapRef
-    ? `<div class="vr-maplink"><span class="ml-k">Full-page map</span><span class="ml-p">${t.mapRef.page === pgNo + 1 && pgNo % 2 === 0 ? 'Opposite page' : 'Next page'} &rarr; p. ${t.mapRef.page}</span><span class="ml-t">${esc(t.mapRef.label)}</span></div>`
+    ? `<div class="vr-maplink"><span class="ml-k">${t.mapRef.isFocus ? 'Visual focus' : 'Full-page map'}</span><span class="ml-p">${t.mapRef.page === pgNo + 1 && pgNo % 2 === 0 ? 'Opposite page' : 'Next page'} &rarr; p. ${t.mapRef.page}</span><span class="ml-t">${esc(t.mapRef.label)}</span></div>`
     : '';
 
   const jd = recap.judgement || {};
@@ -4208,7 +4208,7 @@ async function renderPart2FacingSpreads() {
       </div>
 
       <footer class="run-foot">
-        <span class="rf-link">&larr; Full visual page: p. ${revPg}${t.mapRef ? ` &middot; Map p. ${MAP_PG_BY_NUM.get(t.mapRef.num) || t.mapRef.page}` : ''}</span>
+        <span class="rf-link">&larr; Full visual page: p. ${revPg}${t.mapRef ? (t.mapRef.isFocus ? ` &middot; Focus p. ${t.mapRef.page}` : ` &middot; Map p. ${MAP_PG_BY_NUM.get(t.mapRef.num) || t.mapRef.page}`) : ''}</span>
         <span>HistoryStep &middot; ${esc(t.ktCode)}</span>
         <span class="rf-pg">Page ${leftPg} of ${TOTAL_PAGES}</span>
       </footer>

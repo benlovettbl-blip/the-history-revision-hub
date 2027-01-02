@@ -29,8 +29,11 @@
         {
           "num": 1,
           "q": "What key military promise did Britain and the USA make to Stalin at the Tehran Conference (1943)?",
-          "a": "To open a Second Front in Nazi-occupied France by May 1944",
-          "keywords": [],
+          "a": "To open a Second Front in Nazi-occupied France (launched June 1944).",
+          "keywords": [
+            "Second Front",
+            "France"
+          ],
           "topicId": "lesson_1",
           "topicCode": "KT 1.1",
           "topicTitle": "The Grand Alliance & Wartime Conferences",
@@ -277,9 +280,8 @@
         {
           "num": 16,
           "q": "Which domestic political reform announced by Imre Nagy ended Communist monopoly inside Hungary?",
-          "a": "He disbanded the ÁVH, ended one-party rule, and called free elections",
+          "a": "He ended one-party rule, freed political prisoners, and called free elections.",
           "keywords": [
-            "ÁVH",
             "one-party rule",
             "free elections"
           ],
@@ -329,10 +331,9 @@
         {
           "num": 19,
           "q": "Alongside protecting the Soviet buffer zone, what political pressure pushed Khrushchev to send tanks into Hungary in November 1956?",
-          "a": "Kremlin hawks and Chinese leader Mao Zedong pressed Khrushchev to hold the bloc",
+          "a": "Kremlin hawks pressed Khrushchev to hold the Eastern Bloc together by force.",
           "keywords": [
-            "Kremlin hawks",
-            "Mao Zedong"
+            "Kremlin hawks"
           ],
           "topicId": "lesson_4",
           "topicCode": "KT 1.4",
@@ -346,8 +347,8 @@
         },
         {
           "num": 20,
-          "q": "Why did Soviet troops tolerate cautious Polish reform in 1956 yet crush Budapest with tanks?",
-          "a": "Leaving the Warsaw Pact would split Moscow’s defensive shield across Eastern Europe",
+          "q": "Why did Imre Nagy’s 1 November 1956 announcement cross Khrushchev’s absolute red line?",
+          "a": "Leaving the Warsaw Pact would split Moscow’s defensive shield across Eastern Europe.",
           "keywords": [
             "Warsaw Pact",
             "defensive shield"
@@ -749,8 +750,11 @@
         {
           "num": 42,
           "q": "Why did critics argue the 1975 Helsinki Accords offered weak guarantees of human rights in Eastern Europe?",
-          "a": "Moscow dismissed Basket 3 rights pledges as empty words.",
-          "keywords": [],
+          "a": "It was a non-binding political agreement with no legal enforcement mechanism.",
+          "keywords": [
+            "non-binding",
+            "no legal enforcement"
+          ],
           "topicId": "lesson_9",
           "topicCode": "KT 3.1",
           "topicTitle": "Détente, SALT & Helsinki Accords",
@@ -1258,9 +1262,11 @@
         },
         {
           "num": 72,
-          "q": "How did Comecon policies damage ordinary Czechoslovak living standards during the 1960s?",
-          "a": "Prioritising heavy industry for Moscow over consumer goods",
-          "keywords": [],
+          "q": "On what date was the Warsaw Pact formally dissolved as Soviet central power collapsed across Eastern Europe?",
+          "a": "1 July 1991 (military wing ended March 1991).",
+          "keywords": [
+            "1 July 1991"
+          ],
           "topicId": "lesson_7",
           "topicCode": "KT 2.3",
           "topicTitle": "Opposition & Dubček’s Prague Spring",
@@ -1339,7 +1345,7 @@
         },
         {
           "num": 77,
-          "q": "Who overthrew Nur Muhammad Taraki in September 1979 (and soon had him murdered), alarming Leonid Brezhnev?",
+          "q": "Which Afghan leader did Soviet troops kill in Kabul in December 1979 before installing Babrak Karmal?",
           "a": "Hafizullah Amin.",
           "keywords": [
             "Hafizullah Amin"
@@ -1387,8 +1393,12 @@
         {
           "num": 80,
           "q": "Why did dismantling a barbed-wire frontier with Austria rapidly destabilise Communist rule in East Germany?",
-          "a": "Mass westward escapes and Leipzig marches forced Honecker out before border rules collapsed",
-          "keywords": [],
+          "a": "Mass westward escapes and Leipzig marches overwhelmed East German leaders until checkpoints opened on 9 November 1989.",
+          "keywords": [
+            "westward escapes",
+            "Leipzig marches",
+            "9 November 1989"
+          ],
           "topicId": "lesson_12",
           "topicCode": "KT 3.4",
           "topicTitle": "Berlin Wall Fall & Collapse of the USSR",

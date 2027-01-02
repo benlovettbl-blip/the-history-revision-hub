@@ -104,7 +104,7 @@ const BOOKS = [
       },
       {
         heading: 'Grade 8-9 Model Answers — Decoded Sentence by Sentence',
-        body: 'Includes a complete Paper 3 Mock Exam Paper (Sources A-C and Interpretations 1-2) plus 7 colour-annotated Grade 8-9 model answers covering Q1, Q2a, Q2b, Q3a, Q3b, Q3c and Q3d (+ SPaG). Highlighted prose, margin examiner callouts, pacing badges, and "Common Cap to Avoid" boxes show exactly how top marks are earned — zero colour print budget wasted on empty writing booklets.',
+        body: 'Includes a complete Paper 3 Mock Exam Paper (Sources A-C and Interpretations 1-2) plus 7 colour-annotated Grade 8-9 model answers covering Q1, Q2a, Q2b, Q3a, Q3b, Q3c and Q3d (+ SPaG). Highlighted prose, margin examiner callouts, pacing badges, and "Common Cap to Avoid" boxes show exactly how top marks are earned. Attempt the timed mock in an exercise book so you can practise it more than once — every page here stays packed with colour notes and models.',
       },
       {
         heading: '5-Minute Parent Check, Giant Atlas Maps & Included Studio Audio',
@@ -170,7 +170,7 @@ const BOOKS = [
       },
       {
         heading: 'Grade 8-9 Model Answers — Decoded Sentence by Sentence',
-        body: 'Includes a complete Paper 2P Mock Exam Paper, 5 colour-annotated Grade 8-9 model answers (Q1a+b, Q2 narrative, and all three Q3 options), plus a Grade 5 to Grade 9 Upgrade Clinic. Highlighted prose, margin callouts, and causal-link diagrams show exactly how top marks are earned — zero colour print budget wasted on blank booklets.',
+        body: 'Includes a complete Paper 2P Mock Exam Paper, 5 colour-annotated Grade 8-9 model answers (Q1a+b, Q2 narrative, and all three Q3 options), plus a Grade 5 to Grade 9 Upgrade Clinic. Highlighted prose, margin callouts, and causal-link diagrams show exactly how top marks are earned. Attempt the timed mock in an exercise book so you can practise it more than once — every page here stays packed with colour notes and models.',
       },
       {
         heading: '5-Minute Parent Check, 7 Giant Atlas Maps & Included Studio Audio',
@@ -235,7 +235,7 @@ const BOOKS = [
       },
       {
         heading: 'Grade 8-9 Model Answers — Decoded Sentence by Sentence',
-        body: 'Includes a complete Paper 2P Mock Exam Paper, 5 colour-annotated Grade 8-9 model answers (Q1a+b, Q2 narrative, and all three Q3 options), plus a Grade 5 to Grade 9 Upgrade Clinic. Highlighted prose, margin callouts, and causal stage boxes show exactly how top marks are won — zero colour print budget wasted on empty writing booklets.',
+        body: 'Includes a complete Paper 2P Mock Exam Paper, 5 colour-annotated Grade 8-9 model answers (Q1a+b, Q2 narrative, and all three Q3 options), plus a Grade 5 to Grade 9 Upgrade Clinic. Highlighted prose, margin callouts, and causal stage boxes show exactly how top marks are won. Attempt the timed mock in an exercise book so you can practise it more than once — every page here stays packed with colour notes and models.',
       },
       {
         heading: '5-Minute Parent Check, 6 Giant Rotated Maps & Included Studio Audio',
@@ -368,7 +368,7 @@ const BOOKS = [
       },
       {
         heading: 'Grade 8-9 Model Answers — Decoded Sentence by Sentence',
-        body: 'Includes a complete Paper 2B Mock Exam Paper, 4 colour-annotated Grade 8-9 model answers (Q1a+b, Q2, Q3 and Q4), a Grade 5 to Grade 9 Upgrade Clinic, and 6 extra practice stems. Highlighted prose, right-margin examiner callouts, and 3-stage flow strips show exactly how top marks are earned — zero colour print budget wasted on blank booklets.',
+        body: 'Includes a complete Paper 2B Mock Exam Paper, 4 colour-annotated Grade 8-9 model answers (Q1a+b, Q2, Q3 and Q4), a Grade 5 to Grade 9 Upgrade Clinic, and 6 extra practice stems. Highlighted prose, right-margin examiner callouts, and 3-stage flow strips show exactly how top marks are earned. Attempt the timed mock in an exercise book so you can practise it more than once — every page here stays packed with colour notes and models.',
       },
       {
         heading: '5-Minute Parent Check, 4 Giant Rotated Maps & Included Studio Audio',

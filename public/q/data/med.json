@@ -177,7 +177,7 @@
           ],
           "topicId": "lesson_1_4",
           "topicCode": "KT 1.4",
-          "topicTitle": "Medical Providers & Monastic Hospitals",
+          "topicTitle": "Medical Providers & Medieval Hospitals",
           "ktColor": "#7C2D12",
           "part1Pg": 9,
           "recallL": 52,
@@ -187,14 +187,14 @@
         },
         {
           "num": 10,
-          "q": "What rule summed up the role of England’s 1,100+ monastic hospitals?",
+          "q": "What rule summed up the role of England’s 1,100+ medieval hospitals?",
           "a": "Care, not cure (prayer, warmth, and clean sheets)",
           "keywords": [
             "Care, not cure"
           ],
           "topicId": "lesson_1_4",
           "topicCode": "KT 1.4",
-          "topicTitle": "Medical Providers & Monastic Hospitals",
+          "topicTitle": "Medical Providers & Medieval Hospitals",
           "ktColor": "#7C2D12",
           "part1Pg": 9,
           "recallL": 52,
@@ -882,7 +882,7 @@
         },
         {
           "num": 47,
-          "q": "Which flexible 1950s camera let doctors view lungs and stomachs internally?",
+          "q": "Which flexible camera (developed from the late 1950s–60s) let doctors view lungs and stomachs internally?",
           "a": "Fibre-optic endoscope (bronchoscope for lungs)",
           "keywords": [
             "endoscope"
@@ -935,20 +935,23 @@
         },
         {
           "num": 50,
-          "q": "Who identified ABO blood groups in 1901, unlocking safe transfusions?",
-          "a": "Karl Landsteiner",
+          "q": "Name two post-war UK mass vaccination programmes or national lifestyle health campaigns.",
+          "a": "Diphtheria (1942), polio (1958), MMR (1988) or HPV (2008); 1987 AIDS campaign, 5-a-day & Change4Life",
           "keywords": [
-            "Karl Landsteiner"
+            "polio",
+            "MMR",
+            "Change4Life",
+            "AIDS"
           ],
-          "topicId": "lesson_4_2",
-          "topicCode": "KT 4.2",
-          "topicTitle": "Lifestyle Factors & High-Tech Diagnosis",
+          "topicId": "lesson_4_3",
+          "topicCode": "KT 4.3",
+          "topicTitle": "Magic Bullets, High-Tech Care & Birth of the NHS",
           "ktColor": "#1D4ED8",
-          "part1Pg": 26,
-          "recallL": 78,
-          "recallR": 79,
-          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_4_2",
-          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_4_2&story=1"
+          "part1Pg": 27,
+          "recallL": 80,
+          "recallR": 81,
+          "recapUrl": "https://historystep.co.uk/edexcel-medicine/?recap=lesson_4_3",
+          "storyUrl": "https://historystep.co.uk/?unit=edexcel_medicine&lesson=lesson_4_3&story=1"
         }
       ]
     },

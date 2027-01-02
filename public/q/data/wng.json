@@ -676,8 +676,12 @@
         {
           "num": 40,
           "q": "Why did President Hindenburg finally appoint Hitler Chancellor in January 1933 after refusing earlier?",
-          "a": "Banker petitions, inner-circle lobbying, and Papen’s conservative cabinet majority swayed Hindenburg",
-          "keywords": [],
+          "a": "Industrialist and landowner lobbying plus Papen’s promise of a conservative cabinet majority (3 Nazis in 11 posts) swayed Hindenburg.",
+          "keywords": [
+            "Industrialist",
+            "Papen",
+            "3 Nazis in 11"
+          ],
           "topicId": "lesson_2_4",
           "topicCode": "KT 2.4",
           "topicTitle": "How Hitler Became Chancellor",
@@ -751,10 +755,11 @@
         {
           "num": 44,
           "q": "Why did Hitler murder SA leader Ernst Röhm and hundreds of rivals in June 1934?",
-          "a": "Army generals threatened a coup unless Hitler curbed Röhm’s 3 million SA",
+          "a": "Röhm’s 2 million+ SA alarmed army generals and threatened a “second revolution”, so Hitler purged them to win army loyalty.",
           "keywords": [
-            "Army generals",
-            "3 million SA"
+            "2 million+ SA",
+            "army generals",
+            "army loyalty"
           ],
           "topicId": "lesson_3_1",
           "topicCode": "KT 3.1",
@@ -798,7 +803,7 @@
         },
         {
           "num": 47,
-          "q": "Which Protestant pastor founded the Confessional Church and the Pastors' Emergency League to oppose Nazi control?",
+          "q": "Which Protestant pastor founded the Confessing Church and the Pastors’ Emergency League to oppose Nazi control?",
           "a": "Martin Niemöller",
           "keywords": [],
           "topicId": "lesson_3_2",
@@ -930,9 +935,12 @@
         },
         {
           "num": 55,
-          "q": "How did Goebbels combine censorship and technology to spread Nazi ideas into daily home life?",
-          "a": "Permit bans silenced critics while subsidised limited-range radios and loudspeakers broadcast Hitler’s speeches",
-          "keywords": [],
+          "q": "Which Nazi-backed Protestant body, led by Reich Bishop Ludwig Müller from 1933, tried to bring Protestant churches under state control?",
+          "a": "The Reich Church",
+          "keywords": [
+            "Reich Church",
+            "Ludwig Müller"
+          ],
           "topicId": "lesson_3_3",
           "topicCode": "KT 3.3",
           "topicTitle": "Propaganda, Culture & the Churches",
@@ -1054,9 +1062,10 @@
         {
           "num": 62,
           "q": "What was the name of the 1933 law that gave couples 1,000 marks to marry?",
-          "a": "The Law for the Encouragement of Marriage",
+          "a": "The Law for the Encouragement of Marriage (Marriage Loans)",
           "keywords": [
-            "Law for the Encouragement of Marriage"
+            "Law for the Encouragement of Marriage",
+            "Marriage Loans"
           ],
           "topicId": "lesson_4_1",
           "topicCode": "KT 4.1",
@@ -1214,8 +1223,11 @@
         {
           "num": 71,
           "q": "What do the initials RAD stand for in English?",
-          "a": "National Labour Service",
-          "keywords": [],
+          "a": "Reich Labour Service (National Labour Service)",
+          "keywords": [
+            "Reich Labour Service",
+            "National Labour Service"
+          ],
           "topicId": "lesson_4_3",
           "topicCode": "KT 4.3",
           "topicTitle": "Employment & Living Standards",
@@ -1357,8 +1369,11 @@
         {
           "num": 80,
           "q": "What twisted biological theory underpinned Hitler's racial ideology?",
-          "a": "Social Darwinism",
-          "keywords": [],
+          "a": "Social Darwinism (and Eugenics)",
+          "keywords": [
+            "Social Darwinism",
+            "Eugenics"
+          ],
           "topicId": "lesson_4_4",
           "topicCode": "KT 4.4",
           "topicTitle": "Persecution of Minorities",

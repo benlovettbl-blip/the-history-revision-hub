@@ -630,7 +630,7 @@ async function renderWeimarCustomPage(slot, pgNo, h) {
       ['Gleichschaltung', 'GLYKH-shahl-toong', '“Coordination” — forcing courts, states, press &amp; clubs under Nazi control (1933–34).', 3],
       ['Volksempf&auml;nger', 'FOLKS-emp-feng-er', 'Subsidised short-range “People’s Receiver” radio tuned to German transmitters.', 3],
       ['Reichsgesetzblatt', 'RYKHS-geh-zets-blaht', 'Official Reich Law Gazette publishing decrees (Feb 1933, Nuremberg 1935, HJ 1936).', 3],
-      ['Volksgemeinschaft', 'FOLKS-geh-mine-shahft', 'Nazi racial “people’s community” excluding Jewish Germans and minorities.', 4],
+      ['Volksgemeinschaft', 'FOLKS-geh-mine-shahft', 'Nazi racial “people’s community” excluding Jews &amp; <i>Untermenschen</i> (“subhumans”).', 4],
       ['Kraft durch Freude (KdF)', 'krahft doorkh FROY-deh', '“Strength Through Joy” — state leisure perks replacing banned trade unions.', 4],
       ['Kristallnacht', 'kris-TAHL-nakht', 'State-directed pogrom of 9–10 November 1938 smashing Jewish homes, shops &amp; synagogues.', 4],
     ];
@@ -769,7 +769,7 @@ async function renderWeimarCustomPage(slot, pgNo, h) {
               <h3>How to Reach Top Marks</h3>
               <ul>
                 <li><b>Q2 (8/12 &rarr; 12/12):</b> Add a <b>3rd distinct aspect</b> beyond the two bullets and echo the stem twice per paragraph.</li>
-                <li><b>Q3(a) (5/8 &rarr; 8/8):</b> Tie NOP directly to <i>why</i> each source is typical or limited for this exact enquiry.</li>
+                <li><b>Q3(a) (5/8 &rarr; 8/8):</b> Tie NOP (Nature, Origin, Purpose) directly to <i>why</i> each source is typical or limited for this exact enquiry.</li>
                 <li><b>Q3(c) (2/4 &rarr; 4/4):</b> Quote concrete clues from <b>both</b> Source B and Source C explaining the weight difference.</li>
                 <li><b>Q3(d) (12/16 &rarr; 16/16+4):</b> Analyse <b>HOW</b> tone/selection conveys each view and keep one steady criterion throughout.</li>
               </ul>
@@ -818,7 +818,7 @@ async function renderWeimarExamPages({ esc, runningChrome, P, CFG, L, edgeStripH
   const qCards = [
     ['Q1 · Inference', 'Section A · 4 marks · ~6 min', 1, 'Give two things you can infer from Source A about…', '2 separate own-word deductions + 2 short Source A quotes. Zero own knowledge.', 'Copying Source A straight into the inference line.', '“I can infer that… Details in the source that tell me this: ‘…’”'],
     ['Q2(a) OR Q2(b)', 'Section A · 12 marks · ~18 min', 2, 'Explain why… (2 bullets · pick ONE prompt only)', '3 developed PEEL paragraphs (3rd aspect past 8/12) + Bookend links echoing stem.', 'Answering both 2(a) & 2(b), or using only 2 bullets.', '“A third reason why [stem words] was… Therefore, this caused…”'],
-    ['Q3(a) · Utility', 'Section B · 8 marks · ~14 min', 3, 'How useful are Sources B and C for an enquiry into…?', 'Two separate paragraphs: Content quote + Own Knowledge + 1 specific NOP point.', 'Comparing B vs C, or dismissing propaganda as “biased/useless”.', '“Source B is useful for showing… However, its purpose as…”'],
+    ['Q3(a) · Utility', 'Section B · 8 marks · ~14 min', 3, 'How useful are Sources B and C for an enquiry into…?', 'Two separate paragraphs: Content quote + Own Knowledge + 1 specific NOP (Nature, Origin, Purpose) point.', 'Comparing B vs C, or dismissing propaganda as “biased/useless”.', '“Source B is useful for showing… However, its purpose as…”'],
     ['Q3(b) · Difference', 'Section B · 4 marks · ~6 min', 1, 'What is the main difference between Interpretations 1 & 2?', 'Name the overarching clash first + 1 short quote from EACH interpretation.', 'Adding own knowledge or quoting Sources B & C.', '“The main difference is whether… Interpretation 1 argues… whereas Interpretation 2…”'],
     ['Q3(c) · Why Differ', 'Section B · 4 marks · ~8 min', 3, 'Suggest one reason why Interpretations 1 & 2 differ…', 'Link Interpretation 1 ↔ a concrete detail in Source B/C, and Interpretation 2 ↔ the other source.', 'Guessing author nationality, date, or vague “bias”.', '“One reason they differ is weight given to different evidence…”'],
     ['Q3(d) · Verdict', 'Section B · 16+4 SPaG · ~30 min', 4, 'How far do you agree with Interpretation 2 about…?', 'Opening verdict + weigh BOTH interpretations + HOW tone/selection conveys each + final criteria.', 'Forgetting Interpretation 1, ignoring tone/emphasis, or omitting own contextual knowledge.', '“While Interpretation 2’s upbeat phrasing highlights…, Interpretation 1 is stronger on…”'],
@@ -1240,7 +1240,7 @@ async function renderWeimarExamPages({ esc, runningChrome, P, CFG, L, edgeStripH
               <p>Own knowledge tests whether each source is <i>typical</i> — e.g., 3.5m members (1934), 8m by 1939, BDM, and rebellious youth.</p>
             </div>
             <div class="wm-call" style="--cc:#5B2349;--cw:#FAF0F6;">
-              <b>Active NOP Only</b>
+              <b>Active NOP (Nature, Origin, Purpose)</b>
               <p>Notice every provenance note ties straight to the enquiry: <i>staged local departure</i> omits boredom; <i>official law</i> states aims, not private feelings.</p>
             </div>
             <div class="wm-call" style="--cc:#3F4D36;--cw:#F3F6F0;">
@@ -1335,7 +1335,7 @@ async function renderWeimarExamPages({ esc, runningChrome, P, CFG, L, edgeStripH
     <div class="c-body-wrap">
       ${edgeStripHtml(P.kt[4].main)}
       <div class="c-inner wng-mod-inner">
-        ${HL_LEGEND_4([['b', 'Thesis & Criteria'], ['y', 'Dated Context / SFD'], ['p', 'HOW Tone / Selection'], ['g', 'Counter-Limit']])}
+        ${HL_LEGEND_4([['b', 'Thesis & Criteria'], ['y', 'Dated Context / Specific Factual Detail (SFD)'], ['p', 'HOW Tone / Selection'], ['g', 'Counter-Limit']])}
 
         <div class="wm-layout">
           <div class="wm-prose wm-prose-essay">
@@ -1582,17 +1582,17 @@ export const WEIMAR_COLOUR_CONFIG = {
     [10.99, ' *(Post-25 Reviews Peak — £3.15 net)*'],
     [11.99, ''],
   ],
-  amazonDescriptionHtml: `<p><b>Stop passive highlighting &mdash; turn every 10-minute revision session into active exam recall.</b></p>
-<p><b>All-in-One Value:</b> Replaces a separate revision guide, write-in active recall workbook, mock exam paper, and audio app in one book &mdash; no need to buy two or three separate guides.</p>
-<p>Designed in one calm, structured study flow inside a <b>96-page full-colour 8.5 &times; 11 in paperback</b>, this HistoryStep guide pairs clear visual notes with <b>3 giant full-page historical atlas maps</b>, <b>16 facing Active Recall spreads</b>, <b>80 quick-fire retrieval questions</b> with a compact 2-page Answer Key, a <b>complete Paper 3 Mock Exam Paper plus 7 colour-annotated Grade 8&ndash;9 model answers</b>, and a <b>4-page Fillable Visual Knowledge Organiser Timeline</b>.</p>
+  amazonDescriptionHtml: `<p><b>Updated for 2026+ Edexcel Paper 3 (1HI0/31 · Issue 6). Stop passive highlighting &mdash; turn every 10-minute session into active recall.</b></p>
+<p><b>All-in-One Value:</b> Replaces a separate revision guide, write-in workbook, mock paper &amp; audio app inside one <b>96-page full-colour 8.5 &times; 11 in paperback</b>.</p>
 <ul>
-  <li><b>Full-Colour Visual Notes &amp; 3 Giant Atlas Maps (pp. 6&ndash;33):</b> 16 structured topic pages covering 1918&ndash;39, <b>3 giant full-page historical atlas maps</b> placed right beside their notes (turn sideways for uncluttered geography), 4 Visual Focus pages, Election Data, Treaties, German Terms (updated to the current Edexcel 1HI0/31 specification) &amp; 16 colour portraits.</li>
-  <li><b>16 Facing Active Recall Spreads + 5-Minute Parent Check (pp. 36&ndash;67):</b> Every left-hand <b>1-Min Recall Key</b> sits directly opposite a spacious right-hand <b>8.5&nbsp;mm write-in Recall Sheet</b>. Parents with zero History background can hold the left key while their teenager recalls aloud, then green-pen gaps immediately.</li>
-  <li><b>Built-In Paper 3 Mock Exam, 7 Colour-Annotated Models &amp; 80-Q Quiz (pp. 70&ndash;93):</b> 80 quick-fire questions across Key Topics 1&ndash;4 and Synoptic Mixed with instant phone <b>Mark &amp; Fix</b> QR self-marking plus a bolded 2-page Answer Key, a calm Paper 3 Quick-Map with the step-by-step Q3(b) vs Q3(c) Interpretations Bridge (where most Paper 3 marks are lost), a full <b>Paper 3 Mock Exam Paper</b> (with Sources A&ndash;C &amp; Interpretations 1&ndash;2), <b>7 colour-annotated Grade 8&ndash;9 model answers</b> covering Q1, Q2a, Q2b, Q3a, Q3b, Q3c &amp; Q3d + SPaG, and a <b>4-page Fillable Visual Timeline &amp; 90-Minute Exam Clock</b>.</li>
-  <li><b>Included British Two-Voice Studio Audio &amp; Online Companion:</b> Scan inside the book with any phone camera for calm two-voice topic recaps, guided museum source audio tours, interactive 5-ring mind maps &amp; extra practice &mdash; no app, no login, no subscription.</li>
+  <li><b>Visual Notes &amp; 3 Giant Atlas Maps (pp. 6&ndash;33):</b> 16 topic pages (1918&ndash;39), 3 rotated full-page maps placed beside their notes, 4 Visual Focus pages, Election Data, Treaties, German Terms &amp; 16 colour portraits.</li>
+  <li><b>16 Facing Active Recall Spreads + 5-Min Parent Check (pp. 36&ndash;67):</b> Hold the left-hand <b>1-Min Recall Key</b> (no History degree needed) while your teenager writes or speaks on 8.5&nbsp;mm lines, then green-pen gaps together.</li>
+  <li><b>80-Q Quiz + Instant Fix-It Check (pp. 70&ndash;79):</b> Quick-fire questions across Key Topics 1&ndash;4 with phone <b>Mark &amp; Fix</b> QR self-marking plus a bolded 2-page Answer Key.</li>
+  <li><b>Paper 3 Mock Paper, 7 Annotated Models &amp; Timeline (pp. 80&ndash;93):</b> Q3(b) vs Q3(c) Bridge, full Mock Exam Paper (Sources A&ndash;C &amp; Interpretations 1&ndash;2), 7 colour-annotated Grade 8&ndash;9 models (Q1, Q2a/b, Q3a&ndash;d + SPaG) &amp; 4-page Fillable Timeline with 90-Minute Exam Clock.</li>
+  <li><b>British Two-Voice Studio Audio:</b> Scan inside with any phone camera for topic recaps, guided museum source audio tours &amp; mind maps &mdash; no app, login, or subscription.</li>
 </ul>
-<p><b>Studying other Edexcel GCSE History units?</b> Also in the HistoryStep Full-Colour Series: Medicine in Britain (Paper 1), The Cold War (Paper 2), Conflict in the Middle East (Paper 2), and Early Elizabethan England (Paper 2).</p>
-<p><b>Independent study guide aligned to Edexcel GCSE (9&ndash;1) History, Paper 3 Option 31 (1HI0/31, 1918&ndash;39);</b> not endorsed by, sponsored by, or affiliated with Pearson Education Ltd. <b>Genuine museum photographs and crisp custom historical maps (zero AI artwork).</b></p>`,
+<p><b>More in the HistoryStep Edexcel Series:</b> Medicine in Britain (Paper 1), The Cold War (Paper 2), Conflict in the Middle East (Paper 2) &amp; Early Elizabethan England (Paper 2).</p>
+<p><b>Independent study guide aligned to Edexcel GCSE (9&ndash;1) History, Paper 3 Option 31 (1HI0/31, 1918&ndash;39);</b> not endorsed by Pearson Education Ltd. <b>Genuine museum photographs and crisp custom historical maps (zero AI artwork).</b></p>`,
 
   backCoverSpec: 'FOR EDEXCEL GCSE (9–1) HISTORY · 1918–1939',
   backCoverSub:
@@ -1629,7 +1629,7 @@ export const WEIMAR_COLOUR_CONFIG = {
       'Test all <b>80 Quick-Fire Retrieval Questions</b> (pp. 70–77) with the compact 2-page Answer Key (pp. 78–79), attempt the full <b>Paper 3 Mock Exam Paper</b> in your exercise book (pp. 81–82), learn from <b>7 colour-annotated Grade 8–9 models</b> (pp. 83–89), and complete the 4-page Fillable Timeline (pp. 90–93).',
     ],
   ],
-  p2RulesHeading: 'Three Academic Rules for Sober, Top-Band Paper 3 Writing',
+  p2RulesHeading: 'Three Golden Rules for Top-Band Paper 3 Writing',
   p2Rules: [
     ['1. Stay Strictly in 1918–1939', 'Paper 3 ends at September 1939. Do not write about wartime battles or post-1939 events in Weimar and Nazi Germany answers.'],
     ['2. Name Exact Laws & People', 'Write <i>Enabling Act (Mar 1933)</i>, <i>Nuremberg Laws (Sep 1935)</i>, <i>Stresemann</i>, <i>Papen</i>, and <i>Niem&ouml;ller</i> accurately.'],
@@ -1911,6 +1911,8 @@ export const WEIMAR_COLOUR_CONFIG = {
     [/\bU\.S\./g, 'US'],
     [/\b6M\b/g, '6 million'],
     [/\b300k\b/g, '300,000'],
+    [/\bWages up 25%\b/g, 'Hourly wages up ~25%'],
+    [/\b1,000\+ synagogues\b/gi, '267+ synagogues burnt (1,000+ damaged)'],
   ],
   applyRecapPatchesToVerdict: true,
 
@@ -2113,6 +2115,7 @@ export const WEIMAR_COLOUR_CONFIG = {
   },
 
   recallForwardLinks: {
+    lesson_1_3: 'Reliance on short-term US loans left Weimar exposed to the October 1929 Wall Street Crash — first see how 1924–29 society shifted (KT 1.4, p.&nbsp;11).',
     lesson_3_2: 'Fear and rigged courts cleared the ground for Goebbels’s propaganda, censorship, and Church pressure (KT 3.3, p.&nbsp;21).',
     lesson_3_3: 'Propaganda and Church pressure built public consent while pushing critics into quiet non-conformity (KT 3.4, p.&nbsp;22).',
     lesson_3_4: 'With opposition small and divided, the regime pressed ahead remaking daily life for women, youth, workers, and minorities (KT 4.1, p.&nbsp;24).',
@@ -2130,12 +2133,18 @@ export const WEIMAR_COLOUR_CONFIG = {
     23: { q: 'In what year did Hitler force the party’s original founder out and become absolute leader of the Nazi Party?', keywords: ['1921'] },
     24: { keywords: ['Nazi speakers', 'rival socialist and communist meetings'] },
     33: { q: 'Why did the Depression-era KPD Communist surge indirectly drive middle-class Germans towards the Nazis?', keywords: ['communist takeover'] },
+    40: { a: 'Industrialist and landowner lobbying plus Papen’s promise of a conservative cabinet majority (3 Nazis in 11 posts) swayed Hindenburg.', keywords: ['Industrialist', 'Papen', '3 Nazis in 11'] },
     41: { keywords: ['public panic', 'left'] },
-    62: { keywords: ['Law for the Encouragement of Marriage'] },
+    44: { a: 'Röhm’s 2 million+ SA alarmed army generals and threatened a “second revolution”, so Hitler purged them to win army loyalty.', keywords: ['2 million+ SA', 'army generals', 'army loyalty'] },
+    47: { q: 'Which Protestant pastor founded the Confessing Church and the Pastors’ Emergency League to oppose Nazi control?' },
+    55: { q: 'Which Nazi-backed Protestant body, led by Reich Bishop Ludwig Müller from 1933, tried to bring Protestant churches under state control?', a: 'The Reich Church', keywords: ['Reich Church', 'Ludwig Müller'] },
+    62: { a: 'The Law for the Encouragement of Marriage (Marriage Loans)', keywords: ['Law for the Encouragement of Marriage', 'Marriage Loans'] },
     68: { q: 'What was the name of the Nazi teachers’ organisation that 97% of teachers had joined by 1939?', a: 'The National Socialist Teachers’ League (NSLB)', keywords: ['National Socialist Teachers’ League', 'NSLB'] },
     69: { keywords: ['Sacked democratic teachers', 'rewrote textbooks', 'race and war'] },
+    71: { a: 'Reich Labour Service (National Labour Service)', keywords: ['Reich Labour Service', 'National Labour Service'] },
     72: { a: 'Autobahn motorway construction', keywords: ['Autobahn', 'motorway'] },
     78: { keywords: ['30,000'] },
+    80: { a: 'Social Darwinism (and Eugenics)', keywords: ['Social Darwinism', 'Eugenics'] },
   },
   patchQuizSections: (secs) => {
     if (secs?.[0]) {
@@ -2292,7 +2301,7 @@ export const WEIMAR_COLOUR_CONFIG = {
       ],
       sections: [
         { h: '1 · Nov 1918 — Collapse & Revolution', b: [
-          '**War exhaustion:** Allied blockade starved Germany; shortages sparked naval mutinies at **Wilhelmshaven & Kiel (late Oct–Nov 1918)**.',
+          '**War exhaustion:** Allied blockade starved Germany; naval mutinies (**Wilhelmshaven & Kiel**) & **workers’/soldiers’ councils** spread fast.',
           '**Abdication (9 Nov 1918):** **Kaiser Wilhelm II** fled to the Netherlands; **Friedrich Ebert (SPD)** led a provisional government.',
           '**Armistice (11 Nov 1918):** Ended the war, yet generals blamed civilians (*“November Criminals”* / **Dolchstoßlegende**).',
         ] },
@@ -2343,12 +2352,12 @@ export const WEIMAR_COLOUR_CONFIG = {
           '**Territorial losses:** **13% land** & **~10% population** lost (Alsace-Lorraine, Polish Corridor, all colonies).',
         ] },
         { h: '2 · 1919–22 — Left & Right Armed Threats', b: [
-          '**Spartacists (Jan 1919):** **Luxemburg & Liebknecht** led KPD rising in Berlin; **Freikorps** crushed & murdered both.',
+          '**Spartacists (Jan 1919):** **Rosa Luxemburg & Karl Liebknecht** led KPD rising in Berlin; **Freikorps** crushed & murdered both.',
           '**Kapp Putsch (Mar 1920):** 5,000 armed Freikorps seized Berlin; army refused to fire — **workers’ strike** ended it in 4 days.',
           '**Political violence:** **376 murders (1919–22)**, including **Matthias Erzberger (1921)** & **Walther Rathenau (1922)**; lenient right-wing judges.',
         ] },
         { h: '3 · 1923 — Ruhr Occupation & Hyperinflation', b: [
-          '**Ruhr invasion (Jan 1923):** France & Belgium seized mines/factories after Germany missed payments.',
+          '**Ruhr invasion (Jan 1923):** France & Belgium seized the Ruhr (**~80% of coal, iron & steel**) over missed payments.',
           '**Passive resistance:** Ebert urged workers to strike — Weimar printed money to pay wages, collapsing the mark.',
           '**Winners & losers:** **Savers & pensioners ruined** (loaf hit **200bn marks**); borrowers cleared debts cheaply.',
         ] },
@@ -2384,9 +2393,9 @@ export const WEIMAR_COLOUR_CONFIG = {
       ],
       sections: [
         { h: '1 · 1923–29 — Currency, Dawes & Young Plans', b: [
-          '**Rentenmark (Nov 1923):** Chancellor **Gustav Stresemann** stopped printing old marks & ended Ruhr passive resistance.',
+          '**Rentenmark (Nov 1923):** **Gustav Stresemann** halted printing & passive resistance; **Reichsmark (Aug 1924)** made it permanent.',
           '**Dawes Plan (Apr 1924):** Lowered early payments to **1bn marks/yr**; **800m gold marks** in US loans revived industry.',
-          '**Young Plan (1929):** Cut total reparations from **£6.6bn to £2bn** (spread to 1988) — lowered taxes before Crash struck.',
+          '**Young Plan (1929):** Cut bill **£6.6bn → £2bn** (to 1988) — sparking a **nationalist referendum backlash (Hugenberg)**.',
         ] },
         { h: '2 · 1925–28 — International Acceptance Abroad', b: [
           '**Locarno Pact (Oct 1925):** Germany freely accepted western borders (France/Belgium) — Stresemann won Nobel Peace Prize (1926).',
@@ -2429,7 +2438,7 @@ export const WEIMAR_COLOUR_CONFIG = {
       ],
       sections: [
         { h: '1 · Standards of Living & Housing', b: [
-          '**Wages & hours:** Average real wages rose ~10% (1924–28); working week shortened; **2 million+ new homes** built.',
+          '**Wages & hours:** Real wages rose **~10%** (**hourly ~25%, 1925–28**); shorter week; **2 million+ new homes** built.',
           '**Welfare net:** **1927 Unemployment Insurance Act** protected ~17 million workers via small payroll deductions.',
           '**Limits:** White-collar professionals who lost 1923 savings & **rural farmers** felt left behind.',
         ] },
@@ -2475,7 +2484,7 @@ export const WEIMAR_COLOUR_CONFIG = {
       sections: [
         { h: '1 · 1919–20 — From Army Spy to DAP Star', b: [
           '**Munich roots:** Hitler was sent by the army to monitor **Anton Drexler’s tiny German Workers’ Party (DAP)** (~40 members).',
-          '**25-Point Programme (Feb 1920):** Demanded abolishing Versailles, uniting German speakers (*Großdeutschland*), and **barring Jews from citizenship**.',
+          '**25-Point Programme (Feb 1920):** End Versailles, unite Germans, **bar Jews** & socialist points (**pensions, profit-sharing**).',
           '**Rebrand:** Renamed **NSDAP** (Nazi Party); bought *Völkischer Beobachter* newspaper (Dec 1920) & adopted **swastika**.',
         ] },
         { h: '2 · Jul 1921 — Takeover & Oratory Power', b: [
@@ -2529,7 +2538,7 @@ export const WEIMAR_COLOUR_CONFIG = {
           '**Key lesson:** Hitler abandoned armed coups — vowed to **win power legally through votes**, then dismantle democracy.',
         ] },
         { h: '3 · 1925–28 — Reorganisation & Lean Years', b: [
-          '**Bamberg (Feb 1926):** Ended north–south split (curbed **Gregor Strasser**’s socialism); created **34 regional *Gaue***.',
+          '**Bamberg (Feb 1926):** After **party ban lifted (Feb 1925)**, ended Strasser split & created **34 regional *Gaue***.',
           '**New arms:** Built **SS (1925)**, **Hitler Youth (1926)** & named **Goebbels** Berlin *Gauleiter* (1926).',
           '**Why limited support:** Prosperity & Locarno muted anger — Nazis won **just 12 seats (2.6%)** in May 1928.',
         ] },
@@ -2656,7 +2665,7 @@ export const WEIMAR_COLOUR_CONFIG = {
         { h: '1 · Feb–Mar 1933 — Fire & Enabling Act', b: [
           '**Reichstag Fire (27 Feb 1933):** Dutch Communist **van der Lubbe** caught; Hitler blamed a KPD plot.',
           '**Emergency Decree (28 Feb):** Suspended civil rights; **4,000 Communists jailed**; Göring deputised **50,000 SA police**.',
-          '**Enabling Act (23 Mar 1933):** Passed **444–94** (Kroll Opera, KPD barred, SA intimidating MPs) — Hitler made laws alone for 4 years.',
+          '**Enabling Act (23 Mar 1933):** After **5 Mar election (288 seats / 43.9%)** & Centre Party deal, passed **444–94** (KPD barred; SA intimidation).',
         ] },
         { h: '2 · May–Jul 1933 — Dismantling Opposition', b: [
           '**Trade unions banned (2 May 1933):** Leaders arrested; funds seized; replaced by Nazi **German Labour Front (DAF)**.',
@@ -2746,13 +2755,13 @@ export const WEIMAR_COLOUR_CONFIG = {
       sections: [
         { h: '1 · Goebbels, Media, Rallies & Berlin Olympics', b: [
           '**Ministry of Propaganda (Mar 1933):** Controlled newspapers (*Editors Law*), films & **May 1933 book burnings** (20k+ books).',
-          '***Volksempfänger* VE 301:** Cheap short-range radio tuned to German stations (**~70% of homes by 1939**); rallies (**Speer**).',
+          '***Volksempfänger* VE 301:** Cheap radio (**~70% of homes, 1939**); rallies (**Speer’s “Cathedral of Light”**).',
           '**1936 Berlin Olympics:** Removed anti-Jewish signs temporarily; German athletes topped medals — **Jesse Owens won 4 golds**.',
         ] },
         { h: '2 · Control of Culture & the Arts', b: [
           '**Reich Chamber of Culture (1933):** Artists, writers & musicians had to register or lose their jobs.',
           '**Banned vs praised:** Weimar **Bauhaus, jazz & Otto Dix** labelled *“degenerate art”*; realist heroic art & classical music promoted.',
-          '**Architecture & film:** Monumental stone halls (Speer); cinema mixed light comedy with propaganda (*Triumph of the Will*, 1935).',
+          '**Architecture & film:** Stone halls (Speer); **Goebbels vetted scripts** for comedies & propaganda (*Triumph of the Will*, 1935).',
         ] },
         { h: '3 · Churches: Concordat & Reich Church *(Erratum)*', b: [
           '**Catholic Concordat (Jul 1933):** Pope agreed clergy stayed out of politics; Hitler promised religious freedom — **later broken**.',
@@ -2840,7 +2849,7 @@ export const WEIMAR_COLOUR_CONFIG = {
           '**Women’s League (*NS-Frauenschaft*):** Led by **Gertrud Scholtz-Klink** to train mothers in domestic pride & Nazi values.',
         ] },
         { h: '2 · Marriage, Family & Birth Policies', b: [
-          '**Marriage Loans (Jun 1933):** **1,000 RM** loan cancelled **25% per child** — conditional on wives quitting paid jobs.',
+          '**Law for the Encouragement of Marriage (Jun 1933):** **1,000 RM** loan cancelled **25% per child** if wives quit paid jobs.',
           '**Mother’s Cross (1938):** Bronze (4 children), Silver (6), Gold (8+) awarded annually on Hitler’s mother’s birthday.',
           '***Lebensborn* (1935):** Homes encouraging unmarried “Aryan” women to bear children with SS officers; divorce eased.',
         ] },
@@ -2936,7 +2945,7 @@ export const WEIMAR_COLOUR_CONFIG = {
         ] },
         { h: '3 · Worker Life: DAF, KdF & Beauty of Labour', b: [
           '**German Labour Front (DAF, Robert Ley):** Replaced banned unions — **strikes banned**, wages frozen, **hours rose 43 → 49 hours/week**.',
-          '**Strength Through Joy (KdF):** Subsidised concerts, cruises & **KdF-Wagen car savings** (**zero cars delivered by 1939**).',
+          '**Strength Through Joy (KdF):** Cruises & **5 RM/week KdF-Wagen** savings (**zero cars delivered by 1939**).',
           '**Beauty of Labour (SdA):** Better factory canteens & lighting — workers often paid through unpaid extra shifts.',
         ] },
       ],
@@ -2970,9 +2979,9 @@ export const WEIMAR_COLOUR_CONFIG = {
       ],
       sections: [
         { h: '1 · Racial Beliefs & Persecuted Minorities', b: [
-          '**Nazi racial hierarchy:** Ranked Germans as *“master race”*; targeted **Slavs, Roma & Sinti, gay men & disabled people**.',
-          '**Disabled people:** **July 1933 Sterilisation Law** forced **~320k–400k** people with inherited/mental conditions to be sterilised.',
-          '**Other groups:** Roma & Sinti barred from towns/sent to camps; **~50k gay men** convicted; Slavs portrayed as inferior.',
+          '**Social Darwinism & racial hierarchy:** Ranked Germans as *“master race”*; branded Jews, **Slavs, Roma & Sinti** ***Untermenschen*** (“subhumans”).',
+          '**Disabled people:** **July 1933 Hereditary Health (Sterilisation) Law** forced **~320k–400k** people to be sterilised.',
+          '**Other groups:** Roma & Sinti hit by **1935 Nuremberg Laws**/camps; **~50k gay men** jailed under **Paragraph 175**.',
         ] },
         { h: '2 · Escalation Against Jewish People (1933–38)', b: [
           '**1 Apr 1933 Boycott:** SA picketed Jewish shops; **Civil Service Law** sacked Jewish judges, teachers & doctors.',
@@ -2981,7 +2990,7 @@ export const WEIMAR_COLOUR_CONFIG = {
         ] },
         { h: '3 · *Kristallnacht* & Forced Emigration (1938–39)', b: [
           '**9–10 Nov 1938 (*Kristallnacht*):** Triggered by Paris shooting; **Goebbels & Heydrich** coordinated nationwide attacks.',
-          '**Toll:** **267+ synagogues burnt**, **7,500 shops smashed**, **91+ murdered**, **~30,000 men jailed** in camps & **1bn RM fine**.',
+          '**Toll:** **267+ synagogues burnt (1,000+ damaged)**, **7,500 shops smashed**, **91+ killed**, **~30,000 jailed** & **1bn RM fine**.',
           '**Emigration:** **~300k Jewish Germans** fled by 1939 (**~10,000 children** via British *Kindertransport*); foreign quotas blocked many.',
         ] },
       ],
@@ -3198,7 +3207,7 @@ export const WEIMAR_COLOUR_CONFIG = {
       pageNum: 89, ktBadge: 'PART 4 OF 4 · KT 4 · 1933–1939',
       heading: 'Fillable Visual Knowledge Organiser: Daily Life',
       range: 'Women, Youth, Workers & Persecution',
-      accentKt: 4, hasExamClock: false,
+      accentKt: 4, hasExamClock: true,
       rows: [
         {
           ktNum: 4, code: '4.1–4.2', dates: '1933–39', title: 'Women & Nazi Youth Policy', checkPages: 'Check: pp. 24–25',
@@ -3323,7 +3332,7 @@ export const WEIMAR_COLOUR_CONFIG = {
   },
 
   p79AudioText: 'Stream all 16 British two-voice revision recaps — ideal for recalling key Weimar and Nazi dates out loud without looking at the page.',
-  p79SeriesList: 'Medicine in Britain (1HI0/11) · Superpower Relations & the Cold War (1HI0/P4) · Conflict in the Middle East (1HI0/P5).',
+  p79SeriesList: 'Medicine in Britain (1HI0/11) · Superpower Relations & the Cold War (1HI0/P4) · Conflict in the Middle East (1HI0/P5) · Early Elizabethan England (1HI0/B4).',
   provLegalNote: '<b>Cartographic &amp; Legal Note:</b> All 3 rotated full-page maps (pp. 7, 9, 20) are original HistoryStep vector plates generated from Natural Earth public-domain coastlines and historical boundaries. Faithful 2D archival scans are verified under <i>THJ Systems Ltd v Sheridan</i> [2023] EWCA Civ 1354 &amp; applicable UK/US public-domain terms. Complete accession IDs &amp; URLs are held at <b>historystep.co.uk</b>.',
 
   // Complete untruncated picture credits & repositories for all 40 verified assets (p. 90)

@@ -933,7 +933,7 @@ body.theme-c .exam-bar > span { white-space: nowrap !important; }
             code: '2.3', label: 'Israel & Egypt, 1967–73', alt: false,
             rows: [
               { text: 'Egyptian relations with Israel, the USA, the USSR & other Arab states', topicIds: ['lesson_8a'] },
-              { text: 'Israel’s consolidation of control of the occupied territories', topicIds: ['lesson_8a'] },
+              { text: 'Israel’s consolidation of control of the occupied territories', topicIds: ['lesson_6'] },
               { text: 'Key events of the Yom Kippur War (1973) & its aftermath', topicIds: ['lesson_8'], extraRef: 'Map p. 22' },
             ],
           },
@@ -988,18 +988,18 @@ body.theme-c .exam-bar > span { white-space: nowrap !important; }
   companionMockTitle: 'HistoryStep Full-Colour GCSE Visual Revision & Active Recall Series',
   companionMockNote:
     'Scan the free QR code on p. 89 — or visit historystep.co.uk/?unit=cme_new — for timed exam practice, extra unseen Paper 2P mocks, and browser-private Grade 8–9 model feedback with zero logins.',
-  amazonDescriptionHtml: `<p><b>Stop passive highlighting &mdash; turn every 10-minute revision session into active exam recall.</b></p>
-<p><b>All-in-One Value:</b> Replaces a separate revision guide, write-in active recall workbook, mock exam paper, and audio app in one book &mdash; no need to buy two or three separate guides.</p>
-<p>Designed in one calm, structured study flow inside a <b>90-page full-colour 8.5 &times; 11 in paperback</b>, this HistoryStep guide pairs clear visual notes with <b>7 giant full-page historical atlas maps</b>, <b>15 facing Active Recall spreads</b>, <b>80 quick-fire retrieval questions</b> with a compact 2-page Answer Key, a <b>complete Paper 2P Mock Exam Paper plus 5 colour-annotated Grade 8&ndash;9 model answers &amp; Upgrade Clinic</b>, and a <b>4-page Fillable Visual Knowledge Organiser Timeline</b>.</p>
+  amazonDescriptionHtml: `<p><b>100% focused on Edexcel Paper 2P Option P5 (Conflict in the Middle East 1945&ndash;95)</b> &mdash; zero wasted pages on units your school doesn&rsquo;t study.</p>
+<p><b>All-in-One Value:</b> Replaces a separate revision guide, write-in workbook, mock paper &amp; audio app inside one <b>90-page full-colour 8.5 &times; 11 in paperback</b>.</p>
 <ul>
-  <li><b>Full-Colour Visual Notes &amp; 7 Giant Atlas Maps (pp. 6&ndash;31):</b> Clear 1915&ndash;39 background context (p. 6, with verbatim Balfour Declaration extract), <b>15 structured topic pages</b> covering 1945&ndash;95 with genuine archival photographs, <b>7 giant full-page historical atlas maps placed right beside their notes</b>, 14 key treaties &amp; 16 colour portraits.</li>
-  <li><b>15 Facing Active Recall Spreads + 5-Minute Parent Check (pp. 34&ndash;63):</b> Every left-hand <b>1-Min Recall Key</b> sits directly opposite a spacious right-hand <b>8.5&nbsp;mm write-in Recall Sheet</b>. Parents with zero History background can hold the left key while their teenager recalls aloud, then green-pen gaps immediately.</li>
-  <li><b>Built-In Paper 2P Mock Exam, 5 Colour-Annotated Models &amp; 80-Q Quiz (pp. 66&ndash;87):</b> 80 quick-fire questions with instant phone <b>Mark &amp; Fix</b> QR self-marking plus a bolded 2-page Answer Key (pp. 66&ndash;75), a Paper 2P Quick-Map &amp; full Mock Exam Paper (pp. 76&ndash;77), <b>5 colour-annotated Grade 8&ndash;9 model answers (Q1a+b, Q2 &amp; all three Q3 options) + Grade 5 &rarr; Grade 9 Upgrade Clinic</b> (pp. 78&ndash;83), and a <b>4-page Fillable Visual Timeline &amp; 55-Minute Exam Clock</b> (pp. 84&ndash;87).</li>
-  <li><b>Included British Two-Voice Studio Audio &amp; Online Companion:</b> Scan inside the book with any phone camera for calm two-voice topic recaps, guided archival photo &amp; map audio walkthroughs, interactive 5-ring mind maps &amp; extra practice &mdash; no app, no login, no subscription.</li>
+  <li><b>Visual Notes &amp; 7 Giant Atlas Maps (pp. 6&ndash;31):</b> 1915&ndash;39 context (p. 6, Balfour Declaration), 15 topic pages with archival photos, 7 full-page maps placed beside their notes, 14 treaties &amp; 16 colour portraits.</li>
+  <li><b>15 Facing Active Recall Spreads + 5-Min Parent Check (pp. 34&ndash;63):</b> Hold the left-hand <b>1-Min Recall Key</b> (no History degree needed) while your teenager writes or speaks on 8.5&nbsp;mm lines, then green-pen gaps together.</li>
+  <li><b>80-Q Quiz + Instant Fix-It Check (pp. 66&ndash;75):</b> Quick-fire questions with phone <b>Mark &amp; Fix</b> QR self-marking plus a bolded 2-page Answer Key.</li>
+  <li><b>Paper 2P Mock Paper, 5 Annotated Models &amp; Timeline (pp. 76&ndash;87):</b> Full mock paper, 5 colour-annotated Grade 8&ndash;9 models (Q1a+b, Q2 &amp; all three Q3 options), Upgrade Clinic &amp; 4-page Fillable Timeline with 55-Minute Exam Clock.</li>
+  <li><b>British Two-Voice Studio Audio:</b> Scan inside with any phone camera for topic recaps, archival photo &amp; map walkthroughs &amp; mind maps &mdash; no app, login, or subscription.</li>
 </ul>
-<p><b>Studying other Edexcel GCSE History units?</b> Also in the HistoryStep Full-Colour Series: Medicine in Britain (Paper 1), Weimar &amp; Nazi Germany (Paper 3), The Cold War (Paper 2), and Early Elizabethan England (Paper 2).</p>
-<p><b>Independent study guide aligned to Edexcel GCSE (9&ndash;1) History, Paper 2P Option P5 (1HI0/P5, 1945&ndash;95);</b> not endorsed by, sponsored by, or affiliated with Pearson Education Ltd. Education Act 1996 balanced historical perspectives. <b>Genuine museum photographs and crisp custom historical maps (zero AI artwork).</b></p>`,
-  p79SeriesList: 'Medicine in Britain (1HI0/11) · Superpower Relations & the Cold War (1HI0/P4) · Weimar & Nazi Germany (1HI0/31) · Early Elizabethan England (1HI0/B4) · Crime & Punishment (1HI0/10).',
+<p><b>More in the HistoryStep Edexcel Series:</b> Medicine in Britain (Paper 1), Weimar &amp; Nazi Germany (Paper 3), The Cold War (Paper 2) &amp; Early Elizabethan England (Paper 2).</p>
+<p><b>Independent study guide aligned to Edexcel GCSE (9&ndash;1) History, Paper 2P Option P5 (1HI0/P5, 1945&ndash;95);</b> not endorsed by Pearson Education Ltd. Education Act 1996 balanced historical perspectives. <b>Genuine museum photographs and crisp custom historical maps (zero AI artwork).</b></p>`,
+  p79SeriesList: 'Medicine in Britain (1HI0/11) · Superpower Relations & the Cold War (1HI0/P4) · Weimar & Nazi Germany (1HI0/31) · Early Elizabethan England (1HI0/B4).',
   p80Subtitle: 'Three calm final checks before opening your Paper 2P booklet (55 minutes · 32 marks · 0 SPaG · 0 sources).',
   p80Reminders: [
     ['1 · Keep Strictly Within 1945–1995', 'Start every examined answer in 1945 and stop at Oslo II and Rabin’s assassination (November 1995). Leave out 1915–39 context unless setting up a single background line, and skip current news.'],
@@ -1635,7 +1635,7 @@ body.theme-c .exam-bar > span { white-space: nowrap !important; }
           h: '1 · 1945–1946 — Clashing Demands & Militia Attacks',
           b: [
             '**Conflicting demands:** Zionists sought statehood for **250,000** Holocaust survivors; the **two-thirds Arab majority** opposed migration. Britain kept the **1,500/month** cap.',
-            '**100,000 British troops:** Haganah, **Irgun** (Begin) & **Lehi (Stern Gang)** attacked rails (**United Resistance**, Oct 45); **Op. Agatha (Jun 46)** arrested ~2,700.',
+            '**100,000 British troops:** Haganah, **Irgun** (Begin) & **Lehi** attacked rails (**Hebrew (United) Resistance Movement**, Oct 45); **Op. Agatha (Jun 46)** arrested ~2,700.',
             '**King David Hotel (22 Jul 1946):** Irgun bombed Britain’s Jerusalem HQ, killing **91** — forcing officials behind barbed-wire compounds.',
           ],
         },
@@ -1859,7 +1859,7 @@ body.theme-c .exam-bar > span { white-space: nowrap !important; }
         {
           h: '3 · 1956–1963 — US Pressure, UNEF & Pan-Arab Limits',
           b: [
-            '**US blocked UK loans:** Eisenhower threatened sterling and IMF credit while Khrushchev warned of rockets — forcing ceasefire (**6–7 Nov**), Eden’s exit (**Jan 57**), and **UNEF** Sinai buffers.',
+            '**US blocked UK loans:** Eisenhower threatened sterling and IMF credit while Khrushchev warned of rockets — forcing ceasefire (**6–7 Nov**), Eden’s exit (**Jan 57**), and **UNEF (UN Emergency Force)** buffers.',
             '**Pan-Arab peak (1958):** Nasser cemented Egypt’s **leadership of the Arab world** and united Egypt and Syria inside the **United Arab Republic (UAR, 1958)** — raising Israeli fears of encirclement.',
             '**Limits by 1961–63:** Syria broke away from the **UAR (Sept 1961)** amid rival Arab regimes, yet Nasser remained the Arab world’s dominant voice heading into **1964** (→ p. 14).',
           ],
@@ -1914,7 +1914,7 @@ body.theme-c .exam-bar > span { white-space: nowrap !important; }
           h: '1 · 1964–1966 — Cairo Conference & Water Row',
           b: [
             '**1964 Cairo Conference (Jan):** Nasser gathered Arab leaders to avoid premature war with Israel while resisting Israel’s new **National Water Carrier**.',
-            '**PLO founded (May 1964):** Created under Egyptian influence (first chairman **Ahmad Shukeiri**) to represent Palestinians and counter Syria’s push for instant war.',
+            '**PLO founded (May 1964):** Created under **Ahmad Shukeiri**; its **1964 National Charter rejected Israel’s existence** while giving refugees a national voice.',
             '**Syria canal shelled:** Arab plans to divert **Jordan River** headwaters (Banias/Hasbani) triggered Israeli artillery and air strikes on Syrian bulldozers.',
           ],
         },
@@ -2467,7 +2467,7 @@ body.theme-c .exam-bar > span { white-space: nowrap !important; }
         {
           h: '1 · 1974–1978 — UN Speech & Fatahland Raids',
           b: [
-            '**1974 UN observer seat:** Arafat’s **“olive branch and freedom fighter’s gun”** speech won PLO recognition as the Palestinians’ sole voice — raising global profile.',
+            '**1974 UN observer seat:** Arafat’s **“olive branch and freedom fighter’s gun”** speech won UN backing, yet **Israel refused talks while the PLO Charter rejected its existence**.',
             '**Lebanon Civil War (1975):** Divided Christians, Muslims, and Druze; after the **1969 Cairo Agreement**, PLO militias ran southern **“Fatahland”**, shelling towns in northern Galilee.',
             '**1978 Israeli reprisals:** After the **Coastal Road Massacre (11 Mar 1978)**, *Operation Litani* entered south Lebanon; **UNIFIL** peacekeepers deployed.',
           ],
@@ -2475,7 +2475,7 @@ body.theme-c .exam-bar > span { white-space: nowrap !important; }
         {
           h: '2 · JUNE–SEPT 1982 — Beirut Siege, Sabra & Shatila',
           b: [
-            '**PLO sent to Tunis:** Defence Minister **Ariel Sharon** pushed *Operation Peace for Galilee* past 40 km to **besiege Beirut**; US envoy **Philip Habib** evacuated ~14,000 PLO fighters.',
+            '**PLO sent to Tunis:** After the **Jun 1982 London shooting of Israeli Ambassador Shlomo Argov**, **Ariel Sharon** pushed *Operation Peace for Galilee* past 40 km to Beirut; ~14,000 PLO fighters evacuated.',
             '**800–3,500 massacred:** On **16–18 Sept 1982**, Lebanese Christian **Phalange** militias entered **Sabra & Shatila** camps (lit by IDF flares), killing Palestinian civilians.',
             '**Sharon forced to quit:** **400,000** Israelis protested in Tel Aviv; Israel’s **Kahan Commission (Feb 1983)** found Sharon **indirectly responsible**.',
           ],
@@ -2606,7 +2606,7 @@ body.theme-c .exam-bar > span { white-space: nowrap !important; }
         {
           h: '1 · 1991–1993 — Gulf War, Madrid & Secret Oslo',
           b: [
-            '**End of the Cold War:** USSR collapse made the USA sole broker; after the **1991 Gulf War**, the **PLO lost vital Gulf funding** for backing Saddam Hussein, pushing both sides to talk.',
+            '**Gulf War (1991) & Cold War’s end:** After Iraq invaded Kuwait (Aug 1990), the **US-led Operation Desert Storm** (with Arab states) expelled Saddam; Israeli restraint under Scuds helped convene Madrid, while the PLO lost Gulf funding.',
             '**Madrid Summit (Oct 1991):** US President **George H. W. Bush** co-sponsored first public Arab–Israeli talks, yet progress stalled under PM Shamir.',
             '**14 secret Oslo rounds (1993):** After **Rabin replaced Shamir (Jun 1992)**, Norwegian academics hosted secret talks producing **mutual recognition** letters.',
           ],
@@ -2614,9 +2614,9 @@ body.theme-c .exam-bar > span { white-space: nowrap !important; }
         {
           h: '2 · 1993–1995 — Oslo I, Jordan Deal & Oslo II',
           b: [
-            '**1993 handshake & PNA:** **Oslo I — Declaration of Principles (13 Sep 1993)** founded the **Palestinian National Authority (PNA)** with interim self-rule in **Gaza & Jericho (May 1994)**; Rabin, Peres & Arafat shared the **1994 Nobel Peace Prize**.',
-            '**Israel–Jordan treaty (26 Oct 1994):** After the **Washington Declaration**, Rabin and King Hussein signed the **Wadi Araba** treaty — the **second full Arab–Israel peace treaty**.',
-            '**Areas A, B & C (Oslo II, Sep 1995):** Split West Bank into **Area A** (PA), **B** (shared), and **C** (Israel — **~60%**); **Jerusalem, borders, refugees & settlements** delayed 5 years.',
+            '**Oslo I (13 Sep 1993):** Declaration of Principles set up the **Palestinian National Authority (PNA)** in **Gaza & Jericho (May 1994)**; Rabin, Peres & Arafat won the **1994 Nobel Prize**.',
+            '**Israel–Jordan treaty (26 Oct 1994):** **Wadi Araba** settled borders, water-sharing & Jerusalem holy sites — the **second Arab–Israel peace treaty**.',
+            '**Oslo II (Sep 1995):** Split West Bank into **Area A** (PA), **B** (shared) & **C** (**~60%**, Israel); **Jerusalem, borders, refugees & settlements** postponed.',
           ],
         },
         {
@@ -2779,11 +2779,19 @@ body.theme-c .exam-bar > span { white-space: nowrap !important; }
     7: {
       keywords: ['Arab and Jewish states', 'Jerusalem', 'international control'],
     },
+    9: {
+      a: 'The Hebrew (United) Resistance Movement',
+      keywords: ['Hebrew', 'United Resistance'],
+    },
     13: {
       keywords: ['unified military command'],
     },
     14: {
       keywords: ['Harry S. Truman', 'Soviet Union'],
+    },
+    27: {
+      a: 'UNEF (the UN Emergency Force)',
+      keywords: ['UNEF', 'UN Emergency Force'],
     },
     30: {
       q: 'What immediate legal step did Israel take regarding East Jerusalem after the Six-Day War?',
@@ -2810,11 +2818,13 @@ body.theme-c .exam-bar > span { white-space: nowrap !important; }
       a: 'He renounced terrorism and recognised Israel’s right to exist (accepting UN Resolution 242).',
       keywords: ['renounced terrorism', 'recognised Israel', 'Resolution 242'],
     },
+    54: {
+      q: 'How did the September 1995 Oslo II Accord divide the West Bank into three administrative zones?',
+      a: 'Area A (Palestinian control), Area B (shared), and Area C (~60%, Israeli control).',
+      keywords: ['Area A', 'Area B', 'Area C'],
+    },
     71: {
       keywords: ['flew low over the Mediterranean', 'strict radio silence'],
-    },
-    75: {
-      keywords: ['phased withdrawal', 'autonomy without sovereign statehood'],
     },
     76: {
       keywords: ['removed Egypt from any future Arab military coalition'],
@@ -2843,7 +2853,9 @@ body.theme-c .exam-bar > span { white-space: nowrap !important; }
       a: 'Black September (leading to the PLO’s expulsion to Lebanon)',
     },
     75: {
-      q: 'How did the September 1978 Maryland summit succeed for Egypt yet leave the Palestinian conflict unresolved?',
+      q: 'How did the September 1978 Camp David summit succeed for Egypt yet leave the Palestinian conflict unresolved?',
+      a: 'It secured phased Sinai return for Egypt, but offered only five-year Palestinian autonomy without sovereign statehood.',
+      keywords: ['phased', 'autonomy', 'statehood'],
     },
     77: {
       q: 'Which Israeli inquiry in February 1983 found Defence Minister Ariel Sharon indirectly responsible for Sabra and Shatila?',
