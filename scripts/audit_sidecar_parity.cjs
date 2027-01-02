@@ -43,7 +43,8 @@ const DATA_DIR = path.join(ROOT, 'data');
 const PUBLIC_DATA_DIR = path.join(ROOT, 'public', 'data');
 
 function sha256File(filePath) {
-  return crypto.createHash('sha256').update(fs.readFileSync(filePath)).digest('hex');
+  const normalized = fs.readFileSync(filePath, 'utf8').replace(/\r\n/g, '\n');
+  return crypto.createHash('sha256').update(normalized, 'utf8').digest('hex');
 }
 
 function listSidecarJsonFiles(dirPath, failures) {
