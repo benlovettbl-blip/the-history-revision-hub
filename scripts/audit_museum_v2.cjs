@@ -135,6 +135,9 @@ async function main() {
     return count;
   }
 
+  if (typeof pilotMod.loadMuseumV2AudioCloseLook === 'function') {
+    await pilotMod.loadMuseumV2AudioCloseLook('mwc_02');
+  }
   const allExhibits = getMuseumV2Exhibits({ unitId: 'ALL', ks2Only: false });
   const curatedExhibits = allExhibits.filter((ex) => ex.isCuratedV2);
   const curatedMap = new Map(curatedExhibits.map((ex) => [ex.id, ex]));

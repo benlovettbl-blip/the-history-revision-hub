@@ -432,8 +432,21 @@ export function openSeeItRealVenueDialog({
             onOpenGalleryPiece(id);
           } else if (typeof window !== 'undefined' && typeof window.openMasterpieceProjector === 'function') {
             window.openMasterpieceProjector(id);
-          } else if (typeof window !== 'undefined' && typeof window.switchView === 'function') {
-            window.switchView('masterpiece');
+          } else {
+            import('../masterpiece_studio.js')
+              .then((mod) => {
+                if (typeof mod.openProjectorMode === 'function') {
+                  return mod.openProjectorMode(id);
+                }
+                if (typeof window !== 'undefined' && typeof window.switchView === 'function') {
+                  return window.switchView('masterpiece');
+                }
+              })
+              .catch(() => {
+                if (typeof window !== 'undefined' && typeof window.switchView === 'function') {
+                  window.switchView('masterpiece');
+                }
+              });
           }
         } else if (typeof onOpenExhibit === 'function') {
           onOpenExhibit(id, unit);

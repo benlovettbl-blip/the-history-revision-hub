@@ -8,6 +8,11 @@
 
 import { getAssetUrl } from './assets.js';
 import { isKs2ActiveContext, isKs2UnitId } from '../utils/ks2_mode.js';
+import { isKs1PortalSession } from '../utils/ks1_mode.js';
+import {
+  isVisitableUkInstitution,
+  resolveMuseumInstitution,
+} from '../data/museum_institutions.js';
 import { MUSEUM_UNIT_EXHIBIT_IDS } from '../data/museum_v2/unit_exhibit_ids.js';
 import {
   getLessonMuseumExhibitSync,
@@ -329,6 +334,17 @@ export function renderLessonMuseumFieldFindHTML(unitId, lessonIndex) {
     const archiveShort = String(ex.archive || '').split('(')[0].split(',')[0].trim();
     const metaPill = archiveShort || 'Material Archive';
     const eyebrowDate = ex.date ? ` &bull; ${escapeHtml(ex.date)}` : '';
+    const inst = resolveMuseumInstitution(ex.archive, ex.museumId);
+    const isUkVisit = isVisitableUkInstitution(inst);
+    const isKs1Locked =
+      isKs1PortalSession() &&
+      typeof window !== 'undefined' &&
+      ['true', 'pupil'].includes(
+        new URLSearchParams(window.location.search).get('locked') ||
+          new URLSearchParams(window.location.search).get('mode') ||
+          '',
+      );
+    const safeInstId = inst?.id ? escapeHtml(inst.id).replace(/'/g, "\\'") : '';
 
     return `
       <div
@@ -346,6 +362,11 @@ export function renderLessonMuseumFieldFindHTML(unitId, lessonIndex) {
               <span class="hh-lesson-fieldfind-status is-examined">${escapeHtml(metaPill)}</span>
             </div>
             <div class="hh-lesson-fieldfind-title">${escapeHtml(ex.name)}</div>
+            ${
+              isUkVisit && !isKs1Locked
+                ? `<div class="hh-lesson-fieldfind-visit" style="margin-top:3px;font-size:0.78rem;color:#a7f3d0;line-height:1.3;">See it for real: <strong>${escapeHtml(inst.name)}</strong> (${escapeHtml(inst.location)})</div>`
+                : ''
+            }
           </div>
         </div>
         <div class="hh-lesson-fieldfind-actions">
@@ -356,13 +377,23 @@ export function renderLessonMuseumFieldFindHTML(unitId, lessonIndex) {
           >
             <i class="fa-solid fa-headphones" aria-hidden="true"></i> Listen in Museum &rarr;
           </button>
-          <button
-            type="button"
-            class="hh-museum-action-pill secondary"
-            onclick="window.hhOpenMuseumCabinet && window.hhOpenMuseumCabinet({ unitId: '${safeUnit}' });"
-          >
-            Unit Museum (${prog.total} Objects)
-          </button>
+          ${
+            isUkVisit && !isKs1Locked
+              ? `<button
+                  type="button"
+                  class="hh-museum-action-pill secondary"
+                  onclick="window.hhOpenSeeItReal && window.hhOpenSeeItReal({ venueId: '${safeInstId}', unitId: '${safeUnit}' });"
+                >
+                  <i class="fa-solid fa-map-location-dot" aria-hidden="true"></i> UK Museum &amp; Trail
+                </button>`
+              : `<button
+                  type="button"
+                  class="hh-museum-action-pill secondary"
+                  onclick="window.hhOpenMuseumCabinet && window.hhOpenMuseumCabinet({ unitId: '${safeUnit}' });"
+                >
+                  Unit Museum (${prog.total} Objects)
+                </button>`
+          }
         </div>
       </div>
     `;
